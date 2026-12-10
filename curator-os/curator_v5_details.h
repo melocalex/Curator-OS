@@ -633,9 +633,11 @@ static void render_lightbox(const CuratorPalette *P) {
         hit_add(C_W - 44, 160, 44, 128, HIT_LIGHTBOX_NAV, 1, 0);
     }
 
-    draw_role_text(g_fb, 20, 452, C_W - 40,
-                   g_prefs.language == LANG_PT ? "←/→ Trocar imagem  ·  B Fechar" : "←/→ Switch image  ·  B Close",
-                   hi, TYPE_META);
+    char lb_hint[96];
+    snprintf(lb_hint, sizeof(lb_hint),
+             g_prefs.language == LANG_PT ? "←/→ Trocar imagem  ·  %s Fechar" : "←/→ Switch image  ·  %s Close",
+             glyph_back());
+    draw_role_text(g_fb, 20, 452, C_W - 40, lb_hint, hi, TYPE_META);
 }
 
 #endif /* CURATOR_V5_DETAILS_H */

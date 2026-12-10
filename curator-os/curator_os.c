@@ -1296,7 +1296,8 @@ static void render_switcher_modal(const CuratorPalette *P) {
         hit_add(cx, cy, cw, ch, HIT_SWITCHER_ROW, idx, 0);
     }
     char hint[120];
-    snprintf(hint, sizeof(hint), "A: %s  ·  Y: %s  ·  B: %s", T(STR_PLAY), T(STR_GAME_DETAILS), T(STR_BACK));
+    snprintf(hint, sizeof(hint), "%s: %s  ·  Y: %s  ·  %s: %s", glyph_confirm(), T(STR_PLAY),
+             T(STR_GAME_DETAILS), glyph_back(), T(STR_BACK));
     draw_role_text(g_fb, mx + 20, my + mh - 30, mw - 40, hint, P->text2, TYPE_META);
 }
 
@@ -1784,8 +1785,12 @@ static void handle_input(void) {
             curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return;
         }
         if (g_st.focus_zone == 1) {
+            /* The Favorite button is drawn only on the About tab of an available game. Elsewhere the
+             * header has one button, so focus must not move to (or stay on) an invisible second one. */
+            int hdr_btns = (g_st.sub_tab == 0 && gm_avail(gi)) ? 2 : 1;
+            if (g_st.sel >= hdr_btns) g_st.sel = hdr_btns - 1;
             if (input_was_pressed(FROG_BTN_LEFT) && g_st.sel > 0) g_st.sel--;
-            else if (input_was_pressed(FROG_BTN_RIGHT) && g_st.sel < 1) g_st.sel++;
+            else if (input_was_pressed(FROG_BTN_RIGHT) && g_st.sel + 1 < hdr_btns) g_st.sel++;
             else if (input_was_pressed(FROG_BTN_DOWN)) g_st.focus_zone = 2;
             else if (btn_confirm_pressed()) {
                 if (g_st.sel == 0) {
