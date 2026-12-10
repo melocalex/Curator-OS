@@ -1,0 +1,595 @@
+/*
+ * curator_v5_details.h — Game Detail Page: On-Demand Dossier + Virtualized Typed-Block History
+ * + Verified Multi-State Gallery & Lightbox + Honest Attributed Opinions (Curator OS v5.0)
+ *
+ * Implements Requirements #4, #5, #6, #7, #10, #11, #12:
+ *   - Lazy loads ONLY the active game's dossier from curator_store.cdb3 (0.50 MiB LRU)
+ *   - Uses cached virtualized `curator_layout.h` for History (ZERO per-frame measuring,
+ *     ZERO 1,023-byte limit, 100% UTF-8 safe, anchor restoration across Search/Lang/LargeText!)
+ *   - Honest opinion attribution (separating Critic Score, Player Score, Period Reception,
+ *     Retrospective, Attributed Player & Undated Editorial Note — ZERO fake 2024!)
+ *   - Honest Gallery states (Available / Unresearched / None Verified / File Missing)
+ *   - ZERO file I/O inside render_details() or render_lightbox()!
+ */
+#ifndef CURATOR_V5_DETAILS_H
+#define CURATOR_V5_DETAILS_H
+
+static int g_lightbox_open = 0;
+static int g_lightbox_gi   = -1;
+static int g_lightbox_idx  = 0;
+
+static void open_gallery_lightbox(int gi, int idx) {
+    if (gi < 0 || gi >= gm_count()) return;
+    const Cdb3Dossier *d = cdb3_get_dossier(gi);
+    if (!d || d->gallery_cnt == 0) return;
+    if (idx < 0) idx = 0;
+    if (idx >= (int)d->gallery_cnt) idx = (int)d->gallery_cnt - 1;
+    g_lightbox_gi   = gi;
+    g_lightbox_idx  = idx;
+    g_lightbox_open = 1;
+    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+}
+
+static const char *gallery_kind_label(uint8_t kind) {
+    if (g_prefs.language == LANG_PT) {
+        if (kind == 2) return "Tela de título";
+        if (kind == 3) return "Cena / Menu";
+        if (kind == 4) return "Documento histórico";
+        if (kind == 5) return "Arte promocional";
+        return "Gameplay";
+    }
+    if (kind == 2) return "Title screen";
+    if (kind == 3) return "Scene / Menu";
+    if (kind == 4) return "Historical artifact";
+    if (kind == 5) return "Promo artwork";
+    return "Gameplay";
+}
+
+static const char *opinion_kind_label(uint8_t kind) {
+    if (kind == C3OP_CRITIC_SCORE)      return T(STR_CRITIC_SCORE);
+    if (kind == C3OP_PLAYER_SCORE)      return T(STR_PLAYER_SCORE);
+    if (kind == C3OP_RETROSPECTIVE)     return T(STR_RETROSPECTIVE);
+    if (kind == C3OP_ATTRIBUTED_PLAYER) return T(STR_PLAYER_PERSPECTIVES);
+    if (kind == C3OP_EDITORIAL_NOTE)    return g_prefs.language == LANG_PT ? "Nota editorial" : "Editorial note";
+    return T(STR_PERIOD_RECEPTION);
+}
+
+static void render_details(const CuratorPalette *P) {
+    int gi = g_st.param;
+    if (gi < 0 || gi >= gm_count()) return;
+    const Cdb3Dossier *d = cdb3_get_dossier(gi);
+    const JournalEntry *je = journal_get(gm_id(gi), 0);
+    int large = g_prefs.text_large;
+
+    /* 1. Compact Contextual Header (y = 0..31) */
+    fill_rect(g_fb, 0, 0, C_W, 32, P->surface);
+    fill_rect(g_fb, 0, 31, C_W, 1, P->separator);
+    char ctx_hdr[120];
+    snprintf(ctx_hdr, sizeof(ctx_hdr), "< %s", gm_plat_name(gi));
+    draw_role_text(g_fb, 16, 7, 240, ctx_hdr, P->text2, TYPE_META);
+    hit_add(0, 0, 240, 32, HIT_DET_BACK, 0, 0);
+
+    struct tm tmv;
+    char clk[16];
+    if (curator_clock_is_valid(&tmv)) snprintf(clk, sizeof(clk), "%02d:%02d", tmv.tm_hour, tmv.tm_min);
+    else snprintf(clk, sizeof(clk), "--:--");
+    int clkw = typo_measure(TYPE_META, clk);
+    draw_role_text(g_fb, C_W - 16 - clkw, 7, clkw + 4, clk, P->text2, TYPE_META);
+
+    int ser_idx = find_series_for_game(gi);
+    int ptier = game_prestige_tier(gi);
+    const char *ser_top = gm_series(gi);
+    int right_edge = C_W - 26 - clkw;
+    if (ptier > 0) {
+        int bw_est = (ptier >= 2) ? 108 : 88;
+        draw_classic_badge(g_fb, P, right_edge - bw_est, 6, ptier >= 2);
+        right_edge -= (bw_est + 10);
+    }
+    if (ser_top[0]) {
+        int sw = typo_measure(TYPE_META, ser_top);
+        if (sw < 190 && right_edge - sw > 170) {
+            int sx = right_edge - sw;
+            draw_role_text(g_fb, sx, 7, sw + 4, ser_top, P->accent, TYPE_META);
+            if (ser_idx >= 0) hit_add(sx - 4, 0, sw + 10, 32, HIT_DET_SERIES, ser_idx, 0);
+        }
+    }
+
+    /* 2. ADAPTIVE HEADER (y = 32..hero_bottom) */
+    int hero_y = 32, hero_h = 0;
+    int btn_foc = (g_st.focus_zone == 1);
+    const char *dev = d ? c3_dstr(d, d->dev_off) : gm_dev(gi);
+    int yr = gm_year(gi);
+    char sub[128];
+    if (yr > 0 && dev[0])      snprintf(sub, sizeof(sub), "%d  ·  %s  ·  %s", yr, gm_plat_name(gi), dev);
+    else if (dev[0])           snprintf(sub, sizeof(sub), "%s  ·  %s", gm_plat_name(gi), dev);
+    else if (yr > 0)           snprintf(sub, sizeof(sub), "%d  ·  %s", yr, gm_plat_name(gi));
+    else                       snprintf(sub, sizeof(sub), "%s", gm_plat_name(gi));
+
+    char cov_path[160];
+    gm_art_path(gi, RES_VAR_CARD, cov_path, sizeof(cov_path));
+    const ResImgSlot *cov_slot = NULL;
+    int cov_st = cov_path[0] ? res_art_query(cov_path, RES_VAR_CARD, 0, &cov_slot) : RES_ST_MISSING;
+    int has_cov = (cov_st == RES_ST_READY && cov_slot != NULL);
+    int avail = gm_avail(gi);
+    int fav = gm_fav(gi);
+
+    if (g_st.sub_tab != 0) {
+        /* Compact 54px header on ALL secondary tabs (História, Galeria, Opiniões, Relacionados, Mais) */
+        hero_h = 54;
+        fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
+        fill_rect(g_fb, 0, hero_y, 5, hero_h, (!P->is_hc && ptier >= 2) ? RGB565(214, 158, 36) : platform_accent_color(gm_plat_id(gi), P->is_dark));
+        int tx0 = 16;
+        if (has_cov) { res_blit_contained(g_fb, P, cov_slot, 14, hero_y + 7, 42, 40, 0); tx0 = 64; }
+        draw_role_text(g_fb, tx0, hero_y + 6, C_W - tx0 - 130, gm_title(gi), P->text, TYPE_SECTION);
+        draw_role_text(g_fb, tx0, hero_y + 30, C_W - tx0 - 130, sub, P->text2, TYPE_META);
+        if (avail) {
+            const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+            draw_primary_btn_ex(g_fb, P, C_W - 118, hero_y + 11, 102, 32, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
+            hit_add(C_W - 118, hero_y + 11, 102, 32, HIT_DET_PLAY, 0, 0);
+        }
+    } else {
+        int has_hero = draw_game_hero_banner(g_fb, P, gi, hero_y, 200);
+        if (has_hero && has_cov) {
+            hero_h = 200;
+            int cov_w = 108, cov_h = 108;
+            res_blit_contained(g_fb, P, cov_slot, 18, hero_y + hero_h - cov_h - 10, cov_w, cov_h, 1);
+            int rx = 18 + cov_w + 16, rw = C_W - rx - 18;
+            int t_single = (typo_measure(TYPE_HERO_TITLE, gm_title(gi)) <= rw);
+            int title_y = t_single ? (hero_y + hero_h - 96) : (hero_y + hero_h - 122);
+            draw_role_wrapped(g_fb, rx, title_y, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, hero_y, hero_y + hero_h - 58);
+            draw_role_text(g_fb, rx, hero_y + hero_h - 65, rw - 80, sub, P->text2, TYPE_META);
+            if (je && je->stars > 0) {
+                for (int s = 0; s < 5; s++)
+                    icon_star(g_fb, C_W - 90 + s * 14, hero_y + hero_h - 63, s < je->stars ? P->warning : P->separator, s < je->stars);
+            }
+            int btn_y = hero_y + hero_h - 42;
+            if (avail) {
+                const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                int pw = typo_measure(TYPE_ACTION, act) + 44;
+                if (pw < 176) pw = 176; if (pw > 236) pw = 236;
+                draw_primary_btn_ex(g_fb, P, rx, btn_y, pw, 34, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 1);
+                icon_play(g_fb, rx + 12, btn_y + 11, P->on_accent);
+                hit_add(rx, btn_y, pw, 34, HIT_DET_PLAY, 0, 0);
+                const char *fav_s = fav ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
+                                        : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
+                int fw = typo_measure(TYPE_ACTION, fav_s) + 40; if (fw < 114) fw = 114;
+                draw_secondary_btn(g_fb, P, rx + pw + 10, btn_y, fw, 34, fav_s, btn_foc && g_st.sel == 1, 0);
+                icon_star(g_fb, rx + pw + 18, btn_y + 11, fav ? P->warning : P->text2, fav);
+                hit_add(rx + pw + 10, btn_y, fw, 34, HIT_DET_FAV, 0, 0);
+            } else {
+                draw_secondary_btn(g_fb, P, rx, btn_y, 174, 34, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
+                hit_add(rx, btn_y, 174, 34, HIT_DET_PLAY, 0, 0);
+            }
+        } else if (has_cov || cov_st == RES_ST_PENDING) {
+            hero_h = large ? 152 : 140;
+            fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
+            fill_rect(g_fb, 0, hero_y, 5, hero_h, (!P->is_hc && ptier >= 2) ? RGB565(214, 158, 36) : platform_accent_color(gm_plat_id(gi), P->is_dark));
+            int aw = 102, ah = hero_h - 18;
+            if (has_cov) res_blit_contained(g_fb, P, cov_slot, 20, hero_y + 9, aw, ah, 1);
+            else         fill_rounded(g_fb, 20, hero_y + 9, aw, ah, 8, P->raised, 255);
+            int rx = 20 + aw + 18, rw = C_W - rx - 18;
+            int th = draw_role_wrapped(g_fb, rx, hero_y + 10, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, hero_y, hero_y + 74);
+            draw_role_text(g_fb, rx, hero_y + 14 + th, rw, sub, P->text2, TYPE_META);
+            int btn_y = hero_y + hero_h - 42;
+            if (avail) {
+                const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                int pw = typo_measure(TYPE_ACTION, act) + 44;
+                if (pw < 176) pw = 176; if (pw > rw - 134) pw = rw - 134;
+                draw_primary_btn_ex(g_fb, P, rx, btn_y, pw, 34, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
+                icon_play(g_fb, rx + 12, btn_y + 11, P->on_accent);
+                hit_add(rx, btn_y, pw, 34, HIT_DET_PLAY, 0, 0);
+                const char *fav_s = fav ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
+                                        : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
+                int fw = typo_measure(TYPE_ACTION, fav_s) + 40; if (fw < 114) fw = 114;
+                draw_secondary_btn(g_fb, P, rx + pw + 10, btn_y, fw, 34, fav_s, btn_foc && g_st.sel == 1, 0);
+                icon_star(g_fb, rx + pw + 18, btn_y + 11, fav ? P->warning : P->text2, fav);
+                hit_add(rx + pw + 10, btn_y, fw, 34, HIT_DET_FAV, 0, 0);
+            } else {
+                draw_secondary_btn(g_fb, P, rx, btn_y, 174, 34, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
+                hit_add(rx, btn_y, 174, 34, HIT_DET_PLAY, 0, 0);
+            }
+        } else {
+            /* Clean No-Image Compact Header (zero giant void!) */
+            hero_h = large ? 124 : 114;
+            fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
+            fill_rect(g_fb, 0, hero_y, 5, hero_h, platform_accent_color(gm_plat_id(gi), P->is_dark));
+            int rx = 22, rw = C_W - 44;
+            int th = draw_role_wrapped(g_fb, rx, hero_y + 10, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, hero_y, hero_y + 66);
+            draw_role_text(g_fb, rx, hero_y + 12 + th, rw, sub, P->text2, TYPE_META);
+            int btn_y = hero_y + hero_h - 40;
+            if (avail) {
+                const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                draw_primary_btn_ex(g_fb, P, rx, btn_y, 176, 32, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
+                icon_play(g_fb, rx + 12, btn_y + 10, P->on_accent);
+                hit_add(rx, btn_y, 176, 32, HIT_DET_PLAY, 0, 0);
+                const char *fav_s = fav ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
+                                        : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
+                draw_secondary_btn(g_fb, P, rx + 186, btn_y, 122, 32, fav_s, btn_foc && g_st.sel == 1, 0);
+                icon_star(g_fb, rx + 194, btn_y + 10, fav ? P->warning : P->text2, fav);
+                hit_add(rx + 186, btn_y, 122, 32, HIT_DET_FAV, 0, 0);
+            } else {
+                draw_secondary_btn(g_fb, P, rx, btn_y, 176, 32, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
+                hit_add(rx, btn_y, 176, 32, HIT_DET_PLAY, 0, 0);
+            }
+        }
+    }
+
+    /* 3. LOCAL TABS: Sobre | História | Galeria | Opiniões | Relacionados | Mais */
+    int ty = hero_y + hero_h;
+    fill_rect(g_fb, 0, ty, C_W, 32, P->canvas);
+    fill_rect(g_fb, 0, ty + 31, C_W, 1, P->separator);
+
+    char gal_lbl[32];
+    int gcnt = d ? (int)d->gallery_cnt : 0;
+    if (gcnt > 0) snprintf(gal_lbl, sizeof(gal_lbl), "%s (%d)", T(STR_GALLERY_TAB), gcnt);
+    else          snprintf(gal_lbl, sizeof(gal_lbl), "%s", T(STR_GALLERY_TAB));
+
+    const char *tab_lbls[6] = {
+        g_prefs.language == LANG_PT ? "Sobre" : "About",
+        T(STR_STORY_TAB),
+        gal_lbl,
+        T(STR_OPINIONS_TAB),
+        g_prefs.language == LANG_PT ? "Relacionados" : "Related",
+        g_prefs.language == LANG_PT ? "Mais" : "More"
+    };
+    int tx = 18;
+    for (int i = 0; i < 6; i++) {
+        int bw = typo_measure(TYPE_ACTION, tab_lbls[i]) + 8;
+        int act = (g_st.sub_tab == i);
+        int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
+        if (foc) {
+            fill_rounded(g_fb, tx - 4, ty + 3, bw + 8, 24, 6, P->raised, 255);
+            stroke_rounded(g_fb, tx - 4, ty + 3, bw + 8, 24, 6, 2, P->focus);
+        }
+        draw_role_text(g_fb, tx + 4, ty + 6, bw, tab_lbls[i], act ? P->text : P->text2, TYPE_ACTION);
+        if (act) fill_rounded(g_fb, tx + 2, ty + 28, bw - 4, 3, 1, P->accent, 255);
+        hit_add(tx - 4, ty, bw + 10, 32, HIT_DET_TAB, i, 0);
+        tx += bw + 12;
+    }
+
+    /* 4. BODY AREA */
+    int by = ty + 32;
+    int bh = C_H - 32 - by;
+    int body_foc = (g_st.focus_zone == 3);
+    int clip_y0 = by + 6;
+    int clip_y1 = by + bh - 6;
+    int view_h  = clip_y1 - clip_y0;
+    int content_w = C_W - 52;
+
+    if (g_st.sub_tab == 0) {
+        /* TAB 0: SOBRE */
+        int cy = clip_y0 - g_details_scroll_px;
+        int start_y = cy;
+        const char *hk = d ? ((g_prefs.language == LANG_PT && d->hook_pt_off) ? c3_dstr(d, d->hook_pt_off) : c3_dstr(d, d->hook_en_off)) : "";
+        const char *tr = d ? ((g_prefs.language == LANG_PT && d->trivia_pt_off) ? c3_dstr(d, d->trivia_pt_off) : c3_dstr(d, d->trivia_en_off)) : "";
+        if (hk[0]) {
+            cy += draw_role_wrapped(g_fb, 20, cy, content_w, 0, hk, P->text, TYPE_BODY, clip_y0, clip_y1);
+            cy += 10;
+        }
+        char sc_b[96];
+        if (find_verified_score_badge(d, sc_b, sizeof(sc_b))) {
+            if (cy + 26 > clip_y0 && cy < clip_y1) {
+                int sw = typo_measure(TYPE_META, sc_b) + 22;
+                fill_rounded(g_fb, 20, cy, sw, 24, 6, P->raised, 255);
+                draw_role_text(g_fb, 30, cy + 3, sw - 16, sc_b, P->positive, TYPE_META);
+                hit_add(20, cy, sw, 24, HIT_DET_TAB, 3, 0);
+            }
+            cy += 32;
+        }
+        if (d && d->gallery_cnt > 0) {
+            int show_n = d->gallery_cnt > 3 ? 3 : (int)d->gallery_cnt;
+            int gw = (content_w - (show_n - 1) * 10) / show_n;
+            int gh = 92;
+            if (cy + gh > clip_y0 && cy < clip_y1) {
+                for (int k = 0; k < show_n; k++) {
+                    int gx = 20 + k * (gw + 10);
+                    const char *gp = c3_dstr(d, d->gallery[k].thumb_r565_off);
+                    if (!gp[0]) gp = c3_dstr(d, d->gallery[k].path_off);
+                    draw_path_art(g_fb, P, gp, RES_VAR_CARD, gx, cy, gw, gh, 1);
+                    hit_add(gx, cy, gw, gh, HIT_DET_GALLERY_IMG, k, 0);
+                }
+            }
+            cy += gh + 12;
+        }
+        if (tr[0]) {
+            cy += draw_section_hdr_vp(g_fb, P, 20, cy, content_w, T(STR_DID_YOU_KNOW), P->accent, 60, clip_y0, clip_y1);
+            cy += draw_role_wrapped(g_fb, 20, cy, content_w, 0, tr, P->text2, TYPE_BODY, clip_y0, clip_y1);
+            cy += 10;
+        }
+        if (!hk[0] && !tr[0]) {
+            const char *msg = (g_prefs.language == LANG_PT)
+                ? "Ficha básica do acervo. Pesquisa editorial detalhada ainda pendente para este título."
+                : "Basic inventory record. Detailed editorial research is still pending for this title.";
+            cy += draw_role_wrapped(g_fb, 20, cy, content_w, 0, msg, P->text2, TYPE_BODY, clip_y0, clip_y1);
+            cy += 10;
+        }
+        /* Compact Technical Specs Strip */
+        if (d) {
+            char sp_line[220];
+            const char *pub = c3_dstr(d, d->pub_off);
+            const char *gen = c3_dstr(d, d->genre_off);
+            const char *ply = c3_dstr(d, d->players_off);
+            snprintf(sp_line, sizeof(sp_line), "%s%s%s%s%s",
+                     gen[0] ? gen : gm_plat_name(gi),
+                     pub[0] ? "  ·  " : "", pub,
+                     ply[0] ? "  ·  " : "", ply);
+            if (cy + 20 > clip_y0 && cy < clip_y1)
+                draw_role_text(g_fb, 20, cy, content_w, sp_line, P->text2, TYPE_META);
+            cy += 24;
+        }
+        int total_h = cy - start_y + 12;
+        g_details_max_px = (total_h > view_h) ? (total_h - view_h) : 0;
+        if (g_details_scroll_px > g_details_max_px) g_details_scroll_px = g_details_max_px;
+        draw_scrollbar(g_fb, P, C_W - 14, clip_y0, view_h, g_details_scroll_px, total_h, view_h);
+
+    } else if (g_st.sub_tab == 1) {
+        /* TAB 1: VIRTUALIZED TYPED-BLOCK HISTORY READER (ZERO 1023B cap, ZERO per-frame measuring!) */
+        int use_pt = (g_prefs.language == LANG_PT);
+        const Cdb3Block *blks = NULL;
+        uint16_t bcnt = 0;
+        int fallback_lang_notice = 0;
+        if (d) {
+            if (use_pt && d->blocks_pt_cnt > 0)      { blks = d->blocks_pt; bcnt = d->blocks_pt_cnt; }
+            else if (!use_pt && d->blocks_en_cnt > 0){ blks = d->blocks_en; bcnt = d->blocks_en_cnt; }
+            else if (d->blocks_en_cnt > 0)           { blks = d->blocks_en; bcnt = d->blocks_en_cnt; fallback_lang_notice = 1; }
+            else if (d->blocks_pt_cnt > 0)           { blks = d->blocks_pt; bcnt = d->blocks_pt_cnt; fallback_lang_notice = 1; }
+        }
+        if (d && blks && bcnt > 0) {
+            int top_off = clip_y0;
+            if (fallback_lang_notice) {
+                const char *fl = use_pt
+                    ? "Tradução em PT-BR pendente — exibindo texto original em inglês."
+                    : "English version pending — showing Portuguese text.";
+                draw_role_text(g_fb, 20, top_off, content_w, fl, P->warning, TYPE_BADGE);
+                top_off += 20;
+            }
+            uint64_t okey = ((uint64_t)(uint32_t)gi << 24) ^ ((uint64_t)(use_pt ? 1 : 0) << 20)
+                          ^ ((uint64_t)(large ? 1 : 0) << 19) ^ ((uint64_t)content_w << 4)
+                          ^ (uint64_t)g_cdb3.generation ^ 0x1000000000000000ULL;
+            layout_ensure_blocks(okey, d->raw_buf, d->raw_len, blks, bcnt, content_w);
+
+            /* If returning from Search or language toggle with an anchor, restore once! */
+            if (g_restore_anchor_pending) {
+                g_details_scroll_px = layout_restore_anchor(g_st.anchor_block_id, g_st.anchor_line_off);
+                g_restore_anchor_pending = 0;
+            }
+            int vh = clip_y1 - top_off;
+            g_details_max_px = (g_art_layout.total_height > vh) ? (g_art_layout.total_height - vh) : 0;
+            if (g_details_scroll_px > g_details_max_px) g_details_scroll_px = g_details_max_px;
+            if (g_details_scroll_px < 0) g_details_scroll_px = 0;
+
+            layout_draw_visible(g_fb, P, d->raw_buf, d->raw_len, 20, top_off, clip_y1, g_details_scroll_px);
+            draw_scrollbar(g_fb, P, C_W - 14, top_off, vh, g_details_scroll_px, g_art_layout.total_height, vh);
+        } else {
+            const char *nh = (g_prefs.language == LANG_PT)
+                ? "Ainda não há artigo histórico verificado para este jogo. Ele permanece acessível no Acervo e pronto para jogar."
+                : "No verified historical article yet for this game. It remains accessible in the Collection and ready to play.";
+            draw_role_wrapped(g_fb, 20, clip_y0 + 8, content_w, 4, nh, P->text2, TYPE_BODY, clip_y0, clip_y1);
+            g_details_max_px = 0;
+        }
+
+    } else if (g_st.sub_tab == 2) {
+        /* TAB 2: VERIFIED GALLERY (2x2 Grid + Honest Distinct Media States!) */
+        if (d && d->gallery_cnt > 0) {
+            int n = d->gallery_cnt > 4 ? 4 : (int)d->gallery_cnt;
+            int gap = 12, cw = (content_w - gap) / 2, ch = (view_h - gap) / 2;
+            if (g_st.scroll >= n) g_st.scroll = n - 1;
+            for (int k = 0; k < n; k++) {
+                int r = k / 2, c = k % 2;
+                int gx = 20 + c * (cw + gap), gy = clip_y0 + r * (ch + gap);
+                int foc = (body_foc && g_st.scroll == k);
+                draw_card(g_fb, P, gx, gy, cw, ch, 8, foc);
+                if (foc) draw_focus_ring(g_fb, P, gx, gy, cw, ch, 8, 0);
+                const char *gp = c3_dstr(d, d->gallery[k].thumb_r565_off);
+                if (!gp[0]) gp = c3_dstr(d, d->gallery[k].path_off);
+                draw_path_art(g_fb, P, gp, RES_VAR_CARD, gx + 6, gy + 6, cw - 12, ch - 34, 0);
+                const char *cap = (g_prefs.language == LANG_PT && d->gallery[k].cap_pt_off)
+                                ? c3_dstr(d, d->gallery[k].cap_pt_off) : c3_dstr(d, d->gallery[k].cap_en_off);
+                draw_role_text(g_fb, gx + 8, gy + ch - 24, cw - 16,
+                               cap[0] ? cap : gallery_kind_label(d->gallery[k].kind), P->text2, TYPE_BADGE);
+                hit_add(gx, gy, cw, ch, HIT_DET_GALLERY_IMG, k, 0);
+            }
+        } else {
+            int gs = gm_gal_state(gi);
+            const char *msg;
+            if (gs == GAL_ST_NONE_VERIFIED)
+                msg = g_prefs.language == LANG_PT ? "Pesquisado: nenhuma captura verificada desta edição foi encontrada."
+                                                  : "Researched: no verified screenshots were found for this edition.";
+            else if (gs == GAL_ST_FILE_MISSING)
+                msg = g_prefs.language == LANG_PT ? "Arquivos de galeria ausentes no cartão SD."
+                                                  : "Gallery image files are missing from the SD card.";
+            else
+                msg = g_prefs.language == LANG_PT ? "Galeria ainda não pesquisada para este título (capa preservada)."
+                                                  : "Gallery not yet researched for this title (cover preserved).";
+            draw_role_wrapped(g_fb, 20, clip_y0 + 10, content_w, 3, msg, P->text2, TYPE_BODY, clip_y0, clip_y1);
+        }
+        g_details_max_px = 0;
+
+    } else if (g_st.sub_tab == 3) {
+        /* TAB 3: HONEST ATTRIBUTED OPINIONS & VERIFIED SCORES (ZERO synthetic 2024!) */
+        int cy = clip_y0 - g_details_scroll_px;
+        int start_y = cy;
+        if (d && d->opinions_cnt > 0) {
+            for (uint16_t i = 0; i < d->opinions_cnt; i++) {
+                const Cdb3Opinion *op = &d->opinions[i];
+                const char *src  = c3_dstr(d, op->source_off);
+                const char *sc   = c3_dstr(d, op->score_off);
+                const char *ed   = c3_dstr(d, op->edition_off);
+                const char *loc  = c3_dstr(d, op->locator_off);
+                const char *txt  = (g_prefs.language == LANG_PT && op->pt_off) ? c3_dstr(d, op->pt_off) : c3_dstr(d, op->en_off);
+                char hdr[160];
+                if (op->year > 0 && sc[0])
+                    snprintf(hdr, sizeof(hdr), "%s · %s (%u) — %s", opinion_kind_label(op->kind), src, (unsigned)op->year, sc);
+                else if (sc[0])
+                    snprintf(hdr, sizeof(hdr), "%s · %s — %s", opinion_kind_label(op->kind), src, sc);
+                else if (op->year > 0)
+                    snprintf(hdr, sizeof(hdr), "%s · %s (%u)", opinion_kind_label(op->kind), src, (unsigned)op->year);
+                else
+                    snprintf(hdr, sizeof(hdr), "%s · %s", opinion_kind_label(op->kind), src);
+
+                if (cy + 20 > clip_y0 && cy < clip_y1)
+                    draw_role_text(g_fb, 20, cy, content_w, hdr, sc[0] ? P->positive : P->accent, TYPE_ACTION);
+                cy += 22;
+                if (txt[0]) {
+                    cy += draw_role_wrapped(g_fb, 20, cy, content_w, 0, txt, P->text, TYPE_BODY, clip_y0, clip_y1);
+                    cy += 4;
+                }
+                if (ed[0] || loc[0]) {
+                    char prov[180];
+                    snprintf(prov, sizeof(prov), "%s%s%s", ed, (ed[0] && loc[0]) ? " · " : "", loc);
+                    if (cy + 16 > clip_y0 && cy < clip_y1)
+                        draw_role_text(g_fb, 20, cy, content_w, prov, P->text2, TYPE_BADGE);
+                    cy += 20;
+                }
+                cy += 8;
+            }
+        } else {
+            const char *no_op = (g_prefs.language == LANG_PT)
+                ? "Ainda não há avaliações ou críticas com procedência verificada para esta edição. Ausência de dados não equivale a nota zero."
+                : "No verified reviews or ratings yet for this edition. Missing data does not mean a zero score.";
+            cy += draw_role_wrapped(g_fb, 20, cy + 6, content_w, 4, no_op, P->text2, TYPE_BODY, clip_y0, clip_y1);
+        }
+        int total_h = cy - start_y + 12;
+        g_details_max_px = (total_h > view_h) ? (total_h - view_h) : 0;
+        if (g_details_scroll_px > g_details_max_px) g_details_scroll_px = g_details_max_px;
+        draw_scrollbar(g_fb, P, C_W - 14, clip_y0, view_h, g_details_scroll_px, total_h, view_h);
+
+    } else if (g_st.sub_tab == 4) {
+        /* TAB 4: RELATED GAMES + DISCOVER SERIES JUMP */
+        int row_y = clip_y0;
+        int row_h = 54, gap = 8;
+        int vis = view_h / (row_h + gap);
+        if (vis < 1) vis = 1;
+        int rel_cnt = d ? (int)d->relations_cnt : 0;
+        int total_rows = rel_cnt + (ser_idx >= 0 ? 1 : 0);
+        if (g_st.scroll >= total_rows) g_st.scroll = total_rows > 0 ? total_rows - 1 : 0;
+        int first = (g_st.scroll >= vis) ? g_st.scroll - vis + 1 : 0;
+
+        for (int i = 0; i < vis && first + i < total_rows; i++) {
+            int row = first + i;
+            int ry = row_y + i * (row_h + gap);
+            int foc = (body_foc && g_st.scroll == row);
+            if (ser_idx >= 0 && row == 0) {
+                const SeriesBucket *sb = &g_series_list[ser_idx];
+                uint16_t bg  = (!P->is_hc && sb->theme) ? sb->theme->surface : P->raised;
+                uint16_t acc = (!P->is_hc && sb->theme) ? sb->theme->accent  : P->accent;
+                uint16_t fg  = (!P->is_hc && sb->theme) ? sb->theme->text    : P->text;
+                fill_rounded(g_fb, 20, ry, content_w, row_h, 10, bg, 255);
+                fill_rounded(g_fb, 20, ry, 6, row_h, 3, acc, 255);
+                if (foc) draw_focus_ring(g_fb, P, 20, ry, content_w, row_h, 10, 0);
+                char sl[96];
+                snprintf(sl, sizeof(sl), "%s: %s (%d)", T(STR_DISCOVER_SERIES),
+                         sb->theme ? (g_prefs.language == LANG_PT ? sb->theme->name_pt : sb->theme->name_en) : sb->name,
+                         sb->total_matching);
+                draw_role_text(g_fb, 36, ry + 15, content_w - 48, sl, fg, TYPE_ACTION);
+                hit_add(20, ry, content_w, row_h, HIT_DET_SERIES, ser_idx, 0);
+            } else if (d) {
+                int r = row - (ser_idx >= 0 ? 1 : 0);
+                if (r < 0 || r >= rel_cnt) continue;
+                int tgi = (int)d->relations[r].target_idx;
+                if (tgi < 0 || tgi >= gm_count()) continue;
+                draw_card(g_fb, P, 20, ry, content_w, row_h, 8, foc);
+                if (foc) draw_focus_ring(g_fb, P, 20, ry, content_w, row_h, 8, 0);
+                draw_game_art(g_fb, P, tgi, RES_VAR_THUMB, 28, ry + 6, 42, row_h - 12, 1);
+                draw_role_text(g_fb, 80, ry + 7, content_w - 96, gm_title(tgi), P->text, TYPE_ACTION);
+                const char *rs = (g_prefs.language == LANG_PT && d->relations[r].reason_pt_off)
+                               ? c3_dstr(d, d->relations[r].reason_pt_off) : c3_dstr(d, d->relations[r].reason_en_off);
+                draw_role_text(g_fb, 80, ry + 28, content_w - 96, rs[0] ? rs : gm_plat_name(tgi), P->text2, TYPE_META);
+                hit_add(20, ry, content_w, row_h, HIT_DET_REL_ROW, tgi, 0);
+            }
+        }
+        if (total_rows == 0) {
+            draw_role_text(g_fb, 20, clip_y0 + 10, content_w,
+                           g_prefs.language == LANG_PT ? "Nenhuma relação verificada cadastrada ainda." : "No verified related titles yet.",
+                           P->text2, TYPE_BODY);
+        }
+        g_details_max_px = 0;
+
+    } else {
+        /* TAB 5: MAIS — Personal Status, 5-Star Rating & Edition Switcher */
+        const char *st_names[4] = { T(STR_STATUS_NONE), T(STR_WANT_TO_PLAY), T(STR_PLAYING), T(STR_FINISHED) };
+        int st = gm_status(gi);
+        int stars = je ? je->stars : 0;
+        const char *rows_lbl[3] = {
+            g_prefs.language == LANG_PT ? "Status pessoal" : "Personal status",
+            g_prefs.language == LANG_PT ? "Sua avaliação" : "Your rating",
+            g_prefs.language == LANG_PT ? "Edição ativa" : "Active edition"
+        };
+        char vals[3][80];
+        snprintf(vals[0], sizeof(vals[0]), "%s", st_names[st % 4]);
+        snprintf(vals[1], sizeof(vals[1]), "%d / 5", stars);
+        snprintf(vals[2], sizeof(vals[2]), "%s", gm_active_edition(gi, d));
+
+        for (int i = 0; i < 3; i++) {
+            int ry = clip_y0 + i * 48;
+            int foc = (body_foc && g_st.scroll == i);
+            draw_card(g_fb, P, 20, ry, content_w, 42, 8, foc);
+            if (foc) draw_focus_ring(g_fb, P, 20, ry, content_w, 42, 8, 0);
+            draw_role_text(g_fb, 34, ry + 11, 240, rows_lbl[i], P->text, TYPE_ACTION);
+            int vw = typo_measure(TYPE_ACTION, vals[i]);
+            draw_role_text(g_fb, 20 + content_w - 14 - vw, ry + 11, vw + 4, vals[i], foc ? P->accent : P->text2, TYPE_ACTION);
+            hit_add(20, ry, content_w, 42, HIT_DET_MORE_ROW, i, 0);
+        }
+        g_details_max_px = 0;
+    }
+
+    /* Footer */
+    {
+        int fy = C_H - 32;
+        fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
+        fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
+        int fx = 14;
+        fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_CONFIRM));
+        fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Abas" : "Tabs");
+        fx = draw_action_hint(g_fb, P, fx, fy + 7, "D-Pad", T(STR_SCROLL_HINT));
+        draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
+    }
+}
+
+/* Full-Screen Non-Blocking Gallery Lightbox (Single 0.375 MiB slot!) */
+static void render_lightbox(const CuratorPalette *P) {
+    if (!g_lightbox_open || g_lightbox_gi < 0 || g_lightbox_gi >= gm_count()) return;
+    const Cdb3Dossier *d = cdb3_get_dossier(g_lightbox_gi);
+    if (!d || d->gallery_cnt == 0) { g_lightbox_open = 0; return; }
+    if (g_lightbox_idx < 0) g_lightbox_idx = 0;
+    if (g_lightbox_idx >= (int)d->gallery_cnt) g_lightbox_idx = (int)d->gallery_cnt - 1;
+
+    fill_rect(g_fb, 0, 0, C_W, C_H, RGB565(12, 16, 22));
+    hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
+
+    const Cdb3GalleryItem *im = &d->gallery[g_lightbox_idx];
+    const char *fp = c3_dstr(d, im->full_r565_off);
+    if (!fp[0]) fp = c3_dstr(d, im->path_off);
+    draw_path_art(g_fb, P, fp, RES_VAR_LIGHTBOX, 40, 44, 560, 344, 0);
+
+    /* Top bar: Title + Counter */
+    uint16_t hi = RGB565(112, 215, 199);
+    draw_role_text(g_fb, 18, 10, 440, gm_title(g_lightbox_gi), RGB565(242, 246, 250), TYPE_ACTION);
+    char cnt[32];
+    snprintf(cnt, sizeof(cnt), "%d / %d", g_lightbox_idx + 1, (int)d->gallery_cnt);
+    int cw = typo_measure(TYPE_ACTION, cnt);
+    draw_role_text(g_fb, C_W - 18 - cw, 10, cw + 4, cnt, hi, TYPE_ACTION);
+
+    /* Bottom caption & source provenance */
+    const char *cap = (g_prefs.language == LANG_PT && im->cap_pt_off) ? c3_dstr(d, im->cap_pt_off) : c3_dstr(d, im->cap_en_off);
+    const char *src = c3_dstr(d, im->source_off);
+    draw_role_text(g_fb, 20, 400, C_W - 40, cap[0] ? cap : gallery_kind_label(im->kind), RGB565(240, 244, 248), TYPE_BODY);
+    if (src[0]) draw_role_text(g_fb, 20, 424, C_W - 40, src, RGB565(168, 184, 200), TYPE_BADGE);
+
+    /* Left/Right tap arrows */
+    if (d->gallery_cnt > 1) {
+        fill_rounded(g_fb, 6, 200, 28, 48, 8, RGB565(28, 36, 48), 220);
+        draw_role_text(g_fb, 15, 213, 14, "<", hi, TYPE_SECTION);
+        hit_add(0, 160, 44, 128, HIT_LIGHTBOX_NAV, -1, 0);
+
+        fill_rounded(g_fb, C_W - 34, 200, 28, 48, 8, RGB565(28, 36, 48), 220);
+        draw_role_text(g_fb, C_W - 25, 213, 14, ">", hi, TYPE_SECTION);
+        hit_add(C_W - 44, 160, 44, 128, HIT_LIGHTBOX_NAV, 1, 0);
+    }
+
+    draw_role_text(g_fb, 20, 452, C_W - 40,
+                   g_prefs.language == LANG_PT ? "←/→ Trocar imagem  ·  B Fechar" : "←/→ Switch image  ·  B Close",
+                   hi, TYPE_META);
+}
+
+#endif /* CURATOR_V5_DETAILS_H */

@@ -281,7 +281,7 @@ static int draw_role_wrapped(uint16_t *fb, int x, int y, int max_w, int max_line
 }
 
 /* Clean text helper that ellipsizes gracefully without breaking UTF-8 accents */
-static void draw_text_ellipsized(uint16_t *fb, int x, int y, int max_w,
+static __attribute__((unused)) void draw_text_ellipsized(uint16_t *fb, int x, int y, int max_w,
                                  const char *text, uint16_t col, int scale) {
     if (!text || !*text || max_w < 12) return;
     font_set_render_scale(scale);
@@ -313,7 +313,7 @@ static void draw_text_ellipsized(uint16_t *fb, int x, int y, int max_w,
 
 /* Word-wrapped multiline reader (for Game Details stories & Museum exhibits!).
  * Returns total Y height consumed. Supports "||" paragraph breaks. */
-static int draw_wrapped_text(uint16_t *fb, int x, int y, int max_w, int max_lines,
+static __attribute__((unused)) int draw_wrapped_text(uint16_t *fb, int x, int y, int max_w, int max_lines,
                              int line_h, const char *text, uint16_t col, int scale) {
     if (!text || !*text || max_w < 40 || max_lines <= 0) return 0;
     font_set_render_scale(scale);
@@ -479,7 +479,7 @@ static void icon_star(uint16_t *fb, int x, int y, uint16_t col, int filled) {
     }
 }
 
-static void icon_check(uint16_t *fb, int x, int y, uint16_t col) {
+static __attribute__((unused)) void icon_check(uint16_t *fb, int x, int y, uint16_t col) {
     for (int i = 0; i < 4; i++) {
         put_px(fb, x + 2 + i, y + 6 + i, col);
         put_px(fb, x + 2 + i, y + 7 + i, col);
@@ -503,7 +503,7 @@ static void icon_search(uint16_t *fb, int x, int y, uint16_t col) {
     }
 }
 
-static void icon_lock(uint16_t *fb, int x, int y, uint16_t col) {
+static __attribute__((unused)) void icon_lock(uint16_t *fb, int x, int y, uint16_t col) {
     stroke_rounded(fb, x + 3, y + 1, 6, 6, 3, 1, col);
     fill_rounded(fb, x + 2, y + 6, 8, 6, 2, col, 255);
 }
@@ -533,7 +533,7 @@ static void draw_mini_br_flag(uint16_t *fb, int x, int y, int w, int h) {
 }
 
 /* Restrained geometric cartridge/console motif for Missing-Art fallbacks & Console headers */
-static void draw_platform_motif(uint16_t *fb, const CuratorPalette *P,
+static __attribute__((unused)) void draw_platform_motif(uint16_t *fb, const CuratorPalette *P,
                                 const char *plat, int x, int y, int w, int h) {
     uint16_t acc = platform_accent_color(plat, P->is_dark);
     fill_rounded(fb, x, y, w, h, 8, P->raised, 255);

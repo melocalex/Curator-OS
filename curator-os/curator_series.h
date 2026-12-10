@@ -590,7 +590,47 @@ static void draw_console_controller(uint16_t *fb, const CuratorPalette *P,
         fill_rect(fb, x + 29, y + 14, 3, 3, RGB565(72, 186, 108));  /* Y green */
         fill_rect(fb, x + 36, y + 14, 3, 3, RGB565(228, 68, 68));   /* A red */
         fill_rect(fb, x + 32, y + 18, 3, 3, RGB565(242, 198, 54));  /* B yellow */
-    } else if (strcasecmp(plat_id, "sega") == 0 || strcasecmp(plat_id, "md") == 0 || strcasecmp(plat_id, "32x") == 0) {
+    } else if (strcasecmp(plat_id, "nes") == 0) {
+        /* Iconic rectangular NES gray/black controller with bright red A/B buttons! */
+        uint16_t body = RGB565(214, 214, 218), dark = RGB565(48, 50, 56), red = RGB565(222, 46, 46);
+        fill_rounded(fb, x + 2, y + 6, 40, 20, 2, body, 255);
+        stroke_rounded(fb, x + 2, y + 6, 40, 20, 2, 1, RGB565(136, 138, 146));
+        fill_rect(fb, x + 4, y + 8, 36, 16, dark);
+        fill_rect(fb, x + 15, y + 8, 11, 4, RGB565(132, 134, 142));
+        fill_rect(fb, x + 15, y + 18, 11, 4, RGB565(168, 170, 178));
+        /* Black cross D-pad */
+        fill_rect(fb, x + 8, y + 11, 3, 9, RGB565(18, 20, 24));
+        fill_rect(fb, x + 5, y + 14, 9, 3, RGB565(18, 20, 24));
+        /* Start/Select rubber pills */
+        fill_rect(fb, x + 16, y + 19, 4, 2, RGB565(42, 44, 50));
+        fill_rect(fb, x + 21, y + 19, 4, 2, RGB565(42, 44, 50));
+        /* Bright red B & A buttons in white squares */
+        fill_rect(fb, x + 28, y + 14, 5, 5, body);
+        fill_rect(fb, x + 34, y + 14, 5, 5, body);
+        fill_rect(fb, x + 29, y + 15, 3, 3, red);
+        fill_rect(fb, x + 35, y + 15, 3, 3, red);
+    } else if (strcasecmp(plat_id, "32x") == 0) {
+        /* Iconic Sega 32X mushroom tower + yellow/red 32X accent bar */
+        uint16_t body = RGB565(30, 32, 40), hi = RGB565(228, 96, 38), ylw = RGB565(246, 202, 58);
+        fill_rounded(fb, x + 3, y + 5, 38, 22, 8, body, 255);
+        stroke_rounded(fb, x + 3, y + 5, 38, 22, 8, 1, RGB565(82, 86, 98));
+        fill_rect(fb, x + 10, y + 8, 24, 4, RGB565(16, 18, 22)); /* cart slot */
+        fill_rect(fb, x + 8, y + 15, 16, 3, hi);
+        fill_rect(fb, x + 25, y + 15, 11, 3, ylw);
+        fill_rect(fb, x + 10, y + 21, 24, 2, RGB565(112, 118, 134));
+    } else if (strcasecmp(plat_id, "ngpc") == 0) {
+        /* Iconic SNK Neo Geo Pocket Color horizontal handheld with clicky thumbstick */
+        uint16_t body = RGB565(46, 92, 164), bez = RGB565(30, 34, 42), scr = RGB565(132, 206, 232);
+        fill_rounded(fb, x + 1, y + 5, 42, 22, 7, body, 255);
+        fill_rounded(fb, x + 12, y + 7, 20, 16, 3, bez, 255);
+        fill_rect(fb, x + 14, y + 9, 16, 12, scr);
+        /* Clicky micro-switch thumbstick disc */
+        fill_rounded(fb, x + 4, y + 11, 7, 7, 3, RGB565(22, 24, 30), 255);
+        fill_rect(fb, x + 6, y + 13, 3, 3, RGB565(168, 174, 188));
+        /* A/B buttons */
+        fill_rect(fb, x + 34, y + 16, 3, 3, RGB565(232, 64, 64));
+        fill_rect(fb, x + 38, y + 13, 3, 3, RGB565(242, 202, 54));
+    } else if (strcasecmp(plat_id, "sega") == 0 || strcasecmp(plat_id, "md") == 0) {
         /* Iconic curved matte-black Mega Drive / Genesis 3-button controller */
         uint16_t body = RGB565(34, 36, 42), hi = RGB565(74, 80, 94), btn = RGB565(190, 56, 64);
         fill_rounded(fb, x + 1, y + 6, 42, 20, 10, body, 255);

@@ -1,0 +1,42 @@
+{
+  "generation": 1796921234,
+  "cdb3_disk_bytes": 11562471,
+  "cdb3_disk_mib": 11.03,
+  "resident_index_bytes": 837571,
+  "resident_index_mib": 0.799,
+  "total_canonical_games": 6125,
+  "available_on_sd": 6125,
+  "ptbr_editions": 355,
+  "validated_covers": 5867,
+  "r565_variants_baked": 12301,
+  "gallery_games_verified": 119,
+  "gallery_games_3plus": 17,
+  "gallery_dups_removed_by_ahash": 6,
+  "enrichment_tiers": {
+    "deep_dossier": 7,
+    "researched": 4652,
+    "basic_inventory": 1466
+  },
+  "opinions_games_verified": 26,
+  "orphan_opinion_ids": [],
+  "exhibitions_count": 25,
+  "collections_count": 9,
+  "classics_flagged": 192,
+  "masterpieces_flagged": 26,
+  "timeline_years_count": 34,
+  "undated_games_count": 1816,
+  "by_platform": {
+    "snes": 989,
+    "sega": 897,
+    "gba": 1598,
+    "gb": 1189,
+    "SMS": 323,
+    "gg": 273,
+    "nes": 761,
+    "32x": 32,
+    "ngpc": 40,
+    "ports": 23
+  },
+  "invariant_library_minus_museum": 0,
+  "invariant_library_minus_timeline_all": 0
+}

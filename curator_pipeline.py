@@ -103,6 +103,28 @@ LIBRETRO_DATS: dict[str, dict[str, str]] = {
         "genre": "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/genre/Sega%20-%20Game%20Gear.dat",
         "fran":  "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/franchise/Sega%20-%20Game%20Gear.dat",
     },
+    "nes": {
+        "dev":   "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/developer/Nintendo%20-%20Nintendo%20Entertainment%20System.dat",
+        "pub":   "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/publisher/Nintendo%20-%20Nintendo%20Entertainment%20System.dat",
+        "year":  "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/releaseyear/Nintendo%20-%20Nintendo%20Entertainment%20System.dat",
+        "genre": "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/genre/Nintendo%20-%20Nintendo%20Entertainment%20System.dat",
+        "fran":  "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/franchise/Nintendo%20-%20Nintendo%20Entertainment%20System.dat",
+        "users": "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/maxusers/Nintendo%20-%20Nintendo%20Entertainment%20System.dat",
+    },
+    "32x": {
+        "dev":   "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/developer/Sega%20-%2032X.dat",
+        "pub":   "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/publisher/Sega%20-%2032X.dat",
+        "year":  "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/releaseyear/Sega%20-%2032X.dat",
+        "genre": "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/genre/Sega%20-%2032X.dat",
+        "fran":  "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/franchise/Sega%20-%2032X.dat",
+    },
+    "ngpc": {
+        "dev":   "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/developer/SNK%20-%20Neo%20Geo%20Pocket%20Color.dat",
+        "pub":   "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/publisher/SNK%20-%20Neo%20Geo%20Pocket%20Color.dat",
+        "year":  "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/releaseyear/SNK%20-%20Neo%20Geo%20Pocket%20Color.dat",
+        "genre": "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/genre/SNK%20-%20Neo%20Geo%20Pocket%20Color.dat",
+        "fran":  "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/franchise/SNK%20-%20Neo%20Geo%20Pocket%20Color.dat",
+    },
 }
 
 GAME_SIGNALS = (

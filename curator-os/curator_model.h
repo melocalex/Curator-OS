@@ -1,0 +1,508 @@
+/*
+ * curator_model.h — Unified Compact Index Accessors, Non-Blocking Art Blitter,
+ * User State Persistence (with Legacy ID Migration) & Memory Instrumentation (Curator OS v5.0)
+ *
+ * Replaces the old 33.8 MiB resident `CuratorGame g_games[7200]` array with a 0.75 MiB
+ * on-demand CDB3 index + 0.50 MiB byte-budgeted dossier LRU + 1.50 MiB non-blocking .r565 art LRU!
+ */
+#ifndef CURATOR_MODEL_H
+#define CURATOR_MODEL_H
+
+#include <ctype.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+#include "curator_tokens.h"
+#include "curator_cdb3.h"
+#include "curator_res.h"
+
+#define MAX_PLATFORMS 10
+
+typedef struct {
+    const char *id;
+    const char *name_en;
+    const char *name_pt;
+    const char *maker;
+    int         year;
+    const char *core_so;
+    const char *summary_en;
+    const char *summary_pt;
+    const char *museum_id;
+} PlatformInfo;
+
+static const PlatformInfo g_platforms[MAX_PLATFORMS] = {
+    { "snes", "Super Nintendo", "Super Nintendo", "Nintendo", 1990, "snes9x2005_plus_libretro.so",
+      "16-bit summit of hand-crafted pixel art, Mode 7, and Sony SPC700 audio.",
+      "O auge 16-bit da pixel art feita à mão, do Mode 7 e do áudio SPC700 da Sony.", "ex_spc700_audio" },
+    { "sega", "Mega Drive / Genesis", "Mega Drive", "Sega", 1988, "picodrive_libretro.so",
+      "Arcade attitude at home, Motorola 68000 speed, and Tec Toy's Brazilian legacy.",
+      "Atitude arcade em casa, velocidade do 68000 e o legado da Tec Toy no Brasil.", "ex_16bit_wars" },
+    { "gba",  "Game Boy Advance", "Game Boy Advance", "Nintendo", 2001, "gpsp_libretro.so",
+      "A true 32-bit portable powerhouse with timeless RPGs and action adventures.",
+      "Um portátil de 32 bits com RPGs e aventuras de ação inesquecíveis.", "ex_portable_adventures" },
+    { "gb",   "Game Boy & Color", "Game Boy e Color", "Nintendo", 1989, "gambatte_libretro.so",
+      "Clever portable classics proving great design outlasts raw specs.",
+      "Clássicos portáteis provando que grande design supera especificações brutas.", "ex_portable_adventures" },
+    { "SMS",  "Master System", "Master System", "Sega / Tec Toy", 1985, "picodrive_libretro.so",
+      "Sega's 8-bit legend that thrived across Brazil for more than a decade.",
+      "A lenda de 8 bits da Sega que viveu por mais de uma década no Brasil.", "ex_tectoy_master" },
+    { "gg",   "Game Gear", "Game Gear", "Sega", 1990, "gearsystem_libretro.so",
+      "Sega's backlit color handheld bringing bright Master System arcade energy.",
+      "O portátil colorido e iluminado da Sega com energia de fliperama.", "ex_portable_adventures" },
+    { "nes",  "Nintendo (NES)", "Nintendinho (NES)", "Nintendo", 1983, "fceumm_libretro.so",
+      "The 8-bit legend that revived home gaming with Mario, Zelda, Metroid, and Castlevania.",
+      "A lenda de 8 bits que revolucionou os videogames com Mario, Zelda, Metroid e Castlevania.", "ex_nes_rebirth" },
+    { "32x",  "Sega 32X", "Sega 32X", "Sega", 1994, "picodrive_libretro.so",
+      "Sega's 32-bit Genesis expansion delivering bold arcade conversions and vibrant sprites.",
+      "A expansão de 32 bits do Mega Drive com conversões arcade ousadas e cores vibrantes.", "ex_16bit_wars" },
+    { "ngpc", "Neo Geo Pocket Color", "Neo Geo Pocket Color", "SNK", 1999, "race_libretro.so",
+      "SNK's beloved pocket fighter with its iconic clicky micro-switch thumbstick.",
+      "O cultuado portátil da SNK com sua alavanca micro-switch e clássicos de luta.", "ex_fighting_evolution" },
+    { "ports","Native Ports", "Portes Nativos", "Open Source", 2024, "",
+      "Native MIPS32 engines and homebrew apps compiled directly for this handheld.",
+      "Motores nativos MIPS32 e apps feitos sob medida para este portátil.", "" },
+};
+
+enum {
+    USTATUS_NONE     = 0,
+    USTATUS_WANT     = 1,
+    USTATUS_PLAYING  = 2,
+    USTATUS_FINISHED = 3
+};
+
+static int g_storage_ok = 1;
+
+static inline int gm_count(void) { return g_cdb3.loaded ? (int)g_cdb3.game_count : 0; }
+
+static inline const PlatformInfo *db_platform_info_idx(uint8_t pidx) {
+    return (pidx < MAX_PLATFORMS) ? &g_platforms[pidx] : &g_platforms[0];
+}
+static inline const PlatformInfo *db_platform_info(const char *plat) {
+    if (!plat) return &g_platforms[0];
+    for (int i = 0; i < MAX_PLATFORMS; i++)
+        if (strcasecmp(g_platforms[i].id, plat) == 0) return &g_platforms[i];
+    return &g_platforms[0];
+}
+static inline const char *db_platform_name(const char *plat) {
+    const PlatformInfo *pi = db_platform_info(plat);
+    return (g_prefs.language == LANG_PT) ? pi->name_pt : pi->name_en;
+}
+static inline const char *gm_plat_id(int gi) {
+    if (gi < 0 || gi >= gm_count()) return "snes";
+    return db_platform_info_idx(g_cdb3.games[gi].plat_idx)->id;
+}
+static inline const char *gm_plat_name(int gi) {
+    if (gi < 0 || gi >= gm_count()) return "";
+    const PlatformInfo *pi = db_platform_info_idx(g_cdb3.games[gi].plat_idx);
+    return (g_prefs.language == LANG_PT) ? pi->name_pt : pi->name_en;
+}
+
+/* O(1) Resident Index Field Accessors (ZERO disk I/O!) */
+static inline const char *gm_id(int gi)    { return (gi >= 0 && gi < gm_count()) ? c3_str(g_cdb3.games[gi].id_str) : ""; }
+static inline const char *gm_title(int gi) { return (gi >= 0 && gi < gm_count()) ? c3_str(g_cdb3.games[gi].title_str) : ""; }
+static inline const char *gm_sort(int gi)  { return (gi >= 0 && gi < gm_count()) ? c3_str(g_cdb3.games[gi].sort_str) : ""; }
+static inline int gm_year(int gi)          { return (gi >= 0 && gi < gm_count()) ? (int)g_cdb3.games[gi].year : 0; }
+static inline int gm_plat_idx(int gi)      { return (gi >= 0 && gi < gm_count()) ? (int)g_cdb3.games[gi].plat_idx : 0; }
+static inline uint8_t gm_flags(int gi)     { return (gi >= 0 && gi < gm_count()) ? g_cdb3.games[gi].flags : 0; }
+static inline int gm_avail(int gi)         { return (gm_flags(gi) & C3F_AVAIL) != 0; }
+static inline int gm_has_ptbr(int gi)      { return (gm_flags(gi) & C3F_HAS_PTBR) != 0; }
+static inline int gm_has_cover(int gi)     { return (gm_flags(gi) & C3F_HAS_COVER) != 0; }
+static inline int gm_is_2p(int gi)         { return (gm_flags(gi) & C3F_COUCH_2P) != 0; }
+static inline int gm_is_gem(int gi)        { return (gm_flags(gi) & C3F_GEM_PICK) != 0; }
+static inline int gm_is_classic(int gi)    { return (gm_flags(gi) & C3F_CLASSIC) != 0; }
+static inline int gm_is_masterpiece(int gi){ return (gm_flags(gi) & C3F_MASTERPIECE) != 0; }
+static inline int gm_gal_count(int gi)     { return (gi >= 0 && gi < gm_count()) ? (int)g_cdb3.games[gi].gal_count : 0; }
+static inline int gm_gal_state(int gi)     { return (gi >= 0 && gi < gm_count()) ? (int)g_cdb3.games[gi].gal_state : 0; }
+static inline int gm_enrich_tier(int gi)   { return (gi >= 0 && gi < gm_count()) ? (int)g_cdb3.games[gi].enrich_tier : 0; }
+static inline const char *gm_series(int gi){ return (gi >= 0 && gi < gm_count()) ? c3_series_name(g_cdb3.games[gi].series_id) : ""; }
+static inline const char *gm_genre(int gi) { return (gi >= 0 && gi < gm_count()) ? c3_genre_name(g_cdb3.games[gi].genre_id) : ""; }
+static inline const char *gm_dev(int gi)   { return (gi >= 0 && gi < gm_count()) ? c3_dev_name(g_cdb3.games[gi].dev_id) : ""; }
+
+/* User State Flags packed cleanly in user_flags byte */
+static inline int gm_fav(int gi)           { return (gi >= 0 && gi < gm_count()) ? ((g_cdb3.games[gi].user_flags & 1u) != 0) : 0; }
+static inline int gm_status(int gi)        { return (gi >= 0 && gi < gm_count()) ? (int)((g_cdb3.games[gi].user_flags >> 1) & 3u) : 0; }
+static inline int gm_prefer_orig(int gi)   { return (gi >= 0 && gi < gm_count()) ? ((g_cdb3.games[gi].user_flags & 8u) != 0) : 0; }
+static inline int gm_has_savestate(int gi) { return (gi >= 0 && gi < gm_count()) ? ((g_cdb3.games[gi].user_flags & 16u) != 0) : 0; }
+static inline uint32_t gm_recent_rank(int gi) { return (gi >= 0 && gi < gm_count()) ? g_cdb3.games[gi].recent_rank : 0; }
+static inline uint32_t gm_playtime(int gi)    { return (gi >= 0 && gi < gm_count()) ? g_cdb3.games[gi].playtime_sec : 0; }
+
+static inline void gm_set_fav(int gi, int v) {
+    if (gi < 0 || gi >= gm_count()) return;
+    if (v) g_cdb3.games[gi].user_flags |= 1u;
+    else   g_cdb3.games[gi].user_flags &= (uint8_t)~1u;
+}
+static inline void gm_set_status(int gi, int st) {
+    if (gi < 0 || gi >= gm_count()) return;
+    g_cdb3.games[gi].user_flags = (uint8_t)((g_cdb3.games[gi].user_flags & ~(3u << 1)) | (((uint8_t)(st & 3)) << 1));
+}
+static inline void gm_set_prefer_orig(int gi, int v) {
+    if (gi < 0 || gi >= gm_count()) return;
+    if (v) g_cdb3.games[gi].user_flags |= 8u;
+    else   g_cdb3.games[gi].user_flags &= (uint8_t)~8u;
+}
+static inline void gm_set_savestate(int gi, int v) {
+    if (gi < 0 || gi >= gm_count()) return;
+    if (v) g_cdb3.games[gi].user_flags |= 16u;
+    else   g_cdb3.games[gi].user_flags &= (uint8_t)~16u;
+}
+
+/* Deterministic Pre-Baked .r565 Paths (O(1), ZERO dossier read required for list/grid browsing!) */
+static void gm_safe_id(int gi, char *out, size_t sz) {
+    const char *id = gm_id(gi);
+    size_t j = 0;
+    for (size_t i = 0; id[i] && j + 1 < sz && j < 64; i++) {
+        unsigned char c = (unsigned char)id[i];
+        out[j++] = (isalnum(c) || c == '_' || c == '.' || c == '-') ? (char)c : '_';
+    }
+    out[j] = '\0';
+}
+
+static void gm_art_path(int gi, uint8_t variant, char *out, size_t sz) {
+    out[0] = '\0';
+    if (gi < 0 || gi >= gm_count()) return;
+    if (variant != RES_VAR_HERO && !gm_has_cover(gi)) return;
+    char sid[68];
+    gm_safe_id(gi, sid, sizeof(sid));
+    if (!sid[0]) return;
+    const char *sub = (variant == RES_VAR_THUMB) ? "thumb"
+                    : (variant == RES_VAR_HERO)  ? "hero"
+                    : "card";
+    snprintf(out, sz, "/mnt/sdcard/frogui/curator/r565/%s/%s.r565", sub, sid);
+}
+
+/* Active ROM path & edition label (from lazy dossier) */
+static const char *gm_active_rom_path(int gi, const Cdb3Dossier *d) {
+    if (!d || !gm_avail(gi)) return "";
+    const char *pt = c3_dstr(d, d->ptbr_path_off);
+    const char *og = c3_dstr(d, d->orig_path_off);
+    if (gm_has_ptbr(gi) && !gm_prefer_orig(gi) && pt[0]) return pt;
+    return og[0] ? og : pt;
+}
+static const char *gm_active_edition(int gi, const Cdb3Dossier *d) {
+    if (d) {
+        const char *pt = c3_dstr(d, d->ed_ptbr_off);
+        const char *og = c3_dstr(d, d->ed_orig_off);
+        if (gm_has_ptbr(gi) && !gm_prefer_orig(gi) && pt[0]) return pt;
+        if (og[0]) return og;
+    }
+    return (gm_has_ptbr(gi) && !gm_prefer_orig(gi)) ? "Português (Brasil)" : "Original";
+}
+
+/* Accent-folding ASCII helper for forgiving search */
+static void fold_str_ascii(const char *src, char *dst, size_t dst_sz) {
+    size_t o = 0;
+    const unsigned char *s = (const unsigned char *)src;
+    while (*s && o + 1 < dst_sz) {
+        unsigned char c = *s;
+        if (c < 0x80) {
+            dst[o++] = (char)tolower(c);
+            s++;
+        } else if (c == 0xC3 && s[1]) {
+            unsigned char n = s[1];
+            char r = ' ';
+            if      ((n >= 0x80 && n <= 0x85) || (n >= 0xA0 && n <= 0xA5)) r = 'a';
+            else if (n == 0x87 || n == 0xA7)                                r = 'c';
+            else if ((n >= 0x88 && n <= 0x8B) || (n >= 0xA8 && n <= 0xAB)) r = 'e';
+            else if ((n >= 0x8C && n <= 0x8F) || (n >= 0xAC && n <= 0xAF)) r = 'i';
+            else if (n == 0x91 || n == 0xB1)                                r = 'n';
+            else if ((n >= 0x92 && n <= 0x96) || (n >= 0xB2 && n <= 0xB6)) r = 'o';
+            else if ((n >= 0x99 && n <= 0x9C) || (n >= 0xB9 && n <= 0xBC)) r = 'u';
+            dst[o++] = r;
+            s += 2;
+        } else {
+            s++;
+        }
+    }
+    dst[o] = '\0';
+}
+
+/* Search across full 6,125+ resident index (Title, Sort Title, Series, Developer, Genre — ZERO disk I/O!) */
+static int gm_matches_query(int gi, const char *folded_q) {
+    if (!folded_q || !*folded_q) return 1;
+    char buf[160];
+    if (strstr(gm_sort(gi), folded_q)) return 1;
+    fold_str_ascii(gm_title(gi), buf, sizeof(buf));
+    if (strstr(buf, folded_q)) return 1;
+    const char *ser = gm_series(gi);
+    if (ser[0]) { fold_str_ascii(ser, buf, sizeof(buf)); if (strstr(buf, folded_q)) return 1; }
+    const char *dev = gm_dev(gi);
+    if (dev[0]) { fold_str_ascii(dev, buf, sizeof(buf)); if (strstr(buf, folded_q)) return 1; }
+    const char *gen = gm_genre(gi);
+    if (gen[0]) { fold_str_ascii(gen, buf, sizeof(buf)); if (strstr(buf, folded_q)) return 1; }
+    return 0;
+}
+
+/* ---- User Status Persistence (Atomic Write + Legacy ID Migration!) ---- */
+static void db_save_user_status(void) {
+    char tmp[512], dst[512];
+    snprintf(dst, sizeof(dst), "%s/frogui/curator/user_status.tsv", SD_ROOT);
+    snprintf(tmp, sizeof(tmp), "%s.tmp", dst);
+    FILE *f = fopen(tmp, "w");
+    if (!f) return;
+    fprintf(f, "id\tfavorite\tstatus\tprefer_orig\trecent_rank\tplaytime_sec\n");
+    int n = gm_count();
+    for (int i = 0; i < n; i++) {
+        if (gm_fav(i) || gm_status(i) != USTATUS_NONE || gm_prefer_orig(i) ||
+            gm_recent_rank(i) > 0 || gm_playtime(i) > 0) {
+            fprintf(f, "%s\t%d\t%d\t%d\t%u\t%u\n",
+                    gm_id(i), gm_fav(i), gm_status(i), gm_prefer_orig(i),
+                    gm_recent_rank(i), gm_playtime(i));
+        }
+    }
+    fflush(f);
+    fsync(fileno(f));
+    fclose(f);
+    rename(tmp, dst);
+}
+
+static void db_load_user_status(void) {
+    char p[512];
+    snprintf(p, sizeof(p), "%s/frogui/curator/user_status.tsv", SD_ROOT);
+    FILE *f = fopen(p, "r");
+    if (f) {
+        char line[512];
+        if (fgets(line, sizeof(line), f)) {
+            while (fgets(line, sizeof(line), f)) {
+                char id[64] = "";
+                int fav = 0, st = 0, po = 0;
+                unsigned rr = 0, pt = 0;
+                if (sscanf(line, "%63[^\t]\t%d\t%d\t%d\t%u\t%u", id, &fav, &st, &po, &rr, &pt) >= 2) {
+                    int idx = cdb3_find_id(id); /* automatically resolves legacy migrated IDs! */
+                    if (idx >= 0) {
+                        gm_set_fav(idx, fav);
+                        gm_set_status(idx, st);
+                        gm_set_prefer_orig(idx, po);
+                        g_cdb3.games[idx].recent_rank = rr;
+                        g_cdb3.games[idx].playtime_sec = pt;
+                    }
+                }
+            }
+        }
+        fclose(f);
+    }
+
+    /* Also seed from stock TreeFrogUI /mnt/sdcard/frogui/recents.txt if present */
+    char rp[512];
+    snprintf(rp, sizeof(rp), "%s/frogui/recents.txt", SD_ROOT);
+    FILE *rf = fopen(rp, "r");
+    if (rf) {
+        char line[512];
+        uint32_t rank = 1;
+        while (fgets(line, sizeof(line), rf) && rank <= 16) {
+            size_t l = strlen(line);
+            while (l > 0 && (line[l - 1] == '\n' || line[l - 1] == '\r')) line[--l] = '\0';
+            if (!l) continue;
+            const char *slash = strrchr(line, '/');
+            const char *fn = slash ? slash + 1 : line;
+            char clean[128];
+            strncpy(clean, fn, sizeof(clean) - 1); clean[sizeof(clean) - 1] = '\0';
+            char *dot = strrchr(clean, '.'); if (dot) *dot = '\0';
+            char *par = strchr(clean, '('); if (par) *par = '\0';
+            char folded[128]; fold_str_ascii(clean, folded, sizeof(folded));
+            while (strlen(folded) > 0 && folded[strlen(folded) - 1] == ' ') folded[strlen(folded) - 1] = '\0';
+            if (strlen(folded) >= 3) {
+                int n = gm_count();
+                for (int i = 0; i < n; i++) {
+                    if (gm_avail(i) && strstr(gm_sort(i), folded)) {
+                        if (g_cdb3.games[i].recent_rank == 0) g_cdb3.games[i].recent_rank = rank;
+                        break;
+                    }
+                }
+            }
+            rank++;
+        }
+        fclose(rf);
+    }
+}
+
+/* ---- Non-Blocking Art Blitting Helpers (ZERO I/O inside render_*()!) ---- */
+static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResImgSlot *slot,
+                               int x, int y, int w, int h, int with_shadow) {
+    if (!slot || !slot->pixels || slot->w == 0 || slot->h == 0 || w <= 2 || h <= 2) return;
+    int dw = w, dh = (w * (int)slot->h) / (int)slot->w;
+    if (dh > h) { dh = h; dw = (h * (int)slot->w) / (int)slot->h; }
+    if (dw < 1) dw = 1;
+    if (dh < 1) dh = 1;
+    int ox = x + (w - dw) / 2;
+    int oy = y + (h - dh) / 2;
+    if (with_shadow && !P->is_hc)
+        fill_rounded(fb, ox + 2, oy + 3, dw, dh, 4, P->shadow, 70);
+    for (int py = 0; py < dh; py++) {
+        int dy = oy + py;
+        if (dy < 0 || dy >= C_H) continue;
+        int sy = (py * (int)slot->h) / dh;
+        for (int px = 0; px < dw; px++) {
+            int dx = ox + px;
+            if (dx < 0 || dx >= C_W) continue;
+            int sx = (px * (int)slot->w) / dw;
+            fb[dy * C_W + dx] = slot->pixels[sy * slot->w + sx];
+        }
+    }
+    stroke_rounded(fb, ox, oy, dw, dh, 3, 1, P->is_hc ? P->border : P->separator);
+}
+
+/* Draw game cover art non-blockingly using pre-baked .r565 (thumb or card)! */
+static void draw_game_art(uint16_t *fb, const CuratorPalette *P, int gi, uint8_t variant,
+                          int x, int y, int w, int h, int compact) {
+    char pbuf[160];
+    gm_art_path(gi, variant, pbuf, sizeof(pbuf));
+    const ResImgSlot *slot = NULL;
+    int st = pbuf[0] ? res_art_query(pbuf, variant, compact ? 1 : 0, &slot) : RES_ST_MISSING;
+    if (st == RES_ST_READY && slot) {
+        res_blit_contained(fb, P, slot, x, y, w, h, !compact);
+        return;
+    }
+    /* Calm non-jumping placeholder */
+    uint16_t acc = platform_accent_color(gm_plat_id(gi), P->is_dark);
+    if (compact) {
+        fill_rounded(fb, x, y, w, h, 5, P->raised, 255);
+        if (st == RES_ST_MISSING) {
+            fill_rounded(fb, x + 3, y + h - 5, w - 6, 2, 1, acc, 160);
+        }
+        return;
+    }
+    fill_rounded(fb, x, y, w, h, 8, P->raised, 255);
+    fill_rounded(fb, x + 8, y + 8, w - 16, 4, 2, acc, 255);
+    if (w >= 72 && h >= 64) {
+        draw_role_wrapped(fb, x + 8, y + 18, w - 16, 3, gm_title(gi), P->text2, TYPE_BADGE, y + 14, y + h - 18);
+        draw_role_text(fb, x + 8, y + h - 18, w - 16, gm_plat_name(gi), P->disabled, TYPE_BADGE);
+    }
+}
+
+/* Draw arbitrary image path non-blockingly (gallery thumb, lightbox, or hero!) */
+static int draw_path_art(uint16_t *fb, const CuratorPalette *P, const char *path,
+                         uint8_t variant, int x, int y, int w, int h, int with_shadow) {
+    const ResImgSlot *slot = NULL;
+    int st = (path && *path) ? res_art_query(path, variant, 0, &slot) : RES_ST_MISSING;
+    if (st == RES_ST_READY && slot) {
+        res_blit_contained(fb, P, slot, x, y, w, h, with_shadow);
+        return RES_ST_READY;
+    }
+    fill_rounded(fb, x, y, w, h, 8, P->raised, 255);
+    return st;
+}
+
+/* Draw full-bleed atmospheric hero banner with bottom gradient scrim (ZERO I/O in render!) */
+static int draw_game_hero_banner(uint16_t *fb, const CuratorPalette *P, int gi, int y0, int h) {
+    if (P->is_hc || g_prefs.static_bg) return 0;
+    char hpath[160];
+    gm_art_path(gi, RES_VAR_HERO, hpath, sizeof(hpath));
+    const ResImgSlot *slot = NULL;
+    if (!hpath[0] || res_art_query(hpath, RES_VAR_HERO, 0, &slot) != RES_ST_READY || !slot || !slot->pixels)
+        return 0;
+
+    for (int py = 0; py < h; py++) {
+        int dy = y0 + py;
+        if (dy < 0 || dy >= C_H) continue;
+        int sy = (py * (int)slot->h) / h;
+        uint8_t fade = 0;
+        if (py > h / 3) {
+            int t = ((py - h / 3) * 255) / (h - h / 3);
+            if (t > 255) t = 255;
+            fade = (uint8_t)((t * t) / 255);
+        }
+        for (int px = 0; px < C_W; px++) {
+            int sx = (px * (int)slot->w) / C_W;
+            uint16_t src = slot->pixels[sy * slot->w + sx];
+            fb[dy * C_W + px] = fade ? blend565(src, P->canvas, fade) : src;
+        }
+    }
+    return 1;
+}
+
+/* ---- Dynamic Personal Journal (stars & notes — ZERO fixed MAX_JOURNAL cap, migration-safe!) ---- */
+typedef struct {
+    char    game_id[64];
+    uint8_t stars;      /* 0..5 */
+    uint8_t completed;
+    char    note[160];
+} JournalEntry;
+
+static JournalEntry *g_journal = NULL;
+static int           g_journal_count = 0;
+static int           g_journal_cap   = 0;
+
+static JournalEntry *journal_get(const char *game_id, int create) {
+    if (!game_id || !*game_id) return NULL;
+    for (int i = 0; i < g_journal_count; i++) {
+        if (strcmp(g_journal[i].game_id, game_id) == 0) return &g_journal[i];
+    }
+    if (!create) return NULL;
+    if (g_journal_count >= g_journal_cap) {
+        int ncap = g_journal_cap ? g_journal_cap * 2 : 32;
+        JournalEntry *nj = (JournalEntry *)realloc(g_journal, (size_t)ncap * sizeof(JournalEntry));
+        if (!nj) return NULL;
+        g_journal = nj;
+        g_journal_cap = ncap;
+    }
+    JournalEntry *e = &g_journal[g_journal_count++];
+    memset(e, 0, sizeof(*e));
+    strncpy(e->game_id, game_id, sizeof(e->game_id) - 1);
+    return e;
+}
+
+static void journal_load(const char *sd_root) {
+    g_journal_count = 0;
+    char p[512];
+    snprintf(p, sizeof(p), "%s/frogui/curator/journal.tsv", sd_root);
+    FILE *f = fopen(p, "r");
+    if (!f) return;
+    char line[512];
+    if (fgets(line, sizeof(line), f)) {
+        while (fgets(line, sizeof(line), f)) {
+            char id[64] = "", note[160] = "";
+            int st = 0, comp = 0;
+            if (sscanf(line, "%63[^\t]\t%d\t%d\t%159[^\r\n]", id, &st, &comp, note) >= 2) {
+                /* Resolve migrated legacy IDs cleanly so zero journal ratings are lost! */
+                int gi = cdb3_find_id(id);
+                const char *cid = (gi >= 0) ? gm_id(gi) : id;
+                JournalEntry *e = journal_get(cid, 1);
+                if (e) {
+                    e->stars = (uint8_t)(st < 0 ? 0 : (st > 5 ? 5 : st));
+                    e->completed = (uint8_t)(comp ? 1 : 0);
+                    strncpy(e->note, note, sizeof(e->note) - 1);
+                }
+            }
+        }
+    }
+    fclose(f);
+}
+
+static void journal_save(const char *sd_root) {
+    char tmp[512], dst[512];
+    snprintf(dst, sizeof(dst), "%s/frogui/curator/journal.tsv", sd_root);
+    snprintf(tmp, sizeof(tmp), "%s.tmp", dst);
+    FILE *f = fopen(tmp, "w");
+    if (!f) return;
+    fprintf(f, "id\tstars\tcompleted\tnote\n");
+    for (int i = 0; i < g_journal_count; i++) {
+        const JournalEntry *e = &g_journal[i];
+        if (e->stars || e->completed || e->note[0])
+            fprintf(f, "%s\t%u\t%u\t%s\n", e->game_id, (unsigned)e->stars, (unsigned)e->completed, e->note);
+    }
+    fflush(f);
+    fsync(fileno(f));
+    fclose(f);
+    rename(tmp, dst);
+}
+
+static void journal_free(void) {
+    free(g_journal);
+    g_journal = NULL;
+    g_journal_count = g_journal_cap = 0;
+}
+
+/* Load CDB3 store + user state (NO legacy giant 33 MiB array!) */
+static void db_load_all(void) {
+    char p[512];
+    snprintf(p, sizeof(p), "%s/frogui/curator/curator_store.cdb3", SD_ROOT);
+    if (!cdb3_open(p)) {
+        g_storage_ok = 0;
+        return;
+    }
+    g_storage_ok = 1;
+    db_load_user_status();
+}
+
+#endif /* CURATOR_MODEL_H */

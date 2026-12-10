@@ -40,6 +40,9 @@ LIBRETRO_REPOS: dict[str, list[str]] = {
     "gb":   ["Nintendo_-_Game_Boy_Color", "Nintendo_-_Game_Boy"],
     "SMS":  ["Sega_-_Master_System_-_Mark_III"],
     "gg":   ["Sega_-_Game_Gear"],
+    "nes":  ["Nintendo_-_Nintendo_Entertainment_System"],
+    "32x":  ["Sega_-_32X"],
+    "ngpc": ["SNK_-_Neo_Geo_Pocket_Color"],
 }
 
 STOP = {"the", "a", "an", "of", "and", "in", "on", "to", "for", "usa", "europe", "japan", "world", "en", "pt", "br", "rev", "v1", "beta", "proto", "fr", "de", "es", "it"}

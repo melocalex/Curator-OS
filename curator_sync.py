@@ -24,6 +24,9 @@ PLATFORMS = [
     ("gb",   "Game Boy & Color", "Game Boy e Color", "Nintendo", 1989, "gambatte_libretro.so"),
     ("SMS",  "Master System", "Master System", "Sega", 1985, "picodrive_libretro.so"),
     ("gg",   "Game Gear", "Game Gear", "Sega", 1990, "gearsystem_libretro.so"),
+    ("nes",  "Nintendo (NES)", "Nintendinho (NES)", "Nintendo", 1983, "fceumm_libretro.so"),
+    ("32x",  "Sega 32X", "Sega 32X", "Sega", 1994, "picodrive_libretro.so"),
+    ("ngpc", "Neo Geo Pocket Color", "Neo Geo Pocket Color", "SNK", 1999, "race_libretro.so"),
     ("ports","Native Ports", "Portes Nativos", "Open Source", 2024, ""),
 ]
 

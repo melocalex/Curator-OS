@@ -28,6 +28,8 @@
 *.pce
 *.a26
 *.ngc
+*.ngp
+*.32x
 *.wsc
 *.srm
 *.sav
@@ -41,12 +43,15 @@
 # Local caches, backups, build outputs, and downloaded runtime bundles
 backups/
 cache/
+gallery/
 work_ptbr/
 pobre-db/
 frogui-src/
 build/
 static/ejs-data/
 __pycache__/
+*.cdb3
+*.r565
 *.pyc
 *.pyo
 *.dylib

@@ -13,12 +13,12 @@
     "body_pt": "O RITUAL DE FIM DE SEMANA||Com cartuchos importados de Super Nintendo e Mega Drive custando caro no Brasil dos anos 90, as locadoras de bairro se tornaram as verdadeiras curadoras do gosto gamer brasileiro. Alugar na sexta depois da aula para devolver na segunda de manhã fazia cada hora valer ouro.||MULTIPLAYER DE SOFÁ E MEMÓRIA COLETIVA||Corridas de tela dividida e jogos cooperativos dominavam as prateleiras porque um único cartucho divertia a sala inteira em frente à TV de tubo. A trilha de Top Gear, os quebra-cabeças de Goof Troop e o lendário 'Allejo' de International Superstar Soccer nasceram nesses encontros.||CADERNOS DE SENHAS E REVISTAS||Como os saves na bateria quase sempre eram apagados pelo próximo cliente, os jogadores brasileiros criaram cadernos de passwords escritos à mão e colecionavam detonados nas revistas Ação Games e SuperGamePower.",
     "sources": "Ação Games (Ed. Abril, 1991–2001) · SuperGamePower (Nova Cultural, 1994–2001) · Livro '1983 + 1984' (Marcus Garrett)",
     "games": [
-      "top gear",
-      "goof troop",
-      "biker mice from mars",
-      "super mario kart",
-      "sunset riders",
-      "international superstar soccer"
+      "snes:top gear",
+      "snes:goof troop",
+      "snes:biker mice from mars",
+      "snes:super mario kart",
+      "snes:sunset riders",
+      "snes:international superstar soccer"
     ],
     "related": [
       "ex_couch_coop",
@@ -40,17 +40,45 @@
     "body_pt": "REPRESENTAÇÃO OFICIAL EM 1989||Ao lançar oficialmente o Master System no Brasil em setembro de 1989, a Tec Toy investiu em manuais em português, campanhas na TV aberta e assistência técnica nacional, consolidando a Sega como potência no país.||RPGS EM PORTUGUÊS E TURMA DA MÔNICA||Em 1991, a Tec Toy lançou Phantasy Star totalmente traduzido para o português — um marco histórico para os RPGs no país. Também licenciou os personagens de Mauricio de Sousa em Mônica no Castelo do Dragão (baseado em Wonder Boy in Monster Land) e O Resgate.||LONGEVIDADE ÚNICA NO MUNDO||Com adaptações exclusivas tardias como Street Fighter II' e Sonic Blast, o Master System permaneceu ativo comercialmente no Brasil por muito mais tempo do que na América do Norte ou no Japão.",
     "sources": "Revista Videogame nº 1–20 (1991–1993) · Entrevistas Stefano Arnhold (UOL Jogos / WarpZone) · Acervo Tec Toy",
     "games": [
-      "phantasy star",
-      "alex kidd in miracle world",
-      "sonic the hedgehog",
-      "wonder boy iii",
-      "castle of illusion",
-      "shinobi"
+      "SMS:phantasy star",
+      "SMS:alex kidd in miracle world",
+      "SMS:sonic the hedgehog",
+      "SMS:wonder boy iii",
+      "SMS:castle of illusion",
+      "SMS:shinobi"
     ],
     "related": [
       "ex_locadoras_brasil",
       "ex_16bit_wars",
       "ex_romhacking_br"
+    ]
+  },
+  {
+    "id": "ex_nes_rebirth",
+    "cat_en": "Hardware & History",
+    "cat_pt": "Hardware e História",
+    "era": "1983–1991",
+    "brazil_track": false,
+    "title_en": "8-Bit Rebirth: How the NES Rebuilt Home Video Games",
+    "title_pt": "Renascimento 8-Bit: Como o Nintendinho Reconstruiu os Videogames",
+    "hook_en": "After the 1983 crash, Nintendo's 8-bit machine invented modern scrolling level design, battery saves, and franchises still played today.",
+    "hook_pt": "Após a crise de 1983, o console de 8 bits da Nintendo inventou o design moderno de fases, o save por bateria e franquias que vivem até hoje.",
+    "body_en": "REBUILDING TRUST AFTER 1983||When the Famicom arrived in Japan in 1983 and crossed to North America as the Nintendo Entertainment System in 1985, retail buyers barely trusted home consoles. Nintendo answered with strict quality control, iconic D-pad precision, and cartridge mapper chips (MMC1, MMC3) that kept expanding what 8-bit hardware could render.||INVENTING MODERN GENRES||Within four years, NES cartridges wrote the rulebooks for modern gaming: Super Mario Bros. perfected kinetic scrolling platformers; The Legend of Zelda introduced open exploration and battery-backed saves; Metroid pioneered non-linear sci-fi backtracking; and Castlevania, Mega Man 2, and Contra defined precision action.||IN BRAZIL: THE CLONE ERA||Before official Playtronic distribution in 1993, Brazilian players experienced the 8-bit generation through Phantom System, Top Game, and Turbo Game clones—creating a generation fluent in both 60-pin Famicom and 72-pin NES cartridges.",
+    "body_pt": "RECONSTRUINDO A CONFIANÇA APÓS 1983||Quando o Famicom estreou no Japão em 1983 e chegou aos EUA como NES em 1985, as lojas mal confiavam em videogames domésticos. A Nintendo respondeu com controle rigoroso de qualidade, o D-pad preciso e chips mapeadores nos cartuchos (MMC1, MMC3) que expandiam continuamente o poder dos 8 bits.||INVENTANDO GÊNEROS MODERNOS||Em poucos anos, o Nintendinho escreveu as regras do videogame moderno: Super Mario Bros. aperfeiçoou a plataforma com rolagem suave; The Legend of Zelda trouxe exploração aberta com save por bateria; Metroid inaugurou o retorno não linear em mundos alienígenas; e Castlevania, Mega Man 2 e Contra definiram a ação de precisão.||NO BRASIL: A ERA DOS CLONES||Antes da distribuição oficial pela Playtronic em 1993, os jogadores brasileiros viveram os 8 bits por meio de consoles como Phantom System, Top Game e Turbo Game — formando uma geração apaixonada por cartuchos de 60 e 72 pinos.",
+    "sources": "Nintendo Power #1–#20 (1988–1991) · Game Over (David Sheff, 1993) · Revista Videogame (Ed. Sigla, 1991)",
+    "games": [
+      "nes:super mario bros.",
+      "nes:super mario bros. 3",
+      "nes:the legend of zelda",
+      "nes:metroid",
+      "nes:castlevania",
+      "nes:mega man 2",
+      "nes:contra"
+    ],
+    "related": [
+      "ex_locadoras_brasil",
+      "ex_metroidvania",
+      "ex_tectoy_master"
     ]
   },
   {
@@ -67,12 +95,12 @@
     "body_pt": "O MOLDE DE 1991||Street Fighter II: The World Warrior consolidou a gramática moderna dos jogos de luta: personagens de estilos opostos, comandos de meia-lua e os combos por cancelamento de animação — percebidos durante os testes por Noritaka Funamizu e mantidos no jogo final.||A CORRIDA DOS CONSOLES DOMÉSTICOS||A chegada de Street Fighter II ao SNES em 1992 e da Special Champion Edition ao Mega Drive em 1993 (impulsionando o controle de 6 botões) trouxe a rivalidade dos fliperamas diretamente para a sala de casa.||ESCOLAS DIFERENTES DE COMBATE||Mortal Kombat II apostou em fantasia sombria, atores digitalizados e Fatalities secretos, enquanto Killer Instinct e os títulos da SNK evoluíram para combos encadeados e barras especiais que ainda regem o gênero.",
     "sources": "Electronic Gaming Monthly #36 (1992) · Edge #15 · Polygon Oral History of Street Fighter II (2014)",
     "games": [
-      "street fighter ii turbo",
-      "super street fighter ii",
-      "mortal kombat ii",
-      "ultimate mortal kombat 3",
-      "killer instinct",
-      "street fighter alpha 2"
+      "snes:street fighter ii turbo",
+      "snes:super street fighter ii",
+      "snes:mortal kombat ii",
+      "snes:ultimate mortal kombat 3",
+      "snes:killer instinct",
+      "ngpc:snk vs. capcom"
     ],
     "related": [
       "ex_beatemups",
@@ -94,12 +122,12 @@
     "body_pt": "A AULA SILENCIOSA DE SUPER METROID (1994)||Dirigido por Yoshio Sakamoto, Super Metroid ensinou o jogador a dar wall-jump observando criaturas do planeta Zebes, sem longos tutoriais em texto. Cada novo equipamento transformava salas antigas em novas passagens.||PERFEIÇÃO PORTÁTIL NO GAME BOY ADVANCE||Após a fusão com elementos de RPG em Symphony of the Night, a equipe de Koji Igarashi aperfeiçoou a exploração de castelos no GBA com Circle of the Moon e Aria of Sorrow, cujo sistema de almas oferecia dezenas de estilos de combate.||O RETORNO DE SAMUS NO GBA||Metroid Fusion (2002) e Metroid: Zero Mission (2004) trouxeram ritmo tenso e controles impecáveis ao portátil, consolidando a fórmula que décadas depois inspiraria clássicos modernos como Hollow Knight.",
     "sources": "Nintendo Power #60 (1994) · Game Developer / Gamasutra Postmortem · Famitsu GBA Specials (2002–2004)",
     "games": [
-      "super metroid",
-      "metroid fusion",
-      "metroid zero mission",
-      "castlevania aria of sorrow",
-      "castlevania circle of the moon",
-      "shantae"
+      "nes:metroid",
+      "snes:super metroid",
+      "gba:metroid fusion",
+      "gba:metroid zero mission",
+      "gba:castlevania - aria of sorrow",
+      "gba:castlevania - circle of the moon"
     ],
     "related": [
       "ex_portable_adventures",
@@ -121,12 +149,12 @@
     "body_pt": "UMA PARCERIA HISTÓRICA COM A SONY||Antes de criar o PlayStation, o engenheiro Ken Kutaragi projetou na Sony o processador de áudio SPC700 do Super Nintendo: 8 canais digitais com eco por hardware capazes de reproduzir amostras reais de instrumentos.||CRIATIVIDADE DENTRO DE 64 KB||Toda a música — código, notas e instrumentos — precisava caber em apenas 64 KB de RAM de áudio. Compositores como David Wise (Donkey Kong Country), Nobuo Uematsu (Final Fantasy VI) e Yasunori Mitsuda (Chrono Trigger) usaram micro-loops e reverberação para criar trilhas orquestrais memoráveis.||CONTRASTE COM O FM DO MEGA DRIVE||Enquanto o chip YM2612 da Sega brilhava em graves fortes e batidas eletrônicas (Streets of Rage, Sonic), o SPC700 deu aos 16 bits um calor acústico inconfundível.",
     "sources": "Iwata Asks / Nintendo Developer Interviews · Red Bull Music Academy 'Diggin' in the Carts' (2014) · David Wise Interview (Nintendo Life)",
     "games": [
-      "chrono trigger",
-      "donkey kong country 2",
-      "final fantasy vi",
-      "super castlevania iv",
-      "streets of rage 2",
-      "top gear"
+      "snes:chrono trigger",
+      "snes:donkey kong country",
+      "snes:final fantasy iii",
+      "snes:super castlevania iv",
+      "snes:earthbound",
+      "snes:secret of mana"
     ],
     "related": [
       "ex_jrpg_golden",

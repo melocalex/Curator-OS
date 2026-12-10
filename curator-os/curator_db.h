@@ -17,12 +17,12 @@
 #include <unistd.h>
 #include "curator_tokens.h"
 
-#define MAX_GAMES       3200
+#define MAX_GAMES       7200
 #define MAX_COLLECTIONS 24
 #define MAX_COL_GAMES   32
 #define MAX_MUSEUM      24
 #define MAX_MUS_GAMES   12
-#define MAX_PLATFORMS   7
+#define MAX_PLATFORMS   10
 
 enum {
     USTATUS_NONE    = 0,
@@ -131,6 +131,15 @@ static const PlatformInfo g_platforms[MAX_PLATFORMS] = {
     { "gg",   "Game Gear", "Game Gear", "Sega", 1990, "gearsystem_libretro.so",
       "Sega's backlit color handheld bringing bright Master System arcade energy.",
       "O portátil colorido e iluminado da Sega com energia de fliperama.", "mus_portable_evolution" },
+    { "nes",  "Nintendo (NES)", "Nintendinho (NES)", "Nintendo", 1983, "fceumm_libretro.so",
+      "The 8-bit legend that revived home gaming with Mario, Zelda, Metroid, and Castlevania.",
+      "A lenda de 8 bits que revolucionou os videogames com Mario, Zelda, Metroid e Castlevania.", "mus_nes_birth" },
+    { "32x",  "Sega 32X", "Sega 32X", "Sega", 1994, "picodrive_libretro.so",
+      "Sega's 32-bit Genesis expansion delivering bold arcade conversions and vibrant sprites.",
+      "A expansão de 32 bits do Mega Drive com conversões arcade ousadas e cores vibrantes.", "mus_megadrive_history" },
+    { "ngpc", "Neo Geo Pocket Color", "Neo Geo Pocket Color", "SNK", 1999, "race_libretro.so",
+      "SNK's beloved pocket fighter with its iconic clicky micro-switch thumbstick.",
+      "O cultuado portátil da SNK com sua alavanca micro-switch e clássicos de luta.", "mus_portable_evolution" },
     { "ports","Native Ports", "Portes Nativos", "Open Source", 2024, "",
       "Native MIPS32 engines and homebrew apps compiled directly for this handheld.",
       "Motores nativos MIPS32 e apps feitos sob medida para este portátil.", "" },
