@@ -153,12 +153,30 @@ class RealFrogUISession:
         self.lib.retro_set_input_state(self._cbs[5])
         self.lib.retro_init()
         self.lib.retro_load_game(None)
+        self._click_fn = getattr(self.lib, "curator_handle_click", None)
+        if self._click_fn is not None:
+            self._click_fn.argtypes = [ctypes.c_int, ctypes.c_int]
+            self._click_fn.restype = ctypes.c_int
+
+    def handle_click(self, x: int, y: int) -> int:
+        if self._click_fn is not None:
+            return int(self._click_fn(ctypes.c_int(x), ctypes.c_int(y)))
+        return 0
 
     def reset(self) -> None:
         self.shutdown_requested = False
         self.lib.retro_deinit()
         self.lib.retro_init()
         self.lib.retro_load_game(None)
+        self._click_fn = getattr(self.lib, "curator_handle_click", None)
+        if self._click_fn is not None:
+            self._click_fn.argtypes = [ctypes.c_int, ctypes.c_int]
+            self._click_fn.restype = ctypes.c_int
+
+    def handle_click(self, x: int, y: int) -> int:
+        if self._click_fn is not None:
+            return int(self._click_fn(ctypes.c_int(x), ctypes.c_int(y)))
+        return 0
 
     def step_packet(self) -> bytes | None:
         self._pcm_buf.clear()
@@ -342,6 +360,8 @@ def run_ws_frogui_loop(sock: Any, sd_root: str) -> None:
     stop = threading.Event()
     btn_box = [0]
     reset_flag = [False]
+    click_queue: list[tuple[int, int]] = []
+    click_lock = threading.Lock()
 
     def _reader():
         try:
@@ -358,6 +378,14 @@ def run_ws_frogui_loop(sock: Any, sd_root: str) -> None:
                     txt = data.decode("utf-8", errors="ignore").strip()
                     if txt == "reset":
                         reset_flag[0] = True
+                    elif txt.startswith("click:"):
+                        try:
+                            xs, ys = txt[6:].split(",", 1)
+                            cx, cy = int(xs), int(ys)
+                            with click_lock:
+                                click_queue.append((cx, cy))
+                        except ValueError:
+                            pass
                     elif txt.startswith("btn:"):
                         try:
                             btn_box[0] = int(txt[4:])
@@ -382,6 +410,11 @@ def run_ws_frogui_loop(sock: Any, sd_root: str) -> None:
                     session.reset()
                     last_pkt = None
                 session.btn_mask = btn_box[0]
+                with click_lock:
+                    pending_clicks = list(click_queue)
+                    click_queue.clear()
+                for cx, cy in pending_clicks:
+                    session.handle_click(cx, cy)
                 pkt = session.step_packet()
                 if pkt is not None:
                     # Only send when framebuffer changes or first frame (saves CPU!)

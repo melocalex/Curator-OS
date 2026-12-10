@@ -37,7 +37,7 @@ static inline TypoSpec typo_spec(TypoRole role) {
         case TYPE_SECTION:    return (TypoSpec){ lg ? 22 : 19, 1, lg ? 26 : 23 };
         case TYPE_BODY:       return (TypoSpec){ lg ? 19 : 16, 0, lg ? 26 : 22 };
         case TYPE_ACTION:     return (TypoSpec){ lg ? 18 : 15, 1, lg ? 22 : 19 };
-        case TYPE_META:       return (TypoSpec){ lg ? 15 : 13, 0, lg ? 20 : 18 };
+        case TYPE_META:       return (TypoSpec){ lg ? 16 : 14, 0, lg ? 21 : 19 };
         case TYPE_BADGE:      return (TypoSpec){ lg ? 14 : 12, 1, lg ? 18 : 16 };
         default:              return (TypoSpec){ 16, 0, 22 };
     }

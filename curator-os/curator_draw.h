@@ -552,15 +552,22 @@ static void draw_platform_motif(uint16_t *fb, const CuratorPalette *P,
 /* Footer controller hint glyph pill + readable localized label */
 static int draw_action_hint(uint16_t *fb, const CuratorPalette *P,
                             int x, int y, const char *glyph, const char *label) {
-    font_set_render_scale(65);
-    int gw = font_measure_text(glyph) + 10;
+    typo_apply(TYPE_BADGE);
+    int gtw = font_measure_text(glyph);
+    int gw = gtw + 10;
     if (gw < 20) gw = 20;
     fill_rounded(fb, x, y, gw, 18, 5, P->raised, 255);
     stroke_rounded(fb, x, y, gw, 18, 5, 1, P->border);
-    int gtw = font_measure_text(glyph);
-    font_draw_text(fb, C_W, C_H, x + (gw - gtw) / 2, y + 1, glyph, P->text);
+    int bl = 0, ch = 0;
+    font_cap_metrics(&bl, &ch);
+    int gty = y + (18 - ch) / 2 - (bl - ch);
+    font_draw_text(fb, C_W, C_H, x + (gw - gtw) / 2, gty, glyph, P->text);
+
+    typo_apply(TYPE_META);
     int lx = x + gw + 5;
-    font_draw_text(fb, C_W, C_H, lx, y + 1, label, P->text2);
+    font_cap_metrics(&bl, &ch);
+    int lty = y + (18 - ch) / 2 - (bl - ch);
+    font_draw_text(fb, C_W, C_H, lx, lty, label, P->text2);
     int lw = font_measure_text(label);
     font_set_render_scale(100);
     return lx + lw + 12;

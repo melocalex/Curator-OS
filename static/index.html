@@ -140,8 +140,8 @@
     padding: 14px 16px; margin-bottom: 16px;
   }
   /* Virtual Translucent Purple R36HD Handheld */
-  .emu-layout { display: grid; grid-template-columns: 440px 1fr; gap: 20px; align-items: start; }
-  @media (max-width: 980px) { .emu-layout { grid-template-columns: 1fr; } }
+  .emu-layout { display: grid; grid-template-columns: minmax(480px, 600px) 1fr; gap: 20px; align-items: start; }
+  @media (max-width: 1080px) { .emu-layout { grid-template-columns: 1fr; } }
   .r36-shell {
     background: linear-gradient(165deg, rgba(110,58,195,0.42), rgba(54,28,112,0.62));
     border: 1px solid rgba(176,128,255,0.38);
@@ -159,7 +159,7 @@
   }
   .r36-screen {
     width: 100%; height: 100%; display: block; cursor: pointer;
-    background: #000; image-rendering: pixelated;
+    background: #000; image-rendering: auto;
   }
   .r36-iframe {
     width: 100%; height: 100%; border: 0; display: block; background: #000;
@@ -864,36 +864,11 @@ function pulseBit(bit, ms = 65) {
       return;
     }
     const r = cv.getBoundingClientRect();
-    const nx = (e.clientX - r.left) / r.width;   // 0..1 (640px)
-    const ny = (e.clientY - r.top) / r.height;   // 0..1 (480px)
-
-    // Top bar (RECENTS | GAMES | APPS | SETTINGS) -> L1 / R1 tab switch
-    if (ny < 0.11) {
-      pulseBit(nx < 0.35 ? 10 : 11, 70);
-      return;
+    const px = Math.max(0, Math.min(639, Math.floor(((e.clientX - r.left) / r.width) * 640)));
+    const py = Math.max(0, Math.min(479, Math.floor(((e.clientY - r.top) / r.height) * 480)));
+    if (emuWs && emuWs.readyState === 1) {
+      emuWs.send('click:' + px + ',' + py);
     }
-    // Bottom legend bar (X-SEARCH | SEL-OPTIONS | A-ENTER | B-BACK)
-    if (ny > 0.89) {
-      if (nx < 0.56) pulseBit(9, 70);       // X-SEARCH
-      else if (nx < 0.75) pulseBit(2, 70);  // SEL-OPTIONS
-      else if (nx < 0.88) pulseBit(8, 70);  // A-ENTER
-      else pulseBit(0, 70);                 // B-BACK
-      return;
-    }
-    // Right-side Box Art / Preview panel -> A (Enter / Launch)
-    if (nx > 0.65) {
-      pulseBit(8, 70);
-      return;
-    }
-    // Left/center list area: top third = Up, bottom third = Down, middle = A (Enter)
-    if (ny < 0.38) pulseBit(4, 55);         // UP
-    else if (ny > 0.62) pulseBit(5, 55);    // DOWN
-    else pulseBit(8, 70);                   // A (Enter)
-  });
-
-  cv.addEventListener('dblclick', e => {
-    e.preventDefault();
-    if (emuMode === 'frogui') pulseBit(8, 75); // Double-click = A (Enter / Launch)
   });
 })();
 
