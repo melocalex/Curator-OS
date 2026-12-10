@@ -67,6 +67,19 @@ Reverse-engineered directly from the device's unencrypted 271-node Flattened Dev
 | **USB / OTG** | **2× MUSB controllers** (`dr_mode = "host"` by default) | Supports external USB controllers via OTG adapter + MTP transfer mode via `libcomposite.ko` |
 | **Wireless / RTC** | No Wi-Fi/BT · Software fake-RTC (`zhijack.sh`) | Entire OS, search, classics, and Museum work **100% offline** |
 
+### Hardware Compatibility Matrix
+
+| Device / Platform | CPU / Architecture | Status | Details |
+|---|---|---|---|
+| **R36HD** (HiChip HC16xx) | `MIPS32r2` 74Kc · 256 MB DDR · `640×480` | **Native (Plug-and-Play)** | Verified drop-in `frogui_libretro.so`, `L2`/`R2` unlock, Mini-HDMI TX, and `+32 MB` `dtb.bin` RAM mod (`175.6 → 207.6 MB`). |
+| **GB350 / R36S HiChip Clones** (`cubegm` firmware) | `MIPS32r2` · `glibc 2.19` · `640×480` | **Drop-in Binary** | Works on any board whose SD card uses `/cubegm/cores/frogui_libretro.so` and `/frogui/`. **Warning:** Only apply the `dtb.bin` RAM mod on identical 256 MB `Hichip,1600` Device Trees. |
+| **macOS** (Apple Silicon & Intel) | `arm64` / `x86_64` | **Native Studio + 60 FPS Core** | Runs `./build_curator.sh mac` (`312 KB` `.dylib`) live inside **R36HD Studio** alongside all 56 offline EmulatorJS WASM cores. |
+| **Linux / Windows** (Desktop) | `x86_64` / `arm64` | **Companion Tools** | `rom_scanner.py`, `curator_sync.py`, `mass_translate.py`, and the browser Studio run on Python 3 + any modern browser. |
+| **Genuine Rockchip RK3326 R36S** (ArkOS / AmberELEC / Rocknix) | ARM `aarch64` | **Not Drop-in (Portable)** | Different CPU & OS (`aarch64` EmulationStation, not MIPS `cubegm`). Do **not** flash the MIPS `.so` or `dtb.bin`. Since `curator-os/` is pure C99 + Libretro API, it can be cross-compiled for `aarch64`/`armhf` with a thin RetroArch/SDL launcher. |
+| **Anbernic RG35XX / Miyoo Mini+ / TrimUI / Steam Deck** | ARM / `x86_64` | **Not Drop-in (Portable)** | Same pure-C99 Libretro portability path; not compatible with the stock MIPS binary. |
+
+> **How to check if your handheld is HiChip HC16xx in 5 seconds:** Plug your stock SD card into a computer. If the root folder contains `/cubegm/` and `/frogui/` (or `dtb.bin` + `avp.uImage`), you have a **HiChip HC16xx MIPS32r2** unit and Curator OS runs natively! If you see `BOOT` / `EASYROMS` with `rk3326-*.dtb`, you have a Rockchip ARM64 unit.
+
 ### Measured Performance Budgets
 - **Cold init + 2,647-game TSV catalog load:** `1,191.8 ms`
 - **Forgiving local search** (accents + aliases across 2,647 games): **`1.35 ms` avg**
