@@ -317,7 +317,8 @@ static void render_museum(const CuratorPalette *P) {
 
     } else if (g_st.sub_tab == 2) {
         /* MODE 2: PERCURSOS — 80+ Animated Discover Series + Indexed Genre/Studio Pathways! */
-        const char *m0 = g_prefs.language == LANG_PT ? "Séries (80+)" : "Series (80+)";
+        char m0[32];
+        snprintf(m0, sizeof(m0), "%s (%d)", g_prefs.language == LANG_PT ? "Séries" : "Series", g_series_count);
         const char *m1 = g_prefs.language == LANG_PT ? "Gêneros e Estúdios" : "Genres & Studios";
         int w0 = typo_measure(TYPE_META, m0) + 18, w1 = typo_measure(TYPE_META, m1) + 18;
         fill_rounded(g_fb, 16, body_y, w0, 24, 6, g_percursos_mode == 0 ? P->accent : P->surface, 255);
