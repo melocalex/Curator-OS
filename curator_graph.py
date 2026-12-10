@@ -1331,6 +1331,31 @@ def build_sqlite_and_cdb(
         str_pool.append(0)
         return off
 
+    # Load Gallery Manifest, Verified Opinions, and 24 Bilingual Museum Exhibitions
+    gallery_manifest: dict[str, dict] = {}
+    gm_path = BASE_DIR / "curator-data" / "gallery_manifest.json"
+    if gm_path.is_file():
+        try: gallery_manifest = json.loads(gm_path.read_text("utf-8"))
+        except Exception: pass
+
+    verified_opinions: dict[str, list] = {}
+    vo_path = BASE_DIR / "curator-data" / "verified_opinions.json"
+    if vo_path.is_file():
+        try: verified_opinions = json.loads(vo_path.read_text("utf-8"))
+        except Exception: pass
+
+    exhibitions_raw: list[dict] = []
+    ex_path = BASE_DIR / "curator-data" / "museum_exhibitions.json"
+    if ex_path.is_file():
+        try: exhibitions_raw = json.loads(ex_path.read_text("utf-8"))
+        except Exception: pass
+
+    def _strip_wiki_boilerplate(text: str) -> str:
+        # Remove parenthetical Japanese/CJK romanization clutter at start of Wikipedia leads
+        t = re.sub(r"\s*\([^)]*[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af][^)]*\)", "", text or "")
+        t = re.sub(r"\s{2,}", " ", t).strip()
+        return t
+
     # Sort games by (fnv1a_32(id), id) for O(log N) binary search in C!
     sorted_games = sorted(games, key=lambda g: (fnv1a_32(g["id"]), g["id"]))
 
@@ -1338,6 +1363,8 @@ def build_sqlite_and_cdb(
     edge_records = []
     guide_records = []
     ach_records = []
+    gallery_records = []
+    opinion_records = []
 
     for g in sorted_games:
         gid = g["id"]
@@ -1363,65 +1390,178 @@ def build_sqlite_and_cdb(
             ach_records.append((ra_id, intern(ten), intern(tpt), intern(den), intern(dpt), pts, unl, stype))
         ac_cnt = len(ach_records) - ac_start
 
-        flags = (1 if g["_2p"] else 0) | (2 if g["_gem"] else 0) | (4 if has_ra else 0)
+        # Gallery items (strictly distinct, platform-verified, zero cover duplicates!)
+        gal_start = len(gallery_records)
+        gm_entry = gallery_manifest.get(gid)
+        if gm_entry and gm_entry.get("items"):
+            for it in gm_entry["items"][:6]:
+                gallery_records.append((
+                    intern(it.get("sd_path", "")),
+                    intern(it.get("caption_en", "")),
+                    intern(it.get("caption_pt", "")),
+                    intern(it.get("source", "")),
+                    int(it.get("kind", 1)),
+                    0,
+                    0,
+                ))
+        gal_cnt = len(gallery_records) - gal_start
+
+        # Attributed Opinions & Scores (Critic vs Player separated, edition-tagged!)
+        op_start = len(opinion_records)
+        sm = std_data.get(gid, {})
+        if gid in verified_opinions:
+            for op in verified_opinions[gid]:
+                opinion_records.append((
+                    int(op.get("kind", 3)), 0, int(op.get("year", 0)),
+                    intern(op.get("source", "")),
+                    intern(op.get("score", "")),
+                    intern(op.get("edition", "")),
+                    intern(op.get("en", "")),
+                    intern(op.get("pt", op.get("en", ""))),
+                ))
+        else:
+            # Synthesize honest non-numeric editorial perspectives from Gemini 3 Flash JSON (never fake scores!)
+            rec_en = str(sm.get("reception_en") or g.get("reception_en") or "").strip()
+            rec_pt = str(sm.get("reception_pt") or g.get("reception_pt") or "").strip()
+            pl_en  = str(sm.get("player_en") or g.get("player_en") or "").strip()
+            pl_pt  = str(sm.get("player_pt") or g.get("player_pt") or "").strip()
+            src_lbl = str(sm.get("sources") or g.get("sources") or "Curator Editorial").strip()
+            ed_lbl = f"{g.get('platform', '').upper()} ({g.get('year', '')})" if g.get("year") else g.get("platform", "").upper()
+            yr_i = int(g["year"]) if str(g.get("year", "")).isdigit() else 0
+            if rec_en or rec_pt:
+                opinion_records.append((
+                    3, 0, yr_i,
+                    intern(src_lbl.split("·")[0].strip() or "Curator Editorial"),
+                    0, intern(ed_lbl),
+                    intern(rec_en or rec_pt), intern(rec_pt or rec_en),
+                ))
+            if pl_en or pl_pt:
+                opinion_records.append((
+                    5, 0, 2024,
+                    intern("Player & Community Perspectives"),
+                    0, intern(ed_lbl),
+                    intern(pl_en or pl_pt), intern(pl_pt or pl_en),
+                ))
+        op_cnt = len(opinion_records) - op_start
+
+        flags = (1 if g["_2p"] else 0) | (2 if g["_gem"] else 0) | (4 if has_ra else 0) | (8 if gal_cnt > 0 else 0)
+
+        # Structured Editorial Story (NO raw Wikipedia Kanji boilerplate, NO 560-byte cap!)
         ls_en, ls_pt = LONG_STORIES.get(gid, ("", ""))
         if not ls_en and gid in custom_by_gid and custom_by_gid[gid].get("long_story_en"):
             ls_en = str(custom_by_gid[gid]["long_story_en"])
         if not ls_pt and gid in custom_by_gid and custom_by_gid[gid].get("long_story_pt"):
             ls_pt = str(custom_by_gid[gid]["long_story_pt"])
-        if not ls_en and gid in std_data and std_data[gid].get("dev_facts_en"):
-            sm = std_data[gid]
-            parts_en = [p for p in [
-                f"DEVELOPMENT & DESIGN||{sm.get('dev_facts_en', '')}" if sm.get("dev_facts_en") else "",
-                f"DID YOU KNOW?||{sm.get('fun_facts_en', '')}" if sm.get("fun_facts_en") else "",
-                f"CRITICAL RECEPTION||{sm.get('score_en', '')}" if sm.get("score_en") else "",
-                f"COMMUNITY PERSPECTIVE||{sm.get('community_en', '')}" if sm.get("community_en") else "",
-            ] if p]
-            ls_en = "||".join(parts_en)
-        if not ls_pt and gid in std_data and std_data[gid].get("dev_facts_pt"):
-            sm = std_data[gid]
-            parts_pt = [p for p in [
-                f"DESENVOLVIMENTO E DESIGN||{sm.get('dev_facts_pt', '')}" if sm.get("dev_facts_pt") else "",
-                f"VOCÊ SABIA?||{sm.get('fun_facts_pt', '')}" if sm.get("fun_facts_pt") else "",
-                f"RECEPÇÃO E NOTAS||{sm.get('score_pt', '')}" if sm.get("score_pt") else "",
-                f"O QUE DIZ A COMUNIDADE||{sm.get('community_pt', '')}" if sm.get("community_pt") else "",
-            ] if p]
-            ls_pt = "||".join(parts_pt)
+
+        # Prefer clean Gemini 3 Flash structured sections from curator-data/games/<gid>.json!
+        if not ls_en and sm:
+            st_en = str(sm.get("story_en") or sm.get("dev_facts_en") or "").strip()
+            hk_en = str(sm.get("hook_en") or "").strip()
+            tr_en = str(sm.get("trivia_en") or sm.get("fun_facts_en") or "").strip()
+            parts_en = []
+            if hk_en: parts_en.append(f"WHY IT MATTERS||{hk_en}")
+            if st_en: parts_en.append(f"HOW IT WAS MADE & PLAYS||{st_en}")
+            if tr_en: parts_en.append(f"DID YOU KNOW?||{tr_en}")
+            if parts_en:
+                ls_en = "||".join(parts_en)
+
+        if not ls_pt and sm:
+            st_pt = str(sm.get("story_pt") or sm.get("dev_facts_pt") or "").strip()
+            hk_pt = str(sm.get("hook_pt") or "").strip()
+            tr_pt = str(sm.get("trivia_pt") or sm.get("fun_facts_pt") or "").strip()
+            parts_pt = []
+            if hk_pt: parts_pt.append(f"POR QUE CONHECER||{hk_pt}")
+            if st_pt: parts_pt.append(f"COMO NASCEU E SE JOGA||{st_pt}")
+            if tr_pt: parts_pt.append(f"CURIOSIDADES||{tr_pt}")
+            if parts_pt:
+                ls_pt = "||".join(parts_pt)
+
+        # Fallback only if no Gemini story exists — stripped of Wikipedia kanji boilerplate!
         if not ls_en and gid in harvest_data and harvest_data[gid].get("extract_en"):
-            ls_en = str(harvest_data[gid]["extract_en"])[:1800]
+            ls_en = _strip_wiki_boilerplate(str(harvest_data[gid]["extract_en"]))[:1800]
         if not ls_pt and gid in harvest_data and harvest_data[gid].get("extract_pt"):
-            ls_pt = str(harvest_data[gid]["extract_pt"])[:1800]
-        game_records.append((h, id_off, ser_off, e_start, e_cnt, gu_cnt, gu_start, ac_start, ac_cnt, flags, intern(ls_en), intern(ls_pt)))
+            ls_pt = _strip_wiki_boilerplate(str(harvest_data[gid]["extract_pt"]))[:1800]
+
+        game_records.append((
+            h, id_off, ser_off,
+            e_start, e_cnt, gu_cnt, gu_start,
+            ac_start, ac_cnt, flags,
+            intern(ls_en), intern(ls_pt),
+            gal_start, gal_cnt, op_cnt, op_start,
+        ))
 
     milestone_records = []
     for mo, dy, yr, ten, tpt, ben, bpt, lgid in milestones_resolved:
         milestone_records.append((mo, dy, yr, intern(ten), intern(tpt), intern(ben), intern(bpt), intern(lgid)))
 
-    # Binary layout offsets
-    HEADER_FMT = "<4s13I"  # 4 + 52 = 56 bytes
-    GAME_FMT   = "<IIIIHHIIHHII"  # 40 bytes (includes unlimited-length long_story_en/pt!)
-    EDGE_FMT   = "<IIIBBH"      # 16 bytes
-    GUIDE_FMT  = "<IIII"        # 16 bytes
-    ACH_FMT    = "<IIIIIHBB"    # 24 bytes
-    MILE_FMT   = "<BBHIIIII"    # 24 bytes
+    # 24 Visual Museum Exhibitions with resolved canonical game IDs
+    exhibit_records = []
+    exhibit_game_records = []
+    for ex in exhibitions_raw:
+        eg_start = len(exhibit_game_records)
+        seen_eg: set[str] = set()
+        for pat in ex.get("games", []):
+            hits = find_games_for_pattern(pat, limit=2)
+            for hg in hits:
+                if hg["id"] not in seen_eg:
+                    seen_eg.add(hg["id"])
+                    exhibit_game_records.append(intern(hg["id"]))
+                    break
+        eg_cnt = len(exhibit_game_records) - eg_start
+        ex_flags = (1 if ex.get("body_pt") else 0) | (2 if ex.get("brazil_track") else 0)
+        exhibit_records.append((
+            intern(ex.get("id", "")),
+            intern(ex.get("cat_en", "")),
+            intern(ex.get("cat_pt", "")),
+            intern(ex.get("era", "")),
+            intern(ex.get("title_en", "")),
+            intern(ex.get("title_pt", "")),
+            intern(ex.get("hook_en", "")),
+            intern(ex.get("hook_pt", "")),
+            intern(ex.get("body_en", "")),
+            intern(ex.get("body_pt", "")),
+            intern(ex.get("sources", "")),
+            intern(",".join(ex.get("related", []))),
+            eg_start, eg_cnt, ex_flags,
+        ))
 
-    header_sz = struct.calcsize(HEADER_FMT)
-    games_off = header_sz
-    edges_off = games_off + len(game_records) * struct.calcsize(GAME_FMT)
-    guides_off = edges_off + len(edge_records) * struct.calcsize(EDGE_FMT)
-    achs_off = guides_off + len(guide_records) * struct.calcsize(GUIDE_FMT)
-    miles_off = achs_off + len(ach_records) * struct.calcsize(ACH_FMT)
-    strs_off = miles_off + len(milestone_records) * struct.calcsize(MILE_FMT)
+    # CDB2 Binary layout offsets (100% aligned with curator-os/curator_cdb.h!)
+    HEADER_FMT   = "<4s21I"           # 4 + 84 = 88 bytes
+    GAME_FMT     = "<IIIIHHIIHHIIIHHI" # 52 bytes
+    EDGE_FMT     = "<IIIBBH"          # 16 bytes
+    GUIDE_FMT    = "<IIII"            # 16 bytes
+    ACH_FMT      = "<IIIIIHBB"        # 24 bytes
+    MILE_FMT     = "<BBHIIIII"        # 24 bytes
+    GALLERY_FMT  = "<IIIIBBH"         # 20 bytes
+    OPINION_FMT  = "<BBHIIIII"        # 24 bytes
+    EXHIBIT_FMT  = "<13IHH"           # 56 bytes
+    EXGAME_FMT   = "<I"               # 4 bytes
+
+    header_sz    = struct.calcsize(HEADER_FMT)
+    games_off    = header_sz
+    edges_off    = games_off + len(game_records) * struct.calcsize(GAME_FMT)
+    guides_off   = edges_off + len(edge_records) * struct.calcsize(EDGE_FMT)
+    achs_off     = guides_off + len(guide_records) * struct.calcsize(GUIDE_FMT)
+    miles_off    = achs_off + len(ach_records) * struct.calcsize(ACH_FMT)
+    gals_off     = miles_off + len(milestone_records) * struct.calcsize(MILE_FMT)
+    ops_off      = gals_off + len(gallery_records) * struct.calcsize(GALLERY_FMT)
+    exs_off      = ops_off + len(opinion_records) * struct.calcsize(OPINION_FMT)
+    exgames_off  = exs_off + len(exhibit_records) * struct.calcsize(EXHIBIT_FMT)
+    strs_off     = exgames_off + len(exhibit_game_records) * struct.calcsize(EXGAME_FMT)
 
     with cdb_path.open("wb") as f:
         f.write(struct.pack(
             HEADER_FMT,
-            b"CDB1", 1,
+            b"CDB2", 2,
             len(game_records), games_off,
             len(edge_records), edges_off,
             len(guide_records), guides_off,
             len(ach_records), achs_off,
             len(milestone_records), miles_off,
+            len(gallery_records), gals_off,
+            len(opinion_records), ops_off,
+            len(exhibit_records), exs_off,
+            len(exhibit_game_records), exgames_off,
             strs_off, len(str_pool),
         ))
         for rec in game_records:
@@ -1434,6 +1574,14 @@ def build_sqlite_and_cdb(
             f.write(struct.pack(ACH_FMT, *rec))
         for rec in milestone_records:
             f.write(struct.pack(MILE_FMT, *rec))
+        for rec in gallery_records:
+            f.write(struct.pack(GALLERY_FMT, *rec))
+        for rec in opinion_records:
+            f.write(struct.pack(OPINION_FMT, *rec))
+        for rec in exhibit_records:
+            f.write(struct.pack(EXHIBIT_FMT, *rec))
+        for gid_off in exhibit_game_records:
+            f.write(struct.pack(EXGAME_FMT, gid_off))
         f.write(str_pool)
 
     stats = {
@@ -1448,6 +1596,11 @@ def build_sqlite_and_cdb(
         "ach_games": len(achs_map),
         "ach_entries": len(ach_records),
         "milestones": len(milestone_records),
+        "gallery_games": sum(1 for r in game_records if r[13] > 0),
+        "gallery_images": len(gallery_records),
+        "opinion_entries": len(opinion_records),
+        "exhibitions": len(exhibit_records),
+        "exhibit_game_links": len(exhibit_game_records),
         "couch_2p_games": sum(1 for g in games if g["_2p"]),
         "gem_picks": sum(1 for g in games if g["_gem"]),
         "sqlite_kb": round(sqlite_path.stat().st_size / 1024, 1),

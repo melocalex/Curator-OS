@@ -50,9 +50,28 @@ typedef struct {
 
 static HeroArtSlot g_hero_slot = {0};
 
+/* Dedicated single-slot 480x360 Gallery Lightbox slot (~340 KiB RGB565 max,
+ * completely isolated from the 24-slot cover LRU cache so browsing screenshots
+ * never evicts box covers!). */
+typedef struct {
+    char      path[512];
+    uint16_t *rgb565;
+    int       w, h;
+    int       valid;
+    int       err; /* 0=ok, 1=missing file, 2=decode error */
+} GalleryViewSlot;
+
+static GalleryViewSlot g_gal_slot = {0};
+
+static void curator_gal_clear(void) {
+    free(g_gal_slot.rgb565);
+    memset(&g_gal_slot, 0, sizeof(g_gal_slot));
+}
+
 static void curator_hero_clear(void) {
     free(g_hero_slot.rgb565);
     memset(&g_hero_slot, 0, sizeof(g_hero_slot));
+    curator_gal_clear();
 }
 
 static HeroArtSlot *hero_get_slot(const char *game_id) {
@@ -176,6 +195,8 @@ static size_t curator_art_cache_bytes(void) {
             total += (size_t)g_art_cache[i].w * (size_t)g_art_cache[i].h * 2;
     if (g_hero_slot.valid && g_hero_slot.rgb565)
         total += (size_t)g_hero_slot.w * (size_t)g_hero_slot.h * 2;
+    if (g_gal_slot.valid && g_gal_slot.rgb565)
+        total += (size_t)g_gal_slot.w * (size_t)g_gal_slot.h * 2;
     return total;
 }
 
@@ -338,6 +359,91 @@ static void draw_art_frame(uint16_t *fb, const CuratorPalette *P,
     } else {
         draw_platform_motif(fb, P, plat, x, y, w, h);
     }
+}
+
+/* Load high-resolution gallery image (capped at 480x360) into dedicated single slot */
+static GalleryViewSlot *gallery_get_slot(const char *raw_path) {
+    if (!raw_path || !*raw_path) return NULL;
+    if (g_gal_slot.valid && strcmp(g_gal_slot.path, raw_path) == 0)
+        return &g_gal_slot;
+
+    curator_gal_clear();
+    strncpy(g_gal_slot.path, raw_path, sizeof(g_gal_slot.path) - 1);
+    g_gal_slot.valid = 1;
+
+    char fs_path[512];
+    art_resolve_path(raw_path, fs_path, sizeof(fs_path));
+    FILE *f = fopen(fs_path, "rb");
+    if (!f) { g_gal_slot.err = 1; return &g_gal_slot; }
+    fseek(f, 0, SEEK_END);
+    long sz = ftell(f);
+    fseek(f, 0, SEEK_SET);
+    if (sz <= 0 || sz > 4 * 1024 * 1024) { fclose(f); g_gal_slot.err = 2; return &g_gal_slot; }
+    unsigned char *raw = (unsigned char *)malloc((size_t)sz);
+    if (!raw) { fclose(f); g_gal_slot.err = 2; return &g_gal_slot; }
+    if ((long)fread(raw, 1, (size_t)sz, f) != sz) {
+        free(raw); fclose(f); g_gal_slot.err = 2; return &g_gal_slot;
+    }
+    fclose(f);
+
+    int iw = 0, ih = 0, ch = 0;
+    unsigned char *rgb = stbi_load_from_memory(raw, (int)sz, &iw, &ih, &ch, 3);
+    free(raw);
+    if (!rgb || iw <= 0 || ih <= 0) {
+        if (rgb) stbi_image_free(rgb);
+        g_gal_slot.err = 2;
+        return &g_gal_slot;
+    }
+    int dw = iw, dh = ih;
+    if (dw > 480 || dh > 360) {
+        if (dw * 360 >= dh * 480) { dh = ih * 480 / iw; dw = 480; }
+        else                      { dw = iw * 360 / ih; dh = 360; }
+        if (dw < 1) dw = 1; if (dh < 1) dh = 1;
+    }
+    uint16_t *out = (uint16_t *)malloc((size_t)dw * (size_t)dh * sizeof(uint16_t));
+    if (!out) { stbi_image_free(rgb); g_gal_slot.err = 2; return &g_gal_slot; }
+    for (int y = 0; y < dh; y++) {
+        int sy = y * ih / dh;
+        const unsigned char *srow = rgb + (size_t)sy * (size_t)iw * 3;
+        uint16_t *drow = out + (size_t)y * (size_t)dw;
+        for (int x = 0; x < dw; x++) {
+            int sx = x * iw / dw;
+            const unsigned char *p = srow + sx * 3;
+            drow[x] = RGB565(p[0], p[1], p[2]);
+        }
+    }
+    stbi_image_free(rgb);
+    g_gal_slot.rgb565 = out;
+    g_gal_slot.w = dw;
+    g_gal_slot.h = dh;
+    g_gal_slot.err = 0;
+    return &g_gal_slot;
+}
+
+static void gallery_blit_contained(uint16_t *fb, const CuratorPalette *P,
+                                   const GalleryViewSlot *slot, int x, int y, int w, int h) {
+    if (!slot || !slot->rgb565 || slot->w <= 0 || slot->h <= 0 || w < 8 || h < 8) return;
+    int dw, dh;
+    if ((long)slot->w * h > (long)slot->h * w) {
+        dw = w; dh = (int)((long)w * slot->h / slot->w);
+    } else {
+        dh = h; dw = (int)((long)h * slot->w / slot->h);
+    }
+    if (dw < 1) dw = 1; if (dh < 1) dh = 1;
+    int ox = x + (w - dw) / 2;
+    int oy = y + (h - dh) / 2;
+    for (int dy = 0; dy < dh; dy++) {
+        int py = oy + dy;
+        if (py < 0 || py >= C_H) continue;
+        int sy = dy * slot->h / dh;
+        const uint16_t *srow = slot->rgb565 + (size_t)sy * (size_t)slot->w;
+        uint16_t *drow = fb + py * C_W;
+        for (int dx = 0; dx < dw; dx++) {
+            int px = ox + dx;
+            if ((unsigned)px < C_W) drow[px] = srow[dx * slot->w / dw];
+        }
+    }
+    stroke_rounded(fb, ox, oy, dw, dh, 2, 1, P->border);
 }
 
 #endif /* CURATOR_ART_H */

@@ -23,16 +23,23 @@
 #include <string.h>
 #include <time.h>
 
-#define CDB_FLAG_2P_COUCH  0x01
-#define CDB_FLAG_GEM_PICK  0x02
-#define CDB_FLAG_HAS_RA    0x04
+#define CDB_FLAG_2P_COUCH   0x01
+#define CDB_FLAG_GEM_PICK   0x02
+#define CDB_FLAG_HAS_RA     0x04
+#define CDB_FLAG_HAS_GAL    0x08
 
-#define CDB_EDGE_SERIES    1
-#define CDB_EDGE_REC       2
+#define CDB_EDGE_SERIES     1
+#define CDB_EDGE_REC        2
+
+#define CDB_OP_CRITIC_SCORE 1
+#define CDB_OP_PLAYER_SCORE 2
+#define CDB_OP_PERIOD       3
+#define CDB_OP_RETRO        4
+#define CDB_OP_PLAYER_VIEW  5
 
 typedef struct __attribute__((packed)) {
-    char     magic[4];         /* "CDB1" */
-    uint32_t version;
+    char     magic[4];         /* "CDB2" */
+    uint32_t version;          /* 2 */
     uint32_t game_count;
     uint32_t games_offset;
     uint32_t edge_count;
@@ -43,6 +50,14 @@ typedef struct __attribute__((packed)) {
     uint32_t achs_offset;
     uint32_t milestone_count;
     uint32_t milestones_offset;
+    uint32_t gallery_count;
+    uint32_t gallery_offset;
+    uint32_t opinion_count;
+    uint32_t opinion_offset;
+    uint32_t exhibit_count;
+    uint32_t exhibits_offset;
+    uint32_t exgame_count;
+    uint32_t exgames_offset;
     uint32_t strings_offset;
     uint32_t strings_size;
 } CdbHeader;
@@ -60,7 +75,50 @@ typedef struct __attribute__((packed)) {
     uint16_t flags;
     uint32_t long_story_en_str;
     uint32_t long_story_pt_str;
+    uint32_t gallery_start;
+    uint16_t gallery_count;
+    uint16_t opinion_count;
+    uint32_t opinion_start;
 } CdbGame;
+
+typedef struct __attribute__((packed)) {
+    uint32_t path_str;
+    uint32_t caption_en_str;
+    uint32_t caption_pt_str;
+    uint32_t source_str;
+    uint8_t  kind;       /* 1=gameplay, 2=title, 3=scene/select, 4=historical */
+    uint8_t  flags;
+    uint16_t pad;
+} CdbGalleryItem;
+
+typedef struct __attribute__((packed)) {
+    uint8_t  kind;       /* 1=Critic Score, 2=Player Score, 3=Period, 4=Retro, 5=Player View */
+    uint8_t  pad;
+    uint16_t year;
+    uint32_t source_str;
+    uint32_t score_str;
+    uint32_t edition_str;
+    uint32_t text_en_str;
+    uint32_t text_pt_str;
+} CdbOpinion;
+
+typedef struct __attribute__((packed)) {
+    uint32_t id_str;
+    uint32_t cat_en_str;
+    uint32_t cat_pt_str;
+    uint32_t era_str;
+    uint32_t title_en_str;
+    uint32_t title_pt_str;
+    uint32_t hook_en_str;
+    uint32_t hook_pt_str;
+    uint32_t body_en_str;
+    uint32_t body_pt_str;
+    uint32_t sources_str;
+    uint32_t related_ex_str;
+    uint32_t game_start;
+    uint16_t game_count;
+    uint16_t flags;      /* bit0=has_pt, bit1=brazil_track */
+} CdbExhibit;
 
 typedef struct __attribute__((packed)) {
     uint32_t target_id_str;
@@ -104,13 +162,17 @@ typedef struct {
     uint8_t  *buf;
     size_t    size;
     CdbHeader hdr;
-    const CdbGame      *games;
-    const CdbEdge      *edges;
-    const CdbGuide     *guides;
-    const CdbAch       *achs;
-    const CdbMilestone *milestones;
-    const char         *strings;
-    int                 loaded;
+    const CdbGame        *games;
+    const CdbEdge        *edges;
+    const CdbGuide       *guides;
+    const CdbAch         *achs;
+    const CdbMilestone   *milestones;
+    const CdbGalleryItem *gallery;
+    const CdbOpinion     *opinions;
+    const CdbExhibit     *exhibits;
+    const uint32_t       *exgames;
+    const char           *strings;
+    int                   loaded;
 } CuratorCdb;
 
 static CuratorCdb g_cdb = {0};
@@ -142,7 +204,7 @@ static int cdb_load(const char *path) {
     fseek(f, 0, SEEK_END);
     long sz = ftell(f);
     fseek(f, 0, SEEK_SET);
-    if (sz < (long)sizeof(CdbHeader) || sz > 8 * 1024 * 1024) {
+    if (sz < (long)sizeof(CdbHeader) || sz > 16 * 1024 * 1024) {
         fclose(f);
         return 0;
     }
@@ -156,18 +218,22 @@ static int cdb_load(const char *path) {
     g_cdb.size = (size_t)sz;
     memcpy(&g_cdb.hdr, g_cdb.buf, sizeof(CdbHeader));
 
-    if (memcmp(g_cdb.hdr.magic, "CDB1", 4) != 0 || g_cdb.hdr.version != 1) {
+    if (memcmp(g_cdb.hdr.magic, "CDB2", 4) != 0 || g_cdb.hdr.version != 2) {
         cdb_free(); return 0;
     }
     if ((size_t)g_cdb.hdr.strings_offset + g_cdb.hdr.strings_size > g_cdb.size) {
         cdb_free(); return 0;
     }
-    g_cdb.games      = (const CdbGame      *)(g_cdb.buf + g_cdb.hdr.games_offset);
-    g_cdb.edges      = (const CdbEdge      *)(g_cdb.buf + g_cdb.hdr.edges_offset);
-    g_cdb.guides     = (const CdbGuide     *)(g_cdb.buf + g_cdb.hdr.guides_offset);
-    g_cdb.achs       = (const CdbAch       *)(g_cdb.buf + g_cdb.hdr.achs_offset);
-    g_cdb.milestones = (const CdbMilestone *)(g_cdb.buf + g_cdb.hdr.milestones_offset);
-    g_cdb.strings    = (const char         *)(g_cdb.buf + g_cdb.hdr.strings_offset);
+    g_cdb.games      = (const CdbGame        *)(g_cdb.buf + g_cdb.hdr.games_offset);
+    g_cdb.edges      = (const CdbEdge        *)(g_cdb.buf + g_cdb.hdr.edges_offset);
+    g_cdb.guides     = (const CdbGuide       *)(g_cdb.buf + g_cdb.hdr.guides_offset);
+    g_cdb.achs       = (const CdbAch         *)(g_cdb.buf + g_cdb.hdr.achs_offset);
+    g_cdb.milestones = (const CdbMilestone   *)(g_cdb.buf + g_cdb.hdr.milestones_offset);
+    g_cdb.gallery    = (const CdbGalleryItem *)(g_cdb.buf + g_cdb.hdr.gallery_offset);
+    g_cdb.opinions   = (const CdbOpinion     *)(g_cdb.buf + g_cdb.hdr.opinion_offset);
+    g_cdb.exhibits   = (const CdbExhibit     *)(g_cdb.buf + g_cdb.hdr.exhibits_offset);
+    g_cdb.exgames    = (const uint32_t       *)(g_cdb.buf + g_cdb.hdr.exgames_offset);
+    g_cdb.strings    = (const char           *)(g_cdb.buf + g_cdb.hdr.strings_offset);
     g_cdb.loaded = 1;
     return 1;
 }
