@@ -115,7 +115,9 @@ record_playtime() {
     {
         printf '%s\t%s\t%s\t%s\n' "$ROM_BASE" "$NEW_SECS" "$NOW_EP" "$NEW_SESS"
         [ -f "$PT_FILE" ] && awk -F'\t' -v k="$ROM_BASE" '$1!=k {print}' "$PT_FILE" 2>/dev/null
-    } > /tmp/playtime.tsv.tmp 2>/dev/null && mv /tmp/playtime.tsv.tmp "$PT_FILE" 2>/dev/null
+    } > "$PT_FILE.tmp" 2>/dev/null && sync && mv "$PT_FILE.tmp" "$PT_FILE" 2>/dev/null
+    # The temp file must sit on the SD card next to its target: `mv` from /tmp (tmpfs) to the card
+    # is a copy that truncates the target first, so a power cut there would erase all play time.
     log_event "PLAYTIME_SAVED rom=$ROM_BASE added=${2}s total=${NEW_SECS}s sessions=$NEW_SESS"
 }
 
@@ -124,7 +126,8 @@ save_clock_atomic() {
     YR=$(printf '%s' "$NOW_CLK" | cut -c1-4)
     case "$YR" in ''|*[!0-9]*) YR=0 ;; esac
     if [ "$YR" -ge 2026 ]; then
-        printf '%s\n' "$NOW_CLK" > /tmp/time_save.tmp 2>/dev/null && mv /tmp/time_save.tmp "$TIME_FILE_REG" 2>/dev/null
+        # Same-filesystem temp + rename; a cross-filesystem `mv` from /tmp is a truncating copy.
+        printf '%s\n' "$NOW_CLK" > "$TIME_FILE_REG.tmp" 2>/dev/null && mv "$TIME_FILE_REG.tmp" "$TIME_FILE_REG" 2>/dev/null
     fi
 }
 
