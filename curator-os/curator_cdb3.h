@@ -665,6 +665,12 @@ static const Cdb3Dossier *cdb3_get_dossier(int game_idx) {
     /* Negative cache for corrupted dossier blobs so we NEVER retry a bad CRC 60x/sec */
     static int s_bad_dos[32];
     static int s_bad_dos_cnt = 0;
+    static uint32_t s_bad_dos_gen = 0;
+    if (s_bad_dos_gen != g_cdb3.generation) {
+        /* A different store was loaded: old game indices mean nothing now. */
+        s_bad_dos_cnt = 0;
+        s_bad_dos_gen = g_cdb3.generation;
+    }
     for (int i = 0; i < s_bad_dos_cnt; i++) {
         if (s_bad_dos[i] == game_idx) return NULL;
     }
@@ -816,17 +822,27 @@ static const Cdb3ExhibitBody *cdb3_get_exhibit_body(int ex_idx) {
     if (eh->body_len < 12u || eh->body_len > CDB3_MAX_EXH_BODY) return NULL;
     if (!c3_range_ok(eh->body_off, eh->body_len, g_cdb3.file_size)) return NULL;
 
+    /* Remember the last exhibition whose body failed to load, so the article renderer does not
+     * re-read and re-checksum it from the SD card on every frame (same rule as dossiers). */
+    static int s_bad_exh = -1;
+    static uint32_t s_bad_exh_gen = 0;
+    if (s_bad_exh == ex_idx && s_bad_exh_gen == g_cdb3.generation) return NULL;
+
     c3_exhibit_body_clear();
     uint8_t *buf = (uint8_t *)malloc(eh->body_len + 1u);
     if (!buf) return NULL;
     if (fseeko(g_cdb3.fp, (off_t)eh->body_off, SEEK_SET) != 0 ||
         fread(buf, 1, eh->body_len, g_cdb3.fp) != eh->body_len) {
-        free(buf); return NULL;
+        free(buf);
+        s_bad_exh = ex_idx; s_bad_exh_gen = g_cdb3.generation;
+        return NULL;
     }
     buf[eh->body_len] = '\0';
     if (c3_crc32(buf, eh->body_len) != eh->body_crc32 ||
         memcmp(buf, CDB3_EXH_MAGIC, 4) != 0) {
-        free(buf); return NULL;
+        free(buf);
+        s_bad_exh = ex_idx; s_bad_exh_gen = g_cdb3.generation;
+        return NULL;
     }
     Cdb3ExhibitBody *eb = &g_cdb3.active_exhibit;
     eb->exhibit_idx = ex_idx;
