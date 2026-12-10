@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "An elusive GBA catalog title hinting at anime-styled sports tournaments with no verified commercial trace.",
+  "hook_pt": "Um título enigmático do catálogo de GBA que sugere torneios esportivos em estilo anime, sem rastro comercial confirmado.",
+  "id": "gba_princess_league",
+  "player_en": "Exists purely as an archival catalog curiosity without documented gameplay guides or active retro communities.",
+  "player_pt": "Existe apenas como curiosidade de arquivo em catálogos, sem guias documentados nem comunidade retrô ativa.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary reviews or press records are documented for this unverified title.",
+  "reception_pt": "Não há análises da época nem registros na imprensa documentados para este título sem verificação.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Listed as Princess League without developer, publisher, or release year metadata, this entry does not match a confirmed retail Game Boy Advance release. In multi-region ROM indexes, similar titles often result from machine-translated Japanese names or unverified homebrew/pirate listings.",
+  "story_pt": "Listado como Princess League sem metadados de estúdio, publicadora ou ano de lançamento, este registro não corresponde a um título comercial confirmado do Game Boy Advance. Em índices multirregionais, nomes assim costumam surgir de traduções automáticas de títulos japoneses ou entradas não oficiais.",
+  "trivia_en": "Cross-lingual catalog imports frequently produce literal English titles that obscure the original Japanese cartridge name.",
+  "trivia_pt": "Importações automáticas entre idiomas geram com frequência títulos literais em inglês que escondem o nome original do cartucho japonês.",
+  "x_to_y": [
+    {
+      "game": "Mario Tennis: Power Tour (GBA)",
+      "reason_en": "For polished, tournament-driven handheld sports competition on GBA.",
+      "reason_pt": "Para competições esportivas portáteis polidas e cheias de torneios no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Prince of Tennis 2004: Glorious Gold (GBA)",
+      "reason_en": "Delivers authentic Japanese anime-style league play on the system.",
+      "reason_pt": "Entrega partidas em liga com autêntico estilo de anime japonês no console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Princess League",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

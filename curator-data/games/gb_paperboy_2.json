@@ -1,0 +1,36 @@
+{
+  "dev": "Eastridge Technology",
+  "genre": "Action / Sports",
+  "hook_en": "Pedal down both sides of the street tossing newspapers, dodging hazards, and wrecking rival windows in Mindscape's quirky 1992 Game Boy sequel.",
+  "hook_pt": "Pedale pelos dois lados da rua entregando jornais, desviando de perigos e quebrando janelas na sequência excêntrica de 1992 para Game Boy.",
+  "id": "gb_paperboy_2",
+  "player_en": "Handheld fans appreciate the expanded suburban chaos and option to play as Paperboy or Papergirl, even if the tiny screen makes sudden obstacles tough to dodge.",
+  "player_pt": "Fãs de portáteis gostam do caos suburbano ampliado e da escolha entre Paperboy e Papergirl, mesmo que a tela pequena torne os obstáculos repentinos difíceis de desviar.",
+  "pub": "Mindscape",
+  "reception_en": "Critics generally viewed Paperboy 2 as a faithful if familiar follow-up to the 1985 arcade original, offering playful slapstick hazards alongside fiddly collision detection.",
+  "reception_pt": "A crítica viu Paperboy 2 como uma continuação fiel, embora previsível, do clássico de 1985, misturando perigos cômicos criativos com colisões às vezes imprecisas.",
+  "sources": "Libretro DB · Wikipedia (Paperboy 2) · Wikipedia PT",
+  "story_en": "Developed for Game Boy by Eastridge Technology and published by Mindscape in 1992, Paperboy 2 was the home-exclusive sequel to Atari's arcade hit Paperboy. Unlike its coin-op predecessor, it never hit arcades and instead launched across a wide wave of home consoles and computers. Players choose between a Paperboy or Papergirl and toss papers across both sides of lively neighborhoods packed with runaway strollers, ghosts, and grumpy dogs.",
+  "story_pt": "Desenvolvido para Game Boy pela Eastridge Technology e publicado pela Mindscape em 1992, Paperboy 2 foi a sequência feita exclusivamente para sistemas domésticos do sucesso de fliperama da Atari. Ao contrário do primeiro jogo, ele nunca passou pelos arcades e saiu diretamente para diversos consoles e computadores. O jogador escolhe entre Paperboy ou Papergirl para arremessar jornais nos dois lados da rua, enfrentando carrinhos desgovernados, fantasmas e cães raivosos.",
+  "trivia_en": "Paperboy 2 was one of the first mainstream action games to let players choose between a male or female protagonist, adding Papergirl right alongside the original hero.",
+  "trivia_pt": "Paperboy 2 foi um dos primeiros jogos de ação populares a permitir escolher entre protagonista masculino ou feminino, colocando a Papergirl ao lado do entregador original.",
+  "x_to_y": [
+    {
+      "game": "Paperboy",
+      "reason_en": "Return to the 1985 arcade and console original that turned a morning paper route into high-score chaos.",
+      "reason_pt": "Volte ao clássico de 1985 que transformou uma rota matinal de jornais em caos puro por pontuação.",
+      "type": "series"
+    },
+    {
+      "game": "Skate or Die: Bad 'N Rad",
+      "reason_en": "Another Konami-published Game Boy street-obstacle run with sharp isometric dodging and arcade flair.",
+      "reason_pt": "Outro jogo de Game Boy cheio de obstáculos urbanos, desvios ágeis e clima arcade nas ruas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Paperboy 2",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

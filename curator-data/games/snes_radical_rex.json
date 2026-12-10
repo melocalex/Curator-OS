@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Action",
+  "hook_en": "Shred prehistoric stages on a skateboard and breathe fire as a shades-wearing T-Rex in this 90s attitude-packed platformer.",
+  "hook_pt": "Acelere de skate por fases pré-históricas e cuspa fogo com um T-Rex de óculos escuros neste plataforma cheio de atitude dos anos 90.",
+  "id": "snes_radical_rex",
+  "player_en": "Retro platformer fans enjoy its unapologetic '90s mascot charm, skateboarding bonus segments, and colorful dino-world levels.",
+  "player_pt": "Fãs de plataforma retrô curtem o carisma descarado de mascote dos anos 90, os trechos de skate e os cenários pré-históricos coloridos.",
+  "pub": "Activision",
+  "reception_en": "Critics gave it average-to-decent marks in 1994, noting solid presentation and playful humor alongside familiar mascot-platformer mechanics.",
+  "reception_pt": "A crítica de 1994 deu notas medianas a positivas, elogiando a apresentação competente e o humor leve, embora apontasse mecânicas bastante tradicionais para o gênero.",
+  "sources": "Libretro DB · Wikipedia (Radical Rex)",
+  "story_en": "Developed by Australian studio Beam Software and published by Activision in 1994, Radical Rex reimagined their 1993 Game Boy title Baby T-Rex for 16-bit consoles. Armed with a fire breath, tail whip, and skateboard, Rex tears through jungles, lava caves, and giant dinosaur bellies to rescue his fellow dinos from the evil wizard Sethron.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Activision em 1994, Radical Rex reinventou o jogo Baby T-Rex de Game Boy (1993) para os consoles 16-bit. Armado com baforada de fogo, rabada e skate, Rex atravessa selvas, cavernas de lava e até o interior de dinossauros gigantes para salvar sua espécie do feiticeiro Sethron.",
+  "trivia_en": "Before hitting consoles as Radical Rex, the original Game Boy game was reskinned across regions into several completely different licensed characters, including Agro Soar and Bamse.",
+  "trivia_pt": "Antes de chegar aos 16-bit como Radical Rex, o projeto original de Game Boy ganhou diversas versões licenciadas com outros personagens pelo mundo, incluindo Agro Soar e Bamse.",
+  "x_to_y": [
+    {
+      "game": "Baby T-Rex",
+      "reason_en": "The 1993 Game Boy predecessor that Radical Rex expanded and remade for 16-bit hardware.",
+      "reason_pt": "O antecessor de Game Boy de 1993 que Radical Rex expandiu e refez para os 16-bit.",
+      "type": "series"
+    },
+    {
+      "game": "Joe & Mac",
+      "reason_en": "Another bright, humorous 16-bit prehistoric action-platformer packed with dinosaurs.",
+      "reason_pt": "Outro jogo de ação e plataforma pré-histórico colorido e bem-humorado cheio de dinossauros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Radical Rex",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

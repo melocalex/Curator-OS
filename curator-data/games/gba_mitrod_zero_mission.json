@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Action-Adventure",
+  "hook_en": "Infiltrate Planet Zebes in this catalog variant of Metroid: Zero Mission, Nintendo's celebrated 2004 GBA remake.",
+  "hook_pt": "Infiltre-se no planeta Zebes nesta variante de catálogo de Metroid: Zero Mission, o aclamado remake de 2004 no GBA.",
+  "id": "gba_mitrod_zero_mission",
+  "player_en": "Speedrunners and Metroid fans treasure Zero Mission for its snappy wall-jumps, hidden bosses, and open-ended shortcuts.",
+  "player_pt": "Speedrunners e fãs de Metroid adoram Zero Mission pelos saltos na parede precisos, chefes secretos e atalhos abertos.",
+  "pub": "Nintendo",
+  "reception_en": "Shares the universal praise of Metroid: Zero Mission as a masterclass in modernizing an 8-bit classic without losing its soul.",
+  "reception_pt": "Compartilha os elogios unânimes de Metroid: Zero Mission como uma aula de como modernizar um clássico de 8 bits sem perder sua essência.",
+  "sources": "Catalog Title Mapping (Metroid: Zero Mission)",
+  "story_en": "Listed under the spelling variant \"Mitrod-zero mission\" in legacy ROM archives, this entry points directly to Metroid: Zero Mission, released by Nintendo R&D1 in 2004. Rebuilding the 1986 original from the ground up with Fusion's crisp controls, it expands Planet Zebes with redesigned areas, animated comic-style cutscenes, and an intense stealth finale. Despite the catalog typo, the underlying game remains a cornerstone of the GBA library.",
+  "story_pt": "Listado sob a grafia alternativa \"Mitrod-zero mission\" em arquivos antigos de ROMs, este registro remete diretamente a Metroid: Zero Mission, lançado pela Nintendo R&D1 em 2004. Reconstruindo o original de 1986 do zero com os controles ágeis de Fusion, o título expande o planeta Zebes com áreas redesenhadas, cenas em estilo HQ e um intenso ato final furtivo. Apesar do erro de digitação no catálogo, trata-se de um dos pilares do GBA.",
+  "trivia_en": "Clever players can reach Ridley before Kraid—or skip entire power-ups—thanks to hidden breakable blocks placed deliberately by the developers.",
+  "trivia_pt": "Jogadores atentos conseguem enfrentar Ridley antes de Kraid — ou pular melhorias inteiras — graças a blocos quebráveis escondidos propositalmente pela equipe.",
+  "x_to_y": [
+    {
+      "game": "Metroid: Zero Mission",
+      "reason_en": "The canonical title corresponding to this misspelled catalog entry.",
+      "reason_pt": "O título oficial correspondente a este registro com grafia alterada no catálogo.",
+      "type": "series"
+    },
+    {
+      "game": "Metroid Fusion",
+      "reason_en": "The 2002 GBA adventure whose responsive physics and sprite style powered Zero Mission.",
+      "reason_pt": "A aventura de 2002 do GBA cuja física responsiva e estilo visual serviram de base para Zero Mission.",
+      "type": "series"
+    }
+  ],
+  "year": "2004",
+  "title": "Mitrod-zero mission",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

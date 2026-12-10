@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action",
+  "hook_en": "Unleash Kenshiro's explosive Hokuto Shinken punches to send post-apocalyptic punks flying across the screen in Sega's 1986 hit.",
+  "hook_pt": "Desfere os socos explosivos do Hokuto Shinken com Kenshiro e faça bandidos voarem pela tela nesse clássico de 1986 da Sega.",
+  "id": "SMS_hokuto_no_ken",
+  "player_en": "Action fans celebrate its visceral boss fights and over-the-top knockbacks—and love comparing the Japanese original to its Western Black Belt reskin.",
+  "player_pt": "Fãs de ação celebram os chefes memoráveis e os golpes exagerados, adorando comparar o original japonês com a adaptação ocidental Black Belt.",
+  "pub": "Sega",
+  "reception_en": "Widely hailed as an early Master System action showcase, admired for big sprites, dramatic boss duels, and fast-paced martial arts combat.",
+  "reception_pt": "Amplamente aclamado como um dos grandes destaques de ação do início do Master System, pelos sprites grandes e lutas dramáticas contra chefes.",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan in 1986 and based on Buronson and Tetsuo Hara's iconic manga Fist of the North Star, Hokuto no Ken puts players in Kenshiro's boots on a brutal rescue mission. Battling across wasteland highways and fortresses, Kenshiro punches enemies until they burst, facing iconic rivals like Shin, Rei, Souther, and Raoh in dramatic duels.",
+  "story_pt": "Lançado no Japão em 1986 com base no lendário mangá Punho da Estrela do Norte, Hokuto no Ken coloca Kenshiro em uma jornada brutal de resgate. Atravessando estradas devastadas e fortalezas, o herói pulveriza capangas com golpes rápidos até encarar rivais clássicos como Shin, Rei, Souther e Raoh.",
+  "trivia_en": "Programmed by Sonic co-creator Yuji Naka! Because Sega lacked the manga license overseas, it was reskinned as Black Belt in the West.",
+  "trivia_pt": "Teve programação de Yuji Naka, cocriador de Sonic! Sem os direitos do mangá fora do Japão, a Sega o transformou em Black Belt no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "Black Belt (SMS)",
+      "reason_en": "The Western localization of Hokuto no Ken with new martial-arts characters and bosses.",
+      "reason_pt": "A versão ocidental do mesmo jogo, com personagens e chefes redesenhados pela Sega.",
+      "type": "series"
+    },
+    {
+      "game": "Kung Fu Kid (SMS)",
+      "reason_en": "Brisk 8-bit Sega martial arts side-scrolling action with jumping kicks and talismans.",
+      "reason_pt": "Ação lateral rápida de artes marciais da Sega no Master System com saltos e talismãs.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1986",
+  "title": "Hokuto no Ken",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

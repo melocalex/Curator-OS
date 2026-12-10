@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Racing",
+  "hook_en": "Climb from rookie underdog to Formula One world champion in Sega's fierce, rival-driven 16-bit Grand Prix classic.",
+  "hook_pt": "Saia de novato desacreditado a campeão mundial de Fórmula 1 no intenso clássico de Grande Prêmio em 16 bits da Sega.",
+  "id": "sega_super_monaco_gp",
+  "player_en": "Fans fondly recall the tense World Championship rivalries, manual gear shifting, and thrilling climb into the top team seat.",
+  "player_pt": "Fãs lembram com carinho das rivalidades intensas no Campeonato Mundial, do câmbio manual e da emocionante disputa por vaga nas equipes de ponta.",
+  "pub": "Sega",
+  "reception_en": "Celebrated on Genesis for turning a single-track 1989 arcade hit into a deep, gripping console racing career.",
+  "reception_pt": "Celebrado no Mega Drive por transformar um fliperama de pista única de 1989 em um campeonato profundo e envolvente nos consoles.",
+  "sources": "Libretro DB · Wikipedia (Super Monaco GP)",
+  "story_en": "Released as a Sega X Board arcade hit in 1989 and ported to the Genesis in 1990, Super Monaco GP is the sequel to Sega's 1979 Monaco GP. While the arcade cabinet centered on a single Monaco race, the Mega Drive edition added a full 16-race World Championship mode. Challenging rivals head-to-head lets you steal their seat at stronger teams—though falling behind threatens demotion back to the back of the grid.",
+  "story_pt": "Lançado como sucesso de fliperama na placa Sega X Board em 1989 e adaptado para o Mega Drive em 1990, Super Monaco GP é a sequência de Monaco GP (1979). Enquanto o arcade focava apenas em Mônaco, a versão de console trouxe um Campeonato Mundial completo com 16 etapas. Vencer um rival direto permite roubar sua vaga em escuderias mais rápidas — mas cair de rendimento pode mandar você de volta ao fim do grid.",
+  "trivia_en": "Before Ayrton Senna partnered with Sega for the 1992 sequel, Super Monaco GP's rival teams and drivers already parodied late-1980s Formula One stars and constructors.",
+  "trivia_pt": "Antes da parceria oficial com Ayrton Senna na sequência de 1992, as equipes e pilotos rivais de Super Monaco GP já faziam alusões bem-humoradas às estrelas da Fórmula 1 do fim dos anos 80.",
+  "x_to_y": [
+    {
+      "game": "Ayrton Senna's Super Monaco GP II",
+      "reason_en": "Direct sequel co-designed with Brazilian F1 legend Ayrton Senna featuring sharper handling and new circuits.",
+      "reason_pt": "Sequência direta com participação de Ayrton Senna, trazendo dirigibilidade mais refinada e novos circuitos.",
+      "type": "series"
+    },
+    {
+      "game": "Virtua Racing",
+      "reason_en": "Sega's next monumental leap in console Formula racing, trading sprite scaling for 3D polygons.",
+      "reason_pt": "O salto seguinte da Sega nas corridas de Fórmula nos consoles, trocando sprites escalonados por polígonos 3D.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Super Monaco GP",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

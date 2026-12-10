@@ -1,0 +1,36 @@
+{
+  "dev": "Silicon Sorcery",
+  "genre": "Sports",
+  "hook_en": "Hang glide, shred halfpipes, and ride jet skis across five sun-soaked West Coast extreme-sports events.",
+  "hook_pt": "Voe de asa-delta, encare halfpipes e acelere de jet ski em cinco modalidades radicais sob o sol da Califórnia.",
+  "id": "snes_california_games_ii",
+  "player_en": "Fans of Epyx's original miss the iconic footbag event, yet still enjoy the snowboarding and hang-gliding challenges for quick 90s nostalgia.",
+  "player_pt": "Fãs do primeiro jogo sentem falta da embaixadinha clássica, mas ainda curtem o snowboarding e a asa-delta como uma dose rápida de nostalgia dos anos 90.",
+  "pub": "DTMC",
+  "reception_en": "Mixed reviews praised the colorful Mode 7-style hang gliding and five distinct events, while noting uneven controls—especially on jet skiing and skateboarding.",
+  "reception_pt": "Críticas mistas elogiaram o voo de asa-delta e a variedade das cinco provas, mas apontaram controles irregulares, sobretudo no jet ski e no skate.",
+  "sources": "Libretro DB · Wikipedia (California Games II)",
+  "story_en": "Following Epyx's 1987 smash California Games, Silicon Sorcery and DTMC brought California Games II from home computers to the SNES in 1992–1993. Up to eight players take turns chasing high scores across five sunny disciplines: hang gliding, jet skiing, snowboarding, bodyboarding, and concrete-pipe skateboarding.",
+  "story_pt": "Dando sequência ao sucesso de 1987 da Epyx, a Silicon Sorcery e a DTMC levaram California Games II dos computadores para o SNES entre 1992 e 1993. Até oito jogadores se revezam em busca de recordes por cinco provas ensolaradas: asa-delta, jet ski, snowboarding, bodyboard e skate em tubulações.",
+  "trivia_en": "An Atari Lynx port of California Games II was previewed in magazines following the handheld's hit version of the first game, but it was ultimately canceled.",
+  "trivia_pt": "Uma versão de California Games II para o portátil Atari Lynx chegou a ser exibida em revistas após o sucesso do primeiro jogo no aparelho, mas acabou cancelada.",
+  "x_to_y": [
+    {
+      "game": "California Games",
+      "reason_en": "Epyx's iconic 1987 original featuring BMX, surfing, and the unforgettable footbag event.",
+      "reason_pt": "O clássico original de 1987 da Epyx com BMX, surfe e a inesquecível embaixadinha.",
+      "type": "series"
+    },
+    {
+      "game": "T&C Surf Designs: Wood & Water Rage",
+      "reason_en": "Another retro West Coast extreme-sports staple centered on surfing and skating thrills.",
+      "reason_pt": "Outro ícone retrô de esportes radicais californianos focado em surfe e skate.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "California Games II",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

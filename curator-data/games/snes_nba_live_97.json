@@ -1,0 +1,42 @@
+{
+  "dev": "Electronic Arts",
+  "genre": "Sports",
+  "hook_en": "The 1996–97 NBA season arrives on SNES with refined isometric 5-on-5 action, total-control passing, and classic 90s rosters.",
+  "hook_pt": "A temporada 1996–97 da NBA chega ao SNES com ação isométrica 5 contra 5 refinada, controle total de passes e elencos clássicos.",
+  "id": "snes_nba_live_97",
+  "player_en": "Nostalgic NBA fans enjoy revisiting the stacked 1996 draft class—like Allen Iverson's rookie year—on reliable 16-bit isometric hardware.",
+  "player_pt": "Fãs nostálgicos da NBA gostam de reviver a lendária classe de calouros de 1996 — como a estreia de Allen Iverson — na sólida jogabilidade isométrica dos 16 bits.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics noted that while 3D polygonal ports on PlayStation and Saturn stole the spotlight in 1996, the SNES version of NBA Live 97 remained a smooth, dependable 16-bit basketball update.",
+  "reception_pt": "Críticos observaram que, embora as versões 3D poligonais de PlayStation e Saturn roubassem os holofotes em 1996, o NBA Live 97 de SNES seguia sendo uma atualização sólida e competente nos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (NBA Live 97)",
+  "story_en": "Published by Electronic Arts in 1996, NBA Live 97 marked the franchise's leap into 3D polygonal players on CD consoles and PC, while keeping the trusted 16-bit isometric sprite engine on SNES and Genesis. It updated rosters for the 1996–97 season, refined offensive playbooks, and added tighter passing mechanics.",
+  "story_pt": "Publicado pela Electronic Arts em 1996, NBA Live 97 marcou a transição para jogadores poligonais em 3D nos consoles de CD e PC, mantendo o consagrado motor isométrico em sprites no SNES e Mega Drive. O cartucho atualizou elencos para 1996–97, refinou jogadas ofensivas e melhorou os passes.",
+  "trivia_en": "This entry featured Mitch Richmond on its cover and brought the iconic 1996 NBA rookie class—featuring Kobe Bryant, Allen Iverson, and Ray Allen—to 16-bit cartridges.",
+  "trivia_pt": "A edição trouxe Mitch Richmond na capa e levou a histórica geração de calouros de 1996 — como Kobe Bryant, Allen Iverson e Ray Allen — aos cartuchos 16 bits.",
+  "x_to_y": [
+    {
+      "game": "NBA Live 96",
+      "reason_en": "The brisk 1995 predecessor sharing the exact same crisp 16-bit isometric engine.",
+      "reason_pt": "O antecessor ágil de 1995 com o mesmo motor isométrico nítido dos 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Live 98",
+      "reason_en": "The final curtain call for NBA Live on the Super Nintendo.",
+      "reason_pt": "A despedida final da série NBA Live no Super Nintendo.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Hang Time",
+      "reason_en": "Pairs up for a 1996 SNES double-header when you want arcade chaos instead of sim rules.",
+      "reason_pt": "Faz dobradinha de 1996 no SNES para quem preferir caos arcade em vez de simulação.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "NBA Live 97",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

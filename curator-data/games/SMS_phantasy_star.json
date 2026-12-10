@@ -1,0 +1,43 @@
+{
+  "dev": "SEGA",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Join Alis Landale across three planets in SEGA's groundbreaking 8-bit sci-fi RPG that redefined console storytelling.",
+  "hook_pt": "Embarque com Alis Landale por três planetas no revolucionário RPG espacial da SEGA que marcou época nos 8 bits.",
+  "id": "SMS_phantasy_star",
+  "player_en": "Retro RPG fans praise its smooth 3D first-person dungeons, expressive anime cutscenes, and ahead-of-its-time female protagonist, alongside Tectoy's historic Brazilian localization.",
+  "player_pt": "Fãs de RPGs clássicos elogiam os calabouços 3D fluidos em primeira pessoa, as cenas ilustradas e a protagonismo marcante de Alis, além da histórica tradução da Tectoy no Brasil.",
+  "pub": "SEGA",
+  "reception_en": "Widely acclaimed as one of the finest 8-bit console RPGs, it was praised for pushing Master System hardware with pseudo-3D dungeons and animated battles.",
+  "reception_pt": "Amplamente aclamado como um dos melhores RPGs dos 8 bits, destacou-se por levar o Master System ao limite com calabouços em pseudo-3D e batalhas animadas.",
+  "release_date": "1987-12-20",
+  "sources": "Libretro DB · Wikipedia (Phantasy Star (video game)) · Wikipedia PT",
+  "story_en": "Developed by SEGA for the Master System and originally released in Japan in December 1987, Phantasy Star was one of the earliest console JRPGs to blend science fiction and fantasy. Following her brother Nero's death, Alis journeys across the Algol star system with Myau, Odin, and Noah to overthrow the tyrannical King Lassic. Its 4-megabit cartridge packed animated monster portraits, planetary travel, and smooth first-person dungeon crawling.",
+  "story_pt": "Desenvolvido pela SEGA para o Master System e lançado originalmente no Japão em dezembro de 1987, Phantasy Star foi um dos primeiros JRPGs de console a unir ficção científica e fantasia. Após a morte de seu irmão Nero, Alis viaja pelo sistema estelar de Algol ao lado de Myau, Odin e Noah para derrubar o tirano Rei Lassic. O cartucho de 4 megabits impressionou com monstros animados em combate, viagens entre planetas e exploração fluida de labirintos em primeira pessoa.",
+  "trivia_en": "In 1991, Tectoy officially localized Phantasy Star into Brazilian Portuguese for the Master System, making it one of the earliest major console RPGs translated for Brazilian players.",
+  "trivia_pt": "Em 1991, a Tectoy lançou Phantasy Star oficialmente traduzido para o português no Brasil, tornando-o um dos primeiros grandes RPGs de console localizados no país.",
+  "x_to_y": [
+    {
+      "game": "Phantasy Star II",
+      "reason_en": "The darker 16-bit sequel that expands the Algol star system's lore and turn-based combat.",
+      "reason_pt": "A sequência mais sombria nos 16 bits, que expande a mitologia do sistema Algol e os combates por turnos.",
+      "type": "series"
+    },
+    {
+      "game": "Ys: The Vanished Omens",
+      "reason_en": "Another cornerstone 8-bit Master System RPG with memorable music and a heroic quest.",
+      "reason_pt": "Outro RPG essencial do Master System nos 8 bits, com trilha memorável e jornada épica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Miracle Warriors: Seal of the Dark Lord",
+      "reason_en": "A classic Master System turn-based RPG featuring party recruitment and first-person battle views.",
+      "reason_pt": "Um RPG clássico de turnos do Master System com recrutamento de aliados e batalhas em primeira pessoa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1987",
+  "title": "Phantasy Star",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

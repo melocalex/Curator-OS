@@ -1,0 +1,36 @@
+{
+  "dev": "Tecmo",
+  "genre": "Sports",
+  "hook_en": "An archival title variant of Tecmo's 16-bit gridiron lineup preserving the fast, hard-hitting football formula on SNES.",
+  "hook_pt": "Uma variante de arquivo da linha de futebol americano 16 bits da Tecmo que preserva a fórmula veloz e intensa no SNES.",
+  "id": "snes_tecmo_wuper_bowl",
+  "player_en": "Archival collectors and preservationists catalog this entry alongside Tecmo's 16-bit football releases for completeness and ROM history.",
+  "player_pt": "Colecionadores e preservacionistas catalogam este registro ao lado dos lançamentos de futebol americano da Tecmo para completar o acervo histórico de ROMs.",
+  "pub": "Tecmo",
+  "reception_en": "No separate contemporary critical consensus exists for this catalog variant; reception mirrors the well-regarded 16-bit Tecmo Super Bowl series.",
+  "reception_pt": "Não há recepção crítica separada para esta variante de catálogo; a avaliação acompanha a boa reputação da série Tecmo Super Bowl nos 16 bits.",
+  "sources": "Libretro DB · Retro Preservation Archive",
+  "story_en": "Cataloged in retro preservation databases under the title \"TECMO WUPER BOWL,\" this SNES entry corresponds to an alternate or typo-labeled ROM variant tied to Tecmo's Super Bowl football series. Built around 16-bit side-scrolling gridiron plays, it keeps the snappy pass-and-run loop and playbook selection synonymous with Tecmo's early-1990s sports library. Archival databases preserve it primarily to document regional dumps, hacks, or labeling anomalies.",
+  "story_pt": "Catalogado em bancos de preservação retrô sob o título \"TECMO WUPER BOWL\", este registro de SNES refere-se a uma variante alternativa ou com erro de grafia ligada à série Tecmo Super Bowl. Baseado nas partidas laterais em 16 bits, mantém o ritmo ágil de passes, corridas e escolha de jogadas típico da biblioteca esportiva da Tecmo nos anos 1990. Seu registro é preservado principalmente para documentar dumps alternativos, modificações ou curiosidades de catalogação.",
+  "trivia_en": "The unusual \"Wuper\" spelling is a well-known catalog quirk rather than an official Tecmo franchise spin-off.",
+  "trivia_pt": "A grafia curiosa \"Wuper\" é uma peculiaridade conhecida de catalogação de arquivos, e não um derivado oficial da Tecmo.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "The official 1993 SNES release from which Tecmo's 16-bit football catalog originates.",
+      "reason_pt": "O lançamento oficial de 1993 no SNES que origina todo o catálogo 16 bits da série.",
+      "type": "series"
+    },
+    {
+      "game": "Tecmo Super Bowl II: Special Edition",
+      "reason_en": "The expanded 1995 follow-up with multi-season progression.",
+      "reason_pt": "A continuação expandida de 1995 com múltiplas temporadas.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "TECMO WUPER BOWL",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

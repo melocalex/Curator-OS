@@ -1,0 +1,43 @@
+{
+  "dev": "Maxis Software",
+  "genre": "Simulation",
+  "hook_en": "Zone neighborhoods, balance budgets, and fend off Bowser in Nintendo and Maxis's unforgettable SNES city-building classic.",
+  "hook_pt": "Zoneie bairros, equilibre o orçamento e enfrente até o Bowser no inesquecível clássico de construção de cidades da Nintendo e Maxis.",
+  "id": "snes_simcity",
+  "player_en": "Considered one of the SNES's cosiest obsessions, fans still hum Soyo Oka's gentle town melodies while building donuts of residential zones and unlocking the coveted Mario statue.",
+  "player_pt": "Considerado um dos maiores vícios relaxantes do SNES, fãs ainda cantarolam as melodias calmas de Soyo Oka enquanto erguem bairros em anel e buscam a cobiçada estátua do Mario.",
+  "pub": "Nintendo",
+  "reception_en": "SimCity on SNES earned universal acclaim as a showcase launch-window title, praised for adapting Will Wright's 1989 PC hit seamlessly to a gamepad while adding unmistakable Nintendo charm.",
+  "reception_pt": "SimCity no SNES conquistou aclamação unânime na janela de lançamento do console, elogiado por adaptar com perfeição o sucesso de PC de 1989 ao controle tradicional e acrescentar o carisma inconfundível da Nintendo.",
+  "release_date": "1991-04-26",
+  "sources": "Libretro DB · Wikipedia (SimCity) · Wikipedia PT",
+  "story_en": "Originally created by Will Wright and published by Maxis in 1989, SimCity was co-developed for the Super Nintendo in 1991 by Maxis and Nintendo EAD under Shigeru Miyamoto's oversight. Players step into the role of mayor—advised by green-haired Dr. Wright—to lay roads, power plants, rails, and residential, commercial, and industrial zones while watching their metropolis shift across four seasons. Nintendo infused the cartridge with special gift buildings, unique scenarios, and a classic Mario cameo if your city hits Megalopolis status.",
+  "story_pt": "Criado originalmente por Will Wright e lançado pela Maxis em 1989, SimCity foi codesenvolvido para o Super Nintendo em 1991 pela Maxis e pela Nintendo EAD sob supervisão de Shigeru Miyamoto. Na pele do prefeito — aconselhado pelo simpático Dr. Wright de cabelo verde — você planeja ruas, usinas, ferrovias e zonas urbanas vendo a metrópole mudar ao longo das quatro estações. A Nintendo encheu o cartucho com prédios de presente, cenários inéditos e uma aparição especial do Mario ao atingir o status de Megalópole.",
+  "trivia_en": "To keep disasters Nintendo-flavored, the giant monster attacking your city in the SNES version isn't Godzilla—it's Bowser himself stomping through downtown, and Dr. Wright later cameoed in Link's Awakening and Smash Bros.",
+  "trivia_pt": "Para dar um toque da casa aos desastres, o monstro gigante que ataca a cidade no SNES não é o Godzilla, mas o próprio Bowser pisoteando o centro — e o Dr. Wright ainda fez participações em Zelda: Link's Awakening e Smash Bros.",
+  "x_to_y": [
+    {
+      "game": "SimCity 2000",
+      "reason_en": "The ambitious isometric sequel introducing terrain elevation, subways, and towering arcologies.",
+      "reason_pt": "A sequência isométrica ambiciosa que trouxe relevo no terreno, metrôs e arcologias gigantescas.",
+      "type": "series"
+    },
+    {
+      "game": "SimAnt",
+      "reason_en": "Will Wright's backyard ecological simulation also tailored to the Super Nintendo.",
+      "reason_pt": "O simulador ecológico de quintal de Will Wright também adaptado para o Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ActRaiser",
+      "reason_en": "Square and Quintet's SNES classic pairing side-scrolling action with satisfying town-building growth.",
+      "reason_pt": "Clássico do SNES da Quintet e Enix que combina ação lateral com um viciante crescimento de cidades.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "SimCity",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

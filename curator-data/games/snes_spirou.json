@@ -1,0 +1,36 @@
+{
+  "dev": "Infogrames",
+  "genre": "Action",
+  "hook_en": "Join Belgian comic hero Spirou on a globe-trotting, European-exclusive platforming quest packed with classic Infogrames flair.",
+  "hook_pt": "Acompanhe o herói belga dos quadrinhos Spirou em uma jornada de plataforma exclusiva da Europa com a marca clássica da Infogrames.",
+  "id": "snes_spirou",
+  "player_en": "European retro fans remember Spirou warmly for its expressive Franco-Belgian cartoon animation and varied gimmicks, while noting its trademark unforgiving Infogrames difficulty.",
+  "player_pt": "Jogadores retrô europeus lembram com carinho de Spirou pela animação fiel aos quadrinhos franco-belgas e fases variadas, mas reconhecem a dificuldade implacável típica da Infogrames.",
+  "pub": "Infogrames",
+  "reception_en": "Praised in European gaming magazines for faithfully capturing the look and humor of the Spirou et Fantasio comics, though reviewers noted stiff hit detection and tough platforming leaps.",
+  "reception_pt": "Elogiado por revistas europeias por capturar o traço e o humor dos quadrinhos Spirou et Fantasio, ainda que análises tenham apontado detecção de impacto rígida e saltos exigentes.",
+  "sources": "Libretro DB · Wikipedia (Spirou (video game))",
+  "story_en": "Developed and published by Infogrames in 1996 for SNES (following a 1995 Sega Mega Drive debut), Spirou adapts the beloved Franco-Belgian comic strip Spirou et Fantasio. When Count Champignac is abducted by the villainous Cyanida, bellhop-turned-adventurer Spirou and his pet squirrel Spip race across New York, submarines, and tropical jungles to rescue him. Each stage mixes run-and-jump exploration with quirky comic gadgets and vehicle segments.",
+  "story_pt": "Desenvolvido e publicado pela Infogrames em 1996 para SNES (após estrear no Mega Drive em 1995), Spirou adapta a clássica série de quadrinhos franco-belga Spirou et Fantasio. Quando o Conde de Champignac é sequestrado pela vilã Cyanida, o mensageiro aventureiro Spirou e seu esquilo Spip cruzam Nova York, submarinos e selvas para salvá-lo. Cada fase mistura plataforma tradicional com engenhocas curiosas e trechos em veículos.",
+  "trivia_en": "Spirou never received a North American SNES release, making it one of several charming Franco-Belgian comic adaptations—alongside Tintin and Asterix—kept exclusive to PAL territories on the console.",
+  "trivia_pt": "Spirou nunca foi lançado para SNES na América do Norte, integrando a lista de adaptações de HQs franco-belgas — como Tintin e Asterix — exclusivas dos territórios PAL no console.",
+  "x_to_y": [
+    {
+      "game": "Tintin in Tibet",
+      "reason_en": "Another Infogrames Franco-Belgian comic platformer on SNES with lush animation and steep challenge.",
+      "reason_pt": "Outro plataforma da Infogrames baseado em HQ franco-belga no SNES com bela animação e desafio alto.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Smurfs",
+      "reason_en": "Fellow European Infogrames SNES platformer drawn directly from classic Belgian comics.",
+      "reason_pt": "Outro plataforma europeu da Infogrames no SNES adaptado diretamente de clássicos quadrinhos belgas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Spirou",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

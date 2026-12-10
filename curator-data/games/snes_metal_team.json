@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure, undocumented entry preserved in SNES ROM preservation catalogs with little verified release history.",
+  "hook_pt": "Um registro obscuro e pouco documentado preservado em catálogos de ROMs do SNES sem histórico comercial confirmado.",
+  "id": "snes_metal_team",
+  "player_en": "Preservationists and ROM archivists occasionally investigate obscure entries like this when sorting unverified, homebrew, or proto-era SNES dumps.",
+  "player_pt": "Preservadores e arquivistas de ROMs ocasionalmente investigam registros obscuros como este ao catalogar dumps não verificados, homebrews ou protótipos do SNES.",
+  "pub": "Unknown",
+  "reception_en": "No contemporaneous commercial reviews or verified critical reception records exist for Metal team on the Super Nintendo.",
+  "reception_pt": "Não há registros verificados de análises contemporâneas ou recepção comercial para Metal team no Super Nintendo.",
+  "sources": "Libretro DB",
+  "story_en": "Metal team appears in certain SNES ROM preservation databases without confirmed developer, publisher, or retail release documentation. As a result, its origin—whether an obscure unlicensed project, prototype build, or catalog anomaly—remains unverified in standard retro histories.",
+  "story_pt": "Metal team aparece em determinados catálogos de preservação de ROMs do SNES sem documentação confirmada de estúdio, publicadora ou lançamento comercial. Por isso, sua origem exata — seja um projeto não licenciado, protótipo ou anomalia de catálogo — permanece sem verificação nos registros históricos tradicionais.",
+  "trivia_en": "Retro databases like Libretro DB often retain obscure or poorly documented ROM filenames alongside retail cartridges to maintain complete preservation checksums.",
+  "trivia_pt": "Bancos retrô como o Libretro DB costumam manter nomes de ROMs obscuros ou pouco documentados junto aos cartuchos oficiais para preservar checksums completos.",
+  "x_to_y": [
+    {
+      "game": "Metal Warriors",
+      "reason_en": "A fully documented SNES mech-action classic with a similar title motif.",
+      "reason_pt": "Um clássico de ação com mechas do SNES amplamente documentado e de nome parecido.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Metal Marines",
+      "reason_en": "Another SNES 'Metal' title with verified Namco tactical heritage.",
+      "reason_pt": "Outro título 'Metal' do SNES, este com autoria verificada da Namco.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990s",
+  "title": "Metal team",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

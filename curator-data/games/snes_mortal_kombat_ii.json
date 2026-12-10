@@ -1,0 +1,42 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Action",
+  "hook_en": "Uncensored gore, secret smoke-filled fights, and a deeper roster make this arguably the finest 16-bit fighting port of its era.",
+  "hook_pt": "Sangue sem censura, lutas secretas e elenco ampliado fazem desta uma das melhores conversões de luta da era 16 bits.",
+  "id": "snes_mortal_kombat_ii",
+  "player_en": "Retro fighting fans widely hail MKII as the peak of classic Mortal Kombat, praising the SNES port's arcade-accurate audio, vibrant visuals, and secret character hunts.",
+  "player_pt": "Fãs de luta retrô costumam apontar MKII como o auge da fase clássica da série, elogiando o áudio fiel ao arcade, os visuais nítidos e a caça aos personagens secretos no SNES.",
+  "pub": "Acclaim",
+  "reception_en": "Mortal Kombat II on SNES earned glowing reviews across the board, celebrated for fixing the original's censorship, sharpening controls, and delivering an astonishingly faithful home conversion.",
+  "reception_pt": "Mortal Kombat II no SNES recebeu críticas elogiosas em massa por abandonar a censura do primeiro jogo, refinar os controles e entregar uma conversão caseira surpreendentemente fiel ao arcade.",
+  "sources": "Libretro DB · Wikipedia (Mortal Kombat II)",
+  "story_en": "Ported to the Super Nintendo by Sculptured Software and published by Acclaim in 1994, Mortal Kombat II expanded Midway's arcade phenomenon to 12 playable warriors plus hidden foes. Armed with Babalities, Friendships, stage Fatalities, and uncensored red blood, it became one of Nintendo's biggest 16-bit showcases.",
+  "story_pt": "Adaptado ao Super Nintendo pela Sculptured Software e publicado pela Acclaim em 1994, Mortal Kombat II expandiu o fenômeno dos arcades para 12 lutadores jogáveis e oponentes secretos. Com Babalities, Friendships, Fatalities de cenário e sangue liberado, virou um dos maiores sucessos do SNES.",
+  "trivia_en": "Nintendo of America allowed red blood in the SNES version of MKII after the ESRB rating system launched—and the uncensored cartridge quickly outsold its rivals.",
+  "trivia_pt": "A Nintendo of America liberou o sangue vermelho na versão de SNES de MKII após a adoção da classificação etária ESRB, e o cartucho sem censura disparou nas vendas.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat",
+      "reason_en": "Where the digitized tournament began in 1993 before MKII perfected the formula.",
+      "reason_pt": "Onde o torneio digitalizado começou em 1993 antes de MKII aperfeiçoar a fórmula.",
+      "type": "series"
+    },
+    {
+      "game": "Mortal Kombat 3",
+      "reason_en": "Accelerates the pace with Run buttons and chain combos on the SNES.",
+      "reason_pt": "Acelera o ritmo no SNES com botão de corrida e combos em cadeia.",
+      "type": "series"
+    },
+    {
+      "game": "Super Street Fighter II",
+      "reason_en": "Completes the ultimate 1994 SNES 16-bit fighting rivalry.",
+      "reason_pt": "Completa a rivalidade definitiva dos jogos de luta 16 bits de 1994 no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mortal Kombat II",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

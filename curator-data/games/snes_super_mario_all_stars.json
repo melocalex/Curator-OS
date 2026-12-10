@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Platform / Compilation",
+  "hook_en": "Four legendary 8-bit Mario adventures shine in lush 16-bit pixels with battery saves and remastered audio on one golden cartridge.",
+  "hook_pt": "Quatro aventuras lendárias de Mario nos 8 bits renascem em 16 bits vibrantes, com salvamento por bateria e áudio remasterizado em um só cartucho.",
+  "id": "snes_super_mario_all_stars",
+  "player_en": "Fans cherish it as the definitive 90s preservation package—especially for making Japan's brutal Lost Levels accessible worldwide with battery saves.",
+  "player_pt": "Fãs reverenciam o cartucho como a coletânea definitiva dos anos 90 — sobretudo por finalmente trazer o implacável The Lost Levels ao Ocidente com sistema de save.",
+  "pub": "Nintendo",
+  "reception_en": "Universally acclaimed upon its 1993 release as one of the finest remastered compilations ever produced, selling over 10 million copies worldwide.",
+  "reception_pt": "Aclamado mundialmente no lançamento em 1993 como uma das melhores coletâneas remasterizadas já feitas, ultrapassando a marca de 10 milhões de cópias vendidas.",
+  "sources": "Libretro DB · Wikipedia (Super Mario All-Stars)",
+  "story_en": "Crafted by Nintendo EAD in 1993, Super Mario All-Stars (Super Mario Collection in Japan) completely overhauls four NES and Famicom Disk System classics: Super Mario Bros., Super Mario Bros.: The Lost Levels, Super Mario Bros. 2, and Super Mario Bros. 3. Every sprite, parallax backdrop, and Koji Kondo melody was rebuilt for Super NES hardware, topped off with battery-backed save slots.",
+  "story_pt": "Criado pela Nintendo EAD em 1993, Super Mario All-Stars (Super Mario Collection no Japão) refaz por completo quatro clássicos de NES e Famicom Disk System: Super Mario Bros., The Lost Levels, Super Mario Bros. 2 e Super Mario Bros. 3. Sprites, cenários em camadas e trilhas de Koji Kondo foram reconstruídos para o SNES com direito a salvamento em bateria.",
+  "trivia_en": "Super Mario Bros.: The Lost Levels—considered too punishing for North America in 1986—made its official Western debut inside this compilation.",
+  "trivia_pt": "Super Mario Bros.: The Lost Levels — considerado difícil demais para o Ocidente em 1986 — fez sua estreia oficial fora do Japão justamente dentro desta coletânea.",
+  "x_to_y": [
+    {
+      "game": "Super Mario All-Stars + Super Mario World",
+      "reason_en": "Adds Super Mario World to the cartridge for the ultimate five-game 16-bit Mario collection.",
+      "reason_pt": "Adiciona Super Mario World ao cartucho para formar o pacote supremo com cinco clássicos de Mario.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario World",
+      "reason_en": "The native 16-bit masterpiece that picks up right where the remastered NES trilogy leaves off.",
+      "reason_pt": "A obra-prima nativa de 16 bits que continua perfeitamente o legado da trilogia remasterizada.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Mario All-Stars",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

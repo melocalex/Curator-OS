@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Beat'em Up",
+  "hook_en": "Team up with Venom in red-hot, Green Jellÿ-fueled street brawls to stop Carnage's blood-soaked rampage.",
+  "hook_pt": "Una forças com Venom em brigas de rua frenéticas ao som de Green Jellÿ para deter o caos sangrento do Carnificina.",
+  "id": "snes_spider_man_venom_maximum_carnage",
+  "player_en": "Retro beat-'em-up fans cherish its iconic red cartridge, comic-panel cutscenes, and cameo system, despite notorious late-game difficulty spikes.",
+  "player_pt": "Fãs de beat 'em up retrô adoram o icônico cartucho vermelho, as cenas em quadros de HQ e os aliados de apoio, apesar dos picos famosos de dificuldade na reta final.",
+  "pub": "LJN",
+  "reception_en": "Earned solid contemporary praise for capturing the 1993 comic crossover's grit and featuring a hard-rock soundtrack by Green Jellÿ, though reviewers noted repetitive enemy waves and high difficulty.",
+  "reception_pt": "Conquistou elogios na época por capturar o clima sombrio da saga dos quadrinhos de 1993 e pela trilha rock de Green Jellÿ, embora a crítica tenha apontado inimigos repetitivos e desafio elevado.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Software Creations and published by LJN in 1994, Spider-Man and Venom: Maximum Carnage adapts the sprawling Marvel comic crossover of the same name into a single-player brawler. Players switch between Spider-Man's nimble web-slinging and Venom's brute symbiote strength while summoning Marvel allies like Captain America, Cloak & Dagger, and Black Cat for screen-clearing assists. Its striking presentation used genuine comic book artwork by Mark Bagley and Tom Lyle for story interludes.",
+  "story_pt": "Desenvolvido pela Software Creations e publicado pela LJN em 1994, Spider-Man and Venom: Maximum Carnage adapta a grande saga dos quadrinhos da Marvel para um beat 'em up solo. O jogador alterna entre a agilidade com teias do Homem-Aranha e a força bruta do Venom, podendo chamar heróis como Capitão América, Manto e Adaga e Gata Negra para ataques especiais. As cenas de história usam arte original dos quadrinistas Mark Bagley e Tom Lyle.",
+  "trivia_en": "Initial copies famously shipped on bright crimson-red cartridges—a rarity on the SNES—and featured synthesized music by comedy-metal band Green Jellÿ, whose song 'Carnage Rules' opened the game.",
+  "trivia_pt": "As primeiras tiragens ficaram famosas pelo cartucho vermelho-carmim — raríssimo no SNES — e pela trilha sintetizada da banda Green Jellÿ, cuja faixa 'Carnage Rules' abre o jogo.",
+  "x_to_y": [
+    {
+      "game": "Venom/Spider-Man: Separation Anxiety",
+      "reason_en": "The direct sequel adding two-player co-op support to the same symbiote brawler formula.",
+      "reason_pt": "A sequência direta que enfim adicionou modo cooperativo para dois jogadores à mesma fórmula.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight 3",
+      "reason_en": "For players seeking deep 16-bit SNES street brawling with smoother crowd control.",
+      "reason_pt": "Para quem busca pancadaria de rua em 16 bits no SNES com controle de multidões mais fluido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Spider-Man - Venom - Maximum Carnage",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

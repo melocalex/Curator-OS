@@ -1,0 +1,42 @@
+{
+  "dev": "Eurocom Entertainment Software",
+  "genre": "Platform",
+  "hook_en": "Team up as Riggs and Murtaugh in this punchy run-and-gun action platformer inspired by Lethal Weapon 3.",
+  "hook_pt": "Assuma o controle de Riggs e Murtaugh neste jogo de ação e tiro lateral inspirado na saga Máquina Mortífera.",
+  "id": "snes_lethal_weapon",
+  "player_en": "Retro fans appreciate the crisp Jeroen Tel soundtrack and character-switching option, though the unforgiving maze stages and limited ammo can frustrate.",
+  "player_pt": "Jogadores retrô elogiam a trilha empolgante de Jeroen Tel e a escolha entre os dois detetives, mas as fases labirínticas e munição escassa podem frustrar.",
+  "pub": "Ocean",
+  "reception_en": "Reviews were mixed to average: critics liked the music and film atmosphere but faulted repetitive shooting and tricky platform jumps.",
+  "reception_pt": "As análises da época ficaram na média: elogiaram a música e o clima dos filmes, mas criticaram o tiroteio repetitivo e os saltos imprecisos.",
+  "sources": "Libretro DB · Wikipedia (Lethal Weapon (video game))",
+  "story_en": "Developed by Eurocom and published by Ocean in 1992 to coincide with Lethal Weapon 3, this action platformer lets players choose between Martin Riggs and Roger Murtaugh across four mission hubs. Players explore sewers, shipping yards, and malls while gunning down thugs and collecting limited bullets and grenades. Despite carrying the blockbuster name, its structure owes much to classic European run-and-gun platform design.",
+  "story_pt": "Desenvolvido pela Eurocom e publicado pela Ocean em 1992 junto com a estreia de Máquina Mortífera 3, o jogo permite escolher entre os detetives Martin Riggs e Roger Murtaugh em quatro missões. Você percorre esgotos, docas e shoppings enfrentando criminosos enquanto economiza munição e granadas. Apesar do nome hollywoodiano, a estrutura segue o estilo clássico dos jogos europeus de ação e plataforma.",
+  "trivia_en": "The SNES version's energetic soundtrack was composed by Dutch chiptune legend Jeroen Tel of Maniacs of Noise.",
+  "trivia_pt": "A trilha sonora energética da versão de Super Nintendo foi composta pelo lendário músico holandês de chiptune Jeroen Tel, do grupo Maniacs of Noise.",
+  "x_to_y": [
+    {
+      "game": "The Blues Brothers",
+      "reason_en": "Another bouncy early-90s licensed movie platformer with upbeat music and European design roots.",
+      "reason_pt": "Outro jogo de plataforma licenciado dos anos 90 com ótima música e raízes no desenvolvimento europeu.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Robocop 3",
+      "reason_en": "Shares Ocean's signature tough 16-bit movie-tie-in platforming and run-and-gun combat.",
+      "reason_pt": "Compartilha o estilo desafiador de ação e tiro dos licenciados da Ocean nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rolling Thunder 2",
+      "reason_en": "Delivers sleek arcade spy gunplay and tight platform pacing if you want pure action polish.",
+      "reason_pt": "Entrega ação policial e tiroteio arcade muito mais afiados para quem busca precisão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Lethal Weapon",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

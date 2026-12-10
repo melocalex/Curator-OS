@@ -1,0 +1,42 @@
+{
+  "dev": "Aspect",
+  "genre": "Platform",
+  "hook_en": "Take flight as Tails or tear through loops with Sonic's Strike Dash in this breezy 8-bit Sega favorite.",
+  "hook_pt": "Voe pelos céus com Tails ou dispare com o Strike Dash de Sonic neste favorito leve em 8-bit da Sega.",
+  "id": "gg_sonic_chaos",
+  "player_en": "Sonic fans celebrate it for making Tails playable for the first time in 8-bit and for its playful Rocket Shoes and Pogo Spring gadgets, even if veterans find it easier than Sonic 2.",
+  "player_pt": "Fãs de Sonic celebram a estreia de Tails jogável em 8-bit e itens divertidos como as botas foguete e a mola pula-pula, mesmo sendo considerado mais fácil que Sonic 2.",
+  "pub": "SEGA",
+  "reception_en": "Received warmly upon release in 1993 for bringing bigger, brighter sprites, smoother scrolling, and joyful power-ups to the Game Gear's Sonic lineup.",
+  "reception_pt": "Bem recebido em 1993 por entregar sprites maiores e mais vibrantes, rolagem fluida e poderes divertidos à linha Sonic do Game Gear.",
+  "sources": "Libretro DB · Wikipedia (Sonic Chaos) · Wikipedia PT",
+  "story_en": "Developed by Aspect and published by Sega in 1993 (under the title Sonic & Tails in Japan), Sonic Chaos marks a bright evolution for Sonic's 8-bit handheld adventures. When Dr. Robotnik steals the Chaos Emeralds—threatening South Island with collapse—both Sonic and Tails step up as selectable heroes across six original zones. Tails brings full free-flight control to bypass tricky gaps, while Sonic debuts a quick-burst Strike Dash plus wild power-ups like Pogo Springs and Rocket Shoes.",
+  "story_pt": "Desenvolvido pela Aspect e publicado pela Sega em 1993 (com o título Sonic & Tails no Japão), Sonic Chaos marca uma evolução vibrante nas aventuras 8-bit do ouriço. Quando o Dr. Robotnik rouba as Esmeraldas do Caos, tanto Sonic quanto Tails entram em cena como personagens jogáveis em seis zonas inéditas. Tails pode voar livremente para superar abismos, enquanto Sonic estreia o Strike Dash e itens malucos como a mola pula-pula e as botas com foguete.",
+  "trivia_en": "Sonic Chaos was the first 8-bit Sonic game to let you control Tails directly—and its Japanese name, Sonic & Tails, launched a sub-branding continued in Sonic Triple Trouble (Sonic & Tails 2).",
+  "trivia_pt": "Sonic Chaos foi o primeiro jogo 8-bit da série a permitir controlar Tails diretamente, inaugurando no Japão a linha Sonic & Tails que continuaria em Sonic Triple Trouble.",
+  "x_to_y": [
+    {
+      "game": "Sonic the Hedgehog 2 (Game Gear)",
+      "reason_en": "Aspect's tougher 1992 precursor packed with minecarts, hang-gliders, and classic challenge.",
+      "reason_pt": "O antecessor mais desafiador de 1992 da Aspect, cheio de carrinhos de mina e asa-delta.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic Triple Trouble",
+      "reason_en": "The direct 1994 Game Gear follow-up expanding Tails' gadgets and introducing Fang the Sniper.",
+      "reason_pt": "A continuação direta de 1994 no Game Gear que expande os acessórios e apresenta Fang the Sniper.",
+      "type": "series"
+    },
+    {
+      "game": "Ristar (Game Gear)",
+      "reason_en": "Bright 8-bit Sega platforming brimming with springy physics and cheerful worlds.",
+      "reason_pt": "Plataforma 8-bit da Sega vibrante, cheio de física criativa e mundos alegres.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Sonic Chaos",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

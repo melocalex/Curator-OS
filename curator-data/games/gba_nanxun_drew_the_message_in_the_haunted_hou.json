@@ -1,0 +1,36 @@
+{
+  "dev": "Handheld Games",
+  "genre": "Adventure",
+  "hook_en": "Investigate ghostly sabotage and hidden messages in this archived edition of Nancy Drew's haunted mansion mystery.",
+  "hook_pt": "Investigue sabotagens fantasmagóricas e mensagens ocultas nesta edição catalogada do mistério da mansão assombrada.",
+  "id": "gba_nanxun_drew_the_message_in_the_haunted_hou",
+  "player_en": "Curators and retro preservationists recognize this entry as the translated-title variant of the 2001 GBA detective adventure.",
+  "player_pt": "Preservadores e curiosos retrô reconhecem esta entrada como a variante de título traduzido da aventura policial de 2001 para GBA.",
+  "pub": "Dreamcatcher",
+  "reception_en": "Shares the same critical standing as Message in a Haunted Mansion, recognized as a faithful handheld condensation of Her Interactive's PC mystery.",
+  "reception_pt": "Compartilha a mesma recepção de Message in a Haunted Mansion, visto como uma adaptação portátil competente do mistério original de PC.",
+  "sources": "Retro Archive Catalog · Wikipedia (Nancy Drew: Message in a Haunted Mansion)",
+  "story_en": "Cataloged in Asian and international ROM archives under a machine-translated English rendering of Nancy Drew's name, this entry corresponds to Nancy Drew: Message in a Haunted Mansion. Developed by Handheld Games, it challenges players to uncover who is sabotaging a historic San Francisco mansion.",
+  "story_pt": "Catalogado em acervos internacionais sob uma retradução literal do nome de Nancy Drew, este título corresponde a Nancy Drew: Message in a Haunted Mansion. Desenvolvido pela Handheld Games, desafia o jogador a descobrir quem está sabotando uma mansão histórica em São Francisco.",
+  "trivia_en": "\"Nanxun\" stems from a phonetic-to-English retranslation of the Chinese localization for \"Nancy\" used in early ROM lists.",
+  "trivia_pt": "O nome \"Nanxun\" surgiu da retradução fonética para o inglês a partir da grafia chinesa de \"Nancy\" usada em listas antigas de ROMs.",
+  "x_to_y": [
+    {
+      "game": "Nancy Drew: Message in a Haunted Mansion",
+      "reason_en": "The standard North American release of this exact GBA mystery adventure.",
+      "reason_pt": "O lançamento padrão norte-americano desta mesma aventura investigativa no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Phoenix Wright: Ace Attorney",
+      "reason_en": "Ideal next step if you love questioning suspects and catching contradictions on handhelds.",
+      "reason_pt": "Ótima pedida seguinte se você curte pressionar suspeitos e achar contradições em portáteis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Nanxun Drew - The message in the haunted house",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

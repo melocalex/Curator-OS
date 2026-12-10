@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Simulation",
+  "hook_en": "A charmingly titled GBA catalog mystery evocative of early handheld virtual-pet puppy sims.",
+  "hook_pt": "Um mistério simpático do catálogo de GBA que evoca os primeiros simuladores portáteis de cuidar de filhotes.",
+  "id": "gba_pocket_puppy",
+  "player_en": "Retro pet-sim fans generally recognize it as an unverified or alternate-title listing alongside GBA virtual-dog games.",
+  "player_pt": "Fãs de simuladores de bichinhos retrô costumam reconhecê-lo como uma listagem alternativa ou não verificada ligada aos jogos de cãezinhos do GBA.",
+  "pub": "Unknown",
+  "reception_en": "No standalone critical reception is documented under this exact title.",
+  "reception_pt": "Não há recepção crítica documentada de forma independente sob este título exato.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Listed as Pocket puppy with no confirmed publisher, developer, or release date, this entry appears in broader ROM catalogs without verified retail documentation. It echoes the wave of Japanese and Western handheld puppy-care sims—like Kawaii Koinu or Dogz—that preceded Nintendogs.",
+  "story_pt": "Listado como Pocket puppy sem publicadora, estúdio ou data confirmados, este item aparece em catálogos amplos de ROMs sem documentação oficial de varejo. O nome remete à onda de simuladores portáteis de cuidar de cães — como Kawaii Koinu e Dogz — que antecederam Nintendogs.",
+  "trivia_en": "Before Nintendogs exploded on Nintendo DS in 2005, dozens of sprite-based pet simulations tested the waters on Game Boy Advance.",
+  "trivia_pt": "Antes de Nintendogs explodir no Nintendo DS em 2005, dezenas de simuladores em sprites testaram o gênero no Game Boy Advance.",
+  "x_to_y": [
+    {
+      "game": "Dogz (GBA)",
+      "reason_en": "A documented GBA virtual-pet title focused on raising an adorable puppy.",
+      "reason_pt": "Um título oficial de GBA focado em criar e cuidar de um filhote virtual.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Catz (GBA)",
+      "reason_en": "Its feline handheld counterpart in the classic pet-simulation lineup.",
+      "reason_pt": "A contraparte felina na linha clássica de simulação de animais de estimação.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Pocket puppy",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

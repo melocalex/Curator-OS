@@ -1,0 +1,37 @@
+{
+  "dev": "Eighting",
+  "genre": "Thinking",
+  "hook_en": "Spin a constantly rotating Helirin stick through razor-thin mazes without brushing a single wall—pure GBA nerve testing.",
+  "hook_pt": "Conduza um bastão giratório por labirintos milimétricos sem encostar nas paredes — um teste puro de precisão e nervos no GBA.",
+  "id": "gba_kurukuru_kururin",
+  "player_en": "Arcade perfectionists cherish its razor-sharp hitboxes, zero-fluff time trials, and addictive 'just one more try' tension.",
+  "player_pt": "Perfeccionistas adoram as colisões precisas, o foco total em contrarrelógio e a tensão viciante de 'só mais uma tentativa'.",
+  "pub": "Nintendo",
+  "reception_en": "A sleeper hit of the GBA's launch era in Japan and Europe, applauded for its brilliantly simple concept and escalating challenge.",
+  "reception_pt": "Um sucesso cult da estreia do GBA no Japão e na Europa, aplaudido pela ideia genialmente simples e pelo desafio crescente.",
+  "release_date": "2001-03-21",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Eighting and published by Nintendo as a GBA launch title in Japan and Europe, Kurukuru Kururin puts you in control of Kururin, a bird piloting the spinning Helirin craft to rescue his lost siblings. You cannot stop the helicopter blades from rotating, so every narrow corridor demands steady rhythm, careful speed boosts, and cool nerves.",
+  "story_pt": "Desenvolvido pela Eighting e publicado pela Nintendo no lançamento do GBA no Japão e na Europa, Kurukuru Kururin coloca o jogador no comando da ave Kururin pilotando o helicóptero giratório Helirin para resgatar seus irmãos. As hélices nunca param de girar, exigindo ritmo firme, controle de velocidade e sangue-frio em corredores estreitos.",
+  "trivia_en": "Although North America skipped the original GBA release, Kururin became a fan favorite through imports, Smash Bros. trophies, and later Nintendo Switch Online re-releases.",
+  "trivia_pt": "Embora a América do Norte não tenha recebido o lançamento original, Kururin ganhou fãs pelo mundo via importação, troféus em Smash Bros. e relançamento no Switch Online.",
+  "x_to_y": [
+    {
+      "game": "Kururin Paradise",
+      "reason_en": "Japan-exclusive GBA sequel adding new gimmicks, trickier mazes, and boss encounters.",
+      "reason_pt": "Sequência japonesa de GBA com novas mecânicas, labirintos mais complexos e chefes.",
+      "type": "series"
+    },
+    {
+      "game": "Kuruin Squash!",
+      "reason_en": "GameCube follow-up adding elemental attachments to the spinning Helirin craft.",
+      "reason_pt": "Continuação no GameCube que adiciona acessórios elementais à nave giratória.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Kurukuru Kururin",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

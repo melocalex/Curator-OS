@@ -1,0 +1,36 @@
+{
+  "dev": "Sammy Studios",
+  "genre": "Action",
+  "hook_en": "Master tight isometric dodging and funky beats in this challenging Neo Geo arcade shooter port.",
+  "hook_pt": "Domine desvios isométricos precisos ao som de batidas hip-hop nesta conversão desafiadora do Neo Geo.",
+  "id": "sega_viewpoint",
+  "player_en": "Fans admire the port's ambition and groovy soundtrack, while warning newcomers about its punishing hitboxes and depth perception.",
+  "player_pt": "Fãs admiram a ambição do port e a trilha envolvente, mas alertam novatos sobre as hitboxes exigentes e a percepção de profundidade.",
+  "pub": "Sega",
+  "reception_en": "While the Neo Geo original earned critical acclaim for dazzling visuals and hip-hop flair, the 1994 Genesis port received mixed reviews due to graphical compromises and steep difficulty.",
+  "reception_pt": "Embora o original de Neo Geo tenha sido aclamado pelo visual de ponta e trilha hip-hop, o port de 1994 no Mega Drive teve críticas mistas pelos cortes gráficos e dificuldade severa.",
+  "sources": "Libretro DB · Wikipedia (Viewpoint (video game))",
+  "story_en": "Originally developed by Aicom for SNK's Neo Geo in 1992, Viewpoint reached the Sega Genesis in 1994 via Sammy and Sega. Viewed from a diagonal isometric perspective reminiscent of Zaxxon, players steer a starfighter through claustrophobic mechanical corridors while charging wave shots and battling massive bosses.",
+  "story_pt": "Criado originalmente pela Aicom para o Neo Geo em 1992, Viewpoint chegou ao Mega Drive em 1994 pela Sammy e Sega. Em perspectiva isométrica diagonal que remete a Zaxxon, você pilota uma nave por corredores mecânicos apertados carregando disparos de onda e enfrentando chefes colossais.",
+  "trivia_en": "Viewpoint stood out in early-'90s arcades for blending pre-rendered 3D-style sprite graphics with a breakbeat and hip-hop-infused soundtrack.",
+  "trivia_pt": "Viewpoint chamou atenção nos arcades do início dos anos 90 ao combinar sprites pré-renderizados estilo 3D com uma trilha sonora de breakbeat e hip-hop.",
+  "x_to_y": [
+    {
+      "game": "Zaxxon",
+      "reason_en": "The isometric arcade pioneer that inspired Viewpoint's diagonal perspective.",
+      "reason_pt": "O pioneiro isométrico dos arcades que inspirou a perspectiva diagonal de Viewpoint.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Thunder Force IV",
+      "reason_en": "Delivers blistering Genesis shooter spectacle tuned natively for the hardware.",
+      "reason_pt": "Entrega espetáculo shooter nativo e afinado diretamente para o hardware do Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Viewpoint",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

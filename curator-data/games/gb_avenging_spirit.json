@@ -1,0 +1,37 @@
+{
+  "dev": "C.P. Brain",
+  "genre": "Platform",
+  "hook_en": "Possess enemies as a vengeful ghost to rescue your girlfriend in Jaleco's cult 1992 platformer.",
+  "hook_pt": "Possua o corpo de inimigos como um fantasma vingativo para salvar sua namorada neste clássico cult de 1992.",
+  "id": "gb_avenging_spirit",
+  "player_en": "Beloved hidden gem in the Game Boy library thanks to its creative body-swapping mechanic and replayability.",
+  "player_pt": "Joia escondida muito querida no catálogo do Game Boy graças à mecânica criativa de posse de inimigos e alto fator replay.",
+  "pub": "Jaleco",
+  "reception_en": "Praised for translating Jaleco's inventive arcade gimmick cleanly to the Game Boy with crisp controls and energetic music.",
+  "reception_pt": "Elogiado por adaptar a ideia criativa do arcade da Jaleco ao Game Boy com controles ágeis e trilha animada.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Avenging Spirit)",
+  "story_en": "Ported from Jaleco's 1991 arcade game Phantasm by C.P. Brain in 1992, Avenging Spirit casts you as a young man gunned down by a crime syndicate who returns as a spirit. Rather than fighting directly, your ghost possesses over a dozen enemy types—from gun-toting mobsters and ninjas to fire wizards and robots—using each host's attacks to save his kidnapped girlfriend.",
+  "story_pt": "Adaptado em 1992 pela C.P. Brain a partir do arcade Phantasm (1991) da Jaleco, Avenging Spirit coloca você no papel de um jovem assassinado por um sindicato criminoso que retorna como espírito. Em vez de lutar diretamente, o fantasma possui mais de uma dúzia de inimigos — de mafiosos e ninjas a magos e robôs — usando os golpes de cada hospedeiro para resgatar sua namorada.",
+  "trivia_en": "Original North American Game Boy cartridges have become prized collector's items due to their scarcity and cult reputation.",
+  "trivia_pt": "Os cartuchos originais norte-americanos do Game Boy tornaram-se itens raros e muito valorizados por colecionadores devido à fama cult do jogo.",
+  "x_to_y": [
+    {
+      "game": "Avenging Spirit (Arcade)",
+      "reason_en": "Jaleco's colorful 1991 coin-op original (Phantasm in Japan).",
+      "reason_pt": "O fliperama colorido original de 1991 da Jaleco (chamado Phantasm no Japão).",
+      "type": "series"
+    },
+    {
+      "game": "Trip World (GB)",
+      "reason_en": "Another sought-after, inventive early-90s Game Boy platforming gem.",
+      "reason_pt": "Outra joia rara e criativa de plataforma do início dos anos 90 no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Avenging Spirit",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

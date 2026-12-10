@@ -1,0 +1,37 @@
+{
+  "dev": "Alexandria",
+  "genre": "Platform / Action",
+  "hook_en": "Bounce, morph, and dash through bright cartoon worlds as Atlanta '96 mascot Izzy to recover the stolen Olympic rings.",
+  "hook_pt": "Salte, mude de forma e corra por mundos coloridos como Izzy, mascote de Atlanta 96, para recuperar os anéis olímpicos roubados.",
+  "id": "snes_izzy_s_quest_for_the_olympic_rings",
+  "player_en": "Collectors look back on it as an amusing 90s Olympic time capsule, praising Izzy's goofy transformations despite sluggish platforming physics.",
+  "player_pt": "Colecionadores encaram o jogo como uma divertida cápsula do tempo olímpica dos anos 90, curtindo as transformações de Izzy apesar da física meio pesada.",
+  "pub": "U.S. Gold",
+  "reception_en": "Reviews in 1995 were largely lukewarm, noting bright colors and playful mascot animations undermined by stiff jumping and standard collect-a-thon stages.",
+  "reception_pt": "As críticas em 1995 foram mornas, destacando cores alegres e animações simpáticas do mascote prejudicadas por saltos rígidos e fases genéricas de coleta.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Izzy's Quest for the Olympic Rings)",
+  "story_en": "Developed by Alexandria and published by U.S. Gold in 1995 ahead of the 1996 Summer Olympics, Izzy's Quest for the Olympic Rings stars the polarizing computer-animated Atlanta Games mascot. Tasked with retrieving five missing Olympic rings from mischievous enemies, Izzy explores themed stages and morphs into rockets, springs, and bulldozers along the way. Released on SNES and Sega Genesis, it stands as one of the quirkiest sporting-event tie-ins of the 16-bit generation.",
+  "story_pt": "Desenvolvido pela Alexandria e publicado pela U.S. Gold em 1995 às vésperas dos Jogos Olímpicos de 1996, Izzy's Quest for the Olympic Rings é estrelado pelo polêmico mascote de Atlanta. Incumbido de recuperar os cinco anéis olímpicos roubados, Izzy atravessa fases temáticas transformando-se em foguete, mola e escavadeira. Lançado para SNES e Mega Drive, ficou marcado como uma das adaptações esportivas mais peculiares da era 16-bit.",
+  "trivia_en": "Originally unveiled in 1992 as \"Whatizit,\" the blue Olympic mascot was renamed \"Izzy\" by American schoolchildren before starring in this 16-bit platformer.",
+  "trivia_pt": "Apresentado em 1992 originalmente como \"Whatizit\", o mascote azul ganhou o nome definitivo \"Izzy\" após uma votação entre crianças americanas.",
+  "x_to_y": [
+    {
+      "game": "Chester Cheetah: Too Cool to Fool",
+      "reason_en": "Pairs with Izzy as a quirky mid-90s mascot-driven 16-bit SNES platformer.",
+      "reason_pt": "Faz par com Izzy como outro jogo de plataforma peculiar estrelado por mascote comercial nos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bubsy in: Claws Encounters of the Furred Kind",
+      "reason_en": "Captures the same bright mid-90s mascot-platformer era and bouncy aesthetic.",
+      "reason_pt": "Captura a mesma era vibrante de mascotes falantes e plataformas coloridas de meados dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Izzy's Quest for the Olympic Rings",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

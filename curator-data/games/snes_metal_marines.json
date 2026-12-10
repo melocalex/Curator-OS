@@ -1,0 +1,42 @@
+{
+  "dev": "Namco",
+  "genre": "Strategy",
+  "hook_en": "Build coastal fortresses, launch missile strikes, and deploy walking mechs in a rare 16-bit real-time strategy duel.",
+  "hook_pt": "Erga fortalezas costeiras, dispare mísseis e envie mechas de combate em um raro duelo de estratégia em tempo real nos 16 bits.",
+  "id": "snes_metal_marines",
+  "player_en": "Strategy fans admire its accessible arcade-paced base building, tense radar-guided missile volleys, and surprisingly addictive island-hopping skirmishes.",
+  "player_pt": "Fãs de estratégia admiram a construção de bases acessível em ritmo ágil, a tensão das salvas de mísseis guiadas por radar e as batalhas ilha por ilha viciantes.",
+  "pub": "Namco",
+  "reception_en": "Reviewers appreciated Metal Marines as an unusually approachable console real-time strategy game, though some noted repetitive mission pacing and basic AI patterns in later stages.",
+  "reception_pt": "Avaliadores destacaram Metal Marines como um jogo de estratégia em tempo real incomum e acessível nos consoles, ainda que alguns apontassem ritmo repetitivo e padrões simples de IA nas fases finais.",
+  "sources": "Libretro DB · Wikipedia (Metal Marines)",
+  "story_en": "Originally released in Japan as Militia in 1993 and brought to North America in 1994, Metal Marines puts commanders in charge of island bases locked in real-time naval and mech warfare. Players balance energy and funds to construct anti-air guns, radar arrays, missile silos, and Metal Marine squads across 20 escalating maps.",
+  "story_pt": "Lançado no Japão como Militia em 1993 e na América do Norte em 1994, Metal Marines coloca o jogador no comando de ilhas-base em guerras navais e de mechas em tempo real. É preciso equilibrar energia e recursos para erguer baterias antiaéreas, radares, silos de mísseis e esquadrões Metal Marine ao longo de 20 mapas.",
+  "trivia_en": "Metal Marines was later ported to Windows by Mindscape and re-released on Nintendo's Wii and Wii U Virtual Console services.",
+  "trivia_pt": "Metal Marines recebeu depois uma versão para Windows pela Mindscape e foi relançado no Virtual Console do Wii e do Wii U.",
+  "x_to_y": [
+    {
+      "game": "Super Conflict",
+      "reason_en": "Another accessible SNES tactical war game featuring modern military units.",
+      "reason_pt": "Outro clássico tático acessível do SNES focado em unidades militares modernas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Command & Conquer",
+      "reason_en": "Expands on real-time base management, power grids, and combined-arms assaults.",
+      "reason_pt": "Expande a gestão de bases em tempo real, redes de energia e ataques coordenados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Advance Wars",
+      "reason_en": "Shares streamlined island warfare and commanding officers with distinct personalities.",
+      "reason_pt": "Compartilha guerra em ilhas com ritmo ágil e comandantes cheios de personalidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Metal Marines",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

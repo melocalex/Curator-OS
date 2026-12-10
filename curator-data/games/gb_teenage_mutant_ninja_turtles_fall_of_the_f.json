@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Platform / Action",
+  "hook_en": "Lead all four Turtles through crisp, beginner-friendly city and sewer stages to thwart Krang and Shredder.",
+  "hook_pt": "Lidere as quatro Tartarugas por ruas e esgotos acessíveis para deter Krang e o Destruidor.",
+  "id": "gb_teenage_mutant_ninja_turtles_fall_of_the_f",
+  "player_en": "Beloved for its huge, crisp sprites, upbeat Konami tunes, and welcoming difficulty—often one of the first games kids beat on Game Boy.",
+  "player_pt": "Querido pelos sprites grandes e nítidos, músicas animadas da Konami e dificuldade amigável — frequentemente um dos primeiros jogos que muitos zeravam no portátil.",
+  "pub": "Konami / Ultra Games",
+  "reception_en": "A commercial smash on Game Boy in 1990, earning strong marks for its faithful 1987 cartoon presentation and approachable action.",
+  "reception_pt": "Um grande sucesso comercial no Game Boy em 1990, elogiado pela fidelidade ao desenho de 1987 e pela ação direta e convidativa.",
+  "sources": "Libretro DB · Wikipedia (Teenage Mutant Ninja Turtles: Fall of the Foot Clan)",
+  "story_en": "The Turtles' 1990 Game Boy debut, Fall of the Foot Clan was developed by Konami and published under its Ultra Games label in North America. Based on the hit 1987 animated series, it lets players pick any of the four heroes—each acting as a life—across five brisk stages to rescue April O'Neil from Krang and Shredder.",
+  "story_pt": "Estreia das Tartarugas no Game Boy em 1990, Fall of the Foot Clan foi desenvolvido pela Konami e lançado nos EUA sob o selo Ultra Games. Baseado no desenho de 1987, permite escolher qualquer um dos quatro heróis — cada um funcionando como uma vida — em cinco fases ágeis para resgatar April O'Neil.",
+  "trivia_en": "Hidden inside the stages are nostalgic bonus minigames, including a number-guessing challenge hosted by Splinter and a shooting gallery.",
+  "trivia_pt": "Escondidos nas fases existem minijogos secretos, incluindo um desafio de adivinhação apresentado pelo Mestre Splinter e um estande de tiro.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Ninja Turtles II: Back from the Sewers",
+      "reason_en": "The bigger, bolder 1991 Game Boy sequel.",
+      "reason_pt": "A sequência maior e mais desafiadora de 1991 no Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "DuckTales (Game Boy)",
+      "reason_en": "Another brisk, colorful-feeling 1990 TV-cartoon platformer on Game Boy.",
+      "reason_pt": "Outro clássico de plataforma de 1990 inspirado em desenho animado no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Teenage Mutant Ninja Turtles - Fall of the Foot Clan",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

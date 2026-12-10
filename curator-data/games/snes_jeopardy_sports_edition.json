@@ -1,0 +1,43 @@
+{
+  "dev": "Imagineering",
+  "genre": "Quiz",
+  "hook_en": "Put your sports knowledge on the scoreboard with thousands of clues covering baseball, football, hoops, and Olympic lore!",
+  "hook_pt": "Coloque seu conhecimento esportivo em jogo com milhares de perguntas sobre beisebol, futebol americano, basquete e Olimpíadas!",
+  "id": "snes_jeopardy_sports_edition",
+  "player_en": "Sports trivia enthusiasts still pull it out for local multiplayer nights, noting that its clues strongly reflect early-1990s North American sports history.",
+  "player_pt": "Entusiastas de curiosidades esportivas ainda o jogam em noites multiplayer, destacando que as pistas refletem bastante o esporte norte-americano do início dos anos 90.",
+  "pub": "GameTek",
+  "reception_en": "Critics noted that while the presentation matched the Deluxe Edition closely, its narrow focus on sports statistics made it strictly a niche pick for dedicated sports fans.",
+  "reception_pt": "A crítica destacou que, embora a apresentação seguisse o padrão da Deluxe Edition, o foco exclusivo em estatísticas esportivas o tornava um título de nicho para fãs dedicados.",
+  "release_date": "1994",
+  "sources": "Libretro DB",
+  "story_en": "Built on the same 1994 engine as the Deluxe Edition by Imagineering and GameTek, Jeopardy! - Sports Edition swaps general knowledge for athletic trivia. Categories cover professional leagues, college rivalries, and landmark records, keeping the classic buzzer and wagering structure intact.",
+  "story_pt": "Construído sobre o mesmo motor da Deluxe Edition pela Imagineering e GameTek em 1994, Jeopardy! - Sports Edition troca conhecimentos gerais por trivia esportiva. As categorias abrangem ligas profissionais, recordes históricos e rivalidades universitárias, mantendo a estrutura clássica de apostas do programa.",
+  "trivia_en": "Despite sharing the Jeopardy! television format, the Sports Edition focused heavily on U.S. pro leagues and featured themed studio backdrops.",
+  "trivia_pt": "Apesar de seguir o formato do programa de TV, a Sports Edition deu grande ênfase às ligas profissionais dos EUA com cenários temáticos de estádio.",
+  "x_to_y": [
+    {
+      "game": "Jeopardy! - Deluxe Edition",
+      "reason_en": "The general-knowledge sister release built on the same 1994 SNES framework.",
+      "reason_pt": "A edição irmã de conhecimentos gerais construída na mesma base de 1994 para SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Jeopardy!",
+      "reason_en": "The original SNES adaptation that introduced the TV quiz format to the system.",
+      "reason_pt": "A adaptação original de SNES que levou o formato do programa ao console.",
+      "type": "series"
+    },
+    {
+      "game": "ESPN Baseball Tonight",
+      "reason_en": "Pairs 16-bit sports nostalgia with a broadcast-style presentation.",
+      "reason_pt": "Combina nostalgia esportiva dos 16 bits com apresentação inspirada em transmissões de TV.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Jeopardy! - Sports Edition",
+  "platform": "snes",
+  "players": "3",
+  "llm_model": "gemini-3-flash"
+}

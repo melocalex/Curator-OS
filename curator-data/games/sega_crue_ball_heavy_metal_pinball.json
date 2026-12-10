@@ -1,0 +1,36 @@
+{
+  "dev": "NuFX",
+  "genre": "Pinball",
+  "hook_en": "Flip silver balls to blistering Mötley Crüe riffs in Electronic Arts' loud, demonic 16-bit pinball table.",
+  "hook_pt": "Dispare a bola ao som dos riffs pesados do Mötley Crüe nesta mesa demoníaca de pinball da Electronic Arts.",
+  "id": "sega_crue_ball_heavy_metal_pinball",
+  "player_en": "Cult pinball fans dig its gnarly rock-concert table art, FM-synth covers of Mötley Crüe tracks, and intense multiball chaos.",
+  "player_pt": "Fãs cult de pinball adoram a arte pesada de show de rock, os covers em sintetizador FM do Mötley Crüe e o caos do multiball.",
+  "pub": "Electronic Arts",
+  "reception_en": "Well regarded by 16-bit pinball fans for its heavy-metal attitude and slick ball physics, though some wished for more than one main table.",
+  "reception_pt": "Bem visto por fãs de pinball 16 bits pela atitude heavy metal e física competente, embora alguns sentissem falta de mais mesas além da principal.",
+  "sources": "Libretro DB · Sega Genesis release records",
+  "story_en": "Developed by NuFX and published by Electronic Arts in 1992, Crue Ball: Heavy Metal Pinball fuses fantasy-horror pinball with the glam-metal swagger of Mötley Crüe. Players smash demonic roadies and activate stage-dive bonus modes while chiptune renditions of \"Dr. Feelgood,\" \"Live Wire,\" and \"Home Sweet Home\" blast through the Genesis sound chip.",
+  "story_pt": "Desenvolvido pela NuFX e publicado pela Electronic Arts em 1992, Crue Ball: Heavy Metal Pinball une pinball de terror e fantasia à irreverência do Mötley Crüe. Os jogadores detonam monstros de palco e ativam bônus ao som de versões chiptune de \"Dr. Feelgood\", \"Live Wire\" e \"Home Sweet Home\" no chip sonoro do Mega Drive.",
+  "trivia_en": "The game was originally conceived as a standalone fantasy pinball project called Twisted Flipper before EA secured the Mötley Crüe license mid-development.",
+  "trivia_pt": "O projeto começou como um pinball de fantasia chamado Twisted Flipper antes de a EA fechar o licenciamento com o Mötley Crüe no meio do desenvolvimento.",
+  "x_to_y": [
+    {
+      "game": "Devil Crash MD",
+      "reason_en": "The gold standard for dark-fantasy pinball mayhem on the Sega Mega Drive.",
+      "reason_pt": "O padrão ouro do pinball de fantasia sombria e frenética no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dragon's Revenge",
+      "reason_en": "Another Genesis fantasy pinball favorite loaded with monsters and multi-tier targets.",
+      "reason_pt": "Outro favorito de pinball fantástico do Mega Drive cheio de monstros e alvos em vários níveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Crue Ball - Heavy Metal Pinball",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

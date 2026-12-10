@@ -1,0 +1,42 @@
+{
+  "dev": "Unofficial / Hack",
+  "genre": "Platform",
+  "hook_en": "Swap Wonder Boy for Sonic the Hedgehog in this curious unofficial Master System sprite-hack mashup.",
+  "hook_pt": "Troque Wonder Boy pelo ouriço azul nesta curiosa modificação não oficial de Master System cheia de espadas e moedas.",
+  "id": "SMS_sonic_boy_4_monster_world",
+  "player_en": "Romhack curators treat it as an amusing piece of 90s bootleg and fan-hack history, blending Sonic's sprite with Monster Land's RPG-lite quest.",
+  "player_pt": "Curadores de romhacks encaram o título como uma curiosidade histórica dos anos 90, misturando o visual de Sonic com a jornada de Wonder Boy in Monster Land.",
+  "pub": "Unofficial",
+  "reception_en": "Never officially reviewed, as it is an unlicensed modification built over Wonder Boy in Monster Land rather than an official SEGA release.",
+  "reception_pt": "Não possui recepção comercial oficial por ser uma modificação não licenciada construída sobre Wonder Boy in Monster Land, e não um lançamento da SEGA.",
+  "sources": "Retro Catalog Archive",
+  "story_en": "Sonic Boy 4 - Monster World is an unofficial Master System ROM hack and bootleg variant built atop SEGA and Westone's Wonder Boy in Monster Land. By replacing protagonist Wonder Boy with sprites of Sonic the Hedgehog, the cartridge drops SEGA's mascot into Monster Land's sword-and-shield action-RPG quest. Underneath the novelty graphics, the shops, armor upgrades, and labyrinthine finale remain true to the 1988 classic.",
+  "story_pt": "Sonic Boy 4 - Monster World é uma modificação não oficial para Master System criada sobre a base de Wonder Boy in Monster Land, da SEGA e Westone. Ao substituir o protagonista por sprites de Sonic the Hedgehog, a versão coloca o mascote da SEGA em uma aventura de espada, escudo e lojas de equipamentos. Por trás da troca visual curiosa, a estrutura de ação e elementos de RPG segue fiel ao clássico de 1988.",
+  "trivia_en": "Bootleg publishers frequently rebranded Wonder Boy hacks under famous mascot names like Sonic or Mario in unofficial 1990s markets.",
+  "trivia_pt": "Falsificadores e produtores independentes dos anos 90 costumavam rebatizar modificações de Wonder Boy com nomes de mascotes famosos como Sonic e Mario.",
+  "x_to_y": [
+    {
+      "game": "Wonder Boy in Monster Land",
+      "reason_en": "The original 1988 Westone action-RPG platformer that powers the gameplay underneath.",
+      "reason_pt": "O jogo original de 1988 da Westone que serve de base completa para a jogabilidade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sonic The Hedgehog",
+      "reason_en": "The official 8-bit Master System debut of Sonic built by Ancient.",
+      "reason_pt": "A estreia oficial do Sonic em 8 bits no Master System desenvolvida pela Ancient.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Turma da Mônica em: O Resgate",
+      "reason_en": "An official Brazilian sprite-and-story conversion of a Wonder Boy title licensed by Tectoy.",
+      "reason_pt": "Uma adaptação brasileira oficial da Tectoy usando a base de Wonder Boy com personagens licenciados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990s",
+  "title": "Sonic Boy 4 - Monster World",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

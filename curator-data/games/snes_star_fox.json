@@ -1,0 +1,43 @@
+{
+  "dev": "Nintendo EAD / Argonaut",
+  "genre": "Rail Shooter",
+  "hook_en": "Barrel-roll through Corneria's polygon skies in Nintendo's groundbreaking Super FX 3D rail shooter.",
+  "hook_pt": "Dê giros evasivos pelos céus poligonais de Corneria no revolucionário jogo de nave em 3D com chip Super FX da Nintendo.",
+  "id": "snes_star_fox",
+  "player_en": "Retro players still celebrate Star Fox for its unforgettable synth-rock soundtrack, quirky animal wingmen, and thrilling leap into real-time 3D on a 16-bit cartridge.",
+  "player_pt": "Jogadores retrô celebram Star Fox até hoje pela trilha synth-rock marcante, pelos colegas de esquadrão carismáticos e pelo salto ousado ao 3D em tempo real em um cartucho de 16 bits.",
+  "pub": "Nintendo",
+  "reception_en": "Hailed as a technical triumph upon its 1993 debut, Star Fox won widespread acclaim for bringing textured-free 3D polygon dogfights to living rooms, establishing one of Nintendo's signature franchises.",
+  "reception_pt": "Aclamado como um triunfo técnico na estreia em 1993, Star Fox recebeu elogios entusiásticos por levar batalhas aéreas em polígonos 3D às salas de estar, consolidando uma das grandes franquias da Nintendo.",
+  "release_date": "1993-02-21",
+  "sources": "Libretro DB · Wikipedia (Star Fox (disambiguation))",
+  "story_en": "Co-developed by Nintendo EAD and British studio Argonaut Software in 1993, Star Fox introduced the custom Super FX RISC co-processor built directly inside the cartridge. Players pilot the Arwing as Fox McCloud alongside Peppy, Slippy, and Falco across three branching routes to defeat the mad scientist Andross on Venom. Its combination of flat-shaded polygons, radio-chatter gibberish, and tight rail-shooting set a milestone for console 3D.",
+  "story_pt": "Codesenvolvido pela Nintendo EAD e pelo estúdio britânico Argonaut Software em 1993, Star Fox estreou o coprocessador RISC Super FX embutido diretamente no próprio cartucho. O jogador pilota a nave Arwing como Fox McCloud ao lado de Peppy, Slippy e Falco por três rotas ramificadas até derrotar Andross em Venom. A união de polígonos sólidos, diálogos em rádio estilizados e tiro sobre trilhos marcou a transição para o 3D nos consoles.",
+  "trivia_en": "The English gibberish spoken by characters—like Peppy's famous chatter—was synthesized from distorted human voice samples recorded by Nintendo staff, while Shigeru Miyamoto drew character inspiration from Fushimi Inari shrine foxes.",
+  "trivia_pt": "As vozes indecifráveis dos personagens no rádio foram criadas a partir de amostras distorcidas gravadas pela equipe da Nintendo, e Miyamoto inspirou-se nas raposas do santuário Fushimi Inari.",
+  "x_to_y": [
+    {
+      "game": "Star Fox 2",
+      "reason_en": "The once-cancelled Super FX 2 sequel featuring free-roaming all-range mode and mech transformations.",
+      "reason_pt": "A sequência cancelada para Super FX 2 que expande a ação com liberdade total de voo e transformações.",
+      "type": "series"
+    },
+    {
+      "game": "Stunt Race FX",
+      "reason_en": "Argonaut and Nintendo's follow-up Super FX showcase trading space dogfights for expressive 3D racing.",
+      "reason_pt": "O projeto seguinte de Argonaut e Nintendo com o chip Super FX, trocando o espaço por corridas em 3D.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Vortex",
+      "reason_en": "Another Argonaut-engineered Super FX sci-fi action game starring a transforming combat mech.",
+      "reason_pt": "Outro título de ação sci-fi com chip Super FX projetado pela Argonaut com um robô transformável.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Star Fox",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

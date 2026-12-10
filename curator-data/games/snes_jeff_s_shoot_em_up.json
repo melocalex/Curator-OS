@@ -1,0 +1,37 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Shoot'em Up",
+  "hook_en": "Blast across an unreleased 16-bit tech-demo shooter preserved from Iguana Entertainment's early Super Nintendo archives.",
+  "hook_pt": "Dispare por um protótipo técnico inédito de jogo de navinha preservado dos arquivos iniciais da Iguana Entertainment no Super Nintendo.",
+  "id": "snes_jeff_s_shoot_em_up",
+  "player_en": "Preservationists and shmup historians value Jeff's Shoot'Em Up strictly as a behind-the-scenes developmental artifact rather than a finished game.",
+  "player_pt": "Preservacionistas e historiadores de jogos de navinha valorizam Jeff's Shoot'Em Up como um artefato raro de bastidores de desenvolvimento, e não como um jogo finalizado.",
+  "pub": "Unreleased (Prototype)",
+  "reception_en": "Never commercially released or reviewed by contemporary magazines, Jeff's Shoot'Em Up survives exclusively as an intriguing early-era SNES developer prototype.",
+  "reception_pt": "Nunca lançado comercialmente nem avaliado por revistas da época, Jeff's Shoot'Em Up sobrevive apenas como um curioso protótipo inicial de estúdio no SNES.",
+  "release_date": "",
+  "sources": "Libretro DB",
+  "story_en": "Attributed to Iguana Entertainment—the studio founded by Jeff Spangenberg that later delivered Turok and NFL Quarterback Club—Jeff's Shoot'Em Up is an unreleased Super Nintendo prototype preserved in ROM archives. Rather than a retail product with full levels and endings, it represents an internal work-in-progress experiment testing sprite movement and shmup mechanics on Nintendo's 16-bit hardware. Its survival offers a rare peek at how early-90s Western teams prototyped on the SNES.",
+  "story_pt": "Atribuído à Iguana Entertainment — estúdio fundado por Jeff Spangenberg que mais tarde criaria sucessos como Turok —, Jeff's Shoot'Em Up é um protótipo nunca lançado para Super Nintendo preservado em acervos digitais. Longe de ser um produto completo de loja, trata-se de um experimento interno para testar movimentação de sprites e mecânicas de tiro no hardware 16-bit. Sua preservação oferece um vislumbre raro dos bastidores de desenvolvimento no início dos anos 90.",
+  "trivia_en": "Iguana Entertainment moved on from small early SNES prototypes to become Acclaim's powerhouse Austin studio behind NBA Jam ports and Turok: Dinosaur Hunter.",
+  "trivia_pt": "A Iguana Entertainment evoluiu desses pequenos testes iniciais no SNES para se tornar o estúdio de Austin da Acclaim por trás de ports de NBA Jam e da série Turok.",
+  "x_to_y": [
+    {
+      "game": "Aero the Acro-Bat",
+      "reason_en": "One of Iguana Entertainment's flagship finished 16-bit Super Nintendo projects.",
+      "reason_pt": "Um dos primeiros grandes projetos finalizados da Iguana Entertainment no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gradius III",
+      "reason_en": "Shows the full, polished 16-bit horizontal shoot-'em-up potential of early SNES hardware.",
+      "reason_pt": "Mostra o potencial completo e polido dos jogos de navinha horizontais no início do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Jeff's Shoot'Em Up",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

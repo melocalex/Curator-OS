@@ -1,0 +1,36 @@
+{
+  "dev": "Ybarra Productions / ASCII Corporation",
+  "genre": "Adventure",
+  "hook_en": "Mix arcane reagents and command summoned warriors across isometric realms in this lost SNES strategy-RPG port.",
+  "hook_pt": "Misture reagentes arcanos e comande guerreiros invocados por reinos isométricos neste port perdido de estratégia e RPG do SNES.",
+  "id": "snes_spellcraft_aspects_of_valor",
+  "player_en": "Retro RPG and strategy archivists view the recovered SNES build as a compelling glimpse at how mouse-driven PC tactical magic games adapted to 16-bit consoles.",
+  "player_pt": "Arquivistas de RPG e estratégia retrô veem a versão recuperada de SNES como um registro valioso de como jogos táticos de magia do PC eram adaptados aos 16 bits.",
+  "pub": "ASCII Corporation",
+  "reception_en": "While the 1992 MS-DOS original garnered cult respect from strategy fans for its deep spell-crafting system, the SNES version was cancelled before retail release and never formally reviewed.",
+  "reception_pt": "Enquanto o original de MS-DOS de 1992 conquistou respeito cult pela profundidade na criação de feitiços, a versão de SNES foi cancelada antes do lançamento e nunca avaliada comercialmente.",
+  "sources": "Libretro DB · Wikipedia (Spellcraft: Aspects of Valor)",
+  "story_en": "Originally developed by Ybarra Productions and published by Asciiware for MS-DOS in 1992, SpellCraft: Aspects of Valor blends real-time isometric combat with a rich spell-mixing system. Players take on the role of Robert, an ordinary man pulled into the warring elemental realms of Valoria, where gathering herbs and combining rune words unlocks new spells and monsters. An SNES conversion was developed by ASCII Corporation to bring this cerebral fantasy to living rooms, but it was ultimately cancelled prior to release.",
+  "story_pt": "Originalmente desenvolvido pela Ybarra Productions e publicado pela Asciiware para MS-DOS em 1992, SpellCraft: Aspects of Valor mistura combate isométrico em tempo real com um sistema profundo de criação de magias. No papel de Robert, um humano transportado aos reinos elementais de Valoria, você combina ervas e runas para forjar feitiços e invocar criaturas. Uma conversão para SNES chegou a ser produzida pela ASCII Corporation, mas acabou cancelada antes de chegar às lojas.",
+  "trivia_en": "Lead designer Joe Ybarra previously produced landmark strategy titles at Electronic Arts, including M.U.L.E. and Seven Cities of Gold, before creating SpellCraft.",
+  "trivia_pt": "O designer principal Joe Ybarra já havia produzido clássicos históricos na Electronic Arts, como M.U.L.E. e Seven Cities of Gold, antes de criar SpellCraft.",
+  "x_to_y": [
+    {
+      "game": "Populous",
+      "reason_en": "Shares the early-1990s isometric god-and-strategy PC heritage translated onto the SNES.",
+      "reason_pt": "Compartilha a herança estratégica isométrica do início dos anos 90 adaptada do PC para o SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shadowrun",
+      "reason_en": "Another gritty isometric SNES adventure built around tactical mouse-style cursor combat and exploration.",
+      "reason_pt": "Outra aventura isométrica no SNES focada em exploração e combate tático com cursor.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unreleased",
+  "title": "SpellCraft - Aspects of Valor",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

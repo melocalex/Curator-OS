@@ -1,0 +1,37 @@
+{
+  "dev": "Irem",
+  "genre": "Action",
+  "hook_en": "Fight floor by floor through martial arts minions and deadly traps in Irem's crisp portable reimagining of its arcade brawler classic.",
+  "hook_pt": "Abra caminho andar por andar contra capangas e armadilhas letais nesta releitura portátil do clássico de pancadaria da Irem.",
+  "id": "gb_kung_fu_master",
+  "player_en": "Action players praise its surprisingly tight controls, punchy hit feedback, and expanded stage variety compared to the original arcade cabinet.",
+  "player_pt": "Jogadores de ação elogiam os controles surpreendentemente precisos, o impacto dos golpes e a maior variedade de cenários em relação ao fliperama original.",
+  "pub": "Irem",
+  "reception_en": "Well regarded on the Game Boy as a faithful yet refreshed adaptation that modernized the 1984 arcade hit for handheld play.",
+  "reception_pt": "Bem avaliado no Game Boy como uma adaptação fiel e renovada que trouxe o sucesso dos fliperamas de 1984 com fôlego novo para o portátil.",
+  "release_date": "1990-12-11",
+  "sources": "Libretro DB · Wikipedia (Kung-Fu Master (video game))",
+  "story_en": "Rather than a straight port of the 1984 arcade coin-op, Irem's 1990 Game Boy Kung-Fu Master (known as Spartan X in Japan) plays like an updated portable sequel. Players battle across six distinct stages—including a harbor and moving train—while using punches, flying kicks, and crouch strikes to rescue Maria.",
+  "story_pt": "Em vez de uma conversão direta do fliperama de 1984, Kung-Fu Master de 1990 para Game Boy (chamado Spartan X no Japão) funciona quase como uma sequência portátil atualizada. O jogador enfrenta seis fases variadas — incluindo um porto e um trem em movimento — usando socos, voadoras e golpes agachados para resgatar Maria.",
+  "trivia_en": "The original arcade game was directed by Takashi Nishiyama, who later went on to create Street Fighter and Fatal Fury.",
+  "trivia_pt": "O jogo original de fliperama foi dirigido por Takashi Nishiyama, que mais tarde criaria as franquias Street Fighter e Fatal Fury.",
+  "x_to_y": [
+    {
+      "game": "Double Dragon",
+      "reason_en": "Delivers classic handheld beat 'em up action with iconic arcade roots.",
+      "reason_pt": "Entrega pancadaria portátil clássica com raízes diretas nos fliperamas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spartan X 2",
+      "reason_en": "Continues the Spartan X martial arts lineage on Nintendo hardware.",
+      "reason_pt": "Dá sequência à linhagem de artes marciais de Spartan X em consoles da Nintendo.",
+      "type": "series"
+    }
+  ],
+  "year": "1990",
+  "title": "Kung-Fu Master",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

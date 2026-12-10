@@ -1,0 +1,43 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Platform",
+  "hook_en": "Strap into a Springfield VR headset and survive six bizarre cartoon worlds—from dinosaurs to giant tomatoes—as Bart Simpson.",
+  "hook_pt": "Coloque o visor de realidade virtual em Springfield e sobreviva a seis mundos insanos — de dinossauros a tomates gigantes — com Bart Simpson.",
+  "id": "snes_virtual_bart",
+  "player_en": "Simpsons fans love the show's authentic voice samples and wild parody stages, even while joking about its famously unforgiving 90s difficulty.",
+  "player_pt": "Fãs de Os Simpsons adoram as vozes originais da série e as fases cheias de paródias malucas, mesmo brincando com a dificuldade implacável típica dos anos 90.",
+  "pub": "Acclaim",
+  "reception_en": "Reviews praised the lively animation and Simpsons humor, though erratic controls across the disparate minigames drew frequent criticism.",
+  "reception_pt": "A crítica elogiou a animação fiel e o humor de Os Simpsons, mas apontou controles irregulares entre os minijogos tão diferentes entre si.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Virtual Bart)",
+  "story_en": "Developed by Sculptured Software and published by Acclaim in 1994, Virtual Bart traps Bart Simpson inside a malfunctioning virtual reality machine at the Springfield school science fair. Rather than one cohesive platformer, the cartridge plays like an anthology of six eccentric stages spun off a prize wheel: a prehistoric dinosaur Bart, a tomato-slinging baby Bart, a deadly water slide, a post-apocalyptic bike race, a Krusty pig-factory platformer, and a chaotic science-lab battle. Each stage parodies classic arcade and movie tropes with authentic voice clips from the TV cast.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Acclaim em 1994, Virtual Bart prende Bart Simpson dentro de uma máquina de realidade virtual defeituosa na feira de ciências da escola. Em vez de um jogo linear único, o cartucho funciona como uma antologia de seis fases sorteadas numa roleta: Bart dinossauro, bebê lançando tomates, toboágua mortal, moto pós-apocalíptica, fábrica de porcos do Krusty e laboratório caótico. Cada etapa satiriza gêneros clássicos com vozes digitalizadas do elenco original.",
+  "trivia_en": "Like Bart's Nightmare before it, Virtual Bart features digitized voice lines recorded by Nancy Cartwright and other cast members—still an impressive cartridge feat in 1994.",
+  "trivia_pt": "Assim como Bart's Nightmare, Virtual Bart traz falas digitalizadas gravadas por Nancy Cartwright e outros dubladores originais — algo chamativo em cartuchos de 1994.",
+  "x_to_y": [
+    {
+      "game": "The Simpsons: Bart's Nightmare",
+      "reason_en": "The earlier Sculptured Software anthology game throwing Bart into wild surreal minigames.",
+      "reason_pt": "O antecessor da Sculptured Software que também joga Bart em minijogos surreais.",
+      "type": "series"
+    },
+    {
+      "game": "Krusty's Super Fun House",
+      "reason_en": "Clever Simpsons puzzle-platformer on SNES with tighter mechanics and goofy humor.",
+      "reason_pt": "Puzzle-plataforma inteligente dos Simpsons no SNES com mecânicas bem amarradas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Animaniacs",
+      "reason_en": "Vibrant Konami cartoon tie-in bursting with slapstick stage variety on SNES.",
+      "reason_pt": "Adaptação vibrante da Konami cheia de humor pastelão e fases variadas no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Virtual Bart",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

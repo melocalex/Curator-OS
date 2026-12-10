@@ -1,0 +1,36 @@
+{
+  "dev": "Syrox Developments",
+  "genre": "Platform",
+  "hook_en": "Grow from cub to king across Pride Rock in this faithful yet famously tough 8-bit Disney adaptation.",
+  "hook_pt": "Cresça de filhote a rei pela Pedra do Reino nesta adaptação 8-bit da Disney tão fiel quanto impiedosa.",
+  "id": "gg_the_lion_king",
+  "player_en": "Disney nostalgia runs deep here, though just like the 16-bit version, retro players still trade survival tips for getting past the infamous stampede and monkey-toss puzzles.",
+  "player_pt": "A nostalgia pela Disney fala alto aqui, mas, assim como nos 16-bit, jogadores até hoje trocam dicas para sobreviver à debandada de gnus e aos macacos da selva.",
+  "pub": "SEGA",
+  "reception_en": "Praised for impressive color, recognizable film music, and ambitious animation for an 8-bit handheld, tempered by complaints over unforgiving difficulty spikes.",
+  "reception_pt": "Elogiado pelas cores expressivas, trilha reconhecível do filme e animação ambiciosa para um portátil 8-bit, apesar das críticas à dificuldade implacável.",
+  "sources": "Wikipedia (The Lion King (video game)) · Wikipedia PT",
+  "story_en": "While Westwood Studios crafted the 16-bit originals for SNES and Mega Drive, British studio Syrox Developments adapted The Lion King to the Game Gear and Master System in 1994 under Sega's publishing banner. Players guide young Simba from Pride Lands cubhood—roaring at beetles and leaping over wildebeest stampedes—into an adult lion fighting hyenas and Scar atop Pride Rock. Despite hardware limits, the portable release keeps the film's sweeping set pieces and memorable musical themes intact.",
+  "story_pt": "Enquanto a Westwood Studios produziu as edições de 16-bit no SNES e Mega Drive, o estúdio britânico Syrox Developments adaptou The Lion King para Game Gear e Master System em 1994 sob publicação da Sega. O jogador acompanha Simba desde filhote — rugindo para besouros e fugindo da debandada de gnus — até a fase adulta enfrentando hienas e Scar na Pedra do Reino. Mesmo com as limitações de 8-bit, o portátil preserva as cenas marcantes e as músicas icônicas do longa.",
+  "trivia_en": "Legendary rumors—later confirmed by 16-bit developers—noted that Disney requested early levels like \"Can't Wait to Be King\" be made tough enough to keep rental players from beating the game in a single weekend.",
+  "trivia_pt": "Desenvolvedores da versão original confirmaram depois que as fases iniciais foram propositalmente endurecidas na época das locadoras para impedir que o jogo fosse zerado em um único fim de semana.",
+  "x_to_y": [
+    {
+      "game": "Aladdin (Game Gear)",
+      "reason_en": "Companion 1994 8-bit Sega Disney classic brimming with Renaissance animation charm.",
+      "reason_pt": "Outro clássico 8-bit da Disney na Sega em 1994, cheio do encanto da era de ouro dos estúdios.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lion King (Mega Drive)",
+      "reason_en": "Westwood Studios' 16-bit showcase featuring lush hand-drawn Disney-assisted sprite work.",
+      "reason_pt": "O espetáculo de 16-bit da Westwood Studios com animações desenhadas com apoio de artistas da Disney.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "The Lion King",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

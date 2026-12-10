@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Mode 7 spins the ice rink beneath your skates in Europe's localized edition of Sculptured Software's bold pseudo-3D hockey game.",
+  "hook_pt": "O Mode 7 faz o rinque girar sob seus patins na edição europeia do ousado jogo de hóquei pseudo-3D da Sculptured Software.",
+  "id": "snes_super_hockey",
+  "player_en": "Collectors and sports historians appreciate its bold Mode 7 rink experiment, though players often admit the spinning camera can be disorienting.",
+  "player_pt": "Colecionadores e curiosos apreciam o experimento ousado com Mode 7 no gelo, ainda que muitos admitam que a câmera giratória pode desorientar no início.",
+  "pub": "Nintendo",
+  "reception_en": "Critics praised the innovative behind-the-player 3D rink effect, while noting sluggish frame rates and steep learning curves compared to EA's NHL series.",
+  "reception_pt": "A crítica elogiou o efeito inédito de rinque em 3D atrás do jogador, mas apontou taxa de quadros pesada e curva de aprendizado alta frente à série NHL da EA.",
+  "sources": "Libretro DB · Wikipedia (NHL Stanley Cup (video game))",
+  "story_en": "Known as NHL Stanley Cup in North America and published by Nintendo in Europe as Super Hockey in 1993, this Sculptured Software release adapts the rotating Mode 7 engine from NCAA Basketball onto the ice. Swapping NHL licensing for international squads in PAL regions, it puts players right behind the puck carrier as the rink smoothly pivots around them.",
+  "story_pt": "Conhecido como NHL Stanley Cup na América do Norte e publicado pela Nintendo na Europa como Super Hockey em 1993, este projeto da Sculptured Software leva o motor giratório em Mode 7 de NCAA Basketball para o gelo. Trocando times da liga americana por seleções internacionais na edição PAL, coloca a câmera logo atrás do jogador com o disco.",
+  "trivia_en": "While North America received full NHL team and Stanley Cup branding, the European Super Hockey release switched to generic national teams.",
+  "trivia_pt": "Enquanto a edição norte-americana trazia times e taça oficiais da NHL, a versão europeia Super Hockey optou por seleções nacionais genéricas.",
+  "x_to_y": [
+    {
+      "game": "NHL Stanley Cup",
+      "reason_en": "The North American NHL-licensed twin built on the exact same Mode 7 hockey engine.",
+      "reason_pt": "O irmão norte-americano licenciado pela NHL, construído sobre o mesmo motor de hóquei em Mode 7.",
+      "type": "series"
+    },
+    {
+      "game": "NHL '94",
+      "reason_en": "Delivers silky-smooth classic overhead hockey speed and legendary couch multiplayer.",
+      "reason_pt": "Entrega velocidade impecável com câmera aérea clássica e multiplayer lendário no sofá.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Hockey",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

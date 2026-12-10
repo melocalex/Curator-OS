@@ -1,0 +1,36 @@
+{
+  "dev": "Tengen",
+  "genre": "Action",
+  "hook_en": "Chomp pellets through shifting neon mazes, dodge four clever ghosts, and grab bouncing bonus fruit in the arcade queen's 8-bit port.",
+  "hook_pt": "Devore pastilhas em labirintos variados, fuja dos quatro fantasmas e cace frutas saltitantes nessa ótima conversão arcade.",
+  "id": "SMS_ms_pac_man",
+  "player_en": "Arcade purists praise Tengen's Master System port for smooth 60fps maze movement, multi-maze variety, and crisp two-player modes.",
+  "player_pt": "Puristas de fliperama elogiam a versão da Tengen no Master System pela fluidez nos labirintos, variedade de mapas e modos para dois jogadores.",
+  "pub": "Tengen",
+  "reception_en": "Well received as a lively, faithful 8-bit home conversion of the beloved 1982 arcade follow-up that topped Pac-Man in many players' eyes.",
+  "reception_pt": "Bem recebida como uma conversão doméstica ágil e fiel do clássico de 1982 que superou o Pac-Man original na preferência de muita gente.",
+  "sources": "Libretro DB · Wikipedia (Ms. Pac-Man)",
+  "story_en": "Born in 1982 from General Computer Corporation and Midway as an authorized sequel to Namco's phenomenon, Ms. Pac-Man landed on the Master System via Tengen in 1991. Retaining the iconic maze-chase tension while adding four distinct maze layouts, roaming bonus fruit, and cute romance cutscenes, it plays effortlessly on Sega's 8-bit pad.",
+  "story_pt": "Nascido em 1982 pelas mãos da GCC e da Midway como sequência de Pac-Man, Ms. Pac-Man chegou ao Master System pela Tengen em 1991. Mantendo a tensão das perseguições enquanto adiciona quatro labirintos diferentes, frutas móveis e cenas românticas entre fases, o clássico brilha no controle 8-bits da Sega.",
+  "trivia_en": "Ms. Pac-Man wasn't originally built by Namco—it started as an unauthorized arcade upgrade kit called Crazy Otto before Midway bought and polished it!",
+  "trivia_pt": "Ms. Pac-Man não começou dentro da Namco—nasceu como um kit de modificação chamado Crazy Otto até a Midway comprá-lo e transformá-lo em estrela!",
+  "x_to_y": [
+    {
+      "game": "Pac-Mania (SMS)",
+      "reason_en": "Brings the Pac-Man family into isometric 3D mazes with a jump button to leap over ghosts.",
+      "reason_pt": "Leva a família Pac-Man para labirintos isométricos com botão de pulo para saltar fantasmas.",
+      "type": "series"
+    },
+    {
+      "game": "Pengo / Pengo (Arcade) or KLAX (SMS)",
+      "reason_en": "Klax delivers another crisp Tengen arcade-puzzler conversion packed with 8-bit speed.",
+      "reason_pt": "Klax entrega outra conversão ágil de quebra-cabeça arcade da Tengen no Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Ms. Pac-Man",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy",
+  "hook_en": "Outsmart rival warlords across 46 cities, command naval assaults, and rewrite Chinese history in Dragon of Destiny.",
+  "hook_pt": "Supere senhores da guerra em 46 cidades, comande ataques navais e reescreva a história chinesa em Dragon of Destiny.",
+  "id": "snes_romance_of_the_three_kingdoms_iii_dragon_o",
+  "player_en": "Longtime Koei fans often cite Dragon of Destiny as a sweet spot on SNES—deeper and better looking than Part II without losing its brisk tactical rhythm.",
+  "player_pt": "Fãs veteranos da Koei frequentemente citam Dragon of Destiny como o ponto ideal da série no SNES — mais profundo e bonito que o II sem perder a agilidade tática.",
+  "pub": "Koei",
+  "reception_en": "Praised for upgraded 16-bit portraits, smarter AI diplomacy, and rich officer roles, earning strong marks from dedicated console strategy fans.",
+  "reception_pt": "Elogiado pelos retratos aprimorados em 16-bit, pela diplomacia mais esperta e pelas funções dos oficiais, conquistando ótimas avaliações entre fãs de estratégia no console.",
+  "sources": "Libretro DB",
+  "story_en": "Released for Super NES in 1992–1993, Romance of the Three Kingdoms III: Dragon of Destiny refined Koei's grand-strategy formula with distinct battlefields, seasonal weather, and a massive roster of historical officers. Assigning civil vs. military specialists, staging ambushes, and launching fire attacks gave aspiring emperors richer strategic control.",
+  "story_pt": "Lançado para Super NES entre 1992 e 1993, Romance of the Three Kingdoms III: Dragon of Destiny refinou a grande estratégia da Koei com campos de batalha distintos, estações climáticas e um elenco imenso de oficiais históricos. Dividir especialistas civis e militares, armar emboscadas e lançar ataques incendiários deu controle muito mais rico aos aspirantes a imperador.",
+  "trivia_en": "Dragon of Destiny introduced separate map views for city-state administration and multi-terrain tactical combat—including river crossings and castle walls.",
+  "trivia_pt": "Dragon of Destiny introduziu visões separadas para administrar cidades e travar combates táticos em múltiplos terrenos, incluindo travessias de rios e muralhas.",
+  "x_to_y": [
+    {
+      "game": "Romance of the Three Kingdoms IV - Wall of Fire",
+      "reason_en": "The next SNES chapter adding siege engines, special officer skills, and upgraded presentation.",
+      "reason_pt": "O capítulo seguinte no SNES que adiciona máquinas de cerco, perícias especiais e apresentação evoluída.",
+      "type": "series"
+    },
+    {
+      "game": "Aerobiz Supersonic",
+      "reason_en": "Another richly detailed Koei SNES strategy sim driven by smart resource planning and rivalries.",
+      "reason_pt": "Outro simulador estratégico detalhado da Koei no SNES movido a planejamento e rivalidades.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Romance of the Three Kingdoms III - Dragon of Destiny",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

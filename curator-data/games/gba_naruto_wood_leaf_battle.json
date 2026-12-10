@@ -1,0 +1,36 @@
+{
+  "dev": "Tomy",
+  "genre": "Strategy RPG",
+  "hook_en": "Command Team 7 across tactical grid battlefields in a strategy RPG built around chakra and ninja positioning.",
+  "hook_pt": "Comande o Time 7 em tabuleiros táticos neste RPG de estratégia focado em chakra e posicionamento ninja.",
+  "id": "gba_naruto_wood_leaf_battle",
+  "player_en": "Dedicated Naruto fans praise this Japan-exclusive entry for trading standard brawling for thoughtful turn-based squad tactics.",
+  "player_pt": "Fãs dedicados de Naruto elogiam este exclusivo japonês por trocar a pancadaria tradicional por combates táticos em turnos.",
+  "pub": "Tomy",
+  "reception_en": "Mostly covered by import-focused outlets, where it earned appreciation for blending faithful anime presentation with accessible tactical combat.",
+  "reception_pt": "Acompanhado principalmente por veículos de importação, foi bem-recebido por unir a estética fiel do anime a combates táticos acessíveis.",
+  "sources": "Wikipedia (Naruto: Konoha Senki)",
+  "story_en": "Known officially in Japan as Naruto: Konoha Senki (\"Wood Leaf Battle Record\"), this 2003 GBA title shifted the anime franchise into isometric tactical RPG territory. Players guide Naruto and allies through grid-based missions, managing chakra, terrain advantages, and signature ninja combos.",
+  "story_pt": "Lançado no Japão em 2003 como Naruto: Konoha Senki (\"Crônicas da Batalha da Folha\"), o título levou a franquia para o território dos RPGs táticos isométricos no GBA. Você comanda Naruto e seus aliados em missões por grade, administrando chakra, terreno e combos clássicos.",
+  "trivia_en": "Unlike the Ninja Council platformers, Konoha Senki remained exclusive to Japan, making fan translations its primary gateway for international players.",
+  "trivia_pt": "Diferente dos jogos de plataforma Ninja Council, Konoha Senki permaneceu exclusivo do Japão, dependendo de traduções de fãs no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "Naruto: Ninja Council",
+      "reason_en": "Same anime era on GBA, swapping turn-based grids for fast side-scrolling action.",
+      "reason_pt": "Mesma fase do anime no GBA, trocando os turnos por ação rápida em plataforma.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fantasy Tactics Advance",
+      "reason_en": "The gold standard for isometric grid-based tactical RPGs on Game Boy Advance.",
+      "reason_pt": "A referência máxima de RPG tático isométrico por grade no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Naruto - Wood Leaf Battle",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

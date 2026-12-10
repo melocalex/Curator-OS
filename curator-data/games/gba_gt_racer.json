@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "Push high-performance GT machines through tight corners in a no-nonsense portable racer.",
+  "hook_pt": "Leve máquinas GT de alto desempenho ao limite nas curvas em um jogo de corrida direto para o portátil.",
+  "id": "gba_gt_racer",
+  "player_en": "Arcade racing fans appreciate its pick-up-and-play handling and short-format circuit heats.",
+  "player_pt": "Fãs de corrida arcade apreciam a dirigibilidade imediata e as baterias curtas de circuito.",
+  "pub": "Unknown",
+  "reception_en": "Without verified release details attached to this specific catalog listing, no standalone contemporary reviews are documented.",
+  "reception_pt": "Sem detalhes de lançamento verificados vinculados a esta listagem específica de catálogo, não há análises da época documentadas.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "GT Racer slots neatly into the Game Boy Advance's busy lineup of pseudo-3D and top-down touring-car racers. Players pick a vehicle, learn braking markers across winding tracks, and battle rival drivers for podium finishes. Official publisher, developer, and launch year records are absent from the source catalog.",
+  "story_pt": "GT Racer se encaixa na movimentada safra de corridas pseudo-3D e de turismo do Game Boy Advance. O jogador escolhe um carro, aprende os pontos de frenagem em traçados sinuosos e disputa o pódio contra adversários na pista. Registros oficiais de publicadora, estúdio e ano não constam no catálogo de origem.",
+  "trivia_en": "During the GBA's lifespan, \"GT\" became shorthand in European and budget handheld catalogs for fast, accessible track racing.",
+  "trivia_pt": "Durante a vida do GBA, a sigla \"GT\" virou sinônimo rápido em catálogos portáteis de corridas de pista acessíveis e velozes.",
+  "x_to_y": [
+    {
+      "game": "gba_gt_advance_championship_racing",
+      "reason_en": "For one of the GBA's benchmark GT-style handheld racers.",
+      "reason_pt": "Por uma das maiores referências do estilo GT no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "gba_gt_championship",
+      "reason_en": "For classic Kemco arcade circuit action on the same console.",
+      "reason_pt": "Pela ação arcade clássica de circuitos da Kemco no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "GT racer",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

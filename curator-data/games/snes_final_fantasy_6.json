@@ -1,0 +1,43 @@
+{
+  "dev": "Square",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Fourteen unforgettable heroes unite against a crumbling magitek empire in Square's operatic 16-bit masterpiece.",
+  "hook_pt": "Quatorze heróis inesquecíveis se unem contra um império magitek em ruínas na obra-prima operística 16-bit da Square.",
+  "id": "snes_final_fantasy_6",
+  "player_en": "Players revere its nonlinear second half, Esper customization, iconic Opera House setpiece, and Kefka's chilling rise as a villain.",
+  "player_pt": "Jogadores veneram sua segunda metade não linear, o sistema de Espers, a icônica cena da Ópera e a ascensão assustadora do vilão Kefka.",
+  "pub": "Square",
+  "reception_en": "Hailed globally as one of the greatest RPGs ever made, it earned glowing praise for its ensemble storytelling, pixel art, and Nobuo Uematsu's sweeping score.",
+  "reception_pt": "Aclamado mundialmente como um dos maiores RPGs de todos os tempos, recebeu elogios rasgados pela narrativa coral, pela arte em pixel e pela trilha épica de Nobuo Uematsu.",
+  "release_date": "1994-04-02",
+  "sources": "Wikipedia (Final Fantasy VI)",
+  "story_en": "Directed by Yoshinori Kitase and Hiroyuki Ito in 1994, Final Fantasy VI broke away from pure medieval fantasy into a steampunk world powered by Magitek armor and forbidden Espers. With no single main character, its sweeping plot follows rebel fighters across a shattered world—famously shifting midway into an open-ended quest to reunite the scattered cast.",
+  "story_pt": "Dirigido por Yoshinori Kitase e Hiroyuki Ito em 1994, Final Fantasy VI deixou a fantasia puramente medieval para explorar um mundo steampunk movido a armaduras Magitek e Espers proibidos. Sem um único protagonista, a trama acompanha rebeldes por um planeta devastado — mudando de forma ousada na metade para uma busca aberta para reunir o grupo disperso.",
+  "trivia_en": "Released in North America as Final Fantasy III because earlier Famicom entries had not been localized, its true numbering was restored in later reissues.",
+  "trivia_pt": "Lançado na América do Norte como Final Fantasy III porque os capítulos anteriores de Famicom não haviam sido localizados, sua numeração real só foi restaurada em relançamentos posteriores.",
+  "x_to_y": [
+    {
+      "game": "Chrono Trigger",
+      "reason_en": "Square's 1995 time-travel RPG sharing the same golden-era craft, expressive sprites, and dramatic flair.",
+      "reason_pt": "O RPG de viagem no tempo da Square de 1995 que compartilha o mesmo apuro técnico, sprites expressivos e impacto dramático.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Final Fantasy 5",
+      "reason_en": "Its SNES sibling with deeper job-class tinkering and the same vibrant 16-bit battle energy.",
+      "reason_pt": "Seu irmão de SNES focado em combinações profundas de classes e na mesma energia de batalha 16-bit.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fantasy II (IV)",
+      "reason_en": "The earlier SNES chapter that laid the narrative and ATB foundations for VI's grand ambitions.",
+      "reason_pt": "O capítulo anterior do SNES que lançou as bases narrativas e do sistema ATB para as ambições de VI.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "FINAL FANTASY 6",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

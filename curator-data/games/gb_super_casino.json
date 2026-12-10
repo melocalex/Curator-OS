@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Casino",
+  "hook_en": "An elusive handheld casino collection offering portable card and table thrills with mysterious origins.",
+  "hook_pt": "Uma misteriosa coletânea portátil de cassino que oferece jogos de cartas e apostas de origem pouco documentada.",
+  "id": "gb_super_casino",
+  "player_en": "Preservationists file it away as a curiosity from unregulated handheld catalogs, with simple rulesets and bare-bones presentation.",
+  "player_pt": "Preservacionistas registram o título como curiosidade de catálogos paralelos, com regras simples e apresentação enxuta.",
+  "pub": "Unknown",
+  "reception_en": "Lacks documented contemporary reviews, having surfaced outside mainstream licensed Game Boy retail channels.",
+  "reception_pt": "Não possui análises contemporâneas documentadas, pois circulou fora dos canais oficiais licenciados do Game Boy.",
+  "sources": "Retro preservation catalog (undocumented handheld ROM)",
+  "story_en": "Super Casino is an obscure Game Boy-era gambling title known mainly through archival ROM listings rather than an official retail release. Offering stripped-back digital versions of classic table games, it reflects the wave of unlicensed and budget parlor cartridges of the 1990s.",
+  "story_pt": "Super Casino é um título obscuro da era Game Boy conhecido sobretudo por listagens de arquivos ROM, sem registro de lançamento oficial licenciado. Com versões enxutas de jogos de mesa clássicos, reflete a onda de cartuchos econômicos e não licenciados dos anos 1990.",
+  "trivia_en": "Licensed casino games like Caesars Palace and Vegas Stakes were surprisingly steady sellers on the original Game Boy among adult travelers.",
+  "trivia_pt": "Jogos de cassino licenciados, como Caesars Palace e Vegas Stakes, vendiam muito bem no Game Boy original entre viajantes adultos.",
+  "x_to_y": [
+    {
+      "game": "Caesars Palace (Game Boy)",
+      "reason_en": "An officially licensed, full-featured portable casino floor for Game Boy.",
+      "reason_pt": "Um cassino portátil completo e oficialmente licenciado para o Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Trump Boy",
+      "reason_en": "Classic card-and-table handheld gaming with crisp 8-bit presentation.",
+      "reason_pt": "Jogatina portátil de cartas e mesa com visual nítido em 8 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Super casino",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

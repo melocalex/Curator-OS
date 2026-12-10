@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Platform / Action",
+  "hook_en": "Team up as Mega Man or Bass in Capcom's blistering, ultra-challenging GBA port of Rockman & Forte!",
+  "hook_pt": "Escolha entre Mega Man ou Bass nesta conversão eletrizante e desafiadora de Rockman & Forte para o Game Boy Advance!",
+  "id": "gba_rockman_and_frudi",
+  "player_en": "Classic series fans love having Bass's double-jump and rapid-fire buster on the go, though they warn that the GBA's cropped screen makes tough jumps even trickier.",
+  "player_pt": "Fãs da série clássica adoram jogar com o pulo duplo e tiro rápido de Bass no portátil, mas alertam que a tela reduzida do GBA deixa os saltos ainda mais exigentes.",
+  "pub": "Capcom",
+  "reception_en": "Praised for preserving the Super Famicom original's gorgeous sprites and killer boss battles, while drawing mild criticism for screen-crunch visibility issues.",
+  "reception_pt": "Elogiado por manter os belos sprites e chefes marcantes do Super Famicom, mas criticado pontualmente pelo enquadramento apertado da tela portátil.",
+  "sources": "Catalog Metadata / Retro Reference",
+  "story_en": "\"Rockman and Frudi\" is a phonetic ROM-catalog corruption of Rockman & Forte—released globally as Mega Man & Bass. Originally a late-era 1998 Super Famicom exclusive in Japan, Capcom ported the classic run-and-gun platformer to the Game Boy Advance in 2002 (2003 in the West), letting players tackle King's robot masters as either Mega Man or Bass.",
+  "story_pt": "\"Rockman and Frudi\" é uma corruptela fonética de catálogo para Rockman & Forte — conhecido no Ocidente como Mega Man & Bass. Originalmente exclusivo de Super Famicom em 1998 no Japão, o jogo de ação e plataforma da Capcom ganhou versão para Game Boy Advance em 2002 (2003 no Ocidente), permitindo enfrentar os robôs de King como Mega Man ou Bass.",
+  "trivia_en": "The GBA cartridge marked the very first official English release of Rockman & Forte outside Japan, four years after its 16-bit debut.",
+  "trivia_pt": "O cartucho de GBA marcou o primeiro lançamento oficial de Rockman & Forte em inglês fora do Japão, quatro anos após sua estreia nos 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Mega Man 8",
+      "reason_en": "Shares visual assets, Robot Masters like Tengu Man and Astro Man, and the same classic era feel.",
+      "reason_pt": "Compartilha estilo visual, chefes como Tengu Man e Astro Man e o clima da mesma fase da série.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man Zero",
+      "reason_en": "Delivers equally demanding 2D run-and-gun precision built natively for the GBA screen.",
+      "reason_pt": "Oferece precisão igualmente exigente em ação 2D pensada nativamente para a tela do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Rockman and Frudi",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

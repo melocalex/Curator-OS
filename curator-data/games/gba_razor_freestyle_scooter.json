@@ -1,0 +1,36 @@
+{
+  "dev": "Crawfish Interactive",
+  "genre": "Sports",
+  "hook_en": "Pull off wild grinds, flips, and combos across skatepark arenas in this early-2000s scooter craze tie-in.",
+  "hook_pt": "Mande manobras radicais, grinds e combos em arenas de skate neste retrato da febre dos patinetes dos anos 2000.",
+  "id": "gba_razor_freestyle_scooter",
+  "player_en": "Extreme-sports nostalgics appreciate Crawfish Interactive's solid GBA isometric trick engine, even if it lives in Tony Hawk's shadow.",
+  "player_pt": "Nostálgicos de esportes radicais apreciam o motor isométrico competente da Crawfish Interactive no GBA, mesmo vivendo à sombra de Tony Hawk.",
+  "pub": "Crave Entertainment",
+  "reception_en": "Met with mixed-to-negative reviews overall, praised mildly as a quick budget trick game while trailing far behind Tony Hawk's Pro Skater on the same system.",
+  "reception_pt": "Teve recepção entre mista e negativa no geral, visto como um jogo rápido de manobras, mas bem atrás de Tony Hawk's Pro Skater no mesmo portátil.",
+  "sources": "Libretro DB · Wikipedia (Razor Freestyle Scooter)",
+  "story_en": "Ported to the Game Boy Advance in 2001 by Crawfish Interactive and published by Crave Entertainment, Razor Freestyle Scooter adapts Shaba Games' 2000 console extreme-sports release. Players ride officially licensed Razor scooters through challenge-filled courses, chaining tricks and grinds to unlock new gear and stages.",
+  "story_pt": "Convertido para o Game Boy Advance em 2001 pela Crawfish Interactive e publicado pela Crave Entertainment, Razor Freestyle Scooter adapta o título radical de consoles de 2000 da Shaba Games. Os jogadores pilotam patinetes oficiais Razor por pistas cheias de desafios, encadeando manobras e grinds.",
+  "trivia_en": "Razor's foldable aluminum scooter became a massive global fad in 2000, prompting a multiplatform video game rush across six consoles.",
+  "trivia_pt": "O patinete dobrável de alumínio da Razor virou uma febre mundial em 2000, rendendo uma corrida de jogos lançados simultaneamente para seis plataformas.",
+  "x_to_y": [
+    {
+      "game": "Tony Hawk's Pro Skater 2 (GBA)",
+      "reason_en": "The gold standard of isometric GBA extreme-sports trick gameplay.",
+      "reason_pt": "O padrão ouro de manobras isométricas e esportes radicais no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mat Hoffman's Pro BMX (GBA)",
+      "reason_en": "Another handheld extreme-sports park game from the same 2001 era.",
+      "reason_pt": "Outro jogo portátil de manobras em pistas da mesma safra de 2001.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Razor Freestyle Scooter",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

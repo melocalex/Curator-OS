@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Platform",
+  "hook_en": "An unlicensed bootleg-era platformer borrowing gorilla-sized action for pocket hardware.",
+  "hook_pt": "Um título de plataforma não licenciado da era dos cartuchos piratas com ação inspirada em gorilas gigantes.",
+  "id": "gb_super_king_kong_1",
+  "player_en": "Mainly explored by bootleg-history enthusiasts curious about unlicensed Taiwanese and Chinese Game Boy conversions.",
+  "player_pt": "Explorado principalmente por curiosos da história dos bootlegs de Game Boy produzidos na Ásia nos anos 1990.",
+  "pub": "Unknown",
+  "reception_en": "Never officially reviewed in mainstream press due to its unauthorized, aftermarket origins.",
+  "reception_pt": "Nunca recebeu análises na imprensa especializada por ser um lançamento não oficial e sem licença.",
+  "sources": "Retro preservation catalog (unlicensed handheld ROM)",
+  "story_en": "Super King Kong 1 is an unlicensed Game Boy-era platformer produced outside Nintendo's official publishing pipeline. Circulating through Asian aftermarket cartridges and retro ROM archives, it borrows heavily from popular 16-bit and handheld primate platformers of the 1990s.",
+  "story_pt": "Super King Kong 1 é um jogo de plataforma não licenciado da era Game Boy criado fora do circuito oficial da Nintendo. Circulando em cartuchos paralelos asiáticos e arquivos retrô, pega carona na estética dos jogos de plataforma com gorilas populares nos anos 1990.",
+  "trivia_en": "Taiwanese and Hong Kong bootleg studios frequently reskinned or reverse-engineered Donkey Kong Land and Mario games under titles like Super King Kong.",
+  "trivia_pt": "Estúdios não licenciados de Taiwan e Hong Kong costumavam modificar ou clonar Donkey Kong Land e Mario sob títulos como Super King Kong.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Land",
+      "reason_en": "The genuine Rare-developed handheld ape adventure it echoes.",
+      "reason_pt": "A verdadeira aventura portátil dos símios criada pela Rare.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Donkey Kong (Game Boy, 1994)",
+      "reason_en": "Nintendo's masterclass in puzzle-platforming starring Mario and DK.",
+      "reason_pt": "Obra-prima da Nintendo em plataforma e quebra-cabeça com Mario e DK.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Super King Kong 1",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

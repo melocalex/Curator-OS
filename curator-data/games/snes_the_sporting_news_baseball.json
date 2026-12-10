@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown (Prototype)",
+  "genre": "Sports",
+  "hook_en": "Step up to the plate in an unreleased SNES baseball prototype bearing the iconic Sporting News license.",
+  "hook_pt": "Entre no bastão em um protótipo inédito de beisebol para SNES com a licença clássica da revista The Sporting News.",
+  "id": "snes_the_sporting_news_baseball",
+  "player_en": "Sports-preservationists inspect this obscure prototype for its early 16-bit dugout stats, batting camera angles, and glimpse into cancelled mid-1990s licensing deals.",
+  "player_pt": "Preservacionistas de jogos esportivos analisam este protótipo obscuro pelas estatísticas iniciais, ângulos de rebatida e pelo vislumbre de projetos licenciados cancelados nos anos 1990.",
+  "pub": "Unreleased",
+  "reception_en": "Because the Super Nintendo version never saw commercial release, it received no contemporary magazine reviews and exists strictly as a historical curiosity among prototype archivists.",
+  "reception_pt": "Como a versão de Super Nintendo nunca foi lançada comercialmente, não recebeu análises em revistas da época e existe apenas como curiosidade histórica entre arquivistas de protótipos.",
+  "sources": "Libretro DB",
+  "story_en": "The Sporting News Baseball is an unreleased Super Nintendo sports title that survives through preserved prototype builds rather than a retail cartridge. Built around the respected American sports publication's name and statistical focus, it aimed to deliver authentic 16-bit diamond action with roster management and full-season play. For reasons never publicly detailed, the SNES project was shelved before reaching store shelves.",
+  "story_pt": "The Sporting News Baseball é um título esportivo não lançado de Super Nintendo preservado apenas por meio de protótipos, sem jamais chegar às lojas em cartucho. Apoiado no nome e no foco estatístico da tradicional publicação esportiva americana, o jogo buscava oferecer partidas completas de beisebol com gerenciamento de elenco em 16 bits. Por motivos não divulgados publicamente, o projeto no SNES foi engavetado antes do lançamento.",
+  "trivia_en": "The Sporting News name later appeared on PlayStation in The Sporting News Power Baseball, making this cancelled SNES build a forgotten earlier chapter for the brand.",
+  "trivia_pt": "A marca The Sporting News apareceu mais tarde no PlayStation em The Sporting News Power Baseball, tornando este protótipo de SNES um capítulo anterior esquecido.",
+  "x_to_y": [
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "The gold standard for fast, arcade-accessible SNES baseball with real-feel stadium atmosphere.",
+      "reason_pt": "O padrão ouro do beisebol acessível e arcade no SNES com ótima atmosfera de estádio.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Bases Loaded",
+      "reason_en": "Another classic 16-bit SNES baseball series emphasizing behind-the-batter perspective and stats.",
+      "reason_pt": "Outra série clássica de beisebol em 16 bits no SNES focada na visão do rebatedor e estatísticas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unreleased",
+  "title": "The Sporting News Baseball",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Compilation",
+  "hook_en": "Five golden-age Williams arcade classics preserved on one SNES cartridge through custom emulation.",
+  "hook_pt": "Cinco clássicos dos fliperamas da Williams preservados em um cartucho de SNES por emulação sob medida.",
+  "id": "snes_williams_arcade_s_greatest_hits",
+  "player_en": "Retro enthusiasts appreciate having Robotron: 2084, Defender, Joust, Sinistar, and Bubbles in one place, even if Defender's multi-button arcade layout feels cramped on a SNES pad.",
+  "player_pt": "Fãs de jogos retrô valorizam ter Robotron: 2084, Defender, Joust, Sinistar e Bubbles reunidos, embora os controles de Defender fiquem apertados no controle do SNES.",
+  "pub": "Midway",
+  "reception_en": "Praised at the time as an impressive technical achievement in console arcade preservation, though critics noted the small five-game roster compared to later compilations.",
+  "reception_pt": "Elogiado na época como um feito técnico impressionante de preservação de arcades em consoles, ainda que críticos tenham apontado o catálogo enxuto de cinco títulos.",
+  "sources": "Libretro DB · Wikipedia (Williams Arcade's Greatest Hits)",
+  "story_en": "Digital Eclipse built a custom compiler to translate the original Motorola 6809 arcade code of Williams' early 1980s hits onto 16-bit hardware. The SNES edition arrived in 1997 after earlier home computer and 32-bit releases, bundling Defender, Defender II (Stargate), Joust, Robotron: 2084, Sinistar, and Bubbles. It also served as a digital museum with archival photos and developer interviews on larger platforms, trimmed down for the cartridge format.",
+  "story_pt": "A Digital Eclipse criou um compilador próprio para traduzir o código original de placa arcade dos sucessos da Williams do início dos anos 80 para o hardware de 16 bits. A edição de SNES chegou em 1997 após lançamentos em computadores e consoles de 32 bits, reunindo Defender, Defender II (Stargate), Joust, Robotron: 2084, Sinistar e Bubbles. O projeto ajudou a consolidar as coletâneas clássicas com fidelidade de código original em vez de conversões refeitas do zero.",
+  "trivia_en": "Digital Eclipse's work on this compilation pioneered commercial software emulation on home consoles, laying the foundation for modern retro collections.",
+  "trivia_pt": "O trabalho da Digital Eclipse nesta coletânea foi pioneiro na emulação comercial em consoles domésticos, abrindo caminho para as coleções retrô modernas.",
+  "x_to_y": [
+    {
+      "game": "Arcade's Greatest Hits: The Atari Collection 1",
+      "reason_en": "Another Digital Eclipse 16-bit arcade preservation cartridge.",
+      "reason_pt": "Outra coletânea de preservação de arcades feita pela Digital Eclipse para 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Super Smash T.V.",
+      "reason_en": "Follows in the frantic twin-stick lineage of Williams' Robotron: 2084.",
+      "reason_pt": "Segue a linhagem frenética de tiro em duas direções de Robotron: 2084.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Williams Arcade's Greatest Hits",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

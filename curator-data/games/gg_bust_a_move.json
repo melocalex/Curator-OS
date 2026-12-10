@@ -1,0 +1,36 @@
+{
+  "dev": "Santos",
+  "genre": "Puzzle",
+  "hook_en": "Aim, bank off walls, and pop matching bubbles with Bub and Bob in Taito's endlessly addictive puzzle classic.",
+  "hook_pt": "Mire, rebata nas paredes e estoure bolhas da mesma cor com Bub e Bob neste viciante clássico de quebra-cabeça da Taito.",
+  "id": "gg_bust_a_move",
+  "player_en": "Handheld fans consider it one of the Game Gear's ultimate pick-up-and-play time-killers, thanks to crisp color distinction and tight ricochet physics.",
+  "player_pt": "Fãs do portátil o consideram um dos passatempos definitivos do Game Gear, graças às cores bem definidas e à física precisa de rebote.",
+  "pub": "SEGA",
+  "reception_en": "Celebrated across platforms for its pure \"just one more round\" design; the Game Gear port earned praise for translating the arcade bubble-shooter cleanly onto an 8-bit screen.",
+  "reception_pt": "Celebrado em todas as plataformas pelo design viciante de \"só mais uma partida\", o porte de Game Gear foi elogiado por adaptar com clareza o arcade para a tela de 8-bit.",
+  "sources": "Libretro DB · Wikipedia (Puzzle Bobble)",
+  "story_en": "Born in arcades in 1994 as Taito's Puzzle Bobble, Bust-A-Move arrived on the Game Gear via developer Santos and publisher Sega (Taito in Japan). Spinning off the Bubble Bobble dragons Bub and Bob, the game replaces platforming with a rotating bubble cannon at the bottom of a shrinking ceiling. Clearing clusters of three or more matching colors—and dropping hanging chains below them—creates tense, satisfying chain reactions ideal for portable play.",
+  "story_pt": "Nascido nos fliperamas em 1994 como Puzzle Bobble da Taito, Bust-A-Move chegou ao Game Gear pelas mãos do estúdio Santos e publicação da Sega (Taito no Japão). Derivado dos dragõezinhos Bub e Bob de Bubble Bobble, o jogo troca a plataforma por um canhão giratório sob um teto que desce aos poucos. Formar grupos de três ou mais bolhas da mesma cor — derrubando cachos inteiros presos a elas — gera reações em cadeia perfeitas para partidas portáteis.",
+  "trivia_en": "Its colorful geometric bubble shapes weren't just cute decoration—each hue also carries a subtle internal pattern or icon in later modes, helping players tell bubbles apart on low-contrast LCD screens.",
+  "trivia_pt": "O visual marcante das bolhas ajuda muito em telas LCD portáteis antigas, onde distinguir cores rapidamente sob pressão faz toda a diferença.",
+  "x_to_y": [
+    {
+      "game": "Slider (Game Gear)",
+      "reason_en": "Bright, fast-thinking 8-bit tile puzzle action made for short handheld sessions.",
+      "reason_pt": "Quebra-cabeça 8-bit colorido e ágil feito sob medida para sessões portáteis curtas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Puzzle Bobble (Arcade)",
+      "reason_en": "Taito's 1994 arcade original with competitive two-player versus battles.",
+      "reason_pt": "O fliperama original de 1994 da Taito com disputas competitivas para dois jogadores.",
+      "type": "series"
+    }
+  ],
+  "year": "1996",
+  "title": "Bust-A-Move",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

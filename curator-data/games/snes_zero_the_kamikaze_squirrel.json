@@ -1,0 +1,36 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Action",
+  "hook_en": "Soar, dive, and spin-kick with attitude as Aero the Acro-Bat's tough squirrel rival takes center stage.",
+  "hook_pt": "Plane, mergulhe e ataque com atitude quando o esquilo rival de Aero the Acro-Bat assume o papel principal.",
+  "id": "snes_zero_the_kamikaze_squirrel",
+  "player_en": "90s mascot-platformer fans appreciate its smooth swooping flight and vibrant stages, while noting its stiff difficulty and strict timers.",
+  "player_pt": "Fãs de mascotes dos anos 90 apreciam o voo fluido e as fases coloridas, embora a dificuldade alta e o tempo curto exijam reflexos rápidos.",
+  "pub": "Sunsoft",
+  "reception_en": "Well regarded alongside Aero the Acro-Bat 2, praised for fluid animations, rich 16-bit colors, and satisfying aerial diving moves.",
+  "reception_pt": "Bem avaliado ao lado de Aero the Acro-Bat 2, elogiado pelas animações fluidas, cores vibrantes nos 16 bits e ataques em rasante satisfatórios.",
+  "sources": "Libretro DB · Wikipedia (Zero the Kamikaze Squirrel)",
+  "story_en": "Developed by Iguana Entertainment and published by Sunsoft in late 1994, Zero the Kamikaze Squirrel spins off the antagonistic squirrel from the Aero the Acro-Bat series into his own starring role. When sinister industrialist Jacques Le Sheets threatens Zero's forest home to manufacture counterfeit money, Zero flies home to defend his turf. Equipped with shurikens, nunchaku, and high-speed kamikaze swoops, he battles through fifteen colorful stages.",
+  "story_pt": "Desenvolvido pela Iguana Entertainment e publicado pela Sunsoft no fim de 1994, Zero the Kamikaze Squirrel transforma o esquilo rival da série Aero the Acro-Bat em protagonista. Quando o industrial Jacques Le Sheets ameaça devastar a floresta natal de Zero para imprimir dinheiro falso, o herói parte em defesa do lar. Armado com shurikens, nunchaku e mergulhos velozes, ele atravessa quinze fases repletas de ação.",
+  "trivia_en": "Unlike Aero the Acro-Bat, which hit Japan via Sunsoft early on, Zero didn't receive an official Japanese release until years later as \"Zero: High Flying Squirrel\" on GBA.",
+  "trivia_pt": "Diferente de Aero, Zero demorou anos para sair oficialmente no Japão, chegando só mais tarde como \"Zero: High Flying Squirrel\" no Game Boy Advance.",
+  "x_to_y": [
+    {
+      "game": "Aero the Acro-Bat 2",
+      "reason_en": "Companion Iguana Entertainment SNES platformer released alongside Zero.",
+      "reason_pt": "Título irmão da Iguana Entertainment no SNES lançado na mesma época que Zero.",
+      "type": "series"
+    },
+    {
+      "game": "Sparkster",
+      "reason_en": "Delivers similarly zippy 16-bit mascot action with jetpack dashes and attitude.",
+      "reason_pt": "Entrega ação de mascote 16 bits igualmente veloz com investidas e muita atitude.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Zero the Kamikaze Squirrel",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

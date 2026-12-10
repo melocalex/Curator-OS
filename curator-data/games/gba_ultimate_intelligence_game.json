@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "Test your logic across classic board and brain-teaser challenges in this translated GBA puzzle compilation listing.",
+  "hook_pt": "Teste seu raciocínio em jogos clássicos de tabuleiro e lógica nesta coletânea portátil catalogada sob título traduzido no GBA.",
+  "id": "gba_ultimate_intelligence_game",
+  "player_en": "Archivists encounter this entry when sorting translated Asian GBA ROM lists, where it serves as a compact portable tabletop and logic collection.",
+  "player_pt": "Preservacionistas encontram este registro ao organizar listas asiáticas traduzidas de GBA, destacando seu formato compacto de passatempos de lógica e tabuleiro.",
+  "pub": "Unknown",
+  "reception_en": "As an obscure regional catalog variant rather than a standard retail release, it carries little formal critical coverage outside handheld tabletop collections.",
+  "reception_pt": "Por se tratar de uma variação obscura de catálogo regional em vez de um lançamento comercial padrão, há pouquíssima cobertura crítica formal dedicada a esta listagem.",
+  "sources": "Retro GBA ROM catalog archive",
+  "story_en": "Listed in bilingual GBA ROM archives under the literal English title \"Ultimate intelligence game,\" this entry represents a portable compilation of classic tabletop and mind-sharpening challenges. Its naming closely mirrors translated Asian catalog listings for Telegames' Ultimate Brain Games, bundling timeless parlor staples on a single cartridge.",
+  "story_pt": "Listado em acervos bilíngues de GBA sob o título literal \"Ultimate intelligence game\", este registro representa uma coletânea portátil de desafios clássicos de tabuleiro e raciocínio. Sua nomenclatura remete às traduções asiáticas de Ultimate Brain Games, reunindo passatempos tradicionais em um único cartucho.",
+  "trivia_en": "In Chinese-to-English ROM catalogs, the phrase \"Brain Games\" frequently becomes \"intelligence game\" through literal word-by-word translation.",
+  "trivia_pt": "Em catálogos de ROMs traduzidos do chinês para o inglês, expressões equivalentes a \"Brain Games\" costumam virar \"intelligence game\" por tradução literal.",
+  "x_to_y": [
+    {
+      "game": "Ultimate Brain Games",
+      "reason_en": "Shares the same portable parlor-game and logic puzzle concept on the Game Boy Advance.",
+      "reason_pt": "Compartilha o mesmo conceito portátil de jogos de salão e quebra-cabeças de lógica no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Clubhouse Games",
+      "reason_en": "Expands the pick-up-and-play tabletop compilation format on Nintendo's follow-up handheld.",
+      "reason_pt": "Expande a fórmula acessível de coletânea de tabuleiros no portátil sucessor da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ultimate intelligence game",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

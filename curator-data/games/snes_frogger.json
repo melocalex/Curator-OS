@@ -1,0 +1,43 @@
+{
+  "dev": "Morning Star Multimedia",
+  "genre": "Action / Arcade",
+  "hook_en": "Guide five frogs past rushing traffic and snapping gators in one of the final official SNES cartridges ever released.",
+  "hook_pt": "Leve cinco sapos através de avenidas lotadas e jacarés famintos em um dos últimos cartuchos oficiais lançados para o SNES.",
+  "id": "snes_frogger",
+  "player_en": "Collectors cherish it as a 1998 late-era SNES curiosity, while arcade purists appreciate its faithful single-screen challenge.",
+  "player_pt": "Colecionadores o valorizam como uma curiosidade tardia de 1998 no SNES, enquanto puristas curtem o desafio fiel de tela única.",
+  "pub": "Majesco",
+  "reception_en": "While Konami's 1981 original is an undisputed arcade icon, critics noted Majesco's bare-bones 1998 SNES budget port felt dated next to 32-bit releases.",
+  "reception_pt": "Embora o original de 1981 da Konami seja um ícone indiscutível, críticos notaram que a edição econômica de 1998 da Majesco parecia simples demais frente aos consoles de 32 bits.",
+  "release_date": "1998-10",
+  "sources": "Libretro DB · Wikipedia (Frogger)",
+  "story_en": "Developed by Morning Star Multimedia and published by Majesco in 1998, this budget-priced cartridge adapts Konami's legendary 1981 arcade hit for the twilight years of the Super NES. Players hop five frogs across five-lane highways and log-filled rivers into safety pads before the timer ticks down.",
+  "story_pt": "Desenvolvido pela Morning Star Multimedia e publicado pela Majesco em 1998, este cartucho econômico adapta o lendário sucesso arcade de 1981 da Konami nos últimos suspiros do Super NES. Você guia cinco sapos por rodovias movimentadas e rios cheios de troncos e tartarugas antes que o relógio zere.",
+  "trivia_en": "Arriving in October 1998, Frogger holds the distinction of being the very last licensed Super Nintendo cartridge released in North America.",
+  "trivia_pt": "Lançado em outubro de 1998, Frogger detém a marca histórica de ter sido o último cartucho licenciado do Super Nintendo lançado na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "Frog crossing the street",
+      "reason_en": "An unofficial homebrew take on the same classic lane-dodging formula.",
+      "reason_pt": "Uma releitura homebrew não oficial da mesma fórmula clássica de desviar do trânsito.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Arcade's Greatest Hits: The Atari Collection 1",
+      "reason_en": "Another late-era SNES cartridge dedicated to preserving golden-age coin-op score chasers.",
+      "reason_pt": "Outro cartucho tardio de SNES dedicado a preservar clássicos da era de ouro dos fliperamas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Q*bert 3",
+      "reason_en": "An updated 16-bit SNES revival of another iconic early-1980s single-screen arcade legend.",
+      "reason_pt": "Outro resgate 16-bit no SNES de uma lenda dos fliperamas de tela única do início dos anos 80.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Frogger",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

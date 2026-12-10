@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Action / Platformer",
+  "hook_en": "Smash walls, hurl vehicles, and battle Marvel supervillains—or shrink back into Bruce Banner to slip through tight traps!",
+  "hook_pt": "Quebre paredes, arremesse objetos e enfrente vilões da Marvel—ou volte a ser Bruce Banner para passar por passagens estreitas!",
+  "id": "SMS_the_incredible_hulk",
+  "player_en": "Comic fans appreciate the clever Hulk-to-Banner transformation mechanic and big boss sprites, even if later levels rely heavily on trial-and-error jumps.",
+  "player_pt": "Fãs de quadrinhos curtem a mecânica de alternar entre Hulk e Bruce Banner e os chefes grandes, apesar de alguns saltos traiçoeiros nas fases finais.",
+  "pub": "U.S. Gold",
+  "reception_en": "Received as a sturdy 1994 comic-book brawler on the Master System, successfully translating the 16-bit multi-platform design onto 8-bit cartridges.",
+  "reception_pt": "Recebido como um jogo de ação sólido dos quadrinhos no Master System em 1994, adaptando bem o projeto multiplataforma 16-bits para os 8-bits.",
+  "sources": "Curator OS Catalog Archive · Sega 8-Bit Marvel Releases",
+  "story_en": "Developed by Probe Software and released in 1994 for European and Brazilian Master Systems via U.S. Gold and Tec Toy, The Incredible Hulk pits the Jade Giant against the Leader's forces. Players smash through skyscrapers and desert bases fighting Abomination and Rhino, transforming back into Bruce Banner when gamma energy runs dry to crawl through narrow ducts and use tech.",
+  "story_pt": "Desenvolvido pela Probe Software e lançado em 1994 para o Master System europeu e brasileiro via U.S. Gold e Tec Toy, The Incredible Hulk coloca o Gigante Esmeralda contra o exército do Líder. Destruindo paredes por arranha-céus e bases secretas contra Abominável e Rino, o herói volta à forma de Bruce Banner quando perde energia gama para passar por dutos pequenos.",
+  "trivia_en": "Turning back into weak Bruce Banner isn't always a setback—sometimes his smaller size and pistol are the only way to progress!",
+  "trivia_pt": "Voltar à forma humana de Bruce Banner nem sempre é desvantagem—em certos trechos, seu tamanho reduzido é essencial para avançar!",
+  "x_to_y": [
+    {
+      "game": "Spider-Man vs. The Kingpin (SMS)",
+      "reason_en": "Classic Master System Marvel adventure pitting a comic icon against a gallery of classic villains.",
+      "reason_pt": "Clássico da Marvel no Master System colocando outro herói contra uma galeria de vilões famosos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Punisher / Batman Returns (SMS)",
+      "reason_en": "Batman Returns on SMS delivers similarly punchy 90s comic-book action and rooftop battles.",
+      "reason_pt": "Batman Returns no Master System oferece ação em quadrinhos igualmente intensa pelos telhados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Incredible Hulk",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

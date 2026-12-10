@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Simulation",
+  "hook_en": "A literal translated GBA catalog listing evoking cute animal-themed fortune-telling and daily-horoscope charm.",
+  "hook_pt": "Uma listagem traduzida literalmente no catálogo do GBA que remete a um simulador fofo de horóscopo e adivinhação com animais.",
+  "id": "gba_animal_cute_divination",
+  "player_en": "Import collectors recognize \"divination\" as a literal translation for Japanese uranai (fortune-telling) lifestyle titles popular on handhelds.",
+  "player_pt": "Colecionadores de importados reconhecem \"divination\" como tradução literal dos jogos japoneses de uranai (leitura da sorte), populares nos portáteis.",
+  "pub": "Unknown",
+  "reception_en": "No standalone critical reviews are documented under this unverified translated catalog name.",
+  "reception_pt": "Não há críticas independentes documentadas sob este nome de catálogo traduzido e sem verificação.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "Recorded under the literal phrasing \"Animal cute divination\" without developer, publisher, or year metadata, this GBA entry points toward Japan's early-2000s craze for portable personality and fortune-telling software. Inspired by popular Animal Fortune (Doubutsu Uranai) books and stationery, handheld releases paired zodiac-style readings with adorable mascots and simple mini-activities. Because this specific catalog slot lacks verified ROM identifiers, its exact publisher details remain unconfirmed.",
+  "story_pt": "Registrado com a expressão literal \"Animal cute divination\", sem desenvolvedora, publicadora ou ano, este item de GBA remete à febre japonesa do início dos anos 2000 por aplicativos portáteis de personalidade e leitura da sorte. Inspirados na moda de horóscopos com bichinhos (Doubutsu Uranai), esses títulos combinavam previsões diárias com mascotes fofos e minijogos simples. Como este registro não possui identificador oficial vinculado, seus dados exatos seguem em aberto.",
+  "trivia_en": "Doubutsu Uranai (\"Animal Fortune-Telling\") was a massive pop-culture trend in Japan around 1999–2002, inspiring toys, manga, and handheld software.",
+  "trivia_pt": "A moda do Doubutsu Uranai (horóscopo dos animais) foi um fenômeno cultural no Japão entre 1999 e 2002, rendendo brinquedos, mangás e cartuchos portáteis.",
+  "x_to_y": [
+    {
+      "game": "Hamtaro: Ham-Hams Unite! (GBC)",
+      "reason_en": "Wholesome portable animal-collectible adventure bursting with charm.",
+      "reason_pt": "Aventura portátil encantadora e acolhedora estrelada por bichinhos carismáticos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tamagotchi (GB)",
+      "reason_en": "Iconic pocket digital-pet lifestyle software from Japan's 90s boom.",
+      "reason_pt": "Ícone portátil de mascote virtual vindo da febre japonesa dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Animal cute divination",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

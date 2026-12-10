@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Platform",
+  "hook_en": "Suit up in powered cyber-armor and blast mechanical terror off Liberty City streets in Sega's 16-bit arcade rework.",
+  "hook_pt": "Vista uma armadura cibernética pesada e varra o crime mecanizado das ruas nesta versão de 16 bits da Sega.",
+  "id": "sega_eswat_city_under_siege",
+  "player_en": "Retro Sega fans love the moment you earn the jet-packed ICE combat suit and soar above burning highways and prisons.",
+  "player_pt": "Fãs retrô da Sega adoram o momento em que você recebe a armadura ICE com propulsores e passa a voar sobre rodovias e prisões em chamas.",
+  "pub": "Sega",
+  "reception_en": "Well received in 1990 as a strong console reimagining that improved over its rigid arcade namesake with tighter platforming and slick boss battles.",
+  "reception_pt": "Bem recebido em 1990 como uma ótima reimaginação doméstica que superou o arcade rígido com plataformas mais fluidas e chefes marcantes.",
+  "sources": "Libretro DB · Wikipedia (ESWAT: City Under Siege) · Wikipedia PT",
+  "story_en": "Released for the Mega Drive in 1990 (and distributed officially in Brazil by Tectoy), ESWAT: City Under Siege loosely adapts Sega's 1989 coin-op Cyber Police ESWAT into a brisk console action-platformer. Starting as a standard patrol officer with a pistol, hero Duke Oda earns a jet-powered exoskeleton packed with plasma cannons, flamethrowers, and rockets after clearing the early stages.",
+  "story_pt": "Lançado para o Mega Drive em 1990 (com distribuição oficial no Brasil pela Tectoy), ESWAT: City Under Siege adapta livremente o arcade Cyber Police ESWAT de 1989 para um dinâmico jogo de ação e plataforma. Começando como policial comum de pistola, o herói Duke Oda conquista um exoesqueleto com jatos, canhão de plasma e lança-chamas após as primeiras missões.",
+  "trivia_en": "Unlike the Master System port, which stuck closer to the arcade's level layout, the Mega Drive edition was built from the ground up with original stages, music, and a RoboCop-inspired upgrade arc.",
+  "trivia_pt": "Diferente da versão de Master System, mais próxima do fliperama, a edição de Mega Drive foi criada do zero com fases inéditas, trilha própria e forte inspiração em RoboCop.",
+  "x_to_y": [
+    {
+      "game": "The Revenge of Shinobi",
+      "reason_en": "Shares Sega's crisp early-Mega Drive action-platforming pedigree and punchy boss encounters.",
+      "reason_pt": "Compartilha o pedigree refinado de ação e plataforma dos primeiros anos do Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "RoboCop Versus The Terminator",
+      "reason_en": "Brings heavy cyber-cop firepower and explosive 16-bit side-scrolling gunplay to the same system.",
+      "reason_pt": "Traz poder de fogo de policial cibernético e tiroteio explosivo em 16 bits no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "ESWAT - City under Siege",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

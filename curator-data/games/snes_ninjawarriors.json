@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Beat'em Up",
+  "hook_en": "Choose one of three cybernetic ninja androids and tear through Banglar's regime in Natsume's razor-sharp single-plane brawler.",
+  "hook_pt": "Escolha um de três ninjas cibernéticos e derrube o regime de Banglar neste beat 'em up afiado da Natsume em plano único.",
+  "id": "snes_ninjawarriors",
+  "player_en": "Hailed as one of the finest beat 'em ups on the SNES for its weighty throws, crisp crowd control, and killer Hiroyuki Iwatsuki soundtrack.",
+  "player_pt": "Aclamado como um dos melhores beat 'em ups do SNES pelos arremessos pesados, controle de multidão preciso e trilha sonora matadora de Hiroyuki Iwatsuki.",
+  "pub": "Titus",
+  "reception_en": "Praised by genre fans and critics for translating Taito's arcade premise into a tighter, deeper solo brawler with distinct playstyles.",
+  "reception_pt": "Elogiado por fãs do gênero e críticos por transformar a premissa arcade da Taito em um brawler solo mais firme, profundo e com estilos bem distintos.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Natsume and published in 1994 (released by Taito in Japan/North America and Titus in Europe), this SNES entry radically reimagines Taito's 1987 triple-screen arcade game. Players pick between heavy grappler Ninja, agile Kunoichi, or blade-arm Kamaitachi, battling waves of soldiers across a single 2D lane using grabs, dashes, and battery-powered blaster bombs. Tight hitboxes and expressive pixel animations make every throw feel devastating.",
+  "story_pt": "Desenvolvido pela Natsume e publicado em 1994 (com distribuição da Taito no Japão/EUA e da Titus na Europa), este título de SNES reimagina radicalmente o arcade de três telas da Taito de 1987. O jogador escolhe entre o pesado Ninja, a ágil Kunoichi ou o cortante Kamaitachi, enfrentando tropas em uma única faixa 2D com agarrões, investidas e bombas de energia. Hitboxes precisas e animações expressivas fazem cada arremesso parecer devastador.",
+  "trivia_en": "In 2019, Natsume's original team reunited to build a widescreen remake/sequel titled The Ninja Saviors: Return of the Warriors.",
+  "trivia_pt": "Em 2019, a equipe original da Natsume se reuniu para criar um remake/sequência em tela larga intitulado The Ninja Saviors: Return of the Warriors.",
+  "x_to_y": [
+    {
+      "game": "Ninjawarriors - The New Generation",
+      "reason_en": "European regional edition of Natsume's cybernetic ninja brawler.",
+      "reason_pt": "Edição regional europeia do beat 'em up de ninjas cibernéticos da Natsume.",
+      "type": "series"
+    },
+    {
+      "game": "Wild Guns",
+      "reason_en": "Built by the same Natsume dream team with identical arcade polish and explosive boss fights.",
+      "reason_pt": "Feito pela mesma equipe talentosa da Natsume, com polimento arcade idêntico e chefes explosivos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ninjawarriors",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

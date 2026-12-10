@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Platform",
+  "hook_en": "An obscure, unlicensed handheld platformer lurking in retro ROM archives with playful forest-critter vibes.",
+  "hook_pt": "Um obscuro jogo de plataforma não licenciado que sobrevive em arquivos retrô com clima descontraído de floresta.",
+  "id": "gb_squirrel_adventure",
+  "player_en": "Cataloged mainly by preservationists and ROM-set curators, it draws curiosity as an undocumented rarity rather than for polished gameplay.",
+  "player_pt": "Catalogado sobretudo por preservacionistas e colecionadores de ROMs, desperta curiosidade como raridade sem registro oficial.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary commercial press coverage exists, as the title never saw a documented licensed release on Game Boy hardware.",
+  "reception_pt": "Não há registro de cobertura comercial da época, já que o título nunca contou com um lançamento oficial licenciado documentado para Game Boy.",
+  "sources": "Retro preservation catalog (undocumented handheld ROM)",
+  "story_en": "Squirrel Adventure is an obscure, undocumented handheld title preserved in archival Game Boy ROM collections. Lacking verified publisher records or official Nintendo licensing, it appears to be an unlicensed aftermarket or hobbyist platformer designed around simple obstacle-jumping stages.",
+  "story_pt": "Squirrel Adventure é um título portátil obscuro e sem documentação comercial preservado em acervos de ROMs de Game Boy. Sem registros confirmados de publicadora ou licença oficial da Nintendo, trata-se de um jogo não licenciado ou independente focado em fases simples de plataforma.",
+  "trivia_en": "Many unlicensed Game Boy cartridges and ROM dumps circulated across East Asia and Eastern Europe in the 1990s with little to no developer credits.",
+  "trivia_pt": "Diversos cartuchos não licenciados e dumps de Game Boy circularam pela Ásia e Leste Europeu nos anos 1990 quase sem créditos de desenvolvimento.",
+  "x_to_y": [
+    {
+      "game": "Super Mario Land 2: 6 Golden Coins",
+      "reason_en": "For classic, tightly tuned official Game Boy animal-and-mascot platforming.",
+      "reason_pt": "Para plataforma oficial e refinada de mascotes no Game Boy clássico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Babs' Big Break",
+      "reason_en": "Playful cartoon-critter side-scrolling on the same handheld.",
+      "reason_pt": "Aventura lateral carismática com animais cartunescos no mesmo portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Squirrel adventure",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

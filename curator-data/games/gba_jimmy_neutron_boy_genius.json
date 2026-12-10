@@ -1,0 +1,36 @@
+{
+  "dev": "Human Soft",
+  "genre": "Platform",
+  "hook_en": "Blast off with boy genius Jimmy Neutron and his wacky inventions to rescue Retroville's parents!",
+  "hook_pt": "Decole com o menino gênio Jimmy Nêutron e suas invenções malucas para resgatar os pais de Retroville!",
+  "id": "gba_jimmy_neutron_boy_genius",
+  "player_en": "Nickelodeon nostalgics enjoy its playful science-gadget theme and straightforward side-scrolling stages.",
+  "player_pt": "Nostálgicos da Nickelodeon curtem o tema das bugigangas científicas e as fases diretas de plataforma lateral.",
+  "pub": "THQ",
+  "reception_en": "Received mixed-to-modest reviews, noted as a colorful movie tie-in geared mainly toward younger players.",
+  "reception_pt": "Recebeu críticas mistas a modestas, visto como uma adaptação colorida voltada principalmente ao público infantil.",
+  "sources": "Libretro DB · Wikipedia (Jimmy Neutron: Boy Genius (video game))",
+  "story_en": "Developed for the Game Boy Advance by Human Soft and published by THQ in 2001 alongside the theatrical Nickelodeon hit, Jimmy Neutron: Boy Genius sends the boy inventor and his robot dog Goddard after alien Yolkians. Using jetpacks, shrink rays, and quirky gizmos, Jimmy hops through platforming levels to save Earth's kidnapped adults.",
+  "story_pt": "Desenvolvido para Game Boy Advance pela Human Soft e publicado pela THQ em 2001 junto com o filme da Nickelodeon, Jimmy Neutron: Boy Genius coloca o jovem inventor e seu cão-robô Goddard atrás dos alienígenas yolkianos. Com mochilas a jato, raios encolhedores e bugigangas, Jimmy atravessa fases de plataforma para salvar os adultos abduzidos.",
+  "trivia_en": "While the console and PC versions featured voice lines from the film's cast, the GBA version adapted the story into brisk 2D side-scrolling action.",
+  "trivia_pt": "Enquanto as versões de console e PC contavam com dublagens do elenco do filme, a edição de GBA adaptou a trama para uma ação 2D direta em rolagem lateral.",
+  "x_to_y": [
+    {
+      "game": "Jimmy Neutron: Boy Genius - Jet Fusion",
+      "reason_en": "Follow-up GBA Jimmy Neutron tie-in expanding the gadget-driven action.",
+      "reason_pt": "Título seguinte de Jimmy Nêutron no GBA ampliando a ação baseada em invenções.",
+      "type": "series"
+    },
+    {
+      "game": "Hey Arnold! - The Movie",
+      "reason_en": "Contemporary THQ-published Nickelodeon film tie-in sharing bright early-GBA platforming.",
+      "reason_pt": "Adaptação contemporânea de filme da Nickelodeon pela THQ com plataforma colorida do início do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Jimmy Neutron - Boy Genius",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

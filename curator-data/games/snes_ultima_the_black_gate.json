@@ -1,0 +1,43 @@
+{
+  "dev": "Origin Systems",
+  "genre": "Action",
+  "hook_en": "Investigate the mysterious Fellowship across 16-bit Britannia in a streamlined, real-time console take on Ultima VII.",
+  "hook_pt": "Investigue a misteriosa Irmandade pela Britannia dos 16-bit nesta adaptação direta e em tempo real de Ultima VII para consoles.",
+  "id": "snes_ultima_the_black_gate",
+  "player_en": "Ultima purists often contrast this real-time solo action port with the sprawling PC original, though curiosity-driven SNES fans enjoy its compact quest.",
+  "player_pt": "Puristas de Ultima costumam comparar essa versão solo em tempo real com o colossal original de PC, enquanto jogadores curiosos do SNES apreciam sua jornada mais enxuta.",
+  "pub": "FCI",
+  "reception_en": "Critics were divided on the SNES adaptation, noting that while it captured the story's intrigue, stripping out party mechanics and open-world freedom dulled the PC classic's magic.",
+  "reception_pt": "A crítica se dividiu quanto à adaptação de SNES, reconhecendo a trama intrigante, mas lamentando a perda do grupo de aliados e da liberdade aberta do clássico de PC.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Ultima VII: The Black Gate)",
+  "story_en": "Released in 1994 by FCI for the Super NES, this console version of Origin Systems' landmark 1992 PC RPG Ultima VII: The Black Gate heavily reimagines Britannia for a gamepad. Instead of controlling a full party in an interactive open world, players guide the Avatar solo through real-time top-down combat and simplified inventory menus. Still, the core narrative remains intact, sending the Avatar to unravel a sinister cult called the Fellowship and stop the Guardian's invasion.",
+  "story_pt": "Lançado em 1994 pela FCI para o Super NES, este port do consagrado RPG de PC Ultima VII: The Black Gate (1992) reimagina profundamente Britannia para o controle do videogame. Em vez de gerenciar todo um grupo em mundo aberto interativo, o jogador controla o Avatar sozinho em combates em tempo real vistos de cima e menus simplificados. Ainda assim, a trama central permanece firme, levando o herói a desmascarar o culto da Irmandade e impedir a ameaça do Guardião.",
+  "trivia_en": "Due to Nintendo of America's strict content policies at the time, the gruesome ritual murder opening the PC version was rewritten into a kidnapping for the SNES port.",
+  "trivia_pt": "Por conta das rigorosas políticas de conteúdo da Nintendo na época, o assassinato ritual que abre a versão de PC foi alterado para um sequestro na edição de SNES.",
+  "x_to_y": [
+    {
+      "game": "Ultima: The False Prophet",
+      "reason_en": "Earlier SNES Ultima release that stays much closer to the PC series' turn-based RPG roots.",
+      "reason_pt": "Adaptação anterior de Ultima no SNES muito mais fiel às raízes de RPG por turnos do PC.",
+      "type": "series"
+    },
+    {
+      "game": "Ultima: Runes of Virtue II",
+      "reason_en": "Another real-time top-down SNES journey set in the world of Britannia.",
+      "reason_pt": "Outra aventura em tempo real com visão superior ambientada no mundo de Britannia.",
+      "type": "series"
+    },
+    {
+      "game": "Secret of Evermore",
+      "reason_en": "Western-developed SNES action-RPG with an atmospheric world and lone-hero exploration.",
+      "reason_pt": "RPG de ação ocidental do SNES com atmosfera densa e exploração centrada em um único herói.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ultima - The Black Gate",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

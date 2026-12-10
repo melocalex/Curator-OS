@@ -1,0 +1,36 @@
+{
+  "dev": "Crawfish Interactive",
+  "genre": "Racing",
+  "hook_en": "SpongeBob, CatDog, and the Rugrats hit the asphalt in a colorful Nickelodeon kart showdown on GBA.",
+  "hook_pt": "Bob Esponja, CatDog e os Rugrats aceleram fundo nesta corrida maluca de kart da Nickelodeon no GBA.",
+  "id": "gba_nicktoons_racing",
+  "player_en": "90s and 2000s Nick kids appreciate its fan-service roster and bright, recognizable tracks inspired by classic Saturday morning shows.",
+  "player_pt": "Quem cresceu assistindo à Nickelodeon nos anos 90 e 2000 curte o elenco nostálgico e as pistas coloridas inspiradas nos desenhos.",
+  "pub": "Infogrames",
+  "reception_en": "Critics regarded it as a bright, kid-friendly kart racer that offered fun crossover appeal, though it trailed Mario Kart: Super Circuit in depth.",
+  "reception_pt": "A crítica o viu como um jogo de kart colorido e amigável para crianças, com ótimo apelo de crossover, mas menos profundo que Mario Kart: Super Circuit.",
+  "sources": "Libretro DB · Wikipedia (Nicktoons Racing)",
+  "story_en": "Following the 2000 PlayStation, PC, and Game Boy Color editions, Crawfish Interactive developed an abridged Game Boy Advance version of Nicktoons Racing in 2002 for Infogrames. Players pick from classic Nickelodeon stars—including Eliza Thornberry, Norbert & Daggett, and SpongeBob—to race for the mystery driver's trophy.",
+  "story_pt": "Após as edições de PlayStation, PC e Game Boy Color em 2000, a Crawfish Interactive desenvolveu uma versão própria de Nicktoons Racing para o Game Boy Advance em 2002 pela Infogrames. Os jogadores escolhem astros da Nickelodeon — como SpongeBob, Eliza Thornberry e CatDog — em busca do troféu do piloto misterioso.",
+  "trivia_en": "Nicktoons Racing crossed so many console generations that it even received a sit-down arcade cabinet version by Chicago Gaming in 2003.",
+  "trivia_pt": "Nicktoons Racing atravessou tantas plataformas que ganhou até uma máquina de fliperama própria produzida pela Chicago Gaming em 2003.",
+  "x_to_y": [
+    {
+      "game": "Crash Nitro Kart",
+      "reason_en": "Delivers fast, vibrant handheld kart racing with sharp tracks on GBA.",
+      "reason_pt": "Entrega corridas de kart portáteis velozes e vibrantes no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Konami Krazy Racers",
+      "reason_en": "An acclaimed GBA launch-era crossover kart racer starring Konami mascots.",
+      "reason_pt": "Um aclamado jogo de kart crossover da era inicial do GBA estrelado por mascotes da Konami.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Nicktoons Racing",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

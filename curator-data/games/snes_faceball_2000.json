@@ -1,0 +1,37 @@
+{
+  "dev": "Xanth Software",
+  "genre": "Action",
+  "hook_en": "Blast smiling yellow spheres down untextured 3D corridors in one of console gaming's earliest first-person shooters.",
+  "hook_pt": "Dispare contra esferas amarelas sorridentes em corredores 3D neste pioneiro dos jogos de tiro em primeira pessoa nos consoles.",
+  "id": "snes_faceball_2000",
+  "player_en": "Historians and curious players admire it as a pioneering 1992 SNES FPS predating Doom, despite modest frame rates.",
+  "player_pt": "Historiadores e curiosos o admiram como um FPS pioneiro de 1992 no SNES anterior a Doom, apesar da taxa de quadros modesta.",
+  "pub": "Bullet Proof Software",
+  "reception_en": "Praised as an ambitious technical novelty on 16-bit hardware with catchy music, though critics noted repetitive flat-shaded mazes and choppy motion.",
+  "reception_pt": "Elogiado como novidade técnica ambiciosa nos 16 bits com música cativante, embora críticos tenham notado labirintos repetitivos e movimento travado.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (MIDI Maze)",
+  "story_en": "Born in 1987 on the Atari ST as MIDI Maze by Xanth Software F/X, Faceball 2000 brought smooth first-person maze shooting to the Super Nintendo in 1992 via Bullet-Proof Software. Navigating untextured corridors filled with cheeky smiley-face bots, players hunt down targets across single-player Cyber Scape stages and split-screen Arena battles.",
+  "story_pt": "Nascido em 1987 no Atari ST como MIDI Maze pela Xanth Software F/X, Faceball 2000 levou o tiro em primeira pessoa em labirintos ao Super Nintendo em 1992 pela Bullet-Proof Software. Percorrendo corredores lisos cheios de robôs com rostos sorridentes, o jogador caça alvos no modo solo Cyber Scape ou em duelos na Arena em tela dividida.",
+  "trivia_en": "Its 1987 Atari ST predecessor MIDI Maze is widely credited with pioneering networked multiplayer deathmatch over MIDI cables years before Doom.",
+  "trivia_pt": "Seu antecessor de 1987 no Atari ST, MIDI Maze, é amplamente reconhecido por criar partidas deathmatch em rede via cabos MIDI anos antes de Doom.",
+  "x_to_y": [
+    {
+      "game": "Wolfenstein 3D",
+      "reason_en": "Brings textured walls, faster action, and id Software's iconic corridor shooting to the SNES.",
+      "reason_pt": "Traz paredes texturizadas, ação mais rápida e os corredores clássicos da id Software ao SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Doom",
+      "reason_en": "Pushes SNES first-person shooting to its Super FX 2 technological limit.",
+      "reason_pt": "Leva os jogos de tiro em primeira pessoa no SNES ao limite tecnológico do chip Super FX 2.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Faceball 2000",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

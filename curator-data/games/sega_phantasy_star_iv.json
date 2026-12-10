@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "RPG",
+  "hook_en": "Unite hunters across the Algol star system with comic-book cutscenes in Sega's crowning 16-bit RPG!",
+  "hook_pt": "Una caçadores pelo sistema estelar de Algol com cenas estilo mangá no RPG supremo de 16 bits da Sega!",
+  "id": "sega_phantasy_star_iv",
+  "player_en": "RPG fans across generations rank it beside Chrono Trigger and Final Fantasy VI as pinnacle 16-bit storytelling.",
+  "player_pt": "Fãs de RPG de todas as gerações o colocam ao lado de Chrono Trigger e Final Fantasy VI no auge narrativo dos 16 bits.",
+  "pub": "Sega",
+  "reception_en": "Universally acclaimed as the crowning achievement of the Phantasy Star tetralogy and one of the finest role-playing games of the 16-bit generation, praised for brisk combat, deep lore, and manga cutscenes.",
+  "reception_pt": "Universalmente aclamado como o ponto culminante da tetralogia Phantasy Star e um dos maiores RPGs da geração 16 bits, elogiado pelo combate ágil, mitologia rica e cenas estilo mangá.",
+  "sources": "Wikipedia (Phantasy Star IV) · Wikipedia PT",
+  "story_en": "Serving as the grand finale of Sega's original Algol saga, Phantasy Star IV: The End of the Millennium follows veteran hunter Alys Brangwin and her apprentice Chaz Ashley as a creeping darkness mutates life across three worlds. Its sleek combat macros, character combination attacks, and expressive manga-panel cutscenes brought unprecedented cinematic flair to the Genesis.",
+  "story_pt": "Encerrando com chave de ouro a saga clássica de Algol, Phantasy Star IV: The End of the Millennium acompanha a veterana caçadora Alys Brangwin e seu aprendiz Chaz Ashley diante de uma força maligna que corrompe três mundos. Com macros de batalha ágeis, combos combinados entre heróis e cenas em quadrinhos estilo mangá, levou o RPG no Mega Drive a outro patamar.",
+  "trivia_en": "In 1995, Phantasy Star IV famously launched in North America at nearly $100 due to its massive 24-megabit cartridge packed with story artwork and music.",
+  "trivia_pt": "Nos Estados Unidos, em 1995, o cartucho de 24 megabits repleto de ilustrações e trilha sonora chegou às lojas custando quase 100 dólares.",
+  "x_to_y": [
+    {
+      "game": "Phantasy Star II",
+      "reason_en": "The groundbreaking 1989 Mega Drive sci-fi RPG whose Algol legacy Phantasy Star IV directly concludes.",
+      "reason_pt": "O revolucionário RPG sci-fi de 1989 no Mega Drive cujo legado em Algol Phantasy Star IV conclui diretamente.",
+      "type": "series"
+    },
+    {
+      "game": "Shining Force II",
+      "reason_en": "Sega's other beloved 16-bit Genesis RPG masterwork, blending epic fantasy storytelling with tactical battles.",
+      "reason_pt": "A outra grande obra-prima de RPG da Sega no Mega Drive, unindo fantasia épica e batalhas táticas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Phantasy Star IV: The End of the Millennium",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Beam Software",
+  "genre": "Sports",
+  "hook_en": "Step behind George Foreman's massive boxing gloves and topple cartoon-styled challengers in this 1992 Punch-Out!! homage.",
+  "hook_pt": "Assuma a guarda atrás das luvas pesadas de George Foreman e derrube desafiantes caricatos nesta homenagem de 1992 a Punch-Out!!.",
+  "id": "snes_george_foreman_s_ko_boxing",
+  "player_en": "Retro gamers appreciate its colorful 16-bit sprites and pick-up-and-play dodge-and-counter rhythm ahead of Nintendo's own sequel.",
+  "player_pt": "Jogadores retrô apreciam os sprites coloridos de 16 bits e o ritmo acessível de esquiva e contra-ataque anterior à sequência da própria Nintendo.",
+  "pub": "Acclaim",
+  "reception_en": "Critics compared it closely to Mike Tyson's Punch-Out!!, praising the familiar arcade formula while noting stiffer hitboxes and repetitive opponents.",
+  "reception_pt": "A crítica comparou o jogo de perto com Mike Tyson's Punch-Out!!, elogiando a fórmula arcade familiar, mas apontando caixas de colisão mais rígidas e rivais repetitivos.",
+  "release_date": "1992-09",
+  "sources": "Libretro DB · Wikipedia (George Foreman's KO Boxing)",
+  "story_en": "Published by Acclaim in 1992 and developed by Beam Software, George Foreman's KO Boxing arrived on the SNES two years before Super Punch-Out!!, filling the void for fans of behind-the-shoulder boxing. Players guide Foreman through three championship circuits, blocking, ducking, and building up his signature KO punch.",
+  "story_pt": "Publicado pela Acclaim em 1992 e desenvolvido pela Beam Software, George Foreman's KO Boxing chegou ao SNES dois anos antes de Super Punch-Out!!, preenchendo a lacuna para fãs de boxe visto por trás do lutador. Você controla Foreman por três circuitos de título, defendendo, esquivando e carregando seu soco nocauteador.",
+  "trivia_en": "In Japan, the SNES release was localized as George Foreman's KO Boxing by Acclaim Japan, keeping the heavyweight star's likeness front and center.",
+  "trivia_pt": "A versão de SNES foi uma das poucas incursões ocidentais de boxe a chegar também ao mercado japonês mantendo o carisma de George Foreman em destaque.",
+  "x_to_y": [
+    {
+      "game": "Foreman for Real",
+      "reason_en": "Acclaim's 1995 follow-up switching to digitized boxer sprites.",
+      "reason_pt": "A sequência de 1995 da Acclaim que trocou o estilo clássico por sprites digitalizados.",
+      "type": "series"
+    },
+    {
+      "game": "Super Punch-Out!!",
+      "reason_en": "Nintendo's silky-smooth 1994 follow-up that perfected the behind-the-shoulder boxing genre.",
+      "reason_pt": "O sucessor impecável da Nintendo em 1994 que aperfeiçoou o gênero de boxe em terceira pessoa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Chavez II",
+      "reason_en": "A fast-paced SNES boxing sim featuring Mexican legend Julio César Chávez.",
+      "reason_pt": "Um simulador de boxe veloz do SNES estrelado pela lenda mexicana Julio César Chávez.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "George Foreman's KO Boxing",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

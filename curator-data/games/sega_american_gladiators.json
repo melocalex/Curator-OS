@@ -1,0 +1,36 @@
+{
+  "dev": "Imagitec Design",
+  "genre": "Simulation",
+  "hook_en": "Step onto the arena floor and survive Assault, Joust, and the Eliminator in the hit 90s TV challenge.",
+  "hook_pt": "Entre na arena de TV dos anos 90 para encarar provas como Duelo, Ataque e o temido Eliminador.",
+  "id": "sega_american_gladiators",
+  "player_en": "Nostalgic players appreciate its faithful recreation of the TV show's iconic events, while noting that button-mashing fatigue and finicky collision require patience.",
+  "player_pt": "Jogadores nostálgicos valorizam a recriação fiel das provas do programa de TV, embora ressaltem que o esforço repetitivo nos botões e colisões exigentes pedem paciência.",
+  "pub": "GameTek",
+  "reception_en": "Reviews praised its recognizable television events and multiplayer party appeal, though critics noted that repetitive mini-game mechanics limited its longevity.",
+  "reception_pt": "As análises elogiaram a fidelidade aos quadros do programa e a diversão em dois jogadores, mas apontaram que a repetição dos minijogos reduzia a durabilidade.",
+  "sources": "Libretro DB · Wikipedia (American Gladiators (video game))",
+  "story_en": "Originally created by Incredible Technologies for the NES in 1991, American Gladiators was brought to the Sega Genesis and Super NES in 1993 by Imagitec Design and publisher GameTek. Based on the hit syndicated TV competition, players face muscle-bound Gladiators across signature trials like Joust, The Wall, Powerball, Atlasphere, and the final Eliminator obstacle course. Each event tests timing, stamina, and quick reflexes rather than traditional platforming.",
+  "story_pt": "Criado originalmente pela Incredible Technologies para o NES em 1991, American Gladiators chegou ao Mega Drive e ao Super NES em 1993 pelas mãos da Imagitec Design e da GameTek. Baseado no famoso programa de TV americano, o jogo coloca competidores contra os Gladiadores em provas clássicas como Joust, The Wall, Powerball, Atlasphere e o circuito final Eliminator. Cada desafio exige ritmo, resistência e reflexos rápidos no controle.",
+  "trivia_en": "Real-life show Gladiators like Nitro, Zap, Lace, and Gemini appear in the game's roster to block your path to the championship.",
+  "trivia_pt": "Gladiadores famosos da atração televisiva, como Nitro, Zap, Lace e Gemini, dão as caras no jogo para barrar seu caminho até a final.",
+  "x_to_y": [
+    {
+      "game": "California Games",
+      "reason_en": "Shares the multi-event sports compilation structure built around quick arcade challenges with friends.",
+      "reason_pt": "Compartilha a estrutura de competição em várias provas rápidas, ótima para disputar com amigos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "WWF Royal Rumble",
+      "reason_en": "Captures the same early-90s televised spectacle and intense button-tapping physicality on the Genesis.",
+      "reason_pt": "Captura o mesmo espetáculo televisivo do início dos anos 90 com disputas intensas no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "American Gladiators",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

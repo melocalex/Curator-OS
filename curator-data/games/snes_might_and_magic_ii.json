@@ -1,0 +1,42 @@
+{
+  "dev": "New World Computing",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Lead a party of six across the floating realm of Cron in a deep, old-school first-person dungeon crawler.",
+  "hook_pt": "Lidere um grupo de seis aventureiros pelo reino flutuante de Cron em um RPG clássico e profundo em primeira pessoa.",
+  "id": "snes_might_and_magic_ii",
+  "player_en": "CRPG purists appreciate seeing a massive 1988 computer dungeon crawler squeezed onto console, despite its unforgiving difficulty and menu-heavy pacing.",
+  "player_pt": "Puristas de CRPGs valorizam ver um imenso dungeon crawler de computador de 1988 adaptado aos consoles, apesar da dificuldade implacável e dos menus densos.",
+  "pub": "New World Computing",
+  "reception_en": "Critics respected the sheer scope of Might and Magic II's console adaptation, while noting that its aging 1980s visuals and dense stat systems felt rigid alongside contemporary Japanese RPGs.",
+  "reception_pt": "A crítica respeitou a escala ambiciosa da adaptação de Might and Magic II, mas observou que o visual datado dos anos 80 e os sistemas densos pareciam rígidos diante dos JRPGs da época.",
+  "sources": "Libretro DB · Wikipedia (Might and Magic II: Gates to Another World)",
+  "story_en": "Originally crafted by New World Computing in 1988 as a landmark PC RPG, Might and Magic II: Gates to Another World received a Super Nintendo port in 1993 in Japan and Europe. Players guide a customizable six-character party across grid-based lands and dungeons to save the artificial world of Cron from cosmic destruction.",
+  "story_pt": "Criado originalmente pela New World Computing em 1988 como um marco dos RPGs de PC, Might and Magic II: Gates to Another World ganhou versão para Super Nintendo em 1993 no Japão e na Europa. O jogador comanda um grupo de seis heróis por mapas e masmorras em grade para salvar o mundo artificial de Cron.",
+  "trivia_en": "The Japanese Super Famicom version featured completely redrawn anime-styled character artwork compared to the gritty Western PC and European SNES releases.",
+  "trivia_pt": "A versão japonesa de Super Famicom recebeu artes de personagens totalmente redesenhadas em estilo anime em comparação às edições ocidentais.",
+  "x_to_y": [
+    {
+      "game": "Might and Magic III - Isles of Terra",
+      "reason_en": "Follows up with upgraded 16-bit color, mouse/pad polish, and a fresh world to explore.",
+      "reason_pt": "Dá sequência com visual 16 bits bem mais colorido e um novo mundo para explorar.",
+      "type": "series"
+    },
+    {
+      "game": "Eye of the Beholder",
+      "reason_en": "Another classic Western first-person grid RPG brought to the Super Nintendo.",
+      "reason_pt": "Outro RPG ocidental clássico em primeira pessoa e grade adaptado para o Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wizardry V: Heart of the Maelstrom",
+      "reason_en": "Delivers hardcore party-based dungeon crawling on SNES hardware.",
+      "reason_pt": "Entrega exploração hardcore de masmorras em primeira pessoa no hardware do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Might and Magic II",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

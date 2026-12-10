@@ -1,0 +1,42 @@
+{
+  "dev": "Probe Software",
+  "genre": "Racing",
+  "hook_en": "Trade punches and chain swings at 150 mph on California highways in this gritty 8-bit bike combat racer.",
+  "hook_pt": "Troque socos e golpes de corrente a mais de 200 km/h pelas estradas da Califórnia neste clássico de corrida violenta.",
+  "id": "SMS_road_rash",
+  "player_en": "Players marvel at how Probe captured the chaotic brawls, police chases, and bike-shop upgrades of EA's Genesis hit on 8-bit hardware.",
+  "player_pt": "Jogadores se impressionam com a forma como a Probe recriou as brigas no trânsito, as fugas da polícia e a compra de motos do sucesso de 16 bits nos 8 bits.",
+  "pub": "U.S. Gold",
+  "reception_en": "Well received on Master System as an impressive technical feat that retained the speed, attitude, and upgrade loop of the 16-bit original.",
+  "reception_pt": "Bem recebido no Master System como um feito técnico respeitável que preservou a velocidade, a atitude e o sistema de compras do original de 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Road Rash (1991 video game))",
+  "story_en": "Ported by Probe Software and published by U.S. Gold in 1994 for PAL territories and Brazil, Road Rash brings Electronic Arts' iconic 1991 motorcycle combat game to the Master System. Racing across five escalating California routes, you dodge oncoming traffic and rival bikers while kicking, punching, or swinging stolen clubs and chains to take the lead. Prize money buys faster bikes and keeps repairs covered after nasty spills or police arrests.",
+  "story_pt": "Adaptado pela Probe Software e publicado pela U.S. Gold em 1994 na Europa e no Brasil, Road Rash traz o icônico jogo de corrida e combate de motos da Electronic Arts ao Master System. Correndo por cinco rotas californianas cada vez mais difíceis, você desvia do tráfego enquanto distribui socos, chutes e golpes com porretes e correntes roubadas dos rivais. Os prêmios das corridas financiam motos mais velozes e consertos após quedas ou prisões.",
+  "trivia_en": "During development on the Genesis original, EA took inspiration from real motorcycle racing culture and named rival racers after members of the dev team's circle.",
+  "trivia_pt": "Na criação do original de 16 bits, a equipe da EA batizou vários pilotos rivais em homenagem a conhecidos e colegas ligados ao estúdio.",
+  "x_to_y": [
+    {
+      "game": "Hang-On",
+      "reason_en": "SEGA's foundational Master System motorcycle racer focused on pure speed and tight cornering.",
+      "reason_pt": "O clássico pioneiro de corrida de motos da SEGA no Master System focado em velocidade pura.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Road Rash II",
+      "reason_en": "The 16-bit sequel adding split-screen two-player races and even wilder weapon duels.",
+      "reason_pt": "A continuação de 16 bits com tela dividida para dois jogadores e disputas ainda mais insanas.",
+      "type": "series"
+    },
+    {
+      "game": "OutRun",
+      "reason_en": "Classic Master System arcade highway racing without the fists, packed with branching routes.",
+      "reason_pt": "Corrida clássica pelas estradas no Master System com caminhos alternativos e clima de fliperama.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Road Rash",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

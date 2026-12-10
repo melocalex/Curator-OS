@@ -1,0 +1,42 @@
+{
+  "dev": "Bit Managers",
+  "genre": "Platform",
+  "hook_en": "Chug magic potion and send Roman legions flying in Bit Managers' vibrant 2002 European GBA brawler-platformer.",
+  "hook_pt": "Tome a poção mágica e mande legiões romanas pelos ares neste vibrante plataforma de pancadaria europeu lançado para GBA em 2002.",
+  "id": "gba_asterix_obelix_bash_them_all",
+  "player_en": "European retro fans fondly regard Bash Them All! as a faithful handheld showcase for Asterix's slapstick brawling, praising its expressive cartoon sprites and brisk stage variety.",
+  "player_pt": "Fãs retrô europeus lembram de Bash Them All! como uma vitrine fiel da pancadaria cômica de Asterix no portátil, elogiando os sprites expressivos e a variedade ágil de fases.",
+  "pub": "Atari SA",
+  "reception_en": "Reviews in Europe were moderately positive, applauding the lively cartoon presentation and nostalgic 16-bit feel while noting occasional difficulty spikes and repetitive enemy waves.",
+  "reception_pt": "As análises na Europa foram moderadamente positivas, elogiando o visual fiel aos quadrinhos e o clima nostálgico dos 16 bits, apesar de picos de dificuldade e inimigos repetitivos.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by veteran Spanish studio Bit Managers and published by Infogrames/Atari in 2002, Asterix & Obelix: Bash Them All! brought Gaul's favorite duo back to 2D side-scrolling action on the Game Boy Advance. Players alternate between nimble Asterix and powerhouse Obelix across colorful European and Egyptian stages, smashing Roman camps and collecting boars and magic potion flasks. The package pairs classic 16-bit-inspired levels with extra portable arcade action.",
+  "story_pt": "Desenvolvido pelo veterano estúdio espanhol Bit Managers e publicado pela Infogrames/Atari em 2002, Asterix & Obelix: Bash Them All! trouxe a dupla gaulesa de volta à ação 2D lateral no Game Boy Advance. Alternando entre o ágil Asterix e o imbatível Obelix por cenários na Europa e no Egito, o jogador enfrenta acampamentos romanos enquanto coleta javalis e frascos de poção mágica. O pacote resgata a energia clássica dos 16 bits em formato portátil.",
+  "trivia_en": "Spanish developer Bit Managers was behind numerous beloved European licensed games of the 1990s and early 2000s, including The Smurfs and Tintin on Nintendo handhelds.",
+  "trivia_pt": "O estúdio espanhol Bit Managers assinou vários clássicos licenciados europeus dos anos 1990 e 2000, incluindo títulos de Os Smurfs e Tintin nos portáteis da Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Asterix & Obelix (SNES)",
+      "reason_en": "Bit Managers' 1995 16-bit hit that directly shaped the GBA release's look and feel.",
+      "reason_pt": "O clássico de 16 bits da própria Bit Managers que moldou diretamente o estilo da versão de GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Asterix & Obelix XXL (GBA)",
+      "reason_en": "Pushed the Gauls into a surprisingly ambitious pseudo-3D engine on the very same handheld.",
+      "reason_pt": "Levou os gauleses a um surpreendente motor pseudo-3D no mesmo portátil.",
+      "type": "series"
+    },
+    {
+      "game": "The Smurfs: The Revenge of the Smurfs (GBA)",
+      "reason_en": "Another colorful European comic adaptation crafted by Bit Managers for the GBA.",
+      "reason_pt": "Outra adaptação colorida de quadrinhos europeus desenvolvida pela Bit Managers para GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Asterix & Obelix - Bash Them All!",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

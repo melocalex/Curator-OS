@@ -1,0 +1,36 @@
+{
+  "dev": "Interplay Productions",
+  "genre": "Action",
+  "hook_en": "Float through Whipstaff Manor's locked walls, outsmart the Ghostly Trio, and help Kat and Dr. Harvey in Casper's puzzle-adventure.",
+  "hook_pt": "Atravesse paredes na Mansão Whipstaff, drible o Trio Fantasma e ajude Kat e o Dr. Harvey nesta aventura de enigmas do Gasparzinho.",
+  "id": "snes_casper",
+  "player_en": "Players fond of the 1995 film appreciate its spooky mansion exploration and morphing powers, though constant backtracking through locked doors slows down the pace.",
+  "player_pt": "Fãs do filme de 1995 curtem explorar a mansão mal-assombrada e usar transformações, embora o vai e vem constante por portas trancadas diminua o ritmo.",
+  "pub": "Interplay",
+  "reception_en": "Reviews praised its atmospheric isometric mansion and clever ghost-morphing puzzles, while criticizing tedious key hunts and stiff collision with hazards.",
+  "reception_pt": "As análises elogiaram a mansão isométrica atmosférica e os enigmas com transformações fantasmagóricas, mas criticaram a caça repetitiva por chaves.",
+  "sources": "Libretro DB · Wikipedia (Casper (video game))",
+  "story_en": "Published by Interplay in 1997 for European and North American markets (developed by Imagineering), this SNES adaptation of the 1995 Casper film plays as an isometric puzzle-adventure. Guided through Whipstaff Manor, Casper phases through walls, morphs into tools like parachutes or keys, and dodges mischievous uncles Stretch, Stinkie, and Fatso to reunite Dr. Harvey with his daughter Kat.",
+  "story_pt": "Publicado pela Interplay em 1997 no Ocidente, esta adaptação do filme Gasparzinho de 1995 aposta em aventura isométrica e quebra-cabeças. Pela Mansão Whipstaff, Gasparzinho atravessa paredes, assume formas de objetos úteis e foge de seus tios bagunceiros para ajudar o Dr. Harvey e sua filha Kat.",
+  "trivia_en": "Two completely different Casper games released on SNES: Japan received an earlier side-scrolling platformer by KSS in 1996, while Western territories got Interplay's isometric adventure in 1997.",
+  "trivia_pt": "Existiram dois jogos totalmente diferentes de Gasparzinho no SNES: o Japão recebeu um plataforma lateral da KSS em 1996, enquanto o Ocidente ganhou a aventura isométrica da Interplay em 1997.",
+  "x_to_y": [
+    {
+      "game": "The Addams Family: Pugsley's Scavenger Hunt",
+      "reason_en": "Another spooky 1990s movie-inspired SNES haunted-mansion exploration adventure.",
+      "reason_pt": "Outra aventura assombrada inspirada em filme dos anos 90 cheia de salas secretas no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Equinox",
+      "reason_en": "Challenging isometric dungeon puzzle-solving on SNES filled with locked rooms and keys.",
+      "reason_pt": "Quebra-cabeças isométricos desafiadores no SNES repletos de salas trancadas e chaves.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Casper",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

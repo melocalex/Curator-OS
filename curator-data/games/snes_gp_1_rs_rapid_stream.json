@@ -1,0 +1,43 @@
+{
+  "dev": "Genki",
+  "genre": "Racing",
+  "hook_en": "Experience the Japanese edition of GP-1: Part II with blistering 16-bit road scaling and rain-soaked Grand Prix thrills.",
+  "hook_pt": "Experimente a edição japonesa de GP-1: Part II com sensação de velocidade 16-bit intensa e disputas sob chuva no Grand Prix.",
+  "id": "snes_gp_1_rs_rapid_stream",
+  "player_en": "Import racing fans enjoy its crisp bike-leaning sprites, championship sponsors, and aggressive pack racing.",
+  "player_pt": "Fãs de jogos importados de corrida curtem os sprites nítidos da moto inclinando, os patrocinadores e as disputas agressivas no pelotão.",
+  "pub": "Atlus",
+  "reception_en": "Well regarded in Japan for refining Genki's Super Famicom motorcycle racer with weather variety and punchier pace.",
+  "reception_pt": "Bem recebido no Japão por refinar o jogo de motociclismo da Genki no Super Famicom com variedade climática e ritmo mais empolgante.",
+  "release_date": "1994-11-18",
+  "sources": "Libretro DB · Wikipedia (GP-1: Part II)",
+  "story_en": "GP-1 RS: Rapid Stream is the original 1994 Japanese Super Famicom release of GP-1: Part II, developed by Genki and published by Atlus. Riders sign with racing teams, tune bikes between Grand Prix stops, and battle through dry circuits and rainstorms for the world title.",
+  "story_pt": "GP-1 RS: Rapid Stream é o lançamento japonês original de 1994 para Super Famicom de GP-1: Part II, desenvolvido pela Genki e publicado pela Atlus. Os pilotos assinam com equipes, ajustam suas motos entre as etapas do Grand Prix e disputam o título mundial em pistas secas e sob chuva.",
+  "trivia_en": "Despite its Japanese text menus, the straightforward track-and-tuning structure makes Rapid Stream easy to pick up and play worldwide.",
+  "trivia_pt": "Apesar dos menus em japonês, a estrutura intuitiva de pista e oficina torna Rapid Stream fácil de jogar em qualquer lugar.",
+  "x_to_y": [
+    {
+      "game": "GP-1: Part II",
+      "reason_en": "The Western localized edition if you prefer English menus and team names.",
+      "reason_pt": "A edição localizada para o Ocidente caso prefira menus e nomes de equipes em inglês.",
+      "type": "series"
+    },
+    {
+      "game": "GP-1",
+      "reason_en": "The 1993 predecessor where Genki's 16-bit Grand Prix series began.",
+      "reason_pt": "O antecessor de 1993 onde começou a série de Grand Prix 16-bit da Genki.",
+      "type": "series"
+    },
+    {
+      "game": "Suzuka 8 Hours",
+      "reason_en": "Namco's endurance superbike racer on the Super Famicom with real-world Japanese circuit flair.",
+      "reason_pt": "A corrida de resistência de superbikes da Namco no Super Famicom inspirada no circuito real japonês.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "GP-1 RS - Rapid Stream",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

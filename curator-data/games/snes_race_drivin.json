@@ -1,0 +1,36 @@
+{
+  "dev": "Imagineering",
+  "genre": "Racing",
+  "hook_en": "Test your nerve on loop-de-loops and steep stunt ramps in an ambitious 16-bit port of Atari's pioneering 3D polygon driving sim.",
+  "hook_pt": "Teste os reflexos em loopings e rampas radicais nesta ambiciosa conversão 16-bit do pioneiro simulador poligonal 3D da Atari.",
+  "id": "snes_race_drivin",
+  "player_en": "Retro curious players treat it as a fascinating technical curiosity—admiring the 3D ambition while wincing at its famously single-digit SNES framerate.",
+  "player_pt": "Curiosos por história retrô o encaram como uma curiosidade técnica fascinante — admirando a ambição 3D apesar da famosa e baixíssima taxa de quadros no SNES.",
+  "pub": "THQ",
+  "reception_en": "While the 1990 arcade original wowed players with early 3D physics, the 1992 SNES port was panned for choppy performance without an enhancement chip.",
+  "reception_pt": "Enquanto o arcade de 1990 impressionou com física 3D pioneira, a versão de SNES de 1992 foi criticada pela lentidão extrema sem chip auxiliar.",
+  "sources": "Libretro DB · Wikipedia (Race Drivin')",
+  "story_en": "A sequel to 1989's Hard Drivin', Atari Games' 1990 arcade hit Race Drivin' pushed realistic suspension physics and stunt-track driving in full 3D polygons. THQ brought it to the Super NES in 1992 via Imagineering, squeezing real-time flat-shaded 3D geometry onto standard SNES hardware without a Super FX chip.",
+  "story_pt": "Sequência de Hard Drivin' (1989), o arcade Race Drivin' de 1990 da Atari apostou em física realista de suspensão e pistas acrobáticas inteiramente em polígonos 3D. A THQ levou o jogo ao Super NES em 1992 com desenvolvimento da Imagineering, comprimindo geometria 3D em tempo real no hardware padrão do console, sem chip Super FX.",
+  "trivia_en": "Because the SNES version arrived before Nintendo's Super FX chip existed, the console's standard CPU had to calculate every polygon frame by frame.",
+  "trivia_pt": "Como a versão de SNES saiu antes do chip Super FX da Nintendo, o processador padrão do console precisava calcular cada polígono manualmente quadro a quadro.",
+  "x_to_y": [
+    {
+      "game": "Stunt Race FX",
+      "reason_en": "Nintendo's later 3D stunt racer powered by the Super FX chip for smoother polygon action.",
+      "reason_pt": "O jogo posterior de corridas acrobáticas em 3D no SNES que usou o chip Super FX para maior fluidez.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hard Drivin'",
+      "reason_en": "The 1989 arcade predecessor that pioneered polygon stunt-track simulation.",
+      "reason_pt": "O antecessor de 1989 nos fliperamas que inaugurou a simulação acrobática em polígonos.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Race Drivin'",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Graphics Software",
+  "genre": "Racing",
+  "hook_en": "Roar over mud pits, crush cars, and upgrade massive tires in Gremlin's pocket off-road racer.",
+  "hook_pt": "Acelere sobre lama, esmague carros e equipe pneus gigantes nesta corrida off-road portátil da Gremlin.",
+  "id": "gg_monster_truck_wars",
+  "player_en": "Retro racing fans appreciate its crunchy off-road theme and upgrade shop, though many note jerky isometric scrolling and tricky cornering physics.",
+  "player_pt": "Fãs de corrida retrô curtem o tema off-road bruto e a oficina de melhorias, embora notem rolagem de tela travada e curvas ariscas.",
+  "pub": "Acclaim",
+  "reception_en": "Met with modest reception in 1994; reviewers liked the vehicle customization and destructive track obstacles, while critiquing uneven handling and visual clutter on the small LCD.",
+  "reception_pt": "Teve recepção modesta em 1994; críticos gostaram da personalização dos caminhões e dos obstáculos destrutíveis, mas apontaram dirigibilidade irregular e poluição visual na telinha.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Gremlin Graphics and published by Acclaim in 1994, Monster Truck Wars brings oversized tire-crushing mayhem to the Game Gear. Players steer beefed-up trucks across angled overhead courses cluttered with mud traps, ramps, rival racers, and rows of junked cars begging to be flattened. Prize money earned from podium finishes buys stronger engines, suspension, and tires to tackle tougher circuits.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Gremlin Graphics e publicado pela Acclaim em 1994, Monster Truck Wars leva a brutalidade dos caminhões gigantes ao Game Gear. O jogador pilota picapes monstruosas por pistas inclinadas repletas de lama, rampas, rivais e fileiras de carros velhos prontos para serem esmagados. Os prêmios de cada corrida financiam motores, suspensões e pneus melhores para os campeonatos seguintes.",
+  "trivia_en": "Gremlin Graphics also released Monster Truck Wars on the Nintendo Game Boy the same year, making it a rare simultaneous 8-bit off-road release across both rival handhelds.",
+  "trivia_pt": "A Gremlin Graphics também lançou Monster Truck Wars para o Game Boy no mesmo ano, protagonizando um raro lançamento simultâneo de corrida off-road nos dois portáteis rivais.",
+  "x_to_y": [
+    {
+      "game": "OutRun (Game Gear)",
+      "reason_en": "Smoother, timeless Sega arcade road racing on Game Gear when you crave pure speed.",
+      "reason_pt": "Corrida arcade clássica e muito mais fluida da Sega no Game Gear para quem busca velocidade pura.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Paperboy (Game Gear)",
+      "reason_en": "Chaotic overhead obstacle-dodging arcade action with tough 8-bit steering.",
+      "reason_pt": "Ação arcade caótica desviando de obstáculos em pista contínua com direção exigente.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Monster Truck Wars",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

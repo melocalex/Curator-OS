@@ -1,0 +1,43 @@
+{
+  "dev": "MicroProse",
+  "genre": "Strategy",
+  "hook_en": "Guide humanity from stone-age settlers to spacefaring empires in Sid Meier's legendary 4X classic adapted for the SNES.",
+  "hook_pt": "Guie a humanidade da Idade da Pedra até a era espacial no lendário clássico 4X de Sid Meier adaptado para o SNES.",
+  "id": "snes_sid_meier_s_civilization",
+  "player_en": "Strategy veterans marvel at how Koei squeezed an entire PC 4X epic onto a SNES cartridge—especially when played with the SNES Mouse—despite late-game AI turn waits.",
+  "player_pt": "Veteranos de estratégia se impressionam com o feito da Koei ao comprimir um épico 4X de PC inteiro em um cartucho de SNES — especialmente jogado com o SNES Mouse — apesar da demora da IA nos turnos finais.",
+  "pub": "Koei",
+  "reception_en": "Critics applauded the ambitious 1994/1995 console adaptation of MicroProse's PC landmark, highlighting its intact depth, crisp map readability, and SNES Mouse compatibility, while noting sluggish late-game processing.",
+  "reception_pt": "A crítica aplaudiu a ambiciosa adaptação de console de 1994/1995 do marco de PC da MicroProse, destacando a profundidade preservada, a clareza do mapa e o suporte ao SNES Mouse, apesar da lentidão nas eras avançadas.",
+  "release_date": "1995-11",
+  "sources": "Libretro DB · Wikipedia (Civilization (video game)) · Wikipedia PT",
+  "story_en": "Originally designed by Sid Meier and Bruce Shelley for MS-DOS in 1991, Civilization defined the 4X strategy genre—explore, expand, exploit, and exterminate. Koei brought this monumental campaign to the Super Nintendo (1994 in Japan, 1995 in North America), letting couch players found cities, research technologies from Bronze Working to Space Flight, build world wonders, and negotiate with rival leaders across millennia. Complete with an atmospheric console soundtrack and optional SNES Mouse support, it remains one of the deepest strategy cartridges in the SNES library.",
+  "story_pt": "Originalmente projetado por Sid Meier e Bruce Shelley para MS-DOS em 1991, Civilization definiu o gênero de estratégia 4X — explorar, expandir, extrair recursos e exterminar. A Koei levou essa campanha monumental ao Super Nintendo (em 1994 no Japão e 1995 na América do Norte), permitindo fundar cidades, pesquisar tecnologias da metalurgia ao voo espacial, erguer maravilhas e negociar com líderes rivais ao longo dos milênios. Com trilha sonora própria e suporte opcional ao SNES Mouse, figura entre os cartuchos mais profundos do console.",
+  "trivia_en": "Because Koei handled the SNES conversion, the console edition includes a clean tile aesthetic and orchestrated-style synth music absent from the original 1991 DOS release.",
+  "trivia_pt": "Como a Koei comandou a adaptação para o console, a edição de SNES conta com gráficos redesenhados bem limpos e uma trilha sonora sintetizada marcante que não existia no original de MS-DOS de 1991.",
+  "x_to_y": [
+    {
+      "game": "Sid Meier's Civilization II",
+      "reason_en": "The landmark 1996 sequel introducing isometric graphics, deeper diplomacy, and new units.",
+      "reason_pt": "A sequência histórica de 1996 que trouxe visão isométrica, diplomacia aprofundada e novas unidades.",
+      "type": "series"
+    },
+    {
+      "game": "Nobunaga's Ambition",
+      "reason_en": "Koei's classic historical grand-strategy series on SNES packed with deep empire management.",
+      "reason_pt": "A tradicional série de grande estratégia histórica da Koei no SNES focada em gestão de impérios.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Populous",
+      "reason_en": "Another pioneering PC god-and-civilization strategy sim skillfully brought to the SNES.",
+      "reason_pt": "Outro simulador pioneiro de civilização vindo dos PCs com adaptação competente no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Sid Meier's Civilization",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

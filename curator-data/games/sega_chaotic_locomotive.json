@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure Sega-archive entry preserved from undocumented aftermarket or mini-game hardware roots.",
+  "hook_pt": "Um registro obscuro dos acervos da Sega preservado de origens não documentadas de cartuchos paralelos.",
+  "id": "sega_chaotic_locomotive",
+  "player_en": "Spotted primarily by archivists inspecting complete unlicensed and clone-system Sega ROM catalogs.",
+  "player_pt": "Encontrado principalmente por arquivistas que analisam catálogos completos de ROMs não licenciadas e consoles clones da era Sega.",
+  "pub": "Unknown",
+  "reception_en": "Never distributed as an official Sega retail title, it has no contemporary reviews and survives solely in preservation databases.",
+  "reception_pt": "Nunca distribuído como lançamento oficial da Sega, não possui críticas de época e sobrevive apenas em bases de preservação digital.",
+  "sources": "Libretro DB",
+  "story_en": "Listed in Libretro Sega collections without verified studio, publisher, or release-date records, Chaotic Locomotive sits among undocumented aftermarket cartridges and regional plug-and-play dumps. No official Sega catalog or 1990s print magazine documents its creation or commercial distribution. Its inclusion in preservation databases reflects efforts to catalog every surviving piece of Sega-compatible software, official or otherwise.",
+  "story_pt": "Listada nos acervos Sega da Libretro sem dados confirmados de estúdio, publicadora ou ano de lançamento, Chaotic Locomotive figura entre cartuchos paralelos pouco documentados e extrações de consoles plug-and-play. Nenhum catálogo oficial da Sega ou revista dos anos 1990 registra sua produção ou venda. Sua presença nos bancos de dados reflete o esforço de preservar todo software compatível com a linha Sega, oficial ou alternativo.",
+  "trivia_en": "Train- and puzzle-themed mini-ROMs frequently turned up inside multi-game educational or clone Sega units sold across Asia and Eastern Europe.",
+  "trivia_pt": "Pequenos jogos temáticos de trens e quebra-cabeças apareciam com frequência em consoles clones e coletâneas educativas vendidas na Ásia e no Leste Europeu.",
+  "x_to_y": [
+    {
+      "game": "Cat and Mouse",
+      "reason_en": "Belongs to the exact same undocumented tier of obscure Sega-compatible preservation ROMs.",
+      "reason_pt": "Pertence exatamente ao mesmo grupo pouco documentado de ROMs paralelas compatíveis com Sega.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bright Power 1",
+      "reason_en": "Another mysterious preservation-only entry tracked in comprehensive Sega ROM collections.",
+      "reason_pt": "Outra entrada misteriosa registrada apenas em acervos completos de preservação da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Chaotic locomotive",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

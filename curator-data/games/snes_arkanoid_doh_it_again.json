@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Action",
+  "hook_en": "Deflect the energy ball with Vaus, smash through 99 stages, and face Doh again in Taito's mouse-ready SNES block-breaker.",
+  "hook_pt": "Rebata a esfera de energia com a nave Vaus, quebre blocos em 99 fases e enfrente Doh novamente com suporte até ao Mouse do SNES.",
+  "id": "snes_arkanoid_doh_it_again",
+  "player_en": "Puzzle-arcade fans love its sharp Super NES Mouse control, two-player mode, and built-in level editor for endless brick-smashing.",
+  "player_pt": "Fãs de arcade-puzzle adoram a precisão com o Super NES Mouse, o modo para dois jogadores e o editor de fases integrado.",
+  "pub": "Taito / Nintendo",
+  "reception_en": "Praised as a faithful, content-rich update to the 1986 arcade classic, especially when played with Nintendo's mouse peripheral.",
+  "reception_pt": "Elogiado como uma atualização fiel e cheia de conteúdo do clássico arcade de 1986, especialmente quando jogado com o mouse do SNES.",
+  "sources": "Libretro DB; Wikipedia (Arkanoid: Doh It Again)",
+  "story_en": "Released in 1997—over a decade after the original arcade hit—Arkanoid: Doh It Again was developed by Taito and published by Nintendo outside Japan. Armed with new capsules, split-screen multiplayer, a 99-stage campaign, and an edit mode, players guide the Vaus paddle against alien barriers and colossal boss battles with Doh.",
+  "story_pt": "Lançado em 1997 — mais de uma década após o arcade original — Arkanoid: Doh It Again foi criado pela Taito e publicado pela Nintendo fora do Japão. Com novos power-ups, modo para dois jogadores, campanha de 99 fases e editor de níveis, a nave Vaus retorna para enfrentar barreiras alienígenas e o chefe Doh.",
+  "trivia_en": "The game natively supports the Super NES Mouse, replicating the snappy analog feel of the original arcade cabinet's spinner dial.",
+  "trivia_pt": "O cartucho oferece suporte nativo ao Super NES Mouse, recriando com precisão a sensação analógica do dial dos fliperamas originais.",
+  "x_to_y": [
+    {
+      "game": "Arkanoid (NES)",
+      "reason_en": "The classic 8-bit home port of Taito's brick-breaking phenomenon.",
+      "reason_pt": "A clássica conversão 8-bit do fenômeno quebra-blocos da Taito.",
+      "type": "series"
+    },
+    {
+      "game": "Bust-A-Move (SNES)",
+      "reason_en": "Another endlessly replayable Taito arcade puzzle staple on the Super NES.",
+      "reason_pt": "Outro clássico de puzzle arcade da Taito altamente viciante no Super NES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Arkanoid - Doh It Again",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

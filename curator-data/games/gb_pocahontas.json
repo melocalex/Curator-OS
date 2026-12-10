@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex Design Studios / Teeny Weeny Games",
+  "genre": "Platform / Puzzle",
+  "hook_en": "Channel forest animal spirits to solve gentle environmental puzzles alongside Meeko in this faithful Game Boy tie-in to Disney's Pocahontas.",
+  "hook_pt": "Use os espíritos dos animais da floresta para resolver quebra-cabeças suaves ao lado de Meeko nesta adaptação fiel de Pocahontas da Disney para Game Boy.",
+  "id": "gb_pocahontas",
+  "player_en": "Players who revisit it enjoy its peaceful tone and Meeko-switching puzzles, appreciating a licensed Disney cartridge focused on exploration rather than combat.",
+  "player_pt": "Quem revisita o jogo gosta do clima pacífico e dos enigmas alternando com o guaxinim Meeko, valorizando um cartucho da Disney focado em exploração em vez de combate.",
+  "pub": "THQ / GT Interactive Software Corp.",
+  "reception_en": "Contemporary reviews praised its gentle puzzle-platforming premise and atmospheric presentation on the small screen, though its slow pace divided action-hungry handheld players.",
+  "reception_pt": "Análises da época elogiaram a proposta tranquila de plataforma com quebra-cabeças e a atmosfera na telinha, embora o ritmo lento tenha dividido jogadores que buscavam mais ação.",
+  "sources": "Libretro DB · Wikipedia (Disney's Pocahontas (video game))",
+  "story_en": "Following Funcom's Genesis adaptation of Disney's 1995 animated feature, a dedicated Game Boy edition arrived in June 1996 from British studio Tiertex Design Studios (with Teeny Weeny Games credited in several database records). Players guide Pocahontas and her mischievous raccoon companion Meeko across forest paths, cliffs, and rivers to bridge the divide between Powhatan villagers and English settlers. Instead of fighting enemies, progression hinges on unlocking animal spirits—like the deer's leap or squirrel's climb—to clear natural obstacles.",
+  "story_pt": "Após a adaptação de Mega Drive criada pela Funcom para a animação de 1995 da Disney, uma versão própria para Game Boy chegou em junho de 1996 pelas mãos do estúdio britânico Tiertex Design Studios (também creditado como Teeny Weeny Games em registros de catálogo). Você guia Pocahontas e o travesso guaxinim Meeko por trilhas, penhascos e rios para tentar unir a tribo Powhatan e os colonos ingleses. Em vez de combates, o avanço depende de despertar espíritos animais — como o salto do cervo ou a escalada do esquilo — para superar obstáculos naturais.",
+  "trivia_en": "Unlike most 1990s movie tie-ins packed with combat stages, the Game Boy version contains virtually no traditional enemy fighting, emphasizing peaceful puzzle traversal instead.",
+  "trivia_pt": "Diferente da maioria dos jogos licenciados de filmes dos anos 1990 recheados de combate, a versão de Game Boy praticamente não traz lutas tradicionais, priorizando a travessia por enigmas pacíficos.",
+  "x_to_y": [
+    {
+      "game": "Disney's Pocahontas",
+      "reason_en": "Play Funcom's lush 16-bit Genesis counterpart with richer animation and expanded spirit powers.",
+      "reason_pt": "Jogue a exuberante contraparte em 16 bits do Mega Drive pela Funcom, com animações mais ricas e poderes espirituais ampliados.",
+      "type": "series"
+    },
+    {
+      "game": "The Lion King",
+      "reason_en": "Another classic 1990s Disney handheld platformer full of animated charm and environmental hazards.",
+      "reason_pt": "Outro clássico portátil da Disney dos anos 1990 repleto de charme animado e desafios ambientais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Pocahontas",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

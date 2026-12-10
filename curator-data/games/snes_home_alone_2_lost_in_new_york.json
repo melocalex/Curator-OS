@@ -1,0 +1,37 @@
+{
+  "dev": "Imagineering",
+  "genre": "Action / Platform",
+  "hook_en": "Fend off hotel staff, pigeons, and the Sticky Bandits across New York City using Kevin's trusty arsenal of slapstick gadgets.",
+  "hook_pt": "Enfrente funcionários de hotel, pombos e os Bandidos Grudentos por Nova York usando o arsenal improvisado de Kevin.",
+  "id": "snes_home_alone_2_lost_in_new_york",
+  "player_en": "Retro fans smile at its goofy holiday charm and recognizable Plaza Hotel setting, though clunky controls and relentless enemies make it a tough nostalgia trip.",
+  "player_pt": "Fãs retrô se divertem com o clima natalino e os cenários do Plaza Hotel, embora controles travados e inimigos insistentes tornem a jornada bem punitiva.",
+  "pub": "THQ",
+  "reception_en": "Critics largely panned Home Alone 2 upon release for stiff controls, uneven hit detection, and frustrating level design typical of rushed movie tie-ins.",
+  "reception_pt": "A crítica recebeu o jogo friamente no lançamento, apontando controles duros, detecção de colisões imprecisa e fases frustrantes típicas de adaptações apressadas.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Home Alone 2: Lost in New York (video game))",
+  "story_en": "Developed by Imagineering and published by THQ for the Super Nintendo in 1993, Home Alone 2: Lost in New York loosely adapts the hit 1992 holiday sequel. Trading the first SNES game's treasure-hauling loop for straight side-scrolling action, it sends Kevin through the Plaza Hotel, Central Park, and his uncle's dilapidated townhouse. Armed with darts, baseballs, and flying fists, Kevin battles both movie villains and absurdly hostile hotel bellhops.",
+  "story_pt": "Desenvolvido pela Imagineering e publicado pela THQ para Super Nintendo em 1993, Esqueceram de Mim 2 adapta livremente a comédia natalina de 1992. Trocando a coleta de itens do primeiro jogo por ação lateral direta, a aventura leva Kevin pelo Plaza Hotel, pelo Central Park e pela casa em reforma do tio. Armado com dardos, bolas de beisebol e socos, ele enfrenta tanto os vilões quanto funcionários inexplicavelmente hostis.",
+  "trivia_en": "The game's credits carry a touching dedication to Tom D. Heidt, a programmer on the project who passed away shortly before its release.",
+  "trivia_pt": "Os créditos trazem uma homenagem emocionante a Tom D. Heidt, programador do projeto que faleceu pouco antes do lançamento.",
+  "x_to_y": [
+    {
+      "game": "Home Alone",
+      "reason_en": "Pairs with the sequel as THQ and Imagineering's original SNES holiday tie-in.",
+      "reason_pt": "Forma dupla com o segundo jogo como a adaptação natalina original da THQ no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Beethoven's 2nd",
+      "reason_en": "Offers another eccentric early-90s 16-bit movie platformer full of suburban slapstick.",
+      "reason_pt": "Traz outro jogo de plataforma baseado em comédia familiar dos anos 90 no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Home Alone 2 - Lost in New York",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

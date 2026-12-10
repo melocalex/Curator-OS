@@ -1,0 +1,36 @@
+{
+  "dev": "Core Design",
+  "genre": "Isometric Shooter / Action",
+  "hook_en": "Blast through mutant-infested cyber-industrial arenas with three skeletal mercenaries in Core Design's gritty isometric run-and-gun.",
+  "hook_pt": "Abra fogo por arenas ciberindustriais infestadas de mutantes com três mercenários esqueléticos neste shooter isométrico da Core Design.",
+  "id": "sega_skeleton_krew",
+  "player_en": "Co-op action fans dig its heavy metallic soundtrack, comic-book gore, and twin-stick-style isometric mayhem on Genesis.",
+  "player_pt": "Fãs de ação cooperativa curtem a trilha metálica pesada, o estilo sombrio de quadrinhos e o tiroteio isométrico intenso no Mega Drive.",
+  "pub": "Core Design",
+  "reception_en": "Greeted warmly in 1995 by Sega magazines for sharp isometric visuals, crunchy sound effects, and solid two-player action, though camera blind spots drew minor complaints.",
+  "reception_pt": "Recebido positivamente em 1995 por revistas da Sega pelos visuais isométricos caprichados, efeitos sonoros impactantes e boa ação para dois, apesar de pontos cegos ocasionais da câmera.",
+  "sources": "Libretro DB · Wikipedia (Skeleton Krew)",
+  "story_en": "Developed and published by Core Design in 1995 for the Sega Mega Drive alongside Amiga A1200 and CD32 editions, Skeleton Krew stars three undead cyber-soldiers—Rib, Spine, and Joint. Sent by the ruler of Monstrocity to stop the evil Moribund Kadaver from mutating the population, the squad fights through eight sprawling isometric stages using directional strafing and explosive upgrades. It showcased Core Design's gritty British studio flair shortly before Tomb Raider made them superstars.",
+  "story_pt": "Desenvolvido e publicado pela Core Design em 1995 para o Mega Drive ao lado das versões de Amiga A1200 e CD32, Skeleton Krew é estrelado por três ciborgues esqueléticos: Rib, Spine e Joint. Enviados para impedir o vilão Moribund Kadaver de transformar a cidade em mutantes, os heróis encaram oito fases isométricas usando tiros multidirecionais e armas explosivas. Foi um dos últimos trabalhos marcantes da Core Design antes do estouro mundial com Tomb Raider.",
+  "trivia_en": "Core Design developed Skeleton Krew in Derby, England—the exact same studio that would launch Lara Croft onto the PlayStation just one year later!",
+  "trivia_pt": "A Core Design produziu Skeleton Krew em Derby, na Inglaterra — o mesmo estúdio que lançaria Lara Croft ao estrelato global apenas um ano depois!",
+  "x_to_y": [
+    {
+      "game": "The Chaos Engine",
+      "reason_en": "Shares slick British 16-bit top-down co-op gunplay and steampunk grit.",
+      "reason_pt": "Compartilha tiroteio cooperativo visto de cima com estilo britânico marcante nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Predator 2 (Genesis)",
+      "reason_en": "Offers similar gritty isometric urban shootouts on Sega's 16-bit machine.",
+      "reason_pt": "Oferece tiroteios urbanos isométricos igualmente sombrios no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Skeleton Krew",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

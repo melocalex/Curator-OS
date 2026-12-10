@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Racing",
+  "hook_en": "Tune your Formula One machine and chase the world crown alongside British racing icon Nigel Mansell.",
+  "hook_pt": "Ajuste seu carro de Fórmula 1 e dispute o campeonato mundial ao lado do ícone britânico Nigel Mansell.",
+  "id": "snes_nigel_mansell_s_world_championship_racing",
+  "player_en": "Praised by retro F1 fans for smooth sense of speed, weather changes, and Mansell's helpful corner-by-corner circuit advice.",
+  "player_pt": "Elogiado por fãs retrô de F1 pela sensação fluida de velocidade, mudanças climáticas e dicas de curva dadas pelo próprio Mansell.",
+  "pub": "GameTek",
+  "reception_en": "Well received across Amiga, DOS, and consoles as an approachable yet surprisingly detailed Formula One racer.",
+  "reception_pt": "Bem recebido no Amiga, DOS e consoles como um jogo de Fórmula 1 acessível, porém surpreendentemente detalhado.",
+  "sources": "Libretro DB · Wikipedia (Nigel Mansell's World Championship Racing)",
+  "story_en": "Developed by Gremlin Interactive (originally Gremlin Graphics on Amiga and DOS) and brought to the SNES in 1993 by GameTek/Gremlin, Nigel Mansell's World Championship Racing blends arcade accessibility with F1 strategy. Players adjust tires, spoilers, and gearboxes before taking on 16 international Grands Prix under changing skies. Pre-race tips from Mansell himself help newcomers learn tricky braking zones and chicanes.",
+  "story_pt": "Desenvolvido pela Gremlin Interactive (originalmente Gremlin Graphics no Amiga e DOS) e levado ao SNES em 1993 por GameTek e Gremlin, Nigel Mansell's World Championship Racing equilibra acessibilidade arcade e estratégia de F1. Os jogadores regulam pneus, aerofólios e câmbio antes de encarar 16 Grandes Prêmios internacionais sob clima variável. Dicas pré-corrida do próprio Mansell ajudam novatos a dominar freadas e chicanes.",
+  "trivia_en": "In Japan, the Super Famicom localization was rebranded around Japanese F1 driver Aguri Suzuki under the title Aguri Suzuki F-1 Super Driving.",
+  "trivia_pt": "No Japão, a localização para Super Famicom foi adaptada para o piloto japonês Aguri Suzuki sob o título Aguri Suzuki F-1 Super Driving.",
+  "x_to_y": [
+    {
+      "game": "Newman Haas IndyCar featuring Nigel Mansell",
+      "reason_en": "Follows Mansell's jump from Formula One to North American IndyCar racing.",
+      "reason_pt": "Acompanha a ida de Mansell da Fórmula 1 para a IndyCar norte-americana.",
+      "type": "series"
+    },
+    {
+      "game": "F-1 ROC: Race of Champions",
+      "reason_en": "Another technical 16-bit Formula One racer featuring car upgrades and circuit tuning.",
+      "reason_pt": "Outro jogo técnico de Fórmula 1 em 16 bits com melhorias no carro e ajustes de pista.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Nigel Mansell's World Championship Racing",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

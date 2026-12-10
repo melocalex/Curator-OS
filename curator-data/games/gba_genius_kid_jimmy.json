@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Platform",
+  "hook_en": "Put a pint-sized inventor's gadgets to work across wacky, cartoon-fueled GBA platforming stages.",
+  "hook_pt": "Coloque as invenções de um pequeno gênio em ação por fases malucas de plataforma inspiradas em desenho animado no GBA.",
+  "id": "gba_genius_kid_jimmy",
+  "player_en": "Fans of early-2000s Nickelodeon tie-ins recognize the quirky cartoon premise and lighthearted obstacle-course levels.",
+  "player_pt": "Fãs das animações da Nickelodeon dos anos 2000 reconhecem a premissa inventiva de desenho animado e as fases leves cheias de obstáculos.",
+  "pub": "Unknown",
+  "reception_en": "Cataloged under a translated ROM label rather than an official Western title, this specific listing lacks standalone critical records.",
+  "reception_pt": "Catalogado sob um rótulo traduzido de ROM em vez do título ocidental oficial, este registro não possui histórico crítico próprio.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Genius Kid Jimmy appears in GBA preservation lists as a literal translation echoing The Adventures of Jimmy Neutron, Boy Genius. Gameplay leans on lighthearted cartoon platforming, makeshift gadgets, and collecting spare parts across colorful levels. Exact build identification and official studio credits are not provided in the source catalog.",
+  "story_pt": "Genius Kid Jimmy surge em listas de preservação do GBA como uma tradução literal que remete a The Adventures of Jimmy Neutron, Boy Genius. A jogabilidade aposta em plataforma cartunesca leve, engenhocas improvisadas e coleta de peças por fases coloridas. A identificação exata da edição e os créditos oficiais não constam no catálogo original.",
+  "trivia_en": "\"Boy Genius\" was frequently translated directly into \"Genius Kid\" in Asian multi-language GBA lists.",
+  "trivia_pt": "A expressão \"Boy Genius\" era frequentemente convertida diretamente em \"Genius Kid\" em listas asiáticas multilíngues de GBA.",
+  "x_to_y": [
+    {
+      "game": "gba_genius_kid_jimmy_jet_melting",
+      "reason_en": "For a follow-up cartoon gadget adventure from the same catalog lineage.",
+      "reason_pt": "Por outra aventura cartunesca cheia de invenções na mesma linha de catálogo.",
+      "type": "series"
+    },
+    {
+      "game": "Dexter's Laboratory: Deesaster Strikes!",
+      "reason_en": "For another zany, boy-scientist cartoon caper on the Game Boy Advance.",
+      "reason_pt": "Por outra trapalhada divertida de pequeno cientista no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Genius kid Jimmy",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Platform",
+  "hook_en": "Meep-meep past Wile E. Coyote's Acme traps at blistering 16-bit speed in this lively Looney Tunes platformer.",
+  "hook_pt": "Dispare em alta velocidade das armadilhas Acme do Coiote neste vibrante jogo de plataforma dos Looney Tunes.",
+  "id": "snes_road_runner_s_death_valley_rally",
+  "player_en": "Retro platformer fans love its faithful cartoon gags, catchy Warner-style animations, and brisk \"beep-beep\" dash mechanics, even if blind leaps can catch players off guard.",
+  "player_pt": "Fãs de plataforma adoram as piadas fiéis ao desenho, as animações expressivas e a corrida veloz, ainda que saltos em alta velocidade exijam reflexos rápidos.",
+  "pub": "Sunsoft",
+  "reception_en": "Critics praised its crisp Warner Bros. animation and lively humor in 1992, noting occasional frustrations with fast-scrolling camera blind spots.",
+  "reception_pt": "A crítica de 1992 elogiou a animação fiel da Warner Bros. e o humor animado, apontando apenas certa frustração com pontos cegos da câmera em alta velocidade.",
+  "sources": "Libretro DB · Wikipedia (Road Runner's Death Valley Rally)",
+  "story_en": "Developed by ICOM Simulations and published by Sunsoft in 1992, Road Runner's Death Valley Rally brings the classic desert rivalry to the Super NES. Sprinting through canyons, mines, and construction zones, Road Runner munches birdseed to fuel turbo dashes while luring Wile E. Coyote into his own backfiring Acme contraptions.",
+  "story_pt": "Desenvolvido pela ICOM Simulations e publicado pela Sunsoft em 1992, Road Runner's Death Valley Rally leva a rivalidade clássica do deserto para o Super NES. Correndo por cânions, minas e obras, o Papa-Léguas come sementes para ativar arrancadas turbo enquanto atrai o Coiote para suas próprias armadilhas defeituosas da Acme.",
+  "trivia_en": "At the end of every stage, Wile E. Coyote unleashes a massive Acme gadget boss fight—and every defeat ends in a classic Looney Tunes pratfall.",
+  "trivia_pt": "Ao final de cada fase, o Coiote surge pilotando uma engenhoca gigante da Acme como chefe, sempre encerrando a derrota em uma queda clássica dos desenhos.",
+  "x_to_y": [
+    {
+      "game": "Bugs Bunny Rabbit Rampage",
+      "reason_en": "Another Sunsoft Looney Tunes SNES platformer overflowing with classic cartoon slapstick.",
+      "reason_pt": "Outro plataforma dos Looney Tunes da Sunsoft no SNES transbordando humor clássico dos desenhos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Taz-Mania",
+      "reason_en": "Shares high-speed Warner Bros. cartoon platforming and frantic 16-bit stage hazards.",
+      "reason_pt": "Compartilha a velocidade cartunesca da Warner Bros. e fases frenéticas em 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Road Runner's Death Valley Rally",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

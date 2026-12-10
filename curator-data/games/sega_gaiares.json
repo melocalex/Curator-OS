@@ -1,0 +1,36 @@
+{
+  "dev": "Telenet Japan",
+  "genre": "Shoot'em Up",
+  "hook_en": "Steal enemy firepower on the fly with your TOZ satellite in one of the Mega Drive's toughest, sharpest horizontal shmups.",
+  "hook_pt": "Roube as armas dos inimigos em pleno voo com o satélite TOZ em um dos shmups horizontais mais afiados e difíceis do Mega Drive.",
+  "id": "sega_gaiares",
+  "player_en": "Shmup veterans revere its inventive weapon-stealing system, slick parallax backdrops, and relentless challenge that rewards memorization.",
+  "player_pt": "Veteranos de navinha veneram o sistema criativo de roubo de armas, os cenários com paralaxe caprichada e o desafio implacável que recompensa a memorização.",
+  "pub": "Renovation Products",
+  "reception_en": "Praised at launch in 1990 for its dramatic anime cutscenes, huge 8-megabit cart production values, and smart TOZ mechanic, though noted for steep difficulty.",
+  "reception_pt": "Elogiado no lançamento em 1990 pelas cutscenes em estilo anime, pela produção robusta em cartucho de 8 megabits e pela mecânica do TOZ, apesar da dificuldade elevada.",
+  "sources": "Libretro DB · Wikipedia (Gaiares) · Wikipedia PT",
+  "story_en": "Developed by Telenet Japan and published by Renovation Products in 1990, Gaiares was one of the first 8-megabit cartridges released for the Mega Drive/Genesis. Set in a future where Earth (\"Gaia\") has been lost to pollution (\"res\"), pilot Dan must launch the TOZ system pod at foes to absorb and level up 18 distinct weapons.",
+  "story_pt": "Desenvolvido pela Telenet Japan e publicado pela Renovation Products em 1990, Gaiares foi um dos primeiros cartuchos de 8 megabits do Mega Drive. Ambientado em um futuro onde a Terra (\"Gaia\") foi destruída pela poluição (\"res\"), o piloto Dan lança a sonda TOZ contra inimigos para absorver e evoluir 18 armas distintas.",
+  "trivia_en": "The iconic cover artwork and anime character designs were illustrated by Nobuteru Yuki, known for Record of Lodoss War and The Vision of Escaflowne.",
+  "trivia_pt": "A arte marcante da capa e o visual dos personagens foram ilustrados por Nobuteru Yuki, famoso por Record of Lodoss War e The Vision of Escaflowne.",
+  "x_to_y": [
+    {
+      "game": "Thunder Force III",
+      "reason_en": "Fellow 1990 Mega Drive horizontal shmup powerhouse with crisp weapon switching.",
+      "reason_pt": "Outro gigante horizontal de 1990 no Mega Drive com troca rápida de armamentos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gley Lancer",
+      "reason_en": "Offers anime cutscenes and customizable satellite options on the Mega Drive.",
+      "reason_pt": "Oferece cutscenes em anime e opções de satélite personalizáveis no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Gaiares",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

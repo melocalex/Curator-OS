@@ -1,0 +1,36 @@
+{
+  "dev": "Imagineering",
+  "genre": "Platform",
+  "hook_en": "Don Bartman's purple cape and leap through Radioactive Man's comic-book panels to rescue your favorite hero.",
+  "hook_pt": "Vista a capa roxa do Bartman e salte pelas páginas de quadrinhos do Homem Radioativo para salvar seu herói favorito.",
+  "id": "gg_the_simpsons_bartman_meets_radioactive_man",
+  "player_en": "Simpsons collectors enjoy the playful comic-book aesthetic and familiar cameos, though retro players find its hit detection and stiff platforming unforgiving.",
+  "player_pt": "Colecionadores dos Simpsons curtem a estética de gibis e as participações conhecidas, mas jogadores retrô apontam controles duros e colisões pouco amigáveis.",
+  "pub": "Flying Edge",
+  "reception_en": "Received mixed-to-negative reviews at launch; while fans appreciated the Saturday-morning Simpsons humor, awkward physics and steep trial-and-error difficulty held it back.",
+  "reception_pt": "Recebeu críticas mistas para negativas no lançamento; embora os fãs gostassem do humor típico dos Simpsons, a física travada e a dificuldade de tentativa e erro pesaram contra.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Imagineering and published by Acclaim's Flying Edge label in 1993 (following the 1992 NES release), The Simpsons: Bartman Meets Radioactive Man pulls Bart straight into the pages of a comic book. After Radioactive Man gets trapped by villains in a parallel comic universe, Bartman leaps through swamp hazards, lava caverns, and nuclear reactors tossing energy bolts and gliding with his cape. Classic foes like Brain-O the Clown and Swamp Hag await at the end of each issue.",
+  "story_pt": "Desenvolvido pela Imagineering e publicado pela Flying Edge (selo da Acclaim) em 1993 após a estreia no NES em 1992, The Simpsons: Bartman Meets Radioactive Man joga Bart diretamente dentro das páginas de um gibi. Quando o Homem Radioativo é capturado por supervilões, Bartman salta por pântanos, cavernas vulcânicas e usinas nucleares disparando raios e planando com sua capa. Chefes caricatos como Brain-O, o Palhaço, encerram cada capítulo em quadrinhos.",
+  "trivia_en": "Alongside Bart vs. the Space Mutants and Bart vs. the World, this was part of Acclaim's prolific early-1990s wave of fiercely tough Simpsons platformers.",
+  "trivia_pt": "Ao lado de Bart vs. the Space Mutants e Bart vs. the World, o título fez parte da onda de jogos dos Simpsons da Acclaim nos anos 90 famosos pela dificuldade implacável.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim (Game Gear)",
+      "reason_en": "Wild 1990s cartoon-comedy platforming with far sharper controls and visual gags.",
+      "reason_pt": "Plataforma cômico e cartunesco dos anos 90 com controles bem mais precisos e humor ácido.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Simpsons: Bart vs. the Space Mutants (Game Gear)",
+      "reason_en": "Earlier 8-bit Springfield platforming caper starring Bart and his spray-paint tricks.",
+      "reason_pt": "Aventura anterior de Bart em 8-bit pela cidade de Springfield com truques de tinta spray.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "The Simpsons - Bartman Meets Radioactive Man",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

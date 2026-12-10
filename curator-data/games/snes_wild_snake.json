@@ -1,0 +1,43 @@
+{
+  "dev": "J.S.C. Gamos",
+  "genre": "Puzzle",
+  "hook_en": "Guide colorful serpents down crowded wells and trigger slithering chain reactions in this inventive Tetris-lineage puzzler.",
+  "hook_pt": "Guie serpentes coloridas até o fundo do poço e dispare reações em cadeia sinuosas neste criativo quebra-cabeça da linhagem de Tetris.",
+  "id": "snes_wild_snake",
+  "player_en": "Puzzle collectors enjoy Wild Snake as a clever Russian-designed twist on falling-block games, loving its fluid slithering physics and vibrant soundtrack.",
+  "player_pt": "Colecionadores de puzzles curtem Wild Snake como uma variação russa inteligente dos jogos de blocos, elogiando a física fluida das serpentes e a trilha animada.",
+  "pub": "Spectrum Holobyte",
+  "reception_en": "Contemporary reviews appreciated its original snake-slithering mechanic and catchy presentation, though learning the chain system took some practice.",
+  "reception_pt": "As críticas da época destacaram a mecânica original das serpentes deslizantes e a apresentação cativante, ainda que dominar os combos exigisse prática.",
+  "release_date": "1994",
+  "sources": "Libretro DB",
+  "story_en": "Developed in Moscow by J.S.C. Gamos and published by Spectrum HoloByte in 1994, Wild Snake replaces rigid falling blocks with animated, multicolored snakes. Instead of locking wherever they land, serpents slither downward through any open gaps like liquid, vanishing when snakes of the same color touch head-to-tail. Multiple difficulty levels, King Cobra bonus clears, and competitive two-player modes reward clever funneling and multi-step chains.",
+  "story_pt": "Desenvolvido em Moscou pela J.S.C. Gamos e publicado pela Spectrum HoloByte em 1994, Wild Snake substitui blocos rígidos por serpentes coloridas animadas. Em vez de travarem no primeiro obstáculo, as cobras escorregam pelas frestas disponíveis até o fundo como líquido, desaparecendo quando serpentes da mesma cor se encostam. Múltiplos níveis de dificuldade, bônus do Rei Cobra e duelos para dois jogadores premiam combos bem planejados.",
+  "trivia_en": "J.S.C. Gamos collaborated closely with Tetris creator Alexey Pajitnov and partner Vladimir Pokhilko—linking Wild Snake directly to the Russian puzzle pedigree behind Tetris and Welltris.",
+  "trivia_pt": "A J.S.C. Gamos trabalhou em parceria direta com Alexey Pajitnov — criador de Tetris — e Vladimir Pokhilko, conectando Wild Snake à mesma escola russa de puzzles.",
+  "x_to_y": [
+    {
+      "game": "Tetris 2",
+      "reason_en": "Another 16-bit Spectrum HoloByte/Nintendo color-matching twist on classic falling-block puzzles.",
+      "reason_pt": "Outra variação 16-bit de combinar cores sobre a fórmula clássica de queda de blocos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Puyo Puyo",
+      "reason_en": "Fast-paced chain-reaction puzzle action rewarding cascading color clears.",
+      "reason_pt": "Puzzle veloz baseado em reações em cadeia e limpeza simultânea de cores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Yoshi's Cookie",
+      "reason_en": "Charming 16-bit Nintendo puzzle game built on crisp row-and-column matching.",
+      "reason_pt": "Charmoso quebra-cabeça da Nintendo nos 16 bits focado em alinhamentos rápidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wild Snake",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

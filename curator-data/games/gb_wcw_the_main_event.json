@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Sports",
+  "hook_en": "Step inside the squared circle on Game Boy as WCW's biggest 1990s stars brawl for championship gold on the go.",
+  "hook_pt": "Entre no ringue portátil do Game Boy com os astros da WCW dos anos 90 em disputas diretas pelo cinturão.",
+  "id": "gb_wcw_the_main_event",
+  "player_en": "Wrestling fans appreciate the iconic early-90s WCW roster—including Sting, Ric Flair, and Vader—even if the sluggish grapple timing takes practice.",
+  "player_pt": "Fãs de luta livre destacam o elenco clássico da WCW do início dos anos 90, com Sting, Ric Flair e Vader, apesar do tempo de resposta exigente nos agarres.",
+  "pub": "FCI",
+  "reception_en": "Critical reception was modest, with reviewers noting its basic monochrome visuals and stiff controls compared to home console wrestling games.",
+  "reception_pt": "A recepção crítica foi modesta, apontando visuais monocromáticos simples e controles rígidos em comparação aos títulos de mesa.",
+  "sources": "Libretro DB · Wikipedia (WCW: The Main Event)",
+  "story_en": "Released in 1994 by FCI and developed by Beam Software, WCW: The Main Event brought World Championship Wrestling to a handheld system for the very first time. Players choose from eight period superstars to battle through singles matches and tournament brackets using punches, kicks, and signature finishers. It marked only the second official WCW video game overall, adapting ring-based grappling to the original Game Boy's two-button layout.",
+  "story_pt": "Lançado em 1994 pela FCI com desenvolvimento da Beam Software, WCW: The Main Event levou a World Championship Wrestling pela primeira vez a um console portátil. Os jogadores escolhem entre oito lutadores da época para encarar combates individuais e torneios com golpes, chutes e finalizações características. Foi apenas o segundo jogo oficial baseado na liga, adaptando a mecânica de luta livre aos dois botões do Game Boy original.",
+  "trivia_en": "It was the first of only two WCW games ever released for a handheld console, arriving years after the promotion's NES debut.",
+  "trivia_pt": "Foi o primeiro de apenas dois jogos da WCW lançados para portáteis, chegando anos após a estreia da liga no NES.",
+  "x_to_y": [
+    {
+      "game": "WWF Superstars (GB)",
+      "reason_en": "Fellow early-90s Game Boy wrestling title with arcade-style ring action.",
+      "reason_pt": "Outro clássico de luta livre no Game Boy dos anos 90 com ação direta no ringue.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "WCW SuperBrawl Wrestling (SNES)",
+      "reason_en": "Offers a fuller 16-bit WCW roster and deeper grapple mechanics.",
+      "reason_pt": "Traz o elenco da WCW em 16 bits com mecânicas de luta mais completas.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "WCW - The Main Event",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

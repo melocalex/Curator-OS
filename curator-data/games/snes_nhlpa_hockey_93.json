@@ -1,0 +1,36 @@
+{
+  "dev": "Park Place Productions",
+  "genre": "Sports",
+  "hook_en": "EA Sports brings real NHLPA hockey stars, bruised ribs, and crisp 16-bit ice action to the Super NES for the first time.",
+  "hook_pt": "A EA Sports leva astros reais da NHLPA, divididas intensas e hóquei afiado em 16 bits ao Super NES pela primeira vez.",
+  "id": "snes_nhlpa_hockey_93",
+  "player_en": "Respected as the crucial bridge to NHL '94, with retro fans still enjoying its physical checking and classic Sega-era EA sound effects.",
+  "player_pt": "Respeitado como a ponte essencial para NHL '94, com fãs retrô ainda curtindo suas trombadas físicas e os efeitos sonoros clássicos da EA.",
+  "pub": "Electronic Arts",
+  "reception_en": "Well received upon debut on SNES for translating EA's hit Genesis hockey formula with snappy controls and authentic player stats.",
+  "reception_pt": "Bem recebido na estreia no SNES por traduzir a fórmula de sucesso do Mega Drive com controles ágeis e estatísticas reais dos atletas.",
+  "sources": "Libretro DB · Wikipedia (NHLPA Hockey '93)",
+  "story_en": "Developed by Park Place Productions and released by Electronic Arts in 1992, NHLPA Hockey '93 marked EA Sports' first hockey outing on the Super NES. Because the game secured licensing from the NHL Players' Association but not the NHL itself, real players skated for generic city teams without official league logos. Even so, its smooth overhead skating, fighting sequences, and playoff mode laid the groundwork for NHL '94.",
+  "story_pt": "Desenvolvido pela Park Place Productions e lançado pela Electronic Arts em 1992, NHLPA Hockey '93 marcou a estreia do hóquei da EA Sports no Super NES. Como o contrato era com a associação de jogadores (NHLPA) e não com a liga, atletas reais defendiam cidades genéricas sem escudos oficiais da NHL. Ainda assim, a patinação fluida, as brigas no gelo e os playoffs pavimentaram o caminho para NHL '94.",
+  "trivia_en": "This was the final EA hockey title on 16-bit consoles to feature on-ice fights before NHL '94 temporarily removed them.",
+  "trivia_pt": "Este foi o último jogo de hóquei da EA nos 16 bits a manter brigas no gelo antes de NHL '94 removê-las temporariamente.",
+  "x_to_y": [
+    {
+      "game": "NHL '94",
+      "reason_en": "Direct sequel that added full NHL team licensing and the famous one-timer mechanic.",
+      "reason_pt": "Sequência direta que trouxe a licença completa dos times da NHL e o famoso chute de primeira.",
+      "type": "series"
+    },
+    {
+      "game": "Super Slap Shot",
+      "reason_en": "An alternative 16-bit arcade-leaning hockey cartridge on SNES.",
+      "reason_pt": "Outro título alternativo de hóquei em 16 bits com pegada mais arcade no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "NHLPA Hockey 93",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

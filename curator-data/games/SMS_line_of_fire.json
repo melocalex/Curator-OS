@@ -1,0 +1,36 @@
+{
+  "dev": "Sanritsu Denki",
+  "genre": "Shoot'em Up",
+  "hook_en": "Man the heavy turret from a scorching cockpit view and blast swarms of choppers, tanks, and enemy gunners in Sega's rail shooter.",
+  "hook_pt": "Assuma a metralhadora pesada em primeira pessoa e destrua enxames de helicópteros, tanques e soldados inimigos sem parar.",
+  "id": "SMS_line_of_fire",
+  "player_en": "Arcade fans enjoy its intense behind-the-gun perspective and rapid-fire chaos, even if the 8-bit visuals struggle a bit during busy firefights.",
+  "player_pt": "Fãs de arcade curtem a perspectiva frenética atrás da arma e o ritmo acelerado, embora a tela fique bem carregada nos tiroteios maiores.",
+  "pub": "Sega",
+  "reception_en": "Viewed as a fast, no-nonsense 8-bit adaptation of Sega's 1989 sit-down arcade shooter, trading hydraulic thrills for brisk home reflexes.",
+  "reception_pt": "Visto como uma adaptação direta e veloz do fliperama de 1989 da Sega, trocando a cabine hidráulica por reflexos rápidos em casa.",
+  "sources": "Libretro DB · Wikipedia (Line of Fire (video game))",
+  "story_en": "Converted by Sanritsu Denki from Sega's 1989 arcade cabinet, Line of Fire puts players in the gunner's seat during a relentless military strike. Moving a targeting reticle across scrolling desert highways, jungle rivers, and enemy bases, you spray machine-gun fire and launch limited rockets to clear tanks and helicopters before taking too many hits.",
+  "story_pt": "Adaptado pela Sanritsu Denki do fliperama de 1989 da Sega, Line of Fire coloca o jogador no posto do artilheiro durante uma ofensiva militar implacável. Movendo a mira por estradas desérticas, rios na selva e bases inimigas, é preciso combinar rajadas de metralhadora e foguetes contra tanques e aeronaves.",
+  "trivia_en": "In Japanese arcades the game was subtitled Bakudan Yarō ('Bomb Bastard'), and its twin-seat cabinet physically shook players during explosions!",
+  "trivia_pt": "Nos fliperamas japoneses o jogo tinha o subtítulo Bakudan Yarō, e sua cabine dupla tremia de verdade a cada explosão!",
+  "x_to_y": [
+    {
+      "game": "Operation Wolf (SMS)",
+      "reason_en": "Taito's iconic military rail shooter bringing similarly relentless hostage-rescue firepower.",
+      "reason_pt": "O clássico militar da Taito com tiroteio contínuo e resgate de reféns no mesmo estilo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "After Burner (SMS)",
+      "reason_en": "Delivers Sega's signature high-speed 8-bit cockpit action across explosive skies.",
+      "reason_pt": "Entrega a clássica ação veloz de cabine da Sega em combates aéreos explosivos nos 8-bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Line of Fire",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

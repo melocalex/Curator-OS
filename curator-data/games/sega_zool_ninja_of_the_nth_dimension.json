@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Platform",
+  "hook_en": "Wall-jump through candy worlds as an alien ninja ant in Gremlin's supersonic European mascot hit.",
+  "hook_pt": "Escale paredes por mundos de doces na pele de uma formiga ninja alienígena neste mascote veloz europeu.",
+  "id": "sega_zool_ninja_of_the_nth_dimension",
+  "player_en": "Amiga and Genesis veterans recall its blazing speed and wild Chupa Chups backdrops, alongside tricky visual clutter.",
+  "player_pt": "Veteranos de Amiga e Mega Drive lembram da velocidade frenética e dos cenários da Chupa Chups, além da poluição visual exigente.",
+  "pub": "Electronic Arts",
+  "reception_en": "Praised in Europe for fast, colorful platforming inspired by Sonic, though some critics found the dizzying pace and busy backgrounds tough to read.",
+  "reception_pt": "Elogiado na Europa pela ação rápida e colorida inspirada em Sonic, embora parte da crítica tenha achado o ritmo vertiginoso e o fundo carregado difíceis de ler.",
+  "sources": "Libretro DB",
+  "story_en": "Originally created by Gremlin Interactive as the Amiga's answer to Sonic the Hedgehog, Zool zoomed onto the Sega Genesis via Electronic Arts in 1994. Players guide the ninja ant of the Nth Dimension across surreal candy, music, and toy worlds, wall-jumping and collecting sweets at blistering speed.",
+  "story_pt": "Criado pela Gremlin Interactive como resposta do Amiga a Sonic the Hedgehog, Zool chegou ao Mega Drive pela Electronic Arts em 1994. Você guia a formiga ninja da Enésima Dimensão por mundos surreais de doces, música e brinquedos, escalando paredes e coletando guloseimas em alta velocidade.",
+  "trivia_en": "Zool became famous for early in-game product placement, plastering Chupa Chups lollipops across its Sweet World levels.",
+  "trivia_pt": "Zool ficou famoso pelo merchandising dentro do jogo, estampando pirulitos Chupa Chups por todo o mundo dos doces.",
+  "x_to_y": [
+    {
+      "game": "Sonic the Hedgehog 2",
+      "reason_en": "The Sega mascot powerhouse that directly inspired Zool's speed.",
+      "reason_pt": "O gigante da Sega que inspirou diretamente a velocidade de Zool.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "James Pond 2: Codename: RoboCod",
+      "reason_en": "Another colorful British 16-bit mascot platformer of the same era.",
+      "reason_pt": "Outro mascote britânico colorido de plataforma dos 16 bits na mesma época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Zool - Ninja of the 'Nth' Dimension",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

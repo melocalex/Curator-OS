@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Shooter",
+  "hook_en": "Blast relentless Skynet endoskeletons on the go in a pocket take on Midway's arcade light-gun hit.",
+  "hook_pt": "Detone endoesqueletos da Skynet em movimento nesta versão portátil do sucesso de pistola dos fliperamas.",
+  "id": "gb_t2_the_arcade_game",
+  "player_en": "Players enjoy the nostalgic digitized-style stills and gunfire intensity, though aiming a cursor with the Game Boy D-pad takes real adjustment.",
+  "player_pt": "Jogadores curtem o visual digitalizado nostálgico e a ação intensa, embora mirar o cursor com o direcional do Game Boy exija adaptação.",
+  "pub": "Midway / LJN",
+  "reception_en": "Received mixed reviews on Game Boy, praised for cramming the 1991 arcade shooter's action onto a handheld while hampered by slow D-pad aiming without a light gun.",
+  "reception_pt": "Teve recepção mista no Game Boy: elogiado por levar a ação do fliperama de 1991 ao portátil, mas prejudicado pela mira lenta no direcional sem pistola de luz.",
+  "sources": "Libretro DB · Wikipedia (Terminator 2: Judgment Day (arcade game))",
+  "story_en": "Adapting Midway's 1991 digitized arcade light-gun hit to the Game Boy in 1994, T2: The Arcade Game trades physical machine-gun cabinets for thumb-controlled crosshairs. Published under the LJN/Midway banner, it follows the film's war against Skynet from futuristic battlefields to Cyberdyne Systems.",
+  "story_pt": "Adaptando o sucesso de fliperama de 1991 da Midway para o Game Boy em 1994, T2: The Arcade Game troca as pistolas fixas do arcade pela mira controlada no direcional. Publicado sob o selo LJN/Midway, acompanha a guerra contra a Skynet das batalhas futuristas à Cyberdyne.",
+  "trivia_en": "Midway's original 1991 arcade game was developed in tandem with the film and featured digitized performances from Arnold Schwarzenegger, Linda Hamilton, and Robert Patrick.",
+  "trivia_pt": "O arcade original de 1991 da Midway foi produzido em paralelo ao filme e contou com imagens digitalizadas de Arnold Schwarzenegger, Linda Hamilton e Robert Patrick.",
+  "x_to_y": [
+    {
+      "game": "Terminator 2: Judgment Day (Game Boy)",
+      "reason_en": "Bits Studios' separate side-scrolling platform adaptation of the same film.",
+      "reason_pt": "A adaptação paralela em plataforma lateral criada pela Bits Studios.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Operation C",
+      "reason_en": "Punchy monochrome run-and-gun action designed natively for Game Boy controls.",
+      "reason_pt": "Tiroteio frenético em preto e branco feito sob medida para os controles do portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "T2 - The Arcade Game",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

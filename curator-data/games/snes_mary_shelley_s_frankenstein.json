@@ -1,0 +1,42 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Adventure",
+  "hook_en": "Guide Frankenstein's tragic Monster across misty gothic towns and stormy Alps in this moody 1994 film tie-in.",
+  "hook_pt": "Guie a trágica criatura de Frankenstein por vilas góticas enevoadas e Alpes tempestuosos nesta adaptação sombria de 1994.",
+  "id": "snes_mary_shelley_s_frankenstein",
+  "player_en": "Retro explorers note its atmospheric gothic backdrops and faithful movie mood, though clunky platforming jumps and combat hold it back.",
+  "player_pt": "Jogadores retrô destacam os cenários góticos cheios de atmosfera e fidelidade ao filme, embora os saltos travados e o combate impreciso prejudiquem a diversão.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Critics gave it lukewarm marks on SNES, praising its moody art direction and music while criticizing stiff animation and frustrating hitboxes.",
+  "reception_pt": "Teve recepção morna da crítica no SNES, que elogiou o clima sombrio e a trilha sonora, mas apontou animação rígida e colisões frustrantes.",
+  "sources": "Libretro DB · Wikipedia (Mary Shelley's Frankenstein (video game))",
+  "story_en": "Developed by Bits Studios and published by Sony Imagesoft alongside Kenneth Branagh's 1994 film adaptation, Mary Shelley's Frankenstein casts you as the misunderstood Creature. Armed with a gnarled staff, fire bombs, and heavy fists, you explore Victor's laboratory, plague-ridden streets, and icy Arctic peaks while piecing together fragments of your origin. Its slow, deliberate pace matches the tragic gothic tone of the source novel.",
+  "story_pt": "Desenvolvido pela Bits Studios e publicado pela Sony Imagesoft junto ao filme de 1994 de Kenneth Branagh, Mary Shelley's Frankenstein coloca você na pele da Criatura incompreendida. Equipado com cajado, bombas incendiárias e golpes pesados, você percorre o laboratório de Victor, ruas sombrias e picos gelados do Ártico enquanto investiga sua própria origem. O ritmo cadenciado busca refletir o tom trágico e gótico da obra literária.",
+  "trivia_en": "While SNES and Genesis received Bits Studios' action platformer, the Sega CD got a completely different point-and-click adventure game under the exact same title from Psygnosis.",
+  "trivia_pt": "Enquanto SNES e Mega Drive receberam o jogo de ação e plataforma da Bits Studios, o Sega CD ganhou uma aventura point-and-click totalmente diferente feita pela Psygnosis com o mesmo nome.",
+  "x_to_y": [
+    {
+      "game": "Bram Stoker's Dracula",
+      "reason_en": "Another Sony Imagesoft 16-bit gothic film tie-in overflowing with misty horror atmosphere.",
+      "reason_pt": "Outra adaptação gótica de cinema pela Sony Imagesoft em 16 bits repleta de atmosfera sombria.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "The pinnacle of gothic SNES action-platforming with crisp whip physics and unforgettable music.",
+      "reason_pt": "O auge absoluto da ação gótica no SNES, com física impecável e trilha lendária.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nosferatu",
+      "reason_en": "Delivers moody 16-bit cinematic horror platforming inside a sprawling vampire castle.",
+      "reason_pt": "Entrega plataforma cinematográfica sombria em 16 bits dentro de um castelo assombrado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mary Shelley's Frankenstein",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

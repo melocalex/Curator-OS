@@ -1,0 +1,36 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Compilation",
+  "hook_en": "Revisit six golden-age Atari arcade legends—from Centipede to Tempest—on one of the very last licensed SNES cartridges.",
+  "hook_pt": "Reviva seis lendas dos arcades da Atari — de Centipede a Tempest — em um dos últimos cartuchos licenciados do SNES.",
+  "id": "snes_arcade_s_greatest_hits_the_atari_collectio",
+  "player_en": "Collectors prize it as a late-era 1998 SNES oddity and praise its faithful vector and raster emulation, including Super NES Mouse support for Centipede.",
+  "player_pt": "Colecionadores valorizam esta raridade tardia de 1998 no SNES e elogiam a emulação fiel, incluindo suporte ao Mouse do SNES em Centipede.",
+  "pub": "Midway",
+  "reception_en": "Praised on consoles for clean arcade accuracy and crisp controls, though the SNES port lacked the PlayStation and Saturn versions' video documentaries.",
+  "reception_pt": "Elogiado nos consoles pela precisão arcade e controles responsivos, embora a versão de SNES não incluísse os documentários em vídeo do PS1 e Saturn.",
+  "sources": "Libretro DB; Wikipedia (Arcade's Greatest Hits: The Atari Collection 1)",
+  "story_en": "Developed by Digital Eclipse and published by Midway, this compilation arrived on the Super NES in 1998—two years after its PlayStation and Saturn debuts. It bundles six coin-op landmarks: Asteroids, Battlezone, Centipede, Missile Command, Super Breakout, and Tempest, bringing faithful arcade logic to 16-bit hardware.",
+  "story_pt": "Desenvolvida pela Digital Eclipse e publicada pela Midway, esta coletânea chegou ao Super NES em 1998 — dois anos após sua estreia no PlayStation e Saturn. Ela reúne seis marcos dos fliperamas: Asteroids, Battlezone, Centipede, Missile Command, Super Breakout e Tempest, convertidos com fidelidade para o hardware 16-bit.",
+  "trivia_en": "Super NES Mouse compatibility lets players aim Centipede, Missile Command, and Super Breakout smoothly like an arcade trackball or spinner.",
+  "trivia_pt": "A compatibilidade com o Super NES Mouse permite jogar Centipede, Missile Command e Super Breakout com precisão próxima à dos arcades.",
+  "x_to_y": [
+    {
+      "game": "Williams Arcade's Greatest Hits (SNES)",
+      "reason_en": "Digital Eclipse's companion SNES compilation featuring Defender, Joust, Robotron, and Sinistar.",
+      "reason_pt": "Coletânea irmã da Digital Eclipse no SNES trazendo Defender, Joust, Robotron e Sinistar.",
+      "type": "series"
+    },
+    {
+      "game": "Space Invaders (SNES)",
+      "reason_en": "Another classic coin-op brought faithfully to the Super NES with extra visual modes.",
+      "reason_pt": "Outro clássico absoluto dos fliperamas adaptado com fidelidade ao Super NES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Arcade's Greatest Hits - The Atari Collection 1",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

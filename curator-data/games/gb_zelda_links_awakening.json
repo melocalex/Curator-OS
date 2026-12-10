@@ -1,0 +1,37 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Action-Adventure",
+  "hook_en": "Wake up on mysterious Koholint Island and awaken the Wind Fish in Nintendo's unforgettable, dreamlike Game Boy masterpiece.",
+  "hook_pt": "Desperte na misteriosa Ilha Koholint e acorde o Peixe dos Ventos nesta obra-prima onírica da Nintendo para o Game Boy.",
+  "id": "gb_zelda_links_awakening",
+  "player_en": "Players cherish its melancholic story, quirky cast of islanders, and clever item-swapping dungeons that still feel timeless today.",
+  "player_pt": "Jogadores guardam imenso carinho por sua história melancólica, pelo elenco excêntrico da ilha e pelas masmorras engenhosas que seguem atemporais.",
+  "pub": "Nintendo",
+  "reception_en": "Universally acclaimed upon release in 1993 and widely ranked among the greatest Game Boy titles ever made, later inspiring the 1998 DX color edition and 2019 Switch remake.",
+  "reception_pt": "Aclamado universalmente no lançamento em 1993 e considerado um dos maiores jogos de Game Boy de todos os tempos, inspirando a edição DX de 1998 e o remake de 2019 no Switch.",
+  "release_date": "1993-06-06",
+  "sources": "Wikipedia (The Legend of Zelda: Link's Awakening) · Wikipedia PT",
+  "story_en": "Starting as an after-hours hobby project by Nintendo staff testing Link to the Past mechanics on Game Boy, Link's Awakening evolved into the franchise's first handheld entry. Directed by Takashi Tezuka, it strands Link on Koholint Island—far from Hyrule, Zelda, or the Triforce—where collecting eight Instruments of the Sirens brings surreal secrets to light.",
+  "story_pt": "Iniciado como um projeto paralelo da equipe da Nintendo testando ideias de A Link to the Past no Game Boy, Link's Awakening tornou-se o primeiro título portátil da franquia. Dirigido por Takashi Tezuka, o jogo isola Link na Ilha Koholint — longe de Hyrule, Zelda ou da Triforce — onde reunir os oito Instrumentos das Sereias revela segredos surpreendentes.",
+  "trivia_en": "Koholint Island is packed with cheeky Nintendo cameos, including Chain Chomps, Goombas, Kirby-like enemies, and a character modeled after Mario named Tarin.",
+  "trivia_pt": "A Ilha Koholint é repleta de participações especiais bem-humoradas da Nintendo, incluindo Chain Chomps, Goombas e até um personagem inspirado no Mario chamado Tarin.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda - Oracle of Ages",
+      "reason_en": "Carries forward Link's Awakening's handheld engine and inventive dungeon design.",
+      "reason_pt": "Dá continuidade ao motor portátil e ao design inventivo de masmorras de Link's Awakening.",
+      "type": "series"
+    },
+    {
+      "game": "For the Frog the Bell Tolls",
+      "reason_en": "Developed by Nintendo right beforehand on the same foundational engine and humor style.",
+      "reason_pt": "Desenvolvido pela Nintendo logo antes, usando a mesma base técnica e o mesmo humor peculiar.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Legend of Zelda: Link's Awakening",
+  "platform": "gb",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

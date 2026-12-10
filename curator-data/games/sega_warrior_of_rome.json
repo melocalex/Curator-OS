@@ -1,0 +1,36 @@
+{
+  "dev": "Micronet",
+  "genre": "Strategy",
+  "hook_en": "Command Julius Caesar's Roman legions in real-time 16-bit battles for Mediterranean supremacy.",
+  "hook_pt": "Comande as legiões romanas de Júlio César em batalhas em tempo real pela supremacia no Mediterrâneo.",
+  "id": "sega_warrior_of_rome",
+  "player_en": "Strategy buffs appreciate it as a curious early console RTS, even while battling clunky gamepad cursor controls.",
+  "player_pt": "Fãs de estratégia o valorizam como um curioso RTS pioneiro nos consoles, mesmo lutando contra os controles travados no direcional.",
+  "pub": "Micronet",
+  "reception_en": "Earned mixed reviews at launch; critics respected its real-time tactical ambition on Genesis while faulting sluggish pacing and repetitive visuals.",
+  "reception_pt": "Teve críticas mistas no lançamento; avaliadores respeitaram a ambição tática em tempo real no Mega Drive, mas criticaram o ritmo lento e o visual repetitivo.",
+  "sources": "Libretro DB · Wikipedia (Warrior of Rome)",
+  "story_en": "Known in Japan as Caesar no Yabou, Warrior of Rome was developed and published by Micronet in 1991 for the Mega Drive and Genesis. Set during Julius Caesar's campaigns around 48 BCE, this real-time strategy title tasks players with maneuvering infantry, cavalry, and siege units across top-down battlefields.",
+  "story_pt": "Conhecido no Japão como Caesar no Yabou, Warrior of Rome foi desenvolvido e publicado pela Micronet em 1991 para o Mega Drive. Ambientado nas campanhas de Júlio César por volta de 48 a.C., este jogo de estratégia em tempo real coloca você no comando de infantaria, cavalaria e armas de cerco em campos de batalha vistos de cima.",
+  "trivia_en": "Arriving in 1991, Warrior of Rome predated PC genre milestone Dune II, making it one of the earliest console real-time strategy experiments.",
+  "trivia_pt": "Lançado em 1991, Warrior of Rome precedeu o marco dos PCs Dune II, sendo um dos experimentos mais antigos de estratégia em tempo real em consoles.",
+  "x_to_y": [
+    {
+      "game": "Warrior of Rome II",
+      "reason_en": "Direct sequel adding naval combat and wider Mediterranean campaigns.",
+      "reason_pt": "Sequência direta que adiciona combates navais e campanhas mais amplas.",
+      "type": "series"
+    },
+    {
+      "game": "Herzog Zwei",
+      "reason_en": "Technosoft's groundbreaking, faster-paced Genesis RTS pioneer.",
+      "reason_pt": "O revolucionário e muito mais ágil pioneiro de RTS do Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Warrior of Rome",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

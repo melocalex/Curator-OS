@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Racing",
+  "hook_en": "Tear across isometric tracks, fire missile salvos, and upgrade your chopper in Konami's standout 16-bit combat racer.",
+  "hook_pt": "Acelere em pistas isométricas, dispare mísseis e turbine sua moto neste excelente jogo de corrida com combate da Konami em 16-bit.",
+  "id": "snes_biker_mice",
+  "player_en": "Retro racing fans consistently rank it alongside Rock n' Roll Racing as one of the SNES's finest isometric arcade racers, loving its sharp controls and 2-player rivalry.",
+  "player_pt": "Fãs de corrida retrô costumam colocá-lo ao lado de Rock n' Roll Racing entre as melhores corridas isométricas do SNES, elogiando os controles precisos e os rachas para dois jogadores.",
+  "pub": "Konami",
+  "reception_en": "Far better received than typical Saturday-morning cartoon tie-ins, critics lauded its responsive handling, varied character stats, and addictive championship upgrades.",
+  "reception_pt": "Muito mais elogiado do que adaptações comuns de desenhos animados, conquistou críticos pela dirigibilidade responsiva, atributos distintos entre pilotos e evolução viciante no campeonato.",
+  "sources": "Libretro DB",
+  "story_en": "Based on the 1993 animated series, Konami developed and published Biker Mice from Mars for the SNES in 1994 as a high-octane isometric combat racer. Players pick from Throttle, Modo, Vinnie, or three Plutarkian villains, weaving past track hazards, firing special weapons, and spending prize cash on engine, tire, and armor upgrades.",
+  "story_pt": "Baseado no desenho animado de 1993, Biker Mice from Mars foi criado e publicado pela Konami para o SNES em 1994 como uma corrida isométrica eletrizante com combate. Você escolhe entre Throttle, Modo, Vinnie ou três vilões plutarkianos, desviando de armadilhas, disparando armas e investindo prêmios em motores, pneus e blindagem.",
+  "trivia_en": "The European PAL edition famously swapped out generic in-game trackside ads for real Snickers chocolate bar billboards as part of a regional sponsorship deal.",
+  "trivia_pt": "A edição europeia PAL ficou famosa por substituir placas fictícias das pistas por anúncios reais do chocolate Snickers graças a um patrocínio regional.",
+  "x_to_y": [
+    {
+      "game": "Rock n' Roll Racing",
+      "reason_en": "The quintessential SNES isometric combat racer with upgrades and explosive track chaos.",
+      "reason_pt": "A referência máxima de corrida isométrica com armas, melhorias e caos na pista no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Off Road",
+      "reason_en": "Classic overhead arcade racing built around tight turns, boosts, and multiplayer rivalries.",
+      "reason_pt": "Corrida arcade clássica de visão elevada focada em curvas fechadas, turbos e disputas locais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Biker Mice from Mars",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

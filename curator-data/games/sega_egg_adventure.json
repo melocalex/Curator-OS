@@ -1,0 +1,36 @@
+{
+  "dev": "Unlicensed / Unknown",
+  "genre": "Unlicensed / Unknown",
+  "hook_en": "An obscure unofficial Mega Drive title preserved solely in retro catalog listings.",
+  "hook_pt": "Um título obscuro e não oficial de Mega Drive preservado apenas em listas de catálogos retrô.",
+  "id": "sega_egg_adventure",
+  "player_en": "Mostly known to ROM archivists cataloging unverified 16-bit aftermarket or regional dumps.",
+  "player_pt": "Conhecido sobretudo por arquivistas de ROMs que catalogam despejos regionais ou não oficiais de 16 bits.",
+  "pub": "Unlicensed",
+  "reception_en": "Has no documented press reviews or commercial reception history.",
+  "reception_pt": "Não possui análises na imprensa ou histórico comercial documentado.",
+  "sources": "Retro catalog records",
+  "story_en": "Egg adventure appears in Mega Drive preservation records as an undocumented or unlicensed entry lacking official Sega publishing data. Details about its original studio, release year, and distribution remain unverified in standard English retro references.",
+  "story_pt": "Egg adventure consta em registros de preservação do Mega Drive como um título não documentado ou não licenciado, sem dados oficiais de publicação pela Sega. Informações sobre estúdio original, ano e distribuição seguem sem confirmação em fontes históricas.",
+  "trivia_en": "Unlicensed educational or cartoon-inspired cartridges from Asia frequently used simple English descriptors like \"Egg adventure\" in ROM indexes.",
+  "trivia_pt": "Cartuchos asiáticos paralelos voltados ao público infantil costumavam receber nomes descritivos curtos em inglês ao entrar em índices de preservação.",
+  "x_to_y": [
+    {
+      "game": "Fantastic Dizzy",
+      "reason_en": "An official, charming Mega Drive adventure starring the beloved egg-shaped hero Dizzy.",
+      "reason_pt": "Uma aventura oficial e cativante no Mega Drive estrelada pelo famoso herói em forma de ovo, Dizzy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Billy Hatcher and the Giant Egg",
+      "reason_en": "Sega's later colorful GameCube platformer built entirely around rolling giant eggs.",
+      "reason_pt": "O colorido jogo posterior da Sega focado inteiramente em rolar ovos gigantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Egg adventure",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

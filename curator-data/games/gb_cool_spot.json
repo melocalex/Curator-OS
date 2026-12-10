@@ -1,0 +1,42 @@
+{
+  "dev": "Virgin Interactive",
+  "genre": "Platform",
+  "hook_en": "Leap, snap-attack, and collect red spots in this surprisingly slick portable spin on 7 Up's sunglasses-wearing mascot.",
+  "hook_pt": "Salte, ataque e colete pontos vermelhos nesta surpreendentemente ágil versão portátil do mascote de óculos escuros da 7 Up.",
+  "id": "gb_cool_spot",
+  "player_en": "Players admire how well the Game Boy version preserves the 16-bit original's fluid animation and upbeat beach-party vibe.",
+  "player_pt": "Jogadores admiram como a versão de Game Boy preserva bem a animação fluida e o clima animado de praia do original de 16 bits.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Generally well received on handheld as a faithful down-port of the 16-bit hit, though some players noted tight platform visibility on the small screen.",
+  "reception_pt": "Bem recebido no portátil como uma conversão fiel do sucesso de 16 bits, embora alguns notassem visibilidade apertada em certos saltos na tela pequena.",
+  "sources": "Libretro DB · Wikipedia (Cool Spot)",
+  "story_en": "Released amid the early-1990s wave of brand-mascot games, Cool Spot brought 7 Up's cool, red-circle mascot to Sega and Nintendo consoles in 1993 and soon after to the Game Boy. Developed by Virgin Interactive, the portable version casts Spot on a mission to rescue his fellow Spots across oversized beach piers, toy rooms, and pirate ships. Armed with fizzy finger-snapped projectiles, Spot bounces across ledges in one of the era's smoothest-looking advergames.",
+  "story_pt": "Lançado em meio à onda de jogos de mascotes comerciais do início dos anos 90, Cool Spot levou o simpático círculo vermelho da 7 Up aos consoles em 1993 e logo depois ao Game Boy. Desenvolvido pela Virgin Interactive, o portátil coloca Spot na missão de resgatar seus amigos por píeres de praia, quartos de brinquedo e navios piratas gigantes. Disparando bolhas efervescentes com os dedos, entrega um dos advergames mais bem acabados da época.",
+  "trivia_en": "Because 7 Up did not use the Spot mascot in Europe the same way as in North America, European 7 Up branding was largely scrubbed from the game's box and backdrops.",
+  "trivia_pt": "Como a 7 Up não usava o mascote Spot na Europa da mesma forma que na América do Norte, as referências ao refrigerante foram removidas das capas e cenários europeus.",
+  "x_to_y": [
+    {
+      "game": "Cool Spot (SNES / Genesis)",
+      "reason_en": "The vibrant 16-bit flagship edition featuring Tommy Tallarico's energetic soundtrack and lush parallax art.",
+      "reason_pt": "A edição principal vibrante de 16 bits com trilha energética de Tommy Tallarico e cenários ricos em paralaxe.",
+      "type": "series"
+    },
+    {
+      "game": "Spot: The Cool Adventure",
+      "reason_en": "Another Game Boy platformer starring the same 7 Up mascot (adapted from McDonaldland).",
+      "reason_pt": "Outro jogo de plataforma no Game Boy estrelado pelo mesmo mascote da 7 Up.",
+      "type": "series"
+    },
+    {
+      "game": "Aladdin (GB)",
+      "reason_en": "Shares Virgin Interactive's signature fluid animation style translated down to the Game Boy.",
+      "reason_pt": "Compartilha o estilo característico de animação fluida da Virgin Interactive adaptado ao Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Cool Spot",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

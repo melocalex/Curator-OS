@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Shooter",
+  "hook_en": "Charge through enemy-infested jungles solo or in co-op, dodging hails of bullets with explosive arrows in Sega's 1986 run-and-gun.",
+  "hook_pt": "Avance por selvas tomadas de inimigos sozinho ou em dupla, disparando flechas explosivas nesse clássico de ação da Sega.",
+  "id": "SMS_ashura",
+  "player_en": "Run-and-gun enthusiasts love its tight two-player co-op action and rapid-fire pace, comparing it favorably to early arcade war shooters.",
+  "player_pt": "Fãs de ação vertical elogiam o modo cooperativo para dois jogadores e o ritmo intenso, comparável aos grandes tiroteios de fliperama.",
+  "pub": "Sega",
+  "reception_en": "Remembered as one of Sega's strongest early Master System action titles, standing out for simultaneous co-op gameplay on 8-bit hardware.",
+  "reception_pt": "Lembrado como um dos títulos de ação mais sólidos do início do Master System, destacando-se pelo modo cooperativo simultâneo no hardware 8-bits.",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan in 1986, Ashura is a brisk top-down run-and-gun shooter inspired by arcade classics like Commando and Ikari Warriors. Armed with rapid-fire machine guns and limited explosive arrows, one or two players fight across rivers, forests, and fortresses to rescue captured allies.",
+  "story_pt": "Lançado no Japão em 1986, Ashura é um jogo de tiro e corrida com visão aérea inspirado em clássicos como Commando e Ikari Warriors. Armados com metralhadoras e flechas explosivas limitadas, um ou dois jogadores atravessam rios, florestas e fortalezas para resgatar prisioneiros.",
+  "trivia_en": "Outside Japan, Sega rebranded Ashura twice: as Rambo: First Blood Part II in North America and as Secret Command in Europe!",
+  "trivia_pt": "Fora do Japão, a Sega relançou Ashura com dois nomes diferentes: Rambo: First Blood Part II na América do Norte e Secret Command na Europa!",
+  "x_to_y": [
+    {
+      "game": "Time Soldiers (SMS)",
+      "reason_en": "Delivers similar top-down co-op run-and-gun action across shifting historical battlegrounds.",
+      "reason_pt": "Entrega ação cooperativa com visão aérea e tiroteio constante por diversas épocas históricas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rambo III (SMS)",
+      "reason_en": "Shifts the perspective to Light Phaser shooting while keeping the one-man-army rescue spirit.",
+      "reason_pt": "Muda a perspectiva para o uso da Light Phaser mantendo o espírito de resgate militar solitário.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1986",
+  "title": "Ashura",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

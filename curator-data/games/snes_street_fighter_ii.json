@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Fighting",
+  "hook_en": "Master Hadoukens and Sonic Booms in the historic 1992 SNES port that ignited the console fighting-game boom.",
+  "hook_pt": "Domine Hadoukens e Sonic Booms na conversão histórica de 1992 no SNES que detonou a febre dos jogos de luta nos consoles.",
+  "id": "snes_street_fighter_ii",
+  "player_en": "Retro players still celebrate the 1992 SNES release as a watershed living-room event—indelibly tied to worn D-pads, couch rivalries, and Yoko Shimomura's iconic themes.",
+  "player_pt": "Jogadores retrô celebram a versão de SNES de 1992 como um marco inesquecível nas salas de estar — ligado para sempre a direcionais gastos, rivalidades no sofá e às músicas icônicas de Yoko Shimomura.",
+  "pub": "Capcom",
+  "reception_en": "A colossal critical and commercial phenomenon in 1992, acclaimed for faithfully translating Capcom's CPS-1 arcade sensation to a 16-megabit SNES cartridge and becoming one of the system's top-selling titles.",
+  "reception_pt": "Fenômeno absoluto de crítica e público em 1992, foi aclamado por traduzir com fidelidade o sucesso de arcade CPS-1 para um cartucho de 16 megabits do SNES, tornando-se um dos maiores campeões de vendas do console.",
+  "sources": "Libretro DB · Wikipedia (Street Fighter II)",
+  "story_en": "Originally an arcade juggernaut designed by Yoshiki Okamoto and Akira Yasuda in 1991, Street Fighter II: The World Warrior arrived on the Super Nintendo in mid-1992 as Capcom's landmark console exclusive of the year. Featuring eight playable World Warriors—from Ryu and Ken to Chun-Li, Guile, and Blanka—plus four formidable Grand Masters, it introduced quarter-circle special inputs and combo strings to millions at home. The six-button SNES controller mapped light, medium, and heavy punches and kicks right out of the box.",
+  "story_pt": "Originalmente um colosso dos fliperamas desenhado por Yoshiki Okamoto e Akira Yasuda em 1991, Street Fighter II: The World Warrior chegou ao Super Nintendo em meados de 1992 como o grande exclusivo daquele ano. Trazendo oito lutadores selecionáveis — de Ryu e Ken a Chun-Li, Guile e Blanka — mais quatro chefes formidáveis, popularizou comandos de meia-lua e combos em milhões de casas. O controle padrão de seis botões do SNES encaixava socos e chutes fracos, médios e fortes de forma natural.",
+  "trivia_en": "A famous cheat code entered during the Capcom logo on the SNES version unlocked the ability for both players to pick the same character in Versus mode—a feature later standard in Champion Edition.",
+  "trivia_pt": "Um famoso código digitado durante o logotipo da Capcom no SNES liberava que ambos os jogadores escolhessem o mesmo personagem no modo Versus — recurso que só virou padrão em Champion Edition.",
+  "x_to_y": [
+    {
+      "game": "Street Fighter II Turbo",
+      "reason_en": "Adds playable boss characters, faster speeds, and extra special moves to the SNES formula.",
+      "reason_pt": "Adiciona os quatro chefes jogáveis, velocidades maiores e novos golpes especiais à fórmula no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Fatal Fury 2",
+      "reason_en": "SNK's classic two-plane fighting rival translated onto the Super Nintendo.",
+      "reason_pt": "O clássico rival de luta da SNK com dois planos de profundidade adaptado ao Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Street Fighter II",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

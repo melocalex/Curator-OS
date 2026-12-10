@@ -1,0 +1,36 @@
+{
+  "dev": "Tarantula Studios",
+  "genre": "Puzzle / Action",
+  "hook_en": "Outwit lab technicians and navigate toxic sewers as a mischievous lab rat in Tarantula Studios' quirky 1998 Game Boy caper.",
+  "hook_pt": "Engane técnicos de laboratório e atravesse esgotos tóxicos na pele de um rato de laboratório esperto neste curioso título da Tarantula Studios de 1998.",
+  "id": "gb_reservoir_rat",
+  "player_en": "Cult handheld collectors recognize it as an oddball European-style arcade puzzle game from the studio that later became Rockstar Lincoln.",
+  "player_pt": "Colecionadores cult de portáteis o reconhecem como um puzzle-arcade excêntrico de estilo europeu vindo do estúdio que mais tarde se tornaria a Rockstar Lincoln.",
+  "pub": "Take-Two Interactive",
+  "reception_en": "Met with modest, mixed notices upon its late-1990s release, noted for its cheeky premise and tough maze stages while struggling against flashier GBC rivals.",
+  "reception_pt": "Teve recepção discreta e mista no fim dos anos 1990, notado pela premissa irreverente e fases difíceis de labirinto, mas ofuscado por concorrentes mais chamativos do GBC.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Tarantula Studios and published by Take-Two Interactive in 1998–1999, Reservoir Rat puts players in the paws of an escaped rodent fleeing a sinister testing lab. Blending top-down maze navigation and side-scrolling sewer stages, you collect cheese, pull levers, and dodge traps while outrunning exterminators. It even supported Game Boy Color enhancements on later cartridges despite starting life on the classic monochrome hardware.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Tarantula Studios e publicado pela Take-Two Interactive entre 1998 e 1999, Reservoir Rat coloca o jogador nas patas de um roedor fugindo de um laboratório sinistro. Misturando labirintos vistos de cima e trechos laterais de esgoto, você coleta queijos, aciona alavancas e desvia de armadilhas enquanto escapa de exterminadores. O título chegou a contar com aprimoramentos para Game Boy Color apesar de ter nascido no portátil clássico.",
+  "trivia_en": "Developer Tarantula Studios was acquired by Take-Two Interactive and eventually renamed Rockstar Lincoln, the team famous for QA and localization across Rockstar's biggest hits.",
+  "trivia_pt": "A desenvolvedora Tarantula Studios foi adquirida pela Take-Two Interactive e mais tarde renomeada para Rockstar Lincoln, equipe célebre pelo controle de qualidade e localização dos sucessos da Rockstar.",
+  "x_to_y": [
+    {
+      "game": "Ratattack",
+      "reason_en": "Another cheeky late-90s rodent-themed arcade game sharing a similar sense of slapstick chaos.",
+      "reason_pt": "Outro jogo arcade irreverente do fim dos anos 1990 estrelado por ratos e cheio de caos cômico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Grand Theft Auto (GBC)",
+      "reason_en": "Also developed by Tarantula Studios, showing how the same British team pushed portable top-down design.",
+      "reason_pt": "Também desenvolvido pela Tarantula Studios, mostrando como o mesmo estúdio britânico explorou jogos portáteis vistos de cima.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Reservoir Rat",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

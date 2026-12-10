@@ -1,0 +1,36 @@
+{
+  "dev": "Bit Managers",
+  "genre": "Racing",
+  "hook_en": "Hop into wacky cartoon karts as Gadget, Penny, and Brain race across Dr. Claw's circuits!",
+  "hook_pt": "Salte para karts malucos com Bugiganga, Penny e Brain em pistas cheias de armadilhas do Dr. Garra!",
+  "id": "gba_inspector_gadget_racing",
+  "player_en": "Kart-racing collectors note its imaginative track themes and playful power-ups, even if handling feels loose.",
+  "player_pt": "Colecionadores de jogos de kart destacam a variedade criativa das pistas e os itens divertidos, mesmo com dirigibilidade mais solta.",
+  "pub": "Light & Shadow Productions (LSP)",
+  "reception_en": "Received mixed reviews upon its 2003 release—reviewers praised the circuit designs and variety while faulting uneven controls.",
+  "reception_pt": "Recebeu críticas mistas no lançamento em 2003: analistas elogiaram o desenho e a variedade dos circuitos, mas apontaram controles irregulares.",
+  "sources": "Libretro DB · Wikipedia (Inspector Gadget Racing)",
+  "story_en": "Developed by Spanish studio Bit Managers and published by Light & Shadow Productions in 2003, Inspector Gadget Racing puts the animated cast behind the wheel in a Mode 7-style GBA kart racer. Players speed around themed circuits, hurl cartoon gadgets at rivals, and unlock tracks inspired by the classic series.",
+  "story_pt": "Desenvolvido pelo estúdio espanhol Bit Managers e publicado pela Light & Shadow Productions em 2003, Inspector Gadget Racing coloca o elenco do desenho ao volante em um jogo de kart ao estilo Mode 7 no GBA. Os corredores disputam circuitos temáticos, disparam bugigangas contra rivais e desbloqueiam pistas inspiradas na série clássica.",
+  "trivia_en": "Bit Managers previously built a strong reputation in Europe developing technically ambitious handheld games like Asterix and Tintin on Game Boy.",
+  "trivia_pt": "A espanhola Bit Managers construiu fama na Europa ainda no Game Boy clássico com adaptações tecnicamente ambiciosas de Asterix e Tintim.",
+  "x_to_y": [
+    {
+      "game": "Inspector Gadget: Advance Mission",
+      "reason_en": "The earlier LSP-published Inspector Gadget action-platformer on Game Boy Advance.",
+      "reason_pt": "O jogo anterior de ação e plataforma do Inspetor Bugiganga publicado pela LSP no Game Boy Advance.",
+      "type": "series"
+    },
+    {
+      "game": "Konami Krazy Racers",
+      "reason_en": "Delivers tighter, top-tier Mode 7-style kart racing packed with mascot charm on GBA.",
+      "reason_pt": "Entrega corridas de kart em estilo Mode 7 ainda mais precisas e cheias de carisma no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Inspector Gadget Racing",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

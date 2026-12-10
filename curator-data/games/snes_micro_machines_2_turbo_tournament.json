@@ -1,0 +1,42 @@
+{
+  "dev": "Codemasters",
+  "genre": "Racing",
+  "hook_en": "Even tinier racers return on bathroom sinks, sandcastles, and workshop benches with sharper tracks and wild multiplayer.",
+  "hook_pt": "Os carrinhos em miniatura voltam a acelerar por pias, castelos de areia e bancadas de oficina com pistas mais ousadas e multiplayer feroz.",
+  "id": "snes_micro_machines_2_turbo_tournament",
+  "player_en": "Multiplayer fans cherish its upgraded courses—from moving wipers to treehouse bridges—and tournament formats built for party nights.",
+  "player_pt": "Fãs de multiplayer adoram as pistas aprimoradas — de limpadores de para-brisa móveis a pontes na casa da árvore — e os torneios feitos para noites com amigos.",
+  "pub": "Ocean",
+  "reception_en": "Critics celebrated Micro Machines 2: Turbo Tournament for refining everything that made the original hit, praising its inventive hazards and unmatched four-player fun.",
+  "reception_pt": "A crítica celebrou Micro Machines 2: Turbo Tournament por refinar tudo o que tornou o primeiro jogo um sucesso, elogiando os perigos criativos e a diversão imbatível para quatro jogadores.",
+  "sources": "Libretro DB · Wikipedia (Micro Machines 2: Turbo Tournament)",
+  "story_en": "Following its 1994 Mega Drive debut by Supersonic Software and Codemasters, Micro Machines 2: Turbo Tournament rolled onto the SNES in PAL territories in 1996 through Ocean. The sequel introduces hovercraft, turbo dragsters, and interactive household hazards like kitchen sponges, drainpipes, and snapping mousetraps.",
+  "story_pt": "Após estrear no Mega Drive em 1994 pela Supersonic Software e Codemasters, Micro Machines 2: Turbo Tournament chegou ao SNES na Europa em 1996 pela Ocean. A sequência traz hovercrafts, dragsters turbinados e armadilhas domésticas interativas como esponjas de cozinha, ralos e ratoeiras.",
+  "trivia_en": "While the Mega Drive cartridge featured Codemasters' custom J-Cart with two extra controller ports built right into the shell, the SNES version supported four-player chaos via the Super Multitap.",
+  "trivia_pt": "Enquanto o cartucho de Mega Drive trazia o famoso J-Cart com duas entradas extras de controle, a versão de SNES suportava quatro jogadores usando o acessório Super Multitap.",
+  "x_to_y": [
+    {
+      "game": "Micro Machines",
+      "reason_en": "The original miniature household racer that kicked off the 16-bit series.",
+      "reason_pt": "O jogo original de corridas em miniatura pela casa que iniciou a série nos 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Uniracers",
+      "reason_en": "Fast, playful 16-bit stunt racing with pure arcade reflexes.",
+      "reason_pt": "Corrida acrobática veloz e divertida nos 16 bits guiada por reflexos puros.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Biker Mice from Mars",
+      "reason_en": "Isometric 16-bit combat racing loaded with multiplayer chaos.",
+      "reason_pt": "Corrida isométrica com combate nos 16 bits carregada de caos no multiplayer.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Micro Machines 2 - Turbo Tournament",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

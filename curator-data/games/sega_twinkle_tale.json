@@ -1,0 +1,36 @@
+{
+  "dev": "ZAP",
+  "genre": "Action",
+  "hook_en": "Soar across lush fairy-tale realms as young witch Saria in one of the Mega Drive's rarest Japan-only action gems.",
+  "hook_pt": "Voe por reinos encantados com a jovem bruxa Saria em uma das joias de ação mais raras lançadas só no Japão para Mega Drive.",
+  "id": "sega_twinkle_tale",
+  "player_en": "Import collectors rave over its crisp fairy-tale pixel art, smooth multi-directional shooting, and energetic magical soundtrack.",
+  "player_pt": "Colecionadores de importados exaltam a pixel art encantadora, os tiros multidirecionais fluidos e a trilha mágica cheia de energia.",
+  "pub": "Wonder Amusement Studio",
+  "reception_en": "Forgotten outside Japan in 1992 due to its tiny print run, it later earned glowing acclaim among retro reviewers as an underrated treasure.",
+  "reception_pt": "Pouco conhecido fora do Japão em 1992 pela tiragem minúscula, conquistou elogios calorosos na era retrô como um tesouro subestimado do console.",
+  "sources": "Libretro DB · Wikipedia (Twinkle Tale)",
+  "story_en": "Developed by ZAP Corporation and published exclusively in Japan by Wonder Amusement Studio on July 24, 1992, Twinkle Tale blends top-down run-and-gun shooting with fantasy storybook charm. Players guide apprentice witch Saria through forests, ruins, and floating castles, switching freely among homing, spread, and forward-beam spells while dropping screen-clearing magic bombs. It plays smoothly like Pocky & Rocky with distinct 16-bit Mega Drive punch.",
+  "story_pt": "Desenvolvido pela ZAP Corporation e lançado exclusivamente no Japão pela Wonder Amusement Studio em 24 de julho de 1992, Twinkle Tale une tiro visto de cima com charme de conto de fadas. Você guia a aprendiz de bruxa Saria por florestas, ruínas e castelos flutuantes, alternando livremente entre magias teleguiadas, espalhadas e frontais, além de bombas mágicas. Lembra o dinamismo de Pocky & Rocky com o tempero clássico do Mega Drive.",
+  "trivia_en": "Twinkle Tale was both ZAP Corporation's final game and the sole video game ever published by Wonder Amusement Studio, making original Japanese cartridges prized collector items.",
+  "trivia_pt": "Twinkle Tale foi o último projeto da ZAP Corporation e o único jogo lançado pela Wonder Amusement Studio, tornando o cartucho japonês original caríssimo entre colecionadores.",
+  "x_to_y": [
+    {
+      "game": "Elemental Master",
+      "reason_en": "Another dark-fantasy Mega Drive overhead shooter packing soaring magic blasts and a killer synth score.",
+      "reason_pt": "Outro shooter de fantasia visto de cima no Mega Drive com magias poderosas e trilha synth marcante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pocky & Rocky",
+      "reason_en": "Shares cute, colorful overhead run-and-gun action rooted in Japanese fantasy folklore.",
+      "reason_pt": "Compartilha a ação colorida vista de cima com ritmo fluido e charme de fantasia oriental.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Twinkle Tale",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

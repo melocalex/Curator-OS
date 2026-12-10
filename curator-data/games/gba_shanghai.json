@@ -1,0 +1,36 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Puzzle / Board",
+  "hook_en": "Clear layered dragon stacks of Mahjong tiles in this serene, timeless GBA edition of the puzzle classic Shanghai!",
+  "hook_pt": "Limpe pilhas em camadas de peças de Mahjong nesta edição serena e atemporal do clássico Shanghai no GBA!",
+  "id": "gba_shanghai",
+  "player_en": "Handheld puzzle fans value its crisp tile legibility, relaxing pace, and addictive solitaire layouts tailored for quick portable sessions.",
+  "player_pt": "Fãs de quebra-cabeça portátil elogiam a nitidez das peças, o ritmo relaxante e os tabuleiros viciantes ideais para partidas rápidas.",
+  "pub": "Sunsoft",
+  "reception_en": "While Activision's 1986 original became a computer gaming phenomenon, Sunsoft's GBA adaptation remained a quiet, dependable Japan-focused puzzle release.",
+  "reception_pt": "Enquanto o original de 1986 da Activision se tornou um fenômeno nos computadores, a edição da Sunsoft no GBA seguiu como um lançamento discreto e confiável no Japão.",
+  "sources": "Wikipedia (Shanghai (video game))",
+  "story_en": "Originally programmed by Brodie Lockard and published by Activision in 1986, Shanghai popularized Mahjong solitaire worldwide—challenging players to match and remove identical exposed tiles from layered formations. Sunsoft later handled arcade and Japanese console conversions, bringing the timeless tile-matching formula to the Game Boy Advance as Shanghai Advance in 2001.",
+  "story_pt": "Programado originalmente por Brodie Lockard e publicado pela Activision em 1986, Shanghai popularizou o Mahjong solitário no mundo todo ao desafiar o jogador a combinar pares de peças livres em pilhas em camadas. A Sunsoft cuidou das versões arcade e japonesas, levando a fórmula atemporal ao Game Boy Advance em 2001 com Shanghai Advance.",
+  "trivia_en": "Sunsoft licensed Shanghai from Activision in the late 1980s and turned it into a mainstay across Japanese arcades and handhelds for decades.",
+  "trivia_pt": "A Sunsoft licenciou Shanghai da Activision no fim dos anos 1980 e transformou o jogo em presença constante nos fliperamas e portáteis japoneses por décadas.",
+  "x_to_y": [
+    {
+      "game": "Shanghai Mahjong",
+      "reason_en": "An alternate catalog entry covering the same classic Mahjong solitaire experience on GBA.",
+      "reason_pt": "Outro registro de catálogo cobrindo a mesma experiência clássica de Mahjong solitário no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Zooo: Action Puzzle Game",
+      "reason_en": "Another brisk, highly readable GBA tile-matching game perfect for quick sessions.",
+      "reason_pt": "Outro jogo rápido e muito legível de combinar peças no GBA, perfeito para sessões curtas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Shanghai",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

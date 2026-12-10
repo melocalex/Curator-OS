@@ -1,0 +1,43 @@
+{
+  "dev": "Jaleco",
+  "genre": "Sports",
+  "hook_en": "Drop the puck and slam opponents into the boards in Jaleco's brisk, arcade-flavored 16-bit ice hockey showdown.",
+  "hook_pt": "Dê a saída no disco e jogue os rivais contra a borda do rinque nesta disputa ágil de hóquei no gelo 16-bit da Jaleco.",
+  "id": "snes_usa_ice_hockey",
+  "player_en": "Retro hockey fans enjoy its straightforward vertical-rink controls, hard body checks, and quick pick-up-and-play tournament sessions.",
+  "player_pt": "Fãs retrô de hóquei gostam dos controles diretos na câmera vertical, dos trancos pesados e da facilidade para começar torneios rápidos.",
+  "pub": "Jaleco",
+  "reception_en": "Contemporary coverage treated it as a serviceable arcade-style hockey option on SNES, overshadowed by EA's dominant NHL Hockey series.",
+  "reception_pt": "A cobertura da época o tratou como uma opção competente de hóquei arcade no SNES, ainda que ofuscada pelo domínio da série NHL da EA.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Published by Jaleco in 1993, USA Ice Hockey delivers classic vertical-scrolling 16-bit rink action geared toward fast arcade pacing rather than simulation menus. Players take charge of national and club rosters, skating up the ice to fire slapshots, execute bone-rattling body checks, and brawl for loose pucks. Simple pass-and-shoot controls keep exhibition matches and championship brackets lively for solo or multiplayer play.",
+  "story_pt": "Publicado pela Jaleco em 1993, USA Ice Hockey oferece partidas clássicas de hóquei em câmera vertical, priorizando o ritmo ágil de fliperama em vez de menus extensos de simulação. O jogador assume seleções e equipes deslizando pelo gelo para disparar tacadas fortes, aplicar encontrões duros e disputar cada rebote. Os comandos simples mantêm amistosos e campeonatos dinâmicos tanto sozinho quanto contra amigos.",
+  "trivia_en": "Jaleco's 16-bit hockey engine circulated under multiple regional identities, appearing in Japan under the USA Ice Hockey banner while Western fans largely knew Jaleco's SNES hockey via Pro Sport Hockey.",
+  "trivia_pt": "O motor de hóquei 16-bit da Jaleco circulou com nomes regionais distintos, usando o título USA Ice Hockey no mercado japonês enquanto no Ocidente a empresa apostou em Pro Sport Hockey.",
+  "x_to_y": [
+    {
+      "game": "NHL '94",
+      "reason_en": "The universally acclaimed 16-bit hockey landmark with crisp one-timers and fluid skating.",
+      "reason_pt": "O marco absoluto do hóquei 16-bit com passes de primeira precisos e patinação fluida.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hit the Ice",
+      "reason_en": "Pure over-the-top arcade hockey brawling ported to the SNES.",
+      "reason_pt": "Hóquei puramente arcade com pancadaria exagerada no gelo para o SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wayne Gretzky and the NHLPA All-Stars",
+      "reason_en": "Fast-paced SNES hockey packing real player rosters and on-ice fights.",
+      "reason_pt": "Hóquei veloz do SNES com elenco real da NHLPA e brigas no gelo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "USA Ice Hockey",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew / Compilation Variant",
+  "genre": "Adventure / Compilation",
+  "hook_en": "Uncover an obscure Genesis ROM-archive oddity cataloged as Adventure Experience in 16-bit preservation sets.",
+  "hook_pt": "Descubra uma raridade obscura dos arquivos de Mega Drive catalogada como Adventure Experience em acervos de 16 bits.",
+  "id": "sega_adventure_experience",
+  "player_en": "ROM preservationists and Mega Drive completionists inspect entries like Adventure Experience mainly to catalog bootleg, demo, or prototype variants.",
+  "player_pt": "Preservacionistas de ROMs e colecionadores completistas do Mega Drive analisam entradas como Adventure Experience para catalogar variantes homebrew, demos ou protótipos.",
+  "pub": "Homebrew / Unlicensed Distribution",
+  "reception_en": "Not a mainstream commercial Genesis release; documented solely within preservation catalogs and community-assembled 16-bit ROM sets.",
+  "reception_pt": "Não foi um lançamento comercial oficial do Mega Drive, sendo documentado apenas em catálogos de preservação e pacotes comunitários de ROMs de 16 bits.",
+  "sources": "Mega Drive / Genesis ROM catalog archives",
+  "story_en": "Adventure Experience surfaces in Sega Mega Drive archive listings as a non-standard, unlicensed, or homebrew-labeled ROM entry rather than an officially licensed cartridge. Its presence highlights how third-party dumps, fan experiments, and regional compilations mixed into digital 16-bit libraries.",
+  "story_pt": "Adventure Experience surge em listagens de acervo do Sega Mega Drive como uma entrada não licenciada, homebrew ou de compilação alternativa, e não como um cartucho comercial oficial. Sua presença mostra como experimentos de fãs, dumps alternativos e coletâneas regionais se misturaram às bibliotecas digitais de 16 bits.",
+  "trivia_en": "Many curiously titled Mega Drive entries without developer credits trace back to 1990s Asian multicarts, demo disks, or early fan-made ROM hacks.",
+  "trivia_pt": "Várias entradas de Mega Drive com títulos curiosos e sem créditos oficiais remontam a multicarts asiáticos dos anos 1990, discos demo ou primeiras hacks feitas por fãs.",
+  "x_to_y": [
+    {
+      "game": "Action 52 (Mega Drive / Genesis)",
+      "reason_en": "The most famous unlicensed 16-bit cartridge compilation of curious original mini-games.",
+      "reason_pt": "O multicart não licenciado mais famoso dos 16 bits repleto de minijogos curiosos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Adventure World 4 (Mega Drive / Genesis)",
+      "reason_en": "Another mysterious unlicensed entry lurking inside Mega Drive ROM preservation sets.",
+      "reason_pt": "Outra entrada misteriosa não licenciada encontrada nos acervos de preservação de Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Adventure experience",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

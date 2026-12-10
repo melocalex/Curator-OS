@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An undocumented GBA catalog entry with a sci-fi sounding name and no verified release history.",
+  "hook_pt": "Um registro não documentado do catálogo de GBA com nome de ficção científica e sem histórico oficial de lançamento.",
+  "id": "gba_raytheon",
+  "player_en": "Appears only as an unverified entry in broad ROM directories, with no active community guides or gameplay documentation.",
+  "player_pt": "Aparece apenas como registro não verificado em diretórios amplos de ROMs, sem guias da comunidade nem documentação de gameplay.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reviews or historical release records exist for this title.",
+  "reception_pt": "Não existem análises críticas verificadas nem registros históricos de lançamento para este título.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Listed simply as Raytheon with no confirmed developer, publisher, or release year, this GBA catalog entry has no verified commercial release record. In retro archives, lone entries like this typically originate from misnamed dumps, homebrew demos, or untranslated catalog glitches.",
+  "story_pt": "Listado apenas como Raytheon sem desenvolvedora, publicadora ou ano confirmados, este item do catálogo de GBA não possui registro comercial verificado. Em arquivos retrô, entradas isoladas assim costumam surgir de dumps com nomes trocados, demos homebrew ou falhas de catalogação.",
+  "trivia_en": "Raytheon is famously the name of a real-world aerospace and defense contractor, making its appearance as a lone GBA ROM listing extra puzzling.",
+  "trivia_pt": "Raytheon é o nome conhecido de uma empresa aeroespacial real, tornando sua presença isolada em uma lista de ROMs de GBA ainda mais enigmática.",
+  "x_to_y": [
+    {
+      "game": "R-Type III: The Third Lightning (GBA)",
+      "reason_en": "If you came looking for intense sci-fi shooter action on GBA.",
+      "reason_pt": "Se você buscava ação intensa de nave e ficção científica no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Iridion 3D (GBA)",
+      "reason_en": "Showcases flashy early-GBA sci-fi rail shooting.",
+      "reason_pt": "Exibe ação espacial arrojada dos primeiros tempos do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Raytheon",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

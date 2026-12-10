@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Misc",
+  "hook_en": "The second numbered Parame ROM Cassette entry, preserved in SNES archival databases despite scarce public credits.",
+  "hook_pt": "O segundo volume numerado de Parame ROM Cassette, preservado em bases arquivísticas do SNES apesar dos créditos públicos escassos.",
+  "id": "snes_parame_rom_cassette_vol_2",
+  "player_en": "Known primarily to ROM-preservation researchers tracking unlisted or non-retail Super Famicom cartridges across Volumes 1–4.",
+  "player_pt": "Conhecido principalmente por pesquisadores de preservação que acompanham cartuchos não comerciais ou pouco documentados do Super Famicom entre os volumes 1 e 4.",
+  "pub": "Unknown",
+  "reception_en": "Lacks contemporary press coverage or player reviews, functioning chiefly as an archival reference entry.",
+  "reception_pt": "Carece de cobertura da imprensa da época ou análises de jogadores, figurando sobretudo como registro arquivístico.",
+  "sources": "Libretro DB / Retro Preservation Catalogs",
+  "story_en": "Listed immediately after Volume 1 in Super Famicom preservation databases, Parame ROM Cassette Vol. 2 is part of a four-volume Japanese ROM series with minimal verified public metadata. Because standard reference encyclopedias and commercial release logs omit its production credits and release year, curators flag its origin as unverified. Preserving all four volumes side by side helps archivists verify checksums and catalog completeness.",
+  "story_pt": "Listado logo após o Volume 1 em bases de preservação do Super Famicom, Parame ROM Cassette Vol. 2 integra uma série japonesa de quatro volumes com metadados públicos mínimos. Como enciclopédias e registros comerciais não trazem seus créditos de produção nem ano de lançamento, curadores mantêm a origem sem especulação. Preservar os quatro volumes lado a lado ajuda arquivistas a conferir somas de verificação e completude do acervo.",
+  "trivia_en": "All four Parame ROM Cassette volumes appear together in preservation indexes without verified developer or publisher tags.",
+  "trivia_pt": "Todos os quatro volumes de Parame ROM Cassette aparecem juntos nos índices de preservação sem identificação verificada de estúdio ou publicadora.",
+  "x_to_y": [
+    {
+      "game": "Parame ROM Cassette Vol. 1",
+      "reason_en": "Preceding numbered volume in the same undocumented Super Famicom ROM set.",
+      "reason_pt": "Volume anterior na mesma coleção pouco documentada de ROMs do Super Famicom.",
+      "type": "series"
+    },
+    {
+      "game": "Parame ROM Cassette Vol. 3",
+      "reason_en": "Subsequent numbered volume preserved in the exact same archival group.",
+      "reason_pt": "Volume subsequente preservado no mesmo grupo arquivístico.",
+      "type": "series"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Parame ROM Cassette Vol. 2",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

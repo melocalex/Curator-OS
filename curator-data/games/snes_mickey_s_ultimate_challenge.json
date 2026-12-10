@@ -1,0 +1,42 @@
+{
+  "dev": "Master Designer Software",
+  "genre": "Strategy",
+  "hook_en": "Help Mickey or Minnie crack five logic-bending castle puzzles to awaken a snoozing giant in Beanwick.",
+  "hook_pt": "Ajude Mickey ou Minnie a decifrar cinco quebra-cabeças de lógica no castelo para acordar um gigante dorminhoco em Beanwick.",
+  "id": "snes_mickey_s_ultimate_challenge",
+  "player_en": "Players fond of cozy 90s brainteasers appreciate its approachable Mastermind-style deduction, sliding tiles, and memory games with adjustable difficulty.",
+  "player_pt": "Quem gosta de desafios leves de raciocínio dos anos 90 aprecia as deduções estilo Mastermind, peças deslizantes e jogos da memória com dificuldade ajustável.",
+  "pub": "HiTech Software",
+  "reception_en": "Critics viewed Mickey's Ultimate Challenge as a pleasant, if modest, puzzle collection geared toward younger Disney fans, praising its gentle logic games while noting limited longevity for adults.",
+  "reception_pt": "A crítica considerou Mickey's Ultimate Challenge uma coletânea simpática, porém modesta, voltada ao público jovem da Disney, elogiando os enigmas acessíveis e notando pouca longevidade para adultos.",
+  "sources": "Libretro DB · Wikipedia (Mickey's Ultimate Challenge)",
+  "story_en": "Developed by Designer Software and published by Hi Tech Expressions in 1994, Mickey's Ultimate Challenge sends Mickey or Minnie Mouse across five towers of a royal castle. Each tower houses a classic logic or memory puzzle overseen by Donald, Goofy, Daisy, Huey, Dewey, Louie, or Horace Horsecollar.",
+  "story_pt": "Desenvolvido pela Designer Software e publicado pela Hi Tech Expressions em 1994, Mickey's Ultimate Challenge envia Mickey ou Minnie por cinco torres de um castelo real. Cada torre traz um desafio clássico de lógica ou memória comandado por Donald, Pateta, Margarida, Huguinho, Zezinho, Luisinho ou Horácio.",
+  "trivia_en": "While the SNES version launched in 1994, Tec Toy's 1998 Brazilian Master System port famously became the final officially licensed game released for Sega's 8-bit console.",
+  "trivia_pt": "Enquanto a versão de SNES saiu em 1994, a edição brasileira de Master System lançada pela Tec Toy em 1998 ficou famosa por ser o último jogo oficial do console 8 bits da Sega.",
+  "x_to_y": [
+    {
+      "game": "Mickey's Playtown Adventure - A Day of Discovery!",
+      "reason_en": "Shares Hi Tech's young-audience Disney design philosophy on the SNES.",
+      "reason_pt": "Compartilha a filosofia Disney da Hi Tech para o público jovem no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pac-Attack",
+      "reason_en": "Turns a classic arcade icon into a brisk 16-bit puzzle challenge.",
+      "reason_pt": "Transforma outro ícone clássico em um desafio ágil de quebra-cabeça nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris & Dr. Mario",
+      "reason_en": "Delivers enduring 16-bit puzzle replayability for all ages.",
+      "reason_pt": "Entrega rejogabilidade duradoura de quebra-cabeça nos 16 bits para todas as idades.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mickey's Ultimate Challenge",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

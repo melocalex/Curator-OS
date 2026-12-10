@@ -1,0 +1,36 @@
+{
+  "dev": "Micronet",
+  "genre": "Strategy",
+  "hook_en": "Expand Caesar's empire across land and sea in Micronet's larger real-time strategy sequel.",
+  "hook_pt": "Expanda o império de César por terra e mar nesta sequência ampliada de estratégia em tempo real.",
+  "id": "sega_warrior_of_rome_ii",
+  "player_en": "Hardcore console tacticians praise the added naval battles and wider campaign map over the 1991 original.",
+  "player_pt": "Estrategistas de console elogiam a inclusão de batalhas navais e o mapa de campanha maior em relação ao original de 1991.",
+  "pub": "Micronet",
+  "reception_en": "Viewed as a meaningful step up in scope from the first Warrior of Rome, though its slow interface kept it niche among Genesis players.",
+  "reception_pt": "Visto como um avanço importante em escala em relação ao primeiro Warrior of Rome, embora sua interface lenta o tenha mantido restrito a um público de nicho.",
+  "sources": "Libretro DB · Wikipedia (Warrior of Rome II)",
+  "story_en": "Published in 1992 by Micronet as Caesar no Yabou II in Japan and Warrior of Rome II in the West, this sequel expands the Genesis real-time strategy formula. Players guide Julius Caesar across broader Mediterranean maps, coordinating land armies alongside newly introduced naval engagements and siege maneuvers.",
+  "story_pt": "Publicado em 1992 pela Micronet como Caesar no Yabou II no Japão e Warrior of Rome II no Ocidente, esta sequência amplia a fórmula de estratégia em tempo real no Mega Drive. Você guia Júlio César por mapas mediterrâneos maiores, coordenando exércitos terrestres, batalhas navais inéditas e cercos.",
+  "trivia_en": "Unlike the first entry, Warrior of Rome II wove together an overworld campaign layer with naval skirmishes to deepen strategic planning.",
+  "trivia_pt": "Ao contrário do primeiro jogo, Warrior of Rome II integrou uma camada de campanha estratégica com escaramuças navais para aprofundar o planejamento.",
+  "x_to_y": [
+    {
+      "game": "Warrior of Rome",
+      "reason_en": "The 1991 original introducing Micronet's real-time Roman tactics.",
+      "reason_pt": "O original de 1991 que apresentou a estratégia romana em tempo real da Micronet.",
+      "type": "series"
+    },
+    {
+      "game": "Centurion: Defender of Rome",
+      "reason_en": "Classic blend of Roman turn-based conquest and real-time battles on Genesis.",
+      "reason_pt": "Clássica mistura de conquista romana por turnos e batalhas em tempo real no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Warrior of Rome II",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

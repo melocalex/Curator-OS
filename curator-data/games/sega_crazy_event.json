@@ -1,0 +1,36 @@
+{
+  "dev": "Unlicensed / Unknown",
+  "genre": "Unlicensed / Unknown",
+  "hook_en": "A little-documented unofficial Mega Drive title preserved mostly as an entry in retro ROM catalogs.",
+  "hook_pt": "Um título não oficial pouco documentado de Mega Drive preservado principalmente em catálogos de ROMs retrô.",
+  "id": "sega_crazy_event",
+  "player_en": "Encountered almost exclusively by archivists researching obscure aftermarket and unlicensed 16-bit dumps.",
+  "player_pt": "Encontrado quase exclusivamente por arquivistas que pesquisam despejos obscuros e cartuchos não licenciados de 16 bits.",
+  "pub": "Unlicensed",
+  "reception_en": "No contemporary critical coverage exists, as it circulated outside official Sega licensing channels.",
+  "reception_pt": "Não há registros na crítica da época, já que circulou fora dos canais oficiais de licenciamento da Sega.",
+  "sources": "Retro catalog records",
+  "story_en": "Crazy event appears in Mega Drive preservation databases as an obscure, unlicensed cartridge or compilation entry with sparse historical documentation. Unlike licensed 16-bit releases, its original developer and exact release window remain unverified in public English-language records.",
+  "story_pt": "Crazy event consta em bancos de preservação do Mega Drive como um título ou registro não licenciado obscuro e com escassa documentação histórica. Ao contrário dos lançamentos licenciados, seu estúdio original e data exata seguem sem confirmação em registros públicos.",
+  "trivia_en": "Preservation projects keep placeholder entries like this cataloged so obscure regional or pirated dumps are not lost to bit rot.",
+  "trivia_pt": "Projetos de preservação mantêm registros como este catalogados para evitar que cartuchos regionais ou paralelos obscuros desapareçam com o tempo.",
+  "x_to_y": [
+    {
+      "game": "Action 52 (Sega Genesis)",
+      "reason_en": "A notorious unlicensed Mega Drive cartridge similarly studied by retro preservationists.",
+      "reason_pt": "Um notório cartucho não licenciado de Mega Drive também estudado por preservadores retrô.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bubble and Squeak",
+      "reason_en": "Offers a documented, quirky licensed Sega Mega Drive experience if you want polished curiosity.",
+      "reason_pt": "Oferece uma curiosidade oficial e polida do Mega Drive para quem busca algo fora do comum.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Crazy event",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

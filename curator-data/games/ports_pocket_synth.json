@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Turn your retro handheld into a pocket synthesizer for sketching chiptune beats and electronic loops anywhere.",
+  "hook_pt": "Transforme seu portátil retrô em um sintetizador de bolso para compor batidas chiptune e loops eletrônicos em qualquer lugar.",
+  "id": "ports_pocket_synth",
+  "player_en": "Chiptune hobbyists and handheld tinkerers love loading Pocket Synth to jam out quick synth riffs right on a D-pad and face buttons.",
+  "player_pt": "Entusiastas de chiptune e portáteis adoram abrir o Pocket Synth para improvisar riffs eletrônicos direto no direcional e nos botões do aparelho.",
+  "pub": "Homebrew Port",
+  "reception_en": "Appreciated inside retro homebrew scenes less as a traditional game and more as a creative music toy showcasing handheld audio synthesis.",
+  "reception_pt": "Apreciado na cena homebrew retrô menos como um jogo tradicional e mais como um brinquedo musical criativo que mostra o poder de síntese sonora dos portáteis.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "Pocket Synth is a compact homebrew music application found in retro handheld port libraries. Built to generate waveforms, percussion, and sequenced patterns directly on portable hardware, it lets curious players turn a gaming device into a mini sound studio.",
+  "story_pt": "Pocket Synth é um aplicativo musical homebrew compacto presente em bibliotecas de portes para portáteis retrô. Feito para gerar formas de onda, percussão e padrões sequenciados direto no hardware portátil, permite transformar o videogame em um miniestúdio sonoro.",
+  "trivia_en": "Homebrew audio apps like Pocket Synth carry forward the legacy of Game Boy trackers like LSDj, letting handhelds double as live chiptune instruments.",
+  "trivia_pt": "Aplicativos musicais homebrew como Pocket Synth seguem o legado dos trackers de Game Boy como o LSDj, fazendo o portátil atuar como instrumento musical ao vivo.",
+  "x_to_y": [
+    {
+      "game": "ClassiCube",
+      "reason_en": "Another creative sandbox tool brought to retro handhelds by the homebrew port community.",
+      "reason_pt": "Outra ferramenta criativa de sandbox levada aos portáteis retrô pela comunidade de portes homebrew.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "2048",
+      "reason_en": "Clean, minimalist non-arcade software favorite for relaxed sessions on pocket devices.",
+      "reason_pt": "Software minimalista e limpo favorito para sessões relaxadas em aparelhos de bolso.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Pocket Synth",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

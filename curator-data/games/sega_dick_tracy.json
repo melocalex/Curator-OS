@@ -1,0 +1,36 @@
+{
+  "dev": "Sega Technical Institute",
+  "genre": "Action",
+  "hook_en": "Clean up mob-ridden 1930s streets with pistol and Tommy gun in Sega's stylish comic-strip shooter.",
+  "hook_pt": "Limpe as ruas tomadas pela máfia dos anos 30 com pistola e metralhadora neste elegante jogo de ação da Sega.",
+  "id": "sega_dick_tracy",
+  "player_en": "Players love the dual-plane shooting mechanic—blasting thugs in the foreground and Tommy-gunning silhouettes in the background.",
+  "player_pt": "Jogadores adoram a mecânica em dois planos — atirando em capangas na frente e fuzilando silhuetas com a metralhadora ao fundo.",
+  "pub": "Sega",
+  "reception_en": "Praised at launch as one of the sharpest movie tie-ins of 1990, standing out for its crisp noir visuals and arcade-like action.",
+  "reception_pt": "Elogiado no lançamento como uma das melhores adaptações de cinema de 1990, destacando-se pelo visual noir caprichado e ação estilo arcade.",
+  "sources": "Libretro DB · Wikipedia (Dick Tracy (video game))",
+  "story_en": "Created by Sega Technical Institute for the Sega Genesis in 1990, Dick Tracy tied into Warren Beatty's brightly stylized detective film. Walking left-to-right down city avenues, Tracy exchanges pistol shots with street thugs while aiming a submachine gun into background windows, rooftops, and getaway cars.",
+  "story_pt": "Criado pelo Sega Technical Institute para o Mega Drive em 1990, Dick Tracy acompanhou o lançamento do filme policial estrelado por Warren Beatty. Caminhando pelas avenidas, Tracy troca tiros de pistola na rua enquanto mira sua submetralhadora contra janelas, telhados e carros em fuga no plano de fundo.",
+  "trivia_en": "Dick Tracy was the very first game released by Sega Technical Institute, the U.S.-Japan studio co-founded by Mark Cerny that would later co-develop Sonic the Hedgehog 2.",
+  "trivia_pt": "Dick Tracy foi o primeiro jogo lançado pelo Sega Technical Institute, estúdio cofundado por Mark Cerny que mais tarde ajudaria a desenvolver Sonic the Hedgehog 2.",
+  "x_to_y": [
+    {
+      "game": "Shinobi III: Return of the Ninja Master",
+      "reason_en": "Delivers crisp 2D Sega action with razor-sharp controls if you want top-tier Genesis pacing.",
+      "reason_pt": "Entrega ação 2D cirúrgica da Sega com controles impecáveis no mesmo console.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rolling Thunder 2",
+      "reason_en": "Another sleek spy-and-crime-fighting side-scroller rich in retro gunplay on the Mega Drive.",
+      "reason_pt": "Outro side-scroller elegante de espionagem e tiroteio repleto de estilo retrô no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Dick Tracy",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

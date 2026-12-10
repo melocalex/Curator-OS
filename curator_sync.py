@@ -1149,6 +1149,10 @@ def clean_display_title(raw_stem: str) -> tuple[str, bool, str]:
     ed_label = "Português (Brasil)" if is_ptbr else (", ".join(ed_parts[:2]) or "Original")
 
     t = raw_stem
+    # Strip junk ROM-pack leading index prefixes like "001 - ", "042. ", "0003_"
+    # while ALWAYS preserving genuine numbered titles (007, 1942, 2020, 3 Ninjas, 90 Minutes...)
+    if not re.match(r"^(?:007|19\d\d|20\d\d)\b", t):
+        t = re.sub(r"^(?:0\d{1,3}|\d{1,4})\s*(?:[-._]\s+|\.\s+)", "", t).strip()
     while True:
         nt = re.sub(r"\s*(\([^)]*\)|\[[^\]]*\])\s*$", "", t).strip()
         if nt == t:
@@ -1336,6 +1340,117 @@ def main() -> None:
                 "player_pt": PLAYER_PERSPECTIVES.get(c["id"], ("", ""))[1],
             }
             missing_added += 1
+
+    # 2a. Merge Multi-Source Harvest (`multi_source_harvest.json`: Libretro DB + Wikipedia EN/PT)
+    #     AND Small-LLM Standardized Dossiers (`standardized_games.json`: dev facts, fun facts,
+    #     scores, community & X-to-Y) — NEVER overwrites our 50 hand-curated museum entries!
+    repo_data_dir = Path(__file__).resolve().parent / "curator-data"
+    import json as _json
+    # First: raw multi-source harvest (gives real dev/pub/year/genre/players/intro across ~2,000+ games!)
+    harvest_path = repo_data_dir / "multi_source_harvest.json"
+    if harvest_path.exists():
+        try:
+            hdata = _json.loads(harvest_path.read_text("utf-8"))
+            h_cnt = 0
+            for gid, meta in hdata.items():
+                target = games.get(gid)
+                if not target or not isinstance(meta, dict):
+                    continue
+                filled = False
+                for field in ("dev", "pub", "year", "genre", "players", "sources"):
+                    if meta.get(field) and not target.get(field):
+                        target[field] = str(meta[field])
+                        filled = True
+                ext_en = meta.get("extract_en", "")
+                ext_pt = meta.get("extract_pt", "")
+                if ext_en and not target.get("hook_en"):
+                    m_s = re.match(r"^(.+?[.!?])(?:\s|$)", ext_en)
+                    s1 = m_s.group(1) if m_s else ext_en
+                    target["hook_en"] = (s1[:187] + "...") if len(s1) > 190 else s1
+                    filled = True
+                if ext_en and not target.get("story_en"):
+                    target["story_en"] = ext_en[:540]
+                    filled = True
+                if ext_pt and not target.get("hook_pt"):
+                    m_s = re.match(r"^(.+?[.!?])(?:\s|$)", ext_pt)
+                    s1 = m_s.group(1) if m_s else ext_pt
+                    target["hook_pt"] = (s1[:187] + "...") if len(s1) > 190 else s1
+                    filled = True
+                if ext_pt and not target.get("story_pt"):
+                    target["story_pt"] = ext_pt[:540]
+                    filled = True
+                if filled:
+                    h_cnt += 1
+            print(f"  Merged Multi-Source Harvest (Libretro DB + Wiki EN/PT) into {h_cnt} games")
+        except Exception as e:
+            print(f"[warn] Could not merge multi_source_harvest.json: {e}")
+
+    # Second: Small-LLM Standardized entries (richer than raw harvest: dev facts, fun facts, score, community!)
+    std_path = repo_data_dir / "standardized_games.json"
+    if std_path.exists():
+        try:
+            sdata = _json.loads(std_path.read_text("utf-8"))
+            s_cnt = 0
+            for gid, meta in sdata.items():
+                target = games.get(gid)
+                if not target or not isinstance(meta, dict):
+                    continue
+                # Preserve hand-curated games unless field is empty; overwrite raw harvest with standardized LLM!
+                is_hand = any(c["id"] == gid for c in CURATED_GAMES)
+                mapping = {
+                    "dev": "dev", "pub": "pub", "year": "year", "genre": "genre",
+                    "players": "players", "release_date": "release_date",
+                    "hook_en": "hook_en", "hook_pt": "hook_pt",
+                    "dev_facts_en": "story_en", "dev_facts_pt": "story_pt",
+                    "fun_facts_en": "trivia_en", "fun_facts_pt": "trivia_pt",
+                    "score_en": "reception_en", "score_pt": "reception_pt",
+                    "community_en": "player_en", "community_pt": "player_pt",
+                    "sources": "sources",
+                }
+                for src_k, dst_k in mapping.items():
+                    val = meta.get(src_k)
+                    if val and (not is_hand or not target.get(dst_k)):
+                        target[dst_k] = str(val)
+                s_cnt += 1
+            print(f"  Merged Small-LLM Standardized dossiers into {s_cnt} games")
+        except Exception as e:
+            print(f"[warn] Could not merge standardized_games.json: {e}")
+
+    # Second-B: Per-game standardized JSON files (`curator-data/games/<game_id>.json` — 1 JSON per game!)
+    games_json_dir = repo_data_dir / "games"
+    if games_json_dir.is_dir():
+        g_cnt = 0
+        for jp in sorted(games_json_dir.glob("*.json")):
+            try:
+                meta = _json.loads(jp.read_text("utf-8"))
+                gid = meta.get("id") or jp.stem
+                target = games.get(gid)
+                if not target or not isinstance(meta, dict):
+                    continue
+                is_hand = any(c["id"] == gid for c in CURATED_GAMES)
+                mapping = {
+                    "dev": "dev", "pub": "pub", "year": "year", "genre": "genre",
+                    "players": "players", "release_date": "release_date",
+                    "hook_en": "hook_en", "hook_pt": "hook_pt",
+                    "story_en": "story_en", "story_pt": "story_pt",
+                    "dev_facts_en": "story_en", "dev_facts_pt": "story_pt",
+                    "trivia_en": "trivia_en", "trivia_pt": "trivia_pt",
+                    "fun_facts_en": "trivia_en", "fun_facts_pt": "trivia_pt",
+                    "reception_en": "reception_en", "reception_pt": "reception_pt",
+                    "score_en": "reception_en", "score_pt": "reception_pt",
+                    "player_en": "player_en", "player_pt": "player_pt",
+                    "community_en": "player_en", "community_pt": "player_pt",
+                    "sources": "sources",
+                }
+                for src_k, dst_k in mapping.items():
+                    val = meta.get(src_k)
+                    if val and (not is_hand or not target.get(dst_k)):
+                        target[dst_k] = str(val)
+                g_cnt += 1
+            except Exception:
+                continue
+        if g_cnt:
+            print(f"  Merged {g_cnt} per-game Gemini standardized JSONs from curator-data/games/")
 
     # 2b. Merge agent-editable sidecar `curator-data/custom_games.json` (history, reception, community, trivia!)
     custom_path = Path(__file__).resolve().parent / "curator-data" / "custom_games.json"

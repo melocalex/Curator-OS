@@ -1,0 +1,36 @@
+{
+  "dev": "Rare",
+  "genre": "Beat'em Up",
+  "hook_en": "Punch, smash, and speed-bike through Rare's dazzling yet notoriously brutal 16-bit brawler to save Zitz from the Dark Queen.",
+  "hook_pt": "Distribua socos gigantes e pilote speed-bikes nesta obra deslumbrante e implacável da Rare para salvar Zitz da Rainha Negra.",
+  "id": "snes_battletoads_in_battlemaniacs",
+  "player_en": "Loved for jaw-dropping 16-bit visuals and wacky Toad finishers, while infamous as one of the hardest games in the entire SNES library.",
+  "player_pt": "Adorado pelo visual 16-bit impressionante e golpes exagerados dos sapos, sendo famoso também como um dos jogos mais difíceis do SNES.",
+  "pub": "Tradewest",
+  "reception_en": "Praised in 1993 for vibrant Rare graphics, wild stage variety, and co-op chaos, though critics warned players about its punishing Turbo Tunnel-style spikes.",
+  "reception_pt": "Elogiado em 1993 pelos gráficos vibrantes da Rare, variedade de fases e caos cooperativo, com alertas da crítica sobre a dificuldade punitiva.",
+  "sources": "Libretro DB; Wikipedia (Battletoads in Battlemaniacs)",
+  "story_en": "Released by Rare and Tradewest in June 1993 as a 16-bit follow-up to the NES hit, Battletoads in Battlemaniacs puts Rash and Pimple on a mission to rescue Zitz and Psicone Industries' daughter Michiko from the Dark Queen. Across just six massive, razor-tough stages—including racing hover-bikes, riding giant snakes, and dodging buzzsaw rollers—the Toads deliver oversized cartoon punches.",
+  "story_pt": "Lançado pela Rare e Tradewest em junho de 1993 como sucessor 16-bit do sucesso de NES, Battletoads in Battlemaniacs coloca Rash e Pimple para resgatar Zitz e Michiko das garras da Rainha Negra. Em seis fases intensas — incluindo motos voadoras, cobras gigantes e rolos com serras — os sapos distribuem golpes cartunescos descomunais.",
+  "trivia_en": "After its SNES run, Battlemaniacs received an official 8-bit Master System port released exclusively in Brazil by Tectoy in 1996.",
+  "trivia_pt": "Após sua estreia no SNES, Battlemaniacs ganhou um port oficial para Master System lançado exclusivamente no Brasil pela Tectoy em 1996.",
+  "x_to_y": [
+    {
+      "game": "Battletoads-Double Dragon (SNES)",
+      "reason_en": "Rare's crossover brawler pairing the Battletoads with Billy and Jimmy Lee in a slightly fairer quest.",
+      "reason_pt": "O crossover da Rare unindo os Battletoads a Billy e Jimmy Lee em uma jornada um pouco mais acessível.",
+      "type": "series"
+    },
+    {
+      "game": "Battletoads (NES)",
+      "reason_en": "The legendary 8-bit original that forged the series' mix of brawling and brutal vehicle stages.",
+      "reason_pt": "O lendário original de 8 bits que consagrou a mistura de pancadaria e fases difíceis de veículos.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Battletoads in Battlemaniacs",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

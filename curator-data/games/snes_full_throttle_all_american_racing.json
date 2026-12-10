@@ -1,0 +1,43 @@
+{
+  "dev": "Gremlin Graphics Software",
+  "genre": "Racing",
+  "hook_en": "Tear across dirt tracks on dirt bikes and skim wild waves on jet skis in Gremlin's punchy split-screen racer.",
+  "hook_pt": "Rasgue pistas de terra em motos off-road e corte ondas radicais em jet skis nesta corrida dividida em tela dupla da Gremlin.",
+  "id": "snes_full_throttle_all_american_racing",
+  "player_en": "Racing fans enjoy switching between two-wheel motocross stunts and hydro-jet courses, especially in two-player split-screen.",
+  "player_pt": "Fãs de corrida curtem alternar entre motocross na terra e percursos aquáticos de jet ski, especialmente no modo para dois jogadores em tela dividida.",
+  "pub": "GameTek",
+  "reception_en": "Critics praised its vibrant pseudo-3D speed and dual-vehicle variety, though some found steering sensitive and visuals a step behind Gremlin's Top Gear series.",
+  "reception_pt": "A crítica elogiou a sensação de velocidade em pseudo-3D e a variedade entre os dois veículos, ainda que alguns achassem a direção sensível e os gráficos abaixo da série Top Gear da própria Gremlin.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Full Throttle: All-American Racing)",
+  "story_en": "Created by British racer specialists Gremlin Graphics and known in Japan as Full Power, Full Throttle: All-American Racing hit the SNES in 1994 with regional publishing by GameTek, Cybersoft, and Coconuts Japan. Players compete across U.S.-themed championships on both off-road motorcycles and jet skis, upgrading engines and tires between heats.",
+  "story_pt": "Criado pelos especialistas britânicos em corrida da Gremlin Graphics e conhecido no Japão como Full Power, Full Throttle: All-American Racing chegou ao SNES em 1994 por meio da GameTek, Cybersoft e Coconuts Japan. Os jogadores disputam campeonatos pelos EUA tanto em motos off-road quanto em jet skis, melhorando motores e pneus entre as baterias.",
+  "trivia_en": "Blaze Entertainment later included Full Throttle: All-American Racing in the Piko Interactive Collection 2 cartridge for Evercade in 2021.",
+  "trivia_pt": "A Blaze Entertainment incluiu Full Throttle: All-American Racing na coletânea Piko Interactive Collection 2 do portátil Evercade em 2021.",
+  "x_to_y": [
+    {
+      "game": "Top Gear 2",
+      "reason_en": "Gremlin Interactive's flagship SNES pseudo-3D racer with deeper upgrades and iconic chiptunes.",
+      "reason_pt": "O carro-chefe da Gremlin em corridas pseudo-3D no SNES, com mais upgrades e trilha sonora icônica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kawasaki Superbike Challenge",
+      "reason_en": "Another 16-bit two-wheel racer offering fast road turns and split-screen duels.",
+      "reason_pt": "Outra corrida de duas rodas nos 16 bits com curvas rápidas e duelos em tela dividida.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "GP-1",
+      "reason_en": "Genki's slick SNES Grand Prix motorcycle racer for pure asphalt precision.",
+      "reason_pt": "A corrida de motociclismo Grand Prix da Genki no SNES para quem prefere precisão no asfalto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Full Throttle - All-American Racing",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

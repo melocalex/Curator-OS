@@ -1,0 +1,36 @@
+{
+  "dev": "The Software Toolworks",
+  "genre": "Sports",
+  "hook_en": "Build custom plays, draft historic college squads, and chase the national crown across 16-bit Saturday turf.",
+  "hook_pt": "Monte jogadas personalizadas, escale elencos históricos e busque o título nacional nos gramados universitários de 16 bits.",
+  "id": "snes_ncaa_football",
+  "player_en": "Retro football fans revisit it for its generous playbook editor and nostalgic 1990s college rosters rather than smooth field animation.",
+  "player_pt": "Fãs de futebol americano retrô revisitam o jogo pelo editor generoso de jogadas e pelos elencos universitários nostálgicos dos anos 90, mais do que pela fluidez da animação.",
+  "pub": "Mindscape",
+  "reception_en": "Earned mixed-to-respectable marks in its era for strategic customization, though critics preferred the sharper pace of EA's rival 16-bit football games.",
+  "reception_pt": "Teve recepção mista a razoável na época pela personalização tática, embora críticos preferissem o ritmo mais ágil dos jogos de futebol americano da EA.",
+  "sources": "Libretro DB · Wikipedia (NCAA Football)",
+  "story_en": "Developed by The Software Toolworks and published by Mindscape in 1994, this SNES release brought licensed NCAA Division I-A football to the console ahead of EA's later dominance of the name. Players guide major college programs through regular seasons, bowl games, and historic bowl-team matchups. A standout feature lets coaches draw custom offensive and defensive formations before stepping onto the vertical field.",
+  "story_pt": "Desenvolvido pela The Software Toolworks e publicado pela Mindscape em 1994, este lançamento de SNES levou o futebol americano universitário licenciado ao console antes de a EA dominar o nome. Os jogadores comandam grandes universidades por temporadas regulares, jogos de bowl e confrontos históricos. Um destaque permite desenhar formações ofensivas e defensivas próprias antes de entrar no campo vertical.",
+  "trivia_en": "Despite sharing a title with EA's famous later series, Mindscape's 1994 SNES cartridge was an entirely separate game from a different publisher.",
+  "trivia_pt": "Apesar de dividir o nome com a famosa série posterior da EA, o cartucho de SNES de 1994 da Mindscape era um jogo totalmente independente de outra publicadora.",
+  "x_to_y": [
+    {
+      "game": "Madden NFL '94",
+      "reason_en": "Benchmark 16-bit gridiron pacing and accessible play-calling.",
+      "reason_pt": "Referência em ritmo de jogo e escolha acessível de jogadas nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Play Action Football",
+      "reason_en": "Another SNES title that includes college teams alongside pro play.",
+      "reason_pt": "Outro título de SNES que inclui times universitários além do modo profissional.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "NCAA Football",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

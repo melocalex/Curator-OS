@@ -1,0 +1,42 @@
+{
+  "dev": "The Bitmap Brothers / Probe Software",
+  "genre": "Run and Gun / Action",
+  "hook_en": "Six Victorian mercenaries battle a rogue Victorian computer in this gritty steampunk run-and-gun classic.",
+  "hook_pt": "Seis mercenários enfrentam uma máquina vitoriana fora de controle neste clássico de ação steampunk cheio de tiroteio.",
+  "id": "snes_the_chaos_engine",
+  "player_en": "Retro fans praise the atmospheric copper-toned visuals, distinct character stats, and tense co-op pathfinding through trap-filled levels.",
+  "player_pt": "Jogadores retrô elogiam o visual steampunk metálico, as habilidades distintas de cada mercenário e a cooperação tática pelas fases cheias de armadilhas.",
+  "pub": "Renegade Software / Malibu Interactive",
+  "reception_en": "Well regarded in Europe for bringing the Bitmap Brothers' signature Amiga aesthetic and two-player co-op action faithfully to the SNES.",
+  "reception_pt": "Bem recebido na Europa por levar ao SNES a estética marcante dos Bitmap Brothers no Amiga e a ação cooperativa para dois jogadores.",
+  "sources": "Historical archives · Libretro DB",
+  "story_en": "Originally created by British studio The Bitmap Brothers for the Amiga in 1993, The Chaos Engine was ported to the Super Nintendo by Probe Software and released in North America as Soldiers of Fortune. Set in an alternate Victorian England warped by a rogue invention, players choose two of six mercenaries—from the nimble Brigand to the heavy Navvie—to fight through four sprawling worlds. Its top-down perspective, upgradeable stats, and smart AI partner made it stand out among 16-bit action games.",
+  "story_pt": "Criado originalmente pelo estúdio britânico The Bitmap Brothers para o Amiga em 1993, The Chaos Engine ganhou versão para Super Nintendo pela Probe Software e saiu nos Estados Unidos como Soldiers of Fortune. Em uma Inglaterra vitoriana alternativa distorcida por uma invenção rebelde, você escolhe dois entre seis mercenários para cruzar quatro mundos cheios de segredos. A visão aérea, a evolução de atributos e o parceiro controlado por IA deram personalidade única ao título nos 16 bits.",
+  "trivia_en": "For the North American SNES release, Malibu Interactive retitled the game Soldiers of Fortune and replaced the Preacher character's religious collar and title with the \"Scientist.\"",
+  "trivia_pt": "Na edição norte-americana de SNES, o jogo mudou de nome para Soldiers of Fortune e o personagem Preacher teve sua batina e título alterados para \"Scientist\" por censura religiosa.",
+  "x_to_y": [
+    {
+      "game": "Smash T.V.",
+      "reason_en": "Fast-paced top-down twin-stick style arcade shooting with intense co-op chaos.",
+      "reason_pt": "Tiroteio frenético em visão aérea com ação cooperativa intensa do começo ao fim.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Shared top-down co-op exploration, quirky weapons, and level-by-level survival.",
+      "reason_pt": "Exploração cooperativa em visão de cima, armas curiosas e fases repletas de perigos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pocky & Rocky",
+      "reason_en": "Tight top-down two-player action where positioning and upgrades matter.",
+      "reason_pt": "Ação cooperativa em visão aérea onde posicionamento e melhorias fazem toda a diferença.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Chaos Engine",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

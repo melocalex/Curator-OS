@@ -1,0 +1,37 @@
+{
+  "dev": "Human Entertainment",
+  "genre": "Racing",
+  "hook_en": "Take the wheel of licensed 1992 Formula One machines in Human Entertainment's technical, tire-shredding SNES racer.",
+  "hook_pt": "Assuma o volante de carros oficiais da Fórmula 1 de 1992 neste simulador técnico e desafiador da Human Entertainment.",
+  "id": "snes_human_grand_prix",
+  "player_en": "Sim-racing fans respect its authentic 1992 F1 roster, pit-stop strategy, and deep car tuning, even if the behind-the-car visuals feel humble next to Mode 7 showcases.",
+  "player_pt": "Fãs de corrida técnica respeitam o elenco autêntico da F1 de 1992, as estratégias de pit stop e os ajustes de carro, mesmo com visuais mais simples que outros títulos em Mode 7.",
+  "pub": "Ubisoft (Western F1 Pole Position) / Human Entertainment (JP)",
+  "reception_en": "Reviewers appreciated its official Formula One licensing and simulation options, though some noted its sense of speed and graphics lagged behind Nigel Mansell's World Championship Racing.",
+  "reception_pt": "A crítica valorizou a licença oficial da Fórmula 1 e os ajustes mecânicos, mas apontou que a sensação de velocidade e os gráficos ficavam atrás de Nigel Mansell's World Championship Racing.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (F1 Pole Position (video game))",
+  "story_en": "Released in Japan in 1992 as Human Grand Prix—and localized internationally by Ubisoft as F1 Pole Position—this racer launched Human Entertainment's four-part Super Famicom Formula One series. Featuring licensed teams, drivers, and circuits from the 1992 season, it offered granular pre-race tuning for wings, gear ratios, and tires alongside weather conditions. It laid the groundwork for one of Japan's most dedicated 16-bit motorsport franchises.",
+  "story_pt": "Lançado no Japão em 1992 como Human Grand Prix — e distribuído no Ocidente pela Ubisoft como F1 Pole Position —, o título inaugurou a quadrilogia de Fórmula 1 da Human Entertainment no Super Famicom. Trazendo equipes, pilotos e pistas licenciadas da temporada de 1992, oferecia ajustes finos de aerofólio, câmbio e pneus, além de variações climáticas. O jogo estabeleceu a base de uma das séries de automobilismo mais dedicadas da era 16-bit.",
+  "trivia_en": "The Japanese release featured F1 legend Satoru Nakajima as an advisor, whereas the Western localization starred Nigel Mansell and Michael Schumacher era rosters under the F1 Pole Position banner.",
+  "trivia_pt": "A edição japonesa contava com a consultoria do veterano piloto Satoru Nakajima, enquanto no Ocidente o título recebeu o nome F1 Pole Position.",
+  "x_to_y": [
+    {
+      "game": "Human Grand Prix II",
+      "reason_en": "Follows immediately with the 1993 Formula One season and refined engine tuning.",
+      "reason_pt": "Dá sequência imediata com a temporada de 1993 da Fórmula 1 e ajustes aprimorados.",
+      "type": "series"
+    },
+    {
+      "game": "F1 ROC: Race of Champions",
+      "reason_en": "Offers another deep, tuning-heavy 16-bit SNES open-wheel racing challenge.",
+      "reason_pt": "Entrega outro desafio profundo de corrida de monopostos com foco em ajustes no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Human Grand Prix",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

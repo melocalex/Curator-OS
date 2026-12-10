@@ -1,0 +1,43 @@
+{
+  "dev": "Gray Matter",
+  "genre": "Action",
+  "hook_en": "Blast living amplifiers and killer donuts with sonic guitar riffs to rescue Garth in this wacky 1993 film tie-in.",
+  "hook_pt": "Exploda amplificadores vivos e rosquinhas assassinas com riffs de guitarra para salvar Garth nesta adaptação maluca de 1993.",
+  "id": "snes_wayne_s_world",
+  "player_en": "Cult movie fans chuckle at its absurd surreal enemies and digitized voice clips, though platformer purists find its jump physics awkward.",
+  "player_pt": "Fãs do filme cult riem dos inimigos surreais e das falas digitalizadas, ainda que puristas de plataforma achem a física dos pulos desajeitada.",
+  "pub": "THQ",
+  "reception_en": "Reviews praised the quirky humor and movie references, while criticizing stiff platforming, blind jumps, and punishing difficulty.",
+  "reception_pt": "As críticas elogiaram o humor excêntrico e as referências ao filme, mas criticaram a jogabilidade rígida, os saltos cegos e a dificuldade punitiva.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Wayne's World (video game))",
+  "story_en": "Developed by Gray Matter and published by THQ in 1993, the Super NES version of Wayne's World sends Mike Myers' cable-access rocker on a surreal quest to rescue Garth inside a giant video game machine. Armed with his beloved white Fender-style guitar, Wayne blasts sonic notes at walking saxophones, grumpy grandmas, and giant Stan Mikita donuts across bizarre stages. Sound effects and cheeky one-liners straight from the hit 1992 comedy punctuate the offbeat platforming.",
+  "story_pt": "Desenvolvido pela Gray Matter e publicado pela THQ em 1993, o Wayne's World de Super NES envia o roqueiro interpretado por Mike Myers em uma missão surreal para resgatar Garth de dentro de uma máquina gigante de videogame. Armado com sua guitarra branca, Wayne dispara acordes sônicos contra saxofones ambulantes, rosquinhas gigantes e chefes absurdos. Efeitos sonoros e bordões da comédia de 1992 pontuam as fases bizarras.",
+  "trivia_en": "The SNES and Genesis versions by Gray Matter are completely different games from the Radical Entertainment-developed NES and Game Boy editions, where both Wayne and Garth are playable.",
+  "trivia_pt": "As versões de SNES e Mega Drive da Gray Matter são jogos totalmente diferentes das edições de NES e Game Boy da Radical Entertainment, nas quais Wayne e Garth são jogáveis.",
+  "x_to_y": [
+    {
+      "game": "Bill & Ted's Excellent Game Boy Adventure",
+      "reason_en": "Another goofy early-90s slacker comedy turned into an eccentric portable adventure.",
+      "reason_pt": "Outra comédia irreverente do início dos anos 90 transformada em aventura excêntrica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Beavis and Butt-Head",
+      "reason_en": "Loud 16-bit music-comedy tie-in sharing offbeat MTV humor and quirky stage gags.",
+      "reason_pt": "Adaptação 16-bit de comédia musical cheia de humor escrachado e situações bizarras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "If you enjoy bizarre enemy designs and surreal slapstick humor paired with tighter SNES action.",
+      "reason_pt": "Ideal para quem curte inimigos bizarros e humor pastelão surreal com ação muito mais polida no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Wayne's World",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

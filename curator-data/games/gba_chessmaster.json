@@ -1,0 +1,36 @@
+{
+  "dev": "Risingsun / Ubisoft",
+  "genre": "Board",
+  "hook_en": "Sharpen your openings, solve tactical mates, and challenge tailored AI personalities in pocket-sized Chessmaster!",
+  "hook_pt": "Afie suas aberturas, resolva problemas táticos e desafie personalidades de IA no Chessmaster de bolso!",
+  "id": "gba_chessmaster",
+  "player_en": "Chess fans appreciate having an adjustable opponent ladder, clean 2D boards, and bite-sized puzzles right on a GBA cartridge.",
+  "player_pt": "Jogadores de xadrez valorizam a escada gradual de oponentes, os tabuleiros 2D limpos e os exercícios rápidos direto no cartucho de GBA.",
+  "pub": "Ubisoft",
+  "reception_en": "Well received as a smart, dependable handheld edition of the best-selling chess brand, offering solid tutorials and portable challenge.",
+  "reception_pt": "Bem recebido como uma edição portátil competente e confiável da famosa franquia de xadrez, com bons tutoriais e desafio na medida.",
+  "sources": "Libretro DB · Wikipedia (Chessmaster) · Wikipedia PT",
+  "story_en": "Published by Ubisoft in 2002, Chessmaster brings the long-running chess franchise—begun in 1986 with The Chessmaster 2000—to the Game Boy Advance. Designed for both newcomers and club players, it features clean top-down and angled boards, graded AI personalities, mate-in-N puzzles, and Link Cable play.",
+  "story_pt": "Publicado pela Ubisoft em 2002, Chessmaster leva ao GBA a longeva franquia iniciada em 1986 com The Chessmaster 2000. Pensado tanto para iniciantes quanto para jogadores experientes, traz tabuleiros claros, adversários de IA graduais, problemas de xeque-mate e partidas via cabo link.",
+  "trivia_en": "The Chessmaster franchise is the best-selling chess video game series in history, moving over five million copies worldwide.",
+  "trivia_pt": "A série Chessmaster é a franquia de jogos de xadrez mais vendida da história, somando mais de cinco milhões de cópias pelo mundo.",
+  "x_to_y": [
+    {
+      "game": "Hikaru no Go",
+      "reason_en": "An anime-driven GBA strategy board classic centered on mastering Go.",
+      "reason_pt": "Um clássico estratégico de tabuleiro no GBA movido pela paixão pelo Go.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Advance Wars",
+      "reason_en": "Scratches a similar turn-based tactical itch with armies instead of chess pieces.",
+      "reason_pt": "Atende ao mesmo gosto por tática em turnos, trocando peças de xadrez por exércitos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Chessmaster",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

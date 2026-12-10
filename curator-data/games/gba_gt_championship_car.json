@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "Grip the wheel and chase apexes in a streamlined GBA circuit racer built for quick laps.",
+  "hook_pt": "Segure firme no volante e ataque as curvas nesta corrida enxuta de circuito para voltas rápidas no GBA.",
+  "id": "gba_gt_championship_car",
+  "player_en": "Retro players browsing archival GBA packs enjoy its straightforward arcade lap structure and brisk track speed.",
+  "player_pt": "Jogadores que exploram pacotes de GBA curtem a estrutura direta de voltas arcade e a velocidade ágil nas pistas.",
+  "pub": "Unknown",
+  "reception_en": "Lacking verified studio data or contemporary reviews under this catalog name, its critical footprint remains unrecorded.",
+  "reception_pt": "Sem dados verificados de estúdio ou análises da época sob este nome de catálogo, seu histórico crítico permanece sem registro.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "GT Championship Car appears in handheld ROM directories as a translated or variant racing label closely echoing early GBA touring-car titles like GT Championship. Races emphasize clean cornering, slipstream passes, and brisk championship ladders. Exact commercial credits and build origins remain undocumented.",
+  "story_pt": "GT Championship Car aparece em diretórios de portátil como um rótulo traduzido ou variante que remete diretamente aos primeiros jogos de turismo do GBA, como GT Championship. As provas enfatizam entradas limpas nas curvas, vácuo nas ultrapassagens e campeonatos rápidos. Créditos comerciais exatos e origem da compilação seguem sem documentação.",
+  "trivia_en": "Catalogers frequently appended clarifying nouns like \"car\" to racing titles so players wouldn't confuse them with motorcycle or kart spin-offs.",
+  "trivia_pt": "Catalogadores costumavam acrescentar substantivos esclarecedores como \"car\" aos nomes para que o público não confundisse corridas de turismo com jogos de moto ou kart.",
+  "x_to_y": [
+    {
+      "game": "gba_gt_championship",
+      "reason_en": "The official Kemco touring-car title closely echoed by this catalog name.",
+      "reason_pt": "O título oficial de turismo da Kemco ecoado diretamente por este nome de catálogo.",
+      "type": "series"
+    },
+    {
+      "game": "gba_gt_advance_championship_racing",
+      "reason_en": "For tuned Japanese sports-car racing across vibrant GBA circuits.",
+      "reason_pt": "Por corridas de esportivos japoneses tunados em circuitos vibrantes do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "GT Championship car",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

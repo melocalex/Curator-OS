@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Educational",
+  "hook_en": "Team up with a diabetic superhero to battle sugary junk-food aliens and rescue Pineville's mayor in a landmark health game.",
+  "hook_pt": "Ajude um super-herói diabético a enfrentar alienígenas de açúcar e salvar o prefeito de Pineville neste marco dos jogos educativos.",
+  "id": "snes_captain_novolin",
+  "player_en": "Retro historians and collectors highlight it as an earnest, unforgettable artifact of early health-education gaming, even though its platforming feels stiff and awkward.",
+  "player_pt": "Historiadores e colecionadores destacam o título como um artefato sincero e inesquecível dos jogos educativos de saúde, apesar da jogabilidade rígida de plataforma.",
+  "pub": "Raya Systems",
+  "reception_en": "Mainstream gaming magazines rarely praised its clunky action, yet medical educators valued its accessible lessons on blood-glucose management for young patients.",
+  "reception_pt": "Revistas de games pouco se animaram com a ação travada, mas educadores médicos valorizaram a forma acessível de ensinar controle glicêmico a crianças.",
+  "sources": "Libretro DB · Wikipedia (Captain Novolin) · Wikipedia PT",
+  "story_en": "Developed by Sculptured Software and published by Raya Systems in 1992, Captain Novolin was sponsored by pharmaceutical company Novo Nordisk, maker of Novolin insulin. Players guide a superhero with Type 1 diabetes through four stages to save Pineville's mayor from alien junk-food leader Blubberman, balancing healthy meals, insulin timing, and blood-sugar quizzes between jumps.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Raya Systems em 1992, Captain Novolin foi patrocinado pela farmacêutica Novo Nordisk, fabricante da insulina Novolin. Você controla um super-herói com diabetes tipo 1 por quatro fases para salvar o prefeito do vilão Blubberman, equilibrando refeições saudáveis, doses de insulina e testes de glicemia.",
+  "trivia_en": "Because the mayor of Pineville also has Type 1 diabetes, the ticking clock on Captain Novolin's mission reflects the urgent 48-hour window before the captive mayor runs out of insulin.",
+  "trivia_pt": "Como o prefeito de Pineville também tem diabetes tipo 1, o relógio da missão representa a corrida contra o tempo antes que o estoque de insulina dele acabe.",
+  "x_to_y": [
+    {
+      "game": "Bronkie the Bronchiasaurus",
+      "reason_en": "Raya Systems' sibling SNES health-education platformer focused on managing childhood asthma.",
+      "reason_pt": "O título irmão da Raya Systems no SNES focado em ensinar cuidados contra a asma infantil.",
+      "type": "series"
+    },
+    {
+      "game": "Rex Ronan: Experimental Surgeon",
+      "reason_en": "Another earnest Raya Systems SNES edutainment cart tackling anti-smoking education inside a human body.",
+      "reason_pt": "Outro cartucho educativo da Raya Systems no SNES combatendo o tabagismo dentro do corpo humano.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Captain Novolin",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

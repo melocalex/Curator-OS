@@ -1,0 +1,36 @@
+{
+  "dev": "Tengen",
+  "genre": "Racing",
+  "hook_en": "Tackle vertical loops, drawbridges, and manual stick-shift physics in Tengen's ambitious polygon port of Atari's arcade stunt driver.",
+  "hook_pt": "Encare loopings verticais, pontes levadiças e câmbio manual no ambicioso porte em polígonos da Tengen para o clássico simulador de acrobacias da Atari.",
+  "id": "sega_hard_drivin",
+  "player_en": "Retro hardware buffs respect its sheer audacity in running untextured 3D polygons on stock Genesis hardware, despite its famously choppy framerate.",
+  "player_pt": "Curiosos de hardware respeitam a ousadia de rodar polígonos 3D no Mega Drive sem chips extras, apesar da taxa de quadros notoriamente baixa.",
+  "pub": "Atari / Tengen",
+  "reception_en": "Criticized upon release for sluggish single-digit framerates compared to the 1989 arcade machine, though recognized for its technical ambition.",
+  "reception_pt": "Criticado no lançamento pela fluidez bem abaixo do arcade de 1989, embora reconhecido pela ambição técnica em um console doméstico de 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Hard Drivin')",
+  "story_en": "Atari Games' 1989 arcade sensation Hard Drivin' wowed players with true 3D polygon stunt tracks and a force-feedback steering wheel. Tengen brought the experience to the Sega Genesis/Mega Drive in the early 1990s, cramming the loop-the-loops, speed tests, cockpit dashboard, and instant crash replays onto a standard 16-bit cartridge.",
+  "story_pt": "Sucesso dos fliperamas em 1989, Hard Drivin' impressionava com pistas acrobáticas em polígonos 3D reais e volante com retorno de força. A Tengen levou a experiência ao Mega Drive no início dos anos 90, comprimindo loopings, testes de velocidade, painel de cockpit e replays de acidentes em um cartucho padrão de 16 bits.",
+  "trivia_en": "The original arcade cabinet used dedicated DSP and 68010/34010 processors just to render 3D polygons smoothly—making the stock Motorola 68000 Genesis port a remarkable technical squeeze.",
+  "trivia_pt": "O gabinete de arcade original usava processadores dedicados só para renderizar os polígonos 3D com fluidez, o que torna a tentativa no Motorola 68000 padrão do Mega Drive uma façanha curiosa.",
+  "x_to_y": [
+    {
+      "game": "Race Drivin' (SNES)",
+      "reason_en": "The arcade sequel bringing expanded stunt courses to 16-bit consoles.",
+      "reason_pt": "A sequência arcade que levou ainda mais pistas acrobáticas aos 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Virtua Racing (Mega Drive)",
+      "reason_en": "Shows how Sega later solved 16-bit 3D racing using the custom SVP cartridge chip.",
+      "reason_pt": "Mostra como a Sega resolveu corridas 3D no Mega Drive usando o chip especial SVP no cartucho.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Hard Drivin'",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

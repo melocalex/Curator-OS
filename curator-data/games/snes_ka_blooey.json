@@ -1,0 +1,43 @@
+{
+  "dev": "Kemco",
+  "genre": "Puzzle",
+  "hook_en": "Defuse chain-reaction bombs across tricky isometric grids without blowing up the floor beneath your feet!",
+  "hook_pt": "Desarme bombas em reação em cadeia por tabuleiros isométricos traiçoeiros sem explodir o chão sob seus pés!",
+  "id": "snes_ka_blooey",
+  "player_en": "Puzzle enthusiasts respect its brain-teasing domino explosions and 130+ levels, though clunky directional movement on isometric tiles can test your patience.",
+  "player_pt": "Fãs de quebra-cabeça respeitam as explosões em efeito dominó e as mais de 130 fases, embora a movimentação em ângulo isométrico exija adaptação.",
+  "pub": "Kemco",
+  "reception_en": "Reviewers recognized Ka-blooey as an inventive, brain-bending port of the 1988 European computer puzzler Bombuzal, noting clever stage design held back slightly by diagonal controls.",
+  "reception_pt": "A crítica reconheceu Ka-blooey como um port criativo e desafiador do clássico europeu Bombuzal de 1988, destacando o desenho inteligente das fases apesar dos controles diagonais um pouco duros.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Bombuzal)",
+  "story_en": "Originally designed by Antony Crowther and David Bishop as Bombuzal for Amiga, Atari ST, and Commodore 64 in 1988, Kemco brought the game to the Super Nintendo in 1992 under the title Ka-blooey. Players guide a small robot across floating tile stages—sometimes with a switchable isometric or top-down view—to detonate every bomb while leaving one safe tile standing.",
+  "story_pt": "Criado originalmente por Antony Crowther e David Bishop como Bombuzal para computadores em 1988, o jogo chegou ao Super Nintendo pela Kemco em 1992 rebatizado como Ka-blooey. O jogador guia um pequeno robô por tabuleiros flutuantes — alternando entre visão isométrica e aérea — para detonar todas as bombas deixando ao menos um piso intacto.",
+  "trivia_en": "The game contains 130 puzzles, with several stages contributed by notable British game designers of the late 1980s.",
+  "trivia_pt": "O jogo conta com 130 quebra-cabeças, incluindo várias fases criadas por designers britânicos renomados do fim dos anos 80.",
+  "x_to_y": [
+    {
+      "game": "Lode Runner Twin",
+      "reason_en": "Shares cerebral grid-based trap planning and retro puzzle satisfaction.",
+      "reason_pt": "Compartilha planejamento lógico em grade e desafios clássicos de quebra-cabeça.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Krion Conquest / Lemmings",
+      "reason_en": "Wait—if you want another clever late-80s British computer puzzle hit ported to SNES, Lemmings fits right in.",
+      "reason_pt": "Outro quebra-cabeça engenhoso vindo dos computadores britânicos para o Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Troddlers",
+      "reason_en": "Another whimsical 16-bit block-and-path puzzle game with British studio roots.",
+      "reason_pt": "Outro puzzle inventivo de 16 bits com rotas traiçoeiras e raízes em estúdio britânico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Ka-blooey",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Human Entertainment",
+  "genre": "Sports",
+  "hook_en": "Take the pitch in an early Mode 7 soccer showcase packed with diving headers, bicycle kicks, and dramatic penalty shootouts.",
+  "hook_pt": "Entre em campo neste clássico inicial de Mode 7 repleto de peixinhos, bicicletas e disputas tensas nos pênaltis.",
+  "id": "snes_super_soccer",
+  "player_en": "Longtime fans still smile at its quirky referee who sprints across the pitch and the infamous hidden Nintendo all-star team.",
+  "player_pt": "Fãs antigos ainda se divertem com o árbitro apressado correndo pelo gramado e o time secreto da equipe Nintendo.",
+  "pub": "Nintendo",
+  "reception_en": "Praised in the SNES's early years for its vibrant Mode 7 pitch perspective and accessible arcade passing before International Superstar Soccer raised the bar.",
+  "reception_pt": "Elogiado nos primeiros anos do SNES pelo gramado em Mode 7 vibrante e passes acessíveis, antes de International Superstar Soccer elevar o patamar.",
+  "sources": "Libretro DB · Wikipedia (Super Soccer)",
+  "story_en": "Known in Japan as Super Formation Soccer, Human Entertainment's 1991 hit was localized globally by Nintendo in 1992 as one of the SNES's earliest sports staples. Its vertically oriented pitch used Mode 7 scaling to tilt the grass dynamically as play swept from goal to goal. Sixteen national squads compete across exhibitions and a world tournament featuring crisp sliding tackles and acrobatic volleys.",
+  "story_pt": "Lançado no Japão como Super Formation Soccer em 1991, o jogo da Human Entertainment foi localizado pela Nintendo no Ocidente em 1992 como um dos pioneiros esportivos do SNES. O campo vertical usava o efeito Mode 7 para inclinar o gramado conforme a bola corria de área a área. Dezesseis seleções disputam amistosos e um torneio mundial com carrinhos fortes e voleios acrobáticos.",
+  "trivia_en": "Pressing specific buttons on the title screen unlocks Nintendo's own hidden team, and running into the referee can actually knock him over.",
+  "trivia_pt": "Um código na tela inicial libera o time secreto da Nintendo, e dar um carrinho ou esbarrar no juiz pode derrubá-lo no gramado.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's later SNES soccer juggernaut that evolved the genre with fluid side-view gameplay.",
+      "reason_pt": "O gigante posterior da Konami no SNES que revolucionou o futebol virtual em visão lateral.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Soccer Champ",
+      "reason_en": "Another punchy early-90s SNES arcade football game loaded with rough tackles and wild shots.",
+      "reason_pt": "Outro futebol arcade do início do SNES cheio de faltas duras e chutes potentes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

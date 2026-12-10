@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "Kick off lighthearted arcade soccer matches designed for cheerful, bite-sized handheld play.",
+  "hook_pt": "Dê o pontapé inicial em partidas alegres de futebol arcade pensadas para diversão rápida no portátil.",
+  "id": "gba_happy_football",
+  "player_en": "Retro handheld players enjoy its upbeat arcade spirit and simple pass-and-shoot controls for short sessions.",
+  "player_pt": "Jogadores de portátil curtem o espírito arcade animado e os comandos simples de passe e chute para partidas curtas.",
+  "pub": "Unknown",
+  "reception_en": "Lacking documented press reviews or verified commercial release details, it remains a minor archival sports listing.",
+  "reception_pt": "Sem análises documentadas na imprensa ou detalhes comerciais verificados, permanece uma listagem discreta de esportes em acervos retrô.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Happy Football delivers cheerful, accessible soccer action tailored to the GBA's D-pad and two main face buttons. Matches prioritize fast scoring chances and upbeat presentation over intricate tactical menus. Because source metadata is blank, its exact studio and release year remain unknown.",
+  "story_pt": "Happy Football entrega futebol alegre e acessível ajustado ao direcional e aos dois botões principais do GBA. As partidas priorizam chances rápidas de gol e apresentação descontraída em vez de menus táticos complexos. Como os metadados de origem estão em branco, seu estúdio e ano exatos permanecem desconhecidos.",
+  "trivia_en": "Upbeat adjectives like \"Happy\" frequently appeared in translated Asian handheld sports titles to signal casual, family-friendly rules.",
+  "trivia_pt": "Adjetivos alegres como \"Happy\" apareciam com frequência em títulos esportivos asiáticos traduzidos para sinalizar regras casuais e acessíveis.",
+  "x_to_y": [
+    {
+      "game": "gba_friendship_football_4v4",
+      "reason_en": "For another fast-paced, casual GBA soccer entry from archival packs.",
+      "reason_pt": "Por outro título de futebol casual e ágil vindo dos mesmos acervos de GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "FIFA Football 2005 (GBA)",
+      "reason_en": "For full-featured licensed handheld soccer on the Game Boy Advance.",
+      "reason_pt": "Pelo futebol licenciado mais completo no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Happy football",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Fighting",
+  "hook_en": "Konami trades sewer brawls for crisp one-on-one arcade duels, packing fierce combos and deep 16-bit fighting mechanics.",
+  "hook_pt": "A Konami troca as brigas de rua por duelos um contra um afiados, com combos intensos e mecânica profunda de luta em 16 bits.",
+  "id": "snes_teenage_mutant_ninja_turtles_tournament_fi",
+  "player_en": "Tournament players and retro fans rank this SNES release among the finest non-Capcom, non-SNK fighters of the 16-bit generation.",
+  "player_pt": "Jogadores competitivos e fãs retrô colocam esta edição de SNES entre os melhores jogos de luta da geração 16 bits fora dos catálogos da Capcom e SNK.",
+  "pub": "Konami",
+  "reception_en": "Earned strong reviews for its responsive controls, detailed character sprites, and super-move meter, far outshining its NES and Genesis namesakes.",
+  "reception_pt": "Recebeu ótimas críticas pelos controles precisos, sprites detalhados e barra de golpe especial, superando com folga as versões homônimas de NES e Mega Drive.",
+  "sources": "Libretro DB · Wikipedia (Teenage Mutant Ninja Turtles: Tournament Fighters) · Wikipedia PT",
+  "story_en": "Between 1993 and 1994, Konami commissioned three completely distinct fighting games under the Tournament Fighters banner for NES, Genesis, and Super Nintendo. The SNES installment stands apart with Mirage Comics-inspired visuals, a 10-character lineup including Wingnut and War, and an energetic soundtrack. Players build a special meter to unleash screen-filling Desperation Attacks alongside crisp four-button combos.",
+  "story_pt": "Entre 1993 e 1994, a Konami lançou três jogos de luta completamente diferentes sob o nome Tournament Fighters para NES, Mega Drive e Super Nintendo. A edição de SNES se destaca pelo visual inspirado nos quadrinhos da Mirage, elenco de 10 personagens incluindo Wingnut e War e trilha sonora vibrante. Os lutadores carregam uma barra especial para disparar golpes devastadores em meio a combos rápidos de quatro botões.",
+  "trivia_en": "Each console version of Tournament Fighters had its own unique roster and engine—Aska, an original kunoichi fighter, appears exclusively in the SNES game.",
+  "trivia_pt": "Cada versão de console de Tournament Fighters teve elenco e motor próprios — a lutadora original Aska aparece exclusivamente na edição de Super Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Hero Turtles: Tournament Fighters",
+      "reason_en": "The European PAL counterpart sharing the same SNES fighting roster and engine.",
+      "reason_pt": "A edição europeia PAL com o mesmo elenco e sistema de luta no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "reason_en": "Konami's legendary co-op brawler starring the Turtles across time.",
+      "reason_pt": "O lendário beat 'em up cooperativo das Tartarugas viajando pelo tempo.",
+      "type": "series"
+    },
+    {
+      "game": "Mighty Morphin Power Rangers: The Fighting Edition",
+      "reason_en": "Another surprisingly tight licensed 16-bit SNES one-on-one fighter.",
+      "reason_pt": "Outro jogo de luta licenciado surpreendentemente técnico no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Teenage Mutant Ninja Turtles - Tournament Fighters",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

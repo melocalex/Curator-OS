@@ -1,0 +1,42 @@
+{
+  "dev": "Davidson & Associates",
+  "genre": "Educational",
+  "hook_en": "Blast Trash Alien ships by solving rapid-fire addition, subtraction, and fractions in this classic 90s schoolroom shooter.",
+  "hook_pt": "Destrua naves do Trash Alien resolvendo contas rápidas de adição, subtração e frações neste clássico educativo espacial.",
+  "id": "snes_math_blaster_episode_1",
+  "player_en": "Millennials remember it warmly from 90s elementary school computer labs—its SNES port turns mental math drills into breezy arcade fun.",
+  "player_pt": "Lembrado com nostalgia por quem jogava nos laboratórios de informática dos anos 90, o port de SNES leva as contas rápidas de matemática para o estilo arcade.",
+  "pub": "Western Technologies",
+  "reception_en": "Widely respected as one of the sharpest educational games of its era, praised on SNES for blending colorful arcade shooting with customizable math difficulty.",
+  "reception_pt": "Muito respeitado como um dos jogos educativos mais eficientes da época, elogiado no SNES por unir tiro arcade colorido a níveis ajustáveis de matemática.",
+  "sources": "Libretro DB",
+  "story_en": "Adapted from Davidson & Associates' beloved PC edutainment smash (In Search of Spot) for SNES in 1994, Math Blaster: Episode 1 stars Blasternaut rescuing his robot pal Spot from the Trash Alien. Across four varied activities—from asteroid-zapping number chases to jetpack Cave Runner leaps—kids solve equations to power up shields and weapons. Adjustable grade levels make the action scale smoothly from simple sums to fractions and percentages.",
+  "story_pt": "Adaptado do famoso sucesso educativo de PC da Davidson & Associates para o SNES em 1994, Math Blaster: Episode 1 acompanha o herói Blasternaut no resgate do robô Spot das garras do Trash Alien. Em quatro modalidades que vão de batalhas espaciais contra asteroides a voos com mochila a jato, as crianças resolvem equações para ativar armas e escudos. Os níveis ajustáveis vão de somas simples a frações e porcentagens.",
+  "trivia_en": "Developed originally by Jan Davidson in 1983 on Apple II, Math Blaster became one of the best-selling educational software franchises before leaping to 16-bit consoles in 1994.",
+  "trivia_pt": "Criado originalmente por Jan Davidson em 1983 no Apple II, Math Blaster tornou-se uma das franquias educativas mais populares antes de chegar aos consoles de 16 bits em 1994.",
+  "x_to_y": [
+    {
+      "game": "Mario's Time Machine",
+      "reason_en": "Another 16-bit SNES edutainment cartridge that mixes historical quizzes with light arcade action.",
+      "reason_pt": "Outro título educativo do SNES que combina aprendizado escolar com segmentos arcade leves.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bronkie the Bronchiasaurus",
+      "reason_en": "Part of the SNES's quirky 90s educational wave, teaching health lessons through platforming.",
+      "reason_pt": "Integra a curiosa safra educativa dos anos 90 no SNES, ensinando lições por meio de plataforma.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "R-Type III: The Third Lightning",
+      "reason_en": "If you want pure, non-educational SNES space-shooting challenge without the math homework.",
+      "reason_pt": "Para quem busca puro desafio de nave e tiro no SNES sem a lição de matemática.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Math Blaster - Episode 1",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

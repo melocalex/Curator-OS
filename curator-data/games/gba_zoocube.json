@@ -1,0 +1,36 @@
+{
+  "dev": "PuzzleKings",
+  "genre": "Strategy",
+  "hook_en": "Spin a 2.5D cube in midair to catch falling animal tiles before your faces overflow in this quirky Acclaim puzzler.",
+  "hook_pt": "Gire um cubo 2.5D no ar para encaixar peças de animais em queda antes que as faces transbordem neste quebra-cabeça criativo.",
+  "id": "gba_zoocube",
+  "player_en": "Arcade puzzle fans appreciate ZooCube's brain-twisting 3D spatial rotation and fast, escalating combo pace on GBA.",
+  "player_pt": "Fãs de quebra-cabeças arcade apreciam a rotação espacial instigante de ZooCube e o ritmo crescente de combos no GBA.",
+  "pub": "Acclaim",
+  "reception_en": "ZooCube earned solid-to-favorable reviews in 2002 for offering an original twist on falling-block puzzles with crisp presentation and addictive score chasing.",
+  "reception_pt": "ZooCube recebeu avaliações sólidas a favoráveis em 2002 por trazer uma abordagem original aos quebra-cabeças de peças em queda, com visual limpo e busca viciante por recordes.",
+  "sources": "Libretro DB · Wikipedia (ZooCube)",
+  "story_en": "Developed by PuzzleKings and released by Acclaim Entertainment in 2002 alongside a GameCube version (later reaching PS2 in Europe), ZooCube flips classic falling-block mechanics inside out. Players rotate a multi-sided cube at the center of the screen to catch incoming animal tiles on matching faces, clearing pairs before any side stacks too high.",
+  "story_pt": "Desenvolvido pela PuzzleKings e lançado pela Acclaim Entertainment em 2002 junto à edição de GameCube (chegando depois ao PS2 na Europa), ZooCube vira do avesso a lógica clássica de blocos em queda. O jogador gira um cubo central para aparar peças de animais vindas de várias direções nas faces certas, limpando pares antes que alguma pilha transborde.",
+  "trivia_en": "ZooCube holds the distinction of being the very first puzzle game released for the Nintendo GameCube when its console counterpart launched in 2002.",
+  "trivia_pt": "ZooCube detém a curiosidade de ter sido o primeiro jogo de quebra-cabeça lançado para o Nintendo GameCube em 2002.",
+  "x_to_y": [
+    {
+      "game": "Kuru Kuru Kururin",
+      "reason_en": "Shares brisk spatial orientation challenges and playful Nintendo-era puzzle charm on GBA.",
+      "reason_pt": "Compartilha desafios ágeis de orientação espacial e charme de quebra-cabeça no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris Worlds",
+      "reason_en": "Another early-2000s GBA falling-piece puzzler built around varied geometric modes.",
+      "reason_pt": "Outro quebra-cabeça de peças em queda do início dos anos 2000 no GBA com modos geométricos variados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "ZooCube",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

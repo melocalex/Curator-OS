@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Blast through side-scrolling combat missions in an obscure machine-translated GBA action catalog entry.",
+  "hook_pt": "Encare missões de combate lateral nesta obscura listagem traduzida de um jogo de ação para GBA.",
+  "id": "gba_superman_commando_2",
+  "player_en": "Archive hunters recognize \"Superman Commando 2\" as a colorful machine-translated nickname from legacy Asian GBA ROM compilations.",
+  "player_pt": "Pesquisadores de acervos reconhecem \"Superman Commando 2\" como um apelido curioso gerado por tradução automática em antigas listas asiáticas de ROMs do GBA.",
+  "pub": "Unknown",
+  "reception_en": "No critical reviews or official Western documentation exist under this translated catalog title.",
+  "reception_pt": "Não há críticas ou registros ocidentais oficiais sob este título traduzido de catálogo.",
+  "sources": "Retro catalog archival record",
+  "story_en": "\"Superman Commando 2\" is an informal machine-translated title from legacy GBA ROM indexes, where Chinese characters meaning \"superhuman\" or \"super-soldier\" (超人) were routinely rendered as \"Superman.\" Paired with \"Commando 2,\" such catalog entries typically pointed to run-and-gun shooters or military action sequels like CT Special Forces 2: Back in the Trenches or Metal Slug-inspired handheld releases. Without a single confirmed official release bound to the alias, it remains a curious linguistic relic of early 2000s ROM lists.",
+  "story_pt": "\"Superman Commando 2\" é um título informal de tradução automática encontrado em antigos índices de ROMs do GBA, nos quais ideogramas para \"super-soldado\" ou \"super-humano\" eram convertidos literalmente como \"Superman\". Somado a \"Commando 2\", esse tipo de rótulo costumava apontar para jogos de tiro lateral ou ação militar, como sequências no estilo de CT Special Forces 2. Sem um único lançamento oficial confirmado para esse apelido exato, segue como curiosidade linguística da era GBA.",
+  "trivia_en": "In Chinese gaming slang, 超人 literally means \"superman\" and was frequently applied to super-soldier heroes in action games, causing hilarious overlaps with DC Comics' hero in auto-translated databases.",
+  "trivia_pt": "Em chinês, o termo para \"super-soldado\" ou \"super-humano\" equivale literalmente a \"Superman\", causando trocadilhos involuntários com o herói da DC em bancos de dados traduzidos automaticamente.",
+  "x_to_y": [
+    {
+      "game": "CT Special Forces 2: Back in the Trenches",
+      "reason_en": "A punchy GBA military run-and-gun sequel mixing infantry stages and vehicle turrets.",
+      "reason_pt": "Sequência intensa de ação militar no GBA misturando combate a pé e veículos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Metal Slug Advance",
+      "reason_en": "SNK's gorgeous, explosive GBA run-and-gun showcase packed with pixel-art detail.",
+      "reason_pt": "O espetacular e explosivo clássico de ação 2D da SNK no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Superman Commando 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

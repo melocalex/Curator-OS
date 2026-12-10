@@ -1,0 +1,42 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Sports",
+  "hook_en": "Boomshakalaka! Shatter backboards, catch fire from downtown, and rule 2-on-2 arcade hoops in a generational SNES hit.",
+  "hook_pt": "Boomshakalaka! Estilhace tabelas, pegue fogo nos arremessos e domine o basquete arcade 2 contra 2 em um fenômeno do SNES.",
+  "id": "snes_nba_jam",
+  "player_en": "Players still quote Tim Kitzrow's iconic commentary word-for-word and hunt secret characters while battling in unforgettable four-player sessions.",
+  "player_pt": "Jogadores ainda citam de cor as falas icônicas do narrador Tim Kitzrow e caçam personagens secretos em partidas memoráveis para quatro pessoas.",
+  "pub": "Acclaim",
+  "reception_en": "NBA Jam on SNES was a massive critical and commercial sensation, hailed for translating Midway's digitized arcade visuals, blazing speed, and four-player mayhem home.",
+  "reception_pt": "NBA Jam no SNES foi um fenômeno absoluto de crítica e público, celebrado por levar com fidelidade os gráficos digitalizados, a velocidade frenética e o multiplayer para quatro jogadores do arcade para casa.",
+  "sources": "Libretro DB · Wikipedia (NBA Jam)",
+  "story_en": "Ported by Iguana Entertainment and published by Acclaim in 1994 after dominating arcades in 1993, NBA Jam stripped basketball down to gravity-defying 2-on-2 action. With no fouls, turbo-powered shoves, glass-shattering dunks, and 'On Fire!' streaks after three straight baskets, it became an instant multiplayer staple.",
+  "story_pt": "Adaptado pela Iguana Entertainment e publicado pela Acclaim em 1994 após dominar os fliperamas em 1993, NBA Jam resumiu o basquete a duelos 2 contra 2 desafiando a gravidade. Sem faltas, com empurrões, enterradas que quebram a tabela e o modo 'On Fire' após três cestas seguidas, virou clássico instantâneo.",
+  "trivia_en": "Lead developer Mark Turmell famously programmed subtle code favoring his hometown Detroit Pistons against the Chicago Bulls in close last-second shots in early builds.",
+  "trivia_pt": "O criador Mark Turmell programou linhas sutis que desfavoreciam o Chicago Bulls contra o seu time do coração, o Detroit Pistons, nos arremessos decisivos das versões iniciais.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam - Tournament Edition",
+      "reason_en": "Adds deeper rosters, Hot Spots, substitutions, and even wilder secret players.",
+      "reason_pt": "Adiciona elencos maiores, Hot Spots, substituições e ainda mais atletas secretos.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Hang Time",
+      "reason_en": "Midway's 1996 follow-up adding spin moves, alley-oops, and custom ballers.",
+      "reason_pt": "Sucessor de 1996 da Midway com giros, pontes aéreas e criação de jogadores.",
+      "type": "series"
+    },
+    {
+      "game": "NHL '94",
+      "reason_en": "The era's quintessential four-player 16-bit sports rival on living-room couches.",
+      "reason_pt": "O outro grande fenômeno esportivo de sofá para quatro jogadores da era 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "NBA Jam",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

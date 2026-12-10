@@ -1,0 +1,36 @@
+{
+  "dev": "Vivid Image",
+  "genre": "Racing",
+  "hook_en": "Punch rivals off the track and drop mines in a zany four-player Mode 7 kart racer packed with cartoon chaos.",
+  "hook_pt": "Dê socos nos rivais e solte minas em um jogo de corrida kart em Mode 7 para até quatro jogadores cheio de caos cartunesco.",
+  "id": "snes_street_racer",
+  "player_en": "Party-game fans fondly recall Street Racer's split-screen mayhem—allowing up to four players simultaneously via Multitap, plus a hilarious Soccer bumper-car mode.",
+  "player_pt": "Fãs de jogos em grupo lembram com carinho da bagunça em tela dividida de Street Racer — comportando até quatro jogadores simultâneos via Multitap, além do hilário modo Futebol.",
+  "pub": "Ubisoft",
+  "reception_en": "Earned positive-to-mixed reviews in 1994, widely compared to Super Mario Kart and praised for smooth Mode 7 speed, four-player split-screen, and bonus Rumble and Soccer modes.",
+  "reception_pt": "Recebeu críticas de positivas a mistas em 1994, sendo frequentemente comparado a Super Mario Kart e elogiado pela velocidade fluida em Mode 7, tela dividida para quatro jogadores e modos extras de Futebol e Arena.",
+  "sources": "Libretro DB · Wikipedia (Street Racer)",
+  "story_en": "Developed by British studio Vivid Image and published by Ubisoft in 1994, Street Racer puts eight eccentric cartoon drivers—including Frankenstein's monster, a sushi chef, and a ninja—into combat-heavy Mode 7 kart races. Unlike Mario Kart's mystery boxes, every racer packs built-in side-punches and unique specials to knock rivals off winding circuits. Beyond Grand Prix cups, the cartridge includes sumo-style Rumble arenas and an addictive car-soccer mode.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Vivid Image e publicado pela Ubisoft em 1994, Street Racer coloca oito pilotos cartunescos — incluindo o monstro de Frankenstein, um sushiman e um ninja — em corridas de kart cheias de pancadaria em Mode 7. Em vez de depender só de caixas de itens, cada corredor tem socos laterais e poderes próprios para jogar rivais fora da pista. Além das copas, o cartucho traz arenas de Rumble e um modo viciante de futebol de carros.",
+  "trivia_en": "The SNES version famously supported four-player split-screen racing on a single TV through the Super Multitap, outdoing Super Mario Kart's two-player limit.",
+  "trivia_pt": "A versão de SNES suportava corridas em tela dividida para até quatro jogadores em uma única TV via Super Multitap, superando o limite de dois jogadores de Super Mario Kart.",
+  "x_to_y": [
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "The Nintendo kart-racing titan whose Mode 7 formula inspired Street Racer's combat circuits.",
+      "reason_pt": "O gigante de kart da Nintendo cuja fórmula em Mode 7 inspirou as pistas de combate de Street Racer.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Biker Mice from Mars",
+      "reason_en": "Another high-octane, punch-throwing SNES combat racer built for multiplayer couch laughs.",
+      "reason_pt": "Outra corrida com combate e pancadaria no SNES feita para boas risadas em multiplayer local.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Street Racer",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Software Creations",
+  "genre": "Sports",
+  "hook_en": "Step up to the plate for fast, intuitive baseball action packed with classic SNES humor and The Kid's signature swing!",
+  "hook_pt": "Entre no bastão para partidas ágeis e intuitivas de beisebol repletas de humor clássico do SNES e da estrela Ken Griffey Jr.!",
+  "id": "snes_ken_griffey_jr_presents_major_league_baseb",
+  "player_en": "Widely hailed as one of the finest 16-bit baseball games ever made, players still adore its snappy batting timing, cheeky umpire animations, and hilarious fictional rosters.",
+  "player_pt": "Amplamente celebrado como um dos melhores jogos de beisebol dos 16 bits, conquista até hoje pelo timing preciso nas rebatidas, juízes bem-humorados e elencos fictícios divertidos.",
+  "pub": "Nintendo",
+  "reception_en": "Upon its 1994 release, Ken Griffey Jr. Presents Major League Baseball drew rave reviews for blending accessible pick-up-and-play controls with deep full-season stats and vibrant presentation.",
+  "reception_pt": "Em seu lançamento de 1994, Ken Griffey Jr. Presents Major League Baseball recebeu excelentes críticas por unir controles imediatos e acessíveis com estatísticas completas de temporada e apresentação vibrante.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Ken Griffey Jr. Presents Major League Baseball)",
+  "story_en": "Developed by Software Creations and published by Nintendo in 1994, Ken Griffey Jr. Presents Major League Baseball carried an official MLB team license—but not an MLBPA player license. As a result, Seattle Mariners superstar Ken Griffey Jr. is the only real player in the game, flanked by comedic fictional stand-ins for every other roster spot.",
+  "story_pt": "Desenvolvido pela Software Creations e publicado pela Nintendo em 1994, Ken Griffey Jr. Presents Major League Baseball contava com a licença oficial dos times da MLB, mas não da associação dos jogadores. Por isso, o astro Ken Griffey Jr. é o único atleta real do elenco, cercado por nomes fictícios cheios de referências criativas nos demais clubes.",
+  "trivia_en": "Wait out a strikeout and smash your bat on home plate—Griffey's famous \"Aw, come on!\" voice clip and Nintendo-staff joke names on the rosters became instant 90s nostalgia.",
+  "trivia_pt": "Os nomes fictícios dos elencos escondiam homenagens a funcionários da Nintendo, filmes famosos e músicos, tornando a leitura das escalações uma diversão à parte.",
+  "x_to_y": [
+    {
+      "game": "Ken Griffey Jr.'s Winning Run",
+      "reason_en": "Rare's 1996 SNES sequel upgrading the visuals with pre-rendered 3D sprites and full MLBPA names.",
+      "reason_pt": "A sequência de 1996 feita pela Rare no SNES com gráficos pré-renderizados e nomes oficiais da MLBPA.",
+      "type": "series"
+    },
+    {
+      "game": "Super Baseball Simulator 1.000",
+      "reason_en": "Pairs crisp 16-bit baseball fundamentals with optional over-the-top super-powered pitches and hits.",
+      "reason_pt": "Combina fundamentos sólidos de beisebol em 16 bits com arremessos e rebatidas superpoderosas opcionais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Bases Loaded",
+      "reason_en": "Another staple early-90s SNES baseball series known for snappy arcade play.",
+      "reason_pt": "Outra série clássica de beisebol do início dos anos 90 no SNES com ritmo arcade direto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ken Griffey Jr. Presents Major League Baseball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

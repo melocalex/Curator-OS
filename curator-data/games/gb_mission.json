@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "A sparsely documented Game Boy archive entry whose exact developer, publisher, and release history remain unverified.",
+  "hook_pt": "Um registro pouco documentado dos arquivos do Game Boy cujo estúdio, publicadora e histórico de lançamento seguem sem verificação.",
+  "id": "gb_mission",
+  "player_en": "Preservationists encounter listings like Mission when cross-referencing unverified dumps, prototypes, or truncated catalog titles.",
+  "player_pt": "Pesquisadores de preservação encontram registros como Mission ao cruzar dumps sem verificação, protótipos ou títulos abreviados em catálogos.",
+  "pub": "Unknown",
+  "reception_en": "No verified contemporary reviews or official retail records are documented for this standalone title.",
+  "reception_pt": "Não há análises contemporâneas verificadas nem registros comerciais oficiais documentados para este título isolado.",
+  "sources": "Museum Archive",
+  "story_en": "Recorded simply as Mission in Game Boy archival datasets without verified studio, publisher, or year metadata, this entry cannot be reliably attributed to a confirmed retail release. It is cataloged for preservation completeness alongside better-documented licensed titles like Mission: Impossible.",
+  "story_pt": "Registrado apenas como Mission em acervos arquivísticos do Game Boy sem metadados verificados de estúdio, publicadora ou ano, este item não pode ser atribuído com segurança a um lançamento comercial confirmado. Permanece catalogado por integridade histórica ao lado de títulos documentados como Mission: Impossible.",
+  "trivia_en": "Truncated or generic titles in retro ROM sets frequently stem from early cartridge header names or uncataloged demo and homebrew builds.",
+  "trivia_pt": "Títulos genéricos ou abreviados em conjuntos de ROMs retrô costumam surgir de cabeçalhos internos de cartuchos ou compilações experimentais sem catálogo formal.",
+  "x_to_y": [
+    {
+      "game": "Mission - Impossible",
+      "reason_en": "A verified, commercially released espionage action game on Game Boy Color.",
+      "reason_pt": "Um jogo de espionagem e ação comercialmente lançado e verificado para Game Boy Color.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lehman",
+      "reason_en": "Another unverified archival entry preserved in retro Game Boy catalogs.",
+      "reason_pt": "Outro registro arquivístico sem verificação preservado em catálogos retrô de Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Mission",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

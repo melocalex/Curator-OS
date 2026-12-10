@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Trade cartoonish combo chaos and Midway arcade madness in this over-the-top WWF brawler.",
+  "hook_pt": "Distribua combos exagerados e golpes caricatos neste frenético arcade da Midway adaptado ao SNES.",
+  "id": "snes_wwf_wrestlemania_the_arcade_game",
+  "player_en": "Fans love its Mortal Kombat-style digitized fighters and absurd arcade attacks, even though the SNES cartridge cuts Yokozuna and Bam Bam Bigelow.",
+  "player_pt": "Fãs adoram os lutadores digitalizados ao estilo Mortal Kombat e os golpes absurdos de arcade, apesar dos cortes de Yokozuna e Bam Bam Bigelow no cartucho de SNES.",
+  "pub": "Acclaim",
+  "reception_en": "Praised for capturing Midway's wild arcade energy on 16-bit hardware, though missing two arcade characters and commentary kept it behind 32-bit versions.",
+  "reception_pt": "Elogiado por traduzir a energia insana do arcade da Midway para os 16 bits, embora a ausência de dois lutadores e da narração completa o deixasse atrás das edições 32 bits.",
+  "sources": "Libretro DB · Wikipedia (WWF WrestleMania: The Arcade Game) · Wikipedia PT",
+  "story_en": "Originally released in arcades by Midway in 1995 with Mortal Kombat-style digitized actors, WWF WrestleMania threw realistic simulation out the window for Mortal Kombat meets NBA Jam madness. Sculptured Software and Acclaim brought the hit to SNES in 1996, letting stars like Bret Hart, Undertaker, Doink the Clown, and Shawn Michaels launch rapid-fire combos, tombstones, and flying mallets. Cartridge memory limits trimmed the arcade's eight fighters down to six on SNES.",
+  "story_pt": "Lançado nos arcades pela Midway em 1995 com atores digitalizados no estilo de Mortal Kombat, WWF WrestleMania trocou a simulação realista por pancadaria caricata veloz. A Sculptured Software e a Acclaim adaptaram o sucesso ao SNES em 1996, permitindo que Bret Hart, Undertaker, Doink the Clown e Shawn Michaels encaixassem combos frenéticos e golpes surreais. Limitações de memória do cartucho reduziram o elenco de oito para seis lutadores no SNES.",
+  "trivia_en": "Due to SNES cartridge space constraints, Yokozuna and Bam Bam Bigelow were cut from the SNES port, leaving only six of the arcade's eight wrestlers.",
+  "trivia_pt": "Por restrições de espaço no cartucho de SNES, Yokozuna e Bam Bam Bigelow foram cortados do port, restando seis dos oito lutadores do arcade.",
+  "x_to_y": [
+    {
+      "game": "WWF Raw",
+      "reason_en": "Contrasts arcade combo madness with Sculptured Software's traditional grappling simulation.",
+      "reason_pt": "Contrasta a loucura arcade com o estilo tradicional de agarrões da Sculptured Software.",
+      "type": "series"
+    },
+    {
+      "game": "Ultimate Mortal Kombat 3",
+      "reason_en": "Midway's digitized combo-driven arcade fighting engine brought to SNES.",
+      "reason_pt": "O motor de luta digitalizada com combos da Midway adaptado para o SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "WWF WrestleMania - The Arcade Game",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

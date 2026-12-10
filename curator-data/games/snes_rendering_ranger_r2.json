@@ -1,0 +1,36 @@
+{
+  "dev": "Rainbow Arts",
+  "genre": "Action",
+  "hook_en": "Blast biomechanical horrors on foot and in blazing flight stages in Manfred Trenz's blistering, pre-rendered Super Famicom cult classic.",
+  "hook_pt": "Detone horrores biomecânicos a pé e em fases aéreas frenéticas neste clássico cult pré-renderizado criado por Manfred Trenz no Super Famicom.",
+  "id": "snes_rendering_ranger_r2",
+  "player_en": "Shmup and run-and-gun connoisseurs hail it as a technical marvel on Super Famicom—combining silky 60fps chaos, dazzling explosions, and Turrican DNA.",
+  "player_pt": "Especialistas em run-and-gun e navinha o exaltam como uma maravilha técnica no Super Famicom, unindo ação a 60fps, explosões estonteantes e o DNA de Turrican.",
+  "pub": "Virgin",
+  "reception_en": "Released only in Japan in tiny quantities in 1995, it quickly gained legendary status among import critics and collectors for pushing SNES sprites to their limits.",
+  "reception_pt": "Lançado apenas no Japão em tiragem minúscula em 1995, conquistou status lendário entre críticos de importados e colecionadores por levar os sprites do SNES ao limite.",
+  "sources": "Libretro DB",
+  "story_en": "Created by Turrican mastermind Manfred Trenz and developed by German studio Rainbow Arts for Virgin Interactive, Rendering Ranger R2 missed its planned Western SNES release and launched exclusively in Japan in November 1995. Seamlessly alternating between side-scrolling run-and-gun combat and blazing horizontal shoot-'em-up missions, it showcased dazzling pre-rendered 3D sprites and massive screen-filling bosses.",
+  "story_pt": "Criado por Manfred Trenz, mente por trás de Turrican, e desenvolvido pelo estúdio alemão Rainbow Arts para a Virgin Interactive, Rendering Ranger R2 perdeu seu lançamento ocidental e saiu exclusivamente no Japão em novembro de 1995. Alternando entre combate run-and-gun a pé e missões velozes de nave horizontal, exibiu sprites pré-renderizados impressionantes e chefes gigantescos.",
+  "trivia_en": "Because only a very small print run shipped in Japan—reportedly around 5,000 copies—original Super Famicom cartridges rank among the rarest and priciest on the system.",
+  "trivia_pt": "Devido à tiragem extremamente reduzida no Japão — estimada em cerca de 5 mil cópias —, os cartuchos originais de Super Famicom estão entre os mais raros e valiosos do console.",
+  "x_to_y": [
+    {
+      "game": "Super Turrican 2",
+      "reason_en": "Shares Manfred Trenz's signature action-shooter lineage, dramatic bosses, and explosive firepower.",
+      "reason_pt": "Compartilha a linhagem de ação explosiva de Manfred Trenz, com chefes dramáticos e arsenal pesado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "Matches its relentless pace, towering alien bosses, and pure 16-bit run-and-gun adrenaline.",
+      "reason_pt": "Equilibra o ritmo implacável, chefes alienígenas colossais e pura adrenalina run-and-gun em 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Rendering Ranger R2",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

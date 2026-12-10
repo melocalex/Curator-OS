@@ -1,0 +1,37 @@
+{
+  "dev": "Vision Works",
+  "genre": "Racing",
+  "hook_en": "Tackle early GBA arcade touring-car circuits with Kemco's high-speed Top Gear-lineage racer.",
+  "hook_pt": "Encare circuitos de turismo em alta velocidade nesta corrida inicial de GBA ligada à linhagem Top Gear da Kemco.",
+  "id": "gba_gt_championship",
+  "player_en": "Retro racing fans recognize its Top Gear DNA and forgiving arcade drift, though many note the tricky frame pacing compared to later GBA racers.",
+  "player_pt": "Fãs de corrida retrô reconhecem o DNA de Top Gear e o drift arcade permissivo, embora apontem uma taxa de quadros mais irregular frente a títulos posteriores do GBA.",
+  "pub": "Kemco",
+  "reception_en": "Viewed at release as an ambitious early GBA racer with colorful tracks and solid car variety, though reviews noted uneven physics and stiff competition from GT Advance.",
+  "reception_pt": "Visto no lançamento como um jogo inicial ambicioso no GBA pelas pistas coloridas e variedade de carros, recebeu ressalvas na época pela física irregular e concorrência forte de GT Advance.",
+  "release_date": "2001",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Vision Works and published by Kemco in 2001, GT Championship—known in North America as Top Gear GT Championship—aimed to bring accessible arcade circuit racing to the new Game Boy Advance. Players pick from stylized GT machines, tune gear ratios, and battle packs of rivals across twisting pseudo-3D tracks. It served as an early handheld bridge for Kemco's long-running Top Gear racing brand.",
+  "story_pt": "Desenvolvido pela Vision Works e publicado pela Kemco em 2001, GT Championship — chamado na América do Norte de Top Gear GT Championship — buscou levar corridas de circuito acessíveis ao recém-lançado Game Boy Advance. O jogador escolhe carros estilizados de turismo, ajusta marchas e disputa posições em pistas pseudo-3D sinuosas. Funcionou como ponte inicial no portátil para a tradicional marca Top Gear da Kemco.",
+  "trivia_en": "In Japan and Europe the game dropped the \"Top Gear\" banner, releasing simply as GT Championship.",
+  "trivia_pt": "No Japão e na Europa, o jogo deixou o nome \"Top Gear\" de lado e saiu apenas como GT Championship.",
+  "x_to_y": [
+    {
+      "game": "gba_gt_advance_championship_racing",
+      "reason_en": "Its direct 2001 launch-era rival offering deeper tuning and smoother frame rates.",
+      "reason_pt": "Seu rival direto de 2001, com ajustes mais profundos e taxa de quadros mais fluida.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Top Gear 2",
+      "reason_en": "For the 16-bit arcade-racing classic at the roots of Kemco's series.",
+      "reason_pt": "Pelo clássico de corrida 16 bits que está na raiz da série da Kemco.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "GT Championship",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

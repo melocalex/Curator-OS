@@ -1,0 +1,36 @@
+{
+  "dev": "Novotrade",
+  "genre": "Adventure",
+  "hook_en": "Dive into surreal alien oceans and ride 3D-style dolphin currents in Sega's haunting aquatic sequel.",
+  "hook_pt": "Mergulhe em oceanos alienígenas surreais e cavalgue correntezas neste capítulo aquático enigmático e envolvente da Sega.",
+  "id": "gg_ecco_the_tides_of_time",
+  "player_en": "Players praise its eerie, atmospheric chiptune soundtrack and inventive Metasphere transformations, though newcomers still find Ecco's cryptic puzzles wonderfully unforgiving.",
+  "player_pt": "Jogadores elogiam a trilha sonora enigmática em chiptune e as transformações da Metasfera, embora novatos ainda achem os enigmas de Ecco bem exigentes.",
+  "pub": "SEGA",
+  "reception_en": "Praised for faithfully shrinking Novotrade's ambitious 1994 underwater adventure to the Game Gear, preserving its ethereal tone and pseudo-3D bonus swim stages.",
+  "reception_pt": "Elogiado por adaptar com fidelidade a ambiciosa aventura submarina de 1994 da Novotrade para o Game Gear, preservando o clima etéreo e as fases bônus em falsa perspectiva 3D.",
+  "sources": "Libretro DB · Wikipedia (Ecco: The Tides of Time) · Wikipedia PT",
+  "story_en": "Developed by Hungarian studio Novotrade International and published by Sega in 1994, Ecco: The Tides of Time continues the cosmic marine saga begun in Ecco the Dolphin. After defeating the Vortex Queen, Ecco travels through splintered timelines—from futuristic sky-oceans to prehistoric seas—using sonar songs to communicate with whales and activate mystical glyphs. New Metasphere power-ups even transform Ecco into a shark, jellyfish, or seagull to overcome hazards across the 8-bit ocean.",
+  "story_pt": "Desenvolvido pelo estúdio húngaro Novotrade International e publicado pela Sega em 1994, Ecco: The Tides of Time dá sequência à saga cósmica marinha iniciada em Ecco the Dolphin. Após enfrentar a Rainha Vortex, Ecco viaja por linhas temporais partidas — de oceanos suspensos no céu a mares pré-históricos — usando o sonar para conversar com baleias e ativar glifos misteriosos. Novos poderes permitem até transformar Ecco em tubarão, água-viva ou gaivota para superar obstáculos.",
+  "trivia_en": "Science-fiction novelist David Brin contributed to the lore and story treatment of The Tides of Time, deepening the series' time-traveling alien mythology.",
+  "trivia_pt": "O escritor de ficção científica David Brin colaborou com a mitologia e os conceitos narrativos de The Tides of Time, aprofundando a trama alienígena de viagens no tempo.",
+  "x_to_y": [
+    {
+      "game": "Ariel: The Little Mermaid (Game Gear)",
+      "reason_en": "Lighter underwater 8-bit Sega adventure if you want gentler swimming exploration.",
+      "reason_pt": "Uma aventura submarina 8-bit mais leve da Sega para quem prefere exploração tranquila.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ecco: The Tides of Time (Mega Drive)",
+      "reason_en": "Novotrade's lush 16-bit version with sweeping parallax ocean visuals and full-length score.",
+      "reason_pt": "A versão completa de 16-bit da Novotrade com visuais oceânicos deslumbrantes e trilha mais extensa.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Ecco - The Tides of Time",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

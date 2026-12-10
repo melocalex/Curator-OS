@@ -1,0 +1,37 @@
+{
+  "dev": "Sonic Team",
+  "genre": "Platform",
+  "hook_en": "Dash through Green Hill Zone on GBA in Sega's 15th-anniversary handheld port of Sonic 1.",
+  "hook_pt": "Dispare por Green Hill Zone no GBA nesta adaptação de aniversário dos 15 anos de Sonic 1.",
+  "id": "gba_sonic_1",
+  "player_en": "The Sonic community treats Sonic the Hedgehog Genesis as an infamous historical curiosity, often recommending fans play it only alongside community patches or Sonic Advance.",
+  "player_pt": "A comunidade de Sonic trata Sonic the Hedgehog Genesis como uma curiosidade histórica famosa pelos bugs, recomendando jogá-lo com correções ou optar por Sonic Advance.",
+  "pub": "SEGA",
+  "reception_en": "Panned by critics upon its 2006 release for severe frame-rate drops, awkward screen cropping, and off-pitch chiptune music compared to the 1991 original.",
+  "reception_pt": "Foi duramente criticado no lançamento em 2006 devido a quedas severas de quadros, corte apertado da tela e áudio desafinado em relação ao original de 1991.",
+  "release_date": "2006-11-14",
+  "sources": "Curator OS GBA Catalog · Sonic the Hedgehog Genesis (GBA) release history",
+  "story_en": "Released in 2006 as Sonic the Hedgehog Genesis to mark the Blue Blur's 15th anniversary, this GBA adaptation sought to bring Yuji Naka's 1991 Mega Drive landmark to Nintendo's handheld. While it added an Anniversary Mode with Sonic 2's spin dash and save states, tight screen scaling and sluggish performance overshadowed the original's razor-sharp momentum.",
+  "story_pt": "Lançado em 2006 como Sonic the Hedgehog Genesis para celebrar os 15 anos do ouriço, este port tentou levar o marco de 1991 do Mega Drive ao portátil da Nintendo. Embora tenha adicionado o modo Anniversary com o spin dash de Sonic 2 e saves, o enquadramento apertado e a lentidão prejudicaram a fluidez original.",
+  "trivia_en": "Years later, independent programmer Simon \"Stealth\" Thomley proved the GBA hardware could run Sonic 1 smoothly by coding a widely praised proof-of-concept demo.",
+  "trivia_pt": "Anos depois, o programador independente Simon \"Stealth\" Thomley provou que o hardware do GBA rodava Sonic 1 com fluidez total ao criar uma demonstração muito elogiada pelos fãs.",
+  "x_to_y": [
+    {
+      "game": "Sonic Advance",
+      "reason_en": "Built natively for GBA by Dimps and Sonic Team with buttery 60fps speed.",
+      "reason_pt": "Feito sob medida para o GBA pela Dimps e Sonic Team com velocidade impecável.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic the Hedgehog (1991)",
+      "reason_en": "The groundbreaking Mega Drive original that kicked off Sega's golden era.",
+      "reason_pt": "O clássico original do Mega Drive que inaugurou a era de ouro da Sega.",
+      "type": "series"
+    }
+  ],
+  "year": "2006",
+  "title": "Sonic 1",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

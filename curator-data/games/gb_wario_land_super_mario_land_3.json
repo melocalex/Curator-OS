@@ -1,0 +1,42 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Platform",
+  "hook_en": "Shoulder-charge pirates and hoard mountains of gold in Wario's unforgettable starring debut.",
+  "hook_pt": "Derrube piratas com ombradas e acumule montanhas de ouro na estreia inesquecível de Wario como protagonista.",
+  "id": "gb_wario_land_super_mario_land_3",
+  "player_en": "Adored by retro players for turning Mario's formula upside down—swapping delicate jumps for greedy treasure hunting, horned helmets, and multiple endings.",
+  "player_pt": "Adorado pelos jogadores por virar a fórmula de Mario do avesso — trocando saltos delicados por ganância pura, capacetes transformadores e múltiplos finais.",
+  "pub": "Nintendo",
+  "reception_en": "Critically acclaimed in 1994 and a multi-million seller on Game Boy, praised for huge detailed sprites, inventive power-up hats, and replayable treasure-hunting secrets.",
+  "reception_pt": "Aclamado pela crítica em 1994 e sucesso multimilionário no Game Boy, elogiado pelos sprites enormes, chapéus inventivos e segredos cheios de tesouros.",
+  "sources": "Libretro DB · Wikipedia (Wario Land: Super Mario Land 3) · Wikipedia PT",
+  "story_en": "After debuting as the villain of Super Mario Land 2, Wario seized the spotlight in 1994's Wario Land: Super Mario Land 3 from Nintendo R&D1. Eager to buy a castle bigger than Mario's, Wario raids Kitchen Island to steal riches from Captain Syrup's Black Sugar Gang—unlocking better endings based on how much loot you hoard.",
+  "story_pt": "Após estrear como vilão em Super Mario Land 2, Wario tomou os holofotes em Wario Land: Super Mario Land 3, criado pela Nintendo R&D1 em 1994. Decidido a comprar um castelo maior que o de Mario, ele invade Kitchen Island para saquear a gangue da Capitã Syrup — com finais que mudam conforme a fortuna acumulada.",
+  "trivia_en": "Your final prize depends on your coin total: collect barely anything and Wario ends up living in a birdhouse, while maxing out your stash earns him his own planet!",
+  "trivia_pt": "O final depende do seu total de moedas: se terminar quase sem dinheiro, Wario ganha uma casinha de passarinho; se juntar uma fortuna máxima, compra até um planeta próprio!",
+  "x_to_y": [
+    {
+      "game": "Wario Land II",
+      "reason_en": "The daring 1998 sequel that removed death and turned hits into puzzles.",
+      "reason_pt": "A sequência ousada de 1998 que eliminou mortes e transformou danos em mecânicas.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario Land 2: 6 Golden Coins",
+      "reason_en": "The 1992 classic where Wario first appeared as Mario's rival.",
+      "reason_pt": "O clássico de 1992 em que Wario surgiu pela primeira vez como rival de Mario.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Land",
+      "reason_en": "Another heavy-hitting treasure-and-banana Game Boy platforming staple.",
+      "reason_pt": "Outro gigante de plataforma e coleta no Game Boy clássico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wario Land - Super Mario Land 3",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

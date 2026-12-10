@@ -1,0 +1,43 @@
+{
+  "dev": "SNK",
+  "genre": "Fighting / Action",
+  "hook_en": "Stomp skyscrapers, toss oil tankers, and grapple colossal kaiju rivals in SNK's monster-sized arcade wrestling clash!",
+  "hook_pt": "Esmague arranha-céus, arremesse navios e enfrente outros kaijus colossais nesta luta livre de proporções monstruosas da SNK!",
+  "id": "snes_king_of_the_monsters",
+  "player_en": "Kaiju fans love smashing destructible miniature Japanese cities, even though the SNES port trims the roster to four monsters and feels stiffer than the Neo Geo original.",
+  "player_pt": "Fãs de kaiju adoram destruir cidades em miniatura, embora o port de SNES reduza o elenco para quatro monstros e seja mais rígido que o original de Neo Geo.",
+  "pub": "Takara",
+  "reception_en": "Ported by Takara in 1992 from SNK's 1991 Neo Geo hit, King of the Monsters drew mixed-to-positive reviews for its novel Godzilla-style destruction, tempered by button-mashing wrestling mechanics and missing fighters.",
+  "reception_pt": "Portado pela Takara em 1992 do sucesso de Neo Geo da SNK, King of the Monsters teve recepção mista a positiva pela destruição ao estilo Godzilla, mas perdeu pontos pelos cortes no elenco e combate repetitivo.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (King of the Monsters (video game))",
+  "story_en": "Originally created by SNK for Neo Geo arcades in 1991 and adapted to the Super Nintendo by Takara in 1992, King of the Monsters pits giant kaiju inspired by Godzilla, Ultraman, and King Kong in city-wrecking wrestling matches. Fighters grapple, climb buildings, and collect power-ups to score pins inside electrified city rings.",
+  "story_pt": "Criado originalmente pela SNK para Neo Geo em 1991 e adaptado ao Super Nintendo pela Takara em 1992, King of the Monsters coloca monstros gigantes inspirados em Godzilla, Ultraman e King Kong em combates de luta livre que destroem cidades inteiras. Os jogadores agarram rivais, sobem em prédios e buscam a contagem de três dentro de ringues eletrificados.",
+  "trivia_en": "Due to cartridge space limits, the SNES version cut two monsters (Poison Ghost and Beetle Mania) from the six-character Neo Geo lineup.",
+  "trivia_pt": "Por limitações de espaço no cartucho, a versão de SNES cortou dois monstros (Poison Ghost e Beetle Mania) do elenco original de seis lutadores do Neo Geo.",
+  "x_to_y": [
+    {
+      "game": "King of the Monsters 2",
+      "reason_en": "Reinvents the kaiju brawl as a side-scrolling beat 'em up against alien invaders.",
+      "reason_pt": "Reinventa a pancadaria de monstros como um beat 'em up lateral contra invasores alienígenas.",
+      "type": "series"
+    },
+    {
+      "game": "Super Godzilla",
+      "reason_en": "Another SNES kaiju outing letting players clash directly as the King of the Monsters himself.",
+      "reason_pt": "Outro título de monstros gigantes no SNES estrelado pelo próprio Rei dos Monstros.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Saturday Night Slam Masters",
+      "reason_en": "Delivers far tighter Capcom arcade wrestling mechanics in human scale on the SNES.",
+      "reason_pt": "Entrega mecânicas de luta livre muito mais refinadas da Capcom no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "King of the Monsters",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

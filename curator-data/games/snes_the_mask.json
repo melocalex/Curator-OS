@@ -1,0 +1,42 @@
+{
+  "dev": "Black Pearl Software",
+  "genre": "Action",
+  "hook_en": "Spin into a cartoonish tornado as Stanley Ipkiss, pulling giant mallets and tommy guns out of thin air in this lively movie adaptation.",
+  "hook_pt": "Vire um tornado cartunesco na pele de Stanley Ipkiss sacando marretas gigantes e metralhadoras do nada nesta fiel adaptação do filme.",
+  "id": "snes_the_mask",
+  "player_en": "SNES players love the hilarious cartoon animations, wild shape-shifting powers, and surprising fidelity to the Jim Carrey film—even if the maze hotels are tough.",
+  "player_pt": "Jogadores de SNES adoram as animações hilárias, as transformações malucas e a fidelidade ao filme de Jim Carrey, mesmo com os hotéis labirínticos desafiadores.",
+  "pub": "THQ",
+  "reception_en": "Critics awarded moderately positive reviews at release, applauding its bouncy cartoon visuals, expressive animation, and humorous gadgets.",
+  "reception_pt": "A crítica recebeu o título de forma moderadamente positiva, elogiando o visual cartunesco expressivo, as animações divertidas e as armas cômicas.",
+  "sources": "Wikipedia (The Mask (video game))",
+  "story_en": "Developed by THQ subsidiary Black Pearl Software exclusively for the SNES in 1995, The Mask follows mild-mannered Stanley Ipkiss after he puts on Loki's ancient green mask. Morphing into a zoot-suited whirlwind, he dashes through apartment buildings, the Coco Bongo club, and bank vaults using oversized mallets, horns, and disguises powered by a regenerating Mask meter. The boss battles pit you against pumped-up gangsters and Dorian Tyrell.",
+  "story_pt": "Desenvolvido pela Black Pearl Software (subsidiária da THQ) exclusivamente para o SNES em 1995, The Mask acompanha Stanley Ipkiss após vestir a antiga máscara verde de Loki. Transformado em um furacão de terno amarelo, ele atravessa apartamentos, o clube Coco Bongo e bancos usando marretas gigantes, buzinas e disfarces alimentados pela barra da Máscara. Os chefes colocam você frente a frente com gângsteres e Dorian Tyrell.",
+  "trivia_en": "Unlike most 1995 movie tie-ins that also launched on Sega Genesis, The Mask remained a true Super Nintendo exclusive.",
+  "trivia_pt": "Ao contrário da maioria das adaptações de cinema de 1995 que saíam também para Mega Drive, The Mask foi desenvolvido exclusivamente para o Super Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "Shares wild 90s cartoon animation, slapstick sight gags, and unpredictable side-scrolling action.",
+      "reason_pt": "Compartilha a animação maluca dos anos 90, piadas visuais e ação lateral imprevisível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Animaniacs",
+      "reason_en": "Konami's bright cartoon SNES romp packed with Warner Bros. slapstick humor.",
+      "reason_pt": "A aventura colorida da Konami no SNES cheia de humor pastelão de desenho animado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cool Spot",
+      "reason_en": "Delivers smooth 16-bit mascot platforming with upbeat attitude and responsive jumps.",
+      "reason_pt": "Entrega plataforma 16 bits bem fluida, cheia de carisma e saltos precisos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "The Mask",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

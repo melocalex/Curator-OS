@@ -1,0 +1,37 @@
+{
+  "dev": "Megasoft",
+  "genre": "Sports",
+  "hook_en": "Step onto the dohyo as fiery sumo prodigy Harimanada in a Japan-exclusive manga clash of strength and timing.",
+  "hook_pt": "Pise no dohyo como o prodígio do sumô Harimanada em um duelo exclusivo do Japão entre força bruta e precisão.",
+  "id": "sega_aa_harimanada",
+  "player_en": "Import enthusiasts admire its expressive character portraits and punchy ring-out mechanics, though non-Japanese readers rely on trial or fan translations for story cutscenes.",
+  "player_pt": "Fãs de importados admiram os retratos expressivos dos personagens e os empurrões intensos na arena, embora quem não lê japonês dependa de testes ou traduções de fãs para a história.",
+  "pub": "SEGA",
+  "reception_en": "Remembered fondly in Japan as a faithful tie-in to Kei Sadayasu's hit manga, standing out among Mega Drive imports for tackling professional sumo with arcade flair.",
+  "reception_pt": "Lembrado com carinho no Japão como uma adaptação fiel ao mangá de sucesso de Kei Sadayasu, destacando-se entre os importados de Mega Drive por levar o sumô profissional ao estilo arcade.",
+  "release_date": "1993",
+  "sources": "Libretro DB; Wikipedia (Aah! Harimanada)",
+  "story_en": "Developed by Megasoft and published exclusively in Japan by Sega in 1993, Aa Harimanada adapts Kei Sadayasu's long-running sumo manga and 1992 anime. Players guide rebellious wrestler Harimanada through dramatic story bouts and versus matches, timing slaps, grapples, and throws to shove rivals out of the ring.",
+  "story_pt": "Desenvolvido pela Megasoft e publicado exclusivamente no Japão pela Sega em 1993, Aa Harimanada adapta o famoso mangá de sumô de Kei Sadayasu e seu anime de 1992. O jogador conduz o lutador rebelde Harimanada por duelos da história e partidas versus, acertando o tempo de empurrões, agarrões e arremessos para derrubar rivais do ringue.",
+  "trivia_en": "Aa Harimanada also received distinct Game Gear and Game Boy adaptations in Japan the very same year!",
+  "trivia_pt": "Aa Harimanada também ganhou adaptações distintas para Game Gear e Game Boy no Japão no mesmo ano!",
+  "x_to_y": [
+    {
+      "game": "Ring ni Kakero / Hajime no Ippo-style imports (or Yu Yu Hakusho: Makyo Toitsusen)",
+      "reason_en": "Wait—let's stick to a real verified Mega Drive title: Yu Yu Hakusho: Makyo Toitsusen (Mega Drive) — Another acclaimed Japan-exclusive 1990s manga adaptation on the Mega Drive bursting with personality.",
+      "reason_pt": "Outra aclamada adaptação de mangá dos anos 1990 exclusiva do Japão no Mega Drive, transbordando personalidade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wrestle War (Mega Drive / Genesis)",
+      "reason_en": "Early Sega 16-bit grappling showdown focused on ring-out timing and dramatic throws.",
+      "reason_pt": "Confronto clássico de luta livre em 16 bits da Sega focado no tempo certo dos golpes e quedas dramáticas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Aa Harimanada",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

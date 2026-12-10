@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Racing",
+  "hook_en": "Drop the convertible top, pick your radio track, and tear down branching coastal highways in a red Ferrari!",
+  "hook_pt": "Abaixe a capota da Ferrari vermelha, escolha a rádio e acelere por estradas costeiras com rotas alternativas!",
+  "id": "sega_outrun",
+  "player_en": "Retro drivers still cruise to Magical Sound Shower and chase clean forks across all five sunny destinations.",
+  "player_pt": "Pilotos retrô ainda aceleram ao som de Magical Sound Shower buscando curvas limpas rumo aos cinco destinos ensolarados.",
+  "pub": "Sega",
+  "reception_en": "Celebrated as a strong 16-bit home conversion of Yu Suzuki's revolutionary 1986 arcade classic, capturing its sense of speed, branching forks, and iconic Hiroshi Kawaguchi soundtrack.",
+  "reception_pt": "Celebrado como uma ótima conversão doméstica do revolucionário fliperama de 1986 criado por Yu Suzuki, preservando a sensação de velocidade, as bifurcações e a trilha imortal de Hiroshi Kawaguchi.",
+  "sources": "Libretro DB · Wikipedia (Out Run) · Wikipedia PT",
+  "story_en": "Yu Suzuki famously described his 1986 arcade landmark OutRun not as a race against rivals, but as a pure \"driving\" fantasy. Brought to the Mega Drive in 1991, it puts you in a red Testarossa Spider racing the clock across scenic beaches, ruins, and deserts, choosing left or right at every fork while tuning your car radio.",
+  "story_pt": "Yu Suzuki definia sua criação de 1986 não como uma corrida contra rivais, mas como um jogo de \"direção\" e liberdade. Convertido para o Mega Drive em 1991, coloca você em uma Ferrari Testarossa Spider contra o relógio por praias, ruínas e desertos, escolhendo caminhos a cada bifurcação enquanto sintoniza o rádio do carro.",
+  "trivia_en": "Alongside arcade hits Magical Sound Shower, Passing Breeze, and Splash Wave, the Mega Drive cartridge added an exclusive fourth radio track: Step On Beat.",
+  "trivia_pt": "Além dos três clássicos do fliperama — Magical Sound Shower, Passing Breeze e Splash Wave —, o cartucho do Mega Drive ganhou uma quarta música exclusiva: Step On Beat.",
+  "x_to_y": [
+    {
+      "game": "OutRun 2019",
+      "reason_en": "Sega's rocket-boosted futuristic Mega Drive sequel pushing the highway sprint into sci-fi territory.",
+      "reason_pt": "A continuação futurista no Mega Drive com carros movidos a foguete levando a fórmula à ficção científica.",
+      "type": "series"
+    },
+    {
+      "game": "OutRunners",
+      "reason_en": "The vibrant 1994 Genesis conversion of AM1's arcade follow-up featuring global landmarks and split-screen racing.",
+      "reason_pt": "A versão vibrante de 1994 do sucessor nos fliperamas com pontos turísticos globais e tela dividida.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "OutRun",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

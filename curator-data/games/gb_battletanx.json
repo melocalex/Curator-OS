@@ -1,0 +1,37 @@
+{
+  "dev": "Lucky Chicken Games",
+  "genre": "Action",
+  "hook_en": "Roll through ruined cities in armored tanks and duel rival gangs in GBC's post-apocalyptic arena.",
+  "hook_pt": "Cruze cidades em ruínas com tanques blindados e duele contra gangues rivais nesta arena pós-apocalíptica de GBC.",
+  "id": "gb_battletanx",
+  "player_en": "Remembered as an action-packed overhead tank brawler translating 3DO's N64 hit to portable 2D.",
+  "player_pt": "Lembrado como um jogo dinâmico de combate de tanques em visão aérea que traduz o sucesso do N64 para 2D portátil.",
+  "pub": "The 3DO Company",
+  "reception_en": "Viewed as a decent handheld spinoff with fast top-down tank shooting, though lacking the multiplayer chaos of the console originals.",
+  "reception_pt": "Visto como um derivado portátil decente com tiroteio rápido de tanques, embora sem o caos multijogador dos consoles de mesa.",
+  "release_date": "2000",
+  "sources": "The 3DO Company Catalog · Lucky Chicken Games Credits",
+  "story_en": "Developed by Lucky Chicken Games and published by The 3DO Company in 2000, BattleTanx brings the post-apocalyptic tank-combat franchise to the Game Boy Color. Players pilot heavy Goliath, swift Moto-Tank, and balanced Griffin vehicles from an overhead view, blasting rival gangs across ruined American city blocks.",
+  "story_pt": "Desenvolvido pela Lucky Chicken Games e publicado pela The 3DO Company em 2000, BattleTanx leva a franquia pós-apocalíptica de combate de tanques ao Game Boy Color. Os jogadores pilotam os veículos Goliath, Moto-Tank e Griffin em visão aérea, enfrentando gangues rivais por quarteirões americanos destruídos.",
+  "trivia_en": "In Japan and console ads, 3DO famously promoted BattleTanx with a cheeky stuffed bear mascot strapped to a tank turret.",
+  "trivia_pt": "Nas campanhas da 3DO, BattleTanx ficou famoso pelos comerciais irreverentes que colocavam um ursinho de pelúcia amarrado à torre de um tanque.",
+  "x_to_y": [
+    {
+      "game": "BattleTanx: Global Assault (N64)",
+      "reason_en": "The flagship 3D console sequel famed for four-player split-screen mayhem.",
+      "reason_pt": "A sequência de console em 3D famosa pelas batalhas caóticas para quatro jogadores em tela dividida.",
+      "type": "series"
+    },
+    {
+      "game": "Army Men: Air Combat (GBC)",
+      "reason_en": "Another vehicle-based overhead shooter from The 3DO Company's 2000 GBC slate.",
+      "reason_pt": "Outro jogo de tiro aéreo com veículos do catálogo da The 3DO Company em 2000 no GBC.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "BattleTanx",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

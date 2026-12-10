@@ -1,0 +1,42 @@
+{
+  "dev": "Telenet",
+  "genre": "Platform",
+  "hook_en": "Swap among three mystical heroines on the fly to wield the Valis sword across demon-held realms.",
+  "hook_pt": "Alterne em tempo real entre três heroínas místicas para empunhar a espada Valis contra forças demoníacas.",
+  "id": "sega_valis_iii",
+  "player_en": "Mega Drive players enjoy the agile character-switching and catchy chiptunes, even while wishing for the CD version's cutscenes.",
+  "player_pt": "Jogadores de Mega Drive curtem a troca ágil de personagens e as músicas marcantes, mesmo sentindo falta das cenas animadas da versão em CD.",
+  "pub": "Telenet",
+  "reception_en": "Appreciated on Genesis for its energetic anime aesthetic and three-character gameplay, though reviewers noted it lacked the voice-acted cutscenes of the TurboGrafx-CD original.",
+  "reception_pt": "Elogiado no Mega Drive pela estética anime vibrante e jogabilidade com três personagens, embora críticos tenham notado a ausência das cenas dubladas do TurboGrafx-CD.",
+  "sources": "Libretro DB · Wikipedia (Valis III)",
+  "story_en": "Originally debuting on TurboGrafx-CD in 1990, Telenet brought Valis III to the Sega Genesis in 1991. Schoolgirl Yuko Asou returns to defend Dreamland alongside the whip-wielding Cham and spellcaster Valna, letting players switch characters anytime to overcome demonic legions and platforming traps.",
+  "story_pt": "Estreando originalmente no TurboGrafx-CD em 1990, Valis III chegou ao Mega Drive em 1991 pela Telenet. A estudante Yuko Asou retorna para defender Dreamland ao lado da ágil Cham e da maga Valna, permitindo alternar entre as três a qualquer momento para vencer legiões demoníacas e armadilhas.",
+  "trivia_en": "To fit on a 16-bit cartridge, the Genesis edition trimmed out the CD original's animated cutscenes while preserving all playable stages and character powers.",
+  "trivia_pt": "Para caber no cartucho de 16 bits, a edição de Mega Drive cortou as animações em vídeo do CD, mas manteve todas as fases e habilidades das heroínas.",
+  "x_to_y": [
+    {
+      "game": "Valis: The Fantasm Soldier",
+      "reason_en": "The first chapter of Yuko Asou's magical-sword saga on Mega Drive.",
+      "reason_pt": "O primeiro capítulo da saga da espada mágica de Yuko Asou no Mega Drive.",
+      "type": "series"
+    },
+    {
+      "game": "Syd of Valis",
+      "reason_en": "A quirky, chibi-styled Genesis spin on Valis II.",
+      "reason_pt": "Uma releitura estilizada em versão chibi de Valis II no Mega Drive.",
+      "type": "series"
+    },
+    {
+      "game": "El Viento",
+      "reason_en": "Fellow Telenet-era fast-paced anime action-platformer on Genesis.",
+      "reason_pt": "Outro jogo de ação e plataforma com estilo anime acelerado da mesma era no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Valis III",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

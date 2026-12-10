@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "Defend a whimsical haunted mansion from quirky invaders in an eccentric GBA adventure listing.",
+  "hook_pt": "Defenda uma mansão encantada cheia de criaturas excêntricas contra invasores curiosos no GBA.",
+  "id": "gba_ghost_horse_fantasy_house_imaginary_invade",
+  "player_en": "Collectors enjoy the colorful, Saturday-morning cartoon energy hidden behind its delightfully garbled archive title.",
+  "player_pt": "Colecionadores se divertem com a energia de desenho animado escondida por trás do título deliciosamente truncado do acervo.",
+  "pub": "Unknown",
+  "reception_en": "With no documented press coverage under this unverified catalog name, its reception remains unrecorded.",
+  "reception_pt": "Sem cobertura de imprensa documentada sob este nome de catálogo não verificado, sua recepção permanece sem registro.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Ghost Horse Fantasy House - Imaginary Invaders combines spooky-house exploration with lighthearted action against bizarre intruders. Like many entries in multi-language GBA sets, its title suggests a literal translation of a cartoon tie-in centered on imaginary creatures and haunted halls. No confirmed studio or publication details accompany the record.",
+  "story_pt": "Ghost Horse Fantasy House - Imaginary Invaders mistura exploração de casarão mal-assombrado com ação leve contra invasores bizarros. Como muitas entradas em pacotes multilíngues de GBA, o nome sugere a tradução literal de uma adaptação animada repleta de criaturas imaginárias e corredores assombrados. Não há dados confirmados de estúdio ou publicação no registro.",
+  "trivia_en": "Words like \"Imaginary Invaders\" frequently point back to 2000s animated series tie-ins whose subtitles were translated word-for-word in Asian ROM lists.",
+  "trivia_pt": "Termos como \"Imaginary Invaders\" frequentemente remetem a adaptações de desenhos dos anos 2000 cujos subtítulos foram traduzidos palavra por palavra em listas asiáticas.",
+  "x_to_y": [
+    {
+      "game": "gba_ghost_horse_elf",
+      "reason_en": "Another whimsically named supernatural entry from the same archival set.",
+      "reason_pt": "Outra entrada sobrenatural de nome curioso vinda do mesmo acervo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Foster's Home for Imaginary Friends (GBA)",
+      "reason_en": "For charming GBA platforming built around imaginary cartoon companions.",
+      "reason_pt": "Pela plataforma encantadora no GBA estrelada por amigos imaginários de desenho animado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ghost Horse Fantasy House - Imaginary Invaders",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

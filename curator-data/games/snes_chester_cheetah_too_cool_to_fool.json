@@ -1,0 +1,36 @@
+{
+  "dev": "Kaneko",
+  "genre": "Platform",
+  "hook_en": "Help Cheetos mascot Chester Cheetah track down his stolen scooter parts across quirky cartoon stages.",
+  "hook_pt": "Ajude o mascote Chester Cheetah a recuperar as peças roubadas de sua moto em fases cartunescas cheias de humor.",
+  "id": "snes_chester_cheetah_too_cool_to_fool",
+  "player_en": "Collectors remember it as an oddball slice of '90s mascot fever, noting its stiff jumping physics alongside colorful cartoon animations.",
+  "player_pt": "Colecionadores lembram do jogo como uma relíquia curiosa da febre dos mascotes nos anos 90, destacando as animações coloridas apesar dos saltos travados.",
+  "pub": "Kaneko",
+  "reception_en": "Received mixed-to-cool reviews upon release, often criticized for slippery platforming controls despite playful visuals.",
+  "reception_pt": "Recebeu críticas mornas no lançamento, sendo frequentemente cobrado pelos controles escorregadios apesar do visual simpático.",
+  "sources": "Libretro DB · Historical archives",
+  "story_en": "Developed and published by Kaneko in 1992, Too Cool to Fool starred Frito-Lay's sunglasses-wearing Cheetos mascot during the peak of 1990s corporate mascot platformers. When villainous Mean Eugene steals Chester's prized motorcycle and scatters its parts across Four Corners Zoo, Chester sets out on foot to reassemble his ride. The game leans heavily on oversized cartoon sprites, slapstick hazards, and cheesy puns tailored to snack-aisle nostalgia.",
+  "story_pt": "Desenvolvido e publicado pela Kaneko em 1992, Too Cool to Fool colocou o famoso mascote dos salgadinhos Cheetos no auge dos jogos de plataforma publicitários dos anos 90. Quando o vilão Mean Eugene rouba a moto de Chester e espalha suas peças pelo zoológico, o felino parte a pé para montá-la de novo. O título aposta em sprites grandes e expressivos, armadilhas cartunescas e muito bom humor nostálgico.",
+  "trivia_en": "In true '90s advergame fashion, Chester's health is restored by collecting bags of Cheetos Cheese Paws hidden throughout the stages.",
+  "trivia_pt": "Seguindo a cartilha dos jogos publicitários dos anos 90, Chester recupera energia coletando saquinhos de Cheetos espalhados pelas fases.",
+  "x_to_y": [
+    {
+      "game": "Chester Cheetah: Wild Wild Quest",
+      "reason_en": "The 1994 sequel offering bigger levels and a coast-to-coast road trip.",
+      "reason_pt": "A sequência de 1994, com fases maiores e uma viagem pelos Estados Unidos.",
+      "type": "series"
+    },
+    {
+      "game": "Cool Spot",
+      "reason_en": "A far more polished 16-bit snack-brand mascot platformer starring 7 Up's red dot.",
+      "reason_pt": "Outro mascote publicitário dos 16 bits, estrelado pelo ponto vermelho da 7 Up com jogabilidade bem mais polida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Chester Cheetah - Too Cool to Fool",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

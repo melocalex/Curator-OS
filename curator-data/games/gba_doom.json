@@ -1,0 +1,37 @@
+{
+  "dev": "David A. Palmer Productions",
+  "genre": "Action / First-Person Shooter",
+  "hook_en": "Blast demons through Phobos corridors in your pocket as the legendary 1993 FPS pioneer storms the Game Boy Advance.",
+  "hook_pt": "Exploda demônios pelos corredores de Phobos no bolso com a chegada do lendário pioneiro dos FPS de 1993 ao Game Boy Advance.",
+  "id": "gba_doom",
+  "player_en": "Handheld enthusiasts appreciate its smooth frame rate and four-player link deathmatch, even while noting the censored green demon blood.",
+  "player_pt": "Entusiastas elogiam a boa fluidez e o multiplayer deathmatch para quatro jogadores via cabo link, apesar do sangue verde censurado.",
+  "pub": "Activision / id Software",
+  "reception_en": "Earned positive reviews for successfully bringing fast-paced Doom action to a Nintendo handheld years before portable FPS games became common.",
+  "reception_pt": "Recebeu críticas positivas por levar a ação veloz de Doom a um portátil da Nintendo muito antes de jogos de tiro em primeira pessoa serem comuns no bolso.",
+  "release_date": "2001-11-05",
+  "sources": "Libretro DB · GBA Release Records",
+  "story_en": "Published by Activision under license from id Software in 2001, this GBA adaptation of the 1993 PC landmark was programmed by David A. Palmer Productions using the Southpaw engine. Rather than running id's original code, it recreates the Mars-moon campaign and multiplayer deathmatch specifically for Nintendo's 32-bit handheld.",
+  "story_pt": "Publicado pela Activision sob licença da id Software em 2001, este port de GBA do marco de 1993 foi programado pela David A. Palmer Productions com o motor Southpaw. Em vez de rodar o código original de PC, ele recria a campanha espacial e o deathmatch para o portátil de 32 bits da Nintendo.",
+  "trivia_en": "The GBA port borrowed its simplified level layouts and green-blooded enemy edits from the earlier Atari Jaguar version to keep frame rates brisk.",
+  "trivia_pt": "A versão de GBA adotou mapas simplificados e sangue verde inspirados na edição de Atari Jaguar para manter a taxa de quadros sempre ágil.",
+  "x_to_y": [
+    {
+      "game": "Doom II (GBA)",
+      "reason_en": "The 2002 GBA follow-up with full PC-accurate levels, red blood, and the Super Shotgun.",
+      "reason_pt": "A sequência de 2002 no GBA com fases fiéis ao PC, sangue vermelho e a Super Shotgun.",
+      "type": "series"
+    },
+    {
+      "game": "Duke Nukem Advance",
+      "reason_en": "Widely hailed as one of the sharpest native first-person shooters built for GBA.",
+      "reason_pt": "Amplamente considerado um dos jogos de tiro em primeira pessoa mais impressionantes feitos para o GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Doom",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

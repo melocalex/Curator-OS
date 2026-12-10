@@ -1,0 +1,36 @@
+{
+  "dev": "BlueSky Software",
+  "genre": "Action RPG / Cyberpunk",
+  "hook_en": "Jack into the Matrix, hire street-samurai runners, and take risky corporate jobs across a gritty 2058 Seattle in Sega's open-ended cyberpunk RPG.",
+  "hook_pt": "Conecte-se à Matrix, contrate mercenários de rua e aceite missões corporativas arriscadas na Seattle de 2058 neste RPG cyberpunk aberto.",
+  "id": "sega_shadowrun",
+  "player_en": "Cult RPG fans revere it as one of the finest tabletop adaptations ever put on a 16-bit cartridge, praising its open-ended jobs and thrilling Matrix hacking.",
+  "player_pt": "Fãs cult de RPG reverenciam o título como uma das melhores adaptações de RPG de mesa nos 16 bits, elogiando as missões livres e a invasão à Matrix.",
+  "pub": "Sega",
+  "reception_en": "Celebrated by RPG fans and retrospective critics for capturing the bleak spirit, real-time tactical combat, and hacking depth of FASA's tabletop universe.",
+  "reception_pt": "Celebrado por fãs de RPG e críticas retrospectivas por capturar com precisão o espírito sombrio, o combate tático em tempo real e a profundidade hacker do universo de mesa da FASA.",
+  "sources": "Libretro DB · Wikipedia (Shadowrun (1994 video game))",
+  "story_en": "Developed by BlueSky Software and published by Sega in 1994, the Genesis Shadowrun stands apart from the 1993 SNES title by embracing an open-ended sandbox structure faithful to FASA's tabletop RPG. As Joshua investigates his brother's murder in future Seattle, players can grind reputation through procedural \"shadowruns\"—assassinations, courier drops, and corporate Matrix heists—while upgrading cyberware and recruiting party members. Its blend of magic, chrome, and freedom feels remarkably ahead of its time.",
+  "story_pt": "Desenvolvido pela BlueSky Software e publicado pela Sega em 1994, o Shadowrun de Mega Drive diferencia-se totalmente da versão de SNES de 1993 ao adotar uma estrutura aberta fiel ao RPG de mesa da FASA. Enquanto Joshua investiga o assassinato do irmão na Seattle futurista, é possível ganhar reputação cumprindo contratos livres — escoltas, roubos corporativos e invasões na Matrix — enquanto instala implantes cibernéticos e recruta aliados. Sua mistura de magia, cromo e liberdade estava muito à frente do seu tempo.",
+  "trivia_en": "Inputting the secret \"ABBACAB\" code at the pocket secretary opens a famous cheat menu—a nod to Genesis (the band) and their 1981 album Abacab!",
+  "trivia_pt": "Digitar o código secreto \"ABBACAB\" no computador de bolso abre um famoso menu de trapaças — uma homenagem direta ao álbum Abacab (1981), da banda Genesis!",
+  "x_to_y": [
+    {
+      "game": "Shadowrun (SNES)",
+      "reason_en": "A completely different, story-driven isometric cyberpunk RPG based on the same tabletop world.",
+      "reason_pt": "Um RPG cyberpunk isométrico totalmente diferente e focado em narrativa baseado no mesmo universo.",
+      "type": "series"
+    },
+    {
+      "game": "Phantasy Star IV: The End of the Millennium",
+      "reason_en": "Another pinnacle of 16-bit Sega sci-fi role-playing ambition.",
+      "reason_pt": "Outro ápice da ambição dos RPGs de ficção científica no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Shadowrun",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

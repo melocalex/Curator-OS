@@ -1,0 +1,36 @@
+{
+  "dev": "Dimension Creative Designs",
+  "genre": "Shooter",
+  "hook_en": "Infiltrate a towering biotech facility in a moody 3D first-person cyberpunk stealth shooter on Mega Drive.",
+  "hook_pt": "Infiltre-se em uma instalação biotecnológica sombria neste jogo cyberpunk de tiro em primeira pessoa no Mega Drive.",
+  "id": "sega_corporation",
+  "player_en": "Retro explorers admire its ambitious 16-bit pseudo-3D engine, RPG-style hacking, and tense atmosphere, despite steep difficulty.",
+  "player_pt": "Exploradores retrô admiram seu ambicioso motor pseudo-3D nos 16 bits, o sistema de invasão estilo RPG e a atmosfera tensa, apesar da dificuldade elevada.",
+  "pub": "Core Design / Virgin Games",
+  "reception_en": "Praised for technical ambition on 16-bit hardware, though critics noted its sluggish frame rate and unforgiving labyrinthine design.",
+  "reception_pt": "Elogiado pela ambição técnica no hardware de 16 bits, embora a crítica tenha apontado taxa de quadros lenta e labirintos implacáveis.",
+  "sources": "Libretro DB · Wikipedia (Corporation (video game))",
+  "story_en": "Originally crafted by Dimension Creative Designs for home computers in 1990 and brought to the Mega Drive in 1992 (retitled Cyber-Cop in North America), Corporation drops an augmented agent into a rogue genetics lab. Mixing early first-person polygon-and-sprite visuals with stealth gadgets, locks, and inventory management, it pushed the Genesis into unusually cerebral sci-fi territory.",
+  "story_pt": "Criado pela Dimension Creative Designs para computadores em 1990 e adaptado para o Mega Drive em 1992 (chamado Cyber-Cop na América do Norte), Corporation envia um agente cibernético a um laboratório genético fora de controle. Misturando visuais iniciais em primeira pessoa com furtividade, invasão de sistemas e inventário, levou o console a um território sci-fi incomum.",
+  "trivia_en": "Long before System Shock, Corporation featured security cameras, motion trackers, and different playable agents with distinct cybernetic stats.",
+  "trivia_pt": "Muito antes de System Shock, Corporation já trazia câmeras de segurança, detectores de movimento e agentes jogáveis com atributos cibernéticos próprios.",
+  "x_to_y": [
+    {
+      "game": "Zero Tolerance",
+      "reason_en": "Another ambitious Sega Genesis first-person sci-fi shooter pushing the console's limits.",
+      "reason_pt": "Outro ambicioso jogo de tiro em primeira pessoa de ficção científica que levou o Mega Drive ao limite.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shadowrun (Sega Genesis)",
+      "reason_en": "Shares gritty cyberpunk infiltration and tense corporate-espionage atmosphere on the same system.",
+      "reason_pt": "Compartilha o clima cyberpunk sombrio de espionagem corporativa no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Corporation",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Action / Run and Gun",
+  "hook_en": "Commandeer enemy mechs and gunships across six explosive battlefields in Irem's full-titled Terror Island blitz.",
+  "hook_pt": "Assuma o controle de mechas e helicópteros inimigos por seis campos de batalha explosivos nesta ofensiva na Ilha do Terror.",
+  "id": "snes_gunforce_battle_fire_engulfed_terror_islan",
+  "player_en": "Action fans enjoy its arcade-style vehicle pickups and two-player co-op chaos across bridges, jungles, and fortresses.",
+  "player_pt": "Fãs de ação curtem a coleta de veículos ao estilo arcade e o caos cooperativo para dois jogadores entre pontes, selvas e fortalezas.",
+  "pub": "Irem",
+  "reception_en": "Remembered as an ambitious, gritty arcade conversion held back slightly by its uneven SNES performance during busy firefights.",
+  "reception_pt": "Lembrado como uma conversão arcade ambiciosa e intensa, limitada apenas pelo desempenho irregular no SNES durante tiroteios mais pesados.",
+  "release_date": "1992-11-27",
+  "sources": "Libretro DB · Wikipedia (GunForce)",
+  "story_en": "Carrying the full subtitle from Irem's 1991 coin-op, GunForce: Battle Fire Engulfed Terror Island tasks two commandos with storming jungles, military bases, and high-altitude cables. Every stage drops drivable tanks, jeeps, and aerial gunships directly into the firefight, allowing players to turn enemy hardware against the syndicate.",
+  "story_pt": "Trazendo o subtítulo completo do arcade de 1991 da Irem, GunForce: Battle Fire Engulfed Terror Island envia dois comandos por selvas, bases militares e teleféricos sob fogo pesado. Cada fase oferece tanques, jipes e helicópteros pilotáveis no meio da ação para virar o arsenal inimigo contra o próprio sindicato.",
+  "trivia_en": "Its 1994 arcade-only sequel, GunForce II (Geo Storm in Japan), served as the direct creative bridge to Metal Slug's signature pixel-art explosions and vehicle combat.",
+  "trivia_pt": "Sua sequência exclusiva dos fliperamas em 1994, GunForce II (Geo Storm no Japão), serviu de ponte direta para as explosões em pixel e combates com veículos de Metal Slug.",
+  "x_to_y": [
+    {
+      "game": "GunForce",
+      "reason_en": "The standard release title of the same Bits Studios SNES port.",
+      "reason_pt": "O título padrão da mesma conversão de SNES feita pela Bits Studios.",
+      "type": "series"
+    },
+    {
+      "game": "Super Turrican",
+      "reason_en": "Polished SNES run-and-gun action brimming with beam weapons and towering bosses.",
+      "reason_pt": "Ação polida de corrida e tiros no SNES repleta de raios de energia e chefes gigantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Metal Slug",
+      "reason_en": "The Neo Geo masterpiece built by former GunForce team members at Nazca.",
+      "reason_pt": "A obra-prima de Neo Geo criada por ex-integrantes da equipe de GunForce na Nazca.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "GunForce - Battle Fire Engulfed Terror Island",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

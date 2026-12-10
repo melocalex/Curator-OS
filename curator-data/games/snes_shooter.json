@@ -1,0 +1,37 @@
+{
+  "dev": "Punk Development",
+  "genre": "Shooter",
+  "hook_en": "Examine an elusive, undocumented SNES shoot-'em-up prototype cataloged under Punk Development in preservation archives.",
+  "hook_pt": "Conheça um protótipo raro e pouco documentado de jogo de tiro no SNES catalogado sob o estúdio Punk Development em arquivos de preservação.",
+  "id": "snes_shooter",
+  "player_en": "Preservationists note this entry mainly as an obscure prototype artifact in archival ROM databases rather than a widely played commercial release.",
+  "player_pt": "Preservacionistas registram este título principalmente como uma curiosidade obscura de arquivo e prototipagem em bancos de ROMs, não como um lançamento comercial conhecido.",
+  "pub": "Unreleased",
+  "reception_en": "As an unreleased and largely undocumented project attributed to Punk Development, Shooter never received retail distribution or contemporary press reviews.",
+  "reception_pt": "Por se tratar de um projeto não lançado comercialmente e pouco documentado atribuído à Punk Development, Shooter não chegou às lojas nem recebeu análises da imprensa na época.",
+  "release_date": "Unreleased",
+  "sources": "Libretro DB · SNES Preservation Archives",
+  "story_en": "Cataloged simply as 'Shooter' in preservation databases like Libretro DB and attributed to Punk Development, this obscure SNES entry represents an unreleased or early prototype shoot-'em-up project. Little public documentation survives regarding its intended publisher or target release window, placing it among the many experimental 16-bit builds preserved purely through ROM archiving efforts.",
+  "story_pt": "Catalogado simplesmente como 'Shooter' em bancos de preservação como o Libretro DB e atribuído ao estúdio Punk Development, este registro obscuro do SNES representa um protótipo inicial ou projeto inédito de tiro. Quase não há documentação pública sobre sua possível publicadora ou janela de lançamento prevista, figurando entre os diversos testes de 16 bits preservados apenas por acervos digitais.",
+  "trivia_en": "Placeholder titles like 'Shooter' frequently appear in cartridge headers and developer test ROMs when a project is canceled before receiving official branding.",
+  "trivia_pt": "Títulos genéricos como 'Shooter' apareciam com frequência em cabeçalhos de cartuchos e ROMs de teste quando um projeto era cancelado antes de ganhar um nome comercial definitivo.",
+  "x_to_y": [
+    {
+      "game": "R-Type III: The Third Lightning",
+      "reason_en": "A flagship commercial SNES side-scrolling shooter showing the pinnacle of 16-bit arcade craft.",
+      "reason_pt": "Um dos maiores expoentes comerciais de nave no SNES, mostrando o ápice técnico do gênero nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Megaforce",
+      "reason_en": "Compile's blistering vertical SNES shoot-'em-up renowned for smooth slowdown-free action.",
+      "reason_pt": "O frenético jogo de nave vertical da Compile no SNES, famoso pela ação fluida sem engasgos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Shooter",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

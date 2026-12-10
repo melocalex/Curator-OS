@@ -1,0 +1,36 @@
+{
+  "dev": "Spectrum HoloByte",
+  "genre": "Puzzle",
+  "hook_en": "Catch falling letter tiles and spell winning words before the stack hits the top in this Tetris spin-off.",
+  "hook_pt": "Encaixe letras que caem para formar palavras antes que a pilha chegue ao topo neste derivado de Tetris.",
+  "id": "snes_wordtris",
+  "player_en": "Word-puzzle fans love the brain-teasing rush of spotting quick anagrams under pressure, though multiplayer steals the spotlight.",
+  "player_pt": "Fãs de caça-palavras adoram a adrenalina de montar anagramas sob pressão, especialmente nos duelos para dois jogadores.",
+  "pub": "Nintendo",
+  "reception_en": "Praised as an inventive twist on falling-block puzzles that rewards vocabulary and spatial thinking, even if slower than classic Tetris.",
+  "reception_pt": "Elogiado como uma variação criativa dos quebra-cabeças de blocos que recompensa vocabulário e raciocínio espacial, ainda que mais cadenciado que Tetris.",
+  "sources": "Libretro DB · Wikipedia (Wordtris)",
+  "story_en": "Designed by Sergei Utkin, Vyacheslav Tsoy, and Armen Sarkissian for Spectrum HoloByte in 1991, Wordtris reimagines Tetris using falling alphabet tiles instead of geometric blocks. Nintendo published the Super Nintendo port in 1992, adding clean 16-bit presentation, versus modes, and an expanded dictionary. Players guide descending letters across water-or-ledge columns to spell valid English words horizontally or vertically, clearing space and chaining combos.",
+  "story_pt": "Criado por Sergei Utkin, Vyacheslav Tsoy e Armen Sarkissian para a Spectrum HoloByte em 1991, Wordtris reinventa Tetris usando blocos de letras no lugar de peças geométricas. A Nintendo publicou a versão de Super Nintendo em 1992, acrescentando visual 16 bits limpo, modo competitivo e dicionário ampliado. Os jogadores posicionam as letras que caem para formar palavras em inglês na horizontal ou vertical, abrindo espaço e gerando combos.",
+  "trivia_en": "Co-creator Armen Sarkissian later entered politics and served as the President of Armenia from 2018 to 2022.",
+  "trivia_pt": "Um dos cocriadores do jogo, Armen Sarkissian, seguiu carreira política e tornou-se presidente da Armênia entre 2018 e 2022.",
+  "x_to_y": [
+    {
+      "game": "Tetris 2",
+      "reason_en": "Another 1990s falling-piece Tetris follow-up with color-matching twists.",
+      "reason_pt": "Outra variação dos anos 90 de Tetris com regras próprias de combinação.",
+      "type": "series"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Offers similarly frantic 16-bit puzzle depth with chain combos and versus play.",
+      "reason_pt": "Oferece profundidade parecida no SNES com combos em cadeia e modo competitivo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Wordtris",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

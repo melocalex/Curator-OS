@@ -1,0 +1,36 @@
+{
+  "dev": "Virgin",
+  "genre": "Beat'em Up",
+  "hook_en": "Clean up gritty city streets with pipes, knives, and even firearms in Virgin's rebellious handheld Double Dragon.",
+  "hook_pt": "Limpe ruas sombrias usando canos, facas e até armas de fogo nesta releitura rebelde e portátil de Double Dragon.",
+  "id": "gg_double_dragon",
+  "player_en": "Curious retro fans note its unexpectedly dark urban tone and link-cable multiplayer, though beat-'em-up veterans find the hitboxes and pacing rougher than the NES and SMS versions.",
+  "player_pt": "Jogadores curiosos destacam o clima urbano surpreendentemente pesado e o multiplayer via cabo link, embora veteranos notem controles e colisões mais rústicos que no NES e no Master System.",
+  "pub": "Virgin",
+  "reception_en": "Received mixed reviews at launch; reviewers appreciated the gritty original levels and two-player Gear-to-Gear support, while criticizing stiff enemy AI and uneven combat flow.",
+  "reception_pt": "Teve recepção mista no lançamento; críticos elogiaram os cenários inéditos e o suporte a dois jogadores via cabo Gear-to-Gear, mas criticaram a inteligência artificial rígida e o combate irregular.",
+  "sources": "Libretro DB · Wikipedia (Double Dragon (video game))",
+  "story_en": "Rather than porting Technos Japan's 1987 arcade hit or the Master System edition, Virgin Interactive created a radically different Double Dragon for the Game Gear in 1993. Billy and Jimmy Lee still battle street gangs across neon-lit alleys, rooftops, and subways, but the combat leans heavily into weapon pickups—including handguns alongside traditional knives and pipes. A Gear-to-Gear Link Cable option also lets two players team up or spar head-to-head.",
+  "story_pt": "Em vez de converter o fliperama de 1987 da Technos Japan ou a versão de Master System, a Virgin Interactive criou um Double Dragon totalmente diferente para o Game Gear em 1993. Billy e Jimmy Lee ainda enfrentam gangues por becos iluminados por neon, telhados e metrôs, mas o combate dá grande destaque a armas espalhadas pelo chão — incluindo pistolas além das tradicionais facas e canos. O suporte ao cabo Gear-to-Gear ainda permite jogar em dupla ou em duelo.",
+  "trivia_en": "This Western-developed Game Gear cartridge never received a Japanese release, making it one of the most unconventional detours in the entire Double Dragon catalog.",
+  "trivia_pt": "Este cartucho desenvolvido no Ocidente nunca chegou a ser lançado no Japão, tornando-se um dos desvios mais incomuns de toda a franquia Double Dragon.",
+  "x_to_y": [
+    {
+      "game": "Battletoads (Game Gear)",
+      "reason_en": "Another tough 1993 handheld brawler carrying on the arcade beat-'em-up spirit.",
+      "reason_pt": "Outro beat 'em up portátil desafiador de 1993 com espírito direto dos fliperamas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Double Dragon (Arcade)",
+      "reason_en": "Technos Japan's foundational 1987 coin-op classic that launched the belt-scrolling brawler boom.",
+      "reason_pt": "O clássico fundacional de 1987 da Technos Japan que consolidou o gênero beat 'em up nos fliperamas.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Double Dragon",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

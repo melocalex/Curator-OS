@@ -1,0 +1,36 @@
+{
+  "dev": "Illusion Softworks / Virgin Interactive",
+  "genre": "Gambling",
+  "hook_en": "Stroll the neon-lit floor of Las Vegas's iconic resort to test your luck at blackjack, roulette, slots, and video poker in 16 bits.",
+  "hook_pt": "Passeie pelo salão iluminado do famoso cassino de Las Vegas para testar a sorte no blackjack, roleta, caça-níqueis e pôquer em 16 bits.",
+  "id": "snes_super_caesars_palace",
+  "player_en": "Retro players treat it as a surprisingly cozy virtual casino sandbox, enjoying the top-down lobby stroll and mouse support alongside quick card hands.",
+  "player_pt": "Jogadores retrô encaram o título como um passeio nostálgico de cassino, curtindo caminhar pelo salão com visão aérea e até usar o SNES Mouse nas mesas.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Critics found it a competent and atmospheric casino package with solid game variety, though naturally lacking real-world stakes.",
+  "reception_pt": "A crítica considerou o pacote competente e atmosférico, com boa variedade de mesas, ainda que naturalmente limitado pela falta de apostas reais.",
+  "sources": "Libretro DB · Wikipedia (Super Caesars Palace)",
+  "story_en": "Published by Virgin in 1993, Super Caesars Palace expands upon earlier casino releases by letting players walk around a digitized floor of the famed Las Vegas hotel-casino. Alongside staples like keno, roulette, craps, and horse racing, it supports the Super NES Mouse for clicking chips and spinning reels with ease.",
+  "story_pt": "Publicado pela Virgin em 1993, Super Caesars Palace expande jogos anteriores de cassino permitindo circular pelo salão do famoso hotel de Las Vegas. Além de clássicos como keno, roleta, dados e corridas virtuais, o cartucho oferece suporte ao Super NES Mouse para apostar fichas com praticidade.",
+  "trivia_en": "The game supports the Super NES Mouse accessory, making table navigation and chip placement much faster than using a standard D-pad.",
+  "trivia_pt": "O jogo tem suporte oficial ao acessório Super NES Mouse, tornando a escolha de fichas e apostas bem mais ágil do que no direcional comum.",
+  "x_to_y": [
+    {
+      "game": "Vegas Stakes",
+      "reason_en": "Nintendo's own 16-bit Las Vegas casino hit featuring charming rival gamblers and story moments.",
+      "reason_pt": "O famoso título de cassino da própria Nintendo no SNES, com rivais carismáticos e eventos narrativos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Caesars Palace",
+      "reason_en": "The Genesis/Game Gear sibling offering the same Virgin casino floor on Sega consoles.",
+      "reason_pt": "A contraparte de Mega Drive e Game Gear que leva o mesmo salão da Virgin aos consoles da Sega.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Caesars Palace",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

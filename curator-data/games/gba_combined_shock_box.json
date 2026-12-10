@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Compilation",
+  "hook_en": "A mysterious multi-title catalog entry whose literal name hints at an action-packed compilation cart.",
+  "hook_pt": "Um registro enigmático de catálogo cujo nome literal sugere uma coletânea repleta de ação.",
+  "id": "gba_combined_shock_box",
+  "player_en": "Retro archivists document entries like this mainly to identify regional multi-game cartridges and distinguish them from official single releases.",
+  "player_pt": "Arquivistas retrô registram entradas como esta principalmente para identificar cartuchos coletâneas regionais e diferenciá-los de lançamentos oficiais individuais.",
+  "pub": "Unknown",
+  "reception_en": "No official press reviews or contemporary retail ratings are recorded for this unverified compilation listing.",
+  "reception_pt": "Não existem análises da imprensa oficial ou avaliações comerciais registradas para esta listagem de coletânea.",
+  "sources": "GBA Retro Catalog (unverified regional listing)",
+  "story_en": "Recorded under the literal English title \"Combined shock box,\" this entry lacks confirmed developer, publisher, and release year metadata in standard GBA archives. Titles phrased this way in regional ROM catalogs often point to unofficial multi-game cartridges or translated compilation packs.",
+  "story_pt": "Registrado sob o título literal \"Combined shock box\", este item não conta com dados confirmados de estúdio, publicadora ou ano nos arquivos padrão de GBA. Nomes formulados assim em catálogos regionais costumam indicar cartuchos multijogos ou pacotes compilados traduzidos.",
+  "trivia_en": "Multi-game cartridges and \"box\" compilations were widespread across informal GBA markets, bundling unrelated titles under flashy names.",
+  "trivia_pt": "Cartuchos multijogos e coletâneas com nomes chamativos circularam bastante em mercados alternativos do GBA, reunindo vários títulos no mesmo pacote.",
+  "x_to_y": [
+    {
+      "game": "2 Games in 1: Columns Crown & ChuChu Rocket!",
+      "reason_en": "An official GBA twin-pack showcasing how Sega bundled two handheld hits on one cart.",
+      "reason_pt": "Um pacote oficial \"2 em 1\" de GBA que mostra como a Sega reunia dois sucessos em um único cartucho.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Konami Collector's Series: Arcade Advanced",
+      "reason_en": "An authentic official compilation packing six classic Konami arcade games onto a single GBA cart.",
+      "reason_pt": "Uma coletânea oficial autêntica que reúne seis clássicos de fliperama da Konami em um só cartucho de GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Combined shock box",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

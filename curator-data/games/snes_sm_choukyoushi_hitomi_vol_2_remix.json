@@ -1,0 +1,37 @@
+{
+  "dev": "EJ Corporation",
+  "genre": "Adult",
+  "hook_en": "A revised 1994 edition of EJ Corporation's second unlicensed Super Famicom adult visual novel volume.",
+  "hook_pt": "Uma edição revisada de 1994 do segundo volume da série não licenciada de visual novels da EJ Corporation no Super Famicom.",
+  "id": "snes_sm_choukyoushi_hitomi_vol_2_remix",
+  "player_en": "Archival collectors note Vol. 2 Remix as EJ Corporation's self-published revision of the second volume, kept for completeness in No-Intro and Libretro preservation sets.",
+  "player_pt": "Colecionadores de arquivo registram o Vol. 2 Remix como a revisão autopublicada pela EJ Corporation do segundo volume, mantida para completude em acervos de preservação.",
+  "pub": "EJ Corporation",
+  "reception_en": "Like the rest of the unlicensed Hitomi catalog, Vol. 2 Remix operated outside official Nintendo licensing and received no press coverage.",
+  "reception_pt": "Como o restante do catálogo não licenciado Hitomi, o Vol. 2 Remix circulou fora do licenciamento oficial da Nintendo e não teve cobertura da imprensa.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Super Famicom Unlicensed Preservation Archives",
+  "story_en": "Released in 1994 directly by EJ Corporation without Seibu Kikaku's publishing credit, SM Choukyoushi Hitomi Vol. 2 Remix revisits the second volume of the unlicensed Super Famicom visual novel series. Featuring tweaks to scenes and presentation over the initial Vol. 2 disk, it reflects EJ Corporation's direct-to-hobbyist distribution model on floppy media for backup hardware.",
+  "story_pt": "Lançado em 1994 diretamente pela EJ Corporation sem o crédito de publicação da Seibu Kikaku, SM Choukyoushi Hitomi Vol. 2 Remix revisita o segundo volume da série não licenciada de visual novels no Super Famicom. Com ajustes de cenas e apresentação em relação ao disco original do Vol. 2, reflete a venda direta ao público em disquetes para aparelhos de backup.",
+  "trivia_en": "Despite the word 'Remix' in its title, it remains a static visual novel revision rather than a musical or minigame collection.",
+  "trivia_pt": "Apesar da palavra 'Remix' no título, trata-se de uma revisão de visual novel estática, e não de uma coletânea musical ou de minijogos.",
+  "x_to_y": [
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 2",
+      "reason_en": "The original 1994 release of Volume 2 preceding this revised Remix version.",
+      "reason_pt": "O lançamento original de 1994 do Volume 2 que antecedeu esta versão Remix revisada.",
+      "type": "series"
+    },
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 3",
+      "reason_en": "The third mainline entry produced by EJ Corporation the following year.",
+      "reason_pt": "O terceiro capítulo principal produzido pela EJ Corporation no ano seguinte.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "SM Choukyoushi Hitomi Vol. 2 Remix",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

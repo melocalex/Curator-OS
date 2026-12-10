@@ -1,0 +1,36 @@
+{
+  "dev": "Ertain",
+  "genre": "Strategy",
+  "hook_en": "Call forth mythical beasts and outmaneuver rival tacticians on grid battlegrounds in this Japan-only GBA strategy gem.",
+  "hook_pt": "Invoque feras míticas e supere estrategistas rivais em tabuleiros táticos nesta pérola japonesa exclusiva do GBA.",
+  "id": "gba_monster_summoner",
+  "player_en": "Tactical-RPG import fans appreciate its brisk card-and-summon battles, monster fusion twists, and clean pixel presentation.",
+  "player_pt": "Fãs de RPG tático importado valorizam as batalhas ágeis com invocações, os sistemas de fusão e a apresentação limpa em pixel art.",
+  "pub": "Ertain",
+  "reception_en": "A niche 2004 Japan-only strategy release respected by import collectors for its accessible monster-command mechanics.",
+  "reception_pt": "Um título estratégico de nicho lançado em 2004 apenas no Japão, respeitado por colecionadores de importados pelas mecânicas acessíveis de comando de monstros.",
+  "sources": "Libretro DB",
+  "story_en": "Monster Summoner is a 2004 strategy game developed and published by Ertain exclusively in Japan for the Game Boy Advance. Blending classic turn-based board tactics with creature-summoning mechanics, players deploy summoned monsters across square grids to seize territory and defeat enemy commanders. Balancing summoning costs with elemental advantages forms the core of every skirmish.",
+  "story_pt": "Monster Summoner é um jogo de estratégia de 2004 desenvolvido e publicado pela Ertain exclusivamente no Japão para o Game Boy Advance. Misturando tática clássica em turnos por grade com invocação de criaturas, coloca o jogador para posicionar monstros no tabuleiro, conquistar terreno e derrotar comandantes rivais. Equilibrar o custo das invocações com vantagens elementais é o centro de cada batalha.",
+  "trivia_en": "Publisher Ertain specialized in niche Japanese handheld strategy, simulation, and card-RPG titles during the GBA and DS eras.",
+  "trivia_pt": "A publicadora Ertain especializou-se em títulos japoneses de nicho voltados à estratégia, simulação e RPGs de cartas nas eras GBA e DS.",
+  "x_to_y": [
+    {
+      "game": "Yu-Gi-Oh! Dungeon Dice Monsters",
+      "reason_en": "Pairs grid-based monster summoning with tactical territory control on the GBA.",
+      "reason_pt": "Une invocação de monstros em grade com controle tático de território no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Monster Guardians",
+      "reason_en": "Another Japan-exclusive GBA tactical creature-battler with rich sprite work.",
+      "reason_pt": "Outro jogo tático japonês exclusivo do GBA focado em combates de criaturas com ótimo trabalho de sprites.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Monster Summoner",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

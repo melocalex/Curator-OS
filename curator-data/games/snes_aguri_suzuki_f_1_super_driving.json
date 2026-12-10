@@ -1,0 +1,36 @@
+{
+  "dev": "Genki / Altron",
+  "genre": "Racing",
+  "hook_en": "Tear through 16 international circuits in an early Mode 7 Formula 1 racer endorsed by Japanese GP podium star Aguri Suzuki.",
+  "hook_pt": "Acelere por 16 circuitos internacionais em um dos primeiros jogos de Fórmula 1 em Mode 7, endossado pelo piloto Aguri Suzuki.",
+  "id": "snes_aguri_suzuki_f_1_super_driving",
+  "player_en": "Retro racing players view it as a neat early Mode 7 curio, though most prefer Nigel Mansell's or Super Monaco GP for sharper handling.",
+  "player_pt": "Fãs de corrida retrô o veem como uma curiosidade inicial do Mode 7, embora muitos prefiram Nigel Mansell's pela dirigibilidade mais precisa.",
+  "pub": "Altron",
+  "reception_en": "Critics appreciated the full Grand Prix championship structure and Mode 7 visuals, while noting choppy frame rates and stiff steering.",
+  "reception_pt": "A crítica valorizou o campeonato completo de Grande Prêmio e os visuais em Mode 7, mas apontou taxa de quadros irregular e direção dura.",
+  "sources": "Libretro DB; Wikipedia (Aguri Suzuki F-1 Super Driving)",
+  "story_en": "Released on Super Famicom and in Europe as Aguri Suzuki F-1 Super Driving before hitting North America as Redline F-1 Racer, this 1993 title puts players in the cockpit of a Formula 1 season. Using Mode 7 scaling for flat track perspective, it features car setup tweaks, tire wear, and pit stops across 16 circuits.",
+  "story_pt": "Lançado no Super Famicom e na Europa como Aguri Suzuki F-1 Super Driving antes de chegar à América do Norte como Redline F-1 Racer, este título de 1993 coloca o jogador em uma temporada de Fórmula 1. Usando o efeito Mode 7 na pista, oferece ajustes do carro, desgaste de pneus e pit stops em 16 circuitos.",
+  "trivia_en": "Even after renaming the North American edition to Redline F-1 Racer, publisher Absolute kept Aguri Suzuki's digitized portrait and endorsement intact.",
+  "trivia_pt": "Mesmo após rebatizar a edição norte-americana de Redline F-1 Racer, o jogo manteve a foto digitalizada e a presença de Aguri Suzuki.",
+  "x_to_y": [
+    {
+      "game": "F-1 Pole Position",
+      "reason_en": "Another licensed early-90s Japanese F1 racer on SNES with detailed car tuning.",
+      "reason_pt": "Outro jogo licenciado de Fórmula 1 dos anos 90 no SNES com ajustes detalhados do carro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Smooth behind-the-car 16-bit Formula 1 racing starring another F1 star of the era.",
+      "reason_pt": "Corrida 16-bit de Fórmula 1 estrelada por outro grande nome da categoria na época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Aguri Suzuki F-1 Super Driving",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sony / Core Design",
+  "genre": "Platform",
+  "hook_en": "Take flight over Neverland as a grown-up Peter Pan, crossing swords with pirates to rescue your children from Captain Hook.",
+  "hook_pt": "Voe novamente pela Terra do Nunca como Peter Pan adulto e cruze espadas com piratas para salvar seus filhos do Capitão Gancho.",
+  "id": "SMS_hook",
+  "player_en": "Platformer enthusiasts enjoy its colorful Neverland art and fairy-dust flight, noting the 8-bit edition closely mirrors Core Design's portable release.",
+  "player_pt": "Fãs de plataforma curtem o visual colorido da Terra do Nunca e o voo com pó mágico, notando a proximidade com a edição de portátil da Core Design.",
+  "pub": "Core Design / Sony Imagesoft",
+  "reception_en": "Viewed as a charming, straightforward adaptation of Steven Spielberg's 1991 film with pleasant music and classic sword-swinging stages.",
+  "reception_pt": "Visto como uma adaptação simpática e direta do filme de 1991 de Steven Spielberg, com música agradável e fases clássicas de aventura.",
+  "sources": "Libretro DB · Wikipedia (Hook (video game))",
+  "story_en": "Inspired by Steven Spielberg's 1991 fantasy adventure, Hook sends an adult Peter Pan back to Neverland to reclaim his lost memories and save Jack and Maggie from Captain Hook. Across lagoons, Lost Boy camps, and the Jolly Roger, Peter slashes pirates, collects thimbles, and borrows Tinker Bell's pixie dust to soar past hazards.",
+  "story_pt": "Inspirado no filme de fantasia de 1991 dirigido por Steven Spielberg, Hook leva um Peter Pan adulto de volta à Terra do Nunca para resgatar seus filhos das mãos do Capitão Gancho. Entre lagoas, aldeias dos Garotos Perdidos e o navio pirata, Peter usa sua espada e o pó mágico de Sininho para voar sobre perigos.",
+  "trivia_en": "While Sony Imagesoft published Hook across SNES, Genesis, Sega CD, and Game Gear, the Master System version circulated primarily as a late-era archival build!",
+  "trivia_pt": "Enquanto Hook saiu oficialmente para SNES, Mega Drive e Game Gear, a versão de Master System ficou conhecida principalmente como protótipo preservado em acervos!",
+  "x_to_y": [
+    {
+      "game": "Castle of Illusion Starring Mickey Mouse (SMS)",
+      "reason_en": "Bright, imaginative 8-bit fairy-tale platforming filled with magical environments.",
+      "reason_pt": "Plataforma 8-bits mágico e colorido ambientado em mundos de fantasia encantadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lucky Dime Caper Starring Donald Duck (SMS)",
+      "reason_en": "Classic early-90s adventure platforming with lively animations and varied levels.",
+      "reason_pt": "Aventura clássica do início dos anos 90 com animações expressivas e fases variadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Hook",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

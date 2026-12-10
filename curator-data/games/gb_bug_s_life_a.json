@@ -1,0 +1,42 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Platform",
+  "hook_en": "Guide Flik across oversized blades of grass in this colorful 2D handheld take on Pixar's insect adventure.",
+  "hook_pt": "Guie Flik por folhas de grama gigantescas nesta colorida aventura 2D portátil inspirada no filme da Pixar.",
+  "id": "gb_bug_s_life_a",
+  "player_en": "Nostalgic handheld players appreciate its bright Super Game Boy/GBC color palettes and accessible movie tie-in platforming.",
+  "player_pt": "Jogadores nostálgicos apreciam a paleta colorida no GBC e a jogabilidade acessível baseada no longa animado.",
+  "pub": "THQ",
+  "reception_en": "Critics generally viewed the Game Boy Color edition as a competent but unremarkable licensed 2D platformer aimed at younger fans of the film.",
+  "reception_pt": "A crítica considerou a edição de Game Boy Color um jogo de plataforma 2D competente, porém simples, voltado principalmente ao público jovem fã do filme.",
+  "sources": "Wikipedia (A Bug's Life (video game)) · Wikipedia PT",
+  "story_en": "While Traveller's Tales handled the 3D console versions of Disney/Pixar's 1998 film, the Game Boy Color edition was built from the ground up as a 2D side-scrolling platformer by Tiertex Design Studios and published by THQ. Players control inventor ant Flik as he leaps across ant hills, collects berries, and rallies the colony against Hopper's grasshoppers. Though backward-compatible with original Game Boy hardware, it shone brightest in full color.",
+  "story_pt": "Enquanto a Traveller's Tales cuidou das versões 3D para consoles do filme de 1998 da Disney/Pixar, a edição de Game Boy Color foi criada do zero como um jogo de plataforma 2D pela Tiertex Design Studios e publicada pela THQ. O jogador controla a formiga inventora Flik atravessando formigueiros, coletando frutas e reunindo a colônia contra os gafanhotos de Hopper. Compatível também com o Game Boy clássico, o jogo se destacava em cores completas.",
+  "trivia_en": "The cartridge carries full original Game Boy compatibility alongside Game Boy Color palettes, making it one of late-1998's transitional dual-mode releases.",
+  "trivia_pt": "O cartucho oferece compatibilidade total com o Game Boy original além de paletas para o Game Boy Color, marcando a fase de transição entre os dois portáteis em 1998.",
+  "x_to_y": [
+    {
+      "game": "Tarzan (GBC)",
+      "reason_en": "Another colorful late-1990s Disney handheld platformer praised for crisp pixel art and fluid animation.",
+      "reason_pt": "Outro jogo de plataforma portátil da Disney do fim dos anos 90 elogiado pela pixel art caprichada e animação fluida.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Toy Story 2 (GBC)",
+      "reason_en": "Shares the same Pixar-licensed 2D platforming approach built by Tiertex for Game Boy Color.",
+      "reason_pt": "Compartilha a mesma abordagem de plataforma 2D licenciada da Pixar feita pela Tiertex para o Game Boy Color.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pinocchio (GB)",
+      "reason_en": "A classic 2D handheld movie tie-in with charming Disney character animations.",
+      "reason_pt": "Um clássico licenciado da Disney em 2D no portátil com animações encantadoras de personagens.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Bug's Life, A",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

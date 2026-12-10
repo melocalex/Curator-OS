@@ -1,0 +1,37 @@
+{
+  "dev": "Quest",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Shape destiny on isometric battlefields in a deep, morally branching prequel to the Ogre Battle saga.",
+  "hook_pt": "Molde o destino em campos de batalha isométricos neste prelúdio profundo e cheio de escolhas da saga Ogre Battle.",
+  "id": "gba_tactics_ogre_the_knight_of_lodis",
+  "player_en": "Strategy RPG devotees praise its Emblem system, secret classes, branching endings, and surprisingly mature political storytelling on a handheld.",
+  "player_pt": "Fãs de RPG tático exaltam o sistema de Emblemas, as classes secretas, os múltiplos finais e o roteiro político surpreendentemente maduro no portátil.",
+  "pub": "Atlus",
+  "reception_en": "Critics warmly praised its intricate tactical combat, replayability, and somber narrative, calling it one of the finest strategy RPGs on the GBA.",
+  "reception_pt": "A crítica elogiou bastante o combate tático complexo, o fator replay e a narrativa sombria, destacando-o como um dos melhores RPGs de estratégia do GBA.",
+  "release_date": "2002-05-07",
+  "sources": "Libretro DB · Wikipedia (Tactics Ogre: The Knight of Lodis)",
+  "story_en": "Developed by Quest Corporation and published by Nintendo in Japan (2001) before Atlus USA brought it to North America in 2002, Tactics Ogre: The Knight of Lodis serves as a prequel to the acclaimed Ogre Battle and Tactics Ogre universe. Players follow knight Alphonse Loeher on the island of Ovis, building a customizable squad whose tactical feats unlock special Emblems and alter the story's outcome.",
+  "story_pt": "Desenvolvido pela Quest Corporation e publicado pela Nintendo no Japão (2001) antes de chegar à América do Norte pela Atlus USA em 2002, Tactics Ogre: The Knight of Lodis funciona como prelúdio da aclamada série Ogre Battle e Tactics Ogre. Os jogadores acompanham o cavaleiro Alphonse Loeher na ilha de Ovis, montando um esquadrão personalizável cujas façanhas em combate desbloqueiam Emblemas e alteram o rumo da história.",
+  "trivia_en": "The Knight of Lodis was the final video game developed by Quest Corporation before Square acquired its Ogre Battle development team.",
+  "trivia_pt": "The Knight of Lodis foi o último jogo desenvolvido pela Quest Corporation antes de a Square adquirir sua equipe responsável pela série Ogre Battle.",
+  "x_to_y": [
+    {
+      "game": "Tactics Ogre: Let Us Cling Together",
+      "reason_en": "The landmark Super Famicom / PS1 tactical RPG that precedes The Knight of Lodis chronologically later in the timeline.",
+      "reason_pt": "O clássico RPG tático de Super Famicom / PS1 que dá sequência cronológica à saga após The Knight of Lodis.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fantasy Tactics Advance",
+      "reason_en": "Shares isometric grid combat, deep job customization, and Quest-rooted design DNA on GBA.",
+      "reason_pt": "Compartilha combate isométrico em grade, vasta customização de classes e o DNA de design herdado da Quest no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Tactics Ogre - The Knight of Lodis",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Absolute Entertainment",
+  "genre": "Action / Simulation",
+  "hook_en": "Roll across shifting desert dunes in an M1A1 Abrams, blending tactical map routing with intense turret combat.",
+  "hook_pt": "Avance pelas dunas do deserto em um M1A1 Abrams, unindo planejamento em mapa tático e duelos intensos de canhão.",
+  "id": "snes_garry_kitchen_s_super_battletank_war_in_th",
+  "player_en": "Players like hunting enemy convoys on the tactical grid before snapping to the gunsight to snipe distant targets.",
+  "player_pt": "Jogadores gostam de caçar comboios inimigos no mapa tático antes de alternar para a mira do canhão e abater alvos distantes.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "Well received in 1992 for delivering authentic armored-warfare tension without overwhelming console players with flight-sim complexity.",
+  "reception_pt": "Bem recebido em 1992 por entregar tensão autêntica de guerra blindada sem sobrecarregar jogadores de console com complexidade excessiva.",
+  "release_date": "1992-06",
+  "sources": "Libretro DB · Wikipedia (Super Battletank)",
+  "story_en": "Released in North America as Garry Kitchen's Super Battletank: War in the Gulf in 1992, Absolute Entertainment's sleeper hit casts you as commander and gunner of an M1A1 Abrams. Players chart intercepts across sectors, manage ammo reserves, and neutralize enemy air and armor threats across multi-stage desert campaigns.",
+  "story_pt": "Lançado na América do Norte como Garry Kitchen's Super Battletank: War in the Gulf em 1992, o sucesso da Absolute Entertainment coloca você como comandante e artilheiro de um M1A1 Abrams. Você traça rotas de interceptação pelos setores, gerencia reservas de munição e neutraliza ameaças aéreas e terrestres ao longo de campanhas no deserto.",
+  "trivia_en": "Designer Garry Kitchen previously programmed classics like Keystone Kapers for Atari 2600 and co-founded Absolute Entertainment in 1986.",
+  "trivia_pt": "O designer Garry Kitchen já havia programado clássicos como Keystone Kapers no Atari 2600 e cofundado a Absolute Entertainment em 1986.",
+  "x_to_y": [
+    {
+      "game": "Garry Kitchen's Super Battletank",
+      "reason_en": "The regional title variant of the exact same SNES tank simulation.",
+      "reason_pt": "A variação regional de título da mesma simulação de tanque no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Super Strike Eagle",
+      "reason_en": "MicroProse's SNES military flight combat sim pairing tactical maps with cockpit dogfights.",
+      "reason_pt": "O simulador militar aéreo da MicroProse no SNES unindo mapas táticos e combates de cabine.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Steel Talons",
+      "reason_en": "Atari's military helicopter sim for fans of 16-bit armored cockpit warfare.",
+      "reason_pt": "O simulador de helicóptero militar da Atari para fãs de combate tático em cabine nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Garry Kitchen's Super Battletank - War in the Gulf",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

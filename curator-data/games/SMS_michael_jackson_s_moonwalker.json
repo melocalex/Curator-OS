@@ -1,0 +1,36 @@
+{
+  "dev": "ARC (Arc System Works)",
+  "genre": "Action",
+  "hook_en": "Moonwalk through dark streets, unleash sparkling kicks, and wipe out entire rooms of thugs with Michael Jackson's iconic dance magic!",
+  "hook_pt": "Faça o moonwalk pelas ruas, solte chutes cintilantes e derrube gangues inteiras com a dança mágica de Michael Jackson!",
+  "id": "SMS_michael_jackson_s_moonwalker",
+  "player_en": "Players adore the chiptune renditions of Smooth Criminal and Beat It, praising the Master System edition for faithfully capturing the Genesis classic.",
+  "player_pt": "Jogadores adoram as versões em chiptune de Smooth Criminal e Beat It, elogiando como o Master System capturou bem o clássico do Mega Drive.",
+  "pub": "Sega",
+  "reception_en": "Praised for its stylish 8-bit animations, recognizable pop soundtrack, and surprisingly fun rescue-focused arcade beat 'em up loop.",
+  "reception_pt": "Elogiado pelas animações estilosas em 8-bits, trilha pop inconfundível e jogabilidade divertida de ação e resgate.",
+  "sources": "Libretro DB · Wikipedia (Michael Jackson's Moonwalker)",
+  "story_en": "Loosely inspired by Michael Jackson's 1988 musical anthology film, Sega's console Moonwalker—adapted to Master System by Arc System Works—trades realistic brawling for pure showmanship. Searching nightclubs, streets, and haunted graveyards for kidnapped children, Michael attacks with stardust kicks, spins, and screen-clearing dance numbers.",
+  "story_pt": "Livremente inspirado no filme musical Moonwalker de 1988, o jogo de console da Sega—adaptado ao Master System pela Arc System Works—troca brigas realistas por puro espetáculo. Procurando crianças sequestradas em boates, ruas e cemitérios, Michael ataca com chutes brilhantes, giros e coreografias que derrubam todos na tela.",
+  "trivia_en": "Michael Jackson himself collaborated closely with Sega's developers on the console design, insisting the game avoid realistic lethal weapons!",
+  "trivia_pt": "O próprio Michael Jackson colaborou de perto com a Sega no projeto dos consoles, pedindo que o jogo evitasse armas letais realistas!",
+  "x_to_y": [
+    {
+      "game": "Streets of Rage (SMS)",
+      "reason_en": "Takes Master System street-clearing action to tougher, punchier arcade heights.",
+      "reason_pt": "Eleva a pancadaria urbana no Master System a um nível ainda mais técnico e intenso.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ghostbusters (SMS)",
+      "reason_en": "Another iconic 1980s pop-culture movie phenomenon distilled into charming 8-bit action.",
+      "reason_pt": "Outro fenômeno da cultura pop dos anos 80 traduzido com charme para os 8-bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Michael Jackson's Moonwalker",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

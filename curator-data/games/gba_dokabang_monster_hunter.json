@@ -1,0 +1,37 @@
+{
+  "dev": "Asmik Ace Entertainment",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Capture wild monsters, spin the battlefield, and fuse allies in a quirky GBA board-RPG spin-off of Dokapon.",
+  "hook_pt": "Capture monstros selvagens, gire o tabuleiro de batalha e faça fusões neste excêntrico RPG derivado de Dokapon no GBA.",
+  "id": "gba_dokabang_monster_hunter",
+  "player_en": "RPG collectors prize its fast rock-paper-scissors combat twists and monster-catching loop, noting it offers a distinct flavor from Pokémon.",
+  "player_pt": "Colecionadores de RPG apreciam os combates rápidos em pedra-papel-tesoura e a captura de monstros com identidade própria fora do estilo Pokémon.",
+  "pub": "Asmik Ace Entertainment / AIA",
+  "reception_en": "Critics gave it mixed-to-decent marks, appreciating its colorful sprites and monster fusion while noting repetitive dungeon pacing.",
+  "reception_pt": "Recebeu notas mistas a razoáveis, com elogios aos sprites coloridos e fusão de monstros, mas ressalvas quanto ao ritmo repetitivo das masmorras.",
+  "release_date": "2001-08-03",
+  "sources": "Libretro DB · Wikipedia (Dokapon: Monster Hunter)",
+  "story_en": "Cataloged under a phonetic variant ('Dokabang') of its Chinese transliteration, this entry corresponds to Dokapon: Monster Hunter. Developed by Asmik Ace Entertainment in 2001 and localized by AIA, it swaps Dokapon's classic party board game format for a monster-taming RPG where captured beasts grow through dungeons and tactical fusion.",
+  "story_pt": "Catalogado sob uma variante fonética ('Dokabang'), este registro corresponde a Dokapon: Monster Hunter. Desenvolvido pela Asmik Ace Entertainment em 2001 e localizado pela AIA, o jogo troca o tabuleiro tradicional de festa da série Dokapon por um RPG de captura e fusão de monstros em masmorras.",
+  "trivia_en": "In Japan it released as Dokapon-Q: Monster Hunter! in August 2001, making it one of the earliest original RPGs on the Game Boy Advance.",
+  "trivia_pt": "No Japão foi lançado como Dokapon-Q: Monster Hunter! em agosto de 2001, tornando-se um dos primeiros RPGs originais do Game Boy Advance.",
+  "x_to_y": [
+    {
+      "game": "Dokapon: Monster Hunter",
+      "reason_en": "The standard Western release title for this exact GBA monster-taming RPG.",
+      "reason_pt": "O título ocidental padrão deste mesmo RPG de captura de monstros do GBA.",
+      "type": "series"
+    },
+    {
+      "game": "DemiKids: Light Version / Dark Version",
+      "reason_en": "GBA monster-collecting RPG with dungeon exploration and fusion mechanics.",
+      "reason_pt": "RPG de coleta e fusão de monstros no GBA com exploração de masmorras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Dokabang Monster Hunter",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

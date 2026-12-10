@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom",
+  "genre": "Action-Platformer",
+  "hook_en": "Wall-jumps, dashing boots, and hidden armor upgrades reinvent the Blue Bomber for a sleek, high-speed 16-bit future.",
+  "hook_pt": "Pulos na parede, dash veloz e armaduras secretas reinventam o robô azul em um futuro 16 bits ágil e eletrizante.",
+  "id": "snes_mega_man_x",
+  "player_en": "Fans celebrate its masterclass in wordless tutorial design on the intro highway stage, blazing soundtrack, and endlessly replayable boss order routes.",
+  "player_pt": "Fãs celebram a aula de tutorial sem diálogos na fase inicial da rodovia, a trilha sonora marcante e a alta rejogabilidade na escolha da ordem dos chefes.",
+  "pub": "Capcom",
+  "reception_en": "Mega Man X earned widespread critical acclaim as one of the finest action-platformers on the SNES, praised for modernizing Mega Man's formula with faster movement, crisp visuals, and memorable music.",
+  "reception_pt": "Mega Man X recebeu elogios entusiásticos da crítica como um dos melhores jogos de ação e plataforma do SNES, destacado por modernizar a fórmula com movimentação veloz, visuais nítidos e trilha memorável.",
+  "sources": "Libretro DB · Wikipedia (Mega Man X (video game))",
+  "story_en": "Launching in late 1993, Mega Man X shifted the franchise a century forward into a darker conflict between Maverick Hunters and rogue Reploids. Capcom introduced wall-climbing, dashing, Heart Tanks, and four Light Armor capsules, while defeating certain Mavericks dynamically altered conditions in other stages.",
+  "story_pt": "Lançado no fim de 1993, Mega Man X avançou a franquia um século no futuro para retratar o conflito entre Maverick Hunters e Reploids rebeldes. A Capcom trouxe escalada em paredes, dash, Heart Tanks e cápsulas de armadura, além de fazer com que certos chefes derrotados alterassem o cenário de outras fases.",
+  "trivia_en": "Players who discover a hidden capsule in Armored Armadillo's stage with full health and all upgrades can unlock Ryu's Hadouken fireball from Street Fighter II.",
+  "trivia_pt": "Quem encontra a cápsula secreta na fase do Armored Armadillo com energia cheia e todas as melhorias desbloqueia o Hadouken de Ryu, de Street Fighter II.",
+  "x_to_y": [
+    {
+      "game": "Mega Man X2",
+      "reason_en": "Continues X's story with the Cx4 chip, new Maverick Hunters, and the Air Dash.",
+      "reason_pt": "Continua a saga de X com o chip Cx4, novos chefes e o Air Dash.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man 7",
+      "reason_en": "Brings classic-series Mega Man to the SNES with vibrant cartoon sprites.",
+      "reason_pt": "Leva a série clássica de Mega Man ao SNES com sprites vibrantes.",
+      "type": "series"
+    },
+    {
+      "game": "Super Metroid",
+      "reason_en": "Shares atmospheric 16-bit sci-fi exploration and satisfying traversal upgrades.",
+      "reason_pt": "Compartilha exploração sci-fi atmosférica nos 16 bits e melhorias de mobilidade gratificantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mega Man X",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

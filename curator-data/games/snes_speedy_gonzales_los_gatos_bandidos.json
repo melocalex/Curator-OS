@@ -1,0 +1,36 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Action",
+  "hook_en": "Dash across desert canyons at blinding speed as Speedy Gonzales to rescue mice from El Gato's cat bandits.",
+  "hook_pt": "Corra em alta velocidade por cânions do deserto como Ligeirinho para resgatar ratinhos dos gatos bandidos.",
+  "id": "snes_speedy_gonzales_los_gatos_bandidos",
+  "player_en": "Speedrunners and platformer fans love its Sonic-inspired momentum, bright Looney Tunes charm, and the infamous broken switch glitch in early cartridge revisions.",
+  "player_pt": "Speedrunners e fãs de plataforma adoram o embalo inspirado em Sonic, o charme dos Looney Tunes e o famoso bug da alavanca que travava o avanço nas primeiras tiragens.",
+  "pub": "Acclaim",
+  "reception_en": "Met with mixed-to-average reviews upon its 1995 release; critics liked the lively cartoon animation and fast pace, while criticizing imprecise high-speed jumping and a game-breaking bug.",
+  "reception_pt": "Recebeu avaliações medianas em 1995; a crítica gostou da animação cartunesca viva e do ritmo veloz, mas apontou saltos imprecisos em alta velocidade e um erro grave de progressão.",
+  "sources": "Libretro DB · Wikipedia (Speedy Gonzales: Los Gatos Bandidos) · Wikipedia PT",
+  "story_en": "Developed by Sunsoft and published by Acclaim in 1995 exclusively in North America, Speedy Gonzales: Los Gatos Bandidos brings the fastest mouse in all Mexico to the SNES. Tasked with freeing kidnapped mice during a fiesta, Speedy sprints up loops, leaps across mines, and tosses sombreros and chili-fueled kicks at feline thugs. Its rapid momentum-based level design clearly took cues from Sega's Sonic the Hedgehog.",
+  "story_pt": "Desenvolvido pela Sunsoft e publicado pela Acclaim em 1995 exclusivamente na América do Norte, Speedy Gonzales: Los Gatos Bandidos traz Ligeirinho, o rato mais rápido do México, ao SNES. Para libertar ratinhos sequestrados durante uma festa, ele sobe rampas em looping, salta por minas e derrota gatos bandidos com seu sombrero e chutes apimentados. O design das fases baseado em velocidade traz clara inspiração em Sonic the Hedgehog.",
+  "trivia_en": "First-print cartridges shipped with a progression-blocking bug on stage 6-1 where a vital switch failed to trigger, prompting Acclaim to quietly release a fixed 1.1 revision.",
+  "trivia_pt": "Os primeiros cartuchos saíram de fábrica com um bug na fase 6-1 em que uma alavanca essencial não funcionava, obrigando a Acclaim a lançar discretamente uma revisão 1.1 corrigida.",
+  "x_to_y": [
+    {
+      "game": "Bugs Bunny Rabbit Rampage",
+      "reason_en": "Another vibrant Sunsoft Looney Tunes platformer on the Super Nintendo.",
+      "reason_pt": "Outro vibrante jogo de plataforma dos Looney Tunes feito pela Sunsoft no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Porky Pig's Haunted Holiday",
+      "reason_en": "Fellow Acclaim-published Looney Tunes SNES platformer with quirky cartoon hazards.",
+      "reason_pt": "Outro título de plataforma dos Looney Tunes publicado pela Acclaim no SNES com perigos cartunescos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Speedy Gonzales - Los Gatos Bandidos",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

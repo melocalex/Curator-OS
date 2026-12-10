@@ -1,0 +1,37 @@
+{
+  "dev": "Eastridge Technology",
+  "genre": "Action / Dungeon Crawl",
+  "hook_en": "Warrior, Valkyrie, Wizard, or Elf—storm endless monster-packed mazes in this portable 1991 arcade dungeon crawl.",
+  "hook_pt": "Guerreiro, Valquíria, Mago ou Elfo — invada labirintos infestados de monstros neste dungeon crawler de 1991.",
+  "id": "gb_gauntlet_ii",
+  "player_en": "Arcade veterans admire how the Game Boy port preserves the four iconic heroes, potion pickups, and link-cable multiplayer chaos.",
+  "player_pt": "Veteranos de arcade admiram como o port de Game Boy preserva os quatro heróis icônicos, poções mágicas e o caos cooperativo via cabo link.",
+  "pub": "Mindscape",
+  "reception_en": "Reviewers commended the Game Boy port for capturing Gauntlet II's addictive maze-clearing loop and Four-Player Adapter support, despite tiny monochrome sprites.",
+  "reception_pt": "Críticos elogiaram o port de Game Boy por capturar o vício de limpar labirintos de Gauntlet II e suportar o adaptador para quatro jogadores, mesmo com sprites minúsculos.",
+  "release_date": "1991-09-01",
+  "sources": "Libretro DB · Wikipedia (Gauntlet II)",
+  "story_en": "Building on Atari Games' 1985 coin-op sensation, 1986's Gauntlet II refined the top-down hack-and-slash formula with acid puddles, ricochet shots, and 'It' tag hazards. Published by Mindscape for the Game Boy in 1991, this pocket port retains all four classic archetypes—each balanced across speed, armor, and magic—as your health steadily ticks down like quarters in a slot. Using the Game Boy Four-Player Adapter, friends could even raid the dungeon together.",
+  "story_pt": "Expandindo o fenômeno dos arcades da Atari Games de 1985, Gauntlet II (1986) refinou a fórmula de ação em masmorras vistas de cima com poças de ácido, tiros que ricocheteiam e armadilhas inéditas. Publicado pela Mindscape no Game Boy em 1991, o port mantém os quatro heróis clássicos — equilibrados entre velocidade, armadura e magia — enquanto sua energia cai sem parar. Com o adaptador de quatro jogadores do portátil, amigos podiam explorar as masmorras juntos.",
+  "trivia_en": "Wait too long without grabbing food in Gauntlet, and the famous warning rings true—on Game Boy, players even heard crisp synthesized speech clips announcing pickups and low health!",
+  "trivia_pt": "O jogo conseguiu incluir até pequenos trechos de voz digitalizada no Game Boy, alertando os jogadores quando a comida estava acabando ou ao pegar itens especiais.",
+  "x_to_y": [
+    {
+      "game": "Gauntlet Legends (N64 / PS1)",
+      "reason_en": "Evolves the classic four-hero dungeon crawl into 3D arcade co-op.",
+      "reason_pt": "Evolui a clássica exploração cooperativa de quatro heróis para os fliperamas e consoles 3D.",
+      "type": "series"
+    },
+    {
+      "game": "The Legend of Zelda: Link's Awakening",
+      "reason_en": "If you crave top-down Game Boy dungeon delving with deeper puzzles and adventure.",
+      "reason_pt": "Se você procura masmorras em visão superior no Game Boy com mais enigmas e aventura.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Gauntlet II",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

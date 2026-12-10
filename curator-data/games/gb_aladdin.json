@@ -1,0 +1,37 @@
+{
+  "dev": "NMS Software",
+  "genre": "Platform",
+  "hook_en": "Dash across Agrabah's rooftops and slash palace guards in this faithful pocket port of Virgin's Aladdin.",
+  "hook_pt": "Corra pelos telhados de Agrabah e enfrente guardas nesta adaptação portátil fiel do clássico Aladdin da Virgin.",
+  "id": "gb_aladdin",
+  "player_en": "Appreciated for translating the fluid feel and scimitar-and-apple combat of the 16-bit hit onto the monochrome screen.",
+  "player_pt": "Apreciado por traduzir a agilidade e o combate com cimitarra e maçãs do sucesso de 16 bits para a telinha monocromática.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Generally well-received for packing impressive animation and Super Game Boy enhancements into an 8-bit handheld cartridge.",
+  "reception_pt": "Bem recebido na época por entregar animações expressivas e melhorias no Super Game Boy em um cartucho portátil de 8 bits.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Virgin Interactive Catalog",
+  "story_en": "Developed by British studio NMS Software and published by Virgin Interactive, the Game Boy edition of Aladdin adapts the hit Sega Mega Drive/Genesis platformer for portable play. Armed with his scimitar and throwing apples, Aladdin leaps across market awnings, dodges traps in the Cave of Wonders, and rides the Magic Carpet.",
+  "story_pt": "Desenvolvido pelo estúdio britânico NMS Software e publicado pela Virgin Interactive, o Aladdin de Game Boy adapta o sucesso do Mega Drive para o formato portátil. Armado com sua cimitarra e maçãs, Aladdin salta por toldos do mercado, desvia de armadilhas na Caverna das Maravilhas e voa no Tapete Mágico.",
+  "trivia_en": "Playing the cartridge on a Super Game Boy unlocks custom Agrabah-themed screen borders and richer desert color palettes.",
+  "trivia_pt": "Ao jogar o cartucho no Super Game Boy, o título desbloqueia bordas temáticas de Agrabah e paletas de cores mais ricas.",
+  "x_to_y": [
+    {
+      "game": "Aladdin (Genesis / Mega Drive)",
+      "reason_en": "The 16-bit original from Virgin Games and Dave Perry's team that inspired this port.",
+      "reason_pt": "O clássico original de 16 bits da Virgin Games que serviu de base para esta versão portátil.",
+      "type": "series"
+    },
+    {
+      "game": "The Lion King (GB)",
+      "reason_en": "Another mid-90s Disney 16-bit platformer adapted for the Game Boy.",
+      "reason_pt": "Outra adaptação portátil da Disney dos anos 90 vinda dos consoles de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Aladdin",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

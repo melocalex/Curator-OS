@@ -1,0 +1,36 @@
+{
+  "dev": "Vic Tokai",
+  "genre": "Action",
+  "hook_en": "Blast alien fleets across shifting horizontal and vertical stages in Vic Tokai's early Genesis shmup.",
+  "hook_pt": "Exploda frotas alienígenas por fases que alternam rolagem horizontal e vertical neste shooter de início de geração.",
+  "id": "sega_whip_rush",
+  "player_en": "Early Genesis adopters remember its punchy soundtrack and flexible satellite pods, even if later shmups surpassed its visuals.",
+  "player_pt": "Jogadores das antigas lembram da trilha sonora marcante e dos satélites ajustáveis, mesmo com shmups posteriores superando seu visual.",
+  "pub": "Tokai Engineering",
+  "reception_en": "Received fair-to-positive marks in 1990 for solid early-generation arcade action and energetic music, though overshadowed as Genesis shooters evolved.",
+  "reception_pt": "Recebeu notas regulares a positivas em 1990 pela ação arcade sólida de início de geração e música empolgante, embora tenha sido superado pela evolução do gênero no console.",
+  "sources": "Libretro DB · Wikipedia (Whip Rush)",
+  "story_en": "Released in 1990 by Vic Tokai, Whip Rush puts pilots in control of Earth's lone starfighter across seven alien-occupied sectors. To keep battles unpredictable, stages alternate between horizontal and vertical scrolling while adjustable satellite pods fire forward, backward, or in wide spreads.",
+  "story_pt": "Lançado em 1990 pela Vic Tokai, Whip Rush coloca o jogador no comando do último caça estelar da Terra por sete setores dominados por alienígenas. Para variar o ritmo, as fases alternam entre rolagem horizontal e vertical enquanto cápsulas ajustáveis disparam para frente, para trás ou em leque.",
+  "trivia_en": "Whip Rush was one of the rare 16-bit shooters to mix both horizontal and vertical scrolling stages within a single campaign.",
+  "trivia_pt": "Whip Rush foi um dos raros shooters de 16 bits a misturar fases de rolagem horizontal e vertical dentro da mesma campanha.",
+  "x_to_y": [
+    {
+      "game": "Thunder Force III",
+      "reason_en": "1990's benchmark horizontal shooter on the Sega Genesis.",
+      "reason_pt": "A grande referência de shooter horizontal de 1990 no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Arrow Flash",
+      "reason_en": "Fellow early Mega Drive shooter featuring transforming mecha firepower.",
+      "reason_pt": "Outro shooter do início do Mega Drive, com nave que se transforma em mecha.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Whip Rush",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

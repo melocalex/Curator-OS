@@ -1,0 +1,43 @@
+{
+  "dev": "Ukiyotei",
+  "genre": "Action",
+  "hook_en": "Scale towers, unleash elemental spells, and soar across Mode 7 skies in Sony Imagesoft's hidden SNES action gem.",
+  "hook_pt": "Escale torres, lance magias elementais e voe pelos céus em Mode 7 nesta pérola escondida de ação do SNES.",
+  "id": "snes_skyblazer",
+  "player_en": "Retro platformer enthusiasts hail Skyblazer as one of the SNES's best hidden gems, praising its silky controls, punchy boss fights, and vibrant soundtrack.",
+  "player_pt": "Entusiastas de plataforma retrô exaltam Skyblazer como uma das melhores joias escondidas do SNES, elogiando os controles sedosos, chefes criativos e a trilha vibrante.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Critics lauded Skyblazer upon its 1994 release for its responsive handling, crisp visual variety, and Mode 7 flying bonus stages, though its modest length kept it slightly under the shadow of bigger mascots.",
+  "reception_pt": "A crítica elogiou Skyblazer em 1994 pela resposta ágil dos controles, variedade visual e fases bônus de voo em Mode 7, embora a duração moderada tenha feito o título ficar à sombra de mascotes maiores.",
+  "release_date": "1994-01",
+  "sources": "Libretro DB · Wikipedia (Skyblazer)",
+  "story_en": "Developed by Japanese studio Ukiyotei and published by Sony Imagesoft in early 1994, Skyblazer follows young hero Sky (Garuda in the Japanese version, Karura Oh) on a quest to rescue the sorceress Ariana from the warlord Ashura. Inspired by Hindu mythology, the action mixes fluid Mega Man-like jumping and wall-clinging with eight magical abilities, sprawling multi-path stages, and Mode 7 aerial levels. Every stage feels brisk and varied, culminating in dynamic multi-phase boss battles.",
+  "story_pt": "Desenvolvido pelo estúdio japonês Ukiyotei e publicado pela Sony Imagesoft no início de 1994, Skyblazer acompanha o jovem herói Sky (Garuda na edição japonesa, Karura Oh) na missão de resgatar a feiticeira Ariana do senhor da guerra Ashura. Inspirado na mitologia hindu, o título mistura saltos ágeis e escalada em paredes a oito habilidades mágicas, fases com múltiplos caminhos e trechos aéreos em Mode 7. Cada etapa mantém o ritmo envolvente e culmina em lutas dinâmicas contra chefes.",
+  "trivia_en": "Western localization renamed nearly the entire Hindu-inspired cast—changing Garuda to Sky, Vishnu to Ariana, and Brahma to Khrysos—to avoid religious sensitivities outside Japan.",
+  "trivia_pt": "A localização ocidental mudou quase todos os nomes inspirados no hinduísmo — trocando Garuda por Sky, Vishnu por Ariana e Brahma por Khrysos — para evitar controvérsias religiosas fora do Japão.",
+  "x_to_y": [
+    {
+      "game": "Demon's Crest",
+      "reason_en": "Atmospheric SNES action-platformer with flight abilities, branching stages, and stellar boss fights.",
+      "reason_pt": "Plataforma de ação atmosférico no SNES com voo livre, fases ramificadas e chefes memoráveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega Man X",
+      "reason_en": "Tight wall-jumping SNES action-platforming with crisp boss weapons and brisk pacing.",
+      "reason_pt": "Ação e plataforma no SNES com escalada em paredes precisa, armas de chefes e ritmo ágil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ActRaiser 2",
+      "reason_en": "Richly illustrated 16-bit side-scrolling action featuring winged aerial glides and mythic bosses.",
+      "reason_pt": "Ação lateral ricamente ilustrada nos 16 bits com planagem alada e chefes mitológicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Skyblazer",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

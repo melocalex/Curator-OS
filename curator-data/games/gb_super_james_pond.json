@@ -1,0 +1,36 @@
+{
+  "dev": "Millennium Interactive",
+  "genre": "Platform",
+  "hook_en": "Stretch your elastic robotic spine through toy-filled wonderland stages as secret agent RoboCod.",
+  "hook_pt": "Estique sua coluna robótica elástica por cenários cheios de brinquedos na pele do agente secreto RoboCod.",
+  "id": "gb_super_james_pond",
+  "player_en": "Retro players love the whimsical toy-box themes and stretchy-body gimmick, while noting the loose physics typical of early-90s Amiga ports.",
+  "player_pt": "Jogadores retrô adoram os cenários lúdicos de brinquedos e o poder de esticar o corpo, apesar da física solta típica de conversões de Amiga.",
+  "pub": "Ocean",
+  "reception_en": "Well-liked among European handheld fans for packing the vibrant, cheeky charm of the Amiga hit James Pond 2 onto the monochrome Game Boy.",
+  "reception_pt": "Bastante querido pelo público europeu por adaptar o charme irreverente do sucesso de Amiga James Pond 2 para o Game Boy monocromático.",
+  "sources": "Libretro DB · Wikipedia (James Pond 2)",
+  "story_en": "Based on Millennium Interactive's 1991 British hit James Pond 2: Codename: RoboCod, Super James Pond brings the cybernetic mudskipper to Game Boy via Ocean. Equipped with an extendable robotic torso, Pond infiltrates Dr. Maybe's North Pole toy factories to rescue kidnapped penguins and recover stolen toys.",
+  "story_pt": "Baseado no sucesso britânico de 1991 James Pond 2: Codename: RoboCod, da Millennium Interactive, Super James Pond leva o agente cibernético ao Game Boy pela Ocean. Com um tronco robótico retrátil, Pond invade as fábricas de brinquedos do Polo Norte para deter o Dr. Maybe e resgatar pinguins.",
+  "trivia_en": "Its famously jaunty title theme by composer Richard Joseph is a tongue-in-cheek arrangement of the classic 1960s RoboCop/TV spy tropes and The Teddy Bears' Picnic.",
+  "trivia_pt": "O tema de abertura composto por Richard Joseph brinca com o clima de espionagem clássica ao adaptar a melodia tradicional de \"The Teddy Bears' Picnic\".",
+  "x_to_y": [
+    {
+      "game": "James Pond 2: Codename: RoboCod (Amiga / Genesis)",
+      "reason_en": "The colorful home-computer and 16-bit versions with full toy-store visuals.",
+      "reason_pt": "As versões originais coloridas para computadores e 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Zool (Game Boy)",
+      "reason_en": "Another vibrant British mascot platformer brought from Amiga to Game Boy.",
+      "reason_pt": "Outro mascote britânico vindo do Amiga para o portátil da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super James Pond",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

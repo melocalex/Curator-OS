@@ -1,0 +1,36 @@
+{
+  "dev": "Sonic Team",
+  "genre": "Puzzle",
+  "hook_en": "Chain explosive color combos and bury rivals in nuisance Puyos in Sonic Team's dazzling GBA debut.",
+  "hook_pt": "Conecte combos explosivos de cores e soterre rivais com Puyos incômodos na vibrante estreia da Sonic Team na série.",
+  "id": "gba_puyo_pop",
+  "player_en": "Puzzle veterans adore its razor-sharp chain timing, four-player single-cartridge link support, and classic Madou Monogatari cast.",
+  "player_pt": "Veteranos de puzzle adoram o ritmo afiado das correntes, o multiplayer para quatro com um único cartucho e o elenco clássico de Madou Monogatari.",
+  "pub": "SEGA",
+  "reception_en": "Critically praised on GBA for crisp pixel art, addictive chain-reaction puzzle depth, and standout multiplayer options.",
+  "reception_pt": "Bem elogiado pela crítica no GBA pela pixel art nítida, profundidade viciante dos combos em cadeia e excelentes opções multiplayer.",
+  "sources": "Libretro DB · Wikipedia (Puyo Pop (video game))",
+  "story_en": "Known in Japan as Minna de Puyo Puyo, 2002's Puyo Pop was the first entry in the franchise for Game Boy Advance and the first produced by Sonic Team after Sega acquired the IP from Compile. Featuring single-pak multiplayer and cheerful head-to-head puzzle battles, it challenges players to link four matching blobs to trigger massive chain reactions.",
+  "story_pt": "Conhecido no Japão como Minna de Puyo Puyo, Puyo Pop (2002) foi o primeiro título da franquia no Game Boy Advance e o primeiro produzido pela Sonic Team após a Sega adquirir os direitos da Compile. Com multiplayer via cabo link usando um único cartucho, desafia os jogadores a ligar quatro bolhas iguais para disparar reações em cadeia.",
+  "trivia_en": "This was the final Puyo Puyo title to rely exclusively on the original Madou Monogatari characters before Puyo Pop Fever introduced a fresh cast.",
+  "trivia_pt": "Foi o último Puyo Puyo a usar exclusivamente o elenco original de Madou Monogatari antes de Puyo Pop Fever apresentar novos personagens.",
+  "x_to_y": [
+    {
+      "game": "Puyo Pop Fever (GBA / DS)",
+      "reason_en": "The bold follow-up introducing Fever mode and a brand-new cast.",
+      "reason_pt": "A sequência ousada que trouxe o modo Fever e um elenco totalmente novo.",
+      "type": "series"
+    },
+    {
+      "game": "Dr. Robotnik's Mean Bean Machine (Genesis)",
+      "reason_en": "Westernized 16-bit reskin of the original Puyo Puyo battle formula.",
+      "reason_pt": "A clássica adaptação ocidental de 16-bit da fórmula original de Puyo Puyo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Puyo Pop",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

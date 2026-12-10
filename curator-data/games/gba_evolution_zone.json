@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "A mysterious translated catalog title from multilingual GBA archives blending fast arcade pacing with retro curiosity.",
+  "hook_pt": "Um curioso título traduzido de catálogos multilíngues do GBA, unindo ritmo arcade ágil e espírito de descoberta retrô.",
+  "id": "gba_evolution_zone",
+  "player_en": "Archival explorers treat titles like Evolution Zone as puzzle pieces from community-translated Asian handheld ROM collections.",
+  "player_pt": "Exploradores de acervos tratam títulos como Evolution Zone como curiosidades vindas de coleções asiáticas traduzidas pela comunidade.",
+  "pub": "Unknown",
+  "reception_en": "Lacks standalone press reviews under this translated label, as it reflects a compilation catalog name rather than an official retail title.",
+  "reception_pt": "Não possui resenhas dedicadas sob este nome traduzido, pois reflete uma etiqueta de catálogo de coletânea e não um lançamento oficial de loja.",
+  "sources": "Multilingual GBA catalog index",
+  "story_en": "Evolution zone surfaces in multilingual Game Boy Advance catalog lists as an English back-translation from Chinese or Japanese ROM pack directories. While its exact retail counterpart varies by compilation, entries bearing this label preserve the eclectic spirit of early-2000s handheld action and sci-fi releases.",
+  "story_pt": "Evolution zone surge em listas multilíngues de Game Boy Advance como uma retradução automática para o inglês vinda de diretórios chineses ou japoneses. Embora o cartucho original associado possa variar conforme a coletânea, essas entradas preservam o espírito eclético dos jogos portáteis de ação e ficção do início dos anos 2000.",
+  "trivia_en": "Many retro handheld frontends inherited literal two-word English names when batch-translating large Asian GBA romsets in the 2000s.",
+  "trivia_pt": "Muitos menus de consoles portáteis retrô herdaram nomes literais de duas palavras ao traduzir em lote grandes acervos asiáticos de GBA nos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Zone of the Enders: The Fist of Mars",
+      "reason_en": "If you want an acclaimed official GBA sci-fi tactical action title set in a futuristic \"Zone.\"",
+      "reason_pt": "Para quem procura um aclamado título oficial de ação tática sci-fi no GBA ambientado em uma zona futurista.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega Man Battle Network",
+      "reason_en": "If you enjoy brisk futuristic GBA action blended with digital-world exploration.",
+      "reason_pt": "Para quem curte ação futurista ágil no GBA combinada com exploração de mundos digitais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Evolution zone",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

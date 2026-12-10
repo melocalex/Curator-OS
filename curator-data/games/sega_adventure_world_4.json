@@ -1,0 +1,36 @@
+{
+  "dev": "Unlicensed / Homebrew",
+  "genre": "Platform",
+  "hook_en": "Jump into an elusive unlicensed Mega Drive platformer riffing on classic island-hopping arcade adventures.",
+  "hook_pt": "Salte em um misterioso jogo de plataforma não licenciado do Mega Drive inspirado em clássicos de aventura em ilhas.",
+  "id": "sega_adventure_world_4",
+  "player_en": "Curious 16-bit collectors poke at unlicensed titles like Adventure World 4 for their quirky borrowed sprites, stiff physics, and bootleg history.",
+  "player_pt": "Colecionadores curiosos dos 16 bits testam títulos não licenciados como Adventure World 4 pelos sprites curiosos, física rígida e história pirata.",
+  "pub": "Unlicensed Distribution",
+  "reception_en": "Ignored by official 1990s press as an unauthorized release, yet studied today by retro researchers tracking unlicensed Mega Drive cartridges across Asia and South America.",
+  "reception_pt": "Ignorado pela imprensa oficial dos anos 1990 como lançamento não autorizado, mas estudado hoje por pesquisadores que mapeiam cartuchos paralelos de Mega Drive na Ásia e América do Sul.",
+  "sources": "Mega Drive / Genesis unlicensed ROM archives",
+  "story_en": "Adventure World 4 appears in Sega Mega Drive preservation sets as an unlicensed or bootleg platformer entry evoking classic Wonder Boy and Adventure Island side-scrollers. During the 1990s, small unlicensed Taiwanese and Hong Kong studios regularly produced unauthorized sequels bearing familiar numbers for bargain multicarts.",
+  "story_pt": "Adventure World 4 aparece em acervos do Sega Mega Drive como um jogo de plataforma não licenciado que evoca clássicos como Wonder Boy e Adventure Island. Nos anos 1990, pequenos estúdios sem licença de Taiwan e Hong Kong produziam continuações não autorizadas numeradas para cartuchos populares.",
+  "trivia_en": "In Brazil and Asia, unlicensed Mega Drive cartridges often borrowed titles from unrelated hit series like Adventure Island or Wonder Boy to catch shoppers' eyes.",
+  "trivia_pt": "No Brasil e na Ásia, cartuchos não licenciados de Mega Drive costumavam pegar carona nos nomes de séries famosas como Adventure Island ou Wonder Boy para chamar atenção nas prateleiras.",
+  "x_to_y": [
+    {
+      "game": "Wonder Boy III: Monster Lair (Mega Drive / Genesis)",
+      "reason_en": "Official Sega 16-bit arcade platformer from the iconic lineage that inspired countless unlicensed knockoffs.",
+      "reason_pt": "Clássico oficial de plataforma arcade da Sega em 16 bits da linhagem que inspirou várias cópias não licenciadas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Adventure Experience (Mega Drive / Genesis)",
+      "reason_en": "Fellow obscure non-commercial entry found in Mega Drive preservation collections.",
+      "reason_pt": "Outra entrada obscura não comercial encontrada em coleções de preservação de Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Adventure World 4",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Strategy",
+  "hook_en": "Navigate 14th-century samurai politics and war across feudal Japan in this NHK historical tie-in!",
+  "hook_pt": "Enfrente intrigas políticas e guerras samurais no Japão do século XIV nesta adaptação histórica da NHK!",
+  "id": "sega_nhk_taiga_drama_taiheiki",
+  "player_en": "Japanese history buffs appreciate its authentic 14th-century setting, distinct from more common Sengoku-era titles.",
+  "player_pt": "Admiradores de história japonesa valorizam o retrato autêntico do século XIV, fugindo da fase Sengoku mais batida nos jogos.",
+  "pub": "NHK",
+  "reception_en": "A Japan-exclusive historical simulation designed for fans of NHK's hit 1991 television drama, remembered as a faithful niche tie-in rather than a mainstream action hit.",
+  "reception_pt": "Uma simulação histórica exclusiva do Japão voltada aos fãs da novela televisiva da NHK de 1991, lembrada como um título de nicho fiel à série.",
+  "sources": "Libretro DB",
+  "story_en": "Tied directly to NHK's monumental 1991 Taiga Drama broadcast Taiheiki, this Japan-exclusive Sega Mega Drive strategy title chronicles the fall of the Kamakura shogunate. Stepping into the era of warrior Ashikaga Takauji, players balance provincial governance, alliances, and battlefield tactics across 14th-century Japan.",
+  "story_pt": "Ligado diretamente à grandiosa série histórica Taiheiki exibida pela rede NHK em 1991, este jogo de estratégia exclusivo do Mega Drive japonês retrata a queda do xogunato Kamakura. Ambientado na época do guerreiro Ashikaga Takauji, o jogador administra províncias, alianças políticas e campanhas militares pelo Japão medieval.",
+  "trivia_en": "NHK's Taiga Drama series is Japan's flagship annual historical TV production, making Sega's tie-in a notable crossover between state broadcasting and 16-bit strategy.",
+  "trivia_pt": "Os Taiga Dramas são as grandes produções históricas anuais da TV japonesa NHK, tornando este título uma curiosa parceria entre teledramaturgia e estratégia em 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Nobunaga's Ambition",
+      "reason_en": "Koei's flagship Japanese historical grand-strategy series on the Mega Drive.",
+      "reason_pt": "A principal série de grande estratégia histórica japonesa da Koei no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gemfire",
+      "reason_en": "Another accessible 16-bit Genesis strategy game blending province management with tactical battles.",
+      "reason_pt": "Outro clássico de estratégia de 16 bits no Mega Drive combinando gestão de territórios e batalhas táticas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "NHK Taiga Drama - Taiheiki",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

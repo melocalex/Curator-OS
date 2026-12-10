@@ -1,0 +1,42 @@
+{
+  "dev": "Advance Communication Company",
+  "genre": "Sports",
+  "hook_en": "Tee off with futuristic humanoid androids across Mode 7 courses in this wonderfully oddball 1993 sci-fi golf game.",
+  "hook_pt": "Dê tacadas com androides futuristas em campos em Mode 7 neste curioso e divertido jogo de golfe de ficção científica.",
+  "id": "snes_mecarobot_golf",
+  "player_en": "Curiosity collectors enjoy its weirdly earnest robot-rights backstory and brisk arcade golf mechanics, even if Mode 7 textures feel blocky.",
+  "player_pt": "Colecionadores curtem a premissa curiosa sobre robôs golfistas e a jogabilidade ágil de golfe arcade, mesmo com os gráficos em Mode 7 um pouco simples.",
+  "pub": "Toho Company",
+  "reception_en": "Reviewed modestly in 1993 as a quirky yet playable SNES golf entry, noted more for its bizarre sci-fi setup than genre-redefining mechanics.",
+  "reception_pt": "Teve críticas modestas em 1993 como um título de golfe competente e excêntrico, lembrado mais pela temática futurista inusitada do que por inovações no esporte.",
+  "sources": "Libretro DB · Wikipedia (Mecarobot Golf)",
+  "story_en": "Published by Toho in 1993, Mecarobot Golf reimagines pro golf in a near-future society where humanoid robots serve as second-class laborers—yet take to the links in high-stakes tournaments. Players select from quirky mechanical golfers or compete in Stroke, Match, and Tournament modes on Mode 7-rendered greens. Its clean three-tap swing bar and upbeat arcade pacing make it easy to pick up.",
+  "story_pt": "Publicado pela Toho em 1993, Mecarobot Golf imagina um futuro próximo onde robôs humanoides tratados como cidadãos de segunda classe disputam torneios de golfe de alto nível. Você escolhe entre atletas mecânicos peculiares para competir em modos de torneio ou partida rápida sobre campos em Mode 7. A barra clássica de três toques torna as tacadas acessíveis desde a primeira partida.",
+  "trivia_en": "In Japan, the game carried real-world pro endorsement as 'Serizawa Nobuo no Birdie Try'—making the Western localization's robot-rights lore an inventive makeover.",
+  "trivia_pt": "No Japão, o jogo levava o nome de um golfista real ('Serizawa Nobuo no Birdie Try'), tornando toda a trama futurista sobre direitos dos robôs uma reinvenção criativa para o Ocidente.",
+  "x_to_y": [
+    {
+      "game": "Major Title",
+      "reason_en": "Irem's traditional 16-bit arcade golf conversion without the sci-fi robot twist.",
+      "reason_pt": "A conversão clássica de golfe arcade da Irem no SNES sem a temática robótica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "HAL's Hole in One Golf",
+      "reason_en": "Offers smoother SNES greens and classic Nintendo-era golf presentation.",
+      "reason_pt": "Oferece campos mais detalhados e apresentação clássica da era Nintendo no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "Showcases early-90s Mode 7 ground rotation on SNES in much faster competitive fashion.",
+      "reason_pt": "Demonstra a rotação de solo em Mode 7 no SNES de forma muito mais veloz e competitiva.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mecarobot Golf",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

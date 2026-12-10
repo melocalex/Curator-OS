@@ -1,0 +1,36 @@
+{
+  "dev": "B.I.T.S.",
+  "genre": "Platform",
+  "hook_en": "Swing, climb walls, and outsmart New York's supervillains in this classic 8-bit Spider-Man outing.",
+  "hook_pt": "Balance com teias, escale paredes e enfrente supervilões em Nova York nesta aventura clássica 8-bit do Homem-Aranha.",
+  "id": "gg_spider_man",
+  "player_en": "Comic fans appreciate the wall-crawling mobility and classic villain showdowns, though retro players warn of strict web-fluid limits and unforgiving precision jumps.",
+  "player_pt": "Fãs de quadrinhos curtem a mobilidade pelas paredes e os duelos contra vilões clássicos, embora jogadores retrô alertem sobre o estoque curto de teia e pulos exigentes.",
+  "pub": "Flying Edge",
+  "reception_en": "Received mixed-to-respectable reviews as a handheld comic tie-in—praised for capturing Spider-Man's signature traversal, while hampered by stiff combat and steep 1990s difficulty.",
+  "reception_pt": "Recebeu avaliações mistas para razoáveis como jogo portátil de herói — elogiado por capturar o balanço de teias característico, mas prejudicado pelo combate rígido e alta dificuldade.",
+  "sources": "Libretro DB · Wikipedia (List of video games featuring Spider-Man) · Wikipedia PT",
+  "story_en": "Crafted by British developer B.I.T.S. and published by Acclaim's Flying Edge imprint, this 8-bit Spider-Man action-platformer brings Peter Parker's Manhattan patrols to the Game Gear. Players scale brickwork, sling across rooftops, and search industrial stages for keys and clues while managing finite web fluid for punches and swings. Facing iconic Marvel foes along the way captures the tough, methodical feel of early-1990s licensed superhero cartridges.",
+  "story_pt": "Produzido pelo estúdio britânico B.I.T.S. e publicado pelo selo Flying Edge da Acclaim, este jogo 8-bit de ação e plataforma leva as patrulhas de Peter Parker em Manhattan ao Game Gear. O jogador escala fachadas, balança entre telhados e explora fases industriais atrás de chaves enquanto economiza fluido de teia para golpes e travessias. Os confrontos contra vilões clássicos da Marvel capturam bem o estilo duro e metódico dos cartuchos de super-heróis do início dos anos 90.",
+  "trivia_en": "British developer B.I.T.S. (Basic Ideas Technology Software) handled multiple 8-bit Marvel handheld projects for Acclaim and Flying Edge across both Game Gear and Game Boy in the early 1990s.",
+  "trivia_pt": "O estúdio britânico B.I.T.S. desenvolveu vários projetos portáteis da Marvel em 8-bit para a Acclaim e a Flying Edge tanto no Game Gear quanto no Game Boy no início dos anos 90.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man / X-Men: Arcade's Revenge (Game Gear)",
+      "reason_en": "Expands the handheld Marvel action by teaming Spidey up with four X-Men.",
+      "reason_pt": "Expande a ação portátil da Marvel unindo o Homem-Aranha a quatro X-Men.",
+      "type": "series"
+    },
+    {
+      "game": "Batman Returns (Game Gear)",
+      "reason_en": "Tighter 8-bit comic-book rooftop action with grappling swings and moody stages.",
+      "reason_pt": "Ação 8-bit de super-herói mais refinada com ganchos pelos telhados e cenários sombrios.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Spider-Man",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

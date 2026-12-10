@@ -1,0 +1,36 @@
+{
+  "dev": "Arsys Software / Electric Dreams",
+  "genre": "Action",
+  "hook_en": "Spin, balance, and steer a gyroscope probe across surreal isometric floating worlds without plunging into the void.",
+  "hook_pt": "Gire, equilibre e guie uma sonda giroscópica por mundos isométricos flutuantes sem cair no abismo.",
+  "id": "snes_spindizzy_worlds",
+  "player_en": "Fans of Marble Madness and classic Amiga puzzle-action love Spindizzy Worlds for its hypnotic exploration, clever switch puzzles, and surprisingly serene sci-fi mood.",
+  "player_pt": "Fãs de Marble Madness e de ação-puzzle clássica do Amiga adoram Spindizzy Worlds pela exploração hipnótica, enigmas de interruptores e clima sci-fi sereno.",
+  "pub": "ASCII Entertainment",
+  "reception_en": "Critics in 1992–1993 praised its faithful translation of the Amiga isometric puzzle hit, highlighting its smooth scrolling, catchy music, and massive stage count, though steep ledge drops could test patience.",
+  "reception_pt": "A crítica de 1992–1993 elogiou a conversão fiel do sucesso isométrico do Amiga, destacando a rolagem suave, trilha cativante e dezenas de telas, embora quedas fáceis das bordas exigissem cuidado.",
+  "sources": "Libretro DB · Wikipedia (Spindizzy Worlds)",
+  "story_en": "Originally created by Electric Dreams for Amiga and Atari ST in 1990 as a sequel to 1986's Spindizzy, Spindizzy Worlds arrived on the Super Famicom in 1992 and SNES in 1993 via ASCII Entertainment. You pilot GERALD (Geographic Environmental Reconnaissance and Land Mapping Device), a spinning top-like probe exploring suspended isometric worlds to collect crystals and activate switches before energy runs out. Each world unfolds across interconnected screens filled with ice patches, trampolines, elevators, and alien hazards.",
+  "story_pt": "Criado originalmente pela Electric Dreams para Amiga e Atari ST em 1990 como sequência de Spindizzy (1986), Spindizzy Worlds chegou ao Super Famicom em 1992 e ao SNES em 1993 pela ASCII Entertainment. Você pilota a sonda giratória GERALD por mundos isométricos suspensos no espaço, coletando cristais e acionando interruptores antes que a energia acabe. Cada mundo se espalha por telas interligadas repletas de gelo, trampolins, elevadores e perigos alienígenas.",
+  "trivia_en": "The Super Nintendo version features an all-new visual overhaul and atmospheric soundtrack handled in Japan alongside Arsys Software's PC releases, giving it a much sharper look than early home-computer ports.",
+  "trivia_pt": "A edição de Super Nintendo recebeu visual renovado e trilha atmosférica produzida no Japão em sintonia com as versões da Arsys Software, ficando bem mais nítida que os primeiros ports de computador.",
+  "x_to_y": [
+    {
+      "game": "Marble Madness",
+      "reason_en": "The isometric momentum-balancing arcade icon that inspired Spindizzy's core physics.",
+      "reason_pt": "O ícone arcade isométrico de equilíbrio e embalo que inspirou a física central de Spindizzy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Equinox",
+      "reason_en": "Another atmospheric SNES isometric adventure packed with spatial puzzles and tricky platforming.",
+      "reason_pt": "Outra aventura isométrica atmosférica do SNES repleta de quebra-cabeças espaciais e saltos precisos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Spindizzy Worlds",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

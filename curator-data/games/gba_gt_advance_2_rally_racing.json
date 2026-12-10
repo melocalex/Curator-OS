@@ -1,0 +1,37 @@
+{
+  "dev": "MTO",
+  "genre": "Racing",
+  "hook_en": "Slide sideways across dirt, snow, and tarmac in MTO's muddy rally sequel to GT Advance.",
+  "hook_pt": "Deslize de lado na terra, na neve e no asfalto na sequência de rali da MTO para GT Advance.",
+  "id": "gba_gt_advance_2_rally_racing",
+  "player_en": "Community favorites highlight its responsive drifting physics, 14 international rally stages, and the welcome return of proper battery saves.",
+  "player_pt": "Jogadores destacam a física gostosa de derrapagem, os 14 trajetos internacionais de rali e a volta tão aguardada do salvamento em bateria.",
+  "pub": "THQ",
+  "reception_en": "Critics praised GT Advance 2 as a clear step forward over the original, applauding its slippery surface handling, licensed Japanese cars, and fixed save system.",
+  "reception_pt": "A crítica elogiou GT Advance 2 como uma evolução clara sobre o primeiro jogo, destacando o comportamento nos pisos escorregadios, os carros japoneses licenciados e o salvamento corrigido.",
+  "release_date": "2001",
+  "sources": "Libretro DB · Wikipedia (GT Advance 2: Rally Racing)",
+  "story_en": "Developed by MTO and published by THQ, GT Advance 2: Rally Racing shifts the series from clean circuits onto rugged worldwide rally stages. Featuring real Japanese performance cars across 14 courses, players can tackle races solo or test their rhythm in co-driver modes. Improved handling and real cartridge saving made it a standout handheld rally title.",
+  "story_pt": "Desenvolvido pela MTO e publicado pela THQ, GT Advance 2: Rally Racing tira a série do asfalto limpo e a joga em estradas brutas de rali pelo mundo. Com modelos reais de montadoras japonesas em 14 percursos, permite correr no controle direto ou testar o ritmo em modo de copiloto. A dirigibilidade aprimorada e o salvamento real no cartucho o tornaram um destaque do rali portátil.",
+  "trivia_en": "Unlike its predecessor, the Western release of GT Advance 2 included proper SRAM saving, listening directly to fan backlash over passwords.",
+  "trivia_pt": "Diferente do antecessor, a edição ocidental de GT Advance 2 trouxe salvamento real em memória, atendendo às reclamações dos jogadores contra as senhas.",
+  "x_to_y": [
+    {
+      "game": "gba_gt_advance_championship_racing",
+      "reason_en": "The original tarmac-focused GBA entry that launched the trilogy.",
+      "reason_pt": "O título original focado em asfalto que iniciou a trilogia no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "V-Rally 3 (GBA)",
+      "reason_en": "For full-polygon 3D rally racing pushing the Game Boy Advance hardware.",
+      "reason_pt": "Pelo rali em 3D poligonal completo levando o hardware do GBA ao limite.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "GT Advance 2 - Rally Racing",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "CYX",
+  "genre": "Action",
+  "hook_en": "An infamous unlicensed adult-themed vertical shoot-'em-up tucked into Mega Drive history.",
+  "hook_pt": "Um polêmico shooter vertical não licenciado com temática adulta perdido na história do Mega Drive.",
+  "id": "sega_divine_sealing",
+  "player_en": "Known mostly as an oddity among import collectors for its bizarre blend of basic shooting and adult reward screens.",
+  "player_pt": "Conhecido sobretudo como raridade excêntrica entre colecionadores pela mistura inusitada de tiro básico e imagens adultas de recompensa.",
+  "pub": "Studio Fazzy",
+  "reception_en": "Critically dismissed by retro reviewers as a repetitive, unpolished unlicensed shooter riding entirely on shock value.",
+  "reception_pt": "Descartado por avaliadores retrô como um jogo de nave repetitivo e mal acabado que dependia apenas do fator choque.",
+  "sources": "Libretro DB · Retro collector archives",
+  "story_en": "Released in 1991 in Japan by CYX and Studio Fazzy without Sega's official seal, Divine Sealing is one of the very few adult-oriented cartridges made for the Mega Drive. Its vertical stages feature straightforward alien shooting punctuated by anime-style adult illustrations between levels.",
+  "story_pt": "Lançado no Japão em 1991 pela CYX e Studio Fazzy sem o selo oficial da Sega, Divine Sealing é um dos pouquíssimos cartuchos voltados ao público adulto no Mega Drive. Suas fases verticais trazem combate espacial simples intercalado por ilustrações adultas em estilo anime entre os níveis.",
+  "trivia_en": "Because Sega strictly barred explicit content from licensed releases, Divine Sealing shipped in an unlicensed cartridge shell with no Sega trademark.",
+  "trivia_pt": "Como a Sega proibia conteúdo explícito nos jogos licenciados, Divine Sealing saiu em cartucho paralelo sem qualquer marca oficial do console.",
+  "x_to_y": [
+    {
+      "game": "Darwin 4081",
+      "reason_en": "A genuinely inventive licensed Japanese Mega Drive vertical shooter from the same era.",
+      "reason_pt": "Um shooter vertical japonês oficial e realmente criativo da mesma época no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Truxton",
+      "reason_en": "Toaplan's classic vertical space shooter if you want intense, pure Mega Drive arcade firepower.",
+      "reason_pt": "O clássico jogo de nave vertical da Toaplan para quem quer poder de fogo arcade puro no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Divine Sealing",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

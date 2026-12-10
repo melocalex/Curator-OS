@@ -1,0 +1,42 @@
+{
+  "dev": "Aqua Pacific",
+  "genre": "Racing",
+  "hook_en": "Tear through top-down streets smashing rivals and beating the clock in this gritty GBC vehicular combat port.",
+  "hook_pt": "Acelere por ruas vistas de cima destruindo rivais e vencendo o relógio nesta ousada adaptação de combate veicular no GBC.",
+  "id": "gb_carmageddon_carpocalypse_now",
+  "player_en": "Curiosity-seekers and GBC collectors marvel that an infamous PC carnage racer actually made it onto Nintendo's handheld.",
+  "player_pt": "Curiosos e colecionadores de GBC se surpreendem por uma série tão polêmica de PC ter realmente chegado ao portátil da Nintendo.",
+  "pub": "SCi / Titus Software",
+  "reception_en": "Critics noted its bold ambition to bring Carmageddon to Game Boy Color, though cramped top-down visibility and sluggish handling limited its appeal.",
+  "reception_pt": "A crítica destacou a ousadia de levar Carmageddon ao Game Boy Color, embora a visibilidade apertada de cima para baixo e a dirigibilidade pesada limitassem o brilho.",
+  "sources": "Curated Retro Knowledge",
+  "story_en": "Adapting the controversial PC vehicular combat sequel Carmageddon II: Carpocalypse Now onto 8-bit handheld hardware, this 2000 Game Boy Color release by Aqua Pacific and SCi shifts the action to a top-down perspective. Players race across city and industrial circuits, smashing rival cars, grabbing power-ups, and extending their countdown timer against zombies or pedestrians depending on the regional rating. Its mere existence on a Nintendo system remains a quirky milestone of late-GBC publishing.",
+  "story_pt": "Adaptando o polêmico jogo de combate veicular Carmageddon II: Carpocalypse Now para o hardware portátil de 8 bits, este lançamento de 2000 para Game Boy Color da Aqua Pacific e SCi leva a ação para uma câmera vista de cima. Os jogadores correm por circuitos urbanos e industriais colidindo com rivais, pegando bônus e estendendo o cronômetro contra zumbis ou pedestres conforme a região. Sua simples existência em um console da Nintendo virou curiosidade histórica.",
+  "trivia_en": "Just like certain European PC editions, the Game Boy Color version swapped human pedestrians for green-blooded zombies in several territories to clear age-rating hurdles.",
+  "trivia_pt": "Assim como em certas edições europeias de PC, a versão de Game Boy Color substituiu pedestres humanos por zumbis de sangue verde em vários territórios para atender às classificações indicativas.",
+  "x_to_y": [
+    {
+      "game": "Carmageddon II: Carpocalypse Now (PC)",
+      "reason_en": "The full 3D PC original delivering the physics-driven vehicular mayhem this port adapts.",
+      "reason_pt": "O original 3D completo de PC que entrega o caos veicular baseado em física adaptado neste portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Grand Theft Auto (GBC)",
+      "reason_en": "Another gritty late-90s PC top-down driving sensation squeezed onto a Game Boy Color cartridge.",
+      "reason_pt": "Outro sucesso top-down de direção e ação dos anos 90 comprimido em um cartucho de Game Boy Color.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Micro Machines (GB)",
+      "reason_en": "Offers tighter, faster top-down arcade racing tuned specifically for handheld visibility.",
+      "reason_pt": "Oferece corridas vistas de cima mais ágeis e ajustadas com precisão para a visibilidade do portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Carmageddon - Carpocalypse Now",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

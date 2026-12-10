@@ -1,0 +1,42 @@
+{
+  "dev": "Bullfrog Productions",
+  "genre": "Strategy",
+  "hook_en": "Build roller coasters, price your fries, and keep crowds smiling in Bullfrog's classic amusement park management sim.",
+  "hook_pt": "Construa montanhas-russas, controle o preço dos lanches e mantenha os visitantes felizes no clássico simulador de parques da Bullfrog.",
+  "id": "snes_theme_park",
+  "player_en": "Strategy fans enjoy seeing how surprisingly well Bullfrog's sprawling PC management hit runs on a 16-bit console, quirky menus and all.",
+  "player_pt": "Fãs de estratégia admiram o quanto o complexo simulador de PC da Bullfrog funciona bem em um console 16 bits, mesmo com os menus adaptados ao controle.",
+  "pub": "Bullfrog",
+  "reception_en": "Praised in its time for bringing deep PC tycoon management to the Super Nintendo, though critics noted slower cursor control and trimmed visuals compared to computer editions.",
+  "reception_pt": "Elogiado na época por levar a simulação profunda de gerenciamento do PC ao Super Nintendo, embora a crítica tenha notado o cursor mais lento e gráficos simplificados frente aos computadores.",
+  "sources": "Libretro DB · Wikipedia (Theme Park (video game))",
+  "story_en": "Originally created by Bullfrog Productions and published by Electronic Arts for PC and Amiga in 1994, Theme Park later reached the Super Nintendo (primarily in Europe and Japan) as a full-featured management sim. Players buy land, lay down paths, build thrilling rides, hire entertainers and mechanics, and fine-tune ticket prices or salt levels in snack shops to maximize profits. It kicked off Bullfrog's celebrated \"Theme\" management series.",
+  "story_pt": "Criado originalmente pela Bullfrog Productions e publicado pela Electronic Arts para PC e Amiga em 1994, Theme Park chegou depois ao Super Nintendo (especialmente na Europa e no Japão) como um simulador completo de gerenciamento. O jogador compra terrenos, traça caminhos, constrói atrações radicais, contrata funcionários e ajusta preços ou até a quantidade de sal nas batatas fritas para lucrar mais. O título inaugurou a famosa série de gestão \"Theme\" da Bullfrog.",
+  "trivia_en": "The SNES edition of Theme Park skipped an official North American release, appearing only in Japan and Europe.",
+  "trivia_pt": "A versão de Super Nintendo de Theme Park não recebeu lançamento oficial na América do Norte, saindo apenas no Japão e na Europa.",
+  "x_to_y": [
+    {
+      "game": "SimCity",
+      "reason_en": "The iconic SNES city-builder that proved deep PC simulation belonged on 16-bit consoles.",
+      "reason_pt": "O icônico simulador de cidades do SNES que provou o potencial do gênero nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SimCity 2000",
+      "reason_en": "Expands isometric management and infrastructure tinkering on the Super Nintendo.",
+      "reason_pt": "Amplia o gerenciamento isométrico e o planejamento de infraestrutura no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Utopia: The Creation of a Nation",
+      "reason_en": "Offers another rich resource-and-colony management challenge tailored for SNES.",
+      "reason_pt": "Oferece outro desafio rico de gestão de recursos e colônias adaptado para o SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Theme Park",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

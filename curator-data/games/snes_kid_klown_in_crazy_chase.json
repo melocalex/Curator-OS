@@ -1,0 +1,43 @@
+{
+  "dev": "Kemco",
+  "genre": "Action / Platform",
+  "hook_en": "Dash ahead of an exploding fuse in a frantic isometric obstacle race to rescue Princess Honey from Dirty Joe!",
+  "hook_pt": "Corra na frente de um pavio em chamas nesta corrida isométrica maluca cheia de obstáculos para salvar a Princesa Honey!",
+  "id": "snes_kid_klown_in_crazy_chase",
+  "player_en": "Retro fans adore its Saturday-morning cartoon slapstick, speedy music, and tense race-the-fuse premise, calling it a memorable hidden gem despite its brief length.",
+  "player_pt": "Fãs retrô adoram o humor pastelão de desenho animado, a trilha acelerada e a corrida tensa contra o pavio, chamando-o de joia escondida memorável apesar de curto.",
+  "pub": "Kemco",
+  "reception_en": "Critics enjoyed the game's bright, animated personality and novel isometric chase structure, though some noted its five-stage campaign could be cleared quickly once memorized.",
+  "reception_pt": "A crítica gostou da personalidade vibrante e da proposta original de perseguição isométrica, embora apontasse que a campanha de cinco fases podia ser terminada rápido após decorar os caminhos.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Kid Klown in Crazy Chase)",
+  "story_en": "Developed and published by Kemco in 1994 (reaching Europe in 1995), Kid Klown in Crazy Chase sends players dashing down steep isometric slopes to catch the villainous Dirty Joe before his burning fuse reaches a giant bomb. Along the way, Kid Klown leaps over rolling hazards, grabs heart-shaped keys, and endures comical Looney Tunes-style wipeouts.",
+  "story_pt": "Desenvolvido e publicado pela Kemco em 1994 (chegando à Europa em 1995), Kid Klown in Crazy Chase coloca o herói correndo ladeira abaixo em visão isométrica para deter o vilão Dirty Joe antes que o pavio chegue à bomba. Pelo caminho, Kid Klown salta armadilhas, coleta chaves escondidas e sofre tombos dignos de desenho animado.",
+  "trivia_en": "To achieve the true ending, players must find all four hidden card suits along every downhill run—if you miss one, you have to replay the stage!",
+  "trivia_pt": "Para alcançar o final verdadeiro, é preciso encontrar os quatro naipes escondidos em cada descida — se deixar um para trás, a fase precisa ser repetida!",
+  "x_to_y": [
+    {
+      "game": "Ka-blooey",
+      "reason_en": "Another Kemco SNES title pairing quirky isometric action with explosive time pressure.",
+      "reason_pt": "Outro título da Kemco no SNES que mistura visão isométrica e tensão com explosivos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Wacky Sports Challenge",
+      "reason_en": "Captures the same bright slapstick cartoon chaos and brisk SNES minigame spirit.",
+      "reason_pt": "Captura o mesmo caos cartunesco colorido e ritmo ágil no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mickey Mania",
+      "reason_en": "Delivers lush cartoon animation and memorable chase sequences in 16-bit form.",
+      "reason_pt": "Entrega animação clássica caprichada e sequências memoráveis de perseguição nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Kid Klown in Crazy Chase",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

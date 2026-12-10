@@ -1,0 +1,42 @@
+{
+  "dev": "Vicarious Visions",
+  "genre": "Action / Platform",
+  "hook_en": "Web-sling across 8-bit rooftops in a punchy handheld companion to Spider-Man's 2000 console hit.",
+  "hook_pt": "Lance teias pelos telhados em 8 bits nesta aventura portátil inspirada no sucesso do Homem-Aranha de 2000.",
+  "id": "gb_spider_man",
+  "player_en": "Players appreciate its nimble wall-crawling and web-swinging feel, though they note the short campaign and demanding platforming jumps.",
+  "player_pt": "Os jogadores elogiam a agilidade ao escalar paredes e balançar nas teias, embora apontem a campanha curta e saltos exigentes.",
+  "pub": "Activision",
+  "reception_en": "Well received on Game Boy Color as a faithful 2D side-scrolling counterpart to Activision's PlayStation release, praised for crisp sprites and comic-book flair.",
+  "reception_pt": "Bem recebido no Game Boy Color como uma contraparte 2D fiel ao título de PlayStation da Activision, elogiado pelos sprites nítidos e clima de HQ.",
+  "sources": "Wikipedia (Spider-Man (2000 video game)) · Wikipedia PT",
+  "story_en": "Developed by Vicarious Visions alongside Neversoft's 3D console release, this 2000 Game Boy Color entry adapts the framed-hero storyline into brisk 2D side-scrolling stages. Players crawl walls, shoot web projectiles, and face classic rogues like Venom, Scorpion, and Doc Ock on the small screen.",
+  "story_pt": "Desenvolvido pela Vicarious Visions em paralelo ao jogo 3D de Neversoft, este título de 2000 para Game Boy Color adapta a trama do herói acusado injustamente para fases 2D ágeis. O jogador escala paredes, dispara teias e enfrenta vilões clássicos como Venom, Escorpião e Doutor Octopus no portátil.",
+  "trivia_en": "This was Vicarious Visions' first crack at Spider-Man, kicking off a long relationship between the studio and Activision's Marvel handheld titles.",
+  "trivia_pt": "Foi a primeira incursão da Vicarious Visions com o Homem-Aranha, inaugurando uma longa parceria com a Activision nos portáteis da Marvel.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man 2: The Sinister Six",
+      "reason_en": "Direct Game Boy Color sequel expanding the villain roster.",
+      "reason_pt": "Sequência direta no Game Boy Color com novos vilões clássicos.",
+      "type": "series"
+    },
+    {
+      "game": "Spider-Man: Mysterio's Menace",
+      "reason_en": "Follow-up handheld entry from Vicarious Visions on Game Boy Advance.",
+      "reason_pt": "Capítulo portátil seguinte da Vicarious Visions no Game Boy Advance.",
+      "type": "series"
+    },
+    {
+      "game": "Batman Beyond: Return of the Joker",
+      "reason_en": "Fast-paced superhero side-scrolling action on Game Boy Color.",
+      "reason_pt": "Ação lateral ágil de super-herói no Game Boy Color.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Spider-Man",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

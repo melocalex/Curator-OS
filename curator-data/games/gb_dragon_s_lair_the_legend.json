@@ -1,0 +1,42 @@
+{
+  "dev": "Elite Systems",
+  "genre": "Adventure",
+  "hook_en": "Guide Dirk the Daring across a sprawling 194-piece quest in this surprising platformer twist on Dragon's Lair.",
+  "hook_pt": "Guie Dirk the Daring em uma jornada por 194 fragmentos nesta surpreendente versão em plataforma de Dragon's Lair.",
+  "id": "gb_dragon_s_lair_the_legend",
+  "player_en": "Retro players view it as a quirky historical oddity—far from the laserdisc arcade original, yet intriguing for its tough early-'90s platforming.",
+  "player_pt": "Jogadores retrô o veem como uma curiosidade histórica peculiar — bem distante do arcade em laserdisc, mas intrigante pelo desafio de plataforma dos anos 90.",
+  "pub": "CSG Imagesoft",
+  "reception_en": "Received mixed reviews at release: reviewers appreciated the moody Game Boy presentation and soundtrack, while finding the sprawling item hunt and unforgiving jumps punishing.",
+  "reception_pt": "Teve recepção mista no lançamento: críticos apreciaram o clima sombrio e a trilha sonora no Game Boy, mas acharam a busca extensa por itens e os saltos punitivos demais.",
+  "sources": "Libretro DB · Wikipedia (Dragon's Lair: The Legend)",
+  "story_en": "Released for the original Game Boy in 1991 by Elite Systems and CSG Imagesoft, Dragon's Lair: The Legend ditches the quick-time laserdisc format of Don Bluth's 1983 arcade hit in favor of a full side-scrolling platform-adventure. Sir Dirk the Daring explores perilous castle chambers, caves, and towers to gather all 194 fragments of the mythical Life Stone before confronting Singe the Dragon. Though structurally worlds apart from the coin-op classic, it carved out a uniquely grueling portable detour.",
+  "story_pt": "Lançado para o Game Boy original em 1991 pela Elite Systems e CSG Imagesoft, Dragon's Lair: The Legend abandona o formato de reações rápidas em laserdisc do arcade de 1983 de Don Bluth para virar uma aventura de plataforma lateral. Sir Dirk the Daring explora câmaras de castelo, cavernas e torres para reunir os 194 fragmentos da mítica Life Stone antes de encarar o dragão Singe. Muito distinto do fliperama, tornou-se um desvio portátil peculiar e exigente.",
+  "trivia_en": "A decade later in 2001, Digital Eclipse released a separate Game Boy Color Dragon's Lair that actually recreated Don Bluth's full-motion laserdisc animation on the handheld.",
+  "trivia_pt": "Uma década depois, em 2001, a Digital Eclipse lançou outro Dragon's Lair para Game Boy Color que recriava de fato as animações em vídeo do arcade original de Don Bluth.",
+  "x_to_y": [
+    {
+      "game": "Dragon's Lair (GBC, 2001)",
+      "reason_en": "Digital Eclipse's astonishing 2001 port that actually fits the animated laserdisc original onto a GBC cart.",
+      "reason_pt": "A impressionante conversão de 2001 que consegue reproduzir as animações do laserdisc original no Game Boy Color.",
+      "type": "series"
+    },
+    {
+      "game": "Dragon's Lair (NES)",
+      "reason_en": "Another notoriously tough 8-bit side-scrolling reimagining of Dirk's castle trials.",
+      "reason_pt": "Outra releitura lateral notoriamente difícil de 8 bits das provações de Dirk no castelo.",
+      "type": "series"
+    },
+    {
+      "game": "Wizards & Warriors Chapter X: The Fortress of Fear",
+      "reason_en": "Shares the punishing early Game Boy medieval knight platforming and grim castle mood.",
+      "reason_pt": "Compartilha a ação medieval punitiva de cavaleiro e o clima sombrio do início do Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Dragon's Lair - The Legend",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

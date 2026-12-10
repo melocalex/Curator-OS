@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Simulation",
+  "hook_en": "Take the stick of an AH-64 Apache gunship and fly tactical low-altitude strike sorties in MicroProse's 16-bit sim conversion.",
+  "hook_pt": "Assuma o manche de um helicóptero de ataque AH-64 Apache e cumpra missões táticas rasantes na conversão em 16 bits do simulador da MicroProse.",
+  "id": "sega_gunship",
+  "player_en": "Military sim hobbyists appreciate how it retains radar threat warnings, Hellfire targeting, and realistic flight instrumentation on console pads.",
+  "player_pt": "Entusiastas de simulação militar apreciam como o jogo mantém alertas de radar, mira de mísseis Hellfire e instrumentos realistas no controle do console.",
+  "pub": "U.S. Gold",
+  "reception_en": "Noted in European coverage around 1993–94 as a faithful, albeit visually stripped-down, translation of MicroProse's classic helicopter simulator.",
+  "reception_pt": "Destacado na imprensa europeia entre 1993 e 1994 como uma adaptação fiel — embora visualmente simplificada — do clássico simulador de helicóptero da MicroProse.",
+  "sources": "Libretro DB · Wikipedia (Gunship (video game))",
+  "story_en": "Based on MicroProse's acclaimed 1986 combat flight simulator, Gunship was adapted for the Sega Mega Drive by Probe Software and published by U.S. Gold in Europe. Players pilot an AH-64 Apache helicopter across global conflict theaters, hugging terrain to evade SAM locks while deploying rockets, chaff, and Hellfire missiles.",
+  "story_pt": "Baseado no aclamado simulador de combate aéreo de 1986 da MicroProse, Gunship foi adaptado para o Mega Drive pela Probe Software e publicado pela U.S. Gold na Europa. O jogador pilota um helicóptero AH-64 Apache em zonas de conflito, voando rente ao terreno para evitar radares inimigos enquanto dispara foguetes e mísseis Hellfire.",
+  "trivia_en": "While some arcade databases accidentally tag the Genesis version under Racing, it is a pure military combat helicopter simulation ported specifically for PAL Mega Drive players.",
+  "trivia_pt": "Embora alguns bancos de dados de emulação o listem por engano na categoria Corrida, trata-se de um simulador militar puro de helicóptero lançado especialmente para o mercado PAL.",
+  "x_to_y": [
+    {
+      "game": "LHX Attack Chopper",
+      "reason_en": "EA's rival 3D polygon helicopter combat sim on the Sega Genesis.",
+      "reason_pt": "O simulador rival de helicóptero em polígonos 3D da EA no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-15 Strike Eagle II",
+      "reason_en": "MicroProse's companion 16-bit military cockpit simulator on Genesis.",
+      "reason_pt": "O simulador companheiro de combate aéreo da MicroProse no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Gunship",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

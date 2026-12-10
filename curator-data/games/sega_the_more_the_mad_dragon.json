@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "An enigmatic translated catalog title lurking in obscure Sega ROM archives without official documentation.",
+  "hook_pt": "Um título enigmático de tradução literal presente em arquivos obscuros de ROMs da Sega sem registro oficial.",
+  "id": "sega_the_more_the_mad_dragon",
+  "player_en": "Mostly encountered by digital archivists sorting through garbled regional ROM listings from unlicensed 90s packs.",
+  "player_pt": "Encontrado sobretudo por arquivistas digitais organizando listas antigas de ROMs com traduções truncadas dos anos 90.",
+  "pub": "Unknown",
+  "reception_en": "No verified reviews, retail records, or official Sega documentation exist under this English title.",
+  "reception_pt": "Não há análises verificadas, registros de venda ou documentação oficial da Sega sob este título em inglês.",
+  "sources": "Curator OS Retro Catalog (Unverified metadata)",
+  "story_en": "The More the Mad Dragon appears in unverified retro catalog compilations with no confirmed developer, publisher, or release year. Its awkward English phrasing strongly suggests a machine-translated Chinese or regional title from an obscure, bootleg, or misindexed Mega Drive ROM archive rather than a licensed Sega release.",
+  "story_pt": "The More the Mad Dragon aparece em catálogos retrô sem confirmação de estúdio, publicadora ou ano de lançamento. A grafia incomum em inglês indica fortemente uma tradução automática de algum título chinês, cartucho pirata ou registro mal indexado de ROMs de Mega Drive, e não um lançamento licenciado da Sega.",
+  "trivia_en": "Many 1990s Asian cartridge dumps entered Western ROM databases through literal machine translations of four-character Chinese titles.",
+  "trivia_pt": "Muitos cartuchos asiáticos dos anos 90 entraram em bancos de ROMs ocidentais com traduções literais feitas por máquina a partir de ideogramas chineses.",
+  "x_to_y": [
+    {
+      "game": "Link Dragon",
+      "reason_en": "Another obscure Asian Mega Drive catalog entry surfacing in global ROM preservation lists.",
+      "reason_pt": "Outro título asiático obscuro de Mega Drive presente em listas globais de preservação.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Double Dragon",
+      "reason_en": "For verified \"Dragon\" brawler action on the Genesis, Technōs's iconic arcade hit stands ready.",
+      "reason_pt": "Para pancadaria clássica oficial com \"Dragon\" no nome no Mega Drive, o sucesso da Technōs é garantia certa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "The more the mad dragon",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

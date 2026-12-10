@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1 / Intelligent Systems",
+  "genre": "Action",
+  "hook_en": "Shoulder the bazooka-sized Super Scope and blast through six light-gun mini-games built to show off Nintendo's infrared cannon.",
+  "hook_pt": "Apoie a bazuca Super Scope no ombro e detone seis minijogos de pistola óptica criados para exibir o canhão infravermelho da Nintendo.",
+  "id": "snes_nintendo_scope_6",
+  "player_en": "Loved as a quirky living-room relic, with Blastris and Mole Patrol still fondly remembered by anyone who owned the giant bazooka.",
+  "player_pt": "Querido como uma relíquia curiosa de sala de estar, com Blastris e Mole Patrol ainda lembrados por quem teve a bazuca gigante.",
+  "pub": "Nintendo",
+  "reception_en": "Received as a fun, brisk pack-in demonstration of the Super Scope's tracking tech rather than a deep standalone cartridge.",
+  "reception_pt": "Recebido como uma demonstração divertida e ágil da tecnologia do Super Scope, mais voltada a exibir o acessório do que a oferecer profundidade solo.",
+  "sources": "Libretro DB · Wikipedia (Super Scope 6)",
+  "story_en": "Known as Nintendo Scope 6 in Europe and Australia (and Super Scope 6 in North America), this six-in-one shooter cartridge came bundled with Nintendo's wireless Super Scope peripheral. Developed by Nintendo R&D1 and Intelligent Systems, it splits into two main hubs: LazerBlazer's three sci-fi rail-shooting modes and Blastris's two color-matching Tetris-inspired target challenges plus Mole Patrol. Every mode is built around quick calibration, rapid trigger taps, and living-room target practice.",
+  "story_pt": "Conhecido como Nintendo Scope 6 na Europa e Austrália (e Super Scope 6 na América do Norte), este cartucho seis-em-um vinha no pacote do periférico sem fio Super Scope da Nintendo. Desenvolvido pela Nintendo R&D1 e Intelligent Systems, divide-se em dois blocos: os três modos espaciais de LazerBlazer e os desafios de Blastris (inspirado em Tetris) mais Mole Patrol. Tudo foi pensado para calibração rápida, disparos velozes e diversão de mira na sala.",
+  "trivia_en": "In LazerBlazer's Intercept mode, missed missiles fly past the screen toward Mario, who appears on the edge of the targeting radar!",
+  "trivia_pt": "No modo Intercept de LazerBlazer, os mísseis que escapam da mira seguem em direção a Mario, que aparece na borda do radar!",
+  "x_to_y": [
+    {
+      "game": "Yoshi's Safari",
+      "reason_en": "Nintendo's full-fledged Mode 7 adventure built specifically for the Super Scope.",
+      "reason_pt": "A aventura completa em Mode 7 da Nintendo criada especialmente para o Super Scope.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Battle Clash",
+      "reason_en": "Intelligent Systems' mech-dueling light-gun showcase with towering bosses.",
+      "reason_pt": "Vitrine de duelos de mechas para pistola óptica da Intelligent Systems com chefes gigantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Nintendo Scope 6",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Rare",
+  "genre": "Platform",
+  "hook_en": "Race a ruthless five-minute clock for high scores in Nintendo's ultra-rare Blockbuster championship cartridge.",
+  "hook_pt": "Corra contra um relógio implacável de cinco minutos pela maior pontuação neste raro cartucho de campeonato da Nintendo.",
+  "id": "snes_donkey_kong_country_competition_cartridge",
+  "player_en": "Speedrunners and collectors treat this tournament ROM as a pure score-attack sprint packed with clever barrel shortcuts.",
+  "player_pt": "Speedrunners e colecionadores encaram esta edição de torneio como uma prova pura de velocidade e atalhos para multiplicar pontos.",
+  "pub": "Nintendo",
+  "reception_en": "Never reviewed as a retail release, today it stands as one of the most coveted collector's pieces in Super Nintendo history.",
+  "reception_pt": "Nunca lançado comercialmente nas lojas comuns, hoje figura entre os itens mais raros e cobiçados da história do Super Nintendo.",
+  "sources": "Libretro DB · Wikipedia (Donkey Kong Country)",
+  "story_en": "Produced by Rare and Nintendo specifically for the 1995 Blockbuster World Video Game Championship II (with 1994 DKC engine roots), this special edition modified Donkey Kong Country into a five-minute arcade score attack. Players blitz through rebalanced versions of early jungle, water, and mine stages, collecting extra bananas, animal tokens, and rapid-fire combos before time expires. Following the tournament, remaining cartridges were sold off exclusively to Nintendo Power subscribers.",
+  "story_pt": "Produzido pela Rare e Nintendo especialmente para o campeonato Blockbuster World Video Game Championship II (sobre a base de 1994 de Donkey Kong Country), este cartucho especial transforma a aventura em uma corrida de cinco minutos por pontos. Os competidores disparam por fases adaptadas coletando bananas, medalhas de animais e sequências de inimigos antes que o tempo acabe. Após os torneios, as unidades restantes foram vendidas apenas para assinantes da revista Nintendo Power.",
+  "trivia_en": "Only around 2,500 Competition Cartridges were ever produced, making authentic physical copies worth thousands of dollars among retro collectors.",
+  "trivia_pt": "Apenas cerca de 2.500 cópias do Competition Cartridge foram fabricadas, tornando os cartuchos originais verdadeiras relíquias milionárias entre colecionadores.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "The full 1994 retail adventure from which this tournament edition was built.",
+      "reason_pt": "A aventura completa de 1994 que serviu de base para esta edição de torneio.",
+      "type": "series"
+    },
+    {
+      "game": "Star Fox: Super Weekend Competition",
+      "reason_en": "Nintendo's other ultra-rare timed SNES tournament cartridge built for 1993 store contests.",
+      "reason_pt": "O outro cartucho raríssimo de torneio cronometrado da Nintendo no SNES, criado para competições de 1993.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Donkey Kong Country - Competition Cartridge",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

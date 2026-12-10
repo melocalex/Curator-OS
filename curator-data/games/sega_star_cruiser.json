@@ -1,0 +1,36 @@
+{
+  "dev": "Arsys",
+  "genre": "Adventure",
+  "hook_en": "Blast across a rare 16-bit polygonal universe in this pioneering Japanese first-person sci-fi RPG and space shooter.",
+  "hook_pt": "Atravesse um raro universo poligonal em 16 bits neste pioneiro RPG espacial e shooter em primeira pessoa lançado só no Japão.",
+  "id": "sega_star_cruiser",
+  "player_en": "Retro import hunters admire its ambitious flat-shaded 3D visuals on stock Mega Drive hardware and its surprisingly deep sci-fi plot.",
+  "player_pt": "Caçadores de importados admiram o 3D poligonal ambicioso rodando no hardware puro do Mega Drive e o enredo sci-fi surpreendentemente denso.",
+  "pub": "Masaya Games",
+  "reception_en": "Remembered as an impressive technical feat for 1990 Mega Drive software, despite its steep difficulty and lack of an official English release.",
+  "reception_pt": "Lembrado como um feito técnico impressionante no Mega Drive em 1990, apesar da dificuldade elevada e da ausência de lançamento oficial no Ocidente.",
+  "sources": "Libretro DB · Wikipedia (Star Cruiser)",
+  "story_en": "Originally developed by Arsys Software for Japanese PC-8801 and Sharp X1 computers in 1988, Star Cruiser was ported to the Mega Drive by Masaya Games in 1990. Long before 3D chips became common on consoles, it delivered first-person polygonal spaceflight, planetary exploration, and dungeon-crawling gunfights on the standard 68000 processor. Players step into the boots of Brian, a rogue pilot uncovering conspiracies across the solar system.",
+  "story_pt": "Desenvolvido originalmente pela Arsys Software para os computadores japoneses PC-8801 e Sharp X1 em 1988, Star Cruiser chegou ao Mega Drive pela Masaya Games em 1990. Muito antes dos chips 3D se popularizarem nos consoles, o jogo entregou voo espacial, exploração planetária e tiroteios em primeira pessoa usando polígonos no processador padrão do aparelho. Você controla Brian, um piloto rebelde investigando conspirações pelo sistema solar.",
+  "trivia_en": "Star Cruiser achieved real-time filled-polygon 3D rendering on the Mega Drive three years before Sega's SVP chip debuted in Virtua Racing.",
+  "trivia_pt": "Star Cruiser alcançou gráficos 3D com polígonos preenchidos em tempo real no Mega Drive três anos antes do chip SVP estrear em Virtua Racing.",
+  "x_to_y": [
+    {
+      "game": "Starflight",
+      "reason_en": "Offers a similarly grand 16-bit spacefaring mystery with ship upgrades, alien contact, and exploration.",
+      "reason_pt": "Oferece um mistério espacial grandioso nos 16 bits com melhorias de nave, contato alienígena e exploração.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Phantasy Star II",
+      "reason_en": "Pairs classic Mega Drive sci-fi world-building with a sprawling, plot-driven interstellar journey.",
+      "reason_pt": "Combina a construção de mundo sci-fi clássica do Mega Drive com uma jornada interplanetária cheia de reviravoltas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Star Cruiser",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

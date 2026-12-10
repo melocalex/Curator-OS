@@ -1,0 +1,36 @@
+{
+  "dev": "Atlus",
+  "genre": "Fighting",
+  "hook_en": "Elderly matriarchs transform into youthful fighters and unleash absurd family chaos in Atlus's wild arcade brawler.",
+  "hook_pt": "Matriarcas idosas rejuvenescem em pleno combate e lideram uma briga de família absurda neste arcade maluco da Atlus.",
+  "id": "snes_power_instinct",
+  "player_en": "Cult fighting fans adore its hilarious character roster, over-the-top humor, and quirky mid-match transformations.",
+  "player_pt": "Fãs cult de jogos de luta adoram o elenco hilário, o humor escrachado e as transformações absurdas no meio das partidas.",
+  "pub": "Atlus",
+  "reception_en": "Earned attention for its outrageous comedy and unique transformation mechanic, even if critics ranked its mechanics behind Street Fighter II Turbo.",
+  "reception_pt": "Chamou atenção pela comédia absurda e pela mecânica única de transformação, ainda que os críticos colocassem sua técnica abaixo de Street Fighter II Turbo.",
+  "sources": "Libretro DB · Wikipedia (Power Instinct)",
+  "story_en": "Created by Atlus and ported to the Super Nintendo in 1994, Power Instinct (Gōketsuji Ichizoku in Japan) centers on an eccentric clan battling for family leadership. Its signature twist lets twin grandmothers Oume and Otane—plus other fighters—transform mid-fight to swap movesets, alongside bizarre moves like tossing dentures or shooting fireballs.",
+  "story_pt": "Criado pela Atlus e levado ao Super Nintendo em 1994, Power Instinct (Gōketsuji Ichizoku no Japão) coloca uma família excêntrica disputando a liderança do clã. Seu grande diferencial permite que as gêmeas idosas Oume e Otane — entre outros lutadores — se transformem no meio da luta para mudar de estilo, entre golpes bizarros como lançar dentaduras.",
+  "trivia_en": "Power Instinct marked Atlus's notable early foray into arcade 2D fighters, spawning sequels across Neo Geo, PlayStation 2, and arcades well into the 2000s.",
+  "trivia_pt": "Power Instinct marcou a entrada memorável da Atlus nos jogos de luta 2D, gerando sequências até os anos 2000 em fliperamas, Neo Geo e PS2.",
+  "x_to_y": [
+    {
+      "game": "ClayFighter",
+      "reason_en": "If wacky, parody-driven 16-bit fighting rosters matter as much to you as combos.",
+      "reason_pt": "Se elencos malucos e cheios de paródia em jogos de luta 16-bit te divertem tanto quanto os combos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "World Heroes",
+      "reason_en": "Another offbeat early-'90s arcade fighter packed with eccentric personalities and wild special moves.",
+      "reason_pt": "Outro jogo de luta arcade dos anos 90 repleto de figuras excêntricas e golpes mirabolantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Power Instinct",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

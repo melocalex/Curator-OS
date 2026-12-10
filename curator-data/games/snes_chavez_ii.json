@@ -1,0 +1,36 @@
+{
+  "dev": "American Softworks",
+  "genre": "Sports",
+  "hook_en": "Julio César Chávez returns to face Hall of Fame middleweight legends in an over-the-shoulder slugfest.",
+  "hook_pt": "Julio César Chávez volta ao ringue para encarar lendas dos pesos-médios em combates intensos de boxe.",
+  "id": "snes_chavez_ii",
+  "player_en": "Fans appreciate the licensed roster of all-time greats and the deeper training and career progression over the first entry.",
+  "player_pt": "Jogadores destacam o elenco licenciado de lendas históricas e o modo carreira mais completo em relação ao primeiro jogo.",
+  "pub": "Sculptured Software",
+  "reception_en": "Remembered as a brisk, no-frills boxing title with a surprisingly stacked roster of classic champions, though less polished than Nintendo's Punch-Out!!",
+  "reception_pt": "Lembrado como um jogo de boxe direto e divertido com um elenco histórico de peso, embora menos refinado que o clássico Punch-Out!! da Nintendo.",
+  "sources": "Libretro DB · Wikipedia (Boxing Legends of the Ring)",
+  "story_en": "Chavez II is the localized counterpart to Boxing Legends of the Ring, developed by American Softworks and released in 1994 for the SNES. Using the over-the-shoulder 2D sprite viewpoint from its predecessor, it expands the experience through an official license with the famed boxing publication The Ring. Players can step into the gloves of Julio César Chávez or square off against legendary middleweights like Sugar Ray Leonard, Marvin Hagler, and Roberto Durán.",
+  "story_pt": "Chavez II é a versão localizada de Boxing Legends of the Ring, desenvolvida pela American Softworks e lançada em 1994 para o SNES. Mantendo os sprites em 2D vistos por cima do ombro, o título eleva o nível com o licenciamento oficial da tradicional revista The Ring. Além de jogar com Julio César Chávez, é possível enfrentar nomes históricos como Sugar Ray Leonard, Marvin Hagler e Roberto Durán.",
+  "trivia_en": "Chavez II was primarily distributed in Mexico and Spanish-speaking markets, while English-speaking territories received the exact same core game under the Boxing Legends of the Ring name.",
+  "trivia_pt": "Chavez II foi distribuído principalmente no México e em mercados hispânicos, enquanto os territórios de língua inglesa receberam o mesmo jogo como Boxing Legends of the Ring.",
+  "x_to_y": [
+    {
+      "game": "Chavez",
+      "reason_en": "The first Julio César Chávez-branded SNES entry with the same shoulder-cam engine.",
+      "reason_pt": "O primeiro jogo da linha no SNES, com o mesmo estilo de câmera atrás do lutador.",
+      "type": "series"
+    },
+    {
+      "game": "George Foreman's KO Boxing",
+      "reason_en": "Another 16-bit celebrity-endorsed boxing title with big sprites and arcadey pacing.",
+      "reason_pt": "Outro título de boxe dos 16 bits estrelado por um grande campeão, com ritmo arcade direto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Chavez II",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

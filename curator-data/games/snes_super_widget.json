@@ -1,0 +1,36 @@
+{
+  "dev": "Atlus",
+  "genre": "Action",
+  "hook_en": "Shapeshift into bizarre creatures and rescue endangered wildlife across eco-themed stages in Atlus's colorful cartoon sequel.",
+  "hook_pt": "Transforme-se em criaturas bizarras e proteja animais ameaçados em fases ecológicas nesta sequência colorida da Atlus.",
+  "id": "snes_super_widget",
+  "player_en": "Cartoon nostalgics enjoy Widget's quirky alien transformations—from rock monster to cannon—though clumsy hit detection tests patience.",
+  "player_pt": "Nostálgicos do desenho curtem as transformações excêntricas de Widget, de monstro de pedra a canhão, embora as colisões exijam paciência.",
+  "pub": "Atlus",
+  "reception_en": "Remembered as a bright, faithful adaptation of the 90s animated series with neat morphing ideas, held back by uneven controls and short length.",
+  "reception_pt": "Lembrado como uma adaptação colorida e fiel ao desenho dos anos 90 com boas ideias de metamorfose, limitada por controles irregulares e campanha curta.",
+  "sources": "Libretro DB · Wikipedia (Widget (video game)) · Wikipedia PT",
+  "story_en": "Following its 1992 NES tie-in based on the Saturday morning cartoon Widget the World Watcher, Atlus brought the purple cosmic eco-hero to the Super Nintendo in 1993. Widget teams up with floating brain Mega Brain to thwart villainous polluters and poachers across colorful global stages. Using collected energy, players morph Widget into stronger forms to smash barriers and battle oddball bosses.",
+  "story_pt": "Dando sequência ao jogo de NES de 1992 baseado na animação Widget the World Watcher, a Atlus levou o alienígena roxo protetor da natureza ao SNES em 1993. Ao lado do cérebro flutuante Mega Brain, Widget enfrenta poluidores e caçadores por cenários coloridos ao redor do mundo. Acumulando energia, o jogador transforma o herói em formas variadas para quebrar barreiras e vencer chefes caricatos.",
+  "trivia_en": "In the early 1990s, Atlus published relatively few kid-friendly cartoon platformers like Widget before becoming synonymous with Shin Megami Tensei and Persona RPGs.",
+  "trivia_pt": "No início dos anos 90, a Atlus ainda produzia títulos licenciados infantis como Widget antes de ficar mundialmente associada a RPGs como Shin Megami Tensei e Persona.",
+  "x_to_y": [
+    {
+      "game": "Widget",
+      "reason_en": "The 1992 NES original that introduced Widget's shapeshifting powers and Mega Brain companion.",
+      "reason_pt": "O jogo original de NES de 1992 que apresentou as transformações de Widget e seu parceiro Mega Brain.",
+      "type": "series"
+    },
+    {
+      "game": "Claymates",
+      "reason_en": "Another playful SNES platformer centered on morphing between wacky animal forms to clear stages.",
+      "reason_pt": "Outro plataforma descontraído do SNES focado em se transformar em animais diferentes para superar obstáculos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Widget",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

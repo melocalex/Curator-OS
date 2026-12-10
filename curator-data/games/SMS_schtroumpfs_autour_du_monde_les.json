@@ -1,0 +1,42 @@
+{
+  "dev": "Virtual Studio",
+  "genre": "Platform",
+  "hook_en": "Guide the Smurfs across continents on a colorful quest to restore a shattered magic crystal in this charming 8-bit rarity.",
+  "hook_pt": "Guie os Smurfs por vários continentes para restaurar um cristal mágico nesta simpática raridade dos 8 bits.",
+  "id": "SMS_schtroumpfs_autour_du_monde_les",
+  "player_en": "Master System collectors prize it as one of the console's final European releases, admired for its bright globe-trotting stages and gentle challenge.",
+  "player_pt": "Colecionadores do Master System valorizam o cartucho como um dos últimos lançamentos europeus do console, elogiado pelas fases coloridas pelo mundo.",
+  "pub": "Infogrames",
+  "reception_en": "Remembered warmly by PAL collectors for bringing expressive sprite animation and approachable family platforming to the twilight of the Master System.",
+  "reception_pt": "Lembrado com carinho por colecionadores europeus por trazer animações expressivas e plataforma acessível na reta final do Master System.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Virtual Studio and published by Infogrames in 1996, Les Schtroumpfs Autour du Monde (The Smurfs Travel the World) sends the tiny blue heroes on a global rescue mission. After Greedy and Jokey Smurf accidentally shatter Papa Smurf's teleportation crystal, players traverse regions from the North Pole to ancient temples gathering lost shards. Colorful, forgiving platforming and comic-faithful presentation define this late European release.",
+  "story_pt": "Desenvolvido pela Virtual Studio e publicado pela Infogrames em 1996, Les Schtroumpfs Autour du Monde (Os Smurfs Viajam pelo Mundo) leva os famosos personagens azuis a uma jornada global. Após Desastrado e Joca quebrarem sem querer o cristal de teletransporte do Papai Smurf, você percorre do Polo Norte a templos antigos para recuperar os fragmentos. Plataforma leve, visual fiel aos quadrinhos e fases variadas marcam esse lançamento europeu tardio.",
+  "trivia_en": "Released in late 1996, it stands as one of the very last commercial cartridges ever produced for the Master System in Europe.",
+  "trivia_pt": "Lançado no fim de 1996, figura entre os últimos cartuchos comerciais produzidos para o Master System na Europa.",
+  "x_to_y": [
+    {
+      "game": "The Smurfs",
+      "reason_en": "Infogrames' earlier 1994 Master System Smurfs platformer with classic forest and castle stages.",
+      "reason_pt": "O primeiro jogo dos Smurfs da Infogrames no Master System (1994), com fases clássicas na floresta e no castelo.",
+      "type": "series"
+    },
+    {
+      "game": "Asterix and the Great Rescue",
+      "reason_en": "Another beloved European comic-book platformer packed with vibrant 8-bit stages.",
+      "reason_pt": "Outro adorado jogo de plataforma baseado em quadrinhos europeus no Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lucky Dime Caper Starring Donald Duck",
+      "reason_en": "Offers similarly bright globe-trotting 8-bit platforming and accessible charm.",
+      "reason_pt": "Oferece aventura de plataforma colorida pelo mundo com o mesmo charme acessível nos 8 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Schtroumpfs Autour du Monde, Les",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

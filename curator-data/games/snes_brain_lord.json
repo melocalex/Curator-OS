@@ -1,0 +1,36 @@
+{
+  "dev": "Produce",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Slash monsters, tame elemental Jades, and solve clever Zelda-style dungeon puzzles in Enix's brainy SNES action-RPG.",
+  "hook_pt": "Enfrente monstros, dome espíritos elementais Jade e resolva enigmas inteligentes de masmorra neste RPG de ação da Enix no SNES.",
+  "id": "snes_brain_lord",
+  "player_en": "Cult RPG fans celebrate its inventive, brain-teasing dungeon puzzles and companion Jades, often calling it an underrated alternative to A Link to the Past.",
+  "player_pt": "Fãs de RPGs cult celebram os quebra-cabeças criativos das masmorras e os companheiros Jade, chamando-o frequentemente de uma ótima alternativa subestimada a A Link to the Past.",
+  "pub": "Enix",
+  "reception_en": "Contemporary critics praised its sharp puzzle design and smooth top-down action, while noting a bare-bones story and steep mid-game riddles.",
+  "reception_pt": "A crítica da época elogiou o desenho inteligente dos enigmas e a ação fluida de visão superior, apontando apenas um enredo simples e charadas exigentes na metade da jornada.",
+  "sources": "Libretro DB · Wikipedia (Brain Lord)",
+  "story_en": "Developed by Produce! and published by Enix in 1994, Brain Lord is an action-RPG released exclusively in Japan and North America. Stepping into the boots of young warrior Remeer in search of his missing father and the legendary Dragon, players navigate five sprawling towers blending real-time swordplay, platforming jumps, and intricate switch-and-boulder puzzles.",
+  "story_pt": "Desenvolvido pela Produce! e publicado pela Enix em 1994, Brain Lord é um RPG de ação lançado apenas no Japão e na América do Norte. Na pele do jovem guerreiro Remeer em busca de seu pai desaparecido e do lendário Dragão, você explora cinco torres imensas que misturam combate em tempo real, saltos e enigmas complexos.",
+  "trivia_en": "Up to two floating Jade fairies can orbit Remeer at once, leveling up with use to fire homing lasers, heal wounds, or illuminate pitch-black dungeon rooms.",
+  "trivia_pt": "Até duas fadas flutuantes chamadas Jades podem acompanhar Remeer ao mesmo tempo, evoluindo com o uso para disparar lasers teleguiados, curar ferimentos ou iluminar salas escuras.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "reason_en": "The gold standard for top-down SNES dungeon exploration and puzzle-solving adventure.",
+      "reason_pt": "O padrão máximo de exploração de masmorras e quebra-cabeças com visão superior no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Soul Blazer",
+      "reason_en": "Another Enix-published SNES action-RPG pairing brisk combat with classic 16-bit charm.",
+      "reason_pt": "Outro RPG de ação publicado pela Enix no SNES com combate ágil e charme clássico de 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Brain Lord",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

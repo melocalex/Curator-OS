@@ -1,0 +1,36 @@
+{
+  "dev": "Gray Matter",
+  "genre": "Action",
+  "hook_en": "Step into Kyle Reese's boots and outrun relentless cyborgs across ruined future battlefields and 1984 Los Angeles.",
+  "hook_pt": "Assuma o papel de Kyle Reese e sobreviva a ciborgues implacáveis entre o futuro devastado e a Los Angeles de 1984.",
+  "id": "snes_the_terminator",
+  "player_en": "Retro action fans recall its moody dystopian music and steep difficulty, though stiff platforming keeps it squarely in cult-curiosity territory.",
+  "player_pt": "Fãs de ação retrô lembram da trilha sombria e da dificuldade elevada, embora a precisão rígida dos saltos o mantenha como curiosidade cult.",
+  "pub": "Mindscape",
+  "reception_en": "Met with mixed reviews at launch, with praise for its atmospheric presentation tempered by frustration over unforgiving enemy placement and clunky hitboxes.",
+  "reception_pt": "Recebeu críticas mistas no lançamento: a atmosfera sombria foi elogiada, mas o posicionamento punitivo dos inimigos e os controles duros geraram frustração.",
+  "sources": "Libretro DB · Retro Game Archive",
+  "story_en": "Published by Mindscape for the Super Nintendo in 1993, The Terminator adapts James Cameron's 1984 sci-fi thriller into a tough side-scrolling run-and-gun platformer. Developed by Gray Matter, the game splits its campaign between Kyle Reese's desperate resistance missions in 2029 and his street-level scramble to protect Sarah Connor in 1984 Los Angeles. Unlike the smoother Sega CD version, the SNES cartridge leaned heavily on gritty, punishing arcade action.",
+  "story_pt": "Publicado pela Mindscape para Super Nintendo em 1993, The Terminator adapta o clássico de ficção científica de 1984 em um desafiador jogo de ação lateral e tiro. Desenvolvido pela Gray Matter, o título divide a campanha entre as missões desesperadas de Kyle Reese na resistência de 2029 e a fuga pelas ruas de Los Angeles em 1984 para proteger Sarah Connor. Diferente da famosa versão de Sega CD, o cartucho de SNES apostou em ação arcade áspera e punitiva.",
+  "trivia_en": "Every platform of the early 1990s received a notably different Terminator game—from Probe's Sega editions to Bethesda's open-world PC title and this SNES exclusive build.",
+  "trivia_pt": "No início dos anos 1990, cada plataforma recebeu um jogo bem diferente de O Exterminador do Futuro — das versões da Probe nos consoles Sega até esta edição exclusiva do SNES.",
+  "x_to_y": [
+    {
+      "game": "Terminator 2: Judgment Day",
+      "reason_en": "Brings the sequel film to SNES with gritty action stages and vehicular chases.",
+      "reason_pt": "Leva a continuação cinematográfica ao SNES com fases de ação e perseguições.",
+      "type": "series"
+    },
+    {
+      "game": "RoboCop versus The Terminator",
+      "reason_en": "Crosses two 80s sci-fi icons into an explosive 16-bit run-and-gun shootout.",
+      "reason_pt": "Cruza dois ícones da ficção científica dos anos 80 em um tiroteio 16 bits explosivo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Terminator",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

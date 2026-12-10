@@ -1,0 +1,36 @@
+{
+  "dev": "Equilibrium",
+  "genre": "Sports",
+  "hook_en": "Call audibles, read downfield receivers, and smash through tackles in Capcom's overlooked 16-bit gridiron sim.",
+  "hook_pt": "Leia a defesa, lance passes longos e rompa bloqueios neste esquecido simulador de futebol americano da Capcom em 16-bit.",
+  "id": "snes_capcom_s_mvp_football",
+  "player_en": "Retro gridiron fans view it as a curious outlier in Capcom's SNES catalog, offering respectable playbook variety alongside slightly stiff running controls.",
+  "player_pt": "Fãs de futebol americano retrô o encaram como uma peça curiosa no catálogo da Capcom no SNES, com bom livro de jogadas e corrida um pouco dura.",
+  "pub": "Capcom",
+  "reception_en": "Reviews found it a competent, middle-of-the-pack football game for 1993, struggling to stand out beside EA's dominant Madden NFL series.",
+  "reception_pt": "As análises o consideraram um jogo competente e mediano para 1993, com dificuldade para competir com a hegemonia de Madden NFL na época.",
+  "sources": "Libretro DB · Wikipedia (Capcom's MVP Football)",
+  "story_en": "Developed by Equilibrium and published exclusively in North America by Capcom in 1993, Capcom's MVP Football marked a rare venture into American football for the Japanese arcade giant. Utilizing a horizontal-field perspective with zoomed-in passing windows and strategic playbooks, players guide fictional city teams through single exhibitions or 16-team championship brackets.",
+  "story_pt": "Desenvolvido pela Equilibrium e publicado apenas na América do Norte pela Capcom em 1993, Capcom's MVP Football marcou uma rara incursão da gigante japonesa no futebol americano. Com campo horizontal, janelas ampliadas para passes e táticas variadas, equipes de cidades fictícias disputam amistosos e campeonatos de 16 times.",
+  "trivia_en": "Despite carrying Capcom's name in the title, the game was built entirely by California-based Equilibrium rather than Capcom's Japanese arcade studios.",
+  "trivia_pt": "Apesar de levar o nome da Capcom no título, o jogo foi programado integralmente pelo estúdio californiano Equilibrium, e não pelas equipes japonesas da empresa.",
+  "x_to_y": [
+    {
+      "game": "Madden NFL '94",
+      "reason_en": "EA's powerhouse 1993 SNES football rival that set the console standard for gridiron play.",
+      "reason_pt": "O rival de peso da EA em 1993 que ditou o padrão do futebol americano no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Play Action Football",
+      "reason_en": "Nintendo's own 16-bit tactical football effort featuring multiple playbooks and camera styles.",
+      "reason_pt": "A aposta tática de futebol americano da própria Nintendo no SNES com múltiplos esquemas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Capcom's MVP Football",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

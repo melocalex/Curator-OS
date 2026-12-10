@@ -1,0 +1,42 @@
+{
+  "dev": "Electronic Arts",
+  "genre": "Shooter",
+  "hook_en": "Pilot an Apache gunship across hostile desert zones in this tactical 16-bit shooter brought to GBA.",
+  "hook_pt": "Pilote um helicóptero Apache sobre zonas hostis neste clássico tático dos anos 90 adaptado ao GBA.",
+  "id": "gba_desert_strike_advance",
+  "player_en": "Action-strategy fans treasure it as a faithful portable port of one of the Sega Genesis era's smartest tactical shooters.",
+  "player_pt": "Fãs de ação tática valorizam o título como um port portátil fiel de um dos jogos de tiro mais inteligentes da era Mega Drive.",
+  "pub": "Electronic Arts",
+  "reception_en": "Praised for preserving the original's strategic fuel, ammo, and rescue missions on GBA, with minor critiques aimed at the compact screen view.",
+  "reception_pt": "Elogiado por preservar as missões estratégicas de combustível, munição e resgate no GBA, com ressalvas pontuais apenas ao campo de visão reduzido na tela.",
+  "sources": "Libretro DB · Wikipedia (Desert Strike)",
+  "story_en": "Published by Electronic Arts in 2002, Desert Strike Advance brings the 1992 Sega Genesis and SNES helicopter classic Desert Strike: Return to the Gulf to the Game Boy Advance. Retaining its isometric perspective, players pilot an AH-64 Apache across open desert warzones, juggling armor, fuel, and ammunition while rescuing hostages and dismantling enemy defenses.",
+  "story_pt": "Publicado pela Electronic Arts em 2002, Desert Strike Advance leva ao Game Boy Advance o clássico de helicóptero lançado em 1992 para Mega Drive e SNES. Mantendo a visão isométrica original, o jogador pilota um Apache AH-64 por zonas de guerra abertas, administrando blindagem, combustível e munição enquanto resgata reféns e destrói alvos estratégicos.",
+  "trivia_en": "Inspired by the early-1990s Gulf War, the original Desert Strike launched a major EA franchise including Jungle Strike and Urban Strike.",
+  "trivia_pt": "Inspirado na Guerra do Golfo do início dos anos 1990, o Desert Strike original deu origem a uma grande franquia da EA com Jungle Strike e Urban Strike.",
+  "x_to_y": [
+    {
+      "game": "Jungle Strike",
+      "reason_en": "Expands the Strike formula into jungle rivers with motorcycles and stealth bombers.",
+      "reason_pt": "Expande a fórmula da série Strike para selvas e rios, incluindo motos e caças furtivos.",
+      "type": "series"
+    },
+    {
+      "game": "Urban Strike",
+      "reason_en": "Brings tactical gunship action and on-foot missions to North American cities.",
+      "reason_pt": "Leva a ação tática de helicóptero e missões a pé para grandes cidades norte-americanas.",
+      "type": "series"
+    },
+    {
+      "game": "Mech Platoon",
+      "reason_en": "Tactical isometric sci-fi combat crafted specifically for the Game Boy Advance.",
+      "reason_pt": "Combate tático isométrico de ficção científica feito especialmente para o Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Desert Strike Advance",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Action",
+  "hook_en": "Draw your cutlass and swing across pirate ships as Morgan Adams in this swashbuckling movie tie-in.",
+  "hook_pt": "Saque o sabre e balance entre navios piratas na pele de Morgan Adams nesta adaptação cinematográfica de aventura.",
+  "id": "snes_cutthroat_island",
+  "player_en": "Action-platformer fans point to its surprisingly smooth sword parries and two-player co-op, even though late stages spike sharply in difficulty.",
+  "player_pt": "Fãs do gênero destacam os aparos de espada surpreendentemente fluidos e o modo cooperativo, apesar dos saltos de dificuldade no fim.",
+  "pub": "LJN",
+  "reception_en": "Received mixed-to-negative reviews at launch, overshadowed by the film's historic box-office bomb despite decent 16-bit visuals.",
+  "reception_pt": "Teve recepção entre mista e negativa no lançamento, ofuscado pelo fracasso histórico do filme nos cinemas apesar do visual 16 bits competente.",
+  "sources": "Libretro DB · Wikipedia (Cutthroat Island (video game))",
+  "story_en": "Developed by British studio Software Creations and published under Acclaim's LJN label in 1996, Cutthroat Island adapts the big-budget pirate film starring Geena Davis. One or two players control Morgan Adams and William Shaw across burning harbors, tavern brawls, and perilous rigging jumps to recover hidden treasure maps. Built with crisp sprite work and multi-directional sword combos, it brings classic Hollywood swashbuckling to the late-era SNES.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Software Creations e lançado pelo selo LJN da Acclaim em 1996, Cutthroat Island adapta o filme de piratas estrelado por Geena Davis. Um ou dois jogadores controlam Morgan Adams e William Shaw em portos em chamas, brigas de taverna e navios em busca de mapas do tesouro. Com sprites caprichados e golpes de espada em várias direções, levou a aventura de capa e espada ao final da vida do SNES.",
+  "trivia_en": "At launch, Acclaim ran a real-world promotion hiding secret treasure chests inside the game that players could enter for a chance to win gold coins and cash prizes.",
+  "trivia_pt": "No lançamento, a Acclaim promoveu um concurso real ligado a baús escondidos no jogo, dando aos jogadores a chance de concorrer a moedas de ouro e prêmios em dinheiro.",
+  "x_to_y": [
+    {
+      "game": "Hook",
+      "reason_en": "Another colorful 16-bit pirate-and-swordplay movie platformer on SNES.",
+      "reason_pt": "Outro jogo de plataforma cinematográfico dos 16 bits cheio de piratas e duelos de espada.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pirates of Dark Water",
+      "reason_en": "Sweeping 16-bit swashbuckling action with two-player co-op and blade combat.",
+      "reason_pt": "Ação pirata nos 16 bits com modo cooperativo e combates de lâmina.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Cutthroat Island",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

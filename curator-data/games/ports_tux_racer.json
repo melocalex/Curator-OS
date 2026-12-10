@@ -1,0 +1,37 @@
+{
+  "dev": "Jasmin Patry & Sunspire Studios",
+  "genre": "Homebrew / Port",
+  "hook_en": "Carve down snowy mountains on Tux's belly, snatching herring and racing the clock in 3D open-source style.",
+  "hook_pt": "Desça montanhas nevadas de barriga com o Tux, pegando arenques e correndo contra o relógio em estilo 3D livre.",
+  "id": "ports_tux_racer",
+  "player_en": "Linux veterans and arcade racers alike hold deep nostalgia for chasing herring lines, hitting icy speed boosts, and perfecting downhill lines.",
+  "player_pt": "Veteranos de Linux e fãs de corrida arcade guardam muita nostalgia por alinhar arenques na neve, acertar trechos de gelo veloz e aperfeiçoar cada descida.",
+  "pub": "Sunspire Studios / Open Source",
+  "reception_en": "Became a landmark early-2000s open-source 3D showcase, praised for joyful downhill momentum, snowy OpenGL visuals, and approachable pick-up-and-play races.",
+  "reception_pt": "Tornou-se uma vitrine marcante de jogos 3D de código aberto no início dos anos 2000, elogiado pelo embalo gostoso das descidas, visual nevado em OpenGL e corridas acessíveis.",
+  "release_date": "2000",
+  "sources": "Wikipedia (Tux Racer)",
+  "story_en": "Originally built in 2000 as a University of Waterloo computer graphics project by Jasmin Patry and expanded with Sunspire Studios, Tux Racer turns Linux mascot Tux into an alpine daredevil. Players steer left and right down snowy slopes, balancing speed on slick ice against traction in deep powder to beat course timers.",
+  "story_pt": "Criado em 2000 como um projeto de computação gráfica da Universidade de Waterloo por Jasmin Patry e expandido pelo Sunspire Studios, Tux Racer transforma o mascote do Linux em um esquiador destemido. O jogador guia o pinguim morro abaixo equilibrando velocidade no gelo liso e controle na neve fofa para bater o tempo de cada pista.",
+  "trivia_en": "Tux Racer's original GPL codebase spawned famous community forks like Extreme Tux Racer—and even inspired arcade cabinets featuring a custom penguin seat!",
+  "trivia_pt": "O código GPL original de Tux Racer deu origem a derivados famosos como Extreme Tux Racer — e inspirou até gabinetes de fliperama!",
+  "x_to_y": [
+    {
+      "game": "SuperTux",
+      "reason_en": "Tux's other iconic open-source starring role, trading 3D slopes for classic 2D platforming.",
+      "reason_pt": "O outro papel icônico de Tux no código aberto, trocando ladeiras 3D por plataforma 2D clássica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Altitude",
+      "reason_en": "Another fast, momentum-driven indie/open-platform classic built for crisp Linux and port play.",
+      "reason_pt": "Outro clássico indie/multiplataforma movido a embalo e velocidade, ótimo no Linux e em portes portáteis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Tux Racer",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

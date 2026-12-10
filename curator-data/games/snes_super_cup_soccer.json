@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Sports",
+  "hook_en": "Jaleco's vertical-pitch soccer returns for 16-bit glory with curved banana kicks, overhead bicycle shots, and brisk arcade flow.",
+  "hook_pt": "O futebol de visão vertical da Jaleco chega aos 16 bits com chutes com efeito, bicicletas espetaculares e ritmo arcade acelerado.",
+  "id": "snes_super_cup_soccer",
+  "player_en": "Retro soccer fans remember its over-the-top special shots and zippy pacing, offering a lighter arcade alternative before Konami's ISS took over.",
+  "player_pt": "Fãs de futebol retrô lembram dos chutes especiais exagerados e do ritmo ágil, uma alternativa leve de fliperama antes da chegada avassaladora de ISS da Konami.",
+  "pub": "Jaleco",
+  "reception_en": "Critics welcomed the colorful sprites and arcade-friendly controls in 1992, though some noted stiff goalkeeper AI and short match variety.",
+  "reception_pt": "A crítica recebeu bem os sprites coloridos e os controles acessíveis em 1992, ainda que alguns tenham notado goleiros rígidos e pouca variedade de modos.",
+  "sources": "Libretro DB · Wikipedia (Goal! (1992 video game))",
+  "story_en": "Developed by Tose and published by Jaleco in 1992, Super Cup Soccer is the Japanese release of the game known as Goal! in North America and Super Goal! in Europe. Continuing the arcade lineage of the 1988 NES hit Goal! (Moero!! Pro Soccer), it delivers fast vertical-scrolling pitch action packed with sliding tackles and dramatic super kicks.",
+  "story_pt": "Desenvolvido pela Tose e publicado pela Jaleco em 1992, Super Cup Soccer é a versão japonesa do jogo conhecido como Goal! na América do Norte e Super Goal! na Europa. Dando sequência ao clássico de 1988 de NES (Moero!! Pro Soccer), o título aposta em partidas de rolagem vertical com carrinhos e chutes especiais vistosos.",
+  "trivia_en": "The same game went under three distinct names across major regions: Super Cup Soccer in Japan, Goal! in North America, and Super Goal! in Europe.",
+  "trivia_pt": "O mesmo jogo recebeu três nomes diferentes nas principais regiões: Super Cup Soccer no Japão, Goal! na América do Norte e Super Goal! na Europa.",
+  "x_to_y": [
+    {
+      "game": "Super Goal!",
+      "reason_en": "The European PAL release of this exact same Tose-developed SNES soccer game.",
+      "reason_pt": "A edição europeia PAL exatamente deste mesmo jogo de futebol desenvolvido pela Tose.",
+      "type": "series"
+    },
+    {
+      "game": "Super Goal! 2",
+      "reason_en": "The direct 16-bit sequel refining teams, animations, and tournament options.",
+      "reason_pt": "A sequência direta em 16 bits com seleções, animações e opções de torneio aprimoradas.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Cup Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

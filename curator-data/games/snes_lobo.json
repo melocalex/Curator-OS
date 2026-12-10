@@ -1,0 +1,42 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Fighting",
+  "hook_en": "Play as DC's foul-mouthed space bounty hunter in this rare, unreleased 16-bit fighting prototype rescued by preservationists.",
+  "hook_pt": "Assuma o controle do caçador de recompensas espacial da DC neste raro protótipo de luta cancelado e preservado pela comunidade.",
+  "id": "snes_lobo",
+  "player_en": "Retro preservationists view the leaked prototype as a fascinating 90s DC Comics time capsule, despite its stiff animation and unfinished balance.",
+  "player_pt": "Entusiastas da preservação enxergam o protótipo vazado como uma curiosa cápsula do tempo dos quadrinhos nos anos 90, apesar da animação travada e do balanceamento inacabado.",
+  "pub": "Ocean",
+  "reception_en": "Never officially released on SNES or Sega Genesis, the game was previewed in mid-90s magazines before Ocean quietly cancelled it during final development.",
+  "reception_pt": "Nunca lançado oficialmente para SNES ou Mega Drive, o título chegou a ser anunciado em revistas dos anos 90 antes de ser cancelado discretamente pela Ocean na reta final.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Ocean Software around 1995–1996, Lobo was planned as a one-on-one 2D fighting game starring DC Comics' ultra-violent Czarnian bounty hunter alongside oddball alien adversaries. Built with pre-rendered 3D-style sprites inspired by Killer Instinct and Donkey Kong Country, the project reached near-completion before Ocean pulled the plug. Years later, a playable SNES prototype surfaced online for fans and archivists.",
+  "story_pt": "Desenvolvido pela Ocean Software entre 1995 e 1996, Lobo seria um jogo de luta 2D estrelado pelo caçador de recompensas czarniano da DC Comics contra adversários espaciais excêntricos. Construído com sprites pré-renderizados no estilo de Killer Instinct, o projeto chegou perto da conclusão antes de ser engavetado pela publicadora. Anos depois, um protótipo jogável de SNES acabou preservado na internet.",
+  "trivia_en": "Magazine previews from 1995–1996 even ran full-page ads for Lobo on SNES and Genesis, and a working prototype ROM was later dumped and released by preservationists.",
+  "trivia_pt": "Revistas de 1995 e 1996 chegaram a estampar anúncios de página inteira de Lobo para SNES e Mega Drive antes do cancelamento definitivo; a ROM de teste foi resgatada anos depois.",
+  "x_to_y": [
+    {
+      "game": "Killer Instinct",
+      "reason_en": "Showcases the polished pre-rendered 16-bit fighting style that Lobo aimed to emulate.",
+      "reason_pt": "Mostra no auge o estilo de luta pré-renderizado em 16 bits que Lobo tentou seguir.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "WeaponLord",
+      "reason_en": "Another gritty, heavy-metal-toned 90s SNES fighter built around brutal weapon clashes.",
+      "reason_pt": "Outro jogo de luta sombrio dos anos 90 no SNES com visual pesado e confrontos brutais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ClayFighter",
+      "reason_en": "Shares an offbeat, tongue-in-cheek comic roster in an unconventional SNES fighting arena.",
+      "reason_pt": "Compartilha um elenco excêntrico e bem-humorado em arenas fora do comum no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Lobo",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

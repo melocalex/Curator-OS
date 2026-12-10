@@ -1,0 +1,37 @@
+{
+  "dev": "HAL Laboratory / Kemco",
+  "genre": "Action / Shooter",
+  "hook_en": "Strap on your proton pack and trap runaway spirits in HAL Laboratory's inventive 1990 Game Boy ghost hunt.",
+  "hook_pt": "Vista sua mochila de prótons e capture espíritos fugitivos na criativa caçada de 1990 da HAL Laboratory no Game Boy.",
+  "id": "gb_ghostbusters_ii",
+  "player_en": "Retro players hail it as a hidden gem among early movie games—especially for its clever two-buster beam-and-trap team mechanic.",
+  "player_pt": "Jogadores retrô celebram o título como uma joia escondida entre jogos de filmes — especialmente pela mecânica esperta de controlar dois Caça-Fantasmas juntos.",
+  "pub": "Activision",
+  "reception_en": "Far better received than many contemporary Ghostbusters ports, earning praise for tight overhead action and smart use of the buddy-buster mechanic.",
+  "reception_pt": "Muito melhor recebido que vários outros ports da franquia na época, elogiado pela ação ágil vista de cima e pelo uso criativo da dupla em ação.",
+  "release_date": "1990-10-16",
+  "sources": "Libretro DB · Wikipedia (List of Ghostbusters video games)",
+  "story_en": "Developed by HAL Laboratory alongside Kemco (and released in Japan as New Ghostbusters II on NES/Famicom), this 1990 Game Boy release skips stiff side-scrolling for sharp top-down ghost wrangling. You choose your favorite Ghostbuster to fire the proton stream while an AI partner follows behind, dropping traps to snare weakened specters. Clearing haunted rooms across New York leads to showdowns with the Scoleri Brothers and Vigo the Carpathian.",
+  "story_pt": "Desenvolvido pela HAL Laboratory em parceria com a Kemco (e lançado no Japão como New Ghostbusters II no Famicom), este título de 1990 para Game Boy troca a ação lateral travada por caçadas ágeis vistas de cima. Você escolhe seu Caça-Fantasmas favorito para disparar o feixe de prótons enquanto um parceiro controlado pelo jogo posiciona as armadilhas para prender os espectros. Limpar salas assombradas por Nova York leva aos confrontos com os Irmãos Scoleri e Vigo.",
+  "trivia_en": "Because Activision held the Western Ghostbusters license at the time, HAL Laboratory's superior NES version never officially launched in North America—leaving the 1990 Game Boy version as the sole U.S. release of HAL's design.",
+  "trivia_pt": "Como a Activision detinha a licença americana na época, a elogiada versão de NES da HAL Laboratory nunca saiu oficialmente na América do Norte — deixando o cartucho de Game Boy como a única forma de jogá-la oficialmente por lá.",
+  "x_to_y": [
+    {
+      "game": "New Ghostbusters II (NES)",
+      "reason_en": "HAL Laboratory's full-color console sister game sharing the exact same two-buster gameplay design.",
+      "reason_pt": "O jogo irmão da HAL Laboratory em cores no NES com exatamente o mesmo sistema de dupla.",
+      "type": "series"
+    },
+    {
+      "game": "The Real Ghostbusters (GB)",
+      "reason_en": "Another early Game Boy spectral adventure, mixing puzzle-solving with Kemco's Crazy Castle roots.",
+      "reason_pt": "Outra aventura espectral do Game Boy clássico, misturando quebra-cabeças com a base de Crazy Castle.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Ghostbusters II",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

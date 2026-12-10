@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Fighting",
+  "hook_en": "Enter Earthrealm's brutal pocket tournament—complete with digitized warriors and a secret blood code.",
+  "hook_pt": "Entre no torneio sangrento de Earthrealm no bolso, completo com lutadores digitalizados e código secreto de sangue.",
+  "id": "gg_mortal_kombat_shinken_kourin_densetsu",
+  "player_en": "Fighting fans love its infamous DULLARD-style secret cheat for blood and Fatalities, though they acknowledge the choppy frame rate and simplified two-button movesets.",
+  "player_pt": "Fãs de luta adoram o código secreto que libera sangue e Fatalities no portátil, mesmo reconhecendo a taxa de quadros modesta e os golpes simplificados para dois botões.",
+  "pub": "Arena Entertainment",
+  "reception_en": "Became a massive handheld hit for Arena Entertainment in 1993 despite technical compromises, celebrated for bringing Midway's digitized arcade sensation onto a pocket screen.",
+  "reception_pt": "Tornou-se um grande sucesso portátil em 1993 apesar das limitações técnicas, celebrado por levar a febre dos arcades digitalizados da Midway para uma tela de bolso.",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan under the dramatic subtitle Shinken Kourin Densetsu (and simply as Mortal Kombat in the West), Probe Software's 1993 Game Gear port shrinks Midway's arcade juggernaut down to 8-bit size. Fighters like Scorpion, Sub-Zero, Raiden, and Sonya Blade clash before Goro and Shang Tsung using streamlined two-button attacks and classic special-move motions. Like its Genesis sibling, the cartridge shipped censored by default—until players uncovered the button cheat unlocking full arcade gore and Fatalities.",
+  "story_pt": "Lançado no Japão com o subtítulo dramático Shinken Kourin Densetsu (e apenas como Mortal Kombat no Ocidente), o porte de 1993 da Probe Software encolhe o fenômeno da Midway para o formato 8-bit. Guerreiros como Scorpion, Sub-Zero, Raiden e Sonya Blade duelam rumo a Goro e Shang Tsung com golpes adaptados para dois botões. Assim como no Mega Drive, o cartucho vinha censurado de fábrica até que o jogador digitasse o código secreto que liberava sangue e Fatalities.",
+  "trivia_en": "On the Game Gear edition, Kano was omitted from the playable roster—leaving six base fighters—yet entering \"2, 1, 2, Down, Up\" on the title screen famously unlocks the hidden gore mode.",
+  "trivia_pt": "Na edição de Game Gear, Kano acabou ficando de fora do elenco jogável — deixando seis lutadores iniciais —, mas a sequência \"2, 1, 2, Baixo, Cima\" na tela de título libera o modo sem censura.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat 3 (Game Gear)",
+      "reason_en": "The late-era Game Gear sequel cramming digitized fighters and combo chains into 8 bits.",
+      "reason_pt": "A sequência tardia no Game Gear que comprimiu lutadores digitalizados e combos no hardware 8-bit.",
+      "type": "series"
+    },
+    {
+      "game": "Fatal Fury Special (Game Gear)",
+      "reason_en": "Plays much smoother on the 8-bit handheld if you prioritize crisp 2D fighter responsiveness.",
+      "reason_pt": "Roda de forma bem mais fluida no portátil para quem prioriza precisão em jogos de luta 2D.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mortal Kombat - Shinken Kourin Densetsu",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

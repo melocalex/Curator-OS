@@ -1,0 +1,36 @@
+{
+  "dev": "Game Arts",
+  "genre": "Action",
+  "hook_en": "Unleash auto-aiming lightning and command four loyal dragon familiars in Game Arts' cult 16-bit gem.",
+  "hook_pt": "Dispare raios teleguiados e comande quatro criaturas fiéis nesta joia cult de 16 bits da Game Arts.",
+  "id": "sega_alisia_dragoon",
+  "player_en": "Retro collectors praise its strategic familiar management, atmospheric parallax stages, and driving soundtrack, calling it one of the Genesis library's finest hidden gems.",
+  "player_pt": "Colecionadores elogiam o gerenciamento tático dos mascotes, os cenários com parallax detalhado e a trilha empolgante, considerando-o uma das maiores joias escondidas do console.",
+  "pub": "Sega",
+  "reception_en": "Though commercially modest at release in 1992, it earned strong reviews for its visual polish and unique combat system, growing dramatically in stature over the decades.",
+  "reception_pt": "Embora tenha tido vendas discretas em 1992, recebeu ótimas análises pelo acabamento visual e combate original, ganhando status cult crescente ao longo das décadas.",
+  "sources": "Libretro DB · Wikipedia (Alisia Dragoon)",
+  "story_en": "Developed by Game Arts with collaboration from studio Gainax and published by Sega in 1992, Alisia Dragoon puts players in control of a young sorceress seeking to avenge her father and stop the dark Baldour. Instead of traditional projectiles, Alisia channels an auto-targeting lightning bolt while summoning four distinct beasts—such as a fire dragon and thunder raven—to fight beside her. Its moody dark-fantasy tone set it apart from typical early-1990s mascot platformers.",
+  "story_pt": "Desenvolvido pela Game Arts com apoio do estúdio Gainax e publicado pela Sega em 1992, Alisia Dragoon acompanha uma jovem feiticeira em busca de vingança pelo pai e da derrota do maligno Baldour. Em vez de tiros convencionais, Alisia dispara raios com mira automática enquanto alterna entre quatro criaturas aliadas, como um dragão de fogo e um corvo elétrico. O clima de fantasia sombria o destacou entre os jogos de plataforma da época.",
+  "trivia_en": "Gainax co-founder Hiroyuki Yamaga and illustrator Takayuki Yanase contributed to the original concept and artwork, giving the Japanese box a distinctive anime style swapped for western fantasy art abroad.",
+  "trivia_pt": "Profissionais ligados ao estúdio Gainax participaram da concepção artística, dando à capa japonesa um traço de anime clássico que foi trocado por arte de fantasia ocidental fora do Japão.",
+  "x_to_y": [
+    {
+      "game": "Castlevania: Bloodlines",
+      "reason_en": "Shares the dark gothic atmosphere, tight action-platforming, and standout Genesis audio craft.",
+      "reason_pt": "Compartilha a atmosfera gótica sombria, ação precisa em plataforma e trilha sonora marcante no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shinobi III: Return of the Ninja Master",
+      "reason_en": "Offers similarly fluid 16-bit action, memorable boss encounters, and deep mastery curves.",
+      "reason_pt": "Entrega ação igualmente fluida em 16 bits, chefes memoráveis e ótimo domínio de controles.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1988",
+  "title": "Alisia Dragoon",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

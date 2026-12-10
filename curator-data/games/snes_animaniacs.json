@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Platform",
+  "hook_en": "Command Yakko, Wakko, and Dot at once across chaotic Warner Bros. movie sets to recover stolen scripts in Konami's wacky caper.",
+  "hook_pt": "Comande Yakko, Wakko e Dot ao mesmo tempo por estúdios da Warner Bros. para recuperar roteiros roubados neste clássico da Konami.",
+  "id": "snes_animaniacs",
+  "player_en": "Beloved by 90s cartoon fans for its hilarious movie parodies, expressive animations, and clever three-character puzzle-platforming.",
+  "player_pt": "Adorado por fãs dos anos 90 pelas paródias hilárias de filmes, animações expressivas e ação inteligente controlando o trio junto.",
+  "pub": "Konami",
+  "reception_en": "Well reviewed on SNES for lush animation, witty Warner Bros. references, and energetic soundtrack, though some noted stiff depth perception in 2.5D lanes.",
+  "reception_pt": "Bem avaliado no SNES pela animação caprichada, referências espirituosas à Warner e trilha animada, apesar da noção de profundidade às vezes confusa no 2.5D.",
+  "sources": "Libretro DB; Wikipedia (Animaniacs (video game))",
+  "story_en": "In 1994, Konami released two completely different Animaniacs games: a traditional 2D puzzle-platformer on Genesis and a 2.5D movie-lot adventure on the Super NES. On SNES, the Warner siblings dash across sci-fi, fantasy, and western film sets—stacking atop one another, tossing crates, and dodging Ralph the Guard to reclaim 24 scripts for CEO Thaddeus Plotz.",
+  "story_pt": "Em 1994, a Konami lançou dois jogos totalmente diferentes de Animaniacs: um plataforma 2D tradicional no Mega Drive e uma aventura em planos 2.5D no Super NES. No SNES, os irmãos Warner invadem sets de ficção científica, fantasia e faroeste — empilhando-se e jogando caixas — para resgatar 24 roteiros para o chefe Thaddeus Plotz.",
+  "trivia_en": "Collecting golden Warner Bros. coins lets you spin a studio slot machine for extra lives, health, or invincibility—and snagging all 24 scripts unlocks the true ending.",
+  "trivia_pt": "Coletar moedas douradas da Warner libera um caça-níquel de estúdio para ganhar vidas ou invencibilidade — e reunir todos os 24 roteiros revela o final verdadeiro.",
+  "x_to_y": [
+    {
+      "game": "Tiny Toon Adventures: Buster Busts Loose!",
+      "reason_en": "Another vibrant, humor-packed Warner Bros. cartoon hit crafted by Konami on SNES.",
+      "reason_pt": "Outro sucesso vibrante e bem-humorado da Warner Bros. criado pela Konami no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Taz-Mania",
+      "reason_en": "Fast-paced 90s Looney Tunes cartoon energy translated to 16-bit console action.",
+      "reason_pt": "Energia frenética dos desenhos dos anos 90 adaptada para a ação de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Animaniacs",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

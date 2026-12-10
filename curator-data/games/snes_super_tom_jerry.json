@@ -1,0 +1,36 @@
+{
+  "dev": "Riedel Software Productions",
+  "genre": "Platformer",
+  "hook_en": "Sprint across giant living rooms, kitchens, and workshops as Jerry dodges Tom's traps to rescue his nephew Nibbles.",
+  "hook_pt": "Corra por salas gigantes, cozinhas e oficinas enquanto Jerry dribla armadilhas do Tom para resgatar o pequeno Nibbles.",
+  "id": "snes_super_tom_jerry",
+  "player_en": "Fans of classic cartoons enjoy the oversized household props and marble-throwing combat, though awkward jumps make later stages tough.",
+  "player_pt": "Fãs do desenho curtem os objetos gigantes da casa e os arremessos de bolinhas de gude, apesar dos saltos exigentes nas fases finais.",
+  "pub": "Hi Tech Expressions",
+  "reception_en": "Remembered as a charmingly scaled, visually faithful cartoon tie-in whose stiff platforming physics kept it from top-tier SNES stature.",
+  "reception_pt": "Lembrado como uma adaptação carismática e fiel ao desenho em escala, mas com física de salto rígida que o deixou abaixo do topo do SNES.",
+  "sources": "Libretro DB",
+  "story_en": "Known commercially on the Super Nintendo as Tom and Jerry (and listed in some archival databases under the pre-release or alternate title Super Tom & Jerry), this 1992–1993 platformer was built by Riedel Software Productions for Hi Tech Expressions. Players guide pint-sized Jerry through oversized kitchen counters, basements, and toy rooms, hurling marbles at foes and ducking Tom's ambushes to save Nibbles.",
+  "story_pt": "Conhecido comercialmente no SNES como Tom and Jerry (e catalogado em alguns arquivos pelo título alternativo ou preliminar Super Tom & Jerry), este jogo de plataforma de 1992–1993 foi feito pela Riedel Software Productions para a Hi Tech Expressions. Jerry atravessa pias gigantes, porões e quartos de brinquedo lançando bolinhas de gude para escapar de Tom e salvar Nibbles.",
+  "trivia_en": "The cartridge showcases classic mouse-eye scale throughout, turning bowling pins, toaster slots, and stacks of plates into towering obstacles.",
+  "trivia_pt": "O cartucho explora bem a escala de camundongo, transformando torradeiras, pilhas de pratos e pinos de boliche em obstáculos colossais.",
+  "x_to_y": [
+    {
+      "game": "Mickey Mania",
+      "reason_en": "Matches the classic cartoon animation charm with tighter, more polished 16-bit platforming.",
+      "reason_pt": "Combina o charme da animação clássica com jogabilidade de plataforma mais refinada nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Bugs Bunny Rabbit Rampage",
+      "reason_en": "Another 16-bit SNES cartoon romp packed with oversized props and slapstick gags.",
+      "reason_pt": "Outra aventura cartunesca do SNES repleta de cenários exagerados e humor pastelão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Tom & Jerry",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

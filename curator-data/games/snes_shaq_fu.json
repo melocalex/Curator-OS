@@ -1,0 +1,43 @@
+{
+  "dev": "Delphine Software International",
+  "genre": "Action",
+  "hook_en": "Follow NBA legend Shaquille O'Neal into a bizarre interdimensional dojo in one of the 90s' most infamous 16-bit fighters.",
+  "hook_pt": "Acompanhe o astro da NBA Shaquille O'Neal em um dojô interdimensional em um dos jogos de luta mais infames dos anos 90.",
+  "id": "snes_shaq_fu",
+  "player_en": "In retro circles, Shaq Fu is famous as a cult punchline of 90s celebrity excess—yet players admit its rotoscoped Delphine animation and weird cast have undeniable campy charm.",
+  "player_pt": "Na comunidade retrô, Shaq Fu ficou famoso como símbolo cômico dos exageros de celebridades nos anos 90 — ainda assim, muitos reconhecem o charme trash do elenco bizarro e da animação rotoscopiada da Delphine.",
+  "pub": "Ocean",
+  "reception_en": "While contemporary magazines gave mixed reviews—admiring its fluid animation while criticizing sluggish controls and shallow hit detection—retrospectives frequently rank it among the most notorious licensed fighters of the 1990s.",
+  "reception_pt": "Embora revistas da época tenham dado notas mistas — elogiando a animação fluida, mas criticando controles pesados e colisões imprecisas —, retrospectivas costumam citá-lo entre os jogos de luta licenciados mais infames da década.",
+  "release_date": "1994-10-28",
+  "sources": "Libretro DB · Wikipedia (Shaq Fu)",
+  "story_en": "Developed by French studio Delphine Software International and published in 1994, Shaq Fu casts basketball superstar Shaquille O'Neal as a martial artist warped into the Second World after stepping inside a mysterious Tokyo dojo. Tasked with rescuing a young boy named Nezu from the mummy Sett Ra, Shaq duels bizarre warriors such as Beast, Voodoo, and Mephis. Delphine applied its signature rotoscoped sprite style from Flashback to a one-on-one fighting framework, though the SNES cartridge trimmed stages and characters compared to the Sega Genesis version.",
+  "story_pt": "Desenvolvido pelo estúdio francês Delphine Software International e lançado em 1994, Shaq Fu transforma o astro do basquete Shaquille O'Neal em um lutador transportado para outro mundo ao visitar um dojô misterioso em Tóquio. Para resgatar o garoto Nezu da múmia Sett Ra, Shaq enfrenta oponentes excêntricos como Beast, Voodoo e Mephis. A Delphine aplicou seu estilo de animação rotoscopiada de Flashback ao gênero de luta, embora o cartucho de SNES tenha sofrido cortes de cenários e personagens em relação ao Mega Drive.",
+  "trivia_en": "An internet joke campaign titled 'Save Shaq Fu' once aimed to buy and destroy every copy, yet Shaq embraced the meme and even starred in a crowdfunded beat-'em-up sequel, Shaq Fu: A Legend Reborn, in 2018.",
+  "trivia_pt": "Uma campanha bem-humorada na internet chamada 'Save Shaq Fu' tentou reunir e destruir cópias do cartucho, mas o próprio Shaq abraçou a piada e estrelou uma continuação beat 'em up em 2018, Shaq Fu: A Legend Reborn.",
+  "x_to_y": [
+    {
+      "game": "Michael Jordan: Chaos in the Windy City",
+      "reason_en": "Another 1994 SNES action game starring an NBA icon in an absurd fantasy premise.",
+      "reason_pt": "Outro título de ação do SNES de 1994 estrelado por uma lenda da NBA em uma trama fantasiosa absurda.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rise of the Robots",
+      "reason_en": "An infamous mid-90s fighter remembered for flashy visuals paired with clunky combat.",
+      "reason_pt": "Um famoso jogo de luta dos anos 90 lembrado pelo visual chamativo aliado a um combate duro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ClayFighter",
+      "reason_en": "Offbeat 16-bit SNES fighting game leaning heavily into absurd humor and novelty characters.",
+      "reason_pt": "Jogo de luta excêntrico de 16 bits no SNES apoiado em humor absurdo e lutadores caricatos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Shaq Fu",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

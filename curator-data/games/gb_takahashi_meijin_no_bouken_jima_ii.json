@@ -1,0 +1,36 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Platform",
+  "hook_en": "Hop on skateboards and ride helpful dinosaurs across tropical stages as Hudson's Master Higgins.",
+  "hook_pt": "Suba no skate e cavalgue dinossauros aliados por fases tropicais na pele de Master Higgins.",
+  "id": "gb_takahashi_meijin_no_bouken_jima_ii",
+  "player_en": "Platforming fans love the brisk pace, hidden eggs, and dino companions, though its relentless timer keeps the pressure dialed high.",
+  "player_pt": "Fãs de plataforma adoram o ritmo ágil, os ovos secretos e os dinossauros parceiros, embora o cronômetro impiedoso mantenha a pressão lá em cima.",
+  "pub": "Hudson Soft",
+  "reception_en": "Well regarded as one of the sharpest classic-style action platformers on the Game Boy, faithfully condensing the 8-bit Adventure Island II formula.",
+  "reception_pt": "Bem avaliado como um dos jogos de plataforma clássicos mais afiados do Game Boy, condensando com fidelidade a fórmula de Adventure Island II.",
+  "sources": "Libretro DB · Wikipedia (Adventure Island II)",
+  "story_en": "Released in Japan in 1992 by Hudson Soft—and titled simply Adventure Island in North America and Europe—Takahashi Meijin no Bouken-jima II adapts the NES sequel's island-hopping formula to the Game Boy. Master Higgins dashes through jungles, caves, and snowy peaks while riding four distinct dinosaur buddies to rescue Tina from the Evil Witch Doctor.",
+  "story_pt": "Lançado no Japão em 1992 pela Hudson Soft — e chamado apenas de Adventure Island no Ocidente —, Takahashi Meijin no Bouken-jima II leva ao Game Boy a fórmula da sequência de NES. Master Higgins atravessa selvas, cavernas e montanhas nevadas montado em quatro dinossauros distintos para resgatar Tina.",
+  "trivia_en": "Despite being titled \"II\" in Japan, this was the first Adventure Island game released on Game Boy—causing Western publishers to drop the \"2\" and name its sequel Adventure Island II.",
+  "trivia_pt": "Apesar de carregar o \"II\" no Japão, foi o primeiro Adventure Island do Game Boy, levando o Ocidente a remover o número e chamar a sequência seguinte de Adventure Island II.",
+  "x_to_y": [
+    {
+      "game": "Adventure Island II: Aliens in Paradise",
+      "reason_en": "The direct Game Boy follow-up (Takahashi Meijin no Bouken-jima III in Japan).",
+      "reason_pt": "A continuação direta no portátil (Takahashi Meijin no Bouken-jima III no Japão).",
+      "type": "series"
+    },
+    {
+      "game": "Bonk's Adventure (Game Boy)",
+      "reason_en": "Another charming, prehistoric-flavored Hudson Soft platformer on Game Boy.",
+      "reason_pt": "Outro carismático jogo de plataforma pré-histórico da Hudson Soft no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Takahashi Meijin no Bouken-jima II",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

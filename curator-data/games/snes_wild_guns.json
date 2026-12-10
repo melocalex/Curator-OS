@@ -1,0 +1,43 @@
+{
+  "dev": "Natsume",
+  "genre": "Shooter",
+  "hook_en": "Dodge bullets, lasso robo-cowboys, and blast steampunk outlaws with a friend in Natsume's beloved Wild West gallery shooter.",
+  "hook_pt": "Desvie de balas, lace caubóis robóticos e detone pistoleiros steampunk em dupla neste adorado shooter de galeria da Natsume.",
+  "id": "snes_wild_guns",
+  "player_en": "Retro enthusiasts revere Wild Guns as one of the SNES's finest hidden-turned-legendary gems, praising its tight dodge-rolls, co-op synergy, and explosive pixel art.",
+  "player_pt": "Entusiastas retrô veneram Wild Guns como uma das maiores joias do SNES, elogiando as esquivas precisas, a sintonia no modo cooperativo e a pixel art explosiva.",
+  "pub": "Titus",
+  "reception_en": "Praised upon release for gorgeous visuals and intense two-player arcade action, Wild Guns' reputation grew enormously over the years into a certified 16-bit cult classic.",
+  "reception_pt": "Elogiado no lançamento pelos visuais deslumbrantes e ação arcade intensa para dois jogadores, Wild Guns cresceu ainda mais com o tempo até se consagrar como clássico cult absoluto dos 16 bits.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Wikipedia (Wild Guns) · Wikipedia PT",
+  "story_en": "Created by Natsume's elite action team in 1994 (with Titus handling its 1996 European release), Wild Guns fuses spaghetti-Western grit with sci-fi steampunk machines. As bounty hunters Annie and Clint take aim from the bottom of the screen into deep parallax backdrops, players simultaneously steer a crosshair while sidestepping, double-jumping, and lassoing foes in Cabal-style gallery shootouts. Six action-packed stages packed with destructible scenery and towering mechanical bosses make solo or co-op runs relentlessly thrilling.",
+  "story_pt": "Criado pela equipe de elite da Natsume em 1994 (com distribuição europeia da Titus em 1996), Wild Guns mistura faroeste clássico com máquinas steampunk de ficção científica. Controlando os caçadores de recompensas Annie e Clint na base da tela diante de cenários profundos, o jogador move a mira enquanto esquiva, dá saltos duplos e usa o laço elétrico em tiroteios estilo Cabal. Seis fases frenéticas com cenários destrutíveis e chefes mecânicos colossais garantem emoção do início ao fim.",
+  "trivia_en": "Because original SNES cartridges became notoriously rare and expensive, Natsume resurrected the game on Wii Virtual Console in 2010 and built an expanded remake, Wild Guns Reloaded, in 2016.",
+  "trivia_pt": "Como o cartucho original de SNES se tornou raríssimo e caro, a Natsume trouxe o clássico de volta ao Virtual Console do Wii em 2010 e lançou o remake ampliado Wild Guns Reloaded em 2016.",
+  "x_to_y": [
+    {
+      "game": "Wild Guns Reloaded",
+      "reason_en": "Natsume's faithful 2016 remaster adding new stages, four-player co-op, and fresh characters.",
+      "reason_pt": "A fiel remasterização de 2016 da Natsume com novas fases, personagens e modo para quatro jogadores.",
+      "type": "series"
+    },
+    {
+      "game": "Pocky & Rocky",
+      "reason_en": "Created by the same Natsume dream team, packing razor-sharp co-op action and gorgeous pixel art.",
+      "reason_pt": "Criado pela mesma equipe brilhante da Natsume, repleto de ação cooperativa e pixel art primorosa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sunset Riders",
+      "reason_en": "Iconic SNES Wild West arcade shooting with unforgettable co-op energy.",
+      "reason_pt": "Icônico faroeste arcade no SNES com energia cooperativa inesquecível.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Wild Guns",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

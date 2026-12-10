@@ -1,0 +1,36 @@
+{
+  "dev": "Brøderbund Software / Ed Magnin",
+  "genre": "Platform / Puzzle",
+  "hook_en": "Sprint, leap, and duel palace guards against a ticking sixty-minute hourglass in this remarkably fluid Game Boy port of Jordan Mechner's classic.",
+  "hook_pt": "Corra, salte e duele contra guardas do palácio correndo contra uma ampulheta de 60 minutos nesta adaptação surpreendentemente fluida do clássico de Jordan Mechner.",
+  "id": "gb_prince_of_persia",
+  "player_en": "Retro enthusiasts marvel at how faithfully the Game Boy retains the rotoscoped movement weight, deadly spike traps, and tense sword duels on a pocket screen.",
+  "player_pt": "Entusiastas retrô admiram o quão fielmente o Game Boy preserva o peso das animações rotoscopadas, as armadilhas mortais de espinhos e os duelos tensos de espada na telinha.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Widely praised as one of the finest cinematic platformers on the original Game Boy, praised for sharp controls and faithful atmosphere despite monochrome visuals.",
+  "reception_pt": "Amplamente elogiado como um dos melhores jogos de plataforma cinematográfica do Game Boy original, com controles precisos e atmosfera fiel mesmo em tela monocromática.",
+  "sources": "Libretro DB · Wikipedia (Prince of Persia (disambiguation))",
+  "story_en": "Originally created by Jordan Mechner for the Apple II in 1989, Prince of Persia arrived on the Game Boy in 1992–1993 via Virgin Interactive and Brøderbund. Players guide an unnamed prisoner escaping Jaffar's labyrinthine dungeons within sixty real-time minutes to rescue the Sultan's daughter. The handheld adaptation preserves the signature methodical jumping, pressure-plate puzzles, and parrying swordfights that defined early cinematic platformers.",
+  "story_pt": "Criado originalmente por Jordan Mechner para o Apple II em 1989, Prince of Persia chegou ao Game Boy entre 1992 e 1993 pela Virgin Interactive e Brøderbund. O jogador guia um prisioneiro anônimo pelos calabouços labirínticos de Jaffar com um limite rígido de sessenta minutos reais para salvar a filha do Sultão. A versão portátil preserva os saltos calculados, os quebra-cabeças com placas de pressão e os duelos de esgrima que definiram o gênero.",
+  "trivia_en": "Jordan Mechner famously filmed his younger brother running and jumping in white clothes, tracing each frame by hand (rotoscoping) to give the Prince his lifelike stride.",
+  "trivia_pt": "Jordan Mechner filmou seu irmão mais novo correndo e saltando de roupas brancas, traçando quadro a quadro (rotoscopia) para criar a movimentação realista do Príncipe.",
+  "x_to_y": [
+    {
+      "game": "Prince of Persia: The Sands of Time",
+      "reason_en": "Experience Ubisoft's acclaimed 2003 3D reinvention that brought time-rewinding acrobatics to the series.",
+      "reason_pt": "Experimente a aclamada reinvenção em 3D de 2003 da Ubisoft, que trouxe acrobacias com controle do tempo à série.",
+      "type": "series"
+    },
+    {
+      "game": "Flashback",
+      "reason_en": "Delivers the same methodical rotoscoped platforming and tense combat in a gritty sci-fi setting.",
+      "reason_pt": "Entrega a mesma precisão de plataforma rotoscopada e combate tenso em uma envolvente ficção científica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Prince of Persia",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

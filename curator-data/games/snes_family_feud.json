@@ -1,0 +1,37 @@
+{
+  "dev": "Imagineering",
+  "genre": "Quiz",
+  "hook_en": "Ring in fast and guess what the survey says in this faithful 16-bit recreation of the classic TV game show.",
+  "hook_pt": "Bata no botão rápido e acerte as respostas mais populares nesta recriação fiel em 16 bits do clássico programa de TV.",
+  "id": "snes_family_feud",
+  "player_en": "Party-game nostalgics still enjoy firing it up for couch trivia laughs, especially amused by its strict 90s text-parser quirks.",
+  "player_pt": "Fãs de jogos de festa ainda se divertem no sofá com o quiz, rindo especialmente das exigências literais do corretor de texto dos anos 90.",
+  "pub": "GameTek",
+  "reception_en": "Well-liked by casual and family audiences as a straightforward TV quiz adaptation, though constrained by manual controller typing.",
+  "reception_pt": "Bem aceito pelo público casual e familiar como uma adaptação direta do programa, embora limitado pela digitação manual no controle.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Family Feud (video game series))",
+  "story_en": "Published by GameTek and developed by Imagineering in 1993, Family Feud brought the iconic television quiz show to the Super Nintendo. Up to two players or family teams buzz in on survey questions, race through Fast Money bonus rounds, and compete against quirky CPU rival families on a faithful studio set.",
+  "story_pt": "Publicado pela GameTek e desenvolvido pela Imagineering em 1993, Family Feud levou o icônico programa de perguntas da TV americana ao Super Nintendo. Até dois jogadores ou equipes competem batendo a campainha nas pesquisas de opinião, correndo na rodada bônus Fast Money contra famílias rivais controladas pelo computador.",
+  "trivia_en": "Because there was no keyboard on the SNES, players type out answers using an on-screen letter wheel while a ticking clock adds real pressure.",
+  "trivia_pt": "Sem teclado no SNES, os jogadores digitam as respostas usando uma roda de letras na tela enquanto o relógio aumenta a pressão.",
+  "x_to_y": [
+    {
+      "game": "Jeopardy!",
+      "reason_en": "GameTek's other beloved 1990s SNES TV quiz show adaptation.",
+      "reason_pt": "Outra famosa adaptação da GameTek de programa de perguntas da TV dos anos 90 no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wheel of Fortune",
+      "reason_en": "Brings the same cozy living-room TV game show rivalry to the 16-bit console.",
+      "reason_pt": "Leva a mesma rivalidade descontraída dos programas de auditório da TV ao console de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Family Feud",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

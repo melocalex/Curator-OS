@@ -1,0 +1,36 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Sports",
+  "hook_en": "Steve Young headlines an expanded 16-bit football sequel packed with 50 historic scenarios and deeper simulation play.",
+  "hook_pt": "Steve Young estrela uma sequência expandida de futebol americano em 16 bits com 50 cenários históricos e simulação mais profunda.",
+  "id": "snes_nfl_quarterback_club_96",
+  "player_en": "Retro fans view '96 as the peak of the SNES Quarterback Club entries thanks to its refined passing controls and huge scenario library.",
+  "player_pt": "Fãs retrô consideram o '96 o auge da série Quarterback Club no SNES graças aos controles de passe refinados e à enorme lista de cenários.",
+  "pub": "Acclaim",
+  "reception_en": "Well received across 16-bit platforms for tightening gameplay responsiveness while keeping the fan-favorite skills competitions intact.",
+  "reception_pt": "Bem recebido nos 16 bits por deixar a jogabilidade mais responsiva sem abrir mão das queridas competições de habilidade.",
+  "sources": "Libretro DB · Wikipedia (NFL Quarterback Club 96)",
+  "story_en": "Released across 16-bit and next-gen consoles in late 1995/1996, NFL Quarterback Club 96 moved from LJN to Acclaim's main label with San Francisco 49ers star Steve Young on the cover. Iguana Entertainment upgraded the animations, added customizable playbooks, and expanded the Simulation challenge list to 50 famous NFL moments. Players can toggle between Simulation and Arcade styles or test their aim in the returning Quarterback Challenge events.",
+  "story_pt": "Lançado para consoles de 16 bits e da geração seguinte entre o fim de 1995 e 1996, NFL Quarterback Club 96 migrou do selo LJN para a marca principal da Acclaim com Steve Young, estrela do San Francisco 49ers, na capa. A Iguana Entertainment aprimorou animações, adicionou playbooks customizáveis e ampliou o modo Simulation para 50 momentos famosos da NFL. É possível alternar entre os estilos Simulation e Arcade ou testar a pontaria no retorno do Quarterback Challenge.",
+  "trivia_en": "Its cover art captured Steve Young throwing mid-tackle against Chicago Bears defenders Chris Zorich and Albert Fontenot.",
+  "trivia_pt": "A arte da capa retratava Steve Young lançando a bola enquanto sofria o tackle de Chris Zorich e Albert Fontenot, defensores do Chicago Bears.",
+  "x_to_y": [
+    {
+      "game": "NFL Quarterback Club",
+      "reason_en": "The original 16-bit entry that established the QB Challenge formula.",
+      "reason_pt": "O título original de 16 bits que estabeleceu a fórmula do QB Challenge.",
+      "type": "series"
+    },
+    {
+      "game": "Madden NFL '96",
+      "reason_en": "Contemporary 16-bit rival offering EA's classic franchise polish.",
+      "reason_pt": "Rival contemporâneo dos 16 bits com o acabamento clássico da franquia da EA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "NFL Quarterback Club 96",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

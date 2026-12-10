@@ -1,0 +1,36 @@
+{
+  "dev": "Quest",
+  "genre": "Strategy",
+  "hook_en": "Draw your tarot fate and command shifting squads of angels, dragons, and rebels in Matsuno's landmark real-time tactical RPG.",
+  "hook_pt": "Tire sua sorte no tarô e comande esquadrões de anjos, dragões e rebeldes no marco tático em tempo real de Yasumi Matsuno.",
+  "id": "snes_ogre_battle_the_march_of_the_black_queen",
+  "player_en": "Revered as an all-time tactical masterpiece whose deep alignment mechanics, unit evolution, and 13 endings reward meticulous strategy.",
+  "player_pt": "Venerado como uma obra-prima tática cujo sistema profundo de alinhamento, evolução de unidades e 13 finais recompensam estratégia cuidadosa.",
+  "pub": "Enix",
+  "reception_en": "Critically acclaimed on arrival and hailed as a genre-defining classic that launched Yasumi Matsuno's legendary tactical legacy.",
+  "reception_pt": "Aclamado pela crítica no lançamento e celebrado como um clássico definidor de gênero que iniciou o lendário legado tático de Yasumi Matsuno.",
+  "sources": "Libretro DB · Wikipedia (Ogre Battle: The March of the Black Queen)",
+  "story_en": "Directed by Yasumi Matsuno with iconic art by Akihiko Yoshida and developed by Quest (1993 in Japan, 1995 in North America via Enix), Ogre Battle: The March of the Black Queen revolutionized 16-bit strategy RPGs. Instead of moving lone heroes on a grid, you deploy multi-character squads across sprawling maps in real time, pausing to issue orders, capture towns, and trigger tarot magic cards. Your moral reputation and unit alignment shape who joins your rebellion and which of more than a dozen endings awaits.",
+  "story_pt": "Dirigido por Yasumi Matsuno com arte icônica de Akihiko Yoshida e desenvolvido pela Quest (1993 no Japão, 1995 na América do Norte via Enix), Ogre Battle: The March of the Black Queen revolucionou os RPGs táticos em 16 bits. Em vez de mover heróis isolados em grade, você desloca esquadrões pelo mapa em tempo real, pausando para dar ordens, libertar cidades e usar cartas de tarô. Sua reputação moral e o alinhamento das tropas definem aliados e qual dos mais de doze finais será alcançado.",
+  "trivia_en": "The game's subtitle pays tribute to the 1974 Queen song \"The March of the Black Queen\"—one of several classic rock nods woven into the Ogre Battle series.",
+  "trivia_pt": "O subtítulo do jogo presta homenagem à música \"The March of the Black Queen\" (1974), da banda Queen — uma das várias referências ao rock clássico na série Ogre Battle.",
+  "x_to_y": [
+    {
+      "game": "Tactics Ogre: Let Us Cling Together",
+      "reason_en": "Matsuno and Quest's direct tactical follow-up shifting to isometric turn-based battles.",
+      "reason_pt": "A sequência tática direta de Matsuno e da Quest, migrando para batalhas isométricas por turnos.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fantasy Tactics",
+      "reason_en": "Carries forward Matsuno's political intrigue, Yoshida's art style, and deep class customization.",
+      "reason_pt": "Dá continuidade às intrigas políticas de Matsuno, ao traço de Yoshida e à customização profunda de classes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Ogre Battle - The March of the Black Queen",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

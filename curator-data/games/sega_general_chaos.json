@@ -1,0 +1,36 @@
+{
+  "dev": "Game Refuge",
+  "genre": "Strategy",
+  "hook_en": "Lead a five-man cartoon squad of bazooka nuts and flamethrower maniacs in EA's chaotic, hilarious 16-bit tactics romp.",
+  "hook_pt": "Lidere um esquadrão maluco armado com bazucas e lança-chamas neste jogo tático caótico e hilário da EA para Mega Drive.",
+  "id": "sega_general_chaos",
+  "player_en": "Couch multiplayer crews adore the slapstick close-quarters fistfights, customizable squad loadouts, and 4-player EA 4 Way Play mayhem.",
+  "player_pt": "Grupos de multiplayer local adoram as brigas cômicas corpo a corpo, as combinações de esquadrão e a bagunça para 4 jogadores no adaptador 4 Way Play.",
+  "pub": "Electronic Arts",
+  "reception_en": "Praised by 1993 reviewers for blending slapstick humor with genuinely smart real-time squad tactics and standout multiplayer fun.",
+  "reception_pt": "Elogiado pelos críticos em 1993 por unir humor pastelão a táticas em tempo real surpreendentemente inteligentes e um multiplayer memorável.",
+  "sources": "Libretro DB · Wikipedia (General Chaos)",
+  "story_en": "Created by Game Refuge (founded by ex-Bally Midway veterans Brian Colin and Jeff Nauman) and published by Electronic Arts in 1993, General Chaos pits Generals Chaos and Havoc against each other in satirical cartoon warfare. Players pick squads of machine gunners, bazookas, grenadiers, and flamethrowers across destructible battlefields, using direct or command control.",
+  "story_pt": "Criado pela Game Refuge (fundada pelos veteranos ex-Bally Midway Brian Colin e Jeff Nauman) e publicado pela Electronic Arts em 1993, General Chaos coloca os generais Chaos e Havoc frente a frente em uma guerra caricata e satírica. O jogador escolhe esquadrões com metralhadoras, bazucas, granadeiros e lança-chamas em campos destrutíveis.",
+  "trivia_en": "When opposing soldiers bump into each other at close range, the game cuts into an old-school arcade boxing mini-duel until one gets knocked out.",
+  "trivia_pt": "Quando soldados inimigos se encostam de perto, a tela abre um miniduelo de boxe estilo arcade até um deles ser nocauteado.",
+  "x_to_y": [
+    {
+      "game": "General Chaos Daikonsen",
+      "reason_en": "The Japanese Mega Drive edition of the same chaotic squad battle.",
+      "reason_pt": "A edição japonesa de Mega Drive da mesma guerra caótica de esquadrões.",
+      "type": "series"
+    },
+    {
+      "game": "Herzog Zwei",
+      "reason_en": "Shares Mega Drive real-time tactical brilliance with explosive unit battles.",
+      "reason_pt": "Compartilha a genialidade tática em tempo real no Mega Drive com batalhas explosivas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "General Chaos",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Factor 5",
+  "genre": "Action",
+  "hook_en": "Ride roaring desert buggies, swing across Mode 7 chasms, and battle colossal sandworms in Factor 5's cinematic SNES blockbuster.",
+  "hook_pt": "Encare buggies velozes, use o gancho sobre abismos em Mode 7 e enfrente vermes colossais nesta superprodução explosiva da Factor 5.",
+  "id": "snes_super_turrican_2",
+  "player_en": "Retro action fans marvel at its nonstop Hollywood-style set pieces and dazzling sprite scaling, though purists miss the original's exploratory maps.",
+  "player_pt": "Fãs de ação se impressionam com as sequências cinematográficas e efeitos de escala, embora puristas sintam falta da exploração aberta do primeiro.",
+  "pub": "Ocean Software",
+  "reception_en": "Praised as a technical tour de force on the late-era SNES, blending blistering run-and-gun combat with jaw-dropping Mode 7 visual tricks.",
+  "reception_pt": "Elogiado como um feito técnico impressionante no fim da vida do SNES, misturando tiroteios intensos a truques visuais arrasadores em Mode 7.",
+  "sources": "Libretro DB · Wikipedia (Super Turrican 2)",
+  "story_en": "Developed by Factor 5 and published by Ocean Software in 1995, Super Turrican 2 traded open-ended maze levels for a breathless, cinematic gauntlet. Armed with a versatile grappling hook and screen-clearing smart bombs, players fight giant sandworms, pilot armored bikes, and leap across rotating Mode 7 bridges. Chris Hülsbeck returned with another thunderous soundtrack pushing the SNES audio chip hard.",
+  "story_pt": "Desenvolvido pela Factor 5 e publicado pela Ocean Software em 1995, Super Turrican 2 trocou os mapas labirínticos do primeiro por uma campanha linear cinematográfica e frenética. Com um gancho multiuso e armamento pesado, o herói enfrenta vermes gigantes, pilota motos blindadas e salta por pontes em Mode 7. Chris Hülsbeck voltou assinando outra trilha poderosa que extraiu o máximo do chip de som.",
+  "trivia_en": "To show off SNES hardware tricks, Factor 5 packed the game with Mode 7 rotating backgrounds, wireframe-style intros, and pseudo-3D chase stages.",
+  "trivia_pt": "Para exibir o poder do console, a Factor 5 recheou o cartucho com fundos rotativos em Mode 7, efeitos de escala e perseguições em pseudo-3D.",
+  "x_to_y": [
+    {
+      "game": "Super Turrican",
+      "reason_en": "The 1993 original featuring wider exploratory levels and the signature freeze beam.",
+      "reason_pt": "O jogo de 1993 com mapas mais exploráveis e o famoso raio congelante.",
+      "type": "series"
+    },
+    {
+      "game": "Rendering Ranger: R2",
+      "reason_en": "Another German-engineered 1995 SNES action powerhouse bursting with huge explosions and technical flair.",
+      "reason_pt": "Outro gigante de ação de 1995 feito por veteranos alemães com explosões e efeitos técnicos impressionantes no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Turrican 2",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

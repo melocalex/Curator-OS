@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Puzzle / Action",
+  "hook_en": "Dig fast, dodge falling blocks, and raise quirky Pacteria pets in Namco's charming GBA Mr. Driller sequel.",
+  "hook_pt": "Cave rápido, desvie de blocos em queda e crie simpáticos bichinhos Pacteria nesta encantadora sequência de Mr. Driller no GBA.",
+  "id": "gba_mr_drilling_ground_strange_bacteria",
+  "player_en": "Puzzle-action fans adore its frantic arcade digging paired with the cozy virtual-pet Pacteria raising mode.",
+  "player_pt": "Fãs de ação e quebra-cabeça adoram a escavação frenética combinada ao aconchegante modo de criação dos bichinhos virtuais Pacteria.",
+  "pub": "Namco",
+  "reception_en": "Highly regarded by Japanese handheld fans and importers as one of the richest, most charming entries in the Mr. Driller series.",
+  "reception_pt": "Muito querido pelos fãs japoneses e colecionadores de importados como um dos capítulos mais ricos e charmosos da série Mr. Driller.",
+  "sources": "Catalog Title Mapping (Mr. Driller A: Fushigi na Pacteria)",
+  "story_en": "Translated hilariously in catalogs as \"Mr. Drilling Ground - strange bacteria,\" this entry corresponds to Mr. Driller A (Ace): Fushigi na Pacteria, developed and published by Namco exclusively in Japan in 2002. Retaining Susumu Hori's frantic color-matching digging gameplay where oxygen ticks down with every block broken, it also introduces a virtual-pet Twist. Digging rewards players with items to feed and evolve odd little creatures called Pacteria.",
+  "story_pt": "Traduzido curiosamente nos catálogos como \"Mr. Drilling Ground - strange bacteria\", este título corresponde a Mr. Driller A (Ace): Fushigi na Pacteria, desenvolvido e publicado pela Namco exclusivamente no Japão em 2002. Mantendo a escavação frenética de Susumu Hori ao combinar blocos coloridos antes que o oxigênio acabe, o jogo acrescenta um sistema de mascote virtual. As partidas rendem itens para alimentar e evoluir criaturinhas peculiares chamadas Pacteria.",
+  "trivia_en": "The game could connect via link cable to Mr. Driller: Drill Land on the Nintendo GameCube to exchange Pacteria pets between systems.",
+  "trivia_pt": "O jogo podia se conectar por cabo link a Mr. Driller: Drill Land no Nintendo GameCube para trocar mascotes Pacteria entre os dois sistemas.",
+  "x_to_y": [
+    {
+      "game": "Mr. Driller 2 (GBA)",
+      "reason_en": "The earlier GBA installment delivering pure arcade digging with no virtual-pet distractions.",
+      "reason_pt": "O capítulo anterior no GBA focado em escavação arcade pura sem desvios de mascotes virtuais.",
+      "type": "series"
+    },
+    {
+      "game": "Dig Dug (Namco Museum GBA)",
+      "reason_en": "The 1982 Namco arcade forefather whose underground digging spirit lives directly inside Mr. Driller.",
+      "reason_pt": "O ancestral arcade da Namco de 1982 cujo espírito subterrâneo vive diretamente em Mr. Driller.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Mr. Drilling Ground - strange bacteria",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

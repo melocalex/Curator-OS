@@ -1,0 +1,36 @@
+{
+  "dev": "Produce!",
+  "genre": "Action",
+  "hook_en": "Skateboard, hurl stone axes, and rescue Tina across tropical dinosaur islands in Master Higgins's vibrant 16-bit debut.",
+  "hook_pt": "Ande de skate, arremesse machados de pedra e resgate Tina por ilhas tropicais com dinossauros na vibrante estreia de Master Higgins nos 16 bits.",
+  "id": "snes_super_adventure_island",
+  "player_en": "SNES platformer fans love its upbeat Yuzo Koshiro hip-hop-tinged soundtrack and bright arcade flow, even if the constant hunger timer keeps the pressure high.",
+  "player_pt": "Fãs de plataforma no SNES adoram a trilha empolgante com batidas de Yuzo Koshiro e o ritmo arcade colorido, mesmo com o medidor de fome mantendo a pressão lá em cima.",
+  "pub": "Hudson Soft",
+  "reception_en": "Praised in 1992 for giving Hudson's classic NES mascot a colorful 16-bit visual facelift and standout music by Yuzo Koshiro, though critics noted its short length and straightforward design.",
+  "reception_pt": "Elogiado em 1992 por dar ao mascote clássico da Hudson uma bela repaginada visual em 16 bits e trilha marcante de Yuzo Koshiro, embora a crítica apontasse duração curta e fórmula tradicional.",
+  "sources": "Libretro DB · Wikipedia (Super Adventure Island)",
+  "story_en": "Developed by Produce! and published by Hudson Soft in early 1992, Super Adventure Island brings Master Higgins—modeled after famous Hudson promoter Takahashi Meijin—to the Super Nintendo. After the evil Dark Cloak turns his beloved Tina to stone, Higgins sprints across five bright islands, munching fruit to keep his vitality gauge full while tossing axes or boomerangs. Unlike later NES entries that introduced dinosaur mounts, this 16-bit outing returns to pure, crisp skateboarding and running action.",
+  "story_pt": "Desenvolvido pela Produce! e publicado pela Hudson Soft no início de 1992, Super Adventure Island leva Master Higgins — inspirado no famoso porta-voz da Hudson, Takahashi Meijin — ao Super Nintendo. Após o vilão Dark Cloak transformar sua amada Tina em pedra, Higgins corre por cinco ilhas tropicais comendo frutas para não ficar sem energia enquanto arremessa machados e bumerangues. Diferente de capítulos tardios do NES com dinossauros montáveis, esta estreia nos 16 bits retorna à ação pura de corrida e skate.",
+  "trivia_en": "The game's remarkably funky soundtrack was composed by Yuzo Koshiro of Streets of Rage fame, bringing genuine early-90s dance and hip-hop grooves to a prehistoric platformer.",
+  "trivia_pt": "A trilha sonora surpreendentemente dançante foi composta por Yuzo Koshiro, célebre por Streets of Rage, trazendo batidas de hip-hop e dance dos anos 90 a um jogo pré-histórico.",
+  "x_to_y": [
+    {
+      "game": "Super Adventure Island II",
+      "reason_en": "Shifts the SNES series into a sprawling, Wonder Boy-style action-RPG adventure with a world map.",
+      "reason_pt": "Transforma a série no SNES em uma aventura de ação-RPG com mapa de mundo no estilo Wonder Boy.",
+      "type": "series"
+    },
+    {
+      "game": "Joe & Mac",
+      "reason_en": "Another lively, dinosaur-filled 16-bit caveman platformer with colorful bosses and arcade charm.",
+      "reason_pt": "Outro plataforma pré-histórico animado em 16 bits cheio de dinossauros e chefes coloridos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Adventure Island",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

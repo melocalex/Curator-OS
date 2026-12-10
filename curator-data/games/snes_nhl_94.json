@@ -1,0 +1,36 @@
+{
+  "dev": "Electronic Arts",
+  "genre": "Sports",
+  "hook_en": "One-timers, glass-shattering slap shots, and dual NHL licensing make this 16-bit hockey icon an all-time couch classic.",
+  "hook_pt": "Finalizações de primeira, vidros estilhaçados e licença dupla da NHL fazem deste ícone do hóquei em 16 bits um clássico eterno de sofá.",
+  "id": "snes_nhl_94",
+  "player_en": "Universally adored in retro gaming circles for crisp pick-up-and-play controls, one-timer goals, and endless couch-multiplayer rivalries.",
+  "player_pt": "Universalmente adorado na comunidade retrô pelos controles imediatos, gols de primeira e rivalidades intermináveis no sofá.",
+  "pub": "Electronic Arts",
+  "reception_en": "Widely hailed both at release and decades later as one of the greatest sports video games ever made.",
+  "reception_pt": "Amplamente aclamado tanto no lançamento quanto décadas depois como um dos maiores jogos de esporte de todos os tempos.",
+  "sources": "Libretro DB · Wikipedia (NHL '94)",
+  "story_en": "Published by Electronic Arts in 1993 (with SNES development by High Score Productions/EA), NHL '94 was the first series entry licensed by both the NHL and the NHLPA—bringing real teams, logos, and player rosters together. It introduced game-changing mechanics like manual goalie control and the iconic one-timer pass-and-shoot system, alongside star icons beneath top players. Its snappy organ music and relentless pace turned 16-bit hockey into pure arcade-sim magic.",
+  "story_pt": "Publicado pela Electronic Arts em 1993, NHL '94 foi o primeiro capítulo da série licenciado tanto pela NHL quanto pela NHLPA, reunindo times, escudos e elencos reais. O jogo introduziu mecânicas transformadoras, como o controle manual do goleiro e o icônico chute de primeira após o passe, além das estrelas sob os melhores atletas. A trilha de órgão contagiante e o ritmo acelerado transformaram o hóquei de 16 bits em pura magia.",
+  "trivia_en": "NHL '94 famously dropped the series' fighting mechanic in favor of smoother flow, yet became a cultural touchstone immortalized in films like Swingers.",
+  "trivia_pt": "NHL '94 retirou as brigas do gelo em nome da fluidez da partida e se tornou um marco cultural eternizado em filmes como Swingers.",
+  "x_to_y": [
+    {
+      "game": "NHLPA Hockey 93",
+      "reason_en": "The immediate predecessor that brought EA's hockey formula to the SNES.",
+      "reason_pt": "O antecessor direto que estreou a fórmula de hóquei da EA no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "NHL Stanley Cup",
+      "reason_en": "Nintendo's Mode 7 hockey rival offering a totally different 3D rink perspective.",
+      "reason_pt": "O rival em Mode 7 da Nintendo, com uma perspectiva 3D totalmente diferente do rinque.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "NHL '94",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

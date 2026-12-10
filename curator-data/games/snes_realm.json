@@ -1,0 +1,36 @@
+{
+  "dev": "Titus France",
+  "genre": "Action",
+  "hook_en": "Blast through mechanized fortresses in a slick cybernetic suit in Titus's late-era SNES sci-fi action-platformer.",
+  "hook_pt": "Abra caminho por fortalezas mecanizadas com uma armadura cibernética neste jogo tardio de ação e tiro do SNES pela Titus.",
+  "id": "snes_realm",
+  "player_en": "Collectors notice Realm for its late 1996–1997 release window and punchy sci-fi sprites, though players often remark on its unforgiving enemy spawns.",
+  "player_pt": "Colecionadores destacam Realm por seu lançamento tardio entre 1996 e 1997 e pelos sprites de ficção científica detalhados, embora jogadores notem inimigos bastante agressivos.",
+  "pub": "Titus",
+  "reception_en": "Arriving near the end of the SNES's lifespan, Realm drew modest reviews praising its atmospheric graphics while critiquing stiff platforming and high difficulty.",
+  "reception_pt": "Chegando já no fim do ciclo do SNES, Realm recebeu críticas modestas que elogiaram os gráficos atmosféricos, mas apontaram plataforma rígida e dificuldade elevada.",
+  "sources": "Libretro DB · Wikipedia (Realm (video game))",
+  "story_en": "Developed by Titus France and released exclusively for the Super NES in late 1996/early 1997, Realm casts players as a cybernetically armored warrior battling rogue machines across hazardous industrial stages. Combining multi-directional shooting, jet-assisted jumps, and weapon upgrades, it stood as one of the console's final European-developed action titles.",
+  "story_pt": "Desenvolvido pela Titus France e lançado exclusivamente para Super NES entre o fim de 1996 e 1997, Realm coloca o jogador na pele de um guerreiro cibernético enfrentando máquinas rebeldes em cenários industriais hostis. Misturando tiros multidirecionais, propulsão nos saltos e melhorias de armas, foi um dos últimos títulos europeus de ação do console.",
+  "trivia_en": "Realm was released exclusively on the Super NES right as 32-bit consoles dominated store shelves, making physical copies relatively uncommon today.",
+  "trivia_pt": "Realm saiu exclusivamente para o Super NES bem quando os consoles 32-bit já dominavam as prateleiras, tornando seus cartuchos originais relativamente incomuns hoje em dia.",
+  "x_to_y": [
+    {
+      "game": "Turrican",
+      "reason_en": "Shares armored sci-fi exploration, multi-directional firepower, and tough mechanical stages.",
+      "reason_pt": "Compartilha a armadura futurista, o poder de fogo multidirecional e fases mecânicas desafiadoras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Metroid",
+      "reason_en": "For players seeking deeper, smoother sci-fi armor action and exploration on SNES.",
+      "reason_pt": "Para quem busca ação e exploração sci-fi com armadura ainda mais profunda e fluida no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Realm",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

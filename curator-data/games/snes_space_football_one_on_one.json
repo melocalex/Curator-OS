@@ -1,0 +1,36 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Sports",
+  "hook_en": "Strap into hovering exo-suits for zero-gravity, one-on-one futuristic goal battles across neon-lit arenas.",
+  "hook_pt": "Vista trajes propulsores para duelos futuristas um contra um em arenas espaciais de gravidade reduzida.",
+  "id": "snes_space_football_one_on_one",
+  "player_en": "Collectors know it as an oddball early SNES sports experiment—clunky by modern standards, yet intriguing for its Mode 7 pseudo-3D field and jetpack-tackle mechanics.",
+  "player_pt": "Colecionadores o conhecem como um experimento esportivo excêntrico do início do SNES — travado para padrões atuais, mas curioso pelo campo em Mode 7 e pelas trombadas com jetpack.",
+  "pub": "Triffix",
+  "reception_en": "Critics at the time gave it lukewarm-to-poor marks, noting that its Mode 7 perspective and sluggish physics made tracking the ball frustrating despite the novel sci-fi premise.",
+  "reception_pt": "A crítica da época recebeu o jogo de forma morna a negativa, apontando que a perspectiva em Mode 7 e a física lenta tornavam difícil acompanhar a bola apesar da premissa futurista diferente.",
+  "sources": "Libretro DB · Wikipedia (Space Football: One on One)",
+  "story_en": "Developed by British studio Bits Studios and published by Triffix in 1992, Space Football: One on One (Super Linear Ball in Japan) pits two armored futuristic athletes against each other in an orbital stadium. Using Mode 7 rotation to simulate a sweeping 3D pitch, players dash, bump opponents, and launch a high-speed energy ball toward the rival's goal. Despite its title, the sport plays closer to futuristic air hockey or rugby than traditional association football.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Bits Studios e publicado pela Triffix em 1992, Space Football: One on One (Super Linear Ball no Japão) coloca dois atletas futuristas frente a frente em um estádio orbital. Usando rotação em Mode 7 para simular um campo 3D amplo, os jogadores aceleram, trombam no adversário e disparam uma esfera de energia rumo ao gol. Apesar do nome, a partida lembra mais um hóquei espacial ou rúgbi futurista do que futebol tradicional.",
+  "trivia_en": "Despite its American football-inspired Western title and hockey-like gameplay, the Japanese release was called Super Linear Ball and starred stylized anime-inspired pilots on the box art.",
+  "trivia_pt": "Apesar do título ocidental remeter ao futebol americano e da jogabilidade lembrar hóquei, a edição japonesa se chamava Super Linear Ball e trazia pilotos em estilo anime na capa.",
+  "x_to_y": [
+    {
+      "game": "HyperZone",
+      "reason_en": "Another early SNES showcase of Mode 7 perspective with futuristic arcade energy.",
+      "reason_pt": "Outro título do início do SNES que explora a perspectiva em Mode 7 com energia arcade futurista.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Speedball 2: Brutal Deluxe",
+      "reason_en": "A far sharper take on brutal futuristic arena sports from the 16-bit era.",
+      "reason_pt": "Uma abordagem muito mais refinada dos esportes futuristas de arena da era 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Space Football - One on One",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

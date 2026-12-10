@@ -1,0 +1,36 @@
+{
+  "dev": "SystemSoft / Renovation Products",
+  "genre": "Strategy",
+  "hook_en": "Summon dragons, golems, and angels on hex battlefields to crush rival warlocks in turn-based combat!",
+  "hook_pt": "Invoque dragões, golens e anjos em campos hexagonais para derrotar feiticeiros rivais em combates por turnos!",
+  "id": "sega_master_of_monsters",
+  "player_en": "Turn-based fans revere its deep monster-evolution trees, tower-capture tactics, and brooding 16-bit synth score.",
+  "player_pt": "Fãs de estratégia por turnos reverenciam suas árvores de evolução de monstros, conquista de torres e trilha sombria em 16 bits.",
+  "pub": "SystemSoft / Renovation Products",
+  "reception_en": "Praised by strategy enthusiasts for offering deep, patient hex-based warfare on the Genesis, earning a loyal cult following that sparked sequels on Saturn and PlayStation.",
+  "reception_pt": "Elogiado pelos entusiastas de estratégia por oferecer guerras hexagonais profundas no Mega Drive, conquistando uma base fiel que rendeu continuações no Saturn e no PlayStation.",
+  "sources": "Libretro DB · Wikipedia (Master of Monsters) · Wikipedia PT",
+  "story_en": "Originally developed by SystemSoft for Japanese home computers and brought to the Sega Genesis by Renovation Products, Master of Monsters pits four rival summoners against one another on sprawling hex grids. Capturing magic towers grants mana to summon mythical creatures that gain experience and evolve into mightier beasts as you hunt down the enemy wizard.",
+  "story_pt": "Criado originalmente pela SystemSoft para computadores japoneses e trazido ao Mega Drive pela Renovation Products, Master of Monsters coloca quatro invocadores em disputa sobre mapas hexagonais. Dominar torres mágicas gera mana para conjurar criaturas mitológicas que sobem de nível e evoluem até derrotar o feiticeiro adversário.",
+  "trivia_en": "Though overshadowed in Japan by SystemSoft's military series Daisenryaku, its North American Genesis release built such a dedicated following that sequels arrived on Saturn and PlayStation.",
+  "trivia_pt": "Embora menos famoso no Japão que Daisenryaku, da mesma produtora, o sucesso cult no Mega Drive garantiu sequências posteriores no Sega Saturn e no PlayStation.",
+  "x_to_y": [
+    {
+      "game": "King's Bounty - The Conqueror's Quest",
+      "reason_en": "Another flagship 16-bit Genesis strategy gem centered on commanding mythical fantasy armies.",
+      "reason_pt": "Outra joia da estratégia em 16 bits no Mega Drive focada em comandar exércitos fantásticos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Warsong",
+      "reason_en": "Renovation's beloved Genesis tactical RPG series blending fantasy armies with heroic commanders.",
+      "reason_pt": "O aclamado RPG tático da Renovation no Mega Drive que combina exércitos e comandantes heroicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Master of Monsters",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

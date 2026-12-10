@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Entertainment",
+  "genre": "Beat'em Up",
+  "hook_en": "Step into Gotham's neon shadows as Batman or Robin with digitized sprites and a utility belt full of gadgets.",
+  "hook_pt": "Entre nas sombras neon de Gotham como Batman ou Robin com sprites digitalizados e um cinto repleto de apetrechos.",
+  "id": "gg_batman_forever",
+  "player_en": "Retro players often revisit it out of curiosity for its Mortal Kombat-style digitized visuals, though many wrestle with its stiff grappling-hook controls and cryptic room exits.",
+  "player_pt": "Jogadores retrô costumam revisitá-lo pela curiosidade dos visuais digitalizados no estilo Mortal Kombat, embora sofram com o gancho travado e saídas de sala confusas.",
+  "pub": "Acclaim",
+  "reception_en": "Met with lukewarm-to-mixed reviews at launch; while digitized character graphics looked novel on an 8-bit handheld, sluggish combat and awkward button combinations drew heavy criticism.",
+  "reception_pt": "Recebido com críticas mornas no lançamento; embora os personagens digitalizados chamassem atenção num portátil 8-bit, o combate travado e comandos pouco intuitivos renderam muitas críticas.",
+  "sources": "Libretro DB · Wikipedia (Batman Forever (video game))",
+  "story_en": "Released in 1995 by Acclaim and developed by Probe Entertainment, Batman Forever adapts Joel Schumacher's theatrical blockbuster using the same digitized-actor aesthetic Probe helped popularize with Mortal Kombat. Players fight through Arkham Asylum, subway tunnels, and Two-Face's hideouts, chaining kicks and deploying Batarangs, smoke pellets, and the Bat-grappling hook. The Game Gear edition compresses the sprawling 16-bit brawler into portable stages while preserving its moody palette and gadget-selection menus.",
+  "story_pt": "Lançado em 1995 pela Acclaim e desenvolvido pela Probe Entertainment, Batman Forever adapta o filme de Joel Schumacher usando a estética de atores digitalizados popularizada pela própria Probe em Mortal Kombat. O jogador enfrenta capangas pelo Asilo Arkham, túneis de metrô e esconderijos do Duas-Caras usando chutes, batrangues, bombas de fumaça e o gancho. A edição de Game Gear condensa a aventura 16-bit em fases portáteis mantendo o clima sombrio e o arsenal de equipamentos.",
+  "trivia_en": "Despite sharing a title and release window, Acclaim's console and handheld Batman Forever games are completely separate projects from the beat-'em-up coin-op Batman Forever: The Arcade Game.",
+  "trivia_pt": "Apesar de dividirem o título e o ano de lançamento, as versões de console e portátil da Acclaim não têm relação direta com o fliperama Batman Forever: The Arcade Game.",
+  "x_to_y": [
+    {
+      "game": "Batman Returns (Game Gear)",
+      "reason_en": "A tighter, more traditional 8-bit Sega Batman action-platformer on the same handheld.",
+      "reason_pt": "Um jogo de ação e plataforma 8-bit do Batman bem mais enxuto e preciso no mesmo portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Mortal Kombat (Game Gear)",
+      "reason_en": "Shares Probe Software's digitized-sprite fighting engine squeezed onto the Game Gear.",
+      "reason_pt": "Compartilha o estilo de sprites digitalizados da Probe Software adaptado ao Game Gear.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Batman Forever",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

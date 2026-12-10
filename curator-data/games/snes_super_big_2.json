@@ -1,0 +1,36 @@
+{
+  "dev": "Unlicensed",
+  "genre": "Card / Adult",
+  "hook_en": "An unlicensed Asian 16-bit adaptation of Big Two, bringing Hong Kong's fast-paced shedding card game to unofficial Super Famicom cartridges.",
+  "hook_pt": "Uma adaptação asiática não licenciada de Big Two que leva o popular jogo de cartas cantonês a cartuchos não oficiais do Super Famicom.",
+  "id": "snes_super_big_2",
+  "player_en": "Preservationists and import curiosities collectors study it as a slice of 1990s Taiwanese and Hong Kong unlicensed SNES software history.",
+  "player_pt": "Preservacionistas e colecionadores de curiosidades estudam o cartucho como um retrato da produção não licenciada de jogos de SNES em Taiwan e Hong Kong nos anos 90.",
+  "pub": "Unlicensed",
+  "reception_en": "Never distributed through official retail channels or reviewed by mainstream Western press, it survives mainly in preservation archives.",
+  "reception_pt": "Sem distribuição oficial nem cobertura da imprensa especializada ocidental, o título sobrevive principalmente em acervos de preservação digital.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Super Big 2 is an unlicensed Super NES/Super Famicom title translating the wildly popular East Asian card game Big Two (Choh Dai Di) into 16-bit digital form. Built outside Nintendo's official publishing pipeline, such Asian aftermarket carts targeted local parlors and adult-themed card fans with digitized graphics and straightforward AI opponents.",
+  "story_pt": "Super Big 2 é um título não licenciado de Super NES/Super Famicom que adapta o popular jogo de cartas asiático Big Two (Choh Dai Di) para os 16 bits. Produzido fora do circuito oficial da Nintendo, esse tipo de cartucho mirava o público local de jogos de cartas e trazia oponentes controlados pela máquina com apelo adulto característico de lançamentos alternativos da época.",
+  "trivia_en": "In Big Two, the 2 of Spades is traditionally the highest single card in the deck, inverting standard Western poker rankings.",
+  "trivia_pt": "No jogo tradicional de Big Two, o 2 de Espadas costuma ser a carta individual mais forte do baralho, invertendo a hierarquia comum do pôquer ocidental.",
+  "x_to_y": [
+    {
+      "game": "Super Caesars Palace",
+      "reason_en": "An officially licensed 16-bit card and casino package featuring poker and blackjack tables.",
+      "reason_pt": "Uma coletânea oficial de cassino em 16 bits com mesas de pôquer e blackjack.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Solitaire",
+      "reason_en": "Another SNES card-table compilation built for solo strategy sessions.",
+      "reason_pt": "Outra coletânea de cartas no SNES voltada para partidas estratégicas solo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Super Big 2",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

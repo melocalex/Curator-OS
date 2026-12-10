@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "Trade clean asphalt for gravel, mud, and snow in the second chapter of this translated GBA racing line.",
+  "hook_pt": "Troque o asfalto limpo por cascalho, lama e neve no segundo capítulo desta linha traduzida de corrida no GBA.",
+  "id": "gba_gta_career_concept_racing_2",
+  "player_en": "Handheld racing fans value the rally-focused track variety and responsive slide controls typical of the MTO rally lineage.",
+  "player_pt": "Fãs de corrida portátil valorizam a variedade de pistas de rali e os controles ágeis de derrapagem típicos da linhagem de rali da MTO.",
+  "pub": "Unknown",
+  "reception_en": "Without official release credits under this translated catalog listing, no standalone critical reception is documented.",
+  "reception_pt": "Sem créditos oficiais sob esta listagem traduzida de catálogo, não há registro próprio de recepção crítica.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "GTA Career Concept Racing 2 represents the second entry in the translated \"Advance GTA\" catalog group, mirroring GT Advance 2: Rally Racing. Drivers adapt their setups to loose surfaces across global stages where drifting through hairpins is key to beating the clock. Official developer, publisher, and year metadata are unrecorded here.",
+  "story_pt": "GTA Career Concept Racing 2 representa a segunda entrada do grupo de catálogo traduzido de \"Advance GTA\", espelhando GT Advance 2: Rally Racing. Os pilotos adaptam o carro a pisos soltos em etapas globais onde deslizar nas curvas fechadas é essencial para bater o relógio. Metadados oficiais de estúdio, publicadora e ano não constam aqui.",
+  "trivia_en": "Translated ROM sets often grouped the entire GT Advance trilogy under a single unified \"Career Concept Racing 1–3\" prefix for easier alphabetical browsing.",
+  "trivia_pt": "Pacotes traduzidos de ROMs costumavam agrupar toda a trilogia GT Advance sob o prefixo unificado \"Career Concept Racing 1–3\" para facilitar a busca alfabética.",
+  "x_to_y": [
+    {
+      "game": "gba_gt_advance_2_rally_racing",
+      "reason_en": "The official Western rally release reflected by this catalog entry.",
+      "reason_pt": "O lançamento ocidental oficial de rali refletido por esta entrada.",
+      "type": "series"
+    },
+    {
+      "game": "gba_gta_career_concept_racing_3",
+      "reason_en": "Brings the catalog trilogy back to pro circuit drifting and street machines.",
+      "reason_pt": "Traz a trilogia de volta aos circuitos profissionais de drift e carros preparados.",
+      "type": "series"
+    }
+  ],
+  "year": "Unknown",
+  "title": "GTA Career Concept Racing 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

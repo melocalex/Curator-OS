@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Platformer",
+  "hook_en": "Soar on stolen balloons and rescue kidnapped kiwi chicks as Tiki the brave little bird!",
+  "hook_pt": "Voe em balões roubados e resgate filhotes de kiwi sequestrados na pele do corajoso passarinho Tiki!",
+  "id": "sega_the_newzealand_story",
+  "player_en": "Arcade-platform fans love its labyrinthine maps, hidden warp shortcuts, and charmingly tough one-hit danger.",
+  "player_pt": "Fãs de plataforma arcade curtem seus mapas labirínticos, atalhos secretos e o desafio charmoso em que um toque pode ser fatal.",
+  "pub": "Taito",
+  "reception_en": "Praised for capturing the cute visual spirit and tense maze-platforming loop of Taito's 1988 arcade favorite on Sega's 16-bit hardware.",
+  "reception_pt": "Elogiado por preservar o visual adorável e o ritmo tenso de plataforma e exploração do fliperama de 1988 da Taito no console de 16 bits da Sega.",
+  "sources": "Wikipedia (The NewZealand Story)",
+  "story_en": "Inspired by a Taito programmer's vacation in New Zealand, this 1988 arcade darling arrived on the Japanese Mega Drive in 1990. Players guide Tiki, an arrow-shooting kiwi bird, across sprawling maze stages—riding hot-air balloons, dodging spikes, and sneaking through hidden warps—to rescue his girlfriend and chicks from a giant blue leopard seal.",
+  "story_pt": "Inspirado nas férias de um programador da Taito pela Nova Zelândia, este clássico dos fliperamas de 1988 ganhou versão para o Mega Drive japonês em 1990. Você controla Tiki, um passarinho kiwi armado com arco e flecha que pilota balões e explora fases labirínticas para salvar sua namorada e os filhotes de uma foca-leopardo gigante.",
+  "trivia_en": "Although the Mega Drive port stayed exclusive to Japan, its stages were rearranged slightly from the arcade version, giving veterans fresh surprises.",
+  "trivia_pt": "Embora o cartucho de Mega Drive tenha ficado exclusivo do Japão, suas fases trazem arranjos diferentes do fliperama original, surpreendendo veteranos.",
+  "x_to_y": [
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "Taito's quintessential cute arcade classic sharing playful secrets, warp tricks, and bubbly charm.",
+      "reason_pt": "Outro clássico adorável da Taito nos fliperamas repleto de segredos, atalhos e charme irresistível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rainbow Islands",
+      "reason_en": "Fellow Taito arcade-to-Mega Drive gem blending cute heroes with vertical exploration and secrets.",
+      "reason_pt": "Outra joia da Taito convertida para o Mega Drive que une heróis simpáticos, exploração vertical e segredos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "The NewZealand Story",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

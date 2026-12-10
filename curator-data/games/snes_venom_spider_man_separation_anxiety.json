@@ -1,0 +1,43 @@
+{
+  "dev": "Software Creations",
+  "genre": "Beat'em Up",
+  "hook_en": "Team up as Spider-Man and Venom in two-player co-op to smash five ruthless symbiote offspring across comic-book streets.",
+  "hook_pt": "Junte Homem-Aranha e Venom em modo cooperativo para dois jogadores contra cinco simbiontes impiedosos pelas ruas dos quadrinhos.",
+  "id": "snes_venom_spider_man_separation_anxiety",
+  "player_en": "Co-op brawler fans welcome the addition of two-player simultaneous play missing from Maximum Carnage, though many feel its level design lacks the first game's polish.",
+  "player_pt": "Fãs de briga de rua comemoram o modo cooperativo para dois jogadores que faltou em Maximum Carnage, embora muitos achem o ritmo menos polido que o do antecessor.",
+  "pub": "Acclaim",
+  "reception_en": "Contemporary reviews gave Separation Anxiety mixed marks, appreciating the comic-book action and co-op mode while noting repetitive enemies and drab stages.",
+  "reception_pt": "As análises da época deram notas mistas a Separation Anxiety, elogiando a ação inspirada nas HQs e o modo cooperativo, mas criticando inimigos repetitivos e cenários sem brilho.",
+  "release_date": "1995",
+  "sources": "Libretro DB",
+  "story_en": "Serving as a 1995 follow-up to Maximum Carnage, Software Creations and Acclaim's Venom/Spider-Man: Separation Anxiety adapts the Marvel storyline where Venom's forced offspring hunt down their creators. Players can team up simultaneously as Spider-Man and Venom, swinging, webbing, and unleashing symbiote tendrils against armored Jury guards and the five Life Foundation symbiotes—Scream, Lasher, Phage, Agony, and Riot. Guest assists from Captain America, Daredevil, Ghost Rider, and Hawkeye help turn the tide in crowded brawls.",
+  "story_pt": "Sequência de 1995 para Maximum Carnage, Venom/Spider-Man: Separation Anxiety, da Software Creations e Acclaim, adapta a saga dos quadrinhos em que cinco crias forçadas de Venom saem à caça. É possível jogar em dupla simultânea com Homem-Aranha e Venom, usando teias e tentáculos simbiontes contra os guardas da Jury e os cinco simbiontes da Fundação Vida: Scream, Lasher, Phage, Agony e Riot. Participações especiais de Capitão América, Demolidor, Motoqueiro Fantasma e Gavião Arqueiro ajudam nos momentos críticos.",
+  "trivia_en": "Unlike Maximum Carnage's signature bright red cartridge shell, Separation Anxiety shipped on a standard gray SNES cartridge—and finally added the two-player co-op fans had begged for.",
+  "trivia_pt": "Ao contrário do icônico cartucho vermelho de Maximum Carnage, Separation Anxiety veio em cartucho cinza tradicional — mas enfim trouxe o modo cooperativo para dois jogadores tão pedido pelos fãs.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man and Venom: Maximum Carnage",
+      "reason_en": "The beloved comic-styled predecessor featuring Green Jelly's soundtrack and sharper boss fights.",
+      "reason_pt": "O antecessor inspirado nos quadrinhos, com trilha marcante e chefes mais memoráveis.",
+      "type": "series"
+    },
+    {
+      "game": "X-Men: Mutant Apocalypse",
+      "reason_en": "Capcom's standout SNES Marvel action brawler with crisp animations and distinct hero move sets.",
+      "reason_pt": "O excelente jogo de ação da Capcom com os X-Men no SNES, cheio de golpes únicos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Final Fight 3",
+      "reason_en": "Polished late-era SNES two-player co-op beat-'em-up with branching streets and special moves.",
+      "reason_pt": "Beat 'em up cooperativo refinado do fim da era SNES com rotas alternativas e golpes especiais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Venom - Spider-Man - Separation Anxiety",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

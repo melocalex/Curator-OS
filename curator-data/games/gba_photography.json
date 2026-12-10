@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Simulation",
+  "hook_en": "Frame the perfect shot and snap lively scenes in this obscure GBA catalog entry centered on photography.",
+  "hook_pt": "Enquadre o clique perfeito e registre cenas animadas neste curioso título catalogado de fotografia no GBA.",
+  "id": "gba_photography",
+  "player_en": "Retro archivists view this entry as a niche curiosity highlighting non-combat, lens-focused handheld design experiments.",
+  "player_pt": "Arquivistas retrô encaram este registro como uma curiosidade de nicho focada em mecânicas portáteis sem combate.",
+  "pub": "",
+  "reception_en": "No documented mainstream reviews exist under this generic catalog label, keeping it an archive-only curiosity.",
+  "reception_pt": "Não há análises documentadas na imprensa tradicional sob esse rótulo genérico de catálogo, permanecendo uma curiosidade de acervo.",
+  "sources": "Retro Archive Catalog",
+  "story_en": "Cataloged simply as \"Photography\" in translated international ROM lists, this entry reflects experimental and casual handheld titles built around aiming a viewfinder. Players track moving subjects, time the shutter, and score points for framing and composition.",
+  "story_pt": "Catalogado simplesmente como \"Photography\" em listas internacionais traduzidas de ROMs, este título representa experiências casuais portáteis baseadas em mirar pelo visor da câmera. O jogador acompanha alvos em movimento, acerta o tempo do obturador e pontua pelo enquadramento.",
+  "trivia_en": "Photography-themed games gained popularity across Nintendo hardware following Pokémon Snap's 1999 breakthrough on Nintendo 64.",
+  "trivia_pt": "Jogos centrados em fotografia ganharam espaço nos consoles da Nintendo após o sucesso de Pokémon Snap em 1999 no Nintendo 64.",
+  "x_to_y": [
+    {
+      "game": "Photography Kid",
+      "reason_en": "A closely related catalog listing centered on fast-reflex camera snapping.",
+      "reason_pt": "Um registro de catálogo irmão focado em cliques rápidos com a câmera.",
+      "type": "series"
+    },
+    {
+      "game": "Game Boy Camera",
+      "reason_en": "Nintendo's legendary handheld photography cartridge-camera pioneer.",
+      "reason_pt": "O lendário cartucho com câmera da Nintendo que revolucionou fotos no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Photography",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

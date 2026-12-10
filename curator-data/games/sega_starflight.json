@@ -1,0 +1,36 @@
+{
+  "dev": "BlueSky Software",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Chart an uncharted galaxy, mine mineral-rich worlds, and uncover why a deadly flare threatens to incinerate Earth's colonies.",
+  "hook_pt": "Mapeie uma galáxia inexplorada, minere planetas ricos e descubra por que uma estrela ameaça incinerar as colônias humanas.",
+  "id": "sega_starflight",
+  "player_en": "Devoted fans celebrate its astonishing freedom, tense alien encounters, and the seamless console overhaul crafted by BlueSky Software.",
+  "player_pt": "Fãs dedicados celebram a liberdade impressionante, os encontros tensos com alienígenas e a excelente adaptação feita pela BlueSky Software.",
+  "pub": "Binary Systems",
+  "reception_en": "Critics praised the 1991 Genesis port as a triumph of open-ended design, bringing one of PC gaming's landmark sci-fi RPGs comfortably to a gamepad.",
+  "reception_pt": "A crítica elogiou a versão de Mega Drive de 1991 como um triunfo de design aberto, trazendo um dos grandes RPGs espaciais do PC com conforto ao controle.",
+  "sources": "Libretro DB · Wikipedia (Starflight) · Wikipedia PT",
+  "story_en": "Originally created by Binary Systems and published by Electronic Arts for IBM PCs in 1986, Starflight received a thoroughly rebuilt Sega Genesis version by BlueSky Software in 1991. Set in the year 4620, you recruit and train an alien-and-human crew, customize a starship, and roam hundreds of star systems. Balancing resource mining, diplomatic hails, and tactical space battles, it offered unprecedented sandbox scale on a 16-bit cartridge.",
+  "story_pt": "Criado originalmente pela Binary Systems e publicado pela Electronic Arts para PC em 1986, Starflight ganhou uma versão totalmente refeita para Mega Drive pela BlueSky Software em 1991. Ambientado no ano 4620, você recruta e treina uma tripulação mista, equipa sua nave e explora centenas de sistemas estelares. Equilibrando mineração, contatos diplomáticos e batalhas espaciais, o jogo entregou uma escala aberta inédita em cartucho de 16 bits.",
+  "trivia_en": "BlueSky Software completely redrew the graphics and streamlined the interface for the Genesis, making it one of the most ambitious console ports of a 1980s computer RPG.",
+  "trivia_pt": "A BlueSky Software redesenhou todos os gráficos e simplificou a interface para o Mega Drive, tornando-o uma das adaptações mais ambiciosas de um RPG de computador dos anos 80.",
+  "x_to_y": [
+    {
+      "game": "Star Control",
+      "reason_en": "Shares cosmic exploration roots and vibrant alien faction personality on the Sega Genesis.",
+      "reason_pt": "Compartilha o espírito de exploração cósmica e facções alienígenas cheias de personalidade no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Buck Rogers: Countdown to Doomsday",
+      "reason_en": "Another rich 16-bit sci-fi RPG on Genesis focused on crew management and interstellar survival.",
+      "reason_pt": "Outro RPG sci-fi denso no Mega Drive focado em gerenciamento de equipe e sobrevivência interplanetária.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Starflight",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Lankhor",
+  "genre": "Racing",
+  "hook_en": "Lean hard into hairpins on licensed green superbikes at blinding speeds across 14 global circuits in Lankhor's 16-bit racer.",
+  "hook_pt": "Deite nas curvas fechadas com superbikes verdes licenciadas em velocidade alucinante por 14 circuitos globais neste clássico da Lankhor.",
+  "id": "sega_kawasaki_superbike_challenge",
+  "player_en": "Retro racing fans praise its exhilarating sense of speed, lean-angle cornering feel, and responsive split-screen multiplayer.",
+  "player_pt": "Fãs de corrida retrô elogiam a sensação empolgante de velocidade, a inclinação nas curvas e o modo competitivo em tela dividida.",
+  "pub": "Domark",
+  "reception_en": "Well received in 1994 for adapting Domark and Lankhor's slick F1 scaling engine into one of the fastest motorcycle racers on the Mega Drive.",
+  "reception_pt": "Bem recebido em 1994 por adaptar o veloz motor gráfico da parceria Domark e Lankhor em uma das corridas de moto mais rápidas do Mega Drive.",
+  "sources": "Libretro DB · Wikipedia (Kawasaki Superbike Challenge)",
+  "story_en": "Developed by French studio Lankhor and published by Domark in 1994, Kawasaki Superbike Challenge builds directly on the high-speed engine behind their earlier F1 hit. Licensed by Kawasaki, players race official factory team bikes across 14 fictionalized international tracks—complete with Suzuka-style sweepers, championship standings, and two-player split-screen action.",
+  "story_pt": "Desenvolvido pelo estúdio francês Lankhor e publicado pela Domark em 1994, Kawasaki Superbike Challenge aproveita diretamente o motor de alta velocidade do sucesso anterior F1. Com licença oficial da Kawasaki, o jogador pilota motos de fábrica por 14 circuitos internacionais inspirados em pistas reais, com direito a campeonato completo e tela dividida para dois jogadores.",
+  "trivia_en": "On the Sega Genesis/Mega Drive, Kawasaki Superbike Challenge uses clever sprite-scaling and horizon-tilting tricks descended from Lankhor's Amiga racing classic Vroom.",
+  "trivia_pt": "No Mega Drive, Kawasaki Superbike Challenge utiliza truques ágeis de escala de sprites e inclinação de horizonte herdados de Vroom, clássico da Lankhor no Amiga.",
+  "x_to_y": [
+    {
+      "game": "Super Hang-On",
+      "reason_en": "Sega's legendary arcade-to-Mega Drive superbike speed benchmark.",
+      "reason_pt": "A lendária referência de corrida de moto dos arcades da Sega no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F1 - World Championship Edition",
+      "reason_en": "Shares the same high-velocity Domark racing engine on Mega Drive.",
+      "reason_pt": "Compartilha o mesmo motor de corrida de altíssima velocidade da Domark no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Kawasaki Superbike Challenge",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

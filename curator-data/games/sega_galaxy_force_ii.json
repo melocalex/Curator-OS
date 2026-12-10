@@ -1,0 +1,36 @@
+{
+  "dev": "AM R&D Dept. #2 / CRI",
+  "genre": "Shooter",
+  "hook_en": "Swoop through blazing asteroid fields and crystal tunnels in Sega's 16-bit home port of its rotating arcade cockpit shooter.",
+  "hook_pt": "Mergulhe em campos de asteroides flamejantes e túneis de cristal na versão caseira de 16 bits do clássico arcade giratório da Sega.",
+  "id": "sega_galaxy_force_ii",
+  "player_en": "Arcade nostalgic fans respect the ambitious attempt to capture the Super Scaler spectacle on a stock Mega Drive cart, especially its punchy synth soundtrack.",
+  "player_pt": "Nostálgicos dos arcades respeitam a tentativa ambiciosa de recriar o espetáculo Super Scaler no cartucho do Mega Drive, destacando a trilha sonora vibrante.",
+  "pub": "Sega",
+  "reception_en": "Received mixed reviews in 1991—critics praised the fast action and fidelity to the arcade stages, while noting choppy scaling compared to the arcade powerhouse.",
+  "reception_pt": "Recebeu críticas mistas em 1991: elogios pela ação rápida e fidelidade às fases do arcade, mas ressalvas quanto à escala quadriculada em comparação à placa original.",
+  "sources": "Libretro DB · Wikipedia (Galaxy Force)",
+  "story_en": "Sega's 1988 arcade rail shooter Galaxy Force II—famous for its 360-degree motorized R360/deluxe hydraulic cabinets—was ported to the Mega Drive in 1991 (handled with CRI). Players pilot the TRY-Z starfighter across five volcanic, oceanic, and fortress planets, firing lasers and lock-on missiles to stop the Fourth Empire while watching fuel reserves.",
+  "story_pt": "O rail shooter Galaxy Force II de 1988 — famoso nos arcades pelos gabinetes hidráulicos giratórios — chegou ao Mega Drive em 1991 com apoio da CRI. O jogador pilota a nave TRY-Z por cinco planetas vulcânicos, oceânicos e fortificados, disparando lasers e mísseis teleguiados contra o Quarto Império enquanto vigia o combustível.",
+  "trivia_en": "In arcades, the deluxe Galaxy Force II cabinet tilted and rotated dynamically with the player's flight stick—making it one of Sega's most extravagant taikan (\"body-sensation\") machines.",
+  "trivia_pt": "Nos fliperamas, o gabinete deluxe de Galaxy Force II inclinava e girava conforme o manche do jogador, tornando-o uma das máquinas \"taikan\" mais extravagantes da Sega.",
+  "x_to_y": [
+    {
+      "game": "After Burner II",
+      "reason_en": "Sega's iconic companion Super Scaler arcade shooter on the Mega Drive.",
+      "reason_pt": "O clássico companheiro de arcade Super Scaler da Sega convertido para o Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Harrier II",
+      "reason_en": "Mega Drive launch-era rail shooter sharing Sega's pseudo-3D arcade DNA.",
+      "reason_pt": "Rail shooter do início do Mega Drive que compartilha o DNA arcade pseudo-3D da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Galaxy Force II",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

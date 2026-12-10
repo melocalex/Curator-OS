@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "A mysterious single-word GBA catalog entry preserved from machine-translated retro ROM archives.",
+  "hook_pt": "Um misterioso registro de uma palavra no catálogo do GBA, preservado de acervos de ROMs traduzidos automaticamente.",
+  "id": "gba_retreat",
+  "player_en": "Preservationists track entries like \"retreat\" mainly to deduplicate multi-region and machine-translated ROM sets rather than for dedicated gameplay sessions.",
+  "player_pt": "Preservacionistas acompanham registros como \"retreat\" principalmente para identificar duplicatas em pacotes de ROMs traduzidos automaticamente.",
+  "pub": "Unknown",
+  "reception_en": "No critical reception is documented for this unverified catalog label, which lacks confirmed developer or commercial release data.",
+  "reception_pt": "Não há recepção crítica documentada para este rótulo não verificado, que não possui dados confirmados de estúdio ou lançamento comercial.",
+  "sources": "Catalog Metadata",
+  "story_en": "\"retreat\" is an obscure Game Boy Advance catalog entry resulting from an automated translation of a non-English ROM filename. Because no developer, publisher, or release year is attached to this label, it remains an unattributed archival placeholder in broad handheld collections.",
+  "story_pt": "\"retreat\" é um registro obscuro de Game Boy Advance originado da tradução automática de um título em outro idioma. Como não possui desenvolvedora, publicadora nem ano confirmados, figura nos acervos apenas como uma entrada arquivística sem atribuição oficial.",
+  "trivia_en": "Early 2000s Chinese GBA ROM compilations routinely ran short titles through literal word-for-word translators, leaving single English verbs or nouns behind.",
+  "trivia_pt": "Coletâneas chinesas de ROMs de GBA do início dos anos 2000 costumavam usar tradutores literais palavra por palavra, gerando títulos curtos e enigmáticos em inglês.",
+  "x_to_y": [
+    {
+      "game": "Advance Wars",
+      "reason_en": "A celebrated GBA tactics classic where tactical retreats and positioning decide every battle.",
+      "reason_pt": "Clássico tático do GBA onde recuos estratégicos e posicionamento decidem cada batalha.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tactics Ogre: The Knight of Lodis",
+      "reason_en": "Deep portable strategy RPG packed with branching campaigns and battlefield maneuvers.",
+      "reason_pt": "RPG tático profundo no portátil com campanhas ramificadas e manobras militares.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "retreat",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

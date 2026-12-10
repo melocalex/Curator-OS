@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "RPG",
+  "hook_en": "Catch, train, and battle fantastical creatures in this mysterious translated GBA monster-collecting entry.",
+  "hook_pt": "Capture, treine e enfrente criaturas fantásticas neste misterioso título de coleção de monstros catalogado para o GBA.",
+  "id": "gba_monster_elf",
+  "player_en": "Collectors stumble across \"Monster elf\" when exploring translated Asian GBA RPG lists inspired by the monster-taming boom.",
+  "player_pt": "Colecionadores esbarram em \"Monster elf\" ao explorar listas asiáticas traduzidas de RPGs do GBA inspirados pela febre de captura de monstros.",
+  "pub": "Unknown",
+  "reception_en": "No verified contemporary critical coverage exists for this literal translated catalog title.",
+  "reception_pt": "Não há cobertura crítica contemporânea verificada para este título de catálogo traduzido literalmente.",
+  "sources": "Curator OS Catalog (unverified translated title variant)",
+  "story_en": "Appearing as \"Monster elf\" in legacy databases, this entry reflects a literal Chinese-to-English translation of a monster-raising or creature-battling GBA RPG. Following Pokémon's massive success on Game Boy, the GBA saw dozens of Japanese monster-taming RPGs—such as DemiKids, Telefang, and Dokapon: Monster Hunter—often given generic \"Monster Elf\" labels in unofficial catalogs. Exact developer and release credits for this string remain unverified.",
+  "story_pt": "Listada como \"Monster elf\" em bancos de dados antigos, esta entrada reflete uma tradução literal do chinês para o inglês de algum RPG de captura e criação de monstros do GBA. Após o fenômeno Pokémon no Game Boy, o GBA recebeu dezenas de títulos japoneses de monstros — como DemiKids, Telefang e Dokapon: Monster Hunter — que frequentemente ganhavam rótulos genéricos em catálogos não oficiais. Os créditos exatos de estúdio e ano permanecem sem confirmação.",
+  "trivia_en": "In Chinese, \"精灵\" (Jīnglíng) is widely used for pocket monsters and magical creatures, frequently translating into English as \"Elf.\"",
+  "trivia_pt": "Em chinês, o termo \"精灵\" (Jīnglíng) é usado com frequência para monstrinhos de bolso e criaturas mágicas, sendo traduzido automaticamente para o inglês como \"Elf\".",
+  "x_to_y": [
+    {
+      "game": "Shin Megami Tensei: Devil Children / DemiKids",
+      "reason_en": "A full-fledged GBA monster-taming RPG with dark-fantasy flair and fusion mechanics.",
+      "reason_pt": "Um RPG completo de captura de monstros no GBA com clima sombrio e sistema de fusão.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pokémon FireRed / LeafGreen",
+      "reason_en": "The genre-defining GBA creature-collecting adventure that inspired countless contemporaries.",
+      "reason_pt": "A aventura definitiva de captura de criaturas no GBA que inspirou incontáveis contemporâneos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Monster elf",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

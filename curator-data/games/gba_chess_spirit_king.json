@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment Japan",
+  "genre": "Board / Strategy",
+  "hook_en": "Channel ancient Go master Sai's spirit and climb pro tournaments in this Chinese-titled Hikaru no Go GBA game!",
+  "hook_pt": "Canalize o espírito do mestre Sai e suba nos torneios profissionais nesta edição de Hikaru no Go para GBA!",
+  "id": "gba_chess_spirit_king",
+  "player_en": "Anime and Go fans love how its story mode teaches real Go fundamentals while capturing the drama of Hikaru and Akira's rivalry.",
+  "player_pt": "Fãs de anime e de Go adoram como o modo história ensina fundamentos reais do jogo enquanto revive a rivalidade entre Hikaru e Akira.",
+  "pub": "Konami",
+  "reception_en": "Praised by manga readers and Go beginners alike as an engaging, accessible handheld introduction to one of the world's oldest board games.",
+  "reception_pt": "Elogiado por leitores do mangá e iniciantes de Go como uma introdução portátil envolvente e acessível a um dos tabuleiros mais antigos do mundo.",
+  "sources": "Retro ROM Catalog · Hikaru no Go (GBA)",
+  "story_en": "\"Chess Spirit King\" translates the Taiwanese/Chinese title for Hikaru no Go (Qilingwang), released on Game Boy Advance by Konami in 2001. Following middle-schooler Hikaru Shindo and ghostly Heian Go prodigy Fujiwara-no-Sai, the game pairs visual-novel story chapters with interactive Go tutorials and AI matches.",
+  "story_pt": "\"Chess Spirit King\" traduz o título chinês/taiwanês de Hikaru no Go (Qilingwang), lançado pela Konami para GBA em 2001. Acompanhando o jovem Hikaru Shindo e o espírito prodígio Fujiwara-no-Sai, o jogo combina capítulos em estilo visual novel com tutoriais interativos e partidas de Go contra a IA.",
+  "trivia_en": "In Chinese, Go is called \"Weiqi\" (\"surrounding chess\"), which is why \"Qilingwang\" (\"Go Spirit King\") translates literally into English as \"Chess Spirit King.\"",
+  "trivia_pt": "Em chinês, o Go é chamado de \"Weiqi\" (\"xadrez de cerco\"), fazendo com que \"Qilingwang\" fosse traduzido literalmente como \"Chess Spirit King\".",
+  "x_to_y": [
+    {
+      "game": "Hikaru no Go 2",
+      "reason_en": "Expands the GBA Go experience with tougher pro rivals and deeper story arcs.",
+      "reason_pt": "Expande a experiência de Go no GBA com rivais profissionais mais duros e nova trama.",
+      "type": "series"
+    },
+    {
+      "game": "Chessmaster",
+      "reason_en": "Offers the Western chess equivalent with structured lessons and AI tiers on GBA.",
+      "reason_pt": "Oferece o equivalente ocidental de xadrez no GBA com lições estruturadas e níveis de IA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Chess spirit king",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Compilation",
+  "hook_en": "Sample a rapid-fire grab bag of pick-up-and-play minigames packed onto a single GBA cartridge.",
+  "hook_pt": "Experimente uma seleção variada de minijogos rápidos e diretos reunidos em um só cartucho de GBA.",
+  "id": "gba_game_burst_collection",
+  "player_en": "Collectors view compilation carts like this as nostalgic time capsules of early-2000s portable variety packs.",
+  "player_pt": "Colecionadores encaram coletâneas assim como cápsulas do tempo nostálgicas dos pacotes variados portáteis do início dos anos 2000.",
+  "pub": "Unknown",
+  "reception_en": "Without verified release records or press coverage, it sits outside mainstream critical history as an archival compilation entry.",
+  "reception_pt": "Sem registros verificados de lançamento ou cobertura da imprensa, fica fora da história crítica tradicional como uma compilação de arquivo.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Game Burst Collection is listed as an anthology-style GBA entry grouping bite-sized arcade and puzzle challenges into one menu. Such collections thrived on handhelds, letting players hop between quick distractions on the go. Official developer, publisher, and year credits are unrecorded for this title.",
+  "story_pt": "Game Burst Collection figura como uma antologia de GBA que reúne desafios curtos de arcade e quebra-cabeça em um único menu. Coletâneas desse tipo eram populares nos portáteis por permitirem alternar entre passatempos rápidos em qualquer lugar. Créditos oficiais de estúdio, publicadora e ano não estão registrados para este título.",
+  "trivia_en": "Multi-game cartridges and mini-collections boomed during the GBA era, bridging classic 8-bit arcade loops with modern pocket convenience.",
+  "trivia_pt": "Cartuchos com vários jogos e minicoletâneas ganharam força na era GBA ao unir ciclos clássicos de 8 bits com a praticidade do portátil.",
+  "x_to_y": [
+    {
+      "game": "WarioWare, Inc.: Mega Microgame$!",
+      "reason_en": "For the pinnacle of frantic, bite-sized microgame variety on GBA.",
+      "reason_pt": "Pelo ápice da variedade frenética de microjogos rápidos no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Game & Watch Gallery 4",
+      "reason_en": "For a polished official compilation of quick handheld challenges.",
+      "reason_pt": "Por uma coletânea oficial caprichada de desafios portáteis rápidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Game burst collection",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

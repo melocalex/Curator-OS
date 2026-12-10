@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Platform / Action",
+  "hook_en": "An obscure machine-translated GBA ROM catalog title known from early handheld preservation indexes.",
+  "hook_pt": "Um curioso título de catálogo traduzido automaticamente encontrado em antigos índices de ROMs do GBA.",
+  "id": "gba_super_betty",
+  "player_en": "Archival collectors encounter \"Super betty\" primarily as a quirky translated alias while cataloging legacy GBA ROM sets.",
+  "player_pt": "Colecionadores e arquivistas encontram \"Super betty\" sobretudo como um apelido traduzido curioso ao catalogar antigos acervos de ROMs do GBA.",
+  "pub": "Unknown",
+  "reception_en": "No official reviews or commercial release records are associated with the \"Super betty\" moniker.",
+  "reception_pt": "Não existem análises oficiais ou registros comerciais publicados diretamente sob o nome \"Super betty\".",
+  "sources": "Retro catalog archival record",
+  "story_en": "\"Super betty\" appears in older, machine-translated Game Boy Advance ROM indexes where non-English or phonetic character names were rendered roughly into English. During the early 2000s, Asian release sheets and multi-cart listings routinely renamed licensed, homebrew, or Japan-only handheld software with loose approximations. Without verified studio metadata attached to the alias, it remains documented as a preservation-list artifact from the GBA era.",
+  "story_pt": "\"Super betty\" surge em antigos índices de ROMs do Game Boy Advance traduzidos automaticamente, nos quais nomes em outros idiomas ou fonéticos eram vertidos de forma livre para o inglês. No início dos anos 2000, listas asiáticas e coletâneas costumavam rebatizar jogos licenciados, homebrews ou exclusivos japoneses com adaptações imprecisas. Sem metadados oficiais confirmados vinculados a esse apelido, o registro permanece como um artefato histórico dos catálogos da era GBA.",
+  "trivia_en": "Machine translators of the 2000s frequently turned Japanese or Chinese heroine names into generic English first names like \"Betty\" or \"Mary\" on fan-compiled ROM spreadsheets.",
+  "trivia_pt": "Tradutores automáticos dos anos 2000 frequentemente convertiam nomes de heroínas japonesas ou chinesas em nomes comuns em inglês como \"Betty\" ou \"Mary\" em planilhas de ROMs.",
+  "x_to_y": [
+    {
+      "game": "Super Princess Peach",
+      "reason_en": "A colorful Nintendo handheld platformer starring a heroine in the lead role.",
+      "reason_pt": "Um clássico colorido de plataforma portátil da Nintendo protagonizado por uma heroína.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lady Sia",
+      "reason_en": "A lush, underrated GBA action-platformer starring a magical warrior heroine.",
+      "reason_pt": "Um excelente e subestimado jogo de ação e plataforma no GBA com protagonista guerreira.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Super betty",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

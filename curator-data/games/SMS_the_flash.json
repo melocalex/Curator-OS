@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Action / Platformer",
+  "hook_en": "Sprint across Central City at super-speed as Barry Allen to foil the Trickster in this rare PAL/Brazil exclusive.",
+  "hook_pt": "Corra por Central City em supervelocidade como Barry Allen para deter o Trapaceiro nesse exclusivo de Europa e Brasil.",
+  "id": "SMS_the_flash",
+  "player_en": "Collectors appreciate its fast scrolling and faithful nod to the 1990 TV series, though its slippery high-speed physics take practice to master.",
+  "player_pt": "Colecionadores valorizam a velocidade na tela e a referência à série de 1990, embora controlar o herói em alta velocidade exija prática.",
+  "pub": "Sega",
+  "reception_en": "Noted by 8-bit reviewers as a brisk, Sonic-paced superhero platformer with solid visuals, held back slightly by unforgiving time limits.",
+  "reception_pt": "Visto pela crítica 8-bits como um plataforma veloz no ritmo de Sonic com bons gráficos, mas limitado pelo cronômetro apertado.",
+  "sources": "Wikipedia (The Flash (video game))",
+  "story_en": "Based on CBS's 1990 live-action television series starring John Wesley Shipp, The Flash was developed by Probe Software and published by Sega exclusively for the Master System in 1993. Players race through Central City zones collecting evidence and speeding past the Trickster's traps before a strict countdown expires.",
+  "story_pt": "Baseado na série de TV da CBS exibida em 1990, The Flash foi desenvolvido pela Probe Software e publicado pela Sega exclusivamente para Master System em 1993. Barry Allen atravessa zonas de Central City em alta velocidade, desviando de armadilhas do Trapaceiro antes que o relógio zere.",
+  "trivia_en": "Unlike the Game Boy Flash title, this 1993 Master System game never launched in North America, making it a prized European and Brazilian exclusive!",
+  "trivia_pt": "Ao contrário da versão de Game Boy, este jogo de Master System nunca saiu nos Estados Unidos, tornando-se exclusivo da Europa e do Brasil!",
+  "x_to_y": [
+    {
+      "game": "Sonic the Hedgehog 2 (SMS)",
+      "reason_en": "Shares blistering 8-bit speed and loop-dodging platform momentum on the Master System.",
+      "reason_pt": "Compartilha a sensação de velocidade extrema e reflexos rápidos no Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Batman Returns (SMS)",
+      "reason_en": "Another 1993 Master System superhero adventure adapting dark 90s DC screen hits.",
+      "reason_pt": "Outra aventura de super-herói da DC lançada em 1993 exclusivamente nos 8-bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Flash",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

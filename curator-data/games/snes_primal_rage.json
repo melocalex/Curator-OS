@@ -1,0 +1,36 @@
+{
+  "dev": "Bitmasters",
+  "genre": "Fighting",
+  "hook_en": "Seven stop-motion dinosaurs and giant apes clash over post-apocalyptic Urth—and even snack on tiny human worshippers!",
+  "hook_pt": "Sete dinossauros e símios gigantes em stop-motion duelam pela Terra pós-apocalíptica — e devoram adoradores humanos no meio da luta!",
+  "id": "snes_primal_rage",
+  "player_en": "Arcade nostalgia keeps it loved for monster designs and gruesome fatalities, though players note the SNES port trims blood and visual detail.",
+  "player_pt": "A nostalgia dos fliperamas mantém o carinho pelos monstros e finalizações, embora os jogadores notem os cortes de sangue e detalhes gráficos no SNES.",
+  "pub": "Time Warner Interactive",
+  "reception_en": "Praised for faithfully capturing Atari's unique stop-motion fighter feel and special moves on SNES, despite toned-down gore and smaller sprites.",
+  "reception_pt": "Elogiado por preservar o estilo stop-motion e os golpes especiais do arcade no SNES, apesar da violência suavizada e dos sprites menores.",
+  "sources": "Libretro DB · Wikipedia (Primal Rage)",
+  "story_en": "Atari Games unleashed Primal Rage in 1994 arcades using stop-motion clay-and-latex monster models instead of actors, before Bitmasters and Time Warner Interactive brought it to the SNES in 1995. On a shattered Earth called \"Urth,\" towering beasts like Sauron, Blizzard, and Vertigo duke it out using elemental specials, dizzy meters, and finishing moves.",
+  "story_pt": "A Atari Games lançou Primal Rage nos fliperamas em 1994 usando modelos animados em stop-motion antes da conversão de Bitmasters e Time Warner Interactive para o SNES em 1995. Em uma Terra devastada chamada \"Urth\", feras gigantes como Sauron, Blizzard e Vertigo duelam com golpes elementais, barra de tontura e finalizações brutais.",
+  "trivia_en": "Unlike other SNES fighters of the era, Primal Rage kept its unusual \"hold attack buttons + joystick motion\" special-move system, and allowed monsters to eat tiny worshippers to heal.",
+  "trivia_pt": "Diferente de outros jogos de luta da época, Primal Rage usava comandos que exigiam segurar botões antes de mover o direcional, além de permitir comer os mini-adoradores para recuperar vida.",
+  "x_to_y": [
+    {
+      "game": "Killer Instinct",
+      "reason_en": "If bold 1995 SNES arcade fighting ports with massive combos and finishing moves hook you.",
+      "reason_pt": "Se conversões marcantes de fliperama de 1995 no SNES com combos longos e finalizações te prendem.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "King of the Monsters 2",
+      "reason_en": "Another 16-bit giant-creature brawler where colossal beasts smash cities and rivals alike.",
+      "reason_pt": "Outro jogo 16-bit de monstros colossais trocando golpes enquanto destroem cenários.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Primal Rage",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "KnowWonder",
+  "genre": "Turn-Based Strategy",
+  "hook_en": "Join the Succession Wars in your pocket as Knights, Necromancers, and Wizards clash for the crown of Enroth.",
+  "hook_pt": "Entre nas Guerras de Sucessão no bolso com Cavaleiros, Necromantes e Magos disputando a coroa de Enroth.",
+  "id": "gb_heroes_of_might_and_magic_ii",
+  "player_en": "Fans of the GBC strategy ports consider this follow-up the richer pick, adding Necromancer and Wizard towns plus sharper visuals.",
+  "player_pt": "Fãs dos ports de estratégia do GBC consideram esta continuação a melhor escolha, somando cidades de Necromantes e Magos com visual mais polido.",
+  "pub": "The 3DO Company",
+  "reception_en": "Well received by handheld strategy enthusiasts for delivering the celebrated 1996 breakout sequel in portable form, despite inevitable text compromises on the small screen.",
+  "reception_pt": "Muito bem recebido por entusiastas de estratégia portátil por levar a celebrada sequência de 1996 ao bolso, apesar das inevitáveis limitações de texto na telinha.",
+  "release_date": "2000-12-01",
+  "sources": "Wikipedia (Heroes of Might and Magic II) · Wikipedia PT",
+  "story_en": "Widely regarded as the 1996 breakout classic of New World Computing's PC series, Heroes of Might and Magic II: The Succession Wars pits brothers Roland and Archibald Ironfist against each other for their father's throne. KnowWonder followed up their first GBC port later in 2000 with this expanded handheld edition, introducing the Necromancer and Wizard factions alongside upgraded monsters and secondary skills. Navigating Enroth turn by turn still captures that timeless strategic thrill.",
+  "story_pt": "Amplamente reconhecido como o clássico de 1996 que consagrou a série da New World Computing no PC, Heroes of Might and Magic II: The Succession Wars coloca os irmãos Roland e Archibald na disputa pelo trono de Enroth. A KnowWonder lançou esta sequência expandida no GBC ainda em 2000, adicionando as facções Necromancer e Wizard além de monstros aprimorados e habilidades secundárias. Conquistar mapas turno a turno segue irresistível.",
+  "trivia_en": "Even though the original PC release was famously voted one of the greatest PC games of all time, KnowWonder's GBC versions remain the only official 8-bit handheld entries in the entire franchise.",
+  "trivia_pt": "Embora o original de PC tenha entrado em listas dos melhores jogos de todos os tempos, as duas edições de GBC da KnowWonder são os únicos títulos oficiais da franquia em portáteis de 8 bits.",
+  "x_to_y": [
+    {
+      "game": "Heroes of Might and Magic",
+      "reason_en": "Play the first KnowWonder GBC port that proved turn-based PC strategy worked in your pocket.",
+      "reason_pt": "Jogue o primeiro port da KnowWonder no GBC que provou que estratégia de PC cabia no bolso.",
+      "type": "series"
+    },
+    {
+      "game": "Tactics Ogre: The Knight of Lodis (GBA)",
+      "reason_en": "For handheld fans ready to leap from GBC strategy into deep 32-bit fantasy warfare.",
+      "reason_pt": "Para fãs de estratégia portátil prontos para avançar do GBC rumo a guerras táticas profundas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Heroes of Might and Magic II",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

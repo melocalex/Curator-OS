@@ -1,0 +1,36 @@
+{
+  "dev": "Tengen",
+  "genre": "Sports",
+  "hook_en": "Step into the bullpen and take the mound in Atari's arcade-style 16-bit baseball duel, packed with digitized player antics.",
+  "hook_pt": "Entre no montinho para arremessar e rebater neste duelo de beisebol estilo arcade da Atari com visuais digitalizados no SNES.",
+  "id": "snes_relief_pitcher",
+  "player_en": "Baseball retro fans enjoy its arcade pace and humorous pitcher-batter banter, even if hardcore sim players prefer Ken Griffey Jr. Presents Major League Baseball.",
+  "player_pt": "Fãs de beisebol retrô curtem o ritmo arcade e as provocações bem-humoradas entre arremessador e rebatedor, embora quem prefira simulação escolha Ken Griffey Jr. Presents Major League Baseball.",
+  "pub": "Left Field Productions",
+  "reception_en": "Critics noted its decent conversion of Atari's 1992 coin-op visuals and voice samples, while pointing out simpler depth compared to leading 16-bit baseball titles.",
+  "reception_pt": "Críticos destacaram a boa conversão dos gráficos e das falas digitalizadas do arcade de 1992, mas apontaram menor profundidade frente aos líderes do gênero no SNES.",
+  "sources": "Libretro DB · Wikipedia (Relief Pitcher (video game))",
+  "story_en": "Originally built by Atari Games for arcades in 1992, Relief Pitcher reached the Super NES in 1994 through Tengen and Left Field Productions. Putting special spotlight on pitching duels, curveballs, and clutch relief appearances, the game uses digitized graphics and playful arcade commentary to capture ballpark drama.",
+  "story_pt": "Criado originalmente pela Atari Games para os fliperamas em 1992, Relief Pitcher chegou ao Super NES em 1994 pelas mãos da Tengen e da Left Field Productions. Dando destaque especial aos duelos de arremesso, bolas curvas e entradas decisivas do banco, o jogo usa gráficos digitalizados e narração arcade bem-humorada.",
+  "trivia_en": "Unlike typical baseball games that treat pitching as secondary, Relief Pitcher lets players summon specialized relief pitchers mid-inning to shift strategy.",
+  "trivia_pt": "Diferente de muitos jogos de beisebol que deixam o arremesso em segundo plano, Relief Pitcher permite acionar arremessadores reservas especializados no meio da entrada para mudar a estratégia.",
+  "x_to_y": [
+    {
+      "game": "R.B.I. Baseball '93",
+      "reason_en": "Shares Tengen's brisk, arcade-first approach to 16-bit baseball action.",
+      "reason_pt": "Compartilha a abordagem ágil e voltada ao arcade da Tengen para o beisebol em 16-bit.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "The gold standard for lively, accessible SNES baseball with deep season play.",
+      "reason_pt": "A grande referência de beisebol acessível e vibrante no SNES, com modo temporada completo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Relief Pitcher",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

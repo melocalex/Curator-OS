@@ -1,0 +1,36 @@
+{
+  "dev": "Team 17",
+  "genre": "Strategy",
+  "hook_en": "Lob bazookas, sheep, and banana bombs across destructible pixel islands in Team17's pocket-sized artillery war.",
+  "hook_pt": "Dispare bazucas, ovelhas e bombas-banana por ilhas destrutíveis na guerra de artilharia de bolso da Team17.",
+  "id": "gb_worms",
+  "player_en": "Handheld strategy fans marvel at how much of the original PC artillery physics and chaotic weapon arsenal survived on the tiny monochrome screen.",
+  "player_pt": "Fãs de estratégia portátil se surpreendem com o quanto da física de artilharia e do arsenal maluco do PC foi preservado na telinha monocromática.",
+  "pub": "Ocean",
+  "reception_en": "Praised by Game Boy critics for retaining the tactical depth and multiplayer humor of the 1995 hit despite hardware limitations.",
+  "reception_pt": "Elogiado pela crítica do Game Boy por manter a profundidade tática e o humor do sucesso de 1995 mesmo com as limitações do portátil.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Team17 and published by Ocean Software in 1995, the Game Boy port of Worms brings the breakout turn-based artillery hit to Nintendo's monochrome handheld. Teams of four invertebrates trade turns across randomly generated destructible terrain, compensating for wind while wielding bazookas, shotguns, airstrikes, and sheep. Despite smaller sprites and simplified backdrops, the core physics and pass-and-play multiplayer madness remained intact.",
+  "story_pt": "Desenvolvido pela Team17 e publicado pela Ocean Software em 1995, o port de Worms para Game Boy leva o fenômeno da estratégia de artilharia por turnos ao portátil monocromático da Nintendo. Equipes de quatro minhocas se enfrentam em terrenos destrutíveis gerados aleatoriamente, calculando o vento para usar bazucas, espingardas, ataques aéreos e ovelhas explosivas. Mesmo com sprites reduzidos e cenários simplificados, a física central e o multijogador em revezamento permaneceram intactos.",
+  "trivia_en": "The Game Boy version included pass-and-play multiplayer on a single handheld, letting friends hand the console back and forth between turns.",
+  "trivia_pt": "A versão de Game Boy permitia partidas multijogador em um único aparelho, passando o portátil de mão em mão a cada turno.",
+  "x_to_y": [
+    {
+      "game": "Worms Armageddon (GBC)",
+      "reason_en": "Full-color Game Boy Color follow-up with expanded weapons and smoother visuals.",
+      "reason_pt": "Sucessor colorido no Game Boy Color com arsenal ampliado e visual mais limpo.",
+      "type": "series"
+    },
+    {
+      "game": "Radar Mission (GB)",
+      "reason_en": "Another classic turn-based Game Boy tactical duel built for quick skirmishes.",
+      "reason_pt": "Outro duelo tático clássico por turnos no Game Boy perfeito para partidas rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Worms",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

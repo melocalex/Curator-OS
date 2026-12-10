@@ -1,0 +1,42 @@
+{
+  "dev": "Sales Curve Interactive",
+  "genre": "Action",
+  "hook_en": "Blast through cyberpunk labs and 3D cyberspace tunnels in this ambitious sci-fi thriller based on the 1992 cult film.",
+  "hook_pt": "Atravesse laboratórios cyberpunk e túneis cibernéticos em 3D neste ambicioso jogo de ação inspirado no filme cult de 1992.",
+  "id": "snes_the_lawnmower_man",
+  "player_en": "Players praise its impressive Mode 7 cyberspace sequences and atmospheric synth soundtrack, though the steep platforming difficulty tests patience.",
+  "player_pt": "A comunidade destaca as fases impressionantes em Mode 7 no ciberespaço e a trilha sonora atmosférica, ainda que a dificuldade dos trechos de plataforma exija paciência.",
+  "pub": "THQ",
+  "reception_en": "Contemporary critics admired the SNES version's Mode 7 pseudo-3D cyberspace stages and moody visuals, though platforming controls drew mixed marks.",
+  "reception_pt": "Críticos da época admiraram os trechos em pseudo-3D com Mode 7 e o clima sombrio no SNES, embora os controles nas fases de plataforma tenham dividido opiniões.",
+  "sources": "Wikipedia (The Lawnmower Man (video game))",
+  "story_en": "Created by The Sales Curve and published by THQ in 1993, The Lawnmower Man translates the virtual-reality sci-fi film into a hybrid action-shooter on the SNES. Players control Dr. Lawrence Angelo and Jobe Smith through run-and-gun laboratory stages punctuated by first-person cyberspace flying segments powered by Mode 7 scaling. The game captures the eerie early-90s fascination with early computer graphics and VR.",
+  "story_pt": "Criado pela The Sales Curve e publicado pela THQ em 1993, The Lawnmower Man transforma o filme de ficção científica sobre realidade virtual em um híbrido de ação e tiro no SNES. O jogador alterna entre fases laterais de tiro nos laboratórios e sequências em primeira pessoa no ciberespaço usando o efeito Mode 7. A obra traduz bem o fascínio dos anos 90 pela computação gráfica nascente.",
+  "trivia_en": "In Japan, Coconuts Japan published the game as Virtual Wars, matching the Japanese theatrical title of the 1992 movie.",
+  "trivia_pt": "No Japão, a Coconuts Japan lançou o cartucho com o nome Virtual Wars, seguindo o título dado ao filme nos cinemas japoneses.",
+  "x_to_y": [
+    {
+      "game": "Out of This World",
+      "reason_en": "Shares a moody 90s sci-fi atmosphere and unforgiving trial-and-error action design.",
+      "reason_pt": "Compartilha o clima sombrio de ficção científica dos anos 90 e a ação desafiadora de tentativa e erro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Star Fox",
+      "reason_en": "Delivers thrilling early-90s 3D rail-shooting thrills through futuristic corridors on SNES.",
+      "reason_pt": "Entrega tiroteio em trilhos 3D pelos corredores futuristas do SNES com espírito pioneiro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Turrican",
+      "reason_en": "Offers tighter, faster sci-fi run-and-gun action with dazzling 16-bit effects.",
+      "reason_pt": "Oferece ação e tiro sci-fi ainda mais ágil e precisa com belos efeitos em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Lawnmower Man",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

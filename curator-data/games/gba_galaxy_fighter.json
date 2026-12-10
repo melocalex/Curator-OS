@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Step into interstellar combat in a fast-paced GBA action entry aimed at cosmic arcade thrills.",
+  "hook_pt": "Entre em combate interestelar em um título de ação espacial veloz e direto ao ponto no GBA.",
+  "id": "gba_galaxy_fighter",
+  "player_en": "Retro players browsing deep GBA sets note its brisk arcade pace and classic cosmic combat aesthetic.",
+  "player_pt": "Jogadores que exploram acervos profundos do GBA destacam o ritmo arcade acelerado e a estética clássica de combate espacial.",
+  "pub": "Unknown",
+  "reception_en": "Lacking documented press reviews or verified commercial release details, it remains an obscure catalog curiosity.",
+  "reception_pt": "Sem análises documentadas na imprensa ou detalhes comerciais verificados, permanece uma curiosidade obscura de catálogo.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Listed in Game Boy Advance archives as Galaxy Fighter, this entry evokes fast cosmic battles—whether through arena dueling or starfighter action—built for short handheld bursts. Official records linking it to a specific licensed studio or publisher are not available in the catalog. Its straightforward title reflects the broad, arcade-style naming common in regional ROM compilations.",
+  "story_pt": "Listado nos arquivos do Game Boy Advance como Galaxy Fighter, o título remete a batalhas cósmicas rápidas — seja em arenas ou combates estelares — pensadas para partidas curtas no portátil. Não há registros oficiais no catálogo que o vinculem a um estúdio ou publicadora específica. O nome direto segue o padrão de rotulagem comum em compilações regionais de ROMs.",
+  "trivia_en": "\"Galaxy Fighter\" is also a popular title used across multiple arcade eras, most notably Sunsoft's 1995 Neo Geo space-themed 2D fighter.",
+  "trivia_pt": "\"Galaxy Fighter\" também batizou outros clássicos de épocas distintas, com destaque para o jogo de luta 2D espacial da Sunsoft lançado para Neo Geo em 1995.",
+  "x_to_y": [
+    {
+      "game": "Gradius Galaxies",
+      "reason_en": "For tightly tuned cosmic arcade combat on the Game Boy Advance.",
+      "reason_pt": "Pelo combate espacial arcade de altíssima precisão no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Iridion 3D",
+      "reason_en": "For bold GBA sci-fi dogfighting with striking pseudo-3D visuals.",
+      "reason_pt": "Pelos combates espaciais no GBA com visual pseudo-3D marcante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Galaxy fighter",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

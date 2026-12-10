@@ -1,0 +1,36 @@
+{
+  "dev": "Jar Head Games",
+  "genre": "Various",
+  "hook_en": "Paint, stamp Sonic and friends, and animate silly scenes in Sega's kid-friendly creativity studio.",
+  "hook_pt": "Pinte, carimbe Sonic e companhia e anime cenas divertidas no estúdio criativo da Sega para crianças.",
+  "id": "sega_wacky_worlds_creativity_studio",
+  "player_en": "Nostalgic players smile at placing animated Sonic, Tails, and Ecco stickers across goofy musical dioramas.",
+  "player_pt": "Jogadores nostálgicos sorriem ao espalhar adesivos animados de Sonic, Tails e Ecco por cenários musicais cheios de efeitos sonoros.",
+  "pub": "Sega",
+  "reception_en": "Viewed primarily as a lighthearted creative toy for younger audiences rather than a traditional game, praised for its playful Sega character stamps.",
+  "reception_pt": "Visto mais como um brinquedo criativo leve para o público infantil do que como um jogo tradicional, elogiado pelos carimbos animados de personagens da Sega.",
+  "sources": "Libretro DB · Wikipedia (Art Alive!)",
+  "story_en": "Released in 1994 as a Sega Mouse-compatible follow-up to Art Alive!, Wacky Worlds Creativity Studio turns the Genesis into an interactive sticker-and-paint sandbox. Kids decorate colorful themed backdrops using animated stamps of Sonic the Hedgehog, Ecco the Dolphin, and ToeJam & Earl alongside quirky sound effects and music.",
+  "story_pt": "Lançado em 1994 como sucessor de Art Alive! compatível com o Sega Mouse, Wacky Worlds Creativity Studio transforma o Mega Drive em um estúdio interativo de pintura e adesivos. As crianças decoram cenários temáticos com carimbos animados de Sonic, Ecco the Dolphin e ToeJam & Earl acompanhados de efeitos sonoros.",
+  "trivia_en": "It was one of the select Sega Genesis titles built specifically with the Sega Mouse peripheral in mind, though a regular controller works too.",
+  "trivia_pt": "Foi um dos poucos títulos de Mega Drive projetados pensando no periférico Sega Mouse, embora também funcione com o controle padrão.",
+  "x_to_y": [
+    {
+      "game": "Art Alive!",
+      "reason_en": "Sega's 1991 Genesis paint-program predecessor.",
+      "reason_pt": "O antecessor de pintura da Sega lançado para Mega Drive em 1991.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Paint",
+      "reason_en": "Nintendo's flagship 16-bit mouse-driven art and music studio.",
+      "reason_pt": "O grande estúdio de arte e música de 16 bits da Nintendo com mouse.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wacky Worlds Creativity Studio",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

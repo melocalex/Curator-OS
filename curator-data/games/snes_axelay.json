@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Shoot'em Up",
+  "hook_en": "Alternating between Mode 7 vertical flight and sleek horizontal combat, Konami's Axelay remains an early SNES technical showcase.",
+  "hook_pt": "Alternando voos verticais em Mode 7 e combate horizontal afiado, Axelay segue como um marco técnico do início do SNES.",
+  "id": "snes_axelay",
+  "player_en": "Shmup fans rave about its rotating Mode 7 planet horizon, custom three-weapon loadouts, and blistering boss battles—and still hope for the teased sequel.",
+  "player_pt": "Fãs de shmup exaltam o horizonte curvo em Mode 7, os três slots customizáveis de armas e chefes memoráveis — lamentando até hoje a sequência prometida.",
+  "pub": "Konami",
+  "reception_en": "Widely acclaimed upon its 1992 release for bold graphical effects, booming Konami soundtrack, and inventive dual-perspective stage structure.",
+  "reception_pt": "Amplamente aclamado em 1992 pelos efeitos gráficos arrojados, trilha marcante da Konami e estrutura criativa que alterna perspectivas a cada fase.",
+  "sources": "Libretro DB; Wikipedia (Axelay)",
+  "story_en": "Developed and published by Konami in 1992, Axelay sends the lone D117B starfighter across the Illis solar system to repel the alien Armada of Annihilation. Cleverly alternating between vertical Mode 7 scrolling stages and horizontal side-scrolling missions, it lets players mix three interchangeable weapon systems that unlock between levels.",
+  "story_pt": "Desenvolvido e publicado pela Konami em 1992, Axelay envia o solitário caça D117B pelo sistema estelar Illis para repelir a Armada da Aniquilação. Alternando de forma engenhosa fases verticais em Mode 7 e missões horizontais, permite equipar três armas intercambiáveis desbloqueadas a cada etapa.",
+  "trivia_en": "Finishing Axelay on Hard mode reveals a teasing \"See You Again in Axelay 2\" message, though Konami never produced a direct sequel.",
+  "trivia_pt": "Concluir Axelay no modo Hard exibe a mensagem provocativa \"See You Again in Axelay 2\", mas a Konami jamais produziu uma sequência direta.",
+  "x_to_y": [
+    {
+      "game": "Gradius III (SNES)",
+      "reason_en": "Konami's other signature SNES space shooter packed with custom weapon bars and huge bosses.",
+      "reason_pt": "Outro grande shooter espacial da Konami no SNES com barra de armas e chefes gigantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Megaforce",
+      "reason_en": "Blistering 1992 SNES vertical shooter offering silky performance and rich weapon variety.",
+      "reason_pt": "Shooter vertical frenético de 1992 no SNES com desempenho impecável e ótimo arsenal.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Axelay",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

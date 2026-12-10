@@ -1,0 +1,36 @@
+{
+  "dev": "Codemasters",
+  "genre": "Platform",
+  "hook_en": "Guide an alien explorer across side-scrolling stages and point-and-click puzzles to prove Earth is real.",
+  "hook_pt": "Guie um explorador alienígena por fases de plataforma e enigmas de apontar e clicar para provar que a Terra existe.",
+  "id": "sega_cosmic_spacehead",
+  "player_en": "Players appreciate its offbeat British humor, bright cartoon sprites, and unusual hybrid of platforming and adventure.",
+  "player_pt": "Jogadores apreciam o humor britânico excêntrico, os sprites cartunescos coloridos e a mistura incomum de plataforma com aventura.",
+  "pub": "Codemasters",
+  "reception_en": "Well-liked upon release for its charming presentation and clever genre mashup, though some found the adventure segments trial-and-error heavy.",
+  "reception_pt": "Bem recebido na época pela apresentação simpática e mistura criativa de gêneros, embora alguns tenham achado os trechos de aventura cheios de tentativa e erro.",
+  "sources": "Libretro DB · Wikipedia (Linus Spacehead's Cosmic Crusade)",
+  "story_en": "Originally released on NES as Linus Spacehead's Cosmic Crusade, Codemasters rebuilt and expanded the game for 16-bit and Sega consoles in 1993 under the title Cosmic Spacehead. Players help the big-brained alien gather proof of planet Earth by alternating between graphic-adventure conversations and brisk platforming stages.",
+  "story_pt": "Lançado originalmente no NES como Linus Spacehead's Cosmic Crusade, o jogo foi reconstruído e ampliado pela Codemasters em 1993 para consoles da Sega e 16 bits como Cosmic Spacehead. Você ajuda o alienígena cabeçudo a reunir provas da existência da Terra alternando diálogos de aventura com fases rápidas de plataforma.",
+  "trivia_en": "It served as a direct sequel to The Fantastic Adventures of Dizzy-style Codemasters mascot Linus Spacehead from the NES Quattro Adventure multicart.",
+  "trivia_pt": "O jogo deu sequência direta à estreia do personagem na coletânea Quattro Adventure do NES, expandindo o estilo de aventura da Codemasters.",
+  "x_to_y": [
+    {
+      "game": "Fantastic Dizzy",
+      "reason_en": "Shares Codemasters' signature blend of colorful platforming and item-based adventure puzzles.",
+      "reason_pt": "Compartilha a assinatura da Codemasters ao unir plataforma colorida e enigmas com itens.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ToeJam & Earl in Panic on Funkotron",
+      "reason_en": "Delivers quirky 1990s alien-protagonist platforming humor on the Sega Genesis.",
+      "reason_pt": "Entrega humor alienígena bem anos 90 em fases de plataforma no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Cosmic Spacehead",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

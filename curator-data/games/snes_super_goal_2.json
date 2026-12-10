@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Sports",
+  "hook_en": "Tose and Jaleco return to the pitch with faster passing, sharper animations, and Japanese star Nobuhiro Takeda on the cover.",
+  "hook_pt": "A Tose e a Jaleco voltam ao gramado com passes mais rápidos, animações refinadas e mais variedade tática no SNES.",
+  "id": "snes_super_goal_2",
+  "player_en": "Series fans appreciate the smoother flow and tightened ball control compared to the first SNES Goal!, even if Konami's ISS soon stole the crown.",
+  "player_pt": "Fãs da série elogiam o fluxo mais suave e o controle de bola aprimorado em relação ao primeiro Goal! de SNES, mesmo que ISS da Konami tenha roubado a coroa logo depois.",
+  "pub": "Jaleco",
+  "reception_en": "Praised as a respectable step forward for Jaleco's football series, offering brisk arcade entertainment with modest graphical upgrades.",
+  "reception_pt": "Recebido como um avanço respeitável na série de futebol da Jaleco, entregando partidas arcade ágeis com melhorias gráficas discretas.",
+  "sources": "Libretro DB · Wikipedia (Super Goal! 2)",
+  "story_en": "Known in Japan as Takeda Nobuhiro no Super Cup Soccer, Tose and Jaleco's Super Goal! 2 builds directly on the 1992 SNES original. Refining pace, defensive positioning, and tournament structure, it keeps the accessible arcade spirit alive while tightening controls across international matches.",
+  "story_pt": "Conhecido no Japão como Takeda Nobuhiro no Super Cup Soccer, Super Goal! 2 dá continuidade direta ao título de 1992 da Tose e Jaleco. Aprimorando ritmo, marcação defensiva e estrutura de torneios, o jogo mantém o espírito arcade acessível com controles mais firmes em disputas entre seleções.",
+  "trivia_en": "The Japanese release carried the endorsement of real-life J-League and national team striker Nobuhiro Takeda, whose name was dropped in Western territories.",
+  "trivia_pt": "O lançamento japonês contou com o nome e o endosso do atacante Nobuhiro Takeda, astro da J-League e da seleção japonesa, removidos na versão ocidental.",
+  "x_to_y": [
+    {
+      "game": "Super Goal!",
+      "reason_en": "The first 16-bit entry in Jaleco's arcade football series on SNES.",
+      "reason_pt": "O primeiro capítulo de 16 bits da série de futebol arcade da Jaleco no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Super Soccer",
+      "reason_en": "Another early-90s vertical-pitch SNES soccer classic built on snappy arcade passes.",
+      "reason_pt": "Outro clássico de futebol com visão vertical do início dos anos 90 no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Goal! 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Koei",
+  "genre": "Action",
+  "hook_en": "Command samurai clans across feudal Japan as Oda Nobunaga's rivals in Koei's grand strategy epic—actually a strategy title at heart.",
+  "hook_pt": "Lidere clãs samurais pelo Japão feudal enfrentando Oda Nobunaga neste épico estratégico da Koei no SNES.",
+  "id": "snes_lord_of_darkness",
+  "player_en": "Import and strategy fans recognize Lord of Darkness as a deep feudal-Japan sandbox filled with betrayals, castle sieges, and ninja espionage.",
+  "player_pt": "Fãs de estratégia reconhecem Lord of Darkness como um rico painel do Japão feudal cheio de traições, cercos a castelos e espionagem ninja.",
+  "pub": "Koei",
+  "reception_en": "Known in Japan as Nobunaga's Ambition: Haōden (and part of Koei's Sengoku line), it appealed strongly to hardcore strategy buffs while remaining niche in the West.",
+  "reception_pt": "Conhecido no Japão na linha Nobunaga's Ambition (Haōden), conquistou os entusiastas de estratégia pesada, mantendo-se um título de nicho no Ocidente.",
+  "sources": "Libretro DB",
+  "story_en": "Released in North America in 1994 as Nobunaga's Ambition: Lord of Darkness (and titled Lord of Darkness on the cartridge label in several databases), Koei's Sengoku-era strategy simulation challenges players to unify 16th-century Japan. Choosing among rival daimyō clans, you manage rice harvests, forge alliances, deploy ninjas, and fight tactical castle battles. Despite some databases tagging it under Action, it is fundamentally a methodical turn-based war simulation.",
+  "story_pt": "Lançado na América do Norte em 1994 como Nobunaga's Ambition: Lord of Darkness, este simulador estratégico da Koei desafia o jogador a unificar o Japão do século XVI. Escolhendo entre clãs rivais, você administra colheitas de arroz, firma alianças, envia ninjas e comanda cercos táticos a castelos. Embora alguns catálogos o listem como ação, trata-se essencialmente de uma simulação de guerra em turnos.",
+  "trivia_en": "This 1994 SNES release corresponds to Nobunaga no Yabō: Haōden, the fifth entry in Koei's long-running Nobunaga's Ambition saga.",
+  "trivia_pt": "Esta edição de SNES de 1994 corresponde a Nobunaga no Yabō: Haōden, o quinto capítulo da duradoura franquia Nobunaga's Ambition da Koei.",
+  "x_to_y": [
+    {
+      "game": "Nobunaga's Ambition",
+      "reason_en": "The earlier SNES entry in Koei's Sengoku unification strategy lineage.",
+      "reason_pt": "O capítulo anterior no SNES da mesma linhagem estratégica de unificação do Japão feudal.",
+      "type": "series"
+    },
+    {
+      "game": "Gemfire",
+      "reason_en": "A slightly more accessible Koei fantasy strategy game on SNES with magic and hex combat.",
+      "reason_pt": "Um jogo de estratégia da Koei um pouco mais acessível no SNES, com fantasia e magia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Romance of the Three Kingdoms IV: Wall of Fire",
+      "reason_en": "Brings Koei's finest 16-bit historical warfare and officer management to ancient China.",
+      "reason_pt": "Traz o ápice da estratégia histórica da Koei em 16 bits para a China antiga.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Lord of Darkness",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

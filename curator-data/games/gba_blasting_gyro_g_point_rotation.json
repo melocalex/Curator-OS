@@ -1,0 +1,36 @@
+{
+  "dev": "Full Fat",
+  "genre": "Action / RPG",
+  "hook_en": "Customize every gear and spin into RPG-infused stadium duels in Beyblade G-Revolution on Game Boy Advance!",
+  "hook_pt": "Personalize cada peça e encare duelos de arena com pegada de RPG em Beyblade G-Revolution no Game Boy Advance!",
+  "id": "gba_blasting_gyro_g_point_rotation",
+  "player_en": "Beyblade fans often consider G-Revolution the standout Western GBA entry, praising its Pokémon-style overhead adventure map paired with snappy stadium battles.",
+  "player_pt": "Fãs de Beyblade costumam apontar G-Revolution como o melhor jogo da série no GBA ocidental, elogiando o mapa de aventura estilo Pokémon combinado aos duelos de arena.",
+  "pub": "Atari",
+  "reception_en": "Officially titled Beyblade G-Revolution, the 2004 GBA release earned mixed-to-decent reception—commended for combining RPG town exploration with customizable top battles, though combat could grow repetitive.",
+  "reception_pt": "Intitulado oficialmente Beyblade G-Revolution, o lançamento de 2004 teve recepção mista a razoável — elogiado por unir exploração de cidades estilo RPG a duelos personalizáveis, apesar dos combates repetitivos.",
+  "sources": "Catalog entry (translated title for Beyblade G-Revolution, GBA)",
+  "story_en": "Humorously machine-translated as Blasting Gyro - G-Point Rotation, this 2004 Game Boy Advance title corresponds to Beyblade G-Revolution, developed by UK studio Full Fat and published by Atari. Stepping into Tyson Granger's shoes, players explore overhead neighborhoods, hunt down rare Beyblade parts in shops and tournaments, and clash inside arenas using Engine Gear boosts and Bit-Beast specials.",
+  "story_pt": "Traduzido de forma cômica por máquina como Blasting Gyro - G-Point Rotation, este título de 2004 para GBA corresponde a Beyblade G-Revolution, desenvolvido pelo estúdio britânico Full Fat e publicado pela Atari. Na pele de Tyson Granger, o jogador explora bairros com visão aérea, busca peças raras em lojas e torneios e duela nas arenas usando impulsos Engine Gear e especiais das Feras-Bit.",
+  "trivia_en": "Because \"G-Revolution\" was rendered in Chinese as \"G旋转\" (G-Rotation), automated translators famously spat out \"G-Point Rotation\"—making this one of the funniest ROM-list translations on GBA.",
+  "trivia_pt": "Como \"G-Revolution\" virou \"G旋转\" (G-Rotação) em chinês, tradutores automáticos geraram o famoso \"G-Point Rotation\" — uma das traduções mais engraçadas das listas de GBA.",
+  "x_to_y": [
+    {
+      "game": "Beyblade VForce: Ultimate Blader Jam (GBA)",
+      "reason_en": "The 2003 GBA entry focusing purely on arcade-style stadium knockouts.",
+      "reason_pt": "O antecessor de 2003 no GBA focado totalmente em nocautes de arena estilo arcade.",
+      "type": "series"
+    },
+    {
+      "game": "Medabots: Metabee / Rokusho (GBA)",
+      "reason_en": "Shares the beloved early-2000s anime toy-customization RPG loop on GBA.",
+      "reason_pt": "Compartilha o viciante ciclo de RPG e personalização de brinquedos de anime dos anos 2000 no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Blasting Gyro - G-Point Rotation",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

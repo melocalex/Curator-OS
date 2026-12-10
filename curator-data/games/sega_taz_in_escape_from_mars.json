@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Platform",
+  "hook_en": "Spin out of Marvin the Martian's intergalactic zoo as Looney Tunes whirlwind Taz in a colorful 16-bit platforming romp.",
+  "hook_pt": "Gire para escapar do zoológico espacial de Marvin, o Marciano, na pele do furacão Taz em uma divertida aventura em 16 bits.",
+  "id": "sega_taz_in_escape_from_mars",
+  "player_en": "Longtime Genesis and Brazilian Master System fans fondly remember Taz's snappy tornado spin and comical Looney Tunes animations.",
+  "player_pt": "Fãs veteranos de Mega Drive — e do Master System brasileiro — lembram com carinho do giro veloz de Taz e das animações cheias de humor dos Looney Tunes.",
+  "pub": "Sega",
+  "reception_en": "Praised for smoother controls and sharper visuals than its predecessor Taz-Mania, offering brisk cartoon charm despite tricky platforming jumps.",
+  "reception_pt": "Elogiado pelos controles mais suaves e visuais mais caprichados que o antecessor Taz-Mania, entregando charme de desenho animado apesar de alguns saltos traiçoeiros.",
+  "sources": "Libretro DB · Wikipedia (Taz in Escape from Mars) · Wikipedia PT",
+  "story_en": "Developed by HeadGames and published by Sega in 1994, Taz in Escape from Mars follows up 1992's Taz-Mania with an interplanetary twist. Abducted by Marvin the Martian to headline an alien zoo, the Tasmanian Devil whirls through themed planets—from haunted castles to prehistoric jungles—to snag a ride home. Expressive animation, silly disguises, and destructible hazards capture classic Warner Bros. slapstick.",
+  "story_pt": "Desenvolvido pela HeadGames e publicado pela Sega em 1994, Taz in Escape from Mars dá sequência a Taz-Mania (1992) com uma virada interplanetária. Capturado por Marvin, o Marciano, para estrelar um zoológico espacial, o Demônio da Tasmânia gira por planetas temáticos — de castelos assombrados a selvas pré-históricas — buscando uma carona de volta para casa. Animações expressivas e armadilhas cômicas capturam bem o humor pastelão dos Looney Tunes.",
+  "trivia_en": "In 1997, Brazilian distributor TecToy ported the 8-bit Game Gear edition of Taz in Escape from Mars exclusively to the Master System in Brazil.",
+  "trivia_pt": "Em 1997, a TecToy adaptou a versão 8 bits de Game Gear de Taz in Escape from Mars exclusivamente para o Master System no Brasil.",
+  "x_to_y": [
+    {
+      "game": "Taz-Mania",
+      "reason_en": "The 1992 Genesis predecessor where Taz races through the Tasmanian outback hunting giant bird eggs.",
+      "reason_pt": "O antecessor de 1992 no Mega Drive onde Taz atravessa a Tasmânia atrás de ovos gigantes.",
+      "type": "series"
+    },
+    {
+      "game": "Tiny Toon Adventures: Buster's Hidden Treasure",
+      "reason_en": "Another lively Warner Bros. 16-bit Genesis platformer packed with crisp cartoon animation.",
+      "reason_pt": "Outro jogo de plataforma vibrante da Warner no Mega Drive com animação fiel aos desenhos animados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Taz in Escape from Mars",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

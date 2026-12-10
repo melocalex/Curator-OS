@@ -1,0 +1,36 @@
+{
+  "dev": "NCS",
+  "genre": "Action",
+  "hook_en": "Pilot a heavy combat mech through orbital ambushes and desperate ground assaults in this unforgiving 16-bit cult classic.",
+  "hook_pt": "Pilote um mecha de combate pesado em emboscadas orbitais e ataques terrestres neste clássico cult implacável dos 16 bits.",
+  "id": "sega_target_earth",
+  "player_en": "Mecha enthusiasts love its customizable loadouts, dramatic radio chatter, and white-knuckle difficulty curve.",
+  "player_pt": "Entusiastas de mechas adoram a personalização de armas, os diálogos dramáticos por rádio e a curva de dificuldade desafiadora.",
+  "pub": "DreamWorks",
+  "reception_en": "Remembered as a standout early Genesis action gem, praised for cinematic scale and tactical mech weaponry even though its tough stages tested patience.",
+  "reception_pt": "Lembrado como uma joia de ação do início do Mega Drive, elogiado pela escala cinematográfica e arsenal tático, apesar das fases duríssimas que testam a paciência.",
+  "sources": "Libretro DB · Wikipedia (Target Earth (video game))",
+  "story_en": "Developed by NCS (Masaya) in 1990 as Assault Suit Leynos in Japan and published in North America as Target Earth by DreamWorks, this run-and-gun shooter launched the Assault Suits series. Players climb inside an armored Assault Suit to defend Earth's forces against returning cyborg exiles called the Chron. With aiming angles you can lock in place and weapons unlocked by performance, every mission plays like an interactive mecha anime.",
+  "story_pt": "Desenvolvido pela NCS (Masaya) em 1990 como Assault Suit Leynos no Japão e publicado na América do Norte como Target Earth pela DreamWorks, este run-and-gun inaugurou a série Assault Suits. Você entra em um traje blindado para defender a Terra contra os Chron, exilados ciborgues em rota de colisão. Com trava de mira direcional e armas desbloqueadas pelo desempenho, cada missão parece um episódio jogável de anime mecha.",
+  "trivia_en": "Unlike the Japanese original, the North American Genesis release toned down or altered several graphic battle portraits and cutscene casualties for Western audiences.",
+  "trivia_pt": "Diferente da edição japonesa, o lançamento norte-americano no Genesis suavizou ou alterou retratos de combate e cenas de baixas mais pesadas para o público ocidental.",
+  "x_to_y": [
+    {
+      "game": "Cybernator",
+      "reason_en": "The beloved SNES follow-up (Assault Suits Valken) refining the series' weighty mech combat.",
+      "reason_pt": "A aclamada continuação no SNES (Assault Suits Valken) que refinou o combate pesado de mechas da série.",
+      "type": "series"
+    },
+    {
+      "game": "Ranger-X",
+      "reason_en": "Another technical Genesis powerhouse putting players inside an agile, heavily armed combat robot.",
+      "reason_pt": "Outro espetáculo técnico do Mega Drive colocando o jogador no controle de um robô de combate ágil e bem armado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Target Earth",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

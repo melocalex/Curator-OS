@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Puzzle",
+  "hook_en": "Stack falling blocks, trap pesky ghosts, and drop Pac-Man himself to munch clear the entire pile!",
+  "hook_pt": "Empilhe blocos em queda, prenda fantasmas teimosos e solte o próprio Pac-Man para devorar e limpar toda a pilha!",
+  "id": "snes_pac_attack",
+  "player_en": "Beloved as a clever two-step twist on Tetris where planning ghost-eating Pac-Man chains delivers huge score rushes.",
+  "player_pt": "Querido como uma variação engenhosa de Tetris onde planejar sequências de fantasmas para o Pac-Man devorar gera pontuações explosivas.",
+  "pub": "Namco",
+  "reception_en": "Praised for refreshing the falling-block puzzle formula with Namco's classic arcade personality and a robust 100-stage Puzzle Mode.",
+  "reception_pt": "Elogiado por renovar a fórmula de blocos cadentes com o carisma clássico da Namco e um robusto modo Puzzle com 100 fases.",
+  "sources": "Libretro DB · Wikipedia (Pac-Attack)",
+  "story_en": "Developed and published by Namco in 1993 (and known as Pac-Panic in some regions), Pac-Attack merges falling-block puzzling with classic arcade ghost-chomping. Colored blocks clear like Tetris lines, while ghosts stay stuck on the board until you drop a hungry Pac-Man piece—who snakes through adjacent phantoms along open paths. Beyond endless high-score chasing and two-player versus battles, a 100-level Puzzle Mode challenges you to clear pre-built stacks in just a few drops.",
+  "story_pt": "Desenvolvido e publicado pela Namco em 1993 (e conhecido como Pac-Panic em algumas regiões), Pac-Attack une quebra-cabeças de blocos cadentes à clássica caça aos fantasmas. Blocos coloridos somem em linhas estilo Tetris, enquanto fantasmas ficam presos no tabuleiro até você soltar uma peça do Pac-Man, que percorre caminhos livres devorando todos. Além do modo infinito e do duelo para dois, um modo Puzzle de 100 fases exige limpar pilhas prontas com poucos movimentos.",
+  "trivia_en": "Filling the Fairy Gauge by eating large ghost chains summons a fairy who zaps away all ghosts currently sitting on the board!",
+  "trivia_pt": "Encher a barra da Fada ao devorar longas filas de fantasmas invoca uma fada que elimina todos os fantasmas restantes no tabuleiro!",
+  "x_to_y": [
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Essential 16-bit arcade puzzler famous for explosive chains and fierce versus play.",
+      "reason_pt": "Quebra-cabeça essencial dos 16 bits famoso por combos explosivos e duelos acirrados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wario's Woods",
+      "reason_en": "Another character-driven falling-block puzzle where matching monsters triggers big combos.",
+      "reason_pt": "Outro puzzle de blocos cadentes com personagem controlável para armar grandes combos contra monstros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Pac-Attack",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

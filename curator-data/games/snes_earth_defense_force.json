@@ -1,0 +1,37 @@
+{
+  "dev": "Jaleco",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot the XA-1 fighter against invading alien fleets with customizable orbital weapons and booming 16-bit explosions.",
+  "hook_pt": "Pilote o caça XA-1 contra frotas alienígenas com armas orbitais personalizáveis e explosões vibrantes em 16 bits.",
+  "id": "snes_earth_defense_force",
+  "player_en": "Shmup enthusiasts enjoy its flexible pre-stage weapon selection and sleek satellite options, despite noticeable SNES slowdown.",
+  "player_pt": "Fãs de jogos de nave apreciam a escolha flexível de armas antes das fases e os satélites defensivos, apesar das quedas de quadros no SNES.",
+  "pub": "Jaleco",
+  "reception_en": "Earned solid praise as an early SNES horizontal shooter for its punchy visuals and satellite loadout options, though missing the arcade's two-player co-op.",
+  "reception_pt": "Recebeu bons elogios como um dos primeiros shmups horizontais do SNES pelo visual vibrante e opções de satélites, embora tenha perdido o modo cooperativo do fliperama.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Earth Defense Force (video game))",
+  "story_en": "Originally released by Jaleco in arcades in 1991 as E.D.F.: Earth Defense Force, this horizontal shoot 'em up arrived on the Super Nintendo as Super E.D.F. While removing two-player co-op, the console port expanded the experience with revamped graphics, extra polish, and selectable primary weapons paired with defensive satellite formations.",
+  "story_pt": "Lançado originalmente pela Jaleco nos fliperamas em 1991 como E.D.F.: Earth Defense Force, este jogo de nave horizontal chegou ao Super Nintendo como Super E.D.F. Embora tenha removido o modo cooperativo para dois jogadores, a versão caseira trouxe gráficos retrabalhados e seleção livre de armas primárias combinadas com formações de satélites.",
+  "trivia_en": "In the SNES version, your fighter levels up automatically as you shoot enemies, powering up your chosen weapon without needing to chase floating power-up icons.",
+  "trivia_pt": "Na versão de SNES, sua nave evolui automaticamente ao destruir inimigos, fortalecendo a arma escolhida sem precisar correr atrás de ícones flutuantes.",
+  "x_to_y": [
+    {
+      "game": "Gradius III",
+      "reason_en": "An essential SNES horizontal shoot 'em up offering deep custom weapon loadouts.",
+      "reason_pt": "Um shmup horizontal essencial do SNES com personalização profunda de armamentos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "UN Squadron",
+      "reason_en": "Delivers intense horizontal jet combat with selectable pilots and purchasable ordnance.",
+      "reason_pt": "Entrega combates aéreos horizontais intensos com pilotos selecionáveis e armas compráveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Earth Defense Force",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

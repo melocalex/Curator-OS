@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Action",
+  "hook_en": "Burst bouncing balloons with harpoons and frantic co-op teamwork across landmarks worldwide in Capcom's infectious arcade puzzle-shooter.",
+  "hook_pt": "Estoure balões quicantes com arpões e trabalho em equipe por monumentos do mundo todo neste clássico viciante da Capcom.",
+  "id": "snes_super_pang",
+  "player_en": "Co-op duos keep coming back to Panic Mode, where nonstop falling balloons turn every second into crisp, high-score survival.",
+  "player_pt": "Duplas cooperativas sempre voltam ao Panic Mode, onde uma chuva sem fim de balões transforma cada segundo em pura sobrevivência.",
+  "pub": "Capcom",
+  "reception_en": "Praised for bringing the arcade's tight action and addictive Panic Mode home intact, standing out as one of the SNES's best two-player arcade ports.",
+  "reception_pt": "Elogiado por trazer intactos o ritmo preciso do fliperama e o viciante Panic Mode, destacando-se entre os melhores portes cooperativos do SNES.",
+  "sources": "Libretro DB · Wikipedia (Super Buster Bros.)",
+  "story_en": "Originally developed in arcades by Mitchell Corporation in 1990 as Super Buster Bros. (Super Pang in Europe and Japan), Capcom ported the hit to the SNES in 1992. Armed with wire harpoons, double shots, and time-freezing pickups, players split giant bouncing spheres into smaller and smaller waves without getting touched. Alongside Tour Mode, the game included Panic Mode's endless survival rush.",
+  "story_pt": "Criado nos fliperamas pela Mitchell Corporation em 1990 como Super Buster Bros. (Super Pang fora da América do Norte), o sucesso chegou ao SNES em 1992 pelas mãos da Capcom. Usando arpões verticais, disparos duplos e itens que congelam o tempo, os jogadores dividem esferas gigantes em bolas cada vez menores sem ser atingidos. Além do modo Tour, o cartucho trouxe o frenético Panic Mode de resistência contínua.",
+  "trivia_en": "The North American SNES box and title called it Super Buster Bros., while European cartridges kept the Super Pang name.",
+  "trivia_pt": "Na América do Norte o cartucho saiu como Super Buster Bros., enquanto na Europa manteve o nome Super Pang.",
+  "x_to_y": [
+    {
+      "game": "Puzzle Bobble",
+      "reason_en": "Another snappy 16-bit arcade bubble-popping staple built for quick rounds and co-op rivalry.",
+      "reason_pt": "Outro clássico de fliperama nos 16 bits focado em estourar bolhas com ritmo rápido e disputa em dupla.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wild Guns",
+      "reason_en": "Shares snappy single-screen arcade shooting energy and intense two-player co-op reflexes on the SNES.",
+      "reason_pt": "Compartilha a adrenalina de tela fixa do fliperama e os reflexos rápidos em modo cooperativo no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Pang",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

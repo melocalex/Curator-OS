@@ -1,0 +1,42 @@
+{
+  "dev": "Tecmo",
+  "genre": "Sports",
+  "hook_en": "Bigger rosters, three-season campaigns, and sharper 16-bit gridiron action elevate Tecmo's second SNES football outing.",
+  "hook_pt": "Elencos maiores, campanhas de três temporadas e futebol americano mais refinado elevam a segunda edição da série no SNES.",
+  "id": "snes_tecmo_super_bowl_ii_special_edition",
+  "player_en": "Series enthusiasts value the expanded multi-season progression and weather effects while keeping the crisp, fast-paced controls of the original.",
+  "player_pt": "Entusiastas da série valorizam a progressão em várias temporadas e os efeitos climáticos mantendo os controles rápidos e precisos do original.",
+  "pub": "Tecmo",
+  "reception_en": "Well received by sports critics for adding meaningful depth—like multi-year seasons and coaching tweaks—without sacrificing Tecmo's signature accessibility.",
+  "reception_pt": "Bem recebido pela crítica esportiva por adicionar profundidade real — como temporadas consecutivas e ajustes de técnico — sem perder a acessibilidade marca registrada da Tecmo.",
+  "sources": "Libretro DB",
+  "story_en": "Released in 1995 for the SNES and Sega Genesis, Tecmo Super Bowl II: Special Edition refined the 1993 16-bit debut with updated NFL rosters and expanded franchise features. It introduced the ability to play across multiple consecutive seasons, track career stats, and adapt to changing weather conditions on the field. By keeping play-calling streamlined and action immediate, it bridged arcade excitement with season-long strategy.",
+  "story_pt": "Lançado em 1995 para SNES e Mega Drive, Tecmo Super Bowl II: Special Edition aprimorou a estreia 16 bits de 1993 com elencos atualizados da NFL e modo campanha expandido. O título introduziu a possibilidade de disputar várias temporadas seguidas, acompanhar recordes de carreira e lidar com mudanças climáticas em campo. Ao manter a escolha de jogadas direta e a ação imediata, equilibrou emoção arcade e estratégia de campeonato.",
+  "trivia_en": "Despite being a direct follow-up on 16-bit consoles, it carried the \"Special Edition\" subtitle to highlight its upgraded season structure and roster additions.",
+  "trivia_pt": "Mesmo sendo uma continuação direta nos consoles 16 bits, recebeu o subtítulo \"Special Edition\" para destacar a estrutura ampliada de temporadas e os novos elencos.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "The 1993 SNES original that set the 16-bit blueprint for fast-paced NFL action.",
+      "reason_pt": "O título original de 1993 no SNES que definiu o padrão 16 bits da série na NFL.",
+      "type": "series"
+    },
+    {
+      "game": "Tecmo Super Bowl III: Final Edition",
+      "reason_en": "The concluding 16-bit entry with player creation and full 1995 expansion teams.",
+      "reason_pt": "O capítulo final dos 16 bits, trazendo criação de jogadores e os novos times de expansão de 1995.",
+      "type": "series"
+    },
+    {
+      "game": "Quarterback Club",
+      "reason_en": "Offers skill challenges alongside full-field 16-bit NFL action.",
+      "reason_pt": "Oferece desafios de habilidade além das partidas completas da NFL em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Tecmo Super Bowl II - Special Edition",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

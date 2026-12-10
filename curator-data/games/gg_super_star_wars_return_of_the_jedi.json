@@ -1,0 +1,37 @@
+{
+  "dev": "Realtime Associates",
+  "genre": "Platform",
+  "hook_en": "Battle across Endor and the second Death Star with Luke, Leia, Han, Chewie, and Wicket in portable 8-bit style.",
+  "hook_pt": "Batalhe por Endor e pela segunda Estrela da Morte com Luke, Leia, Han, Chewie e Wicket em estilo portátil de 8 bits.",
+  "id": "gg_super_star_wars_return_of_the_jedi",
+  "player_en": "Retro players appreciate the impressive character roster and password system, though they warn that blind jumps and tight hitboxes make it a tough handheld challenge.",
+  "player_pt": "Jogadores retrô valorizam o elenco variado e o sistema de senhas, mas alertam que saltos cegos e colisões rígidas tornam o desafio portátil bem exigente.",
+  "pub": "Black Pearl Software",
+  "reception_en": "Noted as an ambitious late-era Game Gear port that captured the spirit of Sculptured Software's SNES hit, despite stripped-down pseudo-3D sections and choppy scrolling.",
+  "reception_pt": "Destacado como um porte ambicioso do fim da vida do Game Gear, capturando o espírito do sucesso de SNES da Sculptured Software apesar de trechos pseudo-3D simplificados.",
+  "release_date": "1995",
+  "sources": "Libretro DB; Wikipedia (Super Star Wars: Return of the Jedi)",
+  "story_en": "Developed by Realtime Associates and published by Black Pearl Software in 1995, this Game Gear adaptation condenses the SNES action-platformer Super Return of the Jedi for 8-bit hardware. Players fight from Jabba's Palace to the Battle of Endor and the Death Star II reactor core, swapping among multiple Rebel heroes.",
+  "story_pt": "Desenvolvido pela Realtime Associates e publicado pela Black Pearl Software em 1995, este jogo adapta o sucesso de ação e plataforma do SNES Super Return of the Jedi para o hardware de 8 bits do Game Gear. Os jogadores lutam do Palácio de Jabba até a Batalha de Endor e o reator da segunda Estrela da Morte, alternando entre vários heróis rebeldes.",
+  "trivia_en": "Unlike the SNES original's Mode 7 speeder-bike and Millennium Falcon sequences, the Game Gear version reimagines vehicle stages with scrolling 2D sprites.",
+  "trivia_pt": "Diferente das sequências em Mode 7 do SNES com speeder bikes e a Millennium Falcon, a versão de Game Gear recria as fases de veículo com sprites 2D rolantes.",
+  "x_to_y": [
+    {
+      "game": "Star Wars (Game Gear)",
+      "reason_en": "Earlier Game Gear Star Wars platformer covering Episode IV with Luke, Han, and Leia.",
+      "reason_pt": "Título anterior de Star Wars no Game Gear cobrindo o Episódio IV com Luke, Han e Leia.",
+      "type": "series"
+    },
+    {
+      "game": "Batman Returns (Game Gear)",
+      "reason_en": "Another atmospheric licensed action-platformer on Game Gear built around branching paths and tough boss fights.",
+      "reason_pt": "Outro jogo licenciado de ação e plataforma atmosférico no Game Gear, com rotas alternativas e chefes desafiadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Star Wars - Return of the Jedi",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

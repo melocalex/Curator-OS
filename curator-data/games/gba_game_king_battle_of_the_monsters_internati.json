@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Strategy",
+  "hook_en": "Step straight into tournament card battles with over a thousand cards in Konami's 2004 GBA duel sim.",
+  "hook_pt": "Vá direto aos duelos de torneio com mais de mil cartas no simulador oficial de 2004 da Konami no GBA.",
+  "id": "gba_game_king_battle_of_the_monsters_internati",
+  "player_en": "Purists love jumping straight to the duel menu without overworld padding, praising the tight AI and massive deck-building freedom.",
+  "player_pt": "Puristas adoram ir direto ao menu de duelos sem enrolação de mapa, elogiando a inteligência artificial firme e a grande liberdade para montar baralhos.",
+  "pub": "Konami",
+  "reception_en": "Known internationally as Yu-Gi-Oh! World Championship Tournament 2004, it earned solid marks for offering an authentic, no-frills handheld simulation of the trading card game.",
+  "reception_pt": "Conhecido internacionalmente como Yu-Gi-Oh! World Championship Tournament 2004, recebeu boas notas por entregar uma simulação autêntica e direta do card game no portátil.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "This catalog entry translates the Japanese title Yu-Gi-Oh! Duel Monsters International 2, released in the West as Yu-Gi-Oh! World Championship Tournament 2004. Stripping away story exploration, Konami centered the experience on unlocking booster packs, entering tiered tournaments, and tuning competitive decks. It became a go-to GBA cartridge for serious card strategists.",
+  "story_pt": "Esta ficha traduz o título japonês Yu-Gi-Oh! Duel Monsters International 2, lançado no Ocidente como Yu-Gi-Oh! World Championship Tournament 2004. Deixando a exploração de lado, a Konami concentrou tudo em abrir pacotes de reforço, encarar torneios por níveis e refinar estratégias competitivas. Tornou-se um cartucho obrigatório no GBA para estrategistas sérios do card game.",
+  "trivia_en": "True to its \"International\" Japanese name, the cartridge shipped with multi-language support tailored to the official global tournament ruleset.",
+  "trivia_pt": "Fiel ao nome japonês \"International\", o cartucho já trazia suporte multilíngue alinhado ao regulamento oficial dos torneios mundiais.",
+  "x_to_y": [
+    {
+      "game": "gba_game_king_world_championship_2005",
+      "reason_en": "Adds a full RPG-style town campaign onto the World Championship engine.",
+      "reason_pt": "Acrescenta uma campanha completa com exploração de cidade sobre a mesma base.",
+      "type": "series"
+    },
+    {
+      "game": "gba_game_king_destiny_tour",
+      "reason_en": "Trades pure tournament dueling for playful Yu-Gi-Oh! board-game tactics.",
+      "reason_pt": "Troca os torneios puros por partidas divertidas de tabuleiro em Yu-Gi-Oh!.",
+      "type": "series"
+    }
+  ],
+  "year": "2004",
+  "title": "Game King Battle of the Monsters - International Edition 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

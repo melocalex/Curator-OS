@@ -1,0 +1,42 @@
+{
+  "dev": "Neverland",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Pick up the blade a century after the Sinistrals' defeat in this earnest, old-school SNES fantasy RPG.",
+  "hook_pt": "Empunhe a espada um século após a queda dos Sinistrals neste clássico RPG de fantasia tradicional do Super Nintendo.",
+  "id": "snes_lufia_the_fortress_of_doom",
+  "player_en": "Retro RPG players value its charming cast, stirring Yasunori Shiono soundtrack, and nostalgic Dragon Quest-style grind, despite a high encounter rate.",
+  "player_pt": "Fãs de RPG retrô valorizam o elenco carismático, a trilha marcante de Yasunori Shiono e o clima nostálgico estilo Dragon Quest, apesar dos encontros frequentes.",
+  "pub": "Taito",
+  "reception_en": "Praised in 1993 for its dramatic prologue, clean interface, and emotional story, though some critics felt its combat stayed overly traditional.",
+  "reception_pt": "Elogiado em 1993 pelo prólogo dramático, interface limpa e história cativante, embora parte da crítica tenha considerado o combate tradicional demais.",
+  "sources": "Libretro DB · Wikipedia (Lufia & the Fortress of Doom) · Wikipedia PT",
+  "story_en": "Developed by Neverland and published by Taito in 1993 (known in Japan as Estpolis Denki), Lufia & the Fortress of Doom opens in dramatic fashion as legendary hero Maxim storms Doom Island. A century later, his descendant and childhood friend Lufia investigate the ominous return of the Sinistrals across a vast fantasy world. While its turn-based battles follow classic 16-bit conventions, its earnest writing and memorable ending earned a devoted following.",
+  "story_pt": "Desenvolvido pela Neverland e publicado pela Taito em 1993 (chamado de Estpolis Denki no Japão), Lufia & the Fortress of Doom começa de forma épica com o herói Maxim invadindo a Ilha da Perdição. Cem anos depois, seu descendente e a amiga Lufia investigam o retorno ameaçador dos Sinistrals por um vasto mundo de fantasia. Mesmo com batalhas em turnos bem tradicionais, o roteiro sensível e o desfecho marcante conquistaram uma base fiel de fãs.",
+  "trivia_en": "You actually play the climax of Maxim's century-old battle as the game's playable prologue—a bold opening that its prequel Lufia II later turned into an entire game.",
+  "trivia_pt": "O prólogo jogável coloca você diretamente no clímax da batalha de Maxim ocorrida cem anos antes — cena que mais tarde inspirou o enredo inteiro do prelúdio Lufia II.",
+  "x_to_y": [
+    {
+      "game": "Lufia II - Rise of the Sinistrals",
+      "reason_en": "The universally acclaimed prequel that expands the lore and replaces random dungeons with clever puzzles.",
+      "reason_pt": "O aclamado prelúdio que aprofunda a história e traz masmorras cheias de quebra-cabeças.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fantasy IV",
+      "reason_en": "Shares earnest early-90s SNES fantasy drama, airships, and classic turn-based quests.",
+      "reason_pt": "Compartilha o drama clássico de fantasia dos anos 90 no SNES, aeronaves e combates em turnos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dragon Quest V",
+      "reason_en": "Echoes the heartfelt generational storytelling and traditional JRPG battle rhythm.",
+      "reason_pt": "Ecoa a narrativa geracional emocionante e o ritmo tradicional de JRPG clássico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Lufia & the Fortress of Doom",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Westwood Studios",
+  "genre": "Action",
+  "hook_en": "Gather runes and harness elemental magic as a young wizard out to stop the Shadow King's curse.",
+  "hook_pt": "Reúna runas e domine magias elementais na pele de um jovem mago contra a maldição do Rei das Sombras.",
+  "id": "snes_young_merlin",
+  "player_en": "Retro adventure fans love its moody Westwood pixel art and soothing flute melodies, though cryptic backtracking and unguided puzzles test patience.",
+  "player_pt": "Fãs de aventura retrô admiram a pixel art detalhada da Westwood e a trilha suave, embora idas e vindas sem dicas e enigmas crípticos exijam paciência.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Praised for lush isometric graphics, rich sound design, and Zelda-like ambition, while criticized for maze-like progression and steep difficulty.",
+  "reception_pt": "Elogiado pelos belos gráficos isométricos, trilha envolvente e ambição ao estilo Zelda, mas criticado pelo avanço confuso e dificuldade elevada.",
+  "sources": "Libretro DB · Wikipedia (Young Merlin)",
+  "story_en": "Developed by Command & Conquer creator Westwood Studios and released on SNES in 1993-1994 via Virgin Interactive, Young Merlin casts players as the future wizard in his youth. Guided by the Lady of the Lake, Merlin explores forests, caves, and minecarts while mixing runes to cast spells against the evil Shadow King. Combining top-down action-adventure exploration with puzzle dungeons, it showcases Westwood's signature atmospheric craft.",
+  "story_pt": "Desenvolvido pela Westwood Studios — futura criadora de Command & Conquer — e lançado no SNES em 1993-1994 pela Virgin Interactive, Young Merlin apresenta o célebre mago ainda jovem. Guiado pela Dama do Lago, ele explora florestas, cavernas e trilhos de mina combinando runas mágicas para deter o Rei das Sombras. Misturando ação com vista superior e enigmas de masmorras, exibe todo o cuidado atmosférico do estúdio.",
+  "trivia_en": "Westwood's soundtrack composer Frank Klepacki—later famous for Command & Conquer's industrial rock—scored Young Merlin's gentle fantasy melodies.",
+  "trivia_pt": "O compositor Frank Klepacki, mais tarde famoso pelas trilhas de Command & Conquer, assinou as melodias de fantasia de Young Merlin.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "reason_en": "Shares top-down fantasy exploration, magic items, and dungeon puzzles on SNES.",
+      "reason_pt": "Compartilha exploração de fantasia vista de cima, itens mágicos e enigmas no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Secret of Evermore",
+      "reason_en": "Another Western-developed SNES action RPG rich in mood and alchemy.",
+      "reason_pt": "Outro RPG de ação ocidental no SNES rico em atmosfera e sistema de alquimia.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Young Merlin",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

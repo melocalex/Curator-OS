@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Shoot'em Up",
+  "hook_en": "Hang from missiles, dual-wield spread guns, and crush an alien invasion in Konami's explosive 16-bit tour de force.",
+  "hook_pt": "Pendure-se em mísseis, use duas armas ao mesmo tempo e esmague uma invasão alienígena nesta obra-prima da Konami.",
+  "id": "snes_contra_iii_the_alien_wars",
+  "player_en": "Revered for jaw-dropping Mode 7 overhead stages, blistering boss rushes, and pure two-player couch adrenaline.",
+  "player_pt": "Reverenciado pelas fases aéreas em Mode 7, pela sequência insana de chefes gigantes e pela adrenalina pura do cooperativo de sofá.",
+  "pub": "Konami",
+  "reception_en": "Critically acclaimed as a showcase of Super Nintendo hardware firepower and one of the pinnacle run-and-gun action games of the 1990s.",
+  "reception_pt": "Aclamado pela crítica como vitrine do poder do Super Nintendo e um dos auges absolutos do gênero run-and-gun nos anos 1990.",
+  "sources": "Libretro DB · Wikipedia (Contra III: The Alien Wars)",
+  "story_en": "Developed and published by Konami in 1992, Contra III: The Alien Wars propelled the NES run-and-gun icon into the 16-bit age with cinematic spectacle. Commandos Bill Rizer and Lance Bean battle the Red Falcon alien army across ruined cities, highway chases, and overhead Mode 7 battlefields. The ability to carry and swap two weapons simultaneously—or fire both at once in a frantic spin—transformed its tactical chaos.",
+  "story_pt": "Desenvolvido e publicado pela Konami em 1992, Contra III: The Alien Wars levou o ícone dos 8 bits para a era 16 bits com espetáculo cinematográfico. Os soldados Bill Rizer e Lance Bean enfrentam a invasão alienígena da Red Falcon por cidades em ruínas, perseguições em rodovias e campos de batalha em Mode 7 vistos de cima. Carregar e alternar duas armas — ou disparar ambas girando sem parar — elevou o caos tático a outro patamar.",
+  "trivia_en": "In Europe and Australia, strict censorship laws regarding human warfare led Konami to retitle the game Super Probotector: Alien Rebels and replace the human heroes with robots.",
+  "trivia_pt": "Na Europa e Austrália, regras mais rígidas sobre violência fizeram a Konami rebatizar o jogo como Super Probotector: Alien Rebels e trocar os soldados humanos por robôs.",
+  "x_to_y": [
+    {
+      "game": "Contra: Hard Corps",
+      "reason_en": "Konami's blistering Sega Genesis sibling entry with branching paths and four playable heroes.",
+      "reason_pt": "O irmão explosivo no Mega Drive, com rotas ramificadas e quatro personagens jogáveis.",
+      "type": "series"
+    },
+    {
+      "game": "Super C",
+      "reason_en": "The classic NES predecessor that sharpened Contra's side-scrolling and overhead stages.",
+      "reason_pt": "O antecessor clássico de NES que lapidou a mistura de fases laterais e aéreas da série.",
+      "type": "series"
+    },
+    {
+      "game": "Gunstar Heroes",
+      "reason_en": "Treasure's frantic 16-bit run-and-gun masterpiece born from ex-Konami talent.",
+      "reason_pt": "A obra-prima frenética de run-and-gun no Mega Drive criada por ex-desenvolvedores da Konami.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Contra III - The Alien Wars",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

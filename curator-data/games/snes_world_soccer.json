@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Hit the pitch in Sculptured Software's brisk 16-bit soccer release featuring international match action.",
+  "hook_pt": "Entre em campo nesta ágil disputa internacional de futebol 16 bits da Sculptured Software.",
+  "id": "snes_world_soccer",
+  "player_en": "Retro collectors value it as an obscure mid-generation SNES soccer curio with straightforward controls and couch-multiplayer charm.",
+  "player_pt": "Colecionadores retrô o encaram como uma curiosidade obscura do futebol no SNES, com controles diretos e diversão simples para dois jogadores.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "A low-profile SNES release remembered mainly by collectors, offering competent basic soccer fundamentals without reaching the polish of Konami's classics.",
+  "reception_pt": "Um lançamento discreto do SNES lembrado sobretudo por colecionadores, entregando o básico do futebol com competência sem alcançar o brilho da Konami.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Cataloged in retro databases as World Soccer from Sculptured Software and Electro Brain Corp., this SNES soccer entry sits alongside North American and Latin American releases like Tony Meola's Sidekicks Soccer and Super Copa. Built around accessible arcade passing, fouls, and penalty kicks, it pits national squads against each other in quick matches and tournament ladders. Its straightforward 2D pitch presentation focuses on fast two-player couch competition over deep simulation.",
+  "story_pt": "Catalogado em bases retrô como World Soccer da Sculptured Software e Electro Brain Corp., este título de futebol do SNES integra a família de lançamentos como Tony Meola's Sidekicks Soccer e Super Copa. Focado em passes diretos, faltas e cobranças de pênalti, coloca seleções frente a frente em amistosos e torneios rápidos. A apresentação 2D objetiva privilegia partidas ágeis entre amigos no sofá.",
+  "trivia_en": "Sculptured Software's SNES soccer engine was famously localized into Spanish and Portuguese in Latin America under the title Super Copa.",
+  "trivia_pt": "A base desse futebol da Sculptured Software ficou famosa na América Latina ao ser localizada em português e espanhol sob o título Super Copa.",
+  "x_to_y": [
+    {
+      "game": "Super Copa",
+      "reason_en": "Regional Latin American localization sharing Sculptured Software's soccer roots.",
+      "reason_pt": "Localização latino-americana que compartilha a mesma base da Sculptured Software.",
+      "type": "series"
+    },
+    {
+      "game": "World Cup Striker",
+      "reason_en": "Another mid-90s SNES soccer game offering quick international tournaments.",
+      "reason_pt": "Outro jogo de futebol dos anos 90 no SNES com torneios internacionais rápidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "World Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

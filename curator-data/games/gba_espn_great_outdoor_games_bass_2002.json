@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment Osaka",
+  "genre": "Hunting and Fishing",
+  "hook_en": "Cast your line across sunlit lakes and reel in trophy largemouths in Konami's pocket ESPN fishing challenge.",
+  "hook_pt": "Lance o anzol em lagos ensolarados e fisgue grandes exemplares neste desafio portátil de pesca da ESPN pela Konami.",
+  "id": "gba_espn_great_outdoor_games_bass_2002",
+  "player_en": "Retro anglers appreciate its snappy cast-and-reel rhythm, tackle customization, and relaxing pick-up-and-play tournament structure.",
+  "player_pt": "Fãs retrô elogiam o ritmo ágil entre arremesso e fisgada, a escolha de iscas e o clima relaxante dos torneios portáteis.",
+  "pub": "Konami",
+  "reception_en": "Viewed as a straightforward, modest handheld fishing spin-off that delivered solid arcade-style angling without deep simulation complexity.",
+  "reception_pt": "Recebido como um spin-off portátil direto e modesto, entregando pesca acessível em estilo arcade sem grande complexidade de simulação.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Konami Computer Entertainment Osaka during the early Game Boy Advance wave, ESPN Great Outdoor Games: Bass 2002 adapts ESPN's televised outdoor sports brand into a portable bass-fishing contest. Players navigate multiple lakes, read water conditions, select lures, and battle hooked fish across timed tournament rounds.",
+  "story_pt": "Desenvolvido pela Konami Computer Entertainment Osaka no início da era Game Boy Advance, ESPN Great Outdoor Games: Bass 2002 adapta a marca esportiva da ESPN para um torneio portátil de pesca ao robalo. O jogador navega por diferentes lagos, analisa condições da água, escolhe iscas e trava disputas cronometradas até tirar o peixe da água.",
+  "trivia_en": "Released in late 2001 ahead of its 2002 title branding, it was part of Konami's multi-title licensing partnership with ESPN across early GBA sports releases.",
+  "trivia_pt": "Lançado no fim de 2001 apesar do título 2002, o jogo fez parte da parceria de licenciamento da Konami com a ESPN em vários esportes do GBA inicial.",
+  "x_to_y": [
+    {
+      "game": "ESPN Great Outdoor Games: Bass Tournament",
+      "reason_en": "The European release sharing the same core handheld bass-fishing mechanics and tournament design.",
+      "reason_pt": "Versão europeia que compartilha a mesma base de jogabilidade e estrutura de torneios portáteis de pesca.",
+      "type": "series"
+    },
+    {
+      "game": "Sega Bass Fishing",
+      "reason_en": "If you enjoy arcade-paced lure selection and lively underwater reel battles.",
+      "reason_pt": "Para quem curte escolha rápida de iscas e brigas intensas em ritmo de arcade para fisgar o troféu.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "ESPN Great Outdoor Games - Bass 2002",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

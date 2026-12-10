@@ -1,0 +1,36 @@
+{
+  "dev": "NCS (Masaya)",
+  "genre": "Action",
+  "hook_en": "Customize your Assault Suit loadout and fight from orbital shipyards to alien deserts in Masaya's gritty 16-bit mech classic.",
+  "hook_pt": "Personalize seu Assault Suit e lute de estaleiros orbitais a desertos alienígenas no clássico sombrio de ação com mechas da Masaya.",
+  "id": "sega_juusou_kihei_leynos",
+  "player_en": "Mecha fans adore its weighty thruster movement, tactical weapon selection, and dramatic mid-mission radio chatter.",
+  "player_pt": "Fãs de mechas adoram o movimento pesado com propulsores, a escolha tática de armas e os diálogos dramáticos pelo rádio durante as missões.",
+  "pub": "NCS / DreamWorks",
+  "reception_en": "Remembered as an atmospheric, hard-as-nails cult classic—released in the West as Target Earth—that laid the groundwork for Cybernator.",
+  "reception_pt": "Lembrado como um clássico cult atmosférico e dificílimo — lançado no Ocidente como Target Earth — que preparou o terreno para Cybernator.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Masaya (NCS) and released for the Mega Drive in early 1990 (and localized in North America as Target Earth by DreamWorks), Juusou Kihei Leynos kicked off the beloved Assault Suits series. Players customize an armored Assault Suit with rifles, shields, and missiles, battling rebel cyborgs across space colonies and planetary sieges.",
+  "story_pt": "Desenvolvido pela Masaya (NCS) e lançado para Mega Drive no início de 1990 (chegando à América do Norte como Target Earth pela DreamWorks), Juusou Kihei Leynos inaugurou a aclamada série Assault Suits. O jogador equipa seu mecha blindado com rifles, escudos e mísseis para enfrentar ciborgues rebeldes em colônias espaciais e cercos planetários.",
+  "trivia_en": "Target Earth became notorious for its brutal difficulty and slightly censored Western storyline, while the original Japanese Mega Drive game later received a full HD remake on PS4 in 2015.",
+  "trivia_pt": "Target Earth ficou famoso pela dificuldade implacável e por ajustes na história ocidental, enquanto o original japonês ganhou até um remake completo em alta definição para PS4 em 2015.",
+  "x_to_y": [
+    {
+      "game": "Cybernator (Assault Suits Valken)",
+      "reason_en": "Beloved SNES sequel refining the Assault Suits formula to perfection.",
+      "reason_pt": "Aclamada sequência no SNES que refinou a fórmula de Assault Suits com maestria.",
+      "type": "series"
+    },
+    {
+      "game": "Ex-Ranza (Ranger X)",
+      "reason_en": "Must-play Mega Drive companion for fans of fast, tactical 16-bit mech action.",
+      "reason_pt": "Companheiro obrigatório no Mega Drive para fãs de ação tática com mechas em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Juusou Kihei Leynos",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

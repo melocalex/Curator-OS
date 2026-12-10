@@ -1,0 +1,36 @@
+{
+  "dev": "Mutant Productions",
+  "genre": "Sports / Ice Hockey",
+  "hook_en": "Dodge landmines, bribe refs, and brawl with skeletons in the gnarliest ice hockey match on the Genesis!",
+  "hook_pt": "Desvie de minas terrestres, suborne o juiz e brigue com esqueletos no hóquei mais insano do Mega Drive!",
+  "id": "sega_mutant_league_hockey",
+  "player_en": "90s sports-arcade fans love winning matches either by scoring goals or flattening the rival roster entirely!",
+  "player_pt": "Fãs de esportes arcade dos anos 90 adoram vencer partidas tanto marcando gols quanto nocauteando o elenco inteiro adversário!",
+  "pub": "Electronic Arts",
+  "reception_en": "Celebrated for taking EA's crisp NHL hockey engine and injecting outrageous monster humor, lethal rink hazards, and chaotic arcade brawling.",
+  "reception_pt": "Celebrado por pegar o excelente motor de hóquei NHL da EA e injetar humor monstruoso, armadilhas mortais no gelo e brigas caóticas.",
+  "sources": "Libretro DB · Wikipedia (Mutant League Hockey)",
+  "story_en": "Following 1993's Mutant League Football, Electronic Arts unleashed Mutant League Hockey on the Genesis in 1994. Built atop EA's acclaimed hockey engine, teams of skeletons, robots, and trolls battle across treacherous rinks packed with landmines, open pits, chainsaw fights, and \"Nasty Audibles\" like bribing the referee.",
+  "story_pt": "Seguindo o sucesso de Mutant League Football (1993), a Electronic Arts lançou Mutant League Hockey no Mega Drive em 1994. Construído sobre a base aclamada de hóquei da EA, times de esqueletos, robôs e trolls duelam em pistas cheias de minas, buracos no gelo, brigas com motosserras e suborno de árbitros.",
+  "trivia_en": "Just like its football sibling, you can win a Mutant League Hockey game by forfeit if you injure or kill enough of the opposing team's players!",
+  "trivia_pt": "Assim como no futebol americano da série, você pode vencer uma partida por W.O. se lesionar ou eliminar jogadores suficientes do time rival!",
+  "x_to_y": [
+    {
+      "game": "Mutant League Football",
+      "reason_en": "The 1993 gridiron predecessor packed with the same monster rosters, traps, and ref-bribing mayhem.",
+      "reason_pt": "O antecessor de futebol americano de 1993 com os mesmos elencos monstruosos, armadilhas e caos.",
+      "type": "series"
+    },
+    {
+      "game": "NHL '94",
+      "reason_en": "EA's pure, legendary 16-bit hockey engine that powers Mutant League Hockey underneath the monsters.",
+      "reason_pt": "O motor lendário de hóquei da EA em 16 bits que serve de base por trás dos monstros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mutant League Hockey",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

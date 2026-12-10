@@ -1,0 +1,36 @@
+{
+  "dev": "Visual Concepts",
+  "genre": "Adventure",
+  "hook_en": "An unreleased Looney Tunes SNES prototype where Sylvester stalks Tweety across classic cartoon gags that never hit store shelves.",
+  "hook_pt": "Um protótipo inédito do SNES em que Frajola persegue Piu-Piu entre armadilhas clássicas de desenho animado que nunca chegou às lojas.",
+  "id": "snes_sylvester_and_tweety",
+  "player_en": "Looney Tunes collectors inspect the surviving prototype for its expressive animation, though unfinished stages show it was cancelled mid-development.",
+  "player_pt": "Colecionadores analisam o protótipo preservado pelas animações expressivas, embora as fases incompletas revelem o cancelamento precoce.",
+  "pub": "Sunsoft",
+  "reception_en": "Since it was never finished or sold at retail, critical opinion centers on preservation curiosity around Sunsoft's cancelled 16-bit Warner Bros. slate.",
+  "reception_pt": "Como nunca foi concluído ou vendido nas lojas, desperta interesse principalmente pela preservação de projetos cancelados da Sunsoft nos 16 bits.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Visual Concepts for publisher Sunsoft, Sylvester and Tweety was planned as a Super Nintendo adventure starring Warner Bros.' iconic cat-and-bird rivals. Unlike the Sega Genesis game Sylvester and Tweety in Cagey Capers, this SNES project never made it to retail and was quietly shelved. Surviving prototype builds showcase early cartoon chase mechanics and lively sprite work.",
+  "story_pt": "Desenvolvido pela Visual Concepts para a publicadora Sunsoft, Sylvester and Tweety seria uma aventura de SNES estrelada pela dupla clássica da Warner Bros. Diferente do título lançado para Mega Drive (Cagey Capers), o projeto de Super Nintendo acabou engavetado antes da conclusão. Protótipos preservados exibem mecânicas iniciais de perseguição e sprites bem animados.",
+  "trivia_en": "Visual Concepts and Sunsoft successfully shipped other Looney Tunes SNES titles like Looney Tunes B-Ball and Taz-Mania before Visual Concepts became famous for NBA 2K.",
+  "trivia_pt": "A Visual Concepts e a Sunsoft chegaram a lançar outros jogos dos Looney Tunes no SNES, como Taz-Mania e Looney Tunes B-Ball, anos antes de o estúdio criar a série NBA 2K.",
+  "x_to_y": [
+    {
+      "game": "Sylvester and Tweety in Cagey Capers",
+      "reason_en": "The finished Sega Genesis platformer starring the exact same cat-and-canary rivalry.",
+      "reason_pt": "O jogo finalizado no Mega Drive estrelado pela mesma rivalidade entre Frajola e Piu-Piu.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Bugs Bunny Rabbit Rampage",
+      "reason_en": "Sunsoft's released Looney Tunes SNES platformer packed with classic Warner Bros. slapstick.",
+      "reason_pt": "O jogo oficial dos Looney Tunes lançado pela Sunsoft no SNES com humor clássico da Warner.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Sylvester and Tweety",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

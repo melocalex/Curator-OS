@@ -1,0 +1,36 @@
+{
+  "dev": "Visual Concepts",
+  "genre": "Action",
+  "hook_en": "A canceled, kid-friendly SNES edutainment prototype inviting young players to explore Mickey Mouse's playful neighborhood.",
+  "hook_pt": "Um protótipo educativo cancelado para SNES que convidava crianças a explorar a vizinhança interativa de Mickey Mouse.",
+  "id": "snes_mickey_s_playtown_adventure_a_day_of_disco",
+  "player_en": "Disney preservationists and prototype hunters enjoy exploring its charming unfinished town hub and simple minigames meant for younger audiences.",
+  "player_pt": "Preservadores da Disney e caçadores de protótipos gostam de explorar sua charmosa cidade inacabada e os minijogos simples pensados para o público infantil.",
+  "pub": "HiTech Software",
+  "reception_en": "Because Mickey's Playtown Adventure was never officially released at retail, it received no contemporary commercial reviews, surviving instead as an archival curiosity.",
+  "reception_pt": "Como Mickey's Playtown Adventure nunca foi lançado oficialmente nas lojas, não recebeu análises comerciais da época, sobrevivendo como curiosidade de preservação.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Visual Concepts for Hi Tech Expressions, Mickey's Playtown Adventure: A Day of Discovery! was designed as a gentle exploration and minigame title for young SNES players. Although previewed and largely completed, the cartridge was shelved before retail launch and later surfaced through prototype preservation.",
+  "story_pt": "Desenvolvido pela Visual Concepts para a Hi Tech Expressions, Mickey's Playtown Adventure: A Day of Discovery! foi criado como um título leve de exploração e minijogos para crianças no SNES. Apesar de divulgado e praticamente concluído, o cartucho foi engavetado antes das lojas e ressurgiu mais tarde via preservação de protótipos.",
+  "trivia_en": "Developer Visual Concepts would later transform from a 16-bit contract studio into the powerhouse behind the NBA 2K basketball franchise.",
+  "trivia_pt": "O estúdio Visual Concepts deixaria os projetos licenciados dos 16 bits anos depois para se tornar o responsável pela franquia NBA 2K.",
+  "x_to_y": [
+    {
+      "game": "Mickey's Ultimate Challenge",
+      "reason_en": "Another Hi Tech Expressions puzzle-oriented Disney title released for SNES.",
+      "reason_pt": "Outro título Disney voltado a raciocínio da Hi Tech Expressions que chegou ao SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario's Early Years! Fun with Letters",
+      "reason_en": "Shares the 16-bit preschool edutainment approach with famous mascots.",
+      "reason_pt": "Compartilha a proposta educativa infantil nos 16 bits com mascotes famosos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mickey's Playtown Adventure - A Day of Discovery!",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

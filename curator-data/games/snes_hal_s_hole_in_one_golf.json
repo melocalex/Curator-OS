@@ -1,0 +1,43 @@
+{
+  "dev": "HAL Laboratory",
+  "genre": "Sports",
+  "hook_en": "Tee off across lush 18-hole fairways with crisp wind physics and classic 3-click swing timing in HAL's early 16-bit golf sim.",
+  "hook_pt": "Dê a tacada inicial em campos de 18 buracos com física precisa de vento e o clássico medidor de três cliques neste golfe inicial da HAL.",
+  "id": "snes_hal_s_hole_in_one_golf",
+  "player_en": "Retro golf fans appreciate its snappy shot pacing, clean course elevation grids, and relaxing 16-bit fairway atmosphere.",
+  "player_pt": "Fãs de golfe retrô apreciam o ritmo ágil entre tacadas, a leitura clara de desníveis do gramado e a atmosfera relaxante dos 16 bits.",
+  "pub": "HAL Laboratory",
+  "reception_en": "Well received at launch in 1991 as a crisp, accessible showcase for SNES sports—praised for smooth green grids and intuitive club selection.",
+  "reception_pt": "Bem recebido no lançamento em 1991 como uma vitrine limpa e acessível de esporte no SNES, elogiado pelas grades do green e seleção intuitiva de tacos.",
+  "release_date": "1991-02-23",
+  "sources": "Libretro DB · Wikipedia (Hal's Hole in One Golf)",
+  "story_en": "Arriving in early 1991 for Super Famicom and shortly thereafter in the West, HAL's Hole in One Golf helped establish golf on 16-bit consoles with clean presentation and solid ball physics. Players choose clubs, account for crosswinds and bunker slopes, and compete through Stroke Play, Match Play, and Tournament modes for up to four golfers.",
+  "story_pt": "Chegando no início de 1991 ao Super Famicom e logo depois ao Ocidente, HAL's Hole in One Golf ajudou a consolidar o golfe nos 16 bits com apresentação limpa e boa física da bola. Os jogadores escolhem tacos, calculam ventos cruzados e inclinações de bancas de areia em modos Stroke, Match Play e Torneio para até quatro pessoas.",
+  "trivia_en": "Its Japanese title translates to Jumbo Ozaki's Hole in One, named after legendary Japanese golf champion Masashi \"Jumbo\" Ozaki.",
+  "trivia_pt": "Seu título original no Japão era Jumbo Ozaki's Hole in One, em homenagem ao lendário golfista japonês Masashi \"Jumbo\" Ozaki.",
+  "x_to_y": [
+    {
+      "game": "Super Tennis",
+      "reason_en": "Another crisp, foundational 1991 SNES sports title prized for pure feel and responsiveness.",
+      "reason_pt": "Outro título esportivo fundamental de 1991 no SNES elogiado pela jogabilidade precisa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "PGA Tour Golf",
+      "reason_en": "EA's deeper 16-bit golf simulation packed with real-world tournament courses.",
+      "reason_pt": "A simulação de golfe mais profunda da EA nos 16 bits com campos reais de torneio.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kirby's Dream Course",
+      "reason_en": "HAL Laboratory's brilliantly whimsical golf spin-off starring Kirby on isometric obstacle greens.",
+      "reason_pt": "O criativo spin-off de golfe da própria HAL Laboratory estrelado por Kirby em tabuleiros isométricos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "HAL's Hole in One Golf",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

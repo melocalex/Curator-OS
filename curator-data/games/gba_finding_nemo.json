@@ -1,0 +1,36 @@
+{
+  "dev": "Vicarious Visions",
+  "genre": "Adventure",
+  "hook_en": "Swim across vibrant coral reefs as Marlin, Dory, and Nemo in Vicarious Visions' colorful Pixar GBA adventure.",
+  "hook_pt": "Nade por recifes vibrantes com Marlin, Dory e Nemo nesta aventura colorida da Pixar criada pela Vicarious Visions para o GBA.",
+  "id": "gba_finding_nemo",
+  "player_en": "Handheld players highlight its bright underwater pixel art and approachable puzzle-action stages tailored for younger audiences.",
+  "player_pt": "Jogadores portáteis destacam a pixel art submarina vibrante e as fases acessíveis de ação e quebra-cabeça pensadas para o público jovem.",
+  "pub": "THQ",
+  "reception_en": "Met with mixed-to-positive reactions from critics, who liked the charming visuals and film voice clips while noting repetitive fetch goals.",
+  "reception_pt": "Recebido com opiniões mistas a positivas pela crítica, que elogiou o visual encantador e trechos do filme, mas apontou objetivos repetitivos.",
+  "sources": "Libretro DB · Wikipedia (Finding Nemo (video game))",
+  "story_en": "Developed by Vicarious Visions separately from Traveller's Tales' console editions, the 2003 Game Boy Advance version of Finding Nemo translates Disney and Pixar's hit film into an overhead and side-scrolling underwater adventure. Switching between Marlin, Dory, and Nemo, players navigate currents, dodge predators, and solve light switch puzzles across movie landmarks.",
+  "story_pt": "Desenvolvido pela Vicarious Visions separadamente das edições de console da Traveller's Tales, Finding Nemo no Game Boy Advance (2003) adapta o sucesso da Disney e Pixar para uma aventura submarina portátil. Alternando entre Marlin, Dory e Nemo, o jogador enfrenta correntezas, evita predadores e resolve enigmas leves pelos cenários do filme.",
+  "trivia_en": "The GBA cartridge became one of the best-selling licensed handheld releases of its era, riding the massive box-office wave of Pixar's 2003 film.",
+  "trivia_pt": "O cartucho de GBA tornou-se um dos títulos licenciados mais vendidos da época, impulsionado pelo fenômeno de bilheteria do filme da Pixar em 2003.",
+  "x_to_y": [
+    {
+      "game": "Finding Nemo: The Continuing Adventures",
+      "reason_en": "The direct 2004 GBA follow-up continuing the reef's mini-game and underwater adventures.",
+      "reason_pt": "A continuação direta de 2004 no GBA expandindo as aventuras submarinas e minijogos no recife.",
+      "type": "series"
+    },
+    {
+      "game": "Lilo & Stitch",
+      "reason_en": "If you enjoy bright, faithful Disney animated film tie-ins on the Game Boy Advance.",
+      "reason_pt": "Para quem curte adaptações coloridas e fiéis de animações da Disney no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Finding Nemo",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

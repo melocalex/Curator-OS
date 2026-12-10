@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy",
+  "hook_en": "Command Allied or Imperial Japanese carrier fleets across the vast Pacific in Koei's sweeping naval wargame.",
+  "hook_pt": "Comande frotas de porta-aviões dos Aliados ou do Japão Imperial pelo imenso Pacífico neste amplo wargame naval da Koei.",
+  "id": "snes_p_t_o_pacific_theater_of_operations",
+  "player_en": "Prized by strategy buffs for deep carrier logistics, night surface battles, and historical admirals, even with daunting menu depth.",
+  "player_pt": "Apreciado por fãs de estratégia pela logística profunda de porta-aviões, batalhas noturnas de superfície e almirantes históricos, mesmo com menus densos.",
+  "pub": "Koei",
+  "reception_en": "Praised by serious strategy fans as one of the most thorough WWII naval simulations ever packed onto a 16-bit cartridge.",
+  "reception_pt": "Elogiado por entusiastas de estratégia como uma das simulações navais da Segunda Guerra mais completas já colocadas em um cartucho de 16 bits.",
+  "sources": "Libretro DB",
+  "story_en": "Released on SNES in 1993, Koei's P.T.O.: Pacific Theater of Operations recreates the sprawling naval and island-hopping conflict between Allied and Japanese forces. Players allocate national budgets, commission warships, organize carrier task forces, and coordinate air-sea strikes across nine scenarios from Pearl Harbor to 1945. Detailed fleet formation orders and fuel-supply management reward cautious strategic foresight.",
+  "story_pt": "Lançado no SNES em 1993, P.T.O.: Pacific Theater of Operations da Koei recria o vasto conflito naval e de ilhas entre forças Aliadas e japonesas. Os jogadores distribuem orçamentos nacionais, constroem navios de guerra, formam forças-tarefa e coordenam ataques aeronavais em nove cenários, de Pearl Harbor a 1945. Ordens detalhadas de formação de frota e gestão de combustível recompensam visão estratégica.",
+  "trivia_en": "In Japan, the series is known as Teitoku no Ketsudan (\"Admiral's Decision\") and spawned four mainline entries across computers and consoles.",
+  "trivia_pt": "No Japão, a série se chama Teitoku no Ketsudan (\"A Decisão do Almirante\") e gerou quatro títulos principais entre computadores e consoles.",
+  "x_to_y": [
+    {
+      "game": "P.T.O. II - Pacific Theater of Operations",
+      "reason_en": "Expanded 1995 sequel adding deeper diplomacy, air-raid tactics, and clearer interfaces.",
+      "reason_pt": "Sequência expandida de 1995 com diplomacia mais profunda, táticas aéreas e interface mais clara.",
+      "type": "series"
+    },
+    {
+      "game": "Operation Europe - Path to Victory 1939-45",
+      "reason_en": "Koei's land-war counterpart focusing on European tank and infantry campaigns.",
+      "reason_pt": "Contraparte terrestre da Koei focada em campanhas de tanques e infantaria na Europa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "P.T.O. - Pacific Theater of Operations",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

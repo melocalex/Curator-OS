@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An unverified GBA catalog entry evoking dinosaur-era action and lost-island survival.",
+  "hook_pt": "Um registro não verificado do catálogo de GBA que evoca ação na era dos dinossauros e sobrevivência em ilhas perdidas.",
+  "id": "gba_prehistoric_island",
+  "player_en": "Unknown outside deep ROM archives, with retro action fans often confusing the name with SNK's Prehistoric Isle arcade shooters.",
+  "player_pt": "Desconhecido fora de arquivos profundos de ROMs, sendo frequentemente confundido pelo nome com os shooters Prehistoric Isle da SNK.",
+  "pub": "Unknown",
+  "reception_en": "No official reviews or contemporary reception records exist for this undocumented GBA listing.",
+  "reception_pt": "Não existem análises oficiais nem registros de recepção da época para esta listagem sem documentação no GBA.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Listed as Prehistoric island without confirmed developer, publisher, or release year, this title has no verified commercial GBA release history. Its name closely echoes SNK's Prehistoric Isle arcade shmups or translated dinosaur-themed handheld entries, remaining an archival curiosity.",
+  "story_pt": "Listado como Prehistoric island sem estúdio, publicadora ou ano confirmados, este título não possui histórico oficial de lançamento comercial no GBA. O nome lembra os jogos de nave Prehistoric Isle da SNK ou adaptações traduzidas com dinossauros, permanecendo uma curiosidade de arquivo.",
+  "trivia_en": "Dinosaur and caveman themes were enduring staples across both 1990s arcades and early-2000s handheld catalogs.",
+  "trivia_pt": "Temas de dinossauros e homens das cavernas foram presenças constantes tanto nos arcades dos anos 90 quanto nos catálogos portáteis dos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Prehistorik Man (GBA)",
+      "reason_en": "For verified, wacky caveman-and-dinosaur platforming on Game Boy Advance.",
+      "reason_pt": "Para plataforma oficial e bem-humorada com homens das cavernas e dinossauros no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Prehistoric Isle 2 (Arcade / Neo Geo)",
+      "reason_en": "The classic SNK dinosaur shoot-'em-up sharing a remarkably similar title.",
+      "reason_pt": "O clássico shoot-'em-up de dinossauros da SNK que divide um título bastante parecido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Prehistoric island",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

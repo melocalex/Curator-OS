@@ -1,0 +1,36 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Lightgun Shooter",
+  "hook_en": "Blast legions of T-800 endoskeletons and liquid-metal T-1000 ambushes in this gritty port of Midway's arcade shooter.",
+  "hook_pt": "Derreta hordas de exterminadores T-800 e sobreviva às emboscadas do T-1000 nesta conversão fiel do fliperama da Midway.",
+  "id": "snes_t2_the_arcade_game",
+  "player_en": "Players love plugging in the Super Scope or SNES Mouse for crisp crosshairs, especially when blasting trucks down the LA aqueduct.",
+  "player_pt": "Jogadores adoram usar a Super Scope ou o Mouse do SNES para mirar com precisão, especialmente na perseguição pelo aqueduto.",
+  "pub": "Midway",
+  "reception_en": "Regarded as one of the sharpest 16-bit ports of Midway's coin-op hit, praised for preserving digitized actors and supporting three control styles.",
+  "reception_pt": "Considerado uma das melhores conversões 16 bits do sucesso da Midway, elogiado pelos sprites digitalizados e suporte a três tipos de controle.",
+  "sources": "Libretro DB · Wikipedia (Terminator 2: Judgment Day (arcade game))",
+  "story_en": "Developed alongside James Cameron's 1991 blockbuster by Midway with digitized cast footage, Terminator 2: Judgment Day arrived on SNES in 1993–1994 via Probe/Ocean and Acclaim/Midway. Players blast through Cyberdyne labs, Skynet's future war, and highway chases using machine guns, rockets, and cooling blasts against the T-1000. Unlike many console ports, it supported the standard pad, SNES Mouse, and Super Scope light gun.",
+  "story_pt": "Criado pela Midway em paralelo ao filme de 1991 com atores digitalizados, o fliperama de Terminator 2 chegou ao SNES entre 1993 e 1994. Os jogadores atravessam a guerra futura da Skynet, os laboratórios da Cyberdyne e perseguições na rodovia disparando metralhadoras e mísseis contra o T-1000. O cartucho oferece suporte completo ao controle padrão, ao Mouse do SNES e à bazuca Super Scope.",
+  "trivia_en": "Actors Arnold Schwarzenegger, Robert Patrick, and Eddie Furlong all filmed dedicated blue-screen poses for Midway's arcade sprites.",
+  "trivia_pt": "Arnold Schwarzenegger, Robert Patrick e Edward Furlong gravaram poses exclusivas em fundo azul para os sprites digitalizados do fliperama.",
+  "x_to_y": [
+    {
+      "game": "Revolution X",
+      "reason_en": "Midway's follow-up digitized rail shooter using a very similar arcade engine on SNES.",
+      "reason_pt": "Outro jogo de tiro sobre trilhos da Midway com sprites digitalizados no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Yoshi's Safari",
+      "reason_en": "Another great showcase if you have a Super Scope ready for living-room target shooting.",
+      "reason_pt": "Outra ótima pedida para quem quer aproveitar a bazuca Super Scope no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "T2 - The Arcade Game",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

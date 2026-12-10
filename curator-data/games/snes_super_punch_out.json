@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D3",
+  "genre": "Sports",
+  "hook_en": "Read every twitch, slip heavy hooks, and unleash knockout Super Punches against an outrageous roster of arcade-style boxers.",
+  "hook_pt": "Leia cada finta, desvie no limite e solte Super Socos avassaladores contra um elenco caricato de boxeadores no ringue.",
+  "id": "snes_super_punch_out",
+  "player_en": "Speedrunners and arcade fans dissect opponent tells frame by frame, chasing single-digit second knockouts across all four circuits.",
+  "player_pt": "Speedrunners e fãs estudam cada sinal dos oponentes quadro a quadro para nocautear adversários em poucos segundos nos quatro circuitos.",
+  "pub": "Nintendo",
+  "reception_en": "Praised for its huge animated fighters, responsive dodge-and-counter flow, and endlessly replayable Time Attack routes, standing tall beside its NES classic.",
+  "reception_pt": "Elogiado pelos lutadores gigantes bem animados, contra-ataques precisos e modo Time Attack viciante, mantendo o brilho do clássico de NES.",
+  "sources": "Libretro DB · Wikipedia (Super Punch-Out!!)",
+  "story_en": "Developed by Nintendo R&D3 and launched first in North America in October 1994, Super Punch-Out!! replaced Little Mac with an unnamed blonde contender climbing four championship circuits. Borrowing the translucent wireframe fighter from the 1984 arcade games, the SNES entry added rapid-fire jabs, charged Super Punches, and dizzying counter windows. Every challenger—from Bear Hugger to Nick Bruiser—acted like a rhythmic puzzle to crack.",
+  "story_pt": "Desenvolvido pela Nintendo R&D3 e lançado primeiro na América do Norte em outubro de 1994, Super Punch-Out!! colocou um desafiante inédito para encarar quatro circuitos de boxe repletos de rivais excêntricos. Recuperando a silhueta translúcida dos fliperamas de 1984, o título do SNES trouxe sequências rápidas de jabs e o Super Soco carregado. Cada adversário, de Bear Hugger a Nick Bruiser, funciona como um quebra-cabeça de reflexos.",
+  "trivia_en": "Though released in North America in 1994 and Europe in 1995, Japan only received the game in 1998 via Nintendo Power flash-RAM kiosk cartridges.",
+  "trivia_pt": "Apesar de sair no Ocidente entre 1994 e 1995, o Japão só recebeu o jogo em 1998 por meio dos cartuchos regraváveis do serviço Nintendo Power.",
+  "x_to_y": [
+    {
+      "game": "Punch-Out!!",
+      "reason_en": "The NES original that perfected pattern-reading boxing comedy and tight dodge timing.",
+      "reason_pt": "O clássico de NES que consagrou as esquivas precisas e os padrões caricatos dos oponentes.",
+      "type": "series"
+    },
+    {
+      "game": "Punch-Out!! (Wii)",
+      "reason_en": "Revived the series' theatrical fighters and sharp counter-punching rhythm years later.",
+      "reason_pt": "Retomou anos depois o elenco teatral e o ritmo cirúrgico de contra-ataques da série.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Punch-Out!!",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

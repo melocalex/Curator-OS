@@ -1,0 +1,43 @@
+{
+  "dev": "Audiogenic Software",
+  "genre": "Puzzle / Platform",
+  "hook_en": "Redirect swarms of Springfield rats into bizarre rodent traps in Krusty the Clown's clever Lemmings-meets-Simpsons puzzler!",
+  "hook_pt": "Guie hordas de ratos por armadilhas malucas de Springfield neste inteligente quebra-cabeça estrelado pelo palhaço Krusty!",
+  "id": "snes_krusty_s_super_fun_house",
+  "player_en": "Retro fans appreciate its genuinely clever puzzle design, humorous cameos from Homer and Bart, and snappy mouse support on the SNES.",
+  "player_pt": "Fãs retrô elogiam o desenho inteligente dos quebra-cabeças, as participações bem-humoradas de Homer e Bart e o ótimo suporte ao mouse do SNES.",
+  "pub": "Acclaim",
+  "reception_en": "Critics praised Krusty's Super Fun House in 1992 as one of the sharpest early Simpsons games, standing out for thoughtful puzzle mechanics rather than generic platforming.",
+  "reception_pt": "A crítica elogiou Krusty's Super Fun House em 1992 como um dos melhores jogos iniciais dos Simpsons, destacando-se pelos quebra-cabeças bem pensados em vez de ação genérica.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Krusty's Fun House)",
+  "story_en": "Developed by British studio Audiogenic Software and published by Acclaim in 1992, Krusty's Super Fun House challenges players to clear Krusty's multi-room Fun House of an endless rat infestation. By rearranging blocks, pipes, and fans while fending off pests with pies, Krusty guides the marching rodents straight into traps operated by Bart, Homer, Sideshow Mel, and Corporal Punishment.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Audiogenic Software e publicado pela Acclaim em 1992, Krusty's Super Fun House desafia o jogador a livrar a casa de diversões do palhaço de uma infestação de ratos. Reorganizando blocos, canos e ventiladores enquanto joga tortas em pragas, Krusty encaminha os roedores direto para armadilhas operadas por Bart, Homer e Sideshow Mel.",
+  "trivia_en": "The game actually began life as Rat-Trap for the Amiga before Audiogenic and Fox licensed The Simpsons to star Krusty!",
+  "trivia_pt": "O projeto nasceu originalmente como um jogo chamado Rat-Trap para Amiga, antes de a Audiogenic e a Fox adaptarem a ideia para o universo dos Simpsons com Krusty!",
+  "x_to_y": [
+    {
+      "game": "Lemmings",
+      "reason_en": "Shares the British computer lineage of guiding mindless creatures past traps to an exit.",
+      "reason_pt": "Compartilha a linhagem britânica de guiar criaturas em fila através de obstáculos até o objetivo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Simpsons: Bart's Nightmare",
+      "reason_en": "Another quirky early-90s SNES Simpsons outing filled with bizarre show humor.",
+      "reason_pt": "Outra aventura bizarra dos Simpsons no início dos anos 90 para o SNES cheia de humor da série.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "King Arthur's World",
+      "reason_en": "Offers similar trap-dodging path-puzzle tactics enhanced by Super NES Mouse support.",
+      "reason_pt": "Oferece táticas semelhantes de guiar unidades por armadilhas com suporte ao Super NES Mouse.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Krusty's Super Fun House",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

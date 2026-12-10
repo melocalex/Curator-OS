@@ -1,0 +1,37 @@
+{
+  "dev": "Now Production",
+  "genre": "Platform",
+  "hook_en": "Glide with floppy-eared charm and solve clever wind-ring puzzles to wake a slumbering ruler in the Empire of Jillius.",
+  "hook_pt": "Plane com suas orelhas longas e resolva enigmas com anéis de vento para despertar o imperador adormecido em Jillius.",
+  "id": "gba_klonoa_empire_of_dreams",
+  "player_en": "Retro puzzle-platformer fans adore its tight level design, soaring soundtrack, and brain-teasing balance of action and logic.",
+  "player_pt": "Fãs de plataforma e puzzle adoram o design enxuto das fases, a trilha encantadora e o equilíbrio inteligente entre ação e raciocínio.",
+  "pub": "Infogrames",
+  "reception_en": "Critically acclaimed upon release, Klonoa: Empire of Dreams became an early standout in the GBA library for its smart puzzles and charming presentation.",
+  "reception_pt": "Muito elogiado no lançamento, Klonoa: Empire of Dreams se destacou logo cedo no GBA pelos quebra-cabeças engenhosos e apresentação carismática.",
+  "release_date": "2001-07-19",
+  "sources": "Libretro DB · Wikipedia (Klonoa: Empire of Dreams)",
+  "story_en": "Developed by Now Production and set between Door to Phantomile and Lunatea's Veil, Klonoa: Empire of Dreams shifts the series from 2.5D action into crisp 2D puzzle-platforming. Sent to the sleep-obsessed Empire of Jillius, Klonoa uses his Wind Bullet to grab enemies, double-jump across gaps, and flip switches across over 40 tightly crafted stages.",
+  "story_pt": "Desenvolvido pela Now Production e situado entre Door to Phantomile e Lunatea's Veil, Klonoa: Empire of Dreams adapta a série para um formato 2D focado em quebra-cabeças. No Império de Jillius, onde sonhar é proibido, Klonoa usa seu Wind Bullet para agarrar inimigos, realizar saltos duplos e acionar mecanismos em mais de 40 fases bem boladas.",
+  "trivia_en": "Unlike the console entries, Empire of Dreams was one of the earliest third-party GBA games to build its entire pacing around single-screen logic puzzles and boss battles.",
+  "trivia_pt": "Diferente dos jogos de console, Empire of Dreams foi um dos primeiros títulos do GBA a estruturar todo o ritmo em enigmas precisos e lutas contra chefes.",
+  "x_to_y": [
+    {
+      "game": "Klonoa 2: Dream Champ Tournament",
+      "reason_en": "Direct GBA sequel expanding the puzzle-platforming formula with tougher stages.",
+      "reason_pt": "Sequência direta no GBA que amplia a fórmula de plataforma e puzzle com fases mais desafiadoras.",
+      "type": "series"
+    },
+    {
+      "game": "Mario vs. Donkey Kong",
+      "reason_en": "Shares bite-sized, brain-teasing stages where movement and item placement are everything.",
+      "reason_pt": "Compartilha fases curtas e criativas em que posicionamento e raciocínio são essenciais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Klonoa - Empire of Dreams",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

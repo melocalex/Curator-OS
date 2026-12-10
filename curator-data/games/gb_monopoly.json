@@ -1,0 +1,37 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Board",
+  "hook_en": "Buy Boardwalk, dodge Park Place rent, and bankrupt rivals on the road in Parker Brothers' crisp portable Monopoly adaptation.",
+  "hook_pt": "Compre propriedades, cobre aluguéis pesados e leve rivais à falência na estrada nesta adaptação portátil clássica de Monopoly.",
+  "id": "gb_monopoly",
+  "player_en": "Board-game fans appreciate the animated token charm, snappy automated banking, and ability to pass one Game Boy around for multiplayer.",
+  "player_pt": "Fãs de jogos de tabuleiro apreciam os peões animados, o banco automatizado rápido e a opção de passar um único Game Boy entre amigos.",
+  "pub": "Parker Brothers",
+  "reception_en": "Praised at launch as an accurate, surprisingly lively handheld rendition of the tabletop classic with smart pace-speeding AI options.",
+  "reception_pt": "Elogiado no lançamento como uma versão portátil fiel e surpreendentemente animada do clássico de tabuleiro, com boa inteligência artificial.",
+  "release_date": "1991-12-01",
+  "sources": "Libretro DB · Wikipedia (Monopoly video games)",
+  "story_en": "Developed by Sculptured Software and published by Parker Brothers in 1991, Monopoly brought the iconic real-estate board game to the original Game Boy. Supporting up to four players via pass-and-play or AI opponents with distinct personalities, it pairs classic property trading with cheerful pixel animations for dice rolls and Chance cards.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Parker Brothers em 1991, Monopoly levou o icônico jogo imobiliário de tabuleiro ao Game Boy original. Com suporte para até quatro jogadores no mesmo aparelho ou contra oponentes de IA com personalidades próprias, une negociações clássicas a animações simpáticas nos dados e cartas.",
+  "trivia_en": "Japan received an entirely separate Famicom/Game Boy Monopoly ecosystem from Tomy, while Sculptured Software's 1991 Game Boy edition shared design DNA with its NES and SNES counterparts.",
+  "trivia_pt": "Enquanto o Japão teve adaptações próprias da Tomy, a edição ocidental de 1991 da Sculptured Software compartilhou a mesma base de design de suas versões de NES e SNES.",
+  "x_to_y": [
+    {
+      "game": "Chessmaster",
+      "reason_en": "Another essential tabletop classic faithfully adapted for early Game Boy play.",
+      "reason_pt": "Outro clássico indispensável de tabuleiro adaptado com fidelidade para o Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Uno",
+      "reason_en": "Brings crisp pass-and-play card table fun to the handheld lineup.",
+      "reason_pt": "Traz a diversão direta dos jogos de cartas em grupo para a linha portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Monopoly",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

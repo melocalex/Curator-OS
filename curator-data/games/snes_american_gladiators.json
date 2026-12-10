@@ -1,0 +1,36 @@
+{
+  "dev": "Imagitec Design",
+  "genre": "Action",
+  "hook_en": "Sprint, climb The Wall, and dodge foam cannons in an athletic 16-bit showdown inspired by the hit 1989 TV game show.",
+  "hook_pt": "Escale A Parede, desvie de canhões e enfrente provas atléticas nesta adaptação 16-bit do famoso programa de TV americano.",
+  "id": "snes_american_gladiators",
+  "player_en": "Fans of the classic TV show get a kick out of seeing Nitro and Laser in pixel form, though many find the controls awkward and unforgiving.",
+  "player_pt": "Fãs do programa clássico se divertem vendo Nitro e Laser em pixels, embora muitos achem os controles travados e punitivos.",
+  "pub": "GameTek",
+  "reception_en": "Met with mixed reviews at launch, commended for faithfully recreating events like Assault and The Eliminator while faulted for stiff responsiveness.",
+  "reception_pt": "Teve críticas mistas no lançamento, elogiado por recriar provas como Assault e The Eliminator, mas criticado pela resposta travada dos comandos.",
+  "sources": "Libretro DB; Wikipedia (American Gladiators (video game))",
+  "story_en": "Following the 1991 NES release, Imagitec Design developed the 1993 Super NES port for GameTek based on the popular syndicated competition series. Contenders compete against powerhouse Gladiators across signature trials including Joust, Powerball, The Wall, Assault, and the final Eliminator obstacle course.",
+  "story_pt": "Após a versão de NES em 1991, a Imagitec Design desenvolveu o port de 1993 para Super NES pela GameTek baseado na famosa competição televisiva. Os participantes enfrentam os Gladiadores em provas marcantes como Joust, Powerball, The Wall, Assault e o percurso final Eliminator.",
+  "trivia_en": "The SNES version added voice samples and richer 16-bit arenas compared to the earlier 8-bit NES cartridge.",
+  "trivia_pt": "A versão de SNES adicionou vozes digitalizadas e arenas 16-bit mais detalhadas em relação ao cartucho anterior de NES.",
+  "x_to_y": [
+    {
+      "game": "Double Dare (NES)",
+      "reason_en": "Another GameTek television game show adaptation built around chaotic physical challenges.",
+      "reason_pt": "Outra adaptação televisiva da GameTek centrada em provas físicas e gincanas caóticas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "WWF Royal Rumble",
+      "reason_en": "Early-90s televised spectacle brought to SNES with arcade button-mashing energy.",
+      "reason_pt": "Espetáculo televisivo do início dos anos 90 levado ao SNES com energia de arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "American Gladiators",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

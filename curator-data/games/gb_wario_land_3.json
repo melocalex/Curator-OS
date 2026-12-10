@@ -1,0 +1,42 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Platform",
+  "hook_en": "Unlock trapped music-box magic with Wario's comical transformations in a puzzle-platforming masterpiece.",
+  "hook_pt": "Liberte a magia de uma caixa de música com as transformações cômicas de Wario nesta obra-prima portátil.",
+  "id": "gb_wario_land_3",
+  "player_en": "Celebrated by puzzle-platformer devotees for its genius Metroidvania-like world map, day/night cycles, and zero-death transformation puzzles.",
+  "player_pt": "Celebrado por fãs de plataforma e quebra-cabeça pelo mapa interconectado estilo Metroidvania, ciclos de dia e noite e enigmas baseados em transformações.",
+  "pub": "Nintendo",
+  "reception_en": "Widely acclaimed as one of the finest games ever made for the Game Boy Color, earning rave reviews for clever progression and endless charm.",
+  "reception_pt": "Amplamente aclamado como um dos melhores jogos já criados para o Game Boy Color, com elogios à progressão inteligente e ao carisma inesquecível.",
+  "sources": "Wikipedia (Wario Land 3)",
+  "story_en": "Released in 2000 by Nintendo R&D1 for the Game Boy Color, Wario Land 3 traps Wario inside a mysterious music box world. Building on Wario Land II's invincibility, Wario starts with almost no moves and gradually unlocks abilities and new keys across 25 stages that morph between day and night as he seeks five hidden music boxes.",
+  "story_pt": "Lançado em 2000 pela Nintendo R&D1 para o Game Boy Color, Wario Land 3 aprisiona Wario dentro do mundo mágico de uma caixa de música. Evoluindo a invencibilidade de Wario Land II, Wario começa quase sem golpes e desbloqueia habilidades e chaves em 25 fases que mudam entre dia e noite.",
+  "trivia_en": "Wario Land 3 swaps traditional platforming lives for a golf-style mini-challenge to open secret doors, alongside comical states like Vampire Wario and Flaming Wario.",
+  "trivia_pt": "Wario Land 3 troca vidas tradicionais por um minijogo de golfe para abrir portas secretas, além de formas hilárias como Wario Vampiro e Wario em Chamas.",
+  "x_to_y": [
+    {
+      "game": "Wario Land II",
+      "reason_en": "The 1998 predecessor that pioneered Wario's invincible puzzle transformations.",
+      "reason_pt": "O antecessor de 1998 que inaugurou as transformações invencíveis de Wario.",
+      "type": "series"
+    },
+    {
+      "game": "Wario Land 4 (GBA)",
+      "reason_en": "The dazzling Game Boy Advance sequel bringing back speed-run treasure dashes.",
+      "reason_pt": "A sequência vibrante no Game Boy Advance com fugas cronometradas empolgantes.",
+      "type": "series"
+    },
+    {
+      "game": "Shantae (Game Boy Color)",
+      "reason_en": "Transformation-driven exploration and top-notch GBC pixel craftsmanship.",
+      "reason_pt": "Exploração guiada por transformações e pixel art primorosa no GBC.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Wario Land 3",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

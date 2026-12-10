@@ -1,0 +1,36 @@
+{
+  "dev": "Tahoe",
+  "genre": "Adventure",
+  "hook_en": "Rollerblade down the boardwalk, cruise in a pink convertible, and hit the runway to become top supermodel in this 1993 Barbie title.",
+  "hook_pt": "Ande de patins no calçadão, dirija um conversível rosa e brilhe nas passarelas para virar supermodelo neste clássico da Barbie de 1993.",
+  "id": "snes_barbie_super_model",
+  "player_en": "Nostalgic players fondly recall the bright pastel stages and dress-up sequences, even though the arcade minigames are fairly simple.",
+  "player_pt": "Jogadores nostálgicos lembram com carinho das fases em tons pastel e das trocas de figurino, ainda que os minigames sejam bem simples.",
+  "pub": "HiTech Software",
+  "reception_en": "Viewed at the time as a lighthearted licensed title aimed squarely at young fans, with colorful presentation and straightforward minigames.",
+  "reception_pt": "Visto na época como um jogo licenciado leve e direto para o público infantil, com visual colorido e minigames descompromissados.",
+  "sources": "Libretro DB; Wikipedia (Barbie: Super Model)",
+  "story_en": "Developed by Tahoe Software and published by Hi Tech Expressions in 1993 across SNES, Genesis, and MS-DOS, Barbie: Super Model mixes side-scrolling action stages with fashion preparation. Players guide Barbie on rollerblades, skis, and motorcycles while dodging mishaps to earn magazine shoots and runway fame.",
+  "story_pt": "Desenvolvido pela Tahoe Software e publicado pela Hi Tech Expressions em 1993 para SNES, Mega Drive e MS-DOS, Barbie: Super Model mistura fases de ação lateral com desfiles de moda. A jogadora guia Barbie de patins, esqui e moto desviando de imprevistos para conquistar ensaios fotográficos e fama nas passarelas.",
+  "trivia_en": "A second player can join via turn-based fashion rounds, competing to coordinate outfits and runway poses.",
+  "trivia_pt": "Uma segunda pessoa pode participar em rodadas alternadas de moda, competindo na escolha de looks e poses na passarela.",
+  "x_to_y": [
+    {
+      "game": "Barbie (NES)",
+      "reason_en": "Earlier 8-bit Hi Tech Expressions adventure starring Barbie across dreamlike stages.",
+      "reason_pt": "Aventura anterior da Hi Tech Expressions no NES estrelada pela Barbie em cenários de sonho.",
+      "type": "series"
+    },
+    {
+      "game": "Barbie Vacation Adventure",
+      "reason_en": "The unreleased 16-bit follow-up planned by Hi Tech Expressions in 1994.",
+      "reason_pt": "A continuação 16-bit planejada pela Hi Tech Expressions em 1994 que acabou não lançada.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Barbie Super Model",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

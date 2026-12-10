@@ -1,0 +1,36 @@
+{
+  "dev": "Elite Systems",
+  "genre": "Sports",
+  "hook_en": "Dash down a fast, Mode-7-tilted pitch in this British arcade soccer hit also known as Striker.",
+  "hook_pt": "Corra por um gramado veloz inclinado em Mode 7 neste sucesso britânico também conhecido como Striker.",
+  "id": "snes_world_soccer_94_road_to_glory",
+  "player_en": "Players love its breakneck pace, forgiving arcade shooting, and chaotic indoor five-a-side mode that turns matches into nonstop action.",
+  "player_pt": "Jogadores adoram o ritmo acelerado, os chutes fáceis de encaixar e o caótico modo indoor de cinco contra cinco sem pausas.",
+  "pub": "Rage Software",
+  "reception_en": "Warmly received in Europe as Striker, praised for smooth scrolling, crisp ball control, and addictive multiplayer indoor tournaments.",
+  "reception_pt": "Muito bem recebido na Europa como Striker, elogiado pela rolagem suave, bom domínio de bola e torneios indoor viciantes em grupo.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Developed by Rage Software and Elite Systems after their acclaimed 16-bit Amiga hit Striker, this 1993 SNES release arrived in North America as World Soccer 94: Road to Glory. It brings 64 international teams, editable formations, and a unique indoor arena mode where the ball rebounds off walls for zero-stoppage play. Mode 7 perspective gives the vertical pitch a sweeping sense of depth as teams sprint toward goal.",
+  "story_pt": "Desenvolvido pela Rage Software e Elite Systems após o sucesso Striker no Amiga, este lançamento de 1993 chegou à América do Norte como World Soccer 94: Road to Glory. O jogo traz 64 seleções, táticas editáveis e um modo indoor em que a bola rebate nas paredes sem sair de campo. O Mode 7 confere profundidade à perspectiva vertical do gramado durante as arrancadas ao gol.",
+  "trivia_en": "A spiritual precursor to World Cup Striker, the game was published in North America by Atlus under the Road to Glory subtitle ahead of the 1994 World Cup.",
+  "trivia_pt": "Precursor direto de World Cup Striker, o título ganhou o subtítulo Road to Glory nos EUA às vésperas da Copa de 1994.",
+  "x_to_y": [
+    {
+      "game": "World Cup Striker",
+      "reason_en": "Direct follow-up refining Rage Software's Mode 7 and indoor soccer formula.",
+      "reason_pt": "Sucessor direto que aprimora a fórmula de Mode 7 e futebol indoor da Rage Software.",
+      "type": "series"
+    },
+    {
+      "game": "Super Soccer",
+      "reason_en": "Shares classic vertical pitch energy on SNES.",
+      "reason_pt": "Compartilha a energia clássica de futebol vertical no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "World Soccer 94 - Road to Glory",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

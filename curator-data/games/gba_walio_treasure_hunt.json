@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Platform",
+  "hook_en": "Smash through golden pyramid traps and transform Wario's body in this translated archive listing for Wario Land 4.",
+  "hook_pt": "Quebre armadilhas em uma pirâmide dourada e transforme o corpo de Wario nesta listagem traduzida de Wario Land 4.",
+  "id": "gba_walio_treasure_hunt",
+  "player_en": "Retro fans recognize \"Walio Treasure Hunt\" right away as a translated ROM alias for Wario Land 4, one of the GBA's sharpest platformers.",
+  "player_pt": "Fãs retrô reconhecem \"Walio Treasure Hunt\" na hora como um apelido traduzido de Wario Land 4, um dos melhores jogos de plataforma do GBA.",
+  "pub": "Nintendo",
+  "reception_en": "As an alternate catalog entry for Wario Land 4, it reflects the game's widespread acclaim for inventive level design, expressive animation, and high replayability.",
+  "reception_pt": "Como entrada alternativa de catálogo para Wario Land 4, reflete os elogios amplos ao desenho criativo das fases, animação expressiva e ótimo fator replay.",
+  "sources": "Retro GBA ROM catalog archive; Wario Land 4 (GBA)",
+  "story_en": "\"Walio Treasure Hunt\" is a direct English translation of the Chinese catalog title for Nintendo's 2001 platforming masterpiece Wario Land 4. Greedy antihero Wario dives into a mysterious pyramid to nab four treasures, rescue Princess Shokora from the Golden Diva, and sprint back to the portal before the countdown clock hits zero.",
+  "story_pt": "\"Walio Treasure Hunt\" é a tradução direta para o inglês do título chinês usado em catálogos para o clássico Wario Land 4, lançado pela Nintendo em 2001. O anti-herói ganancioso invade uma pirâmide misteriosa para roubar quatro tesouros, salvar a Princesa Shokora da Golden Diva e correr de volta ao portal antes que o cronômetro zere.",
+  "trivia_en": "In Chinese ROM listings, Wario's name was phonetically rendered as \"Wa-li-ou,\" resulting in the quirky \"Walio\" spelling when translated back.",
+  "trivia_pt": "Em listas chinesas de ROMs, o nome de Wario foi transcrito foneticamente como \"Wa-li-ou\", gerando a grafia curiosa \"Walio\" na tradução de volta ao inglês.",
+  "x_to_y": [
+    {
+      "game": "Wario Land 4",
+      "reason_en": "The official global release corresponding to this translated catalog entry.",
+      "reason_pt": "O lançamento oficial global correspondente a esta listagem traduzida de catálogo.",
+      "type": "series"
+    },
+    {
+      "game": "Pizza Tower",
+      "reason_en": "Directly inspired by Wario Land 4's frantic countdown escapes and expressive animation.",
+      "reason_pt": "Inspirado diretamente nas fugas frenéticas contra o relógio e na animação expressiva de Wario Land 4.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Walio Treasure Hunt",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

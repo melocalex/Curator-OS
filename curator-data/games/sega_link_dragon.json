@@ -1,0 +1,36 @@
+{
+  "dev": "Jumbo Team",
+  "genre": "Platformer",
+  "hook_en": "Leap into a rare unlicensed Taiwanese 16-bit platformer crafted outside Sega's official roster.",
+  "hook_pt": "Aventure-se em um raro jogo de plataforma taiwanês não licenciado criado fora do catálogo oficial da Sega.",
+  "id": "sega_link_dragon",
+  "player_en": "Curiosity hunters and unlicensed-cartridge collectors seek it out as an unusual artifact of 1990s Taiwanese Mega Drive development.",
+  "player_pt": "Curiosos e colecionadores de cartuchos alternativos procuram o jogo como uma relíquia rara da cena taiwanesa dos anos 90 no Mega Drive.",
+  "pub": "Jumbo Team",
+  "reception_en": "Never reviewed by mainstream 1990s press due to its unlicensed regional distribution, remaining known mainly in preservation databases.",
+  "reception_pt": "Nunca avaliado pela imprensa tradicional dos anos 90 por ter sido distribuído de forma não licenciada, sendo conhecido sobretudo em bancos de preservação.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Taiwanese outfit Jumbo Team, Link Dragon is an unlicensed side-scrolling platformer for the Sega Mega Drive. Operating outside Sega's official licensing pipeline, Taiwanese studios in the mid-1990s produced original cartridges aimed at Asian markets that later surfaced in global ROM preservation sets.",
+  "story_pt": "Desenvolvido e publicado pelo estúdio taiwanês Jumbo Team, Link Dragon é um jogo de plataforma não licenciado para o Mega Drive. Atuando fora do licenciamento oficial da Sega nos anos 90, produtoras de Taiwan criaram cartuchos próprios para o mercado asiático que depois ganharam fama em acervos de preservação.",
+  "trivia_en": "Taiwanese unlicensed Mega Drive titles often bypassed Sega's TMSS lockout checks using custom hardware tricks on their circuit boards.",
+  "trivia_pt": "Cartuchos taiwaneses não licenciados de Mega Drive frequentemente contornavam a trava de inicialização da Sega com truques de hardware na placa.",
+  "x_to_y": [
+    {
+      "game": "Magic Girl featuring Ling Ling",
+      "reason_en": "Another rare unlicensed Taiwanese 16-bit cartridge prized by Mega Drive oddity collectors.",
+      "reason_pt": "Outro raro cartucho taiwanês não licenciado de 16 bits cobiçado por colecionadores de curiosidades.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wonder Boy III: Monster Lair",
+      "reason_en": "Official Sega side-scrolling fantasy platforming for fans seeking classic 16-bit arcade polish.",
+      "reason_pt": "Plataforma e fantasia oficial da Sega para quem busca o polimento clássico dos fliperamas de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Link Dragon",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

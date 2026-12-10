@@ -1,0 +1,36 @@
+{
+  "dev": "Core Design",
+  "genre": "Platform",
+  "hook_en": "Team up as Asterix and Obelix to brew magic potions and send Roman legions flying across Gaul.",
+  "hook_pt": "Junte-se a Asterix e Obelix para preparar poções mágicas e mandar legiões romanas pelos ares na Gália.",
+  "id": "sega_asterix_and_the_great_rescue",
+  "player_en": "European retro fans fondly recall its gorgeous comic-book animation and Obelix's punch, though many remember its labyrinthine stages and steep late-game difficulty.",
+  "player_pt": "Fãs europeus e brasileiros lembram com carinho das animações fiéis aos quadrinhos e dos socos de Obelix, embora citem fases labirínticas e dificuldade alta no fim.",
+  "pub": "Sega",
+  "reception_en": "Praised in 1993 for capturing Albert Uderzo's cartoon style on the Mega Drive, while reviewers criticized sluggish pacing and frustrating leaps of faith in later levels.",
+  "reception_pt": "Elogiado em 1993 por capturar com perfeição o traço dos quadrinhos de Uderzo no Mega Drive, mas criticado pelo ritmo um pouco lento e saltos às cegas em fases avançadas.",
+  "sources": "Libretro DB · Wikipedia (Asterix and the Great Rescue)",
+  "story_en": "Developed by British studio Core Design and published by Sega in 1993 for the Mega Drive (with 8-bit versions following in 1994), Asterix and the Great Rescue brings the beloved French comic duo into 16-bit platforming. Players swap between nimble Asterix and powerhouse Obelix as they search for the druid Getafix and loyal pup Dogmatix, kidnapped by Julius Caesar's legions. Collecting potion ingredients unlocks handy spells to clear obstacles and outwit Roman patrols.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Core Design e publicado pela Sega em 1993 no Mega Drive (seguido pelas versões de 8 bits em 1994), Asterix and the Great Rescue leva a célebre dupla dos quadrinhos franceses para a ação de plataforma em 16 bits. O jogador alterna entre o ágil Asterix e o forte Obelix para resgatar o druida Panoramix e o cãozinho Ideiafix das garras de Júlio César. Coletar ingredientes pelo cenário rende poções que ajudam a superar armadilhas e patrulhas romanas.",
+  "trivia_en": "Core Design would later go on to create Lara Croft and Tomb Raider just three years after crafting Asterix's Mega Drive adventure.",
+  "trivia_pt": "A mesma Core Design que desenvolveu esta aventura de Asterix criaria Lara Croft e Tomb Raider apenas três anos depois.",
+  "x_to_y": [
+    {
+      "game": "Asterix and the Power of the Gods",
+      "reason_en": "Core Design's follow-up Mega Drive adventure featuring smoother controls and rich comic visuals.",
+      "reason_pt": "A continuação direta da Core Design no Mega Drive, com controles mais soltos e visual ainda mais caprichado.",
+      "type": "series"
+    },
+    {
+      "game": "The Smurfs",
+      "reason_en": "Another faithful European comic adaptation full of colorful 16-bit platforming and tough jumps.",
+      "reason_pt": "Outra adaptação fiel de quadrinhos europeus cheia de plataforma colorida e desafios exigentes em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Asterix and the Great Rescue",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

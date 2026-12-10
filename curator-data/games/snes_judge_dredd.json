@@ -1,0 +1,43 @@
+{
+  "dev": "Probe Software",
+  "genre": "Action",
+  "hook_en": "Patrol Mega-City One with your Lawgiver pistol and bring swift street justice to mutants and gangsters alike!",
+  "hook_pt": "Patrulhe Mega-City Um com sua pistola Lawgiver e leve justiça implacável a mutantes e criminosos!",
+  "id": "snes_judge_dredd",
+  "player_en": "Retro players respect its detailed sci-fi sprites and multi-ammo Lawgiver gun, though sprawling stages and relentless gunfire make it a tough climb.",
+  "player_pt": "Jogadores retrô respeitam os sprites detalhados de ficção científica e os diferentes modos de tiro da Lawgiver, embora as fases longas e o tiroteio intenso exijam fôlego.",
+  "pub": "Acclaim",
+  "reception_en": "Released alongside the 1995 film, Judge Dredd received mixed-to-positive reviews for its dark Mega-City One atmosphere and weapon modes, while critics noted repetitive objectives.",
+  "reception_pt": "Lançado junto ao filme de 1995, Judge Dredd teve recepção de mista a positiva pela atmosfera sombria de Mega-City Um e pelos modos de disparo, apesar de objetivos repetitivos.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Judge Dredd)",
+  "story_en": "Developed by Probe Software and published by Acclaim in 1995, Judge Dredd blends run-and-gun action with mission-based exploration inspired by the Sylvester Stallone movie and 2000 AD comics. Players swap among six Lawgiver ammunition types—from ricochet rounds to heat-seekers—while arresting or eliminating lawbreakers across Mega-City One and the Cursed Earth.",
+  "story_pt": "Desenvolvido pela Probe Software e publicado pela Acclaim em 1995, Judge Dredd mistura ação run-and-gun e exploração por objetivos baseada no filme de Sylvester Stallone e nos quadrinhos da 2000 AD. O jogador alterna entre seis tipos de munição da Lawgiver, de tiros ricocheteantes a mísseis teleguiados, para deter criminosos em Mega-City Um.",
+  "trivia_en": "True to the comic lore of John Wagner and Carlos Ezquerra, players can actually arrest surrendering perps instead of blasting them on sight for bonus points.",
+  "trivia_pt": "Fiel aos quadrinhos de John Wagner e Carlos Ezquerra, o jogo permite render e prender criminosos que se entregam em vez de atirar direto, garantindo pontos extras.",
+  "x_to_y": [
+    {
+      "game": "RoboCop versus The Terminator",
+      "reason_en": "A gritty 16-bit sci-fi run-and-gun packed with futuristic law enforcement firepower.",
+      "reason_pt": "Outro run-and-gun sombrio de ficção científica nos 16 bits com forte arsenal futurista.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Alien 3",
+      "reason_en": "Another Probe Software SNES action title built around mission-driven sci-fi labyrinth stages.",
+      "reason_pt": "Outro jogo de ação da Probe Software no SNES focado em missões por labirintos de ficção científica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Demolition Man",
+      "reason_en": "Shares mid-90s Stallone sci-fi action movie roots and intense 16-bit shooting.",
+      "reason_pt": "Compartilha as raízes dos filmes de ação futuristas de Stallone dos anos 90 e tiroteios intensos em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Judge Dredd",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

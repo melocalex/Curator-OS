@@ -1,0 +1,36 @@
+{
+  "dev": "Titus Interactive Studio",
+  "genre": "Board",
+  "hook_en": "Match wits against Grandmaster Garry Kasparov's legacy, career games, and smart AI personalities on GBA.",
+  "hook_pt": "Enfrente o legado do grande mestre Garry Kasparov, suas partidas históricas e inteligências artificiais variadas no GBA.",
+  "id": "gba_virtual_kasparov",
+  "player_en": "Chess enthusiasts highlight the inclusion of Kasparov's real historical games and personality-driven AI opponents as standout touches on a handheld cartridge.",
+  "player_pt": "Entusiastas de xadrez destacam a inclusão das partidas reais de Kasparov e das personalidades variadas da IA como diferenciais marcantes no portátil.",
+  "pub": "Titus",
+  "reception_en": "Virtual Kasparov earned respectful notice from puzzle and board-game fans for bundling solid AI difficulty levels with archival chess history.",
+  "reception_pt": "Virtual Kasparov recebeu atenção positiva de fãs de jogos de tabuleiro por unir bons níveis de dificuldade a um acervo histórico do xadrez.",
+  "sources": "Libretro DB · Wikipedia (Virtual Kasparov)",
+  "story_en": "Developed by Titus Interactive Studio and released in 2002 for PlayStation and Game Boy Advance (distributed in Europe by Virgin Interactive), Virtual Kasparov brings world-champion chess pedigree to Nintendo's handheld. Players can challenge beginner, novice, champion, or personality-based AI opponents while exploring landmark matches from Garry Kasparov's career.",
+  "story_pt": "Desenvolvido pela Titus Interactive Studio e lançado em 2002 para PlayStation e Game Boy Advance (distribuído na Europa pela Virgin Interactive), Virtual Kasparov leva a chancela do campeão mundial ao portátil da Nintendo. O jogador enfrenta níveis iniciante, intermediário, campeão e perfis com estilo próprio, além de estudar partidas marcantes da carreira de Garry Kasparov.",
+  "trivia_en": "Beyond playable matches, the game includes interviews and commentary detailing how Kasparov approached pivotal moments of his championship career.",
+  "trivia_pt": "Além das partidas jogáveis, o título inclui entrevistas e comentários sobre como Kasparov encarava momentos decisivos de sua trajetória.",
+  "x_to_y": [
+    {
+      "game": "Chessmaster",
+      "reason_en": "Another acclaimed handheld chess release featuring lessons and grandmaster match archives.",
+      "reason_pt": "Outro lançamento elogiado de xadrez portátil com lições e acervo de grandes mestres.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ultimate Brain Games",
+      "reason_en": "Includes chess alongside checkers, backgammon, and other classic board games on GBA.",
+      "reason_pt": "Inclui xadrez ao lado de damas, gamão e outros clássicos de tabuleiro no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Virtual Kasparov",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

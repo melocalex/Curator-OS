@@ -1,0 +1,42 @@
+{
+  "dev": "Viacom New Media",
+  "genre": "Action-Adventure / Metroidvania",
+  "hook_en": "Swing through a cyberpunk metropolis as the 24th Phantom in a sprawling, branching action-adventure with multiple endings.",
+  "hook_pt": "Balance-se por uma metrópole cyberpunk como o 24º Fantasma nesta aventura de ação não linear com múltiplos finais.",
+  "id": "sega_phantom_2040",
+  "player_en": "Retro fans praise its surprisingly deep Metroidvania progression, grappling-hook mobility, and replayability driven by branching story choices.",
+  "player_pt": "Fãs retrô elogiam a progressão estilo Metroidvania surpreendentemente profunda, a mobilidade com o gancho e o fator replay dos caminhos ramificados.",
+  "pub": "Viacom New Media",
+  "reception_en": "Critics in 1995 praised its ambitious nonlinear structure, atmospheric visuals, and faithful adaptation of the animated series, though some noted stiff combat controls.",
+  "reception_pt": "A crítica de 1995 destacou sua estrutura não linear ambiciosa, os visuais atmosféricos e a adaptação fiel da série animada, embora alguns tenham apontado controles de combate rígidos.",
+  "sources": "Libretro DB · Wikipedia (Phantom 2040 (video game))",
+  "story_en": "Released by Viacom New Media in 1995 for the Sega Genesis, SNES, and Game Gear, Phantom 2040 adapts the futuristic animated series into an original storyline. Rather than linear stages, players explore interconnected districts of Metropia while unlocking upgrades and weapon modules for Kit Walker Jr. Its branching structure leads to over twenty distinct endings depending on player decisions.",
+  "story_pt": "Lançado pela Viacom New Media em 1995 para Mega Drive, SNES e Game Gear, Phantom 2040 adapta a série animada futurista com uma trama própria. Em vez de fases puramente lineares, o jogador explora os distritos interconectados de Metropia enquanto desbloqueia melhorias e módulos de armas para Kit Walker Jr. A estrutura ramificada leva a mais de vinte finais distintos conforme suas escolhas.",
+  "trivia_en": "Peter Chung, creator of Æon Flux, designed the distinct angular character art for the animated show that inspired the game's stark cyberpunk look.",
+  "trivia_pt": "Peter Chung, criador de Æon Flux, assinou o visual anguloso dos personagens da série animada que inspirou a estética cyberpunk marcante do jogo.",
+  "x_to_y": [
+    {
+      "game": "Super Metroid",
+      "reason_en": "Shares interconnected exploration, ability-gated backtracking, and atmospheric sci-fi level design.",
+      "reason_pt": "Compartilha exploração interconectada, retorno a áreas com novas habilidades e ambientação sci-fi envolvente.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spider-Man / Venom: Maximum Carnage",
+      "reason_en": "Offers comic-book action and swinging traversal on the same 16-bit console.",
+      "reason_pt": "Traz ação de quadrinhos e travessia com teias e ganchos no mesmo console de 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Flashback: The Quest for Identity",
+      "reason_en": "Blends sleek cyberpunk storytelling with methodical platforming and combat.",
+      "reason_pt": "Combina narrativa cyberpunk estilosa com plataforma e combate mais cadenciados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Phantom 2040",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

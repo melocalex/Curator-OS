@@ -1,0 +1,37 @@
+{
+  "dev": "Pocket Studios",
+  "genre": "Racing",
+  "hook_en": "Snap together custom Lego wheels and drift past alien and prehistoric rivals in this slick 2001 GBA racer.",
+  "hook_pt": "Encaixe peças para montar seu bólido e derrape diante de alienígenas e dinossauros nesta corrida ágil de 2001 no GBA.",
+  "id": "gba_lego_racers_2",
+  "player_en": "Retro players remember its surprisingly snappy GBA frame rate and charming brick-car customization workshop.",
+  "player_pt": "Jogadores retrô lembram da taxa de quadros surpreendentemente fluida no GBA e da oficina carismática de criação de carros.",
+  "pub": "Lego Media",
+  "reception_en": "Praised by handheld reviewers for smooth pseudo-3D scaling and fast arcade racing, though criticized for modest track variety.",
+  "reception_pt": "Elogiado por avaliadores portáteis pela fluidez dos gráficos pseudo-3D e ritmo arcade veloz, ainda que com pouca variedade de pistas.",
+  "release_date": "2001-09-28",
+  "sources": "Libretro DB · Wikipedia (Lego Racers 2)",
+  "story_en": "Serving as the portable companion to Attention to Detail's 2001 PC and PlayStation 2 sequel, LEGO Racers 2 on GBA was engineered specifically for Nintendo's handheld by Pocket Studios. Players customize their minifigure and brick vehicle, race across Sandy Bay, Dino Island, Mars, and the Arctic, and outrun Rocket Racer for ultimate bragging rights.",
+  "story_pt": "Companheiro portátil da sequência de 2001 para PC e PS2, LEGO Racers 2 no GBA foi construído sob medida para o portátil pela Pocket Studios. Os jogadores personalizam seu piloto e veículo de Lego, correm por praias, ilhas jurássicas, Marte e o Ártico e desafiam o campeão Rocket Racer.",
+  "trivia_en": "The GBA cartridge swaps the console version's 3D exploration for high-speed sprite-scaling racing that echoed Super Mario Kart.",
+  "trivia_pt": "O cartucho de GBA troca a exploração 3D dos consoles por corridas velozes com efeito de profundidade que lembram Super Mario Kart.",
+  "x_to_y": [
+    {
+      "game": "Mario Kart: Super Circuit",
+      "reason_en": "Gold-standard GBA Mode-7 racer with similar top-speed track perspective.",
+      "reason_pt": "A referência máxima em corrida Mode-7 no GBA com perspectiva de pista semelhante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Drome Racers",
+      "reason_en": "Later GBA Lego racing entry shifting from whimsical worlds to sleek futuristic tracks.",
+      "reason_pt": "Jogo posterior de corrida da Lego no GBA com foco em pistas futuristas.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "LEGO Racers 2",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

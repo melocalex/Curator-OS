@@ -1,0 +1,42 @@
+{
+  "dev": "Dimps",
+  "genre": "Platform / Fighting",
+  "hook_en": "Spirit Evolve and knock glowing orbs out of rivals in Dimps' punchy 2003 Digimon arena brawler.",
+  "hook_pt": "Evolua em combate e arranque esferas brilhantes dos rivais nesta arena frenética de Digimon de 2003.",
+  "id": "gba_digimon_battle_spirit_2",
+  "player_en": "Digimon fans enjoy its brisk Smash-style orb-collecting skirmishes and playable Digimon Frontier cast.",
+  "player_pt": "Fãs de Digimon curtem suas batalhas rápidas de coleta de esferas no estilo arena e o elenco jogável de Digimon Frontier.",
+  "pub": "Bandai",
+  "reception_en": "Received average-to-positive marks from handheld reviewers, appreciated for snappy fighting-game pedigree while noting its short arcade ladder.",
+  "reception_pt": "Teve notas medianas a boas da crítica portátil, elogiada pela boa base de luta da Dimps, embora o modo arcade fosse curto.",
+  "sources": "Libretro DB · GBA Retro Catalog",
+  "story_en": "Developed by fighting-game veterans Dimps and published by Bandai in 2003, Digimon: Battle Spirit 2 adapts the Digimon Frontier anime for the Game Boy Advance. Instead of separate partner monsters, human heroes Spirit Evolve directly into warrior Digimon across multi-tiered stages, bashing opponents to collect D-Spirits before the timer runs out.",
+  "story_pt": "Desenvolvido pelos veteranos de jogos de luta da Dimps e publicado pela Bandai em 2003, Digimon: Battle Spirit 2 adapta o anime Digimon Frontier para o GBA. Em vez de lutar ao lado de parceiros, os heróis fazem a Evolução Espiritual direta e disputam D-Spirits derrubados dos rivais antes do fim do tempo.",
+  "trivia_en": "Like the original Battle Spirit, it began life on Bandai's Japanese WonderSwan Color handheld before leaping to Nintendo's GBA.",
+  "trivia_pt": "Assim como o primeiro Battle Spirit, o jogo nasceu originalmente no portátil japonês WonderSwan Color antes de chegar ao GBA.",
+  "x_to_y": [
+    {
+      "game": "Digimon Battle Spirit",
+      "reason_en": "The 2001/2003 original featuring classic Digimon Adventure and Tamers partners.",
+      "reason_pt": "O original com parceiros clássicos das fases Digimon Adventure e Tamers.",
+      "type": "series"
+    },
+    {
+      "game": "Dragon Ball Z: Supersonic Warriors",
+      "reason_en": "High-flying anime arena combat crafted for quick, explosive GBA matches.",
+      "reason_pt": "Combate aéreo de anime em arenas criado para partidas rápidas e explosivas no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "One Piece: Grand Battle",
+      "reason_en": "Colorful multi-platform anime brawling with playful items and ring-out chaos.",
+      "reason_pt": "Pancadaria colorida de anime em plataformas cheia de itens e caos entre personagens.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Digimon - Battle Spirit 2",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

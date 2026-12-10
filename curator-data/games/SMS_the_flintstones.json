@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex",
+  "genre": "Platformer / Action",
+  "hook_en": "Help Fred Flintstone paint his house, bowl strikes, and rescue Pebbles across Hanna-Barbera's zany Stone Age mini-adventures.",
+  "hook_pt": "Ajude Fred Flintstone a pintar a casa, jogar boliche e resgatar Pedrita em desafios malucos da Idade da Pedra.",
+  "id": "SMS_the_flintstones",
+  "player_en": "Players enjoy the nostalgic Hanna-Barbera music and varied chores-turned-levels, even if the house-painting and driving stages get frustratingly strict.",
+  "player_pt": "Jogadores curtem a nostalgia do desenho e a variedade de situações, embora fases como pintar a parede e dirigir sejam bem exigentes.",
+  "pub": "Grandslam Entertainments",
+  "reception_en": "Remembered as a colorful licensed adaptation of Bedrock's famous family, mixing standard platforming with quirky arcade tasks.",
+  "reception_pt": "Lembrado como uma adaptação colorida da famosa família de Bedrock, misturando plataforma tradicional com tarefas bem variadas.",
+  "sources": "Curator OS Catalog Archive · SMS Licensed Library",
+  "story_en": "Developed by Tiertex and released for the Master System in 1991, The Flintstones turns Fred's daily Stone Age routine into a multi-stage arcade challenge. Players rush to paint the living room before Wilma returns, drive the foot-powered car, play bowling, and rescue baby Pebbles from trouble.",
+  "story_pt": "Desenvolvido pela Tiertex e lançado para Master System em 1991, The Flintstones transforma a rotina de Fred na Idade da Pedra em fases cheias de tarefas. O jogador precisa pintar a sala antes de Wilma chegar, dirigir o carro movido a pés, disputar boliche e salvar a pequena Pedrita.",
+  "trivia_en": "The European Master System cartridge follows the home-computer Grandslam release rather than Taito's completely different NES Flintstones game!",
+  "trivia_pt": "A versão de Master System segue o jogo da Grandslam para computadores europeus, sendo totalmente diferente do título da Taito para NES!",
+  "x_to_y": [
+    {
+      "game": "Chuck Rock (SMS)",
+      "reason_en": "Another Stone Age comedy platformer packed with boulders, dinosaurs, and European 8-bit charm.",
+      "reason_pt": "Outro plataforma cômico da Idade da Pedra cheio de pedregulhos, dinossauros e humor pastelão.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Asterix (SMS)",
+      "reason_en": "Delivers vibrant European comic-strip/cartoon platforming with much tighter Sega polish.",
+      "reason_pt": "Traz animação clássica europeia em um plataforma ainda mais refinado da própria Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "The Flintstones",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

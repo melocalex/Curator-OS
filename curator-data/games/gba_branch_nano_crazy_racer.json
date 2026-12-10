@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "Hit compact handheld tracks in this obscure Chinese-titled GBA arcade racer built for quick bursts of speed.",
+  "hook_pt": "Acelere em pistas portáteis neste obscuro jogo de corrida em catálogo chinês do GBA feito para partidas rápidas.",
+  "id": "gba_branch_nano_crazy_racer",
+  "player_en": "ROM archivists catalog this entry mainly for preservation, noting its garbled English-translated title from Chinese GBA compilations.",
+  "player_pt": "Arquivistas de ROMs catalogam este título principalmente para preservação, destacando o nome traduzido de forma literal de compilações chinesas.",
+  "pub": "Unknown",
+  "reception_en": "An obscure Chinese-catalog GBA racing entry with little formal Western press coverage outside ROM preservation databases.",
+  "reception_pt": "Um título obscuro de corrida de catálogo chinês no GBA, sem cobertura formal da imprensa ocidental fora de acervos de preservação.",
+  "sources": "Retro ROM Catalog",
+  "story_en": "Branch Nano Crazy Racer appears in retro ROM databases as a literal English rendering of a Chinese-localized Game Boy Advance racing title. Like many compact arcade racers on the handheld, it focuses on tight turns, boost-driven laps, and brisk pick-up-and-play championships.",
+  "story_pt": "Branch Nano Crazy Racer aparece em bancos de ROMs retrô como uma tradução literal para o inglês de um jogo de corrida do GBA catalogado em chinês. Como outros arcades portáteis do gênero, aposta em curvas fechadas, turbos e campeonatos diretos ao ponto.",
+  "trivia_en": "Many Chinese GBA ROM compilations generated literal machine-translated English titles, producing memorable names like \"Branch Nano Crazy Racer.\"",
+  "trivia_pt": "Muitas compilações chinesas de ROMs do GBA geravam títulos em inglês por tradução automática literal, rendendo nomes curiosos como este.",
+  "x_to_y": [
+    {
+      "game": "Konami Krazy Racers",
+      "reason_en": "Top-tier mascot kart racing action on the Game Boy Advance.",
+      "reason_pt": "Corrida de kart com mascotes de alto nível no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario Kart: Super Circuit",
+      "reason_en": "The quintessential handheld arcade racer on the GBA.",
+      "reason_pt": "O jogo de corrida arcade portátil definitivo do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Branch Nano Crazy Racer",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

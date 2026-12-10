@@ -1,0 +1,36 @@
+{
+  "dev": "Traveller's Tales",
+  "genre": "Puzzle / Platformer",
+  "hook_en": "Pick up, stack, and toss almost anything in sight as an orange alien trying to rebuild his stolen spaceship through clever physics puzzles.",
+  "hook_pt": "Pegue, empilhe e arremesse quase tudo pelo caminho como um alienígena laranja tentando recuperar sua nave em engenhosos quebra-cabeças com física.",
+  "id": "sega_puggsy",
+  "player_en": "Retro players adore its tactile object-physics puzzles, massive variety of 50+ stages, and charming early Traveller's Tales personality.",
+  "player_pt": "Jogadores retrô adoram os quebra-cabeças táteis baseados em física, a variedade de mais de 50 fases e o carisma inicial da Traveller's Tales.",
+  "pub": "Psygnosis",
+  "reception_en": "Well received across Mega Drive and Sega CD reviews for its inventive physics mechanics, bright visuals, and brain-teasing level design, though some noted awkward trial-and-error rooms.",
+  "reception_pt": "Bem recebido nas análises de Mega Drive e Sega CD pelas mecânicas inventivas de física, visuais coloridos e fases inteligentes, ainda que alguns trechos exigissem tentativa e erro.",
+  "sources": "Libretro DB · Wikipedia (Puggsy)",
+  "story_en": "Released by Psygnosis in late 1993 and developed by Traveller's Tales, Puggsy grew out of a beloved Amiga demo star into a full physics-driven puzzle-platformer for Mega Drive, Mega-CD, and Amiga. Crash-landed on a strange planet after raccoons steal his spaceship, Puggsy must grab, weigh down switches, and improvise with barrels, guns, and springboards across dozens of stages. A planned Super NES port was ultimately cancelled.",
+  "story_pt": "Lançado pela Psygnosis no fim de 1993 e desenvolvido pela Traveller's Tales, Puggsy transformou um personagem nascido em demos do Amiga em um completo jogo de plataforma e quebra-cabeças com física para Mega Drive, Sega CD e Amiga. Após cair em um planeta estranho e ter sua nave roubada por guaxinins, Puggsy precisa usar barris, armas e molas para acionar alavancas e avançar por dezenas de fases. Uma versão planejada para Super NES acabou cancelada.",
+  "trivia_en": "On real Sega Genesis hardware without SRAM or proper piracy-check handling, Puggsy famously trapped pirate copies on a special anti-piracy screen mocking bootleggers.",
+  "trivia_pt": "No hardware real do Mega Drive, Puggsy ficou famoso por travar cópias piratas que falhavam na verificação de memória em uma tela especial zombando dos falsificadores.",
+  "x_to_y": [
+    {
+      "game": "Mickey Mania",
+      "reason_en": "Showcases Traveller's Tales' signature 16-bit technical polish on the same console.",
+      "reason_pt": "Exibe o mesmo esmero técnico da Traveller's Tales nos 16 bits da Sega.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Blends side-scrolling platforming with clever puzzle-solving and item use.",
+      "reason_pt": "Mistura plataforma lateral com resolução criativa de enigmas e uso de itens.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Puggsy",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

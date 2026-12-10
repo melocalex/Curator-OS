@@ -1,0 +1,42 @@
+{
+  "dev": "Aardvark Software",
+  "genre": "Sports",
+  "hook_en": "Line up trick shots and sink 8-ball and 9-ball racks in Aardvark's surprisingly smooth Game Boy Color pool sim.",
+  "hook_pt": "Calcule ângulos precisos em partidas de sinuca 8-ball e 9-ball neste surpreendente título de Game Boy Color.",
+  "id": "gb_3d_pocket_pool",
+  "player_en": "Players appreciate the clean pseudo-3D table view and adjustable cue spin, making it a relaxing handheld pocket-billiards pick.",
+  "player_pt": "Jogadores elogiam a visão em pseudo-3D da mesa e o ajuste de efeito no taco, tornando-o uma opção tranquila e competente de sinuca portátil.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Received fairly well in Europe for delivering readable angled table perspectives and multiple billiards rulesets on the Game Boy Color.",
+  "reception_pt": "Recebido de forma positiva na Europa por oferecer boa leitura da mesa em ângulo e vários modos clássicos de sinuca no Game Boy Color.",
+  "sources": "Wikipedia (3D Pocket Pool)",
+  "story_en": "Developed by Aardvark Software and published by Virgin Interactive in 2001 for the Game Boy Color, 3D Pocket Pool brings classic billiards to handheld play. Rather than sticking solely to a flat overhead grid, the game renders an angled pseudo-3D perspective when lining up shots, complete with power gauges and cue-ball spin control. Players can compete across 8-ball, 9-ball, and snooker-inspired modes solo or against a friend.",
+  "story_pt": "Desenvolvido pela Aardvark Software e publicado pela Virgin Interactive em 2001 para o Game Boy Color, 3D Pocket Pool leva a sinuca clássica para o portátil. Em vez de usar apenas vista superior chapada, o jogo apresenta uma perspectiva em pseudo-3D na hora da tacada, com barra de força e controle de efeito na bola branca. É possível jogar modalidades como bola 8, bola 9 e desafios contra a máquina ou amigos.",
+  "trivia_en": "The game was released primarily in PAL territories during the final stretch of the Game Boy Color's commercial lifespan in 2001.",
+  "trivia_pt": "O jogo foi lançado principalmente em territórios europeus durante a reta final do ciclo comercial do Game Boy Color em 2001.",
+  "x_to_y": [
+    {
+      "game": "Side Pocket (Game Boy)",
+      "reason_en": "Data East's beloved portable pool classic loaded with trick-shot challenges.",
+      "reason_pt": "O clássico portátil de sinuca da Data East repleto de desafios de tacadas especiais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "10-Pin Bowling",
+      "reason_en": "Another straightforward Game Boy Color parlor-sports game built for quick rounds.",
+      "reason_pt": "Outro jogo simples de esporte de salão no Game Boy Color ideal para partidas rápidas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pool Paradise",
+      "reason_en": "Expands pocket billiards into full 3D tournaments for players wanting deeper table physics.",
+      "reason_pt": "Expande a sinuca para torneios completos em 3D para quem busca física mais detalhada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "3D Pocket Pool",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

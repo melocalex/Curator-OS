@@ -1,0 +1,36 @@
+{
+  "dev": "Black Pearl Software",
+  "genre": "Hunting and Fishing",
+  "hook_en": "Compete alongside real-life fishing pros with upgraded tackle, fresh lakes, and boat tweaks in this expanded 1996 bass sim.",
+  "hook_pt": "Dispute ao lado de pescadores profissionais reais com novos lagos, iscas aprimoradas e ajustes no barco nesta edição de 1996.",
+  "id": "snes_bass_masters_classic_pro_edition",
+  "player_en": "Fishing enthusiasts view Pro Edition as the definitive 16-bit Bass Masters cartridge, refining lure action and pro-angler flavor.",
+  "player_pt": "Entusiastas da pesca consideram a Pro Edition o cartucho definitivo da série nos 16 bits, refinando a ação das iscas e o clima profissional.",
+  "pub": "Malibu Games",
+  "reception_en": "Received warmly by fans of the original for expanding lakes, gear customization, and roster depth without losing the first game's relaxing rhythm.",
+  "reception_pt": "Bem recebido pelos fãs do original por ampliar lagos, equipamentos e elenco sem perder o ritmo relaxante do primeiro jogo.",
+  "sources": "Libretro DB; Wikipedia (Bass Masters Classic: Pro Edition)",
+  "story_en": "Released in 1996 for Super NES and Genesis, Black Pearl Software's Pro Edition builds directly on Bass Masters Classic. Players can now fish against—or learn from—real B.A.S.S. pros like Hank Parker while navigating expanded reservoirs and fine-tuning boat speed and lure selection.",
+  "story_pt": "Lançada em 1996 para Super NES e Mega Drive, a Pro Edition da Black Pearl Software amplia diretamente Bass Masters Classic. Agora é possível competir contra profissionais reais da B.A.S.S., como Hank Parker, explorando reservatórios inéditos e ajustando barco e equipamentos.",
+  "trivia_en": "New retail copies famously bundled a promotional voucher offering B.A.S.S. membership for \\$14 instead of the standard \\$20 fee.",
+  "trivia_pt": "As cópias lacradas da época traziam um cupom promocional oferecendo filiação à B.A.S.S. por US$ 14 em vez dos US$ 20 habituais.",
+  "x_to_y": [
+    {
+      "game": "Bass Masters Classic",
+      "reason_en": "The 1995 original laying the groundwork for B.A.S.S. tournament fishing on SNES.",
+      "reason_pt": "O original de 1995 que estabeleceu as bases dos torneios B.A.S.S. no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "TNN Bass Tournament of Champions",
+      "reason_en": "Another detailed 16-bit tournament bass-fishing title with sonar and boat control.",
+      "reason_pt": "Outro jogo detalhado de torneios de pesca em 16 bits com sonar e controle de barco.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Bass Masters Classic - Pro Edition",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

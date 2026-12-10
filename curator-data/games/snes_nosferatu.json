@@ -1,0 +1,36 @@
+{
+  "dev": "Seta",
+  "genre": "Action",
+  "hook_en": "Storm a cursed Gothic castle bare-handed in a moody, Prince of Persia-meets-Castlevania martial-arts nightmare.",
+  "hook_pt": "Invada um castelo gótico amaldiçoado de mãos nuas em um pesadelo sombrio que mistura Prince of Persia e Castlevania com artes marciais.",
+  "id": "snes_nosferatu",
+  "player_en": "A cult favorite prized for eerie atmosphere, hefty punching combos, and fluid animation, even if deliberate movement makes platform jumps unforgiving.",
+  "player_pt": "Um favorito cult admirado pela atmosfera sombria, combos de golpes pesados e animação fluida, embora o ritmo cadenciado torne os saltos implacáveis.",
+  "pub": "SETA Corporation",
+  "reception_en": "Earned cult respect for striking gothic visuals and expressive sprite animation, though critics noted stiff jump controls and punishing spikes.",
+  "reception_pt": "Conquistou respeito cult pelo visual gótico marcante e animação expressiva dos sprites, embora críticos apontassem saltos rígidos e picos de dificuldade.",
+  "sources": "Libretro DB · Wikipedia (Nosferatu (video game))",
+  "story_en": "Developed and published by SETA Corporation (1994 in Japan, 1995 in North America), Nosferatu casts players as Kyle, a young martial artist infiltrating a vampire's fortress to rescue his beloved Erin. Rather than wielding a whip or firearm, Kyle chains punches, flying kicks, and special power-crystal strikes while dodging collapsing floors and werewolf ambushes. Its deliberate pacing and multiple endings reward mastery of spacing and clock management.",
+  "story_pt": "Desenvolvido e publicado pela SETA Corporation (1994 no Japão, 1995 na América do Norte), Nosferatu coloca o jogador no papel de Kyle, um jovem artista marcial que invade a fortaleza de um vampiro para resgatar sua amada Erin. Em vez de chicote ou armas de fogo, Kyle encadeia socos, voadoras e golpes energizados por cristais enquanto evita pisos que desabam e ataques de lobisomens. O ritmo cadenciado e os múltiplos finais recompensam precisão e controle do tempo.",
+  "trivia_en": "How fast you clear the castle determines which ending you unlock—saving Erin in time yields the true finale, while taking too long leads to a tragic twist.",
+  "trivia_pt": "A velocidade com que você atravessa o castelo define o final desbloqueado — resgatar Erin a tempo garante o desfecho verdadeiro, enquanto demorar demais leva a uma reviravolta trágica.",
+  "x_to_y": [
+    {
+      "game": "Prince of Persia",
+      "reason_en": "Shares weighty, deliberate platform animation and deadly castle trap rooms.",
+      "reason_pt": "Compartilha animações pesadas e metódicas de plataforma além de armadilhas mortais em castelos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "Matches the gothic vampire-hunting mood with looser, whip-swinging SNES action.",
+      "reason_pt": "Combina com o clima gótico de caça a vampiros, porém com ação mais solta de chicote no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Nosferatu",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

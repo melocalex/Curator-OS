@@ -1,0 +1,42 @@
+{
+  "dev": "The Software Toolworks",
+  "genre": "Educational",
+  "hook_en": "Learn colors, opposites, and musical notes through gentle point-and-click play with Mario and friends.",
+  "hook_pt": "Aprenda cores, opostos e sons musicais com atividades tranquilas de apontar e clicar ao lado do Mario e sua turma.",
+  "id": "snes_mario_s_early_years_preschool_fun",
+  "player_en": "Remembered chiefly by Nintendo collectors hunting every licensed Mario cart and those with fond early-childhood memories.",
+  "player_pt": "Lembrado sobretudo por colecionadores em busca de todos os cartuchos licenciados do Mario e por quem jogou na primeira infância.",
+  "pub": "Mindscape",
+  "reception_en": "Acknowledged as a pleasant interactive toy for young children, while reviewers noted its minimal interactivity compared to regular SNES software.",
+  "reception_pt": "Visto como um brinquedo interativo agradável para crianças bem pequenas, com interatividade simples perto dos jogos convencionais do console.",
+  "sources": "Libretro DB · Wikipedia (Mario's Early Years!)",
+  "story_en": "Rounding out The Software Toolworks' 1994 educational trilogy (distributed in North America with Mindscape), Preschool Fun tackles everyday concepts like colors, shapes, opposites, and animal sounds. Young players guide Mario, Princess Toadstool, and Yoshi across cozy islands, clicking objects to hear names and lively animations. Every activity rewards curiosity with cheerful jingles and zero penalties.",
+  "story_pt": "Fechando a trilogia educativa de 1994 da The Software Toolworks (distribuída com a Mindscape), Preschool Fun aborda noções cotidianas como cores, formas, opostos e sons de animais. As crianças guiam Mario, a Princesa e Yoshi por ilhas acolhedoras, clicando em objetos para ouvir seus nomes e ver pequenas animações. Cada descoberta é recompensada com músicas alegres e zero penalidades.",
+  "trivia_en": "Despite bearing Nintendo's flagship mascot, Nintendo had minimal creative involvement in the Early Years trilogy beyond licensing the characters to The Software Toolworks.",
+  "trivia_pt": "Apesar de estampar o mascote máximo da Nintendo, a empresa japonesa teve pouca participação criativa na trilogia Early Years além do licenciamento dos personagens à The Software Toolworks.",
+  "x_to_y": [
+    {
+      "game": "Mario's Early Years - Fun with Letters",
+      "reason_en": "The sister cartridge focused on alphabet recognition and early reading.",
+      "reason_pt": "O cartucho irmão dedicado ao reconhecimento do alfabeto e leitura inicial.",
+      "type": "series"
+    },
+    {
+      "game": "Mario's Early Years - Fun with Numbers",
+      "reason_en": "The math-focused companion in the same 1994 SNES preschool trio.",
+      "reason_pt": "O companheiro focado em matemática do mesmo trio pré-escolar de 1994 no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Barney's Hide & Seek Game",
+      "reason_en": "Shares the toddler-friendly, no-fail interactive storybook spirit of 16-bit consoles.",
+      "reason_pt": "Compartilha a proposta infantil acolhedora e sem derrota dos anos 90 em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mario's Early Years - Preschool Fun",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

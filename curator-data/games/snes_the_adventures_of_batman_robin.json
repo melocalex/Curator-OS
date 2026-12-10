@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Action",
+  "hook_en": "Swing through Gotham's Art Deco skyline and outsmart iconic villains in Konami's animated-series classic.",
+  "hook_pt": "Balance pelo céu Art Déco de Gotham e enfrente vilões icônicos neste clássico fiel à série animada.",
+  "id": "snes_the_adventures_of_batman_robin",
+  "player_en": "SNES action fans revere it as one of the finest superhero games of the 16-bit era for its style, music, and boss fights.",
+  "player_pt": "Fãs de ação no SNES o veneram como um dos maiores jogos de super-heróis dos 16 bits pelo estilo visual, música e chefes memoráveis.",
+  "pub": "Konami",
+  "reception_en": "Widely acclaimed on SNES for capturing Batman: The Animated Series with moody visuals, varied stage mechanics, and dramatic orchestral chiptunes.",
+  "reception_pt": "Amplamente aclamado no SNES por capturar Batman: The Animated Series com visual sombrio, fases variadas e trilhas orquestrais dramáticas em 16 bits.",
+  "sources": "Wikipedia (The Adventures of Batman & Robin (video game)) · Wikipedia PT",
+  "story_en": "While Sega's Genesis version went full run-and-gun, Konami built a distinct 1994 SNES action-adventure directly inspired by Batman: The Animated Series. Playing as the Dark Knight, you grapple across Gotham rooftops, crack Riddler mazes, race the Batmobile, and face Joker, Two-Face, Penguin, and Poison Ivy across episode-themed levels.",
+  "story_pt": "Enquanto o Mega Drive recebeu um run-and-gun frenético, a Konami criou em 1994 uma aventura de ação própria para o SNES inspirada em Batman: The Animated Series. Na pele do Cavaleiro das Trevas, você escala telhados de Gotham, resolve labirintos do Charada, pilota o Batmóvel e encara Coringa, Duas-Caras, Pinguim e Hera Venenosa em fases baseadas nos episódios.",
+  "trivia_en": "Each stage opens with an episode title card mirroring the animated show, backed by bold Art Deco architecture and dramatic Mode 7 driving chases.",
+  "trivia_pt": "Cada fase abre com um cartão de título igual aos episódios do desenho animado, acompanhado por arquitetura Art Déco marcante e perseguições em Mode 7.",
+  "x_to_y": [
+    {
+      "game": "Batman Returns",
+      "reason_en": "Konami's heavyweight 1993 SNES beat-'em-up starring the Caped Crusader.",
+      "reason_pt": "O famoso beat 'em up de 1993 da Konami no SNES estrelado pelo Homem-Morcego.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "Shares Konami's signature 16-bit gothic atmosphere and Mode 7 showmanship.",
+      "reason_pt": "Compartilha a atmosfera gótica marcante da Konami nos 16 bits e os efeitos Mode 7.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Adventures of Batman & Robin",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Human Entertainment",
+  "genre": "Racing",
+  "hook_en": "Cap off the 16-bit F1 era by pitting 1995 contenders against legendary past champions in Human's final SNES racer.",
+  "hook_pt": "Encerre a era 16-bit da Fórmula 1 colocando os pilotos de 1995 frente a frente com lendas históricas no último título da série no SNES.",
+  "id": "snes_human_grand_prix_iv_f1_dream_battle",
+  "player_en": "Series devotees prize the \"Dream Battle\" mode, which lets players race classic legends alongside the 1995 F1 grid on 16-bit hardware.",
+  "player_pt": "Devotos da série valorizam o modo Dream Battle, que permite colocar campeões históricos para correr junto ao grid de 1995 no hardware 16-bit.",
+  "pub": "Human Entertainment",
+  "reception_en": "As a late-generation Japan-only release, F1 Dream Battle was appreciated by motorsport enthusiasts for squeezing extra polish and fan-service legend drivers onto the Super Famicom.",
+  "reception_pt": "Como um lançamento tardio exclusivo do Japão, F1 Dream Battle agradou entusiastas ao extrair ainda mais polimento e pilotos lendários no Super Famicom.",
+  "release_date": "1995",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan in 1995, Human Grand Prix IV: F1 Dream Battle closed out Human Entertainment's Super Famicom Formula One tetralogy just as 32-bit consoles were taking over. Updating rosters and liveries for the 1995 championship, its signature hook was the Dream Battle feature, allowing historical icons from earlier seasons to clash with modern competitors. With four games in four years, it cemented Human's reputation as a dedicated console sim builder.",
+  "story_pt": "Lançado no Japão em 1995, Human Grand Prix IV: F1 Dream Battle encerrou a quadrilogia de Fórmula 1 da Human Entertainment no Super Famicom quando os consoles 32-bit já ganhavam espaço. Além de atualizar equipes e pinturas para 1995, seu grande diferencial era o modo Dream Battle, reunindo ícones de temporadas passadas contra os competidores atuais. Com quatro jogos em quatro anos, consolidou o prestígio da Human no gênero.",
+  "trivia_en": "Human Entertainment would soon transition its racing expertise to the PlayStation, while many of its staff later formed studios like Spike and Grasshopper Manufacture.",
+  "trivia_pt": "Pouco depois, a Human Entertainment migrou para o PlayStation, e vários de seus talentos fundaram estúdios famosos como a Spike e a Grasshopper Manufacture.",
+  "x_to_y": [
+    {
+      "game": "Human Grand Prix III: F1 Triple Battle",
+      "reason_en": "Sets up the late-SNES mechanics and presentation refined in F1 Dream Battle.",
+      "reason_pt": "Prepara as mecânicas e o visual de fim de geração refinados em F1 Dream Battle.",
+      "type": "series"
+    },
+    {
+      "game": "Exhaust Heat II: F1 Driver e no Kiseki",
+      "reason_en": "Offers another Japan-exclusive late-era Super Famicom open-wheel career experience.",
+      "reason_pt": "Entrega outra experiência japonesa de carreira na Fórmula 1 no Super Famicom.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Human Grand Prix IV - F1 Dream Battle",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

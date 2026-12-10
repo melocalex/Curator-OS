@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Beat'em Up",
+  "hook_en": "Prowl snow-dusted Gotham streets and smash Red Triangle Circus thugs in Konami's hard-hitting homage to Tim Burton's Batman Returns.",
+  "hook_pt": "Patrulhe as ruas nevadas de Gotham e derrote a gangue do Circo Triângulo Vermelho nesta adaptação brutal e fiel de Batman Returns.",
+  "id": "snes_batman_returns",
+  "player_en": "Consistently hailed by SNES fans as one of the finest 16-bit beat 'em ups and licensed superhero games ever made.",
+  "player_pt": "Constantemente celebrado por fãs do SNES como um dos melhores beat 'em ups e jogos licenciados de super-heróis da era 16-bit.",
+  "pub": "Konami",
+  "reception_en": "Critically acclaimed in 1993 for massive, detailed sprites, bone-crunching throws, Batmobile driving stages, and cinematic Gothic atmosphere.",
+  "reception_pt": "Aclamado pela crítica em 1993 pelos sprites enormes e detalhados, arremessos impactantes, fase do Batmóvel e atmosfera gótica cinematográfica.",
+  "sources": "Libretro DB; Wikipedia (List of video games featuring Batman)",
+  "story_en": "Crafted exclusively for the Super NES by Konami in 1993, Batman Returns brings Tim Burton's moody sequel to life with classic Streets of Rage-meets-Final Fight intensity. Beyond bashing clowns into storefront windows, the Dark Knight swings across rooftops in 2D segments and tears down Gotham highways in a Mode 7 Batmobile level.",
+  "story_pt": "Criado exclusivamente para o Super NES pela Konami em 1993, Batman Returns dá vida ao filme sombrio de Tim Burton com intensidade clássica de beat 'em up. Além de arremessar palhaços contra vitrines, o Cavaleiro das Trevas encara trechos 2D com arpão e persegue inimigos no Batmóvel em fase com Mode 7.",
+  "trivia_en": "Konami's SNES version is completely different from Sega's Genesis release, trading platforming-heavy levels for pure arcade crowd-brawling power.",
+  "trivia_pt": "A versão da Konami no SNES é totalmente diferente da edição de Mega Drive da Sega, apostando em pancadaria arcade pesada em vez de foco em plataforma.",
+  "x_to_y": [
+    {
+      "game": "The Adventures of Batman & Robin (SNES)",
+      "reason_en": "Konami's stellar 1994 follow-up capturing Batman: The Animated Series in gorgeous 16-bit action.",
+      "reason_pt": "O brilhante sucessor de 1994 da Konami recriando a série animada em ação 16-bit impecável.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight (SNES)",
+      "reason_en": "Classic 16-bit street brawling that shares crunchy throws and crowd-control satisfaction.",
+      "reason_pt": "Pancadaria clássica de rua em 16 bits com arremessos pesados e controle de multidões.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Batman Returns",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

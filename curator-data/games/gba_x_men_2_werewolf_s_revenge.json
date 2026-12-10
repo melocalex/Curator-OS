@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Uncover Weapon X's darkest secrets in this hilariously mistranslated GBA listing for X2: Wolverine's Revenge.",
+  "hook_pt": "Desvende os segredos do Projeto Arma X nesta listagem com tradução hilária de X2: Wolverine's Revenge para GBA.",
+  "id": "gba_x_men_2_werewolf_s_revenge",
+  "player_en": "Retro collectors chuckle at \"Werewolf's Revenge\" as a classic ROM mistranslation of X2: Wolverine's Revenge, remembered for its gritty mutant stealth-action.",
+  "player_pt": "Colecionadores dão risada de \"Werewolf's Revenge\" como uma tradução clássica maluca de X2: Wolverine's Revenge, lembrado pela ação furtiva de Wolverine.",
+  "pub": "Activision",
+  "reception_en": "The 2003 GBA release earned mixed reviews, with critics appreciating its moody stealth-brawling ideas while noting unforgiving checkpoint placement.",
+  "reception_pt": "O lançamento de 2003 no GBA teve avaliações mistas, com elogios à proposta sombria de furtividade e combate, mas ressalvas quanto aos checkpoints exigentes.",
+  "sources": "Retro GBA ROM catalog archive; X2: Wolverine's Revenge (GBA)",
+  "story_en": "\"X-Men 2 - Werewolf's Revenge\" is a literal machine translation of X2: Wolverine's Revenge, published by Activision in 2003 alongside the second X-Men movie. Players guide Logan through Weapon X laboratories and Magneto's strongholds, balancing silent takedowns, heightened mutant senses, and furious adamantium-claw brawls before a lethal virus runs out the clock.",
+  "story_pt": "\"X-Men 2 - Werewolf's Revenge\" é uma tradução automática literal de X2: Wolverine's Revenge, publicado pela Activision em 2003 junto ao segundo filme dos X-Men. O jogador guia Logan por laboratórios da Arma X e fortalezas de Magneto, alternando entre abates furtivos, sentidos aguçados e fúria com garras de adamantium antes que um vírus letal tire sua vida.",
+  "trivia_en": "In Chinese ROM catalogs, \"Wolverine\" was occasionally confused with \"werewolf\" during automated back-translation into English.",
+  "trivia_pt": "Em catálogos chineses de ROMs, o nome de Wolverine acabou confundido com \"lobisomem\" (\"Werewolf\") durante a retradução automática para o inglês.",
+  "x_to_y": [
+    {
+      "game": "X-Men: Reign of Apocalypse",
+      "reason_en": "Earlier Activision X-Men brawler on GBA starring a four-hero mutant roster.",
+      "reason_pt": "Jogo anterior dos X-Men pela Activision no GBA com quatro mutantes jogáveis.",
+      "type": "series"
+    },
+    {
+      "game": "Spider-Man 2",
+      "reason_en": "Pairs Marvel movie-era hype with side-scrolling GBA superhero action.",
+      "reason_pt": "Combina o clima dos filmes da Marvel com ação lateral de super-herói no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "X-Men 2 - Werewolf's Revenge",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

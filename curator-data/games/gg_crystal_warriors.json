@@ -1,0 +1,36 @@
+{
+  "dev": "SEGA",
+  "genre": "Strategy",
+  "hook_en": "Command elemental warriors and tame monsters across grid battlefields in an unsung handheld tactical RPG gem.",
+  "hook_pt": "Comande guerreiros elementais e dome monstros em tabuleiros táticos nesta joia subestimada do RPG portátil.",
+  "id": "gg_crystal_warriors",
+  "player_en": "Tactical RPG fans praise its rock-paper-scissors elemental strategy, monster-taming twist, and brisk battle pacing, calling it a hidden gem ahead of its handheld peers.",
+  "player_pt": "Fãs de RPG tático elogiam a estratégia elemental de pedra-papel-tesoura, a captura de monstros e o ritmo ágil, chamando-o de uma joia escondida muito à frente de sua época.",
+  "pub": "SEGA",
+  "reception_en": "Earned strong praise in the early 1990s for bringing deep turn-based fantasy strategy to a portable system, later earning a 2013 Nintendo 3DS Virtual Console re-release.",
+  "reception_pt": "Recebeu ótimos elogios no início dos anos 90 por levar estratégia de fantasia em turnos profunda a um portátil, ganhando relançamento no Virtual Console do 3DS em 2013.",
+  "sources": "Libretro DB · Wikipedia (Crystal Warriors)",
+  "story_en": "Released in Japan in 1991 as Ariel: Crystal Densetsu and worldwide in 1992, Crystal Warriors is an original turn-based tactical RPG developed and published by Sega for the Game Gear. Players guide Princess Iris and her mercenaries across hex-free square grids to reclaim four stolen crystals from the Grym Empire. Every unit aligns with Fire, Water, Earth, or Wind—granting crucial elemental advantages—while captured enemy monsters can be summoned into battle to tip the odds.",
+  "story_pt": "Lançado no Japão em 1991 como Ariel: Crystal Densetsu e no Ocidente em 1992, Crystal Warriors é um RPG tático por turnos original desenvolvido e publicado pela Sega para o Game Gear. O jogador lidera a princesa Iris e seus mercenários em batalhas por grade para recuperar quatro cristais roubados pelo Império Grym. Cada unidade segue um dos quatro elementos — Fogo, Água, Terra ou Vento — e é possível até domar monstros inimigos para invocá-los nos combates.",
+  "trivia_en": "Crystal Warriors received a direct Japan-only Game Gear sequel in 1995 titled Royal Stone, and predated the Western release of Fire Emblem by more than a decade.",
+  "trivia_pt": "Crystal Warriors ganhou uma continuação exclusiva do Japão em 1995 chamada Royal Stone e chegou ao Ocidente mais de uma década antes de Fire Emblem.",
+  "x_to_y": [
+    {
+      "game": "Shining Force: The Sword of Hajya",
+      "reason_en": "Sega's flagship Game Gear tactical RPG lineage, expanding on handheld grid-based fantasy warfare.",
+      "reason_pt": "O grande expoente de RPG tático no Game Gear, expandindo as batalhas estratégicas de fantasia no portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Royal Stone",
+      "reason_en": "Its Japan-exclusive 1995 Game Gear sequel refining the elemental tactical formula.",
+      "reason_pt": "Sua sequência japonesa exclusiva de 1995 no Game Gear, refinando a fórmula elemental.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "Crystal Warriors",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

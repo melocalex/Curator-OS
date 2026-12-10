@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Dash through brisk handheld stages in this mysterious machine-translated title from retro GBA packs.",
+  "hook_pt": "Dispare por fases portáteis velozes neste título misterioso vindo de traduções automáticas em pacotes retrô do GBA.",
+  "id": "gba_fast_moving",
+  "player_en": "Handheld archivists view \"Fast-moving\" as a classic example of truncated machine translation inside early emulation menus.",
+  "player_pt": "Arquivistas de portáteis veem \"Fast-moving\" como um exemplo clássico de tradução automática abreviada em menus antigos de emulação.",
+  "pub": "Unknown",
+  "reception_en": "Unreviewed as a standalone title due to its origin as a back-translated compilation directory label.",
+  "reception_pt": "Sem avaliações próprias por ser fruto de uma etiqueta de diretório retraduzida em coletâneas.",
+  "sources": "Multilingual GBA catalog index",
+  "story_en": "Fast-moving is an unlocalized catalog string produced when Chinese ROM-pack descriptors were automatically translated into English. Appearing in curated handheld microSD collections, it points to fast-paced action or racing gameplay without preserving the original publisher's commercial branding.",
+  "story_pt": "Fast-moving é um título de catálogo não localizado gerado quando descrições chinesas de pacotes de ROMs foram traduzidas automaticamente para o inglês. Presente em coleções de portáteis retrô, indica jogabilidade veloz de ação ou corrida sem preservar o nome comercial original.",
+  "trivia_en": "Short two-word English labels in retro handheld playlists almost always trace back to automated batch-translation scripts run over Chinese game databases.",
+  "trivia_pt": "Nomes curtos de duas palavras em listas de portáteis retrô quase sempre vêm de scripts automáticos de tradução sobre bancos de dados chineses.",
+  "x_to_y": [
+    {
+      "game": "Sonic Advance",
+      "reason_en": "If you want pure, official high-speed 2D momentum on the Game Boy Advance.",
+      "reason_pt": "Para quem busca pura velocidade oficial em 2D no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kuru Kuru Kururin",
+      "reason_en": "If you enjoy brisk, reflex-testing arcade obstacle courses on GBA.",
+      "reason_pt": "Para quem curte percursos curtos e ágeis que testam os reflexos no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Fast-moving",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

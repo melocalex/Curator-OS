@@ -1,0 +1,36 @@
+{
+  "dev": "Viacom New Media",
+  "genre": "Sports",
+  "hook_en": "Race through bungee hurdles, Tornado Runs, and the towering Aggro Crag to claim a glowing piece of 90s TV glory.",
+  "hook_pt": "Encare corridas de elástico, o Tornado Run e a imponente Aggro Crag para conquistar um pedaço brilhante da TV dos anos 90.",
+  "id": "snes_nickelodeon_guts",
+  "player_en": "Nostalgic 90s kids adore seeing the TV show's obstacles digitized in 16-bit, even while wrestling with finicky button-mashing controls.",
+  "player_pt": "Crianças dos anos 90 adoram rever os obstáculos do programa em 16 bits, mesmo sofrendo um pouco com controles exigentes de apertar rápido.",
+  "pub": "Viacom New Media",
+  "reception_en": "Critiqued on release for repetitive track-and-field-style button mashing and awkward depth, though fans praised its faithful game-show vibe.",
+  "reception_pt": "Criticado no lançamento pela repetição estilo atletismo de apertar botões e profundidade confusa, embora fãs elogiassem a fidelidade ao programa.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Viacom New Media in 1994, Nickelodeon GUTS adapts the hit extreme-sports kids' game show onto the Super NES. Players pick a young athlete and compete across wild televised events like the Tornado Run, Mountain Climb, Slam Dunk, and Elastic Basketball. Every tournament builds toward a frantic race up the smoking, glowing Aggro Crag to take home the trophy.",
+  "story_pt": "Publicado pela Viacom New Media em 1994, Nickelodeon GUTS adapta o famoso programa infantil de esportes radicais para o Super NES. Os jogadores escolhem um jovem competidor para enfrentar provas icônicas da TV, como Tornado Run, escalada, enterrada com elástico e basquete suspenso. Toda disputa culmina na subida frenética pela iluminada Aggro Crag para erguer o troféu.",
+  "trivia_en": "At the end of every stage, the game awards points on the show's signature leaderboard before unlocking the final Aggro Crag climb.",
+  "trivia_pt": "Ao fim de cada prova, o jogo soma pontos no placar característico do programa antes de liberar a escalada final da Aggro Crag.",
+  "x_to_y": [
+    {
+      "game": "Track & Field",
+      "reason_en": "Classic arcade event-mashing formula that inspired GUTS's speed stages.",
+      "reason_pt": "A fórmula clássica de provas rápidas de arcade que inspirou os desafios de velocidade de GUTS.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Family Feud",
+      "reason_en": "Fellow 16-bit adaptation of a beloved 1990s television game show.",
+      "reason_pt": "Outra adaptação em 16 bits de um programa competitivo famoso da TV dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Nickelodeon GUTS",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

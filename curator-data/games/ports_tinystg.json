@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Weave through tight bullet curtains in a stripped-down homebrew shoot-'em-up made for pure arcade focus.",
+  "hook_pt": "Costure chuvas fechadas de projéteis em um shoot 'em up homebrew minimalista feito para foco total no arcade.",
+  "id": "ports_tinystg",
+  "player_en": "Shmup fans who test handheld port sets appreciate its clean hitboxes, instant restarts, and no-filler bullet-dodging design.",
+  "player_pt": "Fãs de jogos de navinha que testam pacotes de portes portáteis apreciam suas caixas de colisão limpas, recomeço instantâneo e foco puro em desviar de tiros.",
+  "pub": "Homebrew Port",
+  "reception_en": "A compact hobbyist shooter known in retro port collections for delivering brisk Japanese-style \"STG\" action with minimal footprint.",
+  "reception_pt": "Um jogo de tiro compacto conhecido em coleções de portes retrô por entregar ação ágil no estilo \"STG\" japonês ocupando espaço mínimo.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "TinySTG is a minimalist shooting game (\"STG\") featured in open-source retro handheld port packs. Designed around tight bullet patterns, crisp sprite readability, and instant arcade restarts, it proves you don't need megabytes of assets for tense shmup thrills.",
+  "story_pt": "TinySTG é um jogo de tiro minimalista (\"STG\") presente em pacotes de portes de código aberto para portáteis retrô. Construído em torno de padrões fechados de tiros, leitura visual limpa e recomeços instantâneos, mostra que não são necessários megabytes de arquivos para entregar adrenalina de navinha.",
+  "trivia_en": "\"STG\" is the traditional Japanese arcade abbreviation for \"Shooting Game,\" widely used by bullet-hell enthusiasts around the world.",
+  "trivia_pt": "\"STG\" é a sigla tradicional nos fliperamas japoneses para \"Shooting Game\", muito usada por fãs de jogos de navinha e bullet hell no mundo todo.",
+  "x_to_y": [
+    {
+      "game": "Neon Void",
+      "reason_en": "Fellow minimalist homebrew shooter built for snappy score-attack runs on portable screens.",
+      "reason_pt": "Outro jogo de tiro homebrew minimalista feito para partidas rápidas em busca de recordes no portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Altitude",
+      "reason_en": "Fast-paced 2D aerial shooter with tight maneuvers and vibrant arcade battles.",
+      "reason_pt": "Jogo de tiro aéreo 2D veloz com manobras precisas e batalhas arcade vibrantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "TinySTG",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

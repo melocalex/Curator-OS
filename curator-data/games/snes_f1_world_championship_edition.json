@@ -1,0 +1,37 @@
+{
+  "dev": "Domark",
+  "genre": "Racing",
+  "hook_en": "Experience blistering 16-bit Grand Prix speed with split-screen duels and Lankhor's famed Vroom engine lineage.",
+  "hook_pt": "Sinta a velocidade extrema da Fórmula 1 em 16 bits com duelos em tela dividida e o legado do motor Vroom da Lankhor.",
+  "id": "snes_f1_world_championship_edition",
+  "player_en": "Retro racing buffs praise its silky speed, responsive steering, and two-player split-screen battles rare among F1 console games.",
+  "player_pt": "Entusiastas de corrida elogiam a fluidez, o volante responsivo e as disputas em tela dividida raras nos jogos de F1 de console.",
+  "pub": "Acclaim",
+  "reception_en": "Well-received in European gaming press for delivering exhilarating speed and solid multiplayer, though some noted sparse trackside scenery.",
+  "reception_pt": "Bem recebido pela imprensa europeia pela velocidade empolgante e bom modo para dois jogadores, apesar do cenário simples ao redor das pistas.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (F1 (video game))",
+  "story_en": "Published by Acclaim and developed from Domark's 1993 F1 series (itself rooted in French developer Lankhor's 1991 hit Vroom), F1 World Championship Edition arrived in 1995 as a faster, sharper sequel. Players select from competitive constructors and battle through full championships or head-to-head split-screen sprints.",
+  "story_pt": "Publicado pela Acclaim e evoluído a partir da série F1 de 1993 da Domark (originada no sucesso Vroom de 1991 da francesa Lankhor), F1 World Championship Edition chegou em 1995 como uma sequência mais veloz e afiada. O jogador escolhe entre escuderias competitivas e disputa campeonatos completos ou rachas em tela dividida.",
+  "trivia_en": "The SNES edition was released exclusively in PAL territories, while Sega Genesis/Mega Drive players received the title across broader regions.",
+  "trivia_pt": "A edição de SNES foi lançada exclusivamente em territórios PAL, enquanto a versão de Mega Drive circulou de forma mais ampla.",
+  "x_to_y": [
+    {
+      "game": "F1 Pole Position",
+      "reason_en": "Trades Domark's pure arcade speed for detailed Formula One car-setup simulation.",
+      "reason_pt": "Troca a velocidade arcade da Domark por simulação detalhada de ajustes de Fórmula 1.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Top Gear 3000",
+      "reason_en": "Shares slick late-SNES split-screen racing energy at blistering 16-bit speeds.",
+      "reason_pt": "Compartilha a energia das corridas em tela dividida do fim da era SNES em altíssima velocidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "F1 World Championship Edition",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

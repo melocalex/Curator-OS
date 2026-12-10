@@ -1,0 +1,36 @@
+{
+  "dev": "Human Entertainment",
+  "genre": "Racing",
+  "hook_en": "Master realistic pit strategies, telemetry, and precision braking in Human Entertainment's serious 1991 Formula One sim.",
+  "hook_pt": "Domine estratégias reais de pit stop, telemetria e frenagens precisas no simulador sério de Fórmula 1 lançado pela Human em 1991.",
+  "id": "sega_fastest_1",
+  "player_en": "Sim-minded Mega Drive fans admire its authentic season rules, fuel/tire management, and demanding cornering physics.",
+  "player_pt": "Fãs de simulação no Mega Drive admiram as regras autênticas de temporada, o controle de combustível e pneus e a física exigente nas curvas.",
+  "pub": "Human Entertainment",
+  "reception_en": "Praised in Japan as one of the most authentic Formula One simulations on the Mega Drive during the early-90s F1 boom.",
+  "reception_pt": "Elogiado no Japão como uma das simulações mais autênticas de Fórmula 1 para Mega Drive durante a febre da categoria no início dos anos 90.",
+  "sources": "Libretro DB · Wikipedia (Fastest 1)",
+  "story_en": "Released exclusively in Japan in 1991, Fastest 1 was developed and published by Human Entertainment at the height of Japan's Formula One craze. While rival titles leaned toward arcade speed, Fastest 1 emphasized realistic car setup, weather shifts, pit stops, and careful throttle control across a full championship calendar.",
+  "story_pt": "Lançado exclusivamente no Japão em 1991, Fastest 1 foi desenvolvido e publicado pela Human Entertainment no auge da febre da Fórmula 1 no país. Enquanto rivais apostavam em velocidade arcade, o título priorizava ajustes detalhados do carro, mudanças climáticas, pit stops e controle rigoroso do acelerador ao longo do campeonato.",
+  "trivia_en": "Fastest 1 featured digitized likenesses and stats inspired by real-world 1990–91 Formula One drivers, slightly renamed to bypass official FIA licensing.",
+  "trivia_pt": "Fastest 1 incluía retratos digitalizados e atributos inspirados nos pilotos reais da Fórmula 1 de 1990–91, com nomes levemente alterados para contornar o licenciamento oficial.",
+  "x_to_y": [
+    {
+      "game": "Super Monaco GP",
+      "reason_en": "Sega's flagship Mega Drive Formula One rival with an iconic arcade feel.",
+      "reason_pt": "O grande rival de Fórmula 1 da própria Sega no Mega Drive com pegada mais arcade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F1 Circus MD",
+      "reason_en": "Another 1991 Japan-only Mega Drive F1 game focused on car tuning.",
+      "reason_pt": "Outro título japonês de F1 de 1991 no Mega Drive focado em ajustes mecânicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Fastest 1",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

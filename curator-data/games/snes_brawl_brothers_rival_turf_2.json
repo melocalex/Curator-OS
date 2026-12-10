@@ -1,0 +1,36 @@
+{
+  "dev": "Jaleco",
+  "genre": "Beat'em Up",
+  "hook_en": "Team up in Europe's Rival Turf! 2 to smash clone armies across Neo Cisco with rage-mode throws and five fighters.",
+  "hook_pt": "Junte forças na edição europeia Rival Turf! 2 para enfrentar exércitos de clones por Neo Cisco com cinco lutadores e golpes em modo fúria.",
+  "id": "snes_brawl_brothers_rival_turf_2",
+  "player_en": "PAL collectors appreciate the direct Rival Turf! branding continuity, while gameplay fans praise its brisk two-player brawling and Angry Mode comebacks.",
+  "player_pt": "Colecionadores europeus curtem a continuidade do nome Rival Turf!, enquanto fãs do gênero elogiam a pancadaria ágil a dois e a virada de jogo do Angry Mode.",
+  "pub": "Jaleco",
+  "reception_en": "European magazines welcomed the improvements over the original Rival Turf!, highlighting better graphics, five characters, and stronger two-player action.",
+  "reception_pt": "Revistas europeias celebraram a evolução frente ao primeiro Rival Turf!, destacando gráficos melhores, cinco personagens e ação cooperativa mais empolgante.",
+  "sources": "Libretro DB",
+  "story_en": "Released across PAL territories in 1993 under the title Brawl Brothers: Rival Turf! 2, this edition brings Jaleco's Rushing Beat Ran to European SNES players as a direct sequel to Rival Turf!. Players choose among five street fighters, chaining punches, slams, and screen-clearing specials to crush Dieter's clone syndicate.",
+  "story_pt": "Lançado nos territórios PAL em 1993 sob o título Brawl Brothers: Rival Turf! 2, esta edição leva Rushing Beat Ran aos jogadores europeus de SNES como continuação direta de Rival Turf!. Cinco lutadores enfrentam o sindicato de clones de Dieter com sequências de golpes, agarrões e especiais poderosos.",
+  "trivia_en": "Taking enough punishment triggers each fighter's \"Angry Mode,\" briefly granting invincibility and turbocharged attack power to turn desperate fights around.",
+  "trivia_pt": "Apanhar bastante ativa o \"Angry Mode\" do personagem, garantindo invencibilidade momentânea e força turbinada para virar lutas difíceis.",
+  "x_to_y": [
+    {
+      "game": "Brawl Brothers",
+      "reason_en": "The North American release title for Jaleco's second Rushing Beat brawler.",
+      "reason_pt": "O título norte-americano da segunda entrada da série Rushing Beat da Jaleco.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight 2",
+      "reason_en": "Capcom's flagship SNES co-op street brawler offering polished strikes and globe-trotting stages.",
+      "reason_pt": "O grande clássico cooperativo de rua da Capcom no SNES com golpes refinados e fases pelo mundo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Brawl Brothers - Rival Turf! 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

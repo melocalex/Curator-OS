@@ -1,0 +1,43 @@
+{
+  "dev": "Imagineering",
+  "genre": "Simulation",
+  "hook_en": "Climb into the cockpit of an F-14 Tomcat and lock onto hostile MiGs in this crisp 16-bit air-combat simulator.",
+  "hook_pt": "Entre no cockpit de um caça F-14 Tomcat e trave a mira em MiGs inimigos neste simulador aéreo 16-bit cheio de adrenalina.",
+  "id": "snes_turn_and_burn_no_fly_zone",
+  "player_en": "Flight-sim fans admire its smooth cockpit horizon scaling, readable radar instruments, and authentic carrier landing sequences.",
+  "player_pt": "Fãs de simulação aérea admiram o horizonte fluido no cockpit, os instrumentos legíveis de radar e as manobras de pouso em porta-aviões.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "Reviews applauded its fast cockpit frame rate and accessible dogfighting controls, though critics felt mission variety stayed fairly narrow.",
+  "reception_pt": "As análises destacaram a boa taxa de quadros no cockpit e os controles acessíveis de combate aéreo, embora tenham notado pouca variedade nas missões.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Turn and Burn: No-Fly Zone)",
+  "story_en": "Developed by Imagineering for Absolute Entertainment in 1994, Turn and Burn: No-Fly Zone brings the Game Boy's F-14 Dogfight Simulator into full 16-bit color on the Super NES. From a first-person cockpit perspective, pilots juggle Vulcan cannons, Sidewinder and Phoenix missiles, flares, and afterburners to intercept enemy squadrons over desert and ocean theaters. Each sortie wraps up with tense aircraft-carrier approaches guided by realistic instrument cues.",
+  "story_pt": "Desenvolvido pela Imagineering para a Absolute Entertainment em 1994, Turn and Burn: No-Fly Zone expande o antecessor de Game Boy para os 16-bit do Super NES. Na visão em primeira pessoa do cockpit, o piloto alterna entre canhões Vulcan, mísseis Sidewinder e Phoenix, flares e pós-combustores para interceptar esquadrões inimigos sobre desertos e oceanos. Cada missão termina com pousos tensos em porta-aviões guiados pelos instrumentos da cabine.",
+  "trivia_en": "A Mega Drive port was planned and cancelled, but the SNES version later received an enhanced Game Boy Advance port simply titled F-14 Tomcat.",
+  "trivia_pt": "Uma versão para Mega Drive chegou a ser planejada e cancelada, mas o título de SNES ganhou anos depois uma adaptação aprimorada no Game Boy Advance chamada F-14 Tomcat.",
+  "x_to_y": [
+    {
+      "game": "Super Strike Eagle",
+      "reason_en": "Another mid-90s SNES cockpit flight sim mixing air-to-air and ground-strike sorties.",
+      "reason_pt": "Outro simulador de caça no SNES que combina duelos aéreos e ataques ao solo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lock On",
+      "reason_en": "Fast-paced Super NES arcade jet combat with intense dogfight action.",
+      "reason_pt": "Combate aéreo acelerado no SNES com foco total em perseguições no ar.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wings 2: Aces High",
+      "reason_en": "Classic 16-bit aviation dogfighting from an immersive cockpit perspective.",
+      "reason_pt": "Combate aéreo clássico dos 16-bit também focado na perspectiva de cabine.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Turn and Burn - No-Fly Zone",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

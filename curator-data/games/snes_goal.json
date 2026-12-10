@@ -1,0 +1,43 @@
+{
+  "dev": "Jaleco",
+  "genre": "Sports",
+  "hook_en": "Bend shots around defenders and battle for the world trophy in Jaleco's brisk 16-bit arcade soccer pitch.",
+  "hook_pt": "Chute com efeito ao redor da zaga e dispute o troféu mundial nos gramados arcade de 16 bits da Jaleco.",
+  "id": "snes_goal",
+  "player_en": "Arcade soccer fans enjoy its responsive passing, curved free kicks, and fast two-player tournament matches.",
+  "player_pt": "Fãs de futebol arcade curtem os passes ágeis, as cobranças de falta com efeito e as partidas rápidas de torneio para dois jogadores.",
+  "pub": "Jaleco",
+  "reception_en": "Released in 1992 (as Super Goal! in Europe and Super Cup Soccer in Japan), it drew positive marks for smooth vertical scrolling and lively arcade energy before ISS Deluxe raised the bar.",
+  "reception_pt": "Lançado em 1992 (como Super Goal! na Europa e Super Cup Soccer no Japão), recebeu elogios pela rolagem vertical suave e ritmo arcade vibrante antes de ISS Deluxe elevar o patamar.",
+  "release_date": "1992-04-24",
+  "sources": "Libretro DB · Wikipedia (Goal! (video game))",
+  "story_en": "Carrying over the arcade spirit of Jaleco's earlier Moero!! Pro Soccer series, the 1992 SNES edition of Goal! brings vertical-scrolling 16-bit soccer with international squads, bicycle kicks, and curling shots. Players select team formations and compete across world cups or penalty shootouts solo or against a friend.",
+  "story_pt": "Herdando o espírito arcade da série Moero!! Pro Soccer da Jaleco, a edição de SNES de 1992 de Goal! traz futebol 16-bit com câmera vertical, seleções internacionais, bicicletas e chutes com efeito. Você escolhe táticas de equipe e disputa copas do mundo ou pênaltis sozinho ou contra um amigo.",
+  "trivia_en": "Known as Goal! in North America, the exact same SNES cartridge was titled Super Goal! in Europe and Super Cup Soccer in Japan.",
+  "trivia_pt": "Chamado de Goal! na América do Norte, o mesmo cartucho de SNES foi lançado como Super Goal! na Europa e Super Cup Soccer no Japão.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's undisputed 16-bit soccer benchmark for fluid animation, tactics, and couch rivalries.",
+      "reason_pt": "A referência indiscutível de futebol nos 16 bits pela Konami, com animações fluidas e rivalidade de sofá.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Soccer",
+      "reason_en": "Human Entertainment's early SNES Mode 7 pitch classic with unmistakable 16-bit charm.",
+      "reason_pt": "O clássico inicial de futebol em Mode 7 da Human Entertainment no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tony Meola's Sidekicks Soccer",
+      "reason_en": "Another brisk SNES arcade soccer alternative featuring Mode 7 angled views.",
+      "reason_pt": "Outra alternativa ágil de futebol arcade no SNES com visão em ângulo Mode 7.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Goal!",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

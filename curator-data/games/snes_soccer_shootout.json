@@ -1,0 +1,43 @@
+{
+  "dev": "Epoch",
+  "genre": "Sports",
+  "hook_en": "Play snappy vertical pitch action or thrilling 5-on-5 indoor futsal in Capcom and Epoch's lively 16-bit soccer release.",
+  "hook_pt": "Jogue partidas verticais velozes no campo ou futsal 5 contra 5 neste animado clássico de futebol da Capcom e da Epoch no SNES.",
+  "id": "snes_soccer_shootout",
+  "player_en": "Retro soccer buffs praise its crisp vertical camera, smooth passing, and especially its fast-paced indoor five-a-side mode, making it a strong underdog rival to Konami's ISS series.",
+  "player_pt": "Fãs de futebol retrô elogiam a câmera vertical nítida, os passes fluidos e especialmente o modo futsal indoor superveloz, que o torna um ótimo rival alternativo à série ISS da Konami.",
+  "pub": "Capcom",
+  "reception_en": "Published by Capcom in 1994 as Capcom's Soccer Shootout (adapting Epoch's Japanese hit J.League Excite Stage '94), it earned praise for responsive controls, arcade accessibility, and the standout indoor mode.",
+  "reception_pt": "Publicado pela Capcom em 1994 como Capcom's Soccer Shootout (adaptando o sucesso japonês da Epoch J.League Excite Stage '94), recebeu elogios pelos controles responsivos, acessibilidade arcade e pelo excelente modo indoor.",
+  "release_date": "1994-06",
+  "sources": "Libretro DB · Historical SNES Catalog",
+  "story_en": "Developed by Epoch and published in North America and Europe by Capcom in 1994, Soccer Shootout began life in Japan as J.League Excite Stage '94. Swapping Japanese club rosters for international national squads in the West, the game delivers brisk vertical-scrolling 11-on-11 matches packed with sliding tackles, power shots, and dramatic penalty shootouts. Its secret weapon is an indoor 5-on-5 arena mode where bouncing the ball off side walls keeps play nonstop.",
+  "story_pt": "Desenvolvido pela Epoch e publicado na América do Norte e Europa pela Capcom em 1994, Soccer Shootout começou no Japão como J.League Excite Stage '94. Trocando os clubes da liga japonesa por seleções internacionais no Ocidente, o jogo entrega partidas verticais ágeis de 11 contra 11 repletas de carrinhos, chutes fortes e disputas tensas de pênaltis. Seu trunfo é o modo indoor 5 contra 5, no qual rebater a bola nas paredes laterais mantém o jogo sem parar.",
+  "trivia_en": "While Capcom localized the first game internationally as Capcom's Soccer Shootout, Epoch's Excite Stage series stayed exclusively in Japan for several subsequent sequels on SNES and PlayStation.",
+  "trivia_pt": "Enquanto a Capcom trouxe o primeiro capítulo ao Ocidente como Capcom's Soccer Shootout, a série Excite Stage da Epoch continuou com várias sequências exclusivas do Japão no SNES e no PlayStation.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's iconic 16-bit SNES football king sharing smooth arcade pace and tournament thrills.",
+      "reason_pt": "O rei do futebol no SNES pela Konami com ritmo arcade envolvente e torneios memoráveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega Man Soccer",
+      "reason_en": "Capcom's own whimsical 1994 SNES football spin-off sharing the console's golden soccer year.",
+      "reason_pt": "O divertido derivado de futebol da própria Capcom no SNES lançado no mesmo ano de 1994.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Goal!",
+      "reason_en": "Jaleco's breezy top-down SNES soccer alternative with arcade-style shooting and teams.",
+      "reason_pt": "A alternativa leve de futebol visto de cima da Jaleco no SNES com chutes estilo arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Soccer Shootout",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

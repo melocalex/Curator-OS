@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "An undocumented Mega Drive table tennis ROM entry with no verified developer or commercial cartridge history.",
+  "hook_pt": "Um registro não documentado de tênis de mesa para Mega Drive, sem desenvolvedora ou lançamento comercial confirmado.",
+  "id": "sega_super_table_tennis",
+  "player_en": "Mainly encountered by ROM preservationists auditing unlicensed plug-and-play dumps and obscure Asian multicarts.",
+  "player_pt": "Encontrado sobretudo por preservacionistas ao auditar coletâneas asiáticas obscuras e ROMs de aparelhos plug-and-play não licenciados.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary reviews or published critical coverage exist for this unverified entry.",
+  "reception_pt": "Não existem análises de época ou cobertura crítica publicada para este registro sem verificação.",
+  "sources": "Retro catalog metadata",
+  "story_en": "Super table tennis appears in select Mega Drive software lists without verified studio credits, publisher information, or retail release records. Unlike official Sega sports releases, it is absent from licensed North American, European, and Japanese cartridge catalogs. Titles like this usually trace back to uncredited clone-console mini-games or multicart compilations.",
+  "story_pt": "Super table tennis surge em certas listas de software do Mega Drive sem créditos de estúdio, publicadora ou histórico de venda oficial. Ao contrário dos esportes licenciados da Sega, não aparece nos catálogos comerciais americanos, europeus ou japoneses. Títulos assim costumam vir de minijogos sem créditos em consoles clones ou cartuchos multijogos.",
+  "trivia_en": "16-bit plug-and-play sports collections frequently shipped with simple table tennis or bowling mini-games built specifically to pad box-art game counts.",
+  "trivia_pt": "Coletâneas esportivas plug-and-play de 16 bits costumavam incluir minijogos simples de pingue-pongue ou boliche só para aumentar a lista estampada na caixa.",
+  "x_to_y": [
+    {
+      "game": "Super Volleyball",
+      "reason_en": "An authentic 16-bit court sports port on Genesis with crisp arcade timing and team play.",
+      "reason_pt": "Uma conversão oficial de esporte de quadra em 16 bits no Mega Drive, com ritmo arcade afiado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Davis Cup Tennis",
+      "reason_en": "Delivers official Sega Genesis racket action with tournament play and doubles matches.",
+      "reason_pt": "Entrega partidas oficiais de raquete no Mega Drive com torneios e jogos em duplas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Super table tennis",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "MindSpan",
+  "genre": "Sports",
+  "hook_en": "Step up to the plate with full MLBPA rosters, customizable camera angles, and deep season stats in this 16-bit baseball staple.",
+  "hook_pt": "Entre em campo com elencos reais da MLBPA, câmeras ajustáveis e estatísticas completas de temporada neste clássico do beisebol 16-bit.",
+  "id": "snes_hardball_iii",
+  "player_en": "Retro sports fans appreciate its clean batting mechanics, behind-the-pitcher perspective, and surprisingly thorough stat tracking for an early-90s console baseball sim.",
+  "player_pt": "Fãs de esportes retrô elogiam a mecânica limpa de rebatida, a visão atrás do arremessador e o acompanhamento detalhado de estatísticas para a época.",
+  "pub": "Accolade",
+  "reception_en": "Critics generally praised HardBall III for bringing strong statistical depth and crisp presentation to home consoles, though some noted the SNES port felt slightly slower than its PC counterpart.",
+  "reception_pt": "A crítica elogiou a profundidade estatística e a apresentação caprichada nos consoles, embora alguns tenham notado um ritmo um pouco mais lento no SNES em comparação ao PC.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (HardBall III)",
+  "story_en": "Developed by MindSpan and published by Accolade, HardBall III arrived on the Super Nintendo in 1994 following earlier releases on MS-DOS and Sega Genesis. Licensed by the Major League Baseball Players Association, it expanded on HardBall II with improved digitized commentary, stadium variety, and full-season management. Its blend of accessible arcade-style hitting and simulation-oriented stats helped cement Accolade's baseball series on 16-bit hardware.",
+  "story_pt": "Desenvolvido pela MindSpan e publicado pela Accolade, HardBall III chegou ao Super Nintendo em 1994 após estrear no MS-DOS e no Mega Drive. Licenciado pela Associação de Jogadores da MLB, o título ampliou a fórmula de HardBall II com narração digitalizada, novos estádios e gerenciamento de temporada completa. A mistura entre rebatidas acessíveis e foco em estatísticas consolidou a série da Accolade na era 16-bit.",
+  "trivia_en": "The game features play-by-play commentary from veteran Major League Baseball broadcaster Al Michaels.",
+  "trivia_pt": "O jogo conta com narração digitalizada do lendário locutor de beisebol da TV americana Al Michaels.",
+  "x_to_y": [
+    {
+      "game": "Super Bases Loaded",
+      "reason_en": "Offers another classic SNES baseball experience balancing arcade pacing with team strategy.",
+      "reason_pt": "Entrega outra experiência clássica de beisebol no SNES equilibrando ritmo arcade e estratégia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "Pairs snappy SNES diamond action with memorable 16-bit presentation and charm.",
+      "reason_pt": "Combina ação ágil no diamante do SNES com apresentação marcante e muito carisma 16-bit.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "HardBall '94",
+      "reason_en": "Continues Accolade's long-running baseball franchise with refined 16-bit polish.",
+      "reason_pt": "Dá sequência à tradicional franquia de beisebol da Accolade com ajustes e melhorias nos 16-bit.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "HardBall III",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

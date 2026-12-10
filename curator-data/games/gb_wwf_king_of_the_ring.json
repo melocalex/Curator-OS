@@ -1,0 +1,36 @@
+{
+  "dev": "Eastridge Technology",
+  "genre": "Sports",
+  "hook_en": "Battle through an eight-man elimination bracket to claim the coveted crown in LJN's third Game Boy WWF outing.",
+  "hook_pt": "Enfrente um torneio eliminatório com oito lutadores para conquistar a coroa no terceiro jogo da WWF para Game Boy.",
+  "id": "gb_wwf_king_of_the_ring",
+  "player_en": "Retro wrestling fans enjoy the expanded roster—including Bret Hart, Razor Ramon, and Yokozuna—while noting the fast, button-mashing ring pacing.",
+  "player_pt": "Fãs de luta livre retrô curtem o elenco ampliado — com Bret Hart, Razor Ramon e Yokozuna — e o ritmo acelerado baseado em reflexos rápidos.",
+  "pub": "LJN",
+  "reception_en": "Received mixed-to-positive marks among handheld sports titles, praised for adding tournament structure and recognizable 1993 WWF stars.",
+  "reception_pt": "Teve recepção mista a positiva entre títulos esportivos portáteis, elogiado pelo formato de torneio e pelos astros marcantes da WWF de 1993.",
+  "sources": "Libretro DB · Wikipedia (WWF King of the Ring (video game)) · Wikipedia PT",
+  "story_en": "Developed by Eastridge Technology and published by LJN for the Game Boy (first arriving in 1993/1994), WWF King of the Ring was the third WWF game on Nintendo's handheld. Centering on the classic eight-man King of the Ring knockout tournament alongside single, tag, and championship modes, it updated the roster with mid-90s icons like Bret Hart, Shawn Michaels, The Undertaker, and Lex Luger. Its streamlined grappling system kept matches snappy and approachable on the portable screen.",
+  "story_pt": "Desenvolvido pela Eastridge Technology e publicado pela LJN para o Game Boy (lançado entre 1993 e 1994), WWF King of the Ring foi o terceiro título da WWF no portátil da Nintendo. Focado no torneio eliminatório de oito participantes que dá nome ao jogo, além de lutas individuais, de duplas e pelo cinturão, atualizou o elenco com ídolos como Bret Hart, Shawn Michaels, The Undertaker e Lex Luger. O sistema de agarrões simplificado garantiu confrontos ágeis e acessíveis na telinha.",
+  "trivia_en": "The sister NES edition of WWF King of the Ring was the very last official WWF game ever released for Nintendo's 8-bit home console.",
+  "trivia_pt": "A edição irmã lançada para NES foi o último jogo oficial da WWF a chegar ao console de 8 bits da Nintendo.",
+  "x_to_y": [
+    {
+      "game": "WWF Raw (GB)",
+      "reason_en": "Follow-up portable WWF entry adding Royal Rumble and Survivor Series modes.",
+      "reason_pt": "Sucessor portátil da WWF que adiciona os modos Royal Rumble e Survivor Series.",
+      "type": "series"
+    },
+    {
+      "game": "WWF Superstars 2 (GB)",
+      "reason_en": "Earlier Game Boy WWF brawler with steel cage matches and classic stars.",
+      "reason_pt": "Título anterior da WWF no Game Boy com lutas em jaula de aço.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "WWF King of the Ring",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

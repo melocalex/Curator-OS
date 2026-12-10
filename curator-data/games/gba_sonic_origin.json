@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Platform",
+  "hook_en": "Explore an unofficial GBA catalog variant tracing Sonic's earliest high-speed roots.",
+  "hook_pt": "Explore uma variante não oficial de catálogo no GBA inspirada nas origens de alta velocidade.",
+  "id": "gba_sonic_origin",
+  "player_en": "ROM historians classify it among unofficial Sonic compilations and fan-modified variants circulating in regional GBA multicarts.",
+  "player_pt": "Historiadores de ROMs classificam o título entre compilações não oficiais e variantes modificadas que circulavam em cartuchos regionais de GBA.",
+  "pub": "Unknown",
+  "reception_en": "Untracked by official gaming outlets, documented purely as an archival curiosity in preservation catalogs alongside Sega's licensed GBA Sonic games.",
+  "reception_pt": "Sem registro na imprensa oficial, figura apenas como curiosidade de preservação ao lado dos títulos licenciados de Sonic no GBA.",
+  "release_date": "2000s",
+  "sources": "Curator OS GBA Catalog",
+  "story_en": "Appearing in translated GBA preservation catalogs as Sonic origin, this entry reflects an unofficial variant or ROM-hacked compilation echoing the early 2D Sonic era rather than Sega's much later 2022 console collection Sonic Origins. It captures the surge of unauthorized GBA Sonic multicarts and fan-tweaked builds distributed across Asian markets.",
+  "story_pt": "Listada em catálogos traduzidos do GBA como Sonic origin, esta entrada reflete uma variante não oficial ou compilação modificada da era 2D — sem relação com a coletânea Sonic Origins lançada pela Sega em 2022. Retrata o fluxo de cartuchos alternativos e modificações distribuídas em mercados asiáticos.",
+  "trivia_en": "During the mid-2000s, aftermarket GBA cartridges frequently bundled altered Sonic Advance or Genesis hacks under inventive \"Origin\" or \"Ultra\" subtitles.",
+  "trivia_pt": "Em meados dos anos 2000, cartuchos alternativos de GBA frequentemente reuniam modificações de Sonic Advance ou do Mega Drive sob subtítulos inventivos como \"Origin\".",
+  "x_to_y": [
+    {
+      "game": "Sonic Advance",
+      "reason_en": "The authentic Dimps-crafted GBA classic that defined handheld 2D Sonic.",
+      "reason_pt": "O autêntico clássico de GBA da Dimps que definiu o Sonic 2D portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic Battle",
+      "reason_en": "Unique isometric GBA arena fighter bursting with stylish sprite work.",
+      "reason_pt": "Jogo de luta isométrico único no GBA cheio de estilo e animação caprichada.",
+      "type": "series"
+    }
+  ],
+  "year": "2000s",
+  "title": "Sonic origin",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

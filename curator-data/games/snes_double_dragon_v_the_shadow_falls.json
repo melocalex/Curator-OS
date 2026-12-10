@@ -1,0 +1,37 @@
+{
+  "dev": "Leland Interactive Media",
+  "genre": "Fighting",
+  "hook_en": "Billy and Jimmy Lee trade arcade streets for 1-on-1 combat inspired by the 1990s animated series.",
+  "hook_pt": "Billy e Jimmy Lee trocam as ruas dos fliperamas por combates 1 contra 1 inspirados na animação dos anos 90.",
+  "id": "snes_double_dragon_v_the_shadow_falls",
+  "player_en": "Retro fans remember it as a curious Western detour for the franchise, appreciated mostly for its cartoon cast and customizable fighter stats.",
+  "player_pt": "Fãs retrô lembram dele como um desvio curioso da franquia no Ocidente, apreciado sobretudo pelo elenco do desenho e pelos atributos personalizáveis.",
+  "pub": "Tradewest",
+  "reception_en": "Critics gave it mixed-to-negative reviews, noting stiff controls and weaker balance compared to contemporary SNES fighters like Street Fighter II.",
+  "reception_pt": "A crítica recebeu o jogo de forma mista a negativa, apontando controles rígidos e equilíbrio inferior ao de contemporâneos do SNES como Street Fighter II.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Double Dragon V: The Shadow Falls)",
+  "story_en": "Developed in the United States by Leland Interactive Media and published by Tradewest in 1994, Double Dragon V pivoted the classic Technōs Japan beat 'em up franchise into a one-on-one versus fighter. Rather than adapting the Japanese arcade lore, it drew directly from the syndicated Double Dragon animated television series, letting players allocate bonus points to customize attack, defense, and speed.",
+  "story_pt": "Desenvolvido nos Estados Unidos pela Leland Interactive Media e publicado pela Tradewest em 1994, Double Dragon V transformou a clássica série de beat 'em up da Technōs Japan em um jogo de luta um contra um. Em vez de seguir a mitologia dos fliperamas japoneses, baseou-se diretamente na série animada de TV de Double Dragon, permitindo distribuir pontos para personalizar ataque, defesa e velocidade.",
+  "trivia_en": "Unlike earlier entries created by Technōs Japan, this was the first Double Dragon console sequel produced entirely outside Japan, with an Atari Jaguar port following in 1995.",
+  "trivia_pt": "Ao contrário dos títulos anteriores da Technōs Japan, esta foi a primeira sequência de console de Double Dragon produzida totalmente fora do Japão, ganhando uma versão para Atari Jaguar em 1995.",
+  "x_to_y": [
+    {
+      "game": "Super Double Dragon",
+      "reason_en": "The authentic SNES beat 'em up entry in the series by Technōs Japan.",
+      "reason_pt": "O autêntico capítulo beat 'em up da série no SNES feito pela Technōs Japan.",
+      "type": "series"
+    },
+    {
+      "game": "Street Fighter II Turbo",
+      "reason_en": "Sets the gold standard for crisp 16-bit one-on-one fighting mechanics on SNES.",
+      "reason_pt": "Define o padrão ouro em mecânicas precisas de luta 1 contra 1 de 16 bits no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Double Dragon V - The Shadow Falls",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

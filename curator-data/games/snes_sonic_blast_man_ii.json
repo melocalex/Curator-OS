@@ -1,0 +1,43 @@
+{
+  "dev": "Taito",
+  "genre": "Action",
+  "hook_en": "Bring a friend and pick from three heroic fighters in Taito's faster, co-op-packed beat-'em-up sequel.",
+  "hook_pt": "Chame um amigo e escolha entre três heróis na sequência mais rápida e cooperativa do beat 'em up da Taito.",
+  "id": "snes_sonic_blast_man_ii",
+  "player_en": "Retro beat-'em-up enthusiasts consider Sonic Blast Man II a huge leap over the first game, celebrating its crisp speed, varied playable trio, and much-needed two-player couch co-op.",
+  "player_pt": "Entusiastas de beat 'em up consideram Sonic Blast Man II um salto enorme sobre o primeiro jogo, celebrando a velocidade maior, o trio jogável variado e o tão aguardado cooperativo no sofá.",
+  "pub": "Taito",
+  "reception_en": "Reviewers praised the 1994 follow-up for fixing the original's sluggish pace and solo-only limitation, offering tighter combat, vibrant stages, and cooperative action even as arcade-style brawlers faced fierce 16-bit competition.",
+  "reception_pt": "A crítica elogiou a continuação de 1994 por corrigir o ritmo lento e a falta de multiplayer do original, entregando combate mais firme, cenários vibrantes e ação cooperativa em meio à forte concorrência dos 16 bits.",
+  "release_date": "1994-11-25",
+  "sources": "Libretro DB · Wikipedia (Sonic Blast Man II)",
+  "story_en": "Developed and published by Taito for the Super Nintendo in 1994, Sonic Blast Man II expands its predecessor's goofy superhero beat-'em-up formula in every direction. Returning to stop an alien invasion, Sonic Blast Man is joined by agile martial artist Sonia and hulking android Captain Choyear, giving two simultaneous players complementary speed, balanced power, or heavy grapples. Faster movement, rechargeable special gauges, and wild sci-fi bosses turn every stage into a punchy co-op brawl.",
+  "story_pt": "Desenvolvido e publicado pela Taito para o Super Nintendo em 1994, Sonic Blast Man II expande em todas as frentes a fórmula caricata de super-herói do primeiro jogo. De volta para conter uma invasão alienígena, Sonic Blast Man ganha a companhia da ágil lutadora Sonia e do robusto androide Captain Choyear, permitindo que dois jogadores simultâneos combinem velocidade, equilíbrio ou agarrões pesados. Movimentação mais solta, barra recarregável de especial e chefes alienígenas elevam o ritmo das brigas.",
+  "trivia_en": "Unlike the first SNES game, Sonic Blast Man II replaced the timed punch-test bonus rounds with a straight-ahead arcade beat-'em-up flow focused on two-player teamwork.",
+  "trivia_pt": "Diferente do primeiro jogo no SNES, Sonic Blast Man II deixou de lado os testes bônus de força do arcade para apostar em um fluxo contínuo de pancadaria focado na parceria em dupla.",
+  "x_to_y": [
+    {
+      "game": "Sonic Blast Man",
+      "reason_en": "The 1992/1993 original that introduced the superhero heroics and arcade bonus rounds.",
+      "reason_pt": "O original de 1992/1993 que apresentou o herói e as provas bônus inspiradas no arcade.",
+      "type": "series"
+    },
+    {
+      "game": "The Peace Keepers",
+      "reason_en": "Jaleco's multi-character SNES co-op brawler packed with branching routes and special moves.",
+      "reason_pt": "Beat 'em up cooperativo da Jaleco no SNES com vários lutadores, rotas alternativas e especiais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rival Turf!",
+      "reason_en": "Straightforward 16-bit two-player street brawling with chunky sprites and classic grapples.",
+      "reason_pt": "Briga de rua direta em 16 bits para dois jogadores com sprites robustos e agarrões clássicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Sonic Blast Man II",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

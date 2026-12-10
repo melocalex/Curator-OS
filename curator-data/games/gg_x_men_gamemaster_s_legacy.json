@@ -1,0 +1,37 @@
+{
+  "dev": "SEGA",
+  "genre": "Platform",
+  "hook_en": "Swap between seven iconic mutants on the fly to stop the Gamemaster's deadly planetary tournament.",
+  "hook_pt": "Alterne entre sete mutantes icônicos a qualquer instante para impedir o torneio mortal do Mestre dos Jogos.",
+  "id": "gg_x_men_gamemaster_s_legacy",
+  "player_en": "Players praise the expanded roster—adding Gambit, Bishop, and Jean Grey—and password save feature that makes longer sessions much friendlier.",
+  "player_pt": "Jogadores elogiam o elenco expandido — com Gambit, Bishop e Jean Grey — e o sistema de senhas, que torna as partidas longas bem mais amigáveis.",
+  "pub": "SEGA",
+  "reception_en": "Praised for refining the 1994 original with sharper visuals, stronger mutant variety, and welcome quality-of-life upgrades like passwords.",
+  "reception_pt": "Elogiado por refinar o original de 1994 com visuais mais nítidos, maior variedade de mutantes e melhorias bem-vindas como senhas de progresso.",
+  "release_date": "1995",
+  "sources": "Libretro DB; Sega Game Gear release records",
+  "story_en": "Published by Sega in 1995, X-Men: Gamemaster's Legacy picks up where the first Game Gear title left off when the villainous Gamemaster targets mutantkind with a deadly virus and an Upstarts competition. Players swap freely between Wolverine, Cyclops, Storm, Rogue, Gambit, Bishop, and Jean Grey to tackle platforming hazards tailored to their powers.",
+  "story_pt": "Publicado pela Sega em 1995, X-Men: Gamemaster's Legacy dá sequência ao primeiro título de Game Gear quando o vilão Mestre dos Jogos ameaça os mutantes com um vírus mortal e um torneio dos Upstarts. É possível alternar livremente entre Wolverine, Ciclope, Tempestade, Vampira, Gambit, Bishop e Jean Grey para superar obstáculos feitos sob medida para seus poderes.",
+  "trivia_en": "Its custom Game Gear engine proved so versatile that Sega reused it almost immediately for 1996's X-Men: Mojo World.",
+  "trivia_pt": "Seu motor exclusivo de Game Gear se mostrou tão versátil que a Sega o reutilizou logo em seguida em X-Men: Mojo World, de 1996.",
+  "x_to_y": [
+    {
+      "game": "X-Men (Game Gear)",
+      "reason_en": "The 1994 original that introduced the rescue-and-swap mutant mechanics on Game Gear.",
+      "reason_pt": "O jogo original de 1994 que introduziu a mecânica de resgate e troca de mutantes no Game Gear.",
+      "type": "series"
+    },
+    {
+      "game": "X-Men: Mojo World",
+      "reason_en": "Follow-up using the exact same engine, shifting the battleground to Mojo's TV dimension.",
+      "reason_pt": "Continuação que usa o mesmo motor gráfico, levando a batalha para a dimensão televisiva de Mojo.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "X-Men - Gamemaster's Legacy",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

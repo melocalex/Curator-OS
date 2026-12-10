@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Platform",
+  "hook_en": "Slash eco-villains and leap across polluted worlds as Konami's cosmic comic-book crusader on Game Boy.",
+  "hook_pt": "Enfrente poluidores espaciais e salte por mundos contaminados com o herói cósmico dos quadrinhos da Konami no Game Boy.",
+  "id": "gb_zen_intergalactic_ninja",
+  "player_en": "Retro fans praise Konami's signature crisp controls, bouncy chiptune music, and creative boss battles that outshine typical licensed fare.",
+  "player_pt": "Jogadores retrô elogiam os controles precisos típicos da Konami, as músicas empolgantes e chefes criativos muito acima da média de jogos licenciados.",
+  "pub": "Konami",
+  "reception_en": "Praised by handheld reviewers and collectors alike as a polished, challenging 1993 action-platformer hidden in the shadow of its rarer NES sibling.",
+  "reception_pt": "Elogiado por críticos e colecionadores como um jogo de ação e plataforma caprichado e desafiador de 1993, injustamente eclipsado pela versão mais rara de NES.",
+  "sources": "Libretro DB · Wikipedia (Zen: Intergalactic Ninja (video game))",
+  "story_en": "Based on the independent comic book hero created by Steve Stern and Dan Cote, Konami's 1993 Game Boy release of Zen: Intergalactic Ninja delivers a dedicated handheld adventure. Rather than copying the isometric-and-side-scrolling mix of its NES counterpart, the Game Boy game sticks to crisp 2D action-platforming across environmentally themed stages. Armed with his photon stick, Zen battles Lord Contaminous's mutants to rescue captive planets from ecological ruin.",
+  "story_pt": "Baseado no herói dos quadrinhos independentes criado por Steve Stern e Dan Cote, o lançamento de 1993 de Zen: Intergalactic Ninja pela Konami para Game Boy entrega uma aventura portátil própria. Em vez de repetir a mistura isométrica do irmão de NES, a edição de bolso aposta em ação e plataforma 2D precisa por fases de temática ecológica. Armado com seu bastão de fótons, Zen enfrenta os mutantes de Lord Contaminous para salvar planetas da destruição ambiental.",
+  "trivia_en": "Both the NES and Game Boy versions of Zen were developed by Konami during its golden early-90s era of licensed action hits alongside Teenage Mutant Ninja Turtles and Tiny Toon Adventures.",
+  "trivia_pt": "Tanto a versão de NES quanto a de Game Boy foram produzidas pela Konami em sua fase áurea de jogos licenciados nos anos 90, ao lado de Tartarugas Ninja e Tiny Toon.",
+  "x_to_y": [
+    {
+      "game": "Zen: Intergalactic Ninja (NES)",
+      "reason_en": "The 8-bit console counterpart mixing isometric levels with platform stages.",
+      "reason_pt": "O equivalente de console de 8 bits que mistura fases isométricas e plataforma.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles III: Radical Rescue (GB)",
+      "reason_en": "Another standout 1993 Konami Game Boy action-platformer with comic roots.",
+      "reason_pt": "Outro ótimo jogo de ação da Konami no Game Boy em 1993 vindo dos quadrinhos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Zen - Intergalactic Ninja",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

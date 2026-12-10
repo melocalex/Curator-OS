@@ -1,0 +1,36 @@
+{
+  "dev": "Absolute Entertainment",
+  "genre": "Simulation",
+  "hook_en": "Climb back into the M1A1 Abrams cockpit for heavier desert warfare, sharper Mode 7 terrain, and intense armored duels.",
+  "hook_pt": "Volte ao cockpit do tanque M1A1 Abrams para batalhas intensas no deserto, terrenos em Mode 7 mais nítidos e duelos blindados eletrizantes.",
+  "id": "snes_super_battletank_2",
+  "player_en": "Sim fans appreciate the authentic HUD instruments, night-vision raids, and satisfying cannon recoil compared to typical arcade shooters.",
+  "player_pt": "Fãs de simulação elogiam os instrumentos autênticos do painel, as missões com visão noturna e o impacto pesado do canhão em comparação a jogos puramente arcade.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "Praised as a faithful upgrade over the first SNES entry, offering faster frame rates and varied mission objectives for tank-sim enthusiasts.",
+  "reception_pt": "Elogiado como uma evolução fiel em relação ao primeiro jogo de SNES, entregando taxa de quadros mais fluida e missões variadas para fãs de simulação blindada.",
+  "sources": "Libretro DB · Wikipedia (Super Battletank 2)",
+  "story_en": "Developed and published by Absolute Entertainment in 1994, Super Battletank 2 refines the first-person M1A1 Abrams cockpit simulation that debuted earlier on the Super NES. Players juggle main cannon shells, machine guns, smoke screens, and thermal optics across hostile desert and nocturnal fronts while tracking enemy armor on radar.",
+  "story_pt": "Desenvolvido e publicado pela Absolute Entertainment em 1994, Super Battletank 2 aprimora a simulação em primeira pessoa dentro do tanque M1A1 Abrams vista no título anterior do SNES. O jogador alterna entre canhão principal, metralhadora, cortinas de fumaça e visor térmico enquanto monitora blindados inimigos pelo radar.",
+  "trivia_en": "In Japan, Pack-In-Video handled publishing for the Super Famicom version, continuing the series' international appeal among console sim fans.",
+  "trivia_pt": "No Japão, a versão de Super Famicom foi publicada pela Pack-In-Video, mantendo o apelo internacional da série entre fãs de simulação nos consoles.",
+  "x_to_y": [
+    {
+      "game": "Super Battletank: War in the Gulf",
+      "reason_en": "The original 16-bit M1A1 Abrams tank simulator that established the cockpit formula.",
+      "reason_pt": "O simulador original de tanque M1A1 Abrams em 16 bits que estabeleceu a fórmula da série.",
+      "type": "series"
+    },
+    {
+      "game": "Turn and Burn: No-Fly Zone",
+      "reason_en": "Another Absolute Entertainment 16-bit cockpit simulator trading tank treads for F-14 Tomcat dogfights.",
+      "reason_pt": "Outro simulador de cabine da Absolute Entertainment em 16 bits, trocando os tanques por caças F-14 Tomcat.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Battletank 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

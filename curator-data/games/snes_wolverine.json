@@ -1,0 +1,36 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Beat'em Up",
+  "hook_en": "Unleash Logan's adamantium claws in this alternate SNES listing of his 16-bit solo brawler.",
+  "hook_pt": "Liberte as garras de adamantium de Logan nesta listagem alternativa de sua aventura solo nos 16 bits.",
+  "id": "snes_wolverine",
+  "player_en": "X-Men fans appreciate Logan's comic-accurate moveset and climbing claws, though stiff combat and maze-like stages quickly test player patience.",
+  "player_pt": "Fãs dos X-Men apreciam os golpes fiéis às HQs e a escalada com garras, embora o combate travado e as fases labirínticas testem a paciência.",
+  "pub": "LJN",
+  "reception_en": "Critically mixed on release; praised for dark superhero mood and healing-factor mechanics, but criticized for repetitive corridors and clunky hit detection.",
+  "reception_pt": "Recepção mista no lançamento: elogiado pelo clima sombrio de HQ e pelo fator de cura, mas criticado por corredores repetitivos e colisões imprecisas.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Cataloged in some 16-bit databases simply as Wolverine, this SNES entry corresponds to Bits Studios and LJN's 1994 action-platformer Wolverine: Adamantium Rage. Unlike the 1991 NES Wolverine game by Software Creations, the Super Nintendo release pits Logan against Cyber, Sabretooth, and Lady Deathstrike across sprawling industrial levels. Players slash enemies, scale walls with adamantium claws, and rely on Wolverine's regenerating health between waves.",
+  "story_pt": "Catalogado em alguns acervos de 16 bits apenas como Wolverine, este título de SNES corresponde ao jogo de ação de 1994 da Bits Studios e LJN, Wolverine: Adamantium Rage. Diferente do Wolverine de NES de 1991, a edição de Super Nintendo coloca Logan contra Cyber, Dentes-de-Sabre e Lady Letal em fases industriais amplas. O jogador usa as garras para escalar paredes, cortar inimigos e depende do fator de cura para sobreviver às armadilhas.",
+  "trivia_en": "Unlike the Genesis version by Teeny Weeny Games, the SNES edition was built completely separately by London-based Bits Studios with different levels and bosses.",
+  "trivia_pt": "Ao contrário da versão de Mega Drive feita pela Teeny Weeny Games, a edição de SNES foi desenvolvida do zero pela Bits Studios com fases e chefes próprios.",
+  "x_to_y": [
+    {
+      "game": "Wolverine - Adamantium Rage",
+      "reason_en": "Full retail title for this exact Bits Studios SNES Wolverine release.",
+      "reason_pt": "O título completo de varejo desta mesma edição de Wolverine no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "X-Men - Mutant Apocalypse",
+      "reason_en": "Capcom's far tighter SNES X-Men brawler featuring Wolverine as a playable hero.",
+      "reason_pt": "O beat 'em up muito mais polido da Capcom para SNES com Wolverine jogável.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wolverine",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "HAL Laboratory",
+  "genre": "Platform",
+  "hook_en": "Team up with Rick, Coo, Pitch, and friends to save Popstar in a dreamy pastel-illustrated 1997 SNES farewell!",
+  "hook_pt": "Junte-se a Rick, Coo, Pitch e seus amigos para salvar o planeta Popstar nesta encantadora despedida em estilo pastel do SNES!",
+  "id": "snes_kirby_s_dream_land_3",
+  "player_en": "Players cherish its hand-drawn crayon aesthetic, whimsical animal-friend power combos, and relaxed Heart Star side quests, even if its pace feels gentler than Kirby Super Star.",
+  "player_pt": "Jogadores encantam-se com o visual desenhado em giz de cera, as combinações com amigos animais e as missões das Heart Stars, mesmo com ritmo mais calmo que Kirby Super Star.",
+  "pub": "Nintendo",
+  "reception_en": "Arriving late in 1997 alongside the Nintendo 64 era, Kirby's Dream Land 3 earned positive reviews for its gorgeous pastel art direction and charming animal companions, though some missed Super Star's deeper combat.",
+  "reception_pt": "Chegando no fim de 1997 em plena era Nintendo 64, Kirby's Dream Land 3 recebeu críticas positivas pela linda direção de arte em tons pastéis e pelos companheiros animais, ainda que alguns sentissem falta do combate mais profundo de Super Star.",
+  "release_date": "1997",
+  "sources": "Libretro DB · Wikipedia (Kirby's Dream Land 3)",
+  "story_en": "Developed by HAL Laboratory and published by Nintendo in 1997, Kirby's Dream Land 3 serves as the gentle closing chapter of Kirby's 16-bit trilogy under the Dream Land banner. Joining forces with six animal buddies and Gooey for co-op play, Kirby combines Copy Abilities with each companion to solve quirky stage favors and collect Heart Stars to banish Dark Matter.",
+  "story_pt": "Desenvolvido pela HAL Laboratory e publicado pela Nintendo em 1997, Kirby's Dream Land 3 fecha a trilogia Dream Land nos 16 bits. Ao lado de seis amigos animais e de Gooey no modo cooperativo, Kirby combina seus poderes de cópia com cada aliado para cumprir pedidos escondidos nas fases e reunir Heart Stars contra a Dark Matter.",
+  "trivia_en": "The game features fun Nintendo cameo tasks—including helping Samus Aran freeze Metroids to earn a Heart Star!",
+  "trivia_pt": "O jogo esconde participações especiais memoráveis, incluindo ajudar Samus Aran a congelar Metroids para conquistar uma Heart Star!",
+  "x_to_y": [
+    {
+      "game": "Kirby Super Star",
+      "reason_en": "The faster, combo-heavy 1996 SNES anthology that preceded Dream Land 3.",
+      "reason_pt": "A antologia mais rápida e focada em combos de 1996 que antecedeu Dream Land 3.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby 64: The Crystal Shards",
+      "reason_en": "Direct spiritual continuation on N64 carrying forward the Dark Matter arc and power combos.",
+      "reason_pt": "Continuação direta no Nintendo 64 mantendo o arco da Dark Matter e a fusão de poderes.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario World 2: Yoshi's Island",
+      "reason_en": "Shares handcrafted storybook visuals and late-SNES technical artistry.",
+      "reason_pt": "Compartilha o visual artesanal de livro ilustrado e o capricho técnico do fim da era SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Kirby's Dream Land 3",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

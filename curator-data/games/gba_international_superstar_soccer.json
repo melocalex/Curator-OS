@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment Osaka",
+  "genre": "Sports",
+  "hook_en": "Bring the roar of classic 90s football to the GBA with Konami's legendary ISS arcade gameplay!",
+  "hook_pt": "Leve a emoção do futebol clássico dos anos 90 ao GBA com a lendária jogabilidade arcade da série ISS!",
+  "id": "gba_international_superstar_soccer",
+  "player_en": "Longtime football gamers love the pick-up-and-play responsiveness, crisp sprites, and unmistakable ISS feel.",
+  "player_pt": "Veteranos do futebol virtual adoram a resposta imediata dos comandos, os sprites nítidos e a essência inconfundível de ISS.",
+  "pub": "Konami",
+  "reception_en": "Praised for translating Konami's classic 1994 SNES blueprint onto the GBA with smooth scrolling and brisk matches.",
+  "reception_pt": "Elogiado por traduzir a fórmula clássica iniciada no SNES em 1994 para o GBA com rolagem suave e partidas dinâmicas.",
+  "sources": "Libretro DB · Wikipedia (International Superstar Soccer (video game))",
+  "story_en": "Extending the landmark 1994 SNES football franchise to Nintendo's handheld in 2001, Konami's International Superstar Soccer on Game Boy Advance preserves the series' fast-paced, skill-driven arcade soccer roots. Players pick national squads and battle through international cups with curving shots, sliding tackles, and sharp pixel animations.",
+  "story_pt": "Levando ao portátil em 2001 a marcante franquia iniciada no Super Nintendo em 1994, International Superstar Soccer no Game Boy Advance preserva a essência veloz e técnica do futebol arcade da Konami. O jogador escolhe seleções nacionais e disputa copas internacionais com chutes colocados, carrinhos precisos e animações bem definidas.",
+  "trivia_en": "In Brazil, the original 1990s ISS games became a cultural phenomenon—and the GBA edition kept that classic 16-bit DNA alive on the go.",
+  "trivia_pt": "No Brasil, os ISS originais dos anos 90 viraram febre cultural — e a edição de GBA manteve esse DNA clássico de 16 bits vivo no bolso.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer (SNES)",
+      "reason_en": "The 1994 Super Nintendo original that launched Konami's iconic football dynasty.",
+      "reason_pt": "O clássico de 1994 no Super Nintendo que deu origem à icônica dinastia futebolística da Konami.",
+      "type": "series"
+    },
+    {
+      "game": "Sega Soccer Slam (GBA) / FIFA Football 2003 (GBA)",
+      "reason_en": "Contemporary GBA football alternatives offering different flavors of portable pitch action.",
+      "reason_pt": "Alternativas da mesma época no GBA para variar o estilo de futebol portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "International Superstar Soccer",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

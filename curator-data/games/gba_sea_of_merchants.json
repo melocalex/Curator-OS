@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Strategy / Simulation",
+  "hook_en": "A mysterious, machine-translated GBA archive entry evoking high-seas trade routes and merchant empires.",
+  "hook_pt": "Um misterioso título traduzido de acervo no GBA que evoca rotas marítimas e impérios mercantes.",
+  "id": "gba_sea_of_merchants",
+  "player_en": "Appears primarily in uncurated translated ROM lists, leaving maritime-sim fans curious while pointing them toward verified GBA trading adventures.",
+  "player_pt": "Surge principalmente em listas de ROMs traduzidas sem curadoria, despertando curiosidade em fãs de simulação marítima antes de seguirem para títulos verificados.",
+  "pub": "Unknown",
+  "reception_en": "No formal reviews or confirmed release metrics are attached to this translated catalog title.",
+  "reception_pt": "Não há análises formais nem dados confirmados de lançamento vinculados a este título traduzido de catálogo.",
+  "sources": "Catalog Metadata",
+  "story_en": "\"Sea of merchants\" is an obscure Game Boy Advance catalog entry derived from an automated translation of a non-English ROM label. Without verified studio or publisher documentation, its exact commercial match remains unconfirmed, though the title hints at maritime trade simulation or seafaring RPG mechanics.",
+  "story_pt": "\"Sea of merchants\" é uma entrada obscura de catálogo do Game Boy Advance originada da tradução automática de um rótulo estrangeiro. Sem documentação confirmada de estúdio ou publicadora, sua correspondência exata permanece incerta, embora o nome sugira simulação de comércio marítimo ou RPG náutico.",
+  "trivia_en": "Age-of-sail trading sims like Koei's Uncharted Waters had strong followings in East Asia, frequently inspiring Chinese ROM titles centered on seas and merchants.",
+  "trivia_pt": "Simuladores navais de comércio como Uncharted Waters, da Koei, eram muito populares no Leste Asiático, inspirando vários títulos chineses envolvendo mares e mercadores.",
+  "x_to_y": [
+    {
+      "game": "Pirates of the Caribbean: The Curse of the Black Pearl (GBA)",
+      "reason_en": "Features open-sea sailing, port trading, and naval skirmishes on the Game Boy Advance.",
+      "reason_pt": "Traz navegação em alto-mar, comércio entre portos e batalhas navais no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "One Piece (GBA)",
+      "reason_en": "A lively seafaring action-platformer built around pirate crews and island exploration.",
+      "reason_pt": "Um jogo animado de ação e plataforma marítima estrelado por piratas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Sea of merchants",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

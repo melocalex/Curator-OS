@@ -1,0 +1,42 @@
+{
+  "dev": "Nintendo EAD / Pax Softnica",
+  "genre": "Platform",
+  "hook_en": "Four iconic arcade stages are just the warm-up—97 brilliant puzzle-platform levels await in Mario and DK's masterpiece.",
+  "hook_pt": "Quatro fases clássicas de arcade são só o aquecimento — 97 brilhantes níveis de plataforma e enigma aguardam nesta obra-prima.",
+  "id": "gb_donkey_kong",
+  "player_en": "Revered by retro fans as one of the greatest Game Boy games ever made, praised for Mario's acrobatic backflips and endless level variety.",
+  "player_pt": "Reverenciado pelos fãs como um dos maiores jogos de Game Boy de todos os tempos, elogiado pelas acrobacias de Mario e pela imensa variedade de fases.",
+  "pub": "Nintendo",
+  "reception_en": "Widely acclaimed at its 1994 launch and in retrospectives alike for turning a nostalgic arcade remake into a deep, inventive puzzle-platformer and Super Game Boy showcase.",
+  "reception_pt": "Amplamente aclamado no lançamento em 1994 e até hoje por transformar um remake nostálgico de arcade em um jogo de plataforma e raciocínio genial, além de vitrine do Super Game Boy.",
+  "sources": "Libretro DB · Wikipedia (Donkey Kong (disambiguation)) · Curated Retro Knowledge",
+  "story_en": "Released in 1994 (often affectionately called Donkey Kong '94 by fans), Nintendo's Game Boy Donkey Kong begins by faithfully recreating all four levels of the 1981 arcade classic—only for Donkey Kong to snatch Pauline again and spark a 97-stage puzzle-platform odyssey across nine worlds. Mario gains a versatile acrobatic moveset including handstands, backflips, and key-tossing, setting the blueprint for Mario vs. Donkey Kong. It was also the flagship game built to show off the Super Game Boy's custom borders and color palettes.",
+  "story_pt": "Lançado em 1994 (carinhosamente chamado pelos fãs de Donkey Kong '94), o Donkey Kong de Game Boy começa recriando fielmente as quatro fases do arcade de 1981 — até que Donkey Kong rapta Pauline novamente e dá início a uma odisseia de 97 fases por nove mundos. Mario ganha acrobacias inéditas como parada de mão, mortal para trás e arremesso de chaves, criando a base para Mario vs. Donkey Kong. Foi também a grande vitrine do acessório Super Game Boy.",
+  "trivia_en": "Mario's famous triple jump, backflip, and handstand moves in Super Mario 64 actually trace key mechanical inspiration back to his expanded acrobatics here in 1994.",
+  "trivia_pt": "Movimentos icônicos de Super Mario 64, como o salto mortal para trás e o salto triplo, têm raízes diretas na movimentação acrobática estreada por Mario aqui em 1994.",
+  "x_to_y": [
+    {
+      "game": "Mario vs. Donkey Kong",
+      "reason_en": "The direct spiritual and series successor on Game Boy Advance carrying forward the key-and-door puzzle design.",
+      "reason_pt": "O sucessor direto no Game Boy Advance que dá continuidade aos enigmas de chaves e portas.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong (Arcade)",
+      "reason_en": "The 1981 coin-op legend whose four classic stages open the 1994 Game Boy adventure.",
+      "reason_pt": "A lenda dos fliperamas de 1981 cujas quatro fases clássicas servem de abertura para a aventura de 1994.",
+      "type": "series"
+    },
+    {
+      "game": "Wario Land: Super Mario Land 3",
+      "reason_en": "Another towering 1994 Nintendo handheld platformer packed with secrets and inventive mechanics.",
+      "reason_pt": "Outro gigante de plataforma da Nintendo em 1994 no portátil, repleto de segredos e mecânicas criativas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Donkey Kong",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

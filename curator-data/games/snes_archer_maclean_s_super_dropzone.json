@@ -1,0 +1,36 @@
+{
+  "dev": "Eurocom Entertainment Software",
+  "genre": "Shoot'em Up",
+  "hook_en": "Strap on a jetpack and rescue stranded scientists across alien skies in Eurocom's blistering 16-bit update to Archer Maclean's hit.",
+  "hook_pt": "Equipe seu jetpack e resgate cientistas em céus alienígenas nesta atualização 16-bit veloz do clássico de Archer Maclean.",
+  "id": "snes_archer_maclean_s_super_dropzone",
+  "player_en": "Arcade-shooter purists praise its silky frame rate, Defender-style radar wraparound, and fierce difficulty curve.",
+  "player_pt": "Puristas de arcade elogiam a fluidez dos quadros, o radar ao estilo Defender e a curva de dificuldade implacável.",
+  "pub": "Psygnosis",
+  "reception_en": "Well received in Europe upon its 1995 release for sleek graphics, tight controls, and intense old-school arcade reflexes.",
+  "reception_pt": "Bem recebido na Europa em 1995 pelos gráficos limpos, controles ágeis e ação intensa que exige reflexos de arcade clássico.",
+  "sources": "Libretro DB; Eurocom/Psygnosis SNES release logs",
+  "story_en": "Developed by Eurocom and published by Psygnosis in 1995, Super Dropzone upgrades Archer Maclean's beloved 1984 home-computer shooter Dropzone for the Super NES. Zooming horizontally over volcanic and alien landscapes, players blast swarming saucers, scoop up falling scientists, and return them safely to the drop zone.",
+  "story_pt": "Desenvolvido pela Eurocom e publicado pela Psygnosis em 1995, Super Dropzone moderniza o adorado shooter de 1984 criado por Archer Maclean para computadores. Voando horizontalmente sobre terrenos alienígenas, o jogador destrói enxames de naves e resgata cientistas antes que sejam capturados.",
+  "trivia_en": "Originally released exclusively in Europe on SNES before getting a later Game Boy Advance revival, it pays clear homage to Williams' arcade legend Defender.",
+  "trivia_pt": "Lançado originalmente apenas na Europa para SNES antes de ganhar uma versão para Game Boy Advance, o jogo presta clara homenagem ao clássico Defender.",
+  "x_to_y": [
+    {
+      "game": "Williams Arcade's Greatest Hits (SNES)",
+      "reason_en": "Includes Defender, the arcade pioneer that directly inspired Archer Maclean's Dropzone.",
+      "reason_pt": "Inclui Defender, o pioneiro dos arcades que inspirou diretamente Dropzone.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Strike Gunner",
+      "reason_en": "Fast-paced 16-bit arcade shooter rewarding sharp dodging and non-stop firepower.",
+      "reason_pt": "Shooter 16-bit frenético que recompensa desvios ágeis e poder de fogo constante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Archer Maclean's Super Dropzone",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

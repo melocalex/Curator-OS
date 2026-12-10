@@ -1,0 +1,36 @@
+{
+  "dev": "Tengen",
+  "genre": "Fighting",
+  "hook_en": "Digitized live-action brawlers enter gritty cage matches in this notorious 16-bit console conversion of Atari's arcade fighter.",
+  "hook_pt": "Lutadores digitalizados em carne e osso entram no ringue nesta infame conversão de 16-bit do fliperama da Atari.",
+  "id": "snes_pit_fighter",
+  "player_en": "Retro players revisit it mostly out of morbid curiosity for its stiff controls, tiny arenas, and famously rough conversion quality.",
+  "player_pt": "Jogadores retrô o revisitam mais por curiosidade histórica pelos controles travados, arenas encolhidas e conversão notoriamente precária.",
+  "pub": "THQ",
+  "reception_en": "Heavily panned by SNES reviewers upon release for sluggish gameplay, missing arcade details, and harsh audio-visual compromises.",
+  "reception_pt": "Duramente criticado pela imprensa no lançamento no SNES devido à jogabilidade lenta, cortes em relação ao arcade e limitações técnicas severas.",
+  "sources": "Libretro DB · Wikipedia (Pit-Fighter)",
+  "story_en": "Atari Games' 1990 arcade hit Pit-Fighter drew crowds with bluescreen-captured actors playing street brawlers Buzz, Ty, and Kato in no-holds-barred arena bouts. When THQ brought it to the Super Nintendo in 1992, however, the port suffered major cuts to animation frames, arena scale, and responsiveness.",
+  "story_pt": "O sucesso de fliperama Pit-Fighter de 1990 chamou atenção com atores reais filmados em fundo azul nos papéis de Buzz, Ty e Kato em combates sem regras. Quando a THQ levou o jogo ao Super Nintendo em 1992, porém, a conversão sofreu cortes severos de quadros de animação, escala das arenas e resposta dos comandos.",
+  "trivia_en": "Before Mortal Kombat popularized digitized martial artists, Pit-Fighter pioneered bluescreen live-actor sprites in arcades—though its SNES port became a cautionary tale for console conversions.",
+  "trivia_pt": "Antes de Mortal Kombat popularizar atores digitalizados, Pit-Fighter foi pioneiro no uso de filmagem em fundo azul nos arcades — mas seu port de SNES virou exemplo clássico de conversão mal resolvida.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat",
+      "reason_en": "See how digitized live-action fighters were executed far better on the SNES just a year later.",
+      "reason_pt": "Veja como lutadores digitalizados funcionaram com muito mais competência no SNES logo depois.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Street Fighter II: The World Warrior",
+      "reason_en": "The arcade-perfect SNES gold standard that Pit-Fighter's clunky brawling simply couldn't match.",
+      "reason_pt": "O padrão ouro da luta no SNES que deixou as limitações de Pit-Fighter ainda mais evidentes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Pit-Fighter",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

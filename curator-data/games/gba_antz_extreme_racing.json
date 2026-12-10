@@ -1,0 +1,36 @@
+{
+  "dev": "Magic Pockets",
+  "genre": "Racing",
+  "hook_en": "Sprint and steer as Z, Weaver, and Princess Bala across insect-scale circuits in DreamWorks' tiny GBA racer.",
+  "hook_pt": "Acelere com Z, Weaver e a Princesa Bala por circuitos em escala de inseto nesta corrida em miniatura da DreamWorks no GBA.",
+  "id": "gba_antz_extreme_racing",
+  "player_en": "Handheld racing collectors recognize Magic Pockets' brisk isometric-style engine, even if the tracks feel simple compared to Mario Kart.",
+  "player_pt": "Colecionadores de corrida portátil reconhecem o motor ágil da Magic Pockets, ainda que os circuitos pareçam simples perto de Mario Kart.",
+  "pub": "Light & Shadow Productions (LSP)",
+  "reception_en": "Received mixed-to-modest reviews, seen as a colorful licensed kart/foot-racer for younger fans of the 1998 animated film.",
+  "reception_pt": "Recebeu críticas mistas a modestas, visto como um jogo de corrida licenciado colorido para fãs mais jovens da animação de 1998.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by French studio Magic Pockets and published by Light & Shadow Productions (LSP) in 2002, Antz: Extreme Racing brings DreamWorks' 1998 animated colony onto the Game Boy Advance track. Rather than driving karts, characters like Z, Princess Bala, Weaver, and Cutter sprint, glide, and ride leaf-boards across overscaled garden hazards and underground tunnels. Power-ups and multi-stage cups keep the tiny insect competition moving at a brisk arcade clip.",
+  "story_pt": "Desenvolvido pelo estúdio francês Magic Pockets e publicado pela Light & Shadow Productions (LSP) em 2002, Antz: Extreme Racing leva o formigueiro animado de Formiguinhaz (1998) às pistas do Game Boy Advance. Em vez de dirigir karts tradicionais, personagens como Z, Princesa Bala, Weaver e Cutter correm e deslizam por pranchas de folha entre obstáculos gigantes de jardim e túneis subterrâneos. Itens especiais e copas mantêm a disputa em ritmo arcade acelerado.",
+  "trivia_en": "It launched roughly four years after the original Antz movie hit theaters, arriving alongside console versions on PS2, Xbox, and PC.",
+  "trivia_pt": "O título chegou cerca de quatro anos após a estreia de Formiguinhaz nos cinemas, acompanhando edições de mesa para PS2, Xbox e PC.",
+  "x_to_y": [
+    {
+      "game": "Shrek: Swamp Kart Speedway (GBA)",
+      "reason_en": "Fellow DreamWorks Animation GBA racer packed with fairytale chaos.",
+      "reason_pt": "Outro jogo de corrida da DreamWorks Animation no GBA cheio de humor e trapaças.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Konami Krazy Racers (GBA)",
+      "reason_en": "Tightly crafted GBA arcade racer with top-tier track flow and item balance.",
+      "reason_pt": "Corrida arcade muito bem ajustada no GBA, com ótimo traçado de pistas e equilíbrio.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Antz - Extreme Racing",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

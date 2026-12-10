@@ -1209,6 +1209,47 @@ def build_sqlite_and_cdb(
                         (gid, ra_id, ten, ten, den, den, pts, unl, 1))
             total_achs += 1
 
+    # Load Multi-Source Harvest + Small-LLM Standardized dossiers (X-to-Y relations + unlimited stories!)
+    harvest_data: dict[str, dict] = {}
+    std_data: dict[str, dict] = {}
+    hp = BASE_DIR / "curator-data" / "multi_source_harvest.json"
+    sp = BASE_DIR / "curator-data" / "standardized_games.json"
+    if hp.exists():
+        try: harvest_data = json.loads(hp.read_text("utf-8"))
+        except Exception: pass
+    if sp.exists():
+        try: std_data = json.loads(sp.read_text("utf-8"))
+        except Exception: pass
+    # Also load per-game standardized JSON files (`curator-data/games/<game_id>.json`) — overrides older cache!
+    games_json_dir = BASE_DIR / "curator-data" / "games"
+    if games_json_dir.is_dir():
+        for jp in sorted(games_json_dir.glob("*.json")):
+            try:
+                m = json.loads(jp.read_text("utf-8"))
+                gid = m.get("id") or jp.stem
+                if isinstance(m, dict):
+                    std_data[gid] = m
+            except Exception:
+                continue
+
+    # Merge LLM-standardized X-to-Y relations right into the graph!
+    for gid, meta in std_data.items():
+        if gid not in by_id or not isinstance(meta, dict):
+            continue
+        for ed in meta.get("x_to_y") or []:
+            if not isinstance(ed, dict):
+                continue
+            tgt_name = str(ed.get("game") or "").strip()
+            if not tgt_name:
+                continue
+            hits = find_games_for_pattern(norm_title(tgt_name), 1)
+            if hits:
+                etype = 1 if str(ed.get("type", "")).lower() == "series" else 2
+                add_edge(gid, hits[0]["id"], etype, 97,
+                         str(ed.get("reason_en") or "Recommended classic"),
+                         str(ed.get("reason_pt") or ed.get("reason_en") or "Clássico recomendado"),
+                         f"LLM ({meta.get('llm_model', 'local')})")
+
     # Load agent-editable sidecar `curator-data/custom_games.json` for custom series, edges, guides & achievements!
     custom_path = BASE_DIR / "curator-data" / "custom_games.json"
     custom_entries: dict[str, dict] = {}
@@ -1328,6 +1369,28 @@ def build_sqlite_and_cdb(
             ls_en = str(custom_by_gid[gid]["long_story_en"])
         if not ls_pt and gid in custom_by_gid and custom_by_gid[gid].get("long_story_pt"):
             ls_pt = str(custom_by_gid[gid]["long_story_pt"])
+        if not ls_en and gid in std_data and std_data[gid].get("dev_facts_en"):
+            sm = std_data[gid]
+            parts_en = [p for p in [
+                f"DEVELOPMENT & DESIGN||{sm.get('dev_facts_en', '')}" if sm.get("dev_facts_en") else "",
+                f"DID YOU KNOW?||{sm.get('fun_facts_en', '')}" if sm.get("fun_facts_en") else "",
+                f"CRITICAL RECEPTION||{sm.get('score_en', '')}" if sm.get("score_en") else "",
+                f"COMMUNITY PERSPECTIVE||{sm.get('community_en', '')}" if sm.get("community_en") else "",
+            ] if p]
+            ls_en = "||".join(parts_en)
+        if not ls_pt and gid in std_data and std_data[gid].get("dev_facts_pt"):
+            sm = std_data[gid]
+            parts_pt = [p for p in [
+                f"DESENVOLVIMENTO E DESIGN||{sm.get('dev_facts_pt', '')}" if sm.get("dev_facts_pt") else "",
+                f"VOCÊ SABIA?||{sm.get('fun_facts_pt', '')}" if sm.get("fun_facts_pt") else "",
+                f"RECEPÇÃO E NOTAS||{sm.get('score_pt', '')}" if sm.get("score_pt") else "",
+                f"O QUE DIZ A COMUNIDADE||{sm.get('community_pt', '')}" if sm.get("community_pt") else "",
+            ] if p]
+            ls_pt = "||".join(parts_pt)
+        if not ls_en and gid in harvest_data and harvest_data[gid].get("extract_en"):
+            ls_en = str(harvest_data[gid]["extract_en"])[:1800]
+        if not ls_pt and gid in harvest_data and harvest_data[gid].get("extract_pt"):
+            ls_pt = str(harvest_data[gid]["extract_pt"])[:1800]
         game_records.append((h, id_off, ser_off, e_start, e_cnt, gu_cnt, gu_start, ac_start, ac_cnt, flags, intern(ls_en), intern(ls_pt)))
 
     milestone_records = []

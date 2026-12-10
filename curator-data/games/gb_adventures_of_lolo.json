@@ -1,0 +1,43 @@
+{
+  "dev": "HAL Laboratory",
+  "genre": "Puzzle",
+  "hook_en": "Push Emerald Framers, dodge Medusas, and outsmart devilish single-screen brainteasers in HAL's charming Game Boy puzzler.",
+  "hook_pt": "Empurre blocos, fuja de Medusas e decifre enigmas brilhantes de tela única neste clássico de raciocínio da HAL.",
+  "id": "gb_adventures_of_lolo",
+  "player_en": "Puzzle aficionados praise its clever room-by-room logic, Super Game Boy color borders, and delightfully sneaky enemy-blocking mechanics.",
+  "player_pt": "Amantes de quebra-cabeças elogiam a lógica engenhosa de cada sala, as bordas especiais no Super Game Boy e o uso criativo dos inimigos como escudos.",
+  "pub": "Nintendo",
+  "reception_en": "Warmly received in Japan and Europe as a brilliant portable fit for the Eggerland puzzle formula, ideal for thoughtful pick-up-and-play sessions.",
+  "reception_pt": "Muito bem recebido no Japão e na Europa como uma adaptação perfeita da fórmula Eggerland para o portátil, ideal para partidas rápidas de raciocínio.",
+  "release_date": "1994-03-25",
+  "sources": "Libretro DB · Wikipedia (Adventures of Lolo) · Wikipedia PT",
+  "story_en": "Developed by HAL Laboratory and published by Nintendo in 1994 for Japan and Europe (as Lolo no Daibōken in Japan), this Game Boy entry distills the beloved Eggerland puzzle formula for handheld play. Players guide round blue hero Lolo through single-screen chambers, pushing blocks, turning monsters into movable eggs, and avoiding lethal sightlines from Medusas and Don Medusas to unlock the exit chest. Every stage plays like a miniature logic riddle where one wrong push requires a quick restart.",
+  "story_pt": "Desenvolvido pela HAL Laboratory e publicado pela Nintendo em 1994 no Japão e na Europa (Lolo no Daibōken no Japão), este título leva a adorada fórmula Eggerland ao Game Boy. Você guia o simpático Lolo por salas de tela única, empurrando blocos, transformando monstros em ovos móveis e evitando a linha de visão letal de Medusas para abrir o baú de saída. Cada fase funciona como um enigma preciso em que um passo errado muda tudo.",
+  "trivia_en": "Released in Japan and Europe but skipped in North America, the Game Boy cartridge includes custom Super Game Boy color palettes and borders—plus Lolo and Lala went on to cameo in Kirby games!",
+  "trivia_pt": "Lançado apenas no Japão e na Europa, o cartucho traz paletas e moldura próprias no Super Game Boy — e Lolo e Lala ficaram tão queridos na HAL que até apareceram como chefes em Kirby!",
+  "x_to_y": [
+    {
+      "game": "Adventures of Lolo (NES)",
+      "reason_en": "The 1989 NES classic that introduced Western players to Lolo's Eggerland brainteasers.",
+      "reason_pt": "O clássico de 1989 no NES que apresentou os quebra-cabeças de Lolo ao Ocidente.",
+      "type": "series"
+    },
+    {
+      "game": "Kwirk",
+      "reason_en": "Another beloved Game Boy block-pushing puzzle game built around tight spatial logic.",
+      "reason_pt": "Outro adorado quebra-cabeça de empurrar blocos no Game Boy focado em lógica espacial.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mole Mania",
+      "reason_en": "Nintendo and Miyamoto's clever Game Boy puzzle-action gem filled with single-screen riddles.",
+      "reason_pt": "Outra joia de raciocínio e enigmas em tela única criada pela Nintendo para o Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Adventures of Lolo",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

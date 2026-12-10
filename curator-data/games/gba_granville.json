@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Navigate retro hazards and arcade tests in an obscure, sparsely documented GBA catalog entry.",
+  "hook_pt": "Encare perigos retrô e desafios arcade em uma entrada obscura e pouco documentada do catálogo de GBA.",
+  "id": "gba_granville",
+  "player_en": "Only deep-dive preservationists tend to stumble across this listing while cataloging mislabeled or region-obscure GBA dumps.",
+  "player_pt": "Apenas pesquisadores profundos de preservação costumam esbarrar neste registro ao catalogar nomes obscuros ou rotulados de forma incomum no GBA.",
+  "pub": "Unknown",
+  "reception_en": "No verified press reviews or official release documentation exist under the name Granville for Game Boy Advance.",
+  "reception_pt": "Não existem análises verificadas da imprensa nem documentação oficial de lançamento sob o nome Granville para Game Boy Advance.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Granville appears in archival GBA lists without verified studio, publisher, or genre documentation. In retro handheld collections, single-word entries of this kind often trace back to corrupted translations, prototype labels, or obscure regional compilations. Its exact gameplay pedigree remains unconfirmed.",
+  "story_pt": "Granville aparece em listas de preservação do GBA sem documentação confirmada de estúdio, publicadora ou gênero. Em coletâneas retrô de portáteis, títulos solitários assim costumam derivar de traduções truncadas, rótulos de protótipos ou compilações regionais obscuras. Sua origem exata de jogabilidade segue sem confirmação.",
+  "trivia_en": "Mystery entries like Granville frequently inspire retro community detective work to match misnamed ROMs back to their true commercial releases.",
+  "trivia_pt": "Registros misteriosos como Granville frequentemente movimentam a comunidade retrô em buscas para associar ROMs mal rotuladas aos lançamentos originais.",
+  "x_to_y": [
+    {
+      "game": "gba_future_kid",
+      "reason_en": "Another enigmatic archival GBA listing awaiting deeper preservation notes.",
+      "reason_pt": "Outra entrada enigmática de acervo do GBA com histórico pouco documentado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Advance Wars",
+      "reason_en": "For a celebrated, thoroughly documented GBA classic when exploring the system's top shelf.",
+      "reason_pt": "Por um clássico consagrado e amplamente documentado ao explorar a prateleira principal do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Granville",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

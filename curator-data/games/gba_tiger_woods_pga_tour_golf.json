@@ -1,0 +1,37 @@
+{
+  "dev": "Rebellion",
+  "genre": "Sports",
+  "hook_en": "Read the wind, line up your iron, and chase the PGA Tour trophy across detailed handheld links.",
+  "hook_pt": "Leia o vento, ajuste o taco e busque o troféu da PGA Tour por campos desafiadores no portátil.",
+  "id": "gba_tiger_woods_pga_tour_golf",
+  "player_en": "Handheld sports fans appreciate the faithful course layouts, multiple game modes, and snappy round pacing.",
+  "player_pt": "Fãs de esportes portáteis apreciam os traçados fiéis dos campos, os vários modos de disputa e o ritmo rápido das partidas.",
+  "pub": "Ubisoft",
+  "reception_en": "Earned respectable reviews at launch for delivering a complete, portable PGA golf experience with crisp ball physics.",
+  "reception_pt": "Recebeu análises respeitáveis no lançamento por entregar uma experiência completa de golfe da PGA no portátil com física convincente.",
+  "release_date": "2002-05-03",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Rebellion and published by Ubisoft in 2002, Tiger Woods PGA Tour Golf brought licensed professional golf to the Game Boy Advance. Featuring classic courses like Pebble Beach and St Andrews alongside stroke play, match play, and tournament ladders, it translates console golf strategy into a compact portable package.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Rebellion e publicado pela Ubisoft em 2002, Tiger Woods PGA Tour Golf levou o golfe profissional licenciado ao Game Boy Advance. Trazendo campos clássicos como Pebble Beach e St Andrews além de modalidades Stroke, Match Play e torneios, o jogo adapta a estratégia dos consoles para o formato portátil.",
+  "trivia_en": "Rebellion—best known for Sniper Elite and Aliens versus Predator—handled portable sports development here before shifting focus back to action shooters.",
+  "trivia_pt": "A Rebellion — mais conhecida por Sniper Elite e Aliens versus Predator — assumiu este projeto portátil de golfe antes de concentrar esforços em jogos de ação e tiro.",
+  "x_to_y": [
+    {
+      "game": "Tiger Woods PGA Tour 2004",
+      "reason_en": "EA's later handheld entry expanding career progression and visual polish on GBA.",
+      "reason_pt": "Edição posterior da EA no GBA que expandiu o modo carreira e o acabamento visual.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Golf: Advance Tour",
+      "reason_en": "Offers unmatched portable golf polish and RPG progression on the Game Boy Advance.",
+      "reason_pt": "Oferece polimento insuperável de golfe portátil e progressão de RPG no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Tiger Woods PGA Tour Golf",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

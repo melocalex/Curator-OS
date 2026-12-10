@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "Floor the pedal through hairpin turns in this translated catalog entry for high-speed GBA arcade racing.",
+  "hook_pt": "Pise fundo em curvas fechadas nesta entrada de catálogo traduzida dedicada a corridas arcade de alta velocidade no GBA.",
+  "id": "gba_fast_speed_car",
+  "player_en": "Retro arcade racers enjoy testing these catalog entries for quick-burst drifting and brisk roadside sprite scaling.",
+  "player_pt": "Fãs de corrida arcade gostam de explorar essas entradas de catálogo em busca de derrapagens rápidas e sensação de velocidade na telinha.",
+  "pub": "Unknown",
+  "reception_en": "No official critical ratings exist under this translated label; GBA arcade racers varied widely from slick Mode-7 showcases to simple budget efforts.",
+  "reception_pt": "Não há notas oficiais da crítica sob este rótulo traduzido; os jogos de corrida do GBA iam de vitrines técnicas em Mode 7 a lançamentos econômicos simples.",
+  "sources": "Multilingual GBA catalog index",
+  "story_en": "Fast speed car is a literal English rendering of a Chinese catalog label (\"极速赛车\") used for high-velocity street or circuit racers on the Game Boy Advance. In handheld multi-game lists, the phrase frequently stood in for adrenaline-focused racing titles built around nitro boosts, traffic weaving, and arcade lap timers.",
+  "story_pt": "Fast speed car é a tradução literal do rótulo chinês (\"极速赛车\") usado em catálogos do Game Boy Advance para corridas de rua ou circuito em alta velocidade. Em listas de coletâneas portáteis, o termo costumava identificar jogos focados em adrenalina, nitro, desvio de tráfego e contra-relógio arcade.",
+  "trivia_en": "Because dozens of racers shared \"极速\" (\"Extreme Speed\") in Chinese handheld indexes, literal English translations often looked nearly identical.",
+  "trivia_pt": "Como dezenas de jogos de corrida usavam \"极速\" (\"Velocidade Extrema\") nos índices chineses, as traduções literais para o inglês acabavam muito parecidas.",
+  "x_to_y": [
+    {
+      "game": "Need for Speed: Underground",
+      "reason_en": "If you want neon-soaked street racing and drift challenges on the Game Boy Advance.",
+      "reason_pt": "Para quem procura rachas urbanos noturnos e desafios de drift no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Top Gear Rally",
+      "reason_en": "If you want one of the sharpest-looking and fastest-feeling GBA racers.",
+      "reason_pt": "Para quem quer um dos jogos de corrida mais bonitos e velozes do Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Fast speed car",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

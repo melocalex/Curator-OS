@@ -1,0 +1,37 @@
+{
+  "dev": "Smartdog",
+  "genre": "Racing",
+  "hook_en": "Tear through city streets in open-wheel racers where aggressive drafting and fender-banging collide at top speed.",
+  "hook_pt": "Acelere carros de fórmula por ruas urbanas onde vácuo agressivo e disputas lado a lado colidem em alta velocidade.",
+  "id": "gba_downforce",
+  "player_en": "Racing fans note its brisk Mode-7-style sense of speed on GBA, though its handling and short championship feel distinctly budget-era.",
+  "player_pt": "Fãs de corrida notam a boa sensação de velocidade no estilo Mode 7 no GBA, ainda que a dirigibilidade e o campeonato curto entreguem um projeto modesto.",
+  "pub": "Titus",
+  "reception_en": "Downforce drew mixed reviews upon release, with critics noting its unusual street-Formula One premise alongside uneven track polish.",
+  "reception_pt": "Downforce teve recepção mista no lançamento, com críticos apontando a premissa curiosa de Fórmula 1 nas ruas ao lado de pistas pouco polidas.",
+  "release_date": "2002-06-14",
+  "sources": "Libretro DB · Wikipedia (Downforce (video game))",
+  "story_en": "Developed by Smart Dog and published by Titus Interactive in 2002 (with Virgin Interactive handling European distribution), Downforce brought open-wheel Formula-style machines onto gritty urban circuits. The GBA version adapts the premise into a flat sprite-scaling racer emphasizing slipstreaming, collisions, and fast arcade laps.",
+  "story_pt": "Desenvolvido pela Smart Dog e publicado pela Titus Interactive em 2002 (com distribuição da Virgin Interactive na Europa), Downforce levou carros de fórmula para circuitos urbanos agressivos. No GBA, a proposta virou uma corrida com escalonamento de sprites focada em vácuo, choques e voltas rápidas.",
+  "trivia_en": "Unlike its PlayStation 2 sibling, the GBA edition uses classic pseudo-3D scaling similar to 16-bit handheld racers like Mario Kart: Super Circuit.",
+  "trivia_pt": "Diferente da versão de PlayStation 2, a edição de GBA utiliza escalonamento pseudo-3D clássico no estilo de Mario Kart: Super Circuit.",
+  "x_to_y": [
+    {
+      "game": "Driven",
+      "reason_en": "Open-wheel GBA racing tie-in sharing similar early-2000s portable speed aesthetics.",
+      "reason_pt": "Corrida de fórmula no GBA com estética portátil semelhante do início dos anos 2000.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-Zero: Maximum Velocity",
+      "reason_en": "Benchmark GBA pseudo-3D racer delivering razor-sharp drifting and high-speed tracks.",
+      "reason_pt": "Referência de corrida pseudo-3D no GBA com derrapagens afiadas e pistas velozes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Downforce",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom",
+  "genre": "Action-Adventure",
+  "hook_en": "Soar over gothic ruins and wield demonic elemental crests as Firebrand in Capcom's hauntingly gorgeous masterpiece.",
+  "hook_pt": "Sobrevoe ruínas góticas e domine brasões elementais como Firebrand nesta obra-prima sombria da Capcom.",
+  "id": "snes_demons_crest",
+  "player_en": "Cult-classic devotees celebrate its breathtaking gothic pixel art, eerie organ soundtrack, branching boss secrets, and multiple endings.",
+  "player_pt": "Devotos deste clássico cult celebram a pixel art gótica impecável, o órgão sombrio da trilha, os segredos ocultos e os múltiplos finais.",
+  "pub": "Capcom",
+  "reception_en": "Critically admired at launch for its visuals and atmosphere, though modest commercial sales made it an expensive cult rarity before later digital re-releases.",
+  "reception_pt": "Admirado pela crítica pelo visual e atmosfera, mas com vendas modestas na época — o que o tornou uma raridade caríssima antes dos relançamentos digitais.",
+  "sources": "Libretro DB · Wikipedia (Demon's Crest)",
+  "story_en": "Released by Capcom in 1994—and known as Demon's Blazon in Japan—Demon's Crest concludes the Gargoyle's Quest trilogy starring Ghosts 'n Goblins nemesis Firebrand. Seeking to reclaim six stolen elemental crests across the Demon Realm, Firebrand glides over Mode 7 world maps and shifts into Earth, Water, Air, and Ultimate gargoyle forms. Each transformation unlocks hidden routes, extra bosses, and secrets reminiscent of early Metroidvania exploration.",
+  "story_pt": "Lançado pela Capcom em 1994 — como Demon's Blazon no Japão —, Demon's Crest encerra a trilogia Gargoyle's Quest estrelada por Firebrand, o temido gárgula de Ghosts 'n Goblins. Para recuperar seis brasões mágicos roubados no Reino Demoníaco, o anti-herói sobrevoa um mapa em Mode 7 e assume formas elementais de terra, água, ar e trevas. Cada transformação abre caminhos secretos, chefes ocultos e finais alternativos cheios de exploração.",
+  "trivia_en": "Demon's Crest can actually be beaten right after the prologue if you only care about the first bad ending, whereas unlocking the true final boss Phalanx and the hidden Dark Demon fight requires finding every item.",
+  "trivia_pt": "É possível encerrar o jogo logo nas primeiras fases com um final ruim, mas encarar o chefe secreto Dark Demon exige coletar absolutamente todos os itens ocultos.",
+  "x_to_y": [
+    {
+      "game": "Gargoyle's Quest",
+      "reason_en": "The Game Boy original that first turned Ghosts 'n Goblins' Red Arremer into an anti-hero.",
+      "reason_pt": "O clássico de Game Boy que transformou o inimigo Red Arremer em anti-herói jogável.",
+      "type": "series"
+    },
+    {
+      "game": "Gargoyle's Quest II",
+      "reason_en": "The NES middle chapter bridging Firebrand's portable debut to his 16-bit peak.",
+      "reason_pt": "O capítulo intermediário de NES entre a estreia portátil e o auge nos 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Super Ghouls 'n Ghosts",
+      "reason_en": "Capcom's flagship SNES gothic action-platformer set in the same dark fantasy universe.",
+      "reason_pt": "O grande clássico gótico da Capcom no SNES ambientado no mesmo universo sombrio.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Demon's Crest",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

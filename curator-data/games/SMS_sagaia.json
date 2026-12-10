@@ -1,0 +1,42 @@
+{
+  "dev": "Natsume",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot the Silver Hawk through branching galactic zones and giant aquatic mecha in Taito's acclaimed 8-bit Darius II port.",
+  "hook_pt": "Pilote o caça Silver Hawk por rotas galácticas ramificadas contra gigantes mecânicos marinhos nesta joia de 8 bits.",
+  "id": "SMS_sagaia",
+  "player_en": "Shmup veterans rank it among the Master System's finest technical achievements for its minimal slowdown, branching paths, and iconic fish-shaped bosses.",
+  "player_pt": "Veteranos de jogos de nave colocam o título entre os maiores feitos técnicos do Master System pela fluidez, pelas rotas opcionais e pelos chefes marinhos icônicos.",
+  "pub": "Taito",
+  "reception_en": "Highly praised upon release in Europe and Brazil for squeezing arcade Darius II's dramatic multi-zone structure onto an 8-bit cartridge.",
+  "reception_pt": "Muito elogiado na Europa e no Brasil por adaptar com brilhantismo a estrutura de rotas múltiplas de Darius II para um cartucho de 8 bits.",
+  "sources": "Libretro DB · Wikipedia (Darius II (video game))",
+  "story_en": "Ported by Natsume and published by Taito in 1992 for PAL regions and Brazil, Sagaia adapts the 1989 arcade horizontal shooter Darius II for the Master System. Piloting the Silver Hawk fighter across the solar system, you choose your own route through a branching pyramid of planets at the end of each stage. Armed with upgradable lasers, bombs, and protective shields, every path culminates in towering mechanical sea-creature bosses.",
+  "story_pt": "Convertido pela Natsume e publicado pela Taito em 1992 na Europa e no Brasil, Sagaia adapta para o Master System o sucesso de fliperama Darius II (1989). Pilotando o caça Silver Hawk pelo sistema solar, você escolhe o próximo destino em um mapa ramificado ao fim de cada fase. Equipado com lasers evolutivos, bombas e escudos, cada rota termina diante de chefes colossais inspirados em criaturas marinhas mecânicas.",
+  "trivia_en": "In arcades, Darius II originally used a two- or three-monitor ultra-wide cabinet, making Natsume's single-screen 8-bit translation all the more impressive.",
+  "trivia_pt": "Nos fliperamas, Darius II rodava em gabinetes panorâmicos de duas ou três telas, tornando a adaptação de tela única nos 8 bits ainda mais impressionante.",
+  "x_to_y": [
+    {
+      "game": "Power Strike II",
+      "reason_en": "Matches Sagaia's reputation as a late-era Master System shmup technical powerhouse.",
+      "reason_pt": "Compartilha a fama de obra-prima técnica entre os jogos de nave tardios do Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "R-Type",
+      "reason_en": "Classic horizontal Master System shooting with iconic biomech bosses and power pods.",
+      "reason_pt": "Tiro horizontal clássico no Master System com chefes biomecânicos e disparos táticos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Darius Twin",
+      "reason_en": "Continues the Silver Hawk's war against the Belser army in 16-bit horizontal action.",
+      "reason_pt": "Continua a guerra da Silver Hawk contra o império Belser em ação horizontal de 16 bits.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Sagaia",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

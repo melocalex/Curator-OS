@@ -1,0 +1,42 @@
+{
+  "dev": "Virtucraft",
+  "genre": "Platform",
+  "hook_en": "Tail-whip Dantini foes and rescue captured Gobbos in Croc's bouncy 2D Game Boy Color outing.",
+  "hook_pt": "Dê rabadas nos Dantinis e resgate Gobbos capturados na divertida jornada 2D de Croc no Game Boy Color.",
+  "id": "gb_croc",
+  "player_en": "Fans of the 1997 PlayStation original appreciate the cute pixel-art translation of Croc, even with straightforward handheld levels.",
+  "player_pt": "Fãs do original de PlayStation de 1997 apreciam a simpática tradução de Croc em pixel art, mesmo com fases simples no portátil.",
+  "pub": "THQ",
+  "reception_en": "Critics considered it a colorful, kid-friendly 2D platformer that simplified the 3D original cleanly for younger Game Boy Color audiences.",
+  "reception_pt": "A crítica considerou um jogo de plataforma 2D colorido e acessível para crianças, simplificando o original 3D com clareza no Game Boy Color.",
+  "sources": "Wikipedia (Croc: Legend of the Gobbos) · Curated Retro Knowledge",
+  "story_en": "Following Argonaut Software's 1997 3D platformer Croc: Legend of the Gobbos on PlayStation, Saturn, and PC, THQ commissioned Virtucraft to bring the tiny green crocodile to Game Boy Color in 2000. Replacing 3D tank controls with traditional 2D side-scrolling, Croc tail-whips enemies, stomps crates, and hunts for lost Gobbos across four colorful islands. Its accessible pacing made it an inviting portable companion to the console adventure.",
+  "story_pt": "Após o sucesso de plataforma 3D Croc: Legend of the Gobbos em 1997 no PlayStation, Saturn e PC, a THQ encomendou à Virtucraft uma versão para Game Boy Color em 2000. Trocando a movimentação 3D por plataforma lateral 2D tradicional, Croc desfere rabadas contra inimigos, quebra caixas e procura Gobbos perdidos por quatro ilhas coloridas. O ritmo acessível o tornou um simpático companheiro portátil da aventura de console.",
+  "trivia_en": "Argonaut originally pitched the core idea behind Croc as a 3D Yoshi game for Nintendo before turning the concept into an independent mascot.",
+  "trivia_pt": "A Argonaut havia apresentado originalmente a ideia de Croc à Nintendo como um jogo 3D do Yoshi antes de transformá-lo em um mascote próprio.",
+  "x_to_y": [
+    {
+      "game": "Croc: Legend of the Gobbos (PS1)",
+      "reason_en": "The 1997 3D console original where Croc's quest through Gobbo Valley began.",
+      "reason_pt": "O original 3D de console de 1997 onde começou a jornada de Croc pelo Vale Gobbo.",
+      "type": "series"
+    },
+    {
+      "game": "Croc 2 (GBC)",
+      "reason_en": "Continues Croc's portable 2D adventures on Game Boy Color with new villages and minigames.",
+      "reason_pt": "Continua as aventuras portáteis 2D de Croc no Game Boy Color com novas vilas e minijogos.",
+      "type": "series"
+    },
+    {
+      "game": "Rayman (GBC)",
+      "reason_en": "Another dazzling Game Boy Color 2D platformer adapted from a beloved 32-bit mascot.",
+      "reason_pt": "Outro brilhante jogo de plataforma 2D no Game Boy Color adaptado de um mascote famoso dos 32 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Croc",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

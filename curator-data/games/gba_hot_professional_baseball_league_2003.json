@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "Take the mound in a 2003-era portable pro baseball listing from Asian GBA archives.",
+  "hook_pt": "Suba ao montinho em um registro de beisebol profissional de 2003 dos arquivos asiáticos de GBA.",
+  "id": "gba_hot_professional_baseball_league_2003",
+  "player_en": "Catalog explorers recognize the title as a machine-translated entry pointing to Japan's 2003 GBA pro baseball releases.",
+  "player_pt": "Exploradores de catálogos reconhecem o nome como uma tradução automática ligada aos lançamentos japoneses de beisebol de 2003 no GBA.",
+  "pub": "Unknown",
+  "reception_en": "No Western critical reception is documented under this translated catalog title.",
+  "reception_pt": "Não há recepção crítica ocidental documentada sob esse título traduzido de catálogo.",
+  "sources": "GBA Catalog Listing",
+  "story_en": "\"Hot Professional Baseball League 2003\" appears in translated GBA retro collections as an English rendering of a Japanese or Chinese pro baseball game name from around 2003. While the exact original edition isn't verified in the listing metadata, Japan's GBA library featured several deep NPB-licensed baseball sims and management titles that year.",
+  "story_pt": "\"Hot Professional Baseball League 2003\" aparece em coletâneas retrô traduzidas como versão em inglês de um título asiático de beisebol profissional por volta de 2003. Embora a edição exata não esteja confirmada nos metadados, a biblioteca japonesa de GBA contou com diversos simuladores e jogos de gerenciamento licenciados da NPB naquele ano.",
+  "trivia_en": "Japanese baseball titles often used words like \"Nettou\" (\"Hot/Fierce Battle\") or \"Pro Yakyuu,\" which automated translators turn into phrases like \"Hot Professional Baseball.\"",
+  "trivia_pt": "Jogos japoneses de beisebol costumavam usar termos como \"Nettou\" (\"batalha quente\") e \"Pro Yakyuu\", gerando traduções literais como \"Hot Professional Baseball\".",
+  "x_to_y": [
+    {
+      "game": "High Heat Major League Baseball 2003",
+      "reason_en": "Verified 2002–2003 era GBA baseball simulation with full licensed rosters.",
+      "reason_pt": "Simulador de beisebol verificado da mesma época no GBA com elencos licenciados completos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Baseball Advance",
+      "reason_en": "Polished handheld baseball action with crisp sprites and intuitive controls.",
+      "reason_pt": "Beisebol portátil polido com sprites nítidos e controles intuitivos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Hot Professional Baseball League 2003",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

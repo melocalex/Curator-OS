@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "A cryptic single-word GBA archive entry pointing back to a machine-translated Asian ROM listing.",
+  "hook_pt": "Um registro enigmático de uma palavra no acervo do GBA, vindo de listas de ROMs traduzidas automaticamente.",
+  "id": "gba_robot",
+  "player_en": "Archivists encounter \"robot\" while cleaning up automated ROM lists rather than as a distinct standalone fan-favorite game.",
+  "player_pt": "Arquivistas encontram o nome \"robot\" ao organizar listagens automáticas de ROMs, e não como um título específico procurado por jogadores.",
+  "pub": "Unknown",
+  "reception_en": "No critical reviews or commercial reception data apply to this unverified single-word catalog placeholder.",
+  "reception_pt": "Não há análises críticas nem dados comerciais associados a este rótulo genérico sem verificação oficial.",
+  "sources": "Catalog Metadata",
+  "story_en": "\"robot\" appears in broad Game Boy Advance databases as a bare, machine-translated label stripped of its original subtitle or franchise tag. Because multiple GBA releases—from licensed CGI film tie-ins like Robots to Japanese mecha titles—carry \"robot\" in translated Chinese lists, this entry lacks confirmed attribution.",
+  "story_pt": "\"robot\" aparece em bancos amplos de Game Boy Advance como um rótulo enxuto traduzido automaticamente sem subtítulo ou franquia. Como diversos jogos — da adaptação do filme Robôs a títulos japoneses de mechas — recebem esse termo em listas chinesas, a entrada permanece sem atribuição confirmada.",
+  "trivia_en": "Many early ROM-renaming scripts dropped qualifiers or numbers when translating CJK characters, turning full titles into generic single nouns.",
+  "trivia_pt": "Muitos scripts antigos de tradução de ROMs descartavam subtítulos em caracteres asiáticos, reduzindo nomes completos a substantivos genéricos.",
+  "x_to_y": [
+    {
+      "game": "Robots (GBA)",
+      "reason_en": "The official 2005 GBA platform-adventure based on Blue Sky Studios' animated movie.",
+      "reason_pt": "A aventura de plataforma oficial de 2005 no GBA baseada na animação da Blue Sky Studios.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Custom Robo GX",
+      "reason_en": "A Japan-only GBA arena battler centered on customizable miniature robots.",
+      "reason_pt": "Um jogo de arena exclusivo do Japão no GBA focado em robôs miniatura personalizáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "robot",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

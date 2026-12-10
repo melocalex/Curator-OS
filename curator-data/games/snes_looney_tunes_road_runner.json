@@ -1,0 +1,42 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Platform",
+  "hook_en": "Beep-beep past Wile E. Coyote's Acme traps at breakneck speed across the desert in this classic Saturday-morning cartoon chase.",
+  "hook_pt": "Dispare pelo deserto desviando das armadilhas Acme do Coiote em alta velocidade neste clássico dos desenhos animados.",
+  "id": "snes_looney_tunes_road_runner",
+  "player_en": "Fans love the spot-on Chuck Jones animation and cheeky Coyote gags, though blind leaps at high turbo speed require memorizing stages.",
+  "player_pt": "Fãs adoram as animações fiéis aos desenhos clássicos e as gags do Coiote, mesmo que correr no turbo máximo exija decorar os obstáculos das fases.",
+  "pub": "Sunsoft",
+  "reception_en": "Reviews praised its faithful cartoon visuals, expressive animation, and humorous Acme hazards, while noting occasional Sonic-inspired speed frustration.",
+  "reception_pt": "A crítica elogiou os visuais fiéis ao desenho animado, as expressões divertidas e as armadilhas da Acme, apontando apenas certa frustração na velocidade elevada.",
+  "sources": "Libretro DB · Wikipedia (Road Runner's Death Valley Rally)",
+  "story_en": "Developed by ICOM Simulations and published by Sunsoft, Road Runner's Death Valley Rally (released in Europe as Looney Tunes: Road Runner) captures the slapstick desert rivalry on SNES. Players sprint through cactus canyons, mines, and Acme factories, gobbling birdseed to fuel turbo dashes while triggering Wile E. Coyote's own contraptions against him. At the end of each area, Coyote unveils an increasingly absurd mechanical boss invention.",
+  "story_pt": "Desenvolvido pela ICOM Simulations e publicado pela Sunsoft, Road Runner's Death Valley Rally (lançado na Europa como Looney Tunes: Road Runner) leva a rivalidade clássica do deserto para o SNES. Você corre por cânions, minas e fábricas da Acme, comendo sementes para ativar o turbo e virando as armadilhas do Coiote contra ele mesmo. Ao fim de cada área, o vilão aparece pilotando máquinas cada vez mais absurdas.",
+  "trivia_en": "Pressing up makes the Road Runner stick out his tongue and utter his signature 'Beep! Beep!' taunt—which can even distract or trip up Wile E. Coyote.",
+  "trivia_pt": "Pressionar para cima faz o Papa-Léguas mostrar a língua e soltar o clássico 'Bip-Bip!', o que pode inclusive distrair ou atrasar o Coiote durante a perseguição.",
+  "x_to_y": [
+    {
+      "game": "Bugs Bunny Rabbit Rampage",
+      "reason_en": "Sunsoft's follow-up SNES Looney Tunes platformer packed with slapstick cartoon crossovers.",
+      "reason_pt": "Outro plataforma da Sunsoft com os Looney Tunes no SNES repleto de humor clássico e participações especiais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Buster Busts Loose!",
+      "reason_en": "Konami's brisk, colorful 16-bit cartoon platformer featuring dash-heavy stage runs.",
+      "reason_pt": "O ágil e colorido jogo de plataforma dos Tiny Toons pela Konami no SNES, com corridas velozes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Speedy Gonzales: Los Gatos Bandidos",
+      "reason_en": "Shares the high-speed desert dash and Warner Bros. cartoon energy on SNES.",
+      "reason_pt": "Compartilha as corridas velozes pelo deserto e a energia dos desenhos da Warner no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Looney Tunes - Road Runner",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

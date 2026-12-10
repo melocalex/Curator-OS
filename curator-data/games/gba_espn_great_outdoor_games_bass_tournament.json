@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment Osaka",
+  "genre": "Hunting and Fishing",
+  "hook_en": "Step onto the boat for European-branded ESPN bass tournaments packed with quick-bite arcade angling action.",
+  "hook_pt": "Suba no barco para torneios europeus da ESPN repletos de pesca esportiva rápida em estilo arcade no portátil.",
+  "id": "gba_espn_great_outdoor_games_bass_tournament",
+  "player_en": "Collectors recognize it as the PAL-region counterpart to Bass 2002, enjoyed for brisk sessions and straightforward lure management.",
+  "player_pt": "Colecionadores o reconhecem como a contraparte europeia de Bass 2002, elogiado pelas partidas rápidas e manejo simples de iscas.",
+  "pub": "Konami",
+  "reception_en": "Received modest notices as a niche handheld fishing release tailored to casual sports fans rather than hardcore simulation buffs.",
+  "reception_pt": "Teve recepção discreta como um título de nicho para o portátil, mais voltado ao público casual do que a simuladores profundos.",
+  "sources": "Libretro DB",
+  "story_en": "ESPN Great Outdoor Games: Bass Tournament served as the 2002 European release of Konami's portable bass-fishing title from Konami Computer Entertainment Osaka. Keeping the same lakeside stages, sonar cues, and lure-selection gameplay, it brought ESPN's competitive angling format to PAL Game Boy Advance players.",
+  "story_pt": "ESPN Great Outdoor Games: Bass Tournament chegou à Europa em 2002 como a edição regional do jogo de pesca portátil da Konami Computer Entertainment Osaka. Mantendo os mesmos lagos, leituras de sonar e seleção de iscas, levou o formato competitivo da ESPN aos jogadores europeus do Game Boy Advance.",
+  "trivia_en": "Despite the different subtitle, its core structure mirrors the 2001 North American release ESPN Great Outdoor Games: Bass 2002.",
+  "trivia_pt": "Apesar do subtítulo diferente, sua estrutura central espelha o lançamento norte-americano ESPN Great Outdoor Games: Bass 2002 de 2001.",
+  "x_to_y": [
+    {
+      "game": "ESPN Great Outdoor Games: Bass 2002",
+      "reason_en": "The original North American counterpart from the same Konami Osaka handheld fishing release.",
+      "reason_pt": "A contraparte norte-americana original do mesmo lançamento portátil da Konami Osaka.",
+      "type": "series"
+    },
+    {
+      "game": "River King: Mystic Valley",
+      "reason_en": "If you want another handheld fishing adventure with deeper progression alongside relaxing casting.",
+      "reason_pt": "Para quem busca outra pescaria portátil com mais progressão além dos arremessos relaxantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "ESPN Great Outdoor Games - Bass Tournament",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

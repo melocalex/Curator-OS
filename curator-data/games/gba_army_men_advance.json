@@ -1,0 +1,42 @@
+{
+  "dev": "DC Studios",
+  "genre": "Shoot'em Up",
+  "hook_en": "Take Sarge and Vikki Grimm behind Tan lines in the Game Boy Advance's inaugural toy-soldier top-down shooter.",
+  "hook_pt": "Leve Sarge e Vikki Grimm às linhas inimigas no primeiro jogo de tiro com visão aérea dos soldadinhos de plástico no GBA.",
+  "id": "gba_army_men_advance",
+  "player_en": "Nostalgic fans remember Army Men Advance as an early GBA staple with charmingly chunky toy-soldier sprites, even if its clunky controls and password saves show their age.",
+  "player_pt": "Fãs nostálgicos lembram Army Men Advance como um título clássico do início do GBA com sprites charmosos de soldadinhos, embora os controles duros e o sistema de senhas acusem a idade.",
+  "pub": "The 3DO Company",
+  "reception_en": "Contemporary reviewers viewed Army Men Advance as a passable early GBA action game, praising its readable overhead presentation while criticizing basic enemy AI and repetitive combat loops.",
+  "reception_pt": "As análises da época viram Army Men Advance como um jogo de ação razoável para o início do GBA, elogiando a clareza da câmera aérea, mas apontando IA simples e combates repetitivos.",
+  "sources": "Libretro DB · Wikipedia (Army Men Advance)",
+  "story_en": "Developed by DC Studios and published by The 3DO Company in 2001, Army Men Advance brought the tabletop-style conflict between the Green and Tan armies to Nintendo's brand-new handheld. Following a storyline akin to Army Men: Sarge's Heroes, General Plastro launches a bid for world domination, leaving Sarge and reporter Vikki Grimm to fight back across overhead shooter stages. Players swap between Sarge and Vikki while tackling missions armed with classic plastic-warfare gear.",
+  "story_pt": "Desenvolvido pela DC Studios e publicado pela The 3DO Company em 2001, Army Men Advance levou a guerra de brinquedo entre os exércitos Verde e Bege ao recém-lançado portátil da Nintendo. Com uma trama próxima à de Army Men: Sarge's Heroes, o General Plastro tenta dominar o mundo, cabendo a Sarge e à repórter Vikki Grimm detê-lo em fases de tiro com visão superior. O jogo permite alternar entre os dois protagonistas durante as missões.",
+  "trivia_en": "Unlike many console Army Men entries that struggled with 3D camera angles, the GBA version went back to the overhead 2D roots of the 1998 PC original.",
+  "trivia_pt": "Ao contrário de vários títulos da série nos consoles que sofriam com câmeras 3D problemáticas, a versão de GBA retornou às raízes 2D de visão aérea do original de PC de 1998.",
+  "x_to_y": [
+    {
+      "game": "Army Men: Operation Green (GBA)",
+      "reason_en": "Follows up later the same year with refined top-down plastic-trooper missions on GBA.",
+      "reason_pt": "Segue a mesma linha no próprio ano de 2001 com novas missões aéreas de soldadinhos no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Army Men (PC)",
+      "reason_en": "Shares the original overhead tactical-shooter DNA that inspired the handheld spin-offs.",
+      "reason_pt": "Compartilha o DNA original de tiro tático com visão superior que inspirou os derivados portáteis.",
+      "type": "series"
+    },
+    {
+      "game": "Scurge: Hive (GBA)",
+      "reason_en": "Delivers isometric/overhead handheld shooting with deeper exploration and polished combat.",
+      "reason_pt": "Entrega ação de tiro com câmera elevada no GBA com exploração mais profunda e combate refinado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Army Men Advance",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

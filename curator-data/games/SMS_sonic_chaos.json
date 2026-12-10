@@ -1,0 +1,42 @@
+{
+  "dev": "Aspect",
+  "genre": "Platform",
+  "hook_en": "Soar with Tails' flight and Rocket Shoes as Sonic races to recover the Chaos Emeralds in this vibrant 8-bit sequel.",
+  "hook_pt": "Voe com Tails e dispare com os Rocket Shoes de Sonic para recuperar as Esmeraldas do Caos nos 8 bits.",
+  "id": "SMS_sonic_chaos",
+  "player_en": "Players fondly remember Tails finally being directly playable in 8-bit alongside fun new gadgets like the Pogo Spring and Rocket Shoes.",
+  "player_pt": "Jogadores lembram com carinho de finalmente controlar Tails nos 8 bits, além dos itens divertidos como a mola Pogo Spring e os Rocket Shoes.",
+  "pub": "SEGA",
+  "reception_en": "Praised by contemporary critics for its colorful, smooth visuals and playful power-ups, though noted as shorter and easier than earlier 8-bit Sonic entries.",
+  "reception_pt": "Elogiado na época pelos visuais coloridos, fluidez e itens criativos, embora considerado mais curto e acessível que os capítulos anteriores em 8 bits.",
+  "sources": "Libretro DB · Wikipedia (Sonic Chaos) · Wikipedia PT",
+  "story_en": "Developed by Aspect and published by SEGA in 1993 for Master System and Game Gear (as Sonic & Tails in Japan), Sonic Chaos sends Sonic and Tails after Dr. Robotnik's Chaos Emerald stash. It was the first 8-bit Sonic game to let players control Tails directly, flying across colorful stages, while Sonic brings a Strike Dash and inventive items like Rocket Shoes. Six vibrant zones lead to creative boss battles and Emerald-hunting bonus stages.",
+  "story_pt": "Desenvolvido pela Aspect e publicado pela SEGA em 1993 para Master System e Game Gear (Sonic & Tails no Japão), Sonic Chaos coloca Sonic e Tails na cola das Esmeraldas do Caos roubadas por Robotnik. Foi o primeiro Sonic de 8 bits com Tails jogável, permitindo voar pelas fases, enquanto Sonic conta com o Strike Dash e itens inéditos como os Rocket Shoes. Seis zonas vibrantes conduzem a chefes criativos e fases especiais em busca das esmeraldas.",
+  "trivia_en": "Sonic Chaos was the final Sonic the Hedgehog game released on the Master System in Europe, where the 8-bit console remained hugely popular.",
+  "trivia_pt": "Sonic Chaos foi o último jogo do Sonic lançado oficialmente para Master System na Europa, onde o console de 8 bits seguiu popular por anos.",
+  "x_to_y": [
+    {
+      "game": "Sonic The Hedgehog 2",
+      "reason_en": "Aspect's earlier 8-bit Sonic adventure featuring hang-gliding, minecarts, and tough bosses.",
+      "reason_pt": "A aventura anterior da Aspect nos 8 bits com asa-delta, vagonetas e chefes desafiadores.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic Triple Trouble",
+      "reason_en": "The Game Gear sequel that expands Sonic Chaos's item mechanics and emerald stages.",
+      "reason_pt": "A sequência no Game Gear que amplia os itens e as fases bônus de Sonic Chaos.",
+      "type": "series"
+    },
+    {
+      "game": "Ristar",
+      "reason_en": "Another upbeat SEGA platformer celebrated for expressive sprites and inventive movement.",
+      "reason_pt": "Outro jogo alegre de plataforma da SEGA famoso pela expressividade e movimentação criativa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Sonic Chaos",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

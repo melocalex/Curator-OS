@@ -1,0 +1,42 @@
+{
+  "dev": "Intelligent Systems",
+  "genre": "Lightgun Shooter",
+  "hook_en": "Grab the Super Scope and pilot giant mechs in Nintendo's intense rail-shooting sequel to Battle Clash.",
+  "hook_pt": "Empunhe a Super Scope e pilote mechas gigantes nesta intensa sequência de tiro sobre trilhos de Battle Clash.",
+  "id": "snes_metal_combat_falcon_s_revenge",
+  "player_en": "Super Scope enthusiasts rank it among the peripheral's absolute best games thanks to its multi-part boss destruction and two-player support.",
+  "player_pt": "Entusiastas da Super Scope colocam o jogo entre os melhores títulos do acessório graças à destruição de partes dos chefes e ao suporte para dois jogadores.",
+  "pub": "Nintendo",
+  "reception_en": "Critics praised Metal Combat: Falcon's Revenge as a standout showcase for the Super Scope, highlighting its detailed mech sprites, strategic weak-point targeting, and branching paths.",
+  "reception_pt": "A crítica destacou Metal Combat: Falcon's Revenge como uma das melhores vitrines da Super Scope, elogiando os sprites detalhados dos mechas, o foco estratégico em pontos fracos e as rotas ramificadas.",
+  "sources": "Libretro DB · Wikipedia (Metal Combat: Falcon's Revenge)",
+  "story_en": "Developed by Intelligent Systems and published by Nintendo in 1993, Metal Combat: Falcon's Revenge picks up three years after Battle Clash with pilot Carol Anderson joining the fight. Players aim the Super Scope light gun to intercept incoming missiles, break enemy armor, and charge shots against towering Standing Tanks.",
+  "story_pt": "Desenvolvido pela Intelligent Systems e publicado pela Nintendo em 1993, Metal Combat: Falcon's Revenge se passa três anos após Battle Clash, com a piloto Carol Anderson entrando na batalha. Usando a pistola Super Scope, o jogador intercepta mísseis, destrói blindagens e carrega disparos contra enormes Standing Tanks.",
+  "trivia_en": "Because it strictly requires the Super Scope hardware on real consoles, a second player can even join using a standard SNES controller to pilot a helper drone or control the boss in Versus mode.",
+  "trivia_pt": "Apesar de exigir a Super Scope nos consoles reais, um segundo jogador pode usar o controle padrão do SNES para operar um drone auxiliar ou assumir o chefe no modo Versus.",
+  "x_to_y": [
+    {
+      "game": "Battle Clash",
+      "reason_en": "The original 1992 Super Scope mech-dueling predecessor by Intelligent Systems.",
+      "reason_pt": "O antecessor de 1992 da Intelligent Systems com duelos de mechas na Super Scope.",
+      "type": "series"
+    },
+    {
+      "game": "Yoshi's Safari",
+      "reason_en": "Another Mode 7 Nintendo rail shooter built exclusively around the Super Scope.",
+      "reason_pt": "Outro jogo de tiro em trilhos da Nintendo com Mode 7 criado para a Super Scope.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Star Fox",
+      "reason_en": "Delivers high-stakes 16-bit sci-fi vehicle combat with branching mission routes.",
+      "reason_pt": "Traz combate sci-fi espacial nos 16 bits com rotas ramificadas de missão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Metal Combat - Falcon's Revenge",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

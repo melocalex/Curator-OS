@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Shoot 'em up",
+  "hook_en": "Blast through bio-mechanical nightmares in this phonetic catalog echo of Konami's iconic Salamander!",
+  "hook_pt": "Atravesse pesadelos biomecânicos a tiros neste registro fonético de catálogo ligado ao clássico Salamander da Konami!",
+  "id": "gba_sharoman_snake_a",
+  "player_en": "Shoot-'em-up veterans immediately spot the phonetic link to Konami's Salamander, celebrated for alternating horizontal and vertical scrolling stages and organic bosses.",
+  "player_pt": "Veteranos de jogos de nave logo reconhecem a ligação fonética com Salamander, da Konami, famoso por alternar fases horizontais e verticais com chefes orgânicos.",
+  "pub": "Konami",
+  "reception_en": "No standalone GBA release uses this garbled name, though Konami's Salamander and Gradius line remain universally acclaimed among arcade shmup fans.",
+  "reception_pt": "Nenhum lançamento oficial de GBA usa esse nome distorcido, embora Salamander e Gradius da Konami sejam universalmente aclamados pelos fãs de shmup.",
+  "sources": "Catalog Metadata / Retro Reference",
+  "story_en": "\"Sharoman snake a\" is a classic Chinese-to-English phonetic catalog rendering of \"沙罗曼蛇 A\" (Salamander Advance / Konami's Salamander series on GBA). Known in the West as Life Force, Konami's iconic Gradius spin-off blends relentless space shooting, organic alien caverns, and dual horizontal-and-vertical scrolling action.",
+  "story_pt": "\"Sharoman snake a\" é uma transliteração fonética clássica do título chinês \"沙罗曼蛇 A\" (ligado à série Salamander da Konami no GBA). Conhecido no Ocidente como Life Force, o derivado de Gradius mistura tiros espaciais implacáveis, cavernas alienígenas orgânicas e fases que alternam rolagem horizontal e vertical.",
+  "trivia_en": "In Chinese, Salamander is pronounced \"Shāluómànshé\"—and because \"shé\" literally means \"snake,\" machine translators routinely turn it into \"Sharoman snake.\"",
+  "trivia_pt": "Em chinês, Salamander é pronunciado \"Shāluómànshé\" — e como \"shé\" significa \"cobra\", tradutores automáticos costumavam converter o nome em \"Sharoman snake\".",
+  "x_to_y": [
+    {
+      "game": "Gradius Galaxies / Gradius Advance",
+      "reason_en": "Konami's flagship GBA horizontal shoot-'em-up built directly on the Salamander/Gradius legacy.",
+      "reason_pt": "O grande shoot-'em-up horizontal da Konami no GBA construído sobre o legado de Gradius e Salamander.",
+      "type": "series"
+    },
+    {
+      "game": "Iridion II",
+      "reason_en": "A dazzling GBA vertical shooter prized for its blistering soundtrack and 3D-style visuals.",
+      "reason_pt": "Um deslumbrante shooter vertical de GBA famoso pela trilha sonora vibrante e visual impressionante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Sharoman snake a",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

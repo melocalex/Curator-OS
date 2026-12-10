@@ -1,0 +1,43 @@
+{
+  "dev": "SEGA",
+  "genre": "Action",
+  "hook_en": "Whip criminals into shape as undercover high-school detective Saki Asamiya in SEGA's Japan-only TV drama tie-in.",
+  "hook_pt": "Enfrente criminosos com um ioiô de aço como a estudante detetive Saki Asamiya neste exclusivo japonês da SEGA.",
+  "id": "SMS_sukeban_deka_ii_shoujo_tekkamen_densetsu",
+  "player_en": "Import fans admire its unusual blend of command-menu adventure investigation and yo-yo action battles starring 80s idol Yoko Minamino.",
+  "player_pt": "Fãs de importados admiram a mistura curiosa de investigação por menus de texto e lutas de ação com ioiô estrelada pelo ícone dos anos 80 Yoko Minamino.",
+  "pub": "SEGA",
+  "reception_en": "Remembered in Japan as a faithful adaptation of the hit 1985–1986 live-action television series, tailored closely to fans of the show.",
+  "reception_pt": "Lembrado no Japão como uma adaptação fiel da popular série de TV de 1985–1986, feita sob medida para os fãs da produção original.",
+  "release_date": "1987-04-19",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by SEGA in April 1987 exclusively in Japan for the Sega Mark III / Master System, Sukeban Deka II adapts the wildly popular manga and live-action idol drama. Players step into the sailor uniform of Saki Asamiya, an undercover delinquent-turned-agent armed with a heavy metal yo-yo. Gameplay alternates between Japanese adventure-style investigation menus and side-scrolling action brawls against rival thugs.",
+  "story_pt": "Desenvolvido e publicado pela SEGA em abril de 1987 exclusivamente no Japão para Sega Mark III / Master System, Sukeban Deka II adapta o famoso mangá e dorama homônimo. Você assume o papel de Saki Asamiya, uma estudante rebelde recrutada como agente secreta e armada com um ioiô de metal letal. O jogo alterna entre investigação por menus de aventura em japonês e fases de ação lateral contra delinquentes.",
+  "trivia_en": "The game features digitized portrait art modeled directly after singer and actress Yoko Minamino, who played the second Saki Asamiya on Japanese TV.",
+  "trivia_pt": "O jogo traz retratos inspirados diretamente na atriz e cantora Yoko Minamino, intérprete da segunda Saki Asamiya na televisão japonesa.",
+  "x_to_y": [
+    {
+      "game": "Hokuto no Ken (Black Belt)",
+      "reason_en": "Another late-80s SEGA Mark III licensed manga action adaptation with punchy side-scrolling brawls.",
+      "reason_pt": "Outra adaptação de mangá dos anos 80 pela SEGA no Mark III com pancadaria lateral direta.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Alex Kidd: High-Tech World",
+      "reason_en": "An earlier Master System hybrid mixing adventure-style exploration with side-scrolling action.",
+      "reason_pt": "Um título anterior do Master System que também mistura exploração de aventura com ação lateral.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kenseiden",
+      "reason_en": "Japanese-styled Master System action adventure rich in atmosphere and boss encounters.",
+      "reason_pt": "Aventura de ação japonesa no Master System rica em atmosfera e lutas contra chefes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1987",
+  "title": "Sukeban Deka II - Shoujo Tekkamen Densetsu",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Budcat",
+  "genre": "Sports",
+  "hook_en": "Hit the ice with Mario Lemieux on the cover in a surprisingly smooth, isometric GBA hockey experience.",
+  "hook_pt": "Entre no gelo com Mario Lemieux na capa em uma experiência surpreendentemente fluida de hóquei no GBA.",
+  "id": "gba_nhl_2002",
+  "player_en": "Retro sports players frequently highlight NHL 2002 as a landmark portable hockey game thanks to its responsive Mode-7-like rink camera.",
+  "player_pt": "Fãs retrô de esportes costumam apontar NHL 2002 como um marco do hóquei portátil graças à câmera dinâmica e fluida no rinque.",
+  "pub": "EA Sports",
+  "reception_en": "Critics praised the GBA edition's smooth camera scaling and fast arcade-sim balance, making it stand out among early handheld sports titles.",
+  "reception_pt": "A crítica elogiou a fluidez da câmera no GBA e o equilíbrio rápido entre simulação e arcade, destacando o jogo entre os primeiros esportes do portátil.",
+  "sources": "Libretro DB · Wikipedia (NHL 2002)",
+  "story_en": "Developed by Budcat Creations for EA Sports in 2002, the Game Boy Advance version of NHL 2002 brought big-league ice hockey to Nintendo's handheld. Featuring Pittsburgh Penguins legend Mario Lemieux following his famous comeback, the GBA entry used a slick angled rink view and punchy checking to capture EA's fast-paced formula.",
+  "story_pt": "Desenvolvido pela Budcat Creations para a EA Sports em 2002, NHL 2002 no Game Boy Advance levou o hóquei no gelo de ponta ao portátil da Nintendo. Estrelado pelo astro Mario Lemieux após seu retorno às quadras, o título usava uma câmera inclinada ágil e trombadas intensas para traduzir a série.",
+  "trivia_en": "NHL 2002 holds a unique milestone in the franchise: it was the very first EA NHL entry on Xbox and the only one ever released for Game Boy Advance.",
+  "trivia_pt": "NHL 2002 guarda um marco curioso na série: foi o primeiro título da franquia no Xbox e o único lançado para Game Boy Advance.",
+  "x_to_y": [
+    {
+      "game": "NHL Hitz 20-03",
+      "reason_en": "Brings 3-on-3 arcade hockey action to the GBA with hard hits and quick games.",
+      "reason_pt": "Traz hóquei arcade 3 contra 3 ao GBA com jogadas rápidas e pancadas fortes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wayne Gretzky's 3D Hockey",
+      "reason_en": "Shares that fast, high-scoring retro ice hockey thrill on Nintendo hardware.",
+      "reason_pt": "Compartilha a mesma adrenalina retrô de hóquei veloz e placares altos na Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "NHL 2002",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

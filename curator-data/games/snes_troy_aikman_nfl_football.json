@@ -1,0 +1,36 @@
+{
+  "dev": "Leland Interactive Media",
+  "genre": "Sports",
+  "hook_en": "Call custom plays from the huddle and guide Dallas's star quarterback downfield in this gritty 1994 NFL showdown.",
+  "hook_pt": "Monte jogadas personalizadas e lidere o quarterback estrela de Dallas rumo à end zone nesta intensa disputa da NFL de 1994.",
+  "id": "snes_troy_aikman_nfl_football",
+  "player_en": "Retro football players remember its slick play-editor feature and fast vertical action, even if Tecmo Super Bowl and Madden remain bigger icons.",
+  "player_pt": "Jogadores de futebol americano retrô lembram do criador de jogadas e da ação vertical rápida, mesmo que Tecmo Super Bowl e Madden tenham maior fama.",
+  "pub": "Tradewest",
+  "reception_en": "Earned respectable reviews in 1994 for official NFL licensing, clean vertical camera work, and an unusually flexible custom play designer.",
+  "reception_pt": "Recebeu avaliações sólidas em 1994 pela licença oficial da NFL, câmera vertical clara e um editor de jogadas personalizadas incomumente flexível.",
+  "sources": "Libretro DB · Wikipedia (Troy Aikman NFL Football)",
+  "story_en": "Developed by Leland Interactive Media and published by Williams Entertainment under its Tradewest label in August 1994, Troy Aikman NFL Football capitalizes on the Dallas Cowboys quarterback's consecutive Super Bowl fame. Carrying an official NFL license, it presents crisp top-down gridiron clashes alongside a surprisingly deep Play Editor allowing coaches to draw custom routes before kickoff. Later ports reached the Sega Genesis and Atari Jaguar.",
+  "story_pt": "Desenvolvido pela Leland Interactive Media e publicado pela Williams Entertainment sob o selo Tradewest em agosto de 1994, Troy Aikman NFL Football aproveitou o auge do quarterback tricampeão pelo Dallas Cowboys. Com licença oficial da NFL, traz partidas ágeis em visão aérea e um editor de jogadas bastante completo para desenhar rotas táticas antes da partida. Versões posteriores também chegaram ao Mega Drive e ao Atari Jaguar.",
+  "trivia_en": "The game's custom Playbook Editor let SNES armchair quarterbacks design bespoke offensive and defensive formations—a rare luxury in 1994 console sports.",
+  "trivia_pt": "O editor tático do jogo permitia desenhar formações próprias de ataque e defesa no cartucho, um recurso raro para jogos esportivos de console em 1994.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl III: Final Edition",
+      "reason_en": "Delivers the gold-standard 16-bit arcade-sim balance on the Super Nintendo.",
+      "reason_pt": "Entrega o padrão-ouro do futebol americano 16 bits no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Madden NFL '95",
+      "reason_en": "EA's contemporary 1994 NFL rival on SNES with classic broadcast presentation.",
+      "reason_pt": "O principal rival da temporada de 1994 no SNES com apresentação televisiva clássica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Troy Aikman NFL Football",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

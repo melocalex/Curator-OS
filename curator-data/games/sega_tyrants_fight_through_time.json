@@ -1,0 +1,36 @@
+{
+  "dev": "Sensible Software",
+  "genre": "Strategy",
+  "hook_en": "Lead tiny island tribes from Stone Age sticks to nuclear missiles in Sensible Software's witty real-time god-game classic.",
+  "hook_pt": "Guie tribos da Idade da Pedra até mísseis nucleares neste clássico pioneiro e bem-humorado de estratégia divina em tempo real.",
+  "id": "sega_tyrants_fight_through_time",
+  "player_en": "Strategy veterans love its brisk epoch-by-epoch tech race, quirky British voice samples, and accessible console controls.",
+  "player_pt": "Veteranos de estratégia adoram a corrida rápida pelas eras tecnológicas, as vozes britânicas cheias de humor e os comandos práticos no controle.",
+  "pub": "Virgin",
+  "reception_en": "Acclaimed for bringing one of the earliest real-time strategy games smoothly from the Amiga onto Sega Genesis without losing its addictive charm.",
+  "reception_pt": "Aclamado por adaptar com fluidez um dos primeiros jogos de estratégia em tempo real do Amiga para o Mega Drive sem perder o carisma viciante.",
+  "sources": "Libretro DB · Wikipedia (Mega-Lo-Mania)",
+  "story_en": "Created by Sensible Software for the Amiga in 1991 as Mega-Lo-Mania and brought to the Sega Genesis in 1993 (titled Tyrants: Fight Through Time in North America), this pioneering real-time strategy title pits four rival deities across contested island chains. Starting in the Stone Age, you assign villagers to mine resources, research inventions, and forge weapons, advancing all the way through medieval castles to futuristic space battles to claim planetary dominance.",
+  "story_pt": "Criado pela Sensible Software para Amiga em 1991 como Mega-Lo-Mania e adaptado para o Mega Drive em 1993 (batizado de Tyrants: Fight Through Time na América do Norte), este pioneiro da estratégia em tempo real coloca quatro divindades em disputa por ilhas. Começando na Idade da Pedra, você distribui aldeões entre mineração, pesquisa científica e produção de armas, avançando por castelos medievais até batalhas futuristas pelo domínio do planeta.",
+  "trivia_en": "Its iconic \"Ergonomically Terrific!\" and \"We've been nuked!\" digitized speech clips from the Amiga original were famously preserved on the Mega Drive cartridge.",
+  "trivia_pt": "As icônicas falas digitalizadas como \"Ergonomically Terrific!\" e \"We've been nuked!\" do original de Amiga foram preservadas com charme no cartucho de Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Populous",
+      "reason_en": "Shares early 16-bit British god-game roots focused on island domination and rival deities.",
+      "reason_pt": "Compartilha as raízes britânicas dos jogos divinos em 16 bits focados em domínio territorial e deuses rivais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dune II: The Battle for Arrakis",
+      "reason_en": "Takes 16-bit Mega Drive real-time strategy forward with base building and massive desert armies.",
+      "reason_pt": "Leva a estratégia em tempo real no Mega Drive adiante com construção de bases e exércitos completos no deserto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tyrants - Fight Through Time",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

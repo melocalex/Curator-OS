@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Puzzle",
+  "hook_en": "Tetris meets chain-reaction demolition as falling blocks form bombs that blast away whole clusters of the playfield.",
+  "hook_pt": "Tetris encontra demolição em cadeia quando blocos que caem formam bombas capazes de explodir setores inteiros do tabuleiro.",
+  "id": "snes_super_bombliss",
+  "player_en": "Puzzle addicts cherish its brain-teasing Puzzle Mode and explosive combo chains that feel totally distinct from standard line-clearing Tetris.",
+  "player_pt": "Fãs de quebra-cabeças adoram o desafiador Puzzle Mode e as reações em cadeia explosivas, bem diferentes do Tetris tradicional.",
+  "pub": "Bullet-Proof Software",
+  "reception_en": "Praised by Japanese puzzle fans as a clever spin on Tetris mechanics, though its Super Famicom exclusivity kept its Western profile niche.",
+  "reception_pt": "Elogiado no Japão como uma variação inteligente sobre a base de Tetris, embora a exclusividade no Super Famicom tenha mantido sua fama mais restrita no Ocidente.",
+  "sources": "Libretro DB · Wikipedia (Super Bombliss)",
+  "story_en": "Developed by Tose and published by Bullet-Proof Software in 1995 for the Super Famicom, Super Bombliss spun the bonus Bombliss mode from Tetris 2 + Bombliss into its own standalone adventure. Instead of clearing rows in isolation, players assemble rectangular bomb blocks whose blast radius grows with larger formations, triggering satisfying chain-reaction detonations.",
+  "story_pt": "Desenvolvido pela Tose e publicado pela Bullet-Proof Software em 1995 no Super Famicom, Super Bombliss transformou o modo bônus de Tetris 2 + Bombliss em um título próprio. Em vez de apenas eliminar linhas, o jogador monta bombas em blocos retangulares cujo raio de explosão cresce conforme o tamanho da peça, criando detonações em cadeia.",
+  "trivia_en": "Its portable counterpart, Tetris Blast for Game Boy, brought the same explosive Bombliss formula to Western audiences the following year.",
+  "trivia_pt": "Sua contraparte portátil, Tetris Blast de Game Boy, levou a mesma fórmula explosiva de Bombliss para o público ocidental no ano seguinte.",
+  "x_to_y": [
+    {
+      "game": "Tetris 2 + Bombliss",
+      "reason_en": "The Japanese Famicom predecessor where the Bombliss explosive puzzle rules first debuted.",
+      "reason_pt": "O antecessor de Famicom onde as regras explosivas de Bombliss estrearam.",
+      "type": "series"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Another addictive, chain-combo-driven 1995 SNES puzzle classic with irresistible pace.",
+      "reason_pt": "Outro clássico de quebra-cabeça de 1995 no SNES movido a combos em cadeia e ritmo viciante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Bombliss",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

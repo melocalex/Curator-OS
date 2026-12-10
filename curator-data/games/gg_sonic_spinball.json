@@ -1,0 +1,36 @@
+{
+  "dev": "SEGA",
+  "genre": "Pinball",
+  "hook_en": "Curl Sonic into a living steel ball and launch across Dr. Robotnik's deadly multi-tiered pinball fortress.",
+  "hook_pt": "Enrole Sonic como uma bola de aço viva e dispare pelas mesas mortais da fortaleza de pinball do Dr. Robotnik.",
+  "id": "gg_sonic_spinball",
+  "player_en": "Fans enjoy its heavy industrial vibe and clever blend of platformer targets with flippers, though the 8-bit edition's choppier ball physics make precise shots harder than on Genesis.",
+  "player_pt": "Fãs gostam do clima industrial pesado e da mistura criativa de plataforma com pinball, embora a física mais travada em 8-bit dificulte tacadas precisas em comparação ao Mega Drive.",
+  "pub": "SEGA",
+  "reception_en": "Seen as an earnest portable conversion of Sega Technical Institute's 1993 Genesis oddity, preserving all four tables while limited by lower frame rates and stiffer flipper bounce.",
+  "reception_pt": "Visto como uma conversão portátil dedicada da criação de 1993 do Sega Technical Institute, preservando as quatro mesas apesar da taxa de quadros menor e do rebote mais duro.",
+  "sources": "Libretro DB · Wikipedia (Sonic Spinball)",
+  "story_en": "Following Sega Technical Institute's 1993 Genesis spin-off, Sega brought Sonic Spinball to the Game Gear (and Master System) in 1994. Sonic plunges into Dr. Robotnik's Veg-O-Fortress—a towering four-level pinball machine powered by Chaos Emeralds—using flippers, bumpers, and mid-air nudges to rescue trapped animals and smash robotic bosses. Unlike traditional pinball, Sonic can even uncurl onto ledges and walk between targets before diving back into the chute.",
+  "story_pt": "Após a estreia no Mega Drive pelo Sega Technical Institute em 1993, a Sega levou Sonic Spinball ao Game Gear (e Master System) em 1994. Sonic invade a Veg-O-Fortress do Dr. Robotnik — um complexo gigante de pinball com quatro mesas movidas pelas Esmeraldas do Caos — usando palhetas e impulsos no ar para libertar animais e destruir chefes mecânicos. Em certas plataformas, o ouriço pode até desenrolar e caminhar antes de cair de volta no tabuleiro.",
+  "trivia_en": "Sonic Spinball was famously inspired by the Casino Night Zone pinball table in Sonic 2—and its SatAM-style Freedom Fighters cameos in the bonus slots delighted 1990s cartoon fans.",
+  "trivia_pt": "Sonic Spinball nasceu diretamente do sucesso da mesa de pinball da Casino Night Zone em Sonic 2, além de trazer participações especiais dos personagens do desenho animado da época.",
+  "x_to_y": [
+    {
+      "game": "Sonic Labyrinth (Game Gear)",
+      "reason_en": "Fellow quirky Game Gear Sonic spin-off built around Spin Dash ricochets instead of running.",
+      "reason_pt": "Outro spin-off curioso de Sonic no Game Gear focado em rebotes de Spin Dash em vez de corrida.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic Spinball (Mega Drive)",
+      "reason_en": "The 1993 16-bit original with smoother ball physics and famously crunchy Genesis synth music.",
+      "reason_pt": "O original de 16-bit de 1993 com física de bola mais fluida e trilha sonora marcante no Mega Drive.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Sonic Spinball",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

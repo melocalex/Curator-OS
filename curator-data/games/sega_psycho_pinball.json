@@ -1,0 +1,36 @@
+{
+  "dev": "Codemasters",
+  "genre": "Pinball",
+  "hook_en": "Flip across four themed tables—and link them together on one massive multi-board—in Codemasters' slick 16-bit pinball showcase.",
+  "hook_pt": "Rebata a esfera por quatro mesas temáticas — e conecte todas em um megatabuleiro único — neste caprichado pinball de 16 bits da Codemasters.",
+  "id": "sega_psycho_pinball",
+  "player_en": "Pinball fans rave about its realistic ball physics, four varied tables, and the brilliant \"Psycho\" mega-table connecting all boards via portals.",
+  "player_pt": "Fãs de pinball elogiam a física realista da bola, as quatro mesas variadas e a genial megamesa \"Psycho\" que conecta todas por portais.",
+  "pub": "Codemasters",
+  "reception_en": "British and European Mega Drive magazines praised its smooth scrolling, crisp physics, and generous four-table package, placing it among the system's finest digital pinball titles.",
+  "reception_pt": "Revistas europeias de Mega Drive elogiaram a rolagem suave, a física precisa e a generosidade das quatro mesas, colocando-o entre os melhores pinballs do console.",
+  "sources": "Libretro DB · Wikipedia (Psycho Pinball)",
+  "story_en": "Developed and published by Codemasters in 1994 for the Mega Drive in Europe and MS-DOS, Psycho Pinball packed four distinct machines onto one cartridge: Wild West, Trick or Treat, The Abyss, and Trick-loaded Psycho Circus. Beyond standard high-score chasing, hitting special ramps lets the ball travel directly between tables in a unified mega-mode. It stood out during the console's golden era of European home development.",
+  "story_pt": "Desenvolvido e publicado pela Codemasters em 1994 para o Mega Drive europeu e MS-DOS, Psycho Pinball reuniu quatro máquinas distintas em um único cartucho: Wild West, Trick or Treat, The Abyss e Psycho Circus. Além de buscar recordes tradicionais, acertar rampas especiais permite que a bola viaje diretamente entre as mesas em um megamodo conectado. Foi um dos grandes destaques europeus do console.",
+  "trivia_en": "Unlike many Codemasters Mega Drive cartridges that used their proprietary J-Cart extra controller ports, Psycho Pinball used a standard cartridge shell and still supported multiplayer hot-seat play.",
+  "trivia_pt": "Ao contrário de vários cartuchos da Codemasters com entradas extras J-Cart, Psycho Pinball saiu em cartucho padrão e mantinha suporte competitivo em turnos.",
+  "x_to_y": [
+    {
+      "game": "Dragon's Fury",
+      "reason_en": "Brings fast-paced, supernatural pinball action to the Mega Drive.",
+      "reason_pt": "Traz ação frenética de pinball com temática sobrenatural ao Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Crüe Ball",
+      "reason_en": "Pairs heavy-metal energy with inventive 16-bit pinball table design.",
+      "reason_pt": "Combina energia heavy metal com mesas criativas de pinball em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Psycho Pinball",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

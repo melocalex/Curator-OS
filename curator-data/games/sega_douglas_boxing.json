@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Sports",
+  "hook_en": "Step into the ring as heavyweight upset king Buster Douglas in Sega's early 16-bit boxing showcase.",
+  "hook_pt": "Suba ao ringue como o campeão dos pesos-pesados Buster Douglas neste clássico inicial de boxe em 16 bits.",
+  "id": "sega_douglas_boxing",
+  "player_en": "Retro sports fans remember its chunky sprite fighters, synthesized crowd noise, and brutal difficulty spikes against later challengers.",
+  "player_pt": "Fãs de esportes retrô lembram dos lutadores grandalhões, da torcida sintetizada e da dificuldade implacável nos últimos desafios.",
+  "pub": "Sega",
+  "reception_en": "Praised in 1990 for impressive large sprites and punchy arcade boxing feel, though later overshadowed by Evander Holyfield's Real Deal Boxing.",
+  "reception_pt": "Elogiado em 1990 pelos sprites grandes e pegada arcade dos socos, embora depois superado por Evander Holyfield's Real Deal Boxing.",
+  "sources": "Sega Genesis release records · Arcade conversion history",
+  "story_en": "Known in full as James 'Buster' Douglas Knockout Boxing, this 1990 release adapted Taito's arcade game Final Blow with the newly crowned heavyweight champion's name on the box. Players choose from five oversized brawlers—or Douglas himself—and trade body blows, hooks, and uppercuts in intense behind-the-shoulder ring bouts.",
+  "story_pt": "Conhecido como James 'Buster' Douglas Knockout Boxing, este título de 1990 adaptou o arcade Final Blow da Taito estampando na capa o recém-coroado campeão dos pesos-pesados. Os jogadores escolhem entre cinco lutadores imponentes — ou o próprio Douglas — e trocam cruzados e ganchos em lutas intensas no ringue.",
+  "trivia_en": "Sega rushed to sign Buster Douglas immediately after his historic 1990 upset knockout of Mike Tyson, swapping him onto Taito's existing boxing engine.",
+  "trivia_pt": "A Sega fechou contrato às pressas com Buster Douglas logo após sua vitória histórica sobre Mike Tyson em 1990, colocando-o na capa da conversão de boxe da Taito.",
+  "x_to_y": [
+    {
+      "game": "Evander Holyfield's 'Real Deal' Boxing",
+      "reason_en": "Sega's 1992 heavyweight follow-up adding career mode and deeper simulation.",
+      "reason_pt": "O sucessor de 1992 da Sega nos pesos-pesados, trazendo modo carreira e simulação mais profunda.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Greatest Heavyweights",
+      "reason_en": "Expands the Sega Genesis boxing formula with legends like Muhammad Ali and Joe Frazier.",
+      "reason_pt": "Expande a fórmula de boxe do Mega Drive com lendas como Muhammad Ali e Joe Frazier.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Douglas Boxing",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

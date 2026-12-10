@@ -1,0 +1,37 @@
+{
+  "dev": "Wizard Software",
+  "genre": "Platform",
+  "hook_en": "Draw faster than your own shadow as comic-book cowboy Lucky Luke rides to catch the Dalton brothers across the Wild West.",
+  "hook_pt": "Saque mais rápido que a própria sombra com o caubói Lucky Luke na caçada aos irmãos Dalton pelo Velho Oeste.",
+  "id": "gba_lucky_luke_wanted",
+  "player_en": "European retro fans love its faithful Franco-Belgian comic art, snappy gunplay, and horseback chase stages.",
+  "player_pt": "Fãs retrô europeus adoram a arte fiel aos quadrinhos franco-belgas, os tiroteios ágeis e as fases de perseguição a cavalo.",
+  "pub": "Atari SA",
+  "reception_en": "Well-liked among European handheld critics as a colorful, faithful comic adaptation with varied platforming and shooting stages.",
+  "reception_pt": "Bem avaliado pela crítica portátil europeia como uma adaptação colorida e fiel dos quadrinhos, com fases variadas de plataforma e tiro.",
+  "release_date": "2001-10-12",
+  "sources": "Libretro DB",
+  "story_en": "Based on Morris and Goscinny's iconic Franco-Belgian comic strip, Lucky Luke: Wanted! brings the lonesome cowboy and his talking horse Jolly Jumper to the GBA in 2001. Developed by Wizard Software and published by Infogrames/Atari, the game mixes side-scrolling platforming, rooftop gunfights, and minecart rides as Luke rounds up the bumbling Dalton gang.",
+  "story_pt": "Baseado nos icônicos quadrinhos franco-belgas de Morris e Goscinny, Lucky Luke: Wanted! traz o caubói solitário e seu cavalo Jolly Jumper ao GBA em 2001. Desenvolvido pela Wizard Software e publicado pela Infogrames/Atari, mistura plataforma lateral, tiroteios em telhados e passeios em vagonetas para capturar os irmãos Dalton.",
+  "trivia_en": "Because Lucky Luke is a cultural phenomenon across Europe, the GBA title received strong European marketing while skipping a North American release.",
+  "trivia_pt": "Por ser um fenômeno cultural na Europa, Lucky Luke teve forte divulgação europeia no GBA, mas acabou não sendo lançado na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "Asterix & Obelix: Bash Them All!",
+      "reason_en": "Fellow Franco-Belgian comic GBA action-platformer bursting with European charm.",
+      "reason_pt": "Outro clássico dos quadrinhos franco-belgas em ação e plataforma no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "TinTin: Prisoners of the Sun",
+      "reason_en": "Classic European comic-book platforming adventure built in rich 2D pixel art.",
+      "reason_pt": "Aventura clássica de quadrinhos europeus adaptada em rica pixel art 2D.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Lucky Luke - Wanted!",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

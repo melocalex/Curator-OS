@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Board Game",
+  "hook_en": "Roll the dice, buy up iconic streets, and bankrupt rivals in a classic handheld adaptation of Monopoly.",
+  "hook_pt": "Role os dados, arremate ruas icônicas e leve os adversários à falência nesta adaptação portátil clássica de Banco Imobiliário.",
+  "id": "gba_monopoly_monopoly",
+  "player_en": "Casual players appreciate pass-and-play multiplayer and quick AI games when looking for tabletop comfort on the road.",
+  "player_pt": "Jogadores casuais apreciam o modo passe-e-jogue e partidas rápidas contra a IA para curtir o clássico de mesa em viagens.",
+  "pub": "Unknown",
+  "reception_en": "Handheld Monopoly releases generally earned middling impressions, offering faithful board rules while lacking the snappy novelty of video-game-native party titles.",
+  "reception_pt": "Adaptações portáteis de Monopoly costumam render impressões medianas, entregando regras fiéis ao tabuleiro, mas sem a inventividade de jogos festivos feitos originalmente para videogame.",
+  "sources": "Curator OS Catalog (Monopoly GBA catalog variant)",
+  "story_en": "Listed in legacy databases as \"Monopoly - monopoly,\" this entry refers to Monopoly's Game Boy Advance release, bringing Parker Brothers' real-estate board game onto Nintendo's handheld. Players buy properties, negotiate trades, erect houses and hotels, and watch opponents land on costly spaces in single-system pass-and-play or AI bouts. Automated banking and dice rolls make marathon tabletop sessions dramatically faster on a portable screen.",
+  "story_pt": "Listado em bancos de dados antigos como \"Monopoly - monopoly\", este registro refere-se à edição de Monopoly (Banco Imobiliário) no Game Boy Advance, levando o clássico jogo imobiliário para o portátil da Nintendo. Os jogadores compram terrenos, negociam trocas, constroem casas e hotéis e cobram aluguéis pesados em partidas contra a máquina ou no modo passe-e-jogue. O banco automático e as rolagens instantâneas tornam as sessões bem mais ágeis na telinha.",
+  "trivia_en": "Repeating titles like \"Monopoly - monopoly\" often appear in multi-language ROM directories when both the English name and translated regional subtitle resolve to the same word.",
+  "trivia_pt": "Títulos repetidos como \"Monopoly - monopoly\" costumam surgir em diretórios multilíngues quando o nome em inglês e o subtítulo traduzido resultam na mesma palavra.",
+  "x_to_y": [
+    {
+      "game": "The Game of Life / Yahtzee / Payday",
+      "reason_en": "Multi-game GBA board compilations offering the same brisk portable tabletop comfort.",
+      "reason_pt": "Coletâneas de tabuleiros no GBA que oferecem a mesma praticidade portátil dos clássicos de mesa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Clue / Risk / Battleship",
+      "reason_en": "Three-in-one Hasbro tabletop strategy on GBA with automated rules and quick AI matches.",
+      "reason_pt": "Trinca de estratégias clássicas de tabuleiro da Hasbro no GBA com regras automatizadas e partidas rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Monopoly - monopoly",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

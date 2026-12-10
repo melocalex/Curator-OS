@@ -1,0 +1,37 @@
+{
+  "dev": "Interplay Productions",
+  "genre": "Role-playing (RPG) / Action",
+  "hook_en": "Embark on Frodo's perilous journey from the Shire to Moria in an ambitious, Multitap-ready 16-bit adaptation of Tolkien's epic.",
+  "hook_pt": "Parta do Condado rumo a Moria com Frodo nesta ambiciosa adaptação 16-bit da obra de Tolkien com suporte para até quatro jogadores.",
+  "id": "snes_j_r_r_tolkien_s_the_lord_of_the_rings_volu",
+  "player_en": "Tolkien fans appreciate its earnest pre-Jackson visual charm and rare four-player co-op support, while warning about confusing maze-like caves and uneven companion AI.",
+  "player_pt": "Fãs de Tolkien valorizam o charme visual pré-filmes de Peter Jackson e o raro modo cooperativo para quatro jogadores, mas alertam para cavernas confusas e IA instável dos aliados.",
+  "pub": "Interplay",
+  "reception_en": "Reviews were mixed, praising the ambitious book fidelity and multi-character co-op while criticizing fetch quests, sluggish combat, and confusing dungeon layouts.",
+  "reception_pt": "A recepção foi mista: a crítica elogiou a ambição literária e o cooperativo, mas criticou missões de busca repetitivas, combate travado e labirintos confusos.",
+  "release_date": "1994",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Interplay in 1994—distinct from Interplay's earlier PC RPG—J.R.R. Tolkien's The Lord of the Rings: Volume 1 adapts The Fellowship of the Ring as a top-down action RPG on the Super Nintendo. Players steer Frodo alongside companions like Aragorn, Gandalf, and Gimli across Middle-earth, collecting relics and battling Orcs and Nazgûl. Notably supporting up to four players simultaneously via the Super Multitap, it ended on a cliffhanger whose planned Volume 2 sequel never arrived.",
+  "story_pt": "Desenvolvido e publicado pela Interplay em 1994 — em um projeto distinto do RPG homônimo de PC —, J.R.R. Tolkien's The Lord of the Rings: Volume 1 adapta A Sociedade do Anel como RPG de ação visto de cima no SNES. O jogador guia Frodo ao lado de Aragorn, Gandalf e Gimli pela Terra-média enfrentando Orcs e Nazgûl. Com suporte inédito para até quatro pessoas no Multitap, terminou em um gancho cuja sequência planejada jamais foi lançada.",
+  "trivia_en": "Because Volume 2 was never developed, this 1994 SNES game covers only the events of The Fellowship of the Ring—ending right after the Mines of Moria and Amon Hen.",
+  "trivia_pt": "Como o Volume 2 nunca saiu do papel, o jogo de SNES cobre apenas os eventos de A Sociedade do Anel, encerrando a história logo após Moria.",
+  "x_to_y": [
+    {
+      "game": "J.R.R. Tolkien's The Lord of the Rings: Volume One",
+      "reason_en": "The 1995 European PAL counterpart of Interplay's Middle-earth action RPG.",
+      "reason_pt": "A edição europeia PAL de 1995 do mesmo RPG de ação da Terra-média da Interplay.",
+      "type": "series"
+    },
+    {
+      "game": "Secret of Mana",
+      "reason_en": "Offers vastly tighter multi-player co-op action-RPG combat via the SNES Multitap.",
+      "reason_pt": "Oferece combate cooperativo de RPG de ação muito mais refinado usando o Multitap do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "J.R.R. Tolkien's The Lord of the Rings - Volume 1",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

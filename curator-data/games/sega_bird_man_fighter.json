@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An undocumented Sega-era ROM surviving in collector archives from the wild days of unlicensed cartridges.",
+  "hook_pt": "Uma ROM rara da era Sega preservada em acervos de colecionadores dos tempos dos cartuchos não licenciados.",
+  "id": "sega_bird_man_fighter",
+  "player_en": "Only familiar to dedicated ROM researchers and archivists digging through unverified Asian clones and late-era aftermarket carts.",
+  "player_pt": "Conhecido apenas por pesquisadores de ROMs e arquivistas que exploram clones asiáticos e cartuchos paralelos do fim da geração.",
+  "pub": "Unknown",
+  "reception_en": "With no official Sega release or contemporary press record, Bird Man Fighter exists solely as a preservation footnote.",
+  "reception_pt": "Sem lançamento oficial da Sega nem registro na imprensa da época, Bird Man Fighter permanece apenas como curiosidade de preservação.",
+  "sources": "Libretro DB",
+  "story_en": "Bird Man Fighter appears in Libretro's Sega database without confirmed developer, publisher, or commercial release-year records. Like several obscure entries in complete Mega Drive and plug-and-play archives, it stems from the undocumented world of regional aftermarket releases, clone hardware, or homebrew dumps. Archiving these elusive titles helps historians map out unauthorized software built around Sega's 16-bit architecture.",
+  "story_pt": "Bird Man Fighter aparece nos catálogos da Libretro para Sega sem créditos confirmados de estúdio, publicadora ou ano de lançamento comercial. Como diversas entradas obscuras de acervos do Mega Drive e sistemas clones, sua origem remete ao circuito paralelo de lançamentos regionais não licenciados ou projetos independentes antigos. Preservar esses arquivos ajuda historiadores a mapear toda a produção extraoficial em torno do hardware da Sega.",
+  "trivia_en": "Unlicensed Taiwanese and Chinese developers continued producing original and bootleg Mega Drive cartridges well into the late 1990s and 2000s.",
+  "trivia_pt": "Estúdios não licenciados de Taiwan e da China continuaram produzindo cartuchos inéditos e adaptações para o Mega Drive até o final dos anos 1990 e início dos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Big Whirlwind",
+      "reason_en": "Belongs to the same undocumented tier of obscure aftermarket Sega-era ROMs.",
+      "reason_pt": "Pertence à mesma categoria pouco documentada de ROMs obscuras da era paralela da Sega.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Chaotic Locomotive",
+      "reason_en": "Another mysterious preservation-only entry tracked in comprehensive Sega ROM sets.",
+      "reason_pt": "Outra entrada misteriosa registrada apenas em acervos completos de preservação da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Bird man fighter",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

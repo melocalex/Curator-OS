@@ -1,0 +1,36 @@
+{
+  "dev": "Jaleco",
+  "genre": "Sports",
+  "hook_en": "Rounding out Jaleco's 16-bit trilogy, License to Steal packs MLBPA pros, sharper animations, and aggressive baserunning into one late-era cartridge.",
+  "hook_pt": "Fechando a trilogia da Jaleco nos 16 bits, License to Steal reúne profissionais da MLBPA, animações caprichadas e roubos de base agressivos.",
+  "id": "snes_super_bases_loaded_3_license_to_steal",
+  "player_en": "Series devotees praise its polished batting camera and deeper season options, making it the most complete Jaleco baseball outing on SNES.",
+  "player_pt": "Veteranos da série elogiam a câmera de rebatida refinada e as opções avançadas de temporada, considerando-o o capítulo mais completo da Jaleco no SNES.",
+  "pub": "Jaleco",
+  "reception_en": "Generally seen as a solid refinement of the formula, though late-1995 reviewers noted stiff competition from Ken Griffey Jr. and World Series Baseball.",
+  "reception_pt": "Visto como um refinamento sólido da fórmula, embora a crítica de 1995 tenha apontado a forte concorrência de títulos como Ken Griffey Jr. e World Series Baseball.",
+  "sources": "Libretro DB · Wikipedia (Super Bases Loaded 3)",
+  "story_en": "Known in Japan as Super Moero!! Pro Yakyuu, Super Bases Loaded 3: License to Steal arrived in 1995 as the seventh entry in the overarching franchise and the final SNES release. Carrying an official MLBPA license, it emphasized aggressive baserunning, refined pitching duels, and late-generation sprite detail.",
+  "story_pt": "Conhecido no Japão como Super Moero!! Pro Yakyuu, Super Bases Loaded 3: License to Steal chegou em 1995 como o sétimo jogo da franquia e o último no SNES. Licenciado pela MLBPA, o título deu destaque especial às corridas agressivas entre as bases, duelos técnicos de arremesso e sprites bem detalhados para o fim da geração.",
+  "trivia_en": "The Japanese title restored the classic 'Moero!! Pro Yakyuu' branding that originally launched the series back on the Famicom in 1987.",
+  "trivia_pt": "O título japonês resgatou a marca clássica 'Moero!! Pro Yakyuu', que havia dado origem à franquia lá no Famicom em 1987.",
+  "x_to_y": [
+    {
+      "game": "Super Bases Loaded 2",
+      "reason_en": "The 1994 entry that bridged the gap between the original SNES game and this finale.",
+      "reason_pt": "O capítulo de 1994 que serviu de ponte entre o primeiro jogo de SNES e este encerramento.",
+      "type": "series"
+    },
+    {
+      "game": "Super Batter Up",
+      "reason_en": "Another authentic 16-bit MLBPA-licensed baseball option focusing on crisp arcade play.",
+      "reason_pt": "Outra ótima opção licenciada pela MLBPA no SNES com foco em jogabilidade arcade direta.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Bases Loaded 3 - License to Steal",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

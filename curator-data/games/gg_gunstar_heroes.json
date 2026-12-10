@@ -1,0 +1,42 @@
+{
+  "dev": "M2 Co., Ltd.",
+  "genre": "Shooter",
+  "hook_en": "Combine weapons, dodge bullet storms, and topple towering bosses in M2's jaw-dropping 8-bit miracle.",
+  "hook_pt": "Combine armas, desvie de chuvas de tiros e derrube chefes colossais neste milagre técnico em 8-bit da M2.",
+  "id": "gg_gunstar_heroes",
+  "player_en": "Retro hardware enthusiasts revere it as one of the Game Gear's greatest technical feats, admiring how smoothly M2 recreated Treasure's chaotic run-and-gun magic.",
+  "player_pt": "Entusiastas de hardware retrô o veneram como um dos maiores feitos técnicos do Game Gear, admirando a fluidez com que a M2 recriou a ação frenética da Treasure.",
+  "pub": "SEGA",
+  "reception_en": "Earned widespread acclaim among Sega handheld enthusiasts for preserving Treasure's signature weapon-fusion system and relentless boss battles on an 8-bit portable.",
+  "reception_pt": "Conquistou enorme admiração entre entusiastas de portáteis da Sega por preservar a fusão de armas e os chefes intensos da Treasure em um sistema 8-bit.",
+  "sources": "Libretro DB · Wikipedia (Gunstar Heroes) · Wikipedia PT",
+  "story_en": "In 1995, young Japanese studio M2—long before becoming famous for Sega's 3D Classics—delivered a stunning Game Gear adaptation of Treasure's 1993 Genesis masterpiece Gunstar Heroes. Playing as Red (or Blue via stage-select/options), players hunt four mystic gems while mixing Force, Lightning, Chaser, and Flame shots into ten distinct weapon combos. Even multi-segmented bosses like Seven Force make the leap to 8-bit with relentless pace and clever stage redesigns.",
+  "story_pt": "Em 1995, o então jovem estúdio japonês M2 — muito antes de ficar famoso pelas coletâneas Sega Ages e 3D Classics — entregou uma adaptação impressionante de Gunstar Heroes, obra-prima de 1993 da Treasure no Mega Drive. Combinando tiros de Force, Lightning, Chaser e Flame em dez armas híbridas, o jogador enfrenta o império vilão em busca de quatro gemas místicas. Até chefes multiarticulados como Seven Force dão as caras no portátil em fases brilhantemente redesenhadas.",
+  "trivia_en": "Gunstar Heroes on Game Gear was M2's very first shipped console/handheld project, launching a legendary reputation for obsessive emulation and porting craftsmanship.",
+  "trivia_pt": "Gunstar Heroes no Game Gear foi um dos primeiros trabalhos lançados pela M2 em consoles, inaugurando a reputação lendária do estúdio em conversões tecnicamente impossíveis.",
+  "x_to_y": [
+    {
+      "game": "Dynamite Headdy (Game Gear)",
+      "reason_en": "Another 8-bit handheld adaptation of a wild Treasure Mega Drive action gem.",
+      "reason_pt": "Outra adaptação portátil em 8-bit de uma joia criativa da Treasure no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "RoboCop Versus The Terminator (Game Gear)",
+      "reason_en": "Nonstop 8-bit run-and-gun firepower with heavy bosses and explosive action.",
+      "reason_pt": "Tiroteio run-and-gun intenso em 8-bit com chefes pesados e ação explosiva.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gunstar Heroes (Mega Drive)",
+      "reason_en": "Treasure's legendary 1993 16-bit original with two-player co-op and dice-board madness.",
+      "reason_pt": "O lendário original de 16-bit de 1993 da Treasure com modo cooperativo para dois jogadores.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Gunstar Heroes",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

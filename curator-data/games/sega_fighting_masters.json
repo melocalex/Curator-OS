@@ -1,0 +1,36 @@
+{
+  "dev": "Almanic / Aicom & ALU",
+  "genre": "Action",
+  "hook_en": "Clobber bizarre alien gladiators across post-apocalyptic arenas in an eccentric early 16-bit one-on-one brawler.",
+  "hook_pt": "Espanque gladiadores alienígenas bizarros em arenas pós-apocalípticas neste excêntrico jogo de luta um contra um do início dos 16 bits.",
+  "id": "sega_fighting_masters",
+  "player_en": "Curiosity-loving fighting fans get a kick out of its wild monster designs, grapple-centric combat, and quirky lack of a block button.",
+  "player_pt": "Fãs curiosos de jogos de luta se divertem com o visual excêntrico dos monstros, os agarrões exagerados e a ausência inusitada de botão de defesa.",
+  "pub": "Treco",
+  "reception_en": "Received lukewarm reviews in 1991–92 due to stiff controls and simple move sets, though its strange cast earned it minor cult status.",
+  "reception_pt": "Recebeu críticas mornas em 1991–92 pelos controles rígidos e golpes simples, embora o elenco bizarro tenha garantido um status cult curioso.",
+  "sources": "Libretro DB · Wikipedia (Fighting Masters)",
+  "story_en": "Developed by Aicom and ALU (under Almanic) and published by Treco in 1991 in Japan and 1992 in North America, Fighting Masters predates the Street Fighter II console boom. Twelve fighters—ranging from cyborgs to strange cosmic beasts—clash in post-apocalyptic arenas to overthrow the tyrant Lord Valgasu, relying heavily on throws and dash attacks.",
+  "story_pt": "Desenvolvido pela Aicom e ALU (ligadas à Almanic) e publicado pela Treco em 1991 no Japão e 1992 na América do Norte, Fighting Masters antecede a explosão de Street Fighter II nos consoles. Doze lutadores — de ciborgues a criaturas cósmicas bizarras — duelam em arenas pós-apocalípticas contra o tirano Lord Valgasu, com foco em agarrões e investidas.",
+  "trivia_en": "Because it arrived before Capcom standardized 6-button fighting layouts, Fighting Masters uses only two main buttons—attack and jump—plus directional throws, with no dedicated block button.",
+  "trivia_pt": "Por ter surgido antes da padronização de 6 botões, Fighting Masters usa apenas ataque e pulo além de agarrões direcionais, sem um botão dedicado para defesa.",
+  "x_to_y": [
+    {
+      "game": "Deadly Moves",
+      "reason_en": "Another early quirky 16-bit Genesis fighter from the pre-SFII era.",
+      "reason_pt": "Outro jogo de luta peculiar do início da era 16 bits no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Eternal Champions",
+      "reason_en": "Sega's flagship Genesis-exclusive one-on-one fighter with bizarre lore.",
+      "reason_pt": "O grande representante exclusivo de luta um contra um da Sega no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Fighting Masters",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

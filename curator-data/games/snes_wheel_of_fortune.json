@@ -1,0 +1,43 @@
+{
+  "dev": "Imagitec Design",
+  "genre": "Quiz",
+  "hook_en": "Spin the iconic studio wheel, buy a vowel, and solve classic word puzzles alongside Vanna White on the Super NES.",
+  "hook_pt": "Gire a famosa roleta do estúdio, compre vogais e decifre painéis de palavras ao lado de Vanna White no Super NES.",
+  "id": "snes_wheel_of_fortune",
+  "player_en": "Cozy retro players enjoy its simple, faithful TV game-show pacing for quick family word-guessing sessions on the couch.",
+  "player_pt": "Jogadores retrô curtem seu ritmo simples e fiel ao programa de TV para partidas rápidas de adivinhação em família no sofá.",
+  "pub": "GameTek",
+  "reception_en": "Reviews considered it a faithful yet bare-bones translation of the long-running quiz show, best enjoyed with human friends rather than predictable AI rivals.",
+  "reception_pt": "As análises consideraram uma adaptação fiel, porém simples, do tradicional programa de perguntas, funcionando bem melhor contra amigos do que contra a IA previsível.",
+  "release_date": "1992",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Imagitec Design and published by GameTek in 1992, Wheel of Fortune brings America's beloved television puzzle show to the Super NES. Up to three contestants take turns spinning the prize wheel, calling consonants, buying vowels, and racing to solve phrase boards as digitized Vanna White turns the tiles. Bonus rounds and cash prizes faithfully mirror the broadcast format for relaxed living-room play.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Imagitec Design e publicado pela GameTek em 1992, Wheel of Fortune leva o popular programa norte-americano de palavras ao Super NES. Até três participantes se revezam girando a roleta de prêmios, escolhendo consoantes, comprando vogais e tentando decifrar o painel enquanto Vanna White vira as letras na tela. Rodadas bônus e prêmios em dinheiro reproduzem o formato televisivo para jogar em grupo na sala.",
+  "trivia_en": "GameTek released multiple Wheel of Fortune and Jeopardy! cartridges across Nintendo consoles in the early 90s, building an entire niche of living-room TV quiz software.",
+  "trivia_pt": "A GameTek lançou diversas edições de Wheel of Fortune e Jeopardy! nos consoles Nintendo no início dos anos 90, consolidando o filão de programas de auditório no videogame.",
+  "x_to_y": [
+    {
+      "game": "Wheel of Fortune - Deluxe Edition",
+      "reason_en": "The expanded 1994 update packing fresh puzzles, sharper presentation, and smoother pacing.",
+      "reason_pt": "A edição ampliada de 1994 com novos painéis, visual refinado e ritmo melhorado.",
+      "type": "series"
+    },
+    {
+      "game": "Jeopardy!",
+      "reason_en": "GameTek's companion 1992 SNES quiz-show cartridge for fast-buzzer trivia fans.",
+      "reason_pt": "O outro clássico de auditório da GameTek de 1992 no SNES para fãs de trivia rápida.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Family Feud",
+      "reason_en": "Cozy multiplayer SNES game-show conversion centered on survey-guessing fun.",
+      "reason_pt": "Adaptação descontraída de programa de auditório no SNES para jogar em equipe.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Wheel of Fortune",
+  "platform": "snes",
+  "players": "3",
+  "llm_model": "gemini-3-flash"
+}

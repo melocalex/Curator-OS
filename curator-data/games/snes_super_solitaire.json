@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Card",
+  "hook_en": "Deal twelve classic solitaire variations across relaxing backdrops with full SNES Mouse support for crisp drag-and-drop play.",
+  "hook_pt": "Distribua doze variantes clássicas de paciência em cenários tranquilos com suporte total ao Mouse do SNES.",
+  "id": "snes_super_solitaire",
+  "player_en": "Retro tabletop fans appreciate the generous rulebook—from Klondike to Pyramid—and effortless SNES Mouse control, even if the presentation is humble.",
+  "player_pt": "Fãs de cartas elogiam a boa variedade de regras — de Klondike a Pirâmide — e a comodidade do Mouse do SNES, apesar do visual modesto.",
+  "pub": "Extreme Entertainment",
+  "reception_en": "Reviewed as a pleasant, no-nonsense card anthology ideal for quiet sessions, though its straightforward visuals showed little 16-bit flash.",
+  "reception_pt": "Avaliado como uma coletânea simpática e prática para sessões calmas, embora sua apresentação simples aproveitasse pouco o poder gráfico dos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Super Solitaire)",
+  "story_en": "Developed by Beam Software and published by Extreme Entertainment Group in 1994, Super Solitaire packed twelve solo card variations onto one SNES cartridge. Alongside familiar Klondike and FreeCell-style layouts, players can test their luck with Pyramid, Golf, and Calculation, backed by customizable decks and gentle music. Compatibility with the SNES Mouse turned card-dragging into a breeze.",
+  "story_pt": "Desenvolvido pela Beam Software e publicado pela Extreme Entertainment Group em 1994, Super Solitaire reuniu doze variações de paciência em um único cartucho de SNES. Além dos tradicionais Klondike, é possível jogar Pirâmide, Golf e outros formatos com baralhos personalizáveis e trilha calma. O suporte ao Mouse do SNES tornava o manuseio das cartas muito mais natural.",
+  "trivia_en": "The cartridge works smoothly with either a standard SNES controller or the official SNES Mouse bundled with Mario Paint.",
+  "trivia_pt": "O jogo funciona perfeitamente tanto no controle padrão quanto com o Mouse oficial do SNES lançado com Mario Paint.",
+  "x_to_y": [
+    {
+      "game": "Mario Paint",
+      "reason_en": "Showcases the SNES Mouse's creative potential in a similarly relaxed living-room package.",
+      "reason_pt": "Explora o Mouse do SNES em uma experiência igualmente relaxante e criativa na sala de casa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Vegas Stakes",
+      "reason_en": "Another cozy Nintendo-era 16-bit card and casino table cartridge for quiet solo sessions.",
+      "reason_pt": "Outro cartucho tranquilo de cartas e cassino dos 16 bits perfeito para jogar sem pressa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Solitaire",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

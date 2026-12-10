@@ -1,0 +1,36 @@
+{
+  "dev": "Studio 3",
+  "genre": "Action",
+  "hook_en": "Bow to the sensei and land crisp black-belt kicks in a faithful GBA revival of an 8-bit classic!",
+  "hook_pt": "Cumprimente o mestre e acerte chutes precisos nesta recriação fiel de um clássico de artes marciais dos anos 80!",
+  "id": "gba_international_karate_advanced",
+  "player_en": "European retro veterans love its nostalgic three-fighter bouts, bouncing-ball bonus rounds, and classic IK+ spirit.",
+  "player_pt": "Veteranos dos micros europeus adoram as lutas nostálgicas de três lutadores, os bônus com bolas e o espírito clássico de IK+.",
+  "pub": "Studio 3",
+  "reception_en": "Appreciated by fans of Archer Maclean's original computer classics as a faithful, no-frills portable homage.",
+  "reception_pt": "Apreciado por fãs dos clássicos originais de computador de Archer Maclean como uma homenagem portátil fiel e direta.",
+  "sources": "Libretro DB",
+  "story_en": "Released in 2001 by Studio 3, International Karate Advanced brings the iconic 1980s martial arts series (International Karate and IK+) to the Game Boy Advance. Retaining the franchise's clean, technique-driven strikes and signature simultaneous three-karateka arena format, it challenges players to earn higher belts against brisk AI opponents.",
+  "story_pt": "Lançado em 2001 pela Studio 3, International Karate Advanced leva ao Game Boy Advance a icônica série de artes marciais dos anos 80 (International Karate e IK+). Mantendo golpes técnicos limpos e as marcantes lutas simultâneas entre três caratecas, o jogo desafia o jogador a conquistar faixas mais altas contra adversários ágeis.",
+  "trivia_en": "Just like the classic Commodore 64 and Amiga versions of IK+, the game features quirky background Easter eggs and skill-testing bonus stages.",
+  "trivia_pt": "Assim como nos clássicos de Commodore 64 e Amiga de IK+, o jogo preserva detalhes curiosos no cenário e fases bônus de puro reflexo.",
+  "x_to_y": [
+    {
+      "game": "IK+ (Amiga / C64)",
+      "reason_en": "The beloved 1987 three-fighter martial arts classic that inspired this GBA update.",
+      "reason_pt": "O amado clássico de 1987 com lutas entre três lutadores que inspirou esta edição de GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Bruce Lee: Return of the Legend",
+      "reason_en": "Another martial-arts highlight on the Game Boy Advance with crisp 2D combat.",
+      "reason_pt": "Outro destaque de artes marciais no Game Boy Advance com combate 2D ágil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "International Karate Advanced",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

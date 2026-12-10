@@ -1,0 +1,43 @@
+{
+  "dev": "Compile / HAL Laboratory",
+  "genre": "Puzzle",
+  "hook_en": "Out-chain King Dedede and Dream Land rivals in Europe's fast-paced Kirby twist on Super Puyo Puyo!",
+  "hook_pt": "Supere o Rei Dedede e os rivais de Dream Land em reações em cadeia nesta edição europeia da versão de Kirby para Super Puyo Puyo!",
+  "id": "snes_kirby_s_ghost_trap",
+  "player_en": "European puzzle fans love its razor-sharp two-player competition, quirky boss banter, and instantly readable chain-combo action.",
+  "player_pt": "Fãs europeus de puzzles adoram a disputa afiada para dois jogadores, as provocações bem-humorada dos chefes e a clareza das reações em cadeia.",
+  "pub": "Nintendo",
+  "reception_en": "Released in PAL territories in 1995, Kirby's Ghost Trap earned strong marks in UK and European magazines for bringing Compile's revered head-to-head puzzle mechanics to the SNES.",
+  "reception_pt": "Lançado em territórios PAL em 1995, Kirby's Ghost Trap recebeu ótimas notas em revistas europeias por trazer as aclamadas mecânicas competitivas da Compile ao SNES.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Kirby's Avalanche)",
+  "story_en": "Kirby's Ghost Trap is the European PAL title for Kirby's Avalanche, developed by Compile and HAL Laboratory and published by Nintendo in 1995. Replacing the Puyo characters of Japan's Super Puyo Puyo with Kirby's colorful cast, players match four or more blobs of the same color to launch chain-reaction traps at opposing Dream Land challengers.",
+  "story_pt": "Kirby's Ghost Trap é o título europeu PAL de Kirby's Avalanche, desenvolvido pela Compile e HAL Laboratory e publicado pela Nintendo em 1995. Substituindo o elenco de Super Puyo Puyo pelos personagens de Kirby, o jogador alinha quatro ou mais bolhas da mesma cor para mandar avalanches de bloqueios ao adversário.",
+  "trivia_en": "The game never released in Japan under the Kirby branding because Compile's original Super Puyo Puyo was already a massive domestic hit there.",
+  "trivia_pt": "O jogo nunca foi lançado no Japão com a marca Kirby porque o Super Puyo Puyo original da Compile já era um fenômeno enorme por lá.",
+  "x_to_y": [
+    {
+      "game": "Kirby's Avalanche",
+      "reason_en": "The North American release of this exact Puyo Puyo Kirby adaptation.",
+      "reason_pt": "A edição norte-americana desta mesma adaptação de Puyo Puyo com Kirby.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby's Fun Pak",
+      "reason_en": "The essential PAL Kirby platforming anthology on the Super Nintendo.",
+      "reason_pt": "A antologia essencial de plataforma de Kirby no SNES europeu.",
+      "type": "series"
+    },
+    {
+      "game": "Super Bomberman 2",
+      "reason_en": "Another standout 16-bit European multiplayer party-puzzle battle classic.",
+      "reason_pt": "Outro grande clássico competitivo e multiplayer dos 16 bits na Europa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Kirby's Ghost Trap",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

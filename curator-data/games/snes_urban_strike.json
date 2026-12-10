@@ -1,0 +1,43 @@
+{
+  "dev": "Black Pearl Software",
+  "genre": "Shooter",
+  "hook_en": "Pilot the Mohican gunship and step out on foot to foil a futuristic coup in the third chapter of EA's Strike saga.",
+  "hook_pt": "Pilote o helicóptero Mohican e desembarque a pé para frustrar um golpe futurista no terceiro capítulo da saga Strike da EA.",
+  "id": "snes_urban_strike",
+  "player_en": "Fans of the Strike series love its mix of tactical fuel-and-ammo juggling and destructible isometric cities, even if opinions split on the new on-foot missions.",
+  "player_pt": "Fãs da série Strike curtem o equilíbrio tático entre combustível, munição e cidades isométricas destrutíveis, embora as fases a pé dividam opiniões.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics welcomed the return of isometric chopper warfare on SNES, praising its scale and mission variety while noting choppy scrolling and clunky indoor foot segments.",
+  "reception_pt": "A crítica recebeu bem o retorno das batalhas isométricas de helicóptero no SNES, elogiando a escala e variedade das missões, apesar de apontar lentidão ocasional e segmentos a pé menos precisos.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Urban Strike)",
+  "story_en": "Following Desert Strike and Jungle Strike, Electronic Arts shifted the action to a near-future 2001 North America in Urban Strike, ported to the Super NES by Black Pearl Software in 1995. Commanding the sleek Mohican attack helicopter—and occasionally an armored ground buggy—players rescue hostages, destroy enemy convoys, and stop media mogul H.R. Malone from triggering a superweapon. For the first time in the series, heroes also dismount to infiltrate fortified interiors on foot.",
+  "story_pt": "Depois de Desert Strike e Jungle Strike, a Electronic Arts levou a guerra aérea para um futuro próximo de 2001 na América do Norte em Urban Strike, portado ao Super NES pela Black Pearl Software em 1995. No comando do helicóptero de ataque Mohican — e ocasionalmente de um veículo blindado —, o jogador resgata reféns, destrói comboios e impede o magnata H.R. Malone de ativar uma superarma. Pela primeira vez na franquia, também é possível desembarcar para invadir instalações a pé.",
+  "trivia_en": "Urban Strike's storyline eerily begins with an attack on the World Trade Center—written in 1994 around a futuristic fictional plot that later drew widespread retro commentary.",
+  "trivia_pt": "A trama fictícia escrita em 1994 imagina um atentado em Nova York envolvendo o World Trade Center, detalhe que anos mais tarde gerou grande repercussão entre jogadores retrô.",
+  "x_to_y": [
+    {
+      "game": "Desert Strike: Return to the Gulf",
+      "reason_en": "The groundbreaking isometric helicopter shooter that kicked off EA's Strike series.",
+      "reason_pt": "O pioneiro jogo isométrico de helicóptero que deu início à série Strike da EA.",
+      "type": "series"
+    },
+    {
+      "game": "Jungle Strike",
+      "reason_en": "The direct predecessor adding night missions, hovercraft, and F-117 stealth jets.",
+      "reason_pt": "O antecessor direto que introduziu missões noturnas, hovercraft e caça F-117.",
+      "type": "series"
+    },
+    {
+      "game": "MechWarrior 3050",
+      "reason_en": "Isometric tactical vehicle destruction on SNES with destructible bases and heat management.",
+      "reason_pt": "Combate tático isométrico de destruição no SNES com gerenciamento de calor e bases inimigas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Urban Strike",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

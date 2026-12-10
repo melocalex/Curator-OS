@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot a branching path across alien skies and battle biomechanical sea beasts in Taito's SNES-exclusive Darius shoot-'em-up.",
+  "hook_pt": "Escolha sua rota por céus alienígenas e enfrente monstros biomecânicos marinhos neste shoot-'em-up da série Darius exclusivo do SNES.",
+  "id": "snes_super_nova",
+  "player_en": "Shmup fans enjoy experimenting with different weapon loadouts and branching paths, though many note the noticeable sprite flicker and slowdown.",
+  "player_pt": "Fãs de jogos de nave curtem testar rotas ramificadas e arsenais variados, apesar da lentidão e do flicker em trechos intensos.",
+  "pub": "Taito",
+  "reception_en": "Received as a solid if uneven home entry in the Darius saga, admired for its signature aquatic bosses and branching zones despite technical compromises compared to arcades.",
+  "reception_pt": "Recebido como um capítulo caseiro competente porém irregular de Darius, admirado pelos chefes aquáticos e rotas variadas apesar das limitações técnicas.",
+  "sources": "Libretro DB · Wikipedia (Darius Force)",
+  "story_en": "Released in Japan as Darius Force and localized in North America as Super Nova in 1993, Taito built this horizontal shooter specifically for the Super Nintendo rather than porting an arcade cabinet. Players choose among three Silver Hawk ships with distinct weapon traits and pick branching planet routes between stages. Towering mechanical fish and crustaceans anchor the action at the end of every zone.",
+  "story_pt": "Lançado no Japão como Darius Force e rebatizado como Super Nova na América do Norte em 1993, o jogo foi criado pela Taito direto para o SNES em vez de ser uma conversão de fliperama. O jogador escolhe entre três naves Silver Hawk com armamentos distintos e decide caminhos ramificados entre estágios. Chefes metálicos inspirados em peixes e crustáceos encerram cada setor.",
+  "trivia_en": "It shares its North American title with an unrelated 1980 TRS-80 Asteroids clone, though Taito's SNES game is firmly part of the Darius franchise.",
+  "trivia_pt": "Embora divida o nome americano com um jogo de 1980 do TRS-80, este título do SNES pertence à clássica franquia Darius.",
+  "x_to_y": [
+    {
+      "game": "Darius Twin",
+      "reason_en": "Taito's earlier SNES-original Darius shooter featuring two-player co-op action.",
+      "reason_pt": "O título anterior da série Darius criado para o SNES, com foco em ação cooperativa para dois jogadores.",
+      "type": "series"
+    },
+    {
+      "game": "Super R-Type",
+      "reason_en": "Another early 16-bit horizontal sci-fi shmup packed with giant biomechanical bosses.",
+      "reason_pt": "Outro clássico shoot-'em-up horizontal do SNES com chefes biomecânicos enormes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Nova",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

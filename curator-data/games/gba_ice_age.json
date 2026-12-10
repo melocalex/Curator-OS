@@ -1,0 +1,36 @@
+{
+  "dev": "Artificial Mind & Movement",
+  "genre": "Platform",
+  "hook_en": "Team up with Manny, Sid, and Diego to return a lost baby across icy prehistoric hazards!",
+  "hook_pt": "Junte-se a Manny, Sid e Diego para devolver um bebê perdido em meio a perigos da Era Glacial!",
+  "id": "gba_ice_age",
+  "player_en": "Platformer fans recall its charming cartoon sprites and alternating mammoth-and-sloth stages, despite modest length.",
+  "player_pt": "Fãs de plataforma lembram dos sprites carismáticos e da alternância entre fases do mamute e da preguiça, apesar da duração curta.",
+  "pub": "Ubisoft",
+  "reception_en": "Received mixed reviews at launch—often noted as approachable for younger players, if fairly brief and repetitive.",
+  "reception_pt": "Teve recepção mista no lançamento, sendo elogiado pela acessibilidade para o público jovem, embora considerado curto e repetitivo.",
+  "sources": "Libretro DB · Wikipedia (Ice Age (franchise)) · Wikipedia PT",
+  "story_en": "Developed by Artificial Mind & Movement and published by Ubisoft in 2002 alongside Blue Sky Studios' hit animated film, Ice Age brings Manny, Sid, and Scrat to the Game Boy Advance. Players guide the oddball herd across snowy cliffs, geysers, and glacial caves while collecting nuts and escorting the human baby to safety.",
+  "story_pt": "Desenvolvido pela Artificial Mind & Movement e publicado pela Ubisoft em 2002 junto com a estreia da animação da Blue Sky Studios, Ice Age leva Manny, Sid e Scrat ao Game Boy Advance. O jogador conduz o grupo improvável por penhascos nevados, gêiseres e cavernas de gelo enquanto coleta nozes e protege o bebê humano.",
+  "trivia_en": "Developer Artificial Mind & Movement (A2M) later rebranded as Behaviour Interactive, the studio behind Dead by Daylight.",
+  "trivia_pt": "A desenvolvedora Artificial Mind & Movement (A2M) mais tarde mudou de nome para Behaviour Interactive, o estúdio responsável por Dead by Daylight.",
+  "x_to_y": [
+    {
+      "game": "Ice Age 2: The Meltdown (GBA)",
+      "reason_en": "Direct GBA sequel starring Scrat in an expanded prehistoric platforming adventure.",
+      "reason_pt": "Sequência direta no GBA estrelada por Scrat em uma aventura pré-histórica ampliada.",
+      "type": "series"
+    },
+    {
+      "game": "Monsters, Inc. (GBA)",
+      "reason_en": "Another early-2000s animated movie tie-in built as a colorful side-scrolling GBA platformer.",
+      "reason_pt": "Outra adaptação animada do início dos anos 2000 construída como plataforma lateral colorida no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Ice Age",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

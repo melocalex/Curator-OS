@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Simulation",
+  "hook_en": "Pilot World War I biplanes through Mode 7 skies in this aerial combat sequel to Cinemaware's classic.",
+  "hook_pt": "Pilote biplanos da Primeira Guerra nos céus em Mode 7 nesta sequência de combate aéreo do clássico da Cinemaware.",
+  "id": "snes_wings_2_aces_high",
+  "player_en": "Retro pilots enjoy its mix of 3D dogfighting, bombing runs, and strafing missions, even if the Mode 7 depth perception takes practice.",
+  "player_pt": "Pilotos retrô curtem a mistura de combates aéreos 3D, bombardeios e ataques rasantes, mesmo que a noção de profundidade em Mode 7 exija prática.",
+  "pub": "Namco",
+  "reception_en": "Critics appreciated the variety across three mission styles and WWI atmosphere, though controls and pacing drew mixed comparisons to the Amiga original.",
+  "reception_pt": "Críticos elogiaram a variedade entre três estilos de missão e o clima da Primeira Guerra, embora os controles e o ritmo tenham rendido comparações mistas com o Wings de Amiga.",
+  "sources": "Libretro DB · Wikipedia (Sky Mission)",
+  "story_en": "Developed by Malibu Interactive—successor to Cinemaware—and published by Namco in 1992, this SNES combat flight game launched as Sky Mission in Japan and Blazing Skies in Europe. For North America, Namco branded it Wings 2: Aces High to connect it to Cinemaware's acclaimed 1990 Amiga hit Wings. Players fly Allied biplanes across 25 World War I missions split between first-person dogfights, side-view strafing, and top-down Mode 7 bombing runs.",
+  "story_pt": "Desenvolvido pela Malibu Interactive — sucessora da Cinemaware — e publicado pela Namco em 1992, este simulador aéreo de SNES saiu como Sky Mission no Japão e Blazing Skies na Europa. Na América do Norte, recebeu o título Wings 2: Aces High para se ligar ao famoso Wings de Amiga de 1990. O jogador pilota biplanos aliados em 25 missões da Primeira Guerra divididas entre duelos em primeira pessoa, ataques laterais e bombardeios vistos de cima com Mode 7.",
+  "trivia_en": "The game was released under three completely different titles worldwide: Sky Mission in Japan, Blazing Skies in Europe, and Wings 2: Aces High in North America.",
+  "trivia_pt": "O jogo teve três títulos distintos pelo mundo: Sky Mission no Japão, Blazing Skies na Europa e Wings 2: Aces High na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "Pilotwings",
+      "reason_en": "Showcases SNES Mode 7 flight physics with calmer precision challenges.",
+      "reason_pt": "Explora o Mode 7 aéreo do SNES com desafios de precisão mais calmos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Turn and Burn: No-Fly Zone",
+      "reason_en": "Offers faster modern jet dogfighting from a cockpit perspective on SNES.",
+      "reason_pt": "Traz combates aéreos modernos em alta velocidade vistos da cabine no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Wings 2 - Aces High",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

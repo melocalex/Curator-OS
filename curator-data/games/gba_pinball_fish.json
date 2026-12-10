@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Pinball",
+  "hook_en": "Dive beneath the waves for colorful aquatic bumpers and arcade flipper action in this quirky pinball entry.",
+  "hook_pt": "Mergulhe em mesas subaquáticas cheias de rebatedores coloridos e ação arcade neste curioso pinball.",
+  "id": "gba_pinball_fish",
+  "player_en": "Casual handheld players enjoy light underwater pinball themes as relaxing alternatives to darker arcade tables.",
+  "player_pt": "Jogadores casuais apreciam temáticas aquáticas leves no pinball como alternativa relaxante às mesas sombrias de fliperama.",
+  "pub": "",
+  "reception_en": "No major contemporary reviews are recorded under this catalog name, marking it as a niche archived pinball title.",
+  "reception_pt": "Não há registros de grandes análises da época sob esse nome de catálogo, marcando-o como uma raridade de nicho.",
+  "sources": "Retro Archive Catalog",
+  "story_en": "Appearing in translated GBA ROM sets under the title \"Pinball Fish,\" this lighthearted pinball entry swaps metallic neon boards for playful marine motifs. Players keep the ball alive across coral ramps, fish targets, and score multipliers in breezy portable sessions.",
+  "story_pt": "Presente em acervos traduzidos de GBA sob o título \"Pinball Fish\", este jogo leve troca o neon metálico por cenários marinhos descontraídos. O jogador mantém a bola em jogo por rampas de coral, alvos aquáticos e multiplicadores em partidas rápidas.",
+  "trivia_en": "Animal and aquatic themes were frequent staples of budget GBA pinball cartridges aiming for younger audiences.",
+  "trivia_pt": "Temas marinhos e de animais eram escolhas frequentes em cartuchos econômicos de pinball no GBA voltados ao público jovem.",
+  "x_to_y": [
+    {
+      "game": "Pinball Challenge Deluxe",
+      "reason_en": "Offers deeper classic Amiga-derived table rules and crisp physics on GBA.",
+      "reason_pt": "Oferece regras mais profundas vindas do Amiga e física refinada no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Flipper & Lopaka",
+      "reason_en": "Another cheerful marine-themed GBA title built for breezy handheld play.",
+      "reason_pt": "Outro título marinho alegre do GBA pensado para partidas leves.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Pinball fish",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

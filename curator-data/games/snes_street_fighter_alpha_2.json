@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Fighting",
+  "hook_en": "Pull off Custom Combos on a 16-bit miracle port that squeezed Capcom's late-era arcade fighter onto an SNES cartridge.",
+  "hook_pt": "Execute Custom Combos em um port milagroso de 16 bits que comprimiu um arcade tardio da Capcom em um cartucho de SNES.",
+  "id": "snes_street_fighter_alpha_2",
+  "player_en": "Fighting-game historians marvel at the S-DD1 chip engineering behind this 1996 port, even while noting the brief audio pauses before matches start.",
+  "player_pt": "Historiadores de jogos de luta admiram a engenharia do chip S-DD1 neste port de 1996, mesmo apontando as pequenas pausas antes das lutas para descomprimir o áudio.",
+  "pub": "Capcom",
+  "reception_en": "Praised in 1996 as an astonishing technical feat for 16-bit hardware, delivering Alpha 2's full 18-character roster and Custom Combo system despite trimmed animation frames and pre-round loading pauses.",
+  "reception_pt": "Elogiado em 1996 como um feito técnico impressionante para 16 bits, entregando todo o elenco de 18 lutadores e o sistema de Custom Combo, apesar de menos quadros de animação e pausas antes dos rounds.",
+  "sources": "Libretro DB · Wikipedia (Street Fighter Alpha 2)",
+  "story_en": "Released by Capcom in late 1996—well into the 32-bit PlayStation and Saturn era—Street Fighter Alpha 2 pushed the Super Nintendo to its breaking point. Using the custom S-DD1 data-decompression chip inside the cartridge, Capcom preserved all 18 fighters, Alpha Counters, and Custom Combos from the CPS-2 arcade hit. Its stylized anime art direction and prequel storylines chronicled young Ryu, Chun-Li, Akuma, and Sakura in their early battles.",
+  "story_pt": "Lançado pela Capcom no fim de 1996 — já na era de 32 bits de PlayStation e Saturn — Street Fighter Alpha 2 levou o Super Nintendo ao limite absoluto. Com o chip especial S-DD1 de descompressão dentro do cartucho, a Capcom preservou todos os 18 lutadores, Alpha Counters e Custom Combos do sucesso de arcade CPS-2. A direção de arte em estilo anime acompanha versões mais jovens de Ryu, Chun-Li, Akuma e a estreia de Sakura.",
+  "trivia_en": "Because the compressed voice samples took a moment to decompress before battle, the SNES cartridge briefly pauses right after 'Fight!' echoes—making it one of the only cartridge games with brief loading delays.",
+  "trivia_pt": "Como as vozes precisavam ser descomprimidas antes do combate, o cartucho do SNES dá uma breve pausa logo antes da luta começar — um dos raros jogos em cartucho com pequeno carregamento.",
+  "x_to_y": [
+    {
+      "game": "Street Fighter II Turbo",
+      "reason_en": "Faster, zero-load-time 16-bit Street Fighter action tuned purely for SNES speed.",
+      "reason_pt": "Ação de Street Fighter em 16 bits ainda mais ágil e sem pausas de carregamento no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Super Street Fighter II",
+      "reason_en": "An earlier 16-bit Capcom showcase featuring 16 World Warriors and crisp SNES performance.",
+      "reason_pt": "Um marco anterior da Capcom nos 16 bits com 16 guerreiros e desempenho nítido no SNES.",
+      "type": "series"
+    }
+  ],
+  "year": "1996",
+  "title": "Street Fighter Alpha 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

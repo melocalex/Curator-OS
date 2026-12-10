@@ -1,0 +1,36 @@
+{
+  "dev": "Novotrade",
+  "genre": "Action",
+  "hook_en": "Dive into haunting ocean depths, sing with sonar to unlock mysteries, and rescue your pod in Sega's surreal underwater odyssey.",
+  "hook_pt": "Mergulhe em mares misteriosos, use o sonar para desvendar segredos e resgate seu bando nessa odisseia subaquática da Sega.",
+  "id": "SMS_ecco_the_dolphin",
+  "player_en": "Players praise how faithfully the 8-bit port captures the serene yet eerie atmosphere, though its labyrinthine caves and oxygen timers remain notoriously tough.",
+  "player_pt": "Jogadores elogiam como os 8-bits capturam a atmosfera poética e misteriosa, embora os labirintos e a falta de oxigênio continuem bem difíceis.",
+  "pub": "Sega",
+  "reception_en": "Admired by critics for bringing Ed Annunziata's visionary 16-bit aquatic adventure to Master System with graceful animation and moody audio.",
+  "reception_pt": "Admirado pela crítica por trazer a aventura visionária de Ed Annunziata ao Master System com ótima animação e trilha envolvente.",
+  "sources": "Libretro DB · Wikipedia (Ecco the Dolphin (video game)) · Wikipedia PT",
+  "story_en": "Created by Ed Annunziata and Novotrade International for Mega Drive in 1992, Ecco the Dolphin swam onto the Master System the following year. After a bizarre vortex snatches every creature from his home bay, young dolphin Ecco uses echolocation to communicate with whales, navigate sunken ruins, and uncover an alien threat beneath the waves.",
+  "story_pt": "Criado por Ed Annunziata e pela Novotrade International em 1992, Ecco the Dolphin chegou ao Master System no ano seguinte. Após uma tromba-d'água misteriosa levar seu bando, o jovem golfinho usa o sonar para conversar com baleias, explorar ruínas submersas e enfrentar uma ameaça alienígena nas profundezas.",
+  "trivia_en": "Composer Spencer Nilsen and designer Ed Annunziata drew inspiration from New Age music and researcher John C. Lilly's studies on dolphin communication!",
+  "trivia_pt": "A criação do jogo foi inspirada por música New Age e pelos estudos reais do cientista John C. Lilly sobre comunicação entre golfinhos!",
+  "x_to_y": [
+    {
+      "game": "Ecco: The Tides of Time (SMS/GG)",
+      "reason_en": "Continues Ecco's surreal aquatic saga with time-traveling oceans and new shapeshifting powers.",
+      "reason_pt": "Continua a saga aquática surreal de Ecco com viagens no tempo e novas transformações.",
+      "type": "series"
+    },
+    {
+      "game": "Wonder Boy III: The Dragon's Trap (SMS)",
+      "reason_en": "Offers similarly atmospheric, exploration-driven Master System adventure across interconnected worlds.",
+      "reason_pt": "Oferece exploração envolvente e atmosfera marcante em mundos interconectados no Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Ecco the Dolphin",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

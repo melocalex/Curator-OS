@@ -1,0 +1,42 @@
+{
+  "dev": "Core Design",
+  "genre": "Action-Adventure / Platform",
+  "hook_en": "Scale New York rooftops and ancient vaults as Lara Croft hunts down an occult blade in 8-bit style.",
+  "hook_pt": "Escale telhados de Nova York e tumbas antigas com Lara Croft em busca de uma lâmina oculta em 8 bits.",
+  "id": "gb_tomb_raider_curse_of_the_sword",
+  "player_en": "Retro fans marvel at Lara's fluid Prince of Persia-style ledge animation, even if deliberate movement and pixel-perfect leaps demand patience.",
+  "player_pt": "Fãs retrô admiram a animação fluida de Lara ao escalar beiradas no estilo Prince of Persia, mesmo exigindo saltos milimétricos e paciência.",
+  "pub": "Activision",
+  "reception_en": "Praised on Game Boy Color as a strong improvement over the first handheld Tomb Raider, boasting gorgeous pixel backdrops and authentic exploration tension.",
+  "reception_pt": "Elogiado no Game Boy Color como uma evolução sólida sobre o primeiro Tomb Raider portátil, com belos cenários em pixel art e clima autêntico de exploração.",
+  "sources": "Wikipedia (Tomb Raider: Curse of the Sword)",
+  "story_en": "Developed by series creator Core Design and published by Activision under license from Eidos in 2001, Tomb Raider: Curse of the Sword follows the 2000 GBC hit. After Lara Croft is cut by a cursed blade at a New York museum, she races through subways, ships, and temples to stop a cult before her soul is claimed.",
+  "story_pt": "Desenvolvido pela criadora da série, Core Design, e publicado pela Activision em 2001, Tomb Raider: Curse of the Sword dá sequência ao título de 2000 no GBC. Após Lara Croft ser ferida por uma lâmina amaldiçoada em um museu de Nova York, ela atravessa metrôs, navios e templos para deter um culto.",
+  "trivia_en": "It marked the final Tomb Raider release for the Game Boy Color before Lara moved to the Game Boy Advance with The Prophecy.",
+  "trivia_pt": "Foi o último título de Tomb Raider lançado para o Game Boy Color antes de Lara estrear no Game Boy Advance com The Prophecy.",
+  "x_to_y": [
+    {
+      "game": "Tomb Raider (Game Boy Color, 2000)",
+      "reason_en": "The 2000 handheld debut that introduced 2D rotoscoped-style Lara Croft.",
+      "reason_pt": "A estreia portátil de 2000 com Lara Croft em 2D altamente animado.",
+      "type": "series"
+    },
+    {
+      "game": "Tomb Raider: The Prophecy (GBA)",
+      "reason_en": "The next handheld Tomb Raider adventure, shifting to isometric GBA action.",
+      "reason_pt": "A aventura portátil seguinte da franquia, com visão isométrica no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Prince of Persia (Game Boy Color)",
+      "reason_en": "Shares the same deliberate, animation-driven acrobatic platforming DNA.",
+      "reason_pt": "Compartilha o mesmo DNA de plataforma acrobática guiada por animação precisa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Tomb Raider - Curse of the Sword",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

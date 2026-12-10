@@ -1,0 +1,36 @@
+{
+  "dev": "Virgin Interactive",
+  "genre": "Platformer",
+  "hook_en": "Lush, hand-drawn animation brings Disney's wooden puppet to life across Stromboli's theater, Pleasure Island, and Monstro's belly.",
+  "hook_pt": "Animação caprichada feita à mão dá vida ao boneco de madeira da Disney entre o teatro de Stromboli, a Ilha dos Prazeres e a baleia Monstro.",
+  "id": "snes_pinocchio",
+  "player_en": "Players admire the gorgeous cel-like sprites and variety of mini-stages, even if the puzzle-platforming feels brief and occasionally trial-and-error.",
+  "player_pt": "Jogadores admiram os sprites dignos de desenho animado e a variedade de cenas, embora a aventura seja curta e exija tentativa e erro em alguns trechos.",
+  "pub": "Disney Interactive",
+  "reception_en": "Critics praised its faithful 1940 film artwork and fluid animation, while noting its modest length and uneven puzzle pacing.",
+  "reception_pt": "A crítica elogiou a fidelidade artística ao clássico de 1940 e a fluidez da animação, apontando apenas a duração curta e ritmo irregular nos enigmas.",
+  "sources": "Libretro DB · Wikipedia (Pinocchio (video game))",
+  "story_en": "Developed by Virgin Interactive and published by Disney Interactive in 1996 (with Capcom handling Japan), Pinocchio translates the beloved 1940 animated feature into a puzzle-platform adventure. Players alternate between Pinocchio and Jiminy Cricket, leaping through puppet stages, fleeing Pleasure Island, and escaping Monstro the whale.",
+  "story_pt": "Desenvolvido pela Virgin Interactive e publicado pela Disney Interactive em 1996 (com a Capcom no Japão), Pinocchio adapta o clássico animado de 1940 em uma aventura de plataforma e enigmas. O jogador alterna entre Pinóquio e o Grilo Falante ao escapar do circo de Stromboli, da Ilha dos Prazeres e da barriga da baleia Monstro.",
+  "trivia_en": "A Sega 32X version was in development alongside the 16-bit ports, though it was ultimately canceled before hitting store shelves.",
+  "trivia_pt": "Uma versão para o Sega 32X chegou a ser planejada junto das edições de 16-bit, mas acabou cancelada antes do lançamento.",
+  "x_to_y": [
+    {
+      "game": "Disney's Aladdin",
+      "reason_en": "If you want more hand-crafted 16-bit Disney animation with brisker arcade-style pacing.",
+      "reason_pt": "Se você quer mais animação artesanal da Disney em 16-bit com ritmo arcade mais ágil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lion King",
+      "reason_en": "Another Virgin Interactive Disney classic famous for gorgeous sprites and tough platform challenges.",
+      "reason_pt": "Outro clássico da Disney pela Virgin Interactive famoso pelos sprites belíssimos e desafio exigente.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Pinocchio",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Alpha Denshi (ADK)",
+  "genre": "Fighting",
+  "hook_en": "Pit historical legends like Rasputin and Hanzo against each other in Neo Geo's zany time-travel brawler.",
+  "hook_pt": "Coloque figuras históricas como Rasputin e Hanzo frente a frente neste carismático jogo de luta do Neo Geo.",
+  "id": "snes_world_heroes",
+  "player_en": "Fighting fans have a soft spot for its absurd roster and Death Match hazard arenas, even if the SNES port trims sprite size and voice samples.",
+  "player_pt": "Fãs de luta têm carinho pelo elenco excêntrico e pelas arenas Death Match com armadilhas, mesmo que o port de SNES reduza sprites e falas.",
+  "pub": "Sunsoft",
+  "reception_en": "Well received on SNES as an energetic alternative to Street Fighter II, with Death Match traps praised despite scaled-down Neo Geo graphics.",
+  "reception_pt": "Bem recebido no SNES como alternativa energética a Street Fighter II, com elogios ao modo Death Match apesar da redução gráfica em relação ao Neo Geo.",
+  "sources": "Libretro DB · Wikipedia (World Heroes (video game))",
+  "story_en": "Created by Alpha Denshi (ADK) for SNK's Neo Geo in 1992, World Heroes rode the 1990s fighting boom with a playful time-travel premise. Dr. Brown brings eight warriors from across history—including Hattori Hanzo, Rasputin, Jeanne d'Arc, and Hulk Hogan-inspired Muscle Power—to battle an alien invader. Sunsoft ported the arcade hit to the SNES in 1993, preserving both standard tournaments and the hazardous Death Match mode with electrified ropes and landmines.",
+  "story_pt": "Criado pela Alpha Denshi (ADK) para o Neo Geo da SNK em 1992, World Heroes surfou na onda dos jogos de luta dos anos 90 com uma premissa divertida de viagem no tempo. O Dr. Brown reúne oito guerreiros históricos — como Hattori Hanzo, Rasputin, Joana d'Arc e Muscle Power — para enfrentar uma ameaça alienígena. A Sunsoft portou o arcade para o SNES em 1993, mantendo os torneios e o modo Death Match com cordas eletrificadas e minas.",
+  "trivia_en": "World Heroes used a pressure-sensitive two-attack-button layout in arcades—holding a button longer threw a stronger punch or kick—which Sunsoft adapted to the SNES six-button pad.",
+  "trivia_pt": "Nos arcades, World Heroes usava botões sensíveis ao tempo de pressão para golpes fracos e fortes, recurso adaptado pela Sunsoft para o controle de seis botões do SNES.",
+  "x_to_y": [
+    {
+      "game": "World Heroes 2",
+      "reason_en": "Expands the roster to 14 historical fighters with tighter mechanics on SNES.",
+      "reason_pt": "Amplia o elenco para 14 lutadores históricos com mecânicas refinadas no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Fatal Fury",
+      "reason_en": "Fellow early-90s SNK Neo Geo arcade fighter brought over to the 16-bit Nintendo.",
+      "reason_pt": "Outro clássico inicial de luta da SNK no Neo Geo convertido para o console de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "World Heroes",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

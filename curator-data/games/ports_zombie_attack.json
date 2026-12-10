@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Hold off creeping hordes of the undead in a compact homebrew action port made for quick handheld survival runs.",
+  "hook_pt": "Contenha hordas rastejantes de mortos-vivos em um porte homebrew compacto feito para partidas rápidas de sobrevivência.",
+  "id": "ports_zombie_attack",
+  "player_en": "Retro handheld players dip into it for quick, uncomplicated zombie-blasting runs between longer console campaigns.",
+  "player_pt": "Jogadores de portáteis retrô recorrem a ele para rodadas rápidas e descomplicadas contra zumbis entre campanhas maiores de console.",
+  "pub": "Homebrew Port",
+  "reception_en": "A straightforward community homebrew shooter valued for lightweight portability inside open-source handheld software bundles.",
+  "reception_pt": "Um jogo de tiro homebrew direto, valorizado pela portabilidade leve dentro de pacotes de software para portáteis de código aberto.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "Zombie Attack circulates within retro handheld port libraries as a lean, arcade-style undead survival game. Compiled for native portable play without emulation overhead, it delivers quick bursts of monster-clearing action.",
+  "story_pt": "Zombie Attack circula em bibliotecas de portes para portáteis retrô como um jogo enxuto de sobrevivência contra mortos-vivos em estilo arcade. Compilado para rodar nativamente sem peso de emulação, entrega doses rápidas de ação contra hordas de monstros.",
+  "trivia_en": "Zombie-themed micro-games have been a staple \"hello world\" challenge for indie SDL and homebrew developers since the early 2000s.",
+  "trivia_pt": "Minijogos com temática zumbi são um desafio clássico de aprendizado para desenvolvedores indie em SDL e homebrew desde o início dos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "SDL Zombies",
+      "reason_en": "Fellow compact homebrew undead survival game built for retro Linux handhelds.",
+      "reason_pt": "Outro jogo homebrew compacto de sobrevivência zumbi feito para portáteis Linux retrô.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dead Mobsters",
+      "reason_en": "Quick-fire portable homebrew shooter trading zombies for crime syndicates.",
+      "reason_pt": "Tiroteio portátil homebrew ágil que troca zumbis por sindicatos do crime.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Zombie Attack",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

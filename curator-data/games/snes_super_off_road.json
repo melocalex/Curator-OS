@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Racing",
+  "hook_en": "Drift dusty hairpin turns, fire nitro boosts, and upgrade your truck between heats in this punchy top-down arcade racer.",
+  "hook_pt": "Derrape em curvas fechadas de terra, acione o nitro e melhore sua caminhonete entre as baterias neste arcade frenético de visão aérea.",
+  "id": "snes_super_off_road",
+  "player_en": "Multiplayer groups still love bumping rivals off ramps and squeezing every drop of nitro on the final straightaway.",
+  "player_pt": "Grupos de amigos ainda adoram empurrar rivais nas rampas e economizar cada carga de nitro para a reta final.",
+  "pub": "Tradewest",
+  "reception_en": "Well liked as a faithful, energetic 16-bit home port of Leland's arcade hit, delivering crisp controls and addictive upgrade loops.",
+  "reception_pt": "Bem recebido como uma conversão fiel e enérgica do sucesso de fliperama da Leland, com controles precisos e sistema viciante de melhorias.",
+  "sources": "Libretro DB · Wikipedia (Super Off Road)",
+  "story_en": "Based on Leland Corporation's 1989 arcade hit endorsed by off-road champion Ivan 'Ironman' Stewart, the SNES version was developed by Software Creations and published by Tradewest. Four trucks battle across single-screen mud tracks packed with jumps, water hazards, and nitro pickups. Prize money earned each race goes straight into better tires, shocks, top speed, and extra boosts.",
+  "story_pt": "Baseado no sucesso de fliperama de 1989 da Leland Corporation estrelado pelo piloto Ivan 'Ironman' Stewart, o porte de SNES foi desenvolvido pela Software Creations e publicado pela Tradewest. Quatro caminhonetes disputam circuitos fechados de lama cheios de rampas, poças e cargas de nitro. A premiação de cada prova financia pneus, suspensão, velocidade e mais turbos.",
+  "trivia_en": "Software Creations composer Tim Follin and his team were renowned on the SNES for squeezing crisp percussion and arcade energy out of the SPC700 sound chip.",
+  "trivia_pt": "A britânica Software Creations era famosa no SNES pela qualidade sonora e energética de suas trilhas, muito elogiadas mesmo em conversões de fliperama.",
+  "x_to_y": [
+    {
+      "game": "Super Off Road - The Baja",
+      "reason_en": "Its behind-the-truck SNES sequel shifting from arena circuits to point-to-point desert stages.",
+      "reason_pt": "A continuação no SNES que troca a câmera aérea pelas corridas de deserto em perspectiva traseira.",
+      "type": "series"
+    },
+    {
+      "game": "Micro Machines",
+      "reason_en": "Another fast, competitive top-down multiplayer racer where tight turns decide everything.",
+      "reason_pt": "Outro jogo competitivo de corrida com visão superior em que cada curva fechada faz diferença.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Off Road",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

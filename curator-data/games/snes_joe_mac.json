@@ -1,0 +1,43 @@
+{
+  "dev": "Data East",
+  "genre": "Platform",
+  "hook_en": "Grab a stone club, toss boomerangs, and rescue abducted cavewomen from rowdy dinosaurs in this colorful prehistoric co-op blast!",
+  "hook_pt": "Empunhe seu porrete, arremesse bumerangues e resgate mulheres das cavernas de dinossauros bagunceiros neste clássico cooperativo pré-histórico!",
+  "id": "snes_joe_mac",
+  "player_en": "Retro players love its goofy caveman humor, catchy Data East soundtrack, and accessible two-player co-op, even though the SNES port tweaks levels from the arcade original.",
+  "player_pt": "Jogadores retrô adoram o humor pré-histórico, a trilha empolgante da Data East e o modo cooperativo acessível, mesmo com o port de SNES alterando fases do arcade original.",
+  "pub": "Data East",
+  "reception_en": "Joe & Mac earned warm reviews on the Super Nintendo for translating Data East's vibrant arcade hit with bright visuals, fun boss fights, and energetic co-op action.",
+  "reception_pt": "Joe & Mac recebeu críticas positivas no Super Nintendo por adaptar o vibrante sucesso de arcade da Data East com visual colorido, chefes divertidos e ação cooperativa animada.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (Joe & Mac) · Wikipedia PT",
+  "story_en": "Originally unleashed in arcades by Data East in 1991 and ported to the SNES shortly after, Joe & Mac (known as Caveman Ninja in some regions) stars two green- and blue-haired cave dwellers battling rival Neanderthals and giant dinosaurs. Beyond standard clubs and boomerangs, the SNES version added an overworld map and extra platforming stages.",
+  "story_pt": "Lançado originalmente nos arcades pela Data East em 1991 e portado logo depois para o SNES, Joe & Mac (chamado de Caveman Ninja em algumas regiões) coloca dois homens das cavernas de cabelo verde e azul contra rivais neandertais e dinossauros gigantes. Além de porretes e bumerangues, a versão de SNES adicionou um mapa de mundo e fases extras.",
+  "trivia_en": "In Brazil, the game gained extra fame decades later when Tectoy brought Joe & Mac to the Zeebo digital platform alongside its classic console legacy.",
+  "trivia_pt": "No Brasil, o jogo ganhou uma curiosa segunda vida anos depois ao ser lançado também pela Tectoy para o console Zeebo, além de seu legado nos 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Joe & Mac 2 - Lost in the Tropics",
+      "reason_en": "The direct SNES sequel expanding the formula with village life, shops, and even marriage.",
+      "reason_pt": "A sequência direta no SNES que expande a fórmula com vila, lojas e até casamento.",
+      "type": "series"
+    },
+    {
+      "game": "Congo's Caper",
+      "reason_en": "Data East's spiritual follow-up on the SNES starring a half-human, half-monkey hero.",
+      "reason_pt": "Sucessor espiritual da Data East no SNES estrelado por um herói meio humano, meio macaco.",
+      "type": "series"
+    },
+    {
+      "game": "Prehistorik Man",
+      "reason_en": "Another playful SNES Stone Age platformer starring a club-wielding hero.",
+      "reason_pt": "Outro jogo de plataforma divertido da Idade da Pedra no SNES com um herói armado de porrete.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Joe & Mac",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

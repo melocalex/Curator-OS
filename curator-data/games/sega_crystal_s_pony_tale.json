@@ -1,0 +1,36 @@
+{
+  "dev": "Artech Studios",
+  "genre": "Adventure",
+  "hook_en": "Help Crystal Pony rescue her kidnapped friends and outsmart a wicked witch in a gentle fairy-tale quest.",
+  "hook_pt": "Ajude a pônei Crystal a resgatar seus amigos e enganar uma bruxa malvada nesta aventura encantada.",
+  "id": "sega_crystal_s_pony_tale",
+  "player_en": "Players recognize it as a warm, low-stress kids' adventure with charming pastel pixel art and forgiving exploration.",
+  "player_pt": "Jogadores o reconhecem como uma aventura infantil acolhedora e tranquila, com pixel art em tons pastel e exploração gentil.",
+  "pub": "Sega",
+  "reception_en": "Viewed at release as a pleasant, intentionally easy entry aimed at very young players, though too simple for older Genesis fans.",
+  "reception_pt": "Visto no lançamento como um título agradável e propositalmente fácil para crianças pequenas, embora simples demais para o público mais velho do console.",
+  "sources": "Libretro DB · Wikipedia (Crystal's Pony Tale)",
+  "story_en": "Developed by Canadian studio Artech Studios and published by Sega in 1994, Crystal's Pony Tale was designed specifically to invite young girls onto the Sega Genesis. Players trot across peaceful meadows, solve light color-coded puzzles, and track down stolen ponies to restore Crystal's world.",
+  "story_pt": "Desenvolvido pelo estúdio canadense Artech Studios e publicado pela Sega em 1994, Crystal's Pony Tale foi criado para atrair meninas pequenas para o Mega Drive. Os jogadores galopam por campos tranquilos, resolvem enigmas leves de cores e resgatam pôneis roubados para restaurar a paz do reino.",
+  "trivia_en": "The cartridge features a bright purple shell option in some retail runs and includes a \"Pony Paint\" mode letting kids recolor their horse.",
+  "trivia_pt": "O jogo inclui um modo de pintura que permite às crianças personalizar as cores da pônei, reforçando o apelo lúdico e criativo.",
+  "x_to_y": [
+    {
+      "game": "Barbie: Super Model",
+      "reason_en": "Another 16-bit Sega cartridge explicitly tailored for young girls during the early 1990s.",
+      "reason_pt": "Outro cartucho de 16 bits da Sega voltado explicitamente para o público infantil feminino nos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ecco Jr.",
+      "reason_en": "Sega's gentle, combat-free kids' adventure set in the vibrant undersea world of Ecco.",
+      "reason_pt": "A aventura infantil tranquila e sem violência da Sega ambientada no mundo marinho de Ecco.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Crystal's Pony Tale",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

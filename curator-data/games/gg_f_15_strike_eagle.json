@@ -1,0 +1,36 @@
+{
+  "dev": "NMS Software",
+  "genre": "Simulation",
+  "hook_en": "Strap into a supersonic jet cockpit and fly tactical strike missions right from your pocket.",
+  "hook_pt": "Entre no cockpit de um caça supersônico e cumpra missões táticas de ataque aéreo direto do seu bolso.",
+  "id": "gg_f_15_strike_eagle",
+  "player_en": "Simulation buffs appreciate the sheer novelty of radar, flares, and air-to-ground targeting squeezed onto an 8-bit handheld, even if the wireframe-like visuals feel Spartan today.",
+  "player_pt": "Entusiastas de simulação valorizam a ousadia de colocar radar, contramedidas e mira ar-solo em um portátil 8-bit, mesmo que o visual simples pareça austero hoje em dia.",
+  "pub": "MicroProse",
+  "reception_en": "Noted by handheld critics as an earnest, surprisingly deep pocket flight sim for its era, though its dense instrumentation and modest frame rate demanded patience.",
+  "reception_pt": "Destacado pela crítica portátil da época como um simulador de bolso surpreendentemente profundo, embora os instrumentos densos e a taxa de quadros modesta exigissem paciência.",
+  "sources": "Libretro DB · Wikipedia (F-15 Strike Eagle (video game))",
+  "story_en": "MicroProse's landmark 1984 combat flight simulator F-15 Strike Eagle—co-designed by Sid Meier—reached the Game Gear in 1993 courtesy of British developer NMS Software. Players pilot an F-15E across hostile Middle Eastern theaters, balancing afterburners, fuel reserves, chaff, and Sidewinder missiles against enemy MiGs and SAM batteries. Remarkably, it preserves cockpit HUD readouts, radar sweeps, and tactical map views tailored for Sega's portable screen.",
+  "story_pt": "O clássico simulador de combate aéreo de 1984 da MicroProse — cocriado por Sid Meier — chegou ao Game Gear em 1993 pelas mãos do estúdio britânico NMS Software. O jogador pilota um F-15E em missões táticas gerenciando pós-combustão, combustível, flares e mísseis teleguiados contra caças MiG e baterias antiaéreas. Surpreendentemente, o cartucho preserva painel de instrumentos, radar e mapa tático adaptados à telinha da Sega.",
+  "trivia_en": "Sid Meier co-created the original F-15 Strike Eagle years before founding Firaxis or designing Civilization, helping establish MicroProse as the 1980s king of military sims.",
+  "trivia_pt": "Sid Meier cocriou o F-15 Strike Eagle original anos antes de projetar Civilization, ajudando a consolidar a MicroProse como referência em simuladores militares nos anos 80.",
+  "x_to_y": [
+    {
+      "game": "Space Harrier (Game Gear)",
+      "reason_en": "Trades realistic cockpit instrumentation for fast, surreal pseudo-3D arcade jetpack shooting.",
+      "reason_pt": "Troca os instrumentos realistas do cockpit por tiro arcade frenético e surreal em falsa perspectiva 3D.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-15 Strike Eagle II",
+      "reason_en": "MicroProse's expanded home-computer sequel with richer 3D terrain and campaign depth.",
+      "reason_pt": "A sequência expandida da MicroProse nos computadores com terreno 3D mais detalhado e campanhas maiores.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "F-15 Strike Eagle",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

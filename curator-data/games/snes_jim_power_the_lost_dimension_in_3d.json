@@ -1,0 +1,43 @@
+{
+  "dev": "Loriciel",
+  "genre": "Platform",
+  "hook_en": "Blast through alien worlds in a relentless European action-platformer famous for its wild parallax scrolling and pulse-pounding music!",
+  "hook_pt": "Atravesse mundos alienígenas neste intenso jogo europeu famoso pelo efeito parallax frenético e trilha sonora eletrizante!",
+  "id": "snes_jim_power_the_lost_dimension_in_3d",
+  "player_en": "Cult retro players rave about Chris Hülsbeck's soundtrack and intense challenge, while often warning newcomers that the reverse-scrolling backgrounds can induce motion sickness.",
+  "player_pt": "Jogadores cult adoram a trilha de Chris Hülsbeck e o desafio intenso, mas costumam avisar que os fundos com rolagem invertida podem causar tontura.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "Jim Power drew attention in 1993 for its dazzling multi-layered parallax visuals and packed-in 3D Pulfrich glasses, though critics noted unforgiving trial-and-error difficulty.",
+  "reception_pt": "Jim Power chamou atenção em 1993 pelos efeitos de parallax em múltiplas camadas e pelos óculos 3D incluídos na caixa, embora a crítica apontasse uma dificuldade implacável de tentativa e erro.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Originally created by French studio Loriciel for European home computers and adapted for the Super Nintendo in 1993 via Electro Brain, Jim Power: The Lost Dimension in 3D blends run-and-gun platforming with horizontal shoot-'em-up and top-down stages. Players guide special agent Jim Power against the alien Vaprak using weapon upgrades and smart bombs.",
+  "story_pt": "Criado pelo estúdio francês Loriciel originalmente para computadores europeus e adaptado para o SNES em 1993 pela Electro Brain, Jim Power: The Lost Dimension in 3D mistura plataforma run-and-gun com fases de nave e visão aérea. O jogador guia o agente Jim Power contra o alienígena Vaprak com tiros aprimoráveis e bombas especiais.",
+  "trivia_en": "The SNES box included a pair of Pulfrich 3D glasses designed to turn the constantly moving background layers into an optical depth illusion.",
+  "trivia_pt": "A caixa americana vinha com um par de óculos 3D do tipo Pulfrich para transformar a rolagem contínua do fundo em uma ilusão de profundidade óptica.",
+  "x_to_y": [
+    {
+      "game": "Super Turrican",
+      "reason_en": "Another European-born SNES run-and-gun action hit scored by legendary composer Chris Hülsbeck.",
+      "reason_pt": "Outro clássico de ação run-and-gun de raiz europeia no SNES com trilha sonora do lendário Chris Hülsbeck.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "Delivers intense 16-bit run-and-gun firepower and frantic boss battles.",
+      "reason_pt": "Entrega ação run-and-gun intensa dos 16 bits e batalhas frenéticas contra chefes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Plok",
+      "reason_en": "A tough European-developed SNES platformer celebrated for its standout soundtrack and quirky challenge.",
+      "reason_pt": "Outro desafiador jogo de plataforma europeu do SNES famoso pela trilha marcante e personalidade própria.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Jim Power - The Lost Dimension in 3D",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

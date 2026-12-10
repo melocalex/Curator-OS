@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom",
+  "genre": "Action",
+  "hook_en": "Blast eight new Robot Masters and duel mysterious rival Bass in the Blue Bomber's bold 16-bit leap on SNES.",
+  "hook_pt": "Enfrente oito novos Robot Masters e duele contra o misterioso rival Bass na estreia vibrante do Mega Man clássico em 16 bits.",
+  "id": "snes_mega_man_7",
+  "player_en": "Fans celebrate its expressive 16-bit sprites, hidden Beat/Proto Man secrets, and catchy shop upgrades, though the final Wily Capsule is notoriously brutal.",
+  "player_pt": "Fãs celebram os sprites expressivos em 16 bits, segredos como o escudo de Proto Man e a loja de itens, embora a última batalha contra Dr. Wily seja lendária pela dificuldade extrema.",
+  "pub": "Capcom",
+  "reception_en": "Received positively in 1995 for colorful chunky graphics and faithful action, though some critics felt its slower camera zoom lacked Mega Man X's blistering speed.",
+  "reception_pt": "Bem recebido em 1995 pelos gráficos coloridos e ação fiel à série, ainda que parte da crítica achasse seu ritmo menos veloz que o de Mega Man X.",
+  "sources": "Libretro DB · Wikipedia (Mega Man 7) · Wikipedia PT",
+  "story_en": "Released in 1995 exclusively for the SNES, Mega Man 7 brings the classic Blue Bomber into 16 bits six months after Dr. Wily's arrest. Wily's hidden robots break him free, introducing formidable anti-hero Bass and his cyber-wolf Treble alongside eight quirky Robot Masters like Shade Man and Freeze Man. Capcom added Auto's bolt shop, a split-tier boss select structure, and richly animated comic cutscenes.",
+  "story_pt": "Lançado exclusivamente para o SNES em 1995, Mega Man 7 leva a série clássica aos 16 bits seis meses após a prisão do Dr. Wily. Robôs reservas libertam o vilão, apresentando o rival Bass e seu lobo Treble ao lado de oito novos Robot Masters como Shade Man e Freeze Man. A Capcom adicionou a loja de parafusos do Auto, seleção de chefes dividida em duas etapas e cenas de corte cheias de personalidade.",
+  "trivia_en": "Mega Man 7 features a secret two-player Versus fighting mode unlocked via password, pitting Mega Man directly against Bass in a Street Fighter-style arena duel.",
+  "trivia_pt": "Mega Man 7 esconde um modo secreto de luta para dois jogadores via password, colocando Mega Man diretamente contra Bass em um duelo estilo Street Fighter.",
+  "x_to_y": [
+    {
+      "game": "Mega Man X",
+      "reason_en": "Capcom's faster-paced 16-bit spin-off on SNES with wall-jumping, dashes, and armor upgrades.",
+      "reason_pt": "O derivado mais veloz da Capcom no SNES com escalada em paredes, dash e armaduras secretas.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man & Bass",
+      "reason_en": "The Super Famicom follow-up reusing Mega Man 7's lush sprite art and making Bass fully playable.",
+      "reason_pt": "A sequência no Super Famicom que reutiliza o visual de Mega Man 7 e torna Bass jogável na campanha.",
+      "type": "series"
+    },
+    {
+      "game": "Demon's Crest",
+      "reason_en": "Another late-era Capcom SNES action-platformer bursting with secrets and expressive 16-bit boss battles.",
+      "reason_pt": "Outro clássico de ação da Capcom no SNES repleto de segredos e batalhas memoráveis contra chefes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mega Man 7",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

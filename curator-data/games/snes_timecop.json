@@ -1,0 +1,36 @@
+{
+  "dev": "Cryo Interactive",
+  "genre": "Action",
+  "hook_en": "Kick, shoot, and outsmart time-meddling mercenaries across eras as Max Walker in Cryo's atmospheric 1995 film adaptation.",
+  "hook_pt": "Chute, atire e enfrente mercenários através dos séculos como Max Walker na atmosférica adaptação do filme de 1995 pela Cryo.",
+  "id": "snes_timecop",
+  "player_en": "Retro fans recognize its moody digitized-sprite style reminiscent of Flashback, though clunky hit detection keeps it a niche relic.",
+  "player_pt": "Jogadores retrô reconhecem o estilo sombrio de sprites digitalizados que lembra Flashback, embora a detecção de golpes rígida o mantenha como peça de nicho.",
+  "pub": "JVC",
+  "reception_en": "Critically panned on release for sluggish movement, awkward combat pacing, and failing to capture the kinetic punch of the Jean-Claude Van Damme movie.",
+  "reception_pt": "Mal recebido pela crítica na época devido à movimentação travada, ritmo lento de combate e por não traduzir a energia do filme estrelado por Jean-Claude Van Damme.",
+  "sources": "Libretro DB · Wikipedia (Timecop (video game))",
+  "story_en": "Produced by French studio Cryo Interactive and published by JVC for the Super Nintendo in 1995, Timecop picks up after the events of the 1994 sci-fi action film. Using rotoscoped and digitized actor sprites, the game follows Time Enforcement Commission agent Max Walker across the 1920s, futuristic cities, and prehistoric swamps to stop rogue scientist Hans Kleindast. Despite its cinematic animations, the slow-paced action struggled to win over 16-bit players.",
+  "story_pt": "Produzido pelo estúdio francês Cryo Interactive e publicado pela JVC para Super Nintendo em 1995, Timecop dá sequência aos acontecimentos do filme de ação e ficção científica de 1994. Usando sprites rotoscopados e digitalizados de atores reais, o jogo acompanha o agente Max Walker pelos anos 1920, cidades futuristas e pântanos pré-históricos para deter o cientista Hans Kleindast. Apesar das animações realistas para a época, o ritmo travado dificultou a recepção entre o público dos 16 bits.",
+  "trivia_en": "Even though the game uses digitized actors for its character sprites, Jean-Claude Van Damme did not pose for Max Walker—a stand-in model was filmed instead.",
+  "trivia_pt": "Embora o jogo utilize atores digitalizados nos sprites dos personagens, Jean-Claude Van Damme não posou para Max Walker — um dublê foi filmado em seu lugar.",
+  "x_to_y": [
+    {
+      "game": "Flashback: The Quest for Identity",
+      "reason_en": "Delivers vastly smoother rotoscoped sci-fi platforming from the same French 90s wave.",
+      "reason_pt": "Entrega plataforma sci-fi rotoscopada muito mais fluida da mesma escola francesa dos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Time Trax",
+      "reason_en": "Another 1990s SNES time-cop action game chasing fugitives across history.",
+      "reason_pt": "Outro jogo de ação policial temporal dos anos 90 no SNES caçando fugitivos na história.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Timecop",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

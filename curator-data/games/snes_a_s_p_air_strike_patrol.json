@@ -1,0 +1,36 @@
+{
+  "dev": "Seta",
+  "genre": "Shooter",
+  "hook_en": "Fly low-altitude isometric bombing runs over desert warzones in this tactical SNES jet shooter.",
+  "hook_pt": "Execute bombardeios isométricos em baixa altitude por zonas desérticas neste shooter aéreo tático de SNES.",
+  "id": "snes_a_s_p_air_strike_patrol",
+  "player_en": "Fans praise its smart blend of Strike-style isometric combat, fuel management, and recon mission scoring.",
+  "player_pt": "Fãs elogiam a mistura inteligente de combate isométrico estilo Strike, controle de combustível e pontuação tática.",
+  "pub": "System 3 Software",
+  "reception_en": "Well-liked by action-simulation fans for adding genuine military mission planning and crisp isometric graphics to SNES shooting.",
+  "reception_pt": "Bem recebido por fãs de ação tática por unir planejamento de missões militares e ótimo visual isométrico no SNES.",
+  "sources": "Libretro DB · Wikipedia (A.S.P. Air Strike Patrol) · Wikipedia PT",
+  "story_en": "Developed by Japanese studio Opus and published by SETA in 1995 (and released in Europe by System 3 as Desert Fighter), A.S.P.: Air Strike Patrol puts you inside an A-10 Thunderbolt or F-15 Eagle. Drawing loosely on Gulf War operations, players execute isometric bombing runs against radar sites, convoys, and missile launchers while watching fuel and air superiority.",
+  "story_pt": "Desenvolvido pelo estúdio japonês Opus e publicado pela SETA em 1995 (e lançado na Europa pela System 3 como Desert Fighter), A.S.P.: Air Strike Patrol coloca você no cockpit de um A-10 Thunderbolt ou F-15 Eagle. Inspirado nas operações da Guerra do Golfo, exige bombardeios isométricos contra radares, comboios e lançadores móveis de mísseis cuidando do combustível.",
+  "trivia_en": "Unlike pure arcade shooters, missions grade your tactical efficiency with reconnaissance photos—rewarding precision strikes over reckless blasting.",
+  "trivia_pt": "Diferente de shooters puramente arcade, as missões avaliam sua eficiência tática com fotos de reconhecimento, premiando ataques cirúrgicos.",
+  "x_to_y": [
+    {
+      "game": "Desert Strike: Return to the Gulf",
+      "reason_en": "The isometric military-aircraft classic sharing A.S.P.'s tactical desert vibe.",
+      "reason_pt": "O clássico isométrico militar que compartilha o clima tático no deserto.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Strike Eagle",
+      "reason_en": "SNES jet combat blending arcade dogfights with mission targets.",
+      "reason_pt": "Combate aéreo de SNES que mistura dogfights arcade com objetivos militares.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "A.S.P. - Air Strike Patrol",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

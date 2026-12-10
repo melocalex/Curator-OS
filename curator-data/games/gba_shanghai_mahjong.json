@@ -1,0 +1,36 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Puzzle / Board",
+  "hook_en": "Match exposed bamboo, character, and wind tiles to dismantle intricate Mahjong towers on the go!",
+  "hook_pt": "Combine peças livres de bambu, caracteres e ventos para desmontar torres de Mahjong no portátil!",
+  "id": "gba_shanghai_mahjong",
+  "player_en": "Tabletop puzzle lovers appreciate its pure, distraction-free tile-matching focus and multiple board formations to master.",
+  "player_pt": "Amantes de jogos de tabuleiro apreciam o foco direto na combinação de peças sem distrações e a variedade de formações para vencer.",
+  "pub": "Sunsoft",
+  "reception_en": "Quietly appreciated by solitaire puzzle fans as a faithful pocket rendition of the enduring 1986 Shanghai ruleset.",
+  "reception_pt": "Apreciado discretamente por fãs de paciência e quebra-cabeças como uma edição portátil fiel às regras eternas do Shanghai de 1986.",
+  "sources": "Catalog Metadata / Retro Reference",
+  "story_en": "Listed in regional catalogs as \"Shanghai Mahjong,\" this entry reflects the Game Boy Advance Mahjong solitaire releases built on Brodie Lockard's 1986 Shanghai blueprint. Clearing pairs only from the outer left or right edges without locking yourself out turns every board into a calm yet deceptive test of foresight.",
+  "story_pt": "Listado em catálogos regionais como \"Shanghai Mahjong\", este registro reflete as edições de Mahjong solitário do Game Boy Advance baseadas no clássico Shanghai de 1986. Eliminar pares apenas pelas bordas livres sem trancar os movimentos restantes transforma cada tabuleiro em um teste tranquilo, porém enganoso, de planejamento.",
+  "trivia_en": "True Shanghai solitaire borrows the traditional 144-tile Chinese Mahjong set, even though its single-player pair-clearing rules were invented for computers.",
+  "trivia_pt": "O Shanghai solitário usa o conjunto tradicional de 144 peças do Mahjong chinês, embora suas regras solo de combinar pares tenham sido inventadas para os videogames.",
+  "x_to_y": [
+    {
+      "game": "Shanghai (GBA)",
+      "reason_en": "The primary catalog entry for Sunsoft's GBA Mahjong solitaire adaptation.",
+      "reason_pt": "A entrada principal de catálogo para a adaptação de Mahjong solitário da Sunsoft no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Mahjong (Game Boy / GBA)",
+      "reason_en": "Offers traditional four-player Japanese riichi Mahjong rules alongside classic tile presentation.",
+      "reason_pt": "Oferece as regras tradicionais japonesas de Mahjong para quatro jogadores com visual clássico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Shanghai Mahjong",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

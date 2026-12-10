@@ -1,0 +1,37 @@
+{
+  "dev": "Jorudan",
+  "genre": "Shoot'em Up / Action",
+  "hook_en": "Pilot a customizable starfighter through waves of alien fleets in Jorudan's intense vertical shooter with upgradeable weapons.",
+  "hook_pt": "Pilote uma nave espacial personalizável contra frotas alienígenas neste intenso shooter vertical da Jorudan com armas evolutivas.",
+  "id": "snes_imperium",
+  "player_en": "Shmup fans admire its hefty arsenal of sub-weapons, crisp boss designs, and surprisingly forgiving experience-based weapon leveling system.",
+  "player_pt": "Fãs de jogos de navinha elogiam o arsenal variado de armas secundárias, os chefes imponentes e o sistema acessível de evolução por experiência.",
+  "pub": "Vic Tokai",
+  "reception_en": "Contemporary reviews considered Imperium a solid, workmanlike vertical shoot-'em-up that offered satisfying weapon progression even if it lacked the flash of Space Megaforce.",
+  "reception_pt": "As análises da época viram Imperium como um shooter vertical competente e sólido, com boa progressão de armas, embora menos vistoso que Space Megaforce.",
+  "release_date": "1992",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Jorudan and published by Vic Tokai in 1992 (known in Japan as Kidou Soukou Dion), Imperium puts players in the cockpit of a lone starfighter defending Earth from an alien armada. What sets it apart from many early SNES shmups is its mix-and-match loadout system, letting players pair a primary cannon with selectable secondary weapons that level up as you collect crystals. Though often overshadowed by Compile's shooters, it delivers steady, old-school arcade intensity.",
+  "story_pt": "Desenvolvido pela Jorudan e publicado pela Vic Tokai em 1992 (chamado de Kidou Soukou Dion no Japão), Imperium coloca você no comando de um caça estelar defendendo a Terra de uma armada alienígena. Seu diferencial entre os primeiros shooters do SNES está na combinação livre entre tiro principal e armas secundárias que sobem de nível ao coletar cristais. Embora ofuscado por concorrentes da Compile, entrega ação arcade consistente e desafiadora.",
+  "trivia_en": "In Japan, the game launched as Kidou Soukou Dion (\"Mobile Armor Dion\"), featuring anime-styled box art that was swapped for a metallic sci-fi illustration in the West.",
+  "trivia_pt": "No Japão saiu como Kidou Soukou Dion com capa em estilo anime, substituída no Ocidente por uma ilustração metálica de ficção científica.",
+  "x_to_y": [
+    {
+      "game": "Space Megaforce",
+      "reason_en": "Stands as the SNES pinnacle of vertical shoot-'em-ups with blazing speed and power-ups.",
+      "reason_pt": "É o ápice dos shooters verticais no SNES, com velocidade alucinante e arsenal explosivo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "Pairs vertical scrolling spectacle with selectable multi-weapon loadouts on the Super Nintendo.",
+      "reason_pt": "Combina espetáculo vertical com escolha estratégica de armas no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Imperium",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

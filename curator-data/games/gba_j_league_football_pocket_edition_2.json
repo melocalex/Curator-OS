@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment Osaka",
+  "genre": "Sports",
+  "hook_en": "Manage and play your favorite J.League club to glory in Konami's 2002 pocket football hit!",
+  "hook_pt": "Comande e jogue com seu clube favorito da J.League rumo ao título neste sucesso portátil de 2002 da Konami!",
+  "id": "gba_j_league_football_pocket_edition_2",
+  "player_en": "Japanese football-game enthusiasts admire its neat club-building loop paired with fast ISS-style match play.",
+  "player_pt": "Entusiastas de futebol japonês admiram o equilíbrio entre montar seu clube e disputar partidas ágeis no estilo ISS.",
+  "pub": "Konami",
+  "reception_en": "Well liked in Japan as a smooth evolution of Konami's handheld J.League Pocket sub-series.",
+  "reception_pt": "Bem recebido no Japão como uma evolução fluida da subsérie portátil J.League Pocket da Konami.",
+  "sources": "GBA Catalog · J.League Pocket 2 Release History",
+  "story_en": "\"J League Football Pocket Edition 2\" corresponds to Konami's 2002 Japanese release J.League Pocket 2 for Game Boy Advance. Developed by Konami Computer Entertainment Osaka, it blends licensed Japanese club rosters and season management with crisp, responsive arcade-style matches on the pitch.",
+  "story_pt": "\"J League Football Pocket Edition 2\" corresponde ao lançamento japonês de 2002 da Konami J.League Pocket 2 para Game Boy Advance. Desenvolvido pela Konami Computer Entertainment Osaka, o jogo combina elencos licenciados de clubes japoneses e gerenciamento de temporada com partidas ágeis e responsivas no gramado.",
+  "trivia_en": "The J.League Pocket games shared technical DNA with Konami's GBA International Superstar Soccer releases, adapting the engine for domestic club fans.",
+  "trivia_pt": "Os jogos da série J.League Pocket compartilhavam base técnica com International Superstar Soccer no GBA, adaptando o motor para os fãs dos clubes japoneses.",
+  "x_to_y": [
+    {
+      "game": "J.League Pocket",
+      "reason_en": "The 2001 GBA launch-era predecessor that kicked off Konami's portable J.League line.",
+      "reason_pt": "O antecessor de 2001 no GBA que iniciou a linha portátil da J.League pela Konami.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer (GBA)",
+      "reason_en": "Konami's international-squad sibling sharing similar crisp GBA football fundamentals.",
+      "reason_pt": "Irmão de seleções da Konami que compartilha os mesmos fundamentos ágeis de futebol no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "J League Football Pocket Edition 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

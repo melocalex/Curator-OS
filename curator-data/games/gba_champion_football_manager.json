@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports / Management",
+  "hook_en": "Manage transfers, pick matchday tactics, and chase league glory in this Chinese-titled GBA football sim!",
+  "hook_pt": "Gerencie transferências, defina táticas e busque títulos da liga neste simulador de futebol do GBA!",
+  "id": "gba_champion_football_manager",
+  "player_en": "Armchair managers enjoy tweaking formations, scouting bargain signings, and simming full football seasons from a handheld.",
+  "player_pt": "Técnicos de sofá curtem ajustar formações, garimpar reforços no mercado e simular temporadas inteiras no portátil.",
+  "pub": "Unknown",
+  "reception_en": "Cataloged in Chinese retro sets under the popular \"Champion Football Manager\" label used for handheld soccer management sims.",
+  "reception_pt": "Catalogado em coletâneas retrô chinesas sob o popular rótulo \"Champion Football Manager\", usado para simuladores portáteis de técnico de futebol.",
+  "sources": "Retro ROM Catalog",
+  "story_en": "\"Champion Football Manager\" (Guanjun Zuqiu Jingli) is the Chinese catalog title applied to GBA soccer management games in the mold of Premier Manager. Rather than controlling players directly on the pitch, you run the dugout—handling training schedules, squad rotation, contracts, and mid-match tactical adjustments.",
+  "story_pt": "\"Champion Football Manager\" (Guanjun Zuqiu Jingli) é o título de catálogo chinês aplicado a simuladores de técnico de futebol no GBA na linha de Premier Manager. Em vez de controlar os atletas em campo, você comanda os bastidores — treinos, escalação, contratos e ajustes táticos durante o jogo.",
+  "trivia_en": "In China, \"Champion Football Manager\" became the blanket nickname for the Championship Manager / Premier Manager wave of PC and handheld sims.",
+  "trivia_pt": "Na China, \"Champion Football Manager\" virou apelido geral para os simuladores de gestão de futebol na esteira de Championship Manager e Premier Manager.",
+  "x_to_y": [
+    {
+      "game": "Premier Manager 2003-04",
+      "reason_en": "Provides a complete European club management campaign built natively for GBA.",
+      "reason_pt": "Entrega uma campanha completa de gestão de clubes europeus feita nativamente para o GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Winning Eleven / International Superstar Soccer Advance",
+      "reason_en": "Lets you step onto the pitch directly if you crave arcade soccer action on GBA.",
+      "reason_pt": "Permite entrar em campo diretamente caso você prefira o futebol arcade no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Champion football manager",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

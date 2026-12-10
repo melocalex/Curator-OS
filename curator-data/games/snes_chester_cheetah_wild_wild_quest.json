@@ -1,0 +1,36 @@
+{
+  "dev": "Kaneko",
+  "genre": "Platform",
+  "hook_en": "Hit the open road across America to piece together a torn map in Chester Cheetah's second 16-bit adventure.",
+  "hook_pt": "Pegue a estrada pelos Estados Unidos para juntar os pedaços de um mapa rasgado na segunda aventura de Chester Cheetah.",
+  "id": "snes_chester_cheetah_wild_wild_quest",
+  "player_en": "Retro players note it improves on the first game's stage variety and exploration, even while keeping its quirky difficulty spikes.",
+  "player_pt": "Jogadores retrô notam uma boa evolução na variedade de fases e exploração em relação ao primeiro, mesmo mantendo picos de dificuldade curiosos.",
+  "pub": "Kaneko",
+  "reception_en": "Considered an improvement over Too Cool to Fool with sharper presentation, though still seen as a modest mid-tier mascot platformer.",
+  "reception_pt": "Considerado superior a Too Cool to Fool na apresentação e variedade, embora ainda visto como um jogo de plataforma modesto da época.",
+  "sources": "Libretro DB · Historical archives",
+  "story_en": "Following up on 1992's Too Cool to Fool, Kaneko returned in 1994 with Chester Cheetah: Wild Wild Quest for the SNES and Genesis. After Mean Eugene rips up Chester's map to Hip City, players guide the cool cat through state-themed stages spanning swamps, deserts, and bustling cities. It adds an overworld map, vehicle segments, and slightly tighter pacing while retaining the brand's unmistakable '90s attitude.",
+  "story_pt": "Dando sequência ao título de 1992, a Kaneko lançou Chester Cheetah: Wild Wild Quest em 1994 para SNES e Mega Drive. Depois que Mean Eugene rasga o mapa de Chester rumo a Hip City, o jogador guia o felino por fases inspiradas em regiões dos EUA, passando por pântanos, desertos e grandes cidades. A continuação traz mapa de seleção, trechos com veículos e ritmo mais variado.",
+  "trivia_en": "The SNES and Sega Genesis versions feature distinct level layouts and subtle visual differences despite sharing the same Kaneko development roots.",
+  "trivia_pt": "As versões de SNES e Mega Drive têm traçados de fases e detalhes visuais próprios, apesar de nascerem do mesmo projeto da Kaneko.",
+  "x_to_y": [
+    {
+      "game": "Chester Cheetah - Too Cool to Fool",
+      "reason_en": "The original 1992 SNES outing starring the Cheetos mascot.",
+      "reason_pt": "A estreia original do mascote dos Cheetos no SNES em 1992.",
+      "type": "series"
+    },
+    {
+      "game": "Aero the Acro-Bat",
+      "reason_en": "Early-'90s attitude-filled platforming with colorful stages and tricky hazards.",
+      "reason_pt": "Plataforma típica do início dos anos 90 com fases coloridas e desafios cheios de atitude.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Chester Cheetah - Wild Wild Quest",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

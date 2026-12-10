@@ -1,0 +1,36 @@
+{
+  "dev": "Sega Interactive",
+  "genre": "Platform",
+  "hook_en": "Leap into late-night TV parodies as lasagna-loving Garfield in an expressive, cartoon-animated 16-bit platformer.",
+  "hook_pt": "Salte por paródias de TV na madrugada como o preguiçoso Garfield em um jogo de plataforma 16 bits cheio de animação estilo desenho animado.",
+  "id": "sega_garfield_caught_in_the_act",
+  "player_en": "Fans highlight the remarkably fluid hand-drawn character animation, witty movie-spoof stages, and catchy Genesis synth soundtrack.",
+  "player_pt": "Fãs destacam a animação fluida digna de desenho animado, as fases criativas que parodiam filmes e a trilha sonora contagiante no Mega Drive.",
+  "pub": "Sega",
+  "reception_en": "Generally praised in 1995 for its colorful cartoon visuals and faithful comic-strip humor, even if standard platforming didn't reinvent the genre.",
+  "reception_pt": "Bem recebido em 1995 pelo visual cartunesco vibrante e humor fiel às tirinhas, mesmo seguindo uma estrutura de plataforma tradicional.",
+  "sources": "Libretro DB · Wikipedia (Garfield: Caught in the Act)",
+  "story_en": "Developed by Sega Interactive and published by Sega in 1995, Garfield: Caught in the Act draws inspiration from Jim Davis's book Garfield: His 9 Lives. After Odie accidentally breaks the TV and summons an electrical Glitch, Garfield gets sucked inside and must battle through film-genre parodies—from Count Lasagna to Cavecat—to escape.",
+  "story_pt": "Desenvolvido pela Sega Interactive e publicado pela Sega em 1995, Garfield: Caught in the Act inspira-se no livro Garfield: His 9 Lives, de Jim Davis. Depois que Odie quebra a TV e libera o vilão elétrico Glitch, Garfield é sugado para dentro da tela e atravessa paródias de gêneros do cinema — como Conde Lasanha e Homem das Cavernas — para escapar.",
+  "trivia_en": "Jim Davis's studio Paws, Inc. actively collaborated on the game's character animation frames to ensure Garfield moved authentically like his comic and TV counterpart.",
+  "trivia_pt": "O estúdio Paws, Inc., de Jim Davis, colaborou diretamente nos quadros de animação para garantir que Garfield se movesse exatamente como nos quadrinhos e na TV.",
+  "x_to_y": [
+    {
+      "game": "Comix Zone",
+      "reason_en": "Shares Sega's 1995 comic-book aesthetic and inventive fourth-wall framing.",
+      "reason_pt": "Compartilha a estética de quadrinhos da Sega em 1995 e a proposta metalinguística.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pink Goes to Hollywood",
+      "reason_en": "Another licensed cartoon Genesis platformer hopping through movie-set stages.",
+      "reason_pt": "Outro jogo de plataforma licenciado no Mega Drive ambientado em cenários de cinema.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Garfield - Caught in the Act",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

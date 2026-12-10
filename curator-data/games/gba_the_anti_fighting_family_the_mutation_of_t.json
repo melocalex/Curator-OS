@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "A wonderfully bizarre machine-translated GBA catalog entry hinting at sci-fi heroes battling an anti-matter threat.",
+  "hook_pt": "Uma entrada curiosa de catálogo do GBA traduzida automaticamente sugerindo heróis enfrentando uma ameaça de antimatéria.",
+  "id": "gba_the_anti_fighting_family_the_mutation_of_t",
+  "player_en": "Retro archivists keep an eye out for wonderfully literal multi-clause titles like this as telltale signs of uncleaned Chinese-to-English database dumps.",
+  "player_pt": "Arquivistas retrô reconhecem títulos longos e literais como este como marcas típicas de catálogos antigos traduzidos automaticamente do chinês para o inglês.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception or commercial history is linked to this untranslated-origin catalog string.",
+  "reception_pt": "Não existe recepção crítica nem histórico comercial vinculado a este título traduzido de origem não verificada.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "Bearing the sprawling translated title \"The anti-fighting family - the mutation of the anti-matter world\" with no developer, publisher, or year metadata, this Game Boy Advance record illustrates a raw machine-translated catalog entry. Multi-part phrases involving \"family\" and \"mutation\" commonly originate from literal translations of Japanese sentai, tokusatsu, or anime-inspired action titles. Because no official release matches this string verbatim, its exact identity stays unverified.",
+  "story_pt": "Trazendo o título extenso e literal \"The anti-fighting family - the mutation of the anti-matter world\", sem desenvolvedora, publicadora ou ano, este registro do Game Boy Advance exemplifica uma entrada traduzida automaticamente. Expressões compostas envolvendo \"família\" e \"mutação\" costumam surgir de traduções literais de títulos asiáticos ligados a heróis de equipe ou animes de ação. Como nenhum lançamento oficial corresponde diretamente a esse nome, sua identidade exata permanece sem verificação.",
+  "trivia_en": "Machine-translated ROM lists from the mid-2000s often preserved dramatic multi-clause Japanese subtitles verbatim, creating some of the longest titles in retro databases.",
+  "trivia_pt": "Listas traduzidas automaticamente em meados dos anos 2000 costumavam preservar subtítulos japoneses inteiros ao pé da letra, gerando alguns dos nomes mais longos dos acervos retrô.",
+  "x_to_y": [
+    {
+      "game": "Power Rangers: Time Force (GBA)",
+      "reason_en": "Squad-based sci-fi action platformer matching the team-hero vibe.",
+      "reason_pt": "Ação de equipe em plataforma com temática de heróis e ficção científica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega Man Battle Network (GBA)",
+      "reason_en": "Cyber-world action-RPG if you enjoy battling digital mutations on GBA.",
+      "reason_pt": "RPG de ação em mundo digital para quem curte enfrentar mutações cibernéticas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "The anti-fighting family - the mutation of the anti-matter world",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

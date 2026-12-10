@@ -1,0 +1,37 @@
+{
+  "dev": "Camelot Software Planning",
+  "genre": "RPG",
+  "hook_en": "Command elemental Psynergy and Djinn in Camelot's visually dazzling GBA RPG masterpiece.",
+  "hook_pt": "Domine a Psienergia elemental e invoque Djinn na obra-prima visual de RPG da Camelot no GBA.",
+  "id": "gba_golden_sun",
+  "player_en": "Beloved across the retro community for its jaw-dropping pseudo-3D battle spells, Motoi Sakuraba's soaring soundtrack, and clever Psynergy field puzzles.",
+  "player_pt": "Muito querido pela comunidade retrô pelos feitiços pseudo-3D impressionantes, a trilha épica de Motoi Sakuraba e os quebra-cabeças engenhosos com Psienergia nos cenários.",
+  "pub": "Nintendo",
+  "reception_en": "Golden Sun earned widespread critical acclaim upon its 2001 release, praised as a technical showcase for the young GBA and one of the handheld's finest traditional JRPGs.",
+  "reception_pt": "Golden Sun conquistou aclamação generalizada da crítica em 2001, sendo exaltado como vitrine técnica do jovem GBA e um dos melhores JRPGs tradicionais do portátil.",
+  "release_date": "2001-08-01",
+  "sources": "Libretro DB · Wikipedia (Golden Sun (video game)) · Wikipedia PT",
+  "story_en": "Developed by Camelot Software Planning and published by Nintendo in 2001, Golden Sun follows young magic-attuned Adepts across the world of Weyard to prevent the dangerous seal of Alchemy from being broken. Blending classic turn-based combat with Zelda-style elemental puzzles in dungeons, it showcased what the Game Boy Advance could achieve early in its life. Its cliffhanger ending led directly into 2002's Golden Sun: The Lost Age.",
+  "story_pt": "Desenvolvido pela Camelot Software Planning e publicado pela Nintendo em 2001, Golden Sun acompanha jovens Adeptos sintonizados com a magia pelo mundo de Weyard para impedir o rompimento do selo da Alquimia. Unindo combates clássicos por turnos a quebra-cabeças elementais em masmorras, o jogo mostrou cedo o poder gráfico do Game Boy Advance. Seu final em aberto levou diretamente à continuação Golden Sun: The Lost Age, em 2002.",
+  "trivia_en": "Originally conceived by Camelot as a single massive game, Golden Sun was split into two GBA cartridges—with The Lost Age allowing players to transfer their save data via password or link cable.",
+  "trivia_pt": "Concebido inicialmente pela Camelot como um único jogo gigantesco, Golden Sun acabou dividido em dois cartuchos — com The Lost Age permitindo transferir o progresso por senha ou cabo link.",
+  "x_to_y": [
+    {
+      "game": "Golden Sun: The Lost Age",
+      "reason_en": "The direct second half of the epic Weyard saga with an even larger world to sail.",
+      "reason_pt": "A segunda metade direta da saga de Weyard, com um mundo ainda maior para navegar.",
+      "type": "series"
+    },
+    {
+      "game": "Mario & Luigi: Superstar Saga",
+      "reason_en": "For another vibrant GBA RPG packed with expressive sprites and interactive field abilities.",
+      "reason_pt": "Por outro RPG vibrante do GBA cheio de sprites expressivos e habilidades criativas de exploração.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Golden Sun",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

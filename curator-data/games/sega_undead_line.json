@@ -1,0 +1,36 @@
+{
+  "dev": "T&E Soft",
+  "genre": "Action",
+  "hook_en": "Deflect demonic bullet storms with your shield in this ferocious dark-fantasy vertical shooter.",
+  "hook_pt": "Rebata chuvas de projéteis demoníacos com seu escudo neste feroz shoot 'em up de fantasia sombria.",
+  "id": "sega_undead_line",
+  "player_en": "Shmup veterans celebrate its relentless challenge, crunchy boss fights, and distinctive fantasy vibe on Mega Drive.",
+  "player_pt": "Veteranos de shmups celebram seu desafio implacável, chefes intensos e a atmosfera singular de fantasia sombria no Mega Drive.",
+  "pub": "PALSOFT",
+  "reception_en": "Cult favorite among 16-bit shooter enthusiasts, admired for its gothic atmosphere and intense pacing despite brutal difficulty spikes.",
+  "reception_pt": "Favorito cult entre entusiastas de shooters 16 bits, admirado pela atmosfera gótica e ritmo intenso, apesar dos picos brutais de dificuldade.",
+  "sources": "Libretro DB · Wikipedia (Undeadline)",
+  "story_en": "Born on the MSX2 in 1989 by T&E Soft, Undead Line arrived on the Sega Mega Drive in 1991 via Palsoft. Trading sci-fi starfighters for a lone dark-fantasy warrior, it lets players blast undead hordes and block incoming fire with a tactical shield across twisting haunted stages.",
+  "story_pt": "Nascido no MSX2 em 1989 pela T&E Soft, Undead Line chegou ao Mega Drive em 1991 pelas mãos da Palsoft. Trocando naves espaciais por um guerreiro de fantasia sombria, o jogo permite dizimar hordas mortas-vivas e bloquear tiros com um escudo tático por cenários assombrados.",
+  "trivia_en": "The Mega Drive port heavily overhauled the MSX2 original, swapping the three playable characters for a single armored knight and reworking stage layouts.",
+  "trivia_pt": "O port de Mega Drive reformulou bastante o original de MSX2, trocando os três personagens jogáveis por um único cavaleiro e redesenhando as fases.",
+  "x_to_y": [
+    {
+      "game": "Elemental Master",
+      "reason_en": "Another gripping dark-fantasy vertical shooter on the Mega Drive.",
+      "reason_pt": "Outro excelente shooter vertical de fantasia sombria no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Twinkle Tale",
+      "reason_en": "Fast fantasy run-and-gun action with lush 16-bit pixel art.",
+      "reason_pt": "Ação de fantasia ágil com bela pixel art 16 bits e foco em esquiva e tiro.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Undead Line",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

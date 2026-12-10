@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Casual Game",
+  "hook_en": "A charmingly translated GBA archive title suggesting a cozy mail-delivery adventure through quiet towns.",
+  "hook_pt": "Título traduzido de acervo do GBA que evoca uma aventura simpática de entrega de cartas por vilarejos tranquilos.",
+  "id": "gba_lovely_postman",
+  "player_en": "Retro archivists note it as a literal regional translation likely tied to a gentle European or Japanese kids' delivery game.",
+  "player_pt": "Arquivistas retrô registram o título como uma tradução regional literal ligada a um jogo leve de entregas voltado ao público infantil.",
+  "pub": "Unknown",
+  "reception_en": "Lacks independent Western reviews under this specific phrasing, existing mainly as a regional catalog curiosity.",
+  "reception_pt": "Sem avaliações ocidentais independentes sob essa grafia, figurando sobretudo como curiosidade de catálogo regional.",
+  "sources": "Archive Catalog Metadata (Translated regional GBA ROM entry)",
+  "story_en": "Lovely postman appears in regional GBA archives as a literal English rendering of an Asian catalog title, evoking classic cozy mail-carrier franchises such as Postman Pat. Without a verified Western release bearing that exact name, it stands as an archival reminder of how charming children's games crossed borders under improvised titles.",
+  "story_pt": "Lovely postman aparece em acervos regionais de GBA como tradução literal de um catálogo asiático, remetendo a clássicos infantis de carteiros simpáticos como Postman Pat. Sem lançamento ocidental oficial com esse nome, permanece como registro curioso de como jogos leves atravessavam fronteiras com títulos improvisados.",
+  "trivia_en": "Cozy postal and delivery games were a staple of 2000s handheld libraries in both Europe (Postman Pat) and Japan (PostPet / town sims).",
+  "trivia_pt": "Jogos aconchegantes de entregas postais marcaram os portáteis dos anos 2000 tanto na Europa quanto no Japão.",
+  "x_to_y": [
+    {
+      "game": "The Koala Brothers: Outback Adventures",
+      "reason_en": "Gentle GBA airmail-delivery adventure centered on helping friendly neighbors.",
+      "reason_pt": "Aventura leve de entregas aéreas no GBA focada em ajudar vizinhos simpáticos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Postman Pat and the Greendale Rocket",
+      "reason_en": "Cheerful GBA adaptation following Postman Pat's deliveries and town mini-games.",
+      "reason_pt": "Adaptação alegre no GBA acompanhando as entregas do Carteiro Paulo em minijogos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Lovely postman",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

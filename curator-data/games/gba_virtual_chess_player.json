@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Board",
+  "hook_en": "Challenge a pocket-sized grandmaster anytime with this straightforward GBA chess catalog entry.",
+  "hook_pt": "Desafie um adversário eletrônico no tabuleiro a qualquer hora nesta edição portátil de xadrez catalogada para GBA.",
+  "id": "gba_virtual_chess_player",
+  "player_en": "Handheld chess players appreciate simple, battery-friendly GBA board cartridges for studying openings and squeezing in quick matches on commutes.",
+  "player_pt": "Enxadristas portáteis valorizam cartuchos simples e econômicos de GBA para treinar aberturas e jogar partidas rápidas no dia a dia.",
+  "pub": "Unknown",
+  "reception_en": "As a generic translated archive listing, it has no separate critical consensus, representing the GBA's practical lineup of portable chess software.",
+  "reception_pt": "Como listagem genérica de catálogo traduzido, não tem recepção crítica própria, representando a linha prática de jogos de xadrez portáteis do GBA.",
+  "sources": "Retro GBA ROM catalog archive",
+  "story_en": "Recorded in retro ROM indexes as \"Virtual chess player,\" this Game Boy Advance listing represents a portable digital chess program offering 2D board clarity and selectable AI difficulty tiers. Players practice classic openings, review legal moves, and pit their wits against computerized opponents on the go.",
+  "story_pt": "Registrado em índices retrô como \"Virtual chess player\", este item de Game Boy Advance descreve um programa portátil de xadrez com tabuleiro 2D nítido e níveis ajustáveis de inteligência artificial. Os jogadores treinam aberturas clássicas e enfrentam oponentes virtuais em qualquer lugar.",
+  "trivia_en": "Before smartphones put chess engines in every pocket, GBA chess carts were popular travel companions thanks to long battery life and crisp backlit screens on the SP.",
+  "trivia_pt": "Antes dos smartphones popularizarem motores de xadrez no bolso, cartuchos de GBA eram companheiros de viagem comuns graças à ótima bateria e à tela iluminada do GBA SP.",
+  "x_to_y": [
+    {
+      "game": "Virtual Kasparov",
+      "reason_en": "Offers a licensed GBA chess package complete with Garry Kasparov's famous matches.",
+      "reason_pt": "Oferece um pacote licenciado de xadrez no GBA com partidas famosas de Garry Kasparov.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Chessmaster",
+      "reason_en": "Pairs clean portable chess play with structured tutorials and varied AI personalities.",
+      "reason_pt": "Combina partidas portáteis limpas de xadrez com tutoriais e personalidades de IA variadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Virtual chess player",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

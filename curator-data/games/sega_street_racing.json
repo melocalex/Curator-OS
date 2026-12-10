@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "An undocumented Mega Drive racing ROM entry with no confirmed developer or commercial release history.",
+  "hook_pt": "Um registro não documentado de corrida no Mega Drive, sem desenvolvedora ou lançamento comercial confirmado.",
+  "id": "sega_street_racing",
+  "player_en": "Mainly encountered by ROM curators sorting through clone-console dumps and unlicensed 16-bit compilations.",
+  "player_pt": "Encontrado principalmente por curadores de ROMs ao organizar pacotes de consoles clones e coletâneas 16 bits não licenciadas.",
+  "pub": "Unknown",
+  "reception_en": "No published critical reviews or archival reception data exist for this title.",
+  "reception_pt": "Não existem análises publicadas ou registros críticos de época para este título.",
+  "sources": "Retro catalog metadata",
+  "story_en": "Street racing appears in select Sega Mega Drive ROM databases without verified studio credits, publisher backing, or an official release date. Unlike licensed 16-bit racers such as OutRun or Top Gear 2, it lacks documentation in standard retail catalogs. Entries bearing generic titles like this typically stem from unlicensed multicarts or budget plug-and-play compilations.",
+  "story_pt": "Street racing figura em certos bancos de ROMs de Mega Drive sem créditos de estúdio, publicadora ou data oficial de lançamento. Diferente de corridas licenciadas de 16 bits como OutRun ou Top Gear 2, o nome não consta em catálogos comerciais oficiais. Registros com títulos genéricos assim geralmente vêm de coletâneas piratas ou consoles plug-and-play econômicos.",
+  "trivia_en": "Budget plug-and-play Sega clones produced in the 2000s often padded their game counts with short, uncredited arcade-style mini-racers.",
+  "trivia_pt": "Clones econômicos de Mega Drive fabricados nos anos 2000 costumavam inflar a contagem de jogos com corridas curtas sem créditos autorais.",
+  "x_to_y": [
+    {
+      "game": "Super Hang-On",
+      "reason_en": "Classic Sega arcade speed with genuine 16-bit scaling and career progression.",
+      "reason_pt": "Velocidade arcade clássica da Sega com sensação genuína de 16 bits e modo carreira.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Top Gear 2",
+      "reason_en": "Delivers proven 16-bit road-racing thrills, upgrades, and split-screen competition.",
+      "reason_pt": "Entrega corrida de estrada em 16 bits consagrada, melhorias de carro e disputa em tela dividida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Street racing",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

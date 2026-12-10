@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Action",
+  "hook_en": "Rocket-boost through mechanical armies as Konami's armored opossum in an exclusive SNES jetpack adventure.",
+  "hook_pt": "Dispare com seu propulsor contra exércitos mecânicos na pele do gambá blindado da Konami em uma aventura exclusiva do SNES.",
+  "id": "snes_sparkster",
+  "player_en": "Action-platformer fans praise Sparkster's gorgeous late-16-bit Konami visuals, thrilling boss set pieces, and crisp sword-and-jetpack rhythm, even while debating its Genesis cousin.",
+  "player_pt": "Fãs de ação e plataforma exaltam os belos gráficos da Konami, os chefes empolgantes e o ritmo ágil de espada e jetpack, mesmo nos clássicos debates contra a versão de Mega Drive.",
+  "pub": "Konami",
+  "reception_en": "Praised by critics in 1994 for its colorful parallax graphics, energetic soundtrack, and inventive stages, though some noted it felt slightly tamer than Mega Drive's Rocket Knight Adventures.",
+  "reception_pt": "Elogiado pela crítica em 1994 pelos gráficos coloridos com múltiplos planos, trilha energética e fases criativas, embora parte da imprensa achasse o ritmo um pouco menos feroz que o de Rocket Knight Adventures.",
+  "sources": "Libretro DB · Wikipedia (Sparkster)",
+  "story_en": "Directed by Hideo Ueda and released by Konami in 1994, Sparkster brought the Rocket Knight series exclusively to the Super Nintendo with an entirely different story, stages, and bosses from the Sega Genesis game of the same name. Players guide the opossum knight Sparkster on a quest to rescue Princess Flora from the Lioness Generalissimo, using his sword beams and directional jetpack bursts. The SNES edition adds a charged rolling attack and dramatic mech-piloting duels.",
+  "story_pt": "Dirigido por Hideo Ueda e lançado pela Konami em 1994, Sparkster trouxe a série Rocket Knight com exclusividade ao Super Nintendo, com história, fases e chefes totalmente distintos do jogo homônimo de Mega Drive. O jogador guia o cavaleiro gambá Sparkster para resgatar a princesa Flora do Generalíssimo Leão, combinando golpes de espada e arrancadas direcionais com o jetpack. A edição de SNES adiciona um giro carregado e duelos memoráveis pilotando mechas.",
+  "trivia_en": "Despite sharing the exact same title and release year as Sparkster: Rocket Knight Adventures 2 on Sega Genesis, the two games have completely separate level designs, villains, and stories.",
+  "trivia_pt": "Apesar de dividir exatamente o mesmo título e ano de lançamento com Sparkster: Rocket Knight Adventures 2 no Mega Drive, os dois jogos têm fases, vilões e histórias completamente diferentes.",
+  "x_to_y": [
+    {
+      "game": "Rocket Knight Adventures",
+      "reason_en": "The Sega Genesis original that introduced Sparkster and the core jetpack-platforming action.",
+      "reason_pt": "O original de Mega Drive que apresentou Sparkster e a ação central com jetpack.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man X",
+      "reason_en": "Delivers equally tight 16-bit dash-and-slash action with memorable robotic bosses.",
+      "reason_pt": "Entrega ação igualmente precisa com arrancadas em 16 bits e chefes robóticos marcantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Sparkster",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Riedel Software Productions",
+  "genre": "Platform",
+  "hook_en": "Dive into Bobby Generic's wild daydreams as his overactive imagination turns chores and trips into colorful SNES levels.",
+  "hook_pt": "Mergulhe nos devaneios de Bobby Generic enquanto sua imaginação fértil transforma tarefas cotidianas em fases coloridas no SNES.",
+  "id": "snes_bobby_s_world",
+  "player_en": "Fans of the Fox Kids series appreciate the quirky cartoon visuals and gentle challenge, making it an approachable nostalgic pick for younger players.",
+  "player_pt": "Fãs do desenho da Fox Kids curtem o visual fiel e o desafio acessível, tornando o jogo uma pedida nostálgica tranquila para o público mais jovem.",
+  "pub": "HiTech Software",
+  "reception_en": "Reviews regarded it as a faithful, easygoing licensed platformer aimed at kids, with bright colors and simple jump-and-bop mechanics.",
+  "reception_pt": "As análises o descreveram como um jogo licenciado fiel e acessível voltado ao público infantil, com cores vibrantes e mecânicas simples de salto.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Riedel Software Productions and published by Hi Tech Expressions in 1994, Bobby's World adapts Howie Mandel's popular Saturday-morning cartoon. Every stage springs from Bobby's runaway imagination—from pirate decks to dinosaur-filled bedrooms—as players bounce on hazards, collect tokens, and hunt for his stuffed spider Webbly.",
+  "story_pt": "Desenvolvido pela Riedel Software Productions e publicado pela Hi Tech Expressions em 1994, Bobby's World adapta o popular desenho animado criado por Howie Mandel. Cada fase nasce da imaginação fértil de Bobby — de navios piratas a quartos invadidos por dinossauros — enquanto o jogador coleta fichas e procura sua aranha de pelúcia Webbly.",
+  "trivia_en": "Although Hi Tech Expressions also developed a Sega Genesis version of Bobby's World, that edition was canceled before release, leaving the SNES as the sole console home.",
+  "trivia_pt": "Embora uma versão para Mega Drive também estivesse em produção, ela foi cancelada antes do lançamento, deixando o SNES como a única casa do jogo nos consoles.",
+  "x_to_y": [
+    {
+      "game": "Beethoven - The Ultimate Canine Caper!",
+      "reason_en": "Another family-friendly 16-bit licensed platformer from the exact same developer and publisher pair.",
+      "reason_pt": "Outro plataforma familiar licenciado em 16-bit da exata mesma dupla de estúdio e publicadora.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Buster Busts Loose!",
+      "reason_en": "A livelier benchmark for 1990s Fox Kids and Saturday-morning cartoon platformers on SNES.",
+      "reason_pt": "Uma referência ainda mais vibrante entre os jogos de plataforma de desenhos dos anos 90 no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Bobby's World",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

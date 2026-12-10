@@ -1,0 +1,36 @@
+{
+  "dev": "One Man Band",
+  "genre": "Party / Board",
+  "hook_en": "Roll the dice and duel Johnny Bravo, Courage, and Ed, Edd n Eddy in Cartoon Network's GBA board party!",
+  "hook_pt": "Role os dados e enfrente Johnny Bravo, Coragem e Du, Dudu e Edu neste jogo de tabuleiro do Cartoon Network no GBA!",
+  "id": "gba_cartoon_channel_crazy_party",
+  "player_en": "Cartoon Network fans enjoy the nostalgic 2000s roster and simple Mario Party-style minigames suited for younger players.",
+  "player_pt": "Fãs do Cartoon Network curtem o elenco nostálgico dos anos 2000 e os minigames simples estilo Mario Party.",
+  "pub": "Majesco",
+  "reception_en": "Viewed as a lighthearted, kid-friendly board-and-minigame crossover that trades deep strategy for Saturday-morning cartoon nostalgia.",
+  "reception_pt": "Visto como um crossover leve e acessível de tabuleiro e minigames, trocando estratégia profunda por pura nostalgia de desenho animado.",
+  "sources": "Retro ROM Catalog · Cartoon Network: Block Party",
+  "story_en": "\"Cartoon Channel - Crazy Party\" is the Chinese-translated catalog title for Cartoon Network: Block Party (2004), developed by One Man Band and published by Majesco. Featuring favorites from Johnny Bravo, Courage the Cowardly Dog, Cow & Chicken, and Ed, Edd n Eddy, players move across themed boards and compete in bite-sized minigames.",
+  "story_pt": "\"Cartoon Channel - Crazy Party\" é a tradução de catálogo chinês para Cartoon Network: Block Party (2004), criado pela One Man Band e publicado pela Majesco. Com astros de Johnny Bravo, Coragem, o Cão Covarde, A Vaca e o Frango e Du, Dudu e Edu, os jogadores avançam por tabuleiros disputando minigames rápidos.",
+  "trivia_en": "In China, Cartoon Network is commonly called \"Katong Pindao\" (\"Cartoon Channel\"), which turned Block Party into \"Crazy Party.\"",
+  "trivia_pt": "Na China, o Cartoon Network é chamado de \"Katong Pindao\" (\"Canal Cartoon\"), transformando Block Party em \"Festa Maluca\".",
+  "x_to_y": [
+    {
+      "game": "Cartoon Network Speedway",
+      "reason_en": "Features nearly the exact same early-2000s Cartoon Network cast in go-karts.",
+      "reason_pt": "Reúne quase o mesmo elenco clássico do Cartoon Network em corridas de kart.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Party Advance",
+      "reason_en": "Offers a solo-focused board-and-minigame adventure on the GBA.",
+      "reason_pt": "Oferece uma jornada portátil de tabuleiro e minigames focada no modo solo no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Cartoon Channel - Crazy Party",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

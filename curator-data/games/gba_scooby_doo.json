@@ -1,0 +1,36 @@
+{
+  "dev": "Helixe",
+  "genre": "Adventure",
+  "hook_en": "Unmask spooky villains across eerie island traps with Scooby and Shaggy in this movie-inspired GBA caper!",
+  "hook_pt": "Desmascare vilões assustadores em armadilhas sombrias com Scooby e Salsicha nesta aventura inspirada no cinema!",
+  "id": "gba_scooby_doo",
+  "player_en": "Handheld nostalgia fans enjoy its lively cartoon charm, side-scrolling puzzles, and classic \"Zoinks!\" humor, though tight platforming leaps can surprise younger players.",
+  "player_pt": "Fãs nostálgicos curtem o charme cartunesco, os quebra-cabeças simples e o humor clássico da dupla, embora alguns saltos exijam atenção extra dos jogadores mais jovens.",
+  "pub": "THQ",
+  "reception_en": "Critics received Helixe's GBA adaptation as a pleasant, faithful movie tie-in with crisp sprite animation, albeit fairly short and formulaic.",
+  "reception_pt": "A crítica recebeu a adaptação da Helixe no GBA como um título agradável e fiel ao filme, com sprites nítidos, embora curto e previsível.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Helixe and published by THQ around the 2001–2002 early GBA era, Scooby-Doo adapts the spooky mystery atmosphere of the live-action feature film to side-scrolling action-adventure. Players explore eerie island rooms, dodge monsters, collect Scooby Snacks, and solve item-based puzzles to unmask the culprit behind the island's hauntings.",
+  "story_pt": "Desenvolvido pela Helixe e publicado pela THQ na fase inicial do GBA entre 2001 e 2002, Scooby-Doo adapta o clima de mistério sombrio do filme em live-action para a aventura lateral. Os jogadores exploram cenários assombrados na ilha, desviam de monstros, coletam biscoitos Scooby e resolvem enigmas para revelar o culpado.",
+  "trivia_en": "THQ and Helixe followed up this release with a string of portable Scooby-Doo mysteries, including Mystery Mayhem and Unmasked! on GBA.",
+  "trivia_pt": "A dupla THQ e Helixe deu sequência a essa parceria com vários outros mistérios portáteis de Scooby-Doo, como Mystery Mayhem e Unmasked! no GBA.",
+  "x_to_y": [
+    {
+      "game": "Scooby-Doo and the Cyber Chase",
+      "reason_en": "The preceding 2001 GBA Scooby-Doo adventure built around the animated cyber-world film.",
+      "reason_pt": "A aventura anterior de Scooby-Doo no GBA em 2001, baseada no filme animado do ciberespaço.",
+      "type": "series"
+    },
+    {
+      "game": "Scooby-Doo! Mystery Mayhem (GBA)",
+      "reason_en": "Expands the handheld mystery formula with isometric exploration and monster-trapping tome action.",
+      "reason_pt": "Expande a fórmula portátil de mistério com exploração isométrica e captura de monstros.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Scooby-Doo",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

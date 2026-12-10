@@ -1,0 +1,36 @@
+{
+  "dev": "Bitmasters",
+  "genre": "Sports",
+  "hook_en": "Lace up for March Madness with 64 Division I teams and a full 16-bit bracket fight to the championship.",
+  "hook_pt": "Amarre o tênis para o March Madness com 64 universidades da Divisão I em um mata-mata completo de 16 bits até o título.",
+  "id": "snes_ncaa_final_four_basketball",
+  "player_en": "College hoops collectors appreciate the authentic tournament bracket structure and five-on-five pacing, even if it sits in NBA Live's shadow.",
+  "player_pt": "Colecionadores de basquete universitário valorizam o chaveamento autêntico do torneio e o ritmo cinco contra cinco, mesmo à sombra de NBA Live.",
+  "pub": "Mindscape",
+  "reception_en": "Received modestly as a solid mid-90s tournament sim whose official college license stood out more than its straightforward presentation.",
+  "reception_pt": "Recebido de forma modesta como um simulador sólido de meados dos anos 90, em que a licença oficial da NCAA chamava mais atenção do que os gráficos simples.",
+  "sources": "Libretro DB · Wikipedia (NCAA Final Four Basketball)",
+  "story_en": "Created by Bitmasters and published by Mindscape in 1995 for SNES and Genesis, NCAA Final Four Basketball centers on the annual collegiate postseason rush. Players choose from dozens of licensed Division I programs, adjust lineups, and battle through a 64-team elimination tournament or single exhibition games. Its angled horizontal court keeps passing lanes readable while emphasizing fast breaks and perimeter shooting.",
+  "story_pt": "Criado pela Bitmasters e publicado pela Mindscape em 1995 para SNES e Mega Drive, NCAA Final Four Basketball foca na adrenalina da pós-temporada universitária. Os jogadores escolhem entre dezenas de programas licenciados da Divisão I, ajustam escalações e disputam um torneio eliminatório de 64 equipes ou partidas avulsas. A quadra horizontal angulada facilita a leitura dos passes enquanto valoriza contra-ataques e arremessos de fora.",
+  "trivia_en": "Bitmasters packed 64 real NCAA programs onto the cartridge so players could run a full March Madness bracket without invented filler teams.",
+  "trivia_pt": "A Bitmasters incluiu 64 universidades reais da NCAA no cartucho para permitir um chaveamento completo do March Madness sem times fictícios.",
+  "x_to_y": [
+    {
+      "game": "NCAA Basketball",
+      "reason_en": "Another licensed SNES college hoops entry, built around Mode 7 camera rotation.",
+      "reason_pt": "Outro título licenciado de basquete universitário no SNES, focado na rotação de câmera em Mode 7.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NBA Live 95",
+      "reason_en": "Offers deeper 16-bit basketball simulation and isometric court polish.",
+      "reason_pt": "Oferece simulação de basquete em 16 bits mais profunda e quadra isométrica polida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "NCAA Final Four Basketball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

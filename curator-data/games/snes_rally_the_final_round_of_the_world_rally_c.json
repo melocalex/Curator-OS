@@ -1,0 +1,36 @@
+{
+  "dev": "JVC",
+  "genre": "Racing",
+  "hook_en": "Tackle mud, gravel, and hairpin bends with a co-driver calling pace notes in this Japanese Super Famicom rally racer.",
+  "hook_pt": "Enfrente lama, cascalho e curvas fechadas com um navegador cantando as notas da pista neste jogo de rali do Super Famicom.",
+  "id": "snes_rally_the_final_round_of_the_world_rally_c",
+  "player_en": "Import racing fans appreciate its authentic point-to-point stage structure and co-driver callouts, a rarity among 16-bit console racers.",
+  "player_pt": "Fãs de corrida por importação apreciam a estrutura autêntica de etapas ponto a ponto e as indicações do navegador, algo raro nos consoles 16-bit.",
+  "pub": "Victor Entertainment",
+  "reception_en": "Primarily a Japan-exclusive release, it drew modest local notice as a niche, straightforward rally simulation rather than an arcade spectacle.",
+  "reception_pt": "Restrito ao mercado japonês, teve repercussão discreta como uma simulação direta de rali de nicho, longe do espetáculo arcade tradicional.",
+  "sources": "Libretro DB",
+  "story_en": "Published in Japan by Victor Entertainment in association with JVC for the Super Famicom, Rally: The Final Round of the World Rally Championship focuses on multi-stage international rally competition. Players navigate shifting road surfaces—from tarmac to dirt and snow—relying on braking discipline and timely turn warnings.",
+  "story_pt": "Publicado no Japão pela Victor Entertainment em parceria com a JVC para o Super Famicom, Rally: The Final Round of the World Rally Championship foca em competições internacionais de rali por etapas. O jogador enfrenta pisos variados — do asfalto à terra e neve — dependendo de frenagens precisas e atenção aos avisos de curva.",
+  "trivia_en": "Unlike circuit-based SNES racers, this Super Famicom entry centers on point-to-point rally stages with co-driver navigation cues.",
+  "trivia_pt": "Diferente da maioria dos jogos de corrida de circuito no SNES, este título do Super Famicom aposta em trechos ponto a ponto com orientações de navegador.",
+  "x_to_y": [
+    {
+      "game": "Top Gear 2",
+      "reason_en": "Combines international road racing, weather hazards, and car upgrades on SNES.",
+      "reason_pt": "Combina corridas internacionais, mudanças climáticas e melhorias de carro no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sega Rally Championship",
+      "reason_en": "Takes point-to-point surface-shifting rally racing into the arcade 3D era.",
+      "reason_pt": "Leva a emoção do rali com mudança de terreno para a era 3D dos fliperamas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Rally - The Final Round of the World Rally Championship",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

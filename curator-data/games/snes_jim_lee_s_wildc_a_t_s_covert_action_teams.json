@@ -1,0 +1,43 @@
+{
+  "dev": "Beam Software",
+  "genre": "Beat'em Up",
+  "hook_en": "Team up as Spartan, Maul, or Void in a gritty 16-bit comic-book brawler based on Jim Lee's Image Comics hit!",
+  "hook_pt": "Entre em combate como Spartan, Maul ou Void neste beat 'em up 16 bits inspirado nos quadrinhos de Jim Lee!",
+  "id": "snes_jim_lee_s_wildc_a_t_s_covert_action_teams",
+  "player_en": "Comic and brawler fans appreciate the distinct playable heroes and faithful 90s art direction, though many note repetitive enemies and stiff combat flow.",
+  "player_pt": "Fãs de quadrinhos e brawlers curtem os heróis jogáveis distintos e o visual fiel aos anos 90, embora apontem inimigos repetitivos e combate um pouco travado.",
+  "pub": "Playmates Interactive",
+  "reception_en": "Released in 1995, the game received mixed reviews from SNES magazines, which praised its comic-style visuals and character variety while criticizing sluggish controls and thin level design.",
+  "reception_pt": "Lançado em 1995, o jogo recebeu críticas mistas nas revistas de SNES, que elogiaram o visual estilizado em quadrinhos e a variedade de heróis, mas criticaram controles lentos e fases pouco inspiradas.",
+  "release_date": "1995",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Australian studio Beam Software and published by Playmates Interactive in 1995, Jim Lee's WildC.A.T.S adapts the popular Image Comics superhero team into a side-scrolling beat 'em up. Players choose between Spartan, Maul, and Void, each bringing unique melee combos and special abilities against Daemonite forces.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Playmates Interactive em 1995, Jim Lee's WildC.A.T.S adapta a famosa equipe da Image Comics em um beat 'em up lateral. O jogador escolhe entre Spartan, Maul e Void, cada um com golpes físicos e habilidades especiais próprias contra os Daemonitas.",
+  "trivia_en": "Playmates also produced a WildC.A.T.S action figure line and animated series tie-in around the same mid-1990s multimedia push.",
+  "trivia_pt": "A Playmates também lançou uma linha de bonecos de WildC.A.T.S e apoiou a série animada na mesma campanha multimídia de meados dos anos 90.",
+  "x_to_y": [
+    {
+      "game": "X-Men: Mutant Apocalypse",
+      "reason_en": "A sharper 16-bit superhero action brawler starring another iconic 1990s Jim Lee comic team.",
+      "reason_pt": "Um jogo de ação e luta de super-heróis mais refinado com outra equipe marcada pelo traço de Jim Lee nos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Batman Returns",
+      "reason_en": "Offers heavy-hitting SNES street brawling based on a dark comic-book franchise.",
+      "reason_pt": "Oferece pancadaria de rua marcante no SNES baseada em outra franquia sombria dos quadrinhos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spider-Man and Venom: Maximum Carnage",
+      "reason_en": "Captures 1990s comic-book crossover energy in a tough side-scrolling beat 'em up.",
+      "reason_pt": "Captura o clima dos crossovers de quadrinhos dos anos 90 em um beat 'em up desafiador.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Jim Lee's WildC.A.T.S - Covert-Action-Teams",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

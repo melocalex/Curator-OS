@@ -1,0 +1,43 @@
+{
+  "dev": "Manley & Associates",
+  "genre": "Action / Action RPG",
+  "hook_en": "Step into Camelot as a modern football star leading the Round Table in Enix's Western-made isometric action-RPG!",
+  "hook_pt": "Assuma a Távola Redonda como um jovem astro de futebol americano transportado para Camelot neste RPG de ação isométrico da Enix!",
+  "id": "snes_king_arthur_the_knights_of_justice",
+  "player_en": "Retro RPG explorers appreciate its unusual 90s cartoon tie-in premise and lush overworld, though clunky ally AI and muddy combat hitboxes divide opinion.",
+  "player_pt": "Exploradores de RPG retrô curtem a premissa curiosa vinda do desenho dos anos 90 e o mapa caprichado, embora a inteligência artificial dos aliados e o combate travado dividam opiniões.",
+  "pub": "Enix",
+  "reception_en": "Released in 1995, King Arthur & The Knights of Justice drew curiosity as Enix's first American-developed SNES title, earning mixed marks for ambitious presentation undermined by stiff action controls.",
+  "reception_pt": "Lançado em 1995, King Arthur & The Knights of Justice despertou curiosidade por ser o primeiro jogo da Enix desenvolvido nos EUA para o SNES, recebendo notas mistas pela ambição prejudicada por controles rígidos.",
+  "release_date": "1995",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Washington-based Manley & Associates and published by Enix in 1995, King Arthur & The Knights of Justice adapts the 1992 animated series of the same name. When Merlin summons high school quarterback Arthur King to Camelot, you recruit twelve Knights of Justice—bringing two AI companions along in real-time isometric combat—to gather the Keys of Truth and free the real King Arthur.",
+  "story_pt": "Desenvolvido pela Manley & Associates e publicado pela Enix em 1995, King Arthur & The Knights of Justice adapta a série animada de 1992. Quando Merlin invoca o quarterback Arthur King para Camelot, o jogador recruta os Cavaleiros da Justiça — levando dois aliados controlados pelo console em combates isométricos em tempo real — para libertar o verdadeiro Rei Arthur.",
+  "trivia_en": "It holds a neat piece of trivia in Enix history as the very first Super Nintendo game the Japanese RPG giant commissioned from a North American studio.",
+  "trivia_pt": "O título guarda uma curiosidade histórica: foi o primeiro jogo de Super Nintendo que a gigante japonesa Enix encomendou a um estúdio norte-americano.",
+  "x_to_y": [
+    {
+      "game": "Brain Lord",
+      "reason_en": "Another Enix-published SNES action-RPG filled with dungeon puzzles and companion helpers.",
+      "reason_pt": "Outro RPG de ação publicado pela Enix no SNES com quebra-cabeças e ajudantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Secret of Evermore",
+      "reason_en": "Square's North American-developed SNES action-RPG starring an ordinary kid thrown into a strange world.",
+      "reason_pt": "O RPG de ação do SNES feito pela equipe americana da Square sobre um jovem jogado em um mundo estranho.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "reason_en": "The top-down 16-bit action-adventure benchmark that inspired countless SNES quests.",
+      "reason_pt": "A grande referência de ação e aventura em 16 bits que inspirou inúmeras jornadas no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "King Arthur & The Knights of Justice",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

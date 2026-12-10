@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Hawaii",
+  "genre": "Compilation",
+  "hook_en": "Six golden-age Konami arcade hits—from Frogger to Rush'n Attack—packed onto one pocket cartridge with bonus twists.",
+  "hook_pt": "Seis clássicos dos fliperamas da Konami — de Frogger a Rush'n Attack — reunidos em um único cartucho com extras especiais.",
+  "id": "gba_konami_boutique_game_collection_6_in_1",
+  "player_en": "Arcade purists love toggling between classic coin-op graphics and the GBA's upgraded visual and audio remakes.",
+  "player_pt": "Puristas de fliperama adoram alternar entre os gráficos originais de arcade e as versões repaginadas para o GBA.",
+  "pub": "Konami",
+  "reception_en": "Praised by retro critics for cramming six beloved 1980s coin-op staples onto a single cartridge with crisp controls and link-cable extras.",
+  "reception_pt": "Elogiado pela crítica retrô por reunir seis sucessos dos anos 1980 em um só cartucho, com controles precisos e extras via cabo link.",
+  "release_date": "2002-05-21",
+  "sources": "Curator Historical Knowledge (Asian/Chinese translation of Konami Collector's Series: Arcade Advanced)",
+  "story_en": "'Konami Boutique Game Collection 6 in 1' is the literal English translation of the Chinese catalog name for Konami Collector's Series: Arcade Advanced. The anthology packs Frogger, Scramble, Time Pilot, Gyruss, Rush'n Attack, and Yie Ar Kung-Fu onto one GBA cartridge, complete with optional enhanced modes and secret Konami Code upgrades.",
+  "story_pt": "'Konami Boutique Game Collection 6 in 1' é a tradução literal do nome chinês dado a Konami Collector's Series: Arcade Advanced. A coletânea reúne Frogger, Scramble, Time Pilot, Gyruss, Rush'n Attack e Yie Ar Kung-Fu no GBA, trazendo modos aprimorados e segredos destravados pelo clássico Código Konami.",
+  "trivia_en": "Entering the classic Konami Code on each game's title screen unlocks bonus hidden features, such as extra stages or retro-styled remixes.",
+  "trivia_pt": "Inserir o famoso Código Konami na tela inicial de cada jogo desbloqueia extras secretos, como fases bônus ou variações especiais.",
+  "x_to_y": [
+    {
+      "game": "Konami Collector's Series: Arcade Advanced",
+      "reason_en": "The official Western release of this exact six-game arcade compilation.",
+      "reason_pt": "A versão ocidental oficial desta mesma coletânea com seis clássicos de arcade.",
+      "type": "series"
+    },
+    {
+      "game": "Namco Museum",
+      "reason_en": "Fellow 80s arcade anthology delivering bite-sized high-score chasing on GBA.",
+      "reason_pt": "Outra coletânea essencial dos anos 1980 focada em recordes rápidos no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Konami Boutique Game Collection 6 in 1",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

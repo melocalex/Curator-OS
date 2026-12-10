@@ -1,0 +1,36 @@
+{
+  "dev": "Malibu Interactive",
+  "genre": "Beat 'em up",
+  "hook_en": "Step into a canceled 16-bit superhero prototype starring Malibu Comics' hulking Ultraverse powerhouse, Prime.",
+  "hook_pt": "Conheça um protótipo cancelado de super-herói em 16-bit estrelado por Prime, o colosso do selo Ultraverse da Malibu Comics.",
+  "id": "snes_prime",
+  "player_en": "Comic and prototype hunters view it as an intriguing unfinished snapshot of 1990s superhero brawlers that never reached stores.",
+  "player_pt": "Caçadores de protótipos e fãs de quadrinhos o encaram como um curioso retrato inacabado dos brawlers de super-heróis dos anos 90.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Canceled before retail release, it was never reviewed by contemporary gaming magazines and survives purely in prototype preservation.",
+  "reception_pt": "Cancelado antes do lançamento comercial, nunca foi avaliado pelas revistas da época e sobrevive apenas em acervos de protótipos.",
+  "sources": "Libretro DB · Retro Museum Archive",
+  "story_en": "Developed by Malibu Interactive for publisher Sony Imagesoft in the mid-1990s, Prime was intended to adapt Malibu Comics' hit Ultraverse hero—a teenager who transforms into a towering, super-strong bruiser. Never receiving an official retail launch on the SNES, the surviving prototype showcases side-scrolling beat 'em up brawling frozen mid-development.",
+  "story_pt": "Desenvolvido pela Malibu Interactive para a Sony Imagesoft em meados dos anos 90, Prime adaptaria o famoso herói do selo Ultraverse da Malibu Comics — um adolescente que se transforma em um gigante superforte. Cancelado antes de chegar às lojas do SNES, o protótipo preservado revela um beat 'em up lateral interrompido em pleno desenvolvimento.",
+  "trivia_en": "Marvel Comics acquired Malibu Comics in 1994, right around the period when several Ultraverse tie-in video game projects quietly vanished.",
+  "trivia_pt": "A Marvel Comics comprou a Malibu Comics em 1994, justamente na época em que vários projetos de videogame ligados ao selo Ultraverse acabaram desaparecendo.",
+  "x_to_y": [
+    {
+      "game": "The Death and Return of Superman",
+      "reason_en": "A finished 1994 SNES superhero beat 'em up capturing that exact same mid-'90s comic-book brawler energy.",
+      "reason_pt": "Um beat 'em up completo de super-herói de 1994 no SNES com a mesma energia dos quadrinhos da época.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Maximum Carnage",
+      "reason_en": "If gritty '90s comic-book brawling on the Super Nintendo is what you're looking for.",
+      "reason_pt": "Se você procura pancadaria fiel aos quadrinhos dos anos 90 no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Prime",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

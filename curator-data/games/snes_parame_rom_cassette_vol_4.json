@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Misc",
+  "hook_en": "Fourth and final volume of the mysterious Parame ROM Cassette series preserved in Super Famicom archival catalogs.",
+  "hook_pt": "Quarto e último volume da misteriosa série Parame ROM Cassette preservada em catálogos arquivísticos do Super Famicom.",
+  "id": "snes_parame_rom_cassette_vol_4",
+  "player_en": "Tracked by retro archivists completing the four-volume Parame ROM Cassette set while awaiting primary Japanese documentation.",
+  "player_pt": "Acompanhado por arquivistas retrô para completar a coleção de quatro volumes de Parame ROM Cassette enquanto se aguarda documentação japonesa primária.",
+  "pub": "Unknown",
+  "reception_en": "Unreviewed by contemporary media; cataloged strictly as an undocumented archival software preservation item.",
+  "reception_pt": "Sem análises na mídia da época; catalogado estritamente como item arquivístico não documentado de preservação de software.",
+  "sources": "Libretro DB / Retro Preservation Catalogs",
+  "story_en": "Closing out the four-part Parame ROM Cassette listings in SNES preservation indexes, Volume 4 shares the same scarcity of verified public credits as its three predecessors. Major retro encyclopedias and retail databases list no confirmed developer, publisher, or release year for this Japanese Super Famicom entry. Museum preservation records keep it indexed so future researchers can match ROM dumps and uncover its original provenance.",
+  "story_pt": "Encerrando a listagem em quatro partes de Parame ROM Cassette nos índices de preservação do SNES, o Volume 4 compartilha a mesma escassez de créditos públicos verificados dos três anteriores. Enciclopédias retrô e bases comerciais não registram desenvolvedora, publicadora ou ano confirmados para este item japonês de Super Famicom. O registro em museus digitais permite que futuros pesquisadores identifiquem a imagem e descubram sua origem.",
+  "trivia_en": "Completing multi-volume obscure ROM series helps preservation projects ensure no regional or specialty Super Famicom artifact slips through archival cracks.",
+  "trivia_pt": "Completar séries obscuras em vários volumes ajuda projetos de preservação a evitar que artefatos regionais ou especiais do Super Famicom se percam no tempo.",
+  "x_to_y": [
+    {
+      "game": "Parame ROM Cassette Vol. 3",
+      "reason_en": "Immediate predecessor in the same four-volume Japanese ROM catalog group.",
+      "reason_pt": "Antecessor imediato no mesmo grupo japonês de quatro volumes de ROMs.",
+      "type": "series"
+    },
+    {
+      "game": "Parame ROM Cassette Vol. 1",
+      "reason_en": "Opening volume of this obscure, sparsely documented Super Famicom ROM set.",
+      "reason_pt": "Volume inicial desta coleção obscura e pouco documentada do Super Famicom.",
+      "type": "series"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Parame ROM Cassette Vol. 4",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

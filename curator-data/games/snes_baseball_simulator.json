@@ -1,0 +1,36 @@
+{
+  "dev": "Culture Brain",
+  "genre": "Sports",
+  "hook_en": "Mix authentic ballpark strategy with gravity-defying \"Ultra\" super-pitches and meteors in Culture Brain's classic SNES baseball sim.",
+  "hook_pt": "Misture estratégia real de beisebol com arremessos \"Ultra\" desafiando a gravidade neste clássico esportivo da Culture Brain.",
+  "id": "snes_baseball_simulator",
+  "player_en": "Retro sports fans adore its wild Ultra League powers—turning routine innings into comic-book chaos—alongside deep season stat tracking.",
+  "player_pt": "Fãs de esportes retrô adoram os poderes absurdos da Ultra League — transformando entradas comuns em caos — além do ótimo controle de estatísticas.",
+  "pub": "Culture Brain",
+  "reception_en": "Well received in 1991 as an inventive evolution of the NES favorite, balancing realistic baseball rules with crowd-pleasing arcade superpowers.",
+  "reception_pt": "Bem recebido em 1991 como evolução criativa do sucesso de NES, equilibrando regras realistas de beisebol com superpoderes divertidos.",
+  "sources": "SNES release archives; Culture Brain series history",
+  "story_en": "Known officially on the Super NES as Super Baseball Simulator 1.000, Culture Brain's 1991 launch-era sports hit expands on its NES predecessor. Players can enjoy straightforward simulation leagues or switch to Ultra Play, unleashing rocket-powered home runs, disappearing pitches, and invincible fielders.",
+  "story_pt": "Lançado oficialmente no Super NES como Super Baseball Simulator 1.000, o título esportivo de 1991 da Culture Brain expande o sucesso do NES. Os jogadores podem disputar ligas tradicionais ou ativar o modo Ultra Play, liberando home runs com propulsão, arremessos que somem e defensores superpoderosos.",
+  "trivia_en": "Players can customize their own teams down to individual pitcher stamina, batting stats, and Ultra special abilities.",
+  "trivia_pt": "É possível criar e personalizar equipes inteiras, ajustando vigor dos arremessadores, atributos de rebatida e habilidades Ultra.",
+  "x_to_y": [
+    {
+      "game": "Baseball Simulator 1.000 (NES)",
+      "reason_en": "The 8-bit original that introduced Culture Brain's blend of real stats and Ultra powers.",
+      "reason_pt": "O original de 8 bits que apresentou a mistura de estatísticas reais e poderes Ultra.",
+      "type": "series"
+    },
+    {
+      "game": "Super Bases Loaded",
+      "reason_en": "Another popular early-SNES arcade-style baseball favorite with crisp behind-the-batter views.",
+      "reason_pt": "Outro favorito inicial de beisebol no SNES com ótima visão atrás do rebatedor.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "baseball simulator",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

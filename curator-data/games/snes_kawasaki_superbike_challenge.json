@@ -1,0 +1,43 @@
+{
+  "dev": "Lankhor",
+  "genre": "Racing",
+  "hook_en": "Lean hard into hairpin asphalt turns as a Kawasaki factory rider across 14 global circuits in full 16-bit polygon style!",
+  "hook_pt": "Incline a moto nas curvas fechadas como piloto oficial da Kawasaki em 14 circuitos mundiais com visual poligonal em 16 bits!",
+  "id": "snes_kawasaki_superbike_challenge",
+  "player_en": "Sim-minded retro racers respect its Suzuka 8 Hours endurance nod and wireframe-like 3D horizon, while casual players often struggle with its punishing frame rate and twitchy steering.",
+  "player_pt": "Fãs de simulação retrô respeitam a homenagem às 8 Horas de Suzuka e o horizonte em polígonos 3D, enquanto jogadores casuais sofrem com a taxa de quadros baixa e direção sensível.",
+  "pub": "Time Warner Interactive",
+  "reception_en": "Reviewed in 1995 as an ambitious technical effort on 16-bit hardware, critics noted that its flat-shaded 3D track engine ran far smoother on Genesis than on the slower-paced SNES port.",
+  "reception_pt": "Avaliado em 1995 como um esforço técnico ambicioso nos 16 bits, críticos apontaram que o motor 3D de polígonos simples rodava de forma bem mais fluida no Mega Drive do que no port de SNES.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Kawasaki Superbike Challenge)",
+  "story_en": "Developed by French studio Lankhor and published by Time Warner Interactive in 1995, Kawasaki Superbike Challenge puts players onto a Kawasaki ZXR-750 across 14 worldwide tracks, including a grueling Suzuka 8 Hours endurance event. Using a first-person cockpit/handlebar perspective with flat-shaded 3D geometry, it aimed for simulation realism over pure arcade speed.",
+  "story_pt": "Desenvolvido pelo estúdio francês Lankhor e publicado pela Time Warner Interactive em 1995, Kawasaki Superbike Challenge coloca o jogador sobre uma Kawasaki ZXR-750 em 14 pistas pelo mundo, incluindo a prova de resistência 8 Horas de Suzuka. Com visão do guidão e geometria 3D simples, o jogo buscou realismo de simulação em vez de velocidade puramente arcade.",
+  "trivia_en": "In Europe, the game was simply titled Kawasaki Superbikes, and its track designs draw heavily from real-world motorcycle GP venues without formal circuit names.",
+  "trivia_pt": "Na Europa, o jogo saiu apenas como Kawasaki Superbikes, com traçados fortemente inspirados em autódromos reais do mundial de motovelocidade.",
+  "x_to_y": [
+    {
+      "game": "Kawasaki Caribbean Challenge",
+      "reason_en": "The earlier North American SNES Kawasaki racer mixing motorcycles with Jet Skis.",
+      "reason_pt": "O título anterior da Kawasaki no SNES que misturava motos com Jet Skis.",
+      "type": "series"
+    },
+    {
+      "game": "Suzuka 8 Hours",
+      "reason_en": "Namco's arcade-born SNES motorcycle racer centered directly on the famous Japanese endurance race.",
+      "reason_pt": "Jogo de corrida de motos da Namco no SNES focado diretamente na famosa prova japonesa de resistência.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Offers another technical 16-bit cockpit-style motorsport simulation with real-world team branding.",
+      "reason_pt": "Oferece outra simulação técnica de automobilismo nos 16 bits com marca oficial de campeonato.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Kawasaki Superbike Challenge",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

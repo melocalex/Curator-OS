@@ -1,0 +1,36 @@
+{
+  "dev": "Mindscape",
+  "genre": "Action",
+  "hook_en": "Grab your butterfly net and chase runaway sausages, cheese, and croissants across the globe with Chef Pierre!",
+  "hook_pt": "Pegue sua rede de borboleta e persiga salsichas, queijos e croissants fujões pelo mundo com o Chef Pierre!",
+  "id": "snes_out_to_lunch",
+  "player_en": "Remembered fondly for cheerful cartoon humor and wacky food enemies, even as later country kitchens turn surprisingly tricky.",
+  "player_pt": "Lembrado com carinho pelo humor cartunesco alegre e inimigos culinários malucos, mesmo quando as cozinhas avançadas ficam bem desafiadoras.",
+  "pub": "Mindscape",
+  "reception_en": "Liked in its day as a playful, lighthearted platformer with charming culinary personality rather than groundbreaking mechanics.",
+  "reception_pt": "Bem quisto na época como um jogo de plataforma leve e divertido, marcado pelo carisma culinário mais do que por mecânicas inéditas.",
+  "sources": "Libretro DB · Wikipedia (Out to Lunch (video game))",
+  "story_en": "Released by Mindscape in 1993 (and titled Pierre le Chef is... Out to Lunch in Europe), this colorful side-scroller turns dinner prep into an arcade chase. When ingredients revolt and flee across France, Switzerland, Mexico, West Indies, and other themed lands, Pierre armed with a net, flour bombs, and wooden spoon must scoop them back into the pot. Capturing enough runaway dishes unlocks the exit before the clock burns your lunch.",
+  "story_pt": "Lançado pela Mindscape em 1993 (com o título Pierre le Chef is... Out to Lunch na Europa), este plataforma colorido transforma o preparo do jantar em uma perseguição arcade. Quando os ingredientes se rebelam e fogem por França, Suíça, México, Caribe e outros países temáticos, Pierre usa rede, bombas de farinha e colher de pau para recuperá-los. Capturar pratos suficientes libera a saída antes que o relógio queime o almoço.",
+  "trivia_en": "Each country features region-specific runaway food—like jumping tacos in Mexico and bouncing Swiss cheese wheels in the Alps.",
+  "trivia_pt": "Cada país traz comidas fujonas típicas da região — como tacos saltitantes no México e queijos suíços rolantes nos Alpes.",
+  "x_to_y": [
+    {
+      "game": "Super BurgerTime",
+      "reason_en": "Fellow culinary arcade romp where dodging animated food turns into frantic platforming.",
+      "reason_pt": "Outra aventura arcade culinária em que enfrentar comidas animadas vira plataforma frenética.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Alfred Chicken",
+      "reason_en": "Shares cheerful European-style 16-bit mascot charm and colorful stage variety.",
+      "reason_pt": "Compartilha o carisma europeu de mascote em 16 bits e variedade de fases coloridas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Out to Lunch",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

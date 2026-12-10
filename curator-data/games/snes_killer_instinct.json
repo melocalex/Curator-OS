@@ -1,0 +1,43 @@
+{
+  "dev": "Rare",
+  "genre": "Fighting",
+  "hook_en": "Unleash blistering Ultra Combos and jaw-dropping pre-rendered fighters in Rare's ferocious 16-bit arcade conversion!",
+  "hook_pt": "Encaixe Ultra Combos avassaladores com lutadores pré-renderizados nesta conversão feroz do clássico de fliperama da Rare!",
+  "id": "snes_killer_instinct",
+  "player_en": "Fighting-game fans still marvel at how cleanly Rare squeezed the arcade hit onto a black SNES cart, praising its combo-breaker mind games and killer soundtrack.",
+  "player_pt": "Fãs de jogos de luta ainda se impressionam com a competência da Rare ao adaptar o fliperama para o cartucho preto do SNES, elogiando os combo breakers e a trilha sonora pesada.",
+  "pub": "Nintendo",
+  "reception_en": "Killer Instinct earned widespread acclaim on the SNES in 1995 for delivering surprisingly faithful visuals, snappy 60-fps action, and an iconic bundled Killer Cuts music CD.",
+  "reception_pt": "Killer Instinct recebeu amplos elogios no SNES em 1995 por entregar visuais surpreendentemente fiéis ao arcade, ação fluida e o famoso CD musical Killer Cuts na caixa.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Killer Instinct)",
+  "story_en": "Originally a 1994 arcade showcase built by Rare and Midway, Killer Instinct stormed the Super Nintendo in 1995 with a striking black cartridge. Players pit cybernetic ninjas, alien warriors, and fire-breathing skeletons against Ultratech's roster using an inventive auto-double and combo-breaker system that rewards rhythm and anticipation.",
+  "story_pt": "Originalmente lançado nos fliperamas em 1994 pela Rare e Midway, Killer Instinct chegou com força total ao Super Nintendo em 1995 em seu icônico cartucho preto. Lutadores como Jago, Sabrewulf, Fulgore e Cinder disputam o torneio da Ultratech em um sistema fluido de combos contínuos e contra-ataques Combo Breaker.",
+  "trivia_en": "North American launch copies came packed with the Killer Cuts soundtrack CD, while the SNES cart swapped full-motion arcade video for clever background parallax effects.",
+  "trivia_pt": "As primeiras cópias norte-americanas vinham com o CD de áudio Killer Cuts na caixa, enquanto o cartucho substituía os vídeos do arcade por truques inteligentes de camadas no cenário.",
+  "x_to_y": [
+    {
+      "game": "Ultimate Mortal Kombat 3",
+      "reason_en": "Matches Killer Instinct's dark 90s tournament energy, brutal finishers, and fast combos.",
+      "reason_pt": "Compartilha a energia sombria dos torneios dos anos 90, finalizações brutais e combos velozes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ClayFighter 2: Judgment Clay",
+      "reason_en": "Another quirky 16-bit fighter featuring digitized-model brawlers and wild combos.",
+      "reason_pt": "Outro jogo de luta 16 bits com personagens modelados e combos exagerados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Street Fighter Alpha 2",
+      "reason_en": "Another late-era technical showcase pushing the SNES hardware with arcade-grade fighting action.",
+      "reason_pt": "Outro feito técnico tardio que levou o hardware do SNES ao limite nos jogos de luta.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Killer Instinct",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

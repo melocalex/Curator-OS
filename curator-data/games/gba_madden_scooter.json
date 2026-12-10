@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports / Action",
+  "hook_en": "Hit the ramps and string together handheld trick combos in this obscure scooter-themed catalog entry.",
+  "hook_pt": "Encare as rampas e emende combos de manobras neste obscuro título portátil temático de patinete.",
+  "id": "gba_madden_scooter",
+  "player_en": "Curious collectors mainly encounter this listing while sorting through legacy multi-region GBA ROM catalogs and translated dumps.",
+  "player_pt": "Colecionadores curiosos encontram este registro principalmente ao organizar catálogos antigos e compilações multirregionais de ROMs de GBA.",
+  "pub": "Unknown",
+  "reception_en": "No standalone critical consensus exists for this catalog variant due to its unverified translated title.",
+  "reception_pt": "Não há consenso crítico registrado para esta variante de catálogo devido ao título traduzido sem atribuição oficial confirmada.",
+  "sources": "Curator OS Catalog (unverified translated title variant)",
+  "story_en": "Recorded in legacy GBA catalogs as \"Madden scooter,\" this entry appears to stem from an automated or unofficial translation of an extreme-sports or scooter-trick title. Extreme-sports trick games flourished on the Game Boy Advance in the early 2000s, adapting skate, BMX, and scooter arenas into isometric or side-scrolling score-attack formats. Because original release metadata is missing for this specific catalog name, its exact commercial lineage remains unconfirmed.",
+  "story_pt": "Registrado em catálogos antigos de GBA como \"Madden scooter\", este item parece resultar de uma tradução automática ou não oficial de algum jogo de esportes radicais com patinete. Jogos de manobras radicais fizeram sucesso no início da vida do Game Boy Advance, adaptando pistas de skate, BMX e patinete para desafios isométricos ou laterais focados em pontuação. Como faltam metadados oficiais de lançamento para esse nome específico, sua origem comercial exata permanece sem confirmação.",
+  "trivia_en": "Many early GBA digital archives contain machine-translated Chinese release names that diverge sharply from official Western box titles.",
+  "trivia_pt": "Muitos arquivos digitais antigos do GBA preservam nomes traduzidos automaticamente do chinês que diferem bastante dos títulos oficiais ocidentais.",
+  "x_to_y": [
+    {
+      "game": "Razor Freestyle Scooter",
+      "reason_en": "A well-known handheld scooter trick game from the early 2000s built around fast combo runs.",
+      "reason_pt": "Um conhecido jogo portátil de manobras de patinete do início dos anos 2000 focado em combos rápidos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mat Hoffman's Pro BMX",
+      "reason_en": "Captures the same early-GBA extreme sports energy with trick-driven stage objectives.",
+      "reason_pt": "Captura a mesma energia dos esportes radicais do início do GBA com metas baseadas em manobras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Madden scooter",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

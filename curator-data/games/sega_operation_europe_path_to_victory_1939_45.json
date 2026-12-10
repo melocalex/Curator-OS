@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy",
+  "hook_en": "Command Allied or Axis armor across six pivotal World War II European campaigns in Koei's deep wargame!",
+  "hook_pt": "Comande blindados Aliados ou do Eixo por seis campanhas decisivas da Segunda Guerra neste wargame da Koei!",
+  "id": "sega_operation_europe_path_to_victory_1939_45",
+  "player_en": "Hardcore armchair generals prize its meticulous attention to supply lines, morale, and historical tank battles.",
+  "player_pt": "Estrategistas dedicados valorizam a atenção minuciosa às linhas de suprimento, moral das tropas e batalhas históricas de tanques.",
+  "pub": "Koei",
+  "reception_en": "Respected by wargame fans for packing serious tactical depth, historical scenarios, and multi-unit command onto a 16-bit console cartridge.",
+  "reception_pt": "Respeitado por fãs de jogos de guerra por compactar profundidade tática real, cenários históricos e comando de múltiplas unidades em um cartucho de 16 bits.",
+  "sources": "Libretro DB",
+  "story_en": "Part of Koei's Historical Simulation Series, Operation Europe: Path to Victory 1939-45 translates massive World War II theater strategy to the Genesis. Players lead Allied or Axis forces through six famous campaigns—including France 1940, Kursk, Normandy, and the Bulge—coordinating infantry, artillery, and armor while guarding fragile supply routes.",
+  "story_pt": "Parte da renomada série de simulação histórica da Koei, Operation Europe: Path to Victory 1939-45 adapta grandes campanhas da Segunda Guerra Mundial para o Mega Drive. Você comanda forças Aliadas ou do Eixo em seis cenários célebres — como França 1940, Kursk e Normandia — coordenando infantaria, artilharia e suprimentos.",
+  "trivia_en": "Typical of Koei's 16-bit cartridges, the game shipped with a thick manual explaining real-world WWII unit rosters and battlefield morale mechanics.",
+  "trivia_pt": "Como era marca registrada da Koei nos 16 bits, o jogo vinha acompanhado de um manual espesso detalhando divisões históricas da guerra e mecânicas de moral.",
+  "x_to_y": [
+    {
+      "game": "P.T.O.: Pacific Theater of Operations",
+      "reason_en": "Koei's naval counterpart on the Genesis covering World War II across the Pacific Ocean.",
+      "reason_pt": "O equivalente naval da Koei no Mega Drive cobrindo a Segunda Guerra no Oceano Pacífico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aerobiz Supersonic",
+      "reason_en": "Another deeply detailed, menu-driven Koei simulation masterpiece from the same 16-bit era.",
+      "reason_pt": "Outra obra-prima de simulação detalhada da Koei da mesma era de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Operation Europe - Path to Victory 1939-45",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

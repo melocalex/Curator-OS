@@ -1,0 +1,36 @@
+{
+  "dev": "Rare",
+  "genre": "Sports",
+  "hook_en": "Body-slam Hulkamania-era icons across the mat in the very first WWF wrestling cartridge for the Game Boy.",
+  "hook_pt": "Aplique quedas com os ícones da era Hulkamania no primeiro cartucho oficial da WWF para o Game Boy.",
+  "id": "gb_wwf_superstars",
+  "player_en": "Nostalgic players cherish its Golden Era roster—Hulk Hogan, Ultimate Warrior, Randy Savage—and Rare's punchy early-90s chiptune soundtrack.",
+  "player_pt": "Jogadores nostálgicos celebram o elenco da Era de Ouro — Hulk Hogan, Ultimate Warrior, Randy Savage — e as músicas chiptune marcantes da Rare.",
+  "pub": "LJN",
+  "reception_en": "Praised at launch as an accessible, energetic handheld debut for the WWF, even with simple button-mashing grapple mechanics.",
+  "reception_pt": "Elogiado no lançamento como uma estreia portátil divertida e acessível para a WWF, apesar da mecânica simples baseada em rapidez nos botões.",
+  "sources": "Libretro DB · Wikipedia (WWF Superstars) · Wikipedia PT",
+  "story_en": "Developed by Rare and published by LJN in 1991, WWF Superstars was the very first World Wrestling Federation title released for the Game Boy. Despite sharing its name with Technōs Japan's 1989 arcade hit, Rare built an entirely original handheld game starring Hulk Hogan, The Ultimate Warrior, Randy Savage, Ted DiBiase, and Mr. Perfect. Players brawl through single bouts or climb the championship ladder in brisk, arcade-paced matches.",
+  "story_pt": "Desenvolvido pela Rare e publicado pela LJN em 1991, WWF Superstars foi o primeiro título da World Wrestling Federation lançado para o Game Boy. Apesar de dividir o nome com o sucesso de arcade de 1989 da Technōs Japan, a Rare criou um jogo totalmente original estrelado por Hulk Hogan, The Ultimate Warrior, Randy Savage, Ted DiBiase e Mr. Perfect. Os jogadores disputam combates rápidos ou enfrentam a escalada pelo cinturão em partidas com pegada arcade.",
+  "trivia_en": "Because Rare developed it independently for LJN, the Game Boy's WWF Superstars has completely different gameplay and visuals from the Technōs arcade game of the same name.",
+  "trivia_pt": "Por ter sido criado pela Rare para a LJN, o WWF Superstars de Game Boy tem jogabilidade e visual totalmente distintos do arcade homônimo da Technōs.",
+  "x_to_y": [
+    {
+      "game": "WWF Superstars 2 (GB)",
+      "reason_en": "Direct Game Boy sequel adding steel cage matches and faster ring movement.",
+      "reason_pt": "Sequência direta no Game Boy com lutas em jaula e ritmo mais veloz.",
+      "type": "series"
+    },
+    {
+      "game": "Hal Wrestling (GB)",
+      "reason_en": "Early monochrome Game Boy pro-wrestling alternative with crisp ring action.",
+      "reason_pt": "Outra opção clássica de luta livre no Game Boy monocromático com boa ação no ringue.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "WWF Superstars",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

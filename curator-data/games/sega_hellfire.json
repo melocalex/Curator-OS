@@ -1,0 +1,36 @@
+{
+  "dev": "Toaplan",
+  "genre": "Shoot'em Up",
+  "hook_en": "Toggle between four directional laser angles on the fly to survive Toaplan's ferocious, precision-engineered space shooter.",
+  "hook_pt": "Alterne entre quatro direções de disparo na hora H para sobreviver ao implacável shooter espacial da Toaplan.",
+  "id": "sega_hellfire",
+  "player_en": "Hardcore shmup players respect its brutal memorization demands, clever four-way firing switch, and sizzling Mega Drive synth bass.",
+  "player_pt": "Jogadores hardcore de shmup respeitam a exigência implacável de memorização, a troca tática de quatro direções de tiro e o baixo sintético vibrante do Mega Drive.",
+  "pub": "Sega",
+  "reception_en": "Praised on Mega Drive in 1990 for bringing Toaplan's famously punishing arcade design home with sharp visuals and relentless intensity.",
+  "reception_pt": "Elogiado no Mega Drive em 1990 por trazer para casa o design implacável dos arcades da Toaplan com visuais nítidos e intensidade sem trégua.",
+  "sources": "Libretro DB · Wikipedia (Hellfire (video game))",
+  "story_en": "Developed by arcade shmup masters Toaplan in 1989—their very first horizontal shoot 'em up—Hellfire hit the Sega Mega Drive/Genesis in 1990, published by Sega. Piloting the CNCS1 starfighter against the robotic dictator Super Mech's Black Nebula in 2998, you switch between forward, rear, vertical, and diagonal lasers to counter attacks from every screen edge.",
+  "story_pt": "Desenvolvido pelos mestres da Toaplan em 1989 — sendo seu primeiro shoot 'em up horizontal —, Hellfire chegou ao Mega Drive em 1990 pelas mãos da Sega. Pilotando o caça CNCS1 contra a Nebulosa Negra do ditador Super Mech em 2998, você alterna entre lasers frontal, traseiro, vertical e diagonal para conter ataques vindos de todos os lados.",
+  "trivia_en": "Hellfire's Mega Drive conversion was handled by NCS/Masaya alongside Toaplan staff, and is notoriously even tougher in spots than the original arcade cabinet—earning legend status among 16-bit shmup fans.",
+  "trivia_pt": "A conversão de Hellfire para Mega Drive contou com a equipe da NCS/Masaya e ficou famosa por ser ainda mais punitiva em certos trechos do que a própria máquina de fliperama.",
+  "x_to_y": [
+    {
+      "game": "Truxton (Tatsujin)",
+      "reason_en": "Toaplan's iconic vertical shooter sibling on the Sega Mega Drive.",
+      "reason_pt": "O icônico irmão vertical da Toaplan no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zero Wing",
+      "reason_en": "Toaplan's follow-up horizontal Mega Drive shooter famous for its cult intro.",
+      "reason_pt": "O shooter horizontal seguinte da Toaplan no Mega Drive, famoso por sua abertura cult.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Hellfire",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

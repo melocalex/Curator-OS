@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Action / Simulation",
+  "hook_en": "An elusive, little-documented Game Boy catalog entry waiting on the fringes of retro handheld preservation.",
+  "hook_pt": "Um título obscuro e pouco documentado do catálogo de Game Boy que vive à margem da preservação portátil retrô.",
+  "id": "gb_ranch_boy",
+  "player_en": "Only deep-cut ROM collectors and archival explorers tend to encounter this title, mainly out of curiosity toward unlisted or homebrew Game Boy cartridges.",
+  "player_pt": "Apenas colecionadores de acervos completos e pesquisadores digitais costumam topar com este título, atraídos por cartuchos não listados ou produções independentes do portátil.",
+  "pub": "",
+  "reception_en": "No contemporary critical coverage or verified commercial reception records exist for this obscure entry.",
+  "reception_pt": "Não existem análises da época nem registros comerciais verificados sobre a recepção deste título obscuro.",
+  "sources": "Catalog entry (no verified external database metadata available)",
+  "story_en": "Ranch boy does not appear in official Nintendo Game Boy licensing rosters or major retro databases like Libretro or Wikipedia. Like other unverified entries circulating in broad handheld archives, it likely stems from a homebrew build, obscure unlicensed cartridge, or regional ROM curiosity. Without confirmed developer or release records, it remains an undocumented slice of the Game Boy's vast unofficial ecosystem.",
+  "story_pt": "Ranch boy não consta nas listas oficiais de licenciamento da Nintendo nem nos principais bancos de dados retrô, como Libretro ou Wikipédia. Assim como outros registros obscuros em acervos extensos de portáteis, provavelmente trata-se de um projeto homebrew, cartucho não licenciado ou curiosidade regional em ROM. Sem autoria ou lançamento oficial documentados, permanece como um fragmento pouco conhecido do ecossistema paralelo do Game Boy.",
+  "trivia_en": "No verified developer, publisher, or release year is documented for Ranch boy in standard Game Boy catalogs.",
+  "trivia_pt": "Não há desenvolvedora, publicadora ou ano de lançamento confirmados para Ranch boy nos catálogos padrão de Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Harvest Moon GB",
+      "reason_en": "If a cozy handheld ranching adventure is what you are actually looking for on Game Boy.",
+      "reason_pt": "Se o que você procura no Game Boy é uma aventura aconchegante de fazenda e criação.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Survival Kids",
+      "reason_en": "Konami's cult Game Boy Color survival-crafting gem with rich exploration and multiple endings.",
+      "reason_pt": "A joia cult de sobrevivência da Konami no Game Boy Color, cheia de exploração e múltiplos finais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Ranch boy",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

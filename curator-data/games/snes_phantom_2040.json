@@ -1,0 +1,42 @@
+{
+  "dev": "Viacom New Media",
+  "genre": "Action-Adventure",
+  "hook_en": "Swing across a cyberpunk metropolis in this deep Metroidvania adaptation of the cult sci-fi animated series.",
+  "hook_pt": "Balance-se por uma metrópole cyberpunk nesta profunda aventura estilo Metroidvania baseada na série animada cult de ficção científica.",
+  "id": "snes_phantom_2040",
+  "player_en": "Retro fans view it as a hidden gem on SNES, praising its grappling-hook physics, weapon upgrades, and astonishing 20 different endings.",
+  "player_pt": "Fãs retrô o tratam como uma joia escondida do SNES, destacando a física do gancho, as melhorias de armas e incríveis 20 finais diferentes.",
+  "pub": "Viacom New Media",
+  "reception_en": "Praised by critics for surpassing typical licensed cartoon tie-ins with sharp animation, exploration depth, and strong replay value.",
+  "reception_pt": "Elogiado pela crítica por superar adaptações comuns de desenhos animados com animação refinada, exploração profunda e ótimo fator replay.",
+  "sources": "Libretro DB · Wikipedia (Phantom 2040 (video game))",
+  "story_en": "Developed and published by Viacom New Media in 1995, Phantom 2040 reimagines the futuristic cartoon starring Kit Walker Jr., the 24th Phantom. Rather than a linear platformer, it unfolds as an interconnected Metroidvania filled with grappling-hook traversal, cybernetic upgrades, and moral choices that branch toward twenty distinct endings.",
+  "story_pt": "Desenvolvido e publicado pela Viacom New Media em 1995, Phantom 2040 adapta a animação futurista estrelada por Kit Walker Jr., o 24º Fantasma. Em vez de seguir fases lineares, o jogo aposta em um mapa interconectado estilo Metroidvania com gancho retrátil, melhorias cibernéticas e escolhas que levam a vinte finais distintos.",
+  "trivia_en": "The game's storyline wasn't lifted directly from an episode—instead, its branching narrative was crafted specifically to give players 20 unique conclusions.",
+  "trivia_pt": "O enredo não copia nenhum episódio específico da TV; a história foi criada sob medida com ramificações que geram 20 desfechos possíveis.",
+  "x_to_y": [
+    {
+      "game": "Super Metroid",
+      "reason_en": "The gold standard of SNES interconnected exploration, upgrades, and atmospheric sci-fi backtracking.",
+      "reason_pt": "O padrão ouro do SNES em exploração interconectada, melhorias e atmosfera de ficção científica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bionic Commando",
+      "reason_en": "If swinging around levels with a trusty grappling hook is your favorite mechanic.",
+      "reason_pt": "Se balançar pelos cenários com um gancho é a sua mecânica favorita.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Demolition Man",
+      "reason_en": "Another stylish mid-90s licensed sci-fi action game with punchy combat and dark futurism.",
+      "reason_pt": "Outro jogo de ação licenciado dos anos 90 com combate ágil e estética futurista sombria.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Phantom 2040",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

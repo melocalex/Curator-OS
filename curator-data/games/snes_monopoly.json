@@ -1,0 +1,42 @@
+{
+  "dev": "Sculptured Software / Parker Brothers",
+  "genre": "Board",
+  "hook_en": "Buy properties, build hotels, and bankrupt friends on your TV without losing a single paper bill under the couch.",
+  "hook_pt": "Compre propriedades, erga hotéis e leve amigos à falência na TV sem perder nenhuma nota de papel debaixo do sofá.",
+  "id": "snes_monopoly",
+  "player_en": "Board-game fans appreciate the crisp isometric board view, brisk animated dice rolls, and pass-the-controller multiplayer up to eight players.",
+  "player_pt": "Fãs de jogos de tabuleiro curtem a visão isométrica limpa, as rolagens animadas ágeis e o multiplayer passando o controle para até oito jogadores.",
+  "pub": "Parker Brothers / Tomy",
+  "reception_en": "Critics found the SNES Monopoly a faithful, cleanly presented digital conversion of the tabletop classic, though its slow AI turns and lack of major twists kept excitement tied to multiplayer nights.",
+  "reception_pt": "Críticos acharam o Monopoly de SNES uma conversão digital fiel e bem apresentada do clássico de tabuleiro, embora os turnos lentos da IA tornassem o multiplayer local o grande atrativo.",
+  "sources": "Libretro DB · Wikipedia (Monopoly video games)",
+  "story_en": "Adapted by Sculptured Software and published by Parker Brothers in 1992–1993 (and Tomy in Japan), Monopoly brings the classic real-estate board game to the Super Nintendo. Players select iconic tokens, trade properties, manage auctions, and customize house rules with up to eight human or AI rivals.",
+  "story_pt": "Adaptado pela Sculptured Software e publicado pela Parker Brothers entre 1992 e 1993 (e pela Tomy no Japão), Monopoly leva o clássico imobiliário ao Super Nintendo. Os jogadores escolhem peças icônicas, negociam propriedades, participam de leilões e ajustam regras para até oito participantes humanos ou controlados pela IA.",
+  "trivia_en": "Despite having only two controller ports on the SNES, the cartridge supports up to eight players simply by passing a single pad around the room.",
+  "trivia_pt": "Mesmo com apenas duas entradas de controle no SNES, o cartucho aceita até oito jogadores permitindo passar um único controle pela sala.",
+  "x_to_y": [
+    {
+      "game": "Clue",
+      "reason_en": "Another faithful Parker Brothers parlor board-game adaptation on the SNES.",
+      "reason_pt": "Outra adaptação fiel de jogo de tabuleiro clássico da Parker Brothers no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Battleship",
+      "reason_en": "Turns another beloved tabletop strategy game into crisp 16-bit couch competition.",
+      "reason_pt": "Transforma outro clássico de tabuleiro estratégico em disputa 16 bits no sofá.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wheel of Fortune",
+      "reason_en": "Offers easygoing pass-the-pad living-room competition on Super Nintendo.",
+      "reason_pt": "Oferece competição descontraída de sala de estar passando o controle no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Monopoly",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

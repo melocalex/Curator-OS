@@ -1,0 +1,36 @@
+{
+  "dev": "Twilight Games",
+  "genre": "Platform",
+  "hook_en": "Peck, glide, and dive-bomb through surreal vertical levels as a heroic rooster battling the sinister Meka Chickens.",
+  "hook_pt": "Bique, plane e dê rasantes por fases verticais surreais com um galo heróico enfrentando as sinistras Meka Chickens.",
+  "id": "snes_alfred_chicken",
+  "player_en": "Fans of offbeat British platformers appreciate its quirky balloon-diving physics and hidden secrets, despite unforgiving blind drops.",
+  "player_pt": "Fãs de jogos britânicos excêntricos curtem a física peculiar de mergulho em balões e os segredos escondidos, apesar de quedas cegas punitivas.",
+  "pub": "Mindscape",
+  "reception_en": "Received mixed-to-positive marks in Europe and North America for colorful eccentric charm, though some critics found the vertical scrolling disorienting.",
+  "reception_pt": "Teve notas mistas a positivas na Europa e América do Norte pelo charme excêntrico e colorido, embora a rolagem vertical tenha desorientado parte da crítica.",
+  "sources": "Libretro DB; Wikipedia (Alfred Chicken); Wikipedia PT",
+  "story_en": "Created by British developer Twilight and published by Mindscape across multiple systems in 1993 and 1994, Alfred Chicken brings quirky European arcade design to the Super NES. Players guide Alfred up and down maze-like stages, pecking switches, diving onto balloons, and rescuing kidnapped chicks from the robotic Meka Chickens.",
+  "story_pt": "Criado pelo estúdio britânico Twilight e publicado pela Mindscape em vários sistemas entre 1993 e 1994, Alfred Chicken leva o design europeu excêntrico ao Super NES. Os jogadores guiam Alfred por fases verticais em labirinto, bicando interruptores, mergulhando em balões e resgatando pintinhos das robóticas Meka Chickens.",
+  "trivia_en": "A Europe-only remake called Alfred's Adventure launched on Game Boy Color in 2000, followed by a PlayStation release in 2002.",
+  "trivia_pt": "Um remake exclusivo da Europa chamado Alfred's Adventure saiu para Game Boy Color em 2000, seguido por uma versão de PlayStation em 2002.",
+  "x_to_y": [
+    {
+      "game": "James Pond II: Codename: RoboCod",
+      "reason_en": "Fellow British-made 16-bit mascot platformer packed with whimsical secrets and unusual movement.",
+      "reason_pt": "Outro plataforma britânico 16-bit de mascote cheio de segredos curiosos e movimentação peculiar.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zool",
+      "reason_en": "Colorful Amiga-born 16-bit platformer with fast vertical exploration and European flair.",
+      "reason_pt": "Plataforma colorido nascido no Amiga com exploração vertical ágil e estilo europeu.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Alfred Chicken",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

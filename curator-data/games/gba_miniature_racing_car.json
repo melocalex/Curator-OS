@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "Zip miniature racers around tabletop bends and obstacle-filled circuits in this translated GBA racing catalog entry.",
+  "hook_pt": "Acelere carrinhos em miniatura por curvas apertadas e pistas cheias de obstáculos neste registro traduzido de corrida no GBA.",
+  "id": "gba_miniature_racing_car",
+  "player_en": "Fans of overhead toy-car racers look for listings like this when hunting down Micro Machines and Choro Q-style GBA cartridges.",
+  "player_pt": "Fãs de corridas aéreas com carrinhos de brinquedo procuram registros assim ao buscar cartuchos do estilo Micro Machines e Choro Q no GBA.",
+  "pub": "Unknown",
+  "reception_en": "No standalone critical reviews are documented under this literal translated catalog title.",
+  "reception_pt": "Não há análises críticas documentadas sob este título de catálogo traduzido literalmente.",
+  "sources": "Curator OS Catalog (unverified translated title variant)",
+  "story_en": "Indexed as \"Miniature racing car,\" this entry stems from a literal Chinese-to-English catalog translation of a toy-scale racing title on the Game Boy Advance. Miniature racers—whether top-down tabletop games like Micro Machines or deformed toy-car circuits like Gadget Racers—were a staple of portable racing libraries. Because the original release ID is not confirmed for this string, exact developer and year credits remain unverified.",
+  "story_pt": "Indexado como \"Miniature racing car\", este registro vem de uma tradução literal do chinês para o inglês de algum jogo de corrida em escala miniatura do Game Boy Advance. Corridas com carrinhos em miniatura — fossem em visão aérea como Micro Machines ou em pistas caricatas como Gadget Racers — marcaram presença constante no catálogo portátil. Sem confirmação do código original para essa grafia, o estúdio e o ano exatos permanecem não verificados.",
+  "trivia_en": "In Chinese gaming catalogs, toy-car racing series like Micro Machines and Choro Q are frequently grouped under literal \"miniature racing\" descriptors.",
+  "trivia_pt": "Em catálogos chineses de jogos, séries de corrida com carrinhos de brinquedo como Micro Machines e Choro Q costumam receber nomes literais ligados a \"corrida em miniatura\".",
+  "x_to_y": [
+    {
+      "game": "Micro Machines (GBA)",
+      "reason_en": "Classic overhead tabletop racing through kitchens, desks, and backyard hazards.",
+      "reason_pt": "Corrida clássica com visão superior sobre mesas, cozinhas e jardins cheios de obstáculos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gadget Racers",
+      "reason_en": "Brings customizable Choro Q miniature cars and whimsical tracks to the GBA.",
+      "reason_pt": "Traz carrinhos personalizáveis da linha Choro Q e pistas inventivas ao GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Miniature racing car",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

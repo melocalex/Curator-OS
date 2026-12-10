@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action-Adventure / Platformer",
+  "hook_en": "Jet across the globe as Donald Duck with a trusty plunger gun, solving light Metroidvania puzzles to unlock King Garuzia's lost treasure.",
+  "hook_pt": "Viaje pelo mundo com o Pato Donald armado com seu disparador de desentupidores, resolvendo enigmas para encontrar o tesouro do Rei Garuzia.",
+  "id": "sega_quackshot",
+  "player_en": "Beloved by Mega Drive fans for its catchy soundtrack, expressive Donald animation, and satisfying globe-trotting item progression.",
+  "player_pt": "Amado pelos fãs de Mega Drive pela trilha contagiante, pela animação expressiva do Donald e pela progressão gratificante de itens ao redor do mundo.",
+  "pub": "Sega",
+  "reception_en": "Universally acclaimed upon its 1991 release as one of Sega's finest Disney collaborations, celebrated for marrying crisp platforming with adventure exploration.",
+  "reception_pt": "Amplamente aclamado em 1991 como uma das melhores parcerias entre Sega e Disney, celebrado por unir plataforma precisa e exploração aventureira.",
+  "sources": "Libretro DB",
+  "story_en": "Developed internally at Sega alongside Castle of Illusion by members of the Illusion series team, QuackShot lets players fly the Plane between Duckburg, Mexico, Transylvania, and Egypt. Rather than linear stage progression, stages interlock: finding special plungers that stick to walls or pepper rounds in one country unlocks secret paths in another. Donald's fiery temper even triggers an unstoppable dash when he collects chili peppers.",
+  "story_pt": "Desenvolvido internamente pela Sega em paralelo a Castle of Illusion, QuackShot permite voar de avião entre Patópolis, México, Transilvânia e Egito. Em vez de seguir fases estritamente lineares, os mapas se conectam: itens como desentupidores vermelhos que grudam na parede obtidos em um país abrem novos caminhos em outro. Ao comer pimentas, o famoso temperamento explosivo do Donald ainda ativa uma investida imparável.",
+  "trivia_en": "In Japan and Europe, QuackShot was bundled with Castle of Illusion on a single Sega Saturn compilation and later honored in the \"I Love Mickey & Donald\" Genesis duo pack.",
+  "trivia_pt": "No Japão e na Europa, QuackShot chegou a ser relançado ao lado de Castle of Illusion em coletâneas especiais, consolidando a dupla de ouro da Disney no Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Castle of Illusion Starring Mickey Mouse",
+      "reason_en": "Developed in parallel by Sega's internal team with the same Disney 16-bit magic.",
+      "reason_pt": "Desenvolvido em paralelo pela mesma equipe interna da Sega com a mesma magia Disney em 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "World of Illusion Starring Mickey Mouse and Donald Duck",
+      "reason_en": "Reunites Mickey and Donald in an enchanting co-op Genesis adventure.",
+      "reason_pt": "Reúne Mickey e Donald em uma encantadora aventura cooperativa no Mega Drive.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "QuackShot Starring Donald Duck",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

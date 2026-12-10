@@ -1,0 +1,36 @@
+{
+  "dev": "ASCII Entertainment",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Descend into a shifting subterranean labyrinth where every step tests your custom party's survival.",
+  "hook_pt": "Desça por um labirinto subterrâneo mutável onde cada passo testa a sobrevivência do seu grupo.",
+  "id": "snes_wizardry_v_heart_of_the_maelstrom",
+  "player_en": "Hardcore RPG fans love its ruthless permadeath stakes, deep character classes, and atmospheric music, though mapping the maze requires patience.",
+  "player_pt": "Fãs de RPG hardcore adoram o risco real de perda de personagens, as classes profundas e a trilha atmosférica, embora mapear o labirinto exija paciência.",
+  "pub": "Capcom",
+  "reception_en": "Praised by strategy and CRPG fans for bringing an authentic, uncompromising PC dungeon crawl to the SNES with sharp console menus and music.",
+  "reception_pt": "Elogiado por fãs de estratégia e CRPGs por levar ao SNES uma exploração de masmorras autêntica e sem concessões, com menus práticos e ótima trilha sonora.",
+  "sources": "Libretro DB · Wikipedia (Wizardry V: Heart of the Maelstrom)",
+  "story_en": "Originally designed by Roe R. Adams III and Sir-Tech for home computers in 1988, Wizardry V expanded the series with roaming NPCs, swimming sections, and sprawling non-linear floors. ASCII Entertainment crafted the Super Famicom adaptation, which Capcom published in North America in 1994. Players assemble a six-member party to rescue the Gatekeeper from the chaotic Heart of the Maelstrom, navigating dark corridors and riddles in classic first-person perspective.",
+  "story_pt": "Originalmente criado por Roe R. Adams III e pela Sir-Tech para computadores em 1988, Wizardry V expandiu a série com NPCs errantes, trechos submersos e andares amplos não lineares. A ASCII Entertainment produziu a adaptação de Super Famicom, publicada pela Capcom na América do Norte em 1994. O jogador monta um grupo de seis aventureiros para resgatar o Guardião no caótico Coração do Maelstrom, enfrentando enigmas e corredores sombrios em primeira pessoa.",
+  "trivia_en": "Unlike earlier Wizardry entries, Heart of the Maelstrom introduced interactive NPCs who wander the dungeon and trade clues or items with your party.",
+  "trivia_pt": "Diferente dos jogos anteriores da série, Heart of the Maelstrom introduziu NPCs interativos que circulam pela masmorra trocando pistas e itens.",
+  "x_to_y": [
+    {
+      "game": "Wizardry V - Saika no Chuushin",
+      "reason_en": "The original 1992 Japanese Super Famicom release of this same scenario.",
+      "reason_pt": "A edição japonesa original de 1992 deste mesmo capítulo no Super Famicom.",
+      "type": "series"
+    },
+    {
+      "game": "Eye of the Beholder",
+      "reason_en": "Another classic Western CRPG dungeon crawler faithfully ported to SNES.",
+      "reason_pt": "Outro clássico CRPG ocidental de masmorras adaptado fielmente para o SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wizardry V - Heart of the Maelstrom",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

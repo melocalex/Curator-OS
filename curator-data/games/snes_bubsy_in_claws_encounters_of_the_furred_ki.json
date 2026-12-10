@@ -1,0 +1,36 @@
+{
+  "dev": "Accolade",
+  "genre": "Platform",
+  "hook_en": "Sprint, glide, and wisecrack through yarn-obsessed alien Woolies in Accolade's high-speed 1993 mascot debut.",
+  "hook_pt": "Dispare em alta velocidade, plane e solte tiradas sarcásticas contra os alienígenas Woolies na estreia do mascote Bubsy em 1993.",
+  "id": "snes_bubsy_in_claws_encounters_of_the_furred_ki",
+  "player_en": "Retro players fondly quote Bubsy's cheeky one-liners and remember his Sonic-inspired speed, while infamously groaning at blind leaps and one-hit deaths.",
+  "player_pt": "Jogadores retrô ainda citam as frases irônicas de Bubsy e sua velocidade inspirada em Sonic, embora reclamem dos saltos cegos e da morte com apenas um toque.",
+  "pub": "Accolade",
+  "reception_en": "Initially hyped at launch with enthusiastic previews for its bright visuals and digitized voice clips, retrospective criticism has been far harsher on its slippery momentum and fragile health.",
+  "reception_pt": "Badalado no lançamento pelo visual vibrante e falas digitalizadas, o jogo recebeu avaliações bem mais duras com o tempo devido à inércia escorregadia e à fragilidade de morrer em um golpe.",
+  "sources": "Libretro DB · Wikipedia (Bubsy in Claws Encounters of the Furred Kind)",
+  "story_en": "Developed and published by Accolade for the SNES in 1993, Bubsy in: Claws Encounters of the Furred Kind aimed to give Nintendo's console a fast-talking, Sonic-style mascot. Players guide Bubsy across 16 sprawling chapters—gliding over gaps and pouncing on yarn-stealing Woolie aliens—while absorbing the bobcat's constant fourth-wall quips.",
+  "story_pt": "Desenvolvido e publicado pela Accolade para o SNES em 1993, Bubsy in: Claws Encounters of the Furred Kind tentou dar ao console da Nintendo um mascote veloz ao estilo Sonic. Ao longo de 16 capítulos amplos, você plana por abismos e pula sobre os alienígenas Woolies para recuperar novelos de lã roubados.",
+  "trivia_en": "Bubsy's voice was recorded by veteran voice actor Brian Silva, and the game's title riffs on Steven Spielberg's sci-fi film Close Encounters of the Third Kind.",
+  "trivia_pt": "A voz de Bubsy foi gravada pelo dublador Brian Silva, e o título original faz trocadilho com o clássico de ficção científica Contatos Imediatos do Terceiro Grau.",
+  "x_to_y": [
+    {
+      "game": "Bubsy II",
+      "reason_en": "The 1994 sequel introducing a museum hub, minigames, and a more forgiving health bar.",
+      "reason_pt": "A sequência de 1994 que adicionou museu central, minigames e barra de energia.",
+      "type": "series"
+    },
+    {
+      "game": "Rocky Rodent",
+      "reason_en": "Another fast, quirky 1993 SNES mascot platformer brimming with 90s attitude.",
+      "reason_pt": "Outro plataforma de mascote ágil e excêntrico de 1993 no SNES cheio de atitude noventista.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Bubsy in - Claws Encounters of the Furred Kind",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

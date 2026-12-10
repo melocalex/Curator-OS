@@ -1,0 +1,42 @@
+{
+  "dev": "Data East",
+  "genre": "Action",
+  "hook_en": "Transform between agile monkey boy and club-swinging hero in Data East's vibrant Joe & Mac spin-off.",
+  "hook_pt": "Alterne entre garoto ágil e macaco travesso neste derivado vibrante de Joe & Mac criado pela Data East.",
+  "id": "snes_congo_s_caper",
+  "player_en": "Platformer fans praise its snappy pacing, bright cartoon animations, and the clever risk-reward ruby transformation system.",
+  "player_pt": "Fãs de plataforma elogiam o ritmo ágil, as animações cartunescas coloridas e o sistema inteligente de transformação com rubis.",
+  "pub": "Data East",
+  "reception_en": "Received warmly as a charming, accessible 16-bit platformer, later earning renewed appreciation on Nintendo Switch Online.",
+  "reception_pt": "Recebido com simpatia como um plataforma acessível e carismático nos 16 bits, ganhando novo fôlego anos depois no Nintendo Switch Online.",
+  "sources": "Libretro DB · Wikipedia (Congo's Caper)",
+  "story_en": "Released in Japan in 1992 as Tatakae Genshijin 2: Rookie no Bōken and localized in North America in 1993, Congo's Caper serves as a cheerful spin-off to Data East's Joe & Mac. When a demon kidnaps his friend Congette, the half-human, half-monkey hero dashes across 35 lively stages from prehistoric jungles to volcanic peaks. Taking a hit shrinks him back into a tiny monkey, while collecting red rubies upgrades him into Super Congo with devastating leaps and spins.",
+  "story_pt": "Lançado no Japão em 1992 como Tatakae Genshijin 2 e trazido ao Ocidente em 1993, Congo's Caper é um derivado bem-humorado de Joe & Mac feito pela Data East. Quando um demônio rapta sua amiga Congette, o herói meio-humano, meio-macaco atravessa 35 fases coloridas de selvas a vulcões. Levar um golpe o transforma em um macaquinho frágil, enquanto coletar rubis ativa a forma Super Congo com saltos e giros poderosos.",
+  "trivia_en": "In Japan the game was marketed directly as a sequel in the Tatakae Genshijin (Joe & Mac) line, even though the Western release renamed it Congo's Caper.",
+  "trivia_pt": "No Japão, o jogo foi vendido diretamente como sequência da série Tatakae Genshijin (Joe & Mac), enquanto no Ocidente ganhou o título independente Congo's Caper.",
+  "x_to_y": [
+    {
+      "game": "Joe & Mac",
+      "reason_en": "The caveman arcade hit that launched Data East's prehistoric platformer series.",
+      "reason_pt": "O sucesso de fliperama dos homens das cavernas que deu origem à série da Data East.",
+      "type": "series"
+    },
+    {
+      "game": "Joe & Mac 2: Lost in the Tropics",
+      "reason_en": "The official SNES follow-up expanding caveman co-op with village upgrades and RPG touches.",
+      "reason_pt": "A sequência oficial no SNES com modo cooperativo, vila e toques de RPG.",
+      "type": "series"
+    },
+    {
+      "game": "Chuck Rock",
+      "reason_en": "Another playful prehistoric platformer packed with goofy dinosaurs and bright colors.",
+      "reason_pt": "Outro plataforma pré-histórico bem-humorado cheio de dinossauros caricatos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Congo's Caper",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

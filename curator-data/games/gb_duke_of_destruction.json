@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An elusive, minimally documented Game Boy entry preserved in archival ROM sets under the title Duke of Destruction.",
+  "hook_pt": "Um título misterioso e pouco documentado do catálogo retrô de Game Boy, preservado em arquivos sob o nome Duke of Destruction.",
+  "id": "gb_duke_of_destruction",
+  "player_en": "Retro preservationists catalog oddities like this to keep track of obscure unlicensed releases, prototypes, and regional curiosities.",
+  "player_pt": "Preservacionistas retrô catalogam raridades assim para mapear lançamentos não licenciados, protótipos e curiosidades regionais.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary mainstream reviews or official commercial release records survive for this obscure title.",
+  "reception_pt": "Não há registros de análises contemporâneas da imprensa especializada ou de lançamento comercial oficial para este título obscuro.",
+  "sources": "Curator OS Archive",
+  "story_en": "Unlike licensed retail staples of the Game Boy library, Duke of Destruction lacks verified commercial release records from Nintendo or major third-party publishers. Entries with sparse metadata in emulation archives typically stem from homebrew experiments, unlicensed cartridges, or mislabeled regional dumps. Documenting its presence ensures the museum archive reflects both celebrated hits and obscure fringe curiosities.",
+  "story_pt": "Ao contrário dos lançamentos oficiais licenciados do Game Boy, Duke of Destruction não possui registros comerciais confirmados pela Nintendo ou grandes distribuidoras. Títulos com pouca documentação em acervos de emulação costumam vir de projetos homebrew, cartuchos não licenciados ou dumps com nomes alternativos. Registrar sua existência garante que o museu preserve tanto grandes sucessos quanto curiosidades obscuras.",
+  "trivia_en": "Game Boy preservation databases frequently uncover dozens of uncredited homebrew demos and pirate carts alongside the console's roughly 1,000 official releases.",
+  "trivia_pt": "Bancos de preservação do Game Boy frequentemente revelam dezenas de demos independentes e cartuchos paralelos sem créditos ao lado dos cerca de mil lançamentos oficiais do portátil.",
+  "x_to_y": [
+    {
+      "game": "Duke Nukem",
+      "reason_en": "Offers a documented, licensed handheld action-platformer sharing the 'Duke' moniker.",
+      "reason_pt": "Oferece uma aventura portátil oficial e bem documentada que compartilha o nome 'Duke'.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Fist of the North Star",
+      "reason_en": "Another rugged, niche 8-bit portable brawler from the classic Game Boy era.",
+      "reason_pt": "Outro jogo de ação 8 bits de nicho e estilo bruto da era clássica do Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Duke of destruction",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

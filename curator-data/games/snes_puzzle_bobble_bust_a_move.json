@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Puzzle",
+  "hook_en": "Bank colorful bubbles off the arena walls in Taito's endlessly replayable SNES puzzle hit, released across regions under both iconic titles.",
+  "hook_pt": "Rebata bolhas coloridas nas paredes neste sucesso viciante de quebra-cabeça da Taito para SNES, lançado sob seus dois títulos clássicos.",
+  "id": "snes_puzzle_bobble_bust_a_move",
+  "player_en": "Whether playing solo puzzle stages or head-to-head matches, fans consider this dual-titled SNES release one of the console's ultimate couch-multiplayer staples.",
+  "player_pt": "Seja no modo solo ou no duelo local, fãs consideram esta edição do SNES um dos títulos definitivos para partidas rápidas no sofá.",
+  "pub": "Taito",
+  "reception_en": "Like its Japanese and North American counterparts, the European edition earned strong praise for effortless controls and timeless arcade replayability.",
+  "reception_pt": "Assim como suas contrapartes japonesa e norte-americana, a edição europeia recebeu elogios pela jogabilidade imediata e pelo fator replay inesgotável.",
+  "sources": "Libretro DB",
+  "story_en": "In Europe, Taito's 1995 Super NES port of its arcade sensation carried both names on the title banner—Puzzle Bobble: Bust-A-Move—bridging the original Japanese branding and the Western localization. Beneath the dual name sits the exact same crisp bubble-launching puzzle duel featuring Bub and Bob.",
+  "story_pt": "Na Europa, a conversão de 1995 da sensação dos fliperamas da Taito carregou os dois nomes — Puzzle Bobble: Bust-A-Move — unindo a marca japonesa original e o título ocidental. Sob o nome duplo está exatamente a mesma disputa afiada de estourar bolhas com Bub e Bob.",
+  "trivia_en": "European cartridges and box art paired both titles so players familiar with either arcade marquee could immediately recognize the game.",
+  "trivia_pt": "Cartuchos e caixas europeias combinaram os dois nomes para que jogadores acostumados a qualquer um dos letreiros de arcade reconhecessem o jogo de imediato.",
+  "x_to_y": [
+    {
+      "game": "Puzzle Bobble",
+      "reason_en": "The original Japanese and arcade release of the exact same bubble-matching classic.",
+      "reason_pt": "A versão original japonesa e de arcade do mesmo clássico de combinar bolhas.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby's Avalanche",
+      "reason_en": "Another vibrant SNES competitive falling-block puzzle game built for two-player duels.",
+      "reason_pt": "Outro vibrante quebra-cabeça competitivo do SNES feito sob medida para duelos entre amigos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Puzzle Bobble - Bust-A-Move",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

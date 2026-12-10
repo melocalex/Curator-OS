@@ -1,0 +1,36 @@
+{
+  "dev": "Square",
+  "genre": "RPG",
+  "hook_en": "Mario teams up with Bowser, Peach, and a cosmic crew in Square's playful isometric RPG packed with timed button hits and sharp comedy.",
+  "hook_pt": "Mario une forças a Bowser, Peach e novos aliados neste RPG isométrico da Square cheio de humor, golpes cronometrados e ritmo ágil.",
+  "id": "snes_super_mario_rpg",
+  "player_en": "Fans love timing button presses for extra damage and defense, hunting down hidden Culex boss battles, and soaking in the slapstick character animations.",
+  "player_pt": "Os jogadores adoram acertar o tempo dos ataques e defesas, enfrentar o chefe secreto Culex e curtir o humor pastelão das animações.",
+  "pub": "Nintendo",
+  "reception_en": "Widely praised at launch for its lively pre-rendered visuals, humor, and approachable combat, it became a beloved SNES swan song and spawned the Paper Mario and Mario & Luigi lines.",
+  "reception_pt": "Elogiado no lançamento pelo visual pré-renderizado vibrante, humor afiado e combate acessível, virou uma despedida marcante do SNES e inspirou Paper Mario e Mario & Luigi.",
+  "sources": "Libretro DB · Wikipedia (Super Mario RPG)",
+  "story_en": "Directed by Chihiro Fujioka and Yoshihiko Maekawa with Shigeru Miyamoto producing, Square brought Nintendo's mascot into a full-fledged RPG powered by the SA-1 enhancement chip. Its isometric world combined platforming jumps with turn-based battles where timed button presses boosted attacks and blocks. Yoko Shimomura's energetic soundtrack helped cement the collaboration as a late-era SNES milestone.",
+  "story_pt": "Dirigido por Chihiro Fujioka e Yoshihiko Maekawa com produção de Shigeru Miyamoto, o projeto da Square levou o mascote da Nintendo a um RPG completo turbinado pelo chip SA-1. O mundo isométrico misturava saltos de plataforma a batalhas por turnos em que apertar o botão na hora certa potencializava ataques e defesas. A trilha vibrante de Yoko Shimomura coroou essa parceria histórica no fim da era SNES.",
+  "trivia_en": "It was the final Mario game released for the Super Nintendo, and its original characters Geno and Mallow remain fan favorites owned by Square Enix.",
+  "trivia_pt": "Foi o último jogo do Mario lançado para o Super Nintendo, e personagens inéditos como Geno e Mallow seguem até hoje sob direitos da Square Enix.",
+  "x_to_y": [
+    {
+      "game": "Paper Mario",
+      "reason_en": "Nintendo's spiritual successor that carried forward timed action commands and lighthearted RPG storytelling.",
+      "reason_pt": "Sucessor espiritual que manteve os comandos de ação cronometrados e o tom leve de comédia.",
+      "type": "series"
+    },
+    {
+      "game": "Chrono Trigger",
+      "reason_en": "Another Square SNES RPG masterpiece blending brisk pacing, expressive sprites, and unforgettable music.",
+      "reason_pt": "Outro clássico de RPG da Square no SNES com ritmo ágil, sprites expressivos e trilha inesquecível.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Super Mario RPG: Legend of the Seven Stars",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Sports",
+  "hook_en": "Step up to the plate with Baltimore's Iron Man in a gritty, TV-broadcast-styled 16-bit baseball port.",
+  "hook_pt": "Vá para o bastão com o astro de Baltimore neste jogo de beisebol 16-bit com cara de transmissão televisiva.",
+  "id": "snes_cal_ripken_jr_baseball",
+  "player_en": "Retro baseball fans note its roots in Cinemaware's TV Sports series, though many prefer Ken Griffey Jr. Presents Major League Baseball for tighter SNES controls.",
+  "player_pt": "Fãs de beisebol retrô reconhecem suas raízes na série TV Sports da Cinemaware, embora muitos prefiram Ken Griffey Jr. pelos controles mais afiados no SNES.",
+  "pub": "Mindscape",
+  "reception_en": "Contemporary reviews appreciated the digitized player sprites and stadium scoreboard polish, while finding batting timing awkward compared to Super Bases Loaded.",
+  "reception_pt": "Análises da época elogiaram os sprites digitalizados e o placar estilo TV, mas consideraram o tempo das rebatidas travado frente a Super Bases Loaded.",
+  "sources": "Libretro DB · Wikipedia (Cal Ripken Jr. Baseball)",
+  "story_en": "Developed by Beam Software and published by Mindscape in 1992–1993, Cal Ripken Jr. Baseball adapts Cinemaware's computer title TV Sports: Baseball for 16-bit consoles. Endorsed by Baltimore Orioles legend Cal Ripken Jr., the game offers full-season scheduling, custom lineups, and angled behind-the-plate batting duels.",
+  "story_pt": "Desenvolvido pela Beam Software e publicado pela Mindscape entre 1992 e 1993, Cal Ripken Jr. Baseball adapta o título de computador TV Sports: Baseball para os consoles de 16-bit. Endossado pela lenda do Baltimore Orioles, o jogo traz temporadas completas, escalações personalizadas e duelos vistos por trás do rebatedor.",
+  "trivia_en": "Despite starring Hall of Famer Cal Ripken Jr. on the box art, the cartridge lacks an official MLB team license, relying on fictionalized city squads instead.",
+  "trivia_pt": "Apesar de estampar o craque Cal Ripken Jr. na capa, o cartucho não possui licença oficial das equipes da MLB, utilizando times fictícios por cidade.",
+  "x_to_y": [
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "Nintendo's beloved SNES baseball benchmark offering snappier arcade batting and humor.",
+      "reason_pt": "O grande marco do beisebol no SNES da Nintendo, com rebatidas mais ágeis e bom humor.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Bases Loaded",
+      "reason_en": "Another foundational 16-bit SNES baseball simulation with classic behind-the-pitcher angles.",
+      "reason_pt": "Outra base clássica do beisebol 16-bit no SNES com câmera tradicional por trás do arremessador.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Cal Ripken Jr. Baseball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

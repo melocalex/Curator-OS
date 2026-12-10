@@ -1,0 +1,37 @@
+{
+  "dev": "GameVision",
+  "genre": "Puzzle",
+  "hook_en": "Smash blocks, dodge quirky foes, and unlock every exit in a brisk South Korean arcade puzzle-platformer.",
+  "hook_pt": "Quebre blocos, desvie de inimigos peculiares e abra a saída em um ágil puzzle-plataforma sul-coreano de fliperama.",
+  "id": "gba_tang_tang",
+  "player_en": "Retro puzzle fans cherish it as a hidden GBA gem with clear Solomon's Key and Bubble Bobble DNA.",
+  "player_pt": "Fãs de quebra-cabeça retrô valorizam o título como uma joia escondida do GBA com forte inspiração em Solomon's Key e Bubble Bobble.",
+  "pub": "Take-Two Interactive",
+  "reception_en": "Reception was mixed-to-positive, with reviewers enjoying its snappy arcade puzzle loop while noting repetitive stage aesthetics.",
+  "reception_pt": "A recepção variou de mista a positiva, com elogios ao ciclo viciante de puzzle arcade, apesar da repetição visual em algumas fases.",
+  "release_date": "2001-08-28",
+  "sources": "Libretro DB · Wikipedia (Tang Tang)",
+  "story_en": "Originally created for arcades in 2000 by South Korean studio Excellent Soft Design (ESD), Tang Tang was ported to the Game Boy Advance by GameVision and published by Take-Two Interactive in 2001. Players clear compact single-screen stages by breaking and generating blocks, defeating monsters, and collecting keys before time expires.",
+  "story_pt": "Criado originalmente para fliperamas em 2000 pelo estúdio sul-coreano Excellent Soft Design (ESD), Tang Tang ganhou versão para Game Boy Advance pela GameVision e foi publicado pela Take-Two Interactive em 2001. Os jogadores limpam fases compactas quebrando e criando blocos, derrotando monstros e coletando chaves antes que o tempo acabe.",
+  "trivia_en": "Tang Tang is one of the very few South Korean arcade releases from the turn of the millennium to receive an official North American Game Boy Advance port.",
+  "trivia_pt": "Tang Tang é um dos raríssimos lançamentos sul-coreanos de fliperama da virada do milênio a ganhar uma conversão oficial para Game Boy Advance na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "Solomon's Key",
+      "reason_en": "Shares the classic single-screen block-creating and key-collecting puzzle loop.",
+      "reason_pt": "Compartilha o clássico ciclo de criar blocos e coletar chaves em telas fechadas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bubble Bobble: Old & New",
+      "reason_en": "Breezy single-screen arcade monster clearing on the Game Boy Advance.",
+      "reason_pt": "Ação arcade descontraída em tela única no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Tang Tang",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

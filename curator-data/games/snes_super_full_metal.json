@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Strategy",
+  "hook_en": "Fortify islands, launch missiles, and deploy towering mechs in France's localized edition of Namco's tactical cult gem Metal Marines.",
+  "hook_pt": "Fortifique ilhas, dispare mísseis e envie mechas gigantes na edição francesa do cultuado jogo tático Metal Marines da Namco.",
+  "id": "snes_super_full_metal",
+  "player_en": "Strategy fans love its tense real-time base building, radar mind games, and satisfying cutscenes when giant Metal Marines clash.",
+  "player_pt": "Fãs de estratégia adoram a tensão de construir bases em tempo real, os jogos mentais com radares e as cenas animadas quando os mechas gigantes se enfrentam.",
+  "pub": "Infogrames",
+  "reception_en": "Critics admired its clever blend of real-time resource management and animated combat, standing out as a distinctly original SNES war game.",
+  "reception_pt": "A crítica admirou a mistura inteligente de gerenciamento em tempo real e combates animados, destacando-o como um jogo de guerra bem original no SNES.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Super Full Metal is the French PAL release published by Infogrames of Namco's 1993 tactical strategy title Metal Marines. Players construct hidden island bases, shield headquarters behind decoys and anti-air batteries, and launch missile barrages or airborne Metal Marines to crush rival strongholds.",
+  "story_pt": "Super Full Metal é o título da edição francesa PAL, publicada pela Infogrames, do jogo de estratégia tática Metal Marines (1993) da Namco. O jogador constrói bases secretas em ilhas, protege o quartel-general com iscas e baterias antiaéreas e envia mísseis ou mechas Metal Marines para arrasar o inimigo.",
+  "trivia_en": "While published by Infogrames in Europe—and renamed Super Full Metal in France—the game was originally created in Japan by Namco as Miritia.",
+  "trivia_pt": "Enquanto a Infogrames publicou o jogo na Europa — rebatizando-o como Super Full Metal na França —, o projeto nasceu no Japão pelas mãos da Namco com o nome Miritia.",
+  "x_to_y": [
+    {
+      "game": "Metal Marines",
+      "reason_en": "The North American release of this exact same Namco island-fortress strategy game.",
+      "reason_pt": "A edição norte-americana exatamente deste mesmo jogo de estratégia de ilhas da Namco.",
+      "type": "series"
+    },
+    {
+      "game": "Super Conflict",
+      "reason_en": "A classic turn-based SNES wargame if you prefer methodical hex-grid campaigns.",
+      "reason_pt": "Um clássico de guerra por turnos no SNES para quem prefere campanhas metódicas em grade hexagonal.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Full Metal",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

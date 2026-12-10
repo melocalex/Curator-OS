@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action / Platform",
+  "hook_en": "Uncover an obscure GBA catalog listing whose whimsical translated name hints at an unidentified regional title.",
+  "hook_pt": "Descubra um registro obscuro de catálogo do GBA cujo nome curioso traduzido aponta para um título regional não identificado.",
+  "id": "gba_mr_onion",
+  "player_en": "Retro archivists spot \"Mr. Onion\" primarily in unsorted multi-language ROM directories rather than official release lists.",
+  "player_pt": "Arquivistas retrô encontram \"Mr. Onion\" sobretudo em diretórios multilíngues antigos de ROMs, e não em listas oficiais de lançamento.",
+  "pub": "Unknown",
+  "reception_en": "No documented critical reviews or commercial sales records exist for this unverified translated catalog name.",
+  "reception_pt": "Não existem análises críticas documentadas nem registros comerciais para este nome de catálogo traduzido sem verificação.",
+  "sources": "Curator OS Catalog (unverified translated title variant)",
+  "story_en": "Cataloged under the playful name \"Mr. Onion,\" this entry originates from an unverified literal translation in early multi-region GBA archives. Quirky character-led platformers, quiz games, and licensed kids' titles frequently received humorous word-for-word English names when scraped from Chinese release sheets. Without confirmed cartridge IDs or publisher records, its exact original title remains unknown.",
+  "story_pt": "Catalogado sob o nome curioso \"Mr. Onion\", este registro tem origem em uma tradução literal não verificada de acervos multirregionais antigos do GBA. Jogos leves de plataforma, quiz ou títulos infantis costumavam ganhar nomes bem-humorados palavra por palavra ao serem traduzidos de planilhas chinesas. Sem código de cartucho ou registro de publicadora confirmados, o título original exato permanece desconhecido.",
+  "trivia_en": "Word-for-word automated translations of food- or character-themed Japanese games often produced memorable oddities like \"Mr. Onion\" in retro databases.",
+  "trivia_pt": "Traduções automáticas literais de jogos japoneses com temática culinária ou cômica frequentemente geravam pérolas como \"Mr. Onion\" em bancos retrô.",
+  "x_to_y": [
+    {
+      "game": "Mr. Nutz (GBA)",
+      "reason_en": "A vibrant European squirrel platformer on GBA if you enjoy whimsical \"Mr.\" mascots.",
+      "reason_pt": "Um colorido jogo europeu de plataforma com esquilo no GBA para quem gosta de mascotes excêntricos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Klonoa: Empire of Dreams",
+      "reason_en": "Offers playful, puzzle-infused platforming charm across crisp Game Boy Advance stages.",
+      "reason_pt": "Oferece charme lúdico de plataforma com quebra-cabeças em fases caprichadas no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Mr. Onion",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

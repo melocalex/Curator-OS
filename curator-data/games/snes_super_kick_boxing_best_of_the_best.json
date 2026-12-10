@@ -1,0 +1,36 @@
+{
+  "dev": "Loriciel",
+  "genre": "Sports / Fighting",
+  "hook_en": "Train in the gym, customize kickboxing strikes, and step into the ring in Loriciel's technical 16-bit martial arts bout.",
+  "hook_pt": "Treine na academia, personalize golpes de kickboxing e suba ao ringue neste duelo técnico de artes marciais da Loriciel em 16 bits.",
+  "id": "snes_super_kick_boxing_best_of_the_best",
+  "player_en": "Simulation-minded fighting fans appreciate the RPG-like gym training and customizable move sets, though the stiff rotoscoped animation takes getting used to.",
+  "player_pt": "Fãs de luta mais tática elogiam o treino de academia e a personalização de golpes, embora a animação rígida exija um tempo de adaptação.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "Received mixed reviews in 1993: praised for tactical kickboxing depth and stat building, while criticized for sluggish pacing compared to Street Fighter II.",
+  "reception_pt": "Recebeu análises mistas em 1993: elogiado pela profundidade tática do kickboxing e evolução de atributos, mas criticado pelo ritmo lento frente a jogos como Street Fighter II.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Developed by French studio Loriciel and published by Electro Brain in 1993, Super Kick Boxing: Best of the Best adapts Panza Kick Boxing (Best of the Best: Championship Karate) to the Super NES. Blending ring simulation with fighter customization, it lets players train speed, stamina, and strength before picking over 45 realistic kicks, elbows, and clinches for tournament bouts.",
+  "story_pt": "Desenvolvido pelo estúdio francês Loriciel e publicado pela Electro Brain em 1993, Super Kick Boxing: Best of the Best adapta Panza Kick Boxing (Best of the Best: Championship Karate) para o Super Nintendo. Misturando simulação de ringue e criação de lutador, permite treinar velocidade, resistência e força antes de montar um repertório entre dezenas de chutes, cotoveladas e defesas.",
+  "trivia_en": "The European original was endorsed by French world kickboxing champion André Panza, whose likeness and name headlined earlier computer and console editions.",
+  "trivia_pt": "A edição original europeia contava com o endosso do campeão mundial francês de kickboxing André Panza, cujo nome estrelou versões anteriores em computadores e consoles.",
+  "x_to_y": [
+    {
+      "game": "Best of the Best: Championship Karate",
+      "reason_en": "The Genesis/Amiga sister release built from Loriciel's exact same kickboxing template.",
+      "reason_pt": "A edição irmã de Mega Drive e Amiga baseada exatamente no mesmo sistema da Loriciel.",
+      "type": "series"
+    },
+    {
+      "game": "Super Punch-Out!!",
+      "reason_en": "Nintendo's dazzling, lightning-fast SNES ring classic if you want pure arcade timing over gym stats.",
+      "reason_pt": "O clássico fulminante de boxe do SNES da Nintendo para quem prefere reflexos arcade puros no ringue.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Kick Boxing - Best of the Best",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

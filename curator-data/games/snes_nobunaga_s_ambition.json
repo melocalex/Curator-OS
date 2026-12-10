@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy",
+  "hook_en": "Command samurai clans, forge fragile alliances, and unify Sengoku-era Japan in Koei's foundational grand strategy epic.",
+  "hook_pt": "Comande clãs samurais, sele alianças frágeis e unifique o Japão do período Sengoku no épico fundador de estratégia da Koei.",
+  "id": "snes_nobunaga_s_ambition",
+  "player_en": "Strategy purists love its deep castle politics and turn-based hex battles, while warning newcomers to keep the manual handy for dense menus.",
+  "player_pt": "Puristas de estratégia adoram a política profunda de castelos e batalhas em hexágonos por turnos, alertando novatos sobre os menus densos.",
+  "pub": "Koei",
+  "reception_en": "Respected by strategy critics for bringing deep PC historical simulation intact to consoles, rewarding patience over flashy visuals.",
+  "reception_pt": "Respeitado por críticos de estratégia por levar uma simulação histórica profunda do PC intacta aos consoles, recompensando paciência acima de gráficos vistosos.",
+  "sources": "Libretro DB · Wikipedia (Nobunaga's Ambition (video game))",
+  "story_en": "Created by Koei in the mid-1980s and brought to the Super NES in the early 1990s, Nobunaga's Ambition plunges players into Japan's Warring States era. Stepping into the sandals of Oda Nobunaga or rival daimyo, you balance rice harvests, taxation, vassal loyalty, espionage, and tactical troop deployments across dozens of fiefs. Victory demands patience, seasonal planning, and knowing when to negotiate instead of march.",
+  "story_pt": "Criado pela Koei em meados dos anos 1980 e levado ao Super NES no início dos anos 1990, Nobunaga's Ambition mergulha o jogador na era dos Estados Combatentes do Japão. Assumindo o papel de Oda Nobunaga ou de outros daimyos rivais, você equilibra colheitas de arroz, impostos, lealdade de vassalos, espionagem e batalhas táticas por dezenas de feudos. Vencer exige planejamento sazonal e saber quando negociar em vez de atacar.",
+  "trivia_en": "Nobunaga's Ambition launched one of Koei's longest-running franchises, spawning more than a dozen mainline sequels plus the quirky Pokémon Conquest crossover.",
+  "trivia_pt": "Nobunaga's Ambition iniciou uma das franquias mais longevas da Koei, rendendo mais de uma dúzia de sequências principais e até o curioso crossover Pokémon Conquest.",
+  "x_to_y": [
+    {
+      "game": "Romance of the Three Kingdoms II",
+      "reason_en": "Koei's sister historical strategy epic set in ancient China with matching depth.",
+      "reason_pt": "O épico irmão de estratégia histórica da Koei ambientado na China antiga, com profundidade equivalente.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gemfire",
+      "reason_en": "More accessible fantasy-flavored Koei conquest with streamlined turns.",
+      "reason_pt": "Conquista da Koei com toque de fantasia e turnos mais acessíveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Nobunaga's Ambition",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo",
+  "genre": "Platformer / Competition",
+  "hook_en": "Dash for coins and 1-Ups against the tournament clock in the opening gauntlet of Nintendo's legendary PowerFest '94 cartridge.",
+  "hook_pt": "Dispare atrás de moedas e pontos contra o relógio na primeira etapa do lendário cartucho de campeonato Nintendo PowerFest '94.",
+  "id": "snes_powerfest_94_super_mario_bros_the_lost_lev",
+  "player_en": "Speedrunners and retro historians love studying optimal coin-and-flagpole routes used to maximize points in seconds.",
+  "player_pt": "Speedrunners e historiadores retrô adoram estudar as rotas ideais de moedas e bandeiras para maximizar pontos em poucos segundos.",
+  "pub": "Nintendo",
+  "reception_en": "Created solely for live competition halls rather than retail shelves, earning legendary status among preservationists after surviving carts surfaced years later.",
+  "reception_pt": "Feito apenas para as arenas de campeonato e não para venda ao público, ganhou status lendário entre preservacionistas quando os raríssimos cartuchos sobreviveram.",
+  "sources": "Retro Museum Archive",
+  "story_en": "Serving as the opening stage of the custom Nintendo PowerFest '94 competition cartridge, this modified slice of Super Mario Bros.: The Lost Levels (from Super Mario All-Stars) tested competitors' platforming speed and precision. Players scrambled to amass points quickly under a strict six-minute global clock before transitioning into baseball and kart racing.",
+  "story_pt": "Servindo como etapa de abertura do cartucho especial Nintendo PowerFest '94, esta edição modificada de Super Mario Bros.: The Lost Levels (vinda de Super Mario All-Stars) testava a agilidade dos competidores. Era preciso acumular pontos rapidamente sob um relógio global de seis minutos antes de partir para o beisebol e o kart.",
+  "trivia_en": "Just like the 1990 NES Nintendo World Championships cart, PowerFest '94 cartridges used physical DIP switches on the PCB to customize tournament time limits.",
+  "trivia_pt": "Assim como o cartucho do Nintendo World Championships de 1990 no NES, as placas do PowerFest '94 traziam chaves físicas (DIP switches) para ajustar o tempo do torneio.",
+  "x_to_y": [
+    {
+      "game": "Super Mario All-Stars",
+      "reason_en": "Experience the full remastered 16-bit Super Mario Bros.: The Lost Levels without a ticking tournament clock.",
+      "reason_pt": "Jogue a remasterização completa em 16-bit de Super Mario Bros.: The Lost Levels sem a pressão do cronômetro.",
+      "type": "series"
+    },
+    {
+      "game": "PowerFest 94 - Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "The second competitive leg baked onto the very same PowerFest '94 tournament board.",
+      "reason_pt": "A segunda etapa competitiva gravada na mesma placa do torneio PowerFest '94.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "PowerFest 94 - Super Mario Bros. - The Lost Levels",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

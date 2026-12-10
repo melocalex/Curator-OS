@@ -1,0 +1,36 @@
+{
+  "dev": "Tecmo",
+  "genre": "Simulation",
+  "hook_en": "Unlock monsters from secret words, plan training schedules, and chase championship glory in Tecmo's portable life sim.",
+  "hook_pt": "Desbloqueie monstros com palavras secretas, planeje treinos e conquiste campeonatos nesta cativante simulação portátil da Tecmo.",
+  "id": "gba_monster_rancher_advance",
+  "player_en": "Community favorites include experimenting with hilarious Shrine keywords and optimizing monster lifespans for S-rank cups.",
+  "player_pt": "Entre os favoritos da comunidade estão testar palavras engraçadas no santuário e otimizar o ciclo de treino dos monstros para as copas Rank S.",
+  "pub": "Tecmo",
+  "reception_en": "Praised by simulation fans for preserving Monster Rancher's addictive stat-raising loop while ingeniously adapting monster generation for cartridges.",
+  "reception_pt": "Elogiado pelos fãs de simulação por preservar o ciclo viciante de atributos de Monster Rancher e adaptar com criatividade a geração de monstros para cartuchos.",
+  "sources": "Libretro DB · Wikipedia (Monster Rancher Advance)",
+  "story_en": "Monster Rancher Advance (known in Japan as Monster Farm Advance) was developed and published by Tecmo for the Game Boy Advance in 2001. Serving as a handheld spin-off of the beloved PlayStation monster-breeding series, it invites players to raise creatures like Mochi, Suezo, and Tiger on a bustling ranch. Replacing music CDs with a clever letter-and-symbol Shrine generator, every word typed produces a new monster to train and battle.",
+  "story_pt": "Monster Rancher Advance (chamado no Japão de Monster Farm Advance) foi desenvolvido e publicado pela Tecmo para o Game Boy Advance em 2001. Funcionando como derivado portátil da querida série de criação de monstros do PlayStation, convida o jogador a cuidar de criaturas como Mochi, Suezo e Tiger em um rancho movimentado. No lugar dos CDs de música, um santuário criativo converte qualquer palavra digitada em um novo monstro para treinar e competir.",
+  "trivia_en": "Tecmo followed it up the very next year with Monster Rancher Advance 2, adding even more breeds and training mechanics.",
+  "trivia_pt": "A Tecmo lançou a sequência Monster Rancher Advance 2 logo no ano seguinte, acrescentando ainda mais raças e mecânicas de treino.",
+  "x_to_y": [
+    {
+      "game": "Monster Rancher Advance 2",
+      "reason_en": "The direct 2002 GBA sequel adding new monster species, expeditions, and deeper tournament systems.",
+      "reason_pt": "A sequência direta de 2002 no GBA, trazendo novas espécies, expedições e torneios mais profundos.",
+      "type": "series"
+    },
+    {
+      "game": "Chao Garden (Sonic Advance)",
+      "reason_en": "Offers a pocket-sized companion pet-raising loop if you love nurturing cute stats-based creatures.",
+      "reason_pt": "Oferece um ciclo portátil de criação de mascotes com atributos para quem gosta de cuidar de criaturas simpáticas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Monster Rancher Advance",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

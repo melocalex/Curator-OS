@@ -1,0 +1,36 @@
+{
+  "dev": "Global A Entertainment",
+  "genre": "Simulation",
+  "hook_en": "Raise, pamper, and herd an adorable flock of sheep in a cozy Japanese handheld sim.",
+  "hook_pt": "Crie, cuide e pastoreie um rebanho adorável em um simpático simulador japonês de bolso.",
+  "id": "gba_heart_of_sheep",
+  "player_en": "Import collectors appreciate its gentle pace, cute pixel animations, and relaxed virtual-pet charm.",
+  "player_pt": "Colecionadores de importados apreciam seu ritmo tranquilo, as animações fofas em pixel art e o charme de bichinho virtual.",
+  "pub": "Global A Entertainment",
+  "reception_en": "A niche Japan-exclusive title best remembered as a lighthearted, low-stress life simulation for the GBA.",
+  "reception_pt": "Um título de nicho exclusivo do Japão, lembrado como um simulador de vida leve e relaxante para o GBA.",
+  "sources": "GBA Catalog · Hitsuji no Kimochi Japanese Release",
+  "story_en": "Known in Japan as Hitsuji no Kimochi (\"Feelings of a Sheep\"), this 2002 simulation by Global A Entertainment puts players in charge of a peaceful pasture. Instead of high-stakes combat, the loop revolves around tending to your sheep, keeping them happy, and watching your flock grow.",
+  "story_pt": "Conhecido no Japão como Hitsuji no Kimochi (\"Sentimentos de Ovelha\"), este simulador de 2002 da Global A Entertainment coloca você no comando de um pasto tranquilo. Sem combates tensos, o foco é cuidar das ovelhas, mantê-las felizes e acompanhar o crescimento do rebanho.",
+  "trivia_en": "The English title \"Heart of Sheep\" comes from literal translations of the Japanese name Hitsuji no Kimochi across retro ROM lists.",
+  "trivia_pt": "O título em inglês \"Heart of Sheep\" surgiu de traduções literais do nome japonês Hitsuji no Kimochi em listas de catálogos retrô.",
+  "x_to_y": [
+    {
+      "game": "Harvest Moon: Friends of Mineral Town",
+      "reason_en": "Offers cozy pastoral life and animal care with deep GBA charm.",
+      "reason_pt": "Oferece vida no campo aconchegante e cuidado com animais com todo o charme do GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hamtaro: Ham-Ham Heartbreak",
+      "reason_en": "Shares cute handheld animal-focused presentation and gentle, feel-good pacing.",
+      "reason_pt": "Compartilha o visual fofo protagonizado por bichinhos e o ritmo leve e acolhedor.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Heart of sheep",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Taito / ITL",
+  "genre": "Puzzle",
+  "hook_en": "Pop cascading balloons across Jellystone Park in a cheerful Yogi Bear reskin of Taito's arcade puzzler Pop'n Pop.",
+  "hook_pt": "Estoure balões coloridos por Jellystone em uma versão com Zé Colmeia do quebra-cabeça de arcade Pop'n Pop da Taito.",
+  "id": "gb_yogi_bear_great_balloon_blast",
+  "player_en": "Puzzle enthusiasts love discovering that beneath the Saturday-morning cartoon license lies an authentic, addictive Taito arcade game.",
+  "player_pt": "Fãs de puzzle adoram descobrir que, sob a licença de desenho animado, está escondido um legítimo e viciante jogo arcade da Taito.",
+  "pub": "BAM! Entertainment",
+  "reception_en": "Warmly received by puzzle fans for bringing Taito's snappy color-matching mechanics to Game Boy Color, even if the licensed wrapper felt unexpected.",
+  "reception_pt": "Bem recebido pelos fãs de quebra-cabeças por trazer a mecânica ágil da Taito ao Game Boy Color, ainda que a roupagem licenciada tenha surpreendido.",
+  "sources": "Wikipedia (Pop'n Pop)",
+  "story_en": "Originally launched in Japanese arcades by Taito in 1998 as Pop'n Pop, this fast-paced color-matching puzzler featured mascots from Rainbow Islands and The NewZealand Story. When the Game Boy Color port arrived in North America in 2000 via BAM! Entertainment, Taito's heroes were swapped out for Yogi Bear, Boo-Boo, and Ranger Smith as Yogi Bear: Great Balloon Blast. Gameplay reverses the Bust-A-Move formula slightly, letting players move along the bottom and shoot upward to clear rows of balloons before they reach the floor.",
+  "story_pt": "Lançado originalmente nos arcades japoneses pela Taito em 1998 como Pop'n Pop, este quebra-cabeça acelerado reunia mascotes de Rainbow Islands e The NewZealand Story. Quando a versão de Game Boy Color chegou à América do Norte em 2000 pela BAM! Entertainment, os personagens da Taito foram substituídos por Zé Colmeia, Catatau e Guarda Smith como Yogi Bear: Great Balloon Blast. A jogabilidade inverte levemente o estilo de Puzzle Bobble, permitindo mover o personagem na base da tela para atirar e estourar fileiras de balões antes que desçam demais.",
+  "trivia_en": "Underneath the Hanna-Barbera artwork, the Game Boy Color cartridge preserves the exact puzzle stages and chain mechanics of Taito's Pop'n Pop.",
+  "trivia_pt": "Por baixo da arte da Hanna-Barbera, o cartucho de Game Boy Color preserva exatamente as fases e mecânicas de combinação de Pop'n Pop da Taito.",
+  "x_to_y": [
+    {
+      "game": "Pop'n Pop (PS1)",
+      "reason_en": "The original Taito arcade-to-console version with Taito's own mascot cast.",
+      "reason_pt": "A edição original da Taito com seu próprio elenco de mascotes clássicos.",
+      "type": "series"
+    },
+    {
+      "game": "Bust-A-Move 4 (GBC)",
+      "reason_en": "Fellow Taito bubble-shooting classic on Game Boy Color.",
+      "reason_pt": "Outro clássico de estourar bolhas da Taito no Game Boy Color.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Yogi Bear - Great Balloon Blast",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

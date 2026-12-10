@@ -1,0 +1,36 @@
+{
+  "dev": "Malibu Interactive",
+  "genre": "Simulation",
+  "hook_en": "Soar into World War I skies for Mode 7 dogfights, trench strafing, and daring bombing runs over enemy lines.",
+  "hook_pt": "Decole rumo aos céus da Primeira Guerra Mundial para duelos aéreos em Mode 7, ataques rasantes e bombardeios atrás das linhas inimigas.",
+  "id": "snes_blazing_skies",
+  "player_en": "Flight-sim fans love its mix of Mode 7 ground-strafing runs and classic biplane dogfights, praising the authentic WWI atmosphere despite choppy framerates at times.",
+  "player_pt": "Fãs de simuladores de voo curtem a mistura de ataques rasantes em Mode 7 com duelos de biplanos, elogiando o clima da Primeira Guerra apesar de quedas pontuais de quadros.",
+  "pub": "Namco",
+  "reception_en": "Critics praised the variety of mission styles—from first-person cockpit dogfights to top-down bombing—calling it one of the most ambitious combat flight titles on SNES.",
+  "reception_pt": "A crítica elogiou a variedade de missões — de duelos em primeira pessoa na cabine a bombardeios vistos de cima — apontando-o como um dos simuladores aéreos mais ambiciosos do SNES.",
+  "sources": "Libretro DB · Wikipedia (Sky Mission)",
+  "story_en": "Developed by Malibu Interactive and published by Namco as Blazing Skies in Europe (and Sky Mission in Japan), this 1992–1993 WWI flight combat sim evolved from Cinemaware's computer classic Wings. Players take command of Allied biplanes across 20 campaign missions spanning aerial dogfights, artillery strafing, and strategic bombing runs.",
+  "story_pt": "Desenvolvido pela Malibu Interactive e publicado pela Namco como Blazing Skies na Europa (e Sky Mission no Japão), este simulador de combate aéreo da Primeira Guerra nasceu como evolução do clássico Wings de computador. O jogador comanda biplanos aliados por 20 missões que alternam combates no ar, metralhamento de trincheiras e bombardeios.",
+  "trivia_en": "The exact same game went by three completely different titles depending on the continent: Wings 2: Aces High in North America, Blazing Skies in Europe, and Sky Mission in Japan.",
+  "trivia_pt": "O mesmo jogo recebeu três nomes totalmente diferentes conforme a região: Wings 2: Aces High na América do Norte, Blazing Skies na Europa e Sky Mission no Japão.",
+  "x_to_y": [
+    {
+      "game": "Pilotwings",
+      "reason_en": "Nintendo's iconic Mode 7 flight playground showcasing SNES aerial perspective.",
+      "reason_pt": "O clássico de voo em Mode 7 da Nintendo que popularizou a sensação aérea no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Carrier Aces",
+      "reason_en": "Another historical 16-bit combat flight sim trading WWI biplanes for WWII Pacific carriers.",
+      "reason_pt": "Outro simulador aéreo histórico de 16-bit, trocando biplanos por porta-aviões da Segunda Guerra.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Blazing Skies",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

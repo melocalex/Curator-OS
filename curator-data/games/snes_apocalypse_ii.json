@@ -1,0 +1,36 @@
+{
+  "dev": "Psygnosis",
+  "genre": "Shoot'em Up",
+  "hook_en": "An unreleased SNES horizontal shooter prototype from Psygnosis preserved from mid-90s development archives.",
+  "hook_pt": "Um protótipo não lançado de shoot 'em up horizontal da Psygnosis para SNES, preservado de arquivos da metade dos anos 90.",
+  "id": "snes_apocalypse_ii",
+  "player_en": "Rarely played outside ROM preservation circles, where shooter archivists examine its unfinished stages and Psygnosis-style sci-fi sprites.",
+  "player_pt": "Raramente jogado fora de círculos de preservação, onde arquivistas analisam suas fases inacabadas e o estilo sci-fi típico da Psygnosis.",
+  "pub": "Psygnosis",
+  "reception_en": "Never commercially released on Super NES, leaving no contemporary retail reviews and existing strictly as a preserved prototype.",
+  "reception_pt": "Nunca foi lançado comercialmente no Super NES, não possuindo análises da época e existindo apenas como protótipo preservado.",
+  "sources": "Libretro DB; SNES prototype preservation logs",
+  "story_en": "Cataloged in Super NES preservation sets under Psygnosis, Apocalypse II was an ambitious side-scrolling shoot 'em up that never reached retail shelves. Surviving builds showcase dark futuristic starfighters, enemy formations, and weapon power-ups typical of European 16-bit shooters of the era.",
+  "story_pt": "Catalogado em acervos de preservação do Super NES sob o selo da Psygnosis, Apocalypse II foi um ambicioso shoot 'em up lateral que nunca chegou às lojas. Compilações preservadas exibem naves futuristas sombrias, ondas inimigas e melhorias de armas típicas dos shooters europeus da época.",
+  "trivia_en": "Despite its \"II\" subtitle, it has no direct retail predecessor on the Super NES, reflecting how many mid-90s prototypes were cancelled as studios pivoted to 32-bit consoles.",
+  "trivia_pt": "Apesar do subtítulo \"II\", não possui antecessor comercial no SNES, refletindo como muitos protótipos de meados dos anos 90 foram cancelados na transição para os 32 bits.",
+  "x_to_y": [
+    {
+      "game": "Phalanx",
+      "reason_en": "Released SNES horizontal space shooter featuring deep weapon choices and sleek visuals.",
+      "reason_pt": "Shooter espacial horizontal lançado no SNES com ótima variedade de armas e visual caprichado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "BioMetal",
+      "reason_en": "Gritty 16-bit side-scrolling shmup with organic-mechanical alien stages.",
+      "reason_pt": "Shoot 'em up lateral 16-bit intenso com cenários alienígenas biomecânicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Apocalypse II",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

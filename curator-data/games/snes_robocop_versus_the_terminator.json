@@ -1,0 +1,36 @@
+{
+  "dev": "Unexpected Development",
+  "genre": "Action",
+  "hook_en": "Fuse cybernetic justice with relentless heavy firepower in the ultimate 1990s action-comic crossover on Super NES.",
+  "hook_pt": "Una justiça cibernética e poder de fogo implacável no maior crossover dos quadrinhos de ação dos anos 90 no Super NES.",
+  "id": "snes_robocop_versus_the_terminator",
+  "player_en": "Run-and-gun fans appreciate its atmospheric comic-book cutscenes and explosive arsenal, though Sega Genesis veterans often debate the differences between the two distinct 16-bit versions.",
+  "player_pt": "Fãs de run-and-gun elogiam as cenas em estilo quadrinhos e o arsenal explosivo, embora veteranos sempre comparem esta edição com a versão distinta do Mega Drive.",
+  "pub": "Interplay",
+  "reception_en": "Critics in 1993–1994 gave it solid marks for moody visuals, twin-icon sci-fi fan service, and tough side-scrolling gunplay.",
+  "reception_pt": "Críticos de 1993 e 1994 deram boas notas pelo clima sombrio, pelo encontro fiel dos dois ícones sci-fi e pelos tiroteios intensos em progressão lateral.",
+  "sources": "Libretro DB · Wikipedia (RoboCop Versus The Terminator)",
+  "story_en": "Adapted from Frank Miller and Walter Simonson's 1992 comic miniseries, RoboCop Versus The Terminator arrived on Super NES in late 1993 via Interplay and Unexpected Development. After discovering his cybernetic mind accidentally spawned Skynet, RoboCop fights OCP forces, T-800 endoskeletons, and HK-tanks across ravaged present-day Detroit and the machine-ruled future.",
+  "story_pt": "Adaptado da minissérie em quadrinhos de 1992 escrita por Frank Miller e desenhada por Walter Simonson, RoboCop Versus The Terminator chegou ao Super NES no fim de 1993 pela Interplay e Unexpected Development. Ao descobrir que sua mente cibernética deu origem à Skynet, RoboCop enfrenta forças da OCP e exterminadores T-800 entre Detroit e o futuro dominado pelas máquinas.",
+  "trivia_en": "Unlike the Genesis game developed by Virgin, the SNES edition was built independently by Unexpected Development with different levels, cutscenes, and a comic-panel presentation.",
+  "trivia_pt": "Diferente da versão de Mega Drive feita pela Virgin, a edição de SNES foi desenvolvida de forma independente pela Unexpected Development, com fases diferentes e apresentação em quadros de HQ.",
+  "x_to_y": [
+    {
+      "game": "RoboCop 3",
+      "reason_en": "Follows Officer Murphy's solo 16-bit platform-shooter mission through Old Detroit.",
+      "reason_pt": "Acompanha a missão solo de Murphy em 16-bit pelas ruas da Velha Detroit.",
+      "type": "series"
+    },
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "Shares relentless side-scrolling heavy gunfire and cybernetic sci-fi boss battles.",
+      "reason_pt": "Compartilha tiroteios intensos em progressão lateral e chefes cibernéticos de ficção científica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "RoboCop versus The Terminator",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

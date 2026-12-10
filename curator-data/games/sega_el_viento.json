@@ -1,0 +1,36 @@
+{
+  "dev": "Wolf Team",
+  "genre": "Action",
+  "hook_en": "Wield boomerangs and wind magic across 1920s gangland New York in Wolf Team's blazing action saga.",
+  "hook_pt": "Domine bumerangues e magia do vento na Nova York dos anos 20 nesta saga de ação frenética da Wolf Team.",
+  "id": "sega_el_viento",
+  "player_en": "Cult action fans adore its breakneck pace, exploding gangster backdrops, and wild Lovecraftian twist.",
+  "player_pt": "Fãs cult de ação adoram o ritmo alucinante, os cenários urbanos explosivos e a reviravolta lovecraftiana na trama.",
+  "pub": "Renovation Products",
+  "reception_en": "Praised for intense speed, parallax scrolling, and fierce Motoi Sakuraba music, though critics noted its tricky platform physics.",
+  "reception_pt": "Elogiado pela velocidade intensa, rolagem em camadas e trilha feroz de Motoi Sakuraba, embora a crítica tenha apontado pulos exigentes.",
+  "sources": "Libretro DB · Renovation Products catalog",
+  "story_en": "Developed by Wolf Team and published in 1991 by Renovation Products, El.Viento blends Prohibition-era Chicago/New York mob action with ancient cosmic horror. Players guide young Peruvian sorceress Annet Myer through speeding trains, skyscrapers, and cults using razor-sharp boomerangs and charged wind spells.",
+  "story_pt": "Desenvolvido pela Wolf Team e publicado pela Renovation Products em 1991, El.Viento mistura gângsteres da era da Lei Seca com horror cósmico ancestral. Os jogadores controlam a jovem feiticeira peruana Annet Myer por trens em movimento, arranha-céus e seitas sombrias usando bumerangues afiados e magias de vento.",
+  "trivia_en": "El.Viento forms the middle chapter of Wolf Team's \"Earnest Evans\" trilogy, preceded by Earnest Evans and followed by the Sega CD sequel Annet Futatabi.",
+  "trivia_pt": "El.Viento forma o capítulo central da trilogia iniciada em Earnest Evans e concluída no Sega CD com Annet Futatabi.",
+  "x_to_y": [
+    {
+      "game": "Earnest Evans",
+      "reason_en": "The whip-cracking prequel in Wolf Team's shared cosmic-horror action trilogy.",
+      "reason_pt": "O prelúdio com chicotes da mesma trilogia de ação e horror cósmico da Wolf Team.",
+      "type": "series"
+    },
+    {
+      "game": "Valis III",
+      "reason_en": "Another 1991 Renovation-published Mega Drive action-platformer starring a magical heroine.",
+      "reason_pt": "Outro jogo de ação e plataforma de 1991 publicado pela Renovation com protagonista mágica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "El.Viento",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

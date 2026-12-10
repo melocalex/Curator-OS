@@ -1,0 +1,37 @@
+{
+  "dev": "Arc Developments",
+  "genre": "Beat'em Up",
+  "hook_en": "Outrun the relentless T-1000 and protect John Connor in a gritty side-scrolling adaptation of T2.",
+  "hook_pt": "Fuja do implacável T-1000 e proteja John Connor nesta adaptação sombria em rolagem lateral de O Exterminador do Futuro 2.",
+  "id": "gg_terminator_2_judgment_day",
+  "player_en": "Retro players note its brutally steep difficulty and stiff jumps, making patience and memorization essential to reach the steel mill finale.",
+  "player_pt": "Jogadores retrô apontam sua dificuldade bastante elevada e saltos rígidos, exigindo paciência e memorização para chegar à fundição final.",
+  "pub": "Flying Edge",
+  "reception_en": "Met with lukewarm reviews upon release; critics liked the film license and moody visuals but criticized repetitive brawling and unforgiving collision detection.",
+  "reception_pt": "Recebido com críticas mornas no lançamento; avaliadores gostaram da licença do filme e do visual sombrio, mas criticaram o combate repetitivo e colisões punitivas.",
+  "release_date": "1993",
+  "sources": "Libretro DB; Wikipedia (List of Terminator video games)",
+  "story_en": "Developed by Arc Developments and published by Flying Edge in 1993, Terminator 2: Judgment Day translates key moments from James Cameron's 1991 blockbuster into a side-scrolling action game. Players guide the T-800 through biker bars, highway chases, Cyberdyne labs, and the molten foundry while battling police and the shape-shifting T-1000.",
+  "story_pt": "Desenvolvido pela Arc Developments e publicado pela Flying Edge em 1993, Terminator 2: Judgment Day transforma cenas marcantes do filme de 1991 em um jogo de ação lateral. O jogador controla o T-800 por bares de motoqueiros, perseguições em rodovias, laboratórios da Cyberdyne e a fundição final contra o T-1000.",
+  "trivia_en": "Unlike T2: The Arcade Game, this Flying Edge release is a direct port of the 8-bit console action game developed in the UK by Arc Developments.",
+  "trivia_pt": "Ao contrário de T2: The Arcade Game, este lançamento da Flying Edge é uma adaptação direta do jogo de ação de 8 bits criado no Reino Unido pela Arc Developments.",
+  "x_to_y": [
+    {
+      "game": "T2: The Arcade Game (Game Gear)",
+      "reason_en": "Midway's digitized light-gun arcade conversion, offering pure crosshair shooting instead of side-scrolling stages.",
+      "reason_pt": "A conversão do arcade de pistola da Midway, oferecendo tiro puro com mira em vez de fases laterais.",
+      "type": "series"
+    },
+    {
+      "game": "Predator 2 (Game Gear)",
+      "reason_en": "Another gritty 90s sci-fi action film adaptation on Sega's handheld with unforgiving combat.",
+      "reason_pt": "Outra adaptação sombria de cinema de ação sci-fi dos anos 90 no portátil da Sega com combate implacável.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Terminator 2 - Judgment Day",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Sports",
+  "hook_en": "Bigger rosters, halftime substitutions, Hot Spots, and crazy Juice cheats supercharge the ultimate 16-bit NBA Jam.",
+  "hook_pt": "Elencos maiores, substituições no intervalo, Hot Spots e códigos malucos elevam ao máximo o melhor NBA Jam dos 16 bits.",
+  "id": "snes_nba_jam_tournament_edition",
+  "player_en": "Most retro fans call Tournament Edition the definitive SNES Jam cartridge thanks to three-man bench rotations, stat tracking, and outrageous cheat modes.",
+  "player_pt": "Boa parte dos fãs aponta Tournament Edition como a versão definitiva de Jam no SNES graças às rotações de três atletas, estatísticas e códigos secretos hilários.",
+  "pub": "Acclaim",
+  "reception_en": "Reviewers praised NBA Jam: Tournament Edition for smartly expanding the winning formula with substitutions, bonus power-ups, and an expanded roster of secret celebrities and mascots.",
+  "reception_pt": "Críticos elogiaram NBA Jam: Tournament Edition por ampliar com inteligência a fórmula de sucesso trazendo substituições, bônus de quadra e dezenas de celebridades e mascotes secretos.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Iguana Entertainment and published by Acclaim in 1995, NBA Jam: Tournament Edition upgraded the 1994 blockbuster in every direction. Teams expanded from two players to three-man rotations with fatigue, joined by on-court Hot Spots, Tournament Mode restrictions, and an array of bizarre secret characters.",
+  "story_pt": "Desenvolvido pela Iguana Entertainment e publicado pela Acclaim em 1995, NBA Jam: Tournament Edition aprimorou o arrasa-quarteirão de 1994 em todas as frentes. Os times passaram a ter três jogadores com fadiga, além de pontos quentes na quadra, modo Torneio e uma enxurrada de personagens secretos.",
+  "trivia_en": "Cheat codes in Tournament Edition unlock an astonishing roster of hidden guest stars—including Bill and Hillary Clinton, Prince Charles, Will Smith, and Mortal Kombat's Sub-Zero and Scorpion (in early revisions).",
+  "trivia_pt": "Códigos secretos em Tournament Edition desbloqueiam convidados inusitados como Bill e Hillary Clinton, Príncipe Charles, Will Smith e, nas primeiras revisões, lutadores de Mortal Kombat.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam",
+      "reason_en": "The original 1994 SNES arcade hit that started the boomshakalaka era.",
+      "reason_pt": "O sucesso original de 1994 que inaugurou a febre no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Hang Time",
+      "reason_en": "Carries the 2-on-2 torch forward in 1996 with alley-oops and custom players.",
+      "reason_pt": "Leva o bastão do 2 contra 2 adiante em 1996 com pontes aéreas e criação de atletas.",
+      "type": "series"
+    },
+    {
+      "game": "Looney Tunes B-Ball",
+      "reason_en": "Translates NBA Jam's 2-on-2 arcade energy into cartoon slapstick chaos on SNES.",
+      "reason_pt": "Traduz a energia arcade 2 contra 2 de NBA Jam para o humor maluco dos Looney Tunes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "NBA Jam - Tournament Edition",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

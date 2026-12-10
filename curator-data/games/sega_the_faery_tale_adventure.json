@@ -1,0 +1,36 @@
+{
+  "dev": "MicroIllusions",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Roam a sprawling, seamless 16-bit fantasy kingdom as three brothers battling an ancient sorcerer in an ambitious Amiga-born epic.",
+  "hook_pt": "Explore um vasto reino de fantasia sem telas de carregamento na pele de três irmãos contra um feiticeiro maligno neste épico nascido no Amiga.",
+  "id": "sega_the_faery_tale_adventure",
+  "player_en": "Old-school RPG explorers admire its massive open-ended overworld, day-night cycle, and moody atmospheric soundtrack.",
+  "player_pt": "Exploradores das antigas admiram o mapa aberto gigantesco sem divisões, o ciclo de dia e noite e a trilha sonora atmosférica.",
+  "pub": "Electronic Arts",
+  "reception_en": "Initially hailed as a landmark on the Amiga in 1987; the 1991 Sega Genesis port was praised for its scope and open exploration despite dated visuals and steep difficulty.",
+  "reception_pt": "Originalmente aclamado como um marco no Amiga em 1987, o porte de Mega Drive de 1991 foi elogiado pela escala e exploração aberta, apesar do visual datado e da dificuldade elevada.",
+  "sources": "Wikipedia (The Faery Tale Adventure)",
+  "story_en": "Originally designed by David Joiner and published by MicroIllusions for the Amiga in 1987, The Faery Tale Adventure was ported to the Sega Genesis by Electronic Arts in 1991. Playing sequentially as the three brothers Julian, Phillip, and Kevin, you traverse a huge, seamless top-down world of towns, caves, and seas to recover a stolen talisman.",
+  "story_pt": "Criado originalmente por David Joiner e lançado pela MicroIllusions para Amiga em 1987, The Faery Tale Adventure ganhou uma versão para Mega Drive publicada pela Electronic Arts em 1991. Controlando sucessivamente os irmãos Julian, Phillip e Kevin, o jogador percorre um enorme mundo contínuo repleto de cidades, cavernas e mares em busca de um talismã roubado.",
+  "trivia_en": "David Joiner created almost the entire original Amiga game—code, graphics, and music—largely by himself, and its world boasted over 17,000 screens of seamless terrain.",
+  "trivia_pt": "David Joiner desenvolveu praticamente todo o jogo original de Amiga sozinho — código, gráficos e música — construindo um mapa contínuo equivalente a mais de 17 mil telas.",
+  "x_to_y": [
+    {
+      "game": "The Faery Tale Adventure II: Halls of the Dead",
+      "reason_en": "Long-awaited PC sequel expanding on David Joiner's fantasy universe.",
+      "reason_pt": "Sequência tardia para PC que expande o universo de fantasia de David Joiner.",
+      "type": "series"
+    },
+    {
+      "game": "Sword of Vermilion",
+      "reason_en": "Early Sega Genesis action RPG with expansive fantasy exploration.",
+      "reason_pt": "Um dos primeiros RPGs de ação do Mega Drive com ampla exploração fantástica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "The Faery Tale Adventure",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

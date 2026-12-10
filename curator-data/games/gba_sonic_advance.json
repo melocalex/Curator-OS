@@ -1,0 +1,37 @@
+{
+  "dev": "Dimps / Sonic Team",
+  "genre": "Platform",
+  "hook_en": "Blaze through vibrant 2D zones as Sonic, Tails, Knuckles, and Amy in Sonic's Nintendo debut.",
+  "hook_pt": "Dispare por fases 2D vibrantes com Sonic, Tails, Knuckles e Amy na estreia em um Nintendo.",
+  "id": "gba_sonic_advance",
+  "player_en": "Longtime Sonic fans still cherish its crisp 16-bit-style physics, distinct four-character movesets, and catchy boss themes as a high point of 2D Sonic.",
+  "player_pt": "Fãs de longa data celebram a física afiada estilo 16-bit, os movimentos distintos dos quatro heróis e as músicas empolgantes como um auge do Sonic 2D.",
+  "pub": "SEGA",
+  "reception_en": "Critically acclaimed upon release across Japan and the West for capturing classic Mega Drive momentum and lush sprite animation on Nintendo's handheld.",
+  "reception_pt": "Muito aclamado no lançamento no Japão e no Ocidente por capturar a física clássica do Mega Drive e belos sprites animados no portátil da Nintendo.",
+  "release_date": "2001-12-20",
+  "sources": "Libretro DB · Wikipedia (Sonic Advance) · Wikipedia PT",
+  "story_en": "Co-developed by Dimps and Sonic Team to celebrate Sonic's tenth anniversary, Sonic Advance launched in Japan in December 2001 as one of the very first Sonic titles on a Nintendo platform. Players race through seven colorful zones as Sonic, Tails, Knuckles, or Amy Rose—each boasting signature abilities—to stop Dr. Eggman's latest scheme.",
+  "story_pt": "Codesenvolvido pela Dimps e pela Sonic Team para celebrar os dez anos da série, Sonic Advance estreou no Japão em dezembro de 2001 como um dos primeiros jogos de Sonic em um console Nintendo. O jogador percorre sete zonas coloridas com Sonic, Tails, Knuckles ou Amy Rose — cada qual com habilidades próprias — para deter o Dr. Eggman.",
+  "trivia_en": "Using a GBA-to-GameCube Link Cable, players could transfer Chao back and forth between Sonic Advance's Tiny Chao Garden and Sonic Adventure 2: Battle.",
+  "trivia_pt": "Com o cabo de conexão GBA-GameCube, era possível transferir Chaos entre o Tiny Chao Garden de Sonic Advance e Sonic Adventure 2: Battle.",
+  "x_to_y": [
+    {
+      "game": "Sonic Advance 2",
+      "reason_en": "Faster, trick-combo-driven sequel adding Cream the Rabbit to the roster.",
+      "reason_pt": "Sequência ainda mais veloz focada em manobras aéreas que apresenta Cream the Rabbit.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic Advance 3",
+      "reason_en": "Introduces tag-team partner combos that reshape every stage.",
+      "reason_pt": "Introduz duplas com habilidades combinadas que renovam cada fase.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Sonic Advance",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

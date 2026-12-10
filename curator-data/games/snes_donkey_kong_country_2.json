@@ -1,0 +1,42 @@
+{
+  "dev": "Rare",
+  "genre": "Platformer",
+  "hook_en": "Diddy and Dixie Kong storm Crocodile Isle in the darker, deeper, and widely celebrated peak of Rare's trilogy.",
+  "hook_pt": "Diddy e Dixie Kong invadem a Ilha dos Crocodilos no capítulo mais sombrio, profundo e aclamado da trilogia da Rare.",
+  "id": "snes_donkey_kong_country_2",
+  "player_en": "Regarded by fans as peak 2D platforming—celebrating Dixie's helicopter hover, vertical stage flow, Kremkoins, and Stickerbush Symphony.",
+  "player_pt": "Considerado por muitos o auge da plataforma 2D — com destaque para o giro planador de Dixie, fases verticais, moedas de bônus e a faixa Stickerbush Symphony.",
+  "pub": "Nintendo",
+  "reception_en": "Hailed by critics and fans alike as surpassing the original in level design, challenge, atmosphere, and musical mastery.",
+  "reception_pt": "Aclamado pela crítica e pelo público por superar o original em desenho de fases, desafio, atmosfera e maestria musical.",
+  "sources": "Libretro DB · Wikipedia (Donkey Kong Country 2)",
+  "story_en": "Released in late 1995, Donkey Kong Country 2: Diddy's Kong Quest flips the script by having Diddy Kong and newcomer Dixie Kong set sail to rescue a kidnapped Donkey Kong. Across pirate galleons, bubbling lava caverns, thorny brambles, and haunted theme parks, Dixie's ponytail glide unlocks intricate vertical exploration. Every stage hides DK Coins and Kremkoins that open the secret Lost World and a showdown with Kaptain K. Rool.",
+  "story_pt": "Lançado no fim de 1995, Donkey Kong Country 2: Diddy's Kong Quest inverte os papéis ao colocar Diddy Kong e a estreante Dixie Kong em uma jornada para resgatar o próprio Donkey Kong. Cruzando navios piratas, cavernas de lava, espinheiros e parques assombrados, o giro planador de Dixie abre caminho para fases mais verticais e inventivas. Moedas DK e Kremkoins escondidas dão propósito real à exploração, levando ao Mundo Perdido contra Kaptain K. Rool.",
+  "trivia_en": "Composer David Wise wrote \"Stickerbush Symphony\" while experimenting with the SNES sound chip's echo and synthesis limits, creating one of gaming's most remixed melodies.",
+  "trivia_pt": "O compositor David Wise criou \"Stickerbush Symphony\" levando o chip de som do SNES ao limite com ecos e sintetizadores, gerando uma das melodias mais remixadas da história dos games.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "The groundbreaking 1994 original that introduced Rare's 16-bit Kong universe.",
+      "reason_pt": "O revolucionário original de 1994 que apresentou o universo Kong em 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+      "reason_en": "Continues Dixie's adventure with her giant toddler cousin Kiddy Kong across the Northern Kremisphere.",
+      "reason_pt": "Continua a jornada de Dixie ao lado do grandalhão Kiddy Kong pelo Hemisfério Norte.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country: Tropical Freeze",
+      "reason_en": "Retro Studios' modern platforming triumph heavily inspired by DKC2's intensity and David Wise's return.",
+      "reason_pt": "O triunfo moderno da Retro Studios, fortemente inspirado pela intensidade de DKC2 e com retorno de David Wise.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Donkey Kong Country 2: Diddy's Kong Quest",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

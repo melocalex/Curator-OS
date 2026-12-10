@@ -1,0 +1,43 @@
+{
+  "dev": "Nowpro",
+  "genre": "Fighting / Action",
+  "hook_en": "Rampage across global landmarks as Cyber-Woo, Super Geon, or Atomic Guy to smash an alien kaiju invasion!",
+  "hook_pt": "Atravesse monumentos mundiais como Cyber-Woo, Super Geon ou Atomic Guy para esmagar uma invasão alienígena de monstros!",
+  "id": "snes_king_of_the_monsters_2",
+  "player_en": "Retro players prefer this sequel's side-scrolling beat-'em-up adventure and bonus versus mode, appreciating its wild tokusatsu monster designs despite sluggish movement.",
+  "player_pt": "Jogadores retrô preferem esta sequência pelo formato beat 'em up lateral e modo versus bônus, curtindo o visual tokusatsu apesar da movimentação pesada.",
+  "pub": "Takara",
+  "reception_en": "Released on SNES in 1994 via Nowpro and Takara, King of the Monsters 2 drew fair reviews for expanding the concept into full stages and giant alien bosses, even if Neo Geo's visual punch was scaled back.",
+  "reception_pt": "Lançado no SNES em 1994 pela Nowpro e Takara, King of the Monsters 2 teve críticas razoáveis por transformar a fórmula em fases completas contra chefes alienígenas, ainda que com visual simplificado frente ao Neo Geo.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (King of the Monsters 2)",
+  "story_en": "Based on SNK's 1992 Neo Geo sequel and ported to SNES in 1994 by Nowpro and Takara, King of the Monsters 2 shifts the series from arena wrestling into a globe-trotting side-scrolling beat 'em up. Three surviving titans—Cyber-Woo, Super Geon, and Atomic Guy—smash through cities, pyramids, and lava caves to defeat the invading Famardy aliens, plus face off in an exclusive console versus mode.",
+  "story_pt": "Baseado na sequência de Neo Geo de 1992 da SNK e portado para o SNES em 1994 pela Nowpro e Takara, King of the Monsters 2 muda a série da arena para um beat 'em up de progressão lateral. Três monstros sobreviventes — Cyber-Woo, Super Geon e Atomic Guy — destroem cidades, pirâmides e cavernas até deter a invasão alienígena, além de contar com modo versus.",
+  "trivia_en": "The SNES and Genesis ports actually added an optional one-on-one fighting mode with selectable bosses that wasn't present in the Neo Geo arcade original.",
+  "trivia_pt": "Os ports de SNES e Mega Drive incluíram um modo de luta um contra um com chefes selecionáveis que não existia no arcade original de Neo Geo.",
+  "x_to_y": [
+    {
+      "game": "King of the Monsters",
+      "reason_en": "The 1992 SNES arena-wrestling original featuring destructible Japanese cities.",
+      "reason_pt": "O original de 1992 no SNES focado em luta livre dentro de cidades destrutíveis.",
+      "type": "series"
+    },
+    {
+      "game": "Power Instinct / Mighty Morphin Power Rangers: The Fighting Edition",
+      "reason_en": "Pits colossal tokusatsu Megazords and giant monsters in punchy 16-bit battles.",
+      "reason_pt": "Coloca Megazords e monstros gigantes de tokusatsu em combates diretos nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "reason_en": "Sets the gold standard for colorful, co-op 16-bit side-scrolling arcade brawling.",
+      "reason_pt": "Define o padrão máximo de pancadaria cooperativa colorida nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "King of the Monsters 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

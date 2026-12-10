@@ -1,0 +1,42 @@
+{
+  "dev": "Kemco",
+  "genre": "Puzzle",
+  "hook_en": "Snatch every carrot in sight without getting cornered in Kemco's clever Looney Tunes castle-maze debut.",
+  "hook_pt": "Pegue todas as cenouras sem ficar encurralado na estreia inteligente da Kemco em labirintos dos Looney Tunes.",
+  "id": "gb_the_bugs_bunny_crazy_castle",
+  "player_en": "Retro gamers remember it fondly as an approachable, nostalgic early Game Boy staple with memorable chiptune melodies.",
+  "player_pt": "Jogadores retrô o recordam com carinho como um clássico acessível do início do Game Boy com melodias marcantes.",
+  "pub": "Kemco",
+  "reception_en": "Praised at release for translating cartoon charm into an addictive, methodical puzzle-platformer well suited to short portable sessions.",
+  "reception_pt": "Elogiado no lançamento por traduzir o charme dos desenhos animados em um jogo de plataforma e raciocínio viciante, ideal para partidas portáteis.",
+  "sources": "Wikipedia (The Bugs Bunny Crazy Castle)",
+  "story_en": "Launched in 1989–1990 alongside its NES counterpart, The Bugs Bunny Crazy Castle kicked off Kemco's beloved handheld puzzle-platform series. Players guide Bugs Bunny across 80 multi-story rooms to gather scattered carrots while outmaneuvering Daffy Duck, Elmer Fudd, Sylvester, and Wile E. Coyote—without the ability to jump, forcing smart use of doors, pipes, and falling crates. The Game Boy edition became an enduring favorite for its crisp layout and steady difficulty curve.",
+  "story_pt": "Lançado entre 1989 e 1990 ao lado de sua contraparte de NES, The Bugs Bunny Crazy Castle inaugurou a querida série portátil da Kemco. O jogador guia Pernalonga por 80 salas de vários andares para recolher cenouras enquanto despista Patolino, Hortelino, Frajola e Coiote — sem poder pular, o que exige uso inteligente de portas, canos e caixas. A versão de Game Boy virou favorita pela leitura limpa e curva de dificuldade equilibrada.",
+  "trivia_en": "In Japan, the Game Boy version starred Mickey Mouse instead of Bugs Bunny, because Kemco held the Disney license domestically while switching to Looney Tunes for Western markets.",
+  "trivia_pt": "No Japão, a versão de Game Boy era estrelada por Mickey Mouse em vez do Pernalonga, já que a Kemco detinha a licença da Disney por lá e usou Looney Tunes no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "The Bugs Bunny Crazy Castle 2",
+      "reason_en": "Expands the formula with 28 larger stages, new items, and trickier enemy patrol routes.",
+      "reason_pt": "Expande a fórmula com 28 fases maiores, novos itens e rotas de patrulha mais desafiadoras.",
+      "type": "series"
+    },
+    {
+      "game": "Mappy",
+      "reason_en": "Shares the jump-less, door-and-ledge pursuit rhythm of classic cartoon maze chase games.",
+      "reason_pt": "Compartilha o ritmo clássico de perseguição sem pulo, usando portas e andares em labirintos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lode Runner",
+      "reason_en": "Delivers pure ladder-and-trap puzzle planning where smart routing beats raw reflexes.",
+      "reason_pt": "Entrega planejamento puro com escadas e armadilhas onde a rota certa supera os reflexos brutos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "The Bugs Bunny Crazy Castle",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

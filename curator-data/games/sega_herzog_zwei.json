@@ -1,0 +1,36 @@
+{
+  "dev": "Technosoft",
+  "genre": "Strategy",
+  "hook_en": "Transform from jet to mech, build automated armies, and capture bases in the Mega Drive classic that birthed modern RTS and MOBA design.",
+  "hook_pt": "Alterne entre jato e mecha, monte exércitos autônomos e capture bases no clássico do Mega Drive que inspirou os RTS e MOBAs modernos.",
+  "id": "sega_herzog_zwei",
+  "player_en": "Two-player tacticians still swear by its frantic split-screen duels, unit-supply logistics, and unmatched 1989 strategic foresight.",
+  "player_pt": "Estrategistas em dupla ainda vibram com os duelos frenéticos em tela dividida, a logística de suprimentos e a visão estratégica impressionante para 1989.",
+  "pub": "Sega",
+  "reception_en": "Initially polarized some 1990 reviewers due to its steep learning curve, yet later acclaimed universally as one of the most influential strategy games ever made.",
+  "reception_pt": "Inicialmente dividiu opiniões em 1990 pela curva de aprendizado íngreme, mas passou a ser unanimemente aclamado como um dos jogos de estratégia mais influentes da história.",
+  "sources": "Libretro DB · Wikipedia (Herzog Zwei)",
+  "story_en": "Developed by Technosoft and published by Sega in 1989 in Japan and 1990 worldwide, Herzog Zwei expanded on 1988's Japanese computer title Herzog. Controlling a transforming commander mech directly in real time, players ferry and order tanks, infantry, and boats to seize neutral bases and overwhelm the opponent's stronghold—years before Dune II popularized the RTS genre.",
+  "story_pt": "Desenvolvido pela Technosoft e publicado pela Sega em 1989 no Japão e em 1990 no Ocidente, Herzog Zwei expandiu o título japonês de computador Herzog (1988). Controlando diretamente um mecha comandante transformável em tempo real, o jogador transporta e ordena tanques, infantaria e barcos para tomar bases neutras e destruir o quartel rival — anos antes de Dune II popularizar o gênero RTS.",
+  "trivia_en": "Westwood Studios explicitly cited Herzog Zwei as a key inspiration for Dune II, and its single-hero unit-commanding structure also foreshadowed modern MOBA games.",
+  "trivia_pt": "A Westwood Studios citou Herzog Zwei explicitamente como inspiração direta para Dune II, e sua estrutura de controlar um único herói em meio a tropas também antecipou o design dos MOBAs modernos.",
+  "x_to_y": [
+    {
+      "game": "Herzog (MSX / PC-88)",
+      "reason_en": "The 1988 Japanese computer predecessor that started Technosoft's vision.",
+      "reason_pt": "O antecessor japonês de 1988 para computadores que originou a visão da Technosoft.",
+      "type": "series"
+    },
+    {
+      "game": "General Chaos",
+      "reason_en": "Delivers fast, accessible real-time split-screen tactical combat on Genesis.",
+      "reason_pt": "Entrega combates táticos ágeis em tempo real e tela dividida no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Herzog Zwei",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

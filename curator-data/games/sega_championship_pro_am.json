@@ -1,0 +1,36 @@
+{
+  "dev": "Rare",
+  "genre": "Racing",
+  "hook_en": "Drift RC cars, fire missiles, and snatch letter tiles across 32 tracks in Rare's 16-bit Pro-Am remake.",
+  "hook_pt": "Derrape carrinhos de controle remoto, dispare mísseis e colete letras em 32 pistas nesta versão de 16 bits da Rare.",
+  "id": "sega_championship_pro_am",
+  "player_en": "Fans love the doubled 6-car field and sleeker 16-bit tracks over the NES original, though many still warn about the infamous cheating orange/yellow AI racer.",
+  "player_pt": "Fãs elogiam os seis carros na pista e o visual refeito em 16 bits sobre o clássico do NES, mas seguem alertando sobre a famosa IA trapaceira que acelera impossivelmente na reta final.",
+  "pub": "Tradewest",
+  "reception_en": "Well-received in 1992 for faithfully upgrading R.C. Pro-Am with crisp isometric tracks and six-car races, though critics wished for a two-player competitive mode.",
+  "reception_pt": "Bem recebido em 1992 por atualizar R.C. Pro-Am com pistas isométricas nítidas e seis competidores, embora a crítica tenha sentido falta de um modo competitivo para dois jogadores.",
+  "sources": "Libretro DB · Wikipedia (R.C. Pro-Am)",
+  "story_en": "Developed by British studio Rare and published by Tradewest in 1992, Championship Pro-Am is an official 16-bit Mega Drive overhaul of the 1988 NES classic R.C. Pro-Am. Seen from an angled isometric camera, players steer radio-controlled trucks around 32 twisting tracks, collecting engine, tire, and turbo upgrades alongside missiles and bombs to blast rivals off course. Spelling 'CHAMPION' with trackside letter pickups awards a hefty bonus and fresh vehicle upgrades.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Rare e publicado pela Tradewest em 1992, Championship Pro-Am é uma releitura oficial em 16 bits para Mega Drive do clássico R.C. Pro-Am de 1988. Em perspectiva isométrica, o jogador pilota carrinhos de controle remoto por 32 pistas sinuosas, coletando melhorias de motor, pneus e turbo além de mísseis e bombas para tirar rivais do caminho. Completar a palavra 'CHAMPION' na pista garante bônus generosos e evolução do carro.",
+  "trivia_en": "Unlike the four-car races of the 1988 NES version, Championship Pro-Am expands the grid to six RC racers simultaneously—yet remains strictly single-player.",
+  "trivia_pt": "Ao contrário das corridas de quatro carros do NES, Championship Pro-Am amplia o grid para seis carrinhos simultâneos, mas continua sendo apenas para um jogador.",
+  "x_to_y": [
+    {
+      "game": "R.C. Pro-Am",
+      "reason_en": "The groundbreaking 1988 NES original from Rare that invented the isometric RC combat-racing blueprint.",
+      "reason_pt": "O inovador original de 1988 da Rare no NES que definiu a fórmula isométrica de corrida com armas.",
+      "type": "series"
+    },
+    {
+      "game": "Micro Machines",
+      "reason_en": "Delivers chaotic top-down miniature racing on the Genesis with unbeatable couch multiplayer.",
+      "reason_pt": "Entrega corridas caóticas de carrinhos em miniatura no Mega Drive com multiplayer imbatível no sofá.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Championship Pro-Am",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

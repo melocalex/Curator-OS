@@ -1,0 +1,37 @@
+{
+  "dev": "RFX Interactive",
+  "genre": "Platform",
+  "hook_en": "Wield sword and magic as a fierce young guardian battling beast-men to save her kingdom in lush 2D pixel art.",
+  "hook_pt": "Empunhe espada e magia com uma jovem guardiã enfrentando feras invasoras para salvar seu reino em pixel art vibrante.",
+  "id": "gba_lady_sia",
+  "player_en": "Hidden-gem hunters rave about its hand-drawn GBA visuals, fluid combat animations, and soaring transformation sequences.",
+  "player_pt": "Caçadores de joias escondidas elogiam os visuais caprichados no GBA, as animações fluidas de combate e as transformações da heroína.",
+  "pub": "TDK",
+  "reception_en": "Warmly received by handheld critics as an overlooked early GBA gem, celebrated for its gorgeous visuals and lively sword-and-platforming action.",
+  "reception_pt": "Bem avaliado pela crítica portátil como uma joia subestimada do início do GBA, elogiado pelo visual belíssimo e pela ação ágil de espada e plataforma.",
+  "release_date": "2001-10-15",
+  "sources": "Libretro DB · Wikipedia (Lady Sia)",
+  "story_en": "Created by French studio RFX Interactive as an original IP for the Game Boy Advance, Lady Sia follows a determined princess-warrior defending her fractured realm from the monstrous T'soa empire. Players slash through enemies with Sia's blade, cast elemental spells, and transform into a winged Sasquatch form to overcome aerial bosses and vertical stages.",
+  "story_pt": "Criado pelo estúdio francês RFX Interactive como propriedade original para o Game Boy Advance, Lady Sia acompanha uma guerreira determinada defendendo seu reino do império monstruoso dos T'soa. Os jogadores alternam golpes de espada, magias elementais e transformações em uma criatura alada para superar fases verticais e chefes imponentes.",
+  "trivia_en": "Before closing its doors, RFX Interactive crafted Lady Sia with remarkably detailed parallax backgrounds that pushed the early GBA's color palette.",
+  "trivia_pt": "Mesmo sendo uma das poucas obras originais da RFX Interactive, Lady Sia impressionou cedo no GBA pelos cenários em camadas e uso rico de cores.",
+  "x_to_y": [
+    {
+      "game": "Shantae",
+      "reason_en": "Vibrant, original 2D action-platformer starring a magical heroine with beast transformations.",
+      "reason_pt": "Plataforma de ação 2D original e vibrante com uma heroína mágica capaz de se transformar.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Castlevania: Circle of the Moon",
+      "reason_en": "Early GBA action showcase pairing tight platforming with melee and magical combat.",
+      "reason_pt": "Destaque inicial do GBA que une plataforma firme com combate físico e mágico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Lady Sia",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Shoot 'em up",
+  "hook_en": "Konami's iconic Gradius parody trades gritty sci-fi for giant penguins, flying octopuses, and classic 16-bit arcade chaos.",
+  "hook_pt": "A clássica paródia de Gradius da Konami troca a ficção séria por pinguins gigantes, polvos voadores e puro caos arcade em 16-bit.",
+  "id": "snes_parodius",
+  "player_en": "Shmup fans love its inventive stage hazards, catchy classical music remixes, and surprisingly demanding arcade-accurate challenge.",
+  "player_pt": "Fãs de jogos de navinha adoram seus chefes absurdos, arranjos animados de música clássica e o desafio surpreendentemente exigente.",
+  "pub": "Konami",
+  "reception_en": "Praised at launch in Japan and Europe for translating Konami's arcade \"cute 'em up\" cleanly onto the Super Nintendo with extra console-exclusive stages.",
+  "reception_pt": "Elogiado no Japão e na Europa por adaptar com fidelidade o espírito arcade da Konami para o SNES, trazendo fases exclusivas para o console.",
+  "sources": "Libretro DB · Wikipedia (Parodius) · Wikipedia PT",
+  "story_en": "Adapted from the 1990 arcade hit Parodius Da!, this 1992 Super Famicom and PAL SNES release spoofs Konami's own Gradius formula with surreal comedy. Players choose from four ships—including Vic Viper, TwinBee, Takosuke the octopus, and Pentarou the penguin—and blast through whimsical stages packed with Konami cameo references.",
+  "story_pt": "Adaptado do sucesso de fliperama Parodius Da! de 1990, este lançamento de 1992 para Super Famicom e SNES europeu parodia a fórmula de Gradius com humor surreal. É possível escolher entre quatro naves — incluindo Vic Viper, TwinBee, o polvo Takosuke e o pinguim Pentarou — em fases repletas de referências a clássicos da Konami.",
+  "trivia_en": "The Super Nintendo edition adds an exclusive Japanese bathhouse stage and an extra score-attack \"Omake\" mode not found in the original arcade cabinet.",
+  "trivia_pt": "A edição de Super Nintendo inclui uma fase exclusiva em uma casa de banhos japonesa e um modo extra focado em pontuação inédito no arcade original.",
+  "x_to_y": [
+    {
+      "game": "Gradius III",
+      "reason_en": "Experience the serious Konami sci-fi shooter lineage that Parodius lovingly parodies.",
+      "reason_pt": "Conheça a linhagem séria de tiro espacial da Konami que Parodius parodia com tanto carinho.",
+      "type": "series"
+    },
+    {
+      "game": "Pop'n TwinBee",
+      "reason_en": "Another colorful, tongue-in-cheek Konami shooter on SNES with vibrant 16-bit charm.",
+      "reason_pt": "Outro jogo de tiro colorido e bem-humorado da Konami no SNES, cheio de carisma 16-bit.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gokujou Parodius",
+      "reason_en": "The even wilder Super Famicom sequel with an expanded roster and over-the-top spectacle.",
+      "reason_pt": "A sequência ainda mais maluca para Super Famicom, com elenco ampliado e espetáculo visual exagerado.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Parodius",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

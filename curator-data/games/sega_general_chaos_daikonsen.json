@@ -1,0 +1,36 @@
+{
+  "dev": "Game Refuge",
+  "genre": "Strategy",
+  "hook_en": "Deploy cartoon commandos across Japan's localized edition of General Chaos for frantic 4-player 16-bit skirmishes.",
+  "hook_pt": "Envie seus comandos caricatos para o combate na edição japonesa localizada de General Chaos, perfeita para partidas frenéticas em até 4 jogadores.",
+  "id": "sega_general_chaos_daikonsen",
+  "player_en": "Collectors appreciate the distinctive Japanese box art and localized menus for one of the Genesis's finest multiplayer brawlers.",
+  "player_pt": "Colecionadores apreciam a arte japonesa diferenciada da caixa e os menus localizados de um dos melhores jogos multiplayer do console.",
+  "pub": "Electronic Arts Victor",
+  "reception_en": "Well received by Japanese Mega Drive enthusiasts looking for accessible Western-style real-time squad action.",
+  "reception_pt": "Bem recebido por entusiastas japoneses do Mega Drive que buscavam ação tática ocidental acessível e bem-humorada.",
+  "sources": "Libretro DB",
+  "story_en": "General Chaos Daikonsen is the Japanese Mega Drive release of Game Refuge's satirical squad tactics hit General Chaos, localized and published by Electronic Arts Victor. Retaining all the cartoon explosions, close-quarters fistfights, and multi-player chaos of the original, it translated menus and character banter for Japanese players.",
+  "story_pt": "General Chaos Daikonsen é o lançamento japonês para Mega Drive do sucesso tático satírico General Chaos, da Game Refuge, localizado e publicado pela Electronic Arts Victor. Mantendo todas as explosões caricatas, brigas corpo a corpo e o caos multiplayer do original, o jogo adaptou menus e diálogos para o público japonês.",
+  "trivia_en": "\"Daikonsen\" roughly translates to \"Great Free-for-All\" or \"Great Melee,\" fitting the game's slapstick battlefield chaos.",
+  "trivia_pt": "\"Daikonsen\" pode ser traduzido aproximadamente como \"Grande Confusão\" ou \"Grande Pancadaria\", combinando perfeitamente com o caos cômico das batalhas.",
+  "x_to_y": [
+    {
+      "game": "General Chaos",
+      "reason_en": "Original Western Genesis release of this exact tactical squad game.",
+      "reason_pt": "Versão ocidental original deste mesmo jogo tático de esquadrão.",
+      "type": "series"
+    },
+    {
+      "game": "Gain Ground",
+      "reason_en": "Another multi-character Sega tactical arena game great for couch co-op.",
+      "reason_pt": "Outro jogo tático de arena da Sega excelente para jogar em dupla no sofá.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "General Chaos Daikonsen",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

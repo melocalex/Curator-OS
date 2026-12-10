@@ -1,0 +1,36 @@
+{
+  "dev": "Strategic Simulations",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Lead a squad of Earthling and Martian heroes through classic Gold Box turn-based sci-fi combat on Genesis.",
+  "hook_pt": "Lidere um esquadrão espacial por combates táticos em turnos no estilo Gold Box clássico no Mega Drive.",
+  "id": "sega_buck_rogers_countdown_to_doomsday",
+  "player_en": "Western RPG veterans praise how faithfully SSI's tactical PC engine survived the jump to console controllers, making it a rare tabletop-style gem on Sega hardware.",
+  "player_pt": "Veteranos de RPG ocidental elogiam como o sistema tático de PC da SSI sobreviveu bem ao controle do Mega Drive, tornando-o uma joia rara de mesa no console.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics in 1991 hailed it as a deep, unusually faithful adaptation of PC RPG complexity for Genesis players, despite dated dungeon corridors and menu-heavy combat.",
+  "reception_pt": "A crítica de 1991 saudou a profundidade rara de RPG de computador adaptada com fidelidade ao Mega Drive, apesar dos corredores simples e das batalhas cheias de menus.",
+  "sources": "Libretro DB · Wikipedia (Buck Rogers: Countdown to Doomsday)",
+  "story_en": "Originally crafted by Strategic Simulations (SSI) for PCs in 1990 and brought to the Sega Genesis by Electronic Arts in 1991, Buck Rogers: Countdown to Doomsday adapts the Buck Rogers XXVC tabletop universe. Players assemble a six-character crew of humans, Mercurians, Venusians, and genetically engineered Tinkers, alternating between first-person exploration, starship battles, and grid-based tactical firefights. It remains one of the few true Gold Box-style Western RPGs on a 16-bit console.",
+  "story_pt": "Criado originalmente pela Strategic Simulations (SSI) para computadores em 1990 e lançado no Mega Drive pela Electronic Arts em 1991, Buck Rogers: Countdown to Doomsday adapta o universo de RPG de mesa Buck Rogers XXVC. O jogador monta uma equipe de seis integrantes entre humanos, venusianos e outras raças espaciais, alternando exploração em primeira pessoa, batalhas de naves e combates táticos em grade. É um dos raríssimos representantes do estilo clássico Gold Box nos consoles de 16 bits.",
+  "trivia_en": "It uses the very same underlying engine that powered SSI's famous Advanced Dungeons & Dragons 'Gold Box' PC games, reworked here for rayguns and zero-G combat.",
+  "trivia_pt": "O jogo usa a mesma base técnica dos famosos RPGs de PC 'Gold Box' de Dungeons & Dragons da SSI, adaptada para armas a laser e combates espaciais.",
+  "x_to_y": [
+    {
+      "game": "Dungeons & Dragons: Warriors of the Eternal Sun",
+      "reason_en": "Another ambitious Western console RPG on the Genesis blending first-person exploration and tactical combat.",
+      "reason_pt": "Outro RPG ocidental ambicioso no Mega Drive que mistura exploração em primeira pessoa e combate tático.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shadowrun",
+      "reason_en": "Delivers rich sci-fi tabletop adaptation, squad gear, and tactical firefights on the Mega Drive.",
+      "reason_pt": "Entrega outra adaptação rica de RPG de mesa futurista com equipamentos e tiroteios táticos no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Buck Rogers - Countdown to Doomsday",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Horisoft",
+  "genre": "Action",
+  "hook_en": "Slice through bio-engineered mutants solo or in two-player co-op as cybernetic warriors armed with plasma blades.",
+  "hook_pt": "Corte mutantes bioengenheirados sozinho ou em dupla cooperativa na pele de guerreiros cibernéticos com lâminas de plasma.",
+  "id": "snes_run_saber",
+  "player_en": "Cult action fans celebrate Run Saber as an underrated SNES gem, loving its brisk pace, responsive wall-climbing, and rare simultaneous two-player co-op in a Strider-like campaign.",
+  "player_pt": "Fãs de ação cult celebram Run Saber como uma joia subestimada do SNES, destacando o ritmo ágil, a escalada responsiva e o raro modo cooperativo simultâneo em um estilo próximo a Strider.",
+  "pub": "Atlus",
+  "reception_en": "Contemporary reviewers drew immediate comparisons to Capcom's Strider, commending its smooth animations, energetic boss fights, and cooperative play, though some found its five-stage campaign brief.",
+  "reception_pt": "Críticos da época compararam o título imediatamente a Strider, elogiando as animações fluidas, chefes intensos e o modo para dois jogadores, embora alguns tenham considerado a campanha de cinco fases curta.",
+  "release_date": "1993-06-08",
+  "sources": "Libretro DB · Wikipedia (Run Saber)",
+  "story_en": "Developed by Horisoft and published by Atlus in 1993, Run Saber puts players in control of elite cyborg operatives Allen and Sheena as they pursue rogue scientist Dr. Bruford across a mutant-infested Earth. Heavily inspired by arcade action classics like Strider, it features acrobatic flips, wall-clinging, and sweeping energy slashes. Unlike its arcade inspiration, Run Saber lets two players battle through every stage together simultaneously.",
+  "story_pt": "Desenvolvido pela Horisoft e publicado pela Atlus em 1993, Run Saber coloca o jogador no controle dos agentes cibernéticos Allen e Sheena para deter o cientista rebelde Dr. Bruford em uma Terra tomada por mutantes. Fortemente inspirado em clássicos de arcade como Strider, traz acrobacias, escalada em paredes e golpes amplos de energia. Diferente de sua inspiração, permite que dois jogadores avancem juntos por toda a campanha.",
+  "trivia_en": "A third Run Saber named Kurtz appears in the story as a brainwashed rival turned boss, and the game received no official Japanese release despite being made by a Japanese studio.",
+  "trivia_pt": "Um terceiro Run Saber chamado Kurtz surge na história como rival sob controle mental e chefe de fase, e o jogo não chegou a ser lançado oficialmente no Japão apesar de ter sido produzido por um estúdio japonês.",
+  "x_to_y": [
+    {
+      "game": "Strider",
+      "reason_en": "The direct arcade inspiration behind Run Saber's acrobatic sword combat and sci-fi world.",
+      "reason_pt": "A inspiração direta de arcade por trás do combate acrobático com espadas e do mundo sci-fi.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hagane: The Final Conflict",
+      "reason_en": "High-speed 16-bit cyber-ninja action with tight controls and intense boss encounters.",
+      "reason_pt": "Ação ciber-ninja veloz em 16 bits com controles precisos e chefes desafiadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "Explosive two-player SNES co-op action packed with relentless set-piece bosses.",
+      "reason_pt": "Ação cooperativa explosiva no SNES repleta de chefes memoráveis em dupla.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Run Saber",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

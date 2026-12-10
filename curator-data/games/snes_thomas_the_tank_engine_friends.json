@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Racing",
+  "hook_en": "All aboard the Island of Sodor for gentle railway deliveries, track switching, and playful minigames tailored for young fans.",
+  "hook_pt": "Embarque na Ilha de Sodor para entregas ferroviárias tranquilas, troca de trilhos e minijogos divertidos feitos para o público infantil.",
+  "id": "snes_thomas_the_tank_engine_friends",
+  "player_en": "Nostalgic players fondly recall its relaxed pace, cheerful digitized music, and stress-free interactive train exploration.",
+  "player_pt": "Jogadores nostálgicos recordam com carinho o ritmo tranquilo, as músicas animadas e a exploração livre e sem estresse pelos trilhos.",
+  "pub": "THQ",
+  "reception_en": "Seen by critics as a pleasant, faithful children's title with charming presentation, though far too simple and forgiving to hold older players for long.",
+  "reception_pt": "Visto pela crítica como um título infantil simpático e fiel ao desenho, embora simples e fácil demais para prender jogadores mais velhos por muito tempo.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by UK studio Software Creations and released on the SNES in 1993 (published by THQ in North America and Software Creations in Europe), Thomas the Tank Engine & Friends adapts the beloved railway series for younger players. Instead of high-speed competition, players guide Thomas and fellow engines like Percy and James along Sodor's tracks, switching junctions, picking up cargo, and trying simple puzzle minigames. A free-play exploration mode lets kids drive the rails with zero pressure.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Software Creations e lançado para SNES em 1993, Thomas the Tank Engine & Friends adapta a famosa série ferroviária para os jogadores mais jovens. Em vez de corridas frenéticas, o jogador conduz Thomas e colegas como Percy e James pelos trilhos de Sodor, mudando desvios, carregando vagões e encarando minijogos simples. Um modo livre permite explorar a ferrovia sem qualquer pressão de tempo.",
+  "trivia_en": "UK developer Software Creations was famous on the SNES for punching above its weight musically, squeezing remarkably clear sound out of the console's Sony audio chip—even for kids' games.",
+  "trivia_pt": "O estúdio britânico Software Creations era famoso no SNES por extrair qualidade sonora impressionante do chip de áudio do console, até mesmo em títulos infantis.",
+  "x_to_y": [
+    {
+      "game": "Mario's Early Years! Fun with Letters",
+      "reason_en": "Another gentle, kid-friendly SNES experience built around stress-free discovery.",
+      "reason_pt": "Outra experiência tranquila e educativa de SNES focada em descobertas sem pressão.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Richard Scarry's Busytown",
+      "reason_en": "Captures a similarly warm storybook aesthetic for young 16-bit players.",
+      "reason_pt": "Captura uma estética igualmente acolhedora de livro ilustrado para o público infantil nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Thomas the Tank Engine & Friends",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex",
+  "genre": "Sports",
+  "hook_en": "Pedal down suburban chaos, land Daily Sun papers in mailboxes, and dodge runaway lawnmowers and dogs on your morning route!",
+  "hook_pt": "Pedale por um subúrbio caótico, acerte jornais nas caixas de correio e desvie de cortadores de grama e cães furiosos!",
+  "id": "SMS_paperboy",
+  "player_en": "Retro fans love the mischievous thrill of smashing non-subscribers' windows—even if navigating angled driveways on a D-pad takes real finesse.",
+  "player_pt": "Fãs adoram a travessia bagunceira—e quebrar janelas de quem não assina o jornal—mesmo que manobrar a bicicleta no direcional exija jeito.",
+  "pub": "U.S. Gold",
+  "reception_en": "Remembered as a solid 8-bit port of Atari's beloved 1985 arcade original, keeping the neighborhood hazards and quirky charm intact.",
+  "reception_pt": "Lembrado como uma boa conversão 8-bits do clássico de fliperama da Atari de 1985, preservando os perigos do bairro e o humor ácido.",
+  "sources": "Libretro DB · Wikipedia (Paperboy (video game)) · Wikipedia PT",
+  "story_en": "Originally built by Atari Games in 1985 with actual bicycle handlebars on the arcade cabinet, Paperboy was adapted for the Master System by Tiertex and U.S. Gold in 1990. Players pedal through seven hectic days of deliveries, aiming newspapers at subscribers' porches while dodging breakdancers, reckless cars, and even the Grim Reaper.",
+  "story_pt": "Criado pela Atari Games em 1985 com um guidão real de bicicleta no fliperama, Paperboy foi adaptado ao Master System pela Tiertex e U.S. Gold em 1990. O jogador pedala por sete dias caóticos entregando exemplares do Daily Sun aos assinantes enquanto desvia de carros, cachorros e até da própria Morte.",
+  "trivia_en": "Smashing windows and knocking over trash cans at non-subscribers' houses isn't punished—it actually scores you bonus points!",
+  "trivia_pt": "Quebrar vidraças e derrubar latas de lixo nas casas de quem não assina o jornal não dá punição—rende pontos extras!",
+  "x_to_y": [
+    {
+      "game": "California Games (SMS)",
+      "reason_en": "Another nostalgic 80s street-and-beach sports showcase featuring BMX bike stunts.",
+      "reason_pt": "Outro ícone esportivo dos anos 80 no Master System que inclui manobras radicais de BMX.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Buster Douglas Knockout Boxing / Enduro Racer (SMS)",
+      "reason_en": "Enduro Racer delivers fast arcade dirt-bike obstacle dodging across Master System tracks.",
+      "reason_pt": "Enduro Racer entrega velocidade arcade desviando de obstáculos sobre duas rodas no Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Paperboy",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

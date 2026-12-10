@@ -1,0 +1,36 @@
+{
+  "dev": "ASCII Corporation",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Descend into dark, unforgiving labyrinths in the culminating Game Boy chapter of ASCII's Wizardry Gaiden trilogy.",
+  "hook_pt": "Desça a labirintos sombrios e implacáveis no capítulo final da trilogia Wizardry Gaiden para o Game Boy.",
+  "id": "gb_wizardry_gaiden_iii_yami_no_seiten",
+  "player_en": "Hardcore RPG fans praise Gaiden III as the pinnacle of the Game Boy trilogy thanks to its expanded races, prestige classes, and challenging endgame.",
+  "player_pt": "Fãs de RPG clássico apontam Gaiden III como o auge da trilogia no Game Boy, graças às novas raças, classes avançadas e desafio final intenso.",
+  "pub": "ASCII Corporation",
+  "reception_en": "Praised among Japanese handheld RPG players for pushing the monochrome Game Boy hardware with deep customization and atmospheric monster art.",
+  "reception_pt": "Elogiado entre jogadores japoneses de RPG portátil por extrair o máximo do Game Boy monocromático com personalização profunda e arte marcante de monstros.",
+  "sources": "Libretro DB",
+  "story_en": "Published by ASCII Corporation in 1993, Wizardry Gaiden III: Yami no Seiten (\"Scripture of Darkness\") capped off the original monochrome Game Boy Wizardry trilogy. It expanded the party-building formula with additional races, alignment nuances, and tougher multi-tiered labyrinths filled with traps and lethal encounters. Its lean turn-based combat and crisp black-and-white monster portraits made it a standout pocket dungeon crawler of the early 1990s.",
+  "story_pt": "Publicado pela ASCII Corporation em 1993, Wizardry Gaiden III: Yami no Seiten (\"Escritura das Trevas\") encerrou a trilogia original de Wizardry no Game Boy monocromático. O jogo expandiu a fórmula de criação de grupo com novas raças, nuances de alinhamento e labirintos mais complexos repletos de armadilhas e encontros letais. O combate ágil por turnos e os retratos detalhados dos monstros em preto e branco o consolidaram como destaque portátil do início dos anos 90.",
+  "trivia_en": "Following this third Game Boy entry, the Wizardry Gaiden sub-series jumped to the Super Famicom with Wizardry Gaiden IV: Throb of the Demon's Heart.",
+  "trivia_pt": "Após este terceiro título de Game Boy, a subsérie Wizardry Gaiden migrou para o Super Famicom com Wizardry Gaiden IV: Throb of the Demon's Heart.",
+  "x_to_y": [
+    {
+      "game": "Wizardry Gaiden II: Kodai Koutei no Noroi (GB)",
+      "reason_en": "Immediate predecessor sharing the exact portable wireframe dungeon-crawling DNA.",
+      "reason_pt": "Antecessor direto com o mesmo sistema de masmorras portáteis em primeira pessoa.",
+      "type": "series"
+    },
+    {
+      "game": "Shin Megami Tensei: Devil Children (GBC)",
+      "reason_en": "Another handheld Japanese dungeon RPG built around deep party synergy.",
+      "reason_pt": "Outro RPG portátil japonês de exploração em masmorras focado na sinergia do grupo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Wizardry Gaiden III - Yami no Seiten",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

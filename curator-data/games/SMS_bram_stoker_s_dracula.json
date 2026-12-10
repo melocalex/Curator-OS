@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Action",
+  "hook_en": "Guide Jonathan Harker through mist-shrouded Transylvanian castles and London alleys to slay Count Dracula before sunset.",
+  "hook_pt": "Guie Jonathan Harker por castelos sombrios da Transilvânia e vielas de Londres para derrotar o Conde Drácula antes do pôr do sol.",
+  "id": "SMS_bram_stoker_s_dracula",
+  "player_en": "Players highlight its rich gothic sprites and atmospheric soundtrack, noting it delivers solid 8-bit action despite tough platforming leaps.",
+  "player_pt": "Jogadores elogiam os belos sprites góticos e a trilha sombria, destacando a boa ação 8-bits apesar de alguns saltos exigentes.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Generally viewed as a respectable late-cycle 8-bit movie tie-in with moody art direction and straightforward Castlevania-like combat.",
+  "reception_pt": "Considerado uma adaptação respeitável do final da vida dos 8-bits, com boa direção de arte gótica e combate direto ao estilo clássico.",
+  "sources": "Libretro DB · Wikipedia (Bram Stoker's Dracula (video game))",
+  "story_en": "Released alongside Sony's multi-platform push for Francis Ford Coppola's 1992 film, Bram Stoker's Dracula puts Probe Software's gothic action formula on the Master System. As Jonathan Harker, players slash wolves, bats, and undead horrors with knives, swords, and crucifixes across haunted castles and foggy Victorian streets.",
+  "story_pt": "Lançado como parte do projeto multiplataforma inspirado no filme de Francis Ford Coppola de 1992, Bram Stoker's Dracula traz a ação gótica da Probe Software ao Master System. Na pele de Jonathan Harker, o jogador enfrenta lobos, morcegos e mortos-vivos usando facas, espadas e crucifixos entre castelos e ruas vitorianas.",
+  "trivia_en": "Stages enforce a looming sunset timer—if night falls completely, Dracula's servants grow far deadlier!",
+  "trivia_pt": "As fases contam com um relógio que marca o pôr do sol: quando a noite cai de vez, os servos de Drácula ficam muito mais perigosos!",
+  "x_to_y": [
+    {
+      "game": "Master of Darkness (SMS)",
+      "reason_en": "Sega's acclaimed Victorian horror action-platformer with even tighter Castlevania-style polish.",
+      "reason_pt": "O aclamado jogo de terror vitoriano do Master System, com jogabilidade ainda mais afiada.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kenseiden (SMS)",
+      "reason_en": "Offers dark supernatural swordplay and haunting 8-bit monster battles.",
+      "reason_pt": "Traz combate sobrenatural com espada e chefes demoníacos marcantes nos 8-bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Bram Stoker's Dracula",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

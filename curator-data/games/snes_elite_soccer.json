@@ -1,0 +1,37 @@
+{
+  "dev": "Rage Software",
+  "genre": "Sports",
+  "hook_en": "Hit the pitch in a brisk pseudo-3D stadium view built for fast arcade passes and bending shots.",
+  "hook_pt": "Entre em campo com visão pseudo-3D pensada para passes rápidos de fliperama e chutes com efeito.",
+  "id": "snes_elite_soccer",
+  "player_en": "Retro soccer fans recognize it as the North American release of Rage Software's fast-paced Striker series.",
+  "player_pt": "Fãs de futebol retrô o reconhecem como a edição norte-americana da veloz série Striker da Rage Software.",
+  "pub": "GameTek",
+  "reception_en": "Critics appreciated its energetic pace and unusual behind-the-player perspective, though it trailed International Superstar Soccer in depth and animation.",
+  "reception_pt": "A crítica elogiou o ritmo acelerado e a câmera diferente atrás do jogador, embora ficasse atrás de International Superstar Soccer em profundidade e animações.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Striker (video game))",
+  "story_en": "Developed by Rage Software and published in North America by GameTek in 1994, Elite Soccer brought the studio's popular European Striker series—known on SNES in PAL territories as World Cup Striker or Eric Cantona Football Challenge—to American players. Its signature behind-the-goal pseudo-3D scaling pitch gave 16-bit soccer matches a brisk, arcade-forward feel.",
+  "story_pt": "Desenvolvido pela Rage Software e publicado na América do Norte pela GameTek em 1994, Elite Soccer levou a famosa série europeia Striker — conhecida no SNES europeu como World Cup Striker ou Eric Cantona Football Challenge — ao público americano. Seu campo com perspectiva pseudo-3D atrás do gol deu às partidas um ritmo ágil de fliperama.",
+  "trivia_en": "Rage Software originally debuted the Striker engine on the Commodore Amiga in 1992, where it was even bundled with Amiga 1200 launch systems.",
+  "trivia_pt": "A Rage Software estreou o motor de Striker no Commodore Amiga em 1992, onde o jogo chegou a acompanhar pacotes de lançamento do Amiga 1200.",
+  "x_to_y": [
+    {
+      "game": "Eric Cantona Football Challenge",
+      "reason_en": "The European celebrity-endorsed SNES edition of the very same Rage Software soccer engine.",
+      "reason_pt": "A edição europeia licenciada com celebridade usando exatamente o mesmo motor de futebol da Rage Software.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "The pinnacle of 16-bit SNES football with crisp controls and deep tactical play.",
+      "reason_pt": "O auge do futebol 16 bits no SNES com controles precisos e profundidade tática.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Elite Soccer",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

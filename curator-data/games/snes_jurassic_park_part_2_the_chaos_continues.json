@@ -1,0 +1,43 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Action",
+  "hook_en": "Team up in this alternate-titled edition of Ocean's intense dinosaur run-and-gun packed with co-op firepower!",
+  "hook_pt": "Junte forças nesta edição de título alternativo do intenso run-and-gun de dinossauros da Ocean repleto de ação cooperativa!",
+  "id": "snes_jurassic_park_part_2_the_chaos_continues",
+  "player_en": "Fans appreciate the intense boss encounters, atmospheric rain-soaked jungle stages, and handy password saves missing from the 1993 original.",
+  "player_pt": "Os fãs elogiam os confrontos intensos contra chefes, as fases de selva sob chuva e o bem-vindo sistema de senhas que faltava no primeiro jogo.",
+  "pub": "Ocean Software",
+  "reception_en": "Critics noted that under either Roman numeral or Part 2 branding, Ocean delivered a slick, challenging 16-bit action game that outshone typical movie tie-ins.",
+  "reception_pt": "A crítica destacou que, seja com numeral romano ou como Part 2, a Ocean entregou um jogo de ação 16 bits caprichado e desafiador, bem acima da média dos licenciados de cinema.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Jurassic Park 2: The Chaos Continues)",
+  "story_en": "Also cataloged as Jurassic Park Part 2: The Chaos Continues in PAL territories and box artwork, this 1994 Ocean Software release sends Alan Grant back to Isla Nublar to stop BioSyn's takeover. Players tackle non-linear stages, earn passwords, and protect the dinosaur population using tranquilizer rifles alongside heavy artillery.",
+  "story_pt": "Também catalogado como Jurassic Park Part 2: The Chaos Continues na Europa e em artes da caixa, este lançamento de 1994 da Ocean Software leva Alan Grant de volta à Ilha Nublar contra a invasão da BioSyn. Os jogadores escolhem missões não lineares, recebem senhas e usam tranquilizantes ao lado de armamento pesado.",
+  "trivia_en": "Unlike the first SNES Jurassic Park, The Chaos Continues finally introduced a password system—though only after certain checkpoints on higher modes.",
+  "trivia_pt": "Diferente do primeiro Jurassic Park de SNES, The Chaos Continues finalmente incluiu um sistema de senhas para salvar o progresso entre as missões.",
+  "x_to_y": [
+    {
+      "game": "Jurassic Park",
+      "reason_en": "The 1993 Ocean adventure that launched the SNES Jurassic Park lineup.",
+      "reason_pt": "A aventura de 1993 da Ocean que inaugurou a linha Jurassic Park no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Jurassic Park II - The Chaos Continues",
+      "reason_en": "The North American cartridge naming of this same 1994 SNES sequel.",
+      "reason_pt": "A nomenclatura norte-americana de cartucho desta mesma sequência de 1994 para SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Sunset Riders",
+      "reason_en": "Shares crisp 16-bit two-player shooting and memorable arcade-style boss battles.",
+      "reason_pt": "Compartilha tiroteio cooperativo preciso em 16 bits e chefes memoráveis no estilo arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Jurassic Park Part 2 - The Chaos Continues",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

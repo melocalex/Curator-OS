@@ -1,0 +1,36 @@
+{
+  "dev": "Activision",
+  "genre": "Platform",
+  "hook_en": "Crack your whip and swing across lush Mayan jungles as Pitfall Harry Jr. on a cinematic quest to rescue his legendary father.",
+  "hook_pt": "Estale o chicote e balance por cipós nas selvas maias com Pitfall Harry Jr. em uma jornada cinematográfica para resgatar seu pai.",
+  "id": "sega_pitfall_the_mayan_adventure",
+  "player_en": "Fans celebrate its hand-drawn animation by Kroyer Films and the hidden playable Atari 2600 original tucked inside the jungle levels.",
+  "player_pt": "Fãs celebram a animação desenhada à mão pela Kroyer Films e o clássico original de Atari 2600 escondido como bônus dentro das fases.",
+  "pub": "Activision",
+  "reception_en": "Widely praised in 1994 for its fluid cartoon-quality animation, rich sound design, and nostalgic revival of Activision's flagship franchise.",
+  "reception_pt": "Muito elogiado em 1994 pela animação fluida com qualidade de desenho animado, trilha sonora imersiva e pelo resgate nostálgico de uma das maiores séries da Activision.",
+  "sources": "Libretro DB · Wikipedia (Pitfall: The Mayan Adventure)",
+  "story_en": "Developed by Activision alongside animation studio Kroyer Films in 1994, Pitfall: The Mayan Adventure reinvented the classic Atari 2600 series for the 16-bit era. Stepping into the boots of Pitfall Harry Jr., players swing over crocodiles, hurl boomerangs, and explore ancient temples across Central America to free the original hero. Its fluid sprite animation gave the Mega Drive one of its slickest action-platformers.",
+  "story_pt": "Desenvolvido pela Activision em parceria com o estúdio de animação Kroyer Films em 1994, Pitfall: The Mayan Adventure reinventou a clássica franquia do Atari 2600 para a era dos 16 bits. No papel de Pitfall Harry Jr., o jogador atravessa selvas, desvia de crocodilos e usa bumerangues por templos maias para salvar o protagonista original. O esmero visual garantiu ao Mega Drive um de seus jogos de plataforma mais fluidos.",
+  "trivia_en": "A secret warp hidden in the game unlocks the complete, fully playable 1982 Atari 2600 Pitfall! right inside the 16-bit adventure.",
+  "trivia_pt": "Um portal secreto escondido na aventura desbloqueia a versão completa e jogável do Pitfall! original de Atari 2600, lançado em 1982.",
+  "x_to_y": [
+    {
+      "game": "Pitfall! (Atari 2600)",
+      "reason_en": "The 1982 trailblazer starring Harry Sr. and included as a playable secret here.",
+      "reason_pt": "O clássico pioneiro de 1982 estrelado por Harry pai, presente como segredo jogável.",
+      "type": "series"
+    },
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "Shares similarly expressive, hand-drawn 16-bit animation and lively platforming action.",
+      "reason_pt": "Compartilha animação desenhada à mão superexpressiva e ação ágil em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pitfall - The Mayan Adventure",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Amccus",
+  "genre": "Simulation / RPG",
+  "hook_en": "Restore your grandfather's overgrown ranch, raise livestock, and find love in the gentle farming classic that launched a beloved genre.",
+  "hook_pt": "Recupere a fazenda abandonada do seu avô, cuide dos animais e construa uma nova vida no clássico acolhedor que inaugurou todo um gênero.",
+  "id": "snes_harvest_moon",
+  "player_en": "Retro fans still cherish its relaxing daily rhythm, seasonal festivals, and heartfelt simplicity, often citing it as the cozy blueprint behind modern hits like Stardew Valley.",
+  "player_pt": "Fãs retrô ainda admiram seu ritmo diário relaxante, festivais sazonais e simplicidade cativante, citando-o como a grande inspiração para sucessos modernos como Stardew Valley.",
+  "pub": "Natsume (US) / Pack-In-Video (JP) / Nintendo (EU)",
+  "reception_en": "Harvest Moon earned warm acclaim for offering a peaceful, non-violent alternative to action-heavy 16-bit games, gradually growing into a cult favorite and commercial cornerstone for Natsume.",
+  "reception_pt": "Harvest Moon recebeu elogios calorosos por oferecer uma alternativa pacífica e envolvente em meio a tantos jogos de ação, tornando-se um marco cult e pilar comercial da Natsume.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Wikipedia (Harvest Moon (video game)) · Wikipedia PT",
+  "story_en": "Developed by Amccus and originally published in Japan as Bokujō Monogatari in 1996, Harvest Moon arrived near the end of the Super Nintendo's commercial lifespan. Producer Yasuhiro Wada drew on nostalgic childhood memories of rural Japan to craft a game centered on planting crops, tending animals, and befriending villagers within a two-and-a-half-year span. Brought to North America by Natsume in 1997 and Europe by Nintendo in 1998, it kicked off one of gaming's most enduring life-sim franchises.",
+  "story_pt": "Desenvolvido pela Amccus e lançado originalmente no Japão como Bokujō Monogatari em 1996, Harvest Moon chegou no fim da era do Super Nintendo. O produtor Yasuhiro Wada se inspirou em memórias de infância no campo para criar uma jornada focada em plantar, criar animais e conquistar a simpatia da vila em um prazo de dois anos e meio. Trazido às Américas pela Natsume em 1997 e à Europa pela Nintendo em 1998, iniciou uma das séries de simulação mais queridas dos videogames.",
+  "trivia_en": "Due to a late and limited North American print run, original SNES cartridges of Harvest Moon became among the rarest and most sought-after games on the console.",
+  "trivia_pt": "Por ter chegado tarde e com tiragem limitada no Ocidente, o cartucho original de Harvest Moon para SNES tornou-se um dos itens mais raros e cobiçados do console.",
+  "x_to_y": [
+    {
+      "game": "Harvest Moon 64",
+      "reason_en": "Expands the original SNES formula with deeper town routines and 3D charm.",
+      "reason_pt": "Expande a fórmula original do SNES com rotinas de vila mais ricas e charme 3D.",
+      "type": "series"
+    },
+    {
+      "game": "SimCity",
+      "reason_en": "Appeals to SNES players who love methodical management, planning, and watching systems thrive.",
+      "reason_pt": "Agrada quem curte planejamento metódico e ver seu progresso florescer no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Uncharted Waters: New Horizons",
+      "reason_en": "Combines open-ended 16-bit simulation and cozy RPG progression at your own pace.",
+      "reason_pt": "Combina simulação aberta 16-bit e progressão estilo RPG no seu próprio ritmo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Harvest Moon",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

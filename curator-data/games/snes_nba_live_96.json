@@ -1,0 +1,42 @@
+{
+  "dev": "Hitmen Productions / EA Sports",
+  "genre": "Sports",
+  "hook_en": "Sharper animations, faster fast breaks, and expanded Create-a-Player tools elevate EA's 16-bit hardwood sim.",
+  "hook_pt": "Animações mais ágeis, contra-ataques velozes e criação de jogadores expandida elevam a simulação de quadra da EA nos 16 bits.",
+  "id": "snes_nba_live_96",
+  "player_en": "16-bit hoop fans love its crisp, responsive controls and improved post play, with many considering 96 the sweet spot of the SNES Live entries.",
+  "player_pt": "Fãs de basquete dos 16 bits elogiam os controles responsivos e o jogo de garrafão aprimorado, apontando Live 96 como o ponto alto da série no SNES.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics praised NBA Live 96 on SNES for tightening up defense, speeding up gameplay, and refining the award-winning 95 template—even as 32-bit platforms moved to 3D courts.",
+  "reception_pt": "Críticos elogiaram NBA Live 96 no SNES por apertar a defesa, acelerar o ritmo de jogo e lapidar a base premiada de 95, mesmo com consoles 32 bits migrando para quadras 3D.",
+  "sources": "Libretro DB · Wikipedia (NBA Live 96)",
+  "story_en": "Released by EA Sports in 1995, NBA Live 96 built directly on the isometric breakthrough of its predecessor for the SNES and Genesis while PlayStation and PC versions debuted EA's Virtual Stadium engine. On Super Nintendo, it added smoother animations, improved steal/block timing, and expanded player creation.",
+  "story_pt": "Lançado pela EA Sports em 1995, NBA Live 96 evoluiu diretamente a base isométrica de seu antecessor no SNES e Mega Drive enquanto PlayStation e PC estreavam motores 3D. No Super Nintendo, trouxe animações mais fluidas, roubos e tocos mais precisos e criação ampliada de atletas.",
+  "trivia_en": "While PC and PlayStation boxes starred Shaquille O'Neal, the SNES and Genesis cartridges featured a live action shot from Game 1 of the 1995 NBA Finals.",
+  "trivia_pt": "Enquanto as caixas de PC e PlayStation estampavam Shaquille O'Neal, os cartuchos de SNES e Mega Drive traziam uma foto do salto inicial do Jogo 1 das Finais da NBA de 1995.",
+  "x_to_y": [
+    {
+      "game": "NBA Live 95",
+      "reason_en": "The 1994 trailblazer that introduced the isometric formula on SNES.",
+      "reason_pt": "O pioneiro de 1994 que estreou a fórmula isométrica no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Live 97",
+      "reason_en": "Updates the 16-bit engine with 1996–97 rosters and total-control passing.",
+      "reason_pt": "Atualiza o motor 16 bits com elencos da temporada 1996–97 e passes mais livres.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Give 'n Go",
+      "reason_en": "Offers a faster, arcade-leaning 5-on-5 alternative from the exact same year.",
+      "reason_pt": "Oferece uma alternativa 5 contra 5 mais arcade lançada no mesmo ano.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "NBA Live 96",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

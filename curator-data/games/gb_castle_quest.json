@@ -1,0 +1,42 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Command fantasy troops across gridded battleboards and capture rival strongholds in Hudson's tactical RPG.",
+  "hook_pt": "Comande tropas fantásticas em tabuleiros táticos e conquiste fortalezas rivais neste RPG estratégico da Hudson.",
+  "id": "gb_castle_quest",
+  "player_en": "Strategy buffs enjoy its chess-meets-RPG board duels and clever unit matchups on a compact monochrome screen.",
+  "player_pt": "Fãs de estratégia curtem seus duelos que misturam xadrez e RPG, além dos confrontos táticos entre unidades na tela portátil.",
+  "pub": "Hudson Soft",
+  "reception_en": "A niche tactical gem outside Japan, appreciated in Europe and import circles for offering thoughtful turn-based strategy on early Game Boy hardware.",
+  "reception_pt": "Uma joia tática de nicho fora do Japão, apreciada na Europa e entre importadores por oferecer estratégia por turnos inteligente no Game Boy original.",
+  "sources": "Libretro DB · Wikipedia (Castle Quest)",
+  "story_en": "Published by Hudson Soft in 1993 for the Game Boy, Castle Quest blends turn-based board strategy with fantasy RPG troop management—entirely unrelated to the 1986 NES action-puzzle game Castlequest. Players maneuver kings, knights, dragons, and wizards across square-gridded arenas to seize enemy castles, resolving clashes in brief animated skirmishes. Its brisk matches made deep fantasy tactics surprisingly portable.",
+  "story_pt": "Publicado pela Hudson Soft em 1993 para Game Boy, Castle Quest combina estratégia de tabuleiro por turnos com gerenciamento de tropas de RPG fantástico — sem relação com o jogo de ação de NES de 1986. O jogador movimenta reis, cavaleiros, dragões e magos por arenas quadriculadas para tomar castelos inimigos, resolvendo choques em duelos animados rápidos. Suas partidas ágeis tornaram a tática medieval surpreendentemente portátil.",
+  "trivia_en": "Despite sharing an English title with several unrelated 1980s games on BBC Micro and Famicom, Hudson's 1993 Game Boy release is a standalone tactical board RPG.",
+  "trivia_pt": "Apesar de dividir o título em inglês com jogos sem relação de BBC Micro e Famicom dos anos 80, o Castle Quest de 1993 para Game Boy é um RPG tático de tabuleiro independente.",
+  "x_to_y": [
+    {
+      "game": "Nobunaga's Ambition (GB)",
+      "reason_en": "Delivers deeper historical grand strategy for Game Boy commanders craving long campaigns.",
+      "reason_pt": "Entrega grande estratégia histórica mais profunda para comandantes que buscam campanhas longas no Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ultima: Runes of Virtue",
+      "reason_en": "Another early Game Boy fantasy RPG experience with accessible portable dungeon pacing.",
+      "reason_pt": "Outra experiência clássica de RPG fantástico no início do Game Boy com ritmo acessível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Fire Emblem: The Blazing Blade",
+      "reason_en": "A natural next step for players drawn to turn-based grid combat and medieval troop tactics.",
+      "reason_pt": "Um próximo passo natural para quem gosta de combate em grade por turnos e táticas medievais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Castle Quest",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

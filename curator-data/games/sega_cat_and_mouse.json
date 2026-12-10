@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "A shadowy Sega preservation entry stemming from obscure unlicensed carts or regional multi-game boards.",
+  "hook_pt": "Um registro obscuro de preservação da Sega vindo de cartuchos paralelos ou placas regionais antigas.",
+  "id": "sega_cat_and_mouse",
+  "player_en": "Encountered mainly by retro ROM archivists cataloging unverified clones and plug-and-play Sega collections.",
+  "player_pt": "Encontrado sobretudo por arquivistas de ROMs que catalogam clones não oficiais e coletâneas plug-and-play da era Sega.",
+  "pub": "Unknown",
+  "reception_en": "With no licensed retail footprint or contemporary press reviews, Cat and Mouse exists strictly inside digital preservation sets.",
+  "reception_pt": "Sem lançamento comercial licenciado ou análises da época, Cat and Mouse existe apenas dentro de acervos digitais de preservação.",
+  "sources": "Libretro DB",
+  "story_en": "Cataloged in Libretro Sega ROM sets without verified developer, publisher, or retail year metadata, Cat and Mouse represents one of the many undocumented entries from aftermarket Mega Drive-compatible boards or regional mini-games. Unlike official Sega releases, no contemporary print documentation survives to confirm its studio of origin. Archiving it ensures obscure unlicensed creations remain traceable for gaming historians.",
+  "story_pt": "Catalogado nos bancos de dados Sega da Libretro sem créditos confirmados de estúdio, publicadora ou ano comercial, Cat and Mouse integra o grupo de títulos pouco documentados oriundos de placas paralelas compatíveis com Mega Drive ou minijogos regionais. Sem registros impressos oficiais da época, sua autoria exata permanece desconhecida. Mantê-lo arquivado garante que até criações periféricas não desapareçam da história.",
+  "trivia_en": "Simple chase-themed titles like 'Cat and Mouse' often appeared as compact 1-megabit bonus games built into Asian multi-carts and clone consoles.",
+  "trivia_pt": "Jogos simples de perseguição com títulos como 'Cat and Mouse' costumavam surgir em cartuchos múltiplos asiáticos e consoles clones baratos.",
+  "x_to_y": [
+    {
+      "game": "Ball",
+      "reason_en": "Another compact, undocumented Sega-archive curiosity built around quick arcade reflexes.",
+      "reason_pt": "Outra curiosidade compacta e pouco documentada nos arquivos da Sega baseada em reflexos rápidos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Chaotic Locomotive",
+      "reason_en": "Shares the same uncredited aftermarket-ROM tier inside Sega completist catalogs.",
+      "reason_pt": "Pertence ao mesmo catálogo obscuro de ROMs paralelas sem créditos nos acervos completos da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Cat and Mouse",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

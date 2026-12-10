@@ -1,0 +1,43 @@
+{
+  "dev": "Aspect",
+  "genre": "Action",
+  "hook_en": "Race through pre-rendered 8-bit stages as Sonic or Knuckles in Tectoy's historic Brazilian Master System exclusive.",
+  "hook_pt": "Corra por fases pré-renderizadas como Sonic ou Knuckles neste histórico exclusivo brasileiro da Tectoy para Master System.",
+  "id": "SMS_sonic_blast",
+  "player_en": "Collectors treasure it as a late-1997 Brazilian exclusive, while players note Knuckles' wall-climbing abilities and the ambitious pseudo-3D sprites.",
+  "player_pt": "Colecionadores valorizam o cartucho como exclusivo brasileiro de 1997, destacando a escalada de Knuckles e os ambiciosos sprites em estilo pré-renderizado.",
+  "pub": "Tectoy",
+  "reception_en": "Viewed critically as a visually ambitious yet stiff-controlling 8-bit Sonic entry whose camera and large sprites made platforming cramped.",
+  "reception_pt": "Recebeu críticas mistas pela ambição visual que, devido aos sprites grandes e câmera fechada, deixava a plataforma apertada e menos fluida nos 8 bits.",
+  "release_date": "1997-12",
+  "sources": "Libretro DB · Wikipedia (Sonic Blast) · Wikipedia PT",
+  "story_en": "Originally developed by Aspect for the Game Gear in 1996 (G Sonic in Japan), Sonic Blast received an exclusive Master System conversion published by Tectoy in Brazil in late 1997. Players choose between Sonic, who gains a double jump, and Knuckles, who can glide and climb walls, across fifteen levels to stop Dr. Robotnik from fortifying Silver Castle with Chaos Emerald shards. Its digitized pre-rendered sprites attempted a Donkey Kong Country-style look on 8-bit hardware.",
+  "story_pt": "Desenvolvido originalmente pela Aspect para o Game Gear em 1996 (G Sonic no Japão), Sonic Blast ganhou uma conversão exclusiva para Master System publicada pela Tectoy no Brasil no fim de 1997. Você escolhe entre Sonic, com seu salto duplo, e Knuckles, capaz de planar e escalar paredes, ao longo de quinze fases para impedir o Dr. Robotnik de usar fragmentos das Esmeraldas do Caos. Seus sprites pré-renderizados buscaram um visual estilo Donkey Kong Country em pleno 8 bits.",
+  "trivia_en": "Sonic Blast for Master System was never released in Japan, North America, or Europe—making Tectoy's Brazilian cartridge an authentic regional exclusive.",
+  "trivia_pt": "A versão de Master System de Sonic Blast nunca foi lançada no Japão, América do Norte ou Europa, tornando o cartucho da Tectoy um exclusivo autêntico do Brasil.",
+  "x_to_y": [
+    {
+      "game": "Sonic Chaos",
+      "reason_en": "An earlier Aspect 8-bit Sonic adventure with brisker pacing and wider camera framing.",
+      "reason_pt": "Uma aventura anterior da Aspect nos 8 bits com ritmo mais veloz e câmera mais aberta.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic Triple Trouble",
+      "reason_en": "Aspect's acclaimed 8-bit Sonic follow-up introducing Fang the Sniper and richer stage gimmicks.",
+      "reason_pt": "O elogiado título da Aspect nos 8 bits que apresenta Fang e mecânicas criativas de fase.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "The pre-rendered 16-bit platformer whose visual style inspired Sonic Blast's sprite look.",
+      "reason_pt": "O clássico pré-renderizado de 16 bits cujo estilo visual inspirou o visual de Sonic Blast.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Sonic Blast",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

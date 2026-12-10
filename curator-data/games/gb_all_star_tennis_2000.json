@@ -1,0 +1,37 @@
+{
+  "dev": "Smart Dog",
+  "genre": "Sports",
+  "hook_en": "Serve aces across grass, clay, and hard courts in this Europe-only Game Boy Color tennis tour.",
+  "hook_pt": "Acerte saques perfeitos na grama, no saibro e na quadra rápida neste torneio de tênis europeu do GBC.",
+  "id": "gb_all_star_tennis_2000",
+  "player_en": "Regarded as a solid, pick-up-and-play pocket tennis game with good ball physics for an 8-bit handheld.",
+  "player_pt": "Considerado um jogo de tênis portátil sólido e direto ao ponto, com boa física de bola para um console de 8 bits.",
+  "pub": "Ubisoft",
+  "reception_en": "Modestly received in Europe as a competent portable companion to Ubisoft's home-console All Star Tennis entries.",
+  "reception_pt": "Recebido de forma discreta na Europa como um bom complemento portátil para os títulos de console da série All Star Tennis da Ubisoft.",
+  "release_date": "2000",
+  "sources": "Ubisoft Europe Catalog · Game Boy Color Release Archives",
+  "story_en": "Developed by Smart Dog and published by Ubisoft exclusively in Europe in 2000, All Star Tennis 2000 brings arcade-accessible court action to the Game Boy Color. Featuring real-life pros of the late 1990s alongside exhibition and tournament modes, it focuses on clean timing-based volleys, lobs, and topspin shots.",
+  "story_pt": "Desenvolvido pela Smart Dog e publicado pela Ubisoft exclusivamente na Europa em 2000, All Star Tennis 2000 leva partidas acessíveis de tênis ao Game Boy Color. Contando com tenistas profissionais reais do fim dos anos 90 e modos de exibição e torneio, o jogo foca em rebatidas precisas, lobs e bolas com efeito.",
+  "trivia_en": "Unlike the 3D PlayStation and N64 versions of All Star Tennis 2000, the Game Boy Color edition uses a classic overhead 2D court view.",
+  "trivia_pt": "Diferente das versões em 3D para PlayStation e N64 de All Star Tennis 2000, a edição de Game Boy Color adota uma quadra clássica em 2D vista de cima.",
+  "x_to_y": [
+    {
+      "game": "Mario Tennis (GBC)",
+      "reason_en": "The gold standard for Game Boy Color tennis with RPG progression.",
+      "reason_pt": "A referência máxima do tênis no Game Boy Color, com progressão em estilo RPG.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Top Rank Tennis (GB)",
+      "reason_en": "Classic Nintendo-published portable tennis from the monochrome era.",
+      "reason_pt": "Clássico jogo de tênis portátil publicado pela Nintendo na era monocromática.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "All Star Tennis 2000",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

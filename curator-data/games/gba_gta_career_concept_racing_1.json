@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "Start your handheld racing career from street circuits to pro trophies in this translated GBA entry.",
+  "hook_pt": "Comece sua carreira de piloto dos circuitos de rua aos troféus profissionais neste título traduzido de GBA.",
+  "id": "gba_gta_career_concept_racing_1",
+  "player_en": "Retro fans quickly recognize the \"Advance GTA\" lineage behind the translated title and enjoy its brisk tuning-and-racing loop.",
+  "player_pt": "Fãs retrô reconhecem logo a linhagem \"Advance GTA\" por trás do nome traduzido e curtem o ciclo ágil de ajustes e corridas.",
+  "pub": "Unknown",
+  "reception_en": "As a machine-translated archival label with unverified release metadata, it carries no independent review history.",
+  "reception_pt": "Como rótulo de arquivo traduzido mecanicamente e sem metadados verificados, não possui histórico independente de críticas.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "GTA Career Concept Racing 1 appears in multi-region GBA archives under a literal translation of \"Advance GTA,\" the Japanese name for MTO's GT Advance series. Players climb through tiered racing licenses, earn credits, and upgrade parts to dominate asphalt tracks. Specific build provenance and official publisher fields remain unconfirmed in this catalog entry.",
+  "story_pt": "GTA Career Concept Racing 1 aparece em arquivos multirregionais do GBA sob uma tradução literal de \"Advance GTA\", o nome japonês da série GT Advance da MTO. O jogador avança por licenças de corrida, acumula créditos e melhora peças para dominar o asfalto. A procedência exata da compilação e os campos oficiais de publicadora seguem sem confirmação nesta ficha.",
+  "trivia_en": "MTO's series was called \"Advance GTA\" in Japan—standing for Grand Touring Advance—long before open-world crime games made the acronym \"GTA\" synonymous with Grand Theft Auto.",
+  "trivia_pt": "A série da MTO chamava-se \"Advance GTA\" no Japão — de Grand Touring Advance — antes de a sigla \"GTA\" ficar universalmente associada a Grand Theft Auto.",
+  "x_to_y": [
+    {
+      "game": "gba_gt_advance_championship_racing",
+      "reason_en": "The official Western release matching the first Advance GTA entry.",
+      "reason_pt": "A edição ocidental oficial correspondente ao primeiro Advance GTA.",
+      "type": "series"
+    },
+    {
+      "game": "gba_gta_career_concept_racing_2",
+      "reason_en": "Continues the catalog series with rally dirt and snow challenges.",
+      "reason_pt": "Continua a sequência de catálogo levando as corridas para terra e neve.",
+      "type": "series"
+    }
+  ],
+  "year": "Unknown",
+  "title": "GTA Career Concept Racing 1",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

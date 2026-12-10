@@ -1,0 +1,37 @@
+{
+  "dev": "Asmik Ace Entertainment",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Tame, fuse, and command quirky fantasy beasts across vibrant dungeons in this early GBA monster-hunting RPG.",
+  "hook_pt": "Dome, funda e comande criaturas excêntricas por masmorras vibrantes neste RPG pioneiro de caça a monstros do GBA.",
+  "id": "gba_dokapon_monster_hunter",
+  "player_en": "Retro RPG fans enjoy its brisk tactical rock-paper-scissors clashes and charmingly weird monster designs.",
+  "player_pt": "Fãs de RPG retrô gostam das batalhas táticas ágeis baseadas em vantagens elementais e do visual carismático dos monstros.",
+  "pub": "AIA",
+  "reception_en": "Received mixed reviews at release, praised for colorful presentation and monster variety while criticized for grind-heavy dungeon crawling.",
+  "reception_pt": "Teve recepção mista no lançamento, elogiado pelo visual colorido e variedade de monstros, mas criticado pelo excesso de repetições nas masmorras.",
+  "release_date": "2001-08-03",
+  "sources": "Libretro DB · Wikipedia (Dokapon: Monster Hunter)",
+  "story_en": "Known in Japan as Dokapon-Q: Monster Hunter!, this 2001 GBA RPG was developed and originally published by Asmik Ace Entertainment before AIA brought it to North America. Unlike the cutthroat multiplayer board entries of the main Dokapon franchise, it focuses on single-player monster recruiting, breeding, and turn-based battles.",
+  "story_pt": "Chamado no Japão de Dokapon-Q: Monster Hunter!, este RPG de 2001 para GBA foi desenvolvido pela Asmik Ace Entertainment e levado à América do Norte pela AIA. Diferente dos jogos competitivos de tabuleiro da série principal Dokapon, ele foca na captura, criação e batalha por turnos em modo solo.",
+  "trivia_en": "Its North American publisher, AIA, released only a handful of GBA games, making Dokapon: Monster Hunter a notable niche collectible today.",
+  "trivia_pt": "Sua publicadora norte-americana, a AIA, lançou pouquíssimos títulos de GBA, tornando Dokapon: Monster Hunter uma curiosidade disputada por colecionadores.",
+  "x_to_y": [
+    {
+      "game": "Dokapon Journey",
+      "reason_en": "Brings back Dokapon's classic RPG-board-game chaos on later Nintendo handhelds.",
+      "reason_pt": "Resgata o caos clássico de RPG e tabuleiro da série Dokapon em portáteis posteriores.",
+      "type": "series"
+    },
+    {
+      "game": "Dragon Quest Monsters: Caravan Heart",
+      "reason_en": "Handheld RPG blending party building, monster recruitment, and classic sprite charm.",
+      "reason_pt": "RPG portátil que combina formação de equipe, recrutamento de monstros e charme clássico em sprites.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Dokapon - Monster Hunter",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

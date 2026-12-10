@@ -1,0 +1,36 @@
+{
+  "dev": "Eurocom / Disney Interactive",
+  "genre": "Action",
+  "hook_en": "Swap between hard-boiled duck detective Maui Mallard and his nunchaku-twirling ninja alter ego Cold Shadow.",
+  "hook_pt": "Alterne entre o detetive Donald Maui Mallard e seu alter ego ninja de nunchaku nesta aventura tropical exuberante.",
+  "id": "snes_donald_in_maui_mallard",
+  "player_en": "Fans rave about its jaw-dropping Disney-grade sprite animation, atmospheric island music, and playful yin-yang hero transformation.",
+  "player_pt": "Fãs celebram a animação de desenho Disney impecável, a trilha tropical misteriosa e a troca divertida entre detetive e ninja.",
+  "pub": "Disney Interactive",
+  "reception_en": "Praised for lush visuals, imaginative bosses, and surprising atmosphere, becoming a late-era 16-bit favorite—especially in Brazil and Europe.",
+  "reception_pt": "Elogiado pelo visual exuberante, chefes criativos e clima envolvente, tornando-se um favorito tardio dos 16 bits, especialmente no Brasil e na Europa.",
+  "sources": "Libretro DB · Wikipedia (Maui Mallard in Cold Shadow)",
+  "story_en": "Originally crafted by Disney Interactive for Mega Drive and PC in 1995 and ported cleanly to the SNES by Eurocom, Donald in Maui Mallard (retitled Maui Mallard in Cold Shadow in North America) casts Donald Duck as a tropical island detective. Investigating a missing idol, Maui shoots exotic bug ammo—or transforms into the acrobatic ninja Cold Shadow to swing across poles and battle voodoo spirits. Every stage bursts with fluid hand-drawn animation and clever environmental hazards.",
+  "story_pt": "Criado originalmente pela Disney Interactive para Mega Drive e PC em 1995 e adaptado com brilho pela Eurocom no SNES, Donald in Maui Mallard (chamado Maui Mallard in Cold Shadow na América do Norte) coloca Pato Donald como um detetive em uma ilha tropical. Investigando o roubo de um ídolo sagrado, Maui usa uma pistola de insetos ou assume a forma do ágil ninja Cold Shadow, escalando com seu bastão contra espíritos e piratas. Cada fase transborda animação feita à mão e cenários cheios de segredos.",
+  "trivia_en": "While the North American SNES box dropped \"Donald\" from the title and sold him simply as Maui Mallard in Cold Shadow, European and Brazilian releases proudly kept Donald Duck's name on the marquee.",
+  "trivia_pt": "Enquanto a edição norte-americana de SNES tirou o nome \"Donald\" do título, as versões europeia e brasileira mantiveram orgulhosamente Donald em destaque na capa.",
+  "x_to_y": [
+    {
+      "game": "QuackShot",
+      "reason_en": "Donald Duck's beloved globe-trotting Mega Drive treasure hunt sharing adventurous flair.",
+      "reason_pt": "A adorada caça ao tesouro do Pato Donald no Mega Drive com o mesmo espírito aventureiro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Magical Quest Starring Mickey Mouse",
+      "reason_en": "Capcom's shimmering SNES Disney showcase where costume changes unlock new abilities.",
+      "reason_pt": "Outra joia da Disney no SNES em que trocas de roupa garantem novos poderes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Donald in Maui Mallard",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

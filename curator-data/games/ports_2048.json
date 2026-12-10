@@ -1,0 +1,37 @@
+{
+  "dev": "Gabriele Cirulli",
+  "genre": "Homebrew / Port",
+  "hook_en": "Slide, merge, and double numbered tiles toward the elusive 2048 in a deceptively addictive weekend puzzle phenomenon.",
+  "hook_pt": "Deslize, junte e dobre peças numeradas rumo ao cobiçado 2048 em um fenômeno de raciocínio viciante criado em um fim de semana.",
+  "id": "ports_2048",
+  "player_en": "Puzzle fans love its instant pick-up-and-play flow on retro handheld ports, chasing high scores well beyond the 2048 tile into 4096 and 8192.",
+  "player_pt": "Fãs de quebra-cabeças adoram sua fluidez imediata em portes de portáteis retrô, buscando recordes muito além da peça 2048, rumo a 4096 e 8192.",
+  "pub": "Open Source / GitHub",
+  "reception_en": "Became a viral worldwide sensation in 2014, celebrated for elegant minimalist math design and inspiring hundreds of open-source ports across virtually every retro console and handheld.",
+  "reception_pt": "Tornou-se um fenômeno viral mundial em 2014, celebrado pelo design matemático minimalista elegante e por inspirar centenas de portes de código aberto em quase todo console e portátil retrô.",
+  "release_date": "2014",
+  "sources": "Wikipedia (2048 (video game)); Wikipedia PT",
+  "story_en": "Created in March 2014 over a single weekend by Italian web developer Gabriele Cirulli and released free on GitHub, 2048 challenges players to slide numbered tiles on a 4x4 grid until two matching numbers merge to form 2048. Because Cirulli open-sourced the code, homebrew developers quickly ported it to Linux handhelds, RetroArch, and classic consoles.",
+  "story_pt": "Criado em março de 2014 em apenas um fim de semana pelo desenvolvedor italiano Gabriele Cirulli e publicado gratuitamente no GitHub, 2048 desafia o jogador a deslizar peças numeradas em uma grade 4x4 até combinar o número 2048. Como Cirulli abriu o código, desenvolvedores homebrew rapidamente o portaram para portáteis Linux, RetroArch e consoles clássicos.",
+  "trivia_en": "Cirulli built 2048 as a coding exercise inspired by the games 1024 and Threes, never expecting millions of people to play it in its first week.",
+  "trivia_pt": "Cirulli criou 2048 como um exercício de programação inspirado nos jogos 1024 e Threes, sem imaginar que milhões de pessoas jogariam já na primeira semana.",
+  "x_to_y": [
+    {
+      "game": "Gweled",
+      "reason_en": "Another clean, score-chasing open-source puzzle port ideal for quick handheld sessions.",
+      "reason_pt": "Outro porte de quebra-cabeça de código aberto focado em pontuação, ideal para partidas rápidas no portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hex-a-hop",
+      "reason_en": "Clever, minimalist open-source logic puzzle that rewards forward planning on a compact grid.",
+      "reason_pt": "Quebra-cabeça lógico minimalista de código aberto que recompensa o planejamento antecipado em uma grade compacta.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2014",
+  "title": "2048",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sigma Enterprises",
+  "genre": "Action / Platformer",
+  "hook_en": "Switch between four mystical warriors on the fly and banish demons across ancient elemental realms in this 1990 action gem known abroad as Shadow Blasters.",
+  "hook_pt": "Alterne entre quatro guerreiros místicos a qualquer momento para banir demônios por reinos elementais neste clássico de ação conhecido lá fora como Shadow Blasters.",
+  "id": "sega_shiten_myouou",
+  "player_en": "Action collectors cherish its character-swapping strategy, atmospheric demonic boss art, and crunchy early-Genesis chiptune energy.",
+  "player_pt": "Colecionadores de ação valorizam a estratégia de alternar entre heróis, a arte sombria dos chefes demoníacos e a energia chiptune do início do Mega Drive.",
+  "pub": "Sigma / Sage's Creation",
+  "reception_en": "Released as Shiten Myouou in Japan and Shadow Blasters in North America, it earned modest praise for its four-hero switching gimmick, though stiff jumping tested players' patience.",
+  "reception_pt": "Lançado como Shiten Myouou no Japão e Shadow Blasters na América do Norte, recebeu elogios moderados pela troca de quatro heróis, embora os saltos rígidos exigissem paciência.",
+  "sources": "Libretro DB (Shiten Myouou / Shadow Blasters)",
+  "story_en": "Developed by Sigma Enterprises and released in 1990 (published in North America by Sage's Creation as Shadow Blasters), Shiten Myouou places a quartet of divine champions against Ashura's invading forces. Players choose stage routes freely and swap instantly between Leo, Marco, Tiffany, and Horus—each sporting distinct weapons, jump physics, and magical blasts. Collecting power spheres upgrades each hero's attacks before facing multi-phase demonic bosses.",
+  "story_pt": "Desenvolvido pela Sigma Enterprises e lançado em 1990 (publicado no Ocidente pela Sage's Creation como Shadow Blasters), Shiten Myouou coloca um quarteto de campeões divinos contra as forças invasoras de Ashura. O jogador escolhe a ordem das fases e alterna instantaneamente entre os quatro heróis, cada um com armas, saltos e magias próprias. Esferas de poder fortalecem os ataques antes dos confrontos contra chefes demoníacos.",
+  "trivia_en": "Each of the four selectable stages permanently rewards a unique elemental upgrade, letting clever players tailor their route to counter specific bosses.",
+  "trivia_pt": "Cada uma das quatro fases iniciais concede melhorias elementais específicas, permitindo planejar a rota ideal para explorar fraquezas dos chefes.",
+  "x_to_y": [
+    {
+      "game": "Mystic Defender",
+      "reason_en": "Shares early-1990s Mega Drive occult fantasy imagery and brisk side-scrolling action.",
+      "reason_pt": "Compartilha a temática mística sombria e a ação lateral direta do início dos anos 1990 no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Revenge of Shinobi",
+      "reason_en": "Matches the crisp early-Genesis martial action and memorable boss gauntlets.",
+      "reason_pt": "Combina a ação marcial precisa e as batalhas memoráveis de início de geração no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Shiten Myouou",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

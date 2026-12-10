@@ -1,0 +1,36 @@
+{
+  "dev": "Technosoft",
+  "genre": "Shoot 'em Up",
+  "hook_en": "Unleash blistering heavy-metal firepower across multi-layered skies in Technosoft's 16-bit shmup pinnacle!",
+  "hook_pt": "Dispare rajadas implacáveis ao som de heavy metal pelos céus em camadas nesta obra-prima dos shmups de 16 bits!",
+  "id": "sega_lightening_force_quest_for_the_darkstar",
+  "player_en": "Shmup connoisseurs rank it among the Mega Drive's greatest technical triumphs for its parallax visuals, bosses, and soundtrack.",
+  "player_pt": "Especialistas em jogos de nave o colocam no topo técnico do Mega Drive pelo parallax absurdo, chefes colossais e trilha sonora épica.",
+  "pub": "Sega",
+  "reception_en": "Acclaimed upon release and celebrated ever since as one of the finest horizontal shoot 'em ups of the 16-bit era, lauded for pushing the Mega Drive's graphics and FM synth sound chip to their limits.",
+  "reception_pt": "Aclamado no lançamento e celebrado até hoje como um dos maiores jogos de nave da era 16 bits, reverenciado por levar o gráfico e o som FM do Mega Drive ao limite.",
+  "sources": "Libretro DB · Wikipedia (Thunder Force IV)",
+  "story_en": "Known in Japan and Europe as Thunder Force IV—and localized in North America with the famous spelling Lightening Force: Quest for the Darkstar—Technosoft's 1992 shooter marks the explosive Mega Drive finale of the series. Piloting the Fire Leo-04 Rynex, players pick their opening warzones, switch between five distinct weapons, and battle colossal mechanical bosses across dizzyingly detailed parallax skies.",
+  "story_pt": "Conhecido no Japão e na Europa como Thunder Force IV — e batizado na América do Norte como Lightening Force: Quest for the Darkstar —, o clássico de 1992 da Technosoft encerra a saga no Mega Drive em grande estilo. Pilotando o caça Rynex, você escolhe a ordem das fases iniciais, alterna cinco armas e enfrenta chefes gigantescos sobre cenários com múltiplas camadas de profundidade.",
+  "trivia_en": "The North American box art and title screen famously spell \"Lightening\" with an extra \"e,\" a quirk that became legendary among Genesis collectors.",
+  "trivia_pt": "A capa e a tela-título norte-americanas grafaram \"Lightening\" com um \"e\" extra, detalhe que se tornou lendário entre colecionadores do Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Thunder Force III",
+      "reason_en": "The sleek, fast-paced 1990 Mega Drive predecessor that established the series' golden formula.",
+      "reason_pt": "O antecessor ágil de 1990 no Mega Drive que consagrou a fórmula clássica da série.",
+      "type": "series"
+    },
+    {
+      "game": "M.U.S.H.A.",
+      "reason_en": "Another blistering 16-bit Genesis shoot 'em up famed for rock-inspired FM music and technical prowess.",
+      "reason_pt": "Outro jogo de nave eletrizante de 16 bits famoso pela trilha rock em chip FM e brilho técnico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Lightening Force - Quest for the Darkstar",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Hot-B",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Embark on a lost 1991 sci-fi JRPG across colonized worlds that waited two decades for an official English release.",
+  "hook_pt": "Embarque em um JRPG espacial de 1991 que esperou vinte anos para ganhar uma edição oficial em inglês.",
+  "id": "sega_blue_almanac",
+  "player_en": "RPG historians cherish its brisk sci-fi premise and classic 16-bit party combat, celebrating Super Fighter Team's 2011 rescue of its cancelled Western localization.",
+  "player_pt": "Historiadores de RPG apreciam a temática espacial ágil e os combates clássicos em turnos, celebrando o resgate oficial feito pela Super Fighter Team em 2011.",
+  "pub": "Hot-B",
+  "reception_en": "Japanese players in 1991 viewed it as a solid, straightforward sci-fi alternative to Phantasy Star, while retro critics lauded the 2011 Star Odyssey English release for preserving lost Genesis history.",
+  "reception_pt": "No Japão de 1991 foi visto como uma alternativa direta e simpática a Phantasy Star, enquanto a crítica retrô celebrou em 2011 o lançamento de Star Odyssey por preservar uma peça perdida do Mega Drive.",
+  "sources": "Libretro DB · Wikipedia (Blue Almanac)",
+  "story_en": "Developed and published by Hot-B exclusively in Japan on June 22, 1991, Blue Almanac is a futuristic turn-based RPG following young explorer Warren through distant star systems and mechanical threats. An American localization titled Star Odyssey was advertised in early-90s gaming magazines before abruptly vanishing from release schedules. Twenty years later, independent publisher Super Fighter Team acquired the official license and finally released Star Odyssey on physical Genesis cartridges in 2011.",
+  "story_pt": "Desenvolvido e publicado pela Hot-B exclusivamente no Japão em 22 de junho de 1991, Blue Almanac é um RPG futurista em turnos protagonizado pelo jovem explorador Warren em sistemas estelares ameaçados por máquinas. Uma localização americana chamada Star Odyssey chegou a ser anunciada em revistas da época antes de ser cancelada. Vinte anos depois, a publicadora independente Super Fighter Team adquiriu os direitos oficiais e lançou Star Odyssey em cartucho em 2011.",
+  "trivia_en": "Despite magazines running previews of Star Odyssey in the early 1990s, the original localized prototype went unreleased until Super Fighter Team's 2011 edition.",
+  "trivia_pt": "Apesar de revistas americanas terem publicado prévias de Star Odyssey no início dos anos 1990, o projeto original ficou engavetado até a edição oficial de 2011.",
+  "x_to_y": [
+    {
+      "game": "Phantasy Star II",
+      "reason_en": "The landmark Mega Drive sci-fi JRPG that defined planetary exploration and turn-based combat on the console.",
+      "reason_pt": "O marco definitivo dos JRPGs espaciais no Mega Drive, com exploração planetária e turnos clássicos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sword of Vermilion",
+      "reason_en": "Another early Mega Drive RPG offering classic 16-bit adventure and nostalgic Sega charm.",
+      "reason_pt": "Outro RPG clássico do início do Mega Drive repleto de charme retrô em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Blue Almanac",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

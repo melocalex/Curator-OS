@@ -1,0 +1,36 @@
+{
+  "dev": "Vectordean / Millennium Interactive",
+  "genre": "Platform",
+  "hook_en": "Stretch a cybernetic mudskipper skyward through toy-box worlds in this whimsical 16-bit spy platformer.",
+  "hook_pt": "Estique um peixe-espião cibernético até as nuvens em mundos de brinquedo neste charmoso jogo de plataforma dos 16 bits.",
+  "id": "snes_super_james_pond",
+  "player_en": "Fans adore Pond's stretchy torso mechanic for scaling ceilings and recall the catchy RoboCop-inspired title theme with instant nostalgia.",
+  "player_pt": "Fãs adoram a mecânica de esticar o tronco de Pond para alcançar tetos altos e lembram com carinho do tema musical clássico inspirado em RoboCop.",
+  "pub": "Ocean",
+  "reception_en": "Critics praised its colorful toy-shop stages, giant levels, and playful humor, cementing James Pond 2 as the British studio's breakout 16-bit hit.",
+  "reception_pt": "A crítica elogiou as fases coloridas em lojas de brinquedos, os mapas amplos e o humor leve, consagrando James Pond 2 como o maior sucesso britânico do estúdio nos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (James Pond 2)",
+  "story_en": "Originally released as James Pond 2: Codename: RoboCod on Amiga and Mega Drive in 1991 before reaching Super NES as Super James Pond (Super James Pond II in Europe), this Vectordean platformer swaps underwater stages for Dr. Maybe's North Pole toy factory. Sporting a gleaming RoboCod suit, Pond extends his mechanical waist vertically to cling to ledges and rescue trapped penguins.",
+  "story_pt": "Lançado originalmente como James Pond 2: Codename: RoboCod para Amiga e Mega Drive em 1991 antes de chegar ao Super Nintendo como Super James Pond (Super James Pond II na Europa), este título da Vectordean leva o herói à fábrica de brinquedos do Dr. Maybe no Polo Norte. Com a armadura RoboCod, Pond estica o corpo na vertical para escalar tetos e resgatar pinguins.",
+  "trivia_en": "Composer Richard Joseph's iconic title theme playfully borrows the rhythm and brass motif of the classic television theme from RoboCop.",
+  "trivia_pt": "A música-tema de Richard Joseph brinca abertamente com o ritmo e os metais do tema clássico da franquia RoboCop.",
+  "x_to_y": [
+    {
+      "game": "Super James Pond II",
+      "reason_en": "The European PAL title for this exact same SNES RoboCod platforming adventure.",
+      "reason_pt": "O título europeu PAL exatamente desta mesma aventura RoboCod no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "The Super Aquatic Games Starring the Aquabats",
+      "reason_en": "A lighthearted sports spin-off starring James Pond's marine companions.",
+      "reason_pt": "Um derivado esportivo bem-humorado estrelado pelos colegas marinhos de James Pond.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "Super James Pond",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Synergistic Software",
+  "genre": "Shooter",
+  "hook_en": "Pilot three specialized attack helicopters over Mode 7 battlefields in this gritty 16-bit combat flight sim.",
+  "hook_pt": "Pilote três helicópteros de ataque sobre campos de batalha em Mode 7 neste simulador de combate aéreo 16-bit.",
+  "id": "snes_air_cavalry",
+  "player_en": "Fans of 16-bit military sims enjoy its mission variety and split-screen two-player modes, despite demanding controls and modest draw distance.",
+  "player_pt": "Fãs de simuladores militares 16-bit curtem a variedade de missões e o modo dividido para dois jogadores, apesar dos controles exigentes.",
+  "pub": "GameTek / Cybersoft",
+  "reception_en": "Reviews gave it modest marks, highlighting ambitious helicopter simulation and multiplayer options tempered by cramped Mode 7 terrain graphics.",
+  "reception_pt": "Recebeu notas discretas da crítica, que destacou a ambição da simulação e o multiplayer, mas criticou o terreno em Mode 7 pouco detalhado.",
+  "sources": "Libretro DB; Wikipedia (Air Cavalry)",
+  "story_en": "Developed by Synergistic Software and published by Cybersoft and GameTek in 1995, Air Cavalry brings tactical helicopter warfare to the Super NES. Players select from the Defender, Protector, or Heavy Assault gunships to tackle rescue, escort, and strike missions across the Middle East, Central America, and Indonesia.",
+  "story_pt": "Desenvolvido pela Synergistic Software e publicado pela Cybersoft e GameTek em 1995, Air Cavalry leva o combate tático de helicópteros ao Super NES. Os jogadores escolhem entre três modelos — Defender, Protector e Heavy Assault — para cumprir missões de resgate, escolta e ataque no Oriente Médio, América Central e Indonésia.",
+  "trivia_en": "Its title nods directly to the U.S. Army's famed 1st Cavalry Division, while offering both cooperative split-screen and head-to-head dogfights.",
+  "trivia_pt": "O título faz referência direta às divisões de cavalaria aérea militar, oferecendo tanto missões cooperativas quanto duelos em tela dividida.",
+  "x_to_y": [
+    {
+      "game": "Super Strike Eagle",
+      "reason_en": "Another ambitious 16-bit military flight sim built around Mode 7 combat missions.",
+      "reason_pt": "Outro simulador militar 16-bit ambicioso focado em missões de combate com Mode 7.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Desert Strike: Return to the Gulf",
+      "reason_en": "Iconic 16-bit helicopter action featuring fuel, ammo management, and tactical rescues.",
+      "reason_pt": "Ação icônica de helicóptero em 16 bits com gestão de combustível, munição e resgates táticos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Air Cavalry",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

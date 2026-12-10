@@ -1,0 +1,36 @@
+{
+  "dev": "Infogrames",
+  "genre": "Action",
+  "hook_en": "Wield Toxie's glowing mop against mutant smog goons in this slimy, tongue-in-cheek 16-bit cartoon brawler.",
+  "hook_pt": "Empunhe o esfregão radioativo de Toxie contra capangas mutantes neste beat 'em up gosmento e irreverente dos anos 90.",
+  "id": "sega_toxic_crusaders",
+  "player_en": "90s cartoon fans appreciate its colorful gross-out humor and faithful Toxic Crusaders aesthetic, despite repetitive combat.",
+  "player_pt": "Fãs do desenho dos anos 90 curtem o humor nojento colorido e a estética fiel a Toxic Crusaders, apesar do combate repetitivo.",
+  "pub": "Infogrames",
+  "reception_en": "Generally viewed as an average licensed brawler with bright cartoon graphics but stiff hit detection and shallow enemy variety.",
+  "reception_pt": "Visto geralmente como um brawler licenciado mediano, com visuais de desenho bem coloridos, mas colisão dura e pouca variedade de inimigos.",
+  "sources": "Libretro DB · Wikipedia (Toxic Crusaders (1992 video game))",
+  "story_en": "Based on the 1991 Toxic Crusaders animated series—itself an unlikely Saturday-morning spin-off of Troma Entertainment's cult 1984 horror-comedy The Toxic Avenger—this Sega Genesis entry was developed by Infogrames in 1992. Unlike the NES and Game Boy editions by other studios, the Genesis version puts Toxie through bright side-scrolling brawler and platform stages. Armed with his trusty mop and toxic waste barrels, he battles Dr. Killemoff's pollution army.",
+  "story_pt": "Baseado na série animada Toxic Crusaders (1991) — derivado improvável do filme cult da Troma, O Vingador Tóxico (1984) —, este capítulo de Mega Drive foi desenvolvido pela Infogrames em 1992. Diferente das versões de NES e Game Boy feitas por outros estúdios, a edição da Sega traz fases laterais coloridas de pancadaria e plataforma. Com seu esfregão fiel e barris tóxicos, Toxie enfrenta o exército poluidor do Dr. Killemoff.",
+  "trivia_en": "Three completely different Toxic Crusaders games launched in 1992 across NES, Game Boy, and Genesis, each built by a separate developer.",
+  "trivia_pt": "Três jogos totalmente diferentes de Toxic Crusaders saíram em 1992 para NES, Game Boy e Mega Drive, cada um feito por um estúdio distinto.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Ninja Turtles: The Hyperstone Heist",
+      "reason_en": "A far tighter, punchier 16-bit cartoon beat 'em up starring mutant heroes on Sega Genesis.",
+      "reason_pt": "Um beat 'em up cartunesco muito mais ágil e refinado com heróis mutantes no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Splatterhouse 2",
+      "reason_en": "Leans into full R-rated 16-bit monster-smashing spectacle without Saturday-morning restraint.",
+      "reason_pt": "Aposta na pancadaria de monstros sem censura nos 16 bits, sem filtros de desenho matinal.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Toxic Crusaders",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

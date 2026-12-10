@@ -1,0 +1,36 @@
+{
+  "dev": "Copmedia",
+  "genre": "Educational",
+  "hook_en": "Unpublished in the '90s and revived decades later, this quirky SNES curiosity pairs cartoon platforming with kid-friendly learning.",
+  "hook_pt": "Engavetado nos anos 90 e resgatado décadas depois, este curioso título de SNES mistura plataforma cartunesca com aprendizado infantil.",
+  "id": "snes_mr_bloopy_saves_the_world",
+  "player_en": "Modern retro collectors enjoy experiencing a long-lost 16-bit relic finally brought to cartridge, even if its gentle educational design skews very young.",
+  "player_pt": "Colecionadores modernos curtem experimentar uma relíquia perdida dos 16 bits finalmente lançada em cartucho, mesmo com foco educativo bem infantil.",
+  "pub": "Piko Interactive",
+  "reception_en": "Because Mr. Bloopy: Saves the World missed its original 1990s commercial window and only saw a modern retro release in 2014, it lacks contemporary 16-bit era reviews.",
+  "reception_pt": "Como Mr. Bloopy: Saves the World perdeu a janela comercial dos anos 90 e só ganhou lançamento oficial moderno em 2014, não possui avaliações da era original dos 16 bits.",
+  "sources": "Libretro DB",
+  "story_en": "Originally developed by Copmedia during the Super Nintendo's commercial run in the mid-1990s, Mr. Bloopy: Saves the World remained unreleased until retro publisher Piko Interactive acquired the rights and issued it in 2014. Players guide the cheerful blue creature Mr. Bloopy through colorful stages mixing light platforming with educational prompts.",
+  "story_pt": "Originalmente desenvolvido pela Copmedia durante a geração do Super Nintendo nos anos 1990, Mr. Bloopy: Saves the World permaneceu inédito até a publicadora retrô Piko Interactive adquirir os direitos e lançá-lo em 2014. O jogador guia a simpática criatura azul por fases coloridas que unem plataforma leve e desafios educativos.",
+  "trivia_en": "Mr. Bloopy is one of several shelved 16-bit prototypes rescued and officially published on physical cartridges by Piko Interactive in the 2010s.",
+  "trivia_pt": "Mr. Bloopy integra a lista de protótipos dos 16 bits resgatados e lançados oficialmente em cartucho físico pela Piko Interactive na década de 2010.",
+  "x_to_y": [
+    {
+      "game": "Mr. Tuff",
+      "reason_en": "Another canceled 1990s SNES platformer officially resurrected decades later.",
+      "reason_pt": "Outro jogo de plataforma cancelado dos anos 90 no SNES ressuscitado décadas depois.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario's Time Machine",
+      "reason_en": "Combines 16-bit mascot stages with educational quiz challenges.",
+      "reason_pt": "Combina fases de mascote nos 16 bits com desafios educativos de perguntas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2014",
+  "title": "Mr. Bloopy - Saves the World",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

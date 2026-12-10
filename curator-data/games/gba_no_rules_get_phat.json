@@ -1,0 +1,36 @@
+{
+  "dev": "Flying Tiger Development",
+  "genre": "Platform",
+  "hook_en": "Shred sidewalks, pull skate tricks, and brawl across urban levels inspired by the early-2000s No Rules brand.",
+  "hook_pt": "Deslize pelas calçadas, mande manobras de skate e enfrente rivais em fases urbanas da linha No Rules.",
+  "id": "gba_no_rules_get_phat",
+  "player_en": "Retro curiosities hunters remember it as a snapshot of early-2000s extreme-sports attitude, even if its controls feel stiff today.",
+  "player_pt": "Caçadores de curiosidades retrô lembram dele como um retrato da atitude radical dos anos 2000, apesar dos controles rígidos.",
+  "pub": "TDK",
+  "reception_en": "Upon its 2001 GBA release, Get Phat drew mixed reviews for repetitive brawling and clunky platforming compared to rivals like Tony Hawk.",
+  "reception_pt": "No lançamento em 2001 para GBA, Get Phat recebeu críticas mistas pelo combate repetitivo e plataforma travada diante de rivais como Tony Hawk.",
+  "sources": "Libretro DB · Wikipedia (No Rules: Get Phat)",
+  "story_en": "Developed by Flying Tiger Development and published by TDK Mediactive in 2001, No Rules: Get Phat adapted the youth-oriented No Rules clothing line into a GBA action-platformer. Players skate, leap across city obstacles, and fend off troublemakers in a quest loaded with early-millennium slang.",
+  "story_pt": "Desenvolvido pela Flying Tiger Development e publicado pela TDK Mediactive em 2001, No Rules: Get Phat transformou a grife juvenil No Rules em um jogo de ação e plataforma no GBA. Os jogadores andam de skate, saltam obstáculos urbanos e enfrentam arruaceiros em meio à estética dos anos 2000.",
+  "trivia_en": "Before licensing deals pivoted heavily toward movies and cartoons, clothing and lifestyle brands like No Rules occasionally funded their own console tie-ins.",
+  "trivia_pt": "Antes de os licenciamentos focarem quase só em filmes e desenhos, marcas de roupas juvenis como a No Rules chegavam a bancar seus próprios jogos.",
+  "x_to_y": [
+    {
+      "game": "Tony Hawk's Pro Skater 2",
+      "reason_en": "Delivered landmark isometric skateboarding precision on the GBA the very same year.",
+      "reason_pt": "Entregou precisão histórica no skate isométrico do GBA no mesmo ano.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "No Rules: Street Skater Kid",
+      "reason_en": "The translated-catalog counterpart to this exact Flying Tiger Development GBA release.",
+      "reason_pt": "A variante de título traduzido deste mesmo lançamento da Flying Tiger Development no GBA.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "No Rules - Get Phat",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

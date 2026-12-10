@@ -1,0 +1,37 @@
+{
+  "dev": "Visual Concepts",
+  "genre": "Platform / Adventure",
+  "hook_en": "Shrunk to microscopic size in his own lab, Harley battles household hazards with makeshift weapons in this quirky 16-bit platformer.",
+  "hook_pt": "Encolhido dentro do próprio laboratório, Harley enfrenta perigos domésticos com armas improvisadas neste divertido jogo de plataforma 16-bit.",
+  "id": "snes_harley_s_humongous_adventure",
+  "player_en": "Players fondly remember its imaginative Honey, I Shrunk the Kids vibe, colorful oversized kitchen and lab stages, and the creative assortment of gadget-like weapons.",
+  "player_pt": "Jogadores lembram com carinho do clima estilo Querida, Encolhi as Crianças, das fases criativas em cozinhas e laboratórios gigantes e do arsenal improvisado.",
+  "pub": "Hi Tech Expressions (funded by Electronic Arts)",
+  "reception_en": "Contemporary reviewers enjoyed its playful premise and bright visuals, while pointing out that stiff platforming physics and trial-and-error jumps could test players' patience.",
+  "reception_pt": "As análises da época destacaram a premissa divertida e os visuais coloridos, mas apontaram que a física rígida e alguns saltos punitivos exigiam paciência.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Harley's Humongous Adventure)",
+  "story_en": "Created by Visual Concepts in 1993, Harley's Humongous Adventure casts players as a scientist accidentally miniaturized by his own shrinking machine. Originally funded by Electronic Arts before being picked up for publishing by Hi Tech Expressions, it stood out as one of Visual Concepts' early original SNES projects. Players navigate everyday rooms turned massive obstacle courses, fighting insects and retrieving missing parts to reverse the experiment.",
+  "story_pt": "Criado pela Visual Concepts em 1993, Harley's Humongous Adventure coloca você no papel de um cientista acidentalmente miniaturizado pela própria invenção. Financiado inicialmente pela Electronic Arts e publicado pela Hi Tech Expressions, foi um dos primeiros projetos originais do estúdio no SNES. O jogador atravessa cômodos comuns transformados em labirintos gigantes, enfrentando insetos para recuperar peças e voltar ao tamanho normal.",
+  "trivia_en": "Developer Visual Concepts later became famous worldwide as the powerhouse studio behind the NBA 2K basketball series.",
+  "trivia_pt": "O estúdio Visual Concepts ficaria mundialmente famoso anos depois como o criador da renomada série de basquete NBA 2K.",
+  "x_to_y": [
+    {
+      "game": "Toys",
+      "reason_en": "Shares the miniature-hero perspective battling through oversized everyday environments.",
+      "reason_pt": "Compartilha a proposta de um protagonista minúsculo explorando cenários cotidianos gigantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Plok!",
+      "reason_en": "Delivers similarly eccentric, colorful SNES platforming packed with offbeat charm.",
+      "reason_pt": "Oferece plataforma igualmente excêntrica e colorida no SNES, cheia de personalidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Harley's Humongous Adventure",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

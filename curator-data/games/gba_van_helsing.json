@@ -1,0 +1,36 @@
+{
+  "dev": "Saffire",
+  "genre": "Adventure",
+  "hook_en": "Hunt Dracula's monstrous minions across gothic Transylvania in this action-packed movie tie-in for GBA.",
+  "hook_pt": "Cace os servos monstruosos de Drácula pela Transilvânia gótica nesta adaptação portátil de ação cheia de monstros.",
+  "id": "gba_van_helsing",
+  "player_en": "Retro handheld players appreciate the GBA version's moody gothic pixel art and straightforward Castlevania-inspired side-scrolling monster hunting.",
+  "player_pt": "Jogadores retrô apreciam a arte em pixels gótica da versão de GBA e sua caçada lateral aos monstros claramente inspirada em Castlevania.",
+  "pub": "Sierra",
+  "reception_en": "While the console editions drew mixed responses for repetitive combat, the GBA adaptation earned credit as a compact, serviceable gothic action tie-in.",
+  "reception_pt": "Enquanto as versões de console receberam opiniões divididas pelo combate repetitivo, a edição de GBA foi vista como uma adaptação portátil compacta e competente.",
+  "sources": "Libretro DB · Wikipedia (Van Helsing (video game))",
+  "story_en": "Based on Stephen Sommers' 2004 gothic action-horror film starring Hugh Jackman, Van Helsing launched across PlayStation 2, Xbox, and Game Boy Advance under Sierra/Vivendi Universal. While console players got a 3D brawler from Saffire, the GBA version translates Gabriel Van Helsing's clash with Count Dracula, werewolves, and Frankenstein's monster into dark 2D side-scrolling levels.",
+  "story_pt": "Baseado no filme de ação e terror gótico de 2004 dirigido por Stephen Sommers e estrelado por Hugh Jackman, Van Helsing chegou ao PS2, Xbox e Game Boy Advance pela Sierra/Vivendi Universal. Enquanto os consoles receberam um jogo 3D da Saffire, a versão de GBA adapta a luta contra Drácula, lobisomens e o monstro de Frankenstein para fases sombrias em 2D.",
+  "trivia_en": "Hugh Jackman and Richard Roxburgh reprised their film roles as Gabriel Van Helsing and Count Dracula for the game adaptation.",
+  "trivia_pt": "Hugh Jackman e Richard Roxburgh reprisaram seus papéis do cinema como Gabriel Van Helsing e Conde Drácula na adaptação para os games.",
+  "x_to_y": [
+    {
+      "game": "Castlevania: Aria of Sorrow",
+      "reason_en": "Delivers peak gothic castle exploration and monster-slaying on the GBA.",
+      "reason_pt": "Entrega exploração gótica de castelos e caça a monstros no auge do GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Buffy the Vampire Slayer: Wrath of the Darkhul King",
+      "reason_en": "Pairs licensed supernatural monster-hunting with handheld 2D side-scrolling action.",
+      "reason_pt": "Combina caça sobrenatural licenciada com ação lateral 2D portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Van Helsing",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

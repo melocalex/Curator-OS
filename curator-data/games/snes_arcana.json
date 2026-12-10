@@ -1,0 +1,36 @@
+{
+  "dev": "HAL Laboratory",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Delve into first-person labyrinths where heroes, spells, and fallen allies take the form of living tarot-like cards.",
+  "hook_pt": "Explore labirintos em primeira pessoa onde heróis, feitiços e aliados caídos são representados por cartas vivas de tarô.",
+  "id": "snes_arcana",
+  "player_en": "Cult RPG fans adore its haunting card-metaphor art and Jun Ishikawa's soundtrack, while noting its punishing encounter rate and old-school grinding.",
+  "player_pt": "Fãs de RPGs cult adoram a arte sombria de cartas e a trilha de Jun Ishikawa, embora destaquem encontros frequentes e grinding clássico.",
+  "pub": "HAL Laboratory",
+  "reception_en": "Earned modest praise in 1992 for atmospheric music and distinctive visual presentation, though some reviewers found the first-person dungeon pacing repetitive.",
+  "reception_pt": "Recebeu elogios moderados em 1992 pela música atmosférica e visual singular, embora parte da crítica tenha achado a exploração em primeira pessoa repetitiva.",
+  "sources": "Libretro DB; Wikipedia (Arcana (video game))",
+  "story_en": "Released by HAL Laboratory in 1992 as Card Master: Rimusaria no Fūin in Japan and Arcana in North America, this early SNES RPG casts Rooks the Card Master on a quest to stop an ancient dark ruler. Instead of a card-battler, it plays like a classic first-person dungeon crawler where dead party members become literally torn cards until revived.",
+  "story_pt": "Lançado pela HAL Laboratory em 1992 como Card Master no Japão e Arcana na América do Norte, este RPG inicial de SNES acompanha o mago Rooks em busca de deter um antigo lorde sombrio. Apesar do tema de cartas, trata-se de um dungeon crawler em primeira pessoa no qual aliados derrotados aparecem como cartas rasgadas até serem revividos.",
+  "trivia_en": "Its atmospheric soundtrack was composed by Jun Ishikawa, who went on to score many iconic Kirby games for HAL Laboratory.",
+  "trivia_pt": "A trilha sonora marcante foi composta por Jun Ishikawa, que mais tarde compôs músicas icônicas da série Kirby na HAL Laboratory.",
+  "x_to_y": [
+    {
+      "game": "Eye of the Beholder (SNES)",
+      "reason_en": "Classic first-person grid-based dungeon crawling on the Super NES.",
+      "reason_pt": "Exploração clássica de masmorras em primeira pessoa por grade no Super NES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shin Megami Tensei (Super Famicom)",
+      "reason_en": "Atmospheric 1992 first-person RPG featuring elemental fusions and tactical party management.",
+      "reason_pt": "RPG atmosférico em primeira pessoa de 1992 com gestão tática e fusões de criaturas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Arcana",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

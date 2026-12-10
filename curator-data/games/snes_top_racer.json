@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Graphics",
+  "genre": "Racing",
+  "hook_en": "The Japanese Super Famicom edition of Top Gear brings the exact nitro-fueled world tour and iconic synth soundtrack to Japan.",
+  "hook_pt": "A edição japonesa de Top Gear para Super Famicom leva a mesma volta ao mundo movida a nitro e sua trilha icônica ao Japão.",
+  "id": "snes_top_racer",
+  "player_en": "Collectors and racing fans treasure Top Racer as the original Japanese cartridge identity of the global phenomenon Top Gear.",
+  "player_pt": "Colecionadores e fãs de corrida valorizam Top Racer como a identidade japonesa original do fenômeno mundial Top Gear.",
+  "pub": "Kemco",
+  "reception_en": "Warmly received in Japan under the Top Racer name for smooth sense of speed, catchy music, and accessible split-screen head-to-head racing.",
+  "reception_pt": "Bem recebido no Japão sob o nome Top Racer pela ótima sensação de velocidade, trilha contagiante e disputas acessíveis em tela dividida.",
+  "sources": "Libretro DB · Retro Game Archive",
+  "story_en": "Released in Japan in March 1992 by Kemco, Top Racer is the original Japanese title for Gremlin Graphics' classic Super Nintendo racer known everywhere else as Top Gear. Featuring the same four distinct cars, fuel-management pit stops, nitro boosts, and international circuits, it gave Japanese Super Famicom owners an arcade-friendly alternative to realistic F1 sims. Later sequels in Japan continued under the Top Racer 2 name before shifting to The Planet's Champ: TG3000.",
+  "story_pt": "Lançado no Japão em março de 1992 pela Kemco, Top Racer é o título japonês original do clássico de corrida da Gremlin Graphics consagrado no resto do mundo como Top Gear. Trazendo os mesmos quatro carros, paradas de combustível, nitros e circuitos internacionais, entregou aos donos do Super Famicom uma alternativa ágil aos simuladores rígidos de Fórmula 1. A marca seguiu no Japão com Top Racer 2 antes da mudança de nome no terceiro jogo.",
+  "trivia_en": "Kemco renamed Top Gear to Top Racer in Japan to avoid confusion with automotive and gear-branded properties, decades before Top Gear became even better known globally.",
+  "trivia_pt": "A Kemco renomeou Top Gear para Top Racer no Japão para evitar conflitos comerciais com a palavra \"Gear\", criando uma marca regional própria para a série no país.",
+  "x_to_y": [
+    {
+      "game": "Top Gear",
+      "reason_en": "The Western release of this exact 1992 Gremlin Graphics racing legend.",
+      "reason_pt": "O lançamento ocidental desta exata lenda das corridas da Gremlin Graphics de 1992.",
+      "type": "series"
+    },
+    {
+      "game": "Top Racer 2",
+      "reason_en": "The Japanese follow-up adding car upgrades, rain, and full-screen solo play.",
+      "reason_pt": "A continuação japonesa com oficina de peças, chuva e tela cheia no modo solo.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Top Racer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

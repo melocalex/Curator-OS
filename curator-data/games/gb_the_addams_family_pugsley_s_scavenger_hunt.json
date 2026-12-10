@@ -1,0 +1,43 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Platform",
+  "hook_en": "Help Pugsley track down bizarre artifacts for Wednesday's scavenger hunt across haunted rooms of the Addams manor.",
+  "hook_pt": "Ajude Feioso a reunir objetos bizarros para a gincana de Wandinha pelos aposentos assombrados da mansão Addams.",
+  "id": "gb_the_addams_family_pugsley_s_scavenger_hunt",
+  "player_en": "Fans note that the Game Boy and NES versions actually play as a reworked take on Fester's Quest/Addams Family, offering stiff precision jumps and hidden secrets.",
+  "player_pt": "Fãs observam que as versões de Game Boy e NES trazem uma experiência própria distinta do SNES, cheia de saltos exigentes e passagens secretas.",
+  "pub": "Ocean Software",
+  "reception_en": "Received mixed reviews for tricky collision detection and steep difficulty, though appreciated by fans of Ocean's dark-humored platformers.",
+  "reception_pt": "Teve críticas mistas pela detecção de colisão rígida e dificuldade alta, ainda que apreciado pelos fãs dos jogos de plataforma sombrios da Ocean.",
+  "release_date": "1993-07",
+  "sources": "Wikipedia (The Addams Family: Pugsley's Scavenger Hunt)",
+  "story_en": "Released by Ocean Software for the Game Boy in July 1993, The Addams Family: Pugsley's Scavenger Hunt draws from the 1992 animated television series. Challenged by his sister Wednesday to prove his nerve, Pugsley scours the spooky family estate for six macabre treasures, dodging floating skulls, traps, and eccentric monsters. Unlike the SNES game of the same name, the Game Boy and NES versions share a distinct, more unforgiving level structure.",
+  "story_pt": "Lançado pela Ocean Software para Game Boy em julho de 1993, The Addams Family: Pugsley's Scavenger Hunt inspira-se na série animada de 1992. Desafiado por Wandinha a provar sua coragem, Feioso (Pugsley) vasculha a mansão sombria em busca de seis tesouros macabros enquanto desvia de crânios voadores, armadilhas e monstros peculiares. Ao contrário da edição de SNES de mesmo nome, as versões de Game Boy e NES compartilham fases próprias e bem mais punitivas.",
+  "trivia_en": "Although marketed alongside the SNES version, the Game Boy and NES releases are essentially a re-skinned adaptation of the first Addams Family 8-bit engine.",
+  "trivia_pt": "Embora divulgadas junto à versão de SNES, as edições de Game Boy e NES funcionam como uma releitura construída sobre a base em 8 bits do primeiro jogo.",
+  "x_to_y": [
+    {
+      "game": "The Addams Family (Game Boy)",
+      "reason_en": "Ocean's 1992 predecessor starring Gomez Addams with closely related mechanics and atmosphere.",
+      "reason_pt": "O antecessor de 1992 da Ocean estrelado por Gomez Addams, com mecânicas e clima muito próximos.",
+      "type": "series"
+    },
+    {
+      "game": "The Munsters / Beetlejuice (Game Boy)",
+      "reason_en": "Shares the quirky 90s monochrome haunted-house licensed platforming spirit.",
+      "reason_pt": "Compartilha o mesmo espírito excêntrico de jogos licenciados de casas assombradas nos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Trip World",
+      "reason_en": "For players wanting far smoother, whimsical 8-bit Game Boy platforming exploration.",
+      "reason_pt": "Para quem busca plataforma portátil em 8 bits muito mais fluida e encantadora.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Addams Family - Pugsley's Scavenger Hunt",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

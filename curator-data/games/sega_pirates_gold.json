@@ -1,0 +1,36 @@
+{
+  "dev": "MicroProse",
+  "genre": "Adventure / Strategy",
+  "hook_en": "Chart the 17th-century Caribbean in an open-ended pirate sandbox of naval duels, swordplay, treasure hunting, and shifting colonial alliances.",
+  "hook_pt": "Explore o Caribe do século XVII em um mundo aberto de duelos navais, esgrima, caça ao tesouro e alianças políticas mutáveis.",
+  "id": "sega_pirates_gold",
+  "player_en": "Retro players revere it as a remarkably deep console sandbox where every career—from noble privateer to ruthless buccaneer—feels genuinely open-ended.",
+  "player_pt": "Jogadores retrô veneram o título como um sandbox surpreendentemente profundo nos consoles, onde seguir como corsário leal ou pirata implacável muda tudo.",
+  "pub": "MicroProse",
+  "reception_en": "Praised at launch for translating Sid Meier's sprawling PC classic onto Sega hardware with rich strategy, upgraded graphics, and massive replay value.",
+  "reception_pt": "Elogiado no lançamento por levar o grandioso clássico de PC de Sid Meier ao console da Sega com estratégia rica, visuais atualizados e imensa rejogabilidade.",
+  "sources": "Libretro DB · Wikipedia (Pirates! Gold)",
+  "story_en": "Published by MicroProse in 1993, Pirates! Gold is an enhanced 16-bit remake of Sid Meier's groundbreaking 1987 swashbuckling classic, brought to the Sega Genesis alongside PC platforms. Players command a ship across the Caribbean, choosing allegiances among England, France, Spain, and the Netherlands while recruiting crews, raiding ports, and dueling rival captains. The Genesis edition stands out as one of the console's most ambitious open-world adventures.",
+  "story_pt": "Publicado pela MicroProse em 1993, Pirates! Gold é uma recriação aprimorada do revolucionário clássico de 1987 de Sid Meier, levada ao Mega Drive ao lado das versões de computador. No comando de seu navio pelo Caribe, o jogador negocia com potências europeias, recruta tripulantes, saqueia portos e enfrenta capitães em duelos de espada. No Mega Drive, tornou-se uma das aventuras de mundo aberto mais ambiciosas da geração.",
+  "trivia_en": "The Sega Genesis cartridge included battery-backed saving and an open sandbox structure years before \"open-world\" became a mainstream console buzzword.",
+  "trivia_pt": "O cartucho de Mega Drive contava com bateria para salvar o progresso e liberdade total de rotas anos antes de \"mundo aberto\" virar moda nos consoles.",
+  "x_to_y": [
+    {
+      "game": "Uncharted Waters: New Horizons",
+      "reason_en": "Delivers similarly deep 16-bit maritime trade, exploration, and naval combat.",
+      "reason_pt": "Entrega navegação, comércio marítimo e combates navais igualmente profundos nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sid Meier's Pirates! (1987)",
+      "reason_en": "The original 1987 blueprint that inspired this upgraded 16-bit remake.",
+      "reason_pt": "A obra original de 1987 que serviu de base para este remake aprimorado de 16 bits.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Pirates! Gold",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

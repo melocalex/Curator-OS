@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle / Arcade",
+  "hook_en": "An obscure, undocumented Sega-catalog marble puzzle entry preserved in archival ROM sets with minimal verified commercial history.",
+  "hook_pt": "Um registro obscuro e pouco documentado de quebra-cabeça com bolinhas preservado em acervos retrô de Sega, sem histórico comercial confirmado.",
+  "id": "sega_playing_marble_machine",
+  "player_en": "Curiosity-driven collectors encounter it primarily as an oddball entry in complete Sega ROM archives rather than a widely played retail classic.",
+  "player_pt": "Colecionadores curiosos encontram este título principalmente como uma raridade excêntrica em pacotes completos de ROMs, e não como um clássico comercial conhecido.",
+  "pub": "Unknown",
+  "reception_en": "No documented contemporary critical reception or commercial release records exist in major Western or Japanese retro archives.",
+  "reception_pt": "Não há registros documentados de recepção crítica na época nem confirmação de lançamento comercial oficial nos principais arquivos retrô.",
+  "sources": "Libretro DB (Archival Sega Catalog)",
+  "story_en": "Listed in archival Sega catalog datasets under the title \"Playing marble machine,\" this obscure entry lacks confirmed developer, publisher, or commercial retail documentation. Titles with this naming profile typically stem from unlicensed regional releases, multicart menu entries, or literal translations of Asian-market homebrew and educational software. It remains preserved primarily for archival completeness.",
+  "story_pt": "Catalogado em bancos de dados retrô da Sega sob o título \"Playing marble machine\", este registro obscuro não possui desenvolvedor, publicadora ou lançamento comercial oficial confirmados. Títulos com esse padrão costumam vir de cartuchos regionais não licenciados, menus de coletâneas piratas ou traduções literais de softwares educativos asiáticos. Sua presença hoje serve sobretudo à preservação histórica dos acervos.",
+  "trivia_en": "Many complete 16-bit preservation lists include odd English-titled ROMs generated when unlicensed Asian-market carts were cataloged decades later.",
+  "trivia_pt": "Diversas listas completas de preservação de 16 bits incluem ROMs com títulos peculiares em inglês originados ao catalogar cartuchos asiáticos não licenciados décadas depois.",
+  "x_to_y": [
+    {
+      "game": "Marble Madness",
+      "reason_en": "The classic isometric arcade rolling-marble challenge officially released on Genesis.",
+      "reason_pt": "O clássico arcade isométrico de bolinhas lançado oficialmente para Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Columns",
+      "reason_en": "Offers polished, official Sega arcade puzzle action on the same hardware.",
+      "reason_pt": "Oferece ação puzzle oficial e viciante da Sega no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Playing marble machine",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

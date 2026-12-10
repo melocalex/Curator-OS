@@ -1,0 +1,36 @@
+{
+  "dev": "High Score Productions",
+  "genre": "Sports / Ice Hockey",
+  "hook_en": "Crack one-timers and dominate the crease in the timeless 16-bit masterpiece that perfected hockey games!",
+  "hook_pt": "Acerte chutes de primeira e domine o gelo no clássico atemporal de 16 bits que aperfeiçoou o hóquei digital!",
+  "id": "sega_nhl_94",
+  "player_en": "Decades later, devoted fan leagues still host annual NHL '94 tournaments and build custom modern-roster ROM hacks!",
+  "player_pt": "Décadas depois, ligas apaixonadas ainda realizam torneios anuais de NHL '94 e criam atualizações de elencos em ROMs modificadas!",
+  "pub": "Electronic Arts",
+  "reception_en": "Universally hailed by critics and retro historians as one of the greatest sports games ever created, setting the gold standard for pick-up-and-play hockey balance.",
+  "reception_pt": "Universalmente aclamado pela crítica e por historiadores como um dos maiores jogos de esporte já feitos, definindo o padrão ouro de equilíbrio e diversão no hóquei.",
+  "sources": "Libretro DB · Wikipedia (NHL '94)",
+  "story_en": "Developed by High Score Productions for EA Sports in 1993, NHL '94 became the first entry licensed by both the National Hockey League and the NHL Players' Association. Its intuitive one-timer passes, manual goalie control, and star icons beneath top skaters delivered unmatched speed, fluidity, and multiplayer drama on the Sega Genesis.",
+  "story_pt": "Desenvolvido pela High Score Productions para a EA Sports em 1993, NHL '94 foi o primeiro título licenciado simultaneamente pela NHL e pela associação de jogadores. Seus passes para chute de primeira, controle manual de goleiro e indicadores de craques no gelo entregaram velocidade e emoção inigualáveis no Mega Drive.",
+  "trivia_en": "NHL '94 remains so revered that Electronic Arts famously bundled a modern adaptation of it inside NHL 14 and NHL 21, and pop culture even immortalized it in the film Swingers.",
+  "trivia_pt": "NHL '94 é tão reverenciado que a EA incluiu homenagens jogáveis em NHL 14 e NHL 21, além de ter marcado presença no filme Swingers.",
+  "x_to_y": [
+    {
+      "game": "Mutant League Hockey",
+      "reason_en": "Built directly on EA's NHL engine, swapping real pro skaters for brawling mutants and landmines.",
+      "reason_pt": "Construído sobre o mesmo motor de hóquei da EA, trocando astros reais por monstros e minas terrestres.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NHLPA Hockey '93",
+      "reason_en": "The 1992 Genesis predecessor that paved the way right before NHL '94 perfected the one-timer.",
+      "reason_pt": "O antecessor de 1992 no Mega Drive que preparou o terreno logo antes da perfeição de NHL '94.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "NHL '94",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

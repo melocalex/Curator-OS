@@ -1,0 +1,43 @@
+{
+  "dev": "Empire Interactive",
+  "genre": "Racing",
+  "hook_en": "Lace up with Yogi Bear, Top Cat, and Hanna-Barbera icons in a frantic European-exclusive footrace full of slapstick hazards.",
+  "hook_pt": "Amarre os tênis com Zé Colmeia, Manda-Chuva e ícones da Hanna-Barbera em uma corrida a pé maluca e exclusiva da Europa.",
+  "id": "snes_turbo_toons",
+  "player_en": "Retro curiosity seekers enjoy spotting classic Saturday-morning cartoon cameos and navigating its quirky isometric obstacle courses.",
+  "player_pt": "Curiosos de jogos retrô curtem reconhecer os personagens clássicos dos desenhos e desbravar suas pistas isométricas cheias de armadilhas cômicas.",
+  "pub": "Empire Interactive",
+  "reception_en": "European magazines gave Turbo Toons modest reviews, praising its cheerful cartoon presentation while noting clunky collision detection and repetitive tracks.",
+  "reception_pt": "Revistas europeias deram notas modestas a Turbo Toons, elogiando a apresentação fiel aos desenhos animados, mas apontando colisões imprecisas e pistas repetitivas.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Hanna Barbera's Turbo Toons)",
+  "story_en": "Published exclusively in Europe by Empire Interactive in 1994, Hanna-Barbera's Turbo Toons swaps go-karts for pure slapstick sprinting. Players pick from six beloved cartoon stars—Yogi Bear, Huckleberry Hound, Top Cat, Quick Draw McGraw, Snagglepuss, and Hong Kong Phooey—racing across angled overhead courses filled with mud pits, speed boosts, and cartoon traps. A two-player split-screen mode lets friends sabotage each other on the sprint to the finish line.",
+  "story_pt": "Lançado exclusivamente na Europa pela Empire Interactive em 1994, Hanna-Barbera's Turbo Toons troca os karts por corridas a pé cheias de humor pastelão. É possível escolher entre seis astros dos desenhos — Zé Colmeia, Dom Pixote, Manda-Chuva, Pepe Legal, Leão da Montanha e Hong Kong Fu — em pistas anguladas repletas de poças de lama, impulsos e armadilhas. O modo para dois jogadores em tela dividida permite atrapalhar os rivais até a linha de chegada.",
+  "trivia_en": "Despite starring universally recognized American animation icons, Turbo Toons was never officially released in North America.",
+  "trivia_pt": "Apesar de estrelar personagens americanos mundialmente famosos, Turbo Toons nunca chegou a ser lançado oficialmente na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "The SNES mascot racing landmark whose power-up chaos inspired mid-90s rivals.",
+      "reason_pt": "O marco de corridas com itens do SNES que inspirou diversos concorrentes na década de 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Street Racer",
+      "reason_en": "A lively PAL-region SNES racer built around playful four-player mayhem.",
+      "reason_pt": "Um jogo de corrida vibrante popular na Europa com foco em partidas caóticas entre amigos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Biker Mice from Mars",
+      "reason_en": "Isometric-angled cartoon racing on SNES with tight turns and weapon pickups.",
+      "reason_pt": "Corrida isométrica baseada em desenho animado no SNES com curvas fechadas e armas na pista.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Turbo Toons",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Compile",
+  "genre": "Puzzle",
+  "hook_en": "Match cascading colored blobs and trigger explosive chain reactions to bury your rival in this landmark head-to-head puzzle sensation.",
+  "hook_pt": "Combine gotas coloridas em queda livre e dispare reações em cadeia explosivas para soterrar seu rival neste marco dos puzzles competitivos.",
+  "id": "sega_puyo_puyo",
+  "player_en": "Puzzle veterans cherish its snappy competitive loop, frantic chain-building depth, and colorful Madō Monogatari cast.",
+  "player_pt": "Veteranos de puzzle adoram o ritmo competitivo ágil, a profundidade estratégica das reações em cadeia e o elenco carismático vindo de Madō Monogatari.",
+  "pub": "Compile",
+  "reception_en": "A massive hit in Japanese arcades and on Mega Drive, establishing competitive falling-block battles and spawning countless sequels and Western reskins.",
+  "reception_pt": "Um fenômeno gigantesco nos arcades japoneses e no Mega Drive, consagrando as batalhas competitivas de blocos e gerando inúmeras continuações e adaptações ocidentais.",
+  "sources": "Libretro DB · Wikipedia (Puyo Puyo (video game))",
+  "story_en": "Produced by Compile founder Masamitsu \"Moo\" Niitani in 1991 for MSX2 before exploding onto arcades and the Mega Drive in 1992, Puyo Puyo blended Tetris-style falling pieces with color-matching chain combos. Its quirky cast, led by Arle Nadja, originated in Compile's Madō Monogatari RPG series. Outside Japan, Sega re-skinned the Mega Drive version as Dr. Robotnik's Mean Bean Machine so Western Sonic fans would embrace the puzzle battle formula.",
+  "story_pt": "Produzido por Masamitsu \"Moo\" Niitani na Compile em 1991 para MSX2 antes de explodir nos arcades e no Mega Drive em 1992, Puyo Puyo uniu peças em queda ao estilo Tetris com combos em cadeia por cor. Seu elenco carismático, liderado por Arle Nadja, veio dos RPGs da série Madō Monogatari. No Ocidente, a Sega adaptou a versão de Mega Drive como Dr. Robotnik's Mean Bean Machine para conquistar os fãs de Sonic.",
+  "trivia_en": "Sega later acquired the Puyo Puyo IP rights in 1998 after Compile struggled financially, turning Arle and Carbuncle into permanent Sega icons.",
+  "trivia_pt": "A Sega adquiriu os direitos da série Puyo Puyo em 1998 após dificuldades financeiras da Compile, transformando Arle e Carbuncle em ícones permanentes da empresa.",
+  "x_to_y": [
+    {
+      "game": "Puyo Puyo Tsuu",
+      "reason_en": "The definitive sequel that introduced Nuisance Puyo offsetting and perfected tournament play.",
+      "reason_pt": "A sequência definitiva que introduziu o contra-ataque de lixo e aperfeiçoou o competitivo.",
+      "type": "series"
+    },
+    {
+      "game": "Columns",
+      "reason_en": "Another Mega Drive color-matching puzzle staple with fierce two-player duels.",
+      "reason_pt": "Outro clássico de puzzle por combinação de cores com duelos intensos para dois no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Puyo Puyo",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

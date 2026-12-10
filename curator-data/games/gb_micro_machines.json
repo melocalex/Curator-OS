@@ -1,0 +1,37 @@
+{
+  "dev": "Codemasters",
+  "genre": "Racing",
+  "hook_en": "Shrink down and tear across breakfast tables, bathtubs, and pool felt in Codemasters' thrilling pocket Micro Machines racer.",
+  "hook_pt": "Encolha de tamanho e acelere por mesas de café, banheiras e sinucas nesta eletrizante corrida em miniatura da Codemasters.",
+  "id": "gb_micro_machines",
+  "player_en": "Handheld racing fans love the inventive household tracks, tight overhead drifting, and surprisingly snappy Game Boy speed.",
+  "player_pt": "Fãs de corrida portátil adoram as pistas criativas em objetos domésticos, as curvas fechadas e a sensação ágil de velocidade no Game Boy.",
+  "pub": "Codemasters",
+  "reception_en": "Praised by handheld reviewers as a remarkably faithful miniature translation of Codemasters' top-down racing hit.",
+  "reception_pt": "Elogiado pela crítica portátil como uma adaptação surpreendentemente fiel do sucesso de corridas em miniatura da Codemasters.",
+  "release_date": "1995-01-01",
+  "sources": "Libretro DB · Wikipedia (Micro Machines (video game))",
+  "story_en": "Based on Galoob's tiny toy vehicles and Codemasters' 1991 8-bit classic, Micro Machines brought tabletop racing to the Game Boy in the mid-1990s. Players steer boats, choppers, and sports cars around giant cereal bowls, school desks, and workbench hazards where one wrong turn sends you tumbling off the table.",
+  "story_pt": "Baseado nos carrinhos em miniatura da Galoob e no clássico de 1991 da Codemasters, Micro Machines levou as corridas domésticas ao Game Boy em meados dos anos 1990. O jogador pilota lanchas, helicópteros e esportivos por tigelas de cereal, mesas escolares e bancadas cheias de obstáculos onde um descuido derruba o veículo da borda.",
+  "trivia_en": "The original Micro Machines concept began as an unlicensed California-beach racer before Codemasters partnered with Galoob to turn everyday rooms into giant racetracks.",
+  "trivia_pt": "O conceito original de Micro Machines nasceu como um jogo genérico de corrida antes de a Codemasters fechar parceria com a Galoob e transformar cômodos comuns em pistas gigantes.",
+  "x_to_y": [
+    {
+      "game": "Micro Machines V3",
+      "reason_en": "Evolves the handheld miniature racing formula onto the Game Boy Color.",
+      "reason_pt": "Evolui a fórmula de corridas em miniatura para o Game Boy Color.",
+      "type": "series"
+    },
+    {
+      "game": "R.C. Pro-Am",
+      "reason_en": "Shares crisp top-down remote-control racing thrills on the original Game Boy.",
+      "reason_pt": "Compartilha a emoção das corridas em visão superior com carrinhos de controle remoto no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Micro Machines",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

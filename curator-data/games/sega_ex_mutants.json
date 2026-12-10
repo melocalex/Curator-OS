@@ -1,0 +1,36 @@
+{
+  "dev": "Malibu Interactive",
+  "genre": "Platform",
+  "hook_en": "Switch between mutant heroes Ackroid and Shannon to smash biomechanical nightmares in this comic-book platformer.",
+  "hook_pt": "Alterne entre os heróis mutantes Ackroid e Shannon para enfrentar pesadelos biomecânicos neste jogo de HQ.",
+  "id": "sega_ex_mutants",
+  "player_en": "Cult comic-game fans appreciate its dark 1990s Malibu Comics art style and tag-team hero switching, despite steep trial-and-error hazards.",
+  "player_pt": "Fãs de quadrinhos dos anos 90 apreciam o visual sombrio da Malibu Comics e a troca entre heróis, apesar das armadilhas punitivas.",
+  "pub": "Sega",
+  "reception_en": "Earned mixed reviews at launch, praised for detailed mutated monsters and bold 1990s comic flair while dinged for stiff controls and frustrating jumps.",
+  "reception_pt": "Teve avaliações mistas no lançamento, elogiado pelos monstros detalhados e estética dos quadrinhos dos anos 90, mas criticado por controles rígidos e saltos frustrantes.",
+  "sources": "Libretro DB · Sega Genesis release records",
+  "story_en": "Based on the Malibu Comics series and developed by Malibu Interactive for Sega in 1992, Ex-Mutants sends cybernetic sword-fighter Ackroid and agile marksman Shannon into a post-apocalyptic wasteland. Players choose or swap between characters to overcome mutant beasts, spiked ruins, and towering genetic abominations engineered by Lord Sluggo.",
+  "story_pt": "Baseado nos quadrinhos da Malibu Comics e desenvolvido pela Malibu Interactive para a Sega em 1992, Ex-Mutants envia o espadachim cibernético Ackroid e a ágil atiradora Shannon a um mundo pós-apocalíptico. Os jogadores escolhem e alternam entre os heróis para superar feras mutantes, ruínas traiçoeiras e abominações criadas por Lord Sluggo.",
+  "trivia_en": "Its moody biomechanical stage designs reflect Malibu Comics' early-1990s Ultraverse era—around the same time Sega teamed with the studio for several licensed titles.",
+  "trivia_pt": "O visual biomecânico sombrio reflete a fase dos anos 90 da Malibu Comics, época em que a Sega firmou várias parcerias com a editora.",
+  "x_to_y": [
+    {
+      "game": "X-Men (Sega Genesis)",
+      "reason_en": "Another tough early-1990s mutant comic-book action platformer on the Sega Genesis.",
+      "reason_pt": "Outro jogo desafiador de mutantes dos quadrinhos no Mega Drive dos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mutant League Football",
+      "reason_en": "Shares the unapologetically gritty, grotesque 1990s mutant aesthetic on Mega Drive.",
+      "reason_pt": "Compartilha a estética mutante irreverente e grotesca dos anos 90 no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Ex-Mutants",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

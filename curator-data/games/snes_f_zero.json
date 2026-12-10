@@ -1,0 +1,37 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Racing",
+  "hook_en": "Strap into Captain Falcon's Blue Falcon and tear across razor-thin Mode 7 skyways at breakneck futuristic speeds.",
+  "hook_pt": "Embarque no Blue Falcon de Captain Falcon e rasgue pistas futuristas em Mode 7 a velocidades alucinantes.",
+  "id": "snes_f_zero",
+  "player_en": "Celebrated as an all-time Nintendo classic whose blistering sense of speed, razor-tight cornering, and Big Blue soundtrack still electrify.",
+  "player_pt": "Celebrado como clássico eterno da Nintendo cuja sensação estonteante de velocidade, curvas precisas e a trilha de Big Blue ainda eletrizam.",
+  "pub": "Nintendo",
+  "reception_en": "Universal launch acclaim hailed F-Zero as a technical showcase for SNES Mode 7 scaling, establishing the benchmark for futuristic anti-gravity racers.",
+  "reception_pt": "Aclamado unanimemente no lançamento como vitrine técnica do Mode 7 do SNES, estabelecendo o padrão para corridas futuristas antigravitacionais.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (F-Zero (video game))",
+  "story_en": "Developed by Nintendo EAD and launched alongside the Super Famicom in 1990 (reaching Europe in 1992), F-Zero blasted players into the year 2560 aboard hovering plasma machines. Choosing among Captain Falcon, Dr. Stewart, Pico, and Samurai Goroh, racers master power-slide drifting and recharge energy strips across Mute City, Death Wind, and Fire Field.",
+  "story_pt": "Desenvolvido pela Nintendo EAD e lançado junto ao Super Famicom em 1990 (chegando à Europa em 1992), F-Zero transportou os jogadores para o ano 2560 a bordo de máquinas flutuantes. Entre Captain Falcon, Dr. Stewart, Pico e Samurai Goroh, os pilotos dominam derrapagens e faixas de recarga em Mute City, Death Wind e Fire Field.",
+  "trivia_en": "Big Blue and Mute City themes composed by Yumiko Kanki and Naoto Ishida became enduring Nintendo anthems, later inspiring Smash Bros. stages and orchestral medleys.",
+  "trivia_pt": "Os temas de Big Blue e Mute City, compostos por Yumiko Kanki e Naoto Ishida, tornaram-se hinos da Nintendo e marcaram presença em Super Smash Bros.",
+  "x_to_y": [
+    {
+      "game": "F-Zero X",
+      "reason_en": "Raises the stakes to 30 simultaneous 60fps racers on wild 3D Nintendo 64 rollercoasters.",
+      "reason_pt": "Eleva a aposta para 30 pilotos simultâneos a 60 fps em montanhas-russas 3D no Nintendo 64.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "Shares Nintendo EAD's Mode 7 racing magic with battle-ready karts and local multiplayer chaos.",
+      "reason_pt": "Compartilha a magia de corrida em Mode 7 da Nintendo EAD com karts, itens e caos multijogador.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "F-Zero",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

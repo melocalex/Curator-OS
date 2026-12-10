@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Puzzle",
+  "hook_en": "Don't steer the ball—spin the entire maze around it in Taito's clever, brain-twisting arcade puzzle port!",
+  "hook_pt": "Não guie a bola — gire o labirinto inteiro ao redor dela nesta engenhosa conversão de puzzle arcade da Taito!",
+  "id": "snes_on_the_ball",
+  "player_en": "A cult puzzle favorite among retro players, especially when paired with the SNES Mouse for buttery-smooth maze spinning.",
+  "player_pt": "Um favorito cult de quebra-cabeça entre jogadores retrô, especialmente com o SNES Mouse para girar os labirintos com suavidade.",
+  "pub": "Taito",
+  "reception_en": "Praised for its ingenious gravity-flipping twist and tight arcade pacing, standing out as an overlooked gem in the early SNES library.",
+  "reception_pt": "Elogiado pela sacada engenhosa de rotação da gravidade e pelo ritmo arcade enxuto, destacando-se como uma joia subestimada do início do SNES.",
+  "sources": "Libretro DB · Wikipedia (On the ball)",
+  "story_en": "Released on SNES in 1992 by Taito as On the Ball in North America (and Cameltry in Japan and Europe), this clever puzzle-action game flips traditional maze rules upside down. Rather than moving a marble directly, players rotate the entire playfield 360 degrees so gravity guides the ball past bumpers, warp tiles, and shattering blocks before the timer expires. Four difficulty courses and Mouse support turn simple physics into frantic arcade precision.",
+  "story_pt": "Lançado no SNES em 1992 pela Taito como On the Ball na América do Norte (e Cameltry no Japão e Europa), este puzzle de ação inverte as regras tradicionais de labirinto. Em vez de mover a esfera diretamente, você gira todo o cenário em 360 graus para a gravidade conduzir a bola por barreiras, portais e blocos quebráveis antes que o tempo acabe. Quatro cursos de dificuldade e suporte ao Mouse transformam física simples em precisão frenética.",
+  "trivia_en": "Taito later revisited the rotating-world concept years later with Cameltry spiritual successors and mobile/console puzzle spin-offs.",
+  "trivia_pt": "Anos depois, a Taito revisitou a ideia de girar o cenário em sucessores espirituais de Cameltry e adaptações posteriores.",
+  "x_to_y": [
+    {
+      "game": "Marble Madness",
+      "reason_en": "Classic arcade rolling-ball challenge with perilous ledges and tight timers.",
+      "reason_pt": "Clássico arcade de conduzir esferas por rampas estreitas contra o relógio.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Monkey Ball",
+      "reason_en": "Later Sega hit built on the exact same thrill of tilting the stage instead of the ball.",
+      "reason_pt": "Sucesso posterior da Sega baseado exatamente na mesma ideia de inclinar o cenário em vez da bola.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "On the Ball",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Silicon Beach Software / Three-Sixty Pacific",
+  "genre": "Platform",
+  "hook_en": "Brave traps, bats, and the wicked Black Knight in this notorious, punishing 16-bit port of a Mac cult classic.",
+  "hook_pt": "Enfrente armadilhas, morcegos e o Cavaleiro Negro nesta conversão implacável de um clássico cult do Macintosh.",
+  "id": "sega_dark_castle",
+  "player_en": "Remembered by retro players largely for its brutal, unforgiving physics and eccentric 1980s computer-game charm.",
+  "player_pt": "Lembrado pelos jogadores retrô principalmente pela física brutal e implacável e pelo charme excêntrico de computador dos anos 80.",
+  "pub": "Electronic Arts",
+  "reception_en": "Panned by console critics on Genesis for clumsy controls and stiff animation compared to 16-bit peers, despite the Macintosh original's revered status.",
+  "reception_pt": "Criticada nos consoles pelos controles travados e animação dura em comparação aos padrões de 16 bits, apesar da fama histórica do original de Macintosh.",
+  "sources": "Libretro DB · Wikipedia (Dark Castle)",
+  "story_en": "Silicon Beach Software's 1986 Macintosh landmark Dark Castle arrived on the Sega Genesis in 1991 via Electronic Arts and Three-Sixty Pacific. Controlling young hero Duncan armed only with rocks, players navigate four treacherous castle wings to topple the Black Knight.",
+  "story_pt": "O marco de 1986 do Macintosh criado pela Silicon Beach Software ganhou uma versão para Mega Drive em 1991 via Electronic Arts e Three-Sixty Pacific. Controlando o jovem Duncan armado apenas com pedras, o jogador atravessa quatro alas traiçoeiras do castelo para derrubar o Cavaleiro Negro.",
+  "trivia_en": "While the 1986 Mac original won accolades for digitized \"RealSound\" audio and crisp monochrome animation, its Genesis port struggled to translate mouse-aimed rock throwing to a D-pad.",
+  "trivia_pt": "Enquanto o original de Macintosh brilhou pelo áudio digitalizado e animação precisa em 1986, a versão de Mega Drive sofreu para adaptar a mira com mouse ao direcional do controle.",
+  "x_to_y": [
+    {
+      "game": "Shadow of the Beast (Sega Genesis)",
+      "reason_en": "Another unforgiving 16-bit European/computer-style platformer known for punishing traps and atmosphere.",
+      "reason_pt": "Outro jogo de plataforma com raízes nos computadores conhecido por armadilhas punitivas e atmosfera sombria.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ghouls 'n Ghosts",
+      "reason_en": "If you want grueling gothic castle platforming on Mega Drive with razor-sharp arcade controls.",
+      "reason_pt": "Para quem busca ação gótica desafiadora no Mega Drive com controles de fliperama afiados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Dark Castle",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

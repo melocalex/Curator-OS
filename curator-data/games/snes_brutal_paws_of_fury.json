@@ -1,0 +1,36 @@
+{
+  "dev": "Eurocom",
+  "genre": "Fighting",
+  "hook_en": "Master animal kung fu styles and unlock new martial arts moves by password in a wild 16-bit furry fighter.",
+  "hook_pt": "Domine estilos animais de kung fu e desbloqueie golpes por senha neste extravagante jogo de luta 16-bit estrelado por bichos.",
+  "id": "snes_brutal_paws_of_fury",
+  "player_en": "Retro fighting fans recall the eccentric animal cast—like Kung Fu Bunny and Prince Leon—and its neat belt-rank move-learning mechanic, despite stiff hitboxes.",
+  "player_pt": "Fãs de luta retrô lembram com simpatia do elenco animal excêntrico — como Kung Fu Bunny e Prince Leon — e do sistema de faixas para aprender golpes, apesar das colisões rígidas.",
+  "pub": "GameTek",
+  "reception_en": "Reviews praised its colorful cartoon animations and belt-progression hook, while noting sluggish responsiveness compared to top arcade fighters of 1994.",
+  "reception_pt": "As análises elogiaram as animações cartunescas e a progressão por faixas de arte marcial, mas apontaram resposta mais lenta que os grandes jogos de luta de 1994.",
+  "sources": "Libretro DB · Wikipedia (Brutal: Paws of Fury)",
+  "story_en": "Developed by Eurocom and originally launched on Sega CD before hitting SNES and other platforms in 1994, Brutal: Paws of Fury pits anthropomorphic martial artists against one another on Brutal Island. Rather than giving fighters every special move upfront, players earn higher karate belts and learn new attacks saved via password.",
+  "story_pt": "Desenvolvido pela Eurocom e lançado primeiro no Sega CD antes de chegar ao SNES em 1994, Brutal: Paws of Fury coloca artistas marciais antropomórficos frente a frente na Ilha Brutal. Em vez de liberar todos os golpes de início, você sobe de faixa e aprende novas técnicas salvas por senha.",
+  "trivia_en": "In Germany, the game dropped the \"Brutal\" prefix and was released simply as Paws of Fury to avoid stricter youth-rating scrutiny over the word.",
+  "trivia_pt": "Na Alemanha, o jogo abandonou a palavra \"Brutal\" do título e saiu apenas como Paws of Fury para evitar restrições mais rígidas de classificação etária.",
+  "x_to_y": [
+    {
+      "game": "TMNT: Tournament Fighters",
+      "reason_en": "A sharper, tournament-grade 16-bit anthropomorphic fighter on SNES.",
+      "reason_pt": "Um jogo de luta com personagens animais muito mais afiado e técnico no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ClayFighter",
+      "reason_en": "Another quirky mid-1990s cartoon-style SNES fighter trading realism for goofy charm.",
+      "reason_pt": "Outro jogo de luta excêntrico dos anos 90 no SNES que troca realismo por humor cartunesco.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Brutal - Paws of Fury",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

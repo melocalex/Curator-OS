@@ -1,0 +1,43 @@
+{
+  "dev": "Zoom",
+  "genre": "Action / Action RPG",
+  "hook_en": "Quest across Lakeland with a tiny sword, elemental magic, and soaring early-SNES melodies to purify the world's corrupted waters!",
+  "hook_pt": "Explore Lakeland com sua espada curta, magias elementais e trilhas marcantes do início do SNES para purificar as águas corrompidas do mundo!",
+  "id": "snes_lagoon",
+  "player_en": "Retro RPG fans hold a soft spot for its lush soundtrack and atmospheric fantasy towns, though nearly everyone jokes about hero Nasir's notoriously short sword reach.",
+  "player_pt": "Fãs de RPG retrô guardam carinho pela trilha sonora envolvente e pelas vilas de fantasia, mas quase todos brincam com o alcance curtíssimo da espada do herói Nasir.",
+  "pub": "Kemco",
+  "reception_en": "Arriving early in the SNES lifespan, Lagoon drew comparisons to Ys and Zelda—praised for rich audio and colorful bosses, yet critiqued for sluggish sword combat and grinding.",
+  "reception_pt": "Chegando logo no início da vida do SNES, Lagoon foi comparado a Ys e Zelda: elogiado pelo áudio rico e chefes coloridos, mas criticado pelo combate de espada curto e necessidade de treino de nível.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Lagoon (video game))",
+  "story_en": "Originally created by Zoom for Japan's Sharp X68000 computer and ported to the Super Nintendo by Kemco (1991 in Japan/US, 1993 in Europe), Lagoon stars Champion of Light Nasir on a quest to cleanse Lakeland's poisoned rivers. Using real-time sword slashes, ring-based spells, and equipment upgrades, Nasir battles towering dragons and demons across castles and caverns.",
+  "story_pt": "Criado pela Zoom para o computador japonês Sharp X68000 e levado ao Super Nintendo pela Kemco (1991 no Japão/EUA e 1993 na Europa), Lagoon acompanha o Campeão da Luz Nasir em sua jornada para purificar os rios envenenados de Lakeland. Com golpes de espada em tempo real, magias de anéis e equipamentos aprimoráveis, Nasir enfrenta dragões e demônios por castelos e cavernas.",
+  "trivia_en": "Unlike the X68000 original—which used Ys-style \"bump\" collision combat—the SNES version added a dedicated sword-swing button with notoriously tiny hit range.",
+  "trivia_pt": "Diferente do original de X68000 — que usava combate por colisão ao estilo Ys —, a versão de SNES adicionou um botão próprio de espada, mas com alcance bem curto.",
+  "x_to_y": [
+    {
+      "game": "Ys III: Wanderers from Ys",
+      "reason_en": "Shares heroic early-90s fantasy questing, driving rock/synth music, and action-RPG progression.",
+      "reason_pt": "Compartilha a atmosfera fantástica do início dos anos 90, trilha empolgante e progressão de RPG de ação.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Soul Blazer",
+      "reason_en": "A far smoother SNES action-RPG featuring real-time blade combat and magical restoration.",
+      "reason_pt": "Um RPG de ação muito mais fluido no SNES com combate em tempo real e restauração mágica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "reason_en": "The premier top-down 16-bit adventure showcasing polished swordplay and dungeon exploration.",
+      "reason_pt": "A principal aventura aérea dos 16 bits, referência em combate de espada e exploração de masmorras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Lagoon",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

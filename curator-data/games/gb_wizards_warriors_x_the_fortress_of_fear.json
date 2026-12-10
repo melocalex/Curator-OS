@@ -1,0 +1,36 @@
+{
+  "dev": "Rare",
+  "genre": "Platform",
+  "hook_en": "Guide knight Kuros through treacherous traps and ruthless platforming inside Malkil's cursed Fortress of Fear.",
+  "hook_pt": "Conduza o cavaleiro Kuros por armadilhas traiçoeiras e saltos implacáveis dentro da amaldiçoada Fortaleza do Medo de Malkil.",
+  "id": "gb_wizards_warriors_x_the_fortress_of_fear",
+  "player_en": "Retro platformer veterans respect its moody medieval atmosphere and David Wise score, while warning newcomers about its brutal hit detection and limited continues.",
+  "player_pt": "Veteranos respeitam a atmosfera medieval sombria e a trilha de David Wise, mas alertam novatos sobre a detecção de colisão rígida e os poucos continues.",
+  "pub": "Acclaim",
+  "reception_en": "Critics noted strong Game Boy graphics and music for 1990, though many found the unforgiving jump physics and steep difficulty frustrating.",
+  "reception_pt": "A crítica elogiou os gráficos e a música para os padrões de 1990 no Game Boy, embora a física severa dos saltos e a dificuldade punitiva tenham dividido opiniões.",
+  "sources": "Libretro DB · Wikipedia (Wizards & Warriors X: The Fortress of Fear) · Wikipedia PT",
+  "story_en": "Developed by British studio Rare and published by Acclaim in 1990 for the original Game Boy, Wizards & Warriors X: The Fortress of Fear continues the saga of knight warrior Kuros after Ironsword: Wizards & Warriors II. When the evil wizard Malkil awakens after 17 years of dormancy and kidnaps Princess Elaine, Kuros storms five perilous chapters inside the Fortress of Fear. Unlike the sprawling exploration of the NES games, this handheld chapter adopts tighter linear side-scrolling stages packed with hazards.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Rare e publicado pela Acclaim em 1990 para o Game Boy original, Wizards & Warriors X: The Fortress of Fear dá sequência à saga do cavaleiro Kuros após Ironsword: Wizards & Warriors II. Quando o maligno mago Malkil desperta após 17 anos e rapta a princesa Elaine, Kuros invade cinco capítulos perigosos na Fortaleza do Medo. Diferente dos cenários abertos do NES, a edição portátil aposta em fases lineares de rolagem lateral repletas de armadilhas.",
+  "trivia_en": "Despite the \"X\" in the title, it is actually the third entry in the Wizards & Warriors series—not the tenth—and the soundtrack was composed by Rare legend David Wise.",
+  "trivia_pt": "Apesar do \"X\" no título, este é na verdade o terceiro jogo da série Wizards & Warriors — e não o décimo —, com trilha sonora composta por David Wise.",
+  "x_to_y": [
+    {
+      "game": "Ironsword: Wizards & Warriors II (NES)",
+      "reason_en": "Direct prequel featuring Kuros and the series' signature medieval fantasy world.",
+      "reason_pt": "Antecessor direto estrelado por Kuros no mesmo universo de fantasia medieval.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania: The Adventure (GB)",
+      "reason_en": "Shares early Game Boy gothic atmosphere and notoriously demanding platforming.",
+      "reason_pt": "Compartilha a atmosfera gótica do início do Game Boy e a plataforma exigente.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Wizards & Warriors X - The Fortress of Fear",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

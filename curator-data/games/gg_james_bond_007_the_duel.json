@@ -1,0 +1,36 @@
+{
+  "dev": "The Kremlin",
+  "genre": "Action",
+  "hook_en": "Grab your Walther PPK, rescue hostages, and disarm bombs across a classic Timothy Dalton-era 007 mission.",
+  "hook_pt": "Empunhe sua Walther PPK, resgate reféns e desarme bombas nesta missão clássica de 007 da era Timothy Dalton.",
+  "id": "gg_james_bond_007_the_duel",
+  "player_en": "Bond aficionados enjoy the cheeky nods to Jaws and Oddjob, while noting its strict ammo conservation and tricky jumps demand classic 1990s patience.",
+  "player_pt": "Fãs de 007 curtem as participações de vilões clássicos como Jaws e Oddjob, embora a munição contada e os pulos exigentes peçam paciência bem anos 90.",
+  "pub": "Domark",
+  "reception_en": "Received mixed-to-positive marks as a tidy 8-bit espionage shooter, praised for colorful stages and villain cameos even if it lacked the polish of Sega's top first-party platformers.",
+  "reception_pt": "Teve recepção mista para positiva como um jogo 8-bit de espionagem competente, elogiado pelos cenários e vilões clássicos, ainda que menos polido que os principais títulos da Sega.",
+  "sources": "Libretro DB · Wikipedia (James Bond 007: The Duel)",
+  "story_en": "Developed by The Kremlin and published by Domark in 1993 for Game Gear (following the 1992 Mega Drive debut), James Bond 007: The Duel sends Timothy Dalton's agent into original spy territory rather than adapting a single film. Across luxury liners, jungle missile silos, and volcano lairs, 007 must rescue every captive agent, plant time bombs, and escape before the countdown expires. Along the way, classic Bond villains including Oddjob, Jaws, May Day, and Baron Samedi step in as stage bosses.",
+  "story_pt": "Desenvolvido pelo estúdio The Kremlin e publicado pela Domark em 1993 no Game Gear (após a estreia no Mega Drive em 1992), James Bond 007: The Duel coloca o agente na pele de Timothy Dalton em uma história original sem seguir um filme específico. Por navios de luxo, selvas e bases vulcânicas, 007 precisa resgatar reféns, plantar bombas e escapar antes da explosão final. Pelo caminho, vilões icônicos como Oddjob, Jaws, May Day e Baron Samedi aparecem como chefes de fase.",
+  "trivia_en": "The Duel was the final officially licensed James Bond video game of the 16-bit/8-bit Sega era before Rare reinvented the franchise with GoldenEye 007 in 1997.",
+  "trivia_pt": "The Duel foi o último jogo licenciado de James Bond da era 8-bit e 16-bit da Sega antes de a Rare revolucionar a franquia com GoldenEye 007 em 1997.",
+  "x_to_y": [
+    {
+      "game": "RoboCop 3 (Game Gear)",
+      "reason_en": "1990s action-platformer movie-style espionage and heavy gunplay on the same handheld.",
+      "reason_pt": "Ação e plataforma dos anos 90 com clima cinematográfico e tiroteios no mesmo portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "James Bond 007: The Duel (Mega Drive)",
+      "reason_en": "The Kremlin's 16-bit original featuring sharper sprites and smoother vertical scrolling.",
+      "reason_pt": "O original de 16-bit da The Kremlin com sprites mais detalhados e rolagem de tela mais suave.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "James Bond 007 - The Duel",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

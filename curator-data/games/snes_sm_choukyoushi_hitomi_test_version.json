@@ -1,0 +1,37 @@
+{
+  "dev": "EJ Corporation",
+  "genre": "Adult",
+  "hook_en": "An early unreleased test build from EJ Corporation's unlicensed Super Famicom visual novel series.",
+  "hook_pt": "Uma versão inicial de testes da série não licenciada de visual novels da EJ Corporation para Super Famicom.",
+  "id": "snes_sm_choukyoushi_hitomi_test_version",
+  "player_en": "Only ROM preservationists inspect this brief test version, which serves to document how unlicensed Japanese Super Famicom developers prototyped disk software.",
+  "player_pt": "Apenas preservacionistas de ROMs analisam esta versão breve de testes, útil para documentar como estúdios não licenciados japoneses prototipavam software em disquete.",
+  "pub": "Seibu Kikaku",
+  "reception_en": "As an internal test build for an unlicensed adult release, this version saw no commercial review or retail distribution.",
+  "reception_pt": "Por se tratar de uma compilação interna de testes de um projeto adulto não licenciado, não teve distribuição comercial nem análises na época.",
+  "release_date": "1994",
+  "sources": "Super Famicom Unlicensed Preservation Archives",
+  "story_en": "SM Choukyoushi Hitomi - Test Version is a pre-release development sample from EJ Corporation's unlicensed Super Famicom visual novel series. Likely circulated as an early technical test or promotional preview for backup-device users in Japan, it displays rudimentary menu interactions and static 16-bit character graphics. Preservation databases maintain it alongside the finished volumes to document the series' production trail.",
+  "story_pt": "SM Choukyoushi Hitomi - Test Version é uma amostra prévia de desenvolvimento da série não licenciada de visual novels da EJ Corporation no Super Famicom. Provavelmente circulada como teste técnico inicial ou prévia para usuários de aparelhos de backup no Japão, exibe interações básicas por menu e gráficos estáticos de 16 bits. Acervos de preservação mantêm o arquivo junto aos volumes finais para registrar a evolução da série.",
+  "trivia_en": "Test and sample disks were occasionally slipped onto Japanese bulletin boards or shop counters to preview upcoming unofficial copier releases.",
+  "trivia_pt": "Disquetes de teste e demonstração às vezes circulavam em lojas especializadas ou BBS japonesas para divulgar futuros lançamentos não oficiais em copiadores.",
+  "x_to_y": [
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 1",
+      "reason_en": "The first complete volume that evolved from EJ Corporation's early Super Famicom tests.",
+      "reason_pt": "O primeiro volume completo surgido após os testes iniciais da EJ Corporation no Super Famicom.",
+      "type": "series"
+    },
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 2 - Trial Version",
+      "reason_en": "Another preserved pre-release demo from the same unlicensed Super Famicom line.",
+      "reason_pt": "Outra demonstração prévia preservada da mesma linha não licenciada de Super Famicom.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "SM Choukyoushi Hitomi - Test Version",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

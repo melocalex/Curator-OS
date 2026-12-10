@@ -1,0 +1,37 @@
+{
+  "dev": "Virgin Interactive Entertainment",
+  "genre": "Fighting",
+  "hook_en": "Relive Bruce Lee's cinematic journey through gritty martial arts duels powered by nunchaku fury and Jeet Kune Do.",
+  "hook_pt": "Reviva a jornada cinematográfica de Bruce Lee em duelos intensos de artes marciais com nunchaku e Jeet Kune Do.",
+  "id": "snes_dragon_the_bruce_lee_story",
+  "player_en": "Retro martial arts enthusiasts enjoy its rotoscoped animation and the fierce three-player multiplayer mode, despite stiff hit detection.",
+  "player_pt": "Entusiastas de artes marciais elogiam as animações fluidas e o modo frenético para até três jogadores, apesar da detecção de golpes rígida.",
+  "pub": "Acclaim",
+  "reception_en": "Reviews were mixed, praising its atmospheric visuals, dramatic soundtrack, and faithful film moments while criticizing choppy difficulty spikes and clunky controls.",
+  "reception_pt": "As análises foram mistas, elogiando o visual atmosférico, a trilha dramática e a fidelidade ao filme, mas criticando picos de dificuldade e controles travados.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Dragon: The Bruce Lee Story (video game))",
+  "story_en": "Developed by Virgin Interactive Entertainment and published on SNES by Acclaim, Dragon: The Bruce Lee Story adapts the 1993 biographical film starring Jason Scott Lee. Players guide Bruce from street brawls against sailors and dojo rivals to his internal battle with the haunting Phantom, building Chi energy to unleash his iconic nunchaku.",
+  "story_pt": "Desenvolvido pela Virgin Interactive Entertainment e publicado no SNES pela Acclaim, Dragon: The Bruce Lee Story adapta o filme biográfico de 1993 estrelado por Jason Scott Lee. Os jogadores acompanham Bruce desde brigas de rua contra marinheiros e rivais de dojô até o confronto simbólico contra o Fantasma, acumulando energia Chi para liberar seu icônico nunchaku.",
+  "trivia_en": "Unlike most 16-bit fighting games, the console versions support up to three fighters simultaneously on screen in Battle mode.",
+  "trivia_pt": "Diferente da maioria dos jogos de luta de 16 bits, as versões de console permitem até três lutadores simultâneos na tela no modo Battle.",
+  "x_to_y": [
+    {
+      "game": "Shaq Fu",
+      "reason_en": "Shares a similar mid-90s celebrity martial arts vibe and fluid sprite animation style.",
+      "reason_pt": "Compartilha o clima dos jogos de artes marciais com celebridades dos anos 90 e animações detalhadas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mortal Kombat II",
+      "reason_en": "Delivers tighter 16-bit martial arts combat with darker atmospheric arenas.",
+      "reason_pt": "Entrega combates de artes marciais mais precisos em 16 bits com arenas sombrias.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Dragon - The Bruce Lee Story",
+  "platform": "snes",
+  "players": "3",
+  "llm_model": "gemini-3-flash"
+}

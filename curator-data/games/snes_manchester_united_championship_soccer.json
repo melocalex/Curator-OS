@@ -1,0 +1,42 @@
+{
+  "dev": "Krisalis Software",
+  "genre": "Sports",
+  "hook_en": "Take Old Trafford's finest onto the pitch in this fast-moving European soccer sim with custom leagues and angled camera views.",
+  "hook_pt": "Leve o Manchester United a campo neste ágil futebol europeu com ligas personalizadas e câmera inclinada no gramado.",
+  "id": "snes_manchester_united_championship_soccer",
+  "player_en": "European football fans remember its smooth passing speed and team customization fondly, though International Superstar Soccer soon overshadowed it.",
+  "player_pt": "Fãs de futebol europeu lembram com carinho dos passes rápidos e da edição de times, embora International Superstar Soccer tenha ofuscado o concorrente pouco depois.",
+  "pub": "Krisalis Software",
+  "reception_en": "Reviewed favorably in European magazines for crisp scrolling, responsive ball control, and tactical squad editing.",
+  "reception_pt": "Teve boas notas nas revistas europeias pela rolagem de tela fluida, bom controle da bola e opções táticas de escalação.",
+  "sources": "Libretro DB · Wikipedia (Manchester United Championship Soccer) · Wikipedia PT",
+  "story_en": "Developed by British studio Krisalis Software and published by Ocean in 1995 across Europe, Manchester United Championship Soccer delivers brisk 16-bit arcade-sim football. Beyond guiding the Red Devils through leagues and European cups, players can edit club names, kit colors, and tactical formations. Its tilted overhead perspective gives a wide view of pitch runs and through-balls.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Krisalis Software e publicado pela Ocean na Europa em 1995, Manchester United Championship Soccer entrega futebol ágil em 16 bits. Além de guiar os Red Devils por ligas e copas europeias, o jogador pode editar nomes de clubes, uniformes e formações táticas. A câmera aérea levemente inclinada favorece a visão ampla dos passes em profundidade.",
+  "trivia_en": "In Germany, the same cartridge was rebranded as Lothar Matthäus Super Soccer, swapping the club license for the German national captain.",
+  "trivia_pt": "Na Alemanha, o mesmo jogo foi lançado com o nome Lothar Matthäus Super Soccer, trocando a marca do clube inglês pelo nome do famoso capitão alemão.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's undisputed SNES football champion with unmatched animation and commentary.",
+      "reason_pt": "O campeão absoluto do futebol no SNES pela Konami, com animações e narração imbatíveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sensible Soccer",
+      "reason_en": "Shares brisk British football sensibility and rapid one-touch passing action.",
+      "reason_pt": "Compartilha a escola britânica de futebol veloz e passes de primeira em ritmo frenético.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "FIFA International Soccer",
+      "reason_en": "Brings EA's isometric 16-bit pitch view and tournament atmosphere to the SNES.",
+      "reason_pt": "Traz a câmera isométrica da EA e clima de torneio internacional ao Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Manchester United Championship Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

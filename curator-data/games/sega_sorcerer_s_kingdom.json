@@ -1,0 +1,36 @@
+{
+  "dev": "Technical Wave",
+  "genre": "Tactical RPG",
+  "hook_en": "Command a mercenary band where characters grow stronger simply by swinging swords and taking hits in this unconventional 1992 tactical RPG.",
+  "hook_pt": "Comande um grupo de mercenários que evolui cada atributo conforme usa armas e magias em combate neste RPG tático fora do padrão.",
+  "id": "sega_sorcerer_s_kingdom",
+  "player_en": "RPG explorers appreciate its quirky skill-by-use progression system and sprawling, non-linear treasure hunts, even if battle pace feels leisurely.",
+  "player_pt": "Exploradores de RPG apreciam o sistema peculiar de evolução pelo uso de habilidades e a caça aos tesouros menos linear, mesmo com batalhas mais cadenciadas.",
+  "pub": "Treco",
+  "reception_en": "Met with modest reception in 1993: fans of deep numbers liked its custom progression and exploration, while critics found its graphics plain and combat slow compared to Shining Force.",
+  "reception_pt": "Teve recepção modesta em 1993: fãs de sistemas numéricos gostaram da evolução personalizada e da exploração, mas críticos acharam os visuais simples e o ritmo lento frente a Shining Force.",
+  "sources": "Libretro DB · Wikipedia (Sorcerer's Kingdom)",
+  "story_en": "Developed by Technical Wave for the Mega Drive in 1992 and localized in North America by Treco in 1993, Sorcerer's Kingdom puts players in charge of young adventurer Aldin seeking fame across the Kingdom of Palisia. Rather than standard experience levels, each character's strength, intelligence, or stamina rises dynamically based on the exact actions they perform in turn-based tactical battles. Exploring towns, hiring mercenaries, and tackling missions in flexible order give it a distinct tabletop-inspired flavor.",
+  "story_pt": "Desenvolvido pela Technical Wave para o Mega Drive em 1992 e localizado na América do Norte pela Treco em 1993, Sorcerer's Kingdom coloca o jogador no papel do jovem Aldin em busca de glória pelo reino de Palisia. Em vez de ganhar níveis tradicionais, cada atributo do personagem sobe dinamicamente de acordo com as ações que ele pratica nas batalhas táticas por turnos. Cidades, contratação de mercenários e liberdade parcial nas missões dão um charme distinto de RPG clássico.",
+  "trivia_en": "Sorcerer's Kingdom used a \"grow-by-doing\" progression system similar to Final Fantasy II years before it became popular in Western console RPGs.",
+  "trivia_pt": "Sorcerer's Kingdom apostou em um sistema de evolução \"praticando em batalha\" semelhante ao de Final Fantasy II antes de isso se popularizar nos RPGs ocidentais de console.",
+  "x_to_y": [
+    {
+      "game": "Shining Force",
+      "reason_en": "Delivers snappier, vividly animated tactical grid RPG warfare on the same console.",
+      "reason_pt": "Entrega batalhas táticas em grade mais ágeis e vibrantes no mesmo console.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Warsong",
+      "reason_en": "Another classic early-1990s Mega Drive turn-based strategy RPG.",
+      "reason_pt": "Outro clássico RPG de estratégia por turnos do início dos anos 1990 no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Sorcerer's Kingdom",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

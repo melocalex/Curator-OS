@@ -1,0 +1,37 @@
+{
+  "dev": "Taito",
+  "genre": "Puzzle",
+  "hook_en": "Aim and pop chains of colored bubbles in this supercharged, special-block twist on Taito's arcade classic.",
+  "hook_pt": "Mire e estoure sequências de bolhas coloridas nesta versão turbinada com blocos especiais do clássico da Taito.",
+  "id": "gba_super_bust_a_move",
+  "player_en": "Puzzle fans love the crisp aiming line, brisk chaining, and quirky playable characters, making it a go-to GBA pocket classic.",
+  "player_pt": "Fãs de puzzle adoram a precisão da mira, os combos rápidos e os personagens excêntricos, tornando-o um favorito de bolso no GBA.",
+  "pub": "Ubisoft",
+  "reception_en": "Received positive marks across the board in 2001 as an addictive, endlessly replayable portable entry in Taito's bubble-popping series.",
+  "reception_pt": "Recebeu elogios consistentes em 2001 como uma edição portátil viciante e com ótimo fator replay da clássica série da Taito.",
+  "release_date": "2001-05-29",
+  "sources": "Libretro DB · Wikipedia (Super Puzzle Bobble)",
+  "story_en": "Developed by Taito and published for the Game Boy Advance by Ubisoft in 2001, Super Bust-A-Move (known as Super Puzzle Bobble in Japan) brings the arcade bubble-shooter to Nintendo's handheld with fresh twists. Building on the PlayStation 2 edition, it introduces tiny, normal, and giant bubbles, pulley blocks, and star-burst chain triggers alongside a whimsical cast of racers and creatures. Whether clearing solo puzzle boards or battling the CPU, it nails quick-fire arcade puzzle magic.",
+  "story_pt": "Desenvolvido pela Taito e publicado no Game Boy Advance pela Ubisoft em 2001, Super Bust-A-Move (Super Puzzle Bobble no Japão) levou o clássico arcade de estourar bolhas ao portátil com novas mecânicas. Baseado na edição de PlayStation 2, introduz bolhas minúsculas e gigantes, roldanas e blocos estrela que criam reações em cadeia, além de um elenco carismático. Seja nos tabuleiros solo ou contra a CPU, entrega diversão instantânea de fliperama.",
+  "trivia_en": "Super Bust-A-Move arrived right in the Game Boy Advance's North American launch window, giving early adopters an instant arcade puzzle addiction alongside Mario and F-Zero.",
+  "trivia_pt": "Super Bust-A-Move chegou logo na janela de lançamento do Game Boy Advance na América do Norte, oferecendo um puzzle viciante de arcade desde os primeiros dias do portátil.",
+  "x_to_y": [
+    {
+      "game": "Bust-A-Move 2: Arcade Edition",
+      "reason_en": "The quintessential 1990s Puzzle Bobble arcade formula that started the obsession.",
+      "reason_pt": "A fórmula essencial dos anos 90 de Puzzle Bobble que conquistou os fliperamas.",
+      "type": "series"
+    },
+    {
+      "game": "Puyo Pop",
+      "reason_en": "Another vibrant, character-driven GBA color-matching puzzle favorite.",
+      "reason_pt": "Outro grande clássico colorido de combinar peças cheio de carisma no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Super Bust-A-Move",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

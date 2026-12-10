@@ -1,0 +1,36 @@
+{
+  "dev": "Art Co., Ltd",
+  "genre": "Music / Dancing",
+  "hook_en": "Hit the beat to five Britney Spears pop anthems and win a spot as her backup dancer on the big tour!",
+  "hook_pt": "Acerte o ritmo de cinco hits de Britney Spears e conquiste uma vaga de dançarino na turnê oficial!",
+  "id": "gba_britney_s_dance_beat",
+  "player_en": "Rhythm game collectors appreciate its surprisingly crisp digitized vocals on GBA and pure early-2000s pop nostalgia.",
+  "player_pt": "Colecionadores de jogos musicais se surpreendem com os vocais digitalizados nítidos no GBA e adoram a nostalgia pop dos anos 2000.",
+  "pub": "THQ",
+  "reception_en": "A surprisingly solid licensed rhythm game for its era, noted for accessible button timing despite its short five-song tracklist.",
+  "reception_pt": "Um jogo rítmico licenciado surpreendentemente competente para a época, com jogabilidade acessível apesar da lista curta de cinco faixas.",
+  "sources": "Libretro DB · Wikipedia (Britney's Dance Beat)",
+  "story_en": "Published by THQ in 2002 alongside its PlayStation 2 counterpart, the GBA edition of Britney's Dance Beat casts players as hopeful dancers auditioning for Britney Spears' tour. Timed D-pad and button presses sync to compressed instrumental and vocal renditions of five hits, including \"...Baby One More Time\" and \"Oops!... I Did It Again.\"",
+  "story_pt": "Publicado pela THQ em 2002 junto à versão de PS2, o título de GBA coloca o jogador na pele de um dançarino tentando entrar na turnê de Britney Spears. Comandos cronometrados acompanham versões portáteis de cinco sucessos, incluindo \"...Baby One More Time\" e \"Oops!... I Did It Again\".",
+  "trivia_en": "All five songs on the GBA cartridge feature real compressed vocal snippets—an impressive audio feat for an early 2002 handheld cart.",
+  "trivia_pt": "Todas as cinco faixas no cartucho de GBA trazem trechos cantados digitalizados, um feito técnico notável para o áudio do portátil em 2002.",
+  "x_to_y": [
+    {
+      "game": "Rhythm Heaven",
+      "reason_en": "Takes handheld rhythm timing to legendary heights on the same Nintendo hardware.",
+      "reason_pt": "Eleva o gênero rítmico portátil a um nível lendário no mesmo hardware da Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Channel 5: Ulala's Cosmic Attack",
+      "reason_en": "Another groovy early-2000s dance rhythm outing brought to the Game Boy Advance.",
+      "reason_pt": "Outro jogo rítmico dançante estiloso do início dos anos 2000 adaptado para o GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Britney's Dance Beat",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

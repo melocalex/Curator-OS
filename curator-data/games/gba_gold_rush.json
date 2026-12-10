@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Dig deep, dodge subterranean hazards, and haul out sparkling treasure in a classic gold-mining scramble.",
+  "hook_pt": "Cave fundo, desvie de perigos subterrâneos e recolha tesouros reluzentes em uma corrida clássica pelo ouro.",
+  "id": "gba_gold_rush",
+  "player_en": "Arcade fans appreciate the greedy risk-reward loop of grabbing one more nugget before time or hazards catch up.",
+  "player_pt": "Fãs de arcade curtem o ciclo de risco e recompensa de tentar pegar só mais uma pepita antes que o tempo acabe ou o perigo alcance.",
+  "pub": "Unknown",
+  "reception_en": "No formal reviews are documented for this unverified GBA catalog listing, which sits among classic arcade-inspired diversions.",
+  "reception_pt": "Não há análises formais documentadas para esta ficha não verificada do GBA, situada entre passatempos inspirados nos arcades clássicos.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Gold Rush taps into the venerable arcade treasure-hunting formula, challenging players to tunnel or hook gold nuggets while avoiding falling rocks and pesky subterranean foes. Every stage balances greed against clean escape routes. Official studio, publisher, and release details are not recorded in the catalog.",
+  "story_pt": "Gold Rush explora a clássica fórmula arcade de caça ao tesouro, desafiando o jogador a escavar ou fisgar pepitas de ouro evitando pedras e inimigos subterrâneos. Cada fase equilibra a ambição pelo lucro com rotas seguras de fuga. Detalhes oficiais de estúdio, publicadora e lançamento não constam no catálogo.",
+  "trivia_en": "Gold-mining arcade loops trace all the way back to 1980s classics like Lode Runner and Dig Dug, remaining perennial handheld favorites.",
+  "trivia_pt": "Jogos arcade de mineração de ouro vêm desde clássicos dos anos 1980 como Lode Runner e Dig Dug, mantendo-se populares nos portáteis.",
+  "x_to_y": [
+    {
+      "game": "Lode Runner",
+      "reason_en": "For the timeless gold-collecting puzzle-action blueprint.",
+      "reason_pt": "Pela matriz atemporal de ação e quebra-cabeça de coleta de ouro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mr. Driller 2",
+      "reason_en": "For fast, colorful subterranean digging thrills on the Game Boy Advance.",
+      "reason_pt": "Pela emoção colorida e veloz de escavação subterrânea no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Gold Rush",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

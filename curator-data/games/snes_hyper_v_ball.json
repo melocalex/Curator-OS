@@ -1,0 +1,37 @@
+{
+  "dev": "McO'River (JP) / Ubisoft (Port)",
+  "genre": "Sports",
+  "hook_en": "Take to the net in a futuristic, high-flying arcade volleyball showdown complete with cybernetic athletes and power spikes.",
+  "hook_pt": "Entre em quadra para um vôlei arcade futurista cheio de cortadas poderosas e atletas cibernéticos.",
+  "id": "snes_hyper_v_ball",
+  "player_en": "Retro players admire its quirky dual-mode concept—letting you swap between classic human teams and power-up-slinging robots—alongside brisk two-player action.",
+  "player_pt": "Jogadores retrô curtem a proposta curiosa de alternar entre seleções humanas e robôs cheios de poderes especiais em partidas ágeis para dois.",
+  "pub": "Ubisoft (US/EU) / Video System (JP)",
+  "reception_en": "Critics gave Hyper V-Ball modest reviews, applauding its imaginative robot mode and Mode 7-style court perspective while noting limited long-term variety.",
+  "reception_pt": "A crítica deu avaliações medianas a Hyper V-Ball, elogiando o modo criativo de robôs e a perspectiva dinâmica da quadra, mas notando pouca variedade a longo prazo.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Originally released in Japan by Video System in 1992 as Super Volley II and brought West by Ubisoft in 1993 as Hyper V-Ball, this SNES title gives arcade volleyball a sci-fi twist. Alongside standard men's and women's international teams, players can jump into \"Hyper Mode,\" pitting mechanized androids against each other with super-charged serves and screen-shaking spikes. Its fast-paced, pick-up-and-play matches made it a fun novelty in the SNES sports library.",
+  "story_pt": "Lançado no Japão pela Video System em 1992 como Super Volley II e trazido ao Ocidente pela Ubisoft em 1993 como Hyper V-Ball, o jogo dá um toque de ficção científica ao vôlei arcade. Além de seleções masculinas e femininas tradicionais, traz o \"Hyper Mode\", colocando androides em quadra com saques especiais e cortadas explosivas. As partidas rápidas fizeram dele uma curiosidade divertida no catálogo esportivo do SNES.",
+  "trivia_en": "In Hyper Mode, the court transforms into a futuristic arena where robotic players unleash special power shots reminiscent of sci-fi anime.",
+  "trivia_pt": "No Hyper Mode, a quadra vira uma arena futurista onde robôs disparam golpes especiais com visual digno de anime de ficção científica.",
+  "x_to_y": [
+    {
+      "game": "Super Spike V'Ball",
+      "reason_en": "A classic Nintendo volleyball favorite with crisp two-player arcade energy.",
+      "reason_pt": "Um clássico querido do vôlei da Nintendo com energia arcade afiada para dois jogadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Bowling",
+      "reason_en": "Brings a similarly quirky, Japanese-developed 16-bit arcade sports twist to the SNES.",
+      "reason_pt": "Traz outra abordagem arcade japonesa bem-humorada de esporte para o Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Hyper V-Ball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

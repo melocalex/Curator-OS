@@ -1,0 +1,36 @@
+{
+  "dev": "H2O Entertainment",
+  "genre": "Platform",
+  "hook_en": "Grab your Stone Age club and rescue Barney across Bedrock in the Flintstones' charming early GBA platformer.",
+  "hook_pt": "Empunhe o tacape da Idade da Pedra e resgate Barney por Bedrock nesta simpática aventura de plataforma do início do GBA.",
+  "id": "gba_the_flintstones",
+  "player_en": "Retro platforming fans note it shares the exact cartridge data of Big Trouble in Bedrock, offering classic Bedrock nostalgia on the go.",
+  "player_pt": "Fãs de plataforma retrô observam tratar-se do mesmo cartucho de Big Trouble in Bedrock, entregando nostalgia clássica de Bedrock no bolso.",
+  "pub": "Conspiracy Entertainment",
+  "reception_en": "As the base catalog entry for Big Trouble in Bedrock, it drew middling launch reviews for simple jumping mechanics despite bright Hanna-Barbera charm.",
+  "reception_pt": "Como entrada base de Big Trouble in Bedrock, teve recepção mediana no lançamento pelos saltos simples, apesar do carisma visual de Hanna-Barbera.",
+  "sources": "Catalog variant of The Flintstones: Big Trouble in Bedrock",
+  "story_en": "This shortened catalog title corresponds to The Flintstones: Big Trouble in Bedrock, the sole Flintstones game developed for the Game Boy Advance. Crafted by H2O Entertainment and published by Conspiracy Entertainment in 2001, it sends Fred Flintstone hopping through twelve Stone Age platforming stages to save Barney Rubble from Dr. Sinister.",
+  "story_pt": "Este título abreviado de catálogo corresponde a The Flintstones: Big Trouble in Bedrock, o único jogo dos Flintstones feito para o Game Boy Advance. Criado pela H2O Entertainment e publicado pela Conspiracy Entertainment em 2001, coloca Fred Flintstone em doze fases pré-históricas de plataforma para salvar Barney Rubble do Dr. Sinister.",
+  "trivia_en": "No other Flintstones cartridge was released on the Game Boy Advance, making every catalog listing under the franchise point back to H2O's 2001 platformer.",
+  "trivia_pt": "Nenhum outro cartucho dos Flintstones foi lançado para Game Boy Advance, fazendo qualquer listagem da franquia remeter ao jogo de plataforma de 2001 da H2O.",
+  "x_to_y": [
+    {
+      "game": "The Flintstones: Big Trouble in Bedrock",
+      "reason_en": "The full official release title matching this catalog entry.",
+      "reason_pt": "O título oficial completo de lançamento correspondente a esta listagem.",
+      "type": "series"
+    },
+    {
+      "game": "Yoshi's Island: Super Mario Advance 3",
+      "reason_en": "If you want vibrant, expressive 2D platforming on the GBA with playful prehistoric charm.",
+      "reason_pt": "Para quem busca plataforma 2D vibrante e expressiva no GBA com charme pré-histórico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "The Flintstones",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

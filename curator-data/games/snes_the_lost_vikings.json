@@ -1,0 +1,42 @@
+{
+  "dev": "Silicon & Synapse",
+  "genre": "Puzzle-Platformer",
+  "hook_en": "Swap between three quirky Vikings—sword, shield, and sprint—to outsmart aliens and puzzle your way back to Valhalla's shores.",
+  "hook_pt": "Alterne entre três vikings bem-humorados — espada, escudo e corrida — para enganar alienígenas e encontrar o caminho de volta para casa.",
+  "id": "snes_the_lost_vikings",
+  "player_en": "Retro fans adore the witty banter between Erik, Baleog, and Olaf, praising its clever co-op puzzles before Blizzard became a PC giant.",
+  "player_pt": "Jogadores retrô adoram os diálogos sarcásticos entre Erik, Baleog e Olaf e elogiam o brilhantismo dos enigmas antes de a Blizzard virar gigante do PC.",
+  "pub": "Interplay Productions",
+  "reception_en": "Critics praised its inventive three-character puzzle design, charming humor, and brisk pace, earning enduring acclaim as a 16-bit classic.",
+  "reception_pt": "A crítica elogiou o design inventivo de alternância entre três personagens, o humor afiado e o ritmo envolvente, consagrando-o como clássico dos 16 bits.",
+  "sources": "Wikipedia (The Lost Vikings) · Wikipedia PT",
+  "story_en": "Developed by Silicon & Synapse—soon to be renamed Blizzard Entertainment—and published by Interplay in 1993, The Lost Vikings strands three Norse warriors aboard an alien spaceship. Players switch between speedy jumper Erik, sword-and-bow fighter Baleog, and shield-bearing glider Olaf to solve environmental puzzles across prehistoric, Egyptian, and sci-fi worlds. One or two players must keep all three alive to reach each stage's exit.",
+  "story_pt": "Desenvolvido pela Silicon & Synapse — que logo adotaria o nome Blizzard Entertainment — e publicado pela Interplay em 1993, The Lost Vikings coloca três guerreiros nórdicos abduzidos em uma nave alienígena. O jogador alterna entre Erik (veloz e saltador), Baleog (espada e arco) e Olaf (escudo protetor e planador) para resolver enigmas por eras pré-históricas, egípcias e futuristas. Todos os três precisam sobreviver juntos até a saída.",
+  "trivia_en": "Before Warcraft and Diablo, Blizzard (then Silicon & Synapse) made its name on consoles with The Lost Vikings and Rock n' Roll Racing—both published by Interplay.",
+  "trivia_pt": "Antes de Warcraft e Diablo, a Blizzard (então Silicon & Synapse) construiu sua fama nos consoles com The Lost Vikings e Rock n' Roll Racing, ambos publicados pela Interplay.",
+  "x_to_y": [
+    {
+      "game": "The Lost Vikings II - Norse by Norsewest",
+      "reason_en": "Adds two brand-new playable allies—a wolf and a dragon—plus upgraded puzzle powers.",
+      "reason_pt": "Adiciona dois novos aliados jogáveis — um lobo e um dragão — e poderes inéditos para os enigmas.",
+      "type": "series"
+    },
+    {
+      "game": "Lemmings",
+      "reason_en": "Shares the brainy 16-bit job-assignment puzzle tradition of guiding characters past hazards.",
+      "reason_pt": "Compartilha a tradição inteligente dos 16 bits de combinar habilidades para superar armadilhas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Blackthorne",
+      "reason_en": "Another dark, atmospheric Blizzard/Interplay SNES action-platformer with methodical pacing.",
+      "reason_pt": "Outro jogo de ação e plataforma marcante da Blizzard/Interplay no SNES com ritmo metódico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Lost Vikings",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

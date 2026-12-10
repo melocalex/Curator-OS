@@ -1,0 +1,37 @@
+{
+  "dev": "Microsoft",
+  "genre": "Homebrew / Port",
+  "hook_en": "Dial in angle and velocity to lob explosive bananas across skyscrapers in Microsoft's iconic MS-DOS 5 artillery classic.",
+  "hook_pt": "Calibre ângulo e força para arremessar bananas explosivas entre arranha-céus no icônico clássico de artilharia do MS-DOS 5.",
+  "id": "ports_gorillas",
+  "player_en": "Nostalgic PC veterans fondly remember two-player hotseat duels, wind-reading mind games, and peeking directly at the QBasic source code.",
+  "player_pt": "Veteranos nostálgicos de PC lembram com carinho dos duelos para dois no mesmo teclado, da leitura do vento e de fuçar diretamente no código-fonte em QBasic.",
+  "pub": "Microsoft",
+  "reception_en": "Remembered as a beloved gateway into PC gaming and programming for an entire 1990s generation, inspiring countless clones and ports including Worms-style artillery hits.",
+  "reception_pt": "Lembrado como porta de entrada afetiva aos jogos de PC e à programação para toda uma geração dos anos 1990, inspirando inúmeros clones e portes de artilharia.",
+  "release_date": "1991",
+  "sources": "Wikipedia (Gorillas (video game))",
+  "story_en": "Bundled with MS-DOS 5.0 in 1991 as GORILLA.BAS (copyrighted 1990), Gorillas was written by Microsoft to showcase the brand-new QBasic programming environment. Two towering gorillas perch atop procedurally generated city skylines and take turns hurling explosive bananas by entering launch angle and speed while compensating for gravity and wind.",
+  "story_pt": "Distribuído com o MS-DOS 5.0 em 1991 como GORILLA.BAS (com copyright de 1990), Gorillas foi criado pela Microsoft para demonstrar o novo ambiente QBasic. Dois gorilas gigantes empoleirados em prédios gerados proceduralmente se revezam lançando bananas explosivas ao digitar ângulo e velocidade, compensando gravidade e vento.",
+  "trivia_en": "Because it shipped as readable source code, countless budding programmers learned coding by editing GORILLA.BAS to change gravity or give bananas giant blast radii!",
+  "trivia_pt": "Por ser entregue como código-fonte legível, incontáveis programadores iniciantes aprenderam a programar editando o GORILLA.BAS para mudar a gravidade ou turbinar as explosões das bananas!",
+  "x_to_y": [
+    {
+      "game": "2048",
+      "reason_en": "Another clean, accessible classic born as open code that spread to every platform imaginable.",
+      "reason_pt": "Outro clássico limpo e acessível nascido com código aberto que se espalhou por todas as plataformas imagináveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "MinesPerfect",
+      "reason_en": "Fellow early-90s PC desk-break staple reborn in open-source ports.",
+      "reason_pt": "Outro clássico das pausas no PC dos anos 90 recriado em portes de código aberto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Gorillas",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

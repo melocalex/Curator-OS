@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "An obscure, literally translated GBA catalog entry evoking a 24-hour haunted-house survival mystery.",
+  "hook_pt": "Um registro obscuro de catálogo do GBA com tradução literal que remete a um mistério de 24 horas em casa mal-assombrada.",
+  "id": "gba_24_hours_of_ghost_house",
+  "player_en": "Archivists and translation researchers spot titles like this in multi-region ROM lists where East Asian horror or mystery names were rendered word-for-word.",
+  "player_pt": "Arquivistas e pesquisadores de traduções identificam títulos assim em listas multi-região onde nomes asiáticos de terror ou mistério foram traduzidos palavra por palavra.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reviews exist under this unofficial translated title; historical documentation for this catalog slot remains incomplete.",
+  "reception_pt": "Não há análises críticas verificadas sob este título traduzido informalmente; a documentação histórica deste registro segue incompleta.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "Cataloged under the literal phrase \"24 hours of ghost house\" without confirmed developer, publisher, or release year records, this entry reflects an unstandardized Game Boy Advance listing. In retro preservation databases, phrasing of this style almost always stems from direct Chinese-to-English translations of Asian market releases or compilation entries. Until matched to a verified commercial ROM ID, its exact development lineage remains undocumented.",
+  "story_pt": "Catalogado sob a expressão literal \"24 hours of ghost house\", sem registros confirmados de desenvolvedora, publicadora ou ano de lançamento, este item representa uma listagem não padronizada de Game Boy Advance. Em bancos de preservação retrô, construções desse tipo costumam surgir de traduções diretas do chinês para o inglês em catálogos asiáticos. Sem vinculação confirmada a um código comercial oficial, sua origem exata permanece sem documentação.",
+  "trivia_en": "Literal machine translations of Japanese or Chinese titles often turn idioms about haunted mansions into phrases like \"ghost house\" across legacy ROM databases.",
+  "trivia_pt": "Traduções literais de títulos japoneses ou chineses frequentemente transformam expressões sobre mansões assombradas em termos como \"ghost house\" em catálogos antigos.",
+  "x_to_y": [
+    {
+      "game": "Luigi's Mansion (GC)",
+      "reason_en": "Iconic Nintendo haunted-house exploration if you enjoy spooky mansion mysteries.",
+      "reason_pt": "Clássico de exploração em mansão mal-assombrada para quem curte o tema.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Scooby-Doo! Mystery Mayhem (GBA)",
+      "reason_en": "Playful GBA haunted-house adventure with light puzzles and spooky atmosphere.",
+      "reason_pt": "Aventura leve em cenários assombrados no GBA com enigmas acessíveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "24 hours of ghost house",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

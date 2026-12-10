@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Misc",
+  "hook_en": "Step into an enigmatic GBA catalog entry whose translated title hints at an obscure Japanese or regional release.",
+  "hook_pt": "Explore um enigmático registro de catálogo do GBA cujo nome traduzido aponta para um título obscuro regional.",
+  "id": "gba_member_vip",
+  "player_en": "Preservationists mainly encounter this name while cataloging unverified multi-language ROM dumps and compilation discs.",
+  "player_pt": "Preservacionistas encontram esse nome principalmente ao catalogar compilações antigas de ROMs e arquivos sem identificação padronizada.",
+  "pub": "Unknown",
+  "reception_en": "No critical reception or commercial history is recorded under this unverified catalog title.",
+  "reception_pt": "Não há recepção crítica nem histórico comercial registrado sob este título de catálogo não verificado.",
+  "sources": "Curator OS Catalog (unverified translated title entry)",
+  "story_en": "Listed in retro databases as \"Member VIP,\" this entry appears to be a rough translation of a Japanese or Chinese localized title rather than an official Western Game Boy Advance release. Early 2000s handheld archives frequently inherited literal or abbreviated string translations from regional distribution lists. Without confirmed developer or publisher attribution, it remains an unidentified curiosity within the catalog.",
+  "story_pt": "Listado em bancos de dados retrô como \"Member VIP\", este registro parece ser uma tradução literal de um título japonês ou chinês localizado, e não um lançamento ocidental oficial de Game Boy Advance. Arquivos portáteis do início dos anos 2000 herdaram com frequência traduções abreviadas de listas regionais de distribuição. Sem atribuição confirmada de estúdio ou publicadora, segue como uma curiosidade não identificada do acervo.",
+  "trivia_en": "Many mysterious two-word GBA catalog names trace back to partial machine translations of Japanese lifestyle, card, or quiz software.",
+  "trivia_pt": "Muitos nomes misteriosos de duas palavras em catálogos de GBA têm origem em traduções automáticas parciais de softwares japoneses de cartas, quiz ou estilo de vida.",
+  "x_to_y": [
+    {
+      "game": "Made in Wario (WarioWare, Inc.)",
+      "reason_en": "An official GBA quirk-fest packed with eccentric Japanese microgames if you enjoy offbeat handheld curiosities.",
+      "reason_pt": "Um festival oficial de excentricidades japonesas em microgames no GBA para quem gosta de curiosidades fora do padrão.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rhythm Tengoku",
+      "reason_en": "Showcases the distinctive Japanese GBA oddball charm that inspired many untranslated regional releases.",
+      "reason_pt": "Mostra o charme excêntrico japonês do GBA presente em vários lançamentos regionais curiosos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Member VIP",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

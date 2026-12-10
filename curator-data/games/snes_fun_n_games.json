@@ -1,0 +1,37 @@
+{
+  "dev": "Leland Interactive Media",
+  "genre": "Casual / Compilation",
+  "hook_en": "Paint pictures, compose tunes, solve puzzles, and zap bugs in this kid-friendly SNES creative playground.",
+  "hook_pt": "Pinte desenhos, componha músicas, monte quebra-cabeças e encare minijogos nesta caixa de brinquedos criativa para o SNES.",
+  "id": "snes_fun_n_games",
+  "player_en": "Nostalgic players fondly recall its SNES Mouse support, silly soundboard effects, and late-night paint-studio doodles.",
+  "player_pt": "Jogadores nostálgicos lembram com carinho do suporte ao SNES Mouse, dos efeitos sonoros engraçados e das tardes desenhando no estúdio de pintura.",
+  "pub": "Tradewest",
+  "reception_en": "Contemporary reviewers viewed it as a charming activity toybox for younger players, though thin as a standalone video game compared to Mario Paint.",
+  "reception_pt": "Críticos da época o viram como uma simpática caixa de atividades para o público infantil, embora modesta como jogo tradicional em comparação a Mario Paint.",
+  "release_date": "1994-08",
+  "sources": "Libretro DB · Wikipedia (Fun 'n Games)",
+  "story_en": "Developed by Leland Interactive Media and published by Tradewest on SNES in 1994 following its 1993 Genesis debut, Fun 'n Games bundles drawing, music composition, jigsaw puzzles, and arcade mini-games onto one cartridge. Full SNES Mouse compatibility turns the console into a simplified art-and-music studio alongside bite-sized diversions like Space Shoot and Mouse Maze.",
+  "story_pt": "Desenvolvido pela Leland Interactive Media e publicado pela Tradewest no SNES em 1994 após estrear no Mega Drive em 1993, Fun 'n Games reúne pintura, composição musical, quebra-cabeças e minijogos em um só cartucho. A compatibilidade com o SNES Mouse transforma o console em um pequeno estúdio criativo ao lado de passatempos como Space Shoot e Mouse Maze.",
+  "trivia_en": "Williams Entertainment later overhauled and re-released the compilation for the 3DO and MS-DOS in 1995.",
+  "trivia_pt": "A Williams Entertainment reformulou e relançou a coletânea para 3DO e MS-DOS em 1995.",
+  "x_to_y": [
+    {
+      "game": "Mario Paint",
+      "reason_en": "Nintendo's far deeper SNES Mouse creative studio with iconic music, animation, and Gnat Attack.",
+      "reason_pt": "O estúdio criativo muito mais completo da Nintendo para o SNES Mouse, com música, animação e Gnat Attack.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Acme Animation Factory",
+      "reason_en": "Another SNES Mouse-friendly studio letting kids build cartoon scenes with Looney Tunes characters.",
+      "reason_pt": "Outro estúdio compatível com o SNES Mouse para criar cenas animadas com a turma dos Looney Tunes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Fun 'n Games",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

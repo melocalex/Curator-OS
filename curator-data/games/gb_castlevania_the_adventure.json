@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Action",
+  "hook_en": "Whip your way through Dracula's castle as Christopher Belmont in Castlevania's moody handheld debut.",
+  "hook_pt": "Avance a golpes de chicote pelo castelo de Drácula como Christopher Belmont na sombria estreia portátil da série.",
+  "id": "gb_castlevania_the_adventure",
+  "player_en": "Veterans remember its notoriously sluggish walk speed and brutal pitfall jumps, yet still love its soaring Game Boy soundtrack.",
+  "player_pt": "Veteranos lembram da caminhada bem lenta e dos pulos cruéis sobre abismos, mas continuam apaixonados por sua trilha sonora marcante no Game Boy.",
+  "pub": "Konami",
+  "reception_en": "Praised at launch for atmospheric gothic visuals and unforgettable music, though later retrospectives often critique its stiff controls and unforgiving difficulty.",
+  "reception_pt": "Elogiado no lançamento pelo clima gótico e música inesquecível, embora análises posteriores critiquem os controles travados e a dificuldade implacável.",
+  "sources": "Libretro DB · Wikipedia (Castlevania: The Adventure) · Wikipedia PT",
+  "story_en": "Released in late 1989 in Japan and North America (and 1990 in Europe), Castlevania: The Adventure marked Konami's first portable entry in its gothic action franchise. Set a century before Simon Belmont's era, players control ancestor Christopher Belmont across four punishing stages filled with rolling eyeballs, spike ceilings, and collapsing ropes. Taking damage downgrades Christopher's fireball-shooting whip, making careful survival essential—a formula later reimagined in 2009's WiiWare remake Castlevania: The Adventure ReBirth.",
+  "story_pt": "Lançado no fim de 1989 no Japão e América do Norte (e em 1990 na Europa), Castlevania: The Adventure marcou a estreia portátil da franquia gótica da Konami. Ambientado um século antes da era de Simon Belmont, coloca o ancestral Christopher Belmont em quatro fases punitivas cheias de tetos de espinhos e cordas que desabam. Levar dano enfraquece o chicote com bolas de fogo, exigindo precisão constante — fórmula recriada em 2009 em Castlevania: The Adventure ReBirth.",
+  "trivia_en": "Sub-weapons like holy water and crosses were omitted completely; instead, fully upgrading Christopher's whip lets him fire straight fireball projectiles.",
+  "trivia_pt": "As armas secundárias clássicas, como água benta e cruzes, ficaram de fora; em vez disso, melhorar o chicote ao máximo permite disparar bolas de fogo em linha reta.",
+  "x_to_y": [
+    {
+      "game": "Castlevania II: Belmont's Revenge",
+      "reason_en": "Dramatically improves the movement, level design, and sub-weapons in a direct Game Boy sequel.",
+      "reason_pt": "Melhora drasticamente a movimentação, o desenho das fases e traz de volta as armas secundárias na sequência direta.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania: The Adventure ReBirth",
+      "reason_en": "M2's 2009 WiiWare reimagining that modernizes Christopher's quest with crisp 16-bit-style action.",
+      "reason_pt": "A releitura de 2009 feita pela M2 que moderniza a jornada de Christopher com ação ágil em estilo 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Gargoyle's Quest",
+      "reason_en": "Capcom's atmospheric early Game Boy gothic action-platformer with tighter mobility and RPG towns.",
+      "reason_pt": "O atmosférico jogo de ação gótica da Capcom no Game Boy, com mobilidade mais ágil e exploração.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Castlevania - The Adventure",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

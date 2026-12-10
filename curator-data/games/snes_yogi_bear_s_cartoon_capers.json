@@ -1,0 +1,36 @@
+{
+  "dev": "Blue Turtle",
+  "genre": "Platform",
+  "hook_en": "Bounce past bulldozers and snag picnic baskets across Jellystone in this PAL Hanna-Barbera platformer.",
+  "hook_pt": "Desvie de tratores e recolha cestas de piquenique por Jellystone nesta edição europeia do Zé Colmeia.",
+  "id": "snes_yogi_bear_s_cartoon_capers",
+  "player_en": "Nostalgic players enjoy spotting Ranger Smith and Cindy Bear across vibrant stages, even if tight platform edges keep things surprisingly punishing.",
+  "player_pt": "Jogadores nostálgicos curtem rever o Guarda Smith e a Cindy em fases coloridas, ainda que as bordas de plataforma sejam surpreendentemente punitivas.",
+  "pub": "Empire Interactive",
+  "reception_en": "Scored mixed-to-positive marks in European magazines for lively cartoon visuals and accessible humor, tempered by standard 16-bit mascot-platformer quirks.",
+  "reception_pt": "Recebeu notas mistas a positivas na imprensa europeia pelo visual animado e humor leve, apesar dos tropeços típicos de plataformas licenciados dos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Adventures of Yogi Bear)",
+  "story_en": "Published in Europe by Empire Interactive as Yogi Bear's Cartoon Capers (and in North America as Adventures of Yogi Bear), Blue Turtle's 1994 platformer sends Yogi on a quest to save Jellystone Park. Armed with stomps, picnic-basket grabs, and power-ups, Yogi navigates mines, icy peaks, and sawmills to rescue Boo-Boo and stop deforestation. Its bright palette and lively sprite work faithfully channel classic Hanna-Barbera animation.",
+  "story_pt": "Publicado na Europa pela Empire Interactive como Yogi Bear's Cartoon Capers (e na América do Norte como Adventures of Yogi Bear), o título de 1994 da Blue Turtle coloca o Zé Colmeia para salvar o Parque Jellystone. Com pulos sobre inimigos e coleta de cestas de piquenique, ele atravessa minas, picos gelados e serrarias para resgatar o Catatau. A paleta vibrante e os sprites expressivos traduzem bem o traço clássico da Hanna-Barbera.",
+  "trivia_en": "It was released in Japan simply as Yogi Bear, giving the same core Blue Turtle game three distinct regional titles across SNES territories.",
+  "trivia_pt": "No Japão o título saiu apenas como Yogi Bear, dando ao mesmo jogo da Blue Turtle três nomes distintos pelo mundo no SNES.",
+  "x_to_y": [
+    {
+      "game": "Yogi Bear",
+      "reason_en": "Regional sibling release of the exact same Blue Turtle SNES adventure.",
+      "reason_pt": "Versão irmã regional desta mesma aventura da Blue Turtle no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Animaniacs",
+      "reason_en": "Offers another colorful, slapstick cartoon platformer on SNES with tighter level design.",
+      "reason_pt": "Oferece outro jogo de plataforma cartunesco no SNES com desenho de fases mais polido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Yogi Bear's Cartoon Capers",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

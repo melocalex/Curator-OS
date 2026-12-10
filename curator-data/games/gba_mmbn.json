@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Tactical Action RPG",
+  "hook_en": "Jack into the cyber-grid with Lan and MegaMan.EXE in a bold fusion of real-time dodging and deck-building combat.",
+  "hook_pt": "Conecte-se à rede cibernética com Lan e MegaMan.EXE em uma fusão ousada de ação em tempo real e combate com cartas.",
+  "id": "gba_mmbn",
+  "player_en": "Fans praise its inventive 3x6 grid battle system and nostalgic 2000s internet aesthetic, even while noting rough early-game navigation.",
+  "player_pt": "Fãs elogiam o criativo sistema de batalha em grade 3x6 e a estética nostálgica da internet dos anos 2000, mesmo reconhecendo certa aspereza na navegação inicial.",
+  "pub": "Capcom",
+  "reception_en": "Welcomed as an imaginative reinvention of Mega Man for a new generation, laying the foundation for one of the GBA's signature RPG series.",
+  "reception_pt": "Bem recebido como uma reinvenção criativa de Mega Man para uma nova geração, lançando as bases de uma das séries de RPG mais marcantes do GBA.",
+  "sources": "Wikipedia (Mega Man Battle Network (video game)) · Wikipedia PT",
+  "story_en": "Mega Man Battle Network is a 2001 tactical action RPG developed and published by Capcom as a Japanese launch title for the Game Boy Advance before arriving in North America and Europe later that year. Reimagining the Blue Bomber in an alternate internet-connected world, it follows schoolboy Lan Hikari and his NetNavi partner MegaMan.EXE as they thwart cyber-crimes. Combat unfolds on split 3x6 grids where players dodge attacks in real time and unleash Battle Chips drawn from a customizable folder.",
+  "story_pt": "Mega Man Battle Network é um RPG tático de ação de 2001 desenvolvido e publicado pela Capcom como título de lançamento do Game Boy Advance no Japão, chegando ainda naquele ano à América do Norte e Europa. Reimaginando o herói azul em um universo alternativo hiperconectado, acompanha o estudante Lan Hikari e seu NetNavi MegaMan.EXE no combate a crimes virtuais. As batalhas ocorrem em tabuleiros 3x6 onde o jogador desvia de golpes em tempo real enquanto ativa Battle Chips de um baralho personalizável.",
+  "trivia_en": "Capcom revisited the entire six-game saga in 2023 with the Mega Man Battle Network Legacy Collection for modern platforms.",
+  "trivia_pt": "A Capcom revisitou toda a saga de seis jogos em 2023 na coletânea Mega Man Battle Network Legacy Collection para plataformas modernas.",
+  "x_to_y": [
+    {
+      "game": "Mega Man Battle Network 2",
+      "reason_en": "Directly expands the original's grid combat with Style Changes and smoother dungeon navigation.",
+      "reason_pt": "Expande diretamente o combate em grade do original com Style Changes e navegação mais fluida.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man Star Force",
+      "reason_en": "The Nintendo DS successor that evolved Battle Network's card-and-grid formula into 3D perspective battles.",
+      "reason_pt": "O sucessor no Nintendo DS que evoluiu a fórmula de cartas e grade para batalhas em perspectiva 3D.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Mega Man Battle Network",
+  "platform": "gba",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

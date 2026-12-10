@@ -1,0 +1,42 @@
+{
+  "dev": "Arc Developments",
+  "genre": "Platform",
+  "hook_en": "Protect John Connor from the shape-shifting T-1000 across side-scrolling stages and driving missions.",
+  "hook_pt": "Proteja John Connor do implacável T-1000 em fases laterais de ação e fugas motorizadas.",
+  "id": "SMS_terminator_2_judgment_day",
+  "player_en": "Players recall its stiff challenge and short length, noting it feels far less polished than Probe's original The Terminator on the same system.",
+  "player_pt": "Jogadores lembram da dificuldade rígida e da duração curta, apontando menos polimento do que no excelente The Terminator da Probe.",
+  "pub": "Flying Edge",
+  "reception_en": "Met with lukewarm to negative reviews for clunky jumping, repetitive enemy spawns, and high frustration compared to T2's arcade counterpart.",
+  "reception_pt": "Recebeu críticas mornas ou negativas pelos saltos travados, inimigos repetitivos e frustração elevada em comparação ao jogo de fliperama de T2.",
+  "sources": "Libretro DB · Wikipedia (List of Terminator video games)",
+  "story_en": "Developed by Arc Developments and published by Flying Edge in 1993, Terminator 2: Judgment Day brings the blockbuster sequel's platform-action edition to the Master System. Controlling the reprogrammed T-800, you battle bikers, police forces, and the relentless T-1000 across levels inspired by the Pescadero hospital escape and steel mill finale. Between side-scrolling stages, top-down driving segments challenge you to dodge obstacles along LA highways.",
+  "story_pt": "Desenvolvido pela Arc Developments e publicado pela Flying Edge em 1993, Terminator 2: Judgment Day adapta a aventura de plataforma do grande sucesso dos cinemas para o Master System. No controle do T-800 reprogramado, você enfrenta motoqueiros, policiais e o T-1000 em fases inspiradas na fuga do hospital e na siderúrgica final. Entre os trechos laterais, fases de direção em visão superior exigem desviar de obstáculos pelas rodovias.",
+  "trivia_en": "Published by Acclaim's Flying Edge label, the same basic platform-and-driving design was also released across NES, Game Boy, and 16-bit consoles.",
+  "trivia_pt": "Publicado pelo selo Flying Edge da Acclaim, o mesmo formato básico de plataforma e direção também saiu para NES, Game Boy e consoles de 16 bits.",
+  "x_to_y": [
+    {
+      "game": "The Terminator",
+      "reason_en": "Probe's tighter, better-paced 1992 Master System action game based on the first movie.",
+      "reason_pt": "O jogo de 1992 da Probe no Master System, com jogabilidade muito mais afiada e envolvente.",
+      "type": "series"
+    },
+    {
+      "game": "T2: The Arcade Game",
+      "reason_en": "The light-gun arcade conversion of Terminator 2 on the Master System.",
+      "reason_pt": "A conversão de tiro com pistola do fliperama de Terminator 2 no Master System.",
+      "type": "series"
+    },
+    {
+      "game": "Predator 2",
+      "reason_en": "Another 90s sci-fi movie adaptation on the Master System packed with unforgiving action.",
+      "reason_pt": "Outra adaptação cinematográfica dos anos 90 no Master System com ação implacável.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Terminator 2 - Judgment Day",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

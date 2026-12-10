@@ -1,0 +1,36 @@
+{
+  "dev": "Mindscape",
+  "genre": "Platformer",
+  "hook_en": "Grab your frying pan and chase rogue bananas across global kitchens in this zany European Amiga-born platformer.",
+  "hook_pt": "Empunhe sua frigideira e persiga bananas fujonas por cozinhas do mundo todo nesta comédia europeia vinda do Amiga.",
+  "id": "snes_pierre_le_chef_is_out_to_lunch",
+  "player_en": "PAL retro players fondly recall its goofy cartoon animations, slippery precision jumps, and quirky European charm.",
+  "player_pt": "Jogadores retrô da região PAL lembram com carinho das animações cartunescas, dos saltos traiçoeiros e do humor europeu peculiar.",
+  "pub": "Mindscape",
+  "reception_en": "Received warmly in Europe for translating the colorful Amiga hit onto the Super Nintendo with upbeat sound and crisp visuals.",
+  "reception_pt": "Bem recebido na Europa por levar o colorido sucesso do Amiga ao Super Nintendo com som animado e visual caprichado.",
+  "sources": "Libretro DB",
+  "story_en": "Originally crafted for the Amiga in 1993 and brought to PAL Super Nintendo consoles in 1994 by Mindscape, Out to Lunch puts you in the clogs of French chef Pierre. After his lively ingredients escape, Pierre dashes across kitchens themed after Mexico, Switzerland, Greece, and Japan, bopping rebellious produce with a frying pan and tossing them into a net.",
+  "story_pt": "Criado originalmente para o Amiga em 1993 e lançado para o Super Nintendo europeu em 1994 pela Mindscape, Out to Lunch coloca o jogador no papel do chef francês Pierre. Quando seus ingredientes ganham vida e fogem, ele corre por cozinhas inspiradas em países como México, Suíça, Grécia e Japão, golpeando alimentos rebeldes com uma frigideira para capturá-los na rede.",
+  "trivia_en": "Its playful premise—using a net to catch bouncing fruit and vegetables before a timer ticks down—plays like an arcade-style tribute to Bubble Bobble and Rod Land.",
+  "trivia_pt": "Sua premissa de capturar frutas e legumes saltitantes antes que o tempo acabe funciona como uma homenagem arcade a clássicos como Bubble Bobble e Rod Land.",
+  "x_to_y": [
+    {
+      "game": "James Pond 2: Codename: RoboCod",
+      "reason_en": "Another quirky early-'90s European computer platformer packed with whimsical food and toy themes.",
+      "reason_pt": "Outro clássico europeu de plataforma vindo dos computadores dos anos 90 com visual bem-humorado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zool",
+      "reason_en": "Shares that vibrant Amiga-to-SNES European mascot energy and sweet-toothed visual flair.",
+      "reason_pt": "Compartilha a energia vibrante dos mascotes europeus convertidos do Amiga para o SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pierre le Chef Is... Out to Lunch",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

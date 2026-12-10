@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Adventure",
+  "hook_en": "Dash, bounce, and crack silly cartoon cases with bobcat cop Bonkers D. Bobcat in Capcom's lively Disney platformer.",
+  "hook_pt": "Corra, quique e resolva casos malucos com o lince policial Bonkers neste animado jogo de plataforma Disney da Capcom.",
+  "id": "snes_bonkers",
+  "player_en": "Disney Afternoon and Capcom fans consider it a charming mid-tier gem, praising its springy slapstick controls, expressive animation, and vibrant soundtrack.",
+  "player_pt": "Fãs da Capcom e dos desenhos da Disney Afternoon o consideram uma joia simpática, elogiando os controles elásticos, a animação expressiva e a trilha animada.",
+  "pub": "Capcom",
+  "reception_en": "Critics applauded Capcom's trademark polish and playful animation, though some noted its relatively short length and gentler challenge compared to Mega Man X.",
+  "reception_pt": "Críticos aplaudiram o capricho típico da Capcom e as animações cartunescas, ainda que notassem duração curta e desafio mais brando que outros títulos do estúdio.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Capcom in 1994, Bonkers brings the Disney Afternoon animated comedy to the SNES as a zippy action-platformer. Playing as Hollywood's cartoon detective Bonkers D. Bobcat, players track down three stolen Tinseltown treasures across movie studios, haunted streets, and ocean docks armed with a dash attack and bomb-tossing slapstick.",
+  "story_pt": "Desenvolvido e publicado pela Capcom em 1994, Bonkers leva a comédia animada da Disney Afternoon ao SNES em forma de ação e plataforma ágil. No papel do lince detetive de Hollywood, você recupera três tesouros roubados por estúdios de cinema, ruas mal-assombradas e docas usando arrancadas e bombas cômicas.",
+  "trivia_en": "Unlike Capcom's SNES Bonkers, Sega published an entirely different Bonkers game on the Sega Genesis/Mega Drive focused on minigame-style investigations.",
+  "trivia_pt": "Diferente do Bonkers da Capcom para SNES, a Sega lançou um jogo totalmente distinto de Bonkers para Mega Drive focado em investigações e minigames.",
+  "x_to_y": [
+    {
+      "game": "Goof Troop",
+      "reason_en": "Another joyful Capcom-crafted Disney Afternoon SNES adventure full of charm.",
+      "reason_pt": "Outra deliciosa aventura da Disney Afternoon criada pela Capcom no SNES, transbordando carisma.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Disney's Magical Quest Starring Mickey Mouse",
+      "reason_en": "Capcom's flagship Disney SNES platformer sharing the same crisp animation and playful spirit.",
+      "reason_pt": "O carro-chefe da parceria Capcom e Disney no SNES, com o mesmo nível de animação e diversão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Bonkers",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unlicensed / Unknown",
+  "genre": "Unlicensed / Unknown",
+  "hook_en": "An obscure, unverified Mega Drive entry recorded only in niche preservation indexes.",
+  "hook_pt": "Um registro obscuro e não verificado do Mega Drive catalogado apenas em índices de preservação.",
+  "id": "sega_crusades",
+  "player_en": "Mainly of interest to completionist ROM collectors sifting through unconfirmed 16-bit dumps.",
+  "player_pt": "De interesse sobretudo para colecionadores completistas que vasculham despejos pouco documentados de 16 bits.",
+  "pub": "Unlicensed",
+  "reception_en": "No official press reception exists for this undocumented entry.",
+  "reception_pt": "Não existem avaliações oficiais da imprensa para este registro sem documentação comercial.",
+  "sources": "Retro catalog records",
+  "story_en": "Crusades surfaces in retro Mega Drive file lists without verified retail lineage, pointing to an unlicensed release, prototype label, or regional homebrew experiment. No reliable records confirm a commercial developer or publisher behind this title.",
+  "story_pt": "Crusades aparece em listas de arquivos de Mega Drive sem histórico comercial confirmado, sugerindo um título não licenciado, protótipo ou projeto independente regional. Não há registros confiáveis sobre desenvolvedora ou publicadora oficial.",
+  "trivia_en": "Unlicensed Mega Drive dumps often carry short generic English titles assigned by cartridge cloners or early dumpers.",
+  "trivia_pt": "Despejos não licenciados de Mega Drive muitas vezes carregam nomes genéricos curtos dados por fabricantes paralelos ou arquivistas antigos.",
+  "x_to_y": [
+    {
+      "game": "Water Margin: The Tales of Clouds and Winds",
+      "reason_en": "A documented unlicensed Mega Drive game from Taiwan with playable beat-'em-up action.",
+      "reason_pt": "Um jogo não licenciado de Mega Drive taiwanês bem documentado com ação beat 'em up.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Light Crusader",
+      "reason_en": "Treasure's official medieval action-RPG if you are looking for a real Mega Drive quest.",
+      "reason_pt": "O RPG de ação medieval oficial da Treasure para quem procura uma aventura real no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Crusades",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Rebellion Developments",
+  "genre": "Puzzle",
+  "hook_en": "Launch goofy cartoon Snoods up the board, match three faces, and keep the Danger Meter low.",
+  "hook_pt": "Dispare carinhas divertidas pelo tabuleiro, forme trios e impeça que o medidor estoure.",
+  "id": "gba_snood",
+  "player_en": "Puzzle addicts still marvel at how dangerously \"just one more round\" Snood gets on GBA, carrying the exact dorm-room addiction of the 1996 Mac original.",
+  "player_pt": "Viciados em puzzle ainda se surpreendem com o efeito \"só mais uma partida\" de Snood no GBA, mantendo o mesmo vício do clássico de 1996.",
+  "pub": "Destination Software",
+  "reception_en": "Earned positive reviews on Game Boy Advance for faithfully translating Dave Dobson's addictive puzzle loop into a smooth pocket format.",
+  "reception_pt": "Recebeu boas avaliações no Game Boy Advance por traduzir com fidelidade a mecânica viciante criada por Dave Dobson para o formato portátil.",
+  "release_date": "2001-11-08",
+  "sources": "Libretro DB · Wikipedia (Snood (video game))",
+  "story_en": "Originally programmed as Mac shareware in 1996 by Dave Dobson, Snood made the leap to Game Boy Advance in November 2001 courtesy of Rebellion Developments and Destination Software (DSI Games). Inspired by Bust-A-Move, players aim a launcher to match sets of three or more expressive Snood faces before the ceiling drops and fills the Danger Meter.",
+  "story_pt": "Programado originalmente como shareware de Mac em 1996 por Dave Dobson, Snood chegou ao Game Boy Advance em novembro de 2001 pelas mãos da Rebellion Developments e da Destination Software (DSI Games). Inspirado em Bust-A-Move, desafia o jogador a alinhar três ou mais carinhas expressivas antes que o teto desça e encha o medidor de perigo.",
+  "trivia_en": "Dave Dobson originally created Snood while teaching college geology, and the game spread explosively across university computer labs before hitting the GBA.",
+  "trivia_pt": "Dave Dobson criou Snood originalmente enquanto lecionava geologia na universidade, vendo o jogo se espalhar pelos laboratórios acadêmicos antes de chegar ao GBA.",
+  "x_to_y": [
+    {
+      "game": "Super Bust-A-Move",
+      "reason_en": "Taito's arcade bubble-shooter pioneer that inspired Snood's aiming board.",
+      "reason_pt": "O pioneiro dos arcades da Taito que inspirou o tabuleiro de mira de Snood.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Puyo Pop",
+      "reason_en": "Fast-paced color-matching GBA classic with bright personality.",
+      "reason_pt": "Clássico veloz de combinação de cores no GBA cheio de personalidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Snood",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

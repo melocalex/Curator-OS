@@ -1,0 +1,42 @@
+{
+  "dev": "DMA Design",
+  "genre": "Puzzle",
+  "hook_en": "Lead twelve quirky tribes across 120 inventive stages with 51 wild skills—from hang-gliders to bazookas.",
+  "hook_pt": "Lidere doze tribos peculiares por 120 fases inventivas usando 51 habilidades malucas — de asa-delta a bazuca.",
+  "id": "snes_lemmings_2_the_tribes",
+  "player_en": "Series fans love the sheer creativity of 51 abilities and themed worlds, though some find managing so many niche tools fiddly with a controller.",
+  "player_pt": "Fãs da série admiram a criatividade das 51 habilidades e mundos temáticos, embora tantos comandos específicos possam parecer trabalhosos no controle padrão.",
+  "pub": "Psygnosis",
+  "reception_en": "Critics praised its huge leap in variety, humorous themes, and smooth presentation, while noting that a few abilities felt overly situational.",
+  "reception_pt": "A crítica elogiou o enorme salto de variedade, o humor dos cenários e a apresentação caprichada, ainda que algumas habilidades fossem muito situacionais.",
+  "sources": "Libretro DB · Wikipedia (Lemmings 2: The Tribes) · Wikipedia PT",
+  "story_en": "Developed by DMA Design and published by Psygnosis, Lemmings 2: The Tribes expanded the 1991 puzzle smash across 12 distinct tribes—such as Beach, Egyptian, Medieval, and Space—each with 10 stages. Instead of just eight skills, players experiment with 51 inventive tools including surfboards, jetpacks, cannons, and trampolines to rescue as many tribe members as possible. On SNES, it arrived in 1994 with crisp visuals and full SNES Mouse compatibility.",
+  "story_pt": "Desenvolvido pela DMA Design e publicado pela Psygnosis, Lemmings 2: The Tribes ampliou o sucesso de 1991 para 12 tribos distintas — como Praia, Egípcia, Medieval e Espacial — com 10 fases cada. Em vez de apenas oito ações, o jogador conta com 51 ferramentas criativas, incluindo pranchas, mochilas a jato, canhões e trampolins, para salvar o máximo de sobreviventes. No SNES, chegou em 1994 com visual refinado e compatibilidade total com o Mouse.",
+  "trivia_en": "Only 8 of the original game's skills returned; the remaining 43 were completely new inventions, ranging from kayakers to superlemmings.",
+  "trivia_pt": "Apenas 8 habilidades do jogo original retornaram; as outras 43 foram criações inéditas, indo de remadores de caiaque a superlemmings.",
+  "x_to_y": [
+    {
+      "game": "Lemmings",
+      "reason_en": "The streamlined, ultra-focused original that started the puzzle craze with eight essential skills.",
+      "reason_pt": "O clássico original mais enxuto e direto que iniciou a febre com oito habilidades essenciais.",
+      "type": "series"
+    },
+    {
+      "game": "The Incredible Machine",
+      "reason_en": "Feeds the same love for clever contraptions and chain-reaction puzzle solving.",
+      "reason_pt": "Alimenta o mesmo gosto por engenhocas criativas e resolução de enigmas em cadeia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Troddlers",
+      "reason_en": "A fast-paced SNES action-puzzler about guiding helpless little creatures across perilous stages.",
+      "reason_pt": "Um quebra-cabeça de ação ágil no SNES sobre guiar criaturinhas vulneráveis por fases cheias de perigos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Lemmings 2 - The Tribes",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

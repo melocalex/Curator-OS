@@ -1,0 +1,43 @@
+{
+  "dev": "Bec",
+  "genre": "Fighting",
+  "hook_en": "Transform into Earth's giant silver protector and finish off towering kaiju with the Specium Ray in this faithful tokusatsu fighter.",
+  "hook_pt": "Transforme-se no gigante prateado da Terra e finalize monstros colossais com o Raio Specium neste jogo de luta fiel ao tokusatsu.",
+  "id": "snes_ultraman",
+  "player_en": "Tokusatsu enthusiasts enjoy its dramatic finishing-move rule—where monsters can only be defeated at zero energy with a beam attack—even if gameplay feels stiff.",
+  "player_pt": "Fãs de tokusatsu curtem a regra fiel do golpe final — em que o monstro só cai zerado após o raio especial —, mesmo achando os controles rígidos.",
+  "pub": "Bandai Namco",
+  "reception_en": "Contemporary reviews praised the big monster sprites and TV show nostalgia, though critics faulted sluggish movement and repetitive boss pacing.",
+  "reception_pt": "As análises da época elogiaram os sprites grandes dos monstros e a nostalgia da série de TV, mas criticaram a movimentação pesada e o ritmo repetitivo das lutas.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (Ultraman: Towards the Future (video game))",
+  "story_en": "Published by Bandai in 1991 as an early Super NES title, Ultraman pits the giant superhero against ten iconic kaiju in one-on-one city-wrecking battles. Rather than winning by simply draining an opponent's life bar, players must weaken each monster until \"FINISH\" flashes and deliver a charged special beam to seal the victory—just like the television show. An energy timer adds extra urgency, mimicking Ultraman's blinking Color Timer.",
+  "story_pt": "Publicado pela Bandai em 1991 como um dos primeiros títulos do Super NES, Ultraman coloca o herói gigante contra dez monstros clássicos em batalhas 1 contra 1. Em vez de vencer apenas zerando a barra de vida, é preciso enfraquecer o oponente até piscar o aviso \"FINISH\" e acertar o raio especial carregado, exatamente como na série de TV. Um cronômetro regressivo também reproduz a tensão do icônico Color Timer no peito do herói.",
+  "trivia_en": "While the Japanese Super Famicom cartridge adapts the classic 1966 Ultraman series, the Western version reskinned the title and cast after the 1990 Australian show Ultraman: Towards the Future.",
+  "trivia_pt": "Enquanto o cartucho japonês retrata o Ultraman clássico de 1966, a edição ocidental adaptou o nome e o visual para a série australiana Ultraman: Towards the Future, de 1990.",
+  "x_to_y": [
+    {
+      "game": "King of the Monsters",
+      "reason_en": "Arcade kaiju wrestling and city-smashing action ported onto the SNES.",
+      "reason_pt": "Pancadaria arcade entre monstros gigantes destruindo cidades no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mighty Morphin Power Rangers: The Fighting Edition",
+      "reason_en": "A slicker, faster Bandai SNES tokusatsu mech/kaiju fighter released later in the console's life.",
+      "reason_pt": "Um jogo de luta tokusatsu muito mais ágil da própria Bandai na fase final do SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Godzilla: Kaijuu Daikessen",
+      "reason_en": "A beloved Super Famicom kaiju fighter packed with classic Toho monsters.",
+      "reason_pt": "Um adorado jogo de luta de monstros gigantes do Super Famicom estrelado por Godzilla.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Ultraman",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

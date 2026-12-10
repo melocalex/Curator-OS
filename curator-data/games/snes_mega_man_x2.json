@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom",
+  "genre": "Action-Platformer",
+  "hook_en": "Armed with the Cx4 chip and mid-air dashing, X battles the X-Hunters to rebuild his fallen comrade Zero.",
+  "hook_pt": "Equipado com o chip Cx4 e o dash aéreo, X enfrenta os X-Hunters para recuperar as peças do aliado Zero.",
+  "id": "snes_mega_man_x2",
+  "player_en": "Players love the snappy Air Dash, optional X-Hunter duels that change the final boss sequence, and the iconic Shoryuken secret.",
+  "player_pt": "Jogadores adoram o ágil Air Dash, os duelos opcionais contra os X-Hunters que mudam a reta final e o segredo icônico do Shoryuken.",
+  "pub": "Capcom",
+  "reception_en": "Reviewers praised Mega Man X2's tight controls, clever level design, and wireframe 3D effects, though some felt it stayed very close to the original Mega Man X blueprint.",
+  "reception_pt": "Críticos elogiaram os controles precisos, o desenho inteligente das fases e os efeitos wireframe em 3D de Mega Man X2, embora alguns notassem semelhança forte com a base do primeiro X.",
+  "sources": "Libretro DB · Wikipedia (Mega Man X2) · Wikipedia PT",
+  "story_en": "Released just one year after its predecessor, Mega Man X2 pit X against a new Sigma uprising alongside the three X-Hunters who guard Zero's scattered parts. It was the first of two SNES games to utilize Capcom's Cx4 coprocessor for wireframe 3D geometry and sprite rotation.",
+  "story_pt": "Lançado apenas um ano após o antecessor, Mega Man X2 colocou X contra um novo levante de Sigma e os três X-Hunters que guardam as partes de Zero. Foi o primeiro de dois jogos do SNES a usar o coprocessador Cx4 da Capcom para gráficos wireframe 3D e rotação de sprites.",
+  "trivia_en": "Paying homage to Street Fighter II once again, a hidden capsule in Agile's fortress grants X Ken's flaming Shoryuken uppercut—capable of one-shotting most bosses.",
+  "trivia_pt": "Repetindo a homenagem a Street Fighter II, uma cápsula escondida na fortaleza de Agile concede o Shoryuken flamejante, capaz de derrotar a maioria dos chefes em um golpe.",
+  "x_to_y": [
+    {
+      "game": "Mega Man X",
+      "reason_en": "The foundational 16-bit entry that established the X series' wall-jump and armor loop.",
+      "reason_pt": "O capítulo original dos 16 bits que estabeleceu o ritmo e as armaduras da série X.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man X3",
+      "reason_en": "Completes the SNES X trilogy with playable Zero segments and upgrade chips.",
+      "reason_pt": "Fecha a trilogia X no SNES trazendo trechos jogáveis com Zero e chips de melhoria.",
+      "type": "series"
+    },
+    {
+      "game": "Demon's Crest",
+      "reason_en": "Offers similarly crisp Capcom SNES action-platforming with hidden power-up hunts.",
+      "reason_pt": "Oferece ação e plataforma da Capcom igualmente refinadas com caça a poderes secretos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mega Man X2",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

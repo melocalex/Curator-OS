@@ -1,0 +1,37 @@
+{
+  "dev": "Rare",
+  "genre": "Beat'em Up",
+  "hook_en": "Team up Rash, Zitz, Pimple, or the Lee brothers to smash the Shadow Boss aboard the Colossus!",
+  "hook_pt": "Escolha Rash, Zitz, Pimple ou os irmãos Lee para enfrentar o Shadow Boss a bordo da nave Colossus!",
+  "id": "gb_battletoads_double_dragon",
+  "player_en": "Celebrated as one of the smoothest, most playable Battletoads titles on Game Boy, with fairer difficulty than its siblings.",
+  "player_pt": "Celebrado como um dos jogos mais fluidos e acessíveis da série Battletoads no Game Boy, com dificuldade mais justa que os anteriores.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Well-received in 1993 for responsive brawling, five selectable fighters, and catchy chiptunes from David Wise.",
+  "reception_pt": "Bem recebido em 1993 pelo combate ágil, pelos cinco lutadores selecionáveis e pela trilha sonora marcante de David Wise.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Sony Imagesoft Catalog",
+  "story_en": "Developed by Rare and published on Game Boy by Sony Imagesoft in 1993, Battletoads-Double Dragon unites two iconic brawling franchises against a joint alliance of the Dark Queen and the Shadow Boss. Players choose from all three Battletoads or Billy and Jimmy Lee, fighting across space-cruiser decks, speeder bikes, and asteroid chases.",
+  "story_pt": "Desenvolvido pela Rare e publicado no Game Boy pela Sony Imagesoft em 1993, Battletoads-Double Dragon une duas grandes franquias de pancadaria contra a aliança da Dark Queen com o Shadow Boss. Os jogadores escolhem entre os três Battletoads ou Billy e Jimmy Lee em batalhas por conveses espaciais, motos velozes e asteroides.",
+  "trivia_en": "While Tradewest published the NES, SNES, and Genesis versions, Sony Imagesoft stepped in to publish the Game Boy edition.",
+  "trivia_pt": "Enquanto a Tradewest publicou as versões de NES, SNES e Mega Drive, a Sony Imagesoft assumiu a publicação da edição de Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Battletoads (GB)",
+      "reason_en": "Rare's earlier 1991 Game Boy brawler featuring Zitz.",
+      "reason_pt": "O jogo anterior de pancadaria da Rare de 1991 no Game Boy com Zitz.",
+      "type": "series"
+    },
+    {
+      "game": "Double Dragon II (GB)",
+      "reason_en": "Classic portable street-fighting action starring Billy and Jimmy Lee.",
+      "reason_pt": "Ação clássica portátil de luta de rua estrelando Billy e Jimmy Lee.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Battletoads-Double Dragon",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

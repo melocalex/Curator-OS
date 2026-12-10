@@ -1,0 +1,43 @@
+{
+  "dev": "Data East",
+  "genre": "Fighting",
+  "hook_en": "Strike an opponent's weak spot to stun them in Data East's spirited 1990s arcade brawler—famous for surviving a Capcom lawsuit.",
+  "hook_pt": "Acerte o ponto fraco do rival para atordoá-lo neste jogo de luta vibrante da Data East, célebre por vencer um processo da Capcom.",
+  "id": "snes_fighter_s_history",
+  "player_en": "Fighting game fans enjoy targeting destructible weak points like Mizoguchi's headband or Karnov's necklace to turn rounds upside down.",
+  "player_pt": "Fãs de jogos de luta curtem mirar nos pontos fracos destrutíveis, como a faixa de Mizoguchi ou o colar de Karnov, para virar o round.",
+  "pub": "Data East",
+  "reception_en": "Critics praised its solid arcade port and quirky international roster, though many noted its heavy resemblance to Street Fighter II.",
+  "reception_pt": "A crítica elogiou a conversão competente do arcade e o elenco excêntrico, embora muitos tenham apontado a forte semelhança com Street Fighter II.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Fighter's History (video game))",
+  "story_en": "Originally released in arcades in 1993 and ported to the SNES in 1994, Fighter's History puts nine distinct martial artists in a global tournament hosted by secret boss Karnov. Its signature twist is the weak-point system, where hitting an enemy's specific accessory shatters it and leaves them briefly dizzied for a massive combo.",
+  "story_pt": "Lançado originalmente nos fliperamas em 1993 e adaptado para o SNES em 1994, Fighter's History reúne nove lutadores em um torneio global comandado pelo chefe Karnov. Seu grande diferencial é o sistema de pontos fracos: golpear o acessório específico do rival o destrói e deixa o oponente atordoado para combos decisivos.",
+  "trivia_en": "Capcom sued Data East in 1994 alleging copyright infringement over Street Fighter II, but a U.S. court ruled that standard fighting game conventions were not protectable.",
+  "trivia_pt": "A Capcom processou a Data East em 1994 alegando plágio de Street Fighter II, mas a justiça americana decidiu que conceitos básicos de jogos de luta não eram protegidos por direitos autorais.",
+  "x_to_y": [
+    {
+      "game": "Street Fighter II Turbo",
+      "reason_en": "The benchmark 16-bit six-button fighter that directly inspired Data East's mechanics and pacing.",
+      "reason_pt": "A referência absoluta de luta 16-bit de seis botões que inspirou diretamente as mecânicas e o ritmo da Data East.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Fatal Fury Special",
+      "reason_en": "Another classic 1990s arcade tournament fighter packed with eccentric characters and special inputs.",
+      "reason_pt": "Outro clássico torneio dos fliperamas dos anos 90 repleto de personagens excêntricos e comandos especiais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Karnov",
+      "reason_en": "Data East's 1987 action-platformer starring the fire-breathing strongman who returns here as the final boss.",
+      "reason_pt": "O jogo de ação da Data East de 1987 estrelado pelo fortão cospe-fogo que retorna aqui como o chefe final.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Fighter's History",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Platform",
+  "hook_en": "Team up with Sulley and Mike Wazowski to scare cogs, dodge CDA agents, and return Boo home in Natsume's GBA platformer.",
+  "hook_pt": "Junte-se a Sulley e Mike Wazowski para assustar ameaças, driblar a CDA e levar Boo para casa neste plataforma da Natsume.",
+  "id": "gba_monsters_inc",
+  "player_en": "Retro players highlight Natsume's colorful sprites and character-swapping puzzles as a cut above typical movie cash-ins.",
+  "player_pt": "Jogadores retrô elogiam os sprites coloridos da Natsume e os quebra-cabeças com troca de personagens acima da média de adaptações de cinema.",
+  "pub": "THQ",
+  "reception_en": "Earned modest to favorable reception for a licensed GBA platformer, praised for cute Pixar-inspired sprite work and approachable two-character gameplay.",
+  "reception_pt": "Recebeu avaliações modestas a favoráveis para um plataforma licenciado de GBA, com elogios aos sprites simpáticos inspirados na Pixar e à jogabilidade acessível com dois heróis.",
+  "sources": "Libretro DB · Wikipedia (Monsters, Inc. (video game))",
+  "story_en": "Monsters, Inc. for the Game Boy Advance was developed by Natsume and published by THQ, releasing in North America in late 2001 and in Europe in early 2002 alongside the Pixar hit film. Players alternate between Sulley's heavy brawn and Mike's nimble agility across factory floors, snowy wastelands, and door vaults. Working together, the duo solves light switch puzzles and gathers scream canisters to safely escort Boo home.",
+  "story_pt": "Monsters, Inc. para Game Boy Advance foi desenvolvido pela Natsume e publicado pela THQ, chegando à América do Norte no fim de 2001 e à Europa no início de 2002 junto ao sucesso da Pixar. O jogador alterna entre a força bruta de Sulley e a agilidade de Mike pelo chão de fábrica, terras geladas e o depósito de portas. Cooperando, a dupla resolve quebra-cabeças simples e coleta cilindros de susto para levar Boo de volta em segurança.",
+  "trivia_en": "Unlike the 3D PlayStation 2 game by Kodiak Interactive, Natsume built the GBA version as a tailored 2D side-scrolling platformer.",
+  "trivia_pt": "Diferente da versão 3D de PlayStation 2 feita pela Kodiak Interactive, a Natsume criou a edição de GBA como um jogo de plataforma 2D sob medida.",
+  "x_to_y": [
+    {
+      "game": "Finding Nemo (GBA)",
+      "reason_en": "Another colorful Pixar-to-GBA tie-in published by THQ with gentle puzzle-platforming stages.",
+      "reason_pt": "Outra adaptação colorida da Pixar para o GBA publicada pela THQ com fases leves de plataforma e quebra-cabeça.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lost Vikings (GBA)",
+      "reason_en": "If you enjoy switching between characters with complementary abilities to clear stages.",
+      "reason_pt": "Ideal se você gosta de alternar entre personagens com habilidades complementares para vencer fases.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Monsters, Inc.",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

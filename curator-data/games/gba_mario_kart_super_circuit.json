@@ -1,0 +1,36 @@
+{
+  "dev": "Intelligent Systems",
+  "genre": "Racing",
+  "hook_en": "Drift, boost, and launch red shells across Mode-7-inspired tracks in Mario Kart's landmark handheld debut.",
+  "hook_pt": "Faça derrapagens, use turbos e lance cascos vermelhos em pistas inspiradas no Mode 7 na estreia histórica de Mario Kart nos portáteis.",
+  "id": "gba_mario_kart_super_circuit",
+  "player_en": "Dedicated players still chase time-trial records and praise the huge track count, including all 20 unlockable Super Mario Kart courses.",
+  "player_pt": "Jogadores dedicados ainda disputam recordes no Time Trial e elogiam o total generoso de pistas, incluindo todas as 20 fases desbloqueáveis de Super Mario Kart.",
+  "pub": "Nintendo",
+  "reception_en": "Received widespread critical acclaim at launch as a showcase for the Game Boy Advance's 2D pseudo-3D racing capabilities and link-cable multiplayer.",
+  "reception_pt": "Recebeu aclamação generalizada da crítica no lançamento por demonstrar o poder do GBA em corridas pseudo-3D e no multiplayer via cabo link.",
+  "sources": "Libretro DB · Wikipedia (Mario Kart: Super Circuit) · Wikipedia PT",
+  "story_en": "Mario Kart: Super Circuit, developed by Intelligent Systems and published by Nintendo in 2001, brought the Mario Kart franchise to a handheld console for the first time. Retaining the flat-plane drift feel of the 1992 SNES original while adding vibrant GBA visuals and four-player single-pak link support, it became an essential launch-year hit. Players choose from eight Mushroom Kingdom racers across 20 brand-new cups and circuits packed with classic items and hazards.",
+  "story_pt": "Mario Kart: Super Circuit, desenvolvido pela Intelligent Systems e publicado pela Nintendo em 2001, levou a franquia Mario Kart pela primeira vez a um console portátil. Mantendo a pegada de derrapagem plana do original de SNES de 1992 com visuais vibrantes no GBA e suporte para até quatro jogadores com um único cartucho, tornou-se um sucesso essencial no primeiro ano do aparelho. Os jogadores escolhem entre oito pilotos do Reino do Cogumelo em 20 pistas inéditas repletas de itens clássicos.",
+  "trivia_en": "Collecting enough coins and earning high cup ranks unlocks every single track from the original Super Mario Kart as bonus Retro Cups.",
+  "trivia_pt": "Coletar moedas suficientes e conquistar boas classificações nas copas desbloqueia todas as pistas do Super Mario Kart original em copas retrô extras.",
+  "x_to_y": [
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "The 1992 SNES pioneer whose flat-track drifting and entire roster of courses live on inside Super Circuit.",
+      "reason_pt": "O pioneiro de 1992 do SNES cuja derrapagem clássica e todas as pistas aparecem dentro de Super Circuit.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Kart DS",
+      "reason_en": "The direct handheld successor that brought true 3D tracks and online racing to Nintendo's next portable.",
+      "reason_pt": "O sucessor portátil direto que levou pistas em 3D real e corridas online ao console seguinte da Nintendo.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Mario Kart - Super Circuit",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

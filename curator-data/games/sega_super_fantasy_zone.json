@@ -1,0 +1,36 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Action",
+  "hook_en": "Blast through candy-colored skies as sentient ship Opa-Opa, turning arcade loot into wild speed and weapon upgrades.",
+  "hook_pt": "Rasgue céus coloridos como a nave Opa-Opa, trocando moedas dos inimigos por velocidade absurda e armas malucas.",
+  "id": "sega_super_fantasy_zone",
+  "player_en": "Shmup enthusiasts cherish its dazzling parallax backgrounds, bouncy soundtrack, and frantic mid-stage shopping loops.",
+  "player_pt": "Fãs de jogos de nave celebram os fundos com paralaxe vibrante, a trilha contagiante e as compras frenéticas no meio das fases.",
+  "pub": "Sega",
+  "reception_en": "Praised in Europe and Japan as a joyful, challenging revival of Sega's classic cute-'em-up, standing among Sunsoft's finest Mega Drive efforts.",
+  "reception_pt": "Elogiado na Europa e no Japão como um retorno alegre e desafiador do clássico cute-'em-up da Sega, figurando entre os melhores trabalhos da Sunsoft no console.",
+  "sources": "Libretro DB · Wikipedia (Super Fantasy Zone)",
+  "story_en": "Developed by Sunsoft for the Sega Mega Drive and released across Japan and Europe in 1992–1993, Super Fantasy Zone continues Sega's beloved Fantasy Zone series. Controlling the winged spaceship Opa-Opa, players fly freely left or right across vibrant worlds to destroy enemy generators before battling Dark Menon's surreal bosses. Coins dropped by foes fund temporary heavy weapons, engines, and bombs inside floating shops.",
+  "story_pt": "Desenvolvido pela Sunsoft para o Mega Drive e lançado no Japão e na Europa entre 1992 e 1993, Super Fantasy Zone dá sequência à querida série Fantasy Zone da Sega. Pilotando a nave alada Opa-Opa, você voa livremente para a esquerda ou direita para destruir bases inimigas antes de encarar os chefes surreais de Dark Menon. As moedas deixadas pelos alvos financiam motores, bombas e armas pesadas temporárias nas lojas voadoras.",
+  "trivia_en": "Super Fantasy Zone skipped an official North American cartridge release during the 1990s, making it an early sought-after import for Genesis shmup collectors.",
+  "trivia_pt": "Super Fantasy Zone não ganhou lançamento oficial em cartucho na América do Norte nos anos 90, virando item cobiçado por colecionadores de shmups.",
+  "x_to_y": [
+    {
+      "game": "Fantasy Zone",
+      "reason_en": "Visit Opa-Opa's 1986 arcade debut that pioneered free-scrolling shooter shopping.",
+      "reason_pt": "Visite a estreia de Opa-Opa nos fliperamas em 1986, que inventou o esquema de loja no meio da ação.",
+      "type": "series"
+    },
+    {
+      "game": "TwinBee",
+      "reason_en": "Shares whimsical, bright aesthetics and rhythmic arcade shooting chaos.",
+      "reason_pt": "Compartilha a estética vibrante, bem-humorada e o caos colorido dos jogos de nave.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Fantasy Zone",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "System 3 Software",
+  "genre": "Action",
+  "hook_en": "Stretch, bounce, and morph a plucky blue blob through trap-filled stages to rescue your captured buddies in this quirky 16-bit platformer.",
+  "hook_pt": "Estique, quique e transforme uma gosma azul corajosa por fases cheias de armadilhas para resgatar seus amigos neste plataforma excêntrico.",
+  "id": "snes_putty_squad",
+  "player_en": "Collectors and Amiga fans value it as a curious piece of 1990s European gaming history with imaginative transformations and crisp cartoon visuals.",
+  "player_pt": "Colecionadores e fãs do Amiga o valorizam como uma curiosidade marcante da era 16-bit europeia, elogiando as transformações criativas e o visual cartunesco.",
+  "pub": "Ocean",
+  "reception_en": "British and European gaming magazines praised its colorful graphics, humor, and varied moveset, though some found its stage layouts sprawling.",
+  "reception_pt": "Revistas britânicas e europeias elogiaram os gráficos coloridos, o humor e a variedade de golpes, embora algumas tenham achado os mapas das fases um pouco extensos demais.",
+  "sources": "Libretro DB · Wikipedia (Putty Squad)",
+  "story_en": "Created by System 3 as the sequel to Putty (released on SNES as Super Putty), Putty Squad expands the hero's shape-shifting repertoire as he rescues fellow Putties across vibrant worlds. Although originally developed for the Amiga 1200, that version remained unreleased until 2013, making the 1994 SNES edition the only commercial release for nearly two decades.",
+  "story_pt": "Criado pela System 3 como sequência de Putty (lançado no SNES como Super Putty), Putty Squad amplia o repertório de metamorfoses do protagonista enquanto ele resgata outros Putties em mundos vibrantes. Embora desenvolvido originalmente para o Amiga 1200, essa versão só saiu em 2013, tornando a edição de SNES de 1994 a única disponível comercialmente por quase vinte anos.",
+  "trivia_en": "Cancelled Sega Mega Drive and MS-DOS ports were also produced in the 1990s before the game quietly vanished until its modern Amiga revival.",
+  "trivia_pt": "Versões para Mega Drive e MS-DOS também chegaram a ser produzidas nos anos 1990 antes de serem canceladas, deixando o título restrito ao SNES até seu resgate moderno no Amiga.",
+  "x_to_y": [
+    {
+      "game": "Super Putty",
+      "reason_en": "The original elastic-hero platformer that introduced Putty's stretchy mechanics on SNES.",
+      "reason_pt": "O jogo anterior da série que apresentou as mecânicas elásticas de Putty no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "ClayFighter",
+      "reason_en": "Shares a tactile, malleable cartoon aesthetic and offbeat 1990s humor.",
+      "reason_pt": "Compartilha a estética tátil de massinha cartunesca e o humor peculiar dos anos 1990.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Putty Squad",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

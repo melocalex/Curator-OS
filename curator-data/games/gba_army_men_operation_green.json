@@ -1,0 +1,42 @@
+{
+  "dev": "Pocket Studios",
+  "genre": "Shooter",
+  "hook_en": "Lead plastic green troopers across backyard battlefields in Pocket Studios' top-down GBA follow-up to Army Men Advance.",
+  "hook_pt": "Comande soldados de plástico verde por campos de batalha em miniatura na sequência portátil de visão aérea de Army Men Advance.",
+  "id": "gba_army_men_operation_green",
+  "player_en": "Retro players note that Operation Green improves slightly on its GBA predecessor's pacing, though fans often prefer playing it in short bursts due to repetitive objectives.",
+  "player_pt": "Jogadores retrô apontam que Operation Green melhora um pouco o ritmo em relação ao antecessor de GBA, mas recomendam sessões curtas por conta dos objetivos repetitivos.",
+  "pub": "The 3DO Company",
+  "reception_en": "Critics gave Operation Green mixed-to-negative reviews, acknowledging its accessible portable top-down action while faulting repetitive mission design, stiff aiming, and brief campaign length.",
+  "reception_pt": "A crítica recebeu Operation Green de forma mista a negativa, reconhecendo a ação aérea acessível no portátil, mas criticando missões repetitivas, mira rígida e campanha curta.",
+  "sources": "Libretro DB · Wikipedia (Army Men: Operation Green)",
+  "story_en": "Developed by Pocket Studios and published by The 3DO Company in 2001, Army Men: Operation Green is the second entry in the plastic-soldier franchise to hit the Game Boy Advance. Shifting to a crisp top-down perspective, players guide green troopers through combat missions against the rival Tan army using rifles, grenades, and heavy weaponry. It arrived just months after Army Men Advance during 3DO's rapid multi-platform expansion of the toy-inspired series.",
+  "story_pt": "Desenvolvido pela Pocket Studios e publicado pela The 3DO Company em 2001, Army Men: Operation Green é o segundo jogo da franquia de soldadinhos de plástico no Game Boy Advance. Em perspectiva aérea, o jogador guia tropas verdes em missões contra o exército bege usando rifles, granadas e armamento pesado. O título chegou poucos meses após Army Men Advance, em meio à rápida expansão multiplataforma da série pela 3DO.",
+  "trivia_en": "3DO released two separate top-down Army Men games on the Game Boy Advance in 2001 alone, swapping developers from DC Studios to Pocket Studios for Operation Green.",
+  "trivia_pt": "A 3DO lançou dois jogos distintos de Army Men com visão aérea para Game Boy Advance apenas em 2001, trocando o estúdio da DC Studios para a Pocket Studios em Operation Green.",
+  "x_to_y": [
+    {
+      "game": "Army Men Advance (GBA)",
+      "reason_en": "The first GBA top-down installment starring Sarge and Vikki Grimm against General Plastro.",
+      "reason_pt": "O primeiro capítulo portátil da série, estrelado por Sarge e Vikki Grimm contra o General Plastro.",
+      "type": "series"
+    },
+    {
+      "game": "Army Men: Turf Wars (GBA)",
+      "reason_en": "Continues the handheld's overhead plastic-warfare formula with updated visuals and vehicles.",
+      "reason_pt": "Dá sequência à fórmula portátil de combate aéreo com soldadinhos, trazendo visuais e veículos atualizados.",
+      "type": "series"
+    },
+    {
+      "game": "Medal of Honor: Infiltrator (GBA)",
+      "reason_en": "Offers a tighter, more polished top-down GBA shooter experience if you enjoy overhead combat.",
+      "reason_pt": "Oferece um jogo de tiro aéreo mais polido e tático no GBA para quem curte o estilo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Army Men - Operation Green",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

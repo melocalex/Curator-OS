@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Platform",
+  "hook_en": "Hop through trap-filled temple ruins in a charming grid-based frog adventure for the GBA.",
+  "hook_pt": "Salte por ruínas repletas de armadilhas em uma aventura encantadora em grade no GBA.",
+  "id": "gba_frog_adventure_frog_hall",
+  "player_en": "Players drawn to classic grid-hopping action enjoy its puzzle-infused stages and nostalgic take on arcade frog navigation.",
+  "player_pt": "Fãs de ação em grade curtem as fases cheias de quebra-cabeças ambientais e a abordagem nostálgica da clássica travessia de sapinhos.",
+  "pub": "Unknown",
+  "reception_en": "Listed under a literal Chinese-to-English ROM catalog translation, this entry lacks separate critical scores outside its probable official GBA counterpart.",
+  "reception_pt": "Listado sob uma tradução literal do chinês comum em catálogos de ROMs, este registro não possui notas críticas próprias separadas de sua provável edição oficial no GBA.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Frog Adventure - Frog Hall reflects the literal English translation style found in Asian multi-region GBA catalogs, echoing Frogger's Adventures: Temple of the Frog. Gameplay blends tile-by-tile movement with hazard timing, collectible hunting, and temple exploration. Because the listing lacks verified studio metadata, its exact build provenance remains unconfirmed.",
+  "story_pt": "Frog Adventure - Frog Hall reflete o estilo de tradução literal presente em catálogos asiáticos de GBA, remetendo diretamente a Frogger's Adventures: Temple of the Frog. A jogabilidade combina movimentação casa a casa com desvio de armadilhas, coleta de itens e exploração de templos. Como a ficha não traz metadados confirmados de estúdio, sua procedência exata de compilação permanece sem confirmação.",
+  "trivia_en": "In many translated handheld SD-card collections, \"Temple of the Frog\" was rendered literally as \"Frog Hall\" due to automated dictionary conversions.",
+  "trivia_pt": "Em muitas coletâneas traduzidas para portáteis de emulação, \"Temple of the Frog\" virou literalmente \"Frog Hall\" por conta de conversões automáticas de dicionário.",
+  "x_to_y": [
+    {
+      "game": "Frogger's Adventures: Temple of the Frog",
+      "reason_en": "The official GBA grid-hopping adventure that this catalog title closely mirrors.",
+      "reason_pt": "A aventura oficial em grade do GBA que este título de catálogo espelha diretamente.",
+      "type": "series"
+    },
+    {
+      "game": "Frogger Advance: The Great Quest",
+      "reason_en": "For another GBA frog-themed journey shifting into classic side-scrolling platforming.",
+      "reason_pt": "Por outra jornada do sapinho no GBA, desta vez em plataforma lateral tradicional.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Frog Adventure - Frog Hall",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

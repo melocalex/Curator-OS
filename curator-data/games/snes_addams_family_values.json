@@ -1,0 +1,36 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Action",
+  "hook_en": "Zap ghouls as Uncle Fester in a surprisingly Zelda-like top-down Addams Family adventure.",
+  "hook_pt": "Eletrocute monstros como o Tio Fester em uma surpreendente aventura aérea estilo Zelda da Família Addams.",
+  "id": "snes_addams_family_values",
+  "player_en": "Retro explorers praise its unexpected Zelda-inspired dungeons and moody soundtrack, despite cryptic backtracking.",
+  "player_pt": "Exploradores retrô elogiam as masmorras inspiradas em Zelda e a trilha sombria, apesar das idas e vindas confusas.",
+  "pub": "Ocean Software",
+  "reception_en": "Surprised critics in 1995 by ditching side-scrolling tropes for a moody overhead action-RPG structure, though vague clues tested patience.",
+  "reception_pt": "Surpreendeu críticos em 1995 ao trocar a plataforma lateral por uma estrutura sombria de RPG de ação visto de cima, embora pistas vagas testassem a paciência.",
+  "sources": "Libretro DB · Wikipedia (Addams Family Values (video game))",
+  "story_en": "Loosely adapted from the 1993 sequel film by Ocean Software in 1995, Addams Family Values reinvents the series as an overhead action-adventure. Armed with crackling finger lightning and quirky gadgets, Uncle Fester scours creepy estates, swamps, and dungeons to save baby Pubert from gold-digger Debbie Jellinsky.",
+  "story_pt": "Livremente adaptado do filme de 1993 pela Ocean Software em 1995, Addams Family Values reinventa a série como uma aventura de ação vista de cima. Armado com raios nos dedos e bugigangas excêntricas, o Tio Fester explora propriedades sombrias, pântanos e masmorras para salvar o bebê Pubert de Debbie Jellinsky.",
+  "trivia_en": "From heart containers to sword-like melee swipes and puzzle switches, its overhead design clearly echoes A Link to the Past.",
+  "trivia_pt": "Dos recipientes de coração aos interruptores de quebra-cabeça, seu design em visão superior presta clara homenagem a A Link to the Past.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "reason_en": "The SNES overhead adventure masterpiece that shaped its dungeon design.",
+      "reason_pt": "A obra-prima do SNES que inspirou diretamente sua estrutura de exploração e masmorras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Addams Family",
+      "reason_en": "Ocean's earlier side-scrolling entry exploring the family mansion.",
+      "reason_pt": "O jogo anterior da Ocean em progressão lateral pela mansão da família.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Addams Family Values",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Extended Play Productions",
+  "genre": "Sports",
+  "hook_en": "Kick off the EA Sports soccer revolution with isometric pitches, roaring crowds, and classic 1990s multiplayer thrills.",
+  "hook_pt": "Dê o pontapé inicial na revolução do futebol da EA Sports com campo isométrico, torcida vibrante e disputas clássicas.",
+  "id": "snes_fifa_international_soccer",
+  "player_en": "Nostalgic players still smile at standing in front of the goalkeeper on goal kicks and sliding diagonally across the isometric turf.",
+  "player_pt": "Jogadores nostálgicos ainda riem ao lembrar do truque de ficar na frente do goleiro no tiro de meta e dos carrinhos no campo isométrico.",
+  "pub": "EA Sports",
+  "reception_en": "Hailed upon debut for revolutionizing console soccer with its isometric camera angle, TV-style presentation, and massive commercial success.",
+  "reception_pt": "Aclamado no lançamento por revolucionar o futebol nos consoles com câmera isométrica, apresentação televisiva e enorme sucesso comercial.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (FIFA International Soccer)",
+  "story_en": "Developed by EA Canada's Extended Play Productions and originally launched in late 1993, FIFA International Soccer broke away from traditional top-down and side-view soccer games with a bold isometric perspective. Arriving on the Super Nintendo soon after, it delivered roaring crowd samples, instant replays, and frantic four-player multiplayer via multitap.",
+  "story_pt": "Desenvolvido pela Extended Play Productions da EA Canada e lançado originalmente no fim de 1993, FIFA International Soccer rompeu com as câmeras tradicionais ao adotar uma visão isométrica ousada. Chegando ao Super Nintendo logo depois, trouxe áudio vibrante de estádio, replays instantâneos e partidas para quatro jogadores com multitap.",
+  "trivia_en": "Because EA did not yet license FIFPRO player names for this debut entry, squads featured fictionalized names—including several EA developers hidden on the pitch.",
+  "trivia_pt": "Como a EA ainda não tinha licença dos nomes dos atletas nesta estreia, os times traziam nomes fictícios — incluindo vários desenvolvedores do jogo escondidos em campo.",
+  "x_to_y": [
+    {
+      "game": "FIFA Soccer 96",
+      "reason_en": "Upgrades the SNES formula with real player names, club teams, and sharper controls.",
+      "reason_pt": "Evolui a fórmula no SNES com nomes reais de atletas, clubes e controles mais refinados.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer",
+      "reason_en": "Konami's 16-bit rival that challenged EA's isometric crown with fluid arcade precision.",
+      "reason_pt": "O rival da Konami em 16 bits que desafiou o reinado da EA com precisão arcade fluida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "FIFA International Soccer",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

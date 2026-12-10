@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure translated GBA catalog listing whose original handheld release remains a mystery.",
+  "hook_pt": "Um registro obscuro e traduzido do catálogo de GBA cujo lançamento original permanece um mistério.",
+  "id": "gba_heat_fall",
+  "player_en": "Archivists and multicart explorers mostly encounter this title while sorting through machine-translated ROM collections.",
+  "player_pt": "Arquivistas e exploradores de coletâneas costumam encontrar esse nome ao organizar catálogos retrô traduzidos automaticamente.",
+  "pub": "Unknown",
+  "reception_en": "No documented contemporary reviews exist under this English-translated catalog name.",
+  "reception_pt": "Não há registros de análises contemporâneas documentadas sob esse título traduzido de catálogo.",
+  "sources": "GBA Catalog Listing",
+  "story_en": "Listed in retro compilation databases under the machine-translated title \"Heat Fall,\" this entry lacks verified developer, publisher, and release metadata in Western archives. Like many similarly named entries, it likely originated from an Asian GBA release whose title was translated literally during cataloging.",
+  "story_pt": "Listado em bancos de dados retrô sob o título traduzido \"Heat Fall\", este registro não possui desenvolvedora, publicadora ou ano confirmados nos acervos ocidentais. Como outros nomes parecidos, provavelmente vem de um título asiático de GBA traduzido literalmente na catalogação.",
+  "trivia_en": "Compiled retro handheld sets often preserve literal machine translations of Japanese or Chinese titles, creating intriguing catalog mysteries like this one.",
+  "trivia_pt": "Coletâneas retrô de portáteis frequentemente mantêm traduções literais de nomes japoneses ou chineses, criando enigmas curiosos de catálogo como este.",
+  "x_to_y": [
+    {
+      "game": "Boktai: The Sun Is in Your Hand",
+      "reason_en": "If you enjoy quirky Japanese-led GBA action adventures with memorable themes.",
+      "reason_pt": "Para quem curte jogos de ação japoneses criativos e cheios de personalidade no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega Man Zero",
+      "reason_en": "Delivers tight, fast-paced GBA action if you are browsing the library for proven classics.",
+      "reason_pt": "Entrega ação rápida e precisa no GBA para quem busca clássicos consagrados do portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Heat fall",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

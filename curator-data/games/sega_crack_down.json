@@ -1,0 +1,36 @@
+{
+  "dev": "Sage's Creation / Sega",
+  "genre": "Shooter",
+  "hook_en": "Plant time bombs in split-screen tactical corridors and race out before the entire complex blows.",
+  "hook_pt": "Plante bombas em corredores táticos de tela dividida e fuja antes que todo o complexo vá pelos ares.",
+  "id": "sega_crack_down",
+  "player_en": "Co-op fans love its clever split-screen map view, tense countdown escapes, and unmistakable early-Mega Drive arcade grit.",
+  "player_pt": "Fãs de modo cooperativo curtem o mapa em tela dividida, as fugas tensas no limite do tempo e o visual cru dos primeiros anos do Mega Drive.",
+  "pub": "Sega",
+  "reception_en": "Moderately well received as an early Genesis arcade port, praised for two-player co-op even as critics noted its short length and simple visuals.",
+  "reception_pt": "Teve recepção moderada como conversão inicial de arcade no Mega Drive, elogiada pelo cooperativo para dois jogadores apesar da duração curta e gráficos simples.",
+  "sources": "Libretro DB · Wikipedia (Crack Down)",
+  "story_en": "Based on Sega's 1989 arcade original, Crack Down reached the Mega Drive in 1990 (1991 in the West) courtesy of Sage's Creation and Sega. Agents Ben and Andy infiltrate cyborg-infested bases in top-down action stages, planting explosives at marked nodes before sprinting for the exit as alarms blare.",
+  "story_pt": "Baseado no arcade da Sega de 1989, Crack Down chegou ao Mega Drive em 1990 (1991 no Ocidente) com adaptação da Sage's Creation. Os agentes Ben e Andy invadem bases tomadas por ciborgues em visão aérea, instalando explosivos em pontos-chave antes de dispararem para a saída com o alarme tocando.",
+  "trivia_en": "To preserve the arcade cabinet's wide tactical radar even in solo play, the Mega Drive port permanently splits the screen vertically with a large radar and status panel.",
+  "trivia_pt": "Para manter o radar tático amplo do fliperama mesmo jogando sozinho, a versão de Mega Drive divide a tela permanentemente com um grande mapa e painel de status.",
+  "x_to_y": [
+    {
+      "game": "ESWAT: City Under Siege",
+      "reason_en": "Another early Sega arcade-to-Genesis futuristic policing action conversion.",
+      "reason_pt": "Outra conversão futurista de ação policial dos fliperamas da Sega para os primeiros anos do Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gain Ground",
+      "reason_en": "Early Sega arcade tactical top-down action port revered for its strategic co-op.",
+      "reason_pt": "Outro port tático de arcade da Sega em visão aérea muito querido pelo cooperativo estratégico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Crack Down",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

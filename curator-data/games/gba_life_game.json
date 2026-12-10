@@ -1,0 +1,37 @@
+{
+  "dev": "Takara",
+  "genre": "Board",
+  "hook_en": "Spin the wheel, pick a career, and chase fortune or funny mishaps in Japan's beloved Jinsei Game board series.",
+  "hook_pt": "Gire a roleta, escolha uma carreira e encare altos e baixos na famosa versão japonesa do Jogo da Vida para GBA.",
+  "id": "gba_life_game",
+  "player_en": "Japanese board-game fans cherish Jinsei Game Advance for its cozy couch-passing multiplayer and quirky life events.",
+  "player_pt": "Fãs japoneses de jogos de tabuleiro adoram Jinsei Game Advance pelo multiplayer local divertido e pelos eventos inesperados da vida.",
+  "pub": "Takara",
+  "reception_en": "Well-established in Japan as part of Takara's long-running Jinsei Game line, offering simple, family-friendly digital board play.",
+  "reception_pt": "Bem estabelecido no Japão dentro da longa linha Jinsei Game da Takara, oferecendo uma adaptação digital acessível para jogar em família.",
+  "release_date": "2002-11-21",
+  "sources": "Curator Historical Knowledge (Translation of Jinsei Game Advance / Life Game, Takara 2002 GBA)",
+  "story_en": "'Life game' is the literal translation of Jinsei Game Advance, Takara's 2002 GBA edition of the Japanese counterpart to The Game of Life. Up to four players pass the handheld or link up, spinning through school days, careers, marriage, and surprise detours filled with tongue-in-cheek Japanese humor.",
+  "story_pt": "'Life game' traduz literalmente Jinsei Game Advance, edição de 2002 da Takara para a versão japonesa de O Jogo da Vida no GBA. Até quatro pessoas compartilham o portátil ou usam cabo link para girar a roleta e encarar estudos, profissões, casamento e reviravoltas bem-humoradas.",
+  "trivia_en": "Takara first adapted The Game of Life for Japan in 1968, and the Jinsei Game series became a staple across nearly every Nintendo console and handheld.",
+  "trivia_pt": "A Takara lançou o Jinsei Game no Japão em 1968, transformando a série em presença garantida em quase todos os consoles e portáteis da Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Dokapon: Monster Hunter",
+      "reason_en": "Board-driven GBA adventure blending dice rolls with mischievous multiplayer rivalry.",
+      "reason_pt": "Aventura de tabuleiro no GBA que mistura dados, estratégia e rivalidade entre jogadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Monopoly",
+      "reason_en": "Classic digital tabletop adaptation built for pass-and-play GBA sessions.",
+      "reason_pt": "Adaptação clássica de tabuleiro ideal para partidas compartilhadas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Life game",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

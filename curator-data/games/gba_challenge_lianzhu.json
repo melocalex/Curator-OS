@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Board / Puzzle",
+  "hook_en": "Line up five stones in a row and outthink the CPU in this Chinese-titled GBA Renju & Gomoku challenge!",
+  "hook_pt": "Alinhe cinco peças seguidas e supere a inteligência artificial neste desafio portátil de Renju e Gomoku!",
+  "id": "gba_challenge_lianzhu",
+  "player_en": "Abstract-board fans appreciate crisp, zero-distraction five-in-a-row matches with adjustable AI skill levels on the go.",
+  "player_pt": "Fãs de tabuleiros abstratos apreciam partidas limpas de cinco-em-linha sem distrações e com níveis ajustáveis de dificuldade no bolso.",
+  "pub": "Unknown",
+  "reception_en": "A quiet, traditional strategy release tailored for East Asian board-game enthusiasts looking for portable Renju practice.",
+  "reception_pt": "Um título estratégico discreto e tradicional, voltado a entusiastas asiáticos de jogos de tabuleiro em busca de treino portátil de Renju.",
+  "sources": "Retro ROM Catalog",
+  "story_en": "\"Challenge Lianzhu\" refers to a Chinese-catalog GBA board game centered on Lianzhu—better known internationally as Renju or Gomoku (Five in a Row). Using black and white stones on a gridded board, players race to align five pieces horizontally, vertically, or diagonally while blocking their opponent's traps.",
+  "story_pt": "\"Challenge Lianzhu\" refere-se a um jogo de tabuleiro de catálogo chinês no GBA focado em Lianzhu — conhecido mundialmente como Renju ou Gomoku (Cinco em Linha). Usando pedras pretas e brancas em uma grade, os jogadores tentam alinhar cinco peças enquanto bloqueiam as armadilhas do oponente.",
+  "trivia_en": "Competitive Renju adds special opening and foul rules for the black player to balance out first-move advantage over casual Gomoku.",
+  "trivia_pt": "O Renju competitivo adiciona regras especiais de abertura e faltas para as peças pretas para equilibrar a vantagem de quem joga primeiro no Gomoku.",
+  "x_to_y": [
+    {
+      "game": "Hikaru no Go",
+      "reason_en": "Brings intense Go board-stone strategy and tournament drama to the GBA.",
+      "reason_pt": "Leva estratégia intensa com pedras pretas e brancas de Go e drama de torneios ao GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Chessmaster",
+      "reason_en": "Offers the classic Western board-strategy counterpart with deep tutorials on GBA.",
+      "reason_pt": "Oferece a contraparte clássica ocidental de estratégia em tabuleiro com ótimos tutoriais no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Challenge Lianzhu",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "GAU Entertainment",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot a sleek mech and its autonomous motorcycle drone through dazzling 16-bit parallax warzones in one of the Mega Drive's boldest technical showcases.",
+  "hook_pt": "Pilote um mecha ágil e sua moto autônoma por cenários de guerra com paralaxe impressionante em uma das maiores vitrines técnicas do Mega Drive.",
+  "id": "sega_ex_ranza",
+  "player_en": "Players praise the strategic partnership between mech and cycle, the pseudo-3D wireframe briefings, and the crisp 6-button controller responsiveness.",
+  "player_pt": "Jogadores elogiam a parceria estratégica entre o mecha e a moto, os briefings em wireframe 3D e a resposta precisa nos controles de 6 botões.",
+  "pub": "Sega",
+  "reception_en": "Widely admired by critics and hardware enthusiasts for squeezing extraordinary color depth and multi-layered parallax out of the Sega Genesis.",
+  "reception_pt": "Amplamente admirado pela crítica e por entusiastas de hardware por extrair profundidade de cores e múltiplas camadas de paralaxe do Mega Drive.",
+  "sources": "Libretro DB",
+  "story_en": "Released as Ranger X in the West in 1993, Ex-Ranza was developed by GAU Entertainment—a studio formed by former Wolf Team staff—and published by Sega. Players control a solar-powered mecha alongside Ex-Up, a transforming motorcycle unit that can be ridden or commanded independently to clear hostile alien terrain.",
+  "story_pt": "Lançado no Ocidente como Ranger X em 1993, Ex-Ranza foi desenvolvido pela GAU Entertainment — estúdio formado por ex-integrantes da Wolf Team — e publicado pela Sega. O jogador controla um mecha movido a energia solar ao lado da Ex-Up, uma moto transformável que pode ser pilotada ou guiada de forma independente em terrenos alienígenas.",
+  "trivia_en": "The game uses clever palette-cycling and shadow/highlight tricks on the Mega Drive VDP to display far more colors on screen than the console's standard 64-color limit.",
+  "trivia_pt": "O jogo usa truques engenhosos de ciclo de paleta e sombras no VDP do Mega Drive para exibir muito mais cores na tela do que o limite padrão de 64 cores do console.",
+  "x_to_y": [
+    {
+      "game": "Assault Suits Leynos (Target Earth)",
+      "reason_en": "Shares intense tactical 16-bit mech combat and heavy military atmosphere.",
+      "reason_pt": "Compartilha combate tático intenso com mechas em 16 bits e atmosfera militar pesada.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gunstar Heroes",
+      "reason_en": "Matches Ex-Ranza's explosive pacing and jaw-dropping Mega Drive technical wizardry.",
+      "reason_pt": "Iguala o ritmo explosivo e os efeitos técnicos impressionantes no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Ex-Ranza",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

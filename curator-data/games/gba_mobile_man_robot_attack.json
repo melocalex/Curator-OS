@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Enter mechanized skirmishes in this obscure translated catalog entry pointing to a GBA robot-combat title.",
+  "hook_pt": "Entre em combates mecanizados neste registro obscuro de catálogo que remete a um jogo de batalha de robôs no GBA.",
+  "id": "gba_mobile_man_robot_attack",
+  "player_en": "Archivists encounter this name in legacy Chinese-translated GBA ROM lists filled with mecha and sci-fi action releases.",
+  "player_pt": "Arquivistas encontram esse nome em listas antigas de ROMs de GBA traduzidas do chinês cheias de jogos de ação mecha e ficção científica.",
+  "pub": "Unknown",
+  "reception_en": "No dedicated reviews exist under this rough catalog translation, as its exact underlying Japanese or Western release is unverified.",
+  "reception_pt": "Não há análises dedicadas sob esta tradução aproximada de catálogo, já que o lançamento original exato não está verificado.",
+  "sources": "Curator OS Catalog (unverified translated title variant)",
+  "story_en": "Recorded as \"Mobile man-robot attack,\" this entry reflects a literal translation of a Japanese or Chinese catalog string for a mecha or robot-action Game Boy Advance game. Mecha-themed strategy and action games—ranging from Super Robot Wars and Medabots to Gundam tie-ins—formed a huge pillar of Japan's GBA software library. Without confirmed release identifiers, this catalog entry stands as an unverified regional placeholder.",
+  "story_pt": "Registrado como \"Mobile man-robot attack\", este item reflete uma tradução literal de catálogo para algum jogo de ação ou combate com robôs no Game Boy Advance. Títulos de mechas — de Super Robot Wars e Medabots a adaptações de Gundam — formaram um grande pilar da biblioteca japonesa do portátil. Sem identificadores oficiais confirmados, o registro permanece como uma entrada regional não verificada.",
+  "trivia_en": "Literal translations of \"Kidou\" (Mobile) and \"Robo\" frequently produced quirky English machine-translated titles across early 2000s ROM databases.",
+  "trivia_pt": "Traduções literais de termos como \"Kidou\" (Móvel) e \"Robo\" geravam títulos curiosos em inglês nos bancos de ROMs do início dos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Mobile Suit Gundam Seed: Tomo to Kimi to Koko de",
+      "reason_en": "An authentic Japanese GBA mecha action release set in the Gundam Seed universe.",
+      "reason_pt": "Um lançamento japonês autêntico de ação mecha no GBA ambientado no universo Gundam Seed.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Custom Robo GX",
+      "reason_en": "Offers brisk robot-customization skirmishes designed specifically for the Game Boy Advance.",
+      "reason_pt": "Oferece combates ágeis com personalização de robôs criados especialmente para o GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Mobile man-robot attack",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

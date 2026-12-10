@@ -1,0 +1,37 @@
+{
+  "dev": "Bit Managers",
+  "genre": "Platform",
+  "hook_en": "Guide brave blue Smurfs past Gargamel's traps in a colorful handheld village rescue.",
+  "hook_pt": "Guie os destemidos Smurfs azuis pelas armadilhas de Gargamel em um resgate colorido no GBA.",
+  "id": "gba_the_smurfs",
+  "player_en": "European retro players fondly remember Bit Managers' crisp pixel art and classic Peyo comic atmosphere from their Infogrames handheld era.",
+  "player_pt": "Jogadores retrô europeus lembram com carinho da pixel art caprichada da Bit Managers e do clima fiel aos quadrinhos clássicos de Peyo.",
+  "pub": "Infogrames",
+  "reception_en": "GBA Smurf platforming earned mixed-to-pleasant notices for faithful cartoon visuals and simple, family-friendly level design.",
+  "reception_pt": "Os jogos dos Smurfs no GBA receberam avaliações mistas porém simpáticas pelo visual fiel aos quadrinhos e fases acessíveis para toda a família.",
+  "release_date": "2002",
+  "sources": "Curator OS GBA Catalog · The Revenge of the Smurfs (GBA) · Wikipedia (The Smurfs (video game))",
+  "story_en": "While Ubisoft later brought a 2011 Smurfs tie-in exclusively to the Nintendo DS, the Game Boy Advance hosted classic 2D Smurf adventures—notably Infogrames and Bit Managers' 2002 release The Revenge of the Smurfs. Players leap across woodland hazards, gather sarsaparilla berries, and rescue fellow Smurfs from Gargamel's schemes.",
+  "story_pt": "Embora a Ubisoft tenha lançado posteriormente uma adaptação cinematográfica exclusiva para o Nintendo DS em 2011, o Game Boy Advance abrigou aventuras clássicas em 2D como The Revenge of the Smurfs, de 2002, pela Infogrames e Bit Managers. O jogador salta por perigos da floresta, coleta frutinhas e resgata outros Smurfs dos planos de Gargamel.",
+  "trivia_en": "Spanish developer Bit Managers became Infogrames' go-to studio for European comic adaptations on Nintendo handhelds, crafting Smurfs, Asterix, and Tintin titles.",
+  "trivia_pt": "O estúdio espanhol Bit Managers tornou-se o braço favorito da Infogrames para adaptar quadrinhos europeus nos portáteis da Nintendo, assinando títulos dos Smurfs, Asterix e Tintim.",
+  "x_to_y": [
+    {
+      "game": "Asterix & Obelix: Bash Them All!",
+      "reason_en": "Another Bit Managers GBA adaptation of a beloved European comic icon.",
+      "reason_pt": "Outra adaptação da Bit Managers no GBA baseada em um clássico dos quadrinhos europeus.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Smurfs (Nintendo DS)",
+      "reason_en": "Later Ubisoft handheld entry tied to the 2011 animated feature.",
+      "reason_pt": "Título portátil posterior da Ubisoft ligado ao longa animado de 2011.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "The Smurfs",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

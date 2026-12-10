@@ -1,0 +1,36 @@
+{
+  "dev": "Toaplan",
+  "genre": "Shoot'em Up",
+  "hook_en": "Outsmart alien armadas with a tactical power-up bar and blazing dual modes in Toaplan's razor-sharp 1993 Mega Drive arcade conversion.",
+  "hook_pt": "Domine armadas alienígenas usando uma barra tática de melhorias e dois modos de jogo nesta conversão afiada da Toaplan de 1993.",
+  "id": "sega_slap_fight_md",
+  "player_en": "Shmup purists revere Slap Fight MD for its rock-solid arcade port plus the legendary \"MD Special\" arrange mode scored by Yuzo Koshiro.",
+  "player_pt": "Puristas de shmup reverenciam Slap Fight MD pela fidelidade ao arcade e pelo lendário modo exclusivo \"MD Special\", com trilha de Yuzo Koshiro.",
+  "pub": "Tengen / Toaplan",
+  "reception_en": "Praised as one of the finest vertical shooters in the Japanese Mega Drive catalog, celebrated especially for its exclusive arranged soundtrack and remixed campaign.",
+  "reception_pt": "Elogiado como um dos melhores shooters verticais do catálogo japonês do Mega Drive, celebrado especialmente pela campanha remixada e trilha sonora exclusiva.",
+  "sources": "Libretro DB · Wikipedia (Slap Fight)",
+  "story_en": "Developed and published in-house by Toaplan (with Tengen distributing in Japan) in 1993, Slap Fight MD brought the studio's influential 1986 arcade shooter Alcon/Slap Fight home to the Mega Drive. Piloting the SW475 starfighter over planet Theron, players collect star tokens to advance an active Gradius-style power gauge for speed, lasers, wings, or homing missiles. Beyond the faithful arcade mode, Toaplan crafted a brand-new \"MD Special\" mode with altered enemy waves and fresh bosses.",
+  "story_pt": "Desenvolvido pela própria Toaplan (com distribuição da Tengen no Japão) em 1993, Slap Fight MD levou ao Mega Drive o influente shooter de arcade de 1986 conhecido no Ocidente como Alcon. Pilotando a nave SW475 sobre o planeta Theron, o jogador coleta estrelas para escolher melhorias em uma barra estilo Gradius, equipando lasers, asas extras ou mísseis teleguiados. Além do modo arcade fiel, a Toaplan criou o inédito modo \"MD Special\" com novas ondas de inimigos e chefes.",
+  "trivia_en": "Legendary composer Yuzo Koshiro wrote the thunderous soundtrack for the exclusive Slap Fight MD Special mode—a crown jewel for Genesis FM-synth fans.",
+  "trivia_pt": "O lendário compositor Yuzo Koshiro assinou a trilha sonora eletrizante do modo exclusivo MD Special — uma verdadeira joia para fãs do chip de som FM do Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Truxton",
+      "reason_en": "Another iconic Toaplan vertical shooter showcasing blistering action on Mega Drive.",
+      "reason_pt": "Outro shooter vertical icônico da Toaplan cheio de ação intensa no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Fire Shark",
+      "reason_en": "Continues Toaplan's signature high-intensity arcade shmup legacy on Sega 16-bit hardware.",
+      "reason_pt": "Continua o legado explosivo dos shmups de arcade da Toaplan no console da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Slap Fight MD",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

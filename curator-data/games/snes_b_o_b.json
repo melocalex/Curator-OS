@@ -1,0 +1,36 @@
+{
+  "dev": "Gray Matter",
+  "genre": "Action",
+  "hook_en": "Blast alien bugs and burn fuel in your jetpack as a teenage robot stranded on an asteroid trying to borrow a ride for date night.",
+  "hook_pt": "Detone insetos alienígenas e use seu jetpack como um robô adolescente preso num asteroide tentando arrumar carona para um encontro.",
+  "id": "snes_b_o_b",
+  "player_en": "Retro players appreciate its Saturday-morning sci-fi humor and quirky gadgets like springs and helicopters, though late-stage maze pacing slows things down.",
+  "player_pt": "Jogadores retrô apreciam o humor sci-fi animado e apetrechos como molas e hélices, embora o ritmo labiríntico das fases finais canse um pouco.",
+  "pub": "Electronic Arts",
+  "reception_en": "Earned favorable reviews in 1993 for witty personality, distinct gadgets, and colorful 16-bit animation across both Genesis and SNES.",
+  "reception_pt": "Recebeu boas críticas em 1993 pela personalidade bem-humorada, apetrechos variados e animação colorida tanto no Mega Drive quanto no SNES.",
+  "sources": "Libretro DB; Wikipedia (B.O.B. (video game))",
+  "story_en": "Published by Electronic Arts in 1993 (and titled Space Funky B.O.B. in Japan), B.O.B. follows a teenage robot who wrecks his dad's space cruiser en route to pick up his girlfriend. Stranded on an asteroid planet, B.O.B. blasts alien critters using blasters, flame shots, and single-use remote gadgets to find a replacement ship.",
+  "story_pt": "Publicado pela Electronic Arts em 1993 (como Space Funky B.O.B. no Japão), B.O.B. acompanha um robô adolescente que bate a nave do pai a caminho de buscar a namorada. Preso em um planeta asteroide, B.O.B. enfrenta criaturas com armas de plasma, lança-chamas e apetrechos portáteis para conseguir outra nave.",
+  "trivia_en": "A sequel titled B.O.B. II entered development before being quietly cancelled, leaving the cheeky robot as a one-hit 16-bit cult curio.",
+  "trivia_pt": "Uma sequência chamada B.O.B. II chegou a entrar em desenvolvimento antes de ser cancelada, deixando o robô como um clássico cult único dos 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "Wacky 16-bit sci-fi run-and-gun action brimming with irreverent attitude and weird gadgets.",
+      "reason_pt": "Ação 16-bit sci-fi cheia de atitude irreverente, humor absurdo e armas malucas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Plok",
+      "reason_en": "Quirky, colorful SNES action-platformer loaded with imaginative limbs and power-up transformations.",
+      "reason_pt": "Plataforma de ação colorido e inventivo no SNES repleto de transformações criativas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "B.O.B.",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

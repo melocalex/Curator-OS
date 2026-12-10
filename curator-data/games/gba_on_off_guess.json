@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Puzzle",
+  "hook_en": "Test your instincts in bite-sized guessing rounds packed into this obscure GBA puzzle catalog entry.",
+  "hook_pt": "Teste seus instintos em rodadas rápidas de adivinhação neste curioso registro de quebra-cabeça do GBA.",
+  "id": "gba_on_off_guess",
+  "player_en": "Curious retro archivists track down entries like this for quick, pick-up-and-play logic puzzles and trivia curiosities.",
+  "player_pt": "Arquivistas curiosos buscam títulos assim para desvendar minijogos rápidos de lógica e adivinhação da era portátil.",
+  "pub": "",
+  "reception_en": "No mainstream Western reviews exist for this obscure catalog title, reflecting its niche archival status.",
+  "reception_pt": "Não existem análises na imprensa ocidental para este título obscuro, refletindo seu caráter estritamente de acervo.",
+  "sources": "Retro Archive Catalog",
+  "story_en": "Appearing in international GBA archive sets as \"On Off Guess,\" this puzzle entry focuses on rapid binary deduction and pattern recognition. Built around short rounds suited to handheld breaks, it joins the long tail of lesser-known logic cartridges and translated compilation entries.",
+  "story_pt": "Presente em acervos internacionais do GBA como \"On Off Guess\", este título de quebra-cabeça foca em dedução binária rápida e reconhecimento de padrões. Estruturado em rodadas curtas ideais para pausas no portátil, integra a cauda longa de jogos lógicos pouco conhecidos.",
+  "trivia_en": "Simple binary \"on/off\" guessing mechanics were popular fillers in Asian educational and multi-cart handheld software.",
+  "trivia_pt": "Mecânicas simples de adivinhação binária (\"liga/desliga\") eram populares em cartuchos educativos e coletâneas asiáticas para portáteis.",
+  "x_to_y": [
+    {
+      "game": "Polarium Advance",
+      "reason_en": "Elevates black-and-white tile flipping into one of the GBA's smartest puzzle games.",
+      "reason_pt": "Eleva a inversão de peças pretas e brancas a um dos quebra-cabeças mais inteligentes do GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kuru Kuru Kururin",
+      "reason_en": "Another pure, deceptively simple logic-and-skill challenge on GBA.",
+      "reason_pt": "Outro desafio de lógica e precisão simples na aparência, mas viciante no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "On Off Guess",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

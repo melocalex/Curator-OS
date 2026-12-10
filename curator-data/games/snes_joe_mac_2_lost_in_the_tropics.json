@@ -1,0 +1,43 @@
+{
+  "dev": "Data East",
+  "genre": "Platform",
+  "hook_en": "Hunt stolen crown jewels, upgrade your cave home, and even start a Stone Age family in this surprisingly deep SNES sequel!",
+  "hook_pt": "Recupere coroas roubadas, melhore sua caverna e até forme uma família pré-histórica nesta sequência surpreendentemente rica do SNES!",
+  "id": "snes_joe_mac_2_lost_in_the_tropics",
+  "player_en": "Players love how it evolves beyond arcade brawling into a charming platform-adventure with village shops, secret exits, and life-sim touches.",
+  "player_pt": "Jogadores adoram como o título evolui além do arcade para uma aventura de plataforma cheia de charme, com vila, lojas, rotas secretas e toques de simulação.",
+  "pub": "Data East",
+  "reception_en": "Critics praised Joe & Mac 2: Lost in the Tropics in 1994 for expanding the original formula with sharper visuals, varied stage paths, and quirky town mechanics.",
+  "reception_pt": "A crítica elogiou Joe & Mac 2: Lost in the Tropics em 1994 por expandir a fórmula original com visual mais caprichado, caminhos alternativos nas fases e mecânicas criativas na vila.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Joe & Mac 2: Lost in the Tropics)",
+  "story_en": "Developed and published by Data East exclusively for the Super Nintendo in 1994, Joe & Mac 2: Lost in the Tropics sends the caveman duo after seven magical crowns stolen by the mischievous Gork. Alongside two-player platforming stages and boss fights, players visit their tribe's village to buy upgrades, gift items, get married, and raise a kid.",
+  "story_pt": "Desenvolvido e publicado pela Data East exclusivamente para o Super Nintendo em 1994, Joe & Mac 2: Lost in the Tropics envia a dupla atrás de sete coroas mágicas roubadas pelo vilão Gork. Entre fases cooperativas e chefes, os heróis visitam a vila para comprar melhorias, dar presentes, casar e até ter um filho.",
+  "trivia_en": "Because Data East treated Congo's Caper as an intermediate follow-up, European publisher Elite Systems released this game in PAL territories as Joe & Mac 3: Lost in the Tropics.",
+  "trivia_pt": "Como a Data East considerava Congo's Caper um capítulo intermediário, o jogo foi lançado na Europa pela Elite Systems com o título Joe & Mac 3: Lost in the Tropics.",
+  "x_to_y": [
+    {
+      "game": "Joe & Mac",
+      "reason_en": "The arcade-born original that introduced the club-swinging caveman duo.",
+      "reason_pt": "O original nascido nos arcades que apresentou a dupla de homens das cavernas.",
+      "type": "series"
+    },
+    {
+      "game": "Congo's Caper",
+      "reason_en": "Data East's bridge title between Joe & Mac and Lost in the Tropics.",
+      "reason_pt": "O título intermediário da Data East entre Joe & Mac e Lost in the Tropics.",
+      "type": "series"
+    },
+    {
+      "game": "Super Adventure Island II",
+      "reason_en": "Another SNES tropical sequel that adds light RPG exploration and upgrades to classic platforming.",
+      "reason_pt": "Outra sequência tropical no SNES que mistura plataforma clássica com exploração e melhorias leves de RPG.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Joe & Mac 2 - Lost in the Tropics",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

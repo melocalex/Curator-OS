@@ -1,0 +1,36 @@
+{
+  "dev": "Mindscape",
+  "genre": "Board / Strategy",
+  "hook_en": "Classic naval guessing turns into an animated 16-bit tactical campaign of radar sweeps, sonar pings, and salvo strikes.",
+  "hook_pt": "O clássico jogo de tabuleiro naval vira uma campanha tática animada em 16 bits com varreduras de radar, sonar e bombardeios.",
+  "id": "snes_super_battleship",
+  "player_en": "Nostalgic players enjoy the snappy explosion cutaways and mission variety, though the lack of two-player mode is a frequent community caveat.",
+  "player_pt": "Jogadores nostálgicos curtem as animações rápidas de explosão e a variedade de missões, embora a ausência de um modo para dois jogadores seja uma queixa comum.",
+  "pub": "Mindscape",
+  "reception_en": "Critics noted that the added tactical missions elevated it above the tabletop original, even if single-player-only design limited replayability.",
+  "reception_pt": "A crítica destacou que as missões táticas adicionais elevaram o jogo além do tabuleiro original, apesar de o foco exclusivo em um jogador limitar a rejogabilidade.",
+  "sources": "Libretro DB · Wikipedia (Super Battleship)",
+  "story_en": "Published by Mindscape in 1993 for SNES and Sega Genesis, Super Battleship adapts Milton Bradley's iconic tabletop guessing game into a solo naval command experience. Alongside classic grid-hunting rules, it introduces real-time-tinged tactical scenarios where players manage fleet positioning, air support, and reconnaissance strikes.",
+  "story_pt": "Publicado pela Mindscape em 1993 para SNES e Mega Drive, Super Battleship adapta o famoso jogo de tabuleiro da Milton Bradley para uma campanha naval solo. Além das regras tradicionais de palpite em grade, o título traz cenários táticos com elementos em tempo real para gerenciar frota, reconhecimento e ataques aéreos.",
+  "trivia_en": "Surprisingly for a board game adaptation built around two hidden grids, Super Battleship on SNES is strictly a single-player experience.",
+  "trivia_pt": "Curiosamente, apesar de adaptar um jogo de tabuleiro famoso pelos duelos secretos entre duas pessoas, Super Battleship no SNES é estritamente para um jogador.",
+  "x_to_y": [
+    {
+      "game": "Battleship",
+      "reason_en": "The NES predecessor that translated the Milton Bradley board game to Nintendo consoles first.",
+      "reason_pt": "O antecessor de NES que levou pela primeira vez o tabuleiro da Milton Bradley aos consoles da Nintendo.",
+      "type": "series"
+    },
+    {
+      "game": "Super Conflict",
+      "reason_en": "Delivers deeper hex-based military turn-based strategy on SNES for armchair commanders.",
+      "reason_pt": "Entrega estratégia militar por turnos ainda mais profunda em mapas hexagonais no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Battleship",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

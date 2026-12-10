@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment",
+  "genre": "Simulation",
+  "hook_en": "Dig up fossils, breed over 100 dinosaurs, and run your own thriving Jurassic theme park!",
+  "hook_pt": "Escave fósseis, crie mais de 100 dinossauros e administre seu próprio parque jurássico no bolso!",
+  "id": "gba_jurassic_park_iii_park_builder",
+  "player_en": "Sim fans praise it as the hidden gem of Konami's JP3 trio, boasting addictive park-building and dino breeding.",
+  "player_pt": "Fãs de simulação o apontam como a joia escondida do trio da Konami, com construção viciante e criação variada de dinossauros.",
+  "pub": "Konami",
+  "reception_en": "Well regarded among GBA simulation fans as a surprisingly deep, portable spiritual precursor to Jurassic Park Operation Genesis.",
+  "reception_pt": "Bem visto por fãs de simulação no GBA como um precursor portátil surpreendentemente profundo de gerenciamento de parques jurássicos.",
+  "sources": "Libretro DB · Wikipedia (Jurassic Park III: Park Builder)",
+  "story_en": "The second release in Konami's 2001 GBA trilogy, Jurassic Park III: Park Builder trades action stages for full construction and management simulation. Players fund fossil expeditions around the world, extract dinosaur DNA, lay down paths and shops, and keep guests thrilled without letting hungry carnivores break loose.",
+  "story_pt": "Segundo lançamento da trilogia de 2001 da Konami no GBA, Jurassic Park III: Park Builder troca a ação por um simulador completo de construção e gerenciamento. Você financia escavações pelo mundo, extrai DNA pré-histórico, monta trilhas e lojas e mantém os visitantes felizes sem deixar carnívoros escaparem.",
+  "trivia_en": "Park Builder includes a staggering roster of more than 140 prehistoric species—including marine reptiles and pterosaurs—far exceeding the film's cast.",
+  "trivia_pt": "Park Builder reúne um elenco impressionante com mais de 140 espécies pré-históricas — incluindo répteis marinhos e pterossauros — muito além do elenco do filme.",
+  "x_to_y": [
+    {
+      "game": "Jurassic Park Operation Genesis (PS2 / PC)",
+      "reason_en": "Expands the exact dinosaur theme-park management fantasy into full 3D on consoles.",
+      "reason_pt": "Expande exatamente a fantasia de administrar um parque dos dinossauros para o 3D nos consoles.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jurassic Park III: Island Attack",
+      "reason_en": "Trades park spreadsheets for isometric survival action in the same Konami GBA series.",
+      "reason_pt": "Troca as planilhas do parque por ação isométrica de sobrevivência na mesma série da Konami.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Jurassic Park III - Park Builder",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "An elusive racing catalog entry lacking verified developer or retail documentation on Sega consoles.",
+  "hook_pt": "Um registro enigmático de corrida sem dados confirmados de estúdio ou lançamento oficial em consoles da Sega.",
+  "id": "sega_main_point_racing",
+  "player_en": "Only encountered in sparse ROM catalog inventories, leaving retro historians with few clues to its exact origin.",
+  "player_pt": "Encontrado apenas em inventários raros de ROMs, deixando historiadores retrô com poucas pistas sobre sua origem exata.",
+  "pub": "Unknown",
+  "reception_en": "No verified contemporaneous reviews or official Sega Genesis release records exist under this title.",
+  "reception_pt": "Não existem análises da época verificadas nem registros oficiais de lançamento para Mega Drive com este nome.",
+  "sources": "Curator OS Retro Catalog (Unverified metadata)",
+  "story_en": "Main Point Racing appears in select retro database indices without confirmed developer, publisher, or release-year metadata. Like several obscure English-phrased entries in Mega Drive lists, it likely represents a translated regional name, an unlicensed release, or an unverified compilation ROM rather than a standard retail cartridge.",
+  "story_pt": "Main Point Racing figura em alguns índices retrô sem metadados confirmados de desenvolvedora, publicadora ou ano. Como ocorre com outros nomes incomuns em listas do Mega Drive, trata-se provavelmente de uma tradução literal regional, um título não licenciado ou uma ROM de coletânea pouco documentada.",
+  "trivia_en": "No licensed Sega Mega Drive racing title was officially marketed in the West or Japan as Main Point Racing.",
+  "trivia_pt": "Nenhum jogo oficial de corrida para Mega Drive foi lançado comercialmente no Ocidente ou no Japão com o nome Main Point Racing.",
+  "x_to_y": [
+    {
+      "game": "OutRun",
+      "reason_en": "Sega's legendary verified 16-bit arcade racer if you want crisp highway speed.",
+      "reason_pt": "O lendário clássico oficial de corrida da Sega em 16 bits para quem busca velocidade nas estradas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Monaco GP Racing II",
+      "reason_en": "For authentic 16-bit Sega circuit racing, Ayrton Senna's F1 sequel sets the standard.",
+      "reason_pt": "Para corridas autênticas em circuitos no Mega Drive, a sequência de F1 com Ayrton Senna é referência.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Main point racing",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

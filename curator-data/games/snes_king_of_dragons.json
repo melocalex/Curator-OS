@@ -1,0 +1,43 @@
+{
+  "dev": "Capcom",
+  "genre": "Beat'em Up",
+  "hook_en": "Pick your fantasy hero, level up enchanted gear, and cleave through legions of monsters to slay the red dragon Gildiss!",
+  "hook_pt": "Escolha seu herói de fantasia, evolua armas encantadas e abra caminho entre hordas de monstros até o dragão vermelho Gildiss!",
+  "id": "snes_king_of_dragons",
+  "player_en": "Arcade and beat-'em-up fans cherish its five distinct RPG-flavored classes, crisp Capcom combat, and satisfying automatic weapon upgrades.",
+  "player_pt": "Fãs de fliperama e beat 'em up valorizam as cinco classes com pegada de RPG, o combate preciso da Capcom e as melhorias visuais automáticas de armas e armaduras.",
+  "pub": "Capcom",
+  "reception_en": "Ported from Capcom's 1991 CPS-1 arcade hit to the SNES in 1994, The King of Dragons earned warm reviews for faithful two-player co-op action, great music, and rewarding level-up progression.",
+  "reception_pt": "Portado do arcade CPS-1 de 1991 para o SNES em 1994, The King of Dragons recebeu ótimas críticas pela ação cooperativa fiel para dois jogadores, bela trilha sonora e progressão recompensadora.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (The King of Dragons)",
+  "story_en": "Developed and published by Capcom, The King of Dragons lets players choose among Fighter, Cleric, Wizard, Elf, and Dwarf to save the kingdom of Malus from the dragon Gildiss. Unlike typical street brawlers, characters gain experience points from treasure and defeated foes, upgrading their shields, swords, and staffs as the quest unfolds.",
+  "story_pt": "Desenvolvido e publicado pela Capcom, The King of Dragons permite escolher entre Guerreiro, Clérigo, Mago, Elfo e Anão para salvar o reino de Malus do dragão Gildiss. Diferente dos brawlers comuns, os heróis acumulam experiência com tesouros e inimigos, aprimorando automaticamente escudos, espadas e cajados ao longo da jornada.",
+  "trivia_en": "Yoko Shimomura—later famed for Street Fighter II and Kingdom Hearts—composed the heroic orchestral-style arcade soundtrack.",
+  "trivia_pt": "Yoko Shimomura — célebre por Street Fighter II e Kingdom Hearts — foi a compositora da empolgante trilha sonora original do jogo.",
+  "x_to_y": [
+    {
+      "game": "Knights of the Round",
+      "reason_en": "Capcom's sister CPS-1 medieval beat 'em up featuring Arthurian heroes and visible armor upgrades.",
+      "reason_pt": "O beat 'em up medieval irmão da Capcom com os heróis arturianos e evolução visual de armaduras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Magic Sword",
+      "reason_en": "Another Capcom dark-fantasy SNES port combining brisk melee action with magic companions.",
+      "reason_pt": "Outro port de fantasia sombria da Capcom no SNES unindo ação rápida e aliados mágicos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Final Fight 2",
+      "reason_en": "Swaps dragons for city streets while keeping Capcom's signature 16-bit co-op punch.",
+      "reason_pt": "Troca dragões por ruas urbanas mantendo o peso clássico da pancadaria cooperativa da Capcom.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "King of Dragons",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

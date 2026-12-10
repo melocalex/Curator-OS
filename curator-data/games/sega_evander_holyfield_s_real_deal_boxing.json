@@ -1,0 +1,36 @@
+{
+  "dev": "Acme Interactive",
+  "genre": "Sports",
+  "hook_en": "Train your own custom boxer from rookie contender to world title shot against champion Evander Holyfield.",
+  "hook_pt": "Treine seu próprio boxeador desde as preliminares até a disputa de cinturão contra Evander Holyfield.",
+  "id": "sega_evander_holyfield_s_real_deal_boxing",
+  "player_en": "Sports fans fondly recall its addictive career progression, fighter customization, and memorable pre-fight training minigames.",
+  "player_pt": "Fãs de esportes lembram com carinho da evolução viciante no modo carreira, da criação de lutadores e dos treinos antes das lutas.",
+  "pub": "Sega",
+  "reception_en": "Praised upon its 1992 debut as one of the sharpest 16-bit boxing sims, earning acclaim for its career mode and responsive punch timing.",
+  "reception_pt": "Elogiado em 1992 como um dos melhores simuladores de boxe dos 16 bits, destacando-se pelo modo carreira e tempo de resposta dos golpes.",
+  "sources": "Libretro DB · Sega Genesis release records",
+  "story_en": "Developed by Acme Interactive and published by Sega in 1992, Evander Holyfield's 'Real Deal' Boxing stepped past arcade slugfests into full career simulation. Players create a custom heavyweight, build speed, power, and stamina in gym drills, and climb a 28-fighter ladder toward a championship bout with \"The Real Deal\" himself.",
+  "story_pt": "Desenvolvido pela Acme Interactive e publicado pela Sega em 1992, Evander Holyfield's 'Real Deal' Boxing foi além da trocação simples de arcade rumo à simulação de carreira. O jogador cria seu peso-pesado, treina velocidade, força e resistência na academia e escala um ranking de 28 oponentes até encarar o campeão Evander Holyfield.",
+  "trivia_en": "Typing \"THE BEAST\" as your boxer's name unlocks a secret green-skinned super-fighter with maxed-out stats.",
+  "trivia_pt": "Digitar \"THE BEAST\" como nome do boxeador desbloqueia um lutador secreto de pele verde com todos os atributos no máximo.",
+  "x_to_y": [
+    {
+      "game": "Greatest Heavyweights",
+      "reason_en": "Malibu Interactive's direct 1993 Sega sequel adding legendary champions and improved polish.",
+      "reason_pt": "A sequência direta da Sega de 1993 trazendo campeões lendários e gráficos aprimorados.",
+      "type": "series"
+    },
+    {
+      "game": "Super Punch-Out!!",
+      "reason_en": "Nintendo's beloved 16-bit arcade-boxing classic for players who crave fast pattern-reading bouts.",
+      "reason_pt": "O adorado clássico de boxe da Nintendo nos 16 bits para quem gosta de ler padrões rápidos no ringue.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Evander Holyfield's 'Real Deal' Boxing",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

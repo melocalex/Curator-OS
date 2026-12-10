@@ -1,0 +1,36 @@
+{
+  "dev": "Electronic Arts",
+  "genre": "Sports",
+  "hook_en": "Experience the legendary one-timer gameplay and full NHL roster action of EA's 1993 hockey masterpiece.",
+  "hook_pt": "Experimente os lendários chutes de primeira e os elencos completos da NHL na obra-prima de hóquei de 1993 da EA.",
+  "id": "snes_nhl_hockey_94",
+  "player_en": "Players treat this regional title release identically to NHL '94—praising its timeless passing triangles and quick-turn goalie duels.",
+  "player_pt": "Jogadores tratam esta edição pelo mesmo peso de NHL '94, elogiando as triangulações atemporais de passe e os duelos rápidos contra o goleiro.",
+  "pub": "Electronic Arts",
+  "reception_en": "Shares the universal critical acclaim of NHL '94 for marrying authentic league presentation with effortless two-button arcade flow.",
+  "reception_pt": "Compartilha a aclamação crítica universal de NHL '94 por unir apresentação autêntica da liga a um fluxo arcade imediato.",
+  "sources": "Libretro DB · Wikipedia (NHL '94)",
+  "story_en": "Cataloged in European and alternate database entries as NHL Hockey '94, this 1993 Super NES release delivers EA Sports' landmark third NHL installment. Combining official league team licenses with real NHLPA player rosters, it streamlined offense with crisp one-timers and added manual goaltending. Fast 5-on-5 periods, penalty shots, and playoff brackets made it a staple of 16-bit multiplayer nights.",
+  "story_pt": "Catalogado em registros europeus e bancos alternativos como NHL Hockey '94, este lançamento de 1993 para Super NES traz o histórico terceiro título da linha NHL da EA Sports. Combinando licenças oficiais dos clubes com elencos reais da NHLPA, refinou o ataque com chutes de primeira e adicionou controle manual do goleiro. Partidas rápidas 5 contra 5, pênaltis e chaves de playoffs o tornaram presença fixa nas noites de multiplayer.",
+  "trivia_en": "While the PC release dropped the \"'94\" to become NHL Hockey, several European console boxes and ROM catalogs used the combined \"NHL Hockey '94\" branding.",
+  "trivia_pt": "Enquanto a versão de PC tirou o \"'94\" para se chamar apenas NHL Hockey, várias caixas europeias de console e catálogos mantiveram a marca combinada \"NHL Hockey '94\".",
+  "x_to_y": [
+    {
+      "game": "NHL '94",
+      "reason_en": "The standard North American release of the exact same 16-bit hockey landmark.",
+      "reason_pt": "A edição norte-americana padrão do mesmo marco do hóquei em 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "NHLPA Hockey 93",
+      "reason_en": "Earlier EA entry on SNES before full NHL team licensing arrived.",
+      "reason_pt": "Título anterior da EA no SNES antes da chegada da licença oficial dos clubes da NHL.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "NHL Hockey '94",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

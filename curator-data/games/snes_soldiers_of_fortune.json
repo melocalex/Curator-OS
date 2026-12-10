@@ -1,0 +1,43 @@
+{
+  "dev": "The Bitmap Brothers",
+  "genre": "Shooter",
+  "hook_en": "Team up in Victorian steampunk mayhem as two quirky mercenaries blasting mutants in The Chaos Engine's SNES edition.",
+  "hook_pt": "Forme dupla em um caos steampunk vitoriano escolhendo mercenários excêntricos para enfrentar mutantes na edição de SNES de The Chaos Engine.",
+  "id": "snes_soldiers_of_fortune",
+  "player_en": "Action co-op fans rank it among the finest top-down shooters on SNES, praising its metallic Bitmap Brothers pixel art, upgradeable stats, and smart AI partner if you play solo.",
+  "player_pt": "Fãs de ação cooperativa colocam o título entre os melhores jogos de tiro vistos de cima do SNES, elogiando a pixel art metálica da Bitmap Brothers, as melhorias de atributos e o bom parceiro controlado pela IA no modo solo.",
+  "pub": "MicroProse",
+  "reception_en": "Known globally as The Chaos Engine and retitled Soldiers of Fortune in North America, the 1993 SNES conversion won acclaim for retaining its gorgeous Amiga visuals, atmospheric industrial music, and intense two-player co-op.",
+  "reception_pt": "Conhecido mundialmente como The Chaos Engine e rebatizado de Soldiers of Fortune na América do Norte, o port de SNES de 1993 foi aclamado por manter os belos gráficos do Amiga, a trilha industrial envolvente e o intenso modo cooperativo para dois jogadores.",
+  "release_date": "1993-12",
+  "sources": "Libretro DB · Historical SNES Catalog",
+  "story_en": "Created by British studio The Bitmap Brothers and released in North America on SNES in 1993 by MicroProse/Spectrum HoloByte under the name Soldiers of Fortune, this steampunk run-and-gun adapts the Amiga classic The Chaos Engine. Set in an alternate Victorian Britain overrun by a rogue invention's monstrous creations, players pick from six distinct mercenaries—such as the Navvie, Brigand, or Scientist—to battle through sprawling maze-like stages. Collecting gold buys weapon upgrades, speed boosts, and extra bombs between levels, while a solo player gets a remarkably capable AI partner.",
+  "story_pt": "Criado pelo estúdio britânico The Bitmap Brothers e lançado na América do Norte para SNES em 1993 pela MicroProse/Spectrum HoloByte como Soldiers of Fortune, este run-and-gun steampunk adapta o clássico The Chaos Engine do Amiga. Em uma Grã-Bretanha vitoriana alternativa tomada pelas criaturas de uma invenção fora de controle, você escolhe entre seis mercenários distintos — como o Navvie, Brigand ou Scientist — para atravessar fases labirínticas. Moedas coletadas compram melhorias de arma, velocidade e bombas, e quem joga sozinho conta com um parceiro de IA surpreendentemente competente.",
+  "trivia_en": "To satisfy Nintendo of America's strict 1993 content guidelines, the North American SNES release replaced red blood pickups with green energy icons and changed the 'Preacher' character into the 'Scientist'.",
+  "trivia_pt": "Para atender às regras rígidas de conteúdo da Nintendo of America em 1993, a versão americana de SNES trocou poças de sangue por ícones verdes e transformou o personagem 'Preacher' (Pregador) em 'Scientist' (Cientista).",
+  "x_to_y": [
+    {
+      "game": "The Chaos Engine 2",
+      "reason_en": "The Amiga sequel turning cooperative monster-hunting into split-screen competitive arena rounds.",
+      "reason_pt": "A continuação no Amiga que transforma a caçada cooperativa em disputas competitivas em tela dividida.",
+      "type": "series"
+    },
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Beloved SNES top-down co-op shooter packed with quirky weapons and monster-movie chaos.",
+      "reason_pt": "Querido jogo cooperativo visto de cima no SNES cheio de armas malucas e caos de filmes B.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Smash T.V.",
+      "reason_en": "Frenetic two-player SNES overhead shooting bursting with nonstop waves and power-ups.",
+      "reason_pt": "Tiro frenético para dois jogadores no SNES com hordas contínuas e melhorias constantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Soldiers of Fortune",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

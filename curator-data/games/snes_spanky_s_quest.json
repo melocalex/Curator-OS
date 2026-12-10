@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Action",
+  "hook_en": "Pop magical bubbles with Spanky the monkey to climb a witch's wacky tower of puzzle-platforming challenges.",
+  "hook_pt": "Estoure bolhas mágicas com o macaquinho Spanky para escalar a torre maluca de enigmas e plataforma de uma bruxa.",
+  "id": "snes_spanky_s_quest",
+  "player_en": "Hidden-gem hunters adore Spanky's Quest for its inventive bubble-bouncing mechanic, cheerful cartoon pixel art, and surprisingly tactical single-screen boss fights.",
+  "player_pt": "Caçadores de joias escondidas adoram Spanky's Quest pela mecânica inventiva de quicar bolhas, pela pixel art cartunesca e pelas batalhas contra chefes surpreendentemente táticas.",
+  "pub": "Natsume",
+  "reception_en": "Enjoyed modest positive notices for its bright visuals and clever arcade-style twist on Pang/Buster Bros. mechanics, becoming a cult favorite among SNES platformer collectors.",
+  "reception_pt": "Recebeu elogios discretos pelo visual colorido e pela variação criativa sobre mecânicas no estilo Buster Bros., tornando-se um favorito cult entre colecionadores de plataforma do SNES.",
+  "sources": "Libretro DB · Wikipedia (Spanky's Quest)",
+  "story_en": "Developed and published by Natsume in 1992 for SNES (following a 1991 Game Boy sibling), Spanky's Quest stars a cheeky monkey trapped in a tower built by the evil witch Morticia. Instead of standard attacks, Spanky conjures floating bubbles and bounces them off his head—charging them up to grow larger and burst into bouncing sports balls that clear enemies. Each floor plays as a brisk single-screen arena where clearing foes unlocks the door upward.",
+  "story_pt": "Desenvolvido e publicado pela Natsume em 1992 para o SNES (após uma edição de Game Boy em 1991), Spanky's Quest acompanha um macaco travesso preso na torre da bruxa Morticia. Em vez de ataques comuns, Spanky cria bolhas flutuantes e as rebate com a cabeça — carregando-as para ficarem maiores e explodirem em bolas esportivas que derrotam os inimigos. Cada andar funciona como uma arena ágil de tela única onde limpar os adversários abre a porta seguinte.",
+  "trivia_en": "In Japan, the SNES version was titled Monkey Reflections: The Adventures of Mr. Jiro, while the Game Boy installment went by Lucky Monkey.",
+  "trivia_pt": "No Japão, a versão de SNES recebeu o título Monkey Reflections: The Adventures of Mr. Jiro, enquanto a de Game Boy se chamava Lucky Monkey.",
+  "x_to_y": [
+    {
+      "game": "Super Buster Bros.",
+      "reason_en": "Shares the addictive single-screen bubble-popping arcade loop and tight spatial control.",
+      "reason_pt": "Compartilha o ciclo viciante de estourar bolhas em tela única com controle preciso de espaço.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "Another charming arcade classic built around trapping and popping enemies with bubbles.",
+      "reason_pt": "Outro clássico encantador dos arcades focado em prender e derrotar inimigos usando bolhas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Spanky's Quest",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

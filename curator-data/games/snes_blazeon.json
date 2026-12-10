@@ -1,0 +1,36 @@
+{
+  "dev": "A.I",
+  "genre": "Shoot'em Up",
+  "hook_en": "Freeze bio-cyborg enemies mid-flight and morph into their armored forms in Atlus's inventive arcade shooter port.",
+  "hook_pt": "Congele inimigos bio-ciborgues no ar e assuma suas formas blindadas nesta criativa conversão de fliperama da Atlus.",
+  "id": "snes_blazeon",
+  "player_en": "Shoot-'em-up fans enjoy experimenting with different captured robot transformations, though the SNES port is considered slower and slightly tougher to read than the arcade original.",
+  "player_pt": "Fãs de jogos de nave gostam de testar as diferentes transformações de robôs capturados, embora a versão de SNES seja mais lenta que o fliperama original.",
+  "pub": "Atlus",
+  "reception_en": "Contemporary reviews highlighted the clever enemy-morphing hook as a refreshing twist on standard horizontal shooters, while noting modest visuals and high difficulty.",
+  "reception_pt": "Análises da época destacaram a ideia de assumir o corpo dos inimigos como um diferencial criativo no gênero, apontando gráficos modestos e dificuldade elevada.",
+  "sources": "Libretro DB · Wikipedia (BlaZeon)",
+  "story_en": "Originally released in Japanese arcades by Atlus in 1992 and ported to the SNES later that year by A.I, BlaZeon blends horizontal shooting with tactical shape-shifting. Instead of relying solely on power-up pods, your ship fires a freeze beam at specific bio-cyborg foes, letting you fuse with them to gain heavy lasers, spread shots, and armor.",
+  "story_pt": "Lançado nos fliperamas japoneses pela Atlus em 1992 e convertido para o SNES no mesmo ano pela A.I, BlaZeon combina tiro horizontal com metamorfose tática. Em vez de depender só de cápsulas de poder, sua nave dispara um raio congelante que permite se fundir a certos inimigos bio-ciborgues para herdar seus lasers, tiros múltiplos e blindagem.",
+  "trivia_en": "Capturing an enemy essentially grants a temporary extra armor layer—if the borrowed cyborg body takes too much damage, you eject safely back into your nimble base fighter.",
+  "trivia_pt": "Capturar um inimigo funciona como uma armadura extra temporária: se o corpo ciborgue emprestado for destruído, você é ejetado em segurança de volta à sua nave ágil.",
+  "x_to_y": [
+    {
+      "game": "BlaZeon - The Bio-Cyborg Challenge",
+      "reason_en": "The North American subtitled edition of the same Atlus arcade-to-SNES shooter.",
+      "reason_pt": "A edição norte-americana subtitulada do mesmo jogo de nave da Atlus para SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Phalanx",
+      "reason_en": "Another classic early-1990s SNES horizontal shooter packed with distinct weapon loadouts.",
+      "reason_pt": "Outro clássico shoot 'em up horizontal do início dos anos 90 no SNES com arsenal variado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "BlaZeon",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

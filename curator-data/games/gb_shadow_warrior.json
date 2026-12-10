@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Action",
+  "hook_en": "An obscure, unverified Game Boy action entry distinct from Tecmo's Shadow Warriors in retro preservation catalogs.",
+  "hook_pt": "Um título de ação obscuro e sem registro oficial no Game Boy, distinto de Shadow Warriors da Tecmo nos catálogos de preservação.",
+  "id": "gb_shadow_warrior",
+  "player_en": "Retro archivists occasionally encounter this listing in broad Game Boy ROM sets, typically noting the absence of verified retail credits or community documentation.",
+  "player_pt": "Arquivistas retrô encontram este registro pontualmente em grandes pacotes de ROMs de Game Boy, observando a falta de créditos comerciais verificados ou documentação da comunidade.",
+  "pub": "",
+  "reception_en": "No contemporary reviews or verified commercial reception records exist for this obscure Game Boy listing.",
+  "reception_pt": "Não há análises da época nem registros comerciais confirmados para esta entrada obscura do catálogo de Game Boy.",
+  "sources": "Catalog entry (no verified external database metadata available)",
+  "story_en": "While Shadow Warriors is Tecmo and Natsume's well-known 1991 European Game Boy release of Ninja Gaiden Shadow, the singular Shadow warrior entry lacks confirmed retail metadata in Libretro DB and Wikipedia. It likely represents an alternate dump, unlicensed title, or small-scale homebrew action project circulating in broader preservation archives. Without verified studio documentation, its exact development history remains unknown.",
+  "story_pt": "Enquanto Shadow Warriors é o conhecido lançamento europeu de 1991 da Tecmo e Natsume para Ninja Gaiden Shadow no Game Boy, a entrada no singular Shadow warrior não possui metadados comerciais confirmados no Libretro DB ou na Wikipédia. Provavelmente trata-se de uma versão alternativa, cartucho não licenciado ou projeto homebrew de ação circulando em arquivos de preservação. Sem registros oficiais de estúdio, sua origem exata permanece desconhecida.",
+  "trivia_en": "Despite the near-identical name, this entry has no verified connection to 3D Realms' 1997 PC shooter Shadow Warrior or Tecmo's Shadow Warriors.",
+  "trivia_pt": "Apesar do nome quase idêntico, não há ligação comprovada deste registro com o jogo de tiro de PC de 1997 da 3D Realms nem com Shadow Warriors da Tecmo.",
+  "x_to_y": [
+    {
+      "game": "Shadow Warriors",
+      "reason_en": "Play Natsume and Tecmo's crisp 1991 Game Boy ninja action-platformer (Ninja Gaiden Shadow).",
+      "reason_pt": "Jogue o afiado clássico de ação ninja da Natsume e Tecmo em 1991 no Game Boy (Ninja Gaiden Shadow).",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ninja Boy",
+      "reason_en": "Another early Game Boy martial-arts and ninja adventure with lively arcade brawling.",
+      "reason_pt": "Outra aventura clássica de ninja e artes marciais no início da vida do Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Shadow warrior",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

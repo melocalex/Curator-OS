@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An unstandardized GBA catalog title evoking high-altitude jet dogfights and sequel-era aerial combat.",
+  "hook_pt": "Um título não padronizado de catálogo do GBA que remete a duelos aéreos em alta altitude e combates de caças.",
+  "id": "gba_air_combat_condor_ii",
+  "player_en": "Retro collectors frequently associate \"Condor\" and numbered air-combat labels with localized East Asian military flight catalog listings.",
+  "player_pt": "Colecionadores costumam associar nomes como \"Condor\" e sequências de combate aéreo a listagens asiáticas traduzidas de simuladores de voo.",
+  "pub": "Unknown",
+  "reception_en": "No documented critical reception exists for the exact \"Air Combat Condor II\" title due to unverified provenance.",
+  "reception_pt": "Não há recepção crítica documentada para o título exato \"Air Combat Condor II\" por falta de procedência verificada.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "Recorded without developer, publisher, or release date records, \"Air Combat Condor II\" appears to be a translated or alternate catalog title for a Game Boy Advance flight-combat game. On the GBA, aerial combat titles ranged from isometric jet shooters to behind-the-plane Mode-7-style dogfighters, often renamed in regional compilation lists. Because no official Western or Japanese release carries this exact English string, its specific origin remains unconfirmed.",
+  "story_pt": "Registrado sem dados de desenvolvedora, publicadora ou ano, \"Air Combat Condor II\" aparenta ser um título traduzido ou alternativo de catálogo para um jogo de combate aéreo no Game Boy Advance. No portátil, o gênero abrangeu de tiroteios isométricos com jatos a duelos em perspectiva pseudo-3D, muitas vezes rebatizados em listas regionais. Como nenhum lançamento oficial traz exatamente esse nome em inglês, sua origem específica segue sem confirmação.",
+  "trivia_en": "Mode-7-style scaling and rotation hardware on the GBA made aerial dogfighting games a popular technical showcase for handheld developers.",
+  "trivia_pt": "Os recursos de rotação e escala em hardware no GBA tornaram os jogos de combate aéreo uma vitrine técnica popular entre estúdios da época.",
+  "x_to_y": [
+    {
+      "game": "Top Gun: Combat Zones (GBA)",
+      "reason_en": "Behind-the-jet GBA aerial dogfighter making heavy use of Mode-7-style terrain.",
+      "reason_pt": "Combate aéreo em terceira pessoa no GBA com uso intenso de terrenos em rotação.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-14 Tomcat (GBA)",
+      "reason_en": "Early GBA flight-action title packed with carrier launches and missile locks.",
+      "reason_pt": "Título aéreo do início do GBA com decolagens em porta-aviões e travamento de mísseis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Air Combat Condor II",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

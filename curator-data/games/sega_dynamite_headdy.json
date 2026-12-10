@@ -1,0 +1,36 @@
+{
+  "dev": "Treasure",
+  "genre": "Platform",
+  "hook_en": "Swap 18 wild, weaponized heads in Treasure's dazzling puppet-theater masterpiece of non-stop boss spectacle.",
+  "hook_pt": "Troque entre 18 cabeças malucas e armadas nesta obra-prima teatral e cheia de chefes da Treasure.",
+  "id": "sega_dynamite_headdy",
+  "player_en": "Worshipped by Mega Drive fans for jaw-dropping visual tricks, clever puppet-show staging, and relentless creativity.",
+  "player_pt": "Venerado por fãs do Mega Drive pelos efeitos visuais impressionantes, pelo cenário de teatro de marionetes e pela criatividade sem limites.",
+  "pub": "Sega",
+  "reception_en": "Widely acclaimed on release and in retrospect as one of Treasure's finest 16-bit achievements, though Western localization raised its difficulty.",
+  "reception_pt": "Amplamente aclamado no lançamento e hoje considerado uma das joias da Treasure nos 16 bits, embora a versão ocidental tenha elevado a dificuldade.",
+  "sources": "Libretro DB · Wikipedia (Dynamite Headdy) · Wikipedia PT",
+  "story_en": "Crafted by Treasure in 1994—just a year after Gunstar Heroes—Dynamite Headdy puts players in control of a heroic puppet battling Dark Demon's toy army across shifting stage sets. Headdy flings his detachable head to grapple hooks, crush enemies, and equip 18 absurd power-up heads ranging from vacuum cleaners to spiked maces.",
+  "story_pt": "Criado pela Treasure em 1994 — apenas um ano após Gunstar Heroes —, Dynamite Headdy coloca você no comando de uma marionete heroica enfrentando o exército de brinquedos de Dark Demon por palcos giratórios. Headdy arremessa sua cabeça destacável para se pendurar, golpear inimigos e equipar 18 cabeças especiais malucas.",
+  "trivia_en": "Its Western release stripped out several dialogue cutscenes, swapped a few boss appearances, and toughened boss health—making the Japanese original noticeably friendlier.",
+  "trivia_pt": "A edição ocidental cortou várias cenas de diálogo, alterou a aparência de alguns chefes e aumentou a resistência deles, deixando o original japonês bem mais amigável.",
+  "x_to_y": [
+    {
+      "game": "Gunstar Heroes",
+      "reason_en": "Treasure's equally inventive, adrenaline-fueled 1993 Mega Drive action showcase.",
+      "reason_pt": "O igualmente inventivo e eletrizante espetáculo de ação da Treasure no Mega Drive em 1993.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ristar",
+      "reason_en": "Sega's 1995 platform gem featuring grapple-based arm mechanics and dazzling Mega Drive pixel art.",
+      "reason_pt": "A joia de 1995 da Sega no Mega Drive com agarrões elásticos e pixel art deslumbrante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Dynamite Headdy",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

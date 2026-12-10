@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo SPD1 / TNX Music Recordings",
+  "genre": "Rhythm",
+  "hook_en": "Keep the beat with quirky samurai, marching cats, and infectious grooves in Nintendo's Japan-only GBA rhythm gem!",
+  "hook_pt": "Mantenha o ritmo com samurais peculiares, gatos marchando e batidas contagiantes na joia musical japonesa do GBA!",
+  "id": "gba_rhythm_heaven",
+  "player_en": "Immensely beloved by import fans and rhythm purists, praised for its razor-sharp D-pad timing, hilarious visual cues, and replayable Remix stages.",
+  "player_pt": "Muito adorado por fãs de importados e puristas de ritmo, elogiado pela precisão no direcional, humor visual irresistível e fases Remix viciantes.",
+  "pub": "Nintendo",
+  "reception_en": "Critics and importers hailed it as a late-life GBA masterpiece whose minimalist audio cues and absurd charm launched a beloved Nintendo franchise.",
+  "reception_pt": "Críticos e importadores o aclamaram como uma obra-prima tardia do GBA, cujo charme absurdo e foco auditivo deram origem a uma querida franquia da Nintendo.",
+  "sources": "Wikipedia (Rhythm Heaven)",
+  "story_en": "Released in Japan as Rhythm Tengoku in 2006, this quirky rhythm anthology was created by Nintendo alongside music producer Tsunku and TNX Music Recordings. Using simple button presses and crisp audio cues, players tackle dozens of offbeat mini-games ranging from plucking hairs on a talking onion to fencing ghosts in sync with the beat.",
+  "story_pt": "Lançado no Japão em 2006 como Rhythm Tengoku, este clássico musical foi criado pela Nintendo em parceria com o produtor Tsunku e a TNX Music Recordings. Com comandos simples de botão e pistas sonoras precisas, o jogador encara dezenas de minijogos excêntricos — de arrancar pelos de uma cebola falante a duelar com fantasmas no compasso.",
+  "trivia_en": "Originally developed near the end of the GBA's lifespan, it never left Japan on GBA—though fan translations and later Nintendo DS and Wii sequels brought the series worldwide.",
+  "trivia_pt": "Lançado no fim da vida do GBA, o jogo original nunca saiu oficialmente do Japão, mas traduções de fãs e sequências no DS e Wii popularizaram a série no mundo todo.",
+  "x_to_y": [
+    {
+      "game": "Rhythm Heaven (DS)",
+      "reason_en": "The direct Nintendo DS follow-up that introduced touch-screen flicks and brought the series West.",
+      "reason_pt": "A continuação direta para Nintendo DS que trouxe comandos por toque e levou a série ao Ocidente.",
+      "type": "series"
+    },
+    {
+      "game": "WarioWare, Inc.: Mega Microgame$!",
+      "reason_en": "Shares the same Nintendo SPD1 DNA of rapid-fire microgames, offbeat humor, and instant-read mechanics.",
+      "reason_pt": "Compartilha o mesmo DNA da Nintendo SPD1 com microjogos frenéticos, humor bizarro e leitura instantânea.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2006",
+  "title": "Rhythm heaven",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

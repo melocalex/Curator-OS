@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Lock up with Hulk Hogan and the Ultimate Warrior in the 1992 kickoff to the 16-bit WWF trilogy.",
+  "hook_pt": "Trave batalhas com Hulk Hogan e Ultimate Warrior na estreia de 1992 da trilogia WWF em 16 bits.",
+  "id": "snes_wwf_super_wrestlemania",
+  "player_en": "Remembered warmly for golden-era WWF nostalgia and loud ring entrances, even though every wrestler shares the exact same moveset on SNES.",
+  "player_pt": "Lembrado com carinho pela nostalgia da era de ouro da WWF e pelas músicas de entrada, apesar de todos os lutadores dividirem os mesmos golpes no SNES.",
+  "pub": "LJN",
+  "reception_en": "Praised at launch for impressive digitized themes and big sprites, though critics noted the lack of individual signature moves hurt replayability.",
+  "reception_pt": "Elogiado na estreia pelas músicas de entrada e sprites grandes, mas criticado pela falta de golpes exclusivos que reduzia a variedade entre lutadores.",
+  "sources": "Libretro DB · Wikipedia (WWF Super WrestleMania) · Wikipedia PT",
+  "story_en": "Released in 1992 for SNES and Genesis, WWF Super WrestleMania launched Sculptured Software's 16-bit wrestling trilogy. Featuring ten Golden Era icons—including Hulk Hogan, Randy Savage, Jake Roberts, and The Undertaker—it introduced the series' signature tug-of-war grapple system, where locking up and mashing buttons determines who executes a slam. On SNES, the game supports One-on-One, Tag Team, and Survivor Series four-on-four elimination bouts.",
+  "story_pt": "Lançado em 1992 para SNES e Mega Drive, WWF Super WrestleMania inaugurou a trilogia de luta livre em 16 bits da Sculptured Software. Com dez ícones da era clássica — como Hulk Hogan, Randy Savage, Jake Roberts e The Undertaker —, apresentou o sistema de agarrão em disputa de botões para aplicar quedas. No SNES, traz combates individuais, em duplas e o modo Survivor Series de eliminação quatro contra quatro.",
+  "trivia_en": "Unlike the Genesis version, which gave wrestlers individual finishing moves, the SNES edition gave all ten fighters identical movesets—a flaw fixed in WWF Royal Rumble.",
+  "trivia_pt": "Diferente da versão de Mega Drive que tinha golpes finais próprios, todos os dez lutadores no SNES dividiam o mesmo repertório — falha corrigida em WWF Royal Rumble.",
+  "x_to_y": [
+    {
+      "game": "WWF Royal Rumble",
+      "reason_en": "Fixes Super WrestleMania's biggest flaw by adding unique finishers and Rumble chaos.",
+      "reason_pt": "Corrige a maior falha do original ao incluir finalizações únicas e o modo Rumble.",
+      "type": "series"
+    },
+    {
+      "game": "Saturday Night Slam Masters",
+      "reason_en": "Capcom's punchy arcade-style SNES pro-wrestling alternative.",
+      "reason_pt": "A alternativa arcade vibrante de luta livre da Capcom no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "WWF Super WrestleMania",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

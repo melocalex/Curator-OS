@@ -1,0 +1,37 @@
+{
+  "dev": "Asmik",
+  "genre": "Simulation",
+  "hook_en": "Climb into an F-15 cockpit and execute daring Mode 7 air-to-air dogfights and precision ground strikes.",
+  "hook_pt": "Suba no cockpit de um F-15 e execute combates aéreos intensos e ataques de precisão ao solo em Mode 7.",
+  "id": "snes_f_15_super_strike_eagle",
+  "player_en": "Appreciated by SNES simulation buffs for blending realistic jet radar and weapons systems with accessible Mode 7 flight action.",
+  "player_pt": "Apreciado por fãs de simulação no SNES por unir radar realista e armamentos táticos a voos acessíveis em Mode 7.",
+  "pub": "MicroProse",
+  "reception_en": "Praised in magazines for delivering an authentic military flight-sim vibe on a 16-bit pad, with impressive Mode 7 terrain rotation.",
+  "reception_pt": "Elogiado nas revistas por entregar clima autêntico de simulador militar no controle de 16 bits, com rotação de terreno em Mode 7 impressionante.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Adapted by Asmik from MicroProse's hit computer combat simulator series, F-15 Super Strike Eagle landed on the Super Nintendo in 1993. Piloting the twin-engine Strike Eagle across Middle Eastern and international hot spots, players switch between cockpit radar views and chase perspectives to intercept enemy fighters and destroy fortified targets.",
+  "story_pt": "Adaptado pela Asmik a partir da famosa série de simuladores de combate da MicroProse para computadores, F-15 Super Strike Eagle chegou ao Super Nintendo em 1993. Pilotando o caça bimotor em zonas de conflito, o jogador alterna entre visão de cockpit com radar e câmera externa para interceptar caças inimigos e destruir alvos fortificados.",
+  "trivia_en": "Unlike the computer originals focused heavily on keyboard shortcuts, Asmik redesigned the HUD and dual-view Mode 7 engine specifically for the SNES controller.",
+  "trivia_pt": "Diferente dos originais de PC cheios de atalhos no teclado, a Asmik redesenhou o painel e o motor em Mode 7 especialmente para o controle do SNES.",
+  "x_to_y": [
+    {
+      "game": "Super Strike Eagle",
+      "reason_en": "The MicroProse-published sister adaptation bringing F-15 Eagle combat to the SNES.",
+      "reason_pt": "Adaptação irmã publicada pela MicroProse levando o combate do F-15 Eagle ao SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Pilotwings",
+      "reason_en": "Showcases Nintendo's own pioneering Mode 7 flight physics in a lighter aerial training setting.",
+      "reason_pt": "Mostra a física de voo pioneira em Mode 7 da Nintendo em um clima mais leve de treinamento aéreo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "F-15 Super Strike Eagle",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

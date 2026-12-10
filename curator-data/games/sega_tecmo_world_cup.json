@@ -1,0 +1,36 @@
+{
+  "dev": "Sims",
+  "genre": "Sports",
+  "hook_en": "Dribble past defenders and curl screaming top-corner goals in this brisk, top-down 16-bit international soccer arcade port.",
+  "hook_pt": "Drible os zagueiros e acerte chutes no ângulo nesta adaptação ágil e arcade do futebol internacional em 16 bits.",
+  "id": "sega_tecmo_world_cup",
+  "player_en": "Retro soccer fans enjoy its straightforward arcade pick-up-and-play pace and overhead view that keeps passes snappy.",
+  "player_pt": "Fãs de futebol retrô curtem o ritmo direto de fliperama e a câmera superior que deixa os passes rápidos e intuitivos.",
+  "pub": "Sega",
+  "reception_en": "Viewed as a fun if uncomplicated arcade soccer port, outmuscled in depth by Sensible Soccer and FIFA yet handy for quick couch matches.",
+  "reception_pt": "Visto como um futebol arcade divertido porém simples, superado em profundidade por Sensible Soccer e FIFA, mas ótimo para partidas rápidas no sofá.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Sims and published by Sega in 1993 (following Tecmo's arcade lineage, including Tecmo World Cup '92), Tecmo World Cup brings overhead international soccer to the Mega Drive. Matches unfold at lightning speed with simple pass, shoot, and sliding-tackle controls, emphasizing fast counterattacks over complex team tactics. National teams battle through group play and knockout rounds for the world trophy.",
+  "story_pt": "Desenvolvido pela Sims e publicado pela Sega em 1993 (seguindo a linhagem arcade de Tecmo World Cup '92), Tecmo World Cup leva o futebol internacional visto de cima para o Mega Drive. As partidas correm em ritmo acelerado com comandos simples de passe, chute e carrinho, privilegiando contra-ataques velozes em vez de táticas complexas. Seleções disputam fase de grupos e mata-mata pelo troféu mundial.",
+  "trivia_en": "Before soccer sims shifted toward diagonal broadcast cameras in the mid-1990s, overhead arcade-style views like Tecmo World Cup dominated early console pitches.",
+  "trivia_pt": "Antes de o futebol nos consoles migrar para câmeras diagonais no meio dos anos 90, a visão superior de fliperama como a de Tecmo World Cup dominava os gramados virtuais.",
+  "x_to_y": [
+    {
+      "game": "Sensible Soccer",
+      "reason_en": "Takes overhead 16-bit soccer to legendary heights with razor-sharp ball curl and massive team depth.",
+      "reason_pt": "Eleva o futebol visto de cima nos 16 bits a um nível lendário, com efeito preciso na bola e dezenas de equipes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Raises 16-bit soccer spectacle with vibrant stadiums, commentary voice clips, and richer ball control.",
+      "reason_pt": "Eleva o espetáculo do futebol em 16 bits com estádios vibrantes, narração e controle mais refinado da bola.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tecmo World Cup",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

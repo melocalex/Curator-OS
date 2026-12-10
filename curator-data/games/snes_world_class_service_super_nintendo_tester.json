@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo",
+  "genre": "Utility",
+  "hook_en": "Step behind the service counter with Nintendo's official repair-center cartridge for diagnosing SNES hardware.",
+  "hook_pt": "Entre nos bastidores da assistência técnica com o cartucho oficial da Nintendo para diagnosticar consoles SNES.",
+  "id": "snes_world_class_service_super_nintendo_tester",
+  "player_en": "Collectors and hardware modders prize it as a fascinating museum piece and practical tool for checking VRAM, audio channels, and controller inputs.",
+  "player_pt": "Colecionadores e técnicos retrô valorizam o cartucho como peça de museu e ferramenta prática para testar VRAM, áudio e entradas de controle.",
+  "pub": "Nintendo",
+  "reception_en": "Never sold at retail, it stands today as an iconic artifact of Nintendo's 1990s repair network and hardware quality-assurance engineering.",
+  "reception_pt": "Nunca vendido em lojas, permanece hoje como um artefato icônico da rede de assistência técnica e controle de qualidade da Nintendo nos anos 90.",
+  "sources": "Historical hardware records · Retro preservation archives",
+  "story_en": "Created internally by Nintendo for authorized World Class Service repair centers, the Super Nintendo Tester was never meant for store shelves. Technicians inserted this diagnostic cartridge to run automated stress tests across CPU instructions, PPU graphics layers, Mode 7 scaling, SPC700 audio, and controller ports. Alongside its companion burn-in and test carts, it helped repair shops pinpoint failing chips before returning consoles to players.",
+  "story_pt": "Criado internamente pela Nintendo para centros autorizados do programa World Class Service, o Super Nintendo Tester nunca foi vendido ao público. Os técnicos usavam o cartucho para rodar testes automatizados de CPU, camadas gráficas da PPU, Mode 7, áudio SPC700 e portas de controle. Ao lado de outros cartuchos de diagnóstico da marca, ele ajudava a identificar componentes defeituosos antes de devolver o console ao jogador.",
+  "trivia_en": "Surviving original World Class Service test cartridges often feature plain gray shells with stark industrial labels and command high prices among hardware preservationists.",
+  "trivia_pt": "Os cartuchos originais preservados trazem carcaça cinza simples com etiquetas técnicas industriais e são muito cobiçados por preservacionistas.",
+  "x_to_y": [
+    {
+      "game": "Mario Paint",
+      "reason_en": "Another piece of non-traditional SNES software showcasing hardware accessories and creative utilities.",
+      "reason_pt": "Outro software atípico do SNES focado em recursos de hardware e utilidades.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Scope 6",
+      "reason_en": "Includes built-in hardware calibration routines for Nintendo's light-gun peripheral.",
+      "reason_pt": "Inclui rotinas internas de calibração para o periférico Super Scope da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "World Class Service Super Nintendo Tester",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

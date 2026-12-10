@@ -1,0 +1,36 @@
+{
+  "dev": "Sonic! Software Planning",
+  "genre": "Tactical RPG",
+  "hook_en": "Lead Bowie and an unforgettable band of centaurs, phoenixes, and monks across an open continent in Sega's luminous tactical RPG epic.",
+  "hook_pt": "Lidere Bowie e um grupo inesquecível de centauros, fênix e monges por um continente contínuo neste épico RPG tático da Sega.",
+  "id": "sega_shining_force_ii",
+  "player_en": "JRPG veterans adore its brisk battle flow, hidden characters like Karna and Slade, and vibrant anime-styled battle cutscenes.",
+  "player_pt": "Veteranos de JRPG adoram o ritmo ágil das batalhas, personagens secretos memoráveis como Slade e Karna e as cenas vibrantes de ataque em estilo anime.",
+  "pub": "Sega",
+  "reception_en": "Critically acclaimed in 1993–1994 as a high watermark for console strategy RPGs, applauded for expanding the original's world exploration and tactical variety.",
+  "reception_pt": "Amplamente aclamado entre 1993 e 1994 como um marco dos RPGs táticos em consoles, elogiado por expandir a exploração do mundo e a variedade estratégica do primeiro jogo.",
+  "sources": "Libretro DB · Wikipedia (Shining Force II)",
+  "story_en": "Developed by Sonic! Software Planning and published by Sega in 1993, Shining Force II traded the chapter-locked structure of its predecessor for a sprawling, freely explorable world map. When two ancient jewels are stolen from Granseal, young swordsman Bowie embarks on a continent-spanning campaign uniting dozens of allies with branching promotions. Its approachable turn-based grid battles and exuberant attack animations made it an instant 16-bit classic.",
+  "story_pt": "Desenvolvido pela Sonic! Software Planning e publicado pela Sega em 1993, Shining Force II trocou a divisão rígida por capítulos de seu antecessor por um vasto mapa continuamente explorável. Quando duas joias ancestrais são roubadas de Granseal, o jovem espadachim Bowie lidera uma campanha continental recrutando dezenas de aliados com promoções de classe variadas. Batalhas em grade acessíveis e animações vibrantes garantiram seu lugar entre os maiores clássicos dos 16 bits.",
+  "trivia_en": "Several secret Mithril items allow master blacksmiths late in the game to forge legendary endgame weapons tailored to each hero's class.",
+  "trivia_pt": "Diversos pedaços secretos de Mithril espalhados pelo mundo permitem forjar armas lendárias exclusivas para cada classe na reta final da aventura.",
+  "x_to_y": [
+    {
+      "game": "Shining Force",
+      "reason_en": "The 1992 classic that kicked off Camelot/Sonic Software Planning's tactical saga.",
+      "reason_pt": "O clássico de 1992 que deu início à saga tática da série Shining.",
+      "type": "series"
+    },
+    {
+      "game": "Warsong",
+      "reason_en": "Another strategic Mega Drive fantasy campaign packed with unit upgrades and dramatic sieges.",
+      "reason_pt": "Outra campanha estratégica de fantasia no Mega Drive repleta de promoções de tropas e cercos épicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Shining Force II",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

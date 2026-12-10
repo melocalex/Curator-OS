@@ -1,0 +1,43 @@
+{
+  "dev": "Aicom",
+  "genre": "Sports",
+  "hook_en": "Draw up custom formations and smash down the gridiron in this brisk 1992 16-bit American football contest.",
+  "hook_pt": "Desenhe formações táticas próprias e avance pelas jardas nesta disputa ágil de futebol americano 16-bit de 1992.",
+  "id": "snes_ultimate_football",
+  "player_en": "Retro sports collectors appreciate its smooth overhead perspective, fast arcade play-calling, and built-in formation editor.",
+  "player_pt": "Colecionadores de esportes retrô elogiam a câmera vertical fluida, as chamadas rápidas de jogadas e o editor integrado de formações.",
+  "pub": "Sammy",
+  "reception_en": "Early 16-bit reviewers found its arcade accessibility fun for quick sessions, though unlicensed fictional teams hurt its appeal next to Madden NFL.",
+  "reception_pt": "Críticos dos primeiros anos do 16-bit acharam a pegada arcade divertida para partidas rápidas, embora os times fictícios sem licença tenham reduzido seu impacto diante de Madden NFL.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Football Fury)",
+  "story_en": "Developed by Aicom and published by Sammy in 1992, Ultimate Football—released in North America as Football Fury—brings fast-paced gridiron action to the Super NES. Featuring fictional pro squads with distinct strengths, the game stands out for its \"Try Formation\" editor, allowing coaches to map custom routes and alignments before hitting the field. Battery-backed saves preserve custom playbooks and season progress across multi-game campaigns.",
+  "story_pt": "Desenvolvido pela Aicom e publicado pela Sammy em 1992, Ultimate Football — lançado na América do Norte como Football Fury — entrega partidas rápidas de futebol americano no Super NES. Com equipes fictícias de perfis variados, o destaque fica para o editor \"Try Formation\", que permite desenhar rotas e posicionamentos táticos personalizados antes de entrar em campo. O salvamento em bateria guarda táticas e campanhas completas de temporada.",
+  "trivia_en": "Although its North American box used the title Football Fury, the game's original Japanese title is literally Ultimate Football: Try Formation!",
+  "trivia_pt": "Embora a caixa norte-americana tenha adotado o nome Football Fury, o título original japonês traduz-se literalmente como Ultimate Football: Try Formation!",
+  "x_to_y": [
+    {
+      "game": "Super Play Action Football",
+      "reason_en": "Another 1992 SNES football game emphasizing accessible playbooks and vibrant overhead action.",
+      "reason_pt": "Outro título de futebol americano de 1992 no SNES focado em jogabilidade acessível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "The beloved 16-bit gridiron classic with brisk arcade pacing and deep season tracking.",
+      "reason_pt": "O adorado clássico 16-bit de futebol americano com ritmo arcade veloz e estatísticas completas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "John Madden Football",
+      "reason_en": "The 16-bit simulation juggernaut that set the benchmark for console football strategy.",
+      "reason_pt": "O gigante da simulação 16-bit que estabeleceu o padrão tático do gênero nos consoles.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Ultimate Football",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

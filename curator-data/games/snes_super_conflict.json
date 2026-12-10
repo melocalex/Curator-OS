@@ -1,0 +1,36 @@
+{
+  "dev": "Tokai Engineering",
+  "genre": "Strategy",
+  "hook_en": "Command tanks, choppers, and stealth bombers across hex-grid battlefields in a deep, accessible 16-bit war game.",
+  "hook_pt": "Comande tanques, helicópteros e bombardeiros por tabuleiros hexagonais neste jogo de estratégia militar profundo e acessível em 16 bits.",
+  "id": "snes_super_conflict",
+  "player_en": "Turn-based tacticians cherish its clean interface, fog-of-war tension, and marathon two-player hot-seat skirmishes.",
+  "player_pt": "Estrategistas de turnos valorizam a interface limpa, a tensão dos combates e as longas partidas competitivas alternando o controle para dois jogadores.",
+  "pub": "Vic Tokai / Tokai Engineering",
+  "reception_en": "Praised by strategy enthusiasts for smart AI and deep unit variety, offering a worthy console answer to tabletop wargames and Military Madness.",
+  "reception_pt": "Elogiado por entusiastas de estratégia pela inteligência artificial competente e variedade de unidades, sendo uma ótima resposta nos consoles a jogos como Military Madness.",
+  "sources": "Libretro DB · Wikipedia (Super Conflict)",
+  "story_en": "Sequel to Conflict on the NES, Super Conflict landed on the Super NES in 1993 (with regional releases extending into 1994) via Tokai Engineering and Vic Tokai. Players maneuver modern armored divisions, naval vessels, and aircraft across hexagonal maps, capturing bases and managing supply lines to topple the opposing commander's flagship.",
+  "story_pt": "Sequência de Conflict do NES, Super Conflict chegou ao Super Nintendo entre 1993 e 1994 pela Tokai Engineering e Vic Tokai. O jogador posiciona divisões blindadas, navios e aeronaves modernas em mapas hexagonais, capturando fábricas e gerenciando suprimentos para destruir o quartel-general ou a unidade líder inimiga.",
+  "trivia_en": "In Japan the game carried the subtitle 'Mideast', reflecting early-90s geopolitical inspirations behind its armored desert scenarios.",
+  "trivia_pt": "No Japão, o título original carregava referência ao Oriente Médio, refletindo a inspiração geopolítica do início dos anos 90 nos cenários desérticos do jogo.",
+  "x_to_y": [
+    {
+      "game": "Conflict",
+      "reason_en": "The 8-bit NES original that introduced Tokai Engineering's hex-grid war mechanics.",
+      "reason_pt": "O original de 8 bits no NES que apresentou a estratégia hexagonal da Tokai Engineering.",
+      "type": "series"
+    },
+    {
+      "game": "Metal Marines",
+      "reason_en": "Another smart 16-bit SNES military strategy game mixing base-building with tactical strikes.",
+      "reason_pt": "Outro ótimo jogo de estratégia militar do SNES que combina construção de base e ataques táticos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Conflict",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

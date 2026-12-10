@@ -1,0 +1,43 @@
+{
+  "dev": "Haus Teknikka",
+  "genre": "Platform / Action",
+  "hook_en": "Bounce, dash, and rescue trapped Fleabees across giant garden worlds in this zany late-era SNES platformer.",
+  "hook_pt": "Salte, dispare e resgate Fleabees presos por jardins gigantes neste jogo de plataforma maluco da reta final do SNES.",
+  "id": "snes_frantic_flea",
+  "player_en": "Platformer explorers dig its bright European-style sprite art and fast, bouncy flea movement, though the blind leaps can sting.",
+  "player_pt": "Exploradores de plataforma curtem os sprites coloridos de estilo europeu e a agilidade saltitante da pulga, embora saltos cegos possam punir.",
+  "pub": "GameTek",
+  "reception_en": "Received lukewarm reviews in 1996, with critics appreciating its colorful cartoon energy while pointing out loose jumping physics and repetitive rescue objectives.",
+  "reception_pt": "Recebeu críticas mornas em 1996, com elogios à energia cartunesca colorida, mas ressalvas quanto à física solta dos saltos e objetivos repetitivos de resgate.",
+  "release_date": "1996-04",
+  "sources": "Libretro DB · Wikipedia (Frantic Flea)",
+  "story_en": "Developed by Haüs Teknikka and published by GameTek in 1996, Frantic Flea casts a scrappy flea hero racing to rescue kidnapped Fleabees from evil mutated bugs. Levels combine high-speed hopping, stun-ray zapping, and multi-route exploration across oversized backyard environments.",
+  "story_pt": "Desenvolvido pela Haüs Teknikka e publicado pela GameTek em 1996, Frantic Flea coloca uma pulga destemida na missão de resgatar Fleabees sequestrados por insetos mutantes. As fases combinam saltos velozes, raios paralisantes e exploração com múltiplas rotas em cenários de quintal em escala gigante.",
+  "trivia_en": "Arriving in April 1996, Frantic Flea was one of GameTek's final 16-bit console releases before the publisher pivoted to 32-bit platforms.",
+  "trivia_pt": "Chegando em abril de 1996, Frantic Flea foi um dos últimos lançamentos de 16 bits da GameTek antes de a publicadora migrar para os 32 bits.",
+  "x_to_y": [
+    {
+      "game": "Plok",
+      "reason_en": "A much tighter, wildly imaginative SNES cartoon platformer from British developers with inventive limb-throwing action.",
+      "reason_pt": "Um jogo de plataforma britânico muito mais polido e criativo no SNES, famoso por arremessar os próprios membros.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mr. Nutz",
+      "reason_en": "Shares crisp European 16-bit mascot visuals and oversized woodland enemy designs.",
+      "reason_pt": "Compartilha o visual europeu nítido de mascote 16-bit e inimigos florestais em escala ampliada.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "If you enjoy zany mid-90s invertebrate heroes with offbeat humor and frantic action.",
+      "reason_pt": "Para quem gosta de heróis invertebrados malucos dos anos 90 com humor excêntrico e ação frenética.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Frantic Flea",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Loriciel",
+  "genre": "Sports",
+  "hook_en": "Carve icy Alpine slopes at blistering speed in a Mode 7-fueled skiing and snowboarding showcase endorsed by an Olympic champion.",
+  "hook_pt": "Desça encostas geladas em alta velocidade nesta vitrine de esqui e snowboard em Mode 7 apadrinhada por um campeão olímpico.",
+  "id": "snes_tommy_moe_s_winter_extreme_skiing_and_snow",
+  "player_en": "Retro sports fans admire the surprisingly fast pseudo-3D scaling slopes and thrilling sense of downhill momentum for a 1994 SNES cart.",
+  "player_pt": "Fãs de esportes retrô admiram as descidas velozes com sensação de velocidade e escala pseudo-3D impressionantes para um cartucho de 1994.",
+  "pub": "Mindscape",
+  "reception_en": "Praised in 1994 for smooth downhill speed and varied ski and snowboard events, standing out as one of the sharpest winter sports games on the Super Nintendo.",
+  "reception_pt": "Elogiado em 1994 pela fluidez nas descidas e pela variedade entre esqui e snowboard, destacando-se como um dos melhores jogos de esportes de inverno do SNES.",
+  "sources": "Libretro DB · Wikipedia (Tommy Moe's Winter Extreme: Skiing and Snowboarding)",
+  "story_en": "Developed by French studio Loriciel and published in North America by Mindscape (and Electro Brain) in 1994, Tommy Moe's Winter Extreme: Skiing and Snowboarding puts players on icy mountain trails in Freestyle, Training, and Competition modes. Originally known in Europe as Val d'Isère Championship, the US edition added the endorsement of American skier Tommy Moe right after his gold-medal triumph at the 1994 Lillehammer Winter Olympics. Smooth scaling effects give slaloms and snowy jumps genuine velocity.",
+  "story_pt": "Desenvolvido pelo estúdio francês Loriciel e publicado na América do Norte pela Mindscape em 1994, Tommy Moe's Winter Extreme: Skiing and Snowboarding coloca o jogador em descidas radicais nos modos Freestyle, Treino e Competição. Conhecido originalmente na Europa como Val d'Isère Championship, o título ganhou nos EUA o nome do esquiador norte-americano Tommy Moe logo após seu ouro olímpico nos Jogos de Inverno de 1994. Os efeitos de escala garantem ótima sensação de velocidade em saltos e slaloms.",
+  "trivia_en": "In Europe the exact same game was sold as Val d'Isère Championship, named after the famed French Alpine ski resort rather than the American Olympic gold medalist.",
+  "trivia_pt": "Na Europa o mesmo jogo foi lançado como Val d'Isère Championship, homenageando a famosa estação de esqui francesa em vez do campeão olímpico norte-americano.",
+  "x_to_y": [
+    {
+      "game": "F-Zero",
+      "reason_en": "Shares the thrilling sense of high-speed forward scaling on the Super Nintendo.",
+      "reason_pt": "Compartilha a empolgante sensação de velocidade e profundidade em pista no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ESPN Speedworld",
+      "reason_en": "Another mid-90s SNES racing outing focused on precision lines and speed.",
+      "reason_pt": "Outro título de corrida dos anos 90 no SNES focado em traçado preciso e velocidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Tommy Moe's Winter Extreme - Skiing and Snowboarding",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Adventure",
+  "hook_en": "Aim your slingshot, steer Pac-Man's wild moods, and play out an interactive Saturday-morning cartoon adventure!",
+  "hook_pt": "Mire seu estilingue, guie o humor imprevisível do Pac-Man e viva uma aventura interativa digna de desenho animado!",
+  "id": "snes_pac_man_2_the_new_adventures",
+  "player_en": "Remembered as one of the strangest, funniest SNES curiosities—half slapstick point-and-click puzzle, half chaotic mood-wrangling comedy.",
+  "player_pt": "Lembrado como uma das curiosidades mais estranhas e engraçadas do SNES — metade point-and-click pastelão, metade comédia caótica de humor.",
+  "pub": "Namco",
+  "reception_en": "Divided critics at launch: praised for expressive slapstick animation and originality, while some players found indirect control frustrating.",
+  "reception_pt": "Dividiu opiniões no lançamento: elogiado pela animação expressiva e originalidade, enquanto parte dos jogadores estranhou o controle indireto.",
+  "sources": "Libretro DB · Wikipedia (Pac-Man 2: The New Adventures) · Wikipedia PT",
+  "story_en": "Released by Namco in 1994 (and titled Hello! Pac-Man in Japan), Pac-Man 2: The New Adventures turns the arcade icon into an interactive cartoon star. Instead of walking with a D-pad, you move a cursor, ping objects with a slingshot, shout \"Look!\" cues, and manage Pac-Man's wildly swinging emotions—from happy to furious—across four comical episodes. Hidden arcade cabinets even let you unlock classic Pac-Man and Ms. Pac-Man inside the cartridge.",
+  "story_pt": "Lançado pela Namco em 1994 (e intitulado Hello! Pac-Man no Japão), Pac-Man 2: The New Adventures transforma o ícone dos arcades em estrela de desenho interativo. Em vez de andar pelo direcional, você move um cursor, acerta objetos com um estilingue, chama a atenção dele e lida com mudanças bruscas de humor em quatro episódios cômicos. Fliperamas escondidos ainda desbloqueiam versões clássicas de Pac-Man e Ms. Pac-Man no cartucho.",
+  "trivia_en": "The SNES version uniquely includes classic Ms. Pac-Man as a playable arcade bonus, whereas the Sega Genesis version swaps it for Pac-Jr.",
+  "trivia_pt": "A versão de SNES inclui com exclusividade o clássico Ms. Pac-Man como fliperama secreto jogável, enquanto o Mega Drive traz Pac-Jr. no lugar.",
+  "x_to_y": [
+    {
+      "game": "Pac-In-Time",
+      "reason_en": "Another bold 1994 SNES Pac-Man reinvention offering direct puzzle-platforming control.",
+      "reason_pt": "Outra reinvenção ousada de Pac-Man no SNES de 1994, com controle direto em plataforma.",
+      "type": "series"
+    },
+    {
+      "game": "The Simpsons: Bart's Nightmare",
+      "reason_en": "Matches the slapstick 16-bit cartoon energy and unpredictable mini-game quirks.",
+      "reason_pt": "Combina a energia cartunesca pastelão dos 16 bits e situações imprevisíveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pac-Man 2 - The New Adventures",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

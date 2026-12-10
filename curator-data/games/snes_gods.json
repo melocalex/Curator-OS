@@ -1,0 +1,43 @@
+{
+  "dev": "The Bitmap Brothers",
+  "genre": "Platform / Action",
+  "hook_en": "Guide Hercules through trap-laden temples and metallic pixel art in The Bitmap Brothers' brainy Amiga classic on SNES.",
+  "hook_pt": "Guie Hércules por templos cheios de armadilhas e arte metálica nesta conversão do cerebral clássico de Amiga dos Bitmap Brothers.",
+  "id": "snes_gods",
+  "player_en": "Retro platformer veterans respect its punishing lever puzzles, hidden shoprooms, and adaptive AI that adjusts spawns to your skill.",
+  "player_pt": "Veteranos de plataforma respeitam seus enigmas exigentes de alavancas, lojas secretas e uma IA adaptativa que ajusta os inimigos à sua habilidade.",
+  "pub": "Interplay",
+  "reception_en": "The Bitmap Brothers' distinctive metallic graphics and clever puzzle-platforming won praise, though some SNES reviewers missed the Amiga original's iconic title theme.",
+  "reception_pt": "Os gráficos metálicos característicos dos Bitmap Brothers e os enigmas inteligentes receberam elogios, embora alguns críticos de SNES sentissem falta da música-tema icônica do Amiga.",
+  "release_date": "1992-12",
+  "sources": "Libretro DB · Wikipedia (Gods (video game))",
+  "story_en": "Originally a 1991 Amiga landmark by British powerhouse The Bitmap Brothers, Gods challenges Hercules to reclaim a mythic citadel from four guardians in exchange for immortality. Blending deliberate jumps, throwing daggers, and intricate switch-and-key puzzles, the 1992 SNES port faithfully preserves its atmospheric temple labyrinths.",
+  "story_pt": "Originalmente um marco do Amiga de 1991 pelo estúdio britânico The Bitmap Brothers, Gods desafia Hércules a reconquistar uma cidadela mítica de quatro guardiões em troca da imortalidade. Misturando saltos calculados, adagas arremessáveis e enigmas complexos de alavancas e chaves, a versão de SNES de 1992 preserva fielmente seus labirintos atmosféricos.",
+  "trivia_en": "Gods features an early adaptive difficulty system that quietly rewards skilled players with extra secret rooms and tougher enemy waves.",
+  "trivia_pt": "Gods conta com um sistema pioneiro de dificuldade adaptativa que recompensa jogadores habilidosos com salas secretas extras e ondas de inimigos mais intensas.",
+  "x_to_y": [
+    {
+      "game": "First Samurai",
+      "reason_en": "Another British Amiga action-platformer ported to SNES with hidden secrets and heavy atmosphere.",
+      "reason_pt": "Outro jogo britânico de ação e plataforma nascido no Amiga e adaptado ao SNES com muitos segredos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Magic Sword",
+      "reason_en": "Capcom's classic fantasy sword-and-sorcery tower climb packed with allies and monsters.",
+      "reason_pt": "A escalada clássica de espada e feitiçaria da Capcom repleta de aliados e monstros.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jim Power: The Lost Dimension in 3-D",
+      "reason_en": "Shares the intense European 16-bit action ethos and metallic visual flourishes.",
+      "reason_pt": "Compartilha o estilo intenso da ação europeia 16-bit e os detalhes visuais metálicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Gods",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

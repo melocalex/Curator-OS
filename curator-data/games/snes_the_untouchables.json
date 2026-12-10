@@ -1,0 +1,43 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Action",
+  "hook_en": "Lead Eliot Ness's Prohibition-era raid against Al Capone across gritty 16-bit gunfights and warehouse shootouts.",
+  "hook_pt": "Lidere a ofensiva de Eliot Ness contra Al Capone na Lei Seca em tiroteios intensos pelos depósitos e ruas da Chicago 16-bit.",
+  "id": "snes_the_untouchables",
+  "player_en": "Retro players remember The Untouchables for its punchy movie score, tough difficulty, and varied stage formats—though the SNES version stays obscure compared to the NES hit.",
+  "player_pt": "Jogadores retrô lembram de The Untouchables pela trilha marcante do cinema, dificuldade alta e fases variadas, embora a versão de SNES seja mais obscura que a do NES.",
+  "pub": "Ocean Software",
+  "reception_en": "Reviews of Ocean's SNES adaptation were modest, praising its atmospheric gangster styling while criticizing awkward controls and punishing enemy placement.",
+  "reception_pt": "As análises da adaptação de SNES da Ocean foram discretas, elogiando o clima de gângsteres, mas criticando controles rígidos e posicionamento punitivo dos inimigos.",
+  "release_date": "1994",
+  "sources": "Wikipedia (The Untouchables (video game))",
+  "story_en": "Adapted from Brian De Palma's 1987 crime drama about federal agent Eliot Ness's crusade against Al Capone, Ocean Software first launched The Untouchables across 8-bit and 16-bit computers in 1989 before eventually bringing an edition to the Super NES in 1994. Players guide Ness through Prohibition-era Chicago, shifting from side-scrolling warehouse raids to tense gunfights and boss showdowns. Faithful period silhouettes, Tommy guns, and dramatic set pieces echo key scenes from the film.",
+  "story_pt": "Baseado no filme de 1987 de Brian De Palma sobre a cruzada de Eliot Ness contra Al Capone, The Untouchables estreou pela Ocean Software em computadores de 8 e 16 bits em 1989 antes de ganhar uma edição no Super NES em 1994. O jogador conduz Ness pela Chicago da Lei Seca, alternando invasões a depósitos em progressão lateral e tiroteios tensos contra capangas. Silhuetas de época, metralhadoras Thompson e cenas marcantes recriam momentos-chave do longa.",
+  "trivia_en": "Ocean Software's NES version was famous for its rotating-perspective Union Station shootout, while the 16-bit SNES release arrived seven years after the movie hit theaters.",
+  "trivia_pt": "Enquanto a versão de NES ficou famosa pela fase na estação de trem, a edição de SNES chegou às lojas sete anos após a estreia do filme nos cinemas.",
+  "x_to_y": [
+    {
+      "game": "True Lies",
+      "reason_en": "Another mid-90s SNES movie-licensed shooter packed with tough gunfights and hostage tension.",
+      "reason_pt": "Outro jogo de tiro licenciado de cinema dos anos 90 no SNES cheio de tiroteios intensos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dick Tracy",
+      "reason_en": "16-bit noir crime-fighting action steeped in classic 1930s Tommy-gun atmosphere.",
+      "reason_pt": "Ação policial 16-bit mergulhada na estética noir clássica dos anos 1930.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sunset Riders",
+      "reason_en": "Sharp Konami run-and-gun arcade action with crisp gunplay and memorable boss lines.",
+      "reason_pt": "Ação arcade da Konami com tiroteios afiados e chefes cheios de personalidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Untouchables",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Quintet",
+  "genre": "Action RPG",
+  "hook_en": "Slay monsters to rebuild a vanished world, one rescued soul and reborn village at a time.",
+  "hook_pt": "Derrote monstros para reconstruir um mundo desaparecido, salvando uma alma e reconstruindo uma vila por vez.",
+  "id": "snes_soul_blazer",
+  "player_en": "Retro RPG fans praise its brisk dungeon pacing, melancholic atmosphere, and the deeply rewarding loop of watching empty towns repopulate as you clear lairs.",
+  "player_pt": "Fãs de RPG retrô elogiam o ritmo ágil das masmorras, a atmosfera melancólica e a recompensa viciante de ver vilas vazias ganharem vida conforme os covis são limpos.",
+  "pub": "Enix",
+  "reception_en": "Well received upon release for blending fast-paced action combat with town-restoration progression, though overshadowed in later years by its follow-ups Illusion of Gaia and Terranigma.",
+  "reception_pt": "Bem recebido no lançamento por unir combate de ação ágil à progressão de reconstrução de cidades, embora tenha ficado um pouco à sombra de suas sequências espirituais Illusion of Gaia e Terranigma.",
+  "release_date": "1992-01-31",
+  "sources": "Libretro DB · Wikipedia (Soul Blazer) · Wikipedia PT",
+  "story_en": "Developed by Quintet and published by Enix in 1992, Soul Blazer casts players as an angelic warrior sent by the Master to restore a world stripped of its living creatures. Clearing monster lairs in top-down dungeons frees trapped souls—from villagers to animals and plants—gradually bringing ruined settlements back to life. It kicks off Quintet's celebrated Heaven and Earth trilogy on the SNES.",
+  "story_pt": "Desenvolvido pela Quintet e publicado pela Enix em 1992, Soul Blazer coloca o jogador no papel de um guerreiro celestial enviado pelo Mestre para restaurar um mundo esvaziado de suas criaturas. Ao limpar covis de monstros em masmorras com visão superior, você liberta almas aprisionadas — de moradores a animais e plantas — trazendo vilarejos em ruínas de volta à vida. O título inaugura a celebrada trilogia Céu e Terra da Quintet no SNES.",
+  "trivia_en": "In Japan it launched as Soul Blader, and several dungeons contain playful nods to Quintet's earlier hit ActRaiser, including a cameo by its angel protagonist in a dream sequence.",
+  "trivia_pt": "No Japão, o jogo foi lançado como Soul Blader, e várias masmorras trazem referências bem-humoradas a ActRaiser, sucesso anterior da Quintet, incluindo uma aparição de seu anjo protagonista.",
+  "x_to_y": [
+    {
+      "game": "Illusion of Gaia",
+      "reason_en": "The second chapter in Quintet's thematic SNES trilogy, expanding the action-RPG formula with globetrotting mystery.",
+      "reason_pt": "O segundo capítulo da trilogia temática da Quintet no SNES, expandindo a fórmula de RPG de ação com mistérios ao redor do mundo.",
+      "type": "series"
+    },
+    {
+      "game": "ActRaiser",
+      "reason_en": "Quintet's earlier SNES blend of side-scrolling action and world-restoration simulation.",
+      "reason_pt": "A obra anterior da Quintet no SNES que mistura ação lateral com simulação de reconstrução de mundo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Terranigma",
+      "reason_en": "Quintet's grand finale to the Heaven and Earth trilogy with deeper combat and planet-reviving scope.",
+      "reason_pt": "O grande desfecho da trilogia Céu e Terra pela Quintet, com combate mais profundo e escala planetária.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Soul Blazer",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

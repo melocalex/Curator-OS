@@ -1,0 +1,36 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Action / Puzzle",
+  "hook_en": "Wario invades Bomberman's explosive mazes in a wild East-meets-West Game Boy crossover.",
+  "hook_pt": "Wario invade os labirintos explosivos de Bomberman em um crossover inesperado no Game Boy.",
+  "id": "gb_wario_blast_featuring_bomberman",
+  "player_en": "Fans love the chaotic battle-arena energy and Super Game Boy border flair, making it one of the best multiplayer-ready cartridges on the handheld.",
+  "player_pt": "Fãs adoram o caos das arenas de batalha e os recursos do Super Game Boy, tornando-o um dos melhores cartuchos do portátil para disputar em grupo.",
+  "pub": "Nintendo",
+  "reception_en": "Well received in 1994 as a clever localization that packed classic Bomberman maze action with extra Mario-universe personality and four-player Super Game Boy support.",
+  "reception_pt": "Bem recebido em 1994 como uma localização criativa que uniu a ação clássica de Bomberman ao carisma de Wario e suporte a quatro jogadores no Super Game Boy.",
+  "sources": "Libretro DB · Wikipedia (Wario Blast: Featuring Bomberman!)",
+  "story_en": "Originally launched in Japan as Bomberman GB in 1994 by Hudson Soft, the game was revamped for Western audiences by Nintendo as Wario Blast: Featuring Bomberman! Greed-driven Wario storms Bomberland seeking treasure, letting players choose either Wario or Bomberman across maze-bombing worlds and four-player Super Game Boy skirmishes.",
+  "story_pt": "Lançado originalmente no Japão como Bomberman GB em 1994 pela Hudson Soft, o jogo foi adaptado pela Nintendo no Ocidente como Wario Blast: Featuring Bomberman! Movido pela ganância, Wario invade Bomberland, permitindo escolher entre ele ou Bomberman em labirintos explosivos com suporte a até quatro jogadores no Super Game Boy.",
+  "trivia_en": "Its Japanese counterpart Bomberman GB never featured Wario at all—Nintendo added Wario and his Madcap enemies specifically to boost recognition in North America and Europe.",
+  "trivia_pt": "A versão japonesa Bomberman GB não tinha Wario nenhum — a Nintendo inseriu o anti-herói e seus capangas especificamente para atrair o público ocidental.",
+  "x_to_y": [
+    {
+      "game": "Pocket Bomberman",
+      "reason_en": "Hudson's later side-scrolling Bomberman experiment on Game Boy.",
+      "reason_pt": "Experimento posterior da Hudson levando Bomberman para fases laterais no portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Wario Land: Super Mario Land 3",
+      "reason_en": "Wario's breakout 1994 platformer released the very same year.",
+      "reason_pt": "O clássico de plataforma estrelado por Wario lançado no mesmo ano de 1994.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wario Blast Featuring Bomberman!",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "An undocumented GBA catalog entry evocative of classic pipe-connecting brainteasers and underground arcade capers.",
+  "hook_pt": "Um registro pouco documentado do GBA que remete aos clássicos quebra-cabeças de tubulações e aventuras subterrâneas.",
+  "id": "gba_plumber",
+  "player_en": "Preservationists treat entries like this as curious catalog artifacts—either small homebrew projects, localized dumps, or unlicensed minigames.",
+  "player_pt": "Preservacionistas encaram títulos assim como curiosidades de catálogo — possivelmente projetos homebrew, dumps traduzidos ou minijogos não licenciados.",
+  "pub": "Unknown",
+  "reception_en": "No verified commercial reviews or mainstream critical coverage exist for this undocumented title.",
+  "reception_pt": "Não existem análises comerciais verificadas ou cobertura crítica tradicional para este título sem documentação oficial.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Listed simply as Plumber with no verified developer, publisher, or release year in standard commercial databases, this GBA entry sits among obscure catalog items. Titles bearing this name in retro collections typically center on classic pipe-routing puzzles or unofficial arcade-inspired releases.",
+  "story_pt": "Listado apenas como Plumber, sem desenvolvedora, publicadora ou ano confirmados em bases comerciais, este registro do GBA integra o grupo de itens obscuros de catálogo. Títulos com esse nome em acervos retrô costumam envolver quebra-cabeças de encanamentos ou produções não oficiais inspiradas em arcades.",
+  "trivia_en": "Unverified single-word titles in ROM databases often stem from early homebrew experiments, pirate carts, or shorthand file labels.",
+  "trivia_pt": "Títulos de uma única palavra sem registro oficial em bancos de ROMs geralmente vêm de experimentos homebrew, cartuchos piratas ou rótulos abreviados.",
+  "x_to_y": [
+    {
+      "game": "Pipe Mania / Pipe Dream (Arcade / GB)",
+      "reason_en": "The quintessential fast-paced pipe-connecting puzzle classic.",
+      "reason_pt": "O clássico definitivo de montar tubulações sob pressão de tempo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario Bros. (GBA Classic NES Series)",
+      "reason_en": "If you are looking for authentic arcade plumbing action on the GBA.",
+      "reason_pt": "Para quem busca a autêntica ação arcade de encanadores no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Plumber",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

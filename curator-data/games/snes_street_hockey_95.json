@@ -1,0 +1,36 @@
+{
+  "dev": "GTE Entertainment",
+  "genre": "Sports",
+  "hook_en": "Lace up your rollerblades and trade body checks on sun-baked asphalt in this gritty 1990s urban hockey showdown.",
+  "hook_pt": "Calce os patins de rodinhas e distribua trancos no asfalto quente neste duelo urbano de hóquei com a cara dos anos 1990.",
+  "id": "snes_street_hockey_95",
+  "player_en": "Retro sports fans get a kick out of its mid-90s rollerblade attitude, digitized street-punks, and rough-and-tumble arcade rules.",
+  "player_pt": "Fãs de esportes retrô se divertem com a atitude urbana de patins dos anos 90, personagens digitalizados e regras mais soltas no estilo arcade.",
+  "pub": "GTE Entertainment",
+  "reception_en": "Greeted with lukewarm-to-mixed reviews in 1994; critics enjoyed the gritty 1990s street-sports presentation, while finding the rink controls slippery and scoring overly frantic.",
+  "reception_pt": "Recebeu críticas mornas a mistas em 1994; elogiou-se a estética urbana bem anos 90, mas controles escorregadios e placares caóticos dividiram opiniões.",
+  "sources": "Libretro DB · Wikipedia (Street Hockey '95)",
+  "story_en": "Released exclusively in North America by GTE Entertainment in 1994, Street Hockey '95 swaps ice rinks and skates for sun-drenched concrete courts and inline rollerblades. Players draft squads from nine streetwise athletes across alleys, rooftops, and docks, weaving around parked cars, oil slicks, and stray potholes. Bone-rattling body checks and customizable roughness rules keep every 3-on-3 match rowdy.",
+  "story_pt": "Lançado exclusivamente na América do Norte pela GTE Entertainment em 1994, Street Hockey '95 troca o gelo e os patins de lâmina pelo asfalto ensolarado e patins in-line. Você monta sua equipe com nove atletas de rua por becos, terraços e docas, desviando de carros estacionados, manchas de óleo e buracos. Trancos pesados e regras ajustáveis de violência mantêm as partidas 3 contra 3 sempre agitadas.",
+  "trivia_en": "Street Hockey '95 belonged to GTE Entertainment's 'Street Sports' label alongside the street basketball game Jammit, leaning heavily into extreme-sports 1990s branding.",
+  "trivia_pt": "Street Hockey '95 fazia parte do selo 'Street Sports' da GTE Entertainment ao lado do basquete de rua Jammit, apostando na onda de esportes radicais dos anos 1990.",
+  "x_to_y": [
+    {
+      "game": "Street Sports - Jammit",
+      "reason_en": "GTE's sister street-sports cartridge bringing the same gritty 1990s attitude to half-court basketball.",
+      "reason_pt": "O título irmão da GTE que leva a mesma atitude urbana dos anos 90 para o basquete de rua.",
+      "type": "series"
+    },
+    {
+      "game": "NHL '94",
+      "reason_en": "EA's legendary 16-bit hockey benchmark when you want silky-smooth passing and ice precision.",
+      "reason_pt": "A referência lendária de hóquei em 16 bits da EA para quem busca precisão e passes fluidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Street Hockey '95",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Sports",
+  "hook_en": "Bring NBA Jam's fiery arcade dunks and three-point madness to college basketball's biggest rivalries.",
+  "hook_pt": "Leve as enterradas em chamas e a loucura arcade de NBA Jam para as maiores rivalidades do basquete universitário.",
+  "id": "snes_college_slam",
+  "player_en": "Players love the blazing pace, fight songs between quarters, and full-court alley-oops with four-player multitap support.",
+  "player_pt": "Jogadores adoram o ritmo alucinante, os hinos das torcidas e as pontes aéreas de quadra inteira com suporte a quatro jogadores via multitap.",
+  "pub": "Acclaim",
+  "reception_en": "Well received by fans of NBA Jam for translating the \"He's on fire!\" arcade formula seamlessly into the March Madness spirit.",
+  "reception_pt": "Bem recebido pelos fãs da fórmula \"He's on fire!\", traduzindo com energia o espírito universitário do basquete americano para o estilo arcade.",
+  "sources": "Libretro DB · Wikipedia (College Slam)",
+  "story_en": "Developed by Iguana Entertainment and published by Acclaim in 1996, College Slam takes the wildly popular NBA Jam Tournament Edition template and outfits it in NCAA colors. Players select from dozens of major Division I schools, complete with school mascots, band anthems, and a full tournament bracket mode. Power-up cheats, \"on fire\" streaks, and rim-shattering dunks keep every match over-the-top and fast-paced.",
+  "story_pt": "Desenvolvido pela Iguana Entertainment e publicado pela Acclaim em 1996, College Slam adapta a fórmula explosiva de NBA Jam Tournament Edition para as universidades norte-americanas. O jogador escolhe entre dezenas de equipes da Divisão I, embalado por hinos escolares, mascotes e modo torneio completo. Truques secretos, sequências \"pegando fogo\" e enterradas acrobáticas mantêm o ritmo eletrizante.",
+  "trivia_en": "Despite featuring over 40 major universities, teams like Notre Dame and Mississippi State were famously absent due to licensing hurdles at the time of release.",
+  "trivia_pt": "Apesar de contar com mais de 40 universidades tradicionais, escolas de peso como Notre Dame e Mississippi State ficaram de fora por questões de licenciamento na época.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam Tournament Edition",
+      "reason_en": "The legendary Iguana/Acclaim arcade basketball template that powers College Slam.",
+      "reason_pt": "A matriz lendária da dupla Iguana e Acclaim que deu origem direta a College Slam.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Looney Tunes B-Ball",
+      "reason_en": "Zany 2-on-2 SNES arcade hoops with cartoon power-ups and wild dunks.",
+      "reason_pt": "Basquete 2 contra 2 maluco no SNES com poderes especiais e enterradas exageradas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "College Slam",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Beat'em Up",
+  "hook_en": "Slice through lethal labs and rogue mutants as Logan hunts down the truth behind his Weapon X past.",
+  "hook_pt": "Fatie laboratórios letais e mutantes enquanto Logan busca a verdade por trás do programa Arma X.",
+  "id": "snes_wolverine_adamantium_rage",
+  "player_en": "Retro Marvel fans dig the moody atmosphere, comic villain lineup, and wall-climbing claws, while conceding the maze-like levels can feel punishing.",
+  "player_pt": "Fãs retrô da Marvel curtem o clima sombrio, a galeria de vilões e a escalada nas paredes, reconhecendo que as fases labirínticas são bem punitivas.",
+  "pub": "LJN",
+  "reception_en": "Mixed reviews praised its detailed superhero sprite work and regenerating health system, while faulting awkward platforming and unforgiving stage timers.",
+  "reception_pt": "Críticas mistas destacaram os sprites detalhados e o sistema de regeneração de vida, mas apontaram falhas nos saltos e limites de tempo apertados.",
+  "sources": "Libretro DB · Wikipedia (Wolverine: Adamantium Rage)",
+  "story_en": "Released in late 1994 by LJN, Wolverine: Adamantium Rage had separate versions built by two London studios: Teeny Weeny Games on Genesis and Bits Studios on SNES. In the Super Nintendo adventure, Wolverine infiltrates Canadian Weapon X facilities and battles classic foes like Wendigo, Trevor Fitzroy, and Sabretooth. Its gameplay blends claw combat, wall-clinging traversal, and automatic health regeneration tied to standing still.",
+  "story_pt": "Lançado no fim de 1994 pela LJN, Wolverine: Adamantium Rage teve versões distintas feitas por dois estúdios londrinos: a Teeny Weeny Games no Mega Drive e a Bits Studios no SNES. Na edição de Super Nintendo, Wolverine invade instalações do projeto Arma X no Canadá e enfrenta vilões como Wendigo, Trevor Fitzroy e Dentes-de-Sabre. A jogabilidade combina golpes de garras, escalada em paredes e regeneração automática ao ficar parado.",
+  "trivia_en": "Bits Studios' SNES version includes bosses like Wendigo and Shingen Yashida that do not appear in the Sega Genesis counterpart.",
+  "trivia_pt": "A versão de SNES feita pela Bits Studios traz chefes como Wendigo e Shingen Yashida que não aparecem na edição de Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "X-Men - Mutant Apocalypse",
+      "reason_en": "Features Wolverine alongside four other X-Men in crisp Capcom arcade action.",
+      "reason_pt": "Traz Wolverine e mais quatro X-Men na ação refinada da Capcom.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spider-Man and Venom: Maximum Carnage",
+      "reason_en": "Another comic-book beat 'em up published by LJN on SNES in 1994.",
+      "reason_pt": "Outro beat 'em up de quadrinhos publicado pela LJN no SNES em 1994.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wolverine - Adamantium Rage",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

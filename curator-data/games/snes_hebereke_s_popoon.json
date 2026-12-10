@@ -1,0 +1,37 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Puzzle",
+  "hook_en": "Chain colorful blobs and unleash goofy character super-attacks in Sunsoft's energetic 1993 Super Famicom puzzle brawl.",
+  "hook_pt": "Crie correntes coloridas e dispare ataques especiais hilários nesta disputa de quebra-cabeça cheia de energia da Sunsoft.",
+  "id": "snes_hebereke_s_popoon",
+  "player_en": "Fans of import SNES puzzlers praise its brisk arcade rhythm, expressive mascot animations, and playful special-attack twists that shake up standard match-four mechanics.",
+  "player_pt": "Fãs de puzzles importados do SNES elogiam o ritmo veloz, as animações expressivas dos mascotes e os golpes especiais que agitam as partidas.",
+  "pub": "Sunsoft",
+  "reception_en": "Critics in Japan and Europe welcomed Hebereke's Popoon as a lively, approachable competitor to Puyo Puyo, admiring its humor and multiplayer appeal.",
+  "reception_pt": "A crítica japonesa e europeia recebeu Hebereke's Popoon como um concorrente animado e acessível a Puyo Puyo, destacando o bom humor e o foco no multiplayer.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Hebereke's Popoon)",
+  "story_en": "First released on the Super Famicom in late 1993 before reaching Europe in 1994 and Japanese arcades soon after, Hebereke's Popoon marked the second outing in Sunsoft's offbeat Hebereke franchise. Built around dropping and matching colored blobs in fours, the game spices up the formula with a gauge that lets each quirky fighter unleash screen-disrupting powers. Its bright aesthetics and accessible pacing helped establish Hebereke as a recurring puzzle mascot for Sunsoft.",
+  "story_pt": "Lançado primeiro no Super Famicom no fim de 1993 e depois na Europa em 1994, além dos arcades japoneses, Hebereke's Popoon foi o segundo título da excêntrica série da Sunsoft. Focado em alinhar quatro peças da mesma cor, o jogo tempera a fórmula com uma barra que libera poderes especiais para bagunçar o campo adversário. O visual vibrante ajudou a consolidar Hebe nos puzzles dos anos 90.",
+  "trivia_en": "In Japanese, \"hebereke\" is slang for being hopelessly drunk or goofy, while \"popoon\" is an onomatopoeia for a soft popping sound.",
+  "trivia_pt": "Em japonês, \"hebereke\" é uma gíria para alguém completamente bêbado ou atrapalhado, enquanto \"popoon\" imita o som fofo de algo estourando.",
+  "x_to_y": [
+    {
+      "game": "Hebereke's Popoitto",
+      "reason_en": "Follows up Popoon with refined puzzle mechanics and returning Sunsoft mascots.",
+      "reason_pt": "Dá sequência a Popoon com mecânicas refinadas e o retorno dos mascotes da Sunsoft.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby's Avalanche",
+      "reason_en": "Delivers similarly vibrant, competitive SNES chain-puzzle battles packed with character.",
+      "reason_pt": "Oferece duelos vibrantes de quebra-cabeça em cadeia no SNES com muito carisma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Hebereke's Popoon",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Imagineering",
+  "genre": "Adventure",
+  "hook_en": "Outsmart rogue wind-up soldiers across a whimsical toy factory in this quirky 1993 adaptation of Robin Williams' holiday film.",
+  "hook_pt": "Enfrente soldados de brinquedo rebeldes por uma fábrica fantástica nesta curiosa adaptação do filme de 1992 com Robin Williams.",
+  "id": "snes_toys_let_the_toy_wars_begin",
+  "player_en": "Curiosity seekers remember its unusual isometric maze perspective and tricky item-collection puzzles, though steep difficulty keeps it niche.",
+  "player_pt": "Curiosos lembram da perspectiva isométrica incomum e dos objetivos de coleta complicados, embora a dificuldade travada o mantenha como título de nicho.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "Coolly received by critics in 1993, who noted awkward isometric navigation, repetitive fetch goals, and punishing hazards that dulled the movie's charm.",
+  "reception_pt": "Recebido friamente pela crítica em 1993, que apontou navegação isométrica confusa, objetivos repetitivos e armadilhas punitivas que apagavam o charme do filme.",
+  "sources": "Libretro DB · Wikipedia (Toys (video game))",
+  "story_en": "Developed by Imagineering and published by Absolute Entertainment for the Super Nintendo and Sega Genesis in 1993, Toys: Let the Toy Wars Begin! adapts Barry Levinson's 1992 fantasy comedy starring Robin Williams. Playing as quirky toymaker Leslie Zevo, players explore giant isometric factory floors to shut down sinister military toy production triggered by General Zevo. Equipped with silly gag gadgets like chattering teeth and balloons, players navigate conveyor belts and security bots.",
+  "story_pt": "Desenvolvido pela Imagineering e publicado pela Absolute Entertainment para SNES e Mega Drive em 1993, Toys: Let the Toy Wars Begin! adapta a comédia fantástica estrelada por Robin Williams em 1992. No papel do excêntrico Leslie Zevo, o jogador percorre os andares isométricos da fábrica para desativar a linha de brinquedos bélicos do General Zevo. Munido de bugigangas cômicas como dentaduras saltitantes e balões, enfrenta esteiras rolantes e robôs de vigilância.",
+  "trivia_en": "While the Robin Williams film flopped at the late-1992 box office, its licensed 16-bit game still shipped months later into 1993 rental stores.",
+  "trivia_pt": "Embora o filme com Robin Williams tenha fracassado nas bilheterias no fim de 1992, o jogo licenciado ainda chegou às lojas e locadoras em 1993.",
+  "x_to_y": [
+    {
+      "game": "Equinox",
+      "reason_en": "A far tighter, atmospheric isometric SNES adventure focused on puzzle rooms.",
+      "reason_pt": "Uma aventura isométrica muito mais refinada e atmosférica no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Home Alone",
+      "reason_en": "Another early-90s SNES movie tie-in built around goofy gadgets and toy traps.",
+      "reason_pt": "Outra adaptação cinematográfica do início dos anos 90 no SNES com armadilhas cômicas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Toys - Let the Toy Wars begin!",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

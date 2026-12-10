@@ -1,0 +1,36 @@
+{
+  "dev": "Athena",
+  "genre": "Shoot'em Up",
+  "hook_en": "Choose your special wing weapon before every sortie and blast alien fleets in Athena's fast two-player SNES shmup.",
+  "hook_pt": "Escolha sua arma especial antes de cada missão e detone frotas alienígenas no ágil shoot 'em up cooperativo da Athena no SNES.",
+  "id": "snes_strike_gunner_s_t_g",
+  "player_en": "Shmup fans enjoy Strike Gunner S.T.G as an approachable, co-op-friendly early SNES vertical shooter with fun loadouts and classic 16-bit synth punch.",
+  "player_pt": "Fãs de jogos de nave curtem Strike Gunner S.T.G como um shooter vertical acessível e ótimo para jogar em dupla no início do SNES, com escolha de armamentos e boa energia em 16 bits.",
+  "pub": "Activision",
+  "reception_en": "Earned solid-to-average reviews in 1992–1993 for translating Athena's 1991 arcade shooter with added Mode 7 effects, though critics noted its challenge was relatively forgiving for shmup veterans.",
+  "reception_pt": "Recebeu notas de razoáveis a boas entre 1992 e 1993 por adaptar o arcade de 1991 da Athena com novos efeitos em Mode 7, embora veteranos do gênero achassem o desafio um pouco brando.",
+  "sources": "Libretro DB · Wikipedia (Strike Gunner S.T.G)",
+  "story_en": "Developed by Athena from their 1991 coin-op original and brought to the SNES in 1992 (published by NTVIC in North America and Activision in Europe), Strike Gunner S.T.G delivers classic vertical scrolling shooting. Before launching each mission, one or two players pick from 15 distinct special weapon modules—ranging from sonic shields and atomic missiles to laser pods—bolted onto their Strike Gunner jet. The SNES conversion introduces rotating Mode 7 backgrounds and revamped stage pacing.",
+  "story_pt": "Desenvolvido pela Athena a partir de seu arcade de 1991 e levado ao SNES em 1992 (publicado pela NTVIC nos EUA e Activision na Europa), Strike Gunner S.T.G oferece tiroteio vertical clássico. Antes de decolar em cada missão, um ou dois jogadores escolhem entre 15 módulos de armas especiais — de escudos sônicos e mísseis atômicos a lasers — acoplados ao caça Strike Gunner. A versão de SNES adiciona fundos rotativos em Mode 7 e ritmo ajustado.",
+  "trivia_en": "In a clever resource-management twist, each special weapon can only be selected once per playthrough unless you lose a life, encouraging careful tactical planning across stages.",
+  "trivia_pt": "Em uma sacada estratégica interessante, cada arma especial só pode ser usada em uma fase por campanha (a menos que você perca uma vida), exigindo planejamento do arsenal.",
+  "x_to_y": [
+    {
+      "game": "Aero Fighters",
+      "reason_en": "Another punchy 1990s military-jet vertical shmup with great two-player co-op on SNES.",
+      "reason_pt": "Outro shooter vertical de caças militares dos anos 90 com ótimo modo cooperativo no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Megaforce",
+      "reason_en": "Compile's tour-de-force SNES vertical shooter when you want even deeper firepower and speed.",
+      "reason_pt": "O espetáculo vertical da Compile no SNES para quem busca ainda mais poder de fogo e velocidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Strike Gunner S.T.G",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

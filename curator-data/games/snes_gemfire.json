@@ -1,0 +1,43 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy",
+  "hook_en": "Command wizards, knights, and fire-breathing dragons to unite the warring provinces of Ishmeria in Koei's fantasy grand strategy classic.",
+  "hook_pt": "Comande magos, cavaleiros e dragões para unificar as províncias de Ishmeria neste clássico de grande estratégia fantástica da Koei.",
+  "id": "snes_gemfire",
+  "player_en": "Strategy buffs appreciate how approachable Gemfire is compared to Koei's denser historical epics, without sacrificing deep hex battles.",
+  "player_pt": "Fãs de estratégia elogiam como Gemfire é mais acessível que os épicos históricos densos da Koei, sem abrir mão de batalhas táticas profundas em hexágonos.",
+  "pub": "Koei",
+  "reception_en": "Praised by strategy reviewers for translating Koei's methodical conquest formula into a vivid fantasy setting with accessible menus and monster units.",
+  "reception_pt": "Elogiado pela crítica especializada por adaptar a fórmula metódica de conquista da Koei para um universo de fantasia vibrante, menus acessíveis e unidades monstruosas.",
+  "release_date": "1992-12",
+  "sources": "Libretro DB · Wikipedia (Gemfire) · Wikipedia PT",
+  "story_en": "Originally released in Japan as Royal Blood and adapted for SNES in 1992, Gemfire trades Koei's usual feudal China and Japan backdrops for the mythical island of Ishmeria. Choosing from rival noble houses across four historical scenarios, players manage food, gold, diplomacy, and hex-grid battles featuring knights, archers, and summoned dragons.",
+  "story_pt": "Lançado originalmente no Japão como Royal Blood e adaptado para o SNES em 1992, Gemfire troca os cenários habituais de China e Japão feudais da Koei pela ilha mítica de Ishmeria. Escolhendo entre casas nobres rivais em quatro cenários, você administra ouro, suprimentos, diplomacia e batalhas em grade hexagonal com cavaleiros, arqueiros e dragões invocados.",
+  "trivia_en": "Because Gemfire uses fantasy realms instead of dense historical lineages, many Western console players consider it the ideal gateway into Koei's grand strategy catalog.",
+  "trivia_pt": "Por usar reinos fantásticos em vez de extensas linhagens históricas, muitos jogadores ocidentais consideram Gemfire a porta de entrada ideal para os jogos de estratégia da Koei.",
+  "x_to_y": [
+    {
+      "game": "Romance of the Three Kingdoms III: Dragon of Destiny",
+      "reason_en": "Koei's flagship historical conquest epic if you want even deeper diplomacy and officer rosters.",
+      "reason_pt": "O grande épico histórico da Koei para quem busca diplomacia e gestão de oficiais ainda mais profundas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ogre Battle: The March of the Black Queen",
+      "reason_en": "A monumental SNES fantasy strategy-RPG blending unit tactics with liberating an empire.",
+      "reason_pt": "Um monumental RPG estratégico de fantasia no SNES que une tática de esquadrões e libertação de um império.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nobunaga's Ambition",
+      "reason_en": "The classic Koei feudal-Japan simulation sharing Gemfire's seasonal provincial management.",
+      "reason_pt": "A simulação clássica do Japão feudal da Koei que compartilha a gestão sazonal de províncias de Gemfire.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Gemfire",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Probe Entertainment / Extended Play Productions",
+  "genre": "Sports",
+  "hook_en": "The franchise that changed sports gaming forever arrives on Game Boy with snappy overhead 8-bit football.",
+  "hook_pt": "A franquia que mudou os jogos de esporte para sempre estreia no Game Boy com futebol ágil em 8 bits.",
+  "id": "gb_fifa_international_soccer",
+  "player_en": "Retro fans recognize it as the handheld debut of EA's juggernaut franchise, featuring surprisingly lively crowd chants and penalty shootouts.",
+  "player_pt": "Fãs retrô reconhecem este título como a estreia portátil da gigante da EA, com direito a cantos de torcida animados e disputas de pênaltis.",
+  "pub": "Malibu Games",
+  "reception_en": "While the Mega Drive/Genesis original won raves for its isometric camera, the 1994 Game Boy port earned credit as a sturdy, accessible handheld soccer game.",
+  "reception_pt": "Enquanto o original de Mega Drive fez história com sua câmera isométrica, o port de Game Boy de 1994 ganhou mérito como um jogo de futebol portátil sólido e acessível.",
+  "release_date": "1994-12-01",
+  "sources": "Libretro DB · Wikipedia (FIFA International Soccer)",
+  "story_en": "After Extended Play Productions and EA Sports revolutionized soccer gaming on the Mega Drive/Genesis in December 1993, FIFA International Soccer—also known as FIFA 94—quickly expanded to nearly every platform on the market. Malibu Games brought the license to the Game Boy in late 1994, condensing the international tournament experience onto an overhead 8-bit pitch. Despite fictional player names, teams featured distinct ratings and tactics from around the globe.",
+  "story_pt": "Depois que a Extended Play Productions e a EA Sports revolucionaram o futebol virtual no Mega Drive em dezembro de 1993, FIFA International Soccer — também chamado de FIFA 94 — se espalhou rapidamente por quase todos os sistemas da época. A Malibu Games levou a licença ao Game Boy no fim de 1994, condensando os torneios entre seleções em um gramado 8 bits visto de cima. Mesmo com nomes fictícios de atletas, as seleções tinham atributos e táticas distintos.",
+  "trivia_en": "When EA first pitched FIFA to executives, sports games outside North America were considered risky—yet FIFA International Soccer became the best-selling home video game of 1993 in the UK.",
+  "trivia_pt": "Quando a EA apresentou o projeto do primeiro FIFA, executivos achavam arriscado investir em futebol fora dos EUA — mas FIFA International Soccer acabou sendo o jogo mais vendido de 1993 no Reino Unido.",
+  "x_to_y": [
+    {
+      "game": "FIFA Football 98",
+      "reason_en": "Brings refined controls and official World Cup qualifier teams to the original Game Boy.",
+      "reason_pt": "Traz controles refinados e seleções das eliminatórias da Copa para o Game Boy original.",
+      "type": "series"
+    },
+    {
+      "game": "Sensible Soccer (GB)",
+      "reason_en": "Another beloved 90s top-down soccer port built for fast, arcade-like goals.",
+      "reason_pt": "Outro clássico dos anos 90 de futebol visto de cima com foco em gols rápidos e ritmo arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "FIFA International Soccer",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

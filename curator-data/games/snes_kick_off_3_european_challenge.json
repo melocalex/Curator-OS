@@ -1,0 +1,43 @@
+{
+  "dev": "Anco",
+  "genre": "Sports",
+  "hook_en": "Take your national squad through Europe's top pitch battles in Anco's fast-paced horizontal take on 16-bit football!",
+  "hook_pt": "Comande sua seleção pelos gramados da Europa nesta versão rápida e horizontal da franquia de futebol da Anco nos 16 bits!",
+  "id": "snes_kick_off_3_european_challenge",
+  "player_en": "Retro soccer enthusiasts view it as a bold, if divisive, departure from Dino Dini's top-down original, offering breezy arcade matches and crisp passing.",
+  "player_pt": "Entusiastas de futebol retrô veem o título como uma mudança ousada e divisiva em relação à visão aérea original, entregando partidas arcade ágeis e passes diretos.",
+  "pub": "Vic Tokai",
+  "reception_en": "Released in 1994 without original series creator Dino Dini, Kick Off 3: European Challenge earned mixed notices—praised for lively presentation and quick action, yet missing the classic overhead magic.",
+  "reception_pt": "Lançado em 1994 sem o criador original Dino Dini, Kick Off 3: European Challenge teve recepção mista: elogiado pela apresentação animada e ritmo veloz, mas sentido por perder a magia da visão superior clássica.",
+  "release_date": "1994",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Anco and published by Vic Tokai in 1994, Kick Off 3: European Challenge reinvented the series on the Super Nintendo with a side-scrolling broadcast camera. Players lead club or national squads across leagues, cup tournaments, and customized rulesets with crisp shooting, sliding tackles, and two-player couch rivalries.",
+  "story_pt": "Desenvolvido pela Anco e publicado pela Vic Tokai em 1994, Kick Off 3: European Challenge reinventou a série no Super Nintendo com câmera lateral estilo transmissão de TV. O jogador comanda clubes ou seleções em ligas e copas com chutes precisos, carrinhos e disputas locais para dois jogadores.",
+  "trivia_en": "After parting ways with Anco, original creator Dino Dini went on to make Goal! for Virgin Interactive while Anco continued the Kick Off name with Steve Screech.",
+  "trivia_pt": "Após deixar a Anco, o criador original Dino Dini desenvolveu Goal! pela Virgin Interactive, enquanto a Anco seguiu com o nome Kick Off ao lado de Steve Screech.",
+  "x_to_y": [
+    {
+      "game": "Kick Off",
+      "reason_en": "The classic overhead Anco football title that started the franchise.",
+      "reason_pt": "O clássico original da Anco com visão aérea que deu início à franquia.",
+      "type": "series"
+    },
+    {
+      "game": "Kevin Keegan's Player Manager",
+      "reason_en": "Pairs classic Anco match play with deep squad contracts and tactical coaching.",
+      "reason_pt": "Combina as partidas da Anco com contratos de elenco e táticas de técnico.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's benchmark SNES football masterpiece with razor-sharp side-view gameplay.",
+      "reason_pt": "A obra-prima de futebol da Konami no SNES, referência absoluta em jogabilidade com câmera lateral.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Kick Off 3 - European Challenge",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

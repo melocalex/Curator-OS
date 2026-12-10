@@ -1,0 +1,36 @@
+{
+  "dev": "Regional Educational / Unlicensed GBA Software",
+  "genre": "Educational",
+  "hook_en": "A pocket-sized GBA language trainer built around drilling 650 practical English phrases on the go.",
+  "hook_pt": "Um treinador de idiomas de bolso no GBA focado na prática rápida de 650 frases úteis em inglês.",
+  "id": "gba_english_650_sentences",
+  "player_en": "Software preservationists document it as part of the curious wave of East Asian study carts and homebrew learning tools created for Nintendo's handheld.",
+  "player_pt": "Preservadores o documentam como parte da curiosa onda asiática de cartuchos educativos e ferramentas de estudo feitas para o portátil da Nintendo.",
+  "pub": "Regional Educational Archive",
+  "reception_en": "Never marketed as an entertainment title in Western retail, it remains an archival curiosity reflecting the GBA's use as a portable study device.",
+  "reception_pt": "Sem lançamento comercial ocidental como jogo de entretenimento, permanece uma curiosidade de arquivo que reflete o uso do GBA como aparelho portátil de estudo.",
+  "sources": "Curator Archive",
+  "story_en": "'English 650 Sentences' is an educational Game Boy Advance cartridge designed for East Asian learners practicing everyday conversational English. Rather than traditional gameplay, it turns the GBA screen into a portable phrasebook and flashcard study aid—part of a wider wave of non-game utility software released on the platform.",
+  "story_pt": "'English 650 Sentences' é um cartucho educativo de Game Boy Advance voltado a estudantes asiáticos praticando inglês conversacional do dia a dia. Em vez de jogabilidade tradicional, transforma a tela do GBA em um guia portátil de frases e cartões de estudo dentro da onda de softwares utilitários do aparelho.",
+  "trivia_en": "Before smartphones took over language apps, Japan and China saw dozens of official and unlicensed Game Boy Advance cartridges dedicated to English vocabulary and test prep.",
+  "trivia_pt": "Antes dos aplicativos de idiomas em smartphones, Japão e China receberam dezenas de cartuchos oficiais e paralelos de GBA dedicados ao estudo de inglês.",
+  "x_to_y": [
+    {
+      "game": "Eigo ga Nigate na Otona no DS Training: Eigo Zuke",
+      "reason_en": "Nintendo's later DS hit that turned handheld English training into a blockbuster Touch Generations phenomenon.",
+      "reason_pt": "O sucesso posterior da Nintendo no DS que transformou o treino de inglês em fenômeno portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario's Time Machine / Educational Carts",
+      "reason_en": "Curious Nintendo-platform educational software blending trivia and study aids.",
+      "reason_pt": "Curiosidades educativas em plataformas Nintendo que misturam estudo e interatividade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000s",
+  "title": "English 650 sentences",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

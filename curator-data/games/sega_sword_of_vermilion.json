@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Swap seamlessly from 3D dungeon crawls to side-scrolling boss fights to reclaim the stolen rings of Vermilion.",
+  "hook_pt": "Alterne entre masmorras em 3D e chefes em visão lateral para recuperar os anéis roubados do reino de Vermilion.",
+  "id": "sega_sword_of_vermilion",
+  "player_en": "Genesis veterans remember its moody gothic synth score and bizarrely cool mix of four distinct gameplay perspectives.",
+  "player_pt": "Veteranos do Mega Drive guardam na memória a trilha gótica marcante e a curiosa mistura de quatro perspectivas de jogo diferentes.",
+  "pub": "Sega",
+  "reception_en": "Praised at launch as an ambitious early Sega Genesis RPG showcase, though later critics note heavy random encounters and repetitive dungeon mazes.",
+  "reception_pt": "Elogiado no lançamento como uma aposta ambiciosa de RPG para o início do Mega Drive, embora análises posteriores apontem excesso de encontros aleatórios e labirintos repetitivos.",
+  "sources": "Libretro DB · Wikipedia (Sword of Vermilion)",
+  "story_en": "Created internally at Sega by Yu Suzuki's AM2 division in 1989 (reaching Western Genesis consoles in 1991), Sword of Vermilion was one of the system's earliest original action-RPGs. Playing as a young prince avenging his father and recovering the Rings of Wisdom, you explore top-down towns, navigate first-person 3D corridors, battle monsters in real-time overhead skirmishes, and duel massive bosses in side-view arenas. It boldly blended multiple 16-bit genres on one cartridge.",
+  "story_pt": "Criado internamente na Sega pela divisão AM2 de Yu Suzuki em 1989 (chegando ao Ocidente em 1991), Sword of Vermilion foi um dos primeiros RPGs de ação originais do Mega Drive. No papel de um jovem príncipe buscando vingar o pai e recuperar os Anéis da Sabedoria, você explora vilas vistas de cima, percorre masmorras em primeira pessoa, enfrenta monstros em tempo real e encara chefes gigantes em visão lateral. Uma mistura ousada de gêneros em um único cartucho de 16 bits.",
+  "trivia_en": "Yu Suzuki served as producer on Sword of Vermilion, bringing Sega's arcade-first AM2 team into uncharted console RPG territory.",
+  "trivia_pt": "Yu Suzuki atuou como produtor de Sword of Vermilion, levando a equipe AM2 — famosa pelos fliperamas — para uma rara incursão no território dos RPGs de console.",
+  "x_to_y": [
+    {
+      "game": "Phantasy Star II",
+      "reason_en": "Sega's flagship early Mega Drive RPG delivering deeper turn-based storytelling and classic sci-fi drama.",
+      "reason_pt": "O grande RPG inicial do Mega Drive, oferecendo narrativa por turnos mais profunda e drama sci-fi marcante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Landstalker",
+      "reason_en": "Brings lush isometric action-adventure charm to the Genesis later in its 16-bit run.",
+      "reason_pt": "Traz charme isométrico e aventura em tempo real em uma fase mais madura do Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Sword of Vermilion",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

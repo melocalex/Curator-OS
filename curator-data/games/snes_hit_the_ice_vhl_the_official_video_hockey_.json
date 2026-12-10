@@ -1,0 +1,37 @@
+{
+  "dev": "Taito / Williams (Arcade original)",
+  "genre": "Sports",
+  "hook_en": "Drop the gloves in three-on-three arcade hockey where bone-rattling body checks and super shots outshine the rulebook.",
+  "hook_pt": "Esqueça as regras em um hóquei arcade 3 contra 3 onde trancos brutais e superchutes mandam no rinque.",
+  "id": "snes_hit_the_ice_vhl_the_official_video_hockey_",
+  "player_en": "Arcade sports fans love its over-the-top brawling, fast 3-on-3 flow, and quirky SNES Quest mode that turns hockey into a light RPG road trip.",
+  "player_pt": "Fãs de esportes arcade adoram as brigas exageradas, a agilidade do 3 contra 3 e o modo Quest exclusivo com ares de RPG leve.",
+  "pub": "Taito",
+  "reception_en": "While critics preferred NHL '94 for realistic hockey simulation, Hit the Ice earned praise for capturing chaotic arcade humor and adding console-exclusive modes.",
+  "reception_pt": "Embora a crítica preferisse NHL '94 pela simulação realista, Hit the Ice foi elogiado pelo humor arcade caótico e pelos modos extras no console.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Originally created by Williams Electronics for arcades in 1990—and sharing DNA with NBA Jam's lead designer Mark Turmell—Hit the Ice was brought to the Super Nintendo by Taito in 1993. Stripping hockey down to two skaters and a goalie per side, it emphasized fistfights, penalty-free mayhem, and flaming super shots. Exclusively for the home console ports, Taito included an expanded Quest mode allowing players to travel town to town boosting stats and recruiting teammates.",
+  "story_pt": "Criado originalmente pela Williams nos fliperamas em 1990 — com participação de Mark Turmell, mente por trás de NBA Jam —, Hit the Ice chegou ao Super Nintendo pela Taito em 1993. Reduzindo os times a dois jogadores de linha e um goleiro, o jogo priorizava brigas, pancadaria livre e disparos incendiários. Exclusivo dos consoles, o modo Quest permitia viajar por cidades melhorando atributos e contratando atletas.",
+  "trivia_en": "The fictional \"VHL\" in the SNES subtitle stands for \"Video Hockey League,\" leaning into the game's comic-book take on the sport.",
+  "trivia_pt": "A sigla \"VHL\" do subtítulo significa \"Video Hockey League\", reforçando o tom caricatural e bem-humorado da adaptação.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam",
+      "reason_en": "Shares the exact same over-the-top, rule-bending 90s arcade sports DNA.",
+      "reason_pt": "Compartilha o mesmo DNA exagerado e sem regras dos esportes arcade dos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NHL '94",
+      "reason_en": "Provides the gold-standard 16-bit realistic hockey counterpart on the Super Nintendo.",
+      "reason_pt": "Representa a contrapartida realista definitiva do hóquei 16-bit no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Hit the Ice - VHL - The Official Video Hockey League",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

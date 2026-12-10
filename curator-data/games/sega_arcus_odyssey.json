@@ -1,0 +1,36 @@
+{
+  "dev": "Wolf Team",
+  "genre": "Action",
+  "hook_en": "Team up with a friend in isometric hack-and-slash dungeons to stop an evil sorceress's dark return.",
+  "hook_pt": "Junte forças com um amigo em masmorras isométricas de ação para impedir o retorno de uma feiticeira maligna.",
+  "id": "sega_arcus_odyssey",
+  "player_en": "Co-op fans cherish its Gauntlet-meets-RPG pacing, distinct character abilities, and Motoi Sakuraba's energetic 16-bit synth-rock score.",
+  "player_pt": "Fãs de modo cooperativo valorizam o ritmo que mistura Gauntlet com RPG, os heróis distintos e a trilha empolgante de synth-rock composta por Motoi Sakuraba.",
+  "pub": "Renovation Products",
+  "reception_en": "Well-received by Genesis action fans in 1991 for its two-player co-op and atmospheric isometric presentation, though occasional awkward diagonal collision drew critique.",
+  "reception_pt": "Bem recebido pelos fãs de ação no Mega Drive em 1991 pelo modo cooperativo e pelo visual isométrico atmosférico, apesar de críticas pontuais às colisões em diagonal.",
+  "sources": "Libretro DB · Wikipedia (Arcus Odyssey)",
+  "story_en": "Developed by Wolf Team and published by Renovation Products in 1991, Arcus Odyssey brings isometric hack-and-slash adventure to the Mega Drive and Sharp X68000. Players choose among four distinct heroes—Jedda, Diana, Erin, and Bead—fighting solo or in two-player co-op to prevent the dark sorceress Castomira from reclaiming a sealed artifact. Later ported to the Super Famicom in 1993 as Arcus Spirits, it shares its universe with Wolf Team's Arcus RPG series.",
+  "story_pt": "Desenvolvido pela Wolf Team e publicado pela Renovation Products em 1991, Arcus Odyssey leva ação e exploração isométricas ao Mega Drive e ao Sharp X68000. É possível escolher entre quatro heróis distintos — Jedda, Diana, Erin e Bead — para jogar sozinho ou em dupla cooperativa e deter a feiticeira Castomira. Adaptado depois para o Super Famicom em 1993 como Arcus Spirits, o título expande o universo da série de RPG Arcus.",
+  "trivia_en": "The game's memorable soundtrack was composed by Motoi Sakuraba, long before he became famous for Tales of Phantasia, Star Ocean, and Dark Souls.",
+  "trivia_pt": "A trilha sonora marcante foi composta por Motoi Sakuraba, muito antes de ele se tornar célebre por séries como Tales, Star Ocean e Dark Souls.",
+  "x_to_y": [
+    {
+      "game": "Gauntlet IV",
+      "reason_en": "Delivers top-down fantasy dungeon crawling with intense co-op action and an acclaimed Genesis soundtrack.",
+      "reason_pt": "Entrega exploração de masmorras fantásticas com ótimo cooperativo e trilha memorável no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Light Crusader",
+      "reason_en": "Treasure's isometric Genesis action-adventure pushes the angled dungeon perspective even further.",
+      "reason_pt": "Aventura isométrica da Treasure que leva ainda mais longe o estilo de masmorras em perspectiva no console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Arcus Odyssey",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

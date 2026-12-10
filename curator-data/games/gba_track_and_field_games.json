@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "Mash buttons for sprint speed and nail jump timing across classic stadium track-and-field events.",
+  "hook_pt": "Acelere na corrida e acerte o tempo dos saltos em provas clássicas de atletismo de estádio.",
+  "id": "gba_track_and_field_games",
+  "player_en": "Arcade sports fans link generic \"Track and field games\" entries to Konami's handheld Track & Field or Olympic GBA titles.",
+  "player_pt": "Fãs de esportes arcade associam entradas genéricas de atletismo aos clássicos Track & Field da Konami ou jogos olímpicos do GBA.",
+  "pub": "Unknown",
+  "reception_en": "No standalone reviews exist for this generic catalog listing without a verified publisher tie-in.",
+  "reception_pt": "Não existem análises independentes para esta listagem genérica de catálogo sem publicadora confirmada.",
+  "release_date": "",
+  "sources": "Retro Catalog Listing (Generic Track & Field Entry)",
+  "story_en": "\"Track and field games\" is a generic catalog label used in multi-region GBA archives for athletics and Olympic-style button-mashing compilations—such as Konami's International Track & Field or Athens 2004. Players compete in sprints, hurdles, long jump, and javelin tosses designed for quick arcade score chasing.",
+  "story_pt": "\"Track and field games\" é um rótulo genérico de catálogo usado em arquivos multirregionais de GBA para jogos de atletismo e competições olímpicas — como International Track & Field da Konami ou Athens 2004. Os jogadores disputam corridas rasas, barreiras, salto em distância e lançamento de dardo em busca de recordes.",
+  "trivia_en": "Konami's 1983 arcade classic Track & Field established the iconic \"alternate two buttons rapidly to sprint\" formula still echoed in GBA athletics games.",
+  "trivia_pt": "O clássico arcade Track & Field de 1983 da Konami consagrou a fórmula de alternar dois botões rapidamente para correr, mantida nos portáteis décadas depois.",
+  "x_to_y": [
+    {
+      "game": "ESPN International Track & Field",
+      "reason_en": "Konami's classic two-button athletic button-mashing legacy on Game Boy Color and handhelds.",
+      "reason_pt": "O legado clássico da Konami em provas olímpicas frenéticas nos portáteis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario & Sonic at the Olympic Games",
+      "reason_en": "Spiritual handheld successor turning Olympic track events into accessible Nintendo fun.",
+      "reason_pt": "Sucessor espiritual portátil transformando provas olímpicas em diversão acessível da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Track and field games",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

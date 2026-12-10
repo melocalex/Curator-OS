@@ -1,0 +1,42 @@
+{
+  "dev": "Rare",
+  "genre": "Platform",
+  "hook_en": "Team Diddy and Dixie Kong across pirate ships and haunted woods in Rare's ambitious portable follow-up.",
+  "hook_pt": "Una Diddy e Dixie Kong por navios piratas e florestas assombradas na ambiciosa sequência portátil da Rare.",
+  "id": "gb_donkey_kong_land_2",
+  "player_en": "Players praise its cleaner visual readability over the first Donkey Kong Land and its faithful David Wise chiptune arrangements.",
+  "player_pt": "Jogadores elogiam a leitura visual bem mais limpa que no primeiro Donkey Kong Land e os arranjos fiéis das músicas de David Wise.",
+  "pub": "Nintendo",
+  "reception_en": "Favorably reviewed in 1996 for squeezing Donkey Kong Country 2's vibrant atmosphere, animal buddies, and Super Game Boy banana borders onto an 8-bit cartridge.",
+  "reception_pt": "Bem avaliado em 1996 por comprimir a atmosfera de Donkey Kong Country 2, seus animais companheiros e a borda de bananas do Super Game Boy em um cartucho de 8 bits.",
+  "sources": "Libretro DB · Wikipedia (Donkey Kong Land 2)",
+  "story_en": "Developed by Rare and published by Nintendo in 1996, Donkey Kong Land 2 serves as the Game Boy counterpart to SNES hit Donkey Kong Country 2: Diddy's Kong Quest. Players alternate between nimble Diddy Kong and helicopter-haired Dixie Kong to rescue Donkey Kong from Kaptain K. Rool across Krem Isle. Unlike the first Donkey Kong Land's original worlds, DKL2 closely mirrors DKC2's pirate, lava, and beehive themes while introducing bespoke handheld stage layouts and a Super Game Boy banana border.",
+  "story_pt": "Desenvolvido pela Rare e publicado pela Nintendo em 1996, Donkey Kong Land 2 é a contraparte de Game Boy do sucesso de SNES Donkey Kong Country 2: Diddy's Kong Quest. O jogador alterna entre o ágil Diddy Kong e Dixie Kong — com seu giro de rabo de cavalo — para resgatar Donkey Kong das garras de Kaptain K. Rool. Ao contrário do primeiro Land, DKL2 espelha de perto os mundos de piratas, lava e colmeias do DKC2, com fases adaptadas ao portátil.",
+  "trivia_en": "Because of Game Boy hardware limits, only one Kong appears on screen at a time—pressing Select swaps cleanly between Diddy and Dixie instead of having a partner trail behind.",
+  "trivia_pt": "Por limitações do hardware do Game Boy, apenas um Kong aparece na tela por vez — apertar Select troca instantaneamente entre Diddy e Dixie em vez de o parceiro segui-lo.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Land",
+      "reason_en": "The 1995 Game Boy original featuring all-new worlds and experimental pre-rendered sprites.",
+      "reason_pt": "O original de Game Boy de 1995 com mundos totalmente inéditos e sprites pré-renderizados ousados.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Land III",
+      "reason_en": "Refines Rare's handheld formula even further alongside Dixie and Kiddy Kong.",
+      "reason_pt": "Refina ainda mais a fórmula portátil da Rare com Dixie e Kiddy Kong.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country 2: Diddy's Kong Quest",
+      "reason_en": "The 16-bit SNES masterpiece whose worlds, music, and pirate flair inspired this portable adventure.",
+      "reason_pt": "A obra-prima de 16 bits do SNES cujos mundos, trilha sonora e clima pirata inspiraram esta aventura portátil.",
+      "type": "series"
+    }
+  ],
+  "year": "1996",
+  "title": "Donkey Kong Land 2",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

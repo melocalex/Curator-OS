@@ -1,0 +1,36 @@
+{
+  "dev": "Infogrames",
+  "genre": "Platform",
+  "hook_en": "Join Tintin and Snowy across Peru in a lush Franco-Belgian comic adventure packed with puzzles, traps, and cinematic 16-bit charm.",
+  "hook_pt": "Acompanhe Tintim e Milu pelo Peru em uma bela aventura franco-belga repleta de enigmas, armadilhas e charme 16 bits.",
+  "id": "snes_tintin_prisoners_of_the_sun",
+  "player_en": "European retro gamers remember its gorgeous Hergé-inspired animation fondly—alongside Infogrames' notoriously demanding trial-and-error jumps.",
+  "player_pt": "Jogadores europeus recordam com carinho a bela animação fiel ao traço de Hergé — junto da clássica dificuldade exigente por tentativa e erro da Infogrames.",
+  "pub": "Infogrames",
+  "reception_en": "Admired by critics for faithfully translating Hergé's clean-line artwork and globe-trotting tone, though tough platforming and unforgiving timing tested players' patience.",
+  "reception_pt": "Admirado pela crítica por traduzir com fidelidade o traço claro de Hergé e o clima de aventura pelo mundo, embora os saltos rígidos e o tempo punitivo testassem a paciência.",
+  "sources": "Libretro DB · Wikipedia (Prisoners of the Sun (video game))",
+  "story_en": "Developed and published by French studio Infogrames in 1997, Tintin: Prisoners of the Sun adapts Hergé's classic comic albums The Seven Crystal Balls and Prisoners of the Sun into a colorful 16-bit platformer. Following Tintin and his faithful terrier Snowy from European harbors to ancient Inca temples in the Andes, players dodge falling hazards, solve environmental puzzles, and survive perilous train and river sequences. It followed Infogrames' earlier 1995 hit Tintin in Tibet.",
+  "story_pt": "Desenvolvido e publicado pelo estúdio francês Infogrames em 1997, Tintin: Prisoners of the Sun adapta os álbuns clássicos As Sete Bolas de Cristal e O Templo do Sol de Hergé em um jogo de plataforma colorido. Acompanhando Tintim e Milu dos portos europeus aos templos incas nos Andes, o jogador desvia de armadilhas, resolve enigmas de cenário e sobrevive a trechos intensos de trem e rio. O título deu sequência ao sucesso anterior de 1995, Tintin in Tibet.",
+  "trivia_en": "In 1997, Prisoners of the Sun was one of the last major European SNES platformers released before Infogrames shifted fully to 32-bit platforms and Game Boy Color.",
+  "trivia_pt": "Em 1997, Prisoners of the Sun foi um dos últimos grandes jogos europeus de plataforma lançados para o SNES antes da transição total para os 32 bits.",
+  "x_to_y": [
+    {
+      "game": "Tintin in Tibet",
+      "reason_en": "Infogrames' 1995 SNES predecessor adapting another beloved Hergé adventure.",
+      "reason_pt": "O antecessor de 1995 da Infogrames no SNES, adaptando outra aventura clássica de Hergé.",
+      "type": "series"
+    },
+    {
+      "game": "The Smurfs",
+      "reason_en": "Another Infogrames Franco-Belgian comic adaptation sharing lush animation and tough jumps.",
+      "reason_pt": "Outra adaptação de quadrinhos franco-belgas da Infogrames com animação caprichada e desafio alto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Tintin - Prisoners of the Sun",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Domark",
+  "genre": "Shooter",
+  "hook_en": "Blast rogue androids down 16-bit raycast corridors in the Genesis's overlooked split-screen FPS.",
+  "hook_pt": "Detone androides rebeldes em corredores 3D neste raro jogo de tiro em primeira pessoa com tela dividida no Mega Drive.",
+  "id": "sega_bloodshot",
+  "player_en": "Hardware buffs marvel at its smooth 16-bit raycasting engine and two-player deathmatch, considering it a technical standout alongside Zero Tolerance.",
+  "player_pt": "Entusiastas do hardware se impressionam com o motor de raycasting fluido em 16 bits e o mata-mata em tela dividida, vendo-o como feito técnico ao lado de Zero Tolerance.",
+  "pub": "Acclaim Entertainment",
+  "reception_en": "European and Sega Channel reviewers praised its fast corridor action and split-screen multiplayer in 1995, while noting pixelated textures inevitable on stock 16-bit hardware.",
+  "reception_pt": "Críticos europeus e assinantes do Sega Channel elogiaram a ação veloz e o multiplayer em tela dividida em 1995, apontando apenas a granulação natural do hardware de 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Bloodshot (1995 video game))",
+  "story_en": "Developed by Domark and released in 1995 as Bloodshot in Europe and Battle Frenzy in North America and Germany, this rare Mega Drive/Mega-CD first-person shooter brought Doom-style action to Sega's 16-bit console. Players board an alien battlecruiser armed with ten weapons, racing to destroy plasma nodes before the ship self-destructs—and even facing off in full-screen or split-screen deathmatches. In North America, its cartridge release was cancelled, making it a Sega Channel digital exclusive.",
+  "story_pt": "Desenvolvido pela Domark e lançado em 1995 como Bloodshot na Europa e Battle Frenzy na América do Norte e Alemanha, este raro FPS levou a ação em primeira pessoa ao Mega Drive e ao Mega-CD. A bordo de uma nave alienígena com dez armas à disposição, o jogador destrói núcleos de plasma antes da contagem regressiva e ainda encara partidas em tela dividida. Nos EUA, o cartucho físico foi cancelado e o jogo saiu apenas via Sega Channel.",
+  "trivia_en": "Because its North American cartridge was scrapped after magazines had already reviewed it, physical Battle Frenzy copies never hit US store shelves—only European PAL and Sega Channel builds existed.",
+  "trivia_pt": "Como o cartucho norte-americano foi cancelado depois mesmo de já ter sido avaliado por revistas, Battle Frenzy só chegou ao público dos EUA pelo serviço por assinatura Sega Channel.",
+  "x_to_y": [
+    {
+      "game": "Zero Tolerance",
+      "reason_en": "The other defining 16-bit Mega Drive first-person shooter pushing the console's hardware limits.",
+      "reason_pt": "O outro grande jogo de tiro em primeira pessoa que levou o Mega Drive ao limite técnico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Duke Nukem 3D (Mega Drive)",
+      "reason_en": "Showcases later Tectoy-era Genesis raycasting corridor shooting on the exact same 16-bit machine.",
+      "reason_pt": "Mostra o avanço tardio dos jogos de tiro em corredor no Mega Drive, lançado oficialmente no Brasil pela Tectoy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Bloodshot",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

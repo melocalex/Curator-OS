@@ -1,0 +1,36 @@
+{
+  "dev": "Engine Software",
+  "genre": "Action",
+  "hook_en": "Pop popcorn kernels and rescue trapped comrades in a lost 1990s SNES arcade prototype revived decades later.",
+  "hook_pt": "Estoure milhos e resgate aliados presos neste protótipo perdido dos anos 1990 resgatado décadas depois para o SNES.",
+  "id": "snes_corn_buster",
+  "player_en": "Brewers and collectors value it as an authentic artifact of unreleased European 16-bit development finally made playable on cartridge.",
+  "player_pt": "Colecionadores valorizam o jogo como um retrato autêntico de um projeto europeu dos anos 90 finalmente jogável em cartucho.",
+  "pub": "Piko Interactive",
+  "reception_en": "Seen by retro reviewers as a charming, lightweight arcade-puzzle curiosity rather than a lost blockbuster.",
+  "reception_pt": "Visto por analistas retrô como uma curiosidade leve e simpática de estilo arcade-puzzle, mais histórica do que revolucionária.",
+  "sources": "Libretro DB · Historical archives",
+  "story_en": "Originally conceived in the mid-1990s by Dutch studio Engine Software, Corn Buster was shelved before securing a 16-bit retail release. Years later, retro publisher Piko Interactive acquired the rights and completed it for modern SNES cartridge and digital preservation. Playing like a single-screen arcade buster in the vein of Bubble Bobble or Pang, players dodge hazards and blast corn-themed foes across compact stages.",
+  "story_pt": "Idealizado originalmente em meados dos anos 1990 pelo estúdio holandês Engine Software, Corn Buster acabou engavetado antes de chegar às lojas da época. Décadas depois, a publicadora retrô Piko Interactive adquiriu o projeto e o finalizou para lançamento em cartucho e preservação digital. Com estrutura de telas únicas inspirada em clássicos como Bubble Bobble e Pang, você desvia de perigos e estoura inimigos por fases compactas.",
+  "trivia_en": "Corn Buster helped launch Engine Software's early career in the Netherlands—a studio that later went on to handle major console ports and remasters decades later.",
+  "trivia_pt": "Corn Buster marcou o início da trajetória da Engine Software na Holanda, estúdio que décadas depois ficaria famoso por grandes ports e remasterizações.",
+  "x_to_y": [
+    {
+      "game": "Super Buster Bros.",
+      "reason_en": "Capcom's addictive single-screen arcade ball-popping classic on SNES.",
+      "reason_pt": "O clássico viciante de estourar bolhas em tela única da Capcom no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Trog!",
+      "reason_en": "Punchy single-screen maze arcade action with whimsical characters and hazards.",
+      "reason_pt": "Ação arcade em labirintos de tela única com personagens bem-humorados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2015",
+  "title": "Corn Buster",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

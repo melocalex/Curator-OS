@@ -1,0 +1,36 @@
+{
+  "dev": "Aqua Pacific",
+  "genre": "Sports",
+  "hook_en": "Take Europe's top football clubs onto an early GBA pitch in Virgin Interactive's fast-moving league showdown.",
+  "hook_pt": "Leve os maiores clubes europeus aos gramados do primeiro ano do GBA nesta disputa veloz publicada pela Virgin Interactive.",
+  "id": "gba_european_super_league",
+  "player_en": "Retro football fans view it as a curious early-2000s handheld relic with snappy arcade pacing and classic club rosters.",
+  "player_pt": "Fãs de futebol retrô o encaram como uma curiosa relíquia do início do GBA, com ritmo ágil de arcade e elencos clássicos de clubes.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Drew modest reviews at launch, praised for bringing licensed European clubs to a brand-new handheld despite simple AI and visuals.",
+  "reception_pt": "Recebeu notas modestas no lançamento, elogiado por trazer clubes europeus licenciados ao portátil recém-lançado apesar da IA e visual simples.",
+  "sources": "Libretro DB · Wikipedia (European Super League (video game))",
+  "story_en": "While Crimson and Coyote Developments handled the PlayStation, Dreamcast, and PC versions of European Super League, Aqua Pacific developed this dedicated 2001 Game Boy Advance edition for Virgin Interactive. Built around a hypothetical pan-European super-club competition, it brings top continental squads into brisk overhead matches.",
+  "story_pt": "Enquanto Crimson e Coyote Developments cuidaram das versões de PlayStation, Dreamcast e PC, a Aqua Pacific desenvolveu esta edição dedicada de 2001 para Game Boy Advance publicada pela Virgin Interactive. Inspirado na ideia de uma superliga continental, o jogo coloca grandes clubes europeus frente a frente em partidas rápidas vistas de cima.",
+  "trivia_en": "The game's premise anticipated real-world European Super League debates by two decades, featuring licensed clubs like Real Madrid, Juventus, and Bayern Munich.",
+  "trivia_pt": "A premissa antecipou em duas décadas os debates sobre a Superliga Europeia real, reunindo clubes licenciados como Real Madrid, Juventus e Bayern de Munique.",
+  "x_to_y": [
+    {
+      "game": "FIFA Football 2003",
+      "reason_en": "If you want a more polished handheld football match with deeper EA presentation.",
+      "reason_pt": "Para quem busca partidas portáteis de futebol mais polidas e com apresentação caprichada da EA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "International Superstar Soccer",
+      "reason_en": "If you enjoy classic overhead arcade football pacing on the Game Boy Advance.",
+      "reason_pt": "Para quem prefere o ritmo clássico de futebol arcade visto de cima no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "European Super League",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Quintet",
+  "genre": "Action",
+  "hook_en": "Spread your angel wings and brave brutal gothic gauntlets in Quintet's gorgeous, pure-action sequel.",
+  "hook_pt": "Abra suas asas angelicais e encare fases góticas brutais nesta sequência deslumbrante focada em ação pura.",
+  "id": "snes_actraiser_2",
+  "player_en": "Veterans admire its jaw-dropping 16-bit art and winged glide combat, though many miss the original's town-building mode.",
+  "player_pt": "Veteranos admiram a arte impressionante em 16 bits e o combate com voo planado, embora muitos sintam falta da construção de cidades do primeiro.",
+  "pub": "Enix",
+  "reception_en": "Praised for some of the richest visuals and audio on SNES, while drawing mixed reactions for removing simulation stages and spiking difficulty.",
+  "reception_pt": "Elogiado por alguns dos visuais e sons mais ricos do SNES, mas gerou reações divididas ao remover as fases de simulação e elevar demais a dificuldade.",
+  "sources": "Libretro DB · Wikipedia (ActRaiser 2) · Wikipedia PT",
+  "story_en": "Created by Quintet and Enix (hitting North America in late 1993 and PAL regions in 1994), ActRaiser 2 strips away the original's simulation half to focus entirely on punishing side-scrolling action. Drawing inspiration from Paradise Lost and the Divine Comedy, the winged Master swoops, glides, and casts magic across infernal stages.",
+  "story_pt": "Criado pela Quintet e Enix (lançado nos EUA no fim de 1993 e na Europa em 1994), ActRaiser 2 remove a metade de simulação do original para focar totalmente em ação lateral exigente. Inspirado em Paraíso Perdido e na Divina Comédia, o Mestre alado plana, mergulha e lança magias por cenários infernais.",
+  "trivia_en": "The town-building mode was reportedly dropped following Western feedback asking for more pure action—a move that surprised longtime fans.",
+  "trivia_pt": "O modo de construção de cidades teria sido retirado após pedidos do público ocidental por mais ação direta — uma escolha que surpreendeu fãs antigos.",
+  "x_to_y": [
+    {
+      "game": "ActRaiser",
+      "reason_en": "The 1990 original pairing winged sword action with god-game town building.",
+      "reason_pt": "O original de 1990 que combina ação lateral com simulação divina de cidades.",
+      "type": "series"
+    },
+    {
+      "game": "Demon's Crest",
+      "reason_en": "Fellow gothic SNES action masterpiece featuring flight, magic, and lush pixel art.",
+      "reason_pt": "Outra obra-prima gótica de ação no SNES com voo, magia e pixel art primorosa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "ActRaiser 2",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

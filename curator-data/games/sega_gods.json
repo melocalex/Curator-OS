@@ -1,0 +1,36 @@
+{
+  "dev": "Graftgold (Bitmap Brothers)",
+  "genre": "Platform",
+  "hook_en": "Guide Hercules through trap-laden mythic citadels in a sleek Amiga action-puzzler featuring adaptive AI and shop upgrades.",
+  "hook_pt": "Conduza Hércules por cidadelas míticas cheias de armadilhas neste título de ação e enigmas nascido no Amiga com IA adaptativa e loja de melhorias.",
+  "id": "sega_gods",
+  "player_en": "Retro players enjoy its deliberate puzzle-platforming pacing, secret treasure rooms, and surprisingly aggressive enemy AI.",
+  "player_pt": "Jogadores retrô curtem o ritmo cadenciado de plataforma com enigmas, as salas secretas de tesouros e a inteligência artificial surpreendentemente esperta.",
+  "pub": "Mindscape",
+  "reception_en": "Respected on Mega Drive for preserving The Bitmap Brothers' signature metallic pixel art and clever puzzle design, though some missed the Amiga soundtrack.",
+  "reception_pt": "Respeitado no Mega Drive por preservar a arte metálica característica dos Bitmap Brothers e o bom desenho de enigmas, embora alguns sentissem falta da trilha do Amiga.",
+  "sources": "Libretro DB · Wikipedia (Gods (video game))",
+  "story_en": "Originally crafted by The Bitmap Brothers for the Amiga and Atari ST in 1991, Gods was ported to the Sega Genesis/Mega Drive by Graftgold and published by Mindscape in 1993. Cast as Hercules seeking immortality, players solve lever puzzles, manage inventory space, and buy weapon upgrades while navigating four guardian-held citadels.",
+  "story_pt": "Criado originalmente pelos Bitmap Brothers para Amiga e Atari ST em 1991, Gods foi portado para o Mega Drive pela Graftgold e publicado pela Mindscape em 1993. Na pele de Hércules em busca da imortalidade, o jogador resolve enigmas de alavancas, gerencia espaço no inventário e compra armas mais fortes ao cruzar quatro cidadelas.",
+  "trivia_en": "Gods featured an early dynamic difficulty system that quietly awarded bonus rooms and helpful power-ups if the player was struggling, or spawned tougher traps for skilled runs.",
+  "trivia_pt": "Gods contava com um sistema pioneiro de dificuldade dinâmica que liberava salas bônus e ajudas se o jogador estivesse apanhando, ou ativava armadilhas extras para veteranos.",
+  "x_to_y": [
+    {
+      "game": "Risky Woods",
+      "reason_en": "Another European-styled 16-bit fantasy action platformer on the Mega Drive.",
+      "reason_pt": "Outro jogo de ação e plataforma fantástica com estilo europeu no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shadow of the Beast",
+      "reason_en": "Fellow Amiga-to-Mega Drive conversion famed for atmospheric 16-bit fantasy art.",
+      "reason_pt": "Outra conversão do Amiga para Mega Drive famosa pela atmosfera fantástica em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Gods",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

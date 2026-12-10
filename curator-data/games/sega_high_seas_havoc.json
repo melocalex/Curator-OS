@@ -1,0 +1,36 @@
+{
+  "dev": "Data East",
+  "genre": "Action",
+  "hook_en": "Race across vibrant pirate islands, bounce off foes with a cape-glide, and rescue Bridget in Data East's spirited Genesis platformer.",
+  "hook_pt": "Corra por ilhas piratas vibrantes, plane com sua capa e salte sobre inimigos para resgatar Bridget neste plataforma eletrizante da Data East.",
+  "id": "sega_high_seas_havoc",
+  "player_en": "Platformer fans praise its speedy flow, expressive pixel animation, and catchy stage themes across colorful pirate-themed levels.",
+  "player_pt": "Fãs de plataforma elogiam o ritmo veloz, a animação expressiva em pixels e as músicas animadas nas fases de temática pirata.",
+  "pub": "Data East",
+  "reception_en": "Generally praised at release for slick arcade-style presentation and cheerful Genesis platforming, even if clearly chasing Sonic's momentum style.",
+  "reception_pt": "Bem avaliado no lançamento pela apresentação caprichada de arcade e jogabilidade alegre no Mega Drive, mesmo seguindo de perto a escola veloz de Sonic.",
+  "sources": "Libretro DB · Wikipedia (High Seas Havoc)",
+  "story_en": "Developed and published by Data East in 1993 for North America (and released as Captain Lang in Japan and Havoc in Europe), High Seas Havoc casts players as Havoc, a swashbuckling seal in a crimson cape. Equipped with a double-jump glide and speedy dash, you race through ships, cliffs, and dungeons to thwart the ruthless pirate Bernardo.",
+  "story_pt": "Desenvolvido e publicado pela Data East em 1993 na América do Norte (e lançado como Captain Lang no Japão e Havoc na Europa), High Seas Havoc coloca o jogador na pele de Havoc, uma foca espadachim de capa vermelha. Com pulo duplo planado e corrida veloz, você atravessa navios, penhascos e calabouços para deter o pirata Bernardo.",
+  "trivia_en": "High Seas Havoc was also adapted into arcade cabinets using Sega's Mega-Play / Mega Drive-based coin-op hardware.",
+  "trivia_pt": "High Seas Havoc também chegou aos fliperamas por meio das placas arcade baseadas no próprio hardware do Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Havoc",
+      "reason_en": "The European Codemasters release of the exact same Data East game.",
+      "reason_pt": "A edição europeia publicada pela Codemasters do mesmo jogo da Data East.",
+      "type": "series"
+    },
+    {
+      "game": "Ristar",
+      "reason_en": "Shares vibrant late-era Genesis color palettes and crisp mascot platforming.",
+      "reason_pt": "Compartilha paletas vibrantes do fim da era Mega Drive e plataforma cheia de charme.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "High Seas Havoc",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Altron / Taito",
+  "genre": "Action / Arcade",
+  "hook_en": "Infiltrate towering spy headquarters via elevators and escalators in Taito's slick GBA revival of Elevator Action.",
+  "hook_pt": "Infiltre-se em prédios de espionagem usando elevadores e escadas rolantes neste ágil resgate de Elevator Action no GBA.",
+  "id": "gba_elevator_war",
+  "player_en": "Arcade veterans prize its faithful 1983 'Old' mode paired with the explosive 'New' mode featuring selectable agents and upgraded weapons.",
+  "player_pt": "Veteranos de fliperama valorizam a inclusão do modo clássico de 1983 ao lado do modo 'New' com agentes selecionáveis e armas extras.",
+  "pub": "Media Kite / Taito",
+  "reception_en": "Fondly regarded by retro arcade enthusiasts in Japan as a snappy, dual-mode handheld tribute to Taito's spy classic.",
+  "reception_pt": "Muito bem visto por entusiastas de arcade no Japão como um tributo ágil em dois modos ao clássico de espionagem da Taito.",
+  "release_date": "2002-12-20",
+  "sources": "Curator Archive · GBA Release Records",
+  "story_en": "Translated literally from its Chinese title ('Elevator War'), this 2002 Japanese GBA release is Elevator Action Old & New by Altron and Taito. It pairs an accurate port of the 1983 spy arcade hit with a brand-new remixed campaign featuring three playable agents, destructible doors, and fast-paced gunfights.",
+  "story_pt": "Traduzido literalmente do título chinês ('Guerra dos Elevadores'), este lançamento japonês de 2002 para GBA é Elevator Action Old & New, da Altron e Taito. O cartucho reúne um port fiel do clássico de espionagem de 1983 e uma campanha repaginada com três agentes jogáveis e tiroteios ágeis.",
+  "trivia_en": "'Old' mode preserves the crisp single-shot tension of the 1983 coin-op, while 'New' mode borrows multi-character firepower inspired by Elevator Action Returns.",
+  "trivia_pt": "O modo 'Old' preserva a tensão clássica do fliperama de 1983, enquanto o modo 'New' traz múltiplos personagens inspirados em Elevator Action Returns.",
+  "x_to_y": [
+    {
+      "game": "Elevator Action Returns",
+      "reason_en": "The explosive 1994 arcade sequel that inspired the multi-agent action of 'New' mode.",
+      "reason_pt": "A explosiva sequência de fliperama de 1994 que inspirou a ação com vários agentes do modo 'New'.",
+      "type": "series"
+    },
+    {
+      "game": "Bubble Bobble: Old & New",
+      "reason_en": "Fellow Taito GBA compilation pairing a faithful 1980s arcade port with a modern remix.",
+      "reason_pt": "Outra coletânea da Taito no GBA que combina um clássico arcade dos anos 80 com uma versão modernizada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Elevator war",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Full Fat",
+  "genre": "Beat'em Up",
+  "hook_en": "Team up as iconic DC heroes in two-fighter brawls across three animated episodes!",
+  "hook_pt": "Lute em duplas com os maiores heróis da DC em três episódios cheios de pancadaria animada!",
+  "id": "gba_justice_league_chronicles",
+  "player_en": "DC fans enjoy tagging between paired League icons like Batman and The Flash, though players note its short length.",
+  "player_pt": "Fãs da DC gostam de alternar entre duplas icônicas como Batman e Flash, embora apontem a campanha curta.",
+  "pub": "Midway",
+  "reception_en": "Received mixed-to-lukewarm reviews at launch; praised for animated-series presentation and 3D bonus mode, while critiqued for repetitive brawling.",
+  "reception_pt": "Recebeu críticas mistas a mornas no lançamento; elogiado pelo visual fiel à série animada e pelo desafio em 3D, mas criticado pela repetitividade.",
+  "sources": "Libretro DB · Wikipedia (Justice League: Chronicles)",
+  "story_en": "Developed by Full Fat and published by Midway in 2003, Justice League: Chronicles adapts the hit animated TV series into an overhead beat 'em up for Game Boy Advance. Across three episodic chapters, players command rotating hero pairs—such as Superman and Martian Manhunter, Batman and The Flash, and Green Lantern and Wonder Woman—against classic DC villains.",
+  "story_pt": "Desenvolvido pela Full Fat e publicado pela Midway em 2003, Justice League: Chronicles adapta a famosa série animada para um beat 'em up de visão elevada no Game Boy Advance. Em três capítulos episódicos, o jogador controla duplas alternadas — como Superman e Caçador de Marte, Batman e Flash, e Lanterna Verde e Mulher-Maravilha — contra vilões clássicos da DC.",
+  "trivia_en": "Chronicles also tucked in an unlockable 3D-modeled arena challenge mode—a neat technical flex for a 2003 GBA superhero cartridge.",
+  "trivia_pt": "Chronicles ainda escondeu um modo desafio com modelos em 3D desbloqueável — uma façanha técnica curiosa para um cartucho de super-heróis de 2003 no GBA.",
+  "x_to_y": [
+    {
+      "game": "Justice League: Injustice for All",
+      "reason_en": "The earlier 2002 GBA Justice League action-platformer published by Midway.",
+      "reason_pt": "O jogo anterior de ação e plataforma da Liga da Justiça publicado pela Midway em 2002 no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "X-Men: Reign of Apocalypse",
+      "reason_en": "Classic GBA superhero beat 'em up packed with mutant team action.",
+      "reason_pt": "Beat 'em up clássico de super-heróis no GBA recheado de ação mutante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Justice League Chronicles",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

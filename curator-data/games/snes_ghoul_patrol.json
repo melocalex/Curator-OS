@@ -1,0 +1,43 @@
+{
+  "dev": "LucasArts / Motion Pixel",
+  "genre": "Shooter / Action",
+  "hook_en": "Grab your crossbow and water gun as Zeke and Julie blast cursed ghosts, ninjas, and pirates in the sequel to Zombies Ate My Neighbors!",
+  "hook_pt": "Pegue sua besta e pistola d'água com Zeke e Julie para enfrentar fantasmas, ninjas e piratas na sequência de Zombies Ate My Neighbors!",
+  "id": "snes_ghoul_patrol",
+  "player_en": "Co-op fans enjoy its eerie haunted-museum stages and quirky monster roster, even while noticing its steeper pacing shifts compared to the original.",
+  "player_pt": "Fãs de modo cooperativo curtem o museu assombrado e os monstros excêntricos, ainda que notem diferenças de ritmo em relação ao primeiro jogo.",
+  "pub": "JVC Musical Industries",
+  "reception_en": "Critics appreciated the colorful spooky atmosphere and two-player fun, though many felt it lacked the razor-sharp level design and variety of Zombies Ate My Neighbors.",
+  "reception_pt": "A crítica apreciou a atmosfera macabra colorida e a diversão para dois jogadores, embora muitos tenham achado que faltava o brilho de design de fases de Zombies Ate My Neighbors.",
+  "release_date": "1994-11",
+  "sources": "Libretro DB · Wikipedia (Ghoul Patrol) · Wikipedia PT",
+  "story_en": "Released in late 1994 in North America and 1995 in PAL regions (and Japan), Ghoul Patrol reunites suburban monster-hunters Zeke and Julie after an ancient spirit escapes from a town museum exhibit. Armed with enchanted crossbows, ping-pong guns, and silver bullets, the duo fights through five themed horror worlds to lock the ghost back into its chest.",
+  "story_pt": "Lançado no fim de 1994 na América do Norte e em 1995 na Europa e Japão, Ghoul Patrol reúne os caçadores de monstros Zeke e Julie quando um espírito antigo escapa de uma exposição de museu. Armados com bestas encantadas, armas de pingue-pongue e balas de prata, os dois enfrentam cinco mundos temáticos de terror para prender a entidade de volta no baú.",
+  "trivia_en": "Ghoul Patrol began as an unrelated project at Motion Pixel before LucasArts rebranded it as a direct follow-up to Zombies Ate My Neighbors—and both returned together in a 2021 modern collection.",
+  "trivia_pt": "Ghoul Patrol começou como um projeto independente da Motion Pixel antes de a LucasArts transformá-lo em sequência direta de Zombies Ate My Neighbors — e ambos voltaram juntos em uma coletânea moderna em 2021.",
+  "x_to_y": [
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "The iconic 1993 original packed with B-movie monsters, water-gun mayhem, and 48 inventive stages.",
+      "reason_pt": "O clássico original de 1993 repleto de monstros de filmes B, pistolas d'água e 48 fases geniais.",
+      "type": "series"
+    },
+    {
+      "game": "Goof Troop",
+      "reason_en": "Another top-down SNES co-op favorite blending light combat, keys, and pirate perils.",
+      "reason_pt": "Outro favorito cooperativo visto de cima no SNES misturando ação leve, chaves e piratas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Addams Family: Pugsley's Scavenger Hunt",
+      "reason_en": "Shares quirky spooky-comedy platforming and creepy mansion charm.",
+      "reason_pt": "Compartilha o humor macabro cartunesco e o charme de mansões assombradas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Ghoul Patrol",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

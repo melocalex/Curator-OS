@@ -1,0 +1,36 @@
+{
+  "dev": "Gaibrain",
+  "genre": "Fighting",
+  "hook_en": "Unleash chibi-sized SNK fury as Terry Bogard and Geese Howard trade supers in Takara's sharpest Game Boy fighter.",
+  "hook_pt": "Libere a fúria da SNK em versão chibi com Terry Bogard e Geese Howard trocando especiais no melhor jogo de luta da Takara para Game Boy.",
+  "id": "gb_nettou_real_bout_garou_densetsu_special",
+  "player_en": "Retro fighting enthusiasts rank it among the finest 8-bit handheld brawlers ever made, celebrating its responsive inputs, multi-plane feel, and faithful character movesets.",
+  "player_pt": "Entusiastas de luta retrô o colocam entre os melhores jogos de luta em portáteis de 8 bits, celebrando os comandos responsivos, a fidelidade dos golpes e o capricho técnico.",
+  "pub": "Takara",
+  "reception_en": "Well regarded in Japanese gaming circles and import reviews as a technical triumph for the original Game Boy, delivering impressive animation and Super Game Boy enhancements.",
+  "reception_pt": "Muito bem avaliado no Japão e em análises de importação como um feito técnico no Game Boy original, entregando ótimas animações e suporte aprimorado ao Super Game Boy.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Gaibrain and published by Takara in 1998 exclusively in Japan, Nettou Real Bout Garou Densetsu Special downsizes SNK's 1997 Neo Geo arcade hit Real Bout Fatal Fury Special for the Game Boy. Using the super-deformed sprite aesthetic of Takara's Nettou series, it packs an ambitious roster, breakable ring edges, and iconic Desperation Moves onto a two-button handheld. Its late-life cartridge also boasts rich Super Game Boy borders and custom color palettes.",
+  "story_pt": "Desenvolvido pela Gaibrain e publicado pela Takara exclusivamente no Japão em 1998, Nettou Real Bout Garou Densetsu Special adapta o sucesso de fliperama da SNK de 1997 para o Game Boy. Adotando o estilo de sprites super-deformados da linha Nettou, o cartucho reúne um elenco robusto, cantos de arena quebráveis e os famosos golpes especiais em apenas dois botões. Lançado no fim do ciclo do portátil, o título ainda traz bordas e paletas especiais para o Super Game Boy.",
+  "trivia_en": "Unlike earlier entries in Takara's Nettou lineup such as Fatal Fury 2 and Samurai Shodown, this late-1998 release never received an official Western localization.",
+  "trivia_pt": "Ao contrário de títulos anteriores da linha Nettou da Takara, como Fatal Fury 2 e Samurai Shodown, este lançamento de 1998 nunca recebeu localização oficial no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "Real Bout Fatal Fury Special",
+      "reason_en": "Experience the lush Neo Geo arcade original that inspired this remarkable pocket adaptation.",
+      "reason_pt": "Experimente o original exuberante de fliperama do Neo Geo que inspirou esta adaptação de bolso impressionante.",
+      "type": "series"
+    },
+    {
+      "game": "Nettou The King of Fighters '96",
+      "reason_en": "Another standout Gaibrain and Takara Game Boy fighter packed with SNK dream-team matchups.",
+      "reason_pt": "Outro grande destaque de luta da dupla Gaibrain e Takara no Game Boy, repleto de duelos clássicos da SNK.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Nettou Real Bout Garou Densetsu Special",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

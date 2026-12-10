@@ -1,0 +1,43 @@
+{
+  "dev": "Culture Brain",
+  "genre": "Beat'em Up",
+  "hook_en": "Blend side-scrolling street brawls with 1-on-1 martial arts duels in Culture Brain's hybrid Flying Dragon entry.",
+  "hook_pt": "Misture pancadaria de rua em progressão lateral e duelos de artes marciais 1 contra 1 neste híbrido da série Flying Dragon da Culture Brain.",
+  "id": "snes_ultimate_fighter",
+  "player_en": "Retro beat-'em-up fans enjoy its unusual two-genre structure and signature weak-point targeting system carried over from the NES Flying Dragon games.",
+  "player_pt": "Fãs de beat 'em up retrô curtem sua estrutura incomum de dois gêneros e o clássico sistema de mirar pontos fracos vindo dos jogos de NES da série.",
+  "pub": "Culture Brain",
+  "reception_en": "Contemporary reviews noted its ambitious mix of brawler and tournament fighter, though some criticized stiff animations and repetitive enemies.",
+  "reception_pt": "As análises da época destacaram a mistura ambiciosa de pancadaria e torneio de luta, embora algumas tenham criticado animações rígidas e inimigos repetitivos.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Ultimate Fighter)",
+  "story_en": "Known in Japan as Hiryū no Ken S: Golden Fighter when it debuted in 1992, Culture Brain brought Ultimate Fighter to North America in 1994 with a blend of beat-'em-up stages and one-on-one arena duels. Players roam streets and strongholds brawling thugs, leveling up stats, and transforming into armored martial artists before squaring off in classic tournament bouts. Like its NES predecessors, duels feature a flashing weak-spot target system that rewards precision timing with devastating strikes.",
+  "story_pt": "Lançado originalmente no Japão em 1992 como Hiryū no Ken S: Golden Fighter, Ultimate Fighter chegou à América do Norte pela Culture Brain em 1994 unindo fases de briga de rua a duelos em arena. O jogador percorre ruas e fortalezas enfrentando capangas, evoluindo atributos e ativando transformações místicas antes de encarar lutas individuais de torneio. Como nos antecessores de NES, os duelos usam um indicador de ponto fraco que recompensa o timing exato com golpes devastadores.",
+  "trivia_en": "Culture Brain released an updated Japanese-only edition, Hiryū no Ken S: Hyper Version, in late 1992 with faster gameplay and new selectable fighters before localizing the game as Ultimate Fighter.",
+  "trivia_pt": "No Japão, a Culture Brain lançou uma revisão chamada Hiryū no Ken S: Hyper Version ainda em 1992, com ritmo mais veloz e novos lutadores, antes da localização ocidental como Ultimate Fighter.",
+  "x_to_y": [
+    {
+      "game": "Flying Dragon: The Secret Scroll",
+      "reason_en": "The NES original that introduced Culture Brain's martial-arts hybrid formula and target-hit duels.",
+      "reason_pt": "O clássico de NES que apresentou a fórmula mista de artes marciais e pontos fracos da Culture Brain.",
+      "type": "series"
+    },
+    {
+      "game": "Ninja Warriors",
+      "reason_en": "Hard-hitting SNES side-scrolling brawler with crisp combos and special attacks.",
+      "reason_pt": "Beat 'em up contundente do SNES com ótimos golpes especiais e progressão lateral.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rival Turf!",
+      "reason_en": "Early 16-bit SNES street brawler packed with two-player arcade energy.",
+      "reason_pt": "Briga de rua clássica dos primeiros anos do SNES cheia de energia arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ultimate Fighter",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

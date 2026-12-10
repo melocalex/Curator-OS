@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Racing",
+  "hook_en": "An obscure Game Boy-era arcade racer offering quick handheld sprints for curious retro completionists.",
+  "hook_pt": "Um obscuro jogo de corrida da era Game Boy que entrega disputas rápidas para curiosos e completistas retrô.",
+  "id": "gb_new_yunston_racing",
+  "player_en": "Because it sits well outside the licensed Game Boy catalog, preservationists mostly encounter it while cataloguing obscure, homebrew, or regional handheld ROM sets.",
+  "player_pt": "Por ficar fora do catálogo licenciado tradicional do Game Boy, preservacionistas costumam encontrá-lo ao catalogar conjuntos raros de ROMs regionais, independentes ou não licenciadas.",
+  "pub": "",
+  "reception_en": "No mainstream contemporary critical reviews exist for this obscure title, leaving its reputation entirely within niche ROM preservation circles.",
+  "reception_pt": "Não há análises da imprensa especializada da época para este título obscuro, restando apenas registros pontuais em acervos de preservação digital.",
+  "sources": "Catalog entry (no verified external database metadata available)",
+  "story_en": "New Yunston Racing is a little-documented Game Boy-compatible racing title whose origins and commercial lineage remain unverified in standard Western and Japanese release databases. Like many obscure late-era or unlicensed handheld racers, it focuses on compact, pick-up-and-play track runs built around simple 8-bit steering and obstacle dodging. Its presence in retro collections reflects the vast tail of uncatalogued portable software surrounding Nintendo's classic handheld.",
+  "story_pt": "New Yunston Racing é um título de corrida compatível com Game Boy pouco documentado, cuja autoria e distribuição comercial não constam nos catálogos oficiais ocidentais ou japoneses. Assim como diversos jogos de corrida raros ou não licenciados da era dos 8 bits, aposta em provas curtas e diretas com direção simples e desvio de obstáculos. Sua presença em acervos retrô ilustra a imensa variedade de produções paralelas que orbitaram o portátil clássico da Nintendo.",
+  "trivia_en": "No verified developer, publisher, or retail release date is recorded in major retro databases such as Libretro or Wikipedia.",
+  "trivia_pt": "Não há desenvolvedora, publicadora ou data de lançamento comercial confirmadas nos principais bancos de dados retrô, como Libretro ou Wikipédia.",
+  "x_to_y": [
+    {
+      "game": "F-1 Race",
+      "reason_en": "Try Nintendo's crisp official Game Boy racer for tight 8-bit arcade speed and four-player link action.",
+      "reason_pt": "Experimente o clássico oficial da Nintendo no Game Boy para velocidade precisa em 8 bits e suporte para até quatro jogadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Micro Machines",
+      "reason_en": "Offers top-down miniature track racing with inventive household obstacles on the Game Boy.",
+      "reason_pt": "Traz corridas vistas de cima em pistas em miniatura com obstáculos criativos no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "New Yunston Racing",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

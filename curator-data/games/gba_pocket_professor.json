@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "An elusive GBA catalog title hinting at pocket trivia, brainteasers, or translated edutainment.",
+  "hook_pt": "Um título enigmático do catálogo de GBA que sugere quizzes de bolso, charadas ou software educativo traduzido.",
+  "id": "gba_pocket_professor",
+  "player_en": "Found primarily in archival ROM listings, it remains an enigma to most retro handheld communities.",
+  "player_pt": "Encontrado principalmente em listagens de arquivo de ROMs, segue como um enigma para a maior parte da comunidade portátil retrô.",
+  "pub": "Unknown",
+  "reception_en": "No documented critical reception or review history exists for this unverified title.",
+  "reception_pt": "Não há registros de recepção crítica ou histórico de análises para este título sem verificação oficial.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Recorded as Pocket professor without verified developer, publisher, or release year, this entry lacks confirmation in standard Game Boy Advance retail archives. In retro catalog compilations, similar titles often reflect translated Japanese quiz/educational carts or unreleased prototypes.",
+  "story_pt": "Registrado como Pocket professor sem desenvolvedora, publicadora ou ano confirmados, este item não possui comprovação nos arquivos tradicionais de varejo do Game Boy Advance. Em compilações retrô, nomes semelhantes costumam vir de cartuchos educativos japoneses traduzidos ou protótipos não lançados.",
+  "trivia_en": "Many Japanese educational and quiz cartridges on GBA never left Japan, leading to informal English catalog titles years later.",
+  "trivia_pt": "Muitos cartuchos educativos e de perguntas do GBA nunca saíram do Japão, gerando títulos informais em inglês em catálogos anos depois.",
+  "x_to_y": [
+    {
+      "game": "Dr. Mario & Puzzle League (GBA)",
+      "reason_en": "Two verified, endlessly replayable GBA brainteasers from Nintendo.",
+      "reason_pt": "Dois quebra-cabeças oficiais e viciantes para exercitar o raciocínio no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Brain Age / Dr. Kawashima's Brain Training (DS)",
+      "reason_en": "The natural evolution of handheld professor-led mental exercises.",
+      "reason_pt": "A evolução natural dos exercícios mentais portáteis guiados por um professor.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Pocket professor",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

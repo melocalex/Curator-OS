@@ -1,0 +1,36 @@
+{
+  "dev": "Netherock Ltd.",
+  "genre": "Action",
+  "hook_en": "Slip behind Axis lines in top-down WWII covert operations across Europe on the Game Boy Advance.",
+  "hook_pt": "Infiltre-se atrás das linhas do Eixo em operações secretas da Segunda Guerra com visão aérea no Game Boy Advance.",
+  "id": "gba_medal_of_honor_2",
+  "player_en": "Action fans celebrate its punchy isometric gunplay, sharp sprite animations, and tight mission design compared to shaky GBA FPS ports.",
+  "player_pt": "Fãs de ação celebram os tiroteios isométricos diretos, as animações caprichadas e o desenho enxuto de missões em comparação a conversões precárias de FPS no GBA.",
+  "pub": "Electronic Arts",
+  "reception_en": "Well received by critics as a smart reinvention of the franchise for handheld play, trading first-person corridors for responsive overhead stealth and action.",
+  "reception_pt": "Bem recebido pela crítica como uma reinvenção inteligente da franquia para portáteis, trocando corredores em primeira pessoa por ação e furtividade com visão superior.",
+  "sources": "Catalog Title Mapping (Medal of Honor: Infiltrator)",
+  "story_en": "Cataloged as \"Medal of Honor 2\" in reference to its status as the second Medal of Honor game on the Game Boy Advance, this entry represents Medal of Honor: Infiltrator (2003). Developed by Netherock Ltd. and published by Electronic Arts, it follows Corporal Jake Murphy through five World War II campaigns from North Africa to Germany. By adopting an overhead isometric perspective with occasional sniper scopes and turret segments, it bypassed the hardware limits of early handheld 3D shooters.",
+  "story_pt": "Catalogado como \"Medal of Honor 2\" por ser o segundo título da série no Game Boy Advance, este registro corresponde a Medal of Honor: Infiltrator (2003). Desenvolvido pela Netherock Ltd. e publicado pela Electronic Arts, acompanha o cabo Jake Murphy em cinco campanhas da Segunda Guerra, do Norte da África à Alemanha. Ao adotar câmera aérea isométrica com trechos ocasionais de mira telescópica e metralhadoras fixas, contornou com inteligência os limites do 3D no portátil.",
+  "trivia_en": "The game supported GameCube connectivity with Medal of Honor: Rising Sun to unlock bonus maps and features.",
+  "trivia_pt": "O jogo trazia conectividade com o GameCube em Medal of Honor: Rising Sun para desbloquear mapas e recursos extras.",
+  "x_to_y": [
+    {
+      "game": "Medal of Honor: Underground (GBA)",
+      "reason_en": "The first GBA Medal of Honor release, famous for attempting full first-person 3D on the handheld.",
+      "reason_pt": "O primeiro Medal of Honor do GBA, famoso por tentar entregar ação em primeira pessoa em 3D no portátil.",
+      "type": "series"
+    },
+    {
+      "game": "CT Special Forces",
+      "reason_en": "Offers similarly crisp 2D military action and varied tactical mission objectives on GBA.",
+      "reason_pt": "Oferece ação militar 2D igualmente nítida e objetivos variados no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Medal of Honor 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

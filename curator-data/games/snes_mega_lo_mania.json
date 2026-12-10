@@ -1,0 +1,42 @@
+{
+  "dev": "Sensible Software",
+  "genre": "Strategy",
+  "hook_en": "Guide your civilization from rock-throwing cavemen to nuke-slinging future armies in Sensible Software's witty real-time god game.",
+  "hook_pt": "Guie sua civilização de homens das cavernas a exércitos nucleares futuristas neste criativo jogo de estratégia em tempo real.",
+  "id": "snes_mega_lo_mania",
+  "player_en": "Strategy veterans hail Mega-Lo-Mania as a pioneering precursor to modern RTS games, loving its dry British voice samples and tech-tree race.",
+  "player_pt": "Veteranos de estratégia celebram Mega-Lo-Mania como um precursor pioneiro dos RTS modernos, adorando o humor britânico seco e a corrida tecnológica.",
+  "pub": "Imagineer",
+  "reception_en": "Praised for bringing Sensible Software's addictive Amiga strategy gem to PAL SNES owners with crisp menus and clear island warfare, despite sluggish cursor speed without a mouse.",
+  "reception_pt": "Elogiado por levar a joia estratégica do Amiga ao SNES europeu com menus claros e guerras em ilhas dinâmicas, apesar do cursor mais lento sem um mouse.",
+  "sources": "Libretro DB · Wikipedia (Mega-Lo-Mania)",
+  "story_en": "Created by Sensible Software on Amiga in 1991 and ported to SNES in 1993 (published by Imagineer in Europe/Japan, and known as Tyrants: Fight Through Time on Genesis), Mega-Lo-Mania blends god-game territory control with real-time strategy. Playing as one of four deities across 10 historical epochs, you mine elements, research weapons from clubs to nukes, and fortify sectors to conquer rival gods. Every era escalates the arms race across 28 islands.",
+  "story_pt": "Criado pela Sensible Software no Amiga em 1991 e levado ao SNES em 1993 pela Imagineer na Europa e Japão, Mega-Lo-Mania une controle territorial e estratégia em tempo real. No papel de uma de quatro divindades ao longo de 10 épocas históricas, você extrai minérios, pesquisa armas que vão de clavas a ogivas nucleares e fortifica setores para derrotar rivais. Cada era acelera a corrida armamentista por 28 ilhas.",
+  "trivia_en": "Mega-Lo-Mania was one of the earliest console real-time strategy games to feature a persistent technological progression tree across eras, predating Dune II's release on home consoles.",
+  "trivia_pt": "Mega-Lo-Mania foi um dos primeiros jogos de estratégia em tempo real a trazer uma árvore tecnológica evolutiva através das eras, antecipando elementos que se tornariam padrão no gênero.",
+  "x_to_y": [
+    {
+      "game": "Populous",
+      "reason_en": "Bullfrog's landmark SNES god-game conversion focused on terraforming and rival followers.",
+      "reason_pt": "O clássico precursor dos god-games no SNES focado em moldar o terreno e guiar seguidores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SimCity",
+      "reason_en": "Offers methodical SNES territory planning and cozy resource-balancing charm.",
+      "reason_pt": "Oferece planejamento metódico e gestão de recursos cativante no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Utopia: The Creation of a Nation",
+      "reason_en": "Combines futuristic colony building with real-time alien defense on SNES.",
+      "reason_pt": "Combina construção de colônias futuristas com defesa espacial em tempo real no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mega lo Mania",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Action / Platform",
+  "hook_en": "A mysterious translated GBA listing pointing to trio-based cooperative or character-swapping gameplay.",
+  "hook_pt": "Uma entrada traduzida misteriosa de GBA que sugere jogabilidade cooperativa ou troca entre três personagens.",
+  "id": "gba_three_helpers",
+  "player_en": "Catalog collectors recognize titles like \"Three helpers\" as artifacts of automated ROM list translations rather than official Western releases.",
+  "player_pt": "Colecionadores reconhecem títulos como \"Three helpers\" como artefatos de traduções automáticas de listas de ROMs, e não lançamentos ocidentais oficiais.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception exists under the \"Three helpers\" title.",
+  "reception_pt": "Não existe recepção crítica verificada sob o nome \"Three helpers\".",
+  "release_date": "",
+  "sources": "Retro Catalog Listing (Unverified Regional Title)",
+  "story_en": "\"Three helpers\" surfaces in multi-language GBA archives without verified studio or publisher attribution. Names of this style typically result from literal English translations of Chinese labels for trio-led licensed games, puzzle compilations, or regional carts on Nintendo's handheld.",
+  "story_pt": "\"Three helpers\" aparece em arquivos multilíngues de GBA sem atribuição confirmada de estúdio ou publicadora. Nomes desse tipo costumam surgir de traduções literais do chinês para títulos estrelados por trios de personagens, coletâneas de puzzle ou cartuchos regionais do portátil.",
+  "trivia_en": "Preserving the exact translated catalog string helps retro archivists trace how bootleg multicarts and early ROM sites indexed Japanese and Western GBA games.",
+  "trivia_pt": "Manter o nome exato traduzido ajuda arquivistas retrô a rastrear como cartuchos piratas e sites antigos de ROMs indexavam jogos japoneses e ocidentais de GBA.",
+  "x_to_y": [
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Classic three-character puzzle-platforming where each hero brings a distinct skill.",
+      "reason_pt": "Clássico de plataforma e quebra-cabeça com três heróis que usam habilidades complementares.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Three Stooges",
+      "reason_en": "Comedy trio minigame madness ported to the Game Boy Advance.",
+      "reason_pt": "Comédia em minigames estrelada por um trio icônico no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Three helpers",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

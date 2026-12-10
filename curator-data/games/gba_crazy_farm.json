@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Simulation",
+  "hook_en": "Barnyard chaos meets handheld mystery in this little-documented GBA catalog title.",
+  "hook_pt": "Confusão na fazenda e mistério de catálogo se encontram neste título pouco documentado do GBA.",
+  "id": "gba_crazy_farm",
+  "player_en": "Archivists note titles like this while sorting translated regional ROM catalogs that sit outside standard Western retail lists.",
+  "player_pt": "Arquivistas catalogam nomes como este ao organizar listas regionais traduzidas fora dos catálogos ocidentais tradicionais.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception or retail review records exist under the name \"Crazy farm.\"",
+  "reception_pt": "Não há registros verificados de recepção crítica ou análises comerciais sob o nome \"Crazy farm\".",
+  "sources": "GBA Retro Catalog (unverified regional listing)",
+  "story_en": "Indexed simply as \"Crazy farm,\" this Game Boy Advance listing lacks verified studio, publisher, and release-date records in official catalogs. In translated Asian ROM lists, similar phrases sometimes correspond to whimsical farm-life or animal-antics games such as Barnyard or casual management cartridges.",
+  "story_pt": "Indexado apenas como \"Crazy farm\", este registro de Game Boy Advance não possui estúdio, publicadora ou ano confirmados em catálogos oficiais. Em listas asiáticas traduzidas, termos parecidos costumam designar jogos bem-humorados de fazenda ou gerenciamento rural.",
+  "trivia_en": "Farm and animal-themed GBA titles exploded in popularity following the handheld success of Harvest Moon: Friends of Mineral Town.",
+  "trivia_pt": "Jogos portáteis com temática rural e de animais ganharam enorme impulso após o sucesso de Harvest Moon: Friends of Mineral Town no GBA.",
+  "x_to_y": [
+    {
+      "game": "Harvest Moon: Friends of Mineral Town",
+      "reason_en": "The gold-standard farming and life-simulation classic on the Game Boy Advance.",
+      "reason_pt": "O clássico absoluto de fazenda e simulação de vida rural no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Barnyard",
+      "reason_en": "A lighthearted animated farmyard adventure released for the GBA in 2006.",
+      "reason_pt": "Uma aventura bem-humorada de animais na fazenda lançada para o GBA em 2006.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Crazy farm",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

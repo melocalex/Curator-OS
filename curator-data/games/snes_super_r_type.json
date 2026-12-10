@@ -1,0 +1,36 @@
+{
+  "dev": "Irem",
+  "genre": "Shoot'em Up",
+  "hook_en": "Charge your Wave Cannon and shield your hull with the Force pod in Irem's tough, iconic early-SNES space shooter.",
+  "hook_pt": "Carregue o Canhão de Ondas e use o módulo Force como escudo neste desafiador clássico espacial do início do SNES.",
+  "id": "snes_super_r_type",
+  "player_en": "Veteran shmup players love memorizing Bydo boss weak points and mastering Force-pod positioning, despite heavy slowdown and full-stage restarts on death.",
+  "player_pt": "Veteranos adoram decorar os pontos fracos dos chefes Bydo e posicionar o módulo Force, apesar da lentidão e de voltar ao início da fase ao morrer.",
+  "pub": "Nintendo",
+  "reception_en": "Praised at launch for bringing R-Type's signature atmosphere and biomechanical bosses to the SNES, though notorious slowdown and lack of checkpoints drew criticism.",
+  "reception_pt": "Elogiado na estreia por levar a atmosfera e os chefes biomecânicos de R-Type ao SNES, mas criticado pela queda de quadros e ausência de checkpoints.",
+  "sources": "Libretro DB · Wikipedia (Super R-Type)",
+  "story_en": "Developed by Irem and launched for the SNES in 1991 in Japan and North America (and 1992 in Europe), Super R-Type was a partial adaptation of R-Type II paired with original stages. Piloting the R-9 arrowhead fighter, players attach or detach the indestructible Force pod to block shots and fire devastating charged blasts against the alien Bydo Empire. Unlike the arcade games, losing a life sends you all the way back to the start of the stage.",
+  "story_pt": "Desenvolvido pela Irem e lançado entre 1991 e 1992 pelo mundo, Super R-Type adaptou parcialmente R-Type II com estágios inéditos criados para o SNES. No comando da nave R-9, o jogador acopla ou dispara o módulo Force indestrutível para bloquear projéteis e liberar tiros carregados contra o Império Bydo. Diferente dos fliperamas, perder uma vida obriga a recomeçar a fase inteira do zero.",
+  "trivia_en": "Irem followed it up in 1993 with R-Type III: The Third Lightning, which fixed the slowdown and restored mid-stage checkpoints.",
+  "trivia_pt": "Em 1993 a Irem lançou R-Type III: The Third Lightning no próprio SNES, corrigindo a lentidão e trazendo de volta os checkpoints.",
+  "x_to_y": [
+    {
+      "game": "R-Type III: The Third Lightning",
+      "reason_en": "The SNES follow-up that refined the visuals, eliminated major slowdown, and added multiple Force pods.",
+      "reason_pt": "A sequência de SNES que aprimorou o visual, reduziu a lentidão e trouxe novos módulos Force.",
+      "type": "series"
+    },
+    {
+      "game": "Gradius III",
+      "reason_en": "Another early SNES horizontal shooter legendary for tough stages, iconic power-ups, and heavy slowdown.",
+      "reason_pt": "Outro shoot-'em-up horizontal do início do SNES famoso pelas fases difíceis, melhorias clássicas e lentidão marcante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super R-Type",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

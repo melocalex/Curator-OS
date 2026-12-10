@@ -1,0 +1,36 @@
+{
+  "dev": "Ninai Games",
+  "genre": "Puzzle",
+  "hook_en": "Unleash George, Lizzie, and Ralph in a color-matching puzzle showdown packed with monster-sized attacks.",
+  "hook_pt": "Liberte George, Lizzie e Ralph em duelos de quebra-cabeça por cores repletos de ataques monstruosos.",
+  "id": "gba_rampage_puzzle_attack",
+  "player_en": "Puzzle fans appreciate how briskly it adapts Rampage's monster personalities into frantic block-clearing skirmishes.",
+  "player_pt": "Fãs de puzzle gostam da rapidez com que adapta a personalidade dos monstros de Rampage para disputas frenéticas de limpar blocos.",
+  "pub": "Midway",
+  "reception_en": "Received mixed-to-positive reviews, praised as a surprisingly catchy handheld puzzler even if it departed completely from Rampage's city-smashing roots.",
+  "reception_pt": "Teve recepção entre mista e positiva, elogiado como um quebra-cabeça portátil surpreendentemente cativante, apesar de abandonar a destruição de cidades da série.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Ninai Games and published by Midway in 2001, Rampage: Puzzle Attack turns the classic skyscraper-wrecking arcade trio into puzzle combatants. Players match colored blocks to charge special meters and drop attacks on opponents across Rescue, Clear, and head-to-head modes.",
+  "story_pt": "Desenvolvido pela Ninai Games e publicado pela Midway em 2001, Rampage: Puzzle Attack transforma o trio clássico destruidor de prédios em competidores de quebra-cabeça. Os jogadores combinam blocos coloridos para carregar ataques contra rivais nos modos Rescue, Clear e duelo.",
+  "trivia_en": "Just like Tetris Attack and Dr. Robotnik's Mean Bean Machine before it, Midway used a beloved arcade license to give an accessible puzzle game extra personality.",
+  "trivia_pt": "Assim como Tetris Attack e Dr. Robotnik's Mean Bean Machine, a Midway usou uma licença arcade querida para dar personalidade extra a um jogo de quebra-cabeça.",
+  "x_to_y": [
+    {
+      "game": "Rampage (Arcade / NES)",
+      "reason_en": "The 1986 building-smashing arcade icon that introduced George, Lizzie, and Ralph.",
+      "reason_pt": "O ícone arcade de 1986 que apresentou George, Lizzie e Ralph destruindo cidades.",
+      "type": "series"
+    },
+    {
+      "game": "Super Puzzle Fighter II Turbo (GBA)",
+      "reason_en": "Another vibrant GBA color-matching puzzle brawler starring iconic arcade characters.",
+      "reason_pt": "Outro duelo vibrante de blocos no GBA estrelado por personagens clássicos dos arcades.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Rampage - Puzzle Attack",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

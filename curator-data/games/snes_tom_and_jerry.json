@@ -1,0 +1,36 @@
+{
+  "dev": "Riedel Software Productions",
+  "genre": "Platform",
+  "hook_en": "Scurry under sofas and across towering kitchen counters as clever Jerry dodging Tom's traps in classic 1993 cartoon style.",
+  "hook_pt": "Corra por baixo dos sofás e sobre balcões gigantes na pele do esperto Jerry escapando das armadilhas de Tom no clássico de 1993.",
+  "id": "snes_tom_and_jerry",
+  "player_en": "90s rental veterans recall its colorful household scale and playful marble-slinging action with warm nostalgia.",
+  "player_pt": "Veteranos das locadoras dos anos 90 recordam com saudade a escala criativa da casa gigante e a ação divertida de atirar bolinhas de gude.",
+  "pub": "Hi-Tech Expressions",
+  "reception_en": "Critics appreciated its cheerful cartoon visuals and accessible early stages, though loose jumping physics kept it from top-tier SNES platformer status.",
+  "reception_pt": "A crítica destacou os cenários alegres de desenho animado e o início acessível, embora a física solta dos pulos o tenha impedido de brigar entre os melhores do SNES.",
+  "sources": "Libretro DB · Wikipedia (List of Tom and Jerry video games)",
+  "story_en": "Cataloged with the full \"and\" spelling in regional ROM sets, Tom and Jerry is the 1993 Super Nintendo platformer built by Riedel Software Productions and published by Hi-Tech Expressions. Stepping into Jerry's tiny shoes, players climb shelves, bounce off springs, and collect cheese wedges across multi-tiered rooms while staying one step ahead of Tom. Each stage culminates in quirky confrontations designed around classic cartoon gags.",
+  "story_pt": "Catalogado com a grafia completa \"and\" em bancos de preservação, Tom and Jerry é o jogo de plataforma de 1993 criado pela Riedel Software Productions e publicado pela Hi-Tech Expressions para Super Nintendo. Na pele do pequeno Jerry, o jogador escala prateleiras, quica em molas e coleta queijos por cômodos cheios de segredos enquanto despista Tom. Cada etapa culmina em encontros divertidos inspirados nas piadas visuais do desenho clássico.",
+  "trivia_en": "Both \"Tom & Jerry\" and \"Tom and Jerry\" entries represent the same 1993 SNES game under slightly different title punctuation across regional releases and databases.",
+  "trivia_pt": "As entradas \"Tom & Jerry\" e \"Tom and Jerry\" referem-se ao mesmo título de 1993 para SNES, variando apenas a grafia oficial entre lançamentos e catálogos regionais.",
+  "x_to_y": [
+    {
+      "game": "Tom & Jerry",
+      "reason_en": "Alternate title catalog entry for this exact 1993 SNES cartoon platformer.",
+      "reason_pt": "Registro alternativo de título para este exato jogo de plataforma de 1993 no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Mickey Mania",
+      "reason_en": "Offers a richer, visually dazzling 16-bit tribute to classic animation history.",
+      "reason_pt": "Oferece uma homenagem ainda mais caprichada e deslumbrante à história da animação clássica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tom and Jerry",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

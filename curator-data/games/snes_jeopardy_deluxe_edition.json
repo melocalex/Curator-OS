@@ -1,0 +1,43 @@
+{
+  "dev": "Imagineering",
+  "genre": "Quiz",
+  "hook_en": "Test your wits against over three thousand fresh clues and smarter rivals in this upgraded TV trivia showdown!",
+  "hook_pt": "Teste seus conhecimentos com mais de três mil pistas inéditas e rivais mais espertos nesta edição aprimorada do quiz!",
+  "id": "snes_jeopardy_deluxe_edition",
+  "player_en": "Retro trivia buffs favor this edition over the 1992 original thanks to its cleaner menus, sharper audio, and expanded question bank.",
+  "player_pt": "Fãs de trivia retrô preferem esta edição à de 1992 graças aos menus mais limpos, áudio melhorado e banco de perguntas ampliado.",
+  "pub": "GameTek",
+  "reception_en": "Reviewers saw Jeopardy! - Deluxe Edition as a sensible refinement of GameTek's original release, delivering a larger pool of clues and smoother pacing for fans of TV quiz games.",
+  "reception_pt": "Os avaliadores viram Jeopardy! - Deluxe Edition como um refinamento bem-vindo do original da GameTek, entregando mais perguntas e um ritmo mais fluido para os fãs do programa.",
+  "release_date": "1994",
+  "sources": "Libretro DB",
+  "story_en": "Released in 1994 by Imagineering and GameTek, Jeopardy! - Deluxe Edition overhauled the original SNES adaptation with updated studio visuals, digitized voice clips, and an expanded database of clues. Players still buzz in and spell out responses, competing through Daily Doubles and Final Jeopardy! wagers.",
+  "story_pt": "Lançado em 1994 pela Imagineering e GameTek, Jeopardy! - Deluxe Edition atualizou a adaptação original de SNES com visual de estúdio renovado, vozes digitalizadas e um acervo maior de pistas. Os competidores continuam acionando a campainha e digitando respostas até a grande aposta final.",
+  "trivia_en": "It was released alongside Jeopardy! - Sports Edition in 1994 as part of GameTek's push to expand its television game-show lineup on 16-bit consoles.",
+  "trivia_pt": "Foi lançado no mesmo ano que Jeopardy! - Sports Edition como parte da ofensiva da GameTek para ampliar sua linha de jogos de TV nos 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Jeopardy!",
+      "reason_en": "The 1992 SNES original that established the console adaptation's format.",
+      "reason_pt": "O título original de 1992 no SNES que estabeleceu o formato dessa adaptação.",
+      "type": "series"
+    },
+    {
+      "game": "Jeopardy! - Sports Edition",
+      "reason_en": "Companion 1994 release focusing exclusively on athletic history and sports trivia.",
+      "reason_pt": "Edição irmã de 1994 focada exclusivamente em curiosidades e história dos esportes.",
+      "type": "series"
+    },
+    {
+      "game": "Wheel of Fortune: Deluxe Edition",
+      "reason_en": "A matching upgraded TV game-show experience from GameTek on the SNES.",
+      "reason_pt": "Uma experiência paralela e aprimorada de programa de TV da GameTek no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Jeopardy! - Deluxe Edition",
+  "platform": "snes",
+  "players": "3",
+  "llm_model": "gemini-3-flash"
+}

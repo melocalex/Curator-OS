@@ -35,23 +35,18 @@ Every screenshot below is captured **1:1 at native `640×480` RGB565** directly 
 | :---: | :---: | :---: |
 | ![SNES Browser](docs/screenshots/03_snes_browser_day_pt.png) | ![Letter Picker](docs/screenshots/04_snes_letter_picker_night_en.png) | ![Classics Missing](docs/screenshots/05_classics_missing_day_pt.png) |
 
-### Immersive Game Pages (v2) — `640×224` Hero Art, Source Sans 3 & Full-Screen Story Reader
-| Before (v1 Catalog Card) | After (v2 Night PT-BR · `640×224` Hero) | After (v2 Day EN · `640×224` Hero) |
+### Adaptive 5-State Game Pages (v3) — Cover + Scene, Collapsed Secondary Tabs & 99.9% Gemini 3 Bilingual Curation
+| Chrono Trigger (Cover + Scene · Night PT-BR) | Street Fighter II (Cover + Blanka Scene · PT-BR) | Street Fighter II `Relacionados` (Collapsed 54px Header) |
 | :---: | :---: | :---: |
-| ![Before v1](docs/screenshots/06b_details_overview_reception_pt.png) | ![After v2 Night](docs/screenshots/v2_01_ct_hero_night_pt.png) | ![After v2 Day](docs/screenshots/v2_02_ct_hero_day_en.png) |
+| ![Chrono v3](docs/screenshots/v3_01_chrono_cover_and_scene.png) | ![SF2 v3](docs/screenshots/v3_02_sf2_cover_and_scene.png) | ![SF2 Related v3](docs/screenshots/v3_03_sf2_related_compact_hdr.png) |
 
-| Full-Screen Story Reader (Collapsed Header) | Series & "If You Play X, You'll Like Y" (`CDB1`) | Pocket Move Lists, Fatalities & Secret Codes |
+| 3 Ninjas Kick Back (Compact Cover-Only · Gemini 3 PT-BR) | Clean EN/PT-BR SNES Browser (`2020 Super Baseball`) | Full-Screen Story Reader (Collapsed Header) |
 | :---: | :---: | :---: |
-| ![Story Reader](docs/screenshots/v2_03_ct_story_reader_pt.png) | ![Series & Recs](docs/screenshots/v2_05_sf2_related_pt.png) | ![Moves & Codes](docs/screenshots/v2_06_sf2_moves_pt.png) |
+| ![3 Ninjas PT](docs/screenshots/v3_05_3ninjas_compact_enriched_pt.png) | ![SNES Clean](docs/screenshots/v3_06_library_clean_snes.png) | ![Story Reader](docs/screenshots/v2_03_ct_story_reader_pt.png) |
 
-| Intentional Portrait Fallback (No Stretched Cover) | Long 2-Line Title + No-Art Fallback | High Contrast + Large Text Reflow |
+| Pocket Move Lists & Secret Codes (`Códigos`) | "Surprise Me" Classic Shuffle (Atomic Purple) | OnionOS-Style Quick Switcher (`L2`) |
 | :---: | :---: | :---: |
-| ![Portrait Fallback](docs/screenshots/v2_07_portrait_fallback_day_en.png) | ![Long Title](docs/screenshots/v2_08_long_title_night_pt.png) | ![HC Large](docs/screenshots/v2_11_details_large_hc.png) |
-
-### Refined Home, Console Browser, Museum (`Brasil`), "Surprise Me" & Quick Game Switcher
-| Home: "Because You Played" (3-Card Shelf) | SNES Browser (Reduced Border Noise) | "Surprise Me" Classic Shuffle (Atomic Purple) | OnionOS-Style Quick Switcher (`L2`) |
-| :---: | :---: | :---: | :---: |
-| ![Home v2](docs/screenshots/v2_12_home_refined_night_pt.png) | ![SNES v2](docs/screenshots/v2_13_snes_browser_refined_day_pt.png) | ![Surprise Me](docs/screenshots/v2_15_surprise_me.png) | ![Quick Switcher](docs/screenshots/v2_16_quick_switcher.png) |
+| ![Codes](docs/screenshots/v2_06_sf2_moves_pt.png) | ![Surprise Me](docs/screenshots/v2_15_surprise_me.png) | ![Quick Switcher](docs/screenshots/v2_16_quick_switcher.png) |
 
 ### Interactive Gaming Museum (Featuring Brazilian Gaming History)
 | Museum Exhibits (`Brasil · 1989–Atual`) | Tec Toy & Sega in Brazil + Playable Linked Games | Honest English Archival Fallback in PT-BR |

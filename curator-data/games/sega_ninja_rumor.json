@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "A cryptic translated title appearing in retro Sega listings with no confirmed official release history.",
+  "hook_pt": "Um título traduzido misterioso em listas retrô da Sega sem histórico oficial de lançamento confirmado.",
+  "id": "sega_ninja_rumor",
+  "player_en": "Occasionally surfaces in unfiltered ROM collections, prompting retro sleuths to trace its likely Japanese origin.",
+  "player_pt": "Aparece ocasionalmente em coletâneas brutas de ROMs, levando curiosos a investigar sua provável origem japonesa.",
+  "pub": "Unknown",
+  "reception_en": "No verified press reviews or official Mega Drive retail documentation exist under the title Ninja Rumor.",
+  "reception_pt": "Não existem análises verificadas da época nem documentação comercial oficial de Mega Drive com o nome Ninja Rumor.",
+  "sources": "Curator OS Retro Catalog (Unverified metadata)",
+  "story_en": "Ninja Rumor appears in certain retro catalog databases without verified developer, publisher, or release-year records. Titles of this sort typically originate from literal or garbled translations of Japanese or Chinese titles—such as strategy RPG Ninja Burai Densetsu—or obscure unlicensed ROM pack listings.",
+  "story_pt": "Ninja Rumor aparece em alguns bancos de dados retrô sem registros confirmados de estúdio, publicadora ou ano. Títulos assim costumam surgir de traduções literais ou truncadas de jogos asiáticos — como o RPG tático Ninja Burai Densetsu — ou de listagens obscuras de ROMs não licenciadas.",
+  "trivia_en": "Rough machine translations of Japanese words like \"Densetsu\" (legend) or \"Burai\" frequently produced bizarre English filenames in early emulation archives.",
+  "trivia_pt": "Traduções automáticas precárias de termos japoneses como \"Densetsu\" (lenda) ou \"Burai\" geraram muitos nomes curiosos nos primórdios da emulação.",
+  "x_to_y": [
+    {
+      "game": "The Revenge of Shinobi",
+      "reason_en": "For authentic, legendary Genesis ninja action, Joe Musashi's 1989 masterpiece is essential.",
+      "reason_pt": "Para ação ninja autêntica e lendária no Mega Drive, a obra-prima de Joe Musashi em 1989 é indispensável.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shinobi III: Return of the Ninja Master",
+      "reason_en": "The silky-smooth 1993 pinnacle of Sega's 16-bit ninja side-scrolling craft.",
+      "reason_pt": "O ápice técnico e fluido de 1993 da ação ninja lateral da Sega em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ninja rumor",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

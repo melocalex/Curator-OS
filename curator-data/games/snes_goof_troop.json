@@ -1,0 +1,43 @@
+{
+  "dev": "Capcom",
+  "genre": "Puzzle-Adventure",
+  "hook_en": "Team up as Goofy and Max to outwit pirates with grappling hooks, shovels, and block-sliding puzzles on Spoonerville Island!",
+  "hook_pt": "Junte-se a Pateta e Max para vencer piratas com arpéus, pás e quebra-cabeças de blocos na ilha Spoonerville!",
+  "id": "snes_goof_troop",
+  "player_en": "Couch co-op partners rank it among the finest SNES multiplayer games ever made, praising its snappy puzzles and joyful teamwork.",
+  "player_pt": "Duplas de sofá o colocam entre os melhores jogos cooperativos de todo o SNES, elogiando os quebra-cabeças ágeis e o trabalho em equipe.",
+  "pub": "Capcom",
+  "reception_en": "Praised for its bright Disney Afternoon charm, clever Zelda-inspired dungeon design, and irresistible two-player cooperative puzzle solving.",
+  "reception_pt": "Elogiado pelo carisma fiel aos desenhos da Disney, design de fases inteligente ao estilo Zelda e cooperação irresistível para dois jogadores.",
+  "release_date": "1993-07-11",
+  "sources": "Libretro DB · Wikipedia (Goof Troop (video game)) · Wikipedia PT",
+  "story_en": "Based on the hit Disney animated series, Capcom's 1993 gem Goof Troop sends Goofy and his son Max across pirate-infested beaches, haunted castles, and galleons to rescue Pete and PJ. Instead of traditional attacks, players kick blocks, toss pots, and coordinate tools like grappling hooks and bells to solve room-by-room riddles.",
+  "story_pt": "Baseado na popular série animada da Disney, Goof Troop (1993) coloca Pateta e seu filho Max por praias infestadas de piratas, castelos assombrados e galeões para resgatar Bafo e B.J. Em vez de ataques diretos, os jogadores chutam blocos, arremessam barris e combinam ferramentas como arpéu e sino para resolver cada sala.",
+  "trivia_en": "Goof Troop was designed by Shinji Mikami in his first major project at Capcom—just three years before he created Resident Evil.",
+  "trivia_pt": "Goof Troop foi projetado por Shinji Mikami em seu primeiro grande projeto na Capcom — apenas três anos antes de criar Resident Evil.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "reason_en": "The top-down puzzle-dungeon benchmark that directly inspired Goof Troop's item and block rooms.",
+      "reason_pt": "A referência absoluta de masmorras e quebra-cabeças vistos de cima que inspirou as salas de Goof Troop.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Another unforgettable SNES two-player top-down adventure loaded with frantic teamwork.",
+      "reason_pt": "Outra aventura cooperativa inesquecível vista de cima no SNES cheia de ação em dupla.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mickey to Donald: Magical Adventure 3",
+      "reason_en": "Capcom's stellar Disney co-op follow-up on Super Famicom bursting with charm and teamwork.",
+      "reason_pt": "A excelente aventura cooperativa da Disney pela Capcom no Super Famicom cheia de carisma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Goof Troop",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

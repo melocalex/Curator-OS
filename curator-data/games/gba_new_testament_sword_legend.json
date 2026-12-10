@@ -1,0 +1,36 @@
+{
+  "dev": "Brownie Brown",
+  "genre": "Action RPG",
+  "hook_en": "Relive the lush pixel-art reimagining of Final Fantasy Adventure as two heroes fight to protect the Mana Tree.",
+  "hook_pt": "Reviva a exuberante releitura em pixel art de Final Fantasy Adventure na luta para proteger a Árvore de Mana.",
+  "id": "gba_new_testament_sword_legend",
+  "player_en": "RPG enthusiasts adore its gorgeous hand-crafted 2D art and evocative soundtrack, even if some find the weapon crafting menu-heavy.",
+  "player_pt": "Fãs de RPG adoram a arte 2D artesanal e a trilha sonora marcante, mesmo achando o sistema de forja um pouco trabalhoso nos menus.",
+  "pub": "Square Enix",
+  "reception_en": "Praised for its stunning pixel visuals, atmospheric music, and dual-protagonist structure, though some critics noted minor AI quirks.",
+  "reception_pt": "Elogiado pelos visuais deslumbrantes em pixel art, música envolvente e dois protagonistas, embora críticos tenham notado pequenas falhas na IA de aliados.",
+  "sources": "Wikipedia (Sword of Mana)",
+  "story_en": "Known in Japan as Shin'yaku Seiken Densetsu—literally \"New Testament Legend of the Sacred Sword\"—this 2003 GBA action RPG was published globally as Sword of Mana. Developed by Brownie Brown with series veterans, it completely reimagined the 1991 Game Boy classic with vibrant 2D sprites and two interwoven hero campaigns.",
+  "story_pt": "Conhecido no Japão como Shin'yaku Seiken Densetsu — literalmente \"Novo Testamento da Lenda da Espada Sagrada\" —, este RPG de ação de 2003 saiu no Ocidente como Sword of Mana. Desenvolvido pela Brownie Brown com veteranos da série, ele recriou o clássico de Game Boy de 1991 com belos sprites e duas jornadas entrelaçadas.",
+  "trivia_en": "Brownie Brown was founded by former Secret of Mana and Legend of Mana artists, giving Sword of Mana its signature painterly pixel style.",
+  "trivia_pt": "A Brownie Brown foi fundada por ex-artistas de Secret of Mana e Legend of Mana, o que explica o estilo visual pictórico do jogo.",
+  "x_to_y": [
+    {
+      "game": "Children of Mana",
+      "reason_en": "Continues the Mana universe on Nintendo hardware with dungeon-crawling action.",
+      "reason_pt": "Dá sequência ao universo de Mana em portáteis da Nintendo com foco em masmorras.",
+      "type": "series"
+    },
+    {
+      "game": "Golden Sun",
+      "reason_en": "Shares the same era of lush, top-tier GBA RPG artistry and memorable music.",
+      "reason_pt": "Compartilha o mesmo nível de direção de arte primorosa e trilha memorável nos RPGs de GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "New Testament Sword Legend",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

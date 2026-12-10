@@ -1,0 +1,36 @@
+{
+  "dev": "KID / Naxat Soft",
+  "genre": "Racing",
+  "hook_en": "Master top-down cornering, changing rain weather, and timely pit stops across three Grand Prix championships for one or two players.",
+  "hook_pt": "Domine curvas em visão aérea, chuva repentina e pit stops decisivos em três campeonatos de Grande Prêmio para um ou dois jogadores.",
+  "id": "snes_battle_grand_prix",
+  "player_en": "Overhead racing fans enjoy its crisp pit-stop tactics and split-screen duels, though the small camera view demands quick track memorization.",
+  "player_pt": "Fãs de corrida com visão aérea curtem a estratégia de pit stops e os duelos em tela dividida, embora a câmera fechada exija decorar as curvas.",
+  "pub": "Hudson / Naxat Soft",
+  "reception_en": "Reviewed modestly in 1992–93, appreciated for strategic tire/fuel management and two-player racing while noted for modest visuals compared to Mode 7 racers.",
+  "reception_pt": "Avaliado de forma discreta entre 1992 e 1993, elogiado pela gestão estratégica de pneus e combustível, embora visualmente simples frente a jogos em Mode 7.",
+  "sources": "Libretro DB; Wikipedia (Battle Grand Prix)",
+  "story_en": "Developed by KID and published by Naxat Soft in Japan (1992) and Hudson Soft in North America (1993), Battle Grand Prix offers an old-school overhead take on Formula One racing. Players choose among teams with distinct liveries, racing across asphalt, concrete, and sudden rainstorms while managing damage and pit stops.",
+  "story_pt": "Desenvolvido pela KID e publicado pela Naxat Soft no Japão (1992) e Hudson Soft na América do Norte (1993), Battle Grand Prix aposta numa visão aérea clássica da Fórmula 1. Os jogadores escolhem equipes com pinturas distintas e encaram asfalto, concreto e tempestades repentinas enquanto administram danos e pit stops.",
+  "trivia_en": "Unlike most SNES F1 titles built around behind-the-car Mode 7 views, Battle Grand Prix keeps the classic top-down perspective of Super Sprint and Micro Machines.",
+  "trivia_pt": "Diferente da maioria dos jogos de F1 do SNES em Mode 7, Battle Grand Prix preserva a visão aérea clássica no estilo Super Sprint.",
+  "x_to_y": [
+    {
+      "game": "Micro Machines (SNES)",
+      "reason_en": "Crisp top-down multiplayer racing demanding tight cornering and sharp reflexes.",
+      "reason_pt": "Corrida multiplayer com visão aérea exigindo curvas fechadas e reflexos rápidos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Off Road",
+      "reason_en": "Classic arcade overhead racing packed with upgrades, boosts, and couch competition.",
+      "reason_pt": "Corrida arcade aérea clássica cheia de melhorias, turbos e disputa local no sofá.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Battle Grand Prix",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

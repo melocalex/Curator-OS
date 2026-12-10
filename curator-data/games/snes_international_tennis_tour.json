@@ -1,0 +1,37 @@
+{
+  "dev": "Loriciel",
+  "genre": "Sports",
+  "hook_en": "Serve aces across clay, grass, and hard courts in Loriciel's crisp, isometric-angled 16-bit world tennis tour.",
+  "hook_pt": "Dispare saques perfeitos no saibro, na grama e na quadra rápida neste torneio mundial de tênis 16-bit da Loriciel.",
+  "id": "snes_international_tennis_tour",
+  "player_en": "Retro sports fans appreciate its clean behind-the-player court view, customizable career progression, and distinct ball bounce physics across different surfaces.",
+  "player_pt": "Fãs de esportes retrô apreciam a visão clara atrás do tenista, o modo carreira personalizável e a diferença real de quique da bola em cada piso.",
+  "pub": "Loriciel (EU) / Taito (US)",
+  "reception_en": "Critics viewed International Tennis Tour as a competent, simulation-leaning tennis title with solid surface physics, though less flashy than Super Tennis.",
+  "reception_pt": "A crítica considerou International Tennis Tour um jogo de tênis competente e mais voltado à simulação, com boa física de quadra, embora menos chamativo que Super Tennis.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Tennis Cup)",
+  "story_en": "Developed by French publisher Loriciel as an evolution of its 1990 Amiga hit Tennis Cup, International Tennis Tour arrived on the Super Nintendo in 1993. Players create a pro and climb global rankings across clay, grass, and indoor courts while managing stamina and shot placement. Alongside its Davis Cup World Tour sibling on Mega Drive, it offered a more grounded European counterpart to Nintendo's own Super Tennis.",
+  "story_pt": "Desenvolvido pela francesa Loriciel a partir de seu sucesso Tennis Cup (1990) do Amiga, International Tennis Tour chegou ao Super Nintendo em 1993. O jogador cria seu atleta e disputa o circuito mundial em quadras de saibro, grama e piso sintético, administrando fôlego e precisão dos golpes. Ao lado da versão Davis Cup World Tour no Mega Drive, ofereceu uma alternativa europeia mais técnica ao Super Tennis da Nintendo.",
+  "trivia_en": "The game belongs to the same family as Loriciel's Tennis Cup and Davis Cup World Tour—each port was retitled depending on region and licensing deals.",
+  "trivia_pt": "O título faz parte da mesma linhagem de Tennis Cup e Davis Cup World Tour, mudando de nome conforme a plataforma e os acordos de licença.",
+  "x_to_y": [
+    {
+      "game": "Super Tennis",
+      "reason_en": "Stands as Nintendo's crisp, accessible 16-bit tennis classic on the Super Nintendo.",
+      "reason_pt": "É o clássico ágil e acessível de tênis da própria Nintendo no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jimmy Connors Pro Tennis Tour",
+      "reason_en": "Offers another 1993 SNES tour-circuit tennis challenge with strong court presentation.",
+      "reason_pt": "Oferece outro desafio clássico de circuito mundial de tênis no SNES de 1993.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "International Tennis Tour",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

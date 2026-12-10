@@ -287,36 +287,56 @@ static void art_blit_contained(uint16_t *fb, const CuratorPalette *P,
     stroke_rounded(fb, ox, oy, dw, dh, 2, 1, P->border);
 }
 
-/* Render artwork frame with settled-selection guard + intentional missing-art fallback */
+enum {
+    ART_MISSING = 0,
+    ART_LOADING = 1,
+    ART_LOADED  = 2
+};
+
+/* Explicitly distinguish Missing vs Loading vs Loaded (never lump them into one empty box!) */
+static int art_check_state(const char *cover_path, int allow_decode, ArtSlot **out_slot) {
+    if (!cover_path || !*cover_path) {
+        if (out_slot) *out_slot = NULL;
+        return ART_MISSING;
+    }
+    ArtSlot *slot = art_get_slot(cover_path, allow_decode);
+    if (out_slot) *out_slot = slot;
+    if (slot) {
+        if (!slot->missing && slot->rgb565) return ART_LOADED;
+        if (slot->missing) return ART_MISSING;
+    }
+    /* Not decoded yet; verify file exists on disk so missing paths don't masquerade as loading */
+    char fs_path[512];
+    art_resolve_path(cover_path, fs_path, sizeof(fs_path));
+    FILE *f = fopen(fs_path, "rb");
+    if (!f) return ART_MISSING;
+    fclose(f);
+    return ART_LOADING;
+}
+
+/* Render artwork frame with settled-selection guard + quiet discreet missing-art marker */
 static void draw_art_frame(uint16_t *fb, const CuratorPalette *P,
                            const char *cover_path, const char *title, const char *plat,
                            int x, int y, int w, int h, int allow_decode, int compact) {
-    ArtSlot *slot = art_get_slot(cover_path, allow_decode);
-    if (slot && !slot->missing && slot->rgb565) {
+    ArtSlot *slot = NULL;
+    int st = art_check_state(cover_path, allow_decode, &slot);
+    if (st == ART_LOADED && slot) {
         art_blit_contained(fb, P, slot, x, y, w, h, !compact);
         return;
     }
-    if (!allow_decode && cover_path && *cover_path) {
-        /* Quiet reserved placeholder while scroll settles — layout never jumps! */
-        fill_rounded(fb, x, y, w, h, compact ? 4 : 8, P->raised, 255);
-        stroke_rounded(fb, x, y, w, h, compact ? 4 : 8, 1, P->separator);
+    if (st == ART_LOADING) {
+        /* Quiet reserved loading placeholder while 180 ms scroll settles */
+        fill_rounded(fb, x + (compact ? 4 : 0), y + (compact ? 4 : 0),
+                     w - (compact ? 8 : 0), h - (compact ? 8 : 0),
+                     compact ? 4 : 8, P->raised, 255);
         return;
     }
-    /* Intentional missing-artwork fallback */
+    /* Missing artwork: compact list uses a discreet platform-color bar (NO noisy empty squares!) */
     if (compact) {
         uint16_t acc = platform_accent_color(plat, P->is_dark);
-        fill_rounded(fb, x, y, w, h, 4, P->raised, 255);
-        fill_rect(fb, x + 2, y + 2, w - 4, 3, acc);
-        char ini[3] = { title && title[0] ? title[0] : '?', 0, 0 };
-        if (ini[0] >= 'a' && ini[0] <= 'z') ini[0] -= 32;
-        font_set_render_scale(65);
-        int tw = font_measure_text(ini);
-        font_draw_text(fb, C_W, C_H, x + (w - tw) / 2, y + h / 2 - 7, ini, P->text2);
-        font_set_render_scale(100);
+        fill_rounded(fb, x + w / 2 - 2, y + 5, 4, h - 10, 2, acc, 255);
     } else {
         draw_platform_motif(fb, P, plat, x, y, w, h);
-        if (title && *title)
-            draw_text_ellipsized(fb, x + 10, y + h - 26, w - 20, title, P->text, 68);
     }
 }
 

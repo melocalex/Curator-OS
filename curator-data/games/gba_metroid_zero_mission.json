@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Action-Adventure",
+  "hook_en": "Return to Zebes in a dazzling reimagining of Samus Aran's first mission, packed with hidden shortcuts and a stealth finale.",
+  "hook_pt": "Retorne a Zebes em uma releitura brilhante da primeira missão de Samus Aran, cheia de atalhos secretos e um final furtivo inédito.",
+  "id": "gba_metroid_zero_mission",
+  "player_en": "Beloved by speedrunners for intentional sequence-breaking routes, silky physics, and the thrilling Zero Suit epilogue.",
+  "player_pt": "Adorado por speedrunners pelos atalhos intencionais de progressão, física fluida e o empolgante epílogo com a Zero Suit.",
+  "pub": "Nintendo",
+  "reception_en": "Earned critical acclaim in 2004 as a benchmark remake that honored the 1986 original while modernizing maps, controls, and presentation.",
+  "reception_pt": "Conquistou aclamação da crítica em 2004 como um remake exemplar que respeitou o clássico de 1986 ao mesmo tempo em que modernizou mapas, controles e visual.",
+  "sources": "Libretro DB · Wikipedia (Metroid: Zero Mission)",
+  "story_en": "Metroid: Zero Mission, developed by Nintendo R&D1 and published by Nintendo in 2004, completely rebuilt the 1986 NES Metroid using Metroid Fusion's refined GBA engine. Returning to planet Zebes, Samus Aran battles Kraid, Ridley, and Mother Brain across redesigned caverns that add an in-game map, ledge grabs, and new upgrades. After defeating Mother Brain, an original stealth-focused final chapter casts Samus without her Power Suit aboard a Space Pirate mothership.",
+  "story_pt": "Metroid: Zero Mission, desenvolvido pela Nintendo R&D1 e publicado pela Nintendo em 2004, reconstruiu do zero o Metroid de NES de 1986 sobre o motor refinado de Metroid Fusion no GBA. De volta ao planeta Zebes, Samus Aran enfrenta Kraid, Ridley e Mother Brain em cavernas redesenhadas que ganham mapa completo, apoio em beiradas e novos equipamentos. Após derrotar Mother Brain, um capítulo final inédito e furtivo coloca Samus sem sua Power Suit dentro da nave-mãe dos Piratas Espaciais.",
+  "trivia_en": "Beating Zero Mission unlocks the full original 1986 NES Metroid right on the cartridge for side-by-side comparison.",
+  "trivia_pt": "Concluir Zero Mission desbloqueia o Metroid original de NES de 1986 completo no próprio cartucho para comparação direta.",
+  "x_to_y": [
+    {
+      "game": "Metroid Fusion",
+      "reason_en": "The darker, narrative-driven 2002 predecessor that introduced the GBA engine Zero Mission perfected.",
+      "reason_pt": "O antecessor mais sombrio e focado em narrativa de 2002 que estreou o motor de GBA aperfeiçoado em Zero Mission.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania: Aria of Sorrow",
+      "reason_en": "The other towering GBA exploration classic combining crisp combat, secrets, and interconnected castle design.",
+      "reason_pt": "O outro grande clássico de exploração do GBA, combinando combate ágil, segredos e mapa interconectado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Metroid: Zero Mission",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

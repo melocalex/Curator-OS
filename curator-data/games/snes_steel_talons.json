@@ -1,0 +1,36 @@
+{
+  "dev": "Panoramic / Left Field Productions",
+  "genre": "Simulation",
+  "hook_en": "Strap into the AT1196 attack helicopter and blast enemy armor across flat-shaded 3D valleys on the SNES.",
+  "hook_pt": "Assuma os controles do helicóptero de ataque AT1196 e destrua blindados inimigos por vales em 3D poligonal no SNES.",
+  "id": "snes_steel_talons",
+  "player_en": "Retro flight-sim fans treat the SNES Steel Talons as a bold technical curiosity—impressed it runs polygons without a Super FX chip, while preferring Atari's arcade original.",
+  "player_pt": "Fãs de simuladores retrô encaram Steel Talons no SNES como uma curiosidade técnica ousada — impressionados por rodar polígonos sem chip Super FX, embora prefiram o arcade da Atari.",
+  "pub": "Left Field Productions",
+  "reception_en": "Critics praised the ambition of bringing Atari Games' 3D polygon chopper sim to standard SNES hardware, though choppy frame rates and simplified visuals held it back against the coin-op original.",
+  "reception_pt": "A crítica elogiou a ambição de levar o simulador 3D de helicóptero da Atari Games ao SNES padrão, embora a baixa taxa de quadros e o visual simplificado o deixassem atrás do arcade original.",
+  "sources": "Libretro DB · Wikipedia (Steel Talons)",
+  "story_en": "Originally a landmark 1991 Atari Games arcade simulator powered by high-speed flat-shaded polygons, Steel Talons put players inside the cockpit of a futuristic combat helicopter. The 1993 SNES port—engineered by Panoramic and published by Left Field Productions—recreates all nineteen ground-attack and air-defense missions without relying on any cartridge enhancement chips. Players manage altitude, pitch, rockets, and cannon fire while navigating canyons and radar bases.",
+  "story_pt": "Originalmente um marco dos arcades da Atari Games de 1991 movido a polígonos em alta velocidade, Steel Talons colocava o jogador na cabine de um helicóptero futurista de combate. O port de SNES de 1993 — desenvolvido pela Panoramic e publicado pela Left Field Productions — recria as dezenove missões de ataque e defesa sem usar nenhum chip extra no cartucho. É preciso controlar altitude, inclinação, foguetes e canhão enquanto desvia por cânions e bases de radar.",
+  "trivia_en": "The arcade original featured a realistic dual-stick and rudder-pedal cockpit setup that even simulated twin-engine startup procedures, a far cry from a standard SNES gamepad.",
+  "trivia_pt": "O fliperama original contava com cabine realista de dois manches e pedais que simulava até a partida de dois motores, bem distante de um controle comum de SNES.",
+  "x_to_y": [
+    {
+      "game": "Super Battletank: War in the Gulf",
+      "reason_en": "Delivers cockpit military vehicle combat tuned smoothly for the Super Nintendo.",
+      "reason_pt": "Entrega combate militar em primeira pessoa bem ajustado para o Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Desert Strike: Return to the Gulf",
+      "reason_en": "Swaps cockpit 3D for crisp isometric helicopter combat with deep tactical missions.",
+      "reason_pt": "Troca o 3D da cabine por combate isométrico de helicóptero nítido e missões táticas envolventes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Steel Talons",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

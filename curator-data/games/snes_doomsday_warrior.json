@@ -1,0 +1,36 @@
+{
+  "dev": "Laser Soft",
+  "genre": "Action",
+  "hook_en": "Customize superhuman warriors and brawl for Earth's survival in this early '90s Street Fighter II-era fighter.",
+  "hook_pt": "Personalize atributos de guerreiros mutantes e lute pela sobrevivência da Terra neste jogo de luta da era Street Fighter II.",
+  "id": "snes_doomsday_warrior",
+  "player_en": "Fighting-game historians get a kick out of its RPG-style stat upgrades between matches and quirky roster like pogo-hopping Grimrock.",
+  "player_pt": "Curiosos de jogos de luta se divertem com a evolução de atributos entre as lutas e o elenco excêntrico que inclui até o monstrengo Grimrock.",
+  "pub": "Renovation Products",
+  "reception_en": "Criticized in 1993 for sluggish animation and clunky special moves compared to Street Fighter II, though remembered for its eccentric charm.",
+  "reception_pt": "Criticado em 1993 pela animação travada e comandos duros perto de Street Fighter II, mas lembrado pelo charme bizarro e sistema de evolução.",
+  "sources": "Libretro DB · Wikipedia (Doomsday Warrior (video game))",
+  "story_en": "Developed by Telenet Japan subsidiary Laser Soft in 1992 (as Taiketsu!! Brass Numbers) and localized in North America by Renovation Products in 1993, Doomsday Warrior rode the early '90s one-on-one fighting boom. Seven experimental super-soldiers—the \"Brass Numbers\"—rebel against the evil Doom Squad to defend Earth across wild arenas. Between bouts, players spend earned points to upgrade strength, speed, stamina, and defense, adding a light RPG twist to standard brawling.",
+  "story_pt": "Desenvolvido pela Laser Soft, subsidiária da Telenet Japan, em 1992 (como Taiketsu!! Brass Numbers) e trazido à América do Norte pela Renovation em 1993, Doomsday Warrior surfou na onda de Street Fighter II. Sete supersoldados experimentais se rebelam contra o Doom Squad para defender a Terra em arenas exóticas. Entre um combate e outro, você distribui pontos para melhorar força, velocidade, vigor e defesa — um toque de RPG pouco comum no gênero.",
+  "trivia_en": "All seven playable fighters are named after subtle twists or ranks, and the game features one of the earliest SNES tournament modes with password-saved character stats.",
+  "trivia_pt": "O jogo permite salvar por password a evolução dos atributos do seu lutador, algo raríssimo nos jogos de luta um-contra-um da era 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Fighter's History",
+      "reason_en": "Another quirky early-'90s SNES 1-on-1 fighter chasing Street Fighter II's arcade crown.",
+      "reason_pt": "Outro jogo de luta excêntrico dos anos 90 no SNES buscando seu espaço na era Street Fighter II.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Power Moves",
+      "reason_en": "Early SNES fighter sharing the unusual mechanic of leveling up your brawler's stats between fights.",
+      "reason_pt": "Outro jogo de luta inicial do SNES que também aposta na evolução de atributos entre os combates.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Doomsday Warrior",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Mass Media",
+  "genre": "Compilation",
+  "hook_en": "Five golden-age arcade legends—from Pac-Man to Dig Dug—packed neatly into one pocket-sized cartridge.",
+  "hook_pt": "Cinco lendas da era de ouro dos fliperamas — de Pac-Man a Dig Dug — reunidas em um único cartucho de bolso.",
+  "id": "gba_namco_museum",
+  "player_en": "Retro collectors love it as a reliable, pick-up-and-play high-score chaser that holds up effortlessly on GBA hardware.",
+  "player_pt": "Colecionadores retrô adoram o cartucho pela praticidade de ligar, jogar e buscar recordes, funcionando com precisão no hardware do GBA.",
+  "pub": "Infogrames",
+  "reception_en": "Praised at launch as an essential portable arcade compilation, offering crisp conversions of timeless coin-op classics early in the GBA's lifespan.",
+  "reception_pt": "Elogiado no lançamento como uma coletânea portátil indispensável, trazendo conversões fiéis de clássicos atemporais logo no início da vida do GBA.",
+  "sources": "Libretro DB · Wikipedia (Namco Museum)",
+  "story_en": "Released alongside the Game Boy Advance launch window in 2001, Mass Media's Namco Museum brought five foundational arcade hits to Nintendo's new handheld. Featuring Pac-Man, Ms. Pac-Man, Galaga, Galaxian, and Dig Dug—plus Pole Position in select builds—it adapted classic vertical and horizontal coin-op action for on-the-go score chasing.",
+  "story_pt": "Lançado na janela de estreia do Game Boy Advance em 2001, o Namco Museum da Mass Media levou cinco pilares dos fliperamas para o portátil da Nintendo. Com Pac-Man, Ms. Pac-Man, Galaga, Galaxian e Dig Dug — além de Pole Position —, o pacote adaptou a ação clássica de pontuação para jogar em qualquer lugar.",
+  "trivia_en": "Unlike the 3D virtual museum hub of the 1995 PlayStation original, the GBA edition streamlined navigation straight into instant arcade selection.",
+  "trivia_pt": "Ao contrário do museu virtual em 3D do original de PlayStation de 1995, a edição de GBA simplificou os menus para ir direto ao fliperama.",
+  "x_to_y": [
+    {
+      "game": "Pac-Man Collection",
+      "reason_en": "Built by the same developer, Mass Media, focusing purely on four Pac-Man arcade titles.",
+      "reason_pt": "Feito pelo mesmo estúdio, a Mass Media, com foco total em quatro clássicos de Pac-Man.",
+      "type": "series"
+    },
+    {
+      "game": "Konami Collector's Series: Arcade Advanced",
+      "reason_en": "Another stellar GBA arcade compilation featuring Frogger, Time Pilot, and Rush'n Attack.",
+      "reason_pt": "Outra excelente coletânea de arcade no GBA com Frogger, Time Pilot e Rush'n Attack.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Namco Museum",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

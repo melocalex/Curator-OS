@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Strategy / RPG",
+  "hook_en": "An enigmatic GBA catalog title evoking medieval chivalry and tactical skirmishes from unverified ROM archives.",
+  "hook_pt": "Um título enigmático do catálogo de GBA que evoca cavalaria medieval e combates táticos em acervos não verificados.",
+  "id": "gba_royal_knights",
+  "player_en": "Curators encounter \"Royal Knights\" inside translated Asian ROM lists, though strategy fans typically gravitate toward verified GBA SRPG icons instead.",
+  "player_pt": "Curadores encontram \"Royal Knights\" em listas asiáticas traduzidas, enquanto fãs de tática costumam buscar diretamente os grandes clássicos verificados de SRPG no GBA.",
+  "pub": "Unknown",
+  "reception_en": "No critical reviews or commercial figures are recorded under this unverified translated catalog name.",
+  "reception_pt": "Não há análises críticas ou dados comerciais registrados sob este nome traduzido sem verificação oficial.",
+  "sources": "Catalog Metadata",
+  "story_en": "\"Royal Knights\" is preserved in retro Game Boy Advance databases as an unattributed, likely machine-translated title from a non-English ROM pack. Because no confirmed developer, publisher, or release year accompanies the entry, it remains a mysterious medieval-themed catalog artifact rather than a verified Western retail release.",
+  "story_pt": "\"Royal Knights\" permanece em bancos de dados de Game Boy Advance como um título sem atribuição oficial, provavelmente fruto de tradução automática em pacotes asiáticos de ROMs. Sem estúdio, publicadora ou ano confirmados, figura como uma curiosidade arquivística de temática medieval no catálogo.",
+  "trivia_en": "\"Royal Knights\" also refers to a famous faction in the Digimon universe as well as numerous Japanese fantasy RPGs, making literal catalog translations tricky to pinpoint without a ROM hash.",
+  "trivia_pt": "\"Royal Knights\" também nomeia uma famosa facção de Digimon e vários RPGs japoneses de fantasia, tornando traduções literais difíceis de rastrear sem o código exato da ROM.",
+  "x_to_y": [
+    {
+      "game": "Tactics Ogre: The Knight of Lodis",
+      "reason_en": "A verified GBA tactical masterpiece steeped in knightly orders and political intrigue.",
+      "reason_pt": "Uma obra-prima tática verificada do GBA repleta de ordens de cavaleiros e intrigas políticas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Fire Emblem: The Sacred Stones",
+      "reason_en": "Combines royal drama, mounted knights, and crisp turn-based combat on GBA.",
+      "reason_pt": "Une drama real, cavaleiros montados e combate por turnos afiado no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Royal Knights",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

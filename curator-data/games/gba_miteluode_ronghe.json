@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Platform",
+  "hook_en": "Experience Samus Aran's tense battle against the X parasites under its Chinese pinyin catalog listing for Metroid Fusion.",
+  "hook_pt": "Encare a tensa batalha de Samus Aran contra os parasitas X sob o registro em pinyin chinês de Metroid Fusion.",
+  "id": "gba_miteluode_ronghe",
+  "player_en": "Players recognize \"Miteluode Ronghe\" immediately as the romanized Chinese title for Metroid Fusion, celebrated for crisp combat and atmospheric dread.",
+  "player_pt": "Jogadores reconhecem \"Miteluode Ronghe\" imediatamente como a romanização chinesa de Metroid Fusion, celebrado pelo combate preciso e clima de suspense.",
+  "pub": "Nintendo",
+  "reception_en": "Identical in content to Metroid Fusion, widely hailed as one of the finest action-platformers on the Game Boy Advance.",
+  "reception_pt": "Idêntico em conteúdo a Metroid Fusion, amplamente celebrado como um dos melhores jogos de ação e plataforma do Game Boy Advance.",
+  "sources": "Libretro DB · Catalog Title Mapping (Metroid Fusion — Chinese Pinyin)",
+  "story_en": "\"Miteluode Ronghe\" is the Mandarin pinyin romanization of 密特罗德 融合—the official Chinese name for Nintendo R&D1's 2002 classic Metroid Fusion. Retaining all of the atmospheric tension aboard the B.S.L. research station, the game pairs Samus Aran's agile Fusion Suit platforming with terrifying encounters against the SA-X. Entries like this appear in multi-region preservation databases documenting Chinese-localized GBA releases.",
+  "story_pt": "\"Miteluode Ronghe\" é a romanização em pinyin de 密特罗德 融合 — o nome oficial em chinês do clássico de 2002 Metroid Fusion, da Nintendo R&D1. Preservando toda a tensão atmosférica a bordo da estação espacial B.S.L., o jogo combina a plataforma ágil da Fusion Suit de Samus Aran com encontros aterrorizantes diante da SA-X. Registros assim surgem em acervos multirregionais que documentam versões localizadas para o público chinês.",
+  "trivia_en": "Nintendo distributed official Chinese localizations for select GBA hits in mainland China through iQue, helping popularize \"Miteluode\" as Metroid's Chinese name.",
+  "trivia_pt": "A Nintendo lançou localizações oficiais em chinês de sucessos do GBA na China continental via iQue, consolidando \"Miteluode\" como o nome chinês de Metroid.",
+  "x_to_y": [
+    {
+      "game": "Metroid Fusion",
+      "reason_en": "The standard Western release of the same 2002 GBA masterpiece.",
+      "reason_pt": "O lançamento ocidental padrão exatamente da mesma obra-prima de 2002 do GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Metroid: Zero Mission",
+      "reason_en": "The 2004 companion GBA title that also received official Chinese localization under the iQue banner.",
+      "reason_pt": "O título parceiro de 2004 no GBA que também ganhou localização oficial chinesa pelo selo iQue.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Miteluode Ronghe",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

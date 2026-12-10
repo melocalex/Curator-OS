@@ -1,0 +1,42 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Action",
+  "hook_en": "The Japanese Super Famicom release of Mortal Kombat brings digitized arcade brawling—and censored sweat—to Japan.",
+  "hook_pt": "A edição japonesa de Super Famicom leva os lutadores digitalizados — e o polêmico suor censurado — para o mercado nipônico.",
+  "id": "snes_mortal_kombat_shinken_kourin_densetsu",
+  "player_en": "Regional collectors seek out its distinctive Japanese box art and subtitle, noting that gameplay remains aligned with the censored 1993 SNES port.",
+  "player_pt": "Colecionadores buscam sua arte de caixa japonesa e o subtítulo próprio, sabendo que a jogabilidade segue a mesma base censurada do SNES de 1993.",
+  "pub": "Acclaim Japan",
+  "reception_en": "In Japan, Mortal Kombat drew curiosity for its Western digitized style, though homegrown anime-styled fighters like Street Fighter II remained far more dominant.",
+  "reception_pt": "No Japão, Mortal Kombat despertou curiosidade pelo estilo ocidental digitalizado, embora lutadores locais como Street Fighter II continuassem muito mais populares.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Acclaim Japan in late 1993 under the subtitle Shinken Kourin Densetsu (\"Legend of the Mortal Fist's Descent\"), this edition brought Sculptured Software's SNES port to Super Famicom players. Scorpion, Sub-Zero, Raiden, and Liu Kang battle across Shang Tsung's tournament under the same SNES content rules.",
+  "story_pt": "Publicado pela Acclaim Japan no fim de 1993 com o subtítulo Shinken Kourin Densetsu, este lançamento levou a versão de SNES da Sculptured Software ao público do Super Famicom. Scorpion, Sub-Zero, Raiden e Liu Kang disputam o torneio de Shang Tsung sob as mesmas regras da edição ocidental.",
+  "trivia_en": "While Western players nicknamed the SNES port for its gray 'sweat' effects, the Japanese market didn't widely adopt the franchise until later 3D entries.",
+  "trivia_pt": "Enquanto no Ocidente a versão de SNES ficou marcada pela troca do sangue por suor cinza, a franquia só ganhou atenção maior no Japão em gerações posteriores.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat",
+      "reason_en": "The North American and European release of the same 16-bit Sculptured Software port.",
+      "reason_pt": "A edição norte-americana e europeia exatamente do mesmo port de 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Mortal Kombat II - Kyuukyoku Shinken",
+      "reason_en": "The Japanese Super Famicom sequel with uncensored finishers and expanded roster.",
+      "reason_pt": "A sequência japonesa no Super Famicom com finalizações sem censura e elenco maior.",
+      "type": "series"
+    },
+    {
+      "game": "Fatal Fury Special",
+      "reason_en": "Showcases Japan's golden-era 2D sprite fighting approach on Super Famicom.",
+      "reason_pt": "Mostra a escola japonesa clássica de jogos de luta 2D no Super Famicom.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mortal Kombat - Shinken Kourin Densetsu",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Action / Platform",
+  "hook_en": "Slash through cyber-infused ninjas and grapple ceilings as Ryu Hayabusa in Natsume's razor-sharp 1991 Game Boy action classic.",
+  "hook_pt": "Corte ninjas cibernéticos e pendure-se em tetos com Ryu Hayabusa neste clássico afiado de ação da Natsume de 1991 no Game Boy.",
+  "id": "gb_shadow_warriors",
+  "player_en": "Retro action fans praise its slick ceiling-hanging mechanics, moody soundtrack, and accessible pacing compared to the unforgiving NES Ninja Gaiden trilogy.",
+  "player_pt": "Fãs de ação retrô elogiam a mecânica ágil de se pendurar no teto, a trilha envolvente e a dificuldade mais justa em comparação à implacável trilogia Ninja Gaiden do NES.",
+  "pub": "Tecmo",
+  "reception_en": "Well received at release for delivering fast, responsive ninja platforming and crisp sprite art on the original Game Boy, with music by Hiroyuki Iwatsuki widely praised.",
+  "reception_pt": "Muito bem recebido no lançamento por entregar ação ninja rápida e responsiva com ótimos sprites no Game Boy original, destacando-se também a trilha de Hiroyuki Iwatsuki.",
+  "sources": "Libretro DB · Game Boy release records (Ninja Gaiden Shadow / Shadow Warriors)",
+  "story_en": "Released in Europe as Shadow Warriors (and in North America as Ninja Gaiden Shadow) in 1991, this prequel to the NES Ninja Gaiden trilogy was developed by Natsume for Tecmo. Set three years before the original NES game, Ryu Hayabusa infiltrates a fortified New York overrun by Emperor Garuda's dark cult. With tight katana slashes, a grappling hook to latch onto overhead beams, and fiery ninjutsu, it delivers brisk, arcade-tight portable stages.",
+  "story_pt": "Lançado na Europa como Shadow Warriors (e na América do Norte como Ninja Gaiden Shadow) em 1991, este prelúdio da trilogia Ninja Gaiden do NES foi desenvolvido pela Natsume para a Tecmo. Ambientado três anos antes do jogo original de NES, coloca Ryu Hayabusa infiltrando-se em uma Nova York dominada pelo culto do Imperador Garuda. Com golpes rápidos de katana, um gancho para agarrar vigas no alto e ninjutsu de fogo, entrega fases portáteis curtas e intensas.",
+  "trivia_en": "Natsume originally began developing the game as a portable adaptation of its NES hit Shadow of the Ninja (Kage) before Tecmo stepped in to retool it into a Ninja Gaiden entry.",
+  "trivia_pt": "A Natsume começou a desenvolver o jogo originalmente como uma versão portátil de seu sucesso de NES Shadow of the Ninja (Kage), antes de a Tecmo adaptá-lo para a série Ninja Gaiden.",
+  "x_to_y": [
+    {
+      "game": "Ninja Gaiden (NES)",
+      "reason_en": "Continue Ryu Hayabusa's story in the iconic 1988 NES action-platformer famous for its cinematic cutscenes.",
+      "reason_pt": "Continue a história de Ryu Hayabusa no icônico clássico de 1988 do NES famoso pelas cenas cinematográficas.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania II: Belmont's Revenge",
+      "reason_en": "Another 1991 Game Boy action-platforming masterpiece packed with memorable bosses and unforgettable chiptunes.",
+      "reason_pt": "Outra obra-prima de ação e plataforma de 1991 no Game Boy, cheia de chefes marcantes e trilha chiptune inesquecível.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Shadow Warriors",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

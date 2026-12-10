@@ -1,0 +1,37 @@
+{
+  "dev": "UnknownShadow200 & Contributors",
+  "genre": "Homebrew / Port",
+  "hook_en": "Build, dig, and share classic block worlds on almost any device with a featherweight open-source Minecraft Classic engine.",
+  "hook_pt": "Construa, escave e compartilhe mundos de blocos em quase qualquer aparelho com um motor leve e aberto de Minecraft Classic.",
+  "id": "ports_classicube",
+  "player_en": "Retro sandbox builders love how smoothly ClassiCube runs even on low-power handhelds, consoles, and vintage PCs while supporting custom multiplayer servers.",
+  "player_pt": "Construtores retrô adoram como o ClassiCube roda suave até em portáteis modestos, consoles antigos e PCs legados, mantendo servidores multiplayer ativos.",
+  "pub": "ClassiCube Team (Open Source)",
+  "reception_en": "Celebrated in homebrew and preservation circles for keeping 2009-era Minecraft Classic alive with pure C speed and remarkable cross-platform portability.",
+  "reception_pt": "Celebrado nos círculos homebrew e de preservação por manter vivo o Minecraft Classic de 2009 com velocidade em C puro e portabilidade impressionante.",
+  "release_date": "2013",
+  "sources": "ClassiCube open-source repository; Retro handheld port catalogs",
+  "story_en": "Launched in 2013 by developer UnknownShadow200, ClassiCube is a from-scratch, open-source C reimplementation of Minecraft Classic (version 0.30). Stripped of heavy Java overhead, it preserves nostalgic creative block-building, custom texture packs, and community multiplayer servers—and has been ported everywhere from retro Linux handhelds to Dreamcast, PSP, and N64-era hardware.",
+  "story_pt": "Lançado em 2013 pelo desenvolvedor UnknownShadow200, o ClassiCube é uma reimplementação aberta em linguagem C do Minecraft Classic (versão 0.30). Livre do peso do Java, ele preserva a construção criativa nostálgica, pacotes de textura e servidores comunitários — sendo portado de portáteis Linux retrô até Dreamcast, PSP e consoles clássicos.",
+  "trivia_en": "ClassiCube runs natively on systems with just a few megabytes of RAM, including classic PlayStation, Sega Saturn/Dreamcast, and Windows 95 machines!",
+  "trivia_pt": "O ClassiCube roda nativamente em sistemas com poucos megabytes de RAM, incluindo máquinas com Windows 95 e consoles clássicos como PSP e Dreamcast!",
+  "x_to_y": [
+    {
+      "game": "Chocolate Doom",
+      "reason_en": "Another faithful open-source C engine recreation bringing a PC milestone cleanly to retro handhelds.",
+      "reason_pt": "Outra recriação fiel de motor em C de código aberto levando um marco do PC com perfeição aos portáteis retrô.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SuperTux",
+      "reason_en": "Beloved community-maintained open-source classic built to run cleanly across lightweight Linux and handheld systems.",
+      "reason_pt": "Querido clássico de código aberto mantido pela comunidade para rodar com leveza em sistemas Linux e portáteis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2013",
+  "title": "ClassiCube",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

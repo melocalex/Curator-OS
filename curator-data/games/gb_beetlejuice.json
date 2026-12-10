@@ -1,0 +1,37 @@
+{
+  "dev": "Rare",
+  "genre": "Platform",
+  "hook_en": "Terrify monstrous houseguests with ghostly transformations in Rare's 1992 cartoon Beetlejuice game.",
+  "hook_pt": "Assuste hóspedes monstruosos com transformações fantasmagóricas no jogo de 1992 da Rare baseado no desenho.",
+  "id": "gb_beetlejuice",
+  "player_en": "Appreciated by fans of Rare's early handheld catalog as a much tighter, more playable game than the NES Beetlejuice.",
+  "player_pt": "Apreciado por fãs da fase inicial da Rare nos portáteis por ser bem mais jogável e caprichado que o Beetlejuice de NES.",
+  "pub": "LJN",
+  "reception_en": "Noted as a solid 1992 licensed platformer with playful animations and better controls than its notoriously frustrating console counterpart.",
+  "reception_pt": "Visto como um jogo licenciado sólido de 1992 com animações divertidas e controles bem melhores que sua contraparte frustrante de console.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (List of Beetlejuice video games)",
+  "story_en": "Developed by Rare and published by LJN in 1992, the Game Boy Beetlejuice adapts the animated television spin-off rather than the 1988 live-action film directly. Teaming up with Lydia Deetz, Beetlejuice explores haunted rooms and Neitherworld stages, morphing into outrageous forms to scare away freeloading ghosts and ghouls.",
+  "story_pt": "Desenvolvido pela Rare e publicado pela LJN em 1992, o Beetlejuice de Game Boy adapta a série animada de TV em vez de seguir apenas o filme de 1988. Ao lado de Lydia Deetz, Beetlejuice explora cômodos assombrados e o Mundo dos Mortos, assumindo formas bizarras para espantar fantasmas e criaturas invasoras.",
+  "trivia_en": "Although Rare developed both the 1991 NES and 1992 Game Boy Beetlejuice games for LJN, the two titles play completely differently.",
+  "trivia_pt": "Embora a Rare tenha desenvolvido tanto a versão de NES (1991) quanto a de Game Boy (1992) para a LJN, os dois jogos são totalmente diferentes entre si.",
+  "x_to_y": [
+    {
+      "game": "The Addams Family (GB)",
+      "reason_en": "Another spooky early-90s film/TV platformer on original Game Boy.",
+      "reason_pt": "Outro jogo de plataforma macabro e divertido dos anos 90 no Game Boy original.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ghostbusters II (GB)",
+      "reason_en": "A quirky monochrome Game Boy ghost-hunting action title from the same era.",
+      "reason_pt": "Outro título curioso de caça-fantasmas no Game Boy monocromático da mesma época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Beetlejuice",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

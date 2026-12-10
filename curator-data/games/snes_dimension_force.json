@@ -1,0 +1,36 @@
+{
+  "dev": "Asmik",
+  "genre": "Action",
+  "hook_en": "Shift flight altitudes on the fly in the original Japanese Super Famicom edition of Asmik's Apache shooter D-Force.",
+  "hook_pt": "Alterne a altitude de voo em pleno combate na edição japonesa original de D-Force para Super Famicom.",
+  "id": "snes_dimension_force",
+  "player_en": "Import shmup players prefer this original Japanese version for preserving the bizarre sci-fi monster and dinosaur-era aesthetic.",
+  "player_pt": "Colecionadores de shmups preferem esta edição japonesa original por preservar a estética curiosa de ficção científica e criaturas pré-históricas.",
+  "pub": "Asmik",
+  "reception_en": "Remembered in Japan as an experimental early Super Famicom shooter whose two-layer altitude gimmick outshone its straightforward level pacing.",
+  "reception_pt": "Lembrado no Japão como um shooter experimental do início do Super Famicom, mais notável pela mecânica das duas altitudes do que pelo ritmo das fases.",
+  "sources": "Libretro DB · Historical archives",
+  "story_en": "Released in Japan by Asmik in late 1991, Dimension-Force is the original Super Famicom edition of the game localized in the West as D-Force. Pilots fly an attack helicopter across shifting space-time battlegrounds populated by futuristic turrets, giant bugs, and prehistoric creatures. Using the SNES hardware's dual background layers, players toggle altitude to dodge incoming fire and line up air-to-ground strikes.",
+  "story_pt": "Lançado no Japão pela Asmik no fim de 1991, Dimension-Force é a versão original de Super Famicom do jogo que chegou ao Ocidente como D-Force. Os pilotos comandam um helicóptero de ataque por cenários ligados a distorções temporais, enfrentando torres futuristas, insetos gigantes e criaturas pré-históricas. Aproveitando as camadas gráficas do console, você troca de altitude para escapar de tiros e atacar alvos no solo.",
+  "trivia_en": "Whereas Western D-Force swapped in a modern Middle East conflict storyline, Dimension-Force embraced wild sci-fi bosses including biomechanical dinosaurs.",
+  "trivia_pt": "Enquanto D-Force adotou uma trama militar contemporânea no Ocidente, Dimension-Force apostou em chefes de ficção científica incluindo dinossauros biomecânicos.",
+  "x_to_y": [
+    {
+      "game": "D-Force",
+      "reason_en": "The North American localization featuring a rewritten military storyline.",
+      "reason_pt": "A localização norte-americana com enredo militar reescrito.",
+      "type": "series"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "Konami's jaw-dropping Super Famicom vertical/horizontal shmup showcasing early-16-bit graphical tricks.",
+      "reason_pt": "O espetáculo visual da Konami no SNES alternando fases verticais e horizontais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Dimension-Force",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

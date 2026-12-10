@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure, unstandardized Game Boy Advance catalog listing marked simply under the single-word title \"aggressor.\"",
+  "hook_pt": "Um registro obscuro e não padronizado no catálogo do Game Boy Advance listado apenas pelo título \"aggressor\".",
+  "id": "gba_aggressor",
+  "player_en": "Preservationists typically flag lone single-word entries like this as needing ROM checksum verification against known GBA releases or homebrew demos.",
+  "player_pt": "Preservacionistas costumam sinalizar registros de uma só palavra como este para conferência de checksum contra lançamentos conhecidos ou demos caseiras.",
+  "pub": "Unknown",
+  "reception_en": "No critical reviews or commercial reception data exist for this unverified catalog entry.",
+  "reception_pt": "Não há análises críticas ou dados de recepção comercial para este registro de catálogo não verificado.",
+  "sources": "Catalog entry (unverified naming)",
+  "story_en": "Appearing in the database solely under the lowercase title \"aggressor\" without developer, publisher, or year metadata, this entry cannot be matched conclusively to a verified commercial Game Boy Advance release. Unstandardized single-word listings in retro archives often stem from abbreviated Asian ROM labels, homebrew prototypes, or mis-indexed compilation files. It is documented here transparently with its metadata marked unknown.",
+  "story_pt": "Presente na base de dados apenas com o título em minúsculas \"aggressor\", sem desenvolvedora, publicadora ou ano, este registro não pode ser associado com segurança a um lançamento comercial confirmado do Game Boy Advance. Entradas isoladas desse tipo em acervos retrô costumam derivar de nomes abreviados, protótipos homebrew ou coletâneas indexadas de forma incompleta. Por isso, o item é documentado com transparência e metadados em aberto.",
+  "trivia_en": "Many early GBA preservation lists absorbed short internal ROM header names or community nickname tags before standard No-Intro naming conventions took hold.",
+  "trivia_pt": "Muitas listas antigas de preservação do GBA absorveram nomes curtos de cabeçalho ou apelidos de colecionadores antes da padronização moderna de catálogos.",
+  "x_to_y": [
+    {
+      "game": "Advance Guardian Heroes (GBA)",
+      "reason_en": "High-intensity GBA brawler if you are looking for aggressive arcade combat.",
+      "reason_pt": "Pancadaria intensa no GBA para quem busca ação arcade agressiva.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Iridion II (GBA)",
+      "reason_en": "Fast-paced GBA shooter delivering intense visual punch on handheld hardware.",
+      "reason_pt": "Jogo de tiro frenético no GBA com ótimo impacto visual no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "aggressor",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Adventure",
+  "hook_en": "Leap through vibrant Capcom fairy-tale kingdoms with sword, magic, and co-op charm as twin princes.",
+  "hook_pt": "Salte por reinos encantados da Capcom com espada, magia e modo cooperativo na pele de dois príncipes gêmeos.",
+  "id": "sega_chiki_chiki_boys",
+  "player_en": "Platform fans cherish its cheerful arcade color palette, catchy tunes, and approachable two-player co-op—making it a cozy comfort classic on Genesis.",
+  "player_pt": "Fãs de plataforma adoram as cores vibrantes de fliperama, as músicas alegres e o cooperativo acessível, tratando-o como um clássico leve e acolhedor no Mega Drive.",
+  "pub": "Sega",
+  "reception_en": "Critics praised Sega's 1992 Mega Drive port for faithfully capturing Capcom's 1990 arcade charm, though the removal of two-player simultaneous play in Western Genesis versions drew disappointment.",
+  "reception_pt": "Críticos elogiaram o porte de Mega Drive em 1992 por capturar o charme do fliperama de 1990 da Capcom, embora a retirada do cooperativo simultâneo no Ocidente tenha decepcionado alguns jogadores.",
+  "sources": "Libretro DB · Wikipedia (Mega Twins)",
+  "story_en": "Originally developed and released by Capcom for arcades in 1990 as Mega Twins (Chiki Chiki Boys in Japan and Europe), this fairy-tale action-platformer arrived on the Mega Drive via Sega in 1992–1993. Players guide twin princes seeking the Dragon Blue Eyes to restore the ruined kingdom of Alurea, slashing goblins with swords while gathering coins for shop upgrades and magic bombs. One prince focuses on blade reach while the other favors stronger magic.",
+  "story_pt": "Criado pela Capcom para os fliperamas em 1990 como Mega Twins (Chiki Chiki Boys no Japão e Europa), este título de ação e aventura chegou ao Mega Drive pela Sega entre 1992 e 1993. Os príncipes gêmeos partem em busca da relíquia Dragon Blue Eyes para restaurar o reino de Alurea, enfrentando duendes com espadas e coletando moedas para comprar melhorias e magias. Um irmão privilegia o alcance da espada, enquanto o outro se destaca nos feitiços.",
+  "trivia_en": "While the 1990 arcade original starred two-player co-op, the Mega Drive conversion trimmed the adventure down to single-player only.",
+  "trivia_pt": "Enquanto o fliperama original de 1990 permitia jogar em dupla cooperativa, a conversão para Mega Drive foi adaptada exclusivamente para um jogador.",
+  "x_to_y": [
+    {
+      "game": "Wonder Boy in Monster World",
+      "reason_en": "Shares bright fairy-tale Sega platforming, sword combat, and lighthearted shop upgrades.",
+      "reason_pt": "Compartilha a plataforma colorida de contos de fada, combate de espada e lojinhas de melhorias no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ghouls 'n Ghosts",
+      "reason_en": "Another Sega-published Capcom arcade platform conversion bursting with crisp sprite craft.",
+      "reason_pt": "Outra conversão de fliperama da Capcom publicada pela Sega no Mega Drive com sprites caprichados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Chiki Chiki Boys",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

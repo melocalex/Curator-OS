@@ -1,0 +1,36 @@
+{
+  "dev": "Aspect",
+  "genre": "Action",
+  "hook_en": "Take the crown as King Mickey and fling magic soap bubbles in this lush 8-bit Illusion finale, brought to Master System exclusively in Brazil!",
+  "hook_pt": "Assuma a coroa como Rei Mickey e dispare bolhas mágicas no capítulo final da trilogia Illusion, lançado no Master System só no Brasil!",
+  "id": "SMS_legend_of_illusion_starring_mickey_mouse",
+  "player_en": "Collectors and Brazilian Sega fans treasure it as a late-1998 historical gem—boasting gorgeous 8-bit sprites and breezy puzzle-platforming.",
+  "player_pt": "Colecionadores e fãs brasileiros tratam o título de 1998 como uma relíquia histórica, com belos sprites e plataforma criativa.",
+  "pub": "Tec Toy",
+  "reception_en": "Praised for expressive animation and clever bubble-based platforming, closing Sega's 8-bit Mickey trilogy on a warm fairy-tale note.",
+  "reception_pt": "Elogiado pelas animações expressivas e mecânicas criativas com bolhas de sabão, fechando a trilogia 8-bits do Mickey em grande estilo.",
+  "sources": "Libretro DB · Wikipedia (Legend of Illusion Starring Mickey Mouse)",
+  "story_en": "Developed by Aspect for the Game Gear in 1995, Legend of Illusion Starring Mickey Mouse was famously ported to the Master System exclusively in Brazil by Tec Toy in late 1998. Thrust onto the throne when King Pete flees a looming darkness, Mickey sets off with Goofy and Donald's help, tossing rocks and soap bubbles to defeat giant bosses.",
+  "story_pt": "Desenvolvido pela Aspect para Game Gear em 1995, Legend of Illusion Starring Mickey Mouse ganhou uma conversão para Master System lançada exclusivamente no Brasil pela Tec Toy no fim de 1998. Coroado rei às pressas quando João Bafo de Onça foge das trevas, Mickey parte usando pedras e bolhas mágicas para salvar o reino.",
+  "trivia_en": "Released at the end of 1998, this Tec Toy conversion is one of the very last official licensed Master System cartridges ever produced!",
+  "trivia_pt": "Lançado no final de 1998 pela Tec Toy, este cartucho é um dos últimos jogos oficiais licenciados já produzidos para o Master System no mundo!",
+  "x_to_y": [
+    {
+      "game": "Land of Illusion Starring Mickey Mouse (SMS)",
+      "reason_en": "The acclaimed middle chapter of Sega's 8-bit Mickey trilogy with deep backtracking secrets.",
+      "reason_pt": "O aclamado capítulo central da trilogia 8-bits do Mickey, repleto de segredos e exploração.",
+      "type": "series"
+    },
+    {
+      "game": "Deep Duck Trouble Starring Donald Duck (SMS)",
+      "reason_en": "Crafted by the same Aspect team with equally lively 8-bit Disney animation.",
+      "reason_pt": "Desenvolvido pela mesma equipe da Aspect com o mesmo esmero nas animações Disney em 8-bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Legend of Illusion Starring Mickey Mouse",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

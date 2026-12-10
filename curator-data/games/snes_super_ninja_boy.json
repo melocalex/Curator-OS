@@ -1,0 +1,36 @@
+{
+  "dev": "Culture Brain",
+  "genre": "Action RPG",
+  "hook_en": "Punch through side-scrolling brawls, leap across platform hazards, and tackle menu-driven boss fights in Culture Brain's quirky ninja RPG.",
+  "hook_pt": "Encare lutas em progressão lateral, trechos de plataforma e chefes por menus neste RPG ninja cheio de personalidade da Culture Brain.",
+  "id": "snes_super_ninja_boy",
+  "player_en": "Retro RPG enthusiasts appreciate its eccentric mix of beat-'em-up encounters, classic overworld towns, and rare two-player co-op campaign.",
+  "player_pt": "Fãs de RPGs retrô valorizam a mistura incomum de pancadaria lateral, exploração de cidades e campanha cooperativa para dois jogadores.",
+  "pub": "Culture Brain",
+  "reception_en": "Remembered fondly as an offbeat early SNES hybrid, praised for its co-op twist on RPG progression while noted for clunky platforming and frequent random battles.",
+  "reception_pt": "Lembrado com carinho como um híbrido curioso do início do SNES, elogiado pelo modo cooperativo, embora marcado por saltos duros e encontros aleatórios frequentes.",
+  "sources": "Libretro DB · Wikipedia (Super Ninja Boy)",
+  "story_en": "Released in Japan in 1991 as Super Chinese World and localized in 1993 as Super Ninja Boy, Culture Brain's entry continued its NES Little Ninja Brothers formula on 16-bit hardware. Players roam an RPG overworld, chat with townsfolk, and drop into side-scrolling martial-arts skirmishes for random encounters, while major bosses switch to turn-based command menus. A second player can jump straight into battles and quests.",
+  "story_pt": "Lançado no Japão em 1991 como Super Chinese World e trazido ao Ocidente em 1993 como Super Ninja Boy, o título deu sequência no SNES à fórmula de Little Ninja Brothers. Os heróis exploram mapas de RPG e cidades, mas as batalhas aleatórias viram pancadaria lateral de artes marciais — enquanto chefes importantes alternam para combates clássicos por turnos. Um segundo jogador pode entrar para cooperar na aventura.",
+  "trivia_en": "In Japan, it was the first 16-bit entry in the long-running Super Chinese series, which spanned multiple sequels on the Super Famicom.",
+  "trivia_pt": "No Japão, inaugurou a fase 16 bits da longa série Super Chinese, que ganhou várias continuações exclusivas no Super Famicom.",
+  "x_to_y": [
+    {
+      "game": "Little Ninja Brothers",
+      "reason_en": "Its NES predecessor establishing the exact blend of overworld RPG towns and brawler combat.",
+      "reason_pt": "Seu antecessor de NES que criou a mistura de exploração de RPG com combates de pancadaria.",
+      "type": "series"
+    },
+    {
+      "game": "Secret of Mana",
+      "reason_en": "Another early-90s SNES action-RPG built to be shared in local multiplayer.",
+      "reason_pt": "Outro RPG de ação dos anos 90 no SNES pensado para ser jogado em modo cooperativo local.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Ninja Boy",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

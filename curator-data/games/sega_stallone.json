@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "A mysterious, unverified Mega Drive catalog listing with no documented publisher or official retail history.",
+  "hook_pt": "Um título misterioso e sem confirmação nos catálogos de Mega Drive, sem publicadora ou lançamento oficial documentado.",
+  "id": "sega_stallone",
+  "player_en": "ROM archivists occasionally spot the name in legacy Mega Drive lists, though little verified gameplay documentation circulates online.",
+  "player_pt": "Arquivistas de ROMs ocasionalmente esbarram nesse nome em listas antigas do Mega Drive, mas há pouquíssima documentação confirmada sobre o jogo.",
+  "pub": "Unknown",
+  "reception_en": "No verified contemporary reviews or critical scores exist for this undocumented entry.",
+  "reception_pt": "Não existem análises de época ou notas verificadas para este registro sem documentação.",
+  "sources": "Retro catalog metadata",
+  "story_en": "Listed under the title Stallone in certain retro Sega archives, this entry lacks confirmed developer, publisher, and release year metadata. Unlike licensed 16-bit movie tie-ins such as Demolition Man or Cliffhanger, Stallone does not correspond to a verified official Sega Genesis retail release. It likely originates from an unlicensed cartridge, prototype rename, or multicart dump.",
+  "story_pt": "Listado como Stallone em certos arquivos retrô da Sega, este registro não possui dados confirmados de desenvolvedora, publicadora ou ano de lançamento. Ao contrário de adaptações licenciadas de filmes como Demolition Man ou Cliffhanger, Stallone não corresponde a um lançamento oficial verificado no Mega Drive. É provável que venha de um cartucho pirata, renomeação de protótipo ou coletânea não oficial.",
+  "trivia_en": "Several 1990s bootleg and multicart menus renamed existing action ROMs after Hollywood action stars to catch shoppers' attention.",
+  "trivia_pt": "Vários menus de cartuchos piratas dos anos 90 rebatizavam jogos de ação existentes com nomes de astros de Hollywood para chamar atenção nas prateleiras.",
+  "x_to_y": [
+    {
+      "game": "Demolition Man",
+      "reason_en": "An official 16-bit action game starring Sylvester Stallone on the Sega Genesis.",
+      "reason_pt": "Um jogo de ação oficial em 16 bits estrelado por Sylvester Stallone no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cliffhanger",
+      "reason_en": "Another licensed Sega Genesis action title based on a 1993 Stallone blockbuster.",
+      "reason_pt": "Outro título de ação licenciado do Mega Drive baseado em um sucesso de Stallone de 1993.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Stallone",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

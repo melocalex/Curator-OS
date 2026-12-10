@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "Rotate and stack falling tetrominoes to clear horizontal lines in the timeless Soviet puzzle phenomenon.",
+  "hook_pt": "Gire e encaixe tetraminós em queda para limpar linhas horizontais no fenômeno atemporal nascido na União Soviética.",
+  "id": "gba_tetris",
+  "player_en": "Retro players consider Tetris's pure, endless line-clearing loop the gold standard of portable pickup-and-play design.",
+  "player_pt": "Jogadores retrô consideram o ciclo puro e infinito de limpar linhas de Tetris o padrão ouro dos portáteis.",
+  "pub": "Unknown",
+  "reception_en": "Universally celebrated as one of the most influential video games ever created, defining handheld gaming for generations.",
+  "reception_pt": "Celebrado universalmente como um dos jogos mais influentes de todos os tempos, tendo definido o mercado de portáteis por gerações.",
+  "release_date": "",
+  "sources": "Wikipedia (Tetris) · Wikipedia PT · GBA Catalog Listing",
+  "story_en": "Created in 1984 by Soviet software engineer Alexey Pajitnov on the Electronika 60 computer, Tetris tasks players with arranging falling four-block tetrominoes to complete and clear horizontal rows. On the Game Boy Advance, standalone \"Tetris\" listings typically represent homebrew ports, Classic NES Series-style editions, or regional adaptations of Pajitnov's foundational puzzle design.",
+  "story_pt": "Criado em 1984 pelo engenheiro de software soviético Alexey Pajitnov no computador Electronika 60, Tetris desafia o jogador a encaixar peças de quatro blocos em queda para formar e eliminar linhas horizontais. No Game Boy Advance, listagens simples como \"Tetris\" costumam representar conversões homebrew, relançamentos clássicos ou adaptações regionais da fórmula original de Pajitnov.",
+  "trivia_en": "Pajitnov named Tetris by combining the Greek numerical prefix \"tetra-\" (four) with his favorite sport, tennis.",
+  "trivia_pt": "Pajitnov batizou Tetris combinando o prefixo grego \"tetra-\" (quatro) com seu esporte favorito, o tênis.",
+  "x_to_y": [
+    {
+      "game": "Tetris Worlds",
+      "reason_en": "The official licensed 2001 GBA release adding six themed rule variations alongside classic Tetris.",
+      "reason_pt": "O lançamento oficial licenciado de 2001 no GBA com seis variações de regras além do modo clássico.",
+      "type": "series"
+    },
+    {
+      "game": "Dr. Mario & Puzzle League",
+      "reason_en": "Another iconic falling-block puzzle pairing tailored for the Game Boy Advance.",
+      "reason_pt": "Outra dupla icônica de quebra-cabeça com peças em queda sob medida para o Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Tetris",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

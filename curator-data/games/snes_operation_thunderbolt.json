@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Action",
+  "hook_en": "Grab your Super Scope or SNES Mouse and blast through a high-stakes hostage rescue in Taito's arcade shooter sequel.",
+  "hook_pt": "Pegue a Super Scope ou o SNES Mouse e abra caminho em um resgate tenso de reféns na sequência do clássico shooter da Taito.",
+  "id": "snes_operation_thunderbolt",
+  "player_en": "Retro light-gun fans praise the SNES port's flexible support for both the Super Scope, Mouse, and standard controller.",
+  "player_pt": "Fãs de pistola óptica elogiam a versão de SNES pelo suporte flexível à Super Scope, ao Mouse e ao controle padrão.",
+  "pub": "Taito",
+  "reception_en": "Appreciated as a faithful home conversion of the 1988 arcade cabinet that captures its brisk forward-scrolling shootouts.",
+  "reception_pt": "Apreciado como uma conversão fiel do gabinete arcade de 1988, preservando seus tiroteios intensos de avanço frontal.",
+  "sources": "Libretro DB · Wikipedia (Operation Thunderbolt (video game))",
+  "story_en": "Adapted in 1994 from Taito's 1988 arcade sequel to Operation Wolf, Operation Thunderbolt puts players behind the sights of special agents Roy Adams and Hardy Jones. When terrorists hijack a commercial airliner and scatter hostages across enemy territory, you blast through side-scrolling stages and pseudo-3D rail corridors in jeeps and helicopters. Conserving scarce grenades and rocket ammo while avoiding innocent captives keeps every firefight tense.",
+  "story_pt": "Adaptado em 1994 da sequência arcade de 1988 de Operation Wolf, Operation Thunderbolt coloca o jogador na mira dos agentes especiais Roy Adams e Hardy Jones. Quando terroristas sequestram um avião e espalham reféns pelo território inimigo, você avança por fases laterais e corredores em pseudo-3D a bordo de jipes e helicópteros. Economizar granadas e foguetes sem acertar reféns mantém a tensão no limite.",
+  "trivia_en": "Unlike many light-gun ports locked to one peripheral, the SNES version supports the Super Scope, the SNES Mouse, and standard D-pad aiming.",
+  "trivia_pt": "Diferente de vários ports presos a um único acessório, a versão de SNES aceita a Super Scope, o SNES Mouse e a mira pelo direcional padrão.",
+  "x_to_y": [
+    {
+      "game": "Operation Wolf",
+      "reason_en": "The 1987 arcade original that pioneered military light-gun shooting for Taito.",
+      "reason_pt": "O original de arcade de 1987 que inaugurou o gênero de tiro militar com pistola na Taito.",
+      "type": "series"
+    },
+    {
+      "game": "Lethal Enforcers",
+      "reason_en": "Konami's 16-bit light-gun shootout bringing digitized arcade action into living rooms.",
+      "reason_pt": "O tiroteio com pistola óptica da Konami nos 16 bits com visual digitalizado de arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Operation Thunderbolt",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

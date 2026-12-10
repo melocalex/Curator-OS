@@ -1,0 +1,42 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Strategy",
+  "hook_en": "Guide dozens of oblivious, green-haired critters past deadly traps using clever jobs in this legendary brain-teaser.",
+  "hook_pt": "Guie dezenas de criaturinhas distraídas de cabelo verde por armadilhas mortais usando profissões estratégicas neste quebra-cabeça lendário.",
+  "id": "snes_lemmings",
+  "player_en": "Puzzle lovers praise the SNES port's 120+ levels, catchy classical remixes, and SNES Mouse support, though D-pad cursor control takes getting used to.",
+  "player_pt": "Fãs de estratégia elogiam as mais de 120 fases, os arranjos clássicos da trilha e o suporte ao Mouse do SNES, embora guiar o cursor no controle comum exija prática.",
+  "pub": "Psygnosis",
+  "reception_en": "Originally an Amiga phenomenon by DMA Design, the SNES conversion earned strong praise for faithfully preserving all levels and adding exclusive stages.",
+  "reception_pt": "Fenômeno original do Amiga pela DMA Design, a conversão para SNES foi muito bem recebida por preservar fielmente o desafio e incluir fases inéditas.",
+  "sources": "Libretro DB · Wikipedia (Lemmings (video game))",
+  "story_en": "Created by DMA Design and published by Psygnosis on Amiga in 1991 before Sunsoft brought it to the SNES in 1992, Lemmings turned crowd management into an addictive puzzle phenomenon. Players assign roles—Climbers, Diggers, Builders, Bombers—to a steady stream of marching lemmings so enough reach the exit safely. The SNES version includes 125 stages, including five exclusive Sunsoft levels, and supports the SNES Mouse.",
+  "story_pt": "Criado pela DMA Design no Amiga em 1991 e convertido pela Sunsoft para o SNES em 1992, Lemmings transformou o controle de multidões em um fenômeno viciante de estratégia. O jogador distribui funções — como escaladores, escavadores, construtores e bombas — a uma fila contínua de lemmings até levá-los à saída. A edição de Super Nintendo traz 125 fases, incluindo cinco níveis exclusivos da Sunsoft, e suporte ao Mouse do console.",
+  "trivia_en": "The game began as a tiny 16x16 walking sprite experiment created by Mike Dailly in Deluxe Paint while testing animations for another project.",
+  "trivia_pt": "O jogo nasceu de um pequeno teste de animação de 16x16 pixels criado por Mike Dailly no software Deluxe Paint durante experimentos para outro projeto.",
+  "x_to_y": [
+    {
+      "game": "Lemmings 2 - The Tribes",
+      "reason_en": "Expands the formula dramatically with 12 distinct tribes and dozens of new skills.",
+      "reason_pt": "Expande bastante a fórmula com 12 tribos diferentes e dezenas de novas habilidades.",
+      "type": "series"
+    },
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Blends character-switching teamwork puzzles with colorful 16-bit platforming.",
+      "reason_pt": "Combina quebra-cabeças de trabalho em equipe com fases coloridas de plataforma em 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Krusty's Super Fun House",
+      "reason_en": "A quirky Simpsons-themed puzzle-platformer built around herding rats into traps.",
+      "reason_pt": "Um quebra-cabeça curioso dos Simpsons focado em direcionar ratos por caminhos cheios de armadilhas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Lemmings",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

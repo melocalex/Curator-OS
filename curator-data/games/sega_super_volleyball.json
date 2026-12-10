@@ -1,0 +1,36 @@
+{
+  "dev": "Microforum",
+  "genre": "Sports",
+  "hook_en": "Time your blocks, set up blistering spikes, and rally national squads in Video System's crisp 16-bit arcade volleyball port.",
+  "hook_pt": "Acertar o bloqueio e cravar cortadas certeiras decide cada ponto nesta ágil conversão arcade de vôlei em 16 bits.",
+  "id": "sega_super_volleyball",
+  "player_en": "Retro sports fans appreciate its clean side-view readability, fast rallies, and satisfying two-player couch rivalries.",
+  "player_pt": "Fãs de esportes retrô elogiam a leitura limpa da quadra lateral, os ralis rápidos e as disputas empolgantes entre dois jogadores.",
+  "pub": "Video System",
+  "reception_en": "Well regarded as an approachable, fast-paced arcade sports port, praised for keeping indoor 6-on-6 volleyball intuitive on a three-button pad.",
+  "reception_pt": "Bem visto como uma conversão esportiva acessível e veloz, elogiado por tornar o vôlei de quadra 6 contra 6 intuitivo no controle de três botões.",
+  "sources": "Libretro DB",
+  "story_en": "Adapted from Video System's 1989 arcade hit and released for the Sega Genesis in 1991, Super Volleyball delivers tight indoor court action from a classic side-view angle. Players choose from international squads with distinct attack, defense, and speed ratings, chaining passes, sets, and timed spikes. Simple controls hide sharp tactical depth around block timing and quick-attack fakes.",
+  "story_pt": "Adaptado do sucesso de fliperama de 1989 da Video System e lançado para o Mega Drive em 1991, Super Volleyball entrega partidas rápidas de vôlei de quadra em visão lateral clássica. Você escolhe seleções internacionais com atributos próprios de ataque, defesa e velocidade, encadeando recepções, levantamentos e cortadas no tempo certo. Os controles simples escondem boa profundidade tática nos bloqueios e bolas rápidas.",
+  "trivia_en": "In Japan, Video System's arcade volleyball series went on to inspire the TurboGrafx-16 port and follow-up titles like Power Spikes.",
+  "trivia_pt": "No Japão, o sucesso do vôlei arcade da Video System gerou também a conversão para PC Engine e a continuação Power Spikes.",
+  "x_to_y": [
+    {
+      "game": "Kings of the Beach",
+      "reason_en": "Brings tactical passing and spiking outdoors to two-on-two sand courts on the Genesis.",
+      "reason_pt": "Leva passes e cortadas táticas para as areias do vôlei de praia em duplas no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Windjammers",
+      "reason_en": "Captures a similar arcade-court intensity built around reading angles and lightning-fast reflexes.",
+      "reason_pt": "Captura uma intensidade parecida de quadra arcade focada em leitura de ângulos e reflexos rápidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Super volleyball",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Visual Concepts",
+  "genre": "Fighting",
+  "hook_en": "Clash blades in brutal, parry-heavy dark-fantasy duels from veteran Street Fighter II and Mortal Kombat designers.",
+  "hook_pt": "Choque lâminas em duelos brutais de fantasia sombria cheios de aparas e contra-ataques dos veteranos de Street Fighter II e Mortal Kombat.",
+  "id": "snes_weaponlord",
+  "player_en": "Hardcore fighting-game historians hail WeaponLord as a visionary cult classic that pioneered modern parry and weapon-clash mechanics on 16-bit consoles.",
+  "player_pt": "Historiadores de jogos de luta celebram WeaponLord como um clássico cult visionário que antecipou mecânicas modernas de apara e choque de armas nos 16 bits.",
+  "pub": "Namco",
+  "reception_en": "Critics admired its dark barbarian aesthetic, massive sprites, and gruesome Death Combos, though its steep input complexity intimidated casual players.",
+  "reception_pt": "A crítica admirou a estética bárbara sombria, os sprites imensos e os Death Combos sangrentos, ainda que a alta complexidade dos comandos assustasse iniciantes.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (WeaponLord)",
+  "story_en": "Led by Street Fighter II Championship Edition co-designer James Goddard and Mortal Kombat programmer Dave Winsted at Visual Concepts—and published by Namco in 1995—WeaponLord takes 16-bit weapon fighting to savage extremes. Seven towering warriors—including Korr, Zarak, and Jen-Tai—clash in dark-fantasy arenas using a groundbreaking Thrust/Parry deflection system, weapon-locking trades, and mid-match dismemberment finishers. Both SNES and Genesis cartridges also shipped with support for the XBAND dial-up modem for early online duels.",
+  "story_pt": "Liderado por James Goddard (codesigner de Street Fighter II CE) e Dave Winsted na Visual Concepts — e publicado pela Namco em 1995 —, WeaponLord leva os combates armados em 16 bits ao extremo. Sete guerreiros imponentes, como Korr, Zarak e Jen-Tai, duelam em arenas sombrias com um sistema pioneiro de defesa ativa (Thrust/Parry), bloqueio de lâminas e finalizações sangrentas em pleno combo. Os cartuchos de SNES e Mega Drive também traziam suporte ao modem XBAND para duelos online pioneiros.",
+  "trivia_en": "WeaponLord's deep parry and timing-based counter system directly influenced later 3D Namco weapon fighters like Soul Blade and Soulcalibur.",
+  "trivia_pt": "O profundo sistema de aparas e contra-ataques por tempo exato de WeaponLord influenciou diretamente os futuros jogos de luta com armas da Namco, como Soul Blade e Soulcalibur.",
+  "x_to_y": [
+    {
+      "game": "Samurai Shodown",
+      "reason_en": "SNK's tense, high-damage weapon fighter ported to SNES with razor-sharp footsies.",
+      "reason_pt": "O tenso duelo de espadas da SNK no SNES baseado em dano alto e precisão.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Killer Instinct",
+      "reason_en": "Another aggressive 1995 SNES fighter loaded with long combo chains and dramatic finishers.",
+      "reason_pt": "Outro jogo de luta agressivo de 1995 no SNES repleto de combos longos e finalizações.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ultimate Mortal Kombat 3",
+      "reason_en": "Gritty 16-bit arcade bloodshed sharing WeaponLord's love of brutal fatalities.",
+      "reason_pt": "Combate sangrento dos 16 bits que compartilha o gosto por finalizações extremas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "WeaponLord",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

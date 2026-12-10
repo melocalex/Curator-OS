@@ -1,0 +1,36 @@
+{
+  "dev": "Jaleco",
+  "genre": "Shooter",
+  "hook_en": "Infiltrate a dimensional-rift research lab as cyber-agent Logan in this slick, high-tech top-down SNES shooter.",
+  "hook_pt": "Infiltre-se em um laboratório tomado por fendas dimensionais como o agente cibernético Logan neste afiado shooter visto de cima no SNES.",
+  "id": "snes_operation_logic_bomb_the_ultimate_search_d",
+  "player_en": "Praised as an overlooked SNES action gem with moody sci-fi visuals, punchy weapons, and clever remote-drone scouting.",
+  "player_pt": "Elogiado como uma joia esquecida de ação no SNES, com visual sci-fi sombrio, armas impactantes e drones de reconhecimento criativos.",
+  "pub": "Jaleco",
+  "reception_en": "Warmly received for atmospheric presentation and varied arsenal, though some noted its relatively short campaign length.",
+  "reception_pt": "Bem recebido pela atmosfera envolvente e arsenal variado, embora alguns apontassem a duração relativamente curta da campanha.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Jaleco in 1993 (and known in Japan as Ikari no Yousai), Operation Logic Bomb serves as a 16-bit follow-up to the Game Boy action title Fortified Zone. Cybernetically enhanced operative Logan enters a sealed subterranean facility overrun by alien bio-weapons after an experimental teleportation accident. Players unlock scatter lasers, flamethrowers, shield barriers, and spy drones that peek around deadly automated turrets.",
+  "story_pt": "Desenvolvido e publicado pela Jaleco em 1993 (e lançado no Japão como Ikari no Yousai), Operation Logic Bomb funciona como sucessor em 16 bits do jogo de Game Boy Fortified Zone. O agente cibernético Logan invade um complexo subterrâneo isolado após um acidente de teletransporte liberar criaturas biológicas. O jogador desbloqueia lasers dispersivos, lança-chamas, escudos e drones espiões para reconhecer salas antes de enfrentar torres mortais.",
+  "trivia_en": "Although the Game Boy predecessor Fortified Zone starred two playable soldiers in co-op-style switching, Operation Logic Bomb turns Logan into a solo mission specialist.",
+  "trivia_pt": "Embora o antecessor Fortified Zone no Game Boy permitisse alternar entre dois soldados, Operation Logic Bomb transforma Logan no único protagonista da missão.",
+  "x_to_y": [
+    {
+      "game": "True Lies",
+      "reason_en": "Another slick top-down 16-bit shooter with multi-directional aiming and tight indoor firefights.",
+      "reason_pt": "Outro shooter visto de cima em 16 bits com mira multidirecional e tiroteios internos intensos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Smash T.V.",
+      "reason_en": "Pushes overhead twin-stick-style SNES shooting into non-stop arena chaos.",
+      "reason_pt": "Leva o tiroteio visto de cima no SNES ao caos ininterrupto de arena.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Operation Logic Bomb - The Ultimate Search & Destroy",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

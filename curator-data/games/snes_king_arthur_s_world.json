@@ -1,0 +1,43 @@
+{
+  "dev": "Argonaut Software",
+  "genre": "Strategy",
+  "hook_en": "Command tiny squads of knights, archers, and wizards across perilous 2D side-view battlefields in Argonaut's Lemmings-inspired gem!",
+  "hook_pt": "Comande esquadrões de cavaleiros, arqueiros e magos por campos de batalha laterais nesta joia tática inspirada em Lemmings!",
+  "id": "snes_king_arthur_s_world",
+  "player_en": "Strategy fans adore its clever unit management, optional Super NES Mouse support, and brisk puzzle-tactics pacing, calling it a true hidden gem.",
+  "player_pt": "Fãs de estratégia adoram a gestão criativa de tropas, o suporte ao Super NES Mouse e o ritmo envolvente de tática e quebra-cabeça, considerando-o uma verdadeira joia escondida.",
+  "pub": "Jaleco",
+  "reception_en": "Critics praised King Arthur's World as an ingenious medieval spin on real-time squad puzzles, highlighting its charming visuals, distinct troop roles, and crisp mouse controls.",
+  "reception_pt": "A crítica elogiou King Arthur's World como uma releitura medieval engenhosa dos puzzles táticos em tempo real, destacando o visual charmoso, funções distintas das tropas e suporte preciso ao mouse.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (King Arthur's World)",
+  "story_en": "Developed by British studio Argonaut Software (famous for Star Fox's Super FX work) and published by Jaleco, King Arthur's World blends real-time tactics with Lemmings-style pathfinding. Players issue direct orders to knights, archers, engineers, and wizards as they march across trap-filled castles to rescue allies and overthrow Goblin strongholds.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Argonaut Software (famoso pelo chip Super FX de Star Fox) e publicado pela Jaleco, King Arthur's World mistura tática em tempo real com lógica no estilo Lemmings. O jogador dá ordens a cavaleiros, arqueiros, engenheiros e magos para atravessar castelos cheios de armadilhas e derrotar exércitos de goblins.",
+  "trivia_en": "You can play the entire campaign with either a standard SNES pad or the Super NES Mouse, making troop selection feel remarkably ahead of its time.",
+  "trivia_pt": "É possível jogar toda a campanha usando o Super NES Mouse, deixando a seleção de tropas surpreendentemente prática para a época.",
+  "x_to_y": [
+    {
+      "game": "Lemmings",
+      "reason_en": "The foundational real-time pathfinding puzzler that inspired King Arthur's World's troop movement.",
+      "reason_pt": "O quebra-cabeça em tempo real que inspirou a movimentação em fila de King Arthur's World.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Krusty's Super Fun House",
+      "reason_en": "Another clever 16-bit puzzle-action hybrid built around guiding small characters past hazards.",
+      "reason_pt": "Outro híbrido criativo de ação e puzzle nos 16 bits focado em guiar personagens por armadilhas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cannon Fodder",
+      "reason_en": "Delivers gritty 16-bit real-time squad tactics with distinct soldier hazards and British humor.",
+      "reason_pt": "Entrega tática em tempo real com esquadrões nos 16 bits e humor britânico ácido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "King Arthur's World",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

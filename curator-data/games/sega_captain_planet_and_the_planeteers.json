@@ -1,0 +1,36 @@
+{
+  "dev": "Novalogic",
+  "genre": "Action",
+  "hook_en": "Pilot the Planeteers' Eco-Jet against toxic polluters before unleashing Captain Planet himself.",
+  "hook_pt": "Pilote o jato ecológico dos Planeteiros contra poluidores antes de invocar o próprio Capitão Planeta.",
+  "id": "sega_captain_planet_and_the_planeteers",
+  "player_en": "Cartoon fans enjoy hearing the theme spirit and switching elemental powers, though most warn that its twitchy flying controls and steep difficulty test your patience.",
+  "player_pt": "Fãs do desenho gostam de alternar os poderes dos anéis, mas avisam que os controles nervosos de voo e a dificuldade alta testam a paciência.",
+  "pub": "Novalogic",
+  "reception_en": "Unlike the very different NES and Amiga editions, the 1993 Mega Drive version received lukewarm reviews for repetitive jet-shooting and punishing collision.",
+  "reception_pt": "Diferente das edições de NES e Amiga, a versão de Mega Drive lançada em 1993 recebeu críticas mornas pelos tiroteios aéreos repetitivos e colisões punitivas.",
+  "sources": "Libretro DB · Wikipedia (Captain Planet and the Planeteers (video game))",
+  "story_en": "Based on Ted Turner's hit 1990s environmentalist cartoon, Captain Planet and the Planeteers saw dramatically different designs across consoles and computers. In Novalogic's 1993 Mega Drive version, players fly the Eco-Jet through side-scrolling polluted wastelands and factories, toggling the five elemental rings to rescue wildlife and battle eco-villains like Hoggish Greedily and Verminous Skumm. Building up ring power eventually summons Captain Planet himself for final boss showdowns.",
+  "story_pt": "Baseado no famoso desenho ambientalista dos anos 1990, Captain Planet and the Planeteers ganhou jogos totalmente distintos dependendo da plataforma. Na edição de Mega Drive produzida pela Novalogic em 1993, o jogador pilota o Eco-Jato em fases horizontais tomadas por poluição, alternando os cinco anéis elementais para salvar animais e enfrentar vilões como Porco Ganancioso e Escória. Ao reunir energia suficiente, o próprio Capitão Planeta assume a luta contra o chefe.",
+  "trivia_en": "Interestingly, the game released on Genesis in Europe and Australia via Novalogic/Sega while a planned North American retail cartridge never materialized.",
+  "trivia_pt": "Curiosamente, a versão de Mega Drive saiu oficialmente na Europa e Austrália pela Novalogic/Sega, enquanto o lançamento físico nos Estados Unidos acabou cancelado.",
+  "x_to_y": [
+    {
+      "game": "TaleSpin",
+      "reason_en": "Shares the 90s animated-series aerial shooting and side-scrolling flight adventure format on Genesis.",
+      "reason_pt": "Compartilha a fórmula de tiro aéreo inspirada em desenhos animados dos anos 90 no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bio-Hazard Battle",
+      "reason_en": "Offers far tighter horizontal shooting and bio-toxic stage aesthetics on the same console.",
+      "reason_pt": "Oferece tiroteio horizontal muito mais refinado com cenários tóxicos e biológicos no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Captain Planet and the Planeteers",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Giant tokusatsu action enters the catalog via a translated Ultraman-inspired GBA listing.",
+  "hook_pt": "Ação gigante de tokusatsu entra no catálogo por meio de um registro traduzido ligado a Ultraman.",
+  "id": "gba_heroes_altman",
+  "player_en": "Tokusatsu fans recognize \"Altman\" instantly as a classic machine translation of Ultraman from Asian ROM lists.",
+  "player_pt": "Fãs de tokusatsu reconhecem \"Altman\" na hora como uma tradução automática clássica de Ultraman em listas asiáticas.",
+  "pub": "Unknown",
+  "reception_en": "No formal Western reviews are recorded under this translated listing name.",
+  "reception_pt": "Não há análises ocidentais registradas sob esse nome traduzido de catálogo.",
+  "sources": "GBA Catalog Listing",
+  "story_en": "In Chinese-language retro catalogs, Ultraman is transliterated as \"Aoteman,\" which automated translators routinely render as \"Altman.\" This listing points to an Asian hero/Ultraman-themed Game Boy Advance action entry whose exact original release subtitle is unverified in Western databases.",
+  "story_pt": "Em catálogos retrô em chinês, Ultraman é transliterado como \"Aoteman\", o que tradutores automáticos costumam converter para \"Altman\". Este registro aponta para um jogo de ação temático de heróis/Ultraman no Game Boy Advance cujo subtítulo original exato não está confirmado em bancos ocidentais.",
+  "trivia_en": "The \"Altman\" translation quirk appears across dozens of retro handheld menus whenever Japanese tokusatsu games are auto-translated from Chinese.",
+  "trivia_pt": "A curiosa tradução \"Altman\" aparece em vários menus de portáteis retrô sempre que jogos japoneses de tokusatsu passam por tradução automática do chinês.",
+  "x_to_y": [
+    {
+      "game": "Ultraman (SNES)",
+      "reason_en": "Classic 16-bit side-scrolling kaiju battles starring the iconic Giant of Light.",
+      "reason_pt": "Batalhas clássicas de 16 bits contra monstros gigantes estreladas pelo icônico Gigante da Luz.",
+      "type": "series"
+    },
+    {
+      "game": "Astro Boy: Omega Factor",
+      "reason_en": "Top-tier GBA action starring an iconic Japanese hero with explosive arcade combat.",
+      "reason_pt": "Ação de primeira no GBA estrelada por um herói japonês icônico e combate arcade explosivo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Heroes Altman",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

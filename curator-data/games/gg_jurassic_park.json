@@ -1,0 +1,36 @@
+{
+  "dev": "SEGA",
+  "genre": "Adventure",
+  "hook_en": "Race a jeep across Isla Nublar and outwit prehistoric predators in Sega's unique 8-bit Jurassic Park.",
+  "hook_pt": "Dirija um jipe por Isla Nublar e sobreviva a predadores pré-históricos neste Jurassic Park 8-bit exclusivo da Sega.",
+  "id": "gg_jurassic_park",
+  "player_en": "Retro players often prefer this 8-bit original over several 16-bit ports, praising its clever overhead driving-map structure and atmospheric dino encounters.",
+  "player_pt": "Jogadores retrô costumam elogiar esta versão 8-bit diante de vários portes de 16-bit, destacando o mapa de direção em visão aérea e os encontros tensos com dinossauros.",
+  "pub": "SEGA",
+  "reception_en": "Earned positive reviews for delivering varied driving-and-shooting action tailored specifically to Sega's 8-bit systems, standing out as one of 1993's stronger movie tie-ins.",
+  "reception_pt": "Recebeu avaliações positivas por entregar ação variada entre direção e tiroteio pensada sob medida para os 8-bit da Sega, destacando-se entre os jogos de filmes de 1993.",
+  "sources": "Libretro DB",
+  "story_en": "Built specifically for the Game Gear and Master System by Sega in 1993, Jurassic Park is completely distinct from BlueSky Software's Mega Drive version. Players begin behind the wheel of a park jeep in top-down driving sequences—dodging boulders and charging Triceratops—before entering four dinosaur enclosures for side-scrolling shooting stages. Armed with stunners, heavy shells, and rockets, you must survive encounters with Velociraptors, Pteranodons, and the towering T-Rex to escape the island.",
+  "story_pt": "Criado especificamente para Game Gear e Master System pela Sega em 1993, Jurassic Park é totalmente diferente da edição de Mega Drive. O jogador começa ao volante de um jipe em trechos de visão superior — desviando de pedras e investidas de Tricerátopos — antes de entrar em quatro cercados para fases laterais de ação e tiro. Com armas atordoantes e lança-foguetes, é preciso sobreviver a Velociraptors, Pteranodontes e ao temido T-Rex para escapar da ilha.",
+  "trivia_en": "Unlike the Mega Drive game where you could play as a Raptor, Sega's 8-bit Jurassic Park features an interactive park map where you choose which dinosaur enclosure to tackle first.",
+  "trivia_pt": "Ao contrário do jogo de Mega Drive que permitia controlar um Velociraptor, o Jurassic Park 8-bit da Sega oferece um mapa interativo do parque para escolher a ordem das áreas.",
+  "x_to_y": [
+    {
+      "game": "Alien 3 (Game Gear)",
+      "reason_en": "Tense 1990s movie-licensed side-scrolling firepower against relentless creatures.",
+      "reason_pt": "Ação lateral tensa dos anos 90 inspirada em cinema contra criaturas implacáveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jurassic Park (Mega Drive)",
+      "reason_en": "BlueSky's 16-bit counterpart where you can even step into the claws of a Velociraptor.",
+      "reason_pt": "A contraparte em 16-bit da BlueSky, onde é possível até controlar um Velociraptor.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Jurassic Park",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

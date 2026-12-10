@@ -1,0 +1,36 @@
+{
+  "dev": "Funcom",
+  "genre": "Sports",
+  "hook_en": "Carve down snowy 3D slopes at blistering speed with Super FX-powered winter Olympic action.",
+  "hook_pt": "Desça montanhas nevadas em 3D veloz com eventos olímpicos de inverno turbinados pelo chip Super FX.",
+  "id": "snes_winter_gold",
+  "player_en": "Late-era SNES fans marvel at its 3D polygonal visuals, techno soundtrack, and smooth downhill sensation—making it a hidden gem for PAL collectors.",
+  "player_pt": "Fãs da fase final do SNES admiram os polígonos 3D, a trilha techno e a sensação de velocidade nas descidas — uma joia rara entre colecionadores PAL.",
+  "pub": "Nintendo",
+  "reception_en": "Praised in Europe for pushing SNES 3D graphics without sluggish framerates, standing out as one of the sharpest Super FX showcases.",
+  "reception_pt": "Elogiado na Europa por levar os gráficos 3D do SNES ao limite sem comprometer tanto a fluidez, destacando-se entre os títulos com chip Super FX.",
+  "sources": "Libretro DB · Wikipedia (Winter Gold)",
+  "story_en": "Developed by Norwegian studio Funcom and published by Nintendo exclusively in Europe in 1996, Winter Gold uses the Super FX2 chip to render six winter sports in full 3D. Players compete across downhill skiing, ski jumping, snowboarding, bobsleigh, luge, and aerials across four Olympic-style venues. Its timing-driven five-button system pairs fast polygonal action with an energetic electronic soundtrack composed by Jeroen Tel.",
+  "story_pt": "Desenvolvido pelo estúdio norueguês Funcom e publicado pela Nintendo exclusivamente na Europa em 1996, Winter Gold usa o chip Super FX2 para renderizar seis esportes de inverno em 3D. O jogador disputa esqui alpino, salto em esqui, snowboard, bobsled, luge e manobras aéreas em quatro arenas. Seu sistema de cinco botões baseado em ritmo combina ação poligonal ágil com uma trilha eletrônica energética composta por Jeroen Tel.",
+  "trivia_en": "Winter Gold was never released in North America or Japan, making it one of the few Nintendo-published Super FX cartridges exclusive to Europe.",
+  "trivia_pt": "Winter Gold nunca foi lançado na América do Norte nem no Japão, sendo um dos poucos cartuchos Super FX publicados pela Nintendo exclusivos da Europa.",
+  "x_to_y": [
+    {
+      "game": "Stunt Race FX",
+      "reason_en": "Another Nintendo-published Super FX showcase focused on fast 3D physics.",
+      "reason_pt": "Outro destaque com chip Super FX da Nintendo focado em velocidade 3D.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Winter Olympic Games - Lillehammer '94",
+      "reason_en": "Covers similar winter sports events on SNES with classic 2D/Mode 7 visuals.",
+      "reason_pt": "Traz modalidades de inverno parecidas no SNES com visual clássico em 2D e Mode 7.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Winter Gold",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

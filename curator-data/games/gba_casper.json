@@ -1,0 +1,36 @@
+{
+  "dev": "Planet Interactive",
+  "genre": "Platform / Adventure",
+  "hook_en": "Phase through Whipstaff Manor walls and outwit the Ghostly Trio as everyone's favorite friendly ghost!",
+  "hook_pt": "Atravesse paredes na Mansão Whipstaff e engane o Trio Fantasmagórico na pele do fantasma mais camarada!",
+  "id": "gba_casper",
+  "player_en": "Retro handheld players enjoy the spooky mansion atmosphere and clever use of ghostly invisibility and wall-phasing powers.",
+  "player_pt": "Jogadores portáteis curtem o clima assombrado da mansão e o uso criativo dos poderes de atravessar paredes e ficar invisível.",
+  "pub": "Microïds",
+  "reception_en": "A modest, atmospheric GBA licensed platformer appreciated by fans of the friendly ghost, though brief in length.",
+  "reception_pt": "Um plataforma licenciado modesto e atmosférico no GBA, apreciado pelos fãs do fantasminha, embora curto na duração.",
+  "sources": "Libretro DB · Wikipedia (Casper (video game))",
+  "story_en": "Developed by Planet Interactive and published by Microïds in 2002, Casper brings the friendly ghost to the Game Boy Advance in a spooky platform-adventure. Exploring halls, gardens, and secret rooms, Casper uses his supernatural abilities—floating, turning invisible, and passing through obstacles—to stop his mischievous uncles' latest schemes.",
+  "story_pt": "Desenvolvido pela Planet Interactive e publicado pela Microïds em 2002, Casper leva o fantasminha camarada ao GBA em uma aventura de plataforma assombrada. Explorando salões, jardins e salas secretas, Gasparzinho usa poderes como flutuar, ficar invisível e atravessar barreiras para deter as travessuras de seus tios.",
+  "trivia_en": "The 2002 GBA Casper is an original handheld adventure distinct from the earlier 1996 SNES and PS1 movie tie-in games.",
+  "trivia_pt": "O Casper de GBA de 2002 é uma aventura portátil própria, distinta das adaptações anteriores do filme lançadas em 1996 para SNES e PS1.",
+  "x_to_y": [
+    {
+      "game": "Scooby-Doo! Mystery Mayhem",
+      "reason_en": "Pairs lighthearted spooky exploration with familiar cartoon mystery vibes on GBA.",
+      "reason_pt": "Une exploração assombrada bem-humorada com o clima clássico de mistério dos desenhos no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Monster House (GBA)",
+      "reason_en": "Another eerie haunted-house handheld adventure built around exploration and puzzles.",
+      "reason_pt": "Outra aventura portátil em casa mal-assombrada focada em exploração e enigmas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Casper",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

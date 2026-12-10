@@ -1,0 +1,42 @@
+{
+  "dev": "NMS Software",
+  "genre": "Platform",
+  "hook_en": "Two 1980s sci-fi icons collide in a gritty, laser-blasting 8-bit battle against Skynet's Terminators.",
+  "hook_pt": "Dois ícones da ficção científica dos anos 80 colidem em um tiroteio 8-bit brutal contra os Exterminadores da Skynet.",
+  "id": "gg_robocop_versus_the_terminator",
+  "player_en": "Handheld action fans praise its heavy weapons, relentless pace, and faithful comic-book premise, ranking it well above standard movie-licensed platformers.",
+  "player_pt": "Fãs de ação portátil elogiam o arsenal pesado, o ritmo sem trégua e a fidelidade à premissa dos quadrinhos, colocando-o bem acima da média dos jogos licenciados.",
+  "pub": "Virgin",
+  "reception_en": "Positively received as a brisk, action-packed 8-bit run-and-gun shooter that retained plenty of explosive spectacle despite trailing the gory Mega Drive version.",
+  "reception_pt": "Recebido positivamente como um run-and-gun 8-bit explosivo e direto, mantendo bom espetáculo de ação mesmo sem toda a brutalidade gráfica da edição de Mega Drive.",
+  "sources": "Libretro DB · Wikipedia (RoboCop Versus The Terminator)",
+  "story_en": "Inspired by Frank Miller and Walter Simonson's 1992 comic-book miniseries, RoboCop Versus The Terminator arrived on the Game Gear in 1993 via NMS Software and Virgin. Discovering that his own cybernetic tech will one day birth Skynet, Alex Murphy blasts through street thugs, ED-209 mechs, and time-traveling T-800 endoskeletons in a bid to save humanity. Players gather Terminator plasma rifles, homing missiles, and flamethrowers across urban ruins and bleak future battlegrounds.",
+  "story_pt": "Inspirado na minissérie em quadrinhos de 1992 escrita por Frank Miller e ilustrada por Walter Simonson, RoboCop Versus The Terminator chegou ao Game Gear em 1993 pela NMS Software e Virgin. Ao descobrir que sua tecnologia cibernética dará origem à Skynet, Alex Murphy abre fogo contra gangues, robôs ED-209 e esqueletos metálicos T-800 para salvar a humanidade. O arsenal inclui rifles de plasma, mísseis teleguiados e lança-chamas por ruas caóticas e campos de batalha do futuro.",
+  "trivia_en": "Unlike the famous Mega Drive version developed by Virgin Games USA, the Game Gear and Master System versions were built separately in the UK by NMS Software with distinct level layouts.",
+  "trivia_pt": "Diferente da célebre versão de Mega Drive feita nos EUA, as edições de Game Gear e Master System foram criadas separadamente no Reino Unido pela NMS Software, com fases próprias.",
+  "x_to_y": [
+    {
+      "game": "Gunstar Heroes (Game Gear)",
+      "reason_en": "Relentless handheld run-and-gun combat with explosive weapon variety.",
+      "reason_pt": "Tiroteio portátil implacável com variedade explosiva de armas e chefes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "RoboCop 3 (Game Gear)",
+      "reason_en": "Continue Officer Murphy's 8-bit patrol across dystopian Detroit.",
+      "reason_pt": "Continue a patrulha de Alex Murphy em 8-bit pelas ruas distópicas de Detroit.",
+      "type": "series"
+    },
+    {
+      "game": "RoboCop Versus The Terminator (Mega Drive)",
+      "reason_en": "The notorious 16-bit counterpart famed for over-the-top pixel gore and thumping synth tracks.",
+      "reason_pt": "A edição de 16-bit famosa pela violência pixelada exagerada e trilha eletrônica marcante.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "RoboCop Versus The Terminator",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

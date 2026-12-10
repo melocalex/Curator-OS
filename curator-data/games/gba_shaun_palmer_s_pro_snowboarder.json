@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Sports",
+  "hook_en": "Carve powder, chain massive grabs, and chase high scores in Activision's Tony Hawk-inspired GBA snowboarder!",
+  "hook_pt": "Rasgue a neve, encadeie manobras aéreas e busque pontuações altas neste snowboard estilo Tony Hawk no GBA!",
+  "id": "gba_shaun_palmer_s_pro_snowboarder",
+  "player_en": "Extreme-sports fans enjoy its snappy isometric trick chaining modeled after Vicarious Visions' GBA Tony Hawk ports, featuring pros like Shaun Palmer and Shaun White.",
+  "player_pt": "Fãs de esportes radicais curtem os combos ágeis em câmera isométrica inspirados nos Tony Hawk de GBA, com atletas como Shaun Palmer e Shaun White.",
+  "pub": "Activision",
+  "reception_en": "Critics generally liked the GBA version's arcade trick flow and smooth isometric presentation, though some felt it lacked the staying power of Tony Hawk's Pro Skater 2.",
+  "reception_pt": "Críticos gostaram do fluxo arcade de manobras e da câmera isométrica fluida no GBA, embora alguns apontassem menor fôlego que Tony Hawk's Pro Skater 2.",
+  "sources": "Libretro DB · Wikipedia (Shaun Palmer's Pro Snowboarder)",
+  "story_en": "Published by Activision under its Activision O2 label in 2001, Shaun Palmer's Pro Snowboarder brought the Tony Hawk's Pro Skater trick-combo formula to snow-covered peaks—with Natsume crafting the Game Boy Advance edition. Players carve down alpine runs, nail 720 spins, grind rails, and hit point milestones across ten real-world pro riders including Shaun Palmer, Ross Powers, and a young Shaun White.",
+  "story_pt": "Publicado pela Activision sob o selo Activision O2 em 2001, Shaun Palmer's Pro Snowboarder levou a fórmula de combos de Tony Hawk's Pro Skater às montanhas nevadas — com a Natsume desenvolvendo a edição de Game Boy Advance. Os jogadores descem pistas alpinas executando giros, grinds e missões de pontuação com dez profissionais reais, incluindo Shaun Palmer, Ross Powers e o jovem Shaun White.",
+  "trivia_en": "Long before winning multiple Olympic snowboarding gold medals, a teenage Shaun White made one of his earliest video game appearances right here on the roster.",
+  "trivia_pt": "Muito antes de conquistar múltiplos ouros olímpicos no snowboard, um jovem Shaun White fez aqui uma de suas primeiras aparições nos videogames.",
+  "x_to_y": [
+    {
+      "game": "Tony Hawk's Pro Skater 2 (GBA)",
+      "reason_en": "The iconic isometric GBA extreme-sports blueprint that inspired Shaun Palmer's trick system.",
+      "reason_pt": "O clássico isométrico de esportes radicais no GBA que inspirou o sistema de manobras de Shaun Palmer.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SSX 3 (GBA)",
+      "reason_en": "Another fast-paced GBA snowboarding thrill packed with big-air grabs and downhill runs.",
+      "reason_pt": "Outra descida veloz de snowboard no GBA cheia de saltos gigantes e manobras aéreas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Shaun Palmer's Pro Snowboarder",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

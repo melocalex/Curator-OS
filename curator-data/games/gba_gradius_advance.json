@@ -1,0 +1,37 @@
+{
+  "dev": "Mobile 21",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot the Vic Viper through crisp horizontal bullet storms in Konami's celebrated GBA Gradius entry.",
+  "hook_pt": "Pilote a Vic Viper por chuvas precisas de projéteis no aclamado shoot 'em up da Konami para GBA.",
+  "id": "gba_gradius_advance",
+  "player_en": "Shmup fans praise its sharp difficulty balance, customizable weapon loadouts, and faithful arcade pacing that shines on handheld screens.",
+  "player_pt": "Fãs de jogos de navinha elogiam o equilíbrio afiado da dificuldade, os arsenais personalizáveis e o ritmo fiel de fliperama que brilha na tela portátil.",
+  "pub": "Konami",
+  "reception_en": "Released in Europe as Gradius Advance, it drew strong reviews for bringing smooth, authentic Konami shoot-'em-up action to the young GBA—aside from minor complaints about its modest length.",
+  "reception_pt": "Lançado na Europa como Gradius Advance, recebeu ótimas críticas por entregar ação autêntica e fluida de shoot 'em up da Konami logo cedo no GBA, com ressalvas apenas à duração modesta.",
+  "release_date": "2001-11",
+  "sources": "Libretro DB · Wikipedia (Gradius Galaxies)",
+  "story_en": "Developed by Mobile21—a joint venture between Konami and Nintendo—and published by Konami in November 2001, Gradius Advance launched in Europe alongside its North American twin Gradius Galaxies. Returning to classic side-scrolling Vic Viper combat, it lets players pick between four distinct weapon arrays and conquer eight varied stages. Its Japanese edition followed in January 2002 as Gradius Generation.",
+  "story_pt": "Desenvolvido pela Mobile21 — parceria entre Konami e Nintendo — e publicado pela Konami em novembro de 2001, Gradius Advance estreou na Europa em paralelo à edição americana Gradius Galaxies. Retornando ao combate lateral clássico com a nave Vic Viper, permite escolher entre quatro conjuntos de armas ao longo de oito fases variadas. No Japão, chegou em janeiro de 2002 como Gradius Generation.",
+  "trivia_en": "The game arrived in Europe and North America in November 2001—two full months before Japan received it as Gradius Generation.",
+  "trivia_pt": "O jogo chegou à Europa e à América do Norte em novembro de 2001 — dois meses inteiros antes do lançamento japonês como Gradius Generation.",
+  "x_to_y": [
+    {
+      "game": "gba_gradius_galaxies",
+      "reason_en": "The North American edition of the exact same Mobile21 shoot-'em-up.",
+      "reason_pt": "A edição norte-americana exatamente do mesmo shoot 'em up da Mobile21.",
+      "type": "series"
+    },
+    {
+      "game": "R-Type III: The Third Lightning (GBA)",
+      "reason_en": "For another iconic horizontal arcade shooter ported to the GBA.",
+      "reason_pt": "Por outro clássico imortal de navinha horizontal adaptado para o GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Gradius Advance",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

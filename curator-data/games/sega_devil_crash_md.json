@@ -1,0 +1,36 @@
+{
+  "dev": "Naxat Soft / Compile / Technosoft",
+  "genre": "Pinball",
+  "hook_en": "Keep the ball blazing through skulls, skeletons, and demonic bonus realms in the Mega Drive's pinball masterpiece.",
+  "hook_pt": "Mantenha a bola queimando entre crânios, esqueletos e reinos demoníacos na obra-prima de pinball do Mega Drive.",
+  "id": "sega_devil_crash_md",
+  "player_en": "Hailed by retro players as one of the greatest video pinball games ever made thanks to blistering speed and killer metal-inspired tunes.",
+  "player_pt": "Aclamado pelos jogadores retrô como um dos melhores pinballs digitais já feitos, graças à velocidade intensa e à trilha com pegada heavy metal.",
+  "pub": "Technosoft / Tengen",
+  "reception_en": "Earned rave reviews as Dragon's Fury in the West and Devil Crash MD in Japan for elevating digital pinball into pure arcade spectacle.",
+  "reception_pt": "Recebeu elogios entusiásticos como Dragon's Fury no Ocidente e Devil Crash MD no Japão por elevar o pinball digital a um espetáculo arcade.",
+  "sources": "Libretro DB · Sega Mega Drive release history",
+  "story_en": "Adapted in 1991 from Compile's PC Engine hit Devil's Crush, Devil Crash MD (localized as Dragon's Fury by Tengen) unleashes three stacked screens of occult pinball carnage. Players blast skeletal hordes, hatch demon eggs, and enter secret boss chambers while rocking to an unforgettable heavy-metal FM-synth soundtrack.",
+  "story_pt": "Adaptado em 1991 do sucesso Devil's Crush do PC Engine, Devil Crash MD (lançado no Ocidente como Dragon's Fury pela Tengen) entrega três telas verticais repletas de pinball ocultista. Os jogadores destroem hordas de esqueletos, chocam ovos demoníacos e entram em salas secretas de chefes ao som de uma trilha FM inesquecível.",
+  "trivia_en": "The Mega Drive port was reworked by Technosoft—famous for Thunder Force—adding sharper visuals, new music arrangements, and fierce 60fps ball action.",
+  "trivia_pt": "A conversão para Mega Drive ficou a cargo da Technosoft — famosa por Thunder Force —, trazendo visuais mais nítidos, novos arranjos musicais e ação fluida a 60 quadros por segundo.",
+  "x_to_y": [
+    {
+      "game": "Dragon's Revenge",
+      "reason_en": "Tengen's direct follow-up created specifically for the Sega Genesis.",
+      "reason_pt": "A sequência direta feita pela Tengen especialmente para o Mega Drive.",
+      "type": "series"
+    },
+    {
+      "game": "Crue Ball - Heavy Metal Pinball",
+      "reason_en": "Pairs demonic fantasy pinball action with rock-and-roll attitude on the same console.",
+      "reason_pt": "Une pinball de fantasia demoníaca com atitude rock no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Devil Crash MD",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

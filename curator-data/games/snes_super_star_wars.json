@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Action",
+  "hook_en": "Blast through Tatooine sands, speed in Mode 7 landspeeders, and lead the Death Star trench run in this fiery Star Wars classic.",
+  "hook_pt": "Cruze as areias de Tatooine, pilote em Mode 7 e lidere o ataque à Estrela da Morte neste clássico intenso de Star Wars.",
+  "id": "snes_super_star_wars",
+  "player_en": "Players still sweat over its unforgiving enemy spawns and tricky platform jumps, while relishing Luke's lightsaber and Han Solo's blaster.",
+  "player_pt": "Jogadores ainda suam frio com o surgimento incessante de inimigos e saltos difíceis, mas vibram com o sabre de luz de Luke e o blaster de Han Solo.",
+  "pub": "JVC",
+  "reception_en": "Celebrated on release as a thrilling SNES showcase of Mode 7 flying, digitized movie tunes, and tough-as-nails licensed action.",
+  "reception_pt": "Celebrado no lançamento como grande vitrine do SNES pelo voo em Mode 7, trilha fiel ao filme e ação licenciada de altíssima dificuldade.",
+  "sources": "Libretro DB · Wikipedia (Super Star Wars)",
+  "story_en": "Created by Sculptured Software and LucasArts for JVC Musical Industries in 1992, Super Star Wars retold the 1977 film with explosive 16-bit arcade energy. Players guide Luke Skywalker, Han Solo, and Chewbacca through Tatooine sandcrawlers, Mos Eisley cantinas, and Death Star corridors while jumping into Mode 7 landspeeder and X-Wing stages. Its fierce difficulty quickly became part of SNES legend.",
+  "story_pt": "Criado pela Sculptured Software e pela LucasArts para a JVC em 1992, Super Star Wars recontou o filme de 1977 com energia explosiva de fliperama em 16 bits. No controle de Luke Skywalker, Han Solo e Chewbacca, a jornada passa por desertos, cantinas e corredores da Estrela da Morte, alternando com trechos em Mode 7 de landspeeder e X-Wing. Sua dificuldade implacável entrou para a história do console.",
+  "trivia_en": "Despite its faithful film score, the game takes wild arcade liberties—putting Luke up against giant Jawa sandcrawler monsters and lava beasts.",
+  "trivia_pt": "Apesar da trilha sonora fiel ao cinema, o jogo toma liberdades de fliperama colocando Luke contra monstros gigantes de lava e chefes inéditos.",
+  "x_to_y": [
+    {
+      "game": "Super Star Wars - The Empire Strikes Back",
+      "reason_en": "Raises the stakes with Force powers, snowspeeder battles on Hoth, and even tougher stages.",
+      "reason_pt": "Eleva as apostas com poderes da Força, batalhas em Hoth e fases ainda mais desafiadoras.",
+      "type": "series"
+    },
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "Delivers comparable 16-bit run-and-gun intensity and relentless multi-phase boss fights.",
+      "reason_pt": "Entrega intensidade semelhante no tiro e corrida dos 16 bits, com chefes implacáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Star Wars",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

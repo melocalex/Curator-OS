@@ -1,0 +1,36 @@
+{
+  "dev": "Sega / Ancient / AM2",
+  "genre": "Compilation",
+  "hook_en": "Five Mega Drive titans—Columns, Golden Axe, Streets of Rage, Super Hang-On, and Shinobi—packed onto one legendary Brazilian Tec Toy cartridge.",
+  "hook_pt": "Cinco gigantes do Mega Drive — Columns, Golden Axe, Streets of Rage, Super Hang-On e Shinobi — reunidos em um lendário cartucho brasileiro da Tec Toy.",
+  "id": "sega_sega_top_five",
+  "player_en": "Brazilian retro gamers hold immense nostalgia for this bundle, which served as many players' first gateway into Sega's greatest 16-bit arcade hits.",
+  "player_pt": "Jogadores retrô brasileiros guardam imensa nostalgia por essa coletânea, que foi a porta de entrada de muita gente para os maiores sucessos do Mega Drive.",
+  "pub": "Tec Toy",
+  "reception_en": "Fondly remembered in Brazil as one of the highest-value compilations ever released for the Mega Drive, uniting five acclaimed Sega classics on one cart.",
+  "reception_pt": "Lembrada com enorme carinho no Brasil como uma das coletâneas de melhor custo-benefício da história do Mega Drive, reunindo cinco clássicos aclamados em um só cartucho.",
+  "sources": "Libretro DB · Tec Toy Catalog History",
+  "story_en": "Released exclusively in Brazil by Tec Toy in 1997, Sega Top Five (also sold in a console bundle) brought five of Sega's defining early Mega Drive hits together on one cartridge. Players could jump straight into Streets of Rage, Golden Axe, The Revenge of Shinobi, Super Hang-On, and Columns from a clean selection menu. It kept the Mega Drive thriving across South America well into the 32-bit era.",
+  "story_pt": "Lançado exclusivamente no Brasil pela Tec Toy em 1997, Sega Top Five (que também acompanhou edições do console no país) reuniu cinco dos maiores marcos iniciais do Mega Drive em um único cartucho. Por meio de um menu direto, era possível alternar entre Streets of Rage, Golden Axe, The Revenge of Shinobi, Super Hang-On e Columns. A coletânea ajudou a manter o Mega Drive em alta no Brasil em plena era dos 32 bits.",
+  "trivia_en": "Outside Brazil, European players got similar value via the 6-Pak and Mega Games compilations, making Sega Top Five a uniquely prized Tec Toy collector piece.",
+  "trivia_pt": "Enquanto o exterior recebeu coletâneas como Mega Games e 6-Pak, o Sega Top Five tornou-se uma peça exclusiva e muito disputada entre colecionadores da história da Tec Toy.",
+  "x_to_y": [
+    {
+      "game": "6-Pak",
+      "reason_en": "The North American multi-game Mega Drive cartridge sharing several of the same Sega classics.",
+      "reason_pt": "O cartucho coletânea norte-americano que também reúne vários dos mesmos clássicos da Sega.",
+      "type": "series"
+    },
+    {
+      "game": "Streets of Rage",
+      "reason_en": "One of the five legendary Sega masterpieces included on the cartridge.",
+      "reason_pt": "Uma das cinco obras-primas lendárias da Sega incluídas no cartucho.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Sega Top Five",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

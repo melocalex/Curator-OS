@@ -1,0 +1,36 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Platform",
+  "hook_en": "Shoot slingshots, ride skateboards, and outsmart Switchblade Sam in the European release of Dennis the Menace.",
+  "hook_pt": "Atire com estilingue, ande de skate e enfrente Sam Navalha na edição europeia de Dennis, o Pimentinha.",
+  "id": "snes_dennis",
+  "player_en": "European PAL gamers recall its tricky hitboxes and large, colorful stages packed with hidden coins and mischievous traps.",
+  "player_pt": "Jogadores europeus lembram das fases grandes e coloridas cheias de moedas escondidas e da dificuldade exigente nos saltos.",
+  "pub": "Ocean",
+  "reception_en": "Seen in European magazines as a colorful, moderately tough film tie-in with nice visuals but frustrating jump physics.",
+  "reception_pt": "Visto pelas revistas europeias como uma adaptação colorida e desafiadora do filme, com bom visual mas física de pulo um pouco frustrante.",
+  "sources": "Libretro DB · Historical archives",
+  "story_en": "Released in Europe in 1994 by Ocean Software under the shortened title Dennis, this is the PAL localization of Dennis the Menace. Following the 1993 film adaptation of Hank Ketcham's comic strip, young Dennis Mitchell explores his neighborhood, Mr. Wilson's house, and shady woodlands to recover stolen coins and stop Switchblade Sam. Equipped with a trusty slingshot, pea shooter, and skateboard, he turns backyard mischief into a sprawling platformer.",
+  "story_pt": "Lançado na Europa em 1994 pela Ocean Software com o título encurtado Dennis, este é o lançamento PAL de Dennis the Menace. Baseado no filme de 1993 inspirado nas tirinhas clássicas, o travesso Dennis percorre o bairro, a casa do Sr. Wilson e bosques perigosos para recuperar moedas roubadas e deter o vilão Sam Navalha. Armado com estilingue, zarabatana e skate, o garoto transforma travessuras em aventura de plataforma.",
+  "trivia_en": "The European edition dropped \"the Menace\" from the title because British publisher D.C. Thomson already owned trademark rights to another famous comic character named Dennis the Menace in the UK.",
+  "trivia_pt": "A edição europeia removeu \"the Menace\" do título porque a editora britânica D.C. Thomson já detinha os direitos de outro personagem muito famoso chamado Dennis the Menace no Reino Unido.",
+  "x_to_y": [
+    {
+      "game": "Dennis the Menace",
+      "reason_en": "The North American 1993 release of the exact same Ocean Software SNES platformer.",
+      "reason_pt": "A edição norte-americana de 1993 do mesmo jogo de plataforma da Ocean no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Home Alone",
+      "reason_en": "Another early-'90s kids-comedy film adaptation turned into an item-collecting SNES platformer.",
+      "reason_pt": "Outra comédia infantil dos anos 90 transformada em jogo de plataforma e coleta no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Dennis",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

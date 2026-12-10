@@ -1,0 +1,36 @@
+{
+  "dev": "Novotrade International",
+  "genre": "Action",
+  "hook_en": "Assemble your own custom combat android—and rip enemy cyborgs apart for spare limbs—in this gritty brawler.",
+  "hook_pt": "Monte seu androide de combate e arranque os membros dos inimigos para equipá-los nesta pancadaria futurista.",
+  "id": "sega_cyborg_justice",
+  "player_en": "Cult Genesis fans adore the modular robot-building mechanic and brutal limb-stealing combat, despite finicky controls.",
+  "player_pt": "Fãs cult do Mega Drive adoram a montagem modular de robôs e a mecânica brutal de roubar braços inimigos, mesmo com controles exigentes.",
+  "pub": "Sega",
+  "reception_en": "Earned mixed-to-positive reviews for its innovative modular cyborg customization and heavy sci-fi crunch, balanced against stiff movement.",
+  "reception_pt": "Recebeu críticas mistas para positivas pela criatividade da personalização modular de ciborgues e impacto pesado, contrabalançadas pela movimentação rígida.",
+  "sources": "Libretro DB · Wikipedia (Appaloosa Interactive) · Sega Genesis release records",
+  "story_en": "Developed by Hungarian studio Novotrade International (later Appaloosa Interactive) and published by Sega in 1993, Cyborg Justice brings wild customization to the side-scrolling beat-'em-up. Before entering battle, players mix torsos, legs, and weaponized arms—and in combat, they can literally tear off an enemy cyborg's arm and snap it onto themselves.",
+  "story_pt": "Desenvolvido pelo estúdio húngaro Novotrade International (depois Appaloosa Interactive) e publicado pela Sega em 1993, Cyborg Justice trouxe personalização ousada aos beat 'em ups. Antes da fase, o jogador combina troncos, pernas e braços armados — e durante a briga pode literalmente arrancar o braço de um inimigo e encaixá-lo no próprio corpo.",
+  "trivia_en": "Although some database scrapes misattribute the title, Cyborg Justice was a Sega-published Genesis exclusive created by the same Hungarian team behind Ecco the Dolphin.",
+  "trivia_pt": "Apesar de alguns bancos de dados antigos listarem créditos incorretos, Cyborg Justice foi publicado pela Sega e criado pela mesma equipe húngara de Ecco the Dolphin.",
+  "x_to_y": [
+    {
+      "game": "Streets of Rage 2",
+      "reason_en": "Sega's benchmark 16-bit brawler if you want tighter, ultra-responsive street combat.",
+      "reason_pt": "A referência absoluta de pancadaria da Sega nos 16 bits com controles mais ágeis e precisos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Alien Storm",
+      "reason_en": "Another quirky sci-fi Sega beat-'em-up loaded with outrageous cybernetic and alien foes.",
+      "reason_pt": "Outro beat 'em up sci-fi excêntrico da Sega cheio de inimigos alienígenas e cibernéticos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Cyborg Justice",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

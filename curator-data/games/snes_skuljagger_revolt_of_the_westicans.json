@@ -1,0 +1,43 @@
+{
+  "dev": "Realtime Associates",
+  "genre": "Action",
+  "hook_en": "Blow bubblegum shields and swing a enchanted sword across pirate-ruled Westica in this quirky North American SNES exclusive.",
+  "hook_pt": "Faça escudos de chiclete e empunhe uma espada mágica pela ilha pirata de Westica neste curioso exclusivo americano do SNES.",
+  "id": "snes_skuljagger_revolt_of_the_westicans",
+  "player_en": "Curiosity seekers love its bizarre bubblegum power-ups and clever interactive storybook manual, though unforgiving hitboxes and floaty jumps test retro patience.",
+  "player_pt": "Curiosos por joias obscuras gostam dos bizarros poderes de chiclete e do engenhoso livreto ilustrado do manual, embora colisões exigentes e pulos imprecisos testem a paciência.",
+  "pub": "American Game Cartridges",
+  "reception_en": "Released quietly as a North American exclusive in 1992, Sküljagger drew modest interest for its original universe and unusual manual-based secrets, while critics felt its platforming lacked top-tier polish.",
+  "reception_pt": "Lançado discretamente como exclusivo da América do Norte em 1992, Sküljagger despertou interesse moderado pelo universo original e segredos no manual, enquanto críticos apontaram falta de polimento na jogabilidade.",
+  "release_date": "1992-10",
+  "sources": "Libretro DB · Wikipedia (Sküljagger: Revolt of the Westicans)",
+  "story_en": "Developed by Realtime Associates and published exclusively in North America by American Game Cartridges in 1992, Sküljagger: Revolt of the Westicans tells the tale of Storm Jagger leading a rebellion against the cruel pirate Captain Sküljagger. Armed with a mystical sword and magical sticks of bubblegum that let him float, bounce, or shield himself, Storm battles across colorful coastal forts and caverns. Its standout gimmick was an 80-page illustrated manual written as a full storybook containing hidden clues to secret rooms and special abilities.",
+  "story_pt": "Desenvolvido pela Realtime Associates e publicado exclusivamente na América do Norte pela American Game Cartridges em 1992, Sküljagger: Revolt of the Westicans acompanha Storm Jagger em uma revolta contra o cruel pirata Capitão Sküljagger. Armado com uma espada mística e chicletes mágicos que permitem flutuar, quicar ou criar escudos, Storm atravessa fortes costeiros e cavernas coloridas. Seu grande diferencial era o manual ilustrado de 80 páginas em forma de livro de história, recheado de pistas para salas secretas e habilidades ocultas.",
+  "trivia_en": "Players who didn't own the physical storybook manual missed out on critical hidden mechanics, since cheat codes and secret warp details were woven directly into the printed fiction.",
+  "trivia_pt": "Quem jogava sem o livreto físico perdia mecânicas escondidas importantes, já que códigos e atalhos secretos estavam camuflados diretamente no texto da história impressa.",
+  "x_to_y": [
+    {
+      "game": "The Pirates of Dark Water",
+      "reason_en": "Swashbuckling 16-bit SNES action inspired by high-seas adventure and pirate lore.",
+      "reason_pt": "Ação em 16 bits no SNES embalada por aventuras em alto-mar e piratas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hook",
+      "reason_en": "Colorful 1992 SNES sword-swinging platformer packed with island caves and pirate foes.",
+      "reason_pt": "Plataforma colorido de 1992 no SNES com combates de espada, cavernas e inimigos piratas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Plok",
+      "reason_en": "Quirky, original early-90s SNES platformer starring an oddball mascot with unconventional abilities.",
+      "reason_pt": "Plataforma excêntrico e original do início dos anos 90 no SNES com mascote inusitado e poderes fora do comum.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Skuljagger - Revolt of the Westicans",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

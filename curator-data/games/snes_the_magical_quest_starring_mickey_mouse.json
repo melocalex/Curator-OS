@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom",
+  "genre": "Platform",
+  "hook_en": "Slip into wizard, firefighter, and grappling-climber outfits as Mickey Mouse rescues Pluto across a whimsical storybook dream.",
+  "hook_pt": "Vista roupas de mago, bombeiro e alpinista com o Mickey para resgatar Pluto em um mundo mágico digno de conto de fadas.",
+  "id": "snes_the_magical_quest_starring_mickey_mouse",
+  "player_en": "Beloved as one of Capcom's brightest 16-bit gems, celebrated for imaginative costume powers, buttery controls, and dazzling early-SNES pixel art.",
+  "player_pt": "Aclamado como uma das joias mais encantadoras da Capcom nos 16 bits, celebrado pelas fantasias criativas, controles macios e pixel art deslumbrante.",
+  "pub": "Capcom",
+  "reception_en": "Critics heaped praise on its lush visuals, approachable yet clever level design, and inventive costume-swapping gameplay, cementing it as a Disney classic.",
+  "reception_pt": "A crítica cobriu o jogo de elogios pelos visuais exuberantes, fases criativas e troca inteligente de fantasias, consagrando-o como um clássico absoluto da Disney.",
+  "sources": "Wikipedia (Disney's Magical Quest)",
+  "story_en": "Released by Capcom in 1992, The Magical Quest Starring Mickey Mouse kicks off one of the 16-bit era's finest licensed trilogies. Chasing Pluto into a fantastical realm ruled by Emperor Pete, Mickey gains three magical outfits—a fireball-casting Wizard, a water-blasting Firefighter, and a grappling-hook Mountain Climber—to solve obstacles and defeat towering bosses. Its tactile grab-and-throw mechanics and storybook colors set a gold standard for Disney platformers.",
+  "story_pt": "Lançado pela Capcom em 1992, The Magical Quest Starring Mickey Mouse inaugura uma das melhores trilogias licenciadas dos 16 bits. Ao seguir Pluto até um reino mágico governado pelo Imperador Bafo, Mickey adquire três roupas especiais — Mago (dispara magias), Bombeiro (jato d'água) e Alpinista (gancho de escalada) — para superar obstáculos e chefes criativos. As mecânicas de agarrar blocos e as cores vibrantes definiram o padrão de qualidade dos jogos da Disney.",
+  "trivia_en": "Its two sequels—The Great Circus Mystery and Disney's Magical Quest 3—continued the costume-swapping formula, though the third entry remained Japan-only on Super Famicom until its GBA port.",
+  "trivia_pt": "Suas duas continuações — The Great Circus Mystery e Magical Quest 3 — mantiveram a troca de trajes, embora o terceiro jogo tenha ficado exclusivo do Japão no Super Famicom até ganhar versão para Game Boy Advance.",
+  "x_to_y": [
+    {
+      "game": "The Great Circus Mystery Starring Mickey & Minnie",
+      "reason_en": "The direct sequel adding two-player co-op and fresh circus-themed outfits.",
+      "reason_pt": "A sequência direta que adiciona modo cooperativo para dois jogadores e novas fantasias circenses.",
+      "type": "series"
+    },
+    {
+      "game": "Disney's Aladdin",
+      "reason_en": "Capcom's equally magical SNES Disney hit built around fluid acrobatics and jewel collecting.",
+      "reason_pt": "Outro sucesso mágico da Capcom com a Disney no SNES focado em acrobacias fluidas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Yoshi's Island",
+      "reason_en": "Shares storybook visual wonder, playful transformations, and ultra-polished Nintendo-era charm.",
+      "reason_pt": "Compartilha a estética encantadora de livro ilustrado, transformações divertidas e polimento impecável.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "The Magical Quest Starring Mickey Mouse",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

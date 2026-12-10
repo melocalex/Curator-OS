@@ -1,0 +1,36 @@
+{
+  "dev": "UPL",
+  "genre": "Action",
+  "hook_en": "Lead a nimble jet and winged escorts into nonstop vertical aerial combat packed with missiles and rotating laser fire.",
+  "hook_pt": "Lidere um caça ágil e sua escolta aérea em combates verticais sem trégua, repletos de mísseis e lasers giratórios.",
+  "id": "sega_task_force_harrier_ex",
+  "player_en": "Shmup fans appreciate the strategic placement of escort fighters and the lively 16-bit soundtrack that keeps missions moving.",
+  "player_pt": "Fãs de navinha elogiam o posicionamento estratégico dos caças de escolta e a trilha sonora animada em 16 bits.",
+  "pub": "UPL",
+  "reception_en": "Viewed as a solid, unpretentious Genesis conversion of NMK and UPL's 1989 arcade shooter, though outshone by flashier rivals like M.U.S.H.A.",
+  "reception_pt": "Visto como uma conversão competente e direta do shooter arcade de 1989 da NMK e UPL, embora ofuscado por rivais mais vistosos como M.U.S.H.A.",
+  "sources": "Libretro DB · Wikipedia (Task Force Harrier)",
+  "story_en": "Born from NMK and UPL's 1989 vertical scrolling arcade shooter, Task Force Harrier EX landed on the Sega Genesis in 1991 via Jorudan and Treco. Pilot a twin-engined fighter tearing over jungles, deserts, and naval fleets to crush a rogue military force. Using distinct air-to-air and air-to-ground fire alongside formations of miniature escort planes, it translates classic arcade discipline onto home hardware.",
+  "story_pt": "Nascido do shooter vertical de fliperama de 1989 da NMK e UPL, Task Force Harrier EX chegou ao Mega Drive em 1991 pelas mãos da Jorudan e Treco. Você pilota um caça bimotor sobre selvas, desertos e frotas navais para esmagar uma força militar rebelde. Combinando disparos ar-ar e ar-terra com pequenas naves de escolta em formação, o título traduz a disciplina clássica dos arcades para o console.",
+  "trivia_en": "Its twin satellite escorts can shift formation patterns on command, letting players concentrate firepower forward or fan shots out across the screen.",
+  "trivia_pt": "Seus dois caças de escolta mudam de formação sob comando, permitindo concentrar o fogo à frente ou espalhar tiros pela tela.",
+  "x_to_y": [
+    {
+      "game": "Truxton",
+      "reason_en": "Delivers classic late-1980s vertical arcade shooting with fiery 16-bit pace on Genesis.",
+      "reason_pt": "Entrega ação vertical clássica dos arcades do fim dos anos 80 com ritmo intenso no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Fire Shark",
+      "reason_en": "Another hard-hitting vertical military shoot-'em-up on Mega Drive filled with tanks, planes, and screen-clearing bombs.",
+      "reason_pt": "Outro shooter militar vertical de peso no Mega Drive, cheio de tanques, aviões e bombas devastadoras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Task Force Harrier EX",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

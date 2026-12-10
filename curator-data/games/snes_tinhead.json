@@ -1,0 +1,36 @@
+{
+  "dev": "MicroProse",
+  "genre": "Platform",
+  "hook_en": "Bounce metal spheres off your shiny tin noggin in a colorful 16-bit platformer rescued from 1990s limbo decades later.",
+  "hook_pt": "Rebata esferas metálicas com sua cabeça de lata neste colorido jogo de plataforma 16 bits resgatado do limbo décadas depois.",
+  "id": "snes_tinhead",
+  "player_en": "Retro collectors celebrate its vibrant sci-fi art, bouncy ball-ricochet combat, and triumphant revival after sitting unreleased on SNES for over twenty years.",
+  "player_pt": "Colecionadores retrô celebram a arte sci-fi vibrante, o combate com esferas quicantes e o resgate histórico após passar mais de vinte anos inédito no SNES.",
+  "pub": "Piko Interactive",
+  "reception_en": "Praised originally on the Sega Genesis for crisp graphics and inventive ball-bouncing action; its belated SNES edition earned applause from preservationists for finally completing its 16-bit release.",
+  "reception_pt": "Elogiado originalmente no Mega Drive pelos gráficos vibrantes e pela mecânica criativa de ricochetear esferas; a tardia edição de SNES foi celebrada por preservacionistas ao finalmente ver a luz do dia.",
+  "sources": "Libretro DB · Wikipedia (Tinhead)",
+  "story_en": "Developed by MicroProse and originally released for the Sega Genesis in 1993, Tinhead puts players in control of a brave metal robot firing bouncing energy spheres from his head to save stolen stars from villainous Grim Squidge. A Super Nintendo port was developed during the 16-bit era but canceled before reaching store shelves. Decades later, preservation publisher Piko Interactive acquired the rights and officially released the lost SNES version to retro fans.",
+  "story_pt": "Desenvolvido pela MicroProse e lançado originalmente para Mega Drive em 1993, Tinhead coloca um pequeno robô metálico disparando esferas de energia quicantes pela cabeça para resgatar estrelas roubadas pelo vilão Grim Squidge. Uma versão para Super Nintendo chegou a ser produzida na era 16 bits, mas acabou cancelada antes de ir às lojas. Décadas depois, a Piko Interactive adquiriu os direitos e lançou oficialmente a edição perdida de SNES para o público retrô.",
+  "trivia_en": "Canceled in the mid-1990s, Tinhead's SNES version didn't get an official release until Piko Interactive acquired the IP and published it more than 20 years later.",
+  "trivia_pt": "Cancelada na metade dos anos 1990, a versão de SNES de Tinhead só recebeu lançamento oficial mais de 20 anos depois, quando a Piko Interactive adquiriu os direitos do jogo.",
+  "x_to_y": [
+    {
+      "game": "Plok",
+      "reason_en": "Shares Tinhead's surreal, colorful 16-bit platforming and projectile-limb gimmickry.",
+      "reason_pt": "Compartilha o visual surreal, colorido e os ataques de projéteis criativos nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aero the Acro-Bat",
+      "reason_en": "A fellow early-90s mascot platformer spanning both Genesis and SNES with bouncy action.",
+      "reason_pt": "Outro jogo de plataforma com mascote dos anos 90 presente tanto no Mega Drive quanto no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2019",
+  "title": "Tinhead",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

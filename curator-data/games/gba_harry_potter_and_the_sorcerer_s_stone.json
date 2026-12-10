@@ -1,0 +1,36 @@
+{
+  "dev": "Griptonite Games",
+  "genre": "Adventure",
+  "hook_en": "Cast spells, dodge prefects, and uncover Hogwarts' mysteries in Harry's handheld debut.",
+  "hook_pt": "Lance feitiços, fuja de monitores e desvende os mistérios de Hogwarts na estreia portátil de Harry.",
+  "id": "gba_harry_potter_and_the_sorcerer_s_stone",
+  "player_en": "Nostalgic players fondly recall its moody top-down dungeon puzzles, stealth hallways, and collectible Chocolate Frog cards.",
+  "player_pt": "Jogadores nostálgicos lembram com carinho das masmorras com enigmas de visão superior, corredores furtivos e figurinhas dos Sapos de Chocolate.",
+  "pub": "EA Games",
+  "reception_en": "Earned solid marks at launch for delivering a faithful, puzzle-focused handheld adventure distinct from its console counterparts.",
+  "reception_pt": "Conquistou boas avaliações no lançamento por entregar uma aventura portátil fiel e focada em enigmas, bem diferente das versões de console.",
+  "sources": "Libretro DB",
+  "story_en": "Released in November 2001 alongside the theatrical premiere, Griptonite Games' Game Boy Advance version of Harry Potter and the Sorcerer's Stone plays like a classic top-down action-adventure. Players guide Harry through classes, Gringotts vaults, and dungeon challenges, unlocking new spells to push blocks, flip switches, and duel dark creatures.",
+  "story_pt": "Lançado em novembro de 2001 junto com o filme, o jogo da Griptonite Games para Game Boy Advance aposta em uma aventura de ação com visão superior. O jogador conduz Harry por aulas, cofres de Gringotes e desafios em masmorras, aprendendo feitiços para mover blocos, acionar mecanismos e enfrentar criaturas mágicas.",
+  "trivia_en": "Every platform received a completely different game under the same title—the GBA edition was uniquely built as an overhead Zelda-style puzzle adventure.",
+  "trivia_pt": "Cada plataforma recebeu um jogo totalmente diferente com o mesmo título — a edição de GBA foi criada exclusivamente como uma aventura de enigmas no estilo clássico de visão aérea.",
+  "x_to_y": [
+    {
+      "game": "Harry Potter and the Chamber of Secrets (GBA)",
+      "reason_en": "Continues the same top-down Hogwarts adventure formula with expanded quests and mini-games.",
+      "reason_pt": "Continua a mesma fórmula de aventura aérea em Hogwarts com missões e minijogos ampliados.",
+      "type": "series"
+    },
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "reason_en": "Shares the top-down dungeon-crawling structure, item puzzles, and secret-filled exploration.",
+      "reason_pt": "Compartilha a estrutura de exploração aérea em masmorras, enigmas com itens e salas secretas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Harry Potter and the Sorcerer's Stone",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

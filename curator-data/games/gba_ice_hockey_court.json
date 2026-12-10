@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "Hit the ice for fast-paced pocket hockey action in this translated GBA sports listing.",
+  "hook_pt": "Entre no gelo para partidas rápidas de hóquei de bolso neste registro esportivo traduzido do GBA.",
+  "id": "gba_ice_hockey_court",
+  "player_en": "Retro catalog browsers note it as a generic English translation pointing to one of the GBA's hockey releases.",
+  "player_pt": "Exploradores de catálogos retrô identificam o nome como uma tradução genérica ligada aos lançamentos de hóquei do GBA.",
+  "pub": "Unknown",
+  "reception_en": "No standalone critical reception is documented under this translated catalog name.",
+  "reception_pt": "Não há recepção crítica documentada especificamente sob este nome traduzido de catálogo.",
+  "sources": "GBA Catalog Listing",
+  "story_en": "Listed in translated retro directories as \"Ice Hockey Court,\" this entry lacks verified publisher and developer metadata under that exact phrasing. On the Game Boy Advance, hockey fans were treated to arcade-style rink action through titles like NHL 2002, NHL Hitz 2003, and Backyard Hockey.",
+  "story_pt": "Listado em diretórios retrô traduzidos como \"Ice Hockey Court\", este registro não possui publicadora ou desenvolvedora confirmadas sob esse nome exato. No Game Boy Advance, fãs de hóquei encontraram ação rápida no gelo em títulos como NHL 2002, NHL Hitz 2003 e Backyard Hockey.",
+  "trivia_en": "Because ice hockey had relatively few GBA entries compared to football or baseball, translated ROM lists frequently label any rink title with broad descriptive names.",
+  "trivia_pt": "Como o hóquei no gelo teve poucos jogos no GBA em comparação ao futebol ou beisebol, listas traduzidas costumam rotular esses títulos com nomes descritivos genéricos.",
+  "x_to_y": [
+    {
+      "game": "NHL Hitz 2003 (GBA)",
+      "reason_en": "Fast, hard-hitting 3-on-3 arcade hockey action verified on the Game Boy Advance.",
+      "reason_pt": "Ação arcade veloz e intensa de hóquei 3 contra 3 verificada no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Backyard Hockey (GBA)",
+      "reason_en": "Accessible, cartoon-styled handheld hockey featuring classic Backyard Sports charm.",
+      "reason_pt": "Hóquei portátil acessível em estilo cartum com todo o charme clássico da série Backyard Sports.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ice hockey court",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

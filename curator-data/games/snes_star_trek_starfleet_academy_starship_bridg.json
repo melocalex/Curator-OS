@@ -1,0 +1,36 @@
+{
+  "dev": "Interplay Productions",
+  "genre": "Simulation",
+  "hook_en": "Take the captain's chair alongside Kirk and command simulated 3D starship battles at Starfleet Academy.",
+  "hook_pt": "Assuma a cadeira de capitão ao lado de Kirk e comande batalhas espaciais simuladas em 3D na Academia da Frota Estelar.",
+  "id": "snes_star_trek_starfleet_academy_starship_bridg",
+  "player_en": "Trekkies fondly remember its Kobayashi Maru test, crew management, and surprising amount of bridge-simulation depth squeezed onto an SNES cartridge.",
+  "player_pt": "Fãs de Star Trek lembram com carinho do teste Kobayashi Maru, da gestão da tripulação e da surpreendente profundidade de simulador de ponte comprimida em um cartucho de SNES.",
+  "pub": "Interplay",
+  "reception_en": "Critics in 1994 gave it positive marks for capturing genuine Starfleet bridge strategy and story missions, though the slow frame rate during busy dogfights drew occasional criticism.",
+  "reception_pt": "A crítica de 1994 recebeu o título positivamente pela estratégia autêntica de comando de nave e boas missões, embora a taxa de quadros modesta nos combates intensos tenha gerado ressalvas.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Interplay in 1994, Star Trek: Starfleet Academy - Starship Bridge Simulator places players in command of a virtual starship training under Captain James T. Kirk. Between managing shields, phasers, warp power, and helm steering from a pseudo-3D bridge view, you also build camaraderie with cadet crewmates and even face the infamous no-win Kobayashi Maru scenario. A two-player split-screen battle mode lets friends duel in Federation, Klingon, and Romulan vessels.",
+  "story_pt": "Desenvolvido e publicado pela Interplay em 1994, Star Trek: Starfleet Academy - Starship Bridge Simulator coloca o jogador no comando de uma nave de treinamento sob supervisão do Capitão James T. Kirk. Além de gerenciar escudos, fasers, energia de dobra e manobras na ponte em falso 3D, você interage com cadetes e enfrenta o famoso cenário sem vitória Kobayashi Maru. Um modo em tela dividida permite duelos entre naves da Federação, Klingons e Romulanos.",
+  "trivia_en": "Interplay later reused the premise on PC in 1997 with a full-motion video Starfleet Academy starring William Shatner, Walter Koenig, and George Takei.",
+  "trivia_pt": "A Interplay retomou o conceito no PC em 1997 em grande escala com vídeos estrelados por William Shatner, Walter Koenig e George Takei.",
+  "x_to_y": [
+    {
+      "game": "Star Trek: The Next Generation - Future's Past",
+      "reason_en": "Combines starship bridge tactics with top-down away missions in the 24th-century Enterprise era.",
+      "reason_pt": "Combina táticas na ponte da Enterprise com missões de campo na era da Nova Geração.",
+      "type": "series"
+    },
+    {
+      "game": "Wing Commander",
+      "reason_en": "Shares the classic 1990s space-sim mix of cockpit dogfighting and squadron camaraderie.",
+      "reason_pt": "Compartilha a mistura clássica dos simuladores espaciais dos anos 90 entre combates espaciais e camaradagem.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Star Trek - Starfleet Academy - Starship Bridge Simulator",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

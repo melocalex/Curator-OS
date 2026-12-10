@@ -1,0 +1,36 @@
+{
+  "dev": "Data East",
+  "genre": "Action",
+  "hook_en": "Dash, cape-glide, and bounce off pirate foes in the European Mega Drive edition of Data East's swashbuckling seal adventure.",
+  "hook_pt": "Corra, plane com a capa e salte sobre piratas na edição europeia de Mega Drive da divertida aventura da foca espadachim da Data East.",
+  "id": "sega_havoc",
+  "player_en": "Platformer enthusiasts praise its responsive Sonic-inspired momentum, lush pixel art, and charming pirate-seal protagonist.",
+  "player_pt": "Entusiastas de plataforma elogiam o ritmo fluido inspirado em Sonic, a pixel art colorida e o carisma da foca pirata protagonista.",
+  "pub": "Codemasters",
+  "reception_en": "Well received across European gaming magazines in 1994 as a fast, cheerful 16-bit platformer that stood strong beside Sonic and Sparkster.",
+  "reception_pt": "Bem recebido nas revistas europeias em 1994 como um jogo de plataforma 16 bits veloz e cativante, à altura de concorrentes como Sonic e Sparkster.",
+  "sources": "Libretro DB · Wikipedia (High Seas Havoc)",
+  "story_en": "Released in Europe in 1994 by Codemasters under the shortened title Havoc, this Mega Drive platformer is the regional edition of Data East's High Seas Havoc (and Japan's Captain Lang). Players guide the cape-wearing seal Havoc through pirate ships, jungles, and icy caverns to rescue Bridget from the villainous Bernardo.",
+  "story_pt": "Lançado na Europa em 1994 pela Codemasters sob o título abreviado Havoc, este plataforma de Mega Drive é a edição regional de High Seas Havoc da Data East (e Captain Lang no Japão). O jogador guia a foca de capa Havoc por navios piratas, selvas e cavernas congeladas para resgatar Bridget das garras de Bernardo.",
+  "trivia_en": "The European release simplified the title to Havoc, leading some retro databases to confuse it with Reality Bytes' unrelated 1995 PC first-person shooter of the same name.",
+  "trivia_pt": "O lançamento europeu encurtou o nome para Havoc, o que faz alguns catálogos retrô confundirem o título com um jogo de tiro em primeira pessoa de PC lançado em 1995 com o mesmo nome.",
+  "x_to_y": [
+    {
+      "game": "High Seas Havoc",
+      "reason_en": "The North American Genesis release of the exact same Data East platformer.",
+      "reason_pt": "A versão norte-americana para Mega Drive exatamente do mesmo jogo da Data East.",
+      "type": "series"
+    },
+    {
+      "game": "Rocket Knight Adventures",
+      "reason_en": "Another charismatic mid-90s animal-mascot Genesis platformer bursting with polish.",
+      "reason_pt": "Outro mascote carismático dos 16 bits no Mega Drive com jogabilidade super polida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Havoc",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

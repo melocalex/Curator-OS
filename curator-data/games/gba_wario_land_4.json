@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Platform",
+  "hook_en": "Raid a cursed pyramid, abuse absurd transformations, and outrun the countdown clock in Wario's finest GBA caper.",
+  "hook_pt": "Saqueie uma pirâmide amaldiçoada, abuse de transformações bizarras e vença o cronômetro na melhor aventura de Wario no GBA.",
+  "id": "gba_wario_land_4",
+  "player_en": "The GBA community celebrates Wario Land 4 as an essential platformer, praising its tactile shoulder-bash feel, weird humor, and thrilling escape sequences.",
+  "player_pt": "A comunidade do GBA celebra Wario Land 4 como item obrigatório, elogiando a sensação tátil dos golpes, o humor excêntrico e as fugas eletrizantes.",
+  "pub": "Nintendo",
+  "reception_en": "Wario Land 4 received widespread critical acclaim upon release for its lush pixel art, inventive transformation puzzles, and punchy soundtrack.",
+  "reception_pt": "Wario Land 4 foi amplamente aclamado pela crítica no lançamento por sua arte em pixels exuberante, quebra-cabeças criativos com transformações e trilha sonora marcante.",
+  "sources": "Libretro DB · Wikipedia (Wario Land 4) · Wikipedia PT",
+  "story_en": "Developed by Nintendo R&D1 and released in 2001 as Wario Land Advance in Japan, Wario Land 4 sends Nintendo's burly antihero into a newly discovered golden pyramid to break the Golden Diva's curse and save Princess Shokora. Instead of dying in one hit, Wario absorbs enemy attacks to transform—becoming Flaming, Fat, Zombie, or Bouncy Wario—to crack hidden passages before racing the frog-switch timer back to the exit.",
+  "story_pt": "Desenvolvido pela Nintendo R&D1 e lançado em 2001 como Wario Land Advance no Japão, Wario Land 4 leva o anti-herói da Nintendo a uma pirâmide dourada recém-descoberta para derrotar a Golden Diva e salvar a Princesa Shokora. Em vez de perder vidas facilmente, Wario usa ataques inimigos para se transformar — virando Wario Flamejante, Gordo, Zumbi ou Mola — para abrir passagens secretas antes de acionar o sapo-interruptor e correr até a saída.",
+  "trivia_en": "Each world hides collectible CDs that unlock bizarre, vocal-sampled experimental music tracks in the game's Sound Room.",
+  "trivia_pt": "Cada fase esconde CDs colecionáveis que desbloqueiam músicas experimentais e bizarras com vocais digitalizados na sala de som do jogo.",
+  "x_to_y": [
+    {
+      "game": "Wario Land 3",
+      "reason_en": "Established the puzzle-driven transformation gameplay refined in this GBA sequel.",
+      "reason_pt": "Estabeleceu a jogabilidade baseada em transformações e enigmas refinada nesta sequência.",
+      "type": "series"
+    },
+    {
+      "game": "WarioWare, Inc.: Mega Microgame$!",
+      "reason_en": "Shares Wario Land 4's offbeat R&D1 humor and visual eccentricity on the GBA.",
+      "reason_pt": "Compartilha o humor excêntrico e a personalidade visual da Nintendo R&D1 no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Wario Land 4",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

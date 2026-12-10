@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Platform",
+  "hook_en": "Guide oblivious pup Spunky across treacherous O-Town hazards by clearing obstacles and flipping switches as Rocko.",
+  "hook_pt": "Guie o distraído cachorro Spunky pelos perigos de O-Town abrindo caminhos e acionando alavancas no papel de Rocko.",
+  "id": "snes_rocko_s_modern_life_spunky_s_dangerous_day",
+  "player_en": "Fans of the Nicktoon adore its faithful quirky visuals and clever escort-puzzle twists, even though keeping clumsy Spunky alive demands patience.",
+  "player_pt": "Fãs do desenho adoram o visual fiel e a proposta criativa de escolta com quebra-cabeças, mesmo que manter o atrapalhado Spunky vivo exija bastante paciência.",
+  "pub": "Viacom New Media",
+  "reception_en": "Critics in 1994 praised the game's spot-on cartoon presentation and original escort mechanics, while warning players about tricky timing in later puzzles.",
+  "reception_pt": "Críticos de 1994 elogiaram a apresentação impecável do desenho e a mecânica original de escolta, alertando apenas para o timing exigente nos quebra-cabeças finais.",
+  "sources": "Libretro DB · Wikipedia (Rocko's Modern Life: Spunky's Dangerous Day)",
+  "story_en": "Released in 1994 as the debut interactive game from Viacom New Media (developed with Beam Software), Rocko's Modern Life: Spunky's Dangerous Day puts a playful Lemmings-style twist on platforming. As Spunky wanders blindly forward chasing butterflies and hazards, Rocko runs ahead to push buttons, rearrange platforms, and keep his lovable dog out of harm's way.",
+  "story_pt": "Lançado em 1994 como o primeiro projeto da Viacom New Media (desenvolvido com a Beam Software), Rocko's Modern Life: Spunky's Dangerous Day traz uma virada à la Lemmings para a plataforma. Enquanto Spunky caminha sem olhar para frente, Rocko precisa correr na dianteira apertando botões e ajustando plataformas para salvar seu cachorro dos perigos de O-Town.",
+  "trivia_en": "Spunky's Dangerous Day was the very first video game published directly by Viacom's in-house interactive division after acquiring Nickelodeon's parent company.",
+  "trivia_pt": "Spunky's Dangerous Day foi o primeiro videogame publicado diretamente pela divisão interativa da própria Viacom para uma propriedade da Nickelodeon.",
+  "x_to_y": [
+    {
+      "game": "Lemmings",
+      "reason_en": "Shares the core thrill of steering oblivious characters safely past deadly traps.",
+      "reason_pt": "Compartilha a essência de conduzir personagens distraídos em segurança por armadilhas mortais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aaahh!!! Real Monsters",
+      "reason_en": "Another colorful Viacom New Media 16-bit adaptation of a classic 1990s Nicktoon.",
+      "reason_pt": "Outra adaptação colorida em 16-bit da Viacom New Media baseada em um clássico da Nickelodeon.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Rocko's Modern Life - Spunky's Dangerous Day",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

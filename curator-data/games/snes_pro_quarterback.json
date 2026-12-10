@@ -1,0 +1,36 @@
+{
+  "dev": "Leland Interactive Media",
+  "genre": "Sports",
+  "hook_en": "Call audibles, thread long passes, and brave rain or snow across 27 fictional teams in Tradewest's 1992 gridiron sim.",
+  "hook_pt": "Mude jogadas na linha, arrisque passes longos e enfrente chuva ou neve entre 27 times fictícios neste clássico de 1992.",
+  "id": "snes_pro_quarterback",
+  "player_en": "Retro sports fans remember its crisp passing mechanics and surprisingly deep playbook options for an unlicensed 1992 title.",
+  "player_pt": "Fãs de esportes retrô lembram da mecânica ágil de passes e do livro de jogadas surpreendentemente profundo para um título não licenciado de 1992.",
+  "pub": "Tradewest",
+  "reception_en": "Received positively in 1992 as a spirited arcade-meets-strategy football challenger, praised for weather effects and two-player fun despite lacking NFL teams.",
+  "reception_pt": "Bem recebido em 1992 como uma mistura animada de arcade e estratégia no futebol americano, elogiado pelos efeitos climáticos e modo para dois jogadores mesmo sem licença da NFL.",
+  "sources": "Libretro DB · Wikipedia (Pro Quarterback)",
+  "story_en": "Developed by Leland Interactive Media and published by Tradewest for the SNES and Genesis in 1992, Pro Quarterback puts passing strategy front and center. Though lacking official NFL licensing, it fields 27 distinct city-based teams, customizable offensive and defensive playbooks, and shifting weather conditions that impact ball handling.",
+  "story_pt": "Desenvolvido pela Leland Interactive Media e publicado pela Tradewest para SNES e Mega Drive em 1992, Pro Quarterback coloca a estratégia de passes no centro da ação. Embora não tenha licença oficial da NFL, reúne 27 equipes baseadas em cidades reais, táticas personalizáveis de ataque e defesa e clima variável que afeta o controle da bola.",
+  "trivia_en": "An Atari Lynx handheld version of Pro Quarterback was officially announced back in 1992, but it was ultimately canceled before release.",
+  "trivia_pt": "Uma versão portátil para o Atari Lynx chegou a ser anunciada oficialmente em 1992, mas acabou cancelada antes do lançamento.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "If deep 16-bit football playbooks and crisp arcade pacing are what keep you coming back.",
+      "reason_pt": "Se táticas marcantes e ritmo arcade de futebol americano em 16-bit são o que mais te diverte.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pro Football",
+      "reason_en": "Compare Tradewest's passing-focused gridiron game with EA's 1992 16-bit football engine.",
+      "reason_pt": "Compare o foco em passes da Tradewest com o motor de futebol americano de 1992 da EA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Pro Quarterback",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

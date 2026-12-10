@@ -1,0 +1,43 @@
+{
+  "dev": "HAL Laboratory",
+  "genre": "Platform",
+  "hook_en": "Dive into Europe's cherished PAL edition of Kirby's multi-game anthology, packed with co-op helpers and Copy Abilities!",
+  "hook_pt": "Mergulhe na adorada edição europeia da antologia de Kirby, repleta de aventuras cooperativas e habilidades de cópia!",
+  "id": "snes_kirby_s_fun_pak",
+  "player_en": "PAL-region Nintendo fans treasure Kirby's Fun Pak as an essential 16-bit showcase, praising its snappy co-op Helpers, rich secrets, and timeless charm.",
+  "player_pt": "Fãs europeus da Nintendo guardam Kirby's Fun Pak como um tesouro essencial dos 16 bits, elogiando os ajudantes cooperativos, segredos e charme atemporal.",
+  "pub": "Nintendo",
+  "reception_en": "Arriving in Europe in early 1997, Kirby's Fun Pak drew enthusiastic acclaim from PAL magazines for delivering tremendous gameplay variety, polished visuals, and deep replay value.",
+  "reception_pt": "Chegando à Europa no início de 1997, Kirby's Fun Pak conquistou grande aclamação na imprensa PAL pela enorme variedade de modos, acabamento primoroso e alto fator replay.",
+  "release_date": "1997",
+  "sources": "Libretro DB · Wikipedia (Kirby Super Star)",
+  "story_en": "Kirby's Fun Pak is the European and Australian release of HAL Laboratory's Kirby Super Star, arriving in PAL territories in 1997. Built around distinct, bite-sized adventures—from the treasure hunt of The Great Cave Offensive to the space-hopping Milky Way Wishes—it empowers Kirby with multi-move abilities and a co-op Helper system.",
+  "story_pt": "Kirby's Fun Pak é o lançamento europeu e australiano de Kirby Super Star, da HAL Laboratory, chegando aos territórios PAL em 1997. Estruturado em aventuras curtas e variadas — da caça ao tesouro de The Great Cave Offensive à jornada espacial de Milky Way Wishes — o título equipa Kirby com vários golpes por poder e ajudantes cooperativos.",
+  "trivia_en": "Because Kirby's Dream Land 3 never saw a PAL SNES release, Kirby's Fun Pak stood as Kirby's grand final Super Nintendo platformer in Europe.",
+  "trivia_pt": "Como Kirby's Dream Land 3 não foi lançado no SNES em formato PAL, Kirby's Fun Pak acabou servindo como a grande despedida de Kirby no console na Europa.",
+  "x_to_y": [
+    {
+      "game": "Kirby Super Star",
+      "reason_en": "The North American title for this exact HAL Laboratory SNES omnibus.",
+      "reason_pt": "O título norte-americano desta mesma coletânea de SNES da HAL Laboratory.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby's Ghost Trap",
+      "reason_en": "The companion PAL-localized Kirby spinoff bringing Puyo Puyo puzzle duels to Europe.",
+      "reason_pt": "O outro título PAL de Kirby na Europa trazendo duelos de quebra-cabeça no estilo Puyo Puyo.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+      "reason_en": "Another beloved late-era PAL SNES platformer bursting with secrets and co-op energy.",
+      "reason_pt": "Outro adorado plataforma tardio do SNES na Europa cheio de segredos e cooperação.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Kirby's Fun Pak",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

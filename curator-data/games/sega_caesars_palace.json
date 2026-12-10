@@ -1,0 +1,36 @@
+{
+  "dev": "Realtime Associates",
+  "genre": "Gambling",
+  "hook_en": "Try your luck at virtual blackjack, craps, roulette, and slots inside Las Vegas's famed casino resort.",
+  "hook_pt": "Teste a sorte no blackjack, dados, roleta e caça-níqueis virtuais dentro do famoso cassino de Las Vegas.",
+  "id": "sega_caesars_palace",
+  "player_en": "Table-game fans appreciate its clean rulesets and relaxed lounge atmosphere, treating it as a cozy digital Vegas time-capsule.",
+  "player_pt": "Fãs de jogos de mesa curtem as regras bem explicadas e o clima tranquilo de salão, vendo o cartucho como uma cápsula nostálgica de Las Vegas.",
+  "pub": "Virgin",
+  "reception_en": "Critics in 1993 found it a competent, no-frills casino simulation with solid table variety, best suited for fans of card and dice games rather than action seekers.",
+  "reception_pt": "A crítica de 1993 considerou uma simulação competente e direta de cassino com boa variedade de mesas, indicada a entusiastas de cartas e dados sem expectativa de ação.",
+  "sources": "Libretro DB · Wikipedia (Realtime Associates)",
+  "story_en": "Developed by Realtime Associates—founded by former Mattel Electronics Intellivision veterans—and published by Virgin Interactive in 1993, Caesars Palace brings the iconic Las Vegas resort onto the Sega Genesis. Given a starting bankroll of virtual chips, players roam the casino floor choosing between blackjack, roulette, craps, keno, video poker, and slot machines. Clear interfaces and authentic odds made it one of the staple gambling cartridges of the 16-bit era.",
+  "story_pt": "Desenvolvido pela Realtime Associates — estúdio fundado por veteranos da era Intellivision — e publicado pela Virgin Interactive em 1993, Caesars Palace leva o icônico cassino de Las Vegas ao Mega Drive. Com uma banca inicial de fichas virtuais, o jogador circula pelo salão escolhendo entre blackjack, roleta, dados, keno, vídeo pôquer e caça-níqueis. A interface clara e as probabilidades fiéis fizeram dele um dos simuladores de cassino mais lembrados dos 16 bits.",
+  "trivia_en": "Realtime Associates produced more than 90 games across three decades, including the Caesars Palace series on Game Boy, NES, Genesis, and SNES.",
+  "trivia_pt": "A Realtime Associates desenvolveu mais de 90 jogos ao longo de três décadas, incluindo diversas edições de Caesars Palace do Game Boy ao Super Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Trump Castle II",
+      "reason_en": "Another early-90s console casino simulator offering classic poker, blackjack, and table odds.",
+      "reason_pt": "Outro simulador de cassino dos anos 90 focado em pôquer, blackjack e mesas clássicas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "688 Attack Sub",
+      "reason_en": "Appeals to Genesis players who prefer slow, methodical menu-driven simulation over twitch action.",
+      "reason_pt": "Atrai jogadores do Mega Drive que preferem simulações metódicas e estratégicas a reflexos rápidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Caesars Palace",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

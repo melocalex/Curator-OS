@@ -1,0 +1,36 @@
+{
+  "dev": "Riedel Software Productions",
+  "genre": "Platform",
+  "hook_en": "Dash through giant kitchens and living rooms as tiny Jerry outsmarting Tom's traps in this playful cat-and-mouse caper.",
+  "hook_pt": "Atravesse cozinhas e salas gigantescas na pele do pequeno Jerry escapando das armadilhas de Tom nesta aventura clássica de gato e rato.",
+  "id": "snes_tom_jerry",
+  "player_en": "Nostalgic players remember the charming oversized household levels and bouncy cartoon spirit, even when unforgiving jumps catch them off guard.",
+  "player_pt": "Jogadores nostálgicos lembram com carinho das fases em escala gigante dentro da casa e do espírito do desenho, mesmo diante de alguns saltos traiçoeiros.",
+  "pub": "Hi-Tech Expressions",
+  "reception_en": "Viewed modestly by critics as a pleasant yet standard licensed platformer, praised for colorful household backdrops while hampered by slippery movement.",
+  "reception_pt": "Visto de forma modesta pela crítica como um título licenciado simpático, porém comum, com cenários domésticos bem coloridos, mas controles um pouco escorregadios.",
+  "sources": "Libretro DB · Wikipedia (List of Tom and Jerry video games)",
+  "story_en": "Developed by Riedel Software Productions and published by Hi-Tech Expressions in 1993, Tom & Jerry turns classic slapstick rivalry into a side-scrolling 16-bit platformer. Playing as Jerry Mouse, you scurry across kitchen counters, movie theaters, and toy-strewn bedrooms while pelting enemies with marbles and dodging Tom's ambushes. The oversized perspective turns everyday household objects into playful obstacles.",
+  "story_pt": "Desenvolvido pela Riedel Software Productions e publicado pela Hi-Tech Expressions em 1993, Tom & Jerry transforma a eterna perseguição dos desenhos em um jogo de plataforma 16 bits. No controle do camundongo Jerry, o jogador corre por bancadas de cozinha, cinemas e quartos cheios de brinquedos, jogando bolinhas de gude nos inimigos e fugindo das emboscadas de Tom. A perspectiva ampliada transforma objetos comuns da casa em obstáculos divertidos.",
+  "trivia_en": "This SNES game shares its title and premise closely with Riedel Software's earlier 1991 NES release, expanding it with bright 16-bit environments and boss encounters against Tom.",
+  "trivia_pt": "Este jogo de SNES herda o título e a premissa da edição de NES de 1991 feita pelo mesmo estúdio, expandindo os cenários para os 16 bits e colocando Tom em confrontos de chefe.",
+  "x_to_y": [
+    {
+      "game": "Tom and Jerry",
+      "reason_en": "Regional catalog counterpart of the exact 1993 SNES cat-and-mouse platformer.",
+      "reason_pt": "Variante regional de catálogo deste mesmo jogo de plataforma de gato e rato de 1993.",
+      "type": "series"
+    },
+    {
+      "game": "Bugs Bunny Rabbit Rampage",
+      "reason_en": "Captures a similar Warner-era Saturday-morning cartoon chaos on the Super Nintendo.",
+      "reason_pt": "Captura um humor cartunesco parecido da era dos desenhos clássicos no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tom & Jerry",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

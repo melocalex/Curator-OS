@@ -1,0 +1,36 @@
+{
+  "dev": "SNK / Monolith",
+  "genre": "Fighting",
+  "hook_en": "Step onto Southtown's streets as Ryo or Robert to unleash Desperation Moves and battle-scarred brawls in SNK's 16-bit port.",
+  "hook_pt": "Lute nas ruas de Southtown com Ryo ou Robert usando Desperation Moves e rostos marcados pelos golpes neste port da SNK.",
+  "id": "snes_art_of_fighting",
+  "player_en": "Fighting-game historians value its SNES effort—keeping camera zoom and facial bruising—even if its stiff AI and smaller sprites trail the Neo Geo original.",
+  "player_pt": "Fãs de jogos de luta valorizam o esforço no SNES — mantendo o zoom de câmera e hematomas — ainda que a IA rígida e os sprites menores fiquem atrás do Neo Geo.",
+  "pub": "Takara",
+  "reception_en": "Admired in 1993 for squeezing SNK's huge Neo Geo sprites, zooming camera, and bonus stages onto SNES, though critics noted choppy animation compared to arcades.",
+  "reception_pt": "Admirado em 1993 por adaptar os sprites gigantes, o zoom e os bônus do Neo Geo ao SNES, embora críticos notassem animações menos fluidas que no arcade.",
+  "sources": "Libretro DB; Wikipedia (Art of Fighting (video game))",
+  "story_en": "Takara brought SNK's landmark 1992 Neo Geo fighter Art of Fighting to the Super NES in 1993. Following Kyokugenryu Karate disciples Ryo Sakazaki and Robert Garcia as they search Southtown for Ryo's kidnapped sister Yuri, it popularized spirit gauges, desperation super moves, and visible battle damage on fighters' faces.",
+  "story_pt": "A Takara trouxe o marcante jogo de luta da SNK para Neo Geo ao Super NES em 1993. Acompanhando os caratecas Ryo Sakazaki e Robert Garcia pelas ruas de Southtown em busca de Yuri, irmã sequestrada de Ryo, o título popularizou barras de espírito, golpes especiais desesperados e marcas visíveis de dano nos rostos.",
+  "trivia_en": "The SNES edition even includes a hidden versus-mode trick to unlock the full story roster—including boss Mr. Big and Mr. Karate—for head-to-head brawls.",
+  "trivia_pt": "A edição de SNES permite destravar todo o elenco do modo história — incluindo chefes como Mr. Big e Mr. Karate — para lutas contra outro jogador.",
+  "x_to_y": [
+    {
+      "game": "Art of Fighting 2 (SNES)",
+      "reason_en": "The 1994 follow-up expanding the playable roster and story of Southtown's fighters.",
+      "reason_pt": "A sequência que amplia o elenco jogável e a história dos lutadores de Southtown.",
+      "type": "series"
+    },
+    {
+      "game": "Fatal Fury 2 (SNES)",
+      "reason_en": "Fellow Takara-published 16-bit conversion of a classic SNK Neo Geo tournament brawler.",
+      "reason_pt": "Outra conversão 16-bit publicada pela Takara de um clássico de luta da SNK no Neo Geo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Art of Fighting",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

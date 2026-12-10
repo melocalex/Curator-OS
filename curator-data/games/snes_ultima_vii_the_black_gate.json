@@ -1,0 +1,43 @@
+{
+  "dev": "Origin Systems",
+  "genre": "Action",
+  "hook_en": "Confront a sinister cult gripping Britannia in this action-oriented SNES reimagining of Origin's classic 1992 PC epic.",
+  "hook_pt": "Enfrente um culto sinistro que ameaça Britannia nesta releitura voltada à ação do clássico épico de PC de 1992 no SNES.",
+  "id": "snes_ultima_vii_the_black_gate",
+  "player_en": "Collectors and RPG historians often examine it as a fascinating case study in how complex Western PC epics were condensed for 16-bit cartridges.",
+  "player_pt": "Colecionadores e historiadores de RPG costumam estudá-lo como um curioso exemplo de como épicos complexos de PC eram condensados para cartuchos 16-bit.",
+  "pub": "FCI",
+  "reception_en": "Reception was lukewarm compared to the celebrated MS-DOS release, as critics missed the open-ended sandbox freedom and multi-character party management.",
+  "reception_pt": "A recepção foi morna em comparação ao aclamado lançamento de MS-DOS, já que a crítica sentiu falta da liberdade sandbox e do gerenciamento completo de grupo.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Ultima VII: The Black Gate)",
+  "story_en": "Brought to the Super NES in 1994 as Ultima VII: The Black Gate, this port distills Origin Systems' expansive 1992 PC RPG into a streamlined solo adventure. Players guide the Avatar through Britannia's towns and dungeons in real-time overhead skirmishes, gathering clues about the Fellowship—a seemingly benevolent organization hiding a dark cosmic agenda. Though scaled down in scope to fit SNES cartridge limits, it preserves the ominous storyline and recognizable Britannia landmarks.",
+  "story_pt": "Trazido ao Super NES em 1994 como Ultima VII: The Black Gate, este port condensa o vasto RPG de PC de 1992 da Origin Systems em uma aventura solo mais direta. O jogador conduz o Avatar por cidades e masmorras em confrontos em tempo real vistos de cima, reunindo pistas sobre a Irmandade — uma organização aparentemente filantrópica que oculta planos sombrios. Mesmo reduzido em escala para caber no cartucho, o jogo mantém a trama inquietante e os locais icônicos de Britannia.",
+  "trivia_en": "In Ultima lore, the Fellowship's emblem and Guardian's red visage later tied directly into Origin's broader franchise—including subtle nods to Electronic Arts after its 1992 acquisition.",
+  "trivia_pt": "Na mitologia da série, os símbolos da Irmandade e a própria trama de Ultima VII escondiam sátiras ácidas à aquisição da Origin Systems pela Electronic Arts em 1992.",
+  "x_to_y": [
+    {
+      "game": "Ultima: The False Prophet",
+      "reason_en": "The preceding chapter in the SNES Ultima library with traditional turn-based RPG combat.",
+      "reason_pt": "O capítulo anterior da série no SNES, focado em combate tradicional por turnos.",
+      "type": "series"
+    },
+    {
+      "game": "Ultima: Runes of Virtue II",
+      "reason_en": "Overhead real-time dungeon crawling set in the same Britannia universe.",
+      "reason_pt": "Exploração de masmorras em tempo real situada no mesmo universo de Britannia.",
+      "type": "series"
+    },
+    {
+      "game": "Illusion of Gaia",
+      "reason_en": "Story-driven SNES action-RPG featuring solo real-time combat and mysterious cults.",
+      "reason_pt": "RPG de ação narrativo do SNES com combate solo em tempo real e mistérios antigos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ultima VII - The Black Gate",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

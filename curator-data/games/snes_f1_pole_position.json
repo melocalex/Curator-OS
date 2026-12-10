@@ -1,0 +1,37 @@
+{
+  "dev": "Human Entertainment",
+  "genre": "Racing",
+  "hook_en": "Fine-tune wings, gear ratios, and pit strategies across the official 1992 Formula One Grand Prix calendar.",
+  "hook_pt": "Ajuste aerofólios, marchas e estratégia de pit stop ao longo do calendário oficial de Fórmula 1 de 1992.",
+  "id": "snes_f1_pole_position",
+  "player_en": "Motorsport fans respect its authentic 1992 F1 driver lineup and detailed car setup menus, despite modest Mode 7 graphics.",
+  "player_pt": "Fãs de automobilismo respeitam o elenco oficial da F1 de 1992 e os ajustes detalhados do carro, apesar do visual discreto em Mode 7.",
+  "pub": "Ubisoft",
+  "reception_en": "Praised for official FIA licensing and deep tuning options for a console racer, though critics noted unforgiving cornering physics.",
+  "reception_pt": "Elogiado pela licença oficial da FIA e pelas opções profundas de acerto para um console, embora a crítica tenha apontado física de curvas exigente.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (F1 Pole Position (video game))",
+  "story_en": "Developed by Human Entertainment (originally as Human Grand Prix in Japan) and published internationally by Ubisoft, F1 Pole Position brings full 1992 Formula One teams, tracks, and drivers to the SNES. Players tweak front and rear wings, tires, and transmission settings before tackling 16 real-world circuits.",
+  "story_pt": "Desenvolvido pela Human Entertainment (originalmente Human Grand Prix no Japão) e publicado no Ocidente pela Ubisoft, F1 Pole Position traz equipes, circuitos e pilotos oficiais da temporada 1992 de Fórmula 1 ao SNES. O jogador ajusta asas, pneus e câmbio antes de encarar as 16 pistas reais do campeonato.",
+  "trivia_en": "In the Japanese release, Michael Andretti's slot was adjusted in Western versions—and across different regional editions, legendary drivers like Ayrton Senna appeared depending on licensing.",
+  "trivia_pt": "O jogo teve ajustes de pilotos entre a edição japonesa e a ocidental conforme os direitos de imagem da temporada de 1992.",
+  "x_to_y": [
+    {
+      "game": "F1 Pole Position 2",
+      "reason_en": "Expands Human Entertainment's SNES F1 formula with updated 1993 season rosters and polish.",
+      "reason_pt": "Expande a fórmula de F1 da Human Entertainment no SNES com o grid atualizado de 1993 e melhorias.",
+      "type": "series"
+    },
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Another tactical 16-bit Formula One sim featuring pit stops, weather, and circuit tuning.",
+      "reason_pt": "Outro simulador tático de Fórmula 1 em 16 bits com pit stops, clima e acerto de pista.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "F1 Pole Position",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

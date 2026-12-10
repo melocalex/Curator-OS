@@ -1,0 +1,42 @@
+{
+  "dev": "Polygames",
+  "genre": "Sports",
+  "hook_en": "Real-world PGA pros and lush championship fairways meet classic 16-bit swing precision in EA Sports' 1996 console fairway outing.",
+  "hook_pt": "Profissionais reais do circuito e belos campos de campeonato se unem à precisão clássica de 16-bit nesta edição de 1996 da EA Sports.",
+  "id": "snes_pga_tour_96",
+  "player_en": "Players highlight its straightforward tournament structure and forgiving, reliable mechanics compared to clunkier 16-bit golf games.",
+  "player_pt": "Jogadores destacam a estrutura direta dos torneios e a mecânica confiável em comparação com títulos de golfe mais travados da época.",
+  "pub": "EA Sports",
+  "reception_en": "Critics noted that the SNES edition felt dated next to the PlayStation and 3DO versions, yet praised its steady, playable golf fundamentals.",
+  "reception_pt": "Críticos observaram que a versão de SNES parecia modesta diante das edições de PlayStation e 3DO, mas elogiaram a solidez da jogabilidade.",
+  "sources": "Libretro DB · Wikipedia (PGA Tour 96)",
+  "story_en": "Released under the EA Sports banner in 1996, PGA Tour 96 saw the Super Nintendo version developed by Polygames while other studios handled PlayStation, PC, and 3DO editions. It brought updated pro rosters, multiple authentic PGA Tour courses, and customizable weather and tournament settings to the 16-bit console.",
+  "story_pt": "Lançado sob o selo EA Sports em 1996, PGA Tour 96 teve sua versão de Super Nintendo desenvolvida pela Polygames, enquanto outros estúdios cuidaram das edições de PlayStation, PC e 3DO. O jogo trouxe elenco atualizado de golfistas, campos oficiais da liga e opções de clima e torneio ajustáveis.",
+  "trivia_en": "Across its many platforms, PGA Tour 96 was built by five different external development studios—with Polygames handling the SNES port specifically.",
+  "trivia_pt": "Entre todas as plataformas em que saiu, PGA Tour 96 envolveu cinco estúdios diferentes de desenvolvimento — cabendo à Polygames a edição de SNES.",
+  "x_to_y": [
+    {
+      "game": "PGA Tour Golf",
+      "reason_en": "Where EA's console PGA Tour golf series first teed off on the SNES.",
+      "reason_pt": "Onde a série de golfe da EA deu sua primeira tacada no Super Nintendo.",
+      "type": "series"
+    },
+    {
+      "game": "PGA European Tour",
+      "reason_en": "Sister 1996 SNES release built on the same EA golf engine with European courses.",
+      "reason_pt": "Lançamento irmão de 1996 no SNES com a mesma base de jogabilidade em campos europeus.",
+      "type": "series"
+    },
+    {
+      "game": "Super Alfred Chicken",
+      "reason_en": "If you want something completely different, try Pebble Beach Golf Links? Better yet, True Golf Classics: Pebble Beach Golf Links!",
+      "reason_pt": "Se busca outro desafio realista de golfe em 16-bit com foco em campos famosos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "PGA Tour 96",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

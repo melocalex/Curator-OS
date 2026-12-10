@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Action",
+  "hook_en": "Pilot three fusing starfighters vertically into alien bio-tunnels in Namco's blistering arcade shooter port.",
+  "hook_pt": "Pilote três naves que se fundem verticalmente em túneis alienígenas nesta conversão frenética da Namco.",
+  "id": "sega_dangerous_seed",
+  "player_en": "Shmup fans enjoy its unusual three-ship health/fusion gimmick, punchy boss designs, and gritty FM-synth arcade energy.",
+  "player_pt": "Fãs de navinha curtem o sistema incomum de três naves que se acoplam, os chefes marcantes e a energia pesada do som FM.",
+  "pub": "Namco",
+  "reception_en": "Well liked by Japanese Mega Drive shoot-'em-up players as a faithful, intense early-era conversion of Namco's 1989 coin-op.",
+  "reception_pt": "Bem recebido pelos fãs japoneses de shoot 'em up no Mega Drive como uma conversão fiel e intensa do fliperama de 1989.",
+  "sources": "Libretro DB · Wikipedia (Dangerous Seed)",
+  "story_en": "Originally an arcade vertical shooter from 1989, Namco brought Dangerous Seed to the Japanese Mega Drive in 1990 with added polish for home play. Instead of standard extra lives, you pilot three distinct starfighters—Alpha, Beta, and Gamma—that deploy one after another or dock into a single super-vessel with devastating firepower.",
+  "story_pt": "Originalmente um arcade vertical de 1989, Dangerous Seed chegou ao Mega Drive japonês pelas mãos da Namco em 1990. Em vez de vidas comuns, o jogador comanda três naves distintas — Alpha, Beta e Gamma — que entram em sequência ou se acoplam em uma única supernave com poder de fogo devastador.",
+  "trivia_en": "If you survive all three ships intact to the later stages, their docked \"Moon Diver\" formation unlocks massive spread attacks across the screen.",
+  "trivia_pt": "Se você sobreviver com as três naves intactas até as fases mais avançadas, a fusão delas libera ataques amplos que varrem a tela inteira.",
+  "x_to_y": [
+    {
+      "game": "Phelios",
+      "reason_en": "Another early Namco arcade vertical shooter ported with style to the Sega Mega Drive.",
+      "reason_pt": "Outro shooter vertical inicial da Namco convertido com estilo dos fliperamas para o Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "M.U.S.H.A.",
+      "reason_en": "A premier 1990 Mega Drive vertical shoot-'em-up masterpiece for fans of relentless arcade action.",
+      "reason_pt": "Uma obra-prima dos shooters verticais de 1990 no Mega Drive para fãs de ação incessante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Dangerous Seed",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

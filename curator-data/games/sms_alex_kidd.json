@@ -1,0 +1,43 @@
+{
+  "dev": "Sega",
+  "genre": "Platformer",
+  "hook_en": "Punch through Miracle World, ride wild vehicles, and outsmart bosses at Rock-Paper-Scissors in Sega's quintessential 8-bit mascot adventure.",
+  "hook_pt": "Quebre pedras, pilote veículos malucos e encare chefes no Jokenpô na aventura 8-bits que definiu o Master System.",
+  "id": "sms_alex_kidd",
+  "player_en": "Retro fans celebrate its iconic soundtrack, secret shop items, and intense nostalgia—especially in Brazil and Europe where it came built into the console.",
+  "player_pt": "Jogadores nostálgicos exaltam a trilha sonora marcante, os itens secretos das lojas e o enorme carinho no Brasil, onde vinha na memória do console.",
+  "pub": "Sega / Tec Toy",
+  "reception_en": "Widely praised at launch for colorful visuals and inventive variety, it became the defining flagship title of the Master System era.",
+  "reception_pt": "Muito elogiado no lançamento pelos gráficos coloridos e variedade de mecânicas, tornou-se o maior símbolo da era Master System.",
+  "release_date": "1986-11-01",
+  "sources": "Libretro DB · Wikipedia (Alex Kidd in Miracle World) · Wikipedia PT",
+  "story_en": "Directed by Kotaro Hayashida and released in 1986, Alex Kidd in Miracle World introduced Sega's big-eared martial artist before Sonic arrived. Players guide Alex across Radaxian using his giant Shellcore punch, buying motorcycles, helicopters, and power bracelets along the way to rescue his kidnapped brother.",
+  "story_pt": "Dirigido por Kotaro Hayashida e lançado em 1986, Alex Kidd in Miracle World apresentou o primeiro grande mascote da Sega antes da chegada de Sonic. O jogador guia Alex por Radaxian quebrando blocos no soco e comprando motos, helicópteros e braceletes mágicos para resgatar seu irmão.",
+  "trivia_en": "Boss battles aren't settled with fists—you defeat Janken the Great's henchmen in high-stakes rounds of Rock-Paper-Scissors!",
+  "trivia_pt": "As lutas contra chefes não se resolvem na porrada, mas em partidas tensas de Pedra, Papel e Tesoura contra os capangas de Janken!",
+  "x_to_y": [
+    {
+      "game": "Alex Kidd in Shinobi World",
+      "reason_en": "Pairs Alex Kidd's playful 8-bit platforming with classic ninja parody action.",
+      "reason_pt": "Mistura o carisma de Alex Kidd com uma paródia divertida da ação ninja de Shinobi.",
+      "type": "series"
+    },
+    {
+      "game": "Wonder Boy in Monster Land",
+      "reason_en": "Shares the same vibrant Sega 8-bit charm with shop upgrades and brisk fantasy platforming.",
+      "reason_pt": "Traz o mesmo charme colorido da Sega 8-bits, com compras em lojas e plataforma ágil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sonic the Hedgehog (SMS)",
+      "reason_en": "The 8-bit platformer that succeeded Alex Kidd as Sega's flagship Master System mascot adventure.",
+      "reason_pt": "O sucessor espiritual que assumiu o posto de grande mascote do Master System na década seguinte.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1986",
+  "title": "Alex Kidd in Miracle World",
+  "platform": "SMS",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

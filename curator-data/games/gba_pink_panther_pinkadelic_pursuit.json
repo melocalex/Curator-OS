@@ -1,0 +1,36 @@
+{
+  "dev": "SuperEmpire Interactive",
+  "genre": "Platform",
+  "hook_en": "Guide the suave Pink Panther through mansions, pirate coves, and Inspector Clouseau chases in a cartoon caper!",
+  "hook_pt": "Guie a elegante Pantera Cor-de-Rosa por mansões, enseadas piratas e fugas do Inspetor Clouseau!",
+  "id": "gba_pink_panther_pinkadelic_pursuit",
+  "player_en": "Retro platformer fans enjoy its expressive cartoon animations, jazzy theme nods, and classic stealth-and-collectible stages.",
+  "player_pt": "Fãs de plataforma retrô curtem as animações expressivas de desenho animado, as referências ao tema de jazz e as fases com furtividade.",
+  "pub": "Wanadoo Edition",
+  "reception_en": "Looked upon warmly as a charming European mascot platformer, capturing the sly slapstick tone of the classic cartoons.",
+  "reception_pt": "Visto com simpatia como um simpático jogo de plataforma europeu, capturando o humor elegante e pastelão do desenho clássico.",
+  "sources": "Libretro DB",
+  "story_en": "Released alongside the PlayStation and PC editions in 2002 under Wanadoo Edition, Pink Panther: Pinkadelic Pursuit brought the smooth-talking feline to Game Boy Advance via SuperEmpire Interactive. Tasked with recovering his Uncle's hidden treasure in a haunted mansion, the Panther leaps across themed worlds while dodging Clouseau and traps.",
+  "story_pt": "Lançado em 2002 pela Wanadoo Edition ao lado das versões de PlayStation e PC, Pink Panther: Pinkadelic Pursuit levou o felino ao Game Boy Advance pela SuperEmpire Interactive. Em busca do tesouro escondido de seu tio em uma mansão, a Pantera salta por mundos temáticos escapando de Clouseau e armadilhas.",
+  "trivia_en": "While Etranges Libellules developed the 3D PlayStation and PC version, the GBA cartridge was built from the ground up as a dedicated 2D platformer.",
+  "trivia_pt": "Enquanto a Etranges Libellules criou a versão 3D de PlayStation e PC, o cartucho de GBA foi feito do zero como plataforma 2D.",
+  "x_to_y": [
+    {
+      "game": "Pink Goes to Hollywood",
+      "reason_en": "Another memorable 2D Pink Panther platformer spanning playful movie-set stages.",
+      "reason_pt": "Outro clássico de plataforma 2D da Pantera Cor-de-Rosa por cenários de cinema.",
+      "type": "series"
+    },
+    {
+      "game": "Inspector Gadget: Advance Mission",
+      "reason_en": "Shares that goofy French-linked cartoon detective vibe on GBA.",
+      "reason_pt": "Compartilha a mesma pegada divertida de desenho animado investigativo no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Pink Panther - Pinkadelic Pursuit",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

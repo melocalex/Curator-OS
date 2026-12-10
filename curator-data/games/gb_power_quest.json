@@ -1,0 +1,36 @@
+{
+  "dev": "Japan System Supply",
+  "genre": "Fighting / RPG",
+  "hook_en": "Build, upgrade, and pilot pocket-sized battle robots in Sunsoft and Capcom's inventive Game Boy Color fighting-RPG hybrid.",
+  "hook_pt": "Monte, melhore e pilote robôs de batalha em miniatura neste criativo híbrido de luta e RPG da Sunsoft e Capcom para Game Boy Color.",
+  "id": "gb_power_quest",
+  "player_en": "Cult GBC fans adore its Saturday-morning toy-battler premise, customizable robot parts, and surprisingly punchy 2D fighting mechanics.",
+  "player_pt": "Fãs cult do GBC adoram a premissa estilo anime de brinquedos de batalha, as peças personalizáveis dos robôs e o combate 2D surpreendentemente responsivo.",
+  "pub": "Capcom (JP) / Sunsoft (NA)",
+  "reception_en": "Praised by handheld enthusiasts for blending RPG town progression and equipment upgrades with genuine one-on-one fighting gameplay, standing out from standard GBC brawlers.",
+  "reception_pt": "Elogiado por entusiastas de portáteis por unir progressão de RPG em cidade e compra de peças com lutas um contra um de verdade, destacando-se entre os jogos de luta do GBC.",
+  "sources": "Wikipedia (Power Quest (video game))",
+  "story_en": "Developed by Japan System Supply and released in late 1998—published by Capcom in Japan as Gekitō Power Modeler and by Sunsoft in North America—Power Quest merges RPG adventure with 2D arcade fighting. Players roam town as Max, entering tournaments with customizable radio-controlled battle models called Power Modelers. Winning matches earns prize money for stronger parts, special moves, and upgraded frames as you aim for the national championship.",
+  "story_pt": "Desenvolvido pela Japan System Supply e lançado no fim de 1998 — pela Capcom no Japão como Gekitō Power Modeler e pela Sunsoft na América do Norte —, Power Quest funde RPG de aventura com luta arcade 2D. O jogador percorre a cidade como Max participando de torneios com mini-robôs controlados por rádio chamados Power Modelers. Cada vitória rende dinheiro para comprar peças melhores, golpes especiais e chassis avançados rumo ao campeonato nacional.",
+  "trivia_en": "It received only a very limited European release in July 1999, making PAL cartridges particularly sought after by Game Boy Color collectors.",
+  "trivia_pt": "O jogo teve um lançamento europeu extremamente limitado em julho de 1999, tornando os cartuchos PAL peças cobiçadas por colecionadores de Game Boy Color.",
+  "x_to_y": [
+    {
+      "game": "Custom Robo",
+      "reason_en": "Shares the irresistible fantasy of customizing miniature battling robots and entering town tournaments.",
+      "reason_pt": "Compartilha a fantasia irresistível de personalizar robôs em miniatura e disputar torneios pela cidade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Medabots: Metabee / Rokusho",
+      "reason_en": "Another beloved handheld robot-battling RPG where swapping parts defines your fighting strategy.",
+      "reason_pt": "Outro RPG portátil querido de batalhas entre robôs onde trocar peças define toda a sua estratégia.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Power Quest",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

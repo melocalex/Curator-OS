@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Platform / Compilation",
+  "hook_en": "Nintendo's ultimate 16-bit pack-in unites the four remastered NES classics with Super Mario World—and a brand-new Luigi sprite.",
+  "hook_pt": "O pacote definitivo de 16 bits da Nintendo reúne os quatro clássicos remasterizados do NES a Super Mario World — com direito a novo visual para Luigi.",
+  "id": "snes_super_mario_all_stars_super_mario_world",
+  "player_en": "Collectors prize this five-in-one cartridge as the single greatest SNES pack-in ever assembled, giving Luigi distinct tall-and-lean animations in Dinosaur Land.",
+  "player_pt": "Colecionadores consideram este cartucho 5 em 1 o maior pacote já montado para o SNES, especialmente pelos novos sprites altos e próprios de Luigi em Dinosaur Land.",
+  "pub": "Nintendo",
+  "reception_en": "Celebrated as unprecedented value in 1994, bundling five landmark platformers together as an irresistible Super NES console pack-in.",
+  "reception_pt": "Celebrado em 1994 por oferecer valor incomparável, reunindo cinco marcos históricos do gênero de plataforma em um cartucho de pacote do Super Nintendo.",
+  "sources": "Libretro DB · Wikipedia (Super Mario All-Stars)",
+  "story_en": "Released by Nintendo EAD in late 1994 as a Super NES console bundle in North America and Europe, Super Mario All-Stars + Super Mario World combines the 1993 four-game anthology with 1990's Super Mario World on a single cartridge. Beyond convenience, Nintendo tweaked Super Mario World so Luigi finally sported unique sprites and physics gestures instead of a simple green Mario recolor.",
+  "story_pt": "Lançado pela Nintendo EAD no fim de 1994 em pacotes com o Super Nintendo na América do Norte e Europa, Super Mario All-Stars + Super Mario World une a coletânea de 1993 ao clássico Super Mario World de 1990 em um único cartucho. Como bônus especial, a Nintendo redesenhou Luigi em Super Mario World com animações próprias, deixando de ser apenas um Mario verde.",
+  "trivia_en": "Never sold standalone at retail in Japan, this five-game cartridge gives Luigi unique fireball-spitting and Yoshi-riding animations not seen in the original 1990 Super Mario World.",
+  "trivia_pt": "Nunca vendido oficialmente no Japão, este cartucho 5 em 1 dá a Luigi animações inéditas ao cuspir bolas de fogo e montar no Yoshi que não existiam no Super Mario World original de 1990.",
+  "x_to_y": [
+    {
+      "game": "Super Mario All-Stars",
+      "reason_en": "The 1993 four-game NES remaster collection before Super Mario World joined the cart.",
+      "reason_pt": "A coletânea original de 1993 com os quatro jogos de NES antes da inclusão de Super Mario World.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario World 2: Yoshi's Island",
+      "reason_en": "The breathtaking 1995 sequel pushing SNES visuals and platforming creativity to historic heights.",
+      "reason_pt": "A sequência deslumbrante de 1995 que levou o visual e a criatividade do SNES a níveis históricos.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Mario All-Stars + Super Mario World",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Action",
+  "hook_en": "Draw fast, robot sheriff! Blast mechanical outlaws across a comedic Wild West in Nintendo's charming 1994 rail shooter.",
+  "hook_pt": "Saque rápido, xerife robô! Detone foras-da-lei mecânicos em um Velho Oeste bem-humorado neste charmoso jogo de tiro sobre trilhos da Nintendo.",
+  "id": "snes_tin_star",
+  "player_en": "Cult fans praise its witty robot-Western humor, crisp visuals, and compatibility with both the standard controller and the SNES Mouse or Super Scope.",
+  "player_pt": "Fãs cult elogiam o humor criativo de faroeste robótico, os gráficos caprichados e o suporte tanto ao controle padrão quanto ao SNES Mouse e à Super Scope.",
+  "pub": "Nintendo",
+  "reception_en": "Well liked by critics for its personality, snappy target shooting, and flexible control options, standing out as an overlooked gem in Nintendo's 1994 lineup.",
+  "reception_pt": "Bem recebido pela crítica pela personalidade própria, tiroteio ágil e variedade de controles, destacando-se como uma joia subestimada do catálogo da Nintendo em 1994.",
+  "sources": "Libretro DB · Wikipedia (Tin Star (video game))",
+  "story_en": "Developed by Software Creations and published by Nintendo in 1994, Tin Star blends Saturday-morning cartoon humor with classic gallery shooting. Players step into the boots of Sheriff Tin Star, a clockwork lawman defending East Driftwood across seven chaotic days against the villainous Bad Oil Gang—led by Black Bart and the Johnson Brothers. Its mix of first-person shooting ranges and third-person horseback chases feels crisp whether played with a pad, SNES Mouse, or Super Scope light gun.",
+  "story_pt": "Desenvolvido pela Software Creations e publicado pela Nintendo em 1994, Tin Star combina humor de desenho animado com tiro ao alvo em estilo arcade. O jogador assume o papel do xerife Tin Star, um robô da lei que defende a cidade de East Driftwood durante sete dias caóticos contra a gangue Bad Oil, liderada por Black Bart. A mistura de tiroteios em primeira pessoa e perseguições a cavalo funciona muito bem tanto no controle comum quanto com o SNES Mouse ou a pistola Super Scope.",
+  "trivia_en": "Tin Star supports all three major SNES aiming methods—the standard gamepad, the SNES Mouse, and the Super Scope—making it unusually versatile for a light-gun-style shooter.",
+  "trivia_pt": "Tin Star aceita os três métodos de mira do SNES — o controle tradicional, o SNES Mouse e a pistola Super Scope —, sendo incomumente versátil para o gênero.",
+  "x_to_y": [
+    {
+      "game": "Wild Guns",
+      "reason_en": "Another stellar SNES sci-fi Western gallery shooter packed with mechanical bosses.",
+      "reason_pt": "Outro excelente jogo de tiro no Velho Oeste futurista do SNES repleto de chefes mecânicos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Yoshi's Safari",
+      "reason_en": "Nintendo's flagship Super Scope first-person shooter full of bright 16-bit charm.",
+      "reason_pt": "O principal título da Nintendo para a Super Scope com o mesmo carisma colorido de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Tin Star",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

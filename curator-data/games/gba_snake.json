@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Arcade",
+  "hook_en": "Steer an ever-growing pixel serpent, gobble pellets, and avoid crashing into your own tail.",
+  "hook_pt": "Guie uma serpente crescente, devore pontos e evite colidir com a própria cauda no GBA.",
+  "id": "gba_snake",
+  "player_en": "Handheld fans treat Snake on GBA as a pure, timeless reflex test—perfect for two-minute score chases between bigger RPG sessions.",
+  "player_pt": "Fãs de portáteis encaram Snake no GBA como um teste puro e atemporal de reflexos, ideal para partidas rápidas de pontuação entre jogos longos.",
+  "pub": "Unknown",
+  "reception_en": "As a minimalist arcade adaptation or homebrew-style GBA cartridge, it sits outside commercial review circuits while honoring one of gaming's oldest formulas.",
+  "reception_pt": "Como adaptação minimalista ou cartucho estilo homebrew no GBA, fica fora do circuito comercial tradicional enquanto homenageia uma das fórmulas mais antigas dos games.",
+  "release_date": "2000s",
+  "sources": "Curator OS GBA Catalog",
+  "story_en": "Drawing directly from the 1976 arcade classic Blockade and the late-1990s mobile phenomenon, this Game Boy Advance Snake entry distills gameplay down to pure spatial survival. With each pellet eaten, the serpent stretches across the grid, turning wide turns into tight traps where a single misstep ends the run.",
+  "story_pt": "Inspirado diretamente no clássico arcade Blockade de 1976 e na febre dos celulares do fim dos anos 1990, este Snake no Game Boy Advance reduz a jogabilidade à sobrevivência espacial pura. A cada ponto comido, a serpente cresce na tela e transforma curvas folgadas em armadilhas sem margem para erro.",
+  "trivia_en": "Snake-style grid games predate home consoles, yet Nokia's 1997 pre-installed mobile edition cemented the formula for an entire generation of handheld players.",
+  "trivia_pt": "Jogos no estilo Snake antecedem os consoles domésticos, mas a versão pré-instalada nos celulares Nokia em 1997 consagrou a fórmula para toda uma geração.",
+  "x_to_y": [
+    {
+      "game": "Denki Blocks!",
+      "reason_en": "Smart, addictive grid-based GBA puzzle game built for quick sessions.",
+      "reason_pt": "Quebra-cabeça inteligente em grade no GBA pensado para partidas rápidas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ChuChu Rocket!",
+      "reason_en": "Frantic grid-direction reflexes turned into classic GBA arcade chaos.",
+      "reason_pt": "Reflexos frenéticos de direção em grade transformados em caos arcade no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000s",
+  "title": "Snake",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

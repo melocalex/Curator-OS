@@ -1,0 +1,43 @@
+{
+  "dev": "Jaleco",
+  "genre": "Fighting",
+  "hook_en": "Battle across a ruined metropolis in Jaleco's gritty 1993 tournament fighter packed with super moves and unlockable bosses.",
+  "hook_pt": "Lute em uma metrópole em ruínas neste jogo de luta visceral da Jaleco de 1993, repleto de golpes especiais e chefes selecionáveis.",
+  "id": "snes_tuff_e_nuff",
+  "player_en": "Fighting game collectors appreciate its chunky character sprites, atmospheric dark-alley stages, and hidden code that lets you play as the bosses.",
+  "player_pt": "Colecionadores de jogos de luta destacam os sprites robustos, os cenários sombrios de becos urbanos e o código secreto que libera os chefes no modo versus.",
+  "pub": "Jaleco",
+  "reception_en": "Reviews at launch noted its solid Street Fighter II-inspired mechanics and striking visual style, though some felt the four-character Story roster was small.",
+  "reception_pt": "Na época, a crítica destacou a mecânica sólida inspirada em Street Fighter II e o visual marcante, embora o elenco de apenas quatro lutadores no modo história tenha sido considerado enxuto.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Tuff E Nuff)",
+  "story_en": "Developed and published by Jaleco for the Super NES in 1993 under the Japanese title Dead Dance, Tuff E Nuff drops players into a post-apocalyptic city ruled by the ruthless King Jade. Story Mode lets players choose among four contenders—Bean, Kotono, Zazi, and Vortz—climbing a tower of six formidable bosses while powering up special attacks as matches progress. In Versus mode, all ten fighters become accessible, letting friends pit bruisers, cyborgs, and martial artists head-to-head.",
+  "story_pt": "Desenvolvido e publicado pela Jaleco para o Super NES em 1993 — chamado originalmente de Dead Dance no Japão —, Tuff E Nuff leva os jogadores a uma cidade pós-apocalíptica dominada pelo tirano King Jade. No modo história, é possível escolher entre quatro desafiantes — Bean, Kotono, Zazi e Vortz — para enfrentar seis chefes formidáveis enquanto seus golpes evoluem ao longo do torneio. Já no modo Versus, todos os dez lutadores ficam disponíveis para duelos locais.",
+  "trivia_en": "Jaleco's localizers swapped the dark Japanese title Dead Dance for the street-slang name Tuff E Nuff and tweaked character names and endings for Western audiences.",
+  "trivia_pt": "A localização ocidental trocou o título sombrio japonês Dead Dance pela gíria Tuff E Nuff e alterou nomes de personagens e finais para o público fora do Japão.",
+  "x_to_y": [
+    {
+      "game": "Fighter's History",
+      "reason_en": "Another 1993 SNES 1-on-1 fighter with distinct character gimmicks and arcade roots.",
+      "reason_pt": "Outro jogo de luta 1 contra 1 de 1993 no SNES com mecânicas próprias e pegada arcade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Street Fighter II Turbo: Hyper Fighting",
+      "reason_en": "The 16-bit arcade benchmark that shaped Tuff E Nuff's six-button combat feel.",
+      "reason_pt": "A referência máxima dos 16-bit que inspirou diretamente o combate de Tuff E Nuff.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "World Heroes",
+      "reason_en": "Colorful early-90s tournament fighter packed with eccentric boss personalities.",
+      "reason_pt": "Torneio de luta do início dos anos 90 repleto de personagens excêntricos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tuff E Nuff",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

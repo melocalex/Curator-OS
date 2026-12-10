@@ -1,0 +1,42 @@
+{
+  "dev": "High Score Productions",
+  "genre": "Sports",
+  "hook_en": "Call plays from expanded NFL playbooks with official teams and crisp passing windows in EA Sports' 1994 gridiron staple.",
+  "hook_pt": "Comande jogadas com times oficiais da NFL e janelas de passe precisas neste clássico do futebol americano da EA Sports em 1994.",
+  "id": "snes_madden_nfl_95",
+  "player_en": "Sports retro fans praise the introduction of real NFL teams with player names/numbers and the addition of crisp passing icons.",
+  "player_pt": "Fãs de esportes retrô elogiam a estreia dos times e elencos oficiais completos da NFL junto aos ícones práticos de passe.",
+  "pub": "Electronic Arts",
+  "reception_en": "Well-received by sports critics in 1994 for adding real NFL player numbers, smoother animations, and an updated playbook, though Genesis versions remained slightly faster.",
+  "reception_pt": "Bem recebido em 1994 pela inclusão de jogadores licenciados, animações mais fluidas e livro de jogadas ampliado, ainda que o Mega Drive mantivesse ritmo ligeiramente mais veloz.",
+  "sources": "Libretro DB · Wikipedia (Madden NFL '95)",
+  "story_en": "Released by EA Sports in 1994, Madden NFL 95 marked a milestone by securing both the NFL team license and the NFL Players Association license on consoles. Players could choose from all 28 NFL teams plus historic all-time squads, calling plays across Exhibition, Season, and Playoff modes. On SNES, High Score Productions refined the vertical field view with clearer receiver windows and expanded weather conditions.",
+  "story_pt": "Lançado pela EA Sports em 1994, Madden NFL 95 marcou época ao reunir pela primeira vez nos consoles as licenças oficiais das equipes e da associação de jogadores da NFL. Era possível jogar com os 28 times da liga e elencos históricos em partidas avulsas, temporadas e playoffs. No SNES, a High Score Productions aprimorou a visão vertical de campo com ícones mais claros para passes e variações climáticas.",
+  "trivia_en": "Madden NFL 95 was the first entry in the series to feature official NFLPA player licenses, though players were still identified by jersey numbers rather than full names on the SNES field.",
+  "trivia_pt": "Madden NFL 95 foi o primeiro da série com licença da associação de jogadores (NFLPA), embora no SNES os atletas ainda fossem identificados principalmente pelos números das camisas.",
+  "x_to_y": [
+    {
+      "game": "Madden NFL 96",
+      "reason_en": "Follows up a year later with Create-a-Player customization and refined tackles.",
+      "reason_pt": "A continuação do ano seguinte com criação de jogadores e jogabilidade refinada.",
+      "type": "series"
+    },
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "The SNES's beloved arcade-paced football classic if you prefer fast horizontal action.",
+      "reason_pt": "O grande clássico arcade de futebol americano no SNES para quem prefere ritmo veloz horizontal.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Play Action Football",
+      "reason_en": "Nintendo's early 16-bit gridiron offering with straightforward vertical playcalling.",
+      "reason_pt": "A aposta inicial da Nintendo no futebol americano 16 bits com jogadas verticais diretas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Madden NFL 95",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

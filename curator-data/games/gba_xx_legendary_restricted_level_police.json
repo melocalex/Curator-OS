@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Patrol chaotic streets in a bizarrely translated GBA archive entry whose literal English title defies all logic.",
+  "hook_pt": "Patrulhe ruas caóticas nesta entrada bizarra de catálogo do GBA cujo título traduzido ao pé da letra desafia qualquer lógica.",
+  "id": "gba_xx_legendary_restricted_level_police",
+  "player_en": "ROM archivists spot titles like this as telltale artifacts of unfiltered machine translation across obscure regional GBA catalogs.",
+  "player_pt": "Arquivistas de ROMs reconhecem títulos assim como marcas inconfundíveis de traduções automáticas sem revisão em catálogos regionais do GBA.",
+  "pub": "Unknown",
+  "reception_en": "With no verified Western retail counterpart under this literal name, there is no mainstream critical reception on record.",
+  "reception_pt": "Sem correspondente comercial ocidental verificado sob este nome literal, não existe recepção crítica registrada na imprensa tradicional.",
+  "sources": "Retro GBA ROM catalog archive",
+  "story_en": "\"XX legendary restricted-level police\" is an enigmatic machine-translated title preserved in bulk Game Boy Advance ROM catalogs. Representing a police-themed action or detective caper from Asian archives, its garbled English phrasing reflects automated translation of regional character strings rather than an official international release name.",
+  "story_pt": "\"XX legendary restricted-level police\" é um título enigmático traduzido por máquina e preservado em grandes catálogos de Game Boy Advance. Remetendo a uma aventura policial ou de ação vinda de acervos asiáticos, seu nome confuso em inglês resulta da tradução automática de termos regionais, e não de um lançamento internacional oficial.",
+  "trivia_en": "Automated catalog translators frequently rendered placeholder symbols like \"XX\" or rating tags literally into English game lists during the 2000s.",
+  "trivia_pt": "Tradutores automáticos de catálogos frequentemente convertiam símbolos como \"XX\" e etiquetas de classificação ao pé da letra em listas de jogos nos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "CT Special Forces",
+      "reason_en": "Delivers crisp, action-packed law-enforcement and counter-terrorist missions on GBA.",
+      "reason_pt": "Entrega missões policiais e táticas cheias de ação em 2D no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Inspector Gadget: Advance Mission",
+      "reason_en": "Offers lighthearted handheld police-gadget platforming on Game Boy Advance.",
+      "reason_pt": "Oferece plataforma leve com engenhocas policiais no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "XX legendary restricted-level police",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

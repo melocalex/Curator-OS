@@ -1,0 +1,37 @@
+{
+  "dev": "Aicom",
+  "genre": "Action",
+  "hook_en": "Drop bombs through alien labyrinths in a Bomberman spin-off disguised as a Blaster Master tale.",
+  "hook_pt": "Plante bombas por labirintos alienígenas em um derivado de Bomberman disfarçado de Blaster Master.",
+  "id": "gb_blaster_master_boy",
+  "player_en": "Remembered as a fun, brisk overhead bomb-action puzzle game once players get past its unexpected Blaster Master branding.",
+  "player_pt": "Lembrado como um jogo divertido e ágil de ação com bombas em visão aérea, depois que o jogador supera a surpresa do título Blaster Master.",
+  "pub": "Sunsoft",
+  "reception_en": "Received as a competent maze-bombing action title in 1991, though some fans expecting tank-driving Blaster Master gameplay were caught off guard.",
+  "reception_pt": "Recebido como um bom jogo de ação em labirintos com bombas em 1991, embora parte do público tenha estranhado a ausência do tanque clássico da série.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (Blaster Master Boy)",
+  "story_en": "Developed by Aicom and published by Sunsoft, this 1991 Game Boy release began life in Japan in 1990 as Bomber King: Scenario 2—a direct sequel to the NES action game RoboWarrior. When localized for North America as Blaster Master Boy (and Blaster Master Jr. in Europe), Sunsoft tied it to its hit tank series despite its top-down maze-bombing gameplay.",
+  "story_pt": "Desenvolvido pela Aicom e publicado pela Sunsoft, este título de 1991 no Game Boy nasceu no Japão em 1990 como Bomber King: Scenario 2 — continuação direta de RoboWarrior no NES. Ao localizá-lo no Ocidente como Blaster Master Boy (e Blaster Master Jr. na Europa), a Sunsoft o associou à sua famosa série de tanque, apesar da jogabilidade aérea de labirinto e bombas.",
+  "trivia_en": "Because Bomber King originated as a Hudson Soft / Bomberman spin-off on the MSX and NES, Blaster Master Boy is secretly a distant relative of the Bomberman universe!",
+  "trivia_pt": "Como Bomber King surgiu originalmente como um derivado de Bomberman no MSX e NES, Blaster Master Boy é secretamente um parente distante do universo Bomberman!",
+  "x_to_y": [
+    {
+      "game": "RoboWarrior (NES)",
+      "reason_en": "The 1987 NES precursor originally titled Bomber King in Japan.",
+      "reason_pt": "O precursor de 1987 no NES chamado originalmente de Bomber King no Japão.",
+      "type": "series"
+    },
+    {
+      "game": "Atomic Punk / Dynablaster (GB)",
+      "reason_en": "Classic Bomberman-style maze-bombing action on the original Game Boy.",
+      "reason_pt": "Ação clássica de labirinto com bombas no estilo Bomberman no Game Boy original.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Blaster Master Boy",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

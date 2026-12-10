@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports / Table",
+  "hook_en": "Line up bank shots and sink crisp trick combinations in a pocket-sized Game Boy Advance pool and cue sports entry.",
+  "hook_pt": "Calcule tabelas precisas e encaçape sequências limpas neste jogo de sinuca e bilhar de bolso para Game Boy Advance.",
+  "id": "gba_billiards",
+  "player_en": "Handheld table-sports fans enjoy GBA cue games for their relaxing top-down geometry, spin controls, and quick pick-up-and-play frames.",
+  "player_pt": "Fãs de esportes de mesa no portátil curtem jogos de sinuca no GBA pela geometria clara em visão superior, controle de efeito e partidas rápidas.",
+  "pub": "Unknown",
+  "reception_en": "Because the generic catalog title Billiards lacks confirmed developer and regional edition metadata here, no specific critical score can be attributed to this exact entry.",
+  "reception_pt": "Como o título genérico Billiards carece de metadados confirmados de estúdio e edição regional, não é possível atribuir uma nota crítica específica a este registro.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Listed plainly as Billiards in Game Boy Advance catalogs, this entry represents one of the handheld's overhead pool and cue-sports releases (such as Japan's Simple 2960 Tomodachi Series Vol. 3: Itsudemo Billiard or Western pocket-pool titles) whose specific retail build is unconfirmed in the provided metadata. Players adjust shot power, cue-ball spin, and angles across classic 8-ball, 9-ball, and trick-shot modes.",
+  "story_pt": "Listado simplesmente como Billiards em catálogos de Game Boy Advance, este registro representa um dos títulos de sinuca com visão superior do portátil (como os da série Simple no Japão ou edições ocidentais de bilhar), sem edição comercial confirmada nos metadados. O jogador ajusta força, efeito na bola branca e ângulos em modalidades como bola 8 e bola 9.",
+  "trivia_en": "Top-down 2D pool games translated effortlessly to Nintendo's 240×160 GBA screen, delivering silky-smooth physics without taxing the hardware.",
+  "trivia_pt": "Jogos de sinuca 2D com câmera superior se adaptavam com perfeição à tela de 240×160 do GBA, entregando física fluida sem exigir muito do hardware.",
+  "x_to_y": [
+    {
+      "game": "Virtual Kasparov (GBA)",
+      "reason_en": "Another clean, thoughtful GBA tabletop simulation built for portable sessions.",
+      "reason_pt": "Outra simulação de mesa limpa e estratégica pensada para sessões portáteis no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Side Pocket (SNES)",
+      "reason_en": "Sets the gold standard for colorful, jazzy 16-bit arcade billiards and trick shots.",
+      "reason_pt": "É a referência clássica da era 16 bits para bilhar arcade estiloso e tacadas especiais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Billiards",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

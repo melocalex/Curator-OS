@@ -1,0 +1,36 @@
+{
+  "dev": "Kemco",
+  "genre": "Strategy",
+  "hook_en": "Command customizable mech squads across real-time alien battlefields in the Game Boy Advance's first RTS.",
+  "hook_pt": "Comande esquadrões de robôs personalizáveis em campos de batalha alienígenas no primeiro jogo de estratégia em tempo real do GBA.",
+  "id": "gba_mech_platoon",
+  "player_en": "Strategy fans appreciate its ambitious D-pad control scheme, unit-part customization, and link-cable skirmishes.",
+  "player_pt": "Fãs de estratégia valorizam os controles engenhosos no direcional, a personalização de peças das unidades e as escaramuças via cabo link.",
+  "pub": "Kemco",
+  "reception_en": "Praised as a daring technical milestone for bringing full real-time strategy to GBA, though reviewers noted occasional sluggishness in heavy battles and D-pad cursor micro-management.",
+  "reception_pt": "Elogiado como um marco ousado por levar a estratégia em tempo real completa ao GBA, embora críticos tenham apontado lentidão em combates cheios e o desafio de controlar o cursor no direcional.",
+  "sources": "Libretro DB · Wikipedia (Mech Platoon)",
+  "story_en": "Mech Platoon (known in Japan as Kikaika Gunta: Mech Platoon) was developed and published by Kemco, launching in Japan in 2001 and reaching Western territories in 2002. Historically notable as the Game Boy Advance's very first real-time strategy game, it tasks players with harvesting resources, building bases, and assembling custom combat mechs. Its campaign spans multiple sci-fi fronts with distinct factions and upgradable chassis parts.",
+  "story_pt": "Mech Platoon (conhecido no Japão como Kikaika Gunta: Mech Platoon) foi desenvolvido e publicado pela Kemco, chegando ao Japão em 2001 e ao Ocidente em 2002. Marcante por ter sido o primeiro jogo de estratégia em tempo real do Game Boy Advance, desafia o jogador a coletar recursos, erguer bases e montar mechas de combate sob medida. A campanha atravessa frentes de ficção científica com facções distintas e peças aprimoráveis.",
+  "trivia_en": "Instead of relying solely on fixed unit rosters, Mech Platoon lets players combine different legs, arms, and weapons to tailor squads mid-campaign.",
+  "trivia_pt": "Em vez de depender apenas de unidades fixas, Mech Platoon permite combinar pernas, braços e armas diferentes para adaptar os esquadrões durante a campanha.",
+  "x_to_y": [
+    {
+      "game": "Advance Wars",
+      "reason_en": "Switches to turn-based tactics but shares the GBA's golden-era love for crisp military strategy.",
+      "reason_pt": "Muda para tática em turnos, mas compartilha o brilho da era de ouro estratégica do GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zone of the Enders: The Fist of Mars",
+      "reason_en": "Delivers gripping mech warfare on GBA through grid-based tactical RPG missions.",
+      "reason_pt": "Entrega intensas batalhas de mechas no GBA em missões de RPG tático por grade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Mech Platoon",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

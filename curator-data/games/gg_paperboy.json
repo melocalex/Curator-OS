@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex",
+  "genre": "Sports",
+  "hook_en": "Pedal through chaos, smash windows, and land papers on porches in Atari's delightfully ruthless arcade classic.",
+  "hook_pt": "Pedale pelo caos, quebre vidraças e acerte jornais nas varandas neste clássico implacável da Atari.",
+  "id": "gg_paperboy",
+  "player_en": "Old-school arcade fans enjoy its brisk score-chasing loop and wacky suburban hazards, though the Game Gear's tight screen makes sudden cars and dogs even trickier to dodge.",
+  "player_pt": "Fãs de arcade clássico curtem a caça por recordes e os perigos suburbanos malucos, embora a tela compacta torne carros e cachorros repentinos ainda mais traiçoeiros.",
+  "pub": "Tengen",
+  "reception_en": "Seen as a faithful, stripped-down handheld conversion of Atari's 1985 hit—fun in quick bursts, though visually modest compared to home-console and arcade versions.",
+  "reception_pt": "Visto como uma conversão portátil fiel e enxuta do sucesso de 1985 da Atari — divertida em partidas rápidas, ainda que simples visualmente diante dos consoles e fliperamas.",
+  "sources": "Libretro DB · Wikipedia (Paperboy (video game)) · Wikipedia PT",
+  "story_en": "Born in arcades from Atari Games in 1985 with actual bicycle handlebars on the cabinet, Paperboy reached the Game Gear in 1991 via British studio Tiertex and publisher Tengen. Riding through Easy Street, Middle Road, or Hard Way, players toss The Daily Sun onto subscribers' mailboxes while vandalizing non-subscribers' homes for bonus points. Surviving the week means dodging reckless drivers, sewer workers, runaway tires, and even the Grim Reaper.",
+  "story_pt": "Nascido nos fliperamas da Atari Games em 1985 com guidão de bicicleta no gabinete, Paperboy chegou ao Game Gear em 1991 pelo estúdio Tiertex e publicação da Tengen. Pedalando por três níveis de rua, o entregador arremessa o jornal The Daily Sun nas casas assinantes e pode quebrar janelas das demais por pontos extras. Sobreviver à semana exige desviar de motoristas barbeiros, bueiros abertos, pneus soltos e até da própria Morte.",
+  "trivia_en": "Despite its suburban bicycle theme, Paperboy became one of the most widely ported Atari coin-ops of the 1980s and 1990s, appearing on over a dozen home computers, consoles, and handhelds.",
+  "trivia_pt": "Apesar da premissa cotidiana de entregar jornais de bicicleta, Paperboy foi um dos arcades da Atari mais convertidos da história, passando por mais de uma dúzia de sistemas domésticos e portáteis.",
+  "x_to_y": [
+    {
+      "game": "Monster Truck Wars (Game Gear)",
+      "reason_en": "Overhead obstacle-dodging vehicle mayhem on the Game Gear.",
+      "reason_pt": "Corrida e desvios frenéticos sobre rodas em visão inclinada no Game Gear.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Paperboy (Arcade)",
+      "reason_en": "Atari's 1985 original featuring crisp isometric street art and real handlebar steering.",
+      "reason_pt": "O original de 1985 da Atari com arte isométrica nítida e controles em guidão real.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "Paperboy",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

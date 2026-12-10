@@ -1,0 +1,42 @@
+{
+  "dev": "Tose",
+  "genre": "Compilation",
+  "hook_en": "Two immortal Nintendo puzzle icons collide in one 16-bit cartridge featuring crisp remakes and a chaotic Mixed Match showdown.",
+  "hook_pt": "Dois ícones imortais de quebra-cabeça da Nintendo se unem em um só cartucho com visuais 16 bits e o frenético modo Mixed Match.",
+  "id": "snes_tetris_dr_mario",
+  "player_en": "Puzzle fans still pull this cartridge out for marathon local multiplayer nights, especially for the seamless swap between Tetris and Dr. Mario in Mixed Match.",
+  "player_pt": "Fãs de quebra-cabeça ainda recorrem ao cartucho para noites de disputa local, sobretudo pela troca instantânea entre Tetris e Dr. Mario no modo Mixed Match.",
+  "pub": "Nintendo",
+  "reception_en": "Warmly praised by critics for packaging two endlessly replayable classics with sharper SNES audio-visuals and an inventive head-to-head hybrid mode.",
+  "reception_pt": "Muito bem avaliado pela crítica por reunir dois clássicos infinitamente rejogáveis com visual e som aprimorados no SNES e um modo híbrido criativo para dois jogadores.",
+  "sources": "Libretro DB · Wikipedia (Tetris & Dr. Mario)",
+  "story_en": "Developed by Tose and published by Nintendo in late 1994 (and 1995 in PAL regions), Tetris & Dr. Mario bundles enhanced 16-bit remakes of the beloved NES and Game Boy puzzle hits. Beyond faithful solo play and split-screen two-player battles for both titles, the standout addition is \"Mixed Match,\" a competitive mode that shifts dynamically between clearing Tetris lines and matching Dr. Mario vitamin capsules within a single match.",
+  "story_pt": "Desenvolvido pela Tose e publicado pela Nintendo no fim de 1994 (e em 1995 na Europa), Tetris & Dr. Mario reúne versões 16 bits aprimoradas dos dois sucessos originais de NES e Game Boy. Além das partidas solo e duelos em tela dividida para cada jogo, o grande destaque é o modo \"Mixed Match\", no qual os dois competidores alternam dinamicamente entre montar linhas de Tetris e eliminar vírus em Dr. Mario na mesma partida.",
+  "trivia_en": "Surprisingly, Tetris & Dr. Mario was never released in Japan, where Tetris licensing was handled by Bullet-Proof Software instead of Nintendo.",
+  "trivia_pt": "Curiosamente, Tetris & Dr. Mario nunca foi lançado no Japão, onde os direitos de Tetris nos consoles pertenciam à Bullet-Proof Software e não à Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Tetris 2",
+      "reason_en": "A color-matching twist on the Tetris formula also brought to SNES by Tose and Nintendo.",
+      "reason_pt": "Uma variação focada em combinações de cores também levada ao SNES pela Tose e Nintendo.",
+      "type": "series"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Nintendo's lightning-fast SNES block-swapping puzzle masterpiece.",
+      "reason_pt": "A obra-prima frenética da Nintendo de combinar blocos no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kirby's Avalanche",
+      "reason_en": "Another addictive 16-bit Nintendo competitive falling-block puzzle battle.",
+      "reason_pt": "Outro duelo viciante de peças que caem da Nintendo na geração 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Tetris & Dr. Mario",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

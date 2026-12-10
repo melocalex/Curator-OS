@@ -1,0 +1,36 @@
+{
+  "dev": "Wolf Team",
+  "genre": "Action",
+  "hook_en": "Spin your turret, trigger recoil boosts, and level destructible battlefields in Wolf Team's ferocious 16-bit tank shooter.",
+  "hook_pt": "Gire a torre do tanque, use o recuo do disparo para ganhar impulso e arrase campos destrutíveis neste feroz jogo de ação da Wolf Team.",
+  "id": "sega_granada",
+  "player_en": "Action connoisseurs praise its omni-directional shooting freedom, huge multi-part boss tanks, and thunderous Motoi Sakuraba soundtrack.",
+  "player_pt": "Conhecedores de ação elogiam a liberdade de mira em todas as direções, os chefes gigantes articulados e a trilha sonora estrondosa de Motoi Sakuraba.",
+  "pub": "Renovation Products",
+  "reception_en": "Well received in 1990 for bringing fast, tactical X68000 tank action cleanly to the Mega Drive with standout audio and open-map design.",
+  "reception_pt": "Bem recebido em 1990 por levar a ação tática veloz do X68000 ao Mega Drive com som de destaque e mapas abertos.",
+  "sources": "Libretro DB · Wikipedia (Granada (video game))",
+  "story_en": "Originally released by Wolf Team for Japan's Sharp X68000 computer in April 1990, Granada quickly stormed onto the Mega Drive/Genesis later that year via Renovation Products. Set during a futuristic 2016 African resource war, players pilot the agile Maneuver Cepter tank \"Granada,\" locking turret fire angles while dodging and blasting sprawling open-arena targets.",
+  "story_pt": "Lançado originalmente pela Wolf Team para o computador japonês Sharp X68000 em abril de 1990, Granada chegou rapidamente ao Mega Drive no mesmo ano pela Renovation Products. Ambientado em uma guerra futurista por minérios raros na África em 2016, o jogador pilota o ágil tanque Granada, travando a mira da torre enquanto destrói alvos em arenas abertas.",
+  "trivia_en": "Firing the heavy Blaster cannon while stationary actually knocks your tank backward—a physics quirk skilled players exploit for emergency dodges and speed boosts.",
+  "trivia_pt": "Disparar o canhão pesado Blaster parado empurra o tanque para trás — um detalhe de física que jogadores habilidosos usam para esquivas rápidas e ganhar impulso.",
+  "x_to_y": [
+    {
+      "game": "Sol-Deace (Sol-Feace)",
+      "reason_en": "Fellow Wolf Team Mega Drive shooter sharing Motoi Sakuraba's energetic music.",
+      "reason_pt": "Outro shooter da Wolf Team no Mega Drive com a música energética de Motoi Sakuraba.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Thunder Force II",
+      "reason_en": "Pairs classic Mega Drive top-down open-map blasting with intense boss duels.",
+      "reason_pt": "Combina fases aéreas abertas e tiroteios intensos contra chefes no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Granada",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Core Design",
+  "genre": "Action",
+  "hook_en": "Belly-bump dinosaurs and hurl giant boulders as caveman Chuck Rock on a prehistoric quest to rescue your wife Ophelia.",
+  "hook_pt": "Dê barrigadas em dinossauros e arremesse pedregulhos como o homem das cavernas Chuck Rock para resgatar sua esposa Ophelia.",
+  "id": "SMS_chuck_rock",
+  "player_en": "Players fondly recall its goofy caveman animations and upbeat theme tune, even if its stiff jumping physics feel decidedly European 90s.",
+  "player_pt": "Jogadores lembram com bom humor das animações cartunescas e da música contagiante, apesar dos saltos típicos de plataformas europeus dos anos 90.",
+  "pub": "Virgin Games",
+  "reception_en": "Well received for its slapstick humor and expressive character art, successfully bringing Core Design's Amiga platformer to 8-bit Sega hardware.",
+  "reception_pt": "Bem recebido pelo humor pastelão e visual expressivo, adaptando com competência o clássico de Amiga da Core Design aos 8-bits da Sega.",
+  "sources": "Libretro DB · Wikipedia (Chuck Rock)",
+  "story_en": "Originally created by British studio Core Design for the Amiga and Atari ST in 1991, Chuck Rock bounded onto the Master System via Virgin Games. Players control a pot-bellied Neanderthal who fights off dinosaurs and rival Gary Gritter using gut-bashes, flying kicks, and heavy rocks that double as stepping stones.",
+  "story_pt": "Criado pelo estúdio britânico Core Design para Amiga e Atari ST em 1991, Chuck Rock chegou ao Master System pelas mãos da Virgin Games. No controle de um neandertal barrigudo, o jogador encara dinossauros e o rival Gary Gritter com barrigadas, voadoras e pedras que também servem de apoio.",
+  "trivia_en": "Chuck's rock band opening—complete with stone guitars—became one of Core Design's signature comedic flourishes of the early '90s.",
+  "trivia_pt": "A abertura com a banda de rock pré-histórica do Chuck virou uma das marcas registradas do humor da Core Design no início dos anos 90.",
+  "x_to_y": [
+    {
+      "game": "Chuck Rock II - Son of Chuck (SMS)",
+      "reason_en": "Passes the prehistoric club to Chuck's toddler son with brighter visuals and rideable dinos.",
+      "reason_pt": "Passa o bastão ao filho pequeno de Chuck, com visual mais colorido e dinossauros montáveis.",
+      "type": "series"
+    },
+    {
+      "game": "Bonk's Adventure / Joe & Mac (16-bit/8-bit)",
+      "reason_en": "Wait—on SMS specifically, Bonanza Bros. or Asterix share similar quirky European/cartoony platforming charm.",
+      "reason_pt": "Asterix no Master System entrega o mesmo charme cartunesco europeu com humor e ação lateral.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Chuck Rock",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

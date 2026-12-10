@@ -1,0 +1,36 @@
+{
+  "dev": "IGS",
+  "genre": "Beat'em Up",
+  "hook_en": "Wield magic, summon monstrous allies, and slash through dark fantasy realms as warrior heroine Dahna.",
+  "hook_pt": "Conjure magias, invoque aliados monstruosos e corte inimigos por reinos sombrios como a guerreira Dahna.",
+  "id": "sega_dahna_megami_tanjou",
+  "player_en": "Import enthusiasts praise its moody anime cutscenes, horseback stages, and unapologetic dark-fantasy brutality.",
+  "player_pt": "Entusiastas de importados elogiam as cenas de anime sombrias, a fase a cavalo e a brutalidade de fantasia medieval sem rodeios.",
+  "pub": "IGS",
+  "reception_en": "Praised in import circles as an underrated early Mega Drive action-platformer with impressive atmosphere for 1991, though rough around the edges.",
+  "reception_pt": "Elogiado no circuito de importação como um título subestimado de 1991 com ótima atmosfera para a época, embora um pouco rústico na jogabilidade.",
+  "sources": "Libretro DB · Wikipedia (Dahna: Megami Tanjō)",
+  "story_en": "Released exclusively in Japan and South Korea in 1991 by IGS, Dahna: Megami Tanjō blends side-scrolling hack-and-slash action with dark-fantasy storytelling. Captured as a child when an evil sorceress razed her village, Dahna escapes years later and battles monsters on foot and horseback with sword strikes and screen-clearing summons.",
+  "story_pt": "Lançado exclusivamente no Japão e na Coreia do Sul em 1991 pela IGS, Dahna: Megami Tanjō mistura ação lateral de espada com narrativa de fantasia sombria. Capturada na infância após uma feiticeira destruir sua aldeia, Dahna foge anos depois e enfrenta monstros a pé e a cavalo com golpes de espada e invocações mágicas.",
+  "trivia_en": "In a striking detail for 1991 console games, Dahna's sword slashes leave visible blood splatters, and she can ride both a horse and an armored giant.",
+  "trivia_pt": "Em um detalhe marcante para consoles de 1991, os golpes da espada de Dahna exibem respingos de sangue, e ela chega a cavalgar e montar um gigante encouraçado.",
+  "x_to_y": [
+    {
+      "game": "Alisia Dragoon",
+      "reason_en": "Another acclaimed Mega Drive dark-fantasy action-platformer starring a magical heroine with creature allies.",
+      "reason_pt": "Outro aclamado jogo de ação e fantasia do Mega Drive estrelado por uma heroína com criaturas aliadas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Golden Axe II",
+      "reason_en": "Classic Sega sword-and-sorcery combat with magic-casting warriors on the same console.",
+      "reason_pt": "Combate clássico de espada e feitiçaria da Sega no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Dahna - Megami Tanjou",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

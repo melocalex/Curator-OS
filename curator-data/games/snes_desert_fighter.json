@@ -1,0 +1,36 @@
+{
+  "dev": "Opus / SETA",
+  "genre": "Shooter",
+  "hook_en": "Pilot an A-10 Thunderbolt over isometric desert battlefields to neutralize Scud launchers and enemy radar.",
+  "hook_pt": "Pilote um caça A-10 Thunderbolt sobre desertos em visão isométrica para destruir radares e lançadores inimigos.",
+  "id": "snes_desert_fighter",
+  "player_en": "Military-sim fans praise its impressive Mode 7 mission briefings, authentic aircraft handling, and tense strategic target runs.",
+  "player_pt": "Fãs de ação militar elogiam as apresentações de missão em Mode 7, o controle técnico do avião e a tensão tática para destruir os alvos certos.",
+  "pub": "System 3 Software",
+  "reception_en": "Quietly admired by flight-action fans for packing genuine tactical depth into an isometric SNES arcade shooter.",
+  "reception_pt": "Admirado discretamente por fãs de aviação por trazer profundidade tática genuína a um shooter isométrico de SNES.",
+  "sources": "Libretro DB · Wikipedia (A.S.P. Air Strike Patrol) · Wikipedia PT",
+  "story_en": "Developed by Japanese studio Opus for SETA and adapted for Europe in 1995 by System 3 under the title Desert Fighter, this is the PAL counterpart to A.S.P. Air Strike Patrol. Loosely inspired by Desert Storm air campaigns, players fly an A-10 Thunderbolt II or F-15E Strike Eagle across isometric desert grids to cripple supply lines and radar installations. Mission briefings map objectives in rotating Mode 7 terrain before launching players into precision bombing runs.",
+  "story_pt": "Desenvolvido pelo estúdio japonês Opus para a SETA e adaptado para a Europa em 1995 pela System 3 sob o nome Desert Fighter, este é o lançamento europeu de A.S.P. Air Strike Patrol. Inspirado nas campanhas aéreas da Guerra do Golfo, o jogo coloca você no comando de um A-10 Thunderbolt II ou F-15E Strike Eagle em mapas isométricos no deserto. Antes de cada incursão, mapas em Mode 7 detalham os alvos estratégicos que precisam ser neutralizados.",
+  "trivia_en": "Unlike twitchy coin-op shooters, Desert Fighter requires managing fuel, altitude, and real reconnaissance photos before bombing mobile Scud launchers.",
+  "trivia_pt": "Diferente dos jogos de nave puramente arcade, Desert Fighter exige controle de combustível, altitude e leitura de fotos de reconhecimento antes de bombardear os alvos.",
+  "x_to_y": [
+    {
+      "game": "A.S.P.: Air Strike Patrol",
+      "reason_en": "The North American release of the exact same SETA/Opus tactical isometric jet shooter.",
+      "reason_pt": "A versão norte-americana do mesmo shooter tático isométrico da SETA e Opus.",
+      "type": "series"
+    },
+    {
+      "game": "Desert Strike: Return to the Gulf",
+      "reason_en": "EA's blockbuster isometric Gulf War helicopter shooter sharing similar tactical desert raids.",
+      "reason_pt": "O grande sucesso isométrico da EA com missões táticas de helicóptero no deserto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Desert Fighter",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Action",
+  "hook_en": "Brace for dark shadows and street-level clashes in this obscure translated-title entry from GBA archives.",
+  "hook_pt": "Encare sombras sombrias e confrontos intensos neste registro obscuro traduzido dos acervos de GBA.",
+  "id": "gba_night_devil",
+  "player_en": "Retro catalog hunters mainly encounter this title while browsing multi-language GBA preservation lists and bootleg-era compilations.",
+  "player_pt": "Exploradores de acervos retrô encontram esse nome principalmente ao navegar por listas multilíngues de preservação do GBA.",
+  "pub": "",
+  "reception_en": "Lacks documented mainstream reviews due to its status as an unofficial or machine-translated catalog listing.",
+  "reception_pt": "Não possui análises documentadas na mídia tradicional por figurar como um título de catálogo com tradução não oficial.",
+  "sources": "Retro Archive Catalog",
+  "story_en": "Appearing in international GBA archive lists under the literal English title \"Night Devil,\" this entry reflects the era of Chinese-to-English ROM catalog translations. Featuring dark action-platforming motifs common to early-2000s superhero and gothic tie-ins, its exact commercial lineage remains tied to regional naming quirks.",
+  "story_pt": "Presente em listas internacionais de acervos do GBA sob o título literal \"Night Devil\", esta entrada reflete a era das traduções de catálogos asiáticos para o inglês. Com temática sombria de ação e plataforma típica dos anos 2000, sua origem comercial exata mistura convenções regionais de nomenclatura.",
+  "trivia_en": "Many GBA titles featuring nocturnal heroes or demons had their names condensed into dramatic two-word English labels in fan-compiled ROM packs.",
+  "trivia_pt": "Vários jogos de GBA com heróis noturnos ou demônios tiveram seus nomes condensados em rótulos dramáticos de duas palavras em coletâneas de fãs.",
+  "x_to_y": [
+    {
+      "game": "Daredevil",
+      "reason_en": "A gritty 2003 GBA action-platformer starring the Man Without Fear.",
+      "reason_pt": "Um jogo sombrio de ação e plataforma de 2003 no GBA estrelado pelo Demolidor.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Castlevania: Circle of the Moon",
+      "reason_en": "The quintessential gothic nocturnal action adventure on Game Boy Advance.",
+      "reason_pt": "A aventura gótica noturna definitiva do Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Night Devil",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

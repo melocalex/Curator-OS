@@ -1,0 +1,42 @@
+{
+  "dev": "Park Place Productions / The Software Toolworks",
+  "genre": "Board Game",
+  "hook_en": "Pack a grandmaster-caliber chess tutor in your pocket with adjustable difficulty and classic board views.",
+  "hook_pt": "Leve um tutor de xadrez de nível mestre no bolso com dificuldade ajustável e tabuleiros clássicos.",
+  "id": "gb_the_chessmaster",
+  "player_en": "Portable chess players praise its clean piece readability on the dot-matrix screen and handy teaching hints.",
+  "player_pt": "Jogadores de xadrez portátil elogiam a ótima legibilidade das peças na tela do Game Boy e as dicas úteis de aprendizado.",
+  "pub": "Hi Tech Expressions / Mindscape",
+  "reception_en": "Well received as a solid, no-nonsense portable edition of the popular PC chess trainer, though CPU thinking times lengthen on higher skill levels.",
+  "reception_pt": "Bem recebido como uma edição portátil sólida e prática do famoso treinador de xadrez para PC, embora a IA demore mais para pensar nos níveis altos.",
+  "sources": "Curated Retro Knowledge",
+  "story_en": "Released for the Game Boy in 1991, The Chessmaster brought The Software Toolworks' flagship computer chess franchise to Nintendo's handheld via developer Park Place Productions. Designed for both newcomers and seasoned club players, it packs 16 difficulty levels, move-hint coaching, take-back options, and even a two-player pass-and-play mode. Its crisp monochrome board proved the Game Boy could handle serious tabletop thinking on the move.",
+  "story_pt": "Lançado para Game Boy em 1991, The Chessmaster trouxe a principal franquia de xadrez para computadores da Software Toolworks ao portátil da Nintendo por meio da Park Place Productions. Pensado para iniciantes e veteranos, oferece 16 níveis de dificuldade, dicas de jogadas, opção de desfazer movimentos e modo para dois jogadores no mesmo aparelho. O tabuleiro monocromático nítido provou que o portátil comportava estratégia séria em viagem.",
+  "trivia_en": "On the highest difficulty levels, the Game Boy's modest 4.19 MHz processor can take several minutes—or even longer—to calculate a single counter-move.",
+  "trivia_pt": "Nos níveis de dificuldade mais altos, o modesto processador de 4,19 MHz do Game Boy pode levar vários minutos para calcular uma única resposta.",
+  "x_to_y": [
+    {
+      "game": "Chessmaster (NES)",
+      "reason_en": "The 8-bit home console counterpart offering similar teaching tools and classic tournament play.",
+      "reason_pt": "A contraparte de console de 8 bits com ferramentas de ensino semelhantes e partidas clássicas.",
+      "type": "series"
+    },
+    {
+      "game": "Ishido: The Way of Stones",
+      "reason_en": "Another calm, deeply strategic tabletop board game adapted cleanly for the original Game Boy.",
+      "reason_pt": "Outro jogo de tabuleiro calmo e altamente estratégico adaptado com clareza para o Game Boy original.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris (GB)",
+      "reason_en": "Essential original Game Boy tabletop brainpower for players wanting crisp monochrome strategy.",
+      "reason_pt": "Raciocínio essencial do Game Boy original para quem busca estratégia pura em tela monocromática.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "The Chessmaster",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

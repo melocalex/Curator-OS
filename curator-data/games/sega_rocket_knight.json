@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Action / Platformer",
+  "hook_en": "Fire up your jetpack and swing a blazing sword as Sparkster, Konami's armored opossum knight, in a dazzling 16-bit action showcase.",
+  "hook_pt": "Ligue o propulsor a jato e empunhe a espada reluzente com Sparkster, o gambá cavaleiro da Konami, em um espetáculo de ação nos 16 bits.",
+  "id": "sega_rocket_knight",
+  "player_en": "Mega Drive devotees rank Rocket Knight Adventures among Konami's absolute finest 16-bit achievements for its nonstop set pieces and tight rocket-boost controls.",
+  "player_pt": "Devotos do Mega Drive colocam Rocket Knight Adventures entre os maiores feitos da Konami nos 16 bits pela sequência ininterrupta de cenas épicas e controle preciso do propulsor.",
+  "pub": "Konami",
+  "reception_en": "Critically acclaimed in 1993 for pushing Genesis hardware with inventive boss battles, fluid parallax effects, and thrilling arcade pacing.",
+  "reception_pt": "Aclamado pela crítica em 1993 por explorar o Mega Drive com batalhas criativas contra chefes, belos efeitos de paralaxe e ritmo eletrizante de fliperama.",
+  "sources": "Libretro DB (Rocket Knight / Rocket Knight Adventures)",
+  "story_en": "Cataloged in some archival ROM sets as \"Rocket knight,\" Konami's beloved 1993 Mega Drive flagship Rocket Knight Adventures introduced Sparkster, a jetpack-wearing knight defending the Kingdom of Zebulos from the Devotindos Empire. Directed by Nobuya Nakazato—famed for Contra: Hard Corps—the game chains lava-surfing minecarts, towering mech duels, and aerial dogfights into one relentless ride. Charging Sparkster's rocket pack lets him ricochet off walls and slice straight through armored foes.",
+  "story_pt": "Catalogado em alguns acervos sob o nome curto \"Rocket knight\", Rocket Knight Adventures (1993) marcou a estreia arrebatadora de Sparkster, o cavaleiro de armadura com propulsor a jato que defende o reino de Zebulos do Império Devotindos. Dirigido por Nobuya Nakazato — o mesmo nome por trás de Contra: Hard Corps —, o jogo encadeia corridas em carrinhos de mina, duelos contra robôs gigantes e batalhas aéreas sem deixar o ritmo cair. Carregar o propulsor permite ricochetear em paredes e atravessar inimigos blindados.",
+  "trivia_en": "Sparkster's design was Konami's bid to craft a fresh 16-bit mascot capable of rivaling Sonic's speed with explosive Contra-style spectacle.",
+  "trivia_pt": "Sparkster nasceu como a aposta da Konami para criar um mascote de 16 bits capaz de rivalizar com a velocidade de Sonic usando o espetáculo explosivo típico de Contra.",
+  "x_to_y": [
+    {
+      "game": "Sparkster: Rocket Knight Adventures 2",
+      "reason_en": "The direct 1994 Mega Drive sequel adding new rocket maneuvers and emerald-powered transformations.",
+      "reason_pt": "A sequência direta de 1994 no Mega Drive, trazendo novas manobras a jato e transformação especial.",
+      "type": "series"
+    },
+    {
+      "game": "Contra: Hard Corps",
+      "reason_en": "Directed by the same Konami maestro, packed with relentless Mega Drive boss spectacle.",
+      "reason_pt": "Dirigido pelo mesmo mestre da Konami, repleto de chefes insanos no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Rocket knight",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

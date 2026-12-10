@@ -1,0 +1,43 @@
+{
+  "dev": "Audiogenic Software",
+  "genre": "Puzzle / Platform",
+  "hook_en": "Help Krusty herd runaway rats into Homer and Bart's zany contraptions across dozens of brain-teasing Fun House rooms!",
+  "hook_pt": "Ajude Krusty a conduzir ratos fugitivos até as engenhocas malucas de Homer e Bart por dezenas de salas cheias de enigmas!",
+  "id": "snes_krustys_super_funhous",
+  "player_en": "Simpsons and puzzle lovers enjoy its mix of action pie-throwing and spatial block rearranging across 16-bit stages.",
+  "player_pt": "Fãs dos Simpsons e de puzzles curtem a mistura de ação arremessando tortas com raciocínio espacial nos blocos em 16 bits.",
+  "pub": "Acclaim",
+  "reception_en": "Recognized as a bright, clever tie-in when most cartoon games relied on simple run-and-jump tropes, Krusty's Super Fun House earned warm praise across 16-bit platforms.",
+  "reception_pt": "Reconhecido como um licenciado inteligente em uma época dominada por jogos genéricos de plataforma, Krusty's Super Fun House colheu bons elogios nos 16 bits.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Krusty's Fun House)",
+  "story_en": "An alternate cartridge catalog entry for Acclaim and Audiogenic's 1992 puzzle-platformer Krusty's Super Fun House on the Super Nintendo. Players explore multi-level rooms, collect keys, blast snakes and pigs with custard pies, and rearrange obstacles so marching rats tumble straight into Simpson-themed extermination gadgets.",
+  "story_pt": "Um registro alternativo do catálogo para Krusty's Super Fun House, puzzle-plataforma de 1992 da Acclaim e Audiogenic no Super Nintendo. O jogador explora salas em vários andares, enfrenta cobras e porcos com tortas de creme e move blocos para direcionar os ratos às armadilhas temáticas dos Simpsons.",
+  "trivia_en": "In the 16-bit SNES edition, you can use the Super NES Mouse to guide Krusty and manipulate puzzle items directly.",
+  "trivia_pt": "Na edição de 16 bits para SNES, é possível usar o Super NES Mouse para controlar ações e manipular objetos nos quebra-cabeças.",
+  "x_to_y": [
+    {
+      "game": "Krusty's Super Fun House",
+      "reason_en": "Standard catalog entry for the same 1992 SNES Simpsons puzzle hit.",
+      "reason_pt": "Entrada principal do mesmo sucesso de quebra-cabeça dos Simpsons de 1992 no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "The Simpsons: Bart's Nightmare",
+      "reason_en": "Brings Springfield's mischievous cast into another surreal 16-bit SNES outing.",
+      "reason_pt": "Traz o elenco de Springfield para outra aventura surreal de 16 bits no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Troddlers",
+      "reason_en": "Pairs block-building spatial puzzles with lively 16-bit character movement.",
+      "reason_pt": "Combina quebra-cabeças de posicionar blocos com movimentação ágil em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "KRUSTYS SUPER FUNHOUS",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Aspect",
+  "genre": "Fighting",
+  "hook_en": "Bring SNK's Neo Geo brawler to the pocket with Terry Bogard, Mai Shiranui, and explosive Desperation Moves.",
+  "hook_pt": "Leve o clássico de luta da SNK para o bolso com Terry Bogard, Mai Shiranui e golpes desesperados explosivos.",
+  "id": "gg_fatal_fury_special",
+  "player_en": "Fighting game fans rank it among the finest handheld 2D fighters of the 8-bit era, praising its snappy controls, big expressive sprites, and faithful special-move inputs.",
+  "player_pt": "Fãs de jogos de luta o colocam entre os melhores títulos 2D portáteis da era 8-bit, elogiando os controles ágeis, sprites grandes e comandos fiéis para os golpes especiais.",
+  "pub": "Takara",
+  "reception_en": "Widely acclaimed as a standout technical achievement on Game Gear, capturing much of the Neo Geo hit's speed and personality despite a trimmed roster of nine fighters.",
+  "reception_pt": "Amplamente aclamado como um feito técnico no Game Gear por capturar boa parte da velocidade e personalidade do sucesso de Neo Geo, mesmo com o elenco reduzido a nove lutadores.",
+  "sources": "Libretro DB · Wikipedia (Fatal Fury Special)",
+  "story_en": "Originally an acclaimed 1993 Neo Geo update to Fatal Fury 2, Fatal Fury Special was expertly downported to the Game Gear in 1994 by Aspect and published by Takara. Despite the system's two-button layout, players can pull off classic quarter-circle specials, multi-hit combos, and flashy Desperation Moves with Terry Bogard, Andy, Mai, Kim Kaphwan, and boss Ryo Sakazaki (or Geese Howard). Tight spacing and chunky character sprites make every bout feel genuinely arcade-born.",
+  "story_pt": "Originalmente uma aclamada atualização de 1993 de Fatal Fury 2 no Neo Geo, Fatal Fury Special ganhou uma conversão primorosa no Game Gear em 1994 pela Aspect, publicada pela Takara. Mesmo com apenas dois botões de ação no portátil, é possível executar meias-luas clássicas, combos e Desperation Moves com Terry Bogard, Mai, Kim Kaphwan e até figuras icônicas como Geese Howard e Ryo Sakazaki. A resposta precisa dos comandos faz cada round parecer saído direto do fliperama.",
+  "trivia_en": "Just like the Neo Geo original, the Game Gear version hides Art of Fighting hero Ryo Sakazaki as a secret dream-match challenger—a crossover tease that helped spark The King of Fighters.",
+  "trivia_pt": "Assim como no Neo Geo original, a versão de Game Gear esconde Ryo Sakazaki, de Art of Fighting, como desafiante secreto — o cruzamento que ajudou a inspirar The King of Fighters.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat (Game Gear)",
+      "reason_en": "The other big arcade fighting franchise brought to Sega's 8-bit portable in the mid-1990s.",
+      "reason_pt": "Outra grande franquia de luta dos fliperamas levada ao portátil 8-bit da Sega em meados dos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Fatal Fury Special (Neo Geo)",
+      "reason_en": "SNK's full 16-fighter arcade powerhouse with dual-plane combat and iconic stages.",
+      "reason_pt": "A versão completa de fliperama da SNK com 16 lutadores, dois planos de combate e cenários lendários.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Fatal Fury Special",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

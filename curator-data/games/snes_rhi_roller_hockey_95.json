@@ -1,0 +1,36 @@
+{
+  "dev": "Radical Entertainment",
+  "genre": "Sports",
+  "hook_en": "Strap on inline skates and trade slapshots on concrete in this rare, licensed 16-bit roller hockey showdown.",
+  "hook_pt": "Calce patins inline e dispare tacadas no concreto neste raro confronto licenciado de hóquei sobre patins em 16-bit.",
+  "id": "snes_rhi_roller_hockey_95",
+  "player_en": "Sports collectors note it as a genuine 1990s oddity—the official game of Roller Hockey International—featuring fast vertical rink play and colorful '90s teams.",
+  "player_pt": "Colecionadores de esportes o destacam como uma autêntica raridade dos anos 90 — o jogo oficial da liga Roller Hockey International — com rinque vertical veloz.",
+  "pub": "The Software Toolworks",
+  "reception_en": "Reviews of the mid-1990s found it a niche curiosity for roller-hockey fans, praising its fast pace while noting its similarity to standard ice-hockey cartridges.",
+  "reception_pt": "Análises de meados dos anos 90 o viram como uma curiosidade de nicho para fãs da modalidade, elogiando o ritmo rápido, mas notando semelhanças com jogos comuns de hóquei no gelo.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Canadian studio Radical Entertainment and published by The Software Toolworks, RHI Roller Hockey '95 brought the short-lived Roller Hockey International pro league to the Super NES. Featuring 4-on-4 plus goalie action on indoor inline rinks, it traded ice friction for fast, high-scoring nineties street-arena thrills.",
+  "story_pt": "Desenvolvido pelo estúdio canadense Radical Entertainment e publicado pela The Software Toolworks, RHI Roller Hockey '95 levou a liga profissional Roller Hockey International ao Super NES. Com partidas 4 contra 4 mais goleiros em quadras cobertas de patins, trocou o gelo por confrontos velozes e cheios de gols típicos dos anos 90.",
+  "trivia_en": "Roller Hockey International ran as a vibrant summer pro league from 1993 to 1999, featuring flamboyant team names like the Bullfrogs and Rhinos that appear in the game.",
+  "trivia_pt": "A Roller Hockey International funcionou como uma liga profissional de verão vibrante entre 1993 e 1999, com equipes de nomes marcantes como Bullfrogs e Rhinos presentes no jogo.",
+  "x_to_y": [
+    {
+      "game": "NHL '95",
+      "reason_en": "Offers a deeper, more polished 16-bit hockey experience on traditional ice.",
+      "reason_pt": "Oferece uma experiência de hóquei 16-bit mais profunda e polida no gelo tradicional.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Street Hockey '95",
+      "reason_en": "Another mid-'90s SNES oddity trading frozen rinks for pavement and inline skates.",
+      "reason_pt": "Outra curiosidade de meados dos anos 90 no SNES trocando o gelo pelo asfalto e patins.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "RHI Roller Hockey '95",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

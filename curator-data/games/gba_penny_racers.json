@@ -1,0 +1,36 @@
+{
+  "dev": "Electronics Application",
+  "genre": "Racing",
+  "hook_en": "Customize tiny wind-up Choro-Q toy cars and tear through miniature courses packed with turbo upgrades.",
+  "hook_pt": "Personalize carrinhos miniatura Choro-Q e acelere em pistas cheias de curvas e peças de turbo.",
+  "id": "gba_penny_racers",
+  "player_en": "Fans of Takara's Choro-Q toy racers enjoy its lighthearted customization, quirky parts shop, and nostalgic pocket-racer charm.",
+  "player_pt": "Fãs da linha Choro-Q da Takara curtem a personalização bem-humorada, a loja de peças variadas e o charme nostálgico de carrinho de brinquedo.",
+  "pub": "Xicat Interactive",
+  "reception_en": "Received mixed marks on GBA, with reviewers liking the toy-car customization while noting rough track visibility and twitchy steering.",
+  "reception_pt": "Teve recepção mista no GBA: elogiaram a personalização dos carrinhos, mas criticaram a visibilidade limitada das pistas e a direção arisca.",
+  "sources": "Libretro DB · Wikipedia (Penny Racers (1998 video game))",
+  "story_en": "Sharing its Western name with the 1998 Nintendo 64 installment, the GBA's Penny Racers—known as Choro Q Advance in Japan—was developed by Electronics Application and published by Xicat Interactive. Based on Takara's famous pull-back toy cars, it lets players tune engines, swap tires, and race toy-sized circuits.",
+  "story_pt": "Compartilhando o nome ocidental com o jogo de Nintendo 64 de 1998, Penny Racers de GBA — lançado no Japão como Choro Q Advance — foi desenvolvido pela Electronics Application e publicado pela Xicat Interactive. Baseado nos famosos carrinhos de fricção da Takara, permite tunar motores, trocar pneus e competir em pistas de brinquedo.",
+  "trivia_en": "The name \"Penny Racers\" comes from the classic Choro-Q toy feature where inserting a penny into the back slot made the car pop wheelies.",
+  "trivia_pt": "O nome \"Penny Racers\" vem dos carrinhos Choro-Q reais, nos quais encaixar uma moeda na traseira fazia o brinquedo empinar ao correr.",
+  "x_to_y": [
+    {
+      "game": "Choro Q Advance 2",
+      "reason_en": "Follows up the GBA Choro-Q formula with refined circuits and more parts.",
+      "reason_pt": "Dá sequência à fórmula Choro-Q no GBA com pistas refinadas e mais peças.",
+      "type": "series"
+    },
+    {
+      "game": "Micro Machines",
+      "reason_en": "Another beloved top-down miniature racing classic brimming with household hazards.",
+      "reason_pt": "Outro clássico adorado de corridas em miniatura com visão superior e obstáculos caseiros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Penny Racers",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Designer Software",
+  "genre": "Strategy",
+  "hook_en": "Outwit playful puzzles across Beanwick Castle as Mickey or Minnie Mouse in this cozy Disney brain-teaser.",
+  "hook_pt": "Resolva quebra-cabeças encantadores pelo Castelo Beanwick como Mickey ou Minnie neste desafio cerebral da Disney.",
+  "id": "gg_mickey_s_ultimate_challenge",
+  "player_en": "Fondly remembered by nostalgic players—especially in Brazil via its Master System cousin—as a relaxing, kid-friendly alternative to twitchy action platformers.",
+  "player_pt": "Lembrado com carinho por jogadores nostálgicos — especialmente no Brasil pela versão irmã de Master System — como uma alternativa tranquila e inteligente aos jogos de ação.",
+  "pub": "Hi Tech Expressions",
+  "reception_en": "Welcomed as a charming, educational-leaning puzzle adventure for younger players, trading fast reflexes for memory matching, logic locks, and sliding-tile riddles.",
+  "reception_pt": "Bem recebido como uma aventura de quebra-cabeças charmosa voltada ao público jovem, trocando reflexos rápidos por memória, lógica e enigmas deslizantes.",
+  "sources": "Libretro DB · Wikipedia (Mickey's Ultimate Challenge)",
+  "story_en": "Developed by Designer Software and published by Hi Tech Expressions in 1994, Mickey's Ultimate Challenge invites Mickey or Minnie Mouse to stop mysterious tremors rattling the storybook kingdom of Beanwick. Rather than jumping on enemies, players climb castle corridors and enter five distinct puzzle rooms hosted by Donald, Goofy, Daisy, Huey, Dewey, Louie, and Horace Horsecollar. Solving sliding portraits, potion combinations, and beanstalk memory patterns earns magical beans to soothe a sleeping giant.",
+  "story_pt": "Desenvolvido pela Designer Software e publicado pela Hi Tech Expressions em 1994, Mickey's Ultimate Challenge convida Mickey ou Minnie Mouse a investigar tremores misteriosos no reino de Beanwick. Em vez de combater inimigos, o jogador percorre as portas do castelo resolvendo cinco desafios lógicos comandados por Donald, Pateta, Margarida, os sobrinhos e Horácio. Decifrar retratos deslizantes, poções e sequências mágicas garante feijões encantados para acalmar um gigante adormecido.",
+  "trivia_en": "The Master System edition of Mickey's Ultimate Challenge, released in Brazil by Tectoy in 1998, holds the distinction of being the final officially licensed game released for the Master System.",
+  "trivia_pt": "A edição de Master System de Mickey's Ultimate Challenge, lançada no Brasil pela Tectoy em 1998, entrou para a história como o último jogo licenciado oficialmente para o console.",
+  "x_to_y": [
+    {
+      "game": "Bust-A-Move (Game Gear)",
+      "reason_en": "More colorful, relaxing brain-teasing handheld fun with crisp puzzle mechanics.",
+      "reason_pt": "Mais diversão colorida de quebra-cabeça no portátil com mecânicas claras e viciantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Slider (Game Gear)",
+      "reason_en": "Another charming 8-bit grid puzzle game easy to pick up for quick sessions.",
+      "reason_pt": "Outro simpático jogo de quebra-cabeça em grade 8-bit ideal para partidas rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mickey's Ultimate Challenge",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Wolf Team",
+  "genre": "Shoot'em Up",
+  "hook_en": "Blast through a rogue supercomputer's defenses with twin articulated laser cannons in Wolf Team's slick 1992 Genesis shooter.",
+  "hook_pt": "Rompa as defesas de um supercomputador rebelde com dois canhões articulados nesta conversão estilosa de 1992 da Wolf Team para Mega Drive.",
+  "id": "sega_sol_deace",
+  "player_en": "Shmup fans enjoy its adjustable weapon pods, punchy boss designs, and brisk Motoi Sakuraba soundtrack—even when comparing it against the CD-audio Sol-Feace edition.",
+  "player_pt": "Fãs de shmup curtem os canhões ajustáveis, os chefes marcantes e a trilha vibrante de Motoi Sakuraba — mesmo comparando com a edição em CD chamada Sol-Feace.",
+  "pub": "Renovation Products",
+  "reception_en": "Well received on Genesis in 1992 for smooth horizontal action, colorful mechanical bosses, and faithful conversion of the Sega CD version's stages minus the full-motion intro.",
+  "reception_pt": "Bem recebido no Mega Drive em 1992 pela ação horizontal fluida, chefes mecânicos vistosos e fiel conversão das fases do Sega CD, ainda que sem as cenas em vídeo.",
+  "sources": "Libretro DB · Wikipedia (Sol-Feace)",
+  "story_en": "Originally launched by Wolf Team for the Sharp X68000 computer in 1990 and ported to Sega CD as Sol-Feace, the horizontal shooter came to the standard Sega Genesis cartridge in 1992 under the altered name Sol-Deace. Piloting an agile starfighter fitted with two pivoting weapon turrets, players battle across seven stages to shut down the tyrannical supercomputer GCS-WT. Despite losing CD redbook audio and anime cutscenes, the cartridge played fast and crisp.",
+  "story_pt": "Lançado originalmente pela Wolf Team para o computador japonês Sharp X68000 em 1990 e adaptado ao Sega CD como Sol-Feace, este shooter horizontal chegou em cartucho ao Mega Drive em 1992 rebatizado como Sol-Deace. Pilotando uma nave equipada com duas torres de armas articuladas, o jogador enfrenta sete fases para desligar o supercomputador tirano GCS-WT. Mesmo sem as trilhas em áudio de CD e animações de corte, o cartucho manteve ação rápida e afiada.",
+  "trivia_en": "Its soaring soundtrack was composed by a young Motoi Sakuraba, long before he became famous for Tales of Phantasia, Golden Sun, and Dark Souls.",
+  "trivia_pt": "A trilha eletrizante foi composta por um jovem Motoi Sakuraba, muito antes de se consagrar com Tales of Phantasia, Golden Sun e Dark Souls.",
+  "x_to_y": [
+    {
+      "game": "Sol-Feace",
+      "reason_en": "The Sega CD sibling featuring animated cutscenes and redbook CD soundtrack.",
+      "reason_pt": "A edição irmã de Sega CD equipada com animações e trilha sonora em áudio de CD.",
+      "type": "series"
+    },
+    {
+      "game": "Thunder Force IV",
+      "reason_en": "Showcases top-tier horizontal Mega Drive shmup speed and guitar-driven synth rock.",
+      "reason_pt": "Exibe velocidade de ponta e rock sintetizado nos shmups horizontais do Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Sol-Deace",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

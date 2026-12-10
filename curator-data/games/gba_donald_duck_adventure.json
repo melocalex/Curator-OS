@@ -1,0 +1,37 @@
+{
+  "dev": "Ubisoft",
+  "genre": "Platform",
+  "hook_en": "Join Donald Duck on a lively portable rescue mission packed with cartoon slapstick and classic 2D jumps.",
+  "hook_pt": "Acompanhe o Pato Donald em uma missão de resgate portátil repleta de humor pastelão e saltos clássicos em 2D.",
+  "id": "gba_donald_duck_adventure",
+  "player_en": "Players fondly recall Donald's fiery temper power-ups and vibrant backgrounds that pop on backlit GBA screens.",
+  "player_pt": "Jogadores recordam com carinho os poderes de fúria do Donald e os cenários vibrantes que brilham nas telas iluminadas do GBA.",
+  "pub": "Ubisoft",
+  "reception_en": "Generally viewed favorably for its bright visual polish and faithful cartoon energy, with shortness as the main drawback.",
+  "reception_pt": "Bem visto pelo capricho visual e energia fiel aos desenhos animados, tendo apenas a duração curta como principal ponto fraco.",
+  "release_date": "2001-11-21",
+  "sources": "Curator Archive · GBA Release Records",
+  "story_en": "Cataloged in regional ROM lists as 'Donald Duck Adventure', this entry corresponds to Ubisoft's 2001 GBA release Donald Duck Advance. Built around crisp side-scrolling levels, it sends Donald across forests, cityscapes, and Merlock's stronghold to save Daisy while battling the Beagle Boys.",
+  "story_pt": "Catalogado em listas regionais como 'Donald Duck Adventure', este registro corresponde ao lançamento de 2001 da Ubisoft, Donald Duck Advance. Estruturado em fases clássicas laterais, ele leva Donald por florestas, cidades e pela fortaleza de Merlock para salvar Margarida dos Irmãos Metralha.",
+  "trivia_en": "In Europe, the console counterparts were titled 'Donald Duck: Quack Attack', while Chinese compilations frequently translated the GBA edition as 'Donald Duck Adventure'.",
+  "trivia_pt": "Na Europa, as versões de console se chamavam 'Donald Duck: Quack Attack', enquanto coletâneas asiáticas traduziam a edição de GBA como 'Donald Duck Adventure'.",
+  "x_to_y": [
+    {
+      "game": "Donald Duck Advance",
+      "reason_en": "The official Western GBA title for this same animated side-scroller.",
+      "reason_pt": "O título ocidental oficial de GBA para este mesmo jogo de plataforma lateral.",
+      "type": "series"
+    },
+    {
+      "game": "Disney's Magical Quest 3 Starring Mickey & Donald",
+      "reason_en": "Co-op 16-bit-style GBA platforming starring Donald Duck alongside Mickey Mouse.",
+      "reason_pt": "Plataforma estilo 16 bits no GBA estrelado pelo Pato Donald ao lado de Mickey Mouse.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Donald Duck Adventure",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

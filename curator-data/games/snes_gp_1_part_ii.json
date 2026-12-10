@@ -1,0 +1,43 @@
+{
+  "dev": "Genki",
+  "genre": "Racing",
+  "hook_en": "Push your superbike through rain-slicked asphalt and turbo-charged Grand Prix heats in Genki's refined 1994 sequel.",
+  "hook_pt": "Domine o asfalto molhado pela chuva e as baterias eletrizantes do Grand Prix nesta sequência refinada da Genki de 1994.",
+  "id": "snes_gp_1_part_ii",
+  "player_en": "16-bit racing aficionados praise its faster sense of velocity, wet-track physics, and tighter championship progression over the original.",
+  "player_pt": "Aficionados por corrida 16-bit elogiam a maior sensação de velocidade, a física em pista molhada e o campeonato mais envolvente que o do original.",
+  "pub": "Atlus",
+  "reception_en": "Reviewers noted it successfully polished GP-1's core formula with sharper visuals, weather hazards, and exhilarating high-speed cornering.",
+  "reception_pt": "Críticos destacaram que o jogo poliu com êxito a fórmula de GP-1, trazendo visuais mais nítidos, desafios climáticos e curvas eletrizantes em alta velocidade.",
+  "release_date": "1994-11-18",
+  "sources": "Libretro DB · Wikipedia (GP-1: Part II)",
+  "story_en": "Arriving just a year after the first game in 1994, Genki and Atlus's GP-1: Part II expands the championship circuit with new sponsors, deeper bike tuning, and dynamic track conditions. Rainstorms visibly change traction through high-speed chicanes, demanding smart tire upgrades and cleaner racing lines.",
+  "story_pt": "Lançado apenas um ano após o primeiro jogo, em 1994, GP-1: Part II da Genki e Atlus amplia o campeonato com novos patrocinadores, ajustes mais profundos na moto e condições dinâmicas de pista. Tempestades alteram diretamente a aderência nas chicanes, exigindo escolha inteligente de pneus e traçado limpo.",
+  "trivia_en": "In Japan, the game carried the energetic subtitle GP-1 RS: Rapid Stream, reflecting its noticeable speed boost over the 1993 original.",
+  "trivia_pt": "No Japão, o título recebeu o subtítulo GP-1 RS: Rapid Stream, refletindo o ganho perceptível de velocidade em relação ao original de 1993.",
+  "x_to_y": [
+    {
+      "game": "GP-1",
+      "reason_en": "The 1993 debut that established Genki's responsive superbike handling and upgrade loop.",
+      "reason_pt": "A estreia de 1993 que estabeleceu a dirigibilidade precisa e a oficina de melhorias da Genki.",
+      "type": "series"
+    },
+    {
+      "game": "GP-1 RS: Rapid Stream",
+      "reason_en": "The Japanese Super Famicom edition of this very same 1994 sequel.",
+      "reason_pt": "A edição japonesa de Super Famicom desta mesma sequência de 1994.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gear 3000",
+      "reason_en": "Another fast-paced 1994–1995 SNES sequel emphasizing high-speed upgrades and fierce competition.",
+      "reason_pt": "Outra sequência veloz de SNES de 1994–1995 focada em upgrades e disputas acirradas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "GP-1 - Part II",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

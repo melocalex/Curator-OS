@@ -1,0 +1,36 @@
+{
+  "dev": "Aqua Pacific",
+  "genre": "Sports",
+  "hook_en": "Take pitch control with French football icon Zinedine Zidane in this 2002 World Cup-era GBA soccer game.",
+  "hook_pt": "Comande o meio-campo ao lado do craque francês Zinedine Zidane neste jogo de futebol de 2002 para GBA.",
+  "id": "gba_zidane_football_generation_2002",
+  "player_en": "European retro players remember it as a nostalgic early-2000s handheld football relic endorsed by Zidane at the height of his fame.",
+  "player_pt": "Jogadores retrô europeus lembram do título como uma relíquia nostálgica do futebol portátil dos anos 2000 estrelada por Zidane no auge da carreira.",
+  "pub": "Cryo Interactive",
+  "reception_en": "Critics gave the game modest-to-mixed marks, noting its serviceable 2D pitch action and Zidane license while pointing out limited AI depth compared with top console soccer titles.",
+  "reception_pt": "A crítica deu avaliações modestas a mistas, destacando a ação 2D funcional e o peso do nome de Zidane, mas apontando inteligência artificial limitada frente aos rivais de console.",
+  "sources": "Libretro DB; Zidane Football Generation 2002 (GBA)",
+  "story_en": "Developed by Aqua Pacific and published by Cryo Interactive in 2002, Zidane Football Generation 2002 brought French superstar Zinedine Zidane to the Game Boy Advance just ahead of the 2002 World Cup. Players compete across international tournaments, friendlies, and penalty shootouts from an angled overhead view using quick passing, sliding tackles, and curved shots.",
+  "story_pt": "Desenvolvido pela Aqua Pacific e publicado pela Cryo Interactive em 2002, Zidane Football Generation 2002 levou o craque francês Zinedine Zidane ao Game Boy Advance às vésperas da Copa do Mundo de 2002. Com visão aérea inclinada, os jogadores disputam torneios internacionais, amistosos e cobranças de pênalti com passes rápidos, carrinhos e chutes colocados.",
+  "trivia_en": "Cryo Interactive declared bankruptcy later in 2002, making Zidane Football Generation one of the French publisher's final handheld releases.",
+  "trivia_pt": "A publicadora francesa Cryo Interactive entrou em falência ainda em 2002, tornando Zidane Football Generation um de seus últimos lançamentos portáteis.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer Advance",
+      "reason_en": "Offers another crisp 2D overhead handheld soccer experience on Game Boy Advance.",
+      "reason_pt": "Oferece outra ótima experiência 2D de futebol com visão aérea no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "FIFA Football 2003",
+      "reason_en": "Provides licensed club teams and tournament modes for early-2000s GBA soccer fans.",
+      "reason_pt": "Traz clubes licenciados e modos de torneio para fãs de futebol no GBA dos anos 2000.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Zidane Football Generation 2002",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

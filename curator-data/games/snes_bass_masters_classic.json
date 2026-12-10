@@ -1,0 +1,36 @@
+{
+  "dev": "Black Pearl Software",
+  "genre": "Hunting and Fishing",
+  "hook_en": "Load up the bass boat, scan underwater sonar, and reel in trophy largemouths across official B.A.S.S. tournament lakes.",
+  "hook_pt": "Ligue o barco, leia o sonar subaquático e fisgue grandes achigãs nos lagos oficiais dos torneios B.A.S.S.",
+  "id": "snes_bass_masters_classic",
+  "player_en": "Fishing-sim fans appreciate its surprisingly relaxing boat navigation, tackle selection, and authentic tournament structure on 16-bit consoles.",
+  "player_pt": "Fãs de simuladores de pesca apreciam a navegação relaxante de barco, escolha de iscas e o formato autêntico de torneio nos 16 bits.",
+  "pub": "Malibu Games",
+  "reception_en": "Praised by niche sports reviewers in 1995 for earnest simulation depth and B.A.S.S. licensing, though casual players found its pace deliberate.",
+  "reception_pt": "Elogiado por análises especializadas em 1995 pela profundidade de simulação e licença B.A.S.S., embora jogadores casuais tenham achado o ritmo lento.",
+  "sources": "Libretro DB; Wikipedia (Bass Masters Classic)",
+  "story_en": "Developed by Chicago studio Black Pearl Software with official backing from the Bass Anglers Sportsman Society, Bass Masters Classic launched in 1995 for SNES and Genesis. Anglers drive across sprawling lakes checking depth finders, weather conditions, and water temperature before casting dozens of lures to hook prize bass.",
+  "story_pt": "Desenvolvido pelo estúdio de Chicago Black Pearl Software com apoio oficial da Bass Anglers Sportsman Society, Bass Masters Classic saiu em 1995 para SNES e Mega Drive. Os pescadores navegam por lagos amplos analisando sonar, clima e temperatura da água antes de escolher iscas para fisgar o peixe campeão.",
+  "trivia_en": "The game takes its name from the real-world Bassmaster Classic, one of competitive freshwater fishing's premier annual championships.",
+  "trivia_pt": "O jogo leva o nome do verdadeiro Bassmaster Classic, um dos principais campeonatos anuais de pesca esportiva em água doce.",
+  "x_to_y": [
+    {
+      "game": "Bass Masters Classic: Pro Edition",
+      "reason_en": "The 1996 expanded edition adding pro anglers, extra lakes, and refined tackle mechanics.",
+      "reason_pt": "A edição ampliada de 1996 com pescadores profissionais, novos lagos e mecânicas refinadas.",
+      "type": "series"
+    },
+    {
+      "game": "Super Black Bass",
+      "reason_en": "A foundational SNES fishing simulation beloved for tense line-tension battles.",
+      "reason_pt": "Um dos pioneiros da pesca no SNES, adorado pelas disputas tensas na tensão da linha.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Bass Masters Classic",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

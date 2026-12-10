@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action / Misc",
+  "hook_en": "An elusive Asian-translated GBA catalog mystery blending manga flair and arcade antics under an enigmatic title.",
+  "hook_pt": "Um misterioso registro de catálogo asiático traduzido para o GBA que sugere humor de mangá e ação arcade sob um nome enigmático.",
+  "id": "gba_azi_comic_king",
+  "player_en": "ROM preservationists mainly encounter Azi Comic King while cataloging unverified Chinese-to-English GBA title translations in multi-region archives.",
+  "player_pt": "Preservacionistas de ROMs encontram Azi Comic King principalmente ao catalogar traduções não verificadas do chinês para o inglês em acervos multirregionais de GBA.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reviews or historical scores are documented for this unconfirmed catalog translation.",
+  "reception_pt": "Não existem análises críticas ou notas históricas documentadas para esta tradução de catálogo sem confirmação oficial.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Azi Comic King appears in retro databases solely through a machine-translated Asian catalog name, leaving its original Japanese or Chinese identity unconfirmed. Listings of this type typically originate from manga-licensed mini-game collections or comic-themed GBA releases distributed across East Asia, though exact developer and publisher records are absent from standard metadata.",
+  "story_pt": "Azi Comic King aparece em bases retrô apenas por meio de um nome traduzido automaticamente de catálogos asiáticos, deixando sua identidade original japonesa ou chinesa sem confirmação. Registros desse tipo costumam derivar de coletâneas de minigames licenciadas de mangá ou títulos temáticos da Ásia Oriental, mas não há créditos confirmados de estúdio ou publicadora.",
+  "trivia_en": "Machine translation of phonetic anime character names in 2000s ROM lists frequently produced cryptic English titles unrecognizable to Western players.",
+  "trivia_pt": "A tradução automática de nomes fonéticos de personagens de anime em listas dos anos 2000 gerava títulos em inglês enigmáticos, quase irreconhecíveis no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "WarioWare, Inc.: Mega Microgame$! (GBA)",
+      "reason_en": "Captures manic comic-strip energy and rapid-fire handheld mini-games at their best.",
+      "reason_pt": "Captura o ritmo frenético de quadrinhos e minigames relâmpago no auge do GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Crayon Shin-chan: Arashi o Yobu Cinema-Land no Daibouken! (GBA)",
+      "reason_en": "Showcases Japan's vibrant wave of manga-driven handheld comedy platformers.",
+      "reason_pt": "Representa bem a onda japonesa de jogos cômicos de plataforma baseados em mangás no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Azi comic king",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

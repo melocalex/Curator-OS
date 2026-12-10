@@ -1,0 +1,42 @@
+{
+  "dev": "Realtime Associates / Magnin & Associates",
+  "genre": "Gambling",
+  "hook_en": "Hit the blackjack tables, spin roulette, and chase poker jackpots inside a pocket-sized Las Vegas casino.",
+  "hook_pt": "Sente-se às mesas de blackjack, gire a roleta e busque prêmios no pôquer dentro de um cassino de bolso em Las Vegas.",
+  "id": "gb_caesars_palace",
+  "player_en": "Retro handheld fans appreciate its surprisingly deep suite of casino games and relaxing, no-pressure Vegas atmosphere.",
+  "player_pt": "Fãs do portátil apreciam o conjunto surpreendentemente completo de jogos de mesa e o clima descontraído de Las Vegas sem pressão.",
+  "pub": "Arcadia Systems / Virgin Games",
+  "reception_en": "Praised as a faithful, easy-to-pick-up portable casino simulation that packed multiple table games cleanly onto an early Game Boy cartridge.",
+  "reception_pt": "Elogiado como um simulador de cassino portátil fiel e fácil de jogar, reunindo vários jogos de mesa com clareza em um cartucho inicial de Game Boy.",
+  "sources": "Libretro DB · Wikipedia (Realtime Associates)",
+  "story_en": "Developed by Realtime Associates—founded by former Mattel Electronics Intellivision veterans—and published in 1991, Caesars Palace brought licensed Las Vegas casino gaming to the original Game Boy. Players start with a bankroll and walk the resort floor to try their luck at blackjack, roulette, slot machines, video poker, and horse racing style bets. Clean menus and clear card graphics made it an enduring travel companion for handheld players.",
+  "story_pt": "Desenvolvido pela Realtime Associates — fundada por ex-veteranos da Mattel Electronics do Intellivision — e publicado em 1991, Caesars Palace levou os jogos licenciados do famoso resort de Las Vegas ao Game Boy original. O jogador começa com uma banca e circula pelo salão para apostar em blackjack, roleta, caça-níqueis e vídeo pôquer. Menus limpos e cartas legíveis tornaram o título um ótimo companheiro de viagem.",
+  "trivia_en": "Realtime Associates developer David Warhol and his team went on to build more than 90 titles across generations, making Caesars Palace one of their most successful multi-platform casino franchises.",
+  "trivia_pt": "A Realtime Associates, de David Warhol, desenvolveu mais de 90 jogos ao longo de várias gerações, sendo Caesars Palace uma de suas séries multiplataforma mais duradouras.",
+  "x_to_y": [
+    {
+      "game": "Vegas Stakes",
+      "reason_en": "Adds lively rival characters and dramatic high-roller storytelling to console casino gambling.",
+      "reason_pt": "Adiciona personagens rivais carismáticos e enredo de apostas altas ao simulador de cassino.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Solitaire FunPak",
+      "reason_en": "Another crisp, travel-friendly Game Boy card collection built for laid-back solo sessions.",
+      "reason_pt": "Outra coletânea de cartas prática e relaxante no Game Boy, ideal para partidas tranquilas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Black Bass",
+      "reason_en": "Shares the same patient, numbers-driven simulation appeal in a relaxed portable package.",
+      "reason_pt": "Compartilha o mesmo apelo de simulação calma e estratégica em formato portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Caesars Palace",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

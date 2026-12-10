@@ -1,0 +1,36 @@
+{
+  "dev": "Magic Pockets",
+  "genre": "Platform",
+  "hook_en": "Leap across city rooftops and crack your whip as Catwoman in this nimble 2004 GBA movie tie-in platformer!",
+  "hook_pt": "Salte pelos telhados da cidade e estale o chicote como Mulher-Gato neste ágil plataforma de 2004 no GBA!",
+  "id": "gba_catwoman",
+  "player_en": "Action-platformer collectors note that Magic Pockets' 2D GBA adaptation plays far tighter than its panned console counterpart.",
+  "player_pt": "Colecionadores de plataforma notam que a versão 2D da Magic Pockets no GBA tem controles bem mais firmes do que as edições de console.",
+  "pub": "Electronic Arts",
+  "reception_en": "While the 2004 film and console versions drew harsh criticism, the GBA platformer earned fairer nods for clean sprite animation and whip acrobatics.",
+  "reception_pt": "Embora o filme de 2004 e as versões de console tenham sido duramente criticados, o jogo de GBA teve recepção mais branda pela boa animação e acrobacias com o chicote.",
+  "sources": "Libretro DB · Wikipedia (Catwoman (video game))",
+  "story_en": "Developed separately for the Game Boy Advance by French studio Magic Pockets and published by Electronic Arts in 2004, Catwoman translates Patience Phillips' rooftop vigilante story into crisp 2D action-platforming. Players swing from ledges with Catwoman's whip, wall-jump past security guards, and prowl through multi-tiered stages.",
+  "story_pt": "Desenvolvido em separado para o GBA pelo estúdio francês Magic Pockets e publicado pela Electronic Arts em 2004, Catwoman adapta a história da vigilante Patience Phillips para a ação 2D. O jogador usa o chicote para se pendurar em beiradas, salta entre paredes para evitar guardas e explora fases verticais.",
+  "trivia_en": "The console version of Catwoman was Argonaut Software's final game before closing for 19 years, whereas the GBA cartridge was built independently by Magic Pockets.",
+  "trivia_pt": "A versão de console foi o último jogo da Argonaut Software antes de fechar por 19 anos, enquanto o cartucho de GBA foi criado separadamente pela Magic Pockets.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man: Mysterio's Menace",
+      "reason_en": "Another nimble, wall-crawling superhero 2D platformer on GBA.",
+      "reason_pt": "Outro ágil jogo de plataforma 2D de super-herói no GBA com escalada e acrobacias.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Batman: Vengeance (GBA)",
+      "reason_en": "Shares the comic-book rooftop action and gadget-driven stealth vibe on handheld.",
+      "reason_pt": "Compartilha o clima de ação em telhados e furtividade com apetrechos nos quadrinhos do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Catwoman",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

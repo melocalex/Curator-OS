@@ -1,0 +1,36 @@
+{
+  "dev": "Black Pearl Software",
+  "genre": "Shooter",
+  "hook_en": "Grab a buddy, load the heavy artillery, and blast through mutant hordes in Midway's wild Smash TV spiritual successor.",
+  "hook_pt": "Chame um amigo, carregue a artilharia pesada e detone hordas mutantes neste sucessor espiritual explosivo de Smash TV.",
+  "id": "snes_total_carnage",
+  "player_en": "Co-op shooter fans relish its relentless explosion-packed stages and inventive four-face-button aiming adaptation on the SNES controller.",
+  "player_pt": "Fãs de tiro cooperativo curtem as fases abarrotadas de explosões e a criativa adaptação da mira usando os quatro botões frontais do controle de SNES.",
+  "pub": "Malibu Games",
+  "reception_en": "Earned solid reviews for faithfully capturing the chaotic arcade mayhem of Midway's 1992 twin-stick hit, even with minor 16-bit sprite toning down.",
+  "reception_pt": "Conquistou boas críticas por capturar com fidelidade o caos arcade do sucesso de dois manchetes de 1992 da Midway, mesmo com pequenas adaptações visuais nos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Total Carnage)",
+  "story_en": "Originally unleashed in arcades by Midway in 1992 by Smash TV creators Mark Turmell and Eugene Jarvis, Total Carnage arrived on the Super Nintendo in 1993 via Black Pearl Software and Malibu Games. Players control Doomsday Squad heroes Captain Carnage and Major Mayhem as they storm fictional Kookistan to overthrow dictator General Akhboob and his mutated army. Clever use of the SNES's four face buttons mimics the arcade cabinet's twin-stick 360-degree firing.",
+  "story_pt": "Lançado nos fliperamas pela Midway em 1992 pelos criadores de Smash TV, Mark Turmell e Eugene Jarvis, Total Carnage chegou ao Super Nintendo em 1993 pela Black Pearl Software e Malibu Games. Os heróis Captain Carnage e Major Mayhem invadem o fictício país de Kookistan para derrubar o ditador General Akhboob e seu exército de mutantes. O uso inteligente dos quatro botões frontais do SNES simula com agilidade a mira em 360 graus dos dois manchetes do arcade.",
+  "trivia_en": "Total Carnage's lead designer Mark Turmell reused the winning twin-stick chaos of Smash TV—and used the SNES controller's diamond-shaped A/B/X/Y layout to keep directional shooting natural at home.",
+  "trivia_pt": "O designer Mark Turmell aproveitou a fórmula caótica de Smash TV e encontrou no formato em losango dos botões A, B, X e Y do SNES o encaixe ideal para atirar em qualquer direção em casa.",
+  "x_to_y": [
+    {
+      "game": "Super Smash T.V.",
+      "reason_en": "The direct Midway arcade predecessor using the exact same four-button SNES twin-stick trick.",
+      "reason_pt": "O antecessor direto da Midway que estreou a mesma mira nos quatro botões do SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Another beloved SNES co-op top-down shooter loaded with camp B-movie humor.",
+      "reason_pt": "Outro clássico cooperativo com visão aérea no SNES recheado de humor B-movie.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Total Carnage",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

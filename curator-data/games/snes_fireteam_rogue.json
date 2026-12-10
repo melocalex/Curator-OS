@@ -1,0 +1,43 @@
+{
+  "dev": "Ringler Studios / Accolade",
+  "genre": "Platform / Action",
+  "hook_en": "An unreleased sci-fi run-and-gun commando prototype from Accolade that survived only as a fascinating 16-bit curiosity.",
+  "hook_pt": "Um protótipo cancelado de ação e corrida com tiros espaciais da Accolade que sobreviveu apenas como curiosidade 16-bit.",
+  "id": "snes_fireteam_rogue",
+  "player_en": "Preservationists inspect its leaked prototype for glimpses of ambitious multi-tiered platforming and mid-1990s Western SNES art direction.",
+  "player_pt": "Preservacionistas exploram seu protótipo resgatado em busca de vislumbres da direção de arte ocidental e da ação em plataformas planejada para o SNES.",
+  "pub": "Accolade",
+  "reception_en": "Never commercially released, Fireteam Rogue avoided contemporary retail reviews and exists today purely as an archival development build.",
+  "reception_pt": "Nunca lançado comercialmente, Fireteam Rogue não recebeu análises na época e existe hoje apenas como registro de arquivo de desenvolvimento.",
+  "release_date": "Unreleased",
+  "sources": "Libretro DB · Wikipedia (Accolade, Inc.)",
+  "story_en": "Planned for publication by Accolade during the mid-1990s SNES era, Fireteam Rogue was an action-platformer built around heavily armed futuristic troopers battling alien threats. Development wrapped up enough for playable prototype cartridges to circulate privately, before Accolade cancelled the retail release.",
+  "story_pt": "Planejado pela Accolade em meados dos anos 90 para o SNES, Fireteam Rogue era um jogo de ação e plataforma estrelado por soldados futuristas fortemente armados contra ameaças alienígenas. O projeto avançou a ponto de gerar cartuchos de protótipo jogáveis antes de a publicadora cancelar o lançamento comercial.",
+  "trivia_en": "Because Accolade shifted focus toward PC and next-gen 32-bit consoles around 1995, several late 16-bit prototypes like Fireteam Rogue never reached store shelves.",
+  "trivia_pt": "Como a Accolade redirecionou seu foco para o PC e os consoles de 32 bits por volta de 1995, diversos protótipos tardios de 16 bits como Fireteam Rogue nunca chegaram às lojas.",
+  "x_to_y": [
+    {
+      "game": "Turrican",
+      "reason_en": "An iconic sci-fi run-and-gun platformer with massive levels and relentless firepower.",
+      "reason_pt": "Um icônico jogo de ação e plataforma sci-fi com fases enormes e poder de fogo intenso.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Turrican",
+      "reason_en": "A polished SNES showcase for futuristic commando platforming and heavy ordnance.",
+      "reason_pt": "Uma vitrine polida do SNES para ação futurista em plataformas e armamento pesado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Doom Troopers",
+      "reason_en": "Another gritty mid-1990s Western sci-fi run-and-gun released on the SNES.",
+      "reason_pt": "Outro jogo ocidental sombrio de corrida e tiros sci-fi lançado nos anos 90 para o SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Fireteam Rogue",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

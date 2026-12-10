@@ -1,0 +1,42 @@
+{
+  "dev": "Sims",
+  "genre": "Platform",
+  "hook_en": "Dash across Agrabah rooftops and soar on a magic carpet in Sega's bespoke 8-bit Disney adventure.",
+  "hook_pt": "Corra pelos telhados de Agrabah e voe no tapete mágico nesta aventura 8-bit da Disney feita sob medida para a Sega.",
+  "id": "gg_aladdin",
+  "player_en": "Retro fans appreciate how distinct it feels from the 16-bit Genesis hit, praising its lively pixel art and catchy chiptune arrangements of Alan Menken's score.",
+  "player_pt": "Fãs retrô valorizam como ele se diferencia da versão 16-bit de Mega Drive, elogiando a pixel art expressiva e os arranjos em chiptune da trilha sonora.",
+  "pub": "SEGA",
+  "reception_en": "Well-received upon release for delivering smooth animations and varied stage pacing tailored to Sega's 8-bit hardware rather than attempting a compromised Genesis downport.",
+  "reception_pt": "Foi bem recebido no lançamento por entregar animações fluidas e fases variadas pensadas para o hardware 8-bit da Sega, em vez de tentar uma conversão forçada do Mega Drive.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by SIMS and published by Sega in 1994, the Game Gear version of Aladdin shares its DNA with the Master System release rather than Virgin's Mega Drive title. Instead of focusing on sword combat, it blends fast-paced auto-scrolling chase sequences through Agrabah with puzzle-tinged platforming inside Jafar's palace. Players leap over obstacles, hurl stones, and ride the Magic Carpet through theatrical set pieces straight from the 1992 film.",
+  "story_pt": "Desenvolvido pela SIMS e publicado pela Sega em 1994, Aladdin no Game Gear compartilha sua base com a edição de Master System, sendo um jogo totalmente distinto do clássico de Mega Drive. Em vez do foco em combates de espada, ele combina perseguições automáticas frenéticas pelas ruas de Agrabah com trechos de plataforma e quebra-cabeças no palácio de Jafar. O jogador salta obstáculos, arremessa pedras e pilota o Tapete Mágico em cenas fiéis ao filme de 1992.",
+  "trivia_en": "Unlike the Mega Drive and SNES versions, Sega's 8-bit Aladdin opens with story-driven cinematic chases where a single mistimed jump sends you tumbling straight into the guards.",
+  "trivia_pt": "Diferente das versões de Mega Drive e SNES, o Aladdin 8-bit da Sega começa com perseguições cinematográficas nas quais um único pulo errado coloca os guardas na sua cola.",
+  "x_to_y": [
+    {
+      "game": "The Lion King (Game Gear)",
+      "reason_en": "Another vibrant 8-bit Disney adaptation capturing the magic of 1990s theatrical animation.",
+      "reason_pt": "Outra adaptação vibrante da Disney em 8-bit que captura a magia dos clássicos animados dos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lucky Dime Caper Starring Donald Duck",
+      "reason_en": "Sega's earlier 8-bit Disney platformer with crisp level design and timeless charm.",
+      "reason_pt": "Um dos primeiros jogos de plataforma da Disney em 8-bit da Sega, com fases caprichadas e charme atemporal.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aladdin (Mega Drive)",
+      "reason_en": "Compare SIMS's nimble 8-bit chases with Virgin Interactive's legendary 16-bit swordplay classic.",
+      "reason_pt": "Vale comparar as perseguições ágeis de 8-bit da SIMS com o lendário clássico de 16-bit da Virgin Interactive.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Aladdin",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

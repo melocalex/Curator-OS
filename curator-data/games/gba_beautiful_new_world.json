@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure / Simulation",
+  "hook_en": "Explore an elusive translated GBA archive entry evoking fresh horizons and bygone handheld mysteries.",
+  "hook_pt": "Explore uma entrada enigmática de catálogo traduzido do GBA que evoca novos horizontes e mistérios portáteis pouco documentados.",
+  "id": "gba_beautiful_new_world",
+  "player_en": "ROM historians catalog Beautiful New World alongside other literal Asian-to-English title translations requiring manual verification against original Japanese or Chinese cartridge dumps.",
+  "player_pt": "Historiadores de ROMs catalogam Beautiful New World ao lado de outras traduções literais do leste asiático que exigem conferência direta com os cartuchos originais.",
+  "pub": "Unknown",
+  "reception_en": "No verified press reviews or official critical ratings exist for this unconfirmed translated title.",
+  "reception_pt": "Não há críticas de imprensa ou avaliações oficiais verificadas para este título traduzido sem confirmação.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Beautiful New World is an unverified Game Boy Advance catalog entry preserved through literal English translation of an Asian ROM directory. Because studio, publisher, and release year metadata are absent, its original software identity—potentially an East Asian RPG, life sim, or localized story title—remains undocumented in Western databases.",
+  "story_pt": "Beautiful New World é um registro não verificado de Game Boy Advance preservado pela tradução literal de um diretório asiático de ROMs. Como faltam metadados de estúdio, publicadora e ano, sua identidade original — possivelmente um RPG, simulador de vida ou aventura narrativa asiática — permanece sem documentação no Ocidente.",
+  "trivia_en": "Literal translations of \"Brave New World\" or \"Shin Sekai\" often appear across Chinese-language game indexes as \"Beautiful New World.\"",
+  "trivia_pt": "Traduções literais de expressões como \"Admirável Mundo Novo\" ou \"Shin Sekai\" costumam surgir em índices chineses de jogos exatamente como \"Beautiful New World\".",
+  "x_to_y": [
+    {
+      "game": "Harvest Moon: Friends of Mineral Town (GBA)",
+      "reason_en": "Delivers the quintessential peaceful new-life simulation on Game Boy Advance.",
+      "reason_pt": "Entrega a simulação definitiva de recomeço tranquilo no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Magical Vacation (GBA)",
+      "reason_en": "A lush Japan-only GBA fantasy world worth seeking out via fan translations.",
+      "reason_pt": "Um mundo fantástico exuberante exclusivo do Japão que vale conhecer via traduções de fãs.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Beautiful new world",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Pipe Dream Interactive",
+  "genre": "Platform",
+  "hook_en": "Grab your whip and boomerang to rescue Pitfall Harry in this lush, hand-animated jungle expedition on Game Boy Advance.",
+  "hook_pt": "Pegue seu chicote e bumerangue para resgatar Pitfall Harry nesta vibrante expedição pela selva maia no Game Boy Advance.",
+  "id": "gba_pitfall_the_mayan_adventure",
+  "player_en": "Retro players love the fluid Kroyer Films animations and hunting down the secret warp to play the original Atari 2600 classic inside the cart.",
+  "player_pt": "Jogadores retrô adoram as animações fluidas da Kroyer Films e a busca pelo atalho secreto que desbloqueia o clássico original de Atari 2600 no cartucho.",
+  "pub": "THQ",
+  "reception_en": "Praised for preserving the 1994 original's colorful visuals and playful platforming on handheld, though some noted stiff hitboxes and tight screen framing.",
+  "reception_pt": "Elogiado por levar os visuais coloridos e a plataforma divertida de 1994 ao portátil, embora alguns critiquem as colisões rígidas e a câmera próxima.",
+  "sources": "Libretro DB · Wikipedia (Pitfall: The Mayan Adventure)",
+  "story_en": "Originally crafted in 1994 by Activision alongside animation studio Kroyer Films, Pitfall: The Mayan Adventure stars Pitfall Harry Jr. on a quest through Central American jungles to save his father. Pipe Dream Interactive brought the fourth Pitfall! installment to the Game Boy Advance under publisher THQ.",
+  "story_pt": "Criado originalmente em 1994 pela Activision em parceria com o estúdio de animação Kroyer Films, Pitfall: The Mayan Adventure coloca Pitfall Harry Jr. pelas selvas da América Central para resgatar seu pai. A Pipe Dream Interactive adaptou o quarto capítulo da série para o Game Boy Advance sob publicação da THQ.",
+  "trivia_en": "Hidden deep within the game is a fully playable version of David Crane's groundbreaking 1982 Atari 2600 original, Pitfall!.",
+  "trivia_pt": "Escondida dentro do jogo está uma versão totalmente jogável do clássico revolucionário de 1982 para Atari 2600, Pitfall!, criado por David Crane.",
+  "x_to_y": [
+    {
+      "game": "Pitfall! (Atari 2600)",
+      "reason_en": "Experience the 1982 pioneer that launched the entire jungle-platforming series.",
+      "reason_pt": "Conheça o pioneiro de 1982 que deu origem a toda a série de plataforma na selva.",
+      "type": "series"
+    },
+    {
+      "game": "Earthworm Jim (GBA)",
+      "reason_en": "Another expressive 16-bit-era platformer with cartoon-style animation ported to GBA.",
+      "reason_pt": "Outro jogo de plataforma da era 16-bit com animação estilo desenho animado portado para o GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Pitfall - The Mayan Adventure",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

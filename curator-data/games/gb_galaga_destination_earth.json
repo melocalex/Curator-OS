@@ -1,0 +1,37 @@
+{
+  "dev": "King of the Jungle",
+  "genre": "Shoot'em Up",
+  "hook_en": "Blast swarming alien bugs across Earth's skies in a colorful 2000 GBC tribute to Namco's 1981 arcade legend.",
+  "hook_pt": "Destrua enxames de insetos alienígenas nos céus da Terra nesta homenagem colorida de 2000 ao clássico arcade da Namco.",
+  "id": "gb_galaga_destination_earth",
+  "player_en": "Retro shmup fans appreciate the quick arcade-style waves and double-ship firepower while defending planetary locations.",
+  "player_pt": "Fãs de navinha curtem as ondas rápidas no estilo fliperama e o poder de fogo da nave dupla enquanto defendem cenários do planeta.",
+  "pub": "Hasbro Interactive / Majesco",
+  "reception_en": "Reviews considered the Game Boy Color version a faithful, no-frills handheld take on the classic Galaga loop, even if its visuals were simpler than the PlayStation edition.",
+  "reception_pt": "As análises consideraram a versão de Game Boy Color uma releitura simples e fiel do ciclo clássico de Galaga, mesmo com visual mais modesto que o do PlayStation.",
+  "release_date": "2000-11-01",
+  "sources": "Wikipedia (Galaga: Destination Earth)",
+  "story_en": "Released in 2000 as a modern update to Namco's 1981 coin-op classic, Galaga: Destination Earth swaps pure black starfields for colorful terrestrial and space backdrops as alien swarms invade Earth. Simply titled 'Galaga' on its Game Boy Color box, this portable entry by King of the Jungle pairs classic diving insect formations and tractor-beam ship captures with boss encounters and bonus stages. It brings high-score chasing straight back to pocket arcade form.",
+  "story_pt": "Lançado em 2000 como uma atualização do clássico de fliperama da Namco de 1981, Galaga: Destination Earth troca o fundo totalmente preto do espaço por cenários variados na Terra e além conforme enxames alienígenas invadem o planeta. Chamado apenas de 'Galaga' na caixa do Game Boy Color, o jogo da King of the Jungle mantém as formações em mergulho, o raio trator para resgatar a nave dupla e fases bônus, trazendo a caça por recordes ao bolso.",
+  "trivia_en": "Although the PlayStation and PC releases carried the 'Destination Earth' subtitle on the cover, Majesco's Game Boy Color cartridge simply went by the iconic single word 'Galaga'.",
+  "trivia_pt": "Embora as edições de PlayStation e PC trouxessem o subtítulo 'Destination Earth' na capa, o cartucho de Game Boy Color publicado pela Majesco saiu apenas com o nome clássico 'Galaga'.",
+  "x_to_y": [
+    {
+      "game": "Galaga & Galaxian (GB)",
+      "reason_en": "Play the pure 1981 arcade original alongside its 1979 predecessor on Game Boy.",
+      "reason_pt": "Jogue o clássico original de 1981 ao lado de seu antecessor de 1979 no Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "Space Invaders (GBC)",
+      "reason_en": "Another golden-age fixed shooter reimagined with vibrant Game Boy Color stages.",
+      "reason_pt": "Outro clássico dos shooters fixos da era de ouro reinventado com cores vibrantes no GBC.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Galaga - Destination Earth",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

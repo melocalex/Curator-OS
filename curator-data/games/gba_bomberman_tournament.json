@@ -1,0 +1,36 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Puzzle / Adventure",
+  "hook_en": "Explore Zelda-style dungeons solo, then link up four GBAs for classic Bomberman chaos across eight arenas!",
+  "hook_pt": "Explore masmorras estilo Zelda sozinho e conecte até quatro GBAs para o caos clássico de Bomberman em oito arenas!",
+  "id": "gba_bomberman_tournament",
+  "player_en": "Beloved by GBA veterans for offering single-cartridge 4-player multiplayer and an unexpectedly meaty overworld adventure.",
+  "player_pt": "Muito querido por veteranos do GBA por oferecer multiplayer de 4 jogadores com um só cartucho e uma campanha surpreendentemente robusta.",
+  "pub": "Activision",
+  "reception_en": "Earned warm acclaim at the GBA launch for blending classic party-bombing chaos with a charming, expansive RPG-lite campaign.",
+  "reception_pt": "Recebeu elogios no lançamento do GBA por unir a bagunça clássica das bombas com uma campanha charmosa com toques de RPG.",
+  "sources": "Libretro DB · Wikipedia (Bomberman Tournament)",
+  "story_en": "Released in 2001 by Hudson Soft and Activision, Bomberman Tournament brought both a top-down adventure campaign and classic multiplayer mayhem to the GBA. Solo players roam Phantarion collecting Karabons to unlock new bomb powers, while up to four friends can battle across eight twist-filled arenas via Link Cable.",
+  "story_pt": "Lançado em 2001 pela Hudson Soft e Activision, Bomberman Tournament levou ao GBA tanto uma campanha de aventura vista de cima quanto o caos multiplayer clássico. No modo solo, você explora Phantarion coletando Karabons para ganhar novos poderes, enquanto até quatro amigos duelam em oito arenas pelo cabo link.",
+  "trivia_en": "Thanks to GBA single-pak linking, four players can enjoy Bomberman Tournament's battle mode using only one game cartridge.",
+  "trivia_pt": "Graças ao modo single-pak do GBA, até quatro pessoas podem jogar o modo batalha de Bomberman Tournament usando apenas um cartucho.",
+  "x_to_y": [
+    {
+      "game": "Bomberman Max 2 - Red Advance",
+      "reason_en": "Expands the creature-collecting side of Bomberman on GBA with Charaboms.",
+      "reason_pt": "Expande o lado de coleção de criaturas de Bomberman no GBA com os Charaboms.",
+      "type": "series"
+    },
+    {
+      "game": "The Legend of Zelda: The Minish Cap",
+      "reason_en": "Shares the bright 2D overhead dungeon exploration and puzzle-solving spirit on GBA.",
+      "reason_pt": "Compartilha o espírito vibrante de exploração 2D vista de cima e enigmas em masmorras no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Bomberman Tournament",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

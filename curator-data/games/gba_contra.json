@@ -1,0 +1,43 @@
+{
+  "dev": "Konami",
+  "genre": "Action / Run and Gun",
+  "hook_en": "Lock, load, and blast through relentless alien armies in Konami's legendary run-and-gun pioneer.",
+  "hook_pt": "Prepare sua arma e enfrente exércitos alienígenas implacáveis no lendário clássico de ação da Konami.",
+  "id": "gba_contra",
+  "player_en": "Decades later, retro players still revere Contra as the ultimate test of co-op reflexes, pattern mastery, and 8-bit arcade intensity.",
+  "player_pt": "Décadas depois, jogadores retrô continuam tratando Contra como o teste definitivo de reflexos, memória de fases e adrenalina cooperativa 8-bit.",
+  "pub": "Konami",
+  "reception_en": "Hailed since its 1987 arcade and 1988 NES debut as a landmark action game, celebrated for razor-sharp shooting and unforgettable boss fights.",
+  "reception_pt": "Aclamado desde sua estreia nos fliperamas em 1987 e no NES em 1988 como um marco da ação, célebre pelos tiros precisos e chefes memoráveis.",
+  "release_date": "1987-02-20",
+  "sources": "Wikipedia (Contra (video game)) · GBA Retro Catalog",
+  "story_en": "Created by Konami for arcades in 1987 and ported to the NES in 1988, Contra pitted commandos Bill Rizer and Lance Bean against the alien Red Falcon organization. Mixing side-scrolling firefights with pseudo-3D base corridors, it became an instant franchise cornerstone—and appears here in GBA-indexed catalogs alongside classic handheld ports and compilations.",
+  "story_pt": "Criado pela Konami para os fliperamas em 1987 e adaptado para o NES em 1988, Contra colocou os soldados Bill Rizer e Lance Bean contra a organização alienígena Red Falcon. Misturando tiroteio lateral e corredores em falsa perspectiva 3D, virou um pilar da ação e figura aqui em catálogos de GBA ligados a coletâneas e ports clássicos.",
+  "trivia_en": "In Europe, arcade and computer editions were renamed Gryzor, while the PAL NES version replaced human soldiers with robots and was titled Probotector.",
+  "trivia_pt": "Na Europa, as versões de fliperama e computador se chamaram Gryzor, enquanto a edição PAL do NES trocou os soldados humanos por robôs sob o título Probotector.",
+  "x_to_y": [
+    {
+      "game": "Contra Advance: The Alien Wars EX",
+      "reason_en": "Konami's dedicated GBA entry adapting the intense 16-bit SNES sequel for handheld play.",
+      "reason_pt": "A edição dedicada ao GBA que adapta a intensa sequência de 16-bit do SNES para o portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Super C",
+      "reason_en": "The direct arcade and NES follow-up ramping up the alien firepower and top-down stages.",
+      "reason_pt": "A continuação direta de fliperama e NES, elevando o poder de fogo alienígena e as fases aéreas.",
+      "type": "series"
+    },
+    {
+      "game": "Gunstar Super Heroes",
+      "reason_en": "Treasure's dazzling GBA run-and-gun tour de force with relentless bosses and weapon combos.",
+      "reason_pt": "O espetáculo de ação frenética da Treasure no GBA, com chefes implacáveis e combinações de armas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1987",
+  "title": "Contra",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

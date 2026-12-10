@@ -1,0 +1,36 @@
+{
+  "dev": "Minato Giken",
+  "genre": "Action",
+  "hook_en": "Robbed of his super speed, Sonic must spin-dash through isometric pinball-like mazes in this weird spin-off.",
+  "hook_pt": "Privado de sua supervelocidade, Sonic precisa usar o Spin Dash em labirintos isométricos neste spin-off excêntrico.",
+  "id": "gg_sonic_labyrinth",
+  "player_en": "Sonic historians view it as one of the franchise's oddest experiments—appreciated for its quirky isometric premise, though many players struggle with sluggish walking speed and tricky angles.",
+  "player_pt": "Historiadores da série o veem como um dos experimentos mais estranhos de Sonic — curioso pela proposta isométrica, mas criticado pelos passos lentos e ângulos difíceis de controlar.",
+  "pub": "SEGA",
+  "reception_en": "Met with mixed-to-negative reviews in 1995; critics felt stripping away Sonic's signature speed undermined the appeal of a Sonic game, despite clever puzzle-maze ideas.",
+  "reception_pt": "Recebeu críticas mistas para negativas em 1995; analistas sentiram que tirar a velocidade característica de Sonic ia contra a essência do personagem, apesar das boas ideias de labirinto.",
+  "sources": "Libretro DB · Wikipedia (Sonic Labyrinth)",
+  "story_en": "Developed by Minato Giken and published by Sega exclusively for the Game Gear in 1995, Sonic Labyrinth turns the hedgehog's core identity completely upside down. Dr. Robotnik secretly swaps Sonic's red sneakers for heavy \"Slow-Down Boots,\" forcing him to waddle gingerly across tilted isometric obstacle courses. To retrieve keys before the timer expires, players charge up the Spin Dash—ricocheting Sonic like a marble across switches, bumpers, and Badniks.",
+  "story_pt": "Desenvolvido pela Minato Giken e publicado pela Sega exclusivamente no Game Gear em 1995, Sonic Labyrinth vira a identidade do ouriço de ponta-cabeça. O Dr. Robotnik troca secretamente os tênis vermelhos de Sonic por botas pesadas que o obrigam a caminhar bem devagar por labirintos isométricos. Para coletar chaves antes que o tempo acabe, a única saída é carregar o Spin Dash e ricochetear como uma bola de gude por rampas e robôs.",
+  "trivia_en": "The game later became easy to rediscover on modern hardware thanks to inclusions in compilations like Sonic Mega Collection Plus and Sonic Adventure DX.",
+  "trivia_pt": "O jogo acabou ficando fácil de redescobrir anos depois por ter sido incluído como extra em coletâneas como Sonic Mega Collection Plus e Sonic Adventure DX.",
+  "x_to_y": [
+    {
+      "game": "Sonic Spinball (Game Gear)",
+      "reason_en": "Another offbeat Sonic spin-off built entirely around rolling, bouncing, and ricochet physics.",
+      "reason_pt": "Outro spin-off diferente de Sonic construído inteiramente em torno de rolagem e rebotes.",
+      "type": "series"
+    },
+    {
+      "game": "Slider (Game Gear)",
+      "reason_en": "Overhead 8-bit grid-puzzle action with much snappier movement across maze floors.",
+      "reason_pt": "Ação de quebra-cabeça em grade 8-bit com movimentação bem mais ágil pelos tabuleiros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Sonic Labyrinth",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

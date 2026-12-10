@@ -1,0 +1,36 @@
+{
+  "dev": "Community ROM Hack",
+  "genre": "RPG",
+  "hook_en": "Complete the entire 386-Pokémon National Dex solo across Kanto in this fan-tweaked LeafGreen edition.",
+  "hook_pt": "Complete toda a Pokédex Nacional de 386 espécies sozinho por Kanto nesta edição modificada de LeafGreen.",
+  "id": "gba_pokemon_leaf_green_386",
+  "player_en": "Praised by solo Pokédex hunters who wanted classic LeafGreen balance without needing a second Game Boy Advance to evolve trade Pokémon.",
+  "player_pt": "Elogiado por caçadores de Pokédex solo que queriam o equilíbrio clássico de LeafGreen sem depender de um segundo GBA para trocas.",
+  "pub": "Unofficial",
+  "reception_en": "Never reviewed commercially as an unofficial patch, yet widely shared across ROM-hacking archives as a quality-of-life favorite.",
+  "reception_pt": "Nunca avaliado comercialmente por ser um patch não oficial, mas amplamente compartilhado em acervos como favorito de qualidade de vida.",
+  "sources": "Community ROM hack catalog",
+  "story_en": "Pokemon-Leaf Green 386 is an unofficial community modification of Game Freak's Pokémon LeafGreen for Game Boy Advance. Keeping the core Kanto story and Sevii Islands intact, it reworks encounter tables, item shops, and trade-evolution rules so every Pokémon up to #386 Deoxys can be obtained on one save file.",
+  "story_pt": "Pokemon-Leaf Green 386 é uma modificação não oficial da comunidade para Pokémon LeafGreen de Game Boy Advance. Mantendo intacta a campanha de Kanto e das Ilhas Sevii, ajusta encontros selvagens, lojas e evoluções por troca para permitir capturar todos os Pokémon até o #386 Deoxys em um único save.",
+  "trivia_en": "By changing trade evolutions like Gengar and Alakazam to level-up or stone triggers, 386 hacks made single-player challenge runs far more flexible.",
+  "trivia_pt": "Ao converter evoluções por troca como Gengar e Alakazam para nível ou pedras, os hacks 386 deram muito mais liberdade para partidas solo.",
+  "x_to_y": [
+    {
+      "game": "Pokémon LeafGreen (GBA)",
+      "reason_en": "The official 2004 Kanto remake serving as the foundation for this hack.",
+      "reason_pt": "O remake oficial de Kanto de 2004 que serve de base para este hack.",
+      "type": "series"
+    },
+    {
+      "game": "Pokémon Flaming 386 (GBA Hack)",
+      "reason_en": "The companion FireRed-based 386 hack for completing the Gen III roster.",
+      "reason_pt": "O hack irmão baseado em FireRed para completar o elenco da 3ª geração.",
+      "type": "series"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Pokemon-Leaf Green 386",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Platform",
+  "hook_en": "Soar into isometric dragon adventures to rescue frozen fairies in Spyro's very first GBA quest.",
+  "hook_pt": "Alce voo em uma aventura isométrica para resgatar fadas congeladas na estreia de Spyro no GBA.",
+  "id": "gba_spyro_season_of_ice",
+  "player_en": "Fans appreciate the bright 2D isometric visuals and classic Spyro charm, though many point out tricky depth perception on floating jumps.",
+  "player_pt": "Fãs elogiam o visual isométrico colorido e o carisma clássico de Spyro, embora muitos destaquem que a noção de profundidade nos saltos exige atenção.",
+  "pub": "Universal Interactive",
+  "reception_en": "Earned generally favorable reviews in 2001 as a colorful handheld transition for the purple dragon, despite occasional camera-angle frustrations.",
+  "reception_pt": "Recebeu avaliações geralmente favoráveis em 2001 por adaptar bem o dragão roxo ao portátil, apesar de frustrações pontuais com a perspectiva.",
+  "release_date": "2001-10-29",
+  "sources": "Libretro DB · Wikipedia (Spyro: Season of Ice) · Wikipedia PT",
+  "story_en": "Developed by Digital Eclipse and published by Universal Interactive in 2001, Spyro: Season of Ice marked the purple dragon's first portable outing on the Game Boy Advance. Serving as an alternate handheld follow-up to the PlayStation trilogy, it sees the villainous Grendor freeze the fairies of the Fairy Realms, sending Spyro and Sparx out to thaw them one by one. The game translates Spyro's gliding, charging, and fire-breathing into crisp isometric 2D stages alongside rail-shooting Speedway levels.",
+  "story_pt": "Desenvolvido pela Digital Eclipse e publicado pela Universal Interactive em 2001, Spyro: Season of Ice marcou a estreia portátil do dragão roxo no Game Boy Advance. Servindo como uma sequência alternativa portátil da trilogia do PlayStation, o jogo mostra o vilão Grendor congelando as fadas dos Reinos das Fadas, obrigando Spyro e Sparx a resgatá-las uma a uma. A aventura adapta planagens, investidas e baforadas de fogo para fases isométricas 2D coloridas, além de estágios de voo ao estilo Speedway.",
+  "trivia_en": "Season of Ice kicked off a distinct GBA Spyro trilogy from Digital Eclipse, directly followed by Spyro 2: Season of Flame and Spyro: Attack of the Rhynocs.",
+  "trivia_pt": "Season of Ice inaugurou uma trilogia própria de Spyro no GBA feita pela Digital Eclipse, seguida diretamente por Spyro 2: Season of Flame e Spyro: Attack of the Rhynocs.",
+  "x_to_y": [
+    {
+      "game": "Spyro 2: Season of Flame",
+      "reason_en": "The direct GBA sequel refining the isometric controls and adding ice breath.",
+      "reason_pt": "A sequência direta no GBA que refinou os controles isométricos e trouxe baforada de gelo.",
+      "type": "series"
+    },
+    {
+      "game": "Spyro: Attack of the Rhynocs",
+      "reason_en": "The third Digital Eclipse GBA Spyro entry introducing RPG-lite quest structure.",
+      "reason_pt": "O terceiro jogo da Digital Eclipse no GBA, com estrutura mais aberta de missões.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Spyro - Season of Ice",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Infogrames",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Step into a surreal pseudo-3D realm where constellations come alive and strange monoliths guard four elemental dragons.",
+  "hook_pt": "Entre em um reino surreal em pseudo-3D onde constelações ganham vida e monólitos guardam quatro dragões elementais.",
+  "id": "snes_drakkhen",
+  "player_en": "Remembered with nostalgic awe for its bizarre day-night atmosphere and haunting digitized screams, even if its combat feels cryptic today.",
+  "player_pt": "Lembrado com fascínio nostálgico pela atmosfera bizarra de dia e noite e pelos gritos digitalizados marcantes, mesmo com combate confuso hoje em dia.",
+  "pub": "Kemco",
+  "reception_en": "Early SNES previews marveled at its 3D-style landscape, though later reviews noted its steep learning curve and awkward automated battle system.",
+  "reception_pt": "As prévias do início do SNES impressionaram-se com suas paisagens tridimensionais, mas análises posteriores apontaram curva de aprendizado íngreme e batalhas automáticas desajeitadas.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (Drakkhen)",
+  "story_en": "Originally developed by French studio Infogrames for the Amiga and Atari ST in 1989, Drakkhen became one of the earliest role-playing games on the Super Nintendo when Kemco ported it in 1991. Guiding a four-hero party across flat-shaded pseudo-3D plains, players recover eight tears from rival dragon princes while surviving bizarre nighttime encounters.",
+  "story_pt": "Desenvolvido originalmente pelo estúdio francês Infogrames para Amiga e Atari ST em 1989, Drakkhen tornou-se um dos primeiros RPGs do Super Nintendo ao ser convertido pela Kemco em 1991. Guiando um grupo de quatro heróis por planícies em pseudo-3D, o jogador busca recuperar oito lágrimas de príncipes dragões enquanto sobrevive a encontros noturnos bizarros.",
+  "trivia_en": "Drakkhen was so early in the SNES lifespan that North American gaming magazines heavily featured its pseudo-3D vistas to showcase the console's hardware power.",
+  "trivia_pt": "Drakkhen chegou tão cedo ao SNES que revistas norte-americanas estamparam suas paisagens em pseudo-3D para demonstrar o poder do novo console.",
+  "x_to_y": [
+    {
+      "game": "Dragon View",
+      "reason_en": "The Kemco follow-up that keeps the pseudo-3D world while fixing combat into smooth action.",
+      "reason_pt": "A continuação da Kemco que mantém o mundo em pseudo-3D e transforma o combate em ação fluida.",
+      "type": "series"
+    },
+    {
+      "game": "Shadowrun",
+      "reason_en": "Another Western-rooted SNES RPG prized for moody atmosphere and unconventional interface design.",
+      "reason_pt": "Outro RPG do SNES de raízes ocidentais famoso pela atmosfera densa e interface diferenciada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Drakkhen",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

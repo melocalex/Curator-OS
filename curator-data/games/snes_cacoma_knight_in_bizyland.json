@@ -1,0 +1,36 @@
+{
+  "dev": "Datam Polystar",
+  "genre": "Strategy",
+  "hook_en": "Trace lines across cursed fairy-tale boards to reclaim stolen lands in a colorful Qix-inspired SNES gem.",
+  "hook_pt": "Trace linhas por tabuleiros amaldiçoados para reconquistar reinos encantados nesta colorida joia inspirada em Qix no SNES.",
+  "id": "snes_cacoma_knight_in_bizyland",
+  "player_en": "Hidden-gem hunters adore its charming storybook art, strategic line-drawing action, and relaxed pick-up-and-play flow compared to frantic arcade Qix clones.",
+  "player_pt": "Caçadores de raridades adoram a arte de conto de fadas, a estratégia de cercar áreas e o ritmo mais acolhedor que o de outros clones frenéticos de Qix.",
+  "pub": "SETA Corporation",
+  "reception_en": "Critics enjoyed the inventive fairytale makeover of Qix's territory-capture formula and appreciated its three selectable knights with unique abilities.",
+  "reception_pt": "Críticos aprovaram a releitura encantada da fórmula de conquista de território de Qix e destacaram os três heróis selecionáveis com habilidades distintas.",
+  "sources": "Libretro DB · Wikipedia (Cacoma Knight in Bizyland)",
+  "story_en": "Created by Datam Polystar in 1992 and localized by SETA for North America in 1993, Cacoma Knight in Bizyland turns Qix-style area capture into a whimsical fantasy quest. Choosing between Prince Jack, Princess Wagamama, or fairy Pik, players draw boundaries around enchanted paintings to seal away monsters and restore Bizyland's landscape.",
+  "story_pt": "Criado pela Datam Polystar em 1992 e localizado pela SETA em 1993, Cacoma Knight in Bizyland transforma a captura de áreas ao estilo Qix em uma jornada de fantasia. Escolhendo entre o príncipe Jack, a princesa Wagamama ou a fada Pik, você fecha regiões no mapa para selar monstros e restaurar a cor de Bizyland.",
+  "trivia_en": "Its Japanese name, Cacoma Knight (Kakoma Naito), is a clever pun on the Japanese phrase \"kakomanai to,\" which translates to \"must surround!\"",
+  "trivia_pt": "O título japonês Cacoma Knight (Kakoma Naito) é um trocadilho com a expressão japonesa \"kakomanai to\", que significa literalmente \"precisa cercar!\".",
+  "x_to_y": [
+    {
+      "game": "Qix",
+      "reason_en": "The 1981 Taito arcade pioneer that invented the line-drawing territory-capture genre.",
+      "reason_pt": "O pioneiro dos fliperamas de 1981 da Taito que inventou o gênero de cercar territórios.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pac-Attack",
+      "reason_en": "Another bright, character-driven SNES arcade-puzzle twist designed for quick sessions.",
+      "reason_pt": "Outro quebra-cabeça arcade colorido e carismático do SNES ideal para sessões rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Cacoma Knight in Bizyland",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

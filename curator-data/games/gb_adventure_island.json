@@ -1,0 +1,43 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Platform",
+  "hook_en": "Hurl stone axes and ride friendly dinosaurs across tropical perils in Hudson's breezy Game Boy classic.",
+  "hook_pt": "Arremesse machadinhas de pedra e cavalgue dinossauros amigáveis por ilhas tropicais neste clássico de Game Boy.",
+  "id": "gb_adventure_island",
+  "player_en": "Game Boy fans love how cleanly it brings Adventure Island II's dinosaur mounts and selectable map routes onto the portable screen, sparing players the first NES game's brutal frustration.",
+  "player_pt": "Fãs do Game Boy adoram como o portátil recebeu os dinossauros montáveis e o mapa de Adventure Island II com ritmo bem mais justo que o primeiro jogo de NES.",
+  "pub": "Hudson",
+  "reception_en": "Praised as a lively, entertaining Game Boy platformer that improved accessibility over the NES original thanks to dinosaur companions and inventory items.",
+  "reception_pt": "Elogiado como um jogo de plataforma animado e divertido no Game Boy, mais acessível que o primeiro título de NES graças aos dinossauros e ao inventário de itens.",
+  "release_date": "1992-02",
+  "sources": "Libretro DB · Wikipedia (Adventure Island (video game))",
+  "story_en": "Developed and published by Hudson Soft in 1992 for the Game Boy, Adventure Island (known in Japan as Takahashi Meijin no Bōken Jima II) actually adapts the acclaimed NES sequel Adventure Island II. Master Higgins sprints across eight themed islands to rescue Tina from aliens, keeping his hunger meter topped up with fruit while throwing stone axes or skateboards. Hatching four different dinosaur buddies lets Higgins spit fire, swim, or stomp across spikes.",
+  "story_pt": "Desenvolvido e publicado pela Hudson Soft em 1992 para Game Boy, Adventure Island (chamado Takahashi Meijin no Bōken Jima II no Japão) adapta na prática o aclamado Adventure Island II do NES. Master Higgins corre por oito ilhas temáticas para resgatar Tina dos alienígenas, mantendo a barra de energia cheia com frutas enquanto lança machadinhas ou acelera de skate. Chocar ovos libera quatro dinossauros aliados capazes de cuspir fogo, nadar ou pisar em espinhos.",
+  "trivia_en": "Because the original NES Adventure Island was adapted from SEGA's Wonder Boy, the series shares iconic DNA—yet Hudson's later sequels went all-in on dinosaurs!",
+  "trivia_pt": "Como o primeiro Adventure Island nasceu como adaptação de Wonder Boy da SEGA, a franquia carrega esse DNA clássico antes de apostar tudo nos dinossauros.",
+  "x_to_y": [
+    {
+      "game": "Adventure Island II (Game Boy)",
+      "reason_en": "Actually released as Adventure Island II: Aliens in Paradise on Game Boy, continuing Higgins' dino-riding quest.",
+      "reason_pt": "A continuação direta no portátil (Aliens in Paradise), expandindo a jornada com dinossauros.",
+      "type": "series"
+    },
+    {
+      "game": "Wonder Boy",
+      "reason_en": "The original arcade game whose core mechanics birthed Hudson's Adventure Island series.",
+      "reason_pt": "O clássico original de fliperama cujas mecânicas deram origem à série Adventure Island.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Mario Land 2: 6 Golden Coins",
+      "reason_en": "Another vibrant 1992 Game Boy platformer packed with distinct themed worlds and great controls.",
+      "reason_pt": "Outro grande destaque de 1992 no Game Boy repleto de mundos temáticos e ótimos controles.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Adventure Island",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

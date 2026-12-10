@@ -1,0 +1,36 @@
+{
+  "dev": "Unverified / Community Archive",
+  "genre": "Action / Adventure",
+  "hook_en": "An undocumented Master System catalog entry absent from Sega's official retail library, preserved in curated ROM collections.",
+  "hook_pt": "Uma entrada sem documentação oficial fora da biblioteca comercial da Sega, preservada em acervos comunitários de ROMs.",
+  "id": "SMS_demonic_village",
+  "player_en": "Preservationists note it as an unofficial or unverified archive listing rather than an authentic licensed Sega cartridge.",
+  "player_pt": "Preservacionistas tratam o registro como entrada não oficial ou não verificada, distinta dos cartuchos comerciais licenciados da Sega.",
+  "pub": "Unverified",
+  "reception_en": "No historical retail reviews exist, as no commercial Master System game was officially published under this title.",
+  "reception_pt": "Não existem análises históricas da época, já que nenhum cartucho comercial do Master System foi lançado oficialmente com esse nome.",
+  "sources": "Curator OS Catalog Archive",
+  "story_en": "There is no verified record of an official Sega, Tec Toy, or third-party commercial Master System release titled 'Demonic Village.' Such entries in retro databases generally correspond to homebrew experiments, fan translations, or unofficial ROM hacks archived alongside retail libraries.",
+  "story_pt": "Não há registro verificado de um lançamento comercial oficial para Master System com o título 'Demonic Village'. Em bancos de dados retrô, entradas assim costumam corresponder a projetos independentes, traduções de fãs ou modificações não oficiais preservadas em acervos digitais.",
+  "trivia_en": "For authentic dark-fantasy village horror on the official Master System, fans usually turn to Ghost House, Kenseiden, or Master of Darkness.",
+  "trivia_pt": "Para terror e fantasia sombria oficiais no Master System, os jogadores costumam recorrer a Ghost House, Kenseiden ou Master of Darkness.",
+  "x_to_y": [
+    {
+      "game": "Kenseiden (SMS)",
+      "reason_en": "Official Sega dark-fantasy action featuring cursed provinces and demon bosses.",
+      "reason_pt": "Ação sombria oficial da Sega com províncias amaldiçoadas e chefes demoníacos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Master of Darkness (SMS)",
+      "reason_en": "Official Sega Victorian horror classic packed with haunted stages and gothic monsters.",
+      "reason_pt": "Clássico oficial de terror vitoriano no Master System cheio de monstros góticos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Demonic Village",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

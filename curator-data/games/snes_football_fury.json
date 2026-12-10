@@ -1,0 +1,43 @@
+{
+  "dev": "Aicom",
+  "genre": "Sports",
+  "hook_en": "Call plays, crunch tackles, and experience quick-hitting arcade gridiron action in Sammy's overlooked 16-bit football sim.",
+  "hook_pt": "Chame jogadas, aplique tackles pesados e viva o futebol americano de ritmo arcade neste título esquecido dos 16 bits.",
+  "id": "snes_football_fury",
+  "player_en": "Retro sports fans appreciate its straightforward playbook and fast two-player couch matchups without Madden-era menu bloat.",
+  "player_pt": "Fãs de esportes retrô apreciam o livro de jogadas direto ao ponto e as partidas rápidas para dois jogadores sem excesso de menus.",
+  "pub": "Sammy",
+  "reception_en": "Received modestly at launch as a simpler arcade alternative to Tecmo Super Bowl and Madden, though critics found its presentation fairly basic.",
+  "reception_pt": "Recebido de forma discreta no lançamento como alternativa arcade mais simples a Tecmo Super Bowl e Madden, com apresentação considerada básica.",
+  "release_date": "1993-10",
+  "sources": "Libretro DB · Wikipedia (Football Fury)",
+  "story_en": "Developed by Aicom and originally published in Japan in 1992 as Ultimate Football: Try Formation!, Football Fury arrived in North America via Sammy in 1993. Featuring 16 fictional city teams, customizable formations, and an angled overhead field perspective, it aimed to capture fast pick-up-and-play American football on the SNES.",
+  "story_pt": "Desenvolvido pela Aicom e lançado originalmente no Japão em 1992 como Ultimate Football: Try Formation!, Football Fury chegou à América do Norte pela Sammy em 1993. Com 16 times fictícios, formações personalizáveis e visão superior inclinada, buscava entregar futebol americano direto e acessível no SNES.",
+  "trivia_en": "Because it lacked an official NFL license, teams used fictional city rosters rather than real pro athletes.",
+  "trivia_pt": "Sem licença oficial da NFL, os times utilizam elencos fictícios representando cidades americanas em vez de atletas reais.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "The gold standard of 16-bit fast-paced arcade-sim football with full NFL rosters.",
+      "reason_pt": "O padrão ouro do futebol americano arcade-simulador nos 16 bits, com elencos oficiais da NFL.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super High Impact",
+      "reason_en": "Acclaim's exaggerated, hard-hitting arcade football cousin on the SNES.",
+      "reason_pt": "O primo exagerado e de pancadas pesadas da Acclaim para futebol americano no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Madden NFL '94",
+      "reason_en": "If you want deeper 16-bit simulation tactics and real season stats.",
+      "reason_pt": "Para quem busca táticas mais profundas de simulação e estatísticas reais de temporada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Football Fury",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

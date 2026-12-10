@@ -1,0 +1,36 @@
+{
+  "dev": "Phoenix Games",
+  "genre": "Platformer",
+  "hook_en": "Guide jittery Porky Pig through spooky, weather-shifting nightmares filled with classic Looney Tunes mischief.",
+  "hook_pt": "Guie o assustado Gaguinho por pesadelos assombrados com mudanças de clima e travessuras clássicas dos Looney Tunes.",
+  "id": "snes_porky_pig_s_haunted_holiday",
+  "player_en": "Players remember its atmospheric storm effects and recognizable Looney Tunes cameos, despite unforgiving hitboxes and stiff jumps.",
+  "player_pt": "Jogadores lembram dos efeitos atmosféricos de tempestade e das aparições dos Looney Tunes, apesar das colisões rígidas e saltos travados.",
+  "pub": "Sunsoft",
+  "reception_en": "Received mixed reviews at launch—praised for colorful cartoon visuals and weather ambiance, while criticized for frustrating difficulty and repetitive gameplay.",
+  "reception_pt": "Teve críticas mistas no lançamento — elogiado pelo visual cartunesco e efeitos climáticos, mas criticado pela dificuldade frustrante e ritmo repetitivo.",
+  "sources": "Libretro DB · Wikipedia (Porky Pig's Haunted Holiday)",
+  "story_en": "Developed by Phoenix Interactive Entertainment and released by Acclaim and Sunsoft in 1995, Porky Pig's Haunted Holiday traps poor Porky inside a Halloween-flavored nightmare. Players dodge ghosts, haunted mines, and bosses like Daffy Duck and Yosemite Sam while dynamic rain, wind, and snow subtly alter each stage's conditions.",
+  "story_pt": "Desenvolvido pela Phoenix Interactive Entertainment e lançado pela Acclaim e Sunsoft em 1995, Porky Pig's Haunted Holiday prende o Gaguinho em um pesadelo com clima de Dia das Bruxas. O jogador enfrenta fantasmas, minas assombradas e chefes como Patolino e Eufrazino enquanto chuva, vento e neve mudam dinamicamente as fases.",
+  "trivia_en": "Its dynamic weather system wasn't just cosmetic—wind gusts and rainstorms alter visibility and stage hazards depending on the run.",
+  "trivia_pt": "O sistema dinâmico de clima não era apenas visual: rajadas de vento e tempestades podiam alterar a visibilidade e os perigos da fase.",
+  "x_to_y": [
+    {
+      "game": "Daffy Duck: The Marvin Missions",
+      "reason_en": "Another mid-'90s Sunsoft Looney Tunes action-platformer packed with expressive cartoon antics.",
+      "reason_pt": "Outro jogo de ação e plataforma dos Looney Tunes da Sunsoft cheio de expressividade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bugs Bunny Rabbit Rampage",
+      "reason_en": "Features similar SNES Warner Bros. slapstick humor and iconic character cameos.",
+      "reason_pt": "Traz humor semelhante da Warner Bros. e participações icônicas no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Porky Pig's Haunted Holiday",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

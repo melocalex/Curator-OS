@@ -1,0 +1,36 @@
+{
+  "dev": "Rage Software",
+  "genre": "Sports",
+  "hook_en": "Bend it into the top corner from a behind-the-goal 3D perspective in Rage Software's European 16-bit football hit.",
+  "hook_pt": "Mande a bola no ângulo em uma perspectiva 3D por trás do gol neste sucesso europeu de futebol dos 16 bits da Rage Software.",
+  "id": "snes_striker",
+  "player_en": "European retro football fans recall Striker fondly for its snappy vertical camera, indoor five-a-side mode, and fast-flowing arcade matches.",
+  "player_pt": "Fãs europeus de futebol retrô lembram de Striker com carinho pela câmera vertical ágil, pelo modo indoor de cinco contra cinco e pelas partidas rápidas estilo arcade.",
+  "pub": "Elite Systems",
+  "reception_en": "A major hit across European gaming magazines in 1992–1993, acclaimed for bringing smooth 3D-angled soccer pitch action and indoor five-a-side matches to home computers and 16-bit consoles.",
+  "reception_pt": "Grande sucesso nas revistas europeias entre 1992 e 1993, aclamado por levar uma perspectiva 3D fluida ao campo e partidas indoor de cinco contra cinco aos computadores e consoles de 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Striker (video game))",
+  "story_en": "Created by Rage Software and originally launched in 1992 before arriving on SNES via Elite Systems, Striker broke away from side-view and top-down football games with a dynamic behind-the-player 3D camera. Players guide international squads across outdoor turf or bounce passes off walls in fast indoor five-a-side tournaments, curving shots with intuitive after-touch control. Its success spawned World Soccer '94: Road to Glory in North America and multiple sequels.",
+  "story_pt": "Criado pela Rage Software e lançado originalmente em 1992 antes de chegar ao SNES pela Elite Systems, Striker se destacou dos jogos de visão lateral ou superior com uma câmera 3D dinâmica atrás da ação. Os jogadores comandam seleções nacionais no gramado ou em torneios indoor de cinco contra cinco usando as paredes para tabelas rápidas e chutes com efeito. O sucesso gerou a edição americana World Soccer '94: Road to Glory e várias sequências.",
+  "trivia_en": "In North America, the SNES version of Striker was retitled World Soccer '94: Road to Glory ahead of the 1994 FIFA World Cup hosted in the United States.",
+  "trivia_pt": "Na América do Norte, a versão de SNES de Striker foi rebatizada como World Soccer '94: Road to Glory às vésperas da Copa do Mundo de 1994 nos Estados Unidos.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's undisputed 16-bit SNES football masterpiece with deep tactics and unforgettable flair.",
+      "reason_pt": "A obra-prima indiscutível do futebol em 16 bits da Konami no SNES, com tática profunda e carisma enorme.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Kick Off",
+      "reason_en": "Another beloved early-1990s European-style arcade soccer classic on the SNES.",
+      "reason_pt": "Outro clássico europeu de futebol arcade do início dos anos 1990 no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Striker",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

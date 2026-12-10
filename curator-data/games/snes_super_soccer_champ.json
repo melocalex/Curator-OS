@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Sports",
+  "hook_en": "Pull off bicycle kicks, shove opponents when the ref looks away, and chase the cup in Taito's rowdy arcade soccer port.",
+  "hook_pt": "Encaixe bicicletas, empurre rivais longe do olhar do juiz e busque a taça nesta conversão barulhenta de futebol de fliperama da Taito.",
+  "id": "snes_super_soccer_champ",
+  "player_en": "Players love its chaotic arcade fouls—where tripping and elbowing go unpunished out of the referee's line of sight—and snappy goal celebrations.",
+  "player_pt": "Jogadores adoram as faltas maliciosas — empurrões e cotoveladas passam impunes longe da vista do juiz — e as comemorações rápidas.",
+  "pub": "Taito",
+  "reception_en": "Liked as a brisk, rough-and-tumble arcade alternative to simulation football, though its simplified controls lacked the depth of later 16-bit soccer hits.",
+  "reception_pt": "Curtido como alternativa rápida e brigona frente aos simuladores, embora os controles simples tivessem menos profundidade que sucessos posteriores.",
+  "sources": "Libretro DB · Wikipedia (Hat Trick Hero)",
+  "story_en": "Ported from Taito's 1991 arcade cabinet Hat Trick Hero (known as Football Champ outside Japan), Super Soccer Champ brought fast over-the-shoulder and close-up arcade pitch action to the SNES in 1992. Choosing among eight national teams and star players with unique super shots, matches reward aggressive stealing and flashy volleys. If the referee isn't watching, dirty fouls are totally fair game.",
+  "story_pt": "Adaptado do fliperama Hat Trick Hero (Football Champ no Ocidente) de 1991, Super Soccer Champ trouxe ao SNES em 1992 partidas velozes com visão aproximada do gramado. Com oito seleções e craques donos de chutes especiais, os jogos premiam roubadas agressivas e finalizações acrobáticas. Se o árbitro estiver de costas, vale até acertar o adversário sem sofrer falta.",
+  "trivia_en": "While the arcade cabinet supported up to four simultaneous players, the SNES port streamlined the action for one or two players.",
+  "trivia_pt": "Enquanto o gabinete de fliperama aceitava até quatro jogadores simultâneos, a versão de SNES adaptou a disputa para um ou dois participantes.",
+  "x_to_y": [
+    {
+      "game": "Super Sidekicks",
+      "reason_en": "Shares the loud, oversized arcade football presentation and unstoppable super kicks.",
+      "reason_pt": "Compartilha o espetáculo exagerado de fliperama, gols cinematográficos e chutes imparáveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Soccer",
+      "reason_en": "A more tactical early-SNES football title released the same year with Mode 7 camera flair.",
+      "reason_pt": "Um futebol mais cadenciado lançado no mesmo ano para o SNES, com câmera inclinada em Mode 7.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Soccer Champ",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

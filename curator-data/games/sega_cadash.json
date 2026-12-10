@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Level up a Fighter or Mage on the fly while slashing through Taito's sword-and-sorcery Genesis platformer.",
+  "hook_pt": "Suba de nível em plena fase com Guerreiro ou Mago nesta mistura de plataforma e RPG da Taito.",
+  "id": "sega_cadash",
+  "player_en": "Retro players love its brisk arcade-RPG loop and co-op fun, though purists note the Genesis port trims the playable roster down to just two classes.",
+  "player_pt": "Jogadores retrô adoram o ritmo ágil de fliperama com evolução de RPG e modo cooperativo, embora puristas notem que o Mega Drive cortou o elenco para apenas duas classes.",
+  "pub": "Taito",
+  "reception_en": "Praised for bringing Taito's inventive arcade-RPG formula home in 1992, even as reviewers wished all four coin-op classes had survived the Genesis conversion.",
+  "reception_pt": "Elogiado por levar a fórmula criativa de arcade-RPG da Taito para casa em 1992, ainda que a crítica lamentasse a ausência de duas das quatro classes originais no Mega Drive.",
+  "sources": "Libretro DB · Wikipedia (Cadash) · Wikipedia PT",
+  "story_en": "Born in arcades from Taito in 1989 and ported to the TurboGrafx-16 and Sega Genesis by 1992, Cadash merges side-scrolling platform combat with classic fantasy RPG leveling. Players venture into the cursed kingdom of Dilsar to rescue Princess Salasa from the demon Baarogue, slaying monsters for XP and buying stronger weapons and healing herbs in roadside towns. While the arcade and TurboGrafx versions offered four heroes, the Genesis port focuses exclusively on the Fighter and Mage.",
+  "story_pt": "Nascido nos fliperamas da Taito em 1989 e adaptado para o TurboGrafx-16 e Mega Drive até 1992, Cadash une ação de plataforma lateral com evolução típica de RPG fantástico. Os heróis percorrem o reino de Dilsar para resgatar a Princesa Salasa do demônio Baarogue, acumulando experiência e comprando armas melhores em vilarejos pelo caminho. Diferentemente das quatro classes do fliperama, a edição de Mega Drive traz apenas Guerreiro e Mago.",
+  "trivia_en": "The arcade original featured a built-in time limit where dropping extra quarters bought additional minutes on the clock—a mechanic removed for relaxed home console play.",
+  "trivia_pt": "No fliperama original havia um relógio regressivo implacável em que novas fichas compravam mais tempo — limitação removida nos consoles para explorar sem pressa.",
+  "x_to_y": [
+    {
+      "game": "Wonder Boy in Monster World",
+      "reason_en": "Combines crisp side-scrolling swordplay, town shops, and RPG equipment upgrades on the Genesis.",
+      "reason_pt": "Combina ação lateral de espada, vilarejos com lojas e evolução de equipamentos no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Blades of Vengeance",
+      "reason_en": "Offers dark-fantasy co-op hack-and-slash stages with between-level shop upgrades.",
+      "reason_pt": "Traz fases cooperativas de fantasia sombria com lojas de melhorias entre os estágios.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Cadash",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

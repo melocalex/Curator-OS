@@ -1,0 +1,43 @@
+{
+  "dev": "Capcom",
+  "genre": "Beat'em Up",
+  "hook_en": "Mount warhorses, parry incoming blows, and evolve your armor as Arthur, Lancelot, and Perceval in Capcom's Arthurian brawler!",
+  "hook_pt": "Monte cavalos de guerra, bloqueie golpes e evolua sua armadura como Arthur, Lancelot e Perceval neste clássico medieval da Capcom!",
+  "id": "snes_knights_of_the_round",
+  "player_en": "Beat-'em-up purists admire its tactical block mechanic, satisfying horse-riding charges, and visible weapon-and-armor progression across every level-up.",
+  "player_pt": "Puristas de beat 'em up admiram a mecânica tática de defesa, os ataques montados a cavalo e a evolução visual das armas e armaduras a cada nível.",
+  "pub": "Capcom",
+  "reception_en": "Ported from Capcom's 1991 CPS-1 arcade hit to the SNES in 1994, Knights of the Round received strong reviews for faithful visuals, responsive parry combat, and crisp two-player co-op.",
+  "reception_pt": "Portado do sucesso de arcade CPS-1 de 1991 para o SNES em 1994, Knights of the Round recebeu ótimas críticas pelo visual fiel, combate técnico com bloqueio e modo cooperativo envolvente.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Knights of the Round (video game))",
+  "story_en": "Developed and published by Capcom, Knights of the Round brings Arthurian legend to life as a 16-bit side-scrolling beat 'em up. Players choose between balanced King Arthur, nimble Lancelot, or axe-wielding Perceval—leveling up mid-campaign to gain gleaming new armor and weapons while battling Garibaldi's forces.",
+  "story_pt": "Desenvolvido e publicado pela Capcom, Knights of the Round transforma a lenda do Rei Arthur em um beat 'em up lateral 16 bits. Os jogadores escolhem entre o equilibrado Arthur, o veloz Lancelot ou o forte Perceval — subindo de nível durante a campanha para ganhar armaduras e armas mais imponentes contra as tropas de Garibaldi.",
+  "trivia_en": "Slicing treasure chests and food platters at the exact right moment splits them into multiple items, letting skilled players max out experience and health faster!",
+  "trivia_pt": "Cortar baús de tesouro e bandejas de comida no tempo exato os divide em vários itens menores, permitindo que jogadores habilidosos subam de nível muito mais rápido!",
+  "x_to_y": [
+    {
+      "game": "King of Dragons",
+      "reason_en": "Capcom's sister medieval fantasy brawler sharing level-up progression and arcade roots.",
+      "reason_pt": "O brawler irmão de fantasia medieval da Capcom com progressão de nível e raiz de arcade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Final Fight 3",
+      "reason_en": "Shows Capcom's late-SNES beat-'em-up mastery with branching paths and deep movesets.",
+      "reason_pt": "Mostra a maestria da Capcom no fim da era SNES com rotas alternativas e golpes variados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Captain Commando",
+      "reason_en": "Another crisp Capcom CPS-1 arcade brawler ported to the Super Nintendo.",
+      "reason_pt": "Outro clássico de pancadaria da placa CPS-1 da Capcom portado para o Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Knights of the Round",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

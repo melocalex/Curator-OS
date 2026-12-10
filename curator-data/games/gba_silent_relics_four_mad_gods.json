@@ -1,0 +1,37 @@
+{
+  "dev": "Atelier Double",
+  "genre": "RPG",
+  "hook_en": "Explore ancient ruins, tame wild monsters, and forge ancient magic in this Lufia GBA quest.",
+  "hook_pt": "Explore ruínas antigas, capture monstros e domine magias ancestrais neste RPG de Lufia no GBA.",
+  "id": "gba_silent_relics_four_mad_gods",
+  "player_en": "Classic JRPG players enjoy its customizable Disciple job system and monster-catching mechanics, though some wish it matched Lufia II's puzzle depth.",
+  "player_pt": "Fãs de JRPG curtem o sistema flexível de profissões e captura de monstros, embora sintam falta da profundidade dos enigmas de Lufia II.",
+  "pub": "Taito / Atlus",
+  "reception_en": "Received solid, respectable reviews upon its Western localization, praised for rich customization and classic turn-based charm on a handheld.",
+  "reception_pt": "Recebeu boas críticas em sua localização ocidental, elogiado pela personalização de classes e pelo charme clássico em turnos no portátil.",
+  "release_date": "2002-03-08",
+  "sources": "Curator OS GBA Catalog · Estpolis Gaiden / Lufia: The Ruins of Lore release history",
+  "story_en": "Known in Japan as Chinmoku no Iseki: Estpolis Gaiden—literally \"Silent Relics\" of the \"Four Mad Gods\" series—and in North America as Lufia: The Ruins of Lore, this 2002 GBA RPG was developed by Atelier Double and published by Taito and Atlus. Set twenty years after Lufia & the Fortress of Doom, it follows Eldin's expedition through ancient ruins with monster capture and class swapping.",
+  "story_pt": "Lançado no Japão como Chinmoku no Iseki: Estpolis Gaiden e no Ocidente como Lufia: The Ruins of Lore, este RPG de 2002 foi desenvolvido pela Atelier Double e publicado pela Taito e Atlus. Ambientado vinte anos após o primeiro Lufia, acompanha Eldin por ruínas antigas combinando captura de monstros e troca de classes.",
+  "trivia_en": "While the original Lufia team at Neverland supervised the lore, Atelier Double built the handheld engine, introducing the Ancient Cave-inspired bonus challenges for portable play.",
+  "trivia_pt": "Enquanto a equipe original da Neverland supervisionou a história, a Atelier Double construiu o sistema portátil incluindo desafios extras inspirados na clássica Ancient Cave.",
+  "x_to_y": [
+    {
+      "game": "Golden Sun",
+      "reason_en": "Beloved GBA turn-based RPG packed with dungeons, puzzles, and elemental spirits.",
+      "reason_pt": "RPG clássico de turnos no GBA repleto de masmorras, enigmas e espíritos elementais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lufia II: Rise of the Sinistrals",
+      "reason_en": "The SNES series high point famous for brilliant dungeon puzzles and story.",
+      "reason_pt": "O auge da série no SNES, famoso pelos enigmas geniais de masmorras e história marcante.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Silent Relics - Four Mad Gods",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Shooter",
+  "hook_en": "Pilot the high-tech submarine seaQuest DSV 4600 and deploy remote probes through perilous deep-sea missions.",
+  "hook_pt": "Pilote o submarino avançado seaQuest DSV 4600 e envie sondas remotas por missões arriscadas nas profundezas do oceano.",
+  "id": "snes_seaquest_dsv",
+  "player_en": "Retro explorers point to its surprisingly tactical mission structure and distinct vehicles—switching between the huge submarine and nimble mini-submersibles—despite finicky underwater hitboxes.",
+  "player_pt": "Exploradores retrô destacam a estrutura tática surpreendente e a alternância entre o submarino principal e veículos menores, apesar das colisões exigentes debaixo d'água.",
+  "pub": "Malibu Games",
+  "reception_en": "Critics praised its ambition in blending side-scrolling submarine combat with light tactical management and TV-show authenticity, though repetitive underwater backdrops and tricky controls tempered enthusiasm.",
+  "reception_pt": "A crítica elogiou a ambição de misturar combate submarino lateral com gestão tática leve e fidelidade à série de TV, embora cenários subaquáticos repetitivos e controles sensíveis tenham limitado o brilho.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (SeaQuest DSV (video game))",
+  "story_en": "Developed by Sculptured Software and published by Malibu Games, SeaQuest DSV adapts the mid-1990s NBC sci-fi television drama for 16-bit consoles. Players captain the massive submarine seaQuest DSV 4600 across scrolling oceanic trenches, defending against rogue vessels while launching specialized smaller craft like the Stinger and Sea Crab to recover items or repair undersea stations. Blending action-shooter combat with resource-and-crew assignments, it gives each mission an underwater-command flavor.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Malibu Games, SeaQuest DSV adapta para os 16 bits a série de ficção científica da NBC dos anos 1990. O jogador assume o comando do gigantesco submarino seaQuest DSV 4600 em fossas oceânicas, enfrentando embarcações hostis enquanto lança veículos menores como o Stinger e o Sea Crab para resgates e reparos. A mistura de tiro submarino com seleção de equipamentos e tripulação confere um tom estratégico às missões.",
+  "trivia_en": "The SNES version arrived ahead of the 1995 Sega Genesis port and includes mission briefings inspired by the show's first season, even featuring Darwin the dolphin's sonar assistance.",
+  "trivia_pt": "A versão de SNES saiu antes do port de Mega Drive (1995) e traz briefings inspirados na primeira temporada da série, incluindo o auxílio do golfinho Darwin via sonar.",
+  "x_to_y": [
+    {
+      "game": "Sub-Terrania",
+      "reason_en": "Tactical subterranean piloting with fuel management, precision thrusters, and rescue objectives.",
+      "reason_pt": "Pilotagem tática em cavernas com gestão de combustível, propulsores precisos e missões de resgate.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Hunt for Red October",
+      "reason_en": "16-bit submarine warfare combining side-scrolling torpedo duels and stealth navigation.",
+      "reason_pt": "Guerra submarina em 16 bits que combina duelos de torpedos em deslocamento lateral e navegação cautelosa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Desert Strike: Return to the Gulf",
+      "reason_en": "Mission-based vehicle action requiring smart weapon selection and rescue pickups.",
+      "reason_pt": "Ação veicular baseada em missões que exige boa gestão de armas e resgates.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "SeaQuest DSV",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

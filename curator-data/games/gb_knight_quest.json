@@ -1,0 +1,37 @@
+{
+  "dev": "Lenar",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Embark on a classic pocket RPG quest across dungeons and towns to rescue a kidnapped princess in Taito's early Game Boy adventure.",
+  "hook_pt": "Embarque em um RPG clássico de bolso por masmorras e vilarejos para resgatar uma princesa sequestrada nesta aventura da Taito.",
+  "id": "gb_knight_quest",
+  "player_en": "Collectors appreciate its straightforward old-school turn-based battles and brisk pacing, even though its difficulty curve spikes abruptly in later dungeons.",
+  "player_pt": "Colecionadores apreciam seus combates por turnos diretos e ritmo ágil, embora a curva de dificuldade dê saltos bruscos nas masmorras finais.",
+  "pub": "Taito",
+  "reception_en": "Received modestly at launch as a traditional, no-frills portable RPG overshadowed by bigger handheld role-playing releases of the era.",
+  "reception_pt": "Recebido de forma modesta no lançamento como um RPG portátil tradicional e enxuto, ofuscado por títulos maiores da mesma época.",
+  "release_date": "1991-09-06",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Lenar and published by Taito, Knight Quest arrived on the Game Boy in 1991 in Japan and 1992 in North America. Players guide a young knight named Will through overworld towns and perilous dungeons, battling monsters in first-person turn-based encounters while building up gold, gear, and spells.",
+  "story_pt": "Desenvolvido pela Lenar e publicado pela Taito, Knight Quest chegou ao Game Boy em 1991 no Japão e em 1992 na América do Norte. O jogador controla o jovem cavaleiro Will por vilarejos e masmorras perigosas, enfrentando monstros em batalhas por turnos em primeira pessoa enquanto acumula ouro, equipamentos e magias.",
+  "trivia_en": "In Japan, the game was titled Knight Quest: The King's Decree and featured slightly different cartridge artwork before Taito brought it West with a streamlined title.",
+  "trivia_pt": "No Japão, o jogo teve uma arte de cartucho diferente antes de a Taito trazê-lo ao Ocidente com uma apresentação mais direta.",
+  "x_to_y": [
+    {
+      "game": "Final Fantasy Legend II",
+      "reason_en": "Offers deeper portable turn-based RPG progression on the original Game Boy.",
+      "reason_pt": "Oferece uma progressão de RPG por turnos ainda mais profunda no Game Boy original.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dragon Warrior I & II",
+      "reason_en": "Shares the classic first-person battle perspective and traditional quest structure.",
+      "reason_pt": "Compartilha a perspectiva clássica de batalha em primeira pessoa e a estrutura tradicional de aventura.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Knight Quest",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

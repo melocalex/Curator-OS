@@ -1,0 +1,36 @@
+{
+  "dev": "Digital Illusions",
+  "genre": "Pinball",
+  "hook_en": "Multiball madness, Carnival rides, and eerie mansions elevate DICE's beloved Amiga pinball sequel onto the Super Nintendo.",
+  "hook_pt": "Loucura multiball, parque de diversões e mansões sombrias elevam a sequência de pinball da DICE no Super Nintendo.",
+  "id": "snes_pinball_fantasies",
+  "player_en": "Fans rank Party Land and Billion Dollar Gameshow among the finest virtual tables of the 16-bit generation.",
+  "player_pt": "Fãs colocam as mesas Party Land e Billion Dollar Gameshow entre as melhores experiências virtuais de pinball da era 16-bit.",
+  "pub": "GameTek",
+  "reception_en": "Praised for expanding on Pinball Dreams with richer table geometry, dot-matrix animations, and addictive score-chasing depth.",
+  "reception_pt": "Elogiado por expandir Pinball Dreams com mesas mais elaboradas, animações no placar e busca viciante por pontuações altas.",
+  "sources": "Libretro DB · Wikipedia (Pinball Fantasies)",
+  "story_en": "Following the success of Pinball Dreams, Digital Illusions' 1992 Amiga sequel Pinball Fantasies was converted to the Super Nintendo in 1995 by GameTek. It introduces four intricate tables—Party Land, Speed Devils, Billion Dollar Gameshow, and Stones 'N Bones—complete with combo ramps, multiball chaos, and dot-matrix display bonuses.",
+  "story_pt": "Após o sucesso de Pinball Dreams, a sequência Pinball Fantasies chegou ao Super Nintendo em 1995 pela GameTek. O pacote reúne quatro mesas complexas — Party Land, Speed Devils, Billion Dollar Gameshow e Stones 'N Bones — com rampas de combo, caos multiball e bônus animados no visor.",
+  "trivia_en": "Each table was packed with extra mechanical complexity compared to its predecessor, introducing multiball play—something Pinball Dreams lacked.",
+  "trivia_pt": "Cada mesa trouxe mecanismos bem mais complexos que os do antecessor, incluindo finalmente modos multiball que faltavam em Pinball Dreams.",
+  "x_to_y": [
+    {
+      "game": "Pinball Dreams",
+      "reason_en": "The 1994 SNES original that kicked off Digital Illusions' virtual pinball lineup.",
+      "reason_pt": "O primeiro título da série no SNES que abriu caminho para as mesas da Digital Illusions.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby's Pinball Land",
+      "reason_en": "If you love virtual pinball charm with Nintendo-style whimsy and boss fights.",
+      "reason_pt": "Se você curte pinball virtual cheio de charme e chefes criativos da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Pinball Fantasies",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

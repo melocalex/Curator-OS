@@ -1,0 +1,43 @@
+{
+  "dev": "Capcom",
+  "genre": "Beat'em Up",
+  "hook_en": "Dash, unleash Super Moves, and carve branching routes through Metro City in the deepest, fastest Final Fight on SNES.",
+  "hook_pt": "Corra, solte golpes especiais com barra de Super e escolha rotas alternativas por Metro City no Final Fight mais rápido e completo do SNES.",
+  "id": "snes_final_fight_3",
+  "player_en": "Beat-'em-up veterans rate it the best-playing SNES entry thanks to its Street Fighter-style special inputs, dash attacks, and optional AI partner.",
+  "player_pt": "Veteranos de beat 'em up o elegem o melhor da trilogia no SNES graças aos comandos especiais estilo Street Fighter, ataques em corrida e parceiro controlado pela CPU.",
+  "pub": "Capcom",
+  "reception_en": "Critics praised the mechanical depth, branching stage paths, and return of Guy, though late-1995/1996 reviewers noted the 2D brawler genre was losing spotlight to 3D fighters.",
+  "reception_pt": "A crítica elogiou a profundidade mecânica, os caminhos ramificados e o retorno de Guy, embora análises tardias de 1995/1996 notassem o declínio dos brawlers 2D frente aos jogos de luta 3D.",
+  "release_date": "1995-12-22",
+  "sources": "Libretro DB · Wikipedia (Final Fight 3)",
+  "story_en": "Released in Japan as Final Fight Tough in late 1995 and in the West through 1996, Final Fight 3 pits Haggar and a returning Guy alongside newcomers Lucia and Dean against the Skull Cross gang. Borrowing ideas from Street Fighter, it adds directional special moves, a rechargeable Super gauge, branching level exits, and even an optional CPU-controlled buddy for solo runs.",
+  "story_pt": "Lançado no Japão como Final Fight Tough no fim de 1995 e no Ocidente até 1996, Final Fight 3 junta Haggar e o retorno de Guy aos novatos Lucia e Dean contra a gangue Skull Cross. Bebendo na fonte de Street Fighter, trouxe golpes especiais por comando, barra de Super recarregável, saídas alternativas nas fases e até um aliado opcional da CPU para partidas solo.",
+  "trivia_en": "It was one of the first Capcom beat 'em ups to support an AI-controlled second player, letting solo fans experience co-op crowd control without a friend on controller two.",
+  "trivia_pt": "Foi um dos primeiros beat 'em ups da Capcom a oferecer um segundo jogador controlado pela inteligência artificial, permitindo sentir a dinâmica cooperativa mesmo jogando sozinho.",
+  "x_to_y": [
+    {
+      "game": "Final Fight 2",
+      "reason_en": "Its direct SNES predecessor with classic globe-trotting stages and no-frills brawler pacing.",
+      "reason_pt": "Seu antecessor direto no SNES, com fases internacionais clássicas e ritmo tradicional de pancadaria.",
+      "type": "series"
+    },
+    {
+      "game": "Streets of Rage 3",
+      "reason_en": "Sega's contemporary 16-bit brawler sharing dashes, special meters, and branching stage routes.",
+      "reason_pt": "O rival contemporâneo de 16 bits da Sega que compartilha corridas, barras especiais e rotas ramificadas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sonic Blast Man II",
+      "reason_en": "Another late-era SNES co-op brawler with vibrant sprites and over-the-top special attacks.",
+      "reason_pt": "Outro beat 'em up cooperativo da reta final do SNES com sprites vibrantes e golpes especiais exagerados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Final Fight 3",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

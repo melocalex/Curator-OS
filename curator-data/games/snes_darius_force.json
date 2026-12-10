@@ -1,0 +1,42 @@
+{
+  "dev": "Taito",
+  "genre": "Action",
+  "hook_en": "Pick from three Silver Hawk fighters and carve your own branching path through robotic sea-life armadas.",
+  "hook_pt": "Escolha entre três naves Silver Hawk e trace sua própria rota ramificada contra frotas de monstros mecânicos marinhos.",
+  "id": "snes_darius_force",
+  "player_en": "Shmup enthusiasts highlight the three distinct ship loadouts and classic Darius branching zone map, despite a sparser soundtrack than the arcades.",
+  "player_pt": "Entusiastas de shmups destacam as três naves com armamentos próprios e o mapa clássico de rotas ramificadas da série Darius.",
+  "pub": "Taito",
+  "reception_en": "Met with mixed-to-positive feedback—respecting its smooth horizontal shooting and huge mecha-fish bosses, while missing co-op play.",
+  "reception_pt": "Teve recepção entre mista e positiva, respeitado pelos chefes gigantes de peixes robóticos e tiros suaves, embora sentisse falta do modo cooperativo.",
+  "sources": "Libretro DB · Wikipedia (Darius Force)",
+  "story_en": "Released in 1993 by Taito—and retitled Super Nova in North America—Darius Force brought a fresh console-exclusive chapter of the arcade shoot-'em-up franchise to the SNES. Players choose one of three Silver Hawk starfighters, each sporting unique primary shots and missile patterns, before blasting through a branching 15-zone tree. Giant biomechanical coelacanths, turtles, and crustacean bosses fill the screen in classic Darius style.",
+  "story_pt": "Lançado pela Taito em 1993 — e rebatizado como Super Nova na América do Norte —, Darius Force levou ao SNES um capítulo exclusivo de sua célebre franquia espacial. Você escolhe entre três naves Silver Hawk com disparos e mísseis diferentes para avançar por uma árvore de 15 zonas ramificadas. Chefes gigantes inspirados em peixes pré-históricos, tartarugas e crustáceos cibernéticos mantêm a marca registrada da série.",
+  "trivia_en": "Unlike Darius Twin before it, Darius Force dropped two-player cooperative mode in exchange for three selectable ships and multiple endings across its branching routes.",
+  "trivia_pt": "Ao contrário do antecessor Darius Twin, Darius Force abriu mão do modo cooperativo para dois jogadores para oferecer três naves distintas e múltiplos finais.",
+  "x_to_y": [
+    {
+      "game": "Darius Twin",
+      "reason_en": "Taito's earlier 1991 SNES entry featuring simultaneous two-player co-op action.",
+      "reason_pt": "O antecessor de 1991 no SNES que trazia ação cooperativa simultânea para dois jogadores.",
+      "type": "series"
+    },
+    {
+      "game": "G-Darius",
+      "reason_en": "The ambitious 3D PlayStation evolution of Darius's aquatic-robotic boss spectacle.",
+      "reason_pt": "A evolução ambiciosa em 3D no PlayStation mantendo o espetáculo dos chefes marinhos mecânicos.",
+      "type": "series"
+    },
+    {
+      "game": "Gradius III",
+      "reason_en": "Konami's iconic horizontal SNES shooter with customizable ship weapons and tight boss battles.",
+      "reason_pt": "O icônico shooter horizontal da Konami no SNES com arsenal personalizável.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Darius Force",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Capcom",
+  "genre": "Fighting",
+  "hook_en": "Throw Hadoukens on the go in Capcom's razor-sharp GBA adaptation of the definitive Street Fighter II.",
+  "hook_pt": "Dispare Hadoukens no bolso nesta adaptação afiadíssima da Capcom para o Street Fighter II definitivo no GBA.",
+  "id": "gba_super_street_fighter_ii_turbo_revival",
+  "player_en": "Fighting game fans love the rich roster, responsive Super Combos, and gorgeously redrawn stages, despite learning curve quirks on the GBA's four face-and-shoulder buttons.",
+  "player_pt": "Fãs de jogos de luta adoram o elenco completo, os Super Combos responsivos e os cenários redesenhados, apesar da adaptação necessária aos botões do GBA.",
+  "pub": "Capcom",
+  "reception_en": "Strongly praised in 2001 as an impressive portable fighter, standing out for lush visuals, smooth speed, and customizable button layouts.",
+  "reception_pt": "Muito elogiado em 2001 como um grande jogo de luta portátil, destacando-se pelo visual caprichado, velocidade fluida e botões configuráveis.",
+  "release_date": "2001-07-13",
+  "sources": "Libretro DB · Super Street Fighter II Turbo: Revival (GBA)",
+  "story_en": "Developed and published by Capcom in 2001, Super Street Fighter II Turbo: Revival brings the legendary 1994 arcade fighter to the Game Boy Advance with tailored portable polish. Alongside the 16 classic World Warriors and hidden boss Akuma, Capcom redrew several stage backgrounds, added dramatic Street Fighter Alpha-style portraits, and included customizable six-button mappings for the GBA's four action inputs. Players can test their skills in Arcade, Survival, Time Attack, and VS Link Cable battles.",
+  "story_pt": "Desenvolvido e publicado pela Capcom em 2001, Super Street Fighter II Turbo: Revival leva o lendário clássico de 1994 dos fliperamas para o Game Boy Advance com acabamento sob medida para o portátil. Além dos 16 guerreiros clássicos e do chefe secreto Akuma, a Capcom redesenhou vários cenários, trouxe retratos no estilo Street Fighter Alpha e ofereceu mapeamento flexível dos seis botões originais para os quatro controles do GBA. Inclui modos Arcade, Survival, Time Attack e duelo via cabo link.",
+  "trivia_en": "Revival also added an optional \"Easy\" control mode allowing special moves to be triggered with single directions and button taps, making Shoryukens far easier on the GBA D-pad.",
+  "trivia_pt": "Revival trouxe ainda um modo opcional simplificado que permitia executar golpes especiais com comandos mais diretos, facilitando Shoryukens no direcional do GBA.",
+  "x_to_y": [
+    {
+      "game": "Street Fighter Alpha 3 (GBA)",
+      "reason_en": "Crawfish Interactive's jaw-dropping GBA port packed with an enormous Street Fighter roster.",
+      "reason_pt": "A impressionante conversão de Street Fighter Alpha 3 no GBA, com elenco gigantesco.",
+      "type": "series"
+    },
+    {
+      "game": "Super Street Fighter II Turbo",
+      "reason_en": "The timeless 1994 arcade pinnacle that Revival brings to Nintendo's handheld.",
+      "reason_pt": "O clássico imortal de 1994 dos fliperamas que serviu de base para Revival.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Super Street Fighter II Turbo - Revival",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

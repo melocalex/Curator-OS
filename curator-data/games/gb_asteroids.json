@@ -1,0 +1,37 @@
+{
+  "dev": "Syrox Developments",
+  "genre": "Action",
+  "hook_en": "Blast drifting space rocks in classic vector style or an upgraded power-up campaign on GBC.",
+  "hook_pt": "Estilhace asteroides no estilo clássico vetorial ou em uma campanha modernizada cheia de upgrades no GBC.",
+  "id": "gb_asteroids",
+  "player_en": "Appreciated as a faithful pocket fix for Atari arcade purists, plus a fun colorized Evolution mode.",
+  "player_pt": "Apreciado como uma dose portátil fiel para puristas de Atari, somada a um modo Evolution colorido bem divertido.",
+  "pub": "Activision",
+  "reception_en": "Viewed as a solid retro revival in 1999, delivering crisp controls and both classic and modern modes on Game Boy Color.",
+  "reception_pt": "Visto como um bom resgate retrô em 1999, oferecendo controles precisos e modos clássico e moderno no Game Boy Color.",
+  "release_date": "1999",
+  "sources": "Libretro DB · Wikipedia (Asteroids (video game))",
+  "story_en": "Developed by Syrox Developments and published by Activision in 1999, this Game Boy Color release revitalizes Atari's 1979 arcade milestone Asteroids. Players can switch between an authentic monochrome-line Classic mode and an enhanced Evolution mode featuring multi-colored worlds, shield power-ups, and boss encounters.",
+  "story_pt": "Desenvolvido pela Syrox Developments e publicado pela Activision em 1999, este lançamento para Game Boy Color revitaliza o marco dos fliperamas de 1979 da Atari. É possível escolher entre o modo Classic fiel ao visual original e o modo Evolution, que traz mundos coloridos, escudos, melhorias de armas e chefes.",
+  "trivia_en": "Atari's original 1979 Asteroids arcade cabinet used a black-and-white vector monitor rather than standard pixel-grid raster graphics.",
+  "trivia_pt": "O gabinete original de Asteroids de 1979 usava um monitor vetorial preto e branco em vez de gráficos tradicionais em grade de pixels.",
+  "x_to_y": [
+    {
+      "game": "Missile Command (GBC)",
+      "reason_en": "Another Activision/Atari arcade revival released on Game Boy Color.",
+      "reason_pt": "Outro clássico da Atari revitalizado pela Activision no Game Boy Color.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Arcade Classic No. 1: Asteroids & Missile Command (GB)",
+      "reason_en": "The earlier 1995 monochrome Game Boy pairing of Atari's arcade staples.",
+      "reason_pt": "A edição anterior de 1995 que reunia os dois clássicos da Atari no Game Boy original.",
+      "type": "series"
+    }
+  ],
+  "year": "1999",
+  "title": "Asteroids",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom",
+  "genre": "Action",
+  "hook_en": "Assemble Spider-Man, Wolverine, Iron Man, Captain America, and Hulk to hunt the Infinity Gems in Capcom's punchy SNES brawler.",
+  "hook_pt": "Reúna Homem-Aranha, Wolverine, Homem de Ferro, Capitão América e Hulk em busca das Joias do Infinito neste beat 'em up da Capcom.",
+  "id": "snes_marvel_super_heroes_in_war_of_the_gems",
+  "player_en": "Marvel and Capcom fans adore the punchy special moves, comic-book boss roster, and crisp late-SNES pixel art, wishing only for two-player co-op.",
+  "player_pt": "Fãs da Marvel e da Capcom adoram os golpes especiais, os chefes icônicos dos quadrinhos e a bela pixel art tardia do SNES, sentindo falta apenas de um modo cooperativo.",
+  "pub": "Capcom",
+  "reception_en": "Reviewed warmly in 1996–1997 for vibrant superhero animation and tight Capcom combat, tempered slightly by its single-player-only structure.",
+  "reception_pt": "Bem avaliado entre 1996 e 1997 pela animação vibrante dos heróis e pelo combate afiado da Capcom, com ressalva apenas para a ausência de modo para dois jogadores.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Capcom as a spiritual successor to X-Men: Mutant Apocalypse and released on SNES in late 1996–1997, War of the Gems adapts Jim Starlin's Infinity Gauntlet comic saga. Before each mission, you pick from five Avengers/X-Men heroes—each with distinct Street Fighter-style special inputs—and equip Infinity Gems for speed, power, or healing boosts. Stages span Arizona ruins, Boston's aquarium, and Thanos's orbiting fortress.",
+  "story_pt": "Desenvolvido pela Capcom como sucessor espiritual de X-Men: Mutant Apocalypse e lançado no SNES entre o fim de 1996 e 1997, War of the Gems adapta a saga das Joias do Infinito nos quadrinhos. Antes de cada missão, você escolhe entre cinco heróis — cada um com comandos especiais no estilo Street Fighter — e equipa Joias para ganhar força, velocidade ou cura. Os cenários vão de ruínas no Arizona à fortaleza orbital de Thanos.",
+  "trivia_en": "Several hero sprites and special attacks in War of the Gems closely echo Capcom's Marvel Super Heroes arcade fighter released around the same era.",
+  "trivia_pt": "Vários sprites e golpes especiais de War of the Gems dialogam diretamente com o clássico de luta Marvel Super Heroes da própria Capcom nos arcades.",
+  "x_to_y": [
+    {
+      "game": "X-Men: Mutant Apocalypse",
+      "reason_en": "Capcom's direct spiritual predecessor on SNES sharing the exact same hero-swapping action engine.",
+      "reason_pt": "O antecessor espiritual direto da Capcom no SNES, com o mesmo motor de ação e comandos especiais.",
+      "type": "series"
+    },
+    {
+      "game": "Maximum Carnage",
+      "reason_en": "Another mid-90s Marvel comic adaptation on SNES featuring Spider-Man and Venom in street brawls.",
+      "reason_pt": "Outra adaptação de quadrinhos da Marvel nos anos 90 no SNES, com Homem-Aranha e Venom em pancadaria urbana.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Captain Commando",
+      "reason_en": "Brings Capcom's comic-styled arcade beat-'em-up flair with full multiplayer action.",
+      "reason_pt": "Traz a pancadaria estilizada de fliperama da Capcom para o SNES com suporte cooperativo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Marvel Super Heroes in War of the Gems",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

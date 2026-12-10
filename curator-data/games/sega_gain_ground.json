@@ -1,0 +1,36 @@
+{
+  "dev": "Sega / Renovation Products",
+  "genre": "Strategy",
+  "hook_en": "Command a quirky squad of historical warriors in a rogue supercomputer's arena where every rescue adds a new tactical weapon.",
+  "hook_pt": "Comande um esquadrão variado de guerreiros históricos na simulação de um supercomputador rebelde onde cada resgate vira uma nova arma tática.",
+  "id": "sega_gain_ground",
+  "player_en": "Co-op strategists love assembling a 20-character roster—from archers to laser gunners—and finding clever angles for elevated enemies.",
+  "player_pt": "Estrategistas em dupla adoram montar o elenco de 20 personagens — de arqueiros a atiradores laser — e achar ângulos perfeitos para atingir inimigos em plataformas.",
+  "pub": "Sega",
+  "reception_en": "Praised on the Mega Drive as a surprisingly deep, addictive arcade conversion that added an exclusive 5th era of 10 extra stages.",
+  "reception_pt": "Elogiado no Mega Drive como uma conversão arcade surpreendentemente profunda e viciante, que ainda ganhou uma quinta era exclusiva com 10 fases extras.",
+  "sources": "Libretro DB · Wikipedia (Gain Ground)",
+  "story_en": "Originally a 1988 Sega System 24 arcade hit, Gain Ground was ported to the Mega Drive/Genesis in 1991 (published in the West by Renovation and Sega). Trapped inside a rogue military supercomputer simulation spanning 50 stages across history, up to two players maneuver distinct heroes—each with unique firing arcs—to eliminate foes or reach the exit gate.",
+  "story_pt": "Originalmente um arcade da placa Sega System 24 de 1988, Gain Ground chegou ao Mega Drive em 1991 (publicado no Ocidente pela Renovation e pela Sega). Presos em uma simulação militar descontrolada ao longo de 50 fases históricas, até dois jogadores conduzem heróis com disparos únicos para eliminar inimigos ou alcançar a saída.",
+  "trivia_en": "While the original arcade had 40 stages across four eras, the Mega Drive version added a brand-new \"Modern\" fifth era with 10 exclusive levels.",
+  "trivia_pt": "Enquanto o arcade original tinha 40 fases em quatro eras, a versão de Mega Drive acrescentou uma quinta era inédita (\"Moderna\") com 10 fases exclusivas.",
+  "x_to_y": [
+    {
+      "game": "Crack Down",
+      "reason_en": "Another tactical Sega System 24 arcade-to-Mega Drive action conversion.",
+      "reason_pt": "Outra conversão tática dos arcades System 24 da Sega para o Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "General Chaos",
+      "reason_en": "Delivers multi-unit tactical squad skirmishes on the Sega Genesis.",
+      "reason_pt": "Entrega tiroteios táticos de esquadrão no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Gain Ground",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Midway",
+  "genre": "Racing / Vehicular Combat",
+  "hook_en": "Hit the highway in the weaponized Interceptor to blast enemy agents off the road in this 3D GBA revival.",
+  "hook_pt": "Acelere na estrada com o Interceptor armado até os dentes para tirar agentes inimigos da pista neste retorno em 3D no GBA.",
+  "id": "gba_spy_hunter",
+  "player_en": "Retro players admire the ambitious behind-the-car 3D engine on GBA hardware, though many note the draw distance and tight turns take getting used to.",
+  "player_pt": "Jogadores retrô admiram o motor 3D atrás do carro no hardware do GBA, embora comentem que o campo de visão curto e as curvas exigem adaptação.",
+  "pub": "Midway",
+  "reception_en": "Received mixed-to-positive marks in 2002, often praised for pushing polygonal racing visuals on the GBA while preserving the classic spy-car premise.",
+  "reception_pt": "Teve recepção mista para positiva em 2002, elogiado por explorar gráficos poligonais no GBA mantendo a essência clássica do carro espião.",
+  "release_date": "2002-05-14",
+  "sources": "Libretro DB · Wikipedia (Spy Hunter)",
+  "story_en": "Published by Midway in 2002 for the Game Boy Advance, Spy Hunter adapts the 2001 console reboot of Bally Midway's beloved 1983 arcade vehicular combat classic. Dropping players behind the wheel of the transforming G-6155 Interceptor, the game sends you tearing down highways, waterways, and off-road stretches while battling enemy Nostra forces. Armed with oil slicks, smoke screens, and machine guns, the Interceptor can even morph into a speedboat when the road runs out.",
+  "story_pt": "Publicado pela Midway em 2002 para o Game Boy Advance, Spy Hunter adapta o reboot de 2001 do clássico de combate veicular lançado originalmente nos fliperamas pela Bally Midway em 1983. No volante do versátil G-6155 Interceptor, o jogador percorre rodovias, trilhas e rios enfrentando forças inimigas da organização Nostra. Equipado com manchas de óleo, cortinas de fumaça e metralhadoras, o carro até se transforma em lancha quando a estrada acaba.",
+  "trivia_en": "The original 1983 arcade Spy Hunter was inspired by James Bond films and famously features an arrangement of Henry Mancini's \"Peter Gunn\" theme—a musical staple retained in Midway's revivals.",
+  "trivia_pt": "O Spy Hunter original de 1983 nos fliperamas foi inspirado nos filmes de James Bond e ficou marcado pelo tema \"Peter Gunn\", de Henry Mancini, mantido nos retornos da franquia.",
+  "x_to_y": [
+    {
+      "game": "Spy Hunter (1983)",
+      "reason_en": "The iconic overhead arcade pioneer that introduced the weaponized Interceptor.",
+      "reason_pt": "O clássico pioneiro dos fliperamas que apresentou o icônico carro armado Interceptor.",
+      "type": "series"
+    },
+    {
+      "game": "Super Spy Hunter",
+      "reason_en": "Sunsoft's explosive NES action-driving follow-up inspired by the arcade hit.",
+      "reason_pt": "A eletrizante sequência de ação sobre rodas no NES inspirada no clássico original.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Spy Hunter",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Arcade Zone",
+  "genre": "Action",
+  "hook_en": "Carve through medieval hordes with giant sprites and heavy sword swings in this forgotten Euro-style SNES brawler.",
+  "hook_pt": "Abra caminho por hordas medievais com sprites enormes e golpes pesados de espada neste clássico esquecido de pancadaria do SNES.",
+  "id": "snes_legend",
+  "player_en": "Beat-'em-up fans cherish Legend as a hidden gem for its chunky sprites, snappy block-and-counter flow, and dark fantasy art direction.",
+  "player_pt": "Fãs de beat 'em up celebram Legend como uma joia escondida pelos sprites robustos, mecânica de defesa e direção de arte de fantasia sombria.",
+  "pub": "Seika Corporation",
+  "reception_en": "Legend received moderate to positive reviews from European and North American magazines for its large character sprites and medieval flair, despite repetitive enemy waves.",
+  "reception_pt": "Legend teve recepção de moderada a positiva na imprensa da época, elogiado pelos sprites grandes e temática medieval, mesmo com ondas de inimigos repetitivas.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by French studio Arcade Zone (led by Carlo Perconti and Loriciel veterans) and published in 1994 by Seika Corporation, Legend brings dark fantasy swordplay to the SNES beat-'em-up scene. One or two players battle the forces of the corrupt Prince Clovis across seven stages, mixing sword combos, magic spells, and shield blocking. Its moody gothic visuals and booming soundtrack made it stand out among arcade-style brawlers.",
+  "story_pt": "Desenvolvido pelo estúdio francês Arcade Zone e publicado pela Seika Corporation em 1994, Legend leva o combate medieval sombrio ao gênero beat 'em up no SNES. Um ou dois jogadores enfrentam as forças do corrupto Príncipe Clovis em sete fases, combinando combos de espada, magias e bloqueios com escudo. O visual gótico detalhado e a trilha sonora marcante deram personalidade própria ao título.",
+  "trivia_en": "Legend was programmed by a two-person French core team at Arcade Zone and later inspired a PlayStation 3D remake titled Legend (1998) that retained its medieval theme.",
+  "trivia_pt": "O jogo foi criado por uma dupla francesa na Arcade Zone e ganhou anos depois uma versão em 3D para o primeiro PlayStation, em 1998, mantendo a temática medieval.",
+  "x_to_y": [
+    {
+      "game": "The King of Dragons",
+      "reason_en": "Capcom's beloved medieval arcade brawler on SNES with RPG leveling and classic co-op.",
+      "reason_pt": "O adorado beat 'em up medieval da Capcom no SNES com progressão estilo RPG e ótimo modo cooperativo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Knights of the Round",
+      "reason_en": "Shares the Arthurian sword-and-shield brawler loop with crisp blocking and co-op action.",
+      "reason_pt": "Traz a mesma pegada de espadas e escudos arturianos com bloqueio estratégico em dupla.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Iron Commando",
+      "reason_en": "Developed by the same French team at Arcade Zone, bringing similar chunky brawler feel to modern-military streets.",
+      "reason_pt": "Feito pela mesma equipe francesa da Arcade Zone, aplicando estilo parecido em cenários militares urbanos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Legend",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

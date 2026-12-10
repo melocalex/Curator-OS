@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom",
+  "genre": "Platform",
+  "hook_en": "Swing your gas gun, deflect bullets with your cape, and protect St. Canard in Capcom's Mega Man-powered Darkwing Duck.",
+  "hook_pt": "Dispare sua arma de gás, bloqueie tiros com a capa e proteja St. Canard no Darkwing Duck da Capcom com DNA de Mega Man.",
+  "id": "gb_darkwing_duck",
+  "player_en": "Retro players praise this portable port for keeping Capcom's tight Mega Man-style controls and catchy Disney Afternoon bosses intact.",
+  "player_pt": "Jogadores retrô elogiam esta versão portátil por manter os controles precisos estilo Mega Man da Capcom e os chefes marcantes do desenho.",
+  "pub": "Capcom",
+  "reception_en": "Praised alongside Capcom's celebrated Disney Afternoon NES lineup, earning strong marks on Game Boy for crisp controls and faithful presentation.",
+  "reception_pt": "Elogiado ao lado da aclamada linha Disney da Capcom no NES, conquistando ótimo destaque no Game Boy pelos controles precisos e fidelidade ao desenho.",
+  "sources": "Libretro DB · Wikipedia (Darkwing Duck (Capcom video game))",
+  "story_en": "Ported to the Game Boy in 1993 just months after its acclaimed NES debut, Darkwing Duck brings the masked mallard vigilante from Disney's animated hit into a classic Capcom action-platformer. Built on a modified Mega Man 5 engine, it lets players select criminal F.O.W.L. hideouts in any order, hang from hooks, and block incoming enemy shots using Darkwing's cape. Special gas projectiles—like Heavy, Thunder, and Arrow Gas—help crack tough boss patterns on the go.",
+  "story_pt": "Convertido para o Game Boy em 1993 poucos meses após sua aclamada estreia no NES, Darkwing Duck traz o pato vigilante da Disney para um clássico de ação e plataforma da Capcom. Construído sobre o motor de Mega Man 5, permite escolher os esconderijos dos vilões da F.O.W.L. em qualquer ordem, pendurar-se em ganchos e rebater tiros com a capa. Munições especiais de gás ajudam a vencer chefes desafiadores em qualquer lugar.",
+  "trivia_en": "Because Capcom built Darkwing Duck on its Mega Man 5 framework, players immediately notice familiar boss-select screens, ladder physics, and crisp projectile pacing.",
+  "trivia_pt": "Como a Capcom desenvolveu Darkwing Duck sobre a base de Mega Man 5, os jogadores reconhecem de imediato a seleção de chefes, a física das escadas e o ritmo dos disparos.",
+  "x_to_y": [
+    {
+      "game": "Darkwing Duck (NES)",
+      "reason_en": "The full-color 1992 home console original featuring larger screen layouts and iconic chiptunes.",
+      "reason_pt": "O original colorido de console de 1992 com telas mais amplas e trilha sonora icônica.",
+      "type": "series"
+    },
+    {
+      "game": "DuckTales (GB)",
+      "reason_en": "Capcom's legendary Disney Afternoon Game Boy companion starring Scrooge McDuck and his pogo cane.",
+      "reason_pt": "O lendário companheiro da Disney e Capcom no Game Boy estrelado por Tio Patinhas e sua bengala pula-pula.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega Man: Dr. Wily's Revenge",
+      "reason_en": "Shares the exact Capcom handheld run-and-gun precision and boss-rush DNA.",
+      "reason_pt": "Compartilha exatamente a precisão portátil de tiro e plataforma da Capcom e o DNA de batalhas contra chefes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Darkwing Duck",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

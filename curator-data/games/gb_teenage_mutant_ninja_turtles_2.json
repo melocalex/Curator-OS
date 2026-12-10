@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Platform / Action",
+  "hook_en": "Skateboard down city streets and battle Technodrome mutants in Konami's bolder, tougher Turtle sequel.",
+  "hook_pt": "Ande de skate pelas ruas e enfrente mutantes do Tecnódromo nesta sequência maior e mais intensa.",
+  "id": "gb_teenage_mutant_ninja_turtles_2",
+  "player_en": "Fans praise the visual leap, varied attack moves, and skateboard stages, though the jump in difficulty catches Fall of the Foot Clan veterans off guard.",
+  "player_pt": "Fãs destacam o salto visual, a variedade de golpes e as fases de skate, embora o aumento na dificuldade surpreenda veteranos do primeiro jogo.",
+  "pub": "Konami",
+  "reception_en": "Well received as a substantial step up over Fall of the Foot Clan, boasting richer animation, animated cutscenes, and tougher boss encounters.",
+  "reception_pt": "Bem recebido como uma grande evolução em relação a Fall of the Foot Clan, com animações mais ricas, cenas entre fases e chefes mais desafiadores.",
+  "sources": "Libretro DB · Wikipedia (Teenage Mutant Ninja Turtles II: Back from the Sewers)",
+  "story_en": "Subtitled Back from the Sewers outside Japan, Konami's 1991 follow-up expands everything from the Game Boy original with multi-layered stages, skateboard sections, and distinct weapon ranges for each Turtle. When a Turtle falls in battle, they are captured and can actually be rescued in bonus stages before facing Krang and Shredder.",
+  "story_pt": "Subtitulado Back from the Sewers fora do Japão, o segundo jogo da Konami em 1991 amplia tudo em relação ao primeiro com fases maiores, trechos de skate e alcance distinto para a arma de cada Tartaruga. Quando uma delas é derrotada, fica capturada e pode ser resgatada em fases bônus.",
+  "trivia_en": "If all four Turtles are captured, it's Game Over—making the rescue minigames critical on harder difficulty settings.",
+  "trivia_pt": "Se as quatro Tartarugas forem capturadas, é fim de jogo — tornando os minijogos de resgate vitais nas dificuldades mais altas.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Ninja Turtles: Fall of the Foot Clan",
+      "reason_en": "The approachable 1990 original that started the Game Boy trilogy.",
+      "reason_pt": "O primeiro jogo acessível de 1990 que iniciou a trilogia no Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Hero Turtles III: Radical Rescue",
+      "reason_en": "The acclaimed 1993 finale that reinvented the series as a Metroidvania.",
+      "reason_pt": "O aclamado capítulo final de 1993 que reinventou a série em estilo Metroidvania.",
+      "type": "series"
+    },
+    {
+      "game": "Batman: The Video Game (Game Boy)",
+      "reason_en": "Punchy early-90s licensed action-platforming with crisp boss battles.",
+      "reason_pt": "Ação e plataforma licenciada intensa do início dos anos 1990 com chefes marcantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Teenage Mutant Ninja Turtles 2",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

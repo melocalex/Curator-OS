@@ -1,0 +1,36 @@
+{
+  "dev": "Nihon Falcom",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Trade top-down bump combat for brisk side-scrolling swordplay in Adol Christin's fiery third quest.",
+  "hook_pt": "Troque os encontros vistos de cima por combates laterais ágeis na terceira jornada de Adol Christin.",
+  "id": "snes_ys_iii_wanderers_from_ys",
+  "player_en": "Action-RPG fans rock out to its driving soundtrack and enjoy the breezy, compact adventure, even if the SNES port feels tougher and choppier than TurboGrafx-CD.",
+  "player_pt": "Fãs de RPG de ação vibram com a trilha energética e a aventura direta, mesmo que o port de SNES seja mais rígido e difícil que o de TurboGrafx-CD.",
+  "pub": "Tonkin House",
+  "reception_en": "Received mixed-to-positive reviews on SNES: praised for thrilling boss battles and Falcom's legendary melodies, though parallax and hit detection drew nitpicks.",
+  "reception_pt": "Recepção mista a positiva no SNES: elogiado pelos chefes empolgantes e melodias icônicas da Falcom, embora o paralaxe e a colisão tenham gerado ressalvas.",
+  "sources": "Libretro DB · Wikipedia (Ys III: Wanderers from Ys)",
+  "story_en": "Originally released by Nihon Falcom on Japanese PCs in 1989, Ys III: Wanderers from Ys famously pivoted from the first two games' top-down bump system to side-scrolling action RPG combat. Tonkin House ported the adventure to the Super Famicom in 1991, followed by American Sammy's North American SNES release. Returning to Dogi's hometown of Redmont, red-haired swordsman Adol Christin climbs volcanic peaks, haunted ruins, and castles to thwart a dark resurrection.",
+  "story_pt": "Lançado originalmente pela Nihon Falcom em computadores japoneses em 1989, Ys III: Wanderers from Ys trocou a visão superior dos dois primeiros títulos pela ação lateral direta. A Tonkin House portou a aventura para o Super Famicom em 1991, chegando depois ao SNES norte-americano. Ao visitar Redmont, terra natal de Dogi, o espadachim Adol Christin explora montanhas vulcânicas, ruínas e castelos para impedir uma ressurreição sombria.",
+  "trivia_en": "Ys III's side-scrolling experiment remained unique in the classic era—later mainline entries returned to top-down perspectives, and Ys III itself was remade in 3D as The Oath in Felghana.",
+  "trivia_pt": "A aposta lateral de Ys III foi única na fase clássica: os jogos seguintes voltaram à visão superior e o próprio título ganhou um remake em 3D como The Oath in Felghana.",
+  "x_to_y": [
+    {
+      "game": "Ys IV: Mask of the Sun",
+      "reason_en": "Super Famicom sequel returning Adol to classic top-down Ys bump combat.",
+      "reason_pt": "Sequência no Super Famicom que traz Adol de volta ao combate clássico visto de cima.",
+      "type": "series"
+    },
+    {
+      "game": "Zelda II: The Adventure of Link",
+      "reason_en": "Classic side-scrolling action-RPG inspiration for Ys III's swordplay shift.",
+      "reason_pt": "Referência clássica de RPG de ação lateral que inspirou a mudança de estilo de Ys III.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Ys III - Wanderers from Ys",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

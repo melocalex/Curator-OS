@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "A quirky machine-translated GBA superhero/cartoon listing from compiled retro catalogs.",
+  "hook_pt": "Um registro curioso e traduzido automaticamente de heróis ou desenho animado em catálogos retrô de GBA.",
+  "id": "gba_justice_and_parents",
+  "player_en": "Catalog archivists treat this curious phrase as a mangled translation of a licensed superhero or cartoon GBA title.",
+  "player_pt": "Arquivistas de catálogos tratam esta frase curiosa como uma tradução distorcida de algum título licenciado de heróis ou desenho no GBA.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception is recorded under this translated listing name.",
+  "reception_pt": "Não há recepção crítica registrada sob esse nome traduzido de catálogo.",
+  "sources": "GBA Catalog Listing",
+  "story_en": "Appearing under the unusual translated title \"Justice and Parents,\" this entry lacks confirmed developer or publisher attribution in Western archives. In Chinese-to-English ROM lists, mismatched words like \"Justice\" and \"Parents\" often arise from literal translations of Justice League or Fairly OddParents cartoon cartridges.",
+  "story_pt": "Listada sob o título traduzido incomum \"Justice and Parents\", esta entrada não possui desenvolvedora ou publicadora confirmadas em acervos ocidentais. Em listas traduzidas do chinês para o inglês, combinações como \"Justice\" e \"Parents\" costumam surgir de traduções literais de cartuchos de Liga da Justiça ou Os Padrinhos Mágicos.",
+  "trivia_en": "Automated translators frequently fuse unrelated halves of cartoon titles when subtitles are written without spaces in Asian ROM menus.",
+  "trivia_pt": "Tradutores automáticos frequentemente misturam metades de títulos de desenhos quando os subtítulos aparecem sem espaços em menus asiáticos.",
+  "x_to_y": [
+    {
+      "game": "Justice League Chronicles",
+      "reason_en": "Verified GBA Justice League brawler based on the acclaimed animated series.",
+      "reason_pt": "Beat 'em up verificado da Liga da Justiça no GBA baseado na aclamada série animada.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Justice League: Injustice for All",
+      "reason_en": "Side-scrolling DC superhero action featuring playable Justice League icons on GBA.",
+      "reason_pt": "Ação lateral dos heróis da DC com ícones jogáveis da Liga da Justiça no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Justice and Parents",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

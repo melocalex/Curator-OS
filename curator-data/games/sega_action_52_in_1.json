@@ -1,0 +1,37 @@
+{
+  "dev": "FarSight Technologies",
+  "genre": "Compilation / Action",
+  "hook_en": "Explore an infamous 52-in-1 unlicensed Genesis multicart—far more playable than its notorious NES cousin!",
+  "hook_pt": "Explore um infame cartucho 52 em 1 não licenciado de Mega Drive — bem mais jogável do que seu primo notório do NES!",
+  "id": "sega_action_52_in_1",
+  "player_en": "Retro historians and oddity hunters love comparing the Genesis version to the broken NES original, spotlighting surprisingly decent shooters and The Cheetahmen.",
+  "player_pt": "Historiadores retrô e caçadores de curiosidades adoram comparar a versão de Mega Drive à do NES, destacando jogos de tiro razoáveis e The Cheetahmen.",
+  "pub": "Active Enterprises",
+  "reception_en": "Though still far below commercial 16-bit standards, critics and collectors recognize the Genesis edition as dramatically better programmed and more stable than the infamous NES cartridge.",
+  "reception_pt": "Embora muito abaixo do padrão comercial dos 16 bits, críticos e colecionadores reconhecem que a edição de Mega Drive é bem mais estável e melhor programada do que o infame cartucho de NES.",
+  "release_date": "1993",
+  "sources": "Sega Genesis / Mega Drive unlicensed release records; FarSight Technologies history",
+  "story_en": "Published without a Sega license by Active Enterprises in 1993, Action 52 on the Genesis packs 52 original mini-games onto a single cartridge, developed by FarSight Technologies. Spanning arcade shooters, sports snippets, puzzle riffs, and a Genesis rendition of The Cheetahmen, it replaced the NES release's buggy chaos with generally functional—if repetitive—16-bit curiosities.",
+  "story_pt": "Publicado sem licença da Sega pela Active Enterprises em 1993, Action 52 no Mega Drive reúne 52 minijogos originais em um único cartucho, desenvolvidos pela FarSight Technologies. Passando por jogos de tiro, esportes, quebra-cabeças e uma versão própria de The Cheetahmen, trocou os erros graves do NES por curiosidades funcionais, ainda que simples, em 16 bits.",
+  "trivia_en": "Developer FarSight Technologies went on to become renowned for The Pinball Arcade—a huge leap from its early days coding 52 Genesis mini-games on a tight schedule!",
+  "trivia_pt": "A desenvolvedora FarSight Technologies se tornaria famosa anos depois com The Pinball Arcade — um salto enorme desde os tempos em que criou 52 minijogos às pressas no Mega Drive!",
+  "x_to_y": [
+    {
+      "game": "Action 52 (NES)",
+      "reason_en": "The infamous 1991 8-bit predecessor known across gaming history for broken physics and absurd charm.",
+      "reason_pt": "O infame antecessor de 8 bits de 1991 famoso na história dos games pelos bugs e charme absurdo.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Games I (Mega Drive / Genesis)",
+      "reason_en": "Official Sega multicart showcasing polished 16-bit arcade hits bundled on one cartridge.",
+      "reason_pt": "Multicart oficial da Sega reunindo sucessos polidos de 16 bits em um só cartucho.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Action 52 in 1",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

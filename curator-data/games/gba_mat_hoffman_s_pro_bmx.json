@@ -1,0 +1,36 @@
+{
+  "dev": "HotGen",
+  "genre": "Sports",
+  "hook_en": "Pull off massive barspins, grinds, and big-air combos in Activision's isometric GBA debut for BMX legend Mat Hoffman.",
+  "hook_pt": "Mande barspins, grinds e combos aéreos na estreia isométrica do astro do BMX Mat Hoffman no GBA.",
+  "id": "gba_mat_hoffman_s_pro_bmx",
+  "player_en": "Retro handheld fans enjoy its Tony Hawk's Pro Skater-inspired isometric camera and brisk two-minute score runs.",
+  "player_pt": "Fãs de portáteis retrô curtem a câmera isométrica inspirada em Tony Hawk's Pro Skater e as baterias rápidas de dois minutos.",
+  "pub": "Activision",
+  "reception_en": "Received solid reviews on GBA for successfully translating isometric trick-combo gameplay onto handheld hardware right around the console's launch window.",
+  "reception_pt": "Recebeu boas críticas no GBA por traduzir com eficiência a fórmula isométrica de combos e manobras para o portátil logo na janela de lançamento.",
+  "sources": "Libretro DB · Wikipedia (Mat Hoffman's Pro BMX)",
+  "story_en": "Mat Hoffman's Pro BMX arrived on the Game Boy Advance in 2001, developed by HotGen and published by Activision under its Activision O2 extreme-sports banner. Inspired by the Tony Hawk's Pro Skater engine adapted for handhelds, the GBA version uses an isometric overhead perspective instead of 3D arenas. Riders drop into parks and street courses to link manuals, grinds, and signature BMX stunts while checking off timed goals.",
+  "story_pt": "Mat Hoffman's Pro BMX chegou ao Game Boy Advance em 2001, desenvolvido pela HotGen e publicado pela Activision sob o selo de esportes radicais Activision O2. Inspirado na adaptação portátil do motor de Tony Hawk's Pro Skater, o jogo no GBA adota uma perspectiva isométrica elevada no lugar de arenas em 3D. Os ciclistas exploram pistas e cenários urbanos para emendar manuals, grinds e manobras de BMX cumprindo objetivos cronometrados.",
+  "trivia_en": "The franchise launched under the Activision O2 label alongside Tony Hawk's Pro Skater and Shaun Palmer's Pro Snowboarder.",
+  "trivia_pt": "A franquia estreou sob o selo Activision O2 ao lado de Tony Hawk's Pro Skater e Shaun Palmer's Pro Snowboarder.",
+  "x_to_y": [
+    {
+      "game": "Mat Hoffman's Pro BMX 2",
+      "reason_en": "Follows up the GBA original with expanded courses, new riders, and refined trick linking.",
+      "reason_pt": "Dá sequência ao original de GBA com pistas ampliadas, novos atletas e sistema de combos refinado.",
+      "type": "series"
+    },
+    {
+      "game": "Tony Hawk's Pro Skater 2 (GBA)",
+      "reason_en": "Shares the acclaimed isometric GBA engine and addictive timed trick-list structure.",
+      "reason_pt": "Compartilha o aclamado motor isométrico do GBA e a viciante estrutura de listas de manobras por tempo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Mat Hoffman's Pro BMX",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

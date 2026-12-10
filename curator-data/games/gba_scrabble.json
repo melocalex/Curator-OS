@@ -1,0 +1,36 @@
+{
+  "dev": "Runecraft",
+  "genre": "Board",
+  "hook_en": "Rack up triple-word scores anywhere you go with Ubisoft's faithful GBA edition of classic Scrabble!",
+  "hook_pt": "Emplaque pontuações triplas em qualquer lugar com a edição fiel do clássico Scrabble no Game Boy Advance!",
+  "id": "gba_scrabble",
+  "player_en": "Word-game enthusiasts appreciate its clean board readability on the small screen and multi-language dictionary options for solo or pass-and-play matches.",
+  "player_pt": "Fãs de jogos de palavras elogiam a boa leitura do tabuleiro na tela pequena e os modos solo ou de passe o console com amigos.",
+  "pub": "Ubisoft",
+  "reception_en": "Received modest, positive marks from handheld reviewers as a no-frills, reliable pocket conversion of the timeless crossword board game.",
+  "reception_pt": "Recebeu avaliações discretas e positivas como uma conversão portátil direta, limpa e confiável do tradicional jogo de palavras cruzadas.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Runecraft and published by Ubisoft for the Game Boy Advance in 2002, Scrabble translates the iconic tabletop word game into portable form. Players compete against scalable AI opponents or pass the handheld among friends, placing letter tiles across bonus squares with built-in dictionary verification.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Runecraft e publicado pela Ubisoft para o Game Boy Advance em 2002, Scrabble leva o famoso jogo de tabuleiro de palavras ao formato portátil. Os jogadores enfrentam adversários controlados pela CPU ou passam o console entre amigos, encaixando peças em casas bônus com dicionário integrado.",
+  "trivia_en": "European releases of GBA Scrabble supported multiple regional dictionaries, letting players switch seamlessly between languages like English, French, and German.",
+  "trivia_pt": "As edições europeias de Scrabble no GBA traziam suporte a múltiplos dicionários regionais, permitindo jogar em idiomas como inglês, francês e alemão.",
+  "x_to_y": [
+    {
+      "game": "Bookworm (GBA)",
+      "reason_en": "A charming PopCap word-linking puzzle game adapted brilliantly for Game Boy Advance.",
+      "reason_pt": "Um viciante jogo de formar palavras da PopCap muito bem adaptado para o Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Risk / Battleship / Clue (GBA)",
+      "reason_en": "Brings three more classic tabletop board games together onto a single GBA cartridge.",
+      "reason_pt": "Reúne outros três grandes clássicos de tabuleiro em um único cartucho de GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Scrabble",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

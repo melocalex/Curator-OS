@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Action",
+  "hook_en": "An obscure, undocumented Game Boy entry whose mysterious title surfaces only in deep retro ROM preservation lists.",
+  "hook_pt": "Um título obscuro e sem documentação do Game Boy cujo nome curioso aparece apenas em listas profundas de preservação retrô.",
+  "id": "gb_scud_gonzalez",
+  "player_en": "Archival collectors occasionally encounter the title in unfiltered Game Boy preservation packs, noting the lack of verified history or community guides.",
+  "player_pt": "Colecionadores de acervos ocasionais encontram o nome em pacotes completos de preservação do Game Boy, notando a ausência de histórico confirmado ou guias da comunidade.",
+  "pub": "",
+  "reception_en": "No contemporary critical reviews or commercial release records exist for this undocumented title.",
+  "reception_pt": "Não há análises da crítica especializada nem registros comerciais confirmados para este título sem documentação.",
+  "sources": "Catalog entry (no verified external database metadata available)",
+  "story_en": "Scud Gonzalez has no recorded official release history in major Game Boy databases such as Libretro DB or Wikipedia. Entries of this kind typically stem from obscure unlicensed cartridges, homebrew creations, or mislabeled archival ROM dumps. Until verified credits surface, it sits as an enigmatic footnote at the edge of portable software preservation.",
+  "story_pt": "Scud Gonzalez não possui histórico oficial registrado nos grandes bancos de dados de Game Boy, como Libretro DB ou Wikipédia. Títulos assim costumam vir de cartuchos não licenciados obscuros, criações homebrew ou arquivos catalogados com nomes alternativos. Enquanto não surgem créditos verificados, permanece como uma nota enigmática na preservação de portáteis.",
+  "trivia_en": "No verified developer, publisher, or retail release year is documented for Scud Gonzalez in standard Game Boy catalogs.",
+  "trivia_pt": "Nenhuma desenvolvedora, publicadora ou data de lançamento comercial consta para Scud Gonzalez nos catálogos oficiais de Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Speedy Gonzales",
+      "reason_en": "If you're looking for a fast-paced licensed Mexican mouse platformer on Game Boy by Sunsoft.",
+      "reason_pt": "Se você procura um jogo oficial veloz de plataforma do Ligeirinho no Game Boy publicado pela Sunsoft.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bionic Commando (GB)",
+      "reason_en": "A tightly crafted classic Game Boy action run-and-gun with grappling-hook traversal.",
+      "reason_pt": "Um clássico refinado de ação e tiroteio no Game Boy com mecânica de gancho.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Scud Gonzalez",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

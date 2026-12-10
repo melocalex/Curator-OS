@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Sports / Action",
+  "hook_en": "Take Midway's flaming two-on-two arcade dunks on the road in this brisk handheld port of the 1993 basketball phenomenon.",
+  "hook_pt": "Leve as enterradas em chamas dois contra dois da Midway para qualquer lugar nesta adaptação portátil ágil do fenômeno de basquete de 1993.",
+  "id": "gb_nba_jam",
+  "player_en": "Retro players respect how well the Game Boy version keeps the \"He's on fire!\" energy and turbo dunks alive on a monochrome screen, even without the original's voice samples.",
+  "player_pt": "Jogadores retrô respeitam como a versão de Game Boy preserva a energia do modo em chamas e das enterradas com turbo na telinha monocromática, mesmo sem as falas digitalizadas do arcade.",
+  "pub": "Acclaim",
+  "reception_en": "Reviewed as a capable portable translation of the arcade smash, praised for responsive two-on-two gameplay while naturally limited by the Game Boy's audio and screen size.",
+  "reception_pt": "Avaliado como uma tradução portátil competente do sucesso dos fliperamas, elogiado pela jogabilidade responsiva em dupla, ainda que limitado pelo som e pela tela do Game Boy.",
+  "sources": "Libretro DB · Wikipedia (NBA Jam)",
+  "story_en": "Following Midway's 1993 arcade sensation, Acclaim tapped Australian developer Beam Software to bring NBA Jam to the original Game Boy in 1994. Built around high-flying two-on-two matchups with no fouls and boosted turbo meters, the handheld edition preserves real NBA duos and stat-driven rosters. Players chain steals, three-pointers, and gravity-defying slams while chasing the signature \"on fire\" streak.",
+  "story_pt": "Após o estrondo de NBA Jam nos fliperamas em 1993, a Acclaim encarregou o estúdio australiano Beam Software de levar o clássico ao Game Boy original em 1994. Focado em duelos dois contra dois sem faltas e com barra de turbo, o portátil mantém duplas reais da NBA e atributos fiéis aos jogadores. Você encadeia roubos de bola, arremessos de três e enterradas acrobáticas até ativar a clássica sequência com a bola em chamas.",
+  "trivia_en": "Originally pitched as a successor to Midway's Arch Rivals, NBA Jam became one of the highest-grossing arcade sports games ever and spawned ports across nearly every 1990s console.",
+  "trivia_pt": "Concebido como sucessor de Arch Rivals da Midway, NBA Jam se tornou um dos jogos esportivos mais lucrativos dos fliperamas e ganhou versões para quase todos os consoles dos anos 1990.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam Tournament Edition",
+      "reason_en": "Expands the formula with larger rosters, injury rules, and extra arcade secrets across home and portable systems.",
+      "reason_pt": "Expande a fórmula com elencos maiores, sistema de lesões e segredos extras nos consoles e portáteis.",
+      "type": "series"
+    },
+    {
+      "game": "Arch Rivals",
+      "reason_en": "Play Midway's chaotic 1989 two-on-two predecessor where punching opponents for the ball was fair game.",
+      "reason_pt": "Jogue o caótico antecessor de 1989 da Midway, onde até socar o adversário para roubar a bola era permitido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "NBA Jam",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

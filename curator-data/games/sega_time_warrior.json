@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "An obscure, undocumented Mega Drive ROM listing with no verified studio or official retail release record.",
+  "hook_pt": "Um registro obscuro e sem documentação de Mega Drive, sem estúdio confirmado ou lançamento comercial oficial.",
+  "id": "sega_time_warrior",
+  "player_en": "Primarily spotted by ROM archivists sorting through unverified multicart dumps and clone-console game lists.",
+  "player_pt": "Visto principalmente por arquivistas de ROMs ao organizar coletâneas sem confirmação e listas de jogos de consoles clones.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary critical reviews or verified ratings exist for this obscure catalog item.",
+  "reception_pt": "Não existem análises da imprensa de época ou notas verificadas para este item obscuro de catálogo.",
+  "sources": "Retro catalog metadata",
+  "story_en": "Time warrior appears in legacy Sega Mega Drive software lists without verified developer, publisher, or commercial release metadata. It does not match an official licensed Sega Genesis retail title from the 16-bit era. Like comparable undocumented listings, it likely originated as an unlicensed regional release, multicart mini-game, or alternate bootleg title.",
+  "story_pt": "Time warrior aparece em listagens antigas do Mega Drive sem dados verificados de desenvolvedora, publicadora ou lançamento comercial. Não corresponde a nenhum jogo oficial licenciado do console na era 16 bits. Como outros registros sem documentação, provavelmente nasceu como lançamento regional não oficial, minijogo de coletânea ou renomeação pirata.",
+  "trivia_en": "Bootleg distributors frequently reused dramatic sci-fi titles across multiple 8-bit and 16-bit clone cartridges regardless of the game inside.",
+  "trivia_pt": "Distribuidores piratas frequentemente reutilizavam títulos dramáticos de ficção científica em vários cartuchos clones sem relação direta com o conteúdo.",
+  "x_to_y": [
+    {
+      "game": "Time Killers",
+      "reason_en": "An official 16-bit time-traveling Genesis fighter featuring warriors from across history.",
+      "reason_pt": "Um jogo oficial de luta do Mega Drive reunindo guerreiros de diferentes eras históricas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cyborg Justice",
+      "reason_en": "An official Genesis brawler offering customizable sci-fi combat and limb-ripping mayhem.",
+      "reason_pt": "Um beat 'em up oficial do Mega Drive com combate sci-fi e peças de ciborgues personalizáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Time warrior",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

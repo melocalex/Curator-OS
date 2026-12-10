@@ -1,0 +1,36 @@
+{
+  "dev": "Imagineering",
+  "genre": "Platform",
+  "hook_en": "Soar as Rocky and charge as Bullwinkle to outsmart Boris and Natasha in a whimsical adaptation of the classic TV cartoon.",
+  "hook_pt": "Voe com Rocky e dê cabeçadas com Bullwinkle para deter Boris e Natasha numa adaptação fiel ao desenho clássico da TV.",
+  "id": "snes_the_adventures_of_rocky_and_bullwinkle_and",
+  "player_en": "Players who grew up with Jay Ward's cartoon enjoy the faithful character sprites and gags, even if its unforgiving difficulty can test patience.",
+  "player_pt": "Quem cresceu com o desenho de Jay Ward curte os sprites fiéis e as piadas, ainda que a dificuldade implacável teste a paciência.",
+  "pub": "THQ",
+  "reception_en": "Critics generally viewed it as an average licensed platformer, appreciating the nostalgic presentation while faulting stiff controls and erratic hitboxes.",
+  "reception_pt": "A crítica em geral o viu como um jogo licenciado mediano, valorizando a nostalgia visual enquanto apontava controles duros e colisões irregulares.",
+  "sources": "Wikipedia (The Adventures of Rocky and Bullwinkle and Friends (video game)); Wikipedia PT",
+  "story_en": "Released by THQ in 1993 for the Super NES alongside versions for NES, Game Boy, and Genesis, Imagineering's adaptation brings Frostbite Falls' famous duo to 16-bit consoles. Players swap between Rocky's gliding flight and Bullwinkle's horn charge to recover stolen family heirlooms from Boris Badenov and Natasha Fatale.",
+  "story_pt": "Publicado pela THQ em 1993 para Super NES junto às versões de NES, Game Boy e Mega Drive, o título da Imagineering leva a famosa dupla de Frostbite Falls aos 16 bits. Os jogadores alternam entre o voo planado de Rocky e as investidas de Bullwinkle para recuperar relíquias roubadas por Boris Badenov e Natasha Fatale.",
+  "trivia_en": "Each console version differed noticeably in design, with the SNES and Genesis editions sharing more detailed 16-bit stages than the earlier 8-bit ports.",
+  "trivia_pt": "Cada versão de console trazia diferenças marcantes, com as edições de SNES e Mega Drive exibindo fases 16-bit mais detalhadas que os ports de 8 bits.",
+  "x_to_y": [
+    {
+      "game": "Animaniacs (SNES)",
+      "reason_en": "Another cartoon adaptation where you coordinate multiple characters with distinct abilities.",
+      "reason_pt": "Outra adaptação de desenho animado em que você alterna entre personagens com habilidades distintas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Flintstones: The Treasure of Sierra Madrock",
+      "reason_en": "Classic Hanna-Barbera TV nostalgia translated into bright 16-bit SNES platforming.",
+      "reason_pt": "Nostalgia clássica da TV traduzida em um jogo de plataforma colorido de SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Adventures of Rocky and Bullwinkle and Friends",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

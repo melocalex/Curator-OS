@@ -1,0 +1,36 @@
+{
+  "dev": "New World Computing",
+  "genre": "Strategy / RPG",
+  "hook_en": "Command armies of dragons and knights across four continents to recover the stolen Scepter of Order.",
+  "hook_pt": "Comande exércitos de dragões e cavaleiros por quatro continentes para recuperar o Cetro da Ordem roubado.",
+  "id": "sega_king_s_bounty_the_conqueror_s_quest",
+  "player_en": "Strategy veterans cherish the Genesis version for bringing deep PC-style hex tactics to consoles with brisk, addictive pacing.",
+  "player_pt": "Veteranos de estratégia celebram a versão de Mega Drive por levar táticas profundas de PC ao console com ritmo ágil e viciante.",
+  "pub": "Electronic Arts",
+  "reception_en": "Well regarded by strategy fans for translating New World Computing's turn-based tactical combat smoothly onto the Genesis and laying the blueprint for Heroes of Might and Magic.",
+  "reception_pt": "Muito bem recebido por fãs de estratégia ao adaptar com fluidez os combates táticos da New World Computing para o Mega Drive, servindo de base para Heroes of Might and Magic.",
+  "sources": "Libretro DB",
+  "story_en": "Designed by Might and Magic creator Jon Van Caneghem, King's Bounty: The Conqueror's Quest blends open-world fantasy exploration with hex-grid tactical warfare. On the Genesis, players ride across four continents in real time recruiting fantasy troops, casting spells, and hunting map fragments to claim the Scepter of Order before time runs out.",
+  "story_pt": "Criado por Jon Van Caneghem, mente por trás de Might and Magic, King's Bounty mistura exploração em mundo aberto com batalhas táticas em grade hexagonal. No Mega Drive, você cavalga por quatro continentes em tempo real recrutando criaturas fantásticas, lançando magias e reunindo fragmentos de mapa antes que o prazo acabe.",
+  "trivia_en": "King's Bounty is widely recognized as the direct forerunner to the beloved Heroes of Might and Magic franchise.",
+  "trivia_pt": "King's Bounty é reconhecido como o precursor direto da aclamada franquia Heroes of Might and Magic.",
+  "x_to_y": [
+    {
+      "game": "Heroes of Might and Magic",
+      "reason_en": "The direct PC evolution of King's Bounty's creature-recruiting and hex-battle formula.",
+      "reason_pt": "A evolução direta no PC da fórmula de recrutamento e combate tático em hexágonos.",
+      "type": "series"
+    },
+    {
+      "game": "Master of Monsters",
+      "reason_en": "Another deep 16-bit Genesis strategy classic centered on summoning and evolving mythical armies.",
+      "reason_pt": "Outro clássico de estratégia em 16 bits no Mega Drive focado em invocar e evoluir exércitos míticos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "King's Bounty - The Conqueror's Quest",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

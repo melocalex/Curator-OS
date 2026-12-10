@@ -1,0 +1,36 @@
+{
+  "dev": "Digital Illusions",
+  "genre": "Pinball",
+  "hook_en": "Four distinct tables of roaring guitars, haunted graveyards, and silky Amiga-born pinball physics hit the 16-bit cartridge.",
+  "hook_pt": "Quatro mesas distintas de rock, cemitérios assombrados e física fluida herdada do Amiga chegam ao cartucho de 16-bit.",
+  "id": "snes_pinball_dreams",
+  "player_en": "Pinball enthusiasts praise its surprisingly responsive flipper feel and faithful translation of Digital Illusions' classic tables.",
+  "player_pt": "Fãs de fliperama elogiam a resposta precisa das palhetas e a adaptação fiel das mesas clássicas da Digital Illusions.",
+  "pub": "GameTek",
+  "reception_en": "Well regarded on consoles as one of the best 16-bit pinball conversions of its era, capturing much of the Amiga original's fluid physics.",
+  "reception_pt": "Bem avaliado nos consoles como uma das melhores adaptações de pinball em 16-bit da época, preservando boa parte da física fluida do Amiga.",
+  "sources": "Libretro DB · Wikipedia (Pinball Dreams)",
+  "story_en": "Originally crafted by Swedish studio Digital Illusions (later known as DICE) for the Amiga in 1992, Pinball Dreams arrived on the SNES via GameTek in 1994. Players rack up high scores across four varied tables—Ignition, Steel Wheel, Beat Box, and Nightmare—each with unique ramps, soundtracks, and multi-digit LED-style readouts.",
+  "story_pt": "Criado originalmente pelo estúdio sueco Digital Illusions (futuro DICE) para o Amiga em 1992, Pinball Dreams chegou ao SNES em 1994 pela GameTek. Os jogadores buscam recordes em quatro mesas temáticas — Ignition, Steel Wheel, Beat Box e Nightmare —, cada uma com rampas, trilhas sonoras e visores próprios.",
+  "trivia_en": "Developer Digital Illusions grew out of the Amiga demoscene group The Silents before eventually becoming world-famous for the Battlefield series.",
+  "trivia_pt": "A Digital Illusions nasceu no cenário demoscene do Amiga antes de se tornar mundialmente famosa décadas depois pela série Battlefield.",
+  "x_to_y": [
+    {
+      "game": "Pinball Fantasies",
+      "reason_en": "The bigger, deeper sequel featuring four all-new tables with multiball action.",
+      "reason_pt": "A sequência maior e mais profunda, com quatro mesas inéditas e modos multiball.",
+      "type": "series"
+    },
+    {
+      "game": "Super Pinball: Behind the Mask",
+      "reason_en": "Another strong SNES pinball cartridge featuring lively themed tables and fantasy flair.",
+      "reason_pt": "Outro ótimo cartucho de pinball no SNES com mesas temáticas bem animadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pinball Dreams",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

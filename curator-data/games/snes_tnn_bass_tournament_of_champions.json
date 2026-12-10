@@ -1,0 +1,36 @@
+{
+  "dev": "American Softworks",
+  "genre": "Hunting and Fishing",
+  "hook_en": "Cast your line across serene 16-bit lakes, pick your lures wisely, and reel in trophy bass in this authentic SNES fishing sim.",
+  "hook_pt": "Lance sua linha por lagos tranquilos de 16 bits, escolha a isca certa e fisgue grandes robalos neste autêntico simulador de pesca do SNES.",
+  "id": "snes_tnn_bass_tournament_of_champions",
+  "player_en": "Retro fishing fans appreciate its calm pace, detailed underwater sonar, and surprisingly deep tackle selection on the 16-bit console.",
+  "player_pt": "Fãs de jogos de pesca retrô valorizam o ritmo relaxante, o sonar detalhado e a variedade surpreendente de iscas disponíveis no console 16 bits.",
+  "pub": "American Softworks",
+  "reception_en": "Received modestly by mainstream critics as a niche outdoorsman title, while dedicated fishing fans praised its faithful lake tactics and equipment options.",
+  "reception_pt": "Recebido de forma discreta pela imprensa geral como título de nicho, mas elogiado por entusiastas da pesca pelas táticas realistas de lago e variedade de equipamentos.",
+  "sources": "Libretro DB · Wikipedia (List of Super Nintendo Entertainment System games)",
+  "story_en": "Developed by American Softworks and released for the Super Nintendo in 1994 (with Japanese publishing handled under King Records' fishing lineup), TNN Bass Tournament of Champions brings televised competitive bass fishing to 16-bit consoles. Players pilot their bass boat around large lakes using fish finders, select rods and lures suited to water depth and weather, and carefully manage line tension when a big catch bites. It captures the methodical patience of real-world tournament angling.",
+  "story_pt": "Desenvolvido pela American Softworks e lançado para Super Nintendo em 1994, TNN Bass Tournament of Champions leva os torneios televisivos de pesca esportiva para os 16 bits. O jogador pilota seu barco pelos lagos com apoio de sonar, escolhe varas e iscas adequadas à profundidade e ao clima e controla com cuidado a tensão da linha quando um grande peixe morde o anzol. O título captura com fidelidade a paciência estratégica da pesca competitiva.",
+  "trivia_en": "TNN—The Nashville Network—sponsored multiple outdoor and motorsports shows in the 1990s, lending its name to a small wave of licensed 16-bit fishing cartridges.",
+  "trivia_pt": "A emissora TNN (The Nashville Network) patrocinava diversos programas de pesca e esportes nos anos 1990, emprestando seu nome a vários jogos do gênero na era 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Super Black Bass",
+      "reason_en": "The best-known SNES bass-fishing sim featuring crisp underwater reel battles.",
+      "reason_pt": "O simulador de pesca mais famoso do SNES, com disputas tensas de molinete sob a água.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jimmy Houston's Bass Tournament U.S.A.",
+      "reason_en": "Another mid-90s SNES tournament angling title packed with tackle customization.",
+      "reason_pt": "Outro jogo de torneios de pesca dos anos 90 no SNES cheio de opções de equipamento.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "TNN Bass Tournament of Champions",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "An unverified Mega Drive ROM entry bearing a single-word title with no confirmed studio or commercial release record.",
+  "hook_pt": "Um registro de ROM de Mega Drive sem confirmação, com título de uma palavra e sem estúdio ou lançamento oficial documentado.",
+  "id": "sega_thunder",
+  "player_en": "Only encountered by ROM catalogers sifting through unverified multicart dumps and obscure clone-system software lists.",
+  "player_pt": "Encontrado apenas por catalogadores de ROMs examinando coletâneas sem créditos e listas obscuras de consoles clones.",
+  "pub": "Unknown",
+  "reception_en": "No historical reviews or critical reception records exist for this undocumented title.",
+  "reception_pt": "Não há análises históricas ou registros de recepção crítica para este título sem documentação.",
+  "sources": "Retro catalog metadata",
+  "story_en": "Listed simply as Thunder in certain Sega Mega Drive ROM indexes, this entry carries no verified developer, publisher, or retail release history. It should not be confused with official Sega titles like Thunder Force II, Thunder Fox, or Rolling Thunder 2. Entries with bare generic names like this typically stem from clone-hardware mini-games or untitled bootleg ROMs.",
+  "story_pt": "Listado apenas como Thunder em certos índices de ROMs de Mega Drive, este registro não possui desenvolvedora, publicadora ou histórico comercial confirmado. Não deve ser confundido com títulos oficiais como Thunder Force II, Thunder Fox ou Rolling Thunder 2. Entradas com nomes genéricos assim costumam vir de minijogos em aparelhos clones ou ROMs piratas sem crédito.",
+  "trivia_en": "In retro ROM curation, single-word generic titles frequently indicate simplified plug-and-play mini-games or stripped-down multicart entries.",
+  "trivia_pt": "Na curadoria de ROMs retrô, títulos genéricos de uma única palavra frequentemente apontam minijogos simplificados de consoles plug-and-play ou multijogos.",
+  "x_to_y": [
+    {
+      "game": "Thunder Force II",
+      "reason_en": "The real Technosoft Genesis launch shooter packing dual-perspective space combat.",
+      "reason_pt": "O verdadeiro jogo de nave de estreia da Technosoft no Mega Drive com combate espacial em duas perspectivas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rolling Thunder 2",
+      "reason_en": "Namco's slick 16-bit spy run-and-gun action sequel on Sega Genesis.",
+      "reason_pt": "A estilosa continuação de ação e espionagem da Namco nos 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Thunder",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

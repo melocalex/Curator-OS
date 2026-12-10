@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Action-Adventure",
+  "hook_en": "Leap across feudal Japan as Goemon and Ebisumaru in Konami's wacky, vibrant blend of brawler, platformer, and town RPG.",
+  "hook_pt": "Salte pelo Japão feudal com Goemon e Ebisumaru nesta aventura vibrante e maluca da Konami cheia de minigames e pancadaria.",
+  "id": "snes_the_legend_of_the_mystical_ninja",
+  "player_en": "SNES fans adore its infectious co-op chaos, quirky Edo-period humor, packed amusement arcades, and unforgettable Konami chiptune soundtrack.",
+  "player_pt": "Fãs de SNES adoram o caos cooperativo, o humor excêntrico do período Edo, os minigames nos parques de diversão e a trilha sonora inesquecível da Konami.",
+  "pub": "Konami",
+  "reception_en": "Praised upon release for its colorful visuals, inventive minigames, and two-player co-op charm, it quickly earned cult classic status in the West.",
+  "reception_pt": "Elogiado no lançamento pelos visuais coloridos, minigames criativos e charme no modo para dois jogadores, tornou-se rapidamente um clássico cult no Ocidente.",
+  "sources": "Wikipedia (The Legend of the Mystical Ninja) · Wikipedia PT",
+  "story_en": "Released in 1991 for the Super Famicom as Ganbare Goemon: Yukihime Kyūshutsu Emaki and localized later as The Legend of the Mystical Ninja, this Konami classic introduced Western players to the long-running Goemon franchise. Players fight through top-down towns—visiting bathhouses, gambling parlors, and playing mini-games like Gradius—before tackling side-scrolling platformer stages. Its joyful two-player co-op and slapstick Japanese folklore spirit made it an early SNES standout.",
+  "story_pt": "Lançado em 1991 no Japão como Ganbare Goemon: Yukihime Kyūshutsu Emaki, The Legend of the Mystical Ninja apresentou a longa série de Goemon ao público ocidental no SNES. Os jogadores exploram cidades com visão aérea — frequentando lojas, casas de banho e fliperamas jogáveis de Gradius — antes de encarar fases laterais de ação e plataforma. O modo cooperativo divertido e o folclore japonês bem-humorado marcaram a geração 16 bits.",
+  "trivia_en": "Inside the game's Edo-style amusement town, you can actually play the entire first level of Konami's classic arcade shooter Gradius.",
+  "trivia_pt": "Dentro do parque de diversões de uma das cidades do jogo, é possível jogar a primeira fase completa do clássico arcade Gradius, também da Konami.",
+  "x_to_y": [
+    {
+      "game": "Ganbare Goemon 2: Kiteretsu Shōgun McGuiness",
+      "reason_en": "The direct Japanese Super Famicom sequel that expands the series with giant robot boss battles.",
+      "reason_pt": "A sequência direta no Super Famicom que expande a fórmula com batalhas de robôs gigantes.",
+      "type": "series"
+    },
+    {
+      "game": "Pocky & Rocky",
+      "reason_en": "Matches the lively Japanese folklore charm and frantic two-player co-op action on SNES.",
+      "reason_pt": "Combina o charme do folclore japonês com ação cooperativa frenética para dois jogadores no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Mario World",
+      "reason_en": "Shares bright, inventive early-SNES platforming polish and playful secret-hunting.",
+      "reason_pt": "Compartilha o brilho colorido e a criatividade de plataforma do início da era SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "The Legend of the Mystical Ninja",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

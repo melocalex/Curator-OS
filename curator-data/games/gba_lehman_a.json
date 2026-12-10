@@ -1,0 +1,37 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Platform",
+  "hook_en": "Run, helicopter-hair glide, and punch across dreamy cartoon lands in this faithful GBA port of Ubisoft's original Rayman.",
+  "hook_pt": "Corra, plane usando o cabelo como hélice e distribua socos em mundos surreais nesta versão fiel do primeiro Rayman para GBA.",
+  "id": "gba_lehman_a",
+  "player_en": "Platformer veterans love its lush colors and nostalgic art, even if the screen crop makes some classic jumps famously unforgiving.",
+  "player_pt": "Veteranos de plataforma adoram as cores vibrantes e a arte nostálgica, mesmo que o enquadramento menor torne certos pulos bem exigentes.",
+  "pub": "Ubisoft",
+  "reception_en": "Well-received at the GBA's 2001 launch for translating Rayman's hand-painted 1995 magic onto Nintendo's handheld with vibrant visuals.",
+  "reception_pt": "Bem recebido na estreia do GBA em 2001 por levar o charme pintado à mão do Rayman de 1995 para a tela portátil com cores vivas.",
+  "release_date": "2001-06-11",
+  "sources": "Curator Historical Knowledge (Chinese phonetic translation 'Lei Man A' for Rayman Advance, Ubisoft 2001)",
+  "story_en": "'Lehman A' is the literal phonetic rendering of 'Lei Man A', the Chinese catalog shorthand for Rayman Advance. Developed by Digital Eclipse as a launch-window showcase for the Game Boy Advance, this port brings back Rayman's 1995 journey through the Dream Forest, Band Land, and Picture City with adjusted difficulty and password-free battery saves.",
+  "story_pt": "'Lehman A' vem da transliteração fonética chinesa de 'Lei Man A', apelido de catálogo para Rayman Advance. Desenvolvido pela Digital Eclipse para a janela de lançamento do GBA, o jogo revive a jornada original de 1995 pela Floresta dos Sonhos e Cidade dos Quadros com salvamento em cartucho e ajustes na dificuldade.",
+  "trivia_en": "In Chinese-speaking regions, Rayman is pronounced 'Lei Man', which early English catalog scripts routinely romanized as 'Lehman'.",
+  "trivia_pt": "Em chinês, o nome Rayman é transliterado foneticamente como 'Lei Man', frequentemente convertido para 'Lehman' em listas antigas em inglês.",
+  "x_to_y": [
+    {
+      "game": "Rayman 3",
+      "reason_en": "Follow-up 2D GBA Rayman platformer built natively for the handheld's screen resolution.",
+      "reason_pt": "Jogo seguinte de Rayman em 2D no GBA criado sob medida para a resolução do portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Lady Sia",
+      "reason_en": "Vibrant early GBA 2D platformer matching Rayman's colorful fantasy aesthetic.",
+      "reason_pt": "Plataforma 2D colorido do início do GBA que acompanha o brilho fantástico de Rayman.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Lehman A",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

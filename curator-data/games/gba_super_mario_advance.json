@@ -1,0 +1,37 @@
+{
+  "dev": "Nintendo R&D2",
+  "genre": "Platform",
+  "hook_en": "Uproot turnips and battle Wart across Subcon as Mario, Luigi, Peach, or Toad in this lively GBA launch classic.",
+  "hook_pt": "Arranque nabos e enfrente Wart em Subcon com Mario, Luigi, Peach ou Toad neste clássico de lançamento do GBA.",
+  "id": "gba_super_mario_advance",
+  "player_en": "Players love revisiting Subcon's four distinct playable heroes, oversized giant veggies, and the bonus Mario Bros. arcade mode.",
+  "player_pt": "Jogadores adoram revisitar Subcon com quatro heróis diferentes, vegetais gigantes e o bônus clássico de fliperama do Mario Bros.",
+  "pub": "Nintendo",
+  "reception_en": "Widely praised at the GBA's 2001 launch for polishing Super Mario Bros. 2 with big sprites, voice samples, and collectible Ace Coins.",
+  "reception_pt": "Muito bem recebido no lançamento do GBA em 2001 por polir Super Mario Bros. 2 com sprites maiores, vozes digitalizadas e moedas colecionáveis.",
+  "release_date": "2001-03-21",
+  "sources": "Libretro DB · Wikipedia (Super Mario Advance)",
+  "story_en": "Developed by Nintendo R&D2 and published by Nintendo as a 2001 launch title for the Game Boy Advance, Super Mario Advance is an enhanced remake of the NES classic Super Mario Bros. 2 (1988) modeled on its 16-bit Super Mario All-Stars look. Players guide Mario, Luigi, Princess Peach, or Toad across the seven dream worlds of Subcon, plucking vegetables and enemies to hurl at Birdo and King Wart. The handheld edition adds giant enemies, new boss Robirdo, red Yoshi Egg hunts, and a bundled Mario Bros. arcade remake.",
+  "story_pt": "Desenvolvido pela Nintendo R&D2 e publicado pela Nintendo como título de lançamento do Game Boy Advance em 2001, Super Mario Advance é um remake aprimorado de Super Mario Bros. 2 (1988), baseado no visual 16 bits de Super Mario All-Stars. O jogador escolhe entre Mario, Luigi, Peach e Toad pelos sete mundos de Subcon, arrancando vegetais e inimigos para arremessar contra Birdo e Wart. A edição portátil acrescenta inimigos gigantes, o novo chefe Robirdo, ovos de Yoshi secretos e o clássico arcade Mario Bros. incluso.",
+  "trivia_en": "Super Mario Advance was the first Mario game where all four heroes featured full Charles Martinet and Jen Taylor voice clips throughout gameplay—sometimes endlessly repeated!",
+  "trivia_pt": "Super Mario Advance foi o primeiro jogo de Mario a dar falas digitalizadas frequentes para os quatro protagonistas durante toda a ação nas fases.",
+  "x_to_y": [
+    {
+      "game": "Super Mario Advance 2: Super Mario World",
+      "reason_en": "The next entry in Nintendo's GBA Mario Advance line bringing Dinosaur Land to pockets.",
+      "reason_pt": "O capítulo seguinte da linha no GBA, levando a Terra dos Dinossauros ao portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario Bros. 2 (NES)",
+      "reason_en": "The quirky 1988 original that introduced Shy Guys, Birdo, and veggie-plucking to Mario.",
+      "reason_pt": "O clássico original de 1988 no NES que apresentou Shy Guys, Birdo e o estilo único de Subcon.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Super Mario Advance",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

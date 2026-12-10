@@ -1,0 +1,36 @@
+{
+  "dev": "Altron",
+  "genre": "Racing",
+  "hook_en": "Hit apexes in full Formula One machinery under the mentorship of Japanese GP star Aguri Suzuki on SNES.",
+  "hook_pt": "Ataque as curvas em carros de Fórmula 1 sob a bandeira do astro japonês Aguri Suzuki neste título de velocidade do SNES.",
+  "id": "snes_redline_f_1_racer",
+  "player_en": "Retro racing fans view it as a brisk, no-nonsense 16-bit F1 challenger with solid Mode 7 road perspective and tight track layouts.",
+  "player_pt": "Fãs de corrida retrô o encaram como um desafio direto de F1 em 16-bit, com boa sensação de pista em Mode 7 e traçados fechados.",
+  "pub": "Altron",
+  "reception_en": "Reviews in 1993 found it a competent mid-tier Formula One racer—fast enough to entertain, though overshadowed by Nigel Mansell's World Championship Racing.",
+  "reception_pt": "As análises de 1993 o consideraram um jogo de Fórmula 1 competente, rápido o bastante para divertir, embora ofuscado por Nigel Mansell's World Championship Racing.",
+  "sources": "Libretro DB · Wikipedia (Aguri Suzuki F-1 Super Driving)",
+  "story_en": "Developed and published by Altron, Aguri Suzuki F-1 Super Driving arrived in North America in 1993 as Redline F-1 Racer. Named after the pioneering Japanese Formula One driver—the first from Japan to score an F1 podium—the game lets players tune tires, wings, and transmissions before tackling a full Grand Prix season.",
+  "story_pt": "Desenvolvido e publicado pela Altron, Aguri Suzuki F-1 Super Driving chegou à América do Norte em 1993 rebatizado como Redline F-1 Racer. Batizado em homenagem ao pioneiro piloto japonês de Fórmula 1 — o primeiro de seu país a subir ao pódio na categoria —, o jogo permite ajustar pneus, asas e câmbio antes de encarar uma temporada completa.",
+  "trivia_en": "Even after dropping Aguri Suzuki's name for the North American box, the cartridge kept his digitized likeness and portrait intact inside the game.",
+  "trivia_pt": "Mesmo removendo o nome de Aguri Suzuki da capa norte-americana, o cartucho manteve a imagem e o retrato digitalizado do piloto intactos dentro do jogo.",
+  "x_to_y": [
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Another star-endorsed SNES Formula One sim with deep car setups and sleek visuals.",
+      "reason_pt": "Outro simulador de Fórmula 1 do SNES endossado por piloto real, com ajustes detalhados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-1 Exhaust Heat",
+      "reason_en": "A fellow Mode 7-powered SNES Formula One racer focused on speed and season progression.",
+      "reason_pt": "Outro jogo de Fórmula 1 em Mode 7 no SNES focado em velocidade e progressão de temporada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Redline F-1 Racer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

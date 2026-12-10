@@ -1,0 +1,36 @@
+{
+  "dev": "Electronic Arts / Creative Assembly",
+  "genre": "Sports / Rugby",
+  "hook_en": "Charge down the pitch, win bruising scrums, and kick for glory in EA Sports' official tournament tie-in for the 1995 Rugby World Cup.",
+  "hook_pt": "Avance pelo gramado, dispute scrums intensos e chute para a glória na adaptação oficial da EA Sports para a Copa do Mundo de Rugby de 1995.",
+  "id": "sega_rugby_world_cup_95",
+  "player_en": "Retro sports fans appreciate its tactical lineouts, customizable tournament brackets, and surprisingly smooth 16-bit rugby flow.",
+  "player_pt": "Fãs de esportes retrô apreciam as jogadas táticas de lateral, os chaveamentos personalizáveis e o fluxo surpreendentemente fluido de rugby nos 16 bits.",
+  "pub": "EA Sports",
+  "reception_en": "Well received across rugby-playing territories in the UK, Australia, New Zealand, and South Africa for delivering an authentic, accessible 16-bit sports simulation.",
+  "reception_pt": "Bem recebido nos mercados apaixonados por rugby como Reino Unido, Austrália, Nova Zelândia e África do Sul por entregar uma simulação acessível e autêntica nos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Rugby World Cup '95)",
+  "story_en": "Published by EA Sports for the Sega Genesis/Mega Drive in 1994 ahead of the 1995 tournament in South Africa, Rugby World Cup '95 captured the booming global appeal of international rugby union. Using EA's classic angled isometric sports camera, players command national squads through rucks, mauls, tactical kicks, and penalty tries. A companion MS-DOS edition followed from Creative Assembly in 1995.",
+  "story_pt": "Publicado pela EA Sports para o Mega Drive em 1994 às vésperas do torneio na África do Sul, Rugby World Cup '95 capturou a crescente popularidade mundial do rugby. Usando a clássica câmera isométrica inclinada dos esportes da EA, o jogador controla seleções nacionais em disputas de scrum, avanços de linha e chutes táticos. Em 1995, a Creative Assembly também assinou uma versão para MS-DOS.",
+  "trivia_en": "The 1995 tournament famously ended with Nelson Mandela handing the trophy to South Africa's Springboks—a cultural milestone echoed by this game's historic roster lineup.",
+  "trivia_pt": "O torneio real de 1995 ficou marcado pela cena histórica de Nelson Mandela entregando a taça aos Springboks da África do Sul, momento imortalizado pelas seleções presentes no jogo.",
+  "x_to_y": [
+    {
+      "game": "FIFA International Soccer",
+      "reason_en": "Built on EA Sports' signature 16-bit isometric pitch engine.",
+      "reason_pt": "Construído sobre o clássico motor isométrico de gramados da EA Sports nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "John Madden Football '93",
+      "reason_en": "Delivers similarly deep 16-bit gridiron playbook action from EA Sports.",
+      "reason_pt": "Traz táticas profundas de futebol americano em 16 bits com o selo da EA Sports.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Rugby World Cup 95",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

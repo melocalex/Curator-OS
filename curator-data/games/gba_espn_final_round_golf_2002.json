@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Nagoya",
+  "genre": "Sports",
+  "hook_en": "Read the wind, pick your club, and chase the green in Konami's clean, traditional 2001 GBA golf simulation.",
+  "hook_pt": "Leia o vento, escolha o taco e busque o buraco nesta simulação tradicional e objetiva de golfe da Konami no GBA.",
+  "id": "gba_espn_final_round_golf_2002",
+  "player_en": "Retro sports fans appreciate its straightforward simulation feel, customizable clubs, and pick-up-and-play tournament brackets.",
+  "player_pt": "Fãs de esportes retrô apreciam a simulação direta, a escolha de tacos e os torneios fáceis de retomar a qualquer momento.",
+  "pub": "Konami",
+  "reception_en": "Received fair-to-positive marks upon its August 2001 North American launch as a solid early GBA golf option with clear visual readouts.",
+  "reception_pt": "Teve recepção entre regular e positiva em seu lançamento norte-americano em agosto de 2001, vista como uma opção sólida de golfe no início do GBA.",
+  "release_date": "2001-08-28",
+  "sources": "Libretro DB · Wikipedia (ESPN Final Round Golf 2002)",
+  "story_en": "Developed and published by Konami (via Konami Computer Entertainment Nagoya) on August 28, 2001, ESPN Final Round Golf 2002 brought traditional tour golf to North American GBA owners just months after the console's debut. Localized from Golf Master: Japan Golf Tour, it features varied course terrain, wind factors, and link-cable multiplayer.",
+  "story_pt": "Desenvolvido e publicado pela Konami (via Konami Computer Entertainment Nagoya) em 28 de agosto de 2001, ESPN Final Round Golf 2002 levou o golfe tradicional aos donos de GBA na América do Norte meses após a estreia do portátil. Adaptado de Golf Master: Japan Golf Tour, traz terrenos variados, vento e multiplayer por cabo link.",
+  "trivia_en": "Despite carrying '2002' in its North American title, the game actually launched in August 2001 and dropped the year entirely in Europe.",
+  "trivia_pt": "Apesar de carregar '2002' no nome norte-americano, o jogo foi lançado em agosto de 2001 e retirou o ano do título na edição europeia.",
+  "x_to_y": [
+    {
+      "game": "ESPN Final Round Golf",
+      "reason_en": "The identical European GBA release without the '2002' year suffix.",
+      "reason_pt": "A edição europeia idêntica do GBA sem o sufixo '2002' no título.",
+      "type": "series"
+    },
+    {
+      "game": "PGA Tour / Tiger Woods PGA Tour Golf (GBA)",
+      "reason_en": "Fellow early-2000s handheld tour golf offering licensed courses and swing-meter play.",
+      "reason_pt": "Outro título de golfe portátil do início dos anos 2000 com circuitos licenciados e barra de tacada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "ESPN Final Round Golf 2002",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

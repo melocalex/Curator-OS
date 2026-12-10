@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Strategy / Board Game",
+  "hook_en": "Buy Boardwalk, auction hotels, and bankrupt up to seven rivals in this faithful 16-bit Monopoly tabletop port!",
+  "hook_pt": "Compre propriedades, faça leilões e leve até sete rivais à falência nesta adaptação fiel de Banco Imobiliário!",
+  "id": "sega_monopoly",
+  "player_en": "Board-game groups enjoy its lively animations, fast AI turns, and flexible house-rule toggles for long family nights.",
+  "player_pt": "Grupos de tabuleiro curtem as animações simpáticas, turnos rápidos contra a máquina e regras personalizáveis para noites em família.",
+  "pub": "Parker Brothers",
+  "reception_en": "Welcomed as a clean, reliable console adaptation of Parker Brothers' timeless board game, saving setup time while keeping auctions and trading intuitive on a Genesis pad.",
+  "reception_pt": "Bem recebido como uma adaptação limpa e confiável do clássico de tabuleiro da Parker Brothers, agilizando a partida e mantendo leilões e trocas intuitivos no controle.",
+  "sources": "Libretro DB · Wikipedia (Monopoly video games)",
+  "story_en": "Developed by Sculptured Software and published by Parker Brothers in 1992, Monopoly brings the iconic real-estate board game to the Sega Genesis for up to eight human or CPU players. Animated tokens strut around the board, quirky AI opponents haggle over trades, and customizable house rules let groups tailor Free Parking jackpots and auctions.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Parker Brothers em 1992, Monopoly leva o clássico jogo de negócios imobiliários ao Mega Drive para até oito participantes humanos ou controlados pela CPU. Peões animados percorrem o tabuleiro enquanto adversários negociam propriedades sob regras configuráveis.",
+  "trivia_en": "The cartridge lets players enable popular \"house rules\" such as collecting fines in the center of the board on Free Parking—rules absent from the official printed board game.",
+  "trivia_pt": "O cartucho permite ativar regras populares de casa, como acumular multas no centro do tabuleiro — algo ausente no manual oficial do jogo físico.",
+  "x_to_y": [
+    {
+      "game": "Clue",
+      "reason_en": "Another classic Parker Brothers board game faithfully adapted by Sculptured Software for the Genesis.",
+      "reason_pt": "Outro clássico de tabuleiro da Parker Brothers adaptado com fidelidade pela Sculptured Software no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Risk",
+      "reason_en": "Sculptured Software's 16-bit Genesis adaptation of the iconic world-conquest tabletop game.",
+      "reason_pt": "Adaptação de 16 bits da Sculptured Software para o clássico jogo de estratégia e conquista global.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Monopoly",
+  "platform": "sega",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

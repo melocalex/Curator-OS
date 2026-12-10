@@ -1,0 +1,36 @@
+{
+  "dev": "Pallas",
+  "genre": "Sports",
+  "hook_en": "Send armored cyborgs to the plate in SNK's explosive futuristic baseball port with landmines and upgrades.",
+  "hook_pt": "Mande ciborgues blindados ao bastão neste beisebol futurista da SNK cheio de minas e melhorias.",
+  "id": "snes_2020_super_baseball",
+  "player_en": "Arcade sports fans love its over-the-top robot plays, cash upgrades, and hilarious mid-field explosions.",
+  "player_pt": "Fãs de esportes arcade adoram as jogadas robóticas exageradas, melhorias em dinheiro e explosões no gramado.",
+  "pub": "SNK",
+  "reception_en": "Remembered fondly as a fast, tongue-in-cheek arcade alternative to realistic baseball sims on the SNES.",
+  "reception_pt": "Lembrado com carinho como uma alternativa arcade veloz e bem-humorada aos simuladores realistas de beisebol no SNES.",
+  "sources": "Libretro DB · Wikipedia (Super Baseball 2020)",
+  "story_en": "Originally debuting in Neo Geo arcades in 1991 from Pallas and SNK, 2020 Super Baseball swung onto the Super Nintendo in 1993. Humans, cybernetic sluggers, and hulking robots share futuristic stadiums packed with explosive outfield mines, glowing stop zones, and mid-game cash power-ups.",
+  "story_pt": "Estreando nos arcades Neo Geo em 1991 pela Pallas e SNK, 2020 Super Baseball chegou ao Super Nintendo em 1993. Humanos, rebatedores cibernéticos e robôs gigantes dividem estádios futuristas cheios de minas no gramado, zonas de bloqueio e melhorias compradas durante o jogo.",
+  "trivia_en": "By extending stadium walls deep down the baselines, the game turns routine foul balls into frantic live-ball action.",
+  "trivia_pt": "Ao estender os muros bem fundo pelas linhas laterais, o jogo transforma bolas que seriam faltas em jogadas frenéticas em campo.",
+  "x_to_y": [
+    {
+      "game": "Baseball Simulator 1.000",
+      "reason_en": "Super-powered arcade baseball where hitters unleash wild special pitches and swings.",
+      "reason_pt": "Beisebol arcade com superpoderes, arremessos especiais e rebatidas malucas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mutant League Football",
+      "reason_en": "Shares deadly sci-fi/monster hazards grafted onto classic American sports.",
+      "reason_pt": "Compartilha armadilhas mortais e humor exagerado aplicados a esportes clássicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "2020 Super Baseball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

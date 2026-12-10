@@ -1,0 +1,42 @@
+{
+  "dev": "Sales Curve Interactive",
+  "genre": "Platform",
+  "hook_en": "Smash rogue androids across a robot-ruled Earth in SCi's colorful canceled 1994 platformer—finally released nearly 30 years later.",
+  "hook_pt": "Esmague androides rebeldes em uma Terra dominada por robôs neste plataforma colorido cancelado de 1994 e lançado quase 30 anos depois.",
+  "id": "snes_mr_tuff",
+  "player_en": "SNES historians admire its chunky sprite art and punchy melee combat, thrilled that a polished near-complete 90s prototype finally got an official release.",
+  "player_pt": "Historiadores do SNES admiram os sprites robustos e o combate físico contundente, celebrando que um protótipo tão polido dos anos 90 tenha finalmente saído de forma oficial.",
+  "pub": "Ocean",
+  "reception_en": "Previewed warmly by European magazines in 1994 before Ocean canceled it, Mr. Tuff eventually earned appreciative retro coverage when The Retro Room published it in 2023.",
+  "reception_pt": "Elogiado em prévias de revistas europeias em 1994 antes do cancelamento pela Ocean, Mr. Tuff conquistou boa repercussão retrô quando foi finalmente publicado pela The Retro Room em 2023.",
+  "sources": "Libretro DB · Wikipedia (Mr. Tuff)",
+  "story_en": "Developed by British studio Sales Curve Interactive (SCi) for a planned 1994 Ocean release, Mr. Tuff casts players as a tough blue robot clearing Earth of tyrannical military androids after humanity fled to Utopia. Canceled near completion, the game remained in limbo until The Retro Room officially released it in 2023.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Sales Curve Interactive (SCi) para lançamento da Ocean em 1994, Mr. Tuff coloca o jogador no comando de um robô azul enfrentando androides militares após a humanidade fugir para Utopia. Cancelado quase pronto, o jogo só foi lançado oficialmente em 2023 pela The Retro Room.",
+  "trivia_en": "Despite never hitting shelves in the 1990s, Mr. Tuff received magazine reviews and cover previews in Europe before Ocean abruptly pulled the plug.",
+  "trivia_pt": "Mesmo sem chegar às lojas nos anos 90, Mr. Tuff chegou a ganhar prévias e até análises em revistas europeias antes de a Ocean cancelar o lançamento.",
+  "x_to_y": [
+    {
+      "game": "Mr. Nutz",
+      "reason_en": "Shares vivid 1990s European SNES sprite craftsmanship under the Ocean label.",
+      "reason_pt": "Compartilha a estética europeia caprichada em sprites dos anos 90 ligada à Ocean.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mr. Bloopy - Saves the World",
+      "reason_en": "Another shelved 1990s SNES platformer officially published in the modern era.",
+      "reason_pt": "Outro jogo de plataforma do SNES engavetado nos anos 90 e publicado oficialmente décadas depois.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tinhead",
+      "reason_en": "Features similarly quirky robotic hero platforming from the 16-bit era.",
+      "reason_pt": "Também traz ação em plataforma com herói robótico excêntrico na era 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mr. Tuff",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

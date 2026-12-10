@@ -1,0 +1,36 @@
+{
+  "dev": "Distinctive Software",
+  "genre": "Racing",
+  "hook_en": "Push exotic supercars past redline, dodge oncoming highway traffic, and outrun state troopers along deadly cliffside roads.",
+  "hook_pt": "Acelere supercarros exóticos no limite, desvie do trânsito na contramão e fuja da polícia por estradas perigosas na beira do penhasco.",
+  "id": "sega_test_drive_ii_the_duel",
+  "player_en": "Fans of early highway racers remember the thrill of shifting gears inside detailed cockpit dashboards while radar detectors beeped.",
+  "player_pt": "Fãs das primeiras corridas de estrada lembram da emoção de trocar marchas olhando para o painel detalhado enquanto o detector de radar apitava.",
+  "pub": "Accolade",
+  "reception_en": "Praised in its home-computer prime for cockpit realism and high-stakes police chases, though the Genesis port felt choppier than arcade rivals.",
+  "reception_pt": "Elogiado nos computadores pelo realismo do painel e pelas perseguições policiais, embora a versão de Mega Drive soasse mais travada que rivais de fliperama.",
+  "sources": "Libretro DB · Wikipedia (The Duel: Test Drive II)",
+  "story_en": "Originally created by Distinctive Software and published by Accolade for home computers in 1989, The Duel: Test Drive II later raced onto the Sega Genesis. Putting players behind the wheel of icons like the Ferrari F40 or Porsche 959, it turns scenic two-lane highways into high-speed survival gauntlets against a rival driver, civilian traffic, and patrolling police cruisers. Detailed cockpit interiors and gear-shift timing capture late-1980s supercar fever.",
+  "story_pt": "Criado originalmente pela Distinctive Software e publicado pela Accolade para computadores em 1989, The Duel: Test Drive II chegou depois aos consoles de 16 bits. Colocando você ao volante de lendas como a Ferrari F40 e o Porsche 959, o jogo transforma rodovias de pista simples em desafios de sobrevivência contra um rival, carros civis e viaturas policiais. O painel interno detalhado e as trocas manuais capturam a febre dos supercarros do fim dos anos 80.",
+  "trivia_en": "The Duel expanded the 1987 original Test Drive by adding a direct rival car on the road and optional expansion disks on computers for extra cars and scenery.",
+  "trivia_pt": "The Duel expandiu o Test Drive original de 1987 ao incluir um carro rival na pista e discos extras nos computadores com novos veículos e cenários.",
+  "x_to_y": [
+    {
+      "game": "OutRun",
+      "reason_en": "Trades simulation cockpits for pure 60fps-feeling Sega arcade supercar cruising.",
+      "reason_pt": "Troca o painel simulador pela pura sensação de passeio arcade em supercarro da Sega.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lotus Turbo Challenge",
+      "reason_en": "Delivers smooth, fast 16-bit road racing on Genesis with split-screen competition.",
+      "reason_pt": "Entrega corrida de estrada veloz e fluida no Mega Drive com disputa em tela dividida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Test Drive II - The Duel",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "SEGA",
+  "genre": "Platform",
+  "hook_en": "Stretch your star-shaped arms, grab foes, and swing across colorful planets in Sega's underrated 1995 gem.",
+  "hook_pt": "Estique seus braços em forma de estrela, agarre inimigos e balance por planetas vibrantes nesta joia subestimada de 1995.",
+  "id": "gg_ristar",
+  "player_en": "Platformer aficionados adore its tactile grappling physics, joyful facial expressions, and unique Game Gear stages—often calling it a must-play hidden treasure.",
+  "player_pt": "Fãs de plataforma adoram a física tátil dos braços elásticos, as expressões simpáticas e as fases inéditas do Game Gear, tratando-o como um tesouro obrigatório.",
+  "pub": "SEGA",
+  "reception_en": "Well-reviewed for vibrant colors, cheerful audio, and inventive grab-and-headbutt gameplay, though overshadowed at retail in 1995 by the dawn of 32-bit consoles.",
+  "reception_pt": "Bem avaliado pelas cores vibrantes, áudio alegre e jogabilidade criativa de agarrar e dar cabeçadas, embora tenha sido ofuscado nas lojas em 1995 pela chegada dos consoles de 32-bit.",
+  "sources": "Libretro DB · Wikipedia (Ristar)",
+  "story_en": "Launched alongside the 1995 Genesis classic (the Game Gear version developed by Biox for Sega), Ristar puts players in control of a lively cartoon star rescuing the Valdi star system from space pirate Kaiser Greedy. Instead of jumping on enemies' heads, Ristar stretches his rubbery arms in eight directions to grab foes for a slam, latch onto swing poles, and climb walls. Far from a barebones port, the handheld cartridge introduces exclusive planets and reworked stage layouts built for the Game Gear.",
+  "story_pt": "Lançado em paralelo ao clássico de Mega Drive em 1995, o Ristar de Game Gear coloca uma estrelinha carismática na missão de libertar o sistema Valdi do pirata espacial Kaiser Greedy. Em vez de pular na cabeça dos inimigos, Ristar estica os braços em oito direções para agarrar adversários, girar em barras e escalar paredes. Longe de ser um porte simples, o cartucho portátil traz planetas exclusivos e fases repensadas especialmente para a tela do Game Gear.",
+  "trivia_en": "Ristar grew out of early Sonic Team character concepts—originally imagined as a rabbit who grabbed objects with long ears before Sonic the Hedgehog took the spotlight.",
+  "trivia_pt": "Ristar nasceu de rascunhos iniciais do Sonic Team, originalmente pensado como um coelho que agarrava objetos com as orelhas longas antes de Sonic assumir o papel de mascote.",
+  "x_to_y": [
+    {
+      "game": "Dynamite Headdy (Game Gear)",
+      "reason_en": "Another imaginative, springy-limbed 8-bit Sega platformer brimming with personality.",
+      "reason_pt": "Outro jogo de plataforma 8-bit da Sega cheio de personalidade e mecânicas elásticas criativas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sonic Chaos (Game Gear)",
+      "reason_en": "Vibrant first-party Sega handheld platforming with brisk speed and colorful worlds.",
+      "reason_pt": "Plataforma vibrante da própria Sega no portátil com velocidade ágil e mundos coloridos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ristar (Mega Drive)",
+      "reason_en": "Sonic Team's lush 16-bit companion packed with stunning parallax visuals and classic music.",
+      "reason_pt": "A versão irmã de 16-bit do Sonic Team, com visuais deslumbrantes e trilha sonora marcante.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Ristar",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

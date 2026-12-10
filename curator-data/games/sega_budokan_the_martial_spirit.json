@@ -1,0 +1,36 @@
+{
+  "dev": "Electronic Arts",
+  "genre": "Fighting",
+  "hook_en": "Master Karate, Kendo, Bo, and Nunchaku to conquer Tokyo's Budokan tournament without cheap button-mashing.",
+  "hook_pt": "Domine karatê, kendô, bastão e nunchaku para vencer o torneio do Budokan sem depender de apertar botões ao acaso.",
+  "id": "sega_budokan_the_martial_spirit",
+  "player_en": "Retro fans respect its deliberate stamina-and-balance duel pacing and authentic dojo training, even though its slow rhythm demands patience.",
+  "player_pt": "Jogadores retrô respeitam o ritmo cadenciado de duelo baseado em fôlego e equilíbrio nos dojôs, embora exija paciência para quem vem de jogos mais frenéticos.",
+  "pub": "Electronic Arts",
+  "reception_en": "Following acclaim on Amiga and DOS in 1989, the 1990 Genesis port drew praise for atmospheric dojo presentation and strategic weapon duels, though some found solo play unforgiving.",
+  "reception_pt": "Após o destaque no Amiga e no DOS em 1989, a edição de Mega Drive de 1990 recebeu elogios pelo clima autêntico dos dojôs e pelos duelos estratégicos com armas, embora a campanha solo fosse rígida.",
+  "sources": "Libretro DB · Wikipedia (Budokan: The Martial Spirit) · Wikipedia PT",
+  "story_en": "Originally released by Electronic Arts for home computers in 1989 and ported to the Sega Genesis in 1990, Budokan: The Martial Spirit was co-designed by Michael Kosaka and artist-director Rick Koenig. Rather than flashy special moves, players train in four traditional disciplines—Karate, Kendo, Bo, and Nunchaku—before entering a multi-round tournament at Tokyo's Nippon Budokan. Success depends on reading enemy stances, conserving Ki energy, and timing blocks with martial discipline.",
+  "story_pt": "Lançado originalmente pela Electronic Arts para computadores em 1989 e convertido para o Mega Drive em 1990, Budokan: The Martial Spirit aposta em realismo e disciplina marcial. Em vez de magias e combos frenéticos, o praticante treina quatro modalidades tradicionais — Karatê, Kendô, Bo e Nunchaku — antes de disputar o torneio no Nippon Budokan de Tóquio. Vencer exige leitura de guarda, economia de energia Ki e precisão nos bloqueios.",
+  "trivia_en": "Electronic Arts famously released the Genesis cartridge in its signature extra-tall EA clamshell case featuring a bright yellow plastic tab on the side.",
+  "trivia_pt": "No Mega Drive, o jogo ficou marcado pelos primeiros cartuchos maiores exclusivos da Electronic Arts, com a clássica travinha lateral amarela.",
+  "x_to_y": [
+    {
+      "game": "Best of the Best: Championship Karate",
+      "reason_en": "Shares the disciplined, stamina-driven martial arts tournament ethos over arcade fireball chaos.",
+      "reason_pt": "Compartilha a filosofia metódica de torneios marciais com controle de fôlego no lugar de magias de fliperama.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Karateka",
+      "reason_en": "Echoes the respectful one-on-one martial arts duel pacing and stance-based timing.",
+      "reason_pt": "Evoca o mesmo respeito pelos duelos um contra um e pelo tempo certo de ataque e defesa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Budokan - The Martial Spirit",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

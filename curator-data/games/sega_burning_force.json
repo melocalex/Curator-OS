@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Action",
+  "hook_en": "Ride a transforming hoverbike down 3D-scrolling cosmic highways in Namco's blistering 1991 Genesis port.",
+  "hook_pt": "Pilote uma moto voadora por rodovias espaciais em 3D nesta adaptação veloz da Namco para o Mega Drive.",
+  "id": "sega_burning_force",
+  "player_en": "Arcade shooters enjoy its snappy Space Harrier-style rail shooting, upbeat synth music, and surprisingly crisp pseudo-3D Genesis floor scaling.",
+  "player_pt": "Fãs de fliperama curtem o tiroteio sobre trilhos ao estilo Space Harrier, a trilha sintetizada vibrante e o bom efeito de profundidade do chão no Mega Drive.",
+  "pub": "Namco",
+  "reception_en": "Reviews praised the Genesis conversion for preserving the 1989 arcade's high-speed thrills and smooth pseudo-3D road scrolling, despite slightly pared-back sprite scaling.",
+  "reception_pt": "Análises elogiaram a conversão ao Mega Drive por preservar a velocidade do fliperama de 1989 e a rolagem pseudo-3D fluida, mesmo com cortes pontuais na escala dos sprites.",
+  "sources": "Libretro DB · Wikipedia (Burning Force)",
+  "story_en": "Created by Namco for Japanese arcades in November 1989 and ported worldwide to the Sega Genesis by 1990–1991, Burning Force puts Space Force cadet Hiromi Tengenji on a high-speed training gauntlet. Riding a sleek airbike that transforms mid-flight into a winged jet, players dodge pillars, blast alien formations, and take on massive bosses across six days of simulated combat. Its fast forward-scrolling action stood shoulder to shoulder with Sega's own Space Harrier.",
+  "story_pt": "Criado pela Namco para os fliperamas japoneses em novembro de 1989 e convertido mundialmente para o Mega Drive entre 1990 e 1991, Burning Force coloca a cadete Hiromi Tengenji em um intenso treinamento espacial. A bordo de uma moto flutuante que se transforma em jato no meio da fase, o jogador desvia de obstáculos e enfrenta chefes gigantes por seis etapas. A velocidade da ação frontal dialogava diretamente com o clássico Space Harrier da própria Sega.",
+  "trivia_en": "Director Kenichi Nishi later went on to co-create cult classics like Chibi-Robo! and Rule of Rose, while Hiromi returned in Namco crossover titles like Namco × Capcom.",
+  "trivia_pt": "Anos depois, a protagonista Hiromi voltou a dar as caras em crossovers da própria Namco, como Namco × Capcom.",
+  "x_to_y": [
+    {
+      "game": "Space Harrier II",
+      "reason_en": "Sega's signature Genesis rail shooter offering the same hypnotic forward-rush adrenaline.",
+      "reason_pt": "O clássico de tiro frontal da Sega no Mega Drive com a mesma adrenalina de avanço contínuo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Galaxy Force II",
+      "reason_en": "Delivers full-throttle pseudo-3D space tunnel dogfighting on the 16-bit Sega hardware.",
+      "reason_pt": "Entrega combates espaciais em túneis pseudo-3D em alta velocidade no console de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Burning Force",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

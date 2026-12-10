@@ -1,0 +1,36 @@
+{
+  "dev": "Intelligent Systems",
+  "genre": "Turn-Based Strategy",
+  "hook_en": "Command tanks, artillery, and infantry across crisp grid battlefields in one of the GBA's defining tactical masterpieces.",
+  "hook_pt": "Comande tanques, artilharia e infantaria por campos táticos milimétricos em uma das obras-primas de estratégia do GBA.",
+  "id": "gba_advance_wars",
+  "player_en": "Strategy fans still praise its timeless rock-paper-scissors unit balance, expressive CO powers, and endless replayability in War Room and link multiplayer.",
+  "player_pt": "Fãs de estratégia seguem elogiando o equilíbrio atemporal entre unidades, os poderes carismáticos dos comandantes e o fator replay infinito no modo War Room.",
+  "pub": "Nintendo",
+  "reception_en": "Universally acclaimed at release and widely cited as one of the greatest Game Boy Advance games ever made, earning top marks from critics worldwide.",
+  "reception_pt": "Aclamado universalmente no lançamento e citado com frequência entre os maiores jogos da história do Game Boy Advance pela crítica especializada.",
+  "sources": "Libretro DB · Wikipedia (Advance Wars) · Wikipedia PT",
+  "story_en": "Developed by Intelligent Systems and published by Nintendo in 2001, Advance Wars brought the long-running Japanese Famicom/Game Boy Wars series to Western audiences for the very first time. Players step into the boots of Orange Star tactical advisors, leading cheerful yet razor-sharp turn-based battles against Blue Moon, Green Earth, and Yellow Comet across terrain-rich maps. Its intuitive tutorials, vibrant pixel art, and deep Commanding Officer powers turned handheld military strategy into an instant mainstream phenomenon.",
+  "story_pt": "Desenvolvido pela Intelligent Systems e publicado pela Nintendo em 2001, Advance Wars trouxe pela primeira vez ao Ocidente a longeva série japonesa Wars. O jogador atua como estrategista da nação Orange Star, conduzindo batalhas por turnos coloridas e extremamente táticas contra Blue Moon, Green Earth e Yellow Comet em mapas ricos em relevo. Os tutoriais claros, a pixel art vibrante e os poderes especiais dos comandantes transformaram a estratégia militar portátil em fenômeno imediato.",
+  "trivia_en": "Its North American debut fell on September 10, 2001; due to the September 11 attacks the next day, its European and Japanese launches were delayed, with Japan eventually receiving it in 2004 inside a compilation.",
+  "trivia_pt": "Sua estreia norte-americana ocorreu em 10 de setembro de 2001; após os ataques de 11 de setembro no dia seguinte, os lançamentos europeu e japonês foram adiados, e o Japão só o recebeu em 2004 em uma coletânea.",
+  "x_to_y": [
+    {
+      "game": "Advance Wars 2: Black Hole Rising (GBA)",
+      "reason_en": "Direct 2003 sequel adding new COs, Neotanks, and an expanded campaign.",
+      "reason_pt": "Sequência direta de 2003 com novos comandantes, Neotanks e campanha ampliada.",
+      "type": "series"
+    },
+    {
+      "game": "Fire Emblem (GBA)",
+      "reason_en": "Intelligent Systems' fantasy-RPG counterpart sharing crisp GBA grid tactics.",
+      "reason_pt": "Contraparte de fantasia da própria Intelligent Systems com táticas em grade no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Advance Wars",
+  "platform": "gba",
+  "players": "1-4",
+  "llm_model": "gemini-3-flash"
+}

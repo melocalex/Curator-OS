@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Casual Game",
+  "hook_en": "Hakuna Matata! Dive into five cheerful arcade minigames—from bug-dropping puzzles to pinball—with Disney's beloved duo.",
+  "hook_pt": "Hakuna Matata! Encare cinco minijogos divertidos — de quebra-cabeça com insetos a pinball — com a dupla mais famosa da Disney.",
+  "id": "snes_timon_pumbaa_s_jungle_games",
+  "player_en": "Nostalgic Disney fans enjoy its lighthearted multiplayer-friendly minigames, especially the quirky Jungle Pinball and Burper shooters.",
+  "player_pt": "Fãs nostálgicos da Disney curtem os minijogos descontraídos e acessíveis, com destaque para o pinball na selva e o jogo de tiro com arrotos.",
+  "pub": "THQ",
+  "reception_en": "Seen as a modest late-cycle SNES port of 7th Level's 1995 PC party collection, offering simple fun for kids alongside noticeably scaled-back graphics and audio.",
+  "reception_pt": "Visto como uma adaptação modesta de fim de geração da coletânea de PC da 7th Level de 1995, oferecendo diversão simples para crianças, mas com visual e áudio bastante reduzidos.",
+  "sources": "Libretro DB · Wikipedia (Timon & Pumbaa's Jungle Games)",
+  "story_en": "Originally developed by 7th Level for Windows in 1995 under Disney's Gamebreak banner, Timon & Pumbaa's Jungle Games was ported to the Super Nintendo by Tiertex Design Studios and published by THQ in 1997. Tailored as a bite-sized arcade collection starring The Lion King's comic duo, it packs five minigames: Jungle Pinball, Burper, Hippo Hop, Bug Drop, and Slingshooter. The SNES cartridge trimmed the PC edition's voice acting and animation to fit 16-bit hardware.",
+  "story_pt": "Criado originalmente pela 7th Level para Windows em 1995 sob o selo Disney Gamebreak, Timon & Pumbaa's Jungle Games foi adaptado para Super Nintendo pela Tiertex e publicado pela THQ em 1997. Pensado como uma coletânea arcade leve com a dupla cômica de O Rei Leão, reúne cinco minijogos: Jungle Pinball, Burper, Hippo Hop, Bug Drop e Slingshooter. O cartucho de SNES enxugou falas e animações da edição de PC para caber no console 16 bits.",
+  "trivia_en": "Because the SNES version launched in late 1997—well into the PlayStation and N64 era—it became one of the final Disney-licensed releases on the Super Nintendo.",
+  "trivia_pt": "Como chegou ao SNES apenas no fim de 1997 — já na era PlayStation e Nintendo 64 —, tornou-se um dos últimos títulos licenciados da Disney lançados para o console.",
+  "x_to_y": [
+    {
+      "game": "The Lion King",
+      "reason_en": "The main 16-bit Disney platforming hit starring Simba, Timon, and Pumbaa.",
+      "reason_pt": "O clássico principal de plataforma 16 bits de O Rei Leão estrelado por Simba, Timão e Pumba.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby's Dream Course",
+      "reason_en": "Offers similarly playful, bite-sized arcade score-chasing fun on the SNES.",
+      "reason_pt": "Oferece diversão arcade igualmente leve e descontraída no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Timon & Pumbaa's Jungle Games",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

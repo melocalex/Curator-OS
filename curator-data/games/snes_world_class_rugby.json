@@ -1,0 +1,36 @@
+{
+  "dev": "Denton Designs",
+  "genre": "Sports",
+  "hook_en": "Pack the scrum and drive down the pitch in one of the SNES's earliest international rugby simulations.",
+  "hook_pt": "Entre no scrum e avance pelo campo em um dos primeiros simuladores internacionais de rugby do SNES.",
+  "id": "snes_world_class_rugby",
+  "player_en": "Rugby enthusiasts appreciate the authentic rules, scrums, and line-outs, though newcomers often find the overhead passing rhythm tricky.",
+  "player_pt": "Entusiastas de rugby valorizam as regras autênticas, scrums e laterais, embora novatos achem o ritmo dos passes em vista superior um tanto exigente.",
+  "pub": "Imagineer",
+  "reception_en": "Well regarded in PAL territories where rugby thrives, earning praise for faithfully adapting scrums, rucks, and kicking tactics to a 16-bit pad.",
+  "reception_pt": "Bem visto em países de tradição no rugby, elogiado por adaptar scrums, rucks e chutes táticos de forma fiel para o controle de 16 bits.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Developed by British studio Denton Designs and published by Imagineer in 1993, World Class Rugby brought full 15-a-side rugby union to the Super Nintendo. Featuring sixteen international squads competing in exhibitions, knockouts, and full world tournaments, it adapts line-outs, scrums, conversions, and grubber kicks with dedicated mini-controls. Its overhead scrolling pitch and crisp sprite animations gave European and Oceanian sports fans a rare dedicated rugby title on 16-bit consoles.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Denton Designs e publicado pela Imagineer em 1993, World Class Rugby levou o rugby union completo de 15 jogadores ao Super Nintendo. Com dezesseis seleções disputando amistosos, mata-matas e torneios mundiais, o jogo adapta laterais, scrums, conversões e chutes táticos com comandos dedicados. O campo com rolagem vista de cima e animações ágeis preencheu uma lacuna rara de rugby nos 16 bits.",
+  "trivia_en": "Because rugby union was largely niche in North America, World Class Rugby remained a PAL-focused release outside Japan's Super Famicom version.",
+  "trivia_pt": "Por causa do menor apelo do rugby nos EUA, World Class Rugby ficou focado em regiões PAL e no mercado japonês.",
+  "x_to_y": [
+    {
+      "game": "Jonah Lomu Rugby",
+      "reason_en": "A celebrated 32-bit evolution of console rugby simulation.",
+      "reason_pt": "Uma aclamada evolução dos simuladores de rugby nos consoles de 32 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Goal!",
+      "reason_en": "Shares crisp 16-bit international tournament energy on a green pitch.",
+      "reason_pt": "Compartilha o clima de torneio internacional 16 bits em gramados vibrantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "World Class Rugby",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

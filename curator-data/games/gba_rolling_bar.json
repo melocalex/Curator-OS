@@ -1,0 +1,36 @@
+{
+  "dev": "Eighting",
+  "genre": "Action / Puzzle",
+  "hook_en": "Thread a nonstop spinning helicopter bar through razor-tight mazes without grazing a single wall!",
+  "hook_pt": "Guie uma barra giratória sem parar por labirintos estreitos sem encostar em nenhuma parede!",
+  "id": "gba_rolling_bar",
+  "player_en": "Adored by precision-arcade fans for its deceptively simple one-stick control, agonizingly tense narrow corridors, and irresistible \"one more try\" time trials.",
+  "player_pt": "Adorado por fãs de precisão arcade pelo controle simples, corredores tensos e o viciante espírito de \"só mais uma tentativa\" nos recordes de tempo.",
+  "pub": "Nintendo",
+  "reception_en": "Widely praised in Japan and Europe as a brilliant launch-window GBA brainteaser, showcasing pure gameplay elegance over flashy graphics.",
+  "reception_pt": "Muito elogiado no Japão e na Europa como um quebra-cabeça brilhante da janela de lançamento do GBA, provando elegância de design acima de gráficos chamativos.",
+  "sources": "Catalog Metadata / Retro Reference",
+  "story_en": "\"Rolling bar\" is the literal translated catalog title for Kuru Kuru Kururin, developed by Eighting and published by Nintendo as a 2001 GBA launch title in Japan and Europe. Piloting the perpetually spinning Helirin stick-craft, Kururin must rescue his lost siblings across intricate mazes where timing your rotation angle is everything.",
+  "story_pt": "\"Rolling bar\" é a tradução literal de catálogo para Kuru Kuru Kururin, desenvolvido pela Eighting e publicado pela Nintendo no lançamento do GBA em 2001 no Japão e na Europa. Pilotando a nave giratória Helirin, Kururin precisa resgatar seus irmãos perdidos por labirintos intricados onde calcular o ângulo da rotação faz toda a diferença.",
+  "trivia_en": "Despite launching in Japan and Europe in 2001, Kuru Kuru Kururin never received an official North American cartridge release until Wii U Virtual Console years later.",
+  "trivia_pt": "Apesar de lançado no Japão e na Europa em 2001, Kuru Kuru Kururin nunca teve cartucho oficial na América do Norte, chegando lá apenas anos depois no Virtual Console do Wii U.",
+  "x_to_y": [
+    {
+      "game": "Kururin Paradise",
+      "reason_en": "The Japan-only GBA sequel adding speed-up mechanics, mini-games, and trickier mazes.",
+      "reason_pt": "A sequência exclusiva do Japão no GBA que adiciona impulsos de velocidade, minijogos e mapas mais difíceis.",
+      "type": "series"
+    },
+    {
+      "game": "Polarium Advance",
+      "reason_en": "Another sleek, minimalist GBA puzzle classic driven by clean spatial logic.",
+      "reason_pt": "Outro clássico minimalista de quebra-cabeça no GBA movido por pura lógica espacial.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Rolling bar",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

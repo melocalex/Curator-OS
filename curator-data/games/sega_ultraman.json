@@ -1,0 +1,36 @@
+{
+  "dev": "BEC",
+  "genre": "Action",
+  "hook_en": "Step into the giant boots of Ultraman and unleash the Spacium Beam against classic kaiju on the Mega Drive.",
+  "hook_pt": "Vista as botas gigantes de Ultraman e dispare o Raio Spacium contra kaijus clássicos no Mega Drive.",
+  "id": "sega_ultraman",
+  "player_en": "Players remember the authentic 1966 tokusatsu sound effects and the tense rule requiring a finishing beam to truly defeat each monster.",
+  "player_pt": "Jogadores lembram dos efeitos sonoros fiéis ao tokusatsu de 1966 e da regra tensa que exige um raio finalizador para derrotar cada monstro de vez.",
+  "pub": "Human",
+  "reception_en": "Received modest reviews as a niche licensed adaptation, appealing mainly to tokusatsu fans who appreciated its faithful kaiju roster despite stiff combat.",
+  "reception_pt": "Teve recepção discreta como adaptação licenciada de nicho, atraindo sobretudo fãs de tokusatsu pelo elenco fiel de monstros, apesar do combate travado.",
+  "sources": "Libretro DB · Wikipedia (Ultraman: Towards the Future (video game))",
+  "story_en": "Based on the beloved 1966 Japanese tokusatsu series, Ultraman brings giant-sized kaiju brawls to 16-bit consoles. Players battle iconic monsters like Baltan, Red King, and Zetton in one-on-one duels, chipping away their health before charging energy for the decisive Spacium Beam.",
+  "story_pt": "Baseado na clássica série tokusatsu japonesa de 1966, Ultraman leva lutas colossais contra kaijus para os 16 bits. Os jogadores enfrentam monstros icônicos como Baltan, Red King e Zetton em duelos um contra um, reduzindo a energia deles até carregar o decisivo Raio Spacium.",
+  "trivia_en": "While the North American SNES version was rebranded around the Australian-produced Ultraman: Towards the Future, the Japanese Mega Drive release stayed true to the classic 1966 TV series.",
+  "trivia_pt": "Enquanto a versão americana de SNES foi adaptada para a série australiana Ultraman: Towards the Future, o lançamento japonês de Mega Drive manteve a fidelidade à série clássica de 1966.",
+  "x_to_y": [
+    {
+      "game": "King of the Monsters",
+      "reason_en": "More 16-bit giant monster brawling with arcade energy.",
+      "reason_pt": "Mais pancadaria entre monstros gigantes nos 16 bits com pegada arcade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Godzilla: Kaijuu Daikessen",
+      "reason_en": "Tighter 16-bit kaiju fighting mechanics for monster fans.",
+      "reason_pt": "Lutas mais refinadas entre kaijus da era 16 bits para fãs de monstros gigantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Ultraman",
+  "platform": "sega",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

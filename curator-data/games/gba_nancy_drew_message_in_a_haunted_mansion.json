@@ -1,0 +1,36 @@
+{
+  "dev": "Handheld Games",
+  "genre": "Adventure",
+  "hook_en": "Step into teen detective Nancy Drew's shoes to crack eerie clues inside a Victorian San Francisco mansion.",
+  "hook_pt": "Assuma o papel da detetive Nancy Drew para desvendar pistas sinistras em uma mansão vitoriana de São Francisco.",
+  "id": "gba_nancy_drew_message_in_a_haunted_mansion",
+  "player_en": "Mystery enthusiasts appreciate having a portable, puzzle-driven detective story that captures the spirit of the beloved PC series.",
+  "player_pt": "Fãs de mistério valorizam ter uma aventura investigativa portátil repleta de enigmas que preserva o clima da querida série de PC.",
+  "pub": "Dreamcatcher",
+  "reception_en": "Critics noted that while the GBA hardware constrained the PC original's visuals and voice acting, its sleuthing puzzles translated cleanly.",
+  "reception_pt": "A crítica apontou que, embora o hardware do GBA tenha simplificado os gráficos e vozes do original de PC, os enigmas investigativos funcionaram bem.",
+  "sources": "Libretro DB · Wikipedia (Nancy Drew: Message in a Haunted Mansion)",
+  "story_en": "Adapted from Her Interactive's third PC adventure, Handheld Games brought Nancy Drew: Message in a Haunted Mansion to the Game Boy Advance in 2001. Players explore a creaky Victorian estate undergoing renovation, interrogating suspects, searching for hidden compartments, and solving logic puzzles behind mysterious accidents.",
+  "story_pt": "Adaptado da terceira aventura de PC da Her Interactive, o jogo foi levado ao Game Boy Advance pela Handheld Games em 2001. Nele, você explora um casarão vitoriano em reforma, interroga suspeitos, procura passagens secretas e resolve quebra-cabeças para explicar acidentes misteriosos.",
+  "trivia_en": "It was the very first Nancy Drew video game ever released on a handheld console, bringing point-and-click sleuthing to the GBA's D-pad.",
+  "trivia_pt": "Foi o primeiro jogo da Nancy Drew lançado para um console portátil, adaptando a investigação point-and-click de PC para o direcional do GBA.",
+  "x_to_y": [
+    {
+      "game": "Scooby-Doo! Mystery Mayhem",
+      "reason_en": "Offers lighthearted spooky exploration and clue-hunting on the GBA.",
+      "reason_pt": "Oferece exploração leve com clima assombrado e busca por pistas no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Broken Sword: The Shadow of the Templars",
+      "reason_en": "A classic mystery-adventure port on GBA packed with suspect interviews and puzzles.",
+      "reason_pt": "Um clássico do gênero point-and-click no GBA cheio de interrogatórios e enigmas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Nancy Drew - Message in a Haunted Mansion",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

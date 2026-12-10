@@ -1,0 +1,42 @@
+{
+  "dev": "Nintendo Software Technology (NST)",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Awaken from cryogenic sleep in a post-apocalyptic world and wield four elemental swords in Nintendo's GBC remake.",
+  "hook_pt": "Desperte de um sono criogênico em um mundo pós-apocalíptico e empunhe quatro espadas elementais neste remake da Nintendo para GBC.",
+  "id": "gb_crystalis",
+  "player_en": "Action-RPG fans admire the vibrant Game Boy Color graphics, though longtime NES devotees debate its altered soundtrack and story tweaks.",
+  "player_pt": "Fãs de RPG de ação admiram os gráficos vibrantes no Game Boy Color, embora devotos do NES debatam as mudanças na trilha sonora e na história.",
+  "pub": "Nintendo",
+  "reception_en": "Received solid reviews in 2000 for bringing SNK's cult classic action RPG to a new portable generation with polished color sprites and smooth exploration.",
+  "reception_pt": "Recebeu boas críticas em 2000 por apresentar o clássico cult de RPG de ação da SNK a uma nova geração portátil com sprites coloridos e exploração fluida.",
+  "sources": "Wikipedia (Crystalis)",
+  "story_en": "A decade after SNK released Crystalis on the NES, Nintendo Software Technology rebuilt the post-apocalyptic action RPG for the Game Boy Color in 2000. Awakening after nuclear devastation reshaped Earth into a realm of magic and monsters, a young hero masters four elemental swords—Wind, Fire, Water, and Thunder—to stop the tyrannical Draygonia Empire. NST updated the script, added an opening cutscene, and reworked boss weaknesses specifically for this portable edition.",
+  "story_pt": "Uma década após a SNK lançar Crystalis no NES, a Nintendo Software Technology reconstruiu o RPG de ação pós-apocalíptico para o Game Boy Color em 2000. Despertando após uma devastação nuclear que transformou a Terra em um mundo de magia e monstros, um jovem herói domina quatro espadas elementais — Vento, Fogo, Água e Trovão — para deter o tirânico Império Draygonia. A NST atualizou o roteiro, adicionou cena de abertura e ajustou fraquezas de chefes.",
+  "trivia_en": "Because Nintendo published this 2000 remake instead of SNK, the entire NES soundtrack was replaced with newly composed Game Boy Color tunes—a surprise to fans of the original chiptunes.",
+  "trivia_pt": "Como a Nintendo publicou este remake de 2000 em vez da SNK, toda a trilha sonora original de NES foi substituída por músicas inéditas compostas para o Game Boy Color.",
+  "x_to_y": [
+    {
+      "game": "Crystalis (NES)",
+      "reason_en": "SNK's 1990 8-bit original with its revered original soundtrack and brisker screen view.",
+      "reason_pt": "O original de 8 bits de 1990 da SNK, com sua reverenciada trilha sonora original e campo de visão mais amplo.",
+      "type": "series"
+    },
+    {
+      "game": "The Legend of Zelda: Oracle of Seasons",
+      "reason_en": "Peak Game Boy Color top-down sword-and-puzzle adventure sharing Crystalis's elemental spirit.",
+      "reason_pt": "Auge da aventura top-down com espadas e enigmas no Game Boy Color, compartilhando o espírito elemental.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Final Fantasy Adventure",
+      "reason_en": "Classic Game Boy action RPG delivering sweeping fantasy exploration and real-time weapon combat.",
+      "reason_pt": "Clássico RPG de ação do Game Boy com exploração fantástica envolvente e combate em tempo real.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Crystalis",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

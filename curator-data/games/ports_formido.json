@@ -1,0 +1,37 @@
+{
+  "dev": "MHGames (Mika Halttunen)",
+  "genre": "Homebrew / Port",
+  "hook_en": "Hold off relentless swarms of giant mutated insects in a tense open-source top-down survival shooter.",
+  "hook_pt": "Detenha enxames implacáveis de insetos mutantes gigantes em um tenso jogo de tiro de sobrevivência com visão superior.",
+  "id": "ports_formido",
+  "player_en": "Fans of Crimsonland-style arena shooters enjoy its frantic mine-laying tactics, atmospheric dark lighting, and satisfying shotgun blasts.",
+  "player_pt": "Fãs de jogos de arena estilo Crimsonland curtem suas táticas frenéticas com minas terrestres, iluminação sombria e disparos de escopeta certeiros.",
+  "pub": "MHGames (GPL)",
+  "reception_en": "A well-liked early-2000s Linux freeware shooter praised in open-source gaming directories for punchy arcade combat and clean SDL performance.",
+  "reception_pt": "Um jogo gratuito de Linux dos anos 2000 bem quisto em diretórios open-source pelo combate arcade direto e desempenho leve em SDL.",
+  "release_date": "2003",
+  "sources": "Wikipedia (Formido); MHGames GPL release archives",
+  "story_en": "Created by Finnish developer Mika Halttunen under MHGames and released under the GNU General Public License, Formido casts you as a lone survivor fighting waves of oversized alien bugs. Using rifles, shotguns, and landmines across dark top-down arenas, the SDL-powered game became a staple of Linux distributions and handheld port packs.",
+  "story_pt": "Criado pelo desenvolvedor finlandês Mika Halttunen sob o selo MHGames e lançado sob a licença GPL, Formido coloca você como um sobrevivente solitário contra ondas de insetos alienígenas gigantes. Com rifles, escopetas e minas terrestres em arenas escuras vistas de cima, o título em SDL virou figurinha carimbada no Linux e em pacotes de portes portáteis.",
+  "trivia_en": "Its title comes from the Latin word \"formido\"—meaning dread or terror, and also the Roman personification of fear alongside Phobos and Deimos.",
+  "trivia_pt": "Seu título vem do latim \"formido\", que significa terror ou pavor — além de nomear a personificação do medo na mitologia romana.",
+  "x_to_y": [
+    {
+      "game": "SDL Zombies",
+      "reason_en": "Another open-source top-down survival port built around frantic kiting and crowd control.",
+      "reason_pt": "Outro porte de sobrevivência em código aberto com visão superior focado em movimentação ágil e controle de hordas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Altitude",
+      "reason_en": "Fast indie 2D arena combat ported across Linux systems with snappy reflex gameplay.",
+      "reason_pt": "Combate indie 2D veloz em arena portado para Linux com jogabilidade de reflexos rápidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Formido",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

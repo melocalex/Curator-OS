@@ -1,0 +1,42 @@
+{
+  "dev": "Gremlin Graphics",
+  "genre": "Racing",
+  "hook_en": "Burn nitro across global highways to an unforgettable synth soundtrack in the 16-bit racing legend that conquered Brazil.",
+  "hook_pt": "Queime o nitro pelas rodovias do mundo ao som de uma trilha inesquecível na lenda das corridas 16 bits que conquistou o Brasil.",
+  "id": "snes_top_gear",
+  "player_en": "An absolute cultural institution in Brazil and across Latin America, celebrated for split-screen rivalries, pit-stop fuel tension, and Barry Leitch's legendary music.",
+  "player_pt": "Um fenômeno cultural absoluto no Brasil e na América Latina, celebrado pelas disputas em tela dividida, paradas estratégicas para combustível e a trilha lendária de Barry Leitch.",
+  "pub": "Kemco",
+  "reception_en": "Praised at release for blistering pseudo-3D speed, split-screen two-player racing even in single-player mode, and one of the SNES's most iconic early soundtracks.",
+  "reception_pt": "Elogiado no lançamento pela sensação de velocidade, tela dividida constante e uma das trilhas sonoras mais marcantes do início do SNES.",
+  "sources": "Libretro DB · Wikipedia (Top Gear (video game))",
+  "story_en": "Developed by British studio Gremlin Graphics and published by Kemco in 1992, Top Gear launched one of the SNES's most beloved racing trilogies. Players pick from four distinct cars—balancing top speed, acceleration, and fuel efficiency—and race through multi-country circuits from Las Vegas to Tokyo while managing pit stops and limited nitro boosts. Nowhere did the game shine brighter than in Brazil, where its split-screen duels and soaring soundtrack inspired the modern Brazilian hit Horizon Chase decades later.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Gremlin Graphics e publicado pela Kemco em 1992, Top Gear deu início a uma das trilogias de corrida mais amadas do SNES. Escolhendo entre quatro carros com equilíbrio distinto entre velocidade, arranque e consumo de combustível, o jogador cruza países de Las Vegas a Tóquio administrando pit stops e nitros limitados. No Brasil, o título virou paixão nacional nas locadoras, inspirando décadas depois o aclamado tributo brasileiro Horizon Chase.",
+  "trivia_en": "Scottish composer Barry Leitch created Top Gear's unforgettable soundtrack—including the iconic Las Vegas theme—which still enjoys massive live concert tributes in Brazil.",
+  "trivia_pt": "O compositor escocês Barry Leitch assinou a trilha inesquecível de Top Gear — incluindo o tema clássico de Las Vegas —, ainda hoje celebrada em concertos e homenagens no Brasil.",
+  "x_to_y": [
+    {
+      "game": "Top Gear 2",
+      "reason_en": "Adds cash prizes, car upgrades, and weather hazards to the 16-bit world tour.",
+      "reason_pt": "Adiciona prêmios em dinheiro, melhorias no carro e mudanças climáticas à volta ao mundo.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gear 3000",
+      "reason_en": "Launches the Gremlin trilogy into outer space with futuristic tracks and four-player action.",
+      "reason_pt": "Leva a trilogia da Gremlin para o espaço com pistas futuristas e modo para até quatro jogadores.",
+      "type": "series"
+    },
+    {
+      "game": "Lotus Turbo Challenge",
+      "reason_en": "Gremlin's Amiga/Genesis racing pedigree that directly paved the way for Top Gear's design.",
+      "reason_pt": "A linhagem anterior da Gremlin no Amiga e Mega Drive que abriu caminho direto para Top Gear.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Top Gear",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

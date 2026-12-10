@@ -1,0 +1,42 @@
+{
+  "dev": "Doki Denki Studios",
+  "genre": "Strategy / Puzzle",
+  "hook_en": "Slide every colored block at once to fuse matching shapes in this Scottish puzzle sleeper hit.",
+  "hook_pt": "Deslize todos os blocos coloridos de uma vez só para fundir formas neste brilhante quebra-cabeça portátil.",
+  "id": "gba_denki_blocks",
+  "player_en": "Puzzle purists rank Denki Blocks! among the smartest, most addictive hidden gems in the Game Boy Advance catalog.",
+  "player_pt": "Puristas de quebra-cabeça colocam Denki Blocks! entre as joias escondidas mais inteligentes e viciantes do Game Boy Advance.",
+  "pub": "Rage Software",
+  "reception_en": "Critically acclaimed for its deceptively deep spatial mechanics, cheerful style, and high replayability across solo and versus modes.",
+  "reception_pt": "Aclamado pela crítica pelas mecânicas espaciais enganosamente profundas, visual simpático e alta rejogabilidade nos modos solo e versus.",
+  "sources": "Libretro DB · Wikipedia (Denki Blocks!)",
+  "story_en": "Created by Scottish developer Denki—originally debuting on Sky Gamestar and Game Boy Color in 2001 before arriving on GBA via Rage Software in 2002—Denki Blocks! tasks players with sliding colored gum blocks across a grid simultaneously. Whenever same-colored pieces touch, they lock into a single shape, turning simple boards into clever spatial conundrums.",
+  "story_pt": "Criado pelo estúdio escocês Denki — com estreia original no Sky Gamestar e Game Boy Color em 2001 antes de chegar ao GBA pela Rage Software em 2002 — Denki Blocks! faz o jogador deslizar blocos coloridos simultaneamente pelo tabuleiro. Peças da mesma cor se fundem ao se tocar, transformando fases simples em enigmas espaciais engenhosos.",
+  "trivia_en": "Denki was founded by former DMA Design developers—the same Scottish studio behind Lemmings and the original Grand Theft Auto.",
+  "trivia_pt": "A Denki foi fundada por ex-desenvolvedores da DMA Design, o mesmo estúdio escocês por trás de Lemmings e do primeiro Grand Theft Auto.",
+  "x_to_y": [
+    {
+      "game": "ChuChu Rocket!",
+      "reason_en": "Shares the same razor-sharp grid logic and chaotic handheld multiplayer spirit.",
+      "reason_pt": "Compartilha a mesma lógica afiada em grade e o espírito viciante de multijogador portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kuru Kuru Kururin",
+      "reason_en": "Clever, uniquely Japanese GBA spatial puzzle design built around precision movement.",
+      "reason_pt": "Quebra-cabeça espacial criativo do GBA focado em precisão de movimento e raciocínio rápido.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Puyo Pop",
+      "reason_en": "Vibrant color-matching puzzle action with strong competitive multiplayer appeal.",
+      "reason_pt": "Ação vibrante de combinar cores com forte apelo competitivo entre amigos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Denki Blocks!",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Fighting",
+  "hook_en": "The European edition of Konami's sharp, high-flying 16-bit Turtle brawler packs slick combos and classic one-on-one duels.",
+  "hook_pt": "A edição europeia do afiado jogo de luta 16 bits das Tartarugas Ninja traz combos velozes e duelos um contra um cheios de estilo.",
+  "id": "snes_teenage_mutant_hero_turtles_tournament_fig",
+  "player_en": "Fighting game fans praise the SNES version as by far the strongest of Konami's three 16-bit Tournament Fighters releases, citing tight controls and vibrant sprites.",
+  "player_pt": "Fãs de jogos de luta elogiam a edição de SNES como a melhor das três versões lançadas pela Konami, destacando controles precisos e sprites vibrantes.",
+  "pub": "Konami",
+  "reception_en": "Widely praised at launch for slick animation, responsive special moves, and holding its own during the Street Fighter II fighting boom on the Super Nintendo.",
+  "reception_pt": "Muito elogiado no lançamento pelas animações fluidas, golpes especiais responsivos e por competir com personalidade durante o auge de Street Fighter II no Super Nintendo.",
+  "sources": "Libretro DB · Wikipedia (Teenage Mutant Ninja Turtles: Tournament Fighters) · Wikipedia PT",
+  "story_en": "Published in Europe under the Teenage Mutant Hero Turtles branding in line with regional censorship rules on the word \"ninja,\" this 1993 SNES fighter was built by Konami specifically for Nintendo's 16-bit console. Unlike the completely different versions released for NES and Sega Genesis, the SNES edition delivers an arcade-caliber 10-fighter roster featuring the Turtles, Shredder, and comic-inspired newcomers like Aska and Chrome Dome. Players battle across interactive stages with special gauges and super attacks.",
+  "story_pt": "Lançado na Europa sob a marca Teenage Mutant Hero Turtles devido às restrições regionais à palavra \"ninja\", este jogo de luta de 1993 foi criado pela Konami sob medida para o SNES. Diferente das versões totalmente distintas feitas para NES e Mega Drive, a edição de Super Nintendo traz um elenco de 10 lutadores em padrão arcade, reunindo as Tartarugas, o Destruidor e nomes como Aska e Chrome Dome. Os confrontos acontecem em arenas detalhadas com barras de energia e golpes especiais devastadores.",
+  "trivia_en": "European TV and toy regulations led Konami to swap \"Ninja\" for \"Hero\" in PAL territories, while keeping the SNES roster and mechanics identical to the North American release.",
+  "trivia_pt": "Regulamentações europeias sobre mídia infantil levaram a Konami a trocar \"Ninja\" por \"Hero\" nos territórios PAL, mantendo o elenco e a mecânica idênticos à versão americana.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+      "reason_en": "The North American counterpart featuring the exact same Konami SNES engine and roster.",
+      "reason_pt": "A versão norte-americana com exatamente o mesmo motor e elenco desenvolvidos pela Konami para SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Hero Turtles IV: Turtles in Time",
+      "reason_en": "Konami's iconic 1992 SNES beat 'em up starring the same heroes in a time-traveling brawl.",
+      "reason_pt": "O icônico beat 'em up da Konami de 1992 no SNES com os mesmos heróis viajando no tempo.",
+      "type": "series"
+    },
+    {
+      "game": "Street Fighter II Turbo",
+      "reason_en": "The gold standard of 16-bit one-on-one fighting that inspired the SNES tournament craze.",
+      "reason_pt": "O padrão-ouro da luta um contra um nos 16 bits que impulsionou o gênero no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Teenage Mutant Hero Turtles - Tournament Fighters",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "The Software Toolworks",
+  "genre": "Educational",
+  "hook_en": "Explore colorful islands with Mario, Peach, and Yoshi to match letters, vowels, and simple words in this preschool game.",
+  "hook_pt": "Explore ilhas coloridas com Mario, Peach e Yoshi para combinar letras, vogais e palavras simples neste jogo infantil.",
+  "id": "snes_mario_s_early_years_fun_with_letters",
+  "player_en": "Viewed today as an ultra-gentle relic for toddlers, fondly remembered by kids who first learned ABCs with Mario's voice samples.",
+  "player_pt": "Lembrado hoje como uma curiosidade tranquila voltada a crianças pequenas que deram os primeiros passos no alfabeto com a turma do Mario.",
+  "pub": "The Software Toolworks",
+  "reception_en": "Designed strictly for ages 3 to 6, contemporary press noted its bright storybook colors and gentle voice prompts while acknowledging zero challenge for older gamers.",
+  "reception_pt": "Voltado estritamente para crianças de 3 a 6 anos, recebeu comentários sobre o visual colorido e narração amigável, sem apelo para jogadores mais velhos.",
+  "sources": "Libretro DB · Wikipedia (Mario's Early Years!)",
+  "story_en": "Part of The Software Toolworks' 1994 educational trio on SNES, Fun with Letters invites very young children to hop across themed worlds—Alphabet, Vowel, Sentence, and First Words—by clicking objects that start with target letters. Friendly narration guides kids without timers, game overs, or enemies. Both standard controllers and the SNES Mouse are supported for easy pointing and clicking.",
+  "story_pt": "Parte do trio educativo de 1994 da The Software Toolworks no SNES, Fun with Letters convida crianças pequenas a explorar mundos temáticos — Alfabeto, Vogais, Frases e Primeiras Palavras — clicando em objetos correspondentes às letras. Uma narração amigável orienta os acertos sem cronômetros, inimigos ou derrota. Suporta tanto o controle padrão quanto o Mouse do SNES.",
+  "trivia_en": "Fun with Letters and its two Early Years siblings feature full spoken voice clips on an SNES cartridge—a rare technical feat for 1994, even if compressed.",
+  "trivia_pt": "Fun with Letters e seus dois irmãos da linha Early Years trazem vozes digitalizadas completas em um cartucho de SNES — um recurso técnico incomum em 1994.",
+  "x_to_y": [
+    {
+      "game": "Mario's Early Years - Fun with Numbers",
+      "reason_en": "Companion SNES title focused on counting, shapes, and basic sums for toddlers.",
+      "reason_pt": "Título irmão no SNES focado em contagem, formas geométricas e somas iniciais.",
+      "type": "series"
+    },
+    {
+      "game": "Mario's Early Years - Preschool Fun",
+      "reason_en": "Rounds out the Early Years trilogy with listening, matching, and color activities.",
+      "reason_pt": "Completa a trilogia Early Years com atividades de cores, sons e associações.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Is Missing!",
+      "reason_en": "The Software Toolworks' older-kid edutainment adventure starring Luigi.",
+      "reason_pt": "A aventura educativa da mesma produtora voltada a crianças maiores com Luigi.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Mario's Early Years - Fun with Letters",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

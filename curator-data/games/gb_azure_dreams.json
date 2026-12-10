@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Nagoya",
+  "genre": "RPG",
+  "hook_en": "Climb randomized tower floors, tame monsters, and brave roguelike danger in Konami's pocket classic.",
+  "hook_pt": "Escale andares aleatórios da torre, dome monstros e enfrente o perigo roguelike neste clássico portátil da Konami.",
+  "id": "gb_azure_dreams",
+  "player_en": "Revered by handheld RPG fans as a surprisingly deep, addictive Mystery Dungeon-style roguelike with monster fusion.",
+  "player_pt": "Venerado por fãs de RPG portátil como um roguelike surpreendentemente profundo e viciante com fusão de monstros.",
+  "pub": "Konami",
+  "reception_en": "Acclaimed as a standout portable RPG that smartly trimmed the PlayStation version's dating sim elements to double down on dungeon crawling.",
+  "reception_pt": "Aclamado como um dos melhores RPGs portáteis da época ao enxugar os elementos sociais do PS1 para focar de vez na exploração de masmorras.",
+  "release_date": "1999",
+  "sources": "Wikipedia (Azure Dreams) · Konami Catalog",
+  "story_en": "Developed by Konami Computer Entertainment Nagoya (1999 in Japan, 2000 overseas), the Game Boy Color version of Azure Dreams reimagines Konami's PlayStation roguelike for portable play. As young hunter Koh, you climb the procedurally generated Monster Tower alongside your familiar Kewne, hatching eggs, fusing monsters, and risking everything inside turn-based floors.",
+  "story_pt": "Desenvolvido pela Konami Computer Entertainment Nagoya (1999 no Japão e 2000 no Ocidente), o Azure Dreams de Game Boy Color adapta o roguelike do PlayStation para o portátil. Na pele do jovem caçador Koh, você escala a Torre dos Monstros gerada aleatoriamente ao lado do familiar Kewne, chocando ovos e fundindo criaturas em andares por turnos.",
+  "trivia_en": "After clearing the main 40-floor tower, the handheld edition unlocks an epic 100-floor basement dungeon not found in the PlayStation original.",
+  "trivia_pt": "Após vencer os 40 andares principais da torre, a edição portátil desbloqueia uma masmorra subterrânea de 100 andares que não existe no PlayStation original.",
+  "x_to_y": [
+    {
+      "game": "Azure Dreams (PS1)",
+      "reason_en": "The 32-bit original featuring town-building and romance subplots.",
+      "reason_pt": "O original de 32 bits com construção de cidade e subtramas de romance.",
+      "type": "series"
+    },
+    {
+      "game": "Shiren the Wanderer GB (GB)",
+      "reason_en": "Another pure, deeply replayable Mystery Dungeon roguelike on Game Boy.",
+      "reason_pt": "Outro roguelike clássico e profundo no estilo Mystery Dungeon para o Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1999",
+  "title": "Azure Dreams",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unlicensed / Unknown",
+  "genre": "Action",
+  "hook_en": "A sparsely documented Game Boy-era catalog entry tied to prehistoric handheld adventures in retro archives.",
+  "hook_pt": "Um registro pouco documentado da era Game Boy ligado a aventuras pré-históricas em acervos retrô.",
+  "id": "gb_dinosaur",
+  "player_en": "Draws curiosity from archival collectors sorting between legitimate Disney tie-ins and obscure late-era regional carts.",
+  "player_pt": "Desperta curiosidade em colecionadores que diferenciam licenciados oficiais da Disney de cartuchos regionais obscuros da época.",
+  "pub": "Unlicensed / Unknown",
+  "reception_en": "Lacks verified critical records under this standalone lowercase listing, appearing primarily in retro catalog databases.",
+  "reception_pt": "Não possui registros críticos verificados sob este título isolado, figurando principalmente em bancos de dados de catalogação retrô.",
+  "sources": "Curated Retro Knowledge",
+  "story_en": "Cataloged simply as dinosaur in retro Game Boy listings, this sparse entry lacks verified publisher or release metadata in standard databases. While Disney's 2000 film Dinosaur received an official Game Boy Color adaptation from Digital Eclipse and Ubisoft, bare lowercase catalog entries often point to either unlabeled dumps or obscure regional cartridges. Preservationists retain the listing so researchers can verify its exact provenance.",
+  "story_pt": "Catalogado apenas como dinosaur em listas de Game Boy retrô, este registro esparso carece de metadados verificados de publicadora ou lançamento nos bancos padrão. Embora o filme Dinossauro da Disney (2000) tenha ganhado uma adaptação oficial no GBC pela Digital Eclipse e Ubisoft, entradas sem identificação costumam indicar dumps sem rótulo ou cartuchos regionais obscuros. Preservacionistas mantêm o registro para futura verificação.",
+  "trivia_en": "Official late-era Game Boy Color tie-ins like Disney's Dinosaur pushed clever multi-character puzzle switching, whereas unverified carts with similar names often came from small regional makers.",
+  "trivia_pt": "Jogos licenciados do fim do GBC, como Disney's Dinosaur, apostavam em alternância de personagens para resolver enigmas, enquanto cartuchos não verificados de nomes parecidos vinham de produtoras regionais.",
+  "x_to_y": [
+    {
+      "game": "Disney's Dinosaur (GBC)",
+      "reason_en": "Digital Eclipse's official 2000 GBC action-puzzler starring Aladar and his prehistoric companions.",
+      "reason_pt": "O jogo oficial de ação e quebra-cabeça da Digital Eclipse no GBC estrelado por Aladar e seus companheiros.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jurassic Park (GB)",
+      "reason_en": "Ocean's atmospheric 1993 top-down dinosaur survival adventure on the original Game Boy.",
+      "reason_pt": "A atmosférica aventura top-down de sobrevivência com dinossauros da Ocean no Game Boy original.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "dinosaur",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

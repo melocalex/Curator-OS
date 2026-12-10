@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure, machine-translated GBA catalog listing hinting at off-world sci-fi action or exploration.",
+  "hook_pt": "Um registro obscuro de catálogo do GBA com tradução automática que sugere ação ou exploração em mundo alienígena.",
+  "id": "gba_alien_land_outside_land",
+  "player_en": "Catalog researchers encounter cryptic titles like this when multi-language ROM packs render sci-fi subtitles word for word.",
+  "player_pt": "Pesquisadores de catálogo encontram títulos enigmáticos assim quando pacotes multilíngues traduzem subtítulos de ficção científica ao pé da letra.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reviews or historical release metrics exist under this untranslated-turned-literal listing.",
+  "reception_pt": "Não existem análises críticas ou dados históricos verificados sob este registro de tradução literal.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "Cataloged under the unusual phrasing \"Alien land outside land\" with no developer, publisher, or release year records, this Game Boy Advance entry represents an unstandardized translated title. Literal phrases combining \"alien\" and \"outside land\" often arise from automated translations of Japanese or Chinese side-story (\"gaiden\") subtitles. Without verified cartridge data, its exact underlying game remains undocumented.",
+  "story_pt": "Catalogado sob a expressão incomum \"Alien land outside land\", sem registros de desenvolvedora, publicadora ou ano, este item do Game Boy Advance representa um título traduzido não padronizado. Expressões literais com \"outside land\" costumam surgir em traduções automáticas de subtítulos asiáticos que significam \"história paralela\" (gaiden). Sem dados confirmados do cartucho, o jogo original correspondente permanece sem identificação certa.",
+  "trivia_en": "In automated Chinese-to-English ROM lists, the Japanese term \"Gaiden\" (side story) is frequently mistranslated literally as \"outside biography\" or \"outside land.\"",
+  "trivia_pt": "Em listas antigas traduzidas do chinês para o inglês, o termo \"Gaiden\" (história paralela) frequentemente vira \"outside land\" ou \"outside story\" ao pé da letra.",
+  "x_to_y": [
+    {
+      "game": "Alien Hominid (GBA)",
+      "reason_en": "Wild sci-fi run-and-gun action if you want chaotic extraterrestrial GBA gameplay.",
+      "reason_pt": "Ação frenética run-and-gun no GBA para quem procura tiroteios alienígenas caóticos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Metroid: Zero Mission (GBA)",
+      "reason_en": "The pinnacle of atmospheric alien-world exploration on the Game Boy Advance.",
+      "reason_pt": "O auge da exploração atmosférica em mundos alienígenas no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Alien land outside land",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

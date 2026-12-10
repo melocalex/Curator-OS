@@ -1,0 +1,36 @@
+{
+  "dev": "Atelier Double",
+  "genre": "Fighting",
+  "hook_en": "Unleash panda slams, cursed transformations, and over-the-top special moves in Ranma 1/2's sharpest 16-bit fighter.",
+  "hook_pt": "Desfira golpes de panda, transformações amaldiçoadas e ataques especiais exagerados no melhor jogo de luta 16-bit de Ranma 1/2.",
+  "id": "snes_ranma_1_2_hard_battle",
+  "player_en": "Widely considered the standout SNES Ranma fighter, beloved for its lively sprites, English voice/text charm, and playable Genma panda.",
+  "player_pt": "Considerado pelos fãs o melhor Ranma de luta no SNES, celebrado pelos sprites expressivos, pelo bom humor e por permitir jogar com Genma em forma de panda.",
+  "pub": "Ocean",
+  "reception_en": "Reviews praised its colorful animation, accessible command inputs, and expanded roster, making it a cult favorite among anime fighting games.",
+  "reception_pt": "Análises elogiaram a animação colorida, os comandos acessíveis e o elenco ampliado, transformando-o em favorito cult entre os jogos de luta baseados em anime.",
+  "sources": "Libretro DB",
+  "story_en": "Originally released in Japan in late 1992 as Ranma 1/2: Bakuretsu Rantōhen and localized internationally as Ranma 1/2: Hard Battle, this sequel dramatically overhauled its predecessor. Featuring 12 playable characters—including both forms of Ranma, Ryoga, Pantyhose Taro, and Principal Kuno—it refined the combat pace and faithfully kept the anime cast intact worldwide.",
+  "story_pt": "Lançado no Japão no fim de 1992 como Ranma 1/2: Bakuretsu Rantōhen e adaptado no Ocidente como Ranma 1/2: Hard Battle, esta sequência reformulou profundamente o título anterior. Com 12 lutadores jogáveis — incluindo as duas formas de Ranma, Ryoga, Pantyhose Taro e o Diretor Kuno — trouxe combates mais ágeis e manteve o elenco original intacto no mundo todo.",
+  "trivia_en": "Unlike the first game's Street Combat makeover, Hard Battle kept its authentic characters for Western fans, though some music tracks and voices were altered in localization.",
+  "trivia_pt": "Ao contrário da transformação bizarra do primeiro jogo em Street Combat, Hard Battle manteve os personagens autênticos no Ocidente, alterando apenas algumas faixas musicais e vozes na localização.",
+  "x_to_y": [
+    {
+      "game": "Ranma 1-2",
+      "reason_en": "The 1992 Super Famicom original that kicked off the 16-bit Ranma fighting lineup.",
+      "reason_pt": "O título original de 1992 no Super Famicom que deu início à linha de luta de Ranma em 16-bit.",
+      "type": "series"
+    },
+    {
+      "game": "Yu Yu Hakusho Tokubetsuhen",
+      "reason_en": "Another beloved 16-bit anime fighter packed with fan-favorite characters and personality.",
+      "reason_pt": "Outro querido jogo de luta 16-bit baseado em anime, repleto de carisma e fidelidade à obra.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Ranma 1-2 - Hard Battle",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

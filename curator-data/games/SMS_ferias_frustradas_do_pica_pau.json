@@ -1,0 +1,36 @@
+{
+  "dev": "Tec Toy",
+  "genre": "Action",
+  "hook_en": "Join Woody Woodpecker on a chaotic Brazilian-made quest to rescue his friends from Buzz Buzzard across cartoons and traps!",
+  "hook_pt": "Embarque com o Pica-Pau nessa aventura criada no Brasil pela Tec Toy para resgatar seus amigos das garras do Zeca Urubu!",
+  "id": "SMS_ferias_frustradas_do_pica_pau",
+  "player_en": "A crown jewel for Brazilian retro gamers, celebrated for its Portuguese dialogue, faithful cartoon slapstick, and pure local nostalgia.",
+  "player_pt": "Uma joia absoluta para os jogadores brasileiros, celebrada pelos textos em português, humor fiel ao desenho e enorme valor afetivo.",
+  "pub": "Tec Toy",
+  "reception_en": "Fondly remembered in Brazil as a landmark original production by Tec Toy, proving local studios could craft vibrant Master System adventures.",
+  "reception_pt": "Lembrado com muito carinho no Brasil como um marco da produção nacional da Tec Toy, provando a força criativa local no Master System.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published exclusively in Brazil by Tec Toy in 1996, Férias Frustradas do Pica-Pau sends Walter Lantz's iconic woodpecker on a ruined vacation. When Buzz Buzzard (Zeca Urubu) kidnaps Winnie, Splinter, and Knothead, Woody battles through snowy peaks, haunted mansions, and beaches using pecks, bombs, and classic cartoon tricks.",
+  "story_pt": "Desenvolvido e publicado exclusivamente no Brasil pela Tec Toy em 1996, Férias Frustradas do Pica-Pau coloca o famoso personagem em uma viagem cheia de encrencas. Quando Zeca Urubu sequestra seus amigos, Pica-Pau encara montanhas geladas, mansões e praias usando bicadas, bombas e truques dignos do desenho.",
+  "trivia_en": "Tec Toy built the game from the ground up in Brazil—complete with digitized Portuguese voice clips and Woody's unmistakable cackle!",
+  "trivia_pt": "A Tec Toy desenvolveu o jogo do zero no Brasil, incluindo textos totalmente em português e a inconfundível risada do Pica-Pau!",
+  "x_to_y": [
+    {
+      "game": "Mônica no Castelo do Dragão (SMS)",
+      "reason_en": "Another beloved Tec Toy Brazilian localization-turned-classic starring iconic local comics.",
+      "reason_pt": "Outro clássico brasileiro eternizado pela Tec Toy, trazendo a Turma da Mônica ao Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sítio do Picapau Amarelo (SMS)",
+      "reason_en": "An original Tec Toy Master System adventure adapting Monteiro Lobato's beloved stories.",
+      "reason_pt": "Outra aventura original da Tec Toy para Master System adaptando um ícone da cultura brasileira.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Ferias Frustradas do Pica Pau",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

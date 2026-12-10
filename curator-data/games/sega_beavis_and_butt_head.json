@@ -1,0 +1,36 @@
+{
+  "dev": "Viacom New Media",
+  "genre": "Platform",
+  "hook_en": "Scour Highland for torn GWAR concert tickets in a chaotic 90s MTV adventure packed with gross-out gags.",
+  "hook_pt": "Procure pedaços rasgados do ingresso do GWAR por Highland nesta aventura escrachada da MTV dos anos 90.",
+  "id": "sega_beavis_and_butt_head",
+  "player_en": "Retro players largely crown the Genesis edition the best of the 1994 versions thanks to its hilarious co-op point-and-click puzzle design and faithful show humor.",
+  "player_pt": "Jogadores retrô costumam eleger a versão de Mega Drive como a melhor de 1994 graças aos enigmas cooperativos criativos e ao humor fiel ao desenho.",
+  "pub": "Viacom New Media",
+  "reception_en": "While SNES critics groaned at its generic platformer version, reviewers praised the Genesis edition for blending quirky adventure puzzles with Mike Judge's slacker comedy.",
+  "reception_pt": "Enquanto a versão de SNES sofreu críticas por ser uma plataforma genérica, a edição de Mega Drive foi elogiada por unir enigmas de aventura ao humor debochado de Mike Judge.",
+  "sources": "Libretro DB · Wikipedia (Beavis and Butt-Head (video game))",
+  "story_en": "Released by Viacom New Media in 1994, MTV's Beavis and Butt-Head actually spawned three completely different games across the Genesis, Super NES, and Game Gear. Developed by Radical Entertainment for Sega's 16-bit system, the Genesis title ditches standard side-scrolling for an inventive action-adventure quest where the couch-potato duo hunt down shredded tickets to a GWAR concert. Players switch between or team up as both teens, combining wacky inventory items and dodging angry locals like Mr. Anderson and Todd.",
+  "story_pt": "Publicado pela Viacom New Media em 1994, MTV's Beavis and Butt-Head teve três jogos totalmente distintos entre Mega Drive, Super NES e Game Gear. Criado pela Radical Entertainment no console da Sega, o jogo abandona a plataforma comum para apostar em uma aventura com quebra-cabeças e exploração em busca dos pedaços de um ingresso para o show do GWAR. Em dupla ou alternando personagens, é preciso combinar itens absurdos e fugir de figuras clássicas como o Sr. Anderson e o valentão Todd.",
+  "trivia_en": "The Mega Drive version includes digitized voice samples straight from series creator Mike Judge and an actual playable sequence of the heavy-metal band GWAR.",
+  "trivia_pt": "A versão de Mega Drive traz falas digitalizadas do próprio criador da série, Mike Judge, além de uma participação interativa da banda GWAR.",
+  "x_to_y": [
+    {
+      "game": "Ren & Stimpy: Stimpy's Invention",
+      "reason_en": "Captures the same wacky 1990s cartoon humor and clever two-player cooperative puzzle platforming on Genesis.",
+      "reason_pt": "Captura o mesmo humor maluco dos desenhos dos anos 90 com ótimo cooperativo de plataforma no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ToeJam & Earl",
+      "reason_en": "Shares offbeat 90s slacker attitude, exploratory item-hunting, and iconic two-player Genesis couch co-op.",
+      "reason_pt": "Compartilha a irreverência dos anos 90, busca por itens malucos e espírito cooperativo no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Beavis and Butt-Head",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

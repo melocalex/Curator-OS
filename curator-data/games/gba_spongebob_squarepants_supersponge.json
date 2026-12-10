@@ -1,0 +1,37 @@
+{
+  "dev": "Climax Group",
+  "genre": "Platform",
+  "hook_en": "Gather absurd birthday gifts for Patrick Star across colorful Bikini Bottom levels in SpongeBob's GBA debut.",
+  "hook_pt": "Reúna presentes malucos para o aniversário do Patrick por fases coloridas da Fenda do Biquíni na estreia do herói no GBA.",
+  "id": "gba_spongebob_squarepants_supersponge",
+  "player_en": "Nostalgic players fondly recall its bright cartoon visuals and jellyfish-catching, though many note tricky jumps and password saves.",
+  "player_pt": "Jogadores nostálgicos lembram com carinho do visual vibrante e da caça às águas-vivas, apesar de alguns saltos exigentes e do sistema de senhas.",
+  "pub": "THQ",
+  "reception_en": "Received mixed-to-positive reviews upon release, praised for faithfully capturing the show's humor and look on early GBA hardware.",
+  "reception_pt": "Teve recepção mista para positiva no lançamento, elogiado por capturar bem o humor e o estilo visual da série logo no início do GBA.",
+  "release_date": "2001-11-05",
+  "sources": "Libretro DB · SpongeBob SquarePants: SuperSponge (GBA)",
+  "story_en": "Developed by Climax Group and published by THQ in 2001, SpongeBob SquarePants: SuperSponge brought the Bikini Bottom fry cook to the Game Boy Advance alongside its PlayStation counterpart. Trying to get Mermaid Man and Barnacle Boy's autographs for Patrick's birthday, SpongeBob runs errands across five themed chapters of side-scrolling platforming. Players bounce on jellyfish, wield a bubble wand and spatula, and collect golden spatulas to progress.",
+  "story_pt": "Desenvolvido pelo Climax Group e publicado pela THQ em 2001, SpongeBob SquarePants: SuperSponge marcou a estreia do cozinheiro da Fenda do Biquíni no Game Boy Advance, acompanhando a edição de PlayStation. Tentando conseguir os autógrafos do Homem-Sereia e do Mexilhãozinho para o aniversário do Patrick, Bob Esponja atravessa cinco capítulos de plataforma lateral. Pelo caminho, ele usa espátula, bolhas de sabão e salta sobre águas-vivas para cumprir tarefas e avançar.",
+  "trivia_en": "As an early 2001 GBA release, SuperSponge used a password system rather than battery-backed SRAM saves to track chapter progress.",
+  "trivia_pt": "Por ser um lançamento inicial de 2001 no GBA, SuperSponge utilizava senhas em vez de bateria interna para salvar o progresso entre os capítulos.",
+  "x_to_y": [
+    {
+      "game": "SpongeBob SquarePants: Revenge of the Flying Dutchman",
+      "reason_en": "The direct GBA follow-up expanding Bikini Bottom exploration with costume powers.",
+      "reason_pt": "A sequência direta no GBA que expandiu a exploração com poderes de fantasias.",
+      "type": "series"
+    },
+    {
+      "game": "The SpongeBob SquarePants Movie",
+      "reason_en": "A later WayForward-developed SpongeBob platformer with sharper physics.",
+      "reason_pt": "Jogo posterior do Bob Esponja feito pela WayForward com física ainda mais refinada.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "SpongeBob SquarePants - SuperSponge",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

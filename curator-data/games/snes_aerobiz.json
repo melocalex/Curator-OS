@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Simulation",
+  "hook_en": "Take the CEO seat of a fledgling airline, buy jets, negotiate airport slots, and outmaneuver global rivals in Koei's deep strategy sim.",
+  "hook_pt": "Assuma a presidência de uma companhia aérea, compre jatos, negocie rotas e supere rivais globais neste simulador estratégico da Koei.",
+  "id": "snes_aerobiz",
+  "player_en": "Strategy buffs adore its addictive turn-based route building and surprising couch multiplayer, even if later menus feel slow by modern standards.",
+  "player_pt": "Fãs de estratégia adoram a criação viciante de rotas em turnos e o inesperado multiplayer local, mesmo com menus lentos para padrões atuais.",
+  "pub": "Koei",
+  "reception_en": "Praised in the early 1990s for translating complex airline economics into an accessible console strategy hit with strong replay value.",
+  "reception_pt": "Elogiado no início dos anos 90 por traduzir a economia complexa da aviação em um jogo de estratégia acessível e altamente rejogável nos consoles.",
+  "sources": "Libretro DB; Wikipedia (Aerobiz); Wikipedia PT",
+  "story_en": "Koei brought its PC airline management hit Air Management to the Super NES in North America in early 1993. Players oversee an international carrier from the dawn of commercial jet travel through the 1990s, balancing aircraft budgets, hotel investments, and diplomatic route negotiations against three rival companies.",
+  "story_pt": "A Koei levou seu sucesso de gerenciamento aéreo nos PCs japoneses, Air Management, ao Super NES norte-americano no início de 1993. O jogador comanda uma empresa aérea desde a era inicial dos jatos comerciais até os anos 90, equilibrando frota, hotéis e negociações de rotas contra três concorrentes.",
+  "trivia_en": "Aerobiz allows up to four human players to compete on one console, turning boardroom airline spreadsheets into heated living-room rivalries.",
+  "trivia_pt": "Aerobiz permite até quatro jogadores no mesmo console, transformando planilhas de aviação em disputas acirradas no sofá.",
+  "x_to_y": [
+    {
+      "game": "Aerobiz Supersonic",
+      "reason_en": "The expanded 1994 sequel adding new eras, planes, and historical world events.",
+      "reason_pt": "A sequência expandida que adiciona novas eras, aeronaves e eventos históricos mundiais.",
+      "type": "series"
+    },
+    {
+      "game": "Uncharted Waters: New Horizons",
+      "reason_en": "Another beloved Koei SNES strategy simulation blending commerce, travel, and world maps.",
+      "reason_pt": "Outro simulador estratégico marcante da Koei no SNES unindo comércio, rotas e mapa-múndi.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Aerobiz",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

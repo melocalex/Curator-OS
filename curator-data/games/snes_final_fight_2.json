@@ -1,0 +1,43 @@
+{
+  "dev": "Capcom",
+  "genre": "Beat'em Up",
+  "hook_en": "Two-player co-op finally hits the SNES streets as Haggar, Maki, and Carlos battle the revived Mad Gear across Eurasia.",
+  "hook_pt": "O cooperativo para dois jogadores finalmente chega às ruas do SNES com Haggar, Maki e Carlos enfrentando a ressurgida Mad Gear pela Eurásia.",
+  "id": "snes_final_fight_2",
+  "player_en": "Co-op retro sessions favor Maki's swift tonfa combos and the globe-trotting stages from Hong Kong to Rome, even if the pacing feels a bit gentler than the arcade original.",
+  "player_pt": "Sessões cooperativas retrô destacam os golpes ágeis de tonfa de Maki e as fases internacionais de Hong Kong a Roma, ainda que o ritmo seja mais leve que o do fliperama original.",
+  "pub": "Capcom",
+  "reception_en": "Reviewers welcomed the long-awaited addition of two-player co-op and clean visuals, though some felt the enemy AI and challenge were less intense than the first arcade hit.",
+  "reception_pt": "Críticos celebraram a aguardada inclusão do modo cooperativo para dois jogadores e os visuais limpos, embora alguns achassem a IA inimiga e o desafio menos intensos que no primeiro arcade.",
+  "release_date": "1993-05-22",
+  "sources": "Libretro DB · Wikipedia (Final Fight 2)",
+  "story_en": "Developed directly for the SNES by Capcom's consumer division in 1993 without an arcade predecessor, Final Fight 2 sends Mike Haggar alongside newcomers Maki Genryusai and Carlos Miyamoto to rescue Guy's master and fiancée. Taking the fight across international stages like France, England, and Japan, it rectified the original port's biggest omission by supporting full two-player co-op.",
+  "story_pt": "Desenvolvido diretamente para o SNES pela divisão doméstica da Capcom em 1993 sem versão prévia nos arcades, Final Fight 2 une Mike Haggar aos estreantes Maki Genryusai e Carlos Miyamoto para resgatar o mestre e a noiva de Guy. Levando a pancadaria a cenários como França, Inglaterra e Japão, corrigiu a maior falta do original ao incluir modo cooperativo completo.",
+  "trivia_en": "Maki Genryusai later crossed over into Capcom vs. SNK 2 and Street Fighter Alpha 3 MAX, keeping Final Fight 2's legacy alive in fighting games.",
+  "trivia_pt": "Maki Genryusai mais tarde migrou para Capcom vs. SNK 2 e Street Fighter Alpha 3 MAX, mantendo vivo o legado de Final Fight 2 nos jogos de luta.",
+  "x_to_y": [
+    {
+      "game": "Final Fight 3",
+      "reason_en": "Capcom's final SNES entry, cranking up speed with dashes, super meters, and branching levels.",
+      "reason_pt": "O capítulo final da Capcom no SNES, acelerando tudo com corridas, barras de super e rotas alternativas.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight",
+      "reason_en": "Where the Mad Gear rivalry began, boasting larger arcade-style sprites in solo play.",
+      "reason_pt": "Onde a rivalidade com a Mad Gear começou, exibindo sprites maiores no modo solo.",
+      "type": "series"
+    },
+    {
+      "game": "Rushing Beat Ran",
+      "reason_en": "Known as Brawl Brothers in the West, a co-op SNES street brawler with distinct fighters and energetic combos.",
+      "reason_pt": "Conhecido como Brawl Brothers no Ocidente, um brawler cooperativo de SNES com lutadores variados e combos enérgicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Final Fight 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

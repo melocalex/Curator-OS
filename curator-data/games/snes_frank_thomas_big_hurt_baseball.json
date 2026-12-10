@@ -1,0 +1,43 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Sports",
+  "hook_en": "Step up to the plate with White Sox slugger Frank Thomas in Iguana's digitized 16-bit baseball sim.",
+  "hook_pt": "Vá ao bastão com o astro do White Sox Frank Thomas neste simulador de beisebol digitalizado de 16 bits da Iguana.",
+  "id": "snes_frank_thomas_big_hurt_baseball",
+  "player_en": "Baseball fans fondly remember its smooth batting meter, digitized player animations, and authentic mid-1990s MLBPA roster.",
+  "player_pt": "Fãs de beisebol lembram com carinho do medidor de rebatida fluido, das animações digitalizadas e do elenco autêntico da MLBPA de meados dos anos 90.",
+  "pub": "Acclaim",
+  "reception_en": "Reviews were generally positive for its crisp visuals, responsive fielding, and deep season stats, standing out among mid-90s Acclaim sports titles.",
+  "reception_pt": "As críticas foram geralmente positivas pelo visual nítido, defesa responsiva e estatísticas completas de temporada, destacando-se entre os esportivos da Acclaim nos anos 90.",
+  "release_date": "1995-11",
+  "sources": "Libretro DB · Wikipedia (Frank Thomas Big Hurt Baseball)",
+  "story_en": "Built by Iguana Entertainment—fresh off NBA Jam—and published by Acclaim in 1995, Frank Thomas Big Hurt Baseball pairs motion-captured sprites with full MLBPA player stats. Featuring exhibition, season, and home-run derby modes, it let players test their swing timing as the back-to-back AL MVP.",
+  "story_pt": "Criado pela Iguana Entertainment — logo após NBA Jam — e publicado pela Acclaim em 1995, Frank Thomas Big Hurt Baseball combina sprites capturados por movimento com estatísticas completas da MLBPA. Com modos exibição, temporada e torneio de home runs, desafiava o tempo de rebatida ao lado do bicampeão MVP da Liga Americana.",
+  "trivia_en": "Iguana Entertainment later evolved into Acclaim Studios Austin, going on to create Turok: Dinosaur Hunter for the Nintendo 64.",
+  "trivia_pt": "A Iguana Entertainment mais tarde tornou-se a Acclaim Studios Austin, criando o clássico Turok: Dinosaur Hunter no Nintendo 64.",
+  "x_to_y": [
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "Nintendo's beloved arcade-leaning SNES baseball hit celebrated for brisk pacing and charm.",
+      "reason_pt": "O aclamado sucesso de beisebol do SNES pela Nintendo, famoso pelo ritmo ágil e carisma.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Bases Loaded 3",
+      "reason_en": "Jaleco's colorful 16-bit diamond sim with crisp pitching and fielding cameras.",
+      "reason_pt": "O colorido simulador de beisebol da Jaleco nos 16 bits com câmeras claras de arremesso e defesa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NBA Jam Tournament Edition",
+      "reason_en": "Iguana Entertainment's wildly addictive arcade sports smash hit from the same era.",
+      "reason_pt": "O viciante sucesso esportivo de fliperama da mesma Iguana Entertainment na mesma época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Frank Thomas Big Hurt Baseball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

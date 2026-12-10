@@ -1,0 +1,42 @@
+{
+  "dev": "Traveller's Tales",
+  "genre": "Platform",
+  "hook_en": "Relive Mickey Mouse's iconic cartoons from 1928 onward in Traveller's Tales' richly animated time-traveling platformer.",
+  "hook_pt": "Reviva os curtas icônicos do Mickey desde 1928 nesta jornada de plataforma ricamente animada pela Traveller's Tales.",
+  "id": "snes_mickey_mania_the_timeless_adventures_of_mi",
+  "player_en": "Collectors and players compare this regional release with other 16-bit versions, noting the SNES cartridge's punchy soundtrack alongside trimmed transitions compared to CD editions.",
+  "player_pt": "Colecionadores e jogadores comparam esta edição regional com as demais versões de 16 bits, notando a trilha marcante no cartucho de SNES e pequenas diferenças em relação às edições em CD.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Like its standard regional counterpart, Mickey Mania: The Timeless Adventures of Mickey Mouse earned strong praise for fluid sprite work and nostalgic homage, tempered by tough platforming.",
+  "reception_pt": "Assim como sua edição principal, Mickey Mania: The Timeless Adventures of Mickey Mouse recebeu elogios pela fluidez dos sprites e homenagem nostálgica, com ressalvas ao desafio rígido.",
+  "sources": "Libretro DB · Wikipedia (Mickey Mania)",
+  "story_en": "Published under its full subtitle across regional SNES releases—including Japan in 1995—Mickey Mania: The Timeless Adventures of Mickey Mouse sends Mickey back through his own cartoon history. Armed only with marbles and precision jumps, players outrun runaway moose, dodge skeletons, and climb rotating towers.",
+  "story_pt": "Lançado com o subtítulo completo em edições regionais do SNES — incluindo o Japão em 1995 —, Mickey Mania: The Timeless Adventures of Mickey Mouse leva o camundongo por sua própria história nos desenhos. Armado com bolinhas de gude e saltos precisos, o jogador foge de alces, desvia de esqueletos e escala torres giratórias.",
+  "trivia_en": "The game's spiraling tower sequence creates a pseudo-3D rotation illusion entirely on 16-bit hardware without expansion chips.",
+  "trivia_pt": "A sequência da torre em espiral cria uma ilusão pseudo-3D de rotação diretamente no hardware 16 bits, sem chips especiais no cartucho.",
+  "x_to_y": [
+    {
+      "game": "Mickey Mania",
+      "reason_en": "The sibling regional cartridge entry of the exact same classic adventure.",
+      "reason_pt": "A edição irmã regional exatamente da mesma aventura clássica.",
+      "type": "series"
+    },
+    {
+      "game": "The Great Circus Mystery Starring Mickey & Minnie",
+      "reason_en": "Offers co-op 16-bit Mickey platforming with gentler pacing.",
+      "reason_pt": "Oferece plataforma 16 bits do Mickey em modo cooperativo com ritmo mais acessível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aladdin",
+      "reason_en": "Captures hand-drawn Disney animation energy on the Super Nintendo.",
+      "reason_pt": "Captura o espírito da animação desenhada à mão da Disney no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mickey Mania - The Timeless Adventures of Mickey Mouse",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

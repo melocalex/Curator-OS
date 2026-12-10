@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Nagoya",
+  "genre": "Sports",
+  "hook_en": "Tee off on lush 18-hole courses with crisp Konami swing mechanics in this early European GBA golf release.",
+  "hook_pt": "Dê tacadas precisas em campos de 18 buracos com a mecânica refinada da Konami neste título de golfe europeu do GBA.",
+  "id": "gba_espn_final_round_golf",
+  "player_en": "Handheld golf fans enjoy its clean three-click swing gauge, wind physics, and snappy round pacing during short portable breaks.",
+  "player_pt": "Fãs de golfe portátil curtem o medidor clássico de três cliques, a física do vento e o ritmo ágil para partidas rápidas.",
+  "pub": "Konami",
+  "reception_en": "Earned respectable reviews as a competent early GBA sports title, commended for clear course layouts while overshadowed later by Mario Golf: Advance Tour.",
+  "reception_pt": "Recebeu avaliações respeitáveis como um título esportivo competente do início do GBA, elogiado pela clareza dos campos antes da chegada de Mario Golf: Advance Tour.",
+  "release_date": "2001-08-28",
+  "sources": "Libretro DB · Wikipedia (ESPN Final Round Golf 2002)",
+  "story_en": "Developed by Konami Computer Entertainment Nagoya and published by Konami in 2001, ESPN Final Round Golf is the European title for ESPN Final Round Golf 2002. Built atop the Japanese release Golf Master: Japan Golf Tour, it lets players compete across tournament, stroke, and match-play modes using classic meter-based golf controls.",
+  "story_pt": "Desenvolvido pela Konami Computer Entertainment Nagoya e publicado pela Konami em 2001, ESPN Final Round Golf é o título europeu de ESPN Final Round Golf 2002. Baseado no lançamento japonês Golf Master: Japan Golf Tour, permite disputar torneios, stroke e match play com controles tradicionais de barra de força.",
+  "trivia_en": "While the Japanese original starred real-life Japanese tour pros, Konami swapped the golfer roster for fictional international pros in Europe and North America.",
+  "trivia_pt": "Enquanto a versão japonesa trazia golfistas profissionais reais do circuito japonês, a Konami trocou o elenco por atletas fictícios nas edições europeia e americana.",
+  "x_to_y": [
+    {
+      "game": "ESPN Final Round Golf 2002",
+      "reason_en": "The North American release title for this exact Konami Nagoya GBA golf game.",
+      "reason_pt": "O título norte-americano deste mesmo jogo de golfe da Konami Nagoya no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Golf: Advance Tour",
+      "reason_en": "Camelot's acclaimed GBA golf benchmark adding deep RPG progression and silky mechanics.",
+      "reason_pt": "A referência absoluta de golfe no GBA feita pela Camelot, com modo RPG profundo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "ESPN Final Round Golf",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

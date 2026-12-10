@@ -1,0 +1,37 @@
+{
+  "dev": "Capcom",
+  "genre": "Fighting",
+  "hook_en": "Translated catalog name for the Japanese edition of Capcom's Super Street Fighter II Turbo: Revival on GBA.",
+  "hook_pt": "Nome traduzido de catálogo para a edição japonesa de Super Street Fighter II Turbo: Revival no GBA.",
+  "id": "gba_super_street_fighter_ii_x_recovery",
+  "player_en": "Fighting fans recognize \"II-X Recovery\" as a literal translation of Japan's Super Street Fighter II X: Revival cartridge.",
+  "player_pt": "Fãs de jogos de luta reconhecem \"II-X Recovery\" como a tradução literal do cartucho japonês Super Street Fighter II X: Revival.",
+  "pub": "Capcom",
+  "reception_en": "Shares the strong acclaim of Super Street Fighter II Turbo: Revival for bringing responsive arcade-grade fighting action to the GBA.",
+  "reception_pt": "Compartilha os ótimos elogios de Super Street Fighter II Turbo: Revival por entregar ação de fliperama responsiva no GBA.",
+  "release_date": "2001-07-13",
+  "sources": "Retro catalog archival record · Super Street Fighter II X: Revival (GBA)",
+  "story_en": "Cataloged as \"Super Street Fighter II-X Recovery,\" this entry corresponds to the Japanese release Super Street Fighter II X: Revival on Game Boy Advance. Developed and published by Capcom in 2001, it delivers the full Super Turbo roster—from Ryu and Chun-Li to Cammy and Akuma—paired with redesigned stage art, Super Combo gauges, and GBA-friendly button shortcuts. In Japan, the \"Turbo\" moniker of the original arcade game was always branded \"X.\"",
+  "story_pt": "Catalogado como \"Super Street Fighter II-X Recovery\", este registro corresponde ao lançamento japonês Super Street Fighter II X: Revival no Game Boy Advance. Desenvolvido e publicado pela Capcom em 2001, traz todo o elenco de Super Turbo — de Ryu e Chun-Li a Cammy e Akuma — com cenários redesenhados, barra de Super Combo e atalhos adaptados para os botões do GBA. No Japão, o subtítulo \"Turbo\" do fliperama sempre foi chamado de \"X\".",
+  "trivia_en": "Machine translators converted \"Revival\" (リバイバル) into \"Recovery,\" creating one of the most recognizable alternate titles in GBA fighting-game ROM archives.",
+  "trivia_pt": "Tradutores automáticos converteram \"Revival\" para \"Recovery\", originando um dos títulos alternativos mais conhecidos entre os acervos de jogos de luta do GBA.",
+  "x_to_y": [
+    {
+      "game": "Super Street Fighter II Turbo: Revival",
+      "reason_en": "The official Western release title for this exact Capcom GBA fighter.",
+      "reason_pt": "O título oficial ocidental deste mesmo jogo de luta da Capcom no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Street Fighter Alpha 3 (GBA)",
+      "reason_en": "A feature-packed GBA sequel offering three fighting ISMs and dozens of World Warriors.",
+      "reason_pt": "Um sucessor recheado de modos e lutadores no GBA para continuar nos duelos portáteis.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Super Street Fighter II-X Recovery",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

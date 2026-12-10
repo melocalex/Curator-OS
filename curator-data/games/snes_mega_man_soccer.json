@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom",
+  "genre": "Sports",
+  "hook_en": "Dr. Wily's robot masters trade arm cannons for cleats in a frantic 16-bit soccer showdown packed with special shots.",
+  "hook_pt": "Os chefes robôs de Dr. Wily trocam os canhões pelas chuteiras em partidas frenéticas de futebol 16 bits cheias de chutes especiais.",
+  "id": "snes_mega_man_soccer",
+  "player_en": "Retro players appreciate the novelty of building dream rosters of Robot Masters and unleashing their signature powers on the pitch, even if the core soccer physics feel stiff.",
+  "player_pt": "Jogadores retrô curtem a graça de montar times dos sonhos com os Robot Masters e soltar seus poderes característicos em campo, mesmo com uma física de futebol mais travada.",
+  "pub": "Capcom",
+  "reception_en": "Critics gave Mega Man Soccer mixed reviews, praising the charming sprite art and crossover concept while noting sluggish controls, uneven AI, and an abrupt ending in its tournament mode.",
+  "reception_pt": "A crítica recebeu Mega Man Soccer de forma mista, elogiando o carisma dos sprites e a ideia do crossover, mas apontando controles pesados, IA irregular e um desfecho abrupto no torneio.",
+  "sources": "Libretro DB · Wikipedia (Mega Man Soccer) · Wikipedia PT",
+  "story_en": "Released in 1994, Mega Man Soccer brought Capcom's iconic Robot Masters onto the pitch across exhibition, tournament, and league modes. Players recruit defeated bosses from Mega Man 1 through 4 and unleash elemental special shots that briefly stun or transform opposing players.",
+  "story_pt": "Lançado em 1994, Mega Man Soccer colocou os icônicos Robot Masters da Capcom em campo nos modos amistoso, torneio e liga. Os jogadores recrutam chefes derrotados de Mega Man 1 a 4 e disparam chutes especiais elementais capazes de atordoar ou transformar os adversários.",
+  "trivia_en": "Mega Man Soccer originally had a hidden ending and extra scenes planned, and players later discovered leftover unused credits data inside the cartridge ROM.",
+  "trivia_pt": "Mega Man Soccer originalmente teria um final completo e cenas extras, e fãs descobriram posteriormente dados de créditos não utilizados escondidos na ROM do cartucho.",
+  "x_to_y": [
+    {
+      "game": "Mega Man X",
+      "reason_en": "Returns to Capcom's signature 16-bit action-platforming roots on the SNES.",
+      "reason_pt": "Volta às raízes de ação e plataforma 16 bits da Capcom no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario Strikers",
+      "reason_en": "Delivers a similarly arcade-style, power-up-fueled spin on Nintendo soccer.",
+      "reason_pt": "Entrega uma abordagem arcade igualmente caótica e cheia de poderes especiais no futebol.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Wacky Sports Challenge",
+      "reason_en": "Another playful 16-bit sports crossover starring beloved cartoon icons.",
+      "reason_pt": "Outro crossover esportivo bem-humorado dos 16 bits estrelado por personagens clássicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mega Man Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

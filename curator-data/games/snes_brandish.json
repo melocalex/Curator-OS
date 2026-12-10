@@ -1,0 +1,36 @@
+{
+  "dev": "Nihon Falcom",
+  "genre": "Action",
+  "hook_en": "Rotate the entire dungeon around your warrior as you battle monsters and dodge a rival sorceress in Falcom's cult RPG.",
+  "hook_pt": "Gire toda a masmorra ao redor do seu guerreiro enquanto enfrenta monstros e foge de uma feiticeira rival neste RPG cult da Falcom.",
+  "id": "snes_brandish",
+  "player_en": "Hardcore dungeon-crawler fans admire its unforgiving traps and inventive rotating-camera movement, though the disorienting controls take real adjustment.",
+  "player_pt": "Fãs de dungeon crawlers adoram suas armadilhas implacáveis e a câmera que gira o mapa, embora os controles peculiares exijam bastante adaptação.",
+  "pub": "Koei",
+  "reception_en": "Reviews praised its atmospheric labyrinth design and brooding Nihon Falcom soundtrack, while noting that the rotating perspective and awkward turn controls divided players.",
+  "reception_pt": "As análises elogiaram o desenho atmosférico dos labirintos e a trilha sombria da Nihon Falcom, observando que a perspectiva giratória dividiu opiniões entre os jogadores.",
+  "sources": "Libretro DB · Wikipedia (Brandish (video game))",
+  "story_en": "Originally created by Nihon Falcom for Japanese PCs in 1991 and brought to the SNES by Koei in 1994–1995, Brandish casts players as silent swordsman Ares Toraernos. Trapped in the sunken ruins of Vittoria alongside his vengeful pursuer Dela Delon, Ares slashes through 40+ maze-like floors where turning left or right spins the entire overhead world 90 degrees.",
+  "story_pt": "Criado originalmente pela Nihon Falcom para computadores japoneses em 1991 e trazido ao SNES pela Koei entre 1994 e 1995, Brandish coloca o jogador no controle do espadachim Ares Toraernos. Preso nas ruínas submersas de Vittoria junto de sua perseguidora Dela Delon, ele atravessa dezenas de andares onde virar o personagem gira todo o labirinto em 90 graus.",
+  "trivia_en": "Brandish later received a sleek 3D PSP remake in 2009—Brandish: The Dark Revenant—which XSEED localized in English in 2015, giving Western fans a smoother way to revisit Ares's escape.",
+  "trivia_pt": "Brandish ganhou um remake em 3D para PSP em 2009 — Brandish: The Dark Revenant — localizado em inglês pela XSEED em 2015 para o público ocidental.",
+  "x_to_y": [
+    {
+      "game": "Ys III: Wanderers from Ys",
+      "reason_en": "Another classic Nihon Falcom action-RPG converted to SNES with driving 16-bit music.",
+      "reason_pt": "Outro RPG de ação clássico da Nihon Falcom levado ao SNES com trilha sonora marcante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dungeon Master",
+      "reason_en": "Grid-based real-time dungeon survival focused on careful step-by-step exploration and traps.",
+      "reason_pt": "Exploração de masmorras em grade e tempo real focada em sobrevivência e armadilhas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Brandish",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

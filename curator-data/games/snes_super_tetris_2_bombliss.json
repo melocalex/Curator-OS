@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Puzzle",
+  "hook_en": "Drop classic tetrominoes or detonate chain-reaction bomb blocks in this Japan-only puzzle double feature.",
+  "hook_pt": "Encaixe peças clássicas de Tetris ou detone blocos explosivos em cadeia nesta dobradinha japonesa cheia de estratégia.",
+  "id": "snes_super_tetris_2_bombliss",
+  "player_en": "Puzzle fans adore Bombliss mode—turning line clears into ticking bomb blasts—which feels refreshingly tactical compared to standard Tetris.",
+  "player_pt": "Fãs de quebra-cabeça adoram o modo Bombliss, que transforma linhas completas em detonações táticas em cadeia.",
+  "pub": "Bullet-Proof Software",
+  "reception_en": "Regarded by import enthusiasts as one of the sharpest puzzle cartridges on the Super Famicom thanks to the inventive Bombliss ruleset.",
+  "reception_pt": "Considerado por fãs de importados um dos cartuchos de quebra-cabeça mais afiados do Super Famicom graças às regras engenhosas de Bombliss.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Tose and published by Bullet-Proof Software in Japan in 1992, Super Tetris 2 + Bombliss paired traditional Tetris with the explosive Bombliss variant created by Chunsoft's Koichi Nakamura. In Bombliss, clearing lines doesn't erase blocks directly—instead, embedded bombs detonate and blast surrounding pieces downward, rewarding huge four-bomb Mega Bomb chains. Puzzles, versus duels, and classic marathon modes rounded out the package.",
+  "story_pt": "Desenvolvido pela Tose e lançado no Japão pela Bullet-Proof Software em 1992, Super Tetris 2 + Bombliss uniu o Tetris tradicional à variante explosiva Bombliss idealizada por Koichi Nakamura. Em Bombliss, formar linhas não apaga os blocos sozinhos: bombas embutidas explodem e estilhaçam peças ao redor, premiando reações em cadeia gigantescas. O pacote ainda incluía quebra-cabeças fechados e duelos competitivos.",
+  "trivia_en": "Bombliss later reached Western audiences inside Tetris Blast on Game Boy and The New Tetris on Nintendo 64.",
+  "trivia_pt": "A mecânica Bombliss chegou ao Ocidente mais tarde em Tetris Blast no Game Boy e em The New Tetris no Nintendo 64.",
+  "x_to_y": [
+    {
+      "game": "Tetris & Dr. Mario",
+      "reason_en": "Another beloved SNES puzzle two-pack built for endless head-to-head couch rivalries.",
+      "reason_pt": "Outra coletânea adorada de quebra-cabeças do SNES feita para disputas intermináveis em dupla.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Delivers equally deep chain-combo satisfaction in one of the SNES's finest puzzle cartridges.",
+      "reason_pt": "Oferece prazer semelhante ao montar combos em cadeia em um dos maiores quebra-cabeças do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Tetris 2 + Bombliss",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

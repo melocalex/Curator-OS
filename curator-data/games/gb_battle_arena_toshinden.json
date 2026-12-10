@@ -1,0 +1,37 @@
+{
+  "dev": "Tamsoft",
+  "genre": "Action",
+  "hook_en": "Trade flashy weapon combos with adorable chibi fighters in Takara's surprisingly slick 1996 port.",
+  "hook_pt": "Troque combos de armas com lutadores em estilo chibi nesta conversão surpreendentemente ágil da Takara de 1996.",
+  "id": "gb_battle_arena_toshinden",
+  "player_en": "Revered by portable fighting fans as one of the finest 1-on-1 fighters ever built for the original Game Boy.",
+  "player_pt": "Venerado por fãs de jogos de luta portáteis como um dos melhores títulos de 1 contra 1 já feitos para o Game Boy original.",
+  "pub": "Takara",
+  "reception_en": "Praised for pulling off fluid weapon combat, ring-outs, and Super Desperation moves on 8-bit handheld hardware.",
+  "reception_pt": "Elogiado por entregar combate com armas fluido, quedas para fora da arena e golpes especiais no portátil de 8 bits.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Wikipedia (Battle Arena Toshinden (video game))",
+  "story_en": "Adapting Tamsoft and Takara's hit 1995 PlayStation 3D fighter for the monochrome Game Boy in 1996, this portable edition transforms the cast into expressive super-deformed sprites. Despite dropping down to 2D planes, it preserves ring-outs, special weapon arts, secret bosses, and crisp Super Game Boy enhancements.",
+  "story_pt": "Adaptando em 1996 o sucesso 3D de PlayStation da Tamsoft e da Takara para o Game Boy monocromático, esta edição portátil transforma o elenco em sprites expressivos no estilo super-deformed. Mesmo em plano 2D, o jogo preserva quedas da arena, golpes especiais com armas, chefes secretos e melhorias no Super Game Boy.",
+  "trivia_en": "Takara's Game Boy fighting ports—known for super-deformed characters and deep move lists—earned a dedicated cult following across Toshinden, Samurai Shodown, and King of Fighters.",
+  "trivia_pt": "Os jogos de luta da Takara no Game Boy — marcados por personagens cabeçudos e listas de golpes completas — conquistaram uma legião de fãs em Toshinden, Samurai Shodown e King of Fighters.",
+  "x_to_y": [
+    {
+      "game": "King of Fighters '95 (GB)",
+      "reason_en": "Another beloved Takara super-deformed Game Boy fighting conversion.",
+      "reason_pt": "Outra adorada adaptação de luta em estilo chibi da Takara para o Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Battle Arena Toshinden (PS1)",
+      "reason_en": "The pioneering 1995 PlayStation 3D weapon fighter that inspired this port.",
+      "reason_pt": "O pioneiro jogo de luta com armas em 3D de 1995 no PlayStation que deu origem a este port.",
+      "type": "series"
+    }
+  ],
+  "year": "1996",
+  "title": "Battle Arena Toshinden",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

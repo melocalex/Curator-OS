@@ -1,0 +1,37 @@
+{
+  "dev": "Capcom",
+  "genre": "Platform / Action",
+  "hook_en": "Bounce across the globe on Scrooge McDuck's trusty cane to hunt five legendary treasures on the Game Boy.",
+  "hook_pt": "Pule pelo mundo na bengala do Tio Patinhas para caçar cinco tesouros lendários no clássico de Game Boy.",
+  "id": "gb_ducktales",
+  "player_en": "Speedrunners and retro collectors love the pogo-cane mechanic, non-linear stage select, and Hiroshige Tonomura's unforgettable chiptune soundtrack.",
+  "player_pt": "Speedrunners e colecionadores adoram a mecânica da bengala pula-pula, a escolha livre de fases e a trilha sonora chiptune inesquecível de Hiroshige Tonomura.",
+  "pub": "Capcom",
+  "reception_en": "Widely praised as one of the finest licensed games of its era, the Game Boy port earned acclaim for preserving the tight controls and charm of the NES original.",
+  "reception_pt": "Amplamente elogiado como um dos melhores jogos licenciados de sua época, o port de Game Boy recebeu aplausos por preservar a precisão nos controles e o charme do original de NES.",
+  "release_date": "1990-09-21",
+  "sources": "Libretro DB · Wikipedia (DuckTales (video game)) · Wikipedia PT",
+  "story_en": "After conquering the NES in 1989, Capcom brought its beloved adaptation of Disney's DuckTales to the Game Boy with key members of the Mega Man design team behind it. Scrooge McDuck travels from the Amazon to the Moon, using his cane as both a weapon and a pogo stick to reach hidden gems. The portable version streamlines a few level layouts to suit the smaller screen while keeping every ounce of platforming magic.",
+  "story_pt": "Após conquistar o NES em 1989, a Capcom levou sua adorada adaptação de DuckTales para o Game Boy com nomes importantes da equipe de Mega Man na produção. Tio Patinhas viaja da Amazônia à Lua usando sua bengala tanto para rebater objetos quanto como pula-pula para alcançar joias escondidas. A versão portátil ajusta alguns trechos das fases para a telinha, mantendo intacta toda a magia da plataforma.",
+  "trivia_en": "The Moon Theme became one of the most celebrated tracks in 8-bit gaming history, inspiring countless orchestral covers and remixes decades later.",
+  "trivia_pt": "O tema da Lua se tornou uma das músicas mais celebradas da história dos 8 bits, inspirando incontáveis versões orquestradas e remixes décadas depois.",
+  "x_to_y": [
+    {
+      "game": "DuckTales 2",
+      "reason_en": "Expands the pogo-cane treasure hunt with upgradeable gear and hidden map pieces.",
+      "reason_pt": "Expande a caça ao tesouro com a bengala trazendo melhorias e pedaços de mapa secretos.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man: Dr. Wily's Revenge",
+      "reason_en": "Features the same crisp Capcom 8-bit platforming DNA on Game Boy.",
+      "reason_pt": "Traz o mesmo DNA preciso de plataforma 8 bits da Capcom no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "DuckTales",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

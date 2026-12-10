@@ -1,0 +1,42 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Platform",
+  "hook_en": "Dodge mechanical Spider-Slayers and classic Marvel foes in LJN's third Game Boy Spidey outing.",
+  "hook_pt": "Desvie dos Caça-Aranhas mecânicos e de vilões clássicos da Marvel no terceiro jogo do herói no Game Boy.",
+  "id": "gb_spider_man_3_invasion_of_the_spider_slayer",
+  "player_en": "Retro collectors remember its catchy chiptune soundtrack and punchy boss fights, though the lack of saves and steep difficulty test patience.",
+  "player_pt": "Colecionadores lembram da trilha chiptune marcante e dos chefes intensos, embora a ausência de saves e a dificuldade alta exijam paciência.",
+  "pub": "LJN",
+  "reception_en": "Met with modest reviews at release for sticking close to familiar 8-bit action-platforming conventions, while standing out as more polished than earlier LJN licensed games.",
+  "reception_pt": "Teve recepção modesta no lançamento por seguir fórmulas conhecidas de plataforma 8 bits, mas destacou-se por ser mais polido que títulos anteriores da LJN.",
+  "sources": "Libretro DB · Wikipedia (List of video games featuring Spider-Man)",
+  "story_en": "Developed by British studio Bits Studios and published by LJN in 1993, Spider-Man 3: Invasion of the Spider-Slayers draws inspiration from the contemporary comic arc of the same name. Players guide Spider-Man through city streets and laboratories, battling Alistair Smythe's robotic hunters alongside villains like Electro and Venom.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Bits Studios e publicado pela LJN em 1993, Spider-Man 3: Invasion of the Spider-Slayers inspira-se no arco homônimo dos quadrinhos. O jogador conduz o Homem-Aranha por ruas e laboratórios contra os robôs de Alistair Smythe e vilões como Electro e Venom.",
+  "trivia_en": "Unlike Rare's 1990 Game Boy original, both the second and third LJN Spider-Man handheld entries were handled by Bits Studios.",
+  "trivia_pt": "Diferente do primeiro jogo da Rare de 1990, tanto o segundo quanto o terceiro capítulo portátil da LJN ficaram a cargo da Bits Studios.",
+  "x_to_y": [
+    {
+      "game": "The Amazing Spider-Man (Game Boy)",
+      "reason_en": "Rare's 1990 debut that started the Game Boy Spider-Man line.",
+      "reason_pt": "A estreia de 1990 da Rare que deu origem à linha do herói no Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "The Amazing Spider-Man 2 (Game Boy)",
+      "reason_en": "Bits Studios' immediate predecessor on the monochrome handheld.",
+      "reason_pt": "O predecessor imediato da Bits Studios no portátil monocromático.",
+      "type": "series"
+    },
+    {
+      "game": "Batman: Return of the Joker (Game Boy)",
+      "reason_en": "Tough, comic-licensed monochrome action-platforming from the same era.",
+      "reason_pt": "Ação e plataforma desafiadora baseada em quadrinhos da mesma época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Spider-Man 3 - Invasion of the Spider-Slayers",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Tecmo",
+  "genre": "Sports",
+  "hook_en": "The 16-bit evolution of Tecmo's legendary gridiron hit brings full NFL rosters, playbook customization, and pure arcade adrenaline.",
+  "hook_pt": "A evolução 16 bits do lendário futebol americano da Tecmo traz elencos completos da NFL, táticas personalizáveis e pura adrenalina arcade.",
+  "id": "snes_tecmo_super_bowl",
+  "player_en": "Longtime fans still cherish its pick-up-and-play controls, dramatic cutscene animations for big plays, and competitive multiplayer matchups.",
+  "player_pt": "Jogadores veteranos ainda adoram os controles imediatos, as cenas animadas em jogadas decisivas e as partidas competitivas em dupla.",
+  "pub": "Tecmo",
+  "reception_en": "Widely regarded as a worthy 16-bit upgrade of the landmark 1991 NES classic, earning acclaim for keeping the addictive core loop intact while sharpening visuals and sound.",
+  "reception_pt": "Amplamente considerado uma atualização à altura do marco original de 1991 no NES, recebeu elogios por manter a jogabilidade viciante enquanto aprimorava gráficos e áudio.",
+  "sources": "Libretro DB · Wikipedia (Tecmo Super Bowl)",
+  "story_en": "Originally debuting on the NES in 1991 as the first football game licensed by both the NFL and NFLPA, Tecmo Super Bowl arrived on the Super Nintendo in 1993 with revamped 16-bit visuals. Players manage 28 real-world teams, customize playbooks before kickoff, and execute fast-paced drives punctuated by cinematic close-up animations. The SNES edition preserved the brisk, accessible rhythm that made the franchise a household name.",
+  "story_pt": "Após estrear no NES em 1991 como o primeiro jogo licenciado tanto pela NFL quanto pela NFLPA, Tecmo Super Bowl chegou ao Super Nintendo em 1993 com visual 16 bits renovado. Os jogadores comandam 28 times reais, montam seus próprios esquemas táticos e conduzem ataques velozes pontuados por animações cinematográficas de impacto. A edição de SNES preservou o ritmo ágil e acessível que consagrou a franquia.",
+  "trivia_en": "The original 1991 NES version broke ground by being the very first video game to hold licenses from both the NFL and the NFL Players Association simultaneously.",
+  "trivia_pt": "A versão original de 1991 para NES entrou para a história como o primeiro videogame a reunir simultaneamente as licenças oficiais da NFL e da associação de jogadores.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl II: Special Edition",
+      "reason_en": "Expands the SNES formula with updated rosters, multi-season play, and deeper stat tracking.",
+      "reason_pt": "Expande a fórmula no SNES com elencos atualizados, múltiplas temporadas e estatísticas mais completas.",
+      "type": "series"
+    },
+    {
+      "game": "Tecmo Super Bowl III: Final Edition",
+      "reason_en": "Polishes the 16-bit trilogy with create-a-player tools and expanded franchise options.",
+      "reason_pt": "Refina a trilogia 16 bits com criação de atletas e opções mais amplas de campanha.",
+      "type": "series"
+    },
+    {
+      "game": "Madden NFL '94",
+      "reason_en": "A more simulation-heavy 16-bit NFL rival for players wanting deeper tactical grids.",
+      "reason_pt": "Um rival 16 bits mais voltado à simulação para quem busca maior profundidade tática na NFL.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tecmo Super Bowl",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

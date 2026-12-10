@@ -1,0 +1,37 @@
+{
+  "dev": "Absolute Entertainment",
+  "genre": "Shooter",
+  "hook_en": "Bridge the Next Generation and classic Trek eras in a portable mix of space dogfights and away-team action.",
+  "hook_pt": "Una duas gerações de Star Trek em uma mistura portátil de combates espaciais e missões em solo.",
+  "id": "gg_star_trek_generations_beyond_the_nexus",
+  "player_en": "Retro players enjoy the shift from pure bridge simulation to varied action stages, even if the top-down maze sections feel repetitive on the small LCD.",
+  "player_pt": "Jogadores retrô curtem a mudança do simulador puro para fases de ação variadas, mesmo que os trechos de labirinto com visão superior fiquem repetitivos na tela pequena.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "Received mixed-to-moderate reviews as a competent movie tie-in that improved on its predecessor's pace while still feeling constrained by 8-bit handheld hardware.",
+  "reception_pt": "Recebeu críticas mistas como uma adaptação competente do filme, mais ágil que o antecessor, mas ainda limitada pelo hardware portátil de 8 bits.",
+  "release_date": "1994",
+  "sources": "Libretro DB; Wikipedia (Star Trek Generations: Beyond the Nexus)",
+  "story_en": "Released by Absolute Entertainment in 1994 for the Game Gear and Game Boy, Beyond the Nexus tied into the Star Trek Generations feature film. Expanding on the space combat engine of 1993's The Advanced Holodeck Tutorial, the game added overhead away-team missions and planet-scanning sequences.",
+  "story_pt": "Lançado pela Absolute Entertainment em 1994 para Game Gear e Game Boy, Beyond the Nexus acompanhou o filme Star Trek: Generations. Expandindo o motor de combate espacial de The Advanced Holodeck Tutorial (1993), o jogo adicionou missões de equipe avançada com visão superior e sequências de escaneamento planetário.",
+  "trivia_en": "Players can switch between defending the Enterprise from Soran's forces in orbit and beaming down to investigate the Amargosa Observatory and Veridian III.",
+  "trivia_pt": "Os jogadores alternam entre defender a Enterprise em órbita e se teletransportar para investigar o Observatório Amargosa e o planeta Veridian III.",
+  "x_to_y": [
+    {
+      "game": "Star Trek: The Next Generation - The Advanced Holodeck Tutorial",
+      "reason_en": "The 1993 predecessor whose space combat engine was adapted for Beyond the Nexus.",
+      "reason_pt": "O antecessor de 1993 cujo motor de combate espacial foi adaptado para Beyond the Nexus.",
+      "type": "series"
+    },
+    {
+      "game": "Star Wars (Game Gear)",
+      "reason_en": "Another 1990s sci-fi film adaptation on Game Gear mixing on-foot exploration with iconic starfighter combat.",
+      "reason_pt": "Outra adaptação sci-fi dos anos 1990 no Game Gear que mistura exploração a pé com combates espaciais icônicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Star Trek Generations - Beyond the Nexus",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

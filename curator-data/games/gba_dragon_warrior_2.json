@@ -1,0 +1,37 @@
+{
+  "dev": "Chunsoft / Tose",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Unite the three descendants of Erdrick in the landmark sequel that introduced party-based turn-based RPG combat.",
+  "hook_pt": "Reúna os três descendentes de Erdrick na sequência histórica que inaugurou grupos de heróis nos RPGs por turnos.",
+  "id": "gba_dragon_warrior_2",
+  "player_en": "Classic JRPG fans revere its sprawling open-ended quest and notorious Cave to Rhone difficulty spike, often experienced on GBA via GBC compatibility or compilation ROMs.",
+  "player_pt": "Fãs de JRPG reverenciam sua jornada aberta e a temida Caverna de Rhone, frequentemente jogada no GBA via retrocompatibilidade ou compilações.",
+  "pub": "Enix",
+  "reception_en": "Dragon Quest II (originally localized as Dragon Warrior II in North America) was hugely influential in Japan and hailed as a pivotal step for console RPGs.",
+  "reception_pt": "Dragon Quest II (lançado originalmente como Dragon Warrior II na América do Norte) foi um fenômeno no Japão e um marco decisivo para os RPGs de console.",
+  "release_date": "1987-01-26",
+  "sources": "Wikipedia (Dragon Quest II) · Wikipedia PT",
+  "story_en": "Created by Yuji Horii and Chunsoft and published by Enix for the NES in 1987, Dragon Warrior II expanded the solo quest of the original into a three-hero party adventure starring the Scions of Erdrick. While it never received a native standalone GBA cartridge, its 2000 Game Boy Color remake (with Tose) ran natively on GBA hardware and frequently appears in retro GBA compilations.",
+  "story_pt": "Criado por Yuji Horii e pela Chunsoft e publicado pela Enix para NES em 1987, Dragon Warrior II ampliou a jornada solo do primeiro jogo para um grupo de três heróis descendentes de Erdrick. Embora não tenha tido cartucho nativo solo de GBA, seu remake de Game Boy Color rodava no portátil e aparece com frequência em compilações retrô de GBA.",
+  "trivia_en": "Dragon Quest II was the first game in the series to feature a multi-member party, a ship for ocean exploration, and the famously punishing final stretch to Hargon's castle.",
+  "trivia_pt": "Dragon Quest II foi o primeiro da série a contar com grupo de múltiplos personagens, navio para explorar o oceano e a célebre e implacável reta final rumo ao castelo de Hargon.",
+  "x_to_y": [
+    {
+      "game": "Dragon Warrior I & II (GBC)",
+      "reason_en": "The portable 2000 compilation playable on GBA featuring refined graphics and smoother pacing.",
+      "reason_pt": "A coletânea portátil de 2000 jogável no GBA com gráficos refinados e ritmo mais ágil.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fantasy I & II: Dawn of Souls",
+      "reason_en": "Native GBA remake of NES RPG pioneers with streamlined menus and bonus dungeons.",
+      "reason_pt": "Remake nativo de GBA dos pioneiros do RPG no NES com menus ágeis e masmorras extras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1987",
+  "title": "Dragon Warrior 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

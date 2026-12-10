@@ -1,0 +1,42 @@
+{
+  "dev": "NMS Software",
+  "genre": "Platform",
+  "hook_en": "Unleash heavy Detroit ordnance against Skynet's killer machines in this explosive 8-bit comic-book crossover.",
+  "hook_pt": "Descarregue o arsenal de Detroit contra as máquinas da Skynet neste explosivo encontro dos quadrinhos nos 8 bits.",
+  "id": "SMS_robocop_versus_the_terminator",
+  "player_en": "Retro action fans praise its crunchy firepower, tough boss battles, and surprising visual punch on the Master System.",
+  "player_pt": "Fãs de ação elogiam o arsenal pesado, os chefes desafiadores e o ótimo capricho visual alcançado no Master System.",
+  "pub": "Virgin",
+  "reception_en": "Favorably reviewed as one of the sharpest licensed run-and-gun action games on the Master System, standing confidently alongside its 16-bit cousins.",
+  "reception_pt": "Bem avaliado como um dos jogos licenciados de tiro e plataforma mais caprichados do Master System, fazendo bonito frente às versões de 16 bits.",
+  "sources": "Libretro DB · Wikipedia (RoboCop Versus The Terminator)",
+  "story_en": "Developed by NMS Software and published by Virgin Interactive in 1993, RoboCop Versus The Terminator brings the Dark Horse comic crossover by Frank Miller and Walt Simonson to the Master System. After learning his cybernetic technology inadvertently spawns Skynet, RoboCop fights through OCP streets, future warzones, and Terminator factories to wipe out the rogue AI. Armed with his Auto-9, flamethrowers, and plasma rifles, Murphy blasts relentless cyborgs across ten intense stages.",
+  "story_pt": "Desenvolvido pela NMS Software e publicado pela Virgin Interactive em 1993, RoboCop Versus The Terminator adapta aos 8 bits a minissérie em quadrinhos criada por Frank Miller e Walt Simonson. Ao descobrir que sua tecnologia cibernética dará origem à Skynet, RoboCop abre fogo por ruas de Detroit, zonas de guerra futuristas e fábricas de Exterminadores para destruir a inteligência artificial. Com sua pistola Auto-9, lança-chamas e rifles de plasma, Murphy enfrenta hordas metálicas em dez fases intensas.",
+  "trivia_en": "The crossover started as a four-issue Dark Horse Comics miniseries in 1992 before Virgin adapted it across five different consoles and handhelds.",
+  "trivia_pt": "O encontro nasceu em 1992 como uma minissérie de quatro edições pela Dark Horse Comics antes de ganhar jogos da Virgin em cinco consoles diferentes.",
+  "x_to_y": [
+    {
+      "game": "The Terminator",
+      "reason_en": "Another tight 8-bit Master System run-and-gun based on James Cameron's sci-fi universe.",
+      "reason_pt": "Outro ótimo jogo de ação e plataforma do Master System baseado no universo de O Exterminador do Futuro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "RoboCop 3",
+      "reason_en": "Takes RoboCop back into side-scrolling 8-bit action against corporate mercenaries and droids.",
+      "reason_pt": "Coloca o policial do futuro novamente em fases laterais de tiro e plataforma nos 8 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Terminator 2: Judgment Day",
+      "reason_en": "Offers another side-scrolling battle against Skynet's forces on the Master System.",
+      "reason_pt": "Traz mais uma batalha lateral contra as forças da Skynet no Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "RoboCop Versus The Terminator",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

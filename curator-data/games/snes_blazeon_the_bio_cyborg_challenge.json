@@ -1,0 +1,36 @@
+{
+  "dev": "A.I",
+  "genre": "Shoot'em Up",
+  "hook_en": "Hijack hostile bio-cyborgs and turn their own firepower against alien fleets in Atlus's quirky 1992 SNES shmup.",
+  "hook_pt": "Sequestre bio-ciborgues inimigos e use o arsenal deles contra frotas alienígenas neste criativo shooter de 1992 da Atlus.",
+  "id": "snes_blazeon_the_bio_cyborg_challenge",
+  "player_en": "Retro shmup enthusiasts still rate its enemy-capture mechanic as one of the SNES library's cleverest twists, rewarding players who learn which cyborg form fits each boss.",
+  "player_pt": "Entusiastas de jogos de nave ainda citam a captura de inimigos como uma das sacadas mais espertas do SNES, recompensando quem descobre qual forma funciona melhor contra cada chefe.",
+  "pub": "Atlus",
+  "reception_en": "Western reviewers appreciated the tactical body-swapping system and solid boss fights, even if its pacing felt measured beside faster arcade shooters.",
+  "reception_pt": "Críticos ocidentais elogiaram o sistema tático de troca de corpos e os chefes caprichados, ainda que o ritmo parecesse mais contido que em arcades mais frenéticos.",
+  "sources": "Libretro DB · Wikipedia (BlaZeon)",
+  "story_en": "Released in North America under the full subtitle BlaZeon: The Bio-Cyborg Challenge, this 1992 SNES conversion of Atlus's arcade shooter preserves the signature Capture Beam system. Pilots blast through five escalating stages, freezing robotic creatures mid-air to pilot their specialized forms and unleash devastating counterattacks.",
+  "story_pt": "Lançado na América do Norte com o subtítulo completo BlaZeon: The Bio-Cyborg Challenge, este port de 1992 do arcade da Atlus mantém intacto o sistema de Raio de Captura. O piloto atravessa cinco fases intensas congelando criaturas robóticas no ar para assumir seus corpos e devolver fogo pesado.",
+  "trivia_en": "Because different captured cyborgs alter your ship's size as well as weapons, shrinking back to your tiny default fighter is often safer during dense bullet curtains.",
+  "trivia_pt": "Como cada ciborgue capturado muda o tamanho da sua nave além das armas, voltar ao pequeno caça padrão costuma ser mais seguro em chuvas densas de tiros.",
+  "x_to_y": [
+    {
+      "game": "BlaZeon",
+      "reason_en": "The base release entry for Atlus's enemy-hijacking SNES shoot-'em-up.",
+      "reason_pt": "O registro principal do shoot 'em up da Atlus focado em capturar inimigos no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Gradius III",
+      "reason_en": "A cornerstone 16-bit horizontal shooter with strategic weapon customization.",
+      "reason_pt": "Um pilar do gênero de nave horizontal em 16-bit com personalização estratégica de armas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "BlaZeon - The Bio-Cyborg Challenge",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

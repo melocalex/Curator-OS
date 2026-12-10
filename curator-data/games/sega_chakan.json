@@ -1,0 +1,36 @@
+{
+  "dev": "Extended Play Productions",
+  "genre": "Platform",
+  "hook_en": "Wield twin blades and brew alchemical elixirs as an undead warrior cursed to slay Earth's greatest evils.",
+  "hook_pt": "Empunhe duas lâminas e prepare poções alquímicas na pele de um guerreiro imortal amaldiçoado.",
+  "id": "sega_chakan",
+  "player_en": "Cult fans revere its brooding gothic atmosphere, inventive four-element portal structure, and alchemy crafting, while warning newcomers of its brutal difficulty.",
+  "player_pt": "Fãs cult reverenciam a atmosfera gótica sombria, os portais dos quatro elementos e o sistema de alquimia, mas alertam novatos sobre a dificuldade implacável.",
+  "pub": "Sega",
+  "reception_en": "Reviews in 1992 praised its moody dark-fantasy visuals and soundtrack on the Genesis, though critics noted stiff swordplay and punishing trial-and-error platforming.",
+  "reception_pt": "Análises de 1992 elogiaram o visual sombrio e a trilha envolvente no Mega Drive, ainda que tenham apontado combate duro e trechos punitivos de tentativa e erro.",
+  "sources": "Libretro DB · Wikipedia (Chakan)",
+  "story_en": "Published by Sega in 1992 (and also adapted for Game Gear), Chakan: The Forever Man is based on Robert A. Kraus's independent comic series. Cursed by Death with eternal life until he eradicates four supernatural evils, Chakan leaps through elemental planes armed with twin swords, grappling hooks, and magical potions brewed from collected vials. Its bleak tone, haunting audio, and punishing gauntlet forged a lasting cult reputation.",
+  "story_pt": "Publicado pela Sega em 1992 (com versão irmã para Game Gear), Chakan: The Forever Man adapta os quadrinhos independentes de Robert A. Kraus. Amaldiçoado pela própria Morte a viver eternamente até destruir quatro grandes males sobrenaturais, Chakan atravessa planos elementais armado com espadas duplas e poções alquímicas misturadas em tempo real. O clima lúgubre e o desafio extremo garantiram ao título um culto fiel no Mega Drive.",
+  "trivia_en": "A Dreamcast sequel titled Chakan: The Forever Man entered early development in the late 1990s before being cancelled—with ideas from the project reportedly inspiring Blood Omen 2.",
+  "trivia_pt": "Uma continuação para o Dreamcast chegou a ser desenvolvida no fim dos anos 1990 antes do cancelamento, com parte de sua equipe e ideias ligadas depois a Blood Omen 2.",
+  "x_to_y": [
+    {
+      "game": "Castlevania: Bloodlines",
+      "reason_en": "Channels matching gothic dread, monstrous bosses, and demanding 16-bit Genesis action.",
+      "reason_pt": "Transmite o mesmo clima gótico sombrio, chefes monstruosos e ação exigente no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shinobi III: Return of the Ninja Master",
+      "reason_en": "Offers razor-sharp Genesis blade action and acrobatics with far tighter, smoother controls.",
+      "reason_pt": "Entrega ação acrobática e golpes de espada afiados no Mega Drive com controles muito mais fluidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Chakan",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

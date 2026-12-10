@@ -1,0 +1,36 @@
+{
+  "dev": "Technosoft",
+  "genre": "Shoot'em Up",
+  "hook_en": "Switch from free-roaming top-down base raids to blistering side-scrolling dogfights in this Genesis launch classic.",
+  "hook_pt": "Alterne entre ataques aéreos livres vistos de cima e combates laterais intensos neste clássico da estreia do Mega Drive.",
+  "id": "sega_thunder_force_ii",
+  "player_en": "Shmup veterans respect its early 16-bit technical polish and fierce challenge, even while acknowledging its sequel perfected the side-scrolling side.",
+  "player_pt": "Veteranos de shmups respeitam o capricho técnico logo no início da geração e o desafio firme, mesmo reconhecendo que a sequência refinou o formato lateral.",
+  "pub": "Sega",
+  "reception_en": "Praised as one of the standout Genesis launch titles in 1989, showcasing crisp 16-bit parallax scrolling, punchy FM synth music, and intense action.",
+  "reception_pt": "Elogiado como um dos grandes destaques no lançamento do Mega Drive em 1989, exibindo rolagem paralaxe nítida, música em FM marcante e ação intensa.",
+  "sources": "Libretro DB · Wikipedia (Thunder Force II)",
+  "story_en": "First launched by Technosoft on Japan's Sharp X68000 computer in October 1988, Thunder Force II was ported to the Mega Drive in 1989 and served as one of the six North American Genesis launch titles. Alternating between 360-degree overhead base-destruction maps and brisk horizontal shooter corridors, players pilot the Exceliza starfighter against the ORN Empire. It set the technical bar early for console shmups.",
+  "story_pt": "Lançado originalmente pela Technosoft no computador japonês Sharp X68000 em outubro de 1988, Thunder Force II chegou ao Mega Drive em 1989 e integrou os seis títulos de lançamento do Genesis nos EUA. Alternando entre mapas livres em 360 graus para destruir bases e corredores de tiro horizontal, você pilota o caça Exceliza contra o Império ORN. O jogo estabeleceu cedo o padrão técnico dos jogos de nave no console.",
+  "trivia_en": "After Thunder Force II, Technosoft dropped the top-down stages entirely in Thunder Force III and IV, locking in the purely horizontal style that defined the series' peak.",
+  "trivia_pt": "Depois de Thunder Force II, a Technosoft abandonou as fases vistas de cima em Thunder Force III e IV, consolidando o estilo puramente horizontal que marcou o auge da série.",
+  "x_to_y": [
+    {
+      "game": "Thunder Force III",
+      "reason_en": "Streamlines the formula into pure, relentless horizontal arcade shooting with iconic Genesis music.",
+      "reason_pt": "Foca a fórmula apenas em fases horizontais intensas, com trilha sonora icônica do Mega Drive.",
+      "type": "series"
+    },
+    {
+      "game": "Gaiares",
+      "reason_en": "Another tough, flashy early-1990s Genesis horizontal shmup loaded with inventive weapon-stealing mechanics.",
+      "reason_pt": "Outro shmup horizontal marcante e exigente do Mega Drive com mecânica criativa de roubar armas inimigas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Thunder Force II",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

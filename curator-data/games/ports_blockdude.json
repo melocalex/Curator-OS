@@ -1,0 +1,37 @@
+{
+  "dev": "Brandon Sterner / Community Ports",
+  "genre": "Homebrew / Port",
+  "hook_en": "Stack, carry, and rearrange heavy stone blocks to reach the exit door in this brain-teasing calculator legend.",
+  "hook_pt": "Empilhe, carregue e reorganize blocos de pedra pesados para alcançar a saída nesta lenda dos quebra-cabeças de calculadora.",
+  "id": "ports_blockdude",
+  "player_en": "Students of the 2000s and puzzle fans alike adore its deceptively tricky single-screen levels and instant reset-and-retry loop.",
+  "player_pt": "Estudantes dos anos 2000 e fãs de quebra-cabeças adoram suas fases de tela única enganosamente difíceis e o ciclo rápido de tentar de novo.",
+  "pub": "Detached Solutions / Homebrew Port",
+  "reception_en": "Became one of the most iconic TI-83/84 graphing-calculator games ever made, inspiring dozens of faithful open-source ports to handheld consoles and PCs.",
+  "reception_pt": "Tornou-se um dos jogos mais icônicos já feitos para calculadoras gráficas TI-83/84, inspirando dezenas de portes fiéis de código aberto para portáteis e PCs.",
+  "release_date": "2000",
+  "sources": "Retro handheld homebrew port catalog; TI graphing calculator game archives",
+  "story_en": "Originally created by Brandon Sterner (Detached Solutions) for Texas Instruments TI-83/84 graphing calculators, Blockdude became an underground classroom obsession. Because your little hero can only climb one block high and carry one block at a time, every level turns into a tight spatial puzzle—a formula later recreated in crisp color SDL ports for retro handhelds.",
+  "story_pt": "Criado originalmente por Brandon Sterner (Detached Solutions) para calculadoras gráficas TI-83/84 da Texas Instruments, Blockdude virou febre nas salas de aula. Como o pequeno herói só sobe um bloco de altura e carrega um bloco por vez, cada fase vira um enigma espacial preciso — fórmula depois recriada em portes coloridos para portáteis retrô.",
+  "trivia_en": "Millions of high school math students first played Blockdude tucked inside their calculator's MirageOS or Ion shell instead of paying attention to algebra!",
+  "trivia_pt": "Milhões de estudantes de matemática conheceram Blockdude escondido nos menus MirageOS ou Ion da calculadora em vez de prestar atenção à aula de álgebra!",
+  "x_to_y": [
+    {
+      "game": "Hex-a-hop",
+      "reason_en": "Pure, compact spatial logic puzzling where every single step counts.",
+      "reason_pt": "Quebra-cabeça espacial puro e compacto em que cada passo conta.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "2048",
+      "reason_en": "Another ultra-minimalist logic hit widely ported across handhelds for quick brain workouts.",
+      "reason_pt": "Outro sucesso lógico ultraminimalista amplamente portado para exercícios rápidos de raciocínio.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Blockdude",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

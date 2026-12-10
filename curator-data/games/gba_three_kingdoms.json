@@ -1,0 +1,37 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy / Role-playing (RPG)",
+  "hook_en": "Command legendary warlords, manage provinces, and unify ancient China in Koei's classic handheld strategy epic.",
+  "hook_pt": "Comande senhores da guerra lendários, administre províncias e unifique a China antiga neste clássico estratégico da Koei.",
+  "id": "gba_three_kingdoms",
+  "player_en": "Grand-strategy fans appreciate having deep diplomacy, officer recruitment, and tactical turn-based battles tucked into a GBA cartridge.",
+  "player_pt": "Fãs de grande estratégia valorizam ter diplomacia profunda, recrutamento de oficiais e batalhas em turnos na palma da mão no GBA.",
+  "pub": "Koei",
+  "reception_en": "Well regarded among Japanese strategy players as a faithful portable adaptation of Koei's long-running Romance of the Three Kingdoms series.",
+  "reception_pt": "Bem visto pelos jogadores de estratégia japoneses como uma adaptação portátil fiel da duradoura série Romance of the Three Kingdoms da Koei.",
+  "release_date": "2001-11-30",
+  "sources": "Historical Game Catalog · Koei GBA Series Reference (Sangokushi)",
+  "story_en": "\"Three Kingdoms\" corresponds in Chinese-indexed GBA catalogs to Koei's Romance of the Three Kingdoms (Sangokushi) on Game Boy Advance—most notably 2001's Sangokushi (based on Sangokushi IV). Players take the role of Han-era warlords balancing internal economics, alliances, and turn-based siege warfare across China.",
+  "story_pt": "\"Three Kingdoms\" corresponde, em catálogos de GBA indexados em chinês, à série Romance of the Three Kingdoms (Sangokushi) da Koei no portátil — com destaque para Sangokushi (2001, baseado em Sangokushi IV). Os jogadores assumem o papel de senhores da guerra da era Han equilibrando economia, alianças e cercos estratégicos em turnos pela China.",
+  "trivia_en": "Koei brought several classic 1990s Three Kingdoms strategy and tactical-RPG entries to the GBA in Japan, though most never received official English releases.",
+  "trivia_pt": "A Koei levou vários clássicos de estratégia e RPG tático dos Três Reinos dos anos 90 para o GBA no Japão, embora a maioria nunca tenha recebido tradução oficial para o inglês.",
+  "x_to_y": [
+    {
+      "game": "Sangokushi Koumeiden",
+      "reason_en": "Koei's tactical RPG spin-off centered specifically on strategist Zhuge Liang.",
+      "reason_pt": "O RPG tático derivado da Koei focado especificamente no estrategista Zhuge Liang.",
+      "type": "series"
+    },
+    {
+      "game": "Nobunaga's Ambition",
+      "reason_en": "Koei's sister historical grand-strategy series set in feudal Japan.",
+      "reason_pt": "A série irmã de estratégia histórica da Koei ambientada no Japão feudal.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Three Kingdoms",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

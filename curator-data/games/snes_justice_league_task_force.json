@@ -1,0 +1,43 @@
+{
+  "dev": "Blizzard Entertainment",
+  "genre": "Fighting / Action",
+  "hook_en": "Pit Superman, Batman, Wonder Woman, and Darkseid against each other in DC's 16-bit one-on-one fighting clash!",
+  "hook_pt": "Coloque Superman, Batman, Mulher-Maravilha e Darkseid frente a frente neste duelo de luta 16 bits da DC Comics!",
+  "id": "snes_justice_league_task_force",
+  "player_en": "DC fans appreciate seeing nine iconic heroes and villains in detailed sprites, though fighting-game veterans note stiff hitboxes and unbalanced specials.",
+  "player_pt": "Fãs da DC curtem ver nove heróis e vilões clássicos em sprites detalhados, embora veteranos de jogos de luta apontem hitboxes rígidos e golpes desbalanceados.",
+  "pub": "Acclaim",
+  "reception_en": "Released in 1995, Justice League Task Force received mixed reviews—praised for its DC roster and crisp character art, yet critiqued for lagging behind Street Fighter II and Mortal Kombat in combat feel.",
+  "reception_pt": "Lançado em 1995, Justice League Task Force teve recepção mista: elogiado pelo elenco da DC e pelo visual dos personagens, mas criticado por ficar atrás de Street Fighter II e Mortal Kombat na fluidez do combate.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Justice League Task Force (video game))",
+  "story_en": "Published by Acclaim and Sunsoft in 1995, the SNES edition of Justice League Task Force was developed by Blizzard Entertainment (while Condor, later Blizzard North, built the Genesis version). Players choose from six Justice League champions—Superman, Batman, Wonder Woman, Flash, Aquaman, and Green Arrow—to uncover robot clones and defeat Brainiac and Darkseid.",
+  "story_pt": "Publicado pela Acclaim e Sunsoft em 1995, Justice League Task Force teve sua versão de SNES desenvolvida pela Blizzard Entertainment (enquanto a Condor, futura Blizzard North, fez a de Mega Drive). Os jogadores escolhem entre seis heróis — Superman, Batman, Mulher-Maravilha, Flash, Aquaman e Arqueiro Verde — para investigar clones robóticos e enfrentar Brainiac e Darkseid.",
+  "trivia_en": "This was one of the last console fighters Blizzard Entertainment crafted just as Warcraft was turning the studio into a PC strategy powerhouse.",
+  "trivia_pt": "Este foi um dos últimos jogos de luta para consoles desenvolvidos pela Blizzard Entertainment, justamente na época em que Warcraft consolidava o estúdio nos PCs.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+      "reason_en": "A much tighter licensed 16-bit one-on-one fighter on the Super Nintendo.",
+      "reason_pt": "Um jogo de luta 1x1 licenciado muito mais refinado e técnico no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mighty Morphin Power Rangers: The Fighting Edition",
+      "reason_en": "Another mid-90s SNES tournament fighter pitting iconic pop-culture titans head-to-head.",
+      "reason_pt": "Outro jogo de luta de meados dos anos 90 no SNES colocando ícones frente a frente.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Death and Return of Superman",
+      "reason_en": "Blizzard's other mid-90s DC Comics adaptation on the Super Nintendo.",
+      "reason_pt": "Outra adaptação de quadrinhos da DC feita pela Blizzard para o Super Nintendo nos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Justice League Task Force",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

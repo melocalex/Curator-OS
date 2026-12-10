@@ -1,0 +1,43 @@
+{
+  "dev": "Anco",
+  "genre": "Sports",
+  "hook_en": "Take the dugout clipboard, scout transfers, and guide your football club up the English league ladder with Kevin Keegan!",
+  "hook_pt": "Assuma a prancheta técnica, negocie transferências e leve seu clube ao topo da liga inglesa ao lado de Kevin Keegan!",
+  "id": "snes_kevin_keegan_s_player_manager",
+  "player_en": "European retro football fans fondly recall its addictive squad-building loop and fast match simulation, bridging the gap between Kick Off and modern football sims.",
+  "player_pt": "Fãs europeus de futebol retrô lembram com carinho do ciclo viciante de montar elencos e simular partidas, fazendo a ponte entre Kick Off e os simuladores modernos.",
+  "pub": "Imagineer",
+  "reception_en": "Released in Europe in 1993, Kevin Keegan's Player Manager drew praise from British press for squeezing deep club-management spreadsheets and playable Kick Off-style matches onto a SNES cart.",
+  "reception_pt": "Lançado na Europa em 1993, Kevin Keegan's Player Manager foi elogiado pela imprensa britânica por reunir gestão profunda de clube e partidas jogáveis no estilo Kick Off em um cartucho de SNES.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Kevin Keegan's Player Manager)",
+  "story_en": "Developed by British studio Anco Software and published by Imagineer in 1993, Kevin Keegan's Player Manager brings Dino Dini's hit Player Manager concept to the Super Nintendo. Playing as a manager-on-the-pitch, you adjust formations, manage finances, sign new talent, and either simulate fixtures or take direct control during top-down matches.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Anco Software e publicado pela Imagineer em 1993, Kevin Keegan's Player Manager leva o famoso conceito de Player Manager ao Super Nintendo. No papel de técnico e jogador em campo, você define táticas, cuida das finanças, contrata reforços e escolhe entre simular jogos ou controlar o time na visão aérea.",
+  "trivia_en": "In Germany, the same SNES cartridge was localized under the name of Bayern Munich and national team legend Karl-Heinz Rummenigge as K. H. Rummenigge's Player Manager.",
+  "trivia_pt": "Na Alemanha, o mesmo cartucho de SNES foi lançado com o nome do craque Karl-Heinz Rummenigge, intitulado K. H. Rummenigge's Player Manager.",
+  "x_to_y": [
+    {
+      "game": "Kick Off",
+      "reason_en": "Anco's foundational top-down football action game that shares its on-pitch engine.",
+      "reason_pt": "O jogo de futebol com visão aérea da Anco que empresta sua base em campo.",
+      "type": "series"
+    },
+    {
+      "game": "Kick Off 3 - European Challenge",
+      "reason_en": "Later Anco SNES football entry focusing on side-on action across European tournaments.",
+      "reason_pt": "Capítulo posterior da Anco no SNES focado em ação lateral em torneios europeus.",
+      "type": "series"
+    },
+    {
+      "game": "Super Soccer",
+      "reason_en": "Offers a breezy, arcade-first 16-bit take on international football tournaments.",
+      "reason_pt": "Oferece uma abordagem mais arcade e direta do futebol internacional nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Kevin Keegan's Player Manager",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Sports",
+  "hook_en": "Bring Namco's Prime Goal arcade soccer formula to European clubs and leagues on SNES.",
+  "hook_pt": "Leve a fórmula arcade de Prime Goal da Namco para clubes e ligas europeias no Super Nintendo.",
+  "id": "snes_90_minutes_european_prime_goal",
+  "player_en": "PAL collectors recognize it as an accessible arcade-leaning pitch alternative alongside International Superstar Soccer.",
+  "player_pt": "Colecionadores da região PAL o lembram como uma alternativa arcade acessível ao lado de International Superstar Soccer.",
+  "pub": "Namco",
+  "reception_en": "Received decent reviews in Europe for brisk controls and Mode 7 pitch angles, though overshadowed by Konami's dominant ISS series.",
+  "reception_pt": "Recebeu críticas razoáveis na Europa pelos controles ágeis e câmera com efeitos Mode 7, embora ofuscado pela força da série ISS da Konami.",
+  "sources": "Libretro DB",
+  "story_en": "Released in Europe in 1995 as a localization of Namco's J-League Super Soccer '95, 90 Minutes: European Prime Goal adapts the Prime Goal engine for European teams. With an angled camera, crisp passes, and tournament cups, it delivered brisk arcade-style football late in the SNES lifecycle.",
+  "story_pt": "Lançado na Europa em 1995 como adaptação de J-League Super Soccer '95 da Namco, 90 Minutes: European Prime Goal traz o motor da série Prime Goal para equipes europeias. Com câmera angulada, passes diretos e torneios de copa, entregou futebol arcade veloz na reta final do SNES.",
+  "trivia_en": "It was one of the few entries in Namco's Japan-popular Prime Goal franchise to be localized specifically for European football fans.",
+  "trivia_pt": "Foi um dos poucos capítulos da popular série japonesa Prime Goal da Namco adaptados especialmente para o público europeu de futebol.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer",
+      "reason_en": "Konami's undisputed 16-bit SNES football heavyweight.",
+      "reason_pt": "O incontestável gigante do futebol em 16 bits da Konami no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Soccer",
+      "reason_en": "Early SNES vertical-pitch classic with vibrant arcade energy.",
+      "reason_pt": "Clássico inicial de campo vertical do SNES com energia arcade vibrante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "90 Minutes - European Prime Goal",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

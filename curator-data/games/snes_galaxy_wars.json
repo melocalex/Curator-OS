@@ -1,0 +1,37 @@
+{
+  "dev": "C-Lab",
+  "genre": "Action / Shooter",
+  "hook_en": "Blast alien invaders with homing missiles and 16-bit power-ups in this Super Famicom revival of Taito's 1979 arcade shooter.",
+  "hook_pt": "Destrua invasores espaciais com mísseis guiados e power-ups 16-bit nesta releitura do clássico arcade de 1979 da Taito no Super Famicom.",
+  "id": "snes_galaxy_wars",
+  "player_en": "Shmup historians enjoy comparing the faithful 1979 fixed-shooter mode directly against the souped-up 16-bit Arrange mode.",
+  "player_pt": "Historiadores de shoot 'em up adoram comparar o modo fiel ao fliperama de 1979 com o modo Arrange turbinado em 16 bits.",
+  "pub": "Imagineer",
+  "reception_en": "Released exclusively in Japan in 1995, it was regarded as a quaint nostalgic throwback—faithful to its 1979 roots, though very slight for a mid-90s cartridge.",
+  "reception_pt": "Lançado exclusivamente no Japão em 1995, foi visto como um resgate nostálgico simpático — fiel às origens de 1979, porém bastante simples para um cartucho de meados dos anos 90.",
+  "release_date": "1995-03-17",
+  "sources": "Libretro DB · Wikipedia (Galaxy Wars)",
+  "story_en": "Developed by C-Lab and published by Imagineer exclusively in Japan in 1995, Galaxy Wars revives Universal and Taito's 1979 Space Invaders-era coin-op. Unlike basic shooters of the 1970s, the original allowed players to steer shots left and right mid-flight—and the Super Famicom edition adds an enhanced Arrange mode with bosses, power-ups, and two-player action.",
+  "story_pt": "Desenvolvido pela C-Lab e publicado pela Imagineer exclusivamente no Japão em 1995, Galaxy Wars revive o arcade de 1979 da Universal e Taito da era de Space Invaders. Diferente de shooters básicos dos anos 70, o original permitia guiar os tiros para os lados em pleno voo — e a edição de Super Famicom adiciona um modo Arrange com chefes, power-ups e suporte a dois jogadores.",
+  "trivia_en": "The 1979 arcade original was one of the very first shooters where steering your fired rocket after launch was a core tactic.",
+  "trivia_pt": "O fliperama original de 1979 foi um dos primeiros shooters em que controlar a trajetória do míssil após o disparo era parte central da tática.",
+  "x_to_y": [
+    {
+      "game": "Space Invaders: The Original Game",
+      "reason_en": "Taito's own Super Famicom package preserving the landmark 1978 alien-wave shooter.",
+      "reason_pt": "O pacote oficial da Taito no Super Famicom que preserva o marco de 1978 dos invasores espaciais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cosmo Gang the Video",
+      "reason_en": "Namco's colorful Super Famicom fixed shooter blending Galaga energy with bright 16-bit polish.",
+      "reason_pt": "O colorido fixed shooter da Namco no Super Famicom que une a energia de Galaga ao polimento 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Galaxy Wars",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

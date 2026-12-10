@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Racing",
+  "hook_en": "Lean into sweeping 16-bit corners, hit turbo on the straights, and build a superbike career across four continents.",
+  "hook_pt": "Incline a moto nas curvas em 16 bits, acione o turbo nas retas e construa uma carreira pelas pistas de quatro continentes.",
+  "id": "sega_super_hang_on",
+  "player_en": "Retro racers love the Genesis-exclusive Original Mode, where winning prize money upgrades parts, mechanics, and sponsors.",
+  "player_pt": "Pilotos retrô adoram o Modo Original exclusivo do Mega Drive, onde o dinheiro das corridas compra peças, mecânicos e patrocinadores.",
+  "pub": "Sega",
+  "reception_en": "Well received as an early Genesis showcase that delivered blistering arcade speed alongside surprising console career depth.",
+  "reception_pt": "Bem recebido como um cartão de visitas inicial do Mega Drive, unindo velocidade de fliperama a uma surpreendente profundidade no modo carreira.",
+  "sources": "Libretro DB · Wikipedia (Super Hang-On)",
+  "story_en": "Following its 1987 arcade triumph as the sequel to Hang-On, Sega brought Super Hang-On to the Genesis/Mega Drive in 1989. Alongside the four global arcade courses—Africa, Asia, Americas, and Europe—the home version introduced Original Mode, turning quarter-munching time trials into a multi-season career of bike maintenance and rival duels. Holding the turbo button above 280 km/h still captures pure late-1980s Sega arcade adrenaline.",
+  "story_pt": "Após o sucesso nos fliperamas em 1987 como sequência de Hang-On, a Sega trouxe Super Hang-On para o Mega Drive em 1989. Além dos quatro circuitos mundiais do arcade — África, Ásia, Américas e Europa —, a versão caseira trouxe o Modo Original, transformando a corrida contra o relógio em uma carreira com manutenção de peças e rivais. Segurar o turbo acima de 280 km/h ainda entrega pura adrenalina arcade da Sega.",
+  "trivia_en": "Super Hang-On was later included on Sega's famous Mega Drive 6-Pak compilation cartridge, introducing its iconic \"Outride a Crisis\" soundtrack to millions of players.",
+  "trivia_pt": "Super Hang-On integrou posteriormente o famoso cartucho coletânea 6-Pak do Mega Drive, apresentando a icônica faixa \"Outride a Crisis\" a milhões de jogadores.",
+  "x_to_y": [
+    {
+      "game": "OutRun",
+      "reason_en": "Sega's sister arcade racer offering sun-soaked supercar drifting and iconic radio tracks.",
+      "reason_pt": "O irmão espiritual da Sega nos fliperamas, com supercarro, curvas ensolaradas e trilha lendária.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Road Rash",
+      "reason_en": "Brings high-speed Genesis motorcycle racing into gritty, rule-free highway brawls.",
+      "reason_pt": "Leva a velocidade das motos no Mega Drive para disputas sujas e cheias de golpes nas estradas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Super Hang-On",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

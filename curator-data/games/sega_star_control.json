@@ -1,0 +1,36 @@
+{
+  "dev": "Toys For Bob",
+  "genre": "Strategy",
+  "hook_en": "Command starfleets across contested constellations and settle galactic wars in fierce one-on-one ship duels.",
+  "hook_pt": "Comande frotas estelares por constelações disputadas e decida guerras galácticas em duelos intensos entre naves.",
+  "id": "sega_star_control",
+  "player_en": "Players rave about the asymmetric alien vessels and the thrilling Super Melee mode that turns strategy fans into arcade dogfighters.",
+  "player_pt": "Jogadores exaltam as naves alienígenas assimétricas e o empolgante modo Super Melee, que transforma estrategistas em pilotos de duelo espacial.",
+  "pub": "Ballistic",
+  "reception_en": "Praised upon release for translating deep PC sci-fi strategy and Spacewar!-style combat smoothly onto the 16-bit Sega console.",
+  "reception_pt": "Elogiado no lançamento por adaptar com fluidez a estratégia espacial de PC e o combate estilo Spacewar! para o console de 16 bits da Sega.",
+  "sources": "Libretro DB · Wikipedia (Star Control) · Wikipedia PT",
+  "story_en": "Created by Paul Reiche III and Fred Ford at Toys for Bob for MS-DOS and Amiga in 1990, Star Control arrived on the Sega Genesis in 1991 via Accolade's Ballistic label. Set amid a cosmic war between the Alliance of Free Stars and the Ur-Quan Hierarchy, it pairs turn-based galactic maneuvering with real-time ship-to-ship arcade combat. Each race fields distinctive ships with wildly different weapons, speeds, and tactical quirks.",
+  "story_pt": "Criado por Paul Reiche III e Fred Ford na Toys for Bob para MS-DOS e Amiga em 1990, Star Control chegou ao Mega Drive em 1991 pelo selo Ballistic da Accolade. Ambientado na guerra cósmica entre a Aliança das Estrelas Livres e a Hierarquia Ur-Quan, o jogo combina manobras estratégicas por turnos com combates de nave em tempo real. Cada raça pilota embarcações únicas com armas, velocidades e truques táticos bem distintos.",
+  "trivia_en": "Star Control's 14-ship combat roster drew inspiration from the 1962 mainframe classic Spacewar!, even featuring gravitational pull around planets.",
+  "trivia_pt": "O elenco de 14 naves de Star Control foi inspirado no clássico de mainframe Spacewar! de 1962, incluindo a gravidade dos planetas no centro da arena.",
+  "x_to_y": [
+    {
+      "game": "Star Control II",
+      "reason_en": "Expands the universe into an acclaimed space adventure RPG with unforgettable alien diplomacy.",
+      "reason_pt": "Expande o universo para um aclamado RPG de aventura espacial com diplomacia alienígena inesquecível.",
+      "type": "series"
+    },
+    {
+      "game": "Herzog Zwei",
+      "reason_en": "Another trailblazing Genesis strategy-action hybrid built around fast tactical thinking and unit combat.",
+      "reason_pt": "Outro híbrido pioneiro de estratégia e ação no Mega Drive focado em raciocínio tático rápido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Star Control",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

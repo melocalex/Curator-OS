@@ -1,0 +1,42 @@
+{
+  "dev": "Casady & Greene / NovaLogic",
+  "genre": "Action",
+  "hook_en": "Dart around enemy waves, scoop up glowing crystals, and blast through the exit gate before time runs out.",
+  "hook_pt": "Desvie de ondas inimigas, recolha cristais brilhantes e atravesse o portal de saída antes do fim neste clássico frenético.",
+  "id": "gb_crystal_quest",
+  "player_en": "Arcade purists enjoy its intense Geometry Wars-precursor score-chasing energy, though the Game Boy screen gets tight during chaotic waves.",
+  "player_pt": "Puristas de arcade curtem a energia frenética de busca por recordes — precursora de Geometry Wars —, embora a tela do Game Boy aperte nas ondas caóticas.",
+  "pub": "Data East / Pocket Money Software",
+  "reception_en": "Praised for translating the addictive Mac arcade loop onto handheld, though reviewers missed the original's mouse-driven precision and color flair.",
+  "reception_pt": "Elogiado por levar o loop viciante de arcade do Mac ao portátil, embora analistas sentissem falta da precisão do mouse e das cores do original.",
+  "sources": "Libretro DB · Wikipedia (Crystal Quest)",
+  "story_en": "Created by Patrick Buckland in 1987 as a landmark Macintosh II color showcase, Crystal Quest made its way to the monochrome Game Boy in 1991. Players pilot a nimble starship around single-screen arenas, vacuuming up every crystal to open the bottom exit portal while fending off weird alien nasties and mines with limited smart bombs. Despite losing its mouse controls for a D-pad, the pure arcade risk-reward rush remained intact.",
+  "story_pt": "Criado por Patrick Buckland em 1987 como vitrine colorida do Macintosh II, Crystal Quest chegou ao Game Boy monocromático em 1991. O jogador pilota uma nave ágil em arenas de tela única, recolhendo todos os cristais para abrir o portal de saída inferior enquanto enfrenta alienígenas e minas com bombas especiais limitadas. Mesmo trocando o mouse pelo direcional digital, a adrenalina pura de arcade permaneceu viva.",
+  "trivia_en": "In its 1987 Macintosh II debut, Crystal Quest was famously the very first game to support the computer's new color display capabilities.",
+  "trivia_pt": "Em sua estreia de 1987 no Macintosh II, Crystal Quest ficou famoso por ser o primeiro jogo compatível com os novos recursos de tela colorida do computador.",
+  "x_to_y": [
+    {
+      "game": "Crystal Quest (Macintosh)",
+      "reason_en": "The 1987 computer original boasting razor-sharp mouse steering and pioneering Macintosh II color.",
+      "reason_pt": "O original de 1987 para computador com controle preciso pelo mouse e cores pioneiras no Macintosh II.",
+      "type": "series"
+    },
+    {
+      "game": "Asteroids (GB)",
+      "reason_en": "Delivers similarly pure, momentum-based 360-degree arena shooting on the original Game Boy.",
+      "reason_pt": "Entrega tiroteio espacial em 360 graus igualmente puro e baseado em inércia no Game Boy original.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Solar Striker",
+      "reason_en": "Fast, minimalist early Game Boy arcade shooting focused purely on high scores and dodging waves.",
+      "reason_pt": "Tiro arcade rápido e minimalista do início do Game Boy, focado em recordes e desvio de ondas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Crystal Quest",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

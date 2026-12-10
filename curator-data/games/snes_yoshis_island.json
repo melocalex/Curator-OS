@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Platformer",
+  "hook_en": "Hand-drawn crayon charm meets Super FX 2 magic as a relay of Yoshis carry Baby Mario across a whimsical, inventive island.",
+  "hook_pt": "Arte em giz de cera encontra a magia do chip Super FX 2 enquanto os Yoshis protegem o Bebê Mario por uma ilha criativa e encantadora.",
+  "id": "snes_yoshis_island",
+  "player_en": "Completionists chase 100-point stage scores by collecting every flower and red coin, praising the egg-aiming rhythm and imaginative boss fights.",
+  "player_pt": "Quem busca 100% persegue todas as flores e moedas vermelhas de cada fase, elogiando a mira com ovos e chefes inventivos.",
+  "pub": "Nintendo",
+  "reception_en": "Critics and players hailed its bold pastel aesthetic and creative level gimmicks as a timeless showcase of late-generation 2D artistry on the SNES.",
+  "reception_pt": "Crítica e público celebraram seu visual pastel ousado e fases cheias de invenções como uma obra-prima atemporal da arte 2D no SNES.",
+  "sources": "Libretro DB · Wikipedia (Yoshi's Island)",
+  "story_en": "When the market was rushing toward pre-rendered 3D visuals after Donkey Kong Country, Shigeru Miyamoto's team doubled down on a handcrafted storybook look. Powered by the Super FX 2 chip for rotating platforms and morphing boss sprites, Yoshi's Island tasked players with fluttering, aiming eggs, and keeping Baby Mario safe on Yoshi's back. Its playful transformations—from helicopter to mole tank—kept every level surprising.",
+  "story_pt": "Quando o mercado corria atrás de gráficos pré-renderizados após Donkey Kong Country, a equipe de Miyamoto apostou em um visual artesanal de livro ilustrado. Com o chip Super FX 2 escalando e rotacionando sprites e chefes gigantes, o jogo colocava Yoshi para planar, mirar ovos e proteger Bebê Mario nas costas. As transformações em helicóptero, escavadeira e carro mantinham o ritmo sempre surpreendente.",
+  "trivia_en": "Instead of a traditional health bar, taking a hit knocks Baby Mario into a floating bubble, giving you a frantic countdown to catch him before Kamek's Toadies swoop in.",
+  "trivia_pt": "Em vez de barra de energia comum, levar um golpe solta Bebê Mario em uma bolha flutuante, abrindo uma contagem regressiva tensa para resgatá-lo antes dos capangas de Kamek.",
+  "x_to_y": [
+    {
+      "game": "Super Mario World",
+      "reason_en": "Introduced Yoshi as Mario's steed and established the SNES platforming foundation.",
+      "reason_pt": "Apresentou Yoshi como companheiro de Mario e firmou a base de plataforma da série no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby Super Star",
+      "reason_en": "Another late-SNES platformer bursting with expressive sprites, transformations, and joyful pacing.",
+      "reason_pt": "Outro plataforma de fim de geração do SNES repleto de sprites expressivos, transformações e carisma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Mario World 2: Yoshi's Island",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

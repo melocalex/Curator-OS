@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Card Battle / RPG",
+  "hook_en": "Build your deck, summon monsters, and duel rivals in this Chinese-titled GBA collectible card adventure!",
+  "hook_pt": "Monte seu baralho, invoque monstros e duele contra rivais nesta aventura de cartas colecionáveis do GBA!",
+  "id": "gba_card_duel_master_eternal_legend",
+  "player_en": "Card-battler fans enjoy the GBA era's blend of schoolyard tournament stories, booster-pack hunting, and tactical deck synergy.",
+  "player_pt": "Fãs de batalha de cartas curtem a mistura da era GBA entre torneios juvenis, abertura de pacotes e sinergia estratégica nos baralhos.",
+  "pub": "Unknown",
+  "reception_en": "Reflects the massive early-2000s trading card boom on GBA, cataloged in Chinese ROM archives as a fan-followed dueling RPG.",
+  "reception_pt": "Reflete a febre dos card games no início dos anos 2000 no GBA, registrado em acervos chineses como um RPG de duelos popular entre fãs.",
+  "sources": "Retro ROM Catalog",
+  "story_en": "\"Card Duel Master - Eternal Legend\" is a Chinese-translated catalog title from the GBA's golden era of trading card RPGs, evoking hits like Yu-Gi-Oh! and Duel Masters. Players collect cards, tweak deck ratios, and climb tournament brackets through tactical turn-based matches.",
+  "story_pt": "\"Card Duel Master - Eternal Legend\" é um título traduzido de catálogo chinês da era de ouro dos RPGs de cartas no GBA, na linha de Yu-Gi-Oh! e Duel Masters. O jogador coleciona cartas, ajusta estratégias de baralho e avança em torneios por turnos.",
+  "trivia_en": "The Game Boy Advance hosted dozens of collectible card RPGs, making \"Card Duel Master\" one of the most translated subgenres in Asian ROM lists.",
+  "trivia_pt": "O GBA recebeu dezenas de RPGs de cartas colecionáveis, tornando esse gênero um dos mais traduzidos em catálogos asiáticos de ROMs.",
+  "x_to_y": [
+    {
+      "game": "Yu-Gi-Oh! The Eternal Duelist Soul",
+      "reason_en": "Delivers a massive GBA card pool and faithful turn-based dueling rules.",
+      "reason_pt": "Entrega um acervo imenso de cartas no GBA com regras fiéis de duelo por turnos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Duel Masters: Sempai Legends",
+      "reason_en": "Blends overworld exploration with mana-driven Duel Masters card battles on GBA.",
+      "reason_pt": "Mistura exploração de mapa com batalhas de cartas baseadas em mana de Duel Masters no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Card duel master - eternal legend",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Sports",
+  "hook_en": "Chase Olympic gold across ten Lillehammer winter events, from bobsled runs to biathlon sprints.",
+  "hook_pt": "Busque o ouro olímpico em dez modalidades de inverno de Lillehammer, do bobsled ao biatlo.",
+  "id": "snes_winter_olympic_games_lillehammer_94",
+  "player_en": "Players enjoy couch-multiplayer tournaments across its varied events, though button-mashing fatigue sets in quickly during cross-country and speed skating.",
+  "player_pt": "Jogadores curtem campeonatos no sofá pela variedade de provas, embora o cansaço de apertar botões rápido apareça logo no esqui cross-country e na patinação.",
+  "pub": "U.S. Gold",
+  "reception_en": "Received modestly on consoles, commended for the breadth of official events while criticized for repetitive button-mashing mechanics in racing disciplines.",
+  "reception_pt": "Recebido de forma moderada nos consoles, elogiado pela variedade de provas oficiais e criticado pela repetição de aperto rápido de botões em provas de corrida.",
+  "sources": "Libretro DB · Wikipedia (Winter Olympics (1993 video game))",
+  "story_en": "Licensed for the 1994 XVII Olympic Winter Games in Lillehammer, Norway, U.S. Gold published Tiertex's multi-event adaptation across 16-bit consoles and home computers. The SNES edition lets up to four players compete across ten events, including downhill, slalom, giant slalom, super-G, ski jumping, freestyle moguls, biathlon, bobsled, luge, and short-track speed skating. Each discipline pairs distinct camera angles and control schemes to capture the feel of the televised Games.",
+  "story_pt": "Licenciado oficialmente para os Jogos Olímpicos de Inverno de Lillehammer 1994, na Noruega, o título da Tiertex foi publicado pela U.S. Gold em consoles de 16 bits e computadores. No SNES, até quatro jogadores competem em dez provas, como slalom, super-G, salto em esqui, moguls, biatlo, bobsled, luge e patinação de velocidade. Cada modalidade adota ângulos de câmera e esquemas de controle próprios para traduzir a variedade olímpica.",
+  "trivia_en": "It was the first official Olympic Winter Games video game licensed by the International Olympic Committee for home consoles.",
+  "trivia_pt": "Foi o primeiro jogo oficial dos Jogos Olímpicos de Inverno licenciado pelo Comitê Olímpico Internacional para consoles domésticos.",
+  "x_to_y": [
+    {
+      "game": "Olympic Summer Games",
+      "reason_en": "Follow-up multi-event Olympic package built by Tiertex for SNES.",
+      "reason_pt": "Coletânea olímpica seguinte desenvolvida pela Tiertex para o SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Winter Gold",
+      "reason_en": "Swaps traditional Olympic sprites for Super FX2 polygonal winter action.",
+      "reason_pt": "Troca os sprites tradicionais por ação poligonal de inverno com Super FX2.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Winter Olympic Games - Lillehammer '94",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

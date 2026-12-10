@@ -1,0 +1,36 @@
+{
+  "dev": "PopCap Games",
+  "genre": "Puzzle",
+  "hook_en": "Chain adjacent tiles into clever words and keep Lex the bookworm fed before fiery blocks burn the board!",
+  "hook_pt": "Ligue letras vizinhas para formar palavras e alimente a traça Lex antes que os blocos em chamas destruam o tabuleiro!",
+  "id": "gba_bookworm",
+  "player_en": "Portable puzzle fans love its pick-up-and-play vocabulary loop and high-score chase using rare letters like Q, X, and Z.",
+  "player_pt": "Fãs de quebra-cabeça adoram o ciclo imediato de montar palavras e buscar recordes usando letras raras como Q, X e Z.",
+  "pub": "Majesco",
+  "reception_en": "Praised as a faithful, addictive handheld adaptation of PopCap's hit PC word puzzler that fits short GBA sessions naturally.",
+  "reception_pt": "Elogiado como uma adaptação portátil fiel e viciante do sucesso de PC da PopCap, perfeita para partidas rápidas no GBA.",
+  "sources": "Libretro DB · Wikipedia (Bookworm (video game))",
+  "story_en": "Originally created by PopCap Games and brought to the Game Boy Advance with Majesco, Bookworm challenges players to link neighboring letter tiles into valid words. Cleared tiles make the grid collapse, rewarding longer words and uncommon letters with bonus gems while burning red tiles threaten to end the run if they reach the bottom.",
+  "story_pt": "Criado originalmente pela PopCap Games e levado ao Game Boy Advance com a Majesco, Bookworm desafia você a conectar letras adjacentes para formar palavras válidas. As peças somem e o tabuleiro desaba, premiando palavras longas e letras raras enquanto blocos flamejantes ameaçam encerrar a partida ao tocar a base.",
+  "trivia_en": "PopCap's bespectacled mascot Lex the Bookworm later starred in Bookworm Adventures, mixing word building with RPG battles.",
+  "trivia_pt": "O mascote de óculos Lex, o verme leitor da PopCap, ganhou depois o spin-off Bookworm Adventures misturando palavras e batalhas de RPG.",
+  "x_to_y": [
+    {
+      "game": "Bookworm Adventures",
+      "reason_en": "Turns the exact same word-linking core into an RPG battle quest.",
+      "reason_pt": "Transforma a mesma mecânica de formar palavras em uma aventura de batalhas em RPG.",
+      "type": "series"
+    },
+    {
+      "game": "ChuChu Rocket!",
+      "reason_en": "Another brisk, endlessly replayable GBA puzzle gem ideal for quick handheld bursts.",
+      "reason_pt": "Outra joia de quebra-cabeça ágil e rejogável no GBA, ideal para partidas rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Bookworm",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

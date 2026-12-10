@@ -1,0 +1,36 @@
+{
+  "dev": "T&E Soft",
+  "genre": "Sports",
+  "hook_en": "Tee off along California's breathtaking coastal cliffs in T&E Soft's landmark 1992 3D-rendered SNES golf simulation.",
+  "hook_pt": "Dê sua tacada à beira dos penhascos da Califórnia no marcante simulador de golfe com visual 3D da T&E Soft de 1992.",
+  "id": "snes_true_golf_classics_pebble_beach_golf_links",
+  "player_en": "Golf sim fans still admire its remarkably detailed 16-bit polygon-style courses, authentic wind physics, and serene coastal atmosphere.",
+  "player_pt": "Fãs de simulação de golfe ainda admiram os campos surpreendentemente detalhados para um 16 bits, a física realista do vento e a atmosfera serena da costa californiana.",
+  "pub": "T&E Soft",
+  "reception_en": "Widely praised at launch as one of the most technically impressive and authentic console golf simulations of the early 16-bit era.",
+  "reception_pt": "Amplamente elogiado no lançamento como uma das simulações de golfe mais realistas e tecnicamente impressionantes do início da era 16 bits nos consoles.",
+  "sources": "Libretro DB · Wikipedia (True Golf Classics: Pebble Beach Golf Links)",
+  "story_en": "Developed and published by Japanese golf-sim specialists T&E Soft in 1992, Pebble Beach Golf Links brought one of America's most famous oceanfront courses faithfully to the Super Nintendo. Using clever 3D perspective calculations to map every bunker, slope, and ocean breeze across all 18 real-world holes, it replaced arcade simplicity with genuine club selection, stance adjustments, and green reading. Follow-up releases brought the series to Genesis, PC-98, and later 32-bit platforms.",
+  "story_pt": "Desenvolvido e publicado em 1992 pela T&E Soft, especialista japonesa em golfe virtual, Pebble Beach Golf Links recriou com fidelidade um dos campos litorâneos mais famosos dos Estados Unidos no Super Nintendo. Calculando perspectivas em estilo 3D para representar cada declive, banca de areia e rajada de vento nos 18 buracos reais, o jogo apostou em escolha precisa de tacos, postura e leitura cuidadosa do green. O sucesso abriu caminho para conversões no Mega Drive e em consoles de 32 bits.",
+  "trivia_en": "T&E Soft actually sent survey teams to photograph and measure the real Pebble Beach course in California so every tree, slope, and ocean hazard matched reality.",
+  "trivia_pt": "A T&E Soft enviou uma equipe até a Califórnia para fotografar e medir o campo real de Pebble Beach, garantindo que cada árvore, declive e penhasco correspondesse à realidade.",
+  "x_to_y": [
+    {
+      "game": "True Golf Classics: Waialae Country Club",
+      "reason_en": "T&E Soft's Hawaiian follow-up built on the exact same realistic 16-bit golf engine.",
+      "reason_pt": "A continuação havaiana da T&E Soft construída sobre o mesmo motor realista de 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "HAL's Hole in One Golf",
+      "reason_en": "A lighter, snappy early-SNES golf alternative with crisp controls.",
+      "reason_pt": "Uma alternativa mais leve e direta de golfe do início do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "True Golf Classics - Pebble Beach Golf Links",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

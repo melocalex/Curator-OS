@@ -1,0 +1,43 @@
+{
+  "dev": "Imagitec Design",
+  "genre": "Platform",
+  "hook_en": "Wield a rainbow cape through shadowy forests in this curious SNES platformer based on Filmation's unofficial Snow White sequel.",
+  "hook_pt": "Use uma capa arco-íris por florestas sombrias neste curioso plataforma de SNES baseado na continuação animada de Branca de Neve.",
+  "id": "snes_snow_white_in_happily_ever_after",
+  "player_en": "Retro players look back on it as an oddball 90s licensed platformer—remembered for quirky rainbow-cape magic, steep difficulty, and its connection to a famously obscure animated movie.",
+  "player_pt": "Jogadores retrô encaram o título como uma curiosidade licenciada dos anos 90, lembrada pelos poderes da capa arco-íris, dificuldade traiçoeira e pela ligação com um desenho animado obscuro.",
+  "pub": "American Softworks",
+  "reception_en": "Contemporary reviews were largely lukewarm, noting bright fairy-tale backdrops and passable platforming undermined by awkward collision detection, repetitive enemy patterns, and sluggish controls.",
+  "reception_pt": "As análises da época foram mornas, citando cenários de conto de fadas coloridos prejudicados por colisões estranhas, inimigos repetitivos e controles pouco responsivos.",
+  "release_date": "1994-10",
+  "sources": "Libretro DB · Historical SNES Catalog",
+  "story_en": "Developed by British studio Imagitec Design and published by American Softworks in 1994, Snow White in Happily Ever After adapts Filmation's animated feature Happily Ever After—an unofficial fairy-tale follow-up to Snow White. When the evil wizard Lord Maliss abducts the Prince, Snow White teams up with the Seven Dwarfelles (the Dwarfs' female cousins) and uses a magic rainbow cloak to stun monsters across castles, caves, and haunted woods. Despite its family-friendly coat of paint, the stages demand surprisingly strict precision.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Imagitec Design e publicado pela American Softworks em 1994, Snow White in Happily Ever After adapta o longa animado Happily Ever After, da Filmation — uma continuação não oficial do clássico da Branca de Neve. Quando o feiticeiro maligno Lord Maliss rapta o Príncipe, Branca de Neve conta com as Sete Anãzinhas e usa uma capa arco-íris mágica para atordoar monstros por castelos, cavernas e bosques sombrios. Apesar do visual infantil, as fases cobram precisão surpreendente.",
+  "trivia_en": "Because Filmation legally couldn't reuse Disney's exact Seven Dwarfs, the movie—and this SNES game—replaced them with seven magical Dwarfelles named Sunburn, Blossom, Muddy, and friends.",
+  "trivia_pt": "Como a Filmation não podia usar legalmente os Sete Anões da Disney, o filme — e este cartucho de SNES — substituiu a turma por sete primas mágicas chamadas Dwarfelles.",
+  "x_to_y": [
+    {
+      "game": "The Pagemaster",
+      "reason_en": "Mid-90s animated-film SNES platformer sharing colorful storybook worlds and stiff challenge.",
+      "reason_pt": "Plataforma de SNES dos anos 90 baseado em filme animado com mundos literários e desafio rígido.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Beauty and the Beast",
+      "reason_en": "A tougher 16-bit fairy-tale platformer testing patience across enchanted castles.",
+      "reason_pt": "Plataforma de conto de fadas em 16 bits que também testa a paciência em castelos encantados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aladdin (Capcom)",
+      "reason_en": "A masterclass in 16-bit animated-film platforming showing how responsive fairytale action can feel.",
+      "reason_pt": "Uma aula de plataforma baseado em animação nos 16 bits mostrando o auge da fluidez no gênero.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Snow White in Happily Ever After",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

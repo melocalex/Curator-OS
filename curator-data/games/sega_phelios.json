@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Shoot'em Up",
+  "hook_en": "Ride Pegasus into Greek mythology in Namco's fierce vertical shooter, wielding charged sunbeams to rescue Artemis from Typhon.",
+  "hook_pt": "Cavalgue Pégaso pela mitologia grega neste intenso shooter vertical da Namco e dispare raios solares carregados para resgatar Ártemis.",
+  "id": "sega_phelios",
+  "player_en": "Shmup enthusiasts admire its heroic mythological theme, charge-shot risk-reward mechanics, and dramatic boss encounters across seven stages.",
+  "player_pt": "Entusiastas de shmup admiram a temática mitológica épica, a mecânica de tiro carregado e os chefes grandiosos ao longo das sete fases.",
+  "pub": "Namco",
+  "reception_en": "The 1990 Genesis port was well received as an early arcade conversion showcasing Namco's crisp sprite scaling effects and booming sound, though considered demanding.",
+  "reception_pt": "A conversão de 1990 para o Mega Drive foi bem recebida como um dos primeiros ports de arcade a exibir belos efeitos visuais e som potente da Namco, apesar da dificuldade elevada.",
+  "sources": "Libretro DB · Wikipedia (Phelios) · Wikipedia PT",
+  "story_en": "Originally developed by Namco for Japanese arcades in 1989 on System 2 hardware, Phelios was ported to the Sega Genesis/Mega Drive in 1990. Players control Apollo atop his winged steed Pegasus, charging the Phelios sword to unleash piercing solar blasts while navigating Greek-myth-inspired gauntlets. Later re-releases brought the Genesis version to Wii Virtual Console and the arcade original to Arcade Archives.",
+  "story_pt": "Originalmente desenvolvido pela Namco para arcades japoneses em 1989 na placa System 2, Phelios ganhou conversão para Mega Drive em 1990. No controle de Apolo montado no cavalo alado Pégaso, o jogador carrega a espada Phelios para disparar raios solares devastadores por fases inspiradas na mitologia grega. Anos depois, o port de console chegou ao Virtual Console do Wii e o arcade retornou na linha Arcade Archives.",
+  "trivia_en": "The arcade original never saw an official Western release, making the 1990 Genesis cartridge the first way players outside Japan experienced Apollo's quest.",
+  "trivia_pt": "O arcade original nunca foi lançado oficialmente no Ocidente, tornando o cartucho de Mega Drive de 1990 o primeiro contato do público ocidental com o jogo.",
+  "x_to_y": [
+    {
+      "game": "Dragon Spirit",
+      "reason_en": "Another Namco vertical shooter swapping sci-fi jets for fantasy flight and mythological bosses.",
+      "reason_pt": "Outro shooter vertical da Namco que troca naves espaciais por voos fantásticos e chefes mitológicos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "MUSHA",
+      "reason_en": "Delivers intense vertical Mega Drive shmup action with unforgettable boss spectacle.",
+      "reason_pt": "Entrega ação vertical frenética no Mega Drive com chefes memoráveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Phelios",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

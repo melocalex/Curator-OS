@@ -1,0 +1,36 @@
+{
+  "dev": "Human Entertainment",
+  "genre": "Sports",
+  "hook_en": "Experience mid-90s Italian Serie A glory in Human's sharp, tactical 16-bit soccer simulator built for authentic club rivalries.",
+  "hook_pt": "Viva o auge do Campeonato Italiano dos anos 90 neste simulador tático da Human em 16 bits focado nas rivalidades reais da Serie A.",
+  "id": "snes_super_formation_soccer_95_della_serie_a",
+  "player_en": "Retro football buffs praise its crisp diagonal camera, realistic club tactics, and nostalgic snapshot of 1994–95 Italian league stars.",
+  "player_pt": "Entusiastas de futebol retrô elogiam a câmera nítida, as táticas fiéis de clube e o retrato nostálgico dos craques do futebol italiano de 1994–95.",
+  "pub": "Human Entertainment",
+  "reception_en": "A respected Japan-only installment in Human's long-running Formation Soccer line, appreciated for authentic Serie A licensing and tactical depth.",
+  "reception_pt": "Um capítulo respeitado exclusivo do Japão na longa linha Formation Soccer da Human, valorizado pelo licenciamento oficial da Serie A e profundidade tática.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Developed and published by Human Entertainment in 1995 exclusively in Japan, Super Formation Soccer 95 della Serie A brought Italy's premier football league to the Super Famicom at the height of Calcio's global fame. Building on the franchise's vertical-pitch mechanics (known in the West via Super Soccer), it emphasizes formation tweaks, player stamina, and methodical passing.",
+  "story_pt": "Desenvolvido e publicado pela Human Entertainment em 1995 exclusivamente no Japão, Super Formation Soccer 95 della Serie A levou a principal liga italiana ao Super Famicom no auge da fama mundial do Calcio. Evoluindo a jogabilidade vertical da franquia (conhecida no Ocidente desde Super Soccer), o jogo valoriza ajustes táticos, fôlego e toque de bola cadenciado.",
+  "trivia_en": "Two distinct versions exist in Japan—the standard release and an 'X' edition tied to the Xband online modem network.",
+  "trivia_pt": "O jogo teve duas edições no Japão: a padrão e uma versão especial 'X' compatível com o modem de partidas online Xband.",
+  "x_to_y": [
+    {
+      "game": "Super Soccer",
+      "reason_en": "The 1991 SNES debut of Human's Formation Soccer series that introduced its signature vertical pitch.",
+      "reason_pt": "A estreia da série Formation Soccer no SNES em 1991, que apresentou a clássica visão vertical da Human.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "The gold standard for fast, responsive 16-bit football action when you want effortless flair.",
+      "reason_pt": "O padrão ouro do futebol em 16 bits para quem quer jogabilidade ágil e espetacular.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Formation Soccer 95 della Serie A",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

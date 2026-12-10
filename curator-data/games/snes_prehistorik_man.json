@@ -1,0 +1,36 @@
+{
+  "dev": "Titus France",
+  "genre": "Platformer",
+  "hook_en": "Club dinosaurs, hang-glide over volcanoes, and feed a starving Stone Age tribe in Titus's vibrant SNES platformer.",
+  "hook_pt": "Enfrente dinossauros de tacape, voe de asa-delta sobre vulcões e salve uma tribo faminta neste vibrante clássico da Titus.",
+  "id": "snes_prehistorik_man",
+  "player_en": "Platformer fans love its goofy caveman expressions, hidden bonus rooms, and surprising mobility tools like hang-gliders and pogos.",
+  "player_pt": "Fãs de plataforma adoram as caretas do homem das cavernas, as salas secretas e acessórios divertidos como asa-delta e pula-pula.",
+  "pub": "Titus",
+  "reception_en": "Well liked for colorful European 16-bit artwork and lively animation, though reviews noted occasionally stiff jumping physics and steep later stages.",
+  "reception_pt": "Bem quisto pela arte europeia colorida e animação expressiva, embora análises da época tenham apontado saltos um pouco rígidos e fases finais difíceis.",
+  "sources": "Libretro DB · Wikipedia (Prehistorik Man)",
+  "story_en": "Developed and published by Titus France for the Super Nintendo in 1995/1996, Prehistorik Man follows young caveman Sam on a quest for food after greedy dinosaurs raid his village's winter supplies. Expanding far beyond Titus's computer series, it blends club-swinging combat with dinosaur mounts, hang-gliding, and quirky NPCs.",
+  "story_pt": "Desenvolvido e publicado pela Titus France para o Super Nintendo entre 1995 e 1996, Prehistorik Man acompanha o jovem Sam em busca de alimentos depois que dinossauros roubam os estoques da aldeia. Expandindo a série dos computadores, o jogo combina golpes de tacape, montarias em dinossauros, asa-delta e personagens bem-humorados.",
+  "trivia_en": "Prehistorik Man was later ported to the Game Boy Advance in 2001 and even received a DSiWare re-release years later.",
+  "trivia_pt": "Prehistorik Man ganhou depois uma versão para Game Boy Advance em 2001 e até um relançamento digital no Nintendo DSi anos mais tarde.",
+  "x_to_y": [
+    {
+      "game": "Joe & Mac",
+      "reason_en": "If cheerful prehistoric arcade action with dinosaur bosses and caveman comedy is your vibe.",
+      "reason_pt": "Se você curte ação pré-histórica divertida com chefes dinossauros e humor da Idade da Pedra.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Congo's Caper",
+      "reason_en": "Another spirited Stone Age SNES platformer full of bright visuals and playful secrets.",
+      "reason_pt": "Outro vibrante jogo de plataforma da Idade da Pedra no SNES cheio de segredos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Prehistorik Man",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

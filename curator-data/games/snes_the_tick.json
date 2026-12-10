@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Beat'em Up",
+  "hook_en": "Spoon! Leap onto rooftops as the big blue superhero and pummel waves of quirky villains in this faithful 90s cartoon brawler.",
+  "hook_pt": "Salte pelos telhados na pele do grandalhão azul e distribua socos em vilões excêntricos neste beat 'em up fiel ao desenho dos anos 90.",
+  "id": "snes_the_tick",
+  "player_en": "Fans of the animated series love the goofy humor and comic charm, though many joke about the absurdly repetitive waves of ninja enemies.",
+  "player_pt": "Fãs da animação adoram o humor absurdo e o charme dos quadrinhos, embora sempre brinquem com as ondas intermináveis e repetitivas de ninjas.",
+  "pub": "Fox Interactive",
+  "reception_en": "Praised for nailing the look and wacky spirit of the comics and Fox Kids cartoon, while criticized for sluggish combat and repetitive enemy waves.",
+  "reception_pt": "Elogiado por capturar o visual e o humor maluco dos quadrinhos e do desenho da Fox Kids, mas criticado pelo combate pesado e pelas hordas repetitivas de inimigos.",
+  "sources": "Wikipedia (The Tick (video game))",
+  "story_en": "Developed by Software Creations and published by Fox Interactive in 1994 for SNES and Sega Genesis, The Tick brings Ben Edlund's satirical superhero to 16-bit streets. Players control the mighty, dim-witted Tick—occasionally aided by his moth-suited sidekick Arthur—as they punch through endless waves of ninjas and offbeat bosses like Chairface Chippendale. Its expressive sprites and tongue-in-cheek tone faithfully mirror the cult Fox Kids series.",
+  "story_pt": "Desenvolvido pela Software Creations e publicado pela Fox Interactive em 1994 para SNES e Mega Drive, The Tick leva o super-herói satírico de Ben Edlund às ruas dos 16 bits. No controle do musculoso e atrapalhado herói azul — com ajudas ocasionais do parceiro Arthur —, o jogador enfrenta ondas intermináveis de ninjas e vilões bizarros como o Cara-de-Cadeira. Os sprites expressivos e o tom bem-humorado capturam fielmente o espírito da cultuada série animada.",
+  "trivia_en": "Despite The Tick's muscular comic proportions, its marathon levels packed with dozens of identical ninja clones became notorious among 90s rental players.",
+  "trivia_pt": "Suas fases longas repletas de dezenas de ninjas idênticos ficaram famosas entre os jogadores de locadora dos anos 90 pelo desafio de resistência.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "Matches The Tick's offbeat 90s superhero satire and cartoonish visual flair.",
+      "reason_pt": "Compartilha a sátira irreverente de super-heróis dos anos 90 e o visual cartunesco.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Batman Returns",
+      "reason_en": "A slicker Konami SNES beat 'em up for players seeking tighter superhero brawling.",
+      "reason_pt": "Um beat 'em up da Konami no SNES bem mais refinado para fãs de pancadaria heroica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Tick",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

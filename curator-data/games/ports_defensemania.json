@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Hold the line with tactical turret placements in a bite-sized homebrew tower defense port.",
+  "hook_pt": "Segure a linha de frente posicionando torres táticas em um porte homebrew compacto de defesa de torres.",
+  "id": "ports_defensemania",
+  "player_en": "Strategy-minded handheld players appreciate having a lightweight tower defense diversion that doesn't require touchscreens or mouse precision.",
+  "player_pt": "Jogadores portáteis que curtem estratégia gostam de ter uma opção leve de defesa de torres que dispensa tela sensível ao toque ou precisão de mouse.",
+  "pub": "Homebrew Port",
+  "reception_en": "A modest freeware/homebrew port appreciated within indie handheld communities for bringing strategic wave defense to D-pad controls.",
+  "reception_pt": "Um porte gratuito/homebrew modesto apreciado em comunidades portáteis por levar a defesa estratégica em ondas aos controles direcionais.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "Defensemania is a lightweight strategy port distributed across retro handheld homebrew collections. Built around placing defensive units to stop advancing enemy waves along fixed paths, it adapts classic tower-defense mechanics for portable D-pad navigation.",
+  "story_pt": "Defensemania é um porte leve de estratégia distribuído em coleções homebrew para portáteis retrô. Focado em posicionar unidades defensivas para conter ondas de inimigos em rotas fixas, ele adapta a fórmula clássica de tower defense para a navegação com direcional portátil.",
+  "trivia_en": "Tower defense ports have long been prized on D-pad handhelds because their pause-and-plan pacing works comfortably on small screens.",
+  "trivia_pt": "Portes de tower defense sempre foram bem-vindos em portáteis sem toque porque seu ritmo de pausar e planejar funciona com conforto em telas pequenas.",
+  "x_to_y": [
+    {
+      "game": "Hex-a-hop",
+      "reason_en": "Turn-by-turn tactical thinking adapted cleanly for D-pad handheld play.",
+      "reason_pt": "Raciocínio tático passo a passo adaptado com clareza para portáteis com direcional.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "MinesPerfect",
+      "reason_en": "Another methodical, logic-first open-source port ideal for unhurried portable play.",
+      "reason_pt": "Outro porte metódico de código aberto focado em lógica, ideal para jogar sem pressa no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Defensemania",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

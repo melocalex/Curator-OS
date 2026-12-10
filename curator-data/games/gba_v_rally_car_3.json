@@ -1,0 +1,36 @@
+{
+  "dev": "Velez & Dubail",
+  "genre": "Racing",
+  "hook_en": "Carve through true 3D mud and gravel rally stages in this alternate GBA catalog listing for V-Rally 3.",
+  "hook_pt": "Rasgue estradas de terra e lama em 3D real nesta listagem alternativa de catálogo do GBA para V-Rally 3.",
+  "id": "gba_v_rally_car_3",
+  "player_en": "Fans recognize this catalog alias immediately as Velez & Dubail's technical showcase, celebrated for delivering genuine 3D rally racing on GBA.",
+  "player_pt": "Fãs reconhecem este apelido de catálogo de imediato como a vitrine técnica da Velez & Dubail, celebrada pelo 3D genuíno no GBA.",
+  "pub": "Atari",
+  "reception_en": "As an alternate catalog entry for V-Rally 3 on GBA, it shares the praise earned for remarkably smooth polygonal visuals and responsive handling.",
+  "reception_pt": "Como entrada alternativa de catálogo para V-Rally 3 no GBA, compartilha os elogios pelo visual poligonal surpreendentemente fluido e ótima dirigibilidade.",
+  "sources": "Retro GBA ROM catalog archive; V-Rally 3 (GBA)",
+  "story_en": "Listed in some retro databases as \"V Rally Car 3,\" this entry is an alternate catalog listing for the Game Boy Advance version of V-Rally 3. Built from the ground up for Nintendo's handheld by Velez & Dubail, it challenges drivers across international rally stages in licensed cars with authentic weather, damage, and championship progression.",
+  "story_pt": "Registrado em alguns bancos retrô como \"V Rally Car 3\", este item é uma listagem alternativa de catálogo para a versão de Game Boy Advance de V-Rally 3. Criado do zero para o portátil da Nintendo pela Velez & Dubail, o jogo desafia pilotos em etapas internacionais de rali com carros licenciados, clima variado, danos e modo campeonato.",
+  "trivia_en": "Unlike the console editions developed by Eden Studios, the GBA version used a custom software-rendered 3D engine tailored specifically to the handheld's ARM processor.",
+  "trivia_pt": "Diferente das versões de console feitas pela Eden Studios, a edição de GBA usava um motor 3D próprio renderizado por software para aproveitar o processador ARM do portátil.",
+  "x_to_y": [
+    {
+      "game": "V-Rally 3",
+      "reason_en": "Standard release listing for the same celebrated 2002 GBA rally racer.",
+      "reason_pt": "Listagem principal do mesmo aclamado jogo de rali de 2002 para GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Colin McRae Rally 2.0",
+      "reason_en": "Offers another top-tier handheld rally simulation with tight stage design.",
+      "reason_pt": "Oferece outra simulação portátil de rali de alto nível com pistas desafiadoras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "V Rally Car 3",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

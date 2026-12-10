@@ -1,0 +1,36 @@
+{
+  "dev": "Malibu Interactive",
+  "genre": "Racing",
+  "hook_en": "Strap missiles and spikes onto futuristic Mode 7 speedsters and blast rivals off neon highways in this North America-only racer.",
+  "hook_pt": "Equipe mísseis e espinhos em bólidos futuristas em Mode 7 e tire rivais da pista neste jogo de corrida exclusivo da América do Norte.",
+  "id": "snes_battle_cars",
+  "player_en": "Fans of Mode 7 arcade racers appreciate its punchy synth music and F-Zero-meets-combat twist, even if track variety feels modest.",
+  "player_pt": "Fãs de corridas em Mode 7 curtem a trilha sintética animada e a mistura de F-Zero com combate, mesmo com pouca variedade de pistas.",
+  "pub": "Namco",
+  "reception_en": "Met with mixed-to-decent reviews in 1993, praised for smooth Mode 7 speed and weapon upgrades while compared unfavorably to F-Zero and Super Mario Kart.",
+  "reception_pt": "Teve recepção mista a positiva em 1993, elogiado pela velocidade em Mode 7 e melhorias de armas, embora comparado abaixo de F-Zero e Super Mario Kart.",
+  "sources": "Libretro DB; Wikipedia (Battle Cars)",
+  "story_en": "Developed by Malibu Interactive and published exclusively in North America by Namco Hometek in 1993, Battle Cars merges Mode 7 high-speed racing with vehicular combat. Players earn cash to upgrade engines, tires, and arsenals—firing homing missiles, discs, and rear spikes to survive futuristic circuits.",
+  "story_pt": "Desenvolvido pela Malibu Interactive e lançado exclusivamente na América do Norte pela Namco Hometek em 1993, Battle Cars combina alta velocidade em Mode 7 com combate veicular. O jogador ganha prêmios para aprimorar motor, pneus e arsenal — disparando mísseis teleguiados, discos e espinhos traseiros para sobreviver às pistas futuristas.",
+  "trivia_en": "Unlike most Namco releases, Battle Cars was created by an American studio and never received a Japanese Super Famicom launch.",
+  "trivia_pt": "Diferente da maioria dos jogos da Namco, Battle Cars foi desenvolvido por um estúdio americano e nunca saiu para o Super Famicom no Japão.",
+  "x_to_y": [
+    {
+      "game": "F-Zero",
+      "reason_en": "The iconic futuristic Mode 7 speedster benchmark on Super NES.",
+      "reason_pt": "A grande referência de corridas futuristas velozes em Mode 7 no Super NES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rock n' Roll Racing",
+      "reason_en": "Beloved 16-bit combat racer blending vehicle upgrades, missiles, and ruthless track rivalry.",
+      "reason_pt": "Clássico adorado de corrida e combate 16-bit com melhorias, mísseis e disputas acirradas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Battle Cars",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

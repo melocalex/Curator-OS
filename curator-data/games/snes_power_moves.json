@@ -1,0 +1,36 @@
+{
+  "dev": "System Vision",
+  "genre": "Fighting",
+  "hook_en": "Battle seven global martial artists and boost your fighter's stats RPG-style in Kaneko's localized SNES brawler.",
+  "hook_pt": "Enfrente sete artistas marciais pelo mundo e evolua os atributos do seu lutador estilo RPG nesta versão americana da Kaneko.",
+  "id": "snes_power_moves",
+  "player_en": "Players fondly recall its unique stat-leveling tournament mode and the quirky two-player restriction that unlocks the full roster.",
+  "player_pt": "Jogadores lembram do curioso modo torneio com evolução de atributos e da restrição que libera o elenco completo apenas para dois jogadores.",
+  "pub": "Kaneko",
+  "reception_en": "Critics appreciated the fresh stat-building hook in single-player, though clunky collision detection kept it from top-tier SNES fighter status.",
+  "reception_pt": "Críticos elogiaram a ideia de evoluir atributos no modo solo, mas colisões imprecisas impediram o título de rivalizar com os gigantes do SNES.",
+  "sources": "Libretro DB · Wikipedia (Power Athlete)",
+  "story_en": "Power Moves is the 1993 North American SNES release of System Vision and Kaneko's Power Athlete. In solo play, you take rookie martial artist Joe on a seven-nation gauntlet, spending victory bonuses to upgrade strength, speed, and vitality, while two-player mode opens up all eight fighters for head-to-head brawls.",
+  "story_pt": "Power Moves é a edição norte-americana de 1993 para SNES de Power Athlete, da System Vision e Kaneko. No modo solo, você guia o novato Joe por sete países e investe bônus das vitórias para fortalecer ataque, velocidade e vitalidade, enquanto o modo para dois jogadores libera todos os oito lutadores.",
+  "trivia_en": "Despite sharing the exact same game underneath, the SNES localization was called Power Moves while the Sega Genesis version was retitled Deadly Moves.",
+  "trivia_pt": "Apesar de ser o mesmo jogo por baixo dos panos, a adaptação de SNES saiu como Power Moves, enquanto a de Mega Drive recebeu o nome Deadly Moves.",
+  "x_to_y": [
+    {
+      "game": "Power Athlete",
+      "reason_en": "The original 1992 Japanese Super Famicom release of this exact same fighter.",
+      "reason_pt": "O lançamento japonês original de 1992 no Super Famicom do mesmo jogo.",
+      "type": "series"
+    },
+    {
+      "game": "Art of Fighting",
+      "reason_en": "Another early-'90s SNES fighter featuring globe-trotting martial arts duels and dramatic brawls.",
+      "reason_pt": "Outro jogo de luta do início dos anos 90 no SNES com duelos dramáticos ao redor do mundo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Power Moves",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

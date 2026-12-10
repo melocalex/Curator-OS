@@ -1,0 +1,42 @@
+{
+  "dev": "Solid Software / Black Pearl Software",
+  "genre": "Action",
+  "hook_en": "Grab your earbuds and spin the entire world 360 degrees in one of the SNES's wildest late-era rotational platformers.",
+  "hook_pt": "Coloque os fones e gire o mundo inteiro em 360 graus em um dos jogos de plataforma mais malucos do fim de vida do SNES.",
+  "id": "snes_mohawk_headphone_jack",
+  "player_en": "Curiosity seekers marvel at the dizzying full-screen rotation effect, while warning newcomers that motion sickness is a real hazard.",
+  "player_pt": "Curiosos se impressionam com o efeito vertiginoso de rotação da tela inteira, mas avisam aos novatos que a sensação de tontura é um risco real.",
+  "pub": "THQ",
+  "reception_en": "Critics praised the technical ambition of Mohawk & Headphone Jack's spinning Mode 7 presentation, though reviews noted repetitive CD-collecting goals and disorienting camera flips.",
+  "reception_pt": "A crítica elogiou a ambição técnica da apresentação giratória em Mode 7 de Mohawk & Headphone Jack, mas apontou objetivos repetitivos de coletar CDs e giros desorientadores de câmera.",
+  "sources": "Libretro DB · Wikipedia (Mohawk & Headphone Jack)",
+  "story_en": "Developed by Solid Software under programmer D. Scott Williamson and published by THQ in 1996, Mohawk & Headphone Jack arrived late in the SNES lifecycle. Players guide the music-loving Mohawk across gravity-bending worlds where every turn rotates the entire stage smoothly around the character.",
+  "story_pt": "Desenvolvido pela Solid Software com programação de D. Scott Williamson e publicado pela THQ em 1996, Mohawk & Headphone Jack chegou na reta final do SNES. O jogador guia o estiloso Mohawk por mundos de gravidade maluca onde cada curva gira todo o cenário ao redor do personagem.",
+  "trivia_en": "Unlike typical SNES Mode 7 backgrounds, the game uses clever tile-mapping tricks alongside hardware rotation so sprawling platformer levels spin continuously at 60 frames per second.",
+  "trivia_pt": "Diferente de fundos comuns em Mode 7, o jogo combina truques de mapeamento de tiles e rotação de hardware para girar fases inteiras continuamente a 60 quadros por segundo.",
+  "x_to_y": [
+    {
+      "game": "Sonic the Hedgehog",
+      "reason_en": "Shares high-speed momentum loops and 90s attitude, minus the constant camera spin.",
+      "reason_pt": "Compartilha loopings velozes e atitude dos anos 90, sem a rotação constante de câmera.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cameltry",
+      "reason_en": "Another SNES cult hit built entirely around rotating the stage around the player.",
+      "reason_pt": "Outro título cult do SNES construído inteiramente em torno de girar a fase ao redor do jogador.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Boogerman: A Pick and Flick Adventure",
+      "reason_en": "Brings quirky mid-90s mascot energy to late-era SNES platforming.",
+      "reason_pt": "Traz o humor excêntrico dos mascotes de meados dos anos 90 ao SNES tardio.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Mohawk & Headphone Jack",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

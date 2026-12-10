@@ -1,0 +1,37 @@
+{
+  "dev": "Eurocom",
+  "genre": "Platform",
+  "hook_en": "Swing on jungle vines and dodge Shere Khan's claws in Virgin's vibrant 1994 Game Boy adaptation of Disney's classic.",
+  "hook_pt": "Balance-se em cipós e escape das garras de Shere Khan na ágil adaptação de 1994 do clássico da Disney para Game Boy.",
+  "id": "gb_the_jungle_book",
+  "player_en": "90s handheld players fondly recall tossing bananas at monkeys and hunting red gems to the upbeat chiptune 'Bare Necessities'.",
+  "player_pt": "Jogadores dos anos 90 lembram com carinho de jogar bananas nos macacos e procurar joias vermelhas ao som chiptune de 'Somente o Necessário'.",
+  "pub": "Virgin Interactive Entertainment",
+  "reception_en": "Praised alongside Virgin's other Disney hits for slick sprite animation and playful level design, though finding every hidden gem in the monochrome tree canopies took patience.",
+  "reception_pt": "Elogiado ao lado de outros sucessos Disney da Virgin pela animação caprichada e fases divertidas, embora achar todas as joias escondidas no topo das árvores exigisse paciência.",
+  "release_date": "1994-08-01",
+  "sources": "Wikipedia (The Jungle Book (video game))",
+  "story_en": "Part of Virgin Interactive's celebrated mid-90s Disney lineup, The Jungle Book brought Mowgli's animated escapades to nearly every system—with Eurocom crafting the nimble 1994 Game Boy edition. Guided by Bagheera and Baloo, Mowgli leaps across canopy vines, ancient ruins, and rushing rivers to reach the Man-Village safely. Players gather scattered gems to unlock the exit while dodging Kaa, King Louie, and the fearsome tiger Shere Khan.",
+  "story_pt": "Parte da aclamada safra da Disney feita pela Virgin Interactive nos anos 90, The Jungle Book levou as aventuras de Mogli a quase todos os consoles — com a Eurocom assinando a ágil edição de Game Boy em 1994. Guiado por Baguera e Balu, Mogli salta por cipós, ruínas antigas e rios agitados rumo à Aldeia dos Homens. É preciso reunir joias espalhadas para abrir a saída enquanto escapa de Kaa, Rei Louie e do temível tigre Shere Khan.",
+  "trivia_en": "While the Game Boy version shared core level themes with the NES and Master System releases, Eurocom tailored its jumps and screen transitions specifically for the handheld display.",
+  "trivia_pt": "Embora compartilhasse os temas de fase com as versões de NES e Master System, a Eurocom ajustou saltos e transições de tela especialmente para o visor do Game Boy.",
+  "x_to_y": [
+    {
+      "game": "The Jungle Book: Mowgli's Wild Adventure",
+      "reason_en": "Reimagines Mowgli's jungle trek in full color for the Game Boy Color in 2000.",
+      "reason_pt": "Reimagina a jornada de Mogli na selva em cores vivas para o Game Boy Color em 2000.",
+      "type": "series"
+    },
+    {
+      "game": "The Lion King (GB)",
+      "reason_en": "Another iconic 1994 Disney-Virgin Interactive platformer packed with memorable animal stages.",
+      "reason_pt": "Outro clássico de plataforma Disney-Virgin de 1994 cheio de fases marcantes com animais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Jungle Book",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

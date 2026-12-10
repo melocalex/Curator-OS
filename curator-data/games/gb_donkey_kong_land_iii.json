@@ -1,0 +1,42 @@
+{
+  "dev": "Rare",
+  "genre": "Platform",
+  "hook_en": "Join Dixie and Kiddy Kong in a sprawling quest across the Northern Kremisphere packed with secret coins and minigames.",
+  "hook_pt": "Acompanhe Dixie e Kiddy Kong em uma ampla jornada pelo Hemisfério Norte dos Kremlings cheia de moedas secretas e minijogos.",
+  "id": "gb_donkey_kong_land_iii",
+  "player_en": "Fans consider Donkey Kong Land III the most polished and visually legible entry of Rare's Game Boy trilogy.",
+  "player_pt": "Fãs consideram Donkey Kong Land III o capítulo mais polido e visualmente legível da trilogia de Rare no Game Boy.",
+  "pub": "Nintendo",
+  "reception_en": "Praised for sharp level design, massive replay value, and crisp monochrome graphics—plus an exclusive Japan-only Game Boy Color update years later.",
+  "reception_pt": "Elogiado pelo excelente desenho de fases, enorme fator replay e gráficos monocromáticos nítidos — além de uma edição colorida exclusiva do Japão anos depois.",
+  "sources": "Libretro DB · Wikipedia (Donkey Kong Land III)",
+  "story_en": "Released in 1997 as the portable counterpart to Donkey Kong Country 3, Donkey Kong Land III pairs Dixie Kong with toddler powerhouse Kiddy Kong as they race Donkey and Diddy to uncover the fabled Lost World. Rare crafted 36 original levels across six worlds, complete with Bear Brothers sidequests, bonus barrels, and time-attack challenges. In 2000, Japan received an exclusive full-color Game Boy Color upgrade titled Donkey Kong GB: Dinky Kong & Dixie Kong.",
+  "story_pt": "Lançado em 1997 como contraparte portátil de Donkey Kong Country 3, Donkey Kong Land III une Dixie Kong ao pequeno e forte Kiddy Kong em uma corrida contra Donkey e Diddy para descobrir o lendário Mundo Perdido. A Rare criou 36 fases inéditas por seis mundos, com missões dos irmãos ursos, barris bônus e desafios contra o relógio. Em 2000, o Japão recebeu uma versão exclusiva em cores para Game Boy Color.",
+  "trivia_en": "Unlike Donkey Kong Land 2, which reused level concepts closely from DKC2, Donkey Kong Land III features 36 newly arranged stages and became a Japan-only Game Boy Color title in 2000.",
+  "trivia_pt": "Enquanto DKL2 seguia de perto os cenários de DKC2, Donkey Kong Land III trouxe 36 fases com arranjos inéditos e ganhou um relançamento exclusivo para Game Boy Color no Japão em 2000.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Land 2",
+      "reason_en": "The swashbuckling pirate-themed predecessor in Rare's Game Boy trilogy.",
+      "reason_pt": "O antecessor de temática pirata na trilogia da Rare para o Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+      "reason_en": "The 16-bit SNES companion featuring the same duo and Northern Kremisphere exploration.",
+      "reason_pt": "O título complementar de 16 bits no SNES com a mesma dupla e a exploração do Hemisfério Norte.",
+      "type": "series"
+    },
+    {
+      "game": "Wario Land II",
+      "reason_en": "Another sprawling late-'90s Game Boy platformer overflowing with hidden routes and collectibles.",
+      "reason_pt": "Outro grande título de plataforma do fim dos anos 90 no Game Boy transbordando rotas secretas e coletáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Donkey Kong Land III",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Simon Howard (fraggle)",
+  "genre": "Homebrew / Port",
+  "hook_en": "Experience 1993 MS-DOS Doom exactly as id Software shipped it—glitches, pixels, and all—on modern hardware.",
+  "hook_pt": "Reviva o Doom de MS-DOS de 1993 exatamente como a id Software lançou — pixels, bugs originais e tudo — no hardware atual.",
+  "id": "ports_chocolate_doom",
+  "player_en": "Doom purists swear by Chocolate Doom for testing vanilla WADs, recording authentic demos, and feeling the crisp 320x200 grit of 1993.",
+  "player_pt": "Puristas de Doom recomendam o Chocolate Doom para testar WADs originais, gravar demos autênticas e sentir a textura exata de 320x200 de 1993.",
+  "pub": "Open Source / GPL",
+  "reception_en": "Revered across the Doom modding and preservation community as the gold-standard vanilla source port, balancing historical accuracy with modern OS stability.",
+  "reception_pt": "Reverenciado pela comunidade de mods e preservação de Doom como o source port padrão-ouro para fidelidade absoluta ao original com estabilidade moderna.",
+  "release_date": "2005",
+  "sources": "Wikipedia (List of Doom ports); Chocolate Doom project history",
+  "story_en": "Started in 2005 by developer Simon Howard (\"fraggle\"), Chocolate Doom set out to preserve the exact behavior, visual quirks, and engine limits of id Software's original 1993 MS-DOS Doom executable. Rather than adding modern 3D rendering or mouselook upgrades, it recreates authentic vanilla Doom across PCs and retro handhelds, plus sibling ports for Heretic, Hexen, and Strife.",
+  "story_pt": "Iniciado em 2005 pelo desenvolvedor Simon Howard (\"fraggle\"), o Chocolate Doom nasceu para preservar o comportamento exato, as peculiaridades visuais e os limites do executável original de Doom de 1993 no MS-DOS. Em vez de adicionar gráficos 3D modernos, ele recria fielmente o Doom clássico em PCs e portáteis retrô, incluindo suporte irmão a Heretic, Hexen e Strife.",
+  "trivia_en": "Its name is a playful pun on \"vanilla Doom\"—meaning unmodified original Doom—pushed one step further into full \"chocolate\" flavor!",
+  "trivia_pt": "Seu nome é um trocadilho bem-humorado com \"vanilla Doom\" (o Doom original sem modificações), levando a pureza do clássico ao sabor \"chocolate\"!",
+  "x_to_y": [
+    {
+      "game": "Formido",
+      "reason_en": "Another open-source top-down shooter option if you enjoy classic Doom-era arcade tension.",
+      "reason_pt": "Outra opção de tiro de código aberto se você curte a tensão arcade da era Doom.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ClassiCube",
+      "reason_en": "Fellow open-source engine recreation built to preserve a classic PC game's original feel on lightweight devices.",
+      "reason_pt": "Outra recriação de motor em código aberto feita para preservar a sensação original de um clássico de PC em aparelhos leves.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2005",
+  "title": "Chocolate Doom",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Tackle an offbeat, tongue-in-cheek homebrew puzzle-arcade curiosity tucked inside portable port collections.",
+  "hook_pt": "Encare uma curiosidade homebrew bem-humorada de quebra-cabeça e arcade escondida em coleções portáteis.",
+  "id": "ports_water_closet",
+  "player_en": "Curiosity seekers exploring retro handheld port packs enjoy stumbling onto its oddball premise and compact, quirky presentation.",
+  "player_pt": "Curiosos que exploram pacotes de portes para portáteis retrô gostam de descobrir sua premissa excêntrica e apresentação compacta e peculiar.",
+  "pub": "Homebrew Port",
+  "reception_en": "A niche, humorously titled freeware curiosity passed around in open-source handheld port archives with virtually no formal press history.",
+  "reception_pt": "Uma curiosidade gratuita de nicho com título bem-humorado que circula em arquivos de portes portáteis sem cobertura formal da imprensa.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "Water Closet appears in community-curated retro handheld port packs as a quirky, lightweight homebrew release. Like many indie freeware curiosities ported to SDL-compatible handhelds, it offers a brief, eccentric diversion alongside better-known open-source hits.",
+  "story_pt": "Water Closet aparece em pacotes curados pela comunidade para portáteis retrô como um lançamento homebrew leve e peculiar. Como várias curiosidades independentes gratuitas portadas para dispositivos compatíveis com SDL, oferece uma distração breve e excêntrica ao lado de sucessos livres mais conhecidos.",
+  "trivia_en": "Community port packs often preserve obscure early freeware games that might otherwise vanish when old personal websites go offline.",
+  "trivia_pt": "Pacotes comunitários de portes costumam preservar jogos gratuitos obscuros que poderiam desaparecer para sempre quando sites antigos saem do ar.",
+  "x_to_y": [
+    {
+      "game": "Bad Onion",
+      "reason_en": "Another offbeat, humorously named homebrew curiosity from the same handheld port circles.",
+      "reason_pt": "Outra curiosidade homebrew de nome peculiar vinda dos mesmos círculos de portes portáteis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Blockdude",
+      "reason_en": "Compact, charming homebrew brainteaser if you want a deeply polished classic puzzle loop.",
+      "reason_pt": "Quebra-cabeça homebrew compacto e charmoso caso busque uma fórmula clássica bem polida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Water Closet",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

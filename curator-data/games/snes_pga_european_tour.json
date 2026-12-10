@@ -1,0 +1,42 @@
+{
+  "dev": "Polygames",
+  "genre": "Sports",
+  "hook_en": "Tee off across prestigious European courses with EA's methodical 16-bit golf simulation and crisp three-click swing control.",
+  "hook_pt": "Encare campos prestigiados da Europa na simulação de golfe 16-bit da EA, com controle preciso de tacada em três cliques.",
+  "id": "snes_pga_european_tour",
+  "player_en": "Retro golf fans appreciate its authentic European course layouts and relaxed, strategic pace suited to solo or pass-the-controller play.",
+  "player_pt": "Fãs de golfe retrô apreciam o desenho autêntico dos campos europeus e o ritmo estratégico ideal para jogar sozinho ou alternando o controle.",
+  "pub": "Electronic Arts",
+  "reception_en": "Received as a competent late-generation console port that satisfied golf enthusiasts, though overshadowed by newer 32-bit sports releases.",
+  "reception_pt": "Recebido como uma boa conversão tardia para consoles de 16-bit, agradando aos fãs do esporte mesmo já dividindo atenção com a geração 32-bit.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Electronic Arts in 1996 for the Super Nintendo, PGA European Tour expands the classic PGA Tour Golf formula across iconic European championship venues. Using the familiar three-click swing meter, wind indicators, and overhead green grids, players compete against touring pros in tournament and match-play formats.",
+  "story_pt": "Publicado pela Electronic Arts em 1996 para Super Nintendo, PGA European Tour leva a consagrada fórmula da série PGA Tour para famosos campos de campeonato da Europa. Com o tradicional medidor de tacada em três cliques, leitura de vento e grade de inclinação no green, o jogador disputa torneios contra profissionais do circuito.",
+  "trivia_en": "Arriving in 1996, it was among the very last licensed sports simulations released during the SNES era's twilight years.",
+  "trivia_pt": "Lançado em 1996, foi uma das últimas simulações esportivas licenciadas a chegar ao Super Nintendo na reta final do console.",
+  "x_to_y": [
+    {
+      "game": "PGA Tour Golf",
+      "reason_en": "The original 16-bit PGA Tour entry that established EA's console golf template.",
+      "reason_pt": "O primeiro título da série em 16-bit que consolidou o padrão de golfe da EA nos consoles.",
+      "type": "series"
+    },
+    {
+      "game": "PGA Tour 96",
+      "reason_en": "The companion 1996 EA Sports release featuring updated courses and presentation.",
+      "reason_pt": "O lançamento paralelo de 1996 da EA Sports com campos e apresentação atualizados.",
+      "type": "series"
+    },
+    {
+      "game": "Hal's Hole in One Golf",
+      "reason_en": "An early SNES golf favorite offering approachable arcade-leaning rounds and smooth visuals.",
+      "reason_pt": "Um clássico inicial de golfe no SNES com partidas acessíveis e visual bem polido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "PGA European Tour",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

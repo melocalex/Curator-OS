@@ -1,0 +1,36 @@
+{
+  "dev": "Sims / Ma-Ba",
+  "genre": "Platform",
+  "hook_en": "Join mischievous five-year-old Shin-chan in a cheerful, Japan-exclusive Mega Drive cartoon caper.",
+  "hook_pt": "Acompanhe o travesso Shin-chan de cinco anos em uma aventura alegre exclusiva do Mega Drive japonês.",
+  "id": "sega_crayon_shinchan",
+  "player_en": "Anime fans and import collectors appreciate its expressive pixel art, playful minigames, and approachable family-friendly challenge.",
+  "player_pt": "Fãs de anime e colecionadores de importados valorizam a pixel art expressiva, os minijogos divertidos e o desafio acessível.",
+  "pub": "Ma-Ba",
+  "reception_en": "Aimed squarely at younger fans of the anime in Japan, earning modest praise for faithfully capturing the show's slapstick charm.",
+  "reception_pt": "Voltado diretamente ao público jovem fã do anime no Japão, ganhou elogios modestos por capturar bem o humor pastelão da série.",
+  "sources": "Retro catalog records · Japanese Mega Drive release history",
+  "story_en": "Crayon Shin-chan: Arashi o Yobu Enji arrived exclusively on the Japanese Mega Drive in 1994, published by Bandai subsidiary Ma-Ba during the anime's initial boom. Players guide Shin-chan through colorful neighborhood stages packed with comic animations, bonus minigames, and quirky boss encounters.",
+  "story_pt": "Crayon Shin-chan: Arashi o Yobu Enji saiu exclusivamente para o Mega Drive japonês em 1994, publicado pela Ma-Ba (subsidiária da Bandai) no auge inicial do anime. Os jogadores conduzem Shin-chan por fases coloridas da vizinhança repletas de animações cômicas, minijogos e chefes excêntricos.",
+  "trivia_en": "Like many 1994 Japanese licensed cartridges, it remained untranslated outside Japan even as Crayon Shin-chan later became a hit across Europe and Latin America.",
+  "trivia_pt": "Como vários títulos licenciados japoneses de 1994, permaneceu sem lançamento oficial fora do Japão mesmo depois que o anime fez sucesso na Europa e na América Latina.",
+  "x_to_y": [
+    {
+      "game": "Chibi Maruko-chan: Wakuwaku Shopping",
+      "reason_en": "Another Japan-exclusive Mega Drive adaptation of a beloved slice-of-life manga and anime.",
+      "reason_pt": "Outra adaptação exclusiva do Mega Drive japonês baseada em um mangá e anime muito querido.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Yuu Yuu Hakusho: Makyou Toitsusen",
+      "reason_en": "Shows how strongly Japanese anime licenses flourished on the late-era Mega Drive.",
+      "reason_pt": "Mostra como as licenças de anime ganharam força na fase final do Mega Drive japonês.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Crayon Shinchan",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

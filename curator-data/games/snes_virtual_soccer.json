@@ -1,0 +1,43 @@
+{
+  "dev": "Probe Software",
+  "genre": "Sports",
+  "hook_en": "Lead international squads or J.League clubs across angled 16-bit pitches in Hudson Soft's fast-paced 1994 soccer match.",
+  "hook_pt": "Comande seleções internacionais ou clubes da J.League em gramados inclinados 16-bit nesta partida ágil de futebol da Hudson Soft de 1994.",
+  "id": "snes_virtual_soccer",
+  "player_en": "Retro soccer fans note its crisp overhead-angled view and solid passing flow, comparing it fondly to early 90s European console football titles.",
+  "player_pt": "Fãs de futebol retrô destacam a câmera inclinada nítida e os passes fluidos, comparando-o com carinho aos clássicos europeus de console do início dos anos 90.",
+  "pub": "Hudson",
+  "reception_en": "Contemporary reviews found it a competent, accessible 16-bit football title, though overshadowed in depth by International Superstar Soccer and Sensible Soccer.",
+  "reception_pt": "As críticas da época o consideraram um futebol 16-bit competente e acessível, ainda que superado em profundidade por International Superstar Soccer e Sensible Soccer.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Virtual Soccer)",
+  "story_en": "Developed by Probe Software and published by Hudson Soft in 1994—and released in Japan as J.League Super Soccer—Virtual Soccer delivers brisk, accessible 16-bit football. Matches play out from an angled elevated perspective with quick one-touch passes, sliding tackles, corner kicks, and customizable formations. Players can guide national teams through international tournaments or challenge friends in snappy local multiplayer matches.",
+  "story_pt": "Desenvolvido pela Probe Software e publicado pela Hudson Soft em 1994 — lançado no Japão como J.League Super Soccer —, Virtual Soccer entrega partidas ágeis e diretas de futebol 16-bit. Os jogos ocorrem em perspectiva elevada inclinada, com passes rápidos de primeira, carrinhos, cobranças de escanteio e formações táticas ajustáveis. É possível disputar torneios com seleções nacionais ou encarar amigos no modo local.",
+  "trivia_en": "The Japanese edition featured official J.League clubs and players during Japan's early-90s soccer boom, whereas Western releases swapped them for national teams.",
+  "trivia_pt": "A edição japonesa contava com clubes e atletas licenciados da J.League durante a febre do futebol no Japão nos anos 90, enquanto a versão ocidental trouxe seleções nacionais.",
+  "x_to_y": [
+    {
+      "game": "Super Soccer",
+      "reason_en": "Early SNES classic with approachable arcade-style football and memorable penalty shootouts.",
+      "reason_pt": "Clássico inicial do SNES com futebol arcade acessível e disputas marcantes de pênaltis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "International Superstar Soccer",
+      "reason_en": "Konami's 16-bit benchmark that raised the bar for SNES soccer realism and animation.",
+      "reason_pt": "A referência da Konami que elevou o nível de realismo e animação do futebol no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sensible Soccer",
+      "reason_en": "Beloved European arcade-paced football packed with crisp passing and frantic goals.",
+      "reason_pt": "Adorado futebol europeu de ritmo acelerado, passes ágeis e gols frenéticos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Virtual Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

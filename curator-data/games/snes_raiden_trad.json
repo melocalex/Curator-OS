@@ -1,0 +1,36 @@
+{
+  "dev": "Seibu Kaihatsu",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot the Fighting Thunder starfighter against the Crystal alien invasion in this classic 16-bit port of Seibu Kaihatsu's vertical arcade shooter.",
+  "hook_pt": "Pilote o caça Fighting Thunder contra a invasão alienígena Crystal nesta conversão 16-bit do clássico shooter vertical de arcade.",
+  "id": "snes_raiden_trad",
+  "player_en": "Arcade shmup devotees appreciate having Raiden's spread shot and homing lasers at home, though many note the SNES port plays slower than the arcade or Mega Drive editions.",
+  "player_pt": "Fãs de shoot 'em up apreciam levar o tiro espalhado e o laser teleguiado de Raiden para casa, embora muitos notem que a versão de SNES é mais lenta que a de arcade ou Mega Drive.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "While the 1990 arcade original is an undisputed genre titan, critics considered the 1992 SNES port serviceable despite noticeable slowdown and trimmed visual flair.",
+  "reception_pt": "Embora o arcade de 1990 seja um gigante incontestável do gênero, a crítica considerou a adaptação de SNES de 1992 apenas funcional, devido a quedas de quadros e cortes visuais.",
+  "sources": "Libretro DB · Wikipedia (Raiden (video game))",
+  "story_en": "Seibu Kaihatsu's 1990 arcade hit Raiden tasked two pilots in the year 2090 with repelling an alien species called the Crystals. Brought to home consoles in 1992 as Raiden Trad (ported to SNES by Micronics and published by Electro Brain), it delivered the signature red Vulcan and blue laser power-ups alongside devastating screen-clearing bombs.",
+  "story_pt": "Sucesso nos fliperamas em 1990 pelas mãos da Seibu Kaihatsu, Raiden colocava pilotos no ano de 2090 para deter a invasão da raça alienígena Crystal. Levado aos consoles em 1992 como Raiden Trad (adaptado ao SNES pela Micronics e publicado pela Electro Brain), manteve os clássicos tiros Vulcan vermelho e Laser azul ao lado de bombas devastadoras.",
+  "trivia_en": "In North America, the SNES and Genesis home versions added the word \"Trad\" to the title—short for \"Traditional\"—to set them apart from arcade cabinets.",
+  "trivia_pt": "Na América do Norte, as edições domésticas de SNES e Mega Drive ganharam o sufixo \"Trad\" (abreviação de Traditional) para diferenciá-las das máquinas de fliperama.",
+  "x_to_y": [
+    {
+      "game": "Raiden II",
+      "reason_en": "The acclaimed arcade sequel introducing the twisting purple Plasma Laser and cluster bombs.",
+      "reason_pt": "A sequência aclamada dos arcades que trouxe o icônico laser roxo serpenteante e bombas em grupo.",
+      "type": "series"
+    },
+    {
+      "game": "Space Megaforce",
+      "reason_en": "A silky-smooth SNES vertical shoot-'em-up showcasing what the console can do without slowdown.",
+      "reason_pt": "Um shoot 'em up vertical fluidíssimo no SNES que mostra o potencial do console sem lentidão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Raiden Trad",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

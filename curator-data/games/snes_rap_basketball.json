@@ -1,0 +1,36 @@
+{
+  "dev": "Bonsai Entertainment",
+  "genre": "Sports",
+  "hook_en": "Hit the concrete in an obscure 16-bit streetball project tied to hip-hop culture on the Super Nintendo.",
+  "hook_pt": "Entre na quadra de rua neste projeto obscuro de basquete 16-bit ligado à cultura hip-hop para Super Nintendo.",
+  "id": "snes_rap_basketball",
+  "player_en": "Preservationists and sports-game archivists catalog it as an unreleased prototype curiosity alongside 1990s hip-hop-themed basketball releases.",
+  "player_pt": "Preservacionistas e pesquisadores de jogos esportivos o catalogam como uma curiosidade de protótipo não lançado da onda de basquete hip-hop dos anos 90.",
+  "pub": "Eware",
+  "reception_en": "Never receiving a full commercial retail release, it exists primarily as a documented archival entry from the mid-1990s SNES era.",
+  "reception_pt": "Sem ter recebido lançamento comercial completo nas lojas, permanece registrado sobretudo como uma peça de arquivo da era SNES de meados dos anos 1990.",
+  "sources": "Libretro DB",
+  "story_en": "Listed in Super NES archival databases under Bonsai Entertainment and Eware, Rap Basketball reflects the mid-1990s trend of blending arcade street basketball with hip-hop music and attitude. Unlike Motown Software's commercially released Rap Jam: Volume One, this title remained an obscure unreleased prototype project.",
+  "story_pt": "Registrado em catálogos de preservação do Super NES sob os créditos da Bonsai Entertainment e Eware, Rap Basketball reflete a tendência de meados dos anos 1990 de unir basquete de rua arcade com estética hip-hop. Diferente de Rap Jam: Volume One, lançado comercialmente pela Motown Software, este título permaneceu como um projeto obscuro não lançado.",
+  "trivia_en": "Its existence in preservation databases sits alongside 1995's Rap Jam: Volume One, underscoring how several publishers chased the NBA Jam-meets-hip-hop trend.",
+  "trivia_pt": "Sua presença em acervos de preservação ao lado de Rap Jam: Volume One (1995) mostra como várias empresas tentaram surfar a onda de unir NBA Jam ao hip-hop.",
+  "x_to_y": [
+    {
+      "game": "Rap Jam - Volume One",
+      "reason_en": "The commercially released 1995 SNES hip-hop street basketball game starring real rap icons.",
+      "reason_pt": "O jogo de basquete hip-hop lançado comercialmente no SNES em 1995 com grandes nomes do rap.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NBA Jam",
+      "reason_en": "The arcade-style 2-on-2 basketball smash that sparked the mid-90s streetball craze.",
+      "reason_pt": "O fenômeno de basquete 2 contra 2 que inspirou toda a febre do basquete arcade nos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Rap Basketball",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

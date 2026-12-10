@@ -1,0 +1,36 @@
+{
+  "dev": "Asmik",
+  "genre": "Action",
+  "hook_en": "Fly a twin-layer Apache attack chopper and shift altitudes to dodge missiles in Asmik's early SNES shmup.",
+  "hook_pt": "Pilote um helicóptero Apache em duas camadas de altitude e desvie de mísseis neste shooter inicial do SNES.",
+  "id": "snes_d_force",
+  "player_en": "Shmup fans note its neat high-and-low altitude mechanic—where flying low lets you target ground units and dodge high projectiles.",
+  "player_pt": "Fãs de shmups destacam a mecânica curiosa de altitude alta e baixa, permitindo atingir alvos no solo e escapar de tiros no ar.",
+  "pub": "Asmik",
+  "reception_en": "Met with modest reviews as an early-1991 SNES shooter, praised for its altitude gimmick but held back by slow pacing and stiff difficulty.",
+  "reception_pt": "Teve recepção discreta como um shooter de 1991 no SNES, elogiado pela ideia das duas altitudes, mas limitado pelo ritmo lento e dificuldade dura.",
+  "sources": "Libretro DB · Wikipedia (D-Force)",
+  "story_en": "Developed and published by Asmik in 1991—known in Japan as Dimension-Force—D-Force was one of the earliest vertical shooters on the Super Nintendo. Players pilot a heavily armed Apache helicopter across seven stages spanning six countries to topple an aggressive military regime. Its signature twist lets you toggle flight height between high and low layers, changing which enemies can hit you and which targets you can strike.",
+  "story_pt": "Desenvolvido e publicado pela Asmik em 1991 — lançado no Japão como Dimension-Force —, D-Force foi um dos primeiros jogos de nave verticais do Super Nintendo. Você pilota um helicóptero Apache em sete fases por seis países para derrubar um ditador militar. O grande diferencial está na troca entre altitude alta e baixa, alterando tanto os alvos que você atinge quanto os ataques dos quais consegue escapar.",
+  "trivia_en": "In Japan's Dimension-Force, the helicopter fights futuristic sci-fi enemies in different eras, whereas the North American localization reskinned the plot into a Gulf War-era military operation.",
+  "trivia_pt": "Na versão japonesa Dimension-Force, a trama envolvia ficção científica e eras distintas, mas a localização americana reescreveu a história como uma operação militar contemporânea.",
+  "x_to_y": [
+    {
+      "game": "Dimension-Force",
+      "reason_en": "The original Japanese Super Famicom release with its sci-fi framing intact.",
+      "reason_pt": "A edição original japonesa de Super Famicom com sua temática original de ficção científica.",
+      "type": "series"
+    },
+    {
+      "game": "Super SWIV",
+      "reason_en": "A far brisker, co-op-ready vertical chopper shooter on the SNES.",
+      "reason_pt": "Um shooter vertical de helicóptero bem mais ágil e cooperativo no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "D-Force",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

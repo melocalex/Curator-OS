@@ -1,0 +1,42 @@
+{
+  "dev": "Titus France",
+  "genre": "Racing",
+  "hook_en": "Tear across US highways in a sleek Lamborghini Diablo, betting cash and outrunning cops in this upgraded arcade racer.",
+  "hook_pt": "Acelere pelas estradas dos EUA em um Lamborghini Diablo, apostando dinheiro e fugindo da polícia neste clássico arcade.",
+  "id": "snes_lamborghini_american_challenge",
+  "player_en": "Retro racers enjoy the cash-betting upgrade loop and split-screen two-player mode, though many note the tricky handling and relentless police traps.",
+  "player_pt": "Fãs de corrida retrô curtem o sistema de apostas e melhorias no carro, além do modo para dois jogadores em tela dividida, apesar da dirigibilidade exigente.",
+  "pub": "Titus",
+  "reception_en": "Critics praised its smooth pseudo-3D road scaling and vibrant graphics compared to earlier Titus racers, while noting repetitive track layouts and stiff controls.",
+  "reception_pt": "A crítica elogiou o bom senso de velocidade e os visuais em pseudo-3D superiores aos títulos anteriores da Titus, embora apontasse pistas repetitivas.",
+  "sources": "Libretro DB · Wikipedia (Lamborghini American Challenge)",
+  "story_en": "Developed by Titus France as an enhanced Super NES conversion of Crazy Cars III, Lamborghini American Challenge puts players behind the wheel of a licensed Diablo across American highways. You race rivals for prize money, place side bets, and invest winnings into turbochargers, tires, and radar detectors to evade highway patrols. The SNES release refined the Amiga original with a dedicated two-player split-screen mode.",
+  "story_pt": "Desenvolvido pela Titus France como uma versão aprimorada de Crazy Cars III, Lamborghini American Challenge coloca você ao volante de um Diablo licenciado pelas rodovias americanas. É preciso vencer rivais por prêmios em dinheiro, fazer apostas e investir em turbos, pneus e detectores de radar para escapar da polícia. A edição de SNES se destacou por adicionar um modo competitivo para dois jogadores em tela dividida.",
+  "trivia_en": "Despite the Lamborghini license, the game is officially an entry in Titus's Crazy Cars series and was originally marketed on home computers as Crazy Cars III.",
+  "trivia_pt": "Apesar da licença oficial da Lamborghini, o jogo faz parte da franquia Crazy Cars da Titus e saiu originalmente para computadores como Crazy Cars III.",
+  "x_to_y": [
+    {
+      "game": "Top Gear",
+      "reason_en": "Another iconic SNES arcade highway racer with upgradeable cars and split-screen multiplayer.",
+      "reason_pt": "Outro clássico de corrida arcade do SNES com melhorias nos carros e tela dividida.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "OutRun 2019",
+      "reason_en": "Captures the same fast-paced 16-bit road-trip thrill and turbo-charged highway dodging.",
+      "reason_pt": "Traz a mesma adrenalina de estrada em 16 bits e ultrapassagens em alta velocidade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lotus Turbo Challenge 2",
+      "reason_en": "Offers classic European arcade-style licensed sports car racing across varied weather conditions.",
+      "reason_pt": "Oferece corridas arcade clássicas com carros esportivos licenciados e clima variado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Lamborghini American Challenge",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

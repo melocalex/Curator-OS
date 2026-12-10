@@ -1,0 +1,36 @@
+{
+  "dev": "Millennium Interactive",
+  "genre": "Platformer",
+  "hook_en": "Leap through colorful dreamscapes, grab magic troll gems, and restore joy to the island in this cheerful 90s licensed platformer.",
+  "hook_pt": "Salte por cenários coloridos, colete joias mágicas e devolva a alegria à ilha neste jogo alegre estrelado pelos bonecos Trolls.",
+  "id": "snes_super_troll_islands",
+  "player_en": "Retro collectors note its bright, bubbly sprites and straightforward jump-on-enemies action, geared squarely toward younger players.",
+  "player_pt": "Colecionadores destacam os sprites coloridos e a ação simples de pular nos inimigos, claramente voltada ao público mais jovem.",
+  "pub": "American Softworks",
+  "reception_en": "Seen as an unremarkable but colorful licensed platformer that captured the neon toy aesthetic without offering much mechanical depth.",
+  "reception_pt": "Visto como um jogo licenciado simples e colorido que capturou bem o visual dos brinquedos neon, mas sem grande profundidade mecânica.",
+  "sources": "Libretro DB · Wikipedia (Super Troll Islands)",
+  "story_en": "Developed by British studio Millennium Interactive and published by American Softworks in 1994, Super Troll Islands brought the spiky-haired Troll dolls to the Super Nintendo. Players choose a colorful troll and bounce across whimsical islands, collecting scattered gems and stomping gloomy pests to banish a joy-stealing curse. A Sega Genesis edition was planned alongside it, though never released.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Millennium Interactive e publicado pela American Softworks em 1994, Super Troll Islands levou os famosos bonecos Trolls de cabelos espetados ao SNES. O jogador escolhe seu troll e percorre ilhas vibrantes coletando joias e derrotando criaturas sombrias para quebrar uma maldição. Uma versão de Mega Drive chegou a ser planejada, mas acabou cancelada.",
+  "trivia_en": "Despite Millennium Interactive's British roots—best known for James Pond and Morph—this bright license was aimed mainly at North American toy aisles.",
+  "trivia_pt": "Apesar das raízes britânicas da Millennium Interactive (de James Pond e Morph), o projeto teve foco forte no mercado norte-americano de brinquedos.",
+  "x_to_y": [
+    {
+      "game": "Super Putty",
+      "reason_en": "Shares bright European 16-bit platformer art and offbeat character animation.",
+      "reason_pt": "Compartilha o colorido europeu de plataforma nos 16 bits e animações excêntricas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super James Pond",
+      "reason_en": "Another bubbly, mascot-driven SNES platformer from Millennium Interactive.",
+      "reason_pt": "Outro plataforma alegre e colorido criado pela própria Millennium Interactive para o SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Troll Islands",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

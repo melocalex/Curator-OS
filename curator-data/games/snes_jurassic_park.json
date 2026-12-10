@@ -1,0 +1,43 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Adventure",
+  "hook_en": "Survive Isla Nublar in an ambitious blend of overhead island exploration and tense 3D first-person bunker shooting!",
+  "hook_pt": "Sobreviva à Ilha Nublar em uma mistura ambiciosa de exploração aérea e tensos tiroteios em primeira pessoa dentro dos prédios!",
+  "id": "snes_jurassic_park",
+  "player_en": "Retro players admire its moody atmosphere, Mode-7-style indoor corridors, and iconic soundtrack, while lamenting the lack of a save or password system for long runs.",
+  "player_pt": "Jogadores retrô admiram a atmosfera tensa, os corredores internos em 3D e a trilha marcante, embora lamentem a falta de senha ou save em uma aventura tão longa.",
+  "pub": "Ocean Software",
+  "reception_en": "Critics praised Ocean's 1993 SNES adaptation for its impressive pseudo-3D indoor sections, Dolby Surround audio, and faithful movie tension, though the absence of saves drew widespread frustration.",
+  "reception_pt": "A crítica elogiou a adaptação da Ocean em 1993 no SNES pelos impressionantes trechos internos em pseudo-3D, som envolvente e fidelidade ao suspense do filme, criticando apenas a falta de sistema de save.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Ocean Software in 1993, Jurassic Park puts players in the boots of Dr. Alan Grant as he tries to reboot park security, collect raptor eggs, and escape Isla Nublar. Gameplay shifts seamlessly between an overhead tropical island map and claustrophobic first-person corridors inside visitor centers and power sheds.",
+  "story_pt": "Desenvolvido e publicado pela Ocean Software em 1993, Jurassic Park coloca o jogador na pele do Dr. Alan Grant para religar a segurança do parque, coletar ovos de velociraptor e escapar da Ilha Nublar. A jogabilidade alterna entre um mapa aéreo da ilha e corredores claustrofóbicos em primeira pessoa dentro dos edifícios.",
+  "trivia_en": "It was one of the earliest SNES cartridges to support the Super NES Mouse for menu navigation and aiming inside the first-person building sections.",
+  "trivia_pt": "Foi um dos primeiros cartuchos de SNES compatíveis com o Super NES Mouse, permitindo mirar com o acessório nas seções internas em primeira pessoa.",
+  "x_to_y": [
+    {
+      "game": "Jurassic Park II - The Chaos Continues",
+      "reason_en": "Drops overhead exploration in favor of pure two-player run-and-gun dinosaur action.",
+      "reason_pt": "Troca a exploração aérea por ação run-and-gun pura para dois jogadores contra dinossauros.",
+      "type": "series"
+    },
+    {
+      "game": "Shadowrun",
+      "reason_en": "Shares moody overhead SNES exploration, keycard hunting, and sci-fi survival tension.",
+      "reason_pt": "Compartilha exploração aérea sombria no SNES, busca por cartões de acesso e clima de sobrevivência.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "True Lies",
+      "reason_en": "Delivers crisp top-down SNES shooting and mission-based exploration across varied stages.",
+      "reason_pt": "Oferece tiroteio preciso com visão aérea no SNES e exploração por objetivos em várias fases.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Jurassic Park",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

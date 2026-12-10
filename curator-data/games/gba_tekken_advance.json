@@ -1,0 +1,37 @@
+{
+  "dev": "Eighting",
+  "genre": "Fighting",
+  "hook_en": "Step into the King of Iron Fist Tournament on GBA with crisp Tekken 3 sprites and snappy Tag Battle action.",
+  "hook_pt": "Entre no Torneio Rei do Punho de Ferro no GBA com sprites caprichados de Tekken 3 e ágeis lutas em dupla.",
+  "id": "gba_tekken_advance",
+  "player_en": "Fighting game fans admire how Eighting translated 3D Tekken sidestepping and juggles into a playable two-button GBA fighter.",
+  "player_pt": "Fãs de jogos de luta admiram como a Eighting adaptou esquivas laterais e combos aéreos de Tekken para os dois botões principais do GBA.",
+  "pub": "Infogrames",
+  "reception_en": "Widely praised by handheld critics for impressive visuals, smooth framerate, and faithful feel despite hardware button limits.",
+  "reception_pt": "Muito elogiado pela crítica portátil pelos visuais impressionantes, fluidez sólida e jogabilidade fiel apesar das limitações de botões do console.",
+  "release_date": "2001-12-21",
+  "sources": "Libretro DB · Wikipedia (Tekken Advance) · Wikipedia PT",
+  "story_en": "Developed by fighting-game specialist Eighting and published by Namco (and Infogrames in Europe) in 2001, Tekken Advance brought the Iron Fist Tournament to a Nintendo platform for the very first time. Built with pre-rendered sprites modeled after Tekken 3 and styled after Tekken Tag Tournament, it adapts Tekken's signature sidesteps, throws, and combos onto pseudo-3D arenas.",
+  "story_pt": "Desenvolvido pela especialista em jogos de luta Eighting e publicado pela Namco (com distribuição da Infogrames na Europa) em 2001, Tekken Advance marcou a estreia da série em um console da Nintendo. Usando sprites pré-renderizados baseados em Tekken 3 e visual inspirado em Tekken Tag Tournament, o jogo adapta esquivas, agarrões e combos para arenas em pseudo-3D.",
+  "trivia_en": "Tekken Advance is non-canonical to the main Tekken storyline and features a playable roster of ten characters, including Heihachi Mishima as an unlockable fighter.",
+  "trivia_pt": "Tekken Advance não faz parte da cronologia oficial da série e conta com dez lutadores jogáveis, incluindo Heihachi Mishima como personagem desbloqueável.",
+  "x_to_y": [
+    {
+      "game": "Tekken 3",
+      "reason_en": "The PlayStation classic whose character models and move sets directly inspired Tekken Advance.",
+      "reason_pt": "O clássico do PlayStation cujos modelos e golpes serviram de base direta para Tekken Advance.",
+      "type": "series"
+    },
+    {
+      "game": "Street Fighter Alpha 3 Upper",
+      "reason_en": "Another showcase 2D portable fighter pushing the Game Boy Advance hardware.",
+      "reason_pt": "Outro grande destaque de luta no Game Boy Advance, levando o portátil ao limite.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Tekken Advance",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

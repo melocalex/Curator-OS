@@ -1,0 +1,36 @@
+{
+  "dev": "Factor 5",
+  "genre": "Action",
+  "hook_en": "Freeze alien swarms with a sweeping ice beam, swing on grappling lines, and blast giant bosses to Chris Hülsbeck's pulsing synth score.",
+  "hook_pt": "Congele enxames alienígenas com o raio de gelo, balance em ganchos e detone chefes gigantes ao som sintetizado de Chris Hülsbeck.",
+  "id": "snes_super_turrican",
+  "player_en": "Fans rave about the fluid 360-degree freeze beam, hidden secret rooms packed with extra lives, and relentless arcade energy.",
+  "player_pt": "Fãs vibram com o raio congelante de 360 graus, salas secretas cheias de vidas extras e energia arcade sem pausas.",
+  "pub": "Hudson",
+  "reception_en": "Acclaimed as a standout SNES run-and-gun showcase, lauded for razor-sharp controls, lush effects, and one of the system's finest European soundtracks.",
+  "reception_pt": "Aclamado como um dos grandes jogos de ação do SNES, elogiado pelos controles precisos, efeitos visuais e uma das melhores trilhas sonoras do console.",
+  "sources": "Libretro DB · Wikipedia (Super Turrican)",
+  "story_en": "Built specifically for the Super Nintendo by German studio Factor 5 in 1993 (published by Hudson Soft in North America and Ocean in Europe), Super Turrican adapted Manfred Trenz's Amiga classic to 16-bit console hardware. Wearing the Assault Suit, players toggle spread shots, bouncing lasers, a sweeping freeze beam, and morph-ball rolls across labyrinthine sci-fi worlds. Chris Hülsbeck's driving soundtrack gave the cartridge unmistakable arcade punch.",
+  "story_pt": "Feito sob medida para o SNES pelo estúdio alemão Factor 5 em 1993 (com publicação da Hudson na América do Norte e da Ocean na Europa), Super Turrican adaptou a série nascida no Amiga para os consoles 16 bits. No controle da armadura Assault Suit, o jogador alterna tiros múltiplos, lasers, raio congelante e forma esférica em fases repletas de segredos. A trilha marcante de Chris Hülsbeck deu identidade própria ao cartucho.",
+  "trivia_en": "Factor 5 originally planned even more stages, later releasing an expanded Director's Cut rom in 2017 for the Analogue Super Nt.",
+  "trivia_pt": "A Factor 5 havia planejado fases extras que só vieram a público décadas depois na edição Director's Cut lançada para o Analogue Super Nt em 2017.",
+  "x_to_y": [
+    {
+      "game": "Super Turrican 2",
+      "reason_en": "Factor 5's explosive sequel pushing SNES Mode 7 visuals and cinematic set pieces even further.",
+      "reason_pt": "A continuação explosiva da Factor 5 que levou o Mode 7 e as cenas de ação do SNES ao limite.",
+      "type": "series"
+    },
+    {
+      "game": "Super Probotector - Alien Rebels",
+      "reason_en": "Delivers equally ferocious 16-bit alien blasting and towering multi-form bosses.",
+      "reason_pt": "Entrega tiroteios igualmente intensos contra alienígenas e chefes gigantes nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Turrican",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

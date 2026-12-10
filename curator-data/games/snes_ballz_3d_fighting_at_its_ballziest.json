@@ -1,0 +1,36 @@
+{
+  "dev": "PF.Magic",
+  "genre": "Fighting",
+  "hook_en": "Slug it out in pseudo-3D arenas where every eccentric fighter—from a jester to a kangaroo—is built entirely out of bouncing spheres.",
+  "hook_pt": "Troque socos em arenas pseudo-3D onde cada lutador excêntrico — de um bobo da corte a um canguru — é formado apenas por esferas.",
+  "id": "snes_ballz_3d_fighting_at_its_ballziest",
+  "player_en": "Remembered with nostalgic bemusement for its bizarre sphere-built visuals, campy voice clips, and notorious \"ballsy\" 1990s box marketing.",
+  "player_pt": "Lembrado com humor nostálgico pelos lutadores feitos de bolinhas, vozes caricatas e pelo marketing ousado típico dos anos 90.",
+  "pub": "Accolade",
+  "reception_en": "Mixed-to-negative critical reception at launch, praised mildly for inventive pseudo-3D ball technology while criticized for awkward depth and stiff fighting mechanics.",
+  "reception_pt": "Teve recepção mista a negativa no lançamento, notado pela tecnologia curiosa de esferas em pseudo-3D, mas criticado pelo combate duro e profundidade confusa.",
+  "sources": "Libretro DB; SNES 1994 fighting archives",
+  "story_en": "Developed by PF.Magic and published by Accolade in 1994 for SNES and Genesis (before a later 3DO Director's Cut), Ballz 3D stood out in a crowded post-Street Fighter II market by assembling articulated fighters out of colorful spheres. Eight bizarre combatants—including Crusher, Kronk, and Boomer—duke it out in rotating pseudo-3D rings.",
+  "story_pt": "Desenvolvido pela PF.Magic e publicado pela Accolade em 1994 para SNES e Mega Drive (ganhando depois versão Director's Cut no 3DO), Ballz 3D tentou se destacar da onda de Street Fighter II montando lutadores articulados com dezenas de esferas coloridas. Oito combatentes bizarros — como Crusher, Kronk e Boomer — se enfrentam em ringues rotativos.",
+  "trivia_en": "The game was directed by Andrew Stern and Rob Fulop's PF.Magic team, who used the same multi-sphere \"Ballz\" animation tech to later create the hit virtual pet series Petz.",
+  "trivia_pt": "O estúdio PF.Magic reutilizou a mesma técnica de animação por esferas articuladas anos depois para criar a famosa série de bichinhos virtuais Petz.",
+  "x_to_y": [
+    {
+      "game": "ClayFighter",
+      "reason_en": "Fellow 1990s SNES parody fighter trading serious martial arts for wacky visual gimmicks.",
+      "reason_pt": "Outro jogo de luta paródico dos anos 90 no SNES que troca artes marciais sérias por humor visual.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rise of the Robots (SNES)",
+      "reason_en": "Another mid-90s fighting experiment remembered more for bold graphics tech than deep combat.",
+      "reason_pt": "Outro experimento de luta dos anos 90 mais lembrado pela aposta visual do que pelo combate profundo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ballz 3D - Fighting at Its Ballziest",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Taito",
+  "genre": "Action / Platform",
+  "hook_en": "Slip into a skyscraper as Agent 17, riding elevators and dodging bullets to snatch secret files on the go.",
+  "hook_pt": "Infiltre-se em um arranha-céu como o Agente 17, usando elevadores e desviando de tiros para roubar documentos secretos.",
+  "id": "gb_elevator_action",
+  "player_en": "Arcade purists praise this portable version for upgrading the 1983 formula with new weapons, extra lives, and smooth multi-floor action.",
+  "player_pt": "Puristas de fliperama elogiam esta versão portátil por turbinar a fórmula de 1983 com novas armas, mais resistência e ação fluida entre andares.",
+  "pub": "Taito",
+  "reception_en": "Critics warmly welcomed Taito's 1991 Game Boy update, highlighting how well the tense spy-thriller pacing translated to a pocket screen.",
+  "reception_pt": "A crítica recebeu muito bem a atualização da Taito para Game Boy em 1991, destacando como o ritmo tenso de espionagem funcionou perfeitamente na telinha.",
+  "release_date": "1991-08-09",
+  "sources": "Libretro DB · Wikipedia (Elevator Action)",
+  "story_en": "Taito's 1983 arcade hit Elevator Action cast players as a nimble spy descending a 30-story building to steal classified files hidden behind red doors. For the 1991 Game Boy release, Taito preserved that cat-and-mouse tension while adding power-up weapons, a three-hit health bar, and varied stage layouts. Riding shafts to crush enemy agents or timing a leap between moving cars remains delightfully tense.",
+  "story_pt": "O sucesso de fliperama Elevator Action, de 1983, colocava o jogador na pele de um espião descendo um prédio de 30 andares para roubar arquivos secretos atrás de portas vermelhas. No lançamento de 1991 para Game Boy, a Taito manteve essa tensão de gato e rato e ainda adicionou novas armas, barra de energia e fases variadas. Usar os elevadores para esmagar agentes inimigos ou pular entre cabines em movimento continua empolgante.",
+  "trivia_en": "The Game Boy edition added weapon pickups like a rapid-fire submachine gun and wide-spread shotgun—mechanics that later inspired the cult arcade sequel Elevator Action Returns.",
+  "trivia_pt": "A edição de Game Boy estreou armas extras como submetralhadora e escopeta — ideias que mais tarde inspiraram a sequência cult de arcade Elevator Action Returns.",
+  "x_to_y": [
+    {
+      "game": "Rolling Thunder",
+      "reason_en": "Delivers classic 1980s spy-action gunplay with door-to-door infiltration.",
+      "reason_pt": "Entrega ação clássica de espionagem dos anos 80 com infiltração por portas e tiros.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "James Bond 007",
+      "reason_en": "Offers another sleek secret-agent mission tailored specifically for the Game Boy.",
+      "reason_pt": "Oferece outra missão de agente secreto feita sob medida para o Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Elevator Action",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

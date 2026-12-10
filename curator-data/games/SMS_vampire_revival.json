@@ -1,0 +1,42 @@
+{
+  "dev": "Homebrew / Unofficial",
+  "genre": "Action",
+  "hook_en": "Stake creatures of the night with gothic flair in this unofficial Master System action-platformer curiosity.",
+  "hook_pt": "Enfrente criaturas da noite com clima gótico nesta curiosidade não oficial de ação para Master System.",
+  "id": "SMS_vampire_revival",
+  "player_en": "Homebrew and preservation enthusiasts track it as an underground gothic action project reminiscent of Master of Darkness and Castlevania.",
+  "player_pt": "Entusiastas de homebrew e preservação acompanham o título como um projeto alternativo de ação gótica na linha de Master of Darkness e Castlevania.",
+  "pub": "Unofficial",
+  "reception_en": "As an unofficial/homebrew preservation entry, Vampire Revival has no commercial review history.",
+  "reception_pt": "Por ser uma entrada não oficial de cunho homebrew ou alternativo, Vampire Revival não possui histórico de avaliações comerciais.",
+  "sources": "Retro Catalog Archive",
+  "story_en": "Vampire Revival is an unofficial Master System action-platformer cataloged within retro homebrew and preservation collections. Drawing clear inspiration from gothic horror classics like Castlevania and SEGA's own Master of Darkness, it pits a monster hunter against nocturnal creatures across shadowed castles. Its existence highlights the enduring passion of community creators building dark 8-bit adventures decades after retail support ended.",
+  "story_pt": "Vampire Revival é um jogo não oficial de ação e plataforma catalogado em acervos de preservação e homebrew do Master System. Inspirado em clássicos de terror gótico como Castlevania e Master of Darkness, coloca um caçador de monstros contra criaturas noturnas em castelos sombrios. Sua presença nos catálogos mostra o entusiasmo da comunidade criando novas aventuras de 8 bits fora do circuito comercial.",
+  "trivia_en": "The Master System's vibrant gothic homebrew scene often builds on the visual atmosphere established by 1992's Master of Darkness.",
+  "trivia_pt": "A cena independente de terror gótico no Master System costuma beber da atmosfera criada por Master of Darkness em 1992.",
+  "x_to_y": [
+    {
+      "game": "Master of Darkness",
+      "reason_en": "SEGA's official gothic vampire-hunting Master System classic styled like Castlevania.",
+      "reason_pt": "O clássico gótico oficial de caça a vampiros do Master System ao estilo Castlevania.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kenseiden",
+      "reason_en": "Delivers atmospheric monster-slaying sword action across eerie 8-bit stages.",
+      "reason_pt": "Oferece ação sombria com espada contra monstros em cenários macabros nos 8 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ghouls 'n Ghosts",
+      "reason_en": "Classic spooky side-scrolling action against undead hordes on the Master System.",
+      "reason_pt": "Ação lateral clássica em cenários assombrados contra hordas de mortos-vivos no Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000s",
+  "title": "Vampire Revival",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

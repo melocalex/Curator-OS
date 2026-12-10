@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Beat 'em up",
+  "hook_en": "Rise from your grave, collect spirit orbs, and morph into mythic beasts to rescue Zeus's daughter.",
+  "hook_pt": "Ergue-se da tumba, colete orbes espirituais e transforme-se em feras míticas para salvar a filha de Zeus.",
+  "id": "sega_altered_beast",
+  "player_en": "Players still quote its raspy digitized voices and relish the nostalgic rush of morphing into the werewolf, dragon, and bear—even while joking about its stiff arcade pacing.",
+  "player_pt": "Jogadores ainda repetem suas vozes digitalizadas roucas e curtem a nostalgia das transformações em lobisomem, dragão e urso, mesmo brincando com seu ritmo travado de fliperama.",
+  "pub": "Sega",
+  "reception_en": "At launch, its huge sprites and arcade-faithful voice samples wowed Mega Drive buyers as a pack-in showcase, though later retrospectives viewed its gameplay as simple compared to Streets of Rage.",
+  "reception_pt": "No lançamento, os sprites enormes e as vozes digitalizadas impressionaram como vitrine do Mega Drive na caixa do console, embora retrospectivas posteriores considerem sua jogabilidade simples diante de sucessores como Streets of Rage.",
+  "sources": "Libretro DB · Wikipedia (Altered Beast)",
+  "story_en": "Created by Sega's Team Shinobi for arcades in 1988 and swiftly ported as an early Mega Drive/Genesis pack-in, Altered Beast casts players as a fallen Roman centurion resurrected by Zeus to save Athena from the demon Neff. Gathering glowing Spirit Balls from blue wolves powers up the hero until he transforms into monstrous forms—from a fire-breathing dragon to a lightning-shooting werewolf. Before Sonic arrived in 1991, it served as Sega's calling card for home 16-bit muscle.",
+  "story_pt": "Criado pelo Team Shinobi da Sega para os fliperamas em 1988 e convertido rapidamente como jogo de vitrine do Mega Drive, Altered Beast coloca o jogador na pele de um centurião romano ressuscitado por Zeus para resgatar Atena do demônio Neff. Ao coletar esferas de energia de lobos azuis, o herói evolui até se transformar em criaturas como dragão e lobisomem. Antes de Sonic chegar em 1991, foi o cartão de visitas de 16 bits da Sega dentro de casa.",
+  "trivia_en": "The iconic opening line 'Rise from your grave!' became a lasting meme thanks to its compressed, raspy arcade speech synthesis—often misheard as 'Wise fwom your gwave!'",
+  "trivia_pt": "A famosa fala inicial 'Rise from your grave!' virou meme eterno por causa da voz sintetizada rouca do fliperama, que muitos jogadores entendiam errado na infância.",
+  "x_to_y": [
+    {
+      "game": "Golden Axe",
+      "reason_en": "Another Team Shinobi arcade-to-Genesis classic packed with fantasy brawling and iconic Sega style.",
+      "reason_pt": "Outro clássico de fliperama do Team Shinobi adaptado ao Mega Drive, cheio de pancadaria e estilo Sega.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Streets of Rage",
+      "reason_en": "Shows how Sega evolved its 16-bit beat 'em up formula into deeper, tighter urban brawling.",
+      "reason_pt": "Mostra a evolução dos jogos de briga de rua da Sega em 16 bits, com combate muito mais refinado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1988",
+  "title": "Altered Beast",
+  "platform": "sega",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

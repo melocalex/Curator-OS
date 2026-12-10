@@ -1,0 +1,37 @@
+{
+  "dev": "Probe Software",
+  "genre": "Fighting",
+  "hook_en": "Enter the Outworld tournament on the go with Probe Software's surprisingly faithful pocket port of the 1992 arcade fighter.",
+  "hook_pt": "Entre no torneio mortal na palma da mão com a surpreendentemente fiel conversão portátil de Probe Software do sucesso dos fliperamas.",
+  "id": "gb_mortal_kombat",
+  "player_en": "Retro fighting fans are amused by its crunchy monochrome digitized sprites and classic \"Mortal Monday\" nostalgia, despite sluggish controls.",
+  "player_pt": "Fãs de jogos de luta guardam nostalgia dos sprites digitalizados em preto e branco e da campanha \"Mortal Monday\", apesar dos controles pesados.",
+  "pub": "Acclaim",
+  "reception_en": "Mixed at launch—praised for squeezing recognizable fighters and fatalities onto the Game Boy, though hampered by choppy animation and stiff input response.",
+  "reception_pt": "Recepção mista no lançamento — elogiado por encaixar os lutadores e Fatalities no Game Boy, mas prejudicado por animações travadas e controles duros.",
+  "release_date": "1993-09-13",
+  "sources": "Libretro DB · Wikipedia (Mortal Kombat (1992 video game))",
+  "story_en": "Ported by Probe Software and published by Acclaim as part of 1993's famous \"Mortal Monday\" launch alongside SNES and Genesis, Mortal Kombat squeezed Midway's digitized arcade brawler onto the original Game Boy. Missing Johnny Cage and featuring heavily toned-down finishers, it still let handheld players throw Scorpion's spear and fight Goro anywhere.",
+  "story_pt": "Convertido pela Probe Software e publicado pela Acclaim no famoso lançamento simultâneo \"Mortal Monday\" de 1993, Mortal Kombat espremeu o sucesso dos fliperamas da Midway no Game Boy original. Sem Johnny Cage e com finalizações suavizadas, ainda permitia disparar o arpão de Scorpion e enfrentar Goro em qualquer lugar.",
+  "trivia_en": "To fit onto the Game Boy cartridge, Johnny Cage was cut from the playable roster, and Scorpion's and Sub-Zero's fatalities were toned down compared to the arcade and Genesis editions.",
+  "trivia_pt": "Para caber no cartucho do Game Boy, Johnny Cage ficou fora do elenco jogável e os Fatalities foram bem suavizados em comparação aos fliperamas e ao Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat II",
+      "reason_en": "Dramatically improves speed, roster size, and responsiveness on Game Boy.",
+      "reason_pt": "Melhora drasticamente a velocidade, o elenco e a resposta dos comandos no Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "Street Fighter II",
+      "reason_en": "Its great 90s portable fighting rival on monochrome Game Boy hardware.",
+      "reason_pt": "Seu grande rival de luta portátil dos anos 1990 no Game Boy monocromático.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mortal Kombat",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Platform",
+  "hook_en": "Charge your telescopic fist and rescue the Electoons across Rayman's lush, challenging 2D fairy-tale worlds.",
+  "hook_pt": "Carregue o soco telescópico e resgate os Electoons pelos mundos vibrantes e desafiadores de Rayman em 2D.",
+  "id": "gba_rayman_advance",
+  "player_en": "Retro platformer fans love its gorgeous hand-drawn atmosphere and appreciate the gentler health tweaks over the notoriously brutal 1995 original.",
+  "player_pt": "Fãs de plataforma retrô adoram sua atmosfera artesanal deslumbrante e agradecem os ajustes de vida mais generosos frente ao original impiedoso de 1995.",
+  "pub": "Ubisoft",
+  "reception_en": "Well received as a 2001 GBA launch-window highlight, praised for bringing Rayman's vivid art and classic platforming cleanly onto a handheld screen.",
+  "reception_pt": "Bem recebido como destaque da janela de lançamento do GBA em 2001, elogiado por levar a arte vibrante e a plataforma clássica com fluidez à tela portátil.",
+  "sources": "Libretro DB · Wikipedia (Rayman (video game))",
+  "story_en": "A 2001 Game Boy Advance launch-window port by Digital Eclipse, Rayman Advance adapts Ubisoft's iconic 1995 platformer for portable play. Players guide the limbless hero on a quest to recover the stolen Great Protoon from Mr. Dark, unlocking powers like hovering hair and grappling punches along the way.",
+  "story_pt": "Adaptado em 2001 pela Digital Eclipse para a janela de lançamento do Game Boy Advance, Rayman Advance leva o icônico jogo de plataforma de 1995 da Ubisoft para o portátil. Os jogadores guiam o herói sem braços nem pernas para recuperar o Great Protoon das mãos de Mr. Dark, desbloqueando habilidades ao longo da jornada.",
+  "trivia_en": "Digital Eclipse eased some of the original's punishing difficulty by giving Rayman an extra health point and tweaking tricky jumps for the smaller GBA screen.",
+  "trivia_pt": "A Digital Eclipse suavizou parte da dificuldade punitiva do original dando a Rayman um ponto extra de vida e ajustando saltos difíceis para a tela menor do GBA.",
+  "x_to_y": [
+    {
+      "game": "Rayman 3 (GBA)",
+      "reason_en": "The polished 2D GBA follow-up expanding Rayman's handheld adventures.",
+      "reason_pt": "A continuação 2D polida no GBA que expande as aventuras portáteis de Rayman.",
+      "type": "series"
+    },
+    {
+      "game": "Klonoa: Empire of Dreams (GBA)",
+      "reason_en": "Shares dreamy, colorful 2D platforming and inventive puzzle-jumping charm.",
+      "reason_pt": "Compartilha plataforma 2D colorida, atmosférica e cheia de saltos criativos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Rayman Advance",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

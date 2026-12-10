@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Sports",
+  "hook_en": "Jaleco's arcade soccer arrives in Europe with curved banana shots, bicycle kicks, and punchy 16-bit stadium energy.",
+  "hook_pt": "O futebol arcade da Jaleco chega à Europa com chutes curvos, bicicletas acrobáticas e muita energia de estádio em 16 bits.",
+  "id": "snes_super_goal",
+  "player_en": "European retro gamers remember Super Goal! fondly as an accessible early-90s multiplayer favorite before 16-bit football sims got far more complex.",
+  "player_pt": "Jogadores europeus lembram de Super Goal! como uma diversão acessível para dois jogadores no início dos anos 90, antes de os jogos de futebol ficarem bem mais complexos.",
+  "pub": "Jaleco",
+  "reception_en": "Received solid marks in PAL magazines for upbeat arcade playability and colorful presentation, though critics noted clunky goalkeeper controls.",
+  "reception_pt": "Recebeu boas notas em revistas europeias pela jogabilidade arcade animada e visual colorido, ainda que os goleiros tenham sido considerados travados.",
+  "sources": "Libretro DB · Wikipedia (Goal! (1992 video game))",
+  "story_en": "Developed by Tose and published by Jaleco, Super Goal! is the European PAL edition of the 1992 SNES football game known as Goal! in North America and Super Cup Soccer in Japan. Continuing the Moero!! Pro Soccer lineage, it pitches international squads across fast vertical fields packed with dramatic special strikes.",
+  "story_pt": "Desenvolvido pela Tose e publicado pela Jaleco, Super Goal! é a edição europeia PAL do jogo de futebol de 1992 lançado como Goal! na América do Norte e Super Cup Soccer no Japão. Seguindo a linhagem Moero!! Pro Soccer, coloca seleções frente a frente em gramados verticais cheios de lances espetaculares.",
+  "trivia_en": "Despite sharing a name in the West with the 1988 NES game Goal!, this 16-bit release is actually its direct sequel rather than a port.",
+  "trivia_pt": "Embora divida o nome Goal! com o título de NES de 1988 na América do Norte, esta versão de 16 bits é uma sequência direta, e não um simples port.",
+  "x_to_y": [
+    {
+      "game": "Super Cup Soccer",
+      "reason_en": "The Japanese Super Famicom edition of the exact same Tose football title.",
+      "reason_pt": "A edição japonesa de Super Famicom exatamente deste mesmo jogo de futebol da Tose.",
+      "type": "series"
+    },
+    {
+      "game": "Super Goal! 2",
+      "reason_en": "Tose and Jaleco's sequel expanding teams, passes, and presentation on SNES.",
+      "reason_pt": "A sequência da Tose e Jaleco que amplia seleções, passes e apresentação no SNES.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Goal!",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

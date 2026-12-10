@@ -1,0 +1,42 @@
+{
+  "dev": "Natsume",
+  "genre": "Beat'em Up",
+  "hook_en": "Team up in two-player co-op as Ninjetti Rangers and fight through Lord Zedd and Ivan Ooze's armies.",
+  "hook_pt": "Junte forças no cooperativo para dois jogadores com os Ninjetti Rangers e enfrente os exércitos de Lord Zedd e Ivan Ooze.",
+  "id": "snes_mighty_morphin_power_rangers_the_movie",
+  "player_en": "Fans love that Natsume finally added two-player co-op and a clever foreground/background lane-switching twist to its SNES brawling formula.",
+  "player_pt": "Fãs adoram que a Natsume finalmente adicionou cooperativo para dois jogadores e uma mecânica esperta de troca entre dois planos na fórmula de pancadaria do SNES.",
+  "pub": "Natsume",
+  "reception_en": "Critics welcomed the addition of two-player cooperative play and detailed backgrounds, while noting that the absence of playable Megazord fights made it slightly less varied than the first SNES game.",
+  "reception_pt": "Críticos elogiaram a inclusão do modo cooperativo para dois jogadores e os cenários detalhados, embora notassem que a ausência de lutas controlando o Megazord tirava um pouco da variedade do primeiro jogo.",
+  "sources": "Libretro DB · Wikipedia (Mighty Morphin Power Rangers: The Movie (video game))",
+  "story_en": "Released in 1995 alongside the theatrical feature film, Mighty Morphin Power Rangers: The Movie on SNES blends movie villains like Ivan Ooze with Season 2 TV characters including Tommy as the White Ranger. Natsume revamped the action into a two-lane side-scrolling brawler where players leap between foreground and background planes.",
+  "story_pt": "Lançado em 1995 junto ao filme nos cinemas, Mighty Morphin Power Rangers: The Movie no SNES mistura vilões do longa, como Ivan Ooze, com personagens da segunda temporada, incluindo Tommy como Ranger Branco. A Natsume reformulou a ação em dois planos de profundidade para dois jogadores.",
+  "trivia_en": "Unlike the first SNES Power Rangers game, you never directly pilot the Megazord here—instead, collecting energy orbs unleashes screen-clearing special attacks.",
+  "trivia_pt": "Ao contrário do primeiro jogo de SNES dos Power Rangers, aqui não se pilota o Megazord diretamente: coletar esferas de energia libera ataques especiais que limpam a tela.",
+  "x_to_y": [
+    {
+      "game": "Mighty Morphin Power Rangers",
+      "reason_en": "Natsume's original single-player SNES action entry featuring Megazord boss battles.",
+      "reason_pt": "O primeiro título de ação da Natsume no SNES com chefes enfrentados de Megazord.",
+      "type": "series"
+    },
+    {
+      "game": "Mighty Morphin Power Rangers - The Fighting Edition",
+      "reason_en": "Focuses purely on head-to-head giant Zord combat on the same console.",
+      "reason_pt": "Foca exclusivamente em combates um contra um de Zords gigantes no mesmo console.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight 2",
+      "reason_en": "Classic SNES two-player co-op street brawling with crisp hits.",
+      "reason_pt": "Pancadaria cooperativa clássica do SNES para dois jogadores com golpes firmes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mighty Morphin Power Rangers - The Movie",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

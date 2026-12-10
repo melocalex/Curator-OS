@@ -1,0 +1,43 @@
+{
+  "dev": "SNK",
+  "genre": "Action",
+  "hook_en": "Cross steel in feudal Japan with SNK's tense, high-damage weapon fighter brought from Neo Geo arcades to the SNES.",
+  "hook_pt": "Cruze lâminas no Japão feudal com o tenso jogo de luta armada da SNK convertido dos arcades Neo Geo para o SNES.",
+  "id": "snes_samurai_shodown",
+  "player_en": "SNES veterans fondly recall pulling off brutal Rage-meter slashes on home consoles, while openly noting the heavily shrunk sprites and missing zoom effects compared to the Neo Geo original.",
+  "player_pt": "Veteranos do SNES lembram com carinho dos golpes devastadores com a barra de fúria cheia em casa, embora reconheçam os sprites reduzidos e a ausência do zoom do Neo Geo original.",
+  "pub": "SNK",
+  "reception_en": "The 1993 Neo Geo original was universally hailed as a milestone for weapon-based fighters, while Takara's 1994 SNES port drew mixed-to-positive reactions for preserving the roster and tension despite smaller sprites and cut camera zoom.",
+  "reception_pt": "O original de Neo Geo de 1993 foi aclamado como um marco dos jogos de luta com armas, enquanto o port de SNES feito pela Takara em 1994 recebeu críticas moderadas a positivas por manter o elenco e a tensão mesmo com sprites menores e sem o zoom de câmera.",
+  "release_date": "1994-09",
+  "sources": "Libretro DB · Wikipedia (Samurai Shodown (1993 video game))",
+  "story_en": "Originally unleashed by SNK for Neo Geo arcades in 1993, Samurai Shodown broke away from modern street-brawling trends by staging tense, weapon-driven duels in 18th-century feudal Japan. Converted to the SNES in 1994 by Takara, it retains all twelve playable fighters—including Haohmaru, Nakoruru, and Charlotte—along with the signature Rage gauge and weapon-disarming clashes. A single well-timed heavy slash can erase huge chunks of a rival's health bar, rewarding patience over button-mashing.",
+  "story_pt": "Lançado originalmente pela SNK nos arcades Neo Geo em 1993, Samurai Shodown rompeu com a tendência de brigas de rua modernas ao ambientar duelos armados tensos no Japão feudal do século XVIII. Convertido para o SNES em 1994 pela Takara, o jogo mantém os doze lutadores originais — incluindo Haohmaru, Nakoruru e Charlotte — além da barra de fúria e dos choques que desarmam o oponente. Um único corte forte bem encaixado arranca grande parte da energia rival, premiando a leitura e a paciência.",
+  "trivia_en": "Because the SNES lacked the Neo Geo's hardware sprite scaling, Takara shrunk the character sprites permanently so the whole arena remained visible, though Earthquake's huge frame still stayed surprisingly intact in size.",
+  "trivia_pt": "Como o SNES não tinha o escalonamento de sprites por hardware do Neo Geo, a Takara diminuiu permanentemente os lutadores para manter a arena visível, embora a versão japonesa e os efeitos de sangue tenham sofrido cortes na adaptação ocidental.",
+  "x_to_y": [
+    {
+      "game": "Samurai Shodown II",
+      "reason_en": "The acclaimed Neo Geo sequel that expanded every system, parry, and character move set.",
+      "reason_pt": "A aclamada sequência de Neo Geo que expandiu sistemas de defesa, contra-ataques e golpes.",
+      "type": "series"
+    },
+    {
+      "game": "The Last Blade",
+      "reason_en": "Another atmospheric SNK weapon fighter set in historic Japan with rich swordplay.",
+      "reason_pt": "Outro jogo de luta com armas atmosférico da SNK ambientado no Japão histórico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Weaponlord",
+      "reason_en": "A 16-bit console-native weapon fighter built around brutal parries and clash mechanics.",
+      "reason_pt": "Luta com armas criada para os 16 bits, focada em bloqueios precisos e choques de lâminas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Samurai Shodown",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

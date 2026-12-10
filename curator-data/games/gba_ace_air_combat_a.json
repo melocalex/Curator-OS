@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Take to the skies in an unstandardized GBA flight-combat listing marked by high-speed dogfights.",
+  "hook_pt": "Ganhe os céus em um registro não padronizado de combate aéreo no GBA marcado por duelos em alta velocidade.",
+  "id": "gba_ace_air_combat_a",
+  "player_en": "Catalog archivists typically trace non-standard flight titles like this back to localized or bootleg-indexed GBA aerial shooters.",
+  "player_pt": "Arquivistas costumam rastrear títulos aéreos com nomes assim até edições localizadas ou indexações paralelas de jogos de voo do GBA.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception is documented under the exact \"Ace Air Combat A\" title due to incomplete catalog provenance.",
+  "reception_pt": "Não há recepção crítica documentada para o título exato \"Ace Air Combat A\" devido à procedência incompleta do registro.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "Recorded in the catalog simply as \"Ace Air Combat A\" without verified developer, publisher, or release date fields, this entry represents an unstandardized Game Boy Advance flight-action listing. The GBA hosted several arcade-style jet shooters and tactical dogfight games—from Ace Combat Advance to Top Gun: Combat Zones—whose regional ROM labels were often shortened or re-translated in third-party lists. Without a confirmed cartridge serial, its precise origin stays unverified.",
+  "story_pt": "Registrado no catálogo apenas como \"Ace Air Combat A\", sem dados confirmados de desenvolvedora, publicadora ou data de lançamento, este item representa uma listagem não padronizada de combate aéreo no Game Boy Advance. O portátil recebeu diversos jogos de caças e tiroteio aéreo — de Ace Combat Advance a Top Gun: Combat Zones — cujos títulos eram frequentemente abreviados ou retraduzidos em listas paralelas. Sem identificação de cartucho confirmada, sua origem exata permanece sem verificação.",
+  "trivia_en": "\"Air Combat\" was the original Western title of Namco's 1995 PlayStation classic before the franchise standardized around \"Ace Combat.\"",
+  "trivia_pt": "\"Air Combat\" foi o nome ocidental original do clássico de PlayStation de 1995 da Namco antes de a franquia adotar definitivamente o título \"Ace Combat\".",
+  "x_to_y": [
+    {
+      "game": "Ace Combat Advance (GBA)",
+      "reason_en": "Top-down GBA jet-combat spin-off of Namco's signature flight series.",
+      "reason_pt": "Derivado aéreo no GBA da famosa série de combates com caças da Namco.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Airforce Delta Storm (GBA)",
+      "reason_en": "Konami's handheld aerial combat title featuring mission-based dogfights.",
+      "reason_pt": "Jogo de combate aéreo da Konami no portátil com missões de duelo entre caças.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ace Air Combat A",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

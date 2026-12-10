@@ -1,0 +1,36 @@
+{
+  "dev": "Electronic Arts / Atari Games",
+  "genre": "Action / Arcade",
+  "hook_en": "Steer a fragile marble down treacherous isometric ramps before gravity, acid, or rival spheres shatter it!",
+  "hook_pt": "Conduza uma bola de gude frágil por rampas isométricas traidoras antes que o abismo ou rivais a destruam!",
+  "id": "sega_marble_madness",
+  "player_en": "Speedrunners and arcade purists love mastering its razor-thin inertia curves, even without the arcade's trackball.",
+  "player_pt": "Speedrunners e puristas adoram dominar sua inércia precisa, mesmo substituindo o trackball do fliperama pelo controle direcional.",
+  "pub": "Electronic Arts",
+  "reception_en": "Praised as a faithful conversion of Mark Cerny's pioneering 1984 isometric arcade classic, though critics noted that a D-pad could never fully match the arcade cabinet's trackball precision.",
+  "reception_pt": "Elogiado como uma conversão fiel do clássico isométrico de Mark Cerny de 1984, embora críticos tenham apontado que o direcional não iguala totalmente a precisão do trackball do fliperama.",
+  "sources": "Libretro DB · Wikipedia (Marble Madness)",
+  "story_en": "Originally designed by Mark Cerny for Atari Games in 1984, Marble Madness tasks players with rolling a marble across six isometric obstacle courses packed with narrow ridges, acid pools, and black enemy marbles against a strict clock. Electronic Arts brought the conversion to Western Genesis players, while Tengen separately published a Japan-only Mega Drive edition.",
+  "story_pt": "Criado por Mark Cerny na Atari Games em 1984, Marble Madness desafia você a guiar uma esfera por seis pistas isométricas cheias de rampas estreitas, poças ácidas e esferas rivais contra o relógio. A Electronic Arts lançou a conversão ocidental no Mega Drive, enquanto a Tengen publicou uma versão separada apenas no Japão.",
+  "trivia_en": "Unusually for the Mega Drive, two completely different ports of Marble Madness exist: Electronic Arts' Western release and Tengen's Japanese-exclusive cartridge.",
+  "trivia_pt": "De forma curiosa, existem duas conversões totalmente distintas de Marble Madness para Mega Drive: a versão ocidental da Electronic Arts e o cartucho japonês da Tengen.",
+  "x_to_y": [
+    {
+      "game": "Klax",
+      "reason_en": "Another crisp, inventive Atari Games arcade puzzle-action hit converted to the Genesis.",
+      "reason_pt": "Outro sucesso criativo da Atari Games nos fliperamas convertido para o Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Snake Rattle 'n' Roll",
+      "reason_en": "A lively isometric 3D-style platformer sharing tight diagonal movement and slippery ledges.",
+      "reason_pt": "Outro jogo isométrico animado com movimentação diagonal e plataformas escorregadias.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Marble Madness",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

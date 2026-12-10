@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Arcade",
+  "hook_en": "Time every hop onto drifting logs and dodging hazards in a pure retro river-crossing challenge.",
+  "hook_pt": "Calcule cada salto sobre troncos à deriva e obstáculos em um desafio retrô puro de travessia de rio.",
+  "id": "gba_frog_crossing_the_river",
+  "player_en": "Arcade purists enjoy the simple one-more-try loop of reading current speeds and threading tight gaps across the water.",
+  "player_pt": "Puristas de arcade curtem o ciclo viciante de ler a velocidade da correnteza e encaixar saltos precisos até a outra margem.",
+  "pub": "Unknown",
+  "reception_en": "No formal press reviews exist for this unverified catalog listing, which sits among budget and unlicensed arcade-style GBA compilations.",
+  "reception_pt": "Não há análises formais da imprensa para esta entrada de catálogo não verificada, ligada a compilações arcade econômicas ou não licenciadas de GBA.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Frog Crossing the River draws directly on the timeless arcade formula popularized by Konami's 1981 classic Frogger. Each stage asks players to cross bustling lanes and fast-moving waterways where a single misstep sends the frog under. Specific developer, publisher, and release year records are unavailable in the source catalog.",
+  "story_pt": "Frog Crossing the River bebe diretamente da fórmula atemporal de arcade popularizada pelo clássico Frogger, de 1981. Cada fase desafia o jogador a atravessar pistas movimentadas e rios rápidos em que qualquer erro custa uma vida. Registros específicos de estúdio, publicadora e ano não constam no catálogo de origem.",
+  "trivia_en": "River-crossing frog mechanics became one of the most imitated templates in handheld multicarts and homebrew collections during the early 2000s.",
+  "trivia_pt": "A mecânica do sapinho atravessando o rio foi um dos modelos mais imitados em cartuchos multicart e coletâneas caseiras do início dos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Frogger's Adventures: Temple of the Frog",
+      "reason_en": "Expands the classic river-crossing premise into a full GBA adventure.",
+      "reason_pt": "Expande a premissa clássica da travessia para uma aventura completa no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Crossy Road",
+      "reason_en": "For the modern spiritual heir to endless street-and-river hopping.",
+      "reason_pt": "Pelo sucessor espiritual moderno das travessias infinitas de ruas e rios.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Frog crossing the river",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

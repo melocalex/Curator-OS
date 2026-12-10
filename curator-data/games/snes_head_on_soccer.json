@@ -1,0 +1,37 @@
+{
+  "dev": "U.S. Gold / Pixel Craft",
+  "genre": "Sports",
+  "hook_en": "Bend wild passes, unleash tackles, and dive for acrobatic headers in U.S. Gold's energetic arcade-style soccer romp.",
+  "hook_pt": "Acerte passes curvados, dê carrinhos e mergulhe para cabeceios acrobáticos neste futebol estilo arcade cheio de energia da U.S. Gold.",
+  "id": "snes_head_on_soccer",
+  "player_en": "Players enjoy its exaggerated diving headers, snappy arcade feel, and customizable foul strictness—including options that let rough challenges fly.",
+  "player_pt": "Jogadores curtem os cabeceios acrobáticos, a pegada arcade rápida e as opções de arbitragem que permitem deixar o jogo bem mais físico.",
+  "pub": "U.S. Gold",
+  "reception_en": "Reviews were mixed to positive, praising its accessible arcade fun and bold overhead angle while noting it fell short of International Superstar Soccer's polish.",
+  "reception_pt": "As críticas variaram entre médias e positivas, elogiando a diversão arcade acessível, mas apontando menor refinamento em comparação a International Superstar Soccer.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Fever Pitch Soccer)",
+  "story_en": "Originally released in 1995 under the title Fever Pitch Soccer in Europe and Head-On Soccer in North America, this U.S. Gold release targeted fans of fast, accessible arcade football. Sporting an angled pitch view and over-the-top special moves, it allowed players to compete across international tournaments with selectable star players and loose rule sets. Though better known on Genesis and Jaguar, the SNES version brought the same chaotic pitch energy to Nintendo players.",
+  "story_pt": "Lançado em 1995 como Fever Pitch Soccer na Europa e Head-On Soccer na América do Norte, o título da U.S. Gold mirou quem preferia futebol arcade rápido e sem burocracia. Com câmera inclinada e lances acrobáticos, permitia disputar torneios internacionais escolhendo craques e ajustando o rigor do juiz. Embora mais lembrado no Mega Drive, o SNES também recebeu toda essa energia caótica em campo.",
+  "trivia_en": "In Europe, the game was titled Fever Pitch Soccer, while North American boxes swapped the name to Head-On Soccer to emphasize its hard-hitting arcade tackles.",
+  "trivia_pt": "Na Europa o jogo saiu como Fever Pitch Soccer, mas ganhou o nome Head-On Soccer na América do Norte para destacar os choques físicos em campo.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Raises the bar for 16-bit SNES soccer with fluid animations and deep multiplayer battles.",
+      "reason_pt": "Eleva o padrão do futebol no SNES com animações fluidas e partidas multiplayer memoráveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "World League Soccer",
+      "reason_en": "Delivers a similar mid-90s angled-camera arcade soccer approach on the Super Nintendo.",
+      "reason_pt": "Traz uma abordagem parecida de futebol arcade com câmera inclinada na era 16-bit do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Head-On Soccer",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

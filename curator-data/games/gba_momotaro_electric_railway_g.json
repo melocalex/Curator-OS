@@ -1,0 +1,36 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Board Game / Party",
+  "hook_en": "Buy out Japan's railways, dodge debt-draining Binbogami, and build a Golden Deck in Hudson's beloved board game.",
+  "hook_pt": "Compre ferrovias pelo Japão, fuja do endividado Binbogami e monte um Baralho Dourado no adorado tabuleiro da Hudson.",
+  "id": "gba_momotaro_electric_railway_g",
+  "player_en": "Japanese board-game fans praise its snappy turn pacing, hilarious property rivalries, and strategic card-deck twist.",
+  "player_pt": "Fãs japoneses de jogos de tabuleiro elogiam o ritmo ágil dos turnos, as rivalidades hilárias por propriedades e a reviravolta estratégica do baralho.",
+  "pub": "Hudson Soft",
+  "reception_en": "Well regarded in Japan as a portable highlight of the long-running Momotaro Dentetsu franchise, praised for refining handheld multiplayer sessions.",
+  "reception_pt": "Bem avaliado no Japão como um destaque portátil da duradoura franquia Momotaro Dentetsu, elogiado por refinar partidas multijogador no GBA.",
+  "sources": "Catalog Title Mapping (Momotaro Dentetsu G: Gold Deck o Tsukure!)",
+  "story_en": "Momotaro Electric Railway G is the translated name of Momotaro Dentetsu G: Gold Deck o Tsukure!, developed and published by Hudson Soft for the Game Boy Advance in 2005. Continuing Japan's wildly popular railway-tycoon board game series, players roll dice to reach destination stations, buy businesses across the map, and sabotage rivals with special cards. The \"G\" installment adds a collectible card-deck layer where assembling powerful Gold Cards turns the tide of a match.",
+  "story_pt": "Momotaro Electric Railway G é o nome traduzido de Momotaro Dentetsu G: Gold Deck o Tsukure!, desenvolvido e publicado pela Hudson Soft para o Game Boy Advance em 2005. Dando sequência à popularíssima série japonesa de tabuleiro ferroviário, os jogadores rolam dados até estações-alvo, compram empresas pelo mapa e sabotam rivais com cartas especiais. A edição \"G\" acrescenta um sistema de baralho colecionável em que montar cartas douradas pode virar o jogo.",
+  "trivia_en": "Momotaro Dentetsu has been a household party staple in Japan since 1988, spawning dozens of console and handheld editions.",
+  "trivia_pt": "Momotaro Dentetsu é um fenômeno dos jogos de festa no Japão desde 1988, somando dezenas de edições em consoles e portáteis.",
+  "x_to_y": [
+    {
+      "game": "Momotaro Dentetsu (Series)",
+      "reason_en": "Over three decades of Japanese railway board-game chaos created by Akira Sakuma and Hudson Soft.",
+      "reason_pt": "Mais de três décadas de caos em tabuleiros ferroviários japoneses criados por Akira Sakuma e a Hudson Soft.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Party Advance",
+      "reason_en": "Brings lighthearted turn-based board shenanigans to the GBA for solo or pass-and-play sessions.",
+      "reason_pt": "Traz trapalhadas leves de tabuleiro por turnos ao GBA para sessões solo ou compartilhadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2005",
+  "title": "Momotaro Electric Railway G",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

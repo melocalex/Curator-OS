@@ -1,0 +1,36 @@
+{
+  "dev": "System 3",
+  "genre": "Platformer",
+  "hook_en": "Stretch, bounce, flatten, and absorb enemies as a mischievous blue blob rescuing his fellow putties across surreal cartoon stages.",
+  "hook_pt": "Estique, quique, achate-se e absorva inimigos como uma gosma azul travessa resgatando amigos por fases surreais.",
+  "id": "snes_super_putty",
+  "player_en": "Platformer collectors enjoy its whimsical shape-shifting moveset and Monty Python-style weirdness, though stiff hitboxes keep stages challenging.",
+  "player_pt": "Colecionadores curtem os movimentos elásticos criativos e o humor bizarro, mesmo com colisões rígidas elevando o desafio.",
+  "pub": "System 3 Software",
+  "reception_en": "Admired for its colorful animation and clever blob transformations, even if European Amiga-style pacing and trial-and-error traps divided console players.",
+  "reception_pt": "Admirado pela animação colorida e transformações criativas, ainda que o ritmo europeu de tentativa e erro tenha dividido jogadores de console.",
+  "sources": "Libretro DB · Wikipedia (Putty (video game))",
+  "story_en": "Ported to the SNES in 1993 from System 3's 1992 Amiga hit Putty, this quirky platformer puts players in control of a malleable blue blob tasked with rescuing kidnapped putties. Putty can inflate into a floating balloon, flatten beneath spikes, stretch vertically, or punch foes while absorbing helpful allies and power-ups. Each stage blends slapstick enemies with offbeat puzzle routes.",
+  "story_pt": "Convertido para o SNES em 1993 a partir do sucesso de Amiga Putty (1992) da System 3, o jogo entrega o controle de uma massa azul maleável em missão para salvar seus companheiros. O herói pode inflar como balão, achatar-se para passar sob espinhos, esticar o corpo ou socar e absorver aliados e poderes. Cada fase combina inimigos caricatos com rotas de plataforma nada convencionais.",
+  "trivia_en": "In Japan, the SNES version was localized under the title Putty Moon.",
+  "trivia_pt": "No Japão, a edição de Super Famicom recebeu o nome de Putty Moon.",
+  "x_to_y": [
+    {
+      "game": "Super Morph",
+      "reason_en": "Another offbeat British-made SNES puzzle-platformer built around shifting physical forms.",
+      "reason_pt": "Outro plataforma britânico excêntrico do SNES centrado em alterar a própria forma física.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ClayFighter",
+      "reason_en": "Matches Super Putty's stretchy, comical 16-bit malleability with fighting-game slapstick.",
+      "reason_pt": "Compartilha o humor pastelão e as deformações elásticas da era 16 bits, só que em um jogo de luta.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Putty",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

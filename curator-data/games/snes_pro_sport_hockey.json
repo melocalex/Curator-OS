@@ -1,0 +1,36 @@
+{
+  "dev": "Jaleco",
+  "genre": "Sports",
+  "hook_en": "Drop the puck in classic 16-bit style with fast-paced overhead hockey action, body checks, and arcade-style ice brawls.",
+  "hook_pt": "Dê a saída no gelo em estilo 16-bit clássico com hóquei ágil visto de cima, trancos pesados e brigas em quadra.",
+  "id": "snes_pro_sport_hockey",
+  "player_en": "Fans of 16-bit sports appreciate its brisk pacing, accessible passing, and punchy fight sequences, though many note its lack of an official NHL license compared to EA's NHL series.",
+  "player_pt": "Fãs de esportes 16-bit destacam o ritmo ágil, os passes acessíveis e as brigas divertidas no gelo, embora sintam falta da licença oficial da NHL presente na série da rival EA.",
+  "pub": "Jaleco",
+  "reception_en": "Critics at the time viewed it as a competent if modest alternative to EA's dominant NHL Hockey line, praising its accessible controls while noting simpler presentation.",
+  "reception_pt": "A crítica da época o recebeu como uma alternativa honesta e modesta à dominante série NHL da EA, elogiando os controles acessíveis, mas apontando uma apresentação mais simples.",
+  "sources": "Libretro DB · Wikipedia (Pro Sport Hockey)",
+  "story_en": "Originally released in Japan in 1993 as USA Ice Hockey before arriving in North America in 1994, Pro Sport Hockey brought Jaleco's NES sports formula to the 16-bit era. Without an NHL license, the game fielded fictional city-based squads on a vertical rink, emphasizing quick passes, slapshots, and sudden on-ice fisticuffs.",
+  "story_pt": "Lançado originalmente no Japão em 1993 como USA Ice Hockey antes de chegar à América do Norte em 1994, Pro Sport Hockey levou a fórmula esportiva da Jaleco do NES para a era 16-bit. Sem licença oficial da NHL, o jogo trazia seleções fictícias inspiradas em cidades norte-americanas em um rinque vertical, priorizando passes rápidos, disparos potentes e brigas repentinas no gelo.",
+  "trivia_en": "Its Japanese title, USA Ice Hockey, was shared across both the NES/Famicom and Super Famicom versions despite the 16-bit edition's upgraded visuals.",
+  "trivia_pt": "No Japão, tanto a versão de NES quanto a de Super Famicom compartilhavam o nome USA Ice Hockey, apesar do salto visual da edição 16-bit.",
+  "x_to_y": [
+    {
+      "game": "NHL '94",
+      "reason_en": "The gold standard for 16-bit ice hockey with licensed teams and refined one-timer mechanics.",
+      "reason_pt": "A grande referência do hóquei 16-bit, com times licenciados e jogabilidade refinada.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Hockey",
+      "reason_en": "Another fast, arcade-minded 16-bit ice hockey game with straightforward pick-up-and-play controls.",
+      "reason_pt": "Outro título de hóquei no gelo 16-bit com foco arcade e controles diretos para jogar sem complicação.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pro Sport Hockey",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

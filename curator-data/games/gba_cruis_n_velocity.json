@@ -1,0 +1,42 @@
+{
+  "dev": "Graphic State",
+  "genre": "Racing",
+  "hook_en": "Midway's arcade street-racing series hits the road exclusively for the Game Boy Advance.",
+  "hook_pt": "A clássica série de corrida arcade da Midway acelera pelas ruas pela primeira vez direto para o portátil.",
+  "id": "gba_cruis_n_velocity",
+  "player_en": "Retro racing fans treat it as an intriguing technical curiosity from early GBA developers experimenting with software 3D tracks.",
+  "player_pt": "Fãs de corrida retrô encaram o título como uma curiosidade técnica interessante do início do GBA, com pistas em 3D por software.",
+  "pub": "Midway",
+  "reception_en": "Received mixed-to-negative reviews at launch, with critics acknowledging its 3D ambition on GBA but faulting choppy frame rates and stiff handling.",
+  "reception_pt": "Recebeu críticas mistas a negativas no lançamento, que reconheceram a ambição do 3D no GBA, mas apontaram quedas de quadros e dirigibilidade dura.",
+  "sources": "Libretro DB · Wikipedia (Cruis'n Velocity)",
+  "story_en": "Developed by Graphic State and published by Midway in 2001, Cruis'n Velocity was the fourth entry in the Cruis'n series and the first never preceded by an arcade cabinet. Players race muscle cars and exotics across world-tour tracks using the same custom 3D engine Graphic State built for Dark Arena.",
+  "story_pt": "Desenvolvido pela Graphic State e publicado pela Midway em 2001, Cruis'n Velocity foi o quarto capítulo da série Cruis'n e o primeiro criado sem uma versão prévia nos fliperamas. O jogador pilota esportivos por circuitos mundiais usando o mesmo motor 3D criado pelo estúdio para Dark Arena.",
+  "trivia_en": "Unlike Cruis'n USA, World, and Exotica, it skipped arcades completely and tweaked the series' signature nitro-boost and stunt mechanics.",
+  "trivia_pt": "Ao contrário de Cruis'n USA, World e Exotica, ele pulou os fliperamas e alterou as mecânicas tradicionais de turbo e manobras da série.",
+  "x_to_y": [
+    {
+      "game": "Cruis'n USA",
+      "reason_en": "The arcade and Nintendo 64 original that launched Midway's over-the-top highway racer.",
+      "reason_pt": "O original de fliperama e Nintendo 64 que deu início às corridas exageradas da Midway.",
+      "type": "series"
+    },
+    {
+      "game": "Cruis'n World",
+      "reason_en": "Continues the globetrotting arcade racing spirit with wilder tracks and vehicles.",
+      "reason_pt": "Mantém o espírito de corrida arcade ao redor do mundo com pistas e carros ainda mais ousados.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gear GT Championship",
+      "reason_en": "Another early GBA racing effort experimenting with pseudo-3D perspectives on handheld hardware.",
+      "reason_pt": "Outro título do início do GBA que experimentou perspectivas em falso 3D no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Cruis'n Velocity",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

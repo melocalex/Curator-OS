@@ -1,0 +1,43 @@
+{
+  "dev": "Sims",
+  "genre": "Platform",
+  "hook_en": "Chase Jerry across colorful cartoon rooms and giant traps in SEGA's charming Master System cat-and-mouse romp.",
+  "hook_pt": "Persiga Jerry por cenários cartunescos e armadilhas gigantes nesta charmosa corrida de gato e rato da SEGA.",
+  "id": "SMS_tom_and_jerry_the_movie",
+  "player_en": "Retro players remember its upbeat cartoon animations, forgiving controls, and surprisingly tough time limits on later levels.",
+  "player_pt": "Jogadores recordam das animações bem-humoradas de desenho animado, dos controles acessíveis e do relógio apertado nas fases mais avançadas.",
+  "pub": "SEGA",
+  "reception_en": "Moderately well received as a colorful, family-friendly Master System platformer geared toward younger players, despite bearing little plot connection to the film.",
+  "reception_pt": "Recebido de forma positiva como um jogo de plataforma colorido e acessível para o público jovem, apesar de ter pouca relação real com a história do filme.",
+  "release_date": "1992-10-01",
+  "sources": "Libretro DB · Wikipedia (Tom and Jerry: The Movie (video game))",
+  "story_en": "Developed by SIMS and published by SEGA in 1992, Tom and Jerry: The Movie ignores the animated feature's plot in favor of classic slapstick cat-and-mouse chases. Controlling Tom, you leap across kitchens, gardens, construction sites, and haunted rooms trying to catch Jerry before the stage timer expires. Collecting cheese, bowling balls, and mallets lets Tom smash hazards and keep pace with the elusive mouse.",
+  "story_pt": "Desenvolvido pela SIMS e publicado pela SEGA em 1992, Tom and Jerry: The Movie deixa o enredo do longa animado de lado para apostar na perseguição clássica dos desenhos. No comando de Tom, você salta por cozinhas, jardins, obras e quartos mal-assombrados tentando capturar Jerry antes que o tempo acabe. Coletar queijos, bolas de boliche e marretas ajuda Tom a superar obstáculos atrás do ratinho veloz.",
+  "trivia_en": "When SIMS converted the game to the Game Gear in 1993, they designed an entirely new set of stages rather than reusing the Master System layouts.",
+  "trivia_pt": "Quando a SIMS adaptou o jogo para o Game Gear em 1993, criou fases totalmente inéditas em vez de reaproveitar o mapa do Master System.",
+  "x_to_y": [
+    {
+      "game": "Castle of Illusion Starring Mickey Mouse",
+      "reason_en": "Another beloved Master System cartoon platformer filled with expressive animation and charm.",
+      "reason_pt": "Outro clássico animado do Master System cheio de charme e animações expressivas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Taz-Mania",
+      "reason_en": "Brings similarly bouncy Warner-style slapstick cartoon chaos to SEGA's 8-bit console.",
+      "reason_pt": "Traz o mesmo humor maluco dos desenhos animados para os jogos de plataforma em 8 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Bugs Bunny Blowout",
+      "reason_en": "Classic slapstick cartoon platforming with mallets and wacky animal chases.",
+      "reason_pt": "Plataforma cartunesca clássica com marretadas e perseguições bem-humoradas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Tom and Jerry - The Movie",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

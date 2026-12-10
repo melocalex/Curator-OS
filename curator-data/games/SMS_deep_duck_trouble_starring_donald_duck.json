@@ -1,0 +1,36 @@
+{
+  "dev": "Aspect",
+  "genre": "Platform",
+  "hook_en": "Race across tropical islands and cursed temples as Donald Duck to find four treasures and cure Uncle Scrooge's balloon curse!",
+  "hook_pt": "Atravesse ilhas tropicais e templos amaldiçoados com o Pato Donald para achar quatro tesouros e curar o feitiço do Tio Patinhas!",
+  "id": "SMS_deep_duck_trouble_starring_donald_duck",
+  "player_en": "Disney and Master System fans praise its silky animation, lively expressions, and breezy difficulty compared to earlier 8-bit platformers.",
+  "player_pt": "Fãs da Disney e do Master System elogiam a animação caprichada, as expressões divertidas e o desafio acessível e gostoso de jogar.",
+  "pub": "Sega",
+  "reception_en": "Praised at release for charming 8-bit visuals and smooth controls, cementing Aspect's reputation as a premier Master System developer.",
+  "reception_pt": "Elogiado no lançamento pelo visual encantador nos 8-bits e controles macios, consolidando a Aspect como um dos melhores estúdios do console.",
+  "sources": "Libretro DB · Wikipedia (Deep Duck Trouble Starring Donald Duck)",
+  "story_en": "Created by Aspect and published by Sega in 1993 as a follow-up to The Lucky Dime Caper, Deep Duck Trouble sends Donald Duck chasing four ancient artifacts to stop a curse that inflated Uncle Scrooge like a floating balloon. Donald runs, kicks blocks, and munches hot chili peppers for brief bursts of unstoppable fiery speed.",
+  "story_pt": "Desenvolvido pela Aspect e publicado pela Sega em 1993 como sucessor de The Lucky Dime Caper, Deep Duck Trouble manda o Pato Donald atrás de quatro relíquias para desfazer uma maldição que inflou o Tio Patinhas como um balão. Donald corre, chuta blocos e devora pimentas ardidas para sair disparado derrubando tudo pelo caminho.",
+  "trivia_en": "When Donald eats a red chili pepper, his face turns bright red and he rockets forward like an invincible steam engine—pure classic cartoon slapstick!",
+  "trivia_pt": "Quando Donald come uma pimenta vermelha, seu rosto fica vermelho e ele dispara como uma locomotiva invencível—puro humor clássico dos desenhos!",
+  "x_to_y": [
+    {
+      "game": "The Lucky Dime Caper Starring Donald Duck (SMS)",
+      "reason_en": "Donald's earlier Master System quest featuring hammer-swinging action and globe-trotting stages.",
+      "reason_pt": "A aventura anterior do Donald no Master System, com marteladas e fases ao redor do mundo.",
+      "type": "series"
+    },
+    {
+      "game": "Land of Illusion Starring Mickey Mouse (SMS)",
+      "reason_en": "Shares the peak 1993 Disney 8-bit polish with rich exploration and fairy-tale stages.",
+      "reason_pt": "Compartilha o auge da qualidade Disney nos 8-bits em 1993, com exploração e fases encantadoras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Deep Duck Trouble Starring Donald Duck",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

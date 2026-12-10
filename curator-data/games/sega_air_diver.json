@@ -1,0 +1,36 @@
+{
+  "dev": "Copya System",
+  "genre": "Action",
+  "hook_en": "Strap into an F-119 stealth fighter and push the Genesis hardware through crisp 1990 aerial dogfights.",
+  "hook_pt": "Assuma o manche de um caça furtivo F-119 e encare combates aéreos intensos nos céus do Mega Drive de 1990.",
+  "id": "sega_air_diver",
+  "player_en": "Retro flight fans highlight its surprisingly smooth pseudo-3D scaling for an early 1990 Genesis cartridge, alongside its steep enemy lock-on challenge.",
+  "player_pt": "Fãs de simuladores retrô destacam a fluidez surpreendente dos efeitos pseudo-3D para um título de 1990, além da dificuldade exigente nas travas de mira.",
+  "pub": "Seismic",
+  "reception_en": "Contemporary critics noted it as an ambitious early showcase of pseudo-3D flight on the Mega Drive, though some found its cockpit controls and pacing unforgiving.",
+  "reception_pt": "A crítica da época o enxergou como uma vitrine ambiciosa de voo pseudo-3D no início do Mega Drive, ainda que alguns tenham achado os controles e o ritmo bastante rígidos.",
+  "sources": "Libretro DB · Wikipedia (Air Diver) · Wikipedia PT",
+  "story_en": "Developed by Copya System and published by Seismic in North America and Asmik in Japan, Air Diver: F-119 Stealth Fighter Simulation launched in 1990 for the Sega Genesis/Mega Drive. Put in the cockpit of an experimental stealth jet, players tackle escalating air-to-air and air-to-ground sorties rendered from a first-person cockpit view. It holds a notable place in console history as one of the first two third-party titles published for the Genesis in North America.",
+  "story_pt": "Desenvolvido pela Copya System e publicado pela Seismic na América do Norte e pela Asmik no Japão, Air Diver: F-119 Stealth Fighter Simulation chegou ao Mega Drive em 1990. Direto do cockpit de um caça furtivo experimental, o jogador enfrenta missões aéreas e ataques ao solo com dificuldade crescente. O título entrou para a história do console por ter sido um dos dois primeiros jogos de terceiros lançados oficialmente para o Genesis na América do Norte.",
+  "trivia_en": "A follow-up titled Super Air Diver was later released for the Super Nintendo, trading the Sega hardware for Mode 7-style scaling.",
+  "trivia_pt": "O jogo ganhou uma continuação chamada Super Air Diver no Super Nintendo, adaptando a fórmula aérea para os efeitos do concorrente de 16 bits.",
+  "x_to_y": [
+    {
+      "game": "After Burner II",
+      "reason_en": "Sega's arcade jet shooter delivers the same high-speed aerial lock-on adrenaline on the Mega Drive.",
+      "reason_pt": "O clássico de fliperama da Sega entrega a mesma adrenalina de combates aéreos em alta velocidade no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-22 Interceptor",
+      "reason_en": "An iconic Electronic Arts flight sim that expanded realistic cockpit dogfighting on the 16-bit console.",
+      "reason_pt": "Um simulador marcante da Electronic Arts que aprofundou os combates de cockpit no console de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Air Diver",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

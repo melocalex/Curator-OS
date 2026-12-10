@@ -1,0 +1,36 @@
+{
+  "dev": "Infogrames",
+  "genre": "Platform",
+  "hook_en": "Sip magic potion and send Roman legionaries flying across Gaul, Egypt, and Britain in this comic-faithful SNES platformer.",
+  "hook_pt": "Beba a poção mágica e mande legionários romanos pelos ares da Gália ao Egito neste plataforma fiel aos quadrinhos.",
+  "id": "snes_asterix",
+  "player_en": "European players remember it fondly for lively comic-book sprites and punchy action, even though steep difficulty spikes pop up late in the journey.",
+  "player_pt": "Jogadores europeus guardam boas lembranças dos sprites fiéis aos quadrinhos e ação direta, mesmo com picos de dificuldade na reta final.",
+  "pub": "Infogrames",
+  "reception_en": "Praised across Europe in 1993 for crisp cartoon presentation and faithful Goscinny & Uderzo humor, remaining a PAL-exclusive staple.",
+  "reception_pt": "Elogiado na Europa em 1993 pela apresentação fiel ao humor de Goscinny e Uderzo, tornando-se um clássico exclusivo da região PAL.",
+  "sources": "Libretro DB; European SNES release archives",
+  "story_en": "Published exclusively in Europe by Infogrames in 1993, Asterix adapts the beloved Franco-Belgian comic series into a colorful side-scrolling platformer. With Obelix captured by Julius Caesar's forces, Asterix journeys across Gaul, Helvetia, Britain, and Egypt—using Magic Potion boosts and heavy punches to rescue his friend before the Colosseum showdown.",
+  "story_pt": "Lançado exclusivamente na Europa pela Infogrames em 1993, Asterix transforma os adorados quadrinhos franco-belgas em um jogo de plataforma vibrante. Com Obelix capturado pelas tropas de Júlio César, Asterix viaja pela Gália, Helvécia, Britânia e Egito usando sua poção mágica e socos potentes para resgatar o amigo antes do Coliseu.",
+  "trivia_en": "Unlike North American shelves, European Super Nintendo libraries received several exclusive Asterix and Tintin titles from Infogrames.",
+  "trivia_pt": "Diferente do mercado norte-americano, a biblioteca europeia do Super Nintendo recebeu diversos títulos exclusivos de Asterix e Tintim pela Infogrames.",
+  "x_to_y": [
+    {
+      "game": "Asterix & Obelix (SNES)",
+      "reason_en": "Infogrames' 1995 follow-up letting two players team up as both Gaulish heroes.",
+      "reason_pt": "A continuação de 1995 da Infogrames que permite jogar em dupla com os dois heróis gauleses.",
+      "type": "series"
+    },
+    {
+      "game": "The Smurfs (SNES)",
+      "reason_en": "Another lush, colorful European comic-book platformer published by Infogrames.",
+      "reason_pt": "Outro jogo de plataforma europeu colorido baseado em quadrinhos publicado pela Infogrames.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Asterix",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

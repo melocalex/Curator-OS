@@ -1,0 +1,37 @@
+{
+  "dev": "Software Creations",
+  "genre": "Adventure",
+  "hook_en": "Leap across shifting isometric dungeon rooms, solve brain-teasing block puzzles, and rescue your wizard mentor.",
+  "hook_pt": "Salte por salas isométricas traiçoeiras, resolva enigmas de blocos e resgate seu mestre feiticeiro.",
+  "id": "snes_equinox",
+  "player_en": "Praised by puzzle-platformer fans for its eerie Tim Follin soundtrack and clever spatial riddles, even if isometric jumps demand patience.",
+  "player_pt": "Elogiado por fãs de quebra-cabeça e plataforma pela trilha hipnótica de Tim Follin e enigmas engenhosos, mesmo exigindo paciência nos saltos isométricos.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Earned positive reviews for atmospheric graphics, inventive room-by-room puzzles, and standout audio, while noting tricky depth perception.",
+  "reception_pt": "Conquistou boas críticas pelos gráficos atmosféricos, enigmas criativos em cada sala e áudio marcante, apesar da noção de profundidade desafiadora.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Software Creations and published by Sony Imagesoft in 1993, Equinox is the direct 16-bit sequel to the NES isometric cult hit Solstice. Playing as Glendaal, son of wizard Shadax, you explore eight sprawling dungeon worlds linked by an overworld map, collecting tokens and defeating bosses to free your father from Sonia.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Software Creations e publicado pela Sony Imagesoft em 1993, Equinox é a sequência direta em 16 bits do clássico isométrico de NES Solstice. No papel de Glendaal, filho do mago Shadax, o jogador explora oito masmorras conectadas por um mapa aberto, coletando fichas e enfrentando chefes para libertar seu pai de Sonia.",
+  "trivia_en": "Equinox features one of composer Tim Follin's most celebrated SNES soundtracks, combining moody ambient chimes with haunting dungeon themes.",
+  "trivia_pt": "Equinox traz uma das trilhas mais celebradas do compositor Tim Follin no SNES, misturando sinos atmosféricos e temas sombrios de masmorra.",
+  "x_to_y": [
+    {
+      "game": "Solstice",
+      "reason_en": "The original 8-bit NES isometric puzzle-adventure starring Shadax himself.",
+      "reason_pt": "A aventura isométrica original de 8 bits no NES estrelada pelo próprio Shadax.",
+      "type": "series"
+    },
+    {
+      "game": "Landstalker",
+      "reason_en": "Another acclaimed 16-bit isometric action-adventure full of tricky platforming and dungeon puzzles.",
+      "reason_pt": "Outro aclamado jogo de ação e aventura isométrico dos 16 bits repleto de saltos e enigmas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Equinox",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

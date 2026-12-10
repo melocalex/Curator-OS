@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "Line up clean bank shots and sink racks on a crisp overhead felt table in a classic retro billiards test of precision.",
+  "hook_pt": "Alinhe tabelas precisas e encaçape bolas sobre o feltro verde neste clássico teste retrô de sinuca e precisão.",
+  "id": "snes_champion_billiard",
+  "player_en": "Table-sports fans enjoy simple, no-frills overhead cue aiming and relaxed two-player couch matches, though deeper pool sims offer richer spin physics.",
+  "player_pt": "Fãs de jogos de salão curtem a mira direta sem complicação e partidas tranquilas a dois no sofá, embora simuladores mais completos ofereçam física de efeito mais rica.",
+  "pub": "Unknown",
+  "reception_en": "As an obscure catalog entry outside mainstream commercial releases, it saw virtually no contemporary Western magazine coverage.",
+  "reception_pt": "Como um registro obscuro fora dos grandes lançamentos comerciais, praticamente não teve cobertura na imprensa ocidental da época.",
+  "sources": "Retro Catalog",
+  "story_en": "Cataloged under the title Champion Billiard for the Super Nintendo, this straightforward parlor sports entry focuses on overhead pocket-billiards matches. Players judge cue angles, set shot power, and clear numbered balls across classic green-felt tables solo or against a friend.",
+  "story_pt": "Catalogado sob o título Champion Billiard para o Super Nintendo, este jogo de esporte de salão foca em partidas de sinuca com visão aérea. O jogador calcula o ângulo do taco, dosa a força da tacada e limpa as bolas numeradas da mesa sozinho ou contra um amigo.",
+  "trivia_en": "Several classic 8-bit and 16-bit cue-sports cartridges shared near-identical \"Champion Billiard\" titles across Japanese and Taiwanese catalogs, making specific regional dumps easy to mix up.",
+  "trivia_pt": "Vários cartuchos clássicos de sinuca das eras 8-bit e 16-bit adotaram variações do nome \"Champion Billiard\" em catálogos asiáticos, gerando confusões comuns entre edições.",
+  "x_to_y": [
+    {
+      "game": "Championship Pool",
+      "reason_en": "Mindscape's officially endorsed SNES pocket-billiards sim with 8-ball, 9-ball, and trick shots.",
+      "reason_pt": "O simulador oficial de sinuca da Mindscape no SNES com bola 8, bola 9 e tacadas de efeito.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Side Pocket",
+      "reason_en": "Data East's beloved trick-shot-filled 16-bit billiards classic with lively jazz style.",
+      "reason_pt": "O querido clássico de sinuca da Data East em 16-bit recheado de desafios de efeito e clima jazzístico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Champion billiard",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

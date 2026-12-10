@@ -1,0 +1,36 @@
+{
+  "dev": "Unverified / Community Archive",
+  "genre": "Action",
+  "hook_en": "An obscure, undocumented Master System ROM entry outside Sega's official retail catalog, preserved mainly in fan archives.",
+  "hook_pt": "Uma entrada obscura e sem documentação oficial fora do catálogo comercial da Sega, preservada em arquivos da comunidade.",
+  "id": "SMS_bond_2_code_name_rob_carter",
+  "player_en": "Curators and ROM historians treat it strictly as an unofficial curiosity or catalog anomaly rather than a commercial Sega release.",
+  "player_pt": "Historiadores e colecionadores encaram o título apenas como curiosidade de arquivo ou modificação não oficial, fora do catálogo comercial da Sega.",
+  "pub": "Unverified",
+  "reception_en": "No contemporary critical reception exists, as this title was never part of Sega's licensed retail Master System lineup.",
+  "reception_pt": "Não há recepção crítica contemporânea registrada, pois o título nunca integrou a linha comercial licenciada do Master System.",
+  "sources": "Curator OS Catalog Archive",
+  "story_en": "No official Sega, Tec Toy, or licensed third-party Master System release exists under the title 'Bond 2-Code name Rob Carter.' Within retro preservation sets, entries like this typically stem from unofficial ROM hacks, fan experiments, or mislabeled archival dumps rather than commercial cartridge production.",
+  "story_pt": "Não existe lançamento comercial oficial da Sega, da Tec Toy ou de parceiros licenciados para Master System com o título 'Bond 2-Code name Rob Carter'. Em acervos de preservação retrô, registros assim costumam derivar de modificações de fãs, projetos caseiros ou catalogações incomuns de ROMs.",
+  "trivia_en": "The only officially licensed 007 game released commercially on the Sega Master System was 1993's James Bond 007: The Duel.",
+  "trivia_pt": "O único jogo oficialmente licenciado de 007 lançado comercialmente para o Master System foi James Bond 007: The Duel, em 1993.",
+  "x_to_y": [
+    {
+      "game": "James Bond 007 - The Duel (SMS)",
+      "reason_en": "The actual licensed Sega Master System espionage action game featuring 007.",
+      "reason_pt": "O verdadeiro jogo de espionagem licenciado de 007 lançado para o Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spy vs. Spy (SMS)",
+      "reason_en": "Classic 8-bit secret-agent rivalry packed with traps and tongue-in-cheek espionage.",
+      "reason_pt": "Clássico de espionagem 8-bits repleto de armadilhas e rivalidade entre agentes secretos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Bond 2-Code name Rob Carter",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

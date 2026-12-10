@@ -1,0 +1,44 @@
+{
+  "dev": "Konami",
+  "genre": "Action / Shoot'em Up",
+  "hook_en": "Customize the Vic Viper's arsenal and blast through crystal caves and boss gauntlets in Konami's iconic SNES launch shooter.",
+  "hook_pt": "Personalize o arsenal da nave Vic Viper e atravesse cavernas de cristal e chefes clássicos no icônico shooter de lançamento do SNES.",
+  "id": "snes_gradius_iii",
+  "player_en": "Shmup fans cherish its deep Edit Weapon customization—and half-jokingly thank its heavy SNES slowdown for making bullet storms survivable!",
+  "player_pt": "Fãs de nave adoram a personalização de armas no modo Edit — e até agradecem pela famosa lentidão do SNES, que ajuda a sobreviver às chuvas de tiros!",
+  "pub": "Konami",
+  "reception_en": "Celebrated at the SNES launch in 1990–1991 for its huge bosses and killer soundtrack, though critics frequently flagged the notorious sprite slowdown.",
+  "reception_pt": "Celebrado no lançamento do SNES entre 1990 e 1991 pelos chefes gigantes e trilha sonora marcante, embora críticos tenham apontado constantemente a lentidão de processamento.",
+  "release_date": "1990-12-21",
+  "sources": "Libretro DB · Wikipedia (Gradius III) · Wikipedia PT",
+  "story_en": "Following its brutally difficult 1989 Japanese arcade debut, Konami reworked Gradius III as one of the earliest Super Famicom and North American SNES launch titles. Piloting the Vic Viper against the Bacterion Empire, players use the signature power-up bar and custom weapon loadouts across ten scrolling space and biomechanical stages.",
+  "story_pt": "Após sua estreia brutalmente difícil nos fliperamas japoneses em 1989, a Konami adaptou Gradius III como um dos principais títulos de lançamento do Super Famicom e do SNES americano. Pilotando a Vic Viper contra o Império Bacterion, você usa a clássica barra de melhorias e conjuntos personalizados de armas por dez fases espaciais e biomecânicas.",
+  "trivia_en": "The SNES version drops the arcade's unforgiving 3D tunnel stage and rebalances the notorious difficulty, making it far more approachable at home—and decades later, modders even built an SA-1 chip patch to eliminate its slowdown.",
+  "trivia_pt": "A versão de SNES removeu a impiedosa fase 3D de túnel do arcade e suavizou a dificuldade extrema; décadas depois, fãs até criaram um patch com chip SA-1 para eliminar a lentidão original.",
+  "trivia_trivia": "",
+  "x_to_y": [
+    {
+      "game": "Super R-Type",
+      "reason_en": "Its fellow early-SNES horizontal shmup cousin—also packed with towering bosses and famous slowdown.",
+      "reason_pt": "Outro clássico shooter horizontal do início do SNES, igualmente cheio de chefes imensos e lentidão lendária.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Parodius Da!",
+      "reason_en": "Konami's hilarious, vibrant self-parody built directly on the Gradius weapon-bar formula.",
+      "reason_pt": "A hilária e vibrante autoparódia da Konami construída diretamente sobre a barra de armas de Gradius.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "Konami's later 16-bit SNES shooter showcase pushing Mode 7 visuals without slowdown.",
+      "reason_pt": "A vitrine posterior da Konami nos 16 bits do SNES explorando Mode 7 sem queda de desempenho.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Gradius III",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

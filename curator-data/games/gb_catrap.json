@@ -1,0 +1,42 @@
+{
+  "dev": "ASK Kodansha",
+  "genre": "Puzzle",
+  "hook_en": "Push boulders, dig through dirt, and rewind every mistake at will in one of the earliest puzzle-platformers ever made.",
+  "hook_pt": "Empurre pedras, cave túneis e rebobine qualquer erro à vontade em um dos primeiros quebra-cabeças de plataforma já criados.",
+  "id": "gb_catrap",
+  "player_en": "Puzzle fans adore its 100 bite-sized brainteasers and forgiving rewind button—long before time-reversal became a gaming staple.",
+  "player_pt": "Fãs de quebra-cabeças adoram suas 100 fases curtas e o botão de rebobinar — muito antes de voltar no tempo virar moda nos games.",
+  "pub": "Asmik",
+  "reception_en": "Well regarded in retro circles as an ahead-of-its-time handheld puzzle gem, praised for its clean logic and frustration-free undo feature.",
+  "reception_pt": "Muito bem visto no meio retrô como uma joia portátil à frente de seu tempo, elogiado pela lógica limpa e pelo recurso de desfazer jogadas sem frustração.",
+  "sources": "Libretro DB · Wikipedia (Catrap)",
+  "story_en": "Originally created by Yutaka Isokawa in 1985 as Pitman for the Sharp MZ-700 home computer, Catrap received a sleek Game Boy makeover from ASK Kodansha and Asmik in 1990. Players switch between feline heroes Catboy and Catgirl across 100 single-screen dungeons, defeating every mummy-like enemy by pushing rocks and digging away soil carefully. If you trap yourself, holding the rewind button steps backward move-by-move until you find the winning path.",
+  "story_pt": "Criado originalmente por Yutaka Isokawa em 1985 como Pitman para o computador Sharp MZ-700, Catrap ganhou uma conversão caprichada para Game Boy pela ASK Kodansha e Asmik em 1990. O jogador alterna entre os heróis felinos Catboy e Catgirl por 100 masmorras de tela única, derrotando múmias ao empurrar pedras e cavar blocos de terra com estratégia. Se ficar preso, basta segurar o botão de retrocesso para voltar passo a passo.",
+  "trivia_en": "Catrap's real-time move-by-move rewind feature predated modern time-manipulation hits like Prince of Persia: The Sands of Time and Braid by more than a decade.",
+  "trivia_pt": "A mecânica de retroceder jogada por jogada em Catrap antecedeu sucessos modernos de manipulação do tempo, como Prince of Persia e Braid, em mais de uma década.",
+  "x_to_y": [
+    {
+      "game": "Kwirk",
+      "reason_en": "Shares Catrap's clever, turn-based spatial brainteasers and charming 1990 Game Boy aesthetic.",
+      "reason_pt": "Compartilha os enigmas espaciais inteligentes de Catrap e o charme do Game Boy de 1990.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mole Mania",
+      "reason_en": "Shigeru Miyamoto's underrated Game Boy dig-and-push action-puzzler with similar room-by-room ingenuity.",
+      "reason_pt": "O subestimado quebra-cabeça de cavar e empurrar de Shigeru Miyamoto no Game Boy com engenhosidade semelhante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Boulder Dash (GB)",
+      "reason_en": "Features classic dirt-digging and falling-rock hazards for players who enjoy underground puzzle tension.",
+      "reason_pt": "Traz escavação clássica de túneis e perigos de pedras caindo para quem curte tensão subterrânea.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Catrap",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

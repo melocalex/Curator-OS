@@ -1,0 +1,36 @@
+{
+  "dev": "Kaneko",
+  "genre": "Action",
+  "hook_en": "Roll on skates and punch through hip-hop street gangs in Kaneko's quirky, roller-blading brawler port.",
+  "hook_pt": "Deslize de patins e encare gangues de rua neste beat 'em up excêntrico de clima hip-hop da Kaneko.",
+  "id": "sega_dj_boy",
+  "player_en": "Retro fans remember its eccentric roller-skating beat-'em-up gimmick and oddball bosses, even if it trails Sega's premier brawlers.",
+  "player_pt": "Fãs retrô lembram com carinho dos patins no meio da pancadaria e dos chefes bizarros, ainda que fique atrás dos principais beat 'em ups da Sega.",
+  "pub": "Kaneko / Sega",
+  "reception_en": "Met with mixed reviews on Genesis, praised for colorful arcade personality while criticized for clunky hit detection and repetitive stages.",
+  "reception_pt": "Recebeu avaliações mistas no Mega Drive, elogiado pela personalidade colorida de arcade, mas criticado por colisões imprecisas e fases repetitivas.",
+  "sources": "Libretro DB · Wikipedia (DJ Boy)",
+  "story_en": "Originally released in arcades in 1989 by Kaneko and ported to the Sega Genesis in 1990, DJ Boy swaps standard street-fighting footwork for nonstop roller-skating momentum. Players glide through city streets, subways, and alleys throwing punches and kicks at wacky punks and rollerskating bosses to rescue a stolen boombox and girlfriend.",
+  "story_pt": "Lançado nos fliperamas em 1989 pela Kaneko e adaptado para o Mega Drive em 1990, DJ Boy troca a caminhada tradicional dos beat 'em ups por ação contínua sobre patins. Os jogadores deslizam por ruas, metrôs e becos distribuindo socos e chutes contra punks excêntricos e chefes patinadores.",
+  "trivia_en": "For the Western release, Kaneko censored or altered several controversial arcade character designs and dropped the original game's two-player simultaneous co-op in the Genesis port.",
+  "trivia_pt": "Para o lançamento ocidental, vários designs polêmicos do arcade foram alterados, e a versão de Mega Drive infelizmente deixou de fora o modo cooperativo simultâneo para dois jogadores.",
+  "x_to_y": [
+    {
+      "game": "B.Rap Boys",
+      "reason_en": "Kaneko's arcade follow-up expanding the hip-hop, roller-blading beat-'em-up concept.",
+      "reason_pt": "A sequência de fliperama da Kaneko que ampliou o conceito hip-hop sobre patins.",
+      "type": "series"
+    },
+    {
+      "game": "Streets of Rage",
+      "reason_en": "Sega's 1991 street-brawler landmark featuring smooth two-player co-op and iconic Yuzo Koshiro beats.",
+      "reason_pt": "O marco da pancadaria urbana da Sega em 1991 com ótimo cooperativo e trilha icônica de Yuzo Koshiro.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "DJ Boy",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

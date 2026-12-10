@@ -1,0 +1,37 @@
+{
+  "dev": "Domark",
+  "genre": "Racing",
+  "hook_en": "Blast through crisp European-style Formula One circuits in this cataloged variant of Domark's high-speed 1995 racer.",
+  "hook_pt": "Acelere por circuitos de Fórmula 1 em alta velocidade nesta variante catalogada do clássico de 1995 da Domark.",
+  "id": "snes_f1_world_champ_edtion",
+  "player_en": "Racing fans highlight its impressive frame rate and slick trackside detail compared to earlier SNES F1 titles.",
+  "player_pt": "Fãs de corrida destacam a excelente taxa de quadros e os detalhes da pista frente a títulos anteriores de F1 no SNES.",
+  "pub": "Acclaim",
+  "reception_en": "Remembered positively in PAL markets for its rapid sense of speed and responsive arcade-leaning handling.",
+  "reception_pt": "Lembrado positivamente no mercado europeu pela forte sensação de velocidade e dirigibilidade responsiva voltada ao arcade.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (F1 (video game))",
+  "story_en": "Cataloged under the title F1 WORLD CHAMP EDTION, this entry corresponds to Domark and Acclaim's 1995 SNES Formula One racer F1 World Championship Edition. Built on the celebrated Lankhor Vroom engine foundation from the Atari ST and Genesis, it delivered blazingly fast Grand Prix sprints across classic circuits.",
+  "story_pt": "Catalogado sob o título F1 WORLD CHAMP EDTION, este registro corresponde ao jogo de Fórmula 1 de 1995 da Domark e Acclaim para SNES, F1 World Championship Edition. Baseado no celebrado motor de Vroom criado pela Lankhor no Atari ST e Mega Drive, entregou disputas velocíssimas pelos circuitos clássicos.",
+  "trivia_en": "Domark's fast 3D-projection engine was later reused across multiple racing games, including Kawasaki Superbike Challenge.",
+  "trivia_pt": "O veloz motor de projeção da Domark foi reutilizado em outros títulos de corrida, incluindo Kawasaki Superbike Challenge.",
+  "x_to_y": [
+    {
+      "game": "F1 World Championship Edition",
+      "reason_en": "The standard catalog entry for Domark's 1995 SNES Grand Prix sequel.",
+      "reason_pt": "O registro padrão no catálogo para a sequência de Grande Prêmio da Domark no SNES em 1995.",
+      "type": "series"
+    },
+    {
+      "game": "F1 Pole Position 2",
+      "reason_en": "Offers a more simulation-heavy SNES Formula One alternative with deep pit strategy.",
+      "reason_pt": "Oferece uma alternativa de Fórmula 1 mais voltada à simulação no SNES com estratégia de boxes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "F1 WORLD CHAMP EDTION",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

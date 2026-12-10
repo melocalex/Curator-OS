@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1 / Intelligent Systems",
+  "genre": "Action",
+  "hook_en": "Hoist Nintendo's bazooka-shaped light gun onto your shoulder and blast through six arcade shooting and puzzle challenges.",
+  "hook_pt": "Apoie a bazuca sem fio da Nintendo no ombro e encare seis desafios rápidos entre tiros arcade e quebra-cabeças luminosos.",
+  "id": "snes_super_scope_6",
+  "player_en": "Light-gun enthusiasts fondly remember Mole Patrol and Blastris, especially when played on a classic CRT television.",
+  "player_pt": "Colecionadores lembram com carinho de Mole Patrol e Blastris, especialmente ao usar a bazuca original em TVs de tubo.",
+  "pub": "Nintendo",
+  "reception_en": "Praised as a fun showcase for the Super Scope peripheral's speed and wireless comfort, though its mini-game collection felt light compared to full cartridges.",
+  "reception_pt": "Elogiado como vitrine divertida para a precisão e o conforto sem fio da Super Scope, ainda que sua coletânea fosse enxuta perto de jogos completos.",
+  "sources": "Libretro DB · Wikipedia (Super Scope 6)",
+  "story_en": "Bundled directly with Nintendo's wireless Super Scope peripheral in 1992–1993, Super Scope 6 was co-developed by Nintendo R&D1 and Intelligent Systems. The cartridge split into two distinct trilogies: LazerBlazer, featuring target shooting, missile defense, and Mole Patrol, and Blastris, which twisted Tetris-style falling blocks into light-gun puzzles. Its fast infrared aiming turned living rooms into target ranges.",
+  "story_pt": "Incluído na caixa da bazuca sem fio Super Scope entre 1992 e 1993, Super Scope 6 nasceu de uma parceria entre a Nintendo R&D1 e a Intelligent Systems. O cartucho se dividia em dois blocos: LazerBlazer, com provas de mira, interceptação de mísseis e Mole Patrol, e Blastris, que transformava blocos no estilo Tetris em alvos de disparo. A mira infravermelha rápida transformava a sala de casa em estande de tiro.",
+  "trivia_en": "Like all CRT light guns, the Super Scope relies on cathode-ray scan timings and will not register hits on modern LCD or OLED screens.",
+  "trivia_pt": "Como outras pistolas de luz clássicas, a Super Scope depende da varredura de TVs de tubo CRT e não funciona em telas modernas de LCD ou OLED.",
+  "x_to_y": [
+    {
+      "game": "Yoshi's Safari",
+      "reason_en": "A full-length Nintendo Mode 7 rail shooter built specifically for the Super Scope.",
+      "reason_pt": "Uma aventura completa em Mode 7 da Nintendo criada especialmente para aproveitar a Super Scope.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Battle Clash",
+      "reason_en": "Intelligent Systems' mech-dueling showcase that pushed Super Scope combat into tense boss battles.",
+      "reason_pt": "Jogo de duelos de robôs da mesma Intelligent Systems que elevou o combate com a Super Scope contra chefes gigantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Scope 6",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

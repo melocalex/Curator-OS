@@ -1,0 +1,36 @@
+{
+  "dev": "Seismic",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Balance karma, carry weight, and sleep schedules in a quirky, unforgiving 16-bit action-RPG full of hidden secrets.",
+  "hook_pt": "Equilibre carma, peso da mochila e horários de sono neste curioso e exigente RPG de ação em 16 bits cheio de segredos.",
+  "id": "sega_super_hydlide",
+  "player_en": "Curious retro RPG fans appreciate its ahead-of-its-time survival mechanics, even while chuckling at its clunky combat and brutal difficulty.",
+  "player_pt": "Fãs curiosos de RPG retrô admiram suas mecânicas de sobrevivência à frente do tempo, mesmo rindo do combate travado e da dificuldade impiedosa.",
+  "pub": "Asmik",
+  "reception_en": "Critics found its visuals and bump-style action dated by 1991, though later retrospectives recognize its ambitious simulation quirks.",
+  "reception_pt": "A crítica considerou os visuais e o combate datados já em 1991, embora análises modernas reconheçam a ambição de seus sistemas de simulação.",
+  "sources": "Libretro DB · Wikipedia (Super Hydlide)",
+  "story_en": "Originally released by T&E Soft in 1987 for Japanese home computers as Hydlide 3: The Space Memories, the third Hydlide adventure reached the Sega Genesis in 1991 via Seismic and Asmik as Super Hydlide. Players choose from four character classes and venture across Fairyland to stop an awakening evil, managing day-night cycles, hunger, fatigue, and moral alignment. Carrying too much gold literally slows your hero down, making survival planning half the battle.",
+  "story_pt": "Lançado originalmente pela T&E Soft em 1987 para computadores japoneses como Hydlide 3: The Space Memories, o terceiro capítulo da série chegou ao Mega Drive em 1991 por meio da Seismic e Asmik como Super Hydlide. Você escolhe entre quatro classes e atravessa Fairyland para conter um mal antigo, gerenciando ciclo de dia e noite, fome, cansaço e alinhamento moral. Até o peso das moedas na bolsa reduz sua velocidade, tornando o planejamento parte essencial da jornada.",
+  "trivia_en": "Even money has weight in Super Hydlide, forcing players to convert heavy gold coins into lighter gems or deposit cash at banks.",
+  "trivia_pt": "Até o dinheiro tem peso em Super Hydlide, obrigando o jogador a trocar moedas pesadas por joias leves ou guardar fundos no banco.",
+  "x_to_y": [
+    {
+      "game": "Hydlide",
+      "reason_en": "Check out the 1984 pioneer that sparked Japan's early action-RPG wave.",
+      "reason_pt": "Conheça o pioneiro de 1984 que ajudou a impulsionar os primeiros RPGs de ação no Japão.",
+      "type": "series"
+    },
+    {
+      "game": "Sword of Vermilion",
+      "reason_en": "Another eccentric early Genesis action-RPG blending classic dungeon danger with real-time combat.",
+      "reason_pt": "Outro RPG de ação excêntrico do início do Mega Drive unindo masmorras clássicas e combate direto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Super Hydlide",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "A curious Sega catalog entry distinct from the 1984 Hodder & Stoughton computer adventure Peter Pan!",
+  "hook_pt": "Um registro curioso de catálogo da Sega distinto da aventura de computador Peter Pan lançada em 1984!",
+  "id": "sega_peter_pan",
+  "player_en": "Retro archivists often inspect this listing while sorting out mixed-platform Neverland titles across older ROM indices.",
+  "player_pt": "Arquivistas retrô costumam checar esta entrada ao separar jogos da Terra do Nunca misturados em catálogos antigos de ROMs.",
+  "pub": "Unknown",
+  "reception_en": "No licensed commercial Sega Genesis retail game was released simply as Peter Pan, though the 1984 computer adventure by Hodder & Stoughton exists under that name.",
+  "reception_pt": "Nenhum cartucho comercial licenciado para Mega Drive foi lançado apenas como Peter Pan, embora exista a aventura homônima de 1984 publicada pela Hodder & Stoughton em computadores.",
+  "sources": "Wikipedia (Peter Pan (video game)) · Curator OS Retro Catalog",
+  "story_en": "While Hodder & Stoughton published a well-known Peter Pan text-and-graphic adventure for home computers in 1984, Sega Genesis retail libraries instead featured Sony Imagesoft's Hook (1992) as their official Neverland tie-in. A standalone \"Peter Pan\" entry in Sega ROM catalogs typically reflects a misfiled regional listing, fan compilation, or unlicensed port rather than an official Sega cartridge.",
+  "story_pt": "Enquanto a Hodder & Stoughton publicou uma conhecida aventura de Peter Pan para computadores domésticos em 1984, o Mega Drive recebeu oficialmente Hook (1992) como adaptação da Terra do Nunca. Uma entrada isolada chamada \"Peter Pan\" em catálogos de ROMs da Sega costuma indicar registro trocado, coletânea de fãs ou port não licenciado.",
+  "trivia_en": "Sega's 16-bit console actually did visit Neverland officially via Hook (1992), based on Steven Spielberg's live-action Peter Pan sequel.",
+  "trivia_pt": "O console de 16 bits da Sega realmente visitou a Terra do Nunca de forma oficial em Hook (1992), baseado no filme de Steven Spielberg.",
+  "x_to_y": [
+    {
+      "game": "Hook",
+      "reason_en": "The genuine 1992 Sega Genesis and Sega CD action-platformer starring an older Peter Pan.",
+      "reason_pt": "O jogo oficial de ação e plataforma de 1992 no Mega Drive e Sega CD estrelado por Peter Pan adulto.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mickey Mania - The Timeless Adventures of Mickey Mouse",
+      "reason_en": "For lush, fairytale Disney-inspired platforming on the Mega Drive by Traveller's Tales.",
+      "reason_pt": "Para plataformas mágicos inspirados nos clássicos da Disney no Mega Drive pela Traveller's Tales.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Peter Pan",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

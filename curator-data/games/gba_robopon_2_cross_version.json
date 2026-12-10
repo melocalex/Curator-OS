@@ -1,0 +1,36 @@
+{
+  "dev": "Red Entertainment",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Build, spark, and battle quirky robotic companions across time in Atlus's offbeat GBA monster-collecting RPG!",
+  "hook_pt": "Construa, combine e batalhe com robôs excêntricos através do tempo neste RPG colecionável nada convencional da Atlus!",
+  "id": "gba_robopon_2_cross_version",
+  "player_en": "Cult RPG collectors praise its hilarious dialogue, deep Sparking fusion mechanics, and charmingly weird robotic roster that stands apart from standard Pokémon clones.",
+  "player_pt": "Colecionadores de RPG elogiam os diálogos bem-humorados, o sistema profundo de fusão Sparking e o elenco carismático de robôs que foge do padrão Pokémon.",
+  "pub": "Atlus",
+  "reception_en": "Reviewers praised its witty localization and surprising mechanical depth over the original Game Boy Color entry, though its visuals remained modest for a GBA RPG.",
+  "reception_pt": "A crítica elogiou a localização espirituosa e a evolução mecânica em relação ao título de Game Boy Color, embora os gráficos fossem modestos para o GBA.",
+  "sources": "Libretro DB",
+  "story_en": "Developed with Red Entertainment and Hudson Soft and brought west by Atlus in 2002, Robopon 2: Cross Version sends protagonist Cody on a time-traveling quest across Porino Island after losing his old bots in a storm. Instead of catching wild creatures, you combine batteries in a \"Sparking\" system to forge new Robopon with customized parts and elemental software.",
+  "story_pt": "Desenvolvido em parceria entre Red Entertainment e Hudson Soft e trazido ao Ocidente pela Atlus em 2002, Robopon 2: Cross Version coloca o jovem Cody em uma jornada pelo tempo na Ilha Porino após perder seus robôs em uma tempestade. Em vez de capturar criaturas, você combina baterias no sistema \"Sparking\" para gerar novos Robopon com peças e softwares variados.",
+  "trivia_en": "Unlike the Game Boy Color original—which used a built-in infrared sensor—Robopon 2 switched to standard GBA Link Cable support for trading and battling between Cross and Ring versions.",
+  "trivia_pt": "Ao contrário do original de Game Boy Color, que usava sensor infravermelho no cartucho, Robopon 2 adotou o cabo Link padrão do GBA para trocas e batalhas entre as versões Cross e Ring.",
+  "x_to_y": [
+    {
+      "game": "Robopon 2: Ring Version",
+      "reason_en": "The companion GBA release featuring exclusive Robopon models and a slightly different starting roster.",
+      "reason_pt": "A edição gêmea no GBA com modelos exclusivos de Robopon e elenco inicial distinto.",
+      "type": "series"
+    },
+    {
+      "game": "Medabots: Metabee / Rokusho Version",
+      "reason_en": "Another customizable robot-battling GBA RPG with part swapping and tactical turn-based fights.",
+      "reason_pt": "Outro RPG de batalha entre robôs customizáveis no GBA com troca de peças e combates por turnos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Robopon 2 - Cross Version",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

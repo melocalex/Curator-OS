@@ -1,0 +1,36 @@
+{
+  "dev": "Flair Software",
+  "genre": "Action",
+  "hook_en": "Leap across westerns, sci-fi sets, and cartoon reels as a golden movie-award hero chasing clapperboards.",
+  "hook_pt": "Salte por cenários de faroeste, ficção científica e desenhos animados como um herói dourado em busca de claquetes de cinema.",
+  "id": "snes_oscar",
+  "player_en": "Collectors of late European SNES releases enjoy its colorful movie-studio themes, though they warn of slippery Amiga-style platform physics.",
+  "player_pt": "Colecionadores de títulos europeus tardios do SNES curtem os temas coloridos de estúdio de cinema, embora alertem para a física escorregadia herdada do Amiga.",
+  "pub": "Flair Software",
+  "reception_en": "Received politely as a bright, cheerful platformer whose late 1996 SNES arrival felt simple compared to Donkey Kong Country-era rivals.",
+  "reception_pt": "Recebido de forma discreta como um jogo colorido e alegre, cuja chegada tardia ao SNES em 1996 parecia simples diante da era Donkey Kong Country.",
+  "sources": "Libretro DB · Wikipedia (Oscar (video game))",
+  "story_en": "Originally created by Flair Software for Amiga and DOS in 1993 before reaching the Super NES in 1996, Oscar stars a bouncy golden mascot modeled after an Academy Award statuette. Travelling through film-studio worlds inspired by silent cinema, horror, sci-fi, and westerns, Oscar collects film clapperboards and pops enemies with yo-yos and power-ups. Hidden warp doors and bonus reels encourage thorough exploration across each movie set.",
+  "story_pt": "Criado originalmente pela Flair Software para Amiga e DOS em 1993 antes de chegar ao Super NES em 1996, Oscar é estrelado por um mascote dourado inspirado na estatueta do Oscar. Viajando por mundos de estúdio inspirados em cinema mudo, terror, ficção científica e faroeste, ele coleta claquetes e derrota inimigos com ioiôs e melhorias. Portas secretas e rolos bônus incentivam explorar cada set de filmagem.",
+  "trivia_en": "The Amiga CD32 edition of Oscar was famously bundled directly with the console alongside the puzzle game Diggers.",
+  "trivia_pt": "A edição de Amiga CD32 de Oscar ficou famosa por vir no pacote do próprio console junto com o quebra-cabeça Diggers.",
+  "x_to_y": [
+    {
+      "game": "Alfred Chicken",
+      "reason_en": "Another bright, quirky European platformer ported to consoles with secret-hunting charm.",
+      "reason_pt": "Outro plataforma europeu colorido e excêntrico adaptado aos consoles com foco em segredos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Putty Squad",
+      "reason_en": "Colorful Amiga-born 16-bit platformer packed with cartoon transformations.",
+      "reason_pt": "Plataforma colorido nascido no Amiga em 16 bits, repleto de transformações cartunescas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Oscar",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

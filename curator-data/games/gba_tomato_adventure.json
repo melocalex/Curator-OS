@@ -1,0 +1,37 @@
+{
+  "dev": "AlphaDream",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Grab your Gimmicks and save Princess Abira in AlphaDream's delightfully eccentric, Japan-only GBA RPG.",
+  "hook_pt": "Empunhe suas engenhocas e salve a Princesa Abira neste RPG japonês excêntrico e criativo da AlphaDream.",
+  "id": "gba_tomato_adventure",
+  "player_en": "RPG connoisseurs adore its quirky vegetable-themed world, expressive pixel art, and minigame-driven Gimmick battles—especially via fan translations.",
+  "player_pt": "Apreciadores de RPG adoram o mundo peculiar temático de vegetais, a pixel art expressiva e as batalhas interativas com Gimmicks — muito jogado via traduções de fãs.",
+  "pub": "Nintendo",
+  "reception_en": "Warmly praised in Japan and retrospectively celebrated by import fans as an inventive cult classic that paved the way for Mario & Luigi.",
+  "reception_pt": "Bem elogiado no Japão e celebrado hoje por fãs como um clássico cult criativo que abriu caminho para a série Mario & Luigi.",
+  "release_date": "2002-01-25",
+  "sources": "Libretro DB · AlphaDream GBA History (Tomato Adventure)",
+  "story_en": "Developed by AlphaDream and published by Nintendo in 2002 exclusively in Japan, Tomato Adventure stars DeMille, a tomato-hating boy in the Ketchup Kingdom trying to rescue his kidnapped friend Patharan. Rather than standard turn-based menus, attacks revolve around \"Gimmicks\"—interactive micro-challenges whose timing and precision boost damage.",
+  "story_pt": "Desenvolvido pela AlphaDream e publicado pela Nintendo em 2002 exclusivamente no Japão, Tomato Adventure acompanha DeMille, um garoto que odeia tomates no Reino do Ketchup tentando resgatar sua amiga Patharan. Em vez de menus tradicionais, os ataques usam \"Gimmicks\" — microdesafios interativos cujo tempo de execução aumenta o dano causado.",
+  "trivia_en": "Originally conceived as \"Gimmick Land\" for Game Boy Color, Tomato Adventure's action-command battle system directly evolved into AlphaDream's Mario & Luigi RPG series.",
+  "trivia_pt": "Concebido originalmente como \"Gimmick Land\" para Game Boy Color, o sistema de combate interativo de Tomato Adventure deu origem direta à série Mario & Luigi da AlphaDream.",
+  "x_to_y": [
+    {
+      "game": "Mario & Luigi: Superstar Saga",
+      "reason_en": "AlphaDream's beloved 2003 follow-up built directly on Tomato Adventure's timing-based battle system.",
+      "reason_pt": "A aclamada criação seguinte da AlphaDream em 2003, erguida sobre o combate interativo de Tomato Adventure.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mother 3",
+      "reason_en": "Offbeat, humor-filled Japanese GBA RPG bursting with personality and heart.",
+      "reason_pt": "RPG japonês de GBA excêntrico, bem-humorado e transbordando personalidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Tomato adventure",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

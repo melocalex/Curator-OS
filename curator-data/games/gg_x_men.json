@@ -1,0 +1,37 @@
+{
+  "dev": "SEGA",
+  "genre": "Platform",
+  "hook_en": "Unite Wolverine, Cyclops, and captured X-Men allies to foil Magneto's plot in an agile handheld mutant adventure.",
+  "hook_pt": "Reúna Wolverine, Ciclope e aliados capturados dos X-Men para frustrar Magneto em uma ágil aventura mutante portátil.",
+  "id": "gg_x_men",
+  "player_en": "Fans love the ability to rescue and play as up to seven X-Men, though tight energy bars for mutant powers require smart resource management.",
+  "player_pt": "Fãs curtem a possibilidade de resgatar e jogar com até sete X-Men, embora a barra de energia dos poderes mutantes exija gestão cuidadosa.",
+  "pub": "SEGA",
+  "reception_en": "Well liked by 90s handheld Marvel fans for packing a large roster and distinct mutant abilities onto the Game Gear, laying the groundwork for two sequels.",
+  "reception_pt": "Bem quisto pelos fãs de Marvel nos portáteis dos anos 90 por reunir um elenco grande e poderes mutantes distintos no Game Gear, abrindo caminho para duas sequências.",
+  "release_date": "1994",
+  "sources": "Libretro DB; Sega Game Gear release records",
+  "story_en": "Released by Sega in 1994, the original Game Gear X-Men kicks off with Wolverine and Cyclops infiltrating hostile facilities to free captured teammates. As you rescue Storm, Rogue, Iceman, Nightcrawler, and Professor X's allies, each unlocked mutant brings unique traversal skills and special attacks to the battle against Magneto.",
+  "story_pt": "Lançado pela Sega em 1994, o primeiro X-Men de Game Gear começa com Wolverine e Ciclope invadindo instalações inimigas para libertar colegas capturados. Conforme Tempestade, Vampira, Homem de Gelo e Noturno são resgatados, cada mutante traz habilidades próprias de travessia e ataques especiais contra Magneto.",
+  "trivia_en": "Each rescued X-Men character acts as both an extra playable hero and a unique tool—such as Iceman freezing hazards or Nightcrawler teleporting past walls.",
+  "trivia_pt": "Cada X-Men resgatado funciona tanto como herói jogável quanto como ferramenta tática — como Homem de Gelo congelando obstáculos ou Noturno se teleportando por paredes.",
+  "x_to_y": [
+    {
+      "game": "X-Men: Gamemaster's Legacy",
+      "reason_en": "Direct Game Gear sequel expanding the playable mutant lineup and stage variety.",
+      "reason_pt": "Sequência direta no Game Gear que amplia o elenco de mutantes jogáveis e a variedade das fases.",
+      "type": "series"
+    },
+    {
+      "game": "X-Men: Mojo World",
+      "reason_en": "The third Game Gear X-Men installment built on the same character-swapping formula.",
+      "reason_pt": "O terceiro capítulo dos X-Men no Game Gear, construído sobre a mesma fórmula de troca de personagens.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "X-Men",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

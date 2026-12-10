@@ -1,0 +1,36 @@
+{
+  "dev": "Arc Developments",
+  "genre": "Sports",
+  "hook_en": "Tee off across championship links in a sleek European golf sim packed with realistic ball physics.",
+  "hook_pt": "Dê a tacada inicial em campos de campeonato neste detalhado simulador europeu de golfe com física realista.",
+  "id": "snes_world_masters_golf",
+  "player_en": "PAL golf fans appreciate its clean three-click swing meter, detailed terrain contours, and calm tournament pacing.",
+  "player_pt": "Fãs de golfe nos consoles PAL apreciam o medidor preciso de três cliques, o relevo detalhado dos campos e o ritmo calmo de torneio.",
+  "pub": "Virgin",
+  "reception_en": "Noted in European reviews as a solid, methodical golf simulation for SNES, praised for course variety even if it lacked big-name licensing.",
+  "reception_pt": "Destacado em análises europeias como um simulador sólido e metódico no SNES, elogiado pela variedade de campos apesar de não ter astros licenciados.",
+  "sources": "Libretro DB · Wikipedia (World Masters Golf)",
+  "story_en": "Developed by British team Arc Developments and published in Europe by Virgin Interactive in 1995, World Masters Golf delivers a grounded 16-bit links simulation. Players choose from custom golfers, adjust club selection, stance, and spin, and read wind and green slopes across multiple scenic courses. Supporting up to four players in stroke, match, and tournament play, it brought methodical British PC golf design straight to the SNES.",
+  "story_pt": "Desenvolvido pela equipe britânica Arc Developments e publicado na Europa pela Virgin Interactive em 1995, World Masters Golf entrega uma simulação realista de golfe em 16 bits. Os jogadores escolhem tacos, postura e efeito na bola enquanto analisam vento e inclinação do terreno em vários campos. Com suporte para até quatro pessoas em disputas por tacadas ou torneios, levou o estilo metódico do golfe de PC ao SNES.",
+  "trivia_en": "Released exclusively in PAL regions in 1995, World Masters Golf was one of Virgin Interactive's final Super Nintendo sports titles.",
+  "trivia_pt": "Lançado exclusivamente na região PAL em 1995, World Masters Golf foi um dos últimos jogos esportivos da Virgin Interactive no Super Nintendo.",
+  "x_to_y": [
+    {
+      "game": "PGA Tour Golf",
+      "reason_en": "Delivers licensed American PGA courses with a similar classic three-click swing.",
+      "reason_pt": "Traz campos licenciados da PGA americana com mecânica parecida de tacada.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "HAL's Hole in One Golf",
+      "reason_en": "Offers snappy early SNES golf action with colorful Mode 7 courses.",
+      "reason_pt": "Oferece golfe clássico do início do SNES com belos campos em Mode 7.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "World Masters Golf",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

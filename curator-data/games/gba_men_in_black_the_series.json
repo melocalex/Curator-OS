@@ -1,0 +1,36 @@
+{
+  "dev": "David A. Palmer Productions",
+  "genre": "Platform",
+  "hook_en": "Suit up as Agents J and K to blast alien threats in a portable tie-in to the animated Men in Black series.",
+  "hook_pt": "Vista o terno preto dos agentes J e K para combater ameaças alienígenas nesta adaptação portátil da série animada.",
+  "id": "gba_men_in_black_the_series",
+  "player_en": "Action-platformer fans view it as a brisk, no-frills licensed side-scroller with straightforward run-and-gun stages.",
+  "player_pt": "Fãs de ação e plataforma o veem como um jogo lateral licenciado direto ao ponto, com fases rápidas de corrida e tiro.",
+  "pub": "Crave Entertainment",
+  "reception_en": "Received modest notice as a standard early-GBA licensed action game, overshadowed by flashier platformers of the era.",
+  "reception_pt": "Recebeu atenção modesta como um jogo licenciado padrão do início do GBA, ofuscado por títulos de plataforma mais ambiciosos da época.",
+  "sources": "Libretro DB · Wikipedia (Men in Black: The Series (video game))",
+  "story_en": "Men in Black: The Series arrived on the Game Boy Advance in 2002, developed by David A. Palmer Productions and published by Crave Entertainment. Following earlier Game Boy Color adaptations of the animated television spin-off, it sends Agents J and K across side-scrolling alien containment missions. Armed with classic MIB gadgets like the Noisy Cricket, players leap past traps and clear out extraterrestrial troublemakers.",
+  "story_pt": "Men in Black: The Series chegou ao Game Boy Advance em 2002, desenvolvido pela David A. Palmer Productions e publicado pela Crave Entertainment. Dando sequência às adaptações anteriores da série animada para Game Boy Color, envia os agentes J e K em missões laterais de contenção alienígena. Equipados com armas clássicas como a Noisy Cricket, os jogadores saltam armadilhas e enfrentam invasores extraterrestres.",
+  "trivia_en": "The animated Men in Black TV series ran from 1997 to 2001, inspiring multiple handheld games across both Game Boy Color and GBA.",
+  "trivia_pt": "A série animada de Homens de Preto foi exibida entre 1997 e 2001, inspirando diversos jogos portáteis tanto para Game Boy Color quanto para GBA.",
+  "x_to_y": [
+    {
+      "game": "Men in Black: The Series (GBC)",
+      "reason_en": "The 1998 Game Boy Color predecessor based on the same animated television show.",
+      "reason_pt": "O antecessor de 1998 no Game Boy Color baseado na mesma série animada de TV.",
+      "type": "series"
+    },
+    {
+      "game": "Spider-Man: Mysterio's Menace",
+      "reason_en": "Delivers tighter licensed 2D GBA action-platforming from the same early-2000s handheld era.",
+      "reason_pt": "Entrega ação e plataforma 2D licenciada mais refinada da mesma safra inicial do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Men in Black - The Series",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

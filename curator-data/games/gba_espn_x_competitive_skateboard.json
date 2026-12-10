@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Honolulu Studio",
+  "genre": "Sports",
+  "hook_en": "Alternate translated catalog entry for Konami's portable X-Games skateboarding debut on the Game Boy Advance.",
+  "hook_pt": "Entrada alternativa de catálogo traduzida para a estreia portátil de skate dos X-Games da Konami no GBA.",
+  "id": "gba_espn_x_competitive_skateboard",
+  "player_en": "Players browsing multilingual ROM lists find the same isometric skateparks and trick runs as ESPN X-Games Skateboarding.",
+  "player_pt": "Quem encontra este título em acervos multilíngues joga as mesmas pistas isométricas e manobras de ESPN X-Games Skateboarding.",
+  "pub": "Konami",
+  "reception_en": "Shares the modest reception of ESPN X-Games Skateboarding, remembered as an earnest early-GBA attempt to rival Tony Hawk's handheld dominance.",
+  "reception_pt": "Compartilha a recepção modesta de ESPN X-Games Skateboarding, lembrado como uma tentativa honesta do início do GBA frente ao domínio de Tony Hawk.",
+  "sources": "Catalog variant of ESPN X-Games Skateboarding",
+  "story_en": "ESPN X competitive skateboard is a literal back-translated catalog listing for Konami's ESPN X-Games Skateboarding on Game Boy Advance. Developed by Konami Honolulu Studio in 2001, it brings street, vert, and park competition modes to a portable isometric skate engine.",
+  "story_pt": "ESPN X competitive skateboard é uma listagem traduzida de catálogo referente a ESPN X-Games Skateboarding, da Konami, no Game Boy Advance. Desenvolvido pelo Konami Honolulu Studio em 2001, o jogo leva provas de street, vert e park para uma engine isométrica portátil.",
+  "trivia_en": "Translated Chinese ROM indexes frequently rendered \"X-Games Skateboarding\" literally as \"X Competitive Skateboard\" when auto-converting titles back to English.",
+  "trivia_pt": "Listas chinesas de ROMs traduzidas para o inglês frequentemente convertiam \"X-Games Skateboarding\" literalmente para \"X Competitive Skateboard\".",
+  "x_to_y": [
+    {
+      "game": "ESPN X-Games Skateboarding",
+      "reason_en": "The official North American release that this catalog entry maps to.",
+      "reason_pt": "O lançamento norte-americano oficial ao qual esta entrada de catálogo corresponde.",
+      "type": "series"
+    },
+    {
+      "game": "Tony Hawk's Pro Skater 2",
+      "reason_en": "If you want the benchmark isometric GBA skateboarding experience from the same launch window.",
+      "reason_pt": "Para quem busca a grande referência isométrica de skate no GBA lançada na mesma época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "ESPN X competitive skateboard",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

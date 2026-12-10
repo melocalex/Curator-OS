@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom / Minakuchi Engineering",
+  "genre": "Action-Platformer",
+  "hook_en": "Multiple Ride Armors, enhancement chips, and playable Zero moments close out the 16-bit Mega Man X trilogy in grand style.",
+  "hook_pt": "Múltiplas Ride Armors, chips de melhoria e trechos jogáveis com Zero encerram a trilogia Mega Man X nos 16 bits em grande estilo.",
+  "id": "snes_mega_man_x3",
+  "player_en": "Collectible hunters love tracking down the four summonable Ride Armors, hidden Gold Armor, and Zero's overpowered Z-Saber, even while noting its tougher difficulty spikes.",
+  "player_pt": "Caçadores de segredos adoram reunir as quatro Ride Armors invocáveis, a Armadura Dourada oculta e o poderosíssimo Z-Saber de Zero, apesar dos picos de dificuldade mais altos.",
+  "pub": "Capcom",
+  "reception_en": "Critics commended Mega Man X3's wealth of secrets, playable Zero sections, and technical polish via the Cx4 chip, while occasionally pointing out its steep challenge and familiar formula.",
+  "reception_pt": "A crítica elogiou a quantidade de segredos, os trechos com Zero e o acabamento técnico via chip Cx4, apontando ocasionalmente o desafio elevado e a fórmula já conhecida.",
+  "sources": "Libretro DB · Wikipedia (Mega Man X3)",
+  "story_en": "Co-developed by Minakuchi Engineering and published by Capcom in late 1995, Mega Man X3 closed the SNES chapter of the X series against the Reploid scientist Dr. Doppler. It introduced limited playable Zero segments, four enhancement chips (plus a secret Gold Armor), and summonable Ride Armor mechs.",
+  "story_pt": "Codesenvolvido pela Minakuchi Engineering e publicado pela Capcom no fim de 1995, Mega Man X3 encerrou a fase SNES da série X contra o cientista Dr. Doppler. O jogo trouxe trechos limitados jogáveis com Zero, quatro chips de melhoria, uma Armadura Dourada secreta e mechs Ride Armor invocáveis.",
+  "trivia_en": "The North American SNES cartridge of Mega Man X3 had a notably small print run and was later followed by enhanced 32-bit CD ports featuring anime cutscenes and remixed audio.",
+  "trivia_pt": "O cartucho norte-americano de Mega Man X3 teve tiragem reduzida, e o jogo ganhou depois versões 32 bits em CD com animações em anime e trilha remixada.",
+  "x_to_y": [
+    {
+      "game": "Mega Man X2",
+      "reason_en": "The direct predecessor that first introduced the Cx4 chip and Air Dash.",
+      "reason_pt": "O antecessor direto que estreou o chip Cx4 e o Air Dash.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man X4",
+      "reason_en": "Makes Zero a fully playable campaign hero on 32-bit hardware.",
+      "reason_pt": "Torna Zero um protagonista completo com campanha própria na geração 32 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Hagane: The Final Conflict",
+      "reason_en": "Fast, demanding SNES sci-fi action with tight melee-and-projectile combat.",
+      "reason_pt": "Ação sci-fi veloz e desafiadora no SNES com combate ágil de curta e longa distância.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mega Man X3",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Platformer",
+  "hook_en": "Ride Yoshi, soar with the Cape Feather, and uncover dozens of secret exits across Dinosaur Land's endlessly inventive world map.",
+  "hook_pt": "Monte no Yoshi, plane com a Capa e descubra dezenas de saídas secretas pelo mapa vibrante da Terra dos Dinossauros.",
+  "id": "snes_super_mario_world",
+  "player_en": "Retro players still replay it to master cape-gliding skips, unlock the Special World, and admire how tightly the physics reward momentum.",
+  "player_pt": "A comunidade adora dominar o voo com a capa, desbloquear o Mundo Especial e explorar como a física responde com precisão milimétrica.",
+  "pub": "Nintendo",
+  "reception_en": "Celebrated as one of the greatest 2D platformers ever made, it anchored the Super Nintendo launch worldwide and set the standard for secret-filled level design.",
+  "reception_pt": "Aclamado como um dos maiores jogos de plataforma 2D de todos os tempos, impulsionou a estreia mundial do SNES e virou referência em design repleto de segredos.",
+  "sources": "Libretro DB · Wikipedia (Super Mario World)",
+  "story_en": "Developed by Nintendo EAD for the Super Famicom and SNES launch, Super Mario World expanded Mario's move set with the Spin Jump, Cape Feather, and his rideable dinosaur companion Yoshi. Its interconnected Dinosaur Land overworld rewarded curiosity with hidden keyhole exits, Switch Palaces that altered earlier stages, and the Star Road. Every stage taught mechanics naturally while hiding clever detours for seasoned explorers.",
+  "story_pt": "Criado pela Nintendo EAD para a estreia do Super Famicom e do SNES, Super Mario World ampliou os movimentos do herói com o pulo giratório, a pena da capa e o inseparável dinossauro Yoshi. O mapa interconectado premiava a curiosidade com saídas secretas por fechaduras, Palácios de Interruptores que alteravam fases antigas e a Estrada das Estrelas. Cada estágio ensinava novas mecânicas sem pressa, escondendo atalhos para veteranos.",
+  "trivia_en": "Yoshi's concept dated back to the NES era, when hardware limits forced Nintendo to save a rideable dinosaur companion for the 16-bit SNES.",
+  "trivia_pt": "A ideia de um dinossauro montável já existia desde a era do NES, mas as limitações técnicas adiaram a estreia de Yoshi para os 16 bits do SNES.",
+  "x_to_y": [
+    {
+      "game": "Super Mario World 2: Yoshi's Island",
+      "reason_en": "The direct SNES prequel that shifts focus entirely to Yoshi and storybook artistry.",
+      "reason_pt": "O prelúdio direto no SNES que coloca Yoshi como protagonista em um mundo de traço ilustrado.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario Bros. 3",
+      "reason_en": "Its 8-bit predecessor that introduced world maps, flight power-ups, and playful stage variety.",
+      "reason_pt": "O antecessor de 8 bits que consolidou os mapas de mundo, itens de voo e enorme variedade de fases.",
+      "type": "series"
+    }
+  ],
+  "year": "1990",
+  "title": "Super Mario World",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

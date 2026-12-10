@@ -1,0 +1,36 @@
+{
+  "dev": "Graffiti",
+  "genre": "Puzzle",
+  "hook_en": "Connect twisting pipe segments into closed loops before the board overflows in a hypnotic 16-bit brain-teaser.",
+  "hook_pt": "Conecte trechos de tubulação em circuitos fechados antes que o tabuleiro transborde neste quebra-cabeça hipnótico de 16 bits.",
+  "id": "snes_super_loopz",
+  "player_en": "Puzzle fans praise its clean Pipe Dream-style hook and addictive Music mode, making it a hidden multiplayer gem for Super Famicom and PAL owners.",
+  "player_pt": "Fãs de quebra-cabeça elogiam a premissa direta no estilo Pipe Dream e o curioso modo musical, tratando-o como uma joia discreta no Japão e na Europa.",
+  "pub": "Imagineer",
+  "reception_en": "Appreciated in 1994 for sharp puzzle variations and relaxing rhythm, though limited regional distribution kept it under the radar.",
+  "reception_pt": "Apreciado em 1994 pelas variações inteligentes de desafio e ritmo envolvente, ainda que a distribuição limitada tenha reduzido seu alcance mundial.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Developed by Graffiti and published by Imagineer in 1994 for Japan and Europe, Super Loopz expands the 1991 Amiga and Atari ST puzzle hit Loopz onto the Super NES. Players rotate and place random pipe shapes to complete enclosed circuits—the bigger the loop, the bigger the score—across Arcade, Puzzle, and Music stages.",
+  "story_pt": "Desenvolvido pela Graffiti e publicado pela Imagineer em 1994 no Japão e na Europa, Super Loopz leva aos 16 bits do SNES o sucesso de computador Loopz (1991). O jogador gira e encaixa peças aleatórias de encanamento para fechar circuitos completos — quanto maior o laço fechado, maior a pontuação — em modos Arcade, Puzzle e Musical.",
+  "trivia_en": "In the special Music mode, completing enclosed loops actually builds and layers upbeat electronic melodies note by note.",
+  "trivia_pt": "No modo Music, cada circuito fechado no tabuleiro adiciona camadas melódicas que vão compondo a música eletrônica em tempo real.",
+  "x_to_y": [
+    {
+      "game": "Loopz",
+      "reason_en": "The original 8-bit/NES and home-computer puzzle hit that invented this loop-closing formula.",
+      "reason_pt": "O sucesso original de NES e computadores que inventou essa fórmula de fechar circuitos.",
+      "type": "series"
+    },
+    {
+      "game": "Super Bombliss",
+      "reason_en": "Another cerebral, Japan-favored 16-bit SNES puzzle gem built around smart spatial planning.",
+      "reason_pt": "Outra joia de raciocínio espacial em 16 bits no SNES que brilhou fora do circuito principal ocidental.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Loopz",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

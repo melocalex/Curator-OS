@@ -1,0 +1,36 @@
+{
+  "dev": "Mobile 21",
+  "genre": "Board",
+  "hook_en": "Roll the dice, outsmart rivals, and stage hostile corporate takeovers in Takara's quirky billionaire board game.",
+  "hook_pt": "Role os dados, passe a perna nos rivais e articule aquisições hostis neste irreverente jogo de tabuleiro da Takara.",
+  "id": "gba_okumanchouja_game_nottori_daisakusen",
+  "player_en": "Fans of Japanese digital board games love its cutthroat takeover twists and quick multiplayer party energy.",
+  "player_pt": "Fãs de jogos de tabuleiro japoneses adoram as reviravoltas de aquisições implacáveis e o clima animado de festa em grupo.",
+  "pub": "Takara",
+  "reception_en": "Released solely in Japan during the GBA's launch year, it earned niche affection among fans of Takara's Life-style board adaptations.",
+  "reception_pt": "Lançado apenas no Japão no ano de estreia do GBA, conquistou um nicho fiel entre admiradores dos tabuleiros digitais da Takara.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Mobile 21 and published by Takara in 2001, Okumanchouja Game: Nottori Daisakusen! (\"Billionaire Game: Great Takeover Operation!\") brings tabletop capitalism to the GBA. Players roll across branching boards, invest in ventures, and execute cunning buyouts to amass the largest fortune.",
+  "story_pt": "Desenvolvido pela Mobile 21 e publicado pela Takara em 2001, Okumanchouja Game: Nottori Daisakusen! (\"Jogo do Bilionário: Grande Operação de Tomada\") leva o capitalismo de tabuleiro ao GBA. Os jogadores avançam por casas variadas, investem em negócios e tramam aquisições para acumular a maior fortuna.",
+  "trivia_en": "Mobile 21 was a joint venture founded by Nintendo and Konami in 1999 to experiment with portable and online-connected software.",
+  "trivia_pt": "A Mobile 21 foi uma joint venture fundada pela Nintendo e pela Konami em 1999 para experimentar softwares portáteis e conectados.",
+  "x_to_y": [
+    {
+      "game": "Jinsei Game Advance",
+      "reason_en": "Takara's flagship Game of Life digital adaptation for the GBA.",
+      "reason_pt": "A adaptação principal do Jogo da Vida pela Takara para o GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Monopoly",
+      "reason_en": "Classic property-trading and rivalry translated onto Nintendo's handheld.",
+      "reason_pt": "Negociação clássica de propriedades e rivalidade adaptadas ao portátil da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Okumanchouja Game - Nottori Daisakusen!",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

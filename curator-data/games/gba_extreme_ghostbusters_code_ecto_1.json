@@ -1,0 +1,36 @@
+{
+  "dev": "Magic Pockets",
+  "genre": "Platform",
+  "hook_en": "Grab your proton pack and bust spectral troublemakers across spooky side-scrolling stages in this European GBA exclusive.",
+  "hook_pt": "Pegue seu equipamento de prótons e capture assombrações em fases 2D sombrias neste exclusivo europeu do GBA.",
+  "id": "gba_extreme_ghostbusters_code_ecto_1",
+  "player_en": "Fans of licensed 2D platformers praise its crisp Magic Pockets sprite work, atmospheric stages, and faithful cartoon tie-in feel.",
+  "player_pt": "Fãs de plataforma 2D licenciada elogiam os sprites caprichados da Magic Pockets, os cenários atmosféricos e a fidelidade à série animada.",
+  "pub": "Light & Shadow Productions (LSP)",
+  "reception_en": "Well regarded among European licensed GBA games for delivering solid run-and-gun platforming rather than a rushed cash-in.",
+  "reception_pt": "Bem visto entre os jogos licenciados europeus do GBA por entregar ação e plataforma competentes, longe de um produto feito às pressas.",
+  "sources": "Libretro DB · Wikipedia (List of Ghostbusters video games)",
+  "story_en": "Developed by French studio Magic Pockets and published by Light & Shadow Productions in 2002, Extreme Ghostbusters: Code Ecto-1 adapts the late-1990s animated sequel series for the Game Boy Advance. Players guide the next-generation Ghostbusters crew through haunted levels, blasting apparitions, trapping ghosts, and weaving in Ecto-1 driving sequences.",
+  "story_pt": "Desenvolvido pelo estúdio francês Magic Pockets e publicado pela Light & Shadow Productions em 2002, Extreme Ghostbusters: Code Ecto-1 adapta a animação homônima para o Game Boy Advance. O jogador guia a nova equipe dos Caça-Fantasmas por fases assombradas, disparando raios, capturando espectros e encarando trechos ao volante do Ecto-1.",
+  "trivia_en": "Magic Pockets released the game exclusively in Europe on the GBA, making it a sought-after cartridge for North American Ghostbusters collectors.",
+  "trivia_pt": "A Magic Pockets lançou o título apenas na Europa para o GBA, tornando o cartucho um item disputado por colecionadores da franquia na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "Extreme Ghostbusters (Game Boy Color)",
+      "reason_en": "Companion handheld adaptation based on the same animated Ghostbusters spin-off.",
+      "reason_pt": "Adaptação portátil companheira baseada na mesma série animada dos Caça-Fantasmas.",
+      "type": "series"
+    },
+    {
+      "game": "CT Special Forces",
+      "reason_en": "Another punchy 2D GBA run-and-gun action platformer crafted by French studio Light & Shadow Productions.",
+      "reason_pt": "Outro ótimo jogo francês de ação e plataforma 2D no GBA ligado à Light & Shadow Productions.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Extreme Ghostbusters - Code Ecto-1",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

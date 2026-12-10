@@ -1,0 +1,43 @@
+{
+  "dev": "Game Freak",
+  "genre": "Platform",
+  "hook_en": "Bounce, stretch, and cling to walls as a rubbery blue prince in an early SNES gem from Pokémon creator Game Freak.",
+  "hook_pt": "Quique, estique-se e grude nas paredes como um príncipe gelatinoso azul nesta pérola inicial de SNES da criadora de Pokémon.",
+  "id": "snes_smart_ball",
+  "player_en": "Retro platformer fans charm-check Smart Ball as a cozy, overlooked early-SNES treat—celebrating its stretchy jelly physics and cheerful puzzle-platforming before Game Freak's Pokémon boom.",
+  "player_pt": "Fãs de plataforma retrô adoram Smart Ball como um achado acolhedor do início do SNES, celebrando a física elástica da geleia e o charme criativo antes da explosão de Pokémon pela Game Freak.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Well regarded upon its 1991 Japanese debut as Jerry Boy and 1992 Western launch, critics praised its whimsical animation, clever wall-sticking mechanics, and inviting difficulty, though some felt the pace was slow.",
+  "reception_pt": "Bem recebido na estreia japonesa em 1991 como Jerry Boy e no lançamento ocidental em 1992, foi elogiado pela animação simpática, mecânicas criativas de aderência e dificuldade convidativa, embora alguns notassem ritmo lento.",
+  "release_date": "1991-09-13",
+  "sources": "Libretro DB · Wikipedia (Smart Ball)",
+  "story_en": "Co-developed by Game Freak and System Sacom and published by Sony Imagesoft in 1992 (following its 1991 Japanese launch as Jerry Boy), Smart Ball stars Jerry, a young prince cursed into the shape of a bouncy blue jelly ball. Without hands or weapons, Jerry leaps onto walls and ceilings, stretches himself to slam foes, and squeezes into tight crevices to reclaim his kingdom and rescue Princess Emily. Notably, it was the very first SNES game developed by Game Freak years before Pokémon Red and Blue.",
+  "story_pt": "Codesenvolvido pela Game Freak e System Sacom e publicado pela Sony Imagesoft em 1992 (após a estreia japonesa em 1991 como Jerry Boy), Smart Ball acompanha Jerry, um jovem príncipe transformado em uma bola gelatinosa azul por uma maldição. Sem mãos nem armas, Jerry gruda em paredes e tetos, estica o corpo para atingir inimigos e passa por frestas estreitas para recuperar seu reino e salvar a princesa Emily. Foi o primeiro jogo da Game Freak para o SNES, anos antes de Pokémon.",
+  "trivia_en": "A direct sequel titled Jerry Boy 2 was completed enough to be previewed in Japan—and later leaked as a playable prototype—but Sony canceled its commercial release, leaving Smart Ball a standalone oddity.",
+  "trivia_pt": "Uma sequência chamada Jerry Boy 2 chegou a avançar bastante no Japão — vazando anos depois como protótipo jogável —, mas foi cancelada pela Sony, deixando Smart Ball como aventura única.",
+  "x_to_y": [
+    {
+      "game": "Putty Squad",
+      "reason_en": "16-bit squishy-blob platforming with stretching attacks and secret-filled stages.",
+      "reason_pt": "Plataforma 16-bits com protagonista elástico, golpes de esticar e fases cheias de segredos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pulseman",
+      "reason_en": "Another energetic 16-bit platformer created by Game Freak showcasing its pre-Pokémon creativity.",
+      "reason_pt": "Outro plataforma energético em 16 bits criado pela Game Freak antes da era Pokémon.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Mario World 2: Yoshi's Island",
+      "reason_en": "Playful, imaginative SNES platforming bursting with bright colors and tactile movement.",
+      "reason_pt": "Plataforma imaginativo e colorido no SNES repleto de movimentação expressiva e criativa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Smart Ball",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

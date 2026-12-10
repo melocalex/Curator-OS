@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Shooter",
+  "hook_en": "Step into secret agent Harry Tasker's shoes and blast terrorists across explosive overhead missions inspired by the 1994 film.",
+  "hook_pt": "Assuma o papel do agente secreto Harry Tasker e enfrente terroristas em missões explosivas vistas de cima baseadas no filme de 1994.",
+  "id": "sega_true_lies",
+  "player_en": "Action fans praise its responsive strafing controls, destructible environments, and faithful tour of iconic movie set pieces.",
+  "player_pt": "Fãs de ação elogiam a mira travada com deslocamento lateral, os cenários destrutíveis e a recriação fiel das cenas do filme.",
+  "pub": "Acclaim Entertainment",
+  "reception_en": "Widely regarded as a surprisingly strong 1990s movie tie-in, standing out for smooth overhead run-and-gun action on 16-bit hardware.",
+  "reception_pt": "Amplamente considerado uma adaptação de cinema surpreendentemente sólida nos anos 90, destacando-se pela ação ágil vista de cima nos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (True Lies (video game))",
+  "story_en": "Developed by Australian studio Beam Software and published by Acclaim Entertainment following James Cameron's 1994 blockbuster, True Lies delivers intense overhead run-and-gun action on the Sega Genesis. Playing as Omega Sector operative Harry Tasker, you infiltrate snowy chateaus, crowded shopping malls, and flaming oil rigs to stop the Crimson Jihad. Strafe-locking fire, grenades, and destructible cover reward sharp positioning over reckless rushing.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Acclaim Entertainment após o sucesso nos cinemas de James Cameron em 1994, True Lies entrega ação intensa vista de cima no Mega Drive. Como o agente Harry Tasker, você invade mansões nevadas, shoppings lotados e plataformas petrolíferas para deter o grupo Crimson Jihad. Travar a mira ao se mover, usar granadas e explorar coberturas destrutíveis faz toda a diferença.",
+  "trivia_en": "While the Genesis and SNES versions shared Beam Software's overhead engine, the portable Game Gear and Game Boy editions were built as completely different games.",
+  "trivia_pt": "Enquanto Mega Drive e Super NES compartilhavam o motor visto de cima da Beam Software, as versões portáteis de Game Gear e Game Boy eram jogos totalmente diferentes.",
+  "x_to_y": [
+    {
+      "game": "The Chaos Engine",
+      "reason_en": "Delivers similarly tight 16-bit overhead gunplay, strafing, and maze-clearing tactics on Genesis.",
+      "reason_pt": "Entrega tiroteio visto de cima igualmente afiado, exploração e ação tática em 16 bits no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Skeleton Krew",
+      "reason_en": "Another tough, explosive isometric/overhead Genesis shooter packed with heavy firepower.",
+      "reason_pt": "Outro shooter explosivo visto de cima no Mega Drive repleto de armas pesadas e ação direta.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "True Lies",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

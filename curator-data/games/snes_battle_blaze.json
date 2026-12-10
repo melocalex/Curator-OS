@@ -1,0 +1,36 @@
+{
+  "dev": "Aicom",
+  "genre": "Fighting",
+  "hook_en": "Clash swords, morningstars, and magic in an early 1992 SNES medieval fighter featuring both colosseum duels and a fantasy quest.",
+  "hook_pt": "Choque espadas, maças e magias neste jogo de luta medieval de 1992 no SNES com duelos em coliseu e modo jornada.",
+  "id": "snes_battle_blaze",
+  "player_en": "Retro fighting fans view it as a charmingly clunky early-90s oddity, noting its cool fantasy premise alongside stiff, repetitive hitboxes.",
+  "player_pt": "Fãs de jogos de luta retrô o veem como uma curiosidade simpática de 1992, notando o tema medieval legal, mas colisões rígidas e repetitivas.",
+  "pub": "Sammy Studios",
+  "reception_en": "Received lukewarm reviews in 1992 for slow movement and limited move sets compared to Street Fighter II, though its weapon-based cast drew curiosity.",
+  "reception_pt": "Teve críticas mornas em 1992 pelos movimentos lentos e poucos golpes frente a Street Fighter II, embora o elenco com armas despertasse curiosidade.",
+  "sources": "Libretro DB; Wikipedia (Battle Blaze)",
+  "story_en": "Developed by Aicom and published by Sammy Studios in 1992, Battle Blaze stands as one of the earliest original 1-on-1 fighters built for the Super NES. Players select knights, barbarians, or warriors wielding swords, axes, and morningstars to battle in the Colosseum or topple the Dark Lord in a sky castle.",
+  "story_pt": "Desenvolvido pela Aicom e publicado pela Sammy Studios em 1992, Battle Blaze figura entre os primeiros jogos de luta 1 contra 1 originais do Super NES. Os jogadores escolhem cavaleiros, bárbaros e guerreiros armados com espadas, machados e maças para duelar no Coliseu ou derrotar o Dark Lord em um castelo nos céus.",
+  "trivia_en": "Predating Samurai Shodown by over a year, Battle Blaze experimented early on consoles with weapon-wielding fantasy duelists and special charge dashes.",
+  "trivia_pt": "Lançado mais de um ano antes de Samurai Shodown, Battle Blaze já experimentava nos consoles com duelistas medievais armados e investidas especiais.",
+  "x_to_y": [
+    {
+      "game": "Samurai Shodown (SNES)",
+      "reason_en": "Far deeper, sharper weapon-based 16-bit dueling on the Super NES.",
+      "reason_pt": "Duelos com armas muito mais profundos e precisos no Super NES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Weaponlord",
+      "reason_en": "Brutal, complex 16-bit fantasy sword-fighting with heavy medieval flair.",
+      "reason_pt": "Luta medieval brutal e técnica com espadas e estética bárbara nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Battle Blaze",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

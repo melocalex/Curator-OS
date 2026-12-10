@@ -1,0 +1,42 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Sports",
+  "hook_en": "Close out the SNES era on the gridiron with updated 1997 rosters in the final Madden built for Nintendo's 16-bit console.",
+  "hook_pt": "Encerre a era 16 bits no gramado com os elencos atualizados de 1997 no último Madden lançado para o Super Nintendo.",
+  "id": "snes_madden_nfl_98",
+  "player_en": "Collectors cherish Madden NFL 98 as a late-era 16-bit swan song, even if it plays largely as a roster-updated refinement of earlier SNES entries.",
+  "player_pt": "Colecionadores valorizam Madden NFL 98 como o canto do cisne da série nos 16 bits, mesmo sendo na prática um refinamento com elencos atualizados das versões anteriores.",
+  "pub": "Electronic Arts",
+  "reception_en": "While 32-bit critics focused on Tiburon's PS1/Saturn overhaul, the THQ-published Tiertex SNES port was noted as a dependable final send-off for holdout 16-bit players.",
+  "reception_pt": "Enquanto a imprensa focava nas versões 3D de PS1 e Saturn, o port da Tiertex publicado pela THQ foi visto como uma despedida competente para quem ainda jogava no SNES.",
+  "sources": "Libretro DB · Wikipedia (Madden NFL 98)",
+  "story_en": "As Tiburon Entertainment rebuilt Madden NFL 98 in 3D for PlayStation and Saturn, Tiertex Design Studios handled the 16-bit SNES and Genesis conversions (published under license by THQ). Updating teams and players for the 1997 NFL season, it preserved the familiar vertical 2D sprite engine, Create-a-Player tools, and passing windows. It remains one of the final sports releases on the Super Nintendo.",
+  "story_pt": "Enquanto a Tiburon Entertainment reconstruía Madden NFL 98 em 3D para PlayStation e Saturn, a Tiertex Design Studios ficou encarregada das conversões de SNES e Mega Drive, publicadas pela THQ. Atualizando times e atletas para a temporada de 1997, o cartucho manteve a clássica visão vertical em sprites 2D, criação de jogadores e janelas de passe. Foi um dos últimos jogos de esporte lançados para o Super Nintendo.",
+  "trivia_en": "Madden NFL 98 was the final Madden game ever released for both the SNES and the Sega Genesis—and was actually published on 16-bit consoles by THQ rather than EA directly.",
+  "trivia_pt": "Madden NFL 98 foi o último Madden lançado tanto para SNES quanto para Mega Drive — e, curiosamente, saiu nos 16 bits publicado pela THQ em vez da própria EA.",
+  "x_to_y": [
+    {
+      "game": "Madden NFL 97",
+      "reason_en": "The 1996 predecessor sharing the same core engine and salary-cap feature set.",
+      "reason_pt": "O antecessor de 1996 com o mesmo motor gráfico e sistema de teto salarial.",
+      "type": "series"
+    },
+    {
+      "game": "Madden NFL 95",
+      "reason_en": "The landmark 1994 entry where the SNES Madden template hit its stride.",
+      "reason_pt": "O marco de 1994 em que a fórmula de Madden no SNES atingiu seu auge.",
+      "type": "series"
+    },
+    {
+      "game": "NCAA Football",
+      "reason_en": "Brings college-style trick plays and 16-bit crowd energy to SNES gridiron action.",
+      "reason_pt": "Traz jogadas universitárias ousadas e energia de estádio para o futebol americano no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Madden NFL 98",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

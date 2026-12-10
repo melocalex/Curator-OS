@@ -1,0 +1,43 @@
+{
+  "dev": "Beam Software",
+  "genre": "Shooter",
+  "hook_en": "Step into Harry Tasker's boots and blast Crimson Jihad forces across nine top-down run-and-gun levels from the 1994 blockbuster.",
+  "hook_pt": "Assuma o papel do agente Harry Tasker e enfrente a Crimson Jihad em nove fases de tiro com visão superior baseadas no sucesso de 1994.",
+  "id": "snes_true_lies",
+  "player_en": "Retro action fans often cite True Lies as a pleasant surprise among 16-bit movie tie-ins thanks to its punchy shotguns and destructible scenery.",
+  "player_pt": "Fãs de ação retrô frequentemente apontam True Lies como uma grata surpresa entre adaptações de cinema nos 16-bit, elogiando suas armas e cenários destrutíveis.",
+  "pub": "Acclaim",
+  "reception_en": "Contemporary reviews generally praised the SNES and Genesis versions for tight top-down shooting, solid graphics, and faithful film moments.",
+  "reception_pt": "As análises da época elogiaram as versões de SNES e Mega Drive pelos tiroteios ágeis em visão superior, bons gráficos e fidelidade às cenas do filme.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (True Lies (video game))",
+  "story_en": "Developed by Australian studio Beam Software and published by Acclaim, True Lies translates James Cameron's 1994 spy-action film into a brisk top-down run-and-gun shooter. Across stages spanning snow-swept mansions, shopping malls, docks, and the Florida Keys, players wield pistols, shotguns, Uzis, and flamethrowers while rolling out of harm's way. Hostages must be protected carefully, as accidentally shooting civilians costs lives and stalls mission objectives.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Acclaim, True Lies adapta o filme de espionagem de James Cameron de 1994 para um intenso run-and-gun visto de cima. Em fases que vão de mansões nevadas e shoppings até docas e os cayos da Flórida, o jogador usa pistolas, escopetas, Uzis e lança-chamas enquanto rola para desviar dos disparos. Reféns exigem atenção redobrada, já que atingir civis acidentalmente custa vidas e compromete os objetivos.",
+  "trivia_en": "While the SNES and Genesis editions share the same top-down action design, the Game Boy and Game Gear releases were built as completely different side-scrolling games.",
+  "trivia_pt": "Enquanto as edições de SNES e Mega Drive compartilham a ação com visão superior, as versões de Game Boy e Game Gear foram criadas como jogos de progressão lateral totalmente distintos.",
+  "x_to_y": [
+    {
+      "game": "The Chaos Engine",
+      "reason_en": "Tight top-down run-and-gun action with strategic weapon upgrades and exploration.",
+      "reason_pt": "Ação intensa vista de cima com foco em exploração e arsenal variado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Classic SNES overhead shooter mixing frantic gunplay with rescuing bystanders.",
+      "reason_pt": "Clássico de tiro em visão superior do SNES que também mistura combate frenético e resgate de civis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Judge Dredd",
+      "reason_en": "Another Acclaim 16-bit movie adaptation with heavy firearm action.",
+      "reason_pt": "Outra adaptação cinematográfica da Acclaim na era 16-bit focada em ação armada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "True Lies",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "SETA Corporation",
+  "genre": "Racing",
+  "hook_en": "Climb from backmarker rookie to Formula One champion by tuning parts and mastering Mode 7 hairpins.",
+  "hook_pt": "Saia do fim do grid até o título da Fórmula 1 investindo em peças e dominando curvas fechadas em Mode 7.",
+  "id": "snes_f1_roc_race_of_champions",
+  "player_en": "Loved by SNES arcade-sim hybrids fans for its clear upgrade loop and energetic sense of speed.",
+  "player_pt": "Adorado por fãs de corrida híbrida entre arcade e simulação pelo ciclo claro de melhorias e sensação vibrante de velocidade.",
+  "pub": "SETA Corporation",
+  "reception_en": "Praised by reviewers for its smooth Mode 7 track rotation and rewarding career progression, standing out among early SNES Formula One racers.",
+  "reception_pt": "Elogiado pela crítica pela rotação suave de pista em Mode 7 e pela carreira envolvente, destacando-se entre os primeiros jogos de F1 do SNES.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (F1 ROC: Race of Champions)",
+  "story_en": "Released in North America as F1 ROC: Race of Champions (and overseas as Exhaust Heat), SETA Corporation's 1992 racer drops players into a multi-season climb up the open-wheel ranks. Winning races earns cash for better engines, tires, aerodynamics, and brakes while battling aggressive AI rivals across 16 global circuits.",
+  "story_pt": "Lançado na América do Norte como F1 ROC: Race of Champions (e no exterior como Exhaust Heat), o título de 1992 da SETA Corporation coloca o jogador em uma escalada por temporadas na elite do automobilismo. Vitórias rendem dinheiro para comprar motores, pneus, aerodinâmica e freios melhores em 16 circuitos globais.",
+  "trivia_en": "It was one of the earliest SNES titles to pair F-Zero-style Mode 7 perspective with a full component-purchasing championship career.",
+  "trivia_pt": "Foi um dos primeiros títulos do SNES a combinar a perspectiva em Mode 7 estilo F-Zero com um modo campeonato de compra de peças.",
+  "x_to_y": [
+    {
+      "game": "Exhaust Heat",
+      "reason_en": "The Japanese and European release of the exact same SETA Formula One racer.",
+      "reason_pt": "A versão japonesa e europeia exatamente do mesmo jogo de Fórmula 1 da SETA.",
+      "type": "series"
+    },
+    {
+      "game": "F1 ROC II: Race of Champions",
+      "reason_en": "The 1993 sequel featuring SETA's custom ST-010 coprocessor for sharper track visuals.",
+      "reason_pt": "A sequência de 1993 equipada com o chip especial ST-010 da SETA para pistas mais detalhadas.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "F1 ROC - Race of Champions",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Blizzard Entertainment",
+  "genre": "Platform",
+  "hook_en": "Erik, Baleog, and Olaf return with cybernetic upgrades and new wolf and dragon allies in this clever SNES puzzle-platformer sequel.",
+  "hook_pt": "Erik, Baleog e Olaf retornam com melhorias cibernéticas e novos aliados — um lobo e um dragão — nesta sequência engenhosa.",
+  "id": "snes_lost_vikings_2",
+  "player_en": "Fans praise the clever mechanical upgrades and addition of Fang and Scorch, making the SNES original feel even deeper and funnier.",
+  "player_pt": "Fãs elogiam as novas habilidades e a entrada de Fang e Scorch, tornando os quebra-cabeças desta versão original de SNES ainda mais variados e divertidos.",
+  "pub": "Interplay",
+  "reception_en": "Reviewed positively for expanding the original's teamwork puzzles without losing its humor, though some felt the late-1997 SNES release arrived quietly.",
+  "reception_pt": "Bem avaliado por expandir os enigmas de equipe sem perder o humor do original, embora o lançamento tardio em 1997 no SNES tenha passado de forma discreta.",
+  "sources": "Libretro DB",
+  "story_en": "Released on the SNES in 1997 (and known in North America with the subtitle Norse by Norsewest), Lost Vikings 2 reunites Erik, Baleog, and Olaf after another abduction by Tomator. Armed with robotic enhancements—turbo boots, bionic arms, and shrink powers—the trio also teams up with Fang the werewolf and Scorch the fire-breathing dragon across Transylvania, jungles, and pirate ships. The SNES edition predates the later CD-ROM ports, keeping crisp 16-bit pixel art.",
+  "story_pt": "Lançado para SNES em 1997 (e conhecido na América do Norte com o subtítulo Norse by Norsewest), Lost Vikings 2 reúne Erik, Baleog e Olaf após um novo sequestro de Tomator. Equipados com melhorias cibernéticas — botas turbo, braço biônico e encolhimento — eles ganham ainda a ajuda do lobisomem Fang e do dragão Scorch por cenários da Transilvânia, selvas e navios piratas. A versão de SNES manteve o charme em pixel art 16 bits antes dos ports em CD.",
+  "trivia_en": "Unlike the 32-bit/PC version (Norse by Norsewest) which switched to pre-rendered graphics and voice acting, the SNES version kept Blizzard's original hand-drawn pixel art style.",
+  "trivia_pt": "Diferente das edições de 32 bits e PC que adotaram gráficos pré-renderizados e dublagem, a versão de SNES preservou a pixel art desenhada à mão original da Blizzard.",
+  "x_to_y": [
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "The beloved 1993 original that introduced the three Vikings and their core puzzle dynamics.",
+      "reason_pt": "O clássico original de 1993 que apresentou o trio de vikings e suas dinâmicas essenciais.",
+      "type": "series"
+    },
+    {
+      "game": "The Lost Vikings II - Norse by Norsewest",
+      "reason_en": "The North American SNES edition of the same puzzle-platforming sequel.",
+      "reason_pt": "A edição norte-americana no SNES exatamente da mesma continuação.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country 2: Diddy's Kong Quest",
+      "reason_en": "Pairs two-character swapping teamwork with richly themed SNES platforming.",
+      "reason_pt": "Combina alternância cooperativa entre personagens com fases de plataforma muito criativas no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Lost Vikings 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

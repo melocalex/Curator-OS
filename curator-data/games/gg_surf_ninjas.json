@@ -1,0 +1,37 @@
+{
+  "dev": "NuFX",
+  "genre": "Platform",
+  "hook_en": "Catch waves and throw ninja kicks as California surfer bros turned royal defenders in a cult 90s movie tie-in.",
+  "hook_pt": "Pegue ondas e distribua golpes ninja como irmãos surfistas da Califórnia defensores de um reino nesta joia cult dos anos 90.",
+  "id": "gg_surf_ninjas",
+  "player_en": "Retro collectors cherish it as a quirky piece of 1990s pop culture, noting its short length and straightforward brawler-platformer stages.",
+  "player_pt": "Colecionadores retrô guardam o título com carinho como uma curiosidade da cultura pop dos anos 90, destacando sua duração curta e fases diretas de plataforma e ação.",
+  "pub": "SEGA",
+  "reception_en": "Largely overlooked on release alongside the critical flop of the film, it gained mild cult curiosity afterward as a colorful but basic licensed handheld game.",
+  "reception_pt": "Quase ignorado no lançamento ao lado do fracasso de crítica do filme, ganhou curiosidade cult posterior como um jogo licenciado colorido, porém simples, no portátil.",
+  "release_date": "1993",
+  "sources": "Libretro DB; Sega Game Gear catalog",
+  "story_en": "Developed by NuFX and published by Sega in 1993, Surf Ninjas adapts the martial-arts comedy film about brothers Johnny and Adam discovering they are heirs to the island kingdom of Patusan. Across side-scrolling levels, players fight Colonel Chi's thugs with martial arts and surf-themed obstacles.",
+  "story_pt": "Desenvolvido pela NuFX e publicado pela Sega em 1993, Surf Ninjas adapta a comédia de artes marciais sobre os irmãos Johnny e Adam, que descobrem ser herdeiros do reino insular de Patusan. Em fases de rolagem lateral, os jogadores enfrentam os capangas do Coronel Chi com golpes marciais e obstáculos praianos.",
+  "trivia_en": "In a famous bit of product placement, Rob Schneider's character Iggy plays a Sega Game Gear throughout the movie—and the console's screen supposedly predicts the future!",
+  "trivia_pt": "Em uma famosa ação de merchandising, o personagem Iggy (interpretado por Rob Schneider) joga um Sega Game Gear durante o filme — e o portátil até prevê o futuro na trama!",
+  "x_to_y": [
+    {
+      "game": "3 Ninjas Kick Back (Mega Drive / Genesis)",
+      "reason_en": "Another mid-90s kid-martial-arts movie tie-in blending platforming and brawling.",
+      "reason_pt": "Outra adaptação dos anos 90 de filme infantil de artes marciais misturando plataforma e pancadaria.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Jungle Book (Game Gear)",
+      "reason_en": "Colorful 1993 licensed Sega Game Gear platformer with nimble jumps and movie-inspired stages.",
+      "reason_pt": "Jogo de plataforma licenciado e colorido de 1993 no Game Gear com saltos ágeis e fases inspiradas no cinema.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Surf Ninjas",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

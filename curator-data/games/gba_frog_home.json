@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Arcade",
+  "hook_en": "Guide a tiny frog safely back to its lily-pad shelter through classic grid-hopping hazards.",
+  "hook_pt": "Guie um pequeno sapo de volta ao seu refúgio em segurança através de perigos clássicos em grade.",
+  "id": "gba_frog_home",
+  "player_en": "Fans of retro arcade simplicity appreciate the immediate controls and short, repeatable runs suited for portable play.",
+  "player_pt": "Quem aprecia a simplicidade dos arcades clássicos elogia os comandos imediatos e as partidas curtas, perfeitas para jogar no portátil.",
+  "pub": "Unknown",
+  "reception_en": "There are no recorded contemporary reviews for this title, which circulates mainly as an obscure entry in archival GBA listings.",
+  "reception_pt": "Não há análises contemporâneas registradas para este título, que circula basicamente como uma entrada obscura em listas de preservação do GBA.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Frog Home distills the goal-oriented arcade structure of classic amphibian maze and crossing games into concise handheld stages. Reaching the safe home slots requires patience, pattern recognition, and crisp directional timing. Because the catalog entry omits release metadata, its exact developer and origin stay unknown.",
+  "story_pt": "Frog Home condensa a estrutura clássica de objetivo dos jogos de travessia de anfíbios em fases curtas para portátil. Alcançar os refúgios seguros exige paciência, leitura de padrões e precisão direcional. Como a ficha original omite dados de lançamento, seu estúdio e origem exatos permanecem desconhecidos.",
+  "trivia_en": "Early handheld frog games often reused the same four-way D-pad snap movement introduced in 1980s coin-op cabinets.",
+  "trivia_pt": "Jogos portáteis de travessia costumavam manter exatamente o mesmo salto em quatro direções criado nos fliperamas dos anos 1980.",
+  "x_to_y": [
+    {
+      "game": "Frogger's Adventures: Temple of the Frog",
+      "reason_en": "For official Konami-backed frog navigation on the same hardware.",
+      "reason_pt": "Pela aventura oficial da Konami com a mesma essência de navegação no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pac-Man Collection (GBA)",
+      "reason_en": "For timeless one-screen arcade hazard dodging on the go.",
+      "reason_pt": "Pelo desvio atemporal de perigos em tela única para jogar em qualquer lugar.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Frog home",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

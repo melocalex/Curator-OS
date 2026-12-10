@@ -1,0 +1,36 @@
+{
+  "dev": "Data East",
+  "genre": "Action",
+  "hook_en": "Team up as Cap, Iron Man, Vision, and Hawkeye to punch Red Skull's minions across Data East's comic brawler.",
+  "hook_pt": "Reúna Capitão América, Homem de Ferro, Visão e Gavião Arqueiro para socar capangas do Caveira Vermelha.",
+  "id": "sega_captain_america_and_the_avengers",
+  "player_en": "Comic fans get a kick out of its campy arcade voice clips and flying shmup stages, even if its two-player Genesis port tones down the four-player coin-op chaos.",
+  "player_pt": "Fãs de quadrinhos se divertem com as vozes exageradas de fliperama e as fases de tiro voando, mesmo com o Mega Drive reduzindo os quatro jogadores simultâneos para dois.",
+  "pub": "Data East",
+  "reception_en": "Praised as a faithful 1993 translation of Data East's arcade hit—outshining the SNES version in responsiveness—while still feeling slightly repetitive in solo play.",
+  "reception_pt": "Elogiado em 1993 por adaptar bem o fliperama da Data East — superando a versão de SNES na resposta dos controles —, ainda que um pouco repetitivo jogando sozinho.",
+  "sources": "Libretro DB · Wikipedia (Captain America and The Avengers) · Wikipedia PT",
+  "story_en": "Released by Data East in arcades in 1991 and ported to the Sega Genesis in 1993, Captain America and the Avengers unites four Marvel icons against Red Skull and a brainwashed supervillain army. Switching seamlessly between side-scrolling beat-'em-up streets and horizontal flying shoot-'em-up sections, each Avenger uses signature projectiles like Cap's shield or Iron Man's repulsors. Alongside solid comic-panel cutscenes, it stood out as one of the era's stronger Marvel home ports.",
+  "story_pt": "Lançado pela Data East nos fliperamas em 1991 e convertido para o Mega Drive em 1993, Captain America and the Avengers reúne quatro heróis da Marvel contra o Caveira Vermelha e vilões controlados mentalmente. O jogo alterna pancadaria lateral nas ruas com trechos de tiro aéreo, destacando golpes clássicos como o escudo do Capitão e os raios do Homem de Ferro. Com cenas em estilo gibi, marcou época entre as adaptações de super-heróis nos 16 bits.",
+  "trivia_en": "The arcade and Genesis versions became famous among fans for memorably cheesy synthesized English voice clips like 'I can't move!' and 'Thank you, Wonder Man!'",
+  "trivia_pt": "O jogo ficou célebre pelas falas digitalizadas caricatas em inglês, como 'I can't move!' e 'Thank you, Wonder Man!', gravadas na memória dos fãs.",
+  "x_to_y": [
+    {
+      "game": "The Punisher",
+      "reason_en": "Capcom's hard-hitting Marvel beat 'em up on the Mega Drive packed with co-op brawling and firepower.",
+      "reason_pt": "O bruto jogo de briga de rua da Marvel pela Capcom no Mega Drive, cheio de ação cooperativa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spider-Man and Venom: Maximum Carnage",
+      "reason_en": "Another iconic 16-bit Marvel comic beat 'em up bursting with 90s superhero attitude.",
+      "reason_pt": "Outro icônico jogo de pancadaria dos quadrinhos da Marvel nos 16 bits cheio de atitude dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Captain America and the Avengers",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

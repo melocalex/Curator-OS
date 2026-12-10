@@ -1,0 +1,43 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Adventure",
+  "hook_en": "Sail the Mariner's trimaran across flooded ruins and dive for sunken relics in this rare PAL-only film tie-in.",
+  "hook_pt": "Navegue no trimarã do Mariner por ruínas submersas e mergulhe atrás de relíquias nesta rara adaptação exclusiva da região PAL.",
+  "id": "snes_waterworld",
+  "player_en": "PAL collectors view Waterworld as an intriguing curiosity, valuing its atmospheric ocean music and dual boat-and-diving stages over its stiff combat.",
+  "player_pt": "Colecionadores da região PAL veem Waterworld como uma curiosidade interessante, valorizando a trilha sonora atmosférica e a alternância entre barco e mergulho acima do combate rígido.",
+  "pub": "Ocean",
+  "reception_en": "European critics gave the SNES tie-in modest scores, noting solid music and ocean atmosphere alongside clunky controls and repetitive missions.",
+  "reception_pt": "Críticos europeus deram notas modestas à edição de SNES, citando a boa trilha sonora e o clima oceânico, mas apontando controles travados e missões repetitivas.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Waterworld video games) · Wikipedia PT",
+  "story_en": "Produced by Ocean Software alongside the 1995 Kevin Costner blockbuster, Waterworld received distinct versions across platforms, with the Super NES edition releasing strictly in Europe and Australia. Players pilot the Mariner's trimaran across top-down flooded expanses, fending off Smokers on jet skis, trading at atolls, and defending young Enola. Between voyages, the action switches to side-scrolling underwater dives to salvage precious dirt and artifacts from the drowned world.",
+  "story_pt": "Produzido pela Ocean Software para acompanhar o filme de 1995 estrelado por Kevin Costner, Waterworld ganhou versões distintas em várias plataformas, com a edição de Super NES lançada apenas na Europa e Austrália. O jogador pilota o trimarã do Mariner em trechos vistos de cima enfrentando os Smokers em jet skis, negociando em atóis e protegendo a jovem Enola. Entre as travessias, o jogo muda para fases laterais de mergulho em busca de terra e relíquias submersas.",
+  "trivia_en": "While the SNES and Game Boy editions stayed exclusive to PAL territories, North America received Ocean's notorious Virtual Boy Waterworld game instead.",
+  "trivia_pt": "Enquanto as versões de SNES e Game Boy ficaram restritas aos territórios PAL, a América do Norte recebeu apenas a notória edição de Waterworld para o Virtual Boy.",
+  "x_to_y": [
+    {
+      "game": "Jungle Strike",
+      "reason_en": "Tighter top-down vehicle combat and rescue missions if you enjoy Waterworld's boat segments.",
+      "reason_pt": "Combate veicular visto de cima mais refinado para quem curte as travessias de barco.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hook",
+      "reason_en": "Another Ocean/Sony 16-bit movie tie-in with atmospheric music and side-scrolling adventure.",
+      "reason_pt": "Outra adaptação cinematográfica dos anos 90 com trilha envolvente e aventura lateral.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SeaQuest DSV",
+      "reason_en": "16-bit underwater exploration and naval combat set across sunken ocean missions.",
+      "reason_pt": "Exploração submarina e combate naval nos 16-bit em missões no fundo do oceano.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Waterworld",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

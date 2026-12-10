@@ -1,0 +1,37 @@
+{
+  "dev": "Konami",
+  "genre": "Platform",
+  "hook_en": "Classic hop-by-hop Frogger gameplay evolves into a full handheld adventure across ancient ruins.",
+  "hook_pt": "A jogabilidade clássica de saltos em grade evolui para uma aventura completa por ruínas antigas no GBA.",
+  "id": "gba_frogger_s_adventures_temple_of_the_frog",
+  "player_en": "Series fans praise how faithfully it expands the 1981 arcade feel into longer, puzzle-rich stages with crisp GBA pixel art.",
+  "player_pt": "Fãs da série elogiam a fidelidade ao transformar a sensação do arcade de 1981 em fases mais longas e cheias de quebra-cabeças, com ótima pixel art no GBA.",
+  "pub": "Konami",
+  "reception_en": "Contemporary reviewers generally enjoyed its faithful update to Frogger's grid movement, praising its charm and challenge despite occasional trial-and-error traps.",
+  "reception_pt": "Críticos da época aprovaram a atualização fiel da movimentação em grade de Frogger, destacando seu charme e desafio, apesar de algumas armadilhas baseadas em tentativa e erro.",
+  "release_date": "2001",
+  "sources": "Libretro DB · Wikipedia (Frogger's Adventures: Temple of the Frog)",
+  "story_en": "Released by Konami in 2001, Frogger's Adventures: Temple of the Frog brought the arcade icon back to its step-by-step grid roots on Game Boy Advance. Players guide Frogger across five elemental worlds to recover stolen magic stones and save Firefly Swamp from Mr. D. Its success spawned a GBA sequel, Frogger's Adventures 2: The Lost Wand, in 2002.",
+  "story_pt": "Lançado pela Konami em 2001, Frogger's Adventures: Temple of the Frog trouxe o ícone dos arcades de volta às suas raízes de movimento em grade no Game Boy Advance. O jogador guia Frogger por cinco mundos elementais para recuperar pedras mágicas roubadas e salvar o Pântano dos Vaga-lumes. O sucesso gerou a sequência Frogger's Adventures 2: The Lost Wand no ano seguinte.",
+  "trivia_en": "The game kicked off Konami's \"Frogger's Adventures\" sub-series, which also led to 2003's Frogger's Adventures: The Rescue on consoles and PC.",
+  "trivia_pt": "O jogo inaugurou a subsérie \"Frogger's Adventures\" da Konami, que ainda rendeu Frogger's Adventures: The Rescue em 2003 para consoles e PC.",
+  "x_to_y": [
+    {
+      "game": "Frogger Advance: The Great Quest",
+      "reason_en": "For a different GBA take on Frogger trading grid movement for sidescrolling.",
+      "reason_pt": "Para outra leitura de Frogger no GBA, trocando a grade pela plataforma lateral.",
+      "type": "series"
+    },
+    {
+      "game": "Denki Blocks!",
+      "reason_en": "For clever, grid-focused GBA puzzle-action that rewards careful planning.",
+      "reason_pt": "Por outro desafio inteligente em grade no GBA que recompensa o planejamento.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Frogger's Adventures - Temple of the Frog",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

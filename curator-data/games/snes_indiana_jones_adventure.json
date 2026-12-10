@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "An obscure, unverified Super Nintendo catalog entry evoking classic whip-cracking treasure hunts with scarce historical records.",
+  "hook_pt": "Uma entrada obscura e sem registros comerciais confirmados no Super Nintendo que remete às clássicas caçadas ao tesouro.",
+  "id": "snes_indiana_jones_adventure",
+  "player_en": "Because no verified commercial release exists under this exact title, retro archivists generally treat it as a mislabeled catalog entry or obscure homebrew/ROM curiosity.",
+  "player_pt": "Como não há lançamento comercial confirmado com esse título exato no SNES, preservacionistas costumam tratá-lo como erro de catálogo, hack ou curiosidade obscura.",
+  "pub": "Unknown",
+  "reception_en": "There are no documented contemporary reviews for Indiana Jones Adventure on the SNES; official franchise fans look instead to Factor 5's Indiana Jones' Greatest Adventures.",
+  "reception_pt": "Não existem críticas documentadas da época para Indiana Jones Adventure no SNES; os fãs da franquia conhecem mesmo o clássico oficial Indiana Jones' Greatest Adventures.",
+  "release_date": "",
+  "sources": "User Metadata · Archival Catalog",
+  "story_en": "Indiana Jones Adventure appears in legacy ROM databases without verified developer, publisher, or retail release documentation on the Super Nintendo. Unlike Factor 5's officially licensed Indiana Jones' Greatest Adventures, no retail cartridge was ever sold under this exact name on the system. It sits in archival lists largely as an unverified or misnamed placeholder entry alongside unofficial builds.",
+  "story_pt": "Indiana Jones Adventure consta em bancos de dados antigos sem confirmação oficial de estúdio, publicadora ou lançamento comercial para o Super Nintendo. Ao contrário do licenciado Indiana Jones' Greatest Adventures, da Factor 5, nenhum cartucho oficial de varejo levou esse nome exato no console. Permanece nos acervos sobretudo como uma entrada não verificada ou rotulagem divergente.",
+  "trivia_en": "The official Super Nintendo Indiana Jones title—Indiana Jones' Greatest Adventures—was actually crafted by the creators of the Star Wars: Super Star Wars trilogy team at Factor 5.",
+  "trivia_pt": "O jogo oficial do arqueólogo no SNES — Indiana Jones' Greatest Adventures — foi criado pela equipe da Factor 5, envolvida também nos jogos de Star Wars da geração.",
+  "x_to_y": [
+    {
+      "game": "Indiana Jones' Greatest Adventures",
+      "reason_en": "The genuine, officially licensed SNES action-platformer spanning the original movie trilogy.",
+      "reason_pt": "O verdadeiro clássico licenciado do SNES que adapta toda a trilogia original do cinema.",
+      "type": "series"
+    },
+    {
+      "game": "Pitfall: The Mayan Adventure",
+      "reason_en": "Delivers classic whip-and-vine jungle treasure hunting on the Super Nintendo.",
+      "reason_pt": "Entrega caça ao tesouro clássica entre selvas e templos maias no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Indiana Jones Adventure",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

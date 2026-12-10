@@ -1,0 +1,36 @@
+{
+  "dev": "Starfish",
+  "genre": "Hunting and Fishing",
+  "hook_en": "Pick the right lure, read the water, and reel in trophy bass in the GBA entry of the classic Black Bass series.",
+  "hook_pt": "Escolha a isca certa, leia a correnteza e fisgue grandes robalos na edição de GBA da clássica série Black Bass.",
+  "id": "gba_american_bass_challenge",
+  "player_en": "Fishing-game fans praise its authentic tackle selection, weather effects, and calm lake atmosphere that translates well to handheld play.",
+  "player_pt": "Fãs de jogos de pesca elogiam a variedade realista de iscas, os efeitos climáticos e a atmosfera tranquila dos lagos no portátil.",
+  "pub": "Ubisoft",
+  "reception_en": "Earned respectable reviews for delivering faithful bass-fishing mechanics and steady pacing, appealing mainly to simulation enthusiasts.",
+  "reception_pt": "Recebeu críticas respeitáveis por entregar mecânicas fiéis de pesca esportiva e ritmo sereno, agradando principalmente entusiastas do gênero.",
+  "sources": "Libretro DB · Wikipedia (American Bass Challenge)",
+  "story_en": "Developed by Starfish and published internationally by Ubisoft in late 2001 and early 2002 (following its August 2001 Japanese debut as Super Black Bass Advance), American Bass Challenge marks the eleventh installment in the veteran Black Bass fishing series. Players scout sprawling lakes by boat, select lures matched to depth and temperature, and carefully manage line tension to land prize bass. Its patient, methodical simulation stood out amid the GBA's fast-paced action launch library.",
+  "story_pt": "Desenvolvido pela Starfish e publicado internacionalmente pela Ubisoft entre o fim de 2001 e início de 2002 (após estrear no Japão em agosto de 2001 como Super Black Bass Advance), American Bass Challenge é o décimo primeiro capítulo da tradicional série Black Bass. O jogador navega de barco por lagos amplos, escolhe iscas adequadas à profundidade e temperatura da água e controla a tensão da linha para capturar peixes campeões. Sua proposta metódica e relaxante se destacou em meio aos títulos frenéticos de estreia do GBA.",
+  "trivia_en": "Although it was the eleventh title overall in the Black Bass lineage, it was the very first entry developed specifically for the Game Boy Advance.",
+  "trivia_pt": "Embora seja o décimo primeiro jogo da linhagem Black Bass, foi o primeiro capítulo criado especificamente para o Game Boy Advance.",
+  "x_to_y": [
+    {
+      "game": "The Black Bass (NES)",
+      "reason_en": "The 8-bit classic that launched the long-running bass fishing series in the West.",
+      "reason_pt": "O clássico de 8 bits que apresentou a série de pesca ao público ocidental.",
+      "type": "series"
+    },
+    {
+      "game": "Rapala Pro Fishing (GBA)",
+      "reason_en": "Another portable tournament fishing title focused on tackle mastery and patience.",
+      "reason_pt": "Outro título portátil de pesca competitiva focado em técnicas e paciência.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "American Bass Challenge",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

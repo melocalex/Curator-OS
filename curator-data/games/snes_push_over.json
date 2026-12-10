@@ -1,0 +1,36 @@
+{
+  "dev": "Red Rat Software",
+  "genre": "Strategy",
+  "hook_en": "Guide a tiny ant through tricky platform puzzles, rearranging and toppling domino chains to clear each stage before time runs out.",
+  "hook_pt": "Guie uma pequena formiga por quebra-cabeças em plataforma, reorganizando e derrubando fileiras de dominós antes que o tempo acabe.",
+  "id": "snes_push_over",
+  "player_en": "Puzzle enthusiasts fondly remember its clever domino varieties—from splitting blocks to exploding tiles—and satisfying chain-reaction solutions.",
+  "player_pt": "Entusiastas de quebra-cabeças elogiam a variedade inteligente de dominós — que se dividem, explodem ou flutuam — e a satisfação de acertar a reação em cadeia perfeita.",
+  "pub": "Ocean",
+  "reception_en": "The game drew warm reviews across home computers and the SNES for its inventive premise, clean puzzle design, and escalating mental challenge.",
+  "reception_pt": "O título recebeu boas críticas nos computadores domésticos e no SNES pela premissa inventiva, pelo design limpo dos enigmas e pelo desafio progressivo.",
+  "sources": "Libretro DB · Wikipedia (Push-Over (video game))",
+  "story_en": "Developed by Red Rat Software and published by Ocean in 1992, Push-Over blended platforming with domino-toppling logic puzzles. Originally sponsored in the UK by Smiths' Quavers snacks, the plot follows mascot Colin Curly sending an ant named G.I. Ant into an anthill to recover lost snack packets by toppling specially patterned dominoes in exact sequences.",
+  "story_pt": "Desenvolvido pela Red Rat Software e publicado pela Ocean em 1992, Push-Over combinou plataforma e quebra-cabeças lógicos com efeito dominó. Patrocinado originalmente no Reino Unido pelo salgadinho Quavers, da Smiths, o enredo acompanha o mascote Colin Curly enviando a formiga G.I. Ant a um formigueiro para recuperar pacotes perdidos ao derrubar peças especiais na ordem exata.",
+  "trivia_en": "Each domino pattern behaves differently when struck—some tumble up steps, others vanish, and some split into two—turning later levels into true brainteasers.",
+  "trivia_pt": "Cada tipo de dominó reage de um jeito ao cair: alguns sobem degraus, outros desaparecem e certos blocos se dividem em dois, transformando as fases finais em verdadeiros testes de lógica.",
+  "x_to_y": [
+    {
+      "game": "Lemmings",
+      "reason_en": "A fellow British-born 16-bit puzzle-strategy classic built around timing and spatial planning.",
+      "reason_pt": "Outro clássico britânico de raciocínio e estratégia 16-bit focado em planejamento espacial e precisão.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Combines side-scrolling platforming with methodical, ability-based puzzle solving.",
+      "reason_pt": "Mistura progressão lateral em plataforma com enigmas metódicos baseados em habilidades.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Push-Over",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Krisalis Software",
+  "genre": "Platform",
+  "hook_en": "Dribble, juggle, and header your way across the globe to recover the stolen World Cup trophy from clumsy space aliens.",
+  "hook_pt": "Drible, faça embaixadinhas e cabeceie pelo mundo todo para recuperar a taça da Copa do Mundo roubada por alienígenas.",
+  "id": "snes_the_adventures_of_kid_kleets",
+  "player_en": "Collectors enjoy its playful soccer-ball mechanics and bright European Amiga roots, even if the ball physics take time to master.",
+  "player_pt": "Colecionadores curtem suas mecânicas divertidas com a bola e as raízes vibrantes de Amiga, mesmo que a física exija prática para dominar.",
+  "pub": "Ocean Software",
+  "reception_en": "Well liked in Europe under its original Soccer Kid title for inventive ball-kicking platforming, though some critics found the camera and precision jumps frustrating.",
+  "reception_pt": "Bem recebido na Europa como Soccer Kid pela criatividade ao usar a bola como arma e plataforma, embora parte da crítica tenha achado a câmera e certos pulos frustrantes.",
+  "sources": "SNES release archives; Amiga/SNES adaptation history",
+  "story_en": "Originally created by British studio Krisalis Software for the Amiga as Soccer Kid, the game landed on the Super NES in 1994 through Ocean Software. Instead of traditional punches, the young hero uses a soccer ball to defeat enemies, bounce onto high ledges, and clear stages set across countries like England, Italy, and Japan.",
+  "story_pt": "Criado originalmente pelo estúdio britânico Krisalis Software para Amiga como Soccer Kid, o jogo chegou ao Super NES em 1994 pela Ocean Software. Em vez de socos tradicionais, o jovem herói usa uma bola de futebol para derrotar inimigos, alcançar plataformas altas e cruzar fases em países como Inglaterra, Itália e Japão.",
+  "trivia_en": "Ocean renamed the North American SNES release to The Adventures of Kid Kleets while keeping the Soccer Kid name in Europe and Japan.",
+  "trivia_pt": "A Ocean rebatizou a versão norte-americana de SNES como The Adventures of Kid Kleets, mantendo o título Soccer Kid na Europa e no Japão.",
+  "x_to_y": [
+    {
+      "game": "Soccer Kid (Amiga)",
+      "reason_en": "The original 1993 computer version with identical globe-trotting ball mechanics.",
+      "reason_pt": "A versão original de 1993 para computadores com as mesmas mecânicas criativas com a bola.",
+      "type": "series"
+    },
+    {
+      "game": "Super Putty",
+      "reason_en": "Another quirky European-born 16-bit platformer built around unusual movement physics.",
+      "reason_pt": "Outro plataforma 16-bit excêntrico de origem europeia focado em física de movimento incomum.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Adventures of Kid Kleets",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

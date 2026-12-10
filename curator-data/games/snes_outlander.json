@@ -1,0 +1,36 @@
+{
+  "dev": "Mindscape",
+  "genre": "Action",
+  "hook_en": "Roar across irradiated highways in a weaponized interceptor, then scavenge ruined towns on foot in this post-apocalyptic hybrid.",
+  "hook_pt": "Acelere por rodovias irradiadas em um interceptor armado e saqueie cidades em ruínas a pé neste híbrido pós-apocalíptico.",
+  "id": "snes_outlander",
+  "player_en": "Cult curiosity for Mad Max fans who appreciate its bold behind-the-wheel Mode 7 roads, despite rough on-foot combat and punishing fuel limits.",
+  "player_pt": "Curiosidade cult para fãs de Mad Max que admiram suas estradas em Mode 7, apesar do combate a pé áspero e da escassez punitiva de combustível.",
+  "pub": "Mindscape",
+  "reception_en": "Met with mixed reviews in 1993; critics liked its dual-genre ambition and wasteland vibe, while faulting stiff controls and repetitive stretches.",
+  "reception_pt": "Recebido com opiniões mistas em 1993; críticos gostaram da ambição híbrida e do clima desértico, mas apontaram controles rígidos e trechos repetitivos.",
+  "sources": "Libretro DB · Wikipedia (Outlander (video game))",
+  "story_en": "Developed and published by Mindscape for SNES and Genesis in 1993, Outlander blends high-speed highway gunfights with side-scrolling wasteland scavenging. During driving segments, you view the road from behind the hood—or cockpit—blasting pursuing biker gangs out of the left and right windows while conserving fuel. Stopping at devastated towns switches to on-foot exploration for food, shells, and spare gas cans.",
+  "story_pt": "Desenvolvido e publicado pela Mindscape para SNES e Mega Drive em 1993, Outlander mistura tiroteios em rodovias em alta velocidade com exploração lateral no deserto. Nos trechos de direção, você vê a estrada pelo capô — ou pelo painel — atirando pelas janelas laterais contra gangues de motoqueiros enquanto poupa combustível. Parar em cidades destruídas muda para trechos a pé em busca de comida, munição e galões de gasolina.",
+  "trivia_en": "Outlander famously began development as an officially licensed The Road Warrior (Mad Max 2) tie-in before Mindscape lost the film rights and tweaked the hero's name.",
+  "trivia_pt": "Outlander começou a ser produzido como um jogo oficial de Mad Max 2: A Caçada Continua antes de a Mindscape perder os direitos do filme e rebatizar o protagonista.",
+  "x_to_y": [
+    {
+      "game": "Chase H.Q.",
+      "reason_en": "Delivers pure arcade highway pursuit and car-ramming combat without on-foot detours.",
+      "reason_pt": "Entrega perseguições de estrada puras estilo arcade sem desvios a pé.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Spy Hunter",
+      "reason_en": "Another retro blend of armed road combat and intense action stages.",
+      "reason_pt": "Outra mistura retrô de combate armado nas estradas e fases intensas de ação.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Outlander",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

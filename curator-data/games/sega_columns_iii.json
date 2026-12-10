@@ -1,0 +1,36 @@
+{
+  "dev": "Tokai Engineering",
+  "genre": "Puzzle",
+  "hook_en": "Stack shimmering jewels in fierce head-to-head puzzle battles where magic items turn the tide.",
+  "hook_pt": "Empilhe joias brilhantes em batalhas de quebra-cabeça acirradas onde itens mágicos viram o jogo.",
+  "id": "sega_columns_iii",
+  "player_en": "Retro puzzle fans love its chaotic five-player support via multitap and snappy competitive pace.",
+  "player_pt": "Fãs de quebra-cabeças retrô adoram o suporte caótico para até cinco jogadores via multitap e o ritmo competitivo ágil.",
+  "pub": "Sega",
+  "reception_en": "Praised by puzzle enthusiasts for expanding Columns into an energetic competitive battler, though overshadowed in the West by Puyo Puyo variants.",
+  "reception_pt": "Elogiado pelos entusiastas por transformar Columns em um duelo competitivo vibrante, ainda que tenha ficado à sombra de derivados de Puyo Puyo no Ocidente.",
+  "sources": "Libretro DB · Wikipedia (Columns III)",
+  "story_en": "Subtitled Revenge of Columns in North America and Taiketsu! Columns World in Japan, this third mainline entry arrived in 1993 and shifted the series toward aggressive head-to-head competition. Players match falling triplets of gems while filling a magic meter to raise the opponent's floor or disrupt their board.",
+  "story_pt": "Com o subtítulo Revenge of Columns na América do Norte e Taiketsu! Columns World no Japão, o terceiro capítulo da série chegou em 1993 focado em duelos diretos. Os jogadores combinam trios de joias enquanto carregam magia para erguer o piso do adversário e bagunçar seu tabuleiro.",
+  "trivia_en": "Vic Tokai handled the North American Genesis release in 1994, making it one of the relatively few Mega Drive games to support five simultaneous players through Sega's Team Player adapter.",
+  "trivia_pt": "A Vic Tokai publicou a edição norte-americana em 1994, tornando-o um dos poucos jogos de Mega Drive com suporte para cinco jogadores simultâneos via adaptador Team Player.",
+  "x_to_y": [
+    {
+      "game": "Columns",
+      "reason_en": "The original jewel-matching arcade and Genesis classic that started the series.",
+      "reason_pt": "O clássico original de combinar joias que deu início à série nos fliperamas e no Mega Drive.",
+      "type": "series"
+    },
+    {
+      "game": "Dr. Robotnik's Mean Bean Machine",
+      "reason_en": "Another fast-paced Genesis falling-block puzzle dueler built for fierce multiplayer matches.",
+      "reason_pt": "Outro duelo frenético de blocos no Mega Drive feito sob medida para disputas intensas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Columns III",
+  "platform": "sega",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

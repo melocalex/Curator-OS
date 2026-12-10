@@ -1,0 +1,36 @@
+{
+  "dev": "Quintet",
+  "genre": "Platform",
+  "hook_en": "Purge monsters with sword and magic, then shepherd humanity's cities from the clouds in this SNES classic.",
+  "hook_pt": "Expulse monstros com espada e magia e guie o crescimento das cidades dos céus neste clássico do SNES.",
+  "id": "snes_actraiser",
+  "player_en": "Players adore the magical synergy between crisp action stages, god-game town building, and Yuzo Koshiro's soaring score.",
+  "player_pt": "Jogadores adoram a sinergia mágica entre as fases de ação, a construção de cidades como divindade e a trilha épica de Yuzo Koshiro.",
+  "pub": "Enix",
+  "reception_en": "Critically acclaimed as an early Super Nintendo milestone for boldly uniting side-scrolling platform combat, city simulation, and orchestral chiptunes.",
+  "reception_pt": "Aclamado pela crítica como um marco inicial do Super Nintendo por unir com ousadia ação lateral, simulação urbana e música orquestral em 16 bits.",
+  "sources": "Libretro DB · Wikipedia (ActRaiser) · Wikipedia PT",
+  "story_en": "Developed by Quintet and published by Enix (debuting in Japan in 1990 before reaching North America in 1991 and Europe in 1993), ActRaiser casts you as the Master reclaiming a fallen world. You alternate between slashing demons in side-scrolling action stages and guiding villagers from above with miracles to seal evil lairs.",
+  "story_pt": "Desenvolvido pela Quintet e publicado pela Enix (estreando no Japão em 1990 antes de chegar aos EUA em 1991 e Europa em 1993), ActRaiser coloca você como o Mestre recuperando um mundo tomado pelo mal. O jogo alterna combates laterais contra demônios e fases aéreas guiando aldeões com milagres para selar covis monstruosos.",
+  "trivia_en": "Yuzo Koshiro's lush soundtrack pushed the SNES Sony SPC700 audio chip to new heights, inspiring an entire generation of 16-bit RPG composers.",
+  "trivia_pt": "A trilha suntuosa de Yuzo Koshiro levou o chip de áudio SPC700 do SNES a outro patamar, inspirando toda uma geração de compositores nos 16 bits.",
+  "x_to_y": [
+    {
+      "game": "ActRaiser 2",
+      "reason_en": "Drops town building to deliver pure, ultra-challenging heavenly platforming.",
+      "reason_pt": "Abandona a simulação urbana para focar em ação pura e muito desafiadora.",
+      "type": "series"
+    },
+    {
+      "game": "Soul Blazer",
+      "reason_en": "Quintet's follow-up action RPG built around restoring vanished towns and souls.",
+      "reason_pt": "RPG de ação seguinte da Quintet sobre restaurar cidades e almas desaparecidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "ActRaiser",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

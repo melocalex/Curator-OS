@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Action",
+  "hook_en": "Trap adorable monsters inside soap bubbles, pop them in massive chain combos, and conquer 100+ arcade stages in two-player co-op.",
+  "hook_pt": "Prenda monstros em bolhas de sabão, estoure combos em cadeia e conquiste mais de 100 fases em dupla nesse clássico eterno.",
+  "id": "SMS_bubble_bobble",
+  "player_en": "Widely revered by Master System fans as one of the finest 8-bit home ports ever made, offering addictive co-op and hidden secrets.",
+  "player_pt": "Venerado pelos fãs de Master System como uma das melhores conversões arcade dos 8-bits, graças ao cooperativo viciante e segredos escondidos.",
+  "pub": "Sega",
+  "reception_en": "Critics celebrated the Master System conversion for preserving Taito's arcade magic, catchy melody, and full co-op chaos at home.",
+  "reception_pt": "A crítica celebrou a versão de Master System por preservar toda a magia do fliperama da Taito, a música inesquecível e o cooperativo completo.",
+  "sources": "Libretro DB · Wikipedia (Bubble Bobble (video game)) · Wikipedia PT",
+  "story_en": "Taito's 1986 arcade sensation leaped onto the Master System with remarkable fidelity, starring dragon brothers Bub and Bob on a quest to rescue their girlfriends from the Cave of Monsters. Blowing bubbles to trap foes and riding air currents turns simple single-screen rooms into tactical score-attack playgrounds.",
+  "story_pt": "O fenômeno dos fliperamas de 1986 da Taito chegou ao Master System com fidelidade impressionante, acompanhando os dragõezinhos Bub e Bob para resgatar suas namoradas na Caverna dos Monstros. Assoprar bolhas para prender inimigos e surfar correntes de ar transforma telas simples em arenas estratégicas.",
+  "trivia_en": "Known in Japan as Final Bubble Bobble, the Master System version actually includes secret doors and extra rooms not found in the original arcade!",
+  "trivia_pt": "Lançado no Japão como Final Bubble Bobble, o cartucho de Master System ganhou portas secretas e dezenas de salas extras inéditas em relação ao arcade!",
+  "x_to_y": [
+    {
+      "game": "Rainbow Islands (SMS)",
+      "reason_en": "Taito's direct sequel where Bub and Bob—in human form—climb vertical worlds on conjured rainbows.",
+      "reason_pt": "A sequência direta da Taito, onde Bub e Bob em forma humana escalam fases criando arco-íris.",
+      "type": "series"
+    },
+    {
+      "game": "The NewZealand Story (SMS)",
+      "reason_en": "Shares Taito's cute-but-challenging arcade platform DNA with balloon flights and secret warps.",
+      "reason_pt": "Compartilha o estilo fofo e desafiador da Taito nos fliperamas, com balões voadores e atalhos ocultos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1988",
+  "title": "Bubble Bobble",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

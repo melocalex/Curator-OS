@@ -1,0 +1,36 @@
+{
+  "dev": "Realtime Associates",
+  "genre": "Sports",
+  "hook_en": "Unleash chairs, mega-moves, and Royal Rumble chaos across a stacked Attitude-era lead-in roster on Game Boy.",
+  "hook_pt": "Solte cadeiradas, golpes especiais e o caos do Royal Rumble com um elenco recheado da WWF no Game Boy.",
+  "id": "gb_wwf_raw",
+  "player_en": "Players highlight the sheer variety of match types—including Survivor Series and Royal Rumble—rarely seen together on the original Game Boy.",
+  "player_pt": "Jogadores destacam a variedade incomum de modalidades para o Game Boy original, incluindo Survivor Series e Royal Rumble.",
+  "pub": "LJN",
+  "reception_en": "Seen as a solid portable adaptation of the 16-bit WWF Raw formula, though limited by shared movesets and monochrome visibility.",
+  "reception_pt": "Considerado uma boa adaptação portátil da fórmula de 16 bits de WWF Raw, embora limitada por golpes compartilhados e pela tela monocromática.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Realtime Associates and published by LJN in 1994, WWF Raw brought the multi-platform Monday Night Raw adaptation to the original Game Boy. Featuring stars such as Bret Hart, The Undertaker, Diesel, Shawn Michaels, and Razor Ramon, it offered single matches, tag teams, bedlam brawls, Survivor Series, and the chaotic Royal Rumble. While scaled down from the SNES and Genesis versions, it packed impressive mode variety onto the cartridge.",
+  "story_pt": "Desenvolvido pela Realtime Associates e publicado pela LJN em 1994, WWF Raw levou a adaptação multiplataforma de Monday Night Raw ao Game Boy original. Com astros como Bret Hart, The Undertaker, Diesel, Shawn Michaels e Razor Ramon, trouxe lutas individuais, duplas, pancadaria livre, Survivor Series e o caótico Royal Rumble. Mesmo reduzido em relação às versões de SNES e Mega Drive, entregou uma quantidade notável de modos no cartucho.",
+  "trivia_en": "Realtime Associates handled the Game Boy port while Sculptured Software built the home console versions of WWF Raw.",
+  "trivia_pt": "A Realtime Associates ficou responsável pela edição de Game Boy, enquanto a Sculptured Software produziu as versões de consoles de mesa de WWF Raw.",
+  "x_to_y": [
+    {
+      "game": "WWF King of the Ring (GB)",
+      "reason_en": "Prior handheld WWF entry with a focused knockout tournament structure.",
+      "reason_pt": "Capítulo anterior no portátil focado no formato de torneio eliminatório.",
+      "type": "series"
+    },
+    {
+      "game": "WCW: The Main Event (GB)",
+      "reason_en": "Rival 1994 Game Boy wrestling title from WCW's camp.",
+      "reason_pt": "Concorrente direto de 1994 no Game Boy representando o elenco da WCW.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "WWF Raw",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

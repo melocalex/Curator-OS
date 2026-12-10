@@ -1,0 +1,37 @@
+{
+  "dev": "Kostas Michalopoulos (Bad Sector)",
+  "genre": "Homebrew / Port",
+  "hook_en": "Dash for candies across 30 quirky levels as a speedy little creature in this sugary open-source platformer.",
+  "hook_pt": "Dispare atrás de doces por 30 fases peculiares como uma criaturinha veloz neste simpático jogo de plataforma livre.",
+  "id": "ports_nikwi_deluxe",
+  "player_en": "Retro platformer fans enjoy its whimsical cartoon art, bouncy physics, and pure collect-them-all arcade challenge on SDL handhelds.",
+  "player_pt": "Fãs de plataforma retrô curtem a arte cartunesca divertida, a física saltitante e o desafio arcade de coletar tudo nos portáteis em SDL.",
+  "pub": "Slashstone / Open Source",
+  "reception_en": "Well liked across Linux and BSD gaming communities as a cheerful, lightweight platformer that fills the niche of classic Amiga and shareware jumpers.",
+  "reception_pt": "Bem quisto nas comunidades de jogos em Linux e BSD como um jogo de plataforma alegre e leve, evocando clássicos do Amiga e jogos shareware.",
+  "release_date": "2006",
+  "sources": "Open-source Linux/SDL game archives; Retro handheld port catalogs",
+  "story_en": "Created by Greek indie developer Kostas Michalopoulos (\"Bad Sector\") around 2006, Nikwi Deluxe is an open-source 2D platformer written in C and SDL. Players guide the sweet-toothed Nikwi through 30 single-screen and scrolling levels, snatching candies and dodging quirky monsters before time runs out.",
+  "story_pt": "Criado pelo desenvolvedor independente grego Kostas Michalopoulos (\"Bad Sector\") por volta de 2006, Nikwi Deluxe é um jogo de plataforma 2D de código aberto escrito em C e SDL. O jogador guia o guloso Nikwi por 30 fases coletando doces e desviando de monstros curiosos antes que o tempo acabe.",
+  "trivia_en": "Designed with classic 1990s PC and Amiga arcade platformers in mind, Nikwi's source code was released openly so community maintainers could port it to everything from PowerPC Macs to pocket handhelds.",
+  "trivia_pt": "Inspirado nos jogos de plataforma dos anos 1990 no PC e no Amiga, o código-fonte de Nikwi foi aberto para que mantenedores o portassem de Macs antigos até portáteis de bolso.",
+  "x_to_y": [
+    {
+      "game": "SuperTux",
+      "reason_en": "Another cheerful open-source 2D platformer staple across Linux and handheld port collections.",
+      "reason_pt": "Outro clássico alegre de plataforma 2D em código aberto indispensável nas coleções de Linux e portáteis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bad Onion",
+      "reason_en": "Fellow lightweight SDL homebrew port made for quick handheld platforming fun.",
+      "reason_pt": "Outro porte homebrew leve em SDL feito para diversão rápida de plataforma no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2006",
+  "title": "Nikwi Deluxe",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

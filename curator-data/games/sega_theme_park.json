@@ -1,0 +1,36 @@
+{
+  "dev": "Bullfrog",
+  "genre": "Strategy",
+  "hook_en": "Design roller coasters, balance fry saltiness, and turn a muddy field into a roaring 16-bit amusement empire.",
+  "hook_pt": "Projete montanhas-russas, regule o sal das batatas fritas e transforme um terreno vazio em um império da diversão em 16 bits.",
+  "id": "sega_theme_park",
+  "player_en": "Console sim fans love the absurd micromanagement details—from hiring entertainers to making visitors thirsty enough to buy extra soda.",
+  "player_pt": "Fãs de simulação nos consoles adoram os detalhes malucos de gestão — desde contratar animadores até salgar a comida para vender mais refrigerante.",
+  "pub": "Bullfrog",
+  "reception_en": "Celebrated as a remarkably deep management sim on the Mega Drive, successfully bringing Bullfrog's addictive PC park-builder to controller play.",
+  "reception_pt": "Celebrado como um simulador de gestão surpreendentemente profundo no Mega Drive, adaptando com êxito o viciante sucesso de PC da Bullfrog para o controle.",
+  "sources": "Libretro DB · Wikipedia (Theme Park (video game))",
+  "story_en": "Designed by Bullfrog Productions and published by Electronic Arts in 1994 on PC before arriving on the Sega Mega Drive, Theme Park kickstarted Bullfrog's beloved \"Theme\" management series. Starting with a modest budget, players lay pathways, construct custom coasters, hire mechanics and sweepers, and negotiate union strikes. Its blend of slapstick visitor behavior and sharp business balance hooked a generation of armchair tycoons.",
+  "story_pt": "Criado pela Bullfrog Productions e lançado pela Electronic Arts em 1994 no PC antes de chegar ao Mega Drive, Theme Park inaugurou a querida série \"Theme\" do estúdio. Começando com orçamento curto, você traça caminhos, constrói montanhas-russas, contrata mecânicos e faxineiros e até negocia greves. A mistura de comportamento cômico dos visitantes com gestão afiada conquistou toda uma geração de magnatas virtuais.",
+  "trivia_en": "Theme Park's quirky economy famously lets you crank up the salt on french fries and add extra ice to sodas to squeeze maximum profit from park guests.",
+  "trivia_pt": "A economia bem-humorada de Theme Park ficou famosa por permitir exagerar no sal das batatas fritas e no gelo dos refrigerantes para lucrar mais com os visitantes.",
+  "x_to_y": [
+    {
+      "game": "Syndicate",
+      "reason_en": "Another Bullfrog PC hit ported smoothly to Mega Drive, swapping theme parks for cyberpunk espionage.",
+      "reason_pt": "Outro sucesso de PC da Bullfrog adaptado com competência para o Mega Drive, trocando parques por espionagem cyberpunk.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Populous",
+      "reason_en": "Bullfrog's earlier 16-bit god-game classic brought strategic world-shaping to Sega hardware.",
+      "reason_pt": "O clássico anterior da Bullfrog em 16 bits trouxe estratégia divina e modelagem de terrenos ao Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Theme Park",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

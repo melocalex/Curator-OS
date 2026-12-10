@@ -1,0 +1,42 @@
+{
+  "dev": "Aspect",
+  "genre": "Beat'em Up",
+  "hook_en": "Clean up syndicate-infested streets with pipes, punches, and police artillery in this faithful 8-bit brawler port.",
+  "hook_pt": "Limpe as ruas dominadas pelo sindicato com socos, canos e apoio policial nesta fiel conversão de 8 bits.",
+  "id": "SMS_streets_of_rage_1",
+  "player_en": "Players highlight how impressively Aspect retained Axel, Blaze, Adam, weapon pickups, and Yuzo Koshiro's punchy soundtrack on 8-bit hardware.",
+  "player_pt": "Jogadores destacam como a Aspect preservou Axel, Blaze, Adam, as armas pelo chão e as músicas marcantes de Yuzo Koshiro no hardware de 8 bits.",
+  "pub": "SEGA",
+  "reception_en": "Praised upon release as a very strong single-player Master System beat 'em up, even though two-player co-op had to be cut for 8-bit limitations.",
+  "reception_pt": "Muito elogiado no lançamento como um dos melhores beat 'em ups do Master System, embora o modo cooperativo para dois tenha ficado de fora nos 8 bits.",
+  "sources": "Retro Catalog Archive",
+  "story_en": "Developed by Aspect and published by SEGA in 1993, Streets of Rage brings the hit 1991 Genesis beat 'em up to the Master System. Choosing among ex-cops Axel Stone, Blaze Fielding, and Adam Hunter, players battle across eight crime-ridden districts to confront syndicate boss Mr. X. Alongside punches, throws, and picked-up knives or pipes, players can still call in the iconic police cruiser rocket barrage.",
+  "story_pt": "Desenvolvido pela Aspect e publicado pela SEGA em 1993, Streets of Rage leva o grande sucesso de pancadaria do Mega Drive (1991) para o Master System. Escolhendo entre os ex-policiais Axel Stone, Blaze Fielding e Adam Hunter, você enfrenta capangas por oito distritos até encarar o chefão Mr. X. Além de socos, agarrões e armas como canos e facas, ainda é possível chamar a viatura policial para ataques especiais.",
+  "trivia_en": "Unlike the Genesis original, the Master System edition gives each hero a unique special attack bar and adjusts boss encounters—including making Mr. X playable via no-co-op solo balance.",
+  "trivia_pt": "Diferente do Mega Drive, a versão de Master System adapta os ataques especiais e o equilíbrio das lutas para uma campanha solo focada nos 8 bits.",
+  "x_to_y": [
+    {
+      "game": "Streets of Rage II",
+      "reason_en": "The 8-bit follow-up on Master System featuring Skate and bigger, flashier special moves.",
+      "reason_pt": "A sequência de 8 bits no Master System com Skate e golpes especiais ainda mais vistosos.",
+      "type": "series"
+    },
+    {
+      "game": "Double Dragon",
+      "reason_en": "Another staple Master System street-brawling cartridge packed with urban stages.",
+      "reason_pt": "Outro clássico essencial de briga de rua no Master System com fases urbanas marcantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Renegade",
+      "reason_en": "The gritty 8-bit brawler that helped establish the street-fighting genre.",
+      "reason_pt": "O beat 'em up urbano de 8 bits que ajudou a fundar o gênero de briga de rua.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Streets of Rage 1",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Platform",
+  "hook_en": "Step into the shoes of Daffy, Bugs, Taz, and Speedy Gonzales across seven slapstick stages in Sunsoft's charming Looney Tunes romp.",
+  "hook_pt": "Controle Patolino, Pernalonga, Taz e Ligeirinho por sete fases cheias de humor pastelão nesta aventura da Sunsoft.",
+  "id": "gb_looney_tunes",
+  "player_en": "Players love switching between a huge cast of iconic characters each stage, backed by Sunsoft's famously punchy Game Boy soundtrack.",
+  "player_pt": "Jogadores adoram alternar entre vários personagens clássicos a cada fase ao som de uma das trilhas mais marcantes da Sunsoft no Game Boy.",
+  "pub": "Sunsoft",
+  "reception_en": "Warmly received for capturing classic Warner Bros. cartoon personality with clean controls and varied stage gimmicks.",
+  "reception_pt": "Recebido com entusiasmo por capturar a personalidade dos desenhos da Warner Bros. com controles limpos e fases bem variadas.",
+  "release_date": "1992-09-01",
+  "sources": "Libretro DB · Wikipedia (Looney Tunes (video game))",
+  "story_en": "Developed and published by Sunsoft for the Game Boy in 1992, Looney Tunes gives a different cartoon star the spotlight on every stage—from Daffy Duck battling Marvin the Martian to Road Runner outpacing Wile E. Coyote. Seven years later, Sunsoft revisited the title with a full-color Game Boy Color re-release.",
+  "story_pt": "Desenvolvido e publicado pela Sunsoft para o Game Boy em 1992, Looney Tunes coloca um astro diferente dos desenhos em cada fase — de Patolino enfrentando Marvin, o Marciano, a Papa-Léguas fugindo do Coiote. Sete anos depois, a Sunsoft relançou o título com cores completas para o Game Boy Color.",
+  "trivia_en": "Unlike most licensed platformers where you pick one hero for the whole game, each level in Looney Tunes pairs a specific character with a bespoke enemy boss from their classic shorts.",
+  "trivia_pt": "Ao contrário da maioria dos jogos licenciados em que se escolhe um único herói, cada fase de Looney Tunes traz um personagem específico com vilões clássicos de seus próprios desenhos.",
+  "x_to_y": [
+    {
+      "game": "Bugs Bunny Crazy Castle",
+      "reason_en": "Another early Game Boy Looney Tunes favorite starring Bugs Bunny.",
+      "reason_pt": "Outro favorito inicial dos Looney Tunes no Game Boy estrelado pelo Pernalonga.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Looney Tunes Collector - Alert!",
+      "reason_en": "Expands the handheld Looney Tunes roster into a full character-collecting adventure.",
+      "reason_pt": "Expande o elenco portátil dos Looney Tunes em uma aventura completa de coleção de personagens.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Looney Tunes",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Minato Giken",
+  "genre": "Platform",
+  "hook_en": "Swap heads, grapple ceilings, and topple puppet tyrants in this inventive 8-bit port of Treasure's classic.",
+  "hook_pt": "Troque de cabeça, agarre-se ao teto e derrube tiranos de teatro nesta adaptação inventiva de um clássico da Treasure.",
+  "id": "gg_dynamite_headdy",
+  "player_en": "Treasure fans marvel at how faithfully Minato Giken preserved the whimsical theater aesthetic and swappable heads on 8-bit hardware, even with a few trimmed set pieces.",
+  "player_pt": "Fãs da Treasure se surpreendem com a fidelidade com que a Minato Giken manteve o teatro excêntrico e as cabeças intercambiáveis em 8-bit, mesmo com alguns cortes de fases.",
+  "pub": "SEGA",
+  "reception_en": "Praised for translating Treasure's imaginative head-tossing mechanics and eccentric boss energy onto the Game Gear, standing tall among late-1994 portable platformers.",
+  "reception_pt": "Elogiado por traduzir as mecânicas criativas de arremesso de cabeça e os chefes excêntricos da Treasure para o Game Gear, destacando-se entre os jogos de plataforma de 1994.",
+  "sources": "Libretro DB · Wikipedia (Dynamite Headdy) · Wikipedia PT",
+  "story_en": "Developed by Minato Giken and published by Sega in 1994 alongside Treasure's Mega Drive original, Dynamite Headdy stars a marionette hero fighting to stop the evil Dark Demon from turning puppet-world into scrap. Headdy attacks and swings across hooks by launching his own spring-loaded head, swapping into power-ups like the fiery Spitfire, protective Vacuum, or multi-directional Bomber heads. The Game Gear edition condenses the stage layout for portable play while retaining its playful theatrical boss fights.",
+  "story_pt": "Desenvolvido pela Minato Giken e publicado pela Sega em 1994 junto ao original de Mega Drive da Treasure, Dynamite Headdy acompanha um herói marionete que tenta impedir o tirano Dark Demon de destruir seu mundo teatral. Headdy ataca e se pendura por ganchos arremessando a própria cabeça com mola, trocando-a por poderes como chamas, aspiração ou bombas. A edição de Game Gear adapta o desenho das fases ao formato portátil sem perder o humor e a criatividade dos chefes.",
+  "trivia_en": "In Brazil, Tectoy converted the Game Gear code of Dynamite Headdy into an official Master System cartridge in 1998—one of the rarest regional adaptations of the game.",
+  "trivia_pt": "No Brasil, a Tectoy adaptou o código do Game Gear de Dynamite Headdy para lançar uma versão oficial em cartucho para o Master System em 1998.",
+  "x_to_y": [
+    {
+      "game": "Gunstar Heroes (Game Gear)",
+      "reason_en": "Another dazzling Treasure Mega Drive masterpiece shrunk down with surprising care for the Game Gear.",
+      "reason_pt": "Outra obra-prima da Treasure no Mega Drive reduzida com cuidado surpreendente para o Game Gear.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ristar (Game Gear)",
+      "reason_en": "Stretchable-arm Sega platforming sharing the same colorful, toybox-like boss creativity.",
+      "reason_pt": "Plataforma colorido da Sega com braços elásticos e chefes igualmente criativos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dynamite Headdy (Mega Drive)",
+      "reason_en": "Treasure's full 16-bit puppet-show spectacle with every eccentric boss and secret stage intact.",
+      "reason_pt": "O espetáculo completo em 16-bit da Treasure com todos os chefes excêntricos e fases secretas.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Dynamite Headdy",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

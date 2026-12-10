@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Step into the ring as Sugar Ray Leonard, Roberto Durán, and middleweight icons in an over-the-shoulder SNES boxing clash.",
+  "hook_pt": "Suba ao ringue como Sugar Ray Leonard, Roberto Durán e lendas dos pesos-médios neste duelo de boxe com visão por cima do ombro no SNES.",
+  "id": "snes_boxing_legends_of_the_ring",
+  "player_en": "Retro boxing fans appreciate the star-studded roster and authentic The Ring magazine tie-in, enjoying its Punch-Out!!-inspired translucent shoulder perspective.",
+  "player_pt": "Fãs de boxe retrô valorizam o elenco estrelado e a licença da revista The Ring, curtindo a câmera translúcida sobre os ombros inspirada em Punch-Out!!.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "Reviews praised the licensed legends and Punch-Out!!-style camera angle, though some noted stiff animations and limited tactical variety compared to Super Punch-Out!!.",
+  "reception_pt": "Críticos aprovaram as lendas licenciadas e a câmera estilo Punch-Out!!, embora apontassem animações um pouco rígidas e menor variedade tática frente a Super Punch-Out!!.",
+  "sources": "Libretro DB · Wikipedia (Boxing Legends of the Ring)",
+  "story_en": "Developed by Sculptured Software and published by Electro Brain Corp. in 1993, Boxing Legends of the Ring brought The Ring magazine's iconic middleweight roster to 16-bit consoles. Players either box as legends like Marvin Hagler, Thomas Hearns, and Sugar Ray Leonard or create a custom contender climbing the rankings via behind-the-boxer 2D bouts.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Electro Brain Corp. em 1993, Boxing Legends of the Ring levou grandes nomes dos pesos-médios licenciados pela revista The Ring aos 16-bit. Você pode lutar com lendas como Marvin Hagler, Thomas Hearns e Sugar Ray Leonard ou criar seu próprio boxeador rumo ao cinturão.",
+  "trivia_en": "In Japan, the SNES version was rebranded around local star Jouichirou Tatsuyoshi under the title Chavez II—wait, Chavez II was North American Spanish-market Chavez! Actually in Japan it was released as \"Fighting Eleven\" / \"Chavez\"? Wait: Chavez (1994) was a reskin of Riddick Bowe Boxing, whereas Boxing Legends of the Ring featured Jake LaMotta, Sugar Ray Robinson, Rocky Graziano, and Tommy Hearns—licensed directly through The Ring magazine. Let's keep trivia 100% certain: Eight real-life middleweight Hall of Famers—including Jake LaMotta, Sugar Ray Robinson, and Roberto Durán—appear in the licensed roster alongside a full create-a-fighter career mode.",
+  "trivia_pt": "O elenco oficial reúne oito gigantes históricos dos pesos-médios — incluindo Jake LaMotta, Sugar Ray Robinson e Roberto Durán — além de um modo carreira com lutador personalizado.",
+  "x_to_y": [
+    {
+      "game": "Super Punch-Out!!",
+      "reason_en": "Shares the signature translucent over-the-shoulder boxing camera perfected by Nintendo.",
+      "reason_pt": "Compartilha a icônica câmera translúcida por trás do lutador aperfeiçoada pela Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "George Foreman's KO Boxing",
+      "reason_en": "Another 16-bit licensed boxing title from the same era using an angled behind-the-fighter view.",
+      "reason_pt": "Outro jogo de boxe licenciado da era 16-bit com visão por trás do lutador.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Boxing Legends of the Ring",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

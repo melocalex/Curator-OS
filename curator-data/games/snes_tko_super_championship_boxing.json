@@ -1,0 +1,36 @@
+{
+  "dev": "Sting Entertainment",
+  "genre": "Sports",
+  "hook_en": "Step between the ropes in Sting's technical 16-bit boxing sim featuring over-the-shoulder perspective and crisp counterpunching.",
+  "hook_pt": "Suba ao ringue neste técnico simulador de boxe em 16 bits da Sting com visão sobre os ombros e contragolpes precisos.",
+  "id": "snes_tko_super_championship_boxing",
+  "player_en": "Boxing purists appreciate its tactical stamina management, semi-transparent fighter perspective, and punchier pace than typical button-mashers.",
+  "player_pt": "Puristas do boxe apreciam o controle tático de fôlego, a perspectiva semitransparente do lutador e o ritmo mais estratégico que o de jogos de apertar botões sem pensar.",
+  "pub": "SOFEL Co., Ltd.",
+  "reception_en": "Earned respectable reviews for attempting an authentic, methodical boxing simulation with a Punch-Out!!-style rear view and solid two-player action.",
+  "reception_pt": "Conquistou avaliações respeitáveis por buscar uma simulação de boxe metódica com visão traseira no estilo Punch-Out!! e bom modo para dois jogadores.",
+  "sources": "Libretro DB · Wikipedia (TKO Super Championship Boxing)",
+  "story_en": "Developed by Sting Entertainment and published by SOFEL (releasing in Japan in 1992 and Western markets in 1993), TKO Super Championship Boxing puts players inside the ring from a behind-the-boxer perspective. Rather than pure arcade button-mashing, bouts emphasize blocking, dodging, reading tells, and timing jabs, hooks, and uppercuts before stamina runs dry. Players train attributes between fights as they climb the rankings toward the world title.",
+  "story_pt": "Desenvolvido pela Sting Entertainment e publicado pela SOFEL (lançado no Japão em 1992 e no Ocidente em 1993), TKO Super Championship Boxing coloca o jogador no ringue com câmera atrás do lutador. Em vez de esmagar botões sem parar, as lutas valorizam bloqueios, esquivas, leitura de movimentos e o momento certo para jabs, ganchos e cruzados antes que o fôlego acabe. Entre os combates, o atleta evolui atributos rumo ao cinturão mundial.",
+  "trivia_en": "Japanese boxing champion Jirō Matsushima graced the original Japanese cover art of Kentou-Ou World Champion years before winning his national bantamweight title in 1997.",
+  "trivia_pt": "O boxeador japonês Jirō Matsushima estampou a capa original japonesa de Kentou-Ou World Champion anos antes de conquistar o título nacional peso-galo em 1997.",
+  "x_to_y": [
+    {
+      "game": "Super Punch-Out!!",
+      "reason_en": "Nintendo's premier behind-the-fighter SNES boxing classic with arcade flair.",
+      "reason_pt": "O maior clássico de boxe do SNES com câmera traseira e personalidade arcade inconfundível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Riddick Bowe Boxing",
+      "reason_en": "Shares a similar behind-the-shoulders 16-bit boxing angle and stamina focus.",
+      "reason_pt": "Compartilha o ângulo sobre os ombros nos 16 bits e o foco na resistência durante os rounds.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "TKO Super Championship Boxing",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

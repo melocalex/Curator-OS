@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Educational",
+  "hook_en": "Draw, animate, and score your own Looney Tunes cartoons right on your Super Nintendo!",
+  "hook_pt": "Desenhe, anime e crie trilhas para seus próprios desenhos Looney Tunes direto no Super Nintendo!",
+  "id": "snes_acme_animation_factory",
+  "player_en": "90s creative kids remember posing Bugs Bunny and Daffy Duck stamps—and sneaking in breaks on its bonus puzzles.",
+  "player_pt": "Crianças criativas dos anos 90 lembram de animar carimbos do Pernalonga e Patolino — e relaxar nos puzzles bônus.",
+  "pub": "Sunsoft",
+  "reception_en": "Viewed as a fun, kid-friendly Looney Tunes answer to Mario Paint, though tight cartridge memory kept animated clips short.",
+  "reception_pt": "Visto como uma resposta divertida dos Looney Tunes a Mario Paint, embora a memória limitada do cartucho restringisse a duração das animações.",
+  "sources": "Libretro DB · Wikipedia (Acme Animation Factory) · Wikipedia PT",
+  "story_en": "Published by Sunsoft (debuting in late 1994 and reaching wider shelves into 1995), ACME Animation Factory turns the Super Nintendo into a miniature cartoon studio starring Bugs Bunny, Daffy Duck, and friends. Players draw cels, arrange character animations, mix sound effects, and compose custom music tracks.",
+  "story_pt": "Publicado pela Sunsoft (estreando no fim de 1994 e chegando a mais mercados em 1995), ACME Animation Factory transforma o Super Nintendo em um estúdio de animação com Pernalonga, Patolino e turma. O jogador desenha quadros, monta animações, aplica efeitos sonoros e compõe músicas próprias.",
+  "trivia_en": "Fully compatible with the Super NES Mouse, it also packs two built-in minigames—solitaire and a tile puzzle—for creative breaks.",
+  "trivia_pt": "Totalmente compatível com o Super NES Mouse, o cartucho ainda inclui dois minijogos — paciência e quebra-cabeça de peças — para variar entre as criações.",
+  "x_to_y": [
+    {
+      "game": "Mario Paint",
+      "reason_en": "Nintendo's iconic mouse-driven SNES drawing and music powerhouse.",
+      "reason_pt": "O icônico estúdio de desenho e música do SNES com mouse da Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "sega_wacky_worlds_creativity_studio",
+      "reason_en": "Sega's Genesis sticker-and-animation sandbox featuring Sonic stamps.",
+      "reason_pt": "O estúdio criativo da Sega no Mega Drive com carimbos animados do Sonic.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "ACME Animation Factory",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

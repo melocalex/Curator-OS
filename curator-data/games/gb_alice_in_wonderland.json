@@ -1,0 +1,37 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Platform",
+  "hook_en": "Tumble down the rabbit hole in a colorful 2000 Game Boy Color adaptation of Disney's animated classic.",
+  "hook_pt": "Caia na toca do coelho nesta colorida adaptação de 2000 para Game Boy Color do clássico animado da Disney.",
+  "id": "gb_alice_in_wonderland",
+  "player_en": "Admired by GBC collectors for its expressive Disney sprite animation and varied mini-game pacing.",
+  "player_pt": "Admirado por colecionadores de GBC pelas animações expressivas da Disney e pelo ritmo variado com minijogos.",
+  "pub": "Nintendo",
+  "reception_en": "Well-regarded as one of Digital Eclipse's more polished licensed Game Boy Color titles, capturing the whimsy of the 1951 film.",
+  "reception_pt": "Bem avaliado como um dos títulos licenciados mais caprichados da Digital Eclipse no Game Boy Color, capturando o encanto do filme de 1951.",
+  "release_date": "2000",
+  "sources": "Nintendo Catalog · Digital Eclipse Historical Archives",
+  "story_en": "Developed by Digital Eclipse and published by Nintendo in 2000 for the Game Boy Color, Alice in Wonderland adapts Disney's 1951 animated feature. Players guide Alice through Wonderland's whimsical landscapes, shrinking and growing to solve puzzles while tackling themed challenges like croquet with the Queen of Hearts.",
+  "story_pt": "Desenvolvido pela Digital Eclipse e publicado pela Nintendo em 2000 para o Game Boy Color, Alice in Wonderland adapta o longa animado da Disney de 1951. Os jogadores guiam Alice pelos cenários fantásticos do País das Maravilhas, encolhendo e crescendo para superar obstáculos e encarando desafios como o críquete com a Rainha de Copas.",
+  "trivia_en": "Despite sharing a title with the 2010 Wii/DS tie-in to Tim Burton's movie, this 2000 handheld release is a completely separate game based on the 1951 cartoon.",
+  "trivia_pt": "Embora compartilhe o título com o jogo de 2010 para Wii e DS inspirado no filme de Tim Burton, esta edição portátil de 2000 é um jogo totalmente diferente baseado no desenho de 1951.",
+  "x_to_y": [
+    {
+      "game": "Mickey's Racing Adventure (GBC)",
+      "reason_en": "Another charming Nintendo-published Disney release on the Game Boy Color.",
+      "reason_pt": "Outro lançamento encantador da Disney publicado pela Nintendo no Game Boy Color.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Little Mermaid II: Pinball Frenzy (GBC)",
+      "reason_en": "A fellow polished Disney GBC title released during the same 2000 wave.",
+      "reason_pt": "Outro título bem acabado da Disney lançado para Game Boy Color na mesma safra de 2000.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Alice in Wonderland",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

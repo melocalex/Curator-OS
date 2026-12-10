@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Racing",
+  "hook_en": "Race across Hollywood and tackle wacky mini-games as Disney's cartoon cop bobcat on the Genesis.",
+  "hook_pt": "Corra por Hollywood e encare minijogos malucos na pele do policial felino da Disney no Mega Drive.",
+  "id": "sega_bonkers",
+  "player_en": "Retro Disney fans fondly remember its Saturday-morning cartoon energy and varied chase stages, even if a few mini-games spike sharply in difficulty.",
+  "player_pt": "Fãs da Disney nostálgicos curtem o clima de desenho das manhãs de sábado e a variedade de perseguições, mesmo com alguns minijogos bem exigentes.",
+  "pub": "Sega",
+  "reception_en": "Critics noted its bright animation and variety of mini-game scenarios in 1994, though some felt the collection felt lighter than flagship Sega platformers.",
+  "reception_pt": "A crítica destacou a animação colorida e a variedade de situações em 1994, embora alguns tenham achado o pacote mais curto do que os grandes títulos de plataforma da Sega.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Sega in 1994 during Disney's golden 16-bit partnership, Bonkers adapts The Disney Afternoon animated series starring rookie bobcat officer Bonkers D. Bobcat. Rather than a single-style platformer, the Genesis game strings together fast-paced chase sequences, driving segments, and arcade mini-games—explaining why databases sometimes classify it under racing or action—as Bonkers rounds up cartoon criminals like the Collector and Mad Hatter.",
+  "story_pt": "Publicado pela Sega em 1994 durante a fase áurea da parceria com a Disney, Bonkers adapta o desenho animado estrelado pelo lince policial Bonkers D. Bobcat. Em vez de seguir apenas plataforma tradicional, a edição de Mega Drive costura perseguições em alta velocidade, trechos de direção e minijogos de ação — motivo pelo qual bancos de dados o listam ora em corrida, ora em ação — para capturar vilões cartunescos.",
+  "trivia_en": "Despite sharing a name and cartoon license, the Genesis Bonkers is completely different from Capcom's Super Nintendo side-scroller of the same year.",
+  "trivia_pt": "Apesar do mesmo nome e licença, o Bonkers de Mega Drive é um jogo totalmente diferente da versão de plataforma lançada pela Capcom no Super Nintendo no mesmo ano.",
+  "x_to_y": [
+    {
+      "game": "QuackShot starring Donald Duck",
+      "reason_en": "Another vibrant Sega-published Disney 16-bit adventure bursting with Saturday-morning charm.",
+      "reason_pt": "Outra aventura vibrante da Disney publicada pela Sega nos 16 bits, transbordando carisma de desenho animado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Taz-Mania",
+      "reason_en": "Delivers similarly snappy cartoon slapstick and brisk 16-bit chase sequences on the Genesis.",
+      "reason_pt": "Entrega humor cartunesco ágil e perseguições igualmente velozes no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Bonkers",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sanritsu Denki",
+  "genre": "Action",
+  "hook_en": "Quick-draw your six-shooter as an Old West sheriff guarding twelve bank doors—just don't shoot the innocent townsfolk!",
+  "hook_pt": "Saque rápido como um xerife do Velho Oeste vigiando doze portas de banco—só cuidado para não atirar nos clientes inocentes!",
+  "id": "SMS_bank_panic",
+  "player_en": "High-score chasers adore its razor-sharp reaction loop, where a split-second misread sends a civilian flying instead of a bandit.",
+  "player_pt": "Caçadores de recorde adoram o ritmo frenético de reflexos, em que um segundo de distração faz você confundir um cliente com um bandido.",
+  "pub": "Sega",
+  "reception_en": "Praised as an addictive arcade port that captured the tension and crisp quick-draw simplicity of Sanritsu Denki's 1984 coin-op.",
+  "reception_pt": "Elogiado como um port viciante que preservou perfeitamente a tensão e a simplicidade direta do fliperama de 1984 da Sanritsu Denki.",
+  "sources": "Libretro DB · Wikipedia (Bank Panic)",
+  "story_en": "Originally released in arcades by Sanritsu Denki and Sega in 1984, Bank Panic reached the Master System as a fast-paced reflex shooter. Rotating left and right across a circular twelve-door bank lobby, the sheriff blasts masked robbers the instant they draw while letting honest citizens make deposits.",
+  "story_pt": "Lançado originalmente nos fliperamas pela Sanritsu Denki e Sega em 1984, Bank Panic chegou ao Master System como um desafio puro de reflexos. Girando entre doze portas de um banco circular, o xerife precisa abater bandidos mascarados antes que atirem enquanto deixa os moradores depositarem dinheiro.",
+  "trivia_en": "Shooting the hats off cheeky civilians who pop in wearing multiple stacked caps rewards a classic bonus sequence!",
+  "trivia_pt": "Atirar nos chapéus empilhados de certos clientes brincalhões rende bônus extras bem característicos do fliperama!",
+  "x_to_y": [
+    {
+      "game": "Gangster Town (SMS)",
+      "reason_en": "Swaps the Wild West for 1920s gangsters in another Sega arcade-style target shooter.",
+      "reason_pt": "Troca o Velho Oeste pelos gângsteres dos anos 1920 em outro tiroteio estilo arcade da Sega.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wanted (SMS)",
+      "reason_en": "Keeps the cowboy shootout theme alive with Light Phaser gunplay across dusty saloons.",
+      "reason_pt": "Mantém o clima de faroeste em duelos com a Light Phaser por saloons e cidades empoeiradas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1987",
+  "title": "Bank Panic",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

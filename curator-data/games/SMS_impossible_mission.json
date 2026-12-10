@@ -1,0 +1,36 @@
+{
+  "dev": "Epyx / Tiertex",
+  "genre": "Action",
+  "hook_en": "'Stay awhile... stay forever!' Infiltrate a mad scientist's robot-guarded bunker and crack the code before six hours run out.",
+  "hook_pt": "'Fique um pouco... fique para sempre!' Infiltre-se no complexo cheio de robôs de um cientista louco e decifre o código antes do fim do prazo.",
+  "id": "SMS_impossible_mission",
+  "player_en": "Retro fans revere Dennis Caswell's espionage formula, though seasoned players warn about an infamous PAL Master System bug that makes one room unbeatable without fixes.",
+  "player_pt": "Fãs respeitam muito a fórmula clássica de espionagem, mas veteranos sempre alertam sobre o famoso bug da versão europeia que impedia de zerar o jogo original.",
+  "pub": "U.S. Gold",
+  "reception_en": "The original 1984 design is celebrated as a landmark blend of platforming and puzzle-adventure, though the U.S. Gold Master System port drew flak for a game-breaking bug.",
+  "reception_pt": "O design original de 1984 é celebrado como marco entre plataforma e quebra-cabeça, embora o port da U.S. Gold no Master System tenha sofrido críticas por um erro grave de progressão.",
+  "sources": "Libretro DB · Wikipedia (Impossible Mission) · Wikipedia PT",
+  "story_en": "Originally written by Dennis Caswell for Epyx on the Commodore 64 in 1984 and ported to the Master System by U.S. Gold, Impossible Mission pioneered stealth-puzzle platforming. Playing a secret agent racing a six-hour countdown, you somersault over laser-firing droids, search furniture for punch-card fragments, and hack Elvin Atombender's terminals.",
+  "story_pt": "Criado por Dennis Caswell para a Epyx no Commodore 64 em 1984 e adaptado pela U.S. Gold ao Master System, Impossible Mission foi pioneiro ao unir plataforma e quebra-cabeça. Na pele de um agente secreto com seis horas no relógio, você salta sobre robôs patrulheiros e vasculha móveis para montar cartões de acesso contra Elvin Atombender.",
+  "trivia_en": "A notorious programming oversight in the European Master System release hid a required puzzle piece inside an unsearchable terminal, making the game unwinnable!",
+  "trivia_pt": "Um erro famoso de programação na versão europeia de Master System colocou uma peça obrigatória em um terminal inacessível, tornando o jogo impossível de zerar!",
+  "x_to_y": [
+    {
+      "game": "Montezuma's Revenge (SMS)",
+      "reason_en": "Another tough 1980s home-computer action-puzzle platformer ported to Sega's 8-bit console.",
+      "reason_pt": "Outro clássico desafiador dos computadores dos anos 80 adaptado ao console 8-bits da Sega.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "James Bond 007 - The Duel (SMS)",
+      "reason_en": "Shares the secret-agent infiltration theme with gunplay and multi-floor rescues.",
+      "reason_pt": "Mantém o tema de infiltração secreta com tiroteios e resgates em complexos inimigos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Impossible Mission",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

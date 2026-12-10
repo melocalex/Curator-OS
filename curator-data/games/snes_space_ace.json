@@ -1,0 +1,36 @@
+{
+  "dev": "Oxford Digital Enterprises",
+  "genre": "Action",
+  "hook_en": "Command Ace in a frantic sci-fi cartoon adventure where split-second timing is the only shield against Borf's Infanto-Ray.",
+  "hook_pt": "Comande Ace em uma aventura animada frenética de ficção científica onde reflexos imediatos são sua única defesa contra o raio infantilizador de Borf.",
+  "id": "snes_space_ace",
+  "player_en": "Retro players view the SNES port as a notorious curiosity—far removed from Don Bluth's LaserDisc cartoon, yet remembered for its punishing platforming and nostalgic charm.",
+  "player_pt": "Jogadores retrô encaram o port de SNES como uma curiosidade famosa — bem distante da animação em LaserDisc de Don Bluth, mas lembrado pela dificuldade implacável e charme nostálgico.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "While the 1983 arcade original dazzled with theatrical animation, the 1994 SNES adaptation received largely negative reviews for awkward controls, steep difficulty, and stripping away the full-motion video format.",
+  "reception_pt": "Enquanto o arcade original de 1983 impressionava pela animação cinematográfica, a adaptação de SNES de 1994 recebeu críticas majoritariamente negativas pelos controles travados, dificuldade punitiva e perda do formato FMV.",
+  "sources": "Libretro DB · Wikipedia (Space Ace) · Wikipedia PT",
+  "story_en": "Originally a 1983 LaserDisc arcade hit created by Don Bluth's studio as a sci-fi follow-up to Dragon's Lair, Space Ace tasks hero Dexter—transformed into the boyish Ace—with rescuing Kimberly from Commander Borf. Because the 16-bit SNES cartridge couldn't hold full-motion video, Oxford Digital Enterprises rebuilt the 1994 port from scratch as a traditional side-scrolling action-platformer. Players run, leap, and shoot through alien stages while occasionally triggering Ace's muscular 'Energize' form.",
+  "story_pt": "Originalmente um sucesso de arcade em LaserDisc de 1983 criado pelo estúdio de Don Bluth após Dragon's Lair, Space Ace acompanha Dexter — transformado no jovem Ace — tentando resgatar Kimberly do Comandante Borf. Como o cartucho de 16 bits do SNES não comportava vídeos em FMV, a Oxford Digital Enterprises reconstruiu a versão de 1994 do zero como um jogo tradicional de ação e plataforma lateral. O jogador corre, salta e atira por fases alienígenas enquanto ativa temporariamente a forma musculosa 'Energize'.",
+  "trivia_en": "Don Bluth and his animators handled the original arcade voice acting themselves to keep production costs down, with Bluth voicing Commander Borf.",
+  "trivia_pt": "Don Bluth e seus animadores gravaram as vozes do arcade original por conta própria para reduzir custos, com o próprio Bluth dublando o vilão Comandante Borf.",
+  "x_to_y": [
+    {
+      "game": "Dragon's Lair",
+      "reason_en": "Don Bluth's medieval LaserDisc classic that received a similarly reimagined SNES platformer port.",
+      "reason_pt": "O clássico medieval em LaserDisc de Don Bluth que também ganhou uma versão reimaginada como plataforma no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Flashback",
+      "reason_en": "Delivers cinematic sci-fi action-platforming on SNES with far smoother animation and controls.",
+      "reason_pt": "Entrega ação e plataforma sci-fi cinematográfica no SNES com animação e controles muito mais fluidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Space Ace",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

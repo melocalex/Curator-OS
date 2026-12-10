@@ -1,0 +1,43 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Beat'em Up",
+  "hook_en": "Uncover a canceled 1994 pulp-hero brawler starring Alec Baldwin's crimefighter, rescued only as a playable prototype.",
+  "hook_pt": "Descubra um beat 'em up cancelado de 1994 estrelado pelo justiceiro pulp de Alec Baldwin, preservado apenas em protótipo jogável.",
+  "id": "snes_the_shadow",
+  "player_en": "Preservationists and beat-'em-up collectors value the leaked prototype as a fascinating time capsule of mid-90s movie tie-ins, noting its solid visual atmosphere despite rough edges.",
+  "player_pt": "Preservacionistas e colecionadores encaram o protótipo vazado como uma cápsula do tempo curiosa dos licenciados dos anos 90, destacando o bom clima sombrio apesar das arestas inacabadas.",
+  "pub": "Ocean Software",
+  "reception_en": "Previewed in gaming magazines in 1994, The Shadow never saw retail release after the feature film underperformed commercially, leaving its SNES build known only through archival prototypes.",
+  "reception_pt": "Apresentado em prévias de revistas em 1994, The Shadow acabou não chegando às lojas após o fraco desempenho do filme nas bilheterias, ficando conhecido apenas por protótipos arquivados.",
+  "release_date": "1994 (Unreleased)",
+  "sources": "Wikipedia (The Shadow (video game)) · SNES Preservation Archives",
+  "story_en": "Developed by Ocean Software to tie into Universal's 1994 pulp adventure film starring Alec Baldwin, The Shadow was planned as a side-scrolling beat 'em up for the Super Nintendo. Players stalk 1930s New York alleys, battle Shiwan Khan's henchmen, and harness The Shadow's trademark twin pistols and psychic cloud-men powers. Although previewed heavily in 1994 print magazines, Ocean canceled the release before launch, and playable prototype ROMs only surfaced years later through community preservation.",
+  "story_pt": "Desenvolvido pela Ocean Software para acompanhar o filme de aventura pulp da Universal de 1994 estrelado por Alec Baldwin, The Shadow foi planejado como um beat 'em up lateral para o Super Nintendo. O jogador percorre becos da Nova York dos anos 1930 enfrentando capangas de Shiwan Khan com as pistolas gêmeas e os poderes hipnóticos do herói. Embora bastante divulgado em revistas de 1994, o projeto foi cancelado antes do lançamento, e protótipos jogáveis só surgiram anos depois graças à preservação da comunidade.",
+  "trivia_en": "The Shadow holds a unique place in SNES trivia as one of several near-complete 1994 licensed brawlers canned when its movie adaptation flopped at the box office.",
+  "trivia_pt": "The Shadow ocupa um lugar curioso na história do SNES como um dos vários jogos licenciados quase prontos de 1994 cancelados após o fracasso comercial do filme nos cinemas.",
+  "x_to_y": [
+    {
+      "game": "Batman Returns",
+      "reason_en": "Konami's polished SNES movie tie-in brawler delivering moody 1930s-style Gotham alley action.",
+      "reason_pt": "O excelente beat 'em up licenciado da Konami no SNES com clima sombrio de becos urbanos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Phantom 2040",
+      "reason_en": "Another 16-bit pulp-comic hero adaptation blending action stages and grappling-hook traversal.",
+      "reason_pt": "Outra adaptação de herói clássico dos quadrinhos em 16 bits combinando ação e gancho de escalada.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Judge Dredd",
+      "reason_en": "Dark mid-90s comic-film action platformer sharing gritty urban visuals.",
+      "reason_pt": "Plataforma de ação sombrio dos anos 90 baseado em quadrinhos e cinema com estética urbana pesada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Shadow",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

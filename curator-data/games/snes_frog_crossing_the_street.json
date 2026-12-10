@@ -1,0 +1,37 @@
+{
+  "dev": "Homebrew / Community",
+  "genre": "Action / Arcade",
+  "hook_en": "Hop across roaring traffic and perilous lanes in this retro-inspired tribute to classic street-crossing arcade action.",
+  "hook_pt": "Salte entre carros em alta velocidade e pistas traiçoeiras nesta homenagem retrô aos clássicos arcade de travessia de rua.",
+  "id": "snes_frog_crossing_the_street",
+  "player_en": "Arcade purists treat it as a quick bite-sized score chaser built for instant pick-up-and-play nostalgia.",
+  "player_pt": "Puristas de fliperama o encaram como um rápido passatempo de pontuação, feito para nostalgia instantânea.",
+  "pub": "Homebrew / Unlicensed",
+  "reception_en": "As a niche homebrew/fan project rather than a commercial retail cartridge, it was not covered by 1990s gaming magazines.",
+  "reception_pt": "Por se tratar de um projeto independente/homebrew fora do circuito comercial, não recebeu cobertura nas revistas de games dos anos 90.",
+  "release_date": "Unknown",
+  "sources": "Libretro DB",
+  "story_en": "Frog Crossing the Street is an unofficial, Frogger-inspired SNES homebrew title built around the timeless goal of guiding a frog safely through lanes of oncoming traffic. Stripped down to pure arcade timing, every hop tests your patience and split-second pattern reading.",
+  "story_pt": "Frog Crossing the Street é um título homebrew não oficial para SNES inspirado em Frogger, focado no desafio atemporal de guiar um sapo em segurança por pistas cheias de tráfego. Direto ao ponto, cada salto testa sua paciência e leitura instantânea de padrões.",
+  "trivia_en": "Simple street-crossing arcade clones have long served as classic rite-of-passage projects for 65816 assembly and SNES homebrew programmers.",
+  "trivia_pt": "Clones simples de travessia de rua servem há décadas como projeto clássico de aprendizado para programadores de homebrew e assembly 65816 no SNES.",
+  "x_to_y": [
+    {
+      "game": "Frogger",
+      "reason_en": "The official 1998 Majesco SNES release of Konami's immortal 1981 arcade original.",
+      "reason_pt": "O lançamento oficial da Majesco no SNES em 1998 do imortal clássico arcade de 1981 da Konami.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Bust-A-Move",
+      "reason_en": "Simple, timeless arcade pattern reading you can jump into in seconds.",
+      "reason_pt": "Leitura de padrões atemporal de fliperama para jogar em questão de segundos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Frog crossing the street",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

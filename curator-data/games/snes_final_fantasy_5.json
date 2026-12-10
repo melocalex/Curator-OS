@@ -1,0 +1,43 @@
+{
+  "dev": "Square",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Mix and match over twenty iconic jobs in Square's endlessly replayable crystal epic—a milestone of tactical party customization.",
+  "hook_pt": "Misture mais de vinte classes icônicas neste épico dos cristais da Square, um marco absoluto de personalização tática e fator replay.",
+  "id": "snes_final_fantasy_5",
+  "player_en": "Strategy-minded fans adore the Job System and the annual \"Four Job Fiesta\" community challenge that keeps its combat fresh decades later.",
+  "player_pt": "Fãs de estratégia adoram o sistema de Jobs e o desafio comunitário anual \"Four Job Fiesta\", que mantém o combate fascinante décadas depois.",
+  "pub": "Square",
+  "reception_en": "A massive commercial hit in Japan in 1992, it later earned widespread Western acclaim through fan translations and official ports for its deep job mechanics.",
+  "reception_pt": "Sucesso comercial estrondoso no Japão em 1992, conquistou aclamação no Ocidente via traduções de fãs e relançamentos oficiais pela profundidade do sistema de classes.",
+  "release_date": "1992-12-06",
+  "sources": "Wikipedia (Final Fantasy V)",
+  "story_en": "Directed by Hironobu Sakaguchi for the Super Famicom in 1992, Final Fantasy V refined the Job System from Final Fantasy III, letting Bartz and his companions learn abilities from 22 jobs and equip them across classes. Combining this flexibility with Active Time Battle combat and a lighthearted adventure across merged worlds, it prioritized gameplay depth over grim melodrama.",
+  "story_pt": "Dirigido por Hironobu Sakaguchi para o Super Famicom em 1992, Final Fantasy V aprimorou o sistema de classes de FFIII, permitindo que Bartz e seus aliados dominassem 22 profissões e combinassem habilidades entre elas. Unindo essa liberdade ao combate Active Time Battle e a uma jornada de tom aventuresco, o título priorizou a profundidade mecânica.",
+  "trivia_en": "Skipped for an official SNES localization in the 1990s, it became one of the earliest full-length RPGs completed by the fan-translation community in 1998.",
+  "trivia_pt": "Deixado de fora das localizações oficiais do SNES nos anos 90, tornou-se um dos primeiros RPGs completos traduzidos pela comunidade de fãs em 1998.",
+  "x_to_y": [
+    {
+      "game": "Final Fantasy III (VI)",
+      "reason_en": "The next SNES entry, trading job customization for an expansive 14-character ensemble and Esper magic.",
+      "reason_pt": "O capítulo seguinte no SNES, trocando a customização de classes por um elenco de 14 heróis e magias de Espers.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fantasy II (IV)",
+      "reason_en": "Its immediate predecessor, introducing the Active Time Battle engine that Final Fantasy V perfected.",
+      "reason_pt": "Seu antecessor imediato, que estreou o motor Active Time Battle aperfeiçoado em Final Fantasy V.",
+      "type": "series"
+    },
+    {
+      "game": "Bravely Default",
+      "reason_en": "A spiritual successor that directly inherits Final Fantasy V's flexible job-and-ability mixing formula.",
+      "reason_pt": "Um sucessor espiritual que herda diretamente a fórmula flexível de mistura de classes e habilidades de Final Fantasy V.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "FINAL FANTASY 5",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

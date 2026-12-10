@@ -1,0 +1,42 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Action",
+  "hook_en": "Blast through grid-based arenas as Bomberman—or Wario in the West—in this explosive handheld showdown.",
+  "hook_pt": "Exploda arenas em grade no papel de Bomberman — ou de Wario no Ocidente — neste confronto portátil explosivo.",
+  "id": "gb_bomberman_gb",
+  "player_en": "Retro fans love its Super Game Boy four-player multiplayer support and quirky regional crossover twist.",
+  "player_pt": "Fãs retrô adoram o suporte para quatro jogadores via Super Game Boy e a curiosa troca de personagens entre regiões.",
+  "pub": "Hudson Soft / Nintendo",
+  "reception_en": "Critics praised its sharp multiplayer action and Super Game Boy enhancements, though the localized Wario crossover drew mixed curiosity from series purists.",
+  "reception_pt": "A crítica elogiou a ação multiplayer afiada e os recursos do Super Game Boy, embora o crossover com Wario tenha despertado curiosidade mista entre os puristas.",
+  "sources": "Libretro DB · Wikipedia (Wario Blast: Featuring Bomberman!)",
+  "story_en": "Released in Japan in August 1994 as Bomberman GB, this maze-action entry introduced special power-up abilities like dashing and mega-bombs to Nintendo's handheld. When Nintendo published the game in North America and Europe later that year as Wario Blast: Featuring Bomberman!, it added Mario's greedy rival Wario as a playable fighter. Players battle through themed zones to defeat rival bombers and towering bosses.",
+  "story_pt": "Lançado no Japão em agosto de 1994 como Bomberman GB, este título de ação em labirintos levou habilidades especiais — como arrancadas e megabombas — ao portátil da Nintendo. Quando a Nintendo o publicou no Ocidente como Wario Blast: Featuring Bomberman!, adicionou o ganancioso Wario como personagem jogável. Os jogadores enfrentam zonas temáticas para derrotar rivais e chefes imponentes.",
+  "trivia_en": "It is actually the second Bomberman title on the Game Boy in Japan, yet the western release rebranded the entire adventure around a Mario universe crossover.",
+  "trivia_pt": "Na verdade, foi o segundo jogo da série no Game Boy japonês, mas a edição ocidental reembalou toda a aventura como um crossover com o universo de Mario.",
+  "x_to_y": [
+    {
+      "game": "Bomberman GB 2",
+      "reason_en": "Continues the handheld Bomberman formula with a treasure-hunting Indiana Jones-inspired theme.",
+      "reason_pt": "Continua a fórmula portátil da série com uma temática de caça ao tesouro inspirada em aventuras clássicas.",
+      "type": "series"
+    },
+    {
+      "game": "Atomic Punk",
+      "reason_en": "The earlier Game Boy Bomberman entry focusing on classic maze-clearing fundamentals.",
+      "reason_pt": "O primeiro título de Bomberman no Game Boy, focado nos fundamentos clássicos da série.",
+      "type": "series"
+    },
+    {
+      "game": "Wario Land: Super Mario Land 3",
+      "reason_en": "Features Wario's signature greedy antics in a celebrated Game Boy platformer from the same year.",
+      "reason_pt": "Traz toda a ganância característica de Wario em um aclamado jogo de plataforma do mesmo ano no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Bomberman GB",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

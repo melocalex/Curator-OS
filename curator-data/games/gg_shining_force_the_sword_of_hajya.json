@@ -1,0 +1,36 @@
+{
+  "dev": "Sonic! Software Planning",
+  "genre": "Strategy",
+  "hook_en": "Lead the Cypress Force across epic grid battles in the first Shining Force portable adventure to reach the West.",
+  "hook_pt": "Lidere a Força de Cipreste em batalhas táticas épicas no primeiro Shining Force portátil lançado no Ocidente.",
+  "id": "gg_shining_force_the_sword_of_hajya",
+  "player_en": "RPG fans treasure its tight battle-to-battle pacing, memorable party promotion system, and lush 8-bit tactical maps—often calling it the Game Gear's finest RPG.",
+  "player_pt": "Fãs de RPG reverenciam o ritmo enxuto de batalha em batalha, o sistema de promoção de classes e os mapas táticos caprichados, elegendo-o o melhor RPG do Game Gear.",
+  "pub": "SEGA",
+  "reception_en": "Widely acclaimed by strategy and RPG critics as a portable triumph, proving deep console-caliber tactical warfare could thrive on Sega's handheld.",
+  "reception_pt": "Amplamente aclamado por críticos de estratégia e RPG como um triunfo portátil, provando que batalhas táticas à altura dos consoles de mesa brilhavam no aparelho da Sega.",
+  "sources": "Libretro DB · Wikipedia (Shining Force: The Sword of Hajya)",
+  "story_en": "Developed by Sonic! Software Planning (later Camelot) and published by Sega in 1993 in Japan and 1994 in North America, Shining Force: The Sword of Hajya is the second portable Gaiden chapter—and the first released in English. Set after the original Shining Force, young warrior Deanna and the Cypress army march to recover the stolen Sword of Hajya from the Iom Empire. Streamlining town wandering into crisp camp menus between battles keeps every pocket session focused on positioning, magic, and leveling up allies.",
+  "story_pt": "Desenvolvido pela Sonic! Software Planning (futura Camelot) e publicado pela Sega em 1993 no Japão e 1994 na América do Norte, Shining Force: The Sword of Hajya é o segundo capítulo portátil Gaiden — e o primeiro localizado em inglês. Ambientado após o Shining Force original, o jovem Deanna e o exército de Cipreste marcham para recuperar a espada sagrada roubada pelo Império Iom. Ao trocar longas caminhadas em cidades por menus de acampamento diretos entre os combates, cada partida no portátil foca pura estratégia.",
+  "trivia_en": "Because the first Game Gear entry (Shining Force Gaiden) stayed in Japan, Sega later bundled and remade both portable chapters into English for the Sega CD as Shining Force CD.",
+  "trivia_pt": "Como o primeiro Shining Force Gaiden permaneceu exclusivo do Japão no Game Gear, a Sega reuniu e refez os dois capítulos portáteis em inglês no Sega CD como Shining Force CD.",
+  "x_to_y": [
+    {
+      "game": "Crystal Warriors (Game Gear)",
+      "reason_en": "Sega's earlier handheld turn-based fantasy strategy quest with monster taming.",
+      "reason_pt": "O precursor da estratégia tática de fantasia no portátil da Sega, com captura de monstros.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shining Force II (Mega Drive)",
+      "reason_en": "Camelot's sprawling 16-bit tactical RPG masterwork with full town exploration.",
+      "reason_pt": "A grandiosa obra-prima tática de 16-bit do mesmo estúdio, com exploração completa de cidades.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Shining Force - The Sword of Hajya",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

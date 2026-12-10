@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "A generic Game Boy catalog entry representing classic World Wrestling Federation ring action on Nintendo's handheld.",
+  "hook_pt": "Um registro genérico de catálogo para Game Boy ligado aos clássicos combates da World Wrestling Federation no portátil.",
+  "id": "gb_wwf_wrestling",
+  "player_en": "Archivists usually cross-reference generic titles like this against official LJN or THQ releases such as WWF Superstars or King of the Ring.",
+  "player_pt": "Colecionadores costumam cruzar títulos genéricos assim com lançamentos oficiais da LJN ou THQ, como WWF Superstars ou King of the Ring.",
+  "pub": "Unknown",
+  "reception_en": "No standalone critical reception applies to this unstandardized label; historical reviews belong to the specific official WWF Game Boy releases.",
+  "reception_pt": "Não há recepção crítica própria para este rótulo genérico; as análises históricas referem-se aos lançamentos oficiais específicos da WWF no Game Boy.",
+  "sources": "Catalog entry (generic/unverified naming) · Wikipedia (WWE) · Wikipedia PT",
+  "story_en": "Listed simply as \"WWF wrestling\" without developer, publisher, or release year metadata, this entry reflects a generic catalog label rather than a specific numbered release. Throughout the 1990s, the World Wrestling Federation licensed several Game Boy and Game Boy Color cartridges through LJN and THQ, spanning from 1991's WWF Superstars to 1999's WrestleMania 2000. In preservation databases, unspecific labels like this typically mark untagged dumps, regional compilations, or placeholder entries.",
+  "story_pt": "Listado apenas como \"WWF wrestling\", sem dados de desenvolvedora, publicadora ou ano, este registro representa um rótulo genérico de catálogo em vez de um lançamento específico. Ao longo dos anos 90, a World Wrestling Federation licenciou diversos cartuchos de Game Boy e Game Boy Color via LJN e THQ, de WWF Superstars (1991) até WrestleMania 2000 (1999). Em acervos de preservação, nomes genéricos assim costumam indicar dumps sem identificação completa ou coletâneas não padronizadas.",
+  "trivia_en": "WWE—formerly known as the WWF until 2002—has licensed dozens of portable wrestling games across every generation of Nintendo handhelds.",
+  "trivia_pt": "A WWE — chamada de WWF até 2002 — licenciou dezenas de jogos portáteis de luta livre em praticamente todas as gerações de portáteis da Nintendo.",
+  "x_to_y": [
+    {
+      "game": "WWF Superstars (GB)",
+      "reason_en": "The official 1991 Game Boy debut of the WWF license.",
+      "reason_pt": "A estreia oficial da licença WWF no Game Boy em 1991.",
+      "type": "series"
+    },
+    {
+      "game": "WWF King of the Ring (GB)",
+      "reason_en": "Mid-90s portable WWF tournament entry from LJN.",
+      "reason_pt": "Título portátil da WWF dos anos 90 focado em torneio eliminatório.",
+      "type": "series"
+    }
+  ],
+  "year": "Unknown",
+  "title": "WWF wrestling",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

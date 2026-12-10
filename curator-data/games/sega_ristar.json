@@ -1,0 +1,36 @@
+{
+  "dev": "Sonic Team",
+  "genre": "Platformer",
+  "hook_en": "Grab, swing, and meteor-dash across six dazzling planets as Sonic Team's stretch-armed star hero in a late-era Mega Drive masterpiece.",
+  "hook_pt": "Agarre inimigos, balance por alavancas e dispare como um meteoro por seis planetas deslumbrantes nesta obra-prima tardia do Sonic Team.",
+  "id": "sega_ristar",
+  "player_en": "Retro fans hail Ristar as a hidden 16-bit gem, celebrating its tactile grab-based combat, lush color palettes, and infectious Tomoko Sasaki soundtrack.",
+  "player_pt": "Fãs retrô exaltam Ristar como uma joia dos 16 bits, celebrando o combate baseado em agarrões, as paletas vibrantes e a trilha contagiante de Tomoko Sasaki.",
+  "pub": "Sega",
+  "reception_en": "Critics in 1995 warmly praised its gorgeous graphics, imaginative level gimmicks, and polished gameplay, though its commercial impact was muted by the looming Sega Saturn launch.",
+  "reception_pt": "A crítica de 1995 elogiou muito os gráficos deslumbrantes, as mecânicas criativas de cada planeta e o acabamento impecável, embora o lançamento próximo ao Sega Saturn tenha ofuscado suas vendas.",
+  "sources": "Libretro DB · Wikipedia (Ristar)",
+  "story_en": "Crafted by Sonic Team in 1995 during the twilight of the Sega Genesis era, Ristar centers on a heroic shooting star battling the tyrannical Greedy across the Valdi system. Rather than jumping on enemies, Ristar stretches his arms in eight directions to grab foes, swing on poles, and hurl himself like a living projectile. Its vibrant backgrounds and dynamic musical themes pushed the Mega Drive hardware to its technical peak.",
+  "story_pt": "Criado pelo Sonic Team em 1995 no crepúsculo do Mega Drive, Ristar acompanha um herói estelar enfrentando o tirano Greedy pelo sistema planetário de Valdi. Em vez de pular sobre os inimigos, Ristar estica os braços em oito direções para agarrar alvos, balançar em barras e se arremessar como um meteoro vivo. Os cenários exuberantes e a trilha sonora dinâmica levaram o console da Sega ao auge técnico.",
+  "trivia_en": "Ristar evolved from an early discarded Sonic the Hedgehog concept starring a rabbit who grabbed objects with long, extendable ears.",
+  "trivia_pt": "Ristar nasceu de um protótipo inicial descartado de Sonic, protagonizado por um coelho que agarrava objetos e inimigos com orelhas extensíveis.",
+  "x_to_y": [
+    {
+      "game": "Sonic the Hedgehog 2",
+      "reason_en": "Shares Sonic Team's bright 16-bit visual flair and lively Sega mascot charm.",
+      "reason_pt": "Compartilha o brilho visual de 16 bits e o carisma marcante das criações do Sonic Team.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dynamite Headdy",
+      "reason_en": "Pairs inventive grappling/head-launching mechanics with late-era Mega Drive spectacle.",
+      "reason_pt": "Une mecânicas criativas de alcance e arremesso ao espetáculo visual da reta final do Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Ristar",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Full Fat",
+  "genre": "Sports",
+  "hook_en": "Bob, weave, and read telegraphed punches in this Punch-Out!!-inspired arcade boxing showdown.",
+  "hook_pt": "Esquive, leia os movimentos telegrafados e acerte ganchos certeiros neste boxe arcade inspirado em Punch-Out!!.",
+  "id": "gba_punch_king_arcade_boxing",
+  "player_en": "Arcade boxing fans praise its clear Punch-Out!! DNA, giant expressive opponent sprites, and snappy counter-punching rhythm.",
+  "player_pt": "Fãs de boxe arcade elogiam seu DNA evidente de Punch-Out!!, os sprites enormes dos adversários e o ritmo gostoso de contra-ataques.",
+  "pub": "Acclaim",
+  "reception_en": "Earned solid, modest reviews at launch, recognized as a fun handheld tribute to Nintendo's Punch-Out!! formula despite limited depth.",
+  "reception_pt": "Recebeu notas boas e modestas no lançamento, reconhecido como uma homenagem divertida à fórmula de Punch-Out!! no portátil, apesar da profundidade limitada.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by UK studio Full Fat and published by Acclaim Entertainment in 2002, Punch King: Arcade Boxing brings classic behind-the-boxer ring action to the Game Boy Advance. Players climb through a roster of colorful, eccentric challengers, dodging telegraphed hooks before unleashing devastating counter-combos.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Full Fat e publicado pela Acclaim Entertainment em 2002, Punch King: Arcade Boxing traz ação clássica de ringue com visão por trás do lutador ao Game Boy Advance. Os jogadores enfrentam um elenco de desafiantes excêntricos, esquivando de golpes telegrafados para encaixar contra-ataques.",
+  "trivia_en": "With no official Punch-Out!! entry released on GBA, Punch King stepped in to fill that exact arcade-boxing void for Nintendo handheld fans.",
+  "trivia_pt": "Como nenhum Punch-Out!! oficial saiu para o GBA, Punch King acabou preenchendo exatamente essa lacuna de boxe arcade no portátil.",
+  "x_to_y": [
+    {
+      "game": "Super Punch-Out!! (SNES)",
+      "reason_en": "The Nintendo masterpiece whose giant sprites and pattern-reading gameplay inspired Punch King.",
+      "reason_pt": "A obra-prima da Nintendo cujos sprites gigantes e leitura de padrões inspiraram Punch King.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wade Hixton's Counter Punch (GBA)",
+      "reason_en": "Another cult-favorite GBA boxing gem in the Punch-Out!! tradition.",
+      "reason_pt": "Outra joia cult de boxe no GBA na mesma tradição de Punch-Out!!.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Punch King - Arcade Boxing",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

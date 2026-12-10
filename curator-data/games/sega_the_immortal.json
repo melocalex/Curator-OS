@@ -1,0 +1,36 @@
+{
+  "dev": "Sandcastle (Will Harvey)",
+  "genre": "Action / Adventure",
+  "hook_en": "Step carefully through an unforgiving isometric dungeon where every misstep triggers grisly, puzzle-box wizard deaths.",
+  "hook_pt": "Avance com extrema cautela por uma masmorra isométrica implacável onde cada passo em falso rende armadilhas mortais e finais sangrentos.",
+  "id": "sega_the_immortal",
+  "player_en": "Cult players remember its brutal trial-and-error traps, eerie medieval atmosphere, and famously uncensored Genesis fatality animations.",
+  "player_pt": "Fãs cult lembram das armadilhas de tentativa e erro impiedosas, do clima medieval sombrio e das animações sangrentas sem censura no Mega Drive.",
+  "pub": "Electronic Arts",
+  "reception_en": "Praised in 1990–91 for haunting atmospheric visuals, deep adventure puzzles, and shocking graphic detail, though its punishing trial-and-error difficulty polarized players.",
+  "reception_pt": "Elogiado em 1990–91 pelo visual atmosférico marcante, enigmas envolventes e violência gráfica ousada, embora a dificuldade punitiva de tentativa e erro tenha dividido opiniões.",
+  "sources": "Wikipedia (The Immortal (video game)) · Wikipedia PT",
+  "story_en": "Created by Will Harvey (Sandcastle) for the Apple IIGS in 1990 and ported to the Sega Genesis by Electronic Arts in 1991, The Immortal is an isometric dark-fantasy dungeon crawler. Playing an elderly wizard descending eight treacherous labyrinth levels to find his mentor Mordamir, you solve arcane puzzles, brew potions, and survive timed sword duels and hidden floor traps.",
+  "story_pt": "Criado por Will Harvey (Sandcastle) para o Apple IIGS em 1990 e levado ao Mega Drive pela Electronic Arts em 1991, The Immortal é um dungeon crawler isométrico de fantasia sombria. Controlando um mago idoso que desce oito andares letais atrás de seu mestre Mordamir, você decifra enigmas, mistura poções e sobrevive a duelos de espada e armadilhas ocultas.",
+  "trivia_en": "Unlike the heavily censored NES version—which removed gore and recolored blood—the Sega Genesis edition kept all of the original graphic decapitations and monster kills intact.",
+  "trivia_pt": "Diferente da versão de NES — fortemente censurada, com sangue removido e mortes atenuadas —, a edição de Mega Drive manteve todas as decapitações e finalizações gráficas intactas.",
+  "x_to_y": [
+    {
+      "game": "Shadowrun (Genesis)",
+      "reason_en": "Fellow dark, atmospheric 16-bit Genesis isometric adventure-RPG.",
+      "reason_pt": "Outro RPG de aventura isométrico sombrio e atmosférico marcante no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Solstice (NES)",
+      "reason_en": "Shares clever isometric room-by-room wizard puzzle exploration.",
+      "reason_pt": "Compartilha a exploração isométrica sala por sala com um mago resolvendo enigmas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "The Immortal",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Maxis Software",
+  "genre": "Simulation",
+  "hook_en": "Shape atmosphere, oceans, and tectonic plates to nurture life from single-celled microbes to sentient spacefarers on a living world.",
+  "hook_pt": "Molde atmosfera, oceanos e placas tectônicas para cultivar a vida de micróbios a civilizações espaciais em um planeta vivo.",
+  "id": "snes_simearth_the_living_planet",
+  "player_en": "Dedicated sim buffs appreciate its astonishing scientific ambition—even allowing evolved dolphins or mollusks to build cities—though many admit its dense spreadsheets can overwhelm casual SNES players.",
+  "player_pt": "Entusiastas de simulação admiram sua ambição científica impressionante — permitindo até que golfinhos ou moluscos evoluam e construam cidades —, embora o excesso de gráficos e tabelas assuste jogadores casuais.",
+  "pub": "FCI",
+  "reception_en": "Celebrated on computers for translating scientist James Lovelock's Gaia hypothesis into interactive play, SimEarth's SNES release (1991 in Japan, 1993 in North America) drew respect for its depth despite slow pacing and steep complexity.",
+  "reception_pt": "Celebrado nos computadores por transformar a hipótese de Gaia de James Lovelock em jogo interativo, o lançamento de SimEarth no SNES (1991 no Japão, 1993 na América do Norte) foi respeitado pela profundidade, apesar do ritmo lento e da alta complexidade.",
+  "release_date": "1991-12-29",
+  "sources": "Libretro DB · Wikipedia (SimEarth) · Wikipedia PT",
+  "story_en": "Designed by Will Wright with British scientist James Lovelock as an advisor, SimEarth: The Living Planet debuted on computers in 1990 before reaching the Super Famicom in late 1991 and North America via FCI in 1993. Rather than managing a city, players guide an entire biosphere over billions of years—adjusting solar output, continental drift, oxygen levels, and mutation rates. If your ecosystem thrives, intelligent species emerge, advance through civilization eras, and eventually launch into space.",
+  "story_pt": "Projetado por Will Wright com consultoria do cientista britânico James Lovelock, SimEarth: The Living Planet estreou nos computadores em 1990 antes de chegar ao Super Famicom no fim de 1991 e à América do Norte pela FCI em 1993. Em vez de administrar uma cidade, o jogador conduz uma biosfera inteira por bilhões de anos, regulando radiação solar, deriva continental, oxigênio e taxas de mutação. Se o ecossistema prosperar, espécies inteligentes surgem, avançam por eras civilizatórias e alcançam o espaço.",
+  "trivia_en": "The simulation models Earth's history alongside experimental worlds like Daisyworld, Mars, and Venus—and non-human animals such as dinosaurs, birds, or octopuses can become the planet's dominant civilization.",
+  "trivia_pt": "O simulador inclui desde a história da Terra até cenários experimentais como Daisyworld, Marte e Vênus — e dinossauros, aves ou polvos podem se tornar a civilização dominante do planeta.",
+  "x_to_y": [
+    {
+      "game": "SimAnt",
+      "reason_en": "Maxis's next SNES simulation shrinking the lens from an entire planet down to one backyard colony.",
+      "reason_pt": "O simulador seguinte da Maxis no SNES, reduzindo a escala de um planeta inteiro para um quintal.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SimCity",
+      "reason_en": "The accessible, iconic Maxis city-builder that laid the foundation for Will Wright's 'Sim' universe.",
+      "reason_pt": "O icônico e acessível construtor de cidades que estabeleceu a base do universo 'Sim' de Will Wright.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "E.V.O.: Search for Eden",
+      "reason_en": "Enix's SNES action RPG exploring Earth's evolutionary eras from prehistoric fish to mammals.",
+      "reason_pt": "O RPG de ação da Enix no SNES que percorre as eras evolutivas da Terra, de peixes pré-históricos a mamíferos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "SimEarth - The Living Planet",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

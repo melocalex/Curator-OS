@@ -1,0 +1,42 @@
+{
+  "dev": "ADK",
+  "genre": "Action",
+  "hook_en": "Warp across eras from dinosaurs to futuristic wars in this relentless 8-bit run-and-gun arcade port.",
+  "hook_pt": "Viaje dos dinossauros às guerras futuristas nesta conversão frenética de ação e tiro dos fliperamas.",
+  "id": "SMS_time_soldiers",
+  "player_en": "Action fans love its wild time-hopping stages, rotating eight-way fire, and two-player co-op support on Master System.",
+  "player_pt": "Fãs de ação curtem as fases malucas através das eras, os tiros em oito direções e o suporte cooperativo para dois jogadores no Master System.",
+  "pub": "SEGA",
+  "reception_en": "Well regarded on Master System as a faithful, frantic conversion of Alpha Denshi's 1987 arcade shooter, offering fun cooperative mayhem.",
+  "reception_pt": "Bem avaliado no Master System como uma conversão fiel e frenética do fliperama de 1987 da Alpha Denshi, ótima para jogar em dupla.",
+  "sources": "Libretro DB · Wikipedia (Time Soldiers)",
+  "story_en": "Developed in collaboration with Alpha Denshi (ADK) and published by SEGA in 1989, Time Soldiers brings the 1987 SNK-published arcade shooter to the Master System. Stepping through a time portal to rescue captured comrades from the villainous Gylend, one or two players battle across prehistoric jungles, Roman arenas, World War eras, and space stations. Power-ups like homing lasers and flamethrowers help clear relentless enemy waves.",
+  "story_pt": "Desenvolvido em parceria com a Alpha Denshi (ADK) e publicado pela SEGA em 1989, Time Soldiers leva aos 8 bits o jogo de tiro de fliperama lançado pela SNK em 1987. Cruzando portais temporais para resgatar colegas capturados pelo vilão Gylend, um ou dois jogadores enfrentam eras que vão da pré-história e Roma Antiga a guerras mundiais e o futuro. Armas especiais como lasers teleguiados e lança-chamas ajudam a conter as hordas constantes.",
+  "trivia_en": "In Japanese arcades the game was titled Battle Field, and its original cabinet used rotary joysticks so players could aim independently while moving.",
+  "trivia_pt": "Nos fliperamas japoneses o jogo se chamava Battle Field e usava controles giratórios para mirar em qualquer direção enquanto se movia.",
+  "x_to_y": [
+    {
+      "game": "Rambo: First Blood Part II",
+      "reason_en": "Shares the same brisk overhead commando shooting and two-player co-op thrill on Master System.",
+      "reason_pt": "Compartilha o mesmo tiroteio ágil em visão superior e modo cooperativo no Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gain Ground",
+      "reason_en": "SEGA's tactical era-hopping Master System shooter where each rescued soldier joins your roster.",
+      "reason_pt": "Jogo de tiro tático por várias eras da SEGA em que cada aliado resgatado entra para a equipe.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mercs",
+      "reason_en": "Capcom's punchy Master System top-down run-and-gun packed with heavy military firepower.",
+      "reason_pt": "Ação militar intensa em visão superior da Capcom também adaptada para o Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Time Soldiers",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

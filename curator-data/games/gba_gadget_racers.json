@@ -1,0 +1,37 @@
+{
+  "dev": "Electronics Application",
+  "genre": "Racing",
+  "hook_en": "Tune up pint-sized Choro-Q toy racers and tear through quirky tracks packed with RPG-style upgrades.",
+  "hook_pt": "Equipe minicarrinhos da linha Choro-Q e acelere por pistas criativas cheias de melhorias ao estilo RPG.",
+  "id": "gba_gadget_racers",
+  "player_en": "Retro racing fans love the deep part-swapping customization—from tires to jet engines—and the charming, toy-box sense of scale.",
+  "player_pt": "Fãs de corrida retrô adoram a personalização profunda de peças — de pneus a turbinas — e o charme da escala de carrinhos de brinquedo.",
+  "pub": "Zoo Digital Publishing",
+  "reception_en": "Critics praised its surprisingly deep customization and cheerful Choro-Q charm, though some noted stiff steering before players unlock better parts.",
+  "reception_pt": "A crítica elogiou a personalização surpreendentemente profunda e o carisma da linha Choro-Q, embora alguns tenham apontado direção rígida antes de desbloquear peças melhores.",
+  "release_date": "2004",
+  "sources": "Libretro DB · Wikipedia (List of Choro Q video games)",
+  "story_en": "Developed by Electronics Application and published in Europe by Zoo Digital Publishing (following Takara's Choro-Q line in Japan), Gadget Racers brings collectible wind-up toy cars to the GBA. Players compete across diverse circuits, earn prize money, and swap out chassis, tires, engines, and wild gadgets to conquer tougher races. Its blend of arcade racing and light RPG progression gives it lasting appeal beyond standard kart racers.",
+  "story_pt": "Desenvolvido pela Electronics Application e publicado na Europa pela Zoo Digital Publishing (a partir da linha Choro-Q da Takara no Japão), Gadget Racers leva os carrinhos de brinquedo colecionáveis ao GBA. O jogador disputa circuitos variados, ganha prêmios e troca chassi, pneus, motores e acessórios malucos para vencer provas mais difíceis. Essa mistura de corrida arcade com progressão leve de RPG dá ao jogo um apelo duradouro.",
+  "trivia_en": "The Choro-Q toy cars the game is based on were sold in North America as \"Penny Racers,\" famous for holding a coin in the rear bumper to pop wheelies.",
+  "trivia_pt": "Os carrinhos Choro-Q que inspiraram o jogo ficaram conhecidos no Ocidente como \"Penny Racers\", famosos por encaixar uma moeda atrás para empinar.",
+  "x_to_y": [
+    {
+      "game": "Road Trip: Shifting Gears",
+      "reason_en": "Another Choro-Q GBA entry combining toy-car racing with adventure and upgrades.",
+      "reason_pt": "Outro título Choro-Q no GBA que mistura corrida de brinquedo com aventura e melhorias.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Kart: Super Circuit",
+      "reason_en": "For colorful, snappy handheld arcade racing with bright GBA Mode-7 style visuals.",
+      "reason_pt": "Pela corrida arcade portátil colorida e ágil no estilo Mode-7 do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Gadget Racers",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

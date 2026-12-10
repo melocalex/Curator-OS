@@ -1,0 +1,43 @@
+{
+  "dev": "Beam Software",
+  "genre": "Sports",
+  "hook_en": "Body-slam Sting, Ric Flair, and Big Van Vader to the mat in the Super NES's sole official WCW wrestling showdown.",
+  "hook_pt": "Aplique quedas em Sting, Ric Flair e Big Van Vader no único jogo oficial da WCW lançado para o Super NES.",
+  "id": "snes_wcw_super_brawl_wrestling",
+  "player_en": "90s wrestling fans cherish its iconic 1994 WCW roster—including Flair, Vader, Sting, and Rick Rude—even while noting its stiff grappling engine.",
+  "player_pt": "Fãs de luta livre dos anos 90 valorizam o elenco lendário da WCW de 1994 — com Flair, Vader, Sting e Rick Rude —, embora reconheçam a rigidez do sistema de agarres.",
+  "pub": "FCI",
+  "reception_en": "Contemporary critics praised the recognizable roster and crisp theme tunes, but faulted sluggish ring movement compared to Acclaim's WWF Royal Rumble.",
+  "reception_pt": "A crítica da época elogiou os lutadores reconhecíveis e as músicas de entrada, mas apontou movimentação lenta no ringue diante de WWF Royal Rumble da Acclaim.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (WCW SuperBrawl Wrestling)",
+  "story_en": "Developed by Beam Software and published by FCI in 1994, WCW SuperBrawl Wrestling stands as the only World Championship Wrestling title ever released on the Super NES. Named after WCW's annual pay-per-view, it gathers twelve early-90s heavyweights—including Ric Flair, Sting, Big Van Vader, Dustin Rhodes, Rick Rude, Brian Pillman, Ron Simmons, and Scott Steiner—each with signature finishers and ring entrances. Matches span singles bouts, tag teams, and multi-round tournament runs for the championship belt.",
+  "story_pt": "Desenvolvido pela Beam Software e publicado pela FCI em 1994, WCW SuperBrawl Wrestling é o único título da World Championship Wrestling lançado para o Super NES. Batizado em homenagem ao famoso pay-per-view anual da liga, reúne doze astros do início dos anos 90 — entre eles Ric Flair, Sting, Big Van Vader, Dustin Rhodes, Rick Rude, Brian Pillman, Ron Simmons e Scott Steiner — com seus golpes finais característicos. Há disputas individuais, duplas e torneios pelo cinturão.",
+  "trivia_en": "WCW SuperBrawl Wrestling was the final video game published by FCI, Inc., and a planned Sega Genesis port was ultimately cancelled.",
+  "trivia_pt": "WCW SuperBrawl Wrestling foi o último jogo publicado pela FCI, Inc., e uma versão planejada para Sega Genesis acabou cancelada.",
+  "x_to_y": [
+    {
+      "game": "WWF Royal Rumble",
+      "reason_en": "The rival 16-bit wrestling hit on SNES famed for chaotic multi-man ring brawls.",
+      "reason_pt": "O grande concorrente de luta livre no SNES famoso pelas batalhas caóticas no ringue.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Saturday Night Slam Masters",
+      "reason_en": "Capcom's explosive arcade-style SNES wrestling fighter packed with vivid action.",
+      "reason_pt": "Luta livre estilo arcade explosiva da Capcom no SNES cheia de golpes vibrantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "WWF WrestleMania: The Arcade Game",
+      "reason_en": "Digitized over-the-top 16-bit arcade wrestling action full of flashy special moves.",
+      "reason_pt": "Luta livre arcade digitalizada e exagerada nos 16-bit repleta de golpes especiais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "WCW Super Brawl Wrestling",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

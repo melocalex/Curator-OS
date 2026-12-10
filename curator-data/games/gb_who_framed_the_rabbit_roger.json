@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "An unstandardized Game Boy catalog variant referencing Capcom's 1991 Toontown detective adventure with Roger Rabbit.",
+  "hook_pt": "Uma variante não padronizada de catálogo para Game Boy que remete à aventura investigativa de Roger Rabbit lançada em 1991.",
+  "id": "gb_who_framed_the_rabbit_roger",
+  "player_en": "Collectors and archivists encounter entries like this when sorting alternate dump titles, fan translations, or non-standard ROM naming.",
+  "player_pt": "Colecionadores e arquivistas encontram registros assim ao organizar nomes alternativos de dumps, traduções ou catálogos não padronizados.",
+  "pub": "Unknown",
+  "reception_en": "No independent critical reception exists under this altered title; historical reviews apply to the official 1991 Who Framed Roger Rabbit release.",
+  "reception_pt": "Não há recepção crítica independente sob este título alterado; as análises históricas referem-se ao lançamento oficial de Who Framed Roger Rabbit em 1991.",
+  "sources": "Catalog entry (alternate/unverified naming)",
+  "story_en": "This catalog entry appears under the inverted wording \"Who framed the rabbit Roger\" without verified developer, publisher, or release metadata. In retro preservation lists, such phrasing typically marks an alternate dump label, bootleg cart title, or translated listing tied to the 1991 Game Boy adventure Who Framed Roger Rabbit. Because no independent release history is documented for this exact title, it is preserved here as an unverified catalog variant.",
+  "story_pt": "Este registro aparece com a grafia invertida \"Who framed the rabbit Roger\", sem dados confirmados de desenvolvedora, publicadora ou ano. Em listas de preservação retrô, esse tipo de título costuma indicar uma nomenclatura alternativa de dump, cartucho pirata ou entrada traduzida ligada ao jogo de Game Boy de 1991. Sem histórico próprio documentado, o item permanece catalogado como variante sem verificação completa.",
+  "trivia_en": "Word-order inversions like \"the rabbit Roger\" frequently occur when game titles are re-translated between East Asian and English ROM catalogs.",
+  "trivia_pt": "Inversões na ordem das palavras como \"the rabbit Roger\" surgem com frequência em retraduções entre catálogos asiáticos e em inglês.",
+  "x_to_y": [
+    {
+      "game": "Who Framed Roger Rabbit (GB)",
+      "reason_en": "The standardized official 1991 Capcom Game Boy adventure this title echoes.",
+      "reason_pt": "A versão oficial padronizada de 1991 da Capcom no Game Boy à qual este título remete.",
+      "type": "series"
+    },
+    {
+      "game": "Mickey's Dangerous Chase (GB)",
+      "reason_en": "Another early-90s Disney handheld caper with cartoon charm.",
+      "reason_pt": "Outra aventura portátil da Disney do início dos anos 90 cheia de carisma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Who framed the rabbit Roger",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

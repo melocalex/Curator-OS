@@ -1,0 +1,42 @@
+{
+  "dev": "Universal",
+  "genre": "Action",
+  "hook_en": "Dig tunnels, drop giant apples on monsters, and harvest cherries in Universal's cheerful 1982 arcade classic rebuilt for SNES.",
+  "hook_pt": "Cave túneis, derrube maçãs gigantes nos monstros e colha cerejas no alegre clássico arcade de 1982 recriado para o SNES.",
+  "id": "snes_mr_do",
+  "player_en": "Arcade fans love how faithfully the SNES port captures the strategic apple-dropping risk-reward loop alongside updated 16-bit charm.",
+  "player_pt": "Fãs de arcade adoram como a edição de SNES preserva o ciclo estratégico de cavar e derrubar maçãs com charme 16 bits atualizado.",
+  "pub": "Imagineer",
+  "reception_en": "Critics noted that while Mr. Do!'s arcade roots felt decidedly retro by 1995, the Super Nintendo version offered crisp controls, bright visuals, and addictive score-chasing gameplay.",
+  "reception_pt": "Críticos observaram que, apesar das raízes antigas de arcade em 1995, a edição de Super Nintendo oferecia controles precisos, visuais alegres e caça viciante por pontuação.",
+  "sources": "Libretro DB · Wikipedia (Mr. Do!)",
+  "story_en": "Inspired by Namco's Dig Dug, Universal's 1982 arcade hit Mr. Do! arrived on the Super Nintendo in 1995 via Imagineer. Players steer the cheerful clown through underground dirt mazes, tossing his Powerball, dropping heavy apples on pursuing monsters, and spelling 'EXTRA' for bonus lives.",
+  "story_pt": "Inspirado em Dig Dug da Namco, o sucesso de arcade de 1982 Mr. Do!, da Universal, chegou ao Super Nintendo em 1995 pela Imagineer. O jogador conduz o simpático palhaço por labirintos subterrâneos, lançando sua Powerball, soltando maçãs sobre monstros e coletando letras para formar 'EXTRA'.",
+  "trivia_en": "The original 1982 Mr. Do! was the very first arcade game designed specifically as a conversion kit to retrofit older cabinets.",
+  "trivia_pt": "O Mr. Do! original de 1982 foi o primeiro jogo de arcade concebido especificamente como kit de conversão para reaproveitar gabinetes antigos.",
+  "x_to_y": [
+    {
+      "game": "Super Bomberman",
+      "reason_en": "Shares crisp top-down maze strategy and timeless arcade clarity on SNES.",
+      "reason_pt": "Compartilha estratégia ágil em labirintos vistos de cima com clareza arcade no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ms. Pac-Man",
+      "reason_en": "Another golden-age 1982 arcade maze icon brought to the Super Nintendo.",
+      "reason_pt": "Outro ícone dos labirintos de arcade de 1982 levado ao Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pac-Attack",
+      "reason_en": "Classic arcade score-chasing spirit distilled into snappy 16-bit sessions.",
+      "reason_pt": "Espírito clássico de busca por recordes em sessões rápidas nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mr. Do!",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

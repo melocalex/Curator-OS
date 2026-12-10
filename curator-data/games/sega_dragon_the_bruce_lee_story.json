@@ -1,0 +1,36 @@
+{
+  "dev": "Virgin Interactive",
+  "genre": "Fighting",
+  "hook_en": "Master Bruce Lee's fluid Jeet Kune Do kicks and nunchaku strikes in a cinematic 16-bit martial-arts fighter.",
+  "hook_pt": "Domine os chutes fluidos do Jeet Kune Do e golpes de nunchaku neste jogo de luta cinematográfico de Bruce Lee.",
+  "id": "sega_dragon_the_bruce_lee_story",
+  "player_en": "Fans praise its smooth rotoscoped-style animation, authentic martial-arts stances, and tense three-player Battle Mode.",
+  "player_pt": "Fãs elogiam a animação fluida, as posturas fiéis de artes marciais e o intenso modo de batalha para até três lutadores.",
+  "pub": "Virgin Interactive / Acclaim",
+  "reception_en": "Well regarded by European and 16-bit fighting fans for realistic motion and atmospheric presentation, though less flashy than Street Fighter II.",
+  "reception_pt": "Bem avaliado por fãs de luta na Europa e nos 16 bits pelo realismo dos movimentos e apresentação caprichada, ainda que menos pirotécnico que Street Fighter II.",
+  "sources": "Libretro DB · Wikipedia (Dragon: The Bruce Lee Story (video game))",
+  "story_en": "Adapted from the 1993 biographical film and released for the Sega Genesis in 1994, Dragon: The Bruce Lee Story trades fireballs for grounded martial-arts combat. Players fight through milestones of Lee's life—building Chi to unlock nunchaku strikes—while facing sailors, kung fu masters, and the shadowy Phantom.",
+  "story_pt": "Adaptado do filme biográfico de 1993 e lançado para Mega Drive em 1994, Dragon: The Bruce Lee Story troca bolas de fogo por combate realista de artes marciais. Os jogadores revivem momentos marcantes da trajetória de Bruce Lee — acumulando Chi para usar o nunchaku — contra marinheiros, mestres de kung fu e o enigmático Phantom.",
+  "trivia_en": "Its three-player simultaneous melee mode lets up to three martial artists battle on the same screen at once on Mega Drive.",
+  "trivia_pt": "Seu modo de batalha simultânea permite que até três lutadores se enfrentem ao mesmo tempo na mesma tela no Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Budokan: The Martial Spirit",
+      "reason_en": "Another realistic, stance-driven martial-arts dueler on the Sega Mega Drive.",
+      "reason_pt": "Outro duelo realista de artes marciais focado em posturas e técnica no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shaq Fu",
+      "reason_en": "Another 1994 celebrity martial-arts fighter on Genesis, though far campier in tone.",
+      "reason_pt": "Outro jogo de luta de celebridade de 1994 no Mega Drive, embora com tom bem mais exagerado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Dragon - The Bruce Lee Story",
+  "platform": "sega",
+  "players": "3",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Brøderbund Software",
+  "genre": "Adventure",
+  "hook_en": "Hop across centuries in your Chronoskimmer to track V.I.L.E. crooks through world history.",
+  "hook_pt": "Salte pelos séculos em sua máquina do tempo para rastrear capangas da V.I.L.E. pela história mundial.",
+  "id": "sega_where_in_time_is_carmen_sandiego",
+  "player_en": "90s kids remember flipping through physical encyclopedias beside the TV to crack historical clues before time ran out.",
+  "player_pt": "Quem cresceu nos anos 90 lembra de folhear enciclopédias ao lado da TV para decifrar pistas históricas antes do tempo acabar.",
+  "pub": "Electronic Arts",
+  "reception_en": "Praised as an engaging, educational detective port that brought Brøderbund's popular PC mystery formula cleanly to the Sega Genesis.",
+  "reception_pt": "Elogiado como um port educativo envolvente que levou com competência a famosa fórmula de detetive dos PCs para o Mega Drive.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Brøderbund Software and brought to the Sega Genesis by Electronic Arts in 1995, Where in Time Is Carmen Sandiego? sends ACME detectives racing across historical eras. Players interview witnesses, decode historical hints, and issue arrest warrants before V.I.L.E. agents slip away with stolen treasures.",
+  "story_pt": "Desenvolvido pela Brøderbund Software e lançado no Mega Drive pela Electronic Arts em 1995, Where in Time Is Carmen Sandiego? coloca detetives da ACME em perseguições por diferentes eras históricas. Os jogadores interrogam testemunhas, decifram pistas e emitem mandados antes que os agentes da V.I.L.E. fujam com tesouros roubados.",
+  "trivia_en": "Just like the home computer edition, retail copies originally shipped with the New American Desk Encyclopedia so players could research clues offline.",
+  "trivia_pt": "Assim como nos computadores, o jogo vinha originalmente acompanhado de uma enciclopédia impressa para que os jogadores pesquisassem pistas fora da tela.",
+  "x_to_y": [
+    {
+      "game": "Where in the World Is Carmen Sandiego?",
+      "reason_en": "The geography-focused original starring the iconic scarlet-coated mastermind.",
+      "reason_pt": "O original focado em geografia estrelado pela icônica vilã de sobretudo vermelho.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Is Missing!",
+      "reason_en": "Another 16-bit educational geography and history mystery adventure.",
+      "reason_pt": "Outra aventura educativa de 16 bits misturando mistério, geografia e história.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Where in Time Is Carmen Sandiego",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

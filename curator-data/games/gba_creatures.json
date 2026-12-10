@@ -1,0 +1,36 @@
+{
+  "dev": "Elo Interactive",
+  "genre": "Simulation",
+  "hook_en": "Hatch, nurture, and guide intelligent Norn creatures in a quirky portable artificial-life sim.",
+  "hook_pt": "Choque ovos, crie e guie pequenas criaturas Norn neste curioso simulador de vida artificial portátil.",
+  "id": "gba_creatures",
+  "player_en": "Collectors of unusual European GBA cartridges seek it out as an ambitious handheld spin on 1990s PC artificial-life experiments.",
+  "player_pt": "Colecionadores de cartuchos europeus curiosos buscam o título como uma adaptação portátil ousada dos experimentos de vida artificial dos anos 90.",
+  "pub": "Swing! Entertainment",
+  "reception_en": "Met with modest reception, noted for its novel pet-raising premise while held back by a cramped handheld interface and slow pacing.",
+  "reception_pt": "Teve recepção discreta, destacando-se pela proposta curiosa de criação de criaturas, embora limitada pela interface apertada e ritmo lento no portátil.",
+  "sources": "Libretro DB · GBA Retro Catalog",
+  "story_en": "Developed by Elo Interactive and published in Europe by Swing! Entertainment in 2002, Creatures brought the famed artificial-life PC franchise to the Game Boy Advance. Players hatch Norns, teach them basic words, feed them, and steer them away from hazards across a colorful 2D habitat.",
+  "story_pt": "Desenvolvido pela Elo Interactive e publicado na Europa pela Swing! Entertainment em 2002, Creatures trouxe ao Game Boy Advance a famosa franquia de vida artificial dos PCs. O jogador choca ovos de Norns, ensina palavras básicas, alimenta as criaturas e as protege de perigos em um habitat 2D colorido.",
+  "trivia_en": "The original 1996 PC game Creatures was pioneered by Steve Grand using simulated biochemistry and neural networks for every pet's brain.",
+  "trivia_pt": "O jogo original de PC de 1996 foi criado por Steve Grand usando bioquímica simulada e redes neurais no cérebro de cada criatura.",
+  "x_to_y": [
+    {
+      "game": "Harvest Moon: Friends of Mineral Town",
+      "reason_en": "Rich portable caretaking and daily routine simulation with deep charm.",
+      "reason_pt": "Simulação portátil envolvente de rotina diária e cuidado com animais cheia de carisma.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hamtaro: Ham-Ham Heartbreak",
+      "reason_en": "Adorable creature interactions and exploration wrapped in colorful GBA pixel art.",
+      "reason_pt": "Interações adoráveis entre criaturinhas e exploração em uma pixel art encantadora no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Creatures",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Gremlin Graphics / Electro Brain",
+  "genre": "Puzzle",
+  "hook_en": "Untangle compact spatial brainteasers one careful move at a time in this minimalist Game Boy puzzler.",
+  "hook_pt": "Desvende quebra-cabeças espaciais compactos um movimento cuidadoso por vez neste título minimalista de Game Boy.",
+  "id": "gb_brain_bender",
+  "player_en": "Puzzle enthusiasts appreciate its pure, distraction-free logic stages designed for quick bursts on the go.",
+  "player_pt": "Entusiastas de raciocínio apreciam suas fases lógicas diretas e sem distrações, ideais para partidas rápidas em qualquer lugar.",
+  "pub": "Electro Brain / Gremlin Interactive",
+  "reception_en": "Received modestly as a straightforward handheld logic puzzle built for portable play, overshadowed at retail by Tetris-era juggernauts.",
+  "reception_pt": "Teve recepção modesta como um jogo de lógica direto para portáteis, acabando ofuscado nas prateleiras pelos gigantes da era Tetris.",
+  "sources": "Libretro DB",
+  "story_en": "Published in the early 1990s by Electro Brain and Gremlin Interactive, Brain Bender arrived during the golden wave of Game Boy puzzle cartridges inspired by Tetris's handheld dominance. Players navigate compact grid-based challenges that demand foresight, spatial planning, and clean execution with minimal visual clutter. Each cleared board steps up the complexity, rewarding methodical problem-solvers.",
+  "story_pt": "Publicado no início dos anos 90 pela Electro Brain e pela Gremlin Interactive, Brain Bender chegou durante a onda de ouro dos jogos de raciocínio do Game Boy impulsionada pelo fenômeno Tetris. O título apresenta desafios compactos em grade que exigem planejamento espacial, antecipação e execução precisa sem excessos visuais. Cada etapa concluída eleva a dificuldade para recompensar quem pensa à frente.",
+  "trivia_en": "Early Game Boy publisher Electro Brain specialized in bringing niche arcade and puzzle imports—like Brain Bender and The Brainies—to Western handheld audiences.",
+  "trivia_pt": "A publicadora Electro Brain especializou-se no início dos anos 90 em trazer títulos nichados de raciocínio e arcade para o público ocidental do Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Kwirk",
+      "reason_en": "Offers similarly clever, bite-sized spatial block puzzles built specifically for original Game Boy screens.",
+      "reason_pt": "Oferece quebra-cabeças espaciais inteligentes e curtos feitos sob medida para a tela do primeiro Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Catrap",
+      "reason_en": "Another early Game Boy logic puzzler that rewards careful planning with a helpful rewind twist.",
+      "reason_pt": "Outro título inicial de raciocínio no Game Boy que recompensa o planejamento cuidadoso com função de retrocesso.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Boxxle",
+      "reason_en": "Classic crate-pushing logic action that shares Brain Bender's methodical, single-screen focus.",
+      "reason_pt": "Clássico de empurrar caixas que compartilha o foco metódico em tela única de Brain Bender.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Brain Bender",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

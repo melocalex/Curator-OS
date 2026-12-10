@@ -1,0 +1,36 @@
+{
+  "dev": "Bullet-Proof Software",
+  "genre": "Puzzle",
+  "hook_en": "Slide rows and columns of baked treats to match five in a row in Mario and Yoshi's addictive kitchen puzzler.",
+  "hook_pt": "Deslize fileiras e colunas de biscoitos para alinhar conjuntos iguais no viciante quebra-cabeça do Yoshi.",
+  "id": "snes_yoshi_s_cookie",
+  "player_en": "Puzzle fans praise its fast versus mode and tactile row-sliding mechanic, which feels brisker and deeper on SNES than the earlier 8-bit releases.",
+  "player_pt": "Fãs de quebra-cabeça elogiam o modo versus veloz e a mecânica tátil de deslizar fileiras, ainda mais ágil e profunda no SNES do que nos 8 bits.",
+  "pub": "Bullet-Proof Software",
+  "reception_en": "Well reviewed for addictive, easy-to-learn puzzle rules, crisp 16-bit graphics, and standout head-to-head multiplayer battles.",
+  "reception_pt": "Bem avaliado pela jogabilidade viciante e fácil de aprender, visual 16 bits caprichado e excelentes disputas para dois jogadores.",
+  "sources": "Libretro DB · Wikipedia (Yoshi's Cookie)",
+  "story_en": "Originally launched by Nintendo and Tose on NES and Game Boy in 1992 (born from the puzzle prototype Hermetica), Yoshi's Cookie received an upgraded SNES version from Bullet-Proof Software in 1993. Players shift entire horizontal rows and vertical columns of checkered, flower, and Yoshi-shaped cookies to clear matching lines before the oven grid overflows. The 16-bit edition adds richer visuals, a Puzzle mode, and an enhanced VS mode featuring Mario, Yoshi, Peach, and Bowser power-ups.",
+  "story_pt": "Lançado originalmente pela Nintendo e Tose no NES e Game Boy em 1992 (nascido do protótipo Hermetica), Yoshi's Cookie ganhou uma versão aprimorada para SNES pela Bullet-Proof Software em 1993. O jogador desliza fileiras inteiras na horizontal e vertical para alinhar biscoitos iguais antes que o tabuleiro transborde. A edição de 16 bits acrescenta visual renovado, modo Puzzle e disputas VS com poderes especiais de Mario, Yoshi, Peach e Bowser.",
+  "trivia_en": "Game Boy and NES versions were developed by Tose, whereas Nintendo licensed the SNES port directly to Tetris publisher Bullet-Proof Software.",
+  "trivia_pt": "As versões de NES e Game Boy foram feitas pela Tose, enquanto a Nintendo licenciou o port de SNES diretamente à Bullet-Proof Software, famosa por Tetris.",
+  "x_to_y": [
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Another beloved Yoshi-themed SNES puzzler with intense versus chain combos.",
+      "reason_pt": "Outro adorado quebra-cabeça do Yoshi no SNES com combos intensos no modo versus.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wario's Woods",
+      "reason_en": "Shares fast-paced 16-bit Nintendo puzzle charm with active piece manipulation.",
+      "reason_pt": "Compartilha o charme de quebra-cabeça ágil da Nintendo com manipulação ativa das peças.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Yoshi's Cookie",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

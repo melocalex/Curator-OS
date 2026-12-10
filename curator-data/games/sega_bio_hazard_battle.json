@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot living bio-ships through toxic alien jungles and grotesque bosses in Sega's eerie 1992 shmup.",
+  "hook_pt": "Pilote naves orgânicas por selvas alienígenas tóxicas e chefes grotescos neste sombrio jogo de tiro da Sega de 1992.",
+  "id": "sega_bio_hazard_battle",
+  "player_en": "Shmup fans rave about its unsettling Giger-esque organic visuals, four distinct playable ships, and hauntingly funky 16-bit synth soundtrack.",
+  "player_pt": "Fãs de jogos de nave elogiam o visual orgânico inquietante ao estilo Giger, as quatro naves jogáveis distintas e a trilha sonora sintetizada cheia de personalidade.",
+  "pub": "Sega",
+  "reception_en": "Well-liked by critics upon its 1992 Genesis debut for lush parallax backgrounds and co-op play, though its sluggish scrolling and quirky hitboxes drew minor criticism.",
+  "reception_pt": "Bem recebido pela crítica em 1992 pelo parallax caprichado e pelo modo cooperativo, embora a rolagem mais cadenciada e certas colisões tenham gerado pequenas ressalvas.",
+  "sources": "Libretro DB · Wikipedia (Bio-Hazard Battle)",
+  "story_en": "Developed by Sega and released in 1992 for the Genesis (and Mega Play arcades) under the Japanese title Crying: Aseimei Sensou, Bio-Hazard Battle imagines an Earth overrun by mutated bio-weapons. One or two players choose among four organic bio-fighters—each boasting unique primary fire, drones, and secondary attacks—to scout a habitable refuge across eight eerie stages. Its surreal art direction made it one of Sega's weirdest first-party shooters.",
+  "story_pt": "Desenvolvido pela Sega e lançado em 1992 para o Mega Drive (e placas arcade Mega Play) no Japão como Crying: Aseimei Sensou, Bio-Hazard Battle retrata uma Terra dominada por armas biológicas mutantes. Um ou dois jogadores escolhem entre quatro naves vivas — cada qual com disparos e módulos próprios — para buscar um novo lar em oito fases bizarras. A direção de arte surreal o tornou um dos jogos de nave mais singulares da própria Sega.",
+  "trivia_en": "An unreleased Sharp X68000 computer conversion was in development in Japan, and Sega later re-released the Genesis classic on Wii Virtual Console and Steam.",
+  "trivia_pt": "Uma versão para o computador japonês Sharp X68000 chegou a ser planejada e cancelada, mas o clássico retornou anos depois no Virtual Console do Wii e no Steam.",
+  "x_to_y": [
+    {
+      "game": "R-Type",
+      "reason_en": "Shares the biomechanical horror aesthetic, strategic satellite pods, and methodical horizontal shooting.",
+      "reason_pt": "Compartilha a estética biomecânica sombria, o uso tático de módulos e o ritmo metódico horizontal.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Steel Empire",
+      "reason_en": "Another atmospheric 1992 Genesis side-scrolling shooter bursting with distinctive visual identity.",
+      "reason_pt": "Outro jogo de nave horizontal de 1992 no Mega Drive cheio de identidade visual própria.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Bio Hazard Battle",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

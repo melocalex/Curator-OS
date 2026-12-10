@@ -1,0 +1,37 @@
+{
+  "dev": "Square",
+  "genre": "Action RPG",
+  "hook_en": "Wield sword, whip, and magic in the legendary 1991 action RPG that launched the Mana series on Game Boy.",
+  "hook_pt": "Empunhe espada, chicote e magia no lendário RPG de ação de 1991 que deu origem à série Mana no Game Boy.",
+  "id": "gb_final_fantasy_adventure",
+  "player_en": "Beloved by retro RPG fans for its emotional storytelling, companion mechanics, and Kenji Ito's sweeping, melancholic chiptune score.",
+  "player_pt": "Amado pelos fãs de RPG retrô pela história emocionante, mecânica de companheiros e pela trilha chiptune épica e melancólica de Kenji Ito.",
+  "pub": "Square",
+  "reception_en": "Widely hailed as one of the Game Boy's finest adventures, earning praise for blending Zelda-style real-time combat with Final Fantasy lore and leveling.",
+  "reception_pt": "Celebrado como uma das maiores aventuras do Game Boy, recebeu elogios por unir combate em tempo real ao estilo Zelda com evolução de nível e elementos de Final Fantasy.",
+  "release_date": "1991-06-28",
+  "sources": "Libretro DB · Wikipedia (Final Fantasy Adventure)",
+  "story_en": "Originally released in Japan as Seiken Densetsu: Final Fantasy Gaiden and in Europe as Mystic Quest, Final Fantasy Adventure was Square's 1991 launchpad for the entire Mana franchise. Directed by Koichi Ishii, the game follows an escaped gladiator and a mysterious heroine protecting the Mana Tree from the Dark Lord of Glaive. Its real-time weapon switching, environmental puzzles, and Chocobo riding set a lofty bar for portable action RPGs.",
+  "story_pt": "Lançado no Japão como Seiken Densetsu: Final Fantasy Gaiden e na Europa como Mystic Quest, Final Fantasy Adventure foi o ponto de partida criado pela Square em 1991 para toda a franquia Mana. Dirigido por Koichi Ishii, o jogo acompanha um gladiador fugitivo e uma heroína misteriosa na proteção à Árvore de Mana contra o Dark Lord de Glaive. A troca rápida de armas em tempo real, os enigmas de cenário e até montaria em Chocobo elevaram o padrão dos RPGs de ação portáteis.",
+  "trivia_en": "It was later remade twice—first as Sword of Mana for the Game Boy Advance in 2003, and again in 3D as Adventures of Mana in 2016.",
+  "trivia_pt": "O clássico ganhou dois remakes posteriores: primeiro como Sword of Mana para Game Boy Advance em 2003, e depois em 3D como Adventures of Mana em 2016.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: Link's Awakening",
+      "reason_en": "Shares rich top-down exploration, dungeon puzzles, and unforgettable Game Boy heart.",
+      "reason_pt": "Compartilha exploração rica em visão superior, masmorras com enigmas e um charme inesquecível no Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Secret of Mana (SNES)",
+      "reason_en": "Follows up directly as Seiken Densetsu 2 with lush 16-bit co-op action RPG brilliance.",
+      "reason_pt": "Dá sequência direta como Seiken Densetsu 2 em um brilhante RPG de ação cooperativo de 16 bits.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "Final Fantasy Adventure",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

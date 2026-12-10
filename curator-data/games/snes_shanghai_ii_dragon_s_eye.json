@@ -1,0 +1,43 @@
+{
+  "dev": "Hot-B",
+  "genre": "Board",
+  "hook_en": "Clear stacked mahjong tile formations alone or duel a friend in the tactical Dragon's Eye board battle.",
+  "hook_pt": "Limpe formações de peças de mahjong sozinho ou enfrente um amigo no modo tático Dragon's Eye.",
+  "id": "snes_shanghai_ii_dragon_s_eye",
+  "player_en": "Puzzle veterans praise its relaxing, endlessly replayable solitaire layouts and surprisingly cutthroat two-player Dragon's Eye mode where one player builds the dragon while the other dismantles it.",
+  "player_pt": "Veteranos de quebra-cabeça elogiam os tabuleiros relaxantes e rejogáveis, além do surpreendente modo competitivo Dragon's Eye, em que um jogador tenta completar o dragão enquanto o outro o desfaz.",
+  "pub": "Activision",
+  "reception_en": "Reviewers recognized it as a polished, well-paced console adaptation of Activision's tile-matching staple, praising the variety of zodiac layouts and the strategic depth added by the Dragon's Eye mode.",
+  "reception_pt": "As análises destacaram uma adaptação caprichada e fluida do clássico de peças da Activision para consoles, elogiando a variedade de tabuleiros do zodíaco e a profundidade estratégica do modo Dragon's Eye.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Shanghai II: Dragon's Eye)",
+  "story_en": "Originally created by Activision in 1990 as the follow-up to its hit Mahjong solitaire game Shanghai, Shanghai II: Dragon's Eye reached the SNES in 1993 via Hot-B and Activision. Players pair identical free tiles across 12 Chinese zodiac-inspired layouts, complete with animated win sequences and helpful undo or peek tools. Its headline addition, Dragon's Eye, turns tile matching into an asymmetric two-player tug-of-war for control of a massive dragon board.",
+  "story_pt": "Criado originalmente pela Activision em 1990 como continuação do sucesso de paciência mahjong Shanghai, Shanghai II: Dragon's Eye chegou ao SNES em 1993 por meio da Hot-B e da Activision. O jogador combina pares de peças livres em 12 tabuleiros inspirados no zodíaco chinês, com animações de vitória e auxílios como desfazer jogadas. A grande novidade, Dragon's Eye, transforma o tabuleiro em um duelo assimétrico para dois jogadores disputando o controle de um dragão gigante.",
+  "trivia_en": "Unlike traditional four-player Japanese Mahjong, the Shanghai series popularized Western single-player Mahjong solitaire—sparking decades of tile-matching clones on PCs and phones.",
+  "trivia_pt": "Diferente do mahjong tradicional de quatro jogadores, a série Shanghai popularizou no Ocidente o estilo paciência de combinar peças, inspirando décadas de clones no PC e em celulares.",
+  "x_to_y": [
+    {
+      "game": "Shanghai III",
+      "reason_en": "The follow-up introducing more board formations, multiplayer options, and refined tile sets.",
+      "reason_pt": "A continuação que trouxe novas formações de tabuleiro, opções multiplayer e visual refinado.",
+      "type": "series"
+    },
+    {
+      "game": "Columns",
+      "reason_en": "Classic jewel-matching 16-bit puzzle action built for relaxed focus and quick rounds.",
+      "reason_pt": "Clássico quebra-cabeça de combinar joias em 16 bits ideal para partidas rápidas e concentração.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris & Dr. Mario",
+      "reason_en": "Essential SNES puzzle compilation for cozy solo marathons and intense couch duels.",
+      "reason_pt": "Coletânea essencial de quebra-cabeças no SNES para maratonas solo e duelos no sofá.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Shanghai II - Dragon's Eye",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Simulation",
+  "hook_en": "The second obscure GBA catalog listing in a translated pair of Japanese track-management sims.",
+  "hook_pt": "O segundo título obscuro de uma dupla traduzida de simuladores japoneses de pistas e cavalos no GBA.",
+  "id": "gba_racecourse_life_2",
+  "player_en": "Known primarily to ROM preservationists piecing together non-English GBA catalog imports.",
+  "player_pt": "Conhecido principalmente por preservacionistas de ROMs que investigam importações de catálogos asiáticos no GBA.",
+  "pub": "Unknown",
+  "reception_en": "No formal reviews or reception records exist under this translated catalog title.",
+  "reception_pt": "Não há análises formais ou registros de recepção sob este título traduzido de catálogo.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Following Racecourse life in archival GBA indexes, Racecourse life 2 lacks confirmed studio, publisher, and release year attribution. It appears to represent an informal English translation of a Japanese horse-racing simulation sequel designed for handheld management play.",
+  "story_pt": "Seguindo Racecourse life nos índices de arquivo do GBA, Racecourse life 2 não traz atribuição confirmada de estúdio, publicadora ou ano. Trata-se aparentemente da tradução informal de uma sequência japonesa de simulação de turfe e administração esportiva para o portátil.",
+  "trivia_en": "Iterative sequels to Japanese niche simulators often retained identical English translations with only a number appended in international ROM lists.",
+  "trivia_pt": "Sequências de simuladores japoneses de nicho costumavam ganhar traduções idênticas em listas internacionais, diferenciadas apenas pelo número no final.",
+  "x_to_y": [
+    {
+      "game": "Racecourse life (GBA)",
+      "reason_en": "The preceding catalog listing in this horse-racing pair.",
+      "reason_pt": "O item anterior desta dupla catalogada de corridas de cavalos.",
+      "type": "series"
+    },
+    {
+      "game": "Pocket Jockey / Derby Stallion Advance (GBA)",
+      "reason_en": "Verified Japanese GBA horse-racing simulations worth exploring.",
+      "reason_pt": "Simuladores japoneses oficiais de corridas no GBA que valem a curiosidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Racecourse life 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

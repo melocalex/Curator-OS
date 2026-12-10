@@ -1,0 +1,36 @@
+{
+  "dev": "C-Lab",
+  "genre": "Sports",
+  "hook_en": "Hit the paint in a brisk, Japan-only 16-bit basketball showdown built for arcade dunks, alley-oops, and fast breaks.",
+  "hook_pt": "Parta para o garrafão neste duelo de basquete de 16 bits exclusivo do Japão, focado em enterradas rápidas e contra-ataques.",
+  "id": "snes_super_dunk_star",
+  "player_en": "Import sports collectors appreciate its clean side-scrolling court visibility and snappy arcade rhythm compared to slower Mode 7 sims.",
+  "player_pt": "Colecionadores de importados apreciam a clareza da quadra lateral e o ritmo arcade ágil em comparação aos simuladores mais lentos em Mode 7.",
+  "pub": "Sammy Studios",
+  "reception_en": "A modest Japan-exclusive release by Sammy in 1993 that offered solid, straightforward hoops without stealing the spotlight from NBA Jam.",
+  "reception_pt": "Um lançamento discreto exclusivo do Japão em 1993 pela Sammy, oferecendo basquete direto e competente sem ameaçar fenômenos como NBA Jam.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Developed by C-Lab and published in Japan by Sammy in 1993, Super Dunk Star opts for a classic side-view arcade court rather than pseudo-3D gimmicks. Players guide colorful teams through fast-breaking quarters punctuated by dramatic dunk cut-ins and crisp 16-bit court audio.",
+  "story_pt": "Desenvolvido pela C-Lab e publicado no Japão pela Sammy em 1993, Super Dunk Star aposta em uma quadra clássica de visão lateral em vez de truques pseudo-3D. Os jogadores conduzem partidas ágeis marcadas por cenas de enterradas em destaque e áudio limpo de 16 bits.",
+  "trivia_en": "Super Dunk Star remained exclusive to the Japanese Super Famicom, never receiving an English localization in the West.",
+  "trivia_pt": "Super Dunk Star permaneceu exclusivo do Super Famicom japonês, nunca recebendo localização oficial para o Ocidente.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam",
+      "reason_en": "The undefeated king of 16-bit arcade dunks, three-pointers, and over-the-top two-on-two hoops.",
+      "reason_pt": "O rei absoluto das enterradas arcade, bolas de três e duelos exagerados 2 contra 2 nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Looney Tunes B-Ball",
+      "reason_en": "Another snappy side-scrolling SNES basketball game loaded with arcade energy.",
+      "reason_pt": "Outro jogo ágil de basquete lateral no SNES cheio de energia arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Dunk Star",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

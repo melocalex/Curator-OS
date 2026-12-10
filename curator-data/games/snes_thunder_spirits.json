@@ -1,0 +1,42 @@
+{
+  "dev": "Technosoft",
+  "genre": "Action",
+  "hook_en": "Blast through alien armadas in Technosoft's high-velocity horizontal shooter, reimagining Thunder Force III for the Super Nintendo.",
+  "hook_pt": "Atravesse frotas alienígenas a toda velocidade no shoot 'em up horizontal da Technosoft que reinventa Thunder Force III no Super Nintendo.",
+  "id": "snes_thunder_spirits",
+  "player_en": "Shmup fans admire its blazing synth-rock soundtrack and weapon-switching arsenal, even while debating its slowdown compared to the Genesis original.",
+  "player_pt": "Fãs de navinha elogiam a trilha rock sintetizada e a troca de armas em voo, mesmo debatendo os momentos de lentidão em relação ao original do Mega Drive.",
+  "pub": "Seika Corporation",
+  "reception_en": "Appreciated by SNES shooter fans for bringing Technosoft's fast-paced formula to Nintendo hardware, though reviewers noted noticeable slowdown during heavy action compared to Thunder Force III.",
+  "reception_pt": "Apreciado por fãs de tiro no SNES por levar a fórmula ágil da Technosoft ao console da Nintendo, embora críticos tenham apontado quedas de quadros em trechos intensos frente a Thunder Force III.",
+  "sources": "Libretro DB",
+  "story_en": "Released on the Super Nintendo in 1991, Thunder Spirits is Technosoft's 16-bit console adaptation of its 1990 arcade/Genesis horizontal shoot 'em up Thunder Force III (specifically following the Thunder Force AC arcade version). Players pilot the Styx-01 starfighter across alien worlds, swapping freely between five distinct weapon systems and adjusting ship speed on the fly. Despite occasional SNES slowdown, its aggressive stage design and hard-driving soundtrack delivered fierce early-era arcade thrills.",
+  "story_pt": "Lançado no Super Nintendo em 1991, Thunder Spirits é a adaptação de 16 bits da Technosoft para o clássico shoot 'em up horizontal Thunder Force III, de 1990 (seguindo de perto a versão de arcade Thunder Force AC). No controle da nave Styx-01, o jogador escolhe planetas iniciais, alterna livremente entre cinco tipos de tiro e ajusta a velocidade em tempo real. Mesmo com ocasionais quedas de desempenho no SNES, o design agressivo de fases e a trilha sonora pesada entregam pura emoção de fliperama.",
+  "trivia_en": "Thunder Spirits was the only entry in Technosoft's famed Thunder Force franchise ever released on a Nintendo console during the 16-bit era.",
+  "trivia_pt": "Thunder Spirits foi o único capítulo da famosa franquia Thunder Force da Technosoft lançado para um console da Nintendo durante a era dos 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Axelay",
+      "reason_en": "Konami's showcase SNES shooter boasting blistering Mode 7 spectacle and varied weapons.",
+      "reason_pt": "O grande jogo de navinha da Konami no SNES com efeitos Mode 7 e arsenal variado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gradius III",
+      "reason_en": "Early-era SNES horizontal shooting action with deep power-up customization.",
+      "reason_pt": "Ação horizontal clássica do início do SNES com sistema estratégico de melhorias.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Megaforce",
+      "reason_en": "A blistering 16-bit Compile shmup famous for silky performance on the SNES.",
+      "reason_pt": "Um shoot 'em up frenético da Compile célebre por rodar com fluidez impecável no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Thunder Spirits",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

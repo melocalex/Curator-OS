@@ -1,0 +1,36 @@
+{
+  "dev": "Masaya",
+  "genre": "Action",
+  "hook_en": "Soar as an angelic warrior blasting grotesque biomechanical horrors across surreal 16-bit skies.",
+  "hook_pt": "Voe como um guerreiro alado destruindo horrores biomecânicos grotescos por céus surreais em 16 bits.",
+  "id": "sega_wings_of_wor",
+  "player_en": "Shmup collectors adore its bizarre boss designs, smooth parallax layers, and Noriyuki Iwadare's haunting score.",
+  "player_pt": "Colecionadores adoram os chefes bizarros, o parallax suave e a trilha sonora arrepiante de Noriyuki Iwadare.",
+  "pub": "DreamWorks",
+  "reception_en": "Earned cult acclaim among Genesis shooter enthusiasts for its macabre art direction, fluid performance, and standout chiptune music.",
+  "reception_pt": "Conquistou status cult entre fãs de shooters no Mega Drive pela direção de arte macabra, fluidez técnica e trilha chiptune memorável.",
+  "sources": "Libretro DB · Wikipedia (Gynoug)",
+  "story_en": "Known in Japan as Gynoug and released in the West as Wings of Wor in 1991, this Masaya horizontal shooter replaces spaceships with Wor, a winged guardian fighting bio-organic monstrosities. Collecting feathers upgrades rapid-fire spreads while magical scrolls unleash screen-clearing storms across bizarre, shifting skies.",
+  "story_pt": "Conhecido no Japão como Gynoug e no Ocidente como Wings of Wor em 1991, este shooter horizontal da Masaya troca naves por Wor, um guardião alado contra monstruosidades bio-orgânicas. Coletar penas fortalece seus disparos enquanto pergaminhos mágicos liberam tempestades mágicas por céus bizarros.",
+  "trivia_en": "The creative minds behind Wings of Wor/Gynoug also developed the notoriously eccentric Cho Aniki series, explaining its surreal muscular and biomechanical bosses.",
+  "trivia_pt": "Os criadores de Wings of Wor/Gynoug também produziram a excêntrica série Cho Aniki, o que explica seus chefes musculosos e biomecânicos surreais.",
+  "x_to_y": [
+    {
+      "game": "Bio-Hazard Battle",
+      "reason_en": "Shares eerie bio-organic aesthetics and creative horizontal shooting on Genesis.",
+      "reason_pt": "Compartilha estética bio-orgânica sombria e tiro horizontal criativo no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gleylancer",
+      "reason_en": "Another celebrated Masaya Mega Drive shooter with awesome music and polish.",
+      "reason_pt": "Outro aclamado shooter da Masaya no Mega Drive com música e acabamento impecáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Wings of Wor",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

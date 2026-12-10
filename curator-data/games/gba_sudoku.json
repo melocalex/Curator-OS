@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "Fill every 9x9 grid using pure number logic in a classic portable GBA Sudoku puzzle collection.",
+  "hook_pt": "Preencha cada grade 9x9 usando pura lógica numérica neste clássico passatempo de Sudoku para GBA.",
+  "id": "gba_sudoku",
+  "player_en": "Handheld puzzle enthusiasts appreciate the distraction-free number grids and crisp D-pad cursor input for quick travel sessions.",
+  "player_pt": "Fãs de quebra-cabeças portáteis curtem as grades limpas sem distrações e a precisão do direcional para partidas rápidas em viagens.",
+  "pub": "Unknown",
+  "reception_en": "Sudoku releases on the GBA were generally regarded as functional, pocket-sized braintrainers suited to fans of paper-and-pencil logic puzzles.",
+  "reception_pt": "Os jogos de Sudoku no GBA eram vistos de forma geral como passatempos funcionais de bolso para fãs de lógica no papel e lápis.",
+  "sources": "Retro catalog archival record",
+  "story_en": "As the global Sudoku craze swept the mid-2000s, multiple Sudoku cartridges and homebrew puzzle ports surfaced on the Game Boy Advance under straightforward titles like Sudoku, Dr. Sudoku, and Sudoku Fever. Challenging players to place digits 1 through 9 across every row, column, and 3x3 subgrid without repeats, these portable editions translated newspaper puzzle pages onto the GBA screen. Features typically included pencil-mark notes, adjustable difficulty tiers, and puzzle timers.",
+  "story_pt": "Quando a febre mundial do Sudoku explodiu em meados dos anos 2000, diversos cartuchos comerciais e homebrews chegaram ao Game Boy Advance com nomes diretos como Sudoku, Dr. Sudoku e Sudoku Fever. Desafiando o jogador a posicionar os dígitos de 1 a 9 em cada linha, coluna e bloco 3x3 sem repetições, essas edições levaram os passatempos de jornal para a tela do portátil. Em geral, ofereciam anotações a lápis, vários níveis de dificuldade e cronômetros.",
+  "trivia_en": "Before the Nintendo DS Brain Age boom popularized touch-screen Sudoku, GBA D-pad Sudoku cartridges proved surprisingly popular as commuter puzzle staples.",
+  "trivia_pt": "Antes de o Nintendo DS popularizar o Sudoku na tela de toque, cartuchos de Sudoku controlados pelo direcional no GBA já faziam sucesso em viagens diárias.",
+  "x_to_y": [
+    {
+      "game": "Sudoku Fever",
+      "reason_en": "An official GBA Sudoku cartridge offering hundreds of grid challenges and modes.",
+      "reason_pt": "Um cartucho oficial de Sudoku no GBA com centenas de tabuleiros e modos.",
+      "type": "series"
+    },
+    {
+      "game": "Polarium Advance",
+      "reason_en": "Another sleek, logic-driven GBA brainteaser built for quick portable sessions.",
+      "reason_pt": "Outro excelente desafio de lógica pura no GBA ideal para partidas rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Sudoku",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

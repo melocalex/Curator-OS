@@ -1,0 +1,42 @@
+{
+  "dev": "Datasoft / Unverified",
+  "genre": "Simulation / Shooter",
+  "hook_en": "Take the stick of an AH-64 Apache gunship for low-altitude tactical strikes in this classic 80s helicopter sim concept.",
+  "hook_pt": "Assuma o comando de um helicóptero de ataque AH-64 Apache em missões táticas de baixa altitude.",
+  "id": "SMS_tomahawk",
+  "player_en": "Retro flight-sim fans associate the Tomahawk name with Datasoft's 1985 Apache combat simulator, preserved here among obscure Master System catalog entries.",
+  "player_pt": "Fãs de simuladores retro associam o nome Tomahawk ao clássico de combate aéreo de 1985 da Datasoft, preservado aqui em listas raras de Master System.",
+  "pub": "Datasoft / Unverified",
+  "reception_en": "Datasoft's 1985 computer version earned praise for its accessible helicopter cockpit instrumentation; this Master System catalog entry has no recorded commercial release history.",
+  "reception_pt": "A versão original de computadores da Datasoft (1985) foi elogiada pelos instrumentos acessíveis; esta entrada de Master System não tem registro de lançamento comercial.",
+  "sources": "Wikipedia (Tomahawk (video game))",
+  "story_en": "Originally published by Datasoft in 1985 for home computers, Tomahawk put players inside the cockpit of an AH-64 Apache attack helicopter armed with Hellfire missiles and a 30mm chain gun. Pilots skimmed over terrain using radar and night-vision instruments to hunt enemy tanks and choppers. In retro preservation catalogs, the title also surfaces as an obscure Master System entry without verified official retail documentation.",
+  "story_pt": "Publicado originalmente pela Datasoft em 1985 para computadores domésticos, Tomahawk colocava o jogador na cabine de um helicóptero AH-64 Apache equipado com mísseis Hellfire e canhão de 30 mm. Pilotos voavam rente ao solo usando radar e visão noturna para caçar tanques e helicópteros rivais. Em acervos de preservação retro, o nome também aparece como uma entrada obscura de Master System sem registros comerciais oficiais confirmados.",
+  "trivia_en": "Datasoft's original Tomahawk was programmed by Digital Integration's David Marshall, famous for pioneering accessible 8-bit combat flight sims.",
+  "trivia_pt": "O Tomahawk original da Datasoft foi programado por David Marshall, da Digital Integration, pioneiro nos simuladores de voo em 8 bits.",
+  "x_to_y": [
+    {
+      "game": "Choplifter",
+      "reason_en": "SEGA's flagship Master System helicopter rescue and combat action cartridge.",
+      "reason_pt": "O grande clássico de combate e resgate com helicóptero da SEGA no Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Thunder Blade",
+      "reason_en": "Delivers arcade helicopter firepower across scrolling canyons on the Master System.",
+      "reason_pt": "Entrega ação de helicóptero estilo fliperama no Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-16 Fighting Falcon",
+      "reason_en": "SEGA's first-person cockpit combat flight sim released directly on the Master System.",
+      "reason_pt": "Simulador de combate aéreo em primeira pessoa lançado oficialmente para o Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1985",
+  "title": "Tomahawk",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

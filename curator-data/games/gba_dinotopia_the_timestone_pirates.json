@@ -1,0 +1,36 @@
+{
+  "dev": "RFX Interactive",
+  "genre": "Platform",
+  "hook_en": "Ride dinosaurs and battle buccaneers across James Gurney's lush Dinotopia in this 2002 GBA platformer.",
+  "hook_pt": "Monte em dinossauros e enfrente piratas na exuberante Dinotopia de James Gurney neste jogo de plataforma.",
+  "id": "gba_dinotopia_the_timestone_pirates",
+  "player_en": "Dinosaur buffs and 2000s fantasy fans remember it as a straightforward, kid-friendly side-scroller with charming prehistoric flair.",
+  "player_pt": "Fãs de dinossauros e fantasia dos anos 2000 lembram dele como um jogo de plataforma direto e simpático, com clima pré-histórico.",
+  "pub": "TDK",
+  "reception_en": "Met with modest reviews, noted for pleasant dinosaur-themed visuals while keeping level design fairly conventional.",
+  "reception_pt": "Teve recepção discreta, com elogios ao visual temático de dinossauros, mas fases consideradas bastante convencionais.",
+  "sources": "Libretro DB · Wikipedia (Dinotopia: The Timestone Pirates)",
+  "story_en": "Developed by RFX Interactive and published by TDK Mediactive, Dinotopia: The Timestone Pirates takes place in author-illustrator James Gurney's world where humans and intelligent dinosaurs live side by side. Players guide adventurer Clayton through 2D platforming levels, riding dino allies and fending off pirates hunting mystical timestones.",
+  "story_pt": "Desenvolvido pela RFX Interactive e publicado pela TDK Mediactive, Dinotopia: The Timestone Pirates se passa no universo criado por James Gurney onde humanos e dinossauros inteligentes convivem em paz. O jogador guia o aventureiro Clayton por fases 2D, montando aliados pré-históricos e enfrentando piratas atrás de pedras místicas.",
+  "trivia_en": "Its 2002 release coincided with Hallmark's big-budget Dinotopia television miniseries adaptation.",
+  "trivia_pt": "Seu lançamento em 2002 coincidiu com a exibição da superprodução televisiva de Dinotopia na TV.",
+  "x_to_y": [
+    {
+      "game": "Jurassic Park III: Island Attack",
+      "reason_en": "Konami's crisp GBA dinosaur survival-action outing with isometric and side-view stages.",
+      "reason_pt": "Aventura de sobrevivência com dinossauros da Konami no GBA com fases isométricas e laterais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Prehistorik Man",
+      "reason_en": "Colorful retro prehistoric platforming filled with clubs, dinos, and secrets.",
+      "reason_pt": "Plataforma pré-histórica retrô cheia de tacapes, dinossauros e segredos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Dinotopia - The Timestone Pirates",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

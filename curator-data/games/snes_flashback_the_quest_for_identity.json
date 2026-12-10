@@ -1,0 +1,43 @@
+{
+  "dev": "Delphine Software International",
+  "genre": "Cinematic Platformer",
+  "hook_en": "Step into Conrad B. Hart's shoes across Titan and cyberpunk Earth in the North American edition of Delphine's sci-fi epic.",
+  "hook_pt": "Assuma o papel de Conrad B. Hart entre Titã e uma Terra cyberpunk na edição norte-americana do épico sci-fi da Delphine.",
+  "id": "snes_flashback_the_quest_for_identity",
+  "player_en": "Fans praise the clever holocube clue-hunting, tense shield duels, and moody polygonal cutscenes adapted onto a 16-bit cartridge.",
+  "player_pt": "Fãs elogiam a busca por pistas no holocubo, os duelos tensos com escudo e as cenas poligonais cheias de clima adaptadas para o cartucho 16-bit.",
+  "pub": "U.S. Gold",
+  "reception_en": "U.S. critics praised its realistic character movement and cerebral blend of action and adventure, noting only occasional frame dips during busy scenes.",
+  "reception_pt": "A crítica americana elogiou a movimentação realista e a mistura cerebral de ação e aventura, apontando apenas quedas pontuais de quadros em cenas carregadas.",
+  "release_date": "1994-02",
+  "sources": "Libretro DB · Wikipedia (Flashback (1992 video game))",
+  "story_en": "Released in North America under the subtitle The Quest for Identity, the SNES version of Flashback follows Conrad as he pieces together a memory recording warning of alien infiltrators disguised among humanity. Every screen demands careful timing—rolling under gunfire, deploying teleport beacons, and navigating multi-level sci-fi labyrinths.",
+  "story_pt": "Lançado na América do Norte com o subtítulo The Quest for Identity, Flashback no SNES acompanha Conrad reunindo pistas de uma gravação que alerta sobre alienígenas infiltrados na sociedade. Cada tela exige precisão: rolar sob tiros, posicionar transmissores de teleporte e explorar labirintos futuristas cheios de armadilhas.",
+  "trivia_en": "Its 3D-style vector cutscenes were inspired by Delphine's earlier hit Another World, though Flashback replaced pure trial-and-error with structured missions and inventory puzzles.",
+  "trivia_pt": "Suas cenas vetoriais em estilo 3D herdaram a escola de Another World, mas Flashback trocou a tentativa e erro constante por missões estruturadas e enigmas de inventário.",
+  "x_to_y": [
+    {
+      "game": "Flashback",
+      "reason_en": "The European and standard international release of the same SNES adventure.",
+      "reason_pt": "A versão europeia e internacional padrão da mesma aventura no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Blackthorne",
+      "reason_en": "Blizzard's own SNES cinematic gun-platformer with cover mechanics and rotoscoped grit.",
+      "reason_pt": "O jogo de plataforma cinematográfico da Blizzard no SNES, com mecânicas de cobertura e visual rotoscopado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Out of This World",
+      "reason_en": "Delphine's earlier rotoscoped masterpiece for players craving wordless sci-fi survival.",
+      "reason_pt": "A obra anterior publicada pela Delphine para quem busca sobrevivência sci-fi sem diálogos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Flashback - The Quest for Identity",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

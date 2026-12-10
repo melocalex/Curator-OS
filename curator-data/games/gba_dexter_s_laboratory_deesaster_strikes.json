@@ -1,0 +1,43 @@
+{
+  "dev": "Virtucraft",
+  "genre": "Platform / Action-Adventure",
+  "hook_en": "Outsmart an army of Dee Dee clones across Dexter's secret lab in this 2001 Cartoon Network tie-in.",
+  "hook_pt": "Detenha um exército de clones da Dee Dee pelo laboratório secreto de Dexter nesta aventura de 2001.",
+  "id": "gba_dexter_s_laboratory_deesaster_strikes",
+  "player_en": "90s Cartoon Network fans value it for nailing the show's frantic humor and quirky lab inventions, despite tedious fetch quests.",
+  "player_pt": "Fãs dos desenhos dos anos 90 valorizam o humor fiel da série e as invenções do laboratório, apesar das idas e vindas cansativas.",
+  "pub": "Bam Entertainment",
+  "reception_en": "Met with mixed reviews at launch: reviewers liked the lively cartoon presentation and voice snippets, though repetitive tasks and controls drew criticism.",
+  "reception_pt": "Teve recepção mista no lançamento: críticos elogiaram o visual animado e trechos de voz, mas apontaram controles imprecisos e tarefas repetitivas.",
+  "release_date": "2001-09-26",
+  "sources": "Libretro DB · Wikipedia (Dexter's Laboratory: Deesaster Strikes!)",
+  "story_en": "Developed by Virtucraft and published by BAM! Entertainment in September 2001, Dexter's Laboratory: Deesaster Strikes! was one of the first Cartoon Network games on Game Boy Advance. After Dee Dee accidentally clones herself, Dexter must navigate multi-room isometric stages, zap rogue clones, and recover lab equipment.",
+  "story_pt": "Desenvolvido pela Virtucraft e publicado pela BAM! Entertainment em setembro de 2001, Dexter's Laboratory: Deesaster Strikes! foi um dos primeiros jogos da Cartoon Network no GBA. Depois que Dee Dee se clona por acidente, Dexter precisa explorar salas em visão isométrica, neutralizar clones e recuperar equipamentos.",
+  "trivia_en": "The subtitle \"Deesaster Strikes!\" is a playful pun combining \"disaster\" with Dexter's chaos-loving sister Dee Dee.",
+  "trivia_pt": "O subtítulo \"Deesaster Strikes!\" faz um trocadilho em inglês entre \"desastre\" e o nome de Dee Dee, a irmã bagunceira de Dexter.",
+  "x_to_y": [
+    {
+      "game": "Dexter's Laboratory: Chess Challenge",
+      "reason_en": "Follows up Dexter's GBA debut with themed chess boards and quirky animations.",
+      "reason_pt": "Dá sequência à passagem de Dexter pelo GBA com tabuleiros de xadrez temáticos e animações divertidas.",
+      "type": "series"
+    },
+    {
+      "game": "The Powerpuff Girls: Him and Seek",
+      "reason_en": "Fellow early-2000s Cartoon Network action-adventure on the Game Boy Advance.",
+      "reason_pt": "Outra aventura de ação de desenho da Cartoon Network do início dos anos 2000 no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Samurai Jack: The Amulet of Time",
+      "reason_en": "Action-adventure on GBA also inspired by a classic Genndy Tartakovsky animated series.",
+      "reason_pt": "Aventura de ação no GBA também inspirada em uma animação clássica de Genndy Tartakovsky.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Dexter's Laboratory - Deesaster Strikes!",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Silicon & Synapse",
+  "genre": "Racing",
+  "hook_en": "Shred planetary circuits in armored combat racers fueled by classic rock anthems, nitro boosts, and homing missiles.",
+  "hook_pt": "Destrua pistas planetárias em carros armados movidos a hinos do rock clássico, disparos de nitro e mísseis teleguiados.",
+  "id": "snes_rock_n_roll_racing",
+  "player_en": "Beloved by 16-bit couch-co-op veterans for its brisk tournament loop, hidden Viking racer Olaf, and crunchy SNES guitar-synth riffs.",
+  "player_pt": "Amado por veteranos do multiplayer de sofá em 16-bit pelo torneio viciante, pelo piloto secreto Olaf e pelos riffs sintetizados marcantes do SNES.",
+  "pub": "Interplay",
+  "reception_en": "Acclaimed on release as a standout SNES racer, earning top marks for addictive upgrades, split-screen play, and licensed classic rock arrangements.",
+  "reception_pt": "Aclamado no lançamento como um destaque absoluto de corrida no SNES, recebendo notas altas pelas melhorias viciantes, tela dividida e arranjos licenciados de rock clássico.",
+  "sources": "Libretro DB · Wikipedia (Rock n' Roll Racing)",
+  "story_en": "Developed by Silicon & Synapse right before the studio rebranded as Blizzard Entertainment, Rock n' Roll Racing refined isometric combat racing into pure 16-bit perfection. Across six hazardous worlds, racers cash in bounties for mines, jumps, and heavy armor while rocking to instrumental covers of \"Paranoid,\" \"Born to Be Wild,\" and \"Bad to the Bone.\"",
+  "story_pt": "Desenvolvido pela Silicon & Synapse pouco antes de o estúdio adotar o nome Blizzard Entertainment, Rock n' Roll Racing levou a corrida isométrica com combate à perfeição nos 16-bit. Por seis planetas perigosos, você investe prêmios em minas, saltos e blindagem ao som de versões instrumentais de \"Paranoid\", \"Born to Be Wild\" e \"Bad to the Bone\".",
+  "trivia_en": "Holding a quick button code on the driver select screen unlocks Olaf—the stout shield-bearing hero from Silicon & Synapse's earlier hit The Lost Vikings.",
+  "trivia_pt": "Um código rápido na tela de seleção libera Olaf, o guerreiro barbudo de escudo vindo diretamente de The Lost Vikings, sucesso anterior da própria Silicon & Synapse.",
+  "x_to_y": [
+    {
+      "game": "Radical Psycho Machine Racing",
+      "reason_en": "The 1991 Silicon & Synapse predecessor where the isometric racer concept first took shape.",
+      "reason_pt": "O antecessor de 1991 da Silicon & Synapse onde o conceito isométrico nasceu.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "Pairs tight split-screen competitive racing with item-driven sabotage on SNES.",
+      "reason_pt": "Combina disputas intensas em tela dividida com sabotagens de itens no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Rock n' Roll Racing",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

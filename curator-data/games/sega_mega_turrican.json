@@ -1,0 +1,36 @@
+{
+  "dev": "Factor 5",
+  "genre": "Platformer / Run and Gun",
+  "hook_en": "Grapple across alien strongholds and unleash relentless cybernetic firepower to Chris Hülsbeck's soundtrack!",
+  "hook_pt": "Balance-se com o gancho de energia por fortalezas alienígenas ao som da trilha eletrizante de Chris Hülsbeck!",
+  "id": "sega_mega_turrican",
+  "player_en": "Run-and-gun fans praise its silky grapple-hook flow, hidden 1-ups, and European arcade-style polish.",
+  "player_pt": "Fãs de run-and-gun elogiam a fluidez do gancho elétrico, os segredos escondidos e o acabamento técnico europeu impecável.",
+  "pub": "Data East",
+  "reception_en": "Celebrated by critics and players for bringing European Amiga action craftsmanship to the Mega Drive with razor-sharp controls, lush visuals, and memorable music.",
+  "reception_pt": "Celebrado por críticos e jogadores por trazer o capricho da escola europeia do Amiga ao Mega Drive com controles afiados, belos visuais e música memorável.",
+  "sources": "Libretro DB · Wikipedia (Mega Turrican)",
+  "story_en": "Built from the ground up for the Mega Drive by German studio Factor 5 and published by Data East, Mega Turrican refines the classic run-and-gun series with a dynamic plasma rope grapple hook. Players blast through five sprawling sci-fi stages, morph into a spinning energy wheel, and battle towering biomech bosses to overthrow The Machine.",
+  "story_pt": "Construído do zero para o Mega Drive pelo estúdio alemão Factor 5 e publicado pela Data East, Mega Turrican aprimora a clássica série de ação com um gancho de plasma para escalar cenários. Você atravessa cinco fases de ficção científica, rola em forma de roda energética e enfrenta chefes biomecânicos gigantes.",
+  "trivia_en": "Unlike earlier entries, Mega Turrican was created on Mega Drive first and only later converted to the Amiga by Kaiko and Neon Studios under the title Turrican 3: Payment Day.",
+  "trivia_pt": "Ao contrário dos jogos anteriores, Mega Turrican nasceu primeiro no Mega Drive e só depois foi convertido para o Amiga como Turrican 3: Payment Day.",
+  "x_to_y": [
+    {
+      "game": "Super Turrican",
+      "reason_en": "Factor 5's sister 16-bit entry on the Super NES sharing the series' explosive weaponry and music.",
+      "reason_pt": "O capítulo irmão de 16 bits da Factor 5 no Super Nintendo com o mesmo arsenal explosivo e trilha marcante.",
+      "type": "series"
+    },
+    {
+      "game": "Contra: Hard Corps",
+      "reason_en": "If you crave intense Genesis run-and-gun boss rushes and multi-directional firepower.",
+      "reason_pt": "Para quem busca tiroteios intensos de Mega Drive com chefes memoráveis e ação sem trégua.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mega Turrican",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

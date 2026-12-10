@@ -1,0 +1,37 @@
+{
+  "dev": "Eurocom / Shiny Entertainment",
+  "genre": "Platform / Run and Gun",
+  "hook_en": "Groovy! An ordinary earthworm in a super suit whips, shoots, and launches cows across quirky 8-bit worlds.",
+  "hook_pt": "Uma minhoca comum dentro de um traje espacial dá chicotadas, atira e arremessa vacas por mundos 8 bits surreais.",
+  "id": "gb_earthworm_jim",
+  "player_en": "Fans appreciate Eurocom's faithful effort to translate Doug TenNapel's zany animation and humor onto the monochrome Game Boy screen.",
+  "player_pt": "Os fãs valorizam o esforço fiel da Eurocom em traduzir a animação maluca e o humor de Doug TenNapel para a tela monocromática do Game Boy.",
+  "pub": "Playmates Interactive",
+  "reception_en": "While the 16-bit originals earned widespread raves for their fluid cartoon visuals, critics found the Game Boy version a surprisingly playable, if cramped, pocket port.",
+  "reception_pt": "Enquanto os originais de 16 bits receberam elogios em massa pelo visual de desenho animado, a crítica considerou a versão de Game Boy uma adaptação surpreendentemente jogável, apesar da tela apertada.",
+  "release_date": "1995-09-01",
+  "sources": "Libretro DB · Wikipedia (Earthworm Jim (video game)) · Wikipedia PT",
+  "story_en": "Created by Shiny Entertainment in 1994 for the Genesis and SNES, Earthworm Jim became an instant 16-bit mascot hit thanks to its absurd humor and hand-drawn animation. Eurocom adapted the run-and-gun adventure for the Game Boy in 1995, packing Jim's plasma blaster, head-whip, and bizarre bosses like Psy-Crow into an 8-bit cartridge. Though pared down from the home console editions, it keeps the offbeat spirit of New Junk City and Andy Asteroids intact.",
+  "story_pt": "Criado pela Shiny Entertainment em 1994 para Mega Drive e SNES, Earthworm Jim virou um sucesso imediato dos 16 bits pelo humor absurdo e animação desenhada à mão. A Eurocom adaptou a aventura de tiro e plataforma para o Game Boy em 1995, comprimindo a pistola de plasma, o chicote de minhoca e chefes bizarros como Psy-Crow em um cartucho de 8 bits. Mesmo simplificado frente aos consoles de mesa, ele preserva o espírito excêntrico do original.",
+  "trivia_en": "Because of its soaring popularity, Earthworm Jim spawned an animated TV series voiced by Dan Castellaneta—the voice of Homer Simpson.",
+  "trivia_pt": "Com o sucesso estrondoso do jogo, Earthworm Jim ganhou uma série animada na TV em que o personagem foi dublado em inglês por Dan Castellaneta, a voz do Homer Simpson.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim: Menace 2 the Galaxy",
+      "reason_en": "Brings Jim back exclusively for the Game Boy Color with larger, collectible-focused levels.",
+      "reason_pt": "Traz Jim de volta em uma aventura exclusiva para Game Boy Color focada em exploração e coleta.",
+      "type": "series"
+    },
+    {
+      "game": "Boogerman: A Pick and Flick Adventure",
+      "reason_en": "Shares the gross-out 90s comic attitude and quirky platforming style.",
+      "reason_pt": "Compartilha o humor escrachado dos anos 90 e o estilo irreverente de plataforma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Earthworm Jim",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

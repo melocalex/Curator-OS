@@ -1,0 +1,36 @@
+{
+  "dev": "Radical Entertainment",
+  "genre": "Action",
+  "hook_en": "Wrangle mischievous kids through an unruly amusement park in a notoriously tough 16-bit beat 'em up tie-in.",
+  "hook_pt": "Tente controlar crianças endiabradas em um parque de diversões caótico nesta adaptação 16-bit famosa pela dificuldade ingrata.",
+  "id": "snes_bebe_s_kids",
+  "player_en": "Modern retro gamers view it mostly as a notorious curiosity and challenge run due to sluggish controls, awkward hitboxes, and relentless swarms of park mascots.",
+  "player_pt": "Jogadores retrô modernos encaram o título como uma curiosidade notória e desafio extremo pelos controles travados, colisões imprecisas e hordas incessantes de inimigos.",
+  "pub": "Motown Software",
+  "reception_en": "Both at launch and in retrospective coverage, Bebe's Kids received overwhelmingly negative reviews, with critics citing broken collision detection and tedious level design.",
+  "reception_pt": "Tanto no lançamento quanto em análises retrospectivas, Bebe's Kids recebeu críticas majoritariamente negativas por falhas graves de colisão e fases cansativas.",
+  "sources": "Libretro DB · Wikipedia (Bebe's Kids (video game))",
+  "story_en": "Developed by Radical Entertainment and published by Motown Software/Paramount Interactive in 1994, Bebe's Kids adapts the 1992 animated comedy created by comedian Robin Harris. Players step into a side-scrolling beat 'em up set across Fun World amusement park, fending off security guards, clowns, and troublemakers across unforgiving stages.",
+  "story_pt": "Desenvolvido pela Radical Entertainment e publicado pela Motown Software/Paramount Interactive em 1994, Bebe's Kids adapta a comédia animada de 1992 criada por Robin Harris. O jogo coloca o jogador em um beat 'em up lateral pelo parque Fun World, enfrentando seguranças, palhaços e encrenqueiros em fases impiedosas.",
+  "trivia_en": "It was one of the very few games published under Paramount Interactive's short-lived Motown Software label, making complete copies uncommon today.",
+  "trivia_pt": "Foi um dos raríssimos títulos lançados pelo efêmero selo Motown Software da Paramount Interactive, tornando cópias completas incomuns hoje em dia.",
+  "x_to_y": [
+    {
+      "game": "Shaq Fu",
+      "reason_en": "Another infamous 1990s pop-culture licensed brawler remembered for its rough mechanics.",
+      "reason_pt": "Outro jogo de luta licenciado famoso dos anos 90 lembrado pela jogabilidade problemática.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Home Improvement: Power Tool Pursuit!",
+      "reason_en": "A quirky 1990s screen-to-SNES action curiosity from the same era of licensed cartridges.",
+      "reason_pt": "Outra curiosidade de ação licenciada da TV e cinema para SNES da mesma época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Bebe's Kids",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

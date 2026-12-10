@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Platform",
+  "hook_en": "Step into animated worlds of Adventure, Fantasy, and Horror as Richard Tyler battles classic literary perils!",
+  "hook_pt": "Entre em mundos animados de Aventura, Fantasia e Terror enquanto Richard Tyler enfrenta perigos clássicos da literatura!",
+  "id": "snes_the_pagemaster",
+  "player_en": "Remembered by 90s moviegoers for its atmospheric library-to-storybook visuals, though players note stiff jumps and sharp difficulty spikes.",
+  "player_pt": "Lembrado pelo público dos anos 90 pelo visual atmosférico da biblioteca aos livros, embora jogadores apontem saltos rígidos e picos altos de dificuldade.",
+  "pub": "Fox Interactive",
+  "reception_en": "Received lukewarm reviews in 1994, earning praise for faithful film-world art while drawing criticism for unforgiving hitboxes.",
+  "reception_pt": "Recebeu críticas mornas em 1994, elogiado pela arte fiel aos mundos do filme, mas criticado por hitboxes pouco generosas.",
+  "sources": "Wikipedia (The Pagemaster (video game))",
+  "story_en": "Developed by Probe Software and published by Fox Interactive in 1994 alongside the Macaulay Culkin film, The Pagemaster sweeps cautious young Richard Tyler into an illustrated universe. Armed with magic dust and bookish companions Adventure, Fantasy, and Horror, players leap across haunted libraries, pirate decks, and dragon lairs. Each genre wing introduces distinct hazards and bosses lifted directly from the movie's literary homages.",
+  "story_pt": "Desenvolvido pela Probe Software e publicado pela Fox Interactive em 1994 junto ao filme com Macaulay Culkin, The Pagemaster transporta o cauteloso jovem Richard Tyler para um universo ilustrado. Equipado com pó mágico e acompanhado pelos livros Aventura, Fantasia e Terror, o jogador atravessa bibliotecas assombradas, navios piratas e covis de dragões. Cada ala literária traz perigos e chefes ligados diretamente às homenagens do longa.",
+  "trivia_en": "The game was one of Fox Interactive's very first console releases upon launching its interactive entertainment division in 1994.",
+  "trivia_pt": "O jogo foi um dos primeiros lançamentos para console da Fox Interactive após a inauguração de sua divisão de entretenimento interativo em 1994.",
+  "x_to_y": [
+    {
+      "game": "Mickey Mania: The Timeless Adventures of Mickey Mouse",
+      "reason_en": "Classic 16-bit platformer leaping across distinct storybook and cartoon worlds.",
+      "reason_pt": "Clássico de plataforma em 16 bits que atravessa mundos distintos de animação e fantasia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Home Alone",
+      "reason_en": "Fellow 16-bit movie tie-in starring Macaulay Culkin's young screen persona.",
+      "reason_pt": "Outra adaptação de filme nos 16 bits estrelada pelo jovem personagem de Macaulay Culkin.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Pagemaster",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

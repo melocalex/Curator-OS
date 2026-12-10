@@ -1,0 +1,37 @@
+{
+  "dev": "Twilight",
+  "genre": "Platform",
+  "hook_en": "Help Fred Flintstone rescue Pebbles and Bamm-Bamm from Cliff Vandercave in Bedrock's 1994 movie tie-in.",
+  "hook_pt": "Ajude Fred Flintstone a resgatar Pedrita e Bambam das garras de Cliff Vandercave na adaptação do filme de 1994.",
+  "id": "gb_the_flintstones",
+  "player_en": "Retro players note its surprisingly charming prehistoric sprites and catchy chiptune arrangements alongside tough, old-school platform jumps.",
+  "player_pt": "Jogadores retrô destacam os sprites pré-históricos simpáticos e a trilha animada, apesar dos saltos exigentes típicos da era 8 bits.",
+  "pub": "Ocean Software",
+  "reception_en": "Met with modest reviews in 1994 as a fairly standard licensed platformer, though fans of the live-action film appreciated the Bedrock cameos.",
+  "reception_pt": "Recebeu críticas modestas em 1994 como um jogo de plataforma licenciado convencional, ainda que fãs do filme em live-action curtissem as referências a Bedrock.",
+  "release_date": "1994-01-01",
+  "sources": "Curator OS Archive",
+  "story_en": "Developed by Twilight and published by Ocean Software to accompany the 1994 live-action Flintstones feature film, this Game Boy platformer sends Fred tearing across Bedrock with his trusty stone club. After scheming executive Cliff Vandercave frames Fred and kidnaps the kids, players dodge dinosaurs, ride mine carts, and gather bowling balls across colorful—albeit monochrome—stages. Ocean simultaneously released distinct Flintstones movie games for home consoles, making the handheld version its own compact quest.",
+  "story_pt": "Desenvolvido pela Twilight e publicado pela Ocean Software para acompanhar o filme em live-action de Os Flintstones de 1994, este jogo de Game Boy coloca Fred para atravessar Bedrock armado com sua clava de pedra. Depois que o vilão Cliff Vandercave arma uma armadilha e sequestra as crianças, você desvia de dinossauros, pilota carrinhos de mina e coleta bolas de boliche pelas fases. A Ocean lançou versões diferentes para consoles de mesa, tornando a edição portátil uma jornada própria.",
+  "trivia_en": "Two completely different Flintstones games hit the original Game Boy: Taito's 1993 'King Rock Treasure Island' based on the cartoon, and Ocean's 1994 movie tie-in.",
+  "trivia_pt": "O Game Boy original recebeu dois jogos bem diferentes da franquia: 'King Rock Treasure Island' da Taito em 1993, baseado no desenho, e esta adaptação do filme da Ocean em 1994.",
+  "x_to_y": [
+    {
+      "game": "The Flintstones: King Rock Treasure Island",
+      "reason_en": "Taito's earlier Game Boy Flintstones platformer inspired directly by the classic Hanna-Barbera cartoon.",
+      "reason_pt": "O jogo anterior dos Flintstones no Game Boy, feito pela Taito com base direta no desenho clássico.",
+      "type": "series"
+    },
+    {
+      "game": "The Jungle Book",
+      "reason_en": "Another mid-90s animated film platformer tailored for the monochrome Game Boy.",
+      "reason_pt": "Outro clássico de plataforma dos anos 90 adaptado de animação para o Game Boy monocromático.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Flintstones",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Sports",
+  "hook_en": "Smash through defensive lines in Williams' over-the-top arcade football port packed with digitized voices and bruising tackles.",
+  "hook_pt": "Atropela a defesa adversária nesta conversão arcade exagerada de futebol americano cheia de vozes digitalizadas e pancadas pesadas.",
+  "id": "snes_super_high_impact",
+  "player_en": "Retro sports fans enjoy its gritty early-90s arcade swagger and hilarious trash-talking audio, even when compared with deeper sims like Madden.",
+  "player_pt": "Fãs de esportes retrô curtem a atitude arcade dos anos 90 e os áudios provocadores, mesmo sendo bem mais simples que simuladores como Madden.",
+  "pub": "Acclaim Entertainment",
+  "reception_en": "Upon release, critics gave it average marks—praising its animation and digitized voice clips while noting shallow playbooks and stiff pacing.",
+  "reception_pt": "No lançamento, recebeu avaliações medianas — elogiado pelas animações e vozes digitalizadas, mas criticado pelo repertório raso de jogadas e ritmo um pouco duro.",
+  "sources": "Libretro DB · Wikipedia (Super High Impact)",
+  "story_en": "Published by Acclaim for the Super NES in 1993, Super High Impact adapts Williams Electronics' 1991 arcade hit High Impact Football. Stripping away complex gridiron simulation for bruising arcade hits, flashy close-ups, and digitized referee calls, it paved the way toward Midway's later NFL Blitz formula.",
+  "story_pt": "Publicado pela Acclaim para o Super Nintendo em 1993, Super High Impact adapta o sucesso de fliperama High Impact Football (1991) da Williams Electronics. Trocando simulações complexas por impactos brutais, closes dramáticos e vozes digitalizadas, antecipou o espírito exagerado que depois consagraria NFL Blitz.",
+  "trivia_en": "In arcades, High Impact Football's hard-hitting team at Williams later evolved the formula into the smash hit NFL Blitz.",
+  "trivia_pt": "Nos fliperamas, a própria equipe responsável por High Impact Football na Williams evoluiria essa fórmula anos depois no fenômeno NFL Blitz.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "The gold standard for brisk, endlessly replayable 16-bit console football action.",
+      "reason_pt": "O padrão ouro em agilidade e fator replay para futebol americano nos consoles de 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "John Madden Football",
+      "reason_en": "Offers deeper playbook strategy and authentic 16-bit gridiron simulation on SNES.",
+      "reason_pt": "Oferece táticas mais profundas e simulação autêntica do esporte no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super High Impact",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

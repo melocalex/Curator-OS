@@ -1,0 +1,36 @@
+{
+  "dev": "Virgin Games",
+  "genre": "Platform",
+  "hook_en": "Leap across giant everyday worlds as 7 Up's sunglasses-wearing mascot in a vibrant 16-bit platformer.",
+  "hook_pt": "Salte por cenários gigantes do cotidiano como o mascote de óculos escuros da 7 Up neste plataforma vibrante.",
+  "id": "sega_cool_spot",
+  "player_en": "Retro players praise its fluid animation, catchy Tommy Tallarico soundtrack, and surprisingly sharp platforming.",
+  "player_pt": "Jogadores retrô elogiam as animações fluidas, a trilha cativante de Tommy Tallarico e a jogabilidade surpreendentemente sólida.",
+  "pub": "Virgin Games",
+  "reception_en": "Earned strong contemporary praise for transcending its advergame premise with top-tier animation and engaging level design.",
+  "reception_pt": "Conquistou fortes elogios na época por superar o rótulo de jogo publicitário com animação de ponta e fases bem construídas.",
+  "sources": "Libretro DB · Wikipedia (Cool Spot)",
+  "story_en": "Released in 1993 for the Sega Genesis before expanding to other platforms, Cool Spot starred 7 Up's red dot mascot during the height of 1990s brand-character games. Directed and programmed with veteran Virgin Games talent including David Perry, the game sends Spot across oversized beaches, toy stores, and bathhouses collecting Cool Points to rescue captured friends.",
+  "story_pt": "Lançado em 1993 para Mega Drive antes de chegar a outros sistemas, Cool Spot estrelava o ponto vermelho da 7 Up no auge dos mascotes publicitários dos anos 90. Desenvolvido por talentos da Virgin Games como David Perry, o título coloca Spot em praias, lojas de brinquedos e banheiros gigantes para resgatar seus amigos.",
+  "trivia_en": "In Europe, where 7 Up did not heavily use the Spot mascot, references to the soft drink were scrubbed from the intro and replaced with generic soda bottles.",
+  "trivia_pt": "Na Europa, onde o mascote Spot não era tão associado à 7 Up, referências ao refrigerante foram removidas da abertura e trocadas por garrafas genéricas.",
+  "x_to_y": [
+    {
+      "game": "Spot Goes to Hollywood",
+      "reason_en": "The isometric sequel sending Spot into movie-themed stages on 16-bit and 32-bit consoles.",
+      "reason_pt": "A sequência isométrica que leva Spot para fases temáticas de cinema em 16 e 32 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Global Gladiators",
+      "reason_en": "Another slick Virgin Games platformer developed with David Perry's signature fluid animation style.",
+      "reason_pt": "Outro jogo de plataforma ágil da Virgin Games com o estilo fluido característico da equipe de David Perry.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Cool Spot",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

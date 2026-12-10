@@ -1,0 +1,36 @@
+{
+  "dev": "Delphine Software International",
+  "genre": "Action-Adventure",
+  "hook_en": "Survive an alien world with zero HUD and rotoscoped cinema flair after a lab experiment hurls physicist Lester across dimensions.",
+  "hook_pt": "Sobreviva a um mundo alienígena sem HUD e com animação rotoscopiada após um experimento lançar o físico Lester por outra dimensão.",
+  "id": "snes_another_world",
+  "player_en": "Revered as a milestone of cinematic storytelling, even as players wrestle with its famously unforgiving trial-and-error gunfights and slowdowns.",
+  "player_pt": "Reverenciado como marco da narrativa cinematográfica, mesmo com jogadores sofrendo nas trocas de tiro implacáveis e eventuais quedas de quadro.",
+  "pub": "Interplay",
+  "reception_en": "Critics hailed Éric Chahi's minimalist visual artistry and atmospheric tension, while noting the SNES port's slower frame rate and censored minor details.",
+  "reception_pt": "A crítica exaltou a arte minimalista de Éric Chahi e a tensão atmosférica, apontando apenas lentidão pontual e pequenas censuras na edição de SNES.",
+  "sources": "Libretro DB; Wikipedia (Another World (video game))",
+  "story_en": "Designed by Éric Chahi and released on Amiga in 1991 before Interplay brought it to the Super NES in 1993 (under the North American title Out of This World), Another World stripped away text and interfaces to tell a pure visual sci-fi story. After lightning strikes his particle accelerator, Lester Knight Chaykin must befriend an alien captive and wield a multi-mode laser pistol to survive.",
+  "story_pt": "Criado por Éric Chahi para Amiga em 1991 antes de a Interplay levá-lo ao Super NES em 1993 (como Out of This World na América do Norte), Another World dispensou textos e barras na tela para contar uma história puramente visual. Após um raio atingir seu acelerador de partículas, Lester faz amizade com um alienígena e usa uma pistola laser versátil para sobreviver.",
+  "trivia_en": "The Super NES version features a custom orchestral-style soundtrack by Charles Deenen and Interplay, replacing the sparse soundscape of the original computer release.",
+  "trivia_pt": "A versão de Super NES ganhou uma trilha sonora sinfônica exclusiva composta por Charles Deenen e a equipe da Interplay, substituindo o som minimalista original.",
+  "x_to_y": [
+    {
+      "game": "Flashback: The Quest for Identity",
+      "reason_en": "Delphine Software's spiritual follow-up refining rotoscoped cinematic platforming and sci-fi intrigue.",
+      "reason_pt": "Sucessor espiritual da Delphine Software refinando o plataforma cinematográfico e a trama sci-fi.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Prince of Persia (SNES)",
+      "reason_en": "Deliberate, animation-driven 16-bit cinematic platforming built on timing and lethal traps.",
+      "reason_pt": "Plataforma cinematográfico 16-bit focado em animação realista, ritmo preciso e armadilhas letais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Another World",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

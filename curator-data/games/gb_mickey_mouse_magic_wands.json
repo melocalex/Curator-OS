@@ -1,0 +1,37 @@
+{
+  "dev": "Kemco",
+  "genre": "Puzzle",
+  "hook_en": "Wave Mickey's enchanted wand to transform blocks and free kidnapped pals across whimsical castle stages in Kemco's puzzle-action gem.",
+  "hook_pt": "Balance a varinha mágica de Mickey para transformar blocos e libertar seus amigos neste encantador quebra-cabeça de ação da Kemco.",
+  "id": "gb_mickey_mouse_magic_wands",
+  "player_en": "Fans of classic Kemco handhelds praise its cheerful Disney sprites, forgiving pace, and clever tile-flipping puzzle traps.",
+  "player_pt": "Fãs dos clássicos portáteis da Kemco elogiam os sprites simpáticos da Disney, o ritmo acessível e as armadilhas inteligentes com blocos mágicos.",
+  "pub": "Kemco",
+  "reception_en": "Appreciated by portable players as a charming, family-friendly blend of light action and spatial puzzle design.",
+  "reception_pt": "Apreciado pelos jogadores portáteis como uma mistura cativante e acessível de ação leve e quebra-cabeça espacial.",
+  "release_date": "1993-12-22",
+  "sources": "Libretro DB · Wikipedia (Mickey Mouse: Magic Wands!)",
+  "story_en": "Released in Japan in December 1993 as Mickey Mouse V: Mahou no Stick and later brought to Europe (1995) and North America (1998 by Nintendo), Magic Wands! stars Mickey exploring a wizard's castle to rescue Minnie, Donald, Goofy, and Pluto. Zapping stage tiles with Mickey's wand causes hidden crystals or blocks to pop up, trapping enemies or unlocking exit doors.",
+  "story_pt": "Lançado no Japão em dezembro de 1993 como Mickey Mouse V: Mahou no Stick e levado depois à Europa (1995) e à América do Norte (1998, pela Nintendo), Magic Wands! mostra Mickey invadindo um castelo para resgatar Minnie, Donald, Pateta e Pluto. Ao acertar blocos com a varinha, cristais e plataformas surgem para prender inimigos e abrir portas.",
+  "trivia_en": "Because Nintendo published the game in North America years after its Japanese launch, its US release became one of the last original monochrome Game Boy titles on store shelves.",
+  "trivia_pt": "Como a Nintendo o publicou na América do Norte apenas em 1998, sua edição americana acabou sendo um dos últimos lançamentos originais do Game Boy monocromático.",
+  "x_to_y": [
+    {
+      "game": "Mickey Mouse",
+      "reason_en": "Kemco's earlier 1991 Game Boy Disney puzzle-platformer.",
+      "reason_pt": "O jogo anterior da Kemco de 1991 com Mickey no Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "Solomon's Club",
+      "reason_en": "Delivers similar magic-wand block creation and spatial puzzle challenges on Game Boy.",
+      "reason_pt": "Oferece criação mágica de blocos com varinha e desafios espaciais semelhantes no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mickey Mouse - Magic Wands!",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

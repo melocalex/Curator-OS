@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Shooter",
+  "hook_en": "Grab your six-shooter or shotgun and outgun outlaws across a vibrant, fast-talking Old West arcade blast.",
+  "hook_pt": "Saque seu revólver ou escopeta e encare fora-da-lei em um tiroteio de Velho Oeste vibrante e cheio de carisma.",
+  "id": "sega_sunset_riders",
+  "player_en": "While arcade purists miss the four-player lineup, Genesis players enjoy its responsive controls, boss encounters, and catchy Wild West tunes.",
+  "player_pt": "Embora puristas sintam falta do quarteto do fliperama, jogadores de Mega Drive curtem os controles ágeis, os chefes marcantes e a trilha animada de faroeste.",
+  "pub": "Konami",
+  "reception_en": "Viewed as a scaled-back yet brisk conversion of Konami's beloved 1991 arcade hit, trimmed to two playable heroes and fewer stages for Genesis.",
+  "reception_pt": "Visto como uma conversão reduzida porém empolgante do sucesso arcade de 1991 da Konami, enxugada para dois heróis jogáveis e menos fases no Mega Drive.",
+  "sources": "Libretro DB · Wikipedia (Sunset Riders)",
+  "story_en": "Konami brought its 1991 arcade run-and-gun Sunset Riders to the Sega Genesis in 1993 with an ambitious, heavily reworked port. Stepping into the boots of bounty hunters Billy or Cormano, players sprint, slide, and leap across saloons, speeding trains, and canyon ambushes to collect outlaw bounties. Though pared down from the four-player arcade and differing sharply from the SNES port, it retained the charismatic Wild West energy.",
+  "story_pt": "A Konami levou seu run-and-gun arcade de 1991, Sunset Riders, para o Mega Drive em 1993 em uma adaptação bastante reformulada. No papel dos caçadores de recompensas Billy ou Cormano, você corre, desliza e salta por saloons, trens em movimento e emboscadas no deserto atrás dos criminosos mais procurados. Mesmo reduzido em relação ao fliperama de quatro jogadores e bem diferente da versão de SNES, manteve o carisma do faroeste.",
+  "trivia_en": "Unlike the Super NES version, the Genesis edition omitted Steve and Bob entirely, leaving only revolver-toting Billy and shotgun-wielding Cormano—plus an exclusive two-player versus duel mode.",
+  "trivia_pt": "Ao contrário da versão de Super NES, o Mega Drive deixou Steve e Bob de fora, mantendo apenas Billy e Cormano — mas ganhou um modo duelo exclusivo para dois jogadores.",
+  "x_to_y": [
+    {
+      "game": "Contra: Hard Corps",
+      "reason_en": "Konami's ultimate Genesis run-and-gun showcase with relentless bosses and blistering speed.",
+      "reason_pt": "O ápice do run-and-gun da Konami no Mega Drive, com chefes implacáveis e velocidade alucinante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gunstar Heroes",
+      "reason_en": "Brings similarly explosive co-op side-scrolling gunplay and creative boss showdowns to the Mega Drive.",
+      "reason_pt": "Traz tiroteio cooperativo explosivo e batalhas criativas contra chefes no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Sunset Riders",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "Step into Shinichi Kudo's shrunken shoes to crack clever anime whodunits on the Game Boy Advance.",
+  "hook_pt": "Calce os sapatos de Conan Edogawa para desvendar mistérios policiais dignos do anime no Game Boy Advance.",
+  "id": "gba_detective_conan",
+  "player_en": "Japanese mystery buffs and fans of Gosho Aoyama's manga highlight the GBA entries for capturing the series' deduction atmosphere.",
+  "player_pt": "Fãs de mistério e da obra de Gosho Aoyama destacam os títulos de GBA por capturarem bem o clima investigativo da série.",
+  "pub": "Banpresto",
+  "reception_en": "Released only in Japan by Banpresto, the GBA Detective Conan adventures found a steady audience among dedicated mystery and anime fans.",
+  "reception_pt": "Lançadas apenas no Japão pela Banpresto, as aventuras de Detective Conan no GBA encontraram público cativo entre fãs de animes e mistérios.",
+  "sources": "GBA Retro Catalog · Detective Conan (Banpresto GBA) archival records",
+  "story_en": "Published by Banpresto exclusively in Japan for the Game Boy Advance (spanning entries like Nerawareta Tantei and Akatsuki no Monument), Detective Conan puts players on the trail of ingenious crimes. Examining crime scenes, interviewing suspects, and piecing together evidence lets players solve multi-chapter cases alongside Ran and Kogoro.",
+  "story_pt": "Publicado pela Banpresto exclusivamente no Japão para o Game Boy Advance (em títulos como Nerawareta Tantei e Akatsuki no Monument), Detective Conan coloca o jogador na trilha de crimes engenhosos. Investigando cenas, interrogando suspeitos e conectando evidências, é possível resolver casos em capítulos ao lado de Ran e Kogoro.",
+  "trivia_en": "Despite Detective Conan's massive global popularity, none of Banpresto's GBA mystery games received an official Western localization.",
+  "trivia_pt": "Apesar do sucesso mundial de Detective Conan, nenhum dos jogos de mistério da Banpresto no GBA ganhou localização oficial no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "Detective Academy Q",
+      "reason_en": "Fellow Japanese GBA manga-mystery adventure packed with logic puzzles and alibis.",
+      "reason_pt": "Outro jogo japonês de mistério baseado em mangá no GBA, cheio de enigmas lógicos e álibis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Phoenix Wright: Ace Attorney",
+      "reason_en": "Sharp GBA investigation and contradiction-spotting drama born on Nintendo's handheld.",
+      "reason_pt": "Drama investigativo afiado nascido no GBA japonês, focado em descobrir contradições.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Detective Conan",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

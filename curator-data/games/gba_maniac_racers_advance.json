@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Racing",
+  "hook_en": "Catch massive air, chain nitro boosts, and conquer stunt-packed dirt courses in Konami's European GBA racer.",
+  "hook_pt": "Decole em saltos gigantescos, emende turbos de nitro e domine pistas de terra cheias de acrobacias neste arcade da Konami.",
+  "id": "gba_maniac_racers_advance",
+  "player_en": "GBA racing fans highlight its smooth scaling visuals, forgiving stunt physics, and brisk arcade progression.",
+  "player_pt": "Fãs de corrida no GBA destacam os efeitos fluidos de escala, a física permissiva das acrobacias e a progressão arcade direta ao ponto.",
+  "pub": "Konami",
+  "reception_en": "Earned average to positive impressions upon launch, praised for energetic 2D sprite scaling and approachable stunt-racing mechanics.",
+  "reception_pt": "Recebeu impressões medianas a positivas no lançamento, com elogios ao efeito dinâmico de escala 2D e à jogabilidade acessível de corrida acrobática.",
+  "sources": "Libretro DB · Wikipedia (Motocross Maniacs Advance)",
+  "story_en": "Maniac Racers Advance is the European release title for Motocross Maniacs Advance, developed and published by Konami for the Game Boy Advance in 2002. Serving as a spirited revival of the 1989 Game Boy classic Motocross Maniacs, it sends dirt bikers flying over loops, ramps, and hazards across multiple themed tracks. Players perform mid-air flips and collect nitro items to shave seconds off lap times.",
+  "story_pt": "Maniac Racers Advance é o título europeu de Motocross Maniacs Advance, desenvolvido e publicado pela Konami para o Game Boy Advance em 2002. Funcionando como uma continuação espiritual do clássico Motocross Maniacs de 1989 do Game Boy, o jogo lança motociclistas por loopings, rampas e obstáculos em pistas variadas. O jogador realiza manobras aéreas e coleta recargas de nitro para pulverizar recordes de tempo.",
+  "trivia_en": "The game's side-view camera dynamically zooms in and out using GBA hardware scaling as riders launch high above the track.",
+  "trivia_pt": "A câmera lateral dá zoom dinâmico usando o hardware de escala do GBA sempre que o piloto decola bem acima da pista.",
+  "x_to_y": [
+    {
+      "game": "Motocross Maniacs Advance",
+      "reason_en": "The North American and Japanese counterpart of the exact same GBA release.",
+      "reason_pt": "A versão norte-americana e japonesa exatamente do mesmo lançamento de GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Motocross Maniacs",
+      "reason_en": "The 1989 monochrome Game Boy original that established the series' loop-the-loop stunt formula.",
+      "reason_pt": "O original de 1989 no Game Boy monocromático que criou a fórmula de pistas com loopings e acrobacias.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Maniac Racers Advance",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

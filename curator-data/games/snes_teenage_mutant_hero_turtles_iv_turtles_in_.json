@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Beat'em Up",
+  "hook_en": "Grab a slice and smash the Foot Clan across prehistory and the distant future in the European release of Konami's beat 'em up masterpiece.",
+  "hook_pt": "Enfrente o Clã do Pé da pré-história ao futuro distante na edição europeia da obra-prima beat 'em up da Konami no SNES.",
+  "id": "snes_teenage_mutant_hero_turtles_iv_turtles_in_",
+  "player_en": "Beloved for effortless co-op fun, Mode 7 screen-tossing moves, and unforgettable music, it remains a perennial pick on \"best SNES games\" lists.",
+  "player_pt": "Amado pela diversão cooperativa imediata, pelo golpe que arremessa inimigos na tela em Mode 7 e pela trilha inesquecível, é presença constante em listas de melhores do SNES.",
+  "pub": "Konami",
+  "reception_en": "Acclaimed as one of the finest beat 'em ups of the 16-bit era, celebrated for expanding upon the 1991 arcade cabinet with console-exclusive bosses and stages.",
+  "reception_pt": "Aclamado como um dos melhores beat 'em ups da era 16 bits, celebrado por expandir o fliperama de 1991 com chefes e fases exclusivas para o console.",
+  "sources": "Libretro DB · Wikipedia (Teenage Mutant Ninja Turtles: Turtles in Time) · Wikipedia PT",
+  "story_en": "Released in PAL regions under the \"Hero Turtles\" title, this 1992 SNES adaptation of Konami's hit 1991 arcade game sends Leonardo, Donatello, Michelangelo, and Raphael hurtling through time to stop Shredder and Krang. Far more than a straight port, the Super Nintendo version added the Technodrome stage, boss fights against Slash and Bebop & Rocksteady, and Mode 7 effects letting players hurl Foot Soldiers straight toward the screen. Its tight pacing and vibrant sprites made it an instant co-op classic.",
+  "story_pt": "Lançado na região PAL com o título \"Hero Turtles\", este clássico de 1992 adapta o sucesso de fliperama da Konami de 1991 e lança Leonardo, Donatello, Michelangelo e Raphael em uma viagem no tempo contra Destruidor e Krang. Muito além de uma conversão simples, a versão de Super Nintendo adicionou a fase do Tecnódromo, chefes como Slash, Bebop e Rocksteady, além do efeito Mode 7 para arremessar soldados direto contra a tela. O ritmo certeiro e os sprites coloridos fizeram dele um marco do modo cooperativo.",
+  "trivia_en": "On the SNES, throwing Foot Soldiers toward the camera wasn't just flashy—it was also the signature way to damage Shredder during his Technodrome boss fight.",
+  "trivia_pt": "No SNES, arremessar soldados do Clã do Pé em direção à câmera não era só um charme visual — era também a forma icônica de derrotar o Destruidor na batalha do Tecnódromo.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "reason_en": "The North American release of this exact 1992 Konami SNES classic.",
+      "reason_pt": "A edição norte-americana deste exato clássico da Konami no Super Nintendo.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Hero Turtles: Tournament Fighters",
+      "reason_en": "Switches from co-op brawling to sharp one-on-one SNES duels in the same European branding.",
+      "reason_pt": "Troca a pancadaria cooperativa por duelos um contra um afiados sob a mesma marca europeia.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight 3",
+      "reason_en": "Another crisp 16-bit SNES street brawler built for two-player couch co-op.",
+      "reason_pt": "Outro beat 'em up refinado de SNES feito sob medida para jogar em dupla no sofá.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Teenage Mutant Hero Turtles IV - Turtles in Time",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

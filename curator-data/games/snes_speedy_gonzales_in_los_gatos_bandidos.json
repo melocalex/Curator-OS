@@ -1,0 +1,36 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Action",
+  "hook_en": "Blast past looping desert tracks as Looney Tunes' fastest mouse to outwit Sylvester and Los Gatos Bandidos.",
+  "hook_pt": "Dispare por pistas desérticas em looping na pele do rato mais rápido dos Looney Tunes para vencer Frajola e seu bando.",
+  "id": "snes_speedy_gonzales_in_los_gatos_bandidos",
+  "player_en": "Retro collectors track this title variant alongside the main release, appreciating its crisp Looney Tunes spritework and nostalgic 1990s mascot-platformer feel.",
+  "player_pt": "Colecionadores retrô acompanham esta variante de catálogo ao lado da edição principal, apreciando os sprites fiéis aos Looney Tunes e o clima clássico dos plataformas dos anos 1990.",
+  "pub": "Acclaim",
+  "reception_en": "As a catalog variant of Los Gatos Bandidos, it shares the game's modest contemporary reception: praised for colorful cartoon visuals, tempered by erratic high-speed camera and collision quirks.",
+  "reception_pt": "Como variante de catálogo de Los Gatos Bandidos, compartilha a recepção mediana da época: elogiada pelo visual cartunesco colorido, mas criticada pela câmera e colisões em alta velocidade.",
+  "sources": "Libretro DB",
+  "story_en": "Cataloged under its full title-screen phrasing Speedy Gonzales in Los Gatos Bandidos, this 1995 Sunsoft and Acclaim platformer sends Speedy tearing through Mexican towns, caves, and castles to rescue his captured friends. Players build momentum through ramps, springs, and corkscrew paths while eating spicy peppers for bursts of invincible speed. At the end of his journey awaits Sylvester the Cat, commanding the bandit felines.",
+  "story_pt": "Catalogado pelo título completo exibido na tela inicial, Speedy Gonzales in Los Gatos Bandidos coloca Ligeirinho em disparada por vilarejos, cavernas e castelos para resgatar seus amigos presos. O jogador ganha embalo em rampas, molas e caminhos sinuosos enquanto come pimentas para ativar arrancadas invencíveis. Ao final da jornada, o gato Frajola aguarda como líder dos bandidos.",
+  "trivia_en": "The game famously spawned an unlicensed bootleg hack on Game Boy Color that swapped Speedy out for Sonic the Hedgehog, creating 'Sonic Adventure 7' and 'Sonic 3D Blast 5'.",
+  "trivia_pt": "O jogo inspirou um famoso cartucho pirata no Game Boy Color que trocava Ligeirinho por Sonic, circulando sob nomes como 'Sonic Adventure 7'.",
+  "x_to_y": [
+    {
+      "game": "Speedy Gonzales - Los Gatos Bandidos",
+      "reason_en": "The primary database entry for Sunsoft's 1995 Speedy Gonzales SNES platformer.",
+      "reason_pt": "A entrada principal no catálogo para o plataforma de Ligeirinho lançado pela Sunsoft em 1995.",
+      "type": "series"
+    },
+    {
+      "game": "Tiny Toon Adventures: Buster Busts Loose!",
+      "reason_en": "Konami's faster, tighter SNES Warner Bros. cartoon platformer with dash-heavy stages.",
+      "reason_pt": "Um plataforma dos desenhos da Warner no SNES ainda mais ágil e polido, feito pela Konami.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Speedy Gonzales in Los Gatos Bandidos",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

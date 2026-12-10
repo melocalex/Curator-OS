@@ -1,0 +1,36 @@
+{
+  "dev": "Imagineering",
+  "genre": "Shooter",
+  "hook_en": "Blast through Nazi fortresses as B.J. Blazkowicz in the surprisingly smooth, censored SNES FPS port.",
+  "hook_pt": "Abra caminho por fortalezas nazistas como B.J. Blazkowicz nesta fluida e curiosamente censurada conversão de SNES.",
+  "id": "snes_wolfenstein_3_d",
+  "player_en": "Players are impressed by how smoothly it runs without an enhancement chip, even as Nintendo's censorship makes the port an infamous 1990s curiosity.",
+  "player_pt": "Jogadores se impressionam com a fluidez alcançada sem chip extra, enquanto a censura imposta pela Nintendo tornou o port uma curiosidade famosa dos anos 90.",
+  "pub": "Imagineer",
+  "reception_en": "Commended for bringing fast first-person corridor shooting to a stock SNES, though PC veterans noticed lowered resolution and Nintendo's heavy content edits.",
+  "reception_pt": "Elogiado por levar o tiro em primeira pessoa ao SNES padrão com boa velocidade, embora veteranos de PC tenham notado resolução menor e cortes pesados de conteúdo.",
+  "sources": "Libretro DB · Wikipedia (Wolfenstein 3D) · Wikipedia PT",
+  "story_en": "id Software's landmark 1992 PC shooter Wolfenstein 3D popularized the first-person shooter genre with B.J. Blazkowicz's escape from Castle Wolfenstein. Imagineering ported the game to the Super Nintendo in 1994, rebuilding its raycasting engine—assisted by Carmack's early work—to run directly on standard console hardware. To meet Nintendo of America's strict family-friendly policies, swastikas and blood were removed, attack dogs became giant rats, and new weapons like the flamethrower and rocket launcher were added.",
+  "story_pt": "O marco de 1992 da id Software, Wolfenstein 3D, popularizou o tiro em primeira pessoa com a fuga de B.J. Blazkowicz do Castelo Wolfenstein. A Imagineering portou o título para o Super Nintendo em 1994 com uma engine otimizada para rodar direto no hardware padrão do console. Para atender às políticas rígidas da Nintendo na época, suásticas e sangue foram removidos, cães viraram ratos gigantes e novas armas, como lança-chamas e lança-foguetes, foram adicionadas.",
+  "trivia_en": "Nintendo's censorship famously replaced Hitler's portrait and mustache with a generic boss named \"Staatmeister,\" while turning guard dogs into mutant rats.",
+  "trivia_pt": "A censura da Nintendo removeu símbolos nazistas e transformou o chefe final em \"Staatmeister\" sem bigode, além de trocar os cães de guarda por ratos mutantes.",
+  "x_to_y": [
+    {
+      "game": "Doom",
+      "reason_en": "id Software's next-level SNES FPS powered by the Super FX2 chip.",
+      "reason_pt": "O passo seguinte da id Software nos FPS de SNES, impulsionado pelo chip Super FX2.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Faceball 2000",
+      "reason_en": "An earlier 16-bit console experiment in first-person maze shooting.",
+      "reason_pt": "Um experimento anterior de tiro em primeira pessoa em labirintos nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wolfenstein 3-D",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

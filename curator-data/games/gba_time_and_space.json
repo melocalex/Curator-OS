@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Role-playing (RPG) / Adventure",
+  "hook_en": "An enigmatic catalog listing evoking time-travel quests and cosmic adventures across GBA archives.",
+  "hook_pt": "Uma entrada enigmática de catálogo que evoca jornadas de viagem no tempo e aventuras espaciais nos arquivos do GBA.",
+  "id": "gba_time_and_space",
+  "player_en": "Archivists track entries like \"Time and space\" as literal English renderings of Asian GBA catalog names.",
+  "player_pt": "Arquivistas acompanham entradas como \"Time and space\" como traduções literais de nomes asiáticos em catálogos de GBA.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception exists for this ambiguous translated catalog listing.",
+  "reception_pt": "Não há recepção crítica verificada para esta entrada ambígua de catálogo traduzido.",
+  "release_date": "",
+  "sources": "Retro Catalog Listing (Unverified Regional Title)",
+  "story_en": "\"Time and space\" appears in translated GBA game lists without confirmed developer, publisher, or year metadata. In East Asian ROM catalogs, phrases like \"Time and Space\" are frequently used when translating sci-fi or dimension-hopping Japanese RPGs and puzzle-adventures literally into English.",
+  "story_pt": "\"Time and space\" surge em listas traduzidas de GBA sem dados confirmados de estúdio, publicadora ou ano. Em catálogos asiáticos de ROMs, expressões como \"Tempo e Espaço\" costumam surgir na tradução literal de RPGs japoneses ou aventuras de ficção científica envolvendo viagens dimensionais.",
+  "trivia_en": "Japanese subtitles containing \"Jikuu\" (時空, time-space) are frequently rendered verbatim as \"Time and Space\" by automated catalog translators.",
+  "trivia_pt": "Subtítulos japoneses com o termo \"Jikuu\" (時空, tempo-espaço) costumam ser traduzidos literalmente como \"Time and Space\" por tradutores automáticos de catálogos.",
+  "x_to_y": [
+    {
+      "game": "Chrono Trigger",
+      "reason_en": "The quintessential retro RPG built around time-traveling adventures across eras.",
+      "reason_pt": "O RPG retrô definitivo construído em torno de viagens no tempo por várias eras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Magical Vacation",
+      "reason_en": "Dimension-hopping Japanese GBA RPG celebrated for its lush pixel art.",
+      "reason_pt": "RPG japonês de GBA focado em viagens entre planos mágicos com pixel art exuberante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Time and space",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

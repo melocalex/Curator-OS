@@ -1,0 +1,42 @@
+{
+  "dev": "Bit Managers",
+  "genre": "Platform / Action",
+  "hook_en": "Blast cyborg dinosaurs and leap jungle chasms in a punchy 8-bit companion to the N64 classic.",
+  "hook_pt": "Enfrente dinossauros cibernéticos e abismos na selva nesta ágil contraparte em 8 bits do clássico de N64.",
+  "id": "gb_turok_battle_of_the_bionosaurs",
+  "player_en": "Handheld action fans rate it highly among late Game Boy titles for its smooth Bit Managers sprite animation and solid weapon arsenal.",
+  "player_pt": "Fãs de ação portátil elogiam muito o título entre os lançamentos tardios do Game Boy pela animação fluida da Bit Managers e ótimo arsenal.",
+  "pub": "Acclaim Entertainment",
+  "reception_en": "Well received for an 8-bit tie-in, commended for delivering crisp side-scrolling shooting and impressive visuals rather than trying to fake N64 3D.",
+  "reception_pt": "Bem avaliado entre adaptações em 8 bits, elogiado por entregar tiroteio lateral nítido e belos visuais em vez de tentar forçar um 3D artificial.",
+  "sources": "Libretro DB · Wikipedia (Turok: Battle of the Bionosaurs)",
+  "story_en": "Developed by Spanish studio Bit Managers and published by Acclaim in 1997, Turok: Battle of the Bionosaurs serves as the handheld companion to Nintendo 64's Turok: Dinosaur Hunter. Spanning eight multi-language stages with password saves, Tal'Set wields bows, shotguns, and plasma rifles against cybernetic raptors and Campaigner forces.",
+  "story_pt": "Desenvolvido pelo estúdio espanhol Bit Managers e publicado pela Acclaim em 1997, Turok: Battle of the Bionosaurs acompanha o sucesso de N64 no Game Boy. Ao longo de oito fases com sistema de senhas, Tal'Set empunha arco, escopeta e rifle de plasma contra raptores cibernéticos e inimigos da selva.",
+  "trivia_en": "Its soundtrack was composed by Alberto José González, celebrated among chiptune fans for coaxing rich basslines and percussion out of Game Boy hardware.",
+  "trivia_pt": "A trilha sonora foi composta por Alberto José González, cultuado entre fãs de chiptune por extrair graves e batidas impressionantes do Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Turok 2: Seeds of Evil (Game Boy Color)",
+      "reason_en": "Bit Managers' follow-up bringing color and expanded action to GBC.",
+      "reason_pt": "A sequência da Bit Managers trazendo cores e ação ampliada ao GBC.",
+      "type": "series"
+    },
+    {
+      "game": "Turok: Dinosaur Hunter (N64)",
+      "reason_en": "The landmark 3D console shooter this handheld adventure accompanies.",
+      "reason_pt": "O marco 3D de tiro no Nintendo 64 que originou esta aventura portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Operation C",
+      "reason_en": "Classic 8-bit handheld run-and-gun precision.",
+      "reason_pt": "Ação clássica de corrida e tiro em 8 bits no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Turok - Battle of the Bionosaurs",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

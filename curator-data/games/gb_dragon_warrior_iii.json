@@ -1,0 +1,42 @@
+{
+  "dev": "Tose",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Build your own party of classes and forge a legend across the world in the pinnacle of 8-bit handheld RPGs.",
+  "hook_pt": "Monte seu próprio grupo de classes e forje uma lenda pelo mundo no auge dos RPGs portáteis de 8 bits.",
+  "id": "gb_dragon_warrior_iii",
+  "player_en": "Widely revered as one of the finest RPGs on Game Boy Color, celebrated for animated monster sprites, deep class customization, and bonus dungeons.",
+  "player_pt": "Amplamente reverenciado como um dos melhores RPGs do Game Boy Color, celebrado pelos sprites animados de monstros, classes personalizáveis e masmorras extras.",
+  "pub": "Enix",
+  "reception_en": "Earned glowing praise from critics for packing an enormous, feature-rich classic JRPG—complete with animated battles and monster medals—onto a handheld cartridge.",
+  "reception_pt": "Recebeu elogios entusiásticos da crítica por entregar um JRPG clássico imenso e completo — com batalhas animadas e medalhas de monstros — em um cartucho portátil.",
+  "sources": "Wikipedia (Dragon Quest III) · Wikipedia PT · Curated Retro Knowledge",
+  "story_en": "Based on Chunsoft's revolutionary 1988 NES/Famicom classic and its Japan-only Super Famicom remake, Tose's Game Boy Color edition of Dragon Warrior III arrived in late 2000 in Japan and 2001 in North America. Players customize a four-hero party from iconic vocations like Warrior, Pilgrim, Wizard, and Thief, switching classes mid-journey at Alltrades Abbey to inherit stats and spells. Exclusive GBC additions—including animated enemy battle sprites, personality quizzes, collectible Monster Medals, and a secret Ice Cave dungeon—cemented its legendary status.",
+  "story_pt": "Baseado no revolucionário clássico de 1988 da Chunsoft e em seu remake de Super Famicom, o Dragon Warrior III de Game Boy Color feito pela Tose chegou no fim de 2000 ao Japão e em 2001 à América do Norte. O jogador monta um grupo de quatro heróis com vocações como Guerreiro, Sacerdote, Mago e Ladrão, podendo trocar de classe ao longo da jornada. Adições exclusivas como monstros animados, teste de personalidade e masmorra secreta selaram seu status lendário.",
+  "trivia_en": "Dragon Warrior III on Game Boy Color introduced animated enemy battle sprites years before main console entries like Dragon Quest VIII brought full animation to the series.",
+  "trivia_pt": "Dragon Warrior III no Game Boy Color apresentou sprites animados de inimigos em batalha anos antes dos jogos principais de console adotarem animações completas.",
+  "x_to_y": [
+    {
+      "game": "Dragon Warrior I & II (GBC)",
+      "reason_en": "Ties directly into Dragon Warrior III's overarching Erdrick saga in the same GBC remake style.",
+      "reason_pt": "Conecta-se diretamente à saga de Erdrick de Dragon Warrior III no mesmo estilo de remake no GBC.",
+      "type": "series"
+    },
+    {
+      "game": "Pokémon Crystal",
+      "reason_en": "Shares the peak 2000–2001 Game Boy Color RPG magic, including animated battle sprites and deep party planning.",
+      "reason_pt": "Compartilha a magia do auge dos RPGs do Game Boy Color em 2000–2001, com sprites animados e planejamento de equipe.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lufia: The Legend Returns",
+      "reason_en": "Another sprawling, rich Game Boy Color JRPG offering deep turn-based combat and party tactics.",
+      "reason_pt": "Outro JRPG grandioso e profundo de Game Boy Color com ótimo combate por turnos e táticas de grupo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Dragon Warrior III",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

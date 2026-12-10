@@ -1,0 +1,36 @@
+{
+  "dev": "Technosoft",
+  "genre": "Action",
+  "hook_en": "Blast undead hordes on foot across elemental realms in Technosoft's electrifying vertical run-and-gun shooter.",
+  "hook_pt": "Detone hordas mortas-vivas a pé por reinos elementais neste shooter vertical eletrizante da Technosoft.",
+  "id": "sega_elemental_master",
+  "player_en": "Revered by Mega Drive connoisseurs for its blistering heavy-metal synth soundtrack and creative, stage-order freedom.",
+  "player_pt": "Venerado por conhecedores do Mega Drive pela trilha sonora avassaladora em estilo heavy metal e pela liberdade de escolher a ordem das fases.",
+  "pub": "Technosoft / Renovation Products",
+  "reception_en": "Celebrated as one of the sharpest early vertical shooters on the console, pairing Thunder Force-grade audio with dark fantasy grit.",
+  "reception_pt": "Celebrado como um dos melhores shooters verticais iniciais do console, unindo áudio digno de Thunder Force a uma fantasia sombria envolvente.",
+  "sources": "Libretro DB · Wikipedia (Elemental Master)",
+  "story_en": "Developed by Technosoft for the Mega Drive in 1990 (reaching North America via Renovation Products in 1993), Elemental Master swaps spaceships for running sorcerer Laden. Players pick the order of four elemental stages—Fire, Water, Earth, and Wind—unlocking new magical attacks after each boss to confront the corrupted king Gyra.",
+  "story_pt": "Desenvolvido pela Technosoft para o Mega Drive em 1990 (chegando à América do Norte pela Renovation em 1993), Elemental Master troca naves espaciais pelo feiticeiro Laden correndo a pé. Os jogadores escolhem a ordem de quatro fases elementais — Fogo, Água, Terra e Vento — desbloqueando novas magias a cada chefe derrotado.",
+  "trivia_en": "Laden can fire both forward and backward at the press of a button—an essential trick when demonic swarms ambush you from behind.",
+  "trivia_pt": "Laden consegue atirar tanto para frente quanto para trás com um simples toque de botão — recurso vital quando hordas demoníacas cercam por todos os lados.",
+  "x_to_y": [
+    {
+      "game": "Thunder Force III",
+      "reason_en": "Crafted by the exact same 1990 Technosoft powerhouse team with unforgettable FM-synth fury.",
+      "reason_pt": "Criado pela mesma equipe brilhante da Technosoft em 1990 com fúria sonora inesquecível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Undeadline",
+      "reason_en": "Another intense, fantasy-themed vertical on-foot shooter for the Sega Mega Drive.",
+      "reason_pt": "Outro shooter vertical intenso a pé com temática fantástica no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Elemental Master",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

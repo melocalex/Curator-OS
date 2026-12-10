@@ -1,0 +1,36 @@
+{
+  "dev": "JSH",
+  "genre": "Action / Puzzle",
+  "hook_en": "Slide ice blocks to squash pesky Sno-Bees in Sega's charming Japan-only 1995 sequel to arcade classic Pengo!",
+  "hook_pt": "Empurre blocos de gelo para esmagar abelhas nesta sequência japonesa de 1995 do clássico arcade Pengo!",
+  "id": "sega_pepenga_pengo",
+  "player_en": "Import puzzle-action fans love its co-op mode, boss fights, and vibrant 16-bit makeover of Sega's 1982 icon.",
+  "player_pt": "Fãs de ação e puzzle importados adoram o modo cooperativo, as batalhas contra chefes e o visual colorido de 16 bits.",
+  "pub": "Sega",
+  "reception_en": "Remembered fondly in retro import circles as a playful, late-era Japan-exclusive revival of Pengo packed with co-op charm and bright visuals.",
+  "reception_pt": "Lembrado com carinho entre importadores retrô como uma volta divertida e tardia de Pengo exclusiva do Japão, cheia de cor e espírito cooperativo.",
+  "sources": "Libretro DB",
+  "story_en": "Arriving exclusively in Japan in 1995 at the tail end of the Mega Drive's lifespan, Pepenga Pengo revives Sega's beloved 1982 arcade penguin. Players guide Pengo through maze-like worlds pushing sliding ice blocks to crush chasing Sno-Bees, now enriched with power-ups, multi-stage bosses, varied themes, and two-player co-op.",
+  "story_pt": "Lançado exclusivamente no Japão em 1995, já na reta final do Mega Drive, Pepenga Pengo revive o adorado pinguim dos fliperamas de 1982 da Sega. Você guia Pengo por labirintos empurrando blocos de gelo para esmagar inimigos Sno-Bee, agora com power-ups, chefes, mundos variados e modo cooperativo para dois jogadores.",
+  "trivia_en": "Pepenga Pengo was one of the very last official first-party Mega Drive releases published by Sega in Japan before attention shifted fully to the Saturn.",
+  "trivia_pt": "Pepenga Pengo foi um dos últimos títulos oficiais publicados pela própria Sega para o Mega Drive no Japão antes da transição total para o Saturn.",
+  "x_to_y": [
+    {
+      "game": "Pengo",
+      "reason_en": "The classic 1982 Sega arcade maze-action hit that started it all with sliding ice blocks.",
+      "reason_pt": "O clássico dos fliperamas de 1982 da Sega que originou tudo com seus blocos de gelo deslizantes.",
+      "type": "series"
+    },
+    {
+      "game": "Puyo Puyo Tsu",
+      "reason_en": "Another late-era, colorful Japan-only Sega arcade-puzzle favorite on the Mega Drive.",
+      "reason_pt": "Outro clássico colorido e viciante de quebra-cabeça lançado no Japão para o Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Pepenga Pengo",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

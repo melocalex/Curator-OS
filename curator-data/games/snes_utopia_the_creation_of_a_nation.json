@@ -1,0 +1,43 @@
+{
+  "dev": "Celestial Software",
+  "genre": "Simulation",
+  "hook_en": "Build a self-sustaining alien colony from scratch and fend off hostile raiders in this deep SNES Mouse-enabled sci-fi strategy sim.",
+  "hook_pt": "Construa uma colônia espacial autossuficiente do zero e defenda-se de invasores alienígenas nesta estratégia compatível com o SNES Mouse.",
+  "id": "snes_utopia_the_creation_of_a_nation",
+  "player_en": "Strategy enthusiasts praise Utopia as one of the rarest full-featured off-world city builders on a 16-bit cartridge, especially when played with the SNES Mouse.",
+  "player_pt": "Entusiastas de estratégia elogiam Utopia como um dos raros construtores de colônias espaciais completos em cartucho 16-bit, especialmente jogado com o SNES Mouse.",
+  "pub": "Jaleco",
+  "reception_en": "Reviews commended its Amiga-born depth and atmospheric sci-fi tone, though gamepad navigation felt slow without Nintendo's mouse peripheral.",
+  "reception_pt": "As críticas destacaram a profundidade herdada do Amiga e o clima de ficção científica, embora navegar pelos menus sem o mouse da Nintendo fosse mais demorado.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Utopia: The Creation of a Nation)",
+  "story_en": "Originally created by Celestial Software for the Amiga, Atari ST, and MS-DOS in 1991, Utopia: The Creation of a Nation was brought to the Super NES in 1993 by Gremlin and Jaleco. Tasked with colonizing ten untamed worlds, commanders balance power plants, oxygenators, hydroponic farms, hospitals, taxes, and scientific research while keeping colonists healthy and content. When rival alien species attack, players deploy tanks, fighters, and defensive turrets in real-time skirmishes across the isometric grid.",
+  "story_pt": "Criado originalmente pela Celestial Software para Amiga, Atari ST e MS-DOS em 1991, Utopia: The Creation of a Nation chegou ao Super NES em 1993 pela Gremlin e pela Jaleco. Encarregado de colonizar dez planetas hostis, o comandante equilibra usinas de energia, geradores de oxigênio, fazendas hidropônicas, hospitais, impostos e pesquisa científica para manter o moral dos colonos alto. Quando raças alienígenas atacam, tanques, caças e torres entram em ação no mapa isométrico.",
+  "trivia_en": "Utopia is one of the select third-party SNES titles engineered with native support for the Super NES Mouse, making isometric base-building far smoother.",
+  "trivia_pt": "Utopia é um dos poucos jogos de estúdios terceiros no SNES com suporte nativo ao Super NES Mouse, tornando a construção da base muito mais ágil.",
+  "x_to_y": [
+    {
+      "game": "SimCity",
+      "reason_en": "Nintendo's flagship 16-bit city-building classic with approachable urban planning.",
+      "reason_pt": "O grande clássico de construção de cidades dos 16-bit da Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Populous",
+      "reason_en": "Amiga-born isometric god game translated to SNES with terrain shaping and rival tribes.",
+      "reason_pt": "Jogo de estratégia isométrica nascido no Amiga e levado ao SNES com disputa territorial.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aerobiz Supersonic",
+      "reason_en": "Deep 16-bit management simulation packed with long-term planning and tight budgets.",
+      "reason_pt": "Simulador de gestão 16-bit profundo focado em planejamento estratégico de longo prazo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Utopia - The Creation of a Nation",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

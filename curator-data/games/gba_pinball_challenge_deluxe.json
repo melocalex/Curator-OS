@@ -1,0 +1,36 @@
+{
+  "dev": "Binary9 Studios",
+  "genre": "Pinball",
+  "hook_en": "Flip silver balls across three classic Amiga-inspired tables—Beat Box, Nightmare, and Party Land—on GBA.",
+  "hook_pt": "Lance a bola de prata em três mesas clássicas inspiradas no Amiga — Beat Box, Nightmare e Party Land — no GBA.",
+  "id": "gba_pinball_challenge_deluxe",
+  "player_en": "Pinball purists appreciate the crisp 60fps ball physics and faithful revival of Digital Illusions' beloved Pinball Dreams and Fantasies tables.",
+  "player_pt": "Puristas do pinball elogiam a física fluida a 60 fps e o resgate fiel das mesas lendárias de Pinball Dreams e Pinball Fantasies da Digital Illusions.",
+  "pub": "Ubisoft",
+  "reception_en": "Well-received by European critics and handheld pinball fans for smoothly translating 16-bit computer pinball favorites onto GBA.",
+  "reception_pt": "Bem-recebido pela crítica europeia e fãs de pinball portátil por adaptar com fluidez os clássicos de computador 16 bits para o GBA.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Binary9 Studios and published by Ubisoft in 2002, Pinball Challenge Deluxe brings timeless European computer pinball to the Game Boy Advance. Drawing directly from Digital Illusions' iconic Amiga hits Pinball Dreams and Pinball Fantasies, it packs Ignition, Beat Box, Nightmare, and Party Land-style tables with snappy flipper response.",
+  "story_pt": "Desenvolvido pela Binary9 Studios e publicado pela Ubisoft em 2002, Pinball Challenge Deluxe leva o clássico pinball europeu dos computadores ao Game Boy Advance. Inspirado diretamente nos sucessos de Amiga da Digital Illusions (Pinball Dreams e Pinball Fantasies), entrega mesas rápidas com ótima resposta dos flippers.",
+  "trivia_en": "The studio behind the original Amiga tables, Digital Illusions, later evolved into EA DICE, creator of the Battlefield franchise.",
+  "trivia_pt": "O estúdio que criou as mesas originais no Amiga, a Digital Illusions, mais tarde se tornou a EA DICE, criadora da série Battlefield.",
+  "x_to_y": [
+    {
+      "game": "Pokémon Pinball: Ruby & Sapphire",
+      "reason_en": "Combines razor-sharp GBA pinball physics with monster-catching table objectives.",
+      "reason_pt": "Combina física afiada de pinball no GBA com missões de captura nas mesas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Pinball of the Dead",
+      "reason_en": "Swaps classic arcade tables for zombie-blasting horror pinball on GBA.",
+      "reason_pt": "Troca as mesas tradicionais por um pinball de terror cheio de zumbis no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Pinball Challenge Deluxe",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Data Design",
+  "genre": "Fighting",
+  "hook_en": "Step into a glossy 1990s CGI hype machine turned stiff 8-bit robot brawler.",
+  "hook_pt": "Entre na máquina de hype CGI dos anos 90 transformada em um duro jogo de luta de robôs em 8-bit.",
+  "id": "gg_rise_of_the_robots",
+  "player_en": "Retro collectors mostly play it as an infamous \"bad-game curiosity,\" joking about its rigid animations, single-character campaign, and notoriously broken AI exploits.",
+  "player_pt": "Colecionadores retrô o jogam sobretudo pela curiosidade de \"jogo infame\", brincando com as animações travadas, campanha com um único lutador e falhas bizarras da IA.",
+  "pub": "Time Warner Interactive",
+  "reception_en": "Broadly panned across platforms upon release in 1994—including the Game Gear port—after lavish pre-release CGI marketing failed to mask shallow, unresponsive fighting mechanics.",
+  "reception_pt": "Duramente criticado em praticamente todas as plataformas em 1994 — incluindo o Game Gear — após uma campanha pesada de marketing em CGI não conseguir disfarçar o combate raso e travado.",
+  "sources": "Libretro DB · Wikipedia (Rise of the Robots)",
+  "story_en": "Originally built by Mirage's Instinct Design for Amiga and MS-DOS in 1994, Rise of the Robots was ported across almost every system of the era—including a Game Gear edition handled by Data Design and Time Warner Interactive. Players pilot the sleek cyborg ECO35-2 through six metallic opponents inside a rebel Electrocorp facility, ending with the Supervisor. On Sega's 8-bit handheld, the famous pre-rendered 3D backdrops are compressed into gritty pixels while retaining the stiff, single-move-loop combat.",
+  "story_pt": "Criado originalmente pela Mirage para Amiga e MS-DOS em 1994, Rise of the Robots ganhou versões para quase todos os sistemas da época — incluindo um porte no Game Gear feito pela Data Design e Time Warner Interactive. O jogador controla o ciborgue ECO35-2 contra seis robôs em uma fábrica rebelde até enfrentar o Supervisor. No portátil 8-bit da Sega, os famosos cenários pré-renderizados viram pixels granulados que mantêm o combate rígido e limitado.",
+  "trivia_en": "Rock legend Brian May of Queen famously composed music associated with the original PC/console promotion, fueling enormous pre-release hype that became textbook 1990s gaming history.",
+  "trivia_pt": "Brian May, guitarrista do Queen, chegou a compor músicas ligadas à divulgação original do projeto, alimentando uma expectativa gigantesca que virou caso clássico na história dos games.",
+  "x_to_y": [
+    {
+      "game": "Fatal Fury Special (Game Gear)",
+      "reason_en": "Play this instead to feel what truly responsive, arcade-grade 2D fighting feels like on Game Gear.",
+      "reason_pt": "Jogue este no lugar para sentir como é um jogo de luta 2D realmente responsivo no Game Gear.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mortal Kombat 3 (Game Gear)",
+      "reason_en": "Another curious mid-90s Game Gear fighter trying to replicate heavy-duty console visuals.",
+      "reason_pt": "Outro jogo de luta curioso de meados dos anos 90 tentando reproduzir visuais pesados no Game Gear.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Rise of the Robots",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

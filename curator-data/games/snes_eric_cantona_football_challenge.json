@@ -1,0 +1,37 @@
+{
+  "dev": "Rage Software",
+  "genre": "Sports",
+  "hook_en": "Lace up with French icon Eric Cantona for rapid arcade soccer from a dramatic behind-the-goal camera.",
+  "hook_pt": "Calce as chuteiras com o astro francês Eric Cantona em partidas velozes com câmera dramática atrás do gol.",
+  "id": "snes_eric_cantona_football_challenge",
+  "player_en": "European retro players fondly remember its blazing match speed and indoor five-a-side mode under Cantona's unmistakable star power.",
+  "player_pt": "Jogadores europeus recordam com carinho a velocidade intensa das partidas e o modo de futebol indoor sob a marca do ídolo Cantona.",
+  "pub": "Elite Systems",
+  "reception_en": "Well-liked across European magazines for smooth scrolling and arcade immediacy, though overshadowed later by Konami's International Superstar Soccer.",
+  "reception_pt": "Bem aceito pelas revistas europeias pela fluidez e pegada arcade imediata, embora posteriormente superado por International Superstar Soccer.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Striker (video game))",
+  "story_en": "Eric Cantona Football Challenge is a regional European SNES edition of Rage Software's Striker, branded around Manchester United and France star Eric Cantona. Retaining the series' signature pseudo-3D zooming pitch and fast arcade passing, it lets players compete across national cups, leagues, and chaotic indoor matches.",
+  "story_pt": "Eric Cantona Football Challenge é uma edição europeia regional de Striker no SNES, da Rage Software, estampada pelo astro francês do Manchester United Eric Cantona. Mantendo o campo em pseudo-3D característico da série e os passes ágeis, permite disputar copas, ligas e partidas frenéticas em quadra fechada.",
+  "trivia_en": "The exact same underlying game appeared under several names across regions and endorsements, including World Cup Striker in Europe and Elite Soccer in North America.",
+  "trivia_pt": "O mesmo jogo base circulou sob diferentes nomes e licenças conforme a região, incluindo World Cup Striker na Europa e Elite Soccer na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "Elite Soccer",
+      "reason_en": "The North American SNES release built on the identical Rage Software Striker engine.",
+      "reason_pt": "A edição norte-americana de SNES construída sobre o mesmo motor Striker da Rage Software.",
+      "type": "series"
+    },
+    {
+      "game": "Sensible Soccer",
+      "reason_en": "Another beloved 90s European arcade football hit built for pure speed and intuition.",
+      "reason_pt": "Outro clássico europeu de futebol dos anos 90 focado em velocidade pura e intuição.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Eric Cantona Football Challenge",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

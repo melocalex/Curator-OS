@@ -1,0 +1,36 @@
+{
+  "dev": "Accolade",
+  "genre": "Sports",
+  "hook_en": "Hit asphalt courts across America with Charles Barkley in a no-rules 2-on-2 streetball brawler packed with monster dunks.",
+  "hook_pt": "Domine quadras de asfalto pelos EUA com Charles Barkley neste basquete de rua 2 contra 2 sem regras e cheio de enterradas.",
+  "id": "snes_barkley_shut_up_and_jam",
+  "player_en": "Arcade sports fans enjoy its gritty urban vibe and over-the-top dunks, though NBA Jam still beats it on speed and polish.",
+  "player_pt": "Fãs de esportes arcade curtem o clima urbano e as enterradas exageradas, embora NBA Jam ainda vença em velocidade e acabamento.",
+  "pub": "Accolade",
+  "reception_en": "Moderately well received in 1994 as a fun NBA Jam alternative, praised for rough streetball attitude while noted for slightly stiffer animation.",
+  "reception_pt": "Teve recepção moderada em 1994 como boa alternativa a NBA Jam, elogiado pela atitude agressiva de rua, mas com animações um pouco mais duras.",
+  "sources": "Libretro DB; Wikipedia (Barkley Shut Up and Jam!)",
+  "story_en": "Inspired by Midway's NBA Jam craze, Accolade tapped NBA MVP Charles Barkley for this 1994 2-on-2 streetball showdown. Picking from fictional streetballers alongside Barkley himself, players throw elbows, shatter backboards, and battle across real-world urban playgrounds from Venice Beach to Harlem.",
+  "story_pt": "Inspirada pela febre de NBA Jam, a Accolade convidou o MVP da NBA Charles Barkley para este duelo de basquete de rua em 1994. Escolhendo entre atletas fictícios das quadras e o próprio Barkley, os jogadores distribuem cotoveladas e quebram tabelas de Venice Beach ao Harlem.",
+  "trivia_en": "Its iconic title later inspired the beloved 2008 cult indie RPG parody Barkley, Shut Up and Jam: Gaiden.",
+  "trivia_pt": "O título icônico inspirou anos depois a famosa paródia indie cult de RPG de 2008, Barkley, Shut Up and Jam: Gaiden.",
+  "x_to_y": [
+    {
+      "game": "Barkley no Power Dunk",
+      "reason_en": "The Japanese Super Famicom edition of Charles Barkley's streetball debut.",
+      "reason_pt": "A edição japonesa de Super Famicom da estreia de Charles Barkley nas quadras virtuais.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Jam (SNES)",
+      "reason_en": "Midway's runaway 2-on-2 arcade basketball hit that sparked the whole genre craze.",
+      "reason_pt": "O fenômeno da Midway que definiu a febre do basquete arcade 2 contra 2.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Barkley Shut Up and Jam!",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

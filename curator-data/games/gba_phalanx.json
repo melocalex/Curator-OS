@@ -1,0 +1,36 @@
+{
+  "dev": "Kemco",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot the Enforce Fighter A-144 through alien armadas in Kemco's cult shmup—famous for its bizarre banjo-man box art.",
+  "hook_pt": "Pilote o caça A-144 contra armadas alienígenas neste cult da Kemco — famoso pela bizarra capa do velhinho com banjo.",
+  "id": "gba_phalanx",
+  "player_en": "Shmup fans appreciate the GBA port's faithful arcade shooting, customizable weapon slots, and easy pick-up-and-play stage pacing.",
+  "player_pt": "Fãs de navinha elogiam a fidelidade do port de GBA, o sistema flexível de armas e o ritmo direto para sessões rápidas.",
+  "pub": "Kemco",
+  "reception_en": "Praised as a solid portable conversion of the 1992 SNES shooter, delivering classic horizontal bullet-dodging action on the GBA.",
+  "reception_pt": "Elogiado como uma conversão portátil competente do clássico de SNES de 1992, entregando tiroteio espacial horizontal clássico no GBA.",
+  "sources": "Libretro DB · Wikipedia (Phalanx (video game))",
+  "story_en": "Originally developed by ZOOM Inc. for the X68000 in 1991 and ported to SNES in 1992, Phalanx returned in 2001 via Kemco for the Game Boy Advance. Players pilot the A-144 fighter through eight scrolling stages, swapping between four special weapons while using spare energy shields for emergency screen-clearing blasts.",
+  "story_pt": "Criado originalmente pela ZOOM Inc. para o X68000 em 1991 e levado ao SNES em 1992, Phalanx retornou em 2001 pela Kemco no Game Boy Advance. No comando do caça A-144, você atravessa oito fases horizontais alternando quatro armas especiais e sacrificando escudos para ataques em área.",
+  "trivia_en": "The original North American SNES box art famously featured an old man playing a banjo instead of a spaceship—a deliberate marketing stunt to stand out on shelves, which Kemco echoed inside the GBA edition's lore and appeal.",
+  "trivia_pt": "A capa norte-americana original de SNES ficou lendária por estampar um senhor tocando banjo em vez de uma nave — jogada de marketing para chamar atenção nas prateleiras.",
+  "x_to_y": [
+    {
+      "game": "Gradius Galaxies",
+      "reason_en": "Konami's premier GBA horizontal shoot-'em-up with crisp pacing and power-up bars.",
+      "reason_pt": "O grande shoot 'em up horizontal da Konami no GBA, com barra clássica de melhorias.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "R-Type III: The Third Lightning",
+      "reason_en": "Another intense 16-bit-era horizontal space shooter ported onto the GBA.",
+      "reason_pt": "Outro clássico intenso de nave horizontal da era 16 bits adaptado ao GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Phalanx",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Pipe Dream Interactive",
+  "genre": "Board",
+  "hook_en": "Roll across a candy-coated game board and outplay Red, Yellow, and Green in bite-sized factory mini-games.",
+  "hook_pt": "Avance por um tabuleiro açucarado e supere Vermelho, Amarelo e Verde em minijogos rápidos dentro da fábrica de doces.",
+  "id": "gba_m_m_s_blast",
+  "player_en": "Casual collectors view it as a quirky time capsule of early-2000s brand-mascot games on the Game Boy Advance.",
+  "player_pt": "Colecionadores casuais veem o título como uma cápsula do tempo curiosa dos jogos de mascotes comerciais do início dos anos 2000 no GBA.",
+  "pub": "Majesco",
+  "reception_en": "Earned lukewarm reviews at launch for simplistic mini-games and basic presentation, though kids enjoyed its colorful candy mascots.",
+  "reception_pt": "Recebeu críticas mornas no lançamento pelos minijogos simples e apresentação básica, ainda que divertisse crianças com os mascotes coloridos.",
+  "release_date": "2001-12-01",
+  "sources": "Libretro DB",
+  "story_en": "Published by Majesco during the GBA's first holiday season in 2001, M&M's Blast! blends Mario Party-style board movement with fast-paced mini-games. Selecting Red, Yellow, Blue, or Green, players traverse factory floors to gather scattered ingredients and keep chocolate production rolling.",
+  "story_pt": "Publicado pela Majesco no primeiro Natal do GBA em 2001, M&M's Blast! mistura movimentação de tabuleiro estilo Mario Party com minijogos ágeis. Escolhendo entre Vermelho, Amarelo, Azul ou Verde, os jogadores percorrem os setores da fábrica para reunir ingredientes perdidos.",
+  "trivia_en": "M&M's Blast! shares its whimsical mascot energy with its 2000 PlayStation predecessor, M&M's Shell Shocked.",
+  "trivia_pt": "M&M's Blast! herda o tom bem-humorado de propaganda da marca vista antes no PlayStation em M&M's Shell Shocked.",
+  "x_to_y": [
+    {
+      "game": "M&M's Break 'Em",
+      "reason_en": "Follow-up handheld M&M's title focused on arcade puzzle matching.",
+      "reason_pt": "Título seguinte de M&M's nos portáteis focado em quebra-cabeças arcade de combinar cores.",
+      "type": "series"
+    },
+    {
+      "game": "Candy Land / Chutes and Ladders / Original Memory Game",
+      "reason_en": "Fellow early-2000s GBA family board adaptation built for quick casual play.",
+      "reason_pt": "Outra adaptação portátil de tabuleiro familiar do GBA para partidas rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "M&M's - Blast!",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

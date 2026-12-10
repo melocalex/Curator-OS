@@ -1,0 +1,43 @@
+{
+  "dev": "Maxis Software",
+  "genre": "Strategy",
+  "hook_en": "Lead black ants to conquer a suburban backyard—and eventually evict the humans indoors—in this classic Maxis simulation.",
+  "hook_pt": "Lidere formigas pretas na conquista de um quintal suburbano — até despejar os humanos da casa — neste clássico da Maxis.",
+  "id": "snes_simant_the_electronic_ant_colony",
+  "player_en": "Players fondly recall the weird thrill of managing ant castes, dodging footfalls and garden hoses, and turning a humble anthill into an unstoppable backyard swarm.",
+  "player_pt": "Jogadores lembram com carinho da graça inusitada de gerenciar castas de formigas, desviar de passos e mangueiras e transformar um formigueiro modesto em um enxame imparável.",
+  "pub": "Maxis Software",
+  "reception_en": "Lauded on home computers with the 1992 Codie Award for Best Simulation Game, SimAnt's 1993 SNES adaptation drew appreciation for making Will Wright's intricate entomological strategy accessible on a living-room console.",
+  "reception_pt": "Premiado nos computadores com o Codie Award de Melhor Simulação em 1992, o port de SimAnt para SNES em 1993 foi bem recebido por tornar a estratégia entomológica de Will Wright acessível na sala de estar.",
+  "release_date": "1993-10",
+  "sources": "Libretro DB · Wikipedia (SimAnt) · Wikipedia PT",
+  "story_en": "Cataloged under its full subtitle SimAnt: The Electronic Ant Colony, Will Wright's 1991 Maxis simulation arrived on the Super Nintendo in 1993. Alternating between underground tunnel views and the sunlit surface yard, players guide a yellow ant to forage, recruit nestmates, and outmaneuver rival red colonies, spiders, and human hazards. Winning the full campaign requires spreading your colonies across every tile of the yard and driving the human residents out of their home.",
+  "story_pt": "Catalogado com seu subtítulo completo SimAnt: The Electronic Ant Colony, o simulador de 1991 da Maxis criado por Will Wright chegou ao Super Nintendo em 1993. Alternando entre túneis subterrâneos e o quintal iluminado, o jogador guia uma formiga amarela para coletar comida, recrutar aliadas e superar colônias vermelhas, aranhas e perigos humanos. Vencer a campanha completa exige dominar cada quadrante do terreno até forçar os moradores a abandonarem a casa.",
+  "trivia_en": "Will Wright researched real-world myrmecology extensively during development, even including a built-in ant encyclopedia inside the manual and game lore.",
+  "trivia_pt": "Will Wright pesquisou profundamente a mirmecologia real durante o desenvolvimento, incluindo até uma enciclopédia sobre o comportamento das formigas junto ao jogo.",
+  "x_to_y": [
+    {
+      "game": "SimCity",
+      "reason_en": "Maxis's flagship SNES city builder crafted in close collaboration with Nintendo.",
+      "reason_pt": "O principal construtor de cidades da Maxis no SNES em parceria estreita com a Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SimEarth: The Living Planet",
+      "reason_en": "The sister Maxis life-sim trading ant colonies for entire evolving biospheres.",
+      "reason_pt": "O simulador irmão da Maxis que troca formigueiros por biosferas planetárias inteiras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Theme Park",
+      "reason_en": "Playful 16-bit management strategy packed with humorous micro-systems and bustling crowds.",
+      "reason_pt": "Estratégia de gerenciamento bem-humorada em 16 bits cheia de microssistemas e multidões.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "SimAnt - The Electronic Ant Colony",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

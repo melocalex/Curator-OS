@@ -1,0 +1,36 @@
+{
+  "dev": "Motivetime",
+  "genre": "Platform",
+  "hook_en": "Guide a stitched-together monster across world landmarks to reassemble his sweetheart in this quirky 16-bit platformer.",
+  "hook_pt": "Guie um monstro remendado por pontos turísticos mundiais para remontar sua amada neste plataforma 16-bit excêntrico.",
+  "id": "snes_the_adventures_of_dr_franken",
+  "player_en": "Retro fans appreciate its campy monster-movie charm and offbeat travel theme, though many point out the stiff jumping and trial-and-error hazards.",
+  "player_pt": "Fãs retrô apreciam seu charme B de filme de monstros e o tema de viagem, embora muitos apontem pulos rígidos e armadilhas de tentativa e erro.",
+  "pub": "DTMC / Elite Systems",
+  "reception_en": "Reviews at release were lukewarm, noting decent sprite work and dark humor weighed down by sluggish controls and repetitive level design.",
+  "reception_pt": "As análises da época foram mornas, destacando bons sprites e humor sombrio prejudicados por controles pesados e fases repetitivas.",
+  "sources": "Libretro DB; SNES release archives",
+  "story_en": "Expanding on the 1992 Game Boy title Dr. Franken, Motivetime brought Franky to the Super NES in 1993 under DTMC in North America and Elite Systems in Europe. Players explore castles, cities, and pyramids to collect the scattered body parts of his girlfriend Bitsy while fending off spooky foes.",
+  "story_pt": "Expandindo o título Dr. Franken de 1992 para Game Boy, a Motivetime levou Franky ao Super NES em 1993 pela DTMC na América do Norte e pela Elite Systems na Europa. Os jogadores exploram castelos, cidades e pirâmides para reunir as partes espalhadas de sua namorada Bitsy enquanto enfrentam criaturas assustadoras.",
+  "trivia_en": "Despite starring a classic monster parody, the game relies on lighthearted slapstick rather than horror, sending Franky everywhere from Transylvania to Egypt.",
+  "trivia_pt": "Apesar de estrelar uma paródia clássica de monstros, o jogo aposta no humor pastelão em vez do terror, levando Franky da Transilvânia ao Egito.",
+  "x_to_y": [
+    {
+      "game": "Dr. Franken (Game Boy)",
+      "reason_en": "The portable original that introduced Franky's quest to rebuild Bitsy.",
+      "reason_pt": "O original portátil que apresentou a jornada de Franky para reconstruir Bitsy.",
+      "type": "series"
+    },
+    {
+      "game": "The Addams Family (SNES)",
+      "reason_en": "Similar spooky-comedic platforming across labyrinthine gothic stages.",
+      "reason_pt": "Plataforma de humor sombrio semelhante por cenários góticos labirínticos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Adventures of Dr. Franken",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Ubi Soft Montreal",
+  "genre": "Platform",
+  "hook_en": "Glide across Gotham's shadows with Batarangs and grappling hooks in Ubisoft's 2001 animated-series GBA tie-in.",
+  "hook_pt": "Plane pelas sombras de Gotham com Batarangues e arpéu nesta adaptação de 2001 da série animada do Batman no GBA.",
+  "id": "gba_batman_vengeance",
+  "player_en": "Retro Batman fans enjoy the GBA edition's moody Gotham pixel art and faithful nod to The New Batman Adventures, even if its 2D platforming feels trickier and stiffer than the console versions.",
+  "player_pt": "Fãs retrô do Homem-Morcego curtem a pixel art sombria de Gotham e a fidelidade a As Novas Aventuras do Batman, mesmo que a plataforma 2D seja mais rígida que nos consoles.",
+  "pub": "Ubisoft",
+  "reception_en": "While the 3D console versions earned solid praise, the 2D GBA adaptation received mixed reviews—commended for dark animated atmosphere and gadget variety, yet faulted for awkward jumps and short stages.",
+  "reception_pt": "Enquanto as versões 3D de console tiveram boa recepção, a adaptação 2D de GBA recebeu críticas mistas — elogiada pela atmosfera sombria e variedade de apetrechos, mas criticada por saltos imprecisos e fases curtas.",
+  "sources": "Libretro DB · Wikipedia (Batman: Vengeance)",
+  "story_en": "Developed by Ubi Soft Montreal and published by Ubisoft alongside Warner Bros. Interactive Entertainment in 2001, Batman: Vengeance adapts the moody style of The New Batman Adventures into an original handheld thriller. On Game Boy Advance, the 3D console adventure becomes a side-scrolling action-platformer where the Dark Knight deploys Batarangs, bat-grapples, and stealth takedowns against the Joker, Poison Ivy, and Mr. Freeze.",
+  "story_pt": "Desenvolvido pela Ubi Soft Montreal e publicado pela Ubisoft em parceria com a Warner Bros. Interactive Entertainment em 2001, Batman: Vengeance adapta o estilo sombrio de As Novas Aventuras do Batman em um suspense original. No GBA, a aventura 3D dos consoles vira ação e plataforma lateral com Batarangues, arpéu e golpes furtivos contra Coringa, Hera Venenosa e Senhor Frio.",
+  "trivia_en": "Batman: Vengeance marked Ubi Soft Montreal's big leap into major licensed action franchises before the studio later defined the 2000s with Splinter Cell and Prince of Persia.",
+  "trivia_pt": "Batman: Vengeance foi um dos primeiros grandes projetos licenciados da Ubi Soft Montreal antes de o estúdio marcar a década com Splinter Cell e Prince of Persia.",
+  "x_to_y": [
+    {
+      "game": "Batman: Rise of Sin Tzu (GBA)",
+      "reason_en": "Follows up on GBA with pure side-scrolling beat-'em-up action in the same animated universe.",
+      "reason_pt": "Segue no mesmo universo animado no GBA com foco total em pancadaria lateral.",
+      "type": "series"
+    },
+    {
+      "game": "Spider-Man: Mysterio's Menace (GBA)",
+      "reason_en": "Delivers crisp comic-book side-scrolling superhero action from the same 2001 GBA era.",
+      "reason_pt": "Entrega ação lateral afiada de super-herói da mesma safra de 2001 no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Batman - Vengeance",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

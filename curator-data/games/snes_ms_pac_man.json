@@ -1,0 +1,42 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Action",
+  "hook_en": "Gobble pellets, dodge Blinky, Pinky, Inky, and Sue, and chase bouncing fruit in the SNES's snappy take on the arcade queen.",
+  "hook_pt": "Devore pastilhas, fuja dos fantasmas e persiga frutas saltitantes nesta fiel edição de SNES para a rainha dos arcades.",
+  "id": "snes_ms_pac_man",
+  "player_en": "Retro arcade purists appreciate the selectable maze layouts, speed-boost option, and crisp two-player modes that keep sessions lively.",
+  "player_pt": "Puristas dos arcades curtem os diferentes mapas selecionáveis, a opção de turbo e os modos para dois jogadores que mantêm as partidas acesas.",
+  "pub": "Namco",
+  "reception_en": "Critics regarded Ms. Pac-Man on SNES as a dependable, faithful home version of the 1982 arcade classic, praising its extra maze options while noting its simple presentation for 1996–1997.",
+  "reception_pt": "A crítica considerou Ms. Pac-Man no SNES uma conversão competente e fiel do clássico de 1982, elogiando os labirintos extras, embora o visual simples já contrastasse com lançamentos de 1996–1997.",
+  "sources": "Libretro DB · Wikipedia (Ms. Pac-Man)",
+  "story_en": "Originally built by General Computer Corporation for Midway in 1982 as an unauthorized enhancement turned official sequel to Pac-Man, Ms. Pac-Man landed on the SNES in 1996–1997 via Digital Eclipse and Williams/Namco. Alongside the classic arcade maze, the cartridge offers Strange, Mini, and Big maze sets plus cooperative and competitive modes.",
+  "story_pt": "Criado originalmente pela General Computer Corporation em 1982 como uma evolução de Pac-Man, Ms. Pac-Man chegou ao SNES entre 1996 e 1997 pela Digital Eclipse e Williams/Namco. Além do labirinto clássico de arcade, o cartucho inclui mapas extras (Strange, Mini e Big) e modos cooperativo e competitivo.",
+  "trivia_en": "Before Digital Eclipse ported it, Ms. Pac-Man became the most successful American-made arcade game of its era after GCC originally pitched it as a Pac-Man kit called Crazy Otto.",
+  "trivia_pt": "O Ms. Pac-Man original começou como um kit não oficial chamado Crazy Otto criado por estudantes do MIT na GCC antes de ser adotado oficialmente pela Midway.",
+  "x_to_y": [
+    {
+      "game": "Mr. Do!",
+      "reason_en": "Another 1982 arcade maze legend faithfully converted to the Super Nintendo.",
+      "reason_pt": "Outra lenda dos labirintos de arcade de 1982 convertida com fidelidade ao SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pac-Man 2: The New Adventures",
+      "reason_en": "Takes the Pac-Man family in a wild interactive cartoon direction on SNES.",
+      "reason_pt": "Leva a família Pac-Man para uma aventura cartunesca interativa bem diferente no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Pac-Attack",
+      "reason_en": "Delivers fast-paced Pac-Man puzzle action on the same 16-bit console.",
+      "reason_pt": "Entrega quebra-cabeças ágeis no universo Pac-Man para o mesmo console 16 bits.",
+      "type": "series"
+    }
+  ],
+  "year": "1997",
+  "title": "Ms. Pac-Man",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

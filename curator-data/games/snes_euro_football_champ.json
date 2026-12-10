@@ -1,0 +1,37 @@
+{
+  "dev": "Taito",
+  "genre": "Sports",
+  "hook_en": "Slide-tackle, elbow past defenders, and unleash outrageous super shots in Taito's over-the-top arcade soccer port.",
+  "hook_pt": "Dê carrinhos sem dó, passe no empurrão e dispare superchutes absurdos neste clássico arcade de futebol da Taito.",
+  "id": "snes_euro_football_champ",
+  "player_en": "Arcade soccer lovers remember it fondly for allowing dirty tackles behind the referee's back and wild special moves.",
+  "player_pt": "Fãs de futebol arcade lembram com carinho das faltas malandras longe dos olhos do juiz e dos chutes especiais exagerados.",
+  "pub": "Taito",
+  "reception_en": "Enjoyed as a brisk, no-nonsense arcade conversion with colorful sprites, though lacking the tactical depth of rival console simulations.",
+  "reception_pt": "Apreciado como uma conversão arcade direta e colorida, embora sem a profundidade tática dos simuladores rivais de console.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Hat Trick Hero)",
+  "story_en": "Developed and published by Taito, Euro Football Champ brought the arcade hit Hat Trick Hero (Football Champ) to the Super Nintendo. Trading simulation realism for pure arcade spectacle, each national team features a star striker capable of blistering special shots while defenders bend the rules when the referee looks away.",
+  "story_pt": "Desenvolvido e publicado pela Taito, Euro Football Champ levou o sucesso dos fliperamas Hat Trick Hero (Football Champ) para o Super Nintendo. Trocando o realismo por puro espetáculo arcade, cada seleção conta com um atacante estrela capaz de disparos especiais devastadores enquanto a defesa apela longe do árbitro.",
+  "trivia_en": "In Europe, the SNES conversion adopted the title Euro Football Champ, continuing Taito's long-running Hat Trick Hero franchise that spawned sequels throughout the 1990s.",
+  "trivia_pt": "Na Europa, a conversão de SNES adotou o título Euro Football Champ, dando sequência à duradoura franquia Hat Trick Hero da Taito nos anos 90.",
+  "x_to_y": [
+    {
+      "game": "Super Soccer",
+      "reason_en": "An early SNES arcade-style soccer favorite with vibrant colors and snappy match flow.",
+      "reason_pt": "Um favorito inicial do futebol arcade no SNES com cores vibrantes e ritmo ágil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Sidekicks 2",
+      "reason_en": "Brings equally explosive arcade energy and dramatic super-shot thrills to Neo Geo soccer.",
+      "reason_pt": "Traz energia arcade igualmente explosiva e emoção dramática ao futebol do Neo Geo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Euro Football Champ",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

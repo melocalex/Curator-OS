@@ -1,0 +1,43 @@
+{
+  "dev": "Axes Art Amuse",
+  "genre": "Pinball / Action",
+  "hook_en": "Deflect a blazing fireball with a knight's shield to smash fantasy monsters in this wildly creative Arkanoid-meets-RPG hybrid.",
+  "hook_pt": "Rebata uma bola de fogo com o escudo de um cavaleiro para esmagar monstros neste híbrido criativo entre Arkanoid e RPG de fantasia.",
+  "id": "snes_firestriker",
+  "player_en": "Retro enthusiasts love its frantic four-player multitap chaos and boss battles that reinvent classic brick-breaking mechanics.",
+  "player_pt": "Entusiastas retrô adoram o caos frenético para quatro jogadores no Multitap e as lutas contra chefes que reinventam os jogos de quebrar blocos.",
+  "pub": "DTMC",
+  "reception_en": "Critics found it a refreshing twist on Breakout-style action with bright anime-fantasy flair, even if solo ball physics could feel unforgiving.",
+  "reception_pt": "Críticos viram o jogo como uma reinvenção refrescante do estilo Breakout com charme de fantasia e anime, mesmo com a física da bola podendo punir no modo solo.",
+  "release_date": "1994-10",
+  "sources": "Libretro DB · Wikipedia (FireStriker)",
+  "story_en": "Created by Axes Art Amuse and published in North America by DTMC in 1994 (after Hect's 1993 Japanese release Holy Striker), FireStriker turns block-breaking into a sword-and-sorcery quest. Controlling Slader and allied guardians, you bounce a flaming sphere across scrolling stages, hiring AI helpers and facing screen-filling fantasy bosses along the way.",
+  "story_pt": "Criado pela Axes Art Amuse e publicado na América do Norte pela DTMC em 1994 (após o lançamento japonês Holy Striker pela Hect em 1993), FireStriker transforma o quebra-blocos em uma jornada de espada e feitiçaria. Controlando Slader e guardiões aliados, você rebate uma esfera flamejante por fases verticais, contando com ajudantes da CPU e enfrentando chefes gigantes.",
+  "trivia_en": "Using the SNES Super Multitap, up to four players can defend the screen together in co-op or battle in frantic arena matches.",
+  "trivia_pt": "Com o acessório SNES Super Multitap, até quatro jogadores podem defender a tela juntos no cooperativo ou disputar arenas frenéticas.",
+  "x_to_y": [
+    {
+      "game": "Arkanoid: Doh It Again",
+      "reason_en": "The quintessential SNES brick-breaker if you want pure paddle precision with power-up capsules.",
+      "reason_pt": "O quebra-blocos clássico definitivo do SNES para quem busca precisão pura de raquete e cápsulas de poder.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sanrio World Smash Ball!",
+      "reason_en": "Another inventive Super Famicom action-pinball duel game built around frantic ball deflection.",
+      "reason_pt": "Outro jogo inventivo do Super Famicom focado em duelos frenéticos de rebater a bola.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pocky & Rocky",
+      "reason_en": "Shares colorful top-down Japanese fantasy charm and gratifying co-op action.",
+      "reason_pt": "Compartilha o charme colorido de fantasia japonesa visto de cima e ação cooperativa empolgante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "FireStriker",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

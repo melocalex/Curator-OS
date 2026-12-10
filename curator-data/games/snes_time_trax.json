@@ -1,0 +1,36 @@
+{
+  "dev": "Malibu Interactive",
+  "genre": "Platform",
+  "hook_en": "Time-traveling cop Darien Lambert tracks futuristic fugitives back to 1993 in this tough SNES sci-fi action platformer.",
+  "hook_pt": "O policial do futuro Darien Lambert persegue fugitivos no ano de 1993 neste desafiador jogo de ação e plataforma do SNES.",
+  "id": "snes_time_trax",
+  "player_en": "Cult 90s TV buffs and challenge seekers remember its punchy synth soundtrack—composed by Tim Follin—and relentless enemy fire.",
+  "player_pt": "Fãs de séries cult dos anos 90 e buscadores de desafios lembram da trilha eletrônica marcante de Tim Follin e do tiroteio intenso.",
+  "pub": "Malibu Games",
+  "reception_en": "Reviewed as a competent, tough tie-in to the short-lived sci-fi show, praised for sound and atmosphere while held back by frustrating difficulty spikes.",
+  "reception_pt": "Avaliado como uma adaptação competente e difícil da série de TV homônima, elogiado pelo som e clima policial futurista, mas prejudicado por picos frustrantes de dificuldade.",
+  "sources": "Libretro DB · Wikipedia (Time Trax (video game))",
+  "story_en": "Based on the 1993–1994 syndicated science-fiction television series, Time Trax was developed by Malibu Interactive and published by Malibu Games for the Super Nintendo in 1994. Players control 22nd-century police captain Darien Lambert as he pursues escaped criminals who fled back in time, armed with a miniature laser weapon and time-slowing micro-chips. While a Sega Genesis version was finished and later leaked decades later, only the SNES edition saw official retail release.",
+  "story_pt": "Baseado na série de ficção científica exibida entre 1993 e 1994, Time Trax foi desenvolvido pela Malibu Interactive e publicado pela Malibu Games para Super Nintendo em 1994. O jogador controla o capitão de polícia do século XXII Darien Lambert na caçada a criminosos que fugiram para o passado, usando uma arma de pulso miniatura e chips que desaceleram o tempo. Apenas a versão de SNES chegou às lojas oficialmente, enquanto a edição de Mega Drive permaneceu engavetada por décadas.",
+  "trivia_en": "Legendary video game composer Tim Follin scored the SNES soundtrack for Time Trax, while its canceled Genesis counterpart only surfaced online as a prototype years later.",
+  "trivia_pt": "O lendário compositor Tim Follin assinou a trilha sonora da versão de SNES, enquanto a edição cancelada de Mega Drive só apareceu anos depois em forma de protótipo.",
+  "x_to_y": [
+    {
+      "game": "Timecop",
+      "reason_en": "Pairs 90s time-travel policing with side-scrolling SNES sci-fi combat.",
+      "reason_pt": "Une policiamento temporal dos anos 90 e tiroteio lateral no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Time Slip",
+      "reason_en": "Explores another 16-bit SNES action campaign built around temporal jumping.",
+      "reason_pt": "Explora outra campanha de ação 16 bits no SNES centrada em saltos no tempo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Time Trax",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

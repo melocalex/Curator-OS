@@ -1,0 +1,36 @@
+{
+  "dev": "Saffire",
+  "genre": "Action",
+  "hook_en": "Dash, brawl, and leap across continents in a pre-rendered GBA tie-in to Disney's 2004 Jackie Chan adventure film.",
+  "hook_pt": "Corra, lute e salte por vários continentes nesta adaptação pré-renderizada de GBA do filme de 2004 estrelado por Jackie Chan.",
+  "id": "gba_around_the_world_in_80_days",
+  "player_en": "Collectors of movie-licensed GBA games spotlight its pre-rendered sprite look and password progression as hallmarks of mid-2000s budget tie-ins.",
+  "player_pt": "Colecionadores de adaptações cinematográficas no GBA destacam o visual de sprites pré-renderizados e o sistema de senhas como marcas típicas dos licenciados da época.",
+  "pub": "Hip Games",
+  "reception_en": "Critical response was largely muted to negative, with reviewers noting generic platforming, stiff hit detection, and uninspired tie-in stage design.",
+  "reception_pt": "A recepção da crítica foi discreta a negativa, com avaliações apontando plataforma genérica, detecção de golpes imprecisa e fases pouco inspiradas para uma adaptação de filme.",
+  "sources": "Libretro DB · Wikipedia (Around the World in 80 Days (video game))",
+  "story_en": "Released in 2004 alongside Walt Disney Pictures and Walden Media's live-action adaptation starring Jackie Chan, Around the World in 80 Days brings the globe-trotting wager to the Game Boy Advance via Saffire and Hip Games. The side-scrolling action-platformer uses pre-rendered character models to depict Passepartout's acrobatic martial arts and Phileas Fogg's globetrotting race against the clock. Progress is tracked through a classic password system rather than battery-backed saves.",
+  "story_pt": "Lançado em 2004 junto ao filme da Walt Disney Pictures e Walden Media estrelado por Jackie Chan, Around the World in 80 Days leva a aposta ao redor do mundo ao Game Boy Advance pelas mãos da Saffire e da Hip Games. O jogo de ação e plataforma lateral usa gráficos pré-renderizados para retratar as acrobacias marciais de Passepartout e a corrida de Phileas Fogg contra o relógio, utilizando senhas para salvar o progresso.",
+  "trivia_en": "Unlike the 2004 film's massive Hollywood budget, the GBA tie-in leaned on compressed pre-rendered sprites reminiscent of 1990s Donkey Kong Country-era visuals.",
+  "trivia_pt": "Em contraste com o orçamento milionário do filme de 2004, a versão de GBA recorreu a sprites pré-renderizados que remetiam à estética dos jogos da era Donkey Kong Country.",
+  "x_to_y": [
+    {
+      "game": "Jackie Chan Adventures: Legend of the Darkhand (GBA)",
+      "reason_en": "Offers a much punchier martial-arts GBA adventure starring the animated Jackie Chan.",
+      "reason_pt": "Oferece uma aventura de artes marciais bem mais ágil no GBA estrelada pelo Jackie Chan animado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Disney's Tarzan: Return to the Jungle (GBA)",
+      "reason_en": "Pairs Disney-licensed side-scrolling platforming with colorful handheld action.",
+      "reason_pt": "Combina plataforma lateral licenciada pela Disney com ação colorida no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Around the World in 80 Days",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

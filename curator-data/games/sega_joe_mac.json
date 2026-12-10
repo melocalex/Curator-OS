@@ -1,0 +1,36 @@
+{
+  "dev": "Data East / Eden's Edge",
+  "genre": "Platform",
+  "hook_en": "Grab a stone club, dodge stampeding T-Rexes, and rescue your cavewomen in Data East's colorful prehistoric arcade romp.",
+  "hook_pt": "Empunhe seu tacape de pedra, desvie de T-Rexes furiosos e resgate sua tribo nesta divertida aventura pré-histórica dos arcades da Data East.",
+  "id": "sega_joe_mac",
+  "player_en": "Co-op fans love tossing giant stone wheels, dining on dino meat for health, and enjoying the breezy Saturday-morning caveman humor.",
+  "player_pt": "Fãs de cooperativo adoram arremessar rodas de pedra gigantes, devorar carne de dinossauro para recuperar vida e curtir o humor pré-histórico descontraído.",
+  "pub": "Takara / Data East",
+  "reception_en": "Well liked on the Sega Genesis for faithful arcade sprites, brisk 2-player co-op chaos, and accessible platforming fun.",
+  "reception_pt": "Bem recebido no Mega Drive pelos sprites fiéis ao fliperama, pelo cooperativo animado para dois jogadores e pela diversão acessível.",
+  "sources": "Libretro DB · Wikipedia (Joe & Mac) · Wikipedia PT",
+  "story_en": "Born in arcades as Caveman Ninja in 1991, Data East's Joe & Mac arrived on the Mega Drive/Genesis via Takara with vibrant Stone Age action intact. Green-haired Joe and blue-haired Mac leap across volcanic valleys and dinosaur bellies, hurling boomerangs, bones, and fireballs to rescue their kidnapped tribe from rival Neanderthals.",
+  "story_pt": "Nascido nos arcades como Caveman Ninja em 1991, Joe & Mac chegou ao Mega Drive pela Takara mantendo toda a ação vibrante da Idade da Pedra. Joe (cabelo verde) e Mac (cabelo azul) saltam por vales vulcânicos e até pela barriga de dinossauros, atirando bumerangues, ossos e bolas de fogo para resgatar as mulheres da tribo sequestradas por neandertais rivais.",
+  "trivia_en": "Alongside consoles and PC, Joe & Mac even received an official Brazilian release on Tectoy's Zeebo console years later.",
+  "trivia_pt": "Além de consoles clássicos e PC, Joe & Mac chegou a ganhar anos depois uma versão oficial brasileira para o console Zeebo da Tectoy.",
+  "x_to_y": [
+    {
+      "game": "Joe & Mac 2: Lost in the Tropics",
+      "reason_en": "SNES sequel adding village life and expanded prehistoric levels.",
+      "reason_pt": "Sequência no SNES que adicionou vida na vila e novas fases pré-históricas.",
+      "type": "series"
+    },
+    {
+      "game": "Chuck Rock",
+      "reason_en": "Another goofy 16-bit Genesis caveman platformer starring a belly-bumping hero.",
+      "reason_pt": "Outro divertido jogo de plataforma pré-histórico no Mega Drive com herói barrigudo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Joe & Mac",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

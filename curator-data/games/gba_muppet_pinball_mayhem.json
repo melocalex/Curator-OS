@@ -1,0 +1,36 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Pinball",
+  "hook_en": "Launch silver balls across chaotic Muppet Show tables hosted by Kermit, Miss Piggy, and Gonzo.",
+  "hook_pt": "Dispare bolas prateadas por mesas caóticas do Muppet Show apresentadas por Caco, Miss Piggy e Gonzo.",
+  "id": "gba_muppet_pinball_mayhem",
+  "player_en": "Pinball fans appreciate Digital Eclipse's snappy ball physics, clear table layouts, and humorous Muppet character callouts.",
+  "player_pt": "Fãs de pinball apreciam a física ágil da bola da Digital Eclipse, o traçado claro das mesas e o humor característico dos Muppets.",
+  "pub": "Ubisoft",
+  "reception_en": "Well liked as an approachable, cheerful handheld pinball game that nailed the Muppets' slapstick spirit on GBA.",
+  "reception_pt": "Bem recebido como um pinball portátil acessível e divertido que capturou o espírito pastelão dos Muppets no GBA.",
+  "sources": "Libretro DB · Wikipedia (Muppet Pinball Mayhem)",
+  "story_en": "Muppet Pinball Mayhem is a 2002 pinball game developed by Digital Eclipse and published by NewKidCo in North America and Ubisoft in Europe for the Game Boy Advance. Translating Jim Henson's zany ensemble onto four themed pinball tables—starring Kermit, Miss Piggy, Fozzie Bear, and Gonzo—it combines classic flipper action with mini-missions and multiball chaos. Crisp scrolling and lively sprite animations keep targets easy to read on the handheld screen.",
+  "story_pt": "Muppet Pinball Mayhem é um jogo de pinball de 2002 desenvolvido pela Digital Eclipse e publicado pela NewKidCo na América do Norte e pela Ubisoft na Europa para o Game Boy Advance. Levando a trupe maluca de Jim Henson para quatro mesas temáticas — estreladas por Caco, Miss Piggy, Urso Fozzie e Gonzo —, combina rebatedores clássicos com minimissões e caos de múltiplas bolas. A rolagem nítida e animações vivas mantêm os alvos legíveis na tela do portátil.",
+  "trivia_en": "Retro specialists Digital Eclipse brought decades of arcade preservation expertise to the GBA version's responsive flipper timing.",
+  "trivia_pt": "A especialista em retrô Digital Eclipse aplicou sua experiência em preservação de fliperamas para garantir tempo de resposta preciso aos rebatedores no GBA.",
+  "x_to_y": [
+    {
+      "game": "Pokémon Pinball: Ruby & Sapphire",
+      "reason_en": "Pairs crisp GBA pinball physics with charming animated creatures and table objectives.",
+      "reason_pt": "Une física excelente de pinball no GBA com criaturas animadas e objetivos cativantes nas mesas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pinball of the Dead",
+      "reason_en": "Delivers another standout GBA pinball experience packed with wild themes and boss tables.",
+      "reason_pt": "Entrega outra experiência marcante de pinball no GBA repleta de mesas criativas e chefes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Muppet Pinball Mayhem",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

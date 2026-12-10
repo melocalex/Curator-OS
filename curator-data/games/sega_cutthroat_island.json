@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Action",
+  "hook_en": "Slash and brawl across pirate coves and burning decks in this movie tie-in beat-'em-up adventure.",
+  "hook_pt": "Cruze espadas por enseadas piratas e conveses em chamas neste beat 'em up baseado no filme.",
+  "id": "sega_cutthroat_island",
+  "player_en": "Players note its decent co-op swordplay and moody pirate backdrops, though stiff platforming tests patience.",
+  "player_pt": "Jogadores destacam os duelos de espada em modo cooperativo e os cenários piratas sombrios, apesar dos pulos travados.",
+  "pub": "Acclaim Entertainment",
+  "reception_en": "Met with lukewarm-to-negative reviews at launch, seen as a rushed film adaptation despite solid music and two-player action.",
+  "reception_pt": "Recebeu críticas mornas a negativas no lançamento, visto como uma adaptação apressada do filme apesar da boa trilha e do modo cooperativo.",
+  "sources": "Libretro DB · 16-bit release records",
+  "story_en": "Based on Renny Harlin's 1995 swashbuckler film, CutThroat Island was developed by Software Creations and published by Acclaim for the Sega Genesis in 1996. Up to two players control Morgan Adams and William Shaw, battling through sword fights, minecart rides, and stagecoach chases to claim a divided treasure map.",
+  "story_pt": "Baseado no filme de aventura de 1995 dirigido por Renny Harlin, CutThroat Island foi desenvolvido pela Software Creations e lançado pela Acclaim para Mega Drive em 1996. Até dois jogadores controlam Morgan Adams e William Shaw em duelos de espada, carrinhos de mina e perseguições de carruagem em busca de um mapa do tesouro.",
+  "trivia_en": "The film became infamous as one of cinema's biggest box-office flops, making this 1996 tie-in one of the late licensed oddities of the 16-bit era.",
+  "trivia_pt": "O filme entrou para a história como um dos maiores fracassos de bilheteria do cinema, tornando esta adaptação de 1996 uma curiosidade tardia da era 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Pirates of Dark Water",
+      "reason_en": "A much-loved Genesis pirate brawler with tighter controls and colorful animated style.",
+      "reason_pt": "Outro beat 'em up de piratas no Mega Drive com controles mais soltos e visual vibrante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hook (Sega Genesis)",
+      "reason_en": "Another 1990s movie-licensed swashbuckling platform adventure on 16-bit Sega hardware.",
+      "reason_pt": "Outra aventura de espada licenciada do cinema dos anos 90 nos 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "CutThroat Island",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

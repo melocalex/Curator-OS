@@ -1,0 +1,37 @@
+{
+  "dev": "SIMS",
+  "genre": "Platform",
+  "hook_en": "Stalk Jack the Ripper and Count Dracula through Victorian London in Sega's gothic Castlevania-style answer.",
+  "hook_pt": "Cace Jack, o Estripador, e o Conde Drácula pela Londres vitoriana na resposta gótica da Sega ao estilo Castlevania.",
+  "id": "gg_vampire_master_of_darkness",
+  "player_en": "Retro enthusiasts champion it as one of the Game Gear's absolute best action games, praising its eerie soundtrack, secondary weapons, and gothic atmosphere.",
+  "player_pt": "Entusiastas retrô o defendem como um dos melhores jogos de ação do Game Gear, elogiando a trilha sombria, armas secundárias e atmosfera gótica.",
+  "pub": "SEGA",
+  "reception_en": "Warmly received as Sega's standout portable horror platformer, frequently compared favorably to classic Castlevania for its mood, boss designs, and tight controls.",
+  "reception_pt": "Muito bem recebido como o grande destaque de terror e plataforma da Sega nos portáteis, sendo frequentemente elogiado em comparação a Castlevania pelo clima, chefes e controles firmes.",
+  "release_date": "1993",
+  "sources": "Libretro DB; Wikipedia (Master of Darkness)",
+  "story_en": "Developed by SIMS and published by Sega in 1993 (known simply as Master of Darkness in North America and In the Wake of Vampire in Japan), this gothic action-platformer stars psychologist Dr. Ferdinand Social. Investigating occult murders across fog-drenched London, he battles zombies, gargoyles, Jack the Ripper, and Dracula using melee blades, pistols, and sub-weapons.",
+  "story_pt": "Desenvolvido pela SIMS e publicado pela Sega em 1993 (conhecido como Master of Darkness na América do Norte e In the Wake of Vampire no Japão), este jogo de ação gótica acompanha o psicólogo Dr. Ferdinand Social. Investigando assassinatos ocultos por uma Londres enevoada, ele enfrenta zumbis, gárgulas, Jack, o Estripador, e Drácula com lâminas, pistolas e armas secundárias.",
+  "trivia_en": "The game also received a Master System version in Europe and Brazil (distributed by Tec Toy), where the Vampire: Master of Darkness title became iconic.",
+  "trivia_pt": "O título também ganhou versão para Master System na Europa e no Brasil pela Tec Toy, onde o subtítulo Vampire: Master of Darkness se tornou marcante.",
+  "x_to_y": [
+    {
+      "game": "Castlevania: The Adventure (Game Boy)",
+      "reason_en": "The iconic 8-bit gothic whip-action platformer that directly inspired SIMS's monster-hunting design.",
+      "reason_pt": "O icônico jogo de plataforma gótico de 8 bits que inspirou diretamente a fórmula de caça aos monstros da SIMS.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ghouls 'n Ghosts (Master System)",
+      "reason_en": "Another dark, challenging Sega 8-bit action-platformer brimming with undead monsters and sub-weapons.",
+      "reason_pt": "Outro clássico sombrio e desafiador de ação e plataforma em 8 bits da Sega repleto de monstros e armas especiais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Vampire - Master of Darkness",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

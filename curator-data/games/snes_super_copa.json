@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Mode 7 pitch rotation and trilingual Latin American flair turn Sculptured Software's soccer engine into a regional fan favorite.",
+  "hook_pt": "O campo rotacionado em Mode 7 e o clima latino-americano transformaram o motor de futebol da Sculptured Software em um queridinho regional.",
+  "id": "snes_super_copa",
+  "player_en": "Brazilian and Latin American retro gamers fondly recall Super Copa for its trilingual menus and nostalgic mid-90s soccer tournament vibe.",
+  "player_pt": "Jogadores brasileiros e latino-americanos guardam carinho especial por Super Copa pelos menus em português e espanhol e pelo clima nostálgico dos anos 90.",
+  "pub": "American Softworks",
+  "reception_en": "Seen as a clever regional rebrand of Tony Meola's Sidekicks Soccer, praised for smooth Mode 7 pitch perspective despite uneven camera angles.",
+  "reception_pt": "Visto como uma adaptação regional esperta de Tony Meola's Sidekicks Soccer, elogiado pelo uso fluido do Mode 7 no gramado, embora a câmera giratória exigisse costume.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Developed by Sculptured Software and published by American Softworks, Super Copa localized the developer's Mode 7 soccer engine—released in the US as Tony Meola's Sidekicks Soccer—specifically for Latin American and Hispanic markets. Featuring English, Spanish, and Portuguese text support, it lets players dribble down a rotating pseudo-3D pitch toward World Cup glory.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela American Softworks, Super Copa adaptou o motor de futebol em Mode 7 do estúdio — lançado nos EUA como Tony Meola's Sidekicks Soccer — especialmente para o mercado latino-americano. Com suporte a textos em português, espanhol e inglês, o jogo coloca seleções em campo com câmera rotativa pseudo-3D.",
+  "trivia_en": "Super Copa is one of the very few officially licensed Super NES cartridges to include Brazilian Portuguese menu text straight out of the box.",
+  "trivia_pt": "Super Copa está entre os raríssimos cartuchos oficiais de Super Nintendo a trazer textos de menu em português do Brasil de fábrica.",
+  "x_to_y": [
+    {
+      "game": "Tony Meola's Sidekicks Soccer",
+      "reason_en": "The North American edition built on the exact same Sculptured Software Mode 7 engine.",
+      "reason_pt": "A edição norte-americana construída exatamente sobre o mesmo motor em Mode 7 da Sculptured Software.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "The undisputed king of 16-bit soccer in Brazil, delivering unmatched pitch control and commentary.",
+      "reason_pt": "O rei absoluto do futebol em 16 bits no Brasil, com jogabilidade impecável e narração lendária.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Copa",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

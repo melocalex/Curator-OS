@@ -1,0 +1,36 @@
+{
+  "dev": "Tecmo",
+  "genre": "Beat'em Up",
+  "hook_en": "Unleash spinning kicks, block incoming strikes, and brawl through gang-ruled streets in Billy and Jimmy Lee's finest 16-bit showdown.",
+  "hook_pt": "Solte chutes giratórios, bloqueie ataques e limpe ruas dominadas por gangues na melhor pancadaria 16-bit de Billy e Jimmy Lee.",
+  "id": "snes_return_of_double_dragon",
+  "player_en": "Beat-'em-up fans widely prefer the Japanese Return of Double Dragon edition over Western Super Double Dragon for its tighter balance, extra options, and tweaked soundtrack placement.",
+  "player_pt": "Fãs de beat 'em up preferem amplamente a edição japonesa Return of Double Dragon à ocidental Super Double Dragon pelo equilíbrio mais afiado, opções extras e trilha ajustada.",
+  "pub": "Tradewest",
+  "reception_en": "Critics praised its tactical guard-and-counter combat and weapon variety in 1992, though some noted its slower movement compared to Final Fight.",
+  "reception_pt": "A crítica elogiou o sistema tático de defesa e contra-ataque e a variedade de armas em 1992, embora alguns tenham notado um ritmo mais cadenciado que o de Final Fight.",
+  "sources": "Libretro DB · Wikipedia (Super Double Dragon)",
+  "story_en": "Developed by Technōs Japan (and released as Super Double Dragon in the West and Return of Double Dragon in Japan in 1992), this fourth console chapter refined the series' street brawling. Introducing a dedicated block button, Dragon Power gauge, and interactive environmental weapons, it turned button-mashing brawls into strategic martial-arts clashes.",
+  "story_pt": "Desenvolvido pela Technōs Japan (e lançado no Japão em 1992 como Return of Double Dragon e no Ocidente como Super Double Dragon), este quarto capítulo para consoles refinou a pancadaria da série. Com botão dedicado de defesa, barra de Dragon Power e armas interativas pelo cenário, transformou brigas de rua em confrontos táticos de artes marciais.",
+  "trivia_en": "Return of Double Dragon in Japan actually includes an options menu, different enemy waves, and a punchier weapon balance that were trimmed or altered in the rushed North American release.",
+  "trivia_pt": "A versão japonesa Return of Double Dragon traz menu de opções, ondas de inimigos ajustadas e equilíbrio melhor nas armas, elementos que acabaram cortados ou alterados na edição apressada do Ocidente.",
+  "x_to_y": [
+    {
+      "game": "Double Dragon II: The Revenge",
+      "reason_en": "The iconic 8-bit classic starring Billy and Jimmy Lee that defined co-op street brawling.",
+      "reason_pt": "O clássico inesquecível de 8-bit com Billy e Jimmy Lee que consolidou a pancadaria cooperativa.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight 2",
+      "reason_en": "Another polished SNES co-op street brawler featuring crisp punches and tough gang bosses.",
+      "reason_pt": "Outro beat 'em up cooperativo polido no SNES, com golpes pesados e chefes marcantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Return of Double Dragon",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

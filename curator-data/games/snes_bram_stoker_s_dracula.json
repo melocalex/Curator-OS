@@ -1,0 +1,36 @@
+{
+  "dev": "Psygnosis",
+  "genre": "Action",
+  "hook_en": "Brave haunted Transylvanian castles and foggy Victorian streets as Jonathan Harker in a moody gothic adaptation.",
+  "hook_pt": "Encare castelos assombrados na Transilvânia e ruas enevoadas de Londres como Jonathan Harker nesta sombria adaptação gótica.",
+  "id": "snes_bram_stoker_s_dracula",
+  "player_en": "Retro fans appreciate the eerie gothic backdrops and haunting soundtrack, though stiff controls and punishing knockback demand Castlevania-level patience.",
+  "player_pt": "Jogadores retrô elogiam os cenários góticos sombrios e a trilha envolvente, embora controles duros e recuos punitivos exijam paciência digna de Castlevania.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Contemporary critics commended its moody atmospheric graphics and faithful nods to Francis Ford Coppola's 1992 film, while pointing out repetitive combat and high difficulty.",
+  "reception_pt": "Críticos da época destacaram a atmosfera sombria e a fidelidade ao filme de 1992 de Francis Ford Coppola, mas apontaram combate repetitivo e dificuldade elevada.",
+  "sources": "Libretro DB · Wikipedia (Bram Stoker's Dracula (video game))",
+  "story_en": "Published by Sony Imagesoft in 1993 alongside Psygnosis, Bram Stoker's Dracula adapts Coppola's lush horror film into a multi-platform action-platformer. On SNES, players guide solicitor Jonathan Harker across castles, crypts, and London rooftops armed with knives, axes, and firearms to confront Dracula's monstrous forms.",
+  "story_pt": "Publicado pela Sony Imagesoft em 1993 em parceria com a Psygnosis, Bram Stoker's Dracula adapta o filme de terror de Coppola para um jogo de ação e plataforma. No SNES, o jogador conduz Jonathan Harker por castelos, criptas e telhados de Londres armado com facas, machados e pistolas até enfrentar as formas monstruosas de Drácula.",
+  "trivia_en": "Unlike the cartridge versions' side-scrolling platforming, the Sega CD and Amiga releases of Bram Stoker's Dracula were built as completely different first-person or 3D-styled games.",
+  "trivia_pt": "Ao contrário da ação lateral dos cartuchos, as edições de Sega CD e Amiga de Bram Stoker's Dracula seguiram caminhos totalmente distintos de gameplay.",
+  "x_to_y": [
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "The quintessential gothic vampire-hunting SNES platformer with moody visuals and eerie audio.",
+      "reason_pt": "O clássico absoluto de caça a vampiros no SNES, com visual gótico e trilha memorável.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nosferatu",
+      "reason_en": "A slower, atmospheric 16-bit gothic action title set inside a sprawling vampire fortress.",
+      "reason_pt": "Outro jogo de ação gótica atmosférica em 16-bit ambientado em uma fortaleza sombria.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Bram Stoker's Dracula",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

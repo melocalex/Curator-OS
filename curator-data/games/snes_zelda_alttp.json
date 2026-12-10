@@ -1,0 +1,42 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Action-Adventure",
+  "hook_en": "Wield the Master Sword between Light and Dark Worlds in Nintendo's defining top-down fantasy epic.",
+  "hook_pt": "Empunhe a Master Sword entre os Mundos da Luz e das Trevas no épico de aventura que definiu o gênero no Super Nintendo.",
+  "id": "snes_zelda_alttp",
+  "player_en": "Revered as one of gaming's greatest masterpieces, celebrated for its tight dungeon design, timeless pixel art, and endless randomizer replayability.",
+  "player_pt": "Venerado como uma das maiores obras-primas dos games, celebrado pelas masmorras brilhantes, pixel art atemporal e longevidade nos randomizers da comunidade.",
+  "pub": "Nintendo",
+  "reception_en": "Acclaimed universally at launch and in retrospect, it won top honors from major gaming publications and sold over 4.6 million copies on SNES.",
+  "reception_pt": "Aclamado universalmente no lançamento e até hoje, recebeu os maiores elogios da imprensa especializada e vendeu mais de 4,6 milhões de cópias no SNES.",
+  "sources": "Wikipedia (The Legend of Zelda: A Link to the Past) · Wikipedia PT",
+  "story_en": "Directed by Takashi Tezuka and produced by Shigeru Miyamoto in 1991, The Legend of Zelda: A Link to the Past returned the series to its top-down roots while establishing conventions—like the Master Sword, Heart Pieces, and parallel-world exploration—used for decades afterward. Set generations before the NES original, Link rescues the seven maidens and confronts Ganon across Hyrule's Light and Dark Worlds. Its atmospheric rain-soaked opening and intricate puzzle dungeons set a benchmark for 16-bit adventure design.",
+  "story_pt": "Dirigido por Takashi Tezuka e produzido por Shigeru Miyamoto em 1991, The Legend of Zelda: A Link to the Past retomou a câmera aérea e consolidou marcas eternas da série, como a Master Sword, os pedaços de coração e a travessia entre mundos paralelos. Ambientado gerações antes do primeiro jogo, Link parte para resgatar as sete donzelas e deter Ganon entre Hyrule e o Dark World. A abertura chuvosa e as masmorras engenhosas estabeleceram um novo padrão para aventuras em 16 bits.",
+  "trivia_en": "The iconic rain effect and thunderous opening sequence were crafted specifically to showcase the SNES's layered transparency and SPC700 audio capabilities right from the start.",
+  "trivia_pt": "A famosa sequência inicial de tempestade foi criada sob medida para exibir logo nos primeiros minutos as camadas de transparência e o chip sonoro SPC700 do Super Nintendo.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: Link's Awakening",
+      "reason_en": "Follows A Link to the Past's exact gameplay blueprint in a heartfelt portable adventure.",
+      "reason_pt": "Segue exatamente o projeto de jogabilidade de A Link to the Past em uma aventura portátil memorável.",
+      "type": "series"
+    },
+    {
+      "game": "Terranigma",
+      "reason_en": "Enix's lush SNES action-RPG with snappy combat and a sweeping world-restoration story.",
+      "reason_pt": "O grandioso RPG de ação da Enix no SNES, com combate ágil e história épica sobre restaurar o mundo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Secret of Mana",
+      "reason_en": "Delivers vibrant SNES fantasy exploration with real-time swordplay and unforgettable music.",
+      "reason_pt": "Entrega exploração fantástica vibrante no SNES, combate em tempo real e trilha inesquecível.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "The Legend of Zelda: A Link to the Past",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

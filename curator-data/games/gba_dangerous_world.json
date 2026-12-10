@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Step into peril in a shadowy GBA catalog entry awaiting deeper archival identification.",
+  "hook_pt": "Encare o perigo neste título obscuro de GBA que ainda aguarda identificação completa nos arquivos.",
+  "id": "gba_dangerous_world",
+  "player_en": "ROM preservationists track entries like this to prevent obscure regional titles and translations from vanishing unrecorded.",
+  "player_pt": "Preservacionistas acompanham registros como este para evitar que títulos regionais obscuros desapareçam sem documentação.",
+  "pub": "Unknown",
+  "reception_en": "No verified reviews or press coverage exist under the title \"Dangerous world.\"",
+  "reception_pt": "Não existem análises verificadas ou cobertura da imprensa sob o título \"Dangerous world\".",
+  "sources": "GBA Retro Catalog (unverified regional listing)",
+  "story_en": "Listed simply as \"Dangerous world,\" this Game Boy Advance catalog record lacks confirmed developer, publisher, and release-date details. Like many broad descriptive names in multi-region lists, it likely represents a literal translation of a regional action or survival-themed release.",
+  "story_pt": "Listado simplesmente como \"Dangerous world\", este registro de Game Boy Advance não traz informações confirmadas de estúdio, publicadora ou data de lançamento. Como ocorre com muitos nomes genéricos em listas multilíngues, provavelmente vem de uma tradução literal de algum título regional de ação.",
+  "trivia_en": "Generic two-word translated names are one of the toughest hurdles for retro database maintainers trying to match Asian ROMs to official releases.",
+  "trivia_pt": "Nomes traduzidos curtos e genéricos estão entre os maiores desafios de catalogadores que tentam vincular ROMs asiáticas a lançamentos oficiais.",
+  "x_to_y": [
+    {
+      "game": "Iridion 3D",
+      "reason_en": "High-stakes sci-fi action pushing early Game Boy Advance visuals to the limit.",
+      "reason_pt": "Ação sci-fi intensa que levou os gráficos do início do Game Boy Advance ao limite.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tomb Raider: The Prophecy",
+      "reason_en": "Isometric danger, traps, and puzzle-platforming tailored for handheld play.",
+      "reason_pt": "Perigos, armadilhas e exploração isométrica pensados para o portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Dangerous world",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

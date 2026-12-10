@@ -1,0 +1,42 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Action",
+  "hook_en": "Digitized martial artists clash in Outworld's deadliest tournament, even if Nintendo famously swapped crimson blood for gray sweat.",
+  "hook_pt": "Lutadores digitalizados se enfrentam no torneio mortal de Outworld, mesmo com a Nintendo trocando o sangue por suor cinza.",
+  "id": "snes_mortal_kombat",
+  "player_en": "Retro players remember its sharper arcade graphics and audio over rival 16-bit ports, though many still tease the censored 'sweat' and tamed Fatalities.",
+  "player_pt": "Jogadores retrô lembram dos gráficos e áudios mais fiéis ao arcade que nos concorrentes 16 bits, embora sempre brinquem com o 'suor' cinza e os Fatalities suavizados.",
+  "pub": "Acclaim",
+  "reception_en": "Critics praised Sculptured Software's SNES port for accurate digitized sprites and arcade-like sound, but Nintendo's strict censorship of gore heavily hurt its reception against the Sega Genesis edition.",
+  "reception_pt": "Críticos elogiaram a fidelidade visual e sonora da versão de SNES da Sculptured Software, mas a censura rigorosa da Nintendo à violência prejudicou muito sua comparação com a edição de Mega Drive.",
+  "sources": "Libretro DB · Wikipedia (Mortal Kombat (disambiguation))",
+  "story_en": "Created by Ed Boon and John Tobias at Midway in 1992 and ported to the SNES by Sculptured Software in 1993, Mortal Kombat revolutionized fighting games with digitized actor sprites. Nintendo's family-friendly policy famously replaced blood splatters with gray sweat and toned down several Fatalities.",
+  "story_pt": "Criado por Ed Boon e John Tobias na Midway em 1992 e adaptado para SNES pela Sculptured Software em 1993, Mortal Kombat revolucionou os jogos de luta com sprites digitalizados de atores reais. A política familiar da Nintendo à época substituiu o sangue por suor cinza e suavizou vários Fatalities.",
+  "trivia_en": "Outcry over Mortal Kombat's violence—alongside Night Trap—directly helped spark the creation of the ESRB ratings board in 1994, prompting Nintendo to lift its censorship for Mortal Kombat II.",
+  "trivia_pt": "A polêmica em torno da violência de Mortal Kombat ajudou a motivar a criação do órgão de classificação ESRB em 1994, levando a Nintendo a liberar o sangue em Mortal Kombat II.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat II",
+      "reason_en": "Restored full gore, expanded the roster, and delivered a landmark SNES port.",
+      "reason_pt": "Restaurou o sangue sem censura, ampliou o elenco e entregou um port marcante no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Mortal Kombat - Shinken Kourin Densetsu",
+      "reason_en": "The Japanese Super Famicom edition of the very same 1993 tournament clash.",
+      "reason_pt": "A edição japonesa de Super Famicom exatamente do mesmo torneio de 1993.",
+      "type": "series"
+    },
+    {
+      "game": "Street Fighter II Turbo: Hyper Fighting",
+      "reason_en": "The vibrant arcade fighting rival that ruled 16-bit living rooms alongside MK.",
+      "reason_pt": "O grande rival de arcade que dominou as salas nos 16 bits ao lado de Mortal Kombat.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mortal Kombat",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

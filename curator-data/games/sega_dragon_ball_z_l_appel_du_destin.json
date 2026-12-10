@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Fighting",
+  "hook_en": "Unleash Kamehameha beams across split-screen battlefields in the Mega Drive's beloved Dragon Ball Z fighter.",
+  "hook_pt": "Dispare ondas Kamehameha em arenas de tela dividida no adorado jogo de luta de Dragon Ball Z do Mega Drive.",
+  "id": "sega_dragon_ball_z_l_appel_du_destin",
+  "player_en": "Revered across Europe and Brazil for faithful anime voices, huge ki blasts, and heated two-player split-screen clashes.",
+  "player_pt": "Venerado na Europa e no Brasil pelas vozes fiéis ao anime, magias gigantescas e duelos acirrados em tela dividida.",
+  "pub": "Bandai",
+  "reception_en": "Celebrated by Dragon Ball fans as the standout 16-bit showcase of DBZ action on Sega hardware, despite slightly slower pacing than Super Butōden 2.",
+  "reception_pt": "Celebrado pelos fãs como a grande vitrine de Dragon Ball Z nos 16 bits da Sega, mesmo com ritmo um pouco mais cadenciado que Super Butōden 2.",
+  "sources": "Libretro DB · Mega Drive European & Japanese release records",
+  "story_en": "Known in Japan as Dragon Ball Z: Buyū Retsuden and released in Europe as L'Appel du Destin in 1994, this sole Mega Drive DBZ entry was developed by Tose for Bandai. Eleven iconic fighters—including Goku, Vegeta, Gohan, Cell, and Trunks—clash across sky and ground using dynamic split-screen scrolling when fighters fly far apart.",
+  "story_pt": "Lançado no Japão como Dragon Ball Z: Buyū Retsuden e na Europa como L'Appel du Destin em 1994, este único título da franquia no Mega Drive foi desenvolvido pela Tose para a Bandai. Onze guerreiros icônicos — como Goku, Vegeta, Gohan, Cell e Trunks — duelam no ar e no chão com tela dividida dinâmica quando se afastam.",
+  "trivia_en": "The game never saw an official North American release, yet French-titled European cartridges and Japanese imports made it a playground legend in Brazil and Europe.",
+  "trivia_pt": "O título nunca recebeu lançamento oficial na América do Norte, mas os cartuchos europeus em francês e as versões japonesas importadas o tornaram lendário no Brasil e na Europa.",
+  "x_to_y": [
+    {
+      "game": "Dragon Ball Z: Super Butōden 2",
+      "reason_en": "Tose's sister 16-bit Dragon Ball Z split-screen fighter on the Super Famicom/SNES.",
+      "reason_pt": "O jogo irmão de Dragon Ball Z em tela dividida desenvolvido pela Tose para o Super Nintendo.",
+      "type": "series"
+    },
+    {
+      "game": "Yuu Yuu Hakusho: Makyou Toitsusen",
+      "reason_en": "Treasure's legendary four-player anime brawler on the Japanese Mega Drive.",
+      "reason_pt": "O lendário jogo de luta de anime para até quatro jogadores criado pela Treasure no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Dragon Ball Z - L'Appel du Destin",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

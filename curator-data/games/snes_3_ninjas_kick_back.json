@@ -1,0 +1,36 @@
+{
+  "dev": "Malibu Games",
+  "genre": "Beat 'em up Platform",
+  "hook_en": "Pick Rocky, Colt, or Tum Tum and battle across traps to recover a stolen samurai dagger.",
+  "hook_pt": "Escolha Rocky, Colt ou Tum Tum e enfrente armadilhas para recuperar uma adaga samurai roubada.",
+  "id": "snes_3_ninjas_kick_back",
+  "player_en": "Fans of the '90s movie enjoy swapping between the three brothers, even while noting stiff platform jumps.",
+  "player_pt": "Fãs do filme dos anos 90 curtem alternar entre os três irmãos, mesmo notando pulos um pouco travados.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Received mixed-to-lukewarm reviews in 1994, criticized for generic movie-tie-in level design and unforgiving knockback.",
+  "reception_pt": "Teve críticas mornas a negativas em 1994, criticado pelo desenho de fases genérico de adaptação cinematográfica e empurrões punitivos.",
+  "sources": "Libretro DB · Wikipedia (3 Ninjas Kick Back (video game)) · Wikipedia PT",
+  "story_en": "Developed by Malibu Interactive and published on SNES by Sony Imagesoft in 1994, 3 Ninjas Kick Back adapts the martial-arts family film of the same name. Players choose between young ninja brothers Rocky, Colt, and Tum Tum—each armed with distinct weapons—fighting through forests, caves, and samurai strongholds.",
+  "story_pt": "Desenvolvido pela Malibu Interactive e publicado no SNES pela Sony Imagesoft em 1994, 3 Ninjas Kick Back adapta o filme homônimo de artes marciais. Os jogadores escolhem entre os jovens irmãos ninjas Rocky, Colt e Tum Tum — cada um com sua arma — abrindo caminho por florestas, cavernas e fortalezas.",
+  "trivia_en": "While Sony Imagesoft handled the SNES and Sega CD releases, Psygnosis published the Genesis edition—and the Sega CD version was sold only in a bundle with Hook.",
+  "trivia_pt": "Enquanto a Sony Imagesoft publicou as versões de SNES e Sega CD, a Psygnosis lançou a de Mega Drive — e a edição de Sega CD veio apenas em um pacote com Hook.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "reason_en": "Far tighter '90s ninja martial-arts action on SNES.",
+      "reason_pt": "Ação ninja muito mais afiada dos anos 90 no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hook",
+      "reason_en": "Fellow Sony Imagesoft '90s movie platformer—and its Sega CD bundle mate.",
+      "reason_pt": "Outro jogo de plataforma cinematográfico da Sony Imagesoft nos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "3 Ninjas Kick Back",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Jester Interactive",
+  "genre": "Music / Dancing",
+  "hook_en": "Turn your Game Boy Advance into a pocket-sized recording studio and sequence beats on the go.",
+  "hook_pt": "Transforme o Game Boy Advance em um estúdio de bolso e crie batidas eletrônicas em qualquer lugar.",
+  "id": "gba_pocket_music",
+  "player_en": "Chiptune and handheld synth fans love tinkering with its surprisingly capable sample sequencer and multi-track grid.",
+  "player_pt": "Fãs de chiptune e sintetizadores portáteis adoram experimentar seu sequenciador de samples e grade multipista surpreendentemente versátil.",
+  "pub": "Rage Software",
+  "reception_en": "Critics praised its ambition in bringing console music-creation tools to a cartridge, noting occasional menu friction on the small screen.",
+  "reception_pt": "A crítica elogiou a ambição de levar ferramentas de criação musical dos consoles a um cartucho, apontando apenas certa limitação nos menus pela tela pequena.",
+  "sources": "Libretro DB · Wikipedia (Pocket Music)",
+  "story_en": "Developed by Jester Interactive and published by Rage Software in 2002 for both GBA and Game Boy Color, Pocket Music adapts the studio's PlayStation Music series to handheld hardware. Players arrange pre-recorded instrument samples, drums, and basslines on a grid-based sequencer to build full tracks.",
+  "story_pt": "Desenvolvido pela Jester Interactive e publicado pela Rage Software em 2002 para GBA e Game Boy Color, Pocket Music adapta a série Music do PlayStation para os portáteis. Os jogadores organizam samples pré-gravados de instrumentos, baterias e baixos em uma grade para compor faixas completas.",
+  "trivia_en": "Jester Interactive originally created the hit Music and MTV Music Generator series on PlayStation before compressing the concept onto a GBA cartridge.",
+  "trivia_pt": "A Jester Interactive criou originalmente as séries Music e MTV Music Generator no PlayStation antes de condensar a ideia em um cartucho de GBA.",
+  "x_to_y": [
+    {
+      "game": "LSDJ / Little Sound Dj (Game Boy)",
+      "reason_en": "The iconic homebrew tracker for turning Nintendo handhelds into live chiptune instruments.",
+      "reason_pt": "O icônico tracker homebrew para transformar portáteis da Nintendo em instrumentos chiptune.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rhythm Heaven / Rhythm Tengoku (GBA)",
+      "reason_en": "Pairs musical creativity with Nintendo's infectious handheld rhythm design.",
+      "reason_pt": "Combina criatividade musical com o design rítmico contagiante da Nintendo no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Pocket Music",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

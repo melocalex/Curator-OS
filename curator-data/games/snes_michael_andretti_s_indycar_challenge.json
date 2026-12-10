@@ -1,0 +1,42 @@
+{
+  "dev": "Genki",
+  "genre": "Racing",
+  "hook_en": "Take the wheel of a 1994 IndyCar with telemetry tuning, Mode 7 bends, and split-screen duels endorsed by Michael Andretti.",
+  "hook_pt": "Assuma o volante da IndyCar de 1994 com ajustes de telemetria, curvas em Mode 7 e duelos em tela dividida com a marca de Michael Andretti.",
+  "id": "snes_michael_andretti_s_indycar_challenge",
+  "player_en": "16-bit racing enthusiasts note its detailed garage setup options—from wing angles to gear ratios—and smooth sense of speed for a Mode 7 racer.",
+  "player_pt": "Entusiastas de corrida nos 16 bits destacam os ajustes detalhados de garagem — de aerofólios à relação de marchas — e a boa sensação de velocidade para um título em Mode 7.",
+  "pub": "Bullet-Proof Software",
+  "reception_en": "Critics viewed Michael Andretti's IndyCar Challenge as a solid, simulation-leaning SNES racer with good car customization, though its Mode 7 visuals looked less striking next to 3D competitors.",
+  "reception_pt": "A crítica viu Michael Andretti's IndyCar Challenge como um bom jogo de corrida com pegada de simulação e ótima customização no SNES, embora o visual em Mode 7 já parecesse menos impactante frente a rivais em 3D.",
+  "sources": "Libretro DB",
+  "story_en": "Released in 1994 by Genki and Bullet-Proof Software, Michael Andretti's IndyCar Challenge lets players compete across a full IndyCar championship season. Before hitting the asphalt, drivers can fine-tune tires, suspension, wings, and transmission settings before racing solo or in two-player split-screen.",
+  "story_pt": "Lançado em 1994 pela Genki e Bullet-Proof Software, Michael Andretti's IndyCar Challenge coloca os pilotos para disputar uma temporada completa da IndyCar. Antes de acelerar, é possível ajustar pneus, suspensão, aerofólios e câmbio para competir sozinho ou em tela dividida.",
+  "trivia_en": "Developer Genki later became widely known for arcade-simulation console racers like the Tokyo Xtreme Racer (Shutokou Battle) series.",
+  "trivia_pt": "O estúdio Genki ficou muito conhecido anos depois por séries de corrida em consoles como Tokyo Xtreme Racer (Shutokou Battle).",
+  "x_to_y": [
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Another licensed 16-bit open-wheel racer balancing speed with garage setups.",
+      "reason_pt": "Outro jogo licenciado de monopostos dos 16 bits que combina velocidade e ajustes técnicos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Monaco GP",
+      "reason_en": "Classic arcade open-wheel championship racing with rival rivalries.",
+      "reason_pt": "Corrida clássica de monopostos com foco em campeonato e rivalidades na pista.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-Zero",
+      "reason_en": "Showcases high-speed Mode 7 cornering on the Super Nintendo.",
+      "reason_pt": "Mostra o potencial do Mode 7 em curvas em altíssima velocidade no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Michael Andretti's IndyCar Challenge",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

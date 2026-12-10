@@ -1,0 +1,36 @@
+{
+  "dev": "Micronet / Holocronet",
+  "genre": "Action",
+  "hook_en": "Pilot a Heavy DOLL combat mech through side-scrolling stages and one-on-one boss duels in Micronet's unforgiving sci-fi hybrid.",
+  "hook_pt": "Pilote um mecha Heavy DOLL por fases laterais e duelos um contra um contra chefes neste exigente híbrido de ficção científica da Micronet.",
+  "id": "sega_heavy_nova",
+  "player_en": "Retro enthusiasts know it as an intriguing early Sega CD-to-Genesis experiment held back by sluggish mech movement and harsh hit detection.",
+  "player_pt": "Entusiastas retrô o conhecem como um experimento curioso nascido no Sega CD e levado ao cartucho, prejudicado pelos controles travados e detecção de golpes severa.",
+  "pub": "Micronet",
+  "reception_en": "Criticized in 1991–92 for clunky physics, unresponsive fighting controls, and steep difficulty, though its animated intro and boss sprites drew curiosity.",
+  "reception_pt": "Criticado entre 1991 e 1992 pela física pesada, comandos pouco responsivos nas lutas e dificuldade punitiva, embora o visual dos robôs e a abertura tenham chamado atenção.",
+  "sources": "Libretro DB · Wikipedia (Heavy Nova (video game))",
+  "story_en": "Developed and published by Micronet—first for Sega CD and Sharp X68000 in 1991, then adapted to Mega Drive cartridge in 1992—Heavy Nova mixes platforming levels with 1v1 fighting-game boss battles. As a trainee mech pilot operating a Heavy DOLL unit, you clear training missions and face rival mechs to earn top operator rank.",
+  "story_pt": "Desenvolvido e publicado pela Micronet — primeiro para Sega CD e Sharp X68000 em 1991 e depois adaptado em cartucho para o Mega Drive em 1992 — Heavy Nova mistura fases de plataforma com lutas um contra um contra chefes. No papel de um piloto em treinamento controlando o mecha Heavy DOLL, você cumpre missões para conquistar o posto máximo.",
+  "trivia_en": "Heavy Nova's Sega CD edition was one of the earliest titles released for Sega's CD add-on, featuring animated cutscenes that were trimmed down for the 1992 Genesis cartridge.",
+  "trivia_pt": "A edição de Sega CD de Heavy Nova foi um dos primeiros lançamentos do acessório de CD da Sega, trazendo cenas animadas que precisaram ser cortadas no cartucho de 1992.",
+  "x_to_y": [
+    {
+      "game": "Black Hole Assault",
+      "reason_en": "Micronet's follow-up mech-fighting game continuing the Heavy Nova universe.",
+      "reason_pt": "Sucessor de luta com mechas da Micronet que continua o universo de Heavy Nova.",
+      "type": "series"
+    },
+    {
+      "game": "Cyborg Justice",
+      "reason_en": "Another 16-bit Genesis robot brawler with customizable parts and fierce melee combat.",
+      "reason_pt": "Outro jogo de pancadaria com robôs no Mega Drive, com peças personalizáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Heavy Nova",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

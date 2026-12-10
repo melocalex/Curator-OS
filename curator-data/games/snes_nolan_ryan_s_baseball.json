@@ -1,0 +1,36 @@
+{
+  "dev": "Romstar Incorporated",
+  "genre": "Sports",
+  "hook_en": "Face the Express himself as flame-throwing Hall of Famer Nolan Ryan headlines classic 16-bit arcade-sim baseball.",
+  "hook_pt": "Encare o próprio Express quando o lendário arremessador Nolan Ryan estrela este clássico do beisebol em 16 bits.",
+  "id": "snes_nolan_ryan_s_baseball",
+  "player_en": "Nostalgic SNES baseball fans recall its behind-the-plate pitching camera and quirky fictional rosters, even if Ken Griffey Jr. quickly stole the crown.",
+  "player_pt": "Fãs nostálgicos do beisebol no SNES lembram da câmera atrás do rebatedor e dos elencos fictícios curiosos, mesmo que Ken Griffey Jr. tenha assumido o trono logo depois.",
+  "pub": "Romstar Incorporated",
+  "reception_en": "Seen at release as a competent early SNES baseball title held back slightly by its lack of MLB team licenses and stiff fielding.",
+  "reception_pt": "Visto no lançamento como um jogo de beisebol competente para o início do SNES, limitado apenas pela ausência de licenças da MLB e defesa um pouco rígida.",
+  "sources": "Libretro DB · Wikipedia (Nolan Ryan's Baseball)",
+  "story_en": "Published by Romstar in 1992 (and released in Japan as Super Stadium), Nolan Ryan's Baseball pairs an early 16-bit baseball engine with one of pitching's biggest legends. Because the game lacked Major League Baseball and Players Association licenses, Ryan stands as the lone real-life athlete amid 12 fictional city teams. Players control pitch spin, batting timing, and fielding throws across day-and-night stadium matchups.",
+  "story_pt": "Publicado pela Romstar em 1992 (e lançado no Japão como Super Stadium), Nolan Ryan's Baseball une uma engine inicial de beisebol em 16 bits a uma das maiores lendas dos arremessos. Sem licenças da Major League Baseball ou da associação de jogadores, Ryan surge como o único atleta real entre 12 times fictícios. Os jogadores controlam efeito do arremesso, tempo da rebatida e lançamentos defensivos em estádios diurnos e noturnos.",
+  "trivia_en": "Despite lacking real MLB squads, the game includes a full roster edit option that let dedicated fans rename players to match 1992 lineups.",
+  "trivia_pt": "Mesmo sem equipes reais da MLB, o jogo trazia um editor de elenco que permitia aos fãs renomear os atletas para recriar as escalações de 1992.",
+  "x_to_y": [
+    {
+      "game": "Super Bases Loaded",
+      "reason_en": "Early SNES baseball competitor featuring crisp behind-the-pitcher batting views.",
+      "reason_pt": "Concorrente inicial de beisebol no SNES com ótima visão de rebatida atrás do arremessador.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "Raised the bar for SNES baseball with fast arcade energy and MLB team licensing.",
+      "reason_pt": "Elevou o padrão do beisebol no SNES com ritmo arcade ágil e licença oficial dos times da MLB.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Nolan Ryan's Baseball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

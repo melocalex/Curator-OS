@@ -1,0 +1,36 @@
+{
+  "dev": "Jorudan",
+  "genre": "Platform",
+  "hook_en": "Switch between three distinct battle mechs on the fly to crush alien invaders and upgrade your armor.",
+  "hook_pt": "Alterne na hora entre três mechas distintos para esmagar invasores alienígenas e evoluir sua armadura.",
+  "id": "snes_xardion",
+  "player_en": "Sci-fi action fans appreciate the mech-swapping puzzle-platforming and RPG-like experience levels, though clunky jumps keep it firmly in hidden-gem territory.",
+  "player_pt": "Fãs de ação sci-fi valorizam a troca de mechas e a evolução por experiência estilo RPG, embora os saltos pesados o mantenham como joia oculta.",
+  "pub": "Asmik",
+  "reception_en": "Met with modest praise in 1992 for impressive early SNES mech sprites, soundtrack atmosphere, and tactical switching between three robots.",
+  "reception_pt": "Recebido com elogios moderados em 1992 pelos sprites detalhados dos mechas, atmosfera sonora e troca tática entre os três robôs.",
+  "sources": "Libretro DB · Wikipedia (Xardion)",
+  "story_en": "Developed by Jorudan and published by Asmik in 1992 (as Chou Kou Gasshin Xardion in Japan), Xardion blends run-and-gun platforming with light RPG leveling. Players swap mid-mission among three transforming robots—Agile Triton, armored Panthera, and hovering Albatross—to overcome terrain hazards and boss weak spots across alien worlds. Defeating foes earns experience points that strengthen each mech's hull and weapons ahead of unlocking the ultimate combiner form.",
+  "story_pt": "Desenvolvido pela Jorudan e publicado pela Asmik em 1992, Xardion mistura plataforma com tiro e evolução leve de RPG. O jogador alterna durante as fases entre três robôs — o ágil Triton, o pesado Panthera e o voador Albatross — para superar obstáculos e explorar pontos fracos de chefes alienígenas. Derrotar inimigos rende experiência que fortalece a blindagem e as armas de cada mecha até liberar a forma combinada final.",
+  "trivia_en": "The cover art and mech designs reflect early-90s anime super-robot tropes, even featuring a hidden fourth combined robot unlocked late in the campaign.",
+  "trivia_pt": "O visual dos mechas bebe diretamente dos animes de super-robôs do início dos anos 90 e esconde até uma quarta forma combinada no fim da campanha.",
+  "x_to_y": [
+    {
+      "game": "Cybernator",
+      "reason_en": "Delivers tighter, legendary SNES mech run-and-gun platforming.",
+      "reason_pt": "Entrega ação de mechas no SNES muito mais afiada e lendária.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Metal Warriors",
+      "reason_en": "Expands mech-swapping SNES action with versatile piloting and jetpacks.",
+      "reason_pt": "Expande a troca de robôs no SNES com várias unidades pilotáveis e propulsores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Xardion",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

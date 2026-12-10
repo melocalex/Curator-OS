@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Strategy",
+  "hook_en": "Interrogate suspects and deduce who killed Mr. Boddy—with what weapon and in which room—on your SNES.",
+  "hook_pt": "Interrogue suspeitos e descubra quem matou Mr. Boddy — com qual arma e em qual cômodo — direto no seu SNES.",
+  "id": "snes_clue",
+  "player_en": "Fans appreciate it as a cozy multiplayer couch game where automated note-taking speeds up classic tabletop deduction.",
+  "player_pt": "Fãs apreciam como uma ótima opção de sofá para vários jogadores, com anotações automáticas que agilizam a dedução clássica.",
+  "pub": "Parker Brothers",
+  "reception_en": "Viewed as a faithful, serviceable digital conversion of the famous board game, best enjoyed with friends rather than solo against CPU.",
+  "reception_pt": "Visto como uma conversão fiel e funcional do clássico jogo de tabuleiro, muito mais divertida com amigos do que contra a máquina.",
+  "sources": "Libretro DB · Wikipedia (Clue (1998 video game))",
+  "story_en": "Developed by Sculptured Software and published by Parker Brothers in 1992, Clue brought the classic whodunit mystery board game to the Super Nintendo. Up to six players—human or CPU—move through Tudor Mansion's rooms, trading clues via an automated detective notepad and watching animated suspect reactions. By streamlining setup and card tracking, it turned a tabletop staple into a quick living-room party game.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Parker Brothers em 1992, Clue levou o famoso jogo de detetive (conhecido no Brasil como Detetive) ao Super Nintendo. Até seis participantes, humanos ou controlados pelo console, circulam pelos cômodos da mansão cruzando pistas em um bloco automático com animações dos suspeitos. Ao agilizar cartas e anotações, transformou o tabuleiro em diversão rápida de sala.",
+  "trivia_en": "In the SNES edition, each suspect's portrait subtly animates and reacts whenever they are accused or caught holding a key piece of evidence.",
+  "trivia_pt": "Na versão de SNES, os retratos dos suspeitos ganham expressões animadas sempre que são acusados ou revelam uma carta decisiva.",
+  "x_to_y": [
+    {
+      "game": "Monopoly",
+      "reason_en": "Another Sculptured Software / Parker Brothers board-game conversion for SNES multiplayer nights.",
+      "reason_pt": "Outra conversão de tabuleiro clássico feita pela dupla Sculptured Software e Parker Brothers para noites de multiplayer.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Chessmaster",
+      "reason_en": "Cleanly presented SNES adaptation of a timeless tabletop strategy classic.",
+      "reason_pt": "Adaptação caprichada no SNES de outro grande clássico de raciocínio dos tabuleiros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Clue",
+  "platform": "snes",
+  "players": "6",
+  "llm_model": "gemini-3-flash"
+}

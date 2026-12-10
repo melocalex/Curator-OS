@@ -1,0 +1,36 @@
+{
+  "dev": "Shimada Kikaku",
+  "genre": "Platform",
+  "hook_en": "Battle the Death Busters in this Japan-exclusive 8-bit Sailor Moon adventure packed with anime charm.",
+  "hook_pt": "Enfrente os Death Busters nesta aventura 8-bit exclusiva do Japão repleta do charme do anime Sailor Moon.",
+  "id": "gg_bishoujo_senshi_sailor_moon_s",
+  "player_en": "Import collectors love its expressive character sprites, accessible stage flow, and nostalgic 1990s magical-girl presentation, even with Japanese text in story segments.",
+  "player_pt": "Colecionadores de importados adoram os sprites expressivos, o ritmo acessível das fases e a estética mágica dos anos 90, mesmo com diálogos em japonês.",
+  "pub": "Bandai",
+  "reception_en": "Viewed retroactively as a pleasant, beginner-friendly licensed platformer aimed at anime fans, standing out visually among late-era Japanese Game Gear tie-ins.",
+  "reception_pt": "Visto hoje como um jogo de plataforma licenciado agradável e acessível para fãs do anime, destacando-se pelo capricho visual entre os lançamentos japoneses tardios do portátil.",
+  "sources": "Libretro DB",
+  "story_en": "Released exclusively in Japan by Bandai in 1995 and developed by Shimada Kikaku, Bishoujo Senshi Sailor Moon S brings the anime's third arc to the Game Gear. Taking control of Sailor Moon, players leap through colorful side-scrolling stages, hurl the Moon Tiara, and summon attacks against Daimons sent by the Death Busters. Between action levels, brief dialogue scenes and quiz-style interludes featuring Tuxedo Mask and the Sailor Guardians keep the anime spirit front and center.",
+  "story_pt": "Lançado exclusivamente no Japão pela Bandai em 1995 e desenvolvido pela Shimada Kikaku, Bishoujo Senshi Sailor Moon S leva a terceira temporada do anime ao Game Gear. No controle de Sailor Moon, o jogador atravessa fases coloridas de plataforma, lança a Tiara Lunar e derrota os Daimons enviados pelos Death Busters. Entre os níveis, pequenas cenas de diálogo e desafios temáticos com Tuxedo Mask e as outras Guerreiras mantêm o espírito da série.",
+  "trivia_en": "Unlike the beat 'em up Sailor Moon games on Super Famicom and Mega Drive, the Game Gear entry shifts entirely to brisk single-player platforming and light minigame quizzes.",
+  "trivia_pt": "Ao contrário dos jogos de briga de rua de Sailor Moon no Super Famicom e no Mega Drive, a versão de Game Gear aposta inteiramente em plataforma ágil e pequenos desafios de perguntas.",
+  "x_to_y": [
+    {
+      "game": "Crayon Shin-chan: Taiketsu! Kantam Panic!!",
+      "reason_en": "Another upbeat 1995 Japanese Bandai anime tie-in bursting with Saturday-morning personality.",
+      "reason_pt": "Outro título japonês animado da Bandai de 1995 cheio de personalidade televisiva.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dynamite Headdy (Game Gear)",
+      "reason_en": "Vibrant, quirky 8-bit Japanese platforming with imaginative boss battles.",
+      "reason_pt": "Plataforma 8-bit japonês criativo e colorido, cheio de chefes inventivos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Bishoujo Senshi Sailor Moon S",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

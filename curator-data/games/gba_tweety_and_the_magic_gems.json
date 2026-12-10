@@ -1,0 +1,36 @@
+{
+  "dev": "Kotobuki System",
+  "genre": "Party",
+  "hook_en": "Roll the dice and race across Looney Tunes boards to lift a wicked curse in this colorful GBA launch-window party game.",
+  "hook_pt": "Role os dados e dispute tabuleiros dos Looney Tunes para quebrar uma maldição neste colorido jogo festivo de lançamento do GBA.",
+  "id": "gba_tweety_and_the_magic_gems",
+  "player_en": "Retro fans view it as a lighthearted curiosity from the Game Boy Advance launch era, especially enjoyable for Looney Tunes enthusiasts seeking casual multiplayer.",
+  "player_pt": "Fãs retrô veem o título como uma curiosidade leve da fase de lançamento do Game Boy Advance, especialmente simpática para fãs dos Looney Tunes em partidas casuais.",
+  "pub": "Kemco",
+  "reception_en": "Critics gave the game mixed-to-negative marks, praising its faithful cartoon presentation while noting repetitive minigames and slow board-game pacing.",
+  "reception_pt": "A crítica recebeu o jogo de forma mista a negativa, elogiando a apresentação fiel ao desenho, mas apontando minijogos repetitivos e ritmo lento no tabuleiro.",
+  "sources": "Libretro DB · Wikipedia (Tweety and the Magic Gems)",
+  "story_en": "Developed by Kotobuki System and published by Kemco in 2001 as Tweety's Hearty Party in Japan, Tweety and the Magic Gems arrived as a GBA launch title in Japan and Europe. Up to four players navigate themed boards and minigames starring Sylvester, Bugs Bunny, and friends to collect five gems that break a sleeping curse on Tweety.",
+  "story_pt": "Desenvolvido pela Kotobuki System e publicado pela Kemco em 2001 como Tweety's Hearty Party no Japão, Tweety and the Magic Gems foi título de lançamento do GBA no Japão e na Europa. Até quatro jogadores percorrem tabuleiros e minijogos com Frajola, Pernalonga e companhia para reunir cinco joias mágicas e despertar o Piu-Piu de uma maldição.",
+  "trivia_en": "Despite starring Tweety in the title, players cannot actually control Tweety himself on the board because he spends the story asleep under the curse.",
+  "trivia_pt": "Apesar de dar nome ao jogo, o próprio Piu-Piu não é jogável no tabuleiro, pois passa a história inteira adormecido sob o feitiço.",
+  "x_to_y": [
+    {
+      "game": "Mario Party Advance",
+      "reason_en": "Delivers a similar portable board-and-minigame formula on the Game Boy Advance.",
+      "reason_pt": "Entrega uma fórmula parecida de tabuleiro portátil com minijogos no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Looney Tunes: Marvin Strikes Back!",
+      "reason_en": "Brings the classic Warner Bros. cartoon cast back onto the GBA in another lively handheld caper.",
+      "reason_pt": "Traz o elenco clássico da Warner Bros. de volta ao GBA em outra aventura portátil animada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Tweety and the Magic Gems",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

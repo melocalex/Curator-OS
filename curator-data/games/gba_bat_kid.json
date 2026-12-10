@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action / Platform",
+  "hook_en": "An enigmatic translated GBA catalog entry evoking cape-and-cowl action under an unverified title.",
+  "hook_pt": "Um registro misterioso traduzido do catálogo de GBA que remete a ação mascarada sob um título ainda sem confirmação.",
+  "id": "gba_bat_kid",
+  "player_en": "ROM archivists track Bat Kid mainly as a curiosity in Chinese-translated GBA directory dumps whose exact underlying cartridge build remains unconfirmed.",
+  "player_pt": "Arquivistas de ROMs acompanham Bat Kid sobretudo como curiosidade em listas traduzidas de GBA vindas do chinês, sem confirmação exata do cartucho original.",
+  "pub": "Unknown",
+  "reception_en": "No verified press reviews or official critical ratings exist for this unconfirmed translated catalog entry.",
+  "reception_pt": "Não há análises de imprensa ou notas críticas verificadas para este registro traduzido sem confirmação oficial.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Bat Kid appears in translated Game Boy Advance catalogs without verified developer, publisher, or release year details. Literally translated names of this form typically point either to a regionalized Batman handheld release or a Chinese/Japanese-titled action-platformer hack in multi-region archives, leaving its exact origin unconfirmed in standard metadata.",
+  "story_pt": "Bat Kid aparece em catálogos traduzidos de Game Boy Advance sem dados confirmados de estúdio, publicadora ou ano. Nomes traduzidos literalmente desse tipo costumam indicar uma edição regional de algum jogo do Batman ou uma variante modificada em acervos multirregionais, mantendo sua origem exata em aberto nos metadados disponíveis.",
+  "trivia_en": "Literal Chinese character translations often turned costumed heroes into punchy two-word nicknames across early-2000s handheld archive lists.",
+  "trivia_pt": "Traduções literais do chinês frequentemente transformavam heróis mascarados em apelidos curtos de duas palavras nas listas de ROMs dos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Batman: Vengeance (GBA)",
+      "reason_en": "Delivers polished, official Caped Crusader 2D stealth and action on GBA.",
+      "reason_pt": "Entrega ação 2D oficial do Cavaleiro das Trevas com furtividade e gadgets no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Batman: Rise of Sin Tzu (GBA)",
+      "reason_en": "Offers fast-paced GBA beat-'em-up combat in Gotham City.",
+      "reason_pt": "Oferece combate beat 'em up veloz pelas ruas de Gotham no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Bat kid",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

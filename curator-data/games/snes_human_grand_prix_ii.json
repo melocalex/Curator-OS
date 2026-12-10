@@ -1,0 +1,43 @@
+{
+  "dev": "Human Entertainment",
+  "genre": "Racing",
+  "hook_en": "Chase the 1993 Formula One crown with expanded car setups, sharper AI rivals, and split-screen multiplayer duels.",
+  "hook_pt": "Busque o título da temporada de 1993 da Fórmula 1 com mais ajustes mecânicos, rivais competitivos e tela dividida.",
+  "id": "snes_human_grand_prix_ii",
+  "player_en": "Retro F1 enthusiasts praise its inclusion of the 1993 grid—featuring Alain Prost, Ayrton Senna, and Damon Hill—and improved handling over the original.",
+  "player_pt": "Entusiastas da F1 retrô elogiam a presença do grid de 1993 — com Ayrton Senna, Alain Prost e Damon Hill — e a dirigibilidade refinada em relação ao primeiro.",
+  "pub": "Ubisoft (Western F1 Pole Position 2) / Human Entertainment (JP)",
+  "reception_en": "Critics welcomed the smoother frame rate and 1993 driver updates, noting it delivered a solid simulation package for F1 devotees on the SNES.",
+  "reception_pt": "A crítica elogiou a fluidez melhorada e a atualização do grid de 1993, considerando o pacote uma opção sólida de simulação no Super Nintendo.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Arriving in Japan in late 1993 as Human Grand Prix II and reaching Europe via Ubisoft as F1 Pole Position 2, Human Entertainment's sequel refined every layer of its 1992 blueprint. Retaining full FOCA licensing for the 1993 Formula One season, it tightened steering responsiveness, added split-screen two-player races, and expanded mechanical telemetry. It was the final entry in the series to receive an official release outside Japan.",
+  "story_pt": "Lançado no Japão no fim de 1993 como Human Grand Prix II e na Europa pela Ubisoft como F1 Pole Position 2, o segundo capítulo aprimorou toda a base do jogo anterior. Com licença oficial da temporada 1993 da F1, melhorou a resposta da direção, trouxe modo para dois jogadores em tela dividida e ampliou a telemetria. Foi também o último episódio da série a ganhar versão oficial fora do Japão.",
+  "trivia_en": "In the Japanese version, legendary Brazilian champion Ayrton Senna appears under his real name and McLaren seat, making it a nostalgic favorite in Brazil.",
+  "trivia_pt": "O jogo traz o grid autêntico de 1993 com Ayrton Senna correndo pela McLaren, tornando-se um xodó nostálgico entre fãs brasileiros de automobilismo.",
+  "x_to_y": [
+    {
+      "game": "Human Grand Prix",
+      "reason_en": "The 1992 series opener that introduced Human Entertainment's SNES F1 engine.",
+      "reason_pt": "O primeiro capítulo de 1992 que apresentou o motor de F1 da Human Entertainment.",
+      "type": "series"
+    },
+    {
+      "game": "Human Grand Prix III: F1 Triple Battle",
+      "reason_en": "Continues the Japan-exclusive evolution of the franchise for the 1994 season.",
+      "reason_pt": "Continua a evolução exclusiva do Japão para a temporada de 1994.",
+      "type": "series"
+    },
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Competes head-to-head as one of the premier 1993 F1 racers on the Super Nintendo.",
+      "reason_pt": "Rivaliza diretamente como um dos principais jogos de Fórmula 1 de 1993 no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Human Grand Prix II",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

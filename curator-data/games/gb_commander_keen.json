@@ -1,0 +1,42 @@
+{
+  "dev": "David A. Palmer Productions",
+  "genre": "Platform",
+  "hook_en": "Grab your pogo stick and Neural Stunner as id Software's boy genius returns in an original Game Boy Color quest.",
+  "hook_pt": "Pegue seu pula-pula e sua arma paralisante na volta do garoto gênio da id Software em uma aventura inédita no Game Boy Color.",
+  "id": "gb_commander_keen",
+  "player_en": "PC retro fans appreciate seeing Billy Blaze revisit his pogo-jumping roots, even if the GBC level design feels stiffer than Tom Hall's originals.",
+  "player_pt": "Fãs retrô de PC curtem ver Billy Blaze de volta às origens com o pula-pula, mesmo que o desenho das fases no GBC seja mais rígido que os originais.",
+  "pub": "Activision",
+  "reception_en": "Earned mixed-to-respectable reviews in 2001: praised for faithful character flavor and colorful sprites, while criticized for blind jumps and uneven difficulty.",
+  "reception_pt": "Recebeu críticas mistas a razoáveis em 2001: elogiado pela fidelidade ao personagem e sprites coloridos, mas criticado por saltos cegos e dificuldade irregular.",
+  "sources": "Wikipedia (Commander Keen (video game))",
+  "story_en": "Published by Activision in 2001 for the Game Boy Color—a full decade after id Software's iconic MS-DOS episodes—Commander Keen follows eight-year-old genius Billy Blaze as he journeys across three alien worlds to thwart the Shikadi, Bloog, and Droid threats. Developed by David A. Palmer Productions, the handheld revival retains Keen's trademark pogo stick, Neural Stunner raygun, and Standard Galactic Alphabet signage. While lacking the smooth scrolling of John Carmack's PC engines, it stands as Keen's only official console adventure.",
+  "story_pt": "Publicado pela Activision em 2001 para Game Boy Color — uma década após os episódios clássicos de MS-DOS da id Software —, Commander Keen acompanha o garoto gênio Billy Blaze por três mundos alienígenas para impedir novas ameaças galácticas. Desenvolvido pela David A. Palmer Productions, o retorno portátil mantém o clássico pula-pula, a pistola paralisante e placas no alfabeto galáctico. Embora sem a rolagem fluida do PC, é a única aventura oficial de Keen em consoles.",
+  "trivia_en": "This 2001 Game Boy Color cartridge remains the final standalone Commander Keen platformer ever commercially released.",
+  "trivia_pt": "Este cartucho de Game Boy Color de 2001 permanece até hoje como o último jogo de plataforma independente de Commander Keen lançado comercialmente.",
+  "x_to_y": [
+    {
+      "game": "Commander Keen: Goodbye, Galaxy!",
+      "reason_en": "The peak 1991 MS-DOS chapters showcasing id Software's silky platforming and witty alien worlds.",
+      "reason_pt": "Os capítulos de 1991 no MS-DOS que representam o auge da plataforma fluida e mundos alienígenas da série.",
+      "type": "series"
+    },
+    {
+      "game": "Wario Land 3",
+      "reason_en": "Demonstrates top-tier Game Boy Color platforming polish, exploration, and expressive sprite animation.",
+      "reason_pt": "Demonstra o mais alto nível de acabamento, exploração e animação de sprites em plataforma no Game Boy Color.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bionic Commando: Elite Forces",
+      "reason_en": "Another colorful late-GBC side-scroller mixing vertical gadget traversal with classic retro shooting.",
+      "reason_pt": "Outro jogo lateral colorido do fim do GBC que mistura travessia vertical com equipamento especial e tiros retrô.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Commander Keen",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

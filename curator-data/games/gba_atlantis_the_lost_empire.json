@@ -1,0 +1,36 @@
+{
+  "dev": "3d6 Games",
+  "genre": "Platform",
+  "hook_en": "Guide Milo Thatch and his eccentric expedition crew through sunken ruins in this 2001 GBA action-platformer.",
+  "hook_pt": "Guie Milo Thatch e sua excêntrica expedição por ruínas submersas neste jogo de ação e plataforma lançado para GBA em 2001.",
+  "id": "gba_atlantis_the_lost_empire",
+  "player_en": "Fans of early-2000s Disney handheld games appreciate its character-switching puzzles and moody underwater palette, even if stiff jumps keep it firmly mid-tier.",
+  "player_pt": "Fãs dos jogos portáteis da Disney do início dos anos 2000 gostam da troca de personagens para resolver enigmas e da paleta subaquática, embora os saltos duros limitem o brilho.",
+  "pub": "THQ",
+  "reception_en": "Contemporary critics offered lukewarm reviews, applauding the multi-character crew mechanic and film atmosphere while noting unforgiving trial-and-error hazards and clunky controls.",
+  "reception_pt": "A crítica da época deu avaliações mornas, elogiando a mecânica de alternar membros da expedição e a ambientação fiel ao filme, mas apontando armadilhas punitivas e controles rígidos.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by 3d6 Games and published by THQ in 2001 to accompany Disney's animated feature, Atlantis: The Lost Empire turns the search for the sunken city into a side-scrolling platform-adventure. Rather than relying solely on linguist Milo Thatch, players switch between specialists like demolitions expert Vinny, mechanic Audrey, and digger Mole to blast barriers, repair switches, and tunnel through caverns. Its password-based campaign follows key set pieces from the film's submarine voyage to the crystal heart of Atlantis.",
+  "story_pt": "Desenvolvido pela 3d6 Games e publicado pela THQ em 2001 junto à animação da Disney, Atlantis: The Lost Empire transforma a busca pela cidade submersa em uma aventura lateral de plataforma. Em vez de depender apenas do linguista Milo Thatch, o jogador alterna entre especialistas como o explosivo Vinny, a mecânica Audrey e o escavador Mole para abrir passagens e acionar mecanismos rumo ao coração de Atlântida.",
+  "trivia_en": "Each expedition member's unique tool mirrors their role in the movie, turning what could have been a solo mascot platformer into a Lost Vikings-style crew puzzle game.",
+  "trivia_pt": "Cada ferramenta dos integrantes reflete seu papel no filme, transformando o que seria um plataforma solo em um jogo de enigmas em equipe ao estilo The Lost Vikings.",
+  "x_to_y": [
+    {
+      "game": "The Lost Vikings (GBA)",
+      "reason_en": "The gold standard for character-switching puzzle-platforming on the Game Boy Advance.",
+      "reason_pt": "A referência máxima de plataforma com enigmas baseados em troca de personagens no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Disney's Treasure Planet (GBA)",
+      "reason_en": "Another early-2000s sci-fi Disney adventure tie-in translated into handheld action stages.",
+      "reason_pt": "Outra aventura animada de ficção da Disney dos anos 2000 adaptada para o portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Atlantis - The Lost Empire",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

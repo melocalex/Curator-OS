@@ -1,0 +1,43 @@
+{
+  "dev": "Advanced Productions",
+  "genre": "Strategy",
+  "hook_en": "Command futuristic squads across hex-grid battlefields in a deep, cult-favorite 1995 SNES turn-based wargame.",
+  "hook_pt": "Comande esquadrões futuristas em tabuleiros hexagonais neste jogo cult de estratégia por turnos de 1995 para o SNES.",
+  "id": "snes_war_2410",
+  "player_en": "Turn-based strategy buffs view War 2410 as an underappreciated North American SNES gem with crisp hex tactics, unit leveling, and SNES Mouse support.",
+  "player_pt": "Fãs de estratégia por turnos consideram War 2410 uma pérola subestimada do SNES, elogiando as táticas em hexágonos, a evolução de unidades e o suporte ao SNES Mouse.",
+  "pub": "Advanced Productions",
+  "reception_en": "Limited retail distribution kept War 2410 under the radar at launch, though strategy-minded reviewers respected its uncompromising tactical depth.",
+  "reception_pt": "A distribuição discreta manteve War 2410 fora dos holofotes no lançamento, mas analistas fãs de estratégia respeitaram sua profundidade tática sem concessões.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (War 2410)",
+  "story_en": "Developed and self-published by American studio Advanced Productions in 1995, War 2410 brings PC-style hex-based sci-fi wargaming to the Super NES. Set in a fractured 25th century, players deploy infantry, tanks, artillery, and futuristic combat rigs across tactical maps, managing terrain bonuses, line of sight, and supply lines. Veterans carry between missions, turning careful unit preservation into the key to winning a sprawling 15-mission campaign.",
+  "story_pt": "Desenvolvido e publicado pelo estúdio norte-americano Advanced Productions em 1995, War 2410 leva os jogos táticos hexagonais de ficção científica do PC para o Super NES. Em um século XXV marcado por conflitos, o jogador posiciona infantaria, tanques, artilharia e blindados futuristas em mapas táticos, calculando bônus de terreno, linha de visão e suprimentos. Tropas sobreviventes evoluem entre as missões, premiando o planejamento cuidadoso em uma campanha de 15 cenários.",
+  "trivia_en": "War 2410 was one of the few turn-based military strategy games developed in the United States specifically for the SNES rather than ported from Japan.",
+  "trivia_pt": "War 2410 foi um dos raros jogos de estratégia militar por turnos desenvolvidos nos Estados Unidos diretamente para o Super NES, em vez de ser importado do Japão.",
+  "x_to_y": [
+    {
+      "game": "War 3010: The Revolution",
+      "reason_en": "The direct space-faring sequel expanding the formula into starfleet battles.",
+      "reason_pt": "A sequência direta no espaço profundo, levando a fórmula tática para batalhas de naves.",
+      "type": "series"
+    },
+    {
+      "game": "Metal Marines",
+      "reason_en": "Another niche SNES futuristic strategy game balancing base defenses and mech attacks.",
+      "reason_pt": "Outro título de estratégia futurista do SNES combinando defesa de base e ataques com mechas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Conflict",
+      "reason_en": "Hex-grid SNES tactical wargame offering modern tank and artillery skirmishes.",
+      "reason_pt": "Jogo tático em hexágonos no SNES focado em blindados e artilharia moderna.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "War 2410",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

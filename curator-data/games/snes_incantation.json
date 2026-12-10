@@ -1,0 +1,37 @@
+{
+  "dev": "Titus France",
+  "genre": "Platform / Action",
+  "hook_en": "Grab your wizard's staff, sling glowing spells, and hop through colorful fairy-tale hazards in Titus's late-era SNES platformer.",
+  "hook_pt": "Empunhe seu cajado mágico, lance feitiços brilhantes e salte por cenários de contos de fadas neste plataforma tardio da Titus no SNES.",
+  "id": "snes_incantation",
+  "player_en": "Retro enthusiasts note its bright European pixel art and straightforward spell-casting action, though stiff jumps and tight timers give it a harsh old-school edge.",
+  "player_pt": "Entusiastas retrô destacam a arte em pixel colorida de escola europeia e os feitiços diretos, mas apontam saltos rígidos e cronômetros apertados bem exigentes.",
+  "pub": "Titus",
+  "reception_en": "Arriving late in 1996, Incantation drew modest attention and mixed reviews, praised for colorful graphics while criticized for generic design and steep difficulty.",
+  "reception_pt": "Chegando tarde em 1996, Incantation recebeu pouca atenção e notas medianas, elogiado pelas cores vibrantes, mas criticado pelo desenho genérico e dificuldade alta.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Wikipedia (Incantation (video game))",
+  "story_en": "Developed and published by French studio Titus in 1996, Incantation is one of the final third-party 2D platformers released for the Super Nintendo. Players control a young apprentice wizard armed with a magic wand, collecting potion ingredients and blasting mythical beasts across forests, caves, and castles. While overshadowed by 32-bit launches and Nintendo's own late-era heavyweights, it preserves Titus's distinctly European 16-bit style.",
+  "story_pt": "Desenvolvido e publicado pelo estúdio francês Titus em 1996, Incantation foi um dos últimos jogos de plataforma 2D terceirizados do Super Nintendo. No papel de um jovem aprendiz de mago, o jogador coleta ingredientes de poções e derrota criaturas míticas por florestas, cavernas e castelos. Mesmo ofuscado pela chegada dos 32-bit, preserva o estilo europeu característico da Titus no console.",
+  "trivia_en": "Incantation was released near the end of the SNES's commercial life, making complete North American copies surprisingly tricky for collectors to track down today.",
+  "trivia_pt": "Por ter sido lançado já no fim da vida comercial do SNES, exemplares completos norte-americanos de Incantation são hoje bem difíceis de encontrar.",
+  "x_to_y": [
+    {
+      "game": "Prehistorik Man",
+      "reason_en": "Built by Titus France with the exact same vibrant European pixel art and lively platformer feel.",
+      "reason_pt": "Produzido pela própria Titus France com a mesma arte vibrante e estilo europeu de plataforma.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mickey Mania",
+      "reason_en": "Shares colorful mid-90s European-crafted 16-bit platforming polish and brisk action.",
+      "reason_pt": "Compartilha o capricho visual europeu dos jogos de plataforma 16-bit de meados dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Incantation",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

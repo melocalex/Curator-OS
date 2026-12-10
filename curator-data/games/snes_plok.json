@@ -1,0 +1,42 @@
+{
+  "dev": "Software Creations",
+  "genre": "Platformer",
+  "hook_en": "Detach your own arms and legs to clobber mutant fleas in this weird, wonderful British SNES platformer with god-tier music.",
+  "hook_pt": "Arremesse os próprios braços e pernas para derrotar pulgas mutantes neste criativo jogo britânico do SNES com trilha sonora lendária.",
+  "id": "snes_plok",
+  "player_en": "Cult fans adore its inventive limb-tossing combat, surreal British humor, and Tim Follin's jaw-dropping SNES synth soundtrack, though the lack of passwords makes it tough.",
+  "player_pt": "Fãs cult adoram o combate criativo de arremessar membros, o humor britânico surreal e a trilha absurda de Tim Follin, embora a falta de senhas torne o jogo bem difícil.",
+  "pub": "Nintendo",
+  "reception_en": "Praised by 1993 critics for imaginative level design, quirky personality, and extraordinary audio, with difficulty spikes as the main caveat.",
+  "reception_pt": "Elogiado pela crítica em 1993 pelo design inventivo, personalidade excêntrica e áudio extraordinário, tendo os picos de dificuldade como principal ressalva.",
+  "sources": "Libretro DB · Wikipedia (Plok!)",
+  "story_en": "Crafted by UK studio Software Creations and published by Nintendo in 1993, Plok! stars the fiery red-hooded king of Akrillic Island on a quest to reclaim his stolen flag and banish the Flea Queen's swarm. Beyond flinging his own limbs—and temporarily hopping around without them—Plok transforms into cowboys, boxing champions, and motorcycle riders.",
+  "story_pt": "Criado pelo estúdio britânico Software Creations e publicado pela Nintendo em 1993, Plok! acompanha o rei da ilha Akrillic em busca de sua bandeira roubada e contra o enxame da Rainha Pulga. Além de disparar os próprios membros — ficando temporariamente sem braços ou pernas —, Plok veste trajes de caubói, boxeador e motoqueiro.",
+  "trivia_en": "Legend has it Shigeru Miyamoto was so impressed by Plok! during development that he urged Nintendo to publish it—though he asked Software Creations to tone down its grueling early difficulty.",
+  "trivia_pt": "Conta-se que Shigeru Miyamoto ficou tão impressionado com Plok! durante a produção que ajudou a viabilizar a publicação pela Nintendo, pedindo apenas que suavizassem a dificuldade inicial extrema.",
+  "x_to_y": [
+    {
+      "game": "Super Mario World 2: Yoshi's Island",
+      "reason_en": "Shares vibrant, hand-crafted charm and playful transformations across inventive stages.",
+      "reason_pt": "Compartilha o charme artesanal vibrante e transformações criativas pelas fases.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "Another offbeat 16-bit mascot platformer bursting with surreal comedy and genre-bending stages.",
+      "reason_pt": "Outro jogo de plataforma excêntrico dos 16-bit repleto de humor surreal e fases inusitadas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Donkey Kong Country 2: Diddy's Kong Quest",
+      "reason_en": "If boundary-pushing SNES soundtracks and brisk platforming challenges are what hook you.",
+      "reason_pt": "Se trilhas sonoras que levam o SNES ao limite e plataformas desafiadoras são o que mais te prende.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Plok",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Mass Media",
+  "genre": "Action",
+  "hook_en": "Chomp ghosts across four eras of Pac-Man history, including the arcade-rare Pac-Man Arrangement!",
+  "hook_pt": "Devore fantasmas por quatro eras de Pac-Man, incluindo a joia rara dos fliperamas Pac-Man Arrangement!",
+  "id": "gba_pac_man_collection",
+  "player_en": "Retro fans treat it as a GBA must-own largely because it includes Pac-Man Arrangement, a slick 1996 arcade gem rarely ported back then.",
+  "player_pt": "Fãs retrô consideram o cartucho indispensável no GBA sobretudo pela inclusão de Pac-Man Arrangement, uma pérola de 1996 rara nos consoles da época.",
+  "pub": "Infogrames",
+  "reception_en": "Praised at launch as great arcade value in a single cartridge, with Pac-Man Arrangement singled out as the standout highlight.",
+  "reception_pt": "Elogiado no lançamento pelo ótimo custo-benefício arcade em um único cartucho, com Pac-Man Arrangement apontado como o grande destaque.",
+  "sources": "Libretro DB · Wikipedia (Pac-Man Collection)",
+  "story_en": "Developed by Mass Media and released for the GBA in 2001 by Namco (with Infogrames handling European distribution), Pac-Man Collection bundles four distinct maze classics. Alongside 1980's Pac-Man, Pac-Mania, and puzzle spin-off Pac-Attack, it brought 1996's vibrant Pac-Man Arrangement home for the very first time.",
+  "story_pt": "Desenvolvido pela Mass Media e lançado no GBA em 2001 pela Namco (com distribuição da Infogrames na Europa), Pac-Man Collection reúne quatro clássicos distintos. Além de Pac-Man (1980), Pac-Mania e Pac-Attack, o pacote trouxe pela primeira vez aos lares o vibrante Pac-Man Arrangement de 1996.",
+  "trivia_en": "Prior to this 2001 GBA cartridge, Pac-Man Arrangement had only been playable in arcades on Namco Classic Collection Vol. 2.",
+  "trivia_pt": "Antes deste cartucho de GBA em 2001, Pac-Man Arrangement só podia ser jogado nos fliperamas dentro de Namco Classic Collection Vol. 2.",
+  "x_to_y": [
+    {
+      "game": "Namco Museum",
+      "reason_en": "Built by the same team at Mass Media, packing five other Namco coin-op legends.",
+      "reason_pt": "Criado pela mesma equipe da Mass Media, reunindo outras cinco lendas da Namco.",
+      "type": "series"
+    },
+    {
+      "game": "Ms. Pac-Man: Maze Madness",
+      "reason_en": "Expands classic dot-chomping into puzzle-filled 3D-style adventure stages on GBA.",
+      "reason_pt": "Expande o clássico papa-pastilhas para fases de aventura cheias de enigmas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Pac-Man Collection",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

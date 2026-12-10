@@ -1,0 +1,42 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Simulation",
+  "hook_en": "Soar through Mode 7 skies, nail skydiving targets, and earn your wings in Nintendo's groundbreaking SNES flight showcase.",
+  "hook_pt": "Voe pelos céus em Mode 7, acerte alvos de paraquedismo e conquiste seu brevê nesta vitrine tecnológica da Nintendo no SNES.",
+  "id": "snes_pilotwings",
+  "player_en": "Players still marvel at the breezy soundtrack, tense wind-guided landings, and the sheer joy of nailing a perfect bullseye.",
+  "player_pt": "Jogadores ainda se encantam com a trilha relaxante, a tensão dos pousos contra o vento e a satisfação de cravar o alvo em cheio.",
+  "pub": "Nintendo",
+  "reception_en": "Acclaimed as an essential SNES showcase title, dazzling critics with Mode 7 3D ground scaling even as later missions tested players' patience.",
+  "reception_pt": "Aclamado como vitrine obrigatória do SNES, impressionando os críticos com a rotação e escala 3D do Mode 7, apesar da dificuldade crescente nas últimas missões.",
+  "sources": "Libretro DB · Wikipedia (Pilotwings (video game)) · Wikipedia PT",
+  "story_en": "Developed by Nintendo EAD and released in Japan in late 1990 before serving as a 1991 North American SNES launch title, Pilotwings was built to flaunt the console's Mode 7 hardware. Trainees master light planes, skydiving, rocketbelts, and hang gliders across escalating license tests before embarking on a secret helicopter rescue operation.",
+  "story_pt": "Desenvolvido pela Nintendo EAD e lançado no Japão no fim de 1990 antes de estrear com o SNES na América do Norte em 1991, Pilotwings foi projetado para exibir o poder do Mode 7. Os alunos dominam avião leve, paraquedismo, mochila a jato e asa-delta em testes de licença até desbloquearem uma missão secreta de resgate de helicóptero.",
+  "trivia_en": "Early prototypes starred Mario flying a biplane before Nintendo shifted the focus to realistic instructors and flight-school cadets.",
+  "trivia_pt": "Protótipos iniciais colocavam Mario pilotando um biplano, antes de a Nintendo optar por instrutores e cadetes de uma escola de aviação.",
+  "x_to_y": [
+    {
+      "game": "Pilotwings 64",
+      "reason_en": "Takes the series into full polygonal 3D with unforgettable hang-gliding and gyrocopter freedom.",
+      "reason_pt": "Leva a série para o 3D poligonal completo com liberdade marcante de asa-delta e girocóptero.",
+      "type": "series"
+    },
+    {
+      "game": "F-Zero",
+      "reason_en": "Its fellow SNES launch partner, showcasing Mode 7 speed on futuristic racetracks instead of the skies.",
+      "reason_pt": "O outro título de estreia do SNES, levando a tecnologia Mode 7 das alturas para pistas futuristas velozes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Star Fox",
+      "reason_en": "Another landmark Nintendo aerial showcase that pushed SNES 3D hardware to new heights.",
+      "reason_pt": "Outro marco aéreo da Nintendo que levou o hardware 3D do SNES ainda mais longe.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Pilotwings",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

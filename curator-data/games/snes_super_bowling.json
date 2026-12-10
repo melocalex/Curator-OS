@@ -1,0 +1,36 @@
+{
+  "dev": "KID / Athena",
+  "genre": "Sports",
+  "hook_en": "Line up your approach, dial in hook and spin, and chase a 300-point turkey in this crisp 16-bit bowling alley simulation.",
+  "hook_pt": "Alinhe o arremesso, ajuste o efeito da bola e persiga o jogo perfeito de 300 pontos neste simulador direto de boliche em 16 bits.",
+  "id": "snes_super_bowling",
+  "player_en": "Retro couch players praise its straightforward pick-up-and-play meter and relaxing alley atmosphere, making it a hidden gem for quick multiplayer rounds.",
+  "player_pt": "Jogadores retrô elogiam o medidor simples de entender e o clima relaxante da pista, considerando-o uma joia discreta para rodadas rápidas entre amigos.",
+  "pub": "American Technos",
+  "reception_en": "Appreciated for solid lane physics and accessible four-player support, though its niche sport kept it modest among mainstream SNES releases.",
+  "reception_pt": "Bem avaliado pela física convincente da pista e pelo suporte a quatro jogadores, ainda que o esporte de nicho tenha limitado sua repercussão comercial.",
+  "sources": "Libretro DB · Wikipedia (Super Bowling)",
+  "story_en": "Developed by KID and originally published in Japan by Athena in 1992 before American Technos brought it to North America, Super Bowling delivers pure 16-bit ten-pin action. Players customize ball weight, lane oil conditions, and spin curves in standard, tournament, or quirky minigame-style formats for up to four bowlers.",
+  "story_pt": "Desenvolvido pela KID e publicado originalmente no Japão pela Athena em 1992 antes de chegar à América do Norte pela American Technos, Super Bowling entrega partidas clássicas de boliche em 16 bits. É possível ajustar peso da bola, condições da pista e efeito de curva em torneios ou partidas para até quatro pessoas.",
+  "trivia_en": "Years later, in 1999, UFO Interactive picked up the rights and released a full 3D remake of Super Bowling for the Nintendo 64, which became a rare collector's item.",
+  "trivia_pt": "Anos depois, em 1999, a UFO Interactive licenciou o título para lançar um remake em 3D para o Nintendo 64, que acabou se tornando uma raridade entre colecionadores.",
+  "x_to_y": [
+    {
+      "game": "Championship Bowling",
+      "reason_en": "A classic 8-bit predecessor on NES for fans of straightforward arcade-style bowling meters.",
+      "reason_pt": "Um clássico antecessor de 8 bits no NES para quem gosta de boliche arcade direto ao ponto.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hal's Hole in One Golf",
+      "reason_en": "Shares that relaxed early-90s SNES precision-meter sports vibe for solo or couch play.",
+      "reason_pt": "Compartilha a mesma pegada relaxante de esportes de precisão com medidor do início dos anos 90 no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Bowling",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "An unstandardized GBA catalog listing bearing a mysterious literal title with no verified commercial documentation.",
+  "hook_pt": "Um registro não padronizado do catálogo de GBA com título misterioso traduzido literalmente e sem documentação comercial confirmada.",
+  "id": "gba_ancient_phantom",
+  "player_en": "Retro catalogers encounter poetic translated phrases like \"Ancient phantom\" when East Asian RPGs or action titles lack official English names.",
+  "player_pt": "Catalogadores encontram expressões poéticas como \"Ancient phantom\" quando RPGs ou jogos de ação asiáticos são listados sem título oficial em inglês.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reviews or historical ratings are associated with this unverified catalog label.",
+  "reception_pt": "Não há análises críticas verificadas ou histórico de avaliação associado a este rótulo não padronizado.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "Listed simply as \"Ancient phantom\" without developer, publisher, or release year information, this entry represents an unverified Game Boy Advance catalog record. Phrasing of this sort frequently comes from literal translations of Japanese or Chinese fantasy subtitles that never received an official Western release name. Without a matched ROM serial or checksum, its exact gameplay and origins remain undocumented.",
+  "story_pt": "Listado apenas como \"Ancient phantom\", sem dados de desenvolvedora, publicadora ou ano, este registro representa uma entrada não verificada no catálogo do Game Boy Advance. Títulos desse gênero costumam resultar da tradução literal de subtítulos asiáticos de fantasia que não ganharam nome oficial no Ocidente. Sem identificação de série ou checksum confirmado, sua jogabilidade e origem exatas seguem sem documentação.",
+  "trivia_en": "Untranslated Japanese GBA fantasy releases often circulated internationally in ROM lists under poetic two-word approximations before fan databases standardized their titles.",
+  "trivia_pt": "Jogos japoneses de fantasia para GBA frequentemente circulavam em listas internacionais com traduções aproximadas de duas palavras antes da padronização dos acervos.",
+  "x_to_y": [
+    {
+      "game": "Shining Soul (GBA)",
+      "reason_en": "Atmospheric fantasy action-RPG on GBA if you are drawn to ancient-dungeon lore.",
+      "reason_pt": "RPG de ação e fantasia atmosférica no GBA para quem aprecia masmorras antigas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Castlevania: Aria of Sorrow (GBA)",
+      "reason_en": "Premier GBA gothic-phantom action-adventure with deep soul-collecting combat.",
+      "reason_pt": "Referência de ação e exploração gótica no GBA com sistema profundo de almas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ancient phantom",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

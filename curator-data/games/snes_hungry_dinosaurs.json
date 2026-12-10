@@ -1,0 +1,37 @@
+{
+  "dev": "Magical Company (Mahou)",
+  "genre": "Puzzle / Strategy",
+  "hook_en": "Hatch eggs, gather fruit, and outmaneuver hungry dino-rivals in this colorful, little-known Japanese and European strategy gem.",
+  "hook_pt": "Choque ovos, colete frutas e supere dinossauros rivais nesta colorida e pouco conhecida joia de estratégia lançada no Japão e na Europa.",
+  "id": "snes_hungry_dinosaurs",
+  "player_en": "Import and PAL collectors enjoy its cute dinosaur sprites, chaotic four-player multiplayer potential, and accessible territory-control puzzle rules.",
+  "player_pt": "Colecionadores de títulos japoneses e europeus adoram os dinossauros simpáticos, o potencial caótico para quatro jogadores e a estratégia acessível de controle de área.",
+  "pub": "Sunsoft (EU) / Magical Company (JP)",
+  "reception_en": "Never released in North America, Hungry Dinosaurs received modest but positive reviews in Europe for its cute presentation and upbeat multiplayer appeal.",
+  "reception_pt": "Nunca lançado na América do Norte, Hungry Dinosaurs recebeu avaliações modestas, porém positivas na Europa, pelo visual fofo e pela diversão em grupo.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Hungry Dinosaurs)",
+  "story_en": "Developed by Magical Company (Mahou) and originally released in Japan in October 1994 as Battle Commander—Wait, known in Japan as Harapeko Bakka, before Sunsoft brought it to Europe in January 1995 as Hungry Dinosaurs—this SNES title blends grid-based puzzle action with light strategy. Players guide adorable dinosaurs around compact arenas, racing to eat food, hatch eggs, and claim ground before rivals do. Because it skipped North America entirely, it remains a hidden curiosity for SNES multiplayer fans.",
+  "story_pt": "Desenvolvido pela Magical Company (Mahou) e lançado no Japão em outubro de 1994 antes de chegar à Europa pela Sunsoft em janeiro de 1995, Hungry Dinosaurs mistura ação em grade com estratégia leve. Os jogadores comandam dinossauros carismáticos em arenas compactas, disputando frutas, chocando ovos e conquistando espaço antes dos adversários. Por nunca ter saído na América do Norte, tornou-se uma raridade curiosa para fãs de multiplayer no SNES.",
+  "trivia_en": "The game supports up to four players simultaneously via the Super Multitap adapter, turning a quiet puzzle grid into frantic party chaos.",
+  "trivia_pt": "O jogo oferece suporte para até quatro jogadores simultâneos via Super Multitap, transformando o tabuleiro em uma bagunça animada de sofá.",
+  "x_to_y": [
+    {
+      "game": "Super Bomberman",
+      "reason_en": "Offers similarly snappy top-down SNES arena chaos built around four-player Multitap battles.",
+      "reason_pt": "Oferece ritmo parecido de arenas vistas de cima e diversão frenética para quatro jogadores no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pac-Attack",
+      "reason_en": "Brings colorful, arcade-style character puzzle battles to the Super Nintendo.",
+      "reason_pt": "Traz batalhas de quebra-cabeça coloridas e com pegada arcade ao Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Hungry Dinosaurs",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

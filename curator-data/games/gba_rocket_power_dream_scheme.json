@@ -1,0 +1,36 @@
+{
+  "dev": "Helixe",
+  "genre": "Platform",
+  "hook_en": "Grab your skateboard, inline skates, and surfboard to rescue Rocket Power's gear in this breezy GBA platformer!",
+  "hook_pt": "Pegue o skate, os patins e a prancha para recuperar os equipamentos de Rocket Power neste plataforma leve do GBA!",
+  "id": "gba_rocket_power_dream_scheme",
+  "player_en": "Nostalgic Nickelodeon fans enjoy its upbeat coastal pixel art and character switching, while platformer veterans note its forgiving difficulty for younger gamers.",
+  "player_pt": "Fãs nostálgicos da Nickelodeon curtem a pixel art praiana e a troca de personagens, enquanto veteranos notam uma dificuldade acessível para o público jovem.",
+  "pub": "THQ",
+  "reception_en": "Early GBA reviewers regarded it as a bright, competent licensed platformer that captured the extreme-sports vibe of the TV series without breaking new ground.",
+  "reception_pt": "Críticos iniciais do GBA o viram como um plataforma licenciado colorido e competente, fiel ao clima radical da série sem reinventar o gênero.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Helixe and published by THQ in late 2001, Rocket Power: Dream Scheme adapts Klasky Csupo's extreme-sports Nickelodeon cartoon for the Game Boy Advance. Players take control of Otto, Reggie, Twister, and Sam across Ocean Shores to thwart a villainous plot stealing everyone's sports gear, mixing side-scrolling jumps with skate and surf abilities.",
+  "story_pt": "Desenvolvido pela Helixe e publicado pela THQ no fim de 2001, Rocket Power: Dream Scheme adapta o desenho de esportes radicais da Nickelodeon para o Game Boy Advance. Os jogadores controlam Otto, Reggie, Twister e Sam por Ocean Shores para frustrar um plano que roubou os equipamentos da turma, misturando plataforma lateral com manobras de skate e surfe.",
+  "trivia_en": "Helixe went on to become one of THQ's go-to handheld studios on GBA, crafting numerous Nickelodeon and Disney platformers throughout the early 2000s.",
+  "trivia_pt": "A Helixe se tornou um dos principais estúdios portáteis da THQ no GBA, produzindo diversos jogos licenciados da Nickelodeon e Disney nos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Rocket Power: Zero Gravity Zone",
+      "reason_en": "Follows the same Ocean Shores crew in another GBA extreme-sports adventure.",
+      "reason_pt": "Acompanha a mesma turma de Ocean Shores em outra aventura radical no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Disney's Kim Possible: Revenge of Monkey Fist",
+      "reason_en": "A similarly snappy early-2000s licensed GBA platformer from THQ's stable.",
+      "reason_pt": "Outro jogo de plataforma licenciado ágil da mesma época no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Rocket Power - Dream Scheme",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

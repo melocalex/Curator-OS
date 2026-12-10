@@ -1,0 +1,36 @@
+{
+  "dev": "Gray Matter",
+  "genre": "Action",
+  "hook_en": "Blast through alien planets as a tiny, shape-shifting robot with a serious attitude and an arsenal of gadgets.",
+  "hook_pt": "Atravesse planetas alienígenas no comando de um robô nanico cheio de atitude, metamorfoses e engenhocas explosivas.",
+  "id": "snes_space_funky_b_o_b",
+  "player_en": "Imports enthusiasts enjoy spotting the differences in Space Funky B.O.B., praising its upbeat 16-bit synth soundtrack, vibrant sprites, and quirky comic-book cutscenes.",
+  "player_pt": "Entusiastas de importados gostam de comparar Space Funky B.O.B. à versão ocidental, elogiando a trilha sonora sintetizada animada, os sprites vibrantes e as cenas em estilo HQ.",
+  "pub": "Electronic Arts Victor",
+  "reception_en": "In Japan and abroad as B.O.B., the game earned solid mid-tier praise for its colorful visuals, gadget variety, and tongue-in-cheek humor, even if its run-and-gun difficulty could spike sharply.",
+  "reception_pt": "No Japão e no Ocidente (como B.O.B.), o jogo conquistou boas críticas pelo visual colorido, variedade de engenhocas e humor irreverente, ainda que a dificuldade dos tiroteios subisse rápido.",
+  "sources": "Libretro DB",
+  "story_en": "Space Funky B.O.B. is the 1993 Japanese Super Famicom localization of B.O.B., developed by Gray Matter and published by Electronic Arts Victor. You play as a teenage android whose father's hover-car breaks down on a hostile asteroid, forcing him to run, shoot, and morph through dozens of action-packed stages to find a ride home. Beyond standard blasters, the robot deploys springboards, trampolines, and helicopters to traverse hazards.",
+  "story_pt": "Space Funky B.O.B. é a edição japonesa de 1993 para Super Famicom de B.O.B., desenvolvido pela Gray Matter e publicado pela Electronic Arts Victor. Você controla um androide adolescente cujo carro voador quebra em um asteroide hostil, obrigando-o a correr, atirar e se transformar por dezenas de fases até conseguir carona para casa. Além das armas, o robô usa molas, trampolins e hélices para superar obstáculos.",
+  "trivia_en": "While Western releases featured a gritty comic-book cover art style, Electronic Arts Victor gave Space Funky B.O.B. a bright, cartoonish Japanese package and slightly tweaked presentation.",
+  "trivia_pt": "Enquanto as edições ocidentais apostavam em uma arte de capa mais séria de quadrinhos, a Electronic Arts Victor deu a Space Funky B.O.B. uma embalagem japonesa cartunesca e apresentação ajustada.",
+  "x_to_y": [
+    {
+      "game": "B.O.B.",
+      "reason_en": "The North American and European release of the exact same galactic run-and-gun adventure.",
+      "reason_pt": "A edição norte-americana e europeia exatamente da mesma aventura galáctica de corrida e tiro.",
+      "type": "series"
+    },
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "Shares the quirky 1990s cartoon attitude, inventive gadgets, and offbeat sci-fi platforming.",
+      "reason_pt": "Compartilha a atitude cartunesca dos anos 90, engenhocas criativas e plataforma sci-fi irreverente.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Space Funky B.O.B.",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

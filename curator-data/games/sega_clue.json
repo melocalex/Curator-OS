@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Strategy",
+  "hook_en": "Step into Boddy Mansion in this faithful 16-bit adaptation of the classic murder-mystery board game.",
+  "hook_pt": "Entre na Mansão Boddy nesta adaptação fiel em 16 bits do clássico jogo de tabuleiro de mistério.",
+  "id": "sega_clue",
+  "player_en": "Fans appreciate its clean interface, quick pass-and-play multiplayer, and nostalgic 1990s board-game atmosphere.",
+  "player_pt": "Os fãs apreciam a interface limpa, o modo multiplayer local prático e o clima nostálgico dos jogos de tabuleiro dos anos 90.",
+  "pub": "Parker Brothers",
+  "reception_en": "Received modest reviews as a straightforward digital board game conversion that traded flashy action for cozy couch deduction.",
+  "reception_pt": "Recebeu críticas modestas por ser uma conversão direta do tabuleiro, trocando ação chamativa por dedução tranquila no sofá.",
+  "sources": "Libretro DB · Historical 16-bit console records",
+  "story_en": "Released for the Sega Genesis in 1992, Clue brought Parker Brothers' beloved whodunit board game to 16-bit consoles via developer Sculptured Software. Up to six human or AI detectives roam the mansion rooms, gather clues, and narrow down the suspect, weapon, and crime scene using an in-game notepad.",
+  "story_pt": "Lançado para o Mega Drive em 1992, Clue levou o adorado jogo de detetive da Parker Brothers aos consoles de 16 bits pelas mãos da Sculptured Software. Até seis jogadores ou detetives controlados pela CPU percorrem os cômodos da mansão, coletam pistas e eliminam suspeitos, armas e locais em um bloco de notas digital.",
+  "trivia_en": "Despite the North American Sega Genesis box art highlighting classic board-game intrigue, the game also shipped on SNES the same year with near-identical logic.",
+  "trivia_pt": "Embora a capa americana do Mega Drive destacasse o clima clássico de mistério, o título também chegou ao SNES no mesmo ano com estrutura praticamente idêntica.",
+  "x_to_y": [
+    {
+      "game": "Monopoly (Sega Genesis)",
+      "reason_en": "Another Sculptured Software and Parker Brothers 16-bit board game conversion made for group play.",
+      "reason_pt": "Outra conversão em 16 bits da Sculptured Software e Parker Brothers feita para jogar em grupo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Risk (Sega Genesis)",
+      "reason_en": "Delivers classic tabletop strategy translated onto the Sega Genesis for living-room multiplayer.",
+      "reason_pt": "Traz estratégia clássica de tabuleiro adaptada ao Mega Drive para partidas na sala de estar.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Clue",
+  "platform": "sega",
+  "players": "6",
+  "llm_model": "gemini-3-flash"
+}

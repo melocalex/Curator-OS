@@ -1,0 +1,36 @@
+{
+  "dev": "Millennium Interactive",
+  "genre": "Platformer",
+  "hook_en": "Shift between bouncy ball, cannonball, water droplet, and steam cloud to guide a transformed boy through tricky 16-bit puzzle rooms.",
+  "hook_pt": "Alterne entre bola quicante, bala de canhão, gota d'água e nuvem de vapor para guiar um garoto metamorfo por enigmas de 16 bits.",
+  "id": "snes_super_morph",
+  "player_en": "Puzzle-platformer fans enjoy the clever state-switching physics, even if narrow timing windows and hazardous traps demand steady patience.",
+  "player_pt": "Fãs de quebra-cabeças curtem as trocas físicas criativas de estado, apesar das armadilhas exigirem paciência e precisão.",
+  "pub": "Sony Electronic Publishing",
+  "reception_en": "Seen as an inventive European puzzle-platformer with neat physics ideas, though its deliberate pacing and stiff difficulty kept it a cult curiosity.",
+  "reception_pt": "Visto como um quebra-cabeça europeu inventivo na física de estados da matéria, embora o ritmo cadenciado e a dificuldade rígida o tenham mantido como título cult.",
+  "sources": "Libretro DB · Wikipedia (Morph (video game))",
+  "story_en": "Originally released on Amiga and brought to the SNES in 1993, Super Morph casts players as a boy cursed by a mad professor into shifting states of matter. Switching between a heavy cannonball, bouncy rubber ball, water droplet, and rising gas lets you crush switches, slip through grates, or float past hazards before the clock runs out. Each room plays like a compact physics riddle.",
+  "story_pt": "Lançado originalmente para Amiga e adaptado ao SNES em 1993, Super Morph coloca o jogador na pele de um menino transformado por um professor excêntrico em estados físicos mutáveis. Alternar entre bala de canhão pesada, bola de borracha, gota d'água e gás permite acionar alavancas, passar por grades e flutuar por obstáculos antes do fim do tempo. Cada fase funciona como um enigma compacto de física.",
+  "trivia_en": "Outside the SNES, the game appeared simply as Morph on the Commodore Amiga and Amiga CD32.",
+  "trivia_pt": "Fora do SNES, o jogo foi lançado apenas como Morph nos computadores Amiga e no Amiga CD32.",
+  "x_to_y": [
+    {
+      "game": "Super Putty",
+      "reason_en": "Another quirky British-developed SNES shapeshifting platformer from the same era.",
+      "reason_pt": "Outro jogo de plataforma britânico excêntrico de metamorfose lançado no mesmo ano para o SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Swapping abilities on the fly to solve puzzle-filled platform rooms scratches a similar itch.",
+      "reason_pt": "Alternar habilidades no momento certo para vencer salas cheias de armadilhas traz um desafio parecido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Morph",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

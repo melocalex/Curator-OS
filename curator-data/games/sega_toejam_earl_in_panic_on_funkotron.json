@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Platform",
+  "hook_en": "Round up rowdy Earthling tourists invading Funkotron with magic jars, funk radar, and funky rhythm jam sessions.",
+  "hook_pt": "Capture turistas terráqueos folgados invadindo Funkotron usando potes mágicos, radar e duelos de ritmo bem funkeados.",
+  "id": "sega_toejam_earl_in_panic_on_funkotron",
+  "player_en": "Fans miss the original's randomized co-op, yet adore the gorgeous hand-drawn look, funky basslines, and hidden secret levels.",
+  "player_pt": "Fãs sentem falta dos mapas aleatórios do primeiro jogo, mas adoram o visual cartunesco lindo, os baixos funkeados e as fases secretas.",
+  "pub": "Sega",
+  "reception_en": "Praised for lush visuals, bouncy music, and imaginative platforming, though some missed the first game's roguelike structure.",
+  "reception_pt": "Elogiado pelos visuais ricos, trilha vibrante e criatividade na plataforma, embora parte do público preferisse a estrutura roguelike do original.",
+  "sources": "Libretro DB · Wikipedia (ToeJam & Earl in Panic on Funkotron)",
+  "story_en": "Developed by Johnson Voorsanger Productions and published by Sega, ToeJam & Earl in Panic on Funkotron shifted the 1991 cult hit into a colorful 2D side-scrolling platformer. Back home on planet Funkotron, ToeJam and Earl discover obnoxious Earthlings—from screaming toddlers to paparazzi—overrunning paradise. Armed with Funk-Fu shakes and capture jars, the duo traps every stowaway to ship them back to Earth.",
+  "story_pt": "Desenvolvido pela Johnson Voorsanger Productions e publicado pela Sega, ToeJam & Earl in Panic on Funkotron transformou o clássico cult de 1991 em um colorido jogo de plataforma 2D. De volta ao planeta Funkotron, a dupla descobre terráqueos insuportáveis — de paparazzi a crianças birrentas — invadindo o paraíso. Usando sacudidas Funk-Fu e potes de captura, eles prendem os invasores para despachá-los de volta à Terra.",
+  "trivia_en": "Between stages, players can enter interactive \"Funky Jam\" button-timing rhythm games and hide behind bushes by pressing down to dodge pests.",
+  "trivia_pt": "Entre as fases, você pode participar dos minijogos musicais \"Funky Jam\" e até se esconder em arbustos apertando para baixo para escapar dos chatos.",
+  "x_to_y": [
+    {
+      "game": "ToeJam & Earl",
+      "reason_en": "Play the 1991 Genesis original for randomized floating-island roguelike co-op chaos.",
+      "reason_pt": "Jogue o original de 1991 no Mega Drive para curtir o caos cooperativo com ilhas aleatórias.",
+      "type": "series"
+    },
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "Shares offbeat 1990s cartoon humor, lush 16-bit animation, and inventive platforming gags.",
+      "reason_pt": "Compartilha o humor absurdo dos anos 90, animação primorosa em 16 bits e ideias inventivas de plataforma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "ToeJam & Earl in Panic on Funkotron",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

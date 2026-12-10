@@ -1,0 +1,36 @@
+{
+  "dev": "Sales Curve Interactive",
+  "genre": "Action",
+  "hook_en": "Hop through time from dinosaurs to alien battlefields as a jetpack-toting scientist fighting to save Earth's timeline.",
+  "hook_pt": "Salte pelos séculos dos dinossauros aos campos alienígenas como um cientista equipado com mochila a jato para salvar a linha do tempo.",
+  "id": "snes_time_slip",
+  "player_en": "Obscure-gem hunters remember its creative era-hopping premise and crisp graphics, even if tough jumps make it an acquired taste.",
+  "player_pt": "Caçadores de raridades lembram da premissa criativa de viagem no tempo e dos bons gráficos, mesmo com os saltos exigentes.",
+  "pub": "Tokai Engineering",
+  "reception_en": "Met with modest reception in 1993, noted for solid European-style run-and-gun presentation but hampered by stiff jumping physics and unforgiving hazards.",
+  "reception_pt": "Teve recepção discreta em 1993, destacado pela apresentação caprichada de ação e tiro em estilo europeu, mas limitado pela física rígida de salto e armadilhas punitivas.",
+  "sources": "Libretro DB · Wikipedia (Time Slip)",
+  "story_en": "Developed by British studio The Sales Curve and published by Vic Tokai exclusively for the Super Nintendo in 1993, Time Slip puts players in the lab coat of Dr. Vincent Gilgamesh. Equipped with blaster weapons and a time-warping device, the scientist battles through Prehistoric jungles, medieval castles, World War trenches, and a futuristic alien mothership to prevent an invasion across history. It remains a SNES-only cult action-platformer.",
+  "story_pt": "Desenvolvido pelo estúdio britânico The Sales Curve e publicado pela Vic Tokai exclusivamente para o Super Nintendo em 1993, Time Slip coloca o jogador na pele do cientista Dr. Vincent Gilgamesh. Armado com disparos de energia e um dispositivo temporal, ele atravessa selvas pré-históricas, castelos medievais, trincheiras de guerra e uma nave alienígena para impedir uma invasão pela história. Permanece uma curiosidade exclusiva do SNES no gênero ação e plataforma.",
+  "trivia_en": "Unlike most 16-bit titles from UK studios, Time Slip was never ported to the Sega Genesis or Amiga and stayed strictly on the Super Nintendo.",
+  "trivia_pt": "Diferente da maioria dos títulos feitos por estúdios britânicos na época, Time Slip não foi portado para Mega Drive ou Amiga, permanecendo exclusivo do SNES.",
+  "x_to_y": [
+    {
+      "game": "Time Trax",
+      "reason_en": "Another 16-bit time-traveling SNES action platformer fighting criminals across eras.",
+      "reason_pt": "Outro jogo de ação e plataforma do SNES sobre viajar no tempo enfrentando ameaças.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Timecop",
+      "reason_en": "Shares the 1990s SNES time-enforcement action theme with digitized action flair.",
+      "reason_pt": "Compartilha o tema policial de viagem no tempo nos anos 90 com ação lateral no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Time Slip",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

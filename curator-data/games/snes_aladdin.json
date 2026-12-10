@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Platform",
+  "hook_en": "Vault across Agrabah rooftops, glide on a Magic Carpet, and bounce off guards in Capcom's fluid Disney platformer.",
+  "hook_pt": "Salte pelos telhados de Agrabah, plane no Tapete Mágico e quique sobre guardas neste ágil plataforma da Disney pela Capcom.",
+  "id": "snes_aladdin",
+  "player_en": "Forever compared to Virgin's Genesis version, SNES players praise Capcom's razor-sharp jumping, joyful music, and effortless flow.",
+  "player_pt": "Sempre comparado à versão do Mega Drive, este clássico do SNES é adorado pelos pulos precisos, trilha cativante e fluidez impecável.",
+  "pub": "Capcom",
+  "reception_en": "Acclaimed on release for crisp animation, tight controls, and inventive Magic Carpet stages, becoming one of Capcom's best-selling Disney SNES hits.",
+  "reception_pt": "Aclamado no lançamento pela animação fluida, controles precisos e fases criativas do Tapete Mágico, tornando-se um dos maiores sucessos Disney da Capcom no SNES.",
+  "sources": "Libretro DB; Capcom SNES release history",
+  "story_en": "Unlike the sword-swinging Sega Genesis game by Virgin, Capcom built its 1993 Super NES Aladdin from the ground up with acrobatic platforming at its core. Players guide Aladdin across bustling bazaars, the Cave of Wonders, and Jafar's palace, tossing apples to stun foes and gliding through bonus cloud stages with a silk cape.",
+  "story_pt": "Diferente da versão com espada feita pela Virgin para Mega Drive, a Capcom criou seu Aladdin de Super NES em 1993 com foco total em acrobacias e plataforma. O jogador atravessa bazares, a Caverna das Maravilhas e o palácio de Jafar atirando maçãs nos guardas e planando com um lenço.",
+  "trivia_en": "Future Resident Evil creator Shinji Mikami served as one of the planners on Capcom's SNES Aladdin early in his career.",
+  "trivia_pt": "Shinji Mikami, futuro criador de Resident Evil, atuou como um dos planejadores de Aladdin para SNES no início de sua carreira na Capcom.",
+  "x_to_y": [
+    {
+      "game": "Disney's The Magical Quest Starring Mickey Mouse",
+      "reason_en": "Built by the same Capcom SNES team with similarly responsive platforming and lush visuals.",
+      "reason_pt": "Feito pela mesma equipe da Capcom no SNES, com controles igualmente precisos e visual caprichado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Goof Troop",
+      "reason_en": "Another beloved 1993 Capcom Disney cartridge on SNES designed with Shinji Mikami.",
+      "reason_pt": "Outro clássico Disney da Capcom no SNES em 1993 com participação de Shinji Mikami no design.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Aladdin",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

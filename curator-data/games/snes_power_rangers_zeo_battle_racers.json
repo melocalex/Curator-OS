@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Racing",
+  "hook_en": "Hop onto high-speed Zeo Cycles and blast rivals across Mode 7 tracks in this late-SNES kart-battle spin-off.",
+  "hook_pt": "Acelere nas motos Zeo em alta velocidade e dispare contra rivais em pistas Mode 7 neste spin-off de corrida do SNES.",
+  "id": "snes_power_rangers_zeo_battle_racers",
+  "player_en": "Nostalgic fans enjoy its two-player split-screen battle arenas, though Mode 7 purists find it simpler than Super Mario Kart.",
+  "player_pt": "Fãs nostálgicos curtem as arenas de batalha em tela dividida, embora puristas do Mode 7 o achem mais simples que Super Mario Kart.",
+  "pub": "Natsume",
+  "reception_en": "Seen by reviewers as a serviceable, kid-friendly Mario Kart alternative that leaned heavily on its Power Rangers Zeo license.",
+  "reception_pt": "Visto pela crítica como uma alternativa simples e acessível a Mario Kart, apoiada principalmente no apelo da marca Power Rangers Zeo.",
+  "sources": "Libretro DB · Wikipedia (Power Rangers Zeo: Battle Racers)",
+  "story_en": "Released by Bandai in 1996 (with Natsume development credits in catalog listings), Power Rangers Zeo: Battle Racers swaps side-scrolling brawling for Mode 7 motorcycle racing. Players pick from the Zeo Rangers and enemy Cogs, competing across split-screen circuits and vehicular battle arenas armed with energy blasts.",
+  "story_pt": "Lançado pela Bandai em 1996 (com desenvolvimento da Natsume em registros de catálogo), Power Rangers Zeo: Battle Racers troca a pancadaria lateral por corridas de moto em Mode 7. Os jogadores escolhem entre os Zeo Rangers e inimigos em circuitos ou arenas de batalha em tela dividida com disparos de energia.",
+  "trivia_en": "Unlike earlier SNES Power Rangers action games, Battle Racers was built exclusively around vehicular combat and Mode 7 tracks.",
+  "trivia_pt": "Ao contrário dos títulos anteriores dos Power Rangers no SNES, Battle Racers apostou exclusivamente em combate veicular sobre pistas em Mode 7.",
+  "x_to_y": [
+    {
+      "game": "Power Rangers",
+      "reason_en": "Experience Natsume's flagship 16-bit Power Rangers side-scrolling action game.",
+      "reason_pt": "Confira o jogo principal de ação lateral dos Power Rangers feito pela Natsume em 16-bit.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "The unmistakable Mode 7 kart-racing blueprint that inspired Battle Racers' split-screen tracks and arenas.",
+      "reason_pt": "O modelo clássico de corrida e batalha em Mode 7 que inspirou diretamente as pistas e arenas do jogo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Power Rangers Zeo - Battle Racers",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

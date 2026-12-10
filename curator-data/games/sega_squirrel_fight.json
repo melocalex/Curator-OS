@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "An obscure, undocumented entry in Mega Drive ROM archives with no verified commercial release records.",
+  "hook_pt": "Um registro obscuro e pouco documentado nos catálogos de ROMs de Mega Drive, sem histórico comercial confirmado.",
+  "id": "sega_squirrel_fight",
+  "player_en": "Retro preservationists mainly encounter this title while cataloging unlicensed Asian cartridges and plug-and-play multicart dumps.",
+  "player_pt": "Colecionadores e preservacionistas encontram esse título principalmente ao catalogar cartuchos asiáticos não licenciados e coletâneas genéricas.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary press reviews or mainstream critical records exist for this obscure catalog entry.",
+  "reception_pt": "Não há análises da imprensa especializada ou registros críticos relevantes para este título obscuro.",
+  "sources": "Retro catalog metadata",
+  "story_en": "Squirrel fight appears in legacy Sega Mega Drive software lists without verified developer, publisher, or retail release documentation. Titles of this kind typically stem from unlicensed regional cartridges, homebrew experiments, or bundled clone-console ROM compilations. Because primary archival records are absent, its exact creation history remains unverified.",
+  "story_pt": "Squirrel fight aparece em listagens antigas de software do Mega Drive sem registros verificados de desenvolvedora, publicadora ou lançamento comercial. Títulos assim costumam vir de cartuchos regionais não licenciados, experimentos independentes ou coletâneas de consoles clones. Sem fontes primárias disponíveis, sua origem exata permanece sem confirmação.",
+  "trivia_en": "Many undocumented 16-bit ROM titles circulated exclusively inside multi-game Asian cartridges or budget plug-and-play hardware rather than standalone boxes.",
+  "trivia_pt": "Muitos títulos 16 bits sem documentação circularam apenas em cartuchos multijogos asiáticos ou consoles plug-and-play econômicos, nunca em caixas avulsas.",
+  "x_to_y": [
+    {
+      "game": "Squirrel King",
+      "reason_en": "A well-known unlicensed Taiwanese Mega Drive platformer featuring squirrel heroes.",
+      "reason_pt": "Um conhecido jogo de plataforma não licenciado de Mega Drive produzido em Taiwan com esquilos como protagonistas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super King Kong 99",
+      "reason_en": "Another curiosity from the unlicensed 16-bit Sega cartridge era.",
+      "reason_pt": "Outra curiosidade da era dos cartuchos não licenciados para o console de 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Squirrel fight",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

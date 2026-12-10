@@ -1,0 +1,36 @@
+{
+  "dev": "Zoo Corporation",
+  "genre": "Puzzle",
+  "hook_en": "Click, chain, and topple towering walls of matching colored bricks before the screen fills in this snappy 1994 puzzler.",
+  "hook_pt": "Clique, conecte e derrube paredões de blocos coloridos iguais antes que a tela lote neste ágil quebra-cabeça de 1994.",
+  "id": "snes_breakthru",
+  "player_en": "Puzzle fans praise its fast, addictive SameGame-style chain reactions and crisp pacing, making it a hidden pick-up-and-play gem on SNES.",
+  "player_pt": "Fãs de puzzle elogiam as reações em cadeia rápidas no estilo SameGame e o ritmo viciante, tornando-o uma joia discreta e imediata do SNES.",
+  "pub": "Spectrum Holobyte",
+  "reception_en": "Critics enjoyed its brisk arcade-puzzle loop and clean presentation, often noting its Spectrum HoloByte pedigree alongside Tetris.",
+  "reception_pt": "A crítica curtiu o ciclo ágil de quebra-cabeça arcade e a apresentação limpa, lembrando frequentemente o pedigree da Spectrum HoloByte ao lado de Tetris.",
+  "sources": "Libretro DB · Wikipedia (BreakThru!)",
+  "story_en": "Designed by Steve Fry for Zoo Corporation and published by Spectrum HoloByte in 1994 across PC and consoles, BreakThru! puts a frantic twist on color-matching brick clearers. Moving a cursor across packed walls of colored tiles, players select adjacent clusters of three or more to trigger collapsing chains while defusing bombs and clearing bonus gems.",
+  "story_pt": "Criado por Steve Fry na Zoo Corporation e publicado pela Spectrum HoloByte em 1994 para PC e consoles, BreakThru! traz uma abordagem frenética aos jogos de combinar blocos. Movendo o cursor por paredões coloridos, você seleciona grupos de três ou mais peças vizinhas para provocar desabamentos em cadeia e desarmar bombas.",
+  "trivia_en": "On the SNES, BreakThru! supports the Super NES Mouse accessory, letting players click brick clusters directly just like on the original Windows release.",
+  "trivia_pt": "No SNES, BreakThru! oferece suporte ao acessório Super NES Mouse, permitindo clicar nos blocos com a mesma agilidade da versão de Windows.",
+  "x_to_y": [
+    {
+      "game": "Tetris Attack",
+      "reason_en": "A beloved SNES fast-chain color-matching puzzler packed with frantic combos.",
+      "reason_pt": "Um dos quebra-cabeças de combos em cadeia mais amados de todo o catálogo do SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris & Dr. Mario",
+      "reason_en": "Essential 16-bit falling-block perfection sharing the same pure score-chasing appeal.",
+      "reason_pt": "Essencial em 16-bit para quem busca desafio puro de blocos e recordes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "BreakThru!",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

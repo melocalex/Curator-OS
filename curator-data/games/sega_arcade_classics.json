@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action",
+  "hook_en": "Revisit Atari legends Pong, Missile Command, and Centipede in classic or flashy 16-bit remix modes.",
+  "hook_pt": "Revisite os clássicos Pong, Missile Command e Centipede em versões originais ou repaginadas em 16 bits.",
+  "id": "sega_arcade_classics",
+  "player_en": "Arcade fans appreciate having faithful versions of three golden-age hits on one cartridge, with the enhanced '90s remix modes offering a fun novelty twist.",
+  "player_pt": "Fãs de fliperama curtem ter três ícones da era de ouro reunidos em um só cartucho, achando os modos remixados dos anos 90 um bônus curioso.",
+  "pub": "Sega",
+  "reception_en": "Critics viewed it as a neat nostalgia package late in the Genesis lifecycle, though some felt three titles felt slim compared to larger contemporary compilations.",
+  "reception_pt": "Críticos viram a coletânea como uma homenagem simpática no fim da vida do Mega Drive, embora muitos tenham achado apenas três jogos pouco diante de pacotes maiores da época.",
+  "sources": "Libretro DB · Wikipedia (Arcade Classics)",
+  "story_en": "Published by Sega in 1996, Arcade Classics gathers three cornerstones of Atari's arcade history onto a single Mega Drive/Genesis cartridge: Pong (1972), Missile Command (1980), and Centipede (1981). Alongside faithful recreations of the originals, each game includes an updated 16-bit arrangement with new visuals, music, and gameplay tweaks. It arrived near the tail end of the 16-bit era as a compact retro-within-retro tribute.",
+  "story_pt": "Publicado pela Sega em 1996, Arcade Classics reúne três pilares da história da Atari em um único cartucho de Mega Drive: Pong (1972), Missile Command (1980) e Centipede (1981). Além das versões fiéis aos originais, cada título traz uma releitura atualizada em 16 bits com novos gráficos, trilha sonora e ajustes na jogabilidade. Lançado na reta final da era de 16 bits, funcionou como uma viagem retrô dentro do próprio console.",
+  "trivia_en": "A companion Game Gear edition was also released, swapping out Pong for an updated 'Ultrapong' variant tailored to the handheld screen.",
+  "trivia_pt": "Uma edição irmã também foi lançada para o Game Gear, substituindo o Pong tradicional por uma variante chamada Ultrapong adaptada ao portátil.",
+  "x_to_y": [
+    {
+      "game": "Williams Arcade's Greatest Hits",
+      "reason_en": "Another 16-bit arcade anthology preserving timeless golden-age coin-op hits for home consoles.",
+      "reason_pt": "Outra coletânea de 16 bits dedicada a preservar grandes sucessos da era de ouro dos fliperamas em casa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Klax",
+      "reason_en": "Delivers crisp, addictive Atari arcade puzzle action on the Genesis hardware.",
+      "reason_pt": "Entrega ação viciante de fliperama da Atari com visual limpo no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Arcade Classics",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

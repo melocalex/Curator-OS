@@ -1,0 +1,36 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Strategy",
+  "hook_en": "Command four cybernetic agents through rain-slicked neon cities in this gritty 16-bit port of Bullfrog's cyberpunk classic.",
+  "hook_pt": "Comande quatro agentes cibernéticos por metrópoles chuvosas de neon nesta conversão sombria do clássico ciberpunk da Bullfrog.",
+  "id": "snes_syndicate",
+  "player_en": "Strategy fans marvel that Bullfrog's sprawling real-time squad tactics made it to SNES at all, even if gamepad cursor controls feel slower than a mouse.",
+  "player_pt": "Fãs de estratégia se admiram de ver as táticas em tempo real da Bullfrog rodando no SNES, mesmo com o cursor no controle sendo mais lento que no mouse.",
+  "pub": "Bullfrog",
+  "reception_en": "Respected as an impressive console port of a deep PC tactical hit, praised for retaining its dark cyberpunk atmosphere and cyberware upgrades despite cramped controls.",
+  "reception_pt": "Respeitado como uma conversão corajosa de um clássico tático dos PCs, mantendo a atmosfera sombria e implantes cibernéticos apesar do controle apertado.",
+  "sources": "Libretro DB",
+  "story_en": "Originally created by Peter Molyneux's Bullfrog Productions on PC and Amiga in 1993, Syndicate was ported to the Super Nintendo by Ocean Software in 1995. Leading a ruthless mega-corporation, players outfit four cyborg agents with miniguns, Persuadotrons, and cybernetic limbs before unleashing them in isometric city missions. Despite simplified visuals, the SNES cart kept the strategic research loop and moody dystopian tone.",
+  "story_pt": "Criado originalmente pela Bullfrog de Peter Molyneux para PC e Amiga em 1993, Syndicate recebeu conversão para o SNES pela Ocean Software em 1995. No comando de uma megacorporação implacável, o jogador equipa quatro agentes ciborgues com metralhadoras, implantes e armas de controle mental em missões isométricas urbanas. Mesmo simplificado, o cartucho preservou a árvore de pesquisas e o clima distópico.",
+  "trivia_en": "Unlike the original isometric PC interface, the SNES version omitted SNES Mouse support, relying entirely on D-pad and shoulder-button shortcuts.",
+  "trivia_pt": "Curiosamente, apesar do estilo de estratégia com cursor, a edição de SNES não trouxe suporte ao Mouse do console, usando apenas o controle padrão.",
+  "x_to_y": [
+    {
+      "game": "Shadowrun",
+      "reason_en": "Shares isometric cyberpunk streets, corporate conspiracies, and gritty 16-bit atmosphere on the SNES.",
+      "reason_pt": "Compartilha ruas ciberpunk isométricas, conspirações corporativas e atmosfera sombria no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Theme Park",
+      "reason_en": "Another complex Bullfrog PC strategy hit adapted onto the Super Nintendo.",
+      "reason_pt": "Outro sucesso complexo de estratégia da Bullfrog nascido nos PCs e adaptado ao Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Syndicate",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

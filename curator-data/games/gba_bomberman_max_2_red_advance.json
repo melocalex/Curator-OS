@@ -1,0 +1,36 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Action",
+  "hook_en": "Blast your way back to normal size as White Bomberman in Red Advance's Charabom-packed stages!",
+  "hook_pt": "Exploda obstáculos para recuperar seu tamanho normal com o Bomberman clássico nas fases de Red Advance!",
+  "id": "gba_bomberman_max_2_red_advance",
+  "player_en": "Retro players highlight the punchy single-player pacing and fun secret objectives that encourage replaying every room.",
+  "player_pt": "Jogadores retrô destacam o ritmo ágil da campanha e os objetivos secretos que incentivam rejogar cada sala.",
+  "pub": "Vivendi Universal Games",
+  "reception_en": "Praised alongside Blue Advance as a vibrant, replayable GBA action-puzzle outing, though multiplayer stays limited to Charabom battles.",
+  "reception_pt": "Elogiado junto de Blue Advance como um jogo vibrante e rejogável no GBA, embora o foco multijogador fique nas batalhas de Charaboms.",
+  "sources": "Libretro DB · Wikipedia (Bomberman Max 2)",
+  "story_en": "Bomberman Max 2: Red Advance is White Bomberman's half of Hudson Soft's 2002 dual-cartridge GBA release. Shrunk down by the Hige-Hige Bandits, Bomberman battles through oversized everyday environments, hatches and levels up Charaboms, and connects with Blue Advance to complete the creature roster.",
+  "story_pt": "Bomberman Max 2: Red Advance é a metade protagonizada pelo Bomberman clássico no lançamento duplo de 2002 da Hudson Soft no GBA. Encolhido pelos bandidos Hige-Hige, ele enfrenta cenários cotidianos gigantes, evolui Charaboms e se conecta ao Blue Advance para completar o elenco.",
+  "trivia_en": "Unlike Bomberman Tournament, Bomberman Max 2 focuses on single-player stage clears and Charabom linking rather than 4-player bomb arenas.",
+  "trivia_pt": "Ao contrário de Bomberman Tournament, Bomberman Max 2 foca em fases solo e conexões de Charaboms em vez das arenas tradicionais de 4 jogadores.",
+  "x_to_y": [
+    {
+      "game": "Bomberman Max 2 - Blue Advance",
+      "reason_en": "Offers the twin campaign starring rival Max and exclusive Charaboms.",
+      "reason_pt": "Oferece a campanha gêmea estrelada pelo rival Max e Charaboms exclusivos.",
+      "type": "series"
+    },
+    {
+      "game": "Bomberman Tournament",
+      "reason_en": "Adds classic 4-player Link Cable battle arenas alongside a full adventure mode.",
+      "reason_pt": "Inclui as arenas clássicas para 4 jogadores via cabo link junto a um modo aventura completo.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Bomberman Max 2 - Red Advance",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

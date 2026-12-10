@@ -1,0 +1,37 @@
+{
+  "dev": "Jaleco",
+  "genre": "Racing / Sports",
+  "hook_en": "Tear across desert dunes toward Dakar in Jaleco's rugged 1991 Mode 7-free rally port straight from the arcades.",
+  "hook_pt": "Acelere pelas dunas do deserto rumo a Dakar nesta conversão direta dos fliperamas de rali lançada pela Jaleco em 1991.",
+  "id": "snes_jaleco_rally_big_run_the_supreme_4wd_chall",
+  "player_en": "Retro arcade fans enjoy its OutRun-style rally vibe and desert scenery, though unforgiving steering and choppy frame rates make it a tough early-SNES test.",
+  "player_pt": "Fãs de arcade retrô curtem o clima de rali estilo OutRun e o visual desértico, mas a direção exigente e a taxa de quadros irregular tornam a corrida bem difícil.",
+  "pub": "Jaleco",
+  "reception_en": "Early reviewers noted Big Run captured the visual flavor of Jaleco's 1989 coin-op, while criticizing rough frame rates and stiff handling compared to Top Gear or F-Zero.",
+  "reception_pt": "As críticas iniciais reconheceram o visual fiel ao fliperama de 1989 da Jaleco, mas criticaram a fluidez irregular e a dirigibilidade dura frente a F-Zero e Top Gear.",
+  "release_date": "1991",
+  "sources": "Libretro DB",
+  "story_en": "Converted from Jaleco's 1989 arcade cabinet, Jaleco Rally Big Run: The Supreme 4WD Challenge roared onto the Super Famicom in 1991 (titled simply Big Run in Japan). Inspired by the grueling Paris-Dakar Rally, the game sends 4x4 trucks hurtling across North African desert stages against strict checkpoint clocks and bumpy terrain. Before hitting the road, players manage tires, engines, and mechanics—giving the arcade racer a light rally-prep twist.",
+  "story_pt": "Convertido do fliperama de 1989 da Jaleco, Jaleco Rally Big Run: The Supreme 4WD Challenge chegou ao Super Famicom em 1991 (conhecido no Japão apenas como Big Run). Inspirado no extenuante Rally Paris-Dakar, coloca caminhonetes 4x4 cruzando desertos norte-africanos contra o relógio e terrenos acidentados. Antes da largada, ainda permite ajustar pneus, motor e equipe mecânica, dando um toque extra de preparação ao estilo arcade.",
+  "trivia_en": "Big Run was one of the very first racing games released for the Super Famicom in early 1991, predating Top Gear by a full year.",
+  "trivia_pt": "Big Run foi um dos primeiríssimos jogos de corrida lançados para o Super Famicom no início de 1991, chegando um ano antes de Top Gear.",
+  "x_to_y": [
+    {
+      "game": "Top Gear",
+      "reason_en": "Refines classic behind-the-car 16-bit SNES arcade racing with smooth speed and iconic music.",
+      "reason_pt": "Refina a corrida arcade 16-bit no SNES com fluidez impecável e trilha sonora lendária.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Off Road",
+      "reason_en": "Shares rugged 4WD dirt-and-dune truck racing energy on the Super Nintendo.",
+      "reason_pt": "Compartilha a energia bruta de corridas de caminhonetes 4x4 na terra e nas dunas no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Jaleco Rally Big Run - The Supreme 4WD Challenge",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

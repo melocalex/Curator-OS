@@ -1,0 +1,42 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Platform",
+  "hook_en": "Guide Gomez Addams through secret mansion passages and spooky crypts to rescue his family in Ocean's eerie classic.",
+  "hook_pt": "Guie Gomez Addams por passagens secretas da mansão e criptas sombrias para resgatar sua família.",
+  "id": "gb_the_addams_family",
+  "player_en": "Game Boy veterans remember its sprawling, non-linear haunted mansion and punishing spike traps that reward careful exploration.",
+  "player_pt": "Veteranos do Game Boy lembram da mansão assombrada cheia de caminhos alternativos e das armadilhas cruéis que recompensam quem explora cada canto.",
+  "pub": "Ocean Software",
+  "reception_en": "Generally well liked on Game Boy as a faithful portable take on Ocean's hit SNES/Amiga platformer, with atmospheric visuals and steep 8-bit difficulty.",
+  "reception_pt": "Bem recebido no Game Boy como uma boa adaptação portátil do sucesso de SNES e Amiga da Ocean, com clima sombrio e dificuldade elevada nos 8 bits.",
+  "sources": "Wikipedia (The Addams Family (video game))",
+  "story_en": "Developed and published by Ocean Software in 1992 based on the hit 1991 film, The Addams Family sends Gomez Addams racing through his labyrinthine estate to save Morticia, Wednesday, Pugsley, and Granny from Tully Alford. Armed with stomp jumps and scattered weapons, you explore hidden doors across freezers, dungeons, and haunted attics in any order to defeat eccentric bosses. Its moody monochrome presentation suits the macabre Addams charm.",
+  "story_pt": "Desenvolvido e publicado pela Ocean Software em 1992 com base no filme de 1991, The Addams Family coloca Gomez Addams correndo por sua mansão labiríntica para resgatar Morticia, Wandinha, Feioso e a Vovó das mãos de Tully Alford. Usando saltos sobre os inimigos e itens encontrados pelo caminho, você explora portas ocultas por frigoríficos, masmorras e sótãos em ordem aberta até vencer chefes excêntricos. O visual monocromático combina perfeitamente com o humor macabro da família.",
+  "trivia_en": "Ocean Software released versions of The Addams Family across almost every major early-90s system, tuning the Game Boy edition around crisp monochrome sprite readability.",
+  "trivia_pt": "A Ocean lançou The Addams Family para quase todos os grandes sistemas do início dos anos 90, ajustando os cenários no Game Boy para o contraste da tela portátil.",
+  "x_to_y": [
+    {
+      "game": "The Addams Family: Pugsley's Scavenger Hunt",
+      "reason_en": "Ocean's direct portable follow-up starring Pugsley in an animated-series quest.",
+      "reason_pt": "A continuação direta da Ocean no portátil estrelada por Feioso (Pugsley) em busca de objetos.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania II: Belmont's Revenge",
+      "reason_en": "Offers non-linear stage selection and spooky gothic platforming on the original Game Boy.",
+      "reason_pt": "Oferece seleção livre de fases e plataforma gótica sombria no Game Boy clássico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gargoyle's Quest",
+      "reason_en": "Capcom's beloved monochrome Game Boy dark-fantasy platformer with eerie bosses.",
+      "reason_pt": "O adorado clássico sombrio de plataforma e aventura no Game Boy original.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "The Addams Family",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown / Unverified",
+  "genre": "Simulation / Shooter",
+  "hook_en": "An obscure, sparsely documented submarine combat title tucked away in archival SNES ROM listings.",
+  "hook_pt": "Um título obscuro e pouco documentado de combate submarino preservado em catálogos alternativos de SNES.",
+  "id": "snes_combat_submarine",
+  "player_en": "Retro archivists treat it primarily as a curiosity in preservation databases, with minimal community nostalgia compared to official releases.",
+  "player_pt": "Preservacionistas e curiosos encaram o título como uma raridade de catálogo, com pouca repercussão nostálgica frente aos lançamentos oficiais.",
+  "pub": "Unknown / Unverified",
+  "reception_en": "No mainstream contemporary reviews are documented; it remains an obscure catalog entry in retro preservation lists.",
+  "reception_pt": "Não há registros conhecidos de críticas da época; permanece como um item obscuro nos levantamentos de preservação retrô.",
+  "sources": "Museum archive index",
+  "story_en": "Combat Submarine appears in select Super Nintendo preservation catalogs without confirmed commercial publisher, studio, or retail release-date records. Whether originating as an unreleased prototype, a localized bootleg, or an obscure aftermarket ROM, its verified production history remains unrecorded in standard Nintendo documentation. As such, it sits in digital archives as an enigmatic footnote of the 16-bit era.",
+  "story_pt": "Combat Submarine figura em alguns catálogos de preservação do Super Nintendo sem registros confirmados de estúdio, publicadora ou lançamento comercial oficial. Seja como protótipo não lançado, versão alternativa ou ROM obscura, sua história de desenvolvimento não consta nos acervos tradicionais da Nintendo. Hoje permanece nos arquivos digitais como uma nota de rodapé enigmática da era 16 bits.",
+  "trivia_en": "Because SNES preservation lists track prototypes, unlicensed cartridges, and regional hacks alongside retail games, titles like Combat Submarine survive primarily through community cataloging.",
+  "trivia_pt": "Como os catálogos de preservação do SNES incluem protótipos, cartuchos não licenciados e variantes obscuras, títulos como Combat Submarine sobrevivem graças ao trabalho de arquivamento comunitário.",
+  "x_to_y": [
+    {
+      "game": "The Hunt for Red October",
+      "reason_en": "An official retail SNES submarine combat game mixing side-scrolling action and sonar targeting.",
+      "reason_pt": "Um jogo oficial de combate submarino no SNES com ação lateral e uso de sonar.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SeaQuest DSV",
+      "reason_en": "Underwater tactical missions and submarine exploration on the Super Nintendo.",
+      "reason_pt": "Missões táticas subaquáticas e exploração de submarino no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Combat submarine",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Imagitec Design",
+  "genre": "Platform / Action",
+  "hook_en": "Guide young Norse warrior Brian through monsters and magic shops in this tough, Amiga-born Game Boy action-platformer.",
+  "hook_pt": "Guie o jovem guerreiro nórdico Brian por monstros e lojas mágicas neste exigente jogo de ação e plataforma nascido no Amiga e adaptado ao Game Boy.",
+  "id": "gb_prophecy_the_viking_child",
+  "player_en": "Classic Euro-platformer fans enjoy its catchy chiptune melodies and upgradeable spells, though many warn of steep difficulty and blind leaps on the cramped screen.",
+  "player_pt": "Fãs de plataformas europeus clássicos curtem as melodias chiptune grudentas e as magias compráveis, embora alertem para a dificuldade alta e alguns saltos cegos na tela pequena.",
+  "pub": "GameTek",
+  "reception_en": "Contemporary coverage recognized its colorful Amiga heritage and neat shop-upgrade mechanics, while noting stiff controls and unforgiving enemy placement.",
+  "reception_pt": "A crítica da época reconheceu sua herança do Amiga e o sistema bacana de compras e melhorias, apontando porém controles um pouco rígidos e posicionamento implacável de inimigos.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Imagitec Design and published by GameTek in 1993, Prophecy: The Viking Child adapts the 1991 Amiga and Atari ST platformer The Viking Child for the Game Boy. Playing as a young Viking named Brian, you travel across mythical realms to free your kidnapped villagers from the god Loki. Collecting treasure chests lets you buy magic spells, extra hearts, and protective shields from mid-level shops.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Imagitec Design e publicado pela GameTek em 1993, Prophecy: The Viking Child adapta para o Game Boy o jogo homônimo lançado em 1991 no Amiga e Atari ST. No papel do jovem viking Brian, você atravessa reinos míticos para libertar os moradores de sua vila sequestrados pelo deus Loki. Baús de tesouro coletados pelo caminho permitem comprar feitiços, corações extras e escudos em lojas dentro das fases.",
+  "trivia_en": "Barry Leitch, renowned composer of Lotus Turbo Challenge and Top Gear, created the music for the original computer release that inspired the Game Boy soundtrack.",
+  "trivia_pt": "Barry Leitch, lendário compositor de Lotus Turbo Challenge e Top Gear, assinou a trilha da versão original para computadores que serviu de base para o áudio do Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Wonder Boy in Monster Land",
+      "reason_en": "Shares the rewarding loop of slashing monsters for gold and buying stronger gear in mid-stage shops.",
+      "reason_pt": "Compartilha o ciclo viciante de derrotar monstros por ouro e comprar equipamentos melhores em lojas nas fases.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gargoyle's Quest",
+      "reason_en": "A darker, tighter Capcom Game Boy action-platformer with atmospheric monster lore and great flight mechanics.",
+      "reason_pt": "Um clássico sombrio e mais refinado da Capcom no Game Boy, com ótimas mecânicas de voo e atmosfera marcante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Prophecy - The Viking Child",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

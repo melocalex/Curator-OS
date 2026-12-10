@@ -1,0 +1,36 @@
+{
+  "dev": "Realtime Associates",
+  "genre": "Action",
+  "hook_en": "Hop across rotating 3D-style cube grids and outsmart Coily in this SNES-exclusive revival of Gottlieb's arcade icon.",
+  "hook_pt": "Salte por grades cúbicas rotativas e despiste Coily nesta reinvenção exclusiva do SNES para o ícone dos fliperamas da Gottlieb.",
+  "id": "snes_q_bert_3",
+  "player_en": "Arcade purists enjoy its faithful jump-and-dodge tension, while retro fans appreciate the inventive rotating grids and extra stage gimmicks.",
+  "player_pt": "Puristas de arcade curtem a tensão fiel de pular e desviar, enquanto fãs retrô destacam os tabuleiros rotativos e novos obstáculos.",
+  "pub": "Realtime Associates",
+  "reception_en": "Contemporary reviews noted it as a solid, nostalgic update that stayed close to Q*bert's arcade roots while adding fresh 16-bit layouts.",
+  "reception_pt": "Análises da época o apontaram como uma atualização sólida e nostálgica, fiel às raízes de Q*bert nos arcades, mas com novos formatos de fase em 16-bit.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Realtime Associates and released in 1992–1993 for the Super NES, Q*bert 3 brought the orange, long-nosed arcade mascot back for an all-new console sequel. Keeping the isometric color-changing cube formula intact, it introduced wilder stage shapes, moving hazards, and power-ups tailored for home play.",
+  "story_pt": "Desenvolvido pela Realtime Associates e lançado entre 1992 e 1993 para o Super NES, Q*bert 3 trouxe o mascote laranja dos fliperamas de volta em uma sequência inédita para consoles. Mantendo a fórmula isométrica de mudar a cor dos cubos, o jogo introduziu formatos de fase mais ousados, armadilhas móveis e melhorias pensadas para jogar em casa.",
+  "trivia_en": "Q*bert 3 was created exclusively for the Super NES and features the classic pseudo-3D pyramid mechanics alongside shifting 3D-style cube structures.",
+  "trivia_pt": "Q*bert 3 foi criado exclusivamente para o Super NES, combinando a clássica pirâmide em falso 3D com estruturas de cubos que mudam de configuração.",
+  "x_to_y": [
+    {
+      "game": "Q*bert",
+      "reason_en": "The 1982 arcade original that established isometric cube-hopping action.",
+      "reason_pt": "O clássico arcade de 1982 que inaugurou a fórmula isométrica de pular em cubos.",
+      "type": "series"
+    },
+    {
+      "game": "Marble Madness",
+      "reason_en": "Shares tricky isometric perspective navigation and precision hazard dodging.",
+      "reason_pt": "Compartilha a navegação isométrica desafiadora e o desvio preciso de armadilhas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Q-bert 3",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

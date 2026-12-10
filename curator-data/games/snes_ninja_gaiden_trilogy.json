@@ -1,0 +1,36 @@
+{
+  "dev": "Team Ninja",
+  "genre": "Adventure",
+  "hook_en": "Ryu Hayabusa's three legendary 8-bit ninja epics return in one 16-bit compilation with enhanced sights, sound, and passwords.",
+  "hook_pt": "Os três épicos lendários de Ryu Hayabusa nos 8 bits retornam em uma coletânea de 16 bits com visual, som e senhas renovados.",
+  "id": "snes_ninja_gaiden_trilogy",
+  "player_en": "Valued by collectors for housing all three NES classics on one cart, though purists debate the 16-bit soundtrack remixes and parallax changes.",
+  "player_pt": "Valorizado por colecionadores por reunir os três clássicos de NES em um só cartucho, embora puristas debatam os remixes sonoros de 16 bits e mudanças de parallax.",
+  "pub": "Tecmo",
+  "reception_en": "Appreciated for preserving three demanding action classics with password convenience, even if critics wished for a fuller 16-bit visual overhaul.",
+  "reception_pt": "Apreciado por preservar três clássicos exigentes de ação com a praticidade de senhas, mesmo com críticos desejando uma reforma visual mais profunda em 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Ninja Gaiden) · Wikipedia PT",
+  "story_en": "Released by Tecmo in 1995, Ninja Gaiden Trilogy bundles the three landmark NES action-platformers—Ninja Gaiden, The Dark Sword of Chaos, and The Ancient Ship of Doom—onto a single SNES cartridge. Each chapter receives 16-bit color upgrades, arranged chiptune-inspired music, and a password save feature absent from the original western NES releases. Players still face Ryu Hayabusa's razor-sharp wall climbs, cinematic cutscenes, and unforgiving boss gauntlets.",
+  "story_pt": "Lançado pela Tecmo em 1995, Ninja Gaiden Trilogy reúne os três marcantes jogos de ação e plataforma do NES — Ninja Gaiden, The Dark Sword of Chaos e The Ancient Ship of Doom — em um único cartucho de SNES. Cada capítulo recebeu paleta em 16 bits, músicas rearranjadas e sistema de senhas ausente nos lançamentos ocidentais originais de 8 bits. Os jogadores ainda encaram escaladas cirúrgicas, cenas cinematográficas e chefes implacáveis com Ryu Hayabusa.",
+  "trivia_en": "The North American version of Ninja Gaiden III inside this trilogy keeps the gentler Japanese difficulty balance rather than the brutally ramped-up US NES edition.",
+  "trivia_pt": "A versão norte-americana de Ninja Gaiden III incluída nesta coletânea mantém o balanceamento mais justo do original japonês em vez da dificuldade severamente elevada do NES americano.",
+  "x_to_y": [
+    {
+      "game": "Super Mario All-Stars",
+      "reason_en": "Nintendo's gold-standard SNES remake collection of 8-bit platform classics.",
+      "reason_pt": "A coletânea referência de remakes em 16 bits dos clássicos de plataforma de 8 bits da Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hagane: The Final Conflict",
+      "reason_en": "Delivers native 16-bit cyber-ninja precision and punishing old-school action.",
+      "reason_pt": "Entrega precisão ciberninja nativa dos 16 bits e ação punitiva à moda antiga.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Ninja Gaiden Trilogy",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

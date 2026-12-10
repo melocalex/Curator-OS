@@ -1,0 +1,36 @@
+{
+  "dev": "Produce! / Hudson Soft",
+  "genre": "Puzzle",
+  "hook_en": "Five-player battles and rideable kangaroo-like Louies supercharge the explosive mayhem in this Japan-and-Europe-only SNES classic.",
+  "hook_pt": "Batalhas para cinco jogadores e montarias Louie turbinam a pancadaria explosiva neste clássico do SNES restrito ao Japão e à Europa.",
+  "id": "snes_super_bomberman_3",
+  "player_en": "Longtime fans rank it near the peak of classic 2D Bomberman thanks to five-player support, rideable Louies, and the return of story co-op.",
+  "player_pt": "Fãs de longa data colocam este capítulo no topo da era 2D pelo suporte a cinco jogadores, pelas montarias Louie e pelo retorno da campanha cooperativa.",
+  "pub": "Hudson Soft",
+  "reception_en": "Highly regarded in Japan and Europe for polishing the multiplayer formula to perfection, leaving North American fans envious of its skipped release.",
+  "reception_pt": "Muito bem avaliado no Japão e na Europa por polir a fórmula multiplayer quase à perfeição, deixando o público norte-americano frustrado por nunca ter recebido o lançamento oficial.",
+  "sources": "Libretro DB · Wikipedia (Super Bomberman 3)",
+  "story_en": "Released in 1995 exclusively in Japan and Europe, Super Bomberman 3 restored two-player story co-op while pushing multiplayer capacity to five simultaneous Bombers. It also introduced egg power-ups that hatch into colorful Louie mounts, each granting distinct abilities like jumping over blocks or kicking lines of bombs.",
+  "story_pt": "Lançado em 1995 apenas no Japão e na Europa, Super Bomberman 3 trouxe de volta o modo história cooperativo para dois jogadores e elevou o multiplayer para cinco participantes simultâneos. O título também estreou os ovos que chocam os carismáticos Louies, montarias coloridas capazes de pular blocos ou empurrar fileiras inteiras de bombas.",
+  "trivia_en": "Unlike the first two games, Super Bomberman 3 never saw an official North American SNES release, making PAL and Super Famicom cartridges prized imports.",
+  "trivia_pt": "Ao contrário dos dois primeiros títulos, Super Bomberman 3 nunca ganhou lançamento oficial na América do Norte, tornando as cópias europeias e japonesas itens cobiçados por importadores.",
+  "x_to_y": [
+    {
+      "game": "Super Bomberman 2",
+      "reason_en": "The immediate predecessor that pioneered many of the Battle Mode stage gimmicks.",
+      "reason_pt": "O antecessor imediato que introduziu várias das armadilhas clássicas do Battle Mode.",
+      "type": "series"
+    },
+    {
+      "game": "Saturn Bomberman",
+      "reason_en": "Takes the multi-player chaos and Louie mounts even further on Sega's 32-bit hardware.",
+      "reason_pt": "Leva o caos multiplayer e as montarias Louie ainda mais longe no console de 32 bits da Sega.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Bomberman 3",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

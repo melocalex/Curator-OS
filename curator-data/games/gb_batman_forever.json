@@ -1,0 +1,37 @@
+{
+  "dev": "Probe Entertainment",
+  "genre": "Beat'em Up",
+  "hook_en": "Unleash digitized fighting-game combos and gadgets across Gotham in Acclaim's 1995 movie tie-in.",
+  "hook_pt": "Execute golpes de jogo de luta e use apetrechos em Gotham nesta adaptação do filme de 1995 pela Acclaim.",
+  "id": "gb_batman_forever",
+  "player_en": "Remembered as a quirky curiosity for cramming Mortal Kombat-style digitized sprites and button inputs into a Game Boy brawler.",
+  "player_pt": "Lembrado como uma curiosidade excêntrica por encaixar sprites digitalizados e comandos estilo Mortal Kombat em um jogo de Game Boy.",
+  "pub": "Acclaim",
+  "reception_en": "Critics found its sluggish controls and confusing gadget inputs frustrating, even while acknowledging its ambitious digitized visuals for 1995.",
+  "reception_pt": "A crítica considerou os controles pesados e os comandos dos apetrechos confusos, apesar de reconhecer o esforço visual digitalizado para 1995.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Batman Forever (video game))",
+  "story_en": "Developed by Probe Entertainment and published by Acclaim in 1995 alongside the Joel Schumacher film, Batman Forever brings Mortal Kombat-inspired digitized animation to the Game Boy. Controlling Batman across Gotham landmarks, players perform multi-button special moves and deploy grappling hooks and Batarangs against Two-Face and Riddler goons.",
+  "story_pt": "Desenvolvido pela Probe Entertainment e publicado pela Acclaim em 1995 junto ao filme de Joel Schumacher, Batman Forever leva animações digitalizadas inspiradas em Mortal Kombat ao Game Boy. Controlando o Batman por pontos de Gotham, o jogador executa comandos de luta para usar o gancho e bumerangues contra capangas de Duas-Caras e Charada.",
+  "trivia_en": "Probe Entertainment used Acclaim's motion-capture digitization pipeline from Mortal Kombat, giving every Batman Forever port an unmistakably similar look and feel.",
+  "trivia_pt": "A Probe Entertainment utilizou a mesma técnica de captura digital de movimentos de Mortal Kombat, dando a todas as versões de Batman Forever um estilo inconfundível.",
+  "x_to_y": [
+    {
+      "game": "Batman Forever (SNES)",
+      "reason_en": "The 16-bit console edition sharing the exact same digitized fighting engine.",
+      "reason_pt": "A edição de 16 bits que compartilha exatamente o mesmo estilo e motor digitalizado.",
+      "type": "series"
+    },
+    {
+      "game": "Mortal Kombat II (GB)",
+      "reason_en": "Probe's iconic digitized fighter shrunk down for the Game Boy.",
+      "reason_pt": "O clássico de luta digitalizada adaptado pela própria Probe para o Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Batman Forever",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

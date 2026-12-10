@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Platform",
+  "hook_en": "Hop through whimsical toy worlds with Nobita and Doraemon in this bright, Japan-only Sega platformer.",
+  "hook_pt": "Salte por mundos de brinquedo encantadores com Nobita e Doraemon neste plataforma exclusivo do Japão.",
+  "id": "sega_doraemon",
+  "player_en": "Import fans appreciate its cheerful 16-bit colors, playful gadgets, and accessible side-scrolling stages.",
+  "player_pt": "Fãs de importados curtem as cores alegres em 16 bits, as engenhocas divertidas e as fases acessíveis de plataforma.",
+  "pub": "Sega",
+  "reception_en": "Aimed squarely at younger Japanese anime fans, remembered fondly as a polished, lighthearted licensed title for the Mega Drive.",
+  "reception_pt": "Voltado ao público infantil fã do anime no Japão, é lembrado com carinho como um título licenciado caprichado e leve no Mega Drive.",
+  "sources": "Wikipedia (List of Doraemon video games) · Japanese Mega Drive catalog",
+  "story_en": "Published by Sega in 1993 exclusively in Japan as Doraemon: Yume Dorobou to 7-nin no Gozansu, this cheerful platformer stars the beloved robotic cat from the future. Players guide Doraemon across colorful dreamlike stages using signature pocket gadgets to rescue kidnapped friends and stop dream thieves.",
+  "story_pt": "Publicado pela Sega em 1993 exclusivamente no Japão como Doraemon: Yume Dorobou to 7-nin no Gozansu, este plataforma alegre traz o famoso gato robô do futuro. O jogador guia Doraemon por fases coloridas usando apetrechos de seu bolso mágico para salvar amigos sequestrados e deter ladrões de sonhos.",
+  "trivia_en": "Because Doraemon's anime only reached limited Western markets in the 1990s, Sega kept this colorful Mega Drive entry strictly inside Japan.",
+  "trivia_pt": "Como o anime de Doraemon ainda tinha pouca presença nos EUA nos anos 90, a Sega manteve esta aventura colorida de Mega Drive restrita ao mercado japonês.",
+  "x_to_y": [
+    {
+      "game": "Castle of Illusion Starring Mickey Mouse",
+      "reason_en": "Another bright, accessible Sega Mega Drive licensed platformer built on fairy-tale charm.",
+      "reason_pt": "Outro plataforma licenciado colorido e acessível da Sega no Mega Drive cheio de encanto.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Crayon Shin-chan",
+      "reason_en": "Another Japan-exclusive Mega Drive platformer adapting a household-name 1990s anime.",
+      "reason_pt": "Outro plataforma exclusivo do Mega Drive japonês baseado em um anime famoso dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Doraemon",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

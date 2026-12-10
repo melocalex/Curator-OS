@@ -1,0 +1,36 @@
+{
+  "dev": "DMA Design",
+  "genre": "Puzzle",
+  "hook_en": "Command 12 distinct tribes and 51 outrageous skills to guide clueless lemmings safely home!",
+  "hook_pt": "Comande 12 tribos diferentes e 51 habilidades inusitadas para levar os atrapalhados lemmings em segurança!",
+  "id": "sega_lemmings_2_the_tribes",
+  "player_en": "Players love experimenting with wild tools like jetpacks, trampolines, and cannons across inventive themed worlds.",
+  "player_pt": "Jogadores adoram testar ferramentas malucas como mochilas a jato, trampolins e canhões em mundos temáticos criativos.",
+  "pub": "Psygnosis",
+  "reception_en": "Praised for dramatically expanding the original Lemmings formula with dozens of creative abilities and distinct tribe themes, though some missed the tight simplicity of the first game.",
+  "reception_pt": "Elogiado por expandir drasticamente a fórmula de Lemmings com dezenas de habilidades novas e tribos temáticas, embora alguns tenham sentido falta da simplicidade do original.",
+  "sources": "Libretro DB · Wikipedia (Lemmings 2: The Tribes) · Wikipedia PT",
+  "story_en": "DMA Design's ambitious 1994 Mega Drive follow-up splits the tiny green-haired critters into 12 themed tribes—from Polar and Space to Circus and Egyptian—each tackling ten puzzle stages. With 51 new abilities ranging from hang-gliders and bazookas to sand-pourers, players must keep their tribe alive to reunite the pieces of a shattered talisman.",
+  "story_pt": "A ambiciosa sequência da DMA Design no Mega Drive divide os bichinhos de cabelo verde em 12 tribos temáticas — como Polar, Espacial, Circo e Egípcia —, cada uma com dez fases. Com 51 habilidades inéditas, incluindo asa-delta, bazuca e prancha de surfe, o objetivo é salvar o máximo de lemmings para reunir os fragmentos de um talismã.",
+  "trivia_en": "Lemmings 2 ballooned the original game's eight skills to 51, introducing comical physics toys like fans, trampolines, and kayaks.",
+  "trivia_pt": "Lemmings 2 saltou das 8 habilidades do jogo original para nada menos que 51 ferramentas cômicas, incluindo ventiladores, trampolins e caiaques.",
+  "x_to_y": [
+    {
+      "game": "Lemmings",
+      "reason_en": "The timeless 1991 puzzle hit that started the franchise with eight essential survival skills.",
+      "reason_pt": "O clássico absoluto de 1991 que deu origem à série com oito habilidades essenciais.",
+      "type": "series"
+    },
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Another brain-teasing 16-bit puzzle-platformer built around coordinating distinct character abilities.",
+      "reason_pt": "Outro quebra-cabeça de plataforma em 16 bits focado em combinar habilidades distintas para avançar.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Lemmings 2 - The Tribes",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

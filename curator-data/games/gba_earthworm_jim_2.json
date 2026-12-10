@@ -1,0 +1,37 @@
+{
+  "dev": "Super Empire / Shiny Entertainment",
+  "genre": "Platform / Run and gun",
+  "hook_en": "Team up with slimy sidekick Snott for blind-puppy rescues, trivia quizzes, and surreal run-and-gun mayhem on GBA.",
+  "hook_pt": "Conte com o gosmento Snott para salvar cachorrinhos, responder quizzes e encarar tiroteios surreais no GBA.",
+  "id": "gba_earthworm_jim_2",
+  "player_en": "Adored for its inventive, genre-bending stages in 1995, though retro purists criticize the 2002 GBA conversion for audio bugs and sluggish performance.",
+  "player_pt": "Adorado pelas fases criativas que misturam gêneros desde 1995, embora puristas critiquem a conversão de GBA de 2002 por falhas de som e lentidão.",
+  "pub": "Majesco",
+  "reception_en": "Whereas the 1995 Mega Drive and SNES original drew strong praise for humor and variety, the 2002 GBA port met largely negative reviews for technical compromises.",
+  "reception_pt": "Enquanto o original de 1995 para Mega Drive e SNES recebeu muitos elogios pelo humor e variedade, o port de GBA de 2002 teve recepção majoritariamente negativa por problemas técnicos.",
+  "release_date": "2002-06-18",
+  "sources": "Libretro DB · Wikipedia (Earthworm Jim 2) · Wikipedia PT",
+  "story_en": "Originally developed by Shiny Entertainment in 1995, Earthworm Jim 2 pushed absurdity further with Snott-grappling, cow-carrying, and shoot-'em-up detours to save Princess What's-Her-Name from Psy-Crow. Majesco released this Game Boy Advance conversion by Super Empire in 2002, packing the full eccentric campaign onto a handheld cart.",
+  "story_pt": "Desenvolvido originalmente pela Shiny Entertainment em 1995, Earthworm Jim 2 elevou o absurdo com fases de tiro, agarrões com Snott e desafios para salvar a Princesa Qual-é-o-Nome-Dela de Psy-Crow. A Majesco lançou em 2002 esta conversão de GBA pela Super Empire levando toda a campanha excêntrica ao portátil.",
+  "trivia_en": "In one unforgettable stage, players pilot an anthropomorphic blind cave salamander through intestinal tunnels to classical music.",
+  "trivia_pt": "Em uma das fases mais lembradas, o jogador controla uma salamandra cega por túneis orgânicos ao som de música clássica.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "The 1994 original that introduced Jim's robotic super-suit and slapstick boss fights.",
+      "reason_pt": "O original de 1994 que apresentou o traje espacial de Jim e chefes cômicos.",
+      "type": "series"
+    },
+    {
+      "game": "Metal Slug Advance",
+      "reason_en": "Tightly engineered GBA run-and-gun action if you want silky-smooth handheld sprite chaos.",
+      "reason_pt": "Ação run-and-gun impecável no GBA para quem busca tiroteio 2D super fluido no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Earthworm Jim 2",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

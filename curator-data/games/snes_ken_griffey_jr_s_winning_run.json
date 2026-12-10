@@ -1,0 +1,43 @@
+{
+  "dev": "Rare",
+  "genre": "Sports",
+  "hook_en": "Swing for the fences with Donkey Kong Country-style 3D visuals and full Major League rosters in Rare's 1996 SNES send-off!",
+  "hook_pt": "Rebata para fora do estádio com visuais 3D ao estilo Donkey Kong Country e elencos completos da liga neste clássico tardio da Rare!",
+  "id": "snes_ken_griffey_jr_s_winning_run",
+  "player_en": "Players love its smooth pitching duel, crisp ACM graphics, and real-player rosters, though fans remain split over whether its hitting feels as punchy as the 1994 original.",
+  "player_pt": "Jogadores elogiam o duelo fluido de arremessos, os gráficos pré-renderizados caprichados e os elencos reais, embora os fãs ainda debatam se a rebatida supera a do original de 1994.",
+  "pub": "Nintendo",
+  "reception_en": "Critics praised Rare's 1996 sequel for bringing Silicon Graphics pre-rendered stadiums and MLBPA-licensed players to the SNES, making it a standout late-generation sports release.",
+  "reception_pt": "A crítica elogiou a sequência de 1996 da Rare por levar estádios pré-renderizados em Silicon Graphics e jogadores licenciados pela MLBPA ao SNES, destacando-a no fim da geração.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Wikipedia (Ken Griffey Jr.'s Winning Run)",
+  "story_en": "Developed by Rare and published by Nintendo in 1996, Ken Griffey Jr.'s Winning Run followed up Software Creations' 1994 hit with a complete visual overhaul using Advanced Computer Modelling (ACM). With both MLB and MLBPA licenses secured, players could finally guide real-life mid-90s superstars through full seasons and All-Star matchups.",
+  "story_pt": "Desenvolvido pela Rare e publicado pela Nintendo em 1996, Ken Griffey Jr.'s Winning Run sucedeu o sucesso de 1994 com uma reformulação visual completa usando modelagem ACM. Agora com as licenças da MLB e da MLBPA, os jogadores finalmente podiam controlar astros reais de meados dos anos 90 em temporadas completas.",
+  "trivia_en": "In typical Rare fashion, the game includes cheeky easter eggs—including an arcade-style space shooter mini-game hidden inside the cartridge.",
+  "trivia_pt": "No melhor estilo da Rare, o cartucho esconde segredos curiosos, incluindo até um minigame secreto de tiro espacial escondido nos menus.",
+  "x_to_y": [
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "The beloved 1994 original prized for its lightning-fast arcade-style batting feel.",
+      "reason_pt": "O adorado original de 1994, famoso pela sensação ágil e direta nas rebatidas.",
+      "type": "series"
+    },
+    {
+      "game": "Major League Baseball Featuring Ken Griffey Jr.",
+      "reason_en": "Carried the franchise forward onto the Nintendo 64 two years later.",
+      "reason_pt": "Levou a franquia adiante para o Nintendo 64 dois anos depois.",
+      "type": "series"
+    },
+    {
+      "game": "Frank Thomas Big Hurt Baseball",
+      "reason_en": "Another late-era 16-bit baseball contender featuring digitized star visuals and full-season depth.",
+      "reason_pt": "Outro concorrente tardio do beisebol em 16 bits com visual digitalizado e modo temporada completo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Ken Griffey Jr.'s Winning Run",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

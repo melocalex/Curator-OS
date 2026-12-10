@@ -1,0 +1,37 @@
+{
+  "dev": "Mass Media",
+  "genre": "Compilation",
+  "hook_en": "Relive Namco's golden arcade hits—Pac-Man, Galaga, and Dig Dug—in a crisp GBA launch classic.",
+  "hook_pt": "Reviva clássicos de ouro da Namco — como Pac-Man, Galaga e Dig Dug — na estreia do GBA.",
+  "id": "gba_south_dream_palace_classic_museum",
+  "player_en": "Arcade purists keep it in rotation as an effortless pocket fix for Pac-Man and Galaga, praising its authentic sound and crisp scaling options.",
+  "player_pt": "Puristas de arcade mantêm o cartucho à mão para doses rápidas de Pac-Man e Galaga no bolso, elogiando o som fiel e as opções de tela.",
+  "pub": "Namco",
+  "reception_en": "Well received at the GBA's North American launch as an essential, affordable slice of arcade history, even if players wished for extra bonus museum trivia.",
+  "reception_pt": "Bem recebido no lançamento americano do GBA como uma fatia essencial e acessível da história dos arcades, mesmo sem tantos extras de museu.",
+  "release_date": "2001-06-11",
+  "sources": "Curator OS GBA Catalog · Namco Museum (GBA) release history",
+  "story_en": "Wait behind the literal Chinese translation \"South Dream Palace\" (Namco) and you'll find Namco Museum, a June 2001 North American GBA launch title developed by Mass Media. Packing five timeless coin-ops—Pac-Man, Ms. Pac-Man, Galaga, Galaxian, and Dig Dug (plus Pole Position)—it became one of the Game Boy Advance's best-selling compilations.",
+  "story_pt": "Por trás da tradução literal chinesa de \"Namco\" como \"South Dream Palace\" está Namco Museum, título de lançamento do GBA na América do Norte em junho de 2001 pela Mass Media. Reunindo cinco fliperamas imortais — Pac-Man, Ms. Pac-Man, Galaga, Galaxian, Dig Dug e Pole Position —, tornou-se uma das coletâneas mais vendidas do portátil.",
+  "trivia_en": "In Chinese, Namco (ナムコ) is written as 南夢宮 (\"Southern Dream Palace\"), turning Namco Museum into one of the funniest literal catalog translations in retro archives.",
+  "trivia_pt": "Em chinês, o nome Namco é escrito como 南夢宮 (\"Palácio dos Sonhos do Sul\"), transformando Namco Museum em uma das traduções literais mais divertidas dos acervos retrô.",
+  "x_to_y": [
+    {
+      "game": "Pac-Man Collection",
+      "reason_en": "Dedicated GBA Pac-Man anthology featuring Pac-Attack and Pac-Mania.",
+      "reason_pt": "Coletânea dedicada a Pac-Man no GBA incluindo Pac-Attack e Pac-Mania.",
+      "type": "series"
+    },
+    {
+      "game": "Konami Collector's Series: Arcade Advanced",
+      "reason_en": "Companion GBA arcade museum packing Frogger, Contra-era classics, and Gradius roots.",
+      "reason_pt": "Coletânea rival de fliperamas no GBA com clássicos marcantes da Konami.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "South Dream Palace Classic Museum",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

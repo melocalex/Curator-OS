@@ -1,0 +1,36 @@
+{
+  "dev": "Electronic Arts",
+  "genre": "Platform",
+  "hook_en": "Explore an unreleased 1994 Electronic Arts Genesis prototype set inside a monster-filled high school.",
+  "hook_pt": "Explore um protótipo inédito da Electronic Arts de 1994 ambientado em um colégio infestado de monstros.",
+  "id": "sega_zombie_high",
+  "player_en": "Prototype hunters enjoy peeking at EA's unfinished undead schoolyard levels and '90s teen-horror art.",
+  "player_pt": "Caçadores de protótipos curtem explorar as fases inacabadas desse colégio de mortos-vivos e o visual de terror adolescente dos anos 90.",
+  "pub": "Electronic Arts",
+  "reception_en": "Never commercially released, so it received no contemporary reviews and survives solely as a preserved prototype.",
+  "reception_pt": "Nunca foi lançado comercialmente, portanto não teve críticas na época e sobrevive apenas como protótipo preservado.",
+  "sources": "Libretro DB",
+  "story_en": "Developed under Electronic Arts in 1994, Zombie High was a Sega Genesis action-platformer that was ultimately cancelled before hitting store shelves. Preserved prototype builds reveal a campy teen-horror premise where students battle zombies and ghouls across school hallways.",
+  "story_pt": "Desenvolvido pela Electronic Arts em 1994, Zombie High foi um jogo de ação e plataforma para Mega Drive cancelado antes de chegar às lojas. Versões protótipo preservadas revelam uma premissa de terror adolescente na qual estudantes enfrentam zumbis e monstros pelos corredores da escola.",
+  "trivia_en": "Like several cancelled mid-'90s Genesis titles, Zombie High escaped oblivion thanks to archival prototype cartridge dumps.",
+  "trivia_pt": "Como outros projetos cancelados do Mega Drive nos anos 90, Zombie High escapou do esquecimento graças ao resgate de cartuchos protótipo.",
+  "x_to_y": [
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Released 16-bit co-op B-movie horror classic starring teens vs. zombies.",
+      "reason_pt": "Clássico lançado em 16 bits com adolescentes enfrentando zumbis em clima de filme B.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Haunting Starring Polterguy",
+      "reason_en": "Quirky EA Genesis spooky comedy starring a mischievous ghost.",
+      "reason_pt": "Comédia sobrenatural irreverente da EA no Mega Drive estrelada por um fantasma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Zombie High",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

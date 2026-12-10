@@ -1,0 +1,36 @@
+{
+  "dev": "Manley & Associates",
+  "genre": "Platformer",
+  "hook_en": "The European and alternate SNES release of Pink Goes to Hollywood brings jazzy slapstick stealth across spoofed movie sets.",
+  "hook_pt": "A edição alternativa e europeia de Pink Goes to Hollywood no SNES leva o humor pastelão e jazzístico da Pantera aos estúdios de cinema.",
+  "id": "snes_pink_panther",
+  "player_en": "Collectors note it primarily as the simplified regional title of Pink Goes to Hollywood, retaining the same movie-lot platforming challenge.",
+  "player_pt": "Colecionadores identificam este título como a variante regional de Pink Goes to Hollywood, mantendo os mesmos desafios pelos sets de filmagem.",
+  "pub": "Tecmagik",
+  "reception_en": "Shared the same critical standing as Pink Goes to Hollywood, winning fans for its animated flair while demanding patience with tight platform timing.",
+  "reception_pt": "Teve a mesma recepção de Pink Goes to Hollywood, conquistando fãs pelo charme animado enquanto exigia paciência nos saltos mais apertados.",
+  "sources": "Libretro DB",
+  "story_en": "Released in 1994 under the shortened Pink Panther banner on certain PAL and database listings, this Manley & Associates platformer is the regional counterpart to Pink Goes to Hollywood. Players guide the silent feline through genre-themed movie sets using spring shoes, disguises, and slapstick tricks while dodging Inspector Clouseau.",
+  "story_pt": "Lançado em 1994 sob o título reduzido Pink Panther em registros europeus e catálogos, este jogo de plataforma da Manley & Associates corresponde à edição regional de Pink Goes to Hollywood. A Pantera percorre sets de diferentes gêneros cinematográficos usando molas, disfarces e truques de desenho animado para fugir do Inspetor Clouseau.",
+  "trivia_en": "Catalog databases often pair this 1994 Manley & Associates release alongside the unrelated 1988 Amiga game of the same name due to their identical title.",
+  "trivia_pt": "Catálogos automáticos costumam confundir esta versão de 1994 da Manley & Associates com o jogo homônimo de Amiga lançado em 1988, que são obras completamente diferentes.",
+  "x_to_y": [
+    {
+      "game": "Pink Goes to Hollywood",
+      "reason_en": "The North American SNES release of the exact same Manley & Associates platformer.",
+      "reason_pt": "A edição norte-americana do mesmo jogo de plataforma da Manley & Associates no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Bugs Bunny Rabbit Rampage",
+      "reason_en": "Another mid-'90s SNES slapstick cartoon adventure bursting with classic animation gags.",
+      "reason_pt": "Outra aventura cartunesca dos anos 90 no SNES cheia de piadas visuais clássicas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pink Panther",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

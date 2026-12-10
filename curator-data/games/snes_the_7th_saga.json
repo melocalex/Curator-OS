@@ -1,0 +1,36 @@
+{
+  "dev": "Produce!",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Choose from seven unique apprentices and watch your rivals roam the map in Enix's brutal RPG.",
+  "hook_pt": "Escolha um entre sete aprendizes e enfrente seus próprios rivais pelo mapa neste RPG implacável da Enix.",
+  "id": "snes_the_7th_saga",
+  "player_en": "Retro RPG fans revere its eerie atmosphere and rival system while sharing war stories about its notorious Western difficulty.",
+  "player_pt": "Fãs de RPG retrô reverenciam a atmosfera sombria e o sistema de rivais, sempre lembrando da dificuldade brutal na versão ocidental.",
+  "pub": "Enix",
+  "reception_en": "Praised at launch for its innovative radar system and playable character diversity, though Western players quickly noticed its punishing combat spike.",
+  "reception_pt": "Elogiado no lançamento pelo sistema inovador de radar e diversidade de protagonistas, embora jogadores ocidentais tenham sentido o salto punitivo na dificuldade.",
+  "sources": "Wikipedia (The 7th Saga) · Wikipedia PT",
+  "story_en": "Developed by Produce! and published by Enix for the SNES in 1993, The 7th Saga casts you as one of seven warriors—including a human, elf, dwarf, robot, demon, and alien—hunting seven mystical runes across Ticondera. A crystal radar tracks hidden foes and rival apprentices who can join your party or duel you along the way.",
+  "story_pt": "Desenvolvido pela Produce! e publicado pela Enix para SNES em 1993, The 7th Saga permite escolher entre sete guerreiros — incluindo humano, elfo, anão, robô, demônio e alienígena — em busca de sete runas místicas por Ticondera. Um radar de cristal rastreia inimigos e os demais aprendizes, que podem se unir a você ou desafiá-lo.",
+  "trivia_en": "A scaling oversight in the North American localization slashed players' stat gains per level compared to Japanese release Elnard, making Western boss fights infamously brutal.",
+  "trivia_pt": "Um erro de balanceamento na localização americana reduziu os ganhos de atributos por nível em comparação ao original japonês Elnard, tornando o jogo famoso pela dificuldade extrema no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "Mystic Ark",
+      "reason_en": "Produce!'s Japanese spiritual successor expanding the quirky fantasy tone.",
+      "reason_pt": "Sucessor espiritual japonês da Produce! que expande o estilo fantástico peculiar.",
+      "type": "series"
+    },
+    {
+      "game": "Lufia & the Fortress of Doom",
+      "reason_en": "Fellow 1993 SNES turn-based RPG packed with classic dungeon crawling.",
+      "reason_pt": "Outro RPG por turnos de 1993 no SNES repleto de masmorras clássicas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The 7th Saga",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

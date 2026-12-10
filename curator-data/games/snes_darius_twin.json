@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Action",
+  "hook_en": "Team up with a wingman to blast robotic sea monsters in Taito's first home-built 16-bit Darius adventure.",
+  "hook_pt": "Voe em dupla para destruir monstros marinhos robóticos na primeira aventura original de Darius nos 16 bits.",
+  "id": "snes_darius_twin",
+  "player_en": "Co-op shmup fans cherish its accessible difficulty curve, catchy Zuntata-inspired synth tracks, and classic dual-ship teamwork.",
+  "player_pt": "Fãs de shmups cooperativos curtem a dificuldade equilibrada, a trilha sintetizada contagiante e o trabalho em equipe com duas naves.",
+  "pub": "Taito",
+  "reception_en": "Appreciated at launch as an inviting, colorful early SNES shooter, even if arcade purists noted less intense bullet patterns than Darius II.",
+  "reception_pt": "Bem aceito no lançamento como um shooter colorido e convidativo no início do SNES, embora veteranos notassem ritmo mais brando que nos fliperamas.",
+  "sources": "Libretro DB · Wikipedia (Darius Twin)",
+  "story_en": "Developed and published by Taito in 1991 exclusively for the Super Nintendo, Darius Twin was the first entry in the series built from the ground up for a home console. Continuing the war against the Belser Empire, two players pilot Proco and Tiat's Silver Hawks across 12 stages capped by iconic mechanical fish and crustacean bosses. Its steady power-up system lets players carry collected upgrades between lives, making it unusually welcoming for newcomers.",
+  "story_pt": "Desenvolvido e publicado pela Taito em 1991 exclusivamente para o Super Nintendo, Darius Twin foi o primeiro jogo da franquia criado do zero para consoles domésticos. Na luta contra o Império Belser, até dois jogadores pilotam as naves de Proco e Tiat por 12 fases culminando em chefes mecânicos marinhos clássicos. Como as melhorias permanentes são preservadas ao perder vidas, o título é bastante acolhedor para iniciantes.",
+  "trivia_en": "Darius Twin includes a secret invincibility-style power boost code on the title screen and keeps your laser/wave weapon upgrades even after losing a ship, a rarity in 1990s shmups.",
+  "trivia_pt": "Ao contrário da maioria dos shmups dos anos 1990, Darius Twin permite manter boa parte dos upgrades de armas mesmo após perder uma nave.",
+  "x_to_y": [
+    {
+      "game": "Darius Force",
+      "reason_en": "The 1993 SNES sequel trading co-op for three distinct Silver Hawk fighters.",
+      "reason_pt": "A continuação de 1993 no SNES que troca o co-op por três naves diferentes.",
+      "type": "series"
+    },
+    {
+      "game": "Super R-Type",
+      "reason_en": "Another early-1991 horizontal SNES shmup boasting towering alien biomechanical bosses.",
+      "reason_pt": "Outro shooter horizontal de 1991 no SNES repleto de chefes alienígenas gigantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Darius Twin",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

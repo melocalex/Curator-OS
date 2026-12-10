@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action",
+  "hook_en": "Guide hero Landau across sprawling, non-linear fantasy realms with sword and bow to vanquish the evil dark lord Ragel.",
+  "hook_pt": "Guie o herói Landau por reinos de fantasia não lineares com espada e arco para derrotar o senhor das trevas Ragel.",
+  "id": "SMS_lord_of_sword",
+  "player_en": "Cult explorers love its moody medieval world and open-ended questing, though nearly everyone warns that cryptic clues and stiff platforming require a guide.",
+  "player_pt": "Exploradores cult curtem o clima medieval sombrio e o mapa aberto, embora quase todos recomendem um guia diante das pistas enigmáticas e saltos rígidos.",
+  "pub": "Sega",
+  "reception_en": "A polarizing early Sega action-RPG: admired for ambitious non-linear scale and atmosphere, yet knocked for punishing blind leaps and obscure progression.",
+  "reception_pt": "Um RPG de ação polarizador do início da Sega: admirado pela ambição não linear e atmosfera, mas criticado por saltos difíceis e progressão obscura.",
+  "sources": "Libretro DB",
+  "story_en": "Released by Sega in 1988, Lord of Sword blends side-scrolling melee combat with light RPG exploration as warrior Landau seeks to restore peace to Balalaika. Players choose between sword slashes and bow shots while navigating branching forests, ruins, and towns, questioning villagers for clues—though hidden paths and strict traps make survival unforgiving.",
+  "story_pt": "Lançado pela Sega em 1988, Lord of Sword mistura combate lateral com exploração de RPG na pele do guerreiro Landau para restaurar a paz em Balalaika. Alternando entre espada e arco por florestas, ruínas e vilarejos, o jogador conversa com habitantes em busca de pistas—mas armadilhas e caminhos ocultos tornam a jornada implacável.",
+  "trivia_en": "Hold down the attack button to unleash a fierce upward slash—essential for hitting flying pests and certain towering bosses!",
+  "trivia_pt": "Segurar o botão de ataque libera um corte vertical para cima—indispensável para acertar criaturas voadoras e chefes altos!",
+  "x_to_y": [
+    {
+      "game": "Ys: The Vanished Omens (SMS)",
+      "reason_en": "A far smoother, universally adored Master System action-RPG epic with unforgettable music.",
+      "reason_pt": "Um épico de RPG de ação muito mais fluido e adorado no Master System, com trilha inesquecível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SpellCaster (SMS)",
+      "reason_en": "Combines 8-bit Sega side-scrolling demon battles with deep fantasy adventure choices.",
+      "reason_pt": "Combina combates laterais contra demônios e exploração de aventura no Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1988",
+  "title": "Lord of Sword",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

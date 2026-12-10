@@ -1,0 +1,36 @@
+{
+  "dev": "Technos Japan",
+  "genre": "Sports / Soccer",
+  "hook_en": "Bend physics with outrageous super shots and bone-crunching tackles in Kunio-kun's chaotic arcade soccer!",
+  "hook_pt": "Desafie a física com superchutes absurdos e carrinhos sem piedade no futebol caótico de Kunio-kun!",
+  "id": "sega_nekketsu_koukou_dodgeball_bu_soccer_hen_md",
+  "player_en": "Import fans adore its slapstick facial expressions, crazy field hazards, and riotous couch multiplayer.",
+  "player_pt": "Fãs de importados adoram as caretas cômicas, os gramados malucos e a bagunça garantida no multiplayer de sofá.",
+  "pub": "Palsoft",
+  "reception_en": "Cherished by Kunio-kun fans as a lively, faithful 16-bit upgrade to the beloved Famicom soccer spin-off (released on NES as Nintendo World Cup).",
+  "reception_pt": "Querido pelos fãs de Kunio-kun como uma evolução animada em 16 bits do clássico futebol do Famicom (lançado no NES como Nintendo World Cup).",
+  "sources": "Libretro DB",
+  "story_en": "Published in Japan by Palsoft from Technōs Japan's cult hit, Nekketsu Kōkō Dodgeball-bu: Soccer Hen MD trades realistic FIFA rules for pure Kunio-kun slapstick mayhem. Players guide Nekketsu High's scrappy squad through muddy pitches and icy fields, knocking opponents flying with sliding tackles and unleashing gravity-defying super kicks.",
+  "story_pt": "Publicado no Japão pela Palsoft a partir do sucesso da Technōs Japan, Nekketsu Kōkō Dodgeball-bu: Soccer Hen MD troca as regras sérias pelo caos cômico da turma do Kunio-kun. Você comanda o time colegial em campos lamacentos e escorregadios, derrubando rivais com carrinhos e disparando superchutes que desafiam a gravidade.",
+  "trivia_en": "The earlier 8-bit Famicom original was localized in North America and Europe with modified sprites as Nintendo World Cup.",
+  "trivia_pt": "O jogo original de 8 bits no Famicom foi adaptado no Ocidente para o NES com sprites alterados sob o nome Nintendo World Cup.",
+  "x_to_y": [
+    {
+      "game": "Nintendo World Cup",
+      "reason_en": "The 8-bit NES localization of the same hilarious Technōs Japan soccer hit.",
+      "reason_pt": "A famosa versão localizada para NES do mesmo sucesso hilário de futebol da Technōs Japan.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man: The Wily Wars / Mega Bomberman",
+      "reason_en": "If you want chaotic, laugh-out-loud Japanese couch multiplayer on the Mega Drive, Mega Bomberman fits right in.",
+      "reason_pt": "Para partidas locais caóticas e hilárias no Mega Drive, Mega Bomberman combina perfeitamente.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Nekketsu Koukou Dodgeball-bu - Soccer Hen MD",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

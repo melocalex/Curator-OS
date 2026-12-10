@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "RPG",
+  "hook_en": "Uncover a dark conspiracy with Ryu and Bow, build your own TownShip, and fuse Shamans in this GBA RPG classic!",
+  "hook_pt": "Desvende uma conspiração sombria com Ryu e Bow, erga sua própria vila e funda Xamãs neste clássico RPG do GBA!",
+  "id": "gba_breath_of_fire_ii",
+  "player_en": "Longtime fans celebrate its memorable party cast, Shaman fusion system, and more generous XP/Zenny rewards in the GBA release.",
+  "player_pt": "Fãs de longa data celebram o elenco marcante, o sistema de fusão com Xamãs e os ganhos mais generosos de XP e dinheiro no GBA.",
+  "pub": "Capcom",
+  "reception_en": "Praised for its richer story and GBA quality-of-life boosts, though critics noted the 1994 English script remained famously rough.",
+  "reception_pt": "Elogiado pela trama mais madura e melhorias de ritmo no GBA, apesar de manter a famosa tradução inglesa truncada de 1994.",
+  "sources": "Libretro DB · Wikipedia (Breath of Fire II) · Wikipedia PT",
+  "story_en": "Originally debuting on SNES in 1994, Breath of Fire II came to Game Boy Advance via Capcom in 2001/2002 with boosted experience/money rates, a dash button, and Link Cable item sharing. Set 500 years after the original, it follows orphaned ranger Ryu Bateson and his friend Bow as they confront a sinister church while recruiting residents to grow their customizable TownShip.",
+  "story_pt": "Lançado originalmente no SNES em 1994, Breath of Fire II chegou ao GBA pela Capcom em 2001/2002 com mais XP e dinheiro nas batalhas, botão de corrida e troca de itens via cabo link. Ambientado 500 anos após o primeiro jogo, acompanha o órfão Ryu Bateson e seu amigo Bow enfrentando uma igreja sinistra enquanto constroem a vila TownShip.",
+  "trivia_en": "Depending on which carpenters you hire for TownShip, your base transforms visually into distinct architectural styles and unlocks secret shops.",
+  "trivia_pt": "Dependendo dos carpinteiros contratados para a TownShip, sua base muda completamente de arquitetura e libera lojas secretas.",
+  "x_to_y": [
+    {
+      "game": "Breath of Fire",
+      "reason_en": "Play the 2001 GBA port of the original game to see where the Light Dragon lore begins.",
+      "reason_pt": "Jogue o primeiro capítulo no GBA para conhecer a origem da mitologia do Dragão da Luz.",
+      "type": "series"
+    },
+    {
+      "game": "Lufia: The Ruins of Lore",
+      "reason_en": "Another heartfelt, old-school GBA turn-based RPG featuring monster companions and dungeon puzzles.",
+      "reason_pt": "Outro RPG por turnos nostálgico no GBA com companheiros de batalha e boas masmorras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Breath of Fire II",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

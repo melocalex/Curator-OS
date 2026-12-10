@@ -1,0 +1,36 @@
+{
+  "dev": "DC Studios",
+  "genre": "Racing",
+  "hook_en": "Tear down wacky Cartoon Network tracks as Courage, Johnny Bravo, and Ed in this Chinese-titled GBA kart racer!",
+  "hook_pt": "Acelere em pistas malucas com Coragem, Johnny Bravo e Du neste jogo de kart do Cartoon Network no GBA!",
+  "id": "gba_cartoon_net_high_speed_brake",
+  "player_en": "Players recall its colorful character sprites and breezy kart cups as a fun slice of early-2000s Cartoon Network nostalgia.",
+  "player_pt": "Jogadores lembram dos sprites coloridos e copas descontraídas como uma boa dose de nostalgia do Cartoon Network dos anos 2000.",
+  "pub": "Majesco",
+  "reception_en": "Received modest marks as a simple, accessible Mode-7-style kart racer aimed primarily at younger fans of the channel.",
+  "reception_pt": "Recebeu notas modestas como um jogo de kart simples e acessível no estilo Mode 7, voltado sobretudo aos fãs mais jovens do canal.",
+  "sources": "Retro ROM Catalog · Cartoon Network Speedway",
+  "story_en": "\"Cartoon Net - High Speed Brake\" translates the Chinese ROM title for Cartoon Network Speedway (2003), developed by DC Studios and published by Majesco. Twelve racers from shows like Johnny Bravo, Courage the Cowardly Dog, and Sheep in the Big City speed across Mode-7-style circuits armed with cartoon power-ups.",
+  "story_pt": "\"Cartoon Net - High Speed Brake\" traduz o título chinês de Cartoon Network Speedway (2003), feito pela DC Studios e publicado pela Majesco. Doze corredores de séries como Johnny Bravo, Coragem, o Cão Covarde e Carneiro na Cidade Grande disputam pistas no estilo Mode 7 usando itens cômicos.",
+  "trivia_en": "Sheep in the Big City—one of Cartoon Network's shortest-lived cult shows—made a rare playable video game appearance on its roster.",
+  "trivia_pt": "Carneiro na Cidade Grande, um dos desenhos cult mais curtos do canal, ganhou aqui uma rara aparição jogável.",
+  "x_to_y": [
+    {
+      "game": "Cartoon Network: Block Party",
+      "reason_en": "Brings the same Cartoon Network favorites onto a minigame board on GBA.",
+      "reason_pt": "Leva os mesmos personagens queridos do Cartoon Network para um tabuleiro de minigames no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Konami Krazy Racers",
+      "reason_en": "Delivers tighter, deeper Mode-7 kart racing mechanics on Game Boy Advance.",
+      "reason_pt": "Entrega mecânicas de corrida de kart ainda mais precisas e profundas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Cartoon net - high speed brake",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

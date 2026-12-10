@@ -1,0 +1,37 @@
+{
+  "dev": "Velez & Dubail",
+  "genre": "Platform",
+  "hook_en": "Join Astérix and Obélix across Gaul in a lush European quest to rescue their missing dog Idéfix.",
+  "hook_pt": "Acompanhe Astérix e Obélix pela Gália nesta bela aventura europeia para resgatar o cãozinho Idéfix.",
+  "id": "gb_asterix_sur_la_trace_d_idefix",
+  "player_en": "Highly regarded among European GBC fans for Velez & Dubail's crisp pixel art and smooth character switching.",
+  "player_pt": "Muito admirado entre fãs europeus de GBC pela pixel art nítida da Velez & Dubail e pela troca fluida entre personagens.",
+  "pub": "Infogrames",
+  "reception_en": "Warmly received in Europe for faithfully capturing the humor and look of Uderzo and Goscinny's beloved comics.",
+  "reception_pt": "Bem recebido na Europa por capturar com fidelidade o humor e o traço das histórias em quadrinhos de Goscinny e Uderzo.",
+  "release_date": "2000",
+  "sources": "Infogrames Europe Catalog · French/European GBC Archives",
+  "story_en": "Released exclusively in Europe in 2000 for the Game Boy Color (also known in English territories as Asterix: Search for Dogmatix), this platformer was crafted by French studio Velez & Dubail for Infogrames. Players alternate between agile Astérix and powerhouse Obélix, knocking out Roman patrols and sipping magic potion while tracking down their kidnapped pup Idéfix.",
+  "story_pt": "Lançado exclusivamente na Europa em 2000 para Game Boy Color, este jogo de plataforma foi criado pelo estúdio francês Velez & Dubail para a Infogrames. Os jogadores alternam entre o ágil Astérix e o forte Obélix, derrubando patrulhas romanas e usando a poção mágica enquanto seguem o rastro de Idéfix.",
+  "trivia_en": "Idéfix (known as Dogmatix in English translations) is Obélix's tiny white terrier who famously cries whenever a tree is uprooted.",
+  "trivia_pt": "Idéfix (Ideiafix nas edições em português dos quadrinhos) é o pequeno cãozinho inseparável de Obélix que chora sempre que uma árvore é derrubada.",
+  "x_to_y": [
+    {
+      "game": "The Adventures of the Smurfs (GBC)",
+      "reason_en": "Another vibrant 2000 European comic adaptation by Velez & Dubail.",
+      "reason_pt": "Outra adaptação vibrante de quadrinhos europeus feita pela Velez & Dubail em 2000.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Asterix (GB)",
+      "reason_en": "Bit Managers' classic monochrome Game Boy outing for the indomitable Gauls.",
+      "reason_pt": "A aventura clássica anterior dos irredutíveis gauleses no Game Boy monocromático.",
+      "type": "series"
+    }
+  ],
+  "year": "2000",
+  "title": "Asterix - Sur la Trace D'Idefix",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

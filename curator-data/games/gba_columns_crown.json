@@ -1,0 +1,43 @@
+{
+  "dev": "WOW Entertainment",
+  "genre": "Puzzle",
+  "hook_en": "Stack shimmering trios of jewels and unleash classic Sega puzzle magic on the Game Boy Advance.",
+  "hook_pt": "Empilhe trios de joias brilhantes e reviva a mágica clássica da Sega no Game Boy Advance.",
+  "id": "gba_columns_crown",
+  "player_en": "Puzzle fans praise it as a crisp, dependable handheld entry ideal for short commutes and head-to-head Link Cable matches.",
+  "player_pt": "Fãs de quebra-cabeça elogiam o título como uma opção portátil ágil e confiável, ótima para partidas rápidas e duelos via cabo Link.",
+  "pub": "Infogrames",
+  "reception_en": "Critics appreciated its polished presentation and multiplayer modes, though some felt the core formula played it too safe next to rival puzzlers.",
+  "reception_pt": "A crítica elogiou o visual caprichado e os modos multijogador, embora parte dela tenha achado a fórmula conservadora perto de concorrentes mais modernos.",
+  "release_date": "2001-12-07",
+  "sources": "Libretro DB · Wikipedia (Columns Crown)",
+  "story_en": "Developed by WOW Entertainment and published by Sega in Japan and Infogrames in the West, Columns Crown brought Sega's falling-jewel classic to the GBA in late 2001. Players rotate vertical trios of colored gems to align three or more in any direction, tackling Arcade, Survival, Flash Columns, and Link Cable versus modes.",
+  "story_pt": "Desenvolvido pela WOW Entertainment e publicado pela Sega no Japão e pela Infogrames no Ocidente, Columns Crown levou o clássico das joias cadentes ao GBA no fim de 2001. Os jogadores giram trios verticais de gemas coloridas para alinhar três ou mais em qualquer direção nos modos Arcade, Survival, Flash Columns e versus.",
+  "trivia_en": "It was later re-released twice in Europe as part of Sega's budget \"2 Games in 1\" twin-pack GBA cartridges.",
+  "trivia_pt": "Mais tarde, o jogo foi relançado duas vezes na Europa em cartuchos econômicos da série \"2 Games in 1\" da Sega para GBA.",
+  "x_to_y": [
+    {
+      "game": "Columns",
+      "reason_en": "The 1990 Sega Genesis and arcade original that established the jewel-matching formula.",
+      "reason_pt": "O clássico original de 1990 nos fliperamas e Mega Drive que consagrou a fórmula de combinar joias.",
+      "type": "series"
+    },
+    {
+      "game": "Puyo Pop",
+      "reason_en": "Another vibrant Sega puzzle staple on GBA with deep chain combos and multiplayer flair.",
+      "reason_pt": "Outro grande clássico de quebra-cabeça da Sega no GBA, com combos profundos e foco no multijogador.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Puzzle Fighter II Turbo",
+      "reason_en": "Pairs color-gem matching with frantic arcade counterattacks on the GBA.",
+      "reason_pt": "Une combinação de gemas coloridas com contra-ataques frenéticos no estilo arcade no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Columns Crown",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

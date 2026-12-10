@@ -1,0 +1,36 @@
+{
+  "dev": "Renovation Products / Telenet Japan",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Step into a Crusades-era action RPG blending top-down town intrigue with fierce side-scrolling blade combat as a Syrian assassin.",
+  "hook_pt": "Embarque em um RPG de ação ambientado nas Cruzadas, misturando exploração de cidades com combates ferozes em progressão lateral na pele de um assassino sírio.",
+  "id": "sega_exile",
+  "player_en": "Retro RPG fans value its unusual historical Middle Eastern setting, punchy swordplay, and brisk arcade-paced dungeon runs.",
+  "player_pt": "Fãs de RPGs retrô valorizam a ambientação histórica incomum no Oriente Médio, os combates ágeis de espada e as masmorras de ritmo dinâmico.",
+  "pub": "Telenet Japan / Renovation Products",
+  "reception_en": "Received solid praise in the early 16-bit era for its distinct historical premise and energetic action, though Western localization trimmed some edgy themes.",
+  "reception_pt": "Recebeu bons elogios na era 16 bits pela premissa histórica distinta e ação energética, embora a localização ocidental tenha suavizado alguns temas polêmicos.",
+  "sources": "Libretro DB · Wikipedia (Exile (1988 video game series))",
+  "story_en": "Exile is a 1991 Mega Drive remake of Telenet Japan's 1988 computer action RPG XZR II, brought to North America by Renovation Products. You guide Sadler through ancient towns in a top-down view before switching to side-scrolling platform combat across temples and fortresses.",
+  "story_pt": "Exile é um remake de 1991 para Mega Drive do RPG de ação XZR II (1988) da Telenet Japan, trazido à América do Norte pela Renovation Products. Você guia Sadler por cidades antigas em visão superior antes de alternar para combates laterais em templos e fortalezas.",
+  "trivia_en": "Originally titled XZR II in Japan, the series sparked localization edits in the West that changed drug-based stat boosters into generic magic potions and tonics.",
+  "trivia_pt": "Originalmente chamado de XZR II no Japão, o jogo teve itens alterados na localização ocidental, transformando estimulantes ligados a drogas em poções e tônicos comuns.",
+  "x_to_y": [
+    {
+      "game": "Exile: Wicked Phenomenon",
+      "reason_en": "Direct Sega CD sequel continuing Sadler's historical action-RPG saga.",
+      "reason_pt": "Sequência direta para Sega CD que dá continuidade à saga de Sadler.",
+      "type": "series"
+    },
+    {
+      "game": "Ys III: Wanderers from Ys",
+      "reason_en": "Features similar side-scrolling action-RPG sword combat on the Genesis.",
+      "reason_pt": "Traz combate de RPG de ação lateral com espada bem parecido no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Exile",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Hit the 16-bit pitch in the global football hit known across Brazil and Latin America as the iconic Super Copa.",
+  "hook_pt": "Entre em campo nos 16 bits no clássico do futebol conhecido em todo o Brasil e América Latina como o lendário Super Copa.",
+  "id": "snes_tony_meola_s_sidekicks_soccer",
+  "player_en": "South American fans remember it fondly as Super Copa—one of the earliest SNES soccer hits before International Superstar Soccer stole the crown.",
+  "player_pt": "Jogadores sul-americanos guardam enorme carinho por sua versão Super Copa — um dos primeiros sucessos de futebol do SNES antes da chegada de International Superstar Soccer.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "Received decent reviews in 1993 for its brisk overhead action and Mode 7-style slanted pitch, though Konami's later soccer titles quickly raised the bar.",
+  "reception_pt": "Teve boas avaliações em 1993 pela ação rápida e pelo gramado inclinado, embora os jogos seguintes da Konami tenham elevado rapidamente o padrão do gênero no console.",
+  "sources": "Libretro DB · Wikipedia (Tony Meola's Sidekicks Soccer)",
+  "story_en": "Developed by Sculptured Software and published by Electro Brain in 1993, Tony Meola's Sidekicks Soccer featured US national goalkeeper Tony Meola on North American shelves while wearing different names around the globe. In Brazil and Latin America it became a rental-shop staple as Super Copa, while Japan saw it endorsed by Brazilian-born star Ruy Ramos as Ramos Ruy no World Wide Soccer. Its angled vertical pitch, indoor arena option, and punchy passes offered lively 16-bit matchdays.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Electro Brain em 1993, Tony Meola's Sidekicks Soccer levava o nome do goleiro norte-americano nos EUA, mas ganhou identidades próprias pelo mundo. No Brasil e na América Latina virou febre nas locadoras como Super Copa, enquanto no Japão foi batizado com o nome do craque brasileiro naturalizado japonês Ruy Ramos. O gramado inclinado, a opção de futebol indoor e os passes rápidos garantiam partidas animadas nos 16 bits.",
+  "trivia_en": "This single SNES cartridge launched under three celebrity/regional titles worldwide: Tony Meola's Sidekicks Soccer (US), Super Copa (Latin America), and Ramos Ruy no World Wide Soccer (Japan).",
+  "trivia_pt": "O mesmo cartucho saiu com três nomes diferentes pelo mundo: Tony Meola's Sidekicks Soccer (EUA), Super Copa (América Latina) e Ramos Ruy no World Wide Soccer (Japão).",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer",
+      "reason_en": "Konami's 1994 SNES juggernaut that soon redefined 16-bit soccer across Brazil and the world.",
+      "reason_pt": "O gigante da Konami de 1994 no SNES que logo redefiniu o futebol 16 bits no Brasil e no mundo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Expands the SNES soccer experience with deeper squads, tactics, and multiplayer mayhem.",
+      "reason_pt": "Eleva o futebol de SNES com elencos maiores, táticas e disputas inesquecíveis em dupla.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tony Meola's Sidekicks Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

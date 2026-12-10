@@ -1,0 +1,36 @@
+{
+  "dev": "Wolf Team",
+  "genre": "Action",
+  "hook_en": "Team up across isometric dungeons as four distinct fantasy heroes to stop an ancient sorceress from plunging the realm into chaos.",
+  "hook_pt": "Aventure-se em cooperação por masmorras isométricas com quatro heróis para impedir o retorno de uma feiticeira maligna.",
+  "id": "snes_arcus_spirits",
+  "player_en": "Action-RPG fans enjoy its co-op dungeon crawling and Motoi Sakuraba's energetic music, though many notice the isometric platform jumps can feel fiddly.",
+  "player_pt": "Fãs de ação e RPG curtem a exploração cooperativa e a trilha enérgica de Motoi Sakuraba, embora os pulos isométricos exijam costume.",
+  "pub": "Sammy",
+  "reception_en": "Noted as a solid conversion of Wolf Team's Arcus Odyssey, earning appreciation for its 16-bit fantasy style while drawing critique for awkward diagonal depth perception.",
+  "reception_pt": "Visto como uma boa conversão de Arcus Odyssey, elogiado pelo estilo de fantasia 16-bit, mas criticado pela noção de profundidade diagonal imprecisa.",
+  "sources": "Libretro DB; Wikipedia (Arcus Odyssey)",
+  "story_en": "Originally launched by Wolf Team in 1991 for Sharp X68000 and Genesis as Arcus Odyssey, the 1993 Super NES port arrived under the title Arcus Spirits in Japan (its planned North American SNES release was cancelled). Up to two players choose between four classes—swordsman, archer, wizard, or valkyrie—slashing through monster-filled isometric stages.",
+  "story_pt": "Lançado pela Wolf Team em 1991 no X68000 e no Mega Drive como Arcus Odyssey, o port de Super NES de 1993 recebeu o nome Arcus Spirits no Japão (sua edição norte-americana de SNES acabou cancelada). Até dois jogadores escolhem entre quatro classes — espadachim, arqueiro, mago ou valquíria — enfrentando hordas em fases isométricas.",
+  "trivia_en": "The soundtrack was co-composed by Motoi Sakuraba, who later created iconic scores for Tales of Phantasia, Star Ocean, and Dark Souls.",
+  "trivia_pt": "A trilha sonora contou com Motoi Sakuraba, futuro compositor de clássicos como Tales of Phantasia, Star Ocean e Dark Souls.",
+  "x_to_y": [
+    {
+      "game": "Arcus Odyssey (Genesis)",
+      "reason_en": "The 1991 Genesis edition localized for North America with the same co-op isometric quest.",
+      "reason_pt": "A edição de 1991 para Mega Drive localizada no Ocidente com a mesma jornada isométrica cooperativa.",
+      "type": "series"
+    },
+    {
+      "game": "Equinox",
+      "reason_en": "Atmospheric SNES isometric dungeon adventure blending puzzles and combat.",
+      "reason_pt": "Aventura isométrica de masmorras no SNES combinando quebra-cabeças e combate.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Arcus Spirits",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

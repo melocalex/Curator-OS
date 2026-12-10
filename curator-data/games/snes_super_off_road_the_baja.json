@@ -1,0 +1,36 @@
+{
+  "dev": "Leland Interactive Media",
+  "genre": "Racing",
+  "hook_en": "Trade arena dirt tracks for a rugged behind-the-wheel sprint across Baja California's deserts, dunes, and rocky canyons.",
+  "hook_pt": "Troque as arenas fechadas por uma corrida veloz em visão traseira pelos desertos, dunas e cânions da Baixa Califórnia.",
+  "id": "snes_super_off_road_the_baja",
+  "player_en": "Players note the bumpy desert terrain and tight time checkpoints give it a tougher, more methodical feel than the original arena racer.",
+  "player_pt": "Jogadores destacam que o terreno acidentado e os postos de controle apertados trazem um desafio bem mais exigente que o original.",
+  "pub": "Tradewest",
+  "reception_en": "Viewed as an ambitious shift in perspective for the franchise, though its choppy scaling and unforgiving obstacles drew mixed reactions next to the arcade classic.",
+  "reception_pt": "Visto como uma mudança ambiciosa de perspectiva na franquia, embora a escala serrilhada e obstáculos duros tenham dividido opiniões frente ao clássico de arena.",
+  "sources": "Libretro DB · Wikipedia (Super Off Road)",
+  "story_en": "Arriving in 1993 as a follow-up to Ivan 'Ironman' Stewart's Super Off Road, The Baja moved the camera behind the truck to tackle point-to-point desert endurance stages. Players navigate sand dunes, cacti, water crossings, and rival buggies while racing against strict checkpoint timers. Between legs, earnings still pay for crucial engine, suspension, and tire upgrades.",
+  "story_pt": "Lançado em 1993 como sucessor de Ivan 'Ironman' Stewart's Super Off Road, The Baja levou a câmera para trás do veículo em etapas longas pelo deserto. É preciso desviar de cactos, cruzar riachos e superar dunas e rivais antes que o cronômetro dos postos de controle zere. Entre os trechos, o dinheiro ganho segue financiando melhorias de motor, suspensão e pneus.",
+  "trivia_en": "Unlike the original Super Off Road, which supported up to four simultaneous players in arcade-style heats, The Baja focused on a solo desert rally experience.",
+  "trivia_pt": "Ao contrário do primeiro Super Off Road para até quatro jogadores na mesma tela, The Baja apostou em um rali individual focado em resistência.",
+  "x_to_y": [
+    {
+      "game": "Super Off Road",
+      "reason_en": "The top-down arcade original that introduced Ivan Stewart's truck upgrades and nitro chaos.",
+      "reason_pt": "O clássico original de visão superior que consagrou as melhorias de caminhonete e o caos com nitro.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gear 2",
+      "reason_en": "Shares the behind-the-car 16-bit racing perspective and between-race parts upgrade loop.",
+      "reason_pt": "Compartilha a câmera traseira nos 16 bits e o ciclo de melhorar peças do veículo entre corridas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Off Road - The Baja",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "American Softworks",
+  "genre": "Sports",
+  "hook_en": "Step into the ring as Mexican boxing legend Julio César Chávez in this hard-hitting 16-bit heavyweight clash.",
+  "hook_pt": "Suba ao ringue na pele da lenda mexicana Julio César Chávez neste clássico de boxe dos 16 bits.",
+  "id": "snes_chavez",
+  "player_en": "Boxing purists enjoy its accessible four-button punch combinations and the novelty of playing as one of Latin America's greatest champions.",
+  "player_pt": "Fãs de boxe curtem os combos intuitivos de quatro botões e o charme de controlar um dos maiores campeões da América Latina.",
+  "pub": "Malibu Games",
+  "reception_en": "Viewed as a solid early SNES boxing option that gained special regional appeal in Mexico and Latin America thanks to its star endorsement.",
+  "reception_pt": "Visto como um bom jogo de boxe para o início do SNES, conquistando público especial no México e na América Latina pelo peso do astro na capa.",
+  "sources": "Libretro DB · Historical archives",
+  "story_en": "Chavez was released in 1994 as a Spanish-friendly and Latin America-targeted rebranding of Riddick Bowe Boxing, swapping in Mexican champion Julio César Chávez as the headliner. Developed by American Softworks and published by Malibu Games, it uses a behind-the-shoulder perspective that places players right behind their fighter's gloves. Players manage stamina, dodge incoming hooks, and train between bouts in a full career climb toward the title belt.",
+  "story_pt": "Lançado em 1994 pela Malibu Games e desenvolvido pela American Softworks, Chavez é a adaptação voltada ao público latino de Riddick Bowe Boxing, colocando o campeão mexicano Julio César Chávez como protagonista. A câmera posicionada atrás dos ombros coloca o jogador colado na ação do ringue. Entre uma luta e outra, é preciso administrar fôlego, esquivar de ganchos e evoluir atributos rumo ao cinturão.",
+  "trivia_en": "Aside from the title screen, Julio César Chávez's name, and Spanish language options, the underlying engine and roster structure are nearly identical to Riddick Bowe Boxing.",
+  "trivia_pt": "Além da tela título, do nome de Julio César Chávez e das opções em espanhol, toda a base de jogabilidade é praticamente idêntica à de Riddick Bowe Boxing.",
+  "x_to_y": [
+    {
+      "game": "Chavez II",
+      "reason_en": "Direct follow-up featuring Chávez alongside licensed middleweight icons from The Ring.",
+      "reason_pt": "Continuação direta que traz Chávez ao lado de grandes nomes dos pesos-médios licenciados pela revista The Ring.",
+      "type": "series"
+    },
+    {
+      "game": "Super Punch-Out!!",
+      "reason_en": "Over-the-shoulder arcade boxing focused on reading tells and counterpunching.",
+      "reason_pt": "Boxe em perspectiva traseira focado em leitura de golpes e contra-ataques precisos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Chavez",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

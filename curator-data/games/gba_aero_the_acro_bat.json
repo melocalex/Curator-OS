@@ -1,0 +1,36 @@
+{
+  "dev": "Atomic Planet Entertainment",
+  "genre": "Platform",
+  "hook_en": "Flip, soar, and crash through big-top circus traps as Sunsoft's energetic red bat in this saved-enabled GBA revival.",
+  "hook_pt": "Dê piruetas, plane e encare armadilhas de circo com o morcego vermelho da Sunsoft nesta volta ao GBA com salvamento.",
+  "id": "gba_aero_the_acro_bat",
+  "player_en": "90s platformer fans enjoy revisiting the mascot era with a forgiving battery-save feature, though the unforgiving spike placements remain intact.",
+  "player_pt": "Fãs dos anos 90 curtem revisitar a era dos mascotes com salvamento por bateria, mesmo que os espinhos traiçoeiros continuem impiedosos.",
+  "pub": "Metro3D",
+  "reception_en": "Received mixed-to-respectable reviews on GBA, praised as a faithful 16-bit port bolstered by battery saves while criticized for dated mascot-platformer frustrations.",
+  "reception_pt": "Teve recepção mista a respeitável no GBA, elogiado como uma conversão fiel dos 16 bits turbinada pelo salvamento, embora mantivesse frustrações típicas da época.",
+  "sources": "Libretro DB · Wikipedia (Aero the Acro-Bat) · Wikipedia PT",
+  "story_en": "Originally created by David Siller and Iguana Entertainment for SNES and Genesis in 1993, Aero the Acro-Bat returned in 2002 on Game Boy Advance via Atomic Planet Entertainment and Metro3D. Playing as circus performer Aero, players dive-bomb through mid-air hoops, dodge deadly trapezes, and foil the evil Edgar Ektor's plot to ruin the amusement world. Crucially, the GBA edition added a battery backup save system missing from the 16-bit originals.",
+  "story_pt": "Criado originalmente por David Siller e pela Iguana Entertainment para Super Nintendo e Mega Drive em 1993, Aero the Acro-Bat retornou em 2002 no Game Boy Advance pelas mãos da Atomic Planet Entertainment e da Metro3D. No papel do acrobata Aero, o jogador mergulha por argolas aéreas, desvia de trapézios letais e frustra os planos do vilão Edgar Ektor. De forma bem-vinda, a edição de GBA adicionou sistema de salvamento por bateria, ausente nos originais de 16 bits.",
+  "trivia_en": "Aero proved popular enough in 1993 to spawn a direct sequel and even a spin-off starring his rival, Zero the Kamikaze Squirrel.",
+  "trivia_pt": "Aero fez sucesso suficiente em 1993 para render uma continuação direta e até um derivado estrelado pelo rival Zero the Kamikaze Squirrel.",
+  "x_to_y": [
+    {
+      "game": "Aero the Acro-Bat 2 (SNES)",
+      "reason_en": "Expanded 16-bit sequel refining Aero's acrobatic attacks and stage variety.",
+      "reason_pt": "Continuação de 16 bits que aprimora os golpes acrobáticos e a variedade de fases.",
+      "type": "series"
+    },
+    {
+      "game": "Zool: Ninja of the \"Nth\" Dimension (GBA)",
+      "reason_en": "Another speedy early-90s mascot platformer revived for the Game Boy Advance.",
+      "reason_pt": "Outro mascote veloz dos anos 90 resgatado em versão para o Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Aero the Acro-Bat",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

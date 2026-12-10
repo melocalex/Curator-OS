@@ -1,0 +1,36 @@
+{
+  "dev": "Tokai Engineering",
+  "genre": "Simulation",
+  "hook_en": "Climb into a Mode 7 fighter cockpit and intercept supersonic enemy squadrons over dazzling rotating terrain.",
+  "hook_pt": "Entre na cabine de um caça em Mode 7 e intercepte esquadrões inimigos supersônicos sobre terrenos rotativos.",
+  "id": "snes_super_air_diver",
+  "player_en": "Flight-action fans appreciate Super Air Diver's surprisingly smooth Mode 7 sensation of altitude and speed, even if cockpit dogfights get frantic fast.",
+  "player_pt": "Fãs de combates aéreos apreciam a sensação surpreendentemente fluida de altitude e velocidade em Mode 7 de Super Air Diver, mesmo nos dogfights mais frenéticos.",
+  "pub": "Sunsoft",
+  "reception_en": "Received average-to-positive marks in 1993 for bringing crisp pseudo-3D Mode 7 dogfighting to the SNES, though critics found mission variety thin compared to true PC flight sims.",
+  "reception_pt": "Recebeu notas medianas a boas em 1993 por entregar combates aéreos nítidos em falso 3D com Mode 7 no SNES, ainda que a variedade de missões parecesse simples frente aos simuladores de PC.",
+  "sources": "Libretro DB · Wikipedia (Super Air Diver)",
+  "story_en": "Developed by Tokai Engineering and published by Sunsoft in 1993—known as Lock On in North America—Super Air Diver serves as the SNES follow-up to the Sega Genesis title Air Diver. Piloting your choice of real-world-inspired jet fighters like the F-14, F-15, or F/A-18, players lock homing missiles and fire Vulcan cannons against waves of rival aircraft and massive flying fortresses. Its Mode 7 engine tilts and spins the ground far below to heighten every barrel roll and dive.",
+  "story_pt": "Desenvolvido pela Tokai Engineering e publicado pela Sunsoft em 1993 — conhecido como Lock On na América do Norte — Super Air Diver dá sequência ao título Air Diver de Mega Drive. Pilotando caças inspirados em modelos reais como F-14, F-15 ou F/A-18, você trava mísseis teleguiados e dispara metralhadoras contra esquadrilhas e fortalezas voadoras. O motor em Mode 7 inclina e gira o terreno abaixo para intensificar cada mergulho e manobra.",
+  "trivia_en": "The game received a direct Super Famicom sequel exclusively in Japan in 1995, Super Air Diver 2, which added playable stealth jets and expanded missions.",
+  "trivia_pt": "O jogo ganhou uma sequência direta exclusiva do Japão no Super Famicom em 1995, Super Air Diver 2, trazendo caças furtivos e novas missões.",
+  "x_to_y": [
+    {
+      "game": "Pilotwings",
+      "reason_en": "Nintendo's beloved Mode 7 flight playground for gentler aerial precision without missiles.",
+      "reason_pt": "O clássico de voo em Mode 7 da Nintendo para quem prefere precisão aérea tranquila sem mísseis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wing Commander",
+      "reason_en": "Trades modern jets for sci-fi cockpit dogfighting with cinematic mission stakes.",
+      "reason_pt": "Troca caças modernos por batalhas espaciais em cabine com clima cinematográfico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Air Diver",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

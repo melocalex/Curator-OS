@@ -1,0 +1,36 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Platform",
+  "hook_en": "Soar faster and hit harder as Aero returns with snowboard rides, sharper controls, and bigger stages to stop Edgar Ektor.",
+  "hook_pt": "Voe mais rápido e golpeie com precisão na volta de Aero, trazendo descidas de snowboard, controles refinados e fases maiores.",
+  "id": "snes_aero_the_acro_bat_2",
+  "player_en": "Community consensus holds it far above the first game, celebrating its tighter flow, creative set pieces, and vibrant 16-bit polish.",
+  "player_pt": "A comunidade considera esta sequência bem superior ao original, celebrando o ritmo mais fluido, fases criativas e ótimo polimento 16-bit.",
+  "pub": "Sunsoft",
+  "reception_en": "Praised by 1994 reviewers as a major step up over its predecessor, improving camera spacing, pacing, and level variety.",
+  "reception_pt": "Elogiado pela crítica em 1994 como uma grande evolução em relação ao antecessor, melhorando câmera, ritmo e variedade de fases.",
+  "sources": "Libretro DB; Wikipedia (Aero the Acro-Bat 2); Wikipedia PT",
+  "story_en": "Following the strong sales of the original, Iguana Entertainment and Sunsoft released Aero the Acro-Bat 2 in November 1994. Replacing tedious scavenger objectives with pure action-platforming momentum, the sequel lets Aero snowboard down slopes, pilot vehicles, and explore Ektor's fortified castle.",
+  "story_pt": "Após o bom desempenho comercial do original, a Iguana Entertainment e a Sunsoft lançaram Aero the Acro-Bat 2 em novembro de 1994. Trocando tarefas de coleta por ação direta, a sequência coloca Aero descendo montanhas de snowboard, pilotando veículos e invadindo o castelo de Ektor.",
+  "trivia_en": "Aero the Acro-Bat 2 carries a touching dedication in its credits to Brazilian Formula One icon Ayrton Senna, who passed away earlier in 1994.",
+  "trivia_pt": "Aero the Acro-Bat 2 traz nos créditos uma homenagem emocionante ao ícone brasileiro da Fórmula 1 Ayrton Senna, falecido meses antes em 1994.",
+  "x_to_y": [
+    {
+      "game": "Aero the Acro-Bat",
+      "reason_en": "The 1993 original that introduced Aero and Edgar Ektor's circus rivalry.",
+      "reason_pt": "O original de 1993 que apresentou Aero e sua rivalidade circense contra Edgar Ektor.",
+      "type": "series"
+    },
+    {
+      "game": "Sparkster",
+      "reason_en": "High-energy 16-bit mascot platformer with brisk movement and memorable set-piece stages.",
+      "reason_pt": "Jogo de plataforma 16-bit cheio de energia, com movimentação veloz e fases memoráveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Aero the Acro-Bat 2",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

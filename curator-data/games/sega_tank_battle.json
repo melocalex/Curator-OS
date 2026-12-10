@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure, undocumented Mega Drive tank-combat listing with no verified retail publisher or release record.",
+  "hook_pt": "Um registro obscuro e sem documentação de combate de tanques no Mega Drive, sem publicadora ou lançamento oficial confirmado.",
+  "id": "sega_tank_battle",
+  "player_en": "Appears mostly inside archival ROM indexes alongside budget plug-and-play clone-console mini-games.",
+  "player_pt": "Aparece principalmente em índices de preservação de ROMs ao lado de minijogos econômicos de consoles clones plug-and-play.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary press reviews or verified ratings are recorded for this undocumented ROM.",
+  "reception_pt": "Não existem análises de época ou notas registradas para esta ROM sem documentação.",
+  "sources": "Retro catalog metadata",
+  "story_en": "Tank battle surfaces in legacy Sega Mega Drive software indexes without confirmed developer credits, publisher backing, or an official release year. Unlike licensed Genesis armor-combat games such as Desert Strike or Abrams Battle Tank, it has no footprint in Sega's retail catalog. Titles under this generic name are typically associated with clone-hardware bonus ROMs or unlicensed multicarts.",
+  "story_pt": "Tank battle surge em índices antigos de software do Mega Drive sem créditos confirmados de estúdio, publicadora ou ano oficial de lançamento. Diferente de títulos licenciados de blindados no console, como Abrams Battle Tank ou Desert Strike, não consta no catálogo comercial da Sega. Entradas com esse nome genérico costumam vir de coletâneas piratas ou minijogos embutidos em aparelhos clones.",
+  "trivia_en": "Top-down tank defense games—often echoing Namco's 1985 classic Battle City—were among the most common staples on 1990s Asian multicarts.",
+  "trivia_pt": "Jogos de tanque vistos de cima — muitas vezes inspirados no clássico Battle City (1985) da Namco — figuravam entre os mais comuns nos cartuchos multijogos asiáticos dos anos 90.",
+  "x_to_y": [
+    {
+      "game": "Battle City",
+      "reason_en": "Namco's classic brick-smashing tank arena game that inspired countless retro clones.",
+      "reason_pt": "O clássico jogo de tanques da Namco que inspirou inúmeros clones e variações retrô.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Granada",
+      "reason_en": "An official Mega Drive top-down tank shooter featuring huge explosions and multi-directional firepower.",
+      "reason_pt": "Um shooter oficial de tanque visto de cima no Mega Drive, cheio de explosões e ação em 360 graus.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Tank battle",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

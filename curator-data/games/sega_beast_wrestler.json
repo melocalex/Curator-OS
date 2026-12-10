@@ -1,0 +1,36 @@
+{
+  "dev": "Riot",
+  "genre": "Action",
+  "hook_en": "Splice DNA to breed custom mutant monsters and slam them into electrified steel-cage rings.",
+  "hook_pt": "Misture o DNA de monstros mutantes e arremesse suas criações em ringues cercados por grades eletrificadas.",
+  "id": "sega_beast_wrestler",
+  "player_en": "Cult followers get a kick out of its bizarre monster-breeding feature and electrified ring bounces, even while laughing at the stiff 2D combat controls.",
+  "player_pt": "Fãs cult se divertem com o sistema bizarro de cruzamento genético de monstros e as cordas eletrificadas, apesar de rirem dos controles duros nas lutas.",
+  "pub": "Renovation Products",
+  "reception_en": "Reviewers in 1991 found the creature designs memorable but criticized sluggish movement, awkward hit detection, and repetitive brawling.",
+  "reception_pt": "Analistas de 1991 acharam o visual das criaturas marcante, mas criticaram a movimentação lenta, a detecção de golpes confusa e o combate repetitivo.",
+  "sources": "Libretro DB · Wikipedia (Beast Wrestler)",
+  "story_en": "Developed by Telenet Japan's Riot division and published by Renovation Products in 1991 (known as Black Hole Assault's sibling era / Dragon Slayer era—specifically *Beast Warriors* in Japan), Beast Wrestler blends kaiju pro-wrestling with sci-fi genetics. Players battle grotesque biomechanical monsters inside an electric cage, earning cash to feed, train, and fuse fighters' DNA to breed stronger hybrids. While the ring action is clunky, its monster-raising hook gave it a quirky identity on the Mega Drive.",
+  "story_pt": "Desenvolvido pela divisão Riot da Telenet Japan e publicado pela Renovation em 1991 (lançado no Japão como Beast Warriors), Beast Wrestler mistura luta livre de monstros com engenharia genética. Os combates acontecem dentro de um ringue eletrificado, rendendo dinheiro para treinar, alimentar e fundir o DNA das feras em novos híbridos. Mesmo com lutas travadas, a ideia de criar seu próprio monstro garantiu personalidade única ao cartucho.",
+  "trivia_en": "Its striking Japanese and Western monster box art was sculpted and illustrated by famed creature designer Yasushi Nirasawa, known for Hobby Japan and Kamen Rider designs.",
+  "trivia_pt": "A arte marcante da capa foi criada pelo renomado artista de criaturas Yasushi Nirasawa, famoso por seus modelos na revista Hobby Japan e trabalhos em séries tokusatsu.",
+  "x_to_y": [
+    {
+      "game": "King of the Monsters",
+      "reason_en": "Delivers arcade-style giant kaiju grappling and city-smashing spectacle on the Genesis.",
+      "reason_pt": "Traz luta livre de monstros gigantes com pegada de fliperama para o Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Saturday Night Slam Masters",
+      "reason_en": "Capcom's vibrant 16-bit pro-wrestling brawler offers far tighter throws, combos, and multiplayer mayhem.",
+      "reason_pt": "O vibrante jogo de luta livre da Capcom oferece agarrões, golpes e multiplayer muito mais refinados nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Beast Wrestler",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

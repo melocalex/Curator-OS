@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Action",
+  "hook_en": "Survive Murderworld's twisted death traps across five playable Marvel heroes backed by an unforgettable SNES soundtrack.",
+  "hook_pt": "Sobreviva às armadilhas mortais do Mundo Assassino com cinco heróis da Marvel ao som de uma trilha inesquecível no SNES.",
+  "id": "snes_spider_man_and_the_x_men_in_arcade_s_reven",
+  "player_en": "Retro players remember it as a fierce test of 1990s patience—worth revisiting for its killer Tim Follin audio and nostalgic five-hero crossover concept.",
+  "player_pt": "Jogadores retrô lembram dele como um teste severo de paciência dos anos 1990 — que vale revisitar pelo áudio genial de Tim Follin e pela ideia nostálgica de controlar cinco heróis.",
+  "pub": "LJN",
+  "reception_en": "At launch in late 1992, reviewers admired the ambitious multi-hero premise and atmospheric music, though frustration over clunky jumping and punishing enemy placement was widespread.",
+  "reception_pt": "No lançamento no fim de 1992, a imprensa admirou a proposta ambiciosa de múltiplos heróis e a música atmosférica, mas a frustração com saltos duros e posicionamento punitivo de inimigos foi geral.",
+  "sources": "Libretro DB · Wikipedia (Spider-Man and the X-Men in Arcade's Revenge)",
+  "story_en": "Released by LJN on the SNES in November 1992 and developed by Software Creations, Spider-Man and the X-Men in Arcade's Revenge pits Marvel's heavyweights against the eccentric assassin Arcade. Beginning with Spider-Man tracking down his kidnapped allies via his spider-sense, the game splits into four distinct character chapters—Wolverine, Cyclops, Storm, and Gambit—each tailored to their comic abilities before culminating in a showdown with Arcade himself.",
+  "story_pt": "Lançado pela LJN no SNES em novembro de 1992 e desenvolvido pela Software Creations, Spider-Man and the X-Men in Arcade's Revenge coloca os heróis da Marvel contra o excêntrico assassino Arcade. Começando com o Homem-Aranha rastreando os aliados sequestrados com seu sentido-aranha, o jogo se divide em capítulos distintos para Wolverine, Ciclope, Tempestade e Gambit antes do confronto final com o próprio Arcade.",
+  "trivia_en": "Because it lacked a password system, players had to conquer all nine tough stages—plus Arcade's final giant robot—in a single sitting.",
+  "trivia_pt": "Por não contar com sistema de senhas, os jogadores precisavam vencer todas as nove fases difíceis — mais o robô gigante final de Arcade — em uma única jogada.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man - X-Men - Arcade's Revenge",
+      "reason_en": "Companion catalog entry for Software Creations' Murderworld action crossover.",
+      "reason_pt": "Entrada paralela no catálogo para o crossover no Mundo Assassino da Software Creations.",
+      "type": "series"
+    },
+    {
+      "game": "X-Men: Mutant Apocalypse",
+      "reason_en": "Lets you play as Wolverine, Cyclops, and Gambit with far crisper Capcom arcade controls.",
+      "reason_pt": "Permite controlar Wolverine, Ciclope e Gambit com os controles arcade muito mais precisos da Capcom.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Spider-Man and the X-Men in Arcade's Revenge",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

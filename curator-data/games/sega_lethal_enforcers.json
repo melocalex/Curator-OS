@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Light Gun Shooter / Action",
+  "hook_en": "Draw the Justifier revolver and blast digitized street criminals in Konami's arcade cop thriller!",
+  "hook_pt": "Saque o revólver Justifier e enfrente criminosos digitalizados neste thriller policial dos fliperamas!",
+  "id": "sega_lethal_enforcers",
+  "player_en": "Light-gun enthusiasts still relish its campy 90s action-movie flair, CRT target practice, and frantic two-player co-op.",
+  "player_pt": "Entusiastas de pistolas de luz ainda curtem seu clima de filme policial dos anos 90, a mira em TVs de tubo e o cooperativo frenético.",
+  "pub": "Konami",
+  "reception_en": "A major commercial and arcade hit celebrated for its photo-realistic digitized actors and responsive light-gun action, while also sparking intense 1993 media and Senate debates over game violence.",
+  "reception_pt": "Um grande sucesso comercial nos fliperamas e consoles pela estética fotográfica digitalizada e ação responsiva, além de ter protagonizado os debates de 1993 sobre violência nos videogames.",
+  "sources": "Libretro DB · Wikipedia (Lethal Enforcers) · Wikipedia PT",
+  "story_en": "Originally an arcade blockbuster in 1992, Konami's Lethal Enforcers brought digitized photography and live-action sprites to the Genesis and Sega CD in 1993. Bundled with the revolver-shaped Justifier light gun, players step into a Chicago police officer's boots to stop bank robberies, hijackings, and syndicates—while carefully avoiding innocent bystanders.",
+  "story_pt": "Sucesso estrondoso dos fliperamas de 1992, Lethal Enforcers chegou ao Mega Drive e ao Sega CD em 1993 com cenários e atores baseados em fotografias reais. Vendido com a pistola Justifier em forma de revólver, o jogo coloca o jogador na pele de um policial de Chicago contra assaltantes e mafiosos — sem jamais acertar reféns inocentes.",
+  "trivia_en": "Alongside Mortal Kombat and Night Trap, Lethal Enforcers was singled out during the 1993 U.S. Senate hearings that led to the creation of the ESRB ratings board.",
+  "trivia_pt": "Ao lado de Mortal Kombat e Night Trap, Lethal Enforcers foi citado nas audiências do Senado dos EUA em 1993 que levaram à criação do sistema de classificação etária ESRB.",
+  "x_to_y": [
+    {
+      "game": "Lethal Enforcers II - Gun Fighters",
+      "reason_en": "Konami's Wild West prequel swapping modern city streets for frontier stagecoaches and saloons.",
+      "reason_pt": "A prequela da Konami no Velho Oeste, trocando ruas urbanas por diligências e saloons.",
+      "type": "series"
+    },
+    {
+      "game": "Mad Dog McCree",
+      "reason_en": "Another iconic early-90s live-action light-gun shooter built around quick-draw reflex shooting.",
+      "reason_pt": "Outro clássico de tiro com atores reais dos anos 90 focado em reflexos rápidos com pistola.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Lethal Enforcers",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

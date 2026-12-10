@@ -1,0 +1,36 @@
+{
+  "dev": "1st Playable Productions",
+  "genre": "Platform",
+  "hook_en": "Hop across gentle storybook stages to rescue lost Patch Puppies in this Chinese-titled Cabbage Patch Kids game!",
+  "hook_pt": "Pule por cenários delicados de livro infantil para resgatar cachorrinhos perdidos neste jogo da linha Cabbage Patch!",
+  "id": "gba_cabbage_doll",
+  "player_en": "Mostly collected by completists and younger-audience retro curators, noted for its simple controls and non-violent charm.",
+  "player_pt": "Mais buscado por colecionadores completistas e curadores de jogos infantis, destacado pelos controles simples e clima amigável.",
+  "pub": "D3Publisher",
+  "reception_en": "Aimed squarely at young children with forgiving platforming and bright pastel art, offering a brief, gentle GBA outing.",
+  "reception_pt": "Voltado diretamente ao público infantil, com plataforma tolerante e arte em tons pastéis em uma jornada curta e tranquila no GBA.",
+  "sources": "Retro ROM Catalog · Cabbage Patch Kids: The Patch Puppy Rescue",
+  "story_en": "\"Cabbage Doll\" is a literal Chinese-to-English title for Cabbage Patch Kids: The Patch Puppy Rescue, developed by 1st Playable Productions and published by D3Publisher in 2004. Playing as an adopted Cabbage Patch Kid, players explore colorful neighborhood stages, solve light obstacles, and bring home every missing Patch Puppy.",
+  "story_pt": "\"Cabbage Doll\" é o título traduzido literalmente do chinês para Cabbage Patch Kids: The Patch Puppy Rescue, desenvolvido pela 1st Playable Productions e publicado pela D3Publisher em 2004. No papel de uma criança da linha Cabbage Patch, o jogador explora fases coloridas para resgatar todos os filhotes perdidos.",
+  "trivia_en": "Developer 1st Playable Productions later became well known for crafting licensed Nintendo handheld titles for younger players.",
+  "trivia_pt": "A desenvolvedora 1st Playable Productions ficou bastante conhecida depois por produzir jogos portáteis licenciados para o público infantil na Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Care Bears: Care Quest",
+      "reason_en": "Another gentle, pastel-colored GBA adventure built specifically for younger players.",
+      "reason_pt": "Outra aventura gentil e colorida no GBA feita especialmente para o público infantil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Barbie: Groovy Games",
+      "reason_en": "Shares the bright toy-brand appeal and accessible handheld minigame design.",
+      "reason_pt": "Compartilha o apelo de brinquedos clássicos e o design portátil acessível.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Cabbage doll",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Beam Software",
+  "genre": "Shooter",
+  "hook_en": "I'd buy that for a dollar! Blast waves of cyborgs for toasters, cash, and big-screen TVs in this manic arena shooter.",
+  "hook_pt": "Eu compraria isso por um dólar! Exploda ondas de ciborgues por torradeiras, dinheiro e TVs neste frenético jogo de tiro em arena.",
+  "id": "snes_smash_t_v",
+  "player_en": "Couch co-op fans still swear by Super Smash T.V. on SNES, praising how brilliantly the four face buttons replicate the arcade's twin-stick shooting chaos.",
+  "player_pt": "Fãs de cooperativo no sofá ainda elogiam Super Smash T.V. no SNES, destacando como os quatro botões frontais do controle replicaram com genialidade os dois manches do arcade.",
+  "pub": "Acclaim",
+  "reception_en": "Super Smash T.V. earned rave reviews across the board as one of the best arcade-to-SNES ports of 1992, celebrated for its smart four-button aiming scheme, frenetic two-player mayhem, and crisp sound samples.",
+  "reception_pt": "Super Smash T.V. recebeu elogios entusiásticos como um dos melhores ports de arcade para o SNES em 1992, celebrado pelo esquema genial de mira nos quatro botões, caos cooperativo e vozes digitalizadas nítidas.",
+  "release_date": "1992-02",
+  "sources": "Libretro DB · Wikipedia (Smash TV)",
+  "story_en": "Originally crafted in 1990 by arcade legends Eugene Jarvis and Mark Turmell at Williams Electronics as a spiritual successor to Robotron: 2084, Smash T.V. arrived on the SNES as Super Smash T.V. in 1992 via Beam Software and Acclaim. Set in a hyper-violent 1999 game show, one or two contestants run through locked arena rooms mowing down relentless hordes of mutoids, tanks, and giant bosses to win VCRs, cash, and luxury cars. By mapping eight-way firing to the SNES's diamond-shaped A/B/X/Y buttons, the port nailed the arcade's twin-stick control feel.",
+  "story_pt": "Criado originalmente em 1990 pelos mestres de arcade Eugene Jarvis e Mark Turmell na Williams Electronics como sucessor espiritual de Robotron: 2084, Smash T.V. chegou ao SNES em 1992 como Super Smash T.V. pelas mãos da Beam Software e Acclaim. Ambientado em um violento programa de auditório de 1999, um ou dois competidores enfrentam salas fechadas repletas de mutantes, tanques e chefes gigantes para ganhar videocassetes, dinheiro e carros. Ao mapear os tiros nos quatro botões A, B, X e Y em formato de losango, o port capturou com perfeição a sensação dos dois alavancões do arcade.",
+  "trivia_en": "The SNES diamond button layout fit Smash T.V. so naturally that its control scheme became far more intuitive than the Sega Genesis version's three-button compromise.",
+  "trivia_pt": "O formato em losango dos quatro botões do SNES encaixou tão bem em Smash T.V. que a jogabilidade ficou muito mais intuitiva que a adaptação de três botões do Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Robotron: 2084",
+      "reason_en": "Eugene Jarvis's 1982 twin-stick arcade pioneer that inspired Smash T.V.'s frantic arena waves.",
+      "reason_pt": "O pioneiro de dois manches de Eugene Jarvis em 1982 que inspirou as arenas frenéticas de Smash T.V.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Total Carnage",
+      "reason_en": "Midway's direct follow-up from the same arcade creators, cranking up the explosive over-the-top shooting.",
+      "reason_pt": "A continuação espiritual dos mesmos criadores nos arcades, elevando ainda mais a ação explosiva.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "True Lies",
+      "reason_en": "Beam Software's later SNES top-down action shooter offering crisp multi-directional gunplay.",
+      "reason_pt": "Jogo de ação e tiro visto de cima feito pela Beam Software no SNES com tiroteios ágeis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Smash T.V.",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

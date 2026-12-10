@@ -1,0 +1,36 @@
+{
+  "dev": "Altron",
+  "genre": "Racing",
+  "hook_en": "Hit the turbo pads and burn rubber across giant toy-room tracks in Hot Wheels' GBA debut!",
+  "hook_pt": "Acelere nos turbos e queime pneu em pistas gigantes dignas de quarto de brinquedos na estreia de Hot Wheels no GBA!",
+  "id": "gba_hot_wheels_burnin_rubber",
+  "player_en": "Retro arcade racers appreciate its pseudo-3D Mode 7-style scaling, fast track loops, and unlockable die-cast cars.",
+  "player_pt": "Fãs de corrida arcade retrô curtem a sensação pseudo-3D ao estilo Mode 7, os loopings velozes e os carrinhos colecionáveis desbloqueáveis.",
+  "pub": "THQ",
+  "reception_en": "Received modest-to-mixed reviews at release, praised by fans for its sense of speed and nostalgic toy-car roster.",
+  "reception_pt": "Teve recepção moderada no lançamento, sendo elogiado pelos fãs pela sensação de velocidade e pela coleção nostálgica de carrinhos.",
+  "sources": "Libretro DB · Wikipedia (Hot Wheels: Burnin' Rubber)",
+  "story_en": "Developed by Altron and published by THQ in 2001—and released in Japan as Hot Wheels Advance—Burnin' Rubber brought Mattel's iconic die-cast racers to the Game Boy Advance. Players tear through winding, colorful courses packed with boost strips, jumps, and themed hazards while unlocking classic Hot Wheels models.",
+  "story_pt": "Desenvolvido pela Altron e publicado pela THQ em 2001 — lançado no Japão como Hot Wheels Advance —, Burnin' Rubber levou os famosos carrinhos da Mattel ao Game Boy Advance. Os jogadores aceleram por pistas sinuosas e coloridas cheias de faixas de turbo, rampas e obstáculos enquanto desbloqueiam modelos clássicos de Hot Wheels.",
+  "trivia_en": "In Japan, the game was simply titled Hot Wheels Advance, tying it directly to Nintendo's handheld branding.",
+  "trivia_pt": "No Japão, o jogo recebeu o título simples de Hot Wheels Advance, ligando a marca diretamente ao nome do portátil da Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Hot Wheels: Velocity X",
+      "reason_en": "The next THQ-published Hot Wheels racer on GBA, shifting toward vehicular combat.",
+      "reason_pt": "O título seguinte de Hot Wheels publicado pela THQ no GBA, focado em combate veicular.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Kart: Super Circuit",
+      "reason_en": "Showcases similarly vibrant GBA pseudo-3D flat-track racing with snappy arcade handling.",
+      "reason_pt": "Mostra corridas pseudo-3D igualmente vibrantes no GBA com dirigibilidade arcade precisa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Hot Wheels - Burnin' Rubber",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

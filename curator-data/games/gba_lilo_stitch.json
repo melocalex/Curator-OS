@@ -1,0 +1,37 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Platform",
+  "hook_en": "Blast alien hunters as chaotic Experiment 626 and solve sneaky beach puzzles as Lilo in this surprisingly sharp GBA run-and-gun.",
+  "hook_pt": "Detone caçadores espaciais com o caótico Experimento 626 e resolva enigmas na praia com Lilo neste surpreendente jogo de ação.",
+  "id": "gba_lilo_stitch",
+  "player_en": "Retro gamers often single it out as a genuine hidden gem—essentially Metal Slug-lite starring Disney's wildest alien.",
+  "player_pt": "Jogadores retrô costumam apontá-lo como uma joia escondida — quase um Metal Slug leve estrelado pelo alienígena mais caótico da Disney.",
+  "pub": "Ubisoft",
+  "reception_en": "Widely praised on GBA for punching far above typical movie tie-in standards with crisp pixel art and punchy run-and-gun gameplay.",
+  "reception_pt": "Muito elogiado no GBA por superar de longe a média dos jogos licenciados de cinema, com pixel art nítida e tiroteio lateral empolgante.",
+  "release_date": "2002-06-07",
+  "sources": "Libretro DB · Wikipedia (Lilo & Stitch (franchise))",
+  "story_en": "Built by Digital Eclipse to coincide with Disney's 2002 animated smash, Lilo & Stitch on the GBA splits levels between Stitch's frantic blaster-heavy run-and-gun stages and Lilo's clever puzzle-stealth sequences. Stitch rolls into a spinning ball, tosses pineapples, and fires dual blasters across Hawaiian shores and alien starships.",
+  "story_pt": "Produzido pela Digital Eclipse para acompanhar o sucesso da Disney de 2002, Lilo & Stitch no GBA divide as fases entre o tiroteio frenético de Stitch e trechos furtivos de quebra-cabeça com Lilo. Stitch rola em alta velocidade, arremessa abacaxis e dispara dois blasters pelas praias havaianas e naves espaciais.",
+  "trivia_en": "Its tight sprite work and arcade shooting earned comparisons to Metal Slug, leading Disney and Digital Eclipse to deliver a sequel, Lilo & Stitch 2: Hämsterviel Havoc.",
+  "trivia_pt": "A ação caprichada rendeu comparações frequentes com Metal Slug e garantiu uma sequência direta no GBA, Lilo & Stitch 2: Hämsterviel Havoc.",
+  "x_to_y": [
+    {
+      "game": "Disney's Lilo & Stitch 2: Hämsterviel Havoc",
+      "reason_en": "Direct GBA sequel continuing the chaotic run-and-gun action across new stages.",
+      "reason_pt": "Sequência direta no GBA que expande a ação run-and-gun caótica por novas fases.",
+      "type": "series"
+    },
+    {
+      "game": "Metal Slug Advance",
+      "reason_en": "Pure arcade run-and-gun firepower with richly animated GBA pixel art.",
+      "reason_pt": "Ação run-and-gun clássica com pixel art rica e tiroteio intenso no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Lilo & Stitch",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

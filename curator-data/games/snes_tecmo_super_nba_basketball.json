@@ -1,0 +1,42 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Fast-break five-on-five hoops meet Tecmo's trademark close-up dunks and full NBA rosters on the Super Nintendo.",
+  "hook_pt": "Basquete cinco contra cinco em ritmo veloz encontra enterradas cinematográficas e elencos completos da NBA no Super Nintendo.",
+  "id": "snes_tecmo_super_nba_basketball",
+  "player_en": "Players appreciate the vibrant court presentation, dramatic dunk cutscenes, and lively two-player head-to-head competition.",
+  "player_pt": "Jogadores destacam a apresentação vibrante da quadra, as cenas dramáticas de enterrada e a rivalidade animada no modo para dois jogadores.",
+  "pub": "Tecmo",
+  "reception_en": "Critics welcomed its energetic arcade pace and expressive animations, though some noted that its horizontal court view took brief adjustment compared to rival sims.",
+  "reception_pt": "A crítica aprovou o ritmo arcade enérgico e as animações expressivas, embora alguns tenham apontado que a visão horizontal da quadra exigia breve adaptação frente aos concorrentes.",
+  "sources": "Libretro DB · Wikipedia (Tecmo Super NBA Basketball)",
+  "story_en": "Developed by Sculptured Software and published by Tecmo in 1992, Tecmo Super NBA Basketball translated the studio's NES basketball hit to 16-bit hardware. Featuring official NBA licensing, it let players run fast breaks, call defensive sets, and trigger dramatic cutscene animations on big dunks and three-pointers. An updated Sega Genesis edition followed a year later with refreshed team rosters.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Tecmo em 1992, Tecmo Super NBA Basketball adaptou o sucesso de basquete do NES para os 16 bits. Com licença oficial da NBA, permitia armar contra-ataques rápidos, ajustar a defesa e ativar animações especiais em enterradas e bolas de três pontos. Uma versão atualizada para Mega Drive chegou no ano seguinte com elencos renovados.",
+  "trivia_en": "Unlike Tecmo's internal Japanese sports titles, the SNES version of Tecmo Super NBA Basketball was developed in Utah by Sculptured Software.",
+  "trivia_pt": "Diferente dos jogos esportivos feitos internamente pela Tecmo no Japão, a versão de SNES foi desenvolvida nos Estados Unidos pela Sculptured Software.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam",
+      "reason_en": "Over-the-top arcade basketball that shares the SNES era's high-energy dunk spectacle.",
+      "reason_pt": "Basquete arcade exagerado que compartilha o espetáculo das enterradas na era SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bulls vs Blazers and the NBA Playoffs",
+      "reason_en": "A more simulation-oriented 16-bit NBA counterpart from EA Sports.",
+      "reason_pt": "Uma alternativa 16 bits da EA Sports mais voltada à simulação da NBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "Shares Tecmo's signature dramatic play cutscenes and accessible arcade-sim balance.",
+      "reason_pt": "Compartilha as cenas dramáticas características da Tecmo e o equilíbrio entre arcade e simulação.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Tecmo Super NBA Basketball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

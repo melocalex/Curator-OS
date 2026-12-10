@@ -1,0 +1,36 @@
+{
+  "dev": "Traveller's Tales",
+  "genre": "Platformer",
+  "hook_en": "Leap through Mickey Mouse's greatest cartoons from black-and-white Steamboat Willie to color classics!",
+  "hook_pt": "Salte pelos maiores clássicos do Mickey Mouse, do preto e branco de Steamboat Willie até aventuras coloridas!",
+  "id": "sega_mickey_mania_the_timeless_adventures_of_mi",
+  "player_en": "Platformer fans marvel at its faithful Disney animation and jaw-dropping pseudo-3D rotating tower staircase.",
+  "player_pt": "Fãs de plataforma se encantam com a animação digna da Disney e a impressionante escadaria giratória em pseudo-3D.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Acclaimed for its gorgeous hand-crafted cartoon visuals, nostalgic Disney tributes, and clever hardware-pushing effects on both Mega Drive and Sega CD.",
+  "reception_pt": "Aclamado pelo visual artesanal fiel aos desenhos da Disney, homenagens nostálgicas e efeitos técnicos impressionantes no Mega Drive e Sega CD.",
+  "sources": "Libretro DB · Wikipedia (Mickey Mania)",
+  "story_en": "Directed by Jon Burton at Traveller's Tales, Mickey Mania celebrates Mickey Mouse's history by turning seven iconic animated shorts into side-scrolling stages. Starting in monochrome Steamboat Willie (1928), players progress through The Mad Doctor, Moose Hunters, Lonesome Ghosts, Mickey and the Beanstalk, and The Prince and the Pauper using jumps and thrown marbles.",
+  "story_pt": "Dirigido por Jon Burton na Traveller's Tales, Mickey Mania celebra a trajetória do Mickey transformando sete curtas clássicos em fases jogáveis. Começando no preto e branco de O Vapor Willie (1928), o jogador passa por O Doutor Louco, Caçadores de Alces, Fantasmas Solitários e O Príncipe e o Mendigo usando saltos e bolinhas de gude.",
+  "trivia_en": "To create the famous rotating staircase in The Mad Doctor without 3D hardware, Traveller's Tales used clever raster line-scrolling and sprite scaling tricks.",
+  "trivia_pt": "Para criar a famosa escadaria giratória em falso 3D na fase do Doutor Louco, a Traveller's Tales combinou truques avançados de rolagem de linhas e escala de sprites.",
+  "x_to_y": [
+    {
+      "game": "Castle of Illusion Starring Mickey Mouse",
+      "reason_en": "Sega's beloved 1990 Genesis classic starring Mickey in an enchanted storybook castle.",
+      "reason_pt": "O clássico inesquecível da Sega de 1990 com o Mickey explorando um castelo encantado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Toy Story",
+      "reason_en": "Traveller's Tales' later 16-bit Genesis technical tour de force pushing Disney-Pixar visuals.",
+      "reason_pt": "O triunfo técnico seguinte da Traveller's Tales no Mega Drive adaptando Toy Story.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mickey Mania - The Timeless Adventures of Mickey Mouse",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

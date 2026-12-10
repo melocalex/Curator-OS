@@ -1,0 +1,37 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Platform",
+  "hook_en": "Wield rapid-fire wrist gauntlets and grapple through gothic stages in Sunsoft's 1992 Batman follow-up.",
+  "hook_pt": "Dispare manoplas rápidas e use o gancho por fases góticas na continuação de Batman da Sunsoft de 1992.",
+  "id": "gb_batman_return_of_the_joker",
+  "player_en": "Admired for its driving Sunsoft chiptune score and fast action, though tougher and more rigid than the NES version.",
+  "player_pt": "Admirado pela trilha sonora empolgante da Sunsoft e pela ação rápida, ainda que mais rígido e difícil que a versão de NES.",
+  "pub": "Sunsoft",
+  "reception_en": "Praised for bringing Sunsoft's signature audio-visual polish to Game Boy, while noting demanding jumps and enemy placement.",
+  "reception_pt": "Elogiado por trazer o capricho audiovisual da Sunsoft ao Game Boy, embora exigisse precisão em saltos e contra inimigos.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Batman: Return of the Joker)",
+  "story_en": "Released by Sunsoft in 1992, the Game Boy edition of Batman: Return of the Joker retools its acclaimed NES run-and-gun predecessor for portable screens. Drawing directly from modern DC comic lore rather than the films, Batman uses selectable projectile power-ups and a grappling hook across perilous industrial and gothic gauntlets to confront the Joker.",
+  "story_pt": "Lançado pela Sunsoft em 1992, o Batman: Return of the Joker de Game Boy reformula o antecessor de NES para a tela portátil. Inspirado diretamente nos quadrinhos modernos da DC em vez dos filmes, o Batman usa disparos selecionáveis e um gancho de escalada por fases industriais e góticas até o confronto final com o Coringa.",
+  "trivia_en": "Unlike the NES original—which pushed 8-bit hardware with massive sprites—the Game Boy version features bespoke level layouts tailored to the handheld's smaller screen.",
+  "trivia_pt": "Ao contrário do original de NES — famoso pelos sprites enormes — a edição de Game Boy possui mapas próprios desenhados para a tela menor do portátil.",
+  "x_to_y": [
+    {
+      "game": "Batman: The Video Game (GB)",
+      "reason_en": "Sunsoft's 1990 Game Boy hit with chibi sprites and iconic music.",
+      "reason_pt": "O sucesso anterior da Sunsoft de 1990 no Game Boy com sprites estilizados e música icônica.",
+      "type": "series"
+    },
+    {
+      "game": "Batman: Return of the Joker (NES)",
+      "reason_en": "The visually dazzling 1991 NES run-and-gun counterpart.",
+      "reason_pt": "A contraparte visualmente impressionante lançada para o NES em 1991.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Batman - Return of the Joker",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

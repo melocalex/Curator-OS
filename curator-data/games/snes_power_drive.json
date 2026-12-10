@@ -1,0 +1,36 @@
+{
+  "dev": "Rage Software",
+  "genre": "Racing",
+  "hook_en": "Drift through mud, snow, and night stages in an isometric European rally racer where every dent costs cash to fix.",
+  "hook_pt": "Derrape na lama, na neve e em etapas noturnas neste rali isométrico europeu em que cada amassado custa dinheiro para consertar.",
+  "id": "snes_power_drive",
+  "player_en": "PAL racing fans remember its tight cornering, realistic car-damage economy, and satisfying night-stage headlights.",
+  "player_pt": "Fãs europeus de corrida lembram das curvas precisas, da economia realista de danos e das etapas noturnas iluminadas pelos faróis.",
+  "pub": "Rage Software",
+  "reception_en": "Well received in Europe across 16-bit platforms for brisk isometric handling and smart career repair management, though skipped in North America.",
+  "reception_pt": "Bem recebido na Europa nos consoles 16-bit pela dirigibilidade isométrica ágil e gerenciamento de reparos na carreira, sem lançamento norte-americano.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Rage Software and released for PAL Super Nintendo consoles in 1995 (published by U.S. Gold in retail regions), Power Drive brings overhead isometric rally racing across eight countries. Players manage prize money between heats to repair battered bumpers, engines, and tires while mastering gravel, ice, and rain-slicked hairpins.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Rage Software e lançado para o SNES europeu em 1995, Power Drive traz corridas de rali em perspectiva isométrica por oito países. Entre as baterias, o piloto administra a premiação para consertar lataria, motor e pneus enquanto domina curvas fechadas na terra, no gelo e na chuva.",
+  "trivia_en": "You race licensed real-world rally legends of the era, including the Mini Cooper, Fiat Cinquecento, and Ford Escort Cosworth.",
+  "trivia_pt": "O jogo conta com carros reais famosos do rali da época, incluindo Mini Cooper, Fiat Cinquecento e Ford Escort Cosworth.",
+  "x_to_y": [
+    {
+      "game": "Micro Machines",
+      "reason_en": "If tight top-down 16-bit cornering and frantic multiplayer thrills are your favorite racing style.",
+      "reason_pt": "Se curvas rápidas em visão superior e disputas intensas em 16-bit são o seu estilo favorito de corrida.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Off Road",
+      "reason_en": "Classic 16-bit dirt-track racing where prize money buys crucial vehicle upgrades between heats.",
+      "reason_pt": "Corrida clássica na terra em 16-bit onde os prêmios pagam melhorias essenciais entre as provas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Power Drive",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

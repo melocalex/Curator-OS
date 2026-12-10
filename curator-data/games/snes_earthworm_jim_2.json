@@ -1,0 +1,37 @@
+{
+  "dev": "Shiny Entertainment",
+  "genre": "Action",
+  "hook_en": "Catch falling puppies, swim through intestinal mazes, and outwit Psy-Crow in an even wilder sequel.",
+  "hook_pt": "Salve cachorrinhos em queda, nade por labirintos intestinais e derrote Psy-Crow em uma sequência ainda mais maluca.",
+  "id": "snes_earthworm_jim_2",
+  "player_en": "Fans celebrate its relentless variety—mixing trivia quizzes, isometric shoots, and Snott the mucus parachute—into one wild ride.",
+  "player_pt": "Fãs celebram sua variedade incansável, misturando quiz, fases isométricas e o amigo Snott como paraquedas em uma aventura insana.",
+  "pub": "Virgin",
+  "reception_en": "Welcomed warmly by critics for expanding Shiny's humor and level variety, though some found its gimmick stages uneven compared to the first game.",
+  "reception_pt": "Recebido com entusiasmo pela crítica por expandir o humor e a criatividade das fases, embora parte das análises tenha achado os desafios mais irregulares que o original.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Earthworm Jim 2) · Wikipedia PT",
+  "story_en": "Returning in 1995, Shiny Entertainment pushed Earthworm Jim 2 into full surreal overdrive as Jim sets out to rescue Princess What's-Her-Name from Psy-Crow's wedding altar. Alongside trusty whip and blaster action, the sequel constantly flips the script with quiz shows, flying blind in dark tunnels, and bouncing puppies onto Snott's stretchy shield.",
+  "story_pt": "Retornando em 1995, a Shiny Entertainment levou Earthworm Jim 2 ao limite do surrealismo quando Jim parte para resgatar a Princesa Qual-É-O-Nome-Dela do altar de Psy-Crow. Além da ação clássica de chicote e tiros, a sequência reinventa as regras a cada fase com shows de perguntas, voos no escuro e resgate de filhotes.",
+  "trivia_en": "Composer Tommy Tallarico famously used classical arrangements—including Moonlight Sonata and a lively banjo rendition of Funiculì, Funiculà—as stage music.",
+  "trivia_pt": "O compositor Tommy Tallarico usou arranjos clássicos — como a Sonata ao Luar e uma versão animada de Funiculì, Funiculà — como trilha das fases.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "The original 1994 breakthrough that introduced Jim's slapstick space-suit antics.",
+      "reason_pt": "O sucesso original de 1994 que apresentou as peripécias espaciais e cômicas de Jim.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country 2: Diddy's Kong Quest",
+      "reason_en": "Matches its inventive level pacing and vibrant mid-90s SNES visual spectacle.",
+      "reason_pt": "Iguala o ritmo inventivo das fases e o espetáculo visual marcante do SNES nos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Earthworm Jim 2",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

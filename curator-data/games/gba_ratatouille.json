@@ -1,0 +1,36 @@
+{
+  "dev": "Helixe",
+  "genre": "Platform",
+  "hook_en": "Scamper across Parisian kitchens, dodge chefs, and whip up culinary chaos as Remy in this Pixar GBA tie-in.",
+  "hook_pt": "Corra pelas cozinhas de Paris, despiste cozinheiros e prepare receitas caóticas com Remy nesta adaptação da Pixar para GBA.",
+  "id": "gba_ratatouille",
+  "player_en": "Fans of late-era GBA platformers note Helixe's colorful sprite work and approachable stealth-platforming stages tailored for younger players.",
+  "player_pt": "Fãs da fase final do GBA destacam os sprites coloridos da Helixe e as fases acessíveis de plataforma e furtividade voltadas ao público jovem.",
+  "pub": "THQ",
+  "reception_en": "Received modest, mixed reviews across platforms, with the handheld edition seen as a decent, kid-friendly companion to the 2007 film.",
+  "reception_pt": "Recebeu críticas mistas e modestas entre as plataformas, com a versão portátil vista como um complemento simpático e acessível ao filme de 2007.",
+  "sources": "Libretro DB · Wikipedia (Ratatouille (video game))",
+  "story_en": "Published by THQ in 2007 to accompany Pixar's animated hit, Ratatouille's Game Boy Advance version was developed by handheld specialist Helixe while Heavy Iron Studios handled home consoles. Players guide Remy through side-scrolling alleys, sewers, and Gusteau's kitchen, sneaking past hazards and tackling culinary minigames.",
+  "story_pt": "Publicado pela THQ em 2007 junto ao sucesso da Pixar, a versão de Ratatouille para Game Boy Advance foi desenvolvida pelo estúdio portátil Helixe, enquanto a Heavy Iron Studios cuidou dos consoles. Os jogadores guiam Remy por becos, esgotos e pela cozinha do Gusteau em fases laterais e minijogos culinários.",
+  "trivia_en": "Released in mid-2007, Ratatouille arrived late in the GBA's lifespan, well after the Nintendo DS had already taken center stage.",
+  "trivia_pt": "Lançado em meados de 2007, Ratatouille chegou já na reta final do GBA, quando o Nintendo DS já dominava as atenções.",
+  "x_to_y": [
+    {
+      "game": "Finding Nemo (GBA)",
+      "reason_en": "Another colorful Pixar handheld platformer crafted during the THQ era.",
+      "reason_pt": "Outro título colorido da Pixar para GBA criado durante a parceria com a THQ.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Incredibles (GBA)",
+      "reason_en": "Also developed by Helixe for THQ, showcasing their brisk late-GBA sprite action.",
+      "reason_pt": "Também desenvolvido pela Helixe para a THQ, exibindo ação ágil em sprites no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2007",
+  "title": "Ratatouille",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

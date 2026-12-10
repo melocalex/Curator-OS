@@ -1,0 +1,36 @@
+{
+  "dev": "Master Designer Software",
+  "genre": "Strategy",
+  "hook_en": "An archival ROM catalog variant tied to Mickey's Ultimate Challenge's internal SNES cartridge header.",
+  "hook_pt": "Uma variante de catálogo de ROM ligada ao cabeçalho interno de cartucho de Mickey's Ultimate Challenge no SNES.",
+  "id": "snes_mm_ultimate_challenge",
+  "player_en": "Retro archivists recognize the truncated 'MM ULTIMATE CHALLENGE' label from SNES ROM headers when auditing regional dumps and prototypes.",
+  "player_pt": "Arquivistas retrô reconhecem o rótulo abreviado 'MM ULTIMATE CHALLENGE' nos cabeçalhos de ROMs do SNES ao conferir dumps regionais e protótipos.",
+  "pub": "HiTech Software",
+  "reception_en": "As a catalog/header variant entry rather than a distinct retail release, it shares the modest, family-friendly puzzle reception of Mickey's Ultimate Challenge.",
+  "reception_pt": "Por se tratar de uma variante de catálogo/cabeçalho e não de um lançamento comercial à parte, compartilha a recepção modesta e familiar de Mickey's Ultimate Challenge.",
+  "sources": "Libretro DB",
+  "story_en": "Listed as MM ULTIMATE CHALLENGE in certain preservation databases, this entry reflects the abbreviated internal ROM header string associated with Mickey's Ultimate Challenge on Super Nintendo. Inside, the puzzle adventure challenges Mickey or Minnie to solve logic, sliding-tile, and deduction trials across Beanwick Castle.",
+  "story_pt": "Listado como MM ULTIMATE CHALLENGE em alguns bancos de preservação, este registro reflete o nome interno abreviado no cabeçalho de ROM associado a Mickey's Ultimate Challenge no Super Nintendo. No jogo, Mickey ou Minnie enfrentam desafios de lógica, peças deslizantes e dedução no Castelo de Beanwick.",
+  "trivia_en": "Early 16-bit SNES cartridges had a strict 21-character ASCII limit for internal ROM headers, leading publishers to abbreviate long titles like 'Mickey Mouse: Ultimate Challenge'.",
+  "trivia_pt": "Cartuchos de SNES tinham um limite rígido de 21 caracteres ASCII no cabeçalho interno da ROM, obrigando estúdios a abreviar títulos longos como 'Mickey Mouse: Ultimate Challenge'.",
+  "x_to_y": [
+    {
+      "game": "Mickey's Ultimate Challenge",
+      "reason_en": "The full standardized retail entry for this same Disney puzzle adventure.",
+      "reason_pt": "O registro comercial completo desta mesma aventura de quebra-cabeça da Disney.",
+      "type": "series"
+    },
+    {
+      "game": "Mickey's Playtown Adventure - A Day of Discovery!",
+      "reason_en": "Another Hi Tech Expressions Disney title preserved in SNES archives.",
+      "reason_pt": "Outro título Disney da Hi Tech Expressions preservado nos arquivos de SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "MM ULTIMATE CHALLENGE",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

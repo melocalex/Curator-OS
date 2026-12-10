@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Keep two or three juggling balls airborne in an obscure Sega-era nod to the 1980 handheld pioneer.",
+  "hook_pt": "Mantenha as bolas no ar sem deixar cair nesta rara adaptação na linha Sega inspirada no pioneiro de 1980.",
+  "id": "sega_ball",
+  "player_en": "Preservationists catalog this obscure ROM alongside unlicensed and homebrew Sega releases, appreciating its simple, pure score-chasing tribute to the original Game & Watch concept.",
+  "player_pt": "Entusiastas da preservação catalogam esta ROM curiosa entre os lançamentos obscuros ou caseiros do ecossistema Sega, valorizando a homenagem direta à caça de pontos do conceito original de 1980.",
+  "pub": "Unknown",
+  "reception_en": "Never an official commercial Genesis flagship, this obscure entry circulates primarily within preservation archives rather than contemporary gaming press.",
+  "reception_pt": "Sem ter sido um lançamento comercial oficial de destaque da Sega, esta entrada obscura circula sobretudo em acervos de preservação e não na imprensa da época.",
+  "sources": "Libretro DB · Wikipedia (Ball (video game))",
+  "story_en": "Listed in Libretro Sega preservation databases simply as 'ball', this obscure entry draws its premise from Nintendo's landmark April 1980 Game & Watch: Ball—the very first Game & Watch LCD title, designed by Gunpei Yokoi. The core loop challenges players to move a juggler's arms left and right to keep balls from hitting the floor as speed ramps up. Within Sega archives, it represents an unofficial or homebrew recreation of that timeless score-chasing format.",
+  "story_pt": "Catalogado nos acervos do Libretro de Sega apenas como 'ball', este título obscuro bebe na fonte do histórico Game & Watch: Ball de 1980, criado por Gunpei Yokoi. A proposta clássica consiste em mover os braços de um malabarista para impedir que as bolas caiam no chão enquanto o ritmo acelera. Dentro das bibliotecas de preservação da Sega, trata-se de uma recriação não oficial ou caseira dessa mecânica atemporal.",
+  "trivia_en": "The original 1980 Game & Watch: Ball—known as Time-Out: Toss-Up in North America—launched an entire handheld revolution and has appeared as an Easter egg in dozens of later games.",
+  "trivia_pt": "O Game & Watch: Ball original de 1980 foi o primeiro aparelho da lendária linha portátil da Nintendo e virou referência secreta em dezenas de jogos ao longo das décadas.",
+  "x_to_y": [
+    {
+      "game": "Columns",
+      "reason_en": "Offers pure, hypnotic score-chasing simplicity on Sega hardware with escalating speed.",
+      "reason_pt": "Entrega simplicidade viciante e busca incessante por recordes com velocidade crescente no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pong (Arcade Classics)",
+      "reason_en": "Shares the earliest back-and-forth reflex roots of video game history on the Genesis.",
+      "reason_pt": "Compartilha as raízes mais puras de reflexo e rebatida da história dos videogames no console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "ball",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

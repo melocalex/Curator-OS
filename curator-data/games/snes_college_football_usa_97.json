@@ -1,0 +1,36 @@
+{
+  "dev": "Black Pearl Software",
+  "genre": "Sports",
+  "hook_en": "Lead your alma mater to a national bowl championship in EA Sports' late-era 16-bit college gridiron sim.",
+  "hook_pt": "Leve sua universidade ao título nacional nesta edição tardia de futebol americano universitário da EA Sports nos 16 bits.",
+  "id": "snes_college_football_usa_97",
+  "player_en": "Sports retro fans note the massive roster of Division I-A schools and the fast-paced Madden-derived playbook on SNES.",
+  "player_pt": "Fãs de esportes retrô destacam o grande número de universidades da Divisão I-A e o livro de jogadas ágil herdado da linha Madden.",
+  "pub": "EA Sports",
+  "reception_en": "A solid late-generation SNES football entry, though overshadowed by the arrival of 32-bit sports titles on PlayStation and Saturn.",
+  "reception_pt": "Um bom título de futebol americano na reta final do SNES, embora já ofuscado pela chegada da geração 32 bits no PlayStation e Saturn.",
+  "sources": "Libretro DB · Wikipedia (College Football USA 97)",
+  "story_en": "Published by EA Sports in 1996 with SNES development handled by Black Pearl Software, College Football USA 97 put Nebraska Cornhuskers championship quarterback Tommie Frazier on the cover. Built upon EA's proven 16-bit Madden framework, it packs dozens of major collegiate programs, bowl games, and customizable playbooks onto one cartridge. It marked one of the final 16-bit college football releases before EA's NCAA Football series transitioned fully to 32-bit platforms.",
+  "story_pt": "Publicado pela EA Sports em 1996, com versão de SNES desenvolvida pela Black Pearl Software, College Football USA 97 estampa na capa o quarterback campeão Tommie Frazier, do Nebraska Cornhuskers. Apoiado na base consagrada de Madden nos 16 bits, o cartucho reúne dezenas de programas universitários, finais de temporada e jogadas táticas variadas. Foi um dos últimos suspiros do gênero nos 16 bits antes da transição definitiva para os 32 bits.",
+  "trivia_en": "The series dropped the \"College Football USA\" title the very next year, rebranding as NCAA Football 98 once EA secured full NCAA licensing.",
+  "trivia_pt": "A série abandonou o nome \"College Football USA\" já no ano seguinte, passando a se chamar NCAA Football 98 com o licenciamento completo da liga universitária.",
+  "x_to_y": [
+    {
+      "game": "Madden NFL '97",
+      "reason_en": "Built on the same proven 16-bit EA Sports football engine with pro NFL teams.",
+      "reason_pt": "Baseado no mesmo motor consagrado da EA Sports nos 16 bits, mas com as equipes profissionais da NFL.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Tecmo Bowl",
+      "reason_en": "A snappier, more arcade-driven SNES gridiron favorite with timeless pick-up-and-play appeal.",
+      "reason_pt": "Um clássico mais arcade e imediato do futebol americano no SNES, ótimo para partidas rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "College Football USA 97",
+  "platform": "snes",
+  "players": "6",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Kemco",
+  "genre": "Puzzle / Platform",
+  "hook_en": "Zap ghosts, push blocks, and rescue trapped Egon across sprawling mazes in Kemco's clever 1993 Game Boy puzzle-platformer.",
+  "hook_pt": "Capture fantasmas, empurre blocos e resgate seus colegas por labirintos engenhosos neste esperto puzzle-plataforma da Kemco de 1993 para Game Boy.",
+  "id": "gb_the_real_ghostbusters",
+  "player_en": "Retro puzzle fans love uncovering its sneaky regional identity swap and praising its crisp, addictive Crazy Castle-style stage design and eerie chiptune tracks.",
+  "player_pt": "Fãs de quebra-cabeças retrô adoram descobrir a troca curiosa de personagens entre regiões e elogiam as fases viciantes estilo Crazy Castle e as músicas chiptune sombrias.",
+  "pub": "Activision",
+  "reception_en": "Well received at release as a brainy, charming alternative to standard licensed action games, offering dozens of inventive puzzle rooms on the go.",
+  "reception_pt": "Bem recebido no lançamento como uma alternativa inteligente e charmosa aos jogos licenciados comuns, oferecendo dezenas de salas criativas de raciocínio no portátil.",
+  "sources": "Game Boy regional release history (Kemco / Activision)",
+  "story_en": "Released in North America in 1993 by Activision and developed by Kemco, The Real Ghostbusters tasks Peter Venkman with guiding a ghost-hunting rescue through sixty maze-like stages packed with traps, ladders, and prowling spirits. Rather than non-stop proton blasting, players disarm hazards with bombs, push boulders, and drop through trapdoors to reach Egon and collect keys. Its clever single-player puzzle loop comes straight from Kemco's renowned Crazy Castle design lineage.",
+  "story_pt": "Lançado na América do Norte em 1993 pela Activision com desenvolvimento da Kemco, The Real Ghostbusters coloca Peter Venkman em uma missão de resgate por sessenta fases labirínticas cheias de armadilhas, escadas e espectros. Em vez de ação frenética, você desarma perigos com bombas, empurra blocos e usa alçapões para coletar chaves e avançar. Sua estrutura inteligente vem diretamente da consagrada linhagem Crazy Castle da Kemco.",
+  "trivia_en": "This exact game was released with three different licenses by region: Mickey Mouse IV in Japan, Garfield Labyrinth in Europe, and The Real Ghostbusters in North America.",
+  "trivia_pt": "Exatamente este mesmo jogo foi lançado com três licenças diferentes conforme a região: Mickey Mouse IV no Japão, Garfield Labyrinth na Europa e The Real Ghostbusters na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "The Bugs Bunny Crazy Castle",
+      "reason_en": "Play the original Kemco puzzle-maze formula that laid the blueprint for this Ghostbusters adaptation.",
+      "reason_pt": "Jogue a fórmula original de labirinto e quebra-cabeça da Kemco que serviu de base para esta adaptação.",
+      "type": "series"
+    },
+    {
+      "game": "Kwirk",
+      "reason_en": "A pure-hearted Game Boy block-pushing classic if you crave clever pocket spatial puzzles.",
+      "reason_pt": "Um clássico puro de empurrar blocos no Game Boy para quem adora desafios espaciais de bolso.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Real Ghostbusters",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

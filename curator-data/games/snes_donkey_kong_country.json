@@ -1,0 +1,42 @@
+{
+  "dev": "Rare",
+  "genre": "Platformer",
+  "hook_en": "Swing through lush jungles and mine carts with Donkey and Diddy Kong in Rare's groundbreaking 16-bit hit.",
+  "hook_pt": "Atravesse selvas e trilhos de vagonete com Donkey e Diddy Kong no revolucionário sucesso pré-renderizado da Rare.",
+  "id": "snes_donkey_kong_country",
+  "player_en": "Loved for pinpoint tag-team momentum, blistering mine-cart thrills, secret bonus barrels, and David Wise's hypnotic soundtrack.",
+  "player_pt": "Amado pelo ritmo preciso da dupla, pelas fases eletrizantes de vagonete, pelos barris bônus secretos e pela trilha hipnótica de David Wise.",
+  "pub": "Nintendo",
+  "reception_en": "A monumental critical and commercial triumph selling over nine million copies, single-handedly extending the SNES's reign well into the 32-bit era.",
+  "reception_pt": "Um fenômeno absoluto de crítica e vendas com mais de nove milhões de cópias, mantendo o Super Nintendo no topo mesmo com a chegada dos 32 bits.",
+  "sources": "Libretro DB · Wikipedia (Donkey Kong Country)",
+  "story_en": "Developed by British studio Rare and published by Nintendo in 1994, Donkey Kong Country reinvented Nintendo's classic arcade ape for the 16-bit generation. Rare modeled characters and stages on high-end Silicon Graphics workstations and compressed them into crisp 16-bit sprites via its ACM technology, creating unprecedented depth and lighting on SNES. Donkey and nimble sidekick Diddy Kong dash, roll, and ride animal buddies across Donkey Kong Island to reclaim their stolen banana hoard from King K. Rool.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Rare e publicado pela Nintendo em 1994, Donkey Kong Country reinventou o clássico gorila da empresa para os 16 bits. A Rare modelou personagens e cenários em poderosas estações Silicon Graphics e os converteu para o SNES com a técnica ACM, entregando iluminação e volume inéditos no console. Donkey e o ágil Diddy Kong enfrentam o exército de King K. Rool ao lado de animais aliados para recuperar o estoque roubado de bananas.",
+  "trivia_en": "Music legends David Wise, Eveline Fischer, and Robin Beanland composed the atmospheric score—including \"Aquatic Ambience,\" widely cited as one of the finest pieces of video game music ever written.",
+  "trivia_pt": "David Wise, Eveline Fischer e Robin Beanland assinaram a trilha sonora histórica, incluindo a inesquecível \"Aquatic Ambience\", considerada uma das maiores composições dos videogames.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Country 2: Diddy's Kong Quest",
+      "reason_en": "The acclaimed 1995 sequel deepening exploration, pirate atmosphere, and level craft.",
+      "reason_pt": "A aclamada sequência de 1995 que aprofunda a exploração, o clima pirata e o desenho de fases.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+      "reason_en": "Closes out the SNES trilogy with overworld vehicle exploration and Dixie Kong's lead role.",
+      "reason_pt": "Encerra a trilogia do SNES com veículos no mapa e Dixie Kong no papel principal.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario World 2: Yoshi's Island",
+      "reason_en": "Nintendo's hand-drawn 1995 platforming titan showcasing the opposite artistic peak of late-era SNES.",
+      "reason_pt": "O gigante artístico desenhado à mão da Nintendo em 1995, representando o outro ápice visual do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Donkey Kong Country",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

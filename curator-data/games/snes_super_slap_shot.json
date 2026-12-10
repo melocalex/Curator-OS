@@ -1,0 +1,36 @@
+{
+  "dev": "Ringler Studios",
+  "genre": "Sports",
+  "hook_en": "Drop the gloves, check rivals into the boards, and slap pucks past the goalie in straightforward five-on-five SNES hockey.",
+  "hook_pt": "Encare trombadas na borda do rinque e dispare tacadas fortes rumo ao gol neste hóquei tradicional de cinco contra cinco no SNES.",
+  "id": "snes_super_slap_shot",
+  "player_en": "Hockey nostalgics appreciate its no-frills arcade pace and icy brawls, though NHL '94's polish casts a huge shadow over it.",
+  "player_pt": "Nostálgicos do hóquei curtem as brigas no gelo e o ritmo direto, embora a qualidade de NHL '94 faça grande sombra sobre ele.",
+  "pub": "Virgin",
+  "reception_en": "Received modestly upon release as a basic vertical-rink hockey alternative lacking official NHL teams and smoother passing finesse.",
+  "reception_pt": "Recebido de forma discreta no lançamento como uma alternativa simples de hóquei vertical, sem times oficiais da NHL nem passes tão fluidos.",
+  "sources": "Libretro DB · Wikipedia (Super Slap Shot)",
+  "story_en": "Developed by Ringler Studios and published by Virgin Interactive in 1993, Super Slap Shot delivered traditional five-on-five ice hockey on a vertically scrolling rink. Without an official NHL license, players take fictional national or city clubs into exhibition matches, playoffs, and fierce one-on-one fistfights when tempers flare. Manual goalie control and brisk periods aimed for classic couch rivalry.",
+  "story_pt": "Desenvolvido pela Ringler Studios e publicado pela Virgin em 1993, Super Slap Shot entregava hóquei tradicional de cinco contra cinco em um rinque de rolagem vertical. Sem licença oficial da NHL, os jogadores escolhem seleções ou equipes fictícias para amistosos, playoffs e brigas quando os ânimos esquentam no gelo. O controle manual do goleiro buscava animar disputas locais.",
+  "trivia_en": "It shares its vertical rink lineage with Ringler Studios' earlier Genesis hockey game, Power Play Hockey / Brett Hull-style layouts of the era.",
+  "trivia_pt": "Apesar do nome parecido com o filme clássico Slap Shot, o jogo não tem qualquer ligação oficial com o cinema e usa elencos totalmente fictícios.",
+  "x_to_y": [
+    {
+      "game": "NHL '94",
+      "reason_en": "The gold standard of 16-bit ice hockey with iconic one-timers and official rosters.",
+      "reason_pt": "A referência máxima do hóquei nos 16 bits, com tabelas rápidas e elencos oficiais da liga.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Blades of Steel",
+      "reason_en": "Delivers equally punchy arcade fights on ice with classic Konami immediacy.",
+      "reason_pt": "Entrega brigas no gelo e jogadas diretas com a mesma pegada arcade clássica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Slap Shot",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

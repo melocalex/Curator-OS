@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Kobe",
+  "genre": "Racing",
+  "hook_en": "Drift across Konami's greatest worlds as Dracula, Solid Snake's cyborg ninja, and Goemon battle for the GBA checkered flag.",
+  "hook_pt": "Derrape pelos mundos da Konami com Drácula, o ninja cibernético de Metal Gear e Goemon disputando a bandeirada final no GBA.",
+  "id": "gba_konami_krazy_racers",
+  "player_en": "Handheld racing fans love its sharp Mode-7 style tracks, deep unlockable cups, and playful Easter eggs from classic Konami lore.",
+  "player_pt": "Fãs de corrida portátil adoram as pistas em estilo Mode-7, as copas desbloqueáveis e as referências divertidas às séries da Konami.",
+  "pub": "Konami",
+  "reception_en": "Praised at the GBA's launch as an inventive, responsive kart racer that held its own until Mario Kart: Super Circuit arrived.",
+  "reception_pt": "Elogiado no lançamento do GBA como um jogo de kart criativo e preciso, segurando bem a bandeira até a chegada de Mario Kart: Super Circuit.",
+  "release_date": "2001-03-21",
+  "sources": "Libretro DB · Wikipedia (Konami Krazy Racers)",
+  "story_en": "Launched alongside the Game Boy Advance in 2001, Konami Krazy Racers brings together an all-star crossover cast from Castlevania, Metal Gear, Gradius, TwinBee, and Mystical Ninja. Using crisp scaling-plane circuits inspired by Super Mario Kart, racers snag power-ups, master tight drifts, and clear license tests to unlock hidden tracks and characters.",
+  "story_pt": "Lançado junto com o Game Boy Advance em 2001, Konami Krazy Racers reúne um elenco estrelado de Castlevania, Metal Gear, Gradius, TwinBee e Mystical Ninja. Em circuitos com efeito de profundidade inspirados em Super Mario Kart, os pilotos usam itens, dominam curvas fechadas e cumprem provas de licença para liberar pistas e personagens secretos.",
+  "trivia_en": "Known in Japan as Konami Wai Wai Racing Advance, it was the first GBA kart racer to hit shelves—beating Nintendo's own Mario Kart: Super Circuit by months.",
+  "trivia_pt": "Chamado no Japão de Konami Wai Wai Racing Advance, foi o primeiro jogo de kart do GBA a chegar às lojas — meses antes de Mario Kart: Super Circuit.",
+  "x_to_y": [
+    {
+      "game": "Mario Kart: Super Circuit",
+      "reason_en": "Nintendo's flagship Mode-7 kart racer on the GBA with four-player link action.",
+      "reason_pt": "O principal jogo de kart em estilo Mode-7 da Nintendo no GBA, com multiplayer para quatro jogadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Crash Nitro Kart",
+      "reason_en": "Another lively handheld kart racer packed with powerslides and weapon pickups.",
+      "reason_pt": "Outro jogo animado de kart portátil recheado de derrapagens e itens de ataque.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Konami Krazy Racers",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

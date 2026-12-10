@@ -1,0 +1,36 @@
+{
+  "dev": "Eurocom Entertainment Software",
+  "genre": "Beat'em Up",
+  "hook_en": "Rock out and smash reptilian thugs with five gem-powered troll warriors in a surprisingly tight 16-bit brawler.",
+  "hook_pt": "Mande ver no rock e esmague capangas reptilianos com cinco guerreiros trolls neste surpreendente beat 'em up de 16 bits.",
+  "id": "snes_stone_protectors",
+  "player_en": "Beat-'em-up fans regard Stone Protectors as an underrated SNES sleeper hit—praising its distinct five-character movesets, great two-player co-op, and punchy combat feel.",
+  "player_pt": "Fãs de beat 'em up consideram Stone Protectors uma joia subestimada do SNES, elogiando os cinco lutadores com golpes distintos, o ótimo cooperativo e o impacto gostoso do combate.",
+  "pub": "Kemco",
+  "reception_en": "Initially dismissed by some due to its Saturday-morning toy-tie-in roots, it earned respect from brawler enthusiasts for Eurocom's surprisingly responsive controls and vibrant arcade energy.",
+  "reception_pt": "Inicialmente visto com desconfiança por ser ligado a uma linha de brinquedos infantil, conquistou respeito dos fãs do gênero pelos controles responsivos da Eurocom e pela energia arcade vibrante.",
+  "sources": "Libretro DB · Wikipedia (Stone Protectors)",
+  "story_en": "Developed by British studio Eurocom and published by Kemco in 1995, Stone Protectors adapts the short-lived 1993 toy line and animated series about troll rock-musicians transformed into crystal-powered superheroes. Players pick from five distinct heroes—Cornelius, Chester, Maxwell, Angus, and Clifford—battling Zok's dinosaur minions through city streets, mines, and volcanic lairs. Each character brings unique specials, weapon pickups, and satisfying throws across solo or two-player co-op play.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Eurocom e publicado pela Kemco em 1995, Stone Protectors adapta a linha de brinquedos e série animada de 1993 sobre trolls roqueiros transformados em heróis com cristais mágicos. É possível escolher entre cinco personagens distintos — Cornelius, Chester, Maxwell, Angus e Clifford — enfrentando os lacaios de Zok por ruas, minas e vulcões. Cada herói traz golpes especiais únicos, armas e arremessos satisfatórios para um ou dois jogadores.",
+  "trivia_en": "While a Sega Genesis port was completed and even reviewed in magazines, it was cancelled right before retail—making the SNES cartridge the only official home release.",
+  "trivia_pt": "Embora uma versão para Mega Drive tenha sido concluída e até avaliada em revistas, acabou cancelada às vésperas do lançamento, tornando o cartucho de SNES a única edição oficial lançada.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "reason_en": "The gold standard for colorful, cartoon-fueled co-op beat-'em-up chaos on the SNES.",
+      "reason_pt": "O padrão ouro da pancadaria cooperativa colorida e inspirada em desenhos no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Peace Keepers",
+      "reason_en": "Another multi-character SNES brawler offering varied movesets and strong co-op action.",
+      "reason_pt": "Outro beat 'em up do SNES com vários personagens, golpes variados e bom modo cooperativo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Stone Protectors",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

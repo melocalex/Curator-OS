@@ -1,0 +1,36 @@
+{
+  "dev": "LucasArts",
+  "genre": "Shooter",
+  "hook_en": "Team up with Zeke and Julie to save oblivious neighbors from B-movie monsters using squirt guns and soda cans.",
+  "hook_pt": "Junte-se a Zeke e Julie para salvar vizinhos distraídos de monstros de filmes B usando armas d'água e latas de refri.",
+  "id": "snes_zombies_ate_my_neighbors",
+  "player_en": "Beloved as one of the SNES's all-time finest co-op couch games, famous for its witty horror references, booming music, and ruthless late-game difficulty.",
+  "player_pt": "Consagrado como um dos melhores jogos cooperativos de sofá do SNES, famoso pelas referências de terror, trilha marcante e dificuldade brutal no fim.",
+  "pub": "Konami",
+  "reception_en": "Acclaimed at release and enduringly adored as a 16-bit cult classic, praised for hilarious horror-parody style, huge level count, and cooperative chaos.",
+  "reception_pt": "Aclamado no lançamento e adorado até hoje como clássico cult dos 16 bits, elogiado pela paródia hilária de terror, 48 fases variadas e caos cooperativo.",
+  "sources": "Libretro DB · Wikipedia (Zombies Ate My Neighbors)",
+  "story_en": "Developed by LucasArts and published by Konami in 1993, Zombies Ate My Neighbors plays like a playable love letter to late-night horror and sci-fi B-movies. Players guide suburban teens Zeke and Julie through 48 sprawling stages—from backyards and shopping malls to pyramids—rescuing cheerleaders, babies, and tourists before monsters reach them. Armed with everything from water pistols and weed whackers to silverware and Popsicles, it blends frantic top-down shooting with clever inventory management.",
+  "story_pt": "Desenvolvido pela LucasArts e publicado pela Konami em 1993, Zombies Ate My Neighbors é uma carta de amor jogável aos filmes B de terror e ficção científica. Zeke e Julie atravessam 48 fases — de quintais e shoppings a pirâmides — resgatando vizinhos antes que os monstros os alcancem. Armados com pistolas d'água, cortadores de grama, talheres e picolés explosivos, os heróis equilibram tiroteio frenético com gestão esperta de itens.",
+  "trivia_en": "George Lucas's LucasArts built the game using a versatile 16-bit engine that later powered its 1994 sequel Ghoul Patrol and the SNES port of Herc's Adventures (on PlayStation/Saturn).",
+  "trivia_pt": "O clássico foi projetado na LucasArts sob direção de Mike Ebert e rendeu em 1994 a sequência Ghoul Patrol para o próprio Super Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Ghoul Patrol",
+      "reason_en": "Direct SNES follow-up bringing Zeke and Julie into haunted museum worlds.",
+      "reason_pt": "Sequência direta no SNES que leva Zeke e Julie a mundos assombrados.",
+      "type": "series"
+    },
+    {
+      "game": "Zombies",
+      "reason_en": "The European PAL release featuring regional title and weapon censorship edits.",
+      "reason_pt": "A edição europeia PAL com mudanças no título e censura leve em armas.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Zombies Ate My Neighbors",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

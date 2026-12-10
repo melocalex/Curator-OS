@@ -1,0 +1,42 @@
+{
+  "dev": "Electronic Arts",
+  "genre": "Action",
+  "hook_en": "Forget the scoreboard—Michael Jordan takes to Chicago's streets armed with exploding basketballs to rescue the All-Star team.",
+  "hook_pt": "Esqueça o placar — Michael Jordan vai às ruas de Chicago armado com bolas de basquete explosivas para resgatar o time All-Star.",
+  "id": "snes_michael_jordan_chaos_in_the_windy_city",
+  "player_en": "Retro gamers love the sheer 1990s absurdity of Jordan dunking on mad-scientist minions and tossing ice, fire, and bomb basketballs.",
+  "player_pt": "Jogadores retrô adoram o absurdo noventista de ver Jordan enterrando sobre capangas de cientista louco e arremessando bolas de gelo, fogo e bomba.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics found the game's concept hilariously bizarre and praised its smooth animation, though reviews noted repetitive combat and forgiving platforming.",
+  "reception_pt": "Críticos acharam a premissa hilariamente bizarra e elogiaram a animação fluida, mas apontaram combate repetitivo e desafios de plataforma simples demais.",
+  "sources": "Libretro DB · Wikipedia (Michael Jordan: Chaos in the Windy City)",
+  "story_en": "Published by Electronic Arts in late 1994 in North America and 1995 in Europe, Michael Jordan: Chaos in the Windy City reimagines the NBA legend as an action-platforming hero. Guided through Chicago's sewers, gyms, and labs, Jordan uses trick basketballs and slam dunks to defeat Dr. Cranium and rescue his kidnapped teammates.",
+  "story_pt": "Publicado pela Electronic Arts no fim de 1994 na América do Norte e em 1995 na Europa, Michael Jordan: Chaos in the Windy City transforma o astro da NBA em herói de ação e plataforma. Pelos esgotos, ginásios e laboratórios de Chicago, Jordan usa bolas especiais e enterradas para derrotar o Dr. Cranium e salvar seus colegas sequestrados.",
+  "trivia_en": "A Sega Genesis port was planned and previewed in magazines, but it was ultimately canceled, leaving the SNES version as the only release.",
+  "trivia_pt": "Uma versão para Mega Drive chegou a ser planejada e divulgada em revistas, mas acabou cancelada, tornando o cartucho de SNES o único lançado.",
+  "x_to_y": [
+    {
+      "game": "Shaq Fu",
+      "reason_en": "Another surreal 16-bit EA action outing starring an NBA superstar outside the court.",
+      "reason_pt": "Outro título surreal da EA nos 16 bits colocando um astro da NBA longe das quadras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cool Spot",
+      "reason_en": "Bright 16-bit promotional mascot platforming with projectile-tossing action.",
+      "reason_pt": "Plataforma 16 bits colorida estrelada por mascote promocional com ataque à distância.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NBA Jam",
+      "reason_en": "When you want over-the-top 90s arcade basketball actually on the hardwood.",
+      "reason_pt": "Para quando bater a vontade de basquete arcade exagerado dos anos 90 dentro da quadra.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Michael Jordan - Chaos in the Windy City",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

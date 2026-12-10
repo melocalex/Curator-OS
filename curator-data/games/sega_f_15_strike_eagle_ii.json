@@ -1,0 +1,36 @@
+{
+  "dev": "MicroProse",
+  "genre": "Simulation",
+  "hook_en": "Strap into a flat-shaded 3D cockpit and fly high-stakes dogfights and strike missions across hostile skies on 16-bit hardware.",
+  "hook_pt": "Assuma um cockpit 3D com polígonos planos e enfrente combates aéreos e missões de ataque arriscadas nos céus em pleno 16 bits.",
+  "id": "sega_f_15_strike_eagle_ii",
+  "player_en": "Simulation buffs appreciate how faithfully the console port retains radar management, weapon selection, and mission variety from the PC classic.",
+  "player_pt": "Fãs de simulação apreciam como a versão de console mantém o gerenciamento de radar, a seleção de armas e a variedade de missões do clássico de PC.",
+  "pub": "MicroProse",
+  "reception_en": "Commended in 1993 for bringing genuine PC flight-sim depth to the Genesis, even if the 16-bit polygon framerate ran slower than arcade shooters.",
+  "reception_pt": "Elogiado em 1993 por levar a profundidade dos simuladores de PC ao Mega Drive, mesmo com a taxa de quadros modesta dos polígonos em 16 bits.",
+  "sources": "Libretro DB",
+  "story_en": "Brought to the Sega Genesis in 1993 by MicroProse, F-15 Strike Eagle II adapts the acclaimed 1989 DOS combat flight simulator for home consoles. Players pilot an F-15E Strike Eagle through night and day sorties across global conflict zones, balancing air-to-air missiles, bombs, countermeasures, and cockpit instrumentation.",
+  "story_pt": "Trazido ao Mega Drive em 1993 pela MicroProse, F-15 Strike Eagle II adapta o aclamado simulador de combate aéreo de 1989 do DOS para os consoles. O jogador pilota um F-15E Strike Eagle em missões diurnas e noturnas por zonas de conflito, gerenciando mísseis ar-ar, bombas, contramedidas e instrumentos do cockpit.",
+  "trivia_en": "Designed originally by Sid Meier's MicroProse team on PC, the Genesis port was one of the relatively rare true flight simulators on 16-bit Sega cartridges.",
+  "trivia_pt": "Criado originalmente pela equipe da MicroProse de Sid Meier no PC, o porte para Mega Drive foi um dos raros simuladores de voo genuínos em cartucho nos 16 bits da Sega.",
+  "x_to_y": [
+    {
+      "game": "Super Battletank: War in the Gulf",
+      "reason_en": "Offers a similar 16-bit military cockpit simulation experience on Genesis.",
+      "reason_pt": "Oferece uma experiência semelhante de simulação militar em cockpit no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "LHX Attack Chopper",
+      "reason_en": "Another polygon-based EA/MicroProse-era military sim on the Sega Genesis.",
+      "reason_pt": "Outro simulador militar em polígonos de destaque no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "F-15 Strike Eagle II",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

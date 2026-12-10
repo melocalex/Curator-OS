@@ -1,0 +1,37 @@
+{
+  "dev": "Brownie Brown / HAL Laboratory",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Experience Lucas's unforgettable, emotionally rich journey through Tazmily Village in Nintendo's cult masterpiece Mother 3.",
+  "hook_pt": "Viva a jornada inesquecível e emocionante de Lucas pela Vila Tazmily em Mother 3, a obra-prima cult da Nintendo no GBA.",
+  "id": "gba_earth_adventure_3",
+  "player_en": "Revered worldwide as one of the greatest RPGs on the GBA—and of its entire era—for its heart-wrenching story, humor, and rhythmic battle system.",
+  "player_pt": "Reverenciado mundialmente como um dos maiores RPGs do GBA e de sua geração pela história emocionante, humor singular e combate rítmico.",
+  "pub": "Nintendo",
+  "reception_en": "Acclaimed upon its 2006 Japanese launch and championed globally by critics and fans via its landmark fan translation, despite never seeing an official Western release.",
+  "reception_pt": "Aclamado no lançamento japonês em 2006 e celebrado mundialmente por críticos e fãs graças à tradução da comunidade, apesar de nunca ter saído oficialmente no Ocidente.",
+  "release_date": "2006-04-20",
+  "sources": "Curator Archive · GBA Release Records",
+  "story_en": "Cataloged under a literal translation of its Chinese title ('Earth Adventure 3'), this is Mother 3—Shigesato Itoi's long-awaited sequel to EarthBound. Originally planned for Nintendo 64 before moving to GBA under Brownie Brown and HAL Laboratory in 2006, it blends offbeat humor, deep tragedy, and music-synced turn-based combat across Tazmily Village.",
+  "story_pt": "Catalogado sob tradução literal de seu nome chinês ('Aventura na Terra 3'), este jogo é Mother 3 — a aguardada sequência de EarthBound criada por Shigesato Itoi. Originalmente planejado para Nintendo 64 antes de migrar para o GBA pela Brownie Brown e HAL Laboratory em 2006, ele une humor excêntrico, drama profundo e batalhas rítmicas por turnos.",
+  "trivia_en": "Mother 3's musical combo system lets players tap the button in time with each enemy's unique battle track heartbeat for bonus hits.",
+  "trivia_pt": "O sistema rítmico de Mother 3 permite pressionar o botão no compasso exato da música de cada inimigo para encadear golpes extras.",
+  "x_to_y": [
+    {
+      "game": "Mother 1+2",
+      "reason_en": "GBA compilation pairing the original NES Mother with the beloved SNES classic EarthBound.",
+      "reason_pt": "Coletânea de GBA que reúne o Mother original de NES e o querido EarthBound de SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Mario & Luigi: Superstar Saga",
+      "reason_en": "Expressive, timing-driven GBA RPG filled with clever comedy and active turn-based combat.",
+      "reason_pt": "RPG expressivo do GBA movido a reflexos, com humor afiado e combate por turnos interativo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2006",
+  "title": "Earth Adventure 3",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

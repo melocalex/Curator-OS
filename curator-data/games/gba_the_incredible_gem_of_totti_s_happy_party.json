@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "A whimsical, machine-translated Japanese GBA party-puzzle listing awaiting deeper archival ID.",
+  "hook_pt": "Um registro japonês curioso e traduzido automaticamente de festa e puzzle no GBA à espera de identificação exata.",
+  "id": "gba_the_incredible_gem_of_totti_s_happy_party",
+  "player_en": "Retro archivists love spotting hilariously mangled Japanese character names in untranslated GBA multicart menus.",
+  "player_pt": "Arquivistas retrô adoram encontrar nomes japoneses distorcidos de forma divertida em menus de coletâneas de GBA.",
+  "pub": "Unknown",
+  "reception_en": "No documented critical reception exists under this translated catalog string.",
+  "reception_pt": "Não há recepção crítica documentada sob esta tradução literal de catálogo.",
+  "sources": "GBA Catalog Listing",
+  "story_en": "\"The Incredible Gem of Totti's Happy Party\" is a literal machine-translated catalog title from an Asian Game Boy Advance listing whose exact Japanese release remains unverified in Western databases. Titles in this vein typically came from Japan-only mascot, puzzle, or mini-game party cartridges built for younger handheld players.",
+  "story_pt": "\"The Incredible Gem of Totti's Happy Party\" é um título traduzido literalmente por máquina a partir de uma lista asiática de Game Boy Advance cujo lançamento japonês exato não foi confirmado em acervos ocidentais. Nomes desse tipo costumam vir de cartuchos japoneses de mascotes, puzzles ou minijogos festivos.",
+  "trivia_en": "Literal translations of Japanese onomatopoeia and character nicknames—like \"Tottoko\" or \"Happy\"—frequently produce surreal English catalog titles.",
+  "trivia_pt": "Traduções literais de onomatopeias e apelidos japoneses — como \"Tottoko\" ou \"Happy\" — frequentemente geram títulos em inglês bem surreais em catálogos.",
+  "x_to_y": [
+    {
+      "game": "Hamtaro: Ham-Ham Games",
+      "reason_en": "Verified GBA mascot party collection brimming with charming mini-games.",
+      "reason_pt": "Coletânea verificada de festa e minijogos estrelada por mascotes carismáticos no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario Party Advance",
+      "reason_en": "Handheld board-and-minigame party adventure full of eccentric quests and puzzles.",
+      "reason_pt": "Aventura festiva portátil com tabuleiro, missões excêntricas e dezenas de minijogos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "The incredible gem of Totti's Happy Party",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

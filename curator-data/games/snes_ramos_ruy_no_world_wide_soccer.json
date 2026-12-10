@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Hit the pitch alongside Japanese football legend Ruy Ramos in this Mode 7-driven SNES soccer localization.",
+  "hook_pt": "Entre em campo ao lado da lenda do futebol japonês Ruy Ramos nesta edição de futebol para Super Famicom com campos em Mode 7.",
+  "id": "snes_ramos_ruy_no_world_wide_soccer",
+  "player_en": "Curated-import players recognize it as a regional reskin of Sculptured Software's Super Goal! / World League Soccer engine, notable for its angled Mode 7 pitch.",
+  "player_pt": "Colecionadores de importados o reconhecem como uma adaptação regional do motor de Super Goal! / World League Soccer, marcada pelo campo inclinado em Mode 7.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "In Japan, its endorsement by J-League star Ruy Ramos helped draw football fans curious about 16-bit angled-camera soccer.",
+  "reception_pt": "No Japão, a presença do astro da J-League Ruy Ramos ajudou a atrair fãs de futebol curiosos pela câmera inclinada em 16-bit.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Sculptured Software and released in Japan in 1994 under the endorsement of naturalized Japanese national team midfielder Ruy Ramos, this title adapted Western World League Soccer / Super Goal! technology for the Super Famicom. Players compete across international tournaments viewed from a rotating, tilted Mode 7 field perspective.",
+  "story_pt": "Desenvolvido pela Sculptured Software e lançado no Japão em 1994 com o endosso do meio-campista brasileiro naturalizado japonês Ruy Ramos, o jogo adaptou a tecnologia de World League Soccer / Super Goal! para o Super Famicom. As partidas acontecem em torneios internacionais exibidos com câmera inclinada e rotação de campo via Mode 7.",
+  "trivia_en": "Born in Rio de Janeiro, Ruy Ramos became a cultural icon in Japan's early J-League boom, lending his name to this Super Famicom cartridge.",
+  "trivia_pt": "Nascido no Rio de Janeiro, Ruy Ramos virou ícone cultural na explosão inicial da J-League japonesa, emprestando seu nome e imagem a este cartucho de Super Famicom.",
+  "x_to_y": [
+    {
+      "game": "Super Goal!",
+      "reason_en": "The Western counterpart sharing Sculptured Software's Mode 7 soccer engine.",
+      "reason_pt": "A contraparte ocidental que compartilha o motor de futebol em Mode 7 da Sculptured Software.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's beloved 16-bit soccer benchmark with fluid passing and responsive dribbling.",
+      "reason_pt": "A grande referência de futebol em 16-bit da Konami, com passes fluidos e dribles responsivos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ramos Ruy no World Wide Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

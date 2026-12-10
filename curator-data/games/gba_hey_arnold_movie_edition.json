@@ -1,0 +1,36 @@
+{
+  "dev": "Altron",
+  "genre": "Platform",
+  "hook_en": "Help football-head Arnold save his neighborhood from ruthless developers in 16-bit style!",
+  "hook_pt": "Ajude o cabeça de bigorna Arnold a salvar seu bairro de construtoras gananciosas em estilo 16 bits!",
+  "id": "gba_hey_arnold_movie_edition",
+  "player_en": "Cartoon fans enjoy playing as Arnold, Gerald, Helga, and even Grandpa Phil across classic side-scrolling stages.",
+  "player_pt": "Fãs do desenho curtem jogar com Arnold, Gerald, Helga e até o Vovô Phil em fases clássicas de plataforma lateral.",
+  "pub": "THQ",
+  "reception_en": "Viewed as a straightforward, kid-friendly licensed platformer best suited to fans of the animated series.",
+  "reception_pt": "Visto como um jogo de plataforma licenciado direto e acessível, indicado principalmente para fãs da animação.",
+  "sources": "GBA Catalog · Hey Arnold!: The Movie (video game)",
+  "story_en": "\"Hey Arnold Movie Edition\" is an alternate catalog listing for Hey Arnold!: The Movie, developed by Altron and published by THQ in 2002 for Game Boy Advance. Following the plot of the theatrical film, Arnold and his friends race across Hillwood to stop Scheck from demolishing their neighborhood.",
+  "story_pt": "\"Hey Arnold Movie Edition\" é um registro alternativo de Hey Arnold!: The Movie, desenvolvido pela Altron e publicado pela THQ em 2002 para Game Boy Advance. Seguindo a trama do filme, Arnold e seus amigos atravessam Hillwood para impedir que Scheck destrua o bairro.",
+  "trivia_en": "It remains the only standalone console or handheld video game devoted exclusively to Nickelodeon's Hey Arnold! series.",
+  "trivia_pt": "Continua sendo o único jogo independente lançado exclusivamente para a série Hey Arnold!, da Nickelodeon.",
+  "x_to_y": [
+    {
+      "game": "Hey Arnold! - The Movie",
+      "reason_en": "Standard catalog entry for the exact same 2002 Game Boy Advance release.",
+      "reason_pt": "Registro padrão de catálogo exatamente para o mesmo lançamento de 2002 no Game Boy Advance.",
+      "type": "series"
+    },
+    {
+      "game": "Jimmy Neutron: Boy Genius (GBA)",
+      "reason_en": "Another early-2000s Nickelodeon animated feature brought to GBA as a side-scrolling platformer.",
+      "reason_pt": "Outro longa animado da Nickelodeon do início dos anos 2000 adaptado como plataforma lateral no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Hey Arnold Movie Edition",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

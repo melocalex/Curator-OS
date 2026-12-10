@@ -1,0 +1,36 @@
+{
+  "dev": "Loriciels",
+  "genre": "Fighting",
+  "hook_en": "Customize your own kickboxing style, train in the gym, and step into championship bouts on the Genesis.",
+  "hook_pt": "Personalize seu repertório de golpes no kickboxing, treine duro na academia e conquiste o cinturão no Mega Drive.",
+  "id": "sega_best_of_the_best_championship_karate",
+  "player_en": "Martial arts sim fans respect its tactical stamina management and deep move-editing menu, even if its rotoscoped fighters feel slower than Street Fighter II.",
+  "player_pt": "Fãs de simulação de artes marciais respeitam o controle tático de fôlego e o menu detalhado de golpes, mesmo com lutadores mais lentos que os de Street Fighter II.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "Critics appreciated its realistic kickboxing simulation and custom training options in 1993, though arcade fighting fans often preferred faster, flashier brawlers.",
+  "reception_pt": "Críticos valorizaram o realismo da simulação de kickboxing e o treino personalizável em 1993, embora fãs de fliperama geralmente preferissem lutas mais rápidas e espalhafatosas.",
+  "sources": "Libretro DB · Wikipedia (Best of the Best: Championship Karate)",
+  "story_en": "Created by French developer Loriciels as an updated rebranding of Panza Kick Boxing and published on the Sega Genesis in 1993 by Electro Brain Corp., Best of the Best: Championship Karate focuses on grounded kickboxing over fireballs. Players build a fighter's stats through gym minigames and assign dozens of punches, kicks, and blocks before facing a ladder of world-class black-belt masters. Notably, the Genesis release was one of the rare cartridges built to support Sega's octagonal Activator motion controller.",
+  "story_pt": "Desenvolvido pela francesa Loriciels como evolução de Panza Kick Boxing e publicado no Mega Drive em 1993 pela Electro Brain Corp., Best of the Best: Championship Karate troca magias por kickboxing técnico. O jogador evolui atributos em treinos de academia e escolhe dezenas de socos, chutes e defesas antes de encarar campeões faixa-preta. A edição de Mega Drive também ficou marcada por ser uma das poucas compatíveis com o sensor de movimentos Sega Activator.",
+  "trivia_en": "Originally endorsed in Europe by real-world kickboxing champion André Panza, the game was renamed Best of the Best for wider international console audiences.",
+  "trivia_pt": "Na Europa, o antecessor original levava o nome do campeão mundial de kickboxing André Panza antes de ser rebatizado como Best of the Best nos consoles.",
+  "x_to_y": [
+    {
+      "game": "Budokan: The Martial Spirit",
+      "reason_en": "Shares the methodical, disciplined approach to martial arts tournaments and stamina management.",
+      "reason_pt": "Compartilha a abordagem metódica de torneios de artes marciais e controle de energia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Street Fighter II",
+      "reason_en": "Represents the high-speed arcade gold standard of 16-bit martial arts competition on the Genesis.",
+      "reason_pt": "Representa o padrão ouro de velocidade e competição de fliperama em lutas no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Best of the Best - Championship Karate",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

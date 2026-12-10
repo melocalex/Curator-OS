@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Kobe",
+  "genre": "Racing",
+  "hook_en": "Konami's crossover kart launch hit under its translated Japanese moniker—Dracula, Goemon, and Vic Viper trading paint in GBA Mode 7.",
+  "hook_pt": "O sucesso de kart da Konami sob a tradução de seu nome japonês — Drácula, Goemon e Vic Viper disputando curva a curva no GBA.",
+  "id": "gba_konami_wow_racing",
+  "player_en": "Import players recognize 'Wow Racing' as the literal translation of the Japanese title Wai Wai Racing Advance.",
+  "player_pt": "Jogadores de importados reconhecem 'Wow Racing' como a tradução literal do título japonês Wai Wai Racing Advance.",
+  "pub": "Konami",
+  "reception_en": "Celebrated in Japan and abroad as a strong early showcase for the GBA's hardware scaling and crossover fan service.",
+  "reception_pt": "Celebrado no Japão e no exterior como uma ótima vitrine inicial da capacidade de escala do GBA e de seu elenco crossover.",
+  "release_date": "2001-03-21",
+  "sources": "Curator Historical Knowledge (Translation of Konami Wai Wai Racing Advance / Konami Krazy Racers)",
+  "story_en": "Konami Wow Racing is the literal English rendering of the Chinese and Japanese title Konami Wai Wai Racing Advance, released in the West as Konami Krazy Racers. Built as a GBA launch title by Konami Computer Entertainment Kobe, it blends tight kart physics, license challenges, and tracks themed around Castlevania, Gradius, and Silent Hill-style spooky corridors.",
+  "story_pt": "Konami Wow Racing é a tradução literal do título asiático Konami Wai Wai Racing Advance, lançado no Ocidente como Konami Krazy Racers. Criado pela Konami Computer Entertainment Kobe para a estreia do GBA, combina física firme de kart, desafios de licença e pistas inspiradas em Castlevania, Gradius e outras séries da casa.",
+  "trivia_en": "The Japanese word 'Wai Wai' describes a noisy, cheerful crowd having fun—a nod to Konami's Famicom crossover classic Wai Wai World.",
+  "trivia_pt": "A expressão japonesa 'Wai Wai' remete à bagunça alegre de uma turma reunida, homenageando o clássico Wai Wai World do Nintendinho.",
+  "x_to_y": [
+    {
+      "game": "Konami Krazy Racers",
+      "reason_en": "The official Western release of the same crossover kart racer.",
+      "reason_pt": "O lançamento ocidental oficial deste mesmo jogo de kart crossover.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Kart: Super Circuit",
+      "reason_en": "The quintessential GBA kart racing companion with similar pseudo-3D track handling.",
+      "reason_pt": "O companheiro essencial de corrida de kart no GBA, com dirigibilidade pseudo-3D semelhante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Konami Wow Racing",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment Osaka",
+  "genre": "Sports",
+  "hook_en": "Carve down icy runs and link grabs, spins, and rail grinds in Konami's pocket X-Games snowboarding sequel.",
+  "hook_pt": "Desça encostas geladas e encadeie giros, grabs e grinds na sequência portátil de snowboard dos X-Games pela Konami.",
+  "id": "gba_espn_winter_x_games_snowboarding_2002",
+  "player_en": "Retro players note its ambitious early-GBA 3D/sprite hybrid visuals and trick scoring, though controls take patience to master.",
+  "player_pt": "Jogadores retrô destacam o visual ambicioso do início do GBA e o foco em pontuação por manobras, embora os controles exijam costume.",
+  "pub": "Konami",
+  "reception_en": "Critics gave it a mixed reception, appreciating the authentic X-Games event structure while finding the handheld physics less fluid than top console rivals.",
+  "reception_pt": "A crítica teve recepção mista, valorizando a estrutura autêntica dos X-Games, mas achando a física portátil menos fluida que a dos rivais de console.",
+  "sources": "Libretro DB · Wikipedia (ESPN Winter X-Games Snowboarding 2002)",
+  "story_en": "Following the 2000 original, Konami Computer Entertainment Osaka developed ESPN Winter X-Games Snowboarding 2002 across PS2, Xbox, and Game Boy Advance. The GBA edition scales down the console experience into portable halfpipe, big air, and slope courses where timing rotations and landings builds high-score runs.",
+  "story_pt": "Após o título original de 2000, a Konami Computer Entertainment Osaka produziu ESPN Winter X-Games Snowboarding 2002 para PS2, Xbox e Game Boy Advance. A edição de GBA adapta a experiência para pistas portáteis de halfpipe, big air e descidas, premiando o tempo certo nas rotações e aterrissagens.",
+  "trivia_en": "In Europe the game dropped the X-Games label and launched under the name ESPN Winter Games Snowboarding 2.",
+  "trivia_pt": "Na Europa, o jogo deixou o nome X-Games de lado e foi lançado como ESPN Winter Games Snowboarding 2.",
+  "x_to_y": [
+    {
+      "game": "ESPN X-Games Skateboarding",
+      "reason_en": "Konami's sister X-Games portable title released the same year on GBA.",
+      "reason_pt": "Título irmão da mesma linha X-Games da Konami lançado no mesmo ano para GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Dark Summit",
+      "reason_en": "If you enjoy early-2000s snowboarding games packed with trick objectives and alpine challenges.",
+      "reason_pt": "Para quem curte jogos de snowboard do início dos anos 2000 cheios de desafios e objetivos de manobras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "ESPN Winter X-Games Snowboarding 2002",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

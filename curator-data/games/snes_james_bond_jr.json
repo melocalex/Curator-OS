@@ -1,0 +1,37 @@
+{
+  "dev": "Gray Matter",
+  "genre": "Action / Adventure",
+  "hook_en": "Deploy spy gadgets, defuse traps, and infiltrate Scumlord's lair as the world's youngest secret agent in this tough 16-bit mission.",
+  "hook_pt": "Use apetrechos de espião, desarme armadilhas e invada a base de Scumlord como o agente secreto mais jovem do mundo nesta missão desafiadora.",
+  "id": "snes_james_bond_jr",
+  "player_en": "Nostalgic players smile at its spy-cartoon premise and password system, though unforgiving level traps and stiff controls make it an intense test of patience.",
+  "player_pt": "Jogadores nostálgicos curtem a premissa de espionagem animada e o sistema de senhas, mas armadilhas implacáveis e controles duros testam a paciência até dos veteranos.",
+  "pub": "THQ",
+  "reception_en": "Critics were lukewarm upon release in 1992, noting that the SNES edition looked cleaner than the NES version but suffered from repetitive shooting and clumsy platforming.",
+  "reception_pt": "A crítica recebeu o jogo friamente em 1992, notando que o visual superava o do Nintendinho, mas sofria com tiroteios repetitivos e saltos desajeitados.",
+  "release_date": "1992",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Gray Matter and published by THQ in 1992, James Bond Jr. adapts the short-lived animated series starring 007's teenage nephew. Across four sprawling missions—from missile bases to underwater fortresses—players battle S.C.U.M. agents, unlock electronic safes, and disarm warheads under tight hazards. Offering a distinct stage structure from the NES/Game Boy game by Eurocom, it sits firmly in the early-90s wave of licensed action-adventures.",
+  "story_pt": "Desenvolvido pela Gray Matter e publicado pela THQ em 1992, James Bond Jr. adapta a série animada estrelada pelo sobrinho adolescente do agente 007. Ao longo de quatro grandes missões — de bases de mísseis a fortalezas submersas —, o jogador enfrenta agentes da S.C.U.M., decifra cofres e desarma ogivas cheias de armadilhas. Com estrutura própria em relação ao jogo de NES, marcou presença na leva inicial de licenciados do SNES.",
+  "trivia_en": "The SNES game swaps the NES version's side-view missile-disarming minigames for multi-layered exploration stages packed with hidden keycards.",
+  "trivia_pt": "A versão de SNES troca os minigames simples do Nintendinho por fases amplas de exploração repletas de cartões-chave escondidos.",
+  "x_to_y": [
+    {
+      "game": "Super James Pond",
+      "reason_en": "Channels a much quirkier, funnier spin on 16-bit secret-agent cartoon platforming.",
+      "reason_pt": "Canaliza uma paródia bem mais cômica e excêntrica de agente secreto em plataforma 16-bit.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wayne's World",
+      "reason_en": "Shares Gray Matter's early-90s licensed SNES design style and tough old-school pacing.",
+      "reason_pt": "Compartilha o estilo de criação da Gray Matter nos jogos licenciados do início do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "James Bond Jr",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

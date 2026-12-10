@@ -1,0 +1,36 @@
+{
+  "dev": "Kaneko",
+  "genre": "Shoot'em Up",
+  "hook_en": "Morph mid-flight between sleek jet fighter and armored mecha in Kaneko's punchy, Japan-only 16-bit arcade shooter.",
+  "hook_pt": "Alterne em pleno voo entre caça veloz e mecha blindado neste intenso jogo de navinha japonês da Kaneko para Mega Drive.",
+  "id": "sega_heavy_unit_mega_drive_special",
+  "player_en": "Shmup collectors enjoy the transforming fighter-to-robot gimmick, crisp enemy formations, and faithful arcade-style power-up rhythm.",
+  "player_pt": "Colecionadores de shmups curtem a transformação entre nave e robô, as formações clássicas de inimigos e o ritmo fiel de fliperama.",
+  "pub": "Toho Company",
+  "reception_en": "Viewed in Japan as a solid, straightforward 1990 conversion of Kaneko's 1988 coin-op shooter with welcome Mega Drive polish.",
+  "reception_pt": "Visto no Japão em 1990 como uma conversão sólida e direta do arcade de 1988 da Kaneko, com bom acabamento para o Mega Drive.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Toho in Japan in December 1990, Heavy Unit: Mega Drive Special brings Kaneko's 1988 horizontal arcade shoot 'em up to Sega's 16-bit console. Picking up special power-ups transforms your agile starfighter into a heavy battle robot with distinct spreads, shields, and homing lasers across alien-infested stages.",
+  "story_pt": "Publicado pela Toho no Japão em dezembro de 1990, Heavy Unit: Mega Drive Special leva o shoot 'em up horizontal de 1988 da Kaneko ao console de 16 bits da Sega. Ao coletar melhorias específicas, sua nave ágil se transforma em um robô de combate pesado com disparos distintos, escudos e lasers teleguiados.",
+  "trivia_en": "Heavy Unit also received a PC Engine port by Fun Project—making the \"Mega Drive Special\" subtitle Kaneko's way of highlighting its tweaked console balance and exclusive touches.",
+  "trivia_pt": "Heavy Unit também ganhou versão para PC Engine, e o subtítulo \"Mega Drive Special\" destacava os ajustes de balanceamento e toques exclusivos feitos para o console da Sega.",
+  "x_to_y": [
+    {
+      "game": "Atomic Robo-Kid",
+      "reason_en": "Another tough arcade-to-Mega Drive horizontal shooter starring an armored bot.",
+      "reason_pt": "Outro shooter horizontal exigente vindo dos arcades para o Mega Drive com robô armado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Macross: Scrambled Valkyrie",
+      "reason_en": "Delivers transforming jet-to-mecha shooting thrills in the 16-bit era.",
+      "reason_pt": "Entrega tiroteios emocionantes com transformação de caça em mecha na era 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Heavy Unit - Mega Drive Special",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

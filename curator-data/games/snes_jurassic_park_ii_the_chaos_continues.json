@@ -1,0 +1,43 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Action",
+  "hook_en": "Lock and load with a co-op partner to fend off BioSyn mercenaries and rampaging dinosaurs across Isla Nublar!",
+  "hook_pt": "Engatilhe sua arma em dupla para enfrentar mercenários da BioSyn e dinossauros furiosos pela Ilha Nublar!",
+  "id": "snes_jurassic_park_ii_the_chaos_continues",
+  "player_en": "Run-and-gun fans praise its sharp 16-bit sprites, simultaneous two-player mode, and non-lethal stun weapons, calling it one of Ocean's best licensed efforts.",
+  "player_pt": "Fãs de ação elogiam os sprites detalhados, o modo cooperativo simultâneo e as armas atordoantes não letais, apontando-o como um dos melhores licenciados da Ocean.",
+  "pub": "Ocean Software",
+  "reception_en": "Reviewers welcomed the 1994 sequel's dramatic shift to Contra-style side-scrolling action, highlighting its polished graphics, crunchy audio, and tough mission structure.",
+  "reception_pt": "Os críticos aprovaram a mudança radical da sequência de 1994 para ação lateral ao estilo Contra, destacando os gráficos polidos, o áudio marcante e as missões desafiadoras.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Jurassic Park 2: The Chaos Continues)",
+  "story_en": "Developed and published by Ocean Software in 1994, Jurassic Park II: The Chaos Continues serves as a non-canonical video game sequel to the first film. Returning hero Alan Grant and teammate Michael Wolfskin battle rival BioSyn commandos and prehistoric predators across six selectable missions—choosing between lethal firepower for mercenaries and tranquilizers for endangered dinosaurs.",
+  "story_pt": "Desenvolvido e publicado pela Ocean Software em 1994, Jurassic Park II: The Chaos Continues funciona como uma continuação própria fora do cânone dos filmes. Alan Grant e seu parceiro Michael Wolfskin enfrentam comandos da BioSyn e predadores pré-históricos em seis missões, usando armas letais contra mercenários e tranquilizantes nos dinossauros.",
+  "trivia_en": "An Emergency Mode forces players to rush through timed crises like defending generators or rescuing survivors between standard stages.",
+  "trivia_pt": "O Modo Emergência interrompe o avanço com missões cronometradas, como proteger geradores e resgatar sobreviventes antes que o tempo acabe.",
+  "x_to_y": [
+    {
+      "game": "Jurassic Park",
+      "reason_en": "Ocean's 1993 SNES original combining top-down island survival with 3D indoor stages.",
+      "reason_pt": "O título original de 1993 da Ocean que mistura sobrevivência aérea e fases internas em 3D.",
+      "type": "series"
+    },
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "The gold standard of SNES side-scrolling run-and-gun co-op action.",
+      "reason_pt": "A referência máxima de ação cooperativa run-and-gun lateral no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lost World: Jurassic Park",
+      "reason_en": "Brings darker survival action back to the dinosaur-infested islands later in the decade.",
+      "reason_pt": "Traz de volta a ação de sobrevivência nas ilhas infestadas por dinossauros anos depois.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Jurassic Park II - The Chaos Continues",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Cope-Com / Electronic Arts",
+  "genre": "Action",
+  "hook_en": "Blast relentless alien waves in this Amiga vertical shooter classic tuned for crisp 60fps Mega Drive mayhem.",
+  "hook_pt": "Enfrente ondas alienígenas implacáveis neste clássico de nave do Amiga adaptado em 60fps furiosos no Mega Drive.",
+  "id": "sega_battle_squadron",
+  "player_en": "Shmup enthusiasts celebrate its responsive hitboxes, two-player co-op chaos, and pounding European chiptune-inspired FM basslines.",
+  "player_pt": "Entusiastas de jogos de nave celebram os controles responsivos, o caos em dupla cooperativa e os graves marcantes da trilha FM com pegada europeia.",
+  "pub": "Electronic Arts",
+  "reception_en": "Following huge acclaim on the Amiga in 1989, the 1990 Mega Drive port earned strong praise from console reviewers for its smooth scrolling and blistering arcade challenge.",
+  "reception_pt": "Após o enorme sucesso no Amiga em 1989, a versão de Mega Drive lançada em 1990 foi muito bem avaliada pela fluidez da rolagem vertical e pelo desafio intenso de fliperama.",
+  "sources": "Libretro DB · Wikipedia (Battle Squadron)",
+  "story_en": "Created by Danish developer Cope-Com as a sequel to Hybris on the Amiga in 1989, Battle Squadron made a celebrated leap to the Sega Mega Drive/Genesis via Electronic Arts in 1990. One or two players pilot sleek fighters across Barrax Empire strongholds, upgrading spread lasers, missiles, and screen-clearing Nova Bombs against swarming formations. Its silky scrolling and high-intensity bullet patterns made it an early 16-bit favorite among European and American shmup fans alike.",
+  "story_pt": "Criado pelo estúdio dinamarquês Cope-Com no Amiga em 1989 como sequência de Hybris, Battle Squadron ganhou uma elogiada versão para Mega Drive pela Electronic Arts em 1990. Um ou dois jogadores pilotam naves contra o Império Barrax, aprimorando lasers, mísseis e bombas Nova em meio a enxames inimigos. A fluidez técnica e os padrões intensos de tiros o consagraram rapidamente entre os fãs do gênero.",
+  "trivia_en": "Years after its 16-bit run, Cope-Com's Martin Pedersen revived Battle Squadron for iOS, Android, and modern desktops between 2011 and 2013.",
+  "trivia_pt": "Mais de vinte anos depois, os criadores originais da Cope-Com relançaram Battle Squadron para iOS, Android e computadores modernos entre 2011 e 2013.",
+  "x_to_y": [
+    {
+      "game": "MUSHA",
+      "reason_en": "Shares intense vertical-scrolling Genesis shooting, towering bosses, and relentless arcade pace.",
+      "reason_pt": "Compartilha tiroteios verticais intensos, chefes imponentes e ritmo frenético no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Truxton",
+      "reason_en": "Toaplan's iconic Genesis vertical shmup offers equally fierce enemy waves and classic bomb-saving strategy.",
+      "reason_pt": "O icônico jogo vertical da Toaplan no Mega Drive traz ondas igualmente ferozes e uso estratégico de bombas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Battle Squadron",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

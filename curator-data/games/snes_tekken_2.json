@@ -1,0 +1,36 @@
+{
+  "dev": "Unlicensed / Pirated Port",
+  "genre": "Fighting",
+  "hook_en": "An unofficial 16-bit curiosity that squeezes Namco's 3D arcade brawler Tekken 2 onto humble Super Nintendo hardware.",
+  "hook_pt": "Uma curiosidade não oficial dos 16 bits que adapta o sucesso 3D de fliperama Tekken 2 para o modesto hardware do Super Nintendo.",
+  "id": "snes_tekken_2",
+  "player_en": "Retro preservationists and bootleg-curious players explore it as a fascinating piece of late-90s unofficial console demake history.",
+  "player_pt": "Preservacionistas e curiosos por cartuchos piratas exploram o título como uma peça curiosa dos demakes não oficiais do fim dos anos 1990.",
+  "pub": "Unlicensed",
+  "reception_en": "Never officially reviewed as a commercial SNES release; remembered purely as an ambitious yet stiff unlicensed port compared to Namco's landmark 1995/1996 3D original.",
+  "reception_pt": "Nunca avaliado oficialmente como lançamento comercial de SNES; é lembrado como uma conversão não licenciada curiosa, porém rígida diante do marco 3D da Namco de 1995/1996.",
+  "sources": "Libretro DB · Wikipedia (Tekken 2) · Wikipedia PT",
+  "story_en": "While Namco's official Tekken 2 defined 3D arcade and PlayStation fighting in 1995 and 1996 with deep rosters and FMV endings, an unauthorized 16-bit adaptation surfaced for the Super Nintendo around 1997. Built by unlicensed bootleg developers, this SNES demake reimagines select fighters from the Iron Fist Tournament on a 2D plane using digitized and redrawn sprites. It stands as a notable relic of late-generation pirate cartridges aimed at regions where 32-bit consoles were still out of reach.",
+  "story_pt": "Enquanto o Tekken 2 oficial da Namco revolucionava os jogos de luta em 3D nos arcades e no PlayStation entre 1995 e 1996, uma adaptação não autorizada em 16 bits surgiu para o Super Nintendo por volta de 1997. Criado por produtores independentes não licenciados, esse demake de SNES recria lutadores do Torneio Punho de Ferro em plano 2D com sprites digitalizados e redesenhados. É uma relíquia curiosa da era final dos cartuchos piratas voltados a mercados onde os consoles de 32 bits ainda eram caros.",
+  "trivia_en": "Unofficial SNES demakes of PlayStation hits like Tekken 2 were common in the late 1990s across Asian and South American cartridge markets.",
+  "trivia_pt": "Demakes não oficiais de sucessos do PlayStation para SNES, como Tekken 2, circularam bastante no fim dos anos 1990 em mercados da Ásia e da América do Sul.",
+  "x_to_y": [
+    {
+      "game": "Street Fighter Alpha 2",
+      "reason_en": "An official, technically ambitious late-era SNES port of a 32-bit arcade fighter.",
+      "reason_pt": "Uma conversão oficial e tecnicamente ambiciosa de um clássico arcade dos anos 90 no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Killer Instinct",
+      "reason_en": "Showcases pre-rendered 3D-style fighter visuals officially engineered for the Super Nintendo.",
+      "reason_pt": "Mostra visuais pré-renderizados em estilo 3D projetados oficialmente para o Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Tekken 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

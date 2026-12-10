@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "An obscure, undocumented Game Boy ROM entry preserved in retro catalog archives with limited historical attribution.",
+  "hook_pt": "Um título obscuro e sem documentação completa de Game Boy preservado em arquivos retrô com poucos registros históricos.",
+  "id": "gb_lehman",
+  "player_en": "Archival enthusiasts occasionally investigate entries like this when auditing complete Game Boy preservation sets and unlabeled dumps.",
+  "player_pt": "Entusiastas de preservação ocasionalmente investigam registros como este ao auditar catálogos completos e dumps pouco documentados do Game Boy.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary commercial reviews or verified publication records are documented for this entry.",
+  "reception_pt": "Não há críticas comerciais contemporâneas nem registros de publicação verificados documentados para este título.",
+  "sources": "Museum Archive",
+  "story_en": "Cataloged under the title Lehman in Game Boy ROM databases, this entry lacks verified developer, publisher, or commercial retail release documentation. It remains preserved as an obscure artifact within retro digital collections pending further archival identification.",
+  "story_pt": "Catalogado sob o título Lehman em bases de ROMs de Game Boy, este registro não possui documentação verificada de estúdio, publicadora ou lançamento comercial oficial. Ele permanece preservado como um artefato obscuro em acervos digitais retrô aguardando maior identificação histórica.",
+  "trivia_en": "Complete Game Boy preservation databases sometimes retain mysterious, prototype, or mislabeled entries from early 1990s cartridge dumps so no software history is lost.",
+  "trivia_pt": "Bases completas de preservação do Game Boy às vezes mantêm registros misteriosos, protótipos ou títulos com nomes pouco documentados para que nenhum fragmento da história do portátil se perca.",
+  "x_to_y": [
+    {
+      "game": "Mechanical warfare 2",
+      "reason_en": "Another elusive, sparsely documented Game Boy archive entry.",
+      "reason_pt": "Outro registro raro e pouco documentado preservado nos arquivos de Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mission",
+      "reason_en": "Shares the same archival mystery status within classic Game Boy catalogs.",
+      "reason_pt": "Compartilha o mesmo status de mistério arquivístico nos catálogos clássicos do Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Lehman",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

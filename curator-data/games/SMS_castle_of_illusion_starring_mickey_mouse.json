@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action",
+  "hook_en": "Lead Mickey Mouse through enchanted worlds to collect seven magic gems and rescue Minnie from the wicked witch Mizrabel.",
+  "hook_pt": "Guie Mickey Mouse por reinos encantados para reunir sete joias mágicas e salvar Minnie das garras da bruxa Mizrabel.",
+  "id": "SMS_castle_of_illusion_starring_mickey_mouse",
+  "player_en": "Retro gamers adore how the 8-bit edition isn't a mere downgrade—its distinct level design and puzzle-box interaction make it a standalone classic.",
+  "player_pt": "Jogadores adoram que a edição 8-bits não é uma cópia inferior: com fases próprias e blocos interativos, brilha como um clássico independente.",
+  "pub": "Sega",
+  "reception_en": "Critically acclaimed at launch and still cited as a Master System essential for its tight controls, Disney charm, and inventive stages.",
+  "reception_pt": "Aclamado no lançamento e até hoje citado como item obrigatório do Master System pelos controles precisos, charme Disney e fases criativas.",
+  "sources": "Libretro DB · Wikipedia (Castle of Illusion Starring Mickey Mouse) · Wikipedia PT",
+  "story_en": "Rather than shrinking the 16-bit Genesis hit, Sega crafted a custom 8-bit Castle of Illusion for the Master System and Game Gear in 1991. Mickey bounces through haunted forests, toy boxes, and candy lands, picking up and throwing blocks, barrels, and switches to unlock doors and challenge Mizrabel's illusions.",
+  "story_pt": "Em vez de apenas reduzir o sucesso do Mega Drive, a Sega criou uma versão sob medida de Castle of Illusion para Master System e Game Gear em 1991. Mickey salta por florestas sombrias, caixas de brinquedos e mundos doces, erguendo blocos e barris para abrir passagens até o confronto com Mizrabel.",
+  "trivia_en": "Unlike the Genesis version, you can tackle the castle's main illusion doors in multiple orders and unlock secret areas using keys and switches!",
+  "trivia_pt": "Diferente da versão 16-bits, aqui é possível escolher a ordem de algumas portas do castelo e usar chaves e alavancas para abrir segredos!",
+  "x_to_y": [
+    {
+      "game": "Land of Illusion Starring Mickey Mouse (SMS)",
+      "reason_en": "Expands the 8-bit Illusion formula with an overworld map, power-ups, and deeper exploration.",
+      "reason_pt": "Expande a fórmula 8-bits da série Illusion com mapa mundi, poderes novos e mais exploração.",
+      "type": "series"
+    },
+    {
+      "game": "The Lucky Dime Caper Starring Donald Duck (SMS)",
+      "reason_en": "Another joyful Sega 8-bit Disney platformer starring Donald on a globe-trotting rescue quest.",
+      "reason_pt": "Outra joia 8-bits da Sega com personagens Disney, colocando o Pato Donald em uma jornada pelo mundo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Castle of Illusion Starring Mickey Mouse",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

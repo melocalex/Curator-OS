@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Platform",
+  "hook_en": "Leap across miniature ant hills in an unlicensed Asian 16-bit adaptation of Pixar's A Bug's Life.",
+  "hook_pt": "Salte por formigueiros gigantes nesta adaptação asiática não licenciada em 16 bits de Vida de Inseto.",
+  "id": "sega_bug_s_life_a_chong_chong_weiji",
+  "player_en": "Collectors of bootleg and unlicensed Asian Mega Drive carts marvel at how ambitiously late-90s studios recreated 3D-animated film hits on 16-bit hardware.",
+  "player_pt": "Colecionadores de cartuchos paralelos asiáticos se espantam com a ambição de adaptar filmes em animação 3D do fim dos anos 90 diretamente para o Mega Drive.",
+  "pub": "Unknown",
+  "reception_en": "Never officially licensed or reviewed in mainstream Western magazines, it circulates strictly as an intriguing unlicensed Mega Drive curiosity.",
+  "reception_pt": "Sem licença oficial ou cobertura na imprensa tradicional, circula exclusivamente como uma curiosidade intrigante do mercado paralelo do Mega Drive.",
+  "sources": "Libretro DB",
+  "story_en": "Known by its Mandarin subtitle Chong Chong Weiji ('Bug Crisis'—the Chinese title for Pixar's 1998 film A Bug's Life), this unlicensed Mega Drive/Genesis platformer emerged from the prolific late-1990s Taiwanese and Chinese aftermarket scene. Players guide Flik through oversized garden hazards, leaping across giant leaves and fending off grasshoppers in a 16-bit reimagining of the PlayStation/N64-era movie tie-in. Like many regional bootlegs, its exact development studio remains uncredited in official Sega records.",
+  "story_pt": "Identificado pelo subtítulo em mandarim Chong Chong Weiji (título chinês da animação Vida de Inseto, de 1998), este jogo de plataforma não licenciado surgiu no fértil mercado paralelo asiático do Mega Drive no fim dos anos 1990. O jogador guia Flik por cenários gigantes de jardim enfrentando gafanhotos em uma releitura em 16 bits do sucesso da Pixar. Como ocorre com diversas produções clandestinas da região, os créditos exatos de estúdio permanecem obscuros.",
+  "trivia_en": "Taiwanese and Chinese unlicensed teams regularly compressed 32-bit era hits like Toy Story, Tarzan, and A Bug's Life onto Mega Drive cartridges long after Sega moved on.",
+  "trivia_pt": "Equipes paralelas de Taiwan e da China frequentemente convertiam sucessos da era 32 bits, como Toy Story e Vida de Inseto, para cartuchos de Mega Drive anos após o auge do console.",
+  "x_to_y": [
+    {
+      "game": "Toy Story",
+      "reason_en": "Shows how Pixar's animated worlds officially looked on the Genesis with licensed pre-rendered sprites.",
+      "reason_pt": "Mostra como o universo da Pixar ganhou vida oficialmente no Mega Drive com sprites pré-renderizados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "A Bug's Life (PS1)",
+      "reason_en": "The official 32-bit movie tie-in that inspired these ambitious 16-bit aftermarket demakes.",
+      "reason_pt": "O jogo oficial da era 32 bits que inspirou essas curiosas adaptações paralelas em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Bug's Life, A - Chong Chong Weiji",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

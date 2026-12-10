@@ -1,0 +1,36 @@
+{
+  "dev": "Core Design",
+  "genre": "Action",
+  "hook_en": "Unleash your inner werewolf to tear through the Chimera syndicate and rescue your father.",
+  "hook_pt": "Liberte o lobisomem interior para rasgar as tropas da Chimera e resgatar seu pai sequestrado.",
+  "id": "sega_wolfchild",
+  "player_en": "Retro players admire its moody Amiga-rooted pixel art and satisfying werewolf transformation, despite stiff platform jumps.",
+  "player_pt": "Jogadores retrô admiram a pixel art sombria de origem Amiga e a transformação em lobisomem, apesar dos pulos um pouco rígidos.",
+  "pub": "Core Design",
+  "reception_en": "Well-liked for its detailed European artwork and energetic action hook, though some critics found the jump physics unforgiving.",
+  "reception_pt": "Bem recebido pelo visual detalhado de estilo europeu e boa premissa de ação, embora alguns críticos tenham achado a física dos pulos exigente.",
+  "sources": "Libretro DB · Wikipedia (Wolfchild)",
+  "story_en": "Originally created for Amiga and Atari ST before hitting the Sega Genesis and Sega CD in 1993, Core Design's Wolfchild follows Saul Morrow infiltrating the evil Chimera organization to save his kidnapped scientist father. Using his father's biotech serum, Saul transforms mid-stage into a ferocious werewolf with claw slashes and energy waves.",
+  "story_pt": "Lançado antes no Amiga e Atari ST e adaptado para Mega Drive e Sega CD em 1993, Wolfchild da Core Design acompanha Saul Morrow invadindo a organização Chimera para salvar seu pai cientista. Graças ao soro biotecnológico do pai, Saul se transforma durante as fases em um lobisomem feroz armado com garras e ondas de energia.",
+  "trivia_en": "Wolfchild was developed by British studio Core Design, which just three years later revolutionized 3D action-adventure with Tomb Raider.",
+  "trivia_pt": "Wolfchild foi desenvolvido pelo estúdio britânico Core Design, que apenas três anos depois revolucionaria a aventura em 3D com Tomb Raider.",
+  "x_to_y": [
+    {
+      "game": "Altered Beast",
+      "reason_en": "Sega's iconic arcade beast-transformation brawler.",
+      "reason_pt": "O icônico arcade da Sega de pancadaria e transformação em feras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Chuck Rock",
+      "reason_en": "Another quirky early-'90s Genesis platformer from Core Design.",
+      "reason_pt": "Outro carismático jogo de plataforma da Core Design no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Wolfchild",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

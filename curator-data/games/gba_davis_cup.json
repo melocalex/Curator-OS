@@ -1,0 +1,42 @@
+{
+  "dev": "Hokus Pokus",
+  "genre": "Sports",
+  "hook_en": "Represent your nation on clay, grass, and hard courts in this official 2002 Davis Cup tennis tie-in.",
+  "hook_pt": "Defenda seu país no saibro, na grama e na quadra rápida nesta adaptação oficial da Copa Davis de 2002.",
+  "id": "gba_davis_cup",
+  "player_en": "Handheld sports fans note it as a brisk, no-frills tennis cartridge tailored for quick tournament sets.",
+  "player_pt": "Fãs de esportes portáteis apontam o jogo como um título direto e despretensioso de tênis, bom para sets rápidos de torneio.",
+  "pub": "Ubisoft",
+  "reception_en": "Received modest reception in Europe as a serviceable portable tennis title, later overshadowed by Mario Tennis: Power Tour.",
+  "reception_pt": "Teve recepção modesta na Europa como um jogo de tênis competente no portátil, sendo depois ofuscado por Mario Tennis: Power Tour.",
+  "sources": "Libretro DB · GBA Retro Catalog",
+  "story_en": "Developed by Hokus Pokus and published by Ubisoft in 2002, Davis Cup brings the prestigious international team tennis championship to the Game Boy Advance. Players guide national squads through singles and doubles ties across multiple court surfaces, balancing shot timing, placement, and stamina.",
+  "story_pt": "Desenvolvido pela Hokus Pokus e publicado pela Ubisoft em 2002, Davis Cup leva o tradicional torneio internacional por equipes ao Game Boy Advance. Os jogadores conduzem seleções nacionais em partidas de simples e duplas por diferentes pisos, equilibrando tempo de rebatida, ângulo e fôlego.",
+  "trivia_en": "Released chiefly in European territories where the Davis Cup team format commands huge interest, it emphasized national bracket runs over solo careers.",
+  "trivia_pt": "Lançado principalmente na Europa, onde o formato por países da Copa Davis tem enorme apelo, o jogo priorizou chaves entre seleções em vez de carreira solo.",
+  "x_to_y": [
+    {
+      "game": "Davis Cup Tennis Open",
+      "reason_en": "Related catalog listing tied to the Davis Cup handheld tennis name.",
+      "reason_pt": "Registro de catálogo relacionado diretamente ao título portátil da Copa Davis.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Tennis: Power Tour",
+      "reason_en": "Camelot's acclaimed GBA tennis RPG blending crisp court mechanics with story progression.",
+      "reason_pt": "O aclamado RPG de tênis da Camelot no GBA, unindo mecânicas precisas a uma campanha envolvente.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Virtua Tennis",
+      "reason_en": "Sega's fast, arcade-pure handheld tennis classic on Game Boy Advance.",
+      "reason_pt": "O clássico de tênis arcade ágil da Sega adaptado para o Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Davis Cup",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

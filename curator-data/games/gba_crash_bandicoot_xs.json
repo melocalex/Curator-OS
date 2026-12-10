@@ -1,0 +1,43 @@
+{
+  "dev": "Vicarious Visions",
+  "genre": "Platform",
+  "hook_en": "Crash goes compact in the European edition of his crisp, crate-smashing Game Boy Advance debut.",
+  "hook_pt": "Crash encara um mundo encolhido na edição europeia de sua estreia portátil repleta de caixas e giros no GBA.",
+  "id": "gba_crash_bandicoot_xs",
+  "player_en": "European GBA players fondly recall it alongside Sonic Advance and Mario Advance as a staple portable platformer of 2002.",
+  "player_pt": "Jogadores europeus de GBA lembram dele com carinho ao lado de Sonic Advance e Mario Advance como um dos pilares de plataforma de 2002.",
+  "pub": "Universal Interactive",
+  "reception_en": "Praised by European gaming outlets for preserving the PlayStation games' charm, challenge, and crate-collecting loop in 2D.",
+  "reception_pt": "Elogiado pela imprensa europeia por preservar o charme, o desafio e a caça às caixas dos jogos de PlayStation em formato 2D.",
+  "release_date": "2002-03-15",
+  "sources": "Libretro DB · GBA Retro Catalog",
+  "story_en": "Released in PAL territories in March 2002 as Crash Bandicoot XS, this is the European counterpart to North America's The Huge Adventure from developer Vicarious Visions. Players battle Cortex's Planetary Minimizer across classic jungle, snow, and space stages, complete with time-trial relics and boss showdowns against Dingodile and Tiny Tiger.",
+  "story_pt": "Lançado nos territórios PAL em março de 2002 como Crash Bandicoot XS, este título é a edição europeia de The Huge Adventure, desenvolvido pela Vicarious Visions. Os jogadores enfrentam o minimizador planetário de Cortex em fases na selva, neve e espaço, com relíquias de contra-relógio e chefes como Dingodile e Tiny Tiger.",
+  "trivia_en": "The \"XS\" subtitle playfully stands for both \"Extra Small\"—mirroring the shrunken Earth plot—and \"excess.\"",
+  "trivia_pt": "O subtítulo \"XS\" brinca com \"Extra Small\" (em referência à Terra encolhida) e também com a palavra \"excess\".",
+  "x_to_y": [
+    {
+      "game": "Crash Bandicoot: The Huge Adventure",
+      "reason_en": "The North American release of the same Vicarious Visions platformer.",
+      "reason_pt": "A edição norte-americana exatamente deste mesmo jogo de plataforma da Vicarious Visions.",
+      "type": "series"
+    },
+    {
+      "game": "Crash Bandicoot 2: N-Tranced",
+      "reason_en": "Follows up the story with hypnotic villains and expanded pseudo-3D levels.",
+      "reason_pt": "Continua a história com vilões hipnóticos e fases pseudo-3D ainda mais variadas.",
+      "type": "series"
+    },
+    {
+      "game": "Klonoa: Empire of Dreams",
+      "reason_en": "Smart, vibrant GBA 2D platforming with clever puzzle twists and charming mascot energy.",
+      "reason_pt": "Plataforma 2D inteligente e vibrante no GBA, com toques de quebra-cabeça e muito carisma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Crash Bandicoot XS",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

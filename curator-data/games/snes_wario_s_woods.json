@@ -1,0 +1,43 @@
+{
+  "dev": "Nintendo R&D1 / Intelligent Systems",
+  "genre": "Puzzle",
+  "hook_en": "Hoist bombs, stack colorful monsters, and outsmart Wario as Toad in Nintendo's frantic twist on falling-block puzzles.",
+  "hook_pt": "Ergue bombas, empilhe monstros coloridos e passe a perna em Wario na pele de Toad nesta variação frenética de quebra-cabeça da Nintendo.",
+  "id": "snes_wario_s_woods",
+  "player_en": "Puzzle addicts love Wario's Woods for its active hands-on movement—letting Toad run, climb walls, and rearrange the stack directly instead of steering falling pieces.",
+  "player_pt": "Viciados em puzzle adoram Wario's Woods pelo controle direto em cena, permitindo que Toad corra, escale paredes e reorganize as peças na mão em vez de apenas guiá-las do topo.",
+  "pub": "Nintendo",
+  "reception_en": "Critics praised its clever reversal of Tetris-style formulas and addictive two-player battles, while noting that the SNES edition shines with crisp visuals and fierce VS modes.",
+  "reception_pt": "A crítica elogiou a inversão criativa da fórmula de blocos e os duelos viciantes para dois jogadores, destacando o brilho visual e os modos competitivos da edição de SNES.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Wario's Woods)",
+  "story_en": "Created by Nintendo R&D1 and Intelligent Systems in 1994, Wario's Woods flips classic falling-block puzzles by putting Toad directly inside the playfield. As Wario's sprite pals drop monsters and bombs from above, players dash around the arena picking up stacks, climbing columns, and lining up three or more matching colors with a bomb to clear the board. Alongside the 100-round solo quest, the Super NES version adds a dedicated VS COM tournament against quirky forest bosses and spirited two-player split-screen duels.",
+  "story_pt": "Criado pela Nintendo R&D1 e pela Intelligent Systems em 1994, Wario's Woods subverte os jogos de blocos ao colocar Toad dentro da própria arena. Enquanto aliados de Wario jogam monstros e bombas do alto, o jogador corre pelo campo erguendo pilhas, escalando colunas e alinhando três ou mais cores iguais com uma bomba para limpar a tela. Além da campanha solo de cem fases, a edição de Super NES inclui o modo VS COM contra chefes carismáticos e disputas locais intensas.",
+  "trivia_en": "While its NES sibling became the final officially licensed NES cartridge released in North America (December 1994), the SNES version actually received a unique stage structure, updated soundtrack, and distinct boss battles.",
+  "trivia_pt": "Enquanto a versão de NES entrou para a história como o último cartucho licenciado do console na América do Norte (dezembro de 1994), o jogo de SNES ganhou estrutura de fases própria, trilha renovada e chefes exclusivos.",
+  "x_to_y": [
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Another brilliant Intelligent Systems SNES puzzler built on frantic active board manipulation.",
+      "reason_pt": "Outro clássico brilhante de puzzle da Intelligent Systems no SNES baseado em manipulação ágil do tabuleiro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dr. Mario",
+      "reason_en": "Classic Nintendo color-matching puzzle lineage sharing snappy chain reactions.",
+      "reason_pt": "Clássico de combinar cores da Nintendo que compartilha reações em cadeia viciantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kirby's Avalanche",
+      "reason_en": "Fast-paced competitive SNES puzzler brimming with Nintendo character charm and trash-talking bosses.",
+      "reason_pt": "Quebra-cabeça competitivo do SNES cheio de carisma da Nintendo e chefes provocadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wario's Woods",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

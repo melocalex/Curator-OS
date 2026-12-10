@@ -1,0 +1,43 @@
+{
+  "dev": "Leland Interactive Media",
+  "genre": "Racing",
+  "hook_en": "Trade paint at 200 mph, draft rivals, and tweak your stock car setup with NASCAR veteran Kyle Petty!",
+  "hook_pt": "Dispute curvas a 300 km/h, aproveite o vácuo e ajuste seu carro de Stock Car com o veterano da NASCAR Kyle Petty!",
+  "id": "snes_kyle_petty_s_no_fear_racing",
+  "player_en": "Retro stock-car fans enjoy its track editor, detailed pit-stop adjustments, and split-screen multiplayer, even though choppy framerate and tight ovals test patience.",
+  "player_pt": "Fãs de Stock Car retrô curtem o editor de pistas, os ajustes detalhados de oficina e a tela dividida, mesmo com taxa de quadros modesta e ovais apertados.",
+  "pub": "Williams",
+  "reception_en": "Released in 1995, Kyle Petty's No Fear Racing drew modest marks from critics, who appreciated its track-construction feature and garage tuning while noting sluggish pacing compared to top SNES racers.",
+  "reception_pt": "Lançado em 1995, Kyle Petty's No Fear Racing recebeu notas moderadas da crítica, que valorizou o editor de pistas e os ajustes na garagem, mas apontou ritmo menos fluido que os melhores títulos do SNES.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Kyle Petty's No Fear Racing)",
+  "story_en": "Developed by Leland Interactive Media and published by Williams Entertainment in 1995, Kyle Petty's No Fear Racing brings full-field stock car competition to the Super Nintendo. Players tweak tire pressure, gear ratios, and spoilers across oval and road circuits—or build custom tracks in a surprisingly robust course designer.",
+  "story_pt": "Desenvolvido pela Leland Interactive Media e publicado pela Williams Entertainment em 1995, Kyle Petty's No Fear Racing leva corridas completas de Stock Car ao Super Nintendo. O jogador ajusta pressão dos pneus, relação de marchas e aerofólio em ovais e circuitos mistos — ou cria suas próprias pistas em um editor surpreendentemente completo.",
+  "trivia_en": "The game carries dual branding from both NASCAR driver Kyle Petty and the iconic 1990s extreme-sports apparel label No Fear.",
+  "trivia_pt": "O título une duas marcas famosas dos anos 90 nos EUA: o piloto da NASCAR Kyle Petty e a grife de esportes radicais No Fear.",
+  "x_to_y": [
+    {
+      "game": "Newman Haas IndyCar featuring Nigel Mansell",
+      "reason_en": "Another mid-90s SNES open-wheel and oval racing sim with garage tuning and celebrity branding.",
+      "reason_pt": "Outro simulador de corridas de meados dos anos 90 no SNES com ajustes de garagem e piloto famoso.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bill Elliott's NASCAR Challenge / Nigel Mansell's World Championship Racing",
+      "reason_en": "Pairs classic 16-bit motorsport tuning with split-view cockpit speed.",
+      "reason_pt": "Combina ajustes técnicos de automobilismo nos 16 bits com corrida em cockpit.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Michael Andretti's Indy Car Challenge",
+      "reason_en": "Delivers similar 1990s American motorsport simulation and two-player SNES splits.",
+      "reason_pt": "Entrega simulação parecida de automobilismo americano dos anos 90 com tela dividida no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Kyle Petty's No Fear Racing",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

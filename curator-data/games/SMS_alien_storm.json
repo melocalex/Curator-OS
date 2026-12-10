@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action / Beat 'em Up",
+  "hook_en": "Blast shapeshifting alien invaders across sidewalks, shop interiors, and high-speed dashes in Sega's quirky 8-bit arcade conversion.",
+  "hook_pt": "Detone invasores alienígenas nas ruas, dentro de lojas e em corridas alucinantes nessa adaptação arcade cheia de personalidade.",
+  "id": "SMS_alien_storm",
+  "player_en": "Fans enjoy the variety between street brawling and first-person shooting galleries, even if the 8-bit port trims two-player co-op.",
+  "player_pt": "Jogadores curtem a alternância entre pancadaria de rua e fases de tiro em primeira pessoa, apesar da ausência do modo cooperativo nos 8-bits.",
+  "pub": "Sega",
+  "reception_en": "Noted as a faithful single-player condensation of Sega's 1990 coin-op, preserving the weird alien designs and fast arcade pacing.",
+  "reception_pt": "Reconhecido como uma conversão competente do fliperama de 1990 para um jogador, mantendo os monstros bizarros e o ritmo acelerado.",
+  "sources": "Libretro DB · Wikipedia (Alien Storm)",
+  "story_en": "Originally created by Sega's Team Shinobi for arcades in 1990, Alien Storm brought arcade squad 'Alien Busters' to the Master System. Mixing side-scrolling beat 'em up brawls with crosshair shooting galleries inside ravaged buildings and auto-scrolling sprint stages, it kept the coin-op's bizarre B-movie flair.",
+  "story_pt": "Criado originalmente pela equipe Team Shinobi da Sega para os fliperamas em 1990, Alien Storm levou o esquadrão Alien Busters ao Master System. Misturando pancadaria lateral, tiroteios em primeira pessoa dentro de estabelecimentos e fases de corrida automática, preserva o estilo filme B do arcade.",
+  "trivia_en": "The game was built by the same Sega team behind Golden Axe—even sharing its magic-meter energy system and quirky enemy humor.",
+  "trivia_pt": "O jogo nasceu da mesma equipe de Golden Axe na Sega, herdando até a barra de energia especial e o humor ácido nos inimigos.",
+  "x_to_y": [
+    {
+      "game": "Golden Axe (SMS)",
+      "reason_en": "Built by the same Sega arcade lineage, swapping sci-fi lasers for fantasy swords and magic.",
+      "reason_pt": "Da mesma linhagem arcade da Sega, trocando armas futuristas por espadas e magias de fantasia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Streets of Rage (SMS)",
+      "reason_en": "Delivers punchy Master System street brawling with slicker combat depth.",
+      "reason_pt": "Oferece pancadaria de rua ainda mais refinada e fluida no próprio Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Alien Storm",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

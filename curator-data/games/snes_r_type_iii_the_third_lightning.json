@@ -1,0 +1,36 @@
+{
+  "dev": "Jaleco",
+  "genre": "Shoot'em Up",
+  "hook_en": "Master three distinct Force attachments and survive Bydo ambushes in Irem's SNES-exclusive side-scrolling shooter landmark.",
+  "hook_pt": "Domine três unidades Force distintas e sobreviva às emboscadas do Império Bydo neste marco dos shooters horizontais no SNES.",
+  "id": "snes_r_type_iii_the_third_lightning",
+  "player_en": "Players celebrate its atmospheric industrial art, multi-phase bosses, and strategic depth gained from picking Round, Shadow, or Cyclone Force modules.",
+  "player_pt": "Jogadores celebram a direção de arte industrial, os chefes com múltiplas fases e a profundidade estratégica ao escolher entre os módulos Round, Shadow ou Cyclone.",
+  "pub": "Irem",
+  "reception_en": "Widely acclaimed in 1994 reviews for pushing SNES graphics and sound while delivering authentic, uncompromising R-Type intensity.",
+  "reception_pt": "Amplamente aclamado nas análises de 1994 por levar os gráficos e o som do SNES ao limite enquanto entregava a intensidade autêntica de R-Type.",
+  "sources": "Libretro DB · Wikipedia (R-Type III: The Third Lightning)",
+  "story_en": "Released in Japan in 1993 by Irem and brought to Western SNES owners in 1994, R-Type III: The Third Lightning stands out as a bespoke 16-bit chapter developed by Tamtex. Its signature innovation—choosing one of three Force pods before takeoff and overheating the Wave Cannon for mega-blasts—gave the classic Bydo struggle fresh tactical variety.",
+  "story_pt": "Lançado no Japão em 1993 pela Irem e levado ao Ocidente em 1994, R-Type III: The Third Lightning se destaca como um capítulo inédito criado pela Tamtex especialmente para o SNES. Sua grande novidade — escolher um entre três módulos Force antes da decolagem e sobrecarregar o Wave Cannon — trouxe nova variedade tática à guerra contra os Bydo.",
+  "trivia_en": "The game runs backward through an entire level during one memorable sequence, forcing players to adjust their Force positioning on the fly.",
+  "trivia_pt": "O jogo possui uma sequência memorável em que a fase se inverte e avança para trás, exigindo que o jogador reposicione o Force em pleno combate.",
+  "x_to_y": [
+    {
+      "game": "R-Type",
+      "reason_en": "The 1987 arcade original that introduced the iconic attachable Force pod.",
+      "reason_pt": "O clássico arcade de 1987 que apresentou o icônico módulo Force acoplável.",
+      "type": "series"
+    },
+    {
+      "game": "Gradius III",
+      "reason_en": "A fellow 16-bit horizontal shooter offering deep weapon customization and tough boss gauntlets.",
+      "reason_pt": "Outro grande shooter horizontal 16-bit com personalização de armas e chefes desafiadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "R-Type III - The Third Lightning",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

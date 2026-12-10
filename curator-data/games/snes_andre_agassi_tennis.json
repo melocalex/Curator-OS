@@ -1,0 +1,36 @@
+{
+  "dev": "Radiance Software",
+  "genre": "Sports",
+  "hook_en": "Step onto the court with tennis icon Andre Agassi in a 16-bit behind-the-player tournament sim with a practice ball machine.",
+  "hook_pt": "Entre em quadra com o ícone do tênis Andre Agassi neste simulador 16-bit com visão em terceira pessoa e máquina de treino.",
+  "id": "snes_andre_agassi_tennis",
+  "player_en": "Sports collectors note its neat third-person camera angle, though most SNES tennis fans still rank Super Tennis well ahead for fluid ball physics.",
+  "player_pt": "Colecionadores destacam a câmera em terceira pessoa, embora a maioria dos fãs de tênis no SNES ainda prefira a física fluida de Super Tennis.",
+  "pub": "Tecmagik",
+  "reception_en": "Reviews were average, praising the star endorsement and practice mode while finding the animations and shot timing stiffer than Nintendo's Super Tennis.",
+  "reception_pt": "As análises foram medianas, elogiando o licenciamento e o modo de treino, mas apontando animações e tempo de rebatida inferiores a Super Tennis.",
+  "sources": "Libretro DB; Wikipedia (Andre Agassi Tennis)",
+  "story_en": "Developed by Radiance Software and published by Tecmagik in 1993, Andre Agassi Tennis brings the flamboyant Grand Slam champion's likeness to the Super NES. Players compete across grass, clay, and hard courts in single matches, doubles, and password-saved world tournaments, or sharpen reflexes against a ball-machine practice mode.",
+  "story_pt": "Desenvolvido pela Radiance Software e publicado pela Tecmagik em 1993, Andre Agassi Tennis traz o carismático campeão de Grand Slam ao Super NES. Os jogadores disputam partidas simples, duplas e torneios mundiais com senhas em quadras de grama, saibro e piso duro, além de treinar reflexos contra uma máquina de bolas.",
+  "trivia_en": "Unlike Super Tennis's fixed top-down broadcast view, Andre Agassi Tennis positions the camera tightly behind your player's shoulders.",
+  "trivia_pt": "Diferente da visão aérea fixa de Super Tennis, Andre Agassi Tennis posiciona a câmera bem atrás dos ombros do tenista.",
+  "x_to_y": [
+    {
+      "game": "Super Tennis",
+      "reason_en": "The SNES benchmark for crisp, responsive 16-bit arcade tennis gameplay.",
+      "reason_pt": "A referência absoluta no SNES para jogabilidade ágil e precisa de tênis em 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jimmy Connors Pro Tennis Tour",
+      "reason_en": "Another 1990s tennis star vehicle on SNES with tour progression and varied court surfaces.",
+      "reason_pt": "Outro título de tênis estrelado por um astro nos anos 90 no SNES com circuitos e pisos variados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Andre Agassi Tennis",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

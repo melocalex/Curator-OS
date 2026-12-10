@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Step onto a rotating Mode 7 hardwood court in the console basketball pioneer known as NCAA Basketball.",
+  "hook_pt": "Entre em uma quadra rotativa em Mode 7 no pioneiro do basquete em perspectiva 3D nos consoles.",
+  "id": "snes_world_league_basketball",
+  "player_en": "Retro sports fans credit its Mode 7 behind-the-player camera as a landmark innovation, even if the low framerate feels choppy today.",
+  "player_pt": "Fãs de esportes retrô reconhecem a câmera traseira em Mode 7 como um marco histórico, mesmo que a taxa de quadros pareça lenta hoje em dia.",
+  "pub": "Nintendo",
+  "reception_en": "Hailed at launch for breaking away from side-view hoops with a bold 3D perspective, paving the way for modern basketball camera angles.",
+  "reception_pt": "Celebrado no lançamento por romper com a visão lateral tradicional com uma ousada câmera 3D, abrindo caminho para os jogos modernos de basquete.",
+  "sources": "Libretro DB · Wikipedia (NCAA Basketball (video game))",
+  "story_en": "Developed by Sculptured Software and published by Nintendo, this game launched in North America as NCAA Basketball before heading to Europe as World League Basketball (and Japan as Super Dunk Shot). It was the first console basketball title to use a dynamic 3D player's-eye camera powered by SNES Mode 7 scaling and rotation. For the PAL edition, college teams were swapped for fictional international city squads while keeping the full season and tournament structure.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Nintendo, o título saiu na América do Norte como NCAA Basketball antes de chegar à Europa como World League Basketball. Foi o primeiro jogo de basquete de console a usar câmera dinâmica 3D atrás do jogador graças ao Mode 7 do SNES. Na edição europeia, as equipes universitárias deram lugar a times internacionais fictícios, mantendo a estrutura completa de liga e torneio.",
+  "trivia_en": "Sculptured Software later used this same Mode 7 court engine for NHL Stanley Cup, applying rotating 3D perspective to ice hockey.",
+  "trivia_pt": "A Sculptured Software reaproveitou essa mesma engine de quadra em Mode 7 em NHL Stanley Cup para levar a câmera 3D ao hóquei no gelo.",
+  "x_to_y": [
+    {
+      "game": "NHL Stanley Cup",
+      "reason_en": "Applies Sculptured Software's exact rotating Mode 7 camera to ice hockey.",
+      "reason_pt": "Aplica a mesma câmera giratória em Mode 7 da Sculptured Software ao hóquei.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NBA Jam",
+      "reason_en": "Delivers faster, arcade-style 2-on-2 SNES hoops without Mode 7 slowdown.",
+      "reason_pt": "Entrega basquete arcade 2 contra 2 veloz no SNES sem quedas de quadros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "World League Basketball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "SIMS",
+  "genre": "Platform",
+  "hook_en": "Dash through traps as Tom to nab the elusive Jerry in a brisk portable chase full of slapstick hazards.",
+  "hook_pt": "Corra por armadilhas como Tom para capturar o escorregadio Jerry em uma perseguição portátil cheia de trapalhadas.",
+  "id": "gg_tom_and_jerry_the_movie",
+  "player_en": "Fans appreciate the bright cartoon sprites and punchy short stages, though some find the slippery momentum and strict timer demanding.",
+  "player_pt": "Fãs apreciam os sprites cartunescos coloridos e fases curtas e ágeis, embora alguns achem a inércia escorregadia e o cronômetro rígido bem exigentes.",
+  "pub": "SEGA",
+  "reception_en": "Viewed as a solid, kid-friendly Game Gear platformer that looked vibrant on the handheld screen even though its story had little to do with the animated movie.",
+  "reception_pt": "Visto como um bom jogo de plataforma acessível no Game Gear, com visual vibrante na tela portátil, embora sua trama pouco tivesse a ver com o longa animado.",
+  "release_date": "1993",
+  "sources": "Libretro DB; Wikipedia (Tom and Jerry: The Movie (video game))",
+  "story_en": "Developed by SIMS and published by Sega in 1993, the Game Gear edition of Tom and Jerry: The Movie arrived a year after the Master System original with completely redesigned stages. Players control Tom as he races against the clock through household, street, and rooftop levels to catch Jerry before the mouse slips away.",
+  "story_pt": "Desenvolvido pela SIMS e publicado pela Sega em 1993, Tom and Jerry: The Movie no Game Gear chegou um ano após o original de Master System com fases totalmente refeitas. O jogador controla Tom correndo contra o relógio por cômodos, ruas e telhados para alcançar Jerry antes que o ratinho escape.",
+  "trivia_en": "Despite sharing the title of the 1992 animated musical film, the game skips the movie's plot entirely—Tom and Jerry never even team up here!",
+  "trivia_pt": "Apesar de dividir o nome com o filme musical de 1992, o jogo ignora totalmente a história do longa — aqui Tom e Jerry sequer viram aliados!",
+  "x_to_y": [
+    {
+      "game": "Tom and Jerry: The Movie (Master System)",
+      "reason_en": "The 1992 8-bit console companion featuring completely different level layouts with the same chase formula.",
+      "reason_pt": "O irmão de 1992 no console de 8 bits com mapas de fases totalmente diferentes e a mesma dinâmica de perseguição.",
+      "type": "series"
+    },
+    {
+      "game": "Bugs Bunny in Double Trouble (Game Gear)",
+      "reason_en": "Another colorful cartoon slapstick platformer bringing classic animation rivals to Sega's handheld.",
+      "reason_pt": "Outro jogo de plataforma cartunesco colorido que leva rivais clássicos da animação ao portátil da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tom and Jerry - The Movie",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

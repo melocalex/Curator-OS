@@ -1,0 +1,36 @@
+{
+  "dev": "Epoch",
+  "genre": "Action / RPG",
+  "hook_en": "Raise miniature robotic dolls and battle in tabletop cyber-arenas in this GBA adaptation of Angelic Layer.",
+  "hook_pt": "Treine bonecas robóticas em miniatura e lute em arenas cibernéticas de mesa nesta adaptação de Angelic Layer para o GBA.",
+  "id": "gba_mobile_angel_field",
+  "player_en": "Anime and retro RPG fans enjoy its faithful depiction of Angelic Layer's doll-customization loops and tournament matches.",
+  "player_pt": "Fãs de anime e RPG retrô gostam da adaptação fiel dos torneios e da personalização de bonecas de Angelic Layer.",
+  "pub": "Epoch",
+  "reception_en": "A Japan-exclusive anime tie-in remembered as a neat, fan-oriented portable adaptation of CLAMP's Angelic Layer series.",
+  "reception_pt": "Um jogo de anime exclusivo do Japão lembrado como uma adaptação portátil simpática e voltada aos fãs da obra Angelic Layer, do grupo CLAMP.",
+  "sources": "Catalog Title Mapping (Kidou Tenshi Angelic Layer: Misaki to Yume no Tenshi-tachi)",
+  "story_en": "\"Mobile angel field\" is a direct machine translation of the Chinese title for Kidou Tenshi Angelic Layer: Misaki to Yume no Tenshi-tachi, published by Epoch for the Game Boy Advance in 2001. Based on CLAMP's manga and anime franchise, it follows protagonist Misaki Suzuhara as she builds and commands custom \"Angels\" in competitive arena duels. Between bouts, players shop for parts, adjust stats, and interact with characters from the series.",
+  "story_pt": "\"Mobile angel field\" é uma tradução direta do título chinês de Kidou Tenshi Angelic Layer: Misaki to Yume no Tenshi-tachi, publicado pela Epoch para o Game Boy Advance em 2001. Baseado no mangá e anime do grupo CLAMP, acompanha a protagonista Misaki Suzuhara enquanto ela monta e controla bonecas \"Angels\" em duelos competitivos de arena. Entre as partidas, é possível comprar peças, ajustar atributos e conversar com personagens da série.",
+  "trivia_en": "CLAMP later revisited the Angelic Layer universe spiritually through Chobits, featuring subtle callbacks to its doll-computing technology.",
+  "trivia_pt": "O grupo CLAMP revisitou espiritualmente o universo de Angelic Layer mais tarde em Chobits, com referências sutis à mesma tecnologia de bonecas.",
+  "x_to_y": [
+    {
+      "game": "Custom Robo GX",
+      "reason_en": "Delivers a similarly addictive loop of customizing miniature mechanical fighters for arena battles on GBA.",
+      "reason_pt": "Entrega um ciclo igualmente viciante de montar lutadores mecânicos em miniatura para batalhas em arena no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Medabots: Metabee / Rokusho",
+      "reason_en": "Combines collectible robot-part customization with tournament progression on the Game Boy Advance.",
+      "reason_pt": "Combina personalização de peças robóticas colecionáveis com progressão em torneios no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Mobile angel field",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

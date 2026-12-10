@@ -1,0 +1,36 @@
+{
+  "dev": "Malibu Games",
+  "genre": "Sports",
+  "hook_en": "Swap pads for cleats in an unusual two-in-one SNES sports cartridge pairing gridiron action with America's pastime.",
+  "hook_pt": "Troque os ombros acolchoados pelas chuteiras em um cartucho raro de dois esportes que reúne futebol americano e beisebol no SNES.",
+  "id": "snes_sports_illustrated_championship_football_b",
+  "player_en": "Collectors view this double-feature cartridge as a nostalgic slice of mid-1990s multi-sport packaging—simple to pick up, if outclassed by dedicated Madden or Ken Griffey titles.",
+  "player_pt": "Colecionadores veem este cartucho duplo como um retrato nostálgico da metade dos anos 1990 — simples de jogar, ainda que superado por títulos dedicados como Madden ou Ken Griffey.",
+  "pub": "Malibu Games",
+  "reception_en": "Critics gave it average-to-mediocre marks in 1994, appreciating the two-games-in-one value while noting that neither sport matched the depth of standalone market leaders.",
+  "reception_pt": "A crítica deu notas medianas em 1994, valorizando o pacote de dois jogos em um único cartucho, mas apontando que nenhum dos esportes alcançava a profundidade dos líderes individuais.",
+  "sources": "Libretro DB",
+  "story_en": "Released by Malibu Games in 1994 under the Sports Illustrated magazine banner, Sports Illustrated Championship Football & Baseball bundles two distinct sports games onto a single SNES cartridge. Players choose between an overhead-view football game with playbook calls and a traditional behind-the-plate baseball simulation complete with season stats. Though neither mode carries official NFL or MLB team licenses, fictional squads keep the two-player couch rivalry lively.",
+  "story_pt": "Lançado pela Malibu Games em 1994 sob o selo da revista Sports Illustrated, Sports Illustrated Championship Football & Baseball reúne dois esportes distintos em um único cartucho de SNES. O jogador escolhe entre futebol americano com visão superior e chamadas de jogadas, ou beisebol tradicional atrás do rebatedor com estatísticas de temporada. Mesmo sem licenças oficiais da NFL ou MLB, os times fictícios garantem boas disputas para dois jogadores.",
+  "trivia_en": "On Sega Genesis, the football half of this package was sold separately as Sports Illustrated: Championship Football, making the SNES two-in-one combo unique to Nintendo's console.",
+  "trivia_pt": "No Mega Drive, a metade de futebol americano foi vendida separadamente, tornando este pacote dois-em-um uma exclusividade do Super Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Madden NFL '94",
+      "reason_en": "For deeper, officially licensed 16-bit American football on the Super Nintendo.",
+      "reason_pt": "Para quem busca futebol americano em 16 bits mais profundo e licenciado no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Batter Up",
+      "reason_en": "Delivers crisp, straightforward 16-bit baseball action with classic SNES charm.",
+      "reason_pt": "Entrega partidas diretas e ágeis de beisebol em 16 bits com charme clássico do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Sports Illustrated Championship Football & Baseball",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

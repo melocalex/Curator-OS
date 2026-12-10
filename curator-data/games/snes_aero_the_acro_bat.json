@@ -1,0 +1,36 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Platform",
+  "hook_en": "Leap through flaming circus hoops and dive-kick evil clowns as Sunsoft's high-flying red bat mascot.",
+  "hook_pt": "Salte por arcos de fogo e dê voadoras em palhaços malignos com o acrobático morcego mascote da Sunsoft.",
+  "id": "snes_aero_the_acro_bat",
+  "player_en": "Retro platformer fans fondly remember the circus aesthetic and mid-air drill attack, though many warn of tricky stage objectives and spiky hazards.",
+  "player_pt": "Fãs de plataforma retrô lembram com carinho do clima circense e do ataque aéreo em parafuso, mas alertam para objetivos exigentes e muitos espinhos.",
+  "pub": "Sunsoft",
+  "reception_en": "A commercial hit in 1993, winning praise for bold 16-bit graphics and energetic music while drawing criticism for punishing instant-death traps.",
+  "reception_pt": "Foi um sucesso comercial em 1993, elogiado pelos gráficos 16-bit vibrantes e trilha energética, embora criticado por armadilhas punitivas de morte instantânea.",
+  "sources": "Libretro DB; Wikipedia (Aero the Acro-Bat); Wikipedia PT",
+  "story_en": "Created by David Siller and developed by Iguana Entertainment for Sunsoft in 1993, Aero the Acro-Bat joined the 1990s mascot boom with a circus twist. As Aero, players navigate Amusement Park and Circus levels, completing checklists like riding roller coasters or jumping through hoops to foil the mad industrialist Edgar Ektor.",
+  "story_pt": "Criado por David Siller e desenvolvido pela Iguana Entertainment para a Sunsoft em 1993, Aero the Acro-Bat entrou na onda dos mascotes dos anos 90 com temática circense. No controle de Aero, o jogador percorre parques e circos cumprindo tarefas como andar de montanha-russa e cruzar arcos para deter o vilão Edgar Ektor.",
+  "trivia_en": "In 2002, Metro3D brought Aero to the Game Boy Advance, finally adding a battery save feature that the 1993 console cartridges lacked.",
+  "trivia_pt": "Em 2002, a Metro3D lançou o jogo para Game Boy Advance, adicionando finalmente um sistema de save por bateria ausente nos cartuchos de 1993.",
+  "x_to_y": [
+    {
+      "game": "Aero the Acro-Bat 2",
+      "reason_en": "Smoother, faster sequel that refines the controls and removes tedious checklist objectives.",
+      "reason_pt": "Sequência mais ágil e fluida que refina os controles e elimina objetivos repetitivos.",
+      "type": "series"
+    },
+    {
+      "game": "Zero the Kamikaze Squirrel",
+      "reason_en": "Spin-off starring Aero's martial-arts squirrel rival in his own SNES platformer.",
+      "reason_pt": "Derivado estrelado pelo esquilo rival de Aero em seu próprio jogo de plataforma no SNES.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Aero the Acro-Bat",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sterling Silver Software",
+  "genre": "Racing / Vehicular Combat",
+  "hook_en": "Lock lasers, grab airborne fuel canisters, and blast rival roadsters across 50 treacherous rally stages in Atari's high-octane classic.",
+  "hook_pt": "Dispare lasers, colete combustível pelo caminho e exploda rivais em 50 pistas traiçoeiras neste clássico veloz de combate veicular da Atari.",
+  "id": "sega_roadblasters",
+  "player_en": "Arcade nostalgia fans enjoy its crisp speed sensation, escalating weapon pickups, and tight fuel-management tension on every lap.",
+  "player_pt": "Fãs nostálgicos de arcade curtem a sensação nítida de velocidade, os aprimoramentos de armas e a tensão constante de gerenciar o combustível até a linha de chegada.",
+  "pub": "Atari / Tengen",
+  "reception_en": "The 1991 Genesis port by Sterling Silver Software earned solid praise for preserving the frantic gun-toting racing loop of Atari's 1987 arcade hit.",
+  "reception_pt": "A versão de Mega Drive de 1991 feita pela Sterling Silver Software recebeu bons elogios por preservar o ritmo frenético de corrida e tiro do arcade de 1987 da Atari.",
+  "sources": "Libretro DB · Wikipedia (RoadBlasters)",
+  "story_en": "Originally unleashed in arcades by Atari Games in 1987, RoadBlasters hit the Sega Genesis in 1991 via Tengen and Sterling Silver Software. Players pilot an armed sports car through 50 escalating rally courses, shooting motorcycles, turrets, and mines while racing a rapidly draining fuel gauge. Supply planes periodically drop nitro boosts, shields, and devastating cruise missiles to keep the momentum roaring.",
+  "story_pt": "Lançado originalmente nos fliperamas pela Atari Games em 1987, RoadBlasters chegou ao Mega Drive em 1991 pelas mãos da Tengen e da Sterling Silver Software. O jogador pilota um carro esportivo armado por 50 pistas progressivas, destruindo motos, torretas e minas enquanto tenta não ficar sem combustível. Aviões de apoio ainda lançam nitros, escudos e mísseis especiais para manter a adrenalina no máximo.",
+  "trivia_en": "Atari's original arcade cabinet sported a futuristic yoke steering wheel with twin thumb-triggers styled like a jet fighter's cockpit.",
+  "trivia_pt": "O gabinete original de arcade da Atari trazia um volante futurista em formato de manche com dois gatilhos nos polegares, inspirado em caças de combate.",
+  "x_to_y": [
+    {
+      "game": "Spy Hunter",
+      "reason_en": "Delivers classic weaponized spy-car arcade action against relentless road rivals.",
+      "reason_pt": "Entrega ação clássica de carro espião armado contra rivais implacáveis na estrada.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "OutRun",
+      "reason_en": "Shares brisk 16-bit pseudo-3D highway speed on the Sega Genesis.",
+      "reason_pt": "Compartilha velocidade pseudo-3D em rodovias no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "RoadBlasters",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

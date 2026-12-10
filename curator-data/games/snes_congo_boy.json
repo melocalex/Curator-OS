@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown / Unverified",
+  "genre": "Platform / Action",
+  "hook_en": "An elusive archival SNES entry whose title echoes Data East's prehistoric platformer Congo's Caper.",
+  "hook_pt": "Um título misterioso nos arquivos do SNES cujo nome remete ao clássico pré-histórico Congo's Caper.",
+  "id": "snes_congo_boy",
+  "player_en": "Largely unknown outside ROM preservation lists, where enthusiasts occasionally investigate it as a possible alternate title or obscure build.",
+  "player_pt": "Praticamente desconhecido fora das listas de preservação, onde entusiastas ocasionalmente o investigam como possível variante ou título obscuro.",
+  "pub": "Unknown / Unverified",
+  "reception_en": "No contemporary critical reviews exist for a standalone retail game under this title.",
+  "reception_pt": "Não existem análises da época registradas para um lançamento comercial oficial com esse nome.",
+  "sources": "Museum archive index",
+  "story_en": "Congo Boy appears in niche retro catalog indexes without verified developer, publisher, or retail release dates on the Super Nintendo. Unlike Data East's licensed 1993 platformer Congo's Caper, standard Nintendo release archives do not document a commercial cartridge under the name Congo Boy. It remains preserved as an unverified catalog anomaly for curious historians.",
+  "story_pt": "Congo Boy aparece em índices retrô específicos sem registros confirmados de desenvolvedora, publicadora ou lançamento comercial no Super Nintendo. Ao contrário de Congo's Caper, lançado oficialmente pela Data East em 1993, os catálogos tradicionais da Nintendo não registram um cartucho comercial com esse título. Permanece catalogado apenas como uma curiosidade ainda não verificada pelos historiadores.",
+  "trivia_en": "Many obscure entries in multi-system ROM lists stem from early prototype working titles, pirate multicarts, or regional translation nicknames.",
+  "trivia_pt": "Muitos nomes enigmáticos em listas antigas de ROMs surgem de títulos provisórios de protótipos, cartuchos piratas ou apelidos regionais de traduções.",
+  "x_to_y": [
+    {
+      "game": "Congo's Caper",
+      "reason_en": "Data East's official SNES prehistoric action-platformer starring a half-human monkey boy.",
+      "reason_pt": "O jogo oficial de plataforma pré-histórica da Data East no SNES, estrelado por um garoto meio-macaco.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Joe & Mac",
+      "reason_en": "Data East's cheerful caveman co-op platformer that shares Congo's Caper's universe.",
+      "reason_pt": "O divertido jogo cooperativo de homens das cavernas da Data East no mesmo universo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Congo boy",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

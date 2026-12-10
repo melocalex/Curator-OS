@@ -1,0 +1,36 @@
+{
+  "dev": "Kemco",
+  "genre": "Shooter",
+  "hook_en": "Grab the Super Scope and blast rogue bio-mechanical horrors in Kemco's fast futuristic rail shooter.",
+  "hook_pt": "Empunhe a Super Scope e destrua máquinas biomecânicas neste veloz jogo de tiro sobre trilhos da Kemco.",
+  "id": "snes_x_zone",
+  "player_en": "Super Scope enthusiasts rate it among the peripheral's best action showcases, highlighting its punchy bosses and energetic sci-fi visuals.",
+  "player_pt": "Entusiastas da Super Scope o colocam entre os melhores títulos do acessório, destacando os chefes intensos e o visual sci-fi vibrante.",
+  "pub": "Kemco",
+  "reception_en": "Well received by light-gun owners for slick scaling effects, crisp target feedback, and frantic boss battles across a brief arcade-length campaign.",
+  "reception_pt": "Bem recebido pelos donos da Super Scope pelos efeitos de escala ágeis, boa resposta dos disparos e chefes intensos em uma campanha curta de estilo arcade.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Developed and published by Kemco in 1993, X Zone is one of the few original third-party light-gun rail shooters designed specifically for Nintendo's Super Scope bazooka. Players blast their way through a rampaging cybernetic defense network across four multi-stage zones, targeting weak points on towering mechanical bosses. Mode 7 scrolling floors, rapid-fire missiles, and smart bombs keep the first-person action relentless from start to finish.",
+  "story_pt": "Desenvolvido e publicado pela Kemco em 1993, X Zone é um dos raros jogos de tiro originais de estúdios terceiros feitos sob medida para a bazuca Super Scope da Nintendo. O jogador enfrenta uma rede cibernética rebelde em quatro zonas, mirando pontos fracos de chefes mecânicos gigantes. Pisos em Mode 7, tiros rápidos e bombas especiais mantêm o ritmo intenso em primeira pessoa do começo ao fim.",
+  "trivia_en": "Unlike several other Super Scope releases, X Zone cannot be played with a standard controller or SNES Mouse, strictly requiring the light-gun bazooka.",
+  "trivia_pt": "Diferente de alguns títulos compatíveis com o acessório, X Zone exige obrigatoriamente a Super Scope e não aceita controle padrão nem SNES Mouse.",
+  "x_to_y": [
+    {
+      "game": "Yoshi's Safari",
+      "reason_en": "Nintendo's own premier Mode 7 Super Scope rail-shooting adventure.",
+      "reason_pt": "A principal aventura da própria Nintendo com tiro em Mode 7 para a Super Scope.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Battle Clash",
+      "reason_en": "Intelligent Systems' mech-dueling Super Scope showcase with unforgettable bosses.",
+      "reason_pt": "Outro destaque da Super Scope focado em duelos de mechas e chefes marcantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "X Zone",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "HAL Laboratory / Nintendo EAD",
+  "genre": "Sports / Puzzle",
+  "hook_en": "Bank trick shots, copy enemy powers, and putt Kirby himself across isometric floating courses in a wildly creative mini-golf twist!",
+  "hook_pt": "Faça tacadas com efeito, copie poderes inimigos e lance o próprio Kirby em campos isométricos flutuantes neste minigolfe super criativo!",
+  "id": "snes_kirby_s_dream_course",
+  "player_en": "Cult fans adore its inventive physics, hilarious two-player sabotage, and vibrant speedrun-friendly trick routes.",
+  "player_pt": "Fãs cult adoram a física inventiva, a sabotagem divertida no modo para dois jogadores e as rotas secretas cheias de atalhos.",
+  "pub": "Nintendo",
+  "reception_en": "Kirby's Dream Course earned glowing praise in 1995 for turning miniature golf into an inventive Kirby puzzle-platformer filled with smart level geometry and multiplayer laughs.",
+  "reception_pt": "Kirby's Dream Course recebeu grandes elogios em 1995 por transformar o minigolfe em um quebra-cabeça criativo de Kirby cheio de geometria inteligente e diversão em dupla.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Kirby's Dream Course)",
+  "story_en": "Co-developed by HAL Laboratory and Nintendo EAD and released in the West in 1995, Kirby's Dream Course turns Kirby into a living golf ball on elevated, checkered isometric islands. Rather than aiming straight for the hole, players bounce through Dream Land foes to clear the board, stealing powers like Spark, Tornado, and Hi-Jump to bend trajectories mid-roll.",
+  "story_pt": "Codesenvolvido pela HAL Laboratory e Nintendo EAD e lançado no Ocidente em 1995, Kirby's Dream Course transforma Kirby em uma bola de golfe viva em ilhas isométricas elevadas. Antes de encaçapar, o jogador acerta inimigos clássicos pelo caminho, absorvendo poderes como Spark, Tornado e Hi-Jump para alterar a trajetória em pleno movimento.",
+  "trivia_en": "It marked Kirby's very first appearance on the Super Nintendo, originally prototyping as an unrelated mini-golf concept called Special Tee Shot before receiving the Dream Land cast.",
+  "trivia_pt": "Foi a estreia de Kirby no Super Nintendo, surgido inicialmente de um protótipo de golfe chamado Special Tee Shot antes de ganhar o elenco de Dream Land.",
+  "x_to_y": [
+    {
+      "game": "Kirby Super Star",
+      "reason_en": "Brings Kirby's classic 16-bit Copy Abilities into full co-op platforming action.",
+      "reason_pt": "Traz os poderes de cópia do Kirby para aventuras completas de plataforma cooperativa.",
+      "type": "series"
+    },
+    {
+      "game": "Marble Madness",
+      "reason_en": "Shares tricky isometric rolling momentum, ramps, and narrow floating ledges.",
+      "reason_pt": "Compartilha física precisa de rolagem em rampas isométricas e plataformas estreitas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hal's Hole in One Golf",
+      "reason_en": "HAL Laboratory's earlier traditional 16-bit golf title on the Super Nintendo.",
+      "reason_pt": "O título anterior e tradicional de golfe da HAL Laboratory para o Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Kirby's Dream Course",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

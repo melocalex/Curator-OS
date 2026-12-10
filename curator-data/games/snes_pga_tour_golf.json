@@ -1,0 +1,42 @@
+{
+  "dev": "Sterling Silver Software",
+  "genre": "Sports",
+  "hook_en": "The pioneer that launched EA's legendary PGA Tour dynasty brings authentic TV-style golf coverage to the Super Nintendo.",
+  "hook_pt": "O pioneiro que iniciou a lendária franquia PGA Tour da EA traz transmissões autênticas de golfe televisivo ao Super Nintendo.",
+  "id": "snes_pga_tour_golf",
+  "player_en": "Veteran sports gamers cherish its crisp ball physics, fast-loading holes, and nostalgic early-'90s broadcast presentation.",
+  "player_pt": "Veteranos dos jogos esportivos guardam carinho pela física limpa da bola, pelo ritmo ágil e pela apresentação nostálgica de TV dos anos 90.",
+  "pub": "Electronic Arts",
+  "reception_en": "Widely hailed on home computers and consoles alike for raising the bar on realistic course modeling and broadcast-style camera angles.",
+  "reception_pt": "Muito elogiado nos computadores e consoles por elevar o padrão de realismo nos campos e nas câmeras inspiradas em transmissões de TV.",
+  "sources": "Libretro DB · Wikipedia (PGA Tour Golf)",
+  "story_en": "Originally crafted by Sterling Silver Software for MS-DOS in 1990 and ported to the Super Nintendo in 1992, PGA Tour Golf laid the foundation for Electronic Arts' long-running golf franchise. Players step onto licensed courses like TPC Sawgrass, reading contoured green grids and battling real PGA pros across four-round tournaments.",
+  "story_pt": "Criado pela Sterling Silver Software para MS-DOS em 1990 e convertido para o Super Nintendo em 1992, PGA Tour Golf lançou as bases da duradoura franquia da Electronic Arts. Os jogadores encaram campos licenciados como o TPC Sawgrass, lendo grades de desnível no green e enfrentando profissionais reais em torneios de quatro rodadas.",
+  "trivia_en": "It was the very first video game officially licensed by the PGA Tour, establishing the three-click swing and broadcast replay style copied for years.",
+  "trivia_pt": "Foi o primeiro videogame oficialmente licenciado pelo circuito PGA Tour, consolidando o sistema de três cliques e os replays televisivos que viraram padrão.",
+  "x_to_y": [
+    {
+      "game": "PGA Tour 96",
+      "reason_en": "A later SNES evolution of the same PGA Tour formula with expanded courses and pros.",
+      "reason_pt": "Uma evolução posterior da mesma fórmula no SNES com mais campos e golfistas.",
+      "type": "series"
+    },
+    {
+      "game": "PGA European Tour",
+      "reason_en": "Takes EA's classic 16-bit golf mechanics across famous European courses.",
+      "reason_pt": "Leva a mecânica clássica de golfe da EA para renomados campos europeus.",
+      "type": "series"
+    },
+    {
+      "game": "True Golf Classics: Pebble Beach Golf Links",
+      "reason_en": "Another classic 1992 SNES golf sim centered on faithful course recreation.",
+      "reason_pt": "Outro clássico de golfe de 1992 no SNES focado na recriação fiel de campos reais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "PGA Tour Golf",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

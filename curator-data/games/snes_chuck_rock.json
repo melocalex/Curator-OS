@@ -1,0 +1,36 @@
+{
+  "dev": "Core Design",
+  "genre": "Action",
+  "hook_en": "Belly-flop dinosaurs and rescue your kidnapped wife as a burly singing caveman in prehistoric style.",
+  "hook_pt": "Derrube dinossauros com barrigadas e resgate sua esposa como um homem das cavernas roqueiro cheio de atitude.",
+  "id": "snes_chuck_rock",
+  "player_en": "Retro players remember Chuck's goofy idle animations, bouncy rock-tossing action, and charmingly British tongue-in-cheek humor.",
+  "player_pt": "Jogadores retrô lembram das animações engraçadas de Chuck, das pedradas certeiras e do humor britânico bem-humorado.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Initially praised on Amiga and well received on 16-bit consoles for its personality and colorful sprite work, even if gameplay stays straightforward.",
+  "reception_pt": "Muito elogiado originalmente no Amiga e bem recebido nos consoles 16 bits pela personalidade e cores vibrantes, apesar da jogabilidade simples.",
+  "sources": "Libretro DB · Wikipedia (Chuck Rock)",
+  "story_en": "Born on the Amiga and Atari ST in 1991 from British studio Core Design—future creators of Tomb Raider—Chuck Rock made the leap to the SNES in 1992 via Sony Imagesoft. Players guide the pot-bellied cave rocker Chuck across Jurassic jungles, icy caves, and dinosaur bellies to rescue his wife Ophelia from rival Gary Gritter. Armed with a sturdy belly bump and heavy boulders, Chuck blends classic run-and-jump action with playful slapstick.",
+  "story_pt": "Nascido no Amiga e Atari ST em 1991 pelo estúdio britânico Core Design — futuro criador de Tomb Raider —, Chuck Rock chegou ao SNES em 1992 pela Sony Imagesoft. No controle do barrigudo vocalista pré-histórico Chuck, você atravessa selvas jurássicas, cavernas geladas e até o estômago de um dinossauro para salvar sua esposa Ophelia das garras de Gary Gritter. Armado com barrigadas e pedras pesadas, o herói mistura plataforma clássica com comédia escrachada.",
+  "trivia_en": "Before finding fame with Lara Croft, Core Design built its reputation on charismatic 16-bit platformers like Chuck Rock, which even spawned a sequel starring his club-wielding baby son.",
+  "trivia_pt": "Antes de conquistar o mundo com Lara Croft, a Core Design construiu sua fama com mascotes como Chuck Rock, que ganhou até continuação estrelada pelo seu filho bebê.",
+  "x_to_y": [
+    {
+      "game": "Joe & Mac",
+      "reason_en": "Colorful prehistoric arcade platforming packed with wacky dinosaurs and bosses.",
+      "reason_pt": "Plataforma pré-histórica colorida repleta de dinossauros caricatos e chefes gigantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Congo's Caper",
+      "reason_en": "Lighthearted caveman action with playful transformations and bright SNES levels.",
+      "reason_pt": "Ação pré-histórica leve com transformações divertidas e fases vibrantes no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Chuck Rock",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

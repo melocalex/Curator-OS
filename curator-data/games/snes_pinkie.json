@@ -1,0 +1,36 @@
+{
+  "dev": "Data Design",
+  "genre": "Platformer",
+  "hook_en": "Bounce through colorful alien worlds in an armored Pinkie Pod to rescue rare eggs in this resurrected Amiga-era platformer.",
+  "hook_pt": "Salte por mundos alienígenas coloridos dentro de uma cápsula para salvar ovos raros nesta joia resgatada da era Amiga.",
+  "id": "snes_pinkie",
+  "player_en": "Retro enthusiasts appreciate its bouncy vehicle physics and the rare story of a lost 1990s prototype finally getting an official cartridge.",
+  "player_pt": "Entusiastas retrô valorizam a física saltitante do veículo e a história rara de um protótipo dos anos 90 finalmente lançado em cartucho.",
+  "pub": "Piko Interactive",
+  "reception_en": "Originally praised on the Amiga in 1994 for whimsical graphics and accessible fun; its 2017 SNES revival delighted collectors of unreleased 16-bit games.",
+  "reception_pt": "Elogiado no Amiga em 1994 pelos gráficos simpáticos e diversão acessível, seu resgate oficial para SNES em 2017 empolgou colecionadores de jogos inéditos.",
+  "sources": "Libretro DB · Wikipedia (Pinkie (video game))",
+  "story_en": "Created by Data Design Interactive and originally released for the Amiga in 1994, Pinkie was also developed for the Super Nintendo before going unreleased for over two decades. In 2017, retro publisher Piko Interactive acquired the rights and officially released the lost SNES port, letting players pilot the Pinkie Pod to safeguard endangered eggs across the galaxy.",
+  "story_pt": "Criado pela Data Design Interactive e lançado originalmente para o Amiga em 1994, Pinkie também ganhou uma versão para Super Nintendo que permaneceu engavetada por mais de duas décadas. Em 2017, a Piko Interactive adquiriu os direitos e lançou oficialmente o port inédito de SNES, no qual o jogador pilota a Pinkie Pod para salvar ovos ameaçados pela galáxia.",
+  "trivia_en": "Because the SNES conversion sat unreleased since the mid-1990s, Pinkie holds the distinction of an official 16-bit Nintendo cartridge debuting in 2017.",
+  "trivia_pt": "Por ter ficado engavetada desde meados dos anos 90, a edição de Pinkie para SNES conquistou a marca curiosa de ser um cartucho oficial de 16-bit lançado em 2017.",
+  "x_to_y": [
+    {
+      "game": "Smart Ball",
+      "reason_en": "If you enjoy bouncy, physics-driven 16-bit platforming full of pastel charm.",
+      "reason_pt": "Se você curte jogos de plataforma em 16-bit focados em física elástica e visual colorido.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Putty Squad",
+      "reason_en": "Another playful, morphing Amiga-born European platformer that eventually made its way to SNES.",
+      "reason_pt": "Outro jogo europeu divertido nascido no Amiga que também acabou chegando ao SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2017",
+  "title": "Pinkie",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

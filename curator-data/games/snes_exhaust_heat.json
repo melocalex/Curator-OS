@@ -1,0 +1,37 @@
+{
+  "dev": "SETA Corporation",
+  "genre": "Racing",
+  "hook_en": "Roar off the Formula One grid with Mode 7 cornering, sponsor contracts, and full mechanical tuning.",
+  "hook_pt": "Acelere na largada da Fórmula 1 com curvas em Mode 7, contratos de patrocínio e ajustes mecânicos completos.",
+  "id": "snes_exhaust_heat",
+  "player_en": "SNES racing fans praise its smooth sense of speed and rewarding career progression, upgrading tires, engines, and brakes race by race.",
+  "player_pt": "Fãs de corrida no SNES elogiam a sensação de velocidade e a progressão de carreira gratificante, melhorando pneus, motores e freios corrida a corrida.",
+  "pub": "SETA Corporation",
+  "reception_en": "Well-received in Japan and Europe for crisp Mode 7 road scaling and accessible career depth, spawning a sequel the very next year.",
+  "reception_pt": "Bem recebido no Japão e na Europa pelo uso competente do Mode 7 e profundidade acessível no modo carreira, rendendo uma continuação no ano seguinte.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (F1 ROC: Race of Champions)",
+  "story_en": "Developed by SETA Corporation in 1992 and released in Japan and Europe as Exhaust Heat (and in North America as F1 ROC: Race of Champions), this behind-the-car racer blends arcade accessibility with career management. Players earn prize money across international circuits to upgrade chassis, turbo, tires, and suspension on their climb to the championship.",
+  "story_pt": "Desenvolvido pela SETA Corporation em 1992 e lançado no Japão e na Europa como Exhaust Heat (e na América do Norte como F1 ROC: Race of Champions), este jogo de corrida une acessibilidade arcade e gestão de carreira. Os jogadores acumulam prêmios em circuitos internacionais para melhorar chassi, turbo, pneus e suspensão rumo ao título.",
+  "trivia_en": "Exhaust Heat was followed in 1993 by F1 ROC II: Race of Champions, which introduced an onboard special chip to handle 3D-style polygon tracks.",
+  "trivia_pt": "Exhaust Heat ganhou em 1993 a sequência F1 ROC II: Race of Champions, que trouxe um chip especial no cartucho para pistas com estilo tridimensional.",
+  "x_to_y": [
+    {
+      "game": "F1 ROC - Race of Champions",
+      "reason_en": "The North American edition of Exhaust Heat featuring the same Mode 7 career racing.",
+      "reason_pt": "A edição norte-americana de Exhaust Heat com exatamente a mesma corrida e carreira em Mode 7.",
+      "type": "series"
+    },
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Offers a similarly tactical yet snappy 16-bit Formula One championship experience on SNES.",
+      "reason_pt": "Oferece uma experiência de Fórmula 1 igualmente tática e ágil em 16 bits no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Exhaust Heat",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

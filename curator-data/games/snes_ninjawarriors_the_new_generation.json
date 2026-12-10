@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Beat'em Up",
+  "hook_en": "Three robotic shinobi bring heavy slams, spinning kunai, and relentless 16-bit arcade fury to European SNES screens.",
+  "hook_pt": "Três shinobis robóticos trazem golpes pesados, kunais giratórias e fúria arcade em 16 bits às telas europeias do SNES.",
+  "id": "snes_ninjawarriors_the_new_generation",
+  "player_en": "PAL collectors prize this edition for showcasing Natsume's standout solo brawler under its dramatic European subtitle.",
+  "player_pt": "Colecionadores PAL valorizam esta edição por reunir o excelente brawler solo da Natsume sob seu subtítulo dramático europeu.",
+  "pub": "Titus",
+  "reception_en": "Celebrated alongside its US and Japanese counterparts for superb combat depth, crisp controls, and unforgettable industrial synth music.",
+  "reception_pt": "Celebrado junto às versões americana e japonesa pela profundidade de combate, controles precisos e trilha synth industrial inesquecível.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Titus in Europe in 1994, Ninjawarriors - The New Generation is the PAL title for Natsume's acclaimed Super NES reimagining of Taito's arcade classic. Controlling one of three bio-android assassins—Ninja, Kunoichi, or Kamaitachi—players fight across a single horizontal plane against dictator Banglar's mechanical forces. Managing your energy meter for screen-clearing blaster attacks while chaining enemy throws turns every stage into a tactical brawl.",
+  "story_pt": "Publicado pela Titus na Europa em 1994, Ninjawarriors - The New Generation é o título PAL da aclamada reimaginação feita pela Natsume para o clássico arcade da Taito no Super NES. Controlando um dos três androides assassinos — Ninja, Kunoichi ou Kamaitachi —, o jogador avança em um único plano horizontal contra as forças mecânicas do ditador Banglar. Administrar a barra de energia para disparos de área enquanto encadeia arremessos transforma cada fase em uma briga tática.",
+  "trivia_en": "Despite the title's \"New Generation\" branding, the game is actually a 16-bit console exclusive reinterpretation rather than a direct port of the 1987 arcade cabinet.",
+  "trivia_pt": "Apesar do subtítulo \"New Generation\", o jogo é na verdade uma releitura exclusiva de 16 bits, e não um port direto do gabinete arcade de 1987.",
+  "x_to_y": [
+    {
+      "game": "Ninjawarriors",
+      "reason_en": "Standard title listing for the same Natsume SNES beat 'em up classic.",
+      "reason_pt": "Listagem padrão do mesmo clássico beat 'em up da Natsume para SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic Blast Man II",
+      "reason_en": "Another high-impact SNES brawler featuring heavy grabs and larger-than-life sprites.",
+      "reason_pt": "Outro beat 'em up de grande impacto no SNES com agarrões pesados e sprites grandiosos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ninjawarriors - The New Generation",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

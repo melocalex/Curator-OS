@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure / RPG",
+  "hook_en": "An unverified, machine-translated GBA archive title hinting at schoolyard mysteries and anime-style drama.",
+  "hook_pt": "Um título não verificado do acervo de GBA cujo nome traduzido sugere mistérios escolares e drama em estilo anime.",
+  "id": "gba_school_legend",
+  "player_en": "Appears strictly as a curiosity in unsorted multi-region ROM lists rather than an established community favorite.",
+  "player_pt": "Aparece apenas como curiosidade em listas multirregionais de ROMs, sem histórico consolidado entre jogadores da comunidade.",
+  "pub": "Unknown",
+  "reception_en": "No verified reviews or critical consensus exist under this translated catalog title.",
+  "reception_pt": "Não existem análises verificadas ou consenso crítico sob este título traduzido de catálogo.",
+  "sources": "Catalog Metadata",
+  "story_en": "\"School legend\" surfaces in archival Game Boy Advance listings as a literal translation of a non-English title, likely pointing to a Japanese or Chinese school-life adventure, mystery, or brawler release. Without attached studio or publisher credits, its exact retail origin cannot be confirmed from the catalog metadata alone.",
+  "story_pt": "\"School legend\" aparece em listas arquivísticas de Game Boy Advance como tradução literal de um título estrangeiro, provavelmente ligado a alguma aventura escolar ou visual novel japonesa ou chinesa. Sem créditos de estúdio ou publicadora anexados, sua origem comercial exata não pode ser confirmada apenas pelos metadados.",
+  "trivia_en": "Japanese \"gakuen\" (school) adventures were hugely popular on GBA in Japan, though most never received official English localizations.",
+  "trivia_pt": "Aventuras escolares japonesas (\"gakuen\") eram bastante comuns no GBA japonês, mas a maioria nunca recebeu localização oficial para o Ocidente.",
+  "x_to_y": [
+    {
+      "game": "River City Ransom EX",
+      "reason_en": "An iconic GBA schoolyard-brawler RPG packed with high-school rival gangs and stats.",
+      "reason_pt": "Um clássico RPG de pancadaria escolar no GBA repleto de gangues rivais e evolução de atributos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gyakuten Saiban / Phoenix Wright: Ace Attorney",
+      "reason_en": "Offers gripping Japanese mystery storytelling originally born on Game Boy Advance.",
+      "reason_pt": "Oferece narrativas investigativas envolventes que nasceram originalmente no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "School legend",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

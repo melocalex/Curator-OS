@@ -1,0 +1,36 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Sports",
+  "hook_en": "Lace up armored boots for no-fouls cybernetic hoops with Detroit Pistons enforcer Bill Laimbeer in the year 2030.",
+  "hook_pt": "Vista armaduras para jogar basquete sem faltas ao lado do durão Bill Laimbeer, dos Detroit Pistons, no futurista ano de 2030.",
+  "id": "snes_bill_laimbeer_s_combat_basketball",
+  "player_en": "Retro sports fans remember it fondly as a bizarre early-SNES curiosity, though its stiff top-down passing and landmine chaos feel clunky next to NBA Jam.",
+  "player_pt": "Fãs de esportes retrô o lembram como uma curiosidade bizarra do início do SNES, embora os passes travados em visão superior pareçam rústicos perto de NBA Jam.",
+  "pub": "Hudson Soft",
+  "reception_en": "Early SNES reviews noted its novelty as the console's first basketball release and enjoyed the sci-fi gimmick, though later critics pointed out awkward controls and repetitive courts.",
+  "reception_pt": "Análises do início do SNES destacaram o ineditismo de ser o primeiro basquete do console e a premissa futurista, mas críticas posteriores apontaram controles duros e quadras repetitivas.",
+  "sources": "Libretro DB · Wikipedia (Future Basketball)",
+  "story_en": "Originally released on Amiga and Atari ST in 1990 as Future Basketball, the game was ported to the SNES by Hudson Soft in 1991 as Bill Laimbeer's Combat Basketball—the system's very first hoops title. Set in a lawless 2030 league where referees were fired, armored players tackle opponents, dodge mines, and toss metallic basketballs for points.",
+  "story_pt": "Lançado originalmente para Amiga e Atari ST em 1990 como Future Basketball, o jogo foi adaptado para o SNES pela Hudson Soft em 1991 como Bill Laimbeer's Combat Basketball — o primeiro título de basquete do console. Em uma liga sem regras no ano de 2030, atletas blindados derrubam rivais, desviam de minas e arremessam bolas metálicas.",
+  "trivia_en": "Real-life NBA center Bill Laimbeer—notorious for his physical \"Bad Boys\" era with the Detroit Pistons—was the ideal face for a basketball game where fouls literally do not exist.",
+  "trivia_pt": "O pivô da NBA Bill Laimbeer — célebre pelo estilo físico da era \"Bad Boys\" no Detroit Pistons — era a escolha perfeita para um basquete em que faltas simplesmente não existem.",
+  "x_to_y": [
+    {
+      "game": "Super Bases Loaded",
+      "reason_en": "Another early 1991 SNES sports launch-window staple with classic 16-bit charm.",
+      "reason_pt": "Outro clássico esportivo da janela inicial do SNES em 1991 cheio de charme 16-bit.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NBA Jam",
+      "reason_en": "Arcadey, over-the-top 16-bit basketball that perfected wild dunks and rule-bending fun.",
+      "reason_pt": "Basquete arcade exagerado em 16-bit que aperfeiçoou enterradas espetaculares e diversão sem freios.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Bill Laimbeer's Combat Basketball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

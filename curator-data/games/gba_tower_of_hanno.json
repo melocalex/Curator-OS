@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "Shift stacked disks across three pegs using pure logic in this timeless Tower of Hanoi brainteaser.",
+  "hook_pt": "Mova discos empilhados entre três pinos com pura lógica nesta adaptação do clássico enigma Torre de Hanói.",
+  "id": "gba_tower_of_hanno",
+  "player_en": "Puzzle fans appreciate the clean, meditative mathematical challenge of solving Tower of Hanoi in minimal moves.",
+  "player_pt": "Fãs de quebra-cabeça apreciam o desafio matemático limpo e meditativo de resolver a Torre de Hanói no menor número de movimentos.",
+  "pub": "Unknown",
+  "reception_en": "As a homebrew or minigame-compilation puzzle entry, it has no formal commercial review history.",
+  "reception_pt": "Por se tratar de uma entrada homebrew ou parte de coletânea de minigames, não possui histórico formal de análises comerciais.",
+  "release_date": "",
+  "sources": "Retro Catalog Listing (Tower of Hanoi Adaptation)",
+  "story_en": "Listed as \"Tower of Hanno,\" this catalog entry corresponds to a Game Boy Advance rendition of the classic Tower of Hanoi mathematical puzzle. Players transfer progressively sized disks from one rod to another one piece at a time, never placing a larger disk atop a smaller one.",
+  "story_pt": "Listado como \"Tower of Hanno\", este título corresponde a uma versão para Game Boy Advance do clássico quebra-cabeça matemático Torre de Hanói. O jogador deve transferir discos de tamanhos diferentes de uma haste para outra, um por vez, sem nunca colocar um disco maior sobre um menor.",
+  "trivia_en": "Invented by French mathematician Édouard Lucas in 1883, a 64-disk Tower of Hanoi puzzle takes at least 18,446,744,073,709,551,615 moves to solve.",
+  "trivia_pt": "Inventada pelo matemático francês Édouard Lucas em 1883, uma Torre de Hanói com 64 discos exigiria mais de 18 quintilhões de movimentos mínimos para ser resolvida.",
+  "x_to_y": [
+    {
+      "game": "Tetris Worlds",
+      "reason_en": "Crisp geometric spatial-logic puzzles built for portable sessions on the GBA.",
+      "reason_pt": "Quebra-cabeças espaciais geométricos perfeitos para sessões portáteis no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Denki Blocks!",
+      "reason_en": "Thoughtful, relaxing GBA logic puzzles rewarding methodical planning.",
+      "reason_pt": "Quebra-cabeças lógicos relaxantes no GBA que recompensam planejamento cuidadoso.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Tower of Hanno",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

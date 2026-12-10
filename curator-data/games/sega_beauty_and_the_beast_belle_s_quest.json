@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Platform",
+  "hook_en": "Guide Belle from her quiet French village into the enchanted castle to break the Beast's dark curse.",
+  "hook_pt": "Guie Bela da pacata vila francesa até o castelo encantado para quebrar a maldição da Fera.",
+  "id": "sega_beauty_and_the_beast_belle_s_quest",
+  "player_en": "Disney collectors appreciate how it tells Belle's half of the story alongside Roar of the Beast, though players find its platforming fragile and unforgiving.",
+  "player_pt": "Colecionadores da Disney valorizam o foco na perspectiva da Bela ao lado de Roar of the Beast, ainda que a plataforma exija paciência por ser frágil e punitiva.",
+  "pub": "Sunsoft",
+  "reception_en": "Critics praised its colorful Disney sprites and faithful music cues in 1993, while noting stiff jump physics and trial-and-error hazards aimed oddly high for younger fans.",
+  "reception_pt": "A crítica de 1993 elogiou os sprites fiéis à animação e as músicas reconhecíveis, mas apontou física de salto dura e armadilhas de tentativa e erro difíceis para o público infantil.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Software Creations and published by Sunsoft in 1993, Beauty and the Beast: Belle's Quest adapts Disney's animated classic exclusively for the Sega Genesis. Rather than cramming the film into one game, Sunsoft paired Belle's Quest—focused on Belle's village errands, wolf-filled woods, and castle exploration—with a separate action-heavy counterpart, Roar of the Beast. Players use household allies, wits, and light puzzle-solving to survive without traditional combat.",
+  "story_pt": "Desenvolvido pela britânica Software Creations e publicado pela Sunsoft em 1993, Beauty and the Beast: Belle's Quest adapta a animação da Disney com exclusividade para o Mega Drive. Em vez de resumir o filme em um só cartucho, a Sunsoft lançou Belle's Quest focado na jornada da Bela — da vila e floresta de lobos ao castelo — em paralelo ao mais combativo Roar of the Beast. Sem armas tradicionais, a heroína usa agilidade, aliados mágicos e pequenos enigmas para avançar.",
+  "trivia_en": "Software Creations also handled the Genesis companion title Roar of the Beast, letting fans experience both sides of the fairy tale across two cartridges.",
+  "trivia_pt": "A própria Software Creations também produziu o título irmão Roar of the Beast, permitindo viver os dois lados do conto da Disney em cartuchos separados.",
+  "x_to_y": [
+    {
+      "game": "Disney's Beauty and the Beast: Roar of the Beast",
+      "reason_en": "Its direct Genesis companion cartridge starring the Beast in action-heavy castle battles.",
+      "reason_pt": "O cartucho companheiro direto no Mega Drive, estrelado pela Fera em fases focadas em combate.",
+      "type": "series"
+    },
+    {
+      "game": "Aladdin",
+      "reason_en": "Sets the gold standard for fluid Disney 16-bit animation and responsive Genesis platforming.",
+      "reason_pt": "Estabelece o padrão máximo de animação Disney e plataforma ágil no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Beauty and the Beast - Belle's Quest",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

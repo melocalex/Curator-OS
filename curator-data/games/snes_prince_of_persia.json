@@ -1,0 +1,42 @@
+{
+  "dev": "Arsys",
+  "genre": "Platformer",
+  "hook_en": "Twenty sprawling dungeon levels and fluid rotoscoped swordplay turn Jordan Mechner's classic into an epic SNES marathon.",
+  "hook_pt": "Vinte fases labirínticas e esgrima fluida em rotoscopia transformam o clássico de Jordan Mechner em uma maratona épica no SNES.",
+  "id": "snes_prince_of_persia",
+  "player_en": "Longtime fans hail the SNES version as one of the finest console ports of Mechner's classic, loving its 20 levels and atmospheric music.",
+  "player_pt": "Fãs de longa data consideram a edição de SNES uma das melhores conversões do clássico de Mechner, adorando as 20 fases e a trilha atmosférica.",
+  "pub": "Konami",
+  "reception_en": "Widely praised by 1992 critics for expanding the PC original with gorgeous 16-bit dungeons, boss duels, and smooth animation.",
+  "reception_pt": "Amplamente elogiado pela crítica de 1992 por expandir o original de PC com masmorras detalhadas em 16-bit, duelos contra chefes e animação fluida.",
+  "sources": "Libretro DB · Wikipedia (Prince of Persia (disambiguation))",
+  "story_en": "Ported by Japanese studio Arsys Software and published in the West by Konami in 1992, the SNES edition of Prince of Persia dramatically expands Jordan Mechner's 1989 computer classic. Rather than 12 levels in 60 minutes, players get two full hours to conquer 20 redesigned, trap-laden stages, complete with eerie music and original boss battles.",
+  "story_pt": "Convertido pelo estúdio japonês Arsys Software e publicado no Ocidente pela Konami em 1992, o Prince of Persia de SNES expande drasticamente o clássico de 1989 de Jordan Mechner. Em vez de 12 fases em 60 minutos, o jogador tem duas horas para superar 20 estágios redesenhados, cheios de armadilhas, trilha sombria e chefes inéditos.",
+  "trivia_en": "Arsys Software's expanded 20-level SNES design included brand-new magical mirror puzzles and bosses that don't exist in the 1989 Apple II original.",
+  "trivia_pt": "A versão ampliada da Arsys Software no SNES incluiu enigmas com espelhos mágicos e chefes exclusivos que não existiam no original de Apple II de 1989.",
+  "x_to_y": [
+    {
+      "game": "Prince of Persia 2",
+      "reason_en": "The dramatic 16-bit sequel sending the Prince across rooftops, caverns, and ancient ruins.",
+      "reason_pt": "A sequência dramática em 16-bit que leva o Príncipe por telhados, cavernas e ruínas antigas.",
+      "type": "series"
+    },
+    {
+      "game": "Flashback: The Quest for Identity",
+      "reason_en": "If deliberate, rotoscoped cinematic platforming and lethal traps are your jam.",
+      "reason_pt": "Se você curte plataformas cinematográficas em rotoscopia cheias de armadilhas mortais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Out of This World",
+      "reason_en": "Another landmark rotoscoped 16-bit adventure built on tension, atmosphere, and trial-and-error survival.",
+      "reason_pt": "Outra aventura marcante em 16-bit construída sobre tensão, atmosfera e sobrevivência precisa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Prince of Persia",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

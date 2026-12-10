@@ -1,0 +1,36 @@
+{
+  "dev": "Unlicensed / Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure, undocumented Game Boy-era release surviving mainly in retro preservation catalogs.",
+  "hook_pt": "Um lançamento obscuro e sem documentação da era Game Boy que sobrevive sobretudo em catálogos de preservação retrô.",
+  "id": "gb_the_devil_is_1",
+  "player_en": "Mainly of interest to digital archivists and curious explorers cataloging unverified unlicensed handheld releases.",
+  "player_pt": "Interessa principalmente a arquivistas digitais e curiosos que catalogam lançamentos não licenciados e pouco conhecidos de portáteis.",
+  "pub": "Unlicensed / Unknown",
+  "reception_en": "No documented contemporary reviews or commercial sales records exist for this obscure catalog entry.",
+  "reception_pt": "Não existem análises contemporâneas documentadas nem registros comerciais para este item obscuro de catálogo.",
+  "sources": "Curated Retro Knowledge",
+  "story_en": "Identified only as The devil is 1 in retro handheld catalogs, this obscure Game Boy-era cartridge lacks verified documentation regarding its developer, publisher, or official release window. Titles bearing numbered, quirkily translated names like this typically stem from small unauthorized Asian bootleg or original unlicensed studios operating during the handheld's late-1990s boom. Preserving its entry helps record the full breadth of informal 8-bit software history.",
+  "story_pt": "Identificado apenas como The devil is 1 em acervos de portáteis retrô, este cartucho obscuro da era Game Boy não conta com registros verificados de estúdio, publicadora ou data comercial oficial. Títulos numerados com traduções peculiares costumam vir de pequenas produtoras não licenciadas asiáticas do fim dos anos 90. Manter seu registro ajuda a documentar toda a amplitude do software informal em 8 bits.",
+  "trivia_en": "Unlicensed handheld producers frequently split or paired multi-part titles with simple \"1\" and \"2\" suffixes on cartridge labels to maximize regional shelf appeal.",
+  "trivia_pt": "Produtoras não licenciadas frequentemente dividiam ou lançavam títulos em sequência com sufixos simples \"1\" e \"2\" nas etiquetas para atrair atenção nas prateleiras regionais.",
+  "x_to_y": [
+    {
+      "game": "The devil is 2",
+      "reason_en": "The companion numbered entry found alongside it in the same obscure handheld catalog tier.",
+      "reason_pt": "O título numerado complementar encontrado ao seu lado no mesmo segmento obscuro de catálogos portáteis.",
+      "type": "series"
+    },
+    {
+      "game": "Gargoyle's Quest",
+      "reason_en": "A celebrated, officially licensed dark-fantasy Game Boy action classic for players wanting proven quality.",
+      "reason_pt": "Um clássico oficial e consagrado de ação sombria no Game Boy para quem busca qualidade comprovada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "The devil is 1",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

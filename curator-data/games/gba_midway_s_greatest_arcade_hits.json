@@ -1,0 +1,36 @@
+{
+  "dev": "Pocket Studios",
+  "genre": "Action",
+  "hook_en": "Carry six golden-age Midway coin-ops in your pocket, from Defender and Joust to Robotron: 2084.",
+  "hook_pt": "Leve seis clássicos de fliperama da Midway no bolso, de Defender e Joust até Robotron: 2084.",
+  "id": "gba_midway_s_greatest_arcade_hits",
+  "player_en": "Old-school arcade fans appreciate having portable versions of Joust and Tapper, though screen cropping can challenge dense shooters like Defender.",
+  "player_pt": "Fãs da velha guarda dos fliperamas gostam de ter versões portáteis de Joust e Tapper, embora o corte de tela desafie jogos densos como Defender.",
+  "pub": "Midway",
+  "reception_en": "Received mixed-to-decent reviews, commended for classic game selection while noting compromises from squeezing arcade resolutions onto the GBA screen.",
+  "reception_pt": "Recebeu análises mistas a razoáveis, elogiado pela seleção histórica de jogos, mas com ressalvas sobre os cortes de resolução na tela do GBA.",
+  "sources": "Libretro DB · Wikipedia (Midway's Greatest Arcade Hits)",
+  "story_en": "Midway's Greatest Arcade Hits hit the Game Boy Advance in 2001, adapted by Pocket Studios and published by Midway. Bundling six iconic 1980s coin-op staples—Defender, Joust, Paperboy, Robotron: 2084, Sinistar, and Spy Hunter (plus Tapper in certain regional/console editions, wait: GBA includes Defender, Joust, Moon Patrol, Paperboy, Root Beer Tapper, and Sinistar)—it delivered rapid high-score chasing for handheld commuters. Each title aims to preserve fast arcade loops within the GBA's compact resolution.",
+  "story_pt": "Midway's Greatest Arcade Hits chegou ao Game Boy Advance em 2001, adaptado pela Pocket Studios e publicado pela Midway. Reunindo seis ícones dos fliperamas dos anos 1980 — incluindo Defender, Joust, Paperboy, Root Beer Tapper, Moon Patrol e Sinistar —, o cartucho levou disputas rápidas de pontuação máxima para o portátil. Cada título busca preservar o ritmo direto das cabines originais dentro da tela compacta do GBA.",
+  "trivia_en": "Twin-stick classic Robotron: 2084 had to sit out the GBA compilation because Nintendo's handheld lacked a second directional pad or twin-stick layout.",
+  "trivia_pt": "O clássico de dois direcionais Robotron: 2084 ficou de fora da coletânea do GBA devido à ausência de um segundo direcional no portátil.",
+  "x_to_y": [
+    {
+      "game": "Namco Museum (GBA)",
+      "reason_en": "Another essential early-GBA retro compilation packing Pac-Man, Galaga, and Dig Dug on one cart.",
+      "reason_pt": "Outra coletânea essencial do início do GBA reunindo Pac-Man, Galaga e Dig Dug em um único cartucho.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Konami Collector's Series: Arcade Advanced",
+      "reason_en": "Collects six classic 1980s Konami coin-ops tailored cleanly for the Game Boy Advance screen.",
+      "reason_pt": "Reúne seis clássicos dos anos 1980 da Konami adaptados com capricho para a tela do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Midway's Greatest Arcade Hits",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

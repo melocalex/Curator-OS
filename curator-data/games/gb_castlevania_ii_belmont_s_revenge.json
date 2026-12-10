@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Platform",
+  "hook_en": "Conquer four elemental castles and rescue Christopher's son Soleil in one of the Game Boy's finest action sequels.",
+  "hook_pt": "Conquiste quatro castelos elementais para resgatar Soleil, filho de Christopher, em uma das melhores sequências do Game Boy.",
+  "id": "gb_castlevania_ii_belmont_s_revenge",
+  "player_en": "Widely hailed by Castlevania fans as a monumental leap over the first Game Boy game, boasting top-tier chiptune tracks like New Messiah.",
+  "player_pt": "Amplamente aclamado pelos fãs de Castlevania como um salto gigantesco sobre o primeiro jogo portátil, com músicas icônicas como New Messiah.",
+  "pub": "Konami",
+  "reception_en": "Critics and retrospectives consistently rank Belmont's Revenge among the best classic-style Castlevania titles, praising its responsive controls, boss fights, and non-linear stage select.",
+  "reception_pt": "Críticos e retrospectivas colocam Belmont's Revenge entre os melhores Castlevanias clássicos, destacando os controles responsivos, chefes criativos e seleção livre de fases.",
+  "sources": "Libretro DB · Wikipedia (Castlevania II: Belmont's Revenge) · Wikipedia PT",
+  "story_en": "Arriving in August 1991, Castlevania II: Belmont's Revenge takes place fifteen years after The Adventure, when Dracula possesses Christopher's newly knighted son Soleil and raises four elemental castles across Transylvania. Konami addressed nearly every complaint from the original: movement is snappier, classic sub-weapons like holy water and axes return, and players can tackle the Crystal, Cloud, Plant, and Rock castles in any order. Later re-released in full color on Europe's Konami GB Collection Vol. 4, it remains a handheld action benchmark.",
+  "story_pt": "Lançado em agosto de 1991, Castlevania II: Belmont's Revenge se passa quinze anos após The Adventure, quando Drácula possui Soleil, filho recém-sagrado de Christopher, e ergue quatro castelos elementais pela Transilvânia. A Konami corrigiu quase todas as falhas do original: a movimentação ficou ágil, armas secundárias como machado e água benta voltaram e os quatro castelos podem ser enfrentados em qualquer ordem. É um marco da ação clássica no Game Boy.",
+  "trivia_en": "In North America, the axe sub-weapon was replaced with the boomerang cross—a rare regional gameplay tweak designed to give Western players a different projectile option.",
+  "trivia_pt": "Na versão norte-americana, a arma secundária de machado foi substituída pela cruz-bumerangue, uma alteração rara de jogabilidade entre regiões.",
+  "x_to_y": [
+    {
+      "game": "Castlevania: The Adventure",
+      "reason_en": "The slower, punishing 1989 prologue introducing Christopher Belmont's battle against Dracula.",
+      "reason_pt": "O prólogo mais lento e punitivo de 1989 que apresenta a batalha de Christopher Belmont contra Drácula.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania: Bloodlines",
+      "reason_en": "Shares the same classic stage-by-stage whip action with multiple paths and soaring Konami music.",
+      "reason_pt": "Compartilha a mesma ação clássica fase a fase com chicote, rotas variadas e trilha marcante da Konami.",
+      "type": "series"
+    },
+    {
+      "game": "Kid Dracula (GB)",
+      "reason_en": "Konami's playful, crisp-controlling Game Boy spin-off offering lighter gothic platforming fun.",
+      "reason_pt": "O divertido derivado da Konami no Game Boy que traz plataforma gótica leve e controles impecáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Castlevania II - Belmont's Revenge",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

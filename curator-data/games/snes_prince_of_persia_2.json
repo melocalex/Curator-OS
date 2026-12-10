@@ -1,0 +1,36 @@
+{
+  "dev": "Brøderbund Software",
+  "genre": "Platformer",
+  "hook_en": "Flee Jaffar's usurping spell across rooftops, enchanted caves, and magic carpets in this dramatic 16-bit sequel.",
+  "hook_pt": "Fuja do feitiço usurpador de Jaffar por telhados, cavernas encantadas e tapetes voadores nesta sequência dramática em 16-bit.",
+  "id": "snes_prince_of_persia_2",
+  "player_en": "Fans respect its ambitious story and sword-fighting intensity, though many note the SNES port struggles with slower pacing than the PC original.",
+  "player_pt": "Fãs respeitam a ambição narrativa e a intensidade das lutas de espada, embora muitos notem que o port de SNES é mais travado que o original de PC.",
+  "pub": "Brøderbund Software",
+  "reception_en": "Received mixed-to-warm reviews on SNES—admired for grand dark-fantasy atmosphere and multi-enemy duels, yet faulted for sluggish controls and framerate dips.",
+  "reception_pt": "Teve recepção mista a positiva no SNES — admirado pela atmosfera épica sombria e duelos contra vários inimigos, mas criticado por controles pesados e quedas de quadros.",
+  "sources": "Libretro DB · Wikipedia (Prince of Persia 2: The Shadow and the Flame)",
+  "story_en": "Originally created by Brøderbund in 1993 under Jordan Mechner's direction and brought to the SNES in 1996 (published by Titus via Brøderbund's license), Prince of Persia 2: The Shadow and the Flame picks up right after the first game. Framed by Jaffar's disguise, the Prince leaps out a palace window and battles skeletons, guards, and temple demons to reclaim his identity.",
+  "story_pt": "Criado pela Brøderbund em 1993 sob direção de Jordan Mechner e levado ao SNES em 1996 (pela Titus sob licença), Prince of Persia 2: The Shadow and the Flame retoma a história logo após o primeiro jogo. Traído pelo disfarce de Jaffar, o Príncipe salta pela janela do palácio e enfrenta esqueletos, guardas e demônios para recuperar sua identidade.",
+  "trivia_en": "Its dramatic ending sets up a massive cliffhanger involving an evil witch that remained unresolved for years until the franchise rebooted in 3D.",
+  "trivia_pt": "Seu final dramático deixou um grande gancho envolvendo uma bruxa maligna que permaneceu sem desfecho até o reinício da série em 3D.",
+  "x_to_y": [
+    {
+      "game": "Prince of Persia",
+      "reason_en": "Play the beloved 20-level SNES original before diving into its darker sequel.",
+      "reason_pt": "Jogue o aclamado original de 20 fases no SNES antes de encarar a sequência mais sombria.",
+      "type": "series"
+    },
+    {
+      "game": "Blackthorne",
+      "reason_en": "If methodical cinematic 16-bit combat and gritty dark-fantasy atmosphere draw you in.",
+      "reason_pt": "Se combate cinematográfico metódico em 16-bit e fantasia sombria te atraem.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Prince of Persia 2",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

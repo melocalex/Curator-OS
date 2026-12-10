@@ -1,0 +1,36 @@
+{
+  "dev": "Compile",
+  "genre": "Action",
+  "hook_en": "Strap on a proton pack and blast spooky bosses through haunted New York buildings in Compile's charming 16-bit original.",
+  "hook_pt": "Vista a mochila de prótons e enfrente chefes assombrados por prédios de Nova York nesta aventura original e cativante da Compile para Mega Drive.",
+  "id": "sega_ghostbusters",
+  "player_en": "Fans love its upbeat chiptune take on the Ghostbusters theme, tight run-and-gun action, and memorable giant boss encounters.",
+  "player_pt": "Fãs adoram a versão em chiptune animada do tema de Ghostbusters, a ação precisa de tiro e plataforma e os chefes gigantes memoráveis.",
+  "pub": "Sega",
+  "reception_en": "Praised in 1990 as one of the finest licensed movie games of its era, standing miles apart from weaker 8-bit Ghostbusters ports.",
+  "reception_pt": "Elogiado em 1990 como um dos melhores jogos licenciados de cinema de sua época, muito acima das versões fracas da geração 8 bits.",
+  "sources": "Libretro DB · Wikipedia (List of Ghostbusters video games)",
+  "story_en": "Developed by Japanese action-shooter specialists Compile and published by Sega in 1990, Ghostbusters on the Mega Drive is an original action-platformer rather than a port of the 1984 computer game. Picking between Peter, Ray, or Egon, players explore four haunted locations, buy equipment between jobs, and trap ghosts across side-scrolling stages.",
+  "story_pt": "Desenvolvido pela especialista em ação Compile e publicado pela Sega em 1990, Ghostbusters no Mega Drive é um jogo de ação e plataforma inédito, e não um porte do título de computador de 1984. Escolhendo entre Peter, Ray ou Egon, o jogador explora quatro locais assombrados, compra equipamentos entre missões e captura fantasmas em fases laterais.",
+  "trivia_en": "Inexplicably, Winston Zeddemore was left out of the playable trio—despite the game's shop and sprite work being praised for great attention to film references like Slimer and Stay Puft.",
+  "trivia_pt": "Curiosamente, Winston Zeddemore ficou de fora do trio jogável, apesar de o jogo ser elogiado pelas ótimas referências aos filmes, como Geléia e o Homem de Marshmallow.",
+  "x_to_y": [
+    {
+      "game": "Castlevania: Bloodlines",
+      "reason_en": "Shares spooky action-platforming and inventive monster boss fights on Mega Drive.",
+      "reason_pt": "Compartilha ação sombria em plataforma e chefes criativos no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Real Ghostbusters (Arcade)",
+      "reason_en": "Data East's coin-op action take on the Ghostbusters universe.",
+      "reason_pt": "A versão arcade de ação da Data East dentro do universo Ghostbusters.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Ghostbusters",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

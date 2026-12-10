@@ -1,0 +1,36 @@
+{
+  "dev": "Radical Entertainment",
+  "genre": "Racing",
+  "hook_en": "Jump behind the wheel of the gadget-packed Mach 5 and outrace rivals both on the track and on foot.",
+  "hook_pt": "Assuma o volante do Mach 5 cheio de engenhocas e supere rivais tanto nas pistas quanto a pé.",
+  "id": "snes_speed_racer",
+  "player_en": "Nostalgic fans remember it as an eccentric anime tie-in whose mix of pseudo-3D Mode 7 driving and side-scrolling brawling makes it an unforgettable oddity.",
+  "player_pt": "Fãs nostálgicos lembram do título como uma adaptação curiosa de anime que mistura corridas em Mode 7 com fases de luta lateral, resultando em uma raridade inesquecível.",
+  "pub": "Accolade",
+  "reception_en": "Critics were largely unimpressed by its stiff driving physics and clunky on-foot platforming, though fans of the animated series appreciated the Mach 5 gadgets and Rex Racer cameos.",
+  "reception_pt": "A crítica não se empolgou com a física rígida das corridas e os trechos travados a pé, embora fãs do desenho tenham apreciado as engenhocas do Mach 5 e as aparições de Speed e Rex.",
+  "sources": "Libretro DB",
+  "story_en": "Titled Speed Racer in My Most Dangerous Adventures in full, this 1994 SNES game—developed by Radical Entertainment and published by Accolade—adapts the classic Tatsunoko anime into a hybrid action-racer. Mode 7 behind-the-car racing stages let you deploy the Mach 5's iconic auto-jacks, buzzsaws, and underwater periscope against treacherous tracks. Between races, Speed steps out of the cockpit for side-scrolling beat-'em-up levels against saboteurs.",
+  "story_pt": "Com o nome completo Speed Racer in My Most Dangerous Adventures, este título desenvolvido pela Radical Entertainment e publicado pela Accolade adapta o clássico anime da Tatsunoko em um híbrido de corrida e ação. As pistas em Mode 7 permitem acionar os icônicos macacos hidráulicos, serras e o periscópio submarino do Mach 5. Entre uma corrida e outra, Speed sai do carro para fases laterais de plataforma e combate contra sabotadores.",
+  "trivia_en": "The game includes authentic sound effects and visual nods to the 1967 anime, right down to Spritle and Chim-Chim's mischief around the Mach 5's trunk.",
+  "trivia_pt": "O jogo inclui efeitos sonoros e referências diretas ao anime de 1967, incluindo as travessuras de Gorducho e Zézinho no porta-malas do Mach 5.",
+  "x_to_y": [
+    {
+      "game": "Top Gear",
+      "reason_en": "Offers far tighter 16-bit arcade road racing on the Super Nintendo.",
+      "reason_pt": "Oferece corridas arcade em 16 bits muito mais precisas no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Batman Returns",
+      "reason_en": "Another 16-bit licensed title combining beat-'em-up stages with vehicle driving sequences.",
+      "reason_pt": "Outro licenciado de 16 bits que combina fases de pancadaria com sequências de direção.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Speed Racer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

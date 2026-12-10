@@ -1,0 +1,43 @@
+{
+  "dev": "Brøderbund Software",
+  "genre": "Adventure",
+  "hook_en": "Follow international clues, secure a warrant, and catch V.I.L.E. thieves across real-world capitals in Carmen Sandiego's 16-bit debut.",
+  "hook_pt": "Siga pistas internacionais, emita mandados e capture ladrões da V.I.L.E. pelas capitais do mundo na estreia 16-bit de Carmen Sandiego.",
+  "id": "snes_where_in_the_world_is_carmen_sandiego",
+  "player_en": "Nostalgic 90s kids fondly remember hunting geography clues around the globe—and consulting the printed World Almanac that once came in the box.",
+  "player_pt": "Crianças dos anos 90 lembram com carinho de caçar pistas geográficas pelo globo — e de consultar o almanaque mundial impresso que vinha na caixa.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics praised its colorful 16-bit globe-trotting charm and educational puzzle loop, even if slower menu cursor movement lacked a PC mouse's speed.",
+  "reception_pt": "A crítica elogiou o charme das viagens globais em 16 bits e o valor educativo das pistas, ainda que o cursor no controle fosse mais lento do que no mouse de PC.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Adapted from Brøderbund's iconic computer edutainment phenomenon and published on the Super NES by Electronic Arts in 1993, Where in the World Is Carmen Sandiego? casts players as rookie ACME detectives. Investigating stolen national treasures from Lima to Cairo and Tokyo, you interview witnesses for geographic hints, deduce suspects' traits, and obtain arrest warrants before a strict deadline expires. Crisp 16-bit city backdrops and animated V.I.L.E. rogues bring the classroom favorite smoothly onto home televisions.",
+  "story_pt": "Adaptado do fenômeno educativo de computadores da Brøderbund e publicado no Super NES pela Electronic Arts em 1993, Where in the World Is Carmen Sandiego? coloca o jogador como detetive novato da agência ACME. Investigando tesouros roubados de Lima ao Cairo e Tóquio, você interroga testemunhas atrás de pistas geográficas, cruza características do suspeito e emite o mandado de prisão antes que o prazo acabe. Cenários urbanos em 16 bits e vilões animados dão vida nova ao clássico na TV.",
+  "trivia_en": "Original retail copies shipped with a physical World Almanac paperback, turning real-world encyclopedia sleuthing into part of the game's copy-protection and puzzle design.",
+  "trivia_pt": "As caixas originais traziam um almanaque mundial impresso de verdade, tornando a pesquisa geográfica fora da tela parte essencial da investigação.",
+  "x_to_y": [
+    {
+      "game": "Where in Time Is Carmen Sandiego",
+      "reason_en": "The companion SNES detective adventure swapping world capitals for historical eras.",
+      "reason_pt": "A aventura irmã no SNES que troca capitais mundiais por épocas históricas.",
+      "type": "series"
+    },
+    {
+      "game": "Mario's Time Machine",
+      "reason_en": "Another 1993 SNES edutainment caper mixing historical trivia with artifact retrieval.",
+      "reason_pt": "Outro título educativo de 1993 no SNES que mistura fatos históricos e viagens no tempo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shadowrun",
+      "reason_en": "If you enjoy piecing together witness clues and detective leads in a deeper SNES RPG.",
+      "reason_pt": "Para quem curte reunir pistas com testemunhas e desvendar mistérios em um RPG denso do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Where in the World Is Carmen Sandiego",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Asmik",
+  "genre": "Simulation",
+  "hook_en": "Strap into an F-15E cockpit, lock Sidewinder missiles onto enemy squadrons, and bomb targets in MicroProse's SNES flight sim.",
+  "hook_pt": "Assuma o manche de um caça F-15E, trave mísseis Sidewinder e cumpra bombardeios táticos neste simulador aéreo do SNES.",
+  "id": "snes_super_strike_eagle",
+  "player_en": "Flight-sim fans respect its radar instruments, countermeasures, and mission variety, even if SNES frame rates slow down in heavy dogfights.",
+  "player_pt": "Fãs de aviação valorizam os instrumentos de radar, contramedidas e variedade de missões, mesmo com quedas de quadros nos combates intensos.",
+  "pub": "MicroProse",
+  "reception_en": "Appreciated by console sim fans for squeezing authentic air-to-air radar and cockpit instrumentation onto a gamepad, though visually sparse compared to PC sims.",
+  "reception_pt": "Apreciado por fãs de simulação nos consoles por condensar radar aéreo e painel de instrumentos no controle, ainda que simples perto dos PCs.",
+  "sources": "Libretro DB · Wikipedia (Super Strike Eagle)",
+  "story_en": "Adapted for the Super Nintendo in 1993 by Asmik and MicroProse from MicroProse's PC Strike Eagle lineage, Super Strike Eagle puts pilots at the controls of an F-15E fighter jet. Missions stretch across global flashpoints, blending air-to-air dogfights with low-altitude precision bombing runs using Mode 7 terrain beneath the nose. Managing chaff, flares, fuel, and Sidewinder locks brings tactical weight to every sortie.",
+  "story_pt": "Adaptado para o SNES em 1993 pela Asmik e MicroProse a partir da famosa linha Strike Eagle dos PCs, o jogo coloca o piloto na cabine de um caça F-15E. As missões atravessam zonas de conflito misturando combates aéreos e bombardeios rasantes sobre terrenos em Mode 7. Gerenciar flares, combustível, radar e travamento de mísseis dá peso tático a cada decolagem.",
+  "trivia_en": "In Japan, the cartridge launched under the expanded title F-15 Super Strike Eagle.",
+  "trivia_pt": "No Japão, o cartucho chegou às lojas com o título completo F-15 Super Strike Eagle.",
+  "x_to_y": [
+    {
+      "game": "Turn and Burn: No-Fly Zone",
+      "reason_en": "Another gritty SNES cockpit combat flyer built around radar locks and dogfighting.",
+      "reason_pt": "Outro combate aéreo em primeira pessoa no SNES focado em radar e duelos de caças.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pilotwings",
+      "reason_en": "Nintendo's brighter Mode 7 flight showcase emphasizing smooth landings and instrument control.",
+      "reason_pt": "A vitrine aérea da Nintendo em Mode 7, focada em precisão de voo e pousos suaves.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Strike Eagle",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

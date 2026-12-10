@@ -1,0 +1,36 @@
+{
+  "dev": "Prism Kikaku",
+  "genre": "Puzzle",
+  "hook_en": "Turn cozy jigsaw assembly into a frantic competitive showdown complete with SNES Mouse support and sabotage power-ups.",
+  "hook_pt": "Transforme a montagem de quebra-cabeças em uma disputa frenética com suporte ao Mouse do SNES e poderes de sabotagem.",
+  "id": "snes_pieces",
+  "player_en": "Puzzle fans love breaking out the SNES Mouse or Multitap for chaotic four-player couch battles over paintings and photos.",
+  "player_pt": "Fãs de quebra-cabeça adoram usar o Mouse do SNES ou o Multitap para disputas caóticas de até quatro jogadores no sofá.",
+  "pub": "Atlus",
+  "reception_en": "Praised by contemporary puzzle reviewers for making traditional jigsaw puzzles genuinely thrilling in multiplayer, though a bit brisk in single-player.",
+  "reception_pt": "Elogiado pela crítica da época por tornar quebra-cabeças tradicionais empolgantes no multijogador, ainda que curto para jogar sozinho.",
+  "sources": "Libretro DB · Wikipedia (Pieces (video game))",
+  "story_en": "Developed by Prism Kikaku and released in 1994—first as Jigsaw Party in Japan by Hori Electric, then as Pieces in North America via Atlus—this inventive puzzle game turns tabletop jigsaws into head-to-head races. Players grab and rotate pieces with a standard pad or the SNES Mouse while firing spells that freeze rivals or scramble their boards.",
+  "story_pt": "Desenvolvido pela Prism Kikaku e lançado em 1994 — primeiro como Jigsaw Party no Japão pela Hori Electric e depois como Pieces pela Atlus na América do Norte —, o jogo transforma quebra-cabeças em corridas competitivas. É possível jogar no controle comum ou com o Mouse do SNES enquanto se usam magias para congelar ou embaralhar o tabuleiro rival.",
+  "trivia_en": "Prism Kikaku revisited the concept eight years later with Jigsaw Madness on the original PlayStation in 2002.",
+  "trivia_pt": "A mesma desenvolvedora retomou a ideia oito anos depois com Jigsaw Madness no primeiro PlayStation, em 2002.",
+  "x_to_y": [
+    {
+      "game": "Mario Paint",
+      "reason_en": "Another essential reason to dust off the Super Nintendo Mouse peripheral.",
+      "reason_pt": "Outro motivo clássico para tirar a poeira do Mouse do Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "If competitive split-screen SNES puzzle duels are your favorite party staple.",
+      "reason_pt": "Se duelos competitivos de raciocínio em tela dividida são o ponto alto das suas partidas no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pieces",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

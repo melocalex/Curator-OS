@@ -1,0 +1,42 @@
+{
+  "dev": "Activision",
+  "genre": "Platformer",
+  "hook_en": "Pitfall Harry Jr. swings across hand-drawn Mayan jungles to save his father—with the 1982 Atari classic hidden inside!",
+  "hook_pt": "Pitfall Harry Jr. atravessa selvas maias desenhadas à mão para salvar seu pai — com o clássico de Atari de 1982 escondido no jogo!",
+  "id": "snes_pitfall_the_mayan_adventure",
+  "player_en": "Retro fans praise its gorgeous cartoon visuals and nostalgic secret Atari mode, though some point out tricky blind leaps and unforgiving hitboxes.",
+  "player_pt": "Fãs retrô elogiam o visual cartunesco exuberante e o modo secreto nostálgico de Atari, embora apontem saltos cegos difíceis e colisões rigorosas.",
+  "pub": "Activision",
+  "reception_en": "Praised widely upon release for silky character animation and vibrant jungle art, while earning mild criticism for steep trial-and-error difficulty.",
+  "reception_pt": "Muito elogiado no lançamento pela animação fluida dos personagens e cenários vibrantes da selva, recebendo ressalvas apenas pela dificuldade punitiva em certos saltos.",
+  "sources": "Libretro DB · Wikipedia (Pitfall: The Mayan Adventure)",
+  "story_en": "Developed by Activision alongside animation studio Kroyer Films in 1994, Pitfall: The Mayan Adventure revived David Crane's 1982 Atari icon for the 16-bit generation. Playing as Harry Jr., you swing across crocodiles, battle jungle beasts with slings and boomerangs, and explore ancient temples to rescue Pitfall Harry Sr.",
+  "story_pt": "Desenvolvido pela Activision em parceria com o estúdio de animação Kroyer Films em 1994, Pitfall: The Mayan Adventure resgatou o ícone de 1982 de David Crane para a era 16-bit. No controle de Harry Jr., você salta sobre crocodilos, enfrenta feras com estilingue e bumerangue e explora templos antigos para resgatar Pitfall Harry pai.",
+  "trivia_en": "A hidden warp in the game lets players play the complete original Atari 2600 Pitfall! cartridge—years before retro bonus unlocks became standard practice.",
+  "trivia_pt": "Um atalho secreto no jogo permite jogar o Pitfall! original completo do Atari 2600 — anos antes de extras retrô se tornarem comuns.",
+  "x_to_y": [
+    {
+      "game": "Pitfall!",
+      "reason_en": "Experience the groundbreaking 1982 Atari 2600 original that started the franchise—and even hides inside this SNES sequel.",
+      "reason_pt": "Conheça o revolucionário clássico de Atari 2600 de 1982 que originou a série e até está escondido nesta sequência.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "If 1994 jungle-swinging platforming spectacle on the SNES is what you crave.",
+      "reason_pt": "Se você busca mais ação de plataforma nas selvas e cipós do SNES em 1994.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Flashback: The Quest for Identity",
+      "reason_en": "Shares fluid rotoscoped/cinematic movement and demanding platforming precision.",
+      "reason_pt": "Compartilha animação detalhada e exigência de precisão nos movimentos e saltos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pitfall - The Mayan Adventure",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

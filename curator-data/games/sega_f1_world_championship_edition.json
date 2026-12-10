@@ -1,0 +1,36 @@
+{
+  "dev": "Peakstar Software",
+  "genre": "Racing",
+  "hook_en": "Tear across Formula One circuits at blistering sprite-scaled speeds in Domark's late-era PAL Mega Drive grand prix racer.",
+  "hook_pt": "Rasgue os circuitos de Fórmula 1 em velocidades vertiginosas nesta corrida tardia do Mega Drive europeu publicada pela Domark.",
+  "id": "sega_f1_world_championship_edition",
+  "player_en": "European retro racers highlight its blistering sensation of speed, smooth split-screen two-player mode, and responsive steering physics.",
+  "player_pt": "Fãs europeus destacam a sensação de velocidade absurda, o modo para dois jogadores em tela dividida e a dirigibilidade responsiva.",
+  "pub": "Domark",
+  "reception_en": "Well regarded in European magazines upon its 1995 release as an intense, fast-paced refinement of Domark's earlier 1993 F1 title.",
+  "reception_pt": "Bem avaliado pelas revistas europeias no lançamento em 1995 como um refinamento veloz e intenso do título anterior de Fórmula 1 da Domark de 1993.",
+  "sources": "Libretro DB",
+  "story_en": "Released exclusively in PAL territories in 1995, F1 - World Championship Edition was developed by Peakstar Software and published by Domark as a follow-up to their 1993 hit F1. Built on a high-speed sprite-scaling engine descended from the Amiga classic Vroom, it features full Grand Prix seasons, pit stops, weather conditions, and split-screen multiplayer.",
+  "story_pt": "Lançado exclusivamente em territórios PAL em 1995, F1 - World Championship Edition foi desenvolvido pela Peakstar Software e publicado pela Domark como sequência de F1 (1993). Usando um motor de escala de sprites de alta velocidade herdado do clássico Vroom de Amiga, traz temporadas completas de Grande Prêmio, pit stops, clima variável e tela dividida.",
+  "trivia_en": "Unlike the 1993 original, World Championship Edition remained an official PAL-exclusive cartridge and was never released in North America or Japan.",
+  "trivia_pt": "Diferente do título de 1993, World Championship Edition foi lançado oficialmente apenas em regiões PAL, nunca chegando à América do Norte ou ao Japão.",
+  "x_to_y": [
+    {
+      "game": "F1 (Domark)",
+      "reason_en": "The 1993 Mega Drive predecessor sharing the same blistering racing engine.",
+      "reason_pt": "O antecessor de 1993 no Mega Drive que compartilha o mesmo motor de velocidade.",
+      "type": "series"
+    },
+    {
+      "game": "Super Monaco GP",
+      "reason_en": "Sega's iconic 16-bit Formula One benchmark for career-mode arcade racing.",
+      "reason_pt": "A grande referência de Fórmula 1 da Sega nos 16 bits em modo carreira.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "F1 - World Championship Edition",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

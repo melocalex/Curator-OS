@@ -1,0 +1,42 @@
+{
+  "dev": "The Software Toolworks",
+  "genre": "Educational",
+  "hook_en": "Help Luigi rescue a kidnapped Mario by tracking stolen monuments across Earth's cities in this quirky geography adventure.",
+  "hook_pt": "Ajude Luigi a resgatar Mario recuperando monumentos roubados pelas cidades do mundo nesta curiosa aventura educativa de geografia.",
+  "id": "snes_mario_is_missing",
+  "player_en": "Famous in retro circles as Luigi's first starring role and an oddball meme-era curiosity, praised more for nostalgia than thrilling gameplay.",
+  "player_pt": "Famoso na cultura retrô como a primeira aventura solo de Luigi e cheio de memes clássicos, sendo lembrado mais pela nostalgia curiosa do que pela ação empolgante.",
+  "pub": "Nintendo",
+  "reception_en": "Critics found its repetitive Koopa-stomping and trivia loops dull for action fans, though educators appreciated its lighthearted world geography lessons.",
+  "reception_pt": "A crítica achou o ciclo de derrotar Koopas e responder perguntas repetitivo para quem esperava ação, mas educadores elogiaram o estímulo leve à geografia mundial.",
+  "sources": "Libretro DB · Wikipedia (Mario Is Missing!) · Wikipedia PT",
+  "story_en": "Developed by The Software Toolworks under Nintendo license in 1993, Mario Is Missing! puts Luigi in the spotlight for the very first time. After Bowser steals landmarks like the Eiffel Tower and Statue of Liberty to fund hairdryers to melt Antarctica, Luigi and Yoshi explore real-world cities, quiz locals, and return artifacts to museums. Built as an educational geography title rather than a traditional platformer, it borrowed Super Mario World sprites for a gentle quiz-adventure loop.",
+  "story_pt": "Desenvolvido pela The Software Toolworks sob licença da Nintendo em 1993, Mario Is Missing! colocou Luigi como protagonista pela primeira vez. Depois que Bowser rouba monumentos famosos como a Torre Eiffel e a Estátua da Liberdade para financiar seu plano de derreter a Antártida, Luigi e Yoshi viajam por cidades reais, entrevistam moradores e devolvem relíquias aos museus. Focado em geografia, aproveitou sprites de Super Mario World em um formato educativo pacato.",
+  "trivia_en": "Despite predating Luigi's Mansion by eight years, Mario Is Missing! is technically the first Nintendo-licensed game to feature Luigi as the sole playable main hero.",
+  "trivia_pt": "Oito anos antes de Luigi's Mansion, Mario Is Missing! foi tecnicamente o primeiro jogo licenciado com Luigi no papel de protagonista principal.",
+  "x_to_y": [
+    {
+      "game": "Mario's Time Machine",
+      "reason_en": "The Software Toolworks' follow-up edutainment quest swapping geography for world history.",
+      "reason_pt": "A continuação educativa da mesma produtora trocando a geografia pela história mundial.",
+      "type": "series"
+    },
+    {
+      "game": "Mario's Early Years - Fun with Letters",
+      "reason_en": "Part of the same licensed edutainment wave, geared toward preschool reading basics.",
+      "reason_pt": "Parte da mesma linha educativa licenciada, voltada à alfabetização infantil.",
+      "type": "series"
+    },
+    {
+      "game": "Where in the World Is Carmen Sandiego?",
+      "reason_en": "The classic globe-trotting geography detective game that inspired Mario Is Missing!'s clue hunting.",
+      "reason_pt": "O clássico jogo de investigação geográfica mundial que inspirou a caça a pistas de Mario Is Missing!.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mario Is Missing!",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "ICOM Simulations",
+  "genre": "Platform",
+  "hook_en": "Outrun Wile E. Coyote's ACME traps at blistering cartoon speed in this wild desert Looney Tunes dash.",
+  "hook_pt": "Supere as armadilhas da ACME do Coiote em velocidade alucinante de desenho animado nesta corrida maluca pelo deserto.",
+  "id": "snes_wile_e_s_revenge",
+  "player_en": "Looney Tunes fans love its faithful Chuck Jones visual gags and brisk sprint pacing, though its slippery desert jumps demand sharp timing.",
+  "player_pt": "Fãs de Looney Tunes adoram as piadas visuais fiéis aos desenhos clássicos e a correria em alta velocidade, embora os saltos escorregadios exijam reflexos afiados.",
+  "pub": "Sunsoft",
+  "reception_en": "Contemporary reviews praised the vibrant cartoon animations and humor, while noting that high running speeds often led to frustrating blind collisions.",
+  "reception_pt": "As críticas da época elogiaram as animações vibrantes e o humor fiel ao desenho, mas apontaram que a velocidade extrema gerava colisões frustrantes fora do campo de visão.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Developed by ICOM Simulations and published by Sunsoft, this high-speed Looney Tunes platformer—widely released as Road Runner's Death Valley Rally and cataloged in regional sets as Wile E.'s Revenge—pits the unstoppable Road Runner against Wile E. Coyote's endless ACME schemes. Sprinting across scorching canyons, mine shafts, and desert highways, players gobble birdseed to fuel supersonic turbo dashes while dodging falling anvils and rocket-powered traps. Boss battles cap each zone as Wile E. unveils ever more elaborate contraptions that inevitably backfire in classic slapstick fashion.",
+  "story_pt": "Desenvolvido pela ICOM Simulations e publicado pela Sunsoft, este veloz jogo de plataforma dos Looney Tunes — amplamente lançado como Road Runner's Death Valley Rally e catalogado em versões regionais como Wile E.'s Revenge — coloca o Papaléguas contra os planos intermináveis do Coiote com a marca ACME. Disparando por cânions escaldantes, minas e rodovias no deserto, o jogador devora sementes para turbinar corridas supersônicas enquanto desvia de bigornas e foguetes. Ao fim de cada área, o Coiote estreia engenhocas mirabolantes que invariavelmente explodem contra ele próprio.",
+  "trivia_en": "Players can trigger the Road Runner's signature \"Beep Beep!\" horn on demand to stun nearby hazards and lean straight into Chuck Jones's classic animation gag.",
+  "trivia_pt": "É possível apertar um botão para soltar o clássico \"Bip Bip!\" do Papaléguas na hora que quiser, atordoando obstáculos e recriando a piada clássica dos desenhos.",
+  "x_to_y": [
+    {
+      "game": "Bugs Bunny Rabbit Rampage",
+      "reason_en": "Another vibrant Sunsoft Looney Tunes SNES platformer packed with classic cartoon boss battles.",
+      "reason_pt": "Outro vibrante jogo dos Looney Tunes da Sunsoft no SNES repleto de chefes clássicos dos desenhos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Speedy Gonzales: Los Gatos Bandidos",
+      "reason_en": "Blistering 16-bit Looney Tunes sprint-platforming starring the fastest mouse in Mexico.",
+      "reason_pt": "Plataforma veloz dos Looney Tunes nos 16 bits estrelado pelo Ligeirinho.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Buster Busts Loose!",
+      "reason_en": "Tighter, ultra-polished 16-bit cartoon platforming with playful sprint mechanics on SNES.",
+      "reason_pt": "Plataforma de desenho animado muito mais polido no SNES com ótimas mecânicas de corrida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Wile E's Revenge",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

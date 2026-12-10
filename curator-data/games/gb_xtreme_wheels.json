@@ -1,0 +1,36 @@
+{
+  "dev": "Spike",
+  "genre": "Racing",
+  "hook_en": "Pedal over ramps, pull mid-air stunts, and outpace rival BMX riders in an Excitebike-inspired portable race.",
+  "hook_pt": "Pedale sobre rampas, faça manobras no ar e ultrapasse rivais de BMX nesta corrida portátil inspirada em Excitebike.",
+  "id": "gb_xtreme_wheels",
+  "player_en": "Retro players enjoy its brisk pick-up-and-play BMX races and unmistakable homage to classic side-scrolling motocross physics.",
+  "player_pt": "Jogadores retrô curtem as corridas rápidas de BMX e a clara homenagem à física clássica de motocross lateral.",
+  "pub": "BAM! Entertainment",
+  "reception_en": "Critically received as a straightforward, budget-friendly Excitebike-style racer that delivers simple fun without deep longevity.",
+  "reception_pt": "Avaliado pela crítica como um título simples e direto ao estilo Excitebike, divertido em sessões curtas, embora pouco profundo a longo prazo.",
+  "sources": "Wikipedia (Xtreme Wheels)",
+  "story_en": "Developed by Spike and published by BAM! Entertainment in 2001 for the Game Boy Color, Xtreme Wheels swaps dirt bikes for competitive BMX racing. Built on a side-scrolling lane system reminiscent of Nintendo's Excitebike, players manage speed, balance landings off ramps, and jostle past opponents toward the finish line. Its clean visual cues and arcade pacing make each course a test of rhythm and momentum.",
+  "story_pt": "Desenvolvido pela Spike e publicado pela BAM! Entertainment em 2001 para o Game Boy Color, Xtreme Wheels troca motos de trilha por corridas competitivas de BMX. Usando pistas em faixas horizontais que remetem a Excitebike, o jogador controla a velocidade, equilibra aterrissagens após saltos e disputa espaço com adversários até a linha de chegada. Os comandos claros e o ritmo arcade transformam cada circuito em um teste de ritmo e embalo.",
+  "trivia_en": "Its Japanese developer, Spike, later merged with Chunsoft in 2012 to become Spike Chunsoft, famous for Danganronpa and Mystery Dungeon.",
+  "trivia_pt": "A desenvolvedora japonesa Spike fundiu-se em 2012 com a Chunsoft, formando a Spike Chunsoft, estúdio conhecido por Danganronpa e Mystery Dungeon.",
+  "x_to_y": [
+    {
+      "game": "Excitebike (NES)",
+      "reason_en": "The 8-bit motocross classic whose lane-based side-scrolling racing inspired it.",
+      "reason_pt": "O clássico de motocross em 8 bits cuja corrida em faixas horizontais inspirou o jogo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dave Mirra Freestyle BMX (GBC)",
+      "reason_en": "Fellow 2001 Game Boy Color BMX title focused on tricks and park runs.",
+      "reason_pt": "Outro título de BMX de 2001 no Game Boy Color focado em manobras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Xtreme Wheels",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Mirrorsoft",
+  "genre": "Platform",
+  "hook_en": "Command four fantasy races and outsmart rival lords in an ambitious blend of top-down combat and tactics.",
+  "hook_pt": "Comande quatro raças fantásticas e derrote senhores rivais nesta mistura ambiciosa de ação de cima e tática.",
+  "id": "sega_battlemaster",
+  "player_en": "Curiosity seekers admire its unusual fusion of real-time melee combat and army command on the Genesis, despite clunky menus and dated visuals.",
+  "player_pt": "Jogadores curiosos admiram a mistura incomum de combate em tempo real com comando de tropas no Mega Drive, apesar dos menus travados e do visual datado.",
+  "pub": "Arena Entertainment",
+  "reception_en": "Ported from 16-bit home computers in 1991, it received mixed marks for sluggish pacing and unintuitive controls, though its strategic scope intrigued patient players.",
+  "reception_pt": "Convertido dos computadores de 16 bits em 1991, recebeu críticas mistas pelo ritmo lento e pelos controles pouco intuitivos, ainda que sua proposta tática chamasse atenção.",
+  "sources": "Libretro DB",
+  "story_en": "Originally developed for Amiga and Atari ST before arriving on the Sega Genesis in 1991 via Mirrorsoft and Arena Entertainment, Battlemaster challenges players to unite a fractured fantasy realm. Though cataloged under platform/action in some archives, it plays from an overhead perspective where your hero leads squads of Elves, Dwarves, Humans, or Orcs into real-time skirmishes and dungeon raids. Collecting four lost crowns across rival territories requires balancing direct swordplay with troop formations.",
+  "story_pt": "Nascido nos computadores Amiga e Atari ST antes de chegar ao Mega Drive em 1991 pela Mirrorsoft e Arena Entertainment, Battlemaster propõe unificar um reino dividido. Apesar de aparecer listado como plataforma em alguns bancos de dados, o jogo adota visão superior na qual seu herói lidera esquadrões de elfos, anões, humanos ou orcs em escaramuças e masmorras. Para conquistar as quatro coroas perdidas, é preciso equilibrar golpes diretos e ordens de tropa.",
+  "trivia_en": "The game was built by Personal Software Services (PSS), the British strategy pioneer acquired by Mirrorsoft shortly before Battlemaster's console release.",
+  "trivia_pt": "O projeto teve raízes na produtora britânica Personal Software Services (PSS), especialista em estratégia adquirida pela Mirrorsoft pouco antes do lançamento nos consoles.",
+  "x_to_y": [
+    {
+      "game": "Rings of Power",
+      "reason_en": "Another ambitious early Genesis computer-style fantasy epic mixing exploration and arcane world-building.",
+      "reason_pt": "Outro épico de fantasia ambicioso com DNA de computador no início do Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gain Ground",
+      "reason_en": "Offers a much tighter, arcade-focused blend of top-down squad selection and tactical combat on Genesis.",
+      "reason_pt": "Traz uma combinação muito mais ágil e direta de escolha de soldados e combate tático no console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Battlemaster",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

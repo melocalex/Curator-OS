@@ -1,0 +1,42 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Action",
+  "hook_en": "The Japanese Super Famicom edition of MKII delivers full, uncensored Outworld mayhem under the Kyuukyoku Shinken banner.",
+  "hook_pt": "A edição japonesa de Super Famicom de MKII entrega o caos completo e sem censura de Outworld sob o título Kyuukyoku Shinken.",
+  "id": "snes_mortal_kombat_ii_kyuukyoku_shinken",
+  "player_en": "Super Famicom collectors appreciate its striking Japanese packaging and the fact that it features the same polished, uncensored gameplay loved worldwide.",
+  "player_pt": "Colecionadores de Super Famicom apreciam a caixa japonesa marcante e a mesma jogabilidade polida e sem censura consagrada no mundo todo.",
+  "pub": "Acclaim Japan",
+  "reception_en": "Japanese reviews praised Mortal Kombat II's improved visuals and speed over the first port, though its dark Western tone remained a niche counterpoint to Capcom and SNK fighters.",
+  "reception_pt": "Análises japonesas elogiaram a evolução visual e de ritmo de Mortal Kombat II frente ao primeiro jogo, embora seu tom ocidental sombrio seguisse como nicho diante de Capcom e SNK.",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan in 1994 by Acclaim Japan as Mortal Kombat II: Kyuukyoku Shinken (\"Ultimate Mortal Fist\"), this Super Famicom cartridge matches Sculptured Software's celebrated SNES conversion. Liu Kang, Kitana, Mileena, and Jax enter Shao Kahn's tournament with full special moves and Fatalities intact.",
+  "story_pt": "Lançado no Japão em 1994 pela Acclaim Japan como Mortal Kombat II: Kyuukyoku Shinken, este cartucho de Super Famicom traz a celebrada conversão da Sculptured Software ao público japonês. Liu Kang, Kitana, Mileena e Jax encaram o torneio de Shao Kahn com golpes especiais e Fatalities completos.",
+  "trivia_en": "Interestingly, the Japanese Super Famicom release features green blood during select hits in some regional revisions, contrasting with the uncensored North American cartridge.",
+  "trivia_pt": "Curiosamente, a edição japonesa de Super Famicom exibe sangue verde em certos impactos como ajuste regional, contrastando com o cartucho norte-americano sem cortes.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat II",
+      "reason_en": "The Western SNES release of the exact same acclaimed fighting conversion.",
+      "reason_pt": "A edição ocidental de SNES exatamente da mesma conversão aclamada.",
+      "type": "series"
+    },
+    {
+      "game": "Mortal Kombat - Shinken Kourin Densetsu",
+      "reason_en": "The preceding Japanese Super Famicom chapter in the franchise.",
+      "reason_pt": "O capítulo anterior da franquia lançado no Super Famicom japonês.",
+      "type": "series"
+    },
+    {
+      "game": "Killer Instinct",
+      "reason_en": "Shares dark, digitized-style Western arcade energy on 16-bit hardware.",
+      "reason_pt": "Compartilha a energia sombria de arcade ocidental nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mortal Kombat II - Kyuukyoku Shinken",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Produce! / Hudson Soft",
+  "genre": "Puzzle",
+  "hook_en": "Grab a Multitap and three friends for frantic grid-clearing bomb chaos in the game that turned SNES living rooms into battlegrounds.",
+  "hook_pt": "Reúna até quatro jogadores com o Multitap para explosões frenéticas no jogo que transformou salas de estar em campos de batalha.",
+  "id": "snes_super_bomberman",
+  "player_en": "Universally hailed as one of the greatest couch-multiplayer party games ever made, where one mistimed bomb can end friendships in laughter.",
+  "player_pt": "Consagrado como um dos maiores jogos multiplayer locais da história, onde uma bomba mal calculada rende risadas e rivalidades instantâneas no sofá.",
+  "pub": "Hudson Soft",
+  "reception_en": "Critics praised its addictive four-player Battle Mode and crisp sprite work, cementing Bomberman as a premier 16-bit party staple.",
+  "reception_pt": "A crítica aplaudiu o viciante Battle Mode para quatro jogadores e os sprites bem definidos, consagrando Bomberman como referência em jogos de festa nos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Super Bomberman)",
+  "story_en": "Developed by Produce! and published by Hudson Soft in 1993, Super Bomberman revitalized the arcade maze series for the 16-bit era alongside the Super Multitap adapter. Alongside a co-op Normal Mode against mechanical bosses, its fast-paced four-player Battle Mode introduced iconic power-ups, kickable bombs, and sudden-death walls.",
+  "story_pt": "Desenvolvido pela Produce! e publicado pela Hudson Soft em 1993, Super Bomberman renovou a clássica série de labirintos para a era 16 bits ao lado do adaptador Super Multitap. Além da campanha cooperativa contra chefes mecânicos, seu Battle Mode para quatro pessoas popularizou power-ups icônicos, chutes de bomba e paredes que fecham a arena na morte súbita.",
+  "trivia_en": "Super Bomberman was the first entry in the franchise to keep the Bomberman name in Europe instead of using titles like Dynablaster or Eric and the Floaters.",
+  "trivia_pt": "Super Bomberman foi o primeiro jogo da franquia a manter o nome Bomberman na Europa, substituindo títulos locais anteriores como Dynablaster e Eric and the Floaters.",
+  "x_to_y": [
+    {
+      "game": "Super Bomberman 2",
+      "reason_en": "Follows up immediately with wilder arena gimmicks, darker bosses, and sharper visuals.",
+      "reason_pt": "Dá sequência direta à fórmula com arenas mais criativas, chefes sombrios e visual mais refinado.",
+      "type": "series"
+    },
+    {
+      "game": "Bomberman '93",
+      "reason_en": "The TurboGrafx-16 sibling that delivered similarly frantic five-player maze mayhem.",
+      "reason_pt": "O irmão de TurboGrafx-16 que também entregou caos explosivo em labirintos para vários jogadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Bomberman",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

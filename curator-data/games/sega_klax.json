@@ -1,0 +1,36 @@
+{
+  "dev": "Tengen / Atari Games",
+  "genre": "Puzzle / Strategy",
+  "hook_en": "Catch colored tiles racing down the conveyor belt and stack three in a row before the bin overflows!",
+  "hook_pt": "Apanhe blocos coloridos na esteira rolante e alinhe trincas antes que o compartimento transborde!",
+  "id": "sega_klax",
+  "player_en": "Puzzle devotees praise its crisp diagonal combos, rhythmic pace, and surprisingly addictive wave challenges.",
+  "player_pt": "Fãs de quebra-cabeça elogiam seus combos na diagonal, ritmo frenético e desafios de ondas surpreendentemente viciantes.",
+  "pub": "Tengen",
+  "reception_en": "Praised in arcades and on home consoles for offering a fresh, fast-paced twist on Tetris-era falling-block puzzles, standing out for its clean visuals and multi-directional matches.",
+  "reception_pt": "Elogiado nos fliperamas e consoles por trazer uma variação ágil e original à era de Tetris, destacando-se pelo visual limpo e combinações em várias direções.",
+  "sources": "Libretro DB · Wikipedia (Klax (video game))",
+  "story_en": "Designed by Mark Stephen Pierce and engineered by Dave Akers at Atari Games, Klax challenged players to catch colored tiles sliding down a 3D-perspective conveyor belt and drop them into a five-column bin. Clearing horizontal, vertical, or diagonal matches—\"Klaxes\"—earns wave objectives and massive chain bonuses on Tengen's home Mega Drive conversion.",
+  "story_pt": "Criado por Mark Stephen Pierce e programado por Dave Akers na Atari Games, Klax desafia o jogador a aparar peças coloridas em uma esteira com perspectiva tridimensional e empilhá-las em cinco colunas. Formar linhas horizontais, verticais ou diagonais — os \"Klaxes\" — rende combos e cumpre metas por fase no cartucho da Tengen.",
+  "trivia_en": "Atari Games' arcade cabinet famously greeted players with synthesized speech—including \"It is the nineties, and there is time for Klax!\"—which carried over into home ports.",
+  "trivia_pt": "O fliperama original ficou famoso pelas vozes digitalizadas, incluindo a frase marcante sobre os anos 90 e a hora de jogar Klax, preservadas nos consoles.",
+  "x_to_y": [
+    {
+      "game": "Columns",
+      "reason_en": "Sega's signature 16-bit color-matching puzzler featuring three-way jewel combos.",
+      "reason_pt": "O clássico puzzle de combinar cores da Sega com alinhamentos em três direções.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dr. Robotnik's Mean Bean Machine",
+      "reason_en": "Fast-paced Genesis chain-combo puzzle action driven by quick reflexes and cascades.",
+      "reason_pt": "Quebra-cabeça veloz de Mega Drive movido por reflexos rápidos e reações em cadeia.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Klax",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

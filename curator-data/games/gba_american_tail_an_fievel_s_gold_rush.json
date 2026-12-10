@@ -1,0 +1,36 @@
+{
+  "dev": "Hokus Pokus",
+  "genre": "Platform",
+  "hook_en": "Guide little mouse Fievel Mousekewitz across Wild West mines and desert towns in search of stolen gold.",
+  "hook_pt": "Guie o ratinho Fievel Mousekewitz por minas do Velho Oeste e cidades do deserto em busca do ouro roubado.",
+  "id": "gba_american_tail_an_fievel_s_gold_rush",
+  "player_en": "Fans of the Don Bluth animated films appreciate seeing Fievel in colorful GBA pixel art, even though the platforming leans simple and brief.",
+  "player_pt": "Fãs dos filmes de Don Bluth gostam de rever Fievel em pixel art colorida no GBA, mesmo que a jogabilidade de plataforma seja simples e curta.",
+  "pub": "Swing! Entertainment",
+  "reception_en": "Met with mixed-to-modest reviews as a straightforward licensed platformer aimed squarely at younger players.",
+  "reception_pt": "Teve recepção mista a modesta como um jogo de plataforma licenciado direto ao ponto, voltado sobretudo ao público infantil.",
+  "sources": "Libretro DB · Wikipedia (An American Tail: Fievel's Gold Rush)",
+  "story_en": "Based on Universal's beloved An American Tail animated film series, An American Tail: Fievel's Gold Rush was developed by Hokus Pokus and first released on Game Boy Advance in Europe in March 2002 before arriving in North America in May 2003. Setting off across Western towns, canyons, and mines, Fievel leaps past bandits and hazards to recover lost gold. Its colorful backdrops and gentle difficulty reflect the early-2000s wave of family-friendly GBA tie-ins.",
+  "story_pt": "Baseado na querida série animada Um Conto Americano da Universal, An American Tail: Fievel's Gold Rush foi desenvolvido pela Hokus Pokus e lançado primeiro na Europa em março de 2002, chegando à América do Norte em maio de 2003 no GBA. Percorrendo vilas do Velho Oeste, cânions e minas, Fievel salta por obstáculos e despista bandidos para recuperar ouro roubado. Os cenários coloridos e a dificuldade acessível refletem a onda de jogos familiares do início do GBA.",
+  "trivia_en": "European players received Fievel's handheld Western adventure more than a full year ahead of North American fans.",
+  "trivia_pt": "Os jogadores europeus receberam esta aventura portátil de Fievel mais de um ano antes do lançamento na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "An American Tail: Fievel Goes West (SNES)",
+      "reason_en": "Earlier 16-bit Western platformer starring Fievel in the frontier.",
+      "reason_pt": "Plataforma anterior de 16 bits também ambientada no Velho Oeste com Fievel.",
+      "type": "series"
+    },
+    {
+      "game": "Stuart Little 2 (GBA)",
+      "reason_en": "Fellow mouse-sized GBA platforming adventure built for younger players.",
+      "reason_pt": "Outra aventura de plataforma no GBA protagonizada por um ratinho carismático.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "American Tail, An - Fievel's Gold Rush",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

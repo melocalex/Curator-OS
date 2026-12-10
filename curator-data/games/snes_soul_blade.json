@@ -1,0 +1,43 @@
+{
+  "dev": "Unlicensed / Namco (Original)",
+  "genre": "Fighting",
+  "hook_en": "An unofficial 16-bit SNES demake translating Namco's 3D PlayStation weapon-fighter Soul Blade into a 2D cartridge brawler.",
+  "hook_pt": "Um demake não oficial de 16 bits no SNES que traduz a luta armada em 3D de Soul Blade do PlayStation para um cartucho 2D.",
+  "id": "snes_soul_blade",
+  "player_en": "Retro curiosities collectors inspect this unlicensed SNES demake out of fascination for how Taiwanese bootleggers compressed 32-bit PlayStation hits onto 16-bit hardware, despite rough hitboxes and stiff controls.",
+  "player_pt": "Colecionadores de curiosidades retrô exploram este demake não licenciado no SNES fascinados por ver como estúdios taiwaneses comprimiam sucessos 32-bits do PlayStation nos 16 bits, apesar de controles duros e colisões rústicas.",
+  "pub": "Unlicensed / Namco (Original)",
+  "reception_en": "Namco's official 1995/1996 arcade Soul Edge and its 1996/1997 PlayStation port Soul Blade won critical acclaim as 3D weapon-fighting pioneers, whereas this unofficial SNES bootleg exists solely as an unlicensed pirate-cartridge curiosity.",
+  "reception_pt": "O arcade oficial Soul Edge (1995/1996) da Namco e sua aclamada versão de PlayStation Soul Blade (1996/1997) marcaram a luta armada em 3D, enquanto esta edição de SNES existe apenas como uma curiosidade pirata não licenciada.",
+  "release_date": "1997",
+  "sources": "Libretro DB · Wikipedia (Soul Edge) · Unlicensed SNES Archives",
+  "story_en": "While Namco's acclaimed weapon fighter Soul Edge debuted in arcades in 1995–1996 and reached the Sony PlayStation globally as Soul Blade in 1996–1997, no official Super Nintendo version was ever produced. Instead, Taiwanese bootleg developers created an unlicensed 16-bit 2D fighting demake around 1997, shrinking polygonal warriors like Mitsurugi, Taki, and Sophitia into digitized and hand-drawn SNES sprites. Cataloged in preservation sets under the SNES library, it stands as a notable pirate-era tribute to Namco's early Soulcalibur lineage.",
+  "story_pt": "Embora o aclamado jogo de luta com armas Soul Edge da Namco tenha estreado nos arcades em 1995–1996 e chegado ao PlayStation como Soul Blade em 1996–1997, jamais existiu uma versão oficial para Super Nintendo. Em vez disso, desenvolvedores não licenciados de Taiwan produziram por volta de 1997 um demake 2D de 16 bits, convertendo guerreiros poligonais como Mitsurugi, Taki e Sophitia em sprites para o SNES. Catalogado em acervos de preservação, permanece como uma curiosidade da era dos cartuchos piratas inspirada nas origens de Soulcalibur.",
+  "trivia_en": "Unlicensed Taiwanese bootleg studios in the mid-to-late 1990s famously demade PlayStation and Saturn hits like Soul Blade, Tekken, and Virtua Fighter onto 16-bit SNES and Genesis cartridges.",
+  "trivia_pt": "Estúdios piratas de Taiwan na segunda metade dos anos 1990 ficaram famosos por criar demakes não oficiais de sucessos do PlayStation e Saturn — como Soul Blade, Tekken e Virtua Fighter — em cartuchos de SNES e Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Soulcalibur",
+      "reason_en": "Namco's official 1998/1999 arcade and Dreamcast masterpiece that evolved directly from Soul Edge/Soul Blade.",
+      "reason_pt": "A obra-prima oficial da Namco de 1998/1999 nos arcades e Dreamcast que evoluiu diretamente de Soul Edge/Soul Blade.",
+      "type": "series"
+    },
+    {
+      "game": "Samurai Shodown",
+      "reason_en": "An official 16-bit SNES weapon-based fighting classic featuring crisp feudal sword duels.",
+      "reason_pt": "Um clássico oficial de luta com armas no SNES focado em duelos tensos no Japão feudal.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Weaponlord",
+      "reason_en": "An official, gritty 16-bit SNES weapon fighter built natively around heavy blades and parries.",
+      "reason_pt": "Um jogo oficial e brutal de luta com armas feito nativamente para o SNES em torno de lâminas pesadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Soul Blade",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

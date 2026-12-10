@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Shooter",
+  "hook_en": "Swap twin guns, cling to missiles midair, and blast cybernetic aliens across exploding cityscapes as Konami's armored Probotectors.",
+  "hook_pt": "Alterne duas armas, pendure-se em mísseis em pleno voo e enfrente alienígenas cibernéticos na eletrizante versão europeia de Contra III.",
+  "id": "snes_super_probotector_alien_rebels",
+  "player_en": "Action purists cherish the relentless boss rush pacing, shoulder-button weapon switching, and the unforgettable hoverbike and missile-surfing set pieces.",
+  "player_pt": "Puristas de ação reverenciam o ritmo implacável contra chefes, a troca ágil de armas e as cenas icônicas sobre motos e mísseis voadores.",
+  "pub": "Konami",
+  "reception_en": "Widely acclaimed as one of the finest run-and-gun shooters of the 16-bit generation, celebrated for its Mode 7 spectacles and co-op intensity.",
+  "reception_pt": "Amplamente aclamado como um dos maiores jogos de tiro e corrida da era 16 bits, celebrado pelos efeitos Mode 7 e pela intensidade cooperativa.",
+  "sources": "Libretro DB · Wikipedia (Contra III: The Alien Wars)",
+  "story_en": "Released in 1992 as Contra III: The Alien Wars in Japan and North America, Konami localized the PAL edition as Super Probotector: Alien Rebels. Due to European rating rules restricting human-versus-human violence, muscular commandos Bill and Lance were replaced with battle robots RD008 and RC011, and alien foes were tweaked. Underneath, the explosive six-stage gauntlet—including top-down Mode 7 levels and dual-wielding firefights—remained intact.",
+  "story_pt": "Lançado em 1992 como Contra III: The Alien Wars no Japão e na América do Norte, o clássico da Konami chegou às regiões PAL como Super Probotector: Alien Rebels. Para atender às regras europeias contra violência envolvendo humanos, os soldados Bill e Lance foram substituídos pelos robôs RD008 e RC011. Por baixo da troca visual, toda a campanha explosiva de seis fases — incluindo estágios aéreos em Mode 7 e uso simultâneo de duas armas — seguiu intacta.",
+  "trivia_en": "Konami kept the Probotector robot swaps across several European NES, Game Boy, SNES, and Mega Drive entries before returning to the Contra name later in the 1990s.",
+  "trivia_pt": "A Konami manteve os robôs da linha Probotector em vários jogos europeus de NES, Game Boy, SNES e Mega Drive antes de retomar o nome Contra no fim dos anos 90.",
+  "x_to_y": [
+    {
+      "game": "Contra: Hard Corps",
+      "reason_en": "Follows up with even faster 16-bit boss gauntlets and branching routes on rival hardware.",
+      "reason_pt": "Dá sequência à fórmula frenética de chefes gigantes e rotas alternativas nos 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Super Turrican",
+      "reason_en": "Delivers similarly punchy SNES run-and-gun action loaded with screen-filling explosions.",
+      "reason_pt": "Entrega ação intensa no mesmo estilo run-and-gun no SNES, cheia de explosões e chefes marcantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Probotector - Alien Rebels",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Racing",
+  "hook_en": "Hop-drift around Mode 7 tracks, lob green shells at rivals, and spark a billion couch rivalries in the game that invented kart racing.",
+  "hook_pt": "Faça curvas derrapando em Mode 7, atire cascos nos rivais e acenda rivalidades eternas no sofá no jogo que inventou o kart nos videogames.",
+  "id": "snes_super_mario_kart",
+  "player_en": "Decades later, players still battle over Battle Mode balloons, master Rainbow Road's guardrailless turns, and debate the tightest 150cc drift lines.",
+  "player_pt": "Décadas depois, jogadores ainda disputam os balões do Battle Mode, dominam as curvas sem mureta da Rainbow Road e debatem os melhores traçados de drift na 150cc.",
+  "pub": "Nintendo",
+  "reception_en": "A monumental critical and commercial triumph selling 8.76 million copies on SNES, hailed as the creator of the mascot kart-racing genre.",
+  "reception_pt": "Um triunfo monumental de crítica e vendas com 8,76 milhões de cópias no SNES, celebrado como o criador do gênero de corrida de kart com mascotes.",
+  "sources": "Libretro DB · Wikipedia (Super Mario Kart)",
+  "story_en": "Prototyped initially by Nintendo EAD as a two-player split-screen answer to F-Zero, designers realized smaller karts, closed circuits, and mischievous items starring Mario's cast created irresistible couch rivalries. Launched in 1992, Super Mario Kart turned Mode 7 flat-plane rotation into a global phenomenon spanning Grand Prix cups, Time Trials, and balloon-popping Battle Mode.",
+  "story_pt": "Prototipado inicialmente pela Nintendo EAD como um F-Zero para dois jogadores em tela dividida, o projeto ganhou karts menores, circuitos fechados e itens imprevisíveis que criavam rivalidades eternas no sofá. Lançado em 1992, Super Mario Kart transformou a rotação em Mode 7 em um fenômeno global com copas Grand Prix, Time Trials e o inesquecível Battle Mode.",
+  "trivia_en": "Before Mario joined the driver roster, the prototype racers wore generic overalls—Shigeru Miyamoto's team slotted in Mario characters after testing how funny they looked bumping karts.",
+  "trivia_pt": "Antes de Mario entrar no elenco, os pilotos do protótipo usavam macacões genéricos — a equipe de Shigeru Miyamoto colocou os personagens da turma após ver como ficava engraçado vê-los se chocando nas curvas.",
+  "x_to_y": [
+    {
+      "game": "Mario Kart 64",
+      "reason_en": "Takes Nintendo's kart-racing phenomenon into 3D four-player split-screen mayhem on N64.",
+      "reason_pt": "Leva o fenômeno de corrida de kart da Nintendo para o 3D com tela dividida para quatro pessoas no N64.",
+      "type": "series"
+    },
+    {
+      "game": "F-Zero",
+      "reason_en": "The blistering Mode 7 futuristic racer that directly inspired Super Mario Kart's split-screen prototype.",
+      "reason_pt": "O jogo futurista em Mode 7 que inspirou diretamente o protótipo em tela dividida de Super Mario Kart.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Mario Kart",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

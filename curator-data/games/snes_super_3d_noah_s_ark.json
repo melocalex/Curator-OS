@@ -1,0 +1,36 @@
+{
+  "dev": "Wisdom Tree",
+  "genre": "Shooter",
+  "hook_en": "Feed sleepy animals with fruit launchers aboard Noah's flood-tossed ark in the SNES's sole unlicensed Wolfenstein 3D engine game.",
+  "hook_pt": "Alimente animais inquietos com um estilingue de frutas a bordo da arca de Noé no único jogo não licenciado com motor de Wolfenstein 3D no SNES.",
+  "id": "snes_super_3d_noah_s_ark",
+  "player_en": "Retro collectors treat Super 3D Noah's Ark as a legendary curiosity—famed for its bizarre piggyback pass-through cartridge and wholesome reskin of id Software's FPS classic.",
+  "player_pt": "Colecionadores retrô tratam Super 3D Noah's Ark como uma curiosidade lendária — famoso pelo cartucho adaptador bizarro e pela adaptação pacífica do clássico FPS da id Software.",
+  "pub": "Wisdom Tree",
+  "reception_en": "Largely ignored or mocked by mainstream 1994 press due to its unlicensed Christian-bookstore distribution, yet later recognized by historians as an unexpectedly smooth SNES first-person shooter.",
+  "reception_pt": "Ignorado ou ridicularizado por parte da imprensa em 1994 por ser vendido sem licença em livrarias cristãs, mas hoje reconhecido por historiadores como um FPS surpreendentemente fluido no SNES.",
+  "sources": "Libretro DB · Wikipedia (Super 3D Noah's Ark)",
+  "story_en": "Developed and published by Christian game maker Wisdom Tree in 1994, Super 3D Noah's Ark holds a unique place in Super Nintendo history as the only commercially sold unlicensed cartridge in North America. Built directly on a legally licensed Wolfenstein 3D engine from id Software, it replaces Nazis and machine guns with restless animals aboard the Ark that Noah puts back to sleep with fruit-shooting slingshots. To bypass Nintendo's lockout chip, the cartridge featured a top slot requiring players to plug in an official licensed SNES game.",
+  "story_pt": "Desenvolvido e publicado pela produtora cristã Wisdom Tree em 1994, Super 3D Noah's Ark ocupa um lugar singular na história do SNES por ter sido o único cartucho não licenciado vendido comercialmente na América do Norte. Construído sobre o motor de Wolfenstein 3D licenciado legalmente da id Software, troca soldados e metralhadoras por animais agitados na Arca que Noé faz dormir com estilingues de frutas. Para contornar o chip de bloqueio da Nintendo, o cartucho trazia um encaixe superior onde era preciso plugar um jogo oficial de SNES.",
+  "trivia_en": "Persistent gaming lore claims id Software handed Wisdom Tree the Wolfenstein 3D source code out of spite over Nintendo's censorship of their SNES port—though developers noted it was simply a legitimate business licensing deal.",
+  "trivia_pt": "Uma lenda urbana famosa diz que a id Software cedeu o motor por birra com a censura da Nintendo em Wolfenstein 3D, mas na prática foi um acordo comercial legítimo de licenciamento.",
+  "x_to_y": [
+    {
+      "game": "Wolfenstein 3D",
+      "reason_en": "The id Software FPS engine donor whose SNES port shares the exact underlying 3D raycasting tech.",
+      "reason_pt": "O jogo original da id Software cujo motor em 3D no SNES serviu de base exata para a Arca de Noé.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Doom",
+      "reason_en": "The next step in 16-bit SNES first-person shooting powered by the Super FX 2 chip.",
+      "reason_pt": "O passo seguinte dos jogos de tiro em primeira pessoa no SNES movido pelo chip Super FX 2.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super 3D Noah's Ark",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

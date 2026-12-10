@@ -1,0 +1,42 @@
+{
+  "dev": "Natsume",
+  "genre": "Fighting",
+  "hook_en": "Towering Megazords and kaiju monsters clash screen-to-screen in Natsume's surprisingly technical 2D mech fighter.",
+  "hook_pt": "Megazords colossais e monstros gigantes colidem na tela inteira neste surpreendente jogo de luta 2D da Natsume.",
+  "id": "snes_mighty_morphin_power_rangers_the_fighting_",
+  "player_en": "Fighting-game enthusiasts admire how Natsume recycled its Gundam Wing: Endless Duel engine to deliver deep combos, air dashes, and crunchy super moves.",
+  "player_pt": "Entusiastas de jogos de luta admiram como a Natsume reaproveitou a base de Gundam Wing: Endless Duel para entregar combos profundos, dashes aéreos e golpes especiais pesados.",
+  "pub": "Natsume",
+  "reception_en": "Reviewers were pleasantly surprised by The Fighting Edition's responsive controls, large sprites, and solid 2D fighter mechanics, though its roster of nine fighters felt slightly modest.",
+  "reception_pt": "Críticos se surpreenderam positivamente com os controles responsivos, os sprites enormes e as mecânicas sólidas de luta 2D de The Fighting Edition, ainda que o elenco de nove lutadores fosse enxuto.",
+  "sources": "Libretro DB · Wikipedia (Mighty Morphin Power Rangers: The Fighting Edition)",
+  "story_en": "Released exclusively for the SNES by Natsume and Bandai in 1995, Mighty Morphin Power Rangers: The Fighting Edition ditches foot soldiers to focus strictly on giant Zord battles. Players command the Thunder Megazord, Mega Tigerzord, Shogun Megazord, and towering villains like Goldar and Ivan Ooze across energy-bar clashes.",
+  "story_pt": "Lançado exclusivamente para SNES pela Natsume e Bandai em 1995, Mighty Morphin Power Rangers: The Fighting Edition deixa os soldados de lado para focar apenas em duelos de Zords gigantes. Os jogadores controlam Thunder Megazord, Mega Tigerzord, Shogun Megazord e vilões como Goldar e Ivan Ooze.",
+  "trivia_en": "Its core combat engine shares direct DNA with Shin Kidō Senki Gundam W: Endless Duel, another acclaimed 1996 SNES mech fighter built by Natsume.",
+  "trivia_pt": "Seu motor de combate compartilha DNA direto com Shin Kidō Senki Gundam W: Endless Duel, outro aclamado jogo de luta de mechas da Natsume no SNES.",
+  "x_to_y": [
+    {
+      "game": "Mighty Morphin Power Rangers",
+      "reason_en": "The earlier SNES brawler featuring the first-season team and Dino Megazord.",
+      "reason_pt": "O beat 'em up anterior de SNES com a equipe clássica e o Dino Megazord.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+      "reason_en": "Another surprisingly serious 16-bit licensed 2D fighter with tight competitive mechanics.",
+      "reason_pt": "Outro jogo de luta 2D licenciado dos 16 bits surpreendentemente técnico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "King of the Monsters 2",
+      "reason_en": "Lets giant armored heroes and kaiju battle across 16-bit arenas.",
+      "reason_pt": "Coloca heróis gigantes e monstros em combates pesados pelos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mighty Morphin Power Rangers - The Fighting Edition",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

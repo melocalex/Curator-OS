@@ -1,0 +1,43 @@
+{
+  "dev": "Capcom",
+  "genre": "Beat'em Up",
+  "hook_en": "Take back Metro City's mean streets with Mike Haggar and Cody in Capcom's towering 16-bit arcade brawler conversion.",
+  "hook_pt": "Retome as ruas perigosas de Metro City com Mike Haggar e Cody na imponente conversão 16-bit do clássico beat 'em up da Capcom.",
+  "id": "snes_final_fight",
+  "player_en": "Fans admire its huge, punchy character sprites and booming soundtrack, even while lamenting the missing co-op mode and Guy.",
+  "player_pt": "Fãs admiram os sprites gigantes e cheios de impacto e a trilha sonora vibrante, mesmo lamentando a ausência de modo cooperativo e do personagem Guy.",
+  "pub": "Capcom",
+  "reception_en": "Early SNES reviews praised how faithfully it brought Capcom's massive arcade sprites home, though critics knocked the single-player-only restriction and cut stage.",
+  "reception_pt": "Análises iniciais de SNES elogiaram a fidelidade dos sprites enormes do arcade em casa, embora tenham criticado a limitação para um jogador e a fase cortada.",
+  "release_date": "1990-12-21",
+  "sources": "Libretro DB · Wikipedia (Final Fight (video game))",
+  "story_en": "Originally a 1989 CP System arcade sensation, Final Fight served as an early showcase for the Super Famicom in late 1990 before reaching the West. Players guide Mayor Mike Haggar or street brawler Cody through the Mad Gear Gang to rescue Haggar's daughter Jessica, trading blows across slums, subways, and skyscrapers.",
+  "story_pt": "Originalmente um fenômeno dos fliperamas CP System em 1989, Final Fight serviu como vitrine inicial do Super Famicom no fim de 1990 antes de chegar ao Ocidente. Os jogadores controlam o prefeito Mike Haggar ou o brigão Cody contra a gangue Mad Gear para resgatar Jessica, filha de Haggar, em favelas, metrôs e arranha-céus.",
+  "trivia_en": "Due to early 8-megabit cartridge constraints, Capcom removed Guy, two-player co-op, and the Industrial Area stage—prompting a revised edition, Final Fight Guy, two years later.",
+  "trivia_pt": "Por limitações dos primeiros cartuchos de 8 megabits, a Capcom cortou Guy, o modo cooperativo para dois jogadores e a fase da Área Industrial — motivando a edição revisada Final Fight Guy dois anos depois.",
+  "x_to_y": [
+    {
+      "game": "Final Fight 2",
+      "reason_en": "The SNES-exclusive sequel that finally brought two-player co-op to Metro City's brawling formula.",
+      "reason_pt": "A sequência exclusiva do SNES que finalmente trouxe o modo cooperativo para dois jogadores à fórmula.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight Guy",
+      "reason_en": "The alternate SNES release swapping Cody for agile ninja Guy with rebalanced items.",
+      "reason_pt": "A edição alternativa de SNES que substitui Cody pelo ágil ninja Guy com itens rebalanceados.",
+      "type": "series"
+    },
+    {
+      "game": "The Peace Keepers",
+      "reason_en": "Another chunky 16-bit SNES beat 'em up offering co-op action and branching routes.",
+      "reason_pt": "Outro beat 'em up robusto de SNES com ação cooperativa e caminhos ramificados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Final Fight",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Human Entertainment",
+  "genre": "Racing",
+  "hook_en": "Return to the grid with updated 1993 Grand Prix teams, sharper handling, and tactical weather-ready setups.",
+  "hook_pt": "Volte ao grid com as equipes atualizadas de 1993, dirigibilidade mais afiada e acertos táticos para qualquer clima.",
+  "id": "snes_f1_pole_position_2",
+  "player_en": "European and Japanese SNES racing fans prefer it over the original for smoother steering response and a deeper 1993 roster.",
+  "player_pt": "Fãs europeus e japoneses de corrida no SNES o preferem ao primeiro pelo volante mais responsivo e pelo grid completo de 1993.",
+  "pub": "Ubisoft",
+  "reception_en": "Viewed favorably in European reviews as a solid, more playable refinement of Human Entertainment's technical Formula One racer.",
+  "reception_pt": "Avaliado positivamente na Europa como um refinamento sólido e mais jogável do simulador técnico de Fórmula 1 da Human Entertainment.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Known in Japan as Human Grand Prix II, F1 Pole Position 2 was developed by Human Entertainment and published in Europe by Ubisoft. Building on the first game's simulation foundation, it updated the teams and tracks for the 1993 Formula One season while smoothing out car control and adding fresh race options.",
+  "story_pt": "Conhecido no Japão como Human Grand Prix II, F1 Pole Position 2 foi desenvolvido pela Human Entertainment e publicado na Europa pela Ubisoft. Partindo da base de simulação do primeiro título, atualizou equipes e circuitos para a temporada de 1993 da Fórmula 1, suavizando o controle do carro e ampliando as opções de corrida.",
+  "trivia_en": "Unlike the first F1 Pole Position, this sequel was never officially released in North America, remaining exclusive to Japan and PAL territories on SNES.",
+  "trivia_pt": "Diferente do primeiro F1 Pole Position, esta continuação não foi lançada oficialmente na América do Norte, ficando restrita ao Japão e à região PAL.",
+  "x_to_y": [
+    {
+      "game": "F1 Pole Position",
+      "reason_en": "The 1992-season predecessor that introduced Human Entertainment's tactical F1 tuning.",
+      "reason_pt": "O antecessor da temporada de 1992 que apresentou os ajustes táticos de F1 da Human Entertainment.",
+      "type": "series"
+    },
+    {
+      "game": "F1 World Championship Edition",
+      "reason_en": "Delivers blistering 16-bit Formula One speed with a sharper focus on arcade responsiveness.",
+      "reason_pt": "Entrega velocidade intensa de Fórmula 1 em 16 bits com foco maior em resposta arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "F1 Pole Position 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

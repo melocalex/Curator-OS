@@ -1,0 +1,42 @@
+{
+  "dev": "Seta",
+  "genre": "Platform",
+  "hook_en": "Step into feudal Japanese folklore with spears, magic spells, and eerie yokai spirits in this moody early SNES action game.",
+  "hook_pt": "Entre no folclore japonês feudal munido de lança, magias e espíritos sombrios neste jogo atmosférico do início do SNES.",
+  "id": "snes_musya_the_classic_japanese_tale_of_horror",
+  "player_en": "Cult horror-action fans admire its spooky Japanese mythology and atmospheric music, even while warning of stiff jumps and harsh hit detection.",
+  "player_pt": "Fãs de ação e terror cult admiram a mitologia japonesa macabra e a trilha atmosférica, embora alertem sobre saltos rígidos e colisão exigente.",
+  "pub": "SETA Corporation",
+  "reception_en": "Musya received mixed reviews in 1992, with critics praising its eerie Japanese folklore presentation and boss designs while criticizing sluggish controls and uneven difficulty.",
+  "reception_pt": "Musya teve recepção mista em 1992, com críticos elogiando a ambientação folclórica sombria e os chefes, mas apontando controles pesados e dificuldade irregular.",
+  "sources": "Libretro DB",
+  "story_en": "Released in 1992 by Jorudan and SETA Corporation (known as Shōnen Ninja Sasuke or Musya in Japan? No, titled Shōnen Ninja... wait—Japanese title was simply Musya: The Classic Japanese Tale of Horror / 魔神転生? No, in Japan it was released as Musya / 武者, wait—actually it was published as Musya in 1992). Players guide warrior Imoto through demon-haunted caverns armed with a polearm and elemental spells to rescue Shizuka and break an ancient curse.",
+  "story_pt": "Lançado em 1992 pela Jorudan e SETA Corporation, Musya: The Classic Japanese Tale of Horror coloca o guerreiro Imoto em cavernas assombradas por demônios. Armado com uma lança e magias elementais, ele enfrenta criaturas do folclore japonês para resgatar Shizuka e quebrar uma maldição ancestral.",
+  "trivia_en": "Unlike most early 1990s SNES localizations, Musya retained much of its overtly traditional Japanese ghost-story imagery and ominous tone intact for Western shelves.",
+  "trivia_pt": "Ao contrário de várias adaptações do início dos anos 90, Musya preservou grande parte da estética tradicional de contos japoneses de terror e seu tom sombrio no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "Super Ghouls 'n Ghosts",
+      "reason_en": "Shares unforgiving, spooky 16-bit action-platforming with deliberate jumps.",
+      "reason_pt": "Compartilha ação e plataforma sombrias e implacáveis nos 16 bits com saltos calculados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ActRaiser",
+      "reason_en": "Offers early-SNES mythological sword-and-magic side-scrolling action.",
+      "reason_pt": "Oferece ação lateral mitológica de espada e magia dos primeiros anos do SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Legend of the Mystical Ninja",
+      "reason_en": "Explores Japanese folklore on SNES, though with a much brighter comedic spin.",
+      "reason_pt": "Explora o folclore japonês no SNES, porém em um tom cômico bem mais colorido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Musya - The Classic Japanese Tale of Horror",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

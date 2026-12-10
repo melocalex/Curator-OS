@@ -1,0 +1,36 @@
+{
+  "dev": "Monolith Corp.",
+  "genre": "Racing",
+  "hook_en": "Tear down futuristic tracks in transforming cyber-racers adapted from the hit anime Future GPX Cyber Formula.",
+  "hook_pt": "Acelere em pistas futuristas com carros transformáveis nesta adaptação do anime Future GPX Cyber Formula.",
+  "id": "snes_cyber_spin",
+  "player_en": "Retro racers appreciate the top-down and behind-the-car hybrid twist, plus its link to classic '90s motorsport anime.",
+  "player_pt": "Fãs de corrida retrô curtem a mistura de visão aérea e traseira e a ligação direta com o anime automobilístico dos anos 90.",
+  "pub": "Takara",
+  "reception_en": "Often considered a modest, somewhat stiff racer compared to F-Zero, though anime fans cherish its existence on Western shelves.",
+  "reception_pt": "Costuma ser visto como um jogo de corrida modesto e um pouco travado perto de F-Zero, mas muito querido por fãs do anime.",
+  "sources": "Libretro DB · Wikipedia (Cyber Spin)",
+  "story_en": "Released by Takara in 1992 for both Japan and North America, Cyber Spin is based on the futuristic racing anime Future GPX Cyber Formula. Set in an era of AI-assisted high-speed race cars, players guide Asurada-inspired machines through sharp corners using boost triggers and pit-stop strategy. While the Western localization stripped away most anime character portraits, the high-tech racing core remained intact.",
+  "story_pt": "Lançado pela Takara em 1992 no Japão e na América do Norte, Cyber Spin é baseado no anime futurista Future GPX Cyber Formula. Ambientado em corridas de alta tecnologia com carros assistidos por computador, o jogo desafia o jogador a dominar curvas fechadas, turbos e paradas nos boxes. Embora a edição ocidental tenha removido parte dos retratos do anime, a essência veloz das pistas foi mantida.",
+  "trivia_en": "The North American manual and cartridge dropped all explicit ties to Future GPX Cyber Formula, leaving many Western players unaware it was an anime adaptation.",
+  "trivia_pt": "A embalagem e o manual norte-americanos apagaram as referências explícitas a Future GPX Cyber Formula, deixando muitos jogadores ocidentais sem saber que se tratava de um anime.",
+  "x_to_y": [
+    {
+      "game": "F-Zero",
+      "reason_en": "Nintendo's blistering Mode 7 futuristic racer that defined high-speed SNES thrills.",
+      "reason_pt": "O clássico futurista em Mode 7 da Nintendo que definiu a velocidade no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Top Gear 3000",
+      "reason_en": "Sci-fi 16-bit racing packed with futuristic upgrades and high-velocity tracks.",
+      "reason_pt": "Corrida sci-fi nos 16 bits cheia de melhorias futuristas e pistas velozes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Cyber Spin",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

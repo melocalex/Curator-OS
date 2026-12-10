@@ -1,0 +1,36 @@
+{
+  "dev": "Saffire",
+  "genre": "Racing",
+  "hook_en": "Strap into armed Hot Wheels cars and smash rivals off the streets of Monument City!",
+  "hook_pt": "Equipe carrinhos Hot Wheels armados até os dentes e tire os rivais da pista em Monument City!",
+  "id": "gba_hot_wheels_velocity_x",
+  "player_en": "Players enjoy its blend of stunt racing, weapon pickups, and classic die-cast cars reimagined for pocket combat.",
+  "player_pt": "Jogadores curtem a mistura de corridas acrobáticas, armas espalhadas pela pista e carrinhos clássicos adaptados para combate portátil.",
+  "pub": "THQ",
+  "reception_en": "Seen as a fun if straightforward portable tie-in alongside the console vehicular-combat release.",
+  "reception_pt": "Visto como uma adaptação portátil divertida e direta para acompanhar a versão de combate veicular dos consoles.",
+  "sources": "Libretro DB · Wikipedia (Hot Wheels: Velocity X)",
+  "story_en": "While Beyond Games handled the console editions of Hot Wheels: Velocity X, Saffire developed the 2002 Game Boy Advance version for THQ. Following street racer Max Justice's fight against Monument City's criminal underworld, the GBA release pairs top-down/isometric racing action with gadgets, jumps, and vehicle combat.",
+  "story_pt": "Enquanto a Beyond Games cuidou das versões de console de Hot Wheels: Velocity X, a Saffire desenvolveu a edição de 2002 para Game Boy Advance pela THQ. Acompanhando o piloto Max Justice contra o submundo de Monument City, a versão portátil combina corridas ágeis com armas, saltos e combate entre veículos.",
+  "trivia_en": "Its PlayStation 2 sibling carried the subtitle Maximum Justice, expanding on the story of teen hero Maxwell Justice and his father's secret gadget lab.",
+  "trivia_pt": "Sua contraparte de PlayStation 2 levava o subtítulo Maximum Justice, aprofundando a história do jovem herói Maxwell Justice e do laboratório secreto de seu pai.",
+  "x_to_y": [
+    {
+      "game": "Hot Wheels - Burnin' Rubber",
+      "reason_en": "Earlier Hot Wheels GBA entry focusing on pure speed rather than vehicular combat.",
+      "reason_pt": "Jogo anterior de Hot Wheels no GBA, mais focado em velocidade pura do que em combate veicular.",
+      "type": "series"
+    },
+    {
+      "game": "Spy Hunter (GBA)",
+      "reason_en": "Offers high-speed gadget-equipped driving action with missions and rival takedowns.",
+      "reason_pt": "Oferece direção em alta velocidade com equipamentos especiais, missões e eliminação de rivais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Hot Wheels - Velocity X",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

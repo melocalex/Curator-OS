@@ -1,0 +1,36 @@
+{
+  "dev": "Bits of Magic",
+  "genre": "Strategy",
+  "hook_en": "Conquer the Mediterranean with diplomacy, chariot races, and real-time legion clashes in Rome's rise.",
+  "hook_pt": "Conquiste o Mediterrâneo combinando diplomacia, corridas de biga e batalhas em tempo real com legiões romanas.",
+  "id": "sega_centurion_defender_of_rome",
+  "player_en": "Strategy buffs marvel at how smoothly its PC grand-campaign depth—and even gladiator and chariot minigames—translated to a Genesis pad.",
+  "player_pt": "Fãs de estratégia se admiram com a facilidade com que a profundidade de campanha de PC — além das corridas de biga e arenas — funcionou no controle do Mega Drive.",
+  "pub": "Electronic Arts",
+  "reception_en": "Hailed in 1991 as one of the sharpest strategy ports on the Genesis, praised for blending macro empire-building with lively real-time battles.",
+  "reception_pt": "Aclamado em 1991 como uma das melhores adaptações de estratégia ao Mega Drive, elogiado por unir gestão de império a batalhas ágeis em tempo real.",
+  "sources": "Libretro DB · Wikipedia (Centurion: Defender of Rome)",
+  "story_en": "Designed by Kellyn Beck—creator of Defender of the Crown—and Bits of Magic for MS-DOS in 1990 before Electronic Arts brought it to the Sega Genesis in 1991, Centurion: Defender of Rome puts you in command of a rising Roman general in 275 BC. Players manage provinces, levy taxes, court Cleopatra or intimidate rivals on a turn-based map, then switch to real-time tactical formations when armies clash. Chariot races, gladiatorial arenas, and naval ramming keep campaigns brisk and dramatic.",
+  "story_pt": "Criado por Kellyn Beck — o mesmo de Defender of the Crown — e pela Bits of Magic para MS-DOS em 1990 antes de chegar ao Mega Drive pela Electronic Arts em 1991, Centurion: Defender of Rome coloca o jogador no comando de um general romano em 275 a.C. No mapa em turnos, você administra províncias, cobra impostos e negocia com rivais como Cleópatra, partindo para formações em tempo real quando as legiões se enfrentam. Corridas de biga, arenas de gladiadores e combates navais dão ritmo vibrante à campanha.",
+  "trivia_en": "Its real-time battle engine and empire map laid important groundwork for cinematic historical strategy games long before the Total War era.",
+  "trivia_pt": "Sua mistura de mapa de império em turnos com batalhas táticas em tempo real antecipou em uma década fórmulas consagradas depois pela série Total War.",
+  "x_to_y": [
+    {
+      "game": "Nobunaga's Ambition",
+      "reason_en": "Offers deep historical conquest and political diplomacy on the Genesis for strategy purists.",
+      "reason_pt": "Oferece conquista histórica profunda e diplomacia política no Mega Drive para puristas da estratégia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gemfire",
+      "reason_en": "Pairs territorial map strategy with tactical combat scenarios in a rich 16-bit package.",
+      "reason_pt": "Combina estratégia territorial no mapa com batalhas táticas em uma rica produção de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Centurion - Defender of Rome",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

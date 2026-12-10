@@ -1,0 +1,36 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Platform",
+  "hook_en": "Suit up as Duck Dodgers in the 24th-and-a-half Century to thwart Marvin the Martian's planetary schemes.",
+  "hook_pt": "Vista o uniforme de Duck Dodgers no século 24 e meio para frustrar os planos espaciais de Marvin, o Marciano.",
+  "id": "snes_daffy_duck_the_marvin_missions",
+  "player_en": "Looney Tunes fans love the authentic slapstick animation, jetpack hover physics, and classic Chuck Jones cartoon tone.",
+  "player_pt": "Fãs dos Looney Tunes adoram as animações fiéis aos desenhos clássicos, o uso do jetpack e o humor no estilo de Chuck Jones.",
+  "pub": "Sunsoft",
+  "reception_en": "Well received for capturing Saturday-morning cartoon charm and colorful alien worlds, though players noted slippery platforming momentum.",
+  "reception_pt": "Bem recebido por capturar o charme dos desenhos clássicos em mundos alienígenas coloridos, apesar da inércia escorregadia nos saltos.",
+  "sources": "Libretro DB · Wikipedia (Daffy Duck: The Marvin Missions)",
+  "story_en": "Published by Sunsoft for the SNES (1993 in North America, 1994 in Europe), The Marvin Missions adapts Chuck Jones' beloved 1953 Duck Dodgers cartoon into a sci-fi action platformer. Guided by Porky Pig as his loyal Eager Young Space Cadet, Daffy jets across strange alien planets armed with rayguns, bombs, and an upgradable shop between levels. Richly animated sprites bring Daffy's trademark ego and pratfalls straight onto 16-bit screens.",
+  "story_pt": "Publicado pela Sunsoft para SNES (1993 na América e 1994 na Europa), The Marvin Missions transforma o clássico curta de Duck Dodgers de 1953 em um plataforma espacial cheio de ação. Acompanhado por Gaguinho como seu jovem cadete fiel, Patolino explora planetas excêntricos com jetpack, pistolas de raio e loja de melhorias entre fases. Os sprites expressivos traduzem perfeitamente o ego exagerado e as trapalhadas do personagem.",
+  "trivia_en": "Sunsoft also released a Game Boy title called Daffy Duck: The Marvin Missions, which was actually a completely different game from the SNES version.",
+  "trivia_pt": "A Sunsoft lançou um jogo com exatamente o mesmo nome para Game Boy, mas tratava-se de um projeto totalmente diferente da versão de SNES.",
+  "x_to_y": [
+    {
+      "game": "Bugs Bunny Rabbit Rampage",
+      "reason_en": "Another Sunsoft SNES Looney Tunes platformer packed with classic Warner Bros. gags.",
+      "reason_pt": "Outro plataforma dos Looney Tunes da Sunsoft no SNES recheado de piadas clássicas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Porky Pig's Haunted Holiday",
+      "reason_en": "Colorful Sunsoft SNES platforming starring Daffy's faithful Space Cadet co-star.",
+      "reason_pt": "Plataforma colorido da Sunsoft no SNES estrelado pelo parceiro Gaguinho.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Daffy Duck - The Marvin Missions",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

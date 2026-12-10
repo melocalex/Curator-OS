@@ -1,0 +1,36 @@
+{
+  "dev": "DC Studios",
+  "genre": "Sports",
+  "hook_en": "Carve icy slopes, hit ski jumps, and chase Olympic gold in this 2002 Winter Games GBA showcase!",
+  "hook_pt": "Desça encostas geladas, encare saltos de esqui e busque o ouro olímpico nesta edição portátil dos Jogos de Inverno 2002!",
+  "id": "gba_salt_lake_2002",
+  "player_en": "Retro sports fans appreciate the variety of snowy events packed onto a cartridge, though players note that button-mashing bobsled starts and unforgiving slalom gates take practice.",
+  "player_pt": "Fãs de esportes retrô apreciam a variedade de provas na neve em um só cartucho, embora exija prática para dominar as largadas de bobsled e os portões de slalom.",
+  "pub": "Ubisoft",
+  "reception_en": "Reviews were mixed: critics liked having six distinct winter sports on GBA, while noting uneven controls across individual events.",
+  "reception_pt": "A recepção foi mista: críticos elogiaram a presença de seis modalidades de inverno no GBA, mas apontaram controles irregulares entre as provas.",
+  "sources": "Libretro DB · Wikipedia (Salt Lake 2002 (video game))",
+  "story_en": "Serving as the official handheld tie-in to the XIX Olympic Winter Games in Utah, Salt Lake 2002 on Game Boy Advance was developed by DC Studios and published by Ubisoft in 2002 (separate from Attention to Detail's PC/PS2 edition). Players represent their country across Alpine skiing, ski jumping, bobsleigh, snowboard parallel giant slalom, and freestyle aerials.",
+  "story_pt": "Adaptação portátil oficial dos XIX Jogos Olímpicos de Inverno em Utah, Salt Lake 2002 no Game Boy Advance foi desenvolvido pela DC Studios e publicado pela Ubisoft em 2002 (em projeto distinto da edição de PC/PS2). Os jogadores defendem seu país no esqui alpino, salto de esqui, bobsled, snowboard slalom e manobras aéreas.",
+  "trivia_en": "An Xbox version of Salt Lake 2002 was also planned alongside the PS2 and Windows editions, though it was ultimately cancelled before launch.",
+  "trivia_pt": "Uma versão para Xbox de Salt Lake 2002 chegou a ser planejada ao lado das edições de PS2 e Windows, mas acabou cancelada antes do lançamento.",
+  "x_to_y": [
+    {
+      "game": "Salt Lake City 2002",
+      "reason_en": "An alternate regional/catalog listing representing the same 2002 Winter Olympics GBA title.",
+      "reason_pt": "Outro registro regional de catálogo referente ao mesmo jogo olímpico de inverno de 2002 no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "SSX Tricky (GBA)",
+      "reason_en": "Delivers flashier downhill snow action and trick combos on the Game Boy Advance.",
+      "reason_pt": "Entrega descidas na neve mais estilosas e combos de manobras no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Salt Lake 2002",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

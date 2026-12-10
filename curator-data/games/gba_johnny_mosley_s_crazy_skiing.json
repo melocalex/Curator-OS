@@ -1,0 +1,36 @@
+{
+  "dev": "GFX Construction",
+  "genre": "Sports",
+  "hook_en": "Carve snowy peaks and chain wild aerial grabs in Olympic champion Jonny Moseley's GBA ski trickster!",
+  "hook_pt": "Desça montanhas nevadas e encaixe manobras radicais no ar no jogo de esqui do campeão olímpico Jonny Moseley!",
+  "id": "gba_johnny_mosley_s_crazy_skiing",
+  "player_en": "Extreme-sports fans appreciate the Tony Hawk-style combo chasing on snow-covered courses.",
+  "player_pt": "Fãs de esportes radicais curtem a busca por combos de manobras na neve no estilo Tony Hawk.",
+  "pub": "The 3DO Company",
+  "reception_en": "Viewed as a light, arcade-minded extreme-sports entry mirroring 3DO's Jonny Moseley Mad Trix.",
+  "reception_pt": "Visto como um título leve e arcade de esporte radical ligado diretamente a Jonny Moseley Mad Trix, da 3DO.",
+  "sources": "GBA Catalog · Jonny Moseley Mad Trix",
+  "story_en": "\"Johnny Mosley's Crazy Skiing\" is a translated catalog variant of Jonny Moseley Mad Trix, developed by GFX Construction and published by The 3DO Company for the Game Boy Advance. Starring American freestyle skiing gold medalist Jonny Moseley, the game challenges players to pull off mid-air spins, flips, and grabs down steep alpine runs.",
+  "story_pt": "\"Johnny Mosley's Crazy Skiing\" é uma variação de catálogo traduzida de Jonny Moseley Mad Trix, desenvolvido pela GFX Construction e publicado pela The 3DO Company para Game Boy Advance. Estrelado pelo medalhista olímpico de esqui estilo livre Jonny Moseley, o jogo desafia o jogador a executar giros, mortais e manobras em descidas alpinas.",
+  "trivia_en": "Jonny Moseley famously popularized the \"Dinner Roll\" 360-degree off-axis trick—featured prominently across the game's promotional era.",
+  "trivia_pt": "Jonny Moseley ficou famoso por popularizar a manobra aérea \"Dinner Roll\", um giro inclinado de 360 graus que marcou toda a campanha do jogo.",
+  "x_to_y": [
+    {
+      "game": "Jonny Moseley Mad Trix",
+      "reason_en": "Standard catalog entry for the exact same Jonny Moseley GBA skiing release.",
+      "reason_pt": "Registro padrão de catálogo exatamente para o mesmo jogo de esqui de Jonny Moseley no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "SSX Tricky (GBA)",
+      "reason_en": "Delivers similarly flashy arcade snow-sports trick combos on Nintendo's handheld.",
+      "reason_pt": "Entrega combos igualmente estilosos de manobras arcade na neve no portátil da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Johnny Mosley’s crazy skiing",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

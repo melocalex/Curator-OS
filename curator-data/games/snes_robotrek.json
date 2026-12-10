@@ -1,0 +1,36 @@
+{
+  "dev": "Quintet",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Build, program, and customize your own battle robots to stop the nefarious Hackers in Quintet's wonderfully quirky SNES RPG.",
+  "hook_pt": "Construa, programe e personalize seus próprios robôs de batalha para deter os Hackers neste RPG excêntrico e cativante da Quintet.",
+  "id": "snes_robotrek",
+  "player_en": "SNES RPG fans adore its inventive item-crafting system, lighthearted humor, and customizable mecha battles, often calling it an underrated 16-bit hidden gem.",
+  "player_pt": "Fãs de RPG do SNES adoram o sistema criativo de invenção de itens, o humor leve e as batalhas com robôs personalizáveis, tratando-o como uma joia escondida dos 16-bit.",
+  "pub": "Enix",
+  "reception_en": "Reviews praised its inventive robot-building mechanics and playful tone, though some noted its simple graphics and occasionally clunky English localization.",
+  "reception_pt": "Análises elogiaram a mecânica criativa de montagem de robôs e o tom divertido, embora algumas apontassem gráficos simples e uma tradução para o inglês com tropeços ocasionais.",
+  "sources": "Libretro DB · Wikipedia (Robotrek)",
+  "story_en": "Developed by Quintet—better known for Soul Blazer and Illusion of Gaia—and published by Enix in 1994 as Slapstick in Japan and Robotrek in North America, this charming RPG follows a young inventor on planet Quintenix. Instead of fighting directly, you assemble up to three custom robots, mix scrap into new gear, and program combo attacks to thwart the Hackers syndicate.",
+  "story_pt": "Desenvolvido pela Quintet — famosa por Soul Blazer e Illusion of Gaia — e publicado pela Enix em 1994 como Slapstick no Japão e Robotrek na América do Norte, este RPG acompanha um jovem inventor no planeta Quintenix. Em vez de lutar pessoalmente, você monta até três robôs customizados, combina sucatas para criar equipamentos e programa combos contra os Hackers.",
+  "trivia_en": "Robotrek's quirky \"invention\" system lets players combine two pieces of scrap—or use secret recipes—to craft powerful blades, bombs, and upgrades for their mechs.",
+  "trivia_pt": "O sistema de invenções de Robotrek permite combinar duas sucatas — ou seguir receitas secretas — para fabricar espadas, bombas e melhorias exclusivas para seus robôs.",
+  "x_to_y": [
+    {
+      "game": "Soul Blazer",
+      "reason_en": "An earlier Quintet and Enix SNES RPG blending inventive world-rebuilding with heart.",
+      "reason_pt": "Outro RPG da parceria Quintet e Enix no SNES que mistura criatividade e coração.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "EarthBound",
+      "reason_en": "Shares offbeat humor, modern/sci-fi whimsy, and beloved 16-bit underdog status.",
+      "reason_pt": "Compartilha o humor fora da curva, o clima fantástico moderno e o status de clássico cult 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Robotrek",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Compile",
+  "genre": "Puzzle",
+  "hook_en": "Counter massive enemy combos in real time with the game-changing \"Sousai\" rule in the definitive, tournament-defining Puyo Puyo sequel.",
+  "hook_pt": "Anule combos gigantescos do oponente em tempo real com a revolucionária regra de contra-ataque na sequência definitiva de Puyo Puyo.",
+  "id": "sega_puyo_puyo_tsuu",
+  "player_en": "Competitive puzzle players consider it the gold standard of classic Puyo Puyo thanks to Sousai offsetting, fast pace, and balanced tournament rules.",
+  "player_pt": "Jogadores competitivos consideram esta a versão definitiva do Puyo clássico graças ao sistema de anulação (Sousai), ao ritmo veloz e ao equilíbrio de torneio.",
+  "pub": "Sega",
+  "reception_en": "Wildly acclaimed across Japan, Puyo Puyo Tsuu became the highest-grossing and most influential installment of the classic Compile era, cementing esports-style puzzle tournaments.",
+  "reception_pt": "Amplamente aclamado no Japão, Puyo Puyo Tsuu tornou-se o capítulo mais bem-sucedido e influente da era clássica da Compile, consolidando torneios competitivos de puzzle.",
+  "sources": "Libretro DB · Wikipedia (Puyo Puyo 2)",
+  "story_en": "Released by Compile in 1994 and ported to the Mega Drive with Sega's backing, Puyo Puyo Tsuu refined the original puzzle formula into a fierce back-and-forth duel. Its signature breakthrough, Sousai (offsetting), lets players cancel incoming garbage Puyos by launching their own chain before the attack lands. Paired with tower-climbing single-player stages and crisp two-player battles, Tsuu's rule set became the enduring backbone of the entire franchise.",
+  "story_pt": "Lançado pela Compile em 1994 e levado ao Mega Drive com apoio da Sega, Puyo Puyo Tsuu refinou a fórmula original em duelos acirrados de ida e volta. Sua grande inovação, o Sousai (anulação), permite neutralizar blocos de lixo inimigos ao disparar seu próprio combo antes que eles caiam. Com modo torre para um jogador e batalhas frenéticas para dois, suas regras viraram a espinha dorsal de toda a franquia.",
+  "trivia_en": "\"Tsuu\" (通) is a clever Japanese pun sounding like both the English word \"two\" and a word meaning \"expert\" or \"connoisseur.\"",
+  "trivia_pt": "\"Tsuu\" (通) é um trocadilho japonês engenhoso que soa como o inglês \"two\" (dois) e também significa \"mestre\" ou \"conhecedor\".",
+  "x_to_y": [
+    {
+      "game": "Puyo Puyo",
+      "reason_en": "The 1992 original that established the core falling-blob combat mechanics.",
+      "reason_pt": "O original de 1992 que estabeleceu as bases dos duelos de gotas coloridas.",
+      "type": "series"
+    },
+    {
+      "game": "Super Puzzle Fighter II Turbo",
+      "reason_en": "Delivers similarly explosive chain-combo counterplay in head-to-head puzzle battles.",
+      "reason_pt": "Entrega contra-ataques explosivos em cadeia igualmente intensos em duelos de puzzle.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Puyo Puyo Tsuu",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

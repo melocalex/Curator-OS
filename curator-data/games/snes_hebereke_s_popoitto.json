@@ -1,0 +1,43 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Puzzle",
+  "hook_en": "Match quirky Sunsoft mascots instead of plain blocks in this colorful falling-piece puzzler built for chaotic head-to-head battles.",
+  "hook_pt": "Combine mascotes excêntricos da Sunsoft em vez de blocos comuns neste quebra-cabeça colorido feito para duelos frenéticos.",
+  "id": "snes_hebereke_s_popoitto",
+  "player_en": "Puzzle enthusiasts love its adorable character sprites, catchy upbeat tunes, and competitive versus mode reminiscent of Puyo Puyo and Dr. Mario.",
+  "player_pt": "Entusiastas de puzzle adoram os sprites carismáticos, a trilha animada e o modo competitivo que lembra Puyo Puyo e Dr. Mario.",
+  "pub": "Sunsoft",
+  "reception_en": "Released only in Japan and Europe, Hebereke's Popoitto earned generally positive marks from import and PAL reviewers for its charming presentation and addictive two-player battles.",
+  "reception_pt": "Lançado apenas no Japão e na Europa, Hebereke's Popoitto recebeu boas notas por lá graças ao visual simpático e às partidas viciantes para dois jogadores.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Hebereke's Popoitto)",
+  "story_en": "Developed and published by Sunsoft across arcades and 16-bit/32-bit consoles between 1994 and 1996, Hebereke's Popoitto brings back the eccentric cast of the Hebereke universe for a falling-character puzzle spin-off. Players drop pairs of colorful characters into a well, aligning matching colors and special Poitto blocks to trigger chain reactions against opponents. Skipping North America entirely, the SNES edition became a quirky cult treat for Japanese and European puzzle fans.",
+  "story_pt": "Desenvolvido e publicado pela Sunsoft para fliperamas e consoles entre 1994 e 1996, Hebereke's Popoitto reúne o elenco maluco do universo Hebereke em um jogo de peças cadentes. Os jogadores empilham duplas de personagens coloridos para formar combinações com blocos Poitto e disparar reações em cadeia contra o rival. Sem lançamento norte-americano, a versão de SNES virou uma joia cult no Japão e na Europa.",
+  "trivia_en": "The series star, Hebe (a penguin-like creature), first debuted in Sunsoft's 1991 NES platformer Ufouria: The Saga.",
+  "trivia_pt": "O protagonista Hebe, uma criatura parecida com um pinguim, estreou originalmente no clássico Ufouria: The Saga, de Nintendinho, em 1991.",
+  "x_to_y": [
+    {
+      "game": "Hebereke's Popoon",
+      "reason_en": "The earlier SNES puzzle entry starring the same zany Sunsoft cast.",
+      "reason_pt": "O jogo de puzzle anterior do SNES estrelado pelo mesmo elenco maluco da Sunsoft.",
+      "type": "series"
+    },
+    {
+      "game": "Super Puyo Puyo",
+      "reason_en": "Shares the fast, chain-reaction versus puzzle formula that makes two-player matches shine.",
+      "reason_pt": "Compartilha a fórmula veloz de combos em cadeia que brilha nas disputas para dois jogadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris & Dr. Mario",
+      "reason_en": "Blends color-matching capsule clearing with classic Nintendo 16-bit puzzle polish.",
+      "reason_pt": "Mistura combinação de cores com o polimento clássico dos puzzles da Nintendo no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Hebereke's Popoitto",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

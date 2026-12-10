@@ -1,0 +1,36 @@
+{
+  "dev": "Team17",
+  "genre": "Strategy",
+  "hook_en": "Arm squadrons of wisecracking invertebrates with bazookas and sheep in Team17's explosive turn-based classic.",
+  "hook_pt": "Equipe esquadrões de minhocas bem-humoradas com bazucas e ovelhas neste clássico explosivo por turnos.",
+  "id": "snes_worms",
+  "player_en": "Multiplayer fans adore its chaotic couch-versus banter, destructible maps, and absurd arsenal, even if SNES CPU turns take a moment to compute.",
+  "player_pt": "Fãs de multiplayer adoram as brigas hilárias no sofá, os mapas destrutíveis e o arsenal absurdo, mesmo que os turnos da CPU no SNES demorem um pouco.",
+  "pub": "Ocean Software",
+  "reception_en": "Praised in European reviews for preserving the hilarious strategy and destructible terrain of the Amiga hit, becoming an instant couch-party favorite.",
+  "reception_pt": "Elogiado na Europa por preservar a estratégia hilária e os cenários destrutíveis do sucesso de Amiga, virando favorito instantâneo em grupo.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Created by Andy Davidson and Team17 on the Amiga in 1995, Worms became a worldwide phenomenon by blending turn-based artillery tactics with slapstick comedy. Ocean Software published the Super Nintendo port across Europe in 1996, bringing random terrain generation, wind physics, and weapons from Ninja Ropes to Banana Bombs. Up to four players trade shots across destructible landscapes until only one squad of tiny pink worms remains standing.",
+  "story_pt": "Criado por Andy Davidson e pela Team17 no Amiga em 1995, Worms virou fenômeno ao misturar artilharia por turnos com humor pastelão. A Ocean Software publicou o port de Super Nintendo na Europa em 1996, mantendo mapas gerados aleatoriamente, física de vento e armas icônicas como a Corda Ninja e a Banana Bomba. Até quatro jogadores trocam disparos em terrenos destrutíveis até restar apenas um time de minhocas de pé.",
+  "trivia_en": "Worms originated as a Blitz BASIC entry by Andy Davidson for an Amiga Format programming competition under the title \"Total Wormage.\"",
+  "trivia_pt": "Worms nasceu como um projeto em Blitz BASIC inscrito por Andy Davidson em um concurso de programação com o nome \"Total Wormage\".",
+  "x_to_y": [
+    {
+      "game": "Metal Marines",
+      "reason_en": "Offers strategic turn-based bombardment and base destruction on SNES.",
+      "reason_pt": "Oferece bombardeios táticos por turnos e destruição de bases no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rampart",
+      "reason_en": "Combines frantic artillery fire with territorial survival in multiplayer.",
+      "reason_pt": "Combina disparos de artilharia e disputa de território em partidas locais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Worms",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

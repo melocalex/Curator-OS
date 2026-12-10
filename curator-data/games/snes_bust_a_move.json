@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Puzzle",
+  "hook_en": "Aim, bounce, and pop chains of colored bubbles with Bub and Bob in Taito's irresistibly cute arcade puzzle classic.",
+  "hook_pt": "Mire, faça tabelas na parede e estoure fileiras de bolhas coloridas com Bub e Bob neste clássico irresistível da Taito.",
+  "id": "snes_bust_a_move",
+  "player_en": "Retro puzzle devotees still call it one of the finest two-player couch games on the SNES, praising its razor-sharp aiming and endless \"one more round\" appeal.",
+  "player_pt": "Apaixonados por quebra-cabeças ainda o elegem um dos melhores jogos competitivos de sofá do SNES, elogiando a mira precisa e o vício imediato.",
+  "pub": "Taito",
+  "reception_en": "Critics showered the port with acclaim for its charming Bubble Bobble characters, catchy music, and fiercely competitive two-player battle mode.",
+  "reception_pt": "A crítica celebrou o port pelos carismáticos personagens de Bubble Bobble, música cativante e modo competitivo feroz para dois jogadores.",
+  "sources": "Libretro DB · Wikipedia (Puzzle Bobble)",
+  "story_en": "Born in Japanese arcades in 1994 as Puzzle Bobble, Taito's bubble-shooting spin-off of Bubble Bobble leaped onto the SNES in 1995 as Bust-A-Move. Guiding twin dragons Bub and Bob at the base of a shrinking ceiling, players bank colored bubbles off walls to clear clusters of three or more—or dump extra garbage bubbles onto a rival in versus mode.",
+  "story_pt": "Nascido nos fliperamas japoneses em 1994 como Puzzle Bobble, este derivado de Bubble Bobble chegou ao SNES em 1995 como Bust-A-Move. No comando dos dragõezinhos Bub e Bob abaixo de um teto que desce sem parar, você rebate bolhas nas paredes para formar trios e jogar peças extras na tela do oponente.",
+  "trivia_en": "Taito originally built Puzzle Bobble on a relatively modest arcade board, never expecting the Bubble Bobble spin-off to ignite a worldwide puzzle franchise lasting decades.",
+  "trivia_pt": "A Taito criou Puzzle Bobble sem grande alarde nos arcades, sem imaginar que o derivado de Bubble Bobble daria origem a uma franquia mundial duradoura por décadas.",
+  "x_to_y": [
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "The 1986 arcade platformer starring Bub and Bob that inspired Bust-A-Move's universe.",
+      "reason_pt": "O clássico de arcade de 1986 com Bub e Bob que originou todo o universo de Bust-A-Move.",
+      "type": "series"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Another legendary 1990s SNES puzzle powerhouse built for intense head-to-head rivalries.",
+      "reason_pt": "Outro gigante dos quebra-cabeças no SNES nos anos 90 feito para duelos intensos a dois.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Bust-A-Move",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

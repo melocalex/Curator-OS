@@ -1,0 +1,43 @@
+{
+  "dev": "Data East",
+  "genre": "Platform",
+  "hook_en": "Experience the European-numbered sequel where Joe and Mac trade simple arcade runs for village upgrades, secret routes, and co-op chaos!",
+  "hook_pt": "Explore a sequência europeia em que Joe e Mac trocam a corrida simples do arcade por melhorias na vila, rotas secretas e caos cooperativo!",
+  "id": "snes_joe_mac_3_lost_in_the_tropics",
+  "player_en": "European collectors prize its playful tone, two-player synergy, and oddball marriage-and-house-decorating side mechanics.",
+  "player_pt": "Colecionadores europeus valorizam o tom bem-humorado, a sinergia para dois jogadores e as curiosas mecânicas de casamento e decoração da caverna.",
+  "pub": "Elite Systems",
+  "reception_en": "Released in PAL regions by Elite Systems in 1995 as Joe & Mac 3, the game earned positive notices for blending classic 16-bit platforming with light adventure elements.",
+  "reception_pt": "Lançado em regiões PAL pela Elite Systems em 1995 como Joe & Mac 3, o jogo recebeu boas avaliações por unir plataforma 16 bits clássica a elementos leves de aventura.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Joe & Mac 2: Lost in the Tropics)",
+  "story_en": "Joe & Mac 3: Lost in the Tropics is the PAL localization of Joe & Mac 2: Lost in the Tropics, developed by Data East and distributed in Europe in 1995 by Elite Systems. Players fight through prehistoric jungles, deserts, and icy peaks while using collected stone wheels to shop in their home village and unlock multiple endings.",
+  "story_pt": "Joe & Mac 3: Lost in the Tropics é a edição PAL de Joe & Mac 2: Lost in the Tropics, desenvolvida pela Data East e distribuída na Europa em 1995 pela Elite Systems. Os jogadores atravessam selvas, desertos e picos gelados usando rodas de pedra para comprar itens na vila e desbloquear finais diferentes.",
+  "trivia_en": "The \"3\" in the European title implicitly counts Data East's 1992 SNES platformer Congo's Caper (known in Japan as Tatakae Genshijin 2) as the second entry.",
+  "trivia_pt": "O número \"3\" no título europeu considera Congo's Caper (chamado no Japão de Tatakae Genshijin 2) como o segundo capítulo da série.",
+  "x_to_y": [
+    {
+      "game": "Joe & Mac - Caveman Ninja",
+      "reason_en": "The PAL version of the original prehistoric co-op platformer.",
+      "reason_pt": "A versão PAL do jogo original de plataforma cooperativa pré-histórica.",
+      "type": "series"
+    },
+    {
+      "game": "Joe & Mac 2 - Lost in the Tropics",
+      "reason_en": "The North American release of this exact Data East SNES sequel.",
+      "reason_pt": "O lançamento norte-americano desta mesma sequência da Data East para SNES.",
+      "type": "series"
+    },
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Another humorous SNES title built around teamwork and quirky prehistoric-to-fantasy stages.",
+      "reason_pt": "Outro título bem-humorado do SNES focado em cooperação e fases criativas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Joe & Mac 3 - Lost in the Tropics",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "Draft backyard legends and kid-sized MLB icons for breezy arcade innings in Atari's 2005 GBA edition.",
+  "hook_pt": "Monte seu time com lendas do bairro e estrelas mirins da MLB para partidas arcade leves na edição de 2005 do GBA pela Atari.",
+  "id": "gba_backyard_baseball_2006",
+  "player_en": "Longtime series fans appreciate the updated mid-2000s roster mix and fast handheld innings, though many still consider the original 2002 GBA port slightly punchier.",
+  "player_pt": "Fãs de longa data curtem o elenco atualizado de meados dos anos 2000 e as partidas rápidas, embora muitos ainda prefiram o ritmo do primeiro título de 2002 no GBA.",
+  "pub": "Atari",
+  "reception_en": "Critical reception was modest, noting that while the approachable arcade baseball remained fun for younger players, the formula changed little between annual installments.",
+  "reception_pt": "A recepção crítica foi modesta, apontando que o beisebol arcade continuava divertido e acessível para o público jovem, mas trazia poucas novidades em relação às edições anteriores.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Atari in 2005 for the Game Boy Advance, Backyard Baseball 2006 kept the kid-friendly sandlot series swinging through the mid-2000s. Players build dream lineups mixing returning Backyard favorites like Pablo Sanchez and Stephanie Morgan with youthful versions of mid-2000s MLB stars, playing full seasons or quick exhibition matches enhanced by crazy power-ups.",
+  "story_pt": "Publicado pela Atari em 2005 para Game Boy Advance, Backyard Baseball 2006 manteve a série infantil de beisebol em atividade em meados da década. O jogador monta escalações dos sonhos misturando veteranos do bairro como Pablo Sanchez e Stephanie Morgan a versões jovens de estrelas da MLB da época, encarando temporadas ou amistosos cheios de power-ups.",
+  "trivia_en": "By 2005, publishing rights to Humongous Entertainment's Backyard Sports lineup had transitioned under Atari's banner following Infogrames' rebranding.",
+  "trivia_pt": "Em 2005, os direitos de publicação da linha Backyard Sports da Humongous Entertainment já haviam passado para a marca Atari após a reestruturação da Infogrames.",
+  "x_to_y": [
+    {
+      "game": "Backyard Baseball (GBA)",
+      "reason_en": "The 2002 handheld debut that introduced the Backyard Kids to GBA players.",
+      "reason_pt": "A estreia de 2002 que apresentou a turma do bairro aos jogadores de Game Boy Advance.",
+      "type": "series"
+    },
+    {
+      "game": "Backyard Sports: Baseball 2007 (GBA)",
+      "reason_en": "Follows up the very next year with refreshed rosters and portable sandlot play.",
+      "reason_pt": "Dá continuidade no ano seguinte com elencos renovados no portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Golf: Advance Tour (GBA)",
+      "reason_en": "Offers another approachable, personality-packed handheld arcade sports experience.",
+      "reason_pt": "Oferece outra experiência esportiva arcade cheia de personalidade e fácil de pegar no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2005",
+  "title": "Backyard Baseball 2006",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

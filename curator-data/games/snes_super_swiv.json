@@ -1,0 +1,36 @@
+{
+  "dev": "SCi Games",
+  "genre": "Shoot'em Up",
+  "hook_en": "Team up with a helicopter and an armored jeep across nonstop military terrain in this explosive top-down shooter.",
+  "hook_pt": "Una um helicóptero de ataque e um jipe blindado contra bases inimigas em ação vertical contínua neste clássico explosivo.",
+  "id": "snes_super_swiv",
+  "player_en": "Co-op fans love the asymmetric pairing—the chopper flies freely over cliffs while the jeep weaves through bridges and trenches on the ground.",
+  "player_pt": "Duplas adoram a assimetria: o helicóptero sobrevoa penhascos enquanto o jipe avança por pontes e trincheiras no chão.",
+  "pub": "Time Warner Interactive",
+  "reception_en": "Praised for smooth scrolling, crunchy explosions, and distinct asymmetric two-player cooperation, standing among the best Western-made SNES shooters.",
+  "reception_pt": "Elogiado pela rolagem fluida, explosões impactantes e cooperação assimétrica inteligente, destacando-se entre os melhores tiros ocidentais do SNES.",
+  "sources": "Libretro DB · Wikipedia (Super SWIV)",
+  "story_en": "Developed by Sales Curve Interactive (SCi) as a follow-up to the 1991 Amiga hit SWIV, Super SWIV launched on the SNES in 1992–1993 (and as Firepower 2000 in North America). Players battle an underground island syndicate either in a nimble attack helicopter or a turret-swiveling ground jeep—or both together in co-op. Continuous multi-biome scrolling carries you seamlessly from ocean battleships to volcanic bases without stage breaks.",
+  "story_pt": "Desenvolvido pela britânica SCi como sequência de SWIV (1991), Super SWIV chegou ao SNES entre 1992 e 1993 (batizado de Firepower 2000 nos EUA). É possível pilotar um helicóptero ágil ou um jipe com torre giratória — ou combinar os dois em modo cooperativo para enfrentar uma facção militar subterrânea. A rolagem contínua atravessa navios, desertos e bases vulcânicas sem pausas entre fases.",
+  "trivia_en": "SWIV stood for \"Special Weapons Interception Vehicle,\" though many fans playfully linked it to Silkworm IV as a nod to developer Sales Curve's earlier Silkworm port.",
+  "trivia_pt": "A sigla SWIV significa oficialmente \"Special Weapons Interception Vehicle\", mas muitos fãs associavam o título à linhagem do clássico Silkworm.",
+  "x_to_y": [
+    {
+      "game": "Mega SWIV",
+      "reason_en": "The Mega Drive / Genesis sibling delivering the same chopper-and-jeep co-op formula with new stages.",
+      "reason_pt": "O irmão de Mega Drive que levou a mesma dupla de helicóptero e jipe a fases inéditas.",
+      "type": "series"
+    },
+    {
+      "game": "Super Strike Gunner",
+      "reason_en": "Another brisk top-down SNES shooter where two-player synergy makes all the difference.",
+      "reason_pt": "Outro jogo de tiro vertical ágil do SNES em que a sinergia em dupla faz diferença.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super SWIV",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

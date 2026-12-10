@@ -1,0 +1,36 @@
+{
+  "dev": "Bullfrog Productions",
+  "genre": "Strategy / God Game",
+  "hook_en": "Shape mountains, summon earthquakes, and guide loyal followers to victory in the pioneering strategy classic that invented the \"god game.\"",
+  "hook_pt": "Molde montanhas, invoque terremotos e guie seus fiéis à vitória no clássico pioneiro que inventou o gênero \"god game\".",
+  "id": "sega_populous",
+  "player_en": "Strategy veterans praise its remarkably playable gamepad adaptation and timeless tug-of-war of terraforming versus divine disasters.",
+  "player_pt": "Veteranos de estratégia elogiam a surpreendente adaptação para o controle de console e a disputa atemporal entre moldar o terreno e lançar pragas divinas.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critically acclaimed worldwide upon release, Populous became one of the best-selling strategy games of its era with over four million copies sold across platforms.",
+  "reception_pt": "Aclamado mundialmente no lançamento, Populous tornou-se um dos jogos de estratégia mais vendidos de sua era, ultrapassando quatro milhões de cópias somadas entre plataformas.",
+  "sources": "Libretro DB · Wikipedia (Populous (video game)) · Wikipedia PT",
+  "story_en": "Created by Peter Molyneux and Bullfrog Productions for home computers in 1989 and brought to the Sega Genesis by Electronic Arts in 1990, Populous established the god-game genre. Acting as a deity, you flatten terrain so followers can build settlements, accumulate mana, and unleash floods, volcanoes, or Armageddon against a rival god's tribe. Its isometric perspective and tactile world-shaping made deep PC strategy work seamlessly on consoles.",
+  "story_pt": "Criado por Peter Molyneux e pela Bullfrog Productions para computadores em 1989 e levado ao Mega Drive pela Electronic Arts em 1990, Populous inaugurou o gênero dos \"god games\". No papel de uma divindade, você nivela o terreno para que seus seguidores ergam aldeias, acumula mana e conjura enchentes, vulcões ou o Armagedom contra a tribo rival. A visão isométrica e o controle direto do relevo levaram a estratégia de PC com brilho aos consoles.",
+  "trivia_en": "Populous's famous isometric engine grew out of an experimental prototype Peter Molyneux built using Lego-like height grids to test terrain deformation.",
+  "trivia_pt": "O famoso sistema isométrico de Populous nasceu de um protótipo experimental de Peter Molyneux que usava grades de altura inspiradas em blocos de montar para testar deformação de terreno.",
+  "x_to_y": [
+    {
+      "game": "Power Monger",
+      "reason_en": "Bullfrog's follow-up strategy epic bringing deeper conquest mechanics to the Mega Drive.",
+      "reason_pt": "O sucessor estratégico da Bullfrog que levou mecânicas de conquista ainda mais profundas ao Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega-Lo-Mania",
+      "reason_en": "Pairs god-like territory control with humorous historical tech progression on Genesis.",
+      "reason_pt": "Combina domínio territorial divino com evolução tecnológica bem-humorada no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Populous",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

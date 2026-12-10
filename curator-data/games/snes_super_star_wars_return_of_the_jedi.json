@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Action",
+  "hook_en": "Race speeder bikes through Endor, infiltrate Jabba's palace, and fly inside the second Death Star in the trilogy's grand finale.",
+  "hook_pt": "Acelere nas motos de Endor, invada o palácio de Jabba e voe dentro da segunda Estrela da Morte no grande desfecho da trilogia.",
+  "id": "snes_super_star_wars_return_of_the_jedi",
+  "player_en": "Fans welcome the password save system and playable Princess Leia and Wicket, making this intense finale more approachable than its predecessors.",
+  "player_pt": "Fãs comemoram o sistema de senhas e a chance de jogar com Leia e Wicket, tornando o desfecho intenso mais acessível que os anteriores.",
+  "pub": "JVC",
+  "reception_en": "Praised for wrapping up the SNES trilogy with richer character variety, punchy Mode 7 vehicle sequences, and welcome quality-of-life passwords.",
+  "reception_pt": "Elogiado por encerrar a trilogia no SNES com maior variedade de personagens, sequências vibrantes em Mode 7 e senhas bem-vindas para salvar progresso.",
+  "sources": "Libretro DB · Wikipedia (Super Star Wars: Return of the Jedi)",
+  "story_en": "Arriving in late 1994 as the third and final chapter from Sculptured Software and LucasArts, Super Star Wars: Return of the Jedi gave players five playable heroes—including Princess Leia in disguise and Wicket the Ewok. Stages swing from Jabba's sail barge and Endor speeder-bike chases to the iconic Millennium Falcon run inside the second Death Star. Adding passwords and selectable Easy mode finally eased the trilogy's notorious endurance test.",
+  "story_pt": "Lançado no fim de 1994 para fechar a trilogia da Sculptured Software e LucasArts, Super Star Wars: Return of the Jedi trouxe cinco heróis jogáveis, incluindo a Princesa Leia e o Ewok Wicket. As fases vão da barcaça de Jabba e corridas de moto em Endor ao voo final da Millennium Falcon dentro da segunda Estrela da Morte. A inclusão de senhas e modo fácil amenizou o famoso rigor da série.",
+  "trivia_en": "Princess Leia appears in three distinct outfits across the campaign, switching weapons from a thermal-detonator staff to blasters.",
+  "trivia_pt": "A Princesa Leia surge com três trajes diferentes ao longo da campanha, alternando entre lança, detonadores térmicos e blasters.",
+  "x_to_y": [
+    {
+      "game": "Super Star Wars - The Empire Strikes Back",
+      "reason_en": "The middle chapter that introduced Force powers and password saves to the SNES trilogy.",
+      "reason_pt": "O capítulo intermediário que introduziu poderes da Força e senhas na trilogia do SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Indiana Jones' Greatest Adventures",
+      "reason_en": "Built by Factor 5 and LucasArts on a similar action-platformer engine adapting an iconic film trilogy.",
+      "reason_pt": "Criado pela Factor 5 e LucasArts em estilo semelhante de ação e plataforma adaptando outra trilogia famosa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Star Wars - Return of the Jedi",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

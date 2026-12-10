@@ -1,0 +1,36 @@
+{
+  "dev": "Tecmo",
+  "genre": "Sports",
+  "hook_en": "Call classic four-play formations and break tackles on the go in Tecmo's beloved football smash.",
+  "hook_pt": "Escolha jogadas clássicas e quebre bloqueios onde estiver neste ícone portátil do futebol americano.",
+  "id": "gb_tecmo_bowl",
+  "player_en": "Retro football fans appreciate the crisp play-calling loop and faithful NES feel, even on a cramped monochrome screen.",
+  "player_pt": "Fãs de futebol americano retrô apreciam o ciclo direto de escolha de jogadas e a essência do NES, mesmo na tela menor.",
+  "pub": "Tecmo",
+  "reception_en": "Praised as a faithful portable translation of Tecmo's landmark 1987 arcade and 1989 NES football hit, retaining its addictive pick-up-and-play speed.",
+  "reception_pt": "Elogiado como uma conversão portátil fiel do clássico de 1987 dos fliperamas e de 1989 do NES, mantendo a velocidade viciante e acessível.",
+  "sources": "Libretro DB · Wikipedia (Tecmo Bowl)",
+  "story_en": "Following Tecmo Bowl's 1987 arcade debut and its historic 1989 NES port—the first console game featuring real NFL players via the NFLPA—Tecmo brought the gridiron smash to Game Boy in 1991. Players choose from four offensive or defensive plays per down, sprinting, passing, and stiff-arming downfield in brisk handheld quarters.",
+  "story_pt": "Após a estreia nos fliperamas em 1987 e o marco de 1989 no NES — o primeiro jogo de console com jogadores reais da NFL via NFLPA —, Tecmo Bowl chegou ao Game Boy em 1991. O jogador escolhe entre quatro formações de ataque ou defesa por descida em partidas rápidas no portátil.",
+  "trivia_en": "The NES version's famously unstoppable Oakland Raiders running back Bo Jackson remains one of the most notorious overpowered athletes in video game history.",
+  "trivia_pt": "Na versão de NES, o running back Bo Jackson tornou-se uma lenda dos videogames por ser praticamente imparável em campo.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl (NES)",
+      "reason_en": "The expanded 16-bit-feel NES classic with full rosters and season play.",
+      "reason_pt": "O clássico expandido do NES com elencos completos e modo temporada.",
+      "type": "series"
+    },
+    {
+      "game": "NFL Football (Game Boy)",
+      "reason_en": "Konami's handheld rival offering a different perspective on 8-bit football.",
+      "reason_pt": "Rival portátil da Konami com outra abordagem para o futebol americano em 8 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Tecmo Bowl",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

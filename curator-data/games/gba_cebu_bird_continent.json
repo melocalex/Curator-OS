@@ -1,0 +1,36 @@
+{
+  "dev": "Square",
+  "genre": "Board / Strategy",
+  "hook_en": "Roll dice, capture crystal tiles, and outsmart rival Chocobos in this Chinese-titled GBA board game!",
+  "hook_pt": "Role os dados, domine casas de cristal e supere Chocobos rivais neste jogo de tabuleiro em chinês do GBA!",
+  "id": "gba_cebu_bird_continent",
+  "player_en": "Final Fantasy fans adore its cute Chocobo cast and surprisingly cutthroat Fortune Street-style territory duels.",
+  "player_pt": "Fãs de Final Fantasy adoram o elenco fofo de Chocobos e as disputas de território surpreendentemente acirradas estilo Fortune Street.",
+  "pub": "Square",
+  "reception_en": "A charming Japan-only GBA board game well liked by import players for bringing Final Fantasy monsters into brisk tabletop duels.",
+  "reception_pt": "Um charmoso jogo de tabuleiro japonês no GBA, querido por jogadores de importação por levar monstros de Final Fantasy para duelos rápidos.",
+  "sources": "Retro ROM Catalog · Chocobo Land: A Game of Dice",
+  "story_en": "\"Cebu Bird Continent\" is a garbled Chinese-to-English ROM translation of Chocobo Land: A Game of Dice (2002), Square's Japan-only GBA board game expanding on Final Fantasy's Dice de Chocobo minigame. Players roll dice across themed boards, claim elemental spaces, level up territories, and summon classic monsters to bankrupt rivals.",
+  "story_pt": "\"Cebu Bird Continent\" é uma tradução distorcida do catálogo chinês para Chocobo Land: A Game of Dice (2002), jogo de tabuleiro japonês da Square no GBA derivado do minigame Dice de Chocobo. Os jogadores rolam dados, conquistam casas elementais, fortalecem territórios e invocam monstros para falir os adversários.",
+  "trivia_en": "Chocobo Land turns the optional Dice de Chocobo board minigame from Chocobo's Dungeon 2 on PlayStation into a full handheld release.",
+  "trivia_pt": "Chocobo Land transforma o minigame opcional Dice de Chocobo, de Chocobo's Dungeon 2 do PlayStation, em um lançamento portátil completo.",
+  "x_to_y": [
+    {
+      "game": "Final Fantasy Tactics Advance",
+      "reason_en": "Square's flagship tactical tile-based Final Fantasy experience on GBA.",
+      "reason_pt": "A grande experiência tática em tabuleiros da Square no GBA com a marca Final Fantasy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Itadaki Street / Fortune Street",
+      "reason_en": "Shares the same addictive territory-leveling and toll-collecting board strategy spirit.",
+      "reason_pt": "Compartilha o mesmo espírito viciante de compra, evolução de espaços e cobrança de pedágio em tabuleiro.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Cebu bird continent",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

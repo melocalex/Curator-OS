@@ -1,0 +1,36 @@
+{
+  "dev": "Game Studio",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Delve into three foundational dungeon crawlers rebuilt in one handsome Japanese Super Famicom collection.",
+  "hook_pt": "Explore três clássicos fundadores de masmorras em primeira pessoa reunidos nesta caprichada coleção japonesa.",
+  "id": "snes_wizardry_i_ii_iii_story_of_llylgamyn",
+  "player_en": "Dungeon-crawler purists prize this late Super Famicom release for its modernized automap, crisp pixel art, and option to transfer parties between titles.",
+  "player_pt": "Puristas de dungeon crawlers valorizam este lançamento tardio do Super Famicom pelo mapa automático moderno, pixel art refinada e transferência de grupos entre os jogos.",
+  "pub": "Media Factory",
+  "reception_en": "Celebrated by Japanese RPG enthusiasts as one of the finest console compilations of Sir-Tech's classic trilogy, arriving late in the Super Famicom's lifespan.",
+  "reception_pt": "Celebrado por entusiastas japoneses de RPG como uma das melhores compilações de console da trilogia clássica da Sir-Tech, já na reta final do Super Famicom.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Released exclusively in Japan in 1999 through Nintendo Power flash-cartridge kiosks and retail by Media Factory, Wizardry I-II-III: Story of Llylgamyn bundles Sir-Tech's first three landmark RPGs. Built on a unified Super Famicom engine, it features redesigned monster artwork, remastered music, and quality-of-life toggles while keeping the brutal turn-based wire-frame/tile dungeon crawling intact. Players can carry veteran adventurers from Proving Grounds of the Mad Overlord straight through Knight of Diamonds and Legacy of Llylgamyn.",
+  "story_pt": "Lançado apenas no Japão em 1999 pela Media Factory, inicialmente via quiosques Nintendo Power e depois em varejo, Wizardry I-II-III: Story of Llylgamyn reúne os três primeiros RPGs históricos da Sir-Tech. Feito em uma engine unificada para Super Famicom, traz arte de monstros refeita, trilha remasterizada e opções de acessibilidade sem suavizar a letalidade tática das masmorras. Os jogadores podem transferir seus aventureiros veteranos do primeiro título diretamente para as duas sequências.",
+  "trivia_en": "Originally distributed via Nintendo Power rewritable SF Memory cassettes in Japan, this compilation launched in 1999—well into the Nintendo 64 era.",
+  "trivia_pt": "Lançada originalmente nos cartuchos regraváveis Nintendo Power no Japão, a coletânea saiu em 1999, quando o Nintendo 64 já estava no mercado.",
+  "x_to_y": [
+    {
+      "game": "Wizardry V - Heart of the Maelstrom",
+      "reason_en": "Brings Sir-Tech's brutal first-person dungeon crawling officially to Western SNES players.",
+      "reason_pt": "Traz a exploração impiedosa de masmorras da série oficialmente ao SNES ocidental.",
+      "type": "series"
+    },
+    {
+      "game": "Shin Megami Tensei",
+      "reason_en": "First-person grid-based RPG heavily inspired by Wizardry's classic Japanese popularity.",
+      "reason_pt": "RPG em primeira pessoa por grade fortemente influenciado pela tradição de Wizardry no Japão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1999",
+  "title": "Wizardry I-II-III - Story of Llylgamyn",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

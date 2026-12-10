@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure Game Boy Advance catalog entry bearing a mysterious, little-documented English translation title.",
+  "hook_pt": "Um título obscuro de Game Boy Advance catalogado com uma tradução enigmática e pouquíssima documentação histórica.",
+  "id": "gba_code_tiger_tiger",
+  "player_en": "Preservationists and ROM catalogers occasionally investigate entries like this to trace their original regional cartridges or compilation sources.",
+  "player_pt": "Preservacionistas e catalogadores de ROMs investigam registros como este para rastrear o cartucho regional ou a coletânea de origem.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary Western press reviews or verified commercial reception records exist for this obscure catalog listing.",
+  "reception_pt": "Não há análises da imprensa especializada ou registros comerciais verificados para este lançamento obscuro de catálogo.",
+  "sources": "GBA Retro Catalog (unverified regional listing)",
+  "story_en": "Listed in multilingual Game Boy Advance ROM indexes as \"Code - tiger tiger,\" this title lacks verified developer, publisher, and release-date documentation in standard Western databases. Names like this typically originate from literal translations of Asian regional releases, licensed tie-ins, or unofficial cartridge compilations.",
+  "story_pt": "Listado em índices multilíngues de Game Boy Advance como \"Code - tiger tiger\", este título não possui registros confirmados de estúdio, publicadora ou data de lançamento nas bases ocidentais. Nomes desse tipo costumam surgir de traduções literais de lançamentos asiáticos ou coletâneas regionais.",
+  "trivia_en": "Literal English renderings of Chinese or Japanese ROM lists often produce cryptic titles that hide recognizable GBA releases or obscure homebrew carts.",
+  "trivia_pt": "Traduções literais de listas chinesas ou japonesas de ROMs frequentemente geram títulos enigmáticos que escondem jogos conhecidos ou cartuchos raros de GBA.",
+  "x_to_y": [
+    {
+      "game": "CT Special Forces",
+      "reason_en": "If you enjoy tactical handheld action with military codenames and crisp 2D sprites.",
+      "reason_pt": "Para quem curte ação tática portátil com codinomes militares e ótimos sprites 2D.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Metal Slug Advance",
+      "reason_en": "Delivers arcade-style military run-and-gun energy tailored for the Game Boy Advance.",
+      "reason_pt": "Entrega ação arcade frenética de tiro e corrida feita sob medida para o Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Code - tiger tiger",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

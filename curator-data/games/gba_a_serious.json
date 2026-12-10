@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "An ultra-cryptic fragment of a machine-translated GBA ROM title preserved in retro catalog archives.",
+  "hook_pt": "Um fragmento enigmático de título traduzido por máquina no catálogo do GBA, preservado nos arquivos retrô.",
+  "id": "gba_a_serious",
+  "player_en": "Known solely to ROM preservationists auditing malformed filenames rather than as a played or discussed game title.",
+  "player_pt": "Conhecido apenas por preservacionistas que auditam nomes truncados de arquivos, sem histórico ativo entre jogadores.",
+  "pub": "Unknown",
+  "reception_en": "No critical reception applies to this incomplete, unverified catalog string.",
+  "reception_pt": "Não há recepção crítica aplicável a esta linha incompleta e sem verificação de catálogo.",
+  "sources": "Catalog Metadata",
+  "story_en": "\"a serious\" is a truncated, machine-translated placeholder found in raw Game Boy Advance ROM databases where an Asian title lost its nouns or subtitle during automated processing. Lacking developer, publisher, and year data, it remains an unattributed archival curiosity awaiting manual ROM-hash identification.",
+  "story_pt": "\"a serious\" é um registro truncado e traduzido automaticamente encontrado em bancos brutos de ROMs do Game Boy Advance, onde o título original perdeu parte do sentido na conversão. Sem dados de estúdio, publicadora ou ano, segue como uma curiosidade arquivística sem identificação confirmada.",
+  "trivia_en": "Broken English fragments like \"a serious\" commonly resulted from early 2000s batch-translation scripts truncating strings at punctuation marks or character limits.",
+  "trivia_pt": "Fragmentos incompletos como \"a serious\" surgiam com frequência em scripts antigos dos anos 2000 que cortavam textos em sinais de pontuação ou limites de caracteres.",
+  "x_to_y": [
+    {
+      "game": "Advance Wars 2: Black Hole Rising",
+      "reason_en": "A verified, serious-yet-charming tactical classic every GBA library starts with.",
+      "reason_pt": "Um clássico tático verificado indispensável em qualquer coleção de GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Golden Sun",
+      "reason_en": "Delivers a rich, earnest fantasy RPG epic built natively for the Game Boy Advance.",
+      "reason_pt": "Entrega um épico de RPG de fantasia profundo criado nativamente para o Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "a serious",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

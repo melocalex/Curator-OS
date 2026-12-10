@@ -1,0 +1,36 @@
+{
+  "dev": "Advance Communication Company",
+  "genre": "Strategy / Action",
+  "hook_en": "Stomp across tactical grid maps and charge up for giant turn-based kaiju brawls against King Ghidorah and Mechagodzilla.",
+  "hook_pt": "Marche por mapas táticos e carregue energia para travar duelos gigantescos por turnos contra King Ghidorah e Mechagodzilla.",
+  "id": "snes_super_godzilla",
+  "player_en": "Kaiju devotees adore the authentic Toho monster sprites, orchestral screams, and nostalgic novelty of turning Godzilla into a turn-based board crawler.",
+  "player_pt": "Fãs de kaiju adoram os sprites fiéis dos monstros da Toho, os rugidos icônicos e a proposta inusitada de misturar tabuleiro estratégico com combate cinematográfico.",
+  "pub": "Toho Company",
+  "reception_en": "Critics praised its faithful Godzilla presentation and soundtrack, while noting that slow board-crawling pacing and quirky timing-meter combat divided players.",
+  "reception_pt": "A crítica elogiou a fidelidade visual e sonora ao universo Godzilla, embora o ritmo lento nos mapas e o combate por barras de tempo tenham dividido opiniões.",
+  "sources": "Libretro DB · Wikipedia (Super Godzilla)",
+  "story_en": "Developed by Advance Communication Company and published by Toho in Japan (1993) and North America (1994), Super Godzilla reimagines monster movie mayhem as a strategic board-and-battle hybrid. Players guide the King of the Monsters around destructible city grids to power up, then clash with iconic foes like Biollante and Bagan in dramatic close-up fighting sequences.",
+  "story_pt": "Desenvolvido pela Advance Communication Company e publicado pela Toho no Japão (1993) e na América do Norte (1994), Super Godzilla transforma batalhas de monstros em um híbrido de estratégia em grade e luta. O jogador conduz o Rei dos Monstros por cidades destrutíveis para acumular energia e enfrentar rivais clássicos como Biollante e Bagan em confrontos cinematográficos.",
+  "trivia_en": "The game's final boss, Bagan, is a fearsome original kaiju salvaged from unproduced Toho Godzilla film concepts—making Super Godzilla his most famous appearance.",
+  "trivia_pt": "O chefe final Bagan é um kaiju poderoso resgatado de roteiros nunca filmados da Toho, fazendo de Super Godzilla sua aparição mais famosa.",
+  "x_to_y": [
+    {
+      "game": "Godzilla: Monster of Monsters!",
+      "reason_en": "The cult 8-bit NES predecessor also blending board-map strategy with giant monster brawling.",
+      "reason_pt": "O cultuado antecessor de 8 bits no NES que também mistura mapa estratégico com pancadaria entre monstros.",
+      "type": "series"
+    },
+    {
+      "game": "King of the Monsters",
+      "reason_en": "Delivers pure, immediate arcade kaiju wrestling on SNES without strategic board pauses.",
+      "reason_pt": "Entrega luta livre imediata entre monstros gigantes no SNES, sem pausas estratégicas no tabuleiro.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Godzilla",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

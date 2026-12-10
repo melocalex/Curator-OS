@@ -1,0 +1,36 @@
+{
+  "dev": "Imagitec Design",
+  "genre": "Fighting",
+  "hook_en": "Master martial-arts moves as Kung Fu Bunny and a wild cast of animal brawlers via password progression.",
+  "hook_pt": "Domine golpes de artes marciais com Kung Fu Bunny e animais lutadores com evolução salva por senha.",
+  "id": "sega_brutal_paws_of_fury",
+  "player_en": "90s fighting fans fondly remember its Saturday-morning cartoon humor and move-learning system, while noting its choppy animation and stiff hitboxes.",
+  "player_pt": "Fãs dos anos 90 lembram com simpatia do humor cartunesco e do sistema de aprender golpes novos, embora notem animação truncada e colisões rígidas.",
+  "pub": "GameTek",
+  "reception_en": "Praised in 1994 for charming anthropomorphic characters and an inventive skill-unlock hook, though critics felt its combat lacked the fluidity of Street Fighter II.",
+  "reception_pt": "Elogiado em 1994 pelos personagens carismáticos e pela ideia original de destravar golpes, mas criticado por não alcançar a fluidez de combate de Street Fighter II.",
+  "sources": "Libretro DB · Wikipedia (Brutal: Paws of Fury)",
+  "story_en": "Developed by Imagitec Design and published by GameTek in 1994, Brutal: Paws of Fury first debuted on the Sega CD before leaping to the Genesis, Super NES, Amiga, and DOS. Players pick among anthropomorphic martial artists—from Kung Fu Bunny to Dali Llama and Karate Croc—each seeking the coveted Belt of Heaven. Unlike standard arcade fighters, characters start with basic moves and unlock signature special attacks as they climb the tournament and save progress via passwords.",
+  "story_pt": "Desenvolvido pela Imagitec Design e publicado pela GameTek em 1994, Brutal: Paws of Fury estreou no Sega CD antes de chegar ao Mega Drive, Super NES, Amiga e DOS. O jogador escolhe animais lutadores como Kung Fu Bunny, Dali Llama e Karate Croc em busca do cobiçado Belt of Heaven. Como diferencial, cada personagem começa com poucos golpes e aprende técnicas especiais ao vencer lutas, salvando a evolução por senhas.",
+  "trivia_en": "A revised edition called Brutal: Above the Claw later launched exclusively for the Sega 32X, adding extra playable bosses and smoother visuals.",
+  "trivia_pt": "Uma edição expandida chamada Brutal: Above the Claw saiu depois exclusivamente para o Sega 32X, trazendo chefes jogáveis e visual melhorado.",
+  "x_to_y": [
+    {
+      "game": "TMNT: Tournament Fighters",
+      "reason_en": "Delivers anthropomorphic 16-bit martial arts brawling on the Genesis with sharper arcade pacing.",
+      "reason_pt": "Entrega lutas com personagens animais em 16 bits no Mega Drive com ritmo mais afiado de fliperama.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ClayFighter",
+      "reason_en": "Matches the offbeat 1990s Street Fighter parody spirit with quirky character personalities.",
+      "reason_pt": "Combina com o mesmo espírito paródico dos jogos de luta dos anos 90 cheio de personagens excêntricos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Brutal - Paws of Fury",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Step behind the quarterback in pseudo-3D Mode 7 perspective and call official NFL plays on 16-bit turf.",
+  "hook_pt": "Entre atrás do quarterback em perspectiva pseudo-3D de Mode 7 e chame jogadas oficiais da NFL nos gramados de 16 bits.",
+  "id": "snes_nfl_football",
+  "player_en": "Curiosity-seekers note its unusual behind-the-offense camera, though most players still prefer Madden's clearer top-down passing reads.",
+  "player_pt": "Curiosos destacam sua câmera incomum atrás do ataque, embora a maioria ainda prefira a leitura mais clara de passes vista de cima em Madden.",
+  "pub": "Konami",
+  "reception_en": "Met with mixed reviews that appreciated the Mode 7 visual flair and NFL license while critiquing stiff controls and awkward depth perception.",
+  "reception_pt": "Teve análises mistas que elogiaram o visual em Mode 7 e a licença da NFL, mas criticaram os controles rígidos e a noção de profundidade imprecisa.",
+  "sources": "Libretro DB · Wikipedia (NFL Football)",
+  "story_en": "Developed by Sculptured Software and published by Konami in 1993, this SNES NFL Football brought the studio's rotating Mode 7 sports tech to pro gridiron action. Equipped with official NFL team and player licenses, the game puts the camera behind the line of scrimmage and tilts the field as the ball moves downfield. Players could call standard formations, manage substitutions, and battle through a full season or playoffs.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Konami em 1993, este NFL Football de SNES levou a tecnologia esportiva em Mode 7 do estúdio ao futebol americano profissional. Com licenças oficiais de times e atletas da NFL, a câmera fica atrás da linha de scrimmage e inclina o campo conforme a bola avança. Os jogadores podiam escolher formações clássicas, gerenciar substituições e disputar temporada completa ou playoffs.",
+  "trivia_en": "Despite sharing a generic title with Mattel's 1980 Intellivision classic, Konami's 1993 SNES cartridge is an original Sculptured Software production.",
+  "trivia_pt": "Apesar de dividir o título genérico com o clássico de Intellivision de 1980 da Mattel, o cartucho de SNES de 1993 da Konami é uma produção original da Sculptured Software.",
+  "x_to_y": [
+    {
+      "game": "NCAA Basketball",
+      "reason_en": "Shares Sculptured Software's signature Mode 7 behind-the-action camera experiment.",
+      "reason_pt": "Compartilha a câmera experimental em Mode 7 atrás da ação da Sculptured Software.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Madden NFL '94",
+      "reason_en": "Delivers tighter passing mechanics and smoother 16-bit gridiron flow.",
+      "reason_pt": "Entrega passes mais precisos e um ritmo mais fluido nos gramados de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "NFL Football",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Malibu Interactive",
+  "genre": "Simulation",
+  "hook_en": "Take off in World War I biplanes over Mode 7 French skies in Namco's combat flight sim also known as Wings 2: Aces High.",
+  "hook_pt": "Decole em biplanos da Primeira Guerra Mundial sobre céus em Mode 7 neste simulador de combate aéreo também chamado Wings 2: Aces High.",
+  "id": "snes_sky_mission",
+  "player_en": "Vintage flight-sim fans appreciate the Mode 7 sense of altitude, dogfights, and trench-strafing variety—notably switching between cockpit flying, bomber runs, and overhead strafing.",
+  "player_pt": "Fãs de simuladores antigos apreciam a noção de altitude em Mode 7, os duelos aéreos e a variedade entre pilotar do cockpit, comandar bombardeios e metralhar trincheiras.",
+  "pub": "Namco",
+  "reception_en": "Reviewers praised its atmospheric WWI presentation and three-mode mission structure as a respectable console follow-up to Cinemaware's Amiga classic Wings, though repetitive missions and choppy Mode 7 frames limited its appeal.",
+  "reception_pt": "Críticos elogiaram o clima autêntico da Primeira Guerra e a estrutura com três estilos de missão como uma boa sequência de console para Wings do Amiga, embora a repetição e a taxa de quadros modesta em Mode 7 tenham limitado seu alcance.",
+  "release_date": "1992-09-18",
+  "sources": "Libretro DB · Wikipedia (Sky Mission)",
+  "story_en": "Developed by Malibu Interactive—successor to Amiga pioneer Cinemaware—and published by Namco for Japan in 1992, Sky Mission reached North America as Wings 2: Aces High and Europe as Blazing Skies. Set during World War I, the campaign puts young Allied aviators in the cockpit of fragile biplanes for three distinct mission types: behind-the-plane Mode 7 dogfights, side-scrolling bombing runs, and overhead trench strafing. Between sorties, journal entries chronicle the war's toll as you climb the squadron ranks.",
+  "story_pt": "Desenvolvido pela Malibu Interactive — sucessora da pioneira Cinemaware do Amiga — e publicado pela Namco no Japão em 1992, Sky Mission chegou à América do Norte como Wings 2: Aces High e à Europa como Blazing Skies. Ambientada na Primeira Guerra Mundial, a campanha coloca jovens aviadores aliados no comando de biplanos em três tipos de missão: combates aéreos em Mode 7, bombardeios laterais e ataques rasantes a trincheiras vistos de cima. Entre os voos, diários de guerra acompanham a evolução do esquadrão.",
+  "trivia_en": "The game carries three completely different regional titles: Sky Mission in Japan, Wings 2: Aces High in North America, and Blazing Skies in Europe.",
+  "trivia_pt": "O mesmo cartucho recebeu três nomes totalmente diferentes por região: Sky Mission no Japão, Wings 2: Aces High na América do Norte e Blazing Skies na Europa.",
+  "x_to_y": [
+    {
+      "game": "Wings",
+      "reason_en": "Cinemaware's acclaimed 1990 Amiga WWI flight epic that directly spawned this SNES sequel.",
+      "reason_pt": "O aclamado épico aéreo da Primeira Guerra lançado pela Cinemaware no Amiga em 1990 que originou esta sequência.",
+      "type": "series"
+    },
+    {
+      "game": "Pilotwings",
+      "reason_en": "Nintendo's iconic Mode 7 SNES flight showcase blending precision landings and aerial challenges.",
+      "reason_pt": "O icônico cartão de visitas do Mode 7 da Nintendo no SNES focado em manobras e pousos precisos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lock On (Super Air Diver)",
+      "reason_en": "16-bit Mode 7 aerial dogfighting bringing arcade cockpit combat to the SNES.",
+      "reason_pt": "Combate aéreo em Mode 7 nos 16 bits levando duelos de caças para o SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Sky Mission",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

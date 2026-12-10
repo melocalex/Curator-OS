@@ -1,0 +1,36 @@
+{
+  "dev": "Sensible Software",
+  "genre": "Sports",
+  "hook_en": "Bend curling shots with aftertouch and lead tiny pixel squads to glory in Sensible Soccer's beloved SNES edition.",
+  "hook_pt": "Dê curva aos chutes no último segundo e leve times de bonequinhos icônicos à taça nesta edição de Sensible Soccer para SNES.",
+  "id": "snes_championship_soccer_94",
+  "player_en": "Fans of British 16-bit football adore its lightning pace, intuitive one-button passing and shooting, and addictive aftertouch ball-curving mechanic.",
+  "player_pt": "Fãs do futebol britânico dos 16-bit adoram o ritmo relâmpago, os comandos simples de um botão e o viciante efeito de curvar a bola após o chute.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Acclaimed as an authentic SNES port of Europe's computer smash Sensible Soccer, winning praise for fast arcade playability despite tiny sprites.",
+  "reception_pt": "Aclamado como uma conversão fiel do fenômeno europeu Sensible Soccer para o SNES, conquistando elogios pela jogabilidade elétrica apesar dos sprites minúsculos.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Sensible Software and released on SNES in 1994—published by Sony Imagesoft in North America as Championship Soccer '94 and Renegade in Europe as Sensible Soccer—this top-down phenomenon proved gameplay outshines giant sprites. Players guide lightning-quick squads across zoomed-out pitches, bending passes and shots mid-flight with classic aftertouch controls.",
+  "story_pt": "Desenvolvido pela Sensible Software e lançado no SNES em 1994 — como Championship Soccer '94 na América do Norte e Sensible Soccer na Europa — este fenômeno de visão aérea provou que jogabilidade supera sprites gigantes. Os times correm por um campo amplo e podem curvar passes e chutes no ar com o clássico controle de efeito após o toque.",
+  "trivia_en": "Because soccer was a tougher sell in mid-1990s North America, Sony Imagesoft dropped the \"Sensible Soccer\" name entirely and rebranded it as Championship Soccer '94 to tie into the US World Cup.",
+  "trivia_pt": "Como o nome Sensible Soccer era pouco conhecido nos Estados Unidos nos anos 1990, a Sony Imagesoft rebatizou o jogo como Championship Soccer '94 para pegar carona na Copa do Mundo.",
+  "x_to_y": [
+    {
+      "game": "Sensible World of Soccer",
+      "reason_en": "The expanded Amiga follow-up adding a legendary worldwide club-and-career database.",
+      "reason_pt": "A evolução lendária no Amiga que adicionou banco de dados mundial e modo carreira profundo.",
+      "type": "series"
+    },
+    {
+      "game": "Super Goal!",
+      "reason_en": "Another brisk, zoomed-out 16-bit SNES soccer classic built for fast-paced passing.",
+      "reason_pt": "Outro clássico ágil de futebol 16-bit no SNES focado em visão ampla e passes rápidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Championship Soccer '94",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

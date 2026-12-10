@@ -1,0 +1,36 @@
+{
+  "dev": "Psygnosis",
+  "genre": "Action",
+  "hook_en": "An elusive unreleased SNES adaptation of Psygnosis's haunting Amiga action-platformer, preserved only as a rare prototype.",
+  "hook_pt": "Uma adaptação nunca lançada para SNES do clássico sombrio de ação do Amiga, preservada apenas como protótipo raro.",
+  "id": "snes_super_shadow_of_the_beast",
+  "player_en": "Preservationists inspect the leaked prototype to admire its moody parallax backdrops and see how Psygnosis's dark fantasy translated to Nintendo hardware.",
+  "player_pt": "Preservacionistas exploram o protótipo vazado para admirar os cenários em paralaxe e ver como a fantasia sombria rodava no SNES.",
+  "pub": "Psygnosis",
+  "reception_en": "Never commercially released, the prototype is treated by retro historians as a fascinating technical artifact rather than a finished game.",
+  "reception_pt": "Nunca lançado comercialmente, o protótipo é tratado por historiadores retrô como um artefato técnico curioso, e não um jogo finalizado.",
+  "sources": "Libretro DB",
+  "story_en": "Following the fame of Reflections' 1989 Amiga showcase Shadow of the Beast—which spawned ports on Genesis, Master System, and TurboGrafx-CD—a Super Nintendo edition titled Super Shadow of the Beast entered development under Psygnosis. The project was ultimately cancelled before retail release, leaving behind unfinished prototype builds that surfaced years later in the preservation community. Like the original, it cast monster-cursed Aarbron through brutal side-scrolling realms.",
+  "story_pt": "Após a fama de Shadow of the Beast no Amiga em 1989 e suas conversões para Mega Drive, Master System e TurboGrafx-CD, uma versão para SNES chamada Super Shadow of the Beast chegou a ser produzida pela Psygnosis. O projeto acabou cancelado antes de chegar às lojas, restando apenas compilações de protótipo preservadas anos depois. Assim como no original, o protagonista amaldiçoado Aarbron atravessa reinos hostis em rolagem lateral.",
+  "trivia_en": "Even without an official SNES release, the original Shadow of the Beast series reached consoles across Sega, NEC, and Atari platforms before a 2016 PlayStation 4 remake.",
+  "trivia_pt": "Mesmo sem sair oficialmente no SNES, a série Shadow of the Beast chegou a vários consoles da Sega, NEC e Atari até ganhar um remake no PS4 em 2016.",
+  "x_to_y": [
+    {
+      "game": "Shadow of the Beast",
+      "reason_en": "The finished 16-bit console and Amiga versions that defined Aarbron's brutal, parallax-heavy world.",
+      "reason_pt": "As versões finalizadas de Amiga e outros consoles que definiram o mundo brutal e cheio de camadas de Aarbron.",
+      "type": "series"
+    },
+    {
+      "game": "Out of This World",
+      "reason_en": "Another atmospheric European 16-bit action classic celebrated for alien mood and unforgiving traps.",
+      "reason_pt": "Outro clássico europeu de atmosfera opressiva e armadilhas implacáveis nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Shadow of the Beast",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

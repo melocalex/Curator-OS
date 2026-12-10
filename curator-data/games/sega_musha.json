@@ -1,0 +1,36 @@
+{
+  "dev": "Compile",
+  "genre": "Shoot 'em Up",
+  "hook_en": "Pilot a flying samurai mecha at 60 frames per second through a blistering synth-rock war for Earth!",
+  "hook_pt": "Pilote um mecha samurai a 60 quadros por segundo em uma guerra frenética pela Terra ao som de rock sintético!",
+  "id": "sega_musha",
+  "player_en": "Retro collectors and shmup fans treat M.U.S.H.A. as Genesis royalty—both for its silky gameplay and sky-high cartridge rarity.",
+  "player_pt": "Colecionadores e fãs de shmups tratam M.U.S.H.A. como realeza no Mega Drive, tanto pela jogabilidade impecável quanto pela raridade do cartucho.",
+  "pub": "Seismic / Toaplan",
+  "reception_en": "Celebrated as one of the finest vertical shoot 'em ups on the Sega Genesis, praised for smooth parallax scrolling, relentless pacing, and an unforgettable heavy-metal FM soundtrack.",
+  "reception_pt": "Celebrado como um dos melhores jogos de nave verticais do Mega Drive, elogiado pelo deslocamento fluido em camadas, ritmo implacável e trilha marcante em synth-rock.",
+  "sources": "Wikipedia (MUSHA) · Wikipedia PT",
+  "story_en": "Part of Compile's acclaimed Aleste series (released in Japan as Musha Aleste), M.U.S.H.A.—Metallic Uniframe Super Hybrid Armor—fuses futuristic mecha warfare with feudal Japanese motifs. You pilot an agile flying suit armed with upgradeable weapons and rotating drone pods to smash the rogue supercomputer Dire 51 above a besieged future Earth.",
+  "story_pt": "Integrante da renomada série Aleste da Compile (lançado no Japão como Musha Aleste), M.U.S.H.A. — sigla para Metallic Uniframe Super Hybrid Armor — funde mechas futuristas com estética feudal japonesa. Você pilota uma armadura voadora equipada com armas evoluíveis e drones auxiliares para destruir o supercomputador rebelde Dire 51.",
+  "trivia_en": "The game's working title was Aleste 2, and its Japanese release features an alternate protagonist framing around pilot Ellinor Waizen.",
+  "trivia_pt": "O projeto começou com o título provisório Aleste 2, e o nome \"musha\" (武者) vem do japonês para \"guerreiro\".",
+  "x_to_y": [
+    {
+      "game": "Space Megaforce",
+      "reason_en": "Compile's Super NES sibling in the Aleste franchise, packed with similarly inventive weapon upgrades.",
+      "reason_pt": "O irmão de Super Nintendo na franquia Aleste, igualmente repleto de armas criativas da Compile.",
+      "type": "series"
+    },
+    {
+      "game": "Lightening Force - Quest for the Darkstar",
+      "reason_en": "Technosoft's horizontal Genesis powerhouse offering matching speed, metal soundtrack energy, and visual flair.",
+      "reason_pt": "O colosso horizontal da Technosoft no Mega Drive, com velocidade, trilha pesada e brilho técnico equivalentes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "M.U.S.H.A.",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

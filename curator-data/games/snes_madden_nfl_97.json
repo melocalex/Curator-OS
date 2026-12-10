@@ -1,0 +1,42 @@
+{
+  "dev": "High Score Productions",
+  "genre": "Sports",
+  "hook_en": "Manage an NFL salary cap, trade veterans, and audible at the line in the 1996 season's refined 16-bit gridiron clash.",
+  "hook_pt": "Gerencie o teto salarial da NFL, negocie atletas e mude jogadas na hora nesta edição refinada de 1996 em 16 bits.",
+  "id": "snes_madden_nfl_97",
+  "player_en": "Retro Madden fans highlight the introduction of the salary cap and robust roster trades, keeping the SNES version competitive alongside early 32-bit ports.",
+  "player_pt": "Fãs da série destacam a estreia do teto salarial e as trocas de elenco, mantendo o SNES relevante mesmo com a chegada dos consoles de 32 bits.",
+  "pub": "EA Sports",
+  "reception_en": "Critics noted that while PS1 and Saturn grabbed the 3D spotlight, the SNES version delivered a reliable, feature-rich 16-bit football sim with sharper roster management.",
+  "reception_pt": "A imprensa destacou que, mesmo com os holofotes voltados ao PS1 e Saturn, o SNES entregou um simulador sólido e completo em 16 bits com gestão de elenco aprimorada.",
+  "sources": "Libretro DB · Wikipedia (Madden NFL 97)",
+  "story_en": "Released in 1996 alongside the franchise's jump to PlayStation and Sega Saturn, Madden NFL 97 ensured SNES owners still got a full-featured football season. It introduced a realistic NFL salary cap when customizing rosters, expanded coaching profiles, and smoother defensive AI adjustments. With 30 NFL teams plus classic alumni squads, it bridged 16-bit comfort with deeper front-office management.",
+  "story_pt": "Lançado em 1996 junto com a estreia da franquia no PlayStation e no Saturn, Madden NFL 97 garantiu aos donos de SNES uma temporada completa e atualizada. O jogo estreou o teto salarial realista na montagem de times, ampliou estratégias dos técnicos e refinou a inteligência artificial defensiva. Com 30 equipes da NFL e times históricos, uniu a jogabilidade clássica a uma gestão mais profunda.",
+  "trivia_en": "Madden NFL 97 was the first entry in the entire franchise to implement an NFL salary cap for custom rosters and trades.",
+  "trivia_pt": "Madden NFL 97 foi o primeiro título de toda a franquia a implementar o teto salarial da NFL nas trocas e montagens de elenco.",
+  "x_to_y": [
+    {
+      "game": "Madden NFL 96",
+      "reason_en": "Introduced Create-a-Player drills before 97 added salary-cap management.",
+      "reason_pt": "Estreou a criação de atletas com testes físicos antes da chegada do teto salarial em 97.",
+      "type": "series"
+    },
+    {
+      "game": "Madden NFL 98",
+      "reason_en": "The final 16-bit SNES farewell entry for the 1997 NFL season.",
+      "reason_pt": "A despedida final da série em 16 bits no Super Nintendo para a temporada de 1997.",
+      "type": "series"
+    },
+    {
+      "game": "Tecmo Super Bowl III: Final Edition",
+      "reason_en": "Tecmo's final SNES football entry with fast arcade pacing and multi-season tracking.",
+      "reason_pt": "A edição final de Tecmo Super Bowl no SNES com ritmo arcade veloz e acompanhamento de temporadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Madden NFL 97",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

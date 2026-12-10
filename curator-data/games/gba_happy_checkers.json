@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Tabletop",
+  "hook_en": "Outthink your opponent across the classic 64-square board in a clean, portable checkers match.",
+  "hook_pt": "Supere o adversário no tabuleiro clássico de 64 casas em partidas limpas e diretas de damas no portátil.",
+  "id": "gba_happy_checkers",
+  "player_en": "Casual board-game fans treat it as a straightforward pocket time-killer with zero clutter and classic rules.",
+  "player_pt": "Apreciadores de jogos de mesa casuais encaram o título como um passatempo direto de bolso, sem complicações e com regras clássicas.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary magazine scores or verified release records exist for this obscure tabletop catalog listing.",
+  "reception_pt": "Não há notas de revistas da época nem registros oficiais de lançamento para esta entrada obscura de jogo de mesa.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Happy Checkers offers a clean, accessible adaptation of classic draughts/checkers for Game Boy Advance players seeking quick mental warm-ups. Matches focus on diagonal jumps, king promotions, and simple CPU difficulty tiers. Official studio, publisher, and release year metadata are unrecorded in the catalog.",
+  "story_pt": "Happy Checkers oferece uma adaptação limpa e acessível do tradicional jogo de damas para quem busca aquecer a mente em partidas rápidas no Game Boy Advance. O foco fica nos saltos em diagonal, promoção à dama e níveis simples contra a CPU. Metadados oficiais de estúdio, publicadora e ano não constam no catálogo.",
+  "trivia_en": "Traditional board games like checkers and chess were perennial staples of handheld budget packs and homebrew cartridges due to their crisp grid clarity.",
+  "trivia_pt": "Jogos de tabuleiro tradicionais como damas e xadrez sempre marcaram presença em pacotes econômicos e cartuchos caseiros pela excelente legibilidade em telas pequenas.",
+  "x_to_y": [
+    {
+      "game": "Chessmaster (GBA)",
+      "reason_en": "For deeper, tournament-grade classic board strategy on the GBA.",
+      "reason_pt": "Por estratégia clássica de tabuleiro com profundidade de torneio no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Board Game Classics",
+      "reason_en": "For an official multi-game GBA cartridge featuring checkers, chess, and backgammon.",
+      "reason_pt": "Por um cartucho oficial de GBA reunindo damas, xadrez e gamão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Happy checkers",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

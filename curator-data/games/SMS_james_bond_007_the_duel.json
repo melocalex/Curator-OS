@@ -1,0 +1,36 @@
+{
+  "dev": "The Kremlin",
+  "genre": "Platform",
+  "hook_en": "Suit up as 007, rescue hostages, defuse bombs, and outgun classic Bond villains from Jaws to Baron Samedi.",
+  "hook_pt": "Vista o smoking de 007, resgate reféns, desarme bombas e encare vilões clássicos como Jaws e Barão Samedi.",
+  "id": "SMS_james_bond_007_the_duel",
+  "player_en": "Players enjoy its classic Timothy Dalton-era vibe and Rolling Thunder-style shooting, though unforgiving jumps and scarce ammo raise the stakes.",
+  "player_pt": "Jogadores curtem o clima da era Timothy Dalton e os tiroteios estilo Rolling Thunder, embora os saltos precisos e pouca munição aumentem a tensão.",
+  "pub": "Domark",
+  "reception_en": "Seen as a stylish espionage action-platformer in Europe and Brazil, praised for bringing iconic Bond movie villains together in one original story.",
+  "reception_pt": "Visto como um jogo estiloso de ação e espionagem na Europa e no Brasil, elogiado por reunir vilões clássicos de 007 em uma história inédita.",
+  "sources": "Libretro DB · Wikipedia (James Bond 007: The Duel)",
+  "story_en": "Developed by British studio The Kremlin and published by Domark in 1993 for the Master System, James Bond 007: The Duel stars Timothy Dalton's Agent 007 in an original mission rather than a single movie adaptation. Bond infiltrates tropical bases, tankers, and volcanic lairs to save hostages and plant timers while confronting Oddjob, Jaws, May Day, and Baron Samedi.",
+  "story_pt": "Desenvolvido pelo estúdio britânico The Kremlin e publicado pela Domark em 1993 no Master System, James Bond 007: The Duel traz o 007 de Timothy Dalton em uma missão original. Bond invade bases tropicais, navios e esconderijos vulcânicos para resgatar reféns e desarmar bombas enquanto enfrenta Oddjob, Jaws, May Day e Barão Samedi.",
+  "trivia_en": "Instead of adapting one movie, Domark turned The Duel into a 'greatest hits' mashup of classic Bond henchmen—even reviving Oddjob's deadly bowler hat!",
+  "trivia_pt": "Em vez de seguir um único filme, a Domark reuniu vários capangas clássicos da franquia—trazendo até o chapéu mortal de Oddjob!",
+  "x_to_y": [
+    {
+      "game": "Rolling Thunder / Shinobi (SMS)",
+      "reason_en": "Shinobi on SMS delivers similar precision platform shooting and hostage rescues.",
+      "reason_pt": "Shinobi no Master System oferece tiroteio preciso em plataformas e resgate de reféns no mesmo espírito.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dick Tracy (SMS)",
+      "reason_en": "Another sleek trenchcoat/suit detective shooter with quick-draw gunfights.",
+      "reason_pt": "Outro clássico policial estiloso focado em tiroteios rápidos contra gangues armadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "James Bond 007 - The Duel",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

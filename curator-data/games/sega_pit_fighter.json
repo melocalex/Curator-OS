@@ -1,0 +1,36 @@
+{
+  "dev": "Sterling Silver Software",
+  "genre": "Fighting",
+  "hook_en": "Step into a gritty underground brawl featuring digitized real-life actors, no-holds-barred arena weapons, and arcade street-fighting chaos.",
+  "hook_pt": "Entre em combates clandestinos brutais com atores reais digitalizados, armas espalhadas pela arena e pancadaria sem regras.",
+  "id": "sega_pit_fighter",
+  "player_en": "Retro communities remember it with campy nostalgia for its early digitized fighters and three-player arcade roots, while acknowledging its notoriously stiff console play.",
+  "player_pt": "A comunidade retrô lembra do jogo com nostalgia bem-humorada pelos lutadores digitalizados pioneiros, embora reconheça a jogabilidade travada nos consoles.",
+  "pub": "Tengen",
+  "reception_en": "While the 1990 arcade original drew crowds for its novel digitized graphics, home ports like the Genesis version drew mixed-to-critical reviews for choppy animation and clunky controls.",
+  "reception_pt": "Enquanto o arcade de 1990 chamou atenção pelos gráficos digitalizados inéditos, as versões domésticas como a do Mega Drive receberam críticas mistas pela animação truncada e controles duros.",
+  "sources": "Libretro DB · Wikipedia (Pit-Fighter)",
+  "story_en": "Originally created by Atari Games in 1990, Pit-Fighter was one of the earliest fighting games to film real actors against a bluescreen and digitize them into arcade sprites. Tengen published the Sega Genesis port by Sterling Silver Software, bringing Buzz, Ty, and Kato into gritty underground pits where spectators shove fighters and crates hide weapons. Despite visual compromises compared to the arcade, the Genesis version fared better than several rival home ports.",
+  "story_pt": "Criado originalmente pela Atari Games em 1990, Pit-Fighter foi um dos primeiros jogos de luta a filmar atores reais em fundo azul para digitalizá-los como sprites. A Tengen lançou o port de Mega Drive feito pela Sterling Silver Software, colocando Buzz, Ty e Kato em arenas clandestinas onde até a plateia empurra os lutadores. Mesmo simplificada em relação ao fliperama, a edição de Mega Drive ficou bem acima de outras conversões caseiras da época.",
+  "trivia_en": "Pit-Fighter's bluescreen actor digitization predated Mortal Kombat by two years and helped spark the 1990s craze for photorealistic fighting games.",
+  "trivia_pt": "A captura de atores em fundo azul de Pit-Fighter antecedeu Mortal Kombat em dois anos e ajudou a iniciar a febre dos jogos de luta digitalizados nos anos 1990.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat",
+      "reason_en": "Refined digitized live-action fighters into a tighter, iconic 16-bit tournament brawler.",
+      "reason_pt": "Aperfeiçoou os lutadores digitalizados em um clássico absoluto dos anos 1990.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Streets of Rage 2",
+      "reason_en": "Offers far smoother street-brawling combat on the Sega Genesis.",
+      "reason_pt": "Oferece pancadaria de rua muito mais fluida e responsiva no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Pit-Fighter",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

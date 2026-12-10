@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Shooter",
+  "hook_en": "Defend Earth from descending pixel waves in Taito's landmark arcade shooter, preserved on SNES with faithful flair.",
+  "hook_pt": "Defenda a Terra contra ondas descendentes de pixels no clássico histórico da Taito, preservado com fidelidade no SNES.",
+  "id": "snes_space_invaders",
+  "player_en": "Retro fans appreciate this late-era SNES cartridge as an authentic, no-frills home archive of Tomohiro Nishikado's coin-op classic, complete with classic arcade overlays.",
+  "player_pt": "Fãs retrô valorizam este cartucho tardio do SNES como uma preservação fiel e direta do clássico de fliperama de Tomohiro Nishikado, incluindo as clássicas sobreposições coloridas de tela.",
+  "pub": "Nintendo",
+  "reception_en": "Praised in 1997 for delivering an accurate arcade conversion at a budget-friendly scope, though reviewers noted its deliberately barebones single-game focus compared to multi-game compilations.",
+  "reception_pt": "Elogiado em 1997 por entregar uma conversão fiel ao arcade, embora a crítica tenha apontado sua proposta enxuta de jogo único frente às coletâneas da época.",
+  "sources": "Libretro DB · Wikipedia (Space Invaders) · Wikipedia PT",
+  "story_en": "Originally created by Tomohiro Nishikado in 1978, Space Invaders revolutionized video games by pitting a lone laser cannon against relentless rows of descending alien invaders. The 1997 SNES edition—published by Nintendo in the West and earlier in Japan as Space Invaders: The Original Game—brought the coin-op legend directly to 16-bit hardware with multiple display modes. Players could toggle between black-and-white, cellophane-strip simulation, and colorized arcade presentation, alongside Super Game Boy style borders.",
+  "story_pt": "Criado originalmente por Tomohiro Nishikado em 1978, Space Invaders revolucionou os videogames ao colocar um único canhão contra fileiras implacáveis de invasores alienígenas. A edição de 1997 para SNES — publicada pela Nintendo no Ocidente e antes no Japão como Space Invaders: The Original Game — levou a lenda dos fliperamas aos 16 bits com vários modos de exibição. Era possível alternar entre preto e branco, simulação das faixas coloridas de celofane e visual colorido com molduras temáticas.",
+  "trivia_en": "Originally developed in Japan with Super Game Boy enhancement in mind, the SNES cartridge includes multiple authentic arcade cabinet overlays, mimicking the translucent color strips of 1978 monitors.",
+  "trivia_pt": "O cartucho reproduz com fidelidade as faixas translúcidas de celofane usadas nos monitores de 1978 para simular cores sobre a tela monocromática do arcade original.",
+  "x_to_y": [
+    {
+      "game": "Galaga",
+      "reason_en": "The natural arcade evolution of fixed-screen alien shooting with formation dives and ship capture.",
+      "reason_pt": "A evolução natural dos jogos de nave em tela fixa, com formações acrobáticas e captura de nave.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Arkanoid: Doh It Again",
+      "reason_en": "Another Taito arcade cornerstone revived faithfully on the Super Nintendo.",
+      "reason_pt": "Outro pilar dos arcades da Taito revivido com fidelidade no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Space Invaders",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

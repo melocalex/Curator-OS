@@ -1,0 +1,36 @@
+{
+  "dev": "Wanadoo Edition",
+  "genre": "Sports",
+  "hook_en": "Serve, volley, and climb the pro rankings on clay, grass, and hard courts in this European GBA tennis tour.",
+  "hook_pt": "Saque, voleie e suba no ranking profissional em quadras de saibro, grama e piso rápido neste torneio portátil.",
+  "id": "gba_next_generation_tennis",
+  "player_en": "Handheld sports fans like its straightforward controls and distinct court speeds that reward timing over button-mashing.",
+  "player_pt": "Fãs de esportes portáteis gostam dos controles diretos e das diferenças de velocidade entre os pisos que premiam o tempo de bola.",
+  "pub": "Wanadoo Edition",
+  "reception_en": "Received as a capable European handheld tennis entry, though overshadowed globally by Nintendo's Mario Tennis: Power Tour.",
+  "reception_pt": "Recebido como um título europeu competente de tênis portátil, ainda que ofuscado globalmente por Mario Tennis: Power Tour.",
+  "sources": "Libretro DB",
+  "story_en": "Published in Europe by Wanadoo Edition in 2002, Next Generation Tennis brought pro-style court competition to the Game Boy Advance. Featuring different court surfaces and tournament ladders, it offered realistic tennis fundamentals without cartoonish power-ups.",
+  "story_pt": "Publicado na Europa pela Wanadoo Edition em 2002, Next Generation Tennis levou competições em estilo profissional ao Game Boy Advance. Com diferentes tipos de piso e chaveamentos de torneio, o jogo aposta em fundamentos realistas sem poderes exagerados.",
+  "trivia_en": "Wanadoo Edition—the gaming arm of the French telecom company—later merged into Microïds/MC2 France in the mid-2000s.",
+  "trivia_pt": "A Wanadoo Edition — divisão de jogos da operadora francesa — acabou se fundindo com a Microïds/MC2 France em meados dos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Mario Tennis: Power Tour",
+      "reason_en": "The pinnacle of GBA tennis, adding deep RPG progression alongside tight rallies.",
+      "reason_pt": "O auge do tênis no GBA, somando progressão em estilo RPG a partidas precisas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Virtua Tennis",
+      "reason_en": "Sega's crisp arcade-simulation tennis classic ported to the GBA.",
+      "reason_pt": "O clássico ágil de tênis da Sega em sua adaptação para o GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Next Generation Tennis",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

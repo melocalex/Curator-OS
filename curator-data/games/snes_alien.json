@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown / Unreleased",
+  "genre": "Action",
+  "hook_en": "An obscure unreleased SNES catalog entry tied to the sci-fi survival horror franchise that never reached retail shelves.",
+  "hook_pt": "Um registro obscuro de um título não lançado do SNES ligado à famosa franquia de ficção científica e terror que nunca chegou às lojas.",
+  "id": "snes_alien",
+  "player_en": "Preservationists occasionally spot this title in retro database catalogs, though no official retail SNES game simply titled Alien was ever shipped.",
+  "player_pt": "Preservacionistas ocasionalmente encontram esse título em catálogos retrô, embora nenhum jogo oficial de SNES chamado apenas Alien tenha sido lançado nas lojas.",
+  "pub": "Unreleased",
+  "reception_en": "Never commercially released on Super NES, leaving its presence confined to archival ROM lists and cancelled-project records.",
+  "reception_pt": "Nunca foi lançado comercialmente no Super NES, restringindo sua existência a listas de preservação e registros de projetos cancelados.",
+  "sources": "SNES release archives; preservation catalogs",
+  "story_en": "While Ridley Scott's Alien spawned titles on Atari 2600, home computers, and later systems, no official standalone Super NES adaptation titled simply Alien ever made it to retail. The Super NES instead received Probe Software's Alien 3 and Capcom's arcade beat 'em up adaptation Alien vs. Predator (as an altered Capcom home release).",
+  "story_pt": "Embora o filme Alien de Ridley Scott tenha gerado jogos no Atari 2600, computadores e consoles posteriores, nenhuma adaptação oficial de Super NES chamada apenas Alien chegou às lojas. O console acabou recebendo Alien 3 da Probe Software e uma versão caseira adaptada de Alien vs. Predator pela Activision/Jorudan.",
+  "trivia_en": "SNES collectors sometimes confuse this database listing with Alien 3 or the 1993 SNES action game Alien vs Predator.",
+  "trivia_pt": "Colecionadores de SNES às vezes confundem esse registro de catálogo com Alien 3 ou com o título de ação Alien vs Predator de 1993.",
+  "x_to_y": [
+    {
+      "game": "Alien 3 (SNES)",
+      "reason_en": "The official SNES sci-fi action-platformer actually released in stores in 1993.",
+      "reason_pt": "O jogo oficial de ação e plataforma de ficção científica realmente lançado para SNES em 1993.",
+      "type": "series"
+    },
+    {
+      "game": "Alien vs Predator (SNES)",
+      "reason_en": "Official 1993 SNES side-scrolling brawler starring a Predator fighting Xenomorph hordes.",
+      "reason_pt": "Beat 'em up oficial de SNES de 1993 estrelado pelo Predador contra hordas de Xenomorfos.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Alien",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

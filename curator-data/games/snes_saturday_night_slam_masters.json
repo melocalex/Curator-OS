@@ -1,0 +1,43 @@
+{
+  "dev": "Capcom",
+  "genre": "Sports",
+  "hook_en": "Step into Capcom's over-the-top 16-bit wrestling ring featuring Fist of the North Star art and Final Fight's Mike Haggar.",
+  "hook_pt": "Entre no ringue exagerado de 16 bits da Capcom com traços do criador de Fist of the North Star e Mike Haggar de Final Fight.",
+  "id": "snes_saturday_night_slam_masters",
+  "player_en": "Retro wrestling and fighting fans praise its vibrant Capcom arcade energy, snappy grappling, and four-player Multitap tag-team chaos on the SNES.",
+  "player_pt": "Fãs de luta livre e jogos de briga elogiam a energia vibrante de arcade da Capcom, os agarrões ágeis e a bagunça divertida para até quatro jogadores com o Multitap no SNES.",
+  "pub": "Capcom",
+  "reception_en": "Critics praised the SNES conversion as a faithful home translation of Capcom's CPS-1 arcade hit, highlighting Tetsuo Hara's bold character art, punchy sound effects, and chaotic multiplayer tag bouts.",
+  "reception_pt": "A crítica elogiou a versão de SNES como uma conversão fiel do sucesso da placa CPS-1, destacando o traço marcante de Tetsuo Hara, os efeitos sonoros impactantes e as lutas de duplas no multiplayer.",
+  "release_date": "1994-06",
+  "sources": "Libretro DB · Wikipedia (Saturday Night Slam Masters)",
+  "story_en": "Known in Japan as Muscle Bomber: The Body Explosion, Saturday Night Slam Masters debuted in arcades in 1993 before arriving on the SNES in 1994. Blending pro-wrestling spectacle with Capcom's fighting-game pedigree, it lets players grapple, clothesline, and pin ten larger-than-life wrestlers across Single Match and Team Battle Royale modes. Legendary manga artist Tetsuo Hara designed the muscular cast, uniting original stars like Biff Slamkovich with Final Fight's Mayor Mike Haggar.",
+  "story_pt": "Conhecido no Japão como Muscle Bomber: The Body Explosion, Saturday Night Slam Masters estreou nos arcades em 1993 e chegou ao SNES em 1994. Misturando o espetáculo do pro-wrestling ao DNA dos jogos de luta da Capcom, o título permite aplicar agarrões, pilões e imobilizações com dez lutadores carismáticos em modos individuais ou de duplas. O lendário mangaká Tetsuo Hara desenhou o elenco musculoso, reunindo personagens inéditos como Biff Slamkovich ao prefeito Mike Haggar de Final Fight.",
+  "trivia_en": "Despite playing like a wrestling-themed arcade brawler, Saturday Night Slam Masters shares continuity with Final Fight and Street Fighter via Mike Haggar and Metro City references.",
+  "trivia_pt": "Apesar da pegada de luta livre arcade, o jogo compartilha o mesmo universo de Final Fight e Street Fighter por meio de Mike Haggar e referências diretas a Metro City.",
+  "x_to_y": [
+    {
+      "game": "Ring of Destruction: Slammasters II",
+      "reason_en": "The arcade sequel that shifted the series toward pure one-on-one fighting-game arenas.",
+      "reason_pt": "A sequência de arcade que levou a série para combates diretos estilo jogo de luta tradicional.",
+      "type": "series"
+    },
+    {
+      "game": "WWF WrestleMania: The Arcade Game",
+      "reason_en": "Fast, exaggerated arcade-style pro wrestling with over-the-top special moves.",
+      "reason_pt": "Luta livre arcade rápida e exagerada repleta de golpes especiais absurdos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Final Fight",
+      "reason_en": "The Capcom beat 'em up classic where Mike Haggar originally debuted his piledrivers.",
+      "reason_pt": "O clássico beat 'em up da Capcom onde Mike Haggar estreou seus famosos pilões.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Saturday Night Slam Masters",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

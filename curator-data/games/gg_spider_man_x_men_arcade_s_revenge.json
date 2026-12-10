@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Beat'em Up",
+  "hook_en": "Guide Spider-Man, Wolverine, Cyclops, Storm, and Gambit out of Arcade's deadly Murderworld traps.",
+  "hook_pt": "Guie Homem-Aranha, Wolverine, Ciclope, Tempestade e Gambit para fora das armadilhas mortais do Mundo do Crime de Arcade.",
+  "id": "gg_spider_man_x_men_arcade_s_revenge",
+  "player_en": "Marvel fans love playing as five distinct icons—especially Wolverine and Spider-Man—though veterans famously dread its brutal difficulty, limited continues, and underwater Storm stage.",
+  "player_pt": "Fãs da Marvel adoram controlar cinco ícones distintos — sobretudo Wolverine e Homem-Aranha —, embora veteranos temam até hoje a dificuldade cruel e a fase subaquática da Tempestade.",
+  "pub": "Flying Edge",
+  "reception_en": "Remembered as an ambitious 1994 portable crossover with cool hero variety, though criticized for clunky hitboxes and punishing trial-and-error level traps.",
+  "reception_pt": "Lembrado como um crossover portátil ambicioso de 1994 com boa variedade de heróis, mas criticado por colisões imprecisas e armadilhas punitivas de tentativa e erro.",
+  "sources": "Libretro DB",
+  "story_en": "Ported from the 1992 SNES title by UK studio Software Creations and published by Flying Edge in 1994, Spider-Man / X-Men: Arcade's Revenge throws five Marvel heavyweights into villain Arcade's lethal funhouse. After Spider-Man clears an introductory rooftop gauntlet with his Spider-Sense, players tackle four hero-specific survival stages starring Wolverine, Cyclops, Storm, and Gambit. Each level twists the action differently—from Cyclops blasting through Sentinels in minecarts to Gambit dodging giant playing cards.",
+  "story_pt": "Convertido do título de SNES de 1992 pelo estúdio britânico Software Creations e publicado pela Flying Edge em 1994, Spider-Man / X-Men: Arcade's Revenge joga cinco pesos-pesados da Marvel dentro do parque mortal do vilão Arcade. Após o Homem-Aranha superar os telhados iniciais usando o Sentido de Aranha, o jogador enfrenta fases próprias para Wolverine, Ciclope, Tempestade e Gambit. Cada herói traz desafios distintos, de Ciclope em carrinhos de mina contra Sentinelas a Gambit desviando de cartas gigantes.",
+  "trivia_en": "While the SNES version is famed for Tim Follin's blistering prog-rock soundtrack, Software Creations had to rework the music and cut stages down to fit onto the 8-bit Game Gear cartridge.",
+  "trivia_pt": "Enquanto a edição de SNES ficou célebre pela trilha de rock progressivo de Tim Follin, a Software Creations precisou adaptar músicas e enxugar fases para caber no cartucho 8-bit do Game Gear.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man (Game Gear)",
+      "reason_en": "Solo 8-bit Manhattan web-swinging if you want more classic handheld Spidey action.",
+      "reason_pt": "Aventura solo em 8-bit do Aranha por Manhattan para quem quer mais ação clássica do herói.",
+      "type": "series"
+    },
+    {
+      "game": "Captain America and the Avengers (Game Gear)",
+      "reason_en": "Another multi-hero Marvel action cartridge fighting classic comic supervillains on Game Gear.",
+      "reason_pt": "Outro cartucho da Marvel reunindo vários heróis contra supervilões clássicos no Game Gear.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Spider-Man - X-Men - Arcade's Revenge",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

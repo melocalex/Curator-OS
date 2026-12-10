@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Sports",
+  "hook_en": "Jaleco's flagship diamond series arrives on SNES with behind-the-batter perspective, crisp Mode 7 flourishes, and classic 90s pennant fever.",
+  "hook_pt": "A clássica série de beisebol da Jaleco estreia no SNES com câmera atrás do rebatedor, efeitos em Mode 7 e clima autêntico dos anos 90.",
+  "id": "snes_super_bases_loaded",
+  "player_en": "Retro sports fans appreciate its punchy sound effects and quirky player portraits, though many note the strict batting timing takes practice.",
+  "player_pt": "Entusiastas de esportes retrô curtem os efeitos sonoros marcantes e os retratos cheios de personalidade, embora o tempo exato da rebatida exija bastante prática.",
+  "pub": "Jaleco",
+  "reception_en": "As an early 1991 SNES title, critics admired its graphical step up over 8-bit baseball games while noting stiff AI and missing MLB licensing.",
+  "reception_pt": "Como um dos primeiros jogos de 1991 do SNES, recebeu elogios pelo salto gráfico em relação aos 8 bits, apesar de críticas à inteligência artificial rígida e à falta de licença oficial da MLB.",
+  "sources": "Libretro DB · Wikipedia (Super Bases Loaded)",
+  "story_en": "Developed by Tose and published by Jaleco in 1991, Super Bases Loaded kicked off the 16-bit branch of the long-running Bases Loaded franchise, known in Japan as Super Professional Baseball. Using a signature pitcher-mound-to-plate viewpoint, it gave early SNES owners an arcade-paced take on pennant races complete with stats tracking and dramatic close-up plays.",
+  "story_pt": "Desenvolvido pela Tose e publicado pela Jaleco em 1991, Super Bases Loaded inaugurou a fase de 16 bits da tradicional franquia Bases Loaded, conhecida no Japão como Super Professional Baseball. Com sua câmera clássica voltada do montinho para o rebatedor, ofereceu aos primeiros donos de SNES partidas dinâmicas com estatísticas detalhadas e lances em close-up.",
+  "trivia_en": "Rather than paying for an MLB license, the North American version used fictionalized rosters filled with puns and nods to real baseball stars of the era.",
+  "trivia_pt": "Sem licença oficial da MLB, a versão norte-americana apostou em elencos fictícios repletos de trocadilhos e referências a astros reais do beisebol da época.",
+  "x_to_y": [
+    {
+      "game": "Super Bases Loaded 2",
+      "reason_en": "Refines the 16-bit engine with sharper visuals, smoother fielding, and expanded modes.",
+      "reason_pt": "Aprimora a base de 16 bits com gráficos mais nítidos, defesa mais fluida e novos modos.",
+      "type": "series"
+    },
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "A staple SNES baseball favorite blending quick arcade pacing with iconic 90s charm.",
+      "reason_pt": "Um dos maiores clássicos de beisebol do SNES, combinando ritmo arcade com o charme dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Super Bases Loaded",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

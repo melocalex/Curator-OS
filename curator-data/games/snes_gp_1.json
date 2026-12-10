@@ -1,0 +1,43 @@
+{
+  "dev": "Genki",
+  "genre": "Racing",
+  "hook_en": "Lean into tight hairpins and upgrade your superbike across global circuits in Genki's sleek 16-bit Grand Prix racer.",
+  "hook_pt": "Incline a moto nas curvas fechadas e aprimore sua superbike por circuitos mundiais nesta corrida Grand Prix elegante da Genki.",
+  "id": "snes_gp_1",
+  "player_en": "Fans of 16-bit arcade racers enjoy its smooth road scaling, rewarding upgrade shop, and fierce two-player split-screen duels.",
+  "player_pt": "Fãs de corrida 16-bit curtem a suavidade da pista, a oficina recompensadora de melhorias e os duelos intensos em tela dividida.",
+  "pub": "Atlus",
+  "reception_en": "Critics welcomed GP-1 as a slick, fast motorcycle answer to Super Hang-On with solid controls and crisp Mode-style horizon visuals.",
+  "reception_pt": "A crítica recebeu GP-1 como uma resposta veloz e caprichada a Super Hang-On sobre duas rodas, destacando os controles firmes e a sensação de velocidade.",
+  "release_date": "1993-06-25",
+  "sources": "Libretro DB · Wikipedia (GP-1)",
+  "story_en": "Developed by Genki and published by Atlus in 1993, GP-1 drops players onto a 13-race Grand Prix world tour with four distinct bikes to tune between events. Winning prize money lets you upgrade tires, brakes, chassis, and engines while leaning through blind corners and drafting past rival riders.",
+  "story_pt": "Desenvolvido pela Genki e publicado pela Atlus em 1993, GP-1 coloca os jogadores em um campeonato mundial de 13 etapas com quatro motos distintas para tunar entre as corridas. As premiações permitem melhorar pneus, freios, chassi e motor enquanto você inclina nas curvas fechadas e pega o vácuo dos rivais.",
+  "trivia_en": "Genki went on to become renowned for precision racing franchises like Tokyo Xtreme Racer and Jade Cocoon's RPGs later in the decade.",
+  "trivia_pt": "A Genki mais tarde ficaria famosa pelas séries de corrida de precisão como Tokyo Xtreme Racer na geração seguinte.",
+  "x_to_y": [
+    {
+      "game": "GP-1: Part II",
+      "reason_en": "Genki's 1994 sequel adding weather conditions, sharper speed, and deeper Grand Prix rivalry.",
+      "reason_pt": "A sequência de 1994 da Genki com mudanças climáticas, mais velocidade e rivalidade ampliada.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gear",
+      "reason_en": "Gremlin and Kemco's legendary SNES pseudo-3D racer with unforgettable speed and chiptune tracks.",
+      "reason_pt": "O lendário jogo de corrida pseudo-3D do SNES com velocidade empolgante e trilha sonora inesquecível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-Zero",
+      "reason_en": "Nintendo's iconic Mode 7 speed showcase for thrilling cornering precision.",
+      "reason_pt": "A vitrine icônica de velocidade em Mode 7 da Nintendo para quem ama precisão nas curvas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "GP-1",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

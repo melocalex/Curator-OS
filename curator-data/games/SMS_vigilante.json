@@ -1,0 +1,42 @@
+{
+  "dev": "SEGA / Arc System Works",
+  "genre": "Action",
+  "hook_en": "Rescue Madonna from street toughs with fists, kicks, and nunchaku in this punchy 8-bit arcade brawler port.",
+  "hook_pt": "Resgate Madonna das gangues de rua usando socos, chutes e nunchakus nesta conversão direta de fliperama.",
+  "id": "SMS_vigilante",
+  "player_en": "Players remember its brisk single-plane street brawling, tough knife-wielding thugs, and faithful nod to Irem's Kung-Fu Master heritage.",
+  "player_pt": "Jogadores lembram da pancadaria direta em plano único, dos inimigos traiçoeiros e da homenagem fiel ao legado de Kung-Fu Master.",
+  "pub": "SEGA",
+  "reception_en": "Viewed at launch as a solid, faithful 8-bit port of Irem's arcade brawler, though noted for its brief five-stage length and unforgiving enemy ambushes.",
+  "reception_pt": "Visto no lançamento como uma conversão sólida e fiel do fliperama da Irem nos 8 bits, embora curto com suas cinco fases e inimigos implacáveis.",
+  "sources": "Libretro DB · Wikipedia (Vigilante (video game))",
+  "story_en": "Published by SEGA in 1989 from Irem's 1988 arcade hit, Vigilante serves as a gritty urban spiritual successor to Kung-Fu Master. When the Skinheads gang kidnaps your girlfriend Madonna, you fight across five New York-inspired stages—from back alleys and junkyards to docks—armed with kicks, punches, and an occasional nunchaku pickup. Enemies rush in from both sides, demanding sharp timing to escape grabs and defeat towering bosses.",
+  "story_pt": "Publicado pela SEGA em 1989 a partir do sucesso de fliperama da Irem (1988), Vigilante funciona como um sucessor espiritual urbano de Kung-Fu Master. Quando uma gangue sequestra sua namorada Madonna, você atravessa cinco fases inspiradas em Nova York — de becos e ferros-velhos às docas — usando chutes, socos e nunchakus ocasionais. Inimigos surgem pelos dois lados da tela, exigindo reflexos rápidos para escapar de agarrões e vencer chefes brutais.",
+  "trivia_en": "In Japan, Vigilante was notably ported to the PC Engine as well, while SEGA handled its Master System translation.",
+  "trivia_pt": "Apesar de o fliperama ser da Irem, a própria SEGA cuidou da conversão oficial de Vigilante para o Master System.",
+  "x_to_y": [
+    {
+      "game": "Kung Fu Kid",
+      "reason_en": "SEGA's fast-paced Master System martial-arts platformer built in the same single-plane spirit.",
+      "reason_pt": "Ação marcial veloz da SEGA no Master System com a mesma essência de combate em plano único.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Renegade",
+      "reason_en": "Expands single-plane street fighting into multi-directional arcade brawling on Master System.",
+      "reason_pt": "Leva a briga de rua para múltiplos planos de profundidade no Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Black Belt",
+      "reason_en": "Delivering ferocious karate kicks and massive bosses in another 8-bit Master System martial-arts hit.",
+      "reason_pt": "Outro clássico de artes marciais do Master System com chutes poderosos e chefes gigantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Vigilante",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Blue Turtle",
+  "genre": "Platform",
+  "hook_en": "Leap through Jellystone Park as Yogi Bear to stop loggers and save your beloved picnic grounds.",
+  "hook_pt": "Salte pelo Parque Jellystone com o Zé Colmeia para deter madeireiros e salvar sua floresta querida.",
+  "id": "snes_yogi_bear",
+  "player_en": "Cartoon fans like the bright Hanna-Barbera art and Ranger Smith cameos, though the unforgiving slippery platforming requires old-school patience.",
+  "player_pt": "Fãs de desenhos curtem a arte colorida estilo Hanna-Barbera e o Guarda Smith, embora os saltos escorregadios exijam paciência de jogador veterano.",
+  "pub": "Empire Interactive",
+  "reception_en": "Received modestly as a faithful licensed cartoon platformer, commended for colorful backdrops while criticized for stiff collision and tricky jumps.",
+  "reception_pt": "Recebido de forma discreta como um jogo de plataforma fiel ao desenho, elogiado pelos cenários coloridos, mas criticado por colisões rígidas e saltos imprecisos.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Developed by Blue Turtle and published in Europe by Empire Interactive (following Cybersoft's North American Adventures of Yogi Bear), this 1994-1995 SNES platformer brings Hanna-Barbera's Jellystone Park to 16 bits. When developers plot to bulldoze the woods, Yogi sets out to rescue Boo-Boo, gather picnic baskets, and thwart loggers across caves, rivers, and timber mills. Classic cartoon sound effects and bright character animations bring the Saturday-morning charm to life.",
+  "story_pt": "Desenvolvido pela Blue Turtle e publicado na Europa pela Empire Interactive (seguindo o título norte-americano Adventures of Yogi Bear da Cybersoft), este plataforma de SNES leva o Parque Jellystone aos 16 bits. Quando empresários ameaçam destruir a floresta, o Zé Colmeia parte para resgatar o Catatau, coletar cestas de piquenique e deter os invasores. Animações vibrantes e efeitos sonoros clássicos capturam o espírito dos desenhos de sábado de manhã.",
+  "trivia_en": "Depending on the region and platform, Blue Turtle's game shipped under slightly different names—Adventures of Yogi Bear in North America and Yogi Bear or Yogi Bear's Cartoon Capers in Europe.",
+  "trivia_pt": "Dependendo da região, o jogo da Blue Turtle saiu com títulos diferentes: Adventures of Yogi Bear nos EUA e Yogi Bear ou Yogi Bear's Cartoon Capers na Europa.",
+  "x_to_y": [
+    {
+      "game": "Yogi Bear's Cartoon Capers",
+      "reason_en": "The alternate European release title of Blue Turtle's Jellystone platformer.",
+      "reason_pt": "O título europeu alternativo deste mesmo jogo de plataforma no Parque Jellystone.",
+      "type": "series"
+    },
+    {
+      "game": "The Flintstones",
+      "reason_en": "Another classic Hanna-Barbera cartoon transformed into a colorful SNES platformer.",
+      "reason_pt": "Outro desenho clássico da Hanna-Barbera transformado em plataforma colorido no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Yogi Bear",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Square",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "An approachable entry-level Final Fantasy adventure packed with Zelda-style field tools, visible monsters, and an unexpectedly fierce rock soundtrack.",
+  "hook_pt": "Um Final Fantasy acessível feito sob medida para iniciantes, com ferramentas de exploração, inimigos visíveis e uma trilha sonora de rock surpreendente.",
+  "id": "snes_final_fantasy_mystic_quest",
+  "player_en": "Retro players fondly revisit it as a charming weekend RPG with catchy battle themes and evolving monster sprites that show battle damage.",
+  "player_pt": "Jogadores retrô o revisitam com carinho como um RPG leve de fim de semana, destacando as músicas empolgantes e os sprites dos monstros que mudam conforme sofrem dano.",
+  "pub": "Square",
+  "reception_en": "Contemporary reviewers appreciated its accessibility for newcomers, while seasoned RPG fans found the simplified two-character combat too linear and easy.",
+  "reception_pt": "Analistas da época valorizaram a acessibilidade para novatos, enquanto veteranos de RPG acharam o combate simplificado de dois personagens linear e fácil demais.",
+  "release_date": "1992-10-05",
+  "sources": "Libretro DB · Wikipedia (Final Fantasy Mystic Quest)",
+  "story_en": "Created by Square specifically to introduce Western audiences to Japanese RPGs, Final Fantasy Mystic Quest debuted in North America in 1992 before reaching Europe and Japan. Players guide Benjamin through four crystal-themed regions using axes, bombs, and claws to solve dungeon obstacles while fighting visible enemies on the map.",
+  "story_pt": "Criado pela Square especialmente para apresentar os RPGs japoneses ao público ocidental, Final Fantasy Mystic Quest estreou na América do Norte em 1992 antes de chegar à Europa e ao Japão. Você controla Benjamin por quatro regiões ligadas aos cristais, usando machados, bombas e garras para superar obstáculos e enfrentar monstros visíveis no mapa.",
+  "trivia_en": "Composer Ryuji Sasai gave the game a heavy rock and synth score that remains one of the most celebrated sleeper soundtracks on the SNES.",
+  "trivia_pt": "O compositor Ryuji Sasai criou uma trilha sonora marcada por guitarras e sintetizadores pesados que segue entre as mais elogiadas e subestimadas do SNES.",
+  "x_to_y": [
+    {
+      "game": "Final Fantasy II (IV)",
+      "reason_en": "When you are ready to step up to a deeper, story-driven SNES Final Fantasy with full party management.",
+      "reason_pt": "Para dar o próximo passo rumo a um Final Fantasy de SNES mais profundo, focado em narrativa e grupo completo.",
+      "type": "series"
+    },
+    {
+      "game": "Secret of Mana",
+      "reason_en": "Another colorful Square SNES RPG that blends approachable fantasy exploration with unforgettable music.",
+      "reason_pt": "Outro RPG colorido da Square no SNES que combina exploração fantástica acessível com uma trilha sonora inesquecível.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lufia & the Fortress of Doom",
+      "reason_en": "A classic early-1990s SNES RPG offering straightforward turn-based battles and traditional dungeon crawling.",
+      "reason_pt": "Um RPG clássico do início dos anos 90 no SNES com combates por turnos diretos e exploração tradicional de masmorras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Final Fantasy - Mystic Quest",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

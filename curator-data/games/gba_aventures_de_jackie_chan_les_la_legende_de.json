@@ -1,0 +1,36 @@
+{
+  "dev": "Torus Games",
+  "genre": "Beat'em Up",
+  "hook_en": "Channel the Twelve Talismans and brawl past Dark Hand thugs as Jackie Chan in this punchy 2001 GBA beat-'em-up.",
+  "hook_pt": "Canalize os Doze Talismãs e enfrente capangas da Mão Negra com Jackie Chan neste ágil beat 'em up de 2001 para GBA.",
+  "id": "gba_aventures_de_jackie_chan_les_la_legende_de",
+  "player_en": "Retro action fans regard Legend of the Darkhand as one of the surprisingly solid early licensed beat-'em-ups on GBA, loving how each talisman transforms Jackie's moveset.",
+  "player_pt": "Fãs de ação retrô consideram Legend of the Darkhand um dos beat 'em ups licenciados mais divertidos do início do GBA, adorando como cada talismã altera as habilidades de Jackie.",
+  "pub": "Activision",
+  "reception_en": "Critics gave the game generally favorable to mixed-positive feedback, praising its vibrant animation and clever talisman mechanics while noting relatively short levels and simple AI.",
+  "reception_pt": "A crítica deu avaliações geralmente positivas a mistas, elogiando a animação vibrante e a mecânica criativa dos talismãs, embora apontando fases curtas e IA simples.",
+  "sources": "Libretro DB",
+  "story_en": "Released in French territories as Les Aventures de Jackie Chan: La Légende de la Main Noire (and in English as Jackie Chan Adventures: Legend of the Darkhand), this 2001 GBA brawler was developed by Australian studio Torus Games and published by Activision. Inspired by the hit animated series, Jackie journeys to recover the magical Twelve Talismans before Valmont and Shendu's Dark Hand syndicate can claim them. Every talisman unlocked grants Jackie distinct powers—from levitation to laser eyes—to break through enemies and secrets.",
+  "story_pt": "Lançado na França como Les Aventures de Jackie Chan: La Légende de la Main Noire (e em inglês como Jackie Chan Adventures: Legend of the Darkhand), este beat 'em up de 2001 foi desenvolvido pelo estúdio australiano Torus Games e publicado pela Activision. Inspirado na famosa série animada, o jogo acompanha Jackie na busca pelos Doze Talismãs mágicos contra o sindicato da Mão Negra, com cada talismã liberando poderes distintos para combate e exploração.",
+  "trivia_en": "Australian developer Torus Games became a prolific GBA specialist, crafting dozens of licensed handheld action games across the console's lifespan.",
+  "trivia_pt": "O estúdio australiano Torus Games tornou-se um especialista prolífico no GBA, assinando dezenas de jogos de ação licenciados ao longo da vida do portátil.",
+  "x_to_y": [
+    {
+      "game": "Double Dragon Advance (GBA)",
+      "reason_en": "Delivers classic belt-scrolling street brawling with tight, crisp GBA combat.",
+      "reason_pt": "Entrega pancadaria clássica de rua com combate afiado e responsivo no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles (GBA, 2003)",
+      "reason_en": "Pairs cartoon martial-arts flair with crisp side-scrolling beat-'em-up stages.",
+      "reason_pt": "Combina artes marciais de desenho animado com fases afiadas de pancadaria lateral.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Aventures de Jackie Chan, Les - La Legende de la Main Noire",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

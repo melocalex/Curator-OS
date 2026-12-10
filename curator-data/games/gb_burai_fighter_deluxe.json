@@ -1,0 +1,42 @@
+{
+  "dev": "Kindle Imagine Develop (KID)",
+  "genre": "Shoot'em Up",
+  "hook_en": "Lock your aim in eight directions and survive relentless alien waves in this punchy handheld shoot 'em up.",
+  "hook_pt": "Trave sua mira em oito direções e sobreviva a ondas alienígenas implacáveis neste intenso shoot 'em up portátil.",
+  "id": "gb_burai_fighter_deluxe",
+  "player_en": "Shmup enthusiasts celebrate its crisp eight-way firing lock and intense boss fights that feel remarkably big for an early Game Boy cart.",
+  "player_pt": "Fãs de jogos de nave celebram a trava de tiro em oito direções e os chefes intensos que parecem grandiosos para um cartucho inicial de Game Boy.",
+  "pub": "Taxan USA Corp. / Taito / Nintendo",
+  "reception_en": "Well regarded by handheld critics for packing authentic console-style shoot 'em up intensity, smooth scrolling, and fierce challenge onto the Game Boy.",
+  "reception_pt": "Bem avaliado pela crítica portátil por entregar intensidade de shoot 'em up de console, rolagem fluida e desafio feroz no Game Boy.",
+  "sources": "Libretro DB · Wikipedia (Burai Fighter)",
+  "story_en": "Developed by KID and released in 1990—nearly alongside the NES original—Burai Fighter Deluxe adapts the multi-directional space shooter for Nintendo's monochrome handheld. Players pilot a lone armored space soldier against the cybernetic Burai horde, rotating freely and holding down the fire button to lock aiming angles while weaving through tight corridors. Three distinct weapons—Laser, Missile, and Ring—plus a screen-clearing Cobalt Bomb give pilots firepower to match the relentless enemy swarms.",
+  "story_pt": "Desenvolvido pela KID e lançado em 1990 — quase junto com o original de NES —, Burai Fighter Deluxe adapta o jogo de tiro espacial multidirecional para o portátil monocromático da Nintendo. O jogador controla um soldado espacial solitário contra a horda cibernética Burai, girando livremente e travando o ângulo de disparo enquanto desvia por corredores estreitos. Três armas — Laser, Míssil e Anel — além da bomba Cobalt garantem poder de fogo contra enxames implacáveis.",
+  "trivia_en": "In North America, the Game Boy version actually shipped alongside—and in Japan even beat—the NES release by nearly a month, making it far more than a late afterthought port.",
+  "trivia_pt": "No Japão, a versão de Game Boy chegou às lojas quase um mês antes da edição de Famicom/NES, mostrando que foi desenvolvida em paralelo e não como um simples port tardio.",
+  "x_to_y": [
+    {
+      "game": "Burai Fighter (NES)",
+      "reason_en": "The 8-bit console sibling featuring color stages and higher-difficulty Ace and Ultimate modes.",
+      "reason_pt": "O irmão de console de 8 bits com fases coloridas e modos de dificuldade ainda mais extremos.",
+      "type": "series"
+    },
+    {
+      "game": "R-Type (GB)",
+      "reason_en": "Delivers similarly punishing handheld horizontal shooter precision and memorable mechanical bosses.",
+      "reason_pt": "Entrega precisão punitiva semelhante nos tiros horizontais do portátil e chefes mecânicos memoráveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nemesis (GB)",
+      "reason_en": "Konami's crisp Game Boy Gradius entry packed with customizable ship upgrades and fast arcade action.",
+      "reason_pt": "A entrada portátil de Gradius pela Konami no Game Boy, cheia de melhorias personalizáveis e ação rápida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Burai Fighter Deluxe",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

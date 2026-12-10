@@ -1,0 +1,37 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Platform",
+  "hook_en": "Descend into the claustrophobic caverns of planet SR388 as Samus Aran to hunt down every last Metroid in this atmospheric classic.",
+  "hook_pt": "Desça às cavernas claustrofóbicas do planeta SR388 como Samus Aran para exterminar os últimos Metroids neste clássico atmosférico.",
+  "id": "gb_metroid_ii_return_of_samus",
+  "player_en": "Fans admire its eerie isolation, iconic Spider Ball and Space Jump debuts, and unforgettable finale—even if the lack of an in-game map makes navigation tough.",
+  "player_pt": "Fãs admiram o clima solitário e tenso, a estreia da Spider Ball e do Space Jump e o desfecho inesquecível — embora a falta de mapa exija atenção.",
+  "pub": "Nintendo",
+  "reception_en": "Received favorably at launch for bringing expansive sci-fi exploration to the Game Boy, later gaining even deeper respect as a vital bridge to Super Metroid.",
+  "reception_pt": "Bem recebido no lançamento por levar exploração sci-fi ambiciosa ao Game Boy, conquistando respeito ainda maior ao servir de ponte direta para Super Metroid.",
+  "release_date": "1991-11-01",
+  "sources": "Libretro DB · Wikipedia (Metroid II: Return of Samus)",
+  "story_en": "Directed by Hiroji Kiyotake and developed by Nintendo R&D1, Metroid II: Return of Samus arrived in late 1991 as the second chapter in Samus Aran's saga. Tasked with exterminating the Metroid species on their homeworld SR388, Samus delves deeper underground as earthquakes clear lava barriers, facing increasingly ferocious Metroid evolutions before discovering a lone hatchling.",
+  "story_pt": "Dirigido por Hiroji Kiyotake e desenvolvido pela Nintendo R&D1, Metroid II: Return of Samus chegou no fim de 1991 como o segundo capítulo da saga de Samus Aran. Encarregada de eliminar os Metroids em seu planeta natal SR388, Samus explora galerias cada vez mais profundas enquanto terremotos drenam a lava, enfrentando evoluções ferozes até encontrar uma larva recém-nascida.",
+  "trivia_en": "Metroid II introduced Samus's signature oversized Varia Suit shoulder pads—originally designed so players could visually distinguish upgrades on the Game Boy's monochrome LCD screen—as well as the iconic Space Jump and Spider Ball.",
+  "trivia_pt": "Metroid II estreou as icônicas ombreiras largas da Varia Suit — criadas para destacar o upgrade na tela monocromática do Game Boy — além das habilidades Space Jump e Spider Ball.",
+  "x_to_y": [
+    {
+      "game": "Super Metroid",
+      "reason_en": "Picks up immediately from Metroid II's ending with lush 16-bit atmosphere and an automap.",
+      "reason_pt": "Continua exatamente do final de Metroid II com atmosfera 16-bit impecável e mapa automático.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania II: Belmont's Revenge",
+      "reason_en": "Matches its moody 1991 Game Boy action craftsmanship and memorable soundtrack.",
+      "reason_pt": "Iguala o capricho técnico de ação no Game Boy de 1991 e a trilha sonora memorável.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Metroid II - Return of Samus",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

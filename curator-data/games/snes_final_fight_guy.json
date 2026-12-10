@@ -1,0 +1,43 @@
+{
+  "dev": "Capcom",
+  "genre": "Beat'em Up",
+  "hook_en": "Fast-fisted ninja Guy steps into the SNES spotlight in a rare revised edition packed with bonus items and rebalanced action.",
+  "hook_pt": "O veloz ninja Guy assume o protagonismo no SNES nesta rara edição revisada cheia de itens bônus e combate rebalanceado.",
+  "id": "snes_final_fight_guy",
+  "player_en": "Retro collectors prize it as a Blockbuster rental piece, while players love Guy's snappy four-hit combos and wall-jump kicks.",
+  "player_pt": "Colecionadores valorizam sua origem nas locadoras Blockbuster, enquanto jogadores adoram os combos rápidos de quatro golpes e o salto na parede de Guy.",
+  "pub": "Capcom",
+  "reception_en": "Reviewers enjoyed having Guy finally playable on SNES with tighter difficulty balance, though many pointed out that two-player co-op was still missing.",
+  "reception_pt": "Críticos aprovaram finalmente poder jogar com Guy no SNES e o equilíbrio ajustado da dificuldade, embora muitos tenham ressaltado que o modo cooperativo continuava ausente.",
+  "release_date": "1992-03-20",
+  "sources": "Libretro DB · Wikipedia (Final Fight (video game))",
+  "story_en": "Issued in 1992 as an updated companion to the original SNES Final Fight, Final Fight Guy swaps Cody out of the roster so fans can play as agile Bushinryu ninja Guy alongside Mayor Haggar. It also adds extra difficulty settings and bonus invincibility/extra-life items scattered across Metro City, though the Industrial Area stage and two-player mode remain absent.",
+  "story_pt": "Lançado em 1992 como uma revisão do Final Fight original de SNES, Final Fight Guy substitui Cody por Guy, o ágil ninja do estilo Bushinryu, ao lado do prefeito Haggar. Também adiciona novos níveis de dificuldade e itens extras de invencibilidade e vidas por Metro City, embora a Área Industrial e o modo para dois jogadores sigam de fora.",
+  "trivia_en": "In North America, the cartridge was released in tiny numbers exclusively as a rental-only title through Blockbuster Video stores in 1994.",
+  "trivia_pt": "Na América do Norte, o cartucho teve tiragem minúscula e foi distribuído exclusivamente para locação nas lojas Blockbuster Video em 1994.",
+  "x_to_y": [
+    {
+      "game": "Final Fight",
+      "reason_en": "The base SNES version if you want to play with Cody's street-brawling style instead of Guy.",
+      "reason_pt": "A versão original de SNES para quem prefere o estilo de briga de rua do Cody no lugar do Guy.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight 3",
+      "reason_en": "Brings Guy back together with Haggar—plus two-player co-op and expanded special moves.",
+      "reason_pt": "Reúne novamente Guy e Haggar — agora com modo cooperativo e golpes especiais expandidos.",
+      "type": "series"
+    },
+    {
+      "game": "Captain Commando",
+      "reason_en": "Another Capcom CPS-1 arcade brawler ported to SNES with fast ninja-like heroes and weapon pickups.",
+      "reason_pt": "Outro beat 'em up de fliperama da Capcom adaptado para o SNES com heróis ágeis e armas coletáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Final Fight Guy",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

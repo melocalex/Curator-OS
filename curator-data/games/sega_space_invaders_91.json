@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Shooter",
+  "hook_en": "Taito's 1978 arcade icon storms the 16-bit era with scrolling backdrops, boss fights, and explosive power-ups.",
+  "hook_pt": "O ícone dos fliperamas de 1978 ganha vida nova nos 16 bits, com cenários em movimento, chefes e disparos especiais.",
+  "id": "sega_space_invaders_91",
+  "player_en": "Fans appreciate how it preserves classic wave-clearing rhythm while spicing up the formula with varied weapons and vibrant 16-bit stages.",
+  "player_pt": "Fãs elogiam como o jogo mantém o ritmo clássico das hordas originais enquanto renova a fórmula com armas variadas e fases coloridas em 16 bits.",
+  "pub": "Taito",
+  "reception_en": "Seen as a solid, faithful modernization of Space Invaders that gave Genesis owners a punchy arcade update without straying from its roots.",
+  "reception_pt": "Recebido como uma modernização fiel e competente de Space Invaders, entregando uma atualização ágil de fliperama sem trair suas origens.",
+  "sources": "Libretro DB · Wikipedia (Space Invaders) · Wikipedia PT",
+  "story_en": "Building on Taito's landmark 1978 fixed shooter, Space Invaders '91 (originally Space Invaders 90 in Japan) brought the alien armada onto the Sega Genesis with full 16-bit flair. Players still defend against descending rows of invaders, but now weave across scrolling worlds packed with power-up capsules, destructible hazards, and towering bosses. It translated the arcade revival of Majestic Twelve into a brisk home console showcase.",
+  "story_pt": "Partindo do histórico shooter fixo de 1978 da Taito, Space Invaders '91 (lançado no Japão como Space Invaders 90) levou a armada alienígena para o Mega Drive em pleno estilo 16 bits. Você continua segurando o avanço das fileiras inimigas, mas agora atravessa fases com rolagem de tela cheias de cápsulas de poder, obstáculos destrutíveis e chefes gigantes. O título adaptou o espírito da revitalização arcade para uma experiência direta nos consoles caseiros.",
+  "trivia_en": "Although titled Space Invaders '91 in North America, the Japanese Mega Drive release arrived in September 1990 as Space Invaders 90.",
+  "trivia_pt": "Embora tenha chegado à América do Norte como Space Invaders '91, a versão japonesa de Mega Drive saiu em setembro de 1990 com o nome Space Invaders 90.",
+  "x_to_y": [
+    {
+      "game": "Space Invaders",
+      "reason_en": "Experience Tomohiro Nishikado's original 1978 arcade phenomenon that started it all.",
+      "reason_pt": "Conheça o fenômeno original de 1978 criado por Tomohiro Nishikado que deu origem a tudo.",
+      "type": "series"
+    },
+    {
+      "game": "Galaga",
+      "reason_en": "Another golden-age fixed shooter favorite built around crisp alien formations and risk-reward shooting.",
+      "reason_pt": "Outro clássico absoluto de tiro fixo com formações alienígenas marcantes e ação de risco e recompensa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Space Invaders '91",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

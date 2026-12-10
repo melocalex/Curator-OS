@@ -1,0 +1,36 @@
+{
+  "dev": "JV Games",
+  "genre": "Shooter",
+  "hook_en": "Blast alien invaders down metallic corridors in one of the very first 3D first-person shooters ever built for GBA.",
+  "hook_pt": "Enfrente invasores alienígenas por corredores metálicos em um dos primeiros jogos de tiro 3D em primeira pessoa lançados para GBA.",
+  "id": "gba_back_track",
+  "player_en": "Retro historians view Back Track as an intriguing time capsule of early GBA ambition—rough around the edges, yet noteworthy for proving 3D corridor shooters could boot on launch-year hardware.",
+  "player_pt": "Historiadores retrô veem Back Track como uma cápsula do tempo curiosa da ambição inicial no GBA — áspero nos detalhes, mas marcante por provar que FPS 3D rodavam já no primeiro ano do portátil.",
+  "pub": "Telegames",
+  "reception_en": "Reviews were mostly negative to mixed, crediting the early portable 3D novelty while criticizing repetitive textures, stiff turning, and unremarkable alien combat compared to Doom.",
+  "reception_pt": "As críticas foram em maioria negativas a mistas, reconhecendo o mérito técnico pioneiro do 3D portátil, mas apontando texturas repetitivas, rotação travada e combates pouco empolgantes frente a Doom.",
+  "sources": "Libretro DB · Wikipedia (Back Track)",
+  "story_en": "Developed by JV Games and published by Telegames for the Game Boy Advance in 2001, Back Track holds a footnote in handheld history alongside Doom as the platform's first wave of 3D first-person shooters. Armed with sci-fi blasters, players navigate maze-like corridors to rescue human hostages and repel an alien threat. A Windows edition later followed in the early 2000s.",
+  "story_pt": "Desenvolvido pela JV Games e publicado pela Telegames para Game Boy Advance em 2001, Back Track ocupa um espaço curioso na história do portátil ao lado de Doom como parte da primeira leva de FPS 3D do sistema. Armado com blasters futuristas, o jogador percorre corredores labirínticos para resgatar reféns humanos e conter uma invasão alienígena, ganhando também uma versão para Windows pouco depois.",
+  "trivia_en": "Back Track actually beat several higher-profile shooters to store shelves in 2001, giving GBA owners an early taste of Doom-style corridor action before the year's end.",
+  "trivia_pt": "Back Track chegou às prateleiras ainda em 2001 antes de concorrentes mais famosos, oferecendo aos donos de GBA um gostinho pioneiro de ação 3D em corredores logo no ano de estreia.",
+  "x_to_y": [
+    {
+      "game": "Doom (GBA)",
+      "reason_en": "Co-pioneered 3D first-person shooting on GBA in 2001 with iconic demon-slaying action.",
+      "reason_pt": "Dividiu com Back Track o pioneirismo dos FPS no GBA em 2001 com sua ação clássica.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ice Nine (GBA)",
+      "reason_en": "Demonstrates how far GBA corridor shooters evolved later in the handheld's lifecycle.",
+      "reason_pt": "Mostra o quanto os jogos de tiro em primeira pessoa evoluíram nos anos seguintes do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Back Track",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

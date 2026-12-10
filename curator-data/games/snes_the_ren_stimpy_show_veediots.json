@@ -1,0 +1,36 @@
+{
+  "dev": "Gray Matter",
+  "genre": "Platform",
+  "hook_en": "Bounce, slap, and stumble through four bizarre episodes—from Stimpy's stomach to outer space—in Ren & Stimpy's debut SNES outing.",
+  "hook_pt": "Pule, estapeie e tropece por quatro episódios bizarros — do estômago de Stimpy ao espaço sideral — na estreia de Ren & Stimpy no SNES.",
+  "id": "snes_the_ren_stimpy_show_veediots",
+  "player_en": "90s animation fans remember its gross-out backgrounds and goofy sound effects fondly, even if its awkward platforming tests players' patience.",
+  "player_pt": "Fãs da animação dos anos 90 lembram com nostalgia dos cenários grotescos e efeitos sonoros cômicos, ainda que os saltos travados testem a paciência.",
+  "pub": "THQ",
+  "reception_en": "Launched in 1993, it received mixed-to-positive marks for nailing the show's surreal visual style while stumbling with tricky controls and repetition.",
+  "reception_pt": "Lançado em 1993, recebeu notas medianas por acertar em cheio no estilo visual surreal do programa, mas tropeçar em controles duros e repetição.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Gray Matter and published by THQ in 1993, The Ren & Stimpy Show: Veediots! was the duo's first 16-bit adventure. Modeled directly on fan-favorite episodes—including \"In the Army,\" \"Stimpy's Invention,\" and \"Space Madness\"—it turns iconic gags into side-scrolling stages packed with hazards, collectibles, and grotesque visual flourishes.",
+  "story_pt": "Desenvolvido pela Gray Matter e publicado pela THQ em 1993, The Ren & Stimpy Show: Veediots! foi a primeira aventura da dupla em 16-bit. Baseado diretamente em episódios famosos — como \"In the Army\", \"Stimpy's Invention\" e \"Space Madness\" — transforma piadas icônicas da série em fases laterais cheias de perigos e detalhes grotescos.",
+  "trivia_en": "In the \"Stimpy's Invention\" stage, players actually venture inside Stimpy's own digestive tract, dodging stray hairballs and stomach hazards.",
+  "trivia_pt": "Na fase inspirada em \"Stimpy's Invention\", o jogador literalmente explora o interior do estômago de Stimpy desviando de bolas de pelo e perigos digestivos.",
+  "x_to_y": [
+    {
+      "game": "The Ren & Stimpy Show - Fire Dogs",
+      "reason_en": "Continues the Nickelodeon cartoon adaptation line with chaotic firehouse action.",
+      "reason_pt": "Dá sequência à linha de adaptações do desenho no SNES com ação caótica no quartel de bombeiros.",
+      "type": "series"
+    },
+    {
+      "game": "Animaniacs",
+      "reason_en": "Another '90s cartoon-licensed SNES platformer bursting with slapstick animation and show references.",
+      "reason_pt": "Outro jogo de plataforma licenciado dos anos 90 no SNES cheio de humor pastelão e referências à TV.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Ren & Stimpy Show - Veediots!",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

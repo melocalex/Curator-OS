@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Racing",
+  "hook_en": "Take Nigel Mansell's IndyCar onto blistering ovals and twisty road courses with full garage tuning and split-screen duels.",
+  "hook_pt": "Leve o IndyCar de Nigel Mansell a ovais velozes e circuitos mistos sinuosos com ajustes de garagem e duelos em tela dividida.",
+  "id": "snes_nigel_mansell_indycar",
+  "player_en": "Fans appreciate the authentic CART track lineup and car setup sliders, noting it feels best once you dial in steering sensitivity.",
+  "player_pt": "Fãs apreciam a lista autêntica de pistas da CART e os ajustes do carro, destacando que o jogo brilha após calibrar a sensibilidade da direção.",
+  "pub": "Acclaim",
+  "reception_en": "Viewed as a solid console IndyCar sim whose two-player mode and championship license helped offset modest frame rates.",
+  "reception_pt": "Visto como um simulador sólido da IndyCar em console, em que o modo para dois jogadores e a licença oficial compensavam a taxa de quadros modesta.",
+  "sources": "Libretro DB",
+  "story_en": "Cataloged under the shortened title Nigel Mansell IndyCar, this 1994 SNES racer corresponds to Gremlin Interactive and Acclaim's Newman/Haas IndyCar featuring Nigel Mansell. Players jump into the cockpit during Mansell's historic rookie-championship CART season, tweaking gear ratios, downforce, and tire compounds. Single races, full-season championships, and split-screen multiplayer test both drafting reflexes and braking precision.",
+  "story_pt": "Catalogado pelo título abreviado Nigel Mansell IndyCar, este jogo de corrida de 1994 para SNES corresponde a Newman/Haas IndyCar featuring Nigel Mansell, da Gremlin Interactive e Acclaim. O jogador assume o volante na histórica temporada em que Mansell foi campeão estreante da CART, ajustando marchas, aerodinâmica e pneus. Corridas avulsas, campeonato completo e tela dividida testam reflexos no vácuo e freadas precisas.",
+  "trivia_en": "The cartridge lets players race on three distinct track types—superspeedways, permanent road courses, and tight street circuits—each requiring custom setups.",
+  "trivia_pt": "O cartucho permite correr em três tipos distintos de pista — superovais, autódromos mistos e circuitos de rua —, cada qual exigindo acertos próprios.",
+  "x_to_y": [
+    {
+      "game": "Newman Haas IndyCar featuring Nigel Mansell",
+      "reason_en": "Full-title catalog listing of the same 1994 CART racing release.",
+      "reason_pt": "Listagem com o título completo do mesmo lançamento de corrida da CART de 1994.",
+      "type": "series"
+    },
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Gremlin's earlier Formula One game starring Nigel Mansell on SNES.",
+      "reason_pt": "O jogo anterior de Fórmula 1 da Gremlin estrelado por Nigel Mansell no SNES.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Nigel Mansell IndyCar",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

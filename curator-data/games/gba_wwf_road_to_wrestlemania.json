@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Sports",
+  "hook_en": "Bring Attitude-era superstars to the pocket ring with finishers, cage matches, and championship drama on GBA.",
+  "hook_pt": "Leve os astros da Attitude Era ao ringue portátil com finalizações, lutas em jaula e drama de cinturão no GBA.",
+  "id": "gba_wwf_road_to_wrestlemania",
+  "player_en": "Retro wrestling fans remember it fondly as the Game Boy Advance's inaugural WWF title, nostalgic for its Attitude-era roster and isometric sprite ring.",
+  "player_pt": "Fãs retrô lembram com carinho do título por inaugurar a WWF no Game Boy Advance, trazendo o elenco da Attitude Era em ringue isométrico.",
+  "pub": "THQ",
+  "reception_en": "Critics gave the game mixed-to-decent marks at launch, welcoming the franchise's arrival on GBA while pointing out stiff animations and repetitive grapple mechanics.",
+  "reception_pt": "A crítica deu recepção mista a razoável no lançamento, celebrando a estreia da franquia no GBA, mas apontando animações rígidas e agarrões repetitivos.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Natsume and published by THQ in late 2001, WWF: Road to WrestleMania brought World Wrestling Federation action to the Game Boy Advance for the first time. Players choose from Attitude-era icons like Stone Cold Steve Austin, The Rock, and The Undertaker to battle through singles, tag-team, cage, and championship modes.",
+  "story_pt": "Desenvolvido pela Natsume e publicado pela THQ no fim de 2001, WWF: Road to WrestleMania levou a ação da World Wrestling Federation pela primeira vez ao Game Boy Advance. O jogador escolhe ícones como Stone Cold Steve Austin, The Rock e The Undertaker para disputar lutas individuais, de duplas, em jaula e torneios pelo título.",
+  "trivia_en": "Natsume—far better known for Harvest Moon—handled THQ's handheld WWE wrestling lineup on GBA for several consecutive installments.",
+  "trivia_pt": "A Natsume — muito mais famosa por Harvest Moon — cuidou de vários jogos portáteis de luta livre da THQ no GBA em sequência.",
+  "x_to_y": [
+    {
+      "game": "WWE Road to WrestleMania X8",
+      "reason_en": "Direct 2002 sequel adding brand-split era superstars and extra match stipulations.",
+      "reason_pt": "Sequência direta de 2002 que adiciona astros da nova era da WWE e mais tipos de combate.",
+      "type": "series"
+    },
+    {
+      "game": "Fire Pro Wrestling",
+      "reason_en": "Delivers deep, timing-based handheld grappling revered by retro wrestling purists.",
+      "reason_pt": "Entrega luta livre portátil profunda e baseada em tempo preciso, adorada pelos puristas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "WWF - Road to WrestleMania",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

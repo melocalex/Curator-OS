@@ -1,0 +1,42 @@
+{
+  "dev": "EA Creative Development",
+  "genre": "Sports",
+  "hook_en": "Take all 27 NBA squads through an 82-game season in EA's final side-scrolling NBA Playoffs sequel before NBA Live arrived.",
+  "hook_pt": "Leve todos os 27 times da NBA por uma temporada de 82 jogos no capítulo final da série antes da chegada de NBA Live.",
+  "id": "snes_nba_showdown",
+  "player_en": "Old-school hoops fans remember its full 82-game season mode and signature player moves as a bridge between classic Bulls vs. Blazers and NBA Live.",
+  "player_pt": "Fãs das antigas lembram da temporada completa de 82 jogos e dos movimentos exclusivos como ponte entre Bulls vs. Blazers e a era NBA Live.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics praised NBA Showdown for adding full-league 82-game seasons and signature animations over Bulls vs. Blazers, though its side-view perspective would soon be eclipsed by NBA Live 95.",
+  "reception_pt": "A crítica elogiou NBA Showdown por acrescentar temporadas completas de 82 jogos e animações exclusivas frente a Bulls vs. Blazers, embora sua câmera lateral logo fosse superada por NBA Live 95.",
+  "sources": "Libretro DB · Wikipedia (NBA Showdown (video game))",
+  "story_en": "Developed by EA Creative Development and published by EA Sports in 1993, NBA Showdown served as the fifth and final entry in the NBA Playoffs lineage following Bulls vs. Blazers. Expanding beyond playoff brackets, it included all 27 NBA teams, full 82-game seasons, and star signature moves before EA transitioned to NBA Live.",
+  "story_pt": "Desenvolvido pela EA Creative Development e publicado pela EA Sports em 1993, NBA Showdown foi o quinto e último capítulo da linhagem NBA Playoffs após Bulls vs. Blazers. Indo além do mata-mata, reuniu os 27 times da liga, temporada completa de 82 jogos e movimentos assinatura dos craques antes da transição para NBA Live.",
+  "trivia_en": "Though NBA Showdown landed on SNES in 1993, its Sega Genesis sibling arrived slightly later as NBA Showdown '94.",
+  "trivia_pt": "Embora NBA Showdown tenha saído no SNES em 1993, sua versão irmã de Mega Drive chegou pouco depois rebatizada como NBA Showdown '94.",
+  "x_to_y": [
+    {
+      "game": "NBA Live 95",
+      "reason_en": "The direct 1994 successor that replaced Showdown's side view with isometric courts.",
+      "reason_pt": "O sucessor direto de 1994 que trocou a visão lateral pela quadra isométrica.",
+      "type": "series"
+    },
+    {
+      "game": "Bulls vs. Blazers and the NBA Playoffs",
+      "reason_en": "The iconic 1992 EA predecessor that set the template for signature star dunks.",
+      "reason_pt": "O icônico antecessor de 1992 da EA que consagrou as enterradas assinatura dos astros.",
+      "type": "series"
+    },
+    {
+      "game": "NBA All-Star Challenge",
+      "reason_en": "Another 1993 SNES basketball snapshot featuring classic early-90s NBA legends.",
+      "reason_pt": "Outro retrato do basquete de 1993 no SNES com lendas do início dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "NBA Showdown",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

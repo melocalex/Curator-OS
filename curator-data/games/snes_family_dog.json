@@ -1,0 +1,37 @@
+{
+  "dev": "Imagineering",
+  "genre": "Action",
+  "hook_en": "Lead a scruffy, silent mutt across chaotic neighborhood perils in this slapstick platformer based on the animated series.",
+  "hook_pt": "Guie um vira-lata atrapalhado por perigos suburbanos nesta aventura cartunesca baseada na série animada.",
+  "id": "snes_family_dog",
+  "player_en": "Remembered mostly by 90s animation buffs as a challenging, quirky licensed platformer with expressive dog animations.",
+  "player_pt": "Lembrado sobretudo por fãs de animação dos anos 90 como um título licenciado difícil e curioso com animações expressivas do cãozinho.",
+  "pub": "Malibu Games",
+  "reception_en": "Met with mixed-to-critical reviews for unforgiving hit detection and repetitive stages, despite faithfully capturing the cartoon's quirky look.",
+  "reception_pt": "Recebeu críticas mistas a negativas pela detecção de colisões punitiva e fases repetitivas, apesar de capturar bem o estilo peculiar da animação.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Imagineering and published by Malibu Games in 1993, Family Dog adapts the short-lived prime-time animated comedy produced by Steven Spielberg and Tim Burton. Playing as the Binsford family's perpetually put-upon bull terrier, you dodge angry neighbors, dogcatchers, and wild hazards across backyard, mall, and forest stages.",
+  "story_pt": "Desenvolvido pela Imagineering e publicado pela Malibu Games em 1993, Family Dog adapta a comédia animada produzida por Steven Spielberg e Tim Burton. No controle do sofrido bull terrier da família Binsford, o jogador desvia de vizinhos furiosos, carrocinhas e perigos por quintais, shoppings e florestas.",
+  "trivia_en": "The Family Dog character originally debuted as a celebrated 1987 episode of Spielberg's Amazing Stories anthology directed by Brad Bird.",
+  "trivia_pt": "O personagem Family Dog estreou originalmente em 1987 como um episódio elogiado da série Amazing Stories de Spielberg, dirigido por Brad Bird.",
+  "x_to_y": [
+    {
+      "game": "The Simpsons: Bart's Nightmare",
+      "reason_en": "Another Imagineering-developed 1990s TV cartoon platformer packed with slapstick hazards.",
+      "reason_pt": "Outro jogo de plataforma de desenho animado dos anos 90 feito pela Imagineering cheio de armadilhas cômicas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ren & Stimpy Show: Veediots!",
+      "reason_en": "Matches its offbeat early-90s animated TV humor and chaotic platforming energy.",
+      "reason_pt": "Combina com o humor excêntrico da TV animada do início dos anos 90 e a energia caótica de plataforma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Family Dog",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

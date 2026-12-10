@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Shooter",
+  "hook_en": "An obscure, undocumented Mega Drive ROM listing with no verified publisher or official release record.",
+  "hook_pt": "Um registro obscuro e sem documentação de Mega Drive, sem publicadora confirmada ou lançamento oficial registrado.",
+  "id": "sega_super_turret",
+  "player_en": "Mostly seen in exhaustive ROM preservation sets rather than played as part of the mainstream Genesis library.",
+  "player_pt": "Aparece mais em acervos exaustivos de preservação de ROMs do que entre os títulos lembrados pela comunidade do console.",
+  "pub": "Unknown",
+  "reception_en": "No documented critical reviews or historical ratings exist for this obscure catalog item.",
+  "reception_pt": "Não há análises críticas ou avaliações históricas documentadas para este item obscuro de catálogo.",
+  "sources": "Retro catalog metadata",
+  "story_en": "Super turret appears in certain Sega Mega Drive ROM databases without verified developer, publisher, or retail release data. It does not match any licensed Sega Genesis commercial release from the console's active 1988–1998 run. Like similar uncredited listings, it most likely originates from a clone-system mini-game, unlicensed multicart, or small homebrew project.",
+  "story_pt": "Super turret figura em certos bancos de ROMs do Mega Drive sem dados confirmados de desenvolvedora, publicadora ou lançamento comercial. O título não corresponde a nenhum lançamento licenciado durante o ciclo oficial do console (1988–1998). Como outros registros sem créditos, provavelmente vem de minijogos de consoles clones, multijogos não oficiais ou projetos caseiros.",
+  "trivia_en": "Exhaustive retro ROM sets often catalog uncredited clone-console bonus games alongside official cartridges, preserving obscure hardware curiosities.",
+  "trivia_pt": "Acervos completos de preservação retrô costumam catalogar jogos bônus de consoles clones ao lado dos cartuchos oficiais para não perder essas curiosidades.",
+  "x_to_y": [
+    {
+      "game": "Space Invaders '91",
+      "reason_en": "An official Genesis arcade shooter built around holding the line against descending alien waves.",
+      "reason_pt": "Um shooter oficial de Mega Drive focado em defender a linha contra hordas espaciais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Truxton",
+      "reason_en": "Toaplan's iconic Mega Drive vertical shooter packed with fiery firepower and fierce enemy waves.",
+      "reason_pt": "O icônico jogo de nave vertical da Toaplan no Mega Drive, cheio de poder de fogo e ação intensa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Super turret",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

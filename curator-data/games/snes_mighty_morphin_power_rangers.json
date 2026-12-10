@@ -1,0 +1,42 @@
+{
+  "dev": "Natsume",
+  "genre": "Action",
+  "hook_en": "Start out as ordinary teens, morph mid-stage, and pilot the Megazord to crush Rita Repulsa's monsters in style.",
+  "hook_pt": "Comece como adolescentes comuns, morfe no meio da fase e pilote o Megazord para esmagar os monstros de Rita Repulsa em grande estilo.",
+  "id": "snes_mighty_morphin_power_rangers",
+  "player_en": "90s kids and beat 'em up fans rank it among the best Power Rangers games ever made thanks to its crisp Natsume combat and iconic boss battles.",
+  "player_pt": "Crianças dos anos 90 e fãs de beat 'em up colocam o título entre os melhores jogos dos Power Rangers já feitos graças ao combate afiado da Natsume e às lutas de chefes.",
+  "pub": "Natsume",
+  "reception_en": "Critics praised the SNES Power Rangers game for colorful graphics, catchy theme-song chiptunes, and enjoyable two-part stage flow, though some wished for two-player co-op.",
+  "reception_pt": "A crítica elogiou o jogo dos Power Rangers no SNES pelos gráficos coloridos, pela música-tema em chiptune cativante e pela estrutura envolvente das fases, sentindo falta apenas de modo cooperativo.",
+  "sources": "Libretro DB · Wikipedia (Mighty Morphin Power Rangers (video game))",
+  "story_en": "Developed by Natsume and published by Bandai in late 1994 and early 1995, the SNES Mighty Morphin Power Rangers mixes side-scrolling brawling with giant Megazord showdowns. Players pick from Jason, Zack, Billy, Trini, or Kimberly, fighting unmorphed before calling on their Dinozord powers in the second half of each stage.",
+  "story_pt": "Desenvolvido pela Natsume e publicado pela Bandai entre o fim de 1994 e 1995, Mighty Morphin Power Rangers no SNES mistura pancadaria lateral com duelos gigantes de Megazord. Escolhendo entre Jason, Zack, Billy, Trini ou Kimberly, o jogador começa sem uniforme e ativa os poderes Dinozord na segunda metade da fase.",
+  "trivia_en": "Unlike the Genesis version (which was a one-on-one fighting game), the SNES edition is an entirely different beat 'em up/action-platformer built from the ground up by Natsume.",
+  "trivia_pt": "Diferente da edição de Mega Drive (que era um jogo de luta um contra um), a versão de SNES é um título totalmente distinto de ação e pancadaria criado do zero pela Natsume.",
+  "x_to_y": [
+    {
+      "game": "Mighty Morphin Power Rangers - The Movie",
+      "reason_en": "Follows up Natsume's formula with two-player co-op and second-season Rangers.",
+      "reason_pt": "Dá sequência à fórmula da Natsume trazendo modo cooperativo e os Rangers da segunda temporada.",
+      "type": "series"
+    },
+    {
+      "game": "Mighty Morphin Power Rangers - The Fighting Edition",
+      "reason_en": "Takes the giant Megazord clashes and turns them into a dedicated 2D fighter.",
+      "reason_pt": "Transforma os duelos gigantes de Megazord em um jogo de luta 2D dedicado.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "reason_en": "A quintessential 16-bit Saturday-morning TV brawler with punchy action.",
+      "reason_pt": "Um clássico definitivo de pancadaria 16 bits inspirado em sucesso matinal da TV.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mighty Morphin Power Rangers",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "LucasArts",
+  "genre": "Platform",
+  "hook_en": "Pilot six distinct battle mechs—and eject mid-fight to infiltrate enemy bases—in LucasArts' cult 16-bit action gem.",
+  "hook_pt": "Pilote seis mechas distintos — e ejete no meio do combate para infiltrar bases inimigas — nesta pérola cult de ação da LucasArts.",
+  "id": "snes_metal_warriors",
+  "player_en": "Cult action fans revere its pilot-ejection mechanic, destructible environments, and split-screen two-player mech battles.",
+  "player_pt": "Fãs de ação cult reverenciam a mecânica de ejeção do piloto, os cenários destrutíveis e as batalhas de mechas para dois jogadores em tela dividida.",
+  "pub": "Konami",
+  "reception_en": "Metal Warriors received strong critical praise for its graphics, animation, and inventive pilot-and-mech gameplay, though limited distribution made it a sought-after rarity.",
+  "reception_pt": "Metal Warriors recebeu fortes elogios da crítica pelos gráficos, animações e pela mecânica criativa de alternar entre piloto e mecha, embora a tiragem limitada o tenha tornado uma raridade disputada.",
+  "sources": "Libretro DB · Wikipedia (Metal Warriors)",
+  "story_en": "Developed by LucasArts and published by Konami exclusively in North America in 1995, Metal Warriors casts players as Earth defenders piloting agile battle suits against an invading army. Whenever a mech takes heavy damage or hits tight corridors, the pilot can eject with a jetpack and pistol to hijack new machines.",
+  "story_pt": "Desenvolvido pela LucasArts e publicado pela Konami exclusivamente na América do Norte em 1995, Metal Warriors coloca o jogador em trajes de combate contra um exército invasor. Sempre que o mecha sofre danos ou encontra passagens estreitas, o piloto pode ejetar com jetpack e pistola para tomar outras máquinas.",
+  "trivia_en": "Because of its mech gameplay and Konami publishing, Metal Warriors is frequently mistaken for a direct sequel to NCS Corporation's Cybernator, despite having an unrelated developer.",
+  "trivia_pt": "Por conta do gameplay de mechas e do selo da Konami, Metal Warriors é frequentemente confundido com uma sequência direta de Cybernator, apesar de ter sido criado por outro estúdio.",
+  "x_to_y": [
+    {
+      "game": "Cybernator",
+      "reason_en": "The acclaimed 16-bit mech shooter often treated as Metal Warriors' spiritual cousin.",
+      "reason_pt": "O aclamado jogo de mechas 16 bits frequentemente considerado primo espiritual de Metal Warriors.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Front Mission: Gun Hazard",
+      "reason_en": "Shares side-scrolling mech combat where pilots can disembark and swap gear.",
+      "reason_pt": "Compartilha combate lateral de mechas com opção de desembarcar como piloto.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Another inventive SNES action favorite developed by LucasArts.",
+      "reason_pt": "Outro favorito inventivo de ação no SNES desenvolvido pela LucasArts.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Metal Warriors",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

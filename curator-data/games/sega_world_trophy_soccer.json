@@ -1,0 +1,36 @@
+{
+  "dev": "Krisalis Software",
+  "genre": "Sports",
+  "hook_en": "Take to the pitch in fast overhead 16-bit football matches from British studio Krisalis.",
+  "hook_pt": "Entre em campo em partidas ágeis de futebol com visão superior feitas pelo estúdio britânico Krisalis.",
+  "id": "sega_world_trophy_soccer",
+  "player_en": "European retro sports fans appreciate its snappy arcade passing and crisp top-down pitch readability.",
+  "player_pt": "Fãs europeus de esportes retrô elogiam os passes rápidos e a ótima leitura de campo com visão superior.",
+  "pub": "Krisalis Software",
+  "reception_en": "Generally well-received in 1992 as an accessible overhead Genesis football game, before FIFA and Sensible Soccer raised the bar.",
+  "reception_pt": "Bem recebido em 1992 como um futebol acessível de visão superior no Mega Drive, antes de FIFA e Sensible Soccer elevarem o padrão.",
+  "sources": "Libretro DB · Wikipedia (World Trophy Soccer)",
+  "story_en": "Developed by Krisalis Software and released on the Sega Genesis in 1992, World Trophy Soccer reworks European Club Soccer for international competition. Featuring an elevated top-down camera, crisp one-touch passes, and global cup tournaments, it brought fast-paced European computer-style football to 16-bit consoles.",
+  "story_pt": "Desenvolvido pela Krisalis Software e lançado para Mega Drive em 1992, World Trophy Soccer adapta European Club Soccer para disputas entre seleções. Com câmera superior elevada, passes rápidos e torneios globais, o título levou o estilo ágil do futebol de computadores europeus aos 16 bits.",
+  "trivia_en": "The game shared technical roots with Krisalis's Amiga hit Manchester United Europe, tailored to replace club rosters with national teams in North America.",
+  "trivia_pt": "O jogo compartilhava a base técnica do sucesso de Amiga Manchester United Europe, trocando clubes por seleções nacionais na edição norte-americana.",
+  "x_to_y": [
+    {
+      "game": "Sensible Soccer",
+      "reason_en": "The gold standard of fast-paced 16-bit overhead football.",
+      "reason_pt": "O padrão ouro do futebol veloz com câmera superior nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "FIFA International Soccer",
+      "reason_en": "EA's landmark 1993 isometric Genesis soccer hit.",
+      "reason_pt": "O marco isométrico de futebol da EA no Mega Drive em 1993.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "World Trophy Soccer",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

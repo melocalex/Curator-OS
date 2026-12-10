@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action",
+  "hook_en": "Step behind a cyber-armed commando and blast tanks, choppers, and mutants to bits in this explosive Cabal-style arcade shooter.",
+  "hook_pt": "Controle um comando cibernético de costas para a tela e destrua tanques, helicópteros e mutantes nesse tiroteio explosivo.",
+  "id": "SMS_dynamite_duke",
+  "player_en": "Arcade shooter fans love its destructible cover, frantic crosshair dodging, and the satisfying 'Dynamite Punch' when enemies get too close.",
+  "player_pt": "Fãs de tiro arcade adoram os cenários destrutíveis, a esquiva frenética e o 'Soco Dinamite' para esmagar quem chega perto demais.",
+  "pub": "Sega",
+  "reception_en": "Well regarded as a solid 8-bit translation of Seibu Kaihatsu's 1989 arcade gallery shooter, preserving its nonstop pace and chunky bosses.",
+  "reception_pt": "Bem visto como uma boa adaptação 8-bits do fliperama de 1989 da Seibu Kaihatsu, preservando o ritmo frenético e os chefões marcantes.",
+  "sources": "Libretro DB · Wikipedia (Dynamite Duke)",
+  "story_en": "Originally created by Seibu Kaihatsu for arcades in 1989 and converted by Sega for the Master System, Dynamite Duke puts a bionic super-soldier on the front lines against an army of bio-monsters. Inspired by Cabal, players sweep a targeting reticle across destructible battlefields while rolling left and right to dodge incoming missiles.",
+  "story_pt": "Criado originalmente pela Seibu Kaihatsu para os fliperamas em 1989 e adaptado pela Sega para o Master System, Dynamite Duke coloca um supersoldado biônico contra um exército de mutantes. No estilo de Cabal, você controla a mira pela tela destruindo o cenário enquanto rola para escapar de mísseis.",
+  "trivia_en": "Hold down the fire button to charge up Duke's bionic arm and unleash the screen-shaking Dynamite Punch on close-range foes!",
+  "trivia_pt": "Segurar o botão de ataque carrega o braço biônico de Duke para desferir o Soco Dinamite devastador em inimigos próximos!",
+  "x_to_y": [
+    {
+      "game": "Cabal (Arcade/Home) / Operation Wolf (SMS)",
+      "reason_en": "Wait—on SMS, Operation Wolf offers similar heavy military firepower against waves of tanks and choppers.",
+      "reason_pt": "Operation Wolf no Master System entrega tiroteio militar pesado semelhante contra tanques e helicópteros.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dead Angle (SMS)",
+      "reason_en": "Built by the very same Seibu Kaihatsu lineage, bringing Cabal-style crosshair gunplay to gangster alleys.",
+      "reason_pt": "Da mesma linhagem da Seibu Kaihatsu, levando a mira sobre o ombro para tiroteios contra gângsteres.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Dynamite Duke",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

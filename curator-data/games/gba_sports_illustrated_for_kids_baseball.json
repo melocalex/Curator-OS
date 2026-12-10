@@ -1,0 +1,37 @@
+{
+  "dev": "Sennari Interactive",
+  "genre": "Sports",
+  "hook_en": "Step up to the plate with arcade-friendly controls and youth-magazine flair in this early GBA baseball outing.",
+  "hook_pt": "Vá para o bastão com controles acessíveis de arcade nesta estreia esportiva infantojuvenil no GBA.",
+  "id": "gba_sports_illustrated_for_kids_baseball",
+  "player_en": "Sports handheld collectors note its simple pick-up-and-play batting and fielding, making it a brisk arcade alternative to heavier sims.",
+  "player_pt": "Colecionadores de jogos esportivos destacam o sistema simples e direto de rebatidas, funcionando como uma opção rápida frente a simuladores complexos.",
+  "pub": "Bam Entertainment",
+  "reception_en": "Received lukewarm critical notice in 2001, seen as an approachable entry-level baseball game lacking the depth of rival portable titles.",
+  "reception_pt": "Teve recepção morna em 2001, visto como um jogo de beisebol acessível para iniciantes, mas sem a profundidade de concorrentes do portátil.",
+  "release_date": "2001-09-25",
+  "sources": "Libretro DB · Sports Illustrated for Kids: Baseball (GBA)",
+  "story_en": "Developed by Sennari Interactive and published by BAM! Entertainment in 2001, Sports Illustrated for Kids: Baseball licensed the youth sports magazine brand for an accessible Game Boy Advance diamond experience. Designed with younger players in mind, it swaps dense simulation stats for intuitive pitching, batting, and baserunning mechanics. Players can jump into quick exhibitions or season play across stylized stadiums with colorful sprite work.",
+  "story_pt": "Desenvolvido pela Sennari Interactive e publicado pela BAM! Entertainment em 2001, Sports Illustrated for Kids: Baseball levou a marca da revista esportiva infantil para uma partida acessível de beisebol no Game Boy Advance. Pensado para jogadores mais jovens, o título troca estatísticas pesadas de simulação por mecânicas intuitivas de arremesso, rebatida e corrida pelas bases. É possível disputar partidas rápidas ou temporadas completas em estádios estilizados e coloridos.",
+  "trivia_en": "Rather than licensing MLB teams and players, the game used fictionalized youth-league squads tailored to the Sports Illustrated for Kids readership.",
+  "trivia_pt": "Em vez de licenciar times e atletas oficiais da MLB, o jogo apostou em equipes fictícias de liga juvenil alinhadas ao público da revista Sports Illustrated for Kids.",
+  "x_to_y": [
+    {
+      "game": "Sports Illustrated for Kids: Football",
+      "reason_en": "The companion GBA title from the exact same developer and magazine license.",
+      "reason_pt": "O título irmão no GBA criado pelo mesmo estúdio sob a mesma licença da revista.",
+      "type": "series"
+    },
+    {
+      "game": "Backyard Baseball",
+      "reason_en": "Another accessible, kid-friendly GBA baseball game full of arcade charm.",
+      "reason_pt": "Outro clássico acessível de beisebol infantil no GBA com bastante carisma arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Sports Illustrated for Kids - Baseball",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

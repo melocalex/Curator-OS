@@ -1,0 +1,42 @@
+{
+  "dev": "Game Freak",
+  "genre": "Platform",
+  "hook_en": "Guide a blinded Mario safely past Wario's traps using only the SNES Mouse and Wanda the fairy's wand in Game Freak's clever puzzler.",
+  "hook_pt": "Guie um Mario vendado pelas armadilhas de Wario usando apenas o Mouse do SNES e a varinha da fada Wanda neste quebra-cabeça da Game Freak.",
+  "id": "snes_mario_to_wario",
+  "player_en": "SNES Mouse owners and import fans treasure it as a delightful Lemmings-like Nintendo curiosity—complete with early music by Pokémon's Junichi Masuda.",
+  "player_pt": "Donos do Mouse do SNES e fãs de importados celebram o jogo como uma joia criativa estilo Lemmings da Nintendo — com trilha sonora de Junichi Masuda antes de Pokémon.",
+  "pub": "Nintendo",
+  "reception_en": "Released only in Japan in 1993, it was praised for making clever, tactile use of the SNES Mouse and offering charming, brisk puzzle levels.",
+  "reception_pt": "Lançado apenas no Japão em 1993, foi elogiado pelo uso inteligente e tátil do Mouse do SNES e pelas fases curtas e charmosas de raciocínio.",
+  "sources": "Libretro DB",
+  "story_en": "Created by Pokémon developer Game Freak and directed by Satoshi Tajiri for Nintendo in 1993, Mario & Wario was designed exclusively around the SNES Mouse. After Wario drops a bucket over Mario's head—blinding him—players control Wanda the fairy, clicking blocks, elevator switches, and enemies to clear a safe path for an endlessly walking Mario. Though only released in Japan, its menus and gameplay are fully in English!",
+  "story_pt": "Criado pela Game Freak de Pokémon e dirigido por Satoshi Tajiri para a Nintendo em 1993, Mario & Wario foi projetado exclusivamente para o Mouse do SNES. Depois que Wario joga um balde na cabeça de Mario — deixando-o sem enxergar —, você controla a fada Wanda clicando em blocos, elevadores e inimigos para abrir caminho enquanto Mario anda sem parar. Embora só tenha saído no Japão, o jogo inteiro está em inglês!",
+  "trivia_en": "Even though Mario & Wario never left Japan, the cartridge was written entirely in English, making it one of the easiest Super Famicom imports to play.",
+  "trivia_pt": "Apesar de nunca ter saído oficialmente fora do Japão, Mario & Wario tem todos os textos em inglês, tornando-o um dos importados de Super Famicom mais fáceis de aproveitar.",
+  "x_to_y": [
+    {
+      "game": "Mario Paint",
+      "reason_en": "Nintendo's flagship SNES Mouse showcase packed with art tools and the iconic fly-swatting game.",
+      "reason_pt": "O grande cartão de visitas do Mouse do SNES com ferramentas de arte e minigames inesquecíveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lemmings",
+      "reason_en": "Shares the frantic indirect-escort puzzle loop of keeping clueless walkers out of danger.",
+      "reason_pt": "Compartilha o desafio frenético de proteger personagens que caminham sozinhos rumo ao perigo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Yoshi's Cookie",
+      "reason_en": "Another breezy, bright Mario-themed SNES puzzle diversion from the same era.",
+      "reason_pt": "Outro quebra-cabeça leve e colorido do universo Mario no SNES da mesma época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mario to Wario",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

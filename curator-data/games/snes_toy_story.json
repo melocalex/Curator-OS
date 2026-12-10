@@ -1,0 +1,36 @@
+{
+  "dev": "Traveller's Tales",
+  "genre": "Action",
+  "hook_en": "Shrink down to toy size and pull Woody's pull-string to swing through Andy's bedroom and Pizza Planet in Pixar's dazzling 1995 tie-in.",
+  "hook_pt": "Fique do tamanho de um brinquedo e use a cordinha do Woody para atravessar o quarto do Andy e o Pizza Planet neste clássico da Pixar.",
+  "id": "snes_toy_story",
+  "player_en": "90s gamers marvel at its pre-rendered 3D sprites and clever level variety—from RC Car races to first-person claw-machine mazes.",
+  "player_pt": "Jogadores dos anos 90 se impressionam com os sprites 3D pré-renderizados e a variedade das fases — das corridas com o carrinho de controle remoto ao labirinto em primeira pessoa.",
+  "pub": "Disney Interactive",
+  "reception_en": "Critically acclaimed at launch for pushing 16-bit consoles visually with Silicon Graphics pre-rendered sprites and faithfully retelling the hit Pixar film.",
+  "reception_pt": "Aclamado pela crítica no lançamento por levar os 16 bits ao limite com sprites pré-renderizados em Silicon Graphics e recriar com fidelidade o sucesso da Pixar.",
+  "sources": "Libretro DB · Wikipedia (Toy Story (video game))",
+  "story_en": "Developed by Traveller's Tales and published by Disney Interactive (reaching North American SNES shelves in late 1995 and Europe in 1996), Toy Story brings Pixar's groundbreaking animated film to 16-bit hardware. Guiding Sheriff Woody through 17 diverse stages, players whip enemies with his pull-string, race RC through neighborhood streets, and even navigate a pseudo-3D claw-machine maze inside Pizza Planet. Its pre-rendered Silicon Graphics character models stood shoulder-to-shoulder with Donkey Kong Country.",
+  "story_pt": "Desenvolvido pela Traveller's Tales e publicado pela Disney Interactive (chegando aos EUA no fim de 1995 e à Europa em 1996), Toy Story leva a animação revolucionária da Pixar para os 16 bits. No comando do xerife Woody por 17 fases variadas, o jogador usa a cordinha das costas como chicote, pilota o carrinho RC pelas ruas e explora um labirinto em primeira pessoa dentro da máquina de garra do Pizza Planet. Os modelos pré-renderizados rivalizavam em impacto visual com Donkey Kong Country.",
+  "trivia_en": "Toy Story was one of the few SNES titles to feature a first-person corridor level inspired by Wolfenstein 3D—reimagined inside the Pizza Planet Alien crane machine.",
+  "trivia_pt": "Toy Story foi um dos raros jogos do SNES a incluir uma fase em primeira pessoa estilo corredor 3D — ambientada dentro da máquina de bichinhos do Pizza Planet.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "Pioneered the lush pre-rendered 3D sprite look on the Super Nintendo.",
+      "reason_pt": "Foi o pioneiro do visual pré-renderizado em 3D no Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mickey Mania",
+      "reason_en": "Traveller's Tales' earlier 16-bit Disney showcase bursting with visual trickery.",
+      "reason_pt": "A vitrine anterior da Traveller's Tales para a Disney nos 16 bits cheia de truques visuais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Toy Story",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

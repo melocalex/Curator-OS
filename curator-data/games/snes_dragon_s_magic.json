@@ -1,0 +1,37 @@
+{
+  "dev": "Data East",
+  "genre": "Action",
+  "hook_en": "Dirk's perilous 16-bit castle quest arrives in Japan under a new title packed with unforgiving traps and classic fantasy foes.",
+  "hook_pt": "A jornada traiçoeira de Dirk em 16 bits chega ao Japão sob um novo título repleto de armadilhas implacáveis e monstros clássicos.",
+  "id": "snes_dragon_s_magic",
+  "player_en": "Collectors value it as a quirky Japanese regional rebranding of the Western SNES Dragon's Lair platformer.",
+  "player_pt": "Colecionadores o valorizam como uma curiosa adaptação regional japonesa do jogo de plataforma de Dragon's Lair lançado no SNES.",
+  "pub": "Data East",
+  "reception_en": "Like its Western counterpart, it earned praise for its moody visuals and music but frustrated players with stiff platforming and harsh instant-death traps.",
+  "reception_pt": "Assim como a versão ocidental, recebeu elogios pelo visual sombrio e pela música, mas frustrou jogadores com saltos rígidos e armadilhas fatais.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan in 1993 by Data East, Dragon's Magic is the Super Famicom localization of the Western SNES action-platformer Dragon's Lair. Players traverse dark dungeons, swinging hazards, and dragon lairs as a lone knight, battling through grueling side-scrolling stages to save the captured princess.",
+  "story_pt": "Lançado no Japão em 1993 pela Data East, Dragon's Magic é a versão para Super Famicom do jogo ocidental de ação e plataforma Dragon's Lair do SNES. O jogador percorre masmorras sombrias, armadilhas móveis e covis de dragão como um cavaleiro solitário, encarando fases laterais difíceis para salvar a princesa capturada.",
+  "trivia_en": "For the Japanese market, Data East renamed the game from Dragon's Lair to Dragon's Magic, keeping the core action-platforming adventure intact.",
+  "trivia_pt": "Para o mercado japonês, a Data East rebatizou o título de Dragon's Lair para Dragon's Magic, preservando toda a aventura de ação e plataforma.",
+  "x_to_y": [
+    {
+      "game": "Dragon's Lair",
+      "reason_en": "The Western SNES counterpart sharing the exact 16-bit castle-crawling adventure.",
+      "reason_pt": "A contraparte ocidental de SNES que traz exatamente a mesma aventura de castelo em 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "ActRaiser",
+      "reason_en": "Combines atmospheric 16-bit fantasy action stages with much smoother platforming combat.",
+      "reason_pt": "Combina fases de ação fantástica em 16 bits com combate de plataforma bem mais fluido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Dragon's Magic",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

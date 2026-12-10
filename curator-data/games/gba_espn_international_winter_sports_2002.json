@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment Osaka",
+  "genre": "Sports",
+  "hook_en": "Chase gold across ten snowy events as Konami's classic Hyper Sports spirit goes portable under the ESPN banner.",
+  "hook_pt": "Dispute o ouro em dez provas na neve enquanto o espírito clássico de Hyper Sports ganha versão portátil sob a marca ESPN.",
+  "id": "gba_espn_international_winter_sports_2002",
+  "player_en": "Retro sports fans enjoy the nostalgic button-mashing minigame variety, even if some events feel brief or uneven.",
+  "player_pt": "Fãs de esportes retrô curtem a variedade nostálgica de minijogos de agilidade nos botões, mesmo com algumas provas curtas ou irregulares.",
+  "pub": "Konami",
+  "reception_en": "Critics noted its accessible arcade Olympic-style structure and faithful winter event lineup, while pointing out limited depth over longer play.",
+  "reception_pt": "A crítica destacou a estrutura acessível estilo olimpíada arcade e o bom leque de modalidades, mas apontou pouca profundidade a longo prazo.",
+  "sources": "Libretro DB · Wikipedia (ESPN International Winter Sports 2002)",
+  "story_en": "Developed by Konami Computer Entertainment Osaka alongside console counterparts for PS2, Xbox, and GameCube, ESPN International Winter Sports 2002 adapted the arcade heritage of Konami's Hyper Sports series for the Game Boy Advance. Timed around the 2002 winter sports season, it challenges players across skiing, skating, bobsled, and snowboarding events built around rhythmic timing and rapid inputs.",
+  "story_pt": "Desenvolvido pela Konami Computer Entertainment Osaka em paralelo às versões de mesa para PS2, Xbox e GameCube, ESPN International Winter Sports 2002 levou o legado arcade de Hyper Sports para o Game Boy Advance. Lançado no embalo da temporada de inverno de 2002, desafia o jogador em provas de esqui, patinação, bobsled e snowboard baseadas em ritmo e reflexos rápidos.",
+  "trivia_en": "In Japan, the game was released as Hyper Sports 2002 Winter, directly linking it to Konami's long-running Track & Field / Hyper Sports lineage.",
+  "trivia_pt": "No Japão, o jogo saiu como Hyper Sports 2002 Winter, conectando-o diretamente à tradicional linhagem de Track & Field e Hyper Sports da Konami.",
+  "x_to_y": [
+    {
+      "game": "International Track & Field",
+      "reason_en": "Classic Konami multi-event arcade sports action sharing the same Hyper Sports DNA.",
+      "reason_pt": "Clássico multiesportivo da Konami com o mesmo DNA arcade de Hyper Sports.",
+      "type": "series"
+    },
+    {
+      "game": "FILA Decathlon",
+      "reason_en": "If you like bite-sized handheld multi-event competitions built around timing and button speed.",
+      "reason_pt": "Para quem gosta de competições portáteis com várias provas curtas baseadas em ritmo e velocidade nos botões.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "ESPN International Winter Sports 2002",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

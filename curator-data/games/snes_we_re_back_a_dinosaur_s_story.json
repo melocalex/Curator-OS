@@ -1,0 +1,43 @@
+{
+  "dev": "Visual Concepts",
+  "genre": "Action",
+  "hook_en": "Stomp through 1990s New York City as Rex the friendly T-Rex in this bright, animated-film platformer from Visual Concepts.",
+  "hook_pt": "Marche pela Nova York dos anos 90 como o simpático T-Rex Rex neste jogo de plataforma colorido da Visual Concepts.",
+  "id": "snes_we_re_back_a_dinosaur_s_story",
+  "player_en": "90s animation fans remember its expressive cartoon sprites and upbeat charm, though retro players find its hitboxes and platforming rough around the edges.",
+  "player_pt": "Fãs de animação dos anos 90 lembram dos sprites expressivos e do charme leve, ainda que jogadores retrô apontem caixas de colisão e saltos imprecisos.",
+  "pub": "HiTech Software",
+  "reception_en": "Reviews praised the colorful animation and faithful Amblin movie feel for younger audiences, while criticizing forgiving-to-awkward controls and short length.",
+  "reception_pt": "As críticas elogiaram a animação colorida e a fidelidade ao longa da Amblin para o público infantil, mas criticaram controles imprecisos e duração curta.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Visual Concepts and published by Hi Tech Expressions in 1993 alongside Steven Spielberg's Amblin animated feature, We're Back! A Dinosaur's Story brings friendly brain-cereal-fueled dinosaurs to the Super NES. Players primarily guide Rex—alongside companions Woog, Dweeb, and Elsa in varied segments—across Central Park, busy Manhattan streets, and the Museum of Natural History to thwart Professor Screweyes. Tail whips, hearty roars, and brisk side-scrolling stages keep the tone lighthearted throughout.",
+  "story_pt": "Desenvolvido pela Visual Concepts e publicado pela Hi Tech Expressions em 1993 junto à animação produzida pela Amblin de Steven Spielberg, We're Back! A Dinosaur's Story leva os dinossauros amigáveis para o Super NES. Controlando principalmente Rex — com participações de Woog, Dweeb e Elsa —, o jogador percorre o Central Park, ruas de Manhattan e o Museu de História Natural para deter o Professor Olho-Parafuso. Rabadas, rugidos e fases laterais leves mantêm o clima descontraído.",
+  "trivia_en": "Developer Visual Concepts created several early-90s SNES movie/cartoon adaptations—such as Lester the Unlikely and Taz-Mania—years before founding the powerhouse NBA 2K sports brand.",
+  "trivia_pt": "A desenvolvedora Visual Concepts criou diversos jogos licenciados no SNES nos anos 90 — como Taz-Mania — anos antes de se tornar famosa pela franquia esportiva NBA 2K.",
+  "x_to_y": [
+    {
+      "game": "The Flintstones: The Treasure of Sierra Madrock",
+      "reason_en": "Another vibrant 16-bit prehistoric cartoon platformer on the Super NES.",
+      "reason_pt": "Outro colorido jogo de plataforma pré-histórico baseado em desenho animado no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jurassic Park",
+      "reason_en": "A darker, more ambitious 1993 Amblin dinosaur adventure on SNES.",
+      "reason_pt": "Uma aventura de dinossauros de 1993 muito mais tensa e ambiciosa no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bonkers",
+      "reason_en": "Capcom's cheerful 1994 cartoon platformer packed with expressive sprites and snappy jumps.",
+      "reason_pt": "Plataforma animado da Capcom de 1994 com sprites expressivos e saltos precisos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "We're Back! - A Dinosaur's Story",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

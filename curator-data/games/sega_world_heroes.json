@@ -1,0 +1,36 @@
+{
+  "dev": "ADK",
+  "genre": "Action",
+  "hook_en": "Pit Rasputin, Jeanne d'Arc, and Hattori Hanzo against each other in spiky Death Match arenas.",
+  "hook_pt": "Coloque Rasputin, Joana d'Arc e Hattori Hanzo frente a frente em arenas Death Match cheias de armadilhas.",
+  "id": "sega_world_heroes",
+  "player_en": "Players fondly remember the chaotic Death Match stages with landmines and electrified ropes.",
+  "player_pt": "Jogadores lembram com carinho das arenas Death Match caóticas com minas terrestres e cordas eletrificadas.",
+  "pub": "Sega",
+  "reception_en": "Seen on Genesis as a fun, budget-friendly alternative to Street Fighter II, though reviewers noted downscaled sprites and muffled voices from the Neo Geo original.",
+  "reception_pt": "Visto no Mega Drive como alternativa divertida a Street Fighter II, embora críticos tenham notado sprites reduzidos e vozes abafadas frente ao Neo Geo.",
+  "sources": "Libretro DB · Wikipedia (World Heroes (video game))",
+  "story_en": "Originally developed by Alpha Denshi (ADK) for Neo Geo arcades in 1992, World Heroes arrived on Sega Genesis in 1994. Riding the Street Fighter II wave, it brings together eight fighters inspired by historical and legendary figures—from Hattori Hanzo to Rasputin—across standard bouts and hazard-packed Death Matches.",
+  "story_pt": "Desenvolvido originalmente pela Alpha Denshi (ADK) para o Neo Geo em 1992, World Heroes chegou ao Mega Drive em 1994. Na esteira de Street Fighter II, o jogo reúne oito lutadores inspirados em figuras históricas e lendárias — de Hattori Hanzo a Rasputin — em torneios tradicionais e arenas Death Match cheias de perigos.",
+  "trivia_en": "Its Death Match mode set World Heroes apart from 1992 rivals by letting fighters knock opponents into spiked walls, mines, and slippery oil.",
+  "trivia_pt": "O modo Death Match diferenciou World Heroes dos rivais de 1992 ao permitir jogar oponentes contra muros de espinhos, minas e óleo escorregadio.",
+  "x_to_y": [
+    {
+      "game": "Street Fighter II': Special Champion Edition",
+      "reason_en": "Capcom's genre-defining 16-bit Genesis fighter.",
+      "reason_pt": "O jogo de luta da Capcom que definiu os 16 bits no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Fatal Fury",
+      "reason_en": "SNK's fellow Neo Geo arcade brawler ported to Mega Drive.",
+      "reason_pt": "Outro clássico de luta do Neo Geo adaptado para o Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "World Heroes",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

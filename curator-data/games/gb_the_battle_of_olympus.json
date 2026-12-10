@@ -1,0 +1,37 @@
+{
+  "dev": "Radical Entertainment",
+  "genre": "RPG",
+  "hook_en": "Journey across mythic ancient Greece to rescue your beloved from Hades in this rare 1993 action-RPG.",
+  "hook_pt": "Atravesse a Grécia mítica para resgatar sua amada do submundo de Hades neste raro RPG de ação de 1993.",
+  "id": "gb_the_battle_of_olympus",
+  "player_en": "Prized by European Game Boy collectors as a deep, Zelda II-inspired mythological adventure on handheld.",
+  "player_pt": "Muito valorizado por colecionadores europeus do Game Boy como uma aventura mitológica profunda inspirada em Zelda II.",
+  "pub": "Imagineer",
+  "reception_en": "Well-regarded in Europe for bringing a sprawling, atmospheric side-scrolling RPG quest to the Game Boy, complete with passwords and godly powers.",
+  "reception_pt": "Bem avaliado na Europa por trazer uma jornada de RPG de ação ampla e atmosférica ao Game Boy, com senhas e poderes divinos.",
+  "release_date": "1993",
+  "sources": "Wikipedia (The Battle of Olympus) · Imagineer Europe Records",
+  "story_en": "Ported from the 1988 NES cult classic by Radical Entertainment and published exclusively in Europe by Imagineer in 1993, The Battle of Olympus retells the Greek myth of Orpheus. Armed with clubs, swords, and gifts from Olympian gods like Athena, Zeus, and Poseidon, players explore interconnected regions from Arcadia to Tartarus to save Helene from Hades.",
+  "story_pt": "Adaptado do clássico cult de NES de 1988 pela Radical Entertainment e publicado exclusivamente na Europa pela Imagineer em 1993, The Battle of Olympus reconta o mito grego de Orfeu. Armado com espadas e bênçãos de deuses como Atena, Zeus e Poseidon, o jogador explora regiões interligadas da Arcádia ao Tártaro para salvar Helena das mãos de Hades.",
+  "trivia_en": "The Game Boy port was released only in Europe, making authentic PAL cartridges notably scarce today compared to the NES original.",
+  "trivia_pt": "A versão de Game Boy foi lançada exclusivamente na Europa, tornando os cartuchos originais bem raros hoje em comparação ao original de NES.",
+  "x_to_y": [
+    {
+      "game": "The Battle of Olympus (NES)",
+      "reason_en": "The 1988 8-bit console original with rich colors and password progression.",
+      "reason_pt": "O clássico original de 1988 no NES com cores vibrantes e sistema de senhas.",
+      "type": "series"
+    },
+    {
+      "game": "Zelda II: The Adventure of Link (NES)",
+      "reason_en": "The side-scrolling action-RPG pioneer that directly inspired Olympus's structure.",
+      "reason_pt": "O pioneiro RPG de ação lateral que inspirou diretamente a estrutura de Olympus.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Battle of Olympus",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

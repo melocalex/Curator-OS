@@ -1,0 +1,42 @@
+{
+  "dev": "Infogrames",
+  "genre": "Action",
+  "hook_en": "Draw faster than your own shadow in this colorful European comic-book platformer starring the lone cowboy Lucky Luke.",
+  "hook_pt": "Saque mais rápido que a própria sombra neste colorido plataforma inspirado nos quadrinhos europeus do caubói Lucky Luke.",
+  "id": "snes_lucky_luke",
+  "player_en": "European retro fans cherish its lively comic animation, catchy Wild West tunes, and charming Dalton brothers boss encounters.",
+  "player_pt": "Fãs retrô europeus celebram a animação fiel aos quadrinhos, a trilha de faroeste contagiante e os confrontos carismáticos contra os irmãos Dalton.",
+  "pub": "Infogrames",
+  "reception_en": "Exclusive to PAL regions on SNES, it earned positive marks from European press for bright graphics and faithful Franco-Belgian comic charm, despite occasional tricky jumps.",
+  "reception_pt": "Exclusivo da região PAL no SNES, recebeu boas avaliações da imprensa europeia pelos gráficos vibrantes e fidelidade às HQs franco-belgas, apesar de alguns saltos exigentes.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Infogrames in 1997 exclusively for Europe, Lucky Luke brings Morris and Goscinny's iconic Franco-Belgian comic cowboy to the SNES. Riding alongside his smart horse Jolly Jumper, Luke chases the bumbling Dalton brothers across saloons, canyons, moving trains, and mines. Stages mix crisp run-and-gun platforming with bonus shooting galleries and horseback chases.",
+  "story_pt": "Desenvolvido e publicado pela Infogrames em 1997 exclusivamente na Europa, Lucky Luke adapta o célebre caubói das histórias em quadrinhos franco-belgas de Morris e Goscinny para o SNES. Acompanhado de seu cavalo esperto Jolly Jumper, Luke persegue os atrapalhados irmãos Dalton por saloons, cânions, trens em movimento e minas. As fases misturam ação lateral, tiros de precisão e cavalgadas.",
+  "trivia_en": "Like Tintin in Tibet and Asterix, Lucky Luke was part of Infogrames' wave of late-SNES PAL exclusives tailored specifically for European comic readers.",
+  "trivia_pt": "Assim como Tintin in Tibet e Asterix, Lucky Luke integrou a leva de exclusivos europeus tardios da Infogrames no SNES dedicados aos fãs locais de quadrinhos.",
+  "x_to_y": [
+    {
+      "game": "The Smurfs",
+      "reason_en": "Another lush, Europe-exclusive Infogrames SNES platformer adapted from Franco-Belgian comics.",
+      "reason_pt": "Outro caprichado jogo de plataforma europeu da Infogrames no SNES adaptado de quadrinhos franco-belgas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Asterix & Obelix",
+      "reason_en": "Shares Infogrames' vibrant comic-book pixel art and lively late-SNES European polish.",
+      "reason_pt": "Compartilha a pixel art vibrante de quadrinhos e o polimento europeu da Infogrames no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sunset Riders",
+      "reason_en": "Brings fast arcade Wild West run-and-gun action if you want co-op shootouts on SNES.",
+      "reason_pt": "Traz ação arcade veloz de faroeste com tiroteio cooperativo para dois jogadores no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Lucky Luke",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

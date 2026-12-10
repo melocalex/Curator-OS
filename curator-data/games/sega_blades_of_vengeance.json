@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Team up as three fantasy heroes to slash through hordes and buy upgrades in EA's gritty 1993 action-platformer.",
+  "hook_pt": "Reúna três heróis de fantasia para fatiar hordas e comprar melhorias nesta ação sombria de 1993 da EA.",
+  "id": "sega_blades_of_vengeance",
+  "player_en": "Co-op enthusiasts celebrate its meaty hack-and-slash feel, character shop progression, and heavy dark-fantasy atmosphere, calling it a worthy Genesis cousin to Rastan.",
+  "player_pt": "Fãs de modo cooperativo celebram o combate visceral, a lojinha de melhorias entre fases e o clima de fantasia sombria, comparando-o a um primo de peso de Rastan no Mega Drive.",
+  "pub": "Electronic Arts",
+  "reception_en": "Reviewed favorably in 1993 for detailed sprite work, large levels, and two-player teamwork, though some critics noted stiff platform jumps and high late-stage difficulty.",
+  "reception_pt": "Bem avaliado em 1993 pelos sprites detalhados, fases amplas e trabalho em equipe para dois jogadores, embora alguns críticos tenham citado saltos duros e dificuldade elevada no fim.",
+  "sources": "Libretro DB · Wikipedia (Blades of Vengeance)",
+  "story_en": "Developed by Australian studio Beam Software and published by Electronic Arts in 1993, Blades of Vengeance blends side-scrolling hack-and-slash platforming with light RPG upgrades. One or two players choose from a nimble Huntress, balanced Warrior, or magic-wielding Wizard to battle through sprawling, secret-filled stages and stop the Dark Lord Mannax. Gold gathered from fallen foes buys armor, potions, and spells at shops between missions.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Electronic Arts em 1993, Blades of Vengeance mistura ação de plataforma com elementos leves de RPG. Um ou dois jogadores escolhem entre Caçadora, Guerreiro ou Mago para enfrentar fases extensas cheias de segredos rumo ao Senhor das Trevas Mannax. O ouro coletado dos inimigos compra armaduras, poções e magias nas lojas entre os estágios.",
+  "trivia_en": "Between levels, players can even bid and compete over item purchases in co-op—or share gold strategically—before facing the next gauntlet.",
+  "trivia_pt": "Entre as fases, os dois jogadores disputam ou dividem estrategicamente o ouro para comprar equipamentos na loja antes do próximo desafio.",
+  "x_to_y": [
+    {
+      "game": "Golden Axe II",
+      "reason_en": "Delivers classic 16-bit sword-and-sorcery co-op brawling across dark fantasy realms.",
+      "reason_pt": "Entrega pancadaria cooperativa clássica de espada e feitiçaria em mundos de fantasia sombria.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cadash",
+      "reason_en": "Pairs fantasy class selection and RPG equipment progression with tight side-scrolling action.",
+      "reason_pt": "Combina escolha de classes de fantasia e evolução de equipamentos com ação lateral precisa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Blades of Vengeance",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

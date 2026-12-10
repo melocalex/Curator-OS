@@ -1,0 +1,37 @@
+{
+  "dev": "Ape Inc. / HAL Laboratory",
+  "genre": "RPG",
+  "hook_en": "Grab a baseball bat, team up with three quirky friends, and save the modern world from an alien mind-horror.",
+  "hook_pt": "Pegue um taco de beisebol, reúna três amigos peculiares e salve o mundo moderno de uma ameaça alienígena surreal.",
+  "id": "snes_earthbound",
+  "player_en": "Revered as a heartfelt masterpiece whose offbeat humor, rolling HP counters, and bittersweet ending deeply shaped indie RPGs.",
+  "player_pt": "Reverenciado como obra-prima emocionante cujo humor excêntrico, medidor de vida rolante e final agridoce influenciaram gerações de RPGs indie.",
+  "pub": "Nintendo",
+  "reception_en": "Underperformed commercially in North America at launch despite quirky ads, before growing into one of the most critically celebrated cult RPGs in Nintendo history.",
+  "reception_pt": "Teve vendas modestas na América do Norte no lançamento apesar da campanha irreverente, mas cresceu até se tornar um dos RPGs cult mais aclamados da história da Nintendo.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (EarthBound) · Wikipedia PT",
+  "story_en": "Directed by writer Shigesato Itoi and developed by Ape Inc. and HAL Laboratory, EarthBound (Mother 2 in Japan) traded swords and castles for suburban towns, ATM cards, and psychic PSI powers. Ness, Paula, Jeff, and Poo trek across whimsical parodies of Americana to gather eight melodies and confront the cosmic terror Giygas.",
+  "story_pt": "Dirigido pelo escritor Shigesato Itoi e desenvolvido pela Ape Inc. e HAL Laboratory, EarthBound (Mother 2 no Japão) trocou espadas e castelos por cidades modernas, caixas eletrônicos e poderes psíquicos PSI. Ness, Paula, Jeff e Poo atravessam paródias encantadoras da cultura americana para reunir oito melodias e enfrentar o terror cósmico Giygas.",
+  "trivia_en": "Original North American copies shipped in an oversized box containing a full 130-page Player's Guide complete with scratch-and-sniff cards.",
+  "trivia_pt": "As cópias originais norte-americanas vinham em uma caixa gigante com um guia ilustrado de 130 páginas recheado de cartões com cheiro de raspar.",
+  "x_to_y": [
+    {
+      "game": "Mother 3",
+      "reason_en": "Itoi's emotionally devastating Game Boy Advance sequel that concludes the Mother trilogy.",
+      "reason_pt": "A sequência emocionalmente marcante de Itoi para Game Boy Advance que encerra a trilogia Mother.",
+      "type": "series"
+    },
+    {
+      "game": "Chrono Trigger",
+      "reason_en": "A fellow SNES RPG landmark brimming with charm, memorable characters, and timeless music.",
+      "reason_pt": "Outro marco dos RPGs de SNES repleto de carisma, personagens memoráveis e trilha atemporal.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "EarthBound",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

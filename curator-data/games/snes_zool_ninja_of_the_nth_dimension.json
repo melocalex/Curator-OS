@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Action",
+  "hook_en": "Sprint, wall-kick, and spin-slash through vibrant Nth Dimension realms in Gremlin's hyper-fast mascot hit.",
+  "hook_pt": "Corra, salte pelas paredes e gire com sua lâmina pelos mundos da Enésima Dimensão neste sucesso veloz da Gremlin.",
+  "id": "snes_zool_ninja_of_the_nth_dimension",
+  "player_en": "Platformer collectors appreciate the SNES port's crisp visuals and lively soundtrack, even as blind leaps and hyperactive scrolling demand memorization.",
+  "player_pt": "Colecionadores de plataforma apreciam o visual nítido e a trilha animada do SNES, mesmo que os saltos no escuro exijam memorização das fases.",
+  "pub": "GameTek",
+  "reception_en": "Well liked by European 16-bit players as a speedy, candy-bright showcase, though stiff collision and hectic pacing divided reviewers.",
+  "reception_pt": "Querido pelos jogadores europeus de 16 bits pelo ritmo veloz e cores vibrantes, embora colisões rígidas e velocidade excessiva tenham dividido análises.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Released under its full title Zool: Ninja of the \"Nth\" Dimension, Gremlin Interactive's flagship mascot brought Amiga-style European speed-platforming to the SNES in 1994 through GameTek. Zool races through six themed worlds—from Sweet World to Toy World—collecting items to unlock exit portals while fending off absurd hazards. Its brisk action, secret mini-games, and bright art turned the quirky alien ninja into a memorable 90s cult mascot.",
+  "story_pt": "Lançado com o título completo Zool: Ninja of the \"Nth\" Dimension, o mascote da Gremlin Interactive trouxe a velocidade do Amiga ao SNES em 1994 pela GameTek. Zool atravessa seis mundos temáticos — dos doces aos brinquedos — coletando itens para abrir os portais de saída enquanto enfrenta armadilhas absurdas. A ação ágil, os minijogos escondidos e o visual colorido transformaram o ninja alienígena em um ícone cult dos anos 90.",
+  "trivia_en": "The SNES edition includes a hidden two-player mini-game and altered stage layouts tailored specifically from the original Amiga release.",
+  "trivia_pt": "A edição de SNES traz um minijogo secreto para dois jogadores e ajustes de fase próprios em relação ao lançamento original de Amiga.",
+  "x_to_y": [
+    {
+      "game": "Zool",
+      "reason_en": "Short-titled catalog entry for this same 1994 Gremlin SNES platformer.",
+      "reason_pt": "Entrada com título resumido para este mesmo jogo de plataforma da Gremlin no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "James Pond's Crazy Sports",
+      "reason_en": "Another British Amiga-era mascot brought over to 16-bit consoles.",
+      "reason_pt": "Outro mascote britânico nascido na era Amiga adaptado para consoles de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Zool - Ninja of the 'Nth' Dimension",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

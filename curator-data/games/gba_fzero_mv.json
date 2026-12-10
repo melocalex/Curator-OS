@@ -1,0 +1,36 @@
+{
+  "dev": "NDcube",
+  "genre": "Racing",
+  "hook_en": "Master razor-sharp power slides at blistering speed in the GBA launch title that brought F-Zero into your pocket.",
+  "hook_pt": "Domine derrapagens cirúrgicas em velocidade alucinante no título de lançamento que levou F-Zero para o bolso.",
+  "id": "gba_fzero_mv",
+  "player_en": "Speedrunners and retro racers praise its silky 60 FPS pseudo-3D engine, unforgiving physics, and deeply rewarding boost-plate mastery.",
+  "player_pt": "Speedrunners e fãs de corrida exaltam a fluidez a 60 FPS, a física exigente e o prazer de dominar cada placa de turbo nas curvas.",
+  "pub": "Nintendo",
+  "reception_en": "Earned strong launch-window praise for showcasing the Game Boy Advance's Mode-7-style rotation and silky framerate, while noting a steep difficulty curve.",
+  "reception_pt": "Recebeu elogios expressivos no lançamento por demonstrar a força do portátil em rotação de pista e taxa de quadros suave, embora exigisse bastante prática na curva de dificuldade.",
+  "sources": "Libretro DB · Wikipedia (F-Zero: Maximum Velocity)",
+  "story_en": "Developed by newly formed studio NDcube and published by Nintendo as a 2001 Game Boy Advance launch title, F-Zero: Maximum Velocity marked the franchise's first handheld outing. Set 25 years after the original SNES classic, it introduced an all-new cast of pilots and machines alongside blast-turn cornering mechanics tuned for portable mastery.",
+  "story_pt": "Desenvolvido pelo então recém-criado estúdio NDcube e publicado pela Nintendo no lançamento do Game Boy Advance em 2001, F-Zero: Maximum Velocity marcou a estreia da série nos portáteis. Ambientado 25 anos após o clássico de SNES, trouxe um elenco totalmente inédito de pilotos e naves, além da técnica de curvas com toques rápidos para segurar a velocidade.",
+  "trivia_en": "Several former Hudson Soft developers founded NDcube before making Maximum Velocity, and the game's Jet Vermilion machine requires clearing every cup on Master difficulty to unlock.",
+  "trivia_pt": "Ex-integrantes da Hudson Soft ajudaram a fundar a NDcube antes de criar Maximum Velocity, cuja nave secreta Jet Vermilion exige vencer todas as copas no nível Master para ser liberada.",
+  "x_to_y": [
+    {
+      "game": "F-Zero: GP Legend",
+      "reason_en": "The later GBA F-Zero entry adding story missions and returning franchise icons like Captain Falcon.",
+      "reason_pt": "O capítulo seguinte de F-Zero no GBA, com modo história e a volta de ícones como Captain Falcon.",
+      "type": "series"
+    },
+    {
+      "game": "Mario Kart: Super Circuit",
+      "reason_en": "If you enjoy Nintendo's blisteringly smooth Mode-7-style pseudo-3D handheld racing.",
+      "reason_pt": "Para quem curte corridas pseudo-3D ultravelozes e fluidas no estilo Mode 7 da Nintendo no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "F-Zero: Maximum Velocity",
+  "platform": "gba",
+  "players": "1-4",
+  "llm_model": "gemini-3-flash"
+}

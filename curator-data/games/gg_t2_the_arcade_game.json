@@ -1,0 +1,37 @@
+{
+  "dev": "Probe Software",
+  "genre": "Shooter",
+  "hook_en": "Blast waves of Skynet endoskeletons in a pocket-sized conversion of Midway's digitized light-gun arcade smash.",
+  "hook_pt": "Exploda hordas de endoesqueletos da Skynet nesta conversão de bolso do sucesso arcade de pistola da Midway.",
+  "id": "gg_t2_the_arcade_game",
+  "player_en": "Arcade fans enjoy how well the boss encounters and voice-style cues survive the transition, though aiming with the Game Gear D-pad takes quick thumbs.",
+  "player_pt": "Fãs de fliperama curtem como as lutas contra chefes e a ação frenética sobrevivem à conversão, embora mirar com o direcional do Game Gear exija dedos rápidos.",
+  "pub": "Arena Entertainment",
+  "reception_en": "Credited with preserving the frantic shooting gallery action of the coin-op remarkably well on handheld hardware, even without a light gun peripheral.",
+  "reception_pt": "Reconhecido por preservar muito bem a ação frenética de tiro ao alvo do fliperama no portátil, mesmo sem uma pistola de luz dedicada.",
+  "release_date": "1994",
+  "sources": "Libretro DB; Wikipedia (Terminator 2: Judgment Day (arcade game))",
+  "story_en": "Converted by Probe Software and published by Arena Entertainment in 1994, T2: The Arcade Game shrinks Midway's 1991 arcade shooter onto the Game Gear. Playing as a T-800 reprogrammed by the Resistance, you sweep a crosshair across the screen to gun down Hunter-Killers, T-1000 liquid-metal threats, and Cyberdyne defenses.",
+  "story_pt": "Convertido pela Probe Software e publicado pela Arena Entertainment em 1994, T2: The Arcade Game leva o jogo de tiro de 1991 da Midway para o Game Gear. No papel de um T-800 reprogramado pela Resistência, você move a mira pela tela para destruir Hunter-Killers, o T-1000 de metal líquido e as defesas da Cyberdyne.",
+  "trivia_en": "This is a completely different game from Flying Edge's Terminator 2: Judgment Day on Game Gear, which is a side-scrolling action-brawler instead of a rail shooter.",
+  "trivia_pt": "Este título é totalmente diferente de Terminator 2: Judgment Day da Flying Edge no Game Gear, que aposta em ação e briga lateral em vez de tiro sobre trilhos.",
+  "x_to_y": [
+    {
+      "game": "Terminator 2: Judgment Day (Game Gear)",
+      "reason_en": "The alternate 1993 Game Gear T2 adaptation offering side-scrolling action instead of rail shooting.",
+      "reason_pt": "A adaptação paralela de T2 no Game Gear, focada em ação lateral em vez de tiro com mira.",
+      "type": "series"
+    },
+    {
+      "game": "RoboCop 3 (Game Gear)",
+      "reason_en": "Another 90s sci-fi action film turned into tough handheld shooting action on Sega's portable.",
+      "reason_pt": "Outro clássico de ação sci-fi dos anos 90 transformado em tiroteio portátil desafiador no aparelho da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "T2 - The Arcade Game",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action / Misc",
+  "hook_en": "Decode an enigmatic machine-translated GBA archive mystery full of sci-fi pulse and puzzle intrigue.",
+  "hook_pt": "Decifre um enigmático título traduzido por máquina do acervo de GBA repleto de ecos sci-fi e mistério catalográfico.",
+  "id": "gba_blame_projection_wave",
+  "player_en": "Preservationists flag Blame Projection Wave as a textbook example of cryptic East Asian ROM-list machine translation awaiting original cart matching.",
+  "player_pt": "Preservacionistas citam Blame Projection Wave como um exemplo clássico de tradução automática enigmática em listas asiáticas à espera de identificação do cartucho original.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception or review scores exist for this unconfirmed catalog listing.",
+  "reception_pt": "Não há recepção crítica verificada ou notas de análise para este registro de catálogo sem confirmação.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Blame Projection Wave appears in Game Boy Advance archive tables solely through a garbled English translation of an Asian title, with developer, publisher, and year undocumented. Without verified ROM hashes or original kanji/hanzi metadata, its true genre—potentially a sci-fi action, card, or anime-inspired title—remains an open archival mystery.",
+  "story_pt": "Blame Projection Wave surge em tabelas de acervo do Game Boy Advance apenas por uma tradução truncada de um nome asiático, sem registro de estúdio, publicadora ou ano. Sem hashes verificados ou metadados originais em kanji/hanzi, seu gênero exato — possivelmente ação sci-fi, cartas ou adaptação de anime — segue como mistério de arquivo.",
+  "trivia_en": "Words like \"Wave\" and \"Projection\" in literal Chinese translations often hint at cybernetic, radio, or monster-summoning anime franchises of the 2000s.",
+  "trivia_pt": "Palavras como \"Wave\" e \"Projection\" em traduções literais do chinês costumam remeter a franquias cibernéticas, de ondas digitais ou invocação de monstros dos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Mega Man Battle Network (GBA)",
+      "reason_en": "The quintessential GBA cyber-wave action-RPG series if you crave net-battling thrills.",
+      "reason_pt": "A série definitiva de ação e RPG cibernético no GBA para quem busca batalhas na rede.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Boktai: The Sun Is in Your Hand (GBA)",
+      "reason_en": "Showcases Kojima Productions' inventive, wave-and-light-powered GBA adventure design.",
+      "reason_pt": "Exibe o design inventivo da Kojima Productions movido a luz solar no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Blame projection wave",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

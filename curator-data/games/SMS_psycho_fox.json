@@ -1,0 +1,42 @@
+{
+  "dev": "Tokai Engineering",
+  "genre": "Platform",
+  "hook_en": "Shape-shift between four nimble animals and bounce across colorful stages in SEGA's whimsical cult platformer.",
+  "hook_pt": "Transforme-se em quatro animais ágeis e salte por fases vibrantes neste cultuado jogo de plataforma da SEGA.",
+  "id": "SMS_psycho_fox",
+  "player_en": "Cult fans love its momentum-heavy jumps, secret warp zones, and charming animal transformations—especially Brazilian players who grew up with Sapo Xulé.",
+  "player_pt": "Fãs apaixonados adoram os saltos cheios de embalo, os atalhos secretos e as transformações em animais — além do carinho especial dos brasileiros pelo Sapo Xulé.",
+  "pub": "SEGA",
+  "reception_en": "Praised for its playful variety, vibrant 8-bit visuals, and quirky bonus stages, earning lasting cult status among Master System enthusiasts.",
+  "reception_pt": "Elogiado pela variedade criativa, pelos visuais coloridos nos 8 bits e pelas fases bônus curiosas, conquistando status cult entre fãs do console.",
+  "sources": "Libretro DB · Wikipedia (Psycho Fox)",
+  "story_en": "Developed by Vic Tokai's Tokai Engineering team and published by SEGA in 1989, Psycho Fox follows a martial-arts fox battling the Madfox Daimyojin. Using magic potions, you can transform into a quick-jumping fox, a wall-smashing hippo, a gliding monkey, or a high-flying tiger, assisted by the throwable Birdfly companion. Years later, Tectoy reworked the game in Brazil as Sapo Xulé: Os Invasores do Brejo.",
+  "story_pt": "Desenvolvido pela Tokai Engineering (Vic Tokai) e publicado pela SEGA em 1989, Psycho Fox acompanha uma raposa artista marcial enfrentando o vilão Madfox Daimyojin. Com poções mágicas, você alterna entre raposa veloz, hipopótamo quebra-paredes, macaco ágil e tigre saltador, sempre com a ajuda do pássaro arremessável Birdfly. Anos depois, a Tectoy adaptou o jogo no Brasil como Sapo Xulé: Os Invasores do Brejo.",
+  "trivia_en": "In Brazil, Tectoy swapped the main character for the cartoon frog Sapo Xulé and released it as Sapo Xulé: Os Invasores do Brejo.",
+  "trivia_pt": "No Brasil, a Tectoy substituiu o protagonista pelo personagem Sapo Xulé, lançando o cartucho como Sapo Xulé: Os Invasores do Brejo.",
+  "x_to_y": [
+    {
+      "game": "Decap Attack",
+      "reason_en": "Built by the same Vic Tokai team with a very similar engine, items, and quirky platforming feel.",
+      "reason_pt": "Criado pela mesma equipe da Vic Tokai com motor parecido, itens semelhantes e humor excêntrico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Alex Kidd in Miracle World",
+      "reason_en": "A signature Master System platformer sharing brisk punch-and-jump action and secret shops.",
+      "reason_pt": "Outro clássico de plataforma do Master System com socos, saltos velozes e lojinhas secretas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wonder Boy III: The Dragon's Trap",
+      "reason_en": "Features inventive animal transformations that unlock new abilities across vibrant 8-bit worlds.",
+      "reason_pt": "Traz transformações criativas em animais que abrem novos caminhos em mundos vibrantes de 8 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Psycho Fox",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

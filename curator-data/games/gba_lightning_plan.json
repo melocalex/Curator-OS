@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "A punchy translated GBA catalog title pointing toward a fast-paced military strike or sci-fi mission game.",
+  "hook_pt": "Título de catálogo traduzido do GBA que remete a missões táticas relâmpago ou ação militar em alta tensão.",
+  "id": "gba_lightning_plan",
+  "player_en": "Archive enthusiasts recognize 'Lightning plan' as a direct translation of 'Operation Lightning' style Chinese game titles.",
+  "player_pt": "Entusiastas de acervos reconhecem 'Lightning plan' como tradução direta de títulos chineses ligados a operações militares relâmpago.",
+  "pub": "Unknown",
+  "reception_en": "Not covered as an official Western retail release, existing solely as a translated directory entry in retro archives.",
+  "reception_pt": "Não conta com registro como lançamento comercial ocidental oficial, existindo apenas como entrada traduzida de acervo.",
+  "sources": "Archive Catalog Metadata (Translated regional GBA ROM entry)",
+  "story_en": "Lightning plan comes from literal Chinese-to-English catalog translations—typically rendering 'Shan Dian Ji Hua' ('Operation Lightning' or 'Lightning Plan') for military action, shooter, or strategy titles on GBA. Within retro collections, it highlights the creative regional naming applied to imported tactical and arcade cartridges.",
+  "story_pt": "Lightning plan surge da tradução literal do chinês para o inglês — geralmente vertendo 'Shan Dian Ji Hua' (Plano Relâmpago) em jogos de ação militar, tiro ou estratégia no GBA. Nos acervos retrô, ilustra os nomes criativos dados em listas regionais a títulos táticos e arcade.",
+  "trivia_en": "In Chinese translations, the word 'Ji Hua' literally means 'plan' or 'project,' even when a game's English title uses 'Operation' or 'Project.'",
+  "trivia_pt": "Em traduções do chinês, a palavra 'Ji Hua' costuma virar 'plan' ao pé da letra, mesmo quando o nome original em inglês usa 'Operation' ou 'Project'.",
+  "x_to_y": [
+    {
+      "game": "CT Special Forces",
+      "reason_en": "Tactical run-and-gun GBA action packed with rescue missions and vehicles.",
+      "reason_pt": "Ação tática estilo run-and-gun no GBA cheia de missões de resgate e veículos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Advance Wars",
+      "reason_en": "Sharp turn-based military strategy crafted specifically for the GBA.",
+      "reason_pt": "Estratégia militar por turnos afiada e feita sob medida para o GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Lightning plan",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

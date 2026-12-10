@@ -1,0 +1,36 @@
+{
+  "dev": "Data East",
+  "genre": "Platform",
+  "hook_en": "Sprint head-to-head across wild cartoon obstacles as rival cowboys racing to win Jenny's heart.",
+  "hook_pt": "Dispare em corridas malucas contra um rival por obstáculos cartunescos para conquistar o coração de Jenny.",
+  "id": "sega_dashin_desperadoes",
+  "player_en": "Retro couch-multiplayer fans love its frantic split-screen races, goofy weapons, and Looney Tunes-style slapstick.",
+  "player_pt": "Fãs de multiplayer de sofá adoram as corridas frenéticas em tela dividida, as armas bobas e o humor pastelão estilo desenho animado.",
+  "pub": "Data East",
+  "reception_en": "Well received as a lively, creative sleeper hit on Genesis, celebrated especially for its chaotic two-player versus mode.",
+  "reception_pt": "Bem recebido como um achado animado e criativo no Mega Drive, celebrado principalmente pelo modo competitivo caótico para dois jogadores.",
+  "sources": "Libretro DB · Wikipedia (Dashin' Desperadoes)",
+  "story_en": "Released in 1993 by Data East for the Sega Genesis, Dashin' Desperadoes turns side-scrolling platforming into an all-out footrace between cowboy buddies Will and Rick. Armed with spring-loaded boxing gloves and speed-boosting gadgets, the rivals leap over pitfalls, haunted castles, and volcanoes to reach Jenny first.",
+  "story_pt": "Lançado em 1993 pela Data East para o Mega Drive, Dashin' Desperadoes transforma a plataforma lateral em uma corrida maluca entre os caubóis Will e Rick. Armados com luvas de boxe de mola e apetrechos de velocidade, os rivais saltam por desfiladeiros, castelos assombrados e vulcões para alcançar Jenny primeiro.",
+  "trivia_en": "A planned Japanese release titled \"Rumble Kids\" was canceled, yet the North American cartridge actually contains localized Japanese text if booted on a Japanese Mega Drive.",
+  "trivia_pt": "O lançamento japonês chamado \"Rumble Kids\" acabou cancelado, mas o cartucho americano traz textos em japonês ocultos que aparecem quando rodado em um Mega Drive japonês.",
+  "x_to_y": [
+    {
+      "game": "Sonic the Hedgehog 2",
+      "reason_en": "Features split-screen two-player racing across 16-bit platforming stages.",
+      "reason_pt": "Também traz disputas em tela dividida para dois jogadores em fases de plataforma 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: ACME All-Stars",
+      "reason_en": "Delivers loud, slapstick cartoon competition built for two-player couch rivalries.",
+      "reason_pt": "Oferece competição cartunesca barulhenta e divertida feita para rivalidades de sofá.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Dashin' Desperadoes",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

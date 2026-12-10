@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Mode 7 transforms the hardwood into a spinning 3D behind-the-back court in Japan's localized edition of NCAA Basketball.",
+  "hook_pt": "O Mode 7 transforma a quadra em um ginásio 3D giratório nesta edição japonesa do revolucionário NCAA Basketball.",
+  "id": "snes_super_dunk_shot",
+  "player_en": "Sports historians point to its groundbreaking behind-the-player court rotation, even if the frame rate feels choppy to modern eyes.",
+  "player_pt": "Historiadores dos games apontam sua rotação de quadra atrás do jogador como um marco técnico, ainda que a taxa de quadros pareça travada hoje em dia.",
+  "pub": "HAL Laboratory / Nintendo",
+  "reception_en": "Praised in 1992 for pioneering a 3D player's-eye court perspective via Mode 7, though critics noticed sluggish animation when ten athletes crowded the paint.",
+  "reception_pt": "Elogiado em 1992 por inaugurar a visão 3D em quadra usando o Mode 7, apesar das críticas à lentidão quando todos os atletas se juntavam no garrafão.",
+  "sources": "Libretro DB · Wikipedia (NCAA Basketball (video game))",
+  "story_en": "Released in Japan as Super Dunk Shot and created by Sculptured Software (known in the West as NCAA Basketball and World League Basketball), this 1992 title broke ground as the first console basketball game built around a dynamic 3D perspective. Using the Super NES Mode 7 chip to rotate the entire court plane, it let players call plays and sink threes from right behind the point guard.",
+  "story_pt": "Lançado no Japão como Super Dunk Shot e criado pela Sculptured Software (conhecido no Ocidente como NCAA Basketball e World League Basketball), este título de 1992 foi o primeiro jogo de basquete de console com perspectiva 3D dinâmica. Usando o Mode 7 do SNES para girar todo o piso da quadra, permite armar jogadas e arremessar de trás do armador.",
+  "trivia_en": "Sculptured Software used the very same Mode 7 court-rotation engine the following year to power NHL Stanley Cup on SNES.",
+  "trivia_pt": "A Sculptured Software reaproveitou o mesmo motor de rotação em Mode 7 no ano seguinte para criar NHL Stanley Cup no SNES.",
+  "x_to_y": [
+    {
+      "game": "NCAA Basketball",
+      "reason_en": "The North American college-hoops edition sharing the exact same Mode 7 court engine.",
+      "reason_pt": "A edição universitária norte-americana construída exatamente sobre o mesmo motor em Mode 7.",
+      "type": "series"
+    },
+    {
+      "game": "NHL Stanley Cup",
+      "reason_en": "Applies the same Sculptured Software rotating Mode 7 perspective to ice hockey.",
+      "reason_pt": "Aplica a mesma perspectiva giratória em Mode 7 da Sculptured Software ao hóquei no gelo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Dunk Shot",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

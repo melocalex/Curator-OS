@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Platform",
+  "hook_en": "Spin the virtual reality wheel and survive six chaotic Simpsons minigames as Bart.",
+  "hook_pt": "Gire a roleta de realidade virtual e sobreviva a seis minijogos caóticos dos Simpsons na pele de Bart.",
+  "id": "sega_virtual_bart",
+  "player_en": "Retro players fondly recall the wild variety of stages—especially tossing tomatoes at classmates and dodging hazards on the water slide.",
+  "player_pt": "Jogadores retrô lembram com carinho da variedade maluca de fases — especialmente jogar tomates nos colegas e desviar de obstáculos no toboágua.",
+  "pub": "Acclaim Entertainment",
+  "reception_en": "Met with mixed reviews in 1994; critics praised the faithful Simpsons humor and genre variety, though uneven controls and trial-and-error difficulty held it back.",
+  "reception_pt": "Recebeu críticas mistas em 1994; avaliadores elogiaram o humor fiel aos Simpsons e a variedade de gêneros, mas os controles irregulares e a dificuldade por tentativa e erro pesaram contra.",
+  "sources": "Libretro DB · Wikipedia (Virtual Bart)",
+  "story_en": "Developed by Sculptured Software and published by Acclaim in 1994, Virtual Bart traps Bart Simpson inside a malfunctioning virtual reality machine at Springfield's science fair. Players tackle six wildly different minigames—from riding a post-apocalyptic motorbike and chucking tomatoes to surviving as a dinosaur, pig, baby, and water-slide daredevil.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Acclaim em 1994, Virtual Bart prende Bart Simpson em uma máquina de realidade virtual defeituosa na feira de ciências de Springfield. São seis minijogos bem distintos: moto pós-apocalíptica, guerra de tomates, dinossauro, porco, bebê e descida em toboágua.",
+  "trivia_en": "To mirror Springfield's absurd humor, one stage morphs Bart into a pig inside Krusty's meat-packing plant, while another riffs directly on Mad Max road chases.",
+  "trivia_pt": "Para refletir o humor absurdo da série, uma fase transforma Bart em um porco no frigorífico do Krusty, enquanto outra parodia diretamente as perseguições de Mad Max.",
+  "x_to_y": [
+    {
+      "game": "Bart's Nightmare",
+      "reason_en": "Earlier SNES/Genesis Simpsons anthology packed with bizarre dream minigames.",
+      "reason_pt": "Coletânea anterior dos Simpsons cheia de minijogos bizarros de pesadelo.",
+      "type": "series"
+    },
+    {
+      "game": "The Simpsons: Bart vs. the Space Mutants",
+      "reason_en": "The classic 1991 Simpsons platform-adventure across Springfield.",
+      "reason_pt": "A clássica aventura de plataforma dos Simpsons de 1991 por Springfield.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Virtual Bart",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Sports",
+  "hook_en": "Take on the NBA's brightest stars in 1-on-1 half-court duels, three-point shootouts, and skill minigames.",
+  "hook_pt": "Encare os maiores astros da NBA em duelos 1 contra 1 na meia quadra, torneios de três pontos e desafios de habilidade.",
+  "id": "snes_nba_all_star_challenge",
+  "player_en": "Retro sports fans recall its novelty minigames—like H-O-R-S-E and Free Throw challenges—even while finding the main 1-on-1 mode clunky.",
+  "player_pt": "Fãs de esportes retrô lembram com carinho dos minijogos como H-O-R-S-E e arremessos livres, mesmo achando o modo principal 1 contra 1 travado.",
+  "pub": "Beam Software",
+  "reception_en": "Reviews were generally lukewarm, appreciating the NBA star roster and All-Star Weekend modes while criticizing stiff animations, sluggish controls, and shallow gameplay.",
+  "reception_pt": "As análises foram mornas, valorizando o elenco de estrelas da NBA e os eventos do All-Star Weekend, mas criticando animações duras, controles lentos e profundidade limitada.",
+  "sources": "Libretro DB · Wikipedia (NBA All-Star Challenge)",
+  "story_en": "Developed by Australian studio Beam Software and brought to SNES alongside Game Boy and Sega Genesis editions around 1992–1993, NBA All-Star Challenge focuses on individual star showcases rather than 5-on-5 seasons. Players pick from 27 NBA greats like Larry Bird, Patrick Ewing, and Scottie Pippen across 1-on-1 duels, H-O-R-S-E, 3-Point Shootouts, and Free Throw contests.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e lançado para SNES, Game Boy e Mega Drive entre 1992 e 1993, NBA All-Star Challenge foca em exibições individuais em vez de partidas 5 contra 5. O jogador escolhe entre 27 astros como Larry Bird, Patrick Ewing e Scottie Pippen em duelos, H-O-R-S-E, arremessos de três e lances livres.",
+  "trivia_en": "Because Michael Jordan held separate licensing agreements at the time, he is conspicuously absent from the game's 27-player NBA roster.",
+  "trivia_pt": "Por conta de acordos separados de imagem à época, Michael Jordan ficou visivelmente de fora do elenco de 27 astros da NBA no jogo.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam",
+      "reason_en": "Delivers far faster, smoother arcade basketball star power on the SNES.",
+      "reason_pt": "Entrega basquete arcade muito mais ágil e fluido com astros da NBA no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NBA Showdown",
+      "reason_en": "Offers full 5-on-5 licensed NBA matchups from the same 1993 era.",
+      "reason_pt": "Oferece partidas completas 5 contra 5 licenciadas da NBA da mesma safra de 1993.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "NBA All-Star Challenge",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

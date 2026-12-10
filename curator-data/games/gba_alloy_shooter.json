@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "A literal translated GBA catalog entry pointing toward explosive run-and-gun arcade shooter action.",
+  "hook_pt": "Um registro de catálogo do GBA traduzido literalmente que aponta para ação explosiva no estilo run-and-gun.",
+  "id": "gba_alloy_shooter",
+  "player_en": "Retro fans immediately spot \"Alloy\" as the classic Chinese catalog translation for \"Metal Slug,\" though this specific entry lacks verified ROM metadata.",
+  "player_pt": "Jogadores retrô logo reconhecem \"Alloy\" como a tradução chinesa clássica para \"Metal Slug\", embora este registro não traga metadados confirmados.",
+  "pub": "Unknown",
+  "reception_en": "No standalone critical reception exists for this translated catalog listing; verified reviews belong to official Metal Slug Advance releases.",
+  "reception_pt": "Não existe recepção crítica própria para este título traduzido de catálogo; análises verificadas referem-se ao lançamento oficial de Metal Slug Advance.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "Appearing under the literal name \"Alloy shooter\" with no confirmed developer, publisher, or release year, this Game Boy Advance listing reflects a translated catalog entry. In Chinese gaming parlance, SNK's Metal Slug franchise is famously titled \"Alloy Warhead\" (合金弹头), which automated translators frequently render as \"Alloy Shooter.\" Because this entry carries no verified release records here, it is cataloged transparently as an unstandardized naming variant.",
+  "story_pt": "Listada com o nome literal \"Alloy shooter\" e sem dados confirmados de desenvolvedora, publicadora ou ano, esta entrada de Game Boy Advance reflete um rótulo traduzido de catálogo. Em catálogos chineses, a franquia Metal Slug da SNK é chamada de \"Alloy Warhead\" (合金弹头), frequentemente vertida para \"Alloy Shooter\" em traduções automáticas. Sem registros oficiais vinculados aqui, o item permanece catalogado como variante não padronizada.",
+  "trivia_en": "SNK's Metal Slug Advance (2004) brought the arcade run-and-gun powerhouse directly to the GBA with collectible trading cards and new heroes Walter and Tyra.",
+  "trivia_pt": "Metal Slug Advance (2004) levou o clássico run-and-gun da SNK ao GBA com cartas colecionáveis e os protagonistas Walter e Tyra.",
+  "x_to_y": [
+    {
+      "game": "Metal Slug Advance (GBA)",
+      "reason_en": "The official 2004 GBA SNK run-and-gun hit matching this translated title lineage.",
+      "reason_pt": "O clássico oficial de 2004 da SNK no GBA ligado a essa tradução literal.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Contra Advance: The Alien Wars EX (GBA)",
+      "reason_en": "Relentless side-scrolling military shooting built for retro arcade purists.",
+      "reason_pt": "Tiroteio militar implacável em rolagem lateral para puristas de arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Alloy shooter",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

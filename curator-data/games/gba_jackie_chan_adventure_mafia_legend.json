@@ -1,0 +1,36 @@
+{
+  "dev": "Torus Games",
+  "genre": "Beat'em Up",
+  "hook_en": "Throw martial-arts combos and snag magical talismans in Jackie Chan's high-kicking GBA brawler!",
+  "hook_pt": "Encaixe golpes de kung fu e recupere talismãs mágicos no beat 'em up portátil de Jackie Chan!",
+  "id": "gba_jackie_chan_adventure_mafia_legend",
+  "player_en": "Fans of the animated series enjoy its brisk brawling, talisman powers, and faithful cartoon atmosphere.",
+  "player_pt": "Fãs da animação curtem a pancadaria ágil, os poderes dos talismãs e a ambientação fiel ao desenho.",
+  "pub": "Activision",
+  "reception_en": "Seen as a punchy, serviceable licensed beat 'em up for fans of the hit Kids' WB animated show.",
+  "reception_pt": "Visto como um beat 'em up licenciado ágil e competente para fãs da famosa animação.",
+  "sources": "GBA Catalog · Jackie Chan Adventures: Legend of the Dark Hand",
+  "story_en": "\"Jackie Chan Adventure - Mafia Legend\" is a machine-translated catalog variant of 2001's Jackie Chan Adventures: Legend of the Dark Hand (where \"Dark Hand\" translated via Chinese into \"Mafia\"). Developed by Torus Games for Activision, it sends Jackie punching and kicking through side-scrolling stages to stop Valmont's gang from seizing the twelve zodiac talismans.",
+  "story_pt": "\"Jackie Chan Adventure - Mafia Legend\" é uma variação de catálogo traduzida automaticamente de Jackie Chan Adventures: Legend of the Dark Hand (2001), em que \"Mão Negra\" virou \"Máfia\" na passagem pelo chinês. Criado pela Torus Games para a Activision, coloca Jackie em fases de rolagem lateral para impedir que a gangue de Valmont capture os doze talismãs do zodíaco.",
+  "trivia_en": "Australian developer Torus Games became a go-to studio for licensed GBA action games, later developing titles across Shrek, Scooby-Doo, and Spider-Man.",
+  "trivia_pt": "O estúdio australiano Torus Games foi um dos mais ativos em jogos licenciados de GBA, assinando também títulos de Shrek, Scooby-Doo e Homem-Aranha.",
+  "x_to_y": [
+    {
+      "game": "Jackie Chan Adventures: Legend of the Dark Hand",
+      "reason_en": "The standard Western catalog entry for this exact 2001 Torus Games brawler.",
+      "reason_pt": "O registro padrão ocidental para exatamente este mesmo beat 'em up de 2001 da Torus Games.",
+      "type": "series"
+    },
+    {
+      "game": "Double Dragon Advance",
+      "reason_en": "Essential GBA beat 'em up action with crisp martial-arts combos and tight pacing.",
+      "reason_pt": "Beat 'em up essencial no GBA com combos afiados de artes marciais e ritmo impecável.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Jackie Chan Adventure - Mafia Legend",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

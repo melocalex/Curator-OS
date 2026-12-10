@@ -1,0 +1,36 @@
+{
+  "dev": "Visual Concepts",
+  "genre": "Action",
+  "hook_en": "Sculpt slapstick combos with stop-motion clay fighters in Interplay's wacky 1994 parody brawler.",
+  "hook_pt": "Molde golpes malucos com lutadores de massinha em stop-motion nesta paródia escrachada de 1994 da Interplay.",
+  "id": "sega_clayfighter",
+  "player_en": "90s kids fondly remember Bad Mr. Frosty, Blue Suede Goo, and the goofy voice clips, even as fighting fans admit its mechanics trail behind Street Fighter II.",
+  "player_pt": "Quem jogou nos anos 90 lembra com carinho de Bad Mr. Frosty, Blue Suede Goo e das falas bobas, mesmo reconhecendo que a jogabilidade fica atrás de Street Fighter II.",
+  "pub": "Interplay",
+  "reception_en": "Wildly hyped in 1993–1994 for its genuine claymation visuals and comedy spoofing Street Fighter and Mortal Kombat, though reviewers noted sluggish controls and shallow depth.",
+  "reception_pt": "Muito badalado entre 1993 e 1994 pelos gráficos reais em massinha e pelo humor tirando sarro de Street Fighter e Mortal Kombat, embora a crítica apontasse controles lentos e pouca profundidade.",
+  "sources": "Libretro DB · Wikipedia (ClayFighter (video game))",
+  "story_en": "Developed by Visual Concepts and published by Interplay Productions (first on SNES in late 1993 and on Sega Genesis in 1994), ClayFighter poked fun at the booming arcade fighting craze. A meteor made of magical clay turns circus performers into bizarre brawlers—including Elvis-inspired Blue Suede Goo, snowman Bad Mr. Frosty, and shape-shifter Blob—animated from real sculpted clay figures digitized via stop-motion photography. Its quirky humor spawned multiple sequels across the 16-bit and Nintendo 64 eras.",
+  "story_pt": "Desenvolvido pela Visual Concepts e publicado pela Interplay (no SNES no fim de 1993 e no Mega Drive em 1994), ClayFighter satirizou a febre dos jogos de luta de fliperama. Um meteoro de argila mágica transforma artistas de circo em lutadores excêntricos — como Blue Suede Goo, Bad Mr. Frosty e Blob — animados com bonecos reais de massinha fotografados em stop-motion. O humor escrachado rendeu várias sequências até a era Nintendo 64.",
+  "trivia_en": "Danger Productions crafted actual physical clay models for every fighter and frame of animation before Visual Concepts digitized them onto 16-bit cartridges.",
+  "trivia_pt": "O estúdio Danger Productions esculpiu modelos reais de massinha para cada lutador e quadro de animação antes de tudo ser digitalizado para o cartucho.",
+  "x_to_y": [
+    {
+      "game": "ClayFighter 2: Judgment Clay",
+      "reason_en": "The direct 16-bit sequel doubling down on wacky claymation spoofs and surreal characters.",
+      "reason_pt": "A continuação direta em 16 bits que dobra a aposta no humor pastelão e nos lutadores de massinha.",
+      "type": "series"
+    },
+    {
+      "game": "Primal Rage",
+      "reason_en": "Shares the iconic mid-90s stop-motion digitized fighting aesthetic on Genesis, swapping clay clowns for dinosaurs.",
+      "reason_pt": "Compartilha a estética clássica de luta digitalizada em stop-motion dos anos 90 no Mega Drive, trocando palhaços por dinossauros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "ClayFighter",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

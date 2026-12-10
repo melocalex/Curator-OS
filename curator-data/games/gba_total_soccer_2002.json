@@ -1,0 +1,37 @@
+{
+  "dev": "Exient Entertainment",
+  "genre": "Sports",
+  "hook_en": "Pass, tackle, and curl top-corner strikes in a brisk, top-down handheld soccer throwdown.",
+  "hook_pt": "Passe, dê carrinhos e chute no ângulo em partidas velozes de futebol com visão superior no portátil.",
+  "id": "gba_total_soccer_2002",
+  "player_en": "Retro soccer fans appreciate its snappy arcade flow, reminiscent of 16-bit classics like Sensible Soccer.",
+  "player_pt": "Fãs de futebol retrô apreciam o ritmo ágil de fliperama, que lembra clássicos de 16 bits como Sensible Soccer.",
+  "pub": "Ubisoft",
+  "reception_en": "Earned solid-to-positive marks in Europe as a fast, playable handheld alternative to slower simulation-heavy football games.",
+  "reception_pt": "Recebeu boas avaliações na Europa como uma alternativa portátil rápida e gostosa de jogar frente a títulos mais lentos de simulação.",
+  "release_date": "2001-12-07",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Exient Entertainment and published by Ubisoft in late 2001, Total Soccer 2002 brings fast, accessible overhead football to the Game Boy Advance. Designed around responsive passing, aftertouch-style shooting, and international tournaments, it prioritizes quick arcade pacing over dense menus.",
+  "story_pt": "Desenvolvido pela Exient Entertainment e publicado pela Ubisoft no fim de 2001, Total Soccer 2002 leva um futebol ágil com visão superior ao Game Boy Advance. Pensado em torno de passes responsivos, finalizações com efeito e torneios internacionais, o jogo prioriza a fluidez arcade acima de menus pesados.",
+  "trivia_en": "Exient Entertainment went on to become a prolific handheld sports studio, later handling multiple portable FIFA and Madden editions.",
+  "trivia_pt": "A Exient Entertainment tornou-se um estúdio muito ativo em jogos esportivos portáteis, assumindo posteriormente várias edições de FIFA e Madden.",
+  "x_to_y": [
+    {
+      "game": "Total Soccer Manager",
+      "reason_en": "Companion Ubisoft 2001 GBA football title trading on-pitch action for dugout tactics.",
+      "reason_pt": "Título companheiro da Ubisoft em 2001 no GBA que troca os gramados pela prancheta de técnico.",
+      "type": "series"
+    },
+    {
+      "game": "Sensible Soccer",
+      "reason_en": "The legendary 16-bit top-down football blueprint that inspired Total Soccer's fast play.",
+      "reason_pt": "A lendária referência de futebol 16 bits com visão superior que inspirou o ritmo ágil de Total Soccer.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Total Soccer 2002",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

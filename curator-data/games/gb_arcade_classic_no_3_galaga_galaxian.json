@@ -1,0 +1,37 @@
+{
+  "dev": "Tose",
+  "genre": "Compilation",
+  "hook_en": "Blast waves of pixel insectoid fleets in Nintendo's crisp pocket pairing of Galaga and Galaxian.",
+  "hook_pt": "Destrua ondas de naves alienígenas pixeladas nesta dupla portátil clássica com Galaga e Galaxian.",
+  "id": "gb_arcade_classic_no_3_galaga_galaxian",
+  "player_en": "A staple pocket cartridge for arcade purists seeking faithful, pick-up-and-play high-score chasing on the go.",
+  "player_pt": "Cartucho indispensável para puristas de arcade que buscam bater recordes rapidamente em qualquer lugar.",
+  "pub": "Nintendo",
+  "reception_en": "Appreciated for preserving the brisk arcade rhythm of Namco's twin classics with welcome Super Game Boy arcade bezel support.",
+  "reception_pt": "Elogiado por preservar o ritmo ágil dos dois clássicos da Namco com belas bordas de fliperama no Super Game Boy.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Nintendo Arcade Classic Catalog",
+  "story_en": "Developed by Tose and published by Nintendo in 1995 as part of the Arcade Classic lineup, this compilation brings Namco's pioneering fixed shooters Galaxian (1979) and Galaga (1981) to the Game Boy. Both games faithfully recreate dive-bombing alien formations, dual-fighter captures, and bonus challenging stages on handheld screens.",
+  "story_pt": "Desenvolvido pela Tose e publicado pela Nintendo em 1995 na linha Arcade Classic, esta coletânea traz para o Game Boy dois pioneiros dos jogos de nave da Namco: Galaxian (1979) e Galaga (1981). Ambos recriam fielmente as formações alienígenas em mergulho, o resgate da nave dupla e as fases de bônus na telinha portátil.",
+  "trivia_en": "On Super Game Boy, the screen mimics an authentic arcade cabinet frame, and in Japan the package was released as Arcade Classic Series: Galaga & Galaxian.",
+  "trivia_pt": "No Super Game Boy, a borda simula o gabinete de um fliperama real, dando um charme extra às partidas em casa.",
+  "x_to_y": [
+    {
+      "game": "Arcade Classic No. 1: Asteroids & Missile Command (GB)",
+      "reason_en": "Another double-feature entry in Nintendo's 1995 Game Boy Arcade Classic series.",
+      "reason_pt": "Outro lançamento em dose dupla da série Arcade Classic da Nintendo no Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "Space Invaders (GB)",
+      "reason_en": "Taito's iconic fixed shooter with its own standout Game Boy conversion.",
+      "reason_pt": "O icônico clássico da Taito com uma excelente adaptação para o Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Arcade Classic No. 3 - Galaga & Galaxian",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

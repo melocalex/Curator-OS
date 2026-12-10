@@ -1,0 +1,43 @@
+{
+  "dev": "Blue Byte",
+  "genre": "Sports",
+  "hook_en": "Hit the baseline with legendary champion Jimmy Connors in a sharp 16-bit tennis simulation full of tournament tactics!",
+  "hook_pt": "Entre em quadra com o lendário campeão Jimmy Connors em um simulador de tênis 16 bits cheio de estratégia e torneios!",
+  "id": "snes_jimmy_connors_pro_tennis_tour",
+  "player_en": "Retro sports fans respect its deep career structure, adjustable camera perspectives, and smooth ball physics for an early-era SNES tennis title.",
+  "player_pt": "Fãs de esportes retrô respeitam seu modo carreira completo, ângulos de câmera ajustáveis e física precisa da bola para um título do início do SNES.",
+  "pub": "Ubisoft",
+  "reception_en": "Reviewers welcomed Blue Byte's SNES port as one of the more authentic court simulations of its era, praising its varied surfaces and solid controls compared to more arcade-styled rivals.",
+  "reception_pt": "Os críticos receberam bem o port da Blue Byte como um dos simuladores de quadra mais autênticos de sua época, elogiando os diferentes pisos e controles firmes frente a rivais mais arcade.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Jimmy Connors Pro Tennis Tour)",
+  "story_en": "Developed by German studio Blue Byte and published by Ubisoft, Jimmy Connors Pro Tennis Tour brought the acclaimed Amiga and Atari ST Pro Tennis Tour series to the Super Nintendo. Players compete across grass, clay, and hard courts in exhibition matches, world tours, and practice drills against a ball machine.",
+  "story_pt": "Desenvolvido pelo estúdio alemão Blue Byte e publicado pela Ubisoft, Jimmy Connors Pro Tennis Tour levou a aclamada série Pro Tennis Tour do Amiga e Atari ST para o Super Nintendo. Os jogadores disputam partidas em grama, saibro e quadra rápida em amistosos, torneios mundiais e treinos contra máquina lançadora de bolas.",
+  "trivia_en": "It is actually the third entry in Blue Byte's Pro Tennis Tour lineage, following two earlier computer releases before gaining Jimmy Connors's endorsement.",
+  "trivia_pt": "Na verdade, este é o terceiro título da linhagem Pro Tennis Tour da Blue Byte, sucedendo dois lançamentos para computador antes de ganhar o aval de Jimmy Connors.",
+  "x_to_y": [
+    {
+      "game": "Super Tennis",
+      "reason_en": "Nintendo's flagship early SNES tennis game with fast arcade pacing and deep tournament play.",
+      "reason_pt": "O clássico título de tênis do início do SNES, com ritmo ágil e torneios envolventes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Andre Agassi Tennis",
+      "reason_en": "Another 16-bit celebrity-endorsed tennis title focused on pro tour competition.",
+      "reason_pt": "Outro jogo de tênis dos 16 bits estrelado por um grande nome do circuito profissional.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Smash Tennis",
+      "reason_en": "Pairs crisp SNES court action with energetic multiplayer rallies.",
+      "reason_pt": "Combina ação refinada nas quadras do SNES com disputas animadas em multiplayer.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Jimmy Connors Pro Tennis Tour",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

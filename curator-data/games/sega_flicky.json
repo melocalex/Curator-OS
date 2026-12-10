@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action",
+  "hook_en": "Dart up arcade ladders, scoop up trailing baby Chirps, and dodge prowling cats in Sega's charming 1984 bird-rescue classic.",
+  "hook_pt": "Corra pelas plataformas, resgate os filhotes Chirps em fila e fuja dos gatos neste clássico encantador de 1984 da Sega.",
+  "id": "sega_flicky",
+  "player_en": "Arcade chasers love chaining long trails of Chirps to the exit door for huge bonus points while dodging Tiger and Iggy.",
+  "player_pt": "Fãs de arcade adoram formar longas filas de Chirps até a saída para multiplicar a pontuação enquanto escapam dos gatos Tiger e do lagarto Iggy.",
+  "pub": "Sega",
+  "reception_en": "Celebrated as one of Sega's defining pre-Sonic arcade hits, and fondly received on Mega Drive as a pure, faithful slice of retro arcade action.",
+  "reception_pt": "Celebrado como um dos grandes sucessos arcade da Sega antes de Sonic e bem recebido no Mega Drive como uma dose fiel de ação retrô.",
+  "sources": "Libretro DB · Wikipedia (Flicky)",
+  "story_en": "Originally created by Sega for arcades in May 1984, Flicky arrived on the Mega Drive via Japan's Sega Meganet service before seeing a 1991 cartridge release in the West. Players guide the nimble blue bird Flicky across single-screen wrap-around rooms to herd scattered Chirps safely to the exit while tossing household items at pursuing cats and lizards.",
+  "story_pt": "Criado originalmente pela Sega para os arcades em maio de 1984, Flicky chegou ao Mega Drive pelo serviço japonês Sega Meganet antes de ganhar cartucho no Ocidente em 1991. O jogador controla o ágil pássaro azul Flicky em telas contínuas para conduzir os filhotes Chirps em segurança até a saída, arremessando objetos contra gatos e lagartos.",
+  "trivia_en": "Flicky's blue bird hero became the direct inspiration for the \"Flickies\" trapped inside Badniks in Sonic the Hedgehog—and starred again in 1996's Sonic 3D Blast.",
+  "trivia_pt": "O passarinho azul de Flicky inspirou diretamente os \"Flickies\" presos nos robôs Badniks de Sonic the Hedgehog — e voltou a estrelar Sonic 3D Blast em 1996.",
+  "x_to_y": [
+    {
+      "game": "Sonic 3D Blast",
+      "reason_en": "1996 Sonic spin-off centered entirely around rescuing Flicky birds.",
+      "reason_pt": "Derivado de Sonic de 1996 focado inteiramente no resgate dos pássaros Flicky.",
+      "type": "series"
+    },
+    {
+      "game": "Mappy",
+      "reason_en": "Shares snappy 1980s single-screen platform-chase arcade energy.",
+      "reason_pt": "Compartilha o ritmo ágil de perseguição em tela única dos arcades dos anos 80.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Flicky",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

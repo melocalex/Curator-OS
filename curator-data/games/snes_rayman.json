@@ -1,0 +1,36 @@
+{
+  "dev": "Ludimedia SAS",
+  "genre": "Platform",
+  "hook_en": "Wind up Rayman's telescopic fist and explore the earliest 16-bit prototype of Ubisoft's limbless platforming icon.",
+  "hook_pt": "Gire o punho telescópico de Rayman e explore o protótipo original em 16-bit que deu origem ao mascote sem braços da Ubisoft.",
+  "id": "snes_rayman",
+  "player_en": "Preservationists treasure this playable SNES prototype as a rare window into how Michel Ancel's 1995 32-bit hit began life on Nintendo's 16-bit hardware.",
+  "player_pt": "Preservacionistas valorizam este protótipo jogável de SNES como uma janela rara para o início da criação de Michel Ancel antes da migração para os 32-bit em 1995.",
+  "pub": "Ubisoft",
+  "reception_en": "While the SNES edition was cancelled before retail launch, the finished 1995 game earned widespread acclaim for its lush hand-drawn visuals and imaginative worlds.",
+  "reception_pt": "Embora a edição de SNES tenha sido cancelada antes de chegar às lojas, o jogo final de 1995 recebeu ampla aclamação pelo visual desenhado à mão e pelos mundos imaginativos.",
+  "sources": "Libretro DB · Wikipedia (Rayman (video game))",
+  "story_en": "Before becoming a 1995 landmark on the Atari Jaguar, PlayStation, and Sega Saturn, Rayman began development at Ludimedia and Ubi Pictures as a Super NES title. Designed by Michel Ancel, the SNES version introduced Rayman's quest to rescue the Electoons and recover the Great Protoon from Mr. Dark, before Ubisoft pivoted the project to next-generation CD and 32-bit platforms.",
+  "story_pt": "Antes de virar um marco em 1995 no Atari Jaguar, PlayStation e Sega Saturn, Rayman começou a ser desenvolvido pela Ludimedia e Ubi Pictures para o Super NES. Criado por Michel Ancel, o projeto de SNES já trazia a jornada para resgatar os Electoons e recuperar o Great Protoon das mãos de Mr. Dark, até a Ubisoft migrar o desenvolvimento para plataformas 32-bit e CD.",
+  "trivia_en": "Long thought lost forever, a working Super NES Rayman prototype was recovered by historian Omar Cornut in 2016 and publicly shared for preservation in 2017.",
+  "trivia_pt": "Considerado perdido por décadas, um protótipo funcional de Rayman para Super NES foi recuperado pelo historiador Omar Cornut em 2016 e compartilhado publicamente para preservação em 2017.",
+  "x_to_y": [
+    {
+      "game": "Rayman (PS1 / Jaguar)",
+      "reason_en": "The finished 1995 32-bit platformer that grew directly out of this cancelled SNES prototype.",
+      "reason_pt": "A versão final de 32-bit lançada em 1995 que nasceu diretamente deste protótipo de SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "Another visually lush SNES platformer filled with secrets, collectibles, and tight stage design.",
+      "reason_pt": "Outro jogo de plataforma visualmente exuberante do SNES, repleto de segredos e fases bem construídas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Rayman",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

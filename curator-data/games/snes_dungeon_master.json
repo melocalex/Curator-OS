@@ -1,0 +1,37 @@
+{
+  "dev": "FTL Games",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Descend into a real-time first-person labyrinth where hunger, torchlight, and rune-based spells mean life or death.",
+  "hook_pt": "Desça por um labirinto em primeira pessoa em tempo real onde fome, tochas e feitiços rúnicos separam a vida da morte.",
+  "id": "snes_dungeon_master",
+  "player_en": "RPG purists hail it as a landmark pioneer of real-time grid crawling, praising its atmospheric sound cues and tactile rune magic.",
+  "player_pt": "Puristas de RPG o reverenciam como um marco pioneiro da exploração em grade em tempo real, elogiando o áudio atmosférico e a magia por runas.",
+  "pub": "JVC",
+  "reception_en": "Celebrated upon computer launch as a revolutionary RPG milestone, the 1991–1993 SNES adaptation impressed critics as a surprisingly faithful console translation.",
+  "reception_pt": "Celebrado nos computadores como um marco revolucionário dos RPGs, o porte de SNES impressionou a crítica por traduzir com surpreendente fidelidade a experiência aos consoles.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (Dungeon Master (video game)) · Wikipedia PT",
+  "story_en": "Created by FTL Games for the Atari ST in 1987, Dungeon Master revolutionized computer RPGs by trading turn-based menus for real-time first-person dungeon crawling. Adapted exclusively among home consoles for the Super Nintendo via Victor Musical Industries and JVC, it challenges a party of four champions to master rune combinations, manage food and torches, and defeat Lord Chaos.",
+  "story_pt": "Criado pela FTL Games para Atari ST em 1987, Dungeon Master revolucionou os RPGs ao trocar menus em turnos pela exploração de masmorras em primeira pessoa em tempo real. Adaptado entre os consoles domésticos exclusivamente para o Super Nintendo pela Victor Musical Industries e JVC, desafia quatro campeões a combinar runas, racionar comida e tochas e derrotar Lord Chaos.",
+  "trivia_en": "Dungeon Master was the best-selling game of all time on the Atari ST and inspired later classics like Eye of the Beholder and Legend of Grimrock.",
+  "trivia_pt": "Dungeon Master foi o jogo mais vendido da história do Atari ST e inspirou clássicos posteriores como Eye of the Beholder e Legend of Grimrock.",
+  "x_to_y": [
+    {
+      "game": "Eye of the Beholder",
+      "reason_en": "Brings the same real-time grid-based first-person dungeon crawling to the Dungeons & Dragons universe.",
+      "reason_pt": "Leva a mesma exploração de masmorras em grade em tempo real ao universo de Dungeons & Dragons.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wizardry V: Heart of the Maelstrom",
+      "reason_en": "A classic hardcore SNES first-person dungeon crawler with deep party building.",
+      "reason_pt": "Um clássico exigente de masmorras em primeira pessoa no SNES com criação profunda de grupo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Dungeon Master",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

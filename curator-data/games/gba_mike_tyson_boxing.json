@@ -1,0 +1,36 @@
+{
+  "dev": "Virtucraft",
+  "genre": "Sports",
+  "hook_en": "Step into the ring for fast-paced arcade boxing and career bouts starring heavyweight icon Mike Tyson.",
+  "hook_pt": "Suba ao ringue para combates rápidos de boxe arcade e disputas de carreira estrelando o ícone dos pesos pesados Mike Tyson.",
+  "id": "gba_mike_tyson_boxing",
+  "player_en": "Boxing fans highlight its colorful oversized sprites and straightforward pick-up-and-play ring action over deep simulation.",
+  "player_pt": "Fãs de boxe destacam os sprites grandes e coloridos e a ação direta no ringue em vez de simulação complexa.",
+  "pub": "Ubisoft",
+  "reception_en": "Received mixed reviews at launch, with critics noting accessible arcade punch mechanics alongside repetitive opponent patterns.",
+  "reception_pt": "Recebeu críticas mistas no lançamento, com avaliadores citando mecânicas acessíveis de soco ao lado de padrões repetitivos dos adversários.",
+  "sources": "Libretro DB · Wikipedia (Mike Tyson Boxing)",
+  "story_en": "Mike Tyson Boxing for the Game Boy Advance was developed by Virtucraft and published by Ubisoft in 2002. Following the 2000 PlayStation release (known as Prince Naseem Boxing in the UK), the GBA edition translates heavyweight championship bouts into a vivid 2D behind-the-boxer perspective. Players duck, block, and throw hooks and uppercuts across quick exhibition matches and a multi-tier tournament ladder.",
+  "story_pt": "Mike Tyson Boxing para Game Boy Advance foi desenvolvido pela Virtucraft e publicado pela Ubisoft em 2002. Seguindo o título de PlayStation lançado em 2000 (conhecido no Reino Unido como Prince Naseem Boxing), a edição de GBA adapta as lutas dos pesos pesados para uma visão 2D vibrante atrás do boxeador. O jogador esquiva, defende e aplica ganchos e cruzados em lutas rápidas e torneios por cinturões.",
+  "trivia_en": "Virtucraft developed multiple early GBA ports for Midway and Ubisoft, including Mortal Kombat Advance alongside Mike Tyson Boxing.",
+  "trivia_pt": "A Virtucraft desenvolveu várias conversões iniciais do GBA para a Midway e a Ubisoft, incluindo Mortal Kombat Advance além de Mike Tyson Boxing.",
+  "x_to_y": [
+    {
+      "game": "Ready 2 Rumble Boxing: Round 2 (GBA)",
+      "reason_en": "Offers flamboyant arcade boxing action with stylized fighters on the same handheld.",
+      "reason_pt": "Oferece boxe arcade extravagante com lutadores estilizados no mesmo portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wade Hixton's Counter Punch",
+      "reason_en": "A cult-favorite GBA boxing gem inspired directly by Punch-Out!!'s rhythmic counterplay.",
+      "reason_pt": "Uma joia cult de boxe no GBA inspirada diretamente nos contra-ataques rítmicos de Punch-Out!!.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Mike Tyson Boxing",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

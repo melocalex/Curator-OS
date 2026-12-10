@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Awaken the power of the Light Dragon as Ryu and embark on Capcom's timeless fantasy quest on GBA!",
+  "hook_pt": "Desperte o poder do Dragão da Luz na pele de Ryu e embarque no RPG clássico da Capcom no GBA!",
+  "id": "gba_breath_of_fire",
+  "player_en": "RPG fans appreciate the GBA version's faster dash movement, crisper menus, and portable chance to revisit a 16-bit cornerstone.",
+  "player_pt": "Fãs de RPG valorizam a corrida mais rápida, os menus limpos e a chance de revisitar esse marco dos 16 bits no portátil.",
+  "pub": "Capcom",
+  "reception_en": "Well received on GBA as a faithful portable revival of the 1993 SNES classic, though some noted its old-school encounter rate.",
+  "reception_pt": "Bem recebido no GBA como uma reedição portátil fiel ao clássico de SNES de 1993, embora alguns tenham notado a alta taxa de encontros aleatórios.",
+  "sources": "Libretro DB · Wikipedia (Breath of Fire (video game))",
+  "story_en": "Originally released for the Super Nintendo in 1993 and localized in North America by Square Soft in 1994, Breath of Fire was ported by Capcom to the Game Boy Advance in 2001. Players follow Ryu, last survivor of the Light Dragon Clan, alongside winged princess Nina and an animal-folk party to stop the Dark Dragon empire, enhanced on GBA with a dash button and Link Cable item trading.",
+  "story_pt": "Lançado originalmente para SNES em 1993 e localizado nos EUA pela Square Soft em 1994, Breath of Fire chegou ao Game Boy Advance em 2001 pela própria Capcom. Acompanhe Ryu, último herdeiro do Clã do Dragão da Luz, ao lado da princesa alada Nina e aliados únicos contra o império do Dragão Negro, agora com botão de corrida e troca de itens via cabo link.",
+  "trivia_en": "Square Soft actually handled the original 1994 North American localization and promotion of Breath of Fire before Capcom published the GBA port itself.",
+  "trivia_pt": "A Square Soft cuidou da localização e promoção original de Breath of Fire nos EUA em 1994, antes de a própria Capcom publicar a versão de GBA.",
+  "x_to_y": [
+    {
+      "game": "Breath of Fire II",
+      "reason_en": "Expands the Dragon Clan saga with town-building and Shaman fusions on GBA.",
+      "reason_pt": "Expande a saga dos dragões no GBA com construção de cidade e fusões com xamãs.",
+      "type": "series"
+    },
+    {
+      "game": "Golden Sun",
+      "reason_en": "Offers another beloved turn-based GBA fantasy RPG with elemental powers and rich dungeons.",
+      "reason_pt": "Oferece outro RPG de fantasia adorado no GBA, com poderes elementais e ótimas masmorras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Breath of Fire",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

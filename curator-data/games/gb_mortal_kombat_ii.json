@@ -1,0 +1,37 @@
+{
+  "dev": "Probe Software",
+  "genre": "Fighting",
+  "hook_en": "Unleash uppercuts, friendships, and iconic Fatalities in the Game Boy's finest, fastest portable Mortal Kombat port.",
+  "hook_pt": "Acerte ganchos, Friendships e Fatalities icônicos na melhor e mais rápida conversão de Mortal Kombat para o Game Boy.",
+  "id": "gb_mortal_kombat_ii",
+  "player_en": "Retro fighting fans rank it leaps ahead of the first Game Boy port, applauding its fluid controls, expanded roster, and intact Fatalities.",
+  "player_pt": "Fãs de jogos de luta o colocam muito acima do primeiro port de Game Boy, elogiando os controles fluidos, o elenco maior e os Fatalities preservados.",
+  "pub": "Acclaim",
+  "reception_en": "Praised upon release as a massive improvement over the 1993 Game Boy original and one of the most playable handheld fighters of its generation.",
+  "reception_pt": "Elogiado no lançamento como um salto enorme em relação ao primeiro jogo de Game Boy de 1993 e um dos jogos de luta mais jogáveis do portátil.",
+  "release_date": "1994-09-09",
+  "sources": "Libretro DB · Wikipedia (Mortal Kombat II)",
+  "story_en": "Ported by Probe Software and published by Acclaim in September 1994, Mortal Kombat II rebuilt its Game Boy engine to deliver far smoother movement than its predecessor. Featuring eight playable kombatants—including Scorpion, Sub-Zero, Mileena, and Liu Kang—plus Kintaro and Shao Kahn as bosses, it brought the arcade sequel's dark arena action into pocket form.",
+  "story_pt": "Convertido pela Probe Software e publicado pela Acclaim em setembro de 1994, Mortal Kombat II reconstruiu seu motor no Game Boy para oferecer fluidez muito superior à do antecessor. Com oito lutadores jogáveis — como Scorpion, Sub-Zero, Mileena e Liu Kang — além de Kintaro e Shao Kahn, levou a intensidade do fliperama ao bolso.",
+  "trivia_en": "Despite hardware limits trimming Baraka, Kung Lao, Johnny Cage, and Raiden from the Game Boy roster, Probe kept signature Fatalities and even Babalities intact.",
+  "trivia_pt": "Apesar de os limites do cartucho terem cortado Baraka, Kung Lao, Johnny Cage e Raiden do elenco, a Probe manteve Fatalities clássicos e até os Babalities.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat",
+      "reason_en": "The 1993 original that started Mortal Kombat's handheld history.",
+      "reason_pt": "O original de 1993 que iniciou a trajetória portátil de Mortal Kombat.",
+      "type": "series"
+    },
+    {
+      "game": "Street Fighter II",
+      "reason_en": "Pairs with MKII as a must-play 1990s Game Boy fighting showpiece.",
+      "reason_pt": "Forma com MKII a dupla essencial de jogos de luta dos anos 1990 no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mortal Kombat II",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

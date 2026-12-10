@@ -1,0 +1,36 @@
+{
+  "dev": "Sega Technical Institute",
+  "genre": "Platformer / Adventure",
+  "hook_en": "Swap nine wild helmets to morph into knights, ninjas, and tanks inside a rogue VR arcade!",
+  "hook_pt": "Troque nove capacetes malucos para virar cavaleiro, ninja ou tanque em um fliperama de RV fora de controle!",
+  "id": "sega_kid_chameleon",
+  "player_en": "Fans still debate the best teleporter shortcuts through its 100-plus stages and cherish its marathon challenge without saves.",
+  "player_pt": "Jogadores ainda discutem os melhores atalhos entre suas mais de 100 fases e curtem a maratona clássica sem sistema de save.",
+  "pub": "Sega",
+  "reception_en": "Praised at launch for its massive stage count, inventive mask powers, and snappy controls, though reviewers noted the lack of a password or save feature made marathon runs punishing.",
+  "reception_pt": "Elogiado no lançamento pelo número enorme de fases, poderes criativos das máscaras e controles ágeis, embora a falta de senhas ou save tenha sido criticada.",
+  "sources": "Libretro DB · Wikipedia (Kid Chameleon)",
+  "story_en": "Created by Sega Technical Institute for the Genesis, Kid Chameleon casts players as Casey, a cool arcade kid diving into a rogue virtual-reality game called Wild Side to rescue trapped players. Across more than 100 branching stages, collecting nine different helmets transforms him into personas like Red Stealth, Iron Knight, and Maniaxe to reach each level's flag.",
+  "story_pt": "Criado pelo Sega Technical Institute para o Mega Drive, Kid Chameleon coloca você no papel de Casey, um garoto que entra no fliperama de realidade virtual Wild Side para salvar amigos presos por uma IA rebelde. Em mais de 100 fases cheias de rotas alternativas, nove capacetes transformam o herói em figuras como samurai, cavaleiro ou maníaco de machado.",
+  "trivia_en": "The game features over 100 distinct levels packed with hidden warp teleporters, yet includes no password or battery backup—requiring endurance or shortcuts to finish in one sitting.",
+  "trivia_pt": "Apesar de contar com mais de 100 fases e teletransportes secretos, o cartucho não possui senhas nem bateria para salvar o progresso.",
+  "x_to_y": [
+    {
+      "game": "Decap Attack",
+      "reason_en": "Another quirky 16-bit Sega platformer packed with inventive stages and offbeat transformations.",
+      "reason_pt": "Outro plataforma excêntrico de 16 bits da Sega cheio de fases criativas e transformações curiosas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Comix Zone",
+      "reason_en": "Fellow Sega Technical Institute action hit built around trapping a hero inside a living pop-culture medium.",
+      "reason_pt": "Outro sucesso do Sega Technical Institute que prende o protagonista dentro de uma mídia pop viva.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Kid Chameleon",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

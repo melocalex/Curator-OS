@@ -1,0 +1,36 @@
+{
+  "dev": "Images Software",
+  "genre": "Adventure",
+  "hook_en": "Hop on Marty McFly's hoverboard and race across 2015, alternate 1985, and 1955 to restore the space-time continuum.",
+  "hook_pt": "Suba no hoverboard de Marty McFly e atravesse 2015, 1985 alternativo e 1955 para consertar a linha do tempo.",
+  "id": "SMS_back_to_the_future_part_ii",
+  "player_en": "Curious collectors play it for the movie nostalgia and hoverboard music, though most warn of punishing hitboxes and frustrating controls.",
+  "player_pt": "Colecionadores jogam pela nostalgia do filme e pela trilha do hoverboard, mas costumam alertar sobre controles travados e dificuldade punitiva.",
+  "pub": "Image Works",
+  "reception_en": "Critics panned the 8-bit conversion for repetitive stage layouts, awkward controls, and a loose connection to the hit film's pacing.",
+  "reception_pt": "A crítica detonou a conversão 8-bits pelas fases repetitivas, controles imprecisos e pouca sintonia com o ritmo empolgante do filme.",
+  "sources": "Libretro DB · Wikipedia (Back to the Future Part II (video game))",
+  "story_en": "Adapted from the 1989 blockbuster and brought to the Master System after its 1990 home-computer debut, Back to the Future Part II splits the plot into five action stages. Players dodge Griff's gang on a hoverboard, slip past guards in Biff's casino, and retrieve the Sports Almanac before time runs out.",
+  "story_pt": "Adaptado do sucesso de 1989 e trazido ao Master System após estrear nos microcomputadores em 1990, Back to the Future Part II divide a trama em cinco fases de ação. O jogador desvia da gangue de Griff no hoverboard, dribla seguranças no cassino de Biff e tenta recuperar o almanaque esportivo.",
+  "trivia_en": "One level drops players into a sliding-tile puzzle inside Biff's Pleasure Palace just when the movie's tension is supposed to peak.",
+  "trivia_pt": "Uma das fases interrompe a ação para colocar Marty em um quebra-cabeça de peças deslizantes dentro do cassino de Biff.",
+  "x_to_y": [
+    {
+      "game": "Back to the Future Part III (SMS)",
+      "reason_en": "Continues Image Works' movie tie-in series with Wild West train chases and shooting stages.",
+      "reason_pt": "Continua a série baseada nos filmes de Image Works, agora com perseguições de trem e tiroteios no Velho Oeste.",
+      "type": "series"
+    },
+    {
+      "game": "Terminator 2: Judgment Day (SMS)",
+      "reason_en": "Another unforgiving early-90s film tie-in where movie fans brave tough 8-bit mechanics.",
+      "reason_pt": "Mais uma adaptação difícil dos anos 90 em que a nostalgia cinematográfica enfrenta mecânicas exigentes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Back to the Future Part II",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Board",
+  "hook_en": "Play quick-fire Japanese mahjong tables behind one of the wildest literal character translations in GBA ROM history.",
+  "hook_pt": "Dispute mesas rápidas de mahjong japonês por trás de uma das traduções literais mais peculiares dos catálogos de GBA.",
+  "id": "gba_west_principle_keiko_hall_sparrow",
+  "player_en": "Retro catalog sleuths love decoding absurd literal translations like this to uncover real Japanese mahjong software tucked inside GBA archives.",
+  "player_pt": "Detetives de catálogos retrô adoram decifrar traduções literais absurdas como esta para encontrar jogos reais de mahjong japonês escondidos no acervo do GBA.",
+  "pub": "Unknown",
+  "reception_en": "Strictly a Japan-oriented tabletop release in spirit, portable GBA mahjong cartridges rarely received Western reviews while serving dedicated domestic mahjong players.",
+  "reception_pt": "Voltado estritamente ao público japonês de jogos de mesa, o mahjong portátil de GBA raramente recebeu cobertura ocidental, atendendo jogadores locais do gênero.",
+  "sources": "Retro GBA ROM catalog archive",
+  "story_en": "\"West Principle Keiko Hall Sparrow\" is a hilarious character-by-character machine translation of a Japanese mahjong GBA listing linked to manga artist Rieko Saibara (whose surname characters translate literally as \"West\" and \"Principle,\" while \"Mahjong\" translates as \"Sparrow\"). Players sit at stylized tabletop matches featuring quirky personalities, fast tile draws, and classic Japanese riichi mahjong rules.",
+  "story_pt": "\"West Principle Keiko Hall Sparrow\" é uma tradução automática hilária, ideograma por ideograma, de um título japonês de mahjong no GBA ligado à mangaká Rieko Saibara (cujos caracteres viram literalmente \"Oeste\" e \"Princípio\", enquanto \"Mahjong\" vira \"Pardal\"). O jogador disputa mesas estilizadas com personagens carismáticos e regras tradicionais de riichi mahjong.",
+  "trivia_en": "In Japanese and Chinese, the word for mahjong (麻雀) literally translates as \"hemp sparrow,\" which is why automated ROM translators constantly turn mahjong games into \"sparrow\" titles.",
+  "trivia_pt": "Em japonês e chinês, o termo mahjong (麻雀) significa literalmente \"pardal\", motivo pelo qual tradutores automáticos vivem transformando jogos de mahjong em títulos com \"sparrow\".",
+  "x_to_y": [
+    {
+      "game": "Clubhouse Games",
+      "reason_en": "Includes accessible riichi mahjong alongside dozens of classic board and tile games.",
+      "reason_pt": "Inclui riichi mahjong acessível junto de dezenas de jogos clássicos de mesa e peças.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "46 Okunen Monogatari / Yakuman DS",
+      "reason_en": "Showcases Nintendo's own streamlined portable approach to Japanese mahjong.",
+      "reason_pt": "Mostra a própria abordagem portátil e direta da Nintendo para o mahjong japonês.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "West Principle Keiko Hall Sparrow",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

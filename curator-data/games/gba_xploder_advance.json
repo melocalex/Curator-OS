@@ -1,0 +1,36 @@
+{
+  "dev": "Blaze",
+  "genre": "Utility",
+  "hook_en": "Unlock infinite lives, maxed stats, and hidden debug secrets with Blaze's classic GBA cheat cartridge software.",
+  "hook_pt": "Libere vidas infinitas, status no máximo e segredos ocultos com o clássico cartucho de códigos da Blaze para GBA.",
+  "id": "gba_xploder_advance",
+  "player_en": "Retro tinkerers value Xploder Advance as a nostalgic piece of early-2000s handheld hardware history, right alongside GameShark and Action Replay.",
+  "player_pt": "Entusiastas de hardware retrô valorizam o Xploder Advance como peça nostálgica do início dos anos 2000, ao lado de GameShark e Action Replay.",
+  "pub": "Blaze",
+  "reception_en": "As a utility cartridge rather than a commercial game, it gained a loyal following among European GBA owners seeking cheats and save backups.",
+  "reception_pt": "Como cartucho utilitário e não um jogo convencional, conquistou público fiel na Europa entre donos de GBA que buscavam códigos e gerenciamento de saves.",
+  "sources": "Retro GBA ROM catalog archive; Blaze Xploder Advance",
+  "story_en": "Released by Blaze in 2001 as a pass-through cheat cartridge for the Game Boy Advance, Xploder Advance lets players modify game memory using hexadecimal cheat codes. Sitting between the handheld and a retail cartridge, its built-in software menu allowed users to toggle infinite health, unlock hidden characters, and experiment freely with single-player games.",
+  "story_pt": "Lançado pela Blaze em 2001 como cartucho intermediário de trapaças para o Game Boy Advance, o Xploder Advance permitia alterar a memória dos jogos com códigos hexadecimais. Encaixado entre o portátil e o cartucho original, seu menu ativava vida infinita, personagens secretos e modificações livres em títulos solo.",
+  "trivia_en": "Xploder served primarily as the European rival to InterAct's GameShark and Datel's Action Replay across multiple console generations.",
+  "trivia_pt": "A linha Xploder atuou principalmente como rival europeia do GameShark e do Action Replay ao longo de várias gerações de consoles.",
+  "x_to_y": [
+    {
+      "game": "Action Replay GBX",
+      "reason_en": "Competing cheat-code and save-management cartridge from Datel for GBA.",
+      "reason_pt": "Cartucho concorrente da Datel para códigos e gerenciamento de saves no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "GameShark Advance",
+      "reason_en": "North America's iconic GBA memory-hacking cheat device of the same era.",
+      "reason_pt": "O icônico acessório norte-americano de códigos para GBA da mesma época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Xploder Advance",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

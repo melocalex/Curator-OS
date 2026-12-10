@@ -1,0 +1,37 @@
+{
+  "dev": "Crawfish Interactive",
+  "genre": "Racing",
+  "hook_en": "Hit the CART Championship circuit in a brisk GBA Formula racer adapted from the 2001 Sylvester Stallone film.",
+  "hook_pt": "Acelere no circuito da Fórmula Mundial nesta corrida ágil de GBA inspirada no filme de Sylvester Stallone de 2001.",
+  "id": "gba_driven",
+  "player_en": "GBA racing collectors commend Crawfish Interactive's surprisingly smooth pseudo-3D engine, even if its track design stays straightforward.",
+  "player_pt": "Colecionadores elogiam o motor pseudo-3D surpreendentemente fluido da Crawfish Interactive no GBA, mesmo com pistas bem diretas.",
+  "pub": "BAM! Entertainment",
+  "reception_en": "Received mixed reviews overall, though the GBA edition frequently fared better than its console counterparts thanks to solid portable speed.",
+  "reception_pt": "Teve recepção mista no geral, embora a edição de GBA tenha sido muitas vezes melhor vista que as de console pela boa sensação de velocidade portátil.",
+  "release_date": "2001-12-06",
+  "sources": "Libretro DB · Wikipedia (Driven (video game))",
+  "story_en": "Developed by Crawfish Interactive and published by BAM! Entertainment in 2001, Driven adapts the Renny Harlin racing movie starring Sylvester Stallone for the Game Boy Advance. Players pilot high-speed Champ Cars across international street and oval circuits using a fast sprite-scaling 3D perspective.",
+  "story_pt": "Desenvolvido pela Crawfish Interactive e publicado pela BAM! Entertainment em 2001, Driven adapta para o Game Boy Advance o filme de corrida dirigido por Renny Harlin com Sylvester Stallone. Os jogadores pilotam carros da Fórmula Mundial em circuitos urbanos e ovais com uma rápida perspectiva em escalonamento de sprites.",
+  "trivia_en": "While BAM! Studios Europe handled the PlayStation 2 and GameCube versions, acclaimed handheld studio Crawfish Interactive built the GBA version from scratch.",
+  "trivia_pt": "Enquanto a BAM! Studios Europe cuidou das versões de PS2 e GameCube, o respeitado estúdio portátil Crawfish Interactive construiu a edição de GBA do zero.",
+  "x_to_y": [
+    {
+      "game": "Downforce",
+      "reason_en": "Another early GBA pseudo-3D open-wheel racer built around high-speed street drafting.",
+      "reason_pt": "Outra corrida pseudo-3D de fórmula do início do GBA focada em velocidade urbana.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Top Gear Rally (GBA)",
+      "reason_en": "Showcases full 3D polygon racing pushed to impressive limits on Game Boy Advance.",
+      "reason_pt": "Mostra corridas em polígonos 3D levadas a limites impressionantes no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Driven",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

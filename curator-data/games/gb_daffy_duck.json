@@ -1,0 +1,42 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Action",
+  "hook_en": "Suit up as Duck Dodgers and blast Marvin the Martian's alien squad in Sunsoft's crisp Game Boy platformer.",
+  "hook_pt": "Vista o uniforme de Duck Dodgers e enfrente as tropas alienígenas de Marvin, o Marciano, neste ágil jogo da Sunsoft.",
+  "id": "gb_daffy_duck",
+  "player_en": "Retro Looney Tunes fans love Sunsoft's expressive Daffy animations and catchy soundtrack on the monochrome handheld.",
+  "player_pt": "Fãs retrô dos Looney Tunes adoram as animações expressivas de Patolino feitas pela Sunsoft e a trilha sonora contagiante no portátil.",
+  "pub": "Sunsoft",
+  "reception_en": "Well received for Sunsoft's trademark polish and playful cartoon personality, standing alongside the studio's better licensed Game Boy efforts.",
+  "reception_pt": "Bem recebido pelo polimento característico da Sunsoft e personalidade cartunesca divertida, figurando entre os melhores licenciados do estúdio no portátil.",
+  "sources": "Libretro DB · Curated Retro Knowledge",
+  "story_en": "Developed and published by Sunsoft in 1994–1995 (and released in Japan as Daffy Duck: The Marvin Missions—not to be confused with the separate SNES game), Daffy Duck puts the wisecracking mallard in his iconic Duck Dodgers space suit. Armed with a raygun and jetpack bursts, Daffy hops across sci-fi stages to foil Marvin the Martian's schemes. Sunsoft packed the cartridge with expressive cartoon sprite animations and brisk arcade platforming.",
+  "story_pt": "Desenvolvido e publicado pela Sunsoft entre 1994 e 1995 (distinto da versão de Super Nintendo), Daffy Duck coloca o sarcástico Patolino em seu icônico traje espacial de Duck Dodgers. Equipado com pistola de raios e propulsor a jato, ele salta por fases de ficção científica para frustrar os planos de Marvin, o Marciano. A Sunsoft caprichou nas animações expressivas dos sprites e na ação ágil de plataforma.",
+  "trivia_en": "Despite sharing the Duck Dodgers premise with SNES's Daffy Duck: The Marvin Missions, the Game Boy release is a completely original side-scroller designed specifically by Sunsoft for the handheld.",
+  "trivia_pt": "Apesar de dividir a premissa espacial com o título de Super Nintendo, o jogo de Game Boy é uma aventura lateral totalmente inédita criada pela Sunsoft para o portátil.",
+  "x_to_y": [
+    {
+      "game": "Daffy Duck: Fowl Play",
+      "reason_en": "Sunsoft's colorful Game Boy Color follow-up sending Daffy chasing treasure across cartoon stages.",
+      "reason_pt": "A sequência colorida da Sunsoft no Game Boy Color colocando Patolino em busca de tesouros.",
+      "type": "series"
+    },
+    {
+      "game": "Looney Tunes (GB)",
+      "reason_en": "Sunsoft's charming 1992 Game Boy anthology letting you switch across seven classic Warner Bros. stars.",
+      "reason_pt": "A encantadora antologia da Sunsoft de 1992 no Game Boy com sete personagens clássicos da Warner Bros.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Batman: The Video Game (GB)",
+      "reason_en": "Showcases Sunsoft's razor-sharp Game Boy action design and punchy chiptune audio.",
+      "reason_pt": "Mostra a precisão da Sunsoft em jogos de ação no Game Boy e sua trilha sonora marcante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Daffy Duck",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

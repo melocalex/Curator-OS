@@ -1,0 +1,36 @@
+{
+  "dev": "Gust / Banpresto",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Gather herbs, brew potions, and build a cozy alchemy workshop in a translated catalog listing for Gust's GBA Atelier spin-off.",
+  "hook_pt": "Colha ervas, prepare poções e gerencie uma oficina acolhedora nesta listagem traduzida do derivado portátil da série Atelier.",
+  "id": "gba_alchemist_avery_mary_message_in_the_breeze",
+  "player_en": "Cozy-RPG fans treasure this Japan-only Atelier chapter for bringing relaxing item synthesis and multiple alchemist heroines to the GBA.",
+  "player_pt": "Fãs de RPGs aconchegantes valorizam este capítulo exclusivo do Japão da série Atelier por levar a síntese de itens e várias heroínas ao GBA.",
+  "pub": "Banpresto",
+  "reception_en": "Liked by Japanese handheld RPG players as a charming portable entry in the Atelier universe, though it never saw an official Western release.",
+  "reception_pt": "Apreciado por jogadores japoneses de RPG portátil como um capítulo charmoso do universo Atelier, embora nunca tenha saído oficialmente no Ocidente.",
+  "sources": "Catalog entry (translated title for Atelier Marie, Elie & Anis)",
+  "story_en": "\"Alchemist Avery Mary Message in the Breeze\" is a literal translated catalog rendering of the 2003 Japan-exclusive GBA title Atelier Marie, Elie & Anis: Soyokaze kara no Dengon (\"Message from the Gentle Breeze\"). Bridging cozy life-sim routines with turn-based RPG quests, players gather ingredients, synthesize recipes inside their workshop, and guide rookie alchemist Anis alongside series favorites Marie and Elie. Published by Banpresto from Gust's beloved franchise, it emphasized crafting, friendships, and multiple endings over epic world-saving drama.",
+  "story_pt": "\"Alchemist Avery Mary Message in the Breeze\" é uma tradução literal de catálogo para o título de GBA de 2003 exclusivo do Japão Atelier Marie, Elie & Anis: Soyokaze kara no Dengon (\"Mensagem da Brisa Suave\"). Unindo rotina acolhedora de simulação e missões de RPG por turnos, o jogador coleta ingredientes, sintetiza receitas na oficina e acompanha a aprendiz Anis ao lado das veteranas Marie e Elie. Publicado pela Banpresto dentro da adorada franquia da Gust, prioriza alquimia, amizades e múltiplos finais em vez de salvar o mundo.",
+  "trivia_en": "Years before Atelier Ryza brought the franchise mainstream worldwide fame, handheld entries like this kept Gust's crafting-first RPG formula thriving in Japan.",
+  "trivia_pt": "Anos antes de Atelier Ryza popularizar a franquia globalmente, capítulos portáteis como este mantiveram a fórmula de alquimia da Gust firme no Japão.",
+  "x_to_y": [
+    {
+      "game": "Summon Night: Swordcraft Story (GBA)",
+      "reason_en": "Charming GBA crafting-driven RPG blending weapon forging with dungeon battles.",
+      "reason_pt": "RPG charmoso de GBA focado em forja e fabricação de armas com combates em masmorras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Harvest Moon: Friends of Mineral Town (GBA)",
+      "reason_en": "Shares the gentle daily-routine loop, town friendships, and relaxing GBA charm.",
+      "reason_pt": "Compartilha a rotina diária serena, amizades na vila e o charme relaxante no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Alchemist Avery Mary Message in the Breeze",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

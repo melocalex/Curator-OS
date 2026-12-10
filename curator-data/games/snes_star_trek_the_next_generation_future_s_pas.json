@@ -1,0 +1,36 @@
+{
+  "dev": "Spectrum HoloByte",
+  "genre": "Adventure",
+  "hook_en": "Command Picard's Enterprise bridge and beam down into isometric away missions to stop a Romulan doomsday plot.",
+  "hook_pt": "Comande a ponte da Enterprise com Picard e lidere missões de campo isométricas para deter uma conspiração romulana.",
+  "id": "snes_star_trek_the_next_generation_future_s_pas",
+  "player_en": "Trek fans admire how faithfully Future's Past blends Starfleet diplomacy, bridge combat, and tactical away-team exploration into one cohesive 16-bit package.",
+  "player_pt": "Fãs de Star Trek admiram como Future's Past integra diplomacia da Frota Estelar, combate espacial e exploração tática em equipe em um pacote coeso de 16 bits.",
+  "pub": "Spectrum HoloByte",
+  "reception_en": "Earned solid reviews across 1994–1995 for its rich Next Generation authenticity, digitized soundtrack motifs, and dual gameplay structure, though away-mission combat felt somewhat slow.",
+  "reception_pt": "Conquistou boas notas entre 1994 e 1995 pela autenticidade com A Nova Geração, trilha fiel e estrutura dupla de jogo, embora os tiroteios das missões em solo fossem considerados lentos.",
+  "sources": "Libretro DB · Wikipedia (Star Trek: The Next Generation (1994 video game))",
+  "story_en": "Developed and published by Spectrum HoloByte (released on SNES in 1995 after an earlier Genesis debut as Echoes from the Past), Future's Past puts the USS Enterprise-D under your full command. From the bridge, you hail starships, route warp courses, scan planets, and engage Romulan Warbirds in tactical space skirmishes. Down on planetary surfaces, you assemble four-officer away teams—from Picard and Riker to Data and Worf—to solve environmental puzzles and uncover an ancient weapon.",
+  "story_pt": "Desenvolvido e publicado pela Spectrum HoloByte (chegando ao SNES em 1995 após estrear no Mega Drive como Echoes from the Past), Future's Past coloca a USS Enterprise-D sob seu comando total. Da ponte, você faz contatos diplomáticos, traça rotas em dobra, analisa planetas e enfrenta naves romulanas em batalhas táticas. Em solo, monta equipes de quatro oficiais — como Picard, Riker, Data e Worf — para resolver enigmas e deter uma arma antiga.",
+  "trivia_en": "Although both 16-bit versions share a core design, the SNES edition carries the subtitle Future's Past while the Genesis edition is called Echoes from the Past, with slight audio and visual differences.",
+  "trivia_pt": "Embora as duas versões de 16 bits compartilhem a base do projeto, a edição de SNES recebeu o subtítulo Future's Past enquanto a do Mega Drive se chamou Echoes from the Past.",
+  "x_to_y": [
+    {
+      "game": "Star Trek - Starfleet Academy - Starship Bridge Simulator",
+      "reason_en": "Focuses even more deeply on first-person bridge management and tactical space dogfights.",
+      "reason_pt": "Aprofunda ainda mais o gerenciamento na ponte de comando e combates espaciais táticos.",
+      "type": "series"
+    },
+    {
+      "game": "Shadowrun",
+      "reason_en": "For players who enjoy isometric team-and-puzzle exploration on the Super Nintendo.",
+      "reason_pt": "Para quem aprecia exploração isométrica cheia de diálogos e enigmas no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Star Trek - The Next Generation - Future's Past",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

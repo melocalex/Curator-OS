@@ -1,0 +1,36 @@
+{
+  "dev": "Blue Turtle",
+  "genre": "Platform",
+  "hook_en": "Dash through Jellystone Park as Yogi Bear, dodging traps and grabbing picnic baskets before bulldozers flatten the forest.",
+  "hook_pt": "Corra pelo Parque Jellystone com Zé Colmeia, desviando de armadilhas e pegando cestas de piquenique antes dos tratores destruírem a floresta.",
+  "id": "snes_adventures_of_yogi_bear",
+  "player_en": "Retro players find it a gentle, approachable platformer with pleasant Hanna-Barbera visuals, though seasoned action fans may breeze through quickly.",
+  "player_pt": "Jogadores retrô o veem como um plataforma leve e acessível com belo visual Hanna-Barbera, embora fãs experientes passem rápido por ele.",
+  "pub": "Empire Interactive / Cybersoft",
+  "reception_en": "Reception was modest, with reviewers noting faithful cartoon animation and family-friendly pacing alongside fairly basic stage mechanics.",
+  "reception_pt": "A recepção foi discreta, com análises destacando a animação fiel ao desenho e o ritmo acessível para famílias, apesar das mecânicas simples.",
+  "sources": "Libretro DB; Wikipedia (Adventures of Yogi Bear)",
+  "story_en": "Developed by Blue Turtle and published in North America by Cybersoft in October 1994—and by Empire Interactive as Yogi Bear's Cartoon Capers in Europe—this colorful platformer sends Yogi across Jellystone Park. Armed with his trusty jump and belly-slide, Yogi collects picnic baskets and outruns park rangers to thwart a greedy land developer.",
+  "story_pt": "Desenvolvido pela Blue Turtle e lançado na América do Norte pela Cybersoft em outubro de 1994 — e pela Empire Interactive na Europa como Yogi Bear's Cartoon Capers — este jogo colorido leva Zé Colmeia pelo Parque Jellystone. Com pulos e deslizadas de barriga, ele coleta cestas e escapa dos guardas para deter um empreiteiro ganancioso.",
+  "trivia_en": "The game went by three slightly different regional names: Yogi Bear in Japan, Adventures of Yogi Bear in North America, and Yogi Bear's Cartoon Capers in Europe.",
+  "trivia_pt": "O título teve três nomes regionais diferentes: Yogi Bear no Japão, Adventures of Yogi Bear na América do Norte e Yogi Bear's Cartoon Capers na Europa.",
+  "x_to_y": [
+    {
+      "game": "Bugs Bunny Rabbit Rampage",
+      "reason_en": "Charming 16-bit cartoon platforming with expressive sprite animation and lighthearted humor.",
+      "reason_pt": "Plataforma 16-bit encantador de desenho animado, com sprites expressivos e humor leve.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Daffy Duck: The Marvin Missions",
+      "reason_en": "Another mid-90s SNES cartoon caper blending colorful worlds with simple action stages.",
+      "reason_pt": "Outra aventura animada de SNES dos anos 90 combinando mundos coloridos e ação acessível.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Adventures of Yogi Bear",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

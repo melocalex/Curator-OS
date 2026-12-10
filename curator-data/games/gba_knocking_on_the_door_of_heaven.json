@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "A poetic translated GBA catalog title pointing to a Japanese fantasy or atmospheric adventure in regional archives.",
+  "hook_pt": "Título traduzido de catálogo asiático do GBA cujo nome poético remete a uma aventura fantástica ou atmosférica.",
+  "id": "gba_knocking_on_the_door_of_heaven",
+  "player_en": "Retro ROM researchers keep track of entries like this to trace how Japanese and Chinese GBA titles were translated for pack menus.",
+  "player_pt": "Pesquisadores de ROMs retrô catalogam entradas assim para rastrear como títulos japoneses e chineses do GBA eram traduzidos em menus de coletâneas.",
+  "pub": "Unknown",
+  "reception_en": "Lacks dedicated Western press coverage under this literal title, appearing only as an archival catalog entry.",
+  "reception_pt": "Não possui cobertura dedicada da imprensa ocidental sob esse título literal, figurando apenas como registro de arquivo.",
+  "sources": "Archive Catalog Metadata (Translated regional GBA ROM entry)",
+  "story_en": "Knocking on the door of heaven is a literal English translation of a Chinese-named Game Boy Advance listing rather than a confirmed North American or European release. Such poetic titles commonly emerged when fantasy RPGs, visual novels, or anime adaptations were translated character-by-character into English catalogs.",
+  "story_pt": "Knocking on the door of heaven é a tradução literal para o inglês de um título em chinês para Game Boy Advance, e não um lançamento oficial americano ou europeu. Nomes poéticos assim surgiam quando RPGs de fantasia, visual novels ou jogos de anime eram traduzidos termo a termo para listas internacionais.",
+  "trivia_en": "Early web-era translators often rendered celestial or afterlife phrases word-for-word, turning regional game subtitles into memorable movie-like titles.",
+  "trivia_pt": "Tradutores automáticos do início dos anos 2000 costumavam verter expressões celestiais palavra por palavra, dando aos jogos nomes dignos de filmes.",
+  "x_to_y": [
+    {
+      "game": "Riviera: The Promised Land",
+      "reason_en": "Atmospheric GBA fantasy RPG centered on angels, spirits, and heavenly realms.",
+      "reason_pt": "RPG de fantasia atmosférico do GBA centrado em anjos, espíritos e reinos celestiais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Summon Night: Swordcraft Story",
+      "reason_en": "Charming Japanese GBA adventure blending crafting, exploration, and character drama.",
+      "reason_pt": "Aventura japonesa cativante do GBA que mistura forja, exploração e narrativa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Knocking on the door of heaven",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

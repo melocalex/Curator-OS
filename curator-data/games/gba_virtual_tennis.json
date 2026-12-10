@@ -1,0 +1,36 @@
+{
+  "dev": "Altron",
+  "genre": "Sports",
+  "hook_en": "Serve aces and rally across clay, grass, and hard courts in this crisp GBA adaptation of Sega's Virtua Tennis.",
+  "hook_pt": "Dispare aces e domine ralis no saibro, grama e quadra rápida nesta adaptação precisa de Virtua Tennis para o GBA.",
+  "id": "gba_virtual_tennis",
+  "player_en": "Retro sports fans praise how faithfully the GBA port preserves Virtua Tennis's intuitive two-button timing, quick rallies, and addictive World Tour progression.",
+  "player_pt": "Fãs de esportes retrô elogiam o quão fielmente a versão de GBA preserva o tempo intuitivo de dois botões, os ralis rápidos e o viciante modo World Tour.",
+  "pub": "THQ",
+  "reception_en": "Virtua Tennis on GBA drew positive reviews for translating Hitmaker's arcade speed and responsive controls smoothly onto a 2D handheld.",
+  "reception_pt": "Virtua Tennis no GBA recebeu boas críticas por traduzir com fluidez a velocidade arcade da Hitmaker e os controles precisos para o portátil 2D.",
+  "sources": "Retro GBA ROM catalog archive; Virtua Tennis (GBA)",
+  "story_en": "Cataloged under the slightly altered spelling \"Virtual tennis,\" this entry represents the 2002 Game Boy Advance version of Sega's Hitmaker arcade smash Virtua Tennis, developed by Altron and published by THQ. Players compete as real-life pros or create a custom challenger to climb the World Tour rankings through skill minigames and grand-slam tournaments.",
+  "story_pt": "Catalogado com a grafia levemente alterada \"Virtual tennis\", este registro representa a versão de 2002 para Game Boy Advance do sucesso arcade Virtua Tennis da Sega/Hitmaker, desenvolvida pela Altron e publicada pela THQ. O jogador entra em quadra com astros reais ou cria um atleta próprio para subir no ranking mundial por meio de treinos e torneios.",
+  "trivia_en": "Even without analog sticks, the GBA port preserves the series' famous bowling, target-hitting, and giant-ball training minigames.",
+  "trivia_pt": "Mesmo sem alavanca analógica, a versão de GBA manteve os famosos minijogos de treino da série, como derrubar pinos e acertar alvos na quadra.",
+  "x_to_y": [
+    {
+      "game": "Mario Tennis: Power Tour",
+      "reason_en": "Combines snappy GBA court mechanics with a full RPG story mode.",
+      "reason_pt": "Combina mecânicas afiadas de tênis no GBA com um modo história completo em estilo RPG.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Virtua Tennis",
+      "reason_en": "The Dreamcast and arcade original that established the series' golden standard.",
+      "reason_pt": "O original de Dreamcast e fliperama que definiu o padrão ouro da série.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Virtual tennis",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

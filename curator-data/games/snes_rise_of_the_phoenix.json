@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy",
+  "hook_en": "Command armies, outwit rival warlords, and unify ancient China during the dramatic Chu-Han Contention in Koei's historical strategy epic.",
+  "hook_pt": "Comande exércitos, engane senhores da guerra e unifique a China antiga durante a disputa Chu-Han neste épico estratégico da Koei.",
+  "id": "snes_rise_of_the_phoenix",
+  "player_en": "Koei veterans cherish it as a focused, high-stakes twist on Romance of the Three Kingdoms that spotlights moral alignment, spies, and decisive field battles.",
+  "player_pt": "Veteranos da Koei o guardam como uma variação focada e intensa de Romance of the Three Kingdoms, destacando alinhamento moral, espiões e batalhas decisivas.",
+  "pub": "Koei",
+  "reception_en": "Praised by strategy reviewers in 1995 for its tight two-faction conflict and accessible menus, though niche appeal kept it a connoisseur's title.",
+  "reception_pt": "Elogiado por analistas de estratégia em 1995 pelo conflito focado entre duas facções e menus acessíveis, embora seu nicho histórico o mantivesse restrito a entusiastas.",
+  "sources": "Libretro DB · Wikipedia (Rise of the Phoenix (video game))",
+  "story_en": "Known in Japan as Kōryūki, Koei's Rise of the Phoenix reached North American Super NES players in 1995 after debuting in 1993. Set in 3rd-century BC China following the fall of the Qin dynasty, it pits peasant-born rebel Liu Bang against aristocratic warlord Xiang Yu in turn-based grand strategy across diplomacy, espionage, and tactical troop formations.",
+  "story_pt": "Conhecido no Japão como Kōryūki, Rise of the Phoenix da Koei chegou aos jogadores norte-americanos de Super NES em 1995 após estrear em 1993. Ambientado na China do século III a.C. após a queda da dinastia Qin, coloca o rebelde Liu Bang contra o general aristocrata Xiang Yu em estratégia por turnos com diplomacia, espionagem e formações táticas.",
+  "trivia_en": "Unlike Romance of the Three Kingdoms' sprawling cast of dozens of rulers, Rise of the Phoenix tightly focuses the entire campaign on the two-way struggle between Liu Bang and Xiang Yu.",
+  "trivia_pt": "Diferente do elenco gigante de dezenas de líderes em Romance of the Three Kingdoms, Rise of the Phoenix concentra toda a campanha no duelo histórico entre Liu Bang e Xiang Yu.",
+  "x_to_y": [
+    {
+      "game": "Romance of the Three Kingdoms IV - Wall of Fire",
+      "reason_en": "Koei's flagship Chinese historical strategy series sharing deep troop and officer tactics.",
+      "reason_pt": "A principal série histórica chinesa da Koei, compartilhando táticas profundas de tropas e oficiais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nobunaga's Ambition",
+      "reason_en": "Applies Koei's grand-strategy formula to the warring clans of feudal Japan.",
+      "reason_pt": "Aplica a fórmula de grande estratégia da Koei aos clãs rivais do Japão feudal.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Rise of the Phoenix",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

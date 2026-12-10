@@ -1,0 +1,42 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Action",
+  "hook_en": "Dial-a-combos, run buttons, and multi-tiered stages push 16-bit Mortal Kombat to blazing, brutal speeds.",
+  "hook_pt": "Combos encadeados, botão de corrida e arenas com vários andares levam Mortal Kombat nos 16 bits a uma velocidade brutal.",
+  "id": "snes_mortal_kombat_3",
+  "player_en": "90s arcade regulars remember memorizing chain combos and multi-button codes for Smoke, even while missing series staples like Scorpion and Raiden.",
+  "player_pt": "Veteranos dos anos 90 lembram de decorar combos em cadeia e códigos secretos para liberar Smoke, mesmo sentindo falta de clássicos como Scorpion e Raiden.",
+  "pub": "Acclaim",
+  "reception_en": "Critics commended the SNES port of Mortal Kombat 3 for faithful graphics, fast pacing, and responsive chain combos, though fans missed excluded icons like Scorpion until Ultimate MK3.",
+  "reception_pt": "A crítica elogiou o port de Mortal Kombat 3 no SNES pelos gráficos fiéis, ritmo veloz e combos responsivos, embora muitos fãs sentissem falta de nomes como Scorpion até a chegada de Ultimate MK3.",
+  "sources": "Libretro DB · Wikipedia (Mortal Kombat 3)",
+  "story_en": "Developed by Midway for arcades in 1995 and converted to the SNES by Sculptured Software, Mortal Kombat 3 pitted Earthrealm warriors against Shao Kahn's invasion. It introduced a dedicated Run button, preset Dial-a-Combo chains, cybernetic ninjas Cyrax and Sektor, and uppercut transitions that blast fighters through ceilings.",
+  "story_pt": "Criado pela Midway nos arcades em 1995 e convertido ao SNES pela Sculptured Software, Mortal Kombat 3 colocou os defensores da Terra contra a invasão de Shao Kahn. O jogo estreou o botão de corrida, combos pré-programados, os ciborgues Cyrax e Sektor e transições que jogam o rival pelo teto da arena.",
+  "trivia_en": "Scorpion, Kitana, and Mileena were famously absent from the vanilla Mortal Kombat 3 roster, prompting Midway to release Ultimate Mortal Kombat 3 less than a year later.",
+  "trivia_pt": "Scorpion, Kitana e Mileena ficaram de fora do elenco original de Mortal Kombat 3, motivando o lançamento de Ultimate Mortal Kombat 3 pouco tempo depois.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat II",
+      "reason_en": "The fan-favorite predecessor packed with classic ninjas and atmospheric arenas.",
+      "reason_pt": "O antecessor queridinho dos fãs com ninjas clássicos e arenas atmosféricas.",
+      "type": "series"
+    },
+    {
+      "game": "Ultimate Mortal Kombat 3",
+      "reason_en": "Restores Scorpion and friends alongside even sharper 16-bit tournament action.",
+      "reason_pt": "Traz Scorpion e companhia de volta em uma edição 16 bits ainda mais completa.",
+      "type": "series"
+    },
+    {
+      "game": "Killer Instinct",
+      "reason_en": "Another ferocious 1995 SNES arcade port famous for explosive multi-hit combos.",
+      "reason_pt": "Outro port feroz de arcade para SNES em 1995 famoso pelos combos explosivos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mortal Kombat 3",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

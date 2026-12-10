@@ -1,0 +1,36 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Beat'em Up",
+  "hook_en": "Brawl through mutant hordes as Wolverine, Cyclops, Storm, or Rogue to rescue Professor X from Apocalypse.",
+  "hook_pt": "Enfrente hordas mutantes com Wolverine, Ciclope, Tempestade ou Vampira para resgatar o Professor X das garras de Apocalipse.",
+  "id": "gba_x_men_reign_of_apocalypse",
+  "player_en": "Co-op beat 'em up fans enjoy Reign of Apocalypse for its arcade-inspired brawling, link-cable multiplayer, and classic comic roster.",
+  "player_pt": "Fãs de briga de rua curtem Reign of Apocalypse pelo ritmo de fliperama, multiplayer via cabo link e elenco clássico dos quadrinhos.",
+  "pub": "Activision",
+  "reception_en": "Released in 2001 during the GBA's first year, X-Men: Reign of Apocalypse drew mixed reviews—praised for solid sprite art and multiplayer while critiqued for repetitive enemies.",
+  "reception_pt": "Lançado em 2001 no primeiro ano do GBA, X-Men: Reign of Apocalypse teve críticas mistas — elogiado pelos sprites e multiplayer, mas criticado pelos inimigos repetitivos.",
+  "sources": "Libretro DB · Wikipedia (X-Men: Reign of Apocalypse)",
+  "story_en": "Developed by Digital Eclipse and published by Activision in 2001, X-Men: Reign of Apocalypse sends Marvel's mutants into an alternate-reality Earth ruled by the immortal villain Apocalypse. Players punch, kick, and unleash mutant powers across eight side-scrolling stages to find the missing Professor X and topple Apocalypse's Horsemen.",
+  "story_pt": "Desenvolvido pela Digital Eclipse e publicado pela Activision em 2001, X-Men: Reign of Apocalypse joga os mutantes da Marvel em uma realidade alternativa dominada pelo imortal vilão Apocalipse. O jogador distribui socos, chutes e poderes especiais por oito fases laterais para encontrar o Professor X e derrotar os Cavaleiros do Apocalipse.",
+  "trivia_en": "Up to four players could link GBA units together both for story co-op and for head-to-head mutant arena battles.",
+  "trivia_pt": "Até quatro jogadores podiam conectar seus GBAs via cabo tanto para jogar a campanha cooperativa quanto para duelos em arena.",
+  "x_to_y": [
+    {
+      "game": "X-Men: The Official Game",
+      "reason_en": "Brings Marvel's mutants back to 2D GBA action with Wolverine, Nightcrawler, and Iceman.",
+      "reason_pt": "Traz os mutantes da Marvel de volta à ação 2D no GBA com Wolverine, Noturno e Homem de Gelo.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles",
+      "reason_en": "Offers brisk, crowd-pleasing 2D licensed beat 'em up combat on GBA.",
+      "reason_pt": "Oferece combate beat 'em up 2D ágil e carismático de franquia famosa no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "X-Men - Reign of Apocalypse",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

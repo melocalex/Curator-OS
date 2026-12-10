@@ -1,0 +1,37 @@
+{
+  "dev": "EJ Corporation",
+  "genre": "Adult",
+  "hook_en": "A pre-release trial disk previewing the second chapter of EJ Corporation's unlicensed Super Famicom series.",
+  "hook_pt": "Um disquete de demonstração prévia do segundo capítulo da série não licenciada da EJ Corporation no Super Famicom.",
+  "id": "snes_sm_choukyoushi_hitomi_vol_2_trial_version",
+  "player_en": "ROM preservationists log this trial build purely to verify byte-level differences against the final Vol. 2 and Remix editions.",
+  "player_pt": "Preservacionistas catalogam esta edição de teste apenas para comparar diferenças de dados em relação às versões finais Vol. 2 e Remix.",
+  "pub": "Seibu Kikaku",
+  "reception_en": "Circulated purely as an unofficial preview sample, the Trial Version has no commercial review history.",
+  "reception_pt": "Circulada apenas como amostra prévia não oficial, esta versão de teste não possui histórico de avaliações comerciais.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Super Famicom Unlicensed Preservation Archives",
+  "story_en": "SM Choukyoushi Hitomi Vol. 2 - Trial Version served as a preview sample for the second volume in EJ Corporation and Seibu Kikaku's unlicensed Super Famicom visual novel series. Offering a short slice of menu-based scenes ahead of the complete disk release, it demonstrates how even underground 16-bit hobbyist publishers used demo builds to market upcoming software.",
+  "story_pt": "SM Choukyoushi Hitomi Vol. 2 - Trial Version serviu como demonstração prévia para o segundo volume da série não licenciada da EJ Corporation e Seibu Kikaku no Super Famicom. Trazendo apenas uma pequena amostra das cenas por menu antes do lançamento completo em disquete, ilustra como até publicadoras independentes não oficiais usavam demos para divulgar novidades.",
+  "trivia_en": "Preserving both trial and retail disk dumps allows retro archivists to track tiny graphical and text tweaks made right before final distribution.",
+  "trivia_pt": "Preservar tanto os arquivos de teste quanto os finais permite aos arquivistas rastrear pequenos ajustes gráficos e de texto feitos antes da distribuição final.",
+  "x_to_y": [
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 2",
+      "reason_en": "The full second installment that followed this promotional trial build.",
+      "reason_pt": "A edição completa do segundo volume lançada após esta versão de demonstração.",
+      "type": "series"
+    },
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 2 Remix",
+      "reason_en": "The revised 1994 edition of Volume 2 with updated presentation.",
+      "reason_pt": "A edição revisada de 1994 do Volume 2 com ajustes na apresentação.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "SM Choukyoushi Hitomi Vol. 2 - Trial Version",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

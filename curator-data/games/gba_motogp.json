@@ -1,0 +1,36 @@
+{
+  "dev": "Visual Impact",
+  "genre": "Sports / Racing",
+  "hook_en": "Lean into razor-thin apexes at 200 mph in THQ's smooth Mode-7-style Grand Prix motorcycle racer.",
+  "hook_pt": "Incline a moto nas curvas a mais de 300 km/h neste fluido jogo de motovelocidade estilo Mode 7 da THQ.",
+  "id": "gba_motogp",
+  "player_en": "GBA racing enthusiasts consider it an impressive technical showcase with smooth frame rates and authentic Grand Prix circuits.",
+  "player_pt": "Entusiastas de corrida no GBA o consideram um belo destaque técnico, com taxa de quadros fluida e circuitos autênticos do campeonato mundial.",
+  "pub": "THQ",
+  "reception_en": "Well regarded among early GBA motorcycle racers for delivering fast sense of speed and responsive tilt handling via 2D sprite scaling.",
+  "reception_pt": "Bem avaliado entre os primeiros jogos de moto do GBA por entregar ótima sensação de velocidade e curvas responsivas via escala de sprites 2D.",
+  "sources": "Libretro DB",
+  "story_en": "MotoGP for the Game Boy Advance was developed by Visual Impact and published by THQ in 2002, bringing the official Grand Prix motorcycle championship to Nintendo's handheld. Using a crisp pseudo-3D scaling engine reminiscent of classic Super NES racers, it lets players lean through real-world tracks against licensed riders and bikes. Multiple difficulty modes and time trials reward mastering braking lines and clean corner exits.",
+  "story_pt": "MotoGP para Game Boy Advance foi desenvolvido pela Visual Impact e publicado pela THQ em 2002, levando o campeonato mundial oficial de motovelocidade para o portátil da Nintendo. Usando um motor pseudo-3D de escala nítida que remete aos clássicos de Super Nintendo, coloca o jogador para inclinar a moto em circuitos reais contra pilotos licenciados. Modos variados de dificuldade e tomadas de tempo recompensam freadas precisas e saídas limpas de curva.",
+  "trivia_en": "Belgian studio Visual Impact specialized in pushing GBA pseudo-3D racing engines, creating multiple motorcycle and rally titles for the platform.",
+  "trivia_pt": "O estúdio belga Visual Impact especializou-se em motores pseudo-3D de corrida no GBA, produzindo diversos títulos de moto e rali para o portátil.",
+  "x_to_y": [
+    {
+      "game": "F-Zero: Maximum Velocity",
+      "reason_en": "Uses the GBA's flat-plane scaling hardware for blistering speed and precision apex drifting.",
+      "reason_pt": "Aproveita o hardware de escala do GBA para entregar velocidade extrema e curvas precisas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Moto Racer Advance",
+      "reason_en": "Another fast-moving GBA motorbike racer praised for its slick 2D track visuals.",
+      "reason_pt": "Outro veloz jogo de motos do GBA elogiado pelo visual caprichado das pistas em 2D.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "MotoGP",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -975,7 +975,7 @@ static void render_console_browser(const CuratorPalette *P) {
                                                   ry + row_h / 2 - 7, 42, "PT-BR", P->positive, 52);
         }
 
-        /* Right Preview Panel (45% width): immediate title/metadata + 180 ms settled artwork! */
+        /* Right Preview Panel (45% width): clean art OR intentional non-duplicate no-cover layout! */
         int cur_gi = g_list_idx[g_st.sel];
         const CuratorGame *cg = &g_games[cur_gi];
         long long tnow = now_ms();
@@ -987,29 +987,53 @@ static void render_console_browser(const CuratorPalette *P) {
         g_art_pending = settled ? 0 : 1;
 
         draw_card(g_fb, P, prev_x, cy0, prev_w, ch, 10, 0);
-        int art_h = ch - 122;
-        if (art_h < 100) art_h = 100;
-        draw_art_frame(g_fb, P, db_game_active_cover(cg), cg->title, cg->platform,
-                       prev_x + 12, cy0 + 12, prev_w - 24, art_h, settled, 0);
-
-        int ty = cy0 + art_h + 18;
-        draw_text_ellipsized(g_fb, prev_x + 12, ty, prev_w - 24, cg->title, P->text, 70);
-
-        char mline[128] = "";
+        ArtSlot *pslot = NULL;
+        int pst = art_check_state(db_game_active_cover(cg), settled, &pslot);
         const char *ser = cdb_game_series(cg->id);
         int is2p = (cdb_game_flags(cg->id) & CDB_FLAG_2P_COUCH) != 0;
-        if (cg->dev[0] && cg->year > 0) snprintf(mline, sizeof(mline), "%s · %d%s", cg->dev, cg->year, is2p ? " · 2P" : "");
+        char mline[128] = "";
+        if (cg->dev[0] && cg->year > 0) snprintf(mline, sizeof(mline), "%d · %s%s", cg->year, cg->dev, is2p ? " · 2P" : "");
+        else if (cg->year > 0)          snprintf(mline, sizeof(mline), "%d · %s%s", cg->year, db_platform_name(cg->platform), is2p ? " · 2P" : "");
         else if (ser[0])                snprintf(mline, sizeof(mline), "%s%s", ser, is2p ? " · 2P" : "");
-        else if (cg->year > 0)          snprintf(mline, sizeof(mline), "%d%s", cg->year, is2p ? " · 2P" : "");
-        else                            snprintf(mline, sizeof(mline), "%s%s", db_game_active_edition(cg), is2p ? " · 2P" : "");
-        draw_text_ellipsized(g_fb, prev_x + 12, ty + 22, prev_w - 24, mline, P->text2, 58);
-
+        else                            snprintf(mline, sizeof(mline), "%s%s", db_platform_name(cg->platform), is2p ? " · 2P" : "");
         const char *hk = (g_prefs.language == LANG_PT && cg->hook_pt[0]) ? cg->hook_pt : cg->hook_en;
-        if (hk[0])
-            draw_wrapped_text(g_fb, prev_x + 12, ty + 42, prev_w - 24, 2, 16, hk, P->text2, 56);
-        else
-            draw_text_ellipsized(g_fb, prev_x + 12, ty + 44, prev_w - 24,
-                                 T(STR_AVAILABLE_ON_DEVICE), P->positive, 58);
+
+        if (pst == ART_LOADED && pslot) {
+            int art_h = ch - 122;
+            if (art_h < 100) art_h = 100;
+            art_blit_contained(g_fb, P, pslot, prev_x + 12, cy0 + 12, prev_w - 24, art_h, 1);
+            int ty = cy0 + art_h + 18;
+            draw_role_text(g_fb, prev_x + 12, ty, prev_w - 24, cg->title, P->text, TYPE_ACTION);
+            draw_role_text(g_fb, prev_x + 12, ty + 21, prev_w - 24, mline, P->text2, TYPE_META);
+            if (hk[0])
+                draw_role_wrapped(g_fb, prev_x + 12, ty + 41, prev_w - 24, 2, hk, P->text2, TYPE_META, ty + 39, cy0 + ch - 24);
+        } else if (pst == ART_LOADING) {
+            int art_h = ch - 122;
+            if (art_h < 100) art_h = 100;
+            fill_rounded(g_fb, prev_x + 12, cy0 + 12, prev_w - 24, art_h, 8, P->raised, 255);
+            int ty = cy0 + art_h + 18;
+            draw_role_text(g_fb, prev_x + 12, ty, prev_w - 24, cg->title, P->text, TYPE_ACTION);
+            draw_role_text(g_fb, prev_x + 12, ty + 21, prev_w - 24, mline, P->text2, TYPE_META);
+        } else {
+            /* Clean No-Cover Preview: small platform badge + full 2-3 line Title ONCE + verified info! */
+            uint16_t acc = platform_accent_color(cg->platform, P->is_dark);
+            fill_rounded(g_fb, prev_x + 14, cy0 + 16, 4, 24, 2, acc, 255);
+            draw_role_text(g_fb, prev_x + 26, cy0 + 19, prev_w - 40, db_platform_name(cg->platform), P->text2, TYPE_META);
+            int ty = cy0 + 48;
+            int th = draw_role_wrapped(g_fb, prev_x + 14, ty, prev_w - 28, 3, cg->title, P->text, TYPE_SECTION, ty, ty + 84);
+            ty += th + 8;
+            draw_role_text(g_fb, prev_x + 14, ty, prev_w - 28, mline, P->text2, TYPE_META);
+            ty += 22;
+            if (cg->genre[0]) {
+                draw_role_text(g_fb, prev_x + 14, ty, prev_w - 28, cg->genre, P->accent, TYPE_META);
+                ty += 22;
+            }
+            if (hk[0]) {
+                ty += draw_role_wrapped(g_fb, prev_x + 14, ty, prev_w - 28, 4, hk, P->text2, TYPE_META, ty, cy0 + ch - 46);
+            }
+            const char *nc = (g_prefs.language == LANG_PT) ? "Capa indisponível" : "Cover unavailable";
+            draw_role_text(g_fb, prev_x + 14, cy0 + ch - 40, prev_w - 28, nc, P->disabled, TYPE_META);
+        }
 
         /* Index + mini Brazil flag if translated */
         int by = cy0 + ch - 24;
@@ -1220,116 +1244,169 @@ static void render_details(const CuratorPalette *P) {
         return;
     }
 
-    /* 2. IMMERSIVE VISUAL HERO AREA (y = 32..255, 224px!) */
+    /* 2. ADAPTIVE 5-STATE HEADER (y = 32..hero_bottom):
+     *   - Secondary Tab active (sub_tab != 0) : ALWAYS compact 56px header -> max room for task!
+     *   - About + Cover & Hero Scene          : 204px atmospheric scene + foreground cover on left + title/actions on right
+     *   - About + Cover ONLY                  : Compact 144px header (tight cover + grouped title/meta/actions, zero void!)
+     *   - About + Hero Scene ONLY             : 204px atmospheric scene + strong title/actions (no invented cover)
+     *   - About + NO Artwork                  : Compact 114px header (platform strip + full 2-line title + actions)
+     */
     int hero_y = 32;
-    int hero_h = 224;
-    int has_hero = draw_hero_banner(g_fb, P, g->id, hero_y, hero_h);
+    int hero_h = 0;
     int btn_foc = (g_st.focus_zone == 1);
 
-    /* Compact 1-line metadata: "1995 · Super Nintendo · Square" (regional dates stay in Specs!) */
+    /* Compact 1-line metadata: "1995 · Super Nintendo · Square" */
     char sub[128];
     if (g->year > 0 && g->dev[0])
         snprintf(sub, sizeof(sub), "%d  ·  %s  ·  %s", g->year, db_platform_name(g->platform), g->dev);
     else if (g->dev[0])
         snprintf(sub, sizeof(sub), "%s  ·  %s", db_platform_name(g->platform), g->dev);
+    else if (g->year > 0)
+        snprintf(sub, sizeof(sub), "%d  ·  %s", g->year, db_platform_name(g->platform));
     else
         snprintf(sub, sizeof(sub), "%s", db_platform_name(g->platform));
 
-    if (has_hero) {
-        /* Authentic 640x224 landscape scene -> full-width bold 2-line title + dominant Play CTA */
-        int tx0 = 20, tw0 = C_W - 40;
-        /* Measure whether title wraps to 2 lines so we position it cleanly above subtitle + CTA */
-        int t_single = (typo_measure(TYPE_HERO_TITLE, g->title) <= tw0);
-        int title_y = t_single ? (hero_y + hero_h - 102) : (hero_y + hero_h - 128);
-        draw_role_wrapped(g_fb, tx0, title_y, tw0, 2, g->title, P->text, TYPE_HERO_TITLE, hero_y, hero_y + hero_h - 60);
-        draw_role_text(g_fb, tx0, hero_y + hero_h - 68, tw0 - 90, sub, P->text2, TYPE_META);
+    ArtSlot *cov_slot = NULL;
+    int has_cov = (art_check_state(db_game_active_cover(g), 1, &cov_slot) == ART_LOADED && cov_slot != NULL);
 
-        /* Star rating or 2P badge quietly on right */
-        if (je && je->stars > 0) {
-            for (int s = 0; s < 5; s++)
-                icon_star(g_fb, C_W - 92 + s * 14, hero_y + hero_h - 66, s < je->stars ? P->warning : P->separator, s < je->stars);
+    if (g_st.sub_tab != 0) {
+        /* RULE 5: Secondary tab open -> compact 54px header so Related / Codes / Trophies / More own the screen! */
+        hero_h = 54;
+        fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
+        fill_rect(g_fb, 0, hero_y, 4, hero_h, platform_accent_color(g->platform, P->is_dark));
+        int tx0 = 16;
+        if (has_cov) {
+            art_blit_contained(g_fb, P, cov_slot, 14, hero_y + 7, 42, 40, 0);
+            tx0 = 64;
         }
-
-        int btn_y = hero_y + hero_h - 44;
+        draw_role_text(g_fb, tx0, hero_y + 7, C_W - tx0 - 130, g->title, P->text, TYPE_SECTION);
+        draw_role_text(g_fb, tx0, hero_y + 30, C_W - tx0 - 130, sub, P->text2, TYPE_META);
         if (g->available) {
             const char *act = g->has_savestate ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
-            int pw = typo_measure(TYPE_ACTION, act) + 44;
-            if (pw < 188) pw = 188;
-            if (pw > 260) pw = 260;
-            draw_primary_btn_ex(g_fb, P, tx0, btn_y, pw, 36, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 1);
-
-            const char *fav_s = g->favorite ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
-                                            : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
-            int fw = typo_measure(TYPE_ACTION, fav_s) + 40;
-            if (fw < 118) fw = 118;
-            draw_secondary_btn(g_fb, P, tx0 + pw + 10, btn_y, fw, 36, fav_s, btn_foc && g_st.sel == 1, 0);
-            icon_star(g_fb, tx0 + pw + 18, btn_y + 12, g->favorite ? P->warning : P->text2, g->favorite);
-
-            /* Subtle edition indicator on far right (no duplicate PT-BR text!) */
-            int ex = tx0 + pw + 10 + fw + 14;
-            if (ex < C_W - 90) {
-                if (!g->prefer_orig && g->has_ptbr) {
-                    draw_mini_br_flag(g_fb, ex, btn_y + 12, 18, 12);
-                    draw_role_text(g_fb, ex + 24, btn_y + 10, C_W - ex - 34, "PT-BR", P->positive, TYPE_META);
-                } else {
-                    draw_role_text(g_fb, ex, btn_y + 10, C_W - ex - 20, T(STR_AVAILABLE_ON_DEVICE), P->positive, TYPE_META);
-                }
-            }
-        } else {
-            /* Missing classic: honest wishlist secondary button, NEVER active Play! */
-            draw_secondary_btn(g_fb, P, tx0, btn_y, 184, 36, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
-            draw_secondary_btn(g_fb, P, tx0 + 194, btn_y, 122, 36,
-                               g->favorite ? T(STR_REMOVE_FAVORITE) : T(STR_ADD_FAVORITE), btn_foc && g_st.sel == 1, 0);
-            draw_role_text(g_fb, tx0 + 328, btn_y + 10, C_W - (tx0 + 344), T(STR_NOT_IN_LIBRARY), P->warning, TYPE_META);
+            draw_primary_btn_ex(g_fb, P, C_W - 118, hero_y + 11, 102, 32, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
         }
     } else {
-        /* Intentional Non-Panoramic Composition (Portrait Cover / Missing Art / High Contrast / Static BG) */
-        fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
-        fill_rect(g_fb, 0, hero_y, 5, hero_h, platform_accent_color(g->platform, P->is_dark));
+        int has_hero = draw_hero_banner(g_fb, P, g->id, hero_y, 204);
+        if (has_hero && has_cov) {
+            /* RULE 1: Cover + Scene -> Atmospheric scene behind, authentic foreground cover on left, title+actions on right! */
+            hero_h = 204;
+            int cov_w = 108, cov_h = 108;
+            int cov_x = 18, cov_y = hero_y + hero_h - cov_h - 10;
+            art_blit_contained(g_fb, P, cov_slot, cov_x, cov_y, cov_w, cov_h, 1);
 
-        int aw = large ? 124 : 146, ah = hero_h - 32;
-        draw_art_frame(g_fb, P, db_game_active_cover(g), g->title, g->platform,
-                       22, hero_y + 16, aw, ah, 1, 0);
+            int rx = cov_x + cov_w + 16;
+            int rw = C_W - rx - 18;
+            int t_single = (typo_measure(TYPE_HERO_TITLE, g->title) <= rw);
+            int title_y = t_single ? (hero_y + hero_h - 98) : (hero_y + hero_h - 124);
+            draw_role_wrapped(g_fb, rx, title_y, rw, 2, g->title, P->text, TYPE_HERO_TITLE, hero_y, hero_y + hero_h - 60);
+            draw_role_text(g_fb, rx, hero_y + hero_h - 66, rw - 80, sub, P->text2, TYPE_META);
 
-        int rx = 22 + aw + 20;
-        int rw = C_W - rx - 20;
-        int th = draw_role_wrapped(g_fb, rx, hero_y + 18, rw, 2, g->title, P->text, TYPE_HERO_TITLE, hero_y, hero_y + 110);
-        int sy = hero_y + 22 + th;
-        draw_role_text(g_fb, rx, sy, rw, sub, P->text2, TYPE_META);
+            if (je && je->stars > 0) {
+                for (int s = 0; s < 5; s++)
+                    icon_star(g_fb, C_W - 90 + s * 14, hero_y + hero_h - 64, s < je->stars ? P->warning : P->separator, s < je->stars);
+            }
 
-        int ay = sy + 22;
-        if (g->available) {
-            if (!g->prefer_orig && g->has_ptbr) {
-                draw_mini_br_flag(g_fb, rx, ay + 2, 18, 12);
-                draw_role_text(g_fb, rx + 24, ay, rw - 26, db_game_active_edition(g), P->positive, TYPE_META);
+            int btn_y = hero_y + hero_h - 44;
+            if (g->available) {
+                const char *act = g->has_savestate ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                int pw = typo_measure(TYPE_ACTION, act) + 44;
+                if (pw < 176) pw = 176;
+                if (pw > 240) pw = 240;
+                draw_primary_btn_ex(g_fb, P, rx, btn_y, pw, 36, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 1);
+
+                const char *fav_s = g->favorite ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
+                                                : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
+                int fw = typo_measure(TYPE_ACTION, fav_s) + 40;
+                if (fw < 114) fw = 114;
+                draw_secondary_btn(g_fb, P, rx + pw + 10, btn_y, fw, 36, fav_s, btn_foc && g_st.sel == 1, 0);
+                icon_star(g_fb, rx + pw + 18, btn_y + 12, g->favorite ? P->warning : P->text2, g->favorite);
             } else {
-                draw_role_text(g_fb, rx, ay, rw, T(STR_AVAILABLE_ON_DEVICE), P->positive, TYPE_META);
+                draw_secondary_btn(g_fb, P, rx, btn_y, 174, 36, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
+                draw_secondary_btn(g_fb, P, rx + 184, btn_y, 114, 36,
+                                   g->favorite ? T(STR_REMOVE_FAVORITE) : T(STR_ADD_FAVORITE), btn_foc && g_st.sel == 1, 0);
+                draw_role_text(g_fb, rx, hero_y + hero_h - 66, rw, T(STR_NOT_IN_LIBRARY), P->warning, TYPE_META);
+            }
+        } else if (has_hero) {
+            /* RULE 3: Scene ONLY -> 204px scene + strong full-width title & actions (never invent a fake cover!) */
+            hero_h = 204;
+            int tx0 = 20, tw0 = C_W - 40;
+            int t_single = (typo_measure(TYPE_HERO_TITLE, g->title) <= tw0);
+            int title_y = t_single ? (hero_y + hero_h - 98) : (hero_y + hero_h - 124);
+            draw_role_wrapped(g_fb, tx0, title_y, tw0, 2, g->title, P->text, TYPE_HERO_TITLE, hero_y, hero_y + hero_h - 60);
+            draw_role_text(g_fb, tx0, hero_y + hero_h - 66, tw0, sub, P->text2, TYPE_META);
+            int btn_y = hero_y + hero_h - 44;
+            if (g->available) {
+                const char *act = g->has_savestate ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                int pw = typo_measure(TYPE_ACTION, act) + 44;
+                if (pw < 180) pw = 180;
+                draw_primary_btn_ex(g_fb, P, tx0, btn_y, pw, 36, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 1);
+                const char *fav_s = g->favorite ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
+                                                : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
+                draw_secondary_btn(g_fb, P, tx0 + pw + 10, btn_y, 122, 36, fav_s, btn_foc && g_st.sel == 1, 0);
+                icon_star(g_fb, tx0 + pw + 18, btn_y + 12, g->favorite ? P->warning : P->text2, g->favorite);
+            } else {
+                draw_secondary_btn(g_fb, P, tx0, btn_y, 180, 36, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
+            }
+        } else if (has_cov) {
+            /* RULE 2: Cover ONLY (e.g. 3 Ninjas Kick Back!) -> Compact 144px header, title & buttons grouped tightly! */
+            hero_h = large ? 156 : 144;
+            fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
+            fill_rect(g_fb, 0, hero_y, 5, hero_h, platform_accent_color(g->platform, P->is_dark));
+
+            int aw = 104, ah = hero_h - 20;
+            art_blit_contained(g_fb, P, cov_slot, 20, hero_y + 10, aw, ah, 1);
+
+            int rx = 20 + aw + 18;
+            int rw = C_W - rx - 18;
+            int th = draw_role_wrapped(g_fb, rx, hero_y + 12, rw, 2, g->title, P->text, TYPE_HERO_TITLE, hero_y, hero_y + 78);
+            int sy = hero_y + 16 + th;
+            draw_role_text(g_fb, rx, sy, rw, sub, P->text2, TYPE_META);
+            if (!g->available) {
+                draw_role_text(g_fb, rx, sy + 18, rw, T(STR_NOT_IN_LIBRARY), P->warning, TYPE_META);
+            }
+
+            int btn_y = hero_y + hero_h - 44;
+            if (g->available) {
+                const char *act = g->has_savestate ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                int pw = typo_measure(TYPE_ACTION, act) + 40;
+                if (pw < 176) pw = 176;
+                if (pw > rw - 134) pw = rw - 134;
+                draw_primary_btn_ex(g_fb, P, rx, btn_y, pw, 34, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
+                const char *fav_s = g->favorite ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
+                                                : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
+                int fw = typo_measure(TYPE_ACTION, fav_s) + 40;
+                if (fw < 114) fw = 114;
+                draw_secondary_btn(g_fb, P, rx + pw + 10, btn_y, fw, 34, fav_s, btn_foc && g_st.sel == 1, 0);
+                icon_star(g_fb, rx + pw + 18, btn_y + 11, g->favorite ? P->warning : P->text2, g->favorite);
+            } else {
+                draw_secondary_btn(g_fb, P, rx, btn_y, 174, 34, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
+                draw_secondary_btn(g_fb, P, rx + 184, btn_y, 114, 34,
+                                   g->favorite ? T(STR_REMOVE_FAVORITE) : T(STR_ADD_FAVORITE), btn_foc && g_st.sel == 1, 0);
             }
         } else {
-            draw_role_text(g_fb, rx, ay, rw, T(STR_NOT_IN_LIBRARY), P->warning, TYPE_META);
-        }
-
-        int btn_y = hero_y + hero_h - 48;
-        if (g->available) {
-            const char *act = g->has_savestate ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
-            int pw = typo_measure(TYPE_ACTION, act) + 40;
-            if (pw < 180) pw = 180;
-            if (pw > rw - 130) pw = rw - 130;
-            draw_primary_btn_ex(g_fb, P, rx, btn_y, pw, 36, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
-            const char *fav_s = g->favorite ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
-                                            : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
-            int fw = rw - pw - 10;
-            if (fw > 136) fw = 136;
-            draw_secondary_btn(g_fb, P, rx + pw + 10, btn_y, fw, 36, fav_s, btn_foc && g_st.sel == 1, 0);
-            icon_star(g_fb, rx + pw + 18, btn_y + 12, g->favorite ? P->warning : P->text2, g->favorite);
-        } else {
-            draw_secondary_btn(g_fb, P, rx, btn_y, 180, 36, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
-            draw_secondary_btn(g_fb, P, rx + 190, btn_y, 124, 36,
-                               g->favorite ? T(STR_REMOVE_FAVORITE) : T(STR_ADD_FAVORITE), btn_foc && g_st.sel == 1, 0);
+            /* RULE 4: NO artwork at all -> Compact 116px typographic header (ZERO empty placeholder rectangle!) */
+            hero_h = large ? 128 : 116;
+            fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
+            fill_rect(g_fb, 0, hero_y, 5, hero_h, platform_accent_color(g->platform, P->is_dark));
+            int rx = 22, rw = C_W - 44;
+            int th = draw_role_wrapped(g_fb, rx, hero_y + 10, rw, 2, g->title, P->text, TYPE_HERO_TITLE, hero_y, hero_y + 68);
+            draw_role_text(g_fb, rx, hero_y + 12 + th, rw, sub, P->text2, TYPE_META);
+            int btn_y = hero_y + hero_h - 42;
+            if (g->available) {
+                const char *act = g->has_savestate ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                draw_primary_btn_ex(g_fb, P, rx, btn_y, 176, 32, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
+                const char *fav_s = g->favorite ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
+                                                : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
+                draw_secondary_btn(g_fb, P, rx + 186, btn_y, 122, 32, fav_s, btn_foc && g_st.sel == 1, 0);
+                icon_star(g_fb, rx + 194, btn_y + 10, g->favorite ? P->warning : P->text2, g->favorite);
+            } else {
+                draw_secondary_btn(g_fb, P, rx, btn_y, 176, 32, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
+                draw_role_text(g_fb, rx + 190, btn_y + 8, rw - 190, T(STR_NOT_IN_LIBRARY), P->warning, TYPE_META);
+            }
         }
     }
 
-    /* 3. LIGHTWEIGHT UNDERLINE LOCAL TABS (y = 256..287, zero heavy boxed pill borders!) */
+    /* 3. LIGHTWEIGHT UNDERLINE LOCAL TABS (32px, zero heavy pill borders, "Códigos" in PT-BR!) */
     int ty = hero_y + hero_h;
     fill_rect(g_fb, 0, ty, C_W, 32, P->canvas);
     fill_rect(g_fb, 0, ty + 31, C_W, 1, P->separator);
@@ -1338,7 +1415,7 @@ static void render_details(const CuratorPalette *P) {
     tab_lbls[0] = (g_prefs.language == LANG_PT) ? "Sobre" : "About";
     tab_lbls[1] = T(STR_STORY_TAB);
     tab_lbls[2] = (g_prefs.language == LANG_PT) ? "Relacionados" : "Related";
-    tab_lbls[3] = (g_prefs.language == LANG_PT) ? "Golpes" : "Codes";
+    tab_lbls[3] = (g_prefs.language == LANG_PT) ? "Códigos" : "Codes";
     tab_lbls[4] = T(STR_TROPHIES_TAB);
     tab_lbls[5] = (g_prefs.language == LANG_PT) ? "Mais" : "More";
 

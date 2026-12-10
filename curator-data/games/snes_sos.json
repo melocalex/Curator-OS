@@ -1,0 +1,43 @@
+{
+  "dev": "Human Entertainment",
+  "genre": "Adventure",
+  "hook_en": "Escape a capsizing luxury liner in real time—while Mode 7 tilts the flooded corridors—in this gripping disaster thriller.",
+  "hook_pt": "Escape de um transatlântico emborcando em tempo real — enquanto o Mode 7 inclina os corredores alagados — neste suspense de sobrevivência.",
+  "id": "snes_sos",
+  "player_en": "Cult SNES horror and adventure fans revere SOS as an ahead-of-its-time survival masterpiece, praising its tense 60-minute clock, multiple characters, and eerie Mode 7 ship rotation.",
+  "player_pt": "Fãs de terror e aventura cult veneram SOS como uma obra-prima à frente de seu tempo, elogiando o relógio tenso de 60 minutos, os múltiplos personagens e a rotação angustiante do navio em Mode 7.",
+  "pub": "Vic Tokai",
+  "reception_en": "Known in Japan as Septentrion, SOS drew admiration for its bold Poseidon Adventure-style premise and cinematic Mode 7 tilt effects, though clunky platforming and unforgiving time limits baffled players expecting standard action.",
+  "reception_pt": "Conhecido no Japão como Septentrion, SOS despertou admiração pela premissa ousada estilo O Destino do Poseidon e pelos efeitos de inclinação em Mode 7, embora saltos desajeitados e o limite rígido de tempo tenham confundido quem esperava ação convencional.",
+  "release_date": "1994-04",
+  "sources": "Libretro DB · Historical SNES Catalog",
+  "story_en": "Directed by Hifumi Kono (later creator of Clock Tower) at Human Entertainment and published in the West by Vic Tokai in 1994, SOS puts you aboard the doomed ocean liner Lady Crithania after a catastrophic rogue wave flips the ship upside down. Choosing from four passengers—architect Capris, doctor Luke, stuntman Redwin, or royalty Jeffrey—you have just one real-time hour to navigate shifting, flooding decks, locate survivors, and reach an escape hatch before the hull sinks. As the ship gradually rolls, the entire screen tilts via Mode 7, turning staircases into cliffs and ceilings into floors.",
+  "story_pt": "Dirigido por Hifumi Kono (futuro criador de Clock Tower) na Human Entertainment e publicado no Ocidente pela Vic Tokai em 1994, SOS coloca você a bordo do transatlântico condenado Lady Crithania após uma onda gigante virar o navio de cabeça para baixo. Escolhendo entre quatro passageiros — o arquiteto Capris, o médico Luke, o dublê Redwin ou o nobre Jeffrey — você tem apenas uma hora em tempo real para atravessar conveses alagados, resgatar sobreviventes e achar uma saída antes do naufrágio total. Conforme o casco tomba, a tela inteira gira em Mode 7, transformando escadas em precipícios e tetos em pisos.",
+  "trivia_en": "Depending on how many fellow passengers you successfully escort out alive—and which character you picked—SOS branches into multiple distinct endings and survivor epilogues.",
+  "trivia_pt": "Dependendo de quantos passageiros você conseguir guiar com vida até a saída — e do protagonista escolhido —, SOS ramifica para diversos finais distintos com epílogos dos sobreviventes.",
+  "x_to_y": [
+    {
+      "game": "Clock Tower",
+      "reason_en": "Director Hifumi Kono's legendary follow-up at Human Entertainment shifting from disaster thriller to slasher horror.",
+      "reason_pt": "O lendário sucessor dirigido por Hifumi Kono na Human Entertainment, trocando o desastre marítimo pelo horror slasher.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Disaster Report",
+      "reason_en": "A 3D survival-adventure spiritual cousin centered on escaping collapsing disasters and rescuing survivors.",
+      "reason_pt": "Um primo espiritual em 3D focado em escapar de grandes desastres e resgatar sobreviventes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Out of This World (Another World)",
+      "reason_en": "Cinematic 16-bit survival platforming driven by atmosphere, fragile movement, and environmental hazards.",
+      "reason_pt": "Plataforma cinematográfico de sobrevivência nos 16 bits guiado por atmosfera e perigos ambientais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "SOS",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

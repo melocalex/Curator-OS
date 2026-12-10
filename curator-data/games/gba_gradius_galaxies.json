@@ -1,0 +1,37 @@
+{
+  "dev": "Mobile 21",
+  "genre": "Shoot'em Up",
+  "hook_en": "Power up the Vic Viper's classic gauge and blast alien armadas across eight crisp GBA stages.",
+  "hook_pt": "Carregue a barra clássica da Vic Viper e destrua armadas alienígenas em oito fases precisas no GBA.",
+  "id": "gba_gradius_galaxies",
+  "player_en": "Retro shmup enthusiasts celebrate its responsive hitboxes, catchy synth-arcade soundtrack, and approachable yet rewarding challenge levels.",
+  "player_pt": "Entusiastas do gênero celebram suas hitboxes precisas, a trilha envolvente de arcade e os níveis de desafio acessíveis, porém exigentes.",
+  "pub": "Konami",
+  "reception_en": "Critics hailed Gradius Galaxies as an early must-have GBA shooter, applauding its fluid scrolling, classic power-up bar mechanics, and crisp boss encounters.",
+  "reception_pt": "Críticos apontaram Gradius Galaxies como um título obrigatório entre os primeiros jogos do GBA, elogiando a fluidez da rolagem, a barra clássica de poderes e os chefes marcantes.",
+  "release_date": "2001-11",
+  "sources": "Libretro DB · Wikipedia (Gradius Galaxies)",
+  "story_en": "Gradius Galaxies is the North American release of Konami's 2001 GBA horizontal shooter developed by Mobile21 (released as Gradius Advance in Europe and Gradius Generation in Japan). Keeping the series' signature power-meter upgrade system intact, it challenges pilots across volcanic caverns, dense asteroid fields, and mechanical fortresses. It stands as one of the earliest and purest arcade shooters on Nintendo's 32-bit handheld.",
+  "story_pt": "Gradius Galaxies é a edição norte-americana do jogo de nave horizontal de 2001 desenvolvido pela Mobile21 e publicado pela Konami (Gradius Advance na Europa e Gradius Generation no Japão). Mantendo intacto o icônico medidor de melhorias da série, desafia o piloto por cavernas vulcânicas, campos de asteroides e fortalezas mecânicas. Permanece um dos shoot 'em ups mais puros e marcantes do portátil de 32 bits.",
+  "trivia_en": "Mobile21 was a short-lived studio formed specifically by Konami and Nintendo to build GBA software, making Gradius Galaxies one of its standout creations.",
+  "trivia_pt": "A Mobile21 foi um estúdio de vida curta criado em conjunto por Konami e Nintendo para produzir jogos de GBA, tornando Gradius Galaxies uma de suas obras mais lembradas.",
+  "x_to_y": [
+    {
+      "game": "gba_gradius_advance",
+      "reason_en": "The European regional counterpart of Gradius Galaxies.",
+      "reason_pt": "A contraparte regional europeia de Gradius Galaxies.",
+      "type": "series"
+    },
+    {
+      "game": "Steel Empire (GBA)",
+      "reason_en": "For another richly detailed side-scrolling shooter on the Game Boy Advance.",
+      "reason_pt": "Por outro jogo de navinha lateral rico em detalhes no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Gradius Galaxies",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

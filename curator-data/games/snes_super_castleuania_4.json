@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Action-Platformer",
+  "hook_en": "An archived title-typo variant of Konami's Gothic 16-bit masterpiece where Simon Belmont wields an eight-way whip against Dracula.",
+  "hook_pt": "Uma variante de acervo com erro de grafia no título da obra-prima gótica de 16 bits da Konami, em que Simon Belmont enfrenta Drácula com seu chicote multidirecional.",
+  "id": "snes_super_castleuania_4",
+  "player_en": "Catalogers and ROM preservationists recognize this entry by its 'CASTLEUANIA' spelling quirk, pointing directly back to Konami's celebrated 1991 classic.",
+  "player_pt": "Catalogadores e preservacionistas identificam o registro pela grafia curiosa 'CASTLEUANIA', remetendo diretamente ao aclamado clássico da Konami de 1991.",
+  "pub": "Konami",
+  "reception_en": "Shares the universal acclaim of Super Castlevania IV, celebrated for atmospheric Mode 7 chambers, responsive controls, and unforgettable music.",
+  "reception_pt": "Compartilha a aclamação universal de Super Castlevania IV, célebre pelas câmaras atmosféricas em Mode 7, controles precisos e trilha sonora inesquecível.",
+  "sources": "Retro Museum Curator Knowledge · Wikipedia (Super Castlevania IV)",
+  "story_en": "Listed in some legacy ROM archives with the spelling 'SUPER CASTLEUANIA 4', this entry corresponds to Konami's landmark 1991 Super NES action-platformer Super Castlevania IV. Reimagining Simon Belmont's quest from the original NES classic, it gave players full eight-directional whip aiming, ring-swinging acrobatics, and rotating Mode 7 fortress halls.",
+  "story_pt": "Catalogado em alguns acervos antigos com a grafia 'SUPER CASTLEUANIA 4', este registro refere-se ao marcante jogo de ação e plataforma da Konami de 1991, Super Castlevania IV. Reimaginando a jornada de Simon Belmont do título original de NES, a aventura trouxe ataques de chicote em oito direções, saltos pendurados em argolas e salões giratórios em Mode 7.",
+  "trivia_en": "The 'U' in place of 'V' is a classic legacy database/dump naming artifact rather than an official Konami spin-off.",
+  "trivia_pt": "O 'U' no lugar do 'V' é apenas um curioso artefato de catalogação ou de nomeação de arquivo, e não um derivado oficial da Konami.",
+  "x_to_y": [
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "The standard, properly titled edition of this exact 1991 Konami Gothic masterpiece.",
+      "reason_pt": "A edição padrão com o título oficial correto desta obra-prima gótica da Konami de 1991.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania: Dracula X",
+      "reason_en": "Follows up on SNES with classic stiff-whip Belmont combat and fierce boss encounters.",
+      "reason_pt": "Dá continuidade à saga no SNES com combate clássico mais rígido e chefes desafiadores.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "SUPER CASTLEUANIA 4",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Radiance Software",
+  "genre": "Puzzle / Edutainment",
+  "hook_en": "Scan bustling illustrated crowds with your magnifying glass to spot Waldo and his lost gear in this playful hidden-object romp.",
+  "hook_pt": "Vasculhe multidões ilustradas movimentadas com sua lupa para encontrar Wally e seus objetos perdidos nesta caçada nostálgica.",
+  "id": "snes_the_great_waldo_search",
+  "player_en": "Nostalgic 1990s kids recall racing the clock across busy storybook scenes and hunting bonus Woof mini-games.",
+  "player_pt": "Crianças nostálgicas dos anos 90 lembram da corrida contra o relógio em cenários lotados de detalhes e dos bônus com o cãozinho Woof.",
+  "pub": "THQ",
+  "reception_en": "Critics considered it a faithful interactive novelty for younger fans of the books, though far too short and simple for older console players.",
+  "reception_pt": "Críticos o viram como uma curiosidade interativa fiel para fãs mais jovens dos livros, porém curta e simples demais para jogadores veteranos.",
+  "release_date": "1992-06",
+  "sources": "Wikipedia (The Great Waldo Search (video game))",
+  "story_en": "Adapted from Martin Handford's bestselling picture book, Radiance Software and THQ's 1992 SNES adaptation turns page-scanning into a timed console hunt. Players pan across five sprawling animated scenes—from Carpet Flyers to The Underground Hunters—spotting Waldo, his lost scroll, and Wizard Whitebeard before time expires.",
+  "story_pt": "Adaptado do famoso livro ilustrado de Martin Handford, o título de 1992 da Radiance Software e THQ para SNES transforma a busca visual em uma caçada cronometrada na TV. Você percorre cinco cenários animados repletos de figuras para localizar Wally (Waldo), seu pergaminho perdido e o Mago Barba-Branca antes que o tempo acabe.",
+  "trivia_en": "In Brazil and Europe the bespectacled traveler is better known as Wally, while North American editions—including this cartridge—use the name Waldo.",
+  "trivia_pt": "No Brasil e na Europa o viajante de camisa listrada é conhecido como Wally, enquanto as edições norte-americanas — incluindo este cartucho — adotam o nome Waldo.",
+  "x_to_y": [
+    {
+      "game": "Where's Waldo?",
+      "reason_en": "The 1991 NES hidden-object game that preceded THQ's 16-bit follow-up.",
+      "reason_pt": "O jogo de objetos ocultos do NES de 1991 que antecedeu a edição de 16 bits da THQ.",
+      "type": "series"
+    },
+    {
+      "game": "Mario's Early Years! Fun with Letters",
+      "reason_en": "Another gentle early-1990s SNES edutainment title geared toward younger players.",
+      "reason_pt": "Outro título educativo tranquilo do início dos anos 90 no SNES voltado ao público infantil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "The Great Waldo Search",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

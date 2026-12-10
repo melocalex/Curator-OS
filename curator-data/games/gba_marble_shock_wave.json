@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action / Pinball",
+  "hook_en": "Send steel spheres ricocheting across frantic bumper lanes in this mysterious arcade-style GBA listing.",
+  "hook_pt": "Dispare esferas de aço por trilhos frenéticos e rebatedores neste enigmático registro arcade de GBA.",
+  "id": "gba_marble_shock_wave",
+  "player_en": "Retro archivists recognize the title primarily from translated compilation menus rather than a standalone Western storefront release.",
+  "player_pt": "Arquivistas retrô reconhecem o título principalmente por menus traduzidos de compilações, e não por um lançamento ocidental avulso nas lojas.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary critical reviews are documented for this unverified catalog entry.",
+  "reception_pt": "Não há análises contemporâneas documentadas para este registro de catálogo sem verificação oficial.",
+  "sources": "Curator OS Catalog (unverified translated title variant)",
+  "story_en": "Cataloged as \"Marble shock wave,\" this entry reflects a literal translation often seen in multi-game GBA ROM listings for pinball or rolling-ball arcade titles. On the Game Boy Advance, marble and pinball games leveraged crisp 2D collision physics and bright table artwork to replicate arcade cabinets on the go. Without verified publisher documentation for this exact title string, its precise original release remains unidentified.",
+  "story_pt": "Catalogado como \"Marble shock wave\", este registro reflete uma tradução literal comum em listas de ROMs de GBA para jogos arcade de pinball ou esferas rolantes. No Game Boy Advance, títulos de bola e fliperama usavam física 2D ágil e mesas coloridas para levar a sensação dos arcades ao portátil. Sem documentação confirmada de publicadora para essa nomenclatura exata, o lançamento original exato permanece não identificado.",
+  "trivia_en": "Translated ROM index names frequently combine generic genre words like \"marble\" and \"shock wave\" when localizing action-pinball titles.",
+  "trivia_pt": "Nomes de índices de ROMs traduzidos costumam juntar termos genéricos como \"marble\" e \"shock wave\" ao adaptar títulos de ação e pinball.",
+  "x_to_y": [
+    {
+      "game": "Marble Madness / Klax",
+      "reason_en": "Brings classic isometric rolling-ball arcade challenge directly to the Game Boy Advance.",
+      "reason_pt": "Traz o desafio arcade clássico de guiar uma esfera por percursos isométricos para o Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sonic Pinball Party",
+      "reason_en": "Delivers high-speed bumper action and vibrant Sega-themed pinball tables on GBA.",
+      "reason_pt": "Entrega ação veloz nos rebatedores e mesas vibrantes temáticas da Sega no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Marble shock wave",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

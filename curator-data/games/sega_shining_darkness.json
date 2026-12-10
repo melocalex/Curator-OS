@@ -1,0 +1,36 @@
+{
+  "dev": "Climax Entertainment / Sonic! Software Planning",
+  "genre": "Dungeon RPG",
+  "hook_en": "Brave twisting 3D labyrinth corridors with icon-based menus and expressive character portraits in the classic 1991 RPG that launched the Shining series.",
+  "hook_pt": "Desbrave labirintos em primeira pessoa com menus ilustrados por ícones e retratos expressivos no clássico de 1991 que inaugurou a série Shining.",
+  "id": "sega_shining_darkness",
+  "player_en": "Fans praise its cozy tavern hub, expressive animated shopkeepers, and official Tec Toy Portuguese translation that introduced many Brazilians to console RPGs.",
+  "player_pt": "Fãs elogiam a acolhedora taverna, os lojistas animados e a lendária tradução oficial em português da Tec Toy que apresentou os RPGs a muitos brasileiros.",
+  "pub": "Sega / Tec Toy",
+  "reception_en": "Warmly received in 1991 as a pioneering Mega Drive dungeon crawler, commended for stylish anime character art and smoother icon menus than traditional PC crawlers.",
+  "reception_pt": "Bem recebido em 1991 como um dungeon crawler pioneiro no Mega Drive, elogiado pela arte em estilo anime e pelos menus de ícones mais ágeis que os clássicos tradicionais de computador.",
+  "sources": "Libretro DB · Wikipedia (Shining in the Darkness)",
+  "story_en": "Created by Climax Entertainment and Sonic! Software Planning in 1991, Shining in the Darkness marked the very beginning of Sega's famed Shining franchise. Players guide a young knight, mage Milo, and warrior Pyra through a multi-floor labyrinth beneath Thornwood to rescue Princess Jessa and the hero's father. In Brazil, Tec Toy localized the cartridge completely into Portuguese, cementing its beloved legacy among local RPG players.",
+  "story_pt": "Criado pela Climax Entertainment e Sonic! Software Planning em 1991, Shining in the Darkness marcou o nascimento da renomada franquia Shining da Sega. O jogador guia um jovem cavaleiro ao lado do mago Milo e da guerreira Pyra pelos andares de um labirinto sombrio para resgatar a Princesa Jessa e o pai do herói. No Brasil, a Tec Toy lançou o cartucho totalmente traduzido para o português, eternizando o título entre os fãs nacionais de RPG.",
+  "trivia_en": "Shining in the Darkness was one of the very first Mega Drive RPGs officially localized into Brazilian Portuguese by Tec Toy—complete with translated riddles and tavern banter!",
+  "trivia_pt": "Shining in the Darkness foi um dos primeiros RPGs de Mega Drive oficialmente localizados para o português pela Tec Toy — incluindo charadas e diálogos completos da taverna!",
+  "x_to_y": [
+    {
+      "game": "Shining Force",
+      "reason_en": "Evolved the Shining world from first-person dungeons into grand tactical grid battles.",
+      "reason_pt": "Evoluiu o universo Shining dos labirintos em primeira pessoa para grandes batalhas táticas em grade.",
+      "type": "series"
+    },
+    {
+      "game": "Phantasy Star II",
+      "reason_en": "Delivered similarly demanding early Mega Drive dungeon exploration and classic Sega RPG flavor.",
+      "reason_pt": "Ofereceu exploração desafiadora de masmorras no início da era Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Shining in the Darkness",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

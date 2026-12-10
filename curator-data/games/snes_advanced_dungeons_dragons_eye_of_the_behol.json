@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Lead a four-hero AD&D party through the haunted sewers beneath Waterdeep in real-time 3D dungeons.",
+  "hook_pt": "Lidere um grupo de quatro heróis de AD&D pelos esgotos sombrios de Waterdeep em masmorras 3D em tempo real.",
+  "id": "snes_advanced_dungeons_dragons_eye_of_the_behol",
+  "player_en": "Dungeon-crawler veterans love the Super NES Mouse support, turning slow controller menus into classic PC point-and-click play.",
+  "player_pt": "Veteranos de dungeon crawlers adoram o suporte ao Super NES Mouse, transformando menus lentos em uma autêntica experiência de PC.",
+  "pub": "Capcom",
+  "reception_en": "Appreciated on SNES as an authentic Advanced Dungeons & Dragons conversion, praised for mouse support and tense atmosphere despite dated pacing.",
+  "reception_pt": "Apreciado no SNES como uma conversão autêntica de Advanced Dungeons & Dragons, elogiado pelo suporte a mouse e atmosfera tensa apesar do ritmo datado.",
+  "sources": "Libretro DB",
+  "story_en": "Originally crafted by Westwood Associates for MS-DOS in 1991, Eye of the Beholder was brought to the Super Nintendo by Capcom in 1994. Built on AD&D 2nd Edition rules, it puts a party of four adventurers into grid-based, first-person corridors beneath Waterdeep to uncover an evil lurking in the dark.",
+  "story_pt": "Criado originalmente pela Westwood Associates para MS-DOS em 1991, Eye of the Beholder chegou ao Super Nintendo pela Capcom em 1994. Baseado nas regras da 2ª edição de AD&D, coloca quatro aventureiros em corredores em primeira pessoa sob Waterdeep para investigar um mal oculto na escuridão.",
+  "trivia_en": "Capcom added full Super NES Mouse compatibility to the cartridge, making inventory juggling and spellcasting far smoother than with a gamepad.",
+  "trivia_pt": "A Capcom adicionou compatibilidade total com o Super NES Mouse ao cartucho, tornando o uso de magias e inventário muito mais fluido que no controle padrão.",
+  "x_to_y": [
+    {
+      "game": "Dungeon Master",
+      "reason_en": "The real-time grid-based dungeon crawler pioneer on SNES.",
+      "reason_pt": "O pioneiro dos dungeon crawlers em tempo real em grade também presente no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Arcana",
+      "reason_en": "HAL Laboratory's atmospheric card-styled first-person SNES RPG.",
+      "reason_pt": "O atmosférico RPG em primeira pessoa com temática de cartas da HAL no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Advanced Dungeons & Dragons - Eye of the Beholder",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

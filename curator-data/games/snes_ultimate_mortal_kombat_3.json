@@ -1,0 +1,43 @@
+{
+  "dev": "Avalanche Software",
+  "genre": "Fighting",
+  "hook_en": "Fan-favorite ninjas Scorpion, Kitana, and Reptile storm back with Brutalities and 2-on-2 battles in this fierce MK3 upgrade.",
+  "hook_pt": "Os ninjas favoritos Scorpion, Kitana e Reptile voltam com Brutalities e lutas 2 contra 2 nesta versão turbinada de MK3.",
+  "id": "snes_ultimate_mortal_kombat_3",
+  "player_en": "Fighting fans still hold UMK3 as the definitive 16-bit Mortal Kombat, loving its expanded ninja roster and blistering combo speed.",
+  "player_pt": "Fãs de jogos de luta ainda consideram UMK3 o Mortal Kombat definitivo dos 16-bit, adorando o elenco ampliado de ninjas e a velocidade dos combos.",
+  "pub": "Midway",
+  "reception_en": "Critics praised Ultimate Mortal Kombat 3 on SNES for packing nearly the full arcade experience onto a cartridge, even with a few trimmed animations and missing Sheeva.",
+  "reception_pt": "A crítica elogiou Ultimate Mortal Kombat 3 no SNES por levar quase toda a experiência do fliperama ao cartucho, mesmo com cortes pontuais de animação e a ausência de Sheeva.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Wikipedia (Ultimate Mortal Kombat 3)",
+  "story_en": "An arcade overhaul of 1995's Mortal Kombat 3, Ultimate Mortal Kombat 3 arrived on the Super NES in 1996 via Avalanche Software and Midway. Responding directly to fan outcry, the update restores iconic missing warriors like Scorpion, Kitana, Reptile, Jade, and Classic Sub-Zero alongside newcomers Ermac, Rain, and Noob Saibot. It also introduces brisk 2-on-2 team bouts, eight-player tournament brackets, and devastating multi-hit Brutalities.",
+  "story_pt": "Revisão de fliperama do Mortal Kombat 3 de 1995, Ultimate Mortal Kombat 3 chegou ao Super NES em 1996 pelas mãos da Avalanche Software e da Midway. Atendendo aos pedidos dos fãs, a atualização devolve nomes icônicos como Scorpion, Kitana, Reptile, Jade e Sub-Zero Clássico, além de estrear Ermac, Rain e Noob Saibot. O pacote também adiciona modos 2 contra 2, torneios de oito lutadores e os violentos Brutalities.",
+  "trivia_en": "To fit the massive roster onto a 16-bit SNES cartridge, the developers cut Sheeva and Animalities—but made Rain and Noob Saibot playable right out of the box, unlike the arcade.",
+  "trivia_pt": "Para caber no cartucho de SNES, os desenvolvedores cortaram Sheeva e os Animalities, mas compensaram tornando Rain e Noob Saibot jogáveis diretamente, ao contrário do fliperama.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat II",
+      "reason_en": "The fan-favorite predecessor famed for its dark atmosphere and tight arcade conversion.",
+      "reason_pt": "O antecessor adorado pelo público pela atmosfera sombria e conversão fiel ao arcade.",
+      "type": "series"
+    },
+    {
+      "game": "Mortal Kombat 3",
+      "reason_en": "The original 1995 release that introduced the Run button and Chain Combos.",
+      "reason_pt": "A edição original de 1995 que estreou o botão de corrida e os Chain Combos.",
+      "type": "series"
+    },
+    {
+      "game": "Killer Instinct",
+      "reason_en": "Rare's flashy SNES combo-heavy arcade fighter sharing UMK3's aggressive pace.",
+      "reason_pt": "O jogo de luta da Rare no SNES focado em combos explosivos e ritmo frenético.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Ultimate Mortal Kombat 3",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

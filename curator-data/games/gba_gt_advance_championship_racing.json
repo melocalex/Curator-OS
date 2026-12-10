@@ -1,0 +1,37 @@
+{
+  "dev": "MTO",
+  "genre": "Racing",
+  "hook_en": "Burn rubber across asphalt circuits in the GBA launch-window racer that brought simulation tuning to pockets.",
+  "hook_pt": "Queime pneu em circuitos de asfalto no jogo de estreia do GBA que levou ajustes de corrida ao bolso.",
+  "id": "gba_gt_advance_championship_racing",
+  "player_en": "Retro racers remember it fondly as a surprisingly serious launch-era driving game, though many point to its password-save system in the Western release as a notorious quirk.",
+  "player_pt": "Fãs de corrida retrô guardam carinho pelo foco surpreendentemente sério na estreia do portátil, embora lembrem do sistema de senhas na versão ocidental como uma falha famosa.",
+  "pub": "THQ",
+  "reception_en": "Well-received at launch for its impressive speed, varied car roster, and technical polish on brand-new hardware, tempered mainly by the lack of battery saves in English versions.",
+  "reception_pt": "Bem recebido no lançamento pela velocidade impressionante, variedade de carros e capricho técnico no hardware recém-chegado, com críticas voltadas sobretudo à ausência de salvamento em bateria nas edições ocidentais.",
+  "release_date": "2001",
+  "sources": "Libretro DB",
+  "story_en": "Developed by MTO and published by THQ in 2001 (released in Japan as Advance GTA), GT Advance Championship Racing arrived as a Game Boy Advance launch title in North America. Blending Gran Turismo-inspired car collecting and part upgrades with brisk Mode-7-style pseudo-3D tracks, it stood out immediately among early handheld racers. Its success paved the way for two direct GBA sequels.",
+  "story_pt": "Desenvolvido pela MTO e publicado pela THQ em 2001 (lançado no Japão como Advance GTA), GT Advance Championship Racing chegou na janela de lançamento do Game Boy Advance na América do Norte. Combinando coleção de carros e melhorias inspiradas em Gran Turismo com pistas pseudo-3D velozes, destacou-se logo entre os primeiros jogos de corrida do portátil. O sucesso abriu caminho para duas sequências diretas no GBA.",
+  "trivia_en": "While the Japanese original included battery-backed saving, THQ's Western release famously replaced it with long alphanumeric passwords to cut cartridge costs.",
+  "trivia_pt": "Enquanto o original japonês contava com salvamento em bateria, a edição ocidental da THQ trocou o recurso por senhas longas para baratear o cartucho.",
+  "x_to_y": [
+    {
+      "game": "gba_gt_advance_2_rally_racing",
+      "reason_en": "Expands the formula onto dirt, snow, and mud—and finally restores battery saves.",
+      "reason_pt": "Leva a fórmula para terra, neve e lama — e finalmente devolve o salvamento em bateria.",
+      "type": "series"
+    },
+    {
+      "game": "GT Advance 3: Pro Concept Racing",
+      "reason_en": "Rounds out MTO's handheld trilogy with drift modes and refined tuning.",
+      "reason_pt": "Fecha a trilogia portátil da MTO com modos de drift e ajustes ainda mais refinados.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "GT Advance - Championship Racing",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

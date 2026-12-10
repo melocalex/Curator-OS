@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Platform",
+  "hook_en": "Ditch health bars forever—use enemy attacks as comical puzzle tools to reclaim Wario's stolen gold.",
+  "hook_pt": "Esqueça barras de vida: use os ataques inimigos como ferramentas de quebra-cabeça para recuperar o ouro de Wario.",
+  "id": "gb_wario_land_ii",
+  "player_en": "Beloved for tearing up the platformer rulebook: getting flattened, stung, or set on fire isn't fatal—it's how you reach secret exits and branching story paths.",
+  "player_pt": "Adorado por quebrar as regras do gênero: ser esmagado, picado ou incendiado não mata — é o segredo para alcançar saídas ocultas e rotas alternativas.",
+  "pub": "Nintendo",
+  "reception_en": "Highly praised at release (including a full-color Game Boy Color re-release later that year) for its witty branching structure and brilliant puzzle-platform design.",
+  "reception_pt": "Muito elogiado no lançamento (e na reedição colorida para GBC no mesmo ano) pela estrutura criativa de rotas alternativas e design brilhante de quebra-cabeças.",
+  "sources": "Libretro DB · Wikipedia (Wario Land II)",
+  "story_en": "Arriving in 1998 from Nintendo R&D1, Wario Land II sends Wario after Captain Syrup after her Black Sugar Pirates rob his castle while he sleeps. Because Wario cannot die, enemies instead squash, inflate, freeze, or ignite him into wacky forms needed to solve puzzles and uncover multiple secret story routes.",
+  "story_pt": "Lançado em 1998 pela Nintendo R&D1, Wario Land II coloca Wario no encalço da Capitã Syrup após os piratas saquearem seu castelo enquanto ele dormia. Como Wario não morre, os inimigos o esmagam, inflam ou incendeiam em formas malucas essenciais para resolver enigmas e destravar rotas secretas.",
+  "trivia_en": "If you refuse to wake up in the very first room when the alarm rings, Wario stays asleep—triggering a hilarious secret ending branch right at the start of the game!",
+  "trivia_pt": "Se você se recusar a acordar no primeiro quarto quando o despertador toca, Wario continua dormindo — desbloqueando uma rota secreta hilária logo no início!",
+  "x_to_y": [
+    {
+      "game": "Wario Land: Super Mario Land 3",
+      "reason_en": "The 1994 original that introduced Wario's greed-driven platforming.",
+      "reason_pt": "O original de 1994 que apresentou a plataforma movida a ganância de Wario.",
+      "type": "series"
+    },
+    {
+      "game": "Wario Land 3",
+      "reason_en": "The 2000 GBC evolution weaving these transformations into a Metroidvania map.",
+      "reason_pt": "A evolução de 2000 no GBC que levou essas transformações a um mapa Metroidvania.",
+      "type": "series"
+    }
+  ],
+  "year": "1998",
+  "title": "Wario Land II",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

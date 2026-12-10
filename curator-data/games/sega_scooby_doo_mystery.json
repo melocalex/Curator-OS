@@ -1,0 +1,36 @@
+{
+  "dev": "Illusions Gaming Company / Sunsoft",
+  "genre": "Adventure / Point-and-Click",
+  "hook_en": "Grab Scooby Snacks, investigate haunted clues, and unmask classic villains in a genuine point-and-click Mystery Inc. adventure.",
+  "hook_pt": "Junte Biscoitos Scooby, investigue pistas assombradas e desmascare vilões clássicos em uma legítima aventura point-and-click da Mistério S/A.",
+  "id": "sega_scooby_doo_mystery",
+  "player_en": "Adventure fans praise the Sega Genesis edition as a surprisingly charming LucasArts-style point-and-click mystery, complete with verb menus and clever puzzles.",
+  "player_pt": "Fãs de aventura elogiam a versão de Mega Drive como um surpreendente point-and-click no estilo LucasArts, completo com menu de verbos e enigmas criativos.",
+  "pub": "Acclaim Entertainment",
+  "reception_en": "Critics in 1995 appreciated its faithful Hanna-Barbera humor and traditional adventure-game interface on Genesis, contrasting favorably against the simpler SNES platformer.",
+  "reception_pt": "Críticos de 1995 apreciaram o humor fiel à Hanna-Barbera e a interface tradicional de adventure no Mega Drive, destacando-a positivamente frente à versão mais simples de plataforma do SNES.",
+  "sources": "Libretro DB · Wikipedia (Scooby-Doo Mystery)",
+  "story_en": "Published by Acclaim Entertainment and produced by Sunsoft in 1995, Scooby-Doo Mystery actually represents two completely different games sharing one box title. While the SNES got an action-platformer, developer Illusions Gaming Company built the Sega Genesis edition as a classic graphic adventure inspired by SCUMM titles. Playing as Shaggy and Scooby across two full mysteries, players combine items, interrogate suspects, and avoid monsters to unmask each culprit.",
+  "story_pt": "Publicado pela Acclaim Entertainment com produção da Sunsoft em 1995, Scooby-Doo Mystery esconde na verdade dois jogos completamente distintos sob o mesmo título. Enquanto o SNES recebeu um jogo de ação e plataforma, a Illusions Gaming Company criou a edição de Mega Drive como um adventure gráfico clássico inspirado nos títulos da LucasArts. No controle de Salsicha e Scooby em dois mistérios completos, o jogador combina itens, conversa com suspeitos e escapa de monstros para revelar o culpado.",
+  "trivia_en": "Look closely at the Genesis version's classic LucasArts-inspired verb bar—it makes Scooby-Doo Mystery one of the rarest traditional point-and-click adventures on any 16-bit cartridge console.",
+  "trivia_pt": "A barra de verbos inspirada nos clássicos da LucasArts torna Scooby-Doo Mystery um dos raríssimos adventures point-and-click tradicionais lançados em cartucho para consoles de 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Maniac Mansion",
+      "reason_en": "The iconic verb-driven point-and-click adventure blueprint mirrored by the Genesis game.",
+      "reason_pt": "O modelo clássico de adventure com barra de verbos que inspirou a edição de Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Adventures of Batman & Robin",
+      "reason_en": "Brings animated TV mystery and action to the 16-bit Sega library.",
+      "reason_pt": "Traz ação e mistério de série animada para o catálogo de 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Scooby-Doo Mystery",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

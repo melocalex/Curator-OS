@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Action-Platformer",
+  "hook_en": "Simon Belmont storms Dracula's castle in lush 16-bit splendor with eight-way whipping, swinging rings, and haunting Mode 7 chambers.",
+  "hook_pt": "Simon Belmont invade o castelo de Drácula em 16 bits exuberantes, com chicote em oito direções, argolas e câmaras giratórias em Mode 7.",
+  "id": "snes_super_castlevania_iv",
+  "player_en": "Beloved by speedrunners and casual fans alike for letting players limp-whip, aim in eight directions, and soak in Masanori Adachi's jazz-tinged Gothic score.",
+  "player_pt": "Querido tanto por speedrunners quanto por jogadores casuais pela liberdade do chicote em oito direções, pelo escudo giratório da arma e pela trilha sombria e jazzística de Masanori Adachi.",
+  "pub": "Konami",
+  "reception_en": "Hailed since 1991 as an early Super NES showcase and one of the finest entries in the Castlevania series, re-released on Virtual Console and the SNES Classic Edition.",
+  "reception_pt": "Aclamado desde 1991 como vitrine inicial do Super Nintendo e um dos melhores títulos da série Castlevania, relançado no Virtual Console e no SNES Classic Edition.",
+  "sources": "Libretro DB · Wikipedia (Super Castlevania IV)",
+  "story_en": "Launched in 1991 as Konami's 16-bit reimagining of Simon Belmont's first battle against Dracula, Super Castlevania IV tore away the rigid movement of earlier entries. Players gained mid-air jump control, eight-directional whipping, dangling whip-shield physics, and dazzling Mode 7 set-pieces like rotating rooms and collapsing bridges.",
+  "story_pt": "Lançado em 1991 como uma releitura de 16 bits da primeira batalha de Simon Belmont contra Drácula, Super Castlevania IV rompeu com a rigidez dos capítulos anteriores. O herói ganhou controle no ar, chicote em oito direções, giro defensivo da arma e cenas memoráveis em Mode 7, como salas que giram e pontes em colapso.",
+  "trivia_en": "Holding the attack button lets Simon dangle the Vampire Killer limp and twirl it to deflect incoming projectiles—a signature move rare in other classic entries.",
+  "trivia_pt": "Segurar o botão de ataque permite balançar o chicote Vampire Killer livremente para bloquear projéteis — uma habilidade icônica quase exclusiva deste capítulo.",
+  "x_to_y": [
+    {
+      "game": "Castlevania",
+      "reason_en": "The 1986 NES original whose stages, bosses, and lore Super Castlevania IV ambitiously reimagines.",
+      "reason_pt": "O clássico original de NES de 1986 cujas fases e chefes são reimaginados aqui em 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Super Ghouls 'N Ghosts",
+      "reason_en": "Another iconic early-1990s SNES Gothic action-platformer drenched in dark fantasy challenge.",
+      "reason_pt": "Outro clássico gótico de ação e plataforma do início dos anos 90 no SNES com desafio intenso.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Super Castlevania IV",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "AlphaDream",
+  "genre": "Sports",
+  "hook_en": "Compete in adorable hamster-sized Olympic events packed with rhythmic GBA minigames.",
+  "hook_pt": "Dispute provas olímpicas em escala de hamster repletas de minijogos rítmicos adoráveis no GBA.",
+  "id": "gba_ham_taro_games",
+  "player_en": "Players love the crisp cartoon sprites and surprisingly addictive button-timing sports events, making it a cozy handheld favorite.",
+  "player_pt": "Jogadores adoram os sprites cartunescos nítidos e as provas esportivas surpreendentemente viciantes baseadas em ritmo de botões.",
+  "pub": "Nintendo",
+  "reception_en": "Known officially as Hamtaro: Ham-Ham Games, it earned warm reviews for its charming presentation and accessible, lively minigame variety.",
+  "reception_pt": "Conhecido oficialmente como Hamtaro: Ham-Ham Games, recebeu boas críticas pela apresentação encantadora e pela variedade animada e acessível de minijogos.",
+  "release_date": "2004",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Developed by AlphaDream and published by Nintendo in 2004, Hamtaro: Ham-Ham Games turns the Ham-Ham clubhouse gang into spirited athletes across 15 playful events. From carrot-tossing hurdles to synchronized swimming and beach volleyball, every contest blends simple controls with expressive pixel comedy. It wrapped up AlphaDream's acclaimed trio of GBA Hamtaro titles.",
+  "story_pt": "Desenvolvido pela AlphaDream e publicado pela Nintendo em 2004, Hamtaro: Ham-Ham Games transforma a turma de hamsters em atletas animados ao longo de 15 modalidades divertidas. De corridas com obstáculos a nado sincronizado e vôlei de praia, cada prova une comandos simples a muito humor em pixel art. O título encerrou a elogiada trinca de jogos de Hamtaro feita pela AlphaDream no GBA.",
+  "trivia_en": "Like Mario & Luigi: Superstar Saga from the same studio, Ham-Ham Games is packed with expressive multi-frame sprite animations for tiny comedic reactions.",
+  "trivia_pt": "Assim como Mario & Luigi: Superstar Saga do mesmo estúdio, Ham-Ham Games esbanja animações expressivas em cada reação cômica dos personagens.",
+  "x_to_y": [
+    {
+      "game": "gba_ham_taro_rainbow_rescue",
+      "reason_en": "Trades sports events for a colorful puzzle-adventure across storybook lands.",
+      "reason_pt": "Troca as competições esportivas por uma aventura colorida de exploração e enigmas.",
+      "type": "series"
+    },
+    {
+      "game": "Mario & Luigi: Superstar Saga",
+      "reason_en": "Built by the same AlphaDream team with matching expressive GBA pixel artistry.",
+      "reason_pt": "Criado pela mesma equipe da AlphaDream com a mesma arte expressiva em pixel art no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Ham Taro Games",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

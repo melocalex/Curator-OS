@@ -1,0 +1,42 @@
+{
+  "dev": "Bit Managers",
+  "genre": "Platform",
+  "hook_en": "Outsmart Gargamel's traps across Peyo's enchanted forest in this crisp, comic-faithful 8-bit platformer.",
+  "hook_pt": "Desvie das armadilhas do Gargamel pela floresta encantada de Peyo neste fiel jogo de plataforma em 8 bits.",
+  "id": "SMS_the_smurfs",
+  "player_en": "Fans of European platformers commend its faithful Peyo art style, tight jumping controls, and surprisingly tough late-game obstacle courses.",
+  "player_pt": "Fãs de plataforma europeia elogiam a fidelidade aos traços de Peyo, os controles precisos e o desafio surpreendente das fases finais.",
+  "pub": "Infogrames",
+  "reception_en": "Well regarded in Europe and Brazil as a polished licensed platformer that captured the look and humor of the Belgian comic series.",
+  "reception_pt": "Bem avaliado na Europa e no Brasil como um jogo licenciado caprichado que capturou com fidelidade o visual e o humor dos quadrinhos belgas.",
+  "sources": "Wikipedia (The Smurfs (video game)) · Libretro DB",
+  "story_en": "Developed by Spanish studio Bit Managers and published by Infogrames in 1994, The Smurfs adapts Peyo's beloved comic strip for the Master System. Playing as Hefty Smurf, you race through forests, swamps, mountains, and Gargamel's castle to rescue four captured villagers. Its lively parallax effects, catchy chiptunes, and distinct bonus stages made it a hit across PAL territories and Brazil.",
+  "story_pt": "Desenvolvido pelo estúdio espanhol Bit Managers e publicado pela Infogrames em 1994, The Smurfs adapta os clássicos quadrinhos de Peyo para o Master System. No controle do Smurf Robusto, você atravessa florestas, pântanos, montanhas e o castelo do Gargamel para resgatar quatro companheiros capturados. Efeitos visuais caprichados, músicas marcantes e fases bônus variadas garantiram seu sucesso na Europa e no Brasil.",
+  "trivia_en": "Bit Managers handled versions of The Smurfs across multiple 8-bit systems, tailoring the Master System edition with vibrant colors and smooth scrolling.",
+  "trivia_pt": "O estúdio Bit Managers produziu versões de The Smurfs para vários sistemas de 8 bits, caprichando nas cores vivas e na fluidez no Master System.",
+  "x_to_y": [
+    {
+      "game": "Les Schtroumpfs Autour du Monde",
+      "reason_en": "The 1996 Master System sequel sending the Smurfs across the globe.",
+      "reason_pt": "A sequência de 1996 no Master System que leva os Smurfs ao redor do mundo.",
+      "type": "series"
+    },
+    {
+      "game": "Tintin in Tibet",
+      "reason_en": "Another Infogrames Franco-Belgian comic adaptation developed with high visual polish.",
+      "reason_pt": "Outra adaptação franco-belga da Infogrames com grande cuidado visual nos quadrinhos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Asterix",
+      "reason_en": "A top-tier Master System comic platformer blending puzzle twists with brisk action.",
+      "reason_pt": "Um dos melhores jogos de plataforma baseados em quadrinhos no Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Smurfs",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

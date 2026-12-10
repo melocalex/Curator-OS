@@ -1,0 +1,36 @@
+{
+  "dev": "Culture Brain",
+  "genre": "Sports",
+  "hook_en": "Step up to the plate with fireball pitches, meteor bats, and sci-fi superpowers in Culture Brain's wild 16-bit baseball sequel.",
+  "hook_pt": "Suba ao montinho com arremessos flamejantes, tacos meteóricos e superpoderes nesta sequência maluca de beisebol da Culture Brain.",
+  "id": "snes_super_baseball_simulator_1_000",
+  "player_en": "Players still rave about customizing Ultra League rosters with absurd special moves and watching fielders leap impossibly high to snag home runs.",
+  "player_pt": "Fãs ainda se divertem montando elencos na Ultra League com golpes especiais absurdos e vendo defensores saltarem alturas impossíveis para impedir home runs.",
+  "pub": "Culture Brain",
+  "reception_en": "Praised at release for blending accessible arcade baseball with over-the-top Ultra moves, standing out in a crowded SNES sports lineup.",
+  "reception_pt": "Elogiado no lançamento por unir beisebol acessível com poderes exagerados na Ultra League, destacando-se entre os muitos jogos esportivos do SNES.",
+  "sources": "Libretro DB · Wikipedia (Super Baseball Simulator 1.000)",
+  "story_en": "Released in 1991 as Super Ultra Baseball in Japan, Culture Brain's 16-bit follow-up to the NES original expands the formula across three six-team leagues: Atlantic, Northern, and Ultra. While traditionalists can play straight baseball, the signature Ultra League equips pitchers and batters with fantastical special abilities that turn every inning into an unpredictable spectacle.",
+  "story_pt": "Lançado em 1991 no Japão como Super Ultra Baseball, o sucessor de 16 bits do clássico de NES da Culture Brain divide a disputa em três ligas de seis times: Atlantic, Northern e Ultra. Quem prefere o estilo tradicional encontra regras clássicas, mas o grande destaque é a Ultra League, onde arremessadores e rebatedores usam habilidades fantásticas que transformam cada entrada em um espetáculo imprevisível.",
+  "trivia_en": "The game features deep team-editing options, allowing players to create custom franchises and assign unique Ultra powers to their own roster.",
+  "trivia_pt": "O jogo traz um editor completo que permite criar times personalizados e distribuir poderes Ultra exclusivos para cada jogador do elenco.",
+  "x_to_y": [
+    {
+      "game": "Baseball Simulator 1.000",
+      "reason_en": "The 8-bit NES original that introduced the Ultra League superpower twist to baseball.",
+      "reason_pt": "O original de 8 bits no NES que apresentou a mistura de beisebol com superpoderes.",
+      "type": "series"
+    },
+    {
+      "game": "Super Batter Up",
+      "reason_en": "Offers crisp, fast-paced 16-bit arcade baseball from Namco if you want traditional diamond action.",
+      "reason_pt": "Entrega beisebol arcade ágil e direto da Namco para quem busca partidas mais tradicionais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Super Baseball Simulator 1.000",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Now Production",
+  "genre": "Sports",
+  "hook_en": "Tour global courts as licensed WTA stars in Konami's brisk, no-nonsense handheld tennis sim.",
+  "hook_pt": "Percorra quadras internacionais com estrelas licenciadas da WTA neste ágil simulador portátil de tênis da Konami.",
+  "id": "gba_pro_tennis_wta_tour",
+  "player_en": "Handheld sports fans appreciate its clean court visibility, responsive timing, and official Women's Tennis Association roster.",
+  "player_pt": "Fãs de esportes portáteis elogiam a boa visibilidade de quadra, o tempo de resposta preciso e o elenco oficial da WTA.",
+  "pub": "Konami",
+  "reception_en": "Received average-to-decent marks from critics, who appreciated its accessible mechanics while noting simpler presentation than Mario Tennis.",
+  "reception_pt": "Recebeu notas medianas da crítica, que valorizou a jogabilidade acessível, embora com apresentação mais simples que Mario Tennis.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by veteran Japanese studio Now Production and published by Konami in 2002, Pro Tennis WTA Tour (also known as WTA Tour Tennis in North America) brings official women's professional tennis to the GBA. Players compete across grass, clay, and hard courts in tour tournaments and quick exhibition matches.",
+  "story_pt": "Desenvolvido pelo veterano estúdio japonês Now Production e publicado pela Konami em 2002, Pro Tennis WTA Tour (lançado como WTA Tour Tennis na América do Norte) leva o circuito profissional feminino ao GBA. Os jogadores disputam torneios e exibições em quadras de grama, saibro e piso rápido.",
+  "trivia_en": "Now Production was behind dozens of classic Nintendo-era sports and action titles, stretching all the way back to the NES and Arcade eras.",
+  "trivia_pt": "A Now Production assinou dezenas de clássicos de esportes e ação em consoles Nintendo, com raízes que remontam ao NES e aos arcades.",
+  "x_to_y": [
+    {
+      "game": "Mario Tennis: Power Tour (GBA)",
+      "reason_en": "The premier handheld tennis benchmark if you want deeper modes and RPG flair.",
+      "reason_pt": "A referência máxima de tênis no GBA para quem busca modos profundos e toque de RPG.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Virtua Tennis (GBA)",
+      "reason_en": "Sega's crisp arcade-tennis port offering another licensed pro tour on GBA.",
+      "reason_pt": "O port ágil de tênis arcade da Sega com outro circuito profissional licenciado no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Pro Tennis WTA Tour",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

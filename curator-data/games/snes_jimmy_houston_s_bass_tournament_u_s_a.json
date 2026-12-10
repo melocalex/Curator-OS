@@ -1,0 +1,43 @@
+{
+  "dev": "Nexus Interact",
+  "genre": "Hunting and Fishing",
+  "hook_en": "Grab your tackle box, read the lake sonar, and reel in trophy bass alongside TV fishing icon Jimmy Houston!",
+  "hook_pt": "Pegue sua caixa de iscas, leia o sonar do lago e fisgue grandes robalos ao lado do ícone da pesca na TV Jimmy Houston!",
+  "id": "snes_jimmy_houston_s_bass_tournament_u_s_a",
+  "player_en": "16-bit fishing fans enjoy its relaxed tournament pace, boat navigation, and lure selection, though non-anglers find the slow waiting loop niche.",
+  "player_pt": "Fãs de pesca dos 16 bits curtem o ritmo tranquilo de torneio, a navegação de barco e a escolha de iscas, embora jogadores casuais achem a espera bem de nicho.",
+  "pub": "Sammy",
+  "reception_en": "Released in 1995, the game earned modest notices in sports-focused reviews as a competent console fishing simulation with practical weather, depth, and lure mechanics.",
+  "reception_pt": "Lançado em 1995, o título recebeu menções modestas em análises esportivas como um simulador competente de pesca para console, com boas mecânicas de clima, profundidade e iscas.",
+  "release_date": "1995",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Nexus Interact and published by Sammy in 1995, Jimmy Houston's Bass Tournament U.S.A. puts players in a bass boat across multi-day tournament lakes. Choosing the right rod, crankbait, or spinner while watching water temperature and fish-finder readings is essential to landing the biggest catch before weigh-in.",
+  "story_pt": "Desenvolvido pela Nexus Interact e publicado pela Sammy em 1995, Jimmy Houston's Bass Tournament U.S.A. coloca o jogador em um barco de pesca por lagos de torneio. Escolher a vara e a isca certas observando temperatura da água e leituras do sonar é essencial para fisgar os maiores peixes antes da pesagem.",
+  "trivia_en": "The Japanese Super Famicom edition was titled Super Black Bass 2 or adapted from Sammy's fishing catalog under local angler branding.",
+  "trivia_pt": "O jogo integra o catálogo especializado de pesca da Sammy nos 16 bits, adaptado para o público americano com a imagem de Jimmy Houston.",
+  "x_to_y": [
+    {
+      "game": "Super Black Bass",
+      "reason_en": "An earlier SNES bass-fishing favorite featuring boat positioning and lure management.",
+      "reason_pt": "Um clássico anterior de pesca no SNES com posicionamento de barco e escolha de iscas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bass Masters Classic",
+      "reason_en": "Offers competitive 16-bit bass tournaments with sonar tracking and tackle customization.",
+      "reason_pt": "Oferece torneios competitivos de pesca em 16 bits com sonar e personalização de equipamentos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "TNN Bass Tournament of Champions",
+      "reason_en": "Delivers a similar televised fishing tour vibe on the Super Nintendo.",
+      "reason_pt": "Entrega uma atmosfera parecida de campeonato televisivo de pesca no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Jimmy Houston's Bass Tournament U.S.A.",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

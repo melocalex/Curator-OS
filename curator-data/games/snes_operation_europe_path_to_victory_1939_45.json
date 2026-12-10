@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy",
+  "hook_en": "Direct armored columns, supply lines, and air support across six pivotal European theaters of World War II.",
+  "hook_pt": "Comande colunas blindadas, linhas de suprimento e apoio aéreo em seis frentes decisivas da Segunda Guerra Mundial na Europa.",
+  "id": "snes_operation_europe_path_to_victory_1939_45",
+  "player_en": "Strategy veterans appreciate its authentic hex-grid logistics and dual-faction campaigns, though menu pacing feels methodical on console.",
+  "player_pt": "Veteranos de estratégia valorizam a logística autêntica em grade hexagonal e as campanhas de ambos os lados, ainda que os menus sejam cadenciados no console.",
+  "pub": "Koei",
+  "reception_en": "Respected by wargaming enthusiasts for translating serious tabletop-style World War II operational tactics onto the Super NES.",
+  "reception_pt": "Respeitado por entusiastas de wargames por traduzir táticas operacionais sérias da Segunda Guerra para o Super NES.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Koei in 1994, Operation Europe: Path to Victory 1939-45 lets armchair generals command either Allied or Axis forces across six historical campaigns—including Dunkirk, El Alamein, Kursk, Normandy, the Battle of the Bulge, and Berlin. Players manage tank divisions, infantry, artillery, fuel reserves, and weather shifts across hex-based operational maps. Winning requires cutting enemy supply lines and timing counteroffensives rather than throwing units blindly forward.",
+  "story_pt": "Desenvolvido e publicado pela Koei em 1994, Operation Europe: Path to Victory 1939-45 permite comandar forças Aliadas ou do Eixo em seis campanhas históricas — como Dunquerque, El Alamein, Kursk, Normandia, Batalha das Ardenas e Berlim. Os jogadores administram divisões de tanques, infantaria, artilharia, combustível e clima em mapas hexagonais. A vitória exige cortar suprimentos inimigos e escolher o momento certo das ofensivas.",
+  "trivia_en": "Unlike Koei's empire-building games, Operation Europe zeroes in purely on military logistics and battlefield tactics without domestic politics.",
+  "trivia_pt": "Diferente dos jogos de império da Koei, Operation Europe foca exclusivamente em logística militar e táticas de campo sem política interna.",
+  "x_to_y": [
+    {
+      "game": "P.T.O. - Pacific Theater of Operations",
+      "reason_en": "Koei's companion WWII strategy title shifting focus from European land wars to Pacific fleets.",
+      "reason_pt": "Título irmão de estratégia da Koei sobre a Segunda Guerra, mudando o foco da Europa para as frotas do Pacífico.",
+      "type": "series"
+    },
+    {
+      "game": "Daisenryaku Expert",
+      "reason_en": "Another detailed 16-bit military wargame built around terrain, fuel, and combined arms.",
+      "reason_pt": "Outro wargame militar detalhado dos 16 bits centrado em terreno, combustível e armas combinadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Operation Europe - Path to Victory 1939-45",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

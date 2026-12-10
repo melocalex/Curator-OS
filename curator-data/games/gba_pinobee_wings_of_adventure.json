@@ -1,0 +1,36 @@
+{
+  "dev": "Artoon",
+  "genre": "Platform",
+  "hook_en": "Soar as a clockwork bee on a heartfelt quest to gain a soul in this colorful GBA launch-day platformer.",
+  "hook_pt": "Voe como uma abelha mecânica em busca de um coração nesta colorida plataforma da estreia do GBA.",
+  "id": "gba_pinobee_wings_of_adventure",
+  "player_en": "Early GBA adopters fondly recall Pinobee's multi-directional air-dashing and vibrant colors, even while noting stiff difficulty spikes.",
+  "player_pt": "Veteranos do GBA lembram com carinho dos impulsos aéreos em várias direções e do visual vibrante, apesar dos trechos exigentes.",
+  "pub": "Activision",
+  "reception_en": "Earned mixed-to-solid reviews at the GBA's 2001 launch—praised for bright visuals and replayable branching endings, though critiqued for trial-and-error jumps.",
+  "reception_pt": "Recebeu críticas mistas a positivas na estreia do GBA em 2001 — elogiado pelos gráficos vibrantes e múltiplos finais, mas criticado por saltos de tentativa e erro.",
+  "sources": "Libretro DB · Wikipedia (Pinobee: Wings of Adventure) · Wikipedia PT",
+  "story_en": "Created by Artoon (directed by Sonic co-creator Naoto Ohshima) and published by Hudson Soft in Japan and Activision in the West, Pinobee: Wings of Adventure served as a 2001 GBA launch title. Inspired by Pinocchio, players guide mechanical bee Pinobee through colorful stages using multi-directional air dashes to collect hearts and unlock good or bad endings.",
+  "story_pt": "Criado pela Artoon (sob direção de Naoto Ohshima, cocriador de Sonic) e publicado pela Hudson Soft no Japão e pela Activision no Ocidente, Pinobee: Wings of Adventure foi título de lançamento do GBA em 2001. Inspirado em Pinóquio, acompanha uma abelha mecânica usando impulsos aéreos para coletar corações e desbloquear finais distintos.",
+  "trivia_en": "Pinobee's air-dash mechanic and cute character design came straight from Naoto Ohshima's post-Sega studio Artoon, and its success sparked a PlayStation port and GBA sequel.",
+  "trivia_pt": "A mecânica de impulso aéreo e o carisma do visual nasceram no estúdio Artoon, fundado por Naoto Ohshima após deixar a Sega, rendendo até versão de PlayStation e sequência no GBA.",
+  "x_to_y": [
+    {
+      "game": "Pinobee no Daibouken 2",
+      "reason_en": "The Japan-only GBA sequel expanding Pinobee's aerial platforming adventure.",
+      "reason_pt": "A continuação exclusiva do Japão no GBA que expandiu as aventuras aéreas de Pinobee.",
+      "type": "series"
+    },
+    {
+      "game": "Klonoa: Empire of Dreams",
+      "reason_en": "Another vibrant, heartwarming 2001 GBA platformer brimming with charm and clever puzzles.",
+      "reason_pt": "Outro jogo de plataforma encantador de 2001 no GBA, cheio de carisma e bons quebra-cabeças.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Pinobee - Wings of Adventure",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

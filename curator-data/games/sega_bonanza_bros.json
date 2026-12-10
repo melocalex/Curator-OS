@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action",
+  "hook_en": "Outwit guards and slam doors on patrolling cops in Sega's cheeky split-screen co-op heist caper.",
+  "hook_pt": "Despiste guardas e bata portas na cara dos vigias neste assalto bem-humorado em tela dividida da Sega.",
+  "id": "sega_bonanza_bros",
+  "player_en": "Couch co-op fans adore its playful cat-and-mouse stealth, slapstick door-slamming, and bright storybook aesthetic that stays fun decades later.",
+  "player_pt": "Fãs de jogo cooperativo adoram a furtividade bem-humorada de gato e rato, as portadas cômicas nos guardas e o visual cartunesco que segue divertidíssimo até hoje.",
+  "pub": "Sega",
+  "reception_en": "Originally an early Sega System 24 arcade hit in 1990, the Mega Drive port won praise for faithful split-screen multiplayer and breezy, inventive stealth stages.",
+  "reception_pt": "Nascido como destaque da placa Sega System 24 nos fliperamas em 1990, o porte para Mega Drive foi elogiado pelo multiplayer fiel em tela dividida e pelas fases criativas de infiltração.",
+  "sources": "Libretro DB · Wikipedia (Bonanza Bros.)",
+  "story_en": "Created by Sega for System 24 arcades in 1990 and swiftly ported to the Mega Drive in 1991, Bonanza Bros. casts players as cartoonish gentleman thieves Mike and Spike (Robo and Mobo in Japan). Racing across banks, mansions, and casinos in permanent split-screen, the duo grab marked loot before escaping to the roof blimp, stunning pursuing guards with stun guns or slamming heavy doors in their faces. Its lighthearted heist formula predated mainstream stealth games by years.",
+  "story_pt": "Criado pela Sega para os fliperamas System 24 em 1990 e convertido para o Mega Drive em 1991, Bonanza Bros. acompanha a dupla de ladrões carismáticos Mike e Spike (Robo e Mobo no Japão). Em tela sempre dividida, os dois invadem bancos, mansões e cassinos para recolher tesouros e fugir de dirigível, nocauteando guardas com dardos ou batendo portas pesadas em cima deles. Sua fórmula leve antecipou ideias de jogos de furtividade anos antes do gênero se popularizar.",
+  "trivia_en": "In Japan, the pair are good-natured 'thieves' helping test security systems, whereas Western manuals framed them as cheeky criminals busting corrupt targets—and the duo later returned as playable racers in Sonic & Sega All-Stars Racing!",
+  "trivia_pt": "No Japão eles agem testando sistemas de segurança, enquanto no Ocidente viraram ladrões estilosos — e a dupla até voltou anos depois como piloto jogável em Sonic & Sega All-Stars Racing.",
+  "x_to_y": [
+    {
+      "game": "Crack Down",
+      "reason_en": "Another Sega arcade-to-Genesis split-screen infiltration hit with top-down action and co-op teamwork.",
+      "reason_pt": "Outro clássico arcade da Sega convertido ao Mega Drive com tela dividida e infiltração cooperativa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gain Ground",
+      "reason_en": "Shares Sega's clever 1990-era arcade strategy sensibility and breezy two-player couch appeal.",
+      "reason_pt": "Compartilha a inteligência arcade da Sega na virada dos anos 90 e a ótima diversão para dois no sofá.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Bonanza Bros.",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

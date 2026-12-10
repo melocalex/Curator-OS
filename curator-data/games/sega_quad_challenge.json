@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Racing",
+  "hook_en": "Tear through dirt, mud, and coastal highways on four-wheeled ATVs in Namco's 1991 home adaptation of the arcade racer Four Trax.",
+  "hook_pt": "Acelere por trilhas de terra, lama e rodovias costeiras em quadriciclos nesta adaptação de 1991 do arcade Four Trax da Namco.",
+  "id": "sega_quad_challenge",
+  "player_en": "Retro racing fans appreciate its smooth Super Hang-On-style road scaling and satisfying split-screen two-player duels.",
+  "player_pt": "Fãs de corrida retrô apreciam a sensação ágil de velocidade na pista e os bons duelos em tela dividida para dois jogadores.",
+  "pub": "Namco",
+  "reception_en": "Received modestly in 1991, with critics enjoying the energetic two-player mode and upbeat soundtrack while noting it lacked the arcade cabinet's sit-down spectacle.",
+  "reception_pt": "Teve recepção modesta em 1991, com a crítica elogiando o modo para dois jogadores e a trilha animada, mas sentindo falta do impacto visual do gabinete arcade original.",
+  "sources": "Libretro DB · Wikipedia (Four Trax)",
+  "story_en": "Originally released by Namco in 1989 Japanese arcades as Four Trax (and distributed in North America by Atari Games), the off-road ATV racer came home to the Mega Drive/Genesis in 1991 under the title Quad Challenge. Players steer rugged quad bikes around winding dirt circuits, drifting past rival racers and managing speed around sharp hairpin turns. The home port added a championship structure and split-screen multiplayer.",
+  "story_pt": "Lançado originalmente pela Namco nos arcades japoneses em 1989 como Four Trax (e distribuído na América do Norte pela Atari Games), o jogo de corrida em quadriciclos chegou ao Mega Drive em 1991 rebatizado como Quad Challenge. O jogador pilota veículos off-road por circuitos sinuosos de terra, contornando curvas fechadas e disputando posições com adversários. A versão doméstica acrescentou modo campeonato e tela dividida para dois.",
+  "trivia_en": "The original Four Trax arcade cabinet allowed up to eight players to link together and race head-to-head on handlebars—an ambitious feat for 1989.",
+  "trivia_pt": "O gabinete arcade original de Four Trax permitia conectar até oito máquinas para corridas simultâneas com guidões reais — um feito ousado para 1989.",
+  "x_to_y": [
+    {
+      "game": "Super Hang-On",
+      "reason_en": "Offers similar behind-the-handlebars pseudo-3D racing thrills on Mega Drive.",
+      "reason_pt": "Oferece emoção semelhante de corrida pseudo-3D sobre duas ou quatro rodas no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "OutRunners",
+      "reason_en": "Brings vibrant arcade split-screen racing to Sega's 16-bit console.",
+      "reason_pt": "Traz corridas arcade vibrantes em tela dividida para o console de 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Quad Challenge",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

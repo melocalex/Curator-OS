@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Simulation",
+  "hook_en": "A mysterious little-house title tucked into retro GBA catalogs with scant commercial records.",
+  "hook_pt": "Um título misterioso de \"casinha de bolso\" guardado em catálogos retrô do GBA, sem registros comerciais confirmados.",
+  "id": "gba_pocket_casita",
+  "player_en": "Curious collectors encounter it mainly in comprehensive ROM indexes rather than documented retail shelves.",
+  "player_pt": "Colecionadores curiosos o encontram sobretudo em índices abrangentes de ROMs, e não em prateleiras de lançamentos oficiais.",
+  "pub": "Unknown",
+  "reception_en": "No official press reviews or contemporary reception records exist for this unverified catalog entry.",
+  "reception_pt": "Não há análises da imprensa ou registros de recepção da época para este item não verificado de catálogo.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Meaning \"little house\" in Spanish, Pocket Casita appears in GBA game lists without confirmed studio credits, publisher backing, or retail release dates. It likely represents an obscure localization variant, homebrew project, or mislabeled handheld pet/home simulation entry.",
+  "story_pt": "Com o nome significando \"casinha\" em espanhol, Pocket Casita surge em listas de GBA sem créditos confirmados de estúdio, publicadora ou data de lançamento. Provavelmente representa uma variante obscura de localização, projeto homebrew ou simulação doméstica/de mascotes com título adaptado.",
+  "trivia_en": "Many regional or fan-compiled GBA lists feature translated placeholders for niche Japanese lifestyle and pet-care cartridges.",
+  "trivia_pt": "Muitas listas regionais ou compiladas por fãs trazem nomes traduzidos provisoriamente para cartuchos japoneses de nicho focados em pets e cotidiano.",
+  "x_to_y": [
+    {
+      "game": "The Sims: Bustin' Out (GBA)",
+      "reason_en": "Offers a documented, quirky handheld life-simulation adventure on GBA.",
+      "reason_pt": "Oferece uma divertida simulação de vida portátil amplamente documentada no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hamtaro: Ham-Ham Heartbreak (GBA)",
+      "reason_en": "Delivers cozy, charming pocket-sized exploration and character charm.",
+      "reason_pt": "Entrega exploração aconchegante e carisma de bolso no mesmo portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Pocket Casita",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

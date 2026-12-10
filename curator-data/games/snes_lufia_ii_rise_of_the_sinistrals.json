@@ -1,0 +1,42 @@
+{
+  "dev": "Neverland",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Solve Zelda-style dungeon puzzles, raise Capsule Monsters, and brave the 99-floor Ancient Cave in one of the SNES's finest RPGs.",
+  "hook_pt": "Resolva enigmas de masmorras estilo Zelda, treine Capsule Monsters e enfrente a Ancient Cave de 99 andares em uma obra-prima do SNES.",
+  "id": "snes_lufia_ii_rise_of_the_sinistrals",
+  "player_en": "Often ranked among the top SNES RPGs alongside Chrono Trigger and Final Fantasy VI for its clever puzzles and endlessly replayable Ancient Cave.",
+  "player_pt": "Frequentemente citado entre os melhores RPGs do SNES ao lado de Chrono Trigger e Final Fantasy VI pelos enigmas brilhantes e pela viciante Ancient Cave.",
+  "pub": "Taito",
+  "reception_en": "Celebrated by critics and RPG fans as a massive leap over the first game, acclaimed for visible enemies, inventive puzzles, and emotional storytelling.",
+  "reception_pt": "Celebrado pela crítica e pelos jogadores como uma evolução imensa em relação ao primeiro título, destacando-se pelos inimigos visíveis, enigmas criativos e enredo emocionante.",
+  "sources": "Libretro DB · Wikipedia (Lufia II: Rise of the Sinistrals)",
+  "story_en": "Developed by Neverland and released in Japan in 1995 (and 1996 in North America by Natsume), Lufia II: Rise of the Sinistrals serves as a prequel to Fortress of Doom. Monster hunter Maxim travels the world with memorable companions like Selan, Guy, and Tia to uncover the looming threat of the Sinistrals. Ditching random encounters in dungeons, it introduces visible patrolling monsters, IP Gauge special skills, Capsule Monster pets, and rich tool-based puzzles.",
+  "story_pt": "Desenvolvido pela Neverland e lançado em 1995 no Japão (e em 1996 na América do Norte pela Natsume), Lufia II: Rise of the Sinistrals funciona como prelúdio de Fortress of Doom. O caçador de monstros Maxim viaja ao lado de companheiros inesquecíveis como Selan, Guy e Tia para conter a ameaça dos Sinistrals. Trocando encontros aleatórios em masmorras por inimigos visíveis, o jogo brilha com golpes especiais, mascotes e enigmas engenhosos.",
+  "trivia_en": "Its optional 99-floor Ancient Cave strips your gear and resets your party to Level 1, turning an already huge JRPG into a beloved early console roguelike.",
+  "trivia_pt": "A masmorra opcional Ancient Cave possui 99 andares gerados aleatoriamente, zera o nível da equipe e tira seus equipamentos — funcionando como um roguelike completo dentro do RPG.",
+  "x_to_y": [
+    {
+      "game": "Lufia & the Fortress of Doom",
+      "reason_en": "The 1993 original game whose opening directly follows the conclusion of Lufia II.",
+      "reason_pt": "O jogo original de 1993, cujo início acontece logo após o desfecho de Lufia II.",
+      "type": "series"
+    },
+    {
+      "game": "Wild Arms",
+      "reason_en": "Carries forward the Lufia II tradition of tool-based dungeon puzzles inside a turn-based RPG.",
+      "reason_pt": "Leva adiante a tradição de Lufia II de usar ferramentas para resolver enigmas em masmorras de RPG.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Chrono Trigger",
+      "reason_en": "Shares 1995 SNES JRPG peak craftsmanship with visible enemies and unforgettable emotional beats.",
+      "reason_pt": "Compartilha o auge dos JRPGs de 1995 no SNES com inimigos visíveis no mapa e grande carga emocional.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Lufia II - Rise of the Sinistrals",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Silicon & Synapse",
+  "genre": "Racing",
+  "hook_en": "Tear across isometric dirt and tarmac tracks, lay mines, and design your own circuits in Blizzard Entertainment's very first game.",
+  "hook_pt": "Acelere em pistas isométricas de terra e asfalto, solte minas e crie seus próprios circuitos no primeiro jogo da futura Blizzard.",
+  "id": "snes_r_p_m_racing",
+  "player_en": "Retro historians and racing fans remember it less for smooth framerate than for its track editor and for laying the groundwork for Rock n' Roll Racing.",
+  "player_pt": "Historiadores e fãs de corrida o lembram não pela fluidez, mas pelo editor de pistas e por ter pavimentado o caminho para Rock n' Roll Racing.",
+  "pub": "Interplay",
+  "reception_en": "Early SNES critics admired the track construction kit and sharp high-res visuals, though sluggish framerates and stiff controls drew mixed remarks.",
+  "reception_pt": "Críticos iniciais do SNES elogiaram o editor de pistas e a nitidez da imagem em alta resolução, embora a taxa de quadros baixa e os controles rígidos tenham dividido opiniões.",
+  "sources": "Libretro DB · Wikipedia (RPM Racing)",
+  "story_en": "Released by Interplay in late 1991, R.P.M. Racing—short for Radical Psycho Machine Racing—marked the debut release from Silicon & Synapse, the studio later renamed Blizzard Entertainment. Built as an unofficial spiritual successor to Electronic Arts' Mail Order Monsters, it pioneered high-resolution SNES Mode 5/3-style crisp visuals and included a versatile track editor.",
+  "story_pt": "Publicado pela Interplay no fim de 1991, R.P.M. Racing — sigla para Radical Psycho Machine Racing — marcou a estreia da Silicon & Synapse, estúdio que mais tarde se tornaria a Blizzard Entertainment. Concebido como sucessor espiritual de Mail Order Monsters, apostou em modo de alta resolução do SNES e trouxe um versátil editor de pistas.",
+  "trivia_en": "Before founding Blizzard's epic universes, Allen Adham and Michael Morhaime built this isometric combat racer as Silicon & Synapse's first shipped title.",
+  "trivia_pt": "Antes de criar os universos épicos da Blizzard, Allen Adham e Michael Morhaime lançaram este jogo de corrida e combate isométrico como o primeiro título da Silicon & Synapse.",
+  "x_to_y": [
+    {
+      "game": "Rock n' Roll Racing",
+      "reason_en": "Silicon & Synapse's acclaimed follow-up that perfected the isometric combat racing formula.",
+      "reason_pt": "A sequência aclamada da Silicon & Synapse que aperfeiçoou a fórmula de corrida isométrica com combate.",
+      "type": "series"
+    },
+    {
+      "game": "Super Off Road",
+      "reason_en": "Offers fast-paced 16-bit dirt-track racing, vehicle upgrades, and arcade energy.",
+      "reason_pt": "Oferece corridas ágeis na terra em 16-bit com melhorias de veículo e pegada arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "R.P.M. Racing",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

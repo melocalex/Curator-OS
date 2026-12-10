@@ -1,0 +1,37 @@
+{
+  "dev": "Starfish",
+  "genre": "Hunting and Fishing",
+  "hook_en": "Cast your line across scenic lakes and reel in trophy bass in this authentic GBA fishing simulation.",
+  "hook_pt": "Lance a linha em lagos serenos e fisgue grandes achigãs nesta simulação autêntica de pesca no GBA.",
+  "id": "gba_super_black_bass_advance",
+  "player_en": "Fishing sim fans appreciate its variety of lures, weather variables, and tournament structure, making it a relaxing pocket catch.",
+  "player_pt": "Fãs de simuladores de pesca elogiam a variedade de iscas, mudanças climáticas e torneios, tornando o jogo uma experiência relaxante de bolso.",
+  "pub": "Ubisoft",
+  "reception_en": "Earned modest, steady praise among handheld sports sims for translating the long-running Black Bass fishing formula cleanly to the GBA.",
+  "reception_pt": "Teve recepção discreta e positiva entre simuladores esportivos portáteis por adaptar com competência a longeva série Black Bass ao GBA.",
+  "release_date": "2001-08-24",
+  "sources": "Libretro DB · Wikipedia (American Bass Challenge)",
+  "story_en": "Developed by Starfish and published by Ubisoft in North America and Europe as American Bass Challenge (and in Japan/Europe as Super Black Bass Advance), this 2001 release brought the veteran Black Bass franchise to the Game Boy Advance. Players check water temperature, depth, and weather before selecting lures, casting out, and battling hooked fish with realistic line-tension gauges. Marking the eleventh installment in the classic series, it offers both casual Free Fishing and multi-day Tournament modes.",
+  "story_pt": "Desenvolvido pela Starfish e publicado pela Ubisoft na América do Norte e Europa como American Bass Challenge (e também como Super Black Bass Advance no Japão e na Europa), este título de 2001 levou a tradicional franquia Black Bass ao Game Boy Advance. O jogador analisa temperatura da água, profundidade e clima antes de escolher a isca, arremessar e controlar a tensão da linha na briga com o peixe. Décimo primeiro jogo da série clássica, traz modos livres e campeonatos de vários dias.",
+  "trivia_en": "Despite being the eleventh title in the Black Bass lineage that began on home computers in 1984, it was the first and only entry released on the Game Boy Advance.",
+  "trivia_pt": "Apesar de ser o décimo primeiro capítulo da linhagem Black Bass iniciada em computadores em 1984, foi o primeiro e único título da série lançado para o Game Boy Advance.",
+  "x_to_y": [
+    {
+      "game": "The Black Bass",
+      "reason_en": "The classic NES predecessor that brought the series' realistic lure fishing to consoles.",
+      "reason_pt": "O clássico predecessor de NES que popularizou a pesca realista da série nos consoles.",
+      "type": "series"
+    },
+    {
+      "game": "Sega Bass Fishing",
+      "reason_en": "An arcade-fueled bass fishing classic for faster, punchier lure action.",
+      "reason_pt": "Um clássico mais arcade e acelerado de pesca esportiva para variar o ritmo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Super Black Bass Advance",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

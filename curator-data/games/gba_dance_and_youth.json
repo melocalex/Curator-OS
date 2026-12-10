@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Music / Rhythm",
+  "hook_en": "Keep the beat on the move in this obscure rhythm-and-youth themed GBA catalog entry.",
+  "hook_pt": "Mantenha o ritmo na palma da mão neste registro obscuro de dança e música catalogado para o GBA.",
+  "id": "gba_dance_and_youth",
+  "player_en": "Rhythm-game archivists flag obscure listings like this to see whether they mask regional Japanese idol sims or unlicensed music carts.",
+  "player_pt": "Arquivistas de jogos musicais catalogam nomes assim para verificar se escondem simuladores japoneses de ídolos ou cartuchos musicais raros.",
+  "pub": "Unknown",
+  "reception_en": "No verified press reviews or commercial reception data exist under the name \"Dance and youth.\"",
+  "reception_pt": "Não existem análises de imprensa verificadas ou dados comerciais sob o nome \"Dance and youth\".",
+  "sources": "GBA Retro Catalog (unverified regional listing)",
+  "story_en": "Listed as \"Dance and youth,\" this Game Boy Advance catalog entry lacks documented developer, publisher, and release date records. Its literal English phrasing suggests a translated Asian rhythm, idol, or teen-dance title from multi-region ROM archives.",
+  "story_pt": "Listado como \"Dance and youth\", este título de Game Boy Advance não possui registros documentados de desenvolvedora, publicadora ou ano. A tradução literal sugere um jogo musical, de dança ou de temática juvenil vindo de catálogos asiáticos.",
+  "trivia_en": "Because GBA cartridges had tight audio limits, rhythm games on the system leaned heavily on bright chiptune loops and visual beat cues.",
+  "trivia_pt": "Como os cartuchos de GBA tinham espaço limitado para áudio, os jogos musicais do console apostavam em batidas chiptune e marcadores visuais precisos.",
+  "x_to_y": [
+    {
+      "game": "Rhythm Tengoku",
+      "reason_en": "Nintendo's inventive, ultra-catchy Japanese GBA rhythm masterpiece.",
+      "reason_pt": "A criativa e contagiante obra-prima japonesa de ritmo da Nintendo no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Channel 5: Ulala's Cosmic Attack",
+      "reason_en": "Groovy, stylized sci-fi rhythm dancing adapted for the Game Boy Advance.",
+      "reason_pt": "Dança estilizada e ritmo sci-fi adaptados com charme para o Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Dance and youth",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

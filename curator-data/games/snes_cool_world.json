@@ -1,0 +1,36 @@
+{
+  "dev": "Ocean Software / Painting By Numbers",
+  "genre": "Action",
+  "hook_en": "Bounce between reality and a wacky cartoon underworld in this quirky adaptation of Ralph Bakshi's Cool World.",
+  "hook_pt": "Alterne entre o mundo real e um submundo cartunesco nesta adaptação peculiar do filme Mundo Proibido.",
+  "id": "snes_cool_world",
+  "player_en": "Curiosity hunters remember its bizarre offbeat art and frantic Doodle-catching tasks, though clunky controls make it a tough slog.",
+  "player_pt": "Curiosos lembram do visual excêntrico e da correria para capturar desenhos fugitivos, embora os controles duros dificultem a jornada.",
+  "pub": "Ocean",
+  "reception_en": "Poorly received at launch, criticized for erratic collision detection, frustrating timers, and aimless stage progression.",
+  "reception_pt": "Mal recebido no lançamento, criticado pelas colisões imprecisas, contadores de tempo punitivos e progressão confusa nas fases.",
+  "sources": "Libretro DB · Wikipedia (Cool World (SNES video game))",
+  "story_en": "Developed by British studio Painting By Numbers and published by Ocean Software in 1993, the SNES version of Cool World adapts Ralph Bakshi's 1992 live-action/animation hybrid film. Playing as detective Frank Harris, players patrol neon-lit streets and surreal cartoon zones to trap rogue \"Doodles\" crossing into the real world. Unlike the NES and computer editions, the SNES game was designed independently with its own side-scrolling action structure.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Painting By Numbers e publicado pela Ocean Software em 1993, Cool World no SNES adapta o híbrido de cinema e animação de Ralph Bakshi (Mundo Proibido). No papel do detetive Frank Harris, você percorre ruas em neon e cenários cartunescos surreais para capturar personagens animados fugitivos. Diferente das versões de NES e computadores, a edição de SNES teve design próprio em ação lateral.",
+  "trivia_en": "Because the film Cool World flopped badly in theaters, Ocean's multiple tie-in games—including this completely distinct SNES cartridge—arrived on shelves with very little fanfare.",
+  "trivia_pt": "Como o filme Mundo Proibido foi um fracasso de bilheteria, os vários jogos licenciados pela Ocean — incluindo este cartucho exclusivo de SNES — chegaram às lojas quase sem alarde.",
+  "x_to_y": [
+    {
+      "game": "The Blues Brothers",
+      "reason_en": "Another eccentric early-'90s Ocean-published licensed platformer with unusual level design.",
+      "reason_pt": "Outro plataforma licenciado excêntrico do início dos anos 90 publicado pela Ocean.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wayne's World",
+      "reason_en": "Oddball early-SNES film tie-in remembered more for surreal 16-bit curiosity than tight design.",
+      "reason_pt": "Adaptação curiosa de filme no SNES lembrada mais pelo estranhamento retrô do que pela precisão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Cool World",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Vectordean / Millennium Interactive",
+  "genre": "Sports / Party",
+  "hook_en": "Dive into absurd undersea Olympic events—from Tour de Frog to Seaweed Hopping—with British gaming's favorite secret-agent fish.",
+  "hook_pt": "Mergulhe em provas olímpicas subaquáticas absurdas — de corrida de sapos a salto com vara de alga — com o peixe agente secreto mais famoso dos 16-bit.",
+  "id": "snes_james_pond_s_crazy_sports",
+  "player_en": "Retro party-game fans fondly remember its hilarious British humor, colorful aquatic minigames, and chaotic button-mashing multiplayer sessions.",
+  "player_pt": "Fãs de jogos de sofá adoram o humor britânico hilário, os minigames aquáticos coloridos e a bagunça competitiva de apertar botões com amigos.",
+  "pub": "Sales Curve / Electronic Arts",
+  "reception_en": "Reviews were mixed-to-positive, appreciating the inventive parody of Summer Games-style Olympics and wacky visual gags while noting that individual events were brief.",
+  "reception_pt": "As críticas variaram de médias a positivas, elogiando a paródia criativa das olimpíadas estilo Summer Games e as piadas visuais, mesmo com provas curtinhas.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (The Aquatic Games)",
+  "story_en": "Originally created by Vectordean and published by Millennium Interactive in 1992 under the title The Aquatic Games Starring James Pond and the Aquabats, this offbeat spin-off reached the European SNES in 1994 as James Pond's Crazy Sports (and The Super Aquatic Games in the US). Trading stealth-platforming for slapstick undersea track-and-field, up to four players compete in silly events like 100-meter dash, kipper-put, and bouncy-castle diving. It remains one of the most charmingly eccentric sports parodies in the 16-bit catalog.",
+  "story_pt": "Criado pela Vectordean e publicado pela Millennium Interactive em 1992 originalmente como The Aquatic Games, este derivado maluco chegou ao SNES europeu em 1994 como James Pond's Crazy Sports (e The Super Aquatic Games nos EUA). Trocando a espionagem por atletismo aquático cômico, permite que até quatro jogadores disputem provas bizarras como arremesso de peixe e saltos em camas elásticas submarinas. É uma das paródias esportivas mais encantadoras da era 16-bit.",
+  "trivia_en": "Between events, a tiny yellow octopus pops onto the screen to hold up comically harsh—or generous—scorecards just like real Olympic judges.",
+  "trivia_pt": "Entre as provas, um polvinho amarelo aparece na tela exibindo notas exageradas — ou rigorosas demais — como um jurado olímpico de verdade.",
+  "x_to_y": [
+    {
+      "game": "Super James Pond",
+      "reason_en": "Stars the same amphibious secret agent in his main 16-bit platforming adventure.",
+      "reason_pt": "Estrela o mesmo peixe agente secreto em sua aventura principal de plataforma 16-bit.",
+      "type": "series"
+    },
+    {
+      "game": "Tiny Toon Adventures: Wacky Sports Challenge",
+      "reason_en": "Pairs wacky cartoon minigames with frantic four-player SNES couch competition.",
+      "reason_pt": "Combina minigames cartunescos malucos com competições frenéticas para quatro jogadores no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "James Pond's Crazy Sports",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Opera House",
+  "genre": "Sports",
+  "hook_en": "Take to international ice rinks with crisp top-down speed, bone-rattling body checks, and classic 1994 national squads.",
+  "hook_pt": "Entre em rinques internacionais com velocidade aérea precisa, trancos pesados e seleções nacionais da temporada de 1994.",
+  "id": "snes_super_hockey_94",
+  "player_en": "Retro hockey fans value its brisk, traditional overhead flow as a solid alternative when you want straightforward arcade-paced checking and shooting.",
+  "player_pt": "Fãs de hóquei retrô valorizam a fluidez tradicional da visão aérea como uma alternativa direta e ágil para dar trancos e finalizar rápido.",
+  "pub": "Sunsoft",
+  "reception_en": "A competent international hockey release in 1994, offering clean arcade pacing without dethroning EA's dominant NHL '94.",
+  "reception_pt": "Um lançamento competente de hóquei internacional em 1994, oferecendo ritmo arcade limpo, ainda que sem ameaçar o reinado de NHL '94 da EA.",
+  "sources": "Libretro DB · Wikipedia (Super Ice Hockey)",
+  "story_en": "Developed by Opera House and released in 1994 by Sunsoft in Europe and Yonezawa PR21 in Japan, Super Hockey '94 (also known as Super Ice Hockey) focuses on international national-team competition rather than domestic pro leagues. Players battle across traditional overhead rinks featuring fast one-timers, aggressive body checks, and Olympic-style tournament brackets.",
+  "story_pt": "Desenvolvido pela Opera House e lançado em 1994 pela Sunsoft na Europa e pela Yonezawa PR21 no Japão, Super Hockey '94 (também conhecido como Super Ice Hockey) foca disputas entre seleções nacionais em vez de ligas locais. As partidas seguem a câmera aérea tradicional com finalizações de primeira, trancos fortes e chaves de torneio internacional.",
+  "trivia_en": "This same Opera House title circulated in different PAL and catalog listings under both Super Ice Hockey and Super Hockey '94.",
+  "trivia_pt": "O mesmo jogo da Opera House circulou em catálogos e listagens europeias tanto como Super Ice Hockey quanto como Super Hockey '94.",
+  "x_to_y": [
+    {
+      "game": "Super Ice Hockey",
+      "reason_en": "The primary regional title for this exact same 1994 Opera House hockey cartridge.",
+      "reason_pt": "O título regional principal exatamente deste mesmo cartucho de hóquei da Opera House de 1994.",
+      "type": "series"
+    },
+    {
+      "game": "NHL '94",
+      "reason_en": "The undisputed 16-bit benchmark for fast, fluid overhead hockey gameplay.",
+      "reason_pt": "A referência absoluta dos 16 bits em fluidez e jogabilidade aérea de hóquei.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Hockey '94",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

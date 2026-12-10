@@ -1,0 +1,37 @@
+{
+  "dev": "Vicarious Visions",
+  "genre": "Platform",
+  "hook_en": "Frogger ditches top-down grids for a colorful side-scrolling quest packed with fairy-tale worlds.",
+  "hook_pt": "Frogger deixa a visão superior para trás em uma aventura colorida de plataforma lateral por mundos de conto de fadas.",
+  "id": "gba_frogger_advance_the_great_quest",
+  "player_en": "Players see it as a curious genre pivot for Frogger, praising the charming sprite art while noting somewhat stiff platforming physics.",
+  "player_pt": "Jogadores enxergam o título como uma guinada curiosa para Frogger, elogiando o charme dos sprites, embora apontem uma física de plataforma um pouco rígida.",
+  "pub": "Konami",
+  "reception_en": "Critics gave the GBA version mixed reviews, welcoming the colorful visuals and family-friendly tone while finding the level design and combat fairly basic.",
+  "reception_pt": "A crítica recebeu a versão de GBA de forma mista, elogiando o visual colorido e o clima familiar, mas considerando o desenho de fases e o combate relativamente simples.",
+  "release_date": "2002-05-28",
+  "sources": "Libretro DB · Wikipedia (Frogger Advance: The Great Quest)",
+  "story_en": "Developed by Vicarious Visions and published by Konami in May 2002, Frogger Advance: The Great Quest adapts the PlayStation 2 game Frogger: The Great Quest into a 2D side-scrolling platformer. Hoping to become a handsome prince, Frogger journeys across whimsical fairy-tale stages armed with tongue attacks, glides, and magic-fueled abilities. It marked a notable departure from the series' signature grid-based arcade roots.",
+  "story_pt": "Desenvolvido pela Vicarious Visions e publicado pela Konami em maio de 2002, Frogger Advance: The Great Quest adapta o jogo de PlayStation 2 para uma aventura de plataforma 2D lateral. Sonhando em virar um príncipe, Frogger percorre cenários de conto de fadas usando golpes de língua, planadas e habilidades mágicas. O título representou um afastamento marcante das raízes em grade da série.",
+  "trivia_en": "Unlike the 3D PlayStation 2 release, the Game Boy Advance edition was rebuilt from the ground up as a 2D sidescroller by Vicarious Visions.",
+  "trivia_pt": "Ao contrário da versão 3D de PlayStation 2, a edição de Game Boy Advance foi reconstruída do zero pela Vicarious Visions como um jogo 2D lateral.",
+  "x_to_y": [
+    {
+      "game": "Frogger's Adventures: Temple of the Frog",
+      "reason_en": "Returns to the traditional grid-based Frogger formula on GBA.",
+      "reason_pt": "Retorna à fórmula tradicional de movimentação em grade de Frogger no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Rayman Advance",
+      "reason_en": "For vibrant, fairy-tale 2D GBA platforming with expressive animation.",
+      "reason_pt": "Pela plataforma 2D vibrante de conto de fadas com animações expressivas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Frogger Advance - The Great Quest",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

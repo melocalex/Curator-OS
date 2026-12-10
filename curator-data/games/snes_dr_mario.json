@@ -1,0 +1,37 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Puzzle",
+  "hook_en": "Grab your lab coat and drop two-tone vitamin capsules to wipe out mischievous viruses before the bottle overflows.",
+  "hook_pt": "Vista o jaleco e encaixe cápsulas coloridas para eliminar vírus travessos antes que o frasco transborde.",
+  "id": "snes_dr_mario",
+  "player_en": "Puzzle fans still praise its addictive head-to-head battles, instant readability, and unforgettable Chiptune Fever and Chill themes.",
+  "player_pt": "Fãs de quebra-cabeça ainda elogiam as disputas viciantes para dois jogadores, a leitura imediata e as músicas inesquecíveis Fever e Chill.",
+  "pub": "Nintendo",
+  "reception_en": "Widely acclaimed as one of Nintendo's finest puzzle designs, its 16-bit SNES incarnations kept the formula crisp and enduringly popular in multiplayer.",
+  "reception_pt": "Amplamente aclamado como um dos melhores quebra-cabeças da Nintendo, suas edições de 16 bits no SNES mantiveram a fórmula afiada e muito popular no modo competitivo.",
+  "release_date": "1998",
+  "sources": "Libretro DB · Wikipedia (Dr. Mario)",
+  "story_en": "Originally created by Nintendo R&D1 in 1990 for the NES and Game Boy, Dr. Mario reimagined Mario as a physician tossing colored capsules into a virus-filled bottle. On the Super Famicom and SNES, the 16-bit version appeared in the 1994 compilation Tetris & Dr. Mario before receiving a standalone 1998 release via Japan's Nintendo Power flash-cartridge service.",
+  "story_pt": "Criado originalmente pela Nintendo R&D1 em 1990 para NES e Game Boy, Dr. Mario colocou o mascote no papel de médico lançando cápsulas coloridas em um frasco cheio de vírus. No Super Famicom e SNES, a versão 16 bits estreou na coletânea Tetris & Dr. Mario em 1994 e ganhou lançamento solo em 1998 no Japão pelo serviço de cartuchos regraváveis Nintendo Power.",
+  "trivia_en": "Composer Hirokazu Tanaka created the iconic Fever and Chill tracks for the original release, later arranged in rich 16-bit stereo for the SNES edition.",
+  "trivia_pt": "O compositor Hirokazu Tanaka criou as icônicas faixas Fever e Chill na versão original, posteriormente rearranjadas em estéreo de 16 bits para o SNES.",
+  "x_to_y": [
+    {
+      "game": "Tetris & Dr. Mario",
+      "reason_en": "Bundles the 16-bit Dr. Mario with Tetris and a Mixed Match mode.",
+      "reason_pt": "Reúne Dr. Mario em 16 bits com Tetris e o modo Mixed Match.",
+      "type": "series"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Another endlessly replayable SNES puzzle favorite built for intense two-player duels.",
+      "reason_pt": "Outro clássico viciante de quebra-cabeça do SNES perfeito para duelos intensos a dois.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Dr. Mario",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

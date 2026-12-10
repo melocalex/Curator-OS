@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Platform / Action",
+  "hook_en": "Michelangelo goes solo in a sprawling Metroidvania-style rescue mission across Foot Clan turf.",
+  "hook_pt": "Michelangelo parte sozinho em um resgate estilo Metroidvania pelos domínios do Clã do Pé.",
+  "id": "gb_teenage_mutant_hero_turtles_iii_radical_re",
+  "player_en": "Widely hailed by Game Boy fans as the best Turtles game on the system thanks to its interconnected map and unlockable turtle abilities.",
+  "player_pt": "Amplamente celebrado pelos fãs como o melhor jogo das Tartarugas no Game Boy graças ao mapa interconectado e habilidades desbloqueáveis.",
+  "pub": "Konami",
+  "reception_en": "Praised retroactively as a hidden gem of Konami's Game Boy catalog, boldly pivoting from linear stages to open-ended exploration years before Symphony of the Night.",
+  "reception_pt": "Celebrado hoje como uma joia escondida da Konami no Game Boy, trocando fases lineares por exploração aberta anos antes de Symphony of the Night.",
+  "sources": "Libretro DB · Wikipedia (Teenage Mutant Ninja Turtles III: Radical Rescue)",
+  "story_en": "Released in Europe as Teenage Mutant Hero Turtles III: Radical Rescue (and Ninja Turtles elsewhere) in 1993, Konami's third Game Boy Turtles entry breaks away from linear brawling. Starting solely as Michelangelo, players explore a vast interconnected fortress, rescuing Leonardo, Raphael, Donatello, and Splinter to use their unique traversal skills—like Leo's drill spin and Don's wall-cling—to reach Shredder.",
+  "story_pt": "Lançado na Europa como Teenage Mutant Hero Turtles III: Radical Rescue em 1993, o terceiro capítulo das Tartarugas no Game Boy abandona o formato linear. Começando apenas com Michelangelo, o jogador explora uma grande fortaleza interconectada para resgatar Leonardo, Raphael, Donatello e Splinter, usando seus poderes únicos para avançar até o Destruidor.",
+  "trivia_en": "In keeping with UK and European broadcast censorship rules of the era, \"Ninja\" was replaced with \"Hero\" in the European title—and Michelangelo's nunchucks still had to be handled carefully across regional media.",
+  "trivia_pt": "Por conta das regras britânicas de censura da época contra a palavra \"Ninja\", o título europeu trocou \"Ninja\" por \"Hero\".",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Ninja Turtles II: Back from the Sewers",
+      "reason_en": "Konami's tougher, linear action predecessor on Game Boy.",
+      "reason_pt": "O antecessor linear e mais exigente da Konami no Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "Metroid II: Return of Samus",
+      "reason_en": "Essential interconnected exploration on the monochrome Game Boy.",
+      "reason_pt": "Exploração interconectada essencial no Game Boy monocromático.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gargoyle's Quest",
+      "reason_en": "Capcom's atmospheric action-adventure platformer on the same handheld.",
+      "reason_pt": "Aventura e ação atmosférica da Capcom no mesmo portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Teenage Mutant Hero Turtles III - Radical Rescue",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

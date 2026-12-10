@@ -1,0 +1,37 @@
+{
+  "dev": "NMS Software",
+  "genre": "Platform",
+  "hook_en": "Crack your whip aboard circus trains and Nazi zeppelins in this rugged 1994 portable take on Indy's third film.",
+  "hook_pt": "Estale o chicote em trens de circo e dirigíveis nesta áspera adaptação portátil de 1994 do terceiro filme de Indy.",
+  "id": "gb_indiana_jones_and_the_last_crusade",
+  "player_en": "Old-school platformer veterans remember its notorious difficulty spikes and faithful scenes pulled straight from the 1989 blockbuster.",
+  "player_pt": "Veteranos de plataforma lembram de seus picos implacáveis de dificuldade e das cenas tiradas diretamente do filme de 1989.",
+  "pub": "Ubisoft",
+  "reception_en": "Received mixed reviews for its stiff jumping physics and steep trial-and-error hazards, though fans appreciated seeing movie set pieces on the go.",
+  "reception_pt": "Teve recepção mista por conta dos pulos travados e da dificuldade baseada em tentativa e erro, embora fãs valorizassem as cenas do cinema no portátil.",
+  "release_date": "1994-07-01",
+  "sources": "Libretro DB",
+  "story_en": "Arriving five years after the 1989 film, NMS Software and Ubisoft delivered this 1994 Game Boy adaptation of Tiertex's 16-bit action platformer. Players follow both young Indy aboard a speeding circus train and adult Dr. Jones battling through Venetian catacombs, castles, and the Canyon of the Crescent Moon. Armed with a trusty whip and fists, every leap demands old-school precision to avoid instant-death traps.",
+  "story_pt": "Chegando cinco anos após o filme de 1989, a NMS Software e a Ubisoft lançaram em 1994 esta versão de Game Boy adaptada do jogo de ação de 16 bits da Tiertex. Você acompanha tanto o jovem Indy sobre um trem de circo em movimento quanto o Dr. Jones adulto por catacumbas de Veneza, castelos e o desfiladeiro do Graal. Armado com chicote e punhos, cada salto exige precisão severa contra armadilhas mortais.",
+  "trivia_en": "This 1994 Ubisoft release actually came out in the U.S. three years after Taito's completely different 1991 NES Last Crusade game, meaning Game Boy players got a unique port of the European computer version.",
+  "trivia_pt": "Esta edição de 1994 publicada pela Ubisoft derivou da versão europeia da Tiertex para computadores — sendo totalmente diferente do jogo de NES publicado pela Taito anos antes.",
+  "x_to_y": [
+    {
+      "game": "Indiana Jones and the Infernal Machine",
+      "reason_en": "Replaces tough 2D leaps with polished top-down adventure exploration on GBC.",
+      "reason_pt": "Troca os saltos difíceis em 2D por exploração polida em visão superior no GBC.",
+      "type": "series"
+    },
+    {
+      "game": "Cliffhanger (GB)",
+      "reason_en": "Another tough-as-nails mid-90s movie-tie-in platformer for the classic Game Boy.",
+      "reason_pt": "Outro jogo de plataforma desafiador dos anos 90 adaptado de filme para o Game Boy clássico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Indiana Jones and the Last Crusade",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

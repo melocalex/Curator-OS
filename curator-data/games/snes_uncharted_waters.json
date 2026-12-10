@@ -1,0 +1,43 @@
+{
+  "dev": "Koei",
+  "genre": "Adventure",
+  "hook_en": "Chart unknown seas, haggle in distant ports, and battle pirates across the globe in Koei's sweeping Age of Sail RPG.",
+  "hook_pt": "Navegue por mares desconhecidos, negocie em portos distantes e enfrente piratas pelo globo neste épico marítimo de RPG da Koei.",
+  "id": "snes_uncharted_waters",
+  "player_en": "Strategy and RPG veterans adore its open-ended sandbox freedom—letting you thrive as a peaceful merchant, daring explorer, or feared privateer.",
+  "player_pt": "Veteranos de RPG e estratégia adoram sua liberdade aberta, permitindo vencer como mercador pacífico, explorador destemido ou corsário temido.",
+  "pub": "Koei",
+  "reception_en": "Critics commended its rich historical atmosphere, sprawling world map, and deep trading mechanics, though its slow pacing and text-heavy menus suited patient players.",
+  "reception_pt": "A crítica elogiou a ambientação histórica rica, o mapa-múndi imenso e o sistema profundo de comércio, embora o ritmo cadenciado e os menus densos exigissem paciência.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Uncharted Waters (video game))",
+  "story_en": "Originally debuted by Koei in 1990 as Daikōkai Jidai and ported to the Super NES in 1993, Uncharted Waters casts players as young 16th-century Portuguese noble Leon Franco. Seeking to restore his family's fortune and win Princess Christina's hand, Leon sails across the real-world globe, hiring crews, upgrading ships, and charting unseen coastlines. Success depends on buying low and selling high between ports, dodging naval ambushes, and raising fame with the Portuguese crown.",
+  "story_pt": "Lançado originalmente pela Koei em 1990 como Daikōkai Jidai e portado ao Super NES em 1993, Uncharted Waters coloca o jogador na pele do jovem fidalgo português Leon Franco no século XVI. Para restaurar a honra da família e conquistar a princesa Cristina, Leon cruza o globo contratando tripulações, aprimorando navios e mapeando litorais inexplorados. O sucesso depende de lucrar no comércio entre portos, sobreviver a combates navais e ganhar prestígio junto à coroa portuguesa.",
+  "trivia_en": "The game features an original soundtrack composed by Yoko Kanno, famous later for scoring Cowboy Bebop and Ghost in the Shell: Stand Alone Complex.",
+  "trivia_pt": "A trilha sonora original foi composta por Yoko Kanno, que anos depois ficaria mundialmente famosa pelas músicas de Cowboy Bebop.",
+  "x_to_y": [
+    {
+      "game": "Uncharted Waters: New Horizons",
+      "reason_en": "The celebrated SNES sequel offering six distinct playable captains and deeper storylines.",
+      "reason_pt": "A aclamada sequência no SNES com seis capitães jogáveis e histórias ainda mais ricas.",
+      "type": "series"
+    },
+    {
+      "game": "Sid Meier's Pirates!",
+      "reason_en": "The classic open-ended swashbuckling simulator of trade, fencing, and naval battles.",
+      "reason_pt": "O clássico simulador aberto de pirataria, comércio, duelos de espada e batalhas navais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aerobiz",
+      "reason_en": "Another addictive Koei 16-bit economic strategy title focused on global logistics.",
+      "reason_pt": "Outro viciante jogo de estratégia econômica da Koei nos 16-bit focado em rotas globais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Uncharted Waters",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

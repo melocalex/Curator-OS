@@ -1,0 +1,36 @@
+{
+  "dev": "Park Place Productions",
+  "genre": "Sports",
+  "hook_en": "Step onto an angled 16-bit hardwood court for three-on-three hoops endorsed by NBA legend Earvin \"Magic\" Johnson.",
+  "hook_pt": "Entre em quadra com perspectiva inclinada para partidas de basquete três contra três endossadas pela lenda Magic Johnson.",
+  "id": "snes_super_slam_dunk",
+  "player_en": "Retro sports fans recall its unusual diagonal camera angle and dramatic dunk cutaways, though clunky defense kept it behind NBA Jam.",
+  "player_pt": "Fãs de esportes retrô lembram do ângulo diagonal incomum da quadra e das enterradas, mesmo com defesa travada perto de NBA Jam.",
+  "pub": "Virgin",
+  "reception_en": "Met with lukewarm reviews at launch; critics liked the presentation and Magic Johnson tie-in, but felt its gameplay lacked arcade fluidity.",
+  "reception_pt": "Recebido de forma morna no lançamento: elogios à apresentação e ao nome de Magic Johnson, mas críticas à fluidez das partidas.",
+  "sources": "Libretro DB · Wikipedia (Super Slam Dunk)",
+  "story_en": "Developed by Park Place Productions and published by Virgin Games in 1993, Earvin \"Magic\" Johnson's Super Slam Dunk pitched three-on-three basketball on a distinct angled isometric court. Players assemble fictional squads, trigger big-screen dunk animations, and chase tournament glory across 16-bit hardwood. Magic Johnson lent his name and digitized likeness to the cartridge's presentation.",
+  "story_pt": "Desenvolvido pela Park Place Productions e publicado pela Virgin em 1993, Earvin \"Magic\" Johnson's Super Slam Dunk apostou em disputas três contra três sobre uma quadra em perspectiva isométrica inclinada. Os jogadores escolhem equipes fictícias, ativam animações especiais de enterrada e buscam o título do torneio. Magic Johnson emprestou seu nome e imagem digitalizada à apresentação do cartucho.",
+  "trivia_en": "Developer Park Place Productions also created the original John Madden Football for EA on the Sega Genesis before tackling this SNES hoops title.",
+  "trivia_pt": "O estúdio Park Place Productions também havia criado o primeiro John Madden Football para a EA no Mega Drive antes deste basquete de SNES.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam",
+      "reason_en": "The king of 16-bit arcade basketball with effortless steals, alley-oops, and fiery dunks.",
+      "reason_pt": "O rei absoluto do basquete arcade nos 16 bits, com enterradas em chamas e ritmo alucinante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "David Robinson's Supreme Court",
+      "reason_en": "Another early-90s superstar-endorsed 16-bit basketball cartridge with a distinct court view.",
+      "reason_pt": "Outro jogo de basquete dos anos 90 estrelado por um astro da NBA com perspectiva própria de quadra.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Slam Dunk",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

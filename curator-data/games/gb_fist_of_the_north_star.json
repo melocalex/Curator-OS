@@ -1,0 +1,37 @@
+{
+  "dev": "Shouei System",
+  "genre": "Action / Fighting",
+  "hook_en": "Unleash Kenshiro's explosive Hokuto Shinken strikes in a gritty, one-on-one Game Boy martial arts showdown.",
+  "hook_pt": "Dispare os golpes explosivos do estilo Hokuto Shinken com Kenshiro em duelos brutais de artes marciais no Game Boy.",
+  "id": "gb_fist_of_the_north_star",
+  "player_en": "Manga fans get a kick out of seeing Kenshiro's signature rapid-punch flurries and dramatic poses rendered in early 8-bit sprites.",
+  "player_pt": "Fãs do mangá se divertem vendo os socos velozes e poses dramáticas de Kenshiro recriados em sprites simples de 8 bits.",
+  "pub": "Taxan USA Corp.",
+  "reception_en": "Critics of the era found its stiff controls and repetitive boss duels basic, though its manga tie-in gave it novelty on the early Game Boy shelf.",
+  "reception_pt": "A crítica da época achou os controles travados e os duelos contra chefes repetitivos, embora a licença do mangá trouxesse curiosidade às prateleiras iniciais do Game Boy.",
+  "release_date": "1989-12-22",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan as Hokuto no Ken: Seizetsu Juuban Shoubu at the end of 1989 and brought west by Taxan in 1990, this early Game Boy brawler pits Kenshiro against ten brutal wasteland warlords. Instead of side-scrolling stages, the game plays out as a tournament-style series of 2D one-on-one fights where you block, jump-kick, and unleash the deadly Hundred Crack Fist. Though concise, it remains one of the Game Boy's very first dedicated fighting games.",
+  "story_pt": "Lançado no Japão como Hokuto no Ken: Seizetsu Juuban Shoubu no fim de 1989 e trazido ao Ocidente pela Taxan em 1990, este título inicial do Game Boy coloca Kenshiro contra dez senhores da guerra do pós-apocalipse. Em vez de fases de progressão lateral, o jogo funciona como uma sequência de duelos 2D um contra um, nos quais você defende, dá voadoras e acerta o mortal Punho das Cem Fissuras. Embora curto, é um dos primeiros jogos de luta do Game Boy.",
+  "trivia_en": "Because of Nintendo's strict censorship policies in 1990, the exploding heads and gore famous from the Fist of the North Star anime were replaced with flashing sprites and knockouts.",
+  "trivia_pt": "Por conta das regras rígidas da Nintendo em 1990, as cenas violentas famosas do anime Hokuto no Ken deram lugar a sprites piscando e nocautes limpos.",
+  "x_to_y": [
+    {
+      "game": "Double Dragon (GB)",
+      "reason_en": "Delivers gritty early Game Boy street-brawling action from the same 1990 era.",
+      "reason_pt": "Entrega pancadaria de rua clássica dos primeiros anos do Game Boy, da mesma safra de 1990.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kung-Fu Master (GB)",
+      "reason_en": "Classic 8-bit martial arts action built around tough bosses and crisp timing.",
+      "reason_pt": "Ação clássica de artes marciais em 8 bits focada em chefes difíceis e tempo de reação.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Fist of the North Star",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

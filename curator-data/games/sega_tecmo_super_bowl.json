@@ -1,0 +1,36 @@
+{
+  "dev": "Tecmo",
+  "genre": "Sports",
+  "hook_en": "Call iconic plays, dodge crushing tackles, and chase the Lombardi Trophy with full NFL teams and players in 16-bit form.",
+  "hook_pt": "Escolha jogadas clássicas, escape de tackles pesados e conquiste o título da NFL com elencos reais em 16 bits.",
+  "id": "sega_tecmo_super_bowl",
+  "player_en": "Arcade football purists still adore its instant pick-up-and-play speed, deep season stat tracking, and electrifying big-play momentum.",
+  "player_pt": "Puristas do futebol americano arcade ainda adoram a velocidade imediata, o registro detalhado de estatísticas da temporada e a emoção das grandes jogadas.",
+  "pub": "Tecmo",
+  "reception_en": "Celebrated for bringing the beloved 1991 NES phenomenon to 16-bit consoles with upgraded visuals, battery saves, and classic arcade accessibility.",
+  "reception_pt": "Celebrado por levar o fenômeno de 1991 do NES para os 16 bits com gráficos aprimorados, bateria para salvar temporadas e acessibilidade arcade intacta.",
+  "sources": "Libretro DB · Wikipedia (Tecmo Super Bowl)",
+  "story_en": "Following its landmark 1991 NES debut—the first football game licensed by both the NFL and the NFL Players Association—Tecmo Super Bowl arrived on the Sega Genesis in 1993. Retaining the crisp overhead side-scrolling camera and straightforward four-play offensive/defensive grid, the 16-bit port added sharper stadium detail, weather effects, and full season stat tracking. It proved arcade football could be tactical without burying players in dense menus.",
+  "story_pt": "Após sua histórica estreia no NES em 1991 — o primeiro jogo licenciado simultaneamente pela NFL e pela associação de jogadores —, Tecmo Super Bowl chegou ao Mega Drive em 1993. Mantendo a câmera lateral clara e o menu direto de quatro jogadas, a edição de 16 bits trouxe estádios mais detalhados, efeitos climáticos e estatísticas completas de temporada. Provou que o futebol americano arcade podia ser tático sem complicar os comandos.",
+  "trivia_en": "Tecmo Super Bowl pioneered dual NFL and NFLPA licensing in video games, letting players finally command real rosters instead of generic city teams.",
+  "trivia_pt": "Tecmo Super Bowl foi pioneiro no licenciamento duplo da NFL e da associação de jogadores (NFLPA), permitindo escalar atletas reais em vez de times genéricos.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl III: Final Edition",
+      "reason_en": "Caps off Tecmo's 16-bit football run with created players, updated 1995 rosters, and deeper stats.",
+      "reason_pt": "Encerra a era 16 bits da Tecmo no futebol americano com criação de atletas, elencos de 1995 e mais estatísticas.",
+      "type": "series"
+    },
+    {
+      "game": "NFL '95",
+      "reason_en": "Another fast-moving mid-1990s Genesis gridiron rival built around quick arcade drives.",
+      "reason_pt": "Outro rival ágil do futebol americano no Mega Drive em meados dos anos 90 focado em partidas dinâmicas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tecmo Super Bowl",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

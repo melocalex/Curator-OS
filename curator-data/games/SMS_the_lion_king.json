@@ -1,0 +1,36 @@
+{
+  "dev": "Westwood Studios / Syrox Developments",
+  "genre": "Platform",
+  "hook_en": "Leap from cub to king across Pride Lands, dodging stampedes and hyenas to reclaim Pride Rock from Scar.",
+  "hook_pt": "Cresça de filhote a rei pelas Terras do Reino, fugindo de debandadas e hienas para retomar a Pedra do Rei das mãos de Scar.",
+  "id": "SMS_the_lion_king",
+  "player_en": "Retro players praise its expressive Disney sprite animation and classic music, while famously groaning at the punishing ostrich/monkey stage jumps.",
+  "player_pt": "Jogadores elogiam a bela animação fiel ao desenho e a trilha sonora, mas ainda sofrem nos saltos implacáveis da fase dos macacos e avestruzes.",
+  "pub": "Sega / Virgin Interactive",
+  "reception_en": "Admired in 1994 for bringing fluid Disney animation to 8-bit consoles, though critics and players alike noted its notoriously steep difficulty.",
+  "reception_pt": "Admirado em 1994 por levar animações fluidas da Disney aos 8-bits, ainda que crítica e público tenham sentido o peso da dificuldade implacável.",
+  "sources": "Wikipedia (The Lion King (video game)) · Wikipedia PT",
+  "story_en": "Based on Disney's 1994 animated phenomenon and originally crafted by Westwood Studios, The Lion King's 8-bit Master System port lets players follow Simba's entire journey. Starting as an agile cub leaping across giraffes and fleeing wildebeest stampedes, Simba eventually grows into an adult lion slashing through hyenas to confront Scar atop Pride Rock.",
+  "story_pt": "Baseado no fenômeno da Disney de 1994 e criado originalmente pela Westwood Studios, The Lion King leva toda a jornada de Simba ao Master System. Começando como um filhote ágil que salta sobre girafas e foge da debandada dos gnus, Simba cresce até virar leão adulto para enfrentar Scar no alto da Pedra do Rei.",
+  "trivia_en": "That infamous 'Can't Wait to Be King' monkey-toss level was notoriously tuned to be brutal so renters couldn't beat the game over a single weekend!",
+  "trivia_pt": "A infame fase 'O Que Eu Quero Mais É Ser Rei' ganhou fama mundial pela dificuldade extrema, pensada na época para evitar que o jogo fosse zerado em um fim de semana de locadora!",
+  "x_to_y": [
+    {
+      "game": "Aladdin (SMS)",
+      "reason_en": "Another gorgeous 1994 Disney Master System conversion packed with fluid film animation.",
+      "reason_pt": "Outra adaptação belíssima da Disney no Master System em 1994, cheia de animação fluida.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Jungle Book (SMS)",
+      "reason_en": "Fast-paced 8-bit Disney jungle platforming with playful music and tough boss battles.",
+      "reason_pt": "Plataforma ágil da Disney na selva nos 8-bits, com música animada e chefes desafiadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Lion King",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

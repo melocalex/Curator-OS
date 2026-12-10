@@ -1,0 +1,36 @@
+{
+  "dev": "Visual Concepts",
+  "genre": "Action",
+  "hook_en": "Tear down endless Tasmanian highways in Mode 7, spinning past boulders and snatching kiwis as the frantic Taz!",
+  "hook_pt": "Dispare por rodovias intermináveis da Tasmânia em Mode 7, girando entre pedras e devorando kiwis na pele frenética do Taz!",
+  "id": "snes_taz_mania",
+  "player_en": "Players are often surprised that SNES Taz-Mania is a fast road-chase game rather than a platformer, praising its goofy cartoon speed.",
+  "player_pt": "Muitos se surpreendem ao descobrir que o Taz-Mania do SNES é um jogo de corrida frenética em Mode 7 em vez de plataforma.",
+  "pub": "Sunsoft",
+  "reception_en": "Viewed as an inventive, colorful arcade chase tailored to SNES Mode 7 hardware, though repetitive highway loops limit long sessions.",
+  "reception_pt": "Visto como uma perseguição arcade criativa feita sob medida para o Mode 7 do SNES, embora a repetição das pistas canse em sessões longas.",
+  "sources": "Libretro DB · Wikipedia (Taz-Mania (video game)) · Wikipedia PT",
+  "story_en": "Unlike the 1992 Sega Genesis side-scrolling platformer, Sunsoft and Visual Concepts built SNES Taz-Mania in 1993 as a pseudo-3D Mode 7 road chase. Players steer the Tasmanian Devil down winding outback roads, spinning into tornadoes to smash roadblocks while gobbling giant kiwi birds before hunger drains the meter. Boss encounters and bonus runs spice up the frantic sprint.",
+  "story_pt": "Diferente da versão de plataforma do Mega Drive em 1992, a Sunsoft e a Visual Concepts criaram o Taz-Mania do SNES em 1993 como uma corrida em pseudo-3D usando o Mode 7. O jogador guia o Demônio da Tasmânia por estradas sinuosas girando como tornado para quebrar obstáculos enquanto caça kiwis gigantes antes que a fome zere a barra. Chefes e bônus quebram o ritmo da correria.",
+  "trivia_en": "Nearly every 16-bit and 8-bit console got a completely different Taz-Mania game—the SNES version is the only one built around behind-the-character Mode 7 racing.",
+  "trivia_pt": "Quase todo console dos anos 90 recebeu um Taz-Mania totalmente diferente; a versão de SNES é a única focada em corrida traseira em Mode 7.",
+  "x_to_y": [
+    {
+      "game": "Taz-Mania (Genesis)",
+      "reason_en": "Sega's 2D platformer counterpart starring the same Tasmanian tornado-spinner.",
+      "reason_pt": "O equivalente em plataforma 2D do Mega Drive estrelado pelo mesmo personagem giratório.",
+      "type": "series"
+    },
+    {
+      "game": "Street Racer",
+      "reason_en": "Another vibrant SNES Mode 7 behind-the-character speed romp built for chaotic arcade laughs.",
+      "reason_pt": "Outro jogo vibrante em Mode 7 no SNES cheio de caos arcade e humor direto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Taz-Mania",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

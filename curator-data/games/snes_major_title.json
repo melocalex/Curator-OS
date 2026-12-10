@@ -1,0 +1,42 @@
+{
+  "dev": "Irem",
+  "genre": "Sports",
+  "hook_en": "Tee off on lush links for cash skins or tournament glory in Irem's crisp 1992 arcade golf conversion.",
+  "hook_pt": "Dê tacadas precisas por campos detalhados disputando prêmios em dinheiro ou torneios nesta conversão arcade da Irem.",
+  "id": "snes_major_title",
+  "player_en": "Retro golf fans appreciate the clean three-click swing meter and brisk 16-bit presentation, even without the fancy courses of Hal's Hole in One.",
+  "player_pt": "Fãs de golfe retrô elogiam a barra de tacada limpa de três cliques e o ritmo direto de arcade, mesmo com menos opções de campos que concorrentes famosos.",
+  "pub": "Irem",
+  "reception_en": "Known as The Irem Skins Game in North America, it earned solid reviews for responsive swing mechanics and four-player pass-the-pad fun.",
+  "reception_pt": "Lançado na América do Norte como The Irem Skins Game, teve boas críticas pela precisão da tacada e pela diversão em grupo com até quatro jogadores.",
+  "sources": "Libretro DB · Wikipedia (Major Title)",
+  "story_en": "Adapted from Irem's 1990 arcade cabinet and released on SNES in 1992–1993 (titled The Irem Skins Game in the US and Major Title in Japan and Europe), this golf sim focuses on approachable arcade precision. Players gauge wind, slope, and club choice using a classic three-tap power meter across tournament play or high-stakes skins matches where every hole awards cash. Up to four players can compete on the same couch.",
+  "story_pt": "Adaptado do arcade de 1990 da Irem e lançado para SNES entre 1992 e 1993 (chamado de The Irem Skins Game nos EUA e Major Title no Japão e Europa), o jogo foca na precisão acessível de fliperama. Você calcula vento, inclinação e escolha de taco com uma barra clássica de três toques em torneios ou partidas valendo prêmios em dinheiro por buraco. Até quatro amigos podem disputar passando o controle.",
+  "trivia_en": "After developing Major Title and its arcade sequel, key staff members left Irem to found Nazca Corporation—the studio behind Metal Slug and Neo Turf Masters.",
+  "trivia_pt": "Após criar Major Title e sua sequência, parte da equipe deixou a Irem para fundar a Nazca Corporation — estúdio célebre por Metal Slug e Neo Turf Masters.",
+  "x_to_y": [
+    {
+      "game": "HAL's Hole in One Golf",
+      "reason_en": "Another early-SNES golf favorite with detailed green reading and a smooth swing meter.",
+      "reason_pt": "Outro clássico querido do início do SNES com leitura detalhada de terreno e tacada suave.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "PGA Tour Golf",
+      "reason_en": "Delivers licensed pro courses and slower, more simulation-minded SNES fairway strategy.",
+      "reason_pt": "Oferece campos oficiais licenciados e estratégia mais voltada à simulação no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mecarobot Golf",
+      "reason_en": "Swaps traditional pro golfers for quirky robots on futuristic SNES courses.",
+      "reason_pt": "Troca os golfistas tradicionais por robôs excêntricos em campos futuristas do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Major Title",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Action / Platform",
+  "hook_en": "Go from zero to hero on Game Boy as Disney's Hercules slashes Hydras and Titans in classic 8-bit action.",
+  "hook_pt": "Vá de zero a herói no Game Boy com o Hércules da Disney enfrentando Hidras e Titãs em ação 8 bits.",
+  "id": "gb_hercules",
+  "player_en": "Disney retro fans appreciate its surprisingly animated character sprites and catchy portable takes on Alan Menken's soundtrack.",
+  "player_pt": "Fãs retrô da Disney curtem os sprites bem animados e as versões portáteis contagiantes das músicas de Alan Menken.",
+  "pub": "THQ",
+  "reception_en": "While the PlayStation and PC versions by Eurocom drew stronger applause, the Game Boy adaptation offered brisk, accessible movie-tie-in platforming for younger players.",
+  "reception_pt": "Enquanto as edições de PlayStation e PC da Eurocom receberam mais elogios, a adaptação de Game Boy entregou uma aventura de plataforma direta e acessível para os fãs do filme.",
+  "release_date": "1997-07-01",
+  "sources": "Libretro DB",
+  "story_en": "Published by THQ alongside Disney's 1997 animated feature, Hercules on the Game Boy was crafted by Tiertex Design Studios as a streamlined 2D action-platformer. Guided by Phil, Hercules trains in Thebes, squares off against the multi-headed Hydra, rides Pegasus, and confronts Hades' minions across side-scrolling stages. Collecting Herculade potions and lighting-sword upgrades helps clear tough boss gauntlets.",
+  "story_pt": "Publicado pela THQ junto com a animação da Disney de 1997, Hercules no Game Boy foi desenvolvido pela Tiertex Design Studios como um jogo de ação e plataforma 2D direto ao ponto. Treinado por Fil, Hércules passa por Tebas, enfrenta a Hidra de várias cabeças, voa em Pégaso e encara os lacaios de Hades. Poções Herculade e melhorias de espada ajudam a superar os chefes pelo caminho.",
+  "trivia_en": "Unlike Eurocom's 2.5D PlayStation and PC game, Tiertex's Game Boy edition was built from the ground up for 8-bit hardware with Super Game Boy color borders.",
+  "trivia_pt": "Diferente da versão 2.5D de PlayStation e PC feita pela Eurocom, o jogo de Game Boy da Tiertex foi construído do zero para os 8 bits e trazia bordas coloridas especiais no Super Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Disney's Tarzan (GBC)",
+      "reason_en": "Another lively late-90s Disney animated tie-in platformer on Nintendo's pocket hardware.",
+      "reason_pt": "Outro agitado jogo de plataforma licenciado da Disney do fim dos anos 90 nos portáteis Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Jungle Book",
+      "reason_en": "Shares crisp Disney animation charm in a classic monochrome Game Boy platformer.",
+      "reason_pt": "Compartilha o charme animado da Disney em um clássico de plataforma do Game Boy monocromático.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Hercules",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Athena",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pick your secondary super-weapon before every sortie and dodge tight bullet curtains in Athena's fast vertical shooter.",
+  "hook_pt": "Escolha sua arma especial antes de cada decolagem e desvie de cortinas de tiros neste rápido shoot-'em-up vertical da Athena.",
+  "id": "snes_super_strike_gunner",
+  "player_en": "Co-op shmup players enjoy combining different special weapons—from homing lasers to sonic booms—for brisk, approachable arcade runs.",
+  "player_pt": "Duplas curtem combinar armas secundárias distintas — de lasers teleguiados a ondas sônicas — em partidas diretas e acessíveis.",
+  "pub": "Activision",
+  "reception_en": "Regarded as a solid, unpretentious SNES shooter with memorable weapon loadouts and two-player support, though its visuals felt modest next to genre giants.",
+  "reception_pt": "Visto como um jogo de nave competente e despretensioso com bom arsenal e modo para dois jogadores, embora modesto diante dos gigantes do gênero.",
+  "sources": "Libretro DB",
+  "story_en": "Created by Japanese studio Athena—originally as a 1991 arcade vertical shooter—and published on SNES in 1992 by Activision in North America as Strike Gunner S.T.G. (and Super Strike Gunner in PAL regions), this sci-fi shooter lets one or two pilots customize their jet's special weapon before every mission. Fifteen distinct secondary arms give each stage a fresh tactical twist.",
+  "story_pt": "Criado pelo estúdio japonês Athena a partir de um fliperama de 1991 e lançado no SNES em 1992 pela Activision (Strike Gunner S.T.G. nos EUA e Super Strike Gunner na Europa), o jogo permite escolher uma arma especial diferente antes de cada fase. São quinze opções táticas que mudam o ritmo do combate para um ou dois pilotos em cooperação.",
+  "trivia_en": "In two-player mode, your fighters can actually link together briefly to fire combined super attacks.",
+  "trivia_pt": "No modo para dois jogadores, as duas naves podem se acoplar por instantes para disparar ataques combinados ainda mais fortes.",
+  "x_to_y": [
+    {
+      "game": "Super SWIV",
+      "reason_en": "Another intense top-down SNES shoot-'em-up tailored for two-player co-op runs.",
+      "reason_pt": "Outro shoot-'em-up vertical intenso do SNES pensado para partidas cooperativas de sofá.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "Konami's showpiece SNES shooter that also rewards pre-mission weapon selection.",
+      "reason_pt": "O espetáculo espacial da Konami no SNES que também valoriza a escolha do arsenal antes de cada fase.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Strike Gunner",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

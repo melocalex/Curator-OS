@@ -1,0 +1,37 @@
+{
+  "dev": "DSI Games",
+  "genre": "Puzzle / Action",
+  "hook_en": "Guide a flock of penguins across freezing Antarctic ice floes in a gentle GBA puzzle-escort tie-in.",
+  "hook_pt": "Guie um bando de pinguins por geleiras perigosas da Antártida nesta adaptação gentil de quebra-cabeça para o GBA.",
+  "id": "gba_emperor_penguin_diary",
+  "player_en": "Curators note its Lemmings-like herding mechanics, offering a modest, frosty puzzle diversion suited to younger or casual players.",
+  "player_pt": "Curadores destacam a mecânica de guiar o grupo ao estilo Lemmings, oferecendo um passatempo gélido modesto para jogadores casuais ou infantis.",
+  "pub": "Destination Software",
+  "reception_en": "Critically panned or overlooked at launch in 2006, faulted for awkward pathfinding and sluggish pacing despite its lovable film inspiration.",
+  "reception_pt": "Foi mal recebido ou ignorado no lançamento em 2006, criticado pela movimentação travada do grupo e ritmo lento apesar da inspiração adorável do cinema.",
+  "release_date": "2006-11-08",
+  "sources": "Curator Archive · GBA Release Records",
+  "story_en": "Named via a literal translation of the film's Chinese title ('Emperor Penguin Diary'), this 2006 GBA release corresponds to March of the Penguins, developed and published by DSI Games / Destination Software. Inspired by the Oscar-winning documentary, players herd penguins safely past leopard seals, crevasses, and blizzards across icy stages.",
+  "story_pt": "Nomeado por tradução literal do título chinês do filme ('Diário do Pinguim Imperador'), este jogo de 2006 para GBA corresponde a March of the Penguins (A Marcha dos Pinguins), da DSI Games / Destination Software. Inspirado no documentário premiado, desafia o jogador a conduzir pinguins por fendas no gelo, nevascas e predadores.",
+  "trivia_en": "March of the Penguins stands out as one of the rare documentary films ever adapted into a console and handheld video game.",
+  "trivia_pt": "A Marcha dos Pinguins chama atenção por ser um dos raros documentários de cinema já adaptados para um videogame de console e portátil.",
+  "x_to_y": [
+    {
+      "game": "Happy Feet (GBA)",
+      "reason_en": "Another 2006 penguin-starring GBA movie game mixing icy rhythm and minigames.",
+      "reason_pt": "Outro jogo de pinguins de 2006 no GBA que mistura gelo, ritmo e minijogos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lemmings / Mario vs. Donkey Kong",
+      "reason_en": "Classic Lemmings-style group guiding and crisp puzzle-platformer escort challenges.",
+      "reason_pt": "Clássicos desafios de escolta e quebra-cabeça inspirados na fórmula de Lemmings.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2006",
+  "title": "Emperor Penguin Diary",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

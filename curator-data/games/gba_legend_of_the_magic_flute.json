@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "A storybook-styled translated GBA archive title hinting at an enchanted musical quest in regional catalogs.",
+  "hook_pt": "Título de catálogo do GBA com tom de fábula que remete a uma jornada mágica embalada por uma flauta encantada.",
+  "id": "gba_legend_of_the_magic_flute",
+  "player_en": "Retro catalog explorers note this fairy-tale phrasing as typical of translated Asian GBA RPG and adventure listings.",
+  "player_pt": "Exploradores de catálogos retrô reconhecem esse tom de conto de fadas como típico de listas asiáticas traduzidas de RPGs e aventuras de GBA.",
+  "pub": "Unknown",
+  "reception_en": "Not documented in Western retail release histories under this English title, appearing solely within translated ROM archives.",
+  "reception_pt": "Sem registro em lançamentos comerciais ocidentais sob esse título em inglês, existindo apenas em acervos traduzidos de ROMs.",
+  "sources": "Archive Catalog Metadata (Translated regional GBA ROM entry)",
+  "story_en": "Legend of the Magic Flute appears in regional GBA archives as a translated English title derived from Asian handheld catalogs. Without a verified Western edition sharing that exact name, it sits among fantasy-themed directory entries whose fairy-tale phrasing reflects Japanese or Chinese anime and RPG adaptations.",
+  "story_pt": "Legend of the Magic Flute aparece em acervos regionais de GBA como tradução livre de catálogos asiáticos. Sem uma edição ocidental oficial com esse nome exato, a entrada integra o conjunto de registros fantásticos vindos de adaptações de anime ou RPGs orientais.",
+  "trivia_en": "Many classic Japanese fantasy tales and anime tie-ins used 'Magic Flute' or 'Ocarina' motifs, which translators frequently collapsed into 'Magic Flute.'",
+  "trivia_pt": "Muitas fantasias japonesas clássicas usam flautas mágicas ou ocarinas, termos que tradutores frequentemente unificavam como 'Magic Flute'.",
+  "x_to_y": [
+    {
+      "game": "Magical Vacation",
+      "reason_en": "Lush Japanese GBA fantasy RPG rich in whimsical fairy-tale charm.",
+      "reason_pt": "RPG de fantasia japonês no GBA transbordando charme de conto de fadas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sword of Mana",
+      "reason_en": "Colorful GBA action-RPG filled with musical themes and storybook pixel art.",
+      "reason_pt": "RPG de ação colorido no GBA marcado por temas musicais e arte de fábula.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Legend of the Magic Flute",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Platform",
+  "hook_en": "Climb vertical stages on conjured rainbows as Bubby in Taito's joyful follow-up to Bubble Bobble.",
+  "hook_pt": "Escale fases verticais criando arco-íris com Bubby na sequência alegre e viciante da Taito para Bubble Bobble.",
+  "id": "gb_rainbow_islands",
+  "player_en": "Arcade purists love the ingenious rainbow-bridge mechanic—doubling as both weapon and staircase—and chase hidden secrets and big-diamond combos.",
+  "player_pt": "Puristas de fliperama adoram a mecânica genial do arco-íris — que serve tanto de arma quanto de escada — e adoram caçar segredos e combos de diamantes gigantes.",
+  "pub": "Taito",
+  "reception_en": "Widely celebrated as one of Taito's brightest arcade platformers, admired for translating Bubble Bobble's charm into a vertical rush against rising water.",
+  "reception_pt": "Celebrado como um dos plataformas mais criativos e alegres da Taito, admirado por transformar o charme de Bubble Bobble em uma corrida vertical contra a água subindo.",
+  "sources": "Wikipedia (Rainbow Islands)",
+  "story_en": "Created by Taito in 1987 as Rainbow Islands: The Story of Bubble Bobble 2, this vibrant arcade sequel turns dragon heroes Bub and Bob back into human boys racing to save colorful islands from the Dark Shadow. Instead of trapping foes in bubbles, players fire arcs of rainbows that defeat monsters, block projectiles, and harden into temporary bridges to climb higher before the rising tide catches up. Its enduring arcade formula saw numerous home and portable adaptations across retro systems.",
+  "story_pt": "Criado pela Taito em 1987 como Rainbow Islands: The Story of Bubble Bobble 2, este vibrante sucessor transforma os dragõezinhos Bub e Bob de volta em garotos humanos que precisam salvar ilhas coloridas da Sombra Negra. Em vez de prender inimigos em bolhas, você dispara arcos de arco-íris que derrotam monstros, bloqueiam projéteis e servem de pontes temporárias para subir antes que a maré alcance o topo. Sua fórmula arcade marcante ganhou diversas adaptações domésticas e portáteis ao longo dos anos.",
+  "trivia_en": "Collecting seven colored diamonds in a specific order on each island unlocks secret giant diamonds and hidden rooms leading to the true ending.",
+  "trivia_pt": "Coletar sete diamantes coloridos em ordem exata em cada ilha libera diamantes gigantes secretos e salas ocultas que levam ao final verdadeiro.",
+  "x_to_y": [
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "Start where Bub and Bob's arcade legend began with single-screen bubble-popping co-op magic.",
+      "reason_pt": "Comece onde a lenda de Bub e Bob nasceu, com ação cooperativa estourando bolhas em tela única.",
+      "type": "series"
+    },
+    {
+      "game": "Parasol Stars",
+      "reason_en": "The whimsical third Bubble Bobble chapter, which even received an acclaimed European Game Boy release.",
+      "reason_pt": "O terceiro capítulo encantador da linha Bubble Bobble, que inclusive ganhou uma elogiada versão europeia no Game Boy.",
+      "type": "series"
+    }
+  ],
+  "year": "1987",
+  "title": "Rainbow Islands",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

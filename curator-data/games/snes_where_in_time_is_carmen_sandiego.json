@@ -1,0 +1,43 @@
+{
+  "dev": "Brøderbund Software",
+  "genre": "Adventure",
+  "hook_en": "Fire up the Chronoskimmer and chase V.I.L.E. time-bandits across ancient Egypt, Renaissance Europe, and beyond.",
+  "hook_pt": "Acione o Chronoskimmer e persiga ladrões temporais da V.I.L.E. do Egito Antigo ao Renascimento nesta caçada histórica.",
+  "id": "snes_where_in_time_is_carmen_sandiego",
+  "player_en": "Players who grew up in the 90s love its historical trivia, vibrant era artwork, and the thrill of narrowing down suspects before fuel runs dry.",
+  "player_pt": "Quem cresceu nos anos 90 adora as curiosidades históricas, a arte das diferentes eras e a corrida para fechar o cerco aos suspeitos antes que o tempo acabe.",
+  "pub": "HiTech Software",
+  "reception_en": "Reviewers applauded its engaging history-sleuthing twist on the Carmen formula, noting solid presentation alongside repetitive case structures.",
+  "reception_pt": "Os analistas elogiaram a abordagem histórica envolvente sobre a fórmula de Carmen, destacando a boa apresentação ao lado de casos com estrutura repetitiva.",
+  "release_date": "1993",
+  "sources": "Libretro DB",
+  "story_en": "Brought to the Super NES in 1993 by Brøderbund and Hi Tech Expressions, Where in Time Is Carmen Sandiego? shifts ACME's pursuit from world geography to human history. Jumping aboard the Chronoskimmer time machine, detectives visit ancient China, imperial Rome, the Industrial Revolution, and medieval kingdoms to recover stolen masterpieces. Gathering clues from historical figures lets you cross-check hair color, hobbies, and eras to nab Carmen's henchmen—and eventually the red-coated mastermind herself.",
+  "story_pt": "Lançado para o Super NES em 1993 pela Brøderbund e pela Hi Tech Expressions, Where in Time Is Carmen Sandiego? desloca a caçada da ACME da geografia mundial para a história humana. A bordo da máquina do tempo Chronoskimmer, os detetives visitam a China antiga, a Roma imperial, a Revolução Industrial e reinos medievais em busca de relíquias roubadas. As pistas revelam hábitos e características do criminoso até levar à captura dos agentes e da própria Carmen.",
+  "trivia_en": "Like its World counterpart, the original PC and console boxes encouraged players to keep a physical history encyclopedia handy—specifically The New American Desk Encyclopedia bundled with early editions.",
+  "trivia_pt": "Assim como o título anterior, as edições originais incentivavam a consulta a uma enciclopédia histórica impressa para decifrar pistas mais difíceis.",
+  "x_to_y": [
+    {
+      "game": "Where in the World Is Carmen Sandiego",
+      "reason_en": "The globe-trotting geography mystery sharing the same ACME detective gameplay.",
+      "reason_pt": "O mistério geográfico pelo globo que compartilha a mesma mecânica de investigação da ACME.",
+      "type": "series"
+    },
+    {
+      "game": "Mario is Missing!",
+      "reason_en": "A cheerful 1993 SNES edutainment hunt focused on recovering stolen landmarks.",
+      "reason_pt": "Uma caçada educativa de 1993 no SNES focada em recuperar monumentos roubados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario's Time Machine",
+      "reason_en": "Time-hopping SNES historical quiz adventure starring Nintendo's famous plumber.",
+      "reason_pt": "Aventura educativa de viagem no tempo no SNES estrelada pelo encanador da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Where in Time Is Carmen Sandiego",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

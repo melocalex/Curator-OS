@@ -1,0 +1,36 @@
+{
+  "dev": "Virgin",
+  "genre": "Platform",
+  "hook_en": "Snap your fingers and leap through giant everyday worlds as 7 Up's sunglasses-wearing red mascot in a surprisingly slick platformer.",
+  "hook_pt": "Estale os dedos e salte por mundos gigantes do cotidiano com o mascote de óculos escuros da 7 Up nesse plataforma surpreendente.",
+  "id": "SMS_cool_spot",
+  "player_en": "Players still marvel at how smooth Spot's animations look on 8-bit hardware, though hunting every hidden 'Cool' point for the exit can test patience.",
+  "player_pt": "Jogadores ainda se impressionam com a fluidez das animações nos 8-bits, embora caçar pontos escondidos para abrir a saída exija paciência.",
+  "pub": "Virgin",
+  "reception_en": "Praised for rising well above typical advergame cash-ins with lively animation, upbeat music, and tight Virgin Games platforming craft.",
+  "reception_pt": "Elogiado por ir muito além de um jogo publicitário comum, entregando animações vivas, boa música e ótima execução da Virgin Games.",
+  "sources": "Libretro DB · Wikipedia (Cool Spot)",
+  "story_en": "Released during the early-'90s boom of brand-mascot games, Cool Spot turns 7 Up's red dot into an agile miniature hero exploring beaches, toy chests, and kitchens. Firing fizzy soda drops in eight directions, Spot collects 'Cool' dots to unlock cages and rescue his fellow trapped mascots.",
+  "story_pt": "Lançado durante a onda dos mascotes publicitários no início dos anos 90, Cool Spot transforma o ponto vermelho da 7 Up em um herói ágil explorando praias, baús de brinquedos e cozinhas. Disparando gotas efervescentes em oito direções, Spot coleta pontos para libertar colegas presos em gaiolas.",
+  "trivia_en": "In European regions where the red Spot mascot wasn't tied to 7 Up's branding, the green soda bottles were quietly swapped out from the artwork!",
+  "trivia_pt": "Na Europa, onde o mascote não era associado à marca 7 Up, as garrafas verdes do refrigerante foram discretamente removidas das artes do jogo!",
+  "x_to_y": [
+    {
+      "game": "Global Gladiators (SMS)",
+      "reason_en": "Another surprisingly fun Virgin Games 8-bit platformer born from a fast-food brand license.",
+      "reason_pt": "Outro plataforma surpreendentemente caprichado da Virgin Games nascido de uma licença publicitária.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zool (SMS)",
+      "reason_en": "Fast-paced European 90s candy-world platforming with energetic arcade presentation.",
+      "reason_pt": "Plataforma europeu acelerado dos anos 90 ambientado em mundos coloridos e doces.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Cool Spot",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

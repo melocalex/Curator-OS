@@ -1,0 +1,36 @@
+{
+  "dev": "Fupac & Winds",
+  "genre": "Action",
+  "hook_en": "Slash cybernetic thugs with your energy sword across an anarchic 2097 cyberpunk cityscape.",
+  "hook_pt": "Fatie bandidos cibernéticos com sua espada de energia pelas ruas caóticas de uma metrópole cyberpunk de 2097.",
+  "id": "snes_x_kaliber_2097",
+  "player_en": "Cult action fans admire its moody cyberpunk pixel art and soundtrack, though stiff sword controls and cheap enemy hits make it a tough climb.",
+  "player_pt": "Fãs de ação cult admiram a pixel art cyberpunk e a trilha sonora, embora a espada rígida e inimigos punitivos exijam paciência.",
+  "pub": "Activision",
+  "reception_en": "Met with mixed reviews on release; praised for flashy boss designs and futuristic style, while faulted for rigid platforming and repetitive combat.",
+  "reception_pt": "Teve recepção mista no lançamento: elogiado pelo visual futurista e chefes estilosos, mas criticado por saltos rígidos e combate repetitivo.",
+  "sources": "Libretro DB · Wikipedia (X-Kaliber 2097) · Wikipedia PT",
+  "story_en": "Co-developed in Japan by Fupac and Winds for Toshiba EMI as Sword Maniac, this 1994 action platformer arrived overseas via Activision as X-Kaliber 2097. Set in anarchic Neo-New York after ruthless warlord Raptor seizes control, it follows cyber-swordsman Slash on a mission to rescue his ally Alix. Armed with the legendary X-Kaliber blade, Slash battles mutants and mercenaries using timed slashes, blocks, and dashes.",
+  "story_pt": "Codesenvolvido no Japão pela Fupac e Winds para a Toshiba EMI como Sword Maniac, este jogo de ação de 1994 chegou ao ocidente pela Activision como X-Kaliber 2097. Ambientado em uma Nova York anárquica dominada pelo tirano Raptor, acompanha o espadachim Slash em sua missão para resgatar Alix. Armado com a lâmina X-Kaliber, o herói enfrenta mutantes e mercenários com golpes cronometrados, defesas e investidas.",
+  "trivia_en": "Japanese rock group Psy·S contributed music to the original Japanese release Sword Maniac, giving the game an edgy 90s soundtrack feel.",
+  "trivia_pt": "A banda japonesa Psy·S colaborou na trilha da versão original Sword Maniac no Japão, dando ao jogo um clima sonoro bem marcante dos anos 90.",
+  "x_to_y": [
+    {
+      "game": "Run Saber",
+      "reason_en": "Faster, smoother 16-bit cyber-blade action heavily inspired by Strider.",
+      "reason_pt": "Ação 16 bits com lâminas cibernéticas mais rápida e fluida, inspirada em Strider.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hagane: The Final Conflict",
+      "reason_en": "Delivers tighter ninja-cyberpunk SNES action with agile acrobatics.",
+      "reason_pt": "Entrega ação ninja-cyberpunk no SNES com acrobacias muito mais ágeis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "X-Kaliber 2097",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

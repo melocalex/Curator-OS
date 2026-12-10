@@ -1,0 +1,37 @@
+{
+  "dev": "Vicarious Visions",
+  "genre": "Platform",
+  "hook_en": "Unravel Mysterio's illusions and swing through classic Marvel villains in a standout GBA hit.",
+  "hook_pt": "Desvende as ilusões de Mysterio e enfrente vilões clássicos neste destaque do Homem-Aranha no GBA.",
+  "id": "gba_spider_man_mysterio_s_menace",
+  "player_en": "Retro comic-game fans rank it among the finest 2D Spider-Man games ever made, loving its open stage order, hidden armor suits, and smooth web-swinging.",
+  "player_pt": "Fãs de jogos de heróis o colocam entre os melhores títulos 2D do Homem-Aranha, adorando a escolha livre de fases, trajes secretos e o balanço de teia fluido.",
+  "pub": "Activision",
+  "reception_en": "Critically well received upon its September 2001 launch, applauded for gorgeous GBA visuals, fluid traversal, and clever boss encounters.",
+  "reception_pt": "Muito bem avaliado no lançamento em setembro de 2001, recebendo aplausos pelo visual caprichado no GBA, movimentação fluida e chefes criativos.",
+  "release_date": "2001-09-18",
+  "sources": "Libretro DB · Wikipedia (Spider-Man: Mysterio's Menace) · Wikipedia PT",
+  "story_en": "Developed by Vicarious Visions and published by Activision in September 2001, Spider-Man: Mysterio's Menace serves as a standalone handheld sequel to the hit PlayStation Spider-Man titles. Players investigate Mysterio's sinister illusions across non-linear stages, confronting Hammerhead, Electro, Rhino, Scorpion, and Big Wheel while unlocking helpful gadgets and symbiote perks.",
+  "story_pt": "Desenvolvido pela Vicarious Visions e publicado pela Activision em setembro de 2001, Spider-Man: Mysterio's Menace funciona como sequência portátil independente dos sucessos do PlayStation. O herói investiga ilusões de Mysterio em fases não lineares, enfrentando Cabeça de Martelo, Electro, Rino e Escorpião enquanto desbloqueia melhorias e trajes especiais.",
+  "trivia_en": "It was the very first Spider-Man game on the Game Boy Advance, setting a high benchmark for licensed 2D action just months after the system's launch.",
+  "trivia_pt": "Foi o primeiro jogo do Homem-Aranha para o Game Boy Advance, estabelecendo um padrão elevado para títulos licenciados em 2D poucos meses após a estreia do console.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man (2002 GBA)",
+      "reason_en": "Follow-up GBA movie tie-in adapting the 2002 theatrical origin story.",
+      "reason_pt": "Adaptação seguinte no GBA baseada no filme de origem de 2002.",
+      "type": "series"
+    },
+    {
+      "game": "X2: Wolverine's Revenge (GBA)",
+      "reason_en": "Another punchy, atmospheric Marvel 2D action title crafted by Vicarious Visions.",
+      "reason_pt": "Outro título 2D intenso da Marvel no GBA desenvolvido pela Vicarious Visions.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Spider-Man - Mysterio's Menace",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

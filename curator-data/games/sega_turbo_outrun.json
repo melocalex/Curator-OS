@@ -1,0 +1,36 @@
+{
+  "dev": "AM2",
+  "genre": "Racing",
+  "hook_en": "Hit the nitro button in a Ferrari F40 and race coast-to-coast across America against a rival racer and highway patrols.",
+  "hook_pt": "Aperte o turbo em uma Ferrari F40 e cruze os Estados Unidos de costa a costa fugindo da polícia e de um carro rival.",
+  "id": "sega_turbo_outrun",
+  "player_en": "Fans enjoy its high-speed cross-country theme and synth soundtrack, though many miss the branching routes of the 1986 original.",
+  "player_pt": "Fãs curtem o tema de corrida pelo país e a trilha sonora sintética, embora muitos sintam falta das bifurcações de rota do jogo original.",
+  "pub": "Sega",
+  "reception_en": "Seen as an energetic yet compromised Mega Drive conversion of AM2's 1989 arcade racer, with choppier scaling than OutRun.",
+  "reception_pt": "Visto como uma conversão energética porém limitada do arcade de 1989 da AM2 no Mega Drive, com sensação de velocidade menos fluida que OutRun.",
+  "sources": "Libretro DB · Wikipedia (Turbo OutRun)",
+  "story_en": "Created by Sega AM2 in 1989 as a dedicated arcade follow-up to 1986's Out Run, Turbo OutRun arrived on Japanese and European Mega Drive consoles in 1992. Swapping sun-drenched European forks for a linear 16-stage coast-to-coast dash from New York to Los Angeles, players pilot a Ferrari F40 equipped with overheating turbo boosters. Between checkpoints, you choose new engine, tire, or turbo upgrades to edge out a Porsche 959 rival.",
+  "story_pt": "Criado pela Sega AM2 em 1989 como sequência direta do arcade Out Run (1986), Turbo OutRun chegou ao Mega Drive no Japão e na Europa em 1992. Trocando as rotas europeias ramificadas por uma travessia linear em 16 trechos de Nova York a Los Angeles, você pilota uma Ferrari F40 equipada com turbo que superaquece se abusar. Entre as etapas, escolhe melhorias de motor, pneus ou turbo para superar um Porsche 959 rival.",
+  "trivia_en": "Unlike the 1986 Out Run, Turbo OutRun skipped an official North American Genesis cartridge release, remaining a Japan and Europe exclusive on Mega Drive.",
+  "trivia_pt": "Diferente do Out Run original, Turbo OutRun não foi lançado oficialmente em cartucho na América do Norte, ficando restrito ao Japão e à Europa no Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "OutRun",
+      "reason_en": "Experience Sega's legendary 1986 arcade original with branching coastal routes and timeless music.",
+      "reason_pt": "Reviva o lendário original de 1986 com bifurcações costeiras icônicas e trilha sonora atemporal.",
+      "type": "series"
+    },
+    {
+      "game": "OutRunners",
+      "reason_en": "Brings joyful branching routes and wacky rival drivers back to Mega Drive in split-screen form.",
+      "reason_pt": "Traz de volta as rotas ramificadas alegres e pilotos excêntricos ao Mega Drive em tela dividida.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Turbo OutRun",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

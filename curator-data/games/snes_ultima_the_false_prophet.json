@@ -1,0 +1,43 @@
+{
+  "dev": "Origin Systems",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Unite a party of companions to bridge humanity and the gargoyle race in Origin's faithful 16-bit console port of Ultima VI.",
+  "hook_pt": "Reúna seu grupo de aliados para construir a paz entre humanos e gárgulas nesta fiel adaptação de Ultima VI para os 16-bit.",
+  "id": "snes_ultima_the_false_prophet",
+  "player_en": "Retro RPG enthusiasts praise The False Prophet as the most faithful SNES Ultima conversion, preserving moral choices, party tactics, and deep world lore.",
+  "player_pt": "Fãs de RPG clássico elogiam The False Prophet como a conversão mais fiel de Ultima no SNES, preservando dilemas morais, tática em grupo e rica mitologia.",
+  "pub": "Pony Canyon",
+  "reception_en": "Reviewers appreciated its rare depth and open-ended narrative on console, though the multi-button controller interface drew complaints for being clunky compared to mouse play.",
+  "reception_pt": "Os analistas destacaram sua profundidade rara e narrativa aberta nos consoles, ainda que a interface adaptada ao controle tenha sido considerada trabalhosa diante do mouse no PC.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Ultima VI: The False Prophet)",
+  "story_en": "Originally released on MS-DOS in 1990 as the finale to Ultima's Age of Enlightenment trilogy, Ultima VI: The False Prophet made its way to the Super NES in 1992 via Pony Canyon and FCI. Returning to Britannia during a bitter war with subterranean gargoyles, the Avatar recruits classic allies like Iolo and Shamino to uncover a prophecy that threatens both species. Unlike the later SNES port of Ultima VII, The False Prophet retains turn-based grid combat, day-night cycles, and sprawling sandbox exploration.",
+  "story_pt": "Lançado originalmente para MS-DOS em 1990 como o desfecho da trilogia Age of Enlightenment, Ultima VI: The False Prophet chegou ao Super NES em 1992 pelas mãos da Pony Canyon e da FCI. De volta a Britannia em meio a uma guerra contra gárgulas subterrâneos, o Avatar recruta antigos aliados como Iolo e Shamino para decifrar uma profecia que ameaça ambos os povos. Ao contrário da versão posterior de Ultima VII, este título preserva o combate tático por turnos, o ciclo de dia e noite e a exploração aberta.",
+  "trivia_en": "The gargoyle antagonists aren't mindless monsters—learning their language and understanding their perspective is essential to beating the story.",
+  "trivia_pt": "Os gárgulas não são meros vilões sem mente: aprender o idioma deles e compreender sua cultura é parte fundamental para concluir a história.",
+  "x_to_y": [
+    {
+      "game": "Ultima VII - The Black Gate",
+      "reason_en": "The direct story follow-up on SNES, reworked into a solo real-time action quest.",
+      "reason_pt": "A continuação direta da saga no SNES, reformulada como aventura de ação solo em tempo real.",
+      "type": "series"
+    },
+    {
+      "game": "Shadowrun",
+      "reason_en": "Another moody, investigative 16-bit console RPG adapted from Western tabletop and PC traditions.",
+      "reason_pt": "Outro RPG investigativo de atmosfera densa no SNES fortemente influenciado pela escola ocidental.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Eye of the Beholder",
+      "reason_en": "Deep SNES PC-to-console RPG conversion steeped in classic Western fantasy rules.",
+      "reason_pt": "Conversão densa de RPG ocidental de PC para o SNES com regras tradicionais de fantasia.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Ultima - The False Prophet",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

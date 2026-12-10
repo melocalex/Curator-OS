@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Entertainment",
+  "genre": "Shoot'em Up",
+  "hook_en": "Blast waves of greedy mutants on live futuristic TV for cash, VCRs, and big money in Williams' frantic twin-stick mayhem.",
+  "hook_pt": "Fuzile hordas de mutantes em um programa de TV futurista valendo dinheiro e prêmios neste caos frenético estilo twin-stick.",
+  "id": "sega_super_smash_t_v",
+  "player_en": "Co-op fans love chaining frantic weapon drops and clearing packed arenas, though many tweak controller setups to mimic dual arcade sticks.",
+  "player_pt": "Fãs de modo cooperativo adoram emendar armas especiais e limpar arenas lotadas, muitas vezes usando dois controles ou botões direcionais para simular os dois manches.",
+  "pub": "Probe Entertainment",
+  "reception_en": "Praised as a faithful, fast-moving home port of Williams' 1990 arcade hit, capturing its dark humor and chaotic enemy swarms.",
+  "reception_pt": "Elogiado como uma conversão fiel e veloz do sucesso de fliperama da Williams de 1990, preservando o humor ácido e as enxurradas de inimigos.",
+  "sources": "Libretro DB · Wikipedia (Smash TV)",
+  "story_en": "Originally designed by Robotron: 2084 legend Eugene Jarvis and programmer Mark Turmell for Williams Electronics in 1990, Smash TV arrived on Sega Genesis as Super Smash T.V. via Probe Entertainment. Set in a satirical 1999 dystopian game show, contestants sprint through booby-trapped rooms grabbing cash, keys, and spread guns while dodging Mutoid Man's traps. Supporting two players simultaneously, it remains a pure adrenaline test of reflexes.",
+  "story_pt": "Criado originalmente por Eugene Jarvis (lenda de Robotron: 2084) e Mark Turmell para a Williams Electronics em 1990, Smash TV chegou ao Mega Drive como Super Smash T.V. pelas mãos da Probe Entertainment. Ambientado em um programa de auditório distópico e satírico em 1999, o jogo joga os participantes em salas armadilhadas atrás de dinheiro, chaves e armas pesadas. Com suporte simultâneo para dois jogadores, é um teste puro de reflexos.",
+  "trivia_en": "Because a standard Genesis pad lacks a second D-pad, players can map shooting directions to the face buttons or even plug in two controllers for true dual-pad arcade control.",
+  "trivia_pt": "Como o controle padrão do Mega Drive não tem dois direcionais, dá para mirar pelos botões de ação ou até usar dois controles por jogador para simular os dois manches do arcade.",
+  "x_to_y": [
+    {
+      "game": "Robotron: 2084",
+      "reason_en": "Eugene Jarvis's 1982 twin-stick blueprint that directly inspired Smash TV's relentless arena chaos.",
+      "reason_pt": "O clássico de 1982 de Eugene Jarvis que inspirou diretamente a ação frenética em arena de Smash TV.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mercs",
+      "reason_en": "Another explosive 16-bit Sega run-and-gun shooter packed with rapid fire and intense boss battles.",
+      "reason_pt": "Outro jogo de tiro intenso nos 16 bits da Sega repleto de ação contínua e chefes desafiadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Smash T.V.",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

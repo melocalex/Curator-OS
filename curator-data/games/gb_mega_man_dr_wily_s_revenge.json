@@ -1,0 +1,37 @@
+{
+  "dev": "Minakuchi Engineering",
+  "genre": "Platform",
+  "hook_en": "Blast through classic Robot Masters and face the mysterious Mega Man Killer Enker in the Blue Bomber's fierce Game Boy debut.",
+  "hook_pt": "Enfrente Robot Masters clássicos e o misterioso Enker na intensa estreia portátil do Mega Man no Game Boy.",
+  "id": "gb_mega_man_dr_wily_s_revenge",
+  "player_en": "Retro action fans respect its brisk boss rushes and classic chiptunes, while warning newcomers about its famously punishing difficulty.",
+  "player_pt": "Fãs de ação retrô respeitam sua sequência intensa de chefes e as músicas chiptune marcantes, mas alertam sobre sua dificuldade implacável.",
+  "pub": "Capcom",
+  "reception_en": "Praised at launch for faithfully translating Mega Man's tight NES run-and-gun feel onto the monochrome Game Boy screen.",
+  "reception_pt": "Elogiado no lançamento por transportar com fidelidade a precisão de ação e plataforma do Mega Man de NES para a tela monocromática do Game Boy.",
+  "release_date": "1991-07-26",
+  "sources": "Libretro DB · Wikipedia (Mega Man: Dr. Wily's Revenge) · Wikipedia PT",
+  "story_en": "Developed by Minakuchi Engineering and published by Capcom in 1991 (with Nintendo publishing in Europe), Dr. Wily's Revenge kicked off the five-game Rockman World handheld subseries. Rather than inventing eight new Robot Masters from scratch, it remixes bosses from Mega Man 1 and 2 before introducing Enker, the first original \"Mega Man Killer.\"",
+  "story_pt": "Desenvolvido pela Minakuchi Engineering e publicado pela Capcom em 1991 (com distribuição da Nintendo na Europa), Dr. Wily's Revenge deu início à sub-série portátil Rockman World. Em vez de criar oito chefes inéditos do zero, o jogo remixa Robot Masters de Mega Man 1 e 2 antes de apresentar Enker, o primeiro \"Mega Man Killer\" original.",
+  "trivia_en": "The game's tight screen space forced larger relative character sprites, making boss patterns notoriously intense compared to the NES originals.",
+  "trivia_pt": "A tela menor do Game Boy deixou os sprites proporcionalmente maiores, tornando os padrões dos chefes notoriamente mais intensos que nos jogos de NES.",
+  "x_to_y": [
+    {
+      "game": "Mega Man II",
+      "reason_en": "Continues the Game Boy Mega Man series with smoother balance and fresh stages.",
+      "reason_pt": "Dá sequência à série portátil de Mega Man com melhor equilíbrio e fases inéditas.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man Xtreme",
+      "reason_en": "Brings the fast-paced Mega Man X lineage to the Game Boy Color.",
+      "reason_pt": "Traz a linhagem acelerada de Mega Man X para o Game Boy Color.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "Mega Man - Dr. Wily's Revenge",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Epoch",
+  "genre": "Board Game / Party",
+  "hook_en": "Roll the dice with Doraemon and friends across whimsical boards packed with futuristic gadgets and minigames.",
+  "hook_pt": "Role os dados com Doraemon e sua turma em tabuleiros encantadores cheios de bugigangas futuristas e minigames.",
+  "id": "gba_machine_cat_board_game",
+  "player_en": "Fans of Japanese board games enjoy its lighthearted sugoroku pacing, colorful sprites, and charming Doraemon gadget cameo events.",
+  "player_pt": "Fãs de jogos de tabuleiro japoneses curtem o ritmo leve de sugoroku, os sprites coloridos e os eventos divertidos com as engenhocas do Doraemon.",
+  "pub": "Epoch",
+  "reception_en": "A Japan-exclusive release geared toward younger players and fans of the manga, remembered fondly as a cozy handheld party board game.",
+  "reception_pt": "Lançado exclusivamente no Japão para o público jovem e fãs do mangá, é lembrado com carinho como um jogo de tabuleiro portátil leve e acolhedor.",
+  "sources": "Catalog Title Mapping (Doraemon: Dokodemo Walker)",
+  "story_en": "Cataloged under a literal translation of Doraemon's Chinese nickname (\"Machine Cat\"), this entry corresponds to Doraemon: Dokodemo Walker for the Game Boy Advance. Developed and published by Epoch in 2002, it blends classic sugoroku board progression with quick minigames and signature secret gadgets. Players navigate themed maps alongside Nobita and the gang in a breezy, family-friendly format.",
+  "story_pt": "Catalogado sob uma tradução literal do apelido chinês de Doraemon (\"Gato Máquina\"), este título corresponde a Doraemon: Dokodemo Walker para Game Boy Advance. Desenvolvido e publicado pela Epoch em 2002, o jogo mistura progressão clássica de tabuleiro sugoroku com minigames rápidos e as icônicas bugigangas do futuro. Os jogadores percorrem mapas temáticos com Nobita e sua turma em uma aventura leve para toda a família.",
+  "trivia_en": "In Chinese-speaking regions, Doraemon was famously known as \"Machine Cat\" (Jiqi Mao) for decades before the official transliteration became standard.",
+  "trivia_pt": "Em regiões de língua chinesa, Doraemon ficou famoso durante décadas pelo apelido \"Gato Máquina\" antes de a transliteração oficial se tornar padrão.",
+  "x_to_y": [
+    {
+      "game": "Mario Party Advance",
+      "reason_en": "Offers a similar portable board-game structure driven by quick minigames and character charm.",
+      "reason_pt": "Oferece uma estrutura portátil parecida de tabuleiro movida a minigames rápidos e carisma dos personagens.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Momotaro Dentetsu G: Gold Deck o Tsukure!",
+      "reason_en": "Another Japan-exclusive GBA digital board game built around strategic dice rolls and event spaces.",
+      "reason_pt": "Outro tabuleiro digital japonês exclusivo do GBA focado em jogadas estratégicas de dados e casas de eventos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Machine cat board game",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

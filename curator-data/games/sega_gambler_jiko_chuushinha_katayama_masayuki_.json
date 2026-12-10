@@ -1,0 +1,36 @@
+{
+  "dev": "Game Arts",
+  "genre": "Board",
+  "hook_en": "Test your Riichi mahjong instincts against eccentric manga rivals in Game Arts' Japan-exclusive Mega Drive dojo.",
+  "hook_pt": "Teste seus instintos no mahjong Riichi contra rivais excêntricos dos mangás neste título japonês exclusivo da Game Arts para Mega Drive.",
+  "id": "sega_gambler_jiko_chuushinha_katayama_masayuki_",
+  "player_en": "Import board-game fans enjoy its humorous character caricatures, fast tile pacing, and faithful Japanese Riichi mahjong rules.",
+  "player_pt": "Fãs de jogos de tabuleiro importados curtem as caricaturas bem-humoradas, o ritmo ágil das peças e as regras fiéis do mahjong Riichi japonês.",
+  "pub": "Game Arts",
+  "reception_en": "Well regarded among Japanese mahjong enthusiasts for Game Arts' polished interface and faithful adaptation of Katayama's hit comic.",
+  "reception_pt": "Bem visto entre entusiastas japoneses de mahjong pela interface caprichada da Game Arts e pela adaptação fiel do famoso mangá de Katayama.",
+  "sources": "Libretro DB",
+  "story_en": "Released exclusively in Japan in 1990 by Game Arts, Gambler Jiko Chuushinha: Katayama Masayuki no Mahjong Doujou adapts the beloved mahjong manga by Masayuki Katayama. Players challenge a lineup of quirky personalities across tournament and training dojo modes, learning hand combinations and reading opponents' discards.",
+  "story_pt": "Lançado exclusivamente no Japão em 1990 pela Game Arts, Gambler Jiko Chuushinha: Katayama Masayuki no Mahjong Doujou adapta o popular mangá de mahjong de Masayuki Katayama. O jogador enfrenta um elenco de personalidades excêntricas em torneios e no modo dojo, praticando combinações e lendo os descartes dos rivais.",
+  "trivia_en": "Game Arts turned Gambler Jiko Chuushinha into a long-running digital mahjong franchise across Japanese home computers, Mega Drive, Mega-CD, and Super Famicom.",
+  "trivia_pt": "A Game Arts transformou Gambler Jiko Chuushinha em uma franquia duradoura de mahjong digital para computadores japoneses, Mega Drive, Mega-CD e Super Famicom.",
+  "x_to_y": [
+    {
+      "game": "Gambler Jiko Chuushinha 2 (Mega-CD)",
+      "reason_en": "Direct Mega-CD follow-up expanding the series with voiced cutscenes.",
+      "reason_pt": "Continuação direta para Mega-CD que expande a série com cenas dubladas.",
+      "type": "series"
+    },
+    {
+      "game": "Mahjong Cop Ryuu: Shiro Ookami no Yabou",
+      "reason_en": "Another early Japan-only Mega Drive mahjong title with strong personality.",
+      "reason_pt": "Outro título japonês de mahjong no Mega Drive com bastante personalidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Gambler Jiko Chuushinha - Katayama Masayuki no Mahjong Doujou",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

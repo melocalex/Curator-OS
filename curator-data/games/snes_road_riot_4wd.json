@@ -1,0 +1,36 @@
+{
+  "dev": "Equilibrium",
+  "genre": "Racing",
+  "hook_en": "Strap into twin-turbo desert buggies, fire nose-mounted cannons, and tear across global Mode 7 tracks in Atari's arcade racer.",
+  "hook_pt": "Pilote buggies turbinados, dispare canhões frontais e acelere por pistas globais em Mode 7 nesta conversão do arcade da Atari.",
+  "id": "snes_road_riot_4wd",
+  "player_en": "Arcade racing fans enjoy its split-screen two-player combat and bumpy dune jumps, though the SNES port's choppy draw distance shows its age.",
+  "player_pt": "Fãs de corrida arcade curtem o combate em tela dividida para dois jogadores e os saltos nas dunas, embora o horizonte recortado do port de SNES mostre a idade.",
+  "pub": "THQ",
+  "reception_en": "While the 1991 arcade cabinet impressed with twin steering-yoke action, the 1992 SNES edition received middling reviews for pared-back visuals and stiff handling.",
+  "reception_pt": "Enquanto o fliperama de 1991 impressionava com dois volantes, a edição de SNES de 1992 recebeu notas medianas pelos gráficos simplificados e dirigibilidade rígida.",
+  "sources": "Libretro DB · Wikipedia (Road Riot 4WD)",
+  "story_en": "Originally developed by Atari Games for arcades in 1991, Road Riot 4WD was ported to the Super NES in 1992 by Equilibrium and published by THQ. Players race weaponized off-road buggies across twelve international dirt circuits—from Baja California to Egypt—blasting rival drivers, dodging landmines, and scooping up cash prizes.",
+  "story_pt": "Criado originalmente pela Atari Games para os fliperamas em 1991, Road Riot 4WD chegou ao Super NES em 1992 pela Equilibrium e pela THQ. O jogador pilota buggies armados por doze pistas de terra internacionais — da Baja California ao Egito — explodindo rivais, desviando de minas e coletando prêmios em dinheiro.",
+  "trivia_en": "Ports of Road Riot 4WD for the Sega Genesis and Atari Lynx were also developed at the time, though neither ever reached store shelves.",
+  "trivia_pt": "Conversões de Road Riot 4WD para Mega Drive e Atari Lynx também chegaram a ser produzidas na época, mas nenhuma delas foi lançada comercialmente.",
+  "x_to_y": [
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "The gold standard of split-screen Mode 7 combat racing on the Super NES.",
+      "reason_pt": "A referência máxima de corrida com combate em tela dividida e Mode 7 no Super NES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Off Road",
+      "reason_en": "Shares mud-slinging 4x4 buggy jumps, nitro boosts, and cash-based upgrades.",
+      "reason_pt": "Compartilha saltos na lama com buggies 4x4, turbo e melhorias compradas com prêmios.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Road Riot 4WD",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

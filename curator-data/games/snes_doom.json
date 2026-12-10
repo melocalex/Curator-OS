@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Shooter",
+  "hook_en": "Rip and tear through Martian hellscapes inside a red Super FX 2 cartridge in an ambitious 16-bit miracle port.",
+  "hook_pt": "Enfrente hordas infernais em Marte dentro de um cartucho vermelho com chip Super FX 2 neste port ambicioso de 16 bits.",
+  "id": "snes_doom",
+  "player_en": "Retro tech buffs marvel that Sculptured Software squeezed nearly every PC episode and weapon onto a 16-bit console without floor textures.",
+  "player_pt": "Fãs de tecnologia retrô se admiram com o feito da Sculptured Software ao encaixar quase todos os mapas e armas do PC em um console de 16 bits.",
+  "pub": "Ocean / Williams Entertainment",
+  "reception_en": "Admired in its day as a technical feat for bringing id Software's PC phenomenon to SNES owners, even with choppy framerate and low-res visuals.",
+  "reception_pt": "Admirado na época pelo feito técnico de levar o fenômeno de PC da id Software ao SNES, apesar da taxa de quadros baixa e resolução limitada.",
+  "sources": "Libretro DB · Historical archives",
+  "story_en": "Programmed by Randy Linden at Sculptured Software and published by Williams (and Ocean in Europe in 1996), SNES Doom did what many considered impossible on 16-bit hardware. Housed in a striking red cartridge packed with the upgraded Super FX 2 chip, it runs a custom Reality Engine built from scratch rather than an official id codebase. Despite lacking floor/ceiling textures and circle-strafing limitations, it includes almost every level from the original three PC episodes—and even XBAND modem deathmatch.",
+  "story_pt": "Programado por Randy Linden na Sculptured Software e lançado pela Williams (e pela Ocean na Europa em 1996), Doom no SNES realizou o que muitos achavam impossível nos 16 bits. Alojado em um marcante cartucho vermelho com o chip Super FX 2, o jogo usa um motor criado do zero em vez do código direto do PC. Mesmo sem texturas no chão e no teto e com resolução reduzida, traz quase todas as fases dos três episódios originais e uma trilha pesada adaptada para o chip de som da Sony.",
+  "trivia_en": "Lead programmer Randy Linden famously reverse-engineered the original Doom level behavior on his Amiga using custom tools because id Software did not provide a reference engine suited for the SNES.",
+  "trivia_pt": "O programador Randy Linden desenvolveu ferramentas próprias no Amiga para recriar o comportamento de Doom do zero no SNES sem depender do motor original de PC.",
+  "x_to_y": [
+    {
+      "game": "Wolfenstein 3D",
+      "reason_en": "id Software's earlier FPS pioneer also brought to the SNES with heavy 16-bit adaptations.",
+      "reason_pt": "O pioneiro anterior da id Software também adaptado com adaptações curiosas para o SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Star Fox",
+      "reason_en": "Showcases Nintendo's original Super FX chip pushing 3D boundaries on the Super Nintendo.",
+      "reason_pt": "Mostra o chip Super FX original rompendo barreiras 3D no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Doom",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

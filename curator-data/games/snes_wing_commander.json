@@ -1,0 +1,36 @@
+{
+  "dev": "Origin Systems",
+  "genre": "Simulation",
+  "hook_en": "Strap into a Terran cockpit and defend humanity from the Kilrathi in Chris Roberts' cinematic space sim.",
+  "hook_pt": "Entre na cabine de um caça espacial e enfrente os Kilrathi no simulador cinematográfico de Chris Roberts.",
+  "id": "snes_wing_commander",
+  "player_en": "Players admire the ambition of squeezing a sprawling PC space opera onto a 16-bit cartridge, even with choppy framerates during heavy dogfights.",
+  "player_pt": "Jogadores admiram a ousadia de adaptar uma ópera espacial de PC para um cartucho de 16 bits, mesmo com quedas de quadros nos combates mais intensos.",
+  "pub": "Mindscape",
+  "reception_en": "Well received for faithful branching missions, ship-carrier banter, and impressive scaled sprites, though the SNES CPU struggled under intense space battles.",
+  "reception_pt": "Bem recebido pelas missões ramificadas fiéis ao original, diálogos no porta-aviões e sprites escalonados, embora o processador do SNES sofresse em batalhas cheias.",
+  "sources": "Libretro DB · Wikipedia (Wing Commander (video game))",
+  "story_en": "Originally created by Chris Roberts at Origin Systems for MS-DOS in 1990, Wing Commander revolutionized PC gaming with cinematic storytelling and dynamic mission trees. Mindscape brought the space-combat classic to the Super Nintendo in 1992-1993, translating the Vega Sector campaign and Tiger's Claw crew interactions to console controls. Players pilot four different starfighters across branching paths where victory or failure reshapes the war against the feline Kilrathi Empire.",
+  "story_pt": "Criado por Chris Roberts na Origin Systems para MS-DOS em 1990, Wing Commander revolucionou os jogos de PC com narrativa cinematográfica e campanhas dinâmicas. A Mindscape trouxe o clássico para o Super Nintendo em 1992-1993, adaptando a campanha do Setor Vega e as interações a bordo da nave Tiger's Claw para o controle do console. O jogador pilota quatro caças diferentes em rotas ramificadas em que cada sucesso ou fracasso altera o rumo da guerra contra o Império Kilrathi.",
+  "trivia_en": "Wing Commander was one of the rare PC-born space flight sims to receive a direct 16-bit Nintendo cartridge port without an enhancement chip.",
+  "trivia_pt": "Wing Commander foi um dos raros simuladores espaciais nascidos no PC a ganhar uma conversão direta para cartucho de 16 bits sem chip extra de aceleração.",
+  "x_to_y": [
+    {
+      "game": "Wing Commander - The Secret Missions",
+      "reason_en": "Standalone SNES expansion campaign continuing the war against the Kilrathi.",
+      "reason_pt": "Expansão independente de SNES que continua a guerra contra os Kilrathi.",
+      "type": "series"
+    },
+    {
+      "game": "Star Fox",
+      "reason_en": "Fast-paced 3D space dogfighting tailored directly to SNES hardware.",
+      "reason_pt": "Combate espacial 3D veloz projetado diretamente para o hardware do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Wing Commander",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

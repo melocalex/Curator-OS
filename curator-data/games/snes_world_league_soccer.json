@@ -1,0 +1,36 @@
+{
+  "dev": "C-Lab",
+  "genre": "Sports",
+  "hook_en": "Play early 16-bit international soccer with vertical pitch scrolling, weather effects, and crisp passing.",
+  "hook_pt": "Dispute partidas iniciais de futebol em 16 bits com campo vertical, clima variável e passes ágeis.",
+  "id": "snes_world_league_soccer",
+  "player_en": "Early SNES owners fondly recall its clean vertical view and rainy-pitch physics, though later Konami soccer games quickly eclipsed it.",
+  "player_pt": "Jogadores da primeira fase do SNES lembram com carinho da visão vertical limpa e da bola escorregando na chuva, antes da chegada dos clássicos da Konami.",
+  "pub": "Mindscape",
+  "reception_en": "Well liked in 1992 as one of the SNES's earliest playable soccer titles, commended for snappy passing and solid multiplayer matches.",
+  "reception_pt": "Bem visto em 1992 como um dos primeiros jogos de futebol jogáveis do SNES, elogiado pelos passes rápidos e boas partidas para dois.",
+  "sources": "Libretro DB · Wikipedia (World League Soccer)",
+  "story_en": "Developed by Japanese studio C-Lab—originally published in Japan as Pro Soccer in 1991—Mindscape brought World League Soccer to Western SNES players in 1992. Taking an overhead vertical-scrolling viewpoint, it lets players guide national teams through friendly matches, leagues, and championship cups with selectable weather like rain and snow. Slide tackles, banana kicks, and diving headers gave early 16-bit adopters a brisk alternative to top-down Amiga kickabouts.",
+  "story_pt": "Desenvolvido pelo estúdio japonês C-Lab — lançado originalmente no Japão como Pro Soccer em 1991 —, World League Soccer chegou ao ocidente pela Mindscape em 1992. Com câmera vertical vista de cima, permite comandar seleções em amistosos, ligas e copas com chuva ou neve afetando o gramado. Carrinhos, chutes com efeito e cabeceios deram aos donos iniciais do SNES uma boa alternativa de futebol.",
+  "trivia_en": "In Japan, the game released in September 1991—making it one of the very first soccer titles ever released on the Super Famicom.",
+  "trivia_pt": "No Japão, o jogo saiu em setembro de 1991, figurando entre os primeiríssimos títulos de futebol do Super Famicom.",
+  "x_to_y": [
+    {
+      "game": "Super Soccer",
+      "reason_en": "Another foundational 1991-1992 vertical-scrolling SNES soccer classic.",
+      "reason_pt": "Outro clássico fundador do futebol vertical no SNES entre 1991 e 1992.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Formation Soccer",
+      "reason_en": "Shares the brisk Japanese early-90s vertical pitch style.",
+      "reason_pt": "Compartilha o estilo japonês veloz de gramado vertical do início dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "World League Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "GTE Entertainment",
+  "genre": "Sports",
+  "hook_en": "Take it to the blacktop in gritty 1-on-1 street basketball with attitude-heavy characters and arcade dunks.",
+  "hook_pt": "Encare o asfalto no basquete de rua um contra um com personagens cheios de atitude e enterradas estilo arcade.",
+  "id": "snes_street_sports_jammit",
+  "player_en": "Retro players remember Jammit as an offbeat 1990s slice of MTV-era attitude—quirky digitized trash-talk and simple pick-up-and-play streetball rules.",
+  "player_pt": "Jogadores retrô lembram de Jammit como um retrato curioso da era MTV nos anos 1990, com provocações digitalizadas e regras simples de basquete de rua.",
+  "pub": "GTE Entertainment",
+  "reception_en": "Received mixed-to-poor reviews in 1994; critics liked the streetball visuals and character voice samples, but felt one-on-one gameplay grew repetitive next to NBA Jam.",
+  "reception_pt": "Recebeu críticas de mistas a fracas em 1994; o visual urbano e as falas digitalizadas chamaram atenção, mas o duelo um contra um soou repetitivo perto de NBA Jam.",
+  "sources": "Libretro DB",
+  "story_en": "Published by GTE Entertainment in 1994 under its Street Sports umbrella, Jammit strips basketball down to raw one-on-one half-court duels across graffiti-lined urban courts. Players pick from three colorful street characters—Slade, Chill, and Roxy—each boasting distinct speed, shooting, and dunking stats, plus voiced trash-talk quips. Matches revolve around tough steals, alley-oop style slams, and winning sets to 21.",
+  "story_pt": "Publicado pela GTE Entertainment em 1994 sob o selo Street Sports, Jammit reduz o basquete a duelos diretos de um contra um em meias-quadras urbanas grafitadas. É possível escolher entre três personagens estilizados — Slade, Chill e Roxy — com atributos próprios de velocidade, arremesso e enterrada, além de provocações faladas. As partidas giram em torno de roubos de bola, tocos e séries até 21 pontos.",
+  "trivia_en": "GTE Entertainment released Jammit across SNES, Sega Genesis, and 3DO, with the 3DO version leaning heavily into full-motion video cutscenes of the three streetballers.",
+  "trivia_pt": "A GTE Entertainment lançou Jammit para SNES, Mega Drive e 3DO, sendo que a edição de 3DO apostava pesado em cenas filmadas em FMV com os três atletas.",
+  "x_to_y": [
+    {
+      "game": "Street Hockey '95",
+      "reason_en": "GTE's companion Street Sports release swapping blacktop hoops for urban roller hockey.",
+      "reason_pt": "O título parceiro da linha Street Sports da GTE, trocando a cesta pelo hóquei de patins urbano.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Jam",
+      "reason_en": "The explosive 2-on-2 arcade basketball king of 1990s living rooms.",
+      "reason_pt": "O rei explosivo do basquete arcade dois contra dois nas salas dos anos 1990.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Street Sports - Jammit",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Rare",
+  "genre": "Platformer",
+  "hook_en": "Dixie and Kiddy Kong pilot hovercrafts and solve Brothers Bear quests across a twilight-era SNES showcase.",
+  "hook_pt": "Dixie e Kiddy Kong pilotam hovercrafts e ajudam os Irmãos Ursos em uma despedida brilhante da era SNES.",
+  "id": "snes_donkey_kong_country_3",
+  "player_en": "Players praise its bold stage gimmicks—from upside-down controls to racing sawblades—and rewarding overworld secrets.",
+  "player_pt": "Jogadores elogiam as ideias criativas de cada fase — como controles invertidos e fugas de serras — e a exploração recompensadora do mapa.",
+  "pub": "Nintendo",
+  "reception_en": "Warmly received as a rich, inventive swan song for the SNES, though arriving in the shadow of the Nintendo 64 launch.",
+  "reception_pt": "Bem recebido como uma despedida rica e inventiva do Super Nintendo, ainda que lançado já à sombra do Nintendo 64.",
+  "sources": "Libretro DB · Wikipedia (Donkey Kong Country 3)",
+  "story_en": "Released in late 1996 when the Nintendo 64 was already hitting store shelves, Donkey Kong Country 3: Dixie Kong's Double Trouble! squeezed every last drop of color and detail from the SNES. When both Donkey and Diddy vanish, Dixie teams up with towering baby cousin Kiddy Kong to explore the lakeside Northern Kremisphere. Upgrading boats and gyrocopters on the world map lets players uncover hidden Banana Birds and confront Baron K. Roolenstein.",
+  "story_pt": "Lançado no fim de 1996 quando o Nintendo 64 já chegava às lojas, Donkey Kong Country 3: Dixie Kong's Double Trouble! extraiu até a última gota de visual do Super Nintendo. Com Donkey e Diddy desaparecidos, Dixie se junta ao robusto bebê Kiddy Kong para explorar lagos, fábricas e montanhas do Hemisfério Norte. Barcos e veículos melhoráveis no mapa revelam segredos dos Irmãos Ursos, Pássaros Banana e o duelo final contra Baron K. Roolenstein.",
+  "trivia_en": "Eveline Novakovic (then Fischer) composed the majority of DKC3's atmospheric SNES soundtrack, with David Wise contributing only a handful of tracks due to other projects.",
+  "trivia_pt": "Eveline Novakovic (então Fischer) compôs a maior parte da trilha atmosférica de DKC3 no SNES, enquanto David Wise assinou apenas algumas faixas por estar envolvido em outros projetos.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Country 2: Diddy's Kong Quest",
+      "reason_en": "The darker 1995 middle chapter that elevated Dixie Kong to stardom.",
+      "reason_pt": "O capítulo anterior de 1995 que alçou Dixie Kong ao estrelato.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "Where Rare's iconic 16-bit Kong trilogy first roared to life in 1994.",
+      "reason_pt": "Onde a trilogia icônica da Rare começou em 1994.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby Super Star",
+      "reason_en": "Another powerhouse 1996 SNES platformer proving the 16-bit console still thrived alongside 3D rivals.",
+      "reason_pt": "Outro colosso de plataforma de 1996 que provou a força do SNES frente à geração 3D.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

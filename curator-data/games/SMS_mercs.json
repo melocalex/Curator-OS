@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex",
+  "genre": "Shooter",
+  "hook_en": "Storm war-torn Zutula in Capcom's vertical run-and-gun powerhouse, hijacking enemy tanks and blazing through heavy artillery.",
+  "hook_pt": "Invada a ilha de Zutula no clássico de corrida e tiro vertical da Capcom, roubando tanques inimigos sob fogo pesado.",
+  "id": "SMS_mercs",
+  "player_en": "Run-and-gun fans praise how well the 8-bit conversion captures the frantic firepower and drivable jeeps, despite missing arcade co-op.",
+  "player_pt": "Fãs de tiro elogiam como a conversão 8-bits preservou o poder de fogo frenético e os veículos dirigíveis, apesar da falta do cooperativo.",
+  "pub": "Sega",
+  "reception_en": "Welcomed as a faithful single-player Master System port of Capcom's 1990 coin-op, keeping the explosive pacing and heavy boss battles intact.",
+  "reception_pt": "Bem recebido como um port fiel para um jogador do fliperama da Capcom de 1990, mantendo o ritmo explosivo e os chefões pesados.",
+  "sources": "Libretro DB · Wikipedia (Mercs)",
+  "story_en": "Released in Japanese arcades as Senjō no Ōkami II—the direct sequel to 1985's Commando—Mercs was converted for the Master System by Tiertex and published by Sega. Players drop behind enemy lines to rescue a kidnapped former president, swapping between spread shots, flamethrowers, and rockets while commandeering armored jeeps and speedboats.",
+  "story_pt": "Lançado nos fliperamas japoneses como Senjō no Ōkami II—sequência direta de Commando (1985)—Mercs chegou ao Master System pela Tiertex e Sega. O jogador salta atrás das linhas inimigas para resgatar um ex-presidente sequestrado, alternando escopetas, lança-chamas e bazucas enquanto pilota jipes blindados e lanchas.",
+  "trivia_en": "Hopping inside enemy tanks and boats doesn't just boost your firepower—it acts as extra armor that absorbs hits before blowing up!",
+  "trivia_pt": "Entrar em tanques e barcos inimigos não só multiplica seu poder de fogo, mas também serve como blindagem extra contra tiros!",
+  "x_to_y": [
+    {
+      "game": "Ashura (SMS)",
+      "reason_en": "Earlier Sega Master System vertical run-and-gun offering two-player jungle shooting action.",
+      "reason_pt": "Outro clássico de tiro vertical no Master System com modo cooperativo para dois jogadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Time Soldiers (SMS)",
+      "reason_en": "Delivers relentless top-down arcade gunplay across wildly shifting battlefields.",
+      "reason_pt": "Entrega tiroteio arcade incessante com visão aérea por campos de batalha variados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Mercs",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

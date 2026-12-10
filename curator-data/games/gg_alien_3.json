@@ -1,0 +1,42 @@
+{
+  "dev": "Probe Software",
+  "genre": "Platform",
+  "hook_en": "Armed with a pulse rifle and motion tracker, rescue Fiorina 161 prisoners before the Xenomorphs swarm.",
+  "hook_pt": "Armado com rifle de pulso e sensor de movimento, resgate os prisioneiros de Fiorina 161 antes que os Xenomorfos tomem conta.",
+  "id": "gg_alien_3",
+  "player_en": "Handheld action fans praise its tense claustrophobic atmosphere and faithful sound effects, though many note the strict mission timers demand careful route memorization.",
+  "player_pt": "Fãs de ação portátil elogiam a atmosfera claustrofóbica e os efeitos sonoros fiéis, embora destaquem que o relógio apertado exige memorizar bem os caminhos.",
+  "pub": "Arena Entertainment",
+  "reception_en": "Critics praised Probe Software's ability to squeeze dark sci-fi tension and responsive run-and-gun action onto the small Game Gear screen, despite occasional screen-crunch visibility issues.",
+  "reception_pt": "A crítica elogiou a capacidade da Probe Software de levar tensão sci-fi e ação run-and-gun responsiva à tela pequena do Game Gear, apesar de limitações pontuais de visibilidade.",
+  "sources": "Libretro DB · Wikipedia (Alien 3 (video game))",
+  "story_en": "Developed by Probe Software and published by Arena Entertainment, Alien 3 adapts the 1992 film into a gritty run-and-gun action platformer for Sega's handheld. Players navigate maze-like prison corridors, weld doors shut, and hunt down trapped inmates using a pulse rifle, grenade launcher, and flamethrower. Keeping an eye on the motion tracker is essential as Xenomorphs burst from air ducts while the countdown clock ticks away.",
+  "story_pt": "Desenvolvido pela Probe Software e publicado pela Arena Entertainment, Alien 3 adapta o filme de 1992 para um jogo de plataforma e tiro sombrio no portátil da Sega. O jogador explora corredores labirínticos da colônia penal, sela portas com maçarico e resgata prisioneiros usando rifle de pulso, lança-granadas e lança-chamas. Acompanhar o sensor de movimento é vital enquanto os Xenomorfos surgem dos dutos de ar contra o tempo.",
+  "trivia_en": "Because the film featured almost no traditional firearms, Probe Software took creative liberties by equipping Ellen Ripley with heavy Colonial Marine weaponry from Aliens.",
+  "trivia_pt": "Como o filme quase não mostrava armas de fogo tradicionais, a Probe Software tomou a liberdade criativa de equipar Ellen Ripley com o arsenal pesado dos Fuzileiros Coloniais de Aliens.",
+  "x_to_y": [
+    {
+      "game": "RoboCop Versus The Terminator (Game Gear)",
+      "reason_en": "Gritty 1990s sci-fi run-and-gun action with heavy firepower and dark industrial stages.",
+      "reason_pt": "Ação run-and-gun sci-fi dos anos 90 com arsenal pesado e fases industriais sombrias.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Alien 3 (Mega Drive)",
+      "reason_en": "Experience Probe Software's larger 16-bit blueprint of the same tense rescue-and-escape formula.",
+      "reason_pt": "Confira o projeto maior em 16-bit da própria Probe Software com a mesma fórmula tensa de resgate.",
+      "type": "series"
+    },
+    {
+      "game": "Alien Syndrome (Game Gear)",
+      "reason_en": "Another Sega handheld alien-hunting rescue mission built around ticking countdowns.",
+      "reason_pt": "Outra missão espacial de resgate no portátil da Sega guiada por contagens regressivas tensas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Alien 3",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

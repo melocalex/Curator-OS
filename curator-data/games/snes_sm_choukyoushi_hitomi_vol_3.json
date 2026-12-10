@@ -1,0 +1,37 @@
+{
+  "dev": "EJ Corporation",
+  "genre": "Adult",
+  "hook_en": "The 1995 third numbered volume in EJ Corporation's unlicensed Super Famicom adult visual novel series.",
+  "hook_pt": "O terceiro volume numerado de 1995 da série não licenciada de visual novels adultas da EJ Corporation no Super Famicom.",
+  "id": "snes_sm_choukyoushi_hitomi_vol_3",
+  "player_en": "Maintained in preservation archives alongside earlier volumes, Vol. 3 represents the late-era continuation of unofficial Super Famicom visual novels.",
+  "player_pt": "Mantido em acervos de preservação ao lado dos volumes anteriores, o Vol. 3 representa a continuidade tardia das visual novels não oficiais no Super Famicom.",
+  "pub": "EJ Corporation",
+  "reception_en": "Distributed exclusively through underground unlicensed channels in 1995, Volume 3 went unreviewed by Japanese and international gaming magazines.",
+  "reception_pt": "Distribuído exclusivamente em circuitos paralelos não licenciados em 1995, o Volume 3 não foi avaliado por revistas de videogame japonesas ou internacionais.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Super Famicom Unlicensed Preservation Archives",
+  "story_en": "Released in 1995, SM Choukyoushi Hitomi Vol. 3 marked the third numbered installment in EJ Corporation's unlicensed Super Famicom visual novel lineup. Built around the same menu-driven text interface and still pixel-art illustrations as Volumes 1 and 2, it was distributed for copier hardware at a time when CD-ROM consoles were rapidly overtaking the 16-bit market.",
+  "story_pt": "Lançado em 1995, SM Choukyoushi Hitomi Vol. 3 marcou o terceiro capítulo numerado da linha não licenciada de visual novels da EJ Corporation no Super Famicom. Construído sobre a mesma interface de menus em texto e ilustrações estáticas em pixel art dos Volumes 1 e 2, foi distribuído para aparelhos copiadores em uma fase em que os consoles de CD-ROM já avançavam sobre os 16 bits.",
+  "trivia_en": "Volume 3 arrived in the same 1995 window as the side-story Bangai Hen, showing EJ Corporation's brisk output before shifting toward its final 1997 release.",
+  "trivia_pt": "O Volume 3 saiu na mesma janela de 1995 do derivado Bangai Hen, mostrando o ritmo acelerado de produção da EJ Corporation antes do encerramento em 1997.",
+  "x_to_y": [
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 2",
+      "reason_en": "The preceding chapter in EJ Corporation's numbered Super Famicom series.",
+      "reason_pt": "O capítulo anterior da série numerada da EJ Corporation no Super Famicom.",
+      "type": "series"
+    },
+    {
+      "game": "SM Choukyoushi Hitomi - Bangai Hen 2 - Maki no Love Love Panic",
+      "reason_en": "The final 1997 spin-off wrapping up the unlicensed Super Famicom Hitomi line.",
+      "reason_pt": "O derivado final de 1997 que encerrou a linha não licenciada Hitomi no Super Famicom.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "SM Choukyoushi Hitomi Vol. 3",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

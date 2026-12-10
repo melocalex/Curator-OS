@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Action / Adventure",
+  "hook_en": "An obscure regional catalog entry hinting at stealthy thief-themed handheld adventures on GBA.",
+  "hook_pt": "Uma entrada obscura de catálogo regional que remete a aventuras furtivas temáticas de ladrões no GBA.",
+  "id": "gba_thief_wu_youwei",
+  "player_en": "Retro archivists catalog entries like this when documenting fan-translated or multi-cart Asian GBA compilation lists.",
+  "player_pt": "Arquivistas retrô registram entradas assim ao documentar listas asiáticas de compilações e traduções amadoras de GBA.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception is documented under this translated catalog title.",
+  "reception_pt": "Não há recepção crítica documentada para este título traduzido de catálogo.",
+  "release_date": "",
+  "sources": "Retro Catalog Listing (Unverified Regional Title)",
+  "story_en": "\"Thief Wu Youwei\" appears in translated Chinese-to-English GBA ROM catalogs without confirmed developer, publisher, or release year records. Its name reflects a literal or phonetic rendering of an Asian-region localization or bootleg/compilation title whose underlying commercial release cannot be verified from the listing alone.",
+  "story_pt": "\"Thief Wu Youwei\" aparece em catálogos de ROMs traduzidos do chinês para o inglês sem registro confirmado de estúdio, publicadora ou ano de lançamento. O nome reflete uma tradução literal ou fonética de alguma localização asiática ou compilação cujo título comercial exato não pode ser verificado apenas pela listagem.",
+  "trivia_en": "Machine-translated ROM lists from the early 2000s often preserved character names phonetically while translating words like \"Thief\" literally.",
+  "trivia_pt": "Listas de ROMs traduzidas automaticamente nos anos 2000 costumavam manter nomes próprios de forma fonética enquanto traduziam termos como \"Thief\" ao pé da letra.",
+  "x_to_y": [
+    {
+      "game": "Kaitou! Lupin Sansei",
+      "reason_en": "Handheld caper action centered around classic anime master-thief escapades.",
+      "reason_pt": "Ação portátil centrada nas peripécias de um clássico ladrão mestre dos animes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Carmen Sandiego: The Secret of the Stolen Drums",
+      "reason_en": "Globe-trotting thief-chasing adventure on consoles and handhelds of the era.",
+      "reason_pt": "Aventura de perseguição a ladrões ao redor do mundo típica daquela geração.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Thief Wu Youwei",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

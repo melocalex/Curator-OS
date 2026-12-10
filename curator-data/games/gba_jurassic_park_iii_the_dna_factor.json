@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment",
+  "genre": "Platform",
+  "hook_en": "Jump past prehistoric predators and splice dinosaur DNA in Konami's side-scrolling JP3 opener!",
+  "hook_pt": "Salte por predadores pré-históricos e combine DNA de dinossauros na abertura lateral da série JP3 no GBA!",
+  "id": "gba_jurassic_park_iii_the_dna_factor",
+  "player_en": "Retro platform fans appreciate its clean 2D pixel art and clever DNA-puzzle mechanic between action stages.",
+  "player_pt": "Fãs de plataforma retrô curtem a arte em pixels 2D caprichada e o quebra-cabeça criativo de DNA entre as fases de ação.",
+  "pub": "Konami",
+  "reception_en": "Received fair-to-positive early GBA marks for brisk side-scrolling action and an inventive genetic mini-game.",
+  "reception_pt": "Recebeu notas razoáveis a positivas no início do GBA pela ação lateral ágil e pelo criativo minijogo genético.",
+  "sources": "Libretro DB · Wikipedia (Jurassic Park III: Park Builder)",
+  "story_en": "Launching first in Konami's 2001 Jurassic Park III handheld trio, The DNA Factor is a classic side-scrolling action-platformer. Exploring prehistoric ruins and jungle outposts, players gather scattered genetic fragments and complete puzzle sequences to reconstruct dinosaur DNA while dodging raptors and pteranodons.",
+  "story_pt": "Abrindo o trio de 2001 da Konami baseado em Jurassic Park III no GBA, The DNA Factor é um jogo clássico de ação e plataforma lateral. Explorando ruínas e postos avançados na selva, você coleta fragmentos genéticos e resolve quebra-cabeças para reconstruir o DNA dos dinossauros enquanto desvia de raptores e pteranodontes.",
+  "trivia_en": "Its Japanese release was titled Jurassic Park III: Kyouryuu ni Aou! (\"Let's Meet the Dinosaurs!\"), emphasizing its playful explorer tone.",
+  "trivia_pt": "No Japão foi lançado como Jurassic Park III: Kyouryuu ni Aou! (\"Vamos Conhecer os Dinossauros!\"), reforçando o clima leve de expedição.",
+  "x_to_y": [
+    {
+      "game": "Jurassic Park III: Park Builder",
+      "reason_en": "The management-sim follow-up in Konami's 2001 GBA trilogy.",
+      "reason_pt": "A sequência de gerenciamento na trilogia de 2001 da Konami no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Jurassic Park III: Island Attack",
+      "reason_en": "Completes the trilogy with isometric survival action starring Dr. Alan Grant.",
+      "reason_pt": "Completa a trilogia com ação isométrica de sobrevivência estrelada pelo Dr. Alan Grant.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Jurassic Park III - The DNA Factor",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

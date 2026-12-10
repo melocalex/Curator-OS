@@ -1,0 +1,36 @@
+{
+  "dev": "Kalisto",
+  "genre": "Action",
+  "hook_en": "Swing on ropes, toss fireballs, and smash barriers as Pac-Man leaps back into his own nostalgic 1980s past!",
+  "hook_pt": "Balance em cordas, lance bolas de fogo e quebre barreiras enquanto Pac-Man salta de volta ao seu próprio passado dos anos 80!",
+  "id": "snes_pac_in_time",
+  "player_en": "Fans of clever puzzle-platformers enjoy its grappling-hook physics and tool switching, noting its European Amiga/PC roots right away.",
+  "player_pt": "Fãs de plataforma com quebra-cabeças curtem a física do gancho e a troca de ferramentas, notando logo suas raízes europeias de Amiga e PC.",
+  "pub": "Namco",
+  "reception_en": "Received positively as an inventive, playful platformer whose puzzle-driven level design stood out from standard Pac-Man spin-offs.",
+  "reception_pt": "Bem recebido como um plataforma inventivo e divertido, cujo desenho de fases focado em puzzles fugia dos derivados comuns de Pac-Man.",
+  "sources": "Libretro DB · Wikipedia (Pac-In-Time)",
+  "story_en": "Developed by French studio Atreid Concept (Kalisto) and published by Namco for SNES (1994/1995), Pac-In-Time casts the yellow hero back to 1975 by the Ghost Witch's spell. Across 50 maze-like stages, Pac-Man switches between four special tools—a grappling rope, fireball shooter, block-crushing hammer, and swimming gear—to collect power pellets and open the exit gate. Its mix of momentum-based swinging and careful puzzle routing gives it a distinct Euro-platformer rhythm.",
+  "story_pt": "Desenvolvido pelo estúdio francês Atreid Concept (Kalisto) e publicado pela Namco no SNES (1994/1995), Pac-In-Time joga o herói amarelo de volta a 1975 por um feitiço da Bruxa dos Fantasmas. Por 50 fases em estilo labirinto, Pac-Man alterna entre quatro ferramentas — corda com gancho, bola de fogo, martelo e equipamento de nado — para coletar pastilhas e abrir o portal de saída. A mistura de balanço com física e rotas de puzzle garante um ritmo único.",
+  "trivia_en": "Pac-In-Time is actually an official Pac-Man conversion of Atreid Concept's 1993 computer puzzle-platformer Fury of the Furries.",
+  "trivia_pt": "Pac-In-Time é na verdade uma conversão oficial com o Pac-Man do jogo de computador Fury of the Furries, lançado pela própria Atreid Concept em 1993.",
+  "x_to_y": [
+    {
+      "game": "Pac-Man 2: The New Adventures",
+      "reason_en": "Fellow 16-bit Pac-Man experiment that completely breaks away from arcade mazes.",
+      "reason_pt": "Outro experimento de Pac-Man nos 16 bits que foge completamente dos labirintos arcade.",
+      "type": "series"
+    },
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Shares puzzle-first side-scrolling platforming built around switching tools and abilities.",
+      "reason_pt": "Compartilha fases laterais focadas em raciocínio e alternância constante de habilidades.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pac-In-Time",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

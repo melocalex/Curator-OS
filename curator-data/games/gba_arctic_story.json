@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "Journey across frozen expanses in an elusive Game Boy Advance catalog entry born from translated international ROM archives.",
+  "hook_pt": "Atravesse paisagens congeladas em um misterioso título de Game Boy Advance preservado em catálogos internacionais traduzidos.",
+  "id": "gba_arctic_story",
+  "player_en": "Handheld archivists mainly track this title when cataloging regional GBA releases and literal Chinese-to-English ROM translations, noting its connection to mid-2000s polar adventure releases.",
+  "player_pt": "Arquivistas de portáteis costumam registrar este título ao mapear lançamentos regionais de GBA e traduções literais do chinês para o inglês, associando-o às aventuras polares de meados dos anos 2000.",
+  "pub": "Unknown",
+  "reception_en": "No verified contemporary critic scores are attached to this specific catalog title due to its unconfirmed regional metadata.",
+  "reception_pt": "Não há notas verificadas da crítica associadas especificamente a este registro de catálogo devido à ausência de metadados regionais confirmados.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Arctic Story is an obscure Game Boy Advance catalog entry whose English name stems from a literal translation of a regional Asian ROM listing. Titles under this phrasing typically refer to polar-themed platformers or family adventures on the handheld, though its exact studio and release build remain unverified in the provided metadata.",
+  "story_pt": "Arctic Story é um registro obscuro do acervo de Game Boy Advance cujo nome em inglês deriva da tradução literal de uma lista regional asiática. Títulos com essa nomenclatura costumam remeter a aventuras ou jogos de plataforma com temática polar no portátil, embora o estúdio exato e a edição original permaneçam sem confirmação nos metadados disponíveis.",
+  "trivia_en": "Polar-themed family adventures surged on handhelds during the mid-2000s alongside theatrical nature documentaries and animated winter films.",
+  "trivia_pt": "Aventuras familiares ambientadas no Ártico ganharam força nos portáteis em meados dos anos 2000, impulsionadas por animações e documentários de inverno da época.",
+  "x_to_y": [
+    {
+      "game": "Ice Age (GBA)",
+      "reason_en": "Provides colorful prehistoric winter platforming built specifically for the Game Boy Advance.",
+      "reason_pt": "Traz plataforma invernal colorida feita sob medida para o Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Happy Feet (GBA)",
+      "reason_en": "Shares a lighthearted frozen-world setting tailored for younger portable players.",
+      "reason_pt": "Compartilha o clima leve e gelado voltado para aventuras portáteis acessíveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Arctic story",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

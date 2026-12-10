@@ -1,0 +1,42 @@
+{
+  "dev": "Zeppelin Games",
+  "genre": "Action",
+  "hook_en": "Guide quirky passengers to safety aboard a rapidly flooding cruise ship in this clever British puzzle-platformer.",
+  "hook_pt": "Guie passageiros excêntricos até a saída de um navio que afunda rápido neste engenhoso quebra-cabeça de plataforma britânico.",
+  "id": "snes_s_o_s_sink_or_swim",
+  "player_en": "Puzzle-platformer enthusiasts appreciate its inventive water-physics tension and charming character sprites, noting that later levels demand careful route planning before the tide rises.",
+  "player_pt": "Fãs de plataforma e raciocínio apreciam a tensão criada pela água subindo e o charme dos personagens, observando que as fases finais exigem planejamento cuidadoso das rotas.",
+  "pub": "Titus",
+  "reception_en": "Originally well received on Amiga and PC, the SNES conversion published by Titus earned modest attention for its inventive premise and brain-teasing stages, though its slow pace and unforgiving timers divided arcade players.",
+  "reception_pt": "Bem recebido originalmente no Amiga e no PC, o port de SNES publicado pela Titus chamou atenção pela premissa criativa e fases desafiadoras, embora o ritmo cadenciado e o tempo apertado tenham dividido quem buscava ação direta.",
+  "sources": "Libretro DB · Historical SNES Catalog",
+  "story_en": "Created by British studio Zeppelin Games and brought to the SNES by Titus, S.O.S.: Sink or Swim casts players as hero Kevin Codner racing to rescue stranded passengers aboard the sinking ocean liner SS Pauline. Each single-screen or scrolling compartment challenges you to flip switches, push blocks, clear hazards, and lead panicking guests to the exit before rising water engulfs the deck. It adapts the 1993 European home-computer hit for 16-bit consoles.",
+  "story_pt": "Criado pelo estúdio britânico Zeppelin Games e levado ao SNES pela Titus, S.O.S.: Sink or Swim coloca você no papel de Kevin Codner tentando salvar passageiros presos no transatlântico SS Pauline. Cada compartimento exige acionar alavancas, empurrar blocos, desarmar perigos e conduzir os hóspedes até a saída antes que a água tome o convés. O título adapta para o console de 16 bits o sucesso europeu lançado originalmente em computadores em 1993.",
+  "trivia_en": "Despite sharing the 'S.O.S.' name and a sinking-ship premise on the same console, it is completely unrelated to Human Entertainment's survival adventure SOS (Septentrion).",
+  "trivia_pt": "Apesar de dividir a sigla 'S.O.S.' e a temática de naufrágio no mesmo console, o jogo não tem nenhuma relação com o drama de sobrevivência SOS (Septentrion), da Human Entertainment.",
+  "x_to_y": [
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Methodical 16-bit puzzle-platforming centered on navigating hazards and guiding characters to the exit.",
+      "reason_pt": "Quebra-cabeça de plataforma em 16 bits focado em superar obstáculos e levar personagens até a saída.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lemmings",
+      "reason_en": "Classic rescue-focused puzzle strategy where keeping vulnerable characters alive is everything.",
+      "reason_pt": "Clássico de estratégia e raciocínio focado em resgatar personagens vulneráveis em meio ao perigo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SOS",
+      "reason_en": "Another SNES game set on a doomed ocean liner, trading puzzles for dramatic real-time exploration.",
+      "reason_pt": "Outro título de SNES ambientado em um navio naufragando, trocando puzzles por exploração dramática em tempo real.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "S.O.S - Sink or Swim",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

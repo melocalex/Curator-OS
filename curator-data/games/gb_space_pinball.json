@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Arcade / Pinball",
+  "hook_en": "Keep the silver ball bouncing past cosmic bumpers in an obscure, undocumented Game Boy arcade pinball curio.",
+  "hook_pt": "Mantenha a bola prateada quicando por para-choques cósmicos nesta curiosidade obscura e sem documentação de pinball para Game Boy.",
+  "id": "gb_space_pinball",
+  "player_en": "Pinball enthusiasts occasionally discover it while browsing deep Game Boy preservation sets, noting its simple arcade table loop alongside missing developer records.",
+  "player_pt": "Entusiastas de pinball ocasionalmente o descobrem em coleções completas de preservação do Game Boy, notando o ciclo simples de mesa arcade ao lado da falta de créditos oficiais.",
+  "pub": "",
+  "reception_en": "No contemporary press reviews or commercial release data are recorded for this obscure Game Boy pinball listing.",
+  "reception_pt": "Não há análises da imprensa da época nem dados comerciais registrados para esta entrada obscura de pinball no Game Boy.",
+  "sources": "Catalog entry (no verified external database metadata available)",
+  "story_en": "Space pinball does not appear in official Nintendo licensing catalogs or verified retro databases such as Libretro DB and Wikipedia. Entries like this generally stem from small homebrew table demos, unlicensed releases, or uncatalogued regional ROMs built around the enduring appeal of pocket flipper action. Without verified credits, its true origin remains outside documented handheld history.",
+  "story_pt": "Space pinball não figura nos catálogos oficiais de licenciamento da Nintendo nem em bancos de dados verificados como Libretro DB e Wikipédia. Entradas assim geralmente vêm de pequenas demos homebrew de mesa, lançamentos não licenciados ou ROMs regionais não catalogadas criadas em torno do apelo clássico do pinball de bolso. Sem créditos confirmados, sua origem real permanece fora dos registros oficiais.",
+  "trivia_en": "No verified developer, publisher, or commercial release year is documented for Space pinball in standard Game Boy archives.",
+  "trivia_pt": "Não há desenvolvedora, publicadora ou ano de lançamento comercial confirmados para Space pinball nos arquivos padrão de Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Pinball: Revenge of the Gator",
+      "reason_en": "HAL Laboratory's iconic, wonderfully bouncy 1989 Game Boy pinball classic for pure pocket flipper bliss.",
+      "reason_pt": "O icônico e divertidíssimo clássico de pinball da HAL Laboratory de 1989 no Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pokémon Pinball",
+      "reason_en": "Adds rumble-pak feedback and monster-catching tables for one of Game Boy Color's finest arcade pinball hits.",
+      "reason_pt": "Adiciona cartucho vibratório e mesas de captura de monstros em um dos melhores pinballs do Game Boy Color.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Space pinball",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

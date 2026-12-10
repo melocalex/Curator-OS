@@ -1,0 +1,36 @@
+{
+  "dev": "Inti Creates / Capcom",
+  "genre": "Strategy / Card Battle",
+  "hook_en": "Build a winning BattleChip deck and watch your Navi duel automatically in this tactical GBA spin-off!",
+  "hook_pt": "Monte seu baralho de BattleChips e comande duelos táticos automáticos neste derivado estratégico de Mega Man!",
+  "id": "gba_rockman_exe_combat_chip_championship",
+  "player_en": "Divides the fanbase: deckbuilding tinkerers enjoy its chill tournament loop and collectible chips, while action purists miss direct grid movement.",
+  "player_pt": "Divide opiniões na comunidade: quem gosta de montar baralhos curte o clima de torneio e a coleção de chips, enquanto puristas sentem falta do controle direto.",
+  "pub": "Capcom",
+  "reception_en": "Critics found it a niche, stripped-back spin-off whose hands-off auto-battling lacked the adrenaline of the mainline Battle Network RPGs.",
+  "reception_pt": "Críticos o consideraram um derivado de nicho e simplificado, cujas batalhas automáticas não entregavam a mesma adrenalina dos RPGs principais da série.",
+  "sources": "Catalog Metadata / Retro Reference",
+  "story_en": "\"Rockman EXE Combat Chip Championship\" corresponds to Rockman EXE Battle Chip GP (Mega Man Battle Chip Challenge), developed with Inti Creates and published by Capcom for GBA in 2003 (2004 in North America). Dropping overworld exploration, it turns NetBattling into a pure card-like tournament where players assemble a \"Program Deck\" and let their chosen Navi fight autonomously.",
+  "story_pt": "\"Rockman EXE Combat Chip Championship\" corresponde a Rockman EXE Battle Chip GP (Mega Man Battle Chip Challenge), feito com a Inti Creates e lançado pela Capcom para GBA em 2003 (2004 na América do Norte). Deixando a exploração de lado, o título transforma as lutas da rede em um torneio de baralhos onde o jogador monta seu \"Program Deck\" e assiste o Navi duelar de forma autônoma.",
+  "trivia_en": "A WonderSwan Color version titled Rockman EXE N1 Battle was released in Japan using the exact same Program Deck auto-battle concept.",
+  "trivia_pt": "Uma versão para WonderSwan Color chamada Rockman EXE N1 Battle foi lançada no Japão com exatamente o mesmo conceito de batalhas automáticas por baralho.",
+  "x_to_y": [
+    {
+      "game": "Mega Man Battle Network 3: Blue Version",
+      "reason_en": "The mainline action-RPG formula from which Battle Chip Challenge drew its characters and chips.",
+      "reason_pt": "A fórmula principal de RPG de ação de onde Battle Chip Challenge tirou seus personagens e chips.",
+      "type": "series"
+    },
+    {
+      "game": "Yu-Gi-Oh! The Eternal Duelist Soul",
+      "reason_en": "Offers a similarly tournament-focused GBA deckbuilding loop without overworld wandering.",
+      "reason_pt": "Oferece um ciclo parecido de torneios e montagem de baralhos no GBA sem exploração longa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Rockman EXE Combat Chip Championship",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

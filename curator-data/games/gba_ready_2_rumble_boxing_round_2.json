@@ -1,0 +1,36 @@
+{
+  "dev": "Crawfish Interactive",
+  "genre": "Sports",
+  "hook_en": "Build your R-U-M-B-L-E meter and unleash explosive arcade combos in this colorful GBA launch-day brawler.",
+  "hook_pt": "Encha o medidor R-U-M-B-L-E e solte combos explosivos de arcade neste colorido jogo de boxe da estreia do GBA.",
+  "id": "gba_ready_2_rumble_boxing_round_2",
+  "player_en": "Retro boxing fans love its chunky arcade sprites, quirky fighters, and fast pick-up-and-play punchouts on the go.",
+  "player_pt": "Fãs de boxe retrô adoram os sprites robustos de arcade, os lutadores caricatos e os combates rápidos e diretos no portátil.",
+  "pub": "Midway",
+  "reception_en": "Received mixed-to-decent marks as a GBA launch title, praised for lively arcade energy and smooth animation while critics noted simpler depth than its home-console sibling.",
+  "reception_pt": "Teve notas mistas a razoáveis na estreia do GBA, elogiado pela energia arcade e animações fluidas, embora com menor profundidade que nos consoles de mesa.",
+  "sources": "Libretro DB · Wikipedia (Ready 2 Rumble Boxing: Round 2)",
+  "story_en": "Developed by Crawfish Interactive and published by Midway as a North American Game Boy Advance launch title in 2001, Ready 2 Rumble Boxing: Round 2 brings the flamboyant arcade sequel to handhelds. Players trade over-the-top hooks and uppercuts with eccentric boxers, filling the R-U-M-B-L-E meter to trigger unstoppable finishing flurries.",
+  "story_pt": "Desenvolvido pela Crawfish Interactive e publicado pela Midway como título de lançamento do Game Boy Advance na América do Norte em 2001, Ready 2 Rumble Boxing: Round 2 leva a sequência arcade extravagante ao portátil. Os jogadores trocam ganchos e uppercuts caricatos, preenchendo o medidor R-U-M-B-L-E para disparar sequências avassaladoras.",
+  "trivia_en": "Famous ring announcer Michael Buffer lent his iconic voice and catchphrase—\"Let's get ready to rumble!\"—to the franchise's identity.",
+  "trivia_pt": "O famoso locutor de ringue Michael Buffer emprestou sua voz e seu bordão icônico — \"Let's get ready to rumble!\" — à identidade da franquia.",
+  "x_to_y": [
+    {
+      "game": "Ready 2 Rumble Boxing (Dreamcast / N64)",
+      "reason_en": "The 1999 arcade-boxing smash hit that kicked off Midway's series.",
+      "reason_pt": "O sucesso de boxe arcade de 1999 que deu início à série da Midway.",
+      "type": "series"
+    },
+    {
+      "game": "Punch King: Arcade Boxing (GBA)",
+      "reason_en": "Another punchy, character-driven GBA boxing fix for handheld players.",
+      "reason_pt": "Outra ótima pedida de boxe arcade carismático no catálogo do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Ready 2 Rumble Boxing - Round 2",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

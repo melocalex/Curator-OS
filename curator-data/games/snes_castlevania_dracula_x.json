@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Action",
+  "hook_en": "Crack the Vampire Killer whip as Richter Belmont in Konami's brooding, pit-heavy SNES reimagining of Rondo of Blood.",
+  "hook_pt": "Estale o chicote Vampire Killer com Richter Belmont nesta sombria e exigente releitura de Rondo of Blood para o SNES.",
+  "id": "snes_castlevania_dracula_x",
+  "player_en": "Series veterans admire its gorgeous gothic pixel art and thunderous soundtrack, though it divides fans due to brutal knockback, bottomless pits, and missing Rondo of Blood features.",
+  "player_pt": "Veteranos da série admiram os gráficos góticos lindíssimos e a trilha sonora poderosa, mas o jogo divide opiniões pelos abismos punitivos e cortes em relação a Rondo of Blood.",
+  "pub": "Konami",
+  "reception_en": "Contemporary reviewers praised the crisp visuals and classic Castlevania action, while critics and fans comparing it directly to Rondo of Blood noted stiffer movement and shorter scope.",
+  "reception_pt": "Críticos da época elogiaram o visual caprichado e a ação clássica de Castlevania, enquanto comparações diretas com Rondo of Blood apontaram movimentação mais rígida e escopo menor.",
+  "sources": "Libretro DB · Wikipedia (Castlevania: Dracula X) · Wikipedia PT",
+  "story_en": "Developed and published by Konami in 1995, Castlevania: Dracula X serves as an SNES reimagining of the Japan-only PC Engine CD masterpiece Rondo of Blood. Armed with the Vampire Killer whip and Item Crash sub-weapons, Richter Belmont storms Dracula's burning castle across revamped stages and branching paths to rescue his girlfriend Annette and young Maria Renard.",
+  "story_pt": "Desenvolvido e publicado pela Konami em 1995, Castlevania: Dracula X é uma releitura para SNES da obra-prima de PC Engine CD Rondo of Blood. Armado com o chicote Vampire Killer e os especiais Item Crash, Richter Belmont invade o castelo em chamas por fases reformuladas e rotas alternativas para resgatar Annette e a jovem Maria Renard.",
+  "trivia_en": "Because PC Engine's Rondo of Blood never left Japan in the 1990s, Dracula X was Western players' sole introduction to Richter Belmont before Symphony of the Night arrived on PlayStation.",
+  "trivia_pt": "Como Rondo of Blood não saiu do Japão nos anos 1990, Dracula X foi a única porta de entrada dos jogadores ocidentais para Richter Belmont antes de Symphony of the Night no PlayStation.",
+  "x_to_y": [
+    {
+      "game": "Castlevania: Vampire's Kiss",
+      "reason_en": "The European PAL release of Dracula X, prized today by collectors for its rarity.",
+      "reason_pt": "A edição europeia PAL de Dracula X, hoje bastante cobiçada por colecionadores pela raridade.",
+      "type": "series"
+    },
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "Konami's earlier 1991 SNES Castlevania masterpiece famed for eight-way whipping.",
+      "reason_pt": "A obra-prima anterior da Konami no SNES de 1991, famosa pelo chicote em oito direções.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania: Rondo of Blood",
+      "reason_en": "The celebrated 1993 PC Engine CD original that Dracula X reimagined for 16-bit carts.",
+      "reason_pt": "O aclamado original de PC Engine CD de 1993 que inspirou esta releitura em cartucho.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Castlevania - Dracula X",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

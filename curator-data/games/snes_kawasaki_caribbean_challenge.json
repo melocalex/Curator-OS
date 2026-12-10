@@ -1,0 +1,43 @@
+{
+  "dev": "Park Place Productions",
+  "genre": "Racing",
+  "hook_en": "Tear across sunny island surf on jet skis and roaring superbikes in this dual-discipline North American SNES racer!",
+  "hook_pt": "Acelere pelas ondas do Caribe de jet ski e pelas estradas tropicais de supermoto neste jogo de corrida exclusivo da América do Norte!",
+  "id": "snes_kawasaki_caribbean_challenge",
+  "player_en": "Retro arcade-racer fans appreciate its unique switch between watercraft and motorcycles, though clunky collision physics and repetitive tracks hold it back.",
+  "player_pt": "Fãs de corrida retrô curtem a alternância inusitada entre jet skis e motos, embora a física dura de colisão e pistas repetitivas limitem o brilho do jogo.",
+  "pub": "GameTek",
+  "reception_en": "Released exclusively in North America in 1993, Kawasaki Caribbean Challenge drew lukewarm reviews that liked the Kawasaki vehicle variety but faulted stiff handling and choppy visuals.",
+  "reception_pt": "Lançado apenas na América do Norte em 1993, Kawasaki Caribbean Challenge teve críticas mornas, que aprovaram a variedade de veículos Kawasaki, mas apontaram dirigibilidade dura e visual irregular.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Kawasaki Caribbean Challenge)",
+  "story_en": "Developed by Park Place Productions and published by GameTek in 1993, Kawasaki Caribbean Challenge takes players through tropical island circuits on both Kawasaki Jet Skis and sport motorcycles. Racers compete in championship seasons and two-player split-screen sprints while dodging buoys, ramps, and rival riders.",
+  "story_pt": "Desenvolvido pela Park Place Productions e publicado pela GameTek em 1993, Kawasaki Caribbean Challenge leva o jogador por circuitos em ilhas tropicais tanto com Jet Skis quanto com motos esportivas da Kawasaki. As disputas incluem campeonatos e tela dividida para dois jogadores desviando de boias, rampas e adversários.",
+  "trivia_en": "Before it became a generic water-and-road wordmark, \"Jet Ski\" was actually a registered trademark owned by Kawasaki—fittingly featured right here on SNES.",
+  "trivia_pt": "O nome \"Jet Ski\" é originalmente uma marca registrada da própria Kawasaki, que emprestou tanto suas motos aquáticas quanto suas motocicletas para este cartucho.",
+  "x_to_y": [
+    {
+      "game": "Kawasaki Superbike Challenge",
+      "reason_en": "Shifts focus exclusively to high-speed asphalt superbike racing under the Kawasaki banner.",
+      "reason_pt": "Foca exclusivamente em corridas de supermotos no asfalto sob a marca Kawasaki.",
+      "type": "series"
+    },
+    {
+      "game": "F-Zero",
+      "reason_en": "Delivers far smoother Mode 7 speed and razor-sharp cornering on the SNES.",
+      "reason_pt": "Entrega sensação de velocidade em Mode 7 muito mais fluida e curvas precisas no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Top Gear 2",
+      "reason_en": "Brings classic two-player split-screen SNES racing with weather and vehicle upgrades.",
+      "reason_pt": "Traz corridas clássicas em tela dividida no SNES com clima dinâmico e melhorias no veículo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Kawasaki Caribbean Challenge",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Action",
+  "hook_en": "Lead Capcom's cyber-hero, a baby in a mech suit, a mummy, and a ninja across 2026 Metro City in a cult beat 'em up.",
+  "hook_pt": "Lidere o herói da Capcom, um bebê num robô, uma múmia e um ninja pela Metro City de 2026 neste clássico cult de pancadaria.",
+  "id": "snes_captain_commando",
+  "player_en": "Beat 'em up fans adore the wild roster and mech-riding brawls, noting the SNES port plays cleanly even while trimming four-player co-op down to two.",
+  "player_pt": "Fãs de beat 'em up adoram o elenco bizarro e as lutas montado em mechas, elogiando a jogabilidade firme do SNES mesmo com a redução de quatro para dois jogadores.",
+  "pub": "Capcom",
+  "reception_en": "Critics praised its faithful translation of the CPS-1 arcade's wacky character moves and punchy action, despite smaller sprite scaling and two-player limits.",
+  "reception_pt": "Críticos elogiaram a transposição fiel dos golpes malucos do arcade CPS-1 e da ação empolgante, apesar de sprites menores e limite de dois jogadores.",
+  "sources": "Libretro DB · Wikipedia (Captain Commando (video game)) · Wikipedia PT",
+  "story_en": "Originally a 1991 CPS-1 arcade hit set in the same Metro City as Final Fight—pushed forward to the year 2026—Captain Commando arrived on SNES in 1995. Players choose Captain Commando, Mack the Knife, Ginzu the Ninja, or Baby Head to foil Scumocide's genetic super-criminals, hopping into rideable battle mechs along the way.",
+  "story_pt": "Sucesso original de 1991 na placa CPS-1 ambientado na mesma Metro City de Final Fight — agora no ano futurista de 2026 — Capitão Comando chegou ao SNES em 1995. Os jogadores escolhem entre Capitão Comando, Mack the Knife, Ginzu o Ninja e Baby Head para deter o vilão Scumocide, podendo pilotar robôs de combate pelo caminho.",
+  "trivia_en": "Captain Commando was originally created in the late 1980s as Capcom USA's fictional mascot—his name literally shortens \"CAPtain COMmando\" to spell CAPCOM.",
+  "trivia_pt": "O Capitão Comando surgiu no fim dos anos 1980 como mascote fictício da Capcom USA — seu próprio nome junta as sílabas iniciais de CAPtain COMmando para formar CAPCOM.",
+  "x_to_y": [
+    {
+      "game": "Final Fight",
+      "reason_en": "Capcom's Metro City street-brawling ancestor sharing the same urban universe.",
+      "reason_pt": "O antecessor de pancadaria de rua da Capcom que divide a mesma cidade de Metro City.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Knights of the Round",
+      "reason_en": "Another faithfully ported Capcom CPS-1 arcade brawler adapted cleanly for SNES.",
+      "reason_pt": "Outro beat 'em up clássico da Capcom nascido na placa CPS-1 e bem adaptado ao SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Captain Commando",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

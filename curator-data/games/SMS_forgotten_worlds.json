@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Shoot'em Up",
+  "hook_en": "Fly through alien-ruined skies, rotate your twin blaster 360 degrees, and spend Zenny coins on devastating weapons in Capcom's shooter hit.",
+  "hook_pt": "Voe por ruínas futuristas, gire seu canhão em 360 graus e gaste moedas Zenny em armas poderosas nesse clássico da Capcom.",
+  "id": "SMS_forgotten_worlds",
+  "player_en": "Shooter veterans praise how well the Master System handles the omnidirectional aiming and boss encounters, though it drops the arcade's two-player co-op.",
+  "player_pt": "Veteranos de tiro elogiam a adaptação da mira em 360 graus e os chefões, mesmo com a remoção do modo para dois jogadores do arcade.",
+  "pub": "Sega",
+  "reception_en": "Well regarded as a solid 8-bit conversion of Capcom's first CP System coin-op, preserving its shop economy and sci-fi spectacle.",
+  "reception_pt": "Bem avaliado como conversão competente do primeiro fliperama CPS-1 da Capcom, mantendo as lojas de armas e o espetáculo sci-fi.",
+  "sources": "Libretro DB · Wikipedia (Forgotten Worlds)",
+  "story_en": "Originally debuting as Capcom's inaugural CP System arcade board title in 1988, Forgotten Worlds landed on the Master System via Sega. Playing as an airborne super-soldier battling the tyrannical Bios, players spin their satellite cannon in eight directions and collect dropped Zenny coins to upgrade armor and weapons inside mid-stage shops.",
+  "story_pt": "Estreando em 1988 como o primeiro fliperama da Capcom na placa CP System, Forgotten Worlds chegou ao Master System pelas mãos da Sega. No controle de um supersoldado voador contra o império de Bios, você gira o canhão em oito direções e coleta moedas Zenny para comprar armaduras e armas nas lojas das fases.",
+  "trivia_en": "The Master System version uses an clever auto-aim/button setup to rotate your satellite gun without needing the arcade's special dial spinner!",
+  "trivia_pt": "A versão de Master System resolve a mira giratória com combinações práticas nos botões para substituir o seletor rotativo especial do fliperama!",
+  "x_to_y": [
+    {
+      "game": "R-Type (SMS)",
+      "reason_en": "Another powerhouse Master System horizontal arcade shooter packed with giant screen-filling bosses.",
+      "reason_pt": "Outro grande sucesso arcade de nave horizontal no Master System repleto de chefes gigantescos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Fantasy Zone II (SMS)",
+      "reason_en": "Shares mid-stage weapon shop upgrades and vibrant side-scrolling aerial combat.",
+      "reason_pt": "Compartilha o sistema de lojas de melhorias durante as fases e combates aéreos intensos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Forgotten Worlds",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

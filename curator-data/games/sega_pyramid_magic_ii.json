@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Puzzle / Simulation",
+  "hook_en": "Push enchanted blocks and outsmart ancient tomb traps in Sega's rare 1991 Meganet downloadable brain-teaser sequel.",
+  "hook_pt": "Empurre blocos encantados e supere armadilhas de tumbas antigas nesta rara sequência de quebra-cabeças da rede Sega Meganet de 1991.",
+  "id": "sega_pyramid_magic_ii",
+  "player_en": "Mega Drive historians value it as a crisp, tricky Sokoban-style puzzle gem originally accessible only via Japan's dial-up Meganet service.",
+  "player_pt": "Historiadores do Mega Drive valorizam o título como uma joia desafiadora estilo Sokoban originalmente acessível apenas pelo serviço discado Meganet no Japão.",
+  "pub": "Sega",
+  "reception_en": "Because it launched digitally through Sega's Game Toshokan service rather than on retail cartridges, contemporary reviews were sparse, though fans praise its clever single-screen puzzles.",
+  "reception_pt": "Por ter sido lançado digitalmente via Sega Game Toshokan em vez de cartuchos físicos, teve poucas análises na época, mas fãs elogiam seus enigmas inteligentes de tela única.",
+  "sources": "Libretro DB",
+  "story_en": "Released by Sega in 1991 exclusively in Japan through the Sega Meganet modem service, Pyramid Magic II expanded on the original tomb-clearing puzzle formula. Players guide a treasure hunter through single-screen chambers, kicking and sliding blocks to clear paths and reach the exit before hazards trap them. It was later preserved on Sega CD's Game no Kanzume collections and modern digital compilations.",
+  "story_pt": "Lançado pela Sega em 1991 exclusivamente no Japão através do modem Sega Meganet, Pyramid Magic II expandiu a fórmula original de quebra-cabeças em tumbas. O jogador guia um caçador de tesouros por câmaras de tela única, chutando e deslizando blocos para abrir passagem até a saída sem ficar preso. Posteriormente, foi preservado nas coletâneas Game no Kanzume de Sega CD e em relançamentos digitais modernos.",
+  "trivia_en": "Years before Xbox Live or PlayStation Store, Pyramid Magic II was downloaded over Japanese telephone lines into a Mega Drive RAM cartridge.",
+  "trivia_pt": "Anos antes das lojas digitais modernas, Pyramid Magic II era baixado via linha telefônica japonesa diretamente para um cartucho de memória RAM do Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Pyramid Magic",
+      "reason_en": "The original 1991 Sega Meganet puzzle adventure that kicked off the series.",
+      "reason_pt": "O puzzle original de 1991 da rede Sega Meganet que deu início à série.",
+      "type": "series"
+    },
+    {
+      "game": "Shove It! ...The Warehouse Game",
+      "reason_en": "Another classic Mega Drive brain-teaser centered on careful block-pushing logic.",
+      "reason_pt": "Outro quebra-cabeça clássico do Mega Drive focado em empurrar blocos com lógica precisa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Pyramid Magic II",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

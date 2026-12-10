@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Shoot'em Up",
+  "hook_en": "Steer a fire-breathing mechanical dragon through swirling bullet mazes in Fukio Mitsuji's bizarre arcade conversion.",
+  "hook_pt": "Conduza um dragão mecânico que cospe fogo por labirintos de tiros nesta conversão excêntrica do criador de Bubble Bobble.",
+  "id": "snes_syvalion",
+  "player_en": "Arcade buffs love the snake-like dragon physics and procedural stage twists, though adapting trackball steering to a D-pad takes real adjustment.",
+  "player_pt": "Fãs de fliperama curtem a física sinuosa do dragão e os estágios variados, embora guiar sem o trackball original exija prática.",
+  "pub": "JVC",
+  "reception_en": "Viewed as a fascinating cult curiosity on SNES—faithful to the arcade's surreal dragon movement and branching narrative, even if gamepad controls feel twitchy.",
+  "reception_pt": "Visto como uma curiosidade cult fascinante no SNES — fiel ao movimento sinuoso do dragão e às rotas surreais, mesmo com direção arisca no controle.",
+  "sources": "Libretro DB · Wikipedia (Syvalion)",
+  "story_en": "Designed in 1988 by Bubble Bobble creator Fukio Mitsuji, Taito's Syvalion arrived on the Super Nintendo in 1992 in Japan and Europe. Instead of a spaceship, players snake an armored golden dragon through tight corridors, aiming flames and whipping its tail while dodging enemy swarms. Multiple storylines and randomized layouts gave every run an unpredictable sci-fi mythos.",
+  "story_pt": "Criado em 1988 por Fukio Mitsuji — o gênio por trás de Bubble Bobble —, o fliperama Syvalion ganhou uma versão para SNES em 1992 no Japão e na Europa. Em vez de pilotar uma nave comum, o jogador desliza um dragão dourado por corredores fechados, cuspindo chamas e protegendo o corpo contra enxames hostis. Rotas variadas e fases dinâmicas tornam cada partida imprevisível.",
+  "trivia_en": "The original 1988 Japanese arcade cabinet used a large trackball to whip the dragon smoothly in any direction, which the SNES port mapped onto directional controls.",
+  "trivia_pt": "O fliperama original de 1988 usava um grande trackball para girar o dragão livremente, adaptado no SNES para o direcional comum.",
+  "x_to_y": [
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "Shares designer Fukio Mitsuji's playful, dragon-themed arcade creativity.",
+      "reason_pt": "Compartilha a criatividade arcade do mesmo criador Fukio Mitsuji em torno de dragões memoráveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super R-Type",
+      "reason_en": "Another classic Taito/Irem-era SNES space shooter packed with weird mechanical bosses.",
+      "reason_pt": "Outro clássico espacial da era inicial do SNES repleto de chefes mecânicos ameaçadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Syvalion",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

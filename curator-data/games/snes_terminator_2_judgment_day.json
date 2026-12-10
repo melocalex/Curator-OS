@@ -1,0 +1,42 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Platform",
+  "hook_en": "Ride Harley-Davidsons, battle the liquid-metal T-1000, and rewrite judgment day across tough 16-bit movie-tie-in stages.",
+  "hook_pt": "Pilote motos Harley-Davidson, enfrente o T-1000 de metal líquido e tente impedir o Juízo Final em fases desafiadoras de 16 bits.",
+  "id": "snes_terminator_2_judgment_day",
+  "player_en": "Remembered by 90s kids for its brutal difficulty, gritty industrial visuals, and memorable motorcycle chase sequences.",
+  "player_pt": "Lembrado pela garotada dos anos 90 pela dificuldade implacável, visual industrial pesado e pelas marcantes perseguições de moto.",
+  "pub": "LJN",
+  "reception_en": "Received mixed-to-negative reviews upon release, criticized for repetitive combat, stiff controls, and punishing difficulty typical of early-90s LJN movie tie-ins.",
+  "reception_pt": "Teve recepção entre mista e negativa no lançamento, criticado pelo combate repetitivo, controles rígidos e dificuldade punitiva típicos dos jogos de filme da LJN nos anos 90.",
+  "sources": "Libretro DB · Wikipedia (List of Terminator video games)",
+  "story_en": "Developed by Bits Studios and published by LJN in 1993, Terminator 2: Judgment Day adapts James Cameron's blockbuster sequel into a side-scrolling action-platformer on the SNES. Playing as the reprogrammed T-800, players fight through truck stops, Cyberdyne labs, and steel mills while switching between platforming levels and overhead driving sequences. Note that unlike the arcade light-gun hit T2: The Arcade Game, this console original focused on solo exploration and brawling.",
+  "story_pt": "Desenvolvido pela Bits Studios e publicado pela LJN em 1993, Terminator 2: Judgment Day adapta o sucesso dos cinemas para um jogo de ação e plataforma lateral no SNES. No controle do T-800 reprogramado, o jogador atravessa postos de estrada, os laboratórios da Cyberdyne e siderúrgicas, alternando tiroteios a pé com fases de direção vistas de cima. Diferente do sucesso de fliperama T2: The Arcade Game, esta versão de console focava em combate solo e exploração.",
+  "trivia_en": "Despite sharing the film's title, the SNES console game is entirely separate from Midway's rail-shooter T2: The Arcade Game, which also later received its own SNES port.",
+  "trivia_pt": "Apesar do mesmo nome, este jogo de SNES é totalmente diferente de T2: The Arcade Game da Midway, que também ganhou uma conversão separada para o console.",
+  "x_to_y": [
+    {
+      "game": "The Terminator",
+      "reason_en": "Adapts the original 1984 film into an equally gritty 16-bit SNES action challenge.",
+      "reason_pt": "Adapta o filme original de 1984 em outro desafio árduo de ação 16 bits no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "T2: The Arcade Game",
+      "reason_en": "Midway's official arcade rail-shooter adaptation ported directly to SNES.",
+      "reason_pt": "A adaptação oficial do fliperama de tiro sobre trilhos da Midway convertida para o SNES.",
+      "type": "series"
+    },
+    {
+      "game": "True Lies",
+      "reason_en": "A far smoother top-down 16-bit action hit adapting another Schwarzenegger-Cameron film.",
+      "reason_pt": "Uma adaptação bem mais fluida em visão aérea de outro filme da dupla Schwarzenegger e Cameron.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Terminator 2 - Judgment Day",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

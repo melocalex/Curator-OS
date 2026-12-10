@@ -1,0 +1,43 @@
+{
+  "dev": "Beam Software",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Wake up in a morgue in 2050 Seattle and hack, shoot, and talk your way through this cyberpunk noir classic.",
+  "hook_pt": "Acorde em um necrotério na Seattle de 2050 e abra caminho com tiros, magia e investigação neste clássico cyberpunk noir.",
+  "id": "snes_shadowrun",
+  "player_en": "Retro RPG fans hail its gripping detective mystery, moody synth soundtrack, and unforgettable setting, though many wish the pointer-based console cursor controls felt smoother.",
+  "player_pt": "Fãs de RPG retrô exaltam o mistério investigativo envolvente, a trilha sintetizada sombria e a ambientação marcante, embora muitos apontem a lentidão do cursor controlado pelo direcional.",
+  "pub": "Data East",
+  "reception_en": "Critics acclaimed Shadowrun's mature cyberpunk noir atmosphere, open-ended keyword dialogue system, and faithful blend of technology and magic from FASA's tabletop RPG.",
+  "reception_pt": "A crítica aclamou a atmosfera madura de cyberpunk noir em Shadowrun, o sistema aberto de palavras-chave nos diálogos e a fusão fiel de tecnologia e magia do RPG de mesa da FASA.",
+  "release_date": "1993-05",
+  "sources": "Libretro DB · Wikipedia (Shadowrun (1993 video game))",
+  "story_en": "Developed by Australian studio Beam Software and published by Data East in 1993, Shadowrun adapts FASA's iconic tabletop universe blending dystopian megacorporations with awakened elves, shamans, and magic. Playing as amnesiac courier Jake Armitage, you piece together your attempted assassination across isometric Seattle streets by questioning contacts with collected keywords, hiring shadowrunners, and jacking into cyberspace grids. Remarkably, it stands as a completely different game from the 1994 Sega Genesis Shadowrun.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Data East em 1993, Shadowrun adapta o icônico universo de RPG de mesa que mistura megacorporações distópicas com elfos, xamãs e magia. No papel do mensageiro amnésico Jake Armitage, você investiga quem tentou assassiná-lo por uma Seattle isométrica coletando palavras-chave em interrogatórios, contratando mercenários e invadindo a Matrix. Curiosamente, trata-se de um jogo completamente diferente da versão lançada para Mega Drive em 1994.",
+  "trivia_en": "Jake Armitage from this SNES game was later canonized in Shadowrun tabletop lore and even makes a nostalgic return in the 2013 PC revival Shadowrun Returns.",
+  "trivia_pt": "Jake Armitage, protagonista exclusivo desta versão de SNES, acabou oficializado no cânone de Shadowrun e retornou como participação especial em Shadowrun Returns, de 2013.",
+  "x_to_y": [
+    {
+      "game": "Shadowrun (Genesis)",
+      "reason_en": "BlueSky Software's completely separate 1994 adaptation focusing on sandbox shadowruns and hacking.",
+      "reason_pt": "A adaptação totalmente distinta de Mega Drive (1994), focada em contratos livres e invasão digital.",
+      "type": "series"
+    },
+    {
+      "game": "Shadowrun Returns",
+      "reason_en": "Harebrained Schemes' modern tactical revival that directly continues Jake Armitage's story threads.",
+      "reason_pt": "O renascimento tático moderno que dá continuidade direta às pontas soltas da história de Jake Armitage.",
+      "type": "series"
+    },
+    {
+      "game": "Flashback: The Quest for Identity",
+      "reason_en": "Another 16-bit cyberpunk thriller opening with an amnesiac hero piecing together a conspiracy.",
+      "reason_pt": "Outro suspense cyberpunk dos 16 bits que começa com um protagonista sem memória investigando uma conspiração.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Shadowrun",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

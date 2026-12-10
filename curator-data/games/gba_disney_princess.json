@@ -1,0 +1,37 @@
+{
+  "dev": "Art",
+  "genre": "Platform",
+  "hook_en": "Step into the shoes of six iconic Disney Princesses across enchanted storybook levels crafted for the Game Boy Advance.",
+  "hook_pt": "Assuma o papel de seis Princesas da Disney em fases encantadas de contos de fadas criadas para o Game Boy Advance.",
+  "id": "gba_disney_princess",
+  "player_en": "Collectors note its surprisingly solid pixel sprites and distinct character abilities, making it a pleasant surprise among early-2000s licensed releases.",
+  "player_pt": "Colecionadores destacam os sprites surpreendentemente bem feitos e as habilidades próprias de cada princesa, tornando-o uma grata surpresa entre licenciados.",
+  "pub": "THQ",
+  "reception_en": "Reception was modest to positive within its target audience, praised for faithfully capturing six distinct fairy-tale worlds on a single cartridge.",
+  "reception_pt": "A recepção foi modesta a positiva dentro do público-alvo, com elogios por reunir seis mundos clássicos distintos em um único cartucho.",
+  "release_date": "2003-04-02",
+  "sources": "Libretro DB · GBA Release Records",
+  "story_en": "Developed by Art Co., Ltd. and published by THQ in 2003, Disney Princess brings Snow White, Cinderella, Aurora, Ariel, Belle, and Jasmine together in a side-scrolling platformer. Each heroine navigates chapters inspired by her classic animated film, using unique movements like swimming, magic carpets, or companion assists.",
+  "story_pt": "Desenvolvido pela Art Co., Ltd. e publicado pela THQ em 2003, Disney Princess reúne Branca de Neve, Cinderela, Aurora, Ariel, Bela e Jasmine em um jogo de plataforma lateral. Cada heroína atravessa capítulos inspirados em seu clássico animado usando habilidades próprias, como nadar ou voar no tapete mágico.",
+  "trivia_en": "The game became one of THQ's steadier-selling licensed GBA titles, sparking a string of follow-up Disney Princess releases on later Nintendo handhelds.",
+  "trivia_pt": "O título se tornou um dos licenciados de maior sucesso comercial da THQ no GBA, abrindo caminho para diversas continuações em portáteis seguintes da Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Disney Princess: Royal Adventure",
+      "reason_en": "Follow-up GBA adventure expanding the Disney Princess lineup with quest-style exploration.",
+      "reason_pt": "Sequência no GBA que amplia o universo das Princesas com exploração em estilo missão.",
+      "type": "series"
+    },
+    {
+      "game": "Barbie in The 12 Dancing Princesses",
+      "reason_en": "Storybook handheld platforming with bright visuals and gentle stage challenges.",
+      "reason_pt": "Plataforma portátil com estética de conto de fadas e desafios leves.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Disney Princess",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Music Pen",
+  "genre": "Educational / Action",
+  "hook_en": "Hop aboard Ms. Frizzle's transforming bus and blast across the Solar System to explore every planet!",
+  "hook_pt": "Embarque no ônibus transformável da Srta. Frizzle e explore cada planeta do Sistema Solar!",
+  "id": "sega_the_magic_school_bus_space_exploration_gam",
+  "player_en": "Nostalgic 90s kids fondly remember its lighthearted space mini-games, planetary facts, and faithful TV show charm.",
+  "player_pt": "Quem cresceu nos anos 90 lembra com carinho dos minijogos espaciais, curiosidades astronômicas e charme fiel ao desenho animado.",
+  "pub": "Sega",
+  "reception_en": "Received as a gentle, family-friendly edutainment title tailored to younger Genesis players, faithfully capturing the look and educational spirit of the Scholastic franchise.",
+  "reception_pt": "Recebido como um título educativo leve e acessível para jovens jogadores do Mega Drive, capturando com fidelidade o visual e o espírito didático da série da Scholastic.",
+  "sources": "Curator OS Retro Catalog · Scholastic / Sega Genesis Edu Archive",
+  "story_en": "Based on the hit Scholastic book series and animated television show, The Magic School Bus: Space Exploration Game invites young Genesis players to accompany Ms. Frizzle and her class across the Solar System. Mixing simple arcade mini-games, rover piloting, and interactive planet trivia, it turns astronomy lessons into a Saturday-morning adventure.",
+  "story_pt": "Baseado na famosa série de livros e no desenho animado O Ônibus Mágico, este título educativo para Mega Drive convida o jogador a acompanhar a Srta. Frizzle e sua turma pelo Sistema Solar. Misturando minijogos simples, exploração espacial e perguntas sobre os planetas, o cartucho transforma aulas de astronomia em aventura.",
+  "trivia_en": "The Sega Genesis edition was one of the few console entries in The Magic School Bus game series, which otherwise lived primarily on PC CD-ROMs.",
+  "trivia_pt": "A edição de Mega Drive foi uma das raras aparições em consoles da linha de jogos do Ônibus Mágico, que se concentrou quase toda em CD-ROMs de PC.",
+  "x_to_y": [
+    {
+      "game": "Math Blaster: Episode 1",
+      "reason_en": "Another mid-90s Genesis edutainment title blending space-themed arcade action with school skills.",
+      "reason_pt": "Outro jogo educativo dos anos 90 no Mega Drive que mistura ação espacial e aprendizado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ecco Jr.",
+      "reason_en": "Sega's gentle, non-punishing Genesis adventure designed especially for younger players.",
+      "reason_pt": "A aventura tranquila da Sega no Mega Drive criada especialmente para o público infantil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "The Magic School Bus - Space Exploration Game",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Irem",
+  "genre": "Action",
+  "hook_en": "Swap outrageous punk hairstyles—from razor spikes to spinning drills—to battle mobsters in Irem's wild 1993 SNES platformer.",
+  "hook_pt": "Troque de penteado punk — de espinhos afiados a brocas giratórias — para encarar mafiosos neste plataforma maluco da Irem de 1993.",
+  "id": "snes_rocky_rodent",
+  "player_en": "Cult SNES collectors love its absurd hair-based power-ups, slick Irem sprite work, and offbeat mascot attitude.",
+  "player_pt": "Colecionadores cult do SNES adoram os poderes absurdos baseados em penteados, os sprites caprichados da Irem e a atitude excêntrica do mascote.",
+  "pub": "Irem",
+  "reception_en": "Reviews in 1993 praised its inventive hair-transformation gimmick and vibrant graphics, noting solid platforming despite stiff competition from genre giants.",
+  "reception_pt": "As análises de 1993 elogiaram a ideia inventiva das transformações de cabelo e os gráficos vibrantes, destacando uma plataforma sólida em meio à concorrência pesada da época.",
+  "sources": "Libretro DB · Wikipedia (Rocky Rodent)",
+  "story_en": "Released by Irem in 1993—known in Japan as Nitropunks: Mightheads—Rocky Rodent casts players as a ravenous, spiky-haired rodent hired by a restaurant owner to rescue his kidnapped daughter from the mafia. Rather than standard guns or swords, Rocky powers up with eccentric hairdos that let him whip foes, glide, or spring across stages.",
+  "story_pt": "Lançado pela Irem em 1993 — chamado no Japão de Nitropunks: Mightheads — Rocky Rodent coloca o jogador na pele de um roedor punk faminto contratado por um dono de restaurante para resgatar sua filha das mãos da máfia. Em vez de armas comuns, Rocky muda de penteado para chicotear inimigos, planar ou saltar mais alto pelas fases.",
+  "trivia_en": "Eating spicy snacks, hair tonic, or pasta transforms Rocky's hair into distinct styles—including a flat-top helicopter blade and a coiled spring.",
+  "trivia_pt": "Comer petiscos apimentados, tônico capilar ou macarrão transforma o cabelo de Rocky em estilos variados — incluindo uma hélice de helicóptero e uma mola gigante.",
+  "x_to_y": [
+    {
+      "game": "Dynamite Headdy",
+      "reason_en": "Shares inventive head-swapping abilities and playful 16-bit mascot absurdity.",
+      "reason_pt": "Compartilha habilidades criativas ligadas à cabeça e o absurdo bem-humorado dos mascotes 16-bit.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aero the Acro-Bat",
+      "reason_en": "Another quirky 1993 16-bit animal mascot platformer packed with vibrant stages.",
+      "reason_pt": "Outro mascote animal excêntrico de 1993 em 16-bit repleto de fases vibrantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Rocky Rodent",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

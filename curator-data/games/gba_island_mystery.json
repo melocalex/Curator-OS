@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "Uncover secrets on an uncharted isle in an elusive translated GBA adventure listing.",
+  "hook_pt": "Desvende segredos em uma ilha misteriosa neste registro traduzido de aventura para GBA.",
+  "id": "gba_island_mystery",
+  "player_en": "Catalog hunters treat this entry as a generic English label for an island-themed mystery or survival cartridge.",
+  "player_pt": "Caçadores de catálogos tratam este registro como um rótulo genérico em inglês para um cartucho de mistério ou sobrevivência em ilha.",
+  "pub": "Unknown",
+  "reception_en": "No documented contemporary reviews exist under the exact title \"Island Mystery.\"",
+  "reception_pt": "Não há análises contemporâneas documentadas sob o título exato \"Island Mystery\".",
+  "sources": "GBA Catalog Listing",
+  "story_en": "Listed under the broad English name \"Island Mystery,\" this catalog entry lacks verified developer, publisher, and release-year records in Western databases. It resembles machine-translated names given to Japanese visual-novel mysteries or island survival adventures from handheld compilation sets.",
+  "story_pt": "Listado sob o nome genérico \"Island Mystery\", este registro não possui desenvolvedora, publicadora ou ano confirmados em bancos ocidentais. Ele lembra títulos traduzidos automaticamente de romances visuais de mistério ou aventuras de sobrevivência em ilhas vindos de coletâneas asiáticas.",
+  "trivia_en": "Mystery visual novels and island-exploration adventures formed a quietly thriving niche on the Japanese GBA—many remaining untranslated for decades.",
+  "trivia_pt": "Romances visuais de mistério e aventuras em ilhas formaram um nicho ativo no GBA japonês, com muitos títulos permanecendo sem tradução oficial por décadas.",
+  "x_to_y": [
+    {
+      "game": "Scooby-Doo! Mystery Mayhem (GBA)",
+      "reason_en": "Accessible mystery-solving adventure on GBA with cartoon sleuthing.",
+      "reason_pt": "Aventura acessível de investigação e mistérios no GBA com clima de desenho animado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Phoenix Wright: Ace Attorney (GBA / DS)",
+      "reason_en": "Originated on Japanese GBA as Gyakuten Saiban, offering unforgettable mystery storytelling.",
+      "reason_pt": "Nasceu no GBA japonês como Gyakuten Saiban, entregando narrativas de mistério inesquecíveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Island mystery",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "Lean hard into hairpin turns and chase checkered flags in a brisk Grand Prix motorcycle racer.",
+  "hook_pt": "Incline fundo nas curvas fechadas e dispute a bandeirada em uma corrida veloz de motos Grand Prix.",
+  "id": "gba_gp_motorcycle_race",
+  "player_en": "Handheld racing fans appreciate the sense of speed from low-to-the-asphalt camera angles and quick championship heats.",
+  "player_pt": "Fãs de corrida portátil gostam da sensação de velocidade rente ao asfalto e das baterias rápidas de campeonato.",
+  "pub": "Unknown",
+  "reception_en": "Lacking verified commercial release data or press reviews under this generic catalog title, its critical standing remains unrecorded.",
+  "reception_pt": "Sem dados comerciais verificados ou análises da imprensa sob este título genérico de catálogo, sua recepção crítica permanece sem registro.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "GP Motorcycle Race delivers streamlined Grand Prix two-wheel racing built for portable sessions on the GBA. Riders balance braking, lean angles, and drafting down straightaways to outpace rival bikes across winding circuits. Specific studio, publisher, and launch year records are absent from the catalog entry.",
+  "story_pt": "GP Motorcycle Race entrega corridas enxutas de motovelocidade Grand Prix pensadas para sessões portáteis no GBA. O piloto equilibra frenagens, inclinação nas curvas e vácuo nas retas para superar os adversários em circuitos sinuosos. Registros específicos de estúdio, publicadora e ano de lançamento não constam na ficha.",
+  "trivia_en": "On the GBA, bike racers often relied on clever sprite scaling to mimic classic arcade super-scaler titles like Hang-On.",
+  "trivia_pt": "No GBA, jogos de motovelocidade costumavam usar escalonamento ágil de sprites para evocar clássicos de arcade como Hang-On.",
+  "x_to_y": [
+    {
+      "game": "MotoGP (GBA)",
+      "reason_en": "For licensed Grand Prix motorcycle action on the Game Boy Advance.",
+      "reason_pt": "Pela ação oficial licenciada de motovelocidade Grand Prix no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Moto Racer Advance",
+      "reason_en": "For impressive pseudo-3D bike speed and slick track variety on GBA.",
+      "reason_pt": "Pela velocidade impressionante em pseudo-3D e ótima variedade de pistas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "GP motorcycle race",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Action",
+  "hook_en": "Storm Dracula's fiery fortress in Europe's prized PAL edition of Richter Belmont's brutal 16-bit whip-cracking quest.",
+  "hook_pt": "Invada a fortaleza em chamas de Drácula na disputada edição europeia da brutal jornada 16-bit de Richter Belmont.",
+  "id": "snes_castlevania_vampire_s_kiss",
+  "player_en": "PAL collectors treat Vampire's Kiss as a crown-jewel cartridge, while players debate its unforgiving platform jumps and iconic final showdown atop narrow castle pillars.",
+  "player_pt": "Colecionadores europeus tratam Vampire's Kiss como peça de destaque, enquanto jogadores debatem seus saltos implacáveis e a célebre batalha final sobre pilares estreitos.",
+  "pub": "Konami",
+  "reception_en": "European press welcomed another traditional whip-swinging Castlevania on SNES in 1996, praising its music and bosses despite tough pit-heavy stage layouts.",
+  "reception_pt": "A imprensa europeia recebeu bem mais um Castlevania tradicional de chicote no SNES em 1996, elogiando músicas e chefes apesar das fases cheias de abismos.",
+  "sources": "Libretro DB · Wikipedia (Castlevania: Dracula X) · Wikipedia PT",
+  "story_en": "Released in Europe and Australia in 1996, Castlevania: Vampire's Kiss is the PAL region edition of Castlevania: Dracula X (Akumajou Dracula XX in Japan). Players guide Richter Belmont through fiery towns, aqueducts, and clock towers, uncovering hidden keys to unlock secret paths and save both Maria and Annette before facing Count Dracula.",
+  "story_pt": "Lançado na Europa e na Austrália em 1996, Castlevania: Vampire's Kiss é a edição PAL de Castlevania: Dracula X (Akumajou Dracula XX no Japão). Você guia Richter Belmont por vilas em chamas, aquedutos e torres do relógio, encontrando chaves ocultas para liberar desvios e salvar Maria e Annette antes de enfrentar o Conde Drácula.",
+  "trivia_en": "Its famously tough final battle against Dracula forces Richter to leap over bottomless gaps between stone pillars—a major departure from Rondo of Blood's flat arena.",
+  "trivia_pt": "Sua temida batalha final contra Drácula obriga Richter a lutar saltando sobre abismos entre pilares de pedra — uma mudança radical frente à arena plana de Rondo of Blood.",
+  "x_to_y": [
+    {
+      "game": "Castlevania: Dracula X",
+      "reason_en": "The North American edition of the same Konami 16-bit Richter Belmont adventure.",
+      "reason_pt": "A edição norte-americana da mesma aventura 16-bit de Richter Belmont pela Konami.",
+      "type": "series"
+    },
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "Konami's pioneering 1991 SNES gothic platformer offering smoother controls and Mode 7 tricks.",
+      "reason_pt": "O pioneiro gótico de 1991 da Konami no SNES com controles mais soltos e efeitos Mode 7.",
+      "type": "series"
+    }
+  ],
+  "year": "1996",
+  "title": "Castlevania - Vampire's Kiss",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Action",
+  "hook_en": "Shoulder Nintendo's Super Scope bazooka and blast rogue robotic armies in an explosive 16-bit light-gun rail shooter.",
+  "hook_pt": "Coloque a bazuca Super Scope no ombro e detone exércitos de robôs rebeldes neste explosivo jogo de tiro sobre trilhos em 16-bit.",
+  "id": "snes_bazooka_blitzkrieg",
+  "player_en": "Super Scope enthusiasts appreciate its brisk arcade pacing and big destructible boss targets, though playing today usually requires a CRT television or modern light-gun adapter.",
+  "player_pt": "Fãs do Super Scope curtem seu ritmo ágil de fliperama e chefes enormes, embora jogá-lo hoje exija uma TV de tubo ou adaptadores modernos de pistola de luz.",
+  "pub": "Bandai",
+  "reception_en": "Contemporary reviewers saw it as a serviceable showcase for the Super Scope peripheral, praising the frantic shooting while noting its short length and repetitive wave patterns.",
+  "reception_pt": "A crítica da época o viu como uma vitrine competente para o periférico Super Scope, elogiando a ação frenética, mas apontando duração curta e ondas repetitivas.",
+  "sources": "Libretro DB",
+  "story_en": "Released exclusively in North America in 1992, Bazooka Blitzkrieg was crafted specifically around Nintendo's wireless Super Scope light-gun bazooka. Players take aim across futuristic cityscapes and military bases, firing rapid blasts and heavy missiles to dismantle a rogue cybernetic uprising.",
+  "story_pt": "Lançado exclusivamente na América do Norte em 1992, Bazooka Blitzkrieg foi criado sob medida para a bazuca sem fio Super Scope da Nintendo. O jogador mira em cenários urbanos futuristas e bases militares, disparando rajadas rápidas e mísseis para conter uma revolta cibernética.",
+  "trivia_en": "Despite its military-sounding title, the game never received a Japanese release and remains one of the earliest third-party titles built solely for the Super Scope.",
+  "trivia_pt": "Apesar do nome de guerra, o jogo nunca foi lançado no Japão e figura entre os primeiros títulos de terceiros feitos exclusivamente para o Super Scope.",
+  "x_to_y": [
+    {
+      "game": "Super Scope 6",
+      "reason_en": "Nintendo's official pack-in anthology that defined light-gun shooting on the SNES.",
+      "reason_pt": "A coletânea oficial da Nintendo que definiu a experiência com o Super Scope no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Battle Clash",
+      "reason_en": "A fan-favorite Super Scope mech dueler with deeper boss-battle mechanics.",
+      "reason_pt": "Um duelo de mechas muito querido pelos fãs do Super Scope, com batalhas de chefes mais elaboradas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Bazooka Blitzkrieg",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

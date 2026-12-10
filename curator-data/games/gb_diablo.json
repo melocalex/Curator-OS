@@ -1,0 +1,42 @@
+{
+  "dev": "Blizzard Entertainment",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Explore the dark cathedral of Tristram in Blizzard's legendary unreleased Game Boy action-RPG prototype.",
+  "hook_pt": "Explore a catedral sombria de Tristram no lendário protótipo nunca lançado de Diablo para Game Boy.",
+  "id": "gb_diablo",
+  "player_en": "Retro historians and Diablo fans are fascinated by how well this canceled prototype crammed dark Tristram atmosphere and real-time combat onto 8-bit hardware.",
+  "player_pt": "Historiadores retrô e fãs de Diablo ficam fascinados em ver como este protótipo cancelado comprimiu o clima sombrio de Tristram e o combate em tempo real nos 8 bits.",
+  "pub": "Blizzard Entertainment",
+  "reception_en": "Never commercially released or reviewed at launch, though later leaked builds earned admiration from retro enthusiasts for their ambitious handheld isometric look.",
+  "reception_pt": "Nunca lançado comercialmente nem avaliado na época, embora compilações vazadas posteriormente tenham rendido admiração pelo ambicioso visual isométrico portátil.",
+  "sources": "Libretro DB · Wikipedia (Diablo (video game)) · Curated Retro Knowledge",
+  "story_en": "Following Diablo's groundbreaking 1997 PC success, Blizzard Entertainment explored bringing the dark-fantasy dungeon crawler to Nintendo's handheld—an unreleased prototype commonly nicknamed Diablo Junior by fans. Designed to translate Tristram's gloomy catacombs, isometric exploration, and hack-and-slash loot loops onto Game Boy hardware, the ambitious project was ultimately shelved before reaching stores. Surviving prototype builds offer a captivating glimpse at what might have been.",
+  "story_pt": "Após o impacto revolucionário de Diablo no PC em 1997, a Blizzard Entertainment estudou levar seu RPG de ação sombrio ao portátil da Nintendo em um projeto nunca lançado — apelidado pelos fãs de Diablo Junior. Pensado para adaptar as catacumbas de Tristram, a exploração isométrica e a coleta de itens ao hardware do Game Boy, o ambicioso protótipo acabou engavetado antes de chegar às lojas. Versões preservadas revelam um vislumbre fascinante do que poderia ter sido.",
+  "trivia_en": "Early concepts for Blizzard's portable Diablo reportedly even toyed with Pokémon-style multi-cartridge editions—Warrior, Rogue, and Sorcerer—before the project was canceled.",
+  "trivia_pt": "Os conceitos iniciais do Diablo portátil chegaram a cogitar múltiplas edições ao estilo Pokémon — Guerreiro, Ladino e Feiticeiro — antes de o projeto ser cancelado.",
+  "x_to_y": [
+    {
+      "game": "Diablo (PC / PlayStation)",
+      "reason_en": "The 1997 dark-fantasy masterpiece whose gothic atmosphere and loot chase defined action RPGs.",
+      "reason_pt": "A obra-prima de fantasia sombria de 1997 cuja atmosfera gótica e busca por saques definiram o gênero.",
+      "type": "series"
+    },
+    {
+      "game": "Gauntlet II (GB)",
+      "reason_en": "Delivers top-down dungeon-crawling monster swarms on the original Game Boy.",
+      "reason_pt": "Entrega exploração de masmorras vista de cima contra enxames de monstros no Game Boy original.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Crystalis (GBC)",
+      "reason_en": "A finished, polished Nintendo handheld action RPG packed with real-time swordplay and upgrades.",
+      "reason_pt": "Um RPG de ação completo e polido no portátil da Nintendo, cheio de combate em tempo real e melhorias.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Diablo",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

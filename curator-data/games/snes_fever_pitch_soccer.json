@@ -1,0 +1,37 @@
+{
+  "dev": "Syrox Developments",
+  "genre": "Sports",
+  "hook_en": "Unleash outrageous power-up tackles and curving super-shots in an upbeat arcade twist on 16-bit soccer.",
+  "hook_pt": "Use divididas poderosas e superchutes com efeito nesta abordagem arcade irreverente do futebol em 16 bits.",
+  "id": "snes_fever_pitch_soccer",
+  "player_en": "Cult 90s football fans love its quirky comic power-ups and over-the-top special moves hidden beneath a classic isometric pitch.",
+  "player_pt": "Fãs cult de futebol dos anos 90 adoram os poderes cômicos e os movimentos especiais exagerados em um campo isométrico clássico.",
+  "pub": "U.S. Gold",
+  "reception_en": "Received mixed-to-positive reviews in 1995, praised for playful arcade personality and approachable controls while trailing Konami's realism.",
+  "reception_pt": "Teve recepção mista a positiva em 1995, elogiado pela personalidade arcade divertida e controles acessíveis, embora distante do realismo da Konami.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Fever Pitch Soccer)",
+  "story_en": "Developed by Syrox Developments and published by U.S. Gold in 1995 (and released in North America as Head-On Soccer), Fever Pitch Soccer traded strict simulation for high-energy arcade fun. Players choose from dozens of international squads featuring star athletes armed with signature abilities—from blinding speed bursts to diving headers and ferocious body checks.",
+  "story_pt": "Desenvolvido pela Syrox Developments e publicado pela U.S. Gold em 1995 (lançado na América do Norte como Head-On Soccer), Fever Pitch Soccer trocou a simulação rígida por pura diversão arcade. O jogador escolhe entre dezenas de seleções com craques equipados com habilidades especiais, de arrancadas velozes e peixinhos até trancos ferozes.",
+  "trivia_en": "Its North American release was retitled Head-On Soccer, emphasizing the game's bruising arcade tackles and dramatic special headers.",
+  "trivia_pt": "Na América do Norte o jogo foi rebatizado como Head-On Soccer, destacando os trancos agressivos e cabeçadas especiais do estilo arcade.",
+  "x_to_y": [
+    {
+      "game": "Mega Man Soccer",
+      "reason_en": "Another offbeat SNES soccer game embracing wild special powers over realism.",
+      "reason_pt": "Outro jogo de futebol diferente no SNES que abraça poderes especiais malucos no lugar do realismo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Delivers the gold-standard isometric SNES football feel if you want tight simulation skill.",
+      "reason_pt": "Entrega o padrão ouro do futebol isométrico no SNES para quem busca habilidade e precisão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Fever Pitch Soccer",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

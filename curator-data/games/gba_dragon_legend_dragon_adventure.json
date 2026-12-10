@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown (Regional ROM Archive)",
+  "genre": "Action / Adventure",
+  "hook_en": "A translated regional ROM archive title promising mythic dragon-themed quests across portable fantasy realms.",
+  "hook_pt": "Um título traduzido de acervos regionais de ROMs que evoca jornadas míticas com dragões por reinos portáteis.",
+  "id": "gba_dragon_legend_dragon_adventure",
+  "player_en": "Handheld archivists catalog it as a literal regional compilation title—often used for translated dragon-starring adventure or Spyro-adjacent releases.",
+  "player_pt": "Arquivistas de portáteis o catalogam como um título literal de coletâneas regionais, comum em versões traduzidas de aventuras estreladas por dragões.",
+  "pub": "Regional ROM Archive",
+  "reception_en": "Because no official GBA cartridge carries the exact title Dragon Legend - Dragon Adventure, there is no formal critical consensus on record.",
+  "reception_pt": "Como nenhum cartucho oficial de GBA carrega o título exato Dragon Legend - Dragon Adventure, não há registro de recepção crítica formal.",
+  "sources": "Curator Archive",
+  "story_en": "Found in bilingual GBA ROM compilations, 'Dragon Legend - Dragon Adventure' is a literal English rendering of a regional Asian title rather than an official Western retail release. Names following this pattern were commonly assigned by compilation distributors to dragon-themed action or platform adventures on the handheld.",
+  "story_pt": "Encontrado em coletâneas bilíngues de ROMs de GBA, 'Dragon Legend - Dragon Adventure' é uma tradução literal para o inglês de um nome regional asiático, e não um lançamento oficial ocidental. Nomes nesse formato eram atribuídos por distribuidoras de compilações a aventuras de ação ou plataforma estreladas por dragões.",
+  "trivia_en": "Many East Asian GBA ROM sets appended paired subtitles like 'Legend - Adventure' when translating Japanese or Western franchise titles back into English.",
+  "trivia_pt": "Muitas listas asiáticas de ROMs de GBA adicionavam subtítulos duplos como 'Legend - Adventure' ao traduzir nomes de franquias de volta para o inglês.",
+  "x_to_y": [
+    {
+      "game": "Spyro: Season of Ice",
+      "reason_en": "Official GBA isometric dragon adventure filled with gem collecting and gliding challenges.",
+      "reason_pt": "Aventura isométrica oficial de dragão no GBA cheia de gemas e desafios de voo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dragon Tales: Dragon Adventures",
+      "reason_en": "Official family-friendly GBA dragon adventure built around light exploration.",
+      "reason_pt": "Aventura oficial infantil de dragões no GBA focada em exploração leve.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000s",
+  "title": "Dragon Legend - Dragon Adventure",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

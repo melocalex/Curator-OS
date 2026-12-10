@@ -1,0 +1,36 @@
+{
+  "dev": "Athena",
+  "genre": "Action",
+  "hook_en": "Spin razor-sharp energy orbs around your starfighter to shred alien fleets in a sleek, techno-fueled SNES shmup.",
+  "hook_pt": "Gire esferas de energia cortantes ao redor da sua nave para fatiar frotas alienígenas neste estiloso shoot 'em up de SNES.",
+  "id": "snes_biometal",
+  "player_en": "Shmup collectors praise the clever risk-reward shield-orb mechanic and smooth pace, making it a hidden 16-bit gem outside Konami and Irem's shadows.",
+  "player_pt": "Colecionadores de jogos de nave elogiam a mecânica inteligente de ataque e defesa com as esferas orbitais, considerando-o uma joia discreta dos 16-bit.",
+  "pub": "Activision",
+  "reception_en": "Critics frequently drew comparisons to R-Type for its biomechanical aesthetic and tough bosses, praising the defensive orb system and punchy music.",
+  "reception_pt": "A crítica comparou bastante o jogo a R-Type pela estética biomecânica e chefes exigentes, elogiando o escudo orbital e a trilha sonora empolgante.",
+  "sources": "Libretro DB · Wikipedia (BioMetal (video game))",
+  "story_en": "Developed by Athena and published outside Japan by Activision in 1993, BioMetal is a horizontal shoot-'em-up built around the versatile GAM shield—four glowing orbs that circle your ship to absorb bullets and slam into alien BioMetals. Equipped with six upgradable weapons, pilots battle through bio-organic citadels to stop humanity's extinction.",
+  "story_pt": "Desenvolvido pela Athena e publicado no Ocidente pela Activision em 1993, BioMetal é um shoot 'em up horizontal centrado no escudo versátil GAM — quatro orbes luminosos que orbitam a nave para absorver tiros e esmagar os invasores BioMetals. Com seis armas evoluíveis, você atravessa cidadelas bio-orgânicas para evitar a extinção humana.",
+  "trivia_en": "For the North American and European release, Activision famously replaced the original Japanese chiptune soundtrack with licensed instrumental remixes of Belgian Eurodance duo 2 Unlimited, including \"Get Ready for This.\"",
+  "trivia_pt": "Para o lançamento ocidental, a Activision substituiu a trilha sonora japonesa original por remixes instrumentais licenciados da dupla eurodance 2 Unlimited, incluindo o hit \"Get Ready for This\".",
+  "x_to_y": [
+    {
+      "game": "R-Type III: The Third Lightning",
+      "reason_en": "An iconic SNES horizontal shmup with biomechanical foes and Force-pod defense mechanics.",
+      "reason_pt": "Um clássico absoluto de nave horizontal no SNES com inimigos biomecânicos e escudo orbital.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "Konami's showcase SNES shooter prized for inventive weapons and atmospheric stages.",
+      "reason_pt": "O espetacular jogo de nave da Konami no SNES, celebrado pelas armas criativas e fases atmosféricas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "BioMetal",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

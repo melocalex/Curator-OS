@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Sports",
+  "hook_en": "Serve aces, rush the net, and climb the world circuit across clay, grass, and hard courts in Nintendo's Mode 7 tennis classic.",
+  "hook_pt": "Dispare saques precisos, suba à rede e conquiste o circuito mundial em quadras de saibro, grama e piso rápido em Mode 7.",
+  "id": "snes_super_tennis",
+  "player_en": "Couch rivals still swear by its crisp ball physics, lob-and-smash mind games, and four-player doubles intensity.",
+  "player_pt": "Rivais de sofá elogiam a física limpa da bola, a disputa tática de lobs e smashes e a intensidade das duplas para até quatro jogadores.",
+  "pub": "Nintendo",
+  "reception_en": "Widely celebrated at the SNES launch for sharp gameplay depth and slick Mode 7 court scaling, remaining a top pick among 16-bit sports titles.",
+  "reception_pt": "Celebrado na estreia do SNES pela profundidade tática e pela quadra em Mode 7, mantendo-se até hoje entre os melhores esportivos dos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Super Tennis)",
+  "story_en": "Developed by Tose and published in Japan by Tonkin House in 1991 before Nintendo brought it worldwide in 1992, Super Tennis set a high bar for early 16-bit sports. Players pick from twenty distinct pros with unique serves and court strengths, battling across singles, doubles, and a full world circuit. Mode 7 scaling gives every baseline sprint and diving volley clear depth perception.",
+  "story_pt": "Desenvolvido pela Tose e publicado no Japão pela Tonkin House em 1991 antes de a Nintendo lançá-lo no mundo em 1992, Super Tennis elevou o padrão esportivo nos 16 bits. Vinte tenistas com atributos próprios disputam partidas simples, duplas e um circuito mundial sobre saibro, grama e cimento. A escala em Mode 7 facilita ler a profundidade de cada bola funda e voleio na rede.",
+  "trivia_en": "In Japan, the game actually carried an official endorsement from professional tennis player Kimiko Date under the title Super Tennis: World Circuit.",
+  "trivia_pt": "No Japão, o jogo teve apoio oficial da tenista Kimiko Date e saiu como Super Tennis: World Circuit.",
+  "x_to_y": [
+    {
+      "game": "Super Mario Tennis",
+      "reason_en": "Carried forward Camelot and Nintendo's lively, accessible court mechanics on later hardware.",
+      "reason_pt": "Levou adiante a acessibilidade e o ritmo empolgante de quadra nas gerações seguintes da Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Soccer",
+      "reason_en": "Another early-SNES Nintendo sports staple showcasing crisp Mode 7 field depth.",
+      "reason_pt": "Outro clássico esportivo do início do SNES que explorou com brilho a profundidade do Mode 7.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Tennis",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Carve across a spinning Mode 7 ice rink as Nintendo brings behind-the-glass 3D hockey to the SNES.",
+  "hook_pt": "Deslize por um rinque giratório em Mode 7 enquanto a Nintendo leva o hóquei 3D para o SNES.",
+  "id": "snes_nhl_stanley_cup",
+  "player_en": "Remembered fondly as an ambitious Mode 7 tech showcase, though players admit the constantly swinging camera takes serious getting used to.",
+  "player_pt": "Lembrado com carinho como uma vitrine ambiciosa do Mode 7, embora jogadores admitam que a câmera giratória constante exige bastante adaptação.",
+  "pub": "Nintendo",
+  "reception_en": "Praised for bold pseudo-3D visuals and smooth skating speed, though critics often docked it for camera dizziness and lacking player names.",
+  "reception_pt": "Elogiado pelo visual pseudo-3D ousado e pela velocidade de patinação, mas criticado na época pela tontura da câmera e pela falta de nomes reais dos atletas.",
+  "sources": "Libretro DB · Wikipedia (NHL Stanley Cup (video game))",
+  "story_en": "Developed by Sculptured Software and published by Nintendo in 1993 (as Super Hockey in Europe), NHL Stanley Cup built directly on the studio's Mode 7 engine from NCAA Basketball. Instead of an overhead rink, the ice rotates dynamically behind the puck carrier, giving slap shots and breakaways dramatic depth. It held official NHL team and Stanley Cup licensing, though without NHLPA approval, players were fictionalized.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Nintendo em 1993 (como Super Hockey na Europa), NHL Stanley Cup aproveitou diretamente a engine Mode 7 criada para NCAA Basketball. Em vez de um rinque visto de cima, o gelo gira dinamicamente atrás de quem conduz o disco, dando grande profundidade aos lances. Tinha licença oficial dos times e da Stanley Cup, mas sem acordo com a NHLPA para nomes reais.",
+  "trivia_en": "If you pause or change camera modes, you can appreciate how the SNES Mode 7 layer scales the entire arena graphics on the fly during turnovers.",
+  "trivia_pt": "Ao alternar as câmeras, fica evidente como o Mode 7 do SNES escala e rotaciona toda a arena em tempo real a cada troca de posse.",
+  "x_to_y": [
+    {
+      "game": "NCAA Basketball",
+      "reason_en": "Sculptured Software's earlier Mode 7 sports breakthrough on SNES.",
+      "reason_pt": "O título esportivo anterior da Sculptured Software com Mode 7 no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NHL '94",
+      "reason_en": "Traditional overhead 16-bit hockey with full player rosters and iconic one-timers.",
+      "reason_pt": "Hóquei tradicional visto de cima com elencos reais completos e chutes de primeira icônicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "NHL Stanley Cup",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

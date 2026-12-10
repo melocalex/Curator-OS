@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Sports",
+  "hook_en": "Step up to the crease in Australia and Europe's premier 16-bit cricket simulation, complete with spin bowling and classic Test tension.",
+  "hook_pt": "Assuma o bastão no principal simulador de críquete de 16 bits da Austrália e Europa, com efeitos de bola e tensão autêntica de torneio.",
+  "id": "snes_super_international_cricket",
+  "player_en": "Australian and British retro players still hail it as one of the greatest console cricket games ever crafted, praising its intuitive batting and bowling meters.",
+  "player_pt": "Jogadores retrô da Austrália e do Reino Unido ainda o celebram como um dos melhores jogos de críquete já feitos para consoles, elogiando os medidores intuitivos de arremesso e rebatida.",
+  "pub": "Nintendo",
+  "reception_en": "Widely praised across PAL territories upon its 1994 release, even earning a coveted spot as a Super NES console pack-in in Australia.",
+  "reception_pt": "Muito elogiado nos territórios PAL em seu lançamento de 1994, chegando inclusive a ser vendido em pacote oficial com o console Super Nintendo na Austrália.",
+  "sources": "Libretro DB · Wikipedia (Super International Cricket)",
+  "story_en": "Developed by Melbourne's Beam Software and published by Nintendo exclusively in Australia and Europe in 1994, Super International Cricket expands upon the NES hit International Cricket. Offering Test matches, One Day Internationals, pitch-wear strategy, and realistic bowling arcs, it captured the sport's tactical depth with remarkable 16-bit clarity.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Nintendo exclusivamente na Austrália e na Europa em 1994, Super International Cricket expande o sucesso de NES International Cricket. Com partidas Test, torneios de um dia, desgaste do gramado e curvas realistas de arremesso, capturou a profundidade tática do esporte com clareza nos 16 bits.",
+  "trivia_en": "Nintendo Australia bundled Super International Cricket directly with SNES consoles—one of the rare times a cricket game served as a system pack-in.",
+  "trivia_pt": "A Nintendo da Austrália chegou a incluir Super International Cricket diretamente na caixa do Super Nintendo, um caso raro de jogo de críquete como título de pacote do console.",
+  "x_to_y": [
+    {
+      "game": "International Cricket",
+      "reason_en": "The 8-bit NES predecessor from Beam Software that kicked off the franchise.",
+      "reason_pt": "O antecessor de 8 bits no NES da Beam Software que deu início à série.",
+      "type": "series"
+    },
+    {
+      "game": "Brian Lara Cricket",
+      "reason_en": "Another iconic 16-bit PAL-region cricket favorite on Sega's Genesis/Mega Drive.",
+      "reason_pt": "Outro grande ícone do críquete em 16 bits na região PAL, lançado para Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super International Cricket",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

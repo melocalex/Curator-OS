@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action / Platform",
+  "hook_en": "An archival Sega Mega Drive catalog entry whose literal English title often corresponds to Chinese-market translations of Pulseman.",
+  "hook_pt": "Um registro de acervo do Mega Drive cujo título literal em inglês remete às traduções chinesas de Pulseman.",
+  "id": "sega_pulse_superman",
+  "player_en": "Collectors digging into international ROM sets recognize \"Pulse superman\" as a literal translation artifact rather than an official Western release name.",
+  "player_pt": "Colecionadores que exploram pacotes internacionais de ROMs reconhecem \"Pulse superman\" como um artefato de tradução literal, e não um lançamento ocidental oficial.",
+  "pub": "Unknown",
+  "reception_en": "No official Western commercial release or contemporary reviews exist under the \"Pulse superman\" title; critical acclaim in the community belongs to Game Freak's Pulseman.",
+  "reception_pt": "Não existe lançamento comercial oficial nem análises sob o título \"Pulse superman\"; o reconhecimento da comunidade pertence ao original Pulseman da Game Freak.",
+  "sources": "Libretro DB (Archival Sega Catalog)",
+  "story_en": "Appearing in comprehensive Mega Drive ROM compilations as \"Pulse superman,\" this entry does not correspond to a distinct licensed Western game; its wording mirrors the literal English translation of the Chinese title used on bootleg and Asian-market labels for Game Freak's 1994 electric action-platformer Pulseman. No standalone official developer or publisher released a game under this exact English title. It remains documented in museum lists for archival tracking.",
+  "story_pt": "Presente em catálogos abrangentes de Mega Drive como \"Pulse superman\", este registro não representa um lançamento ocidental oficial separado; o nome reflete a tradução literal para o inglês do título chinês usado em cartuchos paralelos para Pulseman, o eletrizante jogo de ação da Game Freak de 1994. Nenhuma publicadora oficial lançou um jogo sob esse nome exato. O registro segue documentado apenas para rastreamento de acervo.",
+  "trivia_en": "Pulseman itself was directed by Ken Sugimori and Satoshi Tajiri's Game Freak team before Pokémon turned the studio into a household name.",
+  "trivia_pt": "O próprio Pulseman foi criado pela equipe da Game Freak de Satoshi Tajiri e Ken Sugimori antes de Pokémon transformar o estúdio em fenômeno mundial.",
+  "x_to_y": [
+    {
+      "game": "Pulseman",
+      "reason_en": "The acclaimed 1994 Game Freak original behind the Chinese-translated ROM title.",
+      "reason_pt": "O aclamado original de 1994 da Game Freak por trás do título traduzido do chinês.",
+      "type": "series"
+    },
+    {
+      "game": "Ristar",
+      "reason_en": "Delivers similarly vibrant, late-era 16-bit Mega Drive platforming polish.",
+      "reason_pt": "Entrega plataforma vibrante e altamente polida da reta final do Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Pulse superman",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

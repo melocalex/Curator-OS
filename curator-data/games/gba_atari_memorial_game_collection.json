@@ -1,0 +1,36 @@
+{
+  "dev": "Digital Eclipse",
+  "genre": "Compilation / Arcade",
+  "hook_en": "Six golden-age Atari coin-op legends—from Asteroids to Tempest—packed into one pocket-sized time capsule.",
+  "hook_pt": "Seis lendas da era de ouro dos fliperamas da Atari — de Asteroids a Tempest — reunidas em uma cápsula do tempo de bolso.",
+  "id": "gba_atari_memorial_game_collection",
+  "player_en": "Arcade purists praise Digital Eclipse's authentic emulation and optional trivia galleries, though some miss the tactile feel of Tempest's spinner or Centipede's trackball on a D-pad.",
+  "player_pt": "Puristas de fliperama elogiam a emulação fiel da Digital Eclipse e os extras históricos, embora sintam falta do spinner de Tempest e do trackball de Centipede no direcional.",
+  "pub": "Infogrames",
+  "reception_en": "Released in the West as Atari Anniversary Advance, the compilation earned favorable reviews for crisp emulation, smooth frame rates, and museum-style historical extras on the GBA.",
+  "reception_pt": "Lançada no Ocidente como Atari Anniversary Advance, a coletânea recebeu boas avaliações pela emulação precisa, fluidez e galerias históricas dignas de museu no GBA.",
+  "sources": "Catalog entry (translated title for Atari Anniversary Advance, GBA)",
+  "story_en": "Listed in translated catalogs as Atari Memorial Game Collection, this release corresponds to Atari Anniversary Advance, crafted by emulation specialists Digital Eclipse and published by Infogrames in 2002. The cartridge bundles six foundational Atari arcade classics—Asteroids, Battlezone, Centipede, Missile Command, Super Breakout, and Tempest—alongside unlockable artwork and developer trivia. Screen scaling options helped adapt vertical and vector coin-op visuals to the GBA's wide LCD.",
+  "story_pt": "Listado em catálogos traduzidos como Atari Memorial Game Collection, este título corresponde a Atari Anniversary Advance, produzido pela especialista Digital Eclipse e publicado pela Infogrames em 2002. O cartucho reúne seis pilares dos fliperamas da Atari — Asteroids, Battlezone, Centipede, Missile Command, Super Breakout e Tempest — junto a artes desbloqueáveis e curiosidades históricas, com ajustes de tela para adaptar gráficos vetoriais e verticais ao visor do GBA.",
+  "trivia_en": "Digital Eclipse hid original arcade flyer scans and Atari history trivia behind score milestones, effectively turning the cartridge into a mini interactive museum.",
+  "trivia_pt": "A Digital Eclipse escondeu panfletos originais de fliperama e curiosidades da Atari atrás de metas de pontuação, transformando o cartucho em um pequeno museu interativo.",
+  "x_to_y": [
+    {
+      "game": "Namco Museum (GBA)",
+      "reason_en": "Pairs cleanly with Atari's collection for portable Pac-Man, Galaga, and Dig Dug sessions.",
+      "reason_pt": "Forma dupla perfeita com o pacote da Atari para sessões portáteis de Pac-Man, Galaga e Dig Dug.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Midway's Greatest Arcade Hits (GBA)",
+      "reason_en": "Brings Defender, Joust, and Robotron: 2084 to the GBA via similar Digital Eclipse craftsmanship.",
+      "reason_pt": "Traz Defender, Joust e Robotron: 2084 ao GBA com o mesmo capricho de emulação da Digital Eclipse.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Atari Memorial Game Collection",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Platform",
+  "hook_en": "Shrink down to toy scale as Woody races to reunite with Andy in Pixar's first pocket adventure.",
+  "hook_pt": "Encolha ao tamanho de um brinquedo nesta corrida de Woody para reencontrar Andy na estreia portátil de Toy Story.",
+  "id": "gb_toy_story",
+  "player_en": "Players remember the recognizable film moments and pull-string lasso action, though the monochrome conversion is shorter and simpler than the 16-bit originals.",
+  "player_pt": "Jogadores lembram das cenas fiéis ao filme e do laço de corda do Woody, embora a conversão monocromática seja mais curta e simples que as de 16 bits.",
+  "pub": "Black Pearl Software",
+  "reception_en": "Viewed as a decent handheld tie-in for 1996, adapting Traveller's Tales' visual flair into playable monochrome stages while trimming the console versions' pseudo-3D sections.",
+  "reception_pt": "Visto como um bom título licenciado de 1996, adaptando o charme do jogo de Traveller's Tales para fases 2D portáteis, sem os trechos pseudo-3D dos consoles.",
+  "sources": "Libretro DB · Wikipedia (Toy Story (video game))",
+  "story_en": "Following Traveller's Tales' hit 1995 Genesis and Super NES adaptations of Pixar's Toy Story, Tiertex Design Studios and Black Pearl Software brought Woody's quest to the Game Boy in 1996. Armed with his pull-string whip, Woody navigates Andy's room, Pizza Planet, and Sid's house alongside Buzz Lightyear.",
+  "story_pt": "Após o sucesso das versões de Mega Drive e Super NES em 1995, a Tiertex Design Studios e a Black Pearl Software trouxeram Toy Story ao Game Boy em 1996. Armado com a cordinha nas costas, Woody atravessa o quarto de Andy, o Pizza Planet e a casa do Sid ao lado de Buzz Lightyear.",
+  "trivia_en": "Unlike the Genesis and SNES versions—which boasted groundbreaking pre-rendered 3D sprites and a Doom-like alien maze—the Game Boy port keeps things strictly 2D.",
+  "trivia_pt": "Ao contrário das edições de Mega Drive e SNES — famosas pelos sprites pré-renderizados e pelo labirinto em primeira pessoa —, o jogo de Game Boy mantém toda a ação em 2D.",
+  "x_to_y": [
+    {
+      "game": "Toy Story 2 (Game Boy Color)",
+      "reason_en": "The vibrant 1999 Game Boy Color sequel starring Buzz Lightyear.",
+      "reason_pt": "A sequência colorida de 1999 no Game Boy Color estrelada por Buzz Lightyear.",
+      "type": "series"
+    },
+    {
+      "game": "Toy Story (SNES / Genesis)",
+      "reason_en": "Traveller's Tales' dazzling 16-bit originals with full Pixar-inspired visuals.",
+      "reason_pt": "Os impressionantes originais de 16 bits criados pela Traveller's Tales.",
+      "type": "series"
+    }
+  ],
+  "year": "1996",
+  "title": "Toy Story",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

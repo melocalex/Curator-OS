@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Simulation",
+  "hook_en": "An unverified GBA catalog mystery hinting at rural farm life or hidden-object pastoral fun.",
+  "hook_pt": "Um mistério não verificado do catálogo de GBA que sugere vida no campo ou desafios escondidos em uma fazenda.",
+  "id": "gba_ranch_hide",
+  "player_en": "Found solely in obscure ROM compilations without documented walkthroughs or confirmed commercial provenance.",
+  "player_pt": "Encontrado apenas em compilações obscuras de ROMs, sem guias documentados nem procedência comercial confirmada.",
+  "pub": "Unknown",
+  "reception_en": "No critical reviews or verified release coverage exist for this undocumented title.",
+  "reception_pt": "Não existem análises críticas ou cobertura de lançamento verificadas para este título sem documentação.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Recorded as Ranch hide with no verified developer, publisher, or release year, this title lacks confirmed documentation in standard Game Boy Advance databases. Likely stemming from a garbled or literal translation of a Japanese farm-story or minigame cartridge, its exact origins remain unverified.",
+  "story_pt": "Registrado como Ranch hide sem estúdio, publicadora ou ano confirmados, este título carece de documentação nas bases oficiais do Game Boy Advance. Provavelmente originado de uma tradução literal ou truncada de algum cartucho japonês de fazenda ou minijogos, suas origens exatas seguem incertas.",
+  "trivia_en": "In Japanese, \"Bokujou\" translates to \"Ranch\"—the very word behind Harvest Moon's original name, Bokujou Monogatari.",
+  "trivia_pt": "Em japonês, \"Bokujou\" significa \"Rancho\" — exatamente a palavra que dá nome original à série Harvest Moon (Bokujou Monogatari).",
+  "x_to_y": [
+    {
+      "game": "Harvest Moon: Friends of Mineral Town (GBA)",
+      "reason_en": "The beloved, fully documented pastoral ranching masterpiece on GBA.",
+      "reason_pt": "A amada obra-prima oficial de fazenda e vida rural no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hamtaro: Ham-Ham Games (GBA)",
+      "reason_en": "Offers charming, lighthearted handheld minigames with crystal-clear polish.",
+      "reason_pt": "Oferece minijogos portáteis encantadores e leves com ótimo acabamento.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ranch hide",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

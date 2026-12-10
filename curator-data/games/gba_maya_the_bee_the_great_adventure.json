@@ -1,0 +1,36 @@
+{
+  "dev": "Shin'en Multimedia",
+  "genre": "Platform",
+  "hook_en": "Buzz through lush meadow stages and rescue your hive in Shin'en's colorful European GBA platformer.",
+  "hook_pt": "Zumba por prados vibrantes e resgate sua colmeia neste colorido jogo de plataforma europeu da Shin'en para o GBA.",
+  "id": "gba_maya_the_bee_the_great_adventure",
+  "player_en": "GBA collectors highlight Shin'en's vivid pixel art, silky 60fps scrolling, and upbeat chiptune soundtrack.",
+  "player_pt": "Colecionadores de GBA destacam a pixel art vibrante da Shin'en, a rolagem fluida em 60 quadros por segundo e a trilha chiptune animada.",
+  "pub": "Acclaim",
+  "reception_en": "Regarded as a polished, charming licensed platformer that stood out visually thanks to Shin'en Multimedia's technical mastery of GBA hardware.",
+  "reception_pt": "Considerado um plataforma licenciado caprichado e encantador, que se destacou visualmente graças ao domínio técnico da Shin'en sobre o hardware do GBA.",
+  "sources": "Libretro DB",
+  "story_en": "Maya the Bee: The Great Adventure is a 2002 platform game developed by German studio Shin'en Multimedia and published by Acclaim for the Game Boy Advance. Based on the beloved animated series, it puts players in control of Maya as she flies and hops through vibrant forest and meadow levels to save fellow insects. Despite its gentle children's license, the game showcases impressive technical polish and crisp level layouts.",
+  "story_pt": "Maya the Bee: The Great Adventure é um jogo de plataforma de 2002 desenvolvido pelo estúdio alemão Shin'en Multimedia e publicado pela Acclaim para o Game Boy Advance. Baseado na popular série animada, coloca o jogador no controle de Maya enquanto ela voa e salta por florestas e campos coloridos para resgatar outros insetos. Apesar da licença voltada ao público infantil, o título esbanja capricho técnico e fases bem estruturadas.",
+  "trivia_en": "Developer Shin'en Multimedia later became famous for pushing Nintendo handhelds and consoles to their limits with titles like Iridion 3D, Nanostray, and Fast RMX.",
+  "trivia_pt": "A desenvolvedora Shin'en Multimedia ficou famosa posteriormente por extrair o máximo dos portáteis e consoles da Nintendo com títulos como Iridion 3D, Nanostray e Fast RMX.",
+  "x_to_y": [
+    {
+      "game": "Maya the Bee: Sweet Gold",
+      "reason_en": "A follow-up GBA adventure starring Maya with expanded exploration and puzzles.",
+      "reason_pt": "Uma continuação no GBA estrelada por Maya com exploração e quebra-cabeças ampliados.",
+      "type": "series"
+    },
+    {
+      "game": "Iridion II",
+      "reason_en": "Another technical showcase on GBA from Shin'en Multimedia featuring dazzling pixel art and audio.",
+      "reason_pt": "Outro espetáculo técnico no GBA assinado pela Shin'en Multimedia, com pixel art e áudio impressionantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Maya the Bee - The Great Adventure",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

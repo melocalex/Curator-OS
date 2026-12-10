@@ -1,0 +1,43 @@
+{
+  "dev": "Argonaut Software",
+  "genre": "Shooter",
+  "hook_en": "Morph between a mech walker, tank, and sonic jet in Argonaut's ambitious Super FX 3D polygon shooter.",
+  "hook_pt": "Transforme-se entre robô bípede, tanque e jato supersônico neste ambicioso jogo de tiro em polígonos 3D com chip Super FX da Argonaut.",
+  "id": "snes_vortex",
+  "player_en": "SNES tech buffs admire Vortex as one of the rare third-party Super FX showcases, enjoying its shape-shifting tactical puzzles despite a choppy frame rate.",
+  "player_pt": "Entusiastas de hardware do SNES admiram Vortex como uma rara vitrine do chip Super FX fora da Nintendo, curtindo as transformações táticas apesar dos quadros irregulares.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "Critics praised the impressive polygonal 3D environments and morphing concept on 16-bit hardware, though sluggish frame rates and steep controls held it back.",
+  "reception_pt": "A crítica elogiou os cenários poligonais em 3D e a ideia de transformações no console 16-bit, mas a taxa de quadros baixa e controles pesados limitaram seu brilho.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Vortex (video game)) · Wikipedia PT",
+  "story_en": "Developed by Star Fox co-creator Argonaut Software under the working title Citadel and published by Electro Brain in 1994, Vortex harnesses the Super FX GSU-1 chip to push real-time 3D polygons on the Super NES. Players pilot the Morphing Battle System (MBS), shifting on the fly between a nimble Sonic Jet, an armored Hard Shell tank, a Walker mech, and a Land Burner to tackle planetary assaults. Navigating open 3D arenas requires choosing the right form for heavy firepower, tight ledges, or aerial dogfights.",
+  "story_pt": "Desenvolvido pela Argonaut Software — cocriadora de Star Fox — sob o codinome Citadel e publicado pela Electro Brain em 1994, Vortex usa o chip Super FX GSU-1 para gerar polígonos 3D em tempo real no Super NES. O jogador pilota o sistema MBS, alternando instantaneamente entre o jato Sonic Jet, o tanque blindado Hard Shell, o robô Walker e o veículo Land Burner em missões planetárias. Cada forma cumpre um papel estratégico entre poder de fogo pesado, terreno acidentado e combate aéreo.",
+  "trivia_en": "Vortex is one of very few Super FX games not published directly by Nintendo, showcasing Argonaut's custom 3D chip outside Star Fox and Stunt Race FX.",
+  "trivia_pt": "Vortex é um dos raríssimos jogos com chip Super FX que não foram publicados pela própria Nintendo, mostrando a tecnologia da Argonaut além de Star Fox e Stunt Race FX.",
+  "x_to_y": [
+    {
+      "game": "Star Fox",
+      "reason_en": "Argonaut and Nintendo's iconic rail shooter that pioneered the Super FX chip on SNES.",
+      "reason_pt": "O icônico jogo da Argonaut e Nintendo que estreou o chip Super FX no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dirt Trax FX",
+      "reason_en": "Another third-party Super FX title pushing real-time 3D polygons on the Super NES.",
+      "reason_pt": "Outro título de estúdio terceiro usando o chip Super FX para polígonos 3D no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "MechWarrior",
+      "reason_en": "Cockpit-based 16-bit mech combat on SNES sharing heavy robotic warfare themes.",
+      "reason_pt": "Combate de robôs gigantes em primeira pessoa no SNES com foco em batalhas táticas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Vortex",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Sebastien Delestaing",
+  "genre": "Homebrew / Port",
+  "hook_en": "Swap and match sparkling gems in an open-source puzzle favorite born from the Bejeweled craze.",
+  "hook_pt": "Troque e combine gemas brilhantes em um quebra-cabeça de código aberto nascido da febre de Bejeweled.",
+  "id": "ports_gweled",
+  "player_en": "Casual puzzle fans appreciate its soothing sound effects, zero microtransactions, and endless chill matching on Linux and handheld ports.",
+  "player_pt": "Fãs casuais de quebra-cabeça apreciam os efeitos sonoros relaxantes, zero microtransações e partidas infinitas tranquilas em Linux e portáteis.",
+  "pub": "Open Source / GPL",
+  "reception_en": "Longstanding favorite in Linux software repositories and retro handheld packs for delivering crisp, ad-free match-three gameplay.",
+  "reception_pt": "Favorito de longa data em repositórios Linux e pacotes de portáteis retrô por entregar partidas de combinar três peças com nitidez e sem anúncios.",
+  "release_date": "2003",
+  "sources": "Wikipedia (Bejeweled (video game)); Open-source Linux/handheld port archives",
+  "story_en": "Created by Sebastien Delestaing in the early 2000s, Gweled is an open-source GNOME and SDL reimagining of PopCap's smash hit Bejeweled. Players swap adjacent jewels to line up sets of three or more across timed and endless modes, making it a perennial staple on desktop Linux and pocket gaming devices.",
+  "story_pt": "Criado por Sebastien Delestaing no início dos anos 2000, Gweled é uma releitura de código aberto para GNOME e SDL do sucesso Bejeweled, da PopCap. Os jogadores trocam joias adjacentes para alinhar trios ou mais peças em modos cronometrados ou infinitos, tornando-se presença constante no Linux e em portáteis.",
+  "trivia_en": "The \"G\" in Gweled stands for GNOME, the Linux desktop environment for which the match-three clone was originally built.",
+  "trivia_pt": "O \"G\" em Gweled vem de GNOME, o ambiente gráfico do Linux para o qual o clone de combinar joias foi originalmente criado.",
+  "x_to_y": [
+    {
+      "game": "2048",
+      "reason_en": "Equally pure, hypnotic score-chasing puzzle gameplay on retro handhelds.",
+      "reason_pt": "Jogabilidade igualmente pura e hipnotizante de quebra-cabeça em busca de recordes nos portáteis retrô.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Blockdude",
+      "reason_en": "Classic homebrew puzzle diversion ideal for short, satisfying handheld breaks.",
+      "reason_pt": "Passatempo clássico de quebra-cabeça homebrew ideal para pausas curtas no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Gweled",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Masaya Games",
+  "genre": "Action",
+  "hook_en": "Pilot a heavy Assault Suit mech across war-torn orbit and Earth in one of the SNES's finest action masterpieces.",
+  "hook_pt": "Pilote um mecha pesado entre a órbita e campos de batalha terrestres em uma das maiores joias de ação do SNES.",
+  "id": "snes_cybernator",
+  "player_en": "Beloved for its tactile mech weight—shield blocking, thruster dashes, weapon upgrades, and destructible environments that feel truly heroic.",
+  "player_pt": "Adorado pelo peso tático do mecha — bloqueio com escudo, propulsores, evolução de armas e cenários destrutíveis de encher os olhos.",
+  "pub": "Masaya Games",
+  "reception_en": "Critically praised as a standout 16-bit action showcase for its cinematic set-pieces, tight controls, and atmospheric soundtrack.",
+  "reception_pt": "Elogiado pela crítica como um espetáculo de ação 16 bits graças às cenas cinematográficas, controles precisos e trilha atmosférica.",
+  "sources": "Libretro DB · Wikipedia (Assault Suits Valken)",
+  "story_en": "Developed by NCS/Masaya and localized overseas by Konami in 1993 (after a 1992 Japanese debut as Assault Suits Valken), Cybernator is a prequel to Genesis classic Target Earth. Players step into the cockpit of soldier Jake Brain's towering Assault Suit to fight through orbital colonies, asteroid mines, and atmospheric re-entry assaults. Every mission blends heavy-metal run-and-gun combat with dramatic scripted moments and branching endings based on your performance.",
+  "story_pt": "Desenvolvido pela NCS/Masaya e publicado no Ocidente pela Konami em 1993 (após estrear no Japão em 1992 como Assault Suits Valken), Cybernator serve de prelúdio a Target Earth. No controle do mecha pilotado por Jake Brain, você atravessa colônias espaciais, minas de asteroides e descidas em plena reentrada atmosférica. Cada fase combina tiroteio pesado com momentos épicos e múltiplos desfechos conforme o seu desempenho.",
+  "trivia_en": "Konami's Western localization removed character portraits from dialogue boxes and cut a grim scene in which an enemy commander takes his own life, toning down the war drama.",
+  "trivia_pt": "A localização ocidental feita pela Konami removeu os retratos dos personagens nos diálogos e cortou uma cena sombria de suicídio de um comandante inimigo, suavizando o drama de guerra.",
+  "x_to_y": [
+    {
+      "game": "Target Earth",
+      "reason_en": "The original Assault Suits installment on Mega Drive/Genesis, set later in the same timeline.",
+      "reason_pt": "O primeiro capítulo da série Assault Suits no Mega Drive, situado mais adiante na cronologia.",
+      "type": "series"
+    },
+    {
+      "game": "Metal Warriors",
+      "reason_en": "LucasArts' phenomenal SNES mech action follow-up in spirit, letting pilots exit their suits mid-battle.",
+      "reason_pt": "O sucessor espiritual da LucasArts no SNES, onde você pode até sair do mecha no meio da batalha.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Front Mission: Gun Hazard",
+      "reason_en": "Square's superb side-scrolling mech RPG-action hybrid developed with key Valken staff.",
+      "reason_pt": "Híbrido magistral de mecha e RPG da Square feito com integrantes-chave da equipe de Valken.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Cybernator",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

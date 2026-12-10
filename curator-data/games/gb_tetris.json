@@ -1,0 +1,42 @@
+{
+  "dev": "Nintendo R&D1 / Bullet-Proof Software",
+  "genre": "Puzzle",
+  "hook_en": "Stack falling tetrominoes to iconic Soviet-inspired chiptunes in the pack-in phenomenon that defined the Game Boy.",
+  "hook_pt": "Encaixe peças ao som de clássicos em 8 bits no fenômeno que veio na caixa do Game Boy e conquistou o mundo.",
+  "id": "gb_tetris",
+  "player_en": "Revered as timeless perfection—players still chase 9-9 high-speed runs, Link Cable head-to-head duels, and the rocket-launch ending.",
+  "player_pt": "Venerado como perfeição atemporal — jogadores ainda buscam recordes na velocidade máxima, duelos no cabo Link e o icônico final do foguete.",
+  "pub": "Nintendo",
+  "reception_en": "Universally acclaimed as one of the greatest video games ever made, selling over 35 million copies and turning the Game Boy into a global mainstream juggernaut.",
+  "reception_pt": "Aclamado universalmente como um dos maiores jogos da história, vendendo mais de 35 milhões de cópias e transformando o Game Boy em um fenômeno cultural global.",
+  "sources": "Libretro DB · Wikipedia (Tetris) · Wikipedia PT",
+  "story_en": "Created by Soviet engineer Alexey Pajitnov in 1984 on the Electronika 60, Tetris became a cultural titan when Nintendo's Henk Rogers secured handheld rights and bundled it with the Game Boy in 1989. Developed with Nintendo R&D1 and Bullet-Proof Software, its simple line-clearing loop, tight controls, and Link Cable two-player mode hooked millions worldwide.",
+  "story_pt": "Criado pelo engenheiro soviético Alexey Pajitnov em 1984 no Electronika 60, Tetris virou um gigante mundial quando Henk Rogers garantiu os direitos portáteis e a Nintendo o incluiu na caixa do Game Boy em 1989. Com controles precisos, música marcante e duelo via cabo Link, conquistou dezenas de milhões de jogadores.",
+  "trivia_en": "Legendarily, Henk Rogers convinced Nintendo president Minoru Arakawa to bundle Tetris instead of Super Mario Land by pointing out that if you want everyone—not just kids—to buy a Game Boy, you pack in Tetris.",
+  "trivia_pt": "Henk Rogers convenceu a Nintendo a incluir Tetris na caixa do Game Boy em vez de Super Mario Land argumentando que, para vender o console para adultos e crianças igualmente, o quebra-cabeça era imbatível.",
+  "x_to_y": [
+    {
+      "game": "Tetris DX",
+      "reason_en": "The 1998 Game Boy Color upgrade adding color, battery saves, and Vs. CPU mode.",
+      "reason_pt": "A evolução de 1998 para Game Boy Color com cores, salvamento e modo contra a CPU.",
+      "type": "series"
+    },
+    {
+      "game": "Dr. Mario (Game Boy)",
+      "reason_en": "Nintendo R&D1's infectious pill-matching puzzle companion on the same handheld.",
+      "reason_pt": "O viciante quebra-cabeça de cápsulas da Nintendo R&D1 no mesmo portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Yoshi's Cookie",
+      "reason_en": "Crisp, addictive monochrome puzzle action built for quick portable sessions.",
+      "reason_pt": "Quebra-cabeça ágil e viciante ideal para partidas rápidas no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Tetris",
+  "platform": "gb",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

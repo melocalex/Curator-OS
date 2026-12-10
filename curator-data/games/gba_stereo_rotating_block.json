@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "Rotate geometric pieces into place in this machine-translated GBA block-puzzle catalog entry.",
+  "hook_pt": "Gire peças geométricas até encaixá-las nesta listagem traduzida de puzzle de blocos para GBA.",
+  "id": "gba_stereo_rotating_block",
+  "player_en": "Puzzle fans combing older ROM archives recognize the title as a literal translation of a 3D or rotating-block puzzler for GBA.",
+  "player_pt": "Fãs de quebra-cabeças que exploram arquivos antigos reconhecem o título como uma tradução literal de um jogo de blocos giratórios do GBA.",
+  "pub": "Unknown",
+  "reception_en": "No standalone critical reception is documented under this translated catalog name.",
+  "reception_pt": "Não há recepção crítica registrada especificamente sob este nome traduzido de catálogo.",
+  "sources": "Retro catalog archival record",
+  "story_en": "\"Stereo rotating block\" appears in legacy Asian-to-English ROM catalogs as a literal translation describing a spatial block-turning puzzle release for the Game Boy Advance. Throughout the GBA's lifespan, numerous compact spatial puzzlers—spanning rotating-grid challenges, 3D-styled Tetris variants, and isometric block movers—were cataloged with descriptive translated names in compilation indexes. Without an official Western match attached to the alias, it survives as an archival reference to those clever portable brainteasers.",
+  "story_pt": "\"Stereo rotating block\" aparece em antigos catálogos asiáticos de ROMs traduzidos para o inglês para descrever um jogo de quebra-cabeça espacial com blocos giratórios no Game Boy Advance. Ao longo da vida do GBA, vários puzzles compactos — envolvendo grades rotativas, variações de Tetris com efeito 3D e blocos isométricos — receberam títulos descritivos traduzidos em listas de coletâneas. Sem uma identificação oficial ocidental única vinculada ao apelido, permanece como registro curioso desses desafios portáteis.",
+  "trivia_en": "In Chinese software catalogs, the character for \"3D\" or \"volumetric\" (立体) is routinely translated by machine tools as \"Stereo,\" leading to titles like \"Stereo Rotating Block.\"",
+  "trivia_pt": "Em catálogos chineses, o termo usado para \"3D\" ou \"tridimensional\" costuma ser traduzido automaticamente como \"Stereo\", gerando nomes como \"Stereo Rotating Block\".",
+  "x_to_y": [
+    {
+      "game": "Polarium Advance",
+      "reason_en": "A crisp GBA logic puzzler built around flipping black-and-white tiles.",
+      "reason_pt": "Um excelente jogo de lógica no GBA baseado em virar blocos pretos e brancos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris Worlds",
+      "reason_en": "The GBA showcase for rotating falling blocks across themed 3D-styled backdrops.",
+      "reason_pt": "A edição de GBA focada em girar peças clássicas em cenários com efeito 3D.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Stereo rotating block",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Prolific",
+  "genre": "Racing",
+  "hook_en": "Drift through mud, fairy-tale castles, and swamp tracks with twelve Shrek universe racers.",
+  "hook_pt": "Derrape na lama e em castelos encantados com doze corredores do universo de Shrek.",
+  "id": "gba_shrek_swamp_kart_speedway",
+  "player_en": "Handheld racing fans remember it as a quirky licensed kart clone whose chunky Mode 7-style tracks offer quick nostalgia for early GBA days.",
+  "player_pt": "Fãs de corrida portátil lembram dele como um clone curioso de kart licenciado, com pistas em estilo Mode 7 que rendem partidas rápidas e nostálgicas.",
+  "pub": "TDK Mediactive",
+  "reception_en": "Contemporary reviews were generally negative to mixed, criticizing sluggish handling and AI rubber-banding compared to Mario Kart: Super Circuit.",
+  "reception_pt": "As análises da época foram de negativas a mistas, criticando os controles pesados e a dificuldade artificial da IA frente a Mario Kart: Super Circuit.",
+  "release_date": "2002-03-18",
+  "sources": "Libretro DB · Wikipedia (Shrek Swamp Kart Speedway)",
+  "story_en": "Developed by Prolific Publishing and released by TDK Mediactive in March 2002, Shrek Swamp Kart Speedway brought DreamWorks' hit animated cast to the Game Boy Advance. Players choose from twelve characters—including Shrek, Donkey, Fiona, and Lord Farquaad—racing across sixteen courses themed around the swamp, Duloc, and Dragon's Keep.",
+  "story_pt": "Desenvolvido pela Prolific Publishing e lançado pela TDK Mediactive em março de 2002, Shrek Swamp Kart Speedway levou o elenco da DreamWorks às pistas do Game Boy Advance. São doze personagens jogáveis — entre eles Shrek, Burro, Fiona e Lorde Farquaad — disputando dezesseis circuitos inspirados no pântano, em Duloc e na fortaleza do dragão.",
+  "trivia_en": "The GBA cartridge launched nearly two years before Shrek 2 arrived in theaters, making it one of the earliest handheld tie-ins to expand the original film's cast into spin-off racing.",
+  "trivia_pt": "O cartucho foi lançado quase dois anos antes de Shrek 2 chegar aos cinemas, tornando-se um dos primeiros derivados portáteis a expandir o elenco do filme original para as corridas.",
+  "x_to_y": [
+    {
+      "game": "Mario Kart: Super Circuit",
+      "reason_en": "The gold-standard 2D GBA kart racer with crisp drifting and track design.",
+      "reason_pt": "A referência absoluta de corrida de kart 2D no GBA, com derrapagens precisas e pistas brilhantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shrek: Smash n' Crash Racing",
+      "reason_en": "Later Shrek racing spin-off adding combat pickups and mounts.",
+      "reason_pt": "Derivado posterior de corrida de Shrek que adiciona combates e montarias fantásticas.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Shrek - Swamp Kart Speedway",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

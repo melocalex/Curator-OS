@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Osaka",
+  "genre": "Sports",
+  "hook_en": "Rain, snow, bicycle kicks, and Allejo's unstoppable strikes—welcome to the undisputed king of 16-bit console soccer.",
+  "hook_pt": "Chuva, neve, bicicletas e os chutes indefensáveis de Allejo: bem-vindo ao rei absoluto do futebol na geração 16-bit.",
+  "id": "snes_international_superstar_soccer_deluxe",
+  "player_en": "Universally adored across retro communities—especially in Latin America—for its tight passing, hidden referee-dog Easter egg, and legendary fictional superstar Allejo.",
+  "player_pt": "Venerado em todo o mundo — especialmente no Brasil — pela precisão dos passes, pelo código secreto do juiz cachorro e pela lenda imortal do craque Allejo.",
+  "pub": "Konami",
+  "reception_en": "Critics hailed ISS Deluxe as the pinnacle of 16-bit football, praising its refined AI, dynamic weather conditions, scenario challenges, and unmatched multiplayer intensity.",
+  "reception_pt": "A crítica saudou ISS Deluxe como o ápice do futebol 16-bit, elogiando a inteligência artificial refinada, o clima dinâmico, o modo Scenario e o multiplayer imbatível.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (International Superstar Soccer Deluxe)",
+  "story_en": "Released on the Super Nintendo in 1995 as Jikkyou World Soccer 2: Fighting Eleven in Japan and International Superstar Soccer Deluxe abroad, Konami's sequel perfected its 16-bit football formula. Expanding the roster to 36 national teams and adding rain and snow pitches, realistic formations, and dramatic Scenario comebacks, it improved virtually every nuance of its predecessor. Later ported to Mega Drive and PlayStation, the SNES original remains the definitive fan favorite.",
+  "story_pt": "Lançado para Super Nintendo em 1995 (como Jikkyou World Soccer 2 no Japão), International Superstar Soccer Deluxe aperfeiçoou a fórmula da Konami nos 16-bit. Ampliando o elenco para 36 seleções e trazendo gramados com chuva e neve, táticas avançadas e o tenso modo Scenario, superou o antecessor em cada detalhe. Mesmo após sair para Mega Drive e PlayStation, a versão de SNES segue como a favorita absoluta dos fãs.",
+  "trivia_en": "Entering the classic Konami Code at the title screen transforms the match referee and linesmen into running dogs.",
+  "trivia_pt": "Inserir o clássico Konami Code na tela inicial transforma o árbitro e os bandeirinhas em cachorros correndo pelo campo.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer",
+      "reason_en": "The groundbreaking 1994–1995 original that launched Konami's 16-bit football juggernaut.",
+      "reason_pt": "O jogo pioneiro que iniciou a revolução futebolística da Konami no Super Nintendo.",
+      "type": "series"
+    },
+    {
+      "game": "International Sensible Soccer: World Champions",
+      "reason_en": "Offers the ultimate top-down European 16-bit soccer counterpoint to Konami's masterpiece.",
+      "reason_pt": "Oferece a principal alternativa europeia de visão aérea frente à obra-prima da Konami.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "International Superstar Soccer Deluxe",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

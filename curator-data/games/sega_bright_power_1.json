@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An enigmatic unlicensed Sega-era title preserved in ROM archives with little recorded backstory.",
+  "hook_pt": "Um título enigmático da era paralela da Sega preservado em acervos digitais sem histórico oficial registrado.",
+  "id": "sega_bright_power_1",
+  "player_en": "Mainly encountered by archivists and curiosity hunters combing through complete unlicensed Sega Mega Drive and clone-console ROM lists.",
+  "player_pt": "Encontrado principalmente por arquivistas e curiosos que exploram listas completas de ROMs não licenciadas e consoles clones da era Sega.",
+  "pub": "Unknown",
+  "reception_en": "Without an official commercial release or contemporary reviews, Bright Power 1 remains purely an artifact of retro preservation.",
+  "reception_pt": "Sem lançamento comercial oficial nem análises da época, Bright Power 1 permanece apenas como registro histórico de preservação retrô.",
+  "sources": "Libretro DB",
+  "story_en": "Bright Power 1 is cataloged in Libretro's Sega preservation databases without documented developer, publisher, or commercial release year. Like many numbered entries from Asian aftermarket hardware or unauthorized multi-game compilations, its origins sit outside Sega's official licensing records. Preserving these obscure dumps keeps the full picture of global 16-bit and clone-era software intact.",
+  "story_pt": "Bright Power 1 consta nos bancos de preservação da Libretro para sistemas Sega sem informações documentadas de estúdio, publicadora ou ano oficial. Assim como vários títulos numerados de placas asiáticas paralelas ou coletâneas não autorizadas, sua origem foge aos registros comerciais da Sega. Manter esses arquivos catalogados ajuda a preservar todo o panorama global dos consoles alternativos da época.",
+  "trivia_en": "Numbered suffixes like '1' frequently appeared on Asian aftermarket cartridges and plug-and-play boards to distinguish revisions or multi-cart compilations.",
+  "trivia_pt": "Sufixos numerados como '1' eram comuns em cartuchos asiáticos paralelos e placas plug-and-play para diferenciar revisões ou coletâneas.",
+  "x_to_y": [
+    {
+      "game": "Big Whirlwind",
+      "reason_en": "Another undocumented Sega-era archive entry from the obscure aftermarket cartridge scene.",
+      "reason_pt": "Outra entrada pouco documentada nos arquivos da Sega vinda do mercado paralelo de cartuchos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bird Man Fighter",
+      "reason_en": "Shares the same mysterious preservation-only status in complete Sega ROM databases.",
+      "reason_pt": "Compartilha o mesmo status misterioso de preservação em bancos completos de ROMs da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Bright power 1",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

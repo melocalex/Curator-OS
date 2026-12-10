@@ -1,0 +1,36 @@
+{
+  "dev": "Imaginative Technology Land (I.T.L.)",
+  "genre": "Action",
+  "hook_en": "Transform between sleek starfighter and battle mecha to unleash screen-clearing Arrow Flash blasts.",
+  "hook_pt": "Alterne entre caça espacial e robô de combate para disparar o devastador ataque Arrow Flash.",
+  "id": "sega_arrow_flash",
+  "player_en": "Shoot-'em-up players enjoy its accessible difficulty, crisp sprite work, and satisfying jet-to-mech transformations, making it a welcoming entry point into Genesis shmups.",
+  "player_pt": "Jogadores de nave elogiam a dificuldade acessível, os sprites caprichados e a transformação satisfatória entre jato e mecha, tornando-o uma ótima porta de entrada ao gênero no console.",
+  "pub": "Renovation Products",
+  "reception_en": "Critics in 1990 appreciated its colorful anime aesthetics and smooth horizontal shooting, while noting it felt less intense than arcade heavyweights like Thunder Force III.",
+  "reception_pt": "Críticos de 1990 gostaram do visual anime colorido e da fluidez dos tiros horizontais, embora tenham notado uma intensidade menor que a de pesos-pesados como Thunder Force III.",
+  "sources": "Libretro DB · Wikipedia (Arrow Flash)",
+  "story_en": "Created by Imaginative Technology Land (I.T.L.) and released in 1990 by Sega in Japan and Europe and by Renovation Products in North America, Arrow Flash is a horizontal shoot 'em up starring pilot Zana Keene. Flying a prototype transforming fighter-mecha inherited from her grandfather, she shifts forms on the fly to adapt her weapon spread and charge the screen-clearing Arrow Flash special. Its brisk pace and five-stage structure showcase early 16-bit arcade-style console action.",
+  "story_pt": "Criado pela Imaginative Technology Land (I.T.L.) e lançado em 1990 pela Sega no Japão e na Europa e pela Renovation nos EUA, Arrow Flash coloca Zana Keene no comando de um caça protótipo capaz de virar mecha. Alternar entre nave e robô muda o padrão dos tiros e prepara o ataque especial que limpa a tela. Com cinco fases ágeis, é um representante charmoso dos jogos de nave do início do Mega Drive.",
+  "trivia_en": "Players can pick between two special-attack modes on the title screen: an invincible dash-charge strike or a multi-directional laser burst.",
+  "trivia_pt": "Antes de começar, dá para escolher entre dois estilos para o ataque especial Arrow Flash: uma investida invencível para a frente ou rajadas de laser em várias direções.",
+  "x_to_y": [
+    {
+      "game": "Thunder Force III",
+      "reason_en": "Another 1990 horizontal Genesis shooter packed with varied weapon loadouts and standout synth music.",
+      "reason_pt": "Outro clássico de nave horizontal de 1990 no Mega Drive, repleto de armas variadas e trilha marcante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gynoug",
+      "reason_en": "Published by Masaya/NCS around the same era, offering rich sprite artistry and memorable boss encounters.",
+      "reason_pt": "Lançado na mesma época com sprites detalhados e chefes memoráveis em ação horizontal.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Arrow Flash",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

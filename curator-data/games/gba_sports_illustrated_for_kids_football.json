@@ -1,0 +1,37 @@
+{
+  "dev": "Sennari Interactive",
+  "genre": "Sports",
+  "hook_en": "Call quick plays and dash for the end zone in this streamlined, kid-oriented GBA gridiron title.",
+  "hook_pt": "Escolha jogadas rápidas e avance até a end zone neste jogo acessível de futebol americano no GBA.",
+  "id": "gba_sports_illustrated_for_kids_football",
+  "player_en": "Retro sports fans remember it as a straightforward arcade football cart with readable overhead angles and low-barrier controls.",
+  "player_pt": "Fãs de jogos esportivos retrô lembram dele como um cartucho direto de futebol americano arcade, com visão superior clara e controles fáceis.",
+  "pub": "Bam Entertainment",
+  "reception_en": "Drew modest reviews upon its 2003 launch, offering simple arcade gridiron action without the polish or licensing of Madden handheld entries.",
+  "reception_pt": "Teve críticas modestas no lançamento em 2003, entregando ação simples de futebol americano sem o polimento ou as licenças da série Madden no portátil.",
+  "release_date": "2003-04-28",
+  "sources": "Libretro DB · Sports Illustrated for Kids: Football (GBA)",
+  "story_en": "Following up their 2001 baseball release, Sennari Interactive and BAM! Entertainment teamed up again for Sports Illustrated for Kids: Football on Game Boy Advance in 2003. Aimed squarely at casual and younger sports fans, it trims away complex playbooks in favor of streamlined formations, brisk tackles, and clear on-field indicators. Players guide custom youth squads through single matchups or tournament brackets.",
+  "story_pt": "Dando sequência ao jogo de beisebol de 2001, a Sennari Interactive e a BAM! Entertainment se uniram novamente em 2003 para lançar Sports Illustrated for Kids: Football no Game Boy Advance. Voltado ao público jovem e casual, o título deixa de lado manuais táticos complexos em favor de formações enxutas, placares ágeis e indicações claras em campo. Os jogadores comandam times juvenis em partidas avulsas ou torneios.",
+  "trivia_en": "Sennari Interactive created both Sports Illustrated for Kids handheld games, focusing on budget-friendly, easy-to-learn sports adaptations for BAM! Entertainment.",
+  "trivia_pt": "A Sennari Interactive desenvolveu os dois jogos portáteis da linha Sports Illustrated for Kids, apostando em títulos esportivos simples e acessíveis para a BAM! Entertainment.",
+  "x_to_y": [
+    {
+      "game": "Sports Illustrated for Kids: Baseball",
+      "reason_en": "The earlier Sports Illustrated for Kids entry on GBA with the same arcade accessibility.",
+      "reason_pt": "O jogo anterior da linha Sports Illustrated for Kids no GBA com a mesma pegada acessível.",
+      "type": "series"
+    },
+    {
+      "game": "Backyard Football",
+      "reason_en": "A beloved arcade-style GBA football game featuring colorful kid athletes.",
+      "reason_pt": "Outro ótimo representante de futebol americano arcade juvenil no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Sports Illustrated for Kids - Football",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

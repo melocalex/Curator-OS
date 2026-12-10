@@ -1,0 +1,43 @@
+{
+  "dev": "Vicarious Visions",
+  "genre": "Platform",
+  "hook_en": "Spin, belly-flop, and shrink-proof the planet in Crash Bandicoot's vibrant 2002 GBA debut.",
+  "hook_pt": "Gire, dê barrigadas e salve um planeta encolhido na vibrante estreia portátil de Crash Bandicoot em 2002.",
+  "id": "gba_crash_bandicoot_the_huge_adventure",
+  "player_en": "Retro platformer fans celebrate it as one of the GBA's finest 2D mascot adventures, nailing the PlayStation trilogy's snappy rhythm.",
+  "player_pt": "Fãs de plataforma retrô celebram o jogo como uma das melhores aventuras 2D de mascote do GBA, capturando bem o ritmo da trilogia do PlayStation.",
+  "pub": "Universal Interactive",
+  "reception_en": "Earned strong praise from handheld reviewers for its crisp pixel art, responsive controls, and faithful adaptation of console Crash gameplay.",
+  "reception_pt": "Recebeu elogios da crítica portátil pela pixel art caprichada, controles responsivos e adaptação fiel da jogabilidade dos consoles.",
+  "release_date": "2002-02-25",
+  "sources": "Libretro DB · GBA Retro Catalog",
+  "story_en": "Developed by Vicarious Visions and published by Universal Interactive in 2002, Crash Bandicoot: The Huge Adventure shrinks Earth to marble size thanks to Dr. Neo Cortex's latest scheme. Crash leaps across 20 colorful 2D levels—plus pseudo-3D polar-bear and boulder chase stages—while unlocking signature upgrades like the double jump and bazooka.",
+  "story_pt": "Desenvolvido pela Vicarious Visions e publicado pela Universal Interactive em 2002, Crash Bandicoot: The Huge Adventure encolhe a Terra ao tamanho de uma bola de gude nos planos do Dr. Neo Cortex. Crash percorre 20 fases 2D coloridas — além de perseguições em pseudo-3D — desbloqueando poderes clássicos como o salto duplo e a bazuca.",
+  "trivia_en": "In Europe and Australia, the exact same game was released under the title Crash Bandicoot XS.",
+  "trivia_pt": "Na Europa e na Austrália, exatamente o mesmo jogo foi lançado com o título Crash Bandicoot XS.",
+  "x_to_y": [
+    {
+      "game": "Crash Bandicoot 2: N-Tranced",
+      "reason_en": "Vicarious Visions' 2003 GBA sequel adding Atlasphere stages and Egyptian-themed worlds.",
+      "reason_pt": "A sequência de 2003 no GBA que adiciona fases de Atlasphere e mundos com temática egípcia.",
+      "type": "series"
+    },
+    {
+      "game": "Crash Bandicoot XS",
+      "reason_en": "The European PAL release of this exact same adventure.",
+      "reason_pt": "A versão europeia (PAL) exatamente desta mesma aventura portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Rayman Advance",
+      "reason_en": "Another gorgeous early-GBA mascot platformer packed with fluid animation and secret cages.",
+      "reason_pt": "Outro belo jogo de plataforma de mascote do início do GBA, cheio de animações fluidas e segredos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Crash Bandicoot - The Huge Adventure",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

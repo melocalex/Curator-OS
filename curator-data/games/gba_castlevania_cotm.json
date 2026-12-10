@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment Kobe",
+  "genre": "Action-Adventure",
+  "hook_en": "Crack the Hunter Whip and fuse Action and Attribute cards to rescue your master in GBA's launch Castlevania!",
+  "hook_pt": "Estale o chicote e combine cartas de Ação e Atributo para salvar seu mestre no Castlevania de estreia do GBA!",
+  "id": "gba_castlevania_cotm",
+  "player_en": "Fans cherish its tough-as-nails bosses, soaring baroque soundtrack, and addictive Dual Set-Up card combos—even on dim screens.",
+  "player_pt": "Fãs adoram os chefes desafiadores, a trilha barroca marcante e os combos viciantes de cartas do sistema Dual Set-Up.",
+  "pub": "Konami",
+  "reception_en": "A standout GBA launch hit praised for deep exploration, rich atmosphere, and rewarding difficulty despite dark visuals on original hardware.",
+  "reception_pt": "Um grande destaque do lançamento do GBA, elogiado pela exploração profunda, atmosfera gótica e desafio intenso, apesar dos tons escuros na tela original.",
+  "sources": "Libretro DB · Wikipedia (Castlevania: Circle of the Moon) · Wikipedia PT",
+  "story_en": "Released as a Game Boy Advance launch title in 2001 by Konami Computer Entertainment Kobe, Castlevania: Circle of the Moon follows vampire hunter Nathan Graves into Dracula's Austrian castle to rescue his mentor Morris Baldwin. Its standout Dual Set-Up System (DSS) lets players pair Action and Attribute cards dropped by monsters to conjure flaming whips, summons, and magical shields.",
+  "story_pt": "Lançado junto ao Game Boy Advance em 2001 pela Konami Computer Entertainment Kobe, Castlevania: Circle of the Moon acompanha o caçador Nathan Graves invadindo o castelo de Drácula para resgatar seu mestre Morris Baldwin. O destaque é o sistema Dual Set-Up (DSS), que combina cartas de Ação e Atributo para criar chicotes flamejantes, invocações e escudos mágicos.",
+  "trivia_en": "In Europe and Australia it launched simply as \"Castlevania,\" dropping the \"Circle of the Moon\" subtitle from the box art.",
+  "trivia_pt": "Na Europa e Austrália o jogo saiu apenas como \"Castlevania\", deixando o subtítulo \"Circle of the Moon\" fora da caixa.",
+  "x_to_y": [
+    {
+      "game": "Castlevania: Aria of Sorrow",
+      "reason_en": "Succeeds Circle of the Moon with brighter visuals and the beloved Tactical Soul system.",
+      "reason_pt": "Sucede Circle of the Moon com visuais mais claros e o aclamado sistema Tactical Soul.",
+      "type": "series"
+    },
+    {
+      "game": "Metroid: Zero Mission",
+      "reason_en": "The gold standard of atmospheric, non-linear sci-fi exploration on the GBA.",
+      "reason_pt": "A referência máxima em exploração atmosférica não linear no próprio GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Castlevania: Circle of the Moon",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

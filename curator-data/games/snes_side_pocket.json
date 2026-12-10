@@ -1,0 +1,43 @@
+{
+  "dev": "Data East",
+  "genre": "Sports",
+  "hook_en": "Sink tricky bank shots and clear stylish trick tables in Data East's smooth jazz-infused 16-bit billiards classic.",
+  "hook_pt": "Encaçape bolas difíceis e vença mesas de jogadas ensaiadas no clássico de sinuca 16-bits embalado por jazz da Data East.",
+  "id": "snes_side_pocket",
+  "player_en": "Retro sports fans love its smooth ball physics, relaxing cocktail-lounge jazz soundtrack, and surprisingly addictive Trick Shot puzzles that reward clever spin control.",
+  "player_pt": "Fãs de esportes retrô adoram a física fluida das bolas, a trilha relaxante de jazz de salão e os desafios viciantes de Trick Shot que premiam o controle de efeito no taco.",
+  "pub": "Data East",
+  "reception_en": "Critics praised the 16-bit console remake of Data East's 1986 arcade hit for its intuitive cue aiming, crisp overhead table view, and engaging Trick Shot challenges alongside two-player matches.",
+  "reception_pt": "A crítica elogiou o remake de 16 bits do sucesso arcade de 1986 da Data East pela mira intuitiva, pela visão nítida da mesa e pelos divertidos desafios de Trick Shot, além das partidas para dois jogadores.",
+  "release_date": "1994-07",
+  "sources": "Libretro DB · Wikipedia (Side Pocket) · Wikipedia PT",
+  "story_en": "Born as a 1986 Data East arcade hit before appearing on the NES and Game Boy, Side Pocket received a lush 16-bit overhaul on the Super Nintendo in 1994. Playing Pocket Mode lets you tour increasingly demanding pool halls to beat target scores, while Trick Game tests your mastery of English spin, jump shots, and multi-rail caroms around obstacles. Its sleek presentation and smoky jazz-inspired audio turn every shot into a stylish 90s lounge duel.",
+  "story_pt": "Nascido como um sucesso dos arcades da Data East em 1986 antes de passar por NES e Game Boy, Side Pocket ganhou uma repaginada caprichada em 16 bits no Super Nintendo em 1994. No Pocket Mode, você percorre salões cada vez mais exigentes batendo metas de pontuação, enquanto o Trick Game testa seu domínio de efeito, saltos e tabelas com obstáculos. A apresentação elegante e a trilha inspirada em jazz transformam cada tacada em um duelo estiloso dos anos 90.",
+  "trivia_en": "Data East also spun off an arcade sister series called Pocket Gal, while Side Pocket itself received sequels including Side Pocket 2 and Side Pocket 3 on 32-bit consoles.",
+  "trivia_pt": "A Data East também criou a série derivada Pocket Gal nos arcades, enquanto Side Pocket ganhou continuações como Side Pocket 2 e Side Pocket 3 já na geração 32 bits.",
+  "x_to_y": [
+    {
+      "game": "Side Pocket 2",
+      "reason_en": "The 32-bit follow-up carrying forward Data East's arcade billiards and trick-shot formula.",
+      "reason_pt": "A sequência de 32 bits que deu continuidade ao bilhar arcade e às jogadas ensaiadas da Data East.",
+      "type": "series"
+    },
+    {
+      "game": "Lunar Pool",
+      "reason_en": "Compile's classic 8-bit pool game featuring whimsical themed tables and adjustable friction.",
+      "reason_pt": "O clássico jogo de sinuca em 8 bits da Compile com mesas temáticas criativas e atrito ajustável.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Bowling",
+      "reason_en": "Relaxing, precision-aimed 16-bit SNES parlor sport perfect for couch competition.",
+      "reason_pt": "Esporte de salão em 16 bits no SNES focado em mira precisa e disputas descontraídas no sofá.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Side Pocket",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

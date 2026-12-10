@@ -1,0 +1,42 @@
+{
+  "dev": "Compile",
+  "genre": "Shoot'em Up",
+  "hook_en": "Unleash screen-clearing firepower in Compile's blistering 12-stage vertical shoot 'em up showcase for the SNES.",
+  "hook_pt": "Libere um arsenal que toma a tela inteira no eletrizante shoot 'em up vertical de 12 fases da Compile no SNES.",
+  "id": "snes_space_megaforce",
+  "player_en": "Shmup fans rank Space Megaforce among the absolute finest shooters on the SNES, celebrating its virtually slowdown-free chaos, eight customizable weapons, and razor-sharp pacing.",
+  "player_pt": "Fãs de jogos de nave colocam Space Megaforce entre os melhores do gênero no SNES, celebrando a ação quase sem lentidão, as oito armas personalizáveis e o ritmo afiado.",
+  "pub": "Toho",
+  "reception_en": "Critically acclaimed on release and in retrospect for pushing SNES sprite handling to its limits, earning praise for its smooth performance, deep weapon variety, and balanced challenge.",
+  "reception_pt": "Aclamado no lançamento e em análises retrospectivas por levar a capacidade de sprites do SNES ao limite, com desempenho fluido, grande variedade de armas e desafio equilibrado.",
+  "sources": "Libretro DB · Wikipedia (Space Megaforce)",
+  "story_en": "Developed by shoot 'em up masters Compile and published by Toho in 1992, Space Megaforce—known as Super Aleste in Japan and Europe—is the Super NES entry in the acclaimed Aleste series. Across twelve escalating stages featuring Mode 7 backgrounds and colossal bosses, players pilot the Super Aleste fighter armed with eight distinct, upgradable special weapons. Compile's clever weapon-chip system lets you adjust firing modes on the fly, from wide laser spreads to homing balls of energy.",
+  "story_pt": "Desenvolvido pela especialista Compile e publicado pela Toho em 1992, Space Megaforce — conhecido como Super Aleste no Japão e na Europa — é o capítulo do SNES na aclamada série Aleste. Ao longo de doze fases intensas com fundos em Mode 7 e chefes gigantescos, você pilota o caça equipado com oito armas especiais aprimoráveis. O sistema de chips da Compile permite alternar padrões de disparo em tempo real, de lasers amplos a esferas teleguiadas.",
+  "trivia_en": "The North American release removed the Japanese story cutscenes and anime character portraits of pilot Raz and his crew, trimming the narrative down to pure arcade-style action.",
+  "trivia_pt": "A edição norte-americana removeu as cenas de história e os retratos em estilo anime do piloto Raz e de sua equipe, focando totalmente na ação direta estilo arcade.",
+  "x_to_y": [
+    {
+      "game": "Super Aleste",
+      "reason_en": "The Japanese and European release of the same Compile masterpiece with intact story cutscenes.",
+      "reason_pt": "A versão japonesa e europeia da mesma obra-prima da Compile, com as cenas de história originais preservadas.",
+      "type": "series"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "Konami's visually dazzling SNES shooter combining vertical Mode 7 and horizontal stages.",
+      "reason_pt": "O deslumbrante shooter da Konami no SNES que alterna fases verticais em Mode 7 e horizontais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "M.U.S.H.A.",
+      "reason_en": "Compile's iconic Sega Genesis vertical shooter sharing the same rapid-fire adrenaline and polish.",
+      "reason_pt": "O icônico shooter vertical da Compile no Mega Drive com a mesma adrenalina e refinamento.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Space Megaforce",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "A mysterious archival Game Boy ROM entry with no verified commercial or retail release history.",
+  "hook_pt": "Uma entrada misteriosa de arquivo ROM para Game Boy sem histórico comercial oficial confirmado.",
+  "id": "gb_ultimate_pc_original",
+  "player_en": "Cataloged purely as an anomalous ROM-archive curiosity rather than a known handheld classic.",
+  "player_pt": "Registrado apenas como uma curiosidade anômala em acervos de ROMs, sem histórico de jogo portátil conhecido.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary reviews or official publishing records exist for this title.",
+  "reception_pt": "Não existem análises da época nem registros oficiais de publicação para este título.",
+  "sources": "Retro preservation catalog (unclassified handheld ROM entry)",
+  "story_en": "Ultimate PC Original appears in certain Game Boy preservation lists without verified developer, publisher, or commercial release documentation. Entries of this kind typically originate from mislabeled compilations, homebrew experiments, or obscure unauthorized ROM dumps rather than official Nintendo-licensed cartridges.",
+  "story_pt": "Ultimate PC Original aparece em certas listagens de preservação de Game Boy sem documentação confirmada de estúdio, publicadora ou lançamento comercial. Entradas desse tipo costumam vir de compilações mal rotuladas, experimentos independentes ou dumps não oficiais.",
+  "trivia_en": "Digital preservation projects frequently flag unverified filenames until physical cartridge dumps or developer attributions confirm what they actually contain.",
+  "trivia_pt": "Projetos de preservação digital costumam sinalizar nomes não verificados até que o dump físico do cartucho revele sua real origem.",
+  "x_to_y": [
+    {
+      "game": "Tetris (Game Boy)",
+      "reason_en": "For verified, foundational Game Boy history at its absolute finest.",
+      "reason_pt": "Para mergulhar na história oficial e fundamental do Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Mario Land",
+      "reason_en": "Essential launch-era Nintendo craftsmanship on the handheld.",
+      "reason_pt": "Clássico essencial da Nintendo na estreia do portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ultimate PC original",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

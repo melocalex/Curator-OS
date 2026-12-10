@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Platformer",
+  "hook_en": "Konami's flying ships touch down on foot for a vibrant, jetpack-fueled side-scrolling adventure full of secret exits.",
+  "hook_pt": "As naves da Konami aterrissam para uma vibrante aventura lateral com mochilas a jato, socos carregados e saídas secretas.",
+  "id": "snes_pop_n_twinbee_rainbow_bell_adventures",
+  "player_en": "Platformer fans love its upbeat energy, selectable hero abilities, and multi-exit exploration reminiscent of classic Mario secrets.",
+  "player_pt": "Fãs de plataforma adoram a energia alegre, as habilidades distintas de cada nave e a exploração com saídas secretas.",
+  "pub": "Konami",
+  "reception_en": "Warmly welcomed in Japan and Europe for reinventing TwinBee as a charming platformer, though some noted its bouncy physics take getting used to.",
+  "reception_pt": "Bem acolhido no Japão e na Europa por reinventar TwinBee como jogo de plataforma carismático, embora alguns apontem que a física exige costume.",
+  "sources": "Libretro DB · Wikipedia (Pop'n TwinBee: Rainbow Bell Adventures)",
+  "story_en": "Departing from the franchise's traditional vertical shooting roots in 1994, Pop'n TwinBee: Rainbow Bell Adventures sends TwinBee, WinBee, and GwinBee running and jet-boosting across colorful 2D stages. Players charge up rocket punches, wield whips or hammers, and hunt hidden rainbow bells and alternate exits to thwart Dr. Warumon.",
+  "story_pt": "Afastando-se das raízes de tiro vertical da série em 1994, Pop'n TwinBee: Rainbow Bell Adventures coloca TwinBee, WinBee e GwinBee correndo e usando propulsores em fases 2D coloridas. É possível carregar socos foguete, usar chicotes ou martelos e caçar sinos arco-íris e saídas ocultas contra o Dr. Warumon.",
+  "trivia_en": "It was the very first platformer in the long-running TwinBee series, which until 1994 consisted purely of shoot 'em ups.",
+  "trivia_pt": "Foi o primeiro jogo de plataforma de toda a longa franquia TwinBee, que até 1994 era composta exclusivamente por jogos de navinha.",
+  "x_to_y": [
+    {
+      "game": "Pop'n TwinBee",
+      "reason_en": "Experience the vertical cute 'em up roots of the SNES TwinBee duo.",
+      "reason_pt": "Conheça as raízes de tiro vertical da dupla TwinBee no Super Nintendo.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby Super Star",
+      "reason_en": "If bright, cheerful platforming packed with special abilities and secret-hunting appeals to you.",
+      "reason_pt": "Se plataformas alegres cheias de poderes variados e segredos escondidos te conquistam.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sparkster",
+      "reason_en": "Another joyful Konami SNES action-platformer built around rocket-pack dashes and bright spectacle.",
+      "reason_pt": "Outro alegre jogo de ação e plataforma da Konami no SNES movido a propulsor a jato.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Pop'n TwinBee - Rainbow Bell Adventures",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

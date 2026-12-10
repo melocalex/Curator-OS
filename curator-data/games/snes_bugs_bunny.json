@@ -1,0 +1,36 @@
+{
+  "dev": "Viacom New Media",
+  "genre": "Platform",
+  "hook_en": "Outwit classic Looney Tunes rivals with giant mallets, cream pies, and cartoon acrobatics in Bugs Bunny's SNES caper.",
+  "hook_pt": "Engane rivais clássicos dos Looney Tunes com marretas gigantes, tortas e acrobacias cartunescas nesta aventura do Pernalonga no SNES.",
+  "id": "snes_bugs_bunny",
+  "player_en": "Looney Tunes fans enjoy the faithful squash-and-stretch animations and boss cameos, though the tricky platforming and high difficulty catch casual players off guard.",
+  "player_pt": "Fãs dos Looney Tunes adoram as animações expressivas e as participações dos vilões clássicos, embora o desafio alto surpreenda quem espera um jogo infantil fácil.",
+  "pub": "Sunsoft",
+  "reception_en": "Critics praised the expressive Warner Bros. character sprites and playful slapstick gags, while noting unforgiving controls during precision jumps.",
+  "reception_pt": "Críticos elogiaram os sprites expressivos da Warner Bros. e as gags visuais fiéis, apontando apenas controles exigentes nos saltos de precisão.",
+  "sources": "Libretro DB",
+  "story_en": "Cataloged under the short title Bugs Bunny, this SNES action-platformer corresponds to Bugs Bunny: Rabbit Rampage, developed by Viacom New Media and published by Sunsoft in 1994 (released in Japan by Kemco). Bugs dashes through classic cartoon set pieces, lobbing pies and dodging traps to confront Elmer Fudd, Yosemite Sam, and Daffy Duck.",
+  "story_pt": "Catalogado sob o título curto Bugs Bunny, este jogo de ação e plataforma do SNES corresponde a Bugs Bunny: Rabbit Rampage, criado pela Viacom New Media e publicado pela Sunsoft em 1994. O Pernalonga atravessa cenários clássicos dos desenhos arremessando tortas e desviando de armadilhas até encarar Hortelino, Eufrazino e Patolino.",
+  "trivia_en": "At the final showdown, the game breaks the fourth wall by revealing Daffy Duck as the cartoon animator literally redrawing hazards in Bugs's path.",
+  "trivia_pt": "No confronto final, o jogo quebra a quarta parede ao revelar Patolino como o animador do desenho rabiscando armadilhas diretamente no caminho do Pernalonga.",
+  "x_to_y": [
+    {
+      "game": "Bugs Bunny - Rabbit Rampage",
+      "reason_en": "The full North American release entry for Bugs Bunny's SNES slapstick adventure.",
+      "reason_pt": "O registro completo norte-americano da aventura cartunesca do Pernalonga no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Porky Pig's Haunted Holiday",
+      "reason_en": "Another Sunsoft-published Looney Tunes SNES platformer packed with Warner Bros. slapstick.",
+      "reason_pt": "Outro jogo de plataforma dos Looney Tunes publicado pela Sunsoft no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "BUGS BUNNY",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

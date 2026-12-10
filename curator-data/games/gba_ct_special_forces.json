@@ -1,0 +1,42 @@
+{
+  "dev": "Light & Shadow Production",
+  "genre": "Action / Run and Gun",
+  "hook_en": "Deploy behind enemy lines with guns blazing in this Metal Slug-styled GBA counter-terror blitz.",
+  "hook_pt": "Invada linhas inimigas sob chuva de balas nesta blitz portátil de ação no estilo Metal Slug.",
+  "id": "gba_ct_special_forces",
+  "player_en": "GBA action enthusiasts recommend it as a hidden gem for fans craving crisp, fast-paced 2D run-and-gun stages on the go.",
+  "player_pt": "Entusiastas da ação no GBA recomendam o jogo como uma joia escondida para quem busca tiroteio 2D ágil no portátil.",
+  "pub": "Light & Shadow Productions (LSP)",
+  "reception_en": "Well-liked by handheld reviewers for its punchy sprite animations, varied vehicle segments, and tight arcade shooting loop.",
+  "reception_pt": "Bem recebido pela crítica portátil pelas animações ágeis em pixel art, trechos variados com veículos e tiroteio arcade certeiro.",
+  "sources": "Libretro DB · Wikipedia (CT Special Forces)",
+  "story_en": "Developed by French studio Light & Shadow Productions (LSP), CT Special Forces debuted in Europe in 2002 and reached North America in 2004 via Hip Interactive. Playing as elite operatives Stealth Owl and Raptor, players battle the global terrorist network across side-scrolling stages, sniper sequences, and parachute drops.",
+  "story_pt": "Desenvolvido pelo estúdio francês Light & Shadow Productions (LSP), CT Special Forces estreou na Europa em 2002 e chegou à América do Norte em 2004 pela Hip Interactive. No controle dos agentes Stealth Owl e Raptor, o jogador enfrenta terroristas em fases laterais, trechos de precisão e saltos de paraquedas.",
+  "trivia_en": "Its handheld success turned CT Special Forces into a four-game series, followed by Back to Hell, Bioterror, and Fire for Effect.",
+  "trivia_pt": "O sucesso no portátil transformou CT Special Forces em uma série com quatro títulos, seguida por Back to Hell, Bioterror e Fire for Effect.",
+  "x_to_y": [
+    {
+      "game": "CT Special Forces 2: Back to Hell",
+      "reason_en": "Expands the original formula with sharper sprites, new weapons, and tighter stages.",
+      "reason_pt": "Expande a fórmula original com sprites mais detalhados, novas armas e fases ainda mais intensas.",
+      "type": "series"
+    },
+    {
+      "game": "CT Special Forces 3: Bioterror",
+      "reason_en": "Adds night-vision missions and high-tech gadgets to the handheld run-and-gun series.",
+      "reason_pt": "Adiciona missões com visão noturna e equipamentos avançados à série portátil de ação.",
+      "type": "series"
+    },
+    {
+      "game": "Metal Slug Advance",
+      "reason_en": "The premier arcade run-and-gun powerhouse on Game Boy Advance with dazzling pixel craft.",
+      "reason_pt": "A referência máxima de tiroteio lateral estilo arcade no GBA, com pixel art espetacular.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "CT Special Forces",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

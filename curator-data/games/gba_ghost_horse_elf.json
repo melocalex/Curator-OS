@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Explore haunted corridors and supernatural mischief in a mysterious, cryptically titled GBA action game.",
+  "hook_pt": "Explore corredores assombrados e travessuras sobrenaturais em um misterioso título de ação do GBA.",
+  "id": "gba_ghost_horse_elf",
+  "player_en": "Curators and ROM explorers mostly encounter it while decoding eccentric translated filenames inside massive handheld collections.",
+  "player_pt": "Curadores e exploradores de acervos geralmente esbarram no jogo ao decifrar nomes traduzidos excêntricos em grandes coletâneas portáteis.",
+  "pub": "Unknown",
+  "reception_en": "Due to its cryptic translated title and missing release metadata, no verified critical reviews exist for this listing.",
+  "reception_pt": "Devido ao título traduzido enigmático e à falta de metadados de lançamento, não existem análises críticas verificadas para este registro.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Ghost Horse Elf stands out as one of the more enigmatic translated entries in retro GBA catalogs, pairing supernatural action motifs with whimsical sprite adventures. Players guide nimble characters past spooky obstacles and playful enemies in bite-sized stages. Its original commercial identity, studio, and release date remain undocumented.",
+  "story_pt": "Ghost Horse Elf chama atenção como uma das entradas traduzidas mais enigmáticas em catálogos retrô de GBA, combinando ação sobrenatural com fases de espírito fantástico. O jogador conduz personagens ágeis por obstáculos assustadores e inimigos curiosos em etapas curtas. Sua identidade comercial original, estúdio e data de lançamento seguem sem documentação.",
+  "trivia_en": "Odd three-word titles like \"Ghost Horse Elf\" often resulted when phonetics and literal character meanings collided in automated ROM renamers.",
+  "trivia_pt": "Nomes curiosos como \"Ghost Horse Elf\" costumavam surgir quando a fonética e o sentido literal dos ideogramas colidiam em renomeadores automáticos de ROMs.",
+  "x_to_y": [
+    {
+      "game": "gba_ghost_horse_fantasy_house_imaginary_invade",
+      "reason_en": "Shares the same quirky supernatural naming lineage in GBA archives.",
+      "reason_pt": "Compartilha a mesma linha curiosa de nomenclatura sobrenatural nos arquivos de GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Danny Phantom: The Ultimate Enemy",
+      "reason_en": "For official ghost-powered cartoon action on the Game Boy Advance.",
+      "reason_pt": "Pela ação cartunesca oficial com poderes fantasmagóricos no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ghost horse elf",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

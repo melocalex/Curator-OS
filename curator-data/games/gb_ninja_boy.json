@@ -1,0 +1,36 @@
+{
+  "dev": "Culture Brain",
+  "genre": "Action / Adventure",
+  "hook_en": "Punch, kick, and spin through Kung-Fu World as ninja Jack in Culture Brain's lively 1990 Game Boy quest to rescue a kidnapped princess.",
+  "hook_pt": "Lute com socos, chutes e golpes giratórios pelo Mundo do Kung-Fu na pele do ninja Jack para resgatar uma princesa sequestrada em 1990.",
+  "id": "gb_ninja_boy",
+  "player_en": "Retro players enjoy its upbeat arcade brawling and hidden bonus rooms, though many note the tricky jumps and maze-like stages can test your patience.",
+  "player_pt": "Jogadores retrô curtem o combate arcade animado e as salas secretas de bônus, embora muitos destaquem que os saltos exigentes e fases labirínticas testam a paciência.",
+  "pub": "Culture Brain",
+  "reception_en": "Contemporary Game Boy coverage praised its energetic martial-arts action and variety of power-ups, while noting its dated visuals and steep difficulty spikes.",
+  "reception_pt": "A cobertura da época elogiou a ação energética de artes marciais e a variedade de itens, apontando porém visuais modestos e picos de dificuldade bem salgados.",
+  "sources": "Libretro DB · Wikipedia (Ninja Boy)",
+  "story_en": "Developed and published by Culture Brain for the Game Boy in 1990, Ninja Boy is a portable offshoot of the studio's long-running Super Chinese series. Set in Kung-Fu World after the villainous Yoma Clan abducts a princess, the game casts players as Jack battling through multi-directional stages filled with roaming enemies and hidden traps. Along the way, collectible power-ups let Jack unleash tornado kicks, invincibility stars, and ranged attacks.",
+  "story_pt": "Desenvolvido e publicado pela Culture Brain para Game Boy em 1990, Ninja Boy é um derivado portátil da longa série Super Chinese do estúdio. Ambientado no Mundo do Kung-Fu após o perverso Clã Yoma sequestrar uma princesa, o jogo coloca o jogador no controle de Jack por fases multidirecionais repletas de inimigos e armadilhas escondidas. Pelo caminho, itens especiais permitem disparar chutes tornado, ativar invencibilidade e usar ataques à distância.",
+  "trivia_en": "In Japan the game launched as Super Chinese Land, tying directly into Culture Brain's NES action-RPG franchise known in North America as Little Ninja Brothers.",
+  "trivia_pt": "No Japão, o jogo foi lançado como Super Chinese Land, ligando-se diretamente à franquia de RPG de ação de NES da Culture Brain conhecida no Ocidente como Little Ninja Brothers.",
+  "x_to_y": [
+    {
+      "game": "Ninja Boy 2",
+      "reason_en": "Adds full RPG town exploration, turn-based twists, and deeper story progression to Jack's Game Boy adventures.",
+      "reason_pt": "Adiciona exploração completa de cidades em estilo RPG, elementos por turnos e história mais profunda às aventuras de Jack no Game Boy.",
+      "type": "series"
+    },
+    {
+      "game": "Kung-Fu Master",
+      "reason_en": "Delivers tight, punchy side-scrolling martial arts action on the original Game Boy.",
+      "reason_pt": "Entrega ação direta e marcante de artes marciais em progressão lateral no Game Boy original.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Ninja Boy",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

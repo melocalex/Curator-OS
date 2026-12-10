@@ -1,0 +1,42 @@
+{
+  "dev": "Merit Studios",
+  "genre": "Racing",
+  "hook_en": "Tear across breakfast tables, pool tables, and bathtubs in tiny toy racers where falling off the edge is half the chaos.",
+  "hook_pt": "Acelere por mesas de café da manhã, sinuca e banheiras com carrinhos em miniatura onde cair da borda faz parte do caos.",
+  "id": "snes_micro_machines",
+  "player_en": "Multiplayer groups still swear by its frantic couch-racing rules, where pulling a full screen ahead of rivals scores instant points.",
+  "player_pt": "Grupos no sofá ainda juram pela diversão frenética do multiplayer, em que abrir uma tela inteira de vantagem sobre os rivais garante pontos imediatos.",
+  "pub": "Ocean",
+  "reception_en": "Micro Machines earned enthusiastic reviews on SNES for its imaginative tabletop tracks and hilarious multiplayer rivalries, even as solo races proved tricky due to tight camera framing.",
+  "reception_pt": "Micro Machines recebeu ótimas críticas no SNES pelas pistas criativas sobre móveis e pelo multiplayer hilário, ainda que a câmera fechada tornasse as corridas solo exigentes.",
+  "sources": "Libretro DB · Wikipedia (Micro Machines (video game))",
+  "story_en": "Based on Galoob's miniature toy line and originally created by Codemasters on the NES, Micro Machines arrived on the SNES in 1994 via Ocean. Players pilot tiny speedboats, choppers, Jeeps, and Formula racers across giant household obstacles like spilled cereal, rulers, and billiard balls.",
+  "story_pt": "Baseado na linha de brinquedos em miniatura da Galoob e criado originalmente pela Codemasters no NES, Micro Machines chegou ao SNES em 1994 pela Ocean. Os jogadores pilotam lanchas, helicópteros, jipes e carrinhos de Fórmula entre obstáculos gigantes da casa, como cereais derramados, réguas e bolas de sinuca.",
+  "trivia_en": "Because the overhead camera focuses strictly on the lead car, multiplayer rounds use a tug-of-war scoring rule rather than traditional laps—knocking stragglers off-screen awards a point.",
+  "trivia_pt": "Como a câmera superior acompanha apenas o líder, o multiplayer usa uma regra de cabo de guerra em vez de voltas tradicionais: quem deixa os rivais fora da tela marca ponto.",
+  "x_to_y": [
+    {
+      "game": "Micro Machines 2 - Turbo Tournament",
+      "reason_en": "Expands the tabletop chaos with new vehicles, hazard tracks, and more multiplayer modes.",
+      "reason_pt": "Amplia o caos em miniatura com novos veículos, pistas cheias de armadilhas e mais modos multiplayer.",
+      "type": "series"
+    },
+    {
+      "game": "Super Off Road",
+      "reason_en": "Classic top-down arcade multiplayer racing with bouncy physics.",
+      "reason_pt": "Corrida arcade clássica vista de cima com física saltitante e foco no multiplayer.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "Another golden-era SNES couch-racing staple built for friendly rivalries.",
+      "reason_pt": "Outro pilar das corridas de sofá no SNES feito sob medida para rivalidades entre amigos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Micro Machines",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

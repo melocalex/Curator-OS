@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action",
+  "hook_en": "Punch boulders, ride magical gadgets, and settle boss fights with rock-paper-scissors on Planet Paperock.",
+  "hook_pt": "Quebre pedras no soco, use bugigangas malucas e decida chefes no joquempô pelo planeta Paperock.",
+  "id": "sega_alex_kidd_in_the_enchanted_castle",
+  "player_en": "Longtime Sega fans fondly remember its catchy 16-bit tunes, quirky pogo-stick and sukobako bike segments, and the sheer tension of losing a life to Janken luck.",
+  "player_pt": "Fãs veteranos da Sega guardam carinho pela trilha cativante, pelos trechos de pula-pula e moto, e pela tensão de perder uma vida na sorte do joquempô.",
+  "pub": "Sega",
+  "reception_en": "Critics welcomed Alex Kidd's vibrant 16-bit graphics at launch, though the unpredictable rock-paper-scissors boss battles and slippery jumping drew mixed reactions.",
+  "reception_pt": "A crítica elogiou os gráficos coloridos de 16 bits no lançamento, embora as batalhas aleatórias de pedra-papel-tesoura e os saltos escorregadios tenham dividido opiniões.",
+  "sources": "Libretro DB · Wikipedia (Alex Kidd in the Enchanted Castle) · Wikipedia PT",
+  "story_en": "Released in Japan in 1989 and overseas by 1990, Alex Kidd in the Enchanted Castle was Sega's fifth series entry and the mascot's sole 16-bit platformer. Set on the planet Paperock, Alex journeys through vibrant stages to rescue his missing father, King Thor, earning items through classic Janken matches. Originally conceived before Sonic took the spotlight, it bridged Sega's Master System era into the Mega Drive generation.",
+  "story_pt": "Lançado no Japão em 1989 e no Ocidente entre 1989 e 1990, Alex Kidd in the Enchanted Castle foi o quinto capítulo da série e a única aventura de plataforma do mascote em 16 bits. No planeta Paperock, Alex atravessa fases coloridas em busca de seu pai desaparecido, o Rei Thor, conquistando itens nos clássicos duelos de joquempô. Antes da explosão do Sonic, o título serviu de ponte entre a era do Master System e a chegada do Mega Drive.",
+  "trivia_en": "In the original Japanese release, losing a Janken match strips the loser naked with a censored fig leaf—a gag replaced by a falling weight in Western versions.",
+  "trivia_pt": "Na versão original japonesa, quem perdia no joquempô ficava pelado com uma folha de parreira, piada substituída por um peso caindo da tela no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "Alex Kidd in Miracle World",
+      "reason_en": "The beloved 8-bit Master System predecessor that defined Alex's punching and vehicle-riding formula.",
+      "reason_pt": "O aclamado antecessor de 8 bits do Master System que consagrou os socos e veículos do personagem.",
+      "type": "series"
+    },
+    {
+      "game": "Wonder Boy III: Monster Lair",
+      "reason_en": "Another cheerful early Mega Drive action platformer blending arcade charm with colorful fantasy worlds.",
+      "reason_pt": "Outro clássico colorido do início do Mega Drive que mistura plataforma e ação com carisma de fliperama.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Alex Kidd in the Enchanted Castle",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Westone",
+  "genre": "Action RPG",
+  "hook_en": "Buy swords, armor, and magic spells with coins dropped by monsters in Westone's genre-blending arcade-RPG masterpiece.",
+  "hook_pt": "Compre espadas, escudos e magias com o ouro dos monstros nesta obra-prima da Westone que uniu fliperama e RPG.",
+  "id": "sms_wonder_boy",
+  "player_en": "Master System fans cherish its addictive shop upgrades, hidden doors, and secret-filled castle—alongside Tectoy's iconic Mônica no Castelo do Dragão adaptation in Brazil.",
+  "player_pt": "Fãs do Master System adoram a evolução viciante nas lojinhas, as portas secretas e o castelo final — além da histórica versão brasileira Mônica no Castelo do Dragão.",
+  "pub": "Sega / Tec Toy",
+  "reception_en": "Hailed as one of the Master System's finest early classics, praised for blending crisp platforming with rewarding RPG-style equipment progression.",
+  "reception_pt": "Celebrado como um dos melhores clássicos do Master System, muito elogiado por unir plataforma precisa e progressão envolvente de equipamentos.",
+  "release_date": "1988-03-27",
+  "sources": "Libretro DB · Wikipedia (Wonder Boy in Monster Land) · Wikipedia PT",
+  "story_en": "Developed by Westone and published by SEGA in 1988 after its 1987 arcade debut, Wonder Boy in Monster Land boldly transformed the franchise from a simple platformer into an action-RPG adventure. As Tom-Tom journeys to slay the MEKA Dragon, defeated monsters drop gold to buy stronger swords, boots, shields, and magic spells in town shops. Hidden doors, timed health hourglasses, and a winding final labyrinth make every gold coin count.",
+  "story_pt": "Desenvolvido pela Westone e publicado pela SEGA em 1988 após estrear nos fliperamas em 1987, Wonder Boy in Monster Land transformou a série em uma aventura de ação com RPG. Enquanto Tom-Tom parte para derrotar o Dragão MEKA, monstros deixam moedas usadas em lojas para comprar espadas, botas, escudos e magias melhores. Portas ocultas, ampulhetas de tempo e um labirinto final traiçoeiro tornam cada moeda preciosa.",
+  "trivia_en": "In Brazil, Tectoy officially licensed Mauricio de Sousa's characters and reworked this game into Mônica no Castelo do Dragão, replacing Tom-Tom with Mônica and her stuffed rabbit Sansão.",
+  "trivia_pt": "No Brasil, a Tectoy licenciou os personagens de Mauricio de Sousa e transformou este jogo em Mônica no Castelo do Dragão, com a Mônica usando o Sansão no lugar da espada.",
+  "x_to_y": [
+    {
+      "game": "Wonder Boy III: The Dragon's Trap",
+      "reason_en": "The acclaimed Master System sequel picking up right after the MEKA Dragon's defeat.",
+      "reason_pt": "A aclamada sequência no Master System que começa exatamente após a derrota do Dragão MEKA.",
+      "type": "series"
+    },
+    {
+      "game": "Wonder Boy",
+      "reason_en": "The original 1986 skateboard-and-axe arcade platformer that started the franchise.",
+      "reason_pt": "O primeiro jogo da série (1986), focado em ação pura de plataforma com skate e machadinhas.",
+      "type": "series"
+    },
+    {
+      "game": "Zillion II: The Tri Formation",
+      "reason_en": "Another early Master System action classic offering upgrades and sci-fi exploration.",
+      "reason_pt": "Outro clássico de ação do início do Master System com melhorias e exploração.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1988",
+  "title": "Wonder Boy in Monster Land",
+  "platform": "SMS",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

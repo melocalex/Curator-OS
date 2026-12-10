@@ -1,0 +1,37 @@
+{
+  "dev": "Park Place Productions",
+  "genre": "Racing",
+  "hook_en": "Draft rivals at 200 mph on NASCAR-style ovals under ESPN's checkered-flag TV broadcast.",
+  "hook_pt": "Pegue o vácuo dos rivais a mais de 300 km/h em ovais da NASCAR com apresentação televisiva oficial da ESPN.",
+  "id": "snes_espn_speedworld",
+  "player_en": "Stock-car fans appreciate its authentic pit-stop strategy and broadcast framing, despite modest SNES 16-bit visuals.",
+  "player_pt": "Fãs de stock car valorizam a estratégia real de pit stops e o clima de transmissão, apesar do visual simples no SNES.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Critics offered middling scores, appreciating the licensed stock-car presentation and split-screen racing while finding the driving physics flat.",
+  "reception_pt": "A crítica deu notas medianas, elogiando a apresentação licenciada e a tela dividida, mas achando a física de direção pouco empolgante.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (ESPN SpeedWorld (video game))",
+  "story_en": "Released exclusively in North America in 1994 by Sony Imagesoft, ESPN Speedworld brought the cable network's popular stock-car motorsports coverage to the Super Nintendo. Players race across oval and road circuits, managing tire wear, fuel, and drafting maneuvers while competing against a roster of mid-1990s drivers.",
+  "story_pt": "Lançado exclusivamente na América do Norte em 1994 pela Sony Imagesoft, ESPN Speedworld levou a famosa cobertura de automobilismo stock car da emissora ao Super Nintendo. Os jogadores competem em circuitos ovais e mistos, gerenciando desgaste de pneus, combustível e vácuo contra pilotos da metade dos anos 90.",
+  "trivia_en": "The game's title screen was inspired by the 1993 running of the First Union 400 NASCAR race at North Wilkesboro Speedway.",
+  "trivia_pt": "A tela de título do jogo foi inspirada na edição de 1993 da corrida First Union 400 da NASCAR em North Wilkesboro.",
+  "x_to_y": [
+    {
+      "game": "Kyle Petty's No Fear Racing",
+      "reason_en": "Another SNES stock-car racer offering track building and punchier arcade handling.",
+      "reason_pt": "Outro jogo de stock car do SNES com editor de pistas e dirigibilidade mais ágil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ESPN Baseball Tonight",
+      "reason_en": "Companion entry in Sony Imagesoft's 1994 ESPN-licensed SNES sports lineup.",
+      "reason_pt": "Título irmão na linha esportiva de 1994 da Sony Imagesoft licenciada pela ESPN no SNES.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "ESPN Speedworld",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

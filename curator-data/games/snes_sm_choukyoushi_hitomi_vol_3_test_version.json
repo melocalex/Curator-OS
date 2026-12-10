@@ -1,0 +1,37 @@
+{
+  "dev": "EJ Corporation",
+  "genre": "Adult",
+  "hook_en": "A preserved 1995 pre-release test disk for the third volume of EJ Corporation's unlicensed Super Famicom series.",
+  "hook_pt": "Um disquete de teste prévio de 1995 preservado para o terceiro volume da série não licenciada da EJ Corporation.",
+  "id": "snes_sm_choukyoushi_hitomi_vol_3_test_version",
+  "player_en": "Software historians catalog this test build purely to document work-in-progress snapshots from unlicensed 16-bit disk production.",
+  "player_pt": "Historiadores de software catalogam esta compilação de teste apenas para documentar etapas preliminares da produção não oficial em disquete nos 16 bits.",
+  "pub": "EJ Corporation",
+  "reception_en": "Never intended as a retail product, this 1995 test build has no contemporary critical reception.",
+  "reception_pt": "Sem nunca ter sido planejada como produto comercial final, esta compilação de teste de 1995 não possui recepção crítica da época.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Super Famicom Unlicensed Preservation Archives",
+  "story_en": "SM Choukyoushi Hitomi Vol. 3 - Test Version is a 1995 work-in-progress build created by EJ Corporation ahead of the third volume's release. Like the earlier test and trial versions in the series, it presents preliminary scenes and menu navigation used to verify disk loading and graphics on Super Famicom hardware before finalizing Vol. 3.",
+  "story_pt": "SM Choukyoushi Hitomi Vol. 3 - Test Version é uma compilação preliminar de 1995 criada pela EJ Corporation antes do lançamento do terceiro volume. Assim como as versões de teste anteriores da série, reúne cenas iniciais e navegação por menus usadas para validar o carregamento em disquete e os gráficos no hardware do Super Famicom antes da versão final.",
+  "trivia_en": "Having both the 1995 Test Version and final Vol. 3 preserved side by side offers a rare look into how unofficial hobbyist studios tested Super Famicom builds.",
+  "trivia_pt": "Ter tanto a Test Version de 1995 quanto o Vol. 3 final preservados lado a lado oferece uma visão rara de como pequenos grupos não oficiais testavam projetos no Super Famicom.",
+  "x_to_y": [
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 3",
+      "reason_en": "The completed 1995 release built from this preliminary test disk.",
+      "reason_pt": "A edição finalizada de 1995 originada a partir deste disquete preliminar de testes.",
+      "type": "series"
+    },
+    {
+      "game": "SM Choukyoushi Hitomi - Test Version",
+      "reason_en": "An earlier pre-release test snapshot from the beginning of the series.",
+      "reason_pt": "Outro registro prévio de testes preservado do início da mesma série.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "SM Choukyoushi Hitomi Vol. 3 - Test Version",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

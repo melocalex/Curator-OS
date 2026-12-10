@@ -1,0 +1,42 @@
+{
+  "dev": "Tokai Engineering",
+  "genre": "Simulation",
+  "hook_en": "Pilot an F/A-18 fighter jet over Mode 7 battlefields in this intense first-person arcade combat flight sim.",
+  "hook_pt": "Pilote um caça F/A-18 sobre campos de batalha em Mode 7 neste intenso simulador de combate aéreo em primeira pessoa.",
+  "id": "snes_lock_on",
+  "player_en": "Flight-action fans appreciate its smooth Mode 7 ground rotation and radar lock-on thrill, even if repetitive missions wear thin quickly.",
+  "player_pt": "Fãs de combate aéreo elogiam a rotação fluida do terreno em Mode 7 e a mira por radar, ainda que as missões repetitivas cansam com o tempo.",
+  "pub": "Sunsoft",
+  "reception_en": "Critics noted its solid arcade dogfighting feel and technical Mode 7 horizon effects, though it lacked the story polish of top SNES shooters.",
+  "reception_pt": "Críticos destacaram a boa sensação de combate aéreo arcade e os efeitos de horizonte em Mode 7, embora faltasse o polimento narrativo dos principais jogos do console.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Tokai Engineering and published by Sunsoft in 1993 (known as Super Air Diver in Japan and Europe), Lock On puts players inside a supersonic jet cockpit. Across mission-based dogfights over desert canyons, oceans, and enemy bases, you track targets on radar, fire heat-seeking missiles, and execute barrel rolls against incoming fire. It aimed to capture arcade cabinet thrill using the SNES's rotation hardware.",
+  "story_pt": "Desenvolvido pela Tokai Engineering e publicado pela Sunsoft em 1993 (chamado de Super Air Diver no Japão e na Europa), Lock On coloca você dentro da cabine de um caça supersônico. Em missões sobre desertos, oceanos e bases inimigas, é preciso rastrear alvos no radar, disparar mísseis guiados e executar manobras evasivas. O título aproveita a rotação em Mode 7 do SNES para simular combates aéreos de fliperama.",
+  "trivia_en": "Lock On was released outside North America as Super Air Diver and actually received a Japan- and Europe-only sequel, Super Air Diver 2, in 1995.",
+  "trivia_pt": "Fora da América do Norte, Lock On foi lançado como Super Air Diver e chegou a ganhar uma continuação em 1995 chamada Super Air Diver 2, restrita ao Japão e à Europa.",
+  "x_to_y": [
+    {
+      "game": "Pilotwings",
+      "reason_en": "Nintendo's signature Mode 7 flight showcase on SNES, trading missiles for precision landings.",
+      "reason_pt": "O grande cartão de visitas de voo em Mode 7 da Nintendo no SNES, focado em precisão de pouso.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Turn and Burn: No-Fly Zone",
+      "reason_en": "Another 16-bit SNES cockpit combat sim built around dogfights and Mode 7 skies.",
+      "reason_pt": "Outro simulador de cabine aérea em 16 bits no SNES focado em duelos nos céus com Mode 7.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wings 2: Aces High",
+      "reason_en": "Offers first-person Mode 7 aerial dogfighting set in the classic biplanes of World War I.",
+      "reason_pt": "Oferece combates aéreos em primeira pessoa com Mode 7 ambientados na Primeira Guerra Mundial.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Lock On",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

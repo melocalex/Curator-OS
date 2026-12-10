@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Brave dark corridors and retro monster hazards in a lightweight community-ported arcade action title.",
+  "hook_pt": "Enfrente corredores sombrios e perigos monstruosos em um título leve de ação arcade portado pela comunidade.",
+  "id": "ports_castle_of_demon",
+  "player_en": "Handheld port collectors enjoy checking out its old-school atmosphere and simple, pick-up-and-play controls on portable emulation devices.",
+  "player_pt": "Colecionadores de portes portáteis curtem seu clima à moda antiga e controles simples, diretos para jogar em dispositivos portáteis de emulação.",
+  "pub": "Homebrew Port",
+  "reception_en": "A niche homebrew port recognized within retro handheld software packs rather than commercial media, appreciated for expanding native freeware libraries.",
+  "reception_pt": "Um porte homebrew de nicho reconhecido em pacotes de software para portáteis retrô, apreciado por ampliar as bibliotecas gratuitas nativas.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "Castle of Demon is a lightweight community-ported action game packaged in open-source handheld port collections. Drawing inspiration from classic 8-bit and 16-bit dungeon platformers, it runs natively through portable SDL environments without requiring an emulator.",
+  "story_pt": "Castle of Demon é um jogo de ação leve portado pela comunidade e incluído em coleções de portes para portáteis de código aberto. Inspirado em clássicos de ação e plataforma em masmorras dos 8 e 16 bits, ele roda nativamente via ambientes SDL sem depender de emulador.",
+  "trivia_en": "Native ports like Castle of Demon often load faster and consume less battery on handheld Linux devices than full console emulators.",
+  "trivia_pt": "Portes nativos como Castle of Demon costumam carregar mais rápido e consumir menos bateria em portáteis Linux do que emuladores completos de console.",
+  "x_to_y": [
+    {
+      "game": "Vampire: Master of Darkness (Game Gear)",
+      "reason_en": "Classic 8-bit gothic monster-slaying platform action if you want a full commercial adventure.",
+      "reason_pt": "Ação gótica clássica de 8 bits contra monstros se você quiser uma aventura comercial completa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bad Onion",
+      "reason_en": "Fellow compact homebrew port bundled in retro handheld SDL collections.",
+      "reason_pt": "Outro porte homebrew compacto presente nas coleções SDL de portáteis retrô.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Castle of Demon",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Beam Software",
+  "genre": "Shooter",
+  "hook_en": "Climb inside a towering 30-foot BattleMech and blast rival clans across Mode 7 warzones in this gritty SNES cockpit sim.",
+  "hook_pt": "Entre na cabine de um BattleMech gigante e destrua clãs rivais em zonas de guerra Mode 7 neste simulador de combate do SNES.",
+  "id": "snes_mechwarrior",
+  "player_en": "BattleTech fans admire how well the SNES captures heat management, limb targeting, and mercenary contracts on a 16-bit cartridge.",
+  "player_pt": "Fãs de BattleTech admiram como o SNES traduziu bem o gerenciamento de calor, mira em partes do corpo e contratos mercenários para os 16 bits.",
+  "pub": "Activision",
+  "reception_en": "Earned positive reviews in 1993 for impressive Mode 7 pseudo-3D cockpit immersion and deep Mech customization, despite choppy frame rates during heavy firefights.",
+  "reception_pt": "Recebeu elogios em 1993 pela imersão em cabine com Mode 7 e personalização profunda dos robôs, apesar de quedas de quadros nos tiroteios intensos.",
+  "sources": "Libretro DB · Wikipedia (MechWarrior) · Wikipedia PT",
+  "story_en": "Developed by Australian studio Beam Software and published by Activision in 1993, MechWarrior brings FASA's sprawling BattleTech tabletop universe to the SNES. You play as mercenary pilot Herras Ragen, taking contracts across alien planets, buying new chassis and weapons, and battling through first-person Mode 7 combat missions. Balancing reactor heat while targeting enemy legs or torsos gives every duel tactical weight.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Activision em 1993, MechWarrior adapta o universo BattleTech para o Super Nintendo. No papel do piloto mercenário Herras Ragen, você aceita contratos planetários, compra armas e novos chassis e parte para missões em primeira pessoa com Mode 7. Controlar o aquecimento do reator enquanto mira nas pernas ou no tronco dos inimigos exige tática constante.",
+  "trivia_en": "Unlike the 1989 MS-DOS MechWarrior, the SNES edition is a completely original console game with its own storyline, Mode 7 engine, and mercenary campaign.",
+  "trivia_pt": "Ao contrário do MechWarrior de 1989 no MS-DOS, a versão de SNES é um jogo inédito feito do zero para o console, com história própria e motor em Mode 7.",
+  "x_to_y": [
+    {
+      "game": "MechWarrior 3050",
+      "reason_en": "Switches from cockpit sim to explosive isometric action-shooter set in the same BattleTech universe.",
+      "reason_pt": "Troca a visão de cabine pela ação isométrica explosiva no mesmo universo BattleTech.",
+      "type": "series"
+    },
+    {
+      "game": "Metal Warriors",
+      "reason_en": "LucasArts' beloved SNES mech action-platformer with pilot-ejecting mechanics and co-op/versus modes.",
+      "reason_pt": "O adorado jogo de ação com mechas da LucasArts no SNES, permitindo sair do robô e jogar em dupla.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cybernator",
+      "reason_en": "Delivers intense side-scrolling SNES mech warfare with weighty recoil and dramatic story stages.",
+      "reason_pt": "Entrega combate lateral intenso com mechas no SNES, armas pesadas e campanha marcante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "MechWarrior",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

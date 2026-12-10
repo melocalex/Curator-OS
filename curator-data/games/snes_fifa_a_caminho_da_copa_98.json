@@ -1,0 +1,37 @@
+{
+  "dev": "XYZ",
+  "genre": "Sports",
+  "hook_en": "Guia sua seleção rumo ao Mundial da França na edição em português do último FIFA do Super Nintendo.",
+  "hook_pt": "Guia sua seleção rumo ao Mundial da França na edição em português do último FIFA do Super Nintendo.",
+  "id": "snes_fifa_a_caminho_da_copa_98",
+  "player_en": "Treasured by Brazilian retro players as an official localized milestone that let kids play the Road to France 98 entirely in Portuguese.",
+  "player_pt": "Guardado com carinho pelos jogadores brasileiros como um marco oficial em português para viver a caminhada até a Copa da França de 98 no SNES.",
+  "pub": "Electronic Arts",
+  "reception_en": "Though the 16-bit engine felt dated beside PlayStation's 3D soccer, Brazilian fans enthusiastically embraced the rare localized FIFA cartridge.",
+  "reception_pt": "Embora o motor de 16 bits já parecesse datado perto dos jogos 3D do PlayStation, fãs brasileiros abraçaram com entusiasmo o raro cartucho de FIFA em português.",
+  "release_date": "1998",
+  "sources": "Libretro DB · Wikipedia (FIFA: Road to World Cup 98)",
+  "story_en": "FIFA: A Caminho da Copa 98 is the Brazilian Portuguese localized SNES edition of EA Sports' FIFA: Road to World Cup 98. Marking the final FIFA release on 16-bit Nintendo hardware, it features the full Road to World Cup qualifying campaign across global federations, classic isometric pitch play, and indoor stadium modes.",
+  "story_pt": "FIFA: A Caminho da Copa 98 é a edição localizada em português brasileiro para Super Nintendo de FIFA: Road to World Cup 98, da EA Sports. Marcando a despedida da série nos 16 bits da Nintendo, traz toda a jornada das eliminatórias mundiais, o clássico campo isométrico e partidas em quadra fechada.",
+  "trivia_en": "At a time when official Portuguese game localizations were exceedingly rare on cartridges, Electronic Arts translated menus and team names specifically for the Brazilian market.",
+  "trivia_pt": "Em uma época em que traduções oficiais para o português eram raríssimas em cartuchos, a Electronic Arts localizou menus e textos especialmente para o Brasil.",
+  "x_to_y": [
+    {
+      "game": "FIFA - Road to World Cup 98",
+      "reason_en": "The international SNES edition sharing the same 16-bit Road to World Cup campaign.",
+      "reason_pt": "A edição internacional de SNES com exatamente a mesma campanha rumo à Copa em 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Still the beloved benchmark for Brazilian SNES soccer nights with friends.",
+      "reason_pt": "Segue como referência afetiva nas noites brasileiras de futebol no SNES entre amigos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "FIFA - A Caminho Da Copa 98",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

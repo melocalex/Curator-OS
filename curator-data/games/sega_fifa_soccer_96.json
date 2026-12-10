@@ -1,0 +1,36 @@
+{
+  "dev": "Extended Play Productions",
+  "genre": "Sports",
+  "hook_en": "Take the pitch with real-world FIFPro-licensed squads in the Mega Drive edition that kept 16-bit isometric soccer alive.",
+  "hook_pt": "Entre em campo com elencos reais licenciados pela FIFPro nesta edição de Mega Drive que manteve vivo o futebol isométrico de 16 bits.",
+  "id": "sega_fifa_soccer_96",
+  "player_en": "16-bit soccer veterans remember its snappy pass-and-shoot flow, custom team editor, and unforgettable Brazilian/European club rosters.",
+  "player_pt": "Veteranos do futebol em 16 bits lembram do toque de bola rápido, do editor de times e das escalações clássicas da metade dos anos 90.",
+  "pub": "EA Sports",
+  "reception_en": "Praised upon release for finally adding real player names and improving AI responsiveness over FIFA 95 on the 16-bit console.",
+  "reception_pt": "Elogiado no lançamento por finalmente trazer nomes reais de jogadores e melhorar a resposta da IA em relação a FIFA 95 nos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (FIFA Soccer 96)",
+  "story_en": "Developed by Extended Play Productions and published by EA Sports in late 1995, FIFA Soccer 96 marked the third entry in the landmark football series. While 32-bit versions introduced EA's 3D Virtual Stadium engine, the Mega Drive edition refined the classic isometric 2D engine with real player names, transfers, and deeper tactical options.",
+  "story_pt": "Desenvolvido pela Extended Play Productions e publicado pela EA Sports no fim de 1995, FIFA Soccer 96 marcou o terceiro capítulo da famosa série de futebol. Enquanto as versões de 32 bits estreavam o motor 3D Virtual Stadium, a edição de Mega Drive refinou o clássico estilo isométrico 2D com nomes reais de atletas, transferências e mais opções táticas.",
+  "trivia_en": "FIFA Soccer 96 was the very first game in the franchise to feature real, FIFPro-licensed player names, stats, and positions across international leagues.",
+  "trivia_pt": "FIFA Soccer 96 foi o primeiro jogo da franquia a contar com nomes, atributos e posições reais de jogadores licenciados pela FIFPro.",
+  "x_to_y": [
+    {
+      "game": "FIFA Soccer 95",
+      "reason_en": "Direct Mega Drive predecessor introducing club leagues to the series.",
+      "reason_pt": "Antecessor direto no Mega Drive que introduziu ligas de clubes à série.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Mega Drive's other beloved mid-90s football powerhouse for couch multiplayer.",
+      "reason_pt": "Outro gigante do futebol nos 16 bits do Mega Drive perfeito para jogar em dupla.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "FIFA Soccer 96",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

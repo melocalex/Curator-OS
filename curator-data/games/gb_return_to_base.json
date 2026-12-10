@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Action / Shoot 'em up",
+  "hook_en": "An obscure, undocumented Game Boy entry whose title hints at classic arcade defense missions on the fringes of retro archives.",
+  "hook_pt": "Um título obscuro e sem documentação do Game Boy cujo nome remete a missões clássicas de defesa arcade nas bordas dos acervos retrô.",
+  "id": "gb_return_to_base",
+  "player_en": "Preservationists encounter it mainly as an unverified filename in exhaustive handheld ROM collections, drawing curiosity over its unknown origins.",
+  "player_pt": "Preservacionistas o encontram principalmente como um registro sem autoria em coleções exaustivas de ROMs portáteis, despertando curiosidade sobre sua origem desconhecida.",
+  "pub": "",
+  "reception_en": "No verified historical press reviews or commercial reception data exist for this obscure entry.",
+  "reception_pt": "Não existem análises da imprensa histórica nem dados de recepção comercial para este registro obscuro.",
+  "sources": "Catalog entry (no verified external database metadata available)",
+  "story_en": "Return to base does not appear in official Nintendo Game Boy release catalogs or major preservation indexes such as Libretro DB or Wikipedia. Like other unattributed entries in comprehensive retro archives, it likely originates from an obscure homebrew demo, prototype, or unlicensed portable compilation. Without confirmed studio credits or release dates, its backstory remains unrecorded outside file-preservation lists.",
+  "story_pt": "Return to base não consta nos catálogos oficiais de lançamento do Game Boy nem nos grandes índices de preservação como Libretro DB ou Wikipédia. Assim como outros títulos sem créditos em acervos retrô abrangentes, provavelmente vem de uma demo homebrew obscura, protótipo ou coletânea portátil não licenciada. Sem estúdio ou data de lançamento confirmados, sua história segue restrita às listas de preservação de arquivos.",
+  "trivia_en": "No developer, publisher, or commercial release date has been verified for Return to base in public retro databases.",
+  "trivia_pt": "Nenhuma desenvolvedora, publicadora ou data de lançamento comercial foi confirmada para Return to base nos bancos públicos retrô.",
+  "x_to_y": [
+    {
+      "game": "Solar Striker",
+      "reason_en": "Nintendo's brisk, official Game Boy vertical shooter for pure pick-up-and-play space defense.",
+      "reason_pt": "O ágil jogo oficial de navinha vertical da Nintendo no Game Boy para defesa espacial direta ao ponto.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Choplifter II",
+      "reason_en": "Offers classic rescue-and-return-to-base chopper action tailored neatly for the Game Boy.",
+      "reason_pt": "Oferece ação clássica de resgate com helicóptero e retorno à base adaptada sob medida para o Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Return to base",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

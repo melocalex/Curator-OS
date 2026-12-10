@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "A curiously literal translated GBA catalog entry pointing toward a rural or lakeside Japanese story title.",
+  "hook_pt": "Título de catálogo do GBA com tradução literal curiosa que remete a uma história japonesa ambientada em torno de um lago.",
+  "id": "gba_leaking_lake_story",
+  "player_en": "Retro preservationists log entries like this to document how Japanese story games were renamed in Chinese ROM collections.",
+  "player_pt": "Preservacionistas registram nomes assim para documentar como jogos japoneses de história eram renomeados em coletâneas chinesas de ROMs.",
+  "pub": "Unknown",
+  "reception_en": "No standalone press reviews exist under this literal translated phrase, which appears strictly in regional ROM archives.",
+  "reception_pt": "Não há análises de imprensa sob essa tradução literal, que figura apenas em catálogos regionais de preservação.",
+  "sources": "Archive Catalog Metadata (Translated regional GBA ROM entry)",
+  "story_en": "Leaking lake story is an informal English translation generated from a Chinese-language GBA ROM directory rather than an official publisher release. Like many 'Story' entries in Asian handheld compilations, it reflects how slice-of-life sims, fishing adventures, or mystery visual novels were labeled in regional menus.",
+  "story_pt": "Leaking lake story é uma tradução informal para o inglês gerada a partir de listas chinesas de ROMs de GBA, e não um lançamento oficial com esse nome. Como ocorre com outros títulos terminados em 'Story' em acervos asiáticos, o nome reflete a adaptação livre de simuladores cotidianos, jogos de pesca ou aventuras narrativas.",
+  "trivia_en": "Japanese titles ending in 'Monogatari' (Story) routinely acquired poetic or baffling English labels when run through early translation tools.",
+  "trivia_pt": "Títulos japoneses terminados em 'Monogatari' (História) costumavam ganhar traduções poéticas ou bem estranhas ao passar por tradutores antigos.",
+  "x_to_y": [
+    {
+      "game": "Harvest Moon: Friends of Mineral Town",
+      "reason_en": "Beloved pastoral GBA story game centered on farming, town life, and lakeside fishing.",
+      "reason_pt": "Aclamado jogo rural do GBA focado em fazenda, vida na vila e pescaria no lago.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "River King: Mystic Valley",
+      "reason_en": "Natsume's atmospheric fishing RPG series with strong ties to lake and river folklore.",
+      "reason_pt": "Série de RPG de pesca da Natsume marcada por lendas de rios e lagos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Leaking lake story",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

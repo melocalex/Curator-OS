@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Osaka",
+  "genre": "Sports",
+  "hook_en": "Lace up for the game that changed console football forever, pairing fluid animations, electric commentary, and pure 16-bit magic.",
+  "hook_pt": "Entre em campo no jogo que revolucionou o futebol nos consoles, unindo animações fluidas, narração vibrante e pura magia 16-bit.",
+  "id": "snes_international_superstar_soccer",
+  "player_en": "Beloved worldwide—and an absolute cultural icon in Brazil—players still rave about its crisp responsiveness, iconic \"GOOOAL!\" shout, and unforgettable rivalries.",
+  "player_pt": "Amado no mundo todo — e um verdadeiro ícone cultural no Brasil —, o jogo segue exaltado pelos controles precisos, pelo grito marcante de \"GOOOAL!\" e pelas disputas inesquecíveis.",
+  "pub": "Konami",
+  "reception_en": "International Superstar Soccer received universal acclaim upon release in 1994–1995, hailed by critics as a quantum leap in animation, audio, and playability for console soccer.",
+  "reception_pt": "International Superstar Soccer foi aclamado universalmente entre 1994 e 1995, apontado pela crítica como um salto gigantesco em animação, som e jogabilidade no futebol de consoles.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (International Superstar Soccer (video game))",
+  "story_en": "Developed by Konami's Osaka studio and launched in Japan in late 1994 before storming North America and Europe in 1995, International Superstar Soccer redefined sports gaming on the Super Nintendo. Built around detailed, expressive sprites, responsive dribbling, and dramatic digitized commentary, it left older static sports titles in the dust. Its wild success laid the direct foundation for Konami's Pro Evolution Soccer / Winning Eleven dynasty.",
+  "story_pt": "Desenvolvido pelo estúdio de Osaka da Konami e lançado no Japão no fim de 1994 antes de conquistar o Ocidente em 1995, International Superstar Soccer redefiniu os jogos de futebol nos consoles. Com sprites detalhados, dribles responsivos e narração digitalizada cheia de emoção, deixou os concorrentes da época para trás. Seu sucesso estrondoso abriu caminho para a lendária linhagem Winning Eleven / Pro Evolution Soccer.",
+  "trivia_en": "In Brazil, modified bootleg cartridges of ISS—most famously \"Ronaldinho Soccer 97\"—turned the game into a permanent piece of local pop-culture nostalgia.",
+  "trivia_pt": "No Brasil, versões modificadas não oficiais como o lendário \"Ronaldinho Soccer 97\" transformaram a base de ISS em um patrimônio nostálgico da cultura pop nacional.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Elevates everything from the original with sharper controls, weather effects, and extra teams.",
+      "reason_pt": "Eleva tudo do primeiro jogo com controles mais afiados, chuva, neve e mais seleções.",
+      "type": "series"
+    },
+    {
+      "game": "FIFA International Soccer",
+      "reason_en": "Stands as EA's isometric 16-bit rival from the same transformative football era.",
+      "reason_pt": "Representa o rival isométrico da EA na mesma era transformadora do futebol 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "International Superstar Soccer",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

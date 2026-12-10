@@ -1,0 +1,36 @@
+{
+  "dev": "Altron",
+  "genre": "Racing",
+  "hook_en": "Hit the apex alongside Japanese F1 hero Aguri Suzuki in a clean Mode 7 open-wheel racer built for Japan's Super Famicom.",
+  "hook_pt": "Acelere ao lado do piloto japonês Aguri Suzuki em um jogo de Fórmula 1 em Mode 7 criado para o Super Famicom.",
+  "id": "snes_suzuki_aguri_no_f_1_super_driving",
+  "player_en": "Import racing fans note its sharp Mode 7 circuit scaling and pit-stop strategy, though stiff steering takes practice compared to F-Zero.",
+  "player_pt": "Fãs de importados destacam a pista em Mode 7 e a estratégia de pit stops, embora a direção rígida peça prática frente a F-Zero.",
+  "pub": "Altron",
+  "reception_en": "Remembered mainly by Japanese racing collectors as a solid early-90s Formula One entry showcasing Aguri Suzuki's star power after his historic podium.",
+  "reception_pt": "Lembrado por colecionadores japoneses como um título correto de Fórmula 1 do início dos anos 90 embalado pela popularidade de Aguri Suzuki.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published in Japan by Altron in 1992, Suzuki Aguri no F-1 Super Driving capitalized on Formula One driver Aguri Suzuki's celebrity status. Using a Mode 7 rotating plane for its overhead-angled asphalt circuits, the game tasks players with tuning downforce, managing tire wear, and hitting pit stops across a full championship calendar. Real-world track layouts demand careful braking into hairpins.",
+  "story_pt": "Desenvolvido e lançado no Japão pela Altron em 1992, Suzuki Aguri no F-1 Super Driving aproveitou a fama do piloto Aguri Suzuki na Fórmula 1. Usando o plano rotativo do Mode 7 para desenhar os autódromos, o jogo exige ajustar aerofólio, cuidar do desgaste dos pneus e planejar paradas nos boxes ao longo do campeonato. As curvas fechadas cobram freadas calculadas.",
+  "trivia_en": "Aguri Suzuki became the first Japanese driver ever to reach a Formula One podium when he finished third at the 1990 Japanese Grand Prix at Suzuka.",
+  "trivia_pt": "Aguri Suzuki entrou para a história ao ser o primeiro piloto japonês a subir ao pódio na Fórmula 1, chegando em terceiro no GP do Japão de 1990 em Suzuka.",
+  "x_to_y": [
+    {
+      "game": "F1 ROC: Race of Champions",
+      "reason_en": "Another early-90s Super Famicom Formula One racer featuring Mode 7 tracks and car tuning.",
+      "reason_pt": "Outro clássico de Fórmula 1 do início do SNES com pistas em Mode 7 e ajustes mecânicos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "A contemporary star-endorsed 16-bit F1 title offering behind-the-car perspective and cockpit detail.",
+      "reason_pt": "Outro jogo de F1 dos 16 bits estrelado por um piloto real, mas com câmera traseira e visão de cabine.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Suzuki Aguri no F-1 Super Driving",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

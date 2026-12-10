@@ -1,0 +1,36 @@
+{
+  "dev": "Opera House",
+  "genre": "Action",
+  "hook_en": "Soar across Chinese skies on a magic cloud, blasting flying pigs and mythical foes in Taito's delightfully eccentric cute-'em-up.",
+  "hook_pt": "Voe pelos céus em uma nuvem mágica, detonando porcos voadores e criaturas míticas nesse shoot 'em up excêntrico da Taito.",
+  "id": "SMS_cloud_master",
+  "player_en": "Shoot-'em-up collectors treasure it as a hidden Master System gem thanks to its quirky folklore enemies and mid-level weapon shops.",
+  "player_pt": "Colecionadores de jogos de nave celebram como uma pérola oculta do Master System pelos inimigos folclóricos bizarros e lojinhas de armas.",
+  "pub": "Sega",
+  "reception_en": "Well liked by shooter fans for its colorful folklore aesthetic and responsive horizontal action, even if it tests your reflexes in later skies.",
+  "reception_pt": "Bem quisto por fãs de shmups pelo visual colorido inspirado no folclore chinês e ação horizontal ágil, apesar da dificuldade crescente.",
+  "sources": "Libretro DB · Wikipedia (Cloud Master)",
+  "story_en": "Ported from Taito's 1988 arcade shooter Chūka Taisen, Cloud Master brings Monkey King-style Chinese mythology to the Master System. Playing as Michael Chen riding a nimble cloud, you dodge giant dumplings, bouncing heads, and mythical guardians while entering floating doors to purchase stronger fireballs and barrier upgrades.",
+  "story_pt": "Adaptado do fliperama Chūka Taisen da Taito de 1988, Cloud Master traz a mitologia chinesa estilo Rei Macaco ao Master System. Controlando Michael Chen em uma nuvem veloz, o jogador desvia de bolinhos voadores e seres míticos enquanto entra em portais para comprar tiros mais fortes e barreiras.",
+  "trivia_en": "Outside Japan, the Master System edition was the only 8-bit or 16-bit home port of Chūka Taisen officially released in the West!",
+  "trivia_pt": "Fora do Japão, a versão de Master System foi a única conversão doméstica de Chūka Taisen lançada oficialmente no Ocidente!",
+  "x_to_y": [
+    {
+      "game": "Fantasy Zone (SMS)",
+      "reason_en": "Shares colorful cute-'em-up arcade aesthetics and in-stage shop weapon upgrades.",
+      "reason_pt": "Compartilha o estilo colorido fofo de fliperama e o sistema de compra de armas em lojas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "R-Type (SMS)",
+      "reason_en": "Sega's technical showcase horizontal shooter for players craving tougher sci-fi precision.",
+      "reason_pt": "Um espetáculo técnico de nave horizontal no Master System para quem busca precisão sci-fi ainda mais intensa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Cloud Master",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

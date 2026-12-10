@@ -1,0 +1,43 @@
+{
+  "dev": "Ancient",
+  "genre": "Action",
+  "hook_en": "Dash through original zones and groovy chiptunes in Ancient's beloved 8-bit reimagining of Sonic's debut.",
+  "hook_pt": "Corra por fases inéditas ao som de chiptunes marcantes na aclamada versão de 8 bits da estreia de Sonic.",
+  "id": "SMS_sonic_the_hedgehog",
+  "player_en": "Many retro fans rank it alongside the Genesis classic, praising Bridge Zone's unforgettable music and the thrill of finding Chaos Emeralds hidden inside stages.",
+  "player_pt": "Muitos fãs colocam essa edição no mesmo patamar do Mega Drive, elogiando a música inesquecível de Bridge Zone e a caça às esmeraldas escondidas nas fases.",
+  "pub": "SEGA",
+  "reception_en": "Widely acclaimed as one of the Master System's finest platformers, earning praise for crafting an original 8-bit adventure rather than a stripped-down port.",
+  "reception_pt": "Amplamente aclamado como um dos melhores jogos do Master System, muito elogiado por oferecer uma aventura original nos 8 bits em vez de uma simples redução.",
+  "release_date": "1991-10-25",
+  "sources": "Libretro DB · Wikipedia (Sonic the Hedgehog (disambiguation)) · Wikipedia PT",
+  "story_en": "Developed by Yuzo Koshiro's newly founded studio Ancient and published by SEGA in late 1991, the 8-bit Sonic the Hedgehog stands proudly apart from its 16-bit namesake. While keeping Green Hill and Scrap Brain, it introduces wholly new stages like Bridge, Jungle, and Sky Base, plus a slower, precision-focused exploration pace. Instead of special stages for Chaos Emeralds, players hunt down all six gems tucked directly inside the main acts.",
+  "story_pt": "Desenvolvido pelo recém-fundado estúdio Ancient, de Yuzo Koshiro, e publicado pela SEGA no fim de 1991, o Sonic the Hedgehog de 8 bits brilha por conta própria em relação ao irmão de 16 bits. Além de manter Green Hill e Scrap Brain, traz fases inéditas como Bridge, Jungle e Sky Base, com foco maior em exploração e precisão. Em vez de estágios especiais, as seis Esmeraldas do Caos ficam escondidas diretamente dentro dos cenários.",
+  "trivia_en": "Legendary composer Yuzo Koshiro arranged the 8-bit soundtrack, including a chiptune rendition of Dreams Come True's theme for Bridge Zone.",
+  "trivia_pt": "O lendário compositor Yuzo Koshiro assinou a trilha em 8 bits, incluindo uma adaptação memorável de música da banda Dreams Come True em Bridge Zone.",
+  "x_to_y": [
+    {
+      "game": "Sonic The Hedgehog 2",
+      "reason_en": "The 8-bit Master System sequel introducing hang-gliding, minecarts, and Tails' rescue plot.",
+      "reason_pt": "A continuação de 8 bits no Master System com asa-delta, vagonetas e o resgate de Tails.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic the Hedgehog (Genesis)",
+      "reason_en": "The 16-bit flagship that shares Sonic's debut concept with radically different level design.",
+      "reason_pt": "O clássico principal de 16 bits que divide o conceito de estreia com fases totalmente distintas.",
+      "type": "series"
+    },
+    {
+      "game": "Castle of Illusion Starring Mickey Mouse",
+      "reason_en": "Another standout 1991 Master System platformer designed around clever, tactile 8-bit stages.",
+      "reason_pt": "Outro grande destaque de plataforma do Master System em 1991 com fases criativas e precisas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Sonic The Hedgehog",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

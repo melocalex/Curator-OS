@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Puzzle",
+  "hook_en": "Forget clearing solid rows—match three colored blocks in chain reactions in Nintendo's quirky color-driven spin on Tetris.",
+  "hook_pt": "Esqueça completar linhas sólidas — combine três blocos da mesma cor em reações em cadeia nesta curiosa reinvenção colorida de Tetris.",
+  "id": "snes_tetris_2",
+  "player_en": "Curious puzzle fans enjoy its Dr. Mario-meets-Tetris color strategy, though purists often prefer classic line-clearing Tetris or Tetris Attack.",
+  "player_pt": "Fãs curiosos de puzzles apreciam a mistura tática de cores entre Dr. Mario e Tetris, embora puristas costumem preferir o Tetris clássico ou Tetris Attack.",
+  "pub": "Nintendo",
+  "reception_en": "Received lukewarm-to-decent reviews, with critics appreciating the catchy puzzle twist while noting it felt closer to Dr. Mario than true Tetris.",
+  "reception_pt": "Teve recepção morna a razoável, com a crítica elogiando a ideia dos combos de cor, mas apontando que o jogo lembrava mais Dr. Mario do que o verdadeiro Tetris.",
+  "sources": "Libretro DB · Wikipedia (Tetris 2)",
+  "story_en": "Developed by Tose and published by Nintendo across NES, Game Boy, and Super Nintendo (titled Tetris Flash in Japan), Tetris 2 reimagines the falling-block formula around color matching. Instead of filling horizontal lines, players drop multi-colored tetromino-like pieces onto fixed blocks to align three or more of the same color and trigger cascading chain clears. The SNES edition added vibrant backgrounds, puzzle stages, and competitive head-to-head modes.",
+  "story_pt": "Desenvolvido pela Tose e publicado pela Nintendo para NES, Game Boy e Super Nintendo (chamado Tetris Flash no Japão), Tetris 2 reinventa a fórmula de peças que caem com foco em cores. Em vez de fechar linhas horizontais, o jogador encaixa peças coloridas sobre blocos fixos para alinhar três ou mais da mesma cor e gerar reações em cadeia. No SNES, ganhou cenários vibrantes, fases de desafio e disputas competitivas para dois jogadores.",
+  "trivia_en": "In Japan the game was marketed as Tetris Flash to avoid confusion with Bullet-Proof Software's earlier 1991 Famicom release, Tetris 2 + BomBliss.",
+  "trivia_pt": "No Japão o título foi chamado de Tetris Flash para evitar confusão com Tetris 2 + BomBliss, lançado para Famicom em 1991 pela Bullet-Proof Software.",
+  "x_to_y": [
+    {
+      "game": "Tetris & Dr. Mario",
+      "reason_en": "Pairs classic line-clearing Tetris with the color-matching Dr. Mario formula that inspired Tetris 2.",
+      "reason_pt": "Reúne o Tetris tradicional e o Dr. Mario que inspirou a mecânica de cores de Tetris 2.",
+      "type": "series"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Takes color-matching chain combos to exhilarating speed on the SNES.",
+      "reason_pt": "Leva os combos em cadeia por cor a um nível eletrizante no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Tetris 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

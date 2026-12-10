@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Outsmart or outgun relentless waves of the undead in a brisk SDL homebrew survival port.",
+  "hook_pt": "Engane ou enfrente a tiros ondas implacáveis de mortos-vivos em um ágil porte homebrew de sobrevivência em SDL.",
+  "id": "ports_sdl_zombies",
+  "player_en": "Portable retro players turn to it for straightforward, no-nonsense zombie survival bursts powered by lightweight SDL graphics.",
+  "player_pt": "Jogadores portáteis retrô recorrem a ele para rodadas rápidas e diretas de sobrevivência zumbi impulsionadas por gráficos leves em SDL.",
+  "pub": "Homebrew Port",
+  "reception_en": "An indie/hobbyist port tailored for retro Linux handhelds, valued by community pack curators for snappy playability over spectacle.",
+  "reception_pt": "Um porte independente feito para portáteis Linux retrô, valorizado por curadores comunitários pela jogabilidade ágil e despretensiosa.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "SDL Zombies is an open-source homebrew title built with the Simple DirectMedia Layer (SDL) library and bundled in retro handheld port sets. Fending off advancing zombies in compact stages, it demonstrates how easy-to-port SDL projects populated early handheld homebrew scenes.",
+  "story_pt": "SDL Zombies é um título homebrew de código aberto construído com a biblioteca Simple DirectMedia Layer (SDL) e reunido em pacotes de portes para portáteis retrô. Contendo zumbis em fases compactas, ele mostra como projetos em SDL fáceis de adaptar abasteceram os primeiros cenários portáteis independentes.",
+  "trivia_en": "The SDL library's cross-platform simplicity made it the backbone of hundreds of early-2000s Linux and handheld game ports.",
+  "trivia_pt": "A simplicidade multiplataforma da biblioteca SDL a transformou na espinha dorsal de centenas de portes de jogos para Linux e portáteis nos anos 2000.",
+  "x_to_y": [
+    {
+      "game": "Zombie Attack",
+      "reason_en": "Fellow bite-sized undead survival port popular in retro handheld collections.",
+      "reason_pt": "Outro porte compacto de sobrevivência contra mortos-vivos comum em coleções de portáteis retrô.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Formido",
+      "reason_en": "Top-down SDL arena survival action cranked up with giant mutant bugs and landmines.",
+      "reason_pt": "Ação de sobrevivência em arena SDL vista de cima com insetos mutantes gigantes e minas terrestres.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "SDL Zombies",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

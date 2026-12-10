@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Casual Game",
+  "hook_en": "A quirky literal translation from Asian GBA ROM catalogs pointing to an upbeat family or cartoon tie-in title.",
+  "hook_pt": "Tradução literal curiosa vinda de catálogos asiáticos do GBA que remete a um título familiar ou de animação leve.",
+  "id": "gba_love_cool_family",
+  "player_en": "Catalog collectors recognize phrasing like 'Love cool family' from informal Chinese-to-English directory translations.",
+  "player_pt": "Colecionadores reconhecem expressões como 'Love cool family' vindas de traduções informais do chinês para o inglês em diretórios de ROMs.",
+  "pub": "Unknown",
+  "reception_en": "No standalone Western critical record exists under this translated title, which appears solely in regional archival listings.",
+  "reception_pt": "Não há registro crítico ocidental independente sob esse título traduzido, que aparece apenas em catálogos regionais.",
+  "sources": "Archive Catalog Metadata (Translated regional GBA ROM entry)",
+  "story_en": "Love cool family originates from literal English translations of Chinese GBA ROM menus rather than an official Western release name. In retro preservation lists, such playful titles mark how family-oriented animated tie-ins or Japanese comedy games were localized informally for regional packs.",
+  "story_pt": "Love cool family vem de traduções literais de menus chineses de GBA para o inglês, e não de um lançamento comercial ocidental oficial. Em listas de preservação, nomes assim mostram como animações familiares ou jogos japoneses bem-humorados ganhavam apelidos próprios em coletâneas regionais.",
+  "trivia_en": "Informal Asian catalog translations frequently blended affectionate words like 'Love' and 'Cool' when adapting youth-focused show titles.",
+  "trivia_pt": "Traduções informais em catálogos asiáticos frequentemente combinavam palavras como 'Love' e 'Cool' ao adaptar nomes de séries juvenis.",
+  "x_to_y": [
+    {
+      "game": "The Incredibles",
+      "reason_en": "Superhero family GBA action adventure mixing platforming and character-switching.",
+      "reason_pt": "Aventura familiar de super-heróis no GBA combinando plataforma e troca de personagens.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lilo & Stitch",
+      "reason_en": "Colorful Disney family tie-in on GBA with standout arcade action.",
+      "reason_pt": "Adaptação colorida da Disney sobre família no GBA com ótima ação arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Love cool family",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

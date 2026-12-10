@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An enigmatic, machine-translated GBA archive title hiding an unverified action adventure beneath a cryptic name.",
+  "hook_pt": "Um título enigmático de acervo do GBA com nome traduzido automaticamente, escondendo uma aventura de ação sem dados oficiais.",
+  "id": "gba_the_rise_of_hunterskran",
+  "player_en": "Mostly encountered by ROM curators sorting unsorted Asian GBA dumps rather than sought out as a recognized handheld classic.",
+  "player_pt": "Encontrado sobretudo por curadores que organizam pacotes asiáticos de ROMs de GBA, em vez de ser buscado como um clássico conhecido.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary reviews or documented reception exist under this garbled catalog name.",
+  "reception_pt": "Não existem críticas contemporâneas ou recepção documentada sob este nome truncado de catálogo.",
+  "sources": "Catalog Metadata",
+  "story_en": "\"The rise of Hunterskran\" surfaces in multi-region Game Boy Advance catalogs as a mangled translation of a non-English ROM label. Without confirmed studio or publisher records, its exact commercial counterpart remains unverified in standard Western databases.",
+  "story_pt": "\"The rise of Hunterskran\" aparece em catálogos multirregionais de Game Boy Advance como uma tradução distorcida de um rótulo em outro idioma. Sem registros confirmados de estúdio ou publicadora, sua correspondência comercial exata segue sem verificação nos bancos ocidentais.",
+  "trivia_en": "Phrase patterns like \"The rise of...\" frequently appeared in Chinese GBA release lists around 2003–2004, especially for movie tie-ins and fantasy action titles.",
+  "trivia_pt": "Estruturas como \"The rise of...\" eram comuns em listas chinesas de lançamentos de GBA entre 2003 e 2004, especialmente em adaptações de filmes e jogos de fantasia.",
+  "x_to_y": [
+    {
+      "game": "Van Helsing (GBA)",
+      "reason_en": "A gothic monster-hunting GBA action title from the same era of licensed handheld releases.",
+      "reason_pt": "Um jogo de ação gótica de caça a monstros no GBA da mesma geração de lançamentos licenciados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Terminator 3: Rise of the Machines (GBA)",
+      "reason_en": "Another 2003 GBA action game often garbled in the same machine-translated ROM catalogs.",
+      "reason_pt": "Outro título de ação de 2003 do GBA frequentemente distorcido nos mesmos catálogos traduzidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "The rise of Hunterskran",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

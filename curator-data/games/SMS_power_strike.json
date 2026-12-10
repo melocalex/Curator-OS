@@ -1,0 +1,42 @@
+{
+  "dev": "Compile",
+  "genre": "Shoot'em Up",
+  "hook_en": "Blast through relentless waves of alien mecha in Compile's blistering Master System vertical shooter.",
+  "hook_pt": "Abra caminho entre enxurradas de naves inimigas no frenético jogo de nave vertical da Compile para Master System.",
+  "id": "SMS_power_strike",
+  "player_en": "Shmup enthusiasts celebrate its responsive weapon-upgrade system, pulsing chiptune soundtrack, and dynamic difficulty that rewards bold, aggressive play.",
+  "player_pt": "Fãs de jogos de nave celebram o sistema ágil de armas numeradas, a trilha empolgante e a dificuldade dinâmica que recompensa quem joga no ataque.",
+  "pub": "SEGA",
+  "reception_en": "Praised by shoot 'em up fans and retro critics alike for delivering fast-paced action and virtually flicker-free sprite handling on 8-bit hardware.",
+  "reception_pt": "Elogiado por fãs e críticos do gênero pela ação veloz e pela movimentação suave com pouquíssimos engasgos nos 8 bits.",
+  "sources": "Libretro DB · Wikipedia (Power Strike)",
+  "story_en": "Originally released in Japan for the MSX2 and Master System under the title Aleste, Power Strike was developed by shmup specialists Compile and published by SEGA in 1988. Players pilot an advanced fighter armed with a main vulcan cannon and eight numbered special weapons powered up by collecting P-chips. Across six escalating stages, the game blends intense boss duels with tight arcade pacing.",
+  "story_pt": "Lançado originalmente no Japão como Aleste para MSX2 e Master System, Power Strike foi criado pela especialista Compile e publicado pela SEGA em 1988. Você pilota um caça equipado com canhão principal e oito armas especiais numeradas que evoluem ao coletar chips de energia. Ao longo de seis fases intensas, o título combina chefes gigantes e ritmo de fliperama sem folga.",
+  "trivia_en": "Outside Japan, SEGA rebranded Aleste as Power Strike, launching a Western sub-series name that later encompassed Power Strike II on Master System and Game Gear.",
+  "trivia_pt": "Fora do Japão, a SEGA rebatizou Aleste como Power Strike, criando o nome ocidental que também batizou as continuações no Master System e no Game Gear.",
+  "x_to_y": [
+    {
+      "game": "Power Strike II",
+      "reason_en": "The Master System follow-up that pushes the 8-bit hardware with even wilder stages and bosses.",
+      "reason_pt": "A continuação no Master System que leva o console ao limite com fases e chefes ainda mais intensos.",
+      "type": "series"
+    },
+    {
+      "game": "R-Type",
+      "reason_en": "A demanding Master System shmup icon known for tactical power-ups and colossal bosses.",
+      "reason_pt": "Outro ícone dos jogos de nave no Master System, famoso pelos disparos estratégicos e chefes colossais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Astro Warrior",
+      "reason_en": "A brisk vertical Master System shooter with clean upgrades and classic arcade energy.",
+      "reason_pt": "Um jogo de nave vertical direto e empolgante do Master System com melhorias rápidas de armamento.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1988",
+  "title": "Power Strike",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Nihon Falcom",
+  "genre": "Action",
+  "hook_en": "Slash through Valestein Castle in this side-scrolling action-RPG spin on Adol Christin's adventures.",
+  "hook_pt": "Corte inimigos pelo Castelo Valestein nesta guinada em progressão lateral das aventuras de Adol Christin.",
+  "id": "sega_ys_iii",
+  "player_en": "Fans love the Genesis version's blistering rock-synth soundtrack and brisk boss duels, despite tough level grinding.",
+  "player_pt": "Fãs adoram a trilha sonora vibrante estilo rock no Mega Drive e os duelos rápidos contra chefes, apesar da necessidade de evoluir bastante.",
+  "pub": "Nihon Falcom",
+  "reception_en": "Praised on Genesis for energetic action and an awesome soundtrack, though its shift away from top-down exploration divided series purists.",
+  "reception_pt": "Elogiado no Mega Drive pela ação enérgica e trilha sonora fantástica, embora a troca da visão superior por progressão lateral tenha dividido fãs da série.",
+  "sources": "Libretro DB · Wikipedia (Ys III: Wanderers from Ys)",
+  "story_en": "Originally released for Japanese PCs in 1989 and ported to the Sega Genesis in 1991, Ys III: Wanderers from Ys takes red-haired swordsman Adol Christin to the troubled town of Redmont. Breaking from the bump-combat of earlier entries, it turns the journey into a side-scrolling action RPG full of swords, rings, and towering bosses.",
+  "story_pt": "Lançado para PCs japoneses em 1989 e adaptado para o Mega Drive em 1991, Ys III: Wanderers from Ys leva o espadachim Adol Christin à conturbada cidade de Redmont. Rompendo com o combate por esbarrão dos jogos anteriores, a aventura aposta em um RPG de ação lateral cheio de anéis mágicos e chefes imponentes.",
+  "trivia_en": "Falcom later remade Ys III in 2005 as Ys: The Oath in Felghana, widely hailed as one of the finest action RPGs in the franchise.",
+  "trivia_pt": "A Falcom recriou Ys III em 2005 como Ys: The Oath in Felghana, amplamente considerado um dos melhores RPGs de ação da franquia.",
+  "x_to_y": [
+    {
+      "game": "Wonder Boy in Monster World",
+      "reason_en": "Beloved side-scrolling Genesis action-RPG with towns, gear, and charm.",
+      "reason_pt": "Querido RPG de ação lateral do Mega Drive com cidades, equipamentos e muito carisma.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zelda II: The Adventure of Link",
+      "reason_en": "Fellow 1980s franchise entry that boldly experimented with side-scrolling swordplay.",
+      "reason_pt": "Outro clássico que ousou levar uma série consagrada para o combate lateral de espada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Ys III",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

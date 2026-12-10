@@ -1,0 +1,42 @@
+{
+  "dev": "The Software Toolworks",
+  "genre": "Educational",
+  "hook_en": "Surf through centuries on a Mode 7 ocean to return stolen historical treasures to Leonardo da Vinci, Cleopatra, and Newton.",
+  "hook_pt": "Surfe pelos séculos em um oceano Mode 7 para devolver tesouros históricos roubados a Leonardo da Vinci, Cleópatra e Newton.",
+  "id": "snes_mario_s_time_machine",
+  "player_en": "Retro fans find its Mode 7 surfing mini-game oddly charming and the idea of Mario chatting with Gandhi and Newton endlessly meme-worthy.",
+  "player_pt": "Fãs retrô acham o minigame de surfe em Mode 7 surpreendentemente simpático e se divertem com o absurdo de ver Mario conversando com Gandhi e Newton.",
+  "pub": "The Software Toolworks",
+  "reception_en": "Criticized in 1993 for dry fill-in-the-blank history quizzes and awkward pacing, though critics admired its ambitious historical scope over Mario Is Missing!.",
+  "reception_pt": "Criticado em 1993 pelos questionários longos de preencher lacunas e ritmo arrastado, embora tenha recebido crédito pela ambição histórica maior que Mario Is Missing!.",
+  "sources": "Libretro DB · Wikipedia (Mario's Time Machine)",
+  "story_en": "Following up Mario Is Missing! in 1993, The Software Toolworks sent Mario himself hopping across eras in Mario's Time Machine. After Bowser loots priceless artifacts—from Michelangelo's chisel to Thomas Edison's lightbulb—Mario rides a Timulator surfboard across Mode 7 waves, collects mushrooms, and interviews historical icons to deduce where each relic belongs. Once all items are restored, a final confrontation awaits Bowser at his museum.",
+  "story_pt": "Dando sequência a Mario Is Missing! em 1993, The Software Toolworks colocou o próprio Mario para viajar no tempo em Mario's Time Machine. Depois que Bowser saqueia relíquias como o cinzel de Michelangelo e a lâmpada de Edison, Mario surfa sobre ondas em Mode 7 com o Timulator, coleta cogumelos e entrevista figuras históricas para descobrir onde devolver cada objeto. Restaurando tudo, enfrenta Bowser no museu final.",
+  "trivia_en": "The SNES edition features a completely different Mode 7 water-surfing time-travel minigame compared to the NES version, which used an elevator-style Mario Bros. stage instead.",
+  "trivia_pt": "A versão de SNES traz um minigame exclusivo de surfe em Mode 7 para viajar no tempo, bem diferente da edição de NES que usava elevadores inspirados em Mario Bros. clássico.",
+  "x_to_y": [
+    {
+      "game": "Mario Is Missing!",
+      "reason_en": "The 1993 geography-focused sibling starring Luigi in a nearly identical clue-quiz loop.",
+      "reason_pt": "O antecessor de 1993 estrelado por Luigi e focado em geografia mundial.",
+      "type": "series"
+    },
+    {
+      "game": "Mario's Early Years - Fun with Letters",
+      "reason_en": "Rounds out The Software Toolworks' quirky run of licensed Mario edutainment on SNES.",
+      "reason_pt": "Integra a curiosa linha educativa licenciada do Mario pela mesma produtora no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Where in Time Is Carmen Sandiego?",
+      "reason_en": "Offers slicker historical detective sleuthing across famous eras and figures.",
+      "reason_pt": "Oferece investigação histórica mais envolvente por grandes eras e personagens reais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Mario's Time Machine",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

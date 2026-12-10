@@ -1,0 +1,37 @@
+{
+  "dev": "Almanic",
+  "genre": "Action RPG",
+  "hook_en": "Begin as a humble prehistoric fish and evolve jaw by jaw across Earth's eras in search of the Garden of Eden.",
+  "hook_pt": "Comece como um pequeno peixe pré-histórico e evolua parte por parte pelas eras da Terra rumo ao Jardim do Éden.",
+  "id": "snes_evo",
+  "player_en": "Cult-classic lovers adore its mix-and-match evolution system, quirky humor, and Koichi Sugiyama's whimsical soundtrack.",
+  "player_pt": "Admiradores de clássicos cult amam seu sistema combinável de evolução, o humor peculiar e a trilha marcante de Koichi Sugiyama.",
+  "pub": "Enix",
+  "reception_en": "Contemporary reviews were mixed due to grindy boss fights, yet its inventive evolutionary premise has earned lasting critical respect as a hidden SNES gem.",
+  "reception_pt": "As análises da época foram divididas pelo excesso de repetição nos chefes, mas sua premissa inventiva de evolução garantiu prestígio duradouro como joia escondida do SNES.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (E.V.O.: Search for Eden) · Wikipedia PT",
+  "story_en": "Developed by Almanic Corporation and published by Enix in 1992, E.V.O.: Search for Eden blends side-scrolling action-platforming with RPG evolution mechanics. Starting as an ancient fish in the primordial ocean, players spend Evo Points earned from defeated prey to morph jaws, fins, horns, and bodies across five geological eras guided by Gaia.",
+  "story_pt": "Desenvolvido pela Almanic Corporation e publicado pela Enix em 1992, E.V.O.: Search for Eden mistura ação lateral com mecânicas de evolução de RPG. Começando como um peixe ancestral nos oceanos primordiais, o jogador gasta Evo Points obtidos das presas para transformar mandíbulas, nadadeiras, chifres e corpos ao longo de cinco eras geológicas guiado por Gaia.",
+  "trivia_en": "Before E.V.O. arrived on SNES, Almanic created a Japan-only 1990 PC-98 prequel titled 46 Okunen Monogatari: The Shinka Ron, and the SNES game's music was composed by Dragon Quest legend Koichi Sugiyama.",
+  "trivia_pt": "Antes de E.V.O. chegar ao SNES, a Almanic lançou em 1990 apenas no Japão um precursor para PC-98 chamado 46 Okunen Monogatari: The Shinka Ron, e a trilha do SNES foi composta por Koichi Sugiyama, lenda de Dragon Quest.",
+  "x_to_y": [
+    {
+      "game": "ActRaiser",
+      "reason_en": "Another imaginative Enix SNES blend of side-scrolling action and grand world progression.",
+      "reason_pt": "Outra mistura criativa da Enix no SNES unindo ação lateral e progressão épica de mundo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Illusion of Gaia",
+      "reason_en": "Shares Enix's signature 16-bit action-RPG spirit and mysterious ancient-world journey.",
+      "reason_pt": "Compartilha o espírito de RPG de ação da Enix em 16 bits e jornadas por mistérios ancestrais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "E.V.O.: Search for Eden",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

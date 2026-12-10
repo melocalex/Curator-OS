@@ -1,0 +1,43 @@
+{
+  "dev": "Square",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Follow Dark Knight Cecil's quest for redemption across Earth, the Underworld, and the Moon in the game that debuted Active Time Battle.",
+  "hook_pt": "Acompanhe a jornada de redenção do Cavaleiro Negro Cecil pela Terra, Submundo e Lua no jogo que estreou o sistema Active Time Battle.",
+  "id": "snes_final_fantasy_ii",
+  "player_en": "Retro fans celebrate its brisk pacing, fixed character classes that serve the story, and unforgettable moments like Cecil's transformation at Mt. Ordeals.",
+  "player_pt": "Fãs retrô celebram o ritmo ágil, as classes fixas ligadas à história e momentos inesquecíveis como a transformação de Cecil no Monte Ordeals.",
+  "pub": "Square",
+  "reception_en": "Upon its 1991 debut, reviewers praised its dramatic plot twists, atmospheric Mode 7 airship flights, and dynamic real-time tension in turn-based combat.",
+  "reception_pt": "Em sua estreia em 1991, a crítica elogiou as reviravoltas dramáticas, os voos de aeronave com Mode 7 e a tensão em tempo real trazida ao combate por turnos.",
+  "release_date": "1991-07-19",
+  "sources": "Libretro DB · Wikipedia (Final Fantasy IV)",
+  "story_en": "Originally released in Japan as Final Fantasy IV and retitled Final Fantasy II in North America, Square's 1991 milestone brought character-driven drama to 16-bit consoles. Hiroyuki Ito's Active Time Battle system replaced static turns with ticking stamina gauges, giving every clash against Golbez's Four Fiends urgent tactical momentum.",
+  "story_pt": "Lançado originalmente no Japão como Final Fantasy IV e rebatizado de Final Fantasy II na América do Norte, o marco da Square de 1991 trouxe drama centrado em personagens aos 16 bits. O sistema Active Time Battle de Hiroyuki Ito substituiu turnos estáticos por barras de tempo contínuas, dando urgência tática a cada confronto contra os Quatro Demônios de Golbez.",
+  "trivia_en": "The North American SNES release trimmed several character-specific abilities and eased the difficulty compared to the original Japanese Final Fantasy IV.",
+  "trivia_pt": "A versão norte-americana de SNES removeu diversas habilidades exclusivas dos personagens e reduziu a dificuldade em relação ao Final Fantasy IV original japonês.",
+  "x_to_y": [
+    {
+      "game": "Final Fantasy III (VI)",
+      "reason_en": "Square's next North American SNES release, expanding FFIV's cinematic storytelling on an even grander scale.",
+      "reason_pt": "O lançamento seguinte da Square para o SNES americano, expandindo a narrativa cinematográfica de FFIV em escala ainda maior.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fantasy 5",
+      "reason_en": "The Japanese sequel between IV and VI that opens up full job-class customization on the same ATB engine.",
+      "reason_pt": "A sequência japonesa entre IV e VI que abre a personalização completa de classes sobre o mesmo motor ATB.",
+      "type": "series"
+    },
+    {
+      "game": "Lufia II: Rise of the Sinistrals",
+      "reason_en": "A beloved SNES RPG with brisk pacing, memorable heroes, and clever puzzle-filled dungeons.",
+      "reason_pt": "Um querido RPG de SNES com ritmo envolvente, heróis marcantes e masmorras repletas de quebra-cabeças inteligentes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Final Fantasy II (IV)",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

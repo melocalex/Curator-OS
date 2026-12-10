@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Racing",
+  "hook_en": "Japan's Super Famicom edition of Top Gear 2 packs 64 global tracks, rainy nights, and a full car-upgrade garage.",
+  "hook_pt": "A edição japonesa de Top Gear 2 para Super Famicom traz 64 pistas globais, noites chuvosas e oficina completa de melhorias.",
+  "id": "snes_top_racer_2",
+  "player_en": "Import collectors and series fans appreciate Top Racer 2 for matching the beloved Western Top Gear 2 experience down to its tight upgrade loop.",
+  "player_pt": "Colecionadores de importados e fãs da série apreciam Top Racer 2 por manter intacta a adorada progressão de oficina de Top Gear 2.",
+  "pub": "Kemco",
+  "reception_en": "Praised in Japanese gaming press as a rich, full-featured racing sequel improving noticeably on the first Top Racer's visuals and track variety.",
+  "reception_pt": "Elogiado pela imprensa japonesa como uma continuação completa, superando com folga o primeiro Top Racer em gráficos e variedade de pistas.",
+  "sources": "Libretro DB",
+  "story_en": "Released on the Japanese Super Famicom in December 1993—three months after its North American debut—Top Racer 2 is the Japanese edition of Gremlin Interactive's Top Gear 2. Pilots compete across 16 countries and 64 winding stages, investing championship winnings into engine tuning, wet-weather tires, and reinforced body armor. Its full-screen solo view and dynamic weather delivered one of 1993's richest 16-bit arcade-style racers.",
+  "story_pt": "Lançado no Super Famicom japonês em dezembro de 1993 — três meses após a estreia norte-americana —, Top Racer 2 é a edição japonesa de Top Gear 2 da Gremlin Interactive. Os pilotos disputam 64 etapas por 16 países e investem a premiação em motores mais potentes, pneus para chuva e reforço na lataria. A visão em tela cheia no modo solo e o clima dinâmico consolidaram o título entre os destaques de corrida de 1993.",
+  "trivia_en": "Following Top Racer and Top Racer 2, the Japanese Super Famicom version of Top Gear 3000 dropped the \"Top Racer\" name altogether in favor of The Planet's Champ: TG3000.",
+  "trivia_pt": "Depois de Top Racer e Top Racer 2, a versão japonesa do terceiro jogo abandonou de vez o nome Top Racer e saiu como The Planet's Champ: TG3000.",
+  "x_to_y": [
+    {
+      "game": "Top Gear 2",
+      "reason_en": "The Western edition of this exact 1993 64-track racing sequel.",
+      "reason_pt": "A edição ocidental desta exata sequência de 1993 com 64 pistas.",
+      "type": "series"
+    },
+    {
+      "game": "Top Racer",
+      "reason_en": "The 1992 Super Famicom original that introduced Top Gear to Japan as Top Racer.",
+      "reason_pt": "O título original de 1992 no Super Famicom que apresentou a série ao Japão.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Top Racer 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

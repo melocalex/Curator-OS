@@ -1,0 +1,36 @@
+{
+  "dev": "Titus Interactive Studio",
+  "genre": "Action",
+  "hook_en": "Slip on the boxing gloves and help a spunky marsupial punch, bounce, and collect coins across 2D platforming worlds.",
+  "hook_pt": "Calce as luvas de boxe e ajude um canguru destemido a socar inimigos e saltar por fases 2D cheias de desafios.",
+  "id": "gba_kao_the_kangaroo",
+  "player_en": "Platformer enthusiasts note its bright cartoon visuals and old-school European mascot charm, despite stiff jumping physics.",
+  "player_pt": "Fãs de plataforma destacam o visual colorido de desenho animado e o carisma europeu, apesar da física de pulo um pouco rígida.",
+  "pub": "Titus",
+  "reception_en": "Received mixed reviews at launch, with critics noting that the 2D GBA adaptation offered simple mascot platforming compared to its 3D counterparts.",
+  "reception_pt": "Recebeu críticas mistas no lançamento, sendo visto como um jogo de plataforma 2D simples em comparação às versões 3D de console e PC.",
+  "sources": "Libretro DB",
+  "story_en": "While the Dreamcast and PC versions of Kao the Kangaroo starred in 3D, Polish developer Tate Interactive and publisher Titus brought the boxing marsupial to the Game Boy Advance as a traditional 2D side-scroller. Kao leaps across themed worlds armed with tail-spins and punch combos to rescue captured animal friends from a ruthless hunter.",
+  "story_pt": "Enquanto as versões de Dreamcast e PC apostaram no 3D, o canguru boxeador chegou ao Game Boy Advance como um jogo de plataforma 2D clássico. Kao atravessa mundos temáticos usando giros com a cauda e sequências de socos para resgatar animais capturados por um caçador implacável.",
+  "trivia_en": "Kao became one of Poland's best-known video game mascots, eventually returning in a full 3D reboot more than two decades later.",
+  "trivia_pt": "Kao se tornou um dos mascotes mais conhecidos dos videogames poloneses, chegando a ganhar um reboot completo em 3D mais de vinte anos depois.",
+  "x_to_y": [
+    {
+      "game": "Rayman Advance",
+      "reason_en": "European 2D mascot platformer with vibrant colors and punch-based combat.",
+      "reason_pt": "Plataforma 2D europeu cheio de cores vibrantes e ataques baseados em socos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Crash Bandicoot: The Huge Adventure",
+      "reason_en": "Translates a 3D marsupial platforming hero into brisk handheld 2D stages.",
+      "reason_pt": "Adapta outro herói marsupial famoso do 3D para fases ágeis em 2D no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "KAO the Kangaroo",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

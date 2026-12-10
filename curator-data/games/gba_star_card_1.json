@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Card / Strategy",
+  "hook_en": "A mysterious cataloged GBA card-game entry known mainly from translated ROM preservation lists.",
+  "hook_pt": "Um misterioso título de cartas catalogado em listas traduzidas de ROMs do Game Boy Advance.",
+  "id": "gba_star_card_1",
+  "player_en": "Retro preservationists typically encounter this title while sorting through unverified or machine-translated Asian ROM index entries.",
+  "player_pt": "Pesquisadores de preservação retrô costumam encontrar este título ao organizar índices asiáticos de ROMs com traduções automáticas.",
+  "pub": "Unknown",
+  "reception_en": "No mainstream critical reviews exist under the name \"Star Card 1,\" as it serves as a catalog alias rather than an official Western title.",
+  "reception_pt": "Não há críticas publicadas sob o nome \"Star Card 1\", já que se trata de um apelido de catálogo e não de um lançamento ocidental oficial.",
+  "sources": "Retro catalog archival record",
+  "story_en": "\"Star Card 1\" surfaces in legacy Game Boy Advance ROM indexes as a brief English rendering of a Chinese-cataloged title, likely referring to a Japanese card-battler or franchise release from the handheld's library. During the GBA boom, dozens of Japan-exclusive card and board games received informal numerical tags in bootleg and archive listings before proper translations were documented. Because the alias lacks verified developer attribution, it stands in collections as an archival curiosity.",
+  "story_pt": "\"Star Card 1\" aparece em antigos índices de ROMs do Game Boy Advance como uma tradução curta de um título catalogado em chinês, provavelmente ligado a algum jogo japonês de batalha de cartas do portátil. Durante o auge do GBA, dezenas de títulos exclusivos do Japão receberam nomes numéricos informais em listagens de arquivo antes de terem suas fichas devidamente documentadas. Sem atribuição oficial confirmada sob esse nome, permanece como uma curiosidade de preservação.",
+  "trivia_en": "The GBA was home to a massive wave of Japanese card-strategy games—from Duel Masters to Yu-Gi-Oh! and Mega Man—many of which picked up eccentric English nicknames in early fan lists.",
+  "trivia_pt": "O GBA recebeu uma onda enorme de jogos japoneses de estratégia com cartas — como Yu-Gi-Oh! e Duel Masters —, muitos dos quais ganharam apelidos curiosos em inglês nas primeiras listas de fãs.",
+  "x_to_y": [
+    {
+      "game": "Yu-Gi-Oh! The Eternal Duelist Soul",
+      "reason_en": "A definitive early GBA card-battler that set the standard on the handheld.",
+      "reason_pt": "Um dos primeiros e mais marcantes jogos de cartas do GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Duel Masters: Sempai Legends",
+      "reason_en": "Accessible GBA trading-card strategy RPG with brisk turn-based duels.",
+      "reason_pt": "RPG estratégico de cartas no GBA com duelos ágeis por turnos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Star Card 1",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

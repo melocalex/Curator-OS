@@ -1,0 +1,37 @@
+{
+  "dev": "Intelligent Systems",
+  "genre": "Action",
+  "hook_en": "Smash bricks alongside Mario in one of the Game Boy's very first 1989 launch titles.",
+  "hook_pt": "Quebre blocos ao lado de Mario em um dos primeiros títulos de lançamento do Game Boy em 1989.",
+  "id": "gb_alleyway",
+  "player_en": "Fondly remembered by launch-day Game Boy owners for its crisp paddle physics and nostalgic Nintendo bonus stages.",
+  "player_pt": "Lembrado com carinho por donos do primeiro Game Boy pela física precisa da barra e pelas fases bônus nostálgicas da Nintendo.",
+  "pub": "Nintendo",
+  "reception_en": "Praised at launch as an addictive, easy-to-learn arcade showcase for the new handheld, even if simpler than Arkanoid.",
+  "reception_pt": "Elogiado no lançamento como um jogo viciante e fácil de aprender para estrear o portátil, ainda que mais simples que Arkanoid.",
+  "release_date": "1989",
+  "sources": "Libretro DB · Wikipedia (Alleyway (video game))",
+  "story_en": "Developed by Intelligent Systems and Nintendo as one of the original Game Boy launch titles in 1989, Alleyway puts a Nintendo spin on Atari's Breakout. Players pilot a tiny ship piloted by Mario himself, bouncing an energy ball to clear patterns of bricks—including bonus rounds shaped like Super Mario Bros. sprites.",
+  "story_pt": "Desenvolvido pela Intelligent Systems e pela Nintendo como um dos títulos de lançamento originais do Game Boy em 1989, Alleyway dá um toque da Nintendo à fórmula de Breakout. Os jogadores controlam uma nave pilotada pelo próprio Mario, rebatendo uma bola de energia para destruir padrões de blocos — incluindo fases bônus com sprites de Super Mario Bros.",
+  "trivia_en": "Alleyway features one of Mario's earliest portable cameos—he is seen hopping into the paddle cockpit at the start of stage one.",
+  "trivia_pt": "Alleyway traz uma das primeiras aparições portáteis de Mario — ele aparece entrando na cabine da nave logo no início da primeira fase.",
+  "x_to_y": [
+    {
+      "game": "Kirby's Block Ball (GB)",
+      "reason_en": "HAL Laboratory's later Game Boy brick-breaker packed with Kirby power-ups and bosses.",
+      "reason_pt": "Um quebra-blocos posterior do Game Boy criado pela HAL Laboratory com poderes do Kirby e chefes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Arkanoid (NES)",
+      "reason_en": "Taito's arcade brick-breaking benchmark that popularized power-up capsules.",
+      "reason_pt": "O clássico de arcade da Taito que consagrou o gênero com cápsulas de melhoria.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Alleyway",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

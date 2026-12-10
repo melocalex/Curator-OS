@@ -1,0 +1,36 @@
+{
+  "dev": "Image Works",
+  "genre": "Action",
+  "hook_en": "Suit up in steel and slam through a brutal futuristic arena where knocking out rivals scores as big as goals.",
+  "hook_pt": "Vista a armadura de aço e domine arenas futuristas onde nocautear rivais vale tantos pontos quanto marcar gols.",
+  "id": "sega_speedball_2_brutal_deluxe",
+  "player_en": "Retro players love its blistering pace, crunchy metallic audio, and the addictive league management loop between bone-crunching matches.",
+  "player_pt": "Jogadores retrô adoram o ritmo frenético, os efeitos metálicos marcantes e o viciante ciclo de gerenciar o time entre partidas brutais.",
+  "pub": "The Bitmap Brothers",
+  "reception_en": "Widely hailed as one of the finest futuristic sports games of the early 1990s, with the Genesis port praised for retaining the Amiga original's punch.",
+  "reception_pt": "Amplamente aclamado como um dos melhores esportes futuristas do início dos anos 90, com a versão de Mega Drive elogiada por preservar o impacto do original de Amiga.",
+  "sources": "Libretro DB · Wikipedia (Speedball 2: Brutal Deluxe)",
+  "story_en": "Originally crafted by The Bitmap Brothers for the Amiga and Atari ST in 1990, Speedball 2: Brutal Deluxe reached the Sega Genesis in 1991 with its gritty cyber-sport intact. Blending handball, ice hockey, and bare-knuckle brawling inside an armored steel court, it rewards both tactical passing and flattening opponents. Between matches, players invest prize money into team upgrades to climb from the lower divisions to the championship.",
+  "story_pt": "Criado originalmente pela The Bitmap Brothers para Amiga e Atari ST em 1990, Speedball 2: Brutal Deluxe chegou ao Mega Drive em 1991 mantendo intacto seu esporte cibernético implacável. Misturando handebol, hóquei no gelo e pancadaria dentro de uma arena metálica, o jogo recompensa tanto passes rápidos quanto derrubar adversários. Entre os jogos, você investe a premiação em melhorias para levar seu elenco da segunda divisão até o título.",
+  "trivia_en": "Its iconic digitized \"Ice Cream! Ice Cream!\" vendor shout during injury stoppages became one of the most quoted sound bites of 16-bit gaming.",
+  "trivia_pt": "O famoso grito digitalizado de \"Ice Cream! Ice Cream!\" quando um jogador cai machucado virou uma das falas mais memoráveis da era 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Speedball",
+      "reason_en": "Check out the 1988 original that introduced the Bitmap Brothers' armored arena sport.",
+      "reason_pt": "Confira o título original de 1988 que apresentou o esporte blindado dos Bitmap Brothers.",
+      "type": "series"
+    },
+    {
+      "game": "Mutant League Football",
+      "reason_en": "Delivers the same blend of violent arcade sport action and mischievous 16-bit attitude on Sega hardware.",
+      "reason_pt": "Entrega a mesma mistura de esporte arcade violento e atitude irreverente nos 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Speedball 2 - Brutal Deluxe",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

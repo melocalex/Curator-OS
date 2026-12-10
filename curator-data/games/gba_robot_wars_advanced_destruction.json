@@ -1,0 +1,36 @@
+{
+  "dev": "Crawfish Interactive",
+  "genre": "Fighting",
+  "hook_en": "Build custom battle-bots and shred steel rivals inside the arena in Crawfish Interactive's GBA Robot Wars clash!",
+  "hook_pt": "Monte robôs de combate personalizados e destrua rivais de aço na arena neste clássico de Robot Wars para o GBA!",
+  "id": "gba_robot_wars_advanced_destruction",
+  "player_en": "Fans of the British TV series praise its gritty isometric arenas, satisfying part damage, and surprising roster of iconic House Robots like Sir Killalot.",
+  "player_pt": "Fãs do programa britânico elogiam as arenas isométricas, o dano satisfatório às peças e a presença marcante dos House Robots como Sir Killalot.",
+  "pub": "BBC Multimedia",
+  "reception_en": "Well received for a licensed handheld tie-in, helping the early Robot Wars video game line cross 250,000 copies sold across its first three titles.",
+  "reception_pt": "Bem recebido para um título licenciado portátil, ajudando os três primeiros jogos da linha Robot Wars a ultrapassar 250 mil cópias vendidas.",
+  "sources": "Libretro DB · Wikipedia (Robot Wars: Advanced Destruction)",
+  "story_en": "Developed by Crawfish Interactive and published by BBC Multimedia, Robot Wars: Advanced Destruction brought the smash-hit British robotic combat TV show exclusively to the Game Boy Advance in late 2001/2002. Players design their own armored wedges, flippers, and spinning blades before entering trap-filled isometric arenas against AI contenders and feared House Robots.",
+  "story_pt": "Desenvolvido pela Crawfish Interactive e publicado pela BBC Multimedia, Robot Wars: Advanced Destruction levou o famoso programa britânico de combates entre robôs exclusivamente ao Game Boy Advance entre 2001 e 2002. Os jogadores projetam seus próprios robôs com rampas, aríetes e serras giratórias para enfrentar adversários e os temidos House Robots em arenas cheias de armadilhas.",
+  "trivia_en": "Crawfish Interactive—renowned for squeezing technical showcases out of handhelds—used crisp isometric pixel art and real-time collision physics to emulate heavy metal impacts on GBA.",
+  "trivia_pt": "A Crawfish Interactive, famosa por extrair o máximo de portáteis, usou pixel art isométrica nítida e física de colisão para simular impactos metálicos no GBA.",
+  "x_to_y": [
+    {
+      "game": "Robot Wars: Extreme Destruction",
+      "reason_en": "Crawfish Interactive's expanded GBA sequel with deeper customization and more arenas.",
+      "reason_pt": "A sequência expandida da Crawfish Interactive no GBA com ainda mais customização e arenas.",
+      "type": "series"
+    },
+    {
+      "game": "BattleBots: Beyond the BattleBox",
+      "reason_en": "The American televised robot-combat equivalent on Game Boy Advance.",
+      "reason_pt": "O equivalente americano de combate de robôs televisivo no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Robot Wars - Advanced Destruction",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "The Code Monkeys",
+  "genre": "Platform",
+  "hook_en": "Explore this unreleased SNES prototype reimagining Turrican II as a licensed Universal Soldier run-and-gun platformer.",
+  "hook_pt": "Explore este protótipo nunca lançado de SNES que transforma Turrican II em um jogo de ação e plataforma licenciado de Soldado Universal.",
+  "id": "snes_universal_soldier",
+  "player_en": "Preservationists and Turrican fans treasure the recovered SNES prototype as an intriguing historical bridge between Amiga classics and 16-bit tie-ins.",
+  "player_pt": "Preservacionistas e fãs de Turrican valorizam o protótipo resgatado de SNES como uma peça histórica curiosa entre clássicos do Amiga e adaptações de cinema 16-bit.",
+  "pub": "Accolade",
+  "reception_en": "Because the SNES build never reached retail shelves, it received no contemporary reviews, though modern archivists view it as a rough curiosity next to Super Turrican.",
+  "reception_pt": "Como a edição de SNES nunca chegou às lojas, não recebeu críticas na época, sendo vista hoje por arquivistas como uma curiosidade rústica diante de Super Turrican.",
+  "release_date": "1992",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio The Code Monkeys for Accolade, Universal Soldier began as a licensed Mega Drive/Genesis conversion of Factor 5's Amiga classic Turrican II. Replacing Bren McGuire with Jean-Claude Van Damme's cyborg soldier Luc Deveraux, the game keeps sprawling exploration, spread guns, and bouncy ball transformations while adding movie-inspired levels. A Super NES port was worked on alongside the released versions, though it was ultimately cancelled and only surfaced years later as a preserved prototype.",
+  "story_pt": "Desenvolvido pelo estúdio britânico The Code Monkeys para a Accolade, Universal Soldier nasceu como uma conversão licenciada para Mega Drive do clássico Turrican II do Amiga. Trocando o protagonista pelo soldado ciborgue Luc Deveraux de Jean-Claude Van Damme, o jogo mantém a exploração ampla, tiros espalhados e a transformação em esfera, somando fases inspiradas no filme. Uma versão de Super NES foi produzida em paralelo, mas acabou cancelada e só veio a público anos depois como protótipo preservado.",
+  "trivia_en": "Accolade's Universal Soldier license even swapped Turrican II's iconic alien-mech bosses for giant movie-themed enemies like Dolph Lundgren's Andrew Scott.",
+  "trivia_pt": "A licença da Accolade chegou a substituir os chefes alienígenas originais de Turrican II por adversários inspirados no filme, incluindo o personagem de Dolph Lundgren.",
+  "x_to_y": [
+    {
+      "game": "Super Turrican",
+      "reason_en": "Factor 5's true, polished SNES entry in the run-and-gun Turrican series.",
+      "reason_pt": "O capítulo oficial e muito mais polido da série Turrican criado pela Factor 5 para o SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Turrican 2",
+      "reason_en": "Explosive 16-bit follow-up showcasing the technical heights of the Turrican formula on SNES.",
+      "reason_pt": "Sequência explosiva nos 16-bit que leva a fórmula de Turrican ao auge técnico no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "Landmark SNES run-and-gun action filled with heavy firepower and relentless bosses.",
+      "reason_pt": "Referência absoluta de run-and-gun no SNES com armamento pesado e chefes incessantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Universal Soldier",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

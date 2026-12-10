@@ -1,0 +1,36 @@
+{
+  "dev": "Rare",
+  "genre": "Isometric Platformer",
+  "hook_en": "Gobble Nibbley-Pibbleys, gain weight, and bounce up treacherous 3D isometric waterfalls as Rare's twin serpents in this 1993 Mega Drive release.",
+  "hook_pt": "Devore bolinhas coloridas, ganhe peso e salte cachoeiras isométricas em 3D com as duas serpentes da Rare nesta edição de 1993 para Mega Drive.",
+  "id": "sega_snake_rattle_n_roll",
+  "player_en": "Retro fans love its quirky humor, David Wise soundtrack, and intense co-op climbs, while respecting its infamously ruthless isometric jumps.",
+  "player_pt": "Fãs retrô adoram o humor excêntrico, a trilha de David Wise e a subida cooperativa intensa, respeitando seus saltos isométricos implacáveis.",
+  "pub": "Sega",
+  "reception_en": "Praised in 1993 European Mega Drive reviews for sharper 16-bit visuals and an exclusive twelfth stage over the 1990 NES original, though its unforgiving difficulty divided casual players.",
+  "reception_pt": "Elogiado nas análises europeias de Mega Drive em 1993 pelos visuais aprimorados e uma décima segunda fase exclusiva em relação ao original de NES (1990), embora a dificuldade severa dividisse opiniões.",
+  "sources": "Libretro DB · Wikipedia (Snake Rattle 'n' Roll) · Wikipedia PT",
+  "story_en": "Originally crafted by Rare and published by Nintendo for the NES in 1990, Snake Rattle 'n' Roll made a surprise jump to Sega's European Mega Drive in 1993. Players guide snakes Rattle and Roll up eleven—now twelve in the Sega edition—colorful isometric courses, flicking their tongues to eat Nibbley-Pibbleys until heavy enough to ring the exit bell. Its crisp graphics and rock-and-roll energy stood out among Rare's rare pre-Donkey Kong Country console outings.",
+  "story_pt": "Criado originalmente pela Rare e publicado pela Nintendo para o NES em 1990, Snake Rattle 'n' Roll deu um salto surpreendente para o Mega Drive europeu pela Sega em 1993. O jogador controla as serpentes Rattle e Roll por onze — agora doze nesta edição — pistas isométricas coloridas, usando a língua para devorar bolinhas até atingir peso suficiente para tocar o sino da saída. Os gráficos nítidos e a energia rock and roll marcaram essa rara aparição da Rare em hardware da Sega.",
+  "trivia_en": "Unlike the NES original—which ended after 11 levels—the Mega Drive port added a brand-new 12th lunar level exclusive to Sega's console!",
+  "trivia_pt": "Diferente do original de NES — que terminava na 11ª fase —, a conversão de Mega Drive ganhou uma 12ª fase lunar inédita exclusiva do console da Sega!",
+  "x_to_y": [
+    {
+      "game": "Marble Madness",
+      "reason_en": "Shares similarly tense, precision-driven isometric slopes and hazards on Mega Drive.",
+      "reason_pt": "Compartilha rampas isométricas tensas que exigem precisão absoluta no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spot Goes to Hollywood",
+      "reason_en": "Offers bright isometric platforming action on Sega's 16-bit console.",
+      "reason_pt": "Oferece plataforma isométrica colorida no console de 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Snake Rattle n Roll",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Rainbow Arts",
+  "genre": "Action",
+  "hook_en": "The mythical Manfred Trenz SNES prototype that was cancelled in the West and reborn in Japan as Rendering Ranger: R2.",
+  "hook_pt": "O mítico protótipo de SNES de Manfred Trenz que foi cancelado no Ocidente e renasceu no Japão como Rendering Ranger: R2.",
+  "id": "snes_targa",
+  "player_en": "SNES historians treasure surviving Targa builds to compare its pre-rendered soldier art against the finalized Japanese cult classic Rendering Ranger.",
+  "player_pt": "Historiadores do SNES valorizam os protótipos de Targa para comparar os gráficos iniciais com a versão final cult Rendering Ranger.",
+  "pub": "Virgin",
+  "reception_en": "Never released commercially under the Targa name, its later Japanese incarnation became one of the rarest, most admired technical showcases on the Super Famicom.",
+  "reception_pt": "Nunca lançado comercialmente como Targa, sua encarnação final no Japão virou uma das raridades técnicas mais admiradas do Super Famicom.",
+  "sources": "Libretro DB",
+  "story_en": "Designed by Turrican creator Manfred Trenz at German studio Rainbow Arts for Virgin Interactive, Targa blended brutal side-scrolling alien gunfights with horizontal space shooter stages. When Western publishing plans fell through, Trenz retooled the soldier and visuals into anime-styled Rendering Ranger: R2, which Virgin released in tiny quantities exclusively in Japan in 1995. Preserved prototypes of Targa reveal the earlier Western sci-fi aesthetic.",
+  "story_pt": "Projetado por Manfred Trenz — criador de Turrican — no estúdio alemão Rainbow Arts para a Virgin Interactive, Targa misturava ação lateral contra alienígenas e fases de nave horizontal. Quando o lançamento ocidental foi cancelado, Trenz reformulou o visual para o estilo anime de Rendering Ranger: R2, lançado pela Virgin em tiragem minúscula no Japão em 1995. Protótipos preservados de Targa mostram sua estética original.",
+  "trivia_en": "Rendering Ranger: R2 used pre-rendered 3D sprites and massive parallax tricks, commanding astronomical collector prices for decades before modern re-releases.",
+  "trivia_pt": "Sua versão final Rendering Ranger: R2 exibiu sprites pré-renderizados e efeitos de paralaxe absurdos, tornando-se um dos cartuchos mais caros do Super Famicom.",
+  "x_to_y": [
+    {
+      "game": "Rendering Ranger: R2",
+      "reason_en": "The finished Japanese commercial evolution built directly from Targa's code and stages.",
+      "reason_pt": "A evolução comercial finalizada no Japão diretamente sobre a base e fases de Targa.",
+      "type": "series"
+    },
+    {
+      "game": "Super Turrican 2",
+      "reason_en": "Matches Manfred Trenz's German 16-bit engineering roots with explosive SNES firepower.",
+      "reason_pt": "Compartilha a engenharia alemã de 16 bits e o poder de fogo explosivo no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Targa",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

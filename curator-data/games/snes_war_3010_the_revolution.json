@@ -1,0 +1,43 @@
+{
+  "dev": "Advanced Productions",
+  "genre": "Strategy",
+  "hook_en": "Lead a galactic rebellion six centuries after War 2410 across hex-based space fleet battles on the Super NES.",
+  "hook_pt": "Lidere uma rebelião galáctica seis séculos após War 2410 em batalhas hexagonais de frotas espaciais no Super NES.",
+  "id": "snes_war_3010_the_revolution",
+  "player_en": "Retro collectors hunt down War 3010 as a late-era North American exclusive praised for its clean UI, mouse compatibility, and addictive fleet skirmishes.",
+  "player_pt": "Colecionadores retrô procuram War 3010 como um exclusivo tardio da América do Norte elogiado pela interface limpa, suporte ao mouse e escaramuças espaciais viciantes.",
+  "pub": "Advanced Productions",
+  "reception_en": "Flying largely below the mainstream radar in 1996, War 3010 earned quiet appreciation from strategy fans for refining its predecessor's interface and pacing.",
+  "reception_pt": "Passando longe do circuito principal em 1996, War 3010 conquistou respeito discreto entre fãs de estratégia por refinar a interface e o ritmo do antecessor.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Wikipedia (War 3010: The Revolution)",
+  "story_en": "Released exclusively in North America by Advanced Productions in 1996, War 3010: The Revolution jumps 600 years ahead of War 2410 into a sweeping interstellar uprising. Trading ground platoons for capital ships, fighters, cruisers, and orbital defenses, players maneuver fleets across hex-grid star sectors to topple an oppressive alien empire. Returning veterans, upgradable vessels, and optional two-player skirmishes deepen the late-generation tactical challenge.",
+  "story_pt": "Lançado exclusivamente na América do Norte pela Advanced Productions em 1996, War 3010: The Revolution avança 600 anos após War 2410 rumo a uma revolta interestelar. Trocando pelotões terrestres por naves capitais, caças, cruzadores e defesas orbitais, o jogador manobra frotas por setores estelares hexagonais para derrubar um império alienígena opressor. Naves veteranas, melhorias táticas e partidas locais para dois jogadores ampliam o desafio estratégico.",
+  "trivia_en": "Arriving in 1996 as the 32-bit era took over, War 3010 became one of the final North American turn-based strategy releases on the SNES.",
+  "trivia_pt": "Chegando em 1996, quando os consoles de 32 bits já dominavam o mercado, War 3010 foi um dos últimos jogos de estratégia por turnos lançados para o SNES na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "War 2410",
+      "reason_en": "The ground-combat predecessor featuring the same hex-grid tactical engine.",
+      "reason_pt": "O antecessor de combate terrestre que estreou o mesmo sistema tático em hexágonos.",
+      "type": "series"
+    },
+    {
+      "game": "Operation Europe: Path to Victory 1939-45",
+      "reason_en": "Deep 16-bit turn-based military campaigning for patient SNES strategists.",
+      "reason_pt": "Campanhas militares profundas por turnos nos 16-bit para estrategistas pacientes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Front Mission",
+      "reason_en": "Renowned Super Famicom tactical RPG blending mech squads with gripping sci-fi war drama.",
+      "reason_pt": "Consagrado RPG tático do Super Famicom unindo esquadrões de mechas e drama militar sci-fi.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "War 3010 - The Revolution",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "Hit neighborhood blacktops with pint-sized NBA pros and over-the-top power-ups in this 2004 GBA hoops romp.",
+  "hook_pt": "Domine as quadras de rua com astros mirins da NBA e power-ups exagerados nesta divertida partida de basquete de 2004 no GBA.",
+  "id": "gba_backyard_basketball",
+  "player_en": "Fans enjoy its breezy arcade pacing and whimsical court hazards, treating it as a nostalgic handheld companion to the PC original.",
+  "player_pt": "Fãs curtem o ritmo leve de arcade e os truques divertidos de quadra, lembrando do jogo como um bom companheiro portátil da versão de PC.",
+  "pub": "Atari SA",
+  "reception_en": "Critics viewed Backyard Basketball on GBA as a serviceable children's sports title—colorful and easy to pick up, though lacking depth compared to adult-oriented handheld sims.",
+  "reception_pt": "A crítica viu Backyard Basketball no GBA como um jogo esportivo infantil competente — colorido e fácil de aprender, embora simples perto de simuladores voltados ao público adulto.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Atari SA in 2004, Backyard Basketball brought the Backyard Sports formula onto blacktop courts for Game Boy Advance players. Combining original Backyard Kids characters with youthful caricatures of NBA stars, matches favor fast breaks, exaggerated dunks, and playful power-ups over strict basketball simulation.",
+  "story_pt": "Publicado pela Atari SA em 2004, Backyard Basketball levou a fórmula Backyard Sports para as quadras de rua no Game Boy Advance. Unindo os personagens originais do bairro a caricaturas infantis de craques da NBA, as partidas priorizam contra-ataques rápidos, enterradas exageradas e power-ups divertidos em vez de simulação rígida.",
+  "trivia_en": "On the Backyard Sports roster, kid versions of real pros played alongside original characters like Lisa Crockett and Pablo Sanchez on quirky neighborhood courts.",
+  "trivia_pt": "No elenco da série Backyard Sports, versões mirins de atletas profissionais dividiam a quadra com personagens originais como Pablo Sanchez em cenários improvisados de bairro.",
+  "x_to_y": [
+    {
+      "game": "Backyard Baseball (GBA)",
+      "reason_en": "Shares the same Backyard Sports cast and lighthearted arcade energy on GBA.",
+      "reason_pt": "Compartilha o mesmo elenco da turma do bairro e a energia arcade no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Jam 2002 (GBA)",
+      "reason_en": "Delivers higher-speed two-on-two arcade basketball fireworks on the same handheld.",
+      "reason_pt": "Entrega basquete arcade 2 contra 2 ainda mais veloz e explosivo no mesmo portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Backyard basketball",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

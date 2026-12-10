@@ -1,0 +1,43 @@
+{
+  "dev": "Renegade Software",
+  "genre": "Sports",
+  "hook_en": "Experience lightning-fast top-down arcade football with tiny sprites, curling shots, and pure European soccer fever.",
+  "hook_pt": "Viva o futebol arcade ultrarrápido visto de cima, com bonequinhos ágeis, chutes com efeito e pura febre europeia de bola no pé.",
+  "id": "snes_sensible_soccer_european_champions",
+  "player_en": "European retro fans still rave about its razor-sharp passing, aftertouch swerve shots, and addictive pick-up-and-play speed, even if the Amiga original remains the gold standard.",
+  "player_pt": "Fãs europeus até hoje vibram com os passes precisos, os chutes com curva após o toque e a velocidade viciante das partidas, embora o original de Amiga siga como referência máxima.",
+  "pub": "Sensible Software",
+  "reception_en": "Critics welcomed Sensible Soccer's arrival on the SNES, praising how well its speedy overhead gameplay, tactical formations, and responsive ball-curling controls survived the leap from home computers.",
+  "reception_pt": "A crítica recebeu bem a chegada de Sensible Soccer ao SNES, elogiando como a jogabilidade veloz vista de cima, as formações táticas e o controle preciso de efeito na bola sobreviveram bem na transição dos computadores.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Historical SNES Catalog",
+  "story_en": "Created by British studio Sensible Software and brought to the Super Nintendo in 1994 via Renegade Software, Sensible Soccer: European Champions distills football into frantic, endlessly replayable top-down matches. Rather than realistic 3D angles, tiny expressive players sprint across zoomed-out pitches where holding the direction pad right after kicking bends the ball past diving keepers. Packed with European club and national squads, it brought a beloved Amiga phenomenon into console living rooms.",
+  "story_pt": "Criado pelo estúdio britânico Sensible Software e levado ao Super Nintendo em 1994 pela Renegade Software, Sensible Soccer: European Champions condensa o futebol em partidas frenéticas e viciantes vistas do alto. Em vez de buscar ângulos realistas, atletas minúsculos e ágeis cruzam o gramado inteiro, permitindo entortar a trajetória da bola logo após o chute para vencer o goleiro. Repleto de clubes e seleções europeias, levou um fenômeno do Amiga para a sala de estar.",
+  "trivia_en": "Sensible Software's signature 'aftertouch' shooting system made scoring sweeping banana-kicks feel effortless, influencing countless arcade football games across Europe.",
+  "trivia_pt": "O famoso sistema de efeito pós-chute da Sensible Software tornava os chutes em curva extremamente intuitivos, influenciando inúmeros jogos de futebol arcade na Europa.",
+  "x_to_y": [
+    {
+      "game": "Sensible World of Soccer",
+      "reason_en": "The legendary Amiga follow-up adding a sprawling global club management mode.",
+      "reason_pt": "A lendária evolução no Amiga que adicionou um modo gigantesco de gerenciamento de clubes.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's 16-bit SNES soccer powerhouse offering arcade precision with larger, detailed players.",
+      "reason_pt": "O gigante do futebol no SNES feito pela Konami, unindo precisão arcade a atletas bem detalhados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Striker",
+      "reason_en": "Another beloved 90s European-developed SNES football game with brisk pacing and indoor modes.",
+      "reason_pt": "Outro querido jogo europeu de futebol no SNES nos anos 90 com ritmo rápido e modo indoor.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Sensible Soccer - European Champions",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

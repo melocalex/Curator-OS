@@ -1,0 +1,36 @@
+{
+  "dev": "Atod",
+  "genre": "Puzzle",
+  "hook_en": "Command wand-wielding wizards to stack blocks and guide tiny Troddlers safely home in this charming Lemmings-inspired puzzle gem.",
+  "hook_pt": "Comande magos para empilhar blocos e guiar os pequenos Troddlers em segurança nesta joia de quebra-cabeça inspirada em Lemmings.",
+  "id": "snes_troddlers",
+  "player_en": "Puzzle enthusiasts praise its inventive real-time block building, sharp difficulty curve, and delightful simultaneous two-player co-op mode.",
+  "player_pt": "Entusiastas de puzzles elogiam a construção criativa de blocos em tempo real, a curva inteligente de desafios e o ótimo modo cooperativo simultâneo para dois jogadores.",
+  "pub": "Seika Corporation",
+  "reception_en": "Well liked by puzzle reviewers in 1993 for giving the Lemmings formula an active arcade twist with direct wizard control and co-op play.",
+  "reception_pt": "Bem avaliado por críticos de quebra-cabeça em 1993 por dar à fórmula de Lemmings um toque arcade ativo com controle direto do mago e jogo cooperativo.",
+  "sources": "Libretro DB · Wikipedia (Troddlers)",
+  "story_en": "Originally developed by Swedish studio Atod for the Amiga in 1992 and remade for the Super Nintendo by Seika in 1993, Troddlers turns the passive guidance of Lemmings into hands-on platform puzzling. Instead of assigning jobs via menus, players directly control one or two agile wizards who materialize and erase magical blocks to build bridges, trap foes, and steer marching Troddlers toward the exit portal across 100 clever stages.",
+  "story_pt": "Criado originalmente pelo estúdio sueco Atod para Amiga em 1992 e refeito para o Super Nintendo pela Seika em 1993, Troddlers transforma a lógica de Lemmings em um quebra-cabeça de ação direta. Em vez de clicar em menus, o jogador controla diretamente um ou dois magos ágeis que criam e apagam blocos mágicos para erguer pontes, prender monstros e conduzir os Troddlers até o portal de saída ao longo de 100 fases engenhosas.",
+  "trivia_en": "Unlike Lemmings, Troddlers lets two players team up simultaneously on the same screen, coordinating block placements in real time to save every creature.",
+  "trivia_pt": "Diferente de Lemmings, Troddlers permite que dois jogadores cooperem ao mesmo tempo na mesma tela, coordenando blocos em tempo real para salvar as criaturas.",
+  "x_to_y": [
+    {
+      "game": "Lemmings",
+      "reason_en": "The classic creature-herding puzzle legend that directly inspired Troddlers' core premise.",
+      "reason_pt": "O clássico lendário de guiar criaturinhas que inspirou diretamente a premissa de Troddlers.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Solomon's Key",
+      "reason_en": "Shares the clever magic-block creation and destruction puzzle loop.",
+      "reason_pt": "Compartilha a mecânica inteligente de criar e apagar blocos mágicos para resolver fases.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Troddlers",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

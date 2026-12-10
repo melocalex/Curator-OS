@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Puzzle",
+  "hook_en": "Herd clueless, woolly sheep past tractors, wolves, and mud pits in this hilarious Europe-only GBA puzzler!",
+  "hook_pt": "Conduza ovelhas distraídas por tratores, lobos e atoleiros neste hilário quebra-cabeça europeu do GBA!",
+  "id": "gba_sheep",
+  "player_en": "Cult puzzle fans adore its quirky British slapstick humor and distinct sheep breeds, noting its Europe-only GBA cartridge as an oddball collector's piece.",
+  "player_pt": "Fãs de quebra-cabeças cult adoram o humor britânico excêntrico e as diferentes raças de ovelhas, tratando o cartucho europeu de GBA como uma raridade curiosa.",
+  "pub": "Empire Interactive",
+  "reception_en": "Praised for its charming, Lemmings-meets-herding puzzle premise and cartoon flair, though uneven pathfinding AI occasionally tested players' patience.",
+  "reception_pt": "Elogiado pela premissa criativa que mistura Lemmings com pastoreio e visual cartunesco, embora a inteligência artificial teimosa das ovelhas às vezes testasse a paciência.",
+  "sources": "Libretro DB · Wikipedia (Sheep (video game))",
+  "story_en": "Adapted for Game Boy Advance with Capcom and published by Empire Interactive in Europe in March 2002, Sheep challenges players to guide whimsical flocks of extraterrestrial-in-disguise sheep safely to the barn. Using shepherds and sheepdogs, you steer panicked herds around electric fences, bulldozers, and hungry predators before time runs out.",
+  "story_pt": "Adaptado para Game Boy Advance em parceria com a Capcom e publicado pela Empire Interactive na Europa em março de 2002, Sheep desafia você a guiar rebanhos atrapalhados de ovelhas disfarçadas até o celeiro. Usando pastores e cães, é preciso conduzir o bando entre cercas elétricas, tratores e predadores antes que o tempo acabe.",
+  "trivia_en": "Although Sheep launched on PlayStation, PC, and Mac worldwide, the GBA version only came out in Europe in March 2002—its planned North American release was quietly cancelled.",
+  "trivia_pt": "Embora Sheep tenha saído mundialmente para PlayStation, PC e Mac, a versão de GBA foi lançada apenas na Europa em março de 2002, com o lançamento norte-americano cancelado.",
+  "x_to_y": [
+    {
+      "game": "ChuChu Rocket! (GBA)",
+      "reason_en": "Shares frantic crowd-herding puzzle energy with adorable animal mascots on GBA.",
+      "reason_pt": "Compartilha a energia frenética de guiar multidões fofas por armadilhas no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lemmings / Ping Pals",
+      "reason_en": "A classic crowd-steering puzzle inspiration whose spirit lives on in Sheep's herding stages.",
+      "reason_pt": "A inspiração clássica de guiar criaturas distraídas em segurança que ecoa nas fases de Sheep.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Sheep",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

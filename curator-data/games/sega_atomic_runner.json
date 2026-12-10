@@ -1,0 +1,36 @@
+{
+  "dev": "Data East",
+  "genre": "Platform",
+  "hook_en": "Sprint non-stop as a radiation-powered coal miner blasting enemies across Data East's frenetic run-and-gun.",
+  "hook_pt": "Corra sem parar na pele de um mineiro superpoderoso disparando em todas as direções nesta ação frenética da Data East.",
+  "id": "sega_atomic_runner",
+  "player_en": "Action purists adore the Mega Drive version for its tight directional shooting controls, frantic autoscrolling tension, and dramatic graphical upgrade over the 1988 arcade.",
+  "player_pt": "Puristas da ação adoram a versão de Mega Drive pela precisão ao mirar em movimento, pela tensão da corrida automática e pelo grande salto visual em relação ao fliperama de 1988.",
+  "pub": "Data East",
+  "reception_en": "Praised by Genesis critics in 1992 as a huge visual leap from the coin-op original, earning acclaim for its inventive forced-scroll mechanics and demanding boss fights.",
+  "reception_pt": "Muito elogiado pela crítica em 1992 pelo enorme avanço gráfico diante do fliperama original, destacando-se pela mecânica criativa de corrida forçada e pelos chefes desafiadores.",
+  "sources": "Libretro DB · Wikipedia (Atomic Runner Chelnov)",
+  "story_en": "Originally an eccentric 1988 arcade hit titled Atomic Runner Chelnov, Data East rebuilt and expanded the game for the Sega Genesis in 1992. Chelnov, a coal miner granted superhuman agility and energy blasts after surviving a nuclear accident, automatically sprints forward while you jump, turn around, and aim across seven chaotic stages. The Genesis edition completely overhauled the graphics, soundtrack, and level layouts into a sleek 16-bit showcase.",
+  "story_pt": "Nascido nos fliperamas em 1988 como Atomic Runner Chelnov, o jogo foi totalmente reconstruído pela Data East para o Mega Drive em 1992. Chelnov, um minerador que ganha força sobre-humana e disparos de energia após um acidente nuclear, corre automaticamente para frente enquanto o jogador controla saltos, giros e a mira. A edição de 16 bits refez gráficos, trilha sonora e fases inteiras, elevando muito o nível do original.",
+  "trivia_en": "In Japan, Chelnov also made a cameo appearance as a hidden character/reference in other Data East games, including the Karnov universe.",
+  "trivia_pt": "No Japão, Chelnov ganhou fama cult entre os títulos da Data East e chegou a aparecer em referências e participações ligadas ao universo de Karnov.",
+  "x_to_y": [
+    {
+      "game": "Midnight Resistance",
+      "reason_en": "Another Data East arcade-to-Genesis run-and-gun packed with explosive weapon pickups.",
+      "reason_pt": "Outro jogo de tiro e corrida da Data East no Mega Drive repleto de armas pesadas e explosões.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Contra: Hard Corps",
+      "reason_en": "Takes Genesis run-and-gun intensity, multi-directional firing, and boss spectacle to the absolute limit.",
+      "reason_pt": "Leva a intensidade de tiro e corrida com chefes gigantes no Mega Drive ao limite máximo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Atomic Runner",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "Plan a joyful surprise bash with Hello Kitty and friends in a bright, pastel GBA party adventure.",
+  "hook_pt": "Organize uma festa surpresa encantadora com a Hello Kitty e seus amigos em uma aventura pastel no GBA.",
+  "id": "gba_haro_katie_happy_party",
+  "player_en": "Cozy-game collectors recognize the phonetic \"Haro Katie\" quirk and appreciate the gentle minigames and cute pixel art.",
+  "player_pt": "Colecionadores de jogos leves logo identificam a grafia fonética \"Haro Katie\" e apreciam os minijogos gentis e a pixel art fofa.",
+  "pub": "Unknown",
+  "reception_en": "Cataloged under a phonetic variant of Hello Kitty rather than an official retail title, it has no separate review record under this name.",
+  "reception_pt": "Catalogado sob uma variante fonética de Hello Kitty em vez do título oficial de varejo, não possui histórico próprio de análises sob este nome.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Haro Katie - Happy Party reflects a phonetic catalog rendering of Hello Kitty (\"Haro Kiti\" in Japanese), closely paralleling Hello Kitty: Happy Party Pals on the GBA. Gameplay centers on decorating venues, preparing treats, and playing cheerful minigames alongside Sanrio characters. Official developer and release details are blank in this archival listing.",
+  "story_pt": "Haro Katie - Happy Party reflete uma transcrição fonética de Hello Kitty (\"Haro Kiti\" em japonês), em paralelo direto a Hello Kitty: Happy Party Pals no GBA. A jogabilidade gira em torno de decorar ambientes, preparar quitutes e curtir minijogos alegres ao lado dos personagens da Sanrio. Dados oficiais de estúdio e lançamento constam em branco nesta ficha de arquivo.",
+  "trivia_en": "Phonetic back-translations from Japanese katakana (\"Ha-ro Ki-ti\") regularly produced charming typos like \"Haro Katie\" in early ROM databases.",
+  "trivia_pt": "Retraduções fonéticas a partir do katakana japonês (\"Ha-ro Ki-ti\") geravam pérolas como \"Haro Katie\" nos primeiros bancos de ROMs.",
+  "x_to_y": [
+    {
+      "game": "Hello Kitty: Happy Party Pals",
+      "reason_en": "The official Sanrio GBA party adventure mirrored by this catalog entry.",
+      "reason_pt": "A aventura festiva oficial da Sanrio no GBA espelhada por esta ficha.",
+      "type": "series"
+    },
+    {
+      "game": "gba_ham_taro_rainbow_rescue",
+      "reason_en": "For another heartwarming, pastel-bright cozy adventure on the Game Boy Advance.",
+      "reason_pt": "Por outra aventura acolhedora e colorida no catálogo do Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Haro Katie - Happy Party",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "SEGA",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot an armed assault helicopter through super-scaler canyons and cityscapes in SEGA's classic arcade port.",
+  "hook_pt": "Pilote um helicóptero de ataque por desfiladeiros e cidades futuristas nesta conversão do clássico arcade da SEGA.",
+  "id": "SMS_thunder_blade",
+  "player_en": "Retro players fondly remember its thrilling shift between overhead helicopter bombing runs and forward-scrolling 3D rail-shooter tunnels.",
+  "player_pt": "Jogadores lembram com carinho da alternância empolgante entre fases verticais de bombardeio e túneis em pseudo-3D de tiro frontal.",
+  "pub": "SEGA",
+  "reception_en": "Praised at release as an admirable 8-bit translation of SEGA's Super Scaler arcade spectacle, even without the cabinet's hydraulic seat.",
+  "reception_pt": "Elogiado no lançamento como uma adaptação admirável do espetáculo Super Scaler de fliperama para os 8 bits, mesmo sem a cabine móvel.",
+  "release_date": "1988-07-30",
+  "sources": "Libretro DB · Wikipedia (Thunder Blade)",
+  "story_en": "Adapted by SEGA in 1988 from its 1987 arcade cabinet, Thunder Blade puts you at the controls of a high-tech combat chopper defending a sprawling metropolis. Gameplay alternates between fast forward-scrolling pseudo-3D rail segments—weaving between skyscrapers and tanks—and top-down vertical shooter stages. With vulcan cannons and air-to-ground missiles, you dismantle enemy bases before facing massive airborne fortresses.",
+  "story_pt": "Adaptado pela SEGA em 1988 a partir de seu fliperama de 1987, Thunder Blade coloca você no comando de um helicóptero de combate defendendo uma grande metrópole. A ação alterna entre trechos frontais em pseudo-3D — desviando de prédios e tanques — e fases verticais em visão superior. Com metralhadoras e mísseis ar-terra, você destrói bases inimigas antes de encarar fortalezas aéreas gigantescas.",
+  "trivia_en": "The original 1987 arcade cabinet came in both a vibrating force-feedback stand-up model and a sit-down helicopter cockpit that tilted with your turns.",
+  "trivia_pt": "O fliperama original de 1987 contou com versão de cabine em pé com manche vibratório e um modelo sentado em formato de helicóptero que inclinava nas curvas.",
+  "x_to_y": [
+    {
+      "game": "After Burner",
+      "reason_en": "SEGA's supersonic jet rail-shooter sibling from the same Super Scaler arcade era.",
+      "reason_pt": "O irmão supersônico de caça da mesma era Super Scaler da SEGA convertido para o Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Harrier",
+      "reason_en": "Another iconic Master System pseudo-3D rail shooter built on SEGA's arcade hits.",
+      "reason_pt": "Outro ícone de tiro em pseudo-3D nos trilhos adaptado dos fliperamas da SEGA para o Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Thunder Blade",
+      "reason_en": "SEGA's 16-bit Mega Drive launch sequel expanding the helicopter action.",
+      "reason_pt": "A continuação de lançamento no Mega Drive que expande a ação do helicóptero para os 16 bits.",
+      "type": "series"
+    }
+  ],
+  "year": "1988",
+  "title": "Thunder Blade",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

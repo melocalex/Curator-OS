@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Action",
+  "hook_en": "Grab your Light Phaser, conserve your ammo clips, and blast enemy choppers and tanks to rescue hostages in Taito's military rail shooter!",
+  "hook_pt": "Empunhe sua Light Phaser, economize munição e detone helicópteros e tanques para resgatar reféns nesse clássico militar da Taito!",
+  "id": "SMS_operation_wolf",
+  "player_en": "Light-gun fans love blasting enemy trucks with the Sega Light Phaser, though playing with a standard control pad feels tough in frantic waves.",
+  "player_pt": "Fãs da Light Phaser adoram acertar caminhões e soldados com a pistola, embora jogar apenas no controle padrão exija muita agilidade nas ondas finais.",
+  "pub": "Sega",
+  "reception_en": "Praised as an energetic 8-bit conversion of Taito's 1987 arcade blockbuster, bringing military light-gun thrills cleanly into living rooms.",
+  "reception_pt": "Elogiado como uma conversão energética do sucesso arcade de 1987 da Taito, levando o tiroteio militar com pistola diretamente para a sala de casa.",
+  "sources": "Libretro DB · Wikipedia (Operation Wolf)",
+  "story_en": "Ported from Taito's 1987 coin-op smash—one of the highest-grossing arcade games of its era—Operation Wolf brings one-man-army light-gun combat to the Master System. Supporting both Sega's Light Phaser and standard D-pad aiming, players sweep across jungles, villages, and airfields rescuing prisoners while watching every precious bullet and grenade.",
+  "story_pt": "Adaptado do fenômeno dos fliperamas de 1987 da Taito, Operation Wolf traz combates militares em primeira pessoa ao Master System. Compatível com a pistola Light Phaser e também com o controle tradicional, você invade selvas, vilas e bases aéreas para salvar reféns gerenciando com cuidado balas e granadas.",
+  "trivia_en": "Unlike carefree arcade shooters, shooting passing hostages or failing to shoot circling vultures that drop ammo crates can quickly spell doom!",
+  "trivia_pt": "Ao contrário de tiroteios despreocupados, acertar reféns ou deixar escapar caixas de munição derrubadas pelo cenário pode selar seu destino!",
+  "x_to_y": [
+    {
+      "game": "Rambo III (SMS)",
+      "reason_en": "Another adrenaline-fueled Sega Light Phaser military shooter set behind enemy lines.",
+      "reason_pt": "Outro tiroteio militar eletrizante compatível com a Light Phaser atrás das linhas inimigas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Line of Fire (SMS)",
+      "reason_en": "Delivers relentless heavy-artillery rail shooting against waves of enemy choppers and jeeps.",
+      "reason_pt": "Entrega tiroteio incessante sobre trilhos contra enxames de helicópteros e blindados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Operation Wolf",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Suit up with a mysterious translated GBA squad in an obscure Asian catalog action listing.",
+  "hook_pt": "Entre em missão com um misterioso esquadrão nesta obscura entrada de ação do catálogo asiático traduzido para GBA.",
+  "id": "gba_birdman_team_powerful_commando",
+  "player_en": "Archive collectors keep tabs on Birdman Team - Powerful Commando alongside Dragon Thunder while untangling literal Chinese ROM directory names.",
+  "player_pt": "Colecionadores de acervos acompanham Birdman Team - Powerful Commando ao lado de Dragon Thunder enquanto decifram nomes literais de diretórios chineses de ROMs.",
+  "pub": "Unknown",
+  "reception_en": "No verified contemporary reviews or critic scores are documented for this unconfirmed catalog translation.",
+  "reception_pt": "Não há análises contemporâneas ou notas críticas documentadas para esta tradução de catálogo sem confirmação.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Companion to Bird Man Team - Dragon Thunder in translated GBA directories, Birdman Team - Powerful Commando carries no verified developer, publisher, or release year in standard databases. Its phrasing points toward East Asian tokusatsu or winged-commando action titles—or potentially an 8-bit classic wrapped for GBA hardware—awaiting definitive cart verification.",
+  "story_pt": "Companheiro de Bird Man Team - Dragon Thunder em listas traduzidas de GBA, Birdman Team - Powerful Commando não possui estúdio, publicadora ou ano verificados nas bases tradicionais. O nome aponta para ação asiática de esquadrões estilo tokusatsu — ou possivelmente um clássico 8 bits adaptado para rodar no GBA — aguardando identificação definitiva do cartucho.",
+  "trivia_en": "Machine translations across Asian ROM databases often split spacing slightly (\"Bird Man Team\" vs. \"Birdman Team\") between related catalog entries.",
+  "trivia_pt": "Traduções automáticas em bancos de ROMs asiáticos frequentemente variam a grafia entre entradas irmãs, alternando \"Bird Man Team\" e \"Birdman Team\".",
+  "x_to_y": [
+    {
+      "game": "Bird Man Team - Dragon Thunder (GBA)",
+      "reason_en": "Shares the exact same translated squad branding in GBA ROM catalogs.",
+      "reason_pt": "Compartilha exatamente o mesmo nome de esquadrão traduzido nos catálogos de GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Ninja Five-O (GBA)",
+      "reason_en": "Offers razor-sharp retro commando platforming and grappling action on Game Boy Advance.",
+      "reason_pt": "Oferece ação tática ágil de plataforma e gancho no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Birdman Team - Powerful Commando",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

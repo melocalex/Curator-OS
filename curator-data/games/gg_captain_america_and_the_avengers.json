@@ -1,0 +1,42 @@
+{
+  "dev": "Realtime Associates",
+  "genre": "Beat'em Up",
+  "hook_en": "Assemble Captain America, Iron Man, Hawkeye, and Vision to smash Red Skull's army on the go.",
+  "hook_pt": "Reúna Capitão América, Homem de Ferro, Gavião Arqueiro e Visão para deter o exército do Caveira Vermelha no portátil.",
+  "id": "gg_captain_america_and_the_avengers",
+  "player_en": "Marvel fans enjoy its full four-hero roster and projectile attacks, though players point out repetitive enemy waves and jerky handheld scrolling compared to the arcade.",
+  "player_pt": "Fãs da Marvel curtem o elenco com os quatro heróis e seus ataques à distância, embora apontem inimigos repetitivos e rolagem de tela menos fluida que no arcade.",
+  "pub": "Mindscape",
+  "reception_en": "Viewed as an ambitious portable conversion of Data East's 1991 coin-op that retained the team-switching hook, though limited by 8-bit slowdown and simplified sound.",
+  "reception_pt": "Visto como uma conversão portátil ambiciosa do fliperama de 1991 da Data East por manter a troca de heróis, mas limitada por lentidão e áudio simplificado em 8-bit.",
+  "sources": "Libretro DB · Wikipedia (Captain America and The Avengers) · Wikipedia PT",
+  "story_en": "Adapted from Data East's 1991 arcade crowd-pleaser, Captain America and the Avengers was ported to the Game Gear by Realtime Associates and published by Mindscape. Players pick among four iconic Avengers—Captain America, Iron Man, Hawkeye, and Vision—each combining punches with signature ranged blasts, plus airborne shoot-'em-up segments. Together they battle through Red Skull's henchmen and classic villains like Klaw, Mandarin, and Ultron to stop a laser satellite threat.",
+  "story_pt": "Adaptado do sucesso de fliperama da Data East de 1991, Captain America and the Avengers foi levado ao Game Gear pela Realtime Associates com publicação da Mindscape. O jogador escolhe entre quatro Vingadores clássicos — Capitão América, Homem de Ferro, Gavião Arqueiro e Visão — combinando socos, disparos especiais e até fases aéreas de tiro. A equipe enfrenta capangas e vilões como Garra Sônica, Mandarim e Ultron para impedir os planos do Caveira Vermelha.",
+  "trivia_en": "The arcade original became cult-famous for its hilariously stiff English voice samples like \"Thank you, Wonder Man!\"—elements that had to be stripped down to text and chiptune bleeps on the Game Gear.",
+  "trivia_pt": "O fliperama original ficou cultuado pelas falas digitalizadas peculiares em inglês, um charme que precisou ser adaptado em texto e efeitos sonoros 8-bit no Game Gear.",
+  "x_to_y": [
+    {
+      "game": "Iron Man X-O Manowar in Heavy Metal (Game Gear)",
+      "reason_en": "Follow-up 8-bit comic-book brawling from the exact same Game Gear developer, Realtime Associates.",
+      "reason_pt": "Outro beat 'em up de super-heróis em 8-bit feito pelo mesmo estúdio no portátil, a Realtime Associates.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spider-Man / X-Men: Arcade's Revenge (Game Gear)",
+      "reason_en": "Another 1990s Marvel multi-hero action outing on Sega's portable.",
+      "reason_pt": "Mais uma aventura portátil dos anos 90 reunindo vários heróis clássicos da Marvel.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Captain America and the Avengers (Arcade)",
+      "reason_en": "Data East's 1991 coin-op original featuring four-player co-op and campy voice clips.",
+      "reason_pt": "O fliperama original da Data East de 1991 com modo cooperativo para até quatro jogadores.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Captain America and the Avengers",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Ukiyotei",
+  "genre": "Action / Platform",
+  "hook_en": "Soar across Neverland with Tinker Bell, sword-fight pirates, and reclaim your lost memories as Peter Pan in this atmospheric film tie-in.",
+  "hook_pt": "Voe pela Terra do Nunca com Sininho, duele de espada contra piratas e recupere a memória como Peter Pan nesta adaptação atmosférica.",
+  "id": "snes_hook",
+  "player_en": "SNES players praise its surprisingly lush pixel art, memorable John Williams-inspired soundtrack renditions, and smooth flight mechanics once you master the sword hitbox.",
+  "player_pt": "Jogadores de SNES elogiam a bela arte em pixel, os arranjos marcantes inspirados em John Williams e a mecânica de voo fluida após pegar o jeito da espada.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "The SNES edition of Hook earned favorable reviews for capturing the warmth and music of Steven Spielberg's film far better than the average early-90s movie tie-in.",
+  "reception_pt": "A edição de SNES de Hook recebeu críticas favoráveis por capturar o clima mágico e a trilha do filme de Steven Spielberg muito acima da média dos licenciados da época.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Hook (video game))",
+  "story_en": "Developed by Japanese studio Ukiyotei and published by Sony Imagesoft, the Super Nintendo version of Hook debuted in late 1992 in North America and 1993 in Europe—distinct from Ocean's NES/Game Boy platformer and Irem's arcade brawler. Players guide a grown-up Peter Banning across colorful Neverland stages as he rediscovers flight, battles Captain Hook's crew, and rescues his children. Its atmospheric presentation and sweeping 16-bit score made it one of the better-regarded film adaptations on the system.",
+  "story_pt": "Desenvolvido pelo estúdio japonês Ukiyotei e publicado pela Sony Imagesoft, Hook chegou ao Super Nintendo entre o fim de 1992 e 1993, sendo um projeto distinto das versões de NES e do fliperama da Irem. No papel de Peter Banning, o jogador redescobre o dom de voar, enfrenta os piratas do Capitão Gancho e resgata os filhos na Terra do Nunca. O visual caprichado e a trilha envolvente o tornaram uma das melhores adaptações de cinema do console.",
+  "trivia_en": "Unlike many Western-developed movie games, the SNES Hook was built in Japan by Ukiyotei, the same studio behind the cult SNES shoot-'em-up Skyblazer.",
+  "trivia_pt": "Ao contrário de muitos jogos de filmes feitos no Ocidente, Hook de SNES foi criado no Japão pela Ukiyotei, mesma equipe por trás do aclamado Skyblazer.",
+  "x_to_y": [
+    {
+      "game": "Skyblazer",
+      "reason_en": "Developed by the same Japanese studio with similarly crisp SNES controls and lush pixel art.",
+      "reason_pt": "Criado pelo mesmo estúdio japonês, com controles precisos e pixel art caprichada no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Disney's Aladdin",
+      "reason_en": "Stands alongside Hook as one of the sharpest sword-swinging 16-bit movie platformers on SNES.",
+      "reason_pt": "Brilha ao lado de Hook como um dos melhores jogos de plataforma 16-bit baseados em filmes no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Hook",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

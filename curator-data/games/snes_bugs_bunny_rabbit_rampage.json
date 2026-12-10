@@ -1,0 +1,36 @@
+{
+  "dev": "Viacom New Media",
+  "genre": "Platform",
+  "hook_en": "Clobber Elmer Fudd, dodge Marvin the Martian, and turn the tables on animator Daffy Duck in a slapstick SNES classic.",
+  "hook_pt": "Acerte Hortelino com tortas, encare Marvin o Marciano e enfrente o animador Patolino neste clássico cômico dos Looney Tunes no SNES.",
+  "id": "snes_bugs_bunny_rabbit_rampage",
+  "player_en": "Retro cartoon fans celebrate its gorgeous Looney Tunes animation and clever fourth-wall finale, even if cheap hits and tricky jumps make it a stern test.",
+  "player_pt": "Fãs dos desenhos celebram a animação caprichada dos Looney Tunes e o final metalinguístico genial, mesmo com golpes traiçoeiros e saltos difíceis.",
+  "pub": "Sunsoft",
+  "reception_en": "Reviews hailed its authentic Warner Bros. visuals and humor, while warning that steep enemy damage and strict platforming cut into the lighthearted mood.",
+  "reception_pt": "Análises elogiaram o visual autêntico da Warner Bros. e o humor afiado, mas alertaram que o dano elevado dos inimigos pesa no ritmo da aventura.",
+  "sources": "Libretro DB · Wikipedia (Bugs Bunny Rabbit Rampage)",
+  "story_en": "Developed by Viacom New Media and published exclusively for the SNES by Sunsoft in 1994, Bugs Bunny: Rabbit Rampage sends the iconic rabbit hopping through beloved Looney Tunes worlds. Armed with his ear-spin kick, giant mallet, and cream pies, Bugs faces off against Taz, Marvin the Martian, Yosemite Sam, and a mischievous animator pulling the strings.",
+  "story_pt": "Desenvolvido pela Viacom New Media e publicado com exclusividade para o SNES pela Sunsoft em 1994, Bugs Bunny: Rabbit Rampage coloca o famoso coelho para saltar por mundos clássicos dos Looney Tunes. Armado com chute giratório, marreta gigante e tortas, o Pernalonga enfrenta Taz, Marvin o Marciano, Eufrazino e um animador travesso nos bastidores.",
+  "trivia_en": "Viacom New Media was a sister company to Nickelodeon at the time, which was airing classic Looney Tunes reruns in the mid-1990s.",
+  "trivia_pt": "Na época do lançamento, a Viacom New Media era empresa irmã da Nickelodeon, emissora que exibia reprises dos Looney Tunes em meados dos anos 1990.",
+  "x_to_y": [
+    {
+      "game": "Daffy Duck: The Marvin Missions",
+      "reason_en": "Sunsoft's companion Looney Tunes SNES shooter-platformer starring Daffy as Duck Dodgers.",
+      "reason_pt": "O jogo irmão dos Looney Tunes pela Sunsoft no SNES estrelado por Patolino como Duck Dodgers.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Taz-Mania",
+      "reason_en": "Another energetic early-1990s Sunsoft Warner Bros. tie-in built for 16-bit consoles.",
+      "reason_pt": "Outra adaptação energética da Warner Bros. publicada pela Sunsoft na era 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Bugs Bunny - Rabbit Rampage",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

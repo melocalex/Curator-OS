@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Beat'em Up",
+  "hook_en": "Fight Two-Face and the Riddler as Batman or Robin in Probe's digitized movie tie-in built with Mortal Kombat-style controls.",
+  "hook_pt": "Enfrente Duas-Caras e o Charada com Batman ou Robin nesta adaptação digitalizada do filme com comandos ao estilo Mortal Kombat.",
+  "id": "snes_batman_forever",
+  "player_en": "Infamous among retro players for awkward grappling-hook inputs and stiff Mortal Kombat-style combat, yet intriguing for its secret two-player co-op moves.",
+  "player_pt": "Famoso entre jogadores retrô pelos comandos estranhos do arpão e combate duro estilo Mortal Kombat, mas curioso pelo modo cooperativo.",
+  "pub": "Acclaim",
+  "reception_en": "Panned by many critics in 1995 for confusing button combos, repetitive enemies, and sluggish pacing despite moody digitized visuals.",
+  "reception_pt": "Bastante criticado em 1995 pelos comandos confusos, inimigos repetitivos e ritmo lento, apesar do visual digitalizado sombrio.",
+  "sources": "Libretro DB; Wikipedia (Batman Forever (video game))",
+  "story_en": "Developed by Probe Software and published by Acclaim in 1995 alongside Joel Schumacher's film, Batman Forever traded Konami's arcade brawling formula for digitized actor sprites and Mortal Kombat-inspired special inputs. Players punch, gadget-blast, and grapple through Gotham zones—completely separate from Acclaim's later Batman Forever: The Arcade Game.",
+  "story_pt": "Desenvolvido pela Probe Software e publicado pela Acclaim em 1995 junto ao filme de Joel Schumacher, Batman Forever trocou a fórmula arcade da Konami por sprites digitalizados e comandos inspirados em Mortal Kombat. Batman e Robin usam apetrechos e lutam por Gotham em um jogo totalmente distinto do posterior Batman Forever: The Arcade Game.",
+  "trivia_en": "Pressing Select + Up to fire the grappling hook—often through ceilings you couldn't clearly see—became one of the most notorious control quirks of the 16-bit era.",
+  "trivia_pt": "O comando para usar o arpão em tetos muitas vezes fora da tela tornou-se uma das excentricidades de controle mais comentadas da era 16-bit.",
+  "x_to_y": [
+    {
+      "game": "Batman Returns (SNES)",
+      "reason_en": "Earlier movie tie-in on SNES widely favored for fluid arcade beat 'em up combat.",
+      "reason_pt": "Adaptação anterior de filme no SNES amplamente preferida pelo combate beat 'em up fluido.",
+      "type": "series"
+    },
+    {
+      "game": "Mortal Kombat 3 (SNES)",
+      "reason_en": "Shares Acclaim's digitized sprite aesthetic and combo-heavy fighting engine.",
+      "reason_pt": "Compartilha a estética de sprites digitalizados da Acclaim e o foco em combinações de golpes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Batman Forever",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

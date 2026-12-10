@@ -1,0 +1,36 @@
+{
+  "dev": "Virgin Interactive / Dino Dini",
+  "genre": "Sports",
+  "hook_en": "Take fast-paced, skill-driven European arcade football onto the pitch in the spiritual heir to Kick Off 2.",
+  "hook_pt": "Entre em campo com o futebol ágil e técnico criado pelo mestre Dino Dini como sucessor espiritual de Kick Off 2.",
+  "id": "snes_dino_dini_s_soccer",
+  "player_en": "Amiga and PAL football veterans treasure its free-flowing ball physics—where the ball doesn't stick magically to your boots.",
+  "player_pt": "Veteranos do Amiga e do futebol europeu valorizam a física solta da bola — que não fica grudada nos pés como nos jogos comuns.",
+  "pub": "Virgin",
+  "reception_en": "Respected in Europe as Dino Dini's true follow-up to Kick Off 2 (known on other systems as Goal!), rewarding practice with ultra-fast passing plays.",
+  "reception_pt": "Respeitado na Europa como a verdadeira sequência de Kick Off 2 feita por Dino Dini (conhecido em outros sistemas como Goal!), premiando quem domina os passes rápidos.",
+  "sources": "Libretro DB · Wikipedia (Dino Dini's Goal)",
+  "story_en": "Designed by British soccer-game pioneer Dino Dini and published by Virgin Interactive in 1994 on SNES, Dino Dini's Soccer! adapts his acclaimed 1993 Amiga hit Goal! Unlike rival titles where the ball glues to a striker's feet, Dini's engine forces players to dribble with realistic momentum, curve aftertouch shots, and thread rapid overhead passes. Featuring international squads and customizable tournaments, it brought pure European arcade-style football to Nintendo's 16-bit console.",
+  "story_pt": "Projetado pelo pioneiro britânico Dino Dini e publicado pela Virgin Interactive no SNES em 1994, Dino Dini's Soccer! adapta o aclamado Goal! lançado no Amiga em 1993. Diferente dos concorrentes em que a bola gruda no pé do atacante, o motor de Dini exige controle real de drible, efeito nos chutes e passes rápidos em profundidade. Com seleções internacionais e torneios variados, levou o futebol técnico europeu ao console da Nintendo.",
+  "trivia_en": "Dino Dini created this game for Virgin after leaving Anco Software, leading many fans to consider it the authentic sequel to Kick Off 2 over Anco's own Kick Off 3.",
+  "trivia_pt": "Dino Dini criou este jogo para a Virgin após deixar a Anco Software, fazendo muitos fãs considerarem o título a verdadeira continuação de Kick Off 2.",
+  "x_to_y": [
+    {
+      "game": "Super Kick Off",
+      "reason_en": "The SNES adaptation of Dini's earlier Kick Off series sharing rapid top-down ball physics.",
+      "reason_pt": "A edição de SNES da série anterior de Dini, com visão aérea veloz e física parecida.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's undisputed king of SNES soccer with rich animations and arcade-sim balance.",
+      "reason_pt": "O rei absoluto do futebol no SNES, com animações ricas e equilíbrio perfeito entre simulação e diversão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Dino Dini's Soccer!",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

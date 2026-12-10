@@ -1,0 +1,43 @@
+{
+  "dev": "Namco",
+  "genre": "Sports",
+  "hook_en": "Serve up crisp arcade rallies and four-player doubles across colorful courts in Namco's acclaimed SNES tennis classic.",
+  "hook_pt": "Mande saques precisos e partidas de duplas para quatro jogadores em quadras vibrantes no aclamado tênis da Namco no SNES.",
+  "id": "snes_smash_tennis",
+  "player_en": "PAL and import players frequently crown Smash Tennis the finest 16-bit tennis game ever made, praising its snappy ball physics, responsive lobs, and endless four-player replay value.",
+  "player_pt": "Jogadores europeus e fãs de importados frequentemente elegem Smash Tennis como o melhor tênis dos 16 bits, elogiando a física precisa da bola, os lobs responsivos e a diversão infinita para quatro pessoas.",
+  "pub": "Namco",
+  "reception_en": "Critics in Japan and Europe praised Smash Tennis (Super Family Tennis) as a standout sports release, highlighting its razor-sharp controls, distinctive court surfaces, and frantic Multitap doubles matches.",
+  "reception_pt": "Críticos no Japão e na Europa elogiaram Smash Tennis (Super Family Tennis) como um destaque esportivo no console, ressaltando os controles afiados, os diferentes pisos de quadra e a diversão intensa das duplas via Multitap.",
+  "release_date": "1993-06-25",
+  "sources": "Libretro DB · Wikipedia (Smash Tennis)",
+  "story_en": "Released in Japan in 1993 as Super Family Tennis and in Europe as Smash Tennis—though curiously skipped in North America—this Namco gem builds upon the NES Family Tennis lineage. Designed by Hideo Yoshizawa (who later created Klonoa and Mr. Driller), it strips away clunky simulators in favor of fast, readable strokes, dive shots, and distinct stats across quirky characters. With clay, grass, and hard courts plus four-player Multitap support, every rally stays electric.",
+  "story_pt": "Lançado no Japão em 1993 como Super Family Tennis e na Europa como Smash Tennis — ficando curiosamente de fora da América do Norte —, este clássico da Namco evolui a linha Family Tennis do NES. Projetado por Hideo Yoshizawa (futuro criador de Klonoa e Mr. Driller), dispensa complicações em favor de rebatidas ágeis, mergulhos na quadra e atributos distintos entre personagens carismáticos. Com pisos de saibro, grama e quadra rápida além de suporte a quatro jogadores no Multitap, cada ponto é eletrizante.",
+  "trivia_en": "Hidden inside the roster are playful Namco nods and distinctive character quirks—including wildly varied court speeds that turn grass matches into serve-and-volley sprints.",
+  "trivia_pt": "O elenco traz referências divertidas da Namco e estilos bem contrastantes, enquanto as diferenças reais entre os pisos transformam partidas na grama em duelos relâmpago na rede.",
+  "x_to_y": [
+    {
+      "game": "Super Tennis",
+      "reason_en": "Nintendo and Tonkin House's accessible early-SNES tennis staple with clean behind-the-player views.",
+      "reason_pt": "O clássico acessível de tênis da Nintendo no início do SNES com visão limpa atrás do jogador.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jimmy Connors Pro Tennis Tour",
+      "reason_en": "Another solid 16-bit SNES court battle focusing on tournament play and shot placement.",
+      "reason_pt": "Outra boa opção de tênis em 16 bits no SNES focada em torneios e colocação de bola.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario Tennis (N64)",
+      "reason_en": "The next great console arcade-tennis landmark blending tight mechanics with charming personality.",
+      "reason_pt": "O grande marco seguinte do tênis arcade em consoles, unindo precisão mecânica e carisma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Smash Tennis",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

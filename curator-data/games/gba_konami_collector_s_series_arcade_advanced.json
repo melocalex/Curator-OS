@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Hawaii",
+  "genre": "Compilation",
+  "hook_en": "Six 1980s coin-op legends—Frogger, Time Pilot, Gyruss, Scramble, Rush'n Attack, and Yie Ar Kung-Fu—reborn for portable play.",
+  "hook_pt": "Seis lendas dos fliperamas dos anos 1980 — Frogger, Time Pilot, Gyruss, Scramble, Rush'n Attack e Yie Ar Kung-Fu — prontas para o bolso.",
+  "id": "gba_konami_collector_s_series_arcade_advanced",
+  "player_en": "High-score chasers appreciate the accurate arcade pacing, two-player link-cable support, and hidden Konami Code modes.",
+  "player_pt": "Caçadores de recordes valorizam o ritmo fiel aos fliperamas, o suporte para dois jogadores via cabo link e os segredos do Código Konami.",
+  "pub": "Konami",
+  "reception_en": "Well-received for its generous six-game lineup and faithful arcade feel, standing out as one of the stronger retro compilations on GBA.",
+  "reception_pt": "Bem avaliado pela seleção generosa de seis jogos e pela fidelidade aos fliperamas, destacando-se entre as coletâneas retrô do GBA.",
+  "release_date": "2002-05-21",
+  "sources": "Libretro DB · Wikipedia (Konami Collector's Series: Arcade Advanced)",
+  "story_en": "Known as Konami Arcade Game Collection in Japan and Arcade Classics in Europe, this 2002 compilation gathers six foundational 1980s arcade hits rebuilt for the Game Boy Advance. Players can jump straight into timeless coin-op action across shooters, brawlers, and lane-crossers, or unlock enhanced twists hidden behind classic Konami Code inputs.",
+  "story_pt": "Chamado de Konami Arcade Game Collection no Japão e Arcade Classics na Europa, este compilado de 2002 reúne seis sucessos dos anos 1980 recriados para o Game Boy Advance. É possível encarar a ação direta dos fliperamas entre jogos de nave, ação e travessia, além de descobrir modos secretos com o Código Konami.",
+  "trivia_en": "Depending on the title, entering the Konami Code at the start screen transforms classic stages—even turning Frogger into a brand-new visual challenge.",
+  "trivia_pt": "Dependendo do título, digitar o Código Konami na tela inicial altera fases clássicas, chegando a transformar até Frogger com novos visuais.",
+  "x_to_y": [
+    {
+      "game": "Namco Museum",
+      "reason_en": "Essential GBA arcade collection featuring Pac-Man, Galaga, and Dig Dug.",
+      "reason_pt": "Coletânea indispensável do GBA com Pac-Man, Galaga e Dig Dug.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Konami Arcade Classics",
+      "reason_en": "Earlier Game Boy Color sibling covering a different slice of Konami's arcade vault.",
+      "reason_pt": "Irmão mais velho de Game Boy Color com outra seleção do acervo de arcade da Konami.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Konami Collector's Series - Arcade Advanced",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

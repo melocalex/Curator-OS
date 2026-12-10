@@ -1,0 +1,36 @@
+{
+  "dev": "Genki",
+  "genre": "Action",
+  "hook_en": "Smash ghosts and demons with twin paddles in a frantic gothic pinball-meets-Breakout arcade battle.",
+  "hook_pt": "Esmague fantasmas e demônios com duas palhetas nesta mistura frenética de pinball e Breakout gótico.",
+  "id": "sega_devilish_the_next_possession",
+  "player_en": "Cult players appreciate its wild multi-scroll stages, killer Hitoshi Sakimoto soundtrack, and playful twin-paddle control.",
+  "player_pt": "Jogadores cult elogiam as fases longas com rolagem contínua, a trilha fantástica de Hitoshi Sakimoto e o controle criativo de duas palhetas.",
+  "pub": "Sage's Creation / Genki",
+  "reception_en": "Earned solid marks for turning static brick-breaking into an atmospheric, scrolling action adventure with standout audio.",
+  "reception_pt": "Recebeu boas notas por transformar a quebra de blocos estática em uma aventura de ação contínua com áudio de destaque.",
+  "sources": "Libretro DB · Mega Drive release history",
+  "story_en": "Developed by Genki and released for Mega Drive in 1992 (known as Bad Omen in Japan), Devilish: The Next Possession reimagines Breakout as a scrolling dark-fantasy gauntlet. Controlling two independent paddles—one fixed at the bottom and a rotating second paddle higher up—players ricochet a cursed ball through demons, traps, and towering bosses.",
+  "story_pt": "Desenvolvido pela Genki e lançado para Mega Drive em 1992 (chamado Bad Omen no Japão), Devilish: The Next Possession reinventa Breakout como uma jornada gótica em rolagem contínua. Controlando duas palhetas — uma na base e outra móvel e giratória mais acima —, você rebate uma bola amaldiçoada contra demônios, armadilhas e chefes.",
+  "trivia_en": "Future Final Fantasy Tactics and Vagrant Story composer Hitoshi Sakimoto scored the Mega Drive version, delivering one of the console's richest gothic synth soundtracks.",
+  "trivia_pt": "Hitoshi Sakimoto, futuro compositor de Final Fantasy Tactics e Vagrant Story, assinou a trilha sonora desta versão, entregando uma das músicas góticas mais ricas do Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Devil Crash MD",
+      "reason_en": "Shares eerie demonic themes and fast-paced paddle reflexes on the Mega Drive.",
+      "reason_pt": "Compartilha a temática demoníaca e reflexos rápidos de pinball no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Devilish (Game Gear)",
+      "reason_en": "The original portable entry in the series that inspired this expanded 16-bit console edition.",
+      "reason_pt": "O título portátil original da série que inspirou esta edição expandida nos 16 bits.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Devilish - The Next Possession",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

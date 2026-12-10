@@ -1,0 +1,42 @@
+{
+  "dev": "Blue Turtle",
+  "genre": "Action",
+  "hook_en": "Trap fairy-tale monsters in magic bubbles and toss them across bright platform stages as a mischievous young wizard.",
+  "hook_pt": "Prenda monstros de contos de fadas em bolhas mágicas e arremesse-os pelas fases coloridas na pele de um jovem aprendiz de mago.",
+  "id": "snes_magic_boy",
+  "player_en": "Platformer fans notice its Bubble Bobble-meets-classic-Amiga charm, though slippery jumps and tight hitboxes make later stages tricky.",
+  "player_pt": "Fãs de plataforma notam o charme que mistura Bubble Bobble com jogos de Amiga, embora os saltos escorregadios deixem as fases finais bem traiçoeiras.",
+  "pub": "Empire Interactive",
+  "reception_en": "The 1993 Amiga original drew warm praise for colorful cartoon visuals, while the belated 1996 SNES port received modest notices for dated mechanics.",
+  "reception_pt": "O original de Amiga de 1993 foi elogiado pelos gráficos coloridos, enquanto o port tardio de SNES em 1996 teve recepção modesta pelas mecânicas já datadas.",
+  "sources": "Libretro DB · Wikipedia (Magic Boy (video game))",
+  "story_en": "Originally developed by Blue Turtle for Amiga, Atari ST, and DOS in 1993 before JVC brought it to the SNES in 1996, Magic Boy follows a young sorcerer whose magic bag spills monstrous pests across the land. Armed with a staff, you stun enemies inside bubbles, scoop them into your sack, and bounce through pastel-colored worlds—from Witch Land to Toy Land—to seal the chaos back up.",
+  "story_pt": "Criado pela Blue Turtle para Amiga, Atari ST e DOS em 1993 antes de ser publicado no SNES pela JVC em 1996, Magic Boy acompanha um jovem mago que deixou monstros escaparem de sua bolsa encantada. Usando seu cajado, você captura inimigos em bolhas mágicas, guarda-os no saco e atravessa mundos coloridos — de terras de bruxas a mundos de brinquedos — para conter a bagunça.",
+  "trivia_en": "On Amiga and Atari ST, Magic Boy shipped bundled with a bonus puzzle game called Cool Croc Twins, which was omitted from the 1996 SNES release.",
+  "trivia_pt": "Nos computadores Amiga e Atari ST, Magic Boy vinha acompanhado do quebra-cabeça bônus Cool Croc Twins, que ficou de fora da edição de SNES de 1996.",
+  "x_to_y": [
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "The arcade classic whose bubble-trapping enemy loop inspired Magic Boy's core mechanic.",
+      "reason_pt": "O clássico de arcade cuja mecânica de prender inimigos em bolhas inspirou Magic Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zool",
+      "reason_en": "Another bright European Amiga-to-SNES platformer bursting with candy-coated worlds.",
+      "reason_pt": "Outro jogo de plataforma europeu colorido trazido do Amiga para o SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Putty",
+      "reason_en": "Shares quirky European 16-bit puzzle-platforming creativity and offbeat monster designs.",
+      "reason_pt": "Compartilha a criatividade peculiar dos jogos europeus de plataforma em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Magic Boy",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

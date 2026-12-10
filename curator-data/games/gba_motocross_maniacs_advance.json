@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Racing",
+  "hook_en": "Blast through loops, smash nitro barrels, and pull mid-air flips in Konami's high-flying stunt racer.",
+  "hook_pt": "Rasgue loopings, detone barris de nitro e faça piruetas no ar nesta corrida acrobática veloz da Konami.",
+  "id": "gba_motocross_maniacs_advance",
+  "player_en": "Arcade racing fans praise its snappy trick physics, unlockable riders, and dynamic zoom-out camera on big jumps.",
+  "player_pt": "Fãs de corrida arcade elogiam a física ágil das acrobacias, os pilotos desbloqueáveis e o zoom dinâmico da câmera nos saltos altos.",
+  "pub": "Konami",
+  "reception_en": "Earned average-to-solid reviews upon release in 2002, praised for punchy 2D visuals and addictive time-trial stunts, though some wished for longer campaigns.",
+  "reception_pt": "Recebeu críticas medianas a boas no lançamento em 2002, elogiado pelo visual 2D vibrante e acrobacias viciantes contra o relógio, embora alguns esperassem campanhas mais longas.",
+  "sources": "Libretro DB · Wikipedia (Motocross Maniacs Advance)",
+  "story_en": "Motocross Maniacs Advance (released in Europe as Maniac Racers Advance) is a 2002 racing game developed and published by Konami for the Game Boy Advance. Following up the cult 1989 Game Boy original Motocross Maniacs, it tasks dirt bikers with surviving side-scrolling obstacle courses packed with giant loops and mid-air gaps. Collecting nitro boosts and landing backflips refills speed as you race rival ghost riders and the clock.",
+  "story_pt": "Motocross Maniacs Advance (lançado na Europa como Maniac Racers Advance) é um jogo de corrida de 2002 desenvolvido e publicado pela Konami para o Game Boy Advance. Continuando o clássico cult Motocross Maniacs de 1989 do Game Boy, desafia motociclistas a superar pistas laterais cheias de loopings gigantes e abismos. Coletar recargas de nitro e aterrissar piruetas perfeitas mantém a velocidade no máximo contra rivais e contra o relógio.",
+  "trivia_en": "Konami first unveiled Motocross Maniacs Advance in December 2001 before showcasing it on the E3 2002 show floor.",
+  "trivia_pt": "A Konami revelou Motocross Maniacs Advance em dezembro de 2001 antes de apresentá-lo na feira E3 de 2002.",
+  "x_to_y": [
+    {
+      "game": "Maniac Racers Advance",
+      "reason_en": "The European release title for this exact 2002 Konami GBA stunt racer.",
+      "reason_pt": "O título de lançamento europeu exatamente deste mesmo jogo de 2002 da Konami.",
+      "type": "series"
+    },
+    {
+      "game": "Excitebike (Classic NES Series)",
+      "reason_en": "Shares the pure side-view dirt-bike jump-balancing joy that inspired the original Motocross Maniacs.",
+      "reason_pt": "Compartilha a mesma essência de equilibrar saltos em pistas de terra laterais que inspirou o primeiro Motocross Maniacs.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Motocross Maniacs Advance",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

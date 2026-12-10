@@ -1,0 +1,36 @@
+{
+  "dev": "Revolution Software",
+  "genre": "Adventure",
+  "hook_en": "Follow American tourist George Stobbart from a bombed Paris cafe into a sprawling Knights Templar conspiracy!",
+  "hook_pt": "Acompanhe o turista George Stobbart de um café explodido em Paris até uma conspiração dos Cavaleiros Templários!",
+  "id": "gba_broken_sword_the_shadow_of_the_templars",
+  "player_en": "Adventure fans praise how well D-pad movement and streamlined object interaction adapt this 1996 classic to a handheld screen.",
+  "player_pt": "Fãs de adventure elogiam como o controle direto no direcional e os ícones simplificados adaptaram bem o clássico de 1996 ao portátil.",
+  "pub": "Bam Entertainment",
+  "reception_en": "Acclaimed on GBA for preserving the witty writing, lush backgrounds, and gripping mystery of Charles Cecil's 1996 masterpiece.",
+  "reception_pt": "Aclamado no GBA por preservar o humor inteligente, os belos cenários e o mistério envolvente da obra-prima de 1996 de Charles Cecil.",
+  "sources": "Libretro DB · Wikipedia (Broken Sword: The Shadow of the Templars) · Wikipedia PT",
+  "story_en": "Co-written and directed by Charles Cecil at Revolution Software, Broken Sword: The Shadow of the Templars debuted in 1996 and received a dedicated GBA port from Bam Entertainment in 2002. Replacing mouse pointing with direct character control, the handheld edition guides George Stobbart and journalist Nico Collard across Europe and the Middle East to unravel a deadly Templar plot.",
+  "story_pt": "Coescrito e dirigido por Charles Cecil na Revolution Software, Broken Sword: The Shadow of the Templars estreou em 1996 e ganhou uma versão dedicada para GBA pela Bam Entertainment em 2002. Trocando o mouse pelo controle direto do personagem, a edição portátil leva George Stobbart e a jornalista Nico Collard pela Europa e Oriente Médio em uma trama envolvendo os Templários.",
+  "trivia_en": "To fit the cartridge without full voice acting, the GBA port trades spoken dialogue for crisp text boxes while keeping the classic hand-drawn look.",
+  "trivia_pt": "Para caber no cartucho sem dublagem completa, o port de GBA trocou as falas por caixas de texto nítidas, mantendo o charme dos cenários ilustrados.",
+  "x_to_y": [
+    {
+      "game": "Phoenix Wright: Ace Attorney",
+      "reason_en": "Pairs sharp detective banter and evidence-driven mysteries on handheld.",
+      "reason_pt": "Combina investigação afiada, diálogos espirituosos e coleta de pistas em portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Myst (or Broken Sword II: The Smoking Mirror)",
+      "reason_en": "Continues George and Nico's globe-trotting adventure mystery formula.",
+      "reason_pt": "Dá sequência direta às investigações pelo mundo de George e Nico.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Broken Sword - The Shadow of the Templars",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An elusive unlicensed Sega-era cartridge preserved mainly in modern ROM archives and collector catalogs.",
+  "hook_pt": "Um cartucho enigmático e não oficial da era Sega preservado hoje em catálogos de arquivamento retrô.",
+  "id": "sega_big_whirlwind",
+  "player_en": "Mostly known to ROM preservationists and completists exploring obscure Asian unlicensed or plug-and-play Sega libraries.",
+  "player_pt": "Conhecido sobretudo por preservacionistas e colecionadores que exploram o catálogo obscuro de jogos não licenciados e clones asiáticos da era Sega.",
+  "pub": "Unknown",
+  "reception_en": "Lacking any official Sega distribution or contemporary magazine coverage, Big Whirlwind remains a deep-cut artifact of aftermarket cartridge history.",
+  "reception_pt": "Sem distribuição oficial da Sega ou cobertura na imprensa especializada da época, Big Whirlwind permanece como artefato raro do mercado paralelo de cartuchos.",
+  "sources": "Libretro DB",
+  "story_en": "Big Whirlwind is an obscure, uncredited entry cataloged within Libretro's Sega preservation databases, typical of unauthorized aftermarket cartridges, plug-and-play ports, or regional Asian releases from the late 16-bit era. With no verified mainstream publisher or commercial manual surviving in Western records, little is documented about its original production studio. Preservationists track such titles to ensure even the strangest corners of Sega hardware history are not lost.",
+  "story_pt": "Big Whirlwind é uma entrada obscura registrada nos bancos de preservação da Libretro para sistemas Sega, típica de cartuchos asiáticos não licenciados, adaptações regionais ou sistemas plug-and-play do fim da era de 16 bits. Sem registros comerciais oficiais ou créditos confirmados no Ocidente, quase nada sobre seu estúdio original foi documentado. Projetos de arquivamento mantêm esses títulos catalogados para preservar até as peças mais enigmáticas do hardware Sega.",
+  "trivia_en": "Many unlicensed Mega Drive-era ROMs surfaced years later from Taiwanese, Chinese, and Russian aftermarket boards packed onto multi-game cartridges.",
+  "trivia_pt": "Muitas ROMs não licenciadas da família Mega Drive só foram descobertas anos depois ao serem extraídas de placas piratas e multicartuchos asiáticos e do Leste Europeu.",
+  "x_to_y": [
+    {
+      "game": "Bright Power 1",
+      "reason_en": "Shares the same shadowy niche of undocumented aftermarket Sega-compatible releases.",
+      "reason_pt": "Pertence ao mesmo nicho misterioso de títulos não documentados compatíveis com hardware Sega.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bird Man Fighter",
+      "reason_en": "Another rare unlicensed-era ROM preserved alongside Big Whirlwind in Sega completist sets.",
+      "reason_pt": "Outra ROM obscura da era não licenciada preservada ao lado de Big Whirlwind em acervos completos da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Big whirlwind",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

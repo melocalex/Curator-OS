@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Dodge glowing geometric hazards in a sleek, neon-drenched homebrew arcade shooter port.",
+  "hook_pt": "Desvie de ameaças geométricas brilhantes em um estiloso porte arcade homebrew banhado a neon.",
+  "id": "ports_neon_void",
+  "player_en": "Fans of vector-style shooters appreciate its crisp high-contrast glow on retro handheld screens and immediate score-chasing arcade pace.",
+  "player_pt": "Fãs de jogos de tiro estilo vetorial apreciam o brilho de alto contraste nas telas de portáteis retrô e o ritmo arcade imediato por pontos.",
+  "pub": "Homebrew Port",
+  "reception_en": "An underground homebrew port celebrated mostly in indie handheld collections for bringing Geometry Wars-inspired neon visuals to portable devices.",
+  "reception_pt": "Um porte homebrew alternativo apreciado em coleções de portáteis indie por levar visuais em neon inspirados em Geometry Wars a aparelhos portáteis.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "Neon Void circulates in retro handheld port packs as a fast, glowing arena shooter crafted in the spirit of modern vector arcade games. Stripped down for smooth portable framerates, it throws waves of geometric foes at the player in quick, score-attack runs.",
+  "story_pt": "Neon Void circula em pacotes de portes para portáteis retrô como um jogo de tiro em arena veloz e brilhante no espírito dos arcades vetoriais modernos. Otimizado para rodar com fluidez em portáteis, ele lança ondas de inimigos geométricos em partidas rápidas por pontuação.",
+  "trivia_en": "Vector-inspired neon shooters have long been homebrew favorites because glowing wireframe shapes look ultra-sharp even at low handheld resolutions.",
+  "trivia_pt": "Jogos em neon de estilo vetorial sempre foram queridinhos do cenário homebrew porque formas geométricas brilhantes ficam nítidas mesmo em resoluções baixas de portáteis.",
+  "x_to_y": [
+    {
+      "game": "TinySTG",
+      "reason_en": "Another compact, reflex-driven homebrew shooter crafted for portable score chasing.",
+      "reason_pt": "Outro jogo de tiro homebrew compacto movido a reflexos para caçar recordes no portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Altitude",
+      "reason_en": "Snappy 2D indie aerial dogfighting with crisp visuals and responsive handling.",
+      "reason_pt": "Combate aéreo indie 2D ágil com visuais nítidos e controle responsivo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Neon Void",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

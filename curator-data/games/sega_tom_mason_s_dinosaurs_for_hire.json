@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Platform",
+  "hook_en": "Lock and load with gun-toting dinosaur mercenaries in an unapologetically loud 1990s comic-book run-and-gun.",
+  "hook_pt": "Carregue as armas com dinossauros mercenários neste run-and-gun barulhento e cheio de atitude dos quadrinhos dos anos 90.",
+  "id": "sega_tom_mason_s_dinosaurs_for_hire",
+  "player_en": "Cult Genesis players enjoy choosing between three distinct dino heroes and soaking in its shamelessly 1990s action attitude.",
+  "player_pt": "Jogadores cult do Mega Drive curtem escolher entre três dinossauros bem diferentes e mergulhar nessa ação descaradamente anos 90.",
+  "pub": "Sega",
+  "reception_en": "Received modest reviews for choppy controls and average level design, yet endures as a fun piece of 1990s comic-book kitsch on Genesis.",
+  "reception_pt": "Teve recepção modesta pelos controles meio travados e fases irregulares, mas sobrevive como uma peça divertida do exagero noventista no Mega Drive.",
+  "sources": "Libretro DB",
+  "story_en": "Adapted from Tom Mason's Malibu Comics series and released by Sega in 1993, Tom Mason's Dinosaurs for Hire delivers pure 1990s Saturday-morning action excess. Players pick among three wisecracking prehistoric gunslingers—T-Rex Archie, Triceratops Lorenzo, or Stegosaurus Reese—each packing unique stats and weaponry. Blasting through city streets, movie sets, and labs, the trio hunts down gangsters and rival mutants.",
+  "story_pt": "Adaptado dos quadrinhos de Tom Mason pela Malibu Comics e lançado pela Sega em 1993, Tom Mason's Dinosaurs for Hire entrega puro exagero de desenho animado dos anos 90. Você escolhe entre três mercenários pré-históricos — o T-Rex Archie, o Tricerátops Lorenzo ou o Estegossauro Reese — cada um com atributos e armas próprias. Atravessando ruas, estúdios e laboratórios, o trio enfrenta gângsteres e mutantes.",
+  "trivia_en": "Developer Interactive Designs originally planned a Saturday-morning cartoon pitch alongside Malibu Comics' Dinosaurs for Hire comic run before the Genesis cartridge hit shelves.",
+  "trivia_pt": "A série em quadrinhos da Malibu Comics também chegou a ter planos para virar animação televisiva na mesma época em que o cartucho chegou ao Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Vectorman",
+      "reason_en": "Offers smoother, faster Sega Genesis run-and-gun action with sharper platforming polish.",
+      "reason_pt": "Oferece ação run-and-gun mais fluida e polida no Mega Drive com saltos mais precisos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sunset Riders",
+      "reason_en": "Another brisk 16-bit Sega run-and-gun let-loose with selectable sharpshooting heroes.",
+      "reason_pt": "Outro run-and-gun direto e divertido no Mega Drive com heróis selecionáveis armados até os dentes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tom Mason's Dinosaurs for Hire",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

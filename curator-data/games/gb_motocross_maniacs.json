@@ -1,0 +1,37 @@
+{
+  "dev": "Konami",
+  "genre": "Racing",
+  "hook_en": "Pop wheelies, nail mid-air backflips, and race the clock across wild dirt hills in Konami's beloved 1989 Game Boy launch-year gem.",
+  "hook_pt": "Empine a moto, faça piruetas no ar e vença o relógio por morros radicais neste clássico de 1989 da Konami para Game Boy.",
+  "id": "gb_motocross_maniacs",
+  "player_en": "Players adore its Excitebike-meets-stunt-physics feel, infectious speed boosts, and pick-up-and-play arcade loop.",
+  "player_pt": "Jogadores adoram a pegada estilo Excitebike com física de manobras, os turbos viciantes e a diversão imediata estilo fliperama.",
+  "pub": "Ultra Games",
+  "reception_en": "Earned warm praise at launch and lasting cult affection as one of the Game Boy's earliest standout racing-platformers.",
+  "reception_pt": "Recebeu elogios calorosos no lançamento e carinho duradouro como um dos primeiros grandes destaques de corrida e plataforma do Game Boy.",
+  "release_date": "1989-09-20",
+  "sources": "Libretro DB · Wikipedia (Motocross Maniacs)",
+  "story_en": "Developed by Konami and released under its Ultra Games label in North America in 1989, Motocross Maniacs challenges bikers to clear eight scrolling obstacle courses before time expires. Balancing bike pitch for clean landings, grabbing nitro boosts, and pulling off 360-degree flips keeps momentum roaring forward.",
+  "story_pt": "Desenvolvido pela Konami e lançado nos Estados Unidos sob o selo Ultra Games em 1989, Motocross Maniacs desafia pilotos a cruzar oito pistas cheias de rampas antes que o tempo acabe. Equilibrar a inclinação da moto para aterrissar bem, pegar nitros e girar 360 graus no ar mantém o embalo lá em cima.",
+  "trivia_en": "Konami later colorized and re-released Motocross Maniacs under the title Bikers inside the Konami GB Collection compilations—and even spawned a GBA follow-up, Motocross Maniacs Advance.",
+  "trivia_pt": "A Konami posteriormente colorizou e relançou Motocross Maniacs com o nome Bikers nas coletâneas Konami GB Collection, além de lançar Motocross Maniacs Advance no GBA.",
+  "x_to_y": [
+    {
+      "game": "Motocross Maniacs 2",
+      "reason_en": "Its full-color 1999 sequel adding track editing and expanded stunts.",
+      "reason_pt": "Sua sequência colorida de 1999 com editor de pistas e mais manobras.",
+      "type": "series"
+    },
+    {
+      "game": "Trax",
+      "reason_en": "Another breezy, upbeat early Game Boy vehicle action gem by HAL Laboratory.",
+      "reason_pt": "Outra joia ágil e divertida de ação veicular no início do Game Boy pela HAL Laboratory.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Motocross Maniacs",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Warthog",
+  "genre": "Puzzle",
+  "hook_en": "Match falling colorful eggs and unleash wacky Tiny Toon chain combos in this Chinese-titled GBA puzzler!",
+  "hook_pt": "Combine ovos coloridos em queda livre e dispare combos malucos com a turma de Tiny Toon neste puzzle do GBA!",
+  "id": "gba_bunny_rabbit_adventure_quirky_eggs",
+  "player_en": "Puzzle players enjoy its breezy Puyo-inspired chain reactions and charming animated character portraits.",
+  "player_pt": "Jogadores de quebra-cabeça curtem as reações em cadeia estilo Puyo Puyo e os retratos animados dos personagens.",
+  "pub": "Conspiracy Entertainment",
+  "reception_en": "A pleasant, colorful early GBA falling-block puzzler tailored for casual play and younger fans of the animated series.",
+  "reception_pt": "Um jogo simpático e colorido de blocos em queda do início do GBA, voltado para partidas casuais e fãs da animação.",
+  "sources": "Retro ROM Catalog · Tiny Toon Adventures: Wacky Stackers",
+  "story_en": "\"Bunny Rabbit Adventure - Quirky Eggs\" is the translated Chinese catalog title for Tiny Toon Adventures: Wacky Stackers (2001), developed by Warthog and published by Conspiracy Entertainment. Players rotate and drop pairs of colored eggs across escalating rounds, triggering chain combos against Buster, Babs, Plucky, and Montana Max.",
+  "story_pt": "\"Bunny Rabbit Adventure - Quirky Eggs\" é a tradução do catálogo chinês para Tiny Toon Adventures: Wacky Stackers (2001), feito pela Warthog e publicado pela Conspiracy Entertainment. Você gira e encaixa pares de ovos coloridos para criar combos em cadeia contra Buster, Babs, Plucky e Montana Max.",
+  "trivia_en": "Its falling-pair color-matching gameplay follows the classic Puyo Puyo template with a Looney Tunes-style cartoon coat of paint.",
+  "trivia_pt": "Sua jogabilidade de encaixar pares coloridos segue a receita clássica de Puyo Puyo com visual inspirado nos desenhos da Warner.",
+  "x_to_y": [
+    {
+      "game": "Puyo Pop",
+      "reason_en": "The polished GBA standard for fast, competitive blob-matching chain puzzles.",
+      "reason_pt": "O padrão ouro do GBA para quebra-cabeças rápidos e competitivos de combinar peças.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Scary Dreams",
+      "reason_en": "Swaps puzzle boards for frantic Treasure beat-'em-up action with the same cast.",
+      "reason_pt": "Troca o tabuleiro de puzzle pela ação frenética da Treasure com o mesmo elenco.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Bunny Rabbit Adventure - Quirky Eggs",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

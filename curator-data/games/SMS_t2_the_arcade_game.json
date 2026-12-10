@@ -1,0 +1,42 @@
+{
+  "dev": "Probe Software",
+  "genre": "Lightgun Shooter",
+  "hook_en": "Lock, load, and blast waves of Endoskeletons across Judgment Day in this hectic arcade light-gun conversion.",
+  "hook_pt": "Mire e dispare contra hordas de Exterminadores na guerra do Julgamento Final nesta conversão de fliperama.",
+  "id": "SMS_t2_the_arcade_game",
+  "player_en": "Light-gun owners appreciate having a rare late-era shooter for the Light Phaser, though playing with a standard D-pad can feel frantic.",
+  "player_pt": "Donos da pistola Light Phaser valorizam essa rara opção tardia de tiro ao alvo, enquanto jogar no direcional padrão exige dedos muito rápidos.",
+  "pub": "Arena Entertainment",
+  "reception_en": "Received modestly at launch as a faithful attempt to squeeze Midway's digitized arcade shooter onto 8-bit hardware despite simplified visuals.",
+  "reception_pt": "Teve recepção moderada no lançamento, visto como uma tentativa fiel de adaptar o jogo digitalizado da Midway aos 8 bits mesmo com gráficos simplificados.",
+  "sources": "Libretro DB · Wikipedia (Terminator 2: Judgment Day (arcade game))",
+  "story_en": "Ported by Probe Software and published by Arena Entertainment in 1993, T2: The Arcade Game adapts Midway's 1991 arcade cabinet for the Master System. Supporting both the Sega Light Phaser and standard control pads, players blast T-800s, Hunter-Killers, and the liquid-metal T-1000 from future battlefields to Cyberdyne's headquarters. Rapid trigger action, protective truck-escort stages, and screen-clearing missiles mirror the coin-op original.",
+  "story_pt": "Convertido pela Probe Software e publicado pela Arena Entertainment em 1993, T2: The Arcade Game adapta o famoso fliperama de 1991 da Midway para o Master System. Compatível tanto com a pistola Light Phaser quanto com o controle comum, o jogador enfrenta T-800s, Hunter-Killers e o T-1000 de metal líquido do futuro apocalíptico até a sede da Cyberdyne. Tiroteio ininterrupto, escolta de caminhão e mísseis especiais mantêm o espírito do arcade.",
+  "trivia_en": "The original Midway arcade cabinet featured digitized footage of Arnold Schwarzenegger, Linda Hamilton, and Robert Patrick filmed specifically for the game.",
+  "trivia_pt": "O fliperama original da Midway contou com gravações digitalizadas de Arnold Schwarzenegger, Linda Hamilton e Robert Patrick feitas especialmente para o jogo.",
+  "x_to_y": [
+    {
+      "game": "Operation Wolf",
+      "reason_en": "The iconic Taito light-gun military shooter ported to the Master System.",
+      "reason_pt": "O clássico de tiro militar com pistola da Taito convertido para o Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Terminator 2: Judgment Day",
+      "reason_en": "The side-scrolling action-platformer adaptation of the same blockbuster film on Master System.",
+      "reason_pt": "A adaptação em ação e plataforma lateral do mesmo filme no Master System.",
+      "type": "series"
+    },
+    {
+      "game": "Rambo III (Light Phaser)",
+      "reason_en": "SEGA's fast-paced 8-bit Light Phaser rail shooter packed with explosive military targets.",
+      "reason_pt": "Outro jogo veloz da SEGA para a Light Phaser repleto de alvos militares e explosões.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "T2 - The Arcade Game",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

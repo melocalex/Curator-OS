@@ -1,0 +1,36 @@
+{
+  "dev": "Manley & Associates",
+  "genre": "Platform",
+  "hook_en": "Follow Dorothy down the Yellow Brick Road in a colorful, famously punishing 16-bit movie adaptation.",
+  "hook_pt": "Siga Dorothy pela Estrada de Tijolos Amarelos nesta colorida e implacável adaptação do clássico do cinema.",
+  "id": "snes_the_wizard_of_oz",
+  "player_en": "Remembered by retro players as a surprisingly faithful visual adaptation undermined by brutal platforming physics and scarce continues.",
+  "player_pt": "Lembrado pelos jogadores retrô como uma adaptação visual surpreendentemente fiel ao filme, mas marcada por saltos punitivos e poucos continues.",
+  "pub": "SETA Corporation",
+  "reception_en": "Critics praised its faithful movie sprites and classic soundtrack renditions, while widely faulting its stiff jumping controls and steep difficulty spikes.",
+  "reception_pt": "Críticos elogiaram os sprites fiéis ao filme e os arranjos da trilha clássica, mas apontaram controles duros nos saltos e picos bruscos de dificuldade.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Developed by Manley & Associates and published by SETA in 1993, The Wizard of Oz adapts the beloved 1939 musical film into a side-scrolling SNES platformer. Players start as Dorothy and gradually recruit Scarecrow, Tin Man, and Cowardly Lion, swapping characters on the fly to use unique abilities like Scarecrow's pole vault or Lion's roar. Despite lush storybook backgrounds and digitized film charm, tight hitboxes and unforgiving hazards make reaching the Emerald City a tough trek.",
+  "story_pt": "Desenvolvido pela Manley & Associates e publicado pela SETA em 1993, The Wizard of Oz adapta o clássico musical de 1939 para um jogo de plataforma no SNES. O jogador começa como Dorothy e recruta o Espantalho, o Homem de Lata e o Leão Covarde, alternando entre eles para usar habilidades próprias em cada trecho. Apesar dos cenários fiéis ao filme e da trilha encantadora, caixas de colisão rígidas e armadilhas impiedosas tornam a jornada até a Cidade das Esmeraldas bastante árdua.",
+  "trivia_en": "In a nod to the film's opening, the game begins in sepia tones in Kansas before bursting into full color upon arriving in Munchkinland.",
+  "trivia_pt": "Em homenagem ao filme, o jogo começa em tons sépia no Kansas antes de ganhar cores vibrantes na chegada à Terra dos Munchkins.",
+  "x_to_y": [
+    {
+      "game": "Hook",
+      "reason_en": "Another colorful 1990s Hollywood film adaptation turned SNES platformer.",
+      "reason_pt": "Outra adaptação colorida de um filme de Hollywood em plataforma no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Magical Quest Starring Mickey Mouse",
+      "reason_en": "Delivers a similarly storybook-styled SNES platformer with far smoother controls.",
+      "reason_pt": "Entrega um jogo de plataforma de conto de fadas no SNES com controles bem mais polidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Wizard of Oz",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

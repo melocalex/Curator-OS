@@ -1,0 +1,43 @@
+{
+  "dev": "Realtime Associates",
+  "genre": "Adventure",
+  "hook_en": "Wield arcane energy orbs across haunted eras to stop a rogue sorcerer from uniting the six Runestones in this dark 1995 platformer.",
+  "hook_pt": "Lance orbes arcanos por eras assombradas para impedir um feiticeiro maligno de reunir seis pedras rúnicas neste plataforma sombrio de 1995.",
+  "id": "snes_warlock",
+  "player_en": "Retro fans enjoy Warlock's moody gothic atmosphere, tricky orb-bouncing mechanics, and haunting soundtrack, despite steep trial-and-error difficulty.",
+  "player_pt": "Jogadores retrô apreciam a atmosfera gótica sombria, o uso criativo do orbe teleguiado e a trilha sinistra de Warlock, apesar da dificuldade elevada por tentativa e erro.",
+  "pub": "Acclaim",
+  "reception_en": "Contemporary reviews appreciated its eerie visuals and dark fantasy tone, though stiff jumping and punishing boss encounters limited its appeal.",
+  "reception_pt": "As análises da época destacaram os visuais sombrios e o clima de fantasia macabra, mas saltos rígidos e chefes punitivos limitaram seu alcance.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Warlock (video game))",
+  "story_en": "Loosely based on the horror film series—specifically 1993's Warlock: The Armageddon—Realtime Associates and Acclaim released Warlock for the Super NES and Genesis in May 1995. Players control a modern-day Druid armed with a versatile magic orb capable of hovering, bouncing off walls, and triggering distant switches while battling demons across grim mansions and ruined dungeons. Every stage builds toward recovering the ancient Runestones before the Warlock can complete his apocalyptic ritual.",
+  "story_pt": "Baseado livremente na franquia de terror — especialmente em Warlock: The Armageddon (1993) —, Warlock foi lançado pela Realtime Associates e Acclaim em maio de 1995 para Super NES e Mega Drive. O jogador assume um druida moderno equipado com um orbe mágico versátil, capaz de flutuar, ricochetear em paredes e acionar alavancas distantes enquanto enfrenta demônios por mansões e catacumbas. Cada fase aproxima a busca pelas Runestones antes que o bruxo conclua seu ritual apocalíptico.",
+  "trivia_en": "An Atari Jaguar version of Warlock was announced and previewed by Trimark Interactive, though it was ultimately cancelled before release.",
+  "trivia_pt": "Uma versão de Warlock para o Atari Jaguar chegou a ser anunciada pela Trimark Interactive, mas acabou cancelada antes de chegar às lojas.",
+  "x_to_y": [
+    {
+      "game": "Nosferatu",
+      "reason_en": "Atmospheric gothic SNES horror action-platformer drenched in dark castle tension.",
+      "reason_pt": "Ação e plataforma gótica de terror no SNES carregada de tensão em castelo sombrio.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "The premier 16-bit gothic horror platformer setting the bar for mood and haunted music.",
+      "reason_pt": "A referência suprema de terror gótico 16-bit em atmosfera e trilha sonora marcante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Demon's Crest",
+      "reason_en": "Dark, gothic Capcom action-platformer featuring haunting visuals and monstrous abilities.",
+      "reason_pt": "Ação sombria da Capcom no SNES com visual macabro e poderes demoníacos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Warlock",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

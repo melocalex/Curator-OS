@@ -1,0 +1,36 @@
+{
+  "dev": "Pocketeers",
+  "genre": "Racing",
+  "hook_en": "Experience decades of iconic Porsche engineering in an ambitious handheld port of EA's beloved classic.",
+  "hook_pt": "Acelere por décadas de engenharia da Porsche nesta ambiciosa versão portátil do clássico da EA.",
+  "id": "gba_need_for_speed_porsche",
+  "player_en": "Fans admire the dedication to a single legendary automaker, even if the GBA port handles differently from the PC original.",
+  "player_pt": "Fãs admiram a homenagem exclusiva a uma única montadora lendária, mesmo com a versão de GBA tendo pilotagem distinta do PC.",
+  "pub": "Destination Software",
+  "reception_en": "While the original 2000 PC and PlayStation editions earned widespread acclaim, the 2004 GBA port received mixed feedback for its stiff physics and simplified tracks.",
+  "reception_pt": "Enquanto os originais de PC e PlayStation de 2000 foram muito aclamados, o port de GBA de 2004 teve recepção mista pela física mais rígida e pistas simples.",
+  "sources": "Wikipedia (Need for Speed: Porsche Unleashed) · Wikipedia PT",
+  "story_en": "Originally launched in 2000 on PC and PlayStation as the fifth Need for Speed entry, Porsche Unleashed celebrated over fifty years of Porsche history. Four years later, British studio Pocketeers and Destination Software brought a compact GBA edition to handhelds, packing Evolution-style progression and classic models into a tiny cartridge.",
+  "story_pt": "Lançado originalmente em 2000 para PC e PlayStation como o quinto capítulo de Need for Speed, Porsche Unleashed celebrou mais de cinquenta anos da marca. Quatro anos depois, o estúdio Pocketeers e a Destination Software levaram uma edição compacta ao GBA com progressão por eras e modelos clássicos.",
+  "trivia_en": "In Latin America and Germany, the original release dropped the \"Unleashed\" subtitle and was sold simply as Need for Speed: Porsche.",
+  "trivia_pt": "Na América Latina (exceto Brasil, que recebeu como Porsche 2000) e na Alemanha, o lançamento original saiu simplesmente como Need for Speed: Porsche.",
+  "x_to_y": [
+    {
+      "game": "Need for Speed: Underground",
+      "reason_en": "Showcases how EA later evolved Need for Speed for GBA with street-racing flair.",
+      "reason_pt": "Mostra como a EA evoluiu a série no GBA com foco nas corridas de rua.",
+      "type": "series"
+    },
+    {
+      "game": "GT Advance Championship Racing",
+      "reason_en": "Delivers crisp, responsive top-down/angled circuit racing tailored specifically for GBA.",
+      "reason_pt": "Entrega corridas de circuito ágeis e responsivas pensadas sob medida para o GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Need for Speed - Porsche",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

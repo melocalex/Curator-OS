@@ -1,0 +1,37 @@
+{
+  "dev": "Tom Beaumont",
+  "genre": "Homebrew / Port",
+  "hook_en": "Hop across 100 hexagonal tile puzzles where every platform crumbles behind your feet.",
+  "hook_pt": "Salte por 100 quebra-cabeças de blocos hexagonais em que cada plataforma desaba logo após seus passos.",
+  "id": "ports_hex_a_hop",
+  "player_en": "Logic-puzzle devotees love the pure \"aha!\" moments of its 100 handcrafted stages, with zero time pressure and unlimited undo.",
+  "player_pt": "Devotos de lógica adoram os momentos de \"eureka!\" nas 100 fases feitas à mão, sem pressão de tempo e com opção ilimitada de desfazer jogadas.",
+  "pub": "Open Source / GPL",
+  "reception_en": "Widely praised in open-source gaming communities as an ingenious, deceptively deep brainteaser that shines on both PC and portable handhelds.",
+  "reception_pt": "Amplamente elogiado em comunidades de jogos livres como um desafio engenhoso e surpreendentemente profundo que brilha no PC e em portáteis.",
+  "release_date": "2005",
+  "sources": "Open-source Debian/SDL game archives; Retro handheld port catalogs",
+  "story_en": "Designed by Tom Beaumont in 2005, Hex-a-hop is an open-source hexagonal puzzle game starring a little traveler trying to shatter every green tile on a floating board. Once you step off a tile, it vanishes—forcing careful route planning around ice slides, trampolines, and elevators across 100 levels.",
+  "story_pt": "Criado por Tom Beaumont em 2005, Hex-a-hop é um quebra-cabeça de código aberto em tabuleiros hexagonais no qual um pequeno viajante precisa destruir todos os pisos verdes. Ao sair de um piso, ele desaparece — exigindo planejamento cuidadoso entre placas de gelo, trampolins e elevadores ao longo de 100 fases.",
+  "trivia_en": "Hex-a-hop features no score timers or twitch reflexes at all—only pure pathfinding logic that gets delightfully knotty in later levels.",
+  "trivia_pt": "Hex-a-hop não usa cronômetros nem reflexos rápidos — apenas pura lógica de rotas que fica deliciosamente complexa nas fases avançadas.",
+  "x_to_y": [
+    {
+      "game": "Blockdude",
+      "reason_en": "Fellow pure spatial puzzle where every move alters your remaining path to the goal.",
+      "reason_pt": "Outro quebra-cabeça espacial puro em que cada movimento altera o caminho restante até a saída.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "MinesPerfect",
+      "reason_en": "Offers another cerebral hex-grid challenge for fans of thoughtful open-source logic games.",
+      "reason_pt": "Oferece outro desafio cerebral com grade hexagonal para fãs de jogos lógicos de código aberto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2005",
+  "title": "Hex-a-hop",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Supersonic Software",
+  "genre": "Racing",
+  "hook_en": "Race miniature toys across kitchen sinks and pool tables—with two extra controller ports built right into the cart!",
+  "hook_pt": "Corra com carrinhos em miniatura por pias e mesas de sinuca — com duas portas extras no próprio cartucho!",
+  "id": "sega_micro_machines_2_turbo_tournament",
+  "player_en": "Couch-multiplayer groups still swear by its frantic screen-elimination races and hilarious up-to-8-player controller sharing.",
+  "player_pt": "Grupos de amigos ainda adoram suas corridas frenéticas de eliminação e a farra de até 8 jogadores dividindo os controles.",
+  "pub": "Codemasters",
+  "reception_en": "Widely praised as one of the finest multiplayer party games of the 16-bit era, celebrated for inventive miniature tracks, crisp handling, and Codemasters' ingenious J-Cart hardware.",
+  "reception_pt": "Amplamente elogiado como um dos melhores jogos festivos para vários jogadores da era 16 bits, celebrado pelas pistas criativas e pelo engenhoso cartucho J-Cart.",
+  "sources": "Libretro DB · Wikipedia (Micro Machines 2: Turbo Tournament)",
+  "story_en": "Developed by Supersonic Software and published by Codemasters, Micro Machines 2: Turbo Tournament expands Galoob's toy-racer concept with helicopters, hovercrafts, and monster trucks tearing across bathtubs, treehouses, and billiard tables. Its famous \"J-Cart\" shell embeds two extra controller ports right on top of the cartridge for instant four-to-eight-player mayhem.",
+  "story_pt": "Desenvolvido pela Supersonic Software e publicado pela Codemasters, Micro Machines 2 amplia a corrida de brinquedos com helicópteros, hovercrafts e caminhões sobre banheiras, casas na árvore e mesas de bilhar. Seu famoso cartucho \"J-Cart\" embute duas entradas extras de controle no topo para partidas instantâneas de até oito pessoas.",
+  "trivia_en": "Codemasters' J-Cart technology allowed four players with standard pads—or up to eight players sharing each side of a controller—without buying a separate multitap.",
+  "trivia_pt": "A tecnologia J-Cart permitia conectar quatro controles direto no cartucho — ou até oito pessoas dividindo os lados dos joysticks — sem adaptador multitap.",
+  "x_to_y": [
+    {
+      "game": "Micro Machines",
+      "reason_en": "The charming 1991 original that first turned breakfast tables and bathtubs into racetracks.",
+      "reason_pt": "O original charmoso de 1991 que transformou mesas de café e banheiras em autódromos.",
+      "type": "series"
+    },
+    {
+      "game": "Micromachine 96",
+      "reason_en": "The expanded '96 Turbo Tournament follow-up adding a track construction kit to the J-Cart party.",
+      "reason_pt": "A atualização Turbo Tournament '96 que acrescentou um editor de pistas à festa do J-Cart.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Micro Machines 2 - Turbo Tournament",
+  "platform": "sega",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

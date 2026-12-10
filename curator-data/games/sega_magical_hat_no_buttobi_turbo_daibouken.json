@@ -1,0 +1,36 @@
+{
+  "dev": "Tokai Engineering / Vic Tokai",
+  "genre": "Platformer",
+  "hook_en": "Spring across colorful anime stages as the cheerful Hat—the Japanese original behind Decap Attack!",
+  "hook_pt": "Salte por fases coloridas de anime com o alegre Hat — o jogo japonês original que virou Decap Attack!",
+  "id": "sega_magical_hat_no_buttobi_turbo_daibouken",
+  "player_en": "Imports enthusiasts love comparing its lighthearted anime charm side by side with its spooky Western makeover, Decap Attack.",
+  "player_pt": "Fãs de importados adoram comparar seu charme leve de anime lado a lado com a repaginada assombrosa ocidental, Decap Attack.",
+  "pub": "Sega",
+  "reception_en": "Enjoyed in Japan as a bright, responsive 16-bit anime tie-in platformer whose level architecture proved strong enough to anchor a complete Western reskin.",
+  "reception_pt": "Bem recebido no Japão como um plataforma de anime vibrante e responsivo, com design de fases sólido o bastante para sustentar uma conversão ocidental completa.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Vic Tokai (Tokai Engineering) and published by Sega in 1990, Magical Hat no Buttobi Turbo! Daibouken adapts the Japanese fantasy-comedy anime Magical Hat for the Mega Drive. Players guide young Hat through vibrant side-scrolling stages using spring jumps, punch attacks, and magical talisman powers to defeat the demon king Aleph.",
+  "story_pt": "Desenvolvido pela Vic Tokai (Tokai Engineering) e publicado pela Sega em 1990, Magical Hat no Buttobi Turbo! Daibouken adapta o anime de comédia e fantasia Magical Hat para o Mega Drive. O jogador guia o jovem Hat por fases vibrantes com saltos elásticos, golpes e talismãs mágicos para derrotar o rei demônio Aleph.",
+  "trivia_en": "Because the anime wasn't licensed in the West, Vic Tokai overhauled the sprites, story, and stages into the horror-comedy classic Decap Attack (1991).",
+  "trivia_pt": "Como o anime não foi licenciado no Ocidente, a Vic Tokai refez os gráficos, a história e as fases para transformá-lo no clássico de humor macabro Decap Attack (1991).",
+  "x_to_y": [
+    {
+      "game": "Decap Attack",
+      "reason_en": "The famous Western Mega Drive reskin and redesign built directly atop Magical Hat's engine.",
+      "reason_pt": "A famosa adaptação ocidental no Mega Drive construída diretamente sobre a base de Magical Hat.",
+      "type": "series"
+    },
+    {
+      "game": "Psycho Fox",
+      "reason_en": "Vic Tokai's earlier Master System platformer sharing the same playful physics and item-talisman feel.",
+      "reason_pt": "O plataforma anterior da Vic Tokai no Master System com física parecida e uso de itens mágicos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Magical Hat no Buttobi Turbo! Daibouken",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

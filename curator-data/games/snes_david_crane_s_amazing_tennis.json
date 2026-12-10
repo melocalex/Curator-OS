@@ -1,0 +1,36 @@
+{
+  "dev": "Imagineering",
+  "genre": "Sports",
+  "hook_en": "Serve aces from a dynamic 3D behind-the-player court designed by Atari and Activision pioneer David Crane.",
+  "hook_pt": "Saque aces em uma quadra 3D dinâmica projetada por David Crane, lenda do Atari e da Activision.",
+  "id": "snes_david_crane_s_amazing_tennis",
+  "player_en": "Retro sports fans admire the forward-looking pseudo-3D camera perspective long before analog sticks existed.",
+  "player_pt": "Fãs de esportes retrô admiram a câmera em pseudo-3D bastante avançada para a época e a boa sensação de ritmo nas trocas de bola.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "Praised in 1992 for its ambitious court perspective and quick multiplayer rallies, though overshadowed in depth by Super Tennis.",
+  "reception_pt": "Elogiado em 1992 pela perspectiva ambiciosa de quadra e partidas rápidas em dupla, embora menos profundo que Super Tennis.",
+  "sources": "Libretro DB · Wikipedia (David Crane's Amazing Tennis)",
+  "story_en": "Designed by industry legend David Crane—creator of Pitfall!—and developed by Imagineering for Absolute Entertainment in 1992, Amazing Tennis sought to put players directly on the baseline. Rather than the top-down view common in early sports titles, the game uses a sweeping behind-the-back perspective with zooming sprites and smooth court scaling. Players can compete in singles, doubles, and full tournament brackets with customizable player colors and skills.",
+  "story_pt": "Projetado pela lenda David Crane — criador de Pitfall! — e desenvolvido pela Imagineering para a Absolute Entertainment em 1992, Amazing Tennis coloca o jogador diretamente atrás da linha de fundo. Em vez da visão superior tradicional, o jogo aposta em câmera dinâmica em perspectiva com sprites escalonados pela quadra. É possível disputar simples, duplas e torneios completos com atletas personalizáveis.",
+  "trivia_en": "Before releasing on home consoles, David Crane's Amazing Tennis was also distributed for Nintendo's arcade-style Nintendo Super System kiosk cabinets.",
+  "trivia_pt": "Além do cartucho doméstico, o jogo também foi lançado nos gabinetes arcade Nintendo Super System usados para demonstração e locação.",
+  "x_to_y": [
+    {
+      "game": "Super Tennis",
+      "reason_en": "Nintendo's razor-sharp SNES tennis classic with deep tournament play and tight timing.",
+      "reason_pt": "O clássico de tênis da Nintendo no SNES com jogabilidade afiada e modo torneio viciante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jimmy Connors Pro Tennis Tour",
+      "reason_en": "Another 16-bit SNES tennis outing using an expressive behind-the-shoulder view.",
+      "reason_pt": "Outro título de tênis dos 16 bits no SNES que também aposta na câmera atrás do jogador.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "David Crane's Amazing Tennis",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

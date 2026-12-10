@@ -1,0 +1,36 @@
+{
+  "dev": "Tengen",
+  "genre": "Pinball",
+  "hook_en": "Battle lava men, goblins, and an armored dragon on multi-tier medieval pinball boards in this Devil's Crush sequel.",
+  "hook_pt": "Enfrente homens de lava, goblins e um dragão encouraçado nesta sequência medieval de pinball fantástico.",
+  "id": "sega_dragon_s_revenge",
+  "player_en": "Pinball fans enjoy its vibrant high-fantasy sprites, multiple mini-tables, and forgiving ball saves compared to its predecessor.",
+  "player_pt": "Fãs de pinball curtem os sprites coloridos de alta fantasia, as diversas sub-mesas e o ritmo mais amigável que o do antecessor.",
+  "pub": "Tengen",
+  "reception_en": "Released to generally positive reviews for its sharp medieval fantasy presentation and packed bonus stages, though hardcore fans often still favor Devil Crash MD's soundtrack and physics.",
+  "reception_pt": "Recebeu avaliações geralmente positivas pelo visual caprichado de fantasia medieval e várias fases bônus, embora puristas ainda costumem preferir a física e a trilha de Devil Crash MD.",
+  "sources": "Libretro DB · Wikipedia (Dragon's Revenge) · Wikipedia PT",
+  "story_en": "Published by Tengen in 1993 as an original Genesis follow-up to Dragon's Fury (Devil Crash MD), Dragon's Revenge shifts the setting from occult horror to high-fantasy sword and sorcery. Players smash through goblins, demons, and lava creatures across stacked playfields to liberate trapped allies and slay a wicked dragon and witch.",
+  "story_pt": "Publicado pela Tengen em 1993 como sequência direta para Mega Drive de Dragon's Fury (Devil Crash MD), Dragon's Revenge troca o terror ocultista pela fantasia medieval. Os jogadores enfrentam goblins, demônios e homens de lava em mesas verticais cheias de segredos para derrotar um dragão e uma feiticeira.",
+  "trivia_en": "Unlike Devil Crash MD, which was developed in Japan by Compile and Technosoft, Dragon's Revenge was developed directly in the West by Tengen's internal team.",
+  "trivia_pt": "Diferente de Devil Crash MD, criado no Japão pela Compile e Technosoft, Dragon's Revenge foi desenvolvido diretamente no Ocidente pela equipe da Tengen.",
+  "x_to_y": [
+    {
+      "game": "Devil Crash MD",
+      "reason_en": "The iconic predecessor that Dragon's Revenge was built to follow up on the Sega Genesis.",
+      "reason_pt": "O antecessor icônico que inspirou diretamente Dragon's Revenge no Mega Drive.",
+      "type": "series"
+    },
+    {
+      "game": "Dino Land",
+      "reason_en": "Another cheerful, monster-filled pinball cartridge crafted for the 16-bit Sega library.",
+      "reason_pt": "Outro cartucho de pinball cheio de criaturas e chefes no acervo de 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Dragon's Revenge",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

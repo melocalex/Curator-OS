@@ -1,0 +1,43 @@
+{
+  "dev": "Disco",
+  "genre": "Beat'em Up",
+  "hook_en": "Pound street gangs with devastating Dynamite Punches—and shatter runaway trucks in bonus rounds—in Taito's quirky superhero brawler.",
+  "hook_pt": "Esmague gangues com Socos Dinamite — e destrua caminhões desgovernados em fases bônus — neste peculiar beat 'em up da Taito.",
+  "id": "snes_sonic_blast_man",
+  "player_en": "Beat-'em-up fans remember its gloriously cheesy superhero poses, satisfying screen-clearing Dynamite Punches, and wild bonus stages where you punch asteroids and trucks.",
+  "player_pt": "Fãs de beat 'em up lembram com carinho das poses exageradas de super-herói, dos Socos Dinamite que limpam a tela e das fases bônus malucas socando asteroides e caminhões.",
+  "pub": "Taito",
+  "reception_en": "Transforming Taito's novelty arcade punch-machine into a full 1992/1993 SNES brawler, Sonic Blast Man earned solid reviews for its big sprites, colorful comic-book energy, and fun bonus stages, despite slow walking speed and single-player limits.",
+  "reception_pt": "Transformando a máquina de soco dos arcades da Taito em um beat 'em up completo de SNES em 1992/1993, Sonic Blast Man recebeu boas críticas pelos sprites grandes, visual vibrante de HQ e bônus divertidos, apesar da caminhada lenta e da ausência de modo cooperativo.",
+  "release_date": "1992-09-25",
+  "sources": "Libretro DB · Wikipedia (Sonic Blast Man) · Wikipedia PT",
+  "story_en": "Based on Taito's 1990 arcade redemption cabinet—where players wore padded gloves to literally punch a physical target pad—Sonic Blast Man was completely reimagined for the SNES in 1992–1993 as a side-scrolling beat 'em up. Patrolling a crime-ridden city, the golden-caped hero grapples punks, unleashes seismic Dynamite Punches at the cost of a sliver of health, and saves hostages between stages via recreations of the arcade's timed one-punch bonus feats.",
+  "story_pt": "Baseado na máquina de arcade de 1990 da Taito — na qual o jogador vestia luvas acolchoadas para socar de verdade um alvo físico —, Sonic Blast Man foi totalmente reinventado no SNES entre 1992 e 1993 como um beat 'em up lateral. Patrulhando uma cidade tomada pelo crime, o herói de capa dourada aplica agarrões, dispara Socos Dinamite sísmicos gastando um pouco de energia e recria as provas da máquina original nas fases bônus de um único golpe cronometrado.",
+  "trivia_en": "In Japan's Real Puncher arcade original, players had to punch hard enough to stop a runaway truck, destroy a building, or smash an incoming meteor—scenes preserved faithfully as SNES bonus rounds.",
+  "trivia_pt": "No arcade original japonês, era preciso socar forte de verdade para parar um caminhão, derrubar um prédio ou partir um meteoro — cenas preservadas fielmente como fases bônus no SNES.",
+  "x_to_y": [
+    {
+      "game": "Sonic Blast Man II",
+      "reason_en": "The faster-paced SNES sequel adding two-player co-op and three distinct playable heroes.",
+      "reason_pt": "A sequência mais ágil no SNES que adicionou modo cooperativo para dois jogadores e três heróis distintos.",
+      "type": "series"
+    },
+    {
+      "game": "Captain Commando",
+      "reason_en": "Capcom's colorful superhero beat 'em up packed with wild special attacks and sci-fi villains.",
+      "reason_pt": "O colorido beat 'em up de super-heróis da Capcom repleto de golpes especiais e vilões sci-fi.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Final Fight",
+      "reason_en": "Classic 16-bit SNES street brawling featuring big sprites, grapples, and crisp impact.",
+      "reason_pt": "Briga de rua clássica dos 16 bits no SNES com sprites grandes, agarrões e ótimo impacto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Sonic Blast Man",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

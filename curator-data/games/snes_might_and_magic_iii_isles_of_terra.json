@@ -1,0 +1,42 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Explore colorful archipelagos, recruit custom heroes, and conquer sprawling dungeons in a vibrant 16-bit CRPG port.",
+  "hook_pt": "Explore arquipélagos coloridos, recrute heróis e conquiste masmorras imensas nesta adaptação vibrante de CRPG nos 16 bits.",
+  "id": "snes_might_and_magic_iii_isles_of_terra",
+  "player_en": "Fans highlight the huge leap in color and interface usability over Might and Magic II, praising its open-ended exploration and secrets.",
+  "player_pt": "Fãs destacam o salto enorme de cores e usabilidade em relação a Might and Magic II, elogiando a exploração aberta e os segredos.",
+  "pub": "Iguana Entertainment",
+  "reception_en": "Might and Magic III: Isles of Terra received favorable marks on SNES for preserving the open exploration and crisp graphics of the 1991 PC classic, though console players still faced slow combat pacing.",
+  "reception_pt": "Might and Magic III: Isles of Terra recebeu boas avaliações no SNES por preservar a exploração livre e os belos gráficos do clássico de PC de 1991, apesar do ritmo lento nos combates em controle.",
+  "sources": "Libretro DB · Wikipedia (Might and Magic III: Isles of Terra)",
+  "story_en": "Ported to the Super Nintendo by Iguana Entertainment and released in 1995, Might and Magic III: Isles of Terra adapted New World Computing's acclaimed 1991 computer RPG. Players explore the island-dotted world of Terra in first-person grid movement, tackling open-ended quests, guilds, and turn-based battles.",
+  "story_pt": "Adaptado para Super Nintendo pela Iguana Entertainment e lançado em 1995, Might and Magic III: Isles of Terra trouxe o aclamado RPG de computador de 1991 da New World Computing. Em visão em primeira pessoa por grade, o grupo explora as ilhas de Terra cumprindo missões abertas, guildas e batalhas por turnos.",
+  "trivia_en": "This SNES release was the final entry in the Might and Magic franchise ever ported to a 16-bit home console; a completed Genesis version was never released.",
+  "trivia_pt": "Este lançamento no SNES foi o último capítulo da série Might and Magic a chegar a um console de 16 bits; uma versão pronta para Mega Drive acabou cancelada.",
+  "x_to_y": [
+    {
+      "game": "Might and Magic II",
+      "reason_en": "The earlier SNES installment offering even more unforgiving old-school dungeon crawling.",
+      "reason_pt": "O capítulo anterior no SNES com exploração ainda mais implacável à moda antiga.",
+      "type": "series"
+    },
+    {
+      "game": "Dungeon Master",
+      "reason_en": "Classic first-person dungeon exploration adapted faithfully to the Super Nintendo.",
+      "reason_pt": "Exploração clássica de masmorras em primeira pessoa adaptada com fidelidade ao Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ultima: Runes of Virtue II",
+      "reason_en": "Another Western RPG lineage adapted for 16-bit Nintendo players.",
+      "reason_pt": "Outra linhagem clássica de RPG ocidental adaptada para os jogadores de SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Might and Magic III - Isles of Terra",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

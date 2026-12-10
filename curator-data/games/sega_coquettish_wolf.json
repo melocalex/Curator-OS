@@ -1,0 +1,36 @@
+{
+  "dev": "Unlicensed / Unknown",
+  "genre": "Unlicensed / Unknown",
+  "hook_en": "An obscure unofficial Mega Drive cartridge preserved in retro ROM archives under a curious translated title.",
+  "hook_pt": "Um obscuro cartucho não oficial de Mega Drive preservado em arquivos retrô sob um título traduzido curioso.",
+  "id": "sega_coquettish_wolf",
+  "player_en": "Rarely played outside dedicated preservationists documenting Taiwanese and Chinese gray-market Sega releases.",
+  "player_pt": "Raramente jogado fora do círculo de preservadores que documentam lançamentos paralelos taiwaneses e chineses do Mega Drive.",
+  "pub": "Unlicensed",
+  "reception_en": "Has no mainstream critical record, surviving mainly as an unverified curiosity in multi-system ROM catalogs.",
+  "reception_pt": "Não possui registro crítico na imprensa tradicional, sobrevivendo apenas como curiosidade em catálogos de preservação de ROMs.",
+  "sources": "Retro catalog records",
+  "story_en": "Coquettish wolf appears in Sega Mega Drive preservation lists as an obscure, unlicensed Asia-region release whose English title stems from a literal translation of its Chinese name. Little verifiable documentation exists regarding its original studio or commercial distribution.",
+  "story_pt": "Coquettish wolf aparece em listas de preservação do Mega Drive como um lançamento asiático obscuro e não licenciado cujo nome em inglês vem de uma tradução literal do chinês. Quase não há documentação verificável sobre seu estúdio original ou distribuição comercial.",
+  "trivia_en": "Many Taiwanese and Chinese unlicensed Mega Drive titles only entered Western databases years later through rough machine-translated titles.",
+  "trivia_pt": "Muitos jogos não licenciados taiwaneses e chineses do Mega Drive só entraram em bancos de dados ocidentais anos depois com títulos traduzidos literalmente.",
+  "x_to_y": [
+    {
+      "game": "Beggar Prince",
+      "reason_en": "A far better-documented Taiwanese Mega Drive original that later received an official English localization.",
+      "reason_pt": "Um título original taiwanês de Mega Drive muito mais documentado, que depois ganhou tradução oficial em inglês.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Yang Warrior Family",
+      "reason_en": "Another example from the unlicensed Chinese-language Mega Drive library preserved by collectors.",
+      "reason_pt": "Outro representante da biblioteca chinesa não licenciada de Mega Drive preservada por colecionadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Coquettish wolf",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

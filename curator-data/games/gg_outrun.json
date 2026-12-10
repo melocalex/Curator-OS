@@ -1,0 +1,36 @@
+{
+  "dev": "SEGA",
+  "genre": "Racing",
+  "hook_en": "Drop the top, pick your chiptune track, and race branching sunlit highways in Yu Suzuki's pocket classic.",
+  "hook_pt": "Abaixe a capota, escolha a faixa em chiptune e acelere por rodovias ensolaradas neste clássico de bolso de Yu Suzuki.",
+  "id": "gg_outrun",
+  "player_en": "Retro gamers love cruising to 8-bit renditions of Magical Sound Shower and Passing Breeze, praising the snappy sense of speed and Gear-to-Gear head-to-head link racing.",
+  "player_pt": "Jogadores retrô adoram acelerar ao som de versões 8-bit de Magical Sound Shower e Passing Breeze, elogiando a sensação de velocidade e o modo duelo via cabo link.",
+  "pub": "SEGA",
+  "reception_en": "Praised at launch as an upbeat, faithful handheld translation of Sega's 1986 arcade icon, capturing the breezy California vibe and branching five-goal structure on a pocket LCD.",
+  "reception_pt": "Elogiado no lançamento como uma tradução portátil fiel e vibrante do ícone de fliperama de 1986 da Sega, capturando o clima californiano e as cinco rotas finais na tela portátil.",
+  "sources": "Libretro DB · Wikipedia (Out Run) · Wikipedia PT",
+  "story_en": "Yu Suzuki and Sega-AM2 redefined arcade \"driving\" games in 1986 with Out Run, and Sega brought the sun-soaked convertible cruise to the Game Gear in 1991. Players weave through coastal palms, stone arches, and desert curves before the timer expires, choosing left or right forks at each checkpoint toward five possible endings. Even in 8-bit form, the essential ritual remains: tuning the car radio between Hiroshi Kawaguchi's immortal driving anthems before hitting the gas.",
+  "story_pt": "Yu Suzuki e a Sega-AM2 redefiniram os jogos de \"direção\" nos fliperamas em 1986 com Out Run, e a Sega levou esse passeio ensolarado ao Game Gear em 1991. O jogador desvia do trânsito por praias, arcos de pedra e desertos contra o relógio, escolhendo bifurcações à esquerda ou à direita rumo a cinco finais diferentes. Mesmo em 8-bit, o ritual clássico permanece intacto: sintonizar o rádio do conversível nos hinos imortais de Hiroshi Kawaguchi antes de pisar fundo.",
+  "trivia_en": "The Game Gear port lets two players connect via the Gear-to-Gear Link Cable for simultaneous multiplayer races—an arcade luxury the Master System version never had.",
+  "trivia_pt": "A versão de Game Gear permite conectar dois aparelhos com o cabo Gear-to-Gear para corridas simultâneas — um luxo que nem a edição de Master System oferecia.",
+  "x_to_y": [
+    {
+      "game": "Space Harrier (Game Gear)",
+      "reason_en": "Another early-1990s handheld port of a Yu Suzuki Sega super-scaler arcade legend.",
+      "reason_pt": "Outro porte portátil do início dos anos 90 de um clássico arcade lendário de Yu Suzuki.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "OutRun (Arcade)",
+      "reason_en": "The groundbreaking 1986 hydraulic coin-op original with silky-smooth sprite scaling.",
+      "reason_pt": "O revolucionário fliperama hidráulico de 1986 com escala de sprites ultrafluida.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "OutRun",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

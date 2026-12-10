@@ -1,0 +1,42 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Beat'em Up",
+  "hook_en": "Step into Jack Slater's boots in a punchy side-scrolling brawler blending explosive movie action with car chases.",
+  "hook_pt": "Entre na pele de Jack Slater em um beat 'em up explosivo que mistura pancadaria nas ruas e perseguições de carro.",
+  "id": "snes_last_action_hero",
+  "player_en": "Retro players treat it as a nostalgic 90s licensed curiosity, appreciating the music and driving stages even while calling out stiff hit detection.",
+  "player_pt": "Jogadores retrô encaram o título como uma curiosidade nostálgica dos anos 90, elogiando as fases de carro e a trilha sonora, apesar das colisões imprecisas.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Reviews at release were generally unfavorable, criticizing sluggish combat, repetitive enemies, and unforgiving difficulty typical of rushed movie tie-ins.",
+  "reception_pt": "A recepção da época foi majoritariamente negativa, criticando o combate travado, inimigos repetitivos e dificuldade punitiva típica de adaptações apressadas de cinema.",
+  "sources": "Libretro DB · Wikipedia (Last Action Hero (video game))",
+  "story_en": "Developed by British studio Bits Studios and published by Sony Imagesoft in 1993, Last Action Hero adapts Arnold Schwarzenegger's satirical action film for the 16-bit era. Players control fictional cop Jack Slater across six stages that alternate between street brawling and overhead driving segments. Unlike the film's self-aware humor, the SNES game plays out as a straightforward, tough-as-nails arcade brawler.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Bits Studios e publicado pela Sony Imagesoft em 1993, Last Action Hero adapta o filme satírico estrelado por Arnold Schwarzenegger para os 16 bits. Você controla o policial Jack Slater em seis fases que alternam entre brigas de rua laterais e perseguições automotivas vistas de cima. Diferente do humor metalinguístico do longa, o jogo aposta em uma ação direta e bem desafiadora.",
+  "trivia_en": "The SNES cartridge shares virtually the same game design as the Sega Genesis version, whereas the Amiga edition was a completely separate game built by The Dome.",
+  "trivia_pt": "A versão de SNES compartilha praticamente o mesmo projeto da edição de Mega Drive, enquanto a versão de Amiga foi um jogo totalmente diferente criado pelo estúdio The Dome.",
+  "x_to_y": [
+    {
+      "game": "True Lies",
+      "reason_en": "A much stronger Schwarzenegger movie adaptation on SNES featuring sharp top-down gunplay.",
+      "reason_pt": "Uma adaptação muito mais polida de outro filme de Schwarzenegger no SNES, com ótima ação vista de cima.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cliffhanger",
+      "reason_en": "Another 1993 Sony Imagesoft licensed action-brawler based on a blockbuster action film.",
+      "reason_pt": "Outro jogo de ação licenciado de 1993 da Sony Imagesoft baseado em um grande filme de ação.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Final Fight",
+      "reason_en": "The gold-standard SNES street brawler if you want crisp, responsive side-scrolling combat.",
+      "reason_pt": "A referência máxima de pancadaria lateral no SNES para quem busca combate ágil e preciso.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Last Action Hero",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

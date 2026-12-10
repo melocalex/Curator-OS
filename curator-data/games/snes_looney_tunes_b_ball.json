@@ -1,0 +1,42 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Dunk with Bugs, Daffy, and Tasmanian Devil using wacky ACME power-ups in this energetic 2-on-2 arcade hoops showdown.",
+  "hook_pt": "Enterre com Pernalonga, Patolino e Taz usando itens malucos da Acme nesta disputa de basquete arcade 2 contra 2.",
+  "id": "snes_looney_tunes_b_ball",
+  "player_en": "Multiplayer fans remember it fondly as a playful NBA Jam alternative, praising character-specific super dunks and sneaky Acme fouls.",
+  "player_pt": "Fãs de multiplayer lembram com carinho dessa alternativa divertida a NBA Jam, elogiando enterradas especiais e trapaças da Acme em quadra.",
+  "pub": "Sunsoft",
+  "reception_en": "Critics enjoyed its brisk arcade pacing, colorful cartoon presentation, and couch-multiplayer laughs, even if mechanics felt lighter than NBA Jam.",
+  "reception_pt": "A imprensa destacou o ritmo ágil de arcade, o visual fiel aos desenhos e a diversão no sofá, ainda que a profundidade fosse menor que a de NBA Jam.",
+  "sources": "Libretro DB · Wikipedia (Looney Tunes B-Ball)",
+  "story_en": "Developed by Sculptured Software and released by Sunsoft in 1995, Looney Tunes B-Ball brings eight classic Warner Bros. icons onto the hardwood in wild 2-on-2 matches. Alongside fast arcade passes and slam dunks, teams collect gems to purchase Acme gadgets—like pies, anvils, bombs, and springs—mid-game to sabotage rivals. Supporting up to four players via the Super Multitap, it turns basketball into pure cartoon slapstick.",
+  "story_pt": "Desenvolvido pela Sculptured Software e lançado pela Sunsoft em 1995, Looney Tunes B-Ball coloca oito ícones da Warner Bros. em partidas frenéticas de basquete 2 contra 2. Além de passes rápidos e enterradas, os times coletam gemas para comprar truques da Acme — como tortas, bigornas, bombas e molas — e sabotar os rivais no meio do jogo. Com suporte para até quatro jogadores via Super Multitap, transforma a quadra em pura comédia pastelão.",
+  "trivia_en": "Each character features a unique Looney Tunes signature shot, such as Taz spinning into a tornado dunk or Marvin the Martian firing from orbit.",
+  "trivia_pt": "Cada personagem possui uma jogada especial exclusiva, como Taz virando um tornado até a cesta ou Marvin, o Marciano, arremessando com tecnologia espacial.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam Tournament Edition",
+      "reason_en": "The quintessential 2-on-2 arcade basketball hit that inspired Looney Tunes B-Ball's fast format.",
+      "reason_pt": "O grande ícone do basquete arcade 2 contra 2 que inspirou o formato ágil de Looney Tunes B-Ball.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Wacky Sports Challenge",
+      "reason_en": "Another lighthearted Warner Bros. 4-player SNES sports party full of cartoon sabotage.",
+      "reason_pt": "Outra festa esportiva da Warner no SNES para até 4 jogadores cheia de trapaças cartunescas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Barkley Shut Up and Jam!",
+      "reason_en": "Offers rugged 2-on-2 streetball action on SNES without the Acme cartoon weaponry.",
+      "reason_pt": "Oferece basquete de rua 2 contra 2 no SNES para quem prefere disputas diretas sem itens malucos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Looney Tunes B-Ball",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Sega",
+  "genre": "Action-Adventure",
+  "hook_en": "Investigate occult mysteries and battle grotesque demons with spirit fire in this rare blend of adventure menus and 2D action!",
+  "hook_pt": "Investigue mistérios ocultos e enfrente demônios com fogo espiritual nessa rara mistura de aventura em menus e ação 2D!",
+  "id": "SMS_the_peacock_king",
+  "player_en": "Cult retro RPG fans treasure Kujaku Ō (known in the West as SpellCaster) for its eerie demon art, branching clues, and spooky soundtrack.",
+  "player_pt": "Fãs de RPGs cult valorizam Kujaku Ō (lançado aqui como SpellCaster) pela arte demoníaca sombria, pistas investigativas e trilha envolvente.",
+  "pub": "Sega",
+  "reception_en": "Admired for blending Japanese graphic-adventure storytelling with side-scrolling magic combat, standing out as one of Sega's darkest 8-bit quests.",
+  "reception_pt": "Admirado por unir narrativa japonesa de investigação com ação lateral mágica, destacando-se como uma das jornadas mais sombrias dos 8-bits.",
+  "sources": "Curator OS Catalog Archive · Sega Japan 8-Bit Release (Kujaku Ō / SpellCaster)",
+  "story_en": "Released in Japan in 1988 as Kujaku Ō (literally The Peacock King) based on Makoto Ogino's hit occult manga, this Sega Master System classic came West in 1989 as SpellCaster. Players guide young mystic Kane between menu-driven investigation scenes and tense side-scrolling action stages, casting fireballs and spirit spells against undead guardians.",
+  "story_pt": "Lançado no Japão em 1988 como Kujaku Ō (literalmente O Rei Pavão) com base no mangá ocultista de Makoto Ogino, este clássico do Master System chegou ao Ocidente em 1989 como SpellCaster. O jogador alterna cenas de investigação em menus e fases intensas de ação lateral usando bolas de fogo e magias espirituais contra demônios.",
+  "trivia_en": "Sega later made a completely different sequel on Mega Drive/Genesis—Mystic Defender—which kept the original Japanese Kujaku Ō 2 name!",
+  "trivia_pt": "A Sega lançou depois uma sequência totalmente diferente no Mega Drive chamada Mystic Defender, que no Japão mantinha o nome Kujaku Ō 2!",
+  "x_to_y": [
+    {
+      "game": "SpellCaster (SMS)",
+      "reason_en": "The official Western localization of The Peacock King with English adventure menus.",
+      "reason_pt": "A localização ocidental oficial de The Peacock King com os menus traduzidos para o inglês.",
+      "type": "series"
+    },
+    {
+      "game": "Kenseiden (SMS)",
+      "reason_en": "Shares dark Japanese demonic folklore and intense side-scrolling 8-bit sword combat.",
+      "reason_pt": "Compartilha o folclore demoníaco japonês sombrio e o combate lateral intenso nos 8-bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Phantasy Star (SMS)",
+      "reason_en": "Sega's flagship 8-bit story-driven RPG for players seeking deep narrative mystery.",
+      "reason_pt": "O maior RPG narrativo da Sega nos 8-bits para quem procura mistério e história profunda.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1988",
+  "title": "The Peacock King",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

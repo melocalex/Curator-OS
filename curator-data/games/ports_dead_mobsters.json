@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Blast through crime-ridden streets in a compact homebrew shooter port built for portable pick-up-and-play action.",
+  "hook_pt": "Abra caminho a tiros por ruas dominadas pelo crime em um porte homebrew compacto feito para ação rápida no portátil.",
+  "id": "ports_dead_mobsters",
+  "player_en": "Players browsing handheld port packs treat it as a straightforward arcade time-killer when looking for quick gunplay outside console ROMs.",
+  "player_pt": "Jogadores que exploram pacotes de portes portáteis o encaram como um passatempo arcade direto para tiroteios rápidos fora dos emuladores tradicionais.",
+  "pub": "Homebrew Port",
+  "reception_en": "An underground community port with little mainstream coverage, serving mainly as an extra native action title in retro handheld distributions.",
+  "reception_pt": "Um porte comunitário alternativo sem grande cobertura da mídia tradicional, servindo sobretudo como título nativo extra de ação em sistemas portáteis retrô.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "Dead Mobsters appears in retro handheld and Linux homebrew port collections as a fast, gritty gangland shooter. Compiled to run natively on low-spec portable screens, it reflects the DIY homebrew spirit of adapting small indie shooters for pocket gaming.",
+  "story_pt": "Dead Mobsters aparece em coleções de portes homebrew para portáteis retrô e Linux como um jogo de tiro ágil com temática de gângsteres. Compilado para rodar nativamente em telas portáteis modestas, reflete o espírito \"faça você mesmo\" de adaptar pequenos jogos de tiro independentes para o bolso.",
+  "trivia_en": "Many titles in community port packs like Dead Mobsters were adapted by hobbyists specifically to map mouse-and-keyboard controls onto handheld face buttons.",
+  "trivia_pt": "Vários títulos em pacotes comunitários como Dead Mobsters foram adaptados por entusiastas justamente para mapear controles de teclado e mouse nos botões de portáteis.",
+  "x_to_y": [
+    {
+      "game": "SDL Zombies",
+      "reason_en": "Another compact, community-ported handheld survival shooter for quick arcade sessions.",
+      "reason_pt": "Outro jogo de tiro e sobrevivência compacto portado pela comunidade para sessões rápidas de arcade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zombie Attack",
+      "reason_en": "Fast, no-frills homebrew shooting action tailored for the same portable port ecosystem.",
+      "reason_pt": "Ação de tiro homebrew direta e sem rodeios feita para o mesmo ecossistema de portes portáteis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Dead Mobsters",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "David A. Palmer Productions",
+  "genre": "Platform",
+  "hook_en": "The wisecracking gecko leaps off 3D TVs into vibrant 2D Game Boy Color parodies of horror, sci-fi, and spy flicks.",
+  "hook_pt": "O lagarto sarcástico sai das TVs 3D para paródias 2D vibrantes de filmes de terror, ficção científica e espionagem no GBC.",
+  "id": "gb_gex_enter_the_gecko",
+  "player_en": "Mascot platformer fans enjoy the tongue-in-cheek movie-channel themes, tail-whipping moves, and snappy GBC color palette.",
+  "player_pt": "Fãs de mascotes dos anos 90 curtem os canais temáticos cheios de paródias, golpes com a cauda e a paleta vibrante do Game Boy Color.",
+  "pub": "Crave Entertainment",
+  "reception_en": "Critics noted the GBC version couldn't match the PlayStation and N64 originals' 3D scale or full voice acting, viewing it as a modest 2D companion.",
+  "reception_pt": "A crítica apontou que a edição de GBC não igualava a escala 3D nem as dublagens do PlayStation e N64, vendo-a como uma companhia 2D mais simples.",
+  "release_date": "1998-12-01",
+  "sources": "Wikipedia (Gex: Enter the Gecko)",
+  "story_en": "While Crystal Dynamics took Gex into full 3D on PlayStation and Nintendo 64 in 1998, David A. Palmer Productions translated the TV-obsessed gecko into a 2D side-scroller for Game Boy Color. Tasked by secret agents to stop Rez once again, Gex hops through Scream TV, Kung Fu Theater, and Circuit Central collecting remotes to unlock new channels. His tongue-lash, wall-climbing suction pads, and tail bounce carry cleanly over into 8-bit form.",
+  "story_pt": "Enquanto a Crystal Dynamics levou Gex ao 3D completo no PlayStation e Nintendo 64 em 1998, a David A. Palmer Productions adaptou o lagarto viciado em TV para um jogo 2D de rolagem lateral no Game Boy Color. Recrutado por agentes secretos para deter Rez mais uma vez, Gex salta por canais como Scream TV e Kung Fu Theater coletando controles remotos. Seu chicote de cauda, a língua para pegar itens e a escalada nas paredes marcam presença nos 8 bits.",
+  "trivia_en": "Before going 3D in Enter the Gecko, Gex debuted as a 2D platformer on the 3DO in 1995—making this GBC adaptation a full-circle return to side-scrolling roots.",
+  "trivia_pt": "Antes de migrar para o 3D em Enter the Gecko, Gex estreou justamente como jogo de plataforma 2D no 3DO em 1995 — fazendo esta edição de GBC fechar um ciclo de volta às origens.",
+  "x_to_y": [
+    {
+      "game": "Gex 3: Deep Pocket Gecko",
+      "reason_en": "Follows up on Game Boy Color with sharper sprites and fresh movie-channel parodies.",
+      "reason_pt": "Dá sequência no Game Boy Color com sprites mais caprichados e novas paródias de cinema.",
+      "type": "series"
+    },
+    {
+      "game": "Earthworm Jim: Menace 2 the Galaxy",
+      "reason_en": "Built by the same GBC developer with a very similar colorful mascot-platformer feel.",
+      "reason_pt": "Feito pelo mesmo estúdio no GBC com clima colorido e energia de mascote bastante parecidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Gex - Enter the Gecko",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

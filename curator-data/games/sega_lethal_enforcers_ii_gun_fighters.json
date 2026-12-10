@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Light Gun Shooter / Shoot 'em Up",
+  "hook_en": "Ride into the Old West with your light gun to gun down bandits in saloons, trains, and canyons!",
+  "hook_pt": "Cavalgue rumo ao Velho Oeste com a pistola em punho para deter bandidos em trens, saloons e cânions!",
+  "id": "sega_lethal_enforcers_ii_gun_fighters",
+  "player_en": "CRT light-gun fans appreciate its lively Wild West set pieces, weapon pickups, and fast two-player frontier shootouts.",
+  "player_pt": "Fãs de pistolas em TVs de tubo curtem os tiroteios em cenários do Velho Oeste, novas armas e o modo cooperativo agitado.",
+  "pub": "Konami",
+  "reception_en": "Enjoyed as a brisk, faithful arcade light-gun sequel with charming Western themes, though critics noted the formula changed little beyond its new setting and weapons.",
+  "reception_pt": "Bem visto como uma continuação ágil e fiel ao fliperama com ótima temática de faroeste, embora críticos tenham notado poucas novidades além do cenário e arsenal.",
+  "sources": "Libretro DB · Wikipedia (Lethal Enforcers II: Gun Fighters)",
+  "story_en": "Serving as an Old West prequel to the 1992 arcade hit, Lethal Enforcers II: Gun Fighters shifts from city crime to stagecoach holdups, bank heists, and runaway train ambushes. Using Konami's Justifier light gun on Genesis or Sega CD, players wield six-shooters, rifles, and Gatling guns against digitized frontier outlaws.",
+  "story_pt": "Funcionando como prequela no Velho Oeste para o sucesso de 1992, Lethal Enforcers II: Gun Fighters troca a polícia urbana por assaltos a diligências, bancos e trens em movimento. Compatível com a pistola Justifier no Mega Drive e Sega CD, o jogador usa revólveres, rifles e metralhadoras contra foras da lei digitalizados.",
+  "trivia_en": "In Japan, the game was subtitled The Western, and its home ports supported linking a second pink Justifier gun for two-player co-op.",
+  "trivia_pt": "No Japão, o título recebeu o subtítulo The Western, e as versões caseiras permitiam conectar uma segunda pistola Justifier rosa para jogar em dupla.",
+  "x_to_y": [
+    {
+      "game": "Lethal Enforcers",
+      "reason_en": "The original modern-day police light-gun blockbuster that kicked off the series.",
+      "reason_pt": "O sucesso policial original que inaugurou a série nos fliperamas e consoles.",
+      "type": "series"
+    },
+    {
+      "game": "Sunset Riders",
+      "reason_en": "Konami's quintessential 16-bit Old West run-and-gun action hit on the Mega Drive.",
+      "reason_pt": "O clássico definitivo de ação no Velho Oeste da Konami para o Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Lethal Enforcers II - Gun Fighters",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

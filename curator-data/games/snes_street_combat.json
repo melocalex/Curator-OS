@@ -1,0 +1,36 @@
+{
+  "dev": "NCS Corporation",
+  "genre": "Action",
+  "hook_en": "Battle bizarre martial artists and mechanical oddities in a wildly localized SNES fighter turned sci-fi tournament.",
+  "hook_pt": "Enfrente lutadores excêntricos e criaturas mecânicas em um jogo de luta do SNES transformado por uma localização maluca.",
+  "id": "snes_street_combat",
+  "player_en": "Retro fans know Street Combat as a charmingly bizarre localization curiosity—famous for replacing a beloved Japanese anime license with generic Western sci-fi heroes.",
+  "player_pt": "Jogadores retrô conhecem Street Combat como uma curiosidade bizarra de localização — famosa por trocar uma querida licença de anime japonês por heróis genéricos de ficção científica.",
+  "pub": "Irem",
+  "reception_en": "Critics in 1993 found it a serviceable early SNES fighter with quirky characters, though visibly outgunned by Capcom's Street Fighter II in depth and responsiveness.",
+  "reception_pt": "A crítica em 1993 o considerou um jogo de luta razoável de início de geração com personagens excêntricos, mas claramente atrás de Street Fighter II em profundidade e resposta.",
+  "sources": "Libretro DB · Wikipedia (Street Combat)",
+  "story_en": "Developed by NCS Corporation and published in North America by Irem in 1993, Street Combat began life in Japan as Ranma ½: Neighborhood Combat, based on Rumiko Takahashi's hit manga and anime. To avoid paying Western licensing fees, Irem stripped out Ranma and the cast, redrawing sprites into a new tournament about scientist Steven fighting terrorists and cyborgs. Gameplay retains the original's one-on-one bouts, special moves, and weapon-wielding bosses.",
+  "story_pt": "Desenvolvido pela NCS Corporation e publicado na América do Norte pela Irem em 1993, Street Combat nasceu no Japão como Ranma ½: Neighborhood Combat, baseado no famoso mangá de Rumiko Takahashi. Para evitar custos extras de licenciamento no Ocidente, a Irem removeu Ranma e todo o elenco, redesenhando os sprites para um torneio envolvendo o cientista Steven contra terroristas e ciborgues. A jogabilidade manteve os duelos um contra um, golpes especiais e chefes armados do original.",
+  "trivia_en": "Genma Saotome's iconic panda form was famously repainted into a robotic 'Cyborg' bear-like beast named G.I. Jim in the Western overhaul.",
+  "trivia_pt": "A famosa forma de panda de Genma Saotome foi repintada na versão ocidental para virar um lutador robótico chamado G.I. Jim.",
+  "x_to_y": [
+    {
+      "game": "Ranma ½: Hard Battle",
+      "reason_en": "A later SNES Ranma ½ fighter that actually kept its original anime cast intact in the West.",
+      "reason_pt": "Um jogo posterior de Ranma ½ no SNES que finalmente manteve o elenco original do anime no Ocidente.",
+      "type": "series"
+    },
+    {
+      "game": "World Heroes",
+      "reason_en": "Another quirky, character-driven 16-bit SNES fighter riding the early-1990s tournament wave.",
+      "reason_pt": "Outro jogo de luta excêntrico nos 16 bits do SNES da onda de torneios do início dos anos 1990.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Street Combat",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

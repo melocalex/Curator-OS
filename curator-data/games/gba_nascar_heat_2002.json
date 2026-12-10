@@ -1,0 +1,36 @@
+{
+  "dev": "Crawfish Interactive",
+  "genre": "Racing",
+  "hook_en": "Draft past rivals at blistering speeds across real NASCAR ovals in a surprisingly smooth Mode-7-style GBA racer.",
+  "hook_pt": "Pegue o vácuo e ultrapasse rivais em alta velocidade nos ovais oficiais da NASCAR em um racer ágil no GBA.",
+  "id": "gba_nascar_heat_2002",
+  "player_en": "Handheld racing fans appreciate Crawfish Interactive's technical polish, smooth frame rate, and faithful track roster for 2002.",
+  "player_pt": "Fãs de corrida portátil valorizam o capricho técnico da Crawfish Interactive, a boa fluidez e a lista fiel de pistas oficiais.",
+  "pub": "Infogrames",
+  "reception_en": "Generally seen as a solid portable stock-car racer, commended for squeezing convincing pseudo-3D track scaling out of the GBA.",
+  "reception_pt": "Recebido como um sólido jogo portátil de stock car, elogiado por extrair uma convincente sensação pseudo-3D do hardware do GBA.",
+  "sources": "Libretro DB · Wikipedia (NASCAR Heat 2002)",
+  "story_en": "While Monster Games built the console editions of NASCAR Heat 2002, respected handheld studio Crawfish Interactive crafted this dedicated GBA version for Infogrames. Featuring licensed drivers, stock-car drafting, and 19 official tracks across the series, it delivered competitive oval racing on the go.",
+  "story_pt": "Enquanto as versões de mesa ficavam a cargo da Monster Games, o respeitado estúdio portátil Crawfish Interactive desenvolveu esta edição própria de GBA para a Infogrames. Com pilotos licenciados, mecânica de vácuo e circuitos oficiais, o título entregou disputas competitivas em ovais no portátil.",
+  "trivia_en": "Crawfish Interactive built a strong reputation on GBA for squeezing impressive pseudo-3D scaling engines onto Nintendo's 32-bit handheld.",
+  "trivia_pt": "A Crawfish Interactive ganhou fama no GBA por criar motores gráficos pseudo-3D impressionantes para o portátil de 32 bits.",
+  "x_to_y": [
+    {
+      "game": "V-Rally 3",
+      "reason_en": "Another showcase of ambitious 3D-style racing engineering on the GBA.",
+      "reason_pt": "Outro grande exemplo de engenharia de corrida com visual 3D avançado no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-Zero: Maximum Velocity",
+      "reason_en": "Delivers ultra-smooth Mode-7-style cornering and high-speed drafting on GBA.",
+      "reason_pt": "Traz curvas fluidas em estilo Mode-7 e corrida de alta velocidade no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "NASCAR Heat 2002",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

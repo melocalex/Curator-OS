@@ -1,0 +1,36 @@
+{
+  "dev": "Virtucraft",
+  "genre": "Simulation",
+  "hook_en": "Lock missiles onto bogeys and tear through clouds in Virtucraft's Mode-7-style GBA Tomcat combat port.",
+  "hook_pt": "Trave mísseis nos alvos e rasgue as nuvens nesta conversão de combate aéreo estilo Mode 7 da Virtucraft no GBA.",
+  "id": "gba_f_14_tomcat",
+  "player_en": "Flight-action fans appreciate its smooth Mode-7-like ground scrolling and accessible arcade dogfights, even if mission variety is lean.",
+  "player_pt": "Fãs de combate aéreo elogiam a rolagem fluida de terreno estilo Mode 7 e os dogfights acessíveis, mesmo com pouca variedade de missões.",
+  "pub": "Majesco / THQ",
+  "reception_en": "Critics viewed it as a competent, no-frills arcade flight shooter that showed off early GBA scaling effects despite repetitive mission loops.",
+  "reception_pt": "A crítica o viu como um jogo de combate aéreo competente e direto ao ponto, que exibia bons efeitos de escala no início do GBA apesar de missões repetitivas.",
+  "sources": "Libretro DB · Wikipedia (F-14 Tomcat (video game))",
+  "story_en": "Developed by Virtucraft and released in 2001, F-14 Tomcat is an enhanced Game Boy Advance port of the SNES combat flight game Turn and Burn: No-Fly Zone. Players pilot the iconic twin-tail naval fighter from a cockpit view, banking over scrolling terrain to intercept enemy squadrons with machine guns and heat-seeking missiles.",
+  "story_pt": "Desenvolvido pela Virtucraft e lançado em 2001, F-14 Tomcat é uma conversão aprimorada para Game Boy Advance do clássico de SNES Turn and Burn: No-Fly Zone. O jogador assume o controle do famoso caça naval pela visão do cockpit, inclinando sobre o terreno em movimento para abater esquadrões inimigos com metralhadoras e mísseis.",
+  "trivia_en": "Virtucraft reused this exact GBA flight engine for two follow-up military air combat titles: Super Hornet F/A 18F and F24: Stealth Fighter.",
+  "trivia_pt": "A Virtucraft reutilizou exatamente o mesmo motor gráfico de voo do GBA em dois títulos seguintes: Super Hornet F/A 18F e F24: Stealth Fighter.",
+  "x_to_y": [
+    {
+      "game": "F24: Stealth Fighter",
+      "reason_en": "Built by Virtucraft on the exact same GBA flight-combat engine.",
+      "reason_pt": "Desenvolvido pela Virtucraft exatamente sobre o mesmo motor de combate aéreo no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gun: Firestorm Advance",
+      "reason_en": "If you want more fast-paced arcade jet combat and missile locks on the Game Boy Advance.",
+      "reason_pt": "Para quem quer mais combate aéreo arcade com caças e travamento de mísseis no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "F-14 Tomcat",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

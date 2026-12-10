@@ -1,0 +1,36 @@
+{
+  "dev": "Vectordean / Millennium Interactive",
+  "genre": "Platform",
+  "hook_en": "Europe's beloved RoboCod adventure lets our armored mudskipper stretch across toy factories and sweets-filled stages on SNES.",
+  "hook_pt": "A adorada aventura europeia RoboCod coloca o peixe-espião blindado para esticar o corpo por fábricas de brinquedos e doces no SNES.",
+  "id": "snes_super_james_pond_ii",
+  "player_en": "PAL-region players look back fondly on its sprawling secret-packed levels, festive toy aesthetic, and quirky European 16-bit charm.",
+  "player_pt": "Jogadores da região PAL guardam boas lembranças das fases gigantes cheias de segredos, do visual festivo de loja de brinquedos e do charme europeu dos 16 bits.",
+  "pub": "Ocean",
+  "reception_en": "Well received in European magazines for huge stages, bright graphics, and responsive stretching controls, standing tall among Ocean's SNES catalog.",
+  "reception_pt": "Bem avaliado em revistas europeias pelas fases enormes, gráficos alegres e controles responsivos ao esticar o personagem, destacando-se no catálogo da Ocean no SNES.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Super James Pond II is the European Super NES release title for James Pond 2: Codename: RoboCod, retaining the sequel numbering from the original Amiga and Mega Drive releases. Players guide the cybernetically upgraded aquatic agent through sweet shops, bath lands, and toy castles, collecting items and stomping wind-up enemies.",
+  "story_pt": "Super James Pond II é o título europeu no Super Nintendo para James Pond 2: Codename: RoboCod, preservando a numeração da sequência original de Amiga e Mega Drive. O jogador guia o agente aquático cibernético por lojas de doces, banheiras gigantes e castelos de brinquedo, coletando itens e esmagando inimigos à corda.",
+  "trivia_en": "Because the first James Pond game never came out on SNES, North America dropped the 'II' and titled the cartridge simply Super James Pond.",
+  "trivia_pt": "Como o primeiro James Pond nunca saiu para o SNES, a América do Norte removeu o 'II' do título e lançou o cartucho apenas como Super James Pond.",
+  "x_to_y": [
+    {
+      "game": "Super James Pond",
+      "reason_en": "The North American release of this exact same SNES RoboCod platformer.",
+      "reason_pt": "A edição norte-americana exatamente deste mesmo jogo de plataforma RoboCod no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Zool: Ninja of the Nth Dimension",
+      "reason_en": "Another brisk, candy-colored European Amiga-to-SNES 16-bit platforming mascot hit.",
+      "reason_pt": "Outro mascote europeu colorido nascido no Amiga que levou ação acelerada aos 16 bits do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super James Pond II",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Hit the court as Bugs Bunny and crew in the European edition of Sunsoft's chaotic 2-on-2 Acme-powered basketball game.",
+  "hook_pt": "Entre em quadra com o Pernalonga e sua turma na edição europeia do caótico basquete arcade 2 contra 2 da Sunsoft.",
+  "id": "snes_looney_tunes_basketball",
+  "player_en": "European players recall it as a staple rental-night party game, especially with a Multitap for four-player cartoon mayhem.",
+  "player_pt": "Jogadores lembram com carinho das jogatinas em grupo nas locadoras, principalmente com o Multitap para quatro pessoas.",
+  "pub": "Sunsoft",
+  "reception_en": "Received warmly in PAL territories as an accessible, comedic alternative to serious sports sims, bolstered by vibrant sprites and four-player support.",
+  "reception_pt": "Bem recebido no mercado europeu como uma alternativa acessível e cômica aos simuladores sérios, com sprites vibrantes e suporte a quatro jogadores.",
+  "sources": "Libretro DB · Wikipedia (Looney Tunes B-Ball)",
+  "story_en": "Released in Europe under the full name Looney Tunes Basketball (known as Looney Tunes B-Ball in North America), this 1995 Sculptured Software title pairs arcade hoops with Warner Bros. slapstick. Players draft duos from Bugs Bunny, Daffy Duck, Sylvester, Taz, Yosemite Sam, Elmer Fudd, Wile E. Coyote, and Marvin the Martian. Buying Acme contraptions mid-match lets you drop anvils or freeze opponents right at the rim.",
+  "story_pt": "Lançado na Europa com o nome completo Looney Tunes Basketball (e como Looney Tunes B-Ball na América do Norte), este título de 1995 da Sculptured Software une basquete arcade e humor pastelão. Você monta duplas entre Pernalonga, Patolino, Frajola, Taz, Eufrazino, Hortelino, Coiote e Marvin, o Marciano. Comprar apetrechos da Acme durante o jogo permite derrubar bigornas ou atrapalhar arremessos perto do aro.",
+  "trivia_en": "The European title swapped the North American slang 'B-Ball' for 'Basketball' to keep the sport immediately recognizable on PAL store shelves.",
+  "trivia_pt": "Na versão europeia, a gíria americana 'B-Ball' foi trocada por 'Basketball' para deixar o esporte imediatamente claro nas prateleiras das lojas PAL.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam Tournament Edition",
+      "reason_en": "Delivers the tightest 2-on-2 arcade basketball mechanics of the 16-bit era.",
+      "reason_pt": "Entrega a jogabilidade mais afiada de basquete arcade 2 contra 2 da era 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Wacky Sports Challenge",
+      "reason_en": "Konami's multiplayer SNES sports compilation bursting with Warner cartoon humor.",
+      "reason_pt": "Coletânea esportiva multiplayer da Konami no SNES transbordando humor dos desenhos da Warner.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Looney Tunes B-Ball",
+      "reason_en": "The North American counterpart of the exact same 2-on-2 cartoon basketball showdown.",
+      "reason_pt": "A edição norte-americana exatamente do mesmo jogo de basquete dos Looney Tunes.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Looney Tunes Basketball",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

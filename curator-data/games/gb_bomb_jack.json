@@ -1,0 +1,42 @@
+{
+  "dev": "Bit Managers / Tehkan",
+  "genre": "Platform",
+  "hook_en": "Leap across iconic landmarks in a pocket-sized race to defuse ticking bombs before chaos erupts.",
+  "hook_pt": "Salte por cenários icônicos em uma corrida portátil para desarmar bombas antes que o caos tome conta.",
+  "id": "gb_bomb_jack",
+  "player_en": "Fans praise the tight floating-jump controls and the addictive risk-reward push of grabbing lit bombs in order for huge score multipliers.",
+  "player_pt": "Os fãs elogiam os controles precisos de salto flutuante e a mecânica viciante de risco e recompensa ao coletar bombas acesas na ordem certa para multiplicar pontos.",
+  "pub": "Infogrames",
+  "reception_en": "European handheld magazines welcomed this faithful portable conversion of Tehkan's arcade hit, highlighting its brisk arcade pacing on the Game Boy screen.",
+  "reception_pt": "Revistas europeias de portáteis receberam bem esta conversão fiel do sucesso de arcade da Tehkan, destacando o ritmo ágil na tela do Game Boy.",
+  "sources": "Libretro DB · Wikipedia (Bomb Jack)",
+  "story_en": "Originally created by Tehkan as a 1984 arcade hit, Bomb Jack tasks players with collecting scattered bombs across single-screen stages while dodging mechanical enemies. This 1992 European Game Boy conversion brought the cape-wearing hero's high-flying acrobatics to handheld play under Infogrames. Power balls and bonus coins keep every stage brisk, faithful to the coin-op original's arcade loop.",
+  "story_pt": "Criado originalmente pela Tehkan como um sucesso dos arcades em 1984, Bomb Jack coloca os jogadores para recolher bombas espalhadas por fases de tela única enquanto desviam de inimigos mecânicos. Esta conversão europeia para Game Boy, de 1992, levou as acrobacias aéreas do herói encapuzado aos portáteis pelas mãos da Infogrames. Esferas de poder e moedas bônus mantêm o ritmo acelerado e fiel ao clássico dos fliperamas.",
+  "trivia_en": "Collecting bombs in the exact sequence their fuses ignite builds a bonus multiplier that turns a routine clear into a high-score run.",
+  "trivia_pt": "Recolher as bombas na sequência exata em que seus pavios acendem acumula um multiplicador de bônus que transforma uma fase comum em recorde de pontuação.",
+  "x_to_y": [
+    {
+      "game": "Mighty Bomb Jack",
+      "reason_en": "Expands the original's cape-gliding bomb collection into larger scrolling stages.",
+      "reason_pt": "Expande a coleta de bombas com saltos planados do original para fases maiores com rolagem de tela.",
+      "type": "series"
+    },
+    {
+      "game": "BurgerTime Deluxe",
+      "reason_en": "Another fast-paced early-'80s arcade classic adapted cleanly for single-screen Game Boy sessions.",
+      "reason_pt": "Outro clássico ágil dos arcades do início dos anos 80 adaptado com perfeição para sessões curtas no Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "Delivers similar arcade score-chasing and crisp single-screen platform action on the handheld.",
+      "reason_pt": "Oferece a mesma busca por recordes e ação de plataforma em tela única no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Bomb Jack",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Factor 5",
+  "genre": "Adventure / Platform",
+  "hook_en": "Crack your whip through Raiders, Temple of Doom, and Last Crusade in Factor 5's cinematic SNES trilogy showcase.",
+  "hook_pt": "Estale o chicote pelos três filmes clássicos da trilogia original nesta superprodução cinematográfica da Factor 5 no SNES.",
+  "id": "snes_indiana_jones_greatest_adventures",
+  "player_en": "SNES fans praise its faithful movie set pieces—especially the rolling boulder and mine-cart chases—while warning that Super Star Wars-style difficulty keeps you on your toes.",
+  "player_pt": "Fãs do SNES elogiam as cenas fiéis ao cinema — como a pedra gigante e o carrinho de mina —, mas avisam que a dificuldade estilo Super Star Wars exige reflexos afiados.",
+  "pub": "JVC Musical Industries",
+  "reception_en": "Critics praised Greatest Adventures for crisp graphics, John Williams' iconic themes rendered cleanly on SNES audio, and ambitious vehicle levels, noting steep challenge throughout.",
+  "reception_pt": "A crítica elogiou os gráficos nítidos, os temas icônicos de John Williams no chip de som do SNES e as fases de veículos em Mode 7, ressaltando o alto nível de desafio.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Indiana Jones' Greatest Adventures)",
+  "story_en": "Developed by German studio Factor 5 in collaboration with LucasArts and published by JVC in late 1994 (reaching PAL regions in 1995), Indiana Jones' Greatest Adventures packs all three classic films into a single cartridge. Built on the same cinematic action-platformer spirit as Sculptured Software's Super Star Wars games, it sends Indy from Peruvian temples and Shanghai rooftops to desert tank battles using his whip, fists, and pistol. Mode 7 raft, mine-cart, and biplane sequences break up the tough platforming stages with blockbuster flair.",
+  "story_pt": "Desenvolvido pelo estúdio alemão Factor 5 com a LucasArts e publicado pela JVC no fim de 1994 (chegando à Europa em 1995), Indiana Jones' Greatest Adventures reúne os três primeiros filmes em um só cartucho. Seguindo o espírito cinematográfico da série Super Star Wars, leva Indy de templos peruanos a perseguições de tanque usando chicote, socos e revólver. Cenas de bote, vagoneta e biplano em Mode 7 variam o ritmo das intensas fases de ação.",
+  "trivia_en": "Players can switch between punching, cracking Indy's bullwhip to swing across chasms, and tossing grenades or firing his revolver—just like the films.",
+  "trivia_pt": "Além de atacar com o chicote e o revólver, Indy usa o chicote para se balançar sobre abismos, exatamente como nas cenas clássicas dos filmes.",
+  "x_to_y": [
+    {
+      "game": "Super Star Wars",
+      "reason_en": "Shares LucasArts' signature tough-as-nails cinematic SNES platforming and Mode 7 vehicle levels.",
+      "reason_pt": "Compartilha a ação cinematográfica desafiadora da LucasArts e fases em Mode 7 no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Star Wars: The Empire Strikes Back",
+      "reason_en": "Matches the polished 16-bit movie spectacle, sweeping music, and demanding boss fights.",
+      "reason_pt": "Iguala o espetáculo cinematográfico 16-bit, a trilha grandiosa e chefes exigentes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Indiana Jones' Greatest Adventures",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

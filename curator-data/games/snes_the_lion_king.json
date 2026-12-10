@@ -1,0 +1,42 @@
+{
+  "dev": "Westwood Studios",
+  "genre": "Platform",
+  "hook_en": "Roar across the Pride Lands as Simba from cub to king in one of Disney's most gorgeous—and brutally tough—16-bit classics.",
+  "hook_pt": "Cresça de filhote a rei pela savana na pele de Simba em um dos clássicos da Disney mais belos — e impiedosos — dos 16 bits.",
+  "id": "snes_the_lion_king",
+  "player_en": "Players still swap war stories about the infamous Can't Wait to Be King monkey puzzle and stampede stage, while praising the hand-drawn Disney animation.",
+  "player_pt": "Jogadores até hoje lembram do temido quebra-cabeça dos macacos e da debandada dos gnus, ao mesmo tempo em que celebram a animação digna do cinema.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Praised lavishly at release for its fluid movie-quality animation and lush soundtrack, though critics and players alike noted sudden difficulty spikes.",
+  "reception_pt": "Muito elogiado no lançamento pela animação fluida digna do filme e pela trilha sonora envolvente, embora críticos e jogadores tenham apontado saltos bruscos de dificuldade.",
+  "sources": "Wikipedia (The Lion King (video game)) · Wikipedia PT",
+  "story_en": "Developed by Westwood Studios alongside Disney animators in 1994, The Lion King follows Simba's journey from playful cub to adult lion reclaiming Pride Rock from Scar. Young Simba relies on dodging, roaring at bugs, and bouncing off hyenas, while adult Simba unleashes slashes and pounces in darker late-game levels. Its rotoscoped-style sprite work made it one of the sharpest-looking licensed games on the SNES.",
+  "story_pt": "Desenvolvido pela Westwood Studios em parceria com animadores da Disney em 1994, The Lion King acompanha a jornada de Simba de filhote brincalhão a leão adulto para retomar a Pedra do Reino de Scar. Na primeira metade, você desvia, ruge e salta sobre inimigos; depois, usa garras e investidas em fases mais sombrias. O capricho visual dos sprites o consagrou como um dos licenciados mais bonitos do SNES.",
+  "trivia_en": "Disney and Westwood reportedly deliberately spiked the difficulty in stage two ('Can't Wait to Be King') so players couldn't beat the entire game during a weekend video-store rental.",
+  "trivia_pt": "Desenvolvedores já revelaram que a dificuldade da segunda fase foi elevada de propósito na época para evitar que os jogadores zerassem o cartucho em um único fim de semana de locadora.",
+  "x_to_y": [
+    {
+      "game": "Disney's Aladdin",
+      "reason_en": "Capcom's beloved SNES Disney platformer with acrobatic swinging and smoother difficulty pacing.",
+      "reason_pt": "O adorado jogo de plataforma da Disney feito pela Capcom no SNES, com acrobacias e curva de dificuldade mais suave.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Jungle Book",
+      "reason_en": "Another 1994 Virgin Interactive Disney platformer featuring lush hand-drawn jungle animation.",
+      "reason_pt": "Outro jogo de plataforma da Disney publicado pela Virgin em 1994 com animação exuberante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Maui Mallard in Cold Shadow",
+      "reason_en": "Matches the vibrant Disney sprite craft and demanding 16-bit platforming challenge.",
+      "reason_pt": "Entrega o mesmo nível de animação caprichada da Disney e desafios exigentes em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Lion King",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

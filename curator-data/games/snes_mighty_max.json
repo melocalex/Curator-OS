@@ -1,0 +1,42 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Adventure",
+  "hook_en": "Shrink down to pocket size and hop through portals with Mighty Max, Virgil, and Norman to outwit Skullmaster.",
+  "hook_pt": "Encolha ao tamanho de bolso e salte por portais com Mighty Max, Virgil e Norman para deter os planos de Skullmaster.",
+  "id": "snes_mighty_max",
+  "player_en": "Nostalgic 90s cartoon fans enjoy recognizing show villains and the tiny toy-playset premise, even if clunky jumping tests their patience.",
+  "player_pt": "Nostálgicos do desenho dos anos 90 curtem reconhecer os vilões e a premissa dos estojos em miniatura, mesmo quando os saltos travados testam a paciência.",
+  "pub": "Ocean",
+  "reception_en": "The Adventures of Mighty Max drew mixed-to-mediocre reviews, with critics appreciating its faithful cartoon visuals while faulting repetitive fetch quests and stiff platforming controls.",
+  "reception_pt": "The Adventures of Mighty Max recebeu críticas de mornas a medianas, elogiando a fidelidade visual ao desenho animado, mas apontando missões repetitivas de coleta e controles rígidos.",
+  "sources": "Libretro DB · Wikipedia (Mighty Max)",
+  "story_en": "Published by Ocean Software in 1995 based on Bluebird Toys' pocket playsets and hit animated series, The Adventures of Mighty Max puts players in the red cap of the Cosmic Cap bearer. Guided by Virgil and Norman, Max traverses labyrinthine stages to collect gear and thwart Skullmaster's monsters.",
+  "story_pt": "Publicado pela Ocean Software em 1995 com base nos brinquedos de bolso da Bluebird e no desenho animado de sucesso, The Adventures of Mighty Max coloca o jogador sob o boné vermelho do Portador do Boné Cósmico. Ao lado de Virgil e Norman, Max percorre fases labirínticas para deter os monstros de Skullmaster.",
+  "trivia_en": "Known in North America and Europe as The Adventures of Mighty Max, the game recreates the toy line's signature miniature horror-set aesthetic on both SNES and Genesis.",
+  "trivia_pt": "Lançado como The Adventures of Mighty Max, o jogo recria o clima de aventura e terror em miniatura característico dos estojos da linha de brinquedos tanto no SNES quanto no Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "The Addams Family",
+      "reason_en": "Another Ocean-published 16-bit licensed platform-adventure filled with labyrinthine rooms.",
+      "reason_pt": "Outra aventura de plataforma licenciada publicada pela Ocean cheia de salas labirínticas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Young Merlin",
+      "reason_en": "Offers moody 16-bit action-adventure puzzle solving in compact stages.",
+      "reason_pt": "Oferece aventura de ação e quebra-cabeças nos 16 bits com clima misterioso.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Animaniacs",
+      "reason_en": "Captures 90s Saturday-morning cartoon energy in SNES platforming.",
+      "reason_pt": "Captura a energia dos desenhos animados dos anos 90 em plataforma no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Mighty Max",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

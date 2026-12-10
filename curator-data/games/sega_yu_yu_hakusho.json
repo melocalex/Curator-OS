@@ -1,0 +1,36 @@
+{
+  "dev": "Treasure",
+  "genre": "Fighting",
+  "hook_en": "Unleash four-player two-plane anime brawls in Treasure's Mega Drive masterpiece—localized in Brazil by Tec Toy!",
+  "hook_pt": "Encare lutas de anime para quatro jogadores em dois planos nesta obra-prima da Treasure traduzida pela Tec Toy!",
+  "id": "sega_yu_yu_hakusho",
+  "player_en": "Brazilian and import players hail it as the pinnacle of 16-bit anime fighters, thanks to frantic four-player chaos and deep combo routes.",
+  "player_pt": "Jogadores brasileiros e colecionadores o exaltam como o auge dos jogos de luta de anime em 16 bits, graças ao caos para quatro jogadores e combos profundos.",
+  "pub": "Sega / Tec Toy",
+  "reception_en": "Acclaimed by retro critics and Treasure fans as one of the Mega Drive's greatest fighting games and a technical showcase for 1994.",
+  "reception_pt": "Aclamado pela crítica retrô e fãs da Treasure como um dos maiores jogos de luta do Mega Drive e um espetáculo técnico de 1994.",
+  "sources": "Libretro DB",
+  "story_en": "Crafted by action wizards Treasure in 1994, Yu Yu Hakusho: Makyou Toitsusen brought four-player, two-plane brawling and blistering anime combos to Mega Drive. While North America and Europe never got it, Tec Toy localized and published it in Brazil in 1999 as Sunset Fighters.",
+  "story_pt": "Criado pelos mestres da ação da Treasure em 1994, Makyou Toitsusen trouxe lutas para quatro jogadores em dois planos com combos insanos ao Mega Drive. Nunca saiu nos EUA ou Europa — mas a Tec Toy o traduziu e lançou oficialmente no Brasil em 1999 como Sunset Fighters.",
+  "trivia_en": "Brazil's Portuguese localization by Tec Toy in 1999 made it the only official Western release of Treasure's beloved anime fighter.",
+  "trivia_pt": "A localização oficial para português feita pela Tec Toy em 1999 tornou o Brasil o único país ocidental a receber oficialmente este clássico da Treasure.",
+  "x_to_y": [
+    {
+      "game": "Guardian Heroes",
+      "reason_en": "Treasure's spiritual multi-plane Saturn successor with four-player mayhem.",
+      "reason_pt": "Sucessor espiritual da Treasure no Saturn com vários planos e pancadaria cooperativa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gunstar Heroes",
+      "reason_en": "Treasure's explosive Mega Drive run-and-gun action classic.",
+      "reason_pt": "O explosivo clássico de ação da Treasure no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Yu Yu Hakusho: Makyou Toitsusen",
+  "platform": "sega",
+  "players": "1-4",
+  "llm_model": "gemini-3-flash"
+}

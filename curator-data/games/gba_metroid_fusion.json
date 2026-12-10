@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1",
+  "genre": "Action-Adventure",
+  "hook_en": "Hunted across a quarantined space station by a deadly mimic of yourself, survive the terror of Metroid Fusion.",
+  "hook_pt": "Caçada por uma cópia mortal de si mesma em uma estação espacial em quarentena, sobreviva ao terror de Metroid Fusion.",
+  "id": "gba_metroid_fusion",
+  "player_en": "Speedrunners and fans praise its razor-sharp controls, eerie atmosphere, and unforgettable encounters with the relentless SA-X.",
+  "player_pt": "Speedrunners e fãs elogiam os controles impecáveis, a atmosfera opressiva e os encontros inesquecíveis com a implacável SA-X.",
+  "pub": "Nintendo",
+  "reception_en": "Widely acclaimed upon release in 2002 alongside Metroid Prime, praised for revitalizing 2D Metroid with tight action, atmospheric audio, and gripping tension.",
+  "reception_pt": "Amplamente aclamado no lançamento em 2002 ao lado de Metroid Prime, elogiado por revitalizar Metroid 2D com ação precisa, áudio atmosférico e tensão constante.",
+  "sources": "Libretro DB · Wikipedia (Metroid Fusion)",
+  "story_en": "Directed by Yoshio Sakamoto and developed by Nintendo R&D1, Metroid Fusion launched in 2002 to end an eight-year hiatus for 2D Metroid alongside GameCube's Metroid Prime. Infected by shapeshifting X parasites on planet SR388, Samus Aran awakens in a sleek organic Fusion Suit aboard the B.S.L. research station. While regaining abilities sector by sector, she is stalked by the SA-X—a lethal parasite mimicking her full-power Varia Suit.",
+  "story_pt": "Dirigido por Yoshio Sakamoto e desenvolvido pela Nintendo R&D1, Metroid Fusion estreou em 2002 para encerrar um hiato de oito anos da série 2D ao lado de Metroid Prime no GameCube. Infectada pelos parasitas metamorfos X no planeta SR388, Samus Aran desperta com a elegante Fusion Suit orgânica a bordo da estação de pesquisa B.S.L. Enquanto recupera poderes setor por setor, ela é perseguida pela SA-X, um parasita letal que copia sua armadura no auge do poder.",
+  "trivia_en": "Linking Metroid Fusion to Metroid Prime via the GBA-to-GameCube cable unlocked Samus's Fusion Suit inside Metroid Prime and the original NES Metroid.",
+  "trivia_pt": "Conectar Metroid Fusion a Metroid Prime pelo cabo GBA-GameCube desbloqueava a Fusion Suit dentro de Metroid Prime e também o Metroid original de NES.",
+  "x_to_y": [
+    {
+      "game": "Metroid: Zero Mission",
+      "reason_en": "Built on Fusion's fluid GBA engine to remake the 1986 NES original with open-ended sequence breaking.",
+      "reason_pt": "Construído no motor fluido de Fusion para recriar o original de NES de 1986 com exploração ainda mais livre.",
+      "type": "series"
+    },
+    {
+      "game": "Metroid Dread",
+      "reason_en": "Directly continues Fusion's story nearly two decades later and expands its cat-and-mouse stalker tension.",
+      "reason_pt": "Continua diretamente a história de Fusion quase duas décadas depois e amplia a tensão de perseguição.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Metroid Fusion",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

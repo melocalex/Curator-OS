@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew Community",
+  "genre": "Homebrew / Port",
+  "hook_en": "Dive into a quirky open-source handheld homebrew action port built for bite-sized arcade sessions.",
+  "hook_pt": "Mergulhe em um porte homebrew portátil peculiar de ação, feito sob medida para partidas rápidas de fliperama.",
+  "id": "ports_bad_onion",
+  "player_en": "Retro handheld tinkerers collect it as part of classic Linux/SDL homebrew port packs designed for quick d-pad play without heavy hardware demands.",
+  "player_pt": "Entusiastas de portáteis retrô o colecionam em pacotes clássicos de portes homebrew Linux/SDL feitos para partidas rápidas no direcional sem exigir hardware pesado.",
+  "pub": "Homebrew Port",
+  "reception_en": "An obscure community homebrew release valued primarily by retro handheld preservationists and open-source port curators rather than mainstream press.",
+  "reception_pt": "Um lançamento homebrew comunitário discreto, valorizado sobretudo por preservacionistas de portáteis retrô e curadores de portes de código aberto.",
+  "sources": "Retro handheld homebrew port catalog",
+  "story_en": "Bad Onion circulates within open-source and Linux handheld port repositories as a compact homebrew arcade title. Built to run lightly through SDL-style portable frameworks, it represents the grassroots indie experimentation that kept early retro emulation handhelds stocked with original native games.",
+  "story_pt": "Bad Onion circula em repositórios de portes para portáteis Linux e de código aberto como um título arcade homebrew compacto. Construído para rodar de forma leve em bibliotecas como SDL, ele representa a experimentação independente que abasteceu os primeiros portáteis de emulação com jogos nativos originais.",
+  "trivia_en": "Like many early Dingux and OpenDingux community ports, games like Bad Onion were often compiled specifically to fit 320x240 handheld screens.",
+  "trivia_pt": "Como muitos portes comunitários da era Dingux e OpenDingux, jogos como Bad Onion costumavam ser compilados sob medida para telas portáteis de 320x240.",
+  "x_to_y": [
+    {
+      "game": "Nikwi Deluxe",
+      "reason_en": "Charming open-source SDL platformer popular across the same Linux handheld port ecosystem.",
+      "reason_pt": "Simpático jogo de plataforma em SDL de código aberto popular no mesmo ecossistema de portáteis Linux.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Castle of Demon",
+      "reason_en": "Another compact homebrew port found in retro handheld PortMaster and OpenDingux collections.",
+      "reason_pt": "Outro porte homebrew compacto encontrado em coleções para portáteis retrô como PortMaster e OpenDingux.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Bad Onion",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

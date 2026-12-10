@@ -1,0 +1,43 @@
+{
+  "dev": "Anco",
+  "genre": "Sports",
+  "hook_en": "Chase a loose, free-rolling ball from a bird's-eye view in the speedy European football classic that reshaped 16-bit soccer!",
+  "hook_pt": "Domine a bola solta em visão aérea neste veloz clássico europeu de futebol que marcou época nos 16 bits!",
+  "id": "snes_kick_off",
+  "player_en": "Old-school European players swear by Kick Off's skill-heavy loose-ball physics, though newcomers raised on magnetic-dribbling games often find the SNES port unforgiving.",
+  "player_pt": "Veteranos europeus exaltam a física exigente da bola solta de Kick Off, embora novatos acostumados a dribles colados no pé achem a versão de SNES bem difícil.",
+  "pub": "Imagineer",
+  "reception_en": "While the original 1989 computer release won major awards and redefined soccer games, the 1993 SNES conversion received more tempered reviews against slicker console rivals.",
+  "reception_pt": "Enquanto o original de 1989 para computadores ganhou prêmios e redefiniu o gênero, a conversão de 1993 para SNES teve recepção mais contida diante de rivais mais modernos nos consoles.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Kick Off (series))",
+  "story_en": "Created by Dino Dini and published by Anco Software in 1989 on Amiga and Atari ST before arriving on Super Nintendo via Imagineer in 1993, Kick Off stripped football down to frantic, top-down realism. Rather than gluing the ball to a player's feet, you actually kick it ahead and sprint after it, demanding tight directional control and sharp passing angles.",
+  "story_pt": "Criado por Dino Dini para Amiga e Atari ST em 1989 e levado ao Super Nintendo pela Anco e Imagineer em 1993, Kick Off apostou em realismo veloz com visão superior. Em vez de a bola ficar grudada nos pés, o jogador precisa conduzi-la com toques reais à frente, exigindo precisão nos dribles e passes.",
+  "trivia_en": "Kick Off helped inspire an entire wave of European top-down football games, including Sensible Soccer and Anco's own Player Manager spinoffs.",
+  "trivia_pt": "Kick Off inspirou toda uma geração de jogos europeus de futebol com visão aérea, incluindo Sensible Soccer e a linha derivada Player Manager.",
+  "x_to_y": [
+    {
+      "game": "Kevin Keegan's Player Manager",
+      "reason_en": "Combines Kick Off's top-down pitch control with full club management and transfers.",
+      "reason_pt": "Une o controle em campo de Kick Off com gestão completa de clube e transferências.",
+      "type": "series"
+    },
+    {
+      "game": "Kick Off 3 - European Challenge",
+      "reason_en": "Shifts the Anco franchise from overhead view to fast horizontal action on SNES.",
+      "reason_pt": "Muda a franquia da Anco da câmera superior para a ação horizontal no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Sensible Soccer",
+      "reason_en": "Another celebrated European 16-bit top-down football titan born from the same era.",
+      "reason_pt": "Outro gigante europeu do futebol 16 bits em visão aérea nascido na mesma época.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Kick Off",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

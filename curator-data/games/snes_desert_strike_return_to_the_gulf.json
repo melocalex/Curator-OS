@@ -1,0 +1,42 @@
+{
+  "dev": "Visual Concepts",
+  "genre": "Shooter",
+  "hook_en": "Pilot an Apache gunship across open desert battlefields, balancing fuel, ammo, and daring hostage rescues.",
+  "hook_pt": "Pilote um helicóptero Apache em campos abertos no deserto, gerenciando combustível, munição e resgates arriscados.",
+  "id": "snes_desert_strike_return_to_the_gulf",
+  "player_en": "Veterans love its non-linear mission sandbox, strategic resource hunting, and punchy isometric helicopter physics.",
+  "player_pt": "Veteranos adoram a liberdade não linear nas missões, a busca estratégica por suprimentos e o controle marcante do helicóptero isométrico.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critically praised across 16-bit platforms for marrying intense arcade shooting with smart open-map mission planning.",
+  "reception_pt": "Elogiado pela crítica nos 16 bits por unir tiroteio intenso com planejamento aberto de missões em mapa livre.",
+  "sources": "Libretro DB · Wikipedia (Desert Strike)",
+  "story_en": "Originally created by Electronic Arts for the Sega Genesis in 1992 and ported cleanly to the SNES by Visual Concepts, Desert Strike redefined 16-bit military shooters. Inspired by the Gulf War, players command an AH-64 Apache across four sprawling non-linear campaigns to rescue POWs, sabotage Scud bases, and stop General Kilbaba. Rather than scrolling on rails, players fly freely in 360 degrees while monitoring armor, fuel, and ammo drops.",
+  "story_pt": "Criado originalmente pela Electronic Arts para o Mega Drive em 1992 e adaptado com competência para o SNES pela Visual Concepts, Desert Strike redefiniu os shooters militares nos 16 bits. Inspirado na Guerra do Golfo, o jogo coloca um helicóptero AH-64 Apache em quatro campanhas abertas para resgatar prisioneiros, destruir baterias de mísseis e deter o general Kilbaba. Em vez de seguir trilhos fixos, você voa livremente em 360 graus cuidando de combustível, blindagem e munição.",
+  "trivia_en": "Desert Strike was EA's highest-selling Genesis game at the time and kicked off a beloved five-game Strike series spanning Jungle, Urban, Soviet, and Nuclear Strike.",
+  "trivia_pt": "Desert Strike foi um enorme sucesso comercial para a Electronic Arts e inaugurou uma franquia adorada que seguiu por Jungle, Urban, Soviet e Nuclear Strike.",
+  "x_to_y": [
+    {
+      "game": "Jungle Strike",
+      "reason_en": "The direct sequel expanding the Strike formula with stealth fighters, hovercraft, and night raids.",
+      "reason_pt": "A sequência direta que amplia a fórmula com caças furtivos, hovercrafts e missões noturnas.",
+      "type": "series"
+    },
+    {
+      "game": "Urban Strike",
+      "reason_en": "Takes the isometric Strike gunship missions onto North American city skylines and foot segments.",
+      "reason_pt": "Leva os combates isométricos da série Strike para metrópoles norte-americanas e trechos a pé.",
+      "type": "series"
+    },
+    {
+      "game": "Desert Fighter",
+      "reason_en": "Tactical isometric desert jet-strike missions on the Super Nintendo.",
+      "reason_pt": "Missões aéreas táticas em visão isométrica no deserto para Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Desert Strike - Return to the Gulf",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

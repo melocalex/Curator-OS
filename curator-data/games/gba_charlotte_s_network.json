@@ -1,0 +1,36 @@
+{
+  "dev": "Backbone Entertainment",
+  "genre": "Adventure / Platform",
+  "hook_en": "Help Wilbur the pig and Charlotte the spider save the farm in this Chinese-titled GBA adaptation!",
+  "hook_pt": "Ajude o porquinho Wilbur e a aranha Charlotte a salvar a fazenda nesta adaptação portátil de A Menina e o Porquinho!",
+  "id": "gba_charlotte_s_network",
+  "player_en": "Gentle platformer fans and collectors appreciate the cozy barnyard minigames and wholesome storybook tone.",
+  "player_pt": "Fãs de jogos tranquilos e colecionadores apreciam os minigames acolhedores da fazenda e o clima encantador de fábula.",
+  "pub": "Sega",
+  "reception_en": "A bright, approachable licensed kids' adventure tailored to young fans of the 2006 film and E. B. White's classic tale.",
+  "reception_pt": "Uma aventura licenciada colorida e acessível, pensada sob medida para jovens fãs do filme de 2006 e do livro clássico de E. B. White.",
+  "sources": "Retro ROM Catalog · Charlotte's Web (2006 video game)",
+  "story_en": "\"Charlotte's Network\" is a literal Chinese-to-English translation of Charlotte's Web (Xialuote de Wang), developed for GBA by Backbone Entertainment and published by Sega in 2006. Players guide Wilbur the pig and Templeton the rat through barnyard platforming stages and web-weaving minigames to save Wilbur from the butcher.",
+  "story_pt": "\"Charlotte's Network\" traduz literalmente para o inglês o título chinês de Charlotte's Web (A Menina e o Porquinho), desenvolvido para GBA pela Backbone Entertainment e publicado pela Sega em 2006. Você guia o porquinho Wilbur e o rato Templeton por fases na fazenda e minigames de tecer teias para salvar Wilbur.",
+  "trivia_en": "Because the Chinese word \"wang\" means both \"spider web\" and \"computer network,\" automated translators rendered Charlotte's Web as \"Charlotte's Network.\"",
+  "trivia_pt": "Como a palavra chinesa \"wang\" significa tanto \"teia de aranha\" quanto \"rede de computadores\", tradutores automáticos transformaram Charlotte's Web em \"Charlotte's Network\".",
+  "x_to_y": [
+    {
+      "game": "Babe (or Stuart Little 2 GBA)",
+      "reason_en": "Offers similarly gentle animal-hero platforming and family-friendly minigames on GBA.",
+      "reason_pt": "Oferece plataforma gentil com animais protagonistas e minigames familiares no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cabbage Patch Kids: The Patch Puppy Rescue",
+      "reason_en": "Shares the warm, non-violent GBA design built for younger players.",
+      "reason_pt": "Compartilha o design acolhedor e sem violência no GBA para o público mais jovem.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2006",
+  "title": "Charlotte's network",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

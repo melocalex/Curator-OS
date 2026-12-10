@@ -1,0 +1,42 @@
+{
+  "dev": "The Software Toolworks",
+  "genre": "Educational",
+  "hook_en": "Count apples, sort numbers, and compare shapes alongside Mario and Yoshi in this cheerful early-learning SNES cartridge.",
+  "hook_pt": "Conte maçãs, ordene números e compare formas ao lado de Mario e Yoshi neste cartucho educativo para iniciantes.",
+  "id": "snes_mario_s_early_years_fun_with_numbers",
+  "player_en": "Mainly of interest to Nintendo completionists and parents introducing toddlers to retro controllers without any stress or timers.",
+  "player_pt": "Atrai principalmente colecionadores completistas da Nintendo e pais que desejam apresentar o controle retrô aos pequenos sem estresse.",
+  "pub": "The Software Toolworks",
+  "reception_en": "Praised as a gentle, non-punishing counting tool for preschoolers, though naturally outside the interest of standard SNES action players.",
+  "reception_pt": "Reconhecido como uma ferramenta calma e acolhedora de contagem para a pré-escola, embora naturalmente distante do público tradicional de ação do SNES.",
+  "sources": "Libretro DB · Wikipedia (Mario's Early Years!)",
+  "story_en": "Released in 1994 alongside Fun with Letters, Mario's Early Years! Fun with Numbers teaches preschoolers foundational math through interactive playgrounds. Kids sail between Number World, Counting World, Comparing World, and Shape World, clicking sprites to count items or match quantities with cheerful audio feedback. There is no way to lose, encouraging stress-free exploration with the D-pad or SNES Mouse.",
+  "story_pt": "Lançado em 1994 junto a Fun with Letters, Mario's Early Years! Fun with Numbers ensina matemática básica a crianças em idade pré-escolar em cenários interativos. Os pequenos navegam por mundos de Números, Contagem, Comparação e Formas, clicando em figuras para somar e associar quantidades com respostas sonoras alegres. Sem telas de derrota, incentiva a exploração livre no controle ou no Mouse do SNES.",
+  "trivia_en": "Unlike MS-DOS versions released with full CD-ROM soundscapes, the SNES cartridge compressed all voiceovers and Mario sound effects onto a standard ROM chip.",
+  "trivia_pt": "Diferente das versões em CD-ROM para computador, a edição de SNES comprimiu todas as falas e efeitos sonoros do Mario dentro de um cartucho comum.",
+  "x_to_y": [
+    {
+      "game": "Mario's Early Years - Fun with Letters",
+      "reason_en": "Its twin SNES release covering phonics, letters, and first words.",
+      "reason_pt": "O lançamento gêmeo no SNES focado em letras, fonética e primeiras palavras.",
+      "type": "series"
+    },
+    {
+      "game": "Mario's Early Years - Preschool Fun",
+      "reason_en": "Completes the preschool trilogy with colors, opposite pairs, and body parts.",
+      "reason_pt": "Completa a trilogia pré-escolar com cores, opostos e noções básicas.",
+      "type": "series"
+    },
+    {
+      "game": "Math Blaster - Episode 1",
+      "reason_en": "Steps up the math challenge for grade-schoolers with arcade space-shooting drills.",
+      "reason_pt": "Eleva o desafio matemático para crianças maiores em um formato espacial de ação.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mario's Early Years - Fun with Numbers",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

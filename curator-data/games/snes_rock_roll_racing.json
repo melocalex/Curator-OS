@@ -1,0 +1,36 @@
+{
+  "dev": "Silicon & Synapse",
+  "genre": "Racing",
+  "hook_en": "Blast rivals off alien racetracks to chiptune heavy-metal riffs while Larry \"Supermouth\" Huffman calls every explosive turn.",
+  "hook_pt": "Tire rivais da pista alienígena ao som de riffs pesados de rock enquanto o narrador Larry \"Supermouth\" Huffman narra cada explosão.",
+  "id": "snes_rock_roll_racing",
+  "player_en": "Widely revered as one of the 16-bit era's best multiplayer racers, celebrated for its tight isometric drifts, weapon upgrades, and unforgettable rock soundtrack.",
+  "player_pt": "Reverenciado como um dos melhores jogos de corrida multiplayer dos 16-bit, celebrado pelas derrapagens isométricas precisas, melhorias de armas e trilha de rock inesquecível.",
+  "pub": "Interplay",
+  "reception_en": "Critics showered it with praise across SNES and Genesis for pairing responsive vehicular combat with crowd-pleasing classic rock covers and announcer energy.",
+  "reception_pt": "A crítica o cobriu de elogios no SNES e Mega Drive por unir combate veicular responsivo com versões marcantes de clássicos do rock e narração eletrizante.",
+  "sources": "Libretro DB · Wikipedia (Rock n' Roll Racing)",
+  "story_en": "Built by Silicon & Synapse on the lessons of RPM Racing and published by Interplay in 1993–1994, Rock & Roll Racing turned galactic vehicular combat into an instant classic. Players choose alien pilots like Snake Sanders or Olaf from The Lost Vikings, upgrade missiles and turbo thrusters, and tear through planetary tracks set to Steppenwolf, Deep Purple, and Black Sabbath.",
+  "story_pt": "Construído pela Silicon & Synapse a partir das lições de RPM Racing e publicado pela Interplay entre 1993 e 1994, Rock & Roll Racing transformou o combate veicular espacial em clássico imediato. Você escolhe pilotos como Snake Sanders ou até Olaf, de The Lost Vikings, equipa mísseis e turbos e acelera por planetas ao som de Steppenwolf, Deep Purple e Black Sabbath.",
+  "trivia_en": "Famous motorsport announcer Larry \"Supermouth\" Huffman recorded the iconic digitized lines—\"The stage is set, the green flag drops!\" and \"Olaf is in another time zone!\"",
+  "trivia_pt": "O famoso locutor de automobilismo Larry \"Supermouth\" Huffman gravou as falas digitalizadas icônicas — incluindo \"The stage is set, the green flag drops!\" e \"Let the carnage begin!\".",
+  "x_to_y": [
+    {
+      "game": "R.P.M. Racing",
+      "reason_en": "Silicon & Synapse's 1991 isometric racing debut that directly paved the way for this hit.",
+      "reason_pt": "A estreia da Silicon & Synapse em 1991 que abriu o caminho direto para este clássico.",
+      "type": "series"
+    },
+    {
+      "game": "Biker Mice from Mars",
+      "reason_en": "Shares isometric 16-bit combat racing, character stats, and over-the-top Saturday-morning energy.",
+      "reason_pt": "Compartilha corrida isométrica com combate em 16-bit, atributos de pilotos e energia vibrante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Rock & Roll Racing",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

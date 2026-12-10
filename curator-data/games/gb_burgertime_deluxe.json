@@ -1,0 +1,42 @@
+{
+  "dev": "Data East",
+  "genre": "Platform",
+  "hook_en": "Walk giant buns and patties into place while outsmarting rogue deli foods in Data East's tasty handheld classic.",
+  "hook_pt": "Derrube pães e hambúrgueres gigantes enquanto foge de ingredientes rebeldes neste saboroso clássico portátil da Data East.",
+  "id": "gb_burgertime_deluxe",
+  "player_en": "Handheld arcade fans love how cleanly the Deluxe edition refreshes a 1982 coin-op icon with new stages and a brisker pace.",
+  "player_pt": "Fãs de arcade portátil adoram como a edição Deluxe renova um ícone de 1982 com novas fases e ritmo ainda mais ágil.",
+  "pub": "Data East",
+  "reception_en": "Praised as one of the sharpest early arcade updates on Game Boy, blending nostalgic coin-op mechanics with plenty of fresh levels.",
+  "reception_pt": "Elogiado como uma das melhores adaptações de arcade do início do Game Boy, unindo mecânicas nostálgicas de fliperama a várias fases inéditas.",
+  "sources": "Libretro DB · Wikipedia (BurgerTime) · Wikipedia PT",
+  "story_en": "Building on Data East's beloved 1982 arcade hit BurgerTime (originally Hamburger in Japan), BurgerTime Deluxe arrived on the Game Boy in 1991 with completely redesigned stages made for the handheld screen. Players guide chef Peter Pepper up ladders and across giant burger ingredients, stepping over buns, lettuce, and patties to drop them onto plates below while crushing Mr. Hot Dog, Mr. Egg, and Mr. Pickle. Limited dashes of pepper stun chasing enemies long enough to set up multi-layer drops.",
+  "story_pt": "Baseado no adorado sucesso de arcade de 1982 da Data East (chamado Hamburger no Japão), BurgerTime Deluxe chegou ao Game Boy em 1991 com fases totalmente redesenhadas para a tela portátil. O jogador controla o chef Peter Pepper subindo escadas e pisando em pães, alfaces e hambúrgueres gigantes para derrubá-los nos pratos enquanto esmaga Mr. Hot Dog, Mr. Egg e Mr. Pickle. Pitadas limitadas de pimenta atordoam os perseguidores nos momentos decisivos.",
+  "trivia_en": "Rather than being a straight port of the 1982 arcade boards, BurgerTime Deluxe features 24 new levels arranged across six worlds, plus an introductory cutscene starring Peter Pepper.",
+  "trivia_pt": "Em vez de ser uma conversão direta dos tabuleiros de 1982, BurgerTime Deluxe traz 24 fases inéditas divididas em seis mundos, além de uma abertura animada com Peter Pepper.",
+  "x_to_y": [
+    {
+      "game": "BurgerTime (Arcade)",
+      "reason_en": "The 1982 arcade original where Peter Pepper's burger-dropping chaos first began.",
+      "reason_pt": "O arcade original de 1982 onde a correria culinária de Peter Pepper começou.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong (GB)",
+      "reason_en": "Another iconic early-'80s arcade ladder-climber dramatically expanded for the Game Boy.",
+      "reason_pt": "Outro clássico de escadas e plataformas dos anos 80 expandido de forma brilhante para o Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lock 'n' Chase (GB)",
+      "reason_en": "Data East's own early-'80s maze classic given a similar fresh Game Boy Deluxe-style overhaul.",
+      "reason_pt": "Outro clássico de labirinto da Data East dos anos 80 que recebeu uma renovação semelhante no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "BurgerTime Deluxe",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Community ROM Hack",
+  "genre": "RPG",
+  "hook_en": "Catch every single Pokémon from Kanto, Johto, and Hoenn in one cartridge with this classic 386-era hack.",
+  "hook_pt": "Capture todos os Pokémon de Kanto, Johto e Hoenn em um único cartucho neste clássico ROM hack da era \"386\".",
+  "id": "gba_pokemon_flaming_386",
+  "player_en": "Beloved by solo players and emulators who wanted to complete the full 386-species National Pokédex without link cables or trading.",
+  "player_pt": "Querido por jogadores solo e em emuladores que buscavam completar toda a Pokédex Nacional de 386 espécies sem cabos link nem trocas.",
+  "pub": "Unofficial",
+  "reception_en": "Though unofficial and unreviewed by press, \"386\" hacks became hugely popular staples of mid-2000s GBA emulation communities.",
+  "reception_pt": "Embora não oficial e sem notas da imprensa, os hacks \"386\" se tornaram febre nas comunidades de emulação de GBA em meados dos anos 2000.",
+  "sources": "Community ROM hack catalog",
+  "story_en": "Pokemon-Flaming 386 belongs to the famous wave of \"386\" Game Boy Advance ROM hacks derived from FireRed and Generation III engines. Designed to solve the challenge of version exclusives and trade evolutions on emulators, it places all 386 Pokémon from Generations I through III into wild encounters and solo evolution paths.",
+  "story_pt": "Pokemon-Flaming 386 pertence à famosa onda de ROM hacks \"386\" do Game Boy Advance derivados de FireRed e da 3ª geração. Criado para contornar exclusividades de versão e evoluções por troca nos emuladores, distribui todos os 386 Pokémon das três primeiras gerações em encontros selvagens e métodos solo.",
+  "trivia_en": "The number \"386\" refers to the exact National Pokédex total from Bulbasaur (#001) to Deoxys (#386) during the GBA era.",
+  "trivia_pt": "O número \"386\" refere-se ao total exato da Pokédex Nacional, de Bulbasaur (#001) a Deoxys (#386), durante a era do GBA.",
+  "x_to_y": [
+    {
+      "game": "Pokémon FireRed (GBA)",
+      "reason_en": "The official Kanto remake whose fiery title inspired Flaming 386.",
+      "reason_pt": "O remake oficial de Kanto cujo título flamejante inspirou Flaming 386.",
+      "type": "series"
+    },
+    {
+      "game": "Pokémon LeafGreen 386 (GBA Hack)",
+      "reason_en": "Its green counterpart offering the same complete 386-creature quest.",
+      "reason_pt": "Sua contraparte verde oferecendo a mesma jornada completa com 386 criaturas.",
+      "type": "series"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Pokemon-Flaming 386",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

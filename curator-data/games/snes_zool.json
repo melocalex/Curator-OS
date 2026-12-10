@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Action",
+  "hook_en": "Dash through candy-coated worlds as an interdimensional gremlin ninja built for pure 90s speed.",
+  "hook_pt": "Dispare por mundos açucarados como um ninja interdimensional criado para a velocidade pura dos anos 90.",
+  "id": "snes_zool",
+  "player_en": "Amiga and SNES veterans fondly remember its breakneck pace, upbeat music, and shameless Chupa Chups lollipop billboards.",
+  "player_pt": "Veteranos de Amiga e SNES lembram do ritmo veloz, da trilha agitada e das propagandas escancaradas de pirulitos Chupa Chups pelo cenário.",
+  "pub": "GameTek",
+  "reception_en": "Praised at launch as a colorful, briskly moving Sonic-inspired platformer, though critics noted slippery controls and chaotic enemy placement.",
+  "reception_pt": "Elogiado na época como um jogo de plataforma colorido e veloz na linha de Sonic, embora críticos tenham notado controles escorregadios e inimigos em excesso.",
+  "sources": "Libretro DB · Wikipedia (Zool)",
+  "story_en": "Created by Gremlin Graphics in 1992 as an Amiga answer to Sonic the Hedgehog, Zool leaped onto the Super Nintendo in 1994 via GameTek. Players control Zool, a ninja from the Nth Dimension striving to earn his cosmic rank by sprinting, wall-jumping, and firing energy blasts across sweet, music, and toy-themed realms. Fast vertical scrolling and aggressive hazards keep the momentum relentlessly high.",
+  "story_pt": "Criado pela Gremlin Graphics em 1992 como resposta do Amiga a Sonic the Hedgehog, Zool chegou ao Super Nintendo em 1994 pela GameTek. O jogador controla um ninja da Enésima Dimensão que corre, quica em paredes e dispara rajadas de energia por mundos temáticos de doces, música e brinquedos. A rolagem veloz e os obstáculos constantes mantêm o ritmo sempre acelerado.",
+  "trivia_en": "To help fund development, Gremlin struck one of gaming's most famous early product-placement deals, plastering the candy world with Chupa Chups logos.",
+  "trivia_pt": "Para ajudar a financiar o jogo, a Gremlin fechou um dos acordos de merchandising mais famosos da época, enchendo a fase de doces com logotipos da Chupa Chups.",
+  "x_to_y": [
+    {
+      "game": "Zool - Ninja of the 'Nth' Dimension",
+      "reason_en": "Full subtitled listing of Gremlin's fast-paced SNES ninja platformer.",
+      "reason_pt": "Listagem completa com subtítulo deste veloz jogo de ninja da Gremlin no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Aero the Acro-Bat",
+      "reason_en": "Shares energetic early-90s speed-platformer ambition and vibrant colors.",
+      "reason_pt": "Compartilha a ambição veloz e as cores vibrantes dos mascotes do início dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Zool",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

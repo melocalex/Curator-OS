@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Rail Shooter",
+  "hook_en": "Strap on your jetpack and blast one-eyed mammoths across checkered Fantasy Zone landscapes in Sega's 1988 Mega Drive launch-day showcase.",
+  "hook_pt": "Acione o propulsor a jato e enfrente mamutes ciclopes sobre planícies quadriculadas nesta atração de lançamento do Mega Drive de 1988.",
+  "id": "sega_space_harrier_ii",
+  "player_en": "Retro Sega fans cherish it as a nostalgic day-one Mega Drive milestone with bold colors and catchy music, while preferring the arcade original's smoother frame rate.",
+  "player_pt": "Fãs nostálgicos da Sega guardam o jogo como um marco do dia de lançamento do Mega Drive com cores vibrantes e música marcante, embora prefiram a fluidez do arcade original.",
+  "pub": "Sega",
+  "reception_en": "As one of the Mega Drive's original 1988 Japanese launch titles (and Genesis 1989 US launch lineup), early reviews marveled at its 16-bit scaling spectacle, though frame-rate limits showed later on.",
+  "reception_pt": "Como um dos títulos de lançamento do Mega Drive no Japão em 1988 (e nos EUA em 1989), impressionou nas primeiras análises pelo efeito de escala em 16 bits, apesar da taxa de quadros limitada.",
+  "sources": "Libretro DB · Wikipedia (Space Harrier II)",
+  "story_en": "Developed internally by Sega and released right alongside the Mega Drive hardware launch in Japan in October 1988 (and North America in 1989), Space Harrier II continued Yu Suzuki's iconic 1985 arcade rail shooter exclusively on home consoles. Stepping back into the jumpsuit of Harrier, players soar across twelve surreal worlds using warp gates to confront invading monsters in any order. Its sweeping checkerboard horizon immediately signaled the console's arcade ambitions.",
+  "story_pt": "Desenvolvido internamente pela Sega e lançado exatamente junto com o Mega Drive no Japão em outubro de 1988 (e em 1989 na América do Norte), Space Harrier II deu sequência exclusiva nos consoles ao clássico de arcade de Yu Suzuki de 1985. Novamente na pele do herói Harrier, o jogador voa por doze mundos surreais usando portais para escolher a ordem dos confrontos. O horizonte quadriculado em movimento logo mostrou a ambição arcade do novo 16 bits.",
+  "trivia_en": "Unlike the 1985 original, Space Harrier II debuted on a home console rather than in arcades—making it one of the very first Mega Drive games ever sold!",
+  "trivia_pt": "Diferente do clássico de 1985, Space Harrier II estreou diretamente em um console doméstico em vez dos fliperamas — sendo um dos primeiríssimos jogos da história do Mega Drive!",
+  "x_to_y": [
+    {
+      "game": "Space Harrier",
+      "reason_en": "Yu Suzuki's landmark 1985 arcade rail shooter that started the Fantasy Zone saga.",
+      "reason_pt": "O revolucionário arcade de 1985 de Yu Suzuki que iniciou a saga na Fantasy Zone.",
+      "type": "series"
+    },
+    {
+      "game": "After Burner II",
+      "reason_en": "Brings Sega's signature high-speed Super Scaler arcade thrills to the Genesis.",
+      "reason_pt": "Traz a mesma emoção veloz dos arcades Super Scaler da Sega para o Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1988",
+  "title": "Space Harrier II",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

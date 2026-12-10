@@ -1,0 +1,42 @@
+{
+  "dev": "Open Corp.",
+  "genre": "Platform",
+  "hook_en": "Bounce through vibrant side-scrolling worlds in Open Corp.'s rare Korean-exclusive Master System platformer.",
+  "hook_pt": "Salte por mundos coloridos neste raro jogo de plataforma coreano lançado para o Master System.",
+  "id": "SMS_toto_world_3",
+  "player_en": "Import collectors cherish Toto World 3 as an intriguing slice of South Korea's thriving 1990s Samsung Gam*Boy scene, noting its Wonder Boy-like charm.",
+  "player_pt": "Colecionadores de importados valorizam Toto World 3 como um retrato curioso da cena sul-coreana do Samsung Gam*Boy nos anos 90, com charme à la Wonder Boy.",
+  "pub": "Daou Infosys",
+  "reception_en": "Little-known outside South Korea at release, it has since gained curiosity value among global Master System collectors for its late 1995 release.",
+  "reception_pt": "Pouco conhecido fora da Coreia do Sul na época, ganhou prestígio entre colecionadores mundiais do Master System por ser um lançamento tardio de 1995.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Open Corp. and published by Daou Infosys in 1995 exclusively in South Korea, Toto World 3 is a late-era action platformer for Samsung's Master System variants. Inspired by Japanese arcade platformers like Wonder Boy and Adventure Island, players guide a plucky young hero across bright stages while stomping whimsical foes and gathering items. It belongs to the fascinating wave of original Korean 8-bit games created after SEGA shifted focus abroad.",
+  "story_pt": "Desenvolvido pela Open Corp. e publicado pela Daou Infosys em 1995 exclusivamente na Coreia do Sul, Toto World 3 é um jogo de plataforma tardio para as versões locais do Master System. Inspirado em clássicos como Wonder Boy e Adventure Island, o jogador guia um jovem herói por fases coloridas derrotando inimigos caricatos e coletando itens. O título integra a curiosa safra de jogos coreanos criados quando a SEGA já focava outros mercados.",
+  "trivia_en": "Despite the \"3\" in the title, Toto World 3 is a standalone Korean release rather than part of a numbered Master System trilogy.",
+  "trivia_pt": "Apesar do número \"3\" no nome, Toto World 3 é um título coreano independente e não faz parte de uma trilogia numerada no Master System.",
+  "x_to_y": [
+    {
+      "game": "Adventure Island",
+      "reason_en": "Shares the brisk, tropical-flavored side-scrolling obstacle-course platforming feel.",
+      "reason_pt": "Compartilha o ritmo ágil e alegre de plataforma lateral cheia de obstáculos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wonder Boy",
+      "reason_en": "SEGA and Westone's foundational 8-bit arcade platformer that inspired countless Korean titles.",
+      "reason_pt": "O clássico de plataforma da SEGA e Westone que inspirou diversas produções coreanas de 8 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jang Pung II",
+      "reason_en": "Another notable 1990s Korean-exclusive Master System platformer from Open Corp. / Sieco.",
+      "reason_pt": "Outro destaque coreano exclusivo dos anos 90 para o Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Toto World 3",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

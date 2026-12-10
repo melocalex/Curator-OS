@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1 / Tose",
+  "genre": "Shooter",
+  "hook_en": "Mount Yoshi and aim the Super Scope to rescue Jewelry Land in Mario's only first-person light-gun shooter.",
+  "hook_pt": "Monte no Yoshi e mire com a Super Scope para salvar Jewelry Land no único jogo de tiro em primeira pessoa do Mario.",
+  "id": "snes_yoshi_s_safari",
+  "player_en": "Super Scope collectors consider it the peripheral's crown jewel, celebrating its vibrant Mode 7 worlds, giant Koopa bosses, and upbeat Nintendo polish.",
+  "player_pt": "Colecionadores da Super Scope o consideram a joia máxima do acessório, exaltando os mundos vibrantes em Mode 7, os chefes gigantes e o polimento da Nintendo.",
+  "pub": "Nintendo",
+  "reception_en": "Acclaimed as the finest showcase for the Super Scope, pairing colorful Mode 7 visuals and responsive targeting with signature Mario charm.",
+  "reception_pt": "Aclamado como o melhor cartão de visitas da Super Scope, unindo belos cenários em Mode 7 e mira precisa com o carisma clássico da série Mario.",
+  "sources": "Libretro DB · Wikipedia (Yoshi's Safari)",
+  "story_en": "Co-developed by Nintendo R&D1 and Tose in 1993, Yoshi's Safari stands as the only Mario game built from the ground up as a first-person light-gun shooter. Riding on Yoshi's back across twelve Mode 7 stages, Mario blasts Goombas, Koopas, and mechanical Koopa-kid bosses to free King Fret and Prince Pine of Jewelry Land. Supporting solo play or a two-player mode where a second user steers Yoshi, it brought genuine Nintendo magic to the SNES bazooka peripheral.",
+  "story_pt": "Codesenvolvido pela Nintendo R&D1 e Tose em 1993, Yoshi's Safari é o único jogo do Mario concebido como tiro em primeira pessoa com pistola de luz. Montado nas costas do Yoshi por doze fases em Mode 7, Mario dispara contra Goombas, Koopas e chefes mecânicos para libertar a Terra das Joias. Com modo solo ou cooperativo em que um segundo jogador guia o Yoshi, levou o brilho da Nintendo à bazuca do SNES.",
+  "trivia_en": "Yoshi's Safari was the very first Mario title to refer to Princess Toadstool as \"Peach\" in English localization, years before Super Mario 64 popularized the name worldwide.",
+  "trivia_pt": "Yoshi's Safari foi o primeiro jogo ocidental da franquia Mario a chamar a Princesa Toadstool de \"Peach\", anos antes de Super Mario 64 popularizar o nome no ocidente.",
+  "x_to_y": [
+    {
+      "game": "Super Mario World",
+      "reason_en": "Stars the same Mario-and-Yoshi duo in a classic 2D platforming adventure.",
+      "reason_pt": "Traz a mesma dupla Mario e Yoshi em uma aventura clássica de plataforma 2D.",
+      "type": "series"
+    },
+    {
+      "game": "X Zone",
+      "reason_en": "Another brisk Mode 7 light-gun showcase crafted exclusively for the Super Scope.",
+      "reason_pt": "Outro destaque veloz em Mode 7 feito exclusivamente para a Super Scope.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Yoshi's Safari",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

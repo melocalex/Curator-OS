@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo EAD / Argonaut Software",
+  "genre": "Racing",
+  "hook_en": "Squeeze the wheel of expressive polygon racers and bounce across 3D stunt tracks powered by the Super FX chip.",
+  "hook_pt": "Acelere carros poligonais cheios de personalidade por pistas acrobáticas em 3D movidas pelo chip Super FX.",
+  "id": "snes_stunt_race_fx",
+  "player_en": "Nintendo fans adore Stunt Race FX's Pixar-like vehicle charm—complete with blinking headlights for eyes—even while joking about its famously sluggish 15fps pace.",
+  "player_pt": "Fãs da Nintendo adoram o carisma estilo animação dos carros de Stunt Race FX — com faróis que piscam como olhos — mesmo brincando com sua taxa de quadros modesta da era inicial do 3D.",
+  "pub": "Nintendo",
+  "reception_en": "Well received in 1994 for its colorful 3D polygonal tracks, playful vehicle personality, and Mario-world billboards, though critics noted its choppy frame rate and weighty steering took adjustment.",
+  "reception_pt": "Bem recebido em 1994 pelas pistas poligonais coloridas, personalidade divertida dos veículos e placas com personagens da Nintendo, embora a crítica apontasse taxa de quadros baixa e direção pesada.",
+  "sources": "Libretro DB · Wikipedia (Stunt Race FX)",
+  "story_en": "Developed jointly by Nintendo EAD and Argonaut Software in 1994, Stunt Race FX—released in Japan as Wild Trax—was the second SNES cartridge powered by the Super FX GSU-1 co-processor. Players choose between four living, cartoonish vehicles—from the nimble F-Type racer to the hefty 4WD monster truck—competing across looping circuits, underwater tunnels, and obstacle-filled stunt arenas. Its lively world even sneaks in billboard cameos of Mario, Kirby, and Star Fox's Arwing.",
+  "story_pt": "Desenvolvido em conjunto pela Nintendo EAD e pela Argonaut Software em 1994, Stunt Race FX — lançado no Japão como Wild Trax — foi o segundo cartucho do SNES a usar o coprocessador Super FX. Os jogadores escolhem entre quatro veículos expressivos — do ágil F-Type ao robusto caminhão 4WD — disputando circuitos com loopings, túneis submersos e arenas de acrobacias. As pistas ainda escondem outdoors com Mario, Kirby e a Arwing de Star Fox.",
+  "trivia_en": "Before Nintendo rebranded it around playful stunt cars, the project began at Argonaut as a realistic Formula One 3D prototype named 'FX Trax'.",
+  "trivia_pt": "Antes de a Nintendo transformar o visual em carros cartunescos com olhos nos faróis, o projeto nasceu na Argonaut como um protótipo realista de Fórmula 1 chamado 'FX Trax'.",
+  "x_to_y": [
+    {
+      "game": "Star Fox",
+      "reason_en": "The first Nintendo/Argonaut Super FX triumph, trading stunt tracks for space dogfights.",
+      "reason_pt": "O primeiro triunfo da dupla Nintendo e Argonaut com o chip Super FX, levando a ação para o espaço.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Mario Kart",
+      "reason_en": "Delivers blisteringly smooth 60fps SNES arcade racing when you crave crisp speed over 3D polygons.",
+      "reason_pt": "Entrega corridas arcade muito mais rápidas e fluidas no SNES quando você prioriza velocidade pura sobre polígonos 3D.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Stunt Race FX",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

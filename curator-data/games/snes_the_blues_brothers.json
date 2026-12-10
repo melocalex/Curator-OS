@@ -1,0 +1,36 @@
+{
+  "dev": "Titus France",
+  "genre": "Platform",
+  "hook_en": "Slip on the dark sunglasses as Jake or Elwood Blues and dodge cops, crates, and hazards to make your blues gig on time.",
+  "hook_pt": "Coloque os óculos escuros na pele de Jake ou Elwood Blues e drible policiais e armadilhas para chegar a tempo ao show de blues.",
+  "id": "snes_the_blues_brothers",
+  "player_en": "Old-school platformer fans remember its catchy blues riffs and two-player co-op charm, though slippery jumps and maze-like stages demand patience.",
+  "player_pt": "Fãs de plataforma das antigas lembram os riffs cativantes de blues e o charme do modo cooperativo, embora os saltos escorregadios e fases labirínticas exijam paciência.",
+  "pub": "Titus France",
+  "reception_en": "Originally well received on European home computers, the SNES adaptation earned modest marks for solid cartoon visuals and co-op play alongside dated jump physics.",
+  "reception_pt": "Bem recebido originalmente nos computadores europeus, o port de SNES teve avaliações modestas pelo visual simpático e cooperativo, apesar da física de pulo datada.",
+  "sources": "Wikipedia (The Blues Brothers (video game)) · Wikipedia PT",
+  "story_en": "Created by French studio Titus, The Blues Brothers translates the iconic musical comedy duo into a 1990s platformer where Jake and Elwood race through warehouses, shopping malls, and city streets to reach their blues concert. After debuting on PC, Amiga, and Atari ST in 1991, Titus brought the brothers' crate-tossing escapades to Nintendo's 16-bit console in 1993.",
+  "story_pt": "Criado pelo estúdio francês Titus, The Blues Brothers transforma a icônica dupla do cinema e da música em um jogo de plataforma dos anos 1990 em que Jake e Elwood cruzam depósitos, shoppings e ruas para chegar ao show de blues. Após estrear em computadores em 1991, a aventura de arremessar caixas e fugir da polícia chegou ao console de 16-bit da Nintendo em 1993.",
+  "trivia_en": "The SNES cartridge plays a different, upgraded adventure compared to the 1991–1992 computer and 8-bit versions, featuring larger sprites and co-op support.",
+  "trivia_pt": "O cartucho de SNES traz uma aventura aprimorada em relação às versões originais de computador e 8-bit, com sprites maiores e suporte para dois jogadores simultâneos.",
+  "x_to_y": [
+    {
+      "game": "The Blues Brothers: Jukebox Adventure",
+      "reason_en": "The direct sequel sending Jake and Elwood across worlds to recover stolen jukebox records.",
+      "reason_pt": "A sequência direta que leva Jake e Elwood por vários mundos para recuperar discos roubados.",
+      "type": "series"
+    },
+    {
+      "game": "Prehistorik Man",
+      "reason_en": "Another colorful SNES platformer crafted by Titus France with quirky collectible-heavy stages.",
+      "reason_pt": "Outro colorido jogo de plataforma do SNES feito pela Titus France cheio de coletáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Blues Brothers",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

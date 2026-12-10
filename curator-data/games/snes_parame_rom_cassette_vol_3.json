@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Misc",
+  "hook_en": "Third entry in the obscure four-part Parame ROM Cassette catalog, documented solely through SNES preservation records.",
+  "hook_pt": "Terceiro registro do obscuro catálogo de quatro volumes Parame ROM Cassette, documentado apenas por registros de preservação do SNES.",
+  "id": "snes_parame_rom_cassette_vol_3",
+  "player_en": "Rarely discussed outside dedicated preservation circles focused on cataloging uncredited Japanese Super Famicom software.",
+  "player_pt": "Raramente comentado fora de círculos dedicados à preservação e catalogação de softwares japoneses sem créditos do Super Famicom.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception exists; its historical value rests on software preservation and database integrity.",
+  "reception_pt": "Não há recepção crítica verificada; seu valor histórico reside na preservação de software e na integridade de catálogo.",
+  "sources": "Libretro DB / Retro Preservation Catalogs",
+  "story_en": "Parame ROM Cassette Vol. 3 continues the elusive four-volume Japanese ROM sequence recorded in Super NES preservation lists. Without verified developer, publisher, or retail release documentation in public historical databases, its exact purpose and production history remain open questions for retro archivists. Including it transparently avoids losing track of obscure hardware-era software while refusing to invent unverified claims.",
+  "story_pt": "Parame ROM Cassette Vol. 3 dá sequência à série japonesa de quatro volumes registrada em listas de preservação do Super NES. Sem documentação verificada de desenvolvedora, publicadora ou distribuição comercial nas bases históricas públicas, seu propósito exato e histórico seguem em aberto para arquivistas retrô. Incluí-lo com transparência evita apagar softwares obscuros da época sem recorrer a suposições.",
+  "trivia_en": "Japanese preservationists often differentiate \"ROM Cassette\" titles from standard retail releases when software comes from custom, promotional, or specialized hardware runs.",
+  "trivia_pt": "Preservacionistas japoneses costumam usar o termo \"ROM Cassette\" em registros que se distinguem de lançamentos comuns de varejo, ligados a tiragens especiais ou utilitárias.",
+  "x_to_y": [
+    {
+      "game": "Parame ROM Cassette Vol. 2",
+      "reason_en": "Earlier volume in the same numbered four-part Super Famicom ROM series.",
+      "reason_pt": "Volume anterior na mesma série numerada de quatro partes para Super Famicom.",
+      "type": "series"
+    },
+    {
+      "game": "Parame ROM Cassette Vol. 4",
+      "reason_en": "Final numbered installment tracked in this obscure four-volume set.",
+      "reason_pt": "Último volume numerado registrado neste conjunto obscuro de quatro partes.",
+      "type": "series"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Parame ROM Cassette Vol. 3",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

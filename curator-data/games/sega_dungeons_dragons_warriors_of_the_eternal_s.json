@@ -1,0 +1,36 @@
+{
+  "dev": "Westwood Associates",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Lead a party of four D&D heroes through real-time battles and sprawling dungeons on the Sega Genesis.",
+  "hook_pt": "Lidere um grupo de quatro heróis de D&D por masmorras e combates em tempo real no Mega Drive.",
+  "id": "sega_dungeons_dragons_warriors_of_the_eternal_s",
+  "player_en": "RPG fans love its moody atmosphere, crunchy synth soundtrack, and unique swap between overhead world maps and first-person dungeons.",
+  "player_pt": "Fãs de RPG adoram a atmosfera sombria, a trilha eletrônica marcante e a alternância entre mapa aéreo e masmorras em primeira pessoa.",
+  "pub": "Sega",
+  "reception_en": "Praised as a faithful, atmospheric Western-style D&D RPG on a console dominated by Japanese adventures, despite stiff UI menus.",
+  "reception_pt": "Elogiado como um RPG fiel e atmosférico de D&D em estilo ocidental em um console dominado por jogos japoneses, apesar dos menus travados.",
+  "sources": "Libretro DB · Wikipedia (Dungeons & Dragons: Warriors of the Eternal Sun)",
+  "story_en": "Developed by Westwood Associates and published by Sega in 1992, Warriors of the Eternal Sun adapts TSR's classic Dungeons & Dragons Mystara ruleset for 16-bit consoles. Stranded in the Hollow World, a four-hero party explores wilderness ruins in top-down real-time combat before switching to step-based first-person crawling inside dark caverns.",
+  "story_pt": "Desenvolvido pela Westwood Associates e publicado pela Sega em 1992, Warriors of the Eternal Sun adapta as regras clássicas de Mystara de Dungeons & Dragons aos 16 bits. Transportado para o Hollow World, um grupo de quatro heróis explora ruínas em combate aéreo em tempo real e adentra cavernas em primeira pessoa.",
+  "trivia_en": "This was one of the first console RPGs created by Westwood (soon to become Westwood Studios), blending lessons from Eye of the Beholder into Genesis hardware.",
+  "trivia_pt": "Foi um dos primeiros RPGs de console criados pela Westwood (que logo se tornaria Westwood Studios), levando ideias de Eye of the Beholder ao hardware do Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Shining in the Darkness",
+      "reason_en": "Sega's beloved first-person Genesis dungeon crawler if you enjoy grid-based cavern exploration.",
+      "reason_pt": "O querido dungeon crawler em primeira pessoa da Sega no Mega Drive para quem curte explorar cavernas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Phantasy Star IV",
+      "reason_en": "The pinnacle of 16-bit Mega Drive party-based RPG storytelling.",
+      "reason_pt": "O auge da narrativa de RPGs em grupo nos 16 bits do Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Dungeons & Dragons - Warriors of the Eternal Sun",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

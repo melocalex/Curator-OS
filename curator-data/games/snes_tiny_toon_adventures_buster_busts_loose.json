@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Action",
+  "hook_en": "Dash, bounce, and cartoon-crash through Acme Looniversity in Konami's vibrant, slapstick-packed Tiny Toons platformer.",
+  "hook_pt": "Corra, salte e cause confusões dignas de desenho animado pela Acme Looniversity neste vibrante clássico da Konami.",
+  "id": "snes_tiny_toon_adventures_buster_busts_loose",
+  "player_en": "90s kids and speedrunners alike adore its crisp dash mechanics, varied set-piece levels, and playful animated humor.",
+  "player_pt": "Tanto crianças dos anos 90 quanto speedrunners adoram a mecânica ágil de corrida, as fases variadas e o humor digno da TV.",
+  "pub": "Konami",
+  "reception_en": "Earned glowing reviews for looking and sounding like an interactive episode of the TV cartoon, standing among Konami's finest early-90s licensed SNES hits.",
+  "reception_pt": "Recebeu críticas entusiasmadas por parecer um episódio interativo do desenho animado, figurando entre os melhores jogos licenciados da Konami no início do SNES.",
+  "sources": "Libretro DB · Wikipedia (Tiny Toon Adventures: Buster Busts Loose!)",
+  "story_en": "Developed and published by Konami—arriving in Japan in late 1992 and Western territories in 1993—Tiny Toon Adventures: Buster Busts Loose! captures the energetic spirit of Steven Spielberg's hit animated series. Players guide Buster Bunny on a sprint to rescue Babs Bunny from Montana Max across wildly varied stages, from wild-west trains and haunted mansions to football fields and a Star Wars parody finale. Even bonus minigames star Plucky Duck, Hamton, and Furrball between stages.",
+  "story_pt": "Desenvolvido e publicado pela Konami — lançado no Japão no fim de 1992 e no Ocidente em 1993 —, Tiny Toon Adventures: Buster Busts Loose! captura com perfeição a energia do desenho animado produzido por Steven Spielberg. No controle de Perninha (Buster Bunny), o jogador corre para resgatar Lilica do vilão Valentino Troca-Tapa em fases bem distintas, de trens no Velho Oeste e mansões mal-assombradas a partidas de futebol americano e uma paródia espacial. Entre os estágios, minijogos divertidos colocam Plucky, Presuntinho e Frajolinha em cena.",
+  "trivia_en": "The game's final level is an affectionate Star Wars parody set aboard Montana Max's \"Duck Vader\" space station, complete with Buster wielding a carrot-like energy sword.",
+  "trivia_pt": "A fase final do jogo faz uma paródia bem-humorada de Star Wars a bordo da estação espacial do \"Duck Vader\", com direito a Buster enfrentando capangas no espaço.",
+  "x_to_y": [
+    {
+      "game": "Tiny Toon Adventures: Wacky Sports Challenge",
+      "reason_en": "Konami's follow-up SNES Tiny Toons outing trading platforming for four-player party sports.",
+      "reason_pt": "O título seguinte dos Tiny Toons pela Konami no SNES, trocando a plataforma por gincanas para até quatro jogadores.",
+      "type": "series"
+    },
+    {
+      "game": "Animaniacs",
+      "reason_en": "Another bright, joke-filled 16-bit Warner Bros. platformer crafted by Konami.",
+      "reason_pt": "Outro jogo de plataforma vibrante e bem-humorado da Warner Bros. criado pela Konami.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Magical Quest Starring Mickey Mouse",
+      "reason_en": "Matches Buster Busts Loose! for snappy 16-bit animation and top-tier cartoon craft.",
+      "reason_pt": "Empata em animação caprichada de 16 bits e qualidade de adaptação de desenho clássico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Tiny Toon Adventures - Buster Busts Loose!",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

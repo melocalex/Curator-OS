@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Shoot 'em up",
+  "hook_en": "Pastel skies, giant punching fists, and bouncing power-up bells make Konami's cheerful TwinBee shooter an irresistible 16-bit joy.",
+  "hook_pt": "Céus pastéis, punhos gigantes e sinos saltitantes fazem do alegre TwinBee da Konami uma alegria irresistível nos 16-bit.",
+  "id": "snes_pop_n_twinbee",
+  "player_en": "Shmup fans adore its charming sprites, clever bell-juggling risk-reward system, and playful co-op energy sharing.",
+  "player_pt": "Fãs de navinha adoram os sprites encantadores, o sistema de equilibrar tiros nos sinos e a troca divertida de energia no cooperativo.",
+  "pub": "Konami",
+  "reception_en": "Critically praised in Japan and Europe for crisp Mode 7 effects, upbeat music, and accessible arcade polish, though North America missed out entirely.",
+  "reception_pt": "Muito elogiado no Japão e na Europa pelos efeitos nítidos, trilha alegre e polimento arcade acessível, embora nunca tenha saído oficialmente na América do Norte.",
+  "sources": "Libretro DB · Wikipedia (Pop'n TwinBee)",
+  "story_en": "Konami brought its beloved TwinBee series to the Super Famicom and PAL SNES in 1993 as a follow-up to the arcade hit Detana!! TwinBee. Players pilot sentient ships TwinBee and WinBee, juggling airborne bells by shooting them to change their color for upgrades—and even tossing hearts to heal a co-op partner in mid-flight.",
+  "story_pt": "A Konami trouxe a série TwinBee ao Super Famicom e ao SNES europeu em 1993 como continuação direta do arcade Detana!! TwinBee. Os jogadores pilotam as naves TwinBee e WinBee, atirando em sinos no ar para mudar sua cor e liberar melhorias — podendo até arremessar corações para curar o parceiro no cooperativo.",
+  "trivia_en": "A special \"Couple Mode\" lets a weaker player pair with an ace partner, automatically adjusting enemy fire so newcomers can survive alongside veterans.",
+  "trivia_pt": "O modo especial \"Couple Mode\" ajusta a agressividade dos inimigos para que jogadores iniciantes consigam sobreviver ao lado de parceiros experientes.",
+  "x_to_y": [
+    {
+      "game": "Pop'n TwinBee - Rainbow Bell Adventures",
+      "reason_en": "The colorful 1994 SNES platforming spin-off starring the exact same adorable cast.",
+      "reason_pt": "O colorido spin-off de plataforma de 1994 no SNES com o mesmo elenco adorável.",
+      "type": "series"
+    },
+    {
+      "game": "Parodius",
+      "reason_en": "Konami's sister SNES cute 'em up where TwinBee even appears as a playable character!",
+      "reason_pt": "Outro cute 'em up da Konami no SNES em que o próprio TwinBee aparece como personagem jogável!",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "If you appreciate Konami's signature 16-bit technical flair and inventive vertical shooter bosses.",
+      "reason_pt": "Se você admira o capricho técnico da Konami e chefes criativos em shooters verticais de 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Pop'n TwinBee",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

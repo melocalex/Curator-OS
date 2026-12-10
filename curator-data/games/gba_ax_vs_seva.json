@@ -1,0 +1,42 @@
+{
+  "dev": "Crawfish Interactive",
+  "genre": "Shooter",
+  "hook_en": "Experience Crawfish Interactive's jaw-dropping pseudo-3D GBA shooter engine in this spy thriller based on Ecks vs. Sever.",
+  "hook_pt": "Experimente o impressionante motor pseudo-3D de tiro da Crawfish Interactive neste thriller de espionagem baseado em Ecks vs. Sever.",
+  "id": "gba_ax_vs_seva",
+  "player_en": "GBA technical enthusiasts celebrate Ecks vs. Sever as a miniature programming miracle, highlighting its smooth frame rate, dual campaigns, and link-cable multiplayer.",
+  "player_pt": "Entusiastas da parte técnica do GBA celebram Ecks vs. Sever como um pequeno milagre de programação, destacando a fluidez, as duas campanhas e o multiplayer via cabo link.",
+  "pub": "BAM! Entertainment",
+  "reception_en": "Known officially as Ecks vs. Sever, the 2001 GBA shooter earned widespread praise from critics for pushing impressive Doom-era 3D visuals on handheld hardware—ironically outshining the 2002 film it preceded.",
+  "reception_pt": "Conhecido oficialmente como Ecks vs. Sever, o jogo de tiro de 2001 recebeu amplos elogios da crítica por extrair gráficos 3D surpreendentes do portátil — superando com folga o filme lançado no ano seguinte.",
+  "sources": "Catalog entry (translated title for Ecks vs. Sever, GBA)",
+  "story_en": "Translated literally in Asian catalogs as Ax vs Seva, this game corresponds to Crawfish Interactive's 2001 cult favorite Ecks vs. Sever, published by BAM! Entertainment. Remarkably, the Game Boy Advance FPS launched nearly a year before the theatrical movie Ballistic: Ecks vs. Sever, utilizing a custom raycasting-style engine that ran far smoother than many contemporaries. Players tackle separate spy-action campaigns as either FBI agent Jeremiah Ecks or rogue operative Sever.",
+  "story_pt": "Traduzido literalmente em catálogos asiáticos como Ax vs Seva, este título corresponde ao cultuado Ecks vs. Sever (2001), criado pela Crawfish Interactive e publicado pela BAM! Entertainment. Curiosamente, o FPS de Game Boy Advance saiu quase um ano antes do filme Ballistic: Ecks vs. Sever, rodando em um motor próprio super fluido onde o jogador vive campanhas distintas como Jeremiah Ecks ou Sever.",
+  "trivia_en": "Because the film's release was delayed until 2002, Crawfish Interactive shipped the GBA game in 2001—and even returned to build a sequel, Ballistic: Ecks vs. Sever, the following year.",
+  "trivia_pt": "Como o filme foi adiado para 2002, a Crawfish Interactive lançou o jogo de GBA já em 2001 — e ainda desenvolveu uma sequência, Ballistic: Ecks vs. Sever, no ano seguinte.",
+  "x_to_y": [
+    {
+      "game": "Ballistic: Ecks vs. Sever (GBA)",
+      "reason_en": "Crawfish Interactive's even more polished 2002 follow-up with enhanced weapons and levels.",
+      "reason_pt": "A sequência ainda mais polida de 2002 da Crawfish Interactive, com armas e fases aprimoradas.",
+      "type": "series"
+    },
+    {
+      "game": "Doom (GBA)",
+      "reason_en": "Shares the adrenaline-fueled early-GBA corridor shooting showcase on Nintendo's handheld.",
+      "reason_pt": "Compartilha o impacto dos primeiros jogos de tiro em corredores 3D no portátil da Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Duke Nukem Advance (GBA)",
+      "reason_en": "Builds on the same era of smooth, fast-paced handheld first-person shooters.",
+      "reason_pt": "Segue na mesma safra de jogos de tiro em primeira pessoa rápidos e fluidos para o GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Ax vs Seva",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

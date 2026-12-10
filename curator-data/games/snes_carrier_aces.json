@@ -1,0 +1,36 @@
+{
+  "dev": "GameTek",
+  "genre": "Simulation",
+  "hook_en": "Scrape the Pacific waves in WWII dogfights and nail tense carrier landings—even in two-player split-screen.",
+  "hook_pt": "Rasanteie sobre o Pacífico em combates aéreos da Segunda Guerra e pouse em porta-aviões — inclusive em tela dividida para dois jogadores.",
+  "id": "snes_carrier_aces",
+  "player_en": "SNES flight-sim fans respect its impressive Mode 7 dogfights and rare two-player split-screen aerial battles, even if carrier landings test everyone's patience.",
+  "player_pt": "Fãs de simulação aérea no SNES respeitam os duelos em Mode 7 e o raro modo de tela dividida para dois jogadores, mesmo que pousar no porta-aviões exija nervos de aço.",
+  "pub": "GameTek",
+  "reception_en": "Reviews praised its smooth cockpit perspective and head-to-head split-screen dogfighting, while noting repetitive ocean backdrops and unforgiving landing mechanics.",
+  "reception_pt": "Críticos elogiaram a fluidez da cabine em primeira pessoa e os duelos em tela dividida, mas apontaram cenários oceânicos repetitivos e pousos implacáveis.",
+  "sources": "Libretro DB · Wikipedia (Carrier Aces)",
+  "story_en": "Published by GameTek in 1995 (and developed by UK studio Syrox Developments), Carrier Aces drops players into World War II Pacific naval aviation. Piloting classic carrier-based fighters like Hellcats and Corsairs, aviators intercept bombers, torpedo enemy fleets, and line up precarious landings on pitching aircraft carrier decks.",
+  "story_pt": "Publicado pela GameTek em 1995 (com desenvolvimento do estúdio britânico Syrox Developments), Carrier Aces leva o jogador à aviação naval no Pacífico durante a Segunda Guerra Mundial. Pilotando caças clássicos como Hellcats e Corsairs, você intercepta bombardeiros, torpedeia frotas e realiza pousos tensos no convés dos porta-aviões.",
+  "trivia_en": "In Japan, the game was published by Starfish—an uncommon instance of a Western-built SNES flight simulator receiving an official Japanese localization.",
+  "trivia_pt": "No Japão, o título foi lançado pela Starfish — um caso incomum de simulador de voo ocidental para SNES receber localização oficial japonesa.",
+  "x_to_y": [
+    {
+      "game": "Blazing Skies",
+      "reason_en": "Another ambitious SNES historical combat flight sim mixing dogfights and bombing missions.",
+      "reason_pt": "Outro simulador aéreo histórico ambicioso do SNES misturando duelos e bombardeios.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Turn and Burn: No-Fly Zone",
+      "reason_en": "Fast-paced SNES cockpit dogfighting focused on modern jet-age aerial duels.",
+      "reason_pt": "Combate aéreo em cabine no SNES com foco em duelos velozes de caças modernos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Carrier Aces",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

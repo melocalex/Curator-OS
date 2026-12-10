@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Simulation",
+  "hook_en": "Keep busy runways safe by guiding jets through tense skies in TechnoBrain's cult ATC sim!",
+  "hook_pt": "Mantenha pistas movimentadas seguras guiando jatos pelos céus neste cult simulador de controle aéreo!",
+  "id": "gba_i_am_an_air_traffic_controller",
+  "player_en": "Simulation buffs love the crisp handheld adaptation of Boku wa Koukuu Kanseikan, praising its calm yet high-pressure gameplay.",
+  "player_pt": "Fãs de simulação adoram a adaptação portátil de Boku wa Koukuu Kanseikan, elogiando a mistura única de calma e tensão.",
+  "pub": "Unknown",
+  "reception_en": "Well liked in Japan as a clever pocket spin on TechnoBrain's hit air-traffic-control PC franchise.",
+  "reception_pt": "Bem recebido no Japão como uma versão portátil inteligente da famosa franquia de controle de tráfego aéreo da TechnoBrain.",
+  "sources": "GBA Catalog · Boku wa Koukuu Kanseikan Series History",
+  "story_en": "\"I Am an Air Traffic Controller\" is the direct translation of Boku wa Koukuu Kanseikan, a Japan-exclusive 2001 Game Boy Advance adaptation of TechnoBrain's beloved airport management series. Players issue takeoff, landing, and taxiing commands to incoming aircraft, juggling tight schedules and runway congestion before delays spiral out of control.",
+  "story_pt": "\"I Am an Air Traffic Controller\" é a tradução direta de Boku wa Koukuu Kanseikan, adaptação de 2001 exclusiva do Japão para Game Boy Advance da famosa série da TechnoBrain. O jogador emite ordens de decolagem, pouso e taxiamento para aeronaves, equilibrando horários apertados e pistas lotadas antes que o caos tome conta.",
+  "trivia_en": "In the West, the series later became known as Air Traffic Chaos on Nintendo DS—making this GBA cartridge an early portable milestone for the franchise.",
+  "trivia_pt": "No Ocidente, a série ficou conhecida mais tarde no Nintendo DS como Air Traffic Chaos, tornando este cartucho de GBA um marco portátil inicial da franquia.",
+  "x_to_y": [
+    {
+      "game": "Air Traffic Chaos (DS)",
+      "reason_en": "Follows directly in the Boku wa Koukuu Kanseikan lineage with touch-screen runway control.",
+      "reason_pt": "Segue diretamente a linhagem de Boku wa Koukuu Kanseikan com controle de pista na tela de toque.",
+      "type": "series"
+    },
+    {
+      "game": "Densha de Go! Advance",
+      "reason_en": "Another quintessential Japanese transportation sim on GBA that rewards precision and timing.",
+      "reason_pt": "Outro simulador japonês clássico de transportes no GBA que recompensa precisão e pontualidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "I am an air traffic controller",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

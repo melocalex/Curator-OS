@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom Production Studio 2",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Upgrade MegaMan.EXE with dynamic Style Changes and dismantle the Gospel syndicate in this sharper, deeper sequel.",
+  "hook_pt": "Evolua MegaMan.EXE com as transformações Style Change e enfrente o sindicato Gospel nesta sequência mais afiada e profunda.",
+  "id": "gba_megaman_battle_network_2",
+  "player_en": "Series veterans celebrate Style Changes, Program Advances, and far cleaner internet map layouts compared to the first game.",
+  "player_pt": "Veteranos da série celebram os Style Changes, os Program Advances e os mapas da rede muito mais legíveis em relação ao primeiro jogo.",
+  "pub": "Ubisoft",
+  "reception_en": "Praised across the board as a major step forward from the original, refining deck strategy, difficulty balance, and world design.",
+  "reception_pt": "Amplamente elogiado como um grande avanço em relação ao primeiro capítulo, refinando a estratégia de baralhos, o equilíbrio e o desenho de mapas.",
+  "sources": "Libretro DB · Wikipedia (Mega Man Battle Network 2) · Wikipedia PT",
+  "story_en": "Mega Man Battle Network 2 (Rockman.EXE 2 in Japan) was developed by Capcom Production Studio 2, launching in late 2001 in Japan and arriving in North America and Europe in 2002 (where Ubisoft handled European publishing). Picking up after the events of the first game, Lan Hikari and MegaMan.EXE confront the ruthless NetCrime organization Gospel. The sequel dramatically improved battle pacing and added Style Changes—elemental and tactical forms shaped by how you fight.",
+  "story_pt": "Mega Man Battle Network 2 (Rockman.EXE 2 no Japão) foi desenvolvido pela Capcom Production Studio 2, estreando no Japão no fim de 2001 e chegando à América do Norte e Europa em 2002 (com publicação europeia da Ubisoft). Dando sequência direta ao primeiro jogo, coloca Lan Hikari e MegaMan.EXE contra a perigosa organização criminosa Gospel. A continuação acelerou o ritmo dos combates e introduziu os Style Changes, formas elementais e táticas moldadas pelo estilo de luta do jogador.",
+  "trivia_en": "A player's battle habits—such as relying heavily on Buster shots, Battle Chips, or shields—directly determine which Style Change MegaMan.EXE unlocks.",
+  "trivia_pt": "Os hábitos do jogador em batalha — como priorizar tiros de Buster, Battle Chips ou escudos — definem diretamente qual Style Change MegaMan.EXE desbloqueia.",
+  "x_to_y": [
+    {
+      "game": "Mega Man Battle Network",
+      "reason_en": "The 2001 series opener that introduced Lan, MegaMan.EXE, and the Cyberworld battle grid.",
+      "reason_pt": "O capítulo inaugural de 2001 que apresentou Lan, MegaMan.EXE e a grade de batalhas virtuais.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man Battle Network 3",
+      "reason_en": "Builds directly on Battle Network 2's Style system with the Navi Customizer and twin-version exclusives.",
+      "reason_pt": "Aprofunda o sistema de estilos do segundo jogo com o Navi Customizer e versões duplas.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Megaman Battle Network 2",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

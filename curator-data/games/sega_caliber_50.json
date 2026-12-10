@@ -1,0 +1,36 @@
+{
+  "dev": "SETA",
+  "genre": "Action",
+  "hook_en": "Storm jungle trenches and rescue POWs with a 360-degree rotating gun in SETA's punchy top-down shooter.",
+  "hook_pt": "Invada trincheiras na selva e resgate prisioneiros com mira giratória neste tiroteio visto de cima da SETA.",
+  "id": "sega_caliber_50",
+  "player_en": "Arcade fans appreciate its Ikari Warriors-style rotary-aiming action and co-op mayhem, even though the Genesis lacks the arcade cabinet's twist-stick.",
+  "player_pt": "Fãs de fliperama curtem a ação estilo Ikari Warriors com mira rotativa e modo cooperativo, mesmo sem a alavanca giratória do gabinete original no Mega Drive.",
+  "pub": "Visco",
+  "reception_en": "Released around 1991, the Genesis conversion drew modest reviews as a straightforward, tough-as-nails military run-and-gun for coin-op traditionalists.",
+  "reception_pt": "Lançada por volta de 1991, a conversão para Mega Drive recebeu análises discretas como um jogo de tiro militar direto e muito difícil para saudosistas dos fliperamas.",
+  "sources": "Libretro DB",
+  "story_en": "Originally developed by SETA for 1989 arcades and adapted for the Sega Genesis by Visco and Mentrix in 1991, Caliber .50 throws players behind enemy lines in a Vietnam-style warzone. Advancing vertically through dense jungles, rivers, and bunkers, solo or two-player commandos lock their firing angle, toss grenades, and rescue hostages from prison camps. Without the arcade's rotary joystick, the Genesis maps aim-locking and rotation onto face buttons.",
+  "story_pt": "Criado originalmente pela SETA nos fliperamas em 1989 e levado ao Mega Drive pela Visco e Mentrix em 1991, Caliber .50 envia um ou dois comandos para trás das linhas inimigas em plena selva. Avançando verticalmente por rios, trincheiras e acampamentos, é possível travar o ângulo dos disparos, lançar granadas e libertar prisioneiros de guerra. Sem o manche giratório do fliperama, o controle do Mega Drive adapta a rotação da mira nos botões frontais.",
+  "trivia_en": "In arcades, Caliber .50 used mechanical rotary joysticks identical to SNK's Ikari Warriors and Time Soldiers so players could walk one way while firing another.",
+  "trivia_pt": "Nos fliperamas, Caliber .50 usava alavancas mecânicas giratórias como as de Ikari Warriors para caminhar em uma direção enquanto atirava em outra.",
+  "x_to_y": [
+    {
+      "game": "Mercs",
+      "reason_en": "Capcom's flagship Genesis top-down military run-and-gun with crisper visuals and blistering pace.",
+      "reason_pt": "O grande clássico militar visto de cima da Capcom no Mega Drive, com visual mais limpo e ritmo eletrizante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Crack Down",
+      "reason_en": "Delivers two-player overhead tactical shooting and explosive infiltration on Sega's 16-bit hardware.",
+      "reason_pt": "Entrega tiroteio tático visto de cima para dois jogadores no console de 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Caliber.50",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

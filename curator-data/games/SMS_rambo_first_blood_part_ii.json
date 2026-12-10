@@ -1,0 +1,42 @@
+{
+  "dev": "SEGA",
+  "genre": "Shooter",
+  "hook_en": "Blast through jungle strongholds with machine guns and explosive arrows in SEGA's intense overhead commando shooter.",
+  "hook_pt": "Rompa fortalezas na selva com metralhadoras e flechas explosivas neste intenso jogo de ação militar da SEGA.",
+  "id": "SMS_rambo_first_blood_part_ii",
+  "player_en": "Master System veterans remember its punchy Ikari Warriors-style co-op action, explosive arrow power-ups, and blistering jungle pace.",
+  "player_pt": "Veteranos do Master System lembram com carinho da ação cooperativa intensa ao estilo Ikari Warriors, das flechas explosivas e do ritmo frenético na selva.",
+  "pub": "SEGA",
+  "reception_en": "Celebrated as one of the Master System's strongest early action cartridges, offering brisk arcade shooting and solid two-player cooperative play.",
+  "reception_pt": "Celebrado como um dos melhores cartuchos de ação do início do Master System, elogiado pelo tiroteio ágil e pelo modo cooperativo para dois jogadores.",
+  "sources": "Libretro DB · Wikipedia (Rambo (1985 video game))",
+  "story_en": "Released for the Master System in 1986, SEGA's Rambo: First Blood Part II transforms an original overhead commando shooter into an official movie tie-in for North America. Playing solo or in two-player co-op, you march northward through enemy camps, rescuing POWs while swapping between rapid machine-gun fire and screen-clearing explosive arrows. Tight enemy ambushes and boss barricades keep the trigger finger busy from start to finish.",
+  "story_pt": "Lançado para o Master System em 1986, Rambo: First Blood Part II da SEGA adaptou um jogo original de ação militar vertical como licença oficial do filme na América do Norte. Sozinho ou em modo cooperativo, você avança pela selva resgatando prisioneiros enquanto alterna entre metralhadora contínua e flechas explosivas devastadoras. Emboscadas rápidas e barreiras de chefes mantêm a adrenalina em alta do início ao fim.",
+  "trivia_en": "In Japan the exact same game was released as Ashura, while in Europe it was renamed Secret Command without the Rambo license.",
+  "trivia_pt": "No Japão, o mesmo jogo saiu como Ashura, enquanto na Europa foi rebatizado de Secret Command sem a licença de Rambo.",
+  "x_to_y": [
+    {
+      "game": "Time Soldiers",
+      "reason_en": "Features the same overhead run-and-gun energy with time-traveling battlefields on Master System.",
+      "reason_pt": "Entrega a mesma energia de tiroteio em visão superior, agora em batalhas através do tempo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gain Ground",
+      "reason_en": "Offers tactical squad-based overhead combat from SEGA on the Master System.",
+      "reason_pt": "Oferece combates táticos em visão superior com esquadrões variados da própria SEGA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rambo III",
+      "reason_en": "SEGA's follow-up licensed movie shooter for the Mega Drive/Genesis.",
+      "reason_pt": "A sequência licenciada pela SEGA nos 16 bits do Mega Drive.",
+      "type": "series"
+    }
+  ],
+  "year": "1986",
+  "title": "Rambo - First Blood Part II",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

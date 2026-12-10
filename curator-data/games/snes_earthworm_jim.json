@@ -1,0 +1,37 @@
+{
+  "dev": "Shiny Entertainment",
+  "genre": "Action",
+  "hook_en": "Slip into a super-powered cyber-suit and whip, blast, and cow-launch through absurd 90s cartoon chaos.",
+  "hook_pt": "Vista um supertraje cibernético e use seu chicote, pistola e vacas voadoras em um caos cartunesco dos anos 90.",
+  "id": "snes_earthworm_jim",
+  "player_en": "Loved for its wild Saturday-morning animation, bizarre bosses like Bob the Killer Goldfish, and cheeky humor.",
+  "player_pt": "Amado pela animação digna de desenho animado, chefes bizarros como Bob o Peixinho Dourado Assassino e humor ácido.",
+  "pub": "Virgin",
+  "reception_en": "Praised across magazines for groundbreaking hand-drawn animation, tight run-and-gun action, and surreal wit, becoming a major 16-bit hit.",
+  "reception_pt": "Elogiado pelas revistas pela animação desenhada à mão inovadora, ação precisa e humor surreal, tornando-se um grande sucesso dos 16 bits.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Earthworm Jim (video game)) · Wikipedia PT",
+  "story_en": "Created by Doug TenNapel and David Perry's Shiny Entertainment in 1994, Earthworm Jim transformed an ordinary earthworm into an accidental superhero after an ultra-high-tech space suit fell from the sky. Using his own body as a whip alongside plasma blasters, Jim leaps through junkyards, bungee-drops into abysses, and battles Psy-Crow in unforgettable style.",
+  "story_pt": "Criado por Doug TenNapel e pela Shiny Entertainment de David Perry em 1994, Earthworm Jim transformou uma minhoca comum em herói acidental quando um traje espacial ultratecnológico caiu do céu. Usando o próprio corpo como chicote além de sua pistola de plasma, Jim salta por ferros-velhos, salta de bungee jump e enfrenta Psy-Crow com estilo inconfundível.",
+  "trivia_en": "Shiny Entertainment animated the sprites traditionally on paper before digitizing them, giving Jim unusually expressive slapstick motion for 16-bit hardware.",
+  "trivia_pt": "A Shiny Entertainment desenhou as animações tradicionalmente no papel antes de digitalizá-las, garantindo a Jim expressividade rara na geração 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim 2",
+      "reason_en": "Doubles down on absurd genre-bending levels, puppy-catching mini-games, and surreal comedy.",
+      "reason_pt": "Dobra a aposta em fases absurdas que misturam gêneros, minijogos malucos e comédia surreal.",
+      "type": "series"
+    },
+    {
+      "game": "Boogerman: A Pick and Flick Adventure",
+      "reason_en": "Shares that unapologetically goofy mid-90s gross-out cartoon platformer attitude.",
+      "reason_pt": "Compartilha a irreverência cartunesca escrachada típica dos jogos de plataforma da metade dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Earthworm Jim",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

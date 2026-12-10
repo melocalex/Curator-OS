@@ -1,0 +1,42 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Platform",
+  "hook_en": "Blast off as Buzz Lightyear across colorful stages to rescue Woody before he ships to Japan.",
+  "hook_pt": "Decole com Buzz Lightyear por fases coloridas para resgatar Woody antes que ele seja enviado ao Japão.",
+  "id": "gb_toy_story_2",
+  "player_en": "Fans enjoy the bright GBC palette and crisp laser-blasting action, making it an approachable companion to the 3D console hit.",
+  "player_pt": "Fãs curtem as cores vivas no GBC e os disparos de laser ágeis, formando um acompanhamento acessível ao sucesso 3D dos consoles.",
+  "pub": "THQ",
+  "reception_en": "Earned respectable reviews as a clean, kid-friendly Game Boy Color platformer that translated Pixar's 1999 sequel nicely for portable play.",
+  "reception_pt": "Teve boas críticas como um jogo de plataforma limpo e acessível no Game Boy Color, traduzindo bem o filme de 1999 da Pixar para partidas portáteis.",
+  "sources": "Wikipedia (Toy Story 2 (video game))",
+  "story_en": "Developed by Tiertex Design Studios and published by THQ in November 1999, the Game Boy Color edition of Toy Story 2 puts Buzz Lightyear in the starring role. Guided loosely by the animated film's rescue plot, Buzz leaps across Andy's neighborhood, Al's Toy Barn, and airport tarmacs to bring Woody home.",
+  "story_pt": "Desenvolvido pela Tiertex Design Studios e publicado pela THQ em novembro de 1999, o Toy Story 2 do Game Boy Color coloca Buzz Lightyear no papel principal. Seguindo a trama de resgate do filme, Buzz atravessa a vizinhança, a loja Al's Toy Barn e o aeroporto para salvar Woody.",
+  "trivia_en": "While Traveller's Tales and Activision delivered a full 3D platformer for PlayStation and N64, Tiertex crafted this wholly separate 2D side-scroller exclusively for Game Boy Color.",
+  "trivia_pt": "Enquanto Traveller's Tales e Activision criaram um jogo 3D para PlayStation e N64, a Tiertex desenvolveu esta aventura 2D totalmente independente para o Game Boy Color.",
+  "x_to_y": [
+    {
+      "game": "Toy Story (Game Boy)",
+      "reason_en": "The 1996 monochrome Game Boy precursor starring Woody.",
+      "reason_pt": "O predecessor monocromático de 1996 estrelado por Woody.",
+      "type": "series"
+    },
+    {
+      "game": "Toy Story 2: Buzz Lightyear to the Rescue! (PS1 / N64)",
+      "reason_en": "The full 3D home-console adventure released the same season.",
+      "reason_pt": "A aclamada aventura em 3D dos consoles domésticos lançada na mesma época.",
+      "type": "series"
+    },
+    {
+      "game": "A Bug's Life (Game Boy Color)",
+      "reason_en": "Another colorful Pixar side-scroller on Game Boy Color from the same team.",
+      "reason_pt": "Outro jogo colorido da Pixar no Game Boy Color feito pela mesma equipe.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1999",
+  "title": "Toy Story 2",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

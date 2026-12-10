@@ -1,0 +1,36 @@
+{
+  "dev": "Video System",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pick an international ace pilot and unleash screen-clearing smart bombs in Video System's brisk arcade vertical shooter.",
+  "hook_pt": "Escolha um ás da aviação internacional e dispare bombas devastadoras neste frenético shoot 'em up vertical de arcade.",
+  "id": "snes_aero_fighters",
+  "player_en": "Shmup enthusiasts praise its tight arcade pacing, memorable quirky pilots, and two-player co-op, making it a prized SNES cartridge among collectors.",
+  "player_pt": "Entusiastas de shmup elogiam seu ritmo ágil de arcade, pilotos carismáticos e modo cooperativo, tornando o cartucho muito disputado por colecionadores.",
+  "pub": "Video System",
+  "reception_en": "Well regarded by arcade shooter fans as a faithful home conversion of Sonic Wings, praised for fast action despite slight visual concessions on SNES.",
+  "reception_pt": "Bem visto por fãs de arcade como uma conversão fiel de Sonic Wings, elogiado pela ação rápida apesar de leves simplificações visuais no SNES.",
+  "sources": "Libretro DB; Wikipedia (Aero Fighters); Wikipedia PT",
+  "story_en": "Originally released in arcades in 1992 as Sonic Wings, Video System brought its vertical shoot 'em up to the Super Famicom in 1993 and North America in 1994. Players choose from four distinct fighter jets—each piloted by colorful personalities like a pop star or a ninja—blasting through randomized stage orders to stop an enigmatic alien threat.",
+  "story_pt": "Lançado originalmente nos arcades em 1992 como Sonic Wings, o shoot 'em up vertical da Video System chegou ao Super Famicom em 1993 e à América do Norte em 1994. Os jogadores escolhem entre quatro caças — pilotados por figuras excêntricas como uma estrela pop e um ninja — enfrentando fases em ordem variada contra uma ameaça alienígena.",
+  "trivia_en": "Key developers from the Aero Fighters team left Video System shortly after its release to found Psikyo, famed for Strikers 1945 and Gunbarich.",
+  "trivia_pt": "Integrantes-chave da equipe de Aero Fighters deixaram a Video System logo após o lançamento para fundar a Psikyo, famosa por Strikers 1945.",
+  "x_to_y": [
+    {
+      "game": "Sonic Wings Special",
+      "reason_en": "Later compilation/sequel expanding the series' roster of quirky pilots and jet fighters.",
+      "reason_pt": "Sequência posterior que amplia o elenco excêntrico de pilotos e caças da série.",
+      "type": "series"
+    },
+    {
+      "game": "U.N. Squadron",
+      "reason_en": "Top-tier SNES arcade flight shooter featuring selectable pilots and upgradable aircraft.",
+      "reason_pt": "Excelente shooter aéreo de arcade no SNES com pilotos selecionáveis e melhoria de aeronaves.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Aero Fighters",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

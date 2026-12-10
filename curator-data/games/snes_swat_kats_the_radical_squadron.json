@@ -1,0 +1,36 @@
+{
+  "dev": "AIM",
+  "genre": "Action",
+  "hook_en": "Strap into turbojet gear and blast Megakat City's villains as T-Bone and Razor in this punchy late-SNES cartoon actioner.",
+  "hook_pt": "Equipe o arsenal a jato e enfrente os vilões de Megakat City como T-Bone e Razor neste jogo de ação animado do SNES.",
+  "id": "snes_swat_kats_the_radical_squadron",
+  "player_en": "Cartoon fans love switching between T-Bone and Razor's gadgets and flying the Turbokat jet, even as tough boss spikes catch newcomers off guard.",
+  "player_pt": "Fãs do desenho curtem alternar os apetrechos de T-Bone e Razor e pilotar o caça Turbokat, apesar de alguns chefes exigentes.",
+  "pub": "Hudson Soft",
+  "reception_en": "Praised by fans of the Hanna-Barbera show for vibrant sprite art and faithful episode bosses, though uneven hitboxes kept it a cult gem.",
+  "reception_pt": "Elogiado pelos fãs da animação da Hanna-Barbera pelos sprites vibrantes e chefes fiéis ao desenho, permanecendo como um cult querido.",
+  "sources": "Libretro DB · Wikipedia (SWAT Kats: The Radical Squadron (video game))",
+  "story_en": "Developed by AIM and published by Hudson Soft exclusively in North America in August 1995, SWAT Kats: The Radical Squadron adapted Hanna-Barbera's hit feline action cartoon. Players jump, shoot, and jet-glide across Megakat City stages as Chance \"T-Bone\" Furlong and Jake \"Razor\" Clawson, tackling familiar foes like Dark Kat and the Metallikats. Side-scrolling Turbokat flight stages break up the on-foot gunplay.",
+  "story_pt": "Desenvolvido pela AIM e lançado pela Hudson Soft na América do Norte em agosto de 1995, SWAT Kats: The Radical Squadron adaptou o popular desenho de ação da Hanna-Barbera. Os jogadores avançam por fases de Megakat City no controle de T-Bone e Razor, enfrentando vilões clássicos como Dark Kat e os Metallikats. Fases de voo a bordo do jato Turbokat quebram o ritmo do tiroteio a pé.",
+  "trivia_en": "In 2-player versus or tag-style boss runs, you can freely pick between T-Bone's heavier firepower and Razor's nimbler claw-arm gadgets.",
+  "trivia_pt": "O jogo permite aproveitar os equipamentos distintos da dupla, combinando o poder de fogo pesado de T-Bone com os apetrechos ágeis de Razor.",
+  "x_to_y": [
+    {
+      "game": "Biker Mice from Mars",
+      "reason_en": "Another 90s anthropomorphic action cartoon turned into a surprisingly punchy SNES cartridge.",
+      "reason_pt": "Outro desenho animado de ação dos anos 90 transformado em um cartucho surpreendentemente bom no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega Man X",
+      "reason_en": "Offers similarly snappy side-scrolling blaster action, wall-kicks, and themed villain stages.",
+      "reason_pt": "Entrega ação lateral ágil com tiros carregados, saltos em parede e fases temáticas de chefes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "SWAT Kats - The Radical Squadron",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

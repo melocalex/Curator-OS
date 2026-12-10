@@ -1,0 +1,36 @@
+{
+  "dev": "Unique Development Studios",
+  "genre": "Racing",
+  "hook_en": "Smash rivals, crush cars, and unleash oversized monster-truck mayhem across destructible GBA arenas.",
+  "hook_pt": "Esmague rivais, amasse carros e espalhe destruição com caminhões-monstro gigantes em arenas do GBA.",
+  "id": "gba_monster_jam_maximum_destruction",
+  "player_en": "Arcade demolition fans enjoy its straightforward ramming combat, explosive power-ups, and recognizable monster trucks like Grave Digger.",
+  "player_pt": "Fãs de demolição arcade gostam das batidas diretas, dos bônus explosivos e de caminhões famosos como o Grave Digger.",
+  "pub": "Ubisoft",
+  "reception_en": "Received mixed reviews on GBA, recognized as a fast-paced vehicular combat spin on the console demolition racer within 2D sprite limits.",
+  "reception_pt": "Recebeu críticas mistas no GBA, sendo visto como uma adaptação ágil de combate veicular dentro das limitações 2D do portátil.",
+  "sources": "Libretro DB",
+  "story_en": "Monster Jam: Maximum Destruction rolled onto the Game Boy Advance in 2002, developed by Unique Development Studios and published by Ubisoft. Sharing branding with the console vehicular-combat release starring iconic trucks such as Grave Digger and Goldberg, the GBA edition focuses on overhead and angled arena brawls. Players ram rival trucks, snatch weapon pickups, and wreck destructible props to rack up chaos points.",
+  "story_pt": "Monster Jam: Maximum Destruction chegou ao Game Boy Advance em 2002, desenvolvido pela Unique Development Studios e publicado pela Ubisoft. Compartilhando a marca da versão de consoles com caminhões famosos como Grave Digger e Goldberg, a edição portátil aposta em arenas de combate veicular com visão elevada. O jogador colide contra rivais, coleta armas espalhadas pelo cenário e destrói estruturas para acumular pontos de caos.",
+  "trivia_en": "Unlike the 3D console versions created by Inland Productions, the GBA edition was built from the ground up with top-down arcade gameplay.",
+  "trivia_pt": "Ao contrário das versões 3D de console criadas pela Inland Productions, a edição de GBA foi construída do zero com foco em ação arcade com visão superior.",
+  "x_to_y": [
+    {
+      "game": "Monster Truck Madness (GBA)",
+      "reason_en": "Swaps arena demolition for isometric off-road monster-truck racing on the handheld.",
+      "reason_pt": "Troca a demolição em arena por corridas isométricas de caminhões-monstro fora de estrada no portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Driven (GBA) / Smuggler's Run (GBA)",
+      "reason_en": "Early GBA vehicular action games built around rugged overhead driving and chase objectives.",
+      "reason_pt": "Jogos de ação veicular do início do GBA centrados em direção com visão superior e missões intensas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Monster Jam - Maximum Destruction",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

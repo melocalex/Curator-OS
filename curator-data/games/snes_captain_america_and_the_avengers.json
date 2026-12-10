@@ -1,0 +1,36 @@
+{
+  "dev": "Data East",
+  "genre": "Action",
+  "hook_en": "Unite Captain America, Iron Man, Hawkeye, and Vision to smash Red Skull's robots in Data East's comic-book brawler.",
+  "hook_pt": "Una Capitão América, Homem de Ferro, Gavião Arqueiro e Visão para deter o Caveira Vermelha neste clássico de pancadaria da Data East.",
+  "id": "snes_captain_america_and_the_avengers",
+  "player_en": "Arcade veterans love the campy voice samples and comic-book villains, though many note the SNES port feels stiffer and drops from four players to two.",
+  "player_pt": "Veteranos de fliperama adoram as falas bregas e os vilões dos quadrinhos, embora apontem que o port de SNES é mais travado e cai de quatro para dois jogadores.",
+  "pub": "Data East",
+  "reception_en": "While the 1991 arcade cabinet won fans for four-player comic spectacle, the 1993 SNES port received cooler reviews for choppy pacing and downgraded audio compared to Genesis.",
+  "reception_pt": "Enquanto o arcade de 1991 conquistou fãs pelo espetáculo para quatro jogadores, a versão de SNES em 1993 teve recepção mais fria pelo ritmo menos fluido e cortes técnicos.",
+  "sources": "Libretro DB · Wikipedia (Captain America and The Avengers) · Wikipedia PT",
+  "story_en": "Data East brought its 1991 arcade beat 'em up Captain America and the Avengers to the SNES in 1993, letting two players team up as Captain America, Iron Man, Vision, or Hawkeye. Mixing street-brawling stages with side-scrolling flight-shooter segments, Earth's Mightiest Heroes battle Mandarin, Ultron, and Red Skull across five comic-inspired acts.",
+  "story_pt": "A Data East adaptou seu clássico de arcade de 1991 Captain America and the Avengers para o SNES em 1993, permitindo que até dois jogadores escolham entre Capitão América, Homem de Ferro, Visão e Gavião Arqueiro. Alternando brigas de rua e fases de voo estilo shoot 'em up, os heróis enfrentam Mandarim, Ultron e Caveira Vermelha.",
+  "trivia_en": "The arcade original is famous among retro fans for hilariously garbled English lines like \"I can't move!\" and \"You will be the one escaping!\"—some of which survived onto home consoles.",
+  "trivia_pt": "O fliperama original ficou famoso pelas falas digitalizadas peculiares em inglês — como \"I can't move!\" — parte delas preservada nas versões domésticas.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man and Venom: Maximum Carnage",
+      "reason_en": "Another iconic early-1990s Marvel beat 'em up packed with supervillain cameos on SNES.",
+      "reason_pt": "Outro clássico beat 'em up da Marvel nos anos 90 no SNES recheado de vilões dos quadrinhos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "X-Men: Mutant Apocalypse",
+      "reason_en": "Capcom's far tighter 16-bit Marvel action-brawler showcase on the Super Nintendo.",
+      "reason_pt": "A vitrine muito mais refinada de ação da Marvel criada pela Capcom no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Captain America and the Avengers",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

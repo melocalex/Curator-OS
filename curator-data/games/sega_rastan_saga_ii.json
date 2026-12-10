@@ -1,0 +1,36 @@
+{
+  "dev": "Taito / Opera House",
+  "genre": "Action / Hack and Slash",
+  "hook_en": "Draw your broadsword against mythical beasts and towering guardians in Taito's tough, barbarian hack-and-slash follow-up.",
+  "hook_pt": "Empunhe sua espada contra feras míticas e guardiões colossais nesta implacável continuação bárbara de ação e plataforma da Taito.",
+  "id": "sega_rastan_saga_ii",
+  "player_en": "Retro action fans respect its heavy barbarian atmosphere and massive sprites, though most consider it stiffer and trickier than the beloved first Rastan.",
+  "player_pt": "Fãs de ação retrô respeitam o clima bárbaro pesado e os sprites grandes, embora a maioria considere o ritmo mais rígido e difícil que o primeiro Rastan.",
+  "pub": "Taito",
+  "reception_en": "Received lukewarm-to-mixed reviews upon its 1990 Mega Drive release, with critics noting choppy scrolling and rigid jumping compared to the sleeker 1987 arcade original.",
+  "reception_pt": "Recebeu críticas mornas a mistas no Mega Drive em 1990, com análises apontando rolagem menos suave e saltos mais duros em comparação ao arcade original de 1987.",
+  "sources": "Libretro DB · Wikipedia (Rastan Saga II)",
+  "story_en": "Following 1987's arcade hit Rastan, Taito launched Rastan Saga II (known in Western arcades as Nastar Warrior) in 1989 and ported it to the Mega Drive and Genesis in 1990. Set in a prequel tale guarding the Skyscraper temple of Rastania, players wield swords, axes, and claws while leaping across spike-lined ruins. Despite stiffer controls than its predecessor, its dark fantasy art and monstrous bosses kept barbarian action fans hooked.",
+  "story_pt": "Após o sucesso de Rastan nos fliperamas em 1987, a Taito lançou Rastan Saga II (conhecido nos arcades ocidentais como Nastar Warrior) em 1989 e o converteu para o Mega Drive em 1990. Em uma história prequela defendendo o templo de Rastania, o jogador maneja espadas, machados e garras em ruínas repletas de espinhos. Apesar dos controles mais pesados que os do original, a arte sombria de fantasia e os chefes gigantes marcaram época.",
+  "trivia_en": "Its Western arcade title \"Nastar\" is simply \"Rastan\" spelled backward—a quirk dropped when the Genesis port kept the Japanese name Rastan Saga II.",
+  "trivia_pt": "O nome ocidental do arcade, \"Nastar\", é simplesmente \"Rastan\" escrito de trás para frente — detalhe abandonado no Mega Drive, que manteve o título Rastan Saga II.",
+  "x_to_y": [
+    {
+      "game": "Rastan",
+      "reason_en": "The 1987 arcade hit that defined Taito's Conan-inspired barbarian action series.",
+      "reason_pt": "O sucesso de arcade de 1987 que deu origem à série bárbara da Taito.",
+      "type": "series"
+    },
+    {
+      "game": "Golden Axe",
+      "reason_en": "Delivers iconic sword-and-sorcery barbarian brawling on Sega's 16-bit console.",
+      "reason_pt": "Entrega pancadaria bárbara icônica de espada e magia no console da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Rastan Saga II",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

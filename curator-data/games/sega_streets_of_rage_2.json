@@ -1,0 +1,36 @@
+{
+  "dev": "Ancient / Sega",
+  "genre": "Beat 'em up",
+  "hook_en": "Take back the neon streets with crushing special moves and one of the greatest electronic soundtracks of the 16-bit era.",
+  "hook_pt": "Retome as ruas em néon com golpes devastadores e uma das maiores trilhas eletrônicas da história dos 16 bits.",
+  "id": "sega_streets_of_rage_2",
+  "player_en": "Universally adored for its tight hit feedback, deep crowd-control combos, and unforgettable two-player couch co-op sessions.",
+  "player_pt": "Adorado universalmente pelo peso preciso dos golpes, combos variados de controle de multidão e sessões inesquecíveis em dupla no sofá.",
+  "pub": "Sega",
+  "reception_en": "Acclaimed as a generational benchmark for console beat 'em ups, lauded for huge sprites, responsive combat, and Yuzo Koshiro's iconic score.",
+  "reception_pt": "Aclamado como referência absoluta dos beat 'em ups de console, elogiado pelos sprites enormes, combate responsivo e pela trilha icônica de Yuzo Koshiro.",
+  "sources": "Libretro DB · Wikipedia (Streets of Rage 2)",
+  "story_en": "Developed by Ancient alongside Sega and released in 1992, Streets of Rage 2 (Bare Knuckle II in Japan) expanded every dimension of its 1991 predecessor. Returning heroes Axel Stone and Blaze Fielding team up with powerhouse wrestler Max Thunder and rollerblading rookie Eddie \"Skate\" Hunter to rescue Adam from Mr. X's syndicate. Larger character sprites, signature blitz attacks, and Yuzo Koshiro and Motohiro Kawashima's FM-synth soundtrack elevated it into a Mega Drive crown jewel.",
+  "story_pt": "Desenvolvido pela Ancient em parceria com a Sega e lançado em 1992, Streets of Rage 2 (Bare Knuckle II no Japão) ampliou tudo o que o primeiro jogo havia iniciado em 1991. Axel Stone e Blaze Fielding unem forças ao gigante Max Thunder e ao ágil Eddie \"Skate\" Hunter para resgatar Adam do sindicato do Sr. X. Sprites maiores, golpes especiais exclusivos e a trilha sonora em síntese FM de Yuzo Koshiro e Motohiro Kawashima o consagraram como joia máxima do Mega Drive.",
+  "trivia_en": "Yuzo Koshiro programmed custom sound driver tweaks on the Mega Drive's YM2612 chip to emulate club-ready house, techno, and rave basslines.",
+  "trivia_pt": "Yuzo Koshiro programou ajustes próprios no chip de som YM2612 do Mega Drive para extrair batidas de house, techno e rave dignas de pista de dança.",
+  "x_to_y": [
+    {
+      "game": "Streets of Rage 3",
+      "reason_en": "Continues the saga with faster pacing, dash/roll mechanics, and branching storylines.",
+      "reason_pt": "Continua a saga com ritmo ainda mais veloz, rolamentos e caminhos ramificados.",
+      "type": "series"
+    },
+    {
+      "game": "Golden Axe II",
+      "reason_en": "Another punchy Sega 16-bit couch co-op brawler built for arcade-style crowd clearing.",
+      "reason_pt": "Outro brawler cooperativo da Sega em 16 bits perfeito para limpar a tela em dupla.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Streets of Rage 2",
+  "platform": "sega",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

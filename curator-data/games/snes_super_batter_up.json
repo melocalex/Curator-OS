@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Sports",
+  "hook_en": "Namco's beloved Famista lineage crosses the Pacific with snappy arcade pacing, MLBPA pros, and pure pick-up-and-play baseball joy.",
+  "hook_pt": "A querida linhagem Famista da Namco chega ao Ocidente com ritmo arcade ágil, astros da MLBPA e diversão imediata no diamante.",
+  "id": "snes_super_batter_up",
+  "player_en": "Retro players still champion Super Batter Up for its razor-sharp controls and zero-bloat arcade flow that makes two-player couch games fly by.",
+  "player_pt": "Jogadores retrô ainda defendem Super Batter Up pelos controles precisos e pelo ritmo enxuto, ideal para partidas rápidas contra amigos no sofá.",
+  "pub": "Namco",
+  "reception_en": "Praised in 1992 for bright visuals, responsive batting, and authentic player rosters, earning a reputation as one of the SNES's best early baseball carts.",
+  "reception_pt": "Elogiado em 1992 pelo visual vibrante, rebatidas responsivas e elenco real de jogadores, firmando-se como um dos melhores cartuchos iniciais de beisebol do SNES.",
+  "sources": "Libretro DB · Wikipedia (Super Batter Up)",
+  "story_en": "Known in Japan as Super Famista, Super Batter Up brought Namco's powerhouse Family Stadium baseball series to North American SNES players in 1992. Featuring one- and two-player exhibition games alongside a full league mode, the Western release secured an MLBPA license to showcase real pro names and stats.",
+  "story_pt": "Conhecido no Japão como Super Famista, Super Batter Up levou a famosa série Family Stadium da Namco para os donos de SNES na América do Norte em 1992. Com partidas para um ou dois jogadores e modo liga completo, a edição ocidental trouxe licença da MLBPA com nomes e estatísticas reais dos profissionais.",
+  "trivia_en": "While the Japanese Super Famista spawned multiple annual sequels on Super Famicom, Super Batter Up remained a standalone Western release in the series.",
+  "trivia_pt": "Enquanto a série Super Famista ganhou diversas sequências anuais no Super Famicom japonês, Super Batter Up permaneceu como um lançamento único no Ocidente.",
+  "x_to_y": [
+    {
+      "game": "R.B.I. Baseball",
+      "reason_en": "Shares Namco's classic Famista DNA and straightforward arcade-first baseball philosophy.",
+      "reason_pt": "Compartilha o DNA clássico de Famista da Namco e sua filosofia direta voltada ao arcade.",
+      "type": "series"
+    },
+    {
+      "game": "Super Baseball Simulator 1.000",
+      "reason_en": "A great next stop on SNES if you love crisp 16-bit baseball with a wild sci-fi twist.",
+      "reason_pt": "Ótima pedida seguinte no SNES para quem curte beisebol de 16 bits, mas quer um toque maluco de ficção científica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Batter Up",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

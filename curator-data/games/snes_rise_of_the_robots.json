@@ -1,0 +1,36 @@
+{
+  "dev": "Mirage Technologies",
+  "genre": "Action",
+  "hook_en": "Square off against towering cyborgs in a pre-rendered 16-bit fighting game infamous for gorgeous promos and stiff combat.",
+  "hook_pt": "Enfrente ciborgues imponentes em um jogo de luta pré-renderizado de 16-bit, famoso pela campanha grandiosa e pelo combate travado.",
+  "id": "snes_rise_of_the_robots",
+  "player_en": "Retro gaming historians view it as one of the 1990s' ultimate cautionary tales of hype over playability, remembered for robotic visuals and notoriously limited movesets.",
+  "player_pt": "Historiadores dos games o citam como um dos maiores exemplos de exagero promocional dos anos 90, lembrado pelos visuais robóticos e pela lista limitadíssima de golpes.",
+  "pub": "Acclaim",
+  "reception_en": "Despite massive pre-release publicity, contemporary critics widely panned its sluggish controls, lack of variety, and rigid single-character campaign.",
+  "reception_pt": "Apesar da imensa publicidade prévia, críticos da época detonaram os controles lentos, a falta de variedade e a campanha presa a um único personagem jogável.",
+  "sources": "Libretro DB · Wikipedia (Rise of the Robots)",
+  "story_en": "Originally developed by Mirage's Instinct Design for Amiga and PC in 1994 and ported to the Super NES by Acclaim in 1995, Rise of the Robots promised to revolutionize fighting games with ray-traced 3D robot sprites and smart AI. In practice, players controlled only the android ECO35-2 in solo mode, battling stiff robotic foes with just a handful of basic attacks.",
+  "story_pt": "Desenvolvido originalmente pela Instinct Design da Mirage para Amiga e PC em 1994 e levado ao Super NES pela Acclaim em 1995, Rise of the Robots prometia revolucionar os jogos de luta com robôs pré-renderizados e IA avançada. Na prática, o modo solo prendia o jogador ao androide ECO35-2 em confrontos rígidos com pouquíssimos golpes.",
+  "trivia_en": "Queen guitarist Brian May contributed music and promotional backing to the project, though the SNES port relied on compressed chiptune arrangements.",
+  "trivia_pt": "O guitarrista Brian May, do Queen, colaborou com a trilha e divulgação do projeto original, embora a versão de SNES usasse arranjos reduzidos no chip do console.",
+  "x_to_y": [
+    {
+      "game": "Killer Instinct",
+      "reason_en": "Delivered the fluid, combo-heavy pre-rendered fighting experience Rise of the Robots promised.",
+      "reason_pt": "Entregou na prática o jogo de luta pré-renderizado fluido e cheio de combos que Rise of the Robots prometia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cyborg Justice",
+      "reason_en": "Another 16-bit robot brawler—this one letting players customize limbs and rip apart foes.",
+      "reason_pt": "Outro jogo de pancadaria entre robôs nos 16-bit, permitindo personalizar peças e arrancar membros dos rivais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Rise of the Robots",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

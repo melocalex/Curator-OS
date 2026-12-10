@@ -1,0 +1,43 @@
+{
+  "dev": "Maxis Software",
+  "genre": "Strategy",
+  "hook_en": "Command a colony of black ants against rival red ants, spiders, and human lawnmowers in Will Wright's micro-scale strategy sim.",
+  "hook_pt": "Comande uma colônia de formigas pretas contra rivais vermelhas, aranhas e cortadores de grama neste simulador de Will Wright.",
+  "id": "snes_simant",
+  "player_en": "SNES sim fans still delight in tunneling underground nests, driving humans out of their own house, and plugging in the SNES Mouse—even if late-game yard invasions slow the CPU down.",
+  "player_pt": "Fãs de simulação no SNES adoram cavar túneis subterrâneos, expulsar os humanos da casa e usar o SNES Mouse — mesmo que grandes invasões no quintal deixem o processamento mais lento.",
+  "pub": "Maxis Software",
+  "reception_en": "Originally awarded Best Simulation Game at the 1992 Codie Awards on PC, SimAnt earned warm praise on SNES for preserving Will Wright's ecological depth and educational ant-behavior simulation.",
+  "reception_pt": "Premiado como Melhor Jogo de Simulação no Codie Awards de 1992 no PC, SimAnt recebeu elogios no SNES por preservar a profundidade ecológica e o realismo comportamental da colônia criados por Will Wright.",
+  "release_date": "1993-10",
+  "sources": "Libretro DB · Wikipedia (SimAnt) · Wikipedia PT",
+  "story_en": "Designed by Will Wright as Maxis's third major release in 1991, SimAnt: The Electronic Ant Colony was adapted for the Super Nintendo in 1993. You directly control a single yellow-tagged black ant—and set colony-wide pheromones and caste ratios—to gather food, fend off voracious red ants and antlions, and conquer every square of a suburban backyard. Your ultimate triumph is swarming inside the house itself until the irritated homeowners pack up and flee.",
+  "story_pt": "Projetado por Will Wright como o terceiro grande lançamento da Maxis em 1991, SimAnt: The Electronic Ant Colony chegou ao Super Nintendo em 1993. Você controla diretamente uma formiga preta marcada de amarelo — além de definir feromônios e proporções de castas — para buscar alimento, enfrentar formigas vermelhas e formigas-leão e dominar cada setor do quintal. O triunfo final acontece ao invadir a própria casa até que os moradores desistam e se mudem.",
+  "trivia_en": "The SNES version trims some of the PC edition's complex menus in favor of streamlined tutorial scenarios, and features full compatibility with the Nintendo SNES Mouse.",
+  "trivia_pt": "A versão de SNES simplifica parte dos menus complexos do PC em favor de cenários tutoriais mais diretos e oferece compatibilidade total com o Nintendo SNES Mouse.",
+  "x_to_y": [
+    {
+      "game": "SimCity",
+      "reason_en": "Will Wright's foundational city-building hit on SNES, complete with Nintendo-crafted charm.",
+      "reason_pt": "O grande clássico de construção de cidades de Will Wright no SNES, cheio de toques da Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SimEarth: The Living Planet",
+      "reason_en": "Maxis's ambitious planetary-evolution simulator exploring ecosystems on a global scale.",
+      "reason_pt": "O ambicioso simulador planetário da Maxis que explora ecossistemas em escala global.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pikmin",
+      "reason_en": "Shigeru Miyamoto's nature-inspired strategy adventure echoing the feel of commanding tiny swarms.",
+      "reason_pt": "A aventura estratégica de Shigeru Miyamoto inspirada na natureza que remete ao comando de pequenos enxames.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "SimAnt",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

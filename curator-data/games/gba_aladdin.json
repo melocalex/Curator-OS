@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Platform",
+  "hook_en": "Vault across Agrabah's rooftops and bounce off guards in Capcom's faithful GBA revival of Shinji Mikami's 16-bit gem.",
+  "hook_pt": "Salte pelos telhados de Agrabah e pule sobre guardas na fiel volta ao GBA do clássico de 16 bits dirigido por Shinji Mikami.",
+  "id": "gba_aladdin",
+  "player_en": "Platformer purists celebrate having Capcom's silky acrobatic SNES classic playable on the go, complete with new bonus stages and collectibles.",
+  "player_pt": "Puristas de plataforma celebram ter o clássico acrobático da Capcom no SNES em versão portátil, agora com fases bônus e novos colecionáveis.",
+  "pub": "Capcom",
+  "reception_en": "Well received by critics as a strong handheld adaptation of one of the SNES's best licensed platformers, retaining tight controls and vibrant art.",
+  "reception_pt": "Bem recebido pela crítica como uma ótima adaptação portátil de um dos melhores jogos licenciados do SNES, mantendo controles precisos e arte vibrante.",
+  "sources": "Libretro DB",
+  "story_en": "Originally directed by Shinji Mikami on the Super NES in 1993, Capcom's take on Disney's Aladdin leaped onto the Game Boy Advance in 2003 (reaching Western shelves in 2004). Rather than Virgin Games' sword-swinging Genesis counterpart, this version centers on agile scarf-gliding, apple-throwing, and rhythmic jumping off enemies and awnings. Capcom sweetened the GBA port with extra collectible gems, an updated color palette, and bonus areas.",
+  "story_pt": "Dirigido originalmente por Shinji Mikami no Super Nintendo em 1993, o clássico Disney's Aladdin da Capcom ganhou versão para o Game Boy Advance em 2003 (chegando ao Ocidente em 2004). Diferente da edição com espada da Virgin para Mega Drive, esta aposta em acrobacias ágeis, planeio com lenço, arremesso de maçãs e saltos rítmicos sobre guardas e toldos. A Capcom ainda enriqueceu o port de GBA com joias extras, paleta ajustada e áreas inéditas.",
+  "trivia_en": "Disney's Aladdin spawned two completely different beloved 1993 16-bit classics—Virgin's Genesis game and Capcom's SNES game—and only Capcom's version was officially ported to the GBA.",
+  "trivia_pt": "Disney's Aladdin gerou dois clássicos de 16 bits totalmente diferentes em 1993 — o da Virgin no Mega Drive e o da Capcom no SNES —, mas apenas o da Capcom recebeu port oficial para o GBA.",
+  "x_to_y": [
+    {
+      "game": "Disney's Aladdin (SNES)",
+      "reason_en": "The 1993 16-bit Capcom original this GBA edition adapts and expands.",
+      "reason_pt": "O original de 16 bits de 1993 da Capcom adaptado e ampliado nesta edição de GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Magical Quest Starring Mickey Mouse (GBA)",
+      "reason_en": "Another Capcom SNES-to-GBA Disney revival packed with costume mechanics and charm.",
+      "reason_pt": "Outro resgate Disney da Capcom do SNES para o GBA cheio de trajes especiais e carisma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Aladdin",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

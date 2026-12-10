@@ -1,0 +1,42 @@
+{
+  "dev": "Quintet",
+  "genre": "Action",
+  "hook_en": "Resurrect continents, awaken life itself, and guide humanity's destiny in Quintet's breathtaking 16-bit action-RPG masterpiece.",
+  "hook_pt": "Ressuscite continentes, desperte a própria vida e guie o destino da humanidade na deslumbrante obra-prima de RPG de ação da Quintet.",
+  "id": "snes_terranigma",
+  "player_en": "Revered by RPG devotees as one of the SNES's finest hidden gems, celebrated for fluid spear combat, soaring music, and a deeply moving ending.",
+  "player_pt": "Venerado por fãs de RPG como uma das maiores joias do SNES, celebrado pelo combate ágil de lança, trilha arrebatadora e um desfecho emocionante.",
+  "pub": "Enix",
+  "reception_en": "Critically acclaimed in Japan and Europe for its dazzling Mode 7 overworld, emotional narrative, and brisk action combat, though North American gamers missed out on an official release.",
+  "reception_pt": "Aclamado pela crítica no Japão e na Europa pelo mapa-múndi em Mode 7, narrativa emocionante e combate ágil, embora o público norte-americano tenha ficado sem lançamento oficial.",
+  "sources": "Libretro DB · Wikipedia (Terranigma) · Wikipedia PT",
+  "story_en": "Known in Japan as Tenchi Sōzō (\"The Creation of Heaven and Earth\"), Terranigma was developed by Quintet and published by Enix in 1995 (reaching Europe in 1996). Following a mischievous boy named Ark who accidentally freezes his village, the journey tasks players with reviving Earth's continents, flora, fauna, and human civilization from scratch. Serving as the spiritual finale to Quintet's Soul Blazer and Illusion of Gaia trilogy, it features character designs by manga artist Kamui Fujiwara.",
+  "story_pt": "Conhecido no Japão como Tenchi Sōzō (\"A Criação do Céu e da Terra\"), Terranigma foi desenvolvido pela Quintet e publicado pela Enix em 1995, chegando à Europa em 1996. A trama acompanha o jovem Ark, que precisa restaurar continentes, plantas, animais e a própria civilização humana após congelar acidentalmente sua vila. Capítulo final da trilogia espiritual iniciada por Soul Blazer e Illusion of Gaia, o jogo conta com design de personagens do mangaká Kamui Fujiwara.",
+  "trivia_en": "Terranigma received an official English localization exclusively for PAL territories in 1996 and was never released in North America due to Enix closing its US subsidiary at the time.",
+  "trivia_pt": "Terranigma recebeu tradução oficial em inglês apenas nos territórios europeus PAL em 1996 e nunca saiu oficialmente nos EUA porque a Enix havia encerrado sua filial americana na época.",
+  "x_to_y": [
+    {
+      "game": "Illusion of Gaia",
+      "reason_en": "Quintet's direct thematic predecessor blending brisk action-RPG combat with mythic mystery.",
+      "reason_pt": "O antecessor temático direto da Quintet, unindo combate ágil e mistérios míticos.",
+      "type": "series"
+    },
+    {
+      "game": "Soul Blazer",
+      "reason_en": "The 1992 Quintet adventure that kicked off the studio's world-restoration trilogy.",
+      "reason_pt": "A aventura de 1992 da Quintet que iniciou a trilogia de restauração do mundo.",
+      "type": "series"
+    },
+    {
+      "game": "Secret of Mana",
+      "reason_en": "Another lush 16-bit SNES action RPG celebrated for real-time battles and timeless music.",
+      "reason_pt": "Outro RPG de ação exuberante do SNES famoso pelas batalhas em tempo real e trilha inesquecível.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Terranigma",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

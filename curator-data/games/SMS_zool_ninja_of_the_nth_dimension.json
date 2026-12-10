@@ -1,0 +1,42 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Platform",
+  "hook_en": "Dash through candy-coated worlds at breakneck speed as Gremlin's cheeky ninja-from-the-Nth-dimension.",
+  "hook_pt": "Dispare por mundos açucarados em alta velocidade na pele do ninja interdimensional da Gremlin.",
+  "id": "SMS_zool_ninja_of_the_nth_dimension",
+  "player_en": "European retro fans remember its hyper-fast Sonic-inspired momentum, bright sweet-themed levels, and relentless Chupa Chups product placement.",
+  "player_pt": "Fãs europeus recordam da velocidade frenética inspirada em Sonic, das fases doces coloridas e das famosas propagandas da Chupa Chups pelo cenário.",
+  "pub": "Gremlin Interactive",
+  "reception_en": "Well received in European 8-bit circles as a lively, colorful port of Gremlin's Amiga mascot hit, though tough enemy placement kept players on edge.",
+  "reception_pt": "Bem recebido no mercado europeu de 8 bits como uma conversão colorida e veloz do sucesso do Amiga, ainda que com inimigos bem exigentes.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Gremlin Interactive in 1993 for the Master System after debuting on the Commodore Amiga, Zool brings European mascot speed to SEGA's 8-bit machine. As the ant-like Ninja of the Nth Dimension, players wall-jump, spin-dash, and fire energy bolts through worlds made of sweets, music notes, and toys. Collecting enough lollipops and bonuses clears each frantic zone on your quest to become a Master Ninja.",
+  "story_pt": "Desenvolvido e publicado pela Gremlin Interactive em 1993 para Master System após estrear no Amiga, Zool traz velocidade europeia aos 8 bits da SEGA. No papel de um ninja alienígena da Enésima Dimensão, você escala paredes, gira em alta velocidade e dispara raios por fases feitas de doces, notas musicais e brinquedos. Coletar itens suficientes abre caminho em cada fase frenética rumo ao título de Mestre Ninja.",
+  "trivia_en": "The game is famous for its prominent Chupa Chups sponsorship, placing giant lollipops throughout the Sweet World backgrounds.",
+  "trivia_pt": "O jogo ficou célebre pelo patrocínio explícito da marca de pirulitos Chupa Chups estampado nos cenários da primeira fase.",
+  "x_to_y": [
+    {
+      "game": "Sonic The Hedgehog",
+      "reason_en": "The 8-bit speedster platformer that inspired Gremlin's high-velocity mascot challenge.",
+      "reason_pt": "O clássico veloz em 8 bits que inspirou a proposta acelerada de Zool.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "James Pond II: Codename RoboCod",
+      "reason_en": "Another vibrant British Amiga-to-Master System mascot platformer packed with candy-colored stages.",
+      "reason_pt": "Outro mascote britânico vindo do Amiga para o Master System com fases bem coloridas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zool 2",
+      "reason_en": "The sequel introducing female ninja Zooz and refined platforming controls.",
+      "reason_pt": "A sequência que apresenta a ninja Zooz e controles de plataforma mais refinados.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Zool - Ninja of the 'Nth' Dimension",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

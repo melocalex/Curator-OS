@@ -1,0 +1,36 @@
+{
+  "dev": "Rage Software",
+  "genre": "Sports",
+  "hook_en": "Bend shots and sprint down a Mode 7 pitch in Rage Software's brisk international arcade soccer hit.",
+  "hook_pt": "Chute com efeito e avance por um gramado em Mode 7 neste ágil futebol arcade da Rage Software.",
+  "id": "snes_world_cup_striker",
+  "player_en": "Arcade soccer fans appreciate its accessible pick-up-and-play passing, adjustable camera angles, and fast five-a-side indoor mode.",
+  "player_pt": "Fãs de futebol arcade curtem os passes diretos, os ângulos de câmera ajustáveis e o modo indoor veloz de cinco jogadores.",
+  "pub": "GameTek",
+  "reception_en": "Praised in 1994 for responsive controls, clever Mode 7 camera rotation, and its bonus indoor arena mode that kept matches frantic.",
+  "reception_pt": "Elogiado em 1994 pelos controles responsivos, pelo uso criativo de câmera em Mode 7 e pelo modo extra de futebol de salão que deixava as partidas frenéticas.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Developed by British studio Rage Software and published by GameTek in 1994, World Cup Striker arrived ahead of the USA '94 tournament (released in North America as Elite Soccer). It features dozens of national teams across exhibition matches, World Cup brackets, and a fast-paced indoor five-a-side tournament without out-of-bounds delays. Using SNES Mode 7, the pitch smoothly tilts and rotates to keep the action centered on the ball.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Rage Software e publicado pela GameTek em 1994, World Cup Striker chegou às vésperas da Copa dos EUA (lançado na América do Norte como Elite Soccer). O jogo reúne dezenas de seleções em amistosos, torneio mundial e um modo indoor veloz de cinco contra cinco sem saídas de bola. Com o Mode 7 do SNES, o gramado inclina e gira suavemente para acompanhar a jogada.",
+  "trivia_en": "The exact same game was marketed under three regional names: World Cup Striker in Europe, Elite Soccer in North America, and World Cup Striker in Japan via Coconuts Japan.",
+  "trivia_pt": "O jogo foi lançado no ocidente com nomes distintos: World Cup Striker na Europa e Elite Soccer na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "World Soccer 94 - Road to Glory",
+      "reason_en": "Earlier Rage Software SNES soccer engine featuring similar indoor mode fun.",
+      "reason_pt": "Motor anterior de futebol da Rage Software no SNES com modo indoor parecido.",
+      "type": "series"
+    },
+    {
+      "game": "International Superstar Soccer",
+      "reason_en": "Raises SNES soccer realism and animation to legendary heights.",
+      "reason_pt": "Eleva o realismo e as animações do futebol no SNES a um nível lendário.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "World Cup Striker",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

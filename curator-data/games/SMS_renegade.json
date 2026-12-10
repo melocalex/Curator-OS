@@ -1,0 +1,42 @@
+{
+  "dev": "Natsume",
+  "genre": "Beat'em Up",
+  "hook_en": "Take on subway thugs and motorcycle gangs in Natsume's punchy Master System port of the genre-defining brawler.",
+  "hook_pt": "Enfrente gangues de metrô e motoqueiros na conversão direta da Natsume de um dos pais do beat 'em up.",
+  "id": "SMS_renegade",
+  "player_en": "Beat 'em up fans appreciate how smoothly Natsume squeezed directional punches, kicks, and motorcycle chases onto the 8-bit Master System.",
+  "player_pt": "Fãs de pancadaria elogiam como a Natsume conseguiu adaptar socos, chutes direcionais e fases de moto com fluidez no Master System.",
+  "pub": "SEGA",
+  "reception_en": "Praised in European reviews as a surprisingly responsive late-era Master System brawler that preserved the street-fighting spirit of Technōs's arcade classic.",
+  "reception_pt": "Elogiado na Europa como um beat 'em up surpreendentemente ágil na reta final do Master System, mantendo a essência do clássico de fliperama da Technōs.",
+  "sources": "Libretro DB · Wikipedia (Renegade (video game))",
+  "story_en": "Developed by Natsume and published by SEGA in 1993 for PAL regions and Brazil, Renegade brings Technōs Japan's influential 1986 arcade brawler (originally Nekketsu Kōha Kunio-kun) to the Master System. You fight your way across subways, docks, and back alleys using directional strikes, flying kicks, and ground mounts to rescue your kidnapped girlfriend. By helping pioneer belt-scrolling street combat, the original formula paved the way for Double Dragon and Streets of Rage.",
+  "story_pt": "Desenvolvido pela Natsume e publicado pela SEGA em 1993 na Europa e no Brasil, Renegade leva ao Master System o influente fliperama de 1986 da Technōs Japan (originalmente Nekketsu Kōha Kunio-kun). Você abre caminho na marra por estações de metrô, docas e becos usando golpes direcionais, voadoras e imobilizações para resgatar sua namorada. Ao ajudar a definir o combate de rua em profundidade, a fórmula original abriu caminho para Double Dragon e Streets of Rage.",
+  "trivia_en": "In Japan, the arcade original starred high school tough Kunio-kun and launched one of Japan's longest-running action-sports franchises.",
+  "trivia_pt": "No Japão, o fliperama original era estrelado pelo estudante Kunio-kun e deu início a uma das séries mais duradouras do país.",
+  "x_to_y": [
+    {
+      "game": "Double Dragon",
+      "reason_en": "Created by the same Technōs Japan lineage, expanding Renegade's street brawling with co-op play.",
+      "reason_pt": "Criado pela mesma linhagem da Technōs Japan, expandindo a pancadaria de rua com modo cooperativo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Streets of Rage II",
+      "reason_en": "SEGA's flagship 8-bit street brawler with even bigger stages and special moves.",
+      "reason_pt": "O grande destaque de pancadaria nos 8 bits da SEGA, com fases maiores e golpes especiais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "River City Ransom",
+      "reason_en": "Direct Kunio-kun series cousin blending street brawling with RPG-style upgrades.",
+      "reason_pt": "Primo direto da série Kunio-kun que mistura briga de rua com evolução de atributos.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Renegade",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

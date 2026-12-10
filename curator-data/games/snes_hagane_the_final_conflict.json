@@ -1,0 +1,43 @@
+{
+  "dev": "CAProduction / Red Entertainment",
+  "genre": "Action / Platform",
+  "hook_en": "Flip through bullets with four ninja weapons in Hudson's blistering cyberpunk action gem—and one of the SNES's rarest grails.",
+  "hook_pt": "Salte entre rajadas de tiros com quatro armas ninja nesta joia de ação cyberpunk da Hudson — e uma das maiores raridades do SNES.",
+  "id": "snes_hagane_the_final_conflict",
+  "player_en": "Action purists revere its blistering acrobatics, dual-style Shinobi-meets-Ninja-Gaiden combat, and demanding no-mercy stages.",
+  "player_pt": "Puristas de ação veneram suas acrobacias velozes, a fusão entre Shinobi e Ninja Gaiden e as fases impiedosas que exigem domínio total.",
+  "pub": "Hudson Soft",
+  "reception_en": "Praised on launch for sharp controls, dazzling parallax cyber-feudal art, and ferocious pace, though largely overlooked commercially until collectors discovered its cult brilliance.",
+  "reception_pt": "Elogiado no lançamento pelos controles precisos, visual ciber-feudal vibrante com paralaxe e ritmo feroz, passou quase despercebido nas lojas até ganhar status cult entre colecionadores.",
+  "release_date": "1994-11-18",
+  "sources": "Libretro DB · Wikipedia (Hagane: The Final Conflict)",
+  "story_en": "Developed by CAProduction with Red Entertainment and published by Hudson Soft in 1994 (1995 in North America), Hagane: The Final Conflict follows a fallen shinobi rebuilt as a cybernetic warrior to recover the Holy Grail from a rival ninja clan. Armed with a katana, chain, kunai, bombs, and screen-clearing Ninjutsu magic, Hagane demands acrobatic precision across mechanical temples and flying fortresses.",
+  "story_pt": "Desenvolvido pela CAProduction com a Red Entertainment e publicado pela Hudson Soft em 1994 (1995 na América do Norte), Hagane: The Final Conflict acompanha um shinobi reconstruído como guerreiro cibernético para recuperar o Santo Graal de um clã rival. Equipado com katana, corrente, kunai, bombas e magias Ninjutsu, Hagane exige precisão acrobática por templos mecânicos e fortalezas aéreas.",
+  "trivia_en": "North American copies had a notoriously tiny print run—widely associated with Blockbuster rental distribution—making authentic carts among the priciest SNES games today.",
+  "trivia_pt": "A tiragem norte-americana foi minúscula — ligada à distribuição em locadoras Blockbuster —, tornando o cartucho original um dos itens mais caros de colecionador do SNES.",
+  "x_to_y": [
+    {
+      "game": "Shinobi III: Return of the Ninja Master",
+      "reason_en": "Sega's ultra-smooth cyber-ninja benchmark sharing Hagane's somersaults and kunai precision.",
+      "reason_pt": "A referência ágil de ninja cibernético da Sega que compartilha as acrobacias e kunais precisas de Hagane.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ninja Gaiden Trilogy",
+      "reason_en": "Tecmo's classic wall-clinging ninja challenges adapted onto a single SNES cartridge.",
+      "reason_pt": "Os desafios clássicos de ninja da Tecmo reunidos em um único cartucho do SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Run Saber",
+      "reason_en": "Another fast-paced, Strider-inspired SNES cyber-action slice-and-slash gem.",
+      "reason_pt": "Outra joia veloz de ação cibernética com espada no SNES inspirada em Strider.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Hagane - The Final Conflict",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

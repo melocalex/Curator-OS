@@ -1,0 +1,42 @@
+{
+  "dev": "Tectoy",
+  "genre": "Fighting",
+  "hook_en": "Pull off Hadoukens on an 8-bit console in Tectoy's legendary Brazilian-exclusive Street Fighter II port.",
+  "hook_pt": "Solte Hadoukens em um console de 8 bits na lendária conversão brasileira de Street Fighter II pela Tectoy.",
+  "id": "SMS_street_fighter_2",
+  "player_en": "Retro collectors worldwide celebrate it as an audacious 8-megabit miracle built in Brazil—even if its animation frames are famously choppy.",
+  "player_pt": "Colecionadores do mundo todo celebram esse audacioso cartucho brasileiro de 8 megabits como uma façanha histórica — mesmo com a animação bem travada.",
+  "pub": "Tectoy",
+  "reception_en": "Remembered in Brazil and retro circles as an extraordinary technical curiosity that squeezed Capcom's arcade titan onto 8-bit hardware.",
+  "reception_pt": "Lembrado no Brasil e no mundo todo como uma curiosidade técnica extraordinária por levar o gigante da Capcom ao modesto hardware de 8 bits.",
+  "sources": "Wikipedia (Street Fighter II) · Retro Catalog Archive",
+  "story_en": "Developed and published exclusively in Brazil by Tectoy in 1997 under official license from Capcom, Street Fighter II on Master System adapts Street Fighter II': Champion Edition. Featuring eight playable World Warriors—Ryu, Ken, Chun-Li, Guile, Blanka, Sagat, Balrog, and M. Bison—the massive 8-megabit cartridge recreates special moves and digitized voice clips on 8-bit silicon. Though choppy in frame rate, it brought the arcade phenomenon to countless Brazilian Master System homes.",
+  "story_pt": "Desenvolvido e publicado exclusivamente no Brasil pela Tectoy em 1997 sob licença oficial da Capcom, Street Fighter II para Master System adapta Street Fighter II': Champion Edition. Trazendo oito lutadores jogáveis — Ryu, Ken, Chun-Li, Guile, Blanka, Sagat, Balrog e M. Bison — o gigantesco cartucho de 8 megabits reproduz golpes especiais e vozes digitalizadas nos 8 bits. Apesar dos quadros limitados, levou o fenômeno dos fliperamas a milhares de lares brasileiros.",
+  "trivia_en": "Tectoy's Street Fighter II used an 8-megabit cartridge—double the size of Phantasy Star—and was sold officially only in Brazil.",
+  "trivia_pt": "O Street Fighter II da Tectoy utilizava um cartucho de 8 megabits — o dobro de Phantasy Star — e foi vendido oficialmente apenas no Brasil.",
+  "x_to_y": [
+    {
+      "game": "Street Fighter II': Special Champion Edition",
+      "reason_en": "The fluid 16-bit Mega Drive version that inspired Tectoy's 8-bit adaptation.",
+      "reason_pt": "A versão fluida de 16 bits do Mega Drive que inspirou a adaptação brasileira nos 8 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Mortal Kombat II",
+      "reason_en": "Another ambitious 8-bit Master System fighter pushed heavily by Tectoy in Brazil.",
+      "reason_pt": "Outro ambicioso jogo de luta adaptado para o Master System com forte presença no Brasil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Virtua Fighter Animation",
+      "reason_en": "A stylish 8-bit SEGA fighting experiment developed by Aspect for Master System and Game Gear.",
+      "reason_pt": "Um experimento estilizado de luta nos 8 bits da SEGA para Master System e Game Gear.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Street Fighter 2",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

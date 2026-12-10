@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Adventure",
+  "hook_en": "Zap through ten digital movie levels and trap the Phantom Virus in this nostalgic GBA Cyber Chase tie-in!",
+  "hook_pt": "Atravesse dez fases digitais de videogame e capture o Vírus Fantasma nesta aventura retrô de Scooby-Doo!",
+  "id": "gba_scooby_doo_and_the_cyber_chase",
+  "player_en": "Fans of the 2001 animated movie fondly remember battling prehistoric, Roman, and amusement-park stages, even if retro reviewers point out clunky hitboxes.",
+  "player_pt": "Fãs do filme animado de 2001 lembram com carinho das fases pré-histórica, romana e do parque, mesmo apontando colisões imprecisas no portátil.",
+  "pub": "THQ",
+  "reception_en": "While the PlayStation edition became a Greatest Hits seller, the GBA version drew mixed notices for repetitive platforming and basic visuals.",
+  "reception_pt": "Enquanto a edição de PlayStation alcançou o selo Greatest Hits, a versão de GBA teve críticas mistas devido à repetição e ao visual simples.",
+  "sources": "Libretro DB · Wikipedia (Scooby-Doo and the Cyber Chase (video game))",
+  "story_en": "Based on Warner Bros.' 2001 animated movie, Scooby-Doo and the Cyber Chase for Game Boy Advance was developed by Software Creations and published by THQ. Trapped inside a haunted computer game created by Eric, Shaggy and Scooby run, throw pies, and collect Scooby Snacks across themed stages to defeat the electric Phantom Virus.",
+  "story_pt": "Baseado no longa animado de 2001 da Warner Bros., Scooby-Doo and the Cyber Chase no Game Boy Advance foi desenvolvido pela Software Creations e publicado pela THQ. Presos dentro de um jogo de computador assombrado, Salsicha e Scooby correm, arremessam tortas e coletam biscoitos Scooby por fases temáticas para deter o Vírus Fantasma.",
+  "trivia_en": "The GBA edition offers a completely different 2D side-scrolling build compared to Art Co.'s 3D PlayStation version released the same year.",
+  "trivia_pt": "A edição de GBA traz uma estrutura totalmente diferente em 2D lateral em comparação à versão 3D lançada para PlayStation no mesmo ano.",
+  "x_to_y": [
+    {
+      "game": "Scooby-Doo (GBA)",
+      "reason_en": "Another early-2000s THQ GBA caper starring Mystery Inc. against spooky island threats.",
+      "reason_pt": "Outra aventura de início dos anos 2000 da THQ no GBA com a Mistério S/A enfrentando ameaças em uma ilha.",
+      "type": "series"
+    },
+    {
+      "game": "Tom and Jerry: The Magic Ring",
+      "reason_en": "A breezy 2002 Warner Bros. animated GBA platformer aimed at the same young audience.",
+      "reason_pt": "Um plataforma leve da Warner Bros. de 2002 no GBA voltado ao mesmo público jovem.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Scooby-Doo and the Cyber Chase",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

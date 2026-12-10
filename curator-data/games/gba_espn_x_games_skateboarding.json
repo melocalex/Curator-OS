@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Honolulu Studio",
+  "genre": "Sports",
+  "hook_en": "Drop into X-Games street and vert parks to chain flip tricks, manuals, and big-air combos on the go.",
+  "hook_pt": "Encare pistas street e vert dos X-Games para encadear flips, manuals e manobras aéreas em qualquer lugar.",
+  "id": "gba_espn_x_games_skateboarding",
+  "player_en": "Retro skaters compare it closely to Tony Hawk's GBA engine, praising the licensed pros while noting stiffer trick chaining.",
+  "player_pt": "Fãs de skate retrô o comparam diretamente ao motor de Tony Hawk no GBA, elogiando os atletas licenciados, mas achando os combos mais rígidos.",
+  "pub": "Konami",
+  "reception_en": "Critics respected its solid presentation and real-world X-Games license, though it generally trailed Tony Hawk's Pro Skater 2 in polish and flow.",
+  "reception_pt": "A crítica elogiou a apresentação sólida e a licença oficial dos X-Games, embora tenha ficado um degrau abaixo de Tony Hawk's Pro Skater 2 em fluidez.",
+  "sources": "Libretro DB · Wikipedia (ESPN X Games Skateboarding)",
+  "story_en": "Created by Konami Honolulu Studio and released in September 2001 for the Game Boy Advance alongside a PlayStation 2 sibling, ESPN X-Games Skateboarding captures the energy of the televised competition. Using an angled isometric view suited to the GBA hardware, players guide real pro skaters through street courses, vert ramps, and trick-attack runs.",
+  "story_pt": "Criado pelo Konami Honolulu Studio e lançado em setembro de 2001 para o Game Boy Advance ao lado da edição de PlayStation 2, ESPN X-Games Skateboarding captura a energia das transmissões do evento. Com câmera isométrica adaptada ao portátil, permite controlar skatistas reais em circuitos de street, rampas vert e desafios de pontuação.",
+  "trivia_en": "Its GBA release arrived in North America just one month after the PlayStation 2 version in August 2001, making it one of Konami's earliest extreme-sports titles on the handheld.",
+  "trivia_pt": "A versão de GBA chegou à América do Norte apenas um mês depois da de PlayStation 2, em agosto de 2001, sendo um dos primeiros esportes radicais da Konami no portátil.",
+  "x_to_y": [
+    {
+      "game": "ESPN Winter X-Games Snowboarding 2002",
+      "reason_en": "Konami's companion X-Games handheld extreme sports entry.",
+      "reason_pt": "Título companheiro da linha portátil X-Games da Konami.",
+      "type": "series"
+    },
+    {
+      "game": "Tony Hawk's Pro Skater 2",
+      "reason_en": "If you love isometric GBA skateboarding with tight combo chains and park goals.",
+      "reason_pt": "Para quem curte skate isométrico no GBA com longas sequências de combos e objetivos por pista.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "ESPN X-Games Skateboarding",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

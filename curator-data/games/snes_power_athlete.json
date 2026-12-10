@@ -1,0 +1,36 @@
+{
+  "dev": "System Vision",
+  "genre": "Fighting",
+  "hook_en": "Train your fighter's strength, speed, and stamina across a global martial arts tour in Kaneko's Japanese 16-bit brawler.",
+  "hook_pt": "Treine força, velocidade e vigor em um torneio mundial de artes marciais neste jogo de luta japonês da Kaneko.",
+  "id": "snes_power_athlete",
+  "player_en": "Retro fighting fans view it as an obscure early-'90s curiosity, noting its RPG-like stat upgrades alongside stiff special inputs.",
+  "player_pt": "Fãs de jogos de luta retrô o veem como uma curiosidade do início dos anos 90 pelos atributos estilo RPG, apesar dos comandos duros para golpes especiais.",
+  "pub": "Kaneko",
+  "reception_en": "Viewed as a modest early-generation Street Fighter II alternative, praised for its training progression concept though outclassed mechanically by Capcom.",
+  "reception_pt": "Visto como uma alternativa modesta ao Street Fighter II no início da geração, elogiado pela progressão de atributos, mas superado na mecânica pela Capcom.",
+  "sources": "Libretro DB · Wikipedia (Power Athlete)",
+  "story_en": "Released in Japan in 1992 by Kaneko as Power Athlete (and later localized in North America as Power Moves), this one-on-one fighter sends a martial artist across seven international arenas. Unlike standard arcade brawlers, winning single-player bouts awards points to upgrade your character's speed, jump, power, and stamina.",
+  "story_pt": "Lançado no Japão em 1992 pela Kaneko como Power Athlete (e depois adaptado na América do Norte como Power Moves), este jogo de luta coloca um artista marcial em sete arenas internacionais. Diferente dos arcades comuns, cada vitória no modo solo rende pontos para evoluir velocidade, salto, força e vigor.",
+  "trivia_en": "Power Athlete went through three completely different names across regions and consoles: Power Athlete in Japan, Power Moves on the SNES, and Deadly Moves on the Sega Genesis.",
+  "trivia_pt": "O jogo recebeu três nomes distintos entre regiões e consoles: Power Athlete no Japão, Power Moves no SNES e Deadly Moves no Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Power Moves",
+      "reason_en": "The North American SNES release of the exact same Kaneko fighter.",
+      "reason_pt": "A versão norte-americana para SNES do mesmo jogo de luta da Kaneko.",
+      "type": "series"
+    },
+    {
+      "game": "Fighter's History",
+      "reason_en": "Another early-90s 16-bit world-tournament fighter with colorful international rivals.",
+      "reason_pt": "Outro jogo de luta de torneio mundial dos anos 90 com rivais internacionais caricatos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Power Athlete",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

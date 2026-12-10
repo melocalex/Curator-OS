@@ -1,0 +1,37 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Action / Platform",
+  "hook_en": "Lock and load on Isla Nublar as Alan Grant battles both rival commandos and raptors in a punchy side-scroller.",
+  "hook_pt": "Prepare a mira na Ilha Nublar com Alan Grant encarando mercenários rivais e raptores em pura ação lateral.",
+  "id": "gb_jurassic_park_part_2_the_chaos_continues",
+  "player_en": "Handheld action lovers appreciate the switch to pure run-and-gun blasting, complete with non-lethal stun weapons and tough bosses.",
+  "player_pt": "Fãs de ação portátil curtem a guinada para o estilo tiro e corrida, com direito a armas atordoantes e chefes desafiadores.",
+  "pub": "Ocean Software",
+  "reception_en": "Critics noted the welcome shift to brisk Contra-style action and solid graphics, though its steep difficulty tested players' patience without saves.",
+  "reception_pt": "A crítica destacou a boa mudança para ação ágil no estilo Contra e os gráficos sólidos, embora a dificuldade alta sem sistema de salvamento exigisse persistência.",
+  "release_date": "1994-12-01",
+  "sources": "Libretro DB · Wikipedia (Jurassic Park 2: The Chaos Continues)",
+  "story_en": "A non-canonical sequel to the 1993 hit, Ocean Software's Jurassic Park Part 2: The Chaos Continues trades top-down exploration for pure 2D run-and-gun combat. Returning to Isla Nublar to stop rival genetics firm BioSyn from seizing the island's dinosaurs, Dr. Alan Grant fights through mercenary squads and prehistoric predators. Players toggle between lethal weaponry against human foes and tranquilizer guns to knock out dinosaurs without killing them.",
+  "story_pt": "Sequência não canônica do sucesso de 1993, Jurassic Park Part 2: The Chaos Continues da Ocean Software troca a exploração vista de cima por combate 2D direto de tiro e plataforma. De volta à Ilha Nublar para impedir que a rival BioSyn capture os dinossauros, o Dr. Alan Grant enfrenta mercenários e predadores pré-históricos. Você alterna entre armas convencionais contra soldados e dardos tranquilizantes para deter os dinossauros.",
+  "trivia_en": "Just like the SNES original, the Game Boy version lets you pick mission order across early objectives before unlocking the final showdown on the island.",
+  "trivia_pt": "Assim como no SNES, a versão de Game Boy permite escolher a ordem de várias missões iniciais antes de liberar o confronto final na ilha.",
+  "x_to_y": [
+    {
+      "game": "Jurassic Park 1",
+      "reason_en": "Explore the 1993 Game Boy original if you prefer tense top-down survival over pure gunfire.",
+      "reason_pt": "Explore o original de 1993 no Game Boy se você prefere sobrevivência vista de cima a tiroteio direto.",
+      "type": "series"
+    },
+    {
+      "game": "Operation C (GB)",
+      "reason_en": "The benchmark Game Boy run-and-gun experience for sharp arcade gunplay.",
+      "reason_pt": "A grande referência de tiro e plataforma lateral no Game Boy clássico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Jurassic Park Part 2 - The Chaos Continues",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

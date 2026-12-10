@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Racing",
+  "hook_en": "Forget leisurely coastal drives—ram wanted criminals off American highways and upgrade your Ferrari from a moving rig!",
+  "hook_pt": "Esqueça os passeios tranquilos na praia: jogue criminosos para fora das estradas e turbine seu carro em um caminhão em movimento!",
+  "id": "SMS_battle_out_run",
+  "player_en": "Retro racers love the Chase H.Q.-style takedowns and the thrill of dodging traffic to slip inside the upgrade truck mid-race.",
+  "player_pt": "Fãs de corrida arcade adoram as perseguições no estilo Chase H.Q. e a adrenalina de entrar no caminhão de upgrades em plena pista.",
+  "pub": "Sega",
+  "reception_en": "Praised as a clever Master System-exclusive twist on Out Run's engine, turning time-trial cruising into high-speed vehicular combat.",
+  "reception_pt": "Elogiado como uma reinvenção criativa e exclusiva do Master System para a fórmula de Out Run, transformando o passeio em combate sobre rodas.",
+  "sources": "Libretro DB · Wikipedia (Battle Out Run)",
+  "story_en": "Released exclusively for the Master System in 1989, Battle Out Run takes Sega's iconic red sports car formula and steers it straight into Chase H.Q. territory. Instead of beating a checkpoint clock with a passenger, players hunt down fugitive gangsters across eight American stages, earning cash to buy faster engines, bumpers, and tires from a rolling semi-truck.",
+  "story_pt": "Lançado exclusivamente para Master System em 1989, Battle Out Run pega a fórmula do clássico conversível da Sega e a leva direto ao estilo de Chase H.Q. Em vez de apenas correr contra o relógio, o jogador persegue criminosos por oito estradas americanas e usa recompensas para equipar motor, pneus e para-choques em um caminhão de apoio.",
+  "trivia_en": "The upgrade truck looks remarkably like the Flagman/Goliath semi from the Knight Rider TV series—pull right up its rear ramp while driving at full speed!",
+  "trivia_pt": "O caminhão de melhorias lembra muito a carreta da série A Super Máquina—é preciso alinhar o carro e subir a rampa traseira em alta velocidade!",
+  "x_to_y": [
+    {
+      "game": "Out Run (SMS)",
+      "reason_en": "The pure arcade-racing original that pioneered Battle Out Run's road engine and sun-soaked vibes.",
+      "reason_pt": "O clássico original de corrida arcade que deu origem ao motor gráfico e ao estilo de estrada do jogo.",
+      "type": "series"
+    },
+    {
+      "game": "Chase H.Q. (SMS)",
+      "reason_en": "Taito's definitive criminal-ramming highway pursuit classic that directly inspired Battle Out Run.",
+      "reason_pt": "O clássico policial da Taito focado em abalroar carros criminosos que inspirou diretamente Battle Out Run.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Battle Out Run",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

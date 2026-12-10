@@ -1,0 +1,36 @@
+{
+  "dev": "Pukka Games",
+  "genre": "Puzzle",
+  "hook_en": "Steer a speedy bus and blast alien potatoes off the road in this wonderfully weird GBA puzzler!",
+  "hook_pt": "Dirija um ônibus veloz e exploda batatas alienígenas da estrada neste puzzle delicioso e maluco!",
+  "id": "gba_hot_potato",
+  "player_en": "Retro puzzle fans love its quirky premise, snappy arcade tempo, and surprisingly addictive color-matching chaos.",
+  "player_pt": "Fãs de puzzles retrô adoram a premissa bizarra, o ritmo arcade rápido e o caos viciante de combinar cores.",
+  "pub": "Bam Entertainment",
+  "reception_en": "Earned a cult following as an inventive early GBA launch-era puzzle game with plenty of offbeat personality.",
+  "reception_pt": "Conquistou público cult como um puzzle criativo do início do GBA, cheio de personalidade excêntrica.",
+  "sources": "Libretro DB · Wikipedia (Hot Potato (video game))",
+  "story_en": "Developed by Pukka Games and published by BAM! Entertainment in 2001, Hot Potato! arrived shortly after the Game Boy Advance launch. Players steer a bus down crowded lanes while firing red and blue alien potatoes onto the street to match colors and clear the path before crashing.",
+  "story_pt": "Desenvolvido pela Pukka Games e publicado pela BAM! Entertainment em 2001, Hot Potato! chegou logo após a estreia do Game Boy Advance. Nele, você dirige um ônibus pelas faixas da estrada enquanto dispara batatas alienígenas vermelhas e azuis para formar combinações e limpar o caminho antes de bater.",
+  "trivia_en": "Its alien spuds actually come in distinct varieties—including ones that change the bus's speed or freeze the road—adding arcade tension to simple matching.",
+  "trivia_pt": "As batatas alienígenas têm variedades distintas — incluindo tipos que mudam a velocidade do ônibus ou congelam a pista — trazendo tensão extra ao puzzle.",
+  "x_to_y": [
+    {
+      "game": "ChuChu Rocket!",
+      "reason_en": "Shares frantic early-GBA puzzle energy and bright, offbeat arcade presentation.",
+      "reason_pt": "Compartilha a energia frenética de puzzle do início do GBA e o visual arcade bem-humorado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kuru Kuru Kururin",
+      "reason_en": "Another charming early GBA cult puzzle game built around tight lane-dodging reflexes.",
+      "reason_pt": "Outro clássico cult do início do GBA focado em reflexos rápidos e desvio preciso de obstáculos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Hot Potato!",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

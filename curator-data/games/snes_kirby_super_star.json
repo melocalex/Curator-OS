@@ -1,0 +1,43 @@
+{
+  "dev": "HAL Laboratory",
+  "genre": "Platform",
+  "hook_en": "Enjoy eight distinct Kirby adventures in one legendary cartridge—complete with multi-move copy powers, co-op helpers, and iconic boss rushes!",
+  "hook_pt": "Desfrute de várias aventuras do Kirby em um cartucho lendário, com golpes variados por poder, ajudantes em dupla e chefes memoráveis!",
+  "id": "snes_kirby_super_star",
+  "player_en": "Universally revered by Nintendo fans as Kirby's finest 16-bit hour, celebrated for its deep fighting-game-style move lists, co-op Helper mechanic, and endless replayability.",
+  "player_pt": "Reverenciado pelos fãs da Nintendo como o auge de Kirby nos 16 bits, celebrado pelos golpes variados no estilo luta, sistema de ajudantes cooperativos e fator replay impecável.",
+  "pub": "Nintendo",
+  "reception_en": "Kirby Super Star received glowing acclaim upon its 1996 debut for its massive variety, vibrant visuals, cooperative gameplay, and Masahiro Sakurai's snappy, move-rich combat design.",
+  "reception_pt": "Kirby Super Star recebeu aclamação imediata em 1996 pela enorme variedade de modos, visual vibrante, modo cooperativo e pelo combate ágil concebido por Masahiro Sakurai.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Wikipedia (Kirby Super Star)",
+  "story_en": "Directed by Masahiro Sakurai at HAL Laboratory and published by Nintendo in 1996, Kirby Super Star presents an omnibus of shorter platforming quests and minigames—ranging from Spring Breeze and Gourmet Race to the sprawling Metroidvania-lite Great Cave Offensive and Milky Way Wishes. Every Copy Ability now packs multiple directional attacks, and Kirby can summon any power as a playable second-player Helper.",
+  "story_pt": "Dirigido por Masahiro Sakurai na HAL Laboratory e publicado pela Nintendo em 1996, Kirby Super Star reúne uma coletânea de aventuras e minijogos — de Spring Breeze e Gourmet Race até as explorações de Great Cave Offensive e Milky Way Wishes. Cada poder copiado traz vários comandos direcionais, e Kirby pode invocar um Helper para um segundo jogador entrar na ação a qualquer momento.",
+  "trivia_en": "Although advertised on the box as \"8 Games in One,\" its iconic Boss Rush mode The Arena actually brings the total number of selectable experiences to nine.",
+  "trivia_pt": "Embora a caixa anunciasse \"8 jogos em 1\", o famoso modo de desafio contra chefes The Arena eleva o total de experiências para nove.",
+  "x_to_y": [
+    {
+      "game": "Kirby's Dream Land 3",
+      "reason_en": "Follows up on the SNES in 1997 with pastel storybook art and animal-friend combos.",
+      "reason_pt": "Sucedeu no SNES em 1997 com arte em estilo lápis de cor e combinações com amigos animais.",
+      "type": "series"
+    },
+    {
+      "game": "Kirby's Fun Pak",
+      "reason_en": "The European PAL edition of this same beloved HAL Laboratory anthology.",
+      "reason_pt": "A edição europeia PAL desta mesma antologia clássica da HAL Laboratory.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario World 2: Yoshi's Island",
+      "reason_en": "Another creative late-era Nintendo SNES masterpiece brimming with charm and secret-hunting.",
+      "reason_pt": "Outra obra-prima criativa do fim da era SNES pela Nintendo cheia de charme e segredos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Kirby Super Star",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

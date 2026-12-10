@@ -1,0 +1,36 @@
+{
+  "dev": "Velocity",
+  "genre": "Shooter",
+  "hook_en": "Pilot a sleek cyber-tank across wireframe battlefields in a faithful 16-bit take on Macintosh's cult 3D shooter.",
+  "hook_pt": "Pilote um tanque cibernético por campos de batalha poligonais na adaptação de 16 bits do clássico cult do Macintosh.",
+  "id": "snes_spectre",
+  "player_en": "Retro curious players recognize Spectre as an ambitious early-3D home port—choppy by modern standards, yet intriguing for bringing Mac LAN tank combat to SNES cartridges.",
+  "player_pt": "Curiosos por jogos retrô reconhecem Spectre como um port ambicioso do início do 3D — lento para os padrões atuais, mas fascinante por levar combates de tanques em rede do Mac para o cartucho do SNES.",
+  "pub": "Cybersoft",
+  "reception_en": "Received mixed reviews on SNES, with critics applauding the fast-feeling vector-style 3D concept while pointing out frame rate dips and repetitive flat-shaded arenas.",
+  "reception_pt": "Recebeu críticas mistas no SNES: elogiou-se a proposta de combate 3D vetorial, mas foram apontadas quedas na taxa de quadros e repetição nas arenas poligonais.",
+  "sources": "Libretro DB",
+  "story_en": "Originally a hit 1991 Macintosh network game inspired by Atari's Battlezone, Spectre was ported to the Super Nintendo in 1994 by Velocity and published by Cybersoft. Players command a customizable hover-tank across neon, flat-shaded 3D grids, hunting flags and outmaneuvering rival cybernetic tanks across escalating missions. Rather than relying on the Super FX chip, the SNES conversion achieves its vector-like polygon look purely on stock hardware.",
+  "story_pt": "Originalmente um sucesso em rede no Macintosh em 1991 inspirado em Battlezone da Atari, Spectre foi levado ao Super Nintendo em 1994 pela Velocity e publicado pela Cybersoft. O jogador comanda um tanque flutuante personalizável por malhas 3D coloridas, coletando bandeiras e superando tanques rivais em missões crescentes. Em vez de usar o chip Super FX, a conversão de SNES gera os polígonos diretamente no hardware padrão.",
+  "trivia_en": "Before hitting the SNES, Spectre was famous on Mac and PC for pioneering accessible eight-player network tank deathmatches in the early 1990s.",
+  "trivia_pt": "Antes de chegar ao SNES, Spectre ficou famoso no Mac e no PC por popularizar partidas em rede de até oito tanques no início dos anos 1990.",
+  "x_to_y": [
+    {
+      "game": "Faceball 2000",
+      "reason_en": "Another early stock-SNES 3D polygon shooter adapted from computer origins.",
+      "reason_pt": "Outro pioneiro dos tiros em 3D sem chip extra no SNES adaptado de computadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Star Fox",
+      "reason_en": "Showcases what SNES polygon combat could achieve with the help of the Super FX chip.",
+      "reason_pt": "Mostra o potencial do combate poligonal no SNES com o auxílio do chip Super FX.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Spectre",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Kemco",
+  "genre": "Shoot 'em up",
+  "hook_en": "The original Japanese Super Famicom edition of Phalanx pairs sleek X68000 roots with tight 16-bit shooter action.",
+  "hook_pt": "A edição japonesa original de Phalanx no Super Famicom une suas raízes do X68000 à ação espacial precisa em 16-bit.",
+  "id": "snes_phalanx_the_enforce_fighter_a_144",
+  "player_en": "Collectors seek out the Japanese release for its authentic anime-style sci-fi cover art and pure arcade-style challenge.",
+  "player_pt": "Colecionadores procuram a edição japonesa pela arte original de ficção científica em estilo anime e pelo desafio arcade direto.",
+  "pub": "Kemco",
+  "reception_en": "Well regarded in Japan as a solid 16-bit conversion of ZOOM's demanding X68000 computer shooter, boasting crisp visuals and brisk pacing.",
+  "reception_pt": "Bem recebido no Japão como uma conversão competente do exigente shooter de X68000 da ZOOM, com visual nítido e ritmo firme.",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan as Phalanx: The Enforce Fighter A-144 on August 7, 1992, this Super Famicom conversion adapts ZOOM Inc.'s acclaimed X68000 side-scrolling shooter. Players navigate eight hazardous sectors—from asteroid fields to bio-mechanical fortresses—using three interchangeable special pods and variable ship speed.",
+  "story_pt": "Lançado no Japão em agosto de 1992 como Phalanx: The Enforce Fighter A-144, este título adapta para o Super Famicom o aclamado shooter do computador X68000. O piloto atravessa oito setores perigosos — de campos de asteroides a fortalezas biomecânicas — usando três módulos especiais intercambiáveis.",
+  "trivia_en": "Unlike the infamous banjo-playing North American box, the Japanese Super Famicom packaging showcases traditional futuristic fighter-jet artwork matching its subtitle.",
+  "trivia_pt": "Ao contrário da famosa capa americana com o tocador de banjo, a caixa japonesa exibe uma arte futurista tradicional do caça espacial, fiel ao subtítulo.",
+  "x_to_y": [
+    {
+      "game": "Phalanx",
+      "reason_en": "The Western localization of the exact same Super Nintendo shooter, famous for its eccentric box art.",
+      "reason_pt": "A versão ocidental do mesmo jogo no SNES, célebre por sua capa excêntrica.",
+      "type": "series"
+    },
+    {
+      "game": "UN Squadron",
+      "reason_en": "Great follow-up if you enjoy fast horizontal shooters with selectable fighter loadouts.",
+      "reason_pt": "Ótima pedida se você gosta de jogos horizontais de nave com escolha de armamentos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Phalanx - The Enforce Fighter A-144",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

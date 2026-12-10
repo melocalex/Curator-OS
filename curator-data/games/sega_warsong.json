@@ -1,0 +1,36 @@
+{
+  "dev": "Masaya",
+  "genre": "Strategy",
+  "hook_en": "Lead Prince Garett's mercenary squads in massive turn-based battles to reclaim the sacred sword Warsong.",
+  "hook_pt": "Lidere os esquadrões do príncipe Garett em grandes batalhas por turnos para recuperar a espada sagrada Warsong.",
+  "id": "sega_warsong",
+  "player_en": "Tactical RPG devotees revere its troop-command system, branching promotions, and driving rock-synth score.",
+  "player_pt": "Fãs de RPG tático reverenciam seu sistema de comando de tropas, promoções de classe e trilha sonora vibrante.",
+  "pub": "Treco",
+  "reception_en": "Celebrated by Genesis strategy fans as a hidden 16-bit tactical gem with deep squad mechanics and strong replay value.",
+  "reception_pt": "Celebrado por fãs de estratégia no Mega Drive como uma joia tática oculta dos 16 bits, com mecânicas profundas de esquadrões e alto fator replay.",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan as Langrisser and brought to North America by Treco in 1992 as Warsong, this Masaya tactical RPG puts Prince Garett in charge of defending the realm of Baltia. Each commander deploys squads of up to eight soldiers onto grid battlefields, creating sweeping tactical clashes backed by classic anime character design.",
+  "story_pt": "Lançado no Japão como Langrisser e trazido aos EUA pela Treco em 1992 como Warsong, este RPG tático da Masaya coloca o príncipe Garett na defesa do reino de Baltia. Cada comandante leva até oito soldados aos campos em grade, criando embates táticos grandiosos com visual clássico de anime.",
+  "trivia_en": "Warsong was the only entry in the classic Langrisser series officially localized into English during the 16-bit generation.",
+  "trivia_pt": "Warsong foi o único capítulo da série clássica Langrisser localizado oficialmente para o inglês durante a geração 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Shining Force",
+      "reason_en": "Sega's signature Genesis tactical RPG with unforgettable character progression.",
+      "reason_pt": "O grande RPG tático da Sega no Mega Drive com progressão memorável de personagens.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Master of Monsters",
+      "reason_en": "Hex-based Genesis fantasy strategy packed with summonable creatures.",
+      "reason_pt": "Estratégia de fantasia em hexágonos no Mega Drive repleta de criaturas invocáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Warsong",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "M2",
+  "genre": "Action",
+  "hook_en": "Dungeon-crawl solo or with three friends across arcade Gauntlet and a deep original Quest Mode in M2's stellar debut.",
+  "hook_pt": "Explore masmorras sozinho ou com até três amigos no clássico arcade Gauntlet e em um modo Quest inédito nesta estreia brilhante da M2.",
+  "id": "sega_gauntlet_iv",
+  "player_en": "Retro fans rave about the exclusive RPG Quest Mode, 4-player chaos, and Hitoshi Sakimoto's legendary FM synth soundtrack.",
+  "player_pt": "Fãs retrô exaltam o modo Quest exclusivo com elementos de RPG, o caos para 4 jogadores e a trilha sonora lendária de Hitoshi Sakimoto em síntese FM.",
+  "pub": "Tengen",
+  "reception_en": "Widely acclaimed by critics in 1993 as the definitive home version of Gauntlet, elevating a faithful arcade port with rich original modes.",
+  "reception_pt": "Amplamente aclamado pela crítica em 1993 como a versão doméstica definitiva de Gauntlet, elevando um porte fiel com modos inéditos de peso.",
+  "sources": "Libretro DB · Wikipedia (Gauntlet IV)",
+  "story_en": "Developed in 1993 by M2 and published by Tengen for the Mega Drive/Genesis, Gauntlet IV pairs a dead-accurate 4-player conversion of Atari's 1985 arcade classic with brand-new content. Its centerpiece Quest Mode turns the dungeon crawler into a full fantasy adventure with towns, shops, leveling, and elemental towers.",
+  "story_pt": "Desenvolvido em 1993 pela M2 e publicado pela Tengen para Mega Drive, Gauntlet IV combina uma conversão fiel para até 4 jogadores do arcade de 1985 da Atari com conteúdo totalmente inédito. O destaque é o Quest Mode, que transforma a exploração de masmorras em uma aventura completa com cidades, lojas, evolução de atributos e torres elementais.",
+  "trivia_en": "Gauntlet IV was the very first commercial game developed by M2—today revered worldwide as the gold-standard studio for retro ports and collections—and features music by Hitoshi Sakimoto (Final Fantasy Tactics) and Masaharu Iwata.",
+  "trivia_pt": "Gauntlet IV foi o primeiro jogo comercial desenvolvido pela M2 — hoje referência mundial em restauração de clássicos — e traz trilha sonora de Hitoshi Sakimoto (Final Fantasy Tactics) e Masaharu Iwata.",
+  "x_to_y": [
+    {
+      "game": "Gauntlet (NES)",
+      "reason_en": "Tengen's earlier home console adaptation featuring puzzle-adventure touches.",
+      "reason_pt": "Adaptação anterior da Tengen nos consoles com toques de aventura e quebra-cabeça.",
+      "type": "series"
+    },
+    {
+      "game": "Arcus Odyssey",
+      "reason_en": "Another top-down Genesis fantasy action dungeon crawler with co-op appeal.",
+      "reason_pt": "Outro dungeon crawler de ação e fantasia em visão isométrica no Mega Drive com modo cooperativo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Gauntlet IV",
+  "platform": "sega",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

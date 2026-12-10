@@ -1,0 +1,37 @@
+{
+  "dev": "Sigma Pro-Tech",
+  "genre": "Action",
+  "hook_en": "Pilot a low-flying jet that weaves through highway traffic in this clever 1991 vertical shooter.",
+  "hook_pt": "Pilote um jato rasante que desvia do trânsito na pista neste criativo jogo de tiro vertical de 1991.",
+  "id": "gb_aerostar",
+  "player_en": "Cult favorite among Game Boy shmup fans for its unusual land-and-air lane mechanics and punchy soundtrack.",
+  "player_pt": "Favorito cult entre fãs de shmups no Game Boy pela mecânica incomum entre ar e pista e pela trilha sonora marcante.",
+  "pub": "Vic Tokai",
+  "reception_en": "Noted at release for putting a fresh twist on the crowded vertical shooter formula, despite modest presentation.",
+  "reception_pt": "Destacado na época por trazer uma variação criativa ao gênero de tiro vertical, mesmo com apresentação modesta.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (Aerostar (video game))",
+  "story_en": "Developed by Sigma Pro-Tech and published by Vic Tokai in 1991, Aerostar stands out from typical Game Boy shoot 'em ups by keeping your fighter jet close to the ground. Rather than flying freely across the screen, your craft hovers just above sprawling highways, forcing you to weave between road barriers, bridges, and enemy vehicles while blasting airborne threats.",
+  "story_pt": "Desenvolvido pela Sigma Pro-Tech e publicado pela Vic Tokai em 1991, Aerostar foge do padrão comum dos jogos de nave do Game Boy ao manter o caça próximo ao solo. Em vez de voar livremente pela tela, sua aeronave paira logo acima de rodovias, exigindo que você desvie de barreiras, pontes e veículos enquanto abate ameaças aéreas.",
+  "trivia_en": "Its \"road-hugging\" aerial concept feels like a hybrid between a classic shmup like Xevious and an arcade highway racer like Spy Hunter.",
+  "trivia_pt": "Seu conceito de voo rasante na estrada funciona quase como um híbrido entre um shmup clássico como Xevious e um jogo de ação rodoviária como Spy Hunter.",
+  "x_to_y": [
+    {
+      "game": "Solar Striker (GB)",
+      "reason_en": "Nintendo's crisp, fast-paced vertical shooter for classic monochrome Game Boy.",
+      "reason_pt": "O clássico jogo de tiro vertical rápido da Nintendo para o Game Boy monocromático.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mercenary Force (GB)",
+      "reason_en": "Another inventive early Game Boy shooter with distinctive mechanics.",
+      "reason_pt": "Outro shooter criativo do início do Game Boy com mecânicas diferenciadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Aerostar",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

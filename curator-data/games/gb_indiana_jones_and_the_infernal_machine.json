@@ -1,0 +1,37 @@
+{
+  "dev": "HotGen",
+  "genre": "Action-Adventure",
+  "hook_en": "Whip across ancient ruins and Soviet outposts in a faithful top-down GBC take on Indy's Cold War quest.",
+  "hook_pt": "Use o chicote por ruínas antigas e bases soviéticas numa adaptação portátil de ação e aventura da missão de Indy na Guerra Fria.",
+  "id": "gb_indiana_jones_and_the_infernal_machine",
+  "player_en": "Handheld adventurers love how HotGen reworked a 3D Tomb Raider-style PC game into a Zelda-inspired pocket exploration quest.",
+  "player_pt": "Fãs de aventura portátil adoram como a HotGen transformou um jogo 3D estilo Tomb Raider em uma exploração vista de cima ao estilo Zelda no GBC.",
+  "pub": "THQ",
+  "reception_en": "Well regarded by handheld critics as a surprisingly capable 2D adaptation that traded 3D camera headaches for crisp overhead exploration and clever puzzles.",
+  "reception_pt": "Bem avaliado pela crítica portátil como uma adaptação 2D surpreendentemente competente, trocando problemas de câmera 3D por exploração clara vista de cima e bons enigmas.",
+  "release_date": "2001-03-22",
+  "sources": "Wikipedia (Indiana Jones and the Infernal Machine)",
+  "story_en": "When LucasArts launched Indiana Jones and the Infernal Machine in 1999 on PC (and later N64), it marked Indy's leap into 3D Tomb Raider-style action. For the 2001 Game Boy Color edition, UK developer HotGen smartly rebuilt the Cold War globe-trotting adventure from a top-down perspective. Set in 1947, players guide Indy through Babylonian ruins, snowy mountains, and sunken temples—cracking his whip, solving switch puzzles, and racing Soviet rivals for ancient machine parts.",
+  "story_pt": "Quando a LucasArts lançou Indiana Jones and the Infernal Machine em 1999 no PC (e depois no N64), marcou a estreia de Indy em aventuras 3D no estilo Tomb Raider. Para o Game Boy Color em 2001, o estúdio britânico HotGen teve a sacada de reconstruir toda a jornada de Guerra Fria em visão superior. Ambientado em 1947, o jogo leva Indy da Babilônia a templos submersos e montanhas nevadas — estalando o chicote, resolvendo enigmas e enfrentando agentes soviéticos.",
+  "trivia_en": "Unlike the N64 version—which stayed a Blockbuster/LucasArts store-exclusive in North America—the Game Boy Color edition received a standard retail release across both North America and Europe.",
+  "trivia_pt": "Diferente da versão de Nintendo 64 — distribuída de forma bem limitada nos EUA —, a edição de Game Boy Color teve lançamento amplo nas lojas da América do Norte e da Europa.",
+  "x_to_y": [
+    {
+      "game": "Indiana Jones and the Last Crusade",
+      "reason_en": "Jump back to Indy's classic 2D side-scrolling Game Boy adventure.",
+      "reason_pt": "Volte à aventura clássica de rolagem lateral de Indy no Game Boy original.",
+      "type": "series"
+    },
+    {
+      "game": "Tomb Raider (GBC)",
+      "reason_en": "Another ambitious GBC reimagining of a 3D treasure-hunting action hit into crisp 2D.",
+      "reason_pt": "Outra adaptação ambiciosa no GBC de uma caça ao tesouro 3D transformada em ação 2D ágil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Indiana Jones and the Infernal Machine",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

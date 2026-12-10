@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Action",
+  "hook_en": "Step through the ancient star gate to Abydos and lead a relentless run-and-gun rebellion against the alien tyrant Ra.",
+  "hook_pt": "Atravesse o antigo portal estelar rumo a Abydos e lidere uma rebelião de tiros contra o tirano alienígena Ra.",
+  "id": "snes_stargate",
+  "player_en": "Retro action fans consider Stargate one of the better 1990s movie tie-ins—praising its moody desert visuals and brisk shooting, even if maze-like pyramids get confusing.",
+  "player_pt": "Fãs de ação retrô consideram Stargate uma das boas adaptações de cinema dos anos 90 — elogiando o visual sombrio do deserto e os tiroteios ágeis, apesar dos labirintos confusos das pirâmides.",
+  "pub": "Acclaim",
+  "reception_en": "Received generally favorable notices in 1995 for its crisp sprites, faithful film atmosphere, and solid run-and-gun action compared to typical movie-licensed cartridges.",
+  "reception_pt": "Recebeu avaliações geralmente favoráveis em 1995 pelos sprites nítidos, clima fiel ao filme e sólida ação de tiro em comparação à média dos jogos licenciados de cinema.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Probe Software and published by Acclaim in 1995, Stargate adapts Roland Emmerich's sci-fi blockbuster into a sprawling run-and-gun action platformer. Stepping into Colonel Jack O'Neil's boots, players traverse Nagada and Ra's pyramid while rescuing team members, gathering alien tech, and blasting Horus guards. Alongside machine guns and grenades, O'Neil uses a grappling rope and jetpack to scale vertical shafts.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Probe Software e publicado pela Acclaim em 1995, Stargate adapta o sucesso sci-fi dos cinemas em um amplo jogo de tiro e plataforma lateral. Na pele do coronel Jack O'Neil, você percorre Nagada e a pirâmide de Ra para resgatar membros da equipe, coletar tecnologia alienígena e enfrentar guardas Horus. Além de metralhadoras e granadas, O'Neil usa gancho e propulsor para escalar grandes poços verticais.",
+  "trivia_en": "Although the SNES and Sega Genesis versions share the same developer and plot, the SNES edition features distinct stage layouts and takes advantage of the console's richer color palette.",
+  "trivia_pt": "Embora as versões de SNES e Mega Drive tenham o mesmo estúdio e premissa, a edição de SNES possui desenhos de fases próprios e tira proveito da paleta de cores mais rica do console.",
+  "x_to_y": [
+    {
+      "game": "Demolition Man",
+      "reason_en": "Another solid 1995 Acclaim sci-fi movie adaptation with fast run-and-gun action on SNES.",
+      "reason_pt": "Outra adaptação sci-fi da Acclaim de 1995 no SNES com ação ágil de corrida e tiro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Turrican",
+      "reason_en": "Offers expansive sci-fi platform-shooting with grappling hooks and intricate vertical stages.",
+      "reason_pt": "Oferece tiroteio e plataforma sci-fi amplos com gancho e fases verticais elaboradas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Stargate",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

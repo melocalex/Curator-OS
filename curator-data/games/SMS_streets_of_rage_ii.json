@@ -1,0 +1,42 @@
+{
+  "dev": "Japan System House",
+  "genre": "Action",
+  "hook_en": "Unleash blazing Blitz attacks with Axel, Blaze, and Skate in this fast-paced 8-bit Streets of Rage 2 adaptation.",
+  "hook_pt": "Solte golpes Blitz fulminantes com Axel, Blaze e Skate nesta ágil adaptação de Streets of Rage 2 nos 8 bits.",
+  "id": "SMS_streets_of_rage_ii",
+  "player_en": "Fans appreciate its smoother combat moves and Blitz attacks compared to the first 8-bit port, though many miss heavy hitter Max Thunder.",
+  "player_pt": "Fãs elogiam os comandos mais ágeis e os golpes Blitz em relação ao primeiro jogo, embora muitos sintam falta do grandalhão Max Thunder.",
+  "pub": "SEGA",
+  "reception_en": "Well liked by Master System fans as an energetic late-era brawler, even if it was viewed as a simplified take on the legendary 16-bit sequel.",
+  "reception_pt": "Bem recebido pelos fãs do Master System como um brawler empolgante da fase final do console, ainda que simplificado frente ao lendário título de 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Streets of Rage 2)",
+  "story_en": "Developed by Japan System House and published by SEGA in 1994 for PAL territories and Brazil, Streets of Rage II adapts the 1992 Genesis masterpiece for 8-bit play. Players choose Axel, Blaze, or newcomer Eddie \"Skate\" Hunter to rescue Adam from a resurrected Mr. X across condensed versions of the iconic stages. Each fighter packs signature Blitz moves and life-draining special attacks that capture the sequel's offensive punch.",
+  "story_pt": "Desenvolvido pela Japan System House e publicado pela SEGA em 1994 na Europa e no Brasil, Streets of Rage II adapta a obra-prima de 1992 do Mega Drive para os 8 bits. Você escolhe entre Axel, Blaze ou o novato Eddie \"Skate\" Hunter para resgatar Adam das mãos de Mr. X por versões compactas das fases clássicas. Cada lutador conta com golpes Blitz característicos e especiais que preservam a ofensiva intensa da sequência.",
+  "trivia_en": "Unlike the Genesis original, Max Thunder was omitted from the 8-bit roster, leaving only three playable heroes to fit the smaller hardware.",
+  "trivia_pt": "Diferente do original de 16 bits, Max Thunder ficou de fora da seleção nos 8 bits, mantendo apenas três heróis jogáveis para caber no console.",
+  "x_to_y": [
+    {
+      "game": "Streets of Rage 1",
+      "reason_en": "The 1993 Master System adaptation of the original game featuring Adam as a playable fighter.",
+      "reason_pt": "A adaptação de 1993 no Master System do primeiro jogo, com Adam entre os lutadores.",
+      "type": "series"
+    },
+    {
+      "game": "Streets of Rage 2 (Genesis)",
+      "reason_en": "The 16-bit original revered for its two-player co-op, four-character roster, and iconic music.",
+      "reason_pt": "O original de 16 bits reverenciado pelo modo cooperativo, pelos quatro heróis e pela trilha icônica.",
+      "type": "series"
+    },
+    {
+      "game": "Renegade",
+      "reason_en": "Natsume's crisp 8-bit Master System port of the classic street-brawling trailblazer.",
+      "reason_pt": "A ótima conversão da Natsume de um dos clássicos pioneiros das brigas de rua no Master System.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Streets of Rage II",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

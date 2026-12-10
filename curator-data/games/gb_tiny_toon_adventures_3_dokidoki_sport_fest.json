@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Sports",
+  "hook_en": "Compete in slapstick Olympic-style events with Acme Looniversity's wildest rookies on the Game Boy.",
+  "hook_pt": "Dispute provas olímpicas malucas com a turma da Acme Looniversity neste jogo esportivo de Game Boy.",
+  "id": "gb_tiny_toon_adventures_3_dokidoki_sport_fest",
+  "player_en": "Players enjoy its pick-up-and-play minigame variety and cartoon animations, especially when chasing high scores or Link Cable bragging rights.",
+  "player_pt": "Jogadores curtem a variedade de minijogos imediatos e as animações fiéis ao desenho, especialmente na busca por recordes e partidas via cabo Link.",
+  "pub": "Konami",
+  "reception_en": "Received as a breezy, lighthearted companion to Konami's Wacky Sports Challenge on SNES, offering quick handheld arcade bursts.",
+  "reception_pt": "Recebido como uma contraparte leve e divertida de Wacky Sports Challenge do SNES, ideal para sessões rápidas no portátil.",
+  "sources": "Libretro DB · Wikipedia (Tiny Toon Adventures: Wacky Sports Challenge)",
+  "story_en": "Known in Japan as Tiny Toon Adventures 3: Dokidoki Sport Festival and in the West as Tiny Toon Adventures: Wacky Sports, this 1994 Konami release trades platforming for comedy athletics. Buster, Babs, Plucky, and Dizzy compete across wacky twists on track, golf, and obstacle events inside Acme Looniversity's sports day.",
+  "story_pt": "Conhecido no Japão como Tiny Toon Adventures 3: Dokidoki Sport Festival e no Ocidente como Tiny Toon Adventures: Wacky Sports, este título de 1994 da Konami troca a plataforma por competições cômicas. Perninha, Lilica, Plucky e Dizzy encaram versões malucas de atletismo, golfe e obstáculos.",
+  "trivia_en": "Konami reused its classic Track & Field rhythm—timing and button tapping—while injecting slapstick Warner Bros. sight gags into every event.",
+  "trivia_pt": "A Konami aproveitou sua clássica fórmula de ritmo e toque rápido de Track & Field, temperando cada prova com gags visuais da Warner Bros.",
+  "x_to_y": [
+    {
+      "game": "Tiny Toon Adventures: Wacky Sports Challenge (SNES)",
+      "reason_en": "The colorful 16-bit sibling with 4-player multiplayer chaos.",
+      "reason_pt": "O irmão de 16 bits com partidas caóticas para quatro jogadores.",
+      "type": "series"
+    },
+    {
+      "game": "Track & Field (Game Boy)",
+      "reason_en": "Konami's pure arcade sports ancestor on the same handheld.",
+      "reason_pt": "O clássico esportivo da Konami que originou essa mecânica no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Tiny Toon Adventures 3 - Dokidoki Sport Festival",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

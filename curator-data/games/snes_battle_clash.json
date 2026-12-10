@@ -1,0 +1,36 @@
+{
+  "dev": "Intelligent Systems",
+  "genre": "Shooter",
+  "hook_en": "Aim your Super Scope at towering Standing Tank mechs, blasting off armor plates to expose weak cores in this Intelligent Systems gem.",
+  "hook_pt": "Mire sua Super Scope em mechs gigantes Standing Tanks, arrancando blindagens para expor seus núcleos nesta joia da Intelligent Systems.",
+  "id": "snes_battle_clash",
+  "player_en": "Widely celebrated by peripheral collectors as the best reason to own a Super Scope, thanks to crisp mech bosses and clever target-breaking tactics.",
+  "player_pt": "Celebrado por colecionadores como o melhor motivo para ter uma Super Scope, graças aos chefes mechs e às táticas de mira em pontos fracos.",
+  "pub": "Nintendo",
+  "reception_en": "Praised in 1992 as a standout showcase for Nintendo's light-gun bazooka, featuring impressive Mode 7 arenas, punchy music, and strategic boss duels.",
+  "reception_pt": "Elogiado em 1992 como grande vitrine da bazuca Super Scope, com arenas em Mode 7, trilha vibrante e duelos estratégicos contra chefes.",
+  "sources": "Libretro DB; Wikipedia (Battle Clash)",
+  "story_en": "Created by Fire Emblem and Metroid co-developer Intelligent Systems in 1992, Battle Clash turns the Super NES light-gun bazooka into an intense mech-dueling cockpit. Set on a ruined future Earth, gunner Michael Anderson battles nine rival Standing Tanks—firing rapid shots, charging mega-blasts, and shooting down incoming missiles mid-air.",
+  "story_pt": "Criado pela Intelligent Systems em 1992, Battle Clash transforma a bazuca Super Scope do SNES em uma cabine de duelos entre mechs. Em uma Terra pós-apocalíptica, o artilheiro Michael Anderson enfrenta nove Standing Tanks rivais — disparando tiros rápidos, cargas potentes e interceptando mísseis em pleno voo.",
+  "trivia_en": "It received a direct sequel the following year, Metal Combat: Falcon's Revenge, which expanded the mech roster and story paths.",
+  "trivia_pt": "O título ganhou uma sequência direta no ano seguinte, Metal Combat: Falcon's Revenge, ampliando o elenco de mechs e rotas da história.",
+  "x_to_y": [
+    {
+      "game": "Metal Combat: Falcon's Revenge",
+      "reason_en": "Intelligent Systems' bigger, deeper 1993 Super Scope mech sequel.",
+      "reason_pt": "A sequência de 1993 da Intelligent Systems ainda maior e mais profunda para Super Scope.",
+      "type": "series"
+    },
+    {
+      "game": "Yoshi's Safari",
+      "reason_en": "Nintendo's colorful Mode 7 light-gun adventure also built exclusively for the Super Scope.",
+      "reason_pt": "Aventura colorida de tiro em Mode 7 da Nintendo também criada exclusivamente para a Super Scope.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Battle Clash",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

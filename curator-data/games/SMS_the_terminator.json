@@ -1,0 +1,42 @@
+{
+  "dev": "Probe Software",
+  "genre": "Action",
+  "hook_en": "Outrun the relentless T-800 as Kyle Reese across 2029 warzones and 1984 Los Angeles in this gritty 8-bit action hit.",
+  "hook_pt": "Enfrente o implacável T-800 na pele de Kyle Reese entre 2029 e 1984 neste clássico sombrio de ação em 8 bits.",
+  "id": "SMS_the_terminator",
+  "player_en": "Master System fans often consider it superior to the Genesis version's brevity—praising its atmospheric intro, solid gunplay, and punchy Matt Furniss soundtrack.",
+  "player_pt": "Fãs do Master System costumam preferir essa versão pela campanha sólida, ótima atmosfera, tiroteio direto e a trilha marcante de Matt Furniss.",
+  "pub": "Virgin Games",
+  "reception_en": "Well received in Europe as one of the finest movie-licensed games on the Master System, praised for dark visuals and crisp action.",
+  "reception_pt": "Muito bem recebido na Europa como um dos melhores jogos licenciados de cinema do Master System, elogiado pelo clima sombrio e ação precisa.",
+  "sources": "Retro Catalog Archive · Wikipedia (List of Terminator video games)",
+  "story_en": "Developed by Probe Software and published by Virgin Games in 1992, The Terminator faithfully follows James Cameron's 1984 sci-fi thriller onto the Master System. As resistance soldier Kyle Reese, you fight through Skynet's ruinous 2029 battlefield before traveling back to 1984 Los Angeles to protect Sarah Connor. Grenade-tossing gunfights lead through Tech Noir, a raided police station, and the final Cyberdyne factory showdown.",
+  "story_pt": "Desenvolvido pela Probe Software e publicado pela Virgin Games em 1992, The Terminator adapta com fidelidade o clássico de ficção científica de 1984 para o Master System. Como o soldado da resistência Kyle Reese, você sobrevive às ruínas de 2029 antes de voltar a Los Angeles em 1984 para proteger Sarah Connor. Tiroteios com granadas levam da boate Tech Noir e da delegacia até o confronto final na fábrica.",
+  "trivia_en": "Matt Furniss composed the Master System version's soundtrack, earning cult acclaim for squeezing dramatic, moody basslines out of the 8-bit sound chip.",
+  "trivia_pt": "A trilha da versão de Master System foi composta por Matt Furniss, ganhando status cult pelas linhas de baixo sombrias extraídas do chip de 8 bits.",
+  "x_to_y": [
+    {
+      "game": "RoboCop Versus The Terminator",
+      "reason_en": "Blends the same relentless Terminator cyborg hunting into an explosive comic-book crossover.",
+      "reason_pt": "Mistura a mesma caçada contra ciborgues em um encontro explosivo dos quadrinhos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Terminator 2: Judgment Day",
+      "reason_en": "The Master System follow-up based on the 1991 sequel film.",
+      "reason_pt": "A continuação no Master System baseada no segundo filme da franquia.",
+      "type": "series"
+    },
+    {
+      "game": "Alien 3",
+      "reason_en": "Probe Software's other moody 1992 sci-fi movie action-platformer on Master System.",
+      "reason_pt": "Outro ótimo jogo sombrio de ação e ficção científica da Probe Software no Master System em 1992.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "The Terminator",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

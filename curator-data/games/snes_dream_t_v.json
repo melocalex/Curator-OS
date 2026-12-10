@@ -1,0 +1,37 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Action",
+  "hook_en": "Zap through wacky television channels as Charlie and Jimmy battle studio monsters to escape a living TV trap.",
+  "hook_pt": "Troque de canal às pressas enquanto Charlie e Jimmy enfrentam monstros de estúdio para escapar de uma TV viva.",
+  "id": "snes_dream_t_v",
+  "player_en": "Curiosity-seekers know it as an offbeat mid-90s buddy-platformer with creative channel-hopping themes and quirky humor.",
+  "player_pt": "Jogadores curiosos o conhecem como um título de plataforma excêntrico dos anos 90 com temática criativa de canais de TV e humor peculiar.",
+  "pub": "Triffix",
+  "reception_en": "Reviews were generally lukewarm, noting its imaginative television premise but faulting sluggish movement and repetitive level objectives.",
+  "reception_pt": "As análises foram mornas, elogiando a premissa criativa dos programas de televisão, mas criticando a movimentação lenta e os objetivos repetitivos das fases.",
+  "release_date": "1992",
+  "sources": "Libretro DB",
+  "story_en": "Published by Triffix and developed by Bits Studios, Dream T.V. traps two ordinary kids, Charlie and Jimmy, inside a cursed television set after watching a late-night broadcast. Players explore themed channels ranging from westerns and haunted houses to sci-fi movies, collecting puzzle pieces to unlock the final showdown and return home.",
+  "story_pt": "Publicado pela Triffix e desenvolvido pela Bits Studios, Dream T.V. prende dois garotos comuns, Charlie e Jimmy, dentro de uma televisão amaldiçoada após assistirem a uma transmissão noturna. Os jogadores exploram canais temáticos de faroeste, casas mal-assombradas e ficção científica, coletando peças de quebra-cabeça para destravar o chefe final e voltar para casa.",
+  "trivia_en": "Between main stages, the game switches perspectives to an overhead top-down hub inside the television studio's backstage maze.",
+  "trivia_pt": "Entre as fases principais, o jogo alterna a câmera para uma visão aérea nos bastidores do estúdio de televisão.",
+  "x_to_y": [
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Shares a playful 90s B-movie and television parody aesthetic with frantic arcade action.",
+      "reason_pt": "Compartilha a estética divertida de paródia dos filmes B e da TV dos anos 90 com ação frenética.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wayne's World",
+      "reason_en": "Another quirky 1990s SNES platformer built around bizarre television studio hijinks.",
+      "reason_pt": "Outro jogo de plataforma peculiar dos anos 90 no SNES centrado em confusões em estúdios de TV.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Dream T.V.",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

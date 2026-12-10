@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Sports",
+  "hook_en": "Step onto the handheld baseline in a GBA tennis catalog listing tied to the Davis Cup name.",
+  "hook_pt": "Entre em quadra no portátil neste registro de tênis do GBA ligado à marca Copa Davis.",
+  "id": "gba_davis_cup_tennis_open",
+  "player_en": "Tennis-game collectors track alternate catalog names like this to verify regional variants of Ubisoft's 2002 Davis Cup cartridge.",
+  "player_pt": "Colecionadores de jogos de tênis acompanham nomes alternativos assim para identificar variantes regionais do cartucho Davis Cup de 2002.",
+  "pub": "Unknown",
+  "reception_en": "No separate critical reviews exist under the distinct title \"Davis Cup Tennis Open\" on GBA.",
+  "reception_pt": "Não há análises críticas separadas registradas especificamente sob o nome \"Davis Cup Tennis Open\" no GBA.",
+  "sources": "GBA Retro Catalog (unverified regional listing)",
+  "story_en": "Indexed as \"Davis Cup Tennis Open,\" this GBA listing lacks separate official retail metadata and appears closely linked to regional naming variants of Ubisoft's 2002 Davis Cup tennis release. Handheld tennis entries of the era focused on accessible arcade swings and quick championship brackets.",
+  "story_pt": "Indexado como \"Davis Cup Tennis Open\", este registro de GBA não possui dados comerciais próprios confirmados e parece ligado a variações regionais do título Davis Cup lançado pela Ubisoft em 2002. Os jogos de tênis do portátil nessa época apostavam em rebatidas acessíveis e torneios rápidos.",
+  "trivia_en": "Earlier Sega Genesis and Game Gear consoles featured a similarly named Davis Cup Tennis title in the 1990s.",
+  "trivia_pt": "Nos anos 1990, o Mega Drive e o Game Gear já haviam recebido um título de nome parecido chamado Davis Cup Tennis.",
+  "x_to_y": [
+    {
+      "game": "Davis Cup",
+      "reason_en": "The documented 2002 Ubisoft GBA tennis release sharing the Davis Cup license.",
+      "reason_pt": "O lançamento documentado de 2002 da Ubisoft no GBA que compartilha a licença oficial da Copa Davis.",
+      "type": "series"
+    },
+    {
+      "game": "Virtua Tennis",
+      "reason_en": "Delivers crisp arcade court timing and polished doubles matches on GBA.",
+      "reason_pt": "Entrega ritmo arcade afiado e partidas de duplas bem polidas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Davis Cup Tennis Open",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

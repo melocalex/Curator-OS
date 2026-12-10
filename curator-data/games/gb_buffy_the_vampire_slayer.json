@@ -1,0 +1,42 @@
+{
+  "dev": "GameBrains",
+  "genre": "Action",
+  "hook_en": "Stake vampires across Sunnydale in a fast-paced Game Boy Color side-scrolling brawler starring Buffy Summers.",
+  "hook_pt": "Enfrente vampiros por Sunnydale em um jogo de ação lateral para Game Boy Color estrelado por Buffy Summers.",
+  "id": "gb_buffy_the_vampire_slayer",
+  "player_en": "Fans of the TV series enjoy the recognizable cast portraits and punchy handheld combat, despite unforgiving platforming traps.",
+  "player_pt": "Fãs da série de TV curtem os retratos reconhecíveis do elenco e o combate direto no portátil, apesar das armadilhas punitivas.",
+  "pub": "THQ",
+  "reception_en": "Critics gave it mixed-to-average marks, praising its faithful use of the Sunnydale setting and animation while noting repetitive combat and stiff jumps.",
+  "reception_pt": "A crítica deu notas medianas, elogiando a ambientação fiel a Sunnydale e as animações, mas apontando combate repetitivo e saltos rígidos.",
+  "sources": "Wikipedia (Buffy the Vampire Slayer (2002 video game)) · Curated Retro Knowledge",
+  "story_en": "Released in September 2000 for the Game Boy Color—two years before the Xbox console title—this licensed action-platformer was developed by GameBrains and published by THQ. Players guide Buffy Summers through eight stages across Sunnydale, kicking, punching, and staking vampires while consulting allies like Giles and Willow between levels. Its crisp character sprites captured the late-1990s TV series' monster-of-the-week energy on 8-bit hardware.",
+  "story_pt": "Lançado em setembro de 2000 para Game Boy Color — dois anos antes do título de Xbox —, este jogo de ação e plataforma licenciado foi desenvolvido pela GameBrains e publicado pela THQ. No papel de Buffy Summers, o jogador atravessa oito fases por Sunnydale desferindo golpes e cravando estacas em vampiros, com intermissões ao lado de Giles e Willow. Seus sprites detalhados traduziram o clima sobrenatural da série para o portátil de 8 bits.",
+  "trivia_en": "Despite sharing a title with the 2002 Xbox beat 'em up, the Game Boy Color version is a completely separate 2D adventure and the very first Buffy video game ever released.",
+  "trivia_pt": "Apesar de dividir o título com o jogo de Xbox de 2002, a versão de Game Boy Color é uma aventura 2D totalmente distinta e foi o primeiro videogame oficial de Buffy já lançado.",
+  "x_to_y": [
+    {
+      "game": "Buffy the Vampire Slayer (Xbox)",
+      "reason_en": "Brings the Slayer into full 3D brawling with deeper combo combat two years later.",
+      "reason_pt": "Leva a Caça-Vampiros para um beat 'em up 3D completo com sistema de combos mais profundo dois anos depois.",
+      "type": "series"
+    },
+    {
+      "game": "Blade (GBC)",
+      "reason_en": "Another Game Boy Color vampire-hunting action title with dark comic-book atmosphere.",
+      "reason_pt": "Outro jogo de ação e caça a vampiros no Game Boy Color com atmosfera sombria dos quadrinhos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Batman: Return of the Joker (GB)",
+      "reason_en": "Delivers punchy licensed side-scrolling action and boss battles on Nintendo's handheld.",
+      "reason_pt": "Entrega ação lateral licenciada intensa e lutas contra chefes marcantes no portátil da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Buffy the Vampire Slayer",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

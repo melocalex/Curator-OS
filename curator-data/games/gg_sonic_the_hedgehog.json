@@ -1,0 +1,36 @@
+{
+  "dev": "Ancient",
+  "genre": "Platform",
+  "hook_en": "Sprint through original 8-bit zones like Bridge and Jungle to a classic Yuzo Koshiro soundtrack.",
+  "hook_pt": "Corra por zonas 8-bit inéditas como Bridge e Jungle ao som de uma trilha sonora clássica de Yuzo Koshiro.",
+  "id": "gg_sonic_the_hedgehog",
+  "player_en": "Sega fans adore this 8-bit classic as a standalone masterpiece rather than a downgrade—praising its exploration-driven Emerald hunts and the iconic Bridge Zone melody.",
+  "player_pt": "Fãs da Sega adoram este clássico 8-bit como uma obra própria em vez de um simples resumo — elogiando a busca pelas esmeraldas nas fases e a melodia inesquecível da Bridge Zone.",
+  "pub": "SEGA",
+  "reception_en": "Acclaimed at launch in late 1991 as a must-own Game Gear showcase, proving Ancient could craft an authentic Sonic platformer tailored to 8-bit strengths.",
+  "reception_pt": "Aclamado no lançamento no fim de 1991 como cartucho obrigatório do Game Gear, provando que a Ancient sabia criar um Sonic autêntico pensado para os pontos fortes dos 8-bit.",
+  "sources": "Libretro DB · Wikipedia (Sonic the Hedgehog (disambiguation)) · Wikipedia PT",
+  "story_en": "Rather than forcing a compromised port of Sonic Team's 1991 Mega Drive blockbuster, Sega commissioned Yuzo Koshiro's studio Ancient to build an original 8-bit Sonic the Hedgehog for Game Gear and Master System. Only Green Hill, Labyrinth, and Scrap Brain share names with the 16-bit game—while Bridge Zone, Jungle Zone, and Sky Base Zone offer fresh level designs built around clever Chaos Emerald hidden paths. Koshiro's rich chiptune arrangements even adapt the 16-bit tunes alongside unforgettable new compositions.",
+  "story_pt": "Em vez de tentar uma conversão forçada do arrasa-quarteirão de Mega Drive de 1991, a Sega encomendou ao estúdio Ancient, de Yuzo Koshiro, um Sonic the Hedgehog inédito em 8-bit para Game Gear e Master System. Apenas Green Hill, Labyrinth e Scrap Brain dividem nomes com os 16-bit, enquanto Bridge Zone, Jungle Zone e Sky Base Zone trazem fases totalmente novas com Esmeraldas do Caos escondidas pelo caminho. Os arranjos em chiptune de Koshiro misturam temas adaptados a composições originais lendárias.",
+  "trivia_en": "Ancient was founded by composer Yuzo Koshiro alongside his mother Tomo and sister Ayano—and this 1991 Sonic cartridge was the studio's very first shipped game.",
+  "trivia_pt": "A Ancient foi fundada pelo compositor Yuzo Koshiro junto de sua mãe Tomo e irmã Ayano — e este cartucho de Sonic de 1991 foi o primeiro jogo lançado pelo estúdio.",
+  "x_to_y": [
+    {
+      "game": "Sonic the Hedgehog 2 (Game Gear)",
+      "reason_en": "Aspect's 1992 follow-up introducing hang-gliders, minecarts, and steep 8-bit challenges.",
+      "reason_pt": "A sequência de 1992 da Aspect que introduziu asa-delta, carrinhos de mina e desafios intensos.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic the Hedgehog (Mega Drive)",
+      "reason_en": "Sonic Team's 1991 16-bit phenomenon with blazing loop-de-loops and blast processing.",
+      "reason_pt": "O fenômeno de 16-bit de 1991 do Sonic Team com loopings velozes e visual icônico.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "Sonic The Hedgehog",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

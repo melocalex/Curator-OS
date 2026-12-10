@@ -1,0 +1,36 @@
+{
+  "dev": "Altron",
+  "genre": "Adventure",
+  "hook_en": "Dive back into the Big Blue with new underwater challenges and bite-sized reef minigames in Nemo's GBA sequel.",
+  "hook_pt": "Mergulhe de volta no oceano com novos desafios submarinos e minijogos rápidos na sequência de Nemo para o GBA.",
+  "id": "gba_finding_nemo_2",
+  "player_en": "Casual GBA players appreciate its variety of short minigames and friendly difficulty curve for younger gamers.",
+  "player_pt": "Jogadores casuais do GBA apreciam a variedade de minijogos curtos e a curva de dificuldade amigável para o público infantil.",
+  "pub": "THQ",
+  "reception_en": "Viewed modestly as a light, kid-oriented follow-up packed with simple arcade minigames rather than an ambitious platforming sequel.",
+  "reception_pt": "Visto de forma modesta como uma sequência leve voltada ao público infantil, mais focada em minijogos simples do que em grandes fases de plataforma.",
+  "sources": "Catalog variant of Finding Nemo: The Continuing Adventures",
+  "story_en": "Listed in catalogs as Finding Nemo 2, THQ's 2004 GBA follow-up Finding Nemo: The Continuing Adventures (developed by Altron) picks up after the film's finale with the Tank Gang and reef cast back in action. Rather than repeating the first game's exploration stages, it shifts toward varied arcade-style minigames and cooperative aquatic tasks.",
+  "story_pt": "Listado em catálogos como Finding Nemo 2, o lançamento de 2004 da THQ para GBA — Finding Nemo: The Continuing Adventures (desenvolvido pela Altron) — retoma a história após o filme com os peixes do aquário e do recife em novas missões. Em vez de repetir a estrutura de exploração do primeiro jogo, aposta em minijogos variados em estilo arcade.",
+  "trivia_en": "The sequel was designed exclusively for the Game Boy Advance without corresponding PS2, GameCube, or Xbox console versions.",
+  "trivia_pt": "A continuação foi produzida exclusivamente para o Game Boy Advance, sem versões paralelas para PS2, GameCube ou Xbox.",
+  "x_to_y": [
+    {
+      "game": "Finding Nemo",
+      "reason_en": "The original 2003 GBA movie adaptation starring Marlin, Dory, and Nemo.",
+      "reason_pt": "A adaptação original de 2003 no GBA estrelada por Marlin, Dory e Nemo.",
+      "type": "series"
+    },
+    {
+      "game": "The SpongeBob SquarePants Movie",
+      "reason_en": "If you enjoy colorful underwater licensed adventures made for portable play.",
+      "reason_pt": "Para quem gosta de aventuras licenciadas coloridas no fundo do mar feitas para o portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Finding Nemo 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

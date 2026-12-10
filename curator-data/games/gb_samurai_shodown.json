@@ -1,0 +1,36 @@
+{
+  "dev": "Takara",
+  "genre": "Fighting",
+  "hook_en": "Clash blades in feudal Japan with chibi-sized Haohmaru and Nakoruru in Takara's razor-sharp Game Boy port of SNK's 1993 weapon fighter.",
+  "hook_pt": "Cruze lâminas no Japão feudal com Haohmaru e Nakoruru em versão chibi nesta adaptação surpreendente do clássico de luta armada da SNK de 1993.",
+  "id": "gb_samurai_shodown",
+  "player_en": "Fighting game collectors hold Takara's Nettou Samurai Shodown in high regard, praising how well its heavy-slash tension and Rage gauge translate to two Game Boy buttons.",
+  "player_pt": "Colecionadores de jogos de luta têm grande apreço pelo Samurai Shodown da linha Nettou da Takara, elogiando como a tensão dos golpes fortes e a barra de Fúria funcionam nos dois botões do Game Boy.",
+  "pub": "Takara",
+  "reception_en": "Praised upon its 1994 release for packing almost the entire Neo Geo roster, signature weapon disarms, and Super Game Boy border flair onto a tiny 4-megabit cartridge.",
+  "reception_pt": "Elogiado no lançamento de 1994 por encaixar quase todo o elenco do Neo Geo, desarmes de espada e bordas no Super Game Boy em um cartucho minúsculo de 4 megabits.",
+  "sources": "Libretro DB · Wikipedia (Samurai Shodown (1993 video game))",
+  "story_en": "After SNK revolutionized arcades in 1993 with its feudal Japanese weapon-based fighter Samurai Shodown, Takara brought the series to Game Boy in 1994 as part of its super-deformed Nettou lineup. Players choose from twelve warriors—including Haohmaru, Nakoruru, Charlotte, and Hanzo—trading risky heavy slashes that fill a Rage meter for massive damage. Though shrunk to pocket proportions, it preserves sword-clashing lockups, dizzy states, and animal companions like Poppy and Mamahaha.",
+  "story_pt": "Depois que a SNK revolucionou os fliperamas em 1993 com Samurai Shodown e seus duelos com armas no Japão feudal, a Takara levou a série ao Game Boy em 1994 dentro da linha super-deformada Nettou. Você escolhe entre doze guerreiros — incluindo Haohmaru, Nakoruru, Charlotte e Hanzo — arriscando golpes pesados que carregam a barra de Fúria para causar dano massivo. Mesmo em escala de bolso, preserva disputas de lâminas, atordoamentos e companheiros animais como Poppy e Mamahaha.",
+  "trivia_en": "Known in Japan as Nettou Samurai Spirits, the Game Boy edition even lets players unlock referee Kuroko and final boss Amakusa via secret codes—plus exclusive Super Game Boy 2-player modes.",
+  "trivia_pt": "Chamado no Japão de Nettou Samurai Spirits, o jogo permite desbloquear o árbitro Kuroko e o chefe Amakusa por códigos secretos, além de contar com modos especiais no Super Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Samurai Shodown (Neo Geo)",
+      "reason_en": "Play SNK's lavishly animated 1993 arcade original with zooming cameras and thunderous sound design.",
+      "reason_pt": "Jogue o espetacular original de 1993 da SNK no Neo Geo, com câmera dinâmica e som impactante.",
+      "type": "series"
+    },
+    {
+      "game": "Nettou Real Bout Garou Densetsu Special",
+      "reason_en": "Takara's later Game Boy SNK fighter pushing 8-bit sprite animation and special moves even further.",
+      "reason_pt": "Um título posterior de luta da SNK pela Takara no Game Boy que leva as animações e especiais ainda mais longe.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Samurai Shodown",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

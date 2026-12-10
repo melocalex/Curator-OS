@@ -1,0 +1,36 @@
+{
+  "dev": "Blue Turtle",
+  "genre": "Platform",
+  "hook_en": "Swipe picnic baskets and save Jellystone Park from toxic villains in this PAL-exclusive Yogi Bear romp.",
+  "hook_pt": "Recolha cestas de piquenique e salve o Parque Jellystone de vilões tóxicos nesta aventura europeia do Zé Colmeia.",
+  "id": "sega_yogi_bear_cartoon_capers",
+  "player_en": "PAL-region players recall its bright cartoon sprites alongside slippery jumps and strict hit detection.",
+  "player_pt": "Jogadores da região PAL lembram dos sprites fiéis ao desenho, ao lado de pulos escorregadios e colisões exigentes.",
+  "pub": "Empire Interactive",
+  "reception_en": "Met with mixed reviews in 1994, praised for colorful Hanna-Barbera charm while criticized for stiff platforming physics.",
+  "reception_pt": "Recebeu críticas mistas em 1994, elogiado pelo charme colorido da Hanna-Barbera, mas criticado pela física rígida de plataforma.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Blue Turtle and published in Europe by Empire Interactive in 1994, Yogi Bear: Cartoon Capers sends the famous Hanna-Barbera bear across forests, mines, and factories. Players dodge park rangers and collect picnic baskets to stop a greedy businessman from bulldozing Jellystone Park.",
+  "story_pt": "Desenvolvido pela Blue Turtle e publicado na Europa pela Empire Interactive em 1994, Yogi Bear: Cartoon Capers leva o famoso urso da Hanna-Barbera por florestas, minas e fábricas. Os jogadores desviam de guardas florestais e coletam cestas de piquenique para impedir a destruição do Parque Jellystone.",
+  "trivia_en": "The Mega Drive version was released only in PAL territories, while North America received a separate SNES adaptation titled Adventures of Yogi Bear.",
+  "trivia_pt": "A versão de Mega Drive saiu apenas em territórios PAL, enquanto a América do Norte recebeu uma adaptação distinta de SNES chamada Adventures of Yogi Bear.",
+  "x_to_y": [
+    {
+      "game": "The Flintstones",
+      "reason_en": "Another colorful 16-bit Hanna-Barbera platformer on Mega Drive.",
+      "reason_pt": "Outro jogo de plataforma 16 bits colorido da Hanna-Barbera no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bonkers",
+      "reason_en": "Fellow '90s Saturday-morning cartoon platforming adventure.",
+      "reason_pt": "Outra aventura de plataforma baseada nos desenhos animados dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Yogi Bear - Cartoon Capers",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

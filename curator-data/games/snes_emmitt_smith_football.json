@@ -1,0 +1,37 @@
+{
+  "dev": "NCM Entertainment",
+  "genre": "Sports",
+  "hook_en": "Take the gridiron beside Dallas Cowboys legend Emmitt Smith in an SNES-exclusive arcade football challenge.",
+  "hook_pt": "Entre no gramado ao lado da lenda do Dallas Cowboys Emmitt Smith em um desafio de futebol americano exclusivo do SNES.",
+  "id": "snes_emmitt_smith_football",
+  "player_en": "Mostly remembered by 90s sports collectors as an obscure late-era football cartridge lacking full NFL team licensing.",
+  "player_pt": "Lembrado sobretudo por colecionadores de esportes dos anos 90 como um cartucho curioso da fase final do SNES sem licença completa da NFL.",
+  "pub": "JVC",
+  "reception_en": "Received mediocre reviews on release, with critics faulting clunky passing controls, unpolished visuals, and the absence of real NFL rosters.",
+  "reception_pt": "Recebeu críticas medianas no lançamento, com avaliadores apontando passes travados, visual simples e ausência de elencos oficiais da NFL.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Emmitt Smith Football)",
+  "story_en": "Released exclusively in North America for the Super Nintendo in 1995 by JVC, Emmitt Smith Football capitalized on the star power of the Dallas Cowboys' All-Pro running back. Because the game lacked an NFL or NFLPA license, it paired Smith's name and likeness with fictional teams and rosters across exhibition and tournament play.",
+  "story_pt": "Lançado exclusivamente na América do Norte para o Super Nintendo em 1995 pela JVC, Emmitt Smith Football apostou no carisma do astro running back do Dallas Cowboys. Por não contar com licença oficial da NFL ou da associação de jogadores, combinou o nome e a imagem de Smith com equipes e atletas fictícios em amistosos e torneios.",
+  "trivia_en": "Despite featuring one of the biggest NFL superstars of the mid-1990s on the cover, Emmitt Smith is the only real-world player officially licensed in the game.",
+  "trivia_pt": "Apesar de estampar um dos maiores astros da NFL dos anos 90 na capa, Emmitt Smith é o único atleta real oficialmente licenciado no jogo.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "Delivers fast, beloved 16-bit gridiron action with full NFL rosters and timeless arcade flow.",
+      "reason_pt": "Entrega futebol americano de 16 bits veloz e adorado com elencos reais da NFL e ritmo arcade impecável.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Madden NFL '95",
+      "reason_en": "Offers deeper playbooks and full NFL team licensing on the same SNES hardware.",
+      "reason_pt": "Oferece livros de jogadas mais profundos e licença completa dos times da NFL no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Emmitt Smith Football",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

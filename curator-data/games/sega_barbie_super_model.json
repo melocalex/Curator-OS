@@ -1,0 +1,36 @@
+{
+  "dev": "Tahoe",
+  "genre": "Adventure",
+  "hook_en": "Rollerblade, cruise Hollywood, and nail runway poses in Barbie's breezy 1993 16-bit fashion adventure.",
+  "hook_pt": "Ande de patins, passeie por Hollywood e capriche nas poses de passarela nesta aventura leve de 1993 da Barbie.",
+  "id": "sega_barbie_super_model",
+  "player_en": "Retro gamers revisiting childhood cartridges appreciate its upbeat pastel aesthetics and gentle pace, even as older players note its short length and simplistic controls.",
+  "player_pt": "Jogadores que revisitam o cartucho da infância curtem o visual pastel alegre e o ritmo tranquilo, ainda que reconheçam a duração curta e os controles bem simples.",
+  "pub": "Hi Tech Expressions",
+  "reception_en": "Targeted squarely at young fans in 1993, it drew modest notices for bright colors and accessible mini-games while critics found little depth for seasoned players.",
+  "reception_pt": "Voltado diretamente ao público infantil em 1993, recebeu elogios discretos pelas cores vivas e minijogos acessíveis, mas pouca profundidade para jogadores experientes.",
+  "sources": "Libretro DB · Wikipedia (Barbie: Super Model)",
+  "story_en": "Developed by Tahoe and published by Hi Tech Expressions in 1993 across the Genesis, Super NES, and MS-DOS, Barbie: Super Model lets one or two players guide the iconic doll toward stardom. Players travel through Hollywood, Aspen, and tropical beaches on skates, convertibles, and snowmobiles while dodging hazards and collecting stars. Between travel stages, mini-games cover magazine photo shoots, outfit matching, and runway modeling.",
+  "story_pt": "Desenvolvido pela Tahoe e publicado pela Hi Tech Expressions em 1993 para Mega Drive, Super NES e MS-DOS, Barbie: Super Model convida um ou dois jogadores a guiar a boneca rumo ao estrelato. O trajeto passa por Hollywood, estações de esqui e praias de patins ou conversível, desviando de obstáculos e coletando estrelas. Entre os percursos, minijogos trazem ensaios fotográficos, escolha de figurinos e desfiles na passarela.",
+  "trivia_en": "In the Genesis version, the game includes a practice runway memory mini-game where you repeat dance-like pose sequences to impress judges.",
+  "trivia_pt": "O jogo conta com um minijogo de memória na passarela no qual é preciso repetir sequências de poses para encantar os jurados.",
+  "x_to_y": [
+    {
+      "game": "Barbie: Vacation Adventure",
+      "reason_en": "Follows the same lighthearted, kid-friendly mini-game tour formula across 16-bit consoles.",
+      "reason_pt": "Segue a mesma fórmula leve de minijogos e passeios voltada ao público infantil nos 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "The Berenstain Bears' Camping Adventure",
+      "reason_en": "Another gentle Sega licensed title crafted for younger audiences learning platform basics.",
+      "reason_pt": "Outro título licenciado suave da biblioteca Sega voltado aos jogadores mais jovens.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Barbie Super Model",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

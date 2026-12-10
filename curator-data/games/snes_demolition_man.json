@@ -1,0 +1,36 @@
+{
+  "dev": "Alexandria",
+  "genre": "Platform",
+  "hook_en": "Blast through futuristic San Angeles as John Spartan in an explosive run-and-gun movie adaptation.",
+  "hook_pt": "Abra caminho a tiros pela futurista San Angeles como John Spartan nesta adaptação explosiva de O Demolidor.",
+  "id": "snes_demolition_man",
+  "player_en": "Action fans appreciate the mix of side-scrolling shooting and top-down sniper stages, plus digitized Stallone and Snipes touches.",
+  "player_pt": "Fãs de ação curtem a mistura de tiroteio lateral com fases aéreas e as referências digitalizadas a Stallone e Wesley Snipes.",
+  "pub": "Acclaim",
+  "reception_en": "Received decent-to-mixed reviews, praised for snappy weapon action and presentation compared to weaker film tie-ins, though fairly short.",
+  "reception_pt": "Recebeu críticas entre boas e medianas, elogiado pelo tiroteio ágil e boa apresentação acima da média dos jogos de filmes, embora um pouco curto.",
+  "sources": "Libretro DB · Wikipedia (Demolition Man (video game))",
+  "story_en": "Published by Acclaim in 1995 and developed for 16-bit consoles by Alexandria, Demolition Man adapts the 1993 sci-fi action film starring Sylvester Stallone and Wesley Snipes. Thawed from cryo-prison in 2032, cop John Spartan hunts down Simon Phoenix across blazing cryo-labs, museum gunfights, and underground Wasteland tunnels. Stages shift dynamically between classic side-scrolling run-and-gun combat and tense overhead missions.",
+  "story_pt": "Publicado pela Acclaim em 1995 e desenvolvido para os 16 bits pela Alexandria, Demolition Man adapta o filme O Demolidor, estrelado por Sylvester Stallone e Wesley Snipes. Descongelado em 2032, o policial John Spartan caça Simon Phoenix por laboratórios criogênicos, museus e túneis subterrâneos. As fases alternam tiroteio lateral clássico e missões tensas com visão aérea.",
+  "trivia_en": "The 3DO received an entirely different Demolition Man game featuring live-action full-motion video clips filmed specifically for the console, while the SNES stuck to pure 16-bit run-and-gun action.",
+  "trivia_pt": "Enquanto o 3DO ganhou um jogo totalmente diferente repleto de cenas gravadas em vídeo, o SNES recebeu uma experiência pura de ação e tiro em 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Judge Dredd",
+      "reason_en": "Another gritty Stallone sci-fi film brought to the SNES as an Acclaim-published shooter-platformer.",
+      "reason_pt": "Outro filme sci-fi de Stallone levado ao SNES pela Acclaim no formato de tiro e plataforma.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cliffhanger",
+      "reason_en": "Stallone's other mid-'90s action blockbuster turned into a 16-bit SNES tie-in.",
+      "reason_pt": "Outro sucesso de ação de Stallone nos anos 90 transformado em jogo de SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Demolition Man",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

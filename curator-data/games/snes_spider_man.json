@@ -1,0 +1,36 @@
+{
+  "dev": "Western Technologies",
+  "genre": "Action",
+  "hook_en": "Swing across New York City and foil Kingpin's Sinister Six plot in an action platformer inspired by the 1990s animated series.",
+  "hook_pt": "Balance-se por Nova York e frustre o plano do Rei do Crime e do Sexteto Sinistro neste jogo inspirado na série animada dos anos 90.",
+  "id": "snes_spider_man",
+  "player_en": "Marvel fans remember it affectionately for its faithful 1994 cartoon voice/story vibe and boss roster, even while admitting the awkward web-swinging physics take patience.",
+  "player_pt": "Fãs da Marvel lembram com carinho da fidelidade ao clima e aos vilões do desenho animado de 1994, embora reconheçam que a física travada da teia exige paciência.",
+  "pub": "LJN",
+  "reception_en": "Received mixed reviews in 1995; critics praised its animated-series presentation and villain lineup, while faulting stiff controls, repetitive brawling, and punishing level design.",
+  "reception_pt": "Recebeu críticas mistas em 1995; elogiou-se a apresentação fiel à série animada e a galeria de vilões, mas os controles duros, o combate repetitivo e a dificuldade elevada renderam ressalvas.",
+  "sources": "Libretro DB · Wikipedia (List of video games featuring Spider-Man) · Wikipedia PT",
+  "story_en": "Released in 1995 by LJN and developed by Western Technologies, Spider-Man (often subtitled The Animated Series) ties directly into the beloved 1990s Saturday morning cartoon. Across skyscrapers, laboratories, and subways, Peter Parker battles classic foes including Doctor Octopus, Mysterio, and Venom while rescuing hostages and snapping photos. The SNES version features distinct level layouts and an expanded ending compared to its Sega Genesis counterpart.",
+  "story_pt": "Lançado em 1995 pela LJN e desenvolvido pela Western Technologies, Spider-Man (baseado na série animada) adapta diretamente o famoso desenho dos anos 1990. Entre arranha-céus, laboratórios e metrôs, Peter Parker enfrenta vilões clássicos como Doutor Octopus, Mysterio e Venom enquanto salva reféns. A versão de SNES traz fases próprias e um final expandido em relação à edição de Mega Drive.",
+  "trivia_en": "Unlike the Sega Genesis version developed by Zono, the SNES edition was built separately by Western Technologies, resulting in different boss encounters and level order.",
+  "trivia_pt": "Diferente da versão de Mega Drive feita pela Zono, a edição de SNES foi criada separadamente pela Western Technologies, resultando em chefes e ordem de fases distintos.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man - Venom - Maximum Carnage",
+      "reason_en": "A tougher, pure beat-'em-up SNES outing starring Spider-Man and Venom side-by-side.",
+      "reason_pt": "Uma aventura beat 'em up mais intensa no SNES estrelada por Homem-Aranha e Venom lado a lado.",
+      "type": "series"
+    },
+    {
+      "game": "X-Men: Mutant Apocalypse",
+      "reason_en": "Capcom's far tighter 16-bit Marvel action-platformer on the Super Nintendo.",
+      "reason_pt": "O título de ação e plataforma da Marvel pela Capcom com jogabilidade muito mais refinada no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Spider-Man",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

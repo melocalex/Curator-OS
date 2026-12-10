@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Platformer",
+  "hook_en": "Leap through a whimsical amusement-park kingdom of roller coasters and castles to save four fairies!",
+  "hook_pt": "Salte por um reino em forma de parque de diversões cheio de montanhas-russas e castelos para salvar quatro fadas!",
+  "id": "sega_marvel_land",
+  "player_en": "Import collectors cherish its bright Namco arcade personality, bouncy mini-games, and quirky theme-park boss battles.",
+  "player_pt": "Colecionadores adoram seu colorido de fliperama da Namco, minijogos divertidos e chefes inspirados em atrações de parque.",
+  "pub": "Namco",
+  "reception_en": "Well liked for its cheerful carnival atmosphere and faithful translation of Namco's 1990 arcade platformer, though some reviewers found the jump physics slightly floaty.",
+  "reception_pt": "Bem recebido pelo clima alegre de parque de diversões e pela fidelidade ao fliperama de 1990 da Namco, apesar de alguns críticos acharem os saltos um pouco flutuantes.",
+  "sources": "Libretro DB · Wikipedia (Marvel Land)",
+  "story_en": "Ported from Namco's Japan-only 1990 arcade hit, Marvel Land (retitled Talmit's Adventure in Europe) drops players into a magical theme-park kingdom overrun by the Mole King. Controlling Prince Paco, you leap across Ferris wheels, haunted houses, and roller coasters while collecting Dragon Wing clones and competing in carnival bonus rounds.",
+  "story_pt": "Convertido do fliperama japonês de 1990 da Namco, Marvel Land (chamado Talmit's Adventure na Europa) leva o jogador a um reino mágico em formato de parque de diversões invadido pelo Rei Toupeira. No papel do príncipe Paco, você salta por rodas-gigantes, casas mal-assombradas e montanhas-russas enquanto disputa bônus de parque.",
+  "trivia_en": "The game takes its name from the fantasy realm introduced in Namco's 1986 Famicom adventure Valkyrie no Bōken.",
+  "trivia_pt": "O título herda o nome do reino fictício apresentado em Valkyrie no Bōken, aventura da Namco lançada para Famicom em 1986.",
+  "x_to_y": [
+    {
+      "game": "The NewZealand Story",
+      "reason_en": "Equally bright and whimsical arcade-to-16-bit platforming bursting with Japanese mascot charm.",
+      "reason_pt": "Outro plataforma colorido vindo dos fliperamas com o mesmo charme japonês vibrante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ristar",
+      "reason_en": "Vibrant Sega platforming packed with inventive stage gimmicks and colorful storybook worlds.",
+      "reason_pt": "Plataforma vibrante da Sega cheio de mecânicas criativas e mundos coloridos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Marvel Land",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

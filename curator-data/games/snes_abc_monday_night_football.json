@@ -1,0 +1,36 @@
+{
+  "dev": "Data East",
+  "genre": "Sports",
+  "hook_en": "Hit the gridiron under the TV lights with digitized Frank Gifford commentary in Data East's football port.",
+  "hook_pt": "Entre em campo sob os holofotes da TV com narração digitalizada de Frank Gifford no futebol americano da Data East.",
+  "id": "snes_abc_monday_night_football",
+  "player_en": "Retro football fans remember its amusing fake team names and surprisingly chatty digitized broadcast voices.",
+  "player_pt": "Fãs de futebol americano retrô lembram dos nomes fictícios curiosos dos times e das vozes digitalizadas da transmissão.",
+  "pub": "Data East",
+  "reception_en": "Met with lukewarm reviews on SNES in 1993, overshadowed by heavierweights like Madden NFL '94 and Tecmo Super Bowl.",
+  "reception_pt": "Teve recepção morna no SNES em 1993, ofuscado por pesos-pesados como Madden NFL '94 e Tecmo Super Bowl.",
+  "sources": "Libretro DB · Wikipedia (ABC Monday Night Football (video game)) · Wikipedia PT",
+  "story_en": "Licensed from the famous ABC Sports television broadcast and released on SNES by Data East in 1993, ABC Monday Night Football brought its computer-originated playbook to 16-bit consoles. Without NFL or NFLPA licenses, players lead fictionalized squads like the Indianapolis Rays alongside TV-style overlays and voice clips.",
+  "story_pt": "Licenciado pelo famoso programa da ABC Sports e lançado no SNES pela Data East em 1993, ABC Monday Night Football trouxe seu livro de jogadas dos computadores aos 16 bits. Sem licenças da NFL ou NFLPA, o jogador comanda equipes fictícias como os Indianapolis Rays com grafismos de TV e falas gravadas.",
+  "trivia_en": "Despite lacking real NFL rosters, the SNES cartridge featured digitized voice commentary from real Monday Night Football announcer Frank Gifford.",
+  "trivia_pt": "Mesmo sem times reais da NFL, o cartucho de SNES trazia narração digitalizada do apresentador oficial Frank Gifford.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "Beloved 16-bit arcade-style NFL football with full pro licensing.",
+      "reason_pt": "Querido futebol americano arcade dos 16 bits com licença oficial da liga.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Madden NFL '94",
+      "reason_en": "EA's classic 1993 SNES gridiron simulation benchmark.",
+      "reason_pt": "A referência de simulação de futebol americano da EA no SNES em 1993.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "ABC Monday Night Football",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

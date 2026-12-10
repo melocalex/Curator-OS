@@ -1,0 +1,36 @@
+{
+  "dev": "Midway",
+  "genre": "Racing / Vehicular Combat",
+  "hook_en": "Tear down enemy-infested highways in an alternate ROM catalog listing of Midway's GBA Spy Hunter.",
+  "hook_pt": "Rasgue rodovias cheias de inimigos nesta listagem alternativa de catálogo do Spy Hunter de GBA.",
+  "id": "gba_spy_hunter_car",
+  "player_en": "Players familiar with GBA preservation lists recognize this as an alternate translated entry for Midway's polygonal Spy Hunter port.",
+  "player_pt": "Conhecedores de acervos de GBA reconhecem este título como um registro alternativo traduzido do Spy Hunter poligonal da Midway.",
+  "pub": "Midway",
+  "reception_en": "Reflects the same reception as the 2002 GBA Spy Hunter release, noted for ambitious 3D handheld visuals and classic combat-driving action.",
+  "reception_pt": "Compartilha a mesma recepção do Spy Hunter lançado em 2002 no GBA, lembrado pelo 3D ambicioso no portátil e pela ação clássica sobre rodas.",
+  "sources": "Retro catalog archival record · Spy Hunter (GBA)",
+  "story_en": "Appearing in non-English ROM databases under the literal back-translation \"Spy hunter car,\" this entry corresponds to Midway's 2002 Game Boy Advance release of Spy Hunter. Retaining the high-speed vehicular combat of the 2001 console revival, it tasks agents with piloting the gadget-laden Interceptor through mission objectives on land and water. Players dodge civilian traffic, trigger defensive smokescreens, and take down enemy gunships and roadblocks.",
+  "story_pt": "Presente em bancos de dados sob a retradução literal \"Spy hunter car\", este registro corresponde ao lançamento de 2002 de Spy Hunter para o Game Boy Advance da Midway. Mantendo o combate veicular em alta velocidade do reboot de 2001, o jogo coloca o jogador no comando do Interceptor equipado com armas e truques defensivos na terra e na água. É preciso desviar do tráfego civil, acionar cortinas de fumaça e destruir bloqueios inimigos.",
+  "trivia_en": "In Asian ROM lists, \"Spy Hunter\" was frequently rendered with an added word like \"Car\" (间谍猎车) to clarify that it was a driving-action title rather than an espionage platformer.",
+  "trivia_pt": "Em listas asiáticas de ROMs, o título \"Spy Hunter\" recebia frequentemente a palavra \"Car\" na tradução para deixar claro que se tratava de combate com carros e não de espionagem a pé.",
+  "x_to_y": [
+    {
+      "game": "Spy Hunter",
+      "reason_en": "The standard Western release title for the same 2002 GBA vehicular combat game.",
+      "reason_pt": "O título ocidental padrão do mesmo jogo de combate veicular lançado em 2002 no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Driven",
+      "reason_en": "Another early GBA 3D-style racing game experimenting with polygonal tracks.",
+      "reason_pt": "Outro jogo de corrida do início do GBA que apostou em pistas com visual 3D poligonal.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Spy hunter car",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

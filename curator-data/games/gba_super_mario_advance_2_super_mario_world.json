@@ -1,0 +1,37 @@
+{
+  "dev": "Nintendo R&D2",
+  "genre": "Platform",
+  "hook_en": "Ride Yoshi and soar with the Cape Feather across Dinosaur Land in one of Nintendo's greatest 2D platformers.",
+  "hook_pt": "Monte no Yoshi e voe com a pena pela Terra dos Dinossauros em um dos maiores jogos 2D já feitos pela Nintendo.",
+  "id": "gba_super_mario_advance_2_super_mario_world",
+  "player_en": "Fans praise its effortless pick-up-and-play perfection, Luigi's higher flutter jump, and the satisfaction of finding all 96 level exits on the go.",
+  "player_pt": "Fãs exaltam a jogabilidade impecável, o salto diferenciado do Luigi e a satisfação de descobrir todas as 96 saídas de fase em qualquer lugar.",
+  "pub": "Nintendo",
+  "reception_en": "Acclaimed upon release in 2001–2002 as an essential GBA cartridge, faithfully preserving SNES magic with thoughtful handheld upgrades.",
+  "reception_pt": "Aclamado no lançamento entre 2001 e 2002 como cartucho indispensável do GBA, preservando a magia do SNES com ajustes inteligentes para o portátil.",
+  "release_date": "2001-12-14",
+  "sources": "Libretro DB · Wikipedia (Super Mario World)",
+  "story_en": "Developed by Nintendo R&D2 and released for the Game Boy Advance across 2001–2002, Super Mario Advance 2 brings the monumental 1990 SNES masterpiece Super Mario World to Nintendo's handheld. Mario and Luigi travel across Dinosaur Land to rescue Princess Peach and seven captured Yoshi eggs from Bowser and the Koopalings, discovering secret Star Road paths along the way. The GBA edition lets single players switch freely between Mario and Luigi—giving Luigi his classic Super Mario Bros. 2 physics—and tracks Dragon Coins in every stage.",
+  "story_pt": "Desenvolvido pela Nintendo R&D2 e lançado para o Game Boy Advance entre 2001 e 2002, Super Mario Advance 2 leva a monumental obra-prima de 1990 do Super Nintendo, Super Mario World, ao portátil. Mario e Luigi percorrem a Terra dos Dinossauros para resgatar a Princesa Peach e os ovos de Yoshi das garras de Bowser e dos Koopalings, desbloqueando atalhos secretos como a Star Road. No GBA, o jogador solo alterna livremente entre Mario e um Luigi com física própria, além de contar com registro das Dragon Coins em cada fase.",
+  "trivia_en": "Unlike the SNES original, where Fire Mario or Cape Mario immediately shrank to small Mario on one hit, the GBA version drops you to Super Mario first—and alters the Autumn world color palette earlier upon finding all Dragon Coins.",
+  "trivia_pt": "Ao contrário do SNES original, onde Mario com pena ou flor encolhia direto para pequeno ao levar dano, a versão de GBA reduz primeiro para Super Mario e registra todas as Dragon Coins coletadas.",
+  "x_to_y": [
+    {
+      "game": "Super Mario Advance 3: Yoshi's Island",
+      "reason_en": "The follow-up GBA port bringing Yoshi's storybook masterpiece to the handheld.",
+      "reason_pt": "O capítulo seguinte no GBA, levando a obra-prima ilustrada de Yoshi ao portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Super Mario Advance 4: Super Mario Bros. 3",
+      "reason_en": "The fourth GBA Mario Advance entry with e-Reader bonus levels.",
+      "reason_pt": "O quarto título da série no GBA, repleto de fases clássicas e extras.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Super Mario Advance 2 - Super Mario World",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

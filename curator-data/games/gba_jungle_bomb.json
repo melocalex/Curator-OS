@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure translated GBA action listing evoking explosive jungle arcade chaos.",
+  "hook_pt": "Um registro obscuro e traduzido de ação no GBA que evoca caos explosivo em plena selva.",
+  "id": "gba_jungle_bomb",
+  "player_en": "Retro catalog browsers note it as an unverified translated ROM title from Asian GBA collections.",
+  "player_pt": "Exploradores de catálogos retrô identificam o nome como uma tradução não verificada vinda de coletâneas asiáticas de GBA.",
+  "pub": "Unknown",
+  "reception_en": "No documented critical reception exists under the exact title \"Jungle Bomb.\"",
+  "reception_pt": "Não há recepção crítica documentada sob o título exato \"Jungle Bomb\".",
+  "sources": "GBA Catalog Listing",
+  "story_en": "Appearing in translated retro directories as \"Jungle Bomb,\" this entry lacks confirmed developer, publisher, and release details in Western game databases. It likely reflects a literal translation of an obscure action, bomber, or jungle-themed GBA ROM or compilation entry.",
+  "story_pt": "Presente em diretórios retrô traduzidos como \"Jungle Bomb\", este registro não tem desenvolvedora, publicadora ou ano confirmados em bancos ocidentais. Provavelmente resulta da tradução literal de algum título obscuro de ação, bomba ou selva em coletâneas de GBA.",
+  "trivia_en": "Unusual two-word English titles in multi-game menus often hide classic arcade clones or heavily abridged translations of licensed cartridges.",
+  "trivia_pt": "Nomes curtos e inusitados em inglês em menus de vários jogos costumam esconder clones arcade ou traduções abreviadas de cartuchos licenciados.",
+  "x_to_y": [
+    {
+      "game": "Bomberman Tournament",
+      "reason_en": "Delivers proven explosive puzzle-action plus a full adventure mode on GBA.",
+      "reason_pt": "Entrega ação explosiva consagrada de quebra-cabeça somada a um modo aventura completo no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Disney's Tarzan: Return to the Jungle",
+      "reason_en": "Fast-paced GBA jungle platforming if you want classic vine-swinging action.",
+      "reason_pt": "Plataforma veloz na selva no GBA para quem busca ação clássica entre cipós.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Jungle bomb",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

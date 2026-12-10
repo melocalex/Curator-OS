@@ -1,0 +1,36 @@
+{
+  "dev": "Scangames",
+  "genre": "Racing",
+  "hook_en": "Roar around tight isometric tracks blasting rivals off the asphalt in weaponized micro-racers.",
+  "hook_pt": "Acelere em pistas isométricas apertadas detonando rivais com carros armados até os dentes.",
+  "id": "sega_combat_cars",
+  "player_en": "Players enjoy its punchy soundtrack, quirky character roster, and pick-up-and-play top-down combat racing.",
+  "player_pt": "Jogadores destacam a trilha sonora marcante, o elenco carismático e a facilidade de pegar e sair jogando corridas com combate.",
+  "pub": "Accolade",
+  "reception_en": "Received mixed-to-positive contemporary notices as an enjoyable arcade-style combat racer, though often compared unfavorably in polish to Super Skidmarks and Micro Machines.",
+  "reception_pt": "Teve recepção mista para positiva como um jogo divertido de corrida armada, embora frequentemente comparado com desvantagem ao polimento de Super Skidmarks e Micro Machines.",
+  "sources": "Libretro DB · Wikipedia (Combat Cars)",
+  "story_en": "Developed by Norwegian studio Scangames and published by Accolade in 1994, Combat Cars pairs overhead arcade racing with vehicular mayhem. Eight distinct drivers bring unique stats and special weapons—from homing missiles to glue traps—across 24 twisting circuits as players spend prize money on upgrades.",
+  "story_pt": "Desenvolvido pelo estúdio norueguês Scangames e publicado pela Accolade em 1994, Combat Cars combina corridas aéreas de arcade com combate veicular. Oito pilotos com atributos e armas únicas — de mísseis teleguiados a armadilhas de cola — disputam 24 circuitos sinuosos enquanto investem prêmios em melhorias.",
+  "trivia_en": "Its driving engine and upbeat electronic score came from Amiga demoscene veterans, giving the Genesis cartridge a distinctly European micro-computer feel.",
+  "trivia_pt": "Seu motor de corrida e trilha eletrônica energética vieram de veteranos da demoscene do Amiga, dando ao cartucho um toque bem europeu.",
+  "x_to_y": [
+    {
+      "game": "Rock n' Roll Racing",
+      "reason_en": "Blends vehicular combat, upgrades, and punchy arcade racing on 16-bit consoles.",
+      "reason_pt": "Mistura combate veicular, melhorias e corridas arcade empolgantes nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Micro Machines",
+      "reason_en": "Shares the brisk overhead racing perspective and chaotic multiplayer energy on the Mega Drive.",
+      "reason_pt": "Compartilha a visão aérea ágil e o caos divertido do multiplayer no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Combat Cars",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

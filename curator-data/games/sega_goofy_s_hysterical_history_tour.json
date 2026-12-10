@@ -1,0 +1,36 @@
+{
+  "dev": "Imagineer",
+  "genre": "Action",
+  "hook_en": "Snap your extendable spring-glove across museum exhibits as Goofy scrambles through time to stop Pete's sabotage.",
+  "hook_pt": "Dispare a luva retrátil pelos salões do museu enquanto Pateta viaja pelo tempo para impedir a sabotagem de João Bafo-de-Onça.",
+  "id": "sega_goofy_s_hysterical_history_tour",
+  "player_en": "Disney retro fans fondly remember its charming animations, inventive spring-hand traversal, and breezy Saturday-morning cartoon energy.",
+  "player_pt": "Fãs retrô da Disney lembram com carinho das animações charmosas, da travessia criativa com a luva de mola e do clima leve de desenho animado.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "Generally viewed at launch as a colorful, kid-friendly platformer with endearing Goofy personality, albeit fairly short and straightforward.",
+  "reception_pt": "Visto no lançamento como um plataforma colorido e acessível com todo o carisma do Pateta, embora relativamente curto e direto.",
+  "sources": "Libretro DB · Wikipedia (Goofy's Hysterical History Tour)",
+  "story_en": "Developed by Imagineer and published by Absolute Entertainment for the Sega Genesis in 1993, Goofy's Hysterical History Tour puts Goofy on night-shift duty at the Ludwig von Drake History Museum. When Peg-Leg Pete steals exhibit pieces, Goofy uses his Extend-O-Hand gadget to punch foes and swing across Prehistoric, Medieval, Pirate, and Wild West displays.",
+  "story_pt": "Desenvolvido pela Imagineer e publicado pela Absolute Entertainment para Mega Drive em 1993, Goofy's Hysterical History Tour coloca Pateta como vigia noturno no museu de história do Professor Ludovico. Quando João Bafo-de-Onça rouba peças das exposições, Pateta usa sua luva extensível para nocautear inimigos e se pendurar por salas da Pré-História, Idade Média, Piratas e Velho Oeste.",
+  "trivia_en": "The Extend-O-Hand mechanic gave Goofy a grappling-hook feel reminiscent of Bionic Commando, making museum traversal far more playful than standard jump-and-bop platformers.",
+  "trivia_pt": "A mecânica da luva extensível dava a Pateta uma mobilidade parecida com a de Bionic Commando, tornando a exploração do museu bem mais criativa que em plataformas comuns.",
+  "x_to_y": [
+    {
+      "game": "Goof Troop",
+      "reason_en": "Classic 16-bit Disney adventure starring Goofy and Max on rival SNES hardware.",
+      "reason_pt": "Clássico 16 bits da Disney estrelado por Pateta e Max no console rival.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "QuackShot Starring Donald Duck",
+      "reason_en": "Sega's beloved Genesis Disney platformer using a plunger-gun traversal twist.",
+      "reason_pt": "O aclamado jogo da Disney no Mega Drive com Donald usando uma pistola de desentupidor.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Goofy's Hysterical History Tour",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

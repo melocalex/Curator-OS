@@ -1,0 +1,37 @@
+{
+  "dev": "Digital Fiction",
+  "genre": "Sports",
+  "hook_en": "Step inside the ring from a visceral first-person view and dodge, block, and counterpunch your way to the belt!",
+  "hook_pt": "Entre no ringue em primeira pessoa e esquive, defenda e contra-ataque até conquistar o cinturão!",
+  "id": "gba_boxing_fever",
+  "player_en": "Retro sports players remember its Punch-Out!!-inspired rhythm and surprisingly chunky sprite scaling for an early GBA title.",
+  "player_pt": "Fãs de esportes retrô lembram do ritmo inspirado em Punch-Out!! e do zoom surpreendente nos sprites para o início do GBA.",
+  "pub": "THQ",
+  "reception_en": "Received mixed-to-positive marks as a novel early GBA first-person brawler, praised for presentation while criticized for limited depth.",
+  "reception_pt": "Recebeu críticas mistas a positivas como um boxe em primeira pessoa curioso do início do GBA, elogiado pelo visual, mas simples na profundidade.",
+  "release_date": "2001-10-30",
+  "sources": "Libretro DB · Wikipedia (Boxing Fever)",
+  "story_en": "Developed by Digital Fiction and released in late 2001 (with Majesco in North America and THQ in Europe), Boxing Fever puts players directly behind their fighter's gloves in a first-person ring view. Featuring colorful opponents, championship bouts, and two-player Link Cable matches, it offered an arcade take on handheld boxing early in the GBA's life.",
+  "story_pt": "Desenvolvido pela Digital Fiction e lançado no fim de 2001 (pela Majesco na América do Norte e THQ na Europa), Boxing Fever coloca você direto atrás das luvas do lutador em visão em primeira pessoa. Com oponentes caricatos, campeonatos e lutas via cabo link, trouxe um boxe arcade logo nos primeiros meses do GBA.",
+  "trivia_en": "Unlike most side-view boxing games of the era, Boxing Fever renders your opponent head-on with translucent gloves at the bottom of the screen.",
+  "trivia_pt": "Ao contrário da maioria dos jogos de boxe laterais da época, Boxing Fever mostra o oponente de frente com luvas translúcidas na base da tela.",
+  "x_to_y": [
+    {
+      "game": "Punch-Out!!",
+      "reason_en": "The classic pattern-reading, dodge-and-counter boxing blueprint that inspired games like this.",
+      "reason_pt": "O clássico de boxe baseado em leitura de padrões e contra-ataques que inspirou o estilo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wade Hixton's Counter Punch",
+      "reason_en": "Delivers even sharper, humorous Punch-Out!!-style boxing action later in the GBA's library.",
+      "reason_pt": "Entrega boxe bem-humorado e ainda mais afiado no estilo Punch-Out!! no próprio GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Boxing Fever",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

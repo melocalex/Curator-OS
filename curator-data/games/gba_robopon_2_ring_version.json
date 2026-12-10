@@ -1,0 +1,36 @@
+{
+  "dev": "Red 5 Software",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Combine batteries, customize parts, and command eccentric mechs in the Ring Version of Atlus's cult GBA RPG!",
+  "hook_pt": "Combine baterias, personalize peças e comande robôs peculiares na versão Ring deste RPG cult do GBA!",
+  "id": "gba_robopon_2_ring_version",
+  "player_en": "RPG enthusiasts value Ring Version as the rarer twin to Cross Version, fondly remembering its off-the-wall humor and battery-fusion experimentation.",
+  "player_pt": "Entusiastas de RPG valorizam a Ring Version como a contraparte igualmente cultuada da Cross Version, lembrando com carinho do humor ácido e das fusões por bateria.",
+  "pub": "Atlus",
+  "reception_en": "Like its Cross counterpart, Ring Version earned positive marks for sharp writing and inventive robot customization despite basic 2D presentation.",
+  "reception_pt": "Assim como a edição Cross, a Ring Version recebeu boas impressões pelo texto afiado e customização inventiva, apesar da apresentação 2D simples.",
+  "sources": "Libretro DB",
+  "story_en": "Released alongside Cross Version by Atlus in 2002 (following Hudson Soft's 2001 Japanese debut), Robopon 2: Ring Version lets players explore past and present Porino Island while recruiting version-exclusive Robopon. Through strategic 4-on-4 turn-based battles and battery-driven \"Sparking\" recipes, players build an eccentric squad of mechanical fighters.",
+  "story_pt": "Lançado ao lado da Cross Version pela Atlus em 2002 (após a estreia japonesa da Hudson Soft em 2001), Robopon 2: Ring Version leva o jogador entre o passado e o presente da Ilha Porino para recrutar Robopon exclusivos desta edição. Em batalhas por turnos 4 contra 4 e receitas de fusão \"Sparking\", você monta um esquadrão mecânico cheio de personalidade.",
+  "trivia_en": "Cross and Ring versions feature several exclusive Robopon designs that can only be completed by linking two cartridges together.",
+  "trivia_pt": "As versões Cross e Ring trazem vários Robopon exclusivos, exigindo conexão entre dois cartuchos para completar toda a enciclopédia.",
+  "x_to_y": [
+    {
+      "game": "Robopon 2: Cross Version",
+      "reason_en": "The twin GBA version offering alternate starting bots and version-exclusive Sparking outcomes.",
+      "reason_pt": "A versão complementar do GBA com robôs iniciais alternativos e combinações exclusivas.",
+      "type": "series"
+    },
+    {
+      "game": "DemiKids: Light Version / Dark Version",
+      "reason_en": "Another Atlus-published dual-version GBA monster-taming RPG with quirky creature fusion.",
+      "reason_pt": "Outro RPG duplo de coleção e fusão de criaturas publicado pela Atlus no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Robopon 2 - Ring Version",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

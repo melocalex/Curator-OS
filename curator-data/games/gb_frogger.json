@@ -1,0 +1,37 @@
+{
+  "dev": "Konami / Morning Star Multimedia",
+  "genre": "Action / Arcade",
+  "hook_en": "Dodge speeding trucks and leap across snapping gators in this crisp 1998 handheld revival of Konami's arcade icon.",
+  "hook_pt": "Desvie de caminhões em alta velocidade e salte sobre jacarés nesta edição portátil de 1998 do clássico arcade da Konami.",
+  "id": "gb_frogger",
+  "player_en": "Classic arcade fans enjoy how effortlessly the one-more-try highway crossing loop fits short Game Boy play sessions.",
+  "player_pt": "Fãs de fliperama adoram como o vício de 'só mais uma tentativa' na travessia da rodovia combina perfeitamente com partidas rápidas no Game Boy.",
+  "pub": "Majesco",
+  "reception_en": "Critics noted it stayed very close to the 1981 arcade formula, offering nostalgic simplicity without major new twists for the 1998 release.",
+  "reception_pt": "A crítica observou que o jogo se manteve muito fiel à fórmula de 1981, entregando nostalgia simples sem grandes novidades para um lançamento de 1998.",
+  "release_date": "1998-08-01",
+  "sources": "Libretro DB · Wikipedia (Frogger)",
+  "story_en": "Konami originally shook up arcades in 1981 with Frogger, challenging players to guide five frogs safely across roaring traffic and treacherous river logs. In 1998, Majesco published a faithful Game Boy (and Game Boy Color) edition that recreated the timeless score-chasing loop for a new generation. Easy to grasp in seconds yet ruthless at higher speeds, every hop requires sharp timing and nerve.",
+  "story_pt": "A Konami sacudiu os fliperamas em 1981 com Frogger, desafiando jogadores a levar cinco sapos em segurança por rodovias movimentadas e rios cheios de perigos. Em 1998, a Majesco publicou uma edição fiel para Game Boy (e Game Boy Color) que recriou essa caça atemporal por recordes para uma nova geração. Fácil de entender em segundos, mas implacável nos níveis mais rápidos, cada salto exige reflexo e sangue-frio.",
+  "trivia_en": "Frogger's original 1981 arcade hardware was so innovative in North America that Sega/Gremlin sold tens of thousands of cabinets, making it one of the Golden Age's defining hits.",
+  "trivia_pt": "O fliperama original de Frogger em 1981 fez tanto sucesso na América do Norte que a Sega/Gremlin vendeu dezenas de milhares de gabinetes, consagrando-o como um dos maiores ícones da era de ouro dos arcades.",
+  "x_to_y": [
+    {
+      "game": "Frogger 2 (GBC)",
+      "reason_en": "Expands the classic road-and-river hopping with puzzle stages and themed worlds.",
+      "reason_pt": "Expande os saltos clássicos com fases de quebra-cabeça e mundos temáticos no GBC.",
+      "type": "series"
+    },
+    {
+      "game": "Q*bert (GB)",
+      "reason_en": "Another timeless early-80s arcade hopping challenge brought to the pocket screen.",
+      "reason_pt": "Outro desafio atemporal de saltos dos fliperamas do início dos anos 80 levado à tela portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Frogger",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

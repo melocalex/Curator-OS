@@ -1,0 +1,37 @@
+{
+  "dev": "Rare",
+  "genre": "Beat'em Up",
+  "hook_en": "Smash Dark Queen's thugs in an original 1991 Game Boy adventure distinct from the NES classic.",
+  "hook_pt": "Esmague os capangas da Dark Queen em uma aventura original de 1991 no Game Boy, diferente da versão de NES.",
+  "id": "gb_battletoads",
+  "player_en": "Respected by retro enthusiasts as a creative, brutally tough standalone entry crafted specifically for the Game Boy.",
+  "player_pt": "Respeitado por entusiastas retrô como um capítulo próprio criativo e implacável, criado sob medida para o Game Boy.",
+  "pub": "Tradewest",
+  "reception_en": "Praised in 1991 for capturing the over-the-top smashing animations and variety of Rare's NES hit on a monochrome handheld.",
+  "reception_pt": "Elogiado em 1991 por levar as animações exageradas e a variedade do sucesso de NES da Rare para o portátil monocromático.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (Battletoads (1991 video game))",
+  "story_en": "Unlike Battletoads in Ragnarok's World (which later ported the NES levels), 1991's Battletoads for Game Boy was built by Rare as a completely original adventure. Players control Zitz alone on a mission to rescue Rash and Pimple from the Dark Queen across eight brand-new stages mixing brawling, jet-skiing, and intense speeder-bike escapes.",
+  "story_pt": "Diferente de Battletoads in Ragnarok's World (que adaptou as fases do NES depois), o Battletoads de 1991 no Game Boy foi criado pela Rare como uma aventura inédita. O jogador controla Zitz sozinho para resgatar Rash e Pimple das garras da Dark Queen ao longo de oito fases inéditas entre pancadaria, jet ski e perseguições em moto.",
+  "trivia_en": "Even though it shares the exact same box art as the NES game, every level in this 1991 Game Boy cartridge is unique—Rare later ported the NES game separately in 1993!",
+  "trivia_pt": "Apesar de ter a mesma arte de capa do jogo de NES, todas as fases deste cartucho de 1991 são exclusivas — a Rare só adaptou o jogo do NES para o portátil em 1993!",
+  "x_to_y": [
+    {
+      "game": "Battletoads in Ragnarok's World (GB)",
+      "reason_en": "The 1993 Game Boy port of the original NES Battletoads stages.",
+      "reason_pt": "A conversão de 1993 para Game Boy das fases originais do Battletoads de NES.",
+      "type": "series"
+    },
+    {
+      "game": "Battletoads-Double Dragon (GB)",
+      "reason_en": "Rare's explosive 1993 crossover bringing Billy and Jimmy Lee to Game Boy.",
+      "reason_pt": "O explosivo crossover da Rare de 1993 levando Billy e Jimmy Lee ao Game Boy.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "Battletoads",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

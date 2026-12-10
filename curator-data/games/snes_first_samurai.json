@@ -1,0 +1,43 @@
+{
+  "dev": "Vivid Image",
+  "genre": "Action / Platform",
+  "hook_en": "Slash demons, ring magic bells, and guide a reborn samurai through Amiga-born 16-bit action packed with quirky digitized voices.",
+  "hook_pt": "Fatie demônios, toque sinos mágicos e guie um samurai renascido nesta aventura 16-bit vinda do Amiga, cheia de vozes digitalizadas peculiares.",
+  "id": "snes_first_samurai",
+  "player_en": "Retro fans remember its eccentric \"Hallelujah!\" item chimes, hungry sword-energy meter, and distinct European home-computer feel.",
+  "player_pt": "Fãs retrô lembram do excêntrico som \"Hallelujah!\" ao pegar itens, da barra de energia da espada e do estilo inconfundível dos micros europeus.",
+  "pub": "Kemco",
+  "reception_en": "Critics praised the Amiga original's fluid parallax and presentation, while the 1993 SNES port received mixed-to-solid marks for its stiffer pacing compared to native Japanese platformers.",
+  "reception_pt": "Críticos elogiaram o paralaxe fluido e a apresentação no Amiga original, enquanto a conversão de 1993 para SNES recebeu notas medianas a boas pelo ritmo mais rígido diante dos jogos de plataforma japoneses.",
+  "release_date": "1993-07-02",
+  "sources": "Libretro DB · Wikipedia (First Samurai)",
+  "story_en": "Originally crafted by British studio Vivid Image for the Amiga and Atari ST in 1991 and ported to the SNES by Kemco in 1993, First Samurai follows an ancient warrior resurrected to avenge his master against the Demon King. Players collect glowing bells and food items to power their magical sword while unlocking shortcuts across sprawling, puzzle-laced stages.",
+  "story_pt": "Criado originalmente pelo estúdio britânico Vivid Image para Amiga e Atari ST em 1991 e adaptado para o SNES pela Kemco em 1993, First Samurai acompanha um guerreiro antigo ressuscitado para vingar seu mestre contra o Rei Demônio. Você coleta sinos brilhantes e alimentos para fortalecer sua espada mágica enquanto abre atalhos por fases amplas cheias de segredos.",
+  "trivia_en": "Its sequel, Second Samurai, arrived on Amiga and Sega Mega Drive in 1993–1994, skipping the SNES entirely.",
+  "trivia_pt": "Sua sequência, Second Samurai, chegou ao Amiga e ao Mega Drive entre 1993 e 1994, pulando completamente o SNES.",
+  "x_to_y": [
+    {
+      "game": "Gods",
+      "reason_en": "Another polished European Amiga-to-SNES mythological action-platformer built around secrets and switches.",
+      "reason_pt": "Outro jogo europeu mitológico de ação e plataforma adaptado do Amiga para o SNES, focado em segredos e alavancas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hagane: The Final Conflict",
+      "reason_en": "A much faster, ultra-acrobatic Japanese ninja action-platformer on SNES.",
+      "reason_pt": "Um jogo japonês de ação e plataforma com ninja muito mais veloz e acrobático no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shadow of the Beast",
+      "reason_en": "Shares the surreal British Amiga aesthetic, atmospheric audio, and challenging trap-filled levels.",
+      "reason_pt": "Compartilha a estética surreal dos Amigas britânicos, o áudio atmosférico e fases repletas de armadilhas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "First Samurai",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

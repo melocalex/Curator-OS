@@ -1,0 +1,36 @@
+{
+  "dev": "Extreme Entertainment",
+  "genre": "Shooter",
+  "hook_en": "Stomp across five isometric battlefields in a towering Mad Cat Mech and manage heat before weapons lock up.",
+  "hook_pt": "Avance por cinco campanhas isométricas em um imponente Mech Mad Cat e controle o calor antes que o sistema trave.",
+  "id": "sega_battletech_a_game_of_armored_combat",
+  "player_en": "Fans of the tabletop franchise love its faithful heat-management mechanics, destructible terrain, and rare co-op mode where one player drives while the other aims.",
+  "player_pt": "Fãs da franquia adoram o sistema fiel de superaquecimento, os cenários destrutíveis e o raro modo cooperativo em que um pilota e o outro opera as armas.",
+  "pub": "Malibu Games",
+  "reception_en": "Critics praised its crisp isometric presentation and tactical weapon customization in 1994, though its punishing difficulty and long password-free missions tested players' resolve.",
+  "reception_pt": "A crítica de 1994 elogiou o visual isométrico nítido e a personalização tática de armas, ainda que a dificuldade severa e as missões longas exigissem muita dedicação.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Extreme Entertainment and published by Malibu Games in 1994, BattleTech: A Game of Armored Combat adapts FASA's beloved sci-fi wargame for the Sega Genesis. Piloting a heavily armed Timber Wolf (Mad Cat) OmniMech across five escalating planetary campaigns, players balance lasers, autocannons, and missiles while carefully managing reactor heat. Its two-player cooperative mode splits pilot movement and turret aiming between two controllers, evoking a real cockpit crew.",
+  "story_pt": "Desenvolvido pela Extreme Entertainment e publicado pela Malibu Games em 1994, BattleTech: A Game of Armored Combat adapta o famoso jogo tático de ficção científica da FASA ao Mega Drive. No comando de um OmniMech Mad Cat por cinco campanhas planetárias, o jogador escolhe arsenais de lasers, canhões e mísseis enquanto evita o superaquecimento do reator. Um criativo modo cooperativo divide direção e mira entre dois controles, simulando uma dupla de tripulantes.",
+  "trivia_en": "The game was later ported to the Super Nintendo under the title MechWarrior 3050, bringing the same isometric Timber Wolf action to Nintendo fans.",
+  "trivia_pt": "O mesmo jogo ganhou posteriormente uma versão para Super Nintendo batizada de MechWarrior 3050.",
+  "x_to_y": [
+    {
+      "game": "Desert Strike: Return to the Gulf",
+      "reason_en": "Uses the same isometric vehicular-combat blueprint with fuel, ammo, and mission-objective management.",
+      "reason_pt": "Usa a mesma fórmula isométrica de combate veicular com gerenciamento de munição, combustível e objetivos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Jungle Strike",
+      "reason_en": "Expands isometric vehicle warfare on the Genesis with multiple craft and varied terrain missions.",
+      "reason_pt": "Expande a guerra veicular isométrica no Mega Drive com diferentes veículos e missões variadas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "BattleTech - A Game of Armored Combat",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

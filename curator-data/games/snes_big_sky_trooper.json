@@ -1,0 +1,36 @@
+{
+  "dev": "LucasArts",
+  "genre": "Shooter",
+  "hook_en": "Pilot a sarcastic living starship across quirky alien worlds in LucasArts' offbeat top-down sci-fi shooter.",
+  "hook_pt": "Pilote uma nave viva e sarcástica por mundos alienígenas excêntricos neste curioso shooter espacial de visão superior da LucasArts.",
+  "id": "snes_big_sky_trooper",
+  "player_en": "Hidden-gem hunters highlight its tongue-in-cheek LucasArts writing and mix of space dogfights with planetary maze exploration, despite sluggish ground movement.",
+  "player_pt": "Caçadores de pérolas escondidas destacam o humor típico da LucasArts e a mistura de batalhas espaciais com exploração planetária, apesar da movimentação pesada em solo.",
+  "pub": "JVC",
+  "reception_en": "Reviews praised its humorous sci-fi tone and ambitious blend of action and exploration, while noting repetitive planet objectives and tricky navigation.",
+  "reception_pt": "As análises elogiaram o tom bem-humorado de ficção científica e a mistura ambiciosa de ação e exploração, mas apontaram missões repetitivas e navegação confusa.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by LucasArts and published by JVC in 1995, Big Sky Trooper puts players in the boots of a rookie space cadet tasked with purging a galaxy overrun by slimy alien slugs. Alongside FIDO, a chatty sentient starfighter, you jump between sectors, blast enemy cruisers, and beam down to rescue stranded locals.",
+  "story_pt": "Desenvolvido pela LucasArts e publicado pela JVC em 1995, Big Sky Trooper coloca o jogador na pele de um cadete espacial encarregado de livrar a galáxia de lesmas alienígenas invasoras. Ao lado de FIDO, um caça estelar senciente e tagarela, você salta entre setores, abate naves inimigas e desce aos planetas para resgatar habitantes.",
+  "trivia_en": "It was one of the final original non-Star Wars console games LucasArts produced during the 16-bit era before shifting focus heavily toward PC and Star Wars titles.",
+  "trivia_pt": "Foi um dos últimos jogos originais para console sem a marca Star Wars produzidos pela LucasArts na era 16-bit antes de a empresa focar no PC e na saga espacial.",
+  "x_to_y": [
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Offbeat top-down LucasArts humor, quirky monsters, and lighthearted retro camp.",
+      "reason_pt": "O mesmo humor escrachado da LucasArts em visão superior cheio de monstros e referências retrô.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Metal Marines",
+      "reason_en": "Another inventive mid-1990s SNES sci-fi sleeper blending tactical thinking with action.",
+      "reason_pt": "Outra produção sci-fi pouco conhecida do SNES nos anos 90 que mistura tática e ação.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Big Sky Trooper",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

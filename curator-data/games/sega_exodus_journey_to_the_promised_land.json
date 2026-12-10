@@ -1,0 +1,36 @@
+{
+  "dev": "Wisdom Tree",
+  "genre": "Puzzle",
+  "hook_en": "Guide Moses through 100 brick-pushing mazes packed with manna, obstacles, and Bible trivia in an unlicensed 16-bit curiosity.",
+  "hook_pt": "Guie Moisés por 100 labirintos cheios de blocos, maná e perguntas bíblicas em uma curiosidade não licenciada da era 16 bits.",
+  "id": "sega_exodus_journey_to_the_promised_land",
+  "player_en": "Collectors and curiosity seekers remember its distinctive blue unlicensed cartridge and surprisingly addictive Boulder Dash-inspired puzzle loop.",
+  "player_pt": "Colecionadores e curiosos lembram do cartucho azul não licenciado e da jogabilidade surpreendentemente viciante inspirada em Boulder Dash.",
+  "pub": "Wisdom Tree",
+  "reception_en": "Viewed mostly as a quirky niche artifact at launch due to modest presentation, though puzzle fans acknowledge its solid Crystal Mines core mechanics.",
+  "reception_pt": "Visto no lançamento como uma curiosidade de nicho pela apresentação modesta, embora fãs de puzzles reconheçam a base sólida herdada de Crystal Mines.",
+  "sources": "Libretro DB · Wikipedia (Exodus: Journey to the Promised Land)",
+  "story_en": "Released for the Sega Genesis in 1993 by Christian game publisher Wisdom Tree, Exodus: Journey to the Promised Land is an unlicensed top-down puzzle-action game. Built directly upon Color Dreams' earlier title Crystal Mines, it tasks players with clearing dirt, dodging hazards, collecting manna, and answering biblical questions between stages.",
+  "story_pt": "Lançado para o Mega Drive em 1993 pela publicadora cristã Wisdom Tree, Exodus: Journey to the Promised Land é um jogo de ação e quebra-cabeça sem licença oficial. Baseado diretamente em Crystal Mines, da Color Dreams, o título desafia o jogador a abrir caminho, desviar de perigos, coletar maná e responder perguntas bíblicas entre as fases.",
+  "trivia_en": "Like Wisdom Tree's NES releases, the Sega Genesis cartridge came in a custom plastic shell without Sega's official licensing seal, sold primarily through Christian bookstores.",
+  "trivia_pt": "Assim como os lançamentos da Wisdom Tree no NES, o cartucho de Mega Drive vinha em uma carcaça própria sem o selo oficial da Sega, vendido principalmente em livrarias cristãs.",
+  "x_to_y": [
+    {
+      "game": "Joshua & the Battle of Jericho",
+      "reason_en": "Follow-up biblical puzzle game from Wisdom Tree using the same engine.",
+      "reason_pt": "Outro jogo bíblico de quebra-cabeça da Wisdom Tree usando o mesmo motor.",
+      "type": "series"
+    },
+    {
+      "game": "Boulder Dash",
+      "reason_en": "Classic cave-digging, rock-dodging puzzle formula that inspired Exodus.",
+      "reason_pt": "A fórmula clássica de escavação e desvio de pedras que inspirou Exodus.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Exodus - Journey to the Promised Land",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

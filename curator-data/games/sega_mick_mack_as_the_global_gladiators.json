@@ -1,0 +1,36 @@
+{
+  "dev": "Virgin Games",
+  "genre": "Platformer",
+  "hook_en": "Grab a Goo Shooter and clean up four polluted comic-book worlds in David Perry's slick 16-bit hit!",
+  "hook_pt": "Empunhe o lançador de gosma e limpe quatro mundos poluídos de quadrinhos neste sucesso ágil de 16 bits!",
+  "id": "sega_mick_mack_as_the_global_gladiators",
+  "player_en": "Players love its surprisingly fluid Virgin Games animation, catchy Tommy Tallarico beats, and crisp platform pacing.",
+  "player_pt": "Jogadores elogiam a animação fluida típica da Virgin Games, as batidas marcantes de Tommy Tallarico e o ritmo gostoso das fases.",
+  "pub": "Virgin Games",
+  "reception_en": "Praised at launch for transcending its fast-food license with top-tier sprite animation, responsive shooting-platform gameplay, and upbeat soundtrack.",
+  "reception_pt": "Elogiado no lançamento por superar o rótulo publicitário com animação de alto nível, jogabilidade ágil de tiro e plataforma e trilha empolgante.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by David Perry's talented team at Virgin Games, Mick & Mack as the Global Gladiators sends two eco-minded kids armed with Super Soaker-style Goo Shooters into a comic book summoned by Ronald McDonald. Players blast slime monsters and gather recyclables across Slime World, Mystical Forest, Toxi-Town, and Arctic World.",
+  "story_pt": "Desenvolvido pela equipe de David Perry na Virgin Games, Mick & Mack as the Global Gladiators envia dois jovens ecologistas armados com lançadores de gosma para dentro de uma revista em quadrinhos mágica. Você enfrenta monstros de poluição e coleta itens recicláveis por florestas místicas, cidades tóxicas e mundos gelados.",
+  "trivia_en": "Global Gladiators served as a crucial technical stepping stone for David Perry and Virgin Games' animation engine right before Cool Spot and Disney's Aladdin.",
+  "trivia_pt": "Global Gladiators serviu como laboratório essencial para o motor de animação da Virgin Games logo antes de Cool Spot e Disney's Aladdin.",
+  "x_to_y": [
+    {
+      "game": "Cool Spot",
+      "reason_en": "David Perry and Virgin Games' follow-up licensed platformer bursting with identical fluid animation.",
+      "reason_pt": "O plataforma seguinte da Virgin Games e David Perry, com a mesma fluidez impressionante na animação.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Disney's Aladdin",
+      "reason_en": "The legendary Virgin Games Mega Drive masterpiece that perfected this animation style.",
+      "reason_pt": "A obra-prima da Virgin Games no Mega Drive que levou esse estilo de animação à perfeição.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Mick & Mack as the Global Gladiators",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

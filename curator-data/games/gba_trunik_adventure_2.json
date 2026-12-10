@@ -1,0 +1,37 @@
+{
+  "dev": "Chunsoft",
+  "genre": "Role-playing (RPG) / Roguelike",
+  "hook_en": "Brave randomly generated Mystery Dungeons as Dragon Quest's lovable merchant Torneko in search of fortune.",
+  "hook_pt": "Encare masmorras geradas aleatoriamente como o carismático mercador Torneko de Dragon Quest em busca de tesouros.",
+  "id": "gba_trunik_adventure_2",
+  "player_en": "Mystery Dungeon fans praise its addictive turn-based risk-reward loop, tight dungeon rules, and nostalgic Dragon Quest charm.",
+  "player_pt": "Fãs de Mystery Dungeon elogiam o ciclo viciante de risco e recompensa em turnos, o desafio justo e o charme nostálgico de Dragon Quest.",
+  "pub": "Enix",
+  "reception_en": "Highly regarded in Japan as a standout portable roguelike that refined Chunsoft's classic PlayStation dungeon crawler for GBA.",
+  "reception_pt": "Muito respeitado no Japão como um roguelike portátil de destaque que refinou para o GBA o clássico de PlayStation da Chunsoft.",
+  "release_date": "2001-12-20",
+  "sources": "Historical Game Catalog · Chinese-to-English Title Mapping (Torneko no Daibouken 2 Advance)",
+  "story_en": "\"Trunik Adventure 2\" is a phonetic translation of Torneko no Daibouken 2 Advance: Fushigi no Dungeon (2001), developed by Chunsoft and published by Enix exclusively in Japan. Porting and expanding the 1999 PlayStation roguelike, it sends Dragon Quest IV's merchant Torneko into shifting, turn-based dungeons where every step counts.",
+  "story_pt": "\"Trunik Adventure 2\" é a tradução fonética de Torneko no Daibouken 2 Advance: Fushigi no Dungeon (2001), desenvolvido pela Chunsoft e publicado pela Enix exclusivamente no Japão. Adaptando e expandindo o roguelike de PlayStation de 1999, o título envia o mercador Torneko de Dragon Quest IV por masmorras mutáveis em turnos onde cada passo exige estratégia.",
+  "trivia_en": "Unlike its 1999 PlayStation counterpart—which came west as Torneko: The Last Hope—the 2001 GBA Advance edition never received an official English localization.",
+  "trivia_pt": "Ao contrário da versão de PlayStation de 1999 — lançada no Ocidente como Torneko: The Last Hope — a edição de 2001 para GBA nunca recebeu localização oficial em inglês.",
+  "x_to_y": [
+    {
+      "game": "Torneko no Daibouken 3 Advance",
+      "reason_en": "The direct 2004 GBA Mystery Dungeon sequel starring Torneko and his son.",
+      "reason_pt": "A sequência direta de 2004 no GBA estrelada por Torneko e seu filho.",
+      "type": "series"
+    },
+    {
+      "game": "Pokémon Mystery Dungeon: Red Rescue Team",
+      "reason_en": "Chunsoft's globally popular GBA Mystery Dungeon evolution built on the same roguelike foundation.",
+      "reason_pt": "A evolução mundialmente famosa de Mystery Dungeon da Chunsoft no GBA com a mesma base roguelike.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Trunik Adventure 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

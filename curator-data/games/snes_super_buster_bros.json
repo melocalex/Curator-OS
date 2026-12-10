@@ -1,0 +1,36 @@
+{
+  "dev": "Mitchell / Capcom",
+  "genre": "Shooter / Puzzle",
+  "hook_en": "Pop bouncing bubbles with harpoons across global landmarks in a frantic arcade co-op classic that rewards split-second precision.",
+  "hook_pt": "Estoure bolhas saltitantes com arpões por pontos turísticos do mundo todo neste clássico cooperativo de arcade que exige reflexos afiados.",
+  "id": "snes_super_buster_bros",
+  "player_en": "Arcade purists love both the globe-trotting Tour Mode and endless Panic Mode, praising its tight SNES conversion and timeless co-op tension.",
+  "player_pt": "Puristas de arcade adoram tanto o modo Tour quanto o frenético Panic Mode, elogiando a conversão fiel no SNES e a tensão cooperativa atemporal.",
+  "pub": "Capcom",
+  "reception_en": "Well received in 1992 for faithfully capturing the addictive bubble-splitting arcade hit, even though the SNES port trimmed two-player simultaneous co-op from the arcade original.",
+  "reception_pt": "Bem recebido em 1992 por capturar com fidelidade o viciante sucesso dos fliperamas, apesar de a versão de SNES ter removido o cooperativo simultâneo para dois jogadores do arcade original.",
+  "sources": "Libretro DB · Wikipedia (Super Buster Bros.)",
+  "story_en": "Originally developed for arcades by Mitchell Corporation in 1990 as Super Pang (Super Buster Bros. in North America), Capcom ported the hit shooting-puzzle hybrid to the Super NES in 1992. Armed with double-wire harpoons, power-up shields, and freeze clocks, players split giant bouncing spheres into smaller hazards until the screen is clear.",
+  "story_pt": "Criado originalmente para os fliperamas pela Mitchell Corporation em 1990 como Super Pang (Super Buster Bros. na América do Norte), o sucesso chegou ao Super Nintendo em 1992 pelas mãos da Capcom. Equipado com arpões duplos, escudos e relógios que congelam o tempo, o jogador divide esferas saltitantes gigantes até limpar toda a tela.",
+  "trivia_en": "While the arcade version supported simultaneous two-player co-op, the 1992 SNES port is strictly single-player—a quirk often noted by returning arcade fans.",
+  "trivia_pt": "Enquanto o fliperama original permitia dois jogadores simultâneos, a conversão de 1992 para o SNES ficou restrita a um jogador por vez — detalhe sempre lembrado pelos fãs.",
+  "x_to_y": [
+    {
+      "game": "Buster Bros.",
+      "reason_en": "The 1989 original (Pang) that kicked off Mitchell's bubble-popping arcade series.",
+      "reason_pt": "O original de 1989 (Pang) que deu início à série de estourar bolhas da Mitchell.",
+      "type": "series"
+    },
+    {
+      "game": "Wild Guns",
+      "reason_en": "Another laser-focused SNES arcade gallery shooter demanding sharp dodging and split-second aim.",
+      "reason_pt": "Outro arcade de tiro em tela fixa no SNES que exige desvios rápidos e mira cirúrgica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Buster Bros.",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

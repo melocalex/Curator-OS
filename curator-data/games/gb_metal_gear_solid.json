@@ -1,0 +1,37 @@
+{
+  "dev": "Konami Computer Entertainment Japan / TOSE",
+  "genre": "Action-Adventure",
+  "hook_en": "Infiltrate Outer Heaven's shadowed fortress as Solid Snake in a masterclass of 2D tactical stealth built exclusively for Game Boy Color.",
+  "hook_pt": "Infiltre-se na fortaleza sombria de Outer Heaven como Solid Snake em uma obra-prima de furtividade tática 2D feita para o Game Boy Color.",
+  "id": "gb_metal_gear_solid",
+  "player_en": "Retro fans hail it as one of the finest games on the system, praising its clever enemy radar, VR missions, and true Metal Gear storytelling.",
+  "player_pt": "Fãs retrô o celebram como um dos melhores jogos do portátil, elogiando o radar tático, as missões de RV e a narrativa digna da série Metal Gear.",
+  "pub": "Konami",
+  "reception_en": "Widely acclaimed by critics upon its 2000 release for miraculously capturing Metal Gear's tension, codec banter, and stealth depth on an 8-bit handheld.",
+  "reception_pt": "Amplamente aclamado pela crítica em 2000 por capturar com maestria a tensão, os diálogos via Codec e a furtividade de Metal Gear em um portátil de 8 bits.",
+  "release_date": "2000-04-27",
+  "sources": "Wikipedia (Metal Gear: Ghost Babel)",
+  "story_en": "Known in Japan as Metal Gear: Ghost Babel and titled simply Metal Gear Solid in the West, this 2000 Game Boy Color original was directed by Shinta Nojiri and co-developed by KCEJ and TOSE. Serving as an alternate-timeline sequel to the 1987 original Metal Gear, it sends Solid Snake to Galuade to stop a rogue commando unit wielding a stolen Metal Gear prototype.",
+  "story_pt": "Conhecido no Japão como Metal Gear: Ghost Babel e lançado no Ocidente como Metal Gear Solid, este título inédito de Game Boy Color de 2000 foi dirigido por Shinta Nojiri e cocriado pela KCEJ e TOSE. Funcionando como uma linha alternativa após o Metal Gear original de 1987, envia Solid Snake a Galuade para deter um grupo rebelde com um protótipo roubado.",
+  "trivia_en": "Director Shinta Nojiri later directed Metal Gear Acid on PSP, and Ghost Babel's bonus \"Special\" VR stages and hidden codec secrets gave it massive replay value for a handheld cartridge.",
+  "trivia_pt": "O diretor Shinta Nojiri comandaria mais tarde Metal Gear Acid no PSP, e as dezenas de missões de treinamento em RV de Ghost Babel garantiram longevidade impressionante ao cartucho.",
+  "x_to_y": [
+    {
+      "game": "Metal Gear 2: Solid Snake",
+      "reason_en": "Shares the classic 2D overhead stealth perspective and radar-driven infiltration.",
+      "reason_pt": "Compartilha a perspectiva 2D superior clássica e a infiltração guiada por radar.",
+      "type": "series"
+    },
+    {
+      "game": "The Legend of Zelda - Oracle of Ages",
+      "reason_en": "Matches its reputation as a peak-craft late-era Game Boy Color adventure.",
+      "reason_pt": "Iguala seu status de aventura no auge técnico da fase final do Game Boy Color.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Metal Gear Solid",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

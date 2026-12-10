@@ -1,0 +1,36 @@
+{
+  "dev": "Accolade",
+  "genre": "Sports",
+  "hook_en": "Bring Sir Charles's bone-rattling 2-on-2 streetball to Japan in the Super Famicom edition of Barkley Shut Up and Jam!.",
+  "hook_pt": "Leve o basquete de rua 2 contra 2 de Charles Barkley ao Japão nesta edição de Super Famicom de Barkley Shut Up and Jam!.",
+  "id": "snes_barkley_no_power_dunk",
+  "player_en": "Import collectors treat it as a neat regional curiosity thanks to its Japanese box art and localization of Accolade's streetball hit.",
+  "player_pt": "Colecionadores de importados tratam o título como uma curiosidade regional simpática pela arte japonesa e adaptação do sucesso da Accolade.",
+  "pub": "Accolade / Pack-In-Video",
+  "reception_en": "Functionally identical to the Western SNES release, bringing fast, no-foul arcade hoops to Japanese Super Famicom fans in 1994.",
+  "reception_pt": "Funcionalmente idêntico à edição ocidental do SNES, levando o basquete arcade sem faltas aos fãs japoneses de Super Famicom em 1994.",
+  "sources": "Libretro DB; Super Famicom release archives",
+  "story_en": "Released in Japan for the Super Famicom as Barkley no Power Dunk, this regional edition localizes Accolade's arcade basketball hit Barkley Shut Up and Jam!. Players team up with NBA star Charles Barkley and fictional street legends in hard-hitting 2-on-2 asphalt matches where elbows and monster dunks rule the court.",
+  "story_pt": "Lançado no Japão para Super Famicom como Barkley no Power Dunk, esta edição regional adapta o sucesso de basquete arcade da Accolade, Barkley Shut Up and Jam!. Os jogadores formam duplas com o astro da NBA Charles Barkley e lendas fictícias das ruas em partidas intensas sem faltas onde enterradas explosivas decidem tudo.",
+  "trivia_en": "Like NBA Jam, Japanese localized sports carts featuring Western NBA superstars became sought-after oddities for Super Famicom collectors.",
+  "trivia_pt": "Como aconteceu com NBA Jam, cartuchos japoneses localizados com astros da NBA viraram itens curiosos disputados por colecionadores de Super Famicom.",
+  "x_to_y": [
+    {
+      "game": "Barkley Shut Up and Jam!",
+      "reason_en": "The North American and European SNES release on which this Japanese edition is based.",
+      "reason_pt": "A edição ocidental de SNES que serviu de base para este lançamento japonês.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Jam Tournament Edition",
+      "reason_en": "The golden standard of 16-bit 2-on-2 arcade basketball madness.",
+      "reason_pt": "O padrão ouro do basquete arcade 2 contra 2 nos consoles de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Barkley no Power Dunk",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

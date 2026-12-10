@@ -1,0 +1,36 @@
+{
+  "dev": "The Software Toolworks",
+  "genre": "Strategy",
+  "hook_en": "Challenge a grandmaster-caliber chess engine in your living room with customizable 2D and 3D boards.",
+  "hook_pt": "Desafie uma inteligência artificial de mestre enxadrista na sala de casa com tabuleiros 2D e 3D personalizáveis.",
+  "id": "snes_the_chessmaster",
+  "player_en": "Retro strategy fans still respect its clean interface, adjustable AI skill levels, and surprisingly competent endgame calculation for a 16-bit console.",
+  "player_pt": "Fãs de estratégia retrô respeitam a interface limpa, os níveis ajustáveis de dificuldade e o cálculo surpreendentemente sólido para um console de 16 bits.",
+  "pub": "Hi Tech Expressions",
+  "reception_en": "Praised at launch as one of the sharpest, most accessible console chess conversions of the early 1990s.",
+  "reception_pt": "Elogiado no lançamento como uma das adaptações de xadrez mais completas e acessíveis dos consoles no início dos anos 1990.",
+  "sources": "Historical archives",
+  "story_en": "Brought to the Super Nintendo in 1991 from The Software Toolworks' long-running PC series, The Chessmaster turned a home console into a serious tabletop opponent. Designed with multiple difficulty tiers, teaching tools, and move-suggestion hints, it accommodated both curious beginners and club-level players. Its isometric perspective option and crisp SNES audio gave classic board strategy a welcoming 16-bit presentation.",
+  "story_pt": "Adaptado para o Super Nintendo em 1991 a partir da consagrada série de PC da The Software Toolworks, The Chessmaster transformou o console em um oponente de respeito no tabuleiro. Com vários níveis de dificuldade, dicas de jogadas e recursos didáticos, atendia tanto iniciantes quanto jogadores experientes. A opção de visão isométrica e o som limpo do SNES deram charme especial ao clássico milenar.",
+  "trivia_en": "The SNES cartridge could take noticeable thinking time on its highest difficulty settings—sometimes several minutes per move as the 16-bit CPU crunched deeper ply trees.",
+  "trivia_pt": "Nos níveis mais difíceis, o cartucho de SNES podia levar vários minutos pensando em uma única jogada enquanto o processador calculava as variantes futuras.",
+  "x_to_y": [
+    {
+      "game": "Super Battleship",
+      "reason_en": "Classic tabletop strategy adapted cleanly for thoughtful 16-bit sessions.",
+      "reason_pt": "Outro clássico de tabuleiro adaptado com capricho para partidas estratégicas nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shanghai II: Dragon's Eye",
+      "reason_en": "Relaxing, cerebral board-game adaptation with strong SNES presentation.",
+      "reason_pt": "Adaptação cerebral e relaxante de jogo de tabuleiro com ótima apresentação no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "The Chessmaster",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

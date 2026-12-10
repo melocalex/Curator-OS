@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Adventure",
+  "hook_en": "Outsmart weasels and piece together Toontown clues with Roger Rabbit in Capcom's charming overhead Game Boy mystery.",
+  "hook_pt": "Despiste as doninhas e reúna pistas pela Cidade dos Desenhos com Roger Rabbit nesta charmosa aventura da Capcom no Game Boy.",
+  "id": "gb_who_framed_roger_rabbit",
+  "player_en": "Handheld adventure fans fondly remember its clever inventory puzzles, expressive sprites, and distinct identity separate from the NES release.",
+  "player_pt": "Fãs de aventura portátil lembram com carinho dos quebra-cabeças de inventário inteligentes, dos sprites expressivos e da identidade própria frente ao jogo do NES.",
+  "pub": "Capcom",
+  "reception_en": "Well regarded by retro critics for its polished Capcom presentation, varied puzzle design, and faithful cartoon atmosphere on Game Boy.",
+  "reception_pt": "Bem avaliado pela crítica retrô pelo acabamento caprichado da Capcom, pelos enigmas variados e pela atmosfera fiel ao filme no Game Boy.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Capcom in 1991, the Game Boy version of Who Framed Roger Rabbit is an original top-down action-adventure rather than a port of Rare's 1989 NES title. Players guide Roger across Los Angeles and Toontown, talking to eccentric characters, gathering items, and avoiding the Toon Patrol weasels to rescue Jessica Rabbit from Judge Doom. Its mix of exploration, item-trading puzzles, and sudden boss encounters gives it the feel of an early portable Zelda-like mystery.",
+  "story_pt": "Desenvolvido e publicado pela Capcom em 1991, o jogo de Game Boy de Who Framed Roger Rabbit é uma aventura original com visão aérea, e não uma conversão do título da Rare para NES. Os jogadores guiam Roger por Los Angeles e pela Cidade dos Desenhos, conversando com personagens excêntricos, coletando itens e fugindo da Patrulha das Doninhas para salvar Jessica Rabbit do Juiz Doom. A mistura de exploração, trocas de objetos e chefes dá ao jogo um ritmo próximo ao de um mistério portátil ao estilo Zelda.",
+  "trivia_en": "This 1991 Game Boy adventure was one of the earliest projects planned by Shinji Mikami, who later went on to direct Resident Evil.",
+  "trivia_pt": "Esta aventura de Game Boy de 1991 foi um dos primeiros projetos planejados por Shinji Mikami, que mais tarde dirigiu Resident Evil.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: Link's Awakening (GB)",
+      "reason_en": "Top-down Game Boy exploration and item-driven puzzle progression.",
+      "reason_pt": "Exploração aérea no Game Boy com progressão baseada em itens e enigmas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "DuckTales (GB)",
+      "reason_en": "Classic Disney-Capcom Game Boy collaboration packed with charm and tight design.",
+      "reason_pt": "Parceria clássica entre Disney e Capcom no Game Boy, cheia de carisma e ótimo design.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Who Framed Roger Rabbit",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

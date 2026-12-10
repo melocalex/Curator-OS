@@ -1,0 +1,37 @@
+{
+  "dev": "Erik Measure & Karl Sabo (Nimbly Games)",
+  "genre": "Homebrew / Port",
+  "hook_en": "Soar into fast 2D aerial dogfights with customizable planes, perks, and tight arcade physics.",
+  "hook_pt": "Decole em combates aéreos 2D frenéticos com aviões personalizáveis, vantagens e física arcade afiada.",
+  "id": "ports_altitude",
+  "player_en": "Indie arcade fans praise its crisp mouse-or-stick plane handling, satisfying ball-mode sports matches, and vibrant 2D dogfighting arenas.",
+  "player_pt": "Fãs de arcade indie elogiam a pilotagem precisa dos aviões, as partidas divertidas do modo Ball e as arenas vibrantes de combate aéreo 2D.",
+  "pub": "Nimbly Games",
+  "reception_en": "Well received by indie PC and Steam players on launch for slick netcode, low system requirements, and addictive team-based modes before transitioning to free-to-play in 2014.",
+  "reception_pt": "Bem recebido por jogadores indie de PC e Steam no lançamento pelo código de rede ágil, requisitos leves e modos em equipe viciantes antes de se tornar gratuito em 2014.",
+  "release_date": "2009",
+  "sources": "Wikipedia (Altitude (video game))",
+  "story_en": "Developed by American indie duo Erik Measure and Karl Sabo, Altitude launched in 2009 for Windows, macOS, and Linux as a fast-paced 2D aerial combat game. Players pilot distinct planes—from nimble Loopy fighters to heavy Bombers—across team deathmatch, base destruction, and soccer-like Ball matches, later appearing in lightweight Linux and handheld port collections.",
+  "story_pt": "Desenvolvido pela dupla indie norte-americana Erik Measure e Karl Sabo, Altitude foi lançado em 2009 para Windows, macOS e Linux como um jogo veloz de combate aéreo 2D. Os jogadores pilotam aeronaves distintas — do ágil Loopy ao pesado Bomber — em modos de mata-mata, destruição de bases e partidas estilo futebol, chegando depois a coleções de portes leves para Linux e portáteis.",
+  "trivia_en": "Originally sold for $9.99 on Steam in 2009, Altitude permanently switched to a free-to-play model in 2014 to keep its multiplayer servers thriving.",
+  "trivia_pt": "Originalmente vendido por US$ 9,99 no Steam em 2009, Altitude passou a ser gratuito de forma permanente em 2014 para manter seus servidores multiplayer ativos.",
+  "x_to_y": [
+    {
+      "game": "TinySTG",
+      "reason_en": "Lightweight indie/homebrew 2D shooter port focused on nimble aerial dodging and crisp arcade action.",
+      "reason_pt": "Porte leve de jogo de tiro 2D focado em desvios ágeis no ar e ação arcade direta.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Formido",
+      "reason_en": "Another fast, community-ported indie/open-source top-down shooter built for quick reflex play.",
+      "reason_pt": "Outro jogo de tiro indie/open-source com visão superior portado pela comunidade para partidas rápidas de reflexo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2009",
+  "title": "Altitude",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

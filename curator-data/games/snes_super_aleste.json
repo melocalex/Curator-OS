@@ -1,0 +1,42 @@
+{
+  "dev": "Compile",
+  "genre": "Shoot'em Up",
+  "hook_en": "Command the flagship fighter of Compile's Aleste series through twelve blistering stages with full story cutscenes intact.",
+  "hook_pt": "Comande o caça principal da série Aleste da Compile por doze fases eletrizantes com todas as cenas de história preservadas.",
+  "id": "snes_super_aleste",
+  "player_en": "Shmup purists often seek out Super Aleste over its Space Megaforce counterpart for preserving the anime character portraits, dialogue interludes, and authentic Japanese lore.",
+  "player_pt": "Puristas de jogos de nave frequentemente preferem Super Aleste à edição Space Megaforce por preservar os retratos em anime, os diálogos entre fases e a história original completa.",
+  "pub": "Toho",
+  "reception_en": "Widely celebrated in Japan and Europe upon its 1992 release as a technical marvel on the SNES, lauded for smooth sprite counts, inventive Mode 7 effects, and deep customizable arsenals.",
+  "reception_pt": "Amplamente celebrado no Japão e na Europa em 1992 como uma maravilha técnica do SNES, elogiado pela fluidez com dezenas de sprites na tela, uso criativo do Mode 7 e arsenal altamente personalizável.",
+  "sources": "Libretro DB · Wikipedia (Space Megaforce)",
+  "story_en": "Developed by Compile and published by Toho in 1992 across Japan and Europe, Super Aleste is the Super Famicom installment of the long-running Aleste shooter saga. Set in 2048, pilot Raz and his crew battle an invading alien plant-bio-mechanical force across twelve diverse worlds, wielding eight switchable weapons powered up by green energy chips. Unlike the trimmed North American release Space Megaforce, Super Aleste keeps the between-stage anime story cutscenes intact.",
+  "story_pt": "Desenvolvido pela Compile e publicado pela Toho em 1992 no Japão e na Europa, Super Aleste é o capítulo de 16 bits da tradicional saga de nave Aleste. Em 2048, o piloto Raz e sua equipe enfrentam uma invasão biomecânica alienígena por doze fases variadas, alternando oito armas aprimoradas por chips de energia. Ao contrário da edição americana Space Megaforce, Super Aleste mantém intactas as cenas de história em estilo anime entre as missões.",
+  "trivia_en": "Super Aleste's European PAL box famously featured sleek sci-fi cover art while retaining the full Japanese story beats in English text—unlike Space Megaforce in the US.",
+  "trivia_pt": "A edição europeia PAL de Super Aleste manteve os diálogos e a narrativa original traduzidos para o inglês, algo cortado na versão norte-americana Space Megaforce.",
+  "x_to_y": [
+    {
+      "game": "Space Megaforce",
+      "reason_en": "The North American release of Super Aleste featuring identical 12-stage gameplay without cutscenes.",
+      "reason_pt": "A edição norte-americana de Super Aleste com exatamente as mesmas doze fases de ação direta, sem cenas de história.",
+      "type": "series"
+    },
+    {
+      "game": "M.U.S.H.A.",
+      "reason_en": "Compile's cult-classic Mega Drive vertical shooter sharing the same rapid-paced Aleste DNA.",
+      "reason_pt": "O clássico cult vertical da Compile no Mega Drive que compartilha o mesmo DNA ágil da série Aleste.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "R-Type III: The Third Lightning",
+      "reason_en": "Another masterclass in 16-bit SNES shoot-'em-up engineering packed with creative boss design.",
+      "reason_pt": "Outra aula de engenharia shoot 'em up no SNES com chefes criativos e desafio memorável.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Aleste",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

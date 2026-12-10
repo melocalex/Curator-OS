@@ -1,0 +1,37 @@
+{
+  "dev": "SEGA",
+  "genre": "Platform",
+  "hook_en": "Escape Mojo's lethal TV ratings trap in the final, star-studded X-Men platformer for the Game Gear.",
+  "hook_pt": "Escape da armadilha mortal de audiência de Mojo no último e estrelado jogo dos X-Men para o Game Gear.",
+  "id": "gg_x_men_mojo_world",
+  "player_en": "Collectible-hunting fans enjoy unlocking Gambit, Cyclops, Havok, and Shard, while Brazilian Sega players fondly remember its official Master System port.",
+  "player_pt": "Fãs de colecionáveis curtem desbloquear Gambit, Ciclope, Destrutor e Shard, enquanto jogadores brasileiros de Sega lembram com carinho do porte oficial para Master System.",
+  "pub": "SEGA",
+  "reception_en": "Seen as a solid closing chapter for Sega's handheld X-Men trilogy—familiar in mechanics to Gamemaster's Legacy, yet elevated by vibrant Mojoverse bosses.",
+  "reception_pt": "Visto como um bom capítulo final para a trilogia portátil dos X-Men na Sega — familiar na jogabilidade em relação a Gamemaster's Legacy, mas realçado pelos chefes vibrantes do Mojoverso.",
+  "release_date": "1996",
+  "sources": "Libretro DB; Wikipedia (X-Men: Mojo World)",
+  "story_en": "Released by Sega in 1996, X-Men: Mojo World casts Wolverine and Rogue into the dimension of alien media mogul Mojo, who forces mutants to fight for ratings. Built on the Gamemaster's Legacy engine, the game lets players unlock Gambit, Cyclops, Havok, and Shard across six themed stages.",
+  "story_pt": "Lançado pela Sega em 1996, X-Men: Mojo World joga Wolverine e Vampira na dimensão do magnata alienígena Mojo, que força mutantes a lutar por audiência. Construído no motor de Gamemaster's Legacy, o título permite desbloquear Gambit, Ciclope, Destrutor e Shard ao longo de seis fases temáticas.",
+  "trivia_en": "Brazilian publisher Tec Toy converted X-Men: Mojo World exclusively for the Master System in Brazil, making it one of the console's rarest late-era releases.",
+  "trivia_pt": "A brasileira Tec Toy converteu X-Men: Mojo World exclusivamente para o Master System no Brasil, tornando-o um dos lançamentos tardios mais raros do console.",
+  "x_to_y": [
+    {
+      "game": "X-Men: Gamemaster's Legacy",
+      "reason_en": "Direct predecessor sharing the same engine and mutant-swapping platform design.",
+      "reason_pt": "Antecessor direto que compartilha o mesmo motor gráfico e estilo de plataforma com troca de mutantes.",
+      "type": "series"
+    },
+    {
+      "game": "X-Men 2: Clone Wars (Mega Drive / Genesis)",
+      "reason_en": "16-bit Sega X-Men classic with multiple playable mutants and intense boss battles.",
+      "reason_pt": "Clássico de 16 bits dos X-Men na Sega com vários mutantes jogáveis e lutas intensas contra chefes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "X-Men - Mojo World",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

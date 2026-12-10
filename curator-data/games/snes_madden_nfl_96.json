@@ -1,0 +1,42 @@
+{
+  "dev": "Electronic Arts",
+  "genre": "Sports",
+  "hook_en": "Draft custom rookies through scouting drills and chase the Lombardi Trophy in the first Madden with Create-a-Player.",
+  "hook_pt": "Crie seus próprios novatos em testes de campo e busque o troféu nesta edição pioneira de Madden com criação de jogadores.",
+  "id": "snes_madden_nfl_96",
+  "player_en": "Series veterans remember Create-a-Player scouting combines fondly, making the 16-bit editions shine even after the PS1 version was cancelled.",
+  "player_pt": "Veteranos da série lembram com carinho dos testes de criação de atletas, que fizeram a edição de 16 bits brilhar após o cancelamento no PlayStation.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics applauded the new Create-a-Player combine mini-games and smoother passing mechanics, noting the 16-bit ports carried the franchise for the 1995 season.",
+  "reception_pt": "A crítica aplaudiu o novo modo de criação de jogadores com minigames de avaliação e os passes mais precisos na temporada de 1995 em 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Madden NFL '96)",
+  "story_en": "Designed for the 1995 NFL season, Madden NFL 96 added expanded franchises—including the Carolina Panthers and Jacksonville Jaguars—alongside a brand-new Create-a-Player mode. Before hitting the gridiron, custom athletes went through 40-yard dash and bench-press combine drills to earn their stats. Because EA cancelled the planned PlayStation debut, the SNES and Genesis cartridges stood as the flagship console versions that year.",
+  "story_pt": "Feito para a temporada de 1995 da NFL, Madden NFL 96 incorporou as estreantes Carolina Panthers e Jacksonville Jaguars além do inédito modo Create-a-Player. Antes de entrar em campo, os atletas criados passavam por testes físicos como corrida de 40 jardas e supino para definir seus atributos. Como a EA cancelou a edição de PlayStation daquele ano, os cartuchos de 16 bits assumiram o protagonismo nos consoles.",
+  "trivia_en": "EA Sports originally planned Madden NFL '96 as its PlayStation launch centerpiece, but development delays caused its cancellation, leaving 16-bit consoles to carry the year.",
+  "trivia_pt": "A EA Sports planejou Madden NFL '96 para estrear a série no primeiro PlayStation, mas atrasos levaram ao cancelamento da versão em CD, deixando os 16 bits como carro-chefe da temporada.",
+  "x_to_y": [
+    {
+      "game": "Madden NFL 95",
+      "reason_en": "The 1994 predecessor that laid the foundation for official NFL rosters on SNES.",
+      "reason_pt": "O antecessor de 1994 que consolidou os elencos oficiais da NFL no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Madden NFL 97",
+      "reason_en": "Adds salary cap management and deeper franchise rules for the 1996 season.",
+      "reason_pt": "Adiciona teto salarial e gestão mais profunda de elenco na temporada seguinte.",
+      "type": "series"
+    },
+    {
+      "game": "Quarterback Club 96",
+      "reason_en": "Acclaim's rival 16-bit NFL simulation featuring crisp visuals and quarterback skill challenges.",
+      "reason_pt": "O concorrente de peso da Acclaim nos 16 bits com desafios específicos de quarterback.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Madden NFL 96",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "ASCII Entertainment",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Experience the 1992 Japanese Super Famicom edition of Sir-Tech's fifth labyrinthine classic.",
+  "hook_pt": "Explore a edição japonesa de 1992 do quinto clássico labiríntico da Sir-Tech no Super Famicom.",
+  "id": "snes_wizardry_v_saika_no_chuushin",
+  "player_en": "Import collectors note its atmospheric monster illustrations, orchestrated Kentaro Haneda score, and uncensored Japanese art compared to later Western edits.",
+  "player_pt": "Colecionadores de importados destacam as ilustrações atmosféricas dos monstros, a trilha de Kentaro Haneda e a arte original sem cortes ocidentais.",
+  "pub": "ASCII Entertainment",
+  "reception_en": "Widely acclaimed in Japan, where Wizardry enjoyed cult-classic status, helping cement the series' enduring legacy on Japanese consoles.",
+  "reception_pt": "Muito aclamado no Japão, onde Wizardry gozava de enorme prestígio cult, ajudando a consolidar o legado duradouro da franquia nos consoles japoneses.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Wizardry V: Saika no Chuushin arrived on the Japanese Super Famicom in late 1992 courtesy of ASCII Entertainment, nearly two years before Capcom's North American localization. It translated Sir-Tech's fifth computer scenario with lush hand-drawn enemy portraits, atmospheric sound effects, and a sweeping soundtrack by Kentaro Haneda. Its deep class system, cryptic puzzles, and unforgiving traps made it a cornerstone for Japanese dungeon-crawler fans.",
+  "story_pt": "Wizardry V: Saika no Chuushin chegou ao Super Famicom japonês no fim de 1992 pelas mãos da ASCII Entertainment, quase dois anos antes da versão norte-americana da Capcom. O jogo adaptou o quinto cenário de computador da Sir-Tech com retratos detalhados de inimigos, efeitos sonoros imersivos e trilha marcante de Kentaro Haneda. Seu sistema profundo de classes, enigmas enigmáticos e armadilhas impiedosas fizeram dele um marco entre fãs japoneses do gênero.",
+  "trivia_en": "The Japanese edition features original fantasy artwork and religious imagery that were toned down when Capcom localized the game for North America in 1994.",
+  "trivia_pt": "A edição japonesa traz ilustrações e referências religiosas originais que foram suavizadas quando a Capcom localizou o título em 1994.",
+  "x_to_y": [
+    {
+      "game": "Wizardry V - Heart of the Maelstrom",
+      "reason_en": "The English-language North American release of this exact dungeon adventure.",
+      "reason_pt": "A versão ocidental em inglês desta mesma aventura de masmorras.",
+      "type": "series"
+    },
+    {
+      "game": "Wizardry I-II-III - Story of Llylgamyn",
+      "reason_en": "Brings the first three Wizardry adventures to Super Famicom with updated visuals.",
+      "reason_pt": "Reúne as três primeiras aventuras de Wizardry no Super Famicom com visual atualizado.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Wizardry V - Saika no Chuushin",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

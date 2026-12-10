@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Beat 'em Up",
+  "hook_en": "Rise from the grave, collect glowing Spirit Balls, and morph into mythic beasts to rescue Athena from the underworld.",
+  "hook_pt": "Erga-se do túmulo, colete esferas de poder e transforme-se em feras mitológicas para resgatar Atena do submundo.",
+  "id": "SMS_altered_beast",
+  "player_en": "Retro players fondly remember its werewolf and dragon transformations, though many note the Master System port feels choppier than the Genesis version.",
+  "player_pt": "Fãs guardam com carinho as transformações em lobisomem e dragão, embora notem que a versão 8-bits tem animação mais simples que a do Mega Drive.",
+  "pub": "Sega",
+  "reception_en": "Critics at the time viewed it as an ambitious 8-bit port of a major arcade showcase, even with simplified graphics and trimmed audio.",
+  "reception_pt": "Na época, foi visto como uma tentativa ousada de levar um grande sucesso dos fliperamas ao 8-bits, mesmo com gráficos e áudio simplificados.",
+  "sources": "Libretro DB · Wikipedia (Altered Beast)",
+  "story_en": "Based on Team Shinobi's 1988 arcade hit, Altered Beast casts players as a Roman centurion resurrected by Zeus to battle Neff's demonic hordes across Ancient Greece. Collecting three power-ups transforms the hero into a ferocious Werewolf, Dragon, Bear, or Tiger to tear through monstrous bosses.",
+  "story_pt": "Baseado no sucesso arcade de 1988 da Team Shinobi, Altered Beast coloca o jogador no papel de um centurião ressuscitado por Zeus para enfrentar as hordas de Neff na Grécia Antiga. Ao coletar três esferas de energia, o herói se transforma em lobisomem, dragão, urso ou tigre para encarar chefes monstruosos.",
+  "trivia_en": "While the arcade and Mega Drive versions boast five rounds, the Master System conversion omits the arcade's fourth stage to fit its 8-bit cartridge.",
+  "trivia_pt": "Enquanto o arcade e o Mega Drive contam com cinco fases, a edição de Master System corta a quarta fase original para caber no cartucho de 8-bits.",
+  "x_to_y": [
+    {
+      "game": "Golden Axe (SMS)",
+      "reason_en": "Another iconic Sega arcade brawler converted to 8-bit with mythic creatures and boss gauntlets.",
+      "reason_pt": "Outro clássico da pancadaria arcade da Sega adaptado aos 8-bits com criaturas míticas e chefes marcantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rastan (SMS)",
+      "reason_en": "Classic sword-and-sorcery arcade action brought to the Master System with tough old-school pacing.",
+      "reason_pt": "Ação arcade de espada e feitiçaria no Master System com ritmo desafiador das antigas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Altered Beast",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

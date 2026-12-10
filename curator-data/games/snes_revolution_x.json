@@ -1,0 +1,36 @@
+{
+  "dev": "Rage Software",
+  "genre": "Action",
+  "hook_en": "Blast evil oppressors with machine guns and flying CDs to rescue Aerosmith in Midway's loud arcade rail shooter.",
+  "hook_pt": "Metralhe opressores e dispare CDs voadores para resgatar o Aerosmith neste rail shooter barulhento dos fliperamas da Midway.",
+  "id": "snes_revolution_x",
+  "player_en": "Retro players recall its gloriously campy Aerosmith cutscenes and digitized chaos, though many prefer playing with the Super Scope or arcade lightgun over a D-pad.",
+  "player_pt": "Jogadores retrô lembram com humor das cenas cafonas do Aerosmith e do caos digitalizado, preferindo muito mais a mira leve ou arcade ao direcional do controle.",
+  "pub": "Acclaim",
+  "reception_en": "While the 1994 arcade original drew crowds with its rock soundtrack, the 1995–1996 SNES conversion received criticism for grainy visuals and awkward gamepad aiming.",
+  "reception_pt": "Enquanto o arcade de 1994 atraiu multidões pela trilha de rock, a versão de SNES de 1995-1996 foi criticada pelos gráficos granulados e pela mira desconfortável no controle.",
+  "sources": "Libretro DB · Wikipedia (Revolution X)",
+  "story_en": "Built on the rail-shooting template of Midway's Terminator 2: Judgment Day arcade hit, Revolution X launched in 1994 before reaching the Super NES via Acclaim in 1995–1996. Players fight the tyrannical New Order Nation—who outlawed music and youth culture—by blasting enemies, rescuing rock band Aerosmith, and jamming to digitized rock hits.",
+  "story_pt": "Construído sobre a base de tiro sobre trilhos do sucesso Terminator 2: Judgment Day da Midway, Revolution X estreou nos arcades em 1994 e chegou ao Super NES pela Acclaim entre 1995 e 1996. O jogador enfrenta a tirânica New Order Nation — que baniu a música e a cultura jovem — resgatando os integrantes do Aerosmith ao som de faixas digitalizadas da banda.",
+  "trivia_en": "Because \"Music is the Weapon,\" players literally fire spinning compact discs alongside bullets, and every Aerosmith member appears in digitized full-motion video snippets.",
+  "trivia_pt": "Seguindo o lema \"Music is the Weapon\", o jogador literalmente dispara CDs giratórios além de tiros convencionais, com todos os membros do Aerosmith em cenas digitalizadas.",
+  "x_to_y": [
+    {
+      "game": "T2: The Arcade Game",
+      "reason_en": "Midway's earlier digitized rail shooter on SNES using the exact same gallery-shooting foundation.",
+      "reason_pt": "O rail shooter digitalizado anterior da Midway no SNES que usa exatamente a mesma base de tiro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lethal Enforcers",
+      "reason_en": "Another digitized 16-bit arcade gallery shooter built for rapid-fire target blasting.",
+      "reason_pt": "Outro jogo de tiro digitalizado 16-bit dos fliperamas focado em reflexos rápidos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Revolution X",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

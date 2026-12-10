@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Sports",
+  "hook_en": "Call audibles, launch passes, and huddle up with up to four friends in Nintendo's first gridiron outing on the Super NES.",
+  "hook_pt": "Chame jogadas estratégicas e enfrente até quatro amigos em campo na primeira incursão da Nintendo pelo futebol americano no SNES.",
+  "id": "snes_super_play_action_football",
+  "player_en": "Longtime sports fans still respect its deep playbook and Super Multitap four-player support, though sluggish pacing shows its early-90s age.",
+  "player_pt": "Fãs veteranos destacam o livro de jogadas amplo e o suporte a quatro jogadores com Super Multitap, apesar do ritmo lento da época.",
+  "pub": "Nintendo",
+  "reception_en": "Viewed as an ambitious step up from its NES predecessor with college, high school, and pro modes, though Madden's faster rival series soon overtook it.",
+  "reception_pt": "Visto como um avanço ambicioso sobre o antecessor de NES com ligas colegial, universitária e profissional, mas logo superado pelo ritmo mais ágil de Madden.",
+  "sources": "Libretro DB · Wikipedia (Super Play Action Football)",
+  "story_en": "Developed by Tose and published by Nintendo in 1992 as a follow-up to NES Play Action Football, this entry moved the action to a vertical 16-bit gridiron. Players could pick high school, college, or pro-style teams, manage formations, and execute directional passes using the SNES face buttons. It was also one of the early Nintendo-published sports games built around multiplayer parties.",
+  "story_pt": "Desenvolvido pela Tose e publicado pela Nintendo em 1992 na esteira de NES Play Action Football, o jogo levou as partidas para um campo vertical em 16 bits. Era possível disputar torneios colegiais, universitários ou profissionais, ajustar formações e lançar passes direcionados pelos botões do controle. Também figurou entre os primeiros esportivos da Nintendo voltados para partidas em grupo.",
+  "trivia_en": "It lacked an official NFL license, instead using pro-style city teams alongside college and high school squads.",
+  "trivia_pt": "Sem licença oficial da NFL, o jogo utilizava equipes inspiradas em cidades americanas ao lado de times universitários e escolares.",
+  "x_to_y": [
+    {
+      "game": "NES Play Action Football",
+      "reason_en": "The 8-bit Nintendo original that established its vertical field view and multiplayer focus.",
+      "reason_pt": "O jogo original de NES que criou a visão vertical de campo e o foco em partidas locais.",
+      "type": "series"
+    },
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "Offers snappier arcade football pacing and iconic 16-bit playbooks.",
+      "reason_pt": "Entrega um futebol americano mais veloz e jogadas clássicas igualmente marcantes nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Play Action Football",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

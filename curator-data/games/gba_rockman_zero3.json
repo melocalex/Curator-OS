@@ -1,0 +1,36 @@
+{
+  "dev": "Inti Creates",
+  "genre": "Action / Platform",
+  "hook_en": "Wield the Z-Saber, customize cyber-chips, and uncover Zero's true destiny in Inti Creates' peak GBA action masterpiece!",
+  "hook_pt": "Empunhe o Z-Saber, equipe chips cibernéticos e descubra o destino de Zero na obra-prima de ação da Inti Creates no GBA!",
+  "id": "gba_rockman_zero3",
+  "player_en": "Hailed across the retro action community as the pinnacle of the Mega Man Zero quartet, celebrated for its crisp physics, fair Cyber-Elf system, and unforgettable Omega twist.",
+  "player_pt": "Aclamado na comunidade de ação retrô como o ápice da tetralogia Mega Man Zero, celebrado pela física precisa, Cyber-Elves acessíveis e a reviravolta inesquecível de Omega.",
+  "pub": "Capcom",
+  "reception_en": "Critics applauded Zero 3's exhilarating speed, tightened rank-reward balancing, and gripping sci-fi storyline, cementing it among the GBA's finest 2D action titles.",
+  "reception_pt": "A crítica exaltou a velocidade empolgante de Zero 3, o equilíbrio aprimorado dos Cyber-Elves e a trama marcante, consolidando-o entre os melhores jogos 2D do GBA.",
+  "sources": "Catalog Metadata / Retro Reference",
+  "story_en": "Rockman Zero 3 (Mega Man Zero 3), developed by Inti Creates and published by Capcom in 2004, raises the stakes as Zero confronts the ruthless Dr. Weil and his mysterious enforcer Omega. Building on the previous entries, it introduces customizable head, body, and foot chips alongside Satellite Cyber-Elves that boost your abilities without wrecking your mission rank.",
+  "story_pt": "Rockman Zero 3 (Mega Man Zero 3), desenvolvido pela Inti Creates e publicado pela Capcom em 2004, eleva a tensão quando Zero encara o implacável Dr. Weil e o misterioso Omega. Evoluindo os antecessores, o jogo traz chips de armadura personalizáveis e Cyber-Elves satélites que fortalecem o herói sem punir sua nota nas missões.",
+  "trivia_en": "Zero 3 introduced the Recoil Rod—a twin-tonfa weapon that lets skilled players bounce off walls and launch enemies—replacing Zero 2's Chain Rod.",
+  "trivia_pt": "Zero 3 estreou a Recoil Rod — armas duplas capazes de impulsionar Zero em paredes e arremessar inimigos — substituindo a Chain Rod de Zero 2.",
+  "x_to_y": [
+    {
+      "game": "Mega Man Zero 2",
+      "reason_en": "The direct predecessor that introduced EX Skills and refined the Form system.",
+      "reason_pt": "O antecessor direto que estreou as EX Skills e preparou o terreno para a trama de Zero 3.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man ZX",
+      "reason_en": "Inti Creates' Nintendo DS sequel carrying over Zero's snappy saber combat and mission structure.",
+      "reason_pt": "A continuação da Inti Creates no Nintendo DS que herda o combate veloz de sabre de Zero.",
+      "type": "series"
+    }
+  ],
+  "year": "2004",
+  "title": "Rockman Zero3",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

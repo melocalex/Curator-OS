@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Racing",
+  "hook_en": "Tear up bumpy 3D polygonal dirt tracks powered by the Super FX chip in this rugged off-road motocross racer.",
+  "hook_pt": "Acelere por pistas de terra em 3D poligonal com o poder do chip Super FX nesta disputa radical de motocross.",
+  "id": "snes_dirt_trax_fx",
+  "player_en": "Hardware buffs admire how Sculptured Software squeezed hilly polygonal terrain and jumps onto the SNES, even if frame rates feel choppy today.",
+  "player_pt": "Entusiastas de hardware admiram como a Sculptured Software colocou pistas poligonais cheias de rampas no SNES, mesmo com a taxa de quadros modesta.",
+  "pub": "Acclaim",
+  "reception_en": "Praised in 1995 as a neat technical showcase for the Super FX GSU-1 chip, though critics noted sluggish framerate and stiff cornering.",
+  "reception_pt": "Elogiado em 1995 como vitrine técnica curiosa do chip Super FX GSU-1, embora críticos apontassem taxa de quadros baixa e curvas duras.",
+  "sources": "Libretro DB · Wikipedia (Dirt Trax FX)",
+  "story_en": "Developed by Sculptured Software and published by Acclaim in 1995, Dirt Trax FX pushed the Super Nintendo into fully polygonal off-road racing. Built around Argonaut's Super FX GSU-1 coprocessor right inside the cartridge, the game renders rolling 3D hills, bridges, and steep dirt ramps in real time. Players choose from four distinct riders and bikes to battle across 22 muddy tracks with split-screen two-player races.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Acclaim em 1995, Dirt Trax FX levou o Super Nintendo para o terreno das corridas poligonais em 3D. Usando o coprocessador Super FX GSU-1 embutido no cartucho, o título renderiza colinas, pontes e rampas de terra em tempo real. Você escolhe entre quatro pilotos e motos para encarar 22 circuitos enlameados, incluindo disputa em tela dividida para dois jogadores.",
+  "trivia_en": "Dirt Trax FX is one of the very few third-party SNES games—alongside titles from Argonaut and Vortex—to utilize Nintendo's custom Super FX microchip.",
+  "trivia_pt": "Dirt Trax FX está entre os raríssimos jogos de estúdios terceiros que utilizaram o chip especial Super FX da Nintendo dentro do cartucho.",
+  "x_to_y": [
+    {
+      "game": "Stunt Race FX",
+      "reason_en": "Nintendo and Argonaut's own chunky polygonal Super FX 3D racing showcase.",
+      "reason_pt": "O clássico de corrida poligonal em Super FX criado pela própria Nintendo com a Argonaut.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Uniracers",
+      "reason_en": "Super-smooth 2D trick racing at 60fps for a totally different take on SNES stunt speed.",
+      "reason_pt": "Corrida de manobras em 2D a 60 quadros por segundo, mostrando outro caminho genial de velocidade no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Dirt Trax FX",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Atlus",
+  "genre": "Puzzle",
+  "hook_en": "Spin turnstiles and shove blocks as a cool sunglasses-wearing tomato in one of the Game Boy's smartest early maze puzzlers.",
+  "hook_pt": "Gire catracas e empurre blocos na pele de um tomate de óculos escuros em um dos quebra-cabeças mais criativos do início do Game Boy.",
+  "id": "gb_kwirk_he_s_a_maze_ing",
+  "player_en": "Puzzle enthusiasts rave about its pure spatial logic, generous multiplayer support via link cable, and catchy chiptune melodies.",
+  "player_pt": "Entusiastas de quebra-cabeças elogiam sua lógica espacial pura, o modo multijogador via cabo link e as melodias chiptune grudentas.",
+  "pub": "Nintendo",
+  "reception_en": "Earned warm praise at launch as a clever, addictive showcase for the Game Boy's on-the-go puzzle appeal.",
+  "reception_pt": "Recebeu elogios calorosos no lançamento como uma vitrine inteligente e viciante para o apelo de quebra-cabeças portáteis do Game Boy.",
+  "release_date": "1989-11-24",
+  "sources": "Libretro DB",
+  "story_en": "Created by Atlus and originally released in Japan as Puzzle Boy in 1989 before reaching Western audiences in 1990, Kwirk puts players in control of a chilled-out tomato navigating single-screen labyrinths. By pushing blocks into pits and rotating revolving doors, players clear paths across 30 floors to reach the exit.",
+  "story_pt": "Criado pela Atlus e lançado originalmente no Japão como Puzzle Boy em 1989 antes de chegar ao Ocidente em 1990, Kwirk coloca o jogador no controle de um tomate descolado em labirintos de tela única. Empurrando blocos em buracos e girando portas giratórias, é preciso abrir caminho por 30 andares até a saída.",
+  "trivia_en": "Kwirk was one of Atlus's earliest releases in North America, predating the company's fame for Persona and Shin Megami Tensei by years.",
+  "trivia_pt": "Kwirk foi um dos primeiros lançamentos da Atlus na América do Norte, anos antes de o estúdio ficar famoso por Persona e Shin Megami Tensei.",
+  "x_to_y": [
+    {
+      "game": "Boxxle",
+      "reason_en": "Another early Game Boy block-pushing puzzle staple with tight logic stages.",
+      "reason_pt": "Outro clássico inicial de empurrar blocos no Game Boy com fases de lógica bem ajustadas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Amazing Tater",
+      "reason_en": "Atlus's direct follow-up starring Kwirk's spud companion in the same puzzle engine.",
+      "reason_pt": "A sequência direta da Atlus estrelada pelo amigo batata de Kwirk usando a mesma mecânica.",
+      "type": "series"
+    }
+  ],
+  "year": "1989",
+  "title": "Kwirk - He's A-maze-ing!",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

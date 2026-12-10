@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Action",
+  "hook_en": "Guide Spider-Man, Wolverine, Cyclops, Storm, and Gambit out of Arcade's lethal Murderworld amusement park.",
+  "hook_pt": "Guie Homem-Aranha, Wolverine, Ciclope, Tempestade e Gambit para fora do letal parque de diversões de Arcade.",
+  "id": "snes_spider_man_x_men_arcade_s_revenge",
+  "player_en": "SNES veterans still talk about Tim Follin's astonishingly funky soundtrack—often rated far higher than the brutal, unforgiving trap-filled stages.",
+  "player_pt": "Veteranos do SNES ainda comentam a trilha sonora surpreendentemente vibrante de Tim Follin — muitas vezes mais celebrada do que as fases implacáveis cheias de armadilhas.",
+  "pub": "LJN",
+  "reception_en": "Critics praised the distinct character roster and standout music from Tim and Geoff Follin, while panning sluggish controls, cheap instant-death hazards, and lack of continues or passwords.",
+  "reception_pt": "A crítica elogiou o elenco variado de heróis e a música marcante de Tim e Geoff Follin, mas criticou os controles pesados, mortes súbitas injustas e a falta de senhas ou continues suficientes.",
+  "sources": "Libretro DB",
+  "story_en": "Created by British studio Software Creations and published by LJN, Spider-Man and the X-Men in Arcade's Revenge forces five Marvel heroes to survive tailored death traps in Murderworld. After Spider-Man completes an opening rooftop stage, players tackle two levels each as Wolverine, Storm, Cyclops, and Gambit, using unique powers from optic blasts to adamantium claws and explosive cards. Every character faces custom boss fights against villains like Juggernaut, Carnage, and Apocalypse.",
+  "story_pt": "Criado pelo estúdio britânico Software Creations e publicado pela LJN, Spider-Man and the X-Men in Arcade's Revenge coloca cinco heróis da Marvel em armadilhas mortais dentro da Mundo Assassino de Arcade. Após o Homem-Aranha abrir o jogo nos telhados, o jogador enfrenta duas fases cada com Wolverine, Tempestade, Ciclope e Gambit, usando poderes únicos como rajadas ópticas e cartas explosivas. Cada herói encara chefes próprios, incluindo Fanático, Carnificina e Apocalipse.",
+  "trivia_en": "Composer Tim Follin's progressive-rock and synth-driven SNES soundtrack—especially Spider-Man's and Gambit's themes—remains legendary in chiptune circles.",
+  "trivia_pt": "A trilha sonora de Tim Follin no SNES com pegada de rock progressivo e sintetizadores — especialmente os temas do Homem-Aranha e do Gambit — é lendária na cena chiptune.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man and the X-Men in Arcade's Revenge",
+      "reason_en": "The alternate catalog listing for the exact same Software Creations Marvel crossover.",
+      "reason_pt": "A outra entrada de catálogo exatamente do mesmo crossover da Marvel feito pela Software Creations.",
+      "type": "series"
+    },
+    {
+      "game": "The Adventures of Batman & Robin",
+      "reason_en": "Delivers tough-as-nails comic-book action across varied hero-driven set pieces.",
+      "reason_pt": "Entrega ação desafiadora de quadrinhos com fases variadas e visual marcante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Spider-Man - X-Men - Arcade's Revenge",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

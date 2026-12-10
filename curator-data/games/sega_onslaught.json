@@ -1,0 +1,36 @@
+{
+  "dev": "Ballistic",
+  "genre": "Action",
+  "hook_en": "Hurl swords and boomerangs across monster-infested castles in a fierce Amiga-born dark-fantasy brawler!",
+  "hook_pt": "Arremesse espadas e bumerangues por castelos cheios de monstros nesta ação sombria vinda do Amiga!",
+  "id": "sega_onslaught",
+  "player_en": "Retro curiosity hunters note its stark, gothic European action style and relentless wave of medieval foes.",
+  "player_pt": "Caçadores de curiosidades retrô destacam seu estilo europeu gótico cru e as hordas implacáveis de inimigos medievais.",
+  "pub": "Ballistic",
+  "reception_en": "Received mixed notices on the Genesis compared to its 1989 Amiga roots, with critics noting repetitive combat and choppy scrolling despite decent dark-fantasy atmosphere.",
+  "reception_pt": "Recebeu críticas mistas no Mega Drive em comparação à origem no Amiga em 1989, com ressalvas ao combate repetitivo e rolagem travada apesar do clima sombrio.",
+  "sources": "Libretro DB",
+  "story_en": "Adapted from the 1989 Amiga and Atari ST action game and published on Genesis under Accolade's Ballistic label, Onslaught puts players in the boots of a lone warrior storming rival kingdoms. Armed with swinging swords, throwing boomerangs, and upgradeable spells, you slash through endless goblin hordes to conquer enemy castles.",
+  "story_pt": "Adaptado do jogo de ação de 1989 para Amiga e Atari ST e publicado no Mega Drive pelo selo Ballistic da Accolade, Onslaught coloca um guerreiro solitário invadindo reinos rivais. Armado com espada, bumerangues e magias evoluíveis, você abre caminho por hordas intermináveis até tomar castelos inimigos.",
+  "trivia_en": "Ballistic was Accolade's dedicated publishing label created specifically for Sega Genesis releases during the early 1990s.",
+  "trivia_pt": "Ballistic foi o selo próprio criado pela Accolade no início dos anos 90 para publicar seus jogos no Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Galahad",
+      "reason_en": "Another Amiga-born European medieval fantasy action-platformer brought to the Mega Drive.",
+      "reason_pt": "Outro título medieval europeu vindo do Amiga e convertido para o Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sword of Sodan",
+      "reason_en": "Equally infamous Amiga-to-Genesis dark-fantasy sword-swinging action adaptation.",
+      "reason_pt": "Outra adaptação célebre de fantasia sombria com espadas que migrou do Amiga para o Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Onslaught",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

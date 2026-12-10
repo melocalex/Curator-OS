@@ -1,0 +1,36 @@
+{
+  "dev": "Westwood Studios",
+  "genre": "Strategy",
+  "hook_en": "Harvest spice and command tank legions across Arrakis in the trailblazing RTS that defined a genre on 16-bit consoles.",
+  "hook_pt": "Colha especiaria e comande tanques por Arrakis no jogo pioneiro que levou a estratégia em tempo real aos 16 bits.",
+  "id": "sega_dune_the_battle_for_arrakis",
+  "player_en": "Revered by Mega Drive veterans as a miracle console port that kept base-building, voice clips, and tactical thrills intact on a gamepad.",
+  "player_pt": "Venerado pelos veteranos do Mega Drive como um milagre técnico que preservou construção de bases, falas digitalizadas e tática em tempo real no controle.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Widely acclaimed for bringing Westwood's landmark PC real-time strategy experience smoothly onto the Sega Genesis without sacrificing strategic depth.",
+  "reception_pt": "Amplamente aclamado por levar com fluidez o marco da estratégia em tempo real do PC para o Mega Drive sem sacrificar profundidade tática.",
+  "sources": "Libretro DB · Wikipedia (Dune II) · Wikipedia PT",
+  "story_en": "Adapted in 1994 from Westwood Studios' groundbreaking 1992 PC milestone Dune II: The Building of a Dynasty, Dune: The Battle for Arrakis brought modern real-time strategy to the Sega Genesis. Choosing House Atreides, Harkonnen, or Ordos, players construct bases on rocky plateaus, harvest spice while dodging giant sandworms, and crush rival strongholds.",
+  "story_pt": "Adaptado em 1994 do revolucionário Dune II de PC (1992) da Westwood Studios, Dune: The Battle for Arrakis levou a estratégia em tempo real moderna ao Mega Drive. Escolhendo entre as Casas Atreides, Harkonnen ou Ordos, o jogador constrói bases em platôs rochosos, colhe especiaria fugindo de vermes gigantes e destrói fortalezas rivais.",
+  "trivia_en": "Because the Genesis lacked a standard mouse for most players, Westwood and Virgin redesigned the command interface so a D-pad cursor snapped cleanly onto units and structures.",
+  "trivia_pt": "Como a maioria dos jogadores de Mega Drive não tinha mouse, a Westwood e a Virgin redesenharam a interface para que o cursor do direcional encaixasse com precisão em unidades e prédios.",
+  "x_to_y": [
+    {
+      "game": "Command & Conquer",
+      "reason_en": "Westwood Studios' monumental PC evolution built directly upon Dune II's blueprint.",
+      "reason_pt": "A evolução monumental da Westwood Studios construída diretamente sobre a base de Dune II.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Herzog Zwei",
+      "reason_en": "The 1989 Mega Drive action-strategy pioneer that helped inspire early real-time console tactics.",
+      "reason_pt": "O pioneiro de ação e estratégia de 1989 no Mega Drive que inspirou o gênero nos consoles.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Dune - The Battle for Arrakis",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

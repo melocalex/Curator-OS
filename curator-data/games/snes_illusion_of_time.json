@@ -1,0 +1,43 @@
+{
+  "dev": "Quintet",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Explore lost civilizations and awaken ancient powers in the European PAL edition of Quintet's poignant action-RPG classic.",
+  "hook_pt": "Explore civilizações perdidas e desperte poderes ancestrais na edição europeia do emocionante RPG de ação clássico da Quintet.",
+  "id": "snes_illusion_of_time",
+  "player_en": "European SNES players hold Illusion of Time especially dear, remembering Nintendo's localized big-box PAL edition and its hauntingly mature plot twists.",
+  "player_pt": "Jogadores europeus têm um carinho especial por Illusion of Time, lembrando da edição PAL localizada pela Nintendo e das reviravoltas maduras da trama.",
+  "pub": "Nintendo (PAL) / Enix (JP)",
+  "reception_en": "Across Europe and Australia in 1995, Illusion of Time earned glowing reviews as a must-play Super Nintendo adventure with standout music and poignant storytelling.",
+  "reception_pt": "Na Europa e na Austrália em 1995, Illusion of Time recebeu críticas entusiásticas como uma aventura indispensável do SNES pela trilha marcante e narrativa tocante.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Illusion of Gaia) · Wikipedia PT",
+  "story_en": "Released across PAL regions by Nintendo in 1995, Illusion of Time is the European localization of Quintet's celebrated action RPG Illusion of Gaia. Retaining the exact adventure of Will, Kara, and the mystical Dark Spaces, the PAL release translated the script into English, French, German, and Spanish for European players. Like its North American counterpart, it became an enduring pillar of the SNES library alongside Terranigma.",
+  "story_pt": "Lançado nos territórios PAL pela Nintendo em 1995, Illusion of Time é a versão europeia do celebrado RPG de ação Illusion of Gaia, da Quintet. Mantendo intacta a jornada de Will, Kara e dos Espaços Sombrios, a edição trouxe localizações em vários idiomas europeus e ajudou a consolidar a reputação do estúdio fora do Japão, preparando terreno para Terranigma. Assim como nos EUA, firmou-se como um dos pilares do Super Nintendo.",
+  "trivia_en": "Nintendo of Europe shipped Illusion of Time in a special oversized retail box bundled with a full-color strategy guide, mirroring its Secret of Mana and Terranigma releases.",
+  "trivia_pt": "A Nintendo da Europa vendeu Illusion of Time em uma caixa especial maior acompanhada de um guia ilustrado de estratégia, padrão usado também em Secret of Mana e Terranigma.",
+  "x_to_y": [
+    {
+      "game": "Terranigma",
+      "reason_en": "Followed Illusion of Time in PAL regions to conclude Quintet's unforgettable SNES trilogy.",
+      "reason_pt": "Sucedeu Illusion of Time na Europa para encerrar a inesquecível trilogia da Quintet no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Soul Blazer",
+      "reason_en": "Starts the Quintet action-RPG lineage with brisk dungeon crawling and world restoration.",
+      "reason_pt": "Inicia a linhagem de RPGs de ação da Quintet com masmorras ágeis e reconstrução do mundo.",
+      "type": "series"
+    },
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "reason_en": "Matches the grand sense of discovery, puzzle dungeons, and timeless 16-bit adventure.",
+      "reason_pt": "Compartilha o senso grandioso de descoberta, masmorras com enigmas e aventura atemporal 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Illusion of Time",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

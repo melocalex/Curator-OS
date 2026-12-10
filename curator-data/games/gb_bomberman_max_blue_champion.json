@@ -1,0 +1,42 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Action",
+  "hook_en": "Team up with collectible Charabom companions to blast through over 100 puzzle-packed arenas on Game Boy Color.",
+  "hook_pt": "Junte-se a companheiros Charabom colecionáveis para explodir mais de 100 arenas cheias de desafios no Game Boy Color.",
+  "id": "gb_bomberman_max_blue_champion",
+  "player_en": "Players enjoy hunting down hidden Charaboms and trading via infrared link cable to complete their fusion roster.",
+  "player_pt": "Jogadores curtem caçar Charaboms escondidos e fazer trocas pelo infravermelho para completar o catálogo de fusões.",
+  "pub": "Hudson Soft / Vatical Entertainment",
+  "reception_en": "Contemporary reviewers praised its vibrant Game Boy Color presentation and addictive dual-version creature-collecting twist on classic Bomberman.",
+  "reception_pt": "Analistas da época elogiaram o visual vibrante no Game Boy Color e o viciante toque de coleta de criaturas em duas versões sobre a base clássica de Bomberman.",
+  "sources": "Wikipedia (Bomberman Max)",
+  "story_en": "Launching alongside its sibling Red Challenger on the Game Boy Color, Bomberman Max: Blue Champion pairs traditional bomb-laying action with monster-raising mechanics clearly inspired by the Pokémon boom. Playing as Bomberman (while Red Challenger stars his rival Max), players clear single-screen missions with varied objectives, from defeating foes to lighting panels. Befriended Charaboms level up, fuse, and grant passive skills in battle.",
+  "story_pt": "Lançado ao lado do irmão Red Challenger no Game Boy Color, Bomberman Max: Blue Champion combina a ação clássica de plantar bombas com criação de monstros inspirada na febre Pokémon. No controle de Bomberman (enquanto Red Challenger traz o rival Max), o jogador cumpre missões em arenas únicas com objetivos variados. Os Charaboms aliados sobem de nível, fazem fusões e garantem habilidades passivas.",
+  "trivia_en": "The cartridge uses the Game Boy Color's built-in infrared port not only for multiplayer battles, but also to fuse Charaboms between Blue Champion and Red Challenger.",
+  "trivia_pt": "O cartucho usa a porta infravermelha do Game Boy Color não apenas para batalhas, mas também para fundir Charaboms entre Blue Champion e Red Challenger.",
+  "x_to_y": [
+    {
+      "game": "Bomberman Max: Red Challenger",
+      "reason_en": "The companion version starring rival Max with exclusive Charaboms and alternate stage routes.",
+      "reason_pt": "A versão complementar estrelada pelo rival Max, com Charaboms exclusivos e rotas alternadas.",
+      "type": "series"
+    },
+    {
+      "game": "Bomberman Max 2: Blue Advance",
+      "reason_en": "Direct Game Boy Advance sequel refining the Charabom collection and mission design.",
+      "reason_pt": "Sequência direta para Game Boy Advance que aprimora a coleta de Charaboms e o design das missões.",
+      "type": "series"
+    },
+    {
+      "game": "Pocket Bomberman",
+      "reason_en": "Another inventive portable Bomberman entry that swaps top-down mazes for side-scrolling platforming.",
+      "reason_pt": "Outro título portátil criativo da série que troca os labirintos por fases de plataforma lateral.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1999",
+  "title": "Bomberman Max - Blue Champion",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

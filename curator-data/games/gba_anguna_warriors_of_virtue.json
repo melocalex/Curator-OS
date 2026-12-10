@@ -1,0 +1,36 @@
+{
+  "dev": "Nathan Tolbert and Chris Hildenbrand",
+  "genre": "Adventure",
+  "hook_en": "Delve into monster-filled dungeons in a beloved indie GBA homebrew blending Zelda exploration with Gauntlet grit.",
+  "hook_pt": "Explore masmorras cheias de monstros em um querido jogo independente de GBA que une a exploração de Zelda à ação de Gauntlet.",
+  "id": "gba_anguna_warriors_of_virtue",
+  "player_en": "Homebrew enthusiasts celebrate Anguna for its crisp sprite work by Chris Hildenbrand, tight dungeon pacing, and impressive quality for a community project.",
+  "player_pt": "Entusiastas da cena homebrew celebram Anguna pela pixel art caprichada de Chris Hildenbrand, pelo ritmo enxuto das masmorras e pelo nível de projeto comercial.",
+  "pub": "Nathan Tolbert",
+  "reception_en": "Warmly praised across the retro homebrew community as one of the finest independently created action-adventures for the Game Boy Advance.",
+  "reception_pt": "Muito elogiado na comunidade homebrew retrô como uma das melhores aventuras de ação independentes criadas para o Game Boy Advance.",
+  "sources": "Libretro DB",
+  "story_en": "Created by programmer Nathan Tolbert and pixel artist Chris Hildenbrand, Anguna: Warriors of Virtue is a standout homebrew action-adventure built for the Game Boy Advance. Inspired by classic top-down dungeon crawlers like The Legend of Zelda and Gauntlet, players guide an imprisoned hero through five interconnected dungeons packed with puzzles, traps, and bosses. Its clean retro aesthetics and open-source spirit earned it a lasting following—and even a later Nintendo DS follow-up.",
+  "story_pt": "Criado pelo programador Nathan Tolbert e pelo pixel artist Chris Hildenbrand, Anguna: Warriors of Virtue é um dos maiores destaques independentes (homebrew) desenvolvidos para o Game Boy Advance. Inspirado em clássicos de masmorra com visão superior como The Legend of Zelda e Gauntlet, coloca um herói aprisionado para superar cinco calabouços interligados repletos de enigmas, armadilhas e chefes. O visual limpo e o espírito aberto renderam seguidores fiéis e até uma continuação posterior para Nintendo DS.",
+  "trivia_en": "Anguna was originally created as a homebrew showcase and later saw an expanded remake for the Nintendo DS and even an Atari 2600 port.",
+  "trivia_pt": "Anguna nasceu como projeto independente para GBA e mais tarde ganhou um remake ampliado no Nintendo DS e até uma versão para Atari 2600.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: The Minish Cap (GBA)",
+      "reason_en": "The premier official top-down GBA dungeon adventure with timeless pixel craft.",
+      "reason_pt": "A principal aventura oficial de masmorras com visão superior no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shining Soul II (GBA)",
+      "reason_en": "Fast-paced overhead GBA dungeon crawler loaded with loot and monsters.",
+      "reason_pt": "Dungeon crawler ágil em visão aérea no GBA repleto de saques e monstros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2008",
+  "title": "Anguna - Warriors of Virtue",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

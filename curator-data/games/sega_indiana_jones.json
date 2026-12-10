@@ -1,0 +1,36 @@
+{
+  "dev": "U.S. Gold / Sega",
+  "genre": "Action",
+  "hook_en": "Crack your bullwhip and chase ancient artifacts across perilous 16-bit stages in Indiana Jones's Sega Genesis catalog entry.",
+  "hook_pt": "Estale o chicote e dispute relíquias antigas por fases cheias de armadilhas nesta entrada de Indiana Jones no acervo de 16 bits da Sega.",
+  "id": "sega_indiana_jones",
+  "player_en": "Franchise fans revisit Sega's 16-bit Indy outings for classic whip-swinging nostalgia and iconic John Williams-inspired chiptunes.",
+  "player_pt": "Fãs da franquia revisitam os jogos de Indy no Mega Drive pela nostalgia do chicote e pelas versões em chiptune dos temas clássicos de John Williams.",
+  "pub": "U.S. Gold / Sega",
+  "reception_en": "Early-90s Sega Indy releases such as The Last Crusade and Young Indiana Jones earned mixed reviews, praised for movie themes yet criticized for stiff difficulty.",
+  "reception_pt": "Os títulos de Indiana Jones no Mega Drive, como The Last Crusade e Young Indiana Jones, tiveram recepção mista: elogios pela ambientação e ressalvas pela dificuldade rígida.",
+  "sources": "Catalog archive",
+  "story_en": "Cataloged simply as Indiana Jones in certain Mega Drive archives, this entry reflects the 16-bit action-platformer adaptations starring the famous archaeologist on Sega hardware—such as U.S. Gold's 1992 Indiana Jones and the Last Crusade or Sega's 1994 Instruments of Chaos starring Young Indiana Jones. Players battle mercenaries, dodge traps, and crack Indy's trademark bullwhip across globe-trotting levels.",
+  "story_pt": "Catalogado simplesmente como Indiana Jones em alguns acervos de Mega Drive, este registro representa as adaptações de ação e plataforma do famoso arqueólogo no console da Sega — como Indiana Jones and the Last Crusade (1992, U.S. Gold) e Instruments of Chaos starring Young Indiana Jones (1994, Sega). O jogador enfrenta mercenários, desvia de armadilhas e usa o icônico chicote por cenários ao redor do mundo.",
+  "trivia_en": "While SNES received LucasArts' acclaimed Indiana Jones' Greatest Adventures, Sega Genesis players got separate region-specific action titles based on The Last Crusade and the Young Indiana Jones TV series.",
+  "trivia_pt": "Enquanto o SNES recebeu o aclamado Indiana Jones' Greatest Adventures da LucasArts, o Mega Drive contou com títulos de ação distintos baseados em A Última Cruzada e na série de TV do Jovem Indiana Jones.",
+  "x_to_y": [
+    {
+      "game": "Indiana Jones and the Last Crusade (Mega Drive)",
+      "reason_en": "Direct 1992 Mega Drive action adaptation of the third film.",
+      "reason_pt": "Adaptação direta de ação do terceiro filme lançada em 1992 para Mega Drive.",
+      "type": "series"
+    },
+    {
+      "game": "Rick Dangerous (Amiga)",
+      "reason_en": "Classic Indy-inspired trap-filled adventure platformer.",
+      "reason_pt": "Aventura clássica de plataforma repleta de armadilhas inspirada em Indiana Jones.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Indiana Jones",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Origin Systems",
+  "genre": "Platform",
+  "hook_en": "Morph between a humanoid cyber-soldier and heavy assault vehicles across alien worlds in Origin's 16-bit action run-and-gun.",
+  "hook_pt": "Alterne entre um cibersoldado humanoide e veículos pesados de assalto em mundos alienígenas nesta ação 16 bits da Origin.",
+  "id": "snes_metal_morph",
+  "player_en": "Retro curios remember its neat mid-level transformation gimmick and soundtrack, though players often warn about stiff jumping physics and uneven difficulty.",
+  "player_pt": "Curiosos do acervo retrô lembram da transformação entre formas e da trilha sonora, mas costumam alertar sobre saltos rígidos e dificuldade desbalanceada.",
+  "pub": "FCI",
+  "reception_en": "Metal Morph drew lukewarm reviews upon release, with critics appreciating its sci-fi transformation premise while faulting awkward platforming controls and repetitive level layouts.",
+  "reception_pt": "Metal Morph teve recepção morna no lançamento, com críticos elogiando a premissa de transformação sci-fi, mas criticando controles travados de plataforma e fases repetitivas.",
+  "sources": "Libretro DB · Wikipedia (Metal Morph)",
+  "story_en": "Developed by Origin Systems and published by FCI for the SNES in 1994, Metal Morph sends a shape-shifting cybernetic warrior across hostile alien installations. Players alternate between a nimble bipedal walker and specialized vehicle modes to traverse hazards, solve basic switches, and blast robotic defenders.",
+  "story_pt": "Desenvolvido pela Origin Systems e publicado pela FCI para SNES em 1994, Metal Morph envia um guerreiro cibernético metamorfo por instalações alienígenas hostis. O jogador alterna entre a forma humanoide ágil e modos veiculares especiais para superar obstáculos e enfrentar defensores robóticos.",
+  "trivia_en": "Metal Morph was a rare console-exclusive action outing from Origin Systems, the Texas studio far better known for PC RPGs like Ultima and Wing Commander.",
+  "trivia_pt": "Metal Morph foi uma rara incursão exclusiva de console da Origin Systems, estúdio texano muito mais famoso por RPGs de PC como Ultima e Wing Commander.",
+  "x_to_y": [
+    {
+      "game": "Turrican",
+      "reason_en": "Combines armed sci-fi platforming with rolling/morphing exploration mechanics.",
+      "reason_pt": "Combina ação e plataforma sci-fi armada com mecânica de transformação para explorar fases.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Turrican",
+      "reason_en": "Offers tighter 16-bit run-and-gun action with sleek alien environments.",
+      "reason_pt": "Entrega tiroteio e plataforma 16 bits mais polidos em cenários alienígenas vibrantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "X-Kaliber 2097",
+      "reason_en": "Another mid-90s SNES cyber-action platformer with distinctive industrial style.",
+      "reason_pt": "Outro jogo de ação cibernética dos anos 90 no SNES com estética industrial marcante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Metal Morph",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

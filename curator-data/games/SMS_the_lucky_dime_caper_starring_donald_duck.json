@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action / Platformer",
+  "hook_en": "Swing Donald's trusty mallet across forests, pyramids, and polar ice to recover Scrooge's Lucky Dime from Magica De Spell!",
+  "hook_pt": "Balance a marreta do Pato Donald por florestas, pirâmides e gelo polar para recuperar a Moeda Número Um das mãos da Maga Patalójika!",
+  "id": "SMS_the_lucky_dime_caper_starring_donald_duck",
+  "player_en": "Fans cherish its bright globe-trotting levels and catchy tunes, remembering it as a brisk, slightly tougher cousin to Castle of Illusion.",
+  "player_pt": "Fãs guardam com carinho as fases ao redor do mundo e as músicas cativantes, lembrando dele como um primo um pouco mais difícil de Castle of Illusion.",
+  "pub": "Sega",
+  "reception_en": "Praised in 1991 for sparkling 8-bit Disney visuals, varied level themes, and snappy platforming that stood out in Sega's holiday lineup.",
+  "reception_pt": "Elogiado em 1991 pelos gráficos vibrantes da Disney nos 8-bits, temas variados e jogabilidade ágil que brilhou no catálogo da Sega.",
+  "sources": "Wikipedia (The Lucky Dime Caper Starring Donald Duck)",
+  "story_en": "Published by Sega in 1991 for the Master System and Game Gear, The Lucky Dime Caper sends Donald Duck around the world after Magica De Spell steals Uncle Scrooge's Number One Dime and kidnaps Huey, Dewey, and Louie. Armed with a wooden hammer and throwing discs, Donald battles through American woods, Mexican pyramids, and snowy peaks.",
+  "story_pt": "Publicado pela Sega em 1991 para Master System e Game Gear, The Lucky Dime Caper manda o Pato Donald dar a volta ao mundo depois que a Maga Patalójika rouba a Moeda Número Um e sequestra Huguinho, Zezinho e Luisinho. Armado com uma marreta e discos de arremesso, Donald atravessa florestas, pirâmides e montanhas geladas.",
+  "trivia_en": "Collecting gold stars temporarily transforms Donald into an invincible, fast-spinning cyclone that sweeps enemies right off the screen!",
+  "trivia_pt": "Coletar estrelas douradas transforma Donald temporariamente em um ciclone invencível que varre qualquer inimigo da tela!",
+  "x_to_y": [
+    {
+      "game": "Deep Duck Trouble Starring Donald Duck (SMS)",
+      "reason_en": "Donald's sleek 1993 sequel with upgraded animations, chili-pepper boosts, and smoother pacing.",
+      "reason_pt": "A sequência de 1993 estrelada pelo Donald, com animações ainda melhores e ritmo mais suave.",
+      "type": "series"
+    },
+    {
+      "game": "Castle of Illusion Starring Mickey Mouse (SMS)",
+      "reason_en": "Sega's 8-bit Disney flagship sharing the same magical charm and tight platforming polish.",
+      "reason_pt": "O clássico Disney da Sega nos 8-bits que divide o mesmo encanto e cuidado na jogabilidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "The Lucky Dime Caper Starring Donald Duck",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

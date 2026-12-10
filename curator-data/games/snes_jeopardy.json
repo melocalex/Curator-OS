@@ -1,0 +1,43 @@
+{
+  "dev": "Imagineering",
+  "genre": "Educational / Quiz",
+  "hook_en": "Step up to the podium, buzz in fast, and phrase every trivia answer as a question in America's classic TV quiz!",
+  "hook_pt": "Suba ao pódio, aperte o botão rápido e responda tudo em forma de pergunta no clássico programa de TV americano!",
+  "id": "snes_jeopardy",
+  "player_en": "Couch trivia fans enjoy it as a nostalgic party game, though typing answers letter-by-letter on a SNES controller demands patience.",
+  "player_pt": "Fãs de jogos de perguntas curtem a nostalgia em grupo, embora digitar respostas letra por letra no controle do SNES exija paciência.",
+  "pub": "GameTek",
+  "reception_en": "Critics recognized it as a faithful translation of the long-running television game show, while pointing out that the manual letter-entry interface slowed down the pace compared to the broadcast.",
+  "reception_pt": "A crítica considerou o título uma adaptação fiel do famoso programa de televisão, mas apontou que a digitação manual de respostas deixava o ritmo bem mais lento que o da TV.",
+  "release_date": "1992",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Imagineering and published by GameTek in 1992, Jeopardy! brought the iconic television quiz show to the Super Nintendo. Up to three human or CPU contestants pick categories, wager dollar amounts, and enter answers via an on-screen keyboard across Jeopardy!, Double Jeopardy!, and Final Jeopardy! rounds.",
+  "story_pt": "Desenvolvido pela Imagineering e publicado pela GameTek em 1992, Jeopardy! levou o famoso programa de perguntas e respostas para o Super Nintendo. Até três jogadores humanos ou controlados pelo console escolhem categorias, fazem apostas e digitam respostas pelo teclado na tela nas rodadas clássicas do show.",
+  "trivia_en": "The game uses forgiving spell-checking logic so minor typos in typed responses are still accepted as correct answers.",
+  "trivia_pt": "O jogo conta com um corretor tolerante que aceita pequenos erros de digitação nas respostas dos jogadores.",
+  "x_to_y": [
+    {
+      "game": "Jeopardy! - Deluxe Edition",
+      "reason_en": "Expands the SNES quiz formula with thousands of fresh clues and refined presentation.",
+      "reason_pt": "Expande a fórmula do quiz no SNES com milhares de novas pistas e apresentação aprimorada.",
+      "type": "series"
+    },
+    {
+      "game": "Wheel of Fortune",
+      "reason_en": "Another GameTek adaptation of a classic American TV game show on the SNES.",
+      "reason_pt": "Outra adaptação da GameTek de um clássico programa de auditório americano para o SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Family Feud",
+      "reason_en": "Brings multiplayer couch trivia and TV game-show energy to the Super Nintendo.",
+      "reason_pt": "Traz a mesma energia de programa de TV e disputa de perguntas em grupo para o SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Jeopardy!",
+  "platform": "snes",
+  "players": "3",
+  "llm_model": "gemini-3-flash"
+}

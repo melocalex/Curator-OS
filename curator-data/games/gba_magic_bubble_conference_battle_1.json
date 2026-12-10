@@ -1,0 +1,36 @@
+{
+  "dev": "Sonic Team",
+  "genre": "Puzzle",
+  "hook_en": "Match colorful Puyo blobs, build towering chains, and outlast quirky rivals in Sega's vibrant GBA puzzle debut.",
+  "hook_pt": "Combine Puyo coloridos, monte correntes gigantescas e derrote rivais excêntricos na vibrante estreia da série no GBA.",
+  "id": "gba_magic_bubble_conference_battle_1",
+  "player_en": "Puzzle enthusiasts praise its snappy controls, generous four-player single-cartridge link support, and classic pre-Fever ruleset.",
+  "player_pt": "Entusiastas de quebra-cabeça elogiam os controles precisos, o suporte a quatro jogadores com um único cartucho e as regras clássicas da fase pré-Fever.",
+  "pub": "Sega",
+  "reception_en": "Well received upon release for faithfully translating fast-paced arcade Puyo Puyo head-to-head battles onto Nintendo's handheld.",
+  "reception_pt": "Bem recebido no lançamento por adaptar com fidelidade as disputas frenéticas de fliperama de Puyo Puyo para o portátil da Nintendo.",
+  "sources": "Catalog Title Mapping (Puyo Pop / Minna de Puyo Puyo)",
+  "story_en": "Known in Chinese catalog translations as \"Magic Bubble Conference Battle 1,\" this entry represents Puyo Pop (Minna de Puyo Puyo), developed by Sonic Team and published by Sega in 2001. It was the first Puyo Puyo installment on the Game Boy Advance and marked Sega's early third-party push onto Nintendo hardware. Players clear falling colored Puyos in groups of four while triggering chain reactions that dump nuisance garbage onto opponents.",
+  "story_pt": "Conhecido em traduções chinesas de catálogo como \"Magic Bubble Conference Battle 1\", este título corresponde a Puyo Pop (Minna de Puyo Puyo), desenvolvido pela Sonic Team e publicado pela Sega em 2001. Foi o primeiro capítulo da franquia Puyo Puyo no Game Boy Advance e marcou a chegada inicial da Sega como produtora em consoles da Nintendo. Os jogadores agrupam gelatinas coloridas em quartetos para disparar reações em cadeia e enviar blocos de ataque aos adversários.",
+  "trivia_en": "The GBA version introduced a dedicated story quest mode where Arle travels across different areas challenging characters to puzzle duels.",
+  "trivia_pt": "A versão de GBA trouxe um modo história dedicado em que Arle percorre diversas áreas desafiando personagens em duelos de quebra-cabeça.",
+  "x_to_y": [
+    {
+      "game": "Puyo Pop Fever",
+      "reason_en": "The follow-up GBA entry introducing the Fever mode mechanic and a fresh cast of challengers.",
+      "reason_pt": "A sequência no GBA que introduz a mecânica do modo Fever e um novo elenco de desafiantes.",
+      "type": "series"
+    },
+    {
+      "game": "Super Puzzle Fighter II Turbo",
+      "reason_en": "Shares the same addictive competitive block-dropping chain formula with Capcom characters.",
+      "reason_pt": "Compartilha a mesma fórmula viciante de blocos competitivos e combos em cadeia com personagens da Capcom.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Magic Bubble Conference Battle 1",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

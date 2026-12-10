@@ -1,0 +1,36 @@
+{
+  "dev": "Yuki Enterprise",
+  "genre": "Board Game / Shogi",
+  "hook_en": "Challenge a sharp AI in classic Japanese chess endorsed by Grandmaster Kazuo Morita on the GBA.",
+  "hook_pt": "Desafie uma inteligência artificial afiada no tradicional xadrez japonês endossado pelo mestre Kazuo Morita no GBA.",
+  "id": "gba_morita_will_play_chess",
+  "player_en": "Shogi enthusiasts value its clean board readability, adjustable AI strengths, and portable match-saving convenience.",
+  "player_pt": "Entusiastas de shogi valorizam a leitura limpa do tabuleiro, os níveis ajustáveis de inteligência artificial e a praticidade de salvar partidas no portátil.",
+  "pub": "Hudson Soft",
+  "reception_en": "A respected Japan-exclusive board-game utility on GBA, continuing a long-running shogi line admired for reliable AI play.",
+  "reception_pt": "Um respeitado título japonês de tabuleiro no GBA, dando sequência a uma longeva linha de shogi admirada pela qualidade da IA.",
+  "sources": "Catalog Title Mapping (Morita Shogi Advance)",
+  "story_en": "Translated literally in ROM databases as \"Morita will play chess,\" this entry corresponds to Morita Shogi Advance, developed by Yuki Enterprise and published by Hudson Soft in 2003. Named after respected Japanese shogi programmer Kazuo Morita, the series had been a staple on Nintendo consoles since the Famicom and Super Famicom. The GBA edition offers crisp tabletop graphics, multiple difficulty levels, and study tools for portable shogi matches.",
+  "story_pt": "Traduzido literalmente em bancos de ROMs como \"Morita will play chess\", este título corresponde a Morita Shogi Advance, desenvolvido pela Yuki Enterprise e publicado pela Hudson Soft em 2003. Batizada em homenagem ao respeitado programador japonês Kazuo Morita, a série marcou presença nos consoles da Nintendo desde o Famicom e o Super Famicom. A edição de GBA traz tabuleiro nítido, vários níveis de desafio e recursos de estudo para partidas portáteis de shogi.",
+  "trivia_en": "Kazuo Morita's original shogi engine became famous in the 1980s and 1990s for powering some of the strongest consumer chess/shogi programs in Japan.",
+  "trivia_pt": "O motor original de Kazuo Morita ficou famoso nos anos 1980 e 1990 por equipar alguns dos programas de shogi mais fortes disponíveis ao público no Japão.",
+  "x_to_y": [
+    {
+      "game": "Saikyo Habu Shogi / Shogi Advance titles",
+      "reason_en": "Fellow Japan-exclusive portable shogi sims built for serious tabletop practice on the go.",
+      "reason_pt": "Outros simuladores japoneses portáteis de shogi feitos para prática séria em qualquer lugar.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Clubhouse Games (Nintendo DS)",
+      "reason_en": "Offers an approachable gateway to shogi alongside dozens of classic board games on Nintendo's next handheld.",
+      "reason_pt": "Oferece uma porta de entrada acessível ao shogi junto a dezenas de jogos de mesa no portátil seguinte da Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Morita will play chess",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

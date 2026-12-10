@@ -1,0 +1,37 @@
+{
+  "dev": "Crawfish Interactive / 369 Interactive",
+  "genre": "Shooter / First-Person Shooter",
+  "hook_en": "Step into espionage gunplay as FBI agent Ecks or rogue operative Sever in an unexpectedly fierce early GBA FPS.",
+  "hook_pt": "Entre em tiroteios de espionagem como o agente Ecks ou a espiã Sever neste surpreendente jogo de tiro em primeira pessoa do GBA.",
+  "id": "gba_ecks_vs_sever",
+  "player_en": "Handheld FPS fans respect it as a technical showcase for 2001 GBA hardware, praising its two distinct campaigns and smooth corridors.",
+  "player_pt": "Fãs de FPS portáteis o respeitam como uma vitrine técnica do GBA em 2001, elogiando as duas campanhas distintas e corredores fluidos.",
+  "pub": "BAM! Entertainment",
+  "reception_en": "Ecks vs. Sever earned positive reviews on launch, remarkably outshining the 2002 film it was tied to and proving viable FPS action on GBA.",
+  "reception_pt": "Ecks vs. Sever recebeu críticas positivas no lançamento, superando com folga a recepção do filme de 2002 e provando que FPS funcionava bem no GBA.",
+  "release_date": "2001-11-29",
+  "sources": "Libretro DB · Wikipedia (Ecks vs. Sever)",
+  "story_en": "Developed by Crawfish Interactive (with 369 Interactive credited in database records) and published by BAM! Entertainment in November 2001, Ecks vs. Sever was built around an early draft of the 2002 movie Ballistic: Ecks vs. Sever. Offering separate campaigns for both rivals, it delivers fast pseudo-3D raycasting firefights and stealth missions on GBA.",
+  "story_pt": "Desenvolvido pela Crawfish Interactive (com créditos também ligados à 369 Interactive) e publicado pela BAM! Entertainment em novembro de 2001, Ecks vs. Sever baseou-se em um roteiro inicial do filme de 2002. Trazendo campanhas separadas para ambos os rivais, entrega tiroteios velozes em raycasting e missões de espionagem no GBA.",
+  "trivia_en": "Ecks vs. Sever actually hit shelves nearly a full year before the theatrical film, and its sequel Ballistic: Ecks vs. Sever followed the final movie script much more closely.",
+  "trivia_pt": "Ecks vs. Sever chegou às lojas quase um ano antes do filme nos cinemas, enquanto sua sequência, Ballistic: Ecks vs. Sever, seguiu o roteiro final com mais fidelidade.",
+  "x_to_y": [
+    {
+      "game": "Ballistic: Ecks vs. Sever",
+      "reason_en": "The 2002 GBA sequel upgrading the engine, weapons, and fidelity to the finished film.",
+      "reason_pt": "A sequência de 2002 no GBA que aprimora o motor gráfico, armas e fidelidade ao longa.",
+      "type": "series"
+    },
+    {
+      "game": "Duke Nukem Advance",
+      "reason_en": "Fellow technical GBA FPS triumph offering fast movement and crisp indoor shooting.",
+      "reason_pt": "Outro triunfo técnico dos FPS no GBA com movimentação veloz e tiroteios ágeis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Ecks vs Sever",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

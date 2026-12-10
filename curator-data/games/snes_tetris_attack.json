@@ -1,0 +1,42 @@
+{
+  "dev": "Intelligent Systems",
+  "genre": "Puzzle",
+  "hook_en": "Swap rising pastel blocks at breakneck speed alongside Yoshi and friends in one of the greatest 16-bit puzzle games ever made.",
+  "hook_pt": "Troque blocos coloridos em ritmo frenético ao lado de Yoshi e companhia em um dos maiores jogos de quebra-cabeça da era 16 bits.",
+  "id": "snes_tetris_attack",
+  "player_en": "Puzzle communities revere its blistering skill ceiling, chain-combo depth, and endlessly addictive local versus battles.",
+  "player_pt": "Comunidades de puzzle reverenciam seu teto técnico altíssimo, a profundidade dos combos em cadeia e as partidas locais viciantes contra amigos.",
+  "pub": "Nintendo",
+  "reception_en": "Universally acclaimed as a high-water mark for action puzzles on the SNES, praised for turning simple block-swapping into an intense test of reflexes and planning.",
+  "reception_pt": "Universalmente aclamado como um dos ápices dos puzzles de ação no SNES, elogiado por transformar trocas simples de blocos em um teste intenso de reflexo e planejamento.",
+  "sources": "Libretro DB · Wikipedia (Tetris Attack) · Wikipedia PT",
+  "story_en": "Originally released in Japan in 1995 as Panel de Pon with fairy characters, Intelligent Systems' fast-paced puzzler was re-themed with Yoshi's Island characters and launched worldwide in 1996 as Tetris Attack. Players use a two-tile cursor to swap horizontally adjacent blocks as a stack rises relentlessly, chaining three-in-a-row clears to drop garbage blocks on opponents. Despite bearing the Tetris name for Western marketing, it plays completely differently and launched the enduring Puzzle League series.",
+  "story_pt": "Lançado originalmente no Japão em 1995 como Panel de Pon com fadas mágicas, o quebra-cabeça veloz da Intelligent Systems foi adaptado no Ocidente com personagens de Yoshi's Island e lançado em 1996 como Tetris Attack. O jogador move um cursor duplo para trocar blocos vizinhos enquanto a pilha sobe sem parar, encadeando combinações de três peças para enviar lixo à tela do adversário. Apesar do nome Tetris no Ocidente, tem mecânica própria e deu origem à duradoura série Puzzle League.",
+  "trivia_en": "Tetris co-creator Henk Rogers later admitted that licensing the Tetris name for Panel de Pon was an unusual fit, as the game had nothing to do with falling tetrominoes.",
+  "trivia_pt": "Henk Rogers, ligado ao licenciamento de Tetris, admitiu depois que usar o nome da marca em Panel de Pon foi uma escolha curiosa, já que o jogo não tinha peças tetromino caindo.",
+  "x_to_y": [
+    {
+      "game": "Tetris & Dr. Mario",
+      "reason_en": "Another essential SNES competitive puzzler built for marathon two-player sessions.",
+      "reason_pt": "Outro clássico indispensável de puzzle competitivo no SNES para sessões em dupla.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kirby's Avalanche",
+      "reason_en": "Delivers equally fierce chain-combo garbage attacks with Nintendo mascot charm.",
+      "reason_pt": "Entrega ataques ferozes com combos em cadeia e carisma dos mascotes da Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wario's Woods",
+      "reason_en": "Another inventive Nintendo action-puzzler rewarding quick hands and spatial foresight.",
+      "reason_pt": "Outro puzzle de ação criativo da Nintendo que recompensa agilidade e raciocínio rápido.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Tetris Attack",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

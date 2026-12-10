@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Simulation",
+  "hook_en": "Pilot a global airline from 1955 props to 2020 supersonic jets while navigating oil shocks and world events in Koei's finest biz sim.",
+  "hook_pt": "Comande uma companhia aérea de 1955 até jatos supersônicos de 2020, driblando crises do petróleo neste clássico de gestão da Koei.",
+  "id": "snes_aerobiz_supersonic",
+  "player_en": "Often hailed by SNES simulation fans as the definitive entry in the series, prized for its historical scenarios and refined interface.",
+  "player_pt": "Frequentemente aclamado por fãs de simulação no SNES como o auge da série, valorizado pelos cenários históricos e interface refinada.",
+  "pub": "Koei",
+  "reception_en": "Critics applauded the broader timeline, expanded plane roster, and deeper economic events that improved upon the original Aerobiz.",
+  "reception_pt": "Críticos elogiaram a linha do tempo ampliada, a frota maior de aviões e os eventos econômicos mais ricos que aprimoraram o primeiro Aerobiz.",
+  "sources": "Libretro DB; Wikipedia (Aerobiz Supersonic)",
+  "story_en": "Known in Japan as Air Management II, Aerobiz Supersonic arrived on the Super NES in North America in August 1994. Spanning four distinct scenarios between 1955 and 2020, it challenges aspiring moguls to adapt to shifting global demand, Cold War politics, and new supersonic aviation technology.",
+  "story_pt": "Conhecido no Japão como Air Management II, Aerobiz Supersonic chegou ao Super NES na América do Norte em agosto de 1994. Cobrindo quatro cenários distintos entre 1955 e 2020, o jogo desafia magnatas a se adaptar a demandas globais, tensões da Guerra Fria e à aviação supersônica.",
+  "trivia_en": "Its fourth scenario, set in the then-future years 2000–2020, imagines next-generation supersonic airliners alongside shifting geopolitical trade hubs.",
+  "trivia_pt": "Seu quarto cenário, ambientado no então futuro entre 2000 e 2020, imagina aviões supersônicos de nova geração e novos polos econômicos.",
+  "x_to_y": [
+    {
+      "game": "Aerobiz",
+      "reason_en": "The 1993 original that established Koei's airline boardroom formula on SNES.",
+      "reason_pt": "O original de 1993 que estabeleceu a fórmula de gestão aérea da Koei no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "SimCity (SNES)",
+      "reason_en": "Deep 16-bit management planning with relaxing music and long-term economic strategy.",
+      "reason_pt": "Simulação de gestão profunda em 16 bits com trilha envolvente e planejamento de longo prazo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Aerobiz Supersonic",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

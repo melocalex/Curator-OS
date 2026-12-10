@@ -1,0 +1,36 @@
+{
+  "dev": "Cyclone System",
+  "genre": "Action / Adventure",
+  "hook_en": "Shift effortlessly between human warrior and mythical centaur, merman, or gargoyle forms to crush dark legions in Taito's 1991 fantasy quest.",
+  "hook_pt": "Transforme-se entre guerreiro humano, centauro, tritão e gárgula para esmagar legiões das trevas nesta aventura fantástica da Taito de 1991.",
+  "id": "sega_saint_sword",
+  "player_en": "Cult Mega Drive fans praise its wild animal-transformation gimmick, branching stages, and dramatic dark-fantasy atmosphere.",
+  "player_pt": "Fãs cult do Mega Drive elogiam a mecânica criativa de transformações míticas, os estágios selecionáveis e o clima épico de fantasia sombria.",
+  "pub": "Taito",
+  "reception_en": "Received modest contemporary reviews in 1991 for basic slash-and-jump mechanics and uneven visuals, though its beast-morphing powers earned a devoted niche following.",
+  "reception_pt": "Teve recepção moderada da crítica em 1991 pelo combate simples e visuais irregulares, mas suas transformações em criaturas mitológicas conquistaram um público fiel.",
+  "sources": "Libretro DB · Wikipedia (Saint Sword)",
+  "story_en": "Developed by Cyclone System and published by Taito in 1991 for the Sega Genesis and Mega Drive, Saint Sword follows young knight Macress battling to reclaim the ancient kingdom of Shildia from Gorgon's cult. Instead of relying solely on his blade, Macress absorbs mystical power-ups to morph into a swift centaur, an underwater merman, or a winged gargoyle capable of soaring over hazards. Players can even choose their stage order across a conquered world map.",
+  "story_pt": "Desenvolvido pela Cyclone System e publicado pela Taito em 1991 para o Mega Drive, Saint Sword acompanha o jovem cavaleiro Macress na missão de libertar o reino de Shildia do culto de Górgon. Além dos golpes de espada, Macress absorve poderes místicos para se transformar em centauro veloz, tritão aquático ou gárgula alada capaz de sobrevoar armadilhas. O jogador ainda pode escolher a ordem das fases pelo mapa dominado.",
+  "trivia_en": "The game shares unmistakable thematic DNA with Altered Beast, swapping ancient Greek arcade brawling for stage-by-stage action-adventure exploration.",
+  "trivia_pt": "O jogo compartilha forte parentesco temático com Altered Beast, trocando a pancadaria arcade da Grécia Antiga por fases de aventura e exploração.",
+  "x_to_y": [
+    {
+      "game": "Altered Beast",
+      "reason_en": "Shares the iconic Sega hook of morphing into mythical beasts mid-battle.",
+      "reason_pt": "Compartilha a icônica ideia de se transformar em feras mitológicas em pleno combate.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cadash",
+      "reason_en": "Blends Taito's fantasy hack-and-slash combat with light adventure progression.",
+      "reason_pt": "Mistura combate de espada e fantasia da Taito com progressão leve de aventura.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Saint Sword",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Platform",
+  "hook_en": "Outrun a rampaging T-Rex in a speeding park Jeep and survive Isla Nublar's raptor-infested ruins as Dr. Alan Grant.",
+  "hook_pt": "Fuja de um T-Rex furioso em um jipe da ilha e sobreviva às ruínas cheias de velociraptores com o Dr. Alan Grant.",
+  "id": "SMS_jurassic_park",
+  "player_en": "Fans praise it as a surprisingly strong 8-bit original—combining thrilling Jeep chases with snappy platforming completely separate from the Genesis release.",
+  "player_pt": "Fãs elogiam como um jogo 8-bits próprio surpreendentemente bom—unindo perseguições de jipe eletrizantes e plataforma ágil distinto do Mega Drive.",
+  "pub": "Sega",
+  "reception_en": "Well received upon release for capturing Spielberg's blockbuster suspense on 8-bit hardware with varied stages and menacing dinosaur bosses.",
+  "reception_pt": "Bem recebido no lançamento por capturar o suspense do filme nos 8-bits, com fases variadas e chefes dinossauros intimidantes.",
+  "sources": "Libretro DB",
+  "story_en": "Released by Sega in 1993 exclusively for Master System and Game Gear, this 8-bit Jurassic Park takes a completely different route from its 16-bit Genesis cousin. Each island zone begins with an intense Jeep driving segment dodging boulders and pursuing dinos before switching to Dr. Alan Grant leaping through jungles, power stations, and visitor centers.",
+  "story_pt": "Lançado pela Sega em 1993 exclusivamente para Master System e Game Gear, este Jurassic Park de 8-bits segue um caminho próprio, totalmente diferente da versão de Mega Drive. Cada área da ilha começa com uma corrida tensa de jipe desviando de obstáculos antes de passar ao Dr. Alan Grant enfrentando dinossauros em selvas e usinas.",
+  "trivia_en": "You can choose the order you tackle the island's zones from an overhead map—and even pick up different ammo types from park crates!",
+  "trivia_pt": "É possível escolher a ordem das zonas da ilha pelo mapa aéreo e coletar diferentes tipos de munição em caixas espalhadas pelo parque!",
+  "x_to_y": [
+    {
+      "game": "The Jungle Book (SMS)",
+      "reason_en": "Shares lively 1993–94 Master System jungle platforming packed with agile jumps and wild bosses.",
+      "reason_pt": "Compartilha a plataforma ágil de selva no Master System, cheia de saltos e chefes selvagens.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Batman Returns (SMS)",
+      "reason_en": "Another tailored 1993 Sega 8-bit blockbuster tie-in far better than a stripped-down port.",
+      "reason_pt": "Outra adaptação cinematográfica de 1993 feita sob medida para os 8-bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Jurassic Park",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

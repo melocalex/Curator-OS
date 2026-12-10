@@ -1,0 +1,42 @@
+{
+  "dev": "Technos Japan",
+  "genre": "Beat'em Up",
+  "hook_en": "A fierce, fast-paced Game Boy street brawler with a secret Kunio-kun identity under the hood.",
+  "hook_pt": "Um beat 'em up intenso e veloz no Game Boy que esconde uma identidade secreta da série Kunio-kun por baixo dos panos.",
+  "id": "gb_double_dragon_ii",
+  "player_en": "Beat 'em up fans adore its punchier hit detection and special moves, noting it plays far better than a standard down-port.",
+  "player_pt": "Fãs de luta de rua adoram o impacto mais firme dos golpes e os ataques especiais, destacando que joga muito melhor que um port comum.",
+  "pub": "Acclaim",
+  "reception_en": "Praised at the time as a sharper, tougher handheld brawler than the first Game Boy Double Dragon, with strong sprite size and crisp combat.",
+  "reception_pt": "Elogiado na época como um jogo de pancadaria portátil mais afiado e desafiador que o primeiro Double Dragon de Game Boy, com sprites grandes e combate firme.",
+  "sources": "Libretro DB · Wikipedia (Double Dragon II: The Revenge) · Curated Retro Knowledge",
+  "story_en": "Published in the West by Acclaim in 1991, the Game Boy edition of Double Dragon II is not a port of Technos Japan's 1988 arcade sequel at all. Instead, Technos and Acclaim localized Nekketsu Kouha Kunio-kun: Bangai Ranto Hen—a Japan-only Kunio-kun brawler—by swapping sprites and story to star Billy and Jimmy Lee avenging Marian. Because it was engineered from the ground up as a handheld Kunio-kun fighter, it delivers responsive throws, running attacks, and gritty street stages.",
+  "story_pt": "Publicado no Ocidente pela Acclaim em 1991, o Double Dragon II de Game Boy não é uma conversão da sequência de arcade de 1988 da Technos Japan. Na verdade, trata-se da localização ocidental de Nekketsu Kouha Kunio-kun: Bangai Ranto Hen — um título japonês de Kunio-kun —, com sprites e história adaptados para Billy e Jimmy Lee. Por ter sido criado do zero para o portátil, oferece arremessos ágeis e combate de rua muito responsivo.",
+  "trivia_en": "This is the only Double Dragon sequel that secretly began life in Japan as a Kunio-kun game—bringing the two iconic Technos franchises full circle.",
+  "trivia_pt": "Este é o único capítulo de Double Dragon que nasceu secretamente no Japão como um jogo da série Kunio-kun — fechando o ciclo entre as duas franquias da Technos.",
+  "x_to_y": [
+    {
+      "game": "Double Dragon (GB)",
+      "reason_en": "The 1990 Game Boy original adapting the classic arcade Black Warriors storyline.",
+      "reason_pt": "O original de 1990 no Game Boy adaptando a trama clássica dos Black Warriors do arcade.",
+      "type": "series"
+    },
+    {
+      "game": "Double Dragon II: The Revenge (NES)",
+      "reason_en": "The acclaimed 8-bit console version of the true 1988 arcade sequel with two-player co-op.",
+      "reason_pt": "A aclamada versão de console de 8 bits da verdadeira sequência de arcade de 1988, com modo cooperativo.",
+      "type": "series"
+    },
+    {
+      "game": "River City Ransom",
+      "reason_en": "Explore the Kunio-kun lineage that secretly powers the Game Boy Double Dragon II's brisk brawling.",
+      "reason_pt": "Explore a linhagem de Kunio-kun que secretamente alimenta o combate ágil deste Double Dragon II portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Double Dragon II",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

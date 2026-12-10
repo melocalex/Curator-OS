@@ -1,0 +1,36 @@
+{
+  "dev": "Torus Games",
+  "genre": "Adventure",
+  "hook_en": "Uncover a world ruled by intelligent apes as astronaut Ulysses in this 2D handheld sci-fi action-adventure.",
+  "hook_pt": "Explore um mundo dominado por símios inteligentes na pele do astronauta Ulisses nesta aventura de ficção científica em 2D.",
+  "id": "gba_planet_of_the_apes",
+  "player_en": "Retro explorers note the GBA edition's atmospheric sprite work and stealth-platform pacing compared to its clumsier 3D home-console sibling.",
+  "player_pt": "Exploradores retrô destacam os sprites atmosféricos e o ritmo de plataforma e furtividade do GBA frente à versão 3D mais travada dos consoles.",
+  "pub": "Ubisoft",
+  "reception_en": "Critics gave the game mixed-to-negative marks overall, though the 2D handheld version by Torus Games was often viewed as more playable than the 3D ports.",
+  "reception_pt": "Recebeu avaliações entre mistas e negativas no geral, embora a versão 2D portátil da Torus Games tenha sido vista como mais jogável que as edições 3D.",
+  "sources": "Libretro DB · Wikipedia (Planet of the Apes (video game)) · Wikipedia PT",
+  "story_en": "Released in 2001 to coincide with the reboot film, Planet of the Apes was the franchise's very first video game, drawing its story from Pierre Boulle's 1963 novel and the 1968 movie. While Visiware developed the PC and PlayStation editions, Australian studio Torus Games crafted this distinct 2D side-scrolling adventure for GBA and Game Boy Color.",
+  "story_pt": "Lançado em 2001 junto ao filme daquele ano, Planet of the Apes foi o primeiro jogo da franquia, inspirando-se no romance de Pierre Boulle (1963) e no longa de 1968. Enquanto a Visiware cuidou do PC e PlayStation, o estúdio australiano Torus Games criou esta aventura 2D exclusiva para GBA e Game Boy Color.",
+  "trivia_en": "It took more than three decades after the original 1968 film before Planet of the Apes received an official video game adaptation.",
+  "trivia_pt": "Foram necessárias mais de três décadas após o filme original de 1968 para que Planeta dos Macacos ganhasse sua primeira adaptação oficial em videogame.",
+  "x_to_y": [
+    {
+      "game": "Flashback: The Quest for Identity (SNES / Genesis)",
+      "reason_en": "Shares cinematic 2D sci-fi platforming, stealth, and dystopian storytelling.",
+      "reason_pt": "Compartilha a atmosfera cinematográfica de ficção científica em 2D com furtividade e plataforma.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Mummy (GBA)",
+      "reason_en": "Another early-2000s licensed 2D action-adventure crafted for Nintendo's handheld.",
+      "reason_pt": "Outra aventura licenciada em 2D do início dos anos 2000 feita sob medida para o portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Planet of the Apes",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

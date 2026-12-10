@@ -1,0 +1,36 @@
+{
+  "dev": "Atreid Concept",
+  "genre": "Puzzle",
+  "hook_en": "Slide colorful, bouncy creatures around tricky tiled mazes and guide every Brainie safely to its matching goal.",
+  "hook_pt": "Deslize criaturinhas coloridas e saltitantes por tabuleiros cheios de setas e leve cada Brainie ao seu destino da mesma cor.",
+  "id": "snes_the_brainies",
+  "player_en": "Puzzle enthusiasts enjoy its clean brain-teasing logic and upbeat soundtrack, considering it a relaxing yet deceptively tough SNES sleeper hit.",
+  "player_pt": "Entusiastas de quebra-cabeças curtem a lógica limpa e a trilha alegre, considerando-o um título discreto e surpreendentemente desafiador do SNES.",
+  "pub": "Titus France",
+  "reception_en": "Originally praised on Atari ST and Amiga as Tiny Skweeks, the later SNES edition received modest attention as a charming, straightforward logic puzzler.",
+  "reception_pt": "Originalmente elogiado no Atari ST e Amiga como Tiny Skweeks, a posterior edição de SNES recebeu atenção discreta como um simpático jogo de lógica direta.",
+  "sources": "Wikipedia (The Brainies)",
+  "story_en": "Developed by French studio Atreid Concept in 1991 for home computers under titles like The Tinies and Tiny Skweeks, the game was later adapted for the SNES by Titus France in 1996 as The Brainies. Players nudge spherical critters in four directions until they hit walls, teleporters, or color-changing tiles, maneuvering all of them onto matching goal pads before the timer expires.",
+  "story_pt": "Criado pelo estúdio francês Atreid Concept em 1991 para computadores sob nomes como The Tinies e Tiny Skweeks, o jogo foi adaptado para o SNES pela Titus France em 1996 como The Brainies. O jogador empurra criaturinhas esféricas até esbarrarem em paredes, teleportes ou pisos especiais para levá-las às casas da mesma cor antes do fim do tempo.",
+  "trivia_en": "The game was originally part of Loriciel's Skweek universe in Europe, explaining why its original European computer release carried the name Tiny Skweeks.",
+  "trivia_pt": "O jogo nasceu ligado ao universo de Skweek da Loriciel na Europa, motivo pelo qual sua versão europeia original de computador se chamava Tiny Skweeks.",
+  "x_to_y": [
+    {
+      "game": "The Adventures of Lolo",
+      "reason_en": "Classic grid-based logic puzzling where every tile push and route choice counts.",
+      "reason_pt": "Lógica clássica em grade onde cada movimento calculado no tabuleiro faz diferença.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Troddlers",
+      "reason_en": "Another brainy 16-bit European puzzle-strategy gem built around guiding cute critters safely.",
+      "reason_pt": "Outra joia europeia de quebra-cabeça e estratégia em 16-bit focada em guiar criaturinhas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "The Brainies",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

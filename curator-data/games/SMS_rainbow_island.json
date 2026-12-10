@@ -1,0 +1,42 @@
+{
+  "dev": "Graftgold / Taito",
+  "genre": "Platform",
+  "hook_en": "Climb towering islands with magical rainbows before the rising tide catches up in Taito's joyful Bubble Bobble sequel.",
+  "hook_pt": "Escale ilhas coloridas criando arco-íris mágicos antes que a maré suba nesta alegre sequência de Bubble Bobble.",
+  "id": "SMS_rainbow_island",
+  "player_en": "Retro platformer fans adore chaining rainbow arcs to trap enemies, uncover hidden diamonds, and trigger secret rooms.",
+  "player_pt": "Fãs de plataforma adoram encadear arco-íris como escadas e armas para derrotar inimigos, achar diamantes ocultos e abrir salas secretas.",
+  "pub": "SEGA",
+  "reception_en": "Well regarded as a bright, faithful 8-bit arcade conversion that captured the cheerful charm and vertical climbing hook of Taito's hit.",
+  "reception_pt": "Muito bem avaliado como uma conversão fiel e colorida nos 8 bits, mantendo o charme alegre e a mecânica vertical do sucesso de fliperama.",
+  "sources": "Libretro DB",
+  "story_en": "Known fully as Rainbow Islands: The Story of Bubble Bobble 2, this 1993 Master System conversion by Graftgold brings Taito's 1987 arcade classic to PAL and Brazilian players. Bub and Bob appear in human form, firing arcs of rainbows to defeat enemies and build temporary platforms up vertical stages. Collecting colored diamonds in the right order unlocks bonus secrets and the true ending.",
+  "story_pt": "Conhecido por completo como Rainbow Islands: The Story of Bubble Bobble 2, esta versão de 1993 da Graftgold para Master System trouxe o clássico de fliperama da Taito ao público europeu e brasileiro. Em forma humana, Bub e Bob disparam arco-íris tanto para eliminar monstros quanto para criar degraus até o topo de cada fase. Coletar os sete diamantes na ordem certa libera segredos e o final verdadeiro.",
+  "trivia_en": "Rainbow Islands is the official sequel to Bubble Bobble, starring human versions of the bubble-blowing dragons Bubby and Bobby.",
+  "trivia_pt": "Rainbow Islands é a continuação oficial de Bubble Bobble, protagonizada pelas versões humanas dos dragõezinhos Bub e Bob.",
+  "x_to_y": [
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "The iconic Taito arcade predecessor starring the same brothers in dragon form.",
+      "reason_pt": "O icônico antecessor da Taito nos fliperamas estrelado pelos mesmos irmãos em forma de dragão.",
+      "type": "series"
+    },
+    {
+      "game": "The NewZealand Story",
+      "reason_en": "Another upbeat, secret-filled Taito platformer ported skillfully to the Master System.",
+      "reason_pt": "Outro jogo de plataforma alegre da Taito cheio de segredos e muito bem convertido para o Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Parasol Stars",
+      "reason_en": "The third chapter in the Bubble Bobble lineage, trading rainbows for a magical umbrella.",
+      "reason_pt": "O terceiro capítulo da linhagem Bubble Bobble, trocando os arco-íris por um guarda-chuva mágico.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Rainbow Island",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

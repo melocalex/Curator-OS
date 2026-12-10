@@ -1,0 +1,36 @@
+{
+  "dev": "LucasArts",
+  "genre": "Shooter",
+  "hook_en": "Grab your water pistol and rescue screaming neighbors in the censored European edition of LucasArts' cult hit.",
+  "hook_pt": "Pegue sua pistola d'água e salve vizinhos apavorados na curiosa edição europeia censurada do clássico da LucasArts.",
+  "id": "snes_zombies",
+  "player_en": "PAL collectors prize its bizarre regional edits—like replacing chainsaws with axes—while loving the exact same hilarious co-op monster chaos.",
+  "player_pt": "Colecionadores de jogos PAL valorizam as alterações curiosas — como motosserras trocadas por machados — enquanto curtem o mesmo caos cooperativo contra monstros.",
+  "pub": "Konami",
+  "reception_en": "Celebrated in Europe for razor-sharp B-movie parody, rich weapon variety, and frantic two-player co-op across 48 monster-filled levels.",
+  "reception_pt": "Celebrado na Europa pela paródia afiada de filmes B, grande variedade de armas e modo cooperativo frenético ao longo de 48 fases cheias de monstros.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "To satisfy stricter European age-rating boards in 1994, Konami renamed LucasArts' cult classic Zombies Ate My Neighbors simply to Zombies across PAL SNES territories. Aside from the shortened title, chainsaw-wielding maniacs were swapped for axe-toting lumberjacks, and purple ooze replaced red blood on the title screen. Underneath the edits sits the full 48-stage run-and-gun romp as Zeke and Julie blast mummies, giant babies, and vampires with squirt guns and silverware.",
+  "story_pt": "Para atender às normas mais rígidas de classificação na Europa em 1994, a Konami renomeou o clássico cult Zombies Ate My Neighbors apenas para Zombies nos consoles PAL. Além do título mais curto, maníacos de motosserra viraram lenhadores com machados e o sangue da tela inicial foi substituído por gosma roxa. Por baixo dos cortes, segue intacto o tiroteio frenético de 48 fases com Zeke e Julie enfrentando múmias, bebês gigantes e vampiros.",
+  "trivia_en": "German and Australian ratings pressure led Konami to alter both the title and gore elements in Europe, replacing chainsaws with axes on the SNES cartridge.",
+  "trivia_pt": "Exigências de órgãos classificatórios europeus levaram a Konami a mudar o título e trocar motosserras por machados na versão PAL de SNES.",
+  "x_to_y": [
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "The original uncensored 1993 North American release of this cult shooter.",
+      "reason_pt": "A edição norte-americana original de 1993 sem censura deste clássico cult.",
+      "type": "series"
+    },
+    {
+      "game": "Ghoul Patrol",
+      "reason_en": "The official 1994 SNES sequel continuing Zeke and Julie's monster-hunting antics.",
+      "reason_pt": "A sequência oficial de 1994 no SNES com mais caçadas de monstros de Zeke e Julie.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Zombies",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

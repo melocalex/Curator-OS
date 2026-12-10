@@ -1,0 +1,42 @@
+{
+  "dev": "Taito",
+  "genre": "Action",
+  "hook_en": "Wield a broadsword across ancient ruins and battle mythical beasts in Taito's barbarians-and-sorcery arcade port.",
+  "hook_pt": "Empunhe sua espada por ruínas antigas e enfrente feras míticas nesta conversão bárbara do fliperama da Taito.",
+  "id": "SMS_rastan",
+  "player_en": "Players fondly recall its Conan-inspired atmosphere, dramatic leaps over fire pits, and memorable chiptune renditions of the arcade score.",
+  "player_pt": "Jogadores recordam com nostalgia o clima inspirado em Conan, os saltos tensos sobre fossos de fogo e a adaptação marcante da trilha de fliperama.",
+  "pub": "Taito",
+  "reception_en": "Generally praised as a solid 8-bit port that captured the arcade original's heroic swordplay and fantasy tone despite simpler visuals.",
+  "reception_pt": "Bem avaliado como uma conversão sólida nos 8 bits, preservando o combate de espada e o clima de fantasia do fliperama apesar das limitações visuais.",
+  "sources": "Libretro DB · Wikipedia (Rastan Saga)",
+  "story_en": "Ported to the Master System in 1989 from Taito's 1987 arcade hit Rastan Saga, this side-scrolling hack-and-slash casts you as a fearless warrior questing for a king's treasure. Armed with a broadsword—and upgradable maces, axes, or flaming blades—you slash through lizardmen, chimera bosses, and treacherous castle traps. Its heavy barbarian aesthetic stood out starkly against brighter mascot platformers of the era.",
+  "story_pt": "Convertido para o Master System em 1989 a partir do sucesso de fliperama Rastan Saga (1987) da Taito, este jogo de ação coloca você na pele de um guerreiro em busca do tesouro de um rei. Com sua espada — além de maças, machados e lâminas flamejantes — você enfrenta monstros mitológicos e armadilhas letais em castelos e ruínas. Seu visual bárbaro e sombrio se destacou em meio aos jogos coloridos da época.",
+  "trivia_en": "Taito's arcade original drew heavy inspiration from Conan the Barbarian, even framing the story as an old warrior recounting his past glories.",
+  "trivia_pt": "O fliperama original da Taito teve forte inspiração em Conan, o Bárbaro, narrando a aventura como as memórias de um antigo guerreiro.",
+  "x_to_y": [
+    {
+      "game": "Kenseiden",
+      "reason_en": "A moody Master System sword-action classic focused on precision strikes and monstrous bosses.",
+      "reason_pt": "Um clássico sombrio de ação com espada no Master System focado em golpes precisos e chefes demoníacos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Golden Axe",
+      "reason_en": "Iconic sword-and-sorcery arcade brawling on the Master System.",
+      "reason_pt": "Ação icônica de espada e feitiçaria dos fliperamas também presente no Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Astyanax",
+      "reason_en": "Shares the muscular fantasy hack-and-slash spirit of late-80s arcade action.",
+      "reason_pt": "Compartilha o mesmo espírito de fantasia bárbara e ação direta do fim dos anos 80.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Rastan",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

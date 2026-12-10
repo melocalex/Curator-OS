@@ -1,0 +1,37 @@
+{
+  "dev": "KnowWonder",
+  "genre": "Turn-Based Strategy",
+  "hook_en": "Command knights, dragons, and wizards in a remarkably faithful GBC port of New World Computing's PC strategy classic.",
+  "hook_pt": "Comande cavaleiros, dragões e magos em um port surpreendentemente fiel do clássico de estratégia de PC no GBC.",
+  "id": "gb_heroes_of_might_and_magic",
+  "player_en": "Strategy buffs marvel at how smoothly the complex hex-grid battles and castle-building loop fit onto a Game Boy Color screen.",
+  "player_pt": "Fãs de estratégia se admiram com a facilidade com que as batalhas em grade hexagonal e a construção de castelos couberam na tela do Game Boy Color.",
+  "pub": "The 3DO Company",
+  "reception_en": "Critics lauded it as a rare, deeply strategic handheld port that preserved the addictive 'one more turn' magic of the 1995 PC original.",
+  "reception_pt": "A crítica elogiou o título como um raro jogo de estratégia profunda em portáteis que preservou o vício de 'só mais um turno' do original de PC de 1995.",
+  "release_date": "2000-04-29",
+  "sources": "Wikipedia (Heroes of Might and Magic)",
+  "story_en": "Created by Jon Van Caneghem and New World Computing in 1995, Heroes of Might and Magic sparked a beloved fantasy strategy dynasty on PC. In 2000, KnowWonder adapted the inaugural Strategic Quest for the Game Boy Color, letting players explore fog-shrouded kingdoms, capture mines, and upgrade four distinct castle factions. When armies clash, combat zooms into tactical hex-grid skirmishes where Knights, Barbarians, Sorceresses, and Warlocks trade spells and steel.",
+  "story_pt": "Criado por Jon Van Caneghem e pela New World Computing em 1995, Heroes of Might and Magic deu início a uma das maiores dinastias da estratégia fantástica no PC. Em 2000, a KnowWonder adaptou o capítulo inaugural para o Game Boy Color, permitindo explorar reinos, tomar minas de recursos e evoluir quatro facções de castelos. Nos confrontos, a tela muda para tabuleiros hexagonais táticos com cavaleiros, bárbaros, feiticeiras e magos.",
+  "trivia_en": "Impressively, the GBC edition supports hot-seat multiplayer—letting friends pass a single Game Boy back and forth to wage war.",
+  "trivia_pt": "De forma impressionante, a edição de GBC inclui modo multijogador em turnos no mesmo aparelho — bastava passar o portátil de mão em mão para guerrear com amigos.",
+  "x_to_y": [
+    {
+      "game": "Heroes of Might and Magic II",
+      "reason_en": "Builds directly on this engine with two new factions, campaign choices, and expanded spells.",
+      "reason_pt": "Expande diretamente esta base com duas novas facções, campanhas e mais feitiços no GBC.",
+      "type": "series"
+    },
+    {
+      "game": "Warlocked (GBC)",
+      "reason_en": "Another acclaimed portable strategy gem proving complex tactical warfare thrived on GBC.",
+      "reason_pt": "Outra joia aclamada de estratégia no GBC que provou a força do gênero no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Heroes of Might and Magic",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

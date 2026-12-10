@@ -1,0 +1,42 @@
+{
+  "dev": "Eleven / Hudson Soft",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Trade arena walls for an open-world action RPG quest to recover stolen engines with custom bombs.",
+  "hook_pt": "Troque as arenas fechadas por um RPG de ação em mundo aberto para recuperar motores roubados usando bombas especiais.",
+  "id": "gb_bomberman_quest",
+  "player_en": "Retro RPG fans cherish it as a charming Zelda-style hidden gem packed with clever bomb crafting and upbeat chiptune music.",
+  "player_pt": "Fãs de RPG retrô o tratam como uma joia escondida ao estilo Zelda, repleta de combinações criativas de bombas e trilha sonora marcante.",
+  "pub": "Hudson Soft / Electro Brain",
+  "reception_en": "Praised as a refreshing departure from Bomberman's standard arcade formula, earning warm notices for its adventure structure and Game Boy Color visuals.",
+  "reception_pt": "Elogiado como uma fuga revigorante da fórmula arcade tradicional de Bomberman, recebendo boas impressões pela estrutura de aventura e visual no Game Boy Color.",
+  "sources": "Wikipedia (Bomberman Quest)",
+  "story_en": "Released in late 1998 in Japan and 1999 in the West, Bomberman Quest reimagines Hudson's mascot in a top-down action RPG modeled after classic portable adventures. After monster commanders steal the engines from Bomberman's ship, he explores four interconnected zones, solving puzzles and battling beasts to reclaim them. By combining found materials, players synthesize specialized bombs—like radar, ice, and homing explosives—to conquer each Commander boss.",
+  "story_pt": "Lançado no fim de 1998 no Japão e em 1999 no Ocidente, Bomberman Quest reinventa o mascote da Hudson em um RPG de ação visto de cima. Depois que comandantes monstros roubam os motores de sua nave, Bomberman explora quatro zonas interligadas, resolvendo enigmas e enfrentando feras. Ao combinar materiais encontrados pelo caminho, o jogador fabrica bombas especiais — como teleguiadas, de gelo e de radar.",
+  "trivia_en": "Bomberman Quest marked the final Bomberman score composed by longtime series musician Jun Chikuma, whose energetic tracks defined the franchise's 1990s sound.",
+  "trivia_pt": "Bomberman Quest marcou a despedida da veterana compositora Jun Chikuma da série, cuja sonoridade vibrante definiu a identidade musical de Bomberman nos anos 90.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: Link's Awakening DX",
+      "reason_en": "Shares the same top-down exploration, item-gated puzzles, and charming handheld adventure spirit.",
+      "reason_pt": "Compartilha a exploração vista de cima, enigmas baseados em itens e o charme de aventura portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Neutopia",
+      "reason_en": "Hudson Soft's own earlier Zelda-inspired action RPG with crisp dungeon-crawling pacing.",
+      "reason_pt": "O clássico RPG de ação da própria Hudson Soft inspirado em Zelda, com exploração ágil de masmorras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bomberman Max: Blue Champion",
+      "reason_en": "Follows up on Game Boy Color by pairing bomb-laying gameplay with RPG-like creature progression.",
+      "reason_pt": "Segue no Game Boy Color unindo a jogabilidade explosiva à progressão de criaturas estilo RPG.",
+      "type": "series"
+    }
+  ],
+  "year": "1998",
+  "title": "Bomberman Quest",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "EJ Corporation",
+  "genre": "Board",
+  "hook_en": "Flip tiles and outmaneuver playful rivals in this charming 1996 Super Famicom take on classic Reversi.",
+  "hook_pt": "Vire peças e supere rivais carismáticos nesta simpática adaptação de Reversi lançada em 1996 para o Super Famicom.",
+  "id": "snes_reverse_kids",
+  "player_en": "Board-game and import enthusiasts view it as a lighthearted, late-era Super Famicom Othello/Reversi cartridge aimed at family play.",
+  "player_pt": "Entusiastas de jogos de tabuleiro e importados o veem como um cartucho leve e simpático de Othello/Reversi no fim de vida do Super Famicom.",
+  "pub": "JAP!",
+  "reception_en": "Released strictly in Japan in 1996, it stayed a modest tabletop niche title while 3D consoles captured mainstream attention.",
+  "reception_pt": "Lançado exclusivamente no Japão em 1996, permaneceu como um título discreto de tabuleiro enquanto os consoles 3D dominavam os holofotes.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by EJ Corporation and published in Japan by JAP! in 1996, Reverse Kids brings traditional Reversi (Othello) rules to the Super Famicom with youthful cartoon presentation. Players flank and flip opposing discs across the grid, challenging quirky kid opponents in brisk strategy matches.",
+  "story_pt": "Desenvolvido pela EJ Corporation e publicado no Japão pela JAP! em 1996, Reverse Kids leva as regras tradicionais de Reversi (Othello) ao Super Famicom com apresentação infantil colorida. Os jogadores cercam e viram peças adversárias pelo tabuleiro, desafiando oponentes caricatos em partidas rápidas de raciocínio.",
+  "trivia_en": "Arriving in 1996 alongside the Nintendo 64 launch window, Reverse Kids was one of the late-generation Japanese board games to keep the Super Famicom busy.",
+  "trivia_pt": "Chegando em 1996, bem na janela de lançamento do Nintendo 64, Reverse Kids foi um dos últimos títulos japoneses de tabuleiro a manter o Super Famicom ativo.",
+  "x_to_y": [
+    {
+      "game": "Othello",
+      "reason_en": "The classic board-game ruleset upon which Reverse Kids builds its matches.",
+      "reason_pt": "O clássico jogo de tabuleiro cujas regras formam a base das partidas de Reverse Kids.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Puyo Puyo 2",
+      "reason_en": "Another bright, character-driven Super Famicom tabletop/puzzle duel built for quick sessions.",
+      "reason_pt": "Outro duelo colorido e cheio de carisma no Super Famicom perfeito para partidas rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Reverse Kids",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

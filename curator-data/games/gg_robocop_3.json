@@ -1,0 +1,36 @@
+{
+  "dev": "Eden Entertainment Software",
+  "genre": "Platform",
+  "hook_en": "Suit up with heavy Detroit steel, switch weapons on the fly, and battle corporate cyborgs in 8 bits.",
+  "hook_pt": "Vista a armadura de aço de Detroit, troque de armas no ato e enfrente ciborgues corporativos em 8-bit.",
+  "id": "gg_robocop_3",
+  "player_en": "Retro fans note its moody industrial sound and distinct weapon options, though slow movement speed and stiff platforming jumps test player patience.",
+  "player_pt": "Jogadores retrô destacam o áudio industrial sombrio e o arsenal variado, embora o andar lento e os pulos rígidos coloquem a paciência à prova.",
+  "pub": "Flying Edge",
+  "reception_en": "Viewed as a passable side-scrolling tie-in on Game Gear and Master System—far simpler than Digital Image Design's ambitious 3D-style computer original.",
+  "reception_pt": "Visto como um jogo de plataforma aceitável no Game Gear e Master System — bem mais simples que o ambicioso projeto em 3D lançado para computadores.",
+  "sources": "Libretro DB · Wikipedia (RoboCop 3 (video game))",
+  "story_en": "Adapted from the 1993 sci-fi sequel, RoboCop 3 on Game Gear was developed by Eden Entertainment Software and published by Flying Edge (Acclaim's Sega label). Rather than replicating the multi-genre 3D computer version by Digital Image Design, the console and handheld editions play as straightforward side-scrolling action-platformers. RoboCop marches through ruined Detroit streets, swapping between his Auto-9 pistol, spread shots, missiles, and jetpack flight against OCP mercenaries and Otomo ninja androids.",
+  "story_pt": "Adaptado do filme de 1993, RoboCop 3 no Game Gear foi desenvolvido pela Eden Entertainment Software e publicado pela Flying Edge (selo da Acclaim para sistemas Sega). Em vez de replicar a estrutura 3D das versões de computador da Digital Image Design, a edição portátil aposta em ação lateral direta. RoboCop avança pelas ruas decadentes de Detroit alternando entre a pistola Auto-9, tiros múltiplos, mísseis e mochilas a jato contra mercenários da OCP e androides ninja Otomo.",
+  "trivia_en": "Because Ocean Software originally developed RoboCop 3 for computers in late 1991—while the movie itself faced studio bankruptcy delays until 1993—the game hit shelves in some formats long before filmgoers ever saw the movie.",
+  "trivia_pt": "Por conta de atrasos na estreia do filme nos cinemas até 1993, versões iniciais de RoboCop 3 desenvolvidas nos anos anteriores acabaram chegando ao mercado antes mesmo do longa-metragem.",
+  "x_to_y": [
+    {
+      "game": "RoboCop Versus The Terminator (Game Gear)",
+      "reason_en": "Much faster, punchier 8-bit RoboCop firepower in a wild sci-fi crossover.",
+      "reason_pt": "Ação muito mais rápida e explosiva com o RoboCop em um crossover sci-fi empolgante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Alien 3 (Game Gear)",
+      "reason_en": "Gritty 1990s movie-licensed 8-bit shooting across dark corridors.",
+      "reason_pt": "Tiroteio 8-bit sombrio dos anos 90 baseado em cinema por corredores perigosos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "RoboCop 3",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

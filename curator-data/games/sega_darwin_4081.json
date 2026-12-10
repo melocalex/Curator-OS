@@ -1,0 +1,36 @@
+{
+  "dev": "Data East",
+  "genre": "Action",
+  "hook_en": "Evolve your starfighter through DNA capsules in Data East's weird and wonderful vertical shoot-'em-up.",
+  "hook_pt": "Evolua sua nave coletando cápsulas de DNA neste shooter vertical criativo e excêntrico da Data East.",
+  "id": "sega_darwin_4081",
+  "player_en": "Shmup fans cherish its wild weapon-mutation system, organic biomech bosses, and upbeat Mega Drive synth tracks.",
+  "player_pt": "Fãs de shoot 'em up adoram o sistema maluco de mutação de armas, os chefes biomecânicos e a trilha animada em sintetizador do Mega Drive.",
+  "pub": "Sega",
+  "reception_en": "Earned warm reception from Japanese and import shmup fans for delivering a creative, accessible spin on arcade evolution mechanics.",
+  "reception_pt": "Teve boa acolhida entre fãs japoneses e importadores de jogos de nave por entregar uma abordagem criativa e acessível dos arcades.",
+  "sources": "Libretro DB · Wikipedia (SRD: Super Real Darwin)",
+  "story_en": "Released in 1990 for the Japanese Mega Drive and published by Sega, Darwin 4081 is the home-console follow-up to Data East's arcade Darwin series (Darwin 4078 and Super Real Darwin). Collecting floating EVOL capsules mutates your ship across dozens of evolutionary forms—and taking a hit merely devolves your ship a tier rather than killing you instantly.",
+  "story_pt": "Lançado em 1990 para o Mega Drive japonês com publicação da Sega, Darwin 4081 dá sequência à série arcade Darwin da Data East. Coletar cápsulas EVOL transforma sua nave em dezenas de formas evolutivas — e levar um tiro apenas regride sua evolução em vez de destruir a nave de imediato.",
+  "trivia_en": "Data East built an entire pseudo-evolutionary tree of bizarre ship mutations, complete with secret \"strong\" and \"weak\" branches depending on which capsules you touch.",
+  "trivia_pt": "A Data East criou uma árvore evolutiva inteira de mutações inusitadas de nave, com ramificações secretas dependendo da sequência de cápsulas coletadas.",
+  "x_to_y": [
+    {
+      "game": "Whip Rush",
+      "reason_en": "Another fast-paced, colorful 1990 Mega Drive shooter with quirky boss designs.",
+      "reason_pt": "Outro jogo de nave rápido e colorido de 1990 no Mega Drive com chefes inventivos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Thunder Force III",
+      "reason_en": "Essential 1990 Mega Drive shooting action if you love tight weapon-switching combat.",
+      "reason_pt": "Ação espacial essencial de 1990 no Mega Drive para quem curte alternar armas em alta velocidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Darwin 4081",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

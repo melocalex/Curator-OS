@@ -1,0 +1,36 @@
+{
+  "dev": "KAZe",
+  "genre": "Pinball",
+  "hook_en": "Flip across three themed virtual tables packed with hidden multiballs, wizard modes, and crisp 16-bit ball physics.",
+  "hook_pt": "Domine três mesas temáticas cheias de multiballs secretos, modos especiais e física afiada nos flippers de 16 bits.",
+  "id": "snes_super_pinball_behind_the_mask",
+  "player_en": "Pinball fans praise its surprisingly believable ball weight and multi-stage table missions, especially the eerie Phantom table.",
+  "player_pt": "Fãs de pinball elogiam o peso convincente da bola e as missões em etapas das mesas, com destaque para a sombria mesa Phantom.",
+  "pub": "Nintendo",
+  "reception_en": "Regarded as one of the sharpest traditional pinball simulations on the SNES, earning solid marks for its three distinct boards and audio presentation.",
+  "reception_pt": "Considerado uma das simulações de pinball mais caprichadas do SNES, bem avaliado pelas três mesas distintas e efeitos sonoros envolventes.",
+  "sources": "Libretro DB · Wikipedia (Super Pinball: Behind the Mask)",
+  "story_en": "Developed by Japanese studio KAZe and published by Nintendo in 1994, Super Pinball: Behind the Mask delivered three original digital tables instead of arcade fantasy gimmicks. Players tackle Jolly Joker, Blackbeard and Friends, and the theatrical Phantom table, chasing ramp combos and bonus minigames. Adjustable flipper settings and clean vertical scrolling helped the ball feel weighty and predictable.",
+  "story_pt": "Desenvolvido pelo estúdio japonês KAZe e publicado pela Nintendo em 1994, Super Pinball: Behind the Mask apostou em três mesas virtuais tradicionais em vez de cenários fantasiosos exagerados. Os jogadores encaram os tabuleiros Jolly Joker, Blackbeard and Friends e Phantom em busca de combos de rampas e bônus. Controles responsivos e rolagem vertical suave deram peso real à esfera.",
+  "trivia_en": "Developer KAZe later became famous on Sega Saturn and PlayStation for the acclaimed Digital Pinball series, including Last Gladiators and Necronomicon.",
+  "trivia_pt": "O estúdio KAZe ficaria famoso mais tarde no Saturn e no PlayStation pela aclamada linha Digital Pinball, como Last Gladiators e Necronomicon.",
+  "x_to_y": [
+    {
+      "game": "Pinball Dreams",
+      "reason_en": "Another serious 16-bit pinball simulation focused on realistic table layouts and ball physics.",
+      "reason_pt": "Outra simulação séria de pinball nos 16 bits focada em mesas realistas e física fiel da bola.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kirby's Pinball Land",
+      "reason_en": "Pairs Nintendo's 90s pinball polish with playful, multi-screen arcade charm.",
+      "reason_pt": "Une o capricho de pinball da Nintendo nos anos 90 com um visual alegre e mesas cheias de segredos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Pinball - Behind the Mask",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Racing",
+  "hook_en": "Burn rubber across 64 global cities, dodge rainstorms, and upgrade your supercar in this two-player racing icon.",
+  "hook_pt": "Queime pneu por 64 cidades do mundo, enfrente tempestades e melhore seu supercarro neste ícone de corrida para dois jogadores.",
+  "id": "sega_top_gear_2",
+  "player_en": "Beloved across Brazil and worldwide for its split-screen duels, engine upgrades, and energetic electronic racing soundtrack.",
+  "player_pt": "Amadíssimo no Brasil e no mundo pelas disputas em tela dividida, melhorias de motor e trilha eletrônica energética que embala cada corrida.",
+  "pub": "Kemco",
+  "reception_en": "Praised for expanding the original Top Gear with car upgrades, weather hazards, and 16 countries' worth of tracks.",
+  "reception_pt": "Elogiado por expandir o primeiro Top Gear com melhorias mecânicas, mudanças climáticas e pistas espalhadas por 16 países.",
+  "sources": "Libretro DB · Wikipedia (Top Gear 2)",
+  "story_en": "Developed by Gremlin Interactive and published by Kemco following 1992's hit Top Gear (Top Racer in Japan), Top Gear 2 hit the Sega Genesis in 1994. Players race through 64 tracks across 16 countries, earning prize money to upgrade engines, gearboxes, tires, and armor between events. Night races, fog, and slick rainstorms join turbo nitro boosts and two-player split-screen rivalries.",
+  "story_pt": "Desenvolvido pela Gremlin Interactive e publicado pela Kemco após o sucesso de Top Gear (1992), Top Gear 2 acelerou para o Mega Drive em 1994. São 64 circuitos em 16 países, onde o dinheiro dos pódios financia melhorias de motor, câmbio, pneus e lataria entre as provas. Corridas noturnas, neblina e chuvas escorregadias somam-se ao nitro e à clássica disputa em tela dividida.",
+  "trivia_en": "Top Gear 2's massive 64-race campaign actually uses four tracks per country across 16 nations, giving players a password after every single country cup.",
+  "trivia_pt": "A longa campanha de 64 corridas de Top Gear 2 reúne quatro etapas por país em 16 nações diferentes, liberando senha a cada campeonato concluído.",
+  "x_to_y": [
+    {
+      "game": "Top Gear",
+      "reason_en": "Experience the 1992 SNES classic that launched Gremlin and Kemco's beloved arcade racing series.",
+      "reason_pt": "Conheça o clássico de 1992 que deu início à adorada série de corrida da Gremlin e Kemco.",
+      "type": "series"
+    },
+    {
+      "game": "Lotus Turbo Challenge",
+      "reason_en": "Shares Gremlin Interactive's signature sense of speed, split-screen racing, and European road-racer DNA.",
+      "reason_pt": "Compartilha a sensação de velocidade característica da Gremlin Interactive e a corrida em tela dividida no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Top Gear 2",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

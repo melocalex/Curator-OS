@@ -1,0 +1,37 @@
+{
+  "dev": "Konami",
+  "genre": "Platform",
+  "hook_en": "Glide with Batman's cape and swing Robin's bo staff in Konami's standout 1993 cartoon platformer.",
+  "hook_pt": "Plane com a capa do Batman e lute com o bastão do Robin no excelente jogo de plataforma da Konami de 1993.",
+  "id": "gb_batman_the_animated_series",
+  "player_en": "Considered by many retro fans to be one of the very best licensed action-platformers on the original Game Boy.",
+  "player_pt": "Considerado por muitos fãs retrô um dos melhores jogos licenciados de ação e plataforma do Game Boy original.",
+  "pub": "Konami",
+  "reception_en": "Celebrated for moody art direction, tight controls, and a dramatic soundtrack that captured the animated show's dark Art Deco tone.",
+  "reception_pt": "Celebrado pela direção de arte sombria, controles precisos e trilha dramática fiel ao tom Art Déco da série animada.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Batman: The Animated Series (video game))",
+  "story_en": "Developed and published by Konami in 1993, Batman: The Animated Series brings the acclaimed Bruce Timm and Paul Dini television series to the Game Boy. Players alternate between Batman (equipped with a cape glide and grappling line) and Robin across stylish stages packed with boss battles against Joker, Poison Ivy, Mr. Freeze, and Scarecrow.",
+  "story_pt": "Desenvolvido e publicado pela Konami em 1993, Batman: The Animated Series leva a aclamada animação de Bruce Timm e Paul Dini ao Game Boy. Os jogadores alternam entre Batman (capaz de planar com a capa e usar o gancho) e Robin por fases estilosas repletas de chefes como Coringa, Hera Venenosa, Senhor Frio e Espantalho.",
+  "trivia_en": "This was the third Batman game on Game Boy, taking over the license from Sunsoft, and it shares Konami's high-water-mark design alongside The Adventures of Batman & Robin on SNES.",
+  "trivia_pt": "Foi o terceiro jogo do Batman no Game Boy, assumindo a licença após a Sunsoft, com o mesmo alto padrão de design visto depois em The Adventures of Batman & Robin no SNES.",
+  "x_to_y": [
+    {
+      "game": "Batman: Chaos in Gotham (GBC)",
+      "reason_en": "Continues the animated Gotham storyline on the Game Boy Color.",
+      "reason_pt": "Dá continuidade ao universo animado de Gotham no Game Boy Color.",
+      "type": "series"
+    },
+    {
+      "game": "Gargoyle's Quest (GB)",
+      "reason_en": "Another atmospheric dark gothic action-platformer on monochrome Game Boy.",
+      "reason_pt": "Outro jogo sombrio e atmosférico de ação e plataforma no Game Boy monocromático.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Batman - The Animated Series",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

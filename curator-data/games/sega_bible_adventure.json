@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure Sega-era adaptation of the unlicensed biblical trio featuring Noah, Baby Moses, and David.",
+  "hook_pt": "Uma curiosa versão na cena Sega do clássico não licenciado com Noé, o pequeno Moisés e Davi.",
+  "id": "sega_bible_adventure",
+  "player_en": "Collectors of unlicensed and religious retro cartridges seek it out as an oddity, noting its straightforward Super Mario Bros. 2-style carrying mechanics.",
+  "player_pt": "Colecionadores de cartuchos religiosos e não licenciados buscam esta raridade pela curiosidade histórica e pelas mecânicas simples de carregar objetos ao estilo Super Mario Bros. 2.",
+  "pub": "Unknown",
+  "reception_en": "Never part of Sega's official licensed catalog, this entry exists as an obscure aftermarket curiosity rather than a reviewed mainstream release.",
+  "reception_pt": "Sem integrar o catálogo oficial licenciado da Sega, o título figura como curiosidade de nicho e preservação, fora das análises da imprensa tradicional.",
+  "sources": "Libretro DB",
+  "story_en": "Originating as Wisdom Tree's famous unlicensed 1991 NES cartridge Bible Adventures, this Sega-catalog entry preserves an obscure port or homebrew-era conversion of the three-story collection. Across short action-platform stages, players herd animals onto Noah's Ark, carry Baby Moses safely past Egyptian guards, and sling stones as young David against Goliath. Its presence in Sega preservation sets reflects the colorful aftermarket scene of unauthorized 8- and 16-bit conversions.",
+  "story_pt": "Nascido originalmente em 1991 como o famoso cartucho não licenciado Bible Adventures de NES da Wisdom Tree, este registro nos acervos Sega preserva uma conversão obscura ou não oficial da coletânea bíblica. Em fases curtas de plataforma, o jogador recolhe animais para a Arca de Noé, protege o pequeno Moisés e enfrenta Golias com a funda de Davi. Sua presença nos catálogos retrô ilustra o curioso mercado paralelo de adaptações não autorizadas da era clássica.",
+  "trivia_en": "Wisdom Tree's original NES release famously bypassed Nintendo's lockout chip and sold hundreds of thousands of copies through Christian bookstores.",
+  "trivia_pt": "O cartucho original de NES da Wisdom Tree ficou célebre por burlar a trava do console e vender centenas de milhares de cópias em livrarias cristãs.",
+  "x_to_y": [
+    {
+      "game": "Exodus: Journey to the Promised Land",
+      "reason_en": "Another Wisdom Tree biblical title that actually received an official unlicensed Mega Drive cartridge release.",
+      "reason_pt": "Outro jogo bíblico da Wisdom Tree que recebeu cartucho próprio não licenciado no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spiritual Warfare",
+      "reason_en": "Wisdom Tree's Zelda-inspired action-adventure that also saw an infamous Mega Drive conversion.",
+      "reason_pt": "Aventura inspirada em Zelda da mesma Wisdom Tree que também ganhou versão para Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Bible adventure",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

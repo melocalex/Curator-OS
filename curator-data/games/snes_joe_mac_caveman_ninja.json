@@ -1,0 +1,43 @@
+{
+  "dev": "Data East",
+  "genre": "Platform",
+  "hook_en": "Team up as two ninja cavemen to clobber prehistoric beasts and rescue your tribe in Data East's European-titled SNES hit!",
+  "hook_pt": "Junte-se a dois homens das cavernas ninjas para derrotar feras pré-históricas e salvar sua tribo nesta edição europeia da Data East!",
+  "id": "snes_joe_mac_caveman_ninja",
+  "player_en": "PAL-region fans remember it fondly under the Caveman Ninja subtitle for its cheerful cartoon bosses, weapon variety, and weekend couch co-op sessions.",
+  "player_pt": "Fãs da região PAL guardam ótimas lembranças do subtítulo Caveman Ninja pelos chefes cartunescos, variedade de armas e sessões cooperativas no sofá.",
+  "pub": "Data East",
+  "reception_en": "Published in PAL territories with the Caveman Ninja subtitle matching the arcade cabinet, the SNES version was praised for solid two-player action and colorful prehistoric charm.",
+  "reception_pt": "Publicado em territórios PAL com o subtítulo Caveman Ninja dos fliperamas, o jogo recebeu elogios no SNES pela ação cooperativa sólida e charme pré-histórico colorido.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Joe & Mac) · Wikipedia PT",
+  "story_en": "This European SNES release carries the full Joe & Mac: Caveman Ninja title used on Data East's 1991 arcade release. Players wield stone wheels, fireballs, boomerangs, and charged club attacks across volcanic valleys, prehistoric jungles, and dinosaur bellies to save the kidnapped women of their tribe.",
+  "story_pt": "Esta edição europeia para SNES traz o título completo Joe & Mac: Caveman Ninja, herdado do arcade de 1991 da Data East. Os jogadores usam rodas de pedra, bolas de fogo, bumerangues e ataques carregados por vales vulcânicos, selvas e até dentro de um dinossauro para resgatar as mulheres da tribo.",
+  "trivia_en": "In Japan, the game's title translates to Joe & Mac: Fighting Cavemen (Tatakae Genshijin), while European cabinets and PAL carts leaned into the Caveman Ninja name.",
+  "trivia_pt": "Enquanto no Japão o título significa Joe & Mac: Homens das Cavernas Lutadores, as edições europeias e os fliperamas adotaram o nome Caveman Ninja.",
+  "x_to_y": [
+    {
+      "game": "Joe & Mac 3 - Lost in the Tropics",
+      "reason_en": "The PAL-numbered sequel continuing Joe and Mac's prehistoric adventures on SNES.",
+      "reason_pt": "A continuação numerada na região PAL dando sequência às aventuras pré-históricas de Joe e Mac no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Joe & Mac",
+      "reason_en": "The North American SNES release of the same Data East prehistoric platformer.",
+      "reason_pt": "A edição norte-americana de SNES do mesmo clássico pré-histórico da Data East.",
+      "type": "series"
+    },
+    {
+      "game": "Chuck Rock",
+      "reason_en": "Another lighthearted 16-bit caveman platformer full of dinosaurs and slapstick humor.",
+      "reason_pt": "Outro plataforma leve da Idade da Pedra nos 16 bits cheio de dinossauros e humor pastelão.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Joe & Mac - Caveman Ninja",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

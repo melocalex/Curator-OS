@@ -1,0 +1,37 @@
+{
+  "dev": "Vision Works",
+  "genre": "Racing",
+  "hook_en": "Draft rivals and hug apexes in Kemco's Japanese and European GBA launch-day GT touring racer.",
+  "hook_pt": "Pegue o vácuo dos rivais e domine cada curva no título de estreia de corridas GT da Kemco para o GBA.",
+  "id": "gba_top_gear_gt_championship",
+  "player_en": "Arcade racing fans enjoy its retro pseudo-3D road feel and nostalgic tie to the 16-bit Top Gear lineage.",
+  "player_pt": "Fãs de corrida arcade curtem a sensação retrô da pista em pseudo-3D e o elo nostálgico com a linhagem Top Gear dos 16 bits.",
+  "pub": "Kemco",
+  "reception_en": "Received mixed reviews at launch; critics appreciated its smooth framerate and launch timing, though track variety and AI depth felt basic.",
+  "reception_pt": "Recebeu críticas mistas no lançamento; o bom desempenho e a presença na estreia foram elogiados, mas a variedade de pistas e a IA pareceram simples.",
+  "release_date": "2001-03-21",
+  "sources": "Libretro DB · Wikipedia (Top Gear GT Championship)",
+  "story_en": "Developed by Vision Works and published by Kemco, Top Gear GT Championship (known in Japan as Zen Nihon GT Senshuken) launched alongside the Game Boy Advance in both Japan and Europe in 2001. Marking the Top Gear franchise's GBA debut, it pairs behind-the-car pseudo-3D racing with Grand Prix tournaments, time trials, and car upgrades.",
+  "story_pt": "Desenvolvido pela Vision Works e publicado pela Kemco, Top Gear GT Championship (conhecido no Japão como Zen Nihon GT Senshuken) estreou junto com o Game Boy Advance no Japão e na Europa em 2001. Marcando a chegada da série Top Gear ao GBA, o título traz corridas em pseudo-3D com campeonatos Grand Prix, tomadas de tempo e melhorias nos carros.",
+  "trivia_en": "In Japan it carried the All-Japan GT Championship branding, while Kemco slapped on the globally recognizable Top Gear name for European shelves.",
+  "trivia_pt": "No Japão o jogo usava o nome do campeonato nacional Zen Nihon GT Senshuken, enquanto a Kemco adotou a famosa marca Top Gear para o lançamento europeu.",
+  "x_to_y": [
+    {
+      "game": "Top Gear Rally",
+      "reason_en": "Later, acclaimed 3D-rendered GBA entry in Kemco's portable Top Gear lineup.",
+      "reason_pt": "Título posterior e bastante elogiado da linha portátil Top Gear com gráficos em 3D no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "GT Advance Championship Racing",
+      "reason_en": "Another 2001 GBA launch-window racer focused on Japanese-style touring circuits.",
+      "reason_pt": "Outro jogo de corrida da janela de lançamento de 2001 no GBA focado em circuitos de turismo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Top Gear GT Championship",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

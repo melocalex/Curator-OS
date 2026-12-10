@@ -1,0 +1,36 @@
+{
+  "dev": "Suntek",
+  "genre": "Fighting",
+  "hook_en": "Clean up Metro City's streets with Haggar, Cody, and Guy in Capcom's crisp arcade beat 'em up reborn on GBA.",
+  "hook_pt": "Limpe as ruas de Metro City com Haggar, Cody e Guy no clássico beat 'em up da Capcom renascido com vigor no GBA.",
+  "id": "gba_final_fight_one",
+  "player_en": "Beat 'em up fans adore its restored two-player link play, unlockable Alpha-style characters, and faithful arcade pacing over the cut-down SNES port.",
+  "player_pt": "Fãs de beat 'em up adoram o retorno do modo para dois jogadores via cabo, os personagens destraváveis estilo Alpha e a fidelidade superior à do SNES.",
+  "pub": "Ubisoft / Capcom",
+  "reception_en": "Warmly received as a triumphant portable revival of the 1989 arcade classic, praised for bright sprites, bonus content, and tight brawling.",
+  "reception_pt": "Muito bem recebido como um retorno triunfal do clássico de arcade de 1989 ao portátil, elogiado pelos sprites vivos, extras e pancadaria precisa.",
+  "sources": "Libretro DB · Wikipedia (Final Fight (video game))",
+  "story_en": "Building on Capcom's landmark 1989 CPS-1 arcade brawler created by Akira Nishitani and Akira Yasuda, Suntek's 2001 GBA edition Final Fight One brought the entire Metro City roster—Cody, Guy, and Mayor Mike Haggar—back together on a handheld. Unlike the truncated 1990 SNES port, it restores missing levels like the Industrial Area, adds link-cable co-op, and sneaks in unlockable Street Fighter Alpha versions of Cody and Guy.",
+  "story_pt": "Baseado no marco dos arcades CPS-1 de 1989 criado por Akira Nishitani e Akira Yasuda, Final Fight One (2001) foi desenvolvido pela Suntek para reunir Cody, Guy e o prefeito Mike Haggar no GBA. Diferente da versão cortada de SNES, ele restaura fases ausentes como a Área Industrial, traz cooperativo por cabo link e inclui versões destraváveis de Cody e Guy estilo Street Fighter Alpha.",
+  "trivia_en": "Unlocking Street Fighter Alpha Cody and Guy adds extra voice samples and altered stats, rewarding players who clear stages repeatedly.",
+  "trivia_pt": "Desbloquear as versões Street Fighter Alpha de Cody e Guy adiciona novas falas e atributos diferenciados como recompensa para quem avança e rejogava as fases.",
+  "x_to_y": [
+    {
+      "game": "Double Dragon Advance",
+      "reason_en": "If you want another definitive, hard-hitting 2D street brawler on the Game Boy Advance.",
+      "reason_pt": "Para quem quer outro beat 'em up 2D definitivo e contundente no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "River City Ransom EX",
+      "reason_en": "If you love punchy portable street brawling blended with RPG upgrades.",
+      "reason_pt": "Para quem curte pancadaria de rua portátil combinada com evolução estilo RPG.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Final Fight One",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Nintendo R&D2",
+  "genre": "Platform",
+  "hook_en": "Protect Baby Mario with egg-tossing precision in this pastel storybook masterpiece ported cleanly to GBA.",
+  "hook_pt": "Proteja o Bebê Mario arremessando ovos com precisão nesta obra-prima em estilo livro ilustrado adaptada para o GBA.",
+  "id": "gba_super_mario_advance_3_yoshi_s_island",
+  "player_en": "Players marvel at its timeless crayon-art charm, rich secret stages, and the six brand-new GBA levels unlocked after finishing the main quest.",
+  "player_pt": "Jogadores se encantam com o visual atemporal em giz de cera, segredos bem escondidos e as seis fases inéditas liberadas após o fim da campanha.",
+  "pub": "Nintendo",
+  "reception_en": "Universal acclaim greeted its 2002 GBA arrival, celebrated as a faithful showcase of one of Nintendo's most inventive 2D platformers.",
+  "reception_pt": "Recebeu aclamação geral ao chegar ao GBA em 2002, celebrado como uma adaptação fiel de um dos jogos de plataforma 2D mais inventivos da Nintendo.",
+  "release_date": "2002-09-20",
+  "sources": "Libretro DB · Wikipedia (Yoshi's Island)",
+  "story_en": "Developed by Nintendo R&D2 and released in 2002, Super Mario Advance 3: Yoshi's Island adapts the 1995 Super Nintendo classic Super Mario World 2: Yoshi's Island for the Game Boy Advance. When Kamek kidnaps Baby Luigi, a relay of colorful Yoshis must carry Baby Mario safely across hand-drawn worlds, swallowing enemies to make throwable eggs and transforming into helicopters, moles, and trains. Alongside faithful 16-bit scaling effects and boss fights, the GBA version adds six exclusive Secret Stages.",
+  "story_pt": "Desenvolvido pela Nintendo R&D2 e lançado em 2002, Super Mario Advance 3: Yoshi's Island adapta o clássico de 1995 do Super Nintendo, Super Mario World 2: Yoshi's Island, para o Game Boy Advance. Quando Kamek sequestra o Bebê Luigi, uma equipe de Yoshis coloridos precisa carregar o Bebê Mario em segurança por mundos desenhados à mão, engolindo inimigos para criar ovos e se transformando em helicóptero, toupeira ou trem. Além dos chefes criativos originais, o cartucho de GBA inclui seis fases secretas inéditas.",
+  "trivia_en": "Since the GBA lacked the SNES Super FX2 coprocessor, Nintendo R&D2 ingeniously recreated Yoshi's Island's rotating sprites and wavy \"Touch Fuzzy, Get Dizzy\" distortions using the GBA's native hardware and clever programming.",
+  "trivia_pt": "Como o GBA não possuía o chip Super FX2 do Super Nintendo, a Nintendo R&D2 recriou todos os efeitos de rotação e distorção — incluindo o clássico efeito psicodélico de Touch Fuzzy, Get Dizzy — direto no hardware do portátil.",
+  "x_to_y": [
+    {
+      "game": "Super Mario Advance 2: Super Mario World",
+      "reason_en": "The sister SNES-to-GBA Mario port pairing seamlessly with Yoshi's Island.",
+      "reason_pt": "O outro grande clássico do SNES convertido com primor para o GBA na mesma linha.",
+      "type": "series"
+    },
+    {
+      "game": "Yoshi's Island DS",
+      "reason_en": "The Nintendo DS sequel adding multiple babies with unique Yoshi abilities.",
+      "reason_pt": "A sequência para Nintendo DS que adiciona vários bebês com habilidades únicas para o Yoshi.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Super Mario Advance 3 - Yoshi's Island",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

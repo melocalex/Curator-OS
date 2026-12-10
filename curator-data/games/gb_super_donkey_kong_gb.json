@@ -1,0 +1,42 @@
+{
+  "dev": "Rare",
+  "genre": "Platform",
+  "hook_en": "Rare's pre-rendered jungle magic hits the pocket screen with brand-new levels and golden bananas.",
+  "hook_pt": "A magia pré-renderizada da Rare chega ao portátil com fases inéditas e bananas douradas para coletar.",
+  "id": "gb_super_donkey_kong_gb",
+  "player_en": "Fans praise how well it captures Donkey Kong Country's look and David Wise-inspired tunes, though monochrome screen blur can make jumps tight.",
+  "player_pt": "Fãs elogiam como o jogo captura o visual de Donkey Kong Country e a trilha marcante, embora o desfoque da tela monocromática torne alguns saltos apertados.",
+  "pub": "Nintendo",
+  "reception_en": "Praised upon its 1995 release as an impressive technical feat on the original Game Boy, adapting Rare's Advanced Computer Modeling aesthetic to 4-shade monochrome.",
+  "reception_pt": "Elogiado em 1995 como um feito técnico impressionante no Game Boy original, adaptando a estética de modelagem avançada da Rare para quatro tons monocromáticos.",
+  "sources": "Libretro DB · Wikipedia (Donkey Kong Land)",
+  "story_en": "Known in Japan as Super Donkey Kong GB and worldwide as Donkey Kong Land, this 1995 platformer was built from the ground up by Rare for the Game Boy. Rather than a straight port of SNES's Donkey Kong Country, it stars Donkey and Diddy Kong across four original worlds with distinct level designs and boss fights.",
+  "story_pt": "Conhecido no Japão como Super Donkey Kong GB e no Ocidente como Donkey Kong Land, este jogo de plataforma de 1995 foi criado do zero pela Rare para o Game Boy. Em vez de uma conversão direta de Donkey Kong Country, traz Donkey e Diddy Kong em quatro mundos inéditos com fases e chefes próprios.",
+  "trivia_en": "Like its SNES sibling, the North American and European cartridges famously shipped in bright banana-yellow plastic shells.",
+  "trivia_pt": "Assim como nos EUA e Europa o cartucho vinha em plástico amarelo-banana marcante, a versão japonesa manteve o visual icônico da série.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Land 2",
+      "reason_en": "The follow-up starring Diddy and Dixie Kong with refined visibility.",
+      "reason_pt": "A sequência estrelada por Diddy e Dixie Kong com visibilidade aprimorada.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country (SNES)",
+      "reason_en": "The 16-bit blockbuster that inspired this handheld adventure.",
+      "reason_pt": "O clássico de 16 bits que inspirou esta aventura portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Wario Land: Super Mario Land 3",
+      "reason_en": "Top-tier, richly detailed 1994-1995 Game Boy platforming.",
+      "reason_pt": "Plataforma de altíssimo nível e cheia de detalhes no Game Boy clássico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Donkey Kong GB",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

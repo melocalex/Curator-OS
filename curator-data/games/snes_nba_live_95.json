@@ -1,0 +1,42 @@
+{
+  "dev": "Hitmen Productions",
+  "genre": "Sports",
+  "hook_en": "An isometric camera, player trades, and 5-on-5 simulation polish launch EA Sports' defining basketball dynasty.",
+  "hook_pt": "Câmera isométrica, troca de atletas e simulação 5 contra 5 inauguram a maior dinastia do basquete da EA Sports.",
+  "id": "snes_nba_live_95",
+  "player_en": "Sports gamers revere NBA Live 95 as a watershed moment on SNES, praising its intuitive isometric court view, passing icons, and full season customization.",
+  "player_pt": "Fãs de esportes reverenciam NBA Live 95 como um divisor de águas no SNES, elogiando a visão isométrica intuitiva, os ícones de passe e a personalização completa da temporada.",
+  "pub": "EA Sports",
+  "reception_en": "NBA Live 95 won widespread acclaim—and multiple Best Sports Game honors—for reinventing console basketball with smooth isometric visuals and responsive team control.",
+  "reception_pt": "NBA Live 95 conquistou aclamação generalizada e prêmios de melhor jogo esportivo do ano ao reinventar o basquete nos consoles com visão isométrica fluida e controle tático responsivo.",
+  "sources": "Libretro DB · Wikipedia (NBA Live 95)",
+  "story_en": "Developed by Hitmen Productions and published by EA Sports in October 1994 as the successor to NBA Showdown, NBA Live 95 marked the birth of the iconic NBA Live series. Shifting from side-scrolling courts to an isometric broadcast angle, it introduced icon passing, free-agent signing, and deep team management.",
+  "story_pt": "Desenvolvido pela Hitmen Productions e publicado pela EA Sports em outubro de 1994 como sucessor de NBA Showdown, NBA Live 95 inaugurou a icônica série NBA Live. Trocando a câmera lateral pelo ângulo isométrico, trouxe passes por ícone, mercado de agentes livres e gestão completa de elenco.",
+  "trivia_en": "Because of licensing rules at the time, Michael Jordan and Charles Barkley did not appear in the official roster—though the new Create-a-Player feature let fans build them themselves.",
+  "trivia_pt": "Por questões de licenciamento da época, Michael Jordan e Charles Barkley ficaram fora do elenco oficial — mas o modo de criação permitia que os fãs os recriassem na hora.",
+  "x_to_y": [
+    {
+      "game": "NBA Showdown",
+      "reason_en": "The final side-view EA Sports predecessor before NBA Live changed the angle.",
+      "reason_pt": "O último antecessor de visão lateral da EA Sports antes da virada isométrica.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Live 96",
+      "reason_en": "Refines the isometric engine with Create-a-Player upgrades and faster play.",
+      "reason_pt": "Refina o motor isométrico com melhorias na criação de atletas e ritmo mais ágil.",
+      "type": "series"
+    },
+    {
+      "game": "NHL '95",
+      "reason_en": "Shares EA Sports' landmark mid-90s leap into deep season management on SNES.",
+      "reason_pt": "Compartilha o salto histórico da EA Sports em gestão de temporadas no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "NBA Live 95",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

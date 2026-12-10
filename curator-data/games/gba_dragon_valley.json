@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown (Regional ROM Archive)",
+  "genre": "Adventure / Platform",
+  "hook_en": "An enigmatic translated GBA archive listing evoking serene fantasy valleys populated by winged dragons.",
+  "hook_pt": "Um misterioso título traduzido de acervos de GBA que remete a vales fantásticos povoados por dragões alados.",
+  "id": "gba_dragon_valley",
+  "player_en": "ROM preservationists identify 'Dragon Valley' as an unofficial translated label found on multi-cart lists rather than an official Western GBA title.",
+  "player_pt": "Preservadores de ROMs identificam 'Dragon Valley' como um rótulo traduzido informal presente em listas de multicartuchos, sem lançamento oficial com esse nome.",
+  "pub": "Regional ROM Archive",
+  "reception_en": "No verified commercial reviews exist under the title Dragon Valley for Game Boy Advance, as it originates from regional compilation naming.",
+  "reception_pt": "Não existem análises comerciais verificadas para o título Dragon Valley no Game Boy Advance, já que o nome vem de compilações regionais.",
+  "sources": "Curator Archive",
+  "story_en": "'Dragon Valley' appears in translated Game Boy Advance archive directories without a corresponding official retail game bearing that English title. Distributors of regional compilation cards frequently coined concise, literal English names like 'Dragon Valley' when cataloging imported or localized fantasy titles.",
+  "story_pt": "'Dragon Valley' figura em diretórios traduzidos de Game Boy Advance sem um jogo comercial oficial correspondente com esse título em inglês. Distribuidores de coletâneas regionais costumavam criar nomes curtos e literais como 'Dragon Valley' ao catalogar títulos de fantasia importados ou localizados.",
+  "trivia_en": "Retro archive curators cross-reference ROM checksums rather than translated filenames to uncover which underlying Japanese or Western game sits behind labels like this.",
+  "trivia_pt": "Curadores de acervos retrô verificam o checksum das ROMs em vez do nome traduzido do arquivo para identificar qual jogo real está por trás de títulos assim.",
+  "x_to_y": [
+    {
+      "game": "Spyro 2: Season of Flame",
+      "reason_en": "Official GBA dragon platformer starring Spyro across fiery and frozen realms.",
+      "reason_pt": "Plataforma oficial de dragão no GBA estrelado por Spyro por reinos de fogo e gelo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Breath of Fire II",
+      "reason_en": "Beloved 16-bit dragon RPG brought cleanly to the Game Boy Advance.",
+      "reason_pt": "Querido RPG de dragões dos 16 bits levado com fidelidade ao Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000s",
+  "title": "Dragon Valley",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Westwood Associates",
+  "genre": "Flight Simulation / Action",
+  "hook_en": "Take to the skies of Krynn atop mighty metallic dragons in this Dungeons & Dragons aerial combat adventure.",
+  "hook_pt": "Cruce os céus de Krynn montado em poderosos dragões metálicos nessa aventura aérea de Dungeons & Dragons.",
+  "id": "SMS_dragon_strike",
+  "player_en": "Retro RPG and flight-sim fans remember Westwood's 1990 D&D title for its thrilling premise of dogfighting evil dragons mid-air.",
+  "player_pt": "Fãs de RPG retrô e simulação lembram do título de 1990 da Westwood pela proposta empolgante de combates aéreos entre dragões.",
+  "pub": "Strategic Simulations (SSI)",
+  "reception_en": "Praised upon its original 1990 PC and console debut as a unique action spin on the Dragonlance license, blending flight combat with RPG lore.",
+  "reception_pt": "Elogiado em sua estreia original de 1990 em PC e consoles por misturar combates aéreos intensos com a mitologia de Dragonlance.",
+  "sources": "Wikipedia (DragonStrike (video game))",
+  "story_en": "Developed by Westwood Associates and published by SSI in 1990, DragonStrike brought Dungeons & Dragons' Dragonlance saga into 3D/top-down dragon-riding combat during the War of the Lance. Note: While originally built for MS-DOS, Amiga, and NES rather than an official Sega Master System retail cartridge, it occasionally surfaces in cross-platform retro collections.",
+  "story_pt": "Desenvolvido pela Westwood Associates e lançado pela SSI em 1990, DragonStrike levou a saga Dragonlance de Dungeons & Dragons para combates aéreos sobre dragões durante a Guerra da Lança. Vale notar que o título original estreou em computadores e no NES, aparecendo aqui como registro atípico de catálogo.",
+  "trivia_en": "DragonStrike was created by Westwood Associates—the studio that just two years later revolutionized real-time strategy with Dune II!",
+  "trivia_pt": "DragonStrike foi criado pela Westwood Associates—o mesmo estúdio que dois anos depois revolucionaria a estratégia em tempo real com Dune II!",
+  "x_to_y": [
+    {
+      "game": "After Burner (SMS)",
+      "reason_en": "Delivers fast behind-the-back aerial lock-on shooting on official Master System hardware.",
+      "reason_pt": "Oferece combates aéreos velozes com mira travada diretamente no hardware do Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Phantasy Star (SMS)",
+      "reason_en": "The Master System's flagship epic RPG if you're hunting deep sword-and-dragon lore.",
+      "reason_pt": "O grande RPG épico do Master System para quem busca mundos ricos de fantasia e aventura.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Dragon Strike",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

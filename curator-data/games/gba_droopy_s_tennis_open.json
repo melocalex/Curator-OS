@@ -1,0 +1,37 @@
+{
+  "dev": "Bit Managers",
+  "genre": "Sports",
+  "hook_en": "Serve up wacky cartoon tennis with MGM's deadpan hound Droopy and pals in a Europe-exclusive GBA sports gem.",
+  "hook_pt": "Sacadas cômicas e partidas animadas com o cãozinho Droopy e sua turma neste curioso jogo de tênis exclusivo da Europa no GBA.",
+  "id": "gba_droopy_s_tennis_open",
+  "player_en": "Sports and MGM cartoon fans praise its sharp pixel animation, power-shot variety, and surprisingly responsive arcade tennis physics.",
+  "player_pt": "Fãs de esportes e desenhos da MGM elogiam a pixel art expressiva, os golpes especiais e a física surpreendentemente gostosa do tênis arcade.",
+  "pub": "Light & Shadow Productions (LSP)",
+  "reception_en": "Earned warm European reception as a cheerful, accessible handheld tennis game full of classic Tex Avery slapstick charm.",
+  "reception_pt": "Teve boa acolhida na Europa como um jogo portátil de tênis divertido e acessível, cheio do humor clássico dos desenhos de Tex Avery.",
+  "release_date": "2002-06-14",
+  "sources": "Libretro DB · Wikipedia (Droopy's Tennis Open)",
+  "story_en": "Developed by Spanish studio Bit Managers and published exclusively in Europe by Light & Shadow Productions (LSP) in 2002, Droopy's Tennis Open brings MGM Cartoons' beloved basset hound to the court. Six colorful characters compete across cartoon-themed arenas armed with wild special serves and comic sound effects.",
+  "story_pt": "Desenvolvido pelo estúdio espanhol Bit Managers e publicado exclusivamente na Europa pela Light & Shadow Productions (LSP) em 2002, Droopy's Tennis Open leva o famoso cão da MGM às quadras. Seis personagens carismáticos disputam partidas em arenas temáticas com saques especiais e efeitos cômicos.",
+  "trivia_en": "Spanish developer Bit Managers was renowned for squeezing impressive visuals and sound out of Nintendo handhelds—from Game Boy classics like Asterix to GBA sports titles.",
+  "trivia_pt": "O estúdio espanhol Bit Managers era famoso por extrair gráficos e sons impressionantes dos portáteis da Nintendo, desde clássicos do Game Boy até títulos de esporte no GBA.",
+  "x_to_y": [
+    {
+      "game": "Mario Tennis: Power Tour",
+      "reason_en": "The gold standard of GBA handheld tennis, adding RPG story progression and deep court mechanics.",
+      "reason_pt": "O padrão ouro do tênis no GBA, somando campanha de RPG e mecânicas profundas de quadra.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tennis Masters Series 2003",
+      "reason_en": "Another European-flavored handheld court challenger with crisp GBA match pacing.",
+      "reason_pt": "Outro título portátil de tênis com ritmo ágil de partida no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Droopy's Tennis Open",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

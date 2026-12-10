@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Sports",
+  "hook_en": "Adjust ball weight, oil patterns, and hook spin in a surprisingly deep late-era SNES Brunswick bowling simulation.",
+  "hook_pt": "Ajuste o peso da bola, padrões de óleo e efeito de curva nesta surpreendentemente profunda simulação de boliche do fim do SNES.",
+  "id": "snes_brunswick_world_tournament_of_champions",
+  "player_en": "Retro bowling fans appreciate its realistic lane physics and ball customization, though many note its very late 1997 release meant it slipped past most players.",
+  "player_pt": "Fãs de boliche retrô elogiam a física realista da pista e a personalização das bolas, embora o lançamento tardio em 1997 tenha feito o jogo passar despercebido por muitos.",
+  "pub": "THQ",
+  "reception_en": "Released well into the PlayStation and N64 era, it received brief coverage praising solid bowling mechanics and authentic Brunswick licensing, alongside dated 16-bit presentation.",
+  "reception_pt": "Lançado já na era do PlayStation e Nintendo 64, recebeu cobertura discreta elogiando a física competente e a licença oficial Brunswick, apesar do visual 16-bit datado para 1997.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Tiertex Design Studios and published by THQ in 1997, Brunswick World Tournament of Champions stands among the final sports titles released for the SNES in North America. Featuring official Brunswick balls, adjustable alley oil conditions, and tournament brackets, it emphasizes precision aim and spin control over arcade flash.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Tiertex e publicado pela THQ em 1997, Brunswick World Tournament of Champions figura entre os últimos jogos de esporte lançados para o SNES na América do Norte. Com bolas oficiais Brunswick, ajuste de óleo na pista e torneios completos, ele prioriza mira precisa e controle de efeito.",
+  "trivia_en": "Arriving in August 1997, it launched nearly a year after the Nintendo 64 debuted in North America, making it one of the very last licensed third-party SNES releases.",
+  "trivia_pt": "Chegando às lojas em agosto de 1997, saiu quase um ano após a estreia do Nintendo 64 na América do Norte, sendo um dos últimos jogos licenciados de terceiros do SNES.",
+  "x_to_y": [
+    {
+      "game": "Super Bowling",
+      "reason_en": "A charming, arcade-leaning 16-bit SNES bowling alternative with quicker pick-up-and-play matches.",
+      "reason_pt": "Uma alternativa mais arcade e descontraída de boliche em 16-bit para partidas rápidas no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Championship Pool",
+      "reason_en": "Another methodical, precision-driven 16-bit parlor sports simulation on SNES.",
+      "reason_pt": "Outro simulador esportivo de salão focado em precisão e controle de trajetória no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Brunswick World Tournament of Champions",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

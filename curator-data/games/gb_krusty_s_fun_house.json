@@ -1,0 +1,37 @@
+{
+  "dev": "Audiogenic Software",
+  "genre": "Puzzle",
+  "hook_en": "Team up with Springfield's grumpy clown to outsmart and exterminate waves of mischievous rats in this Lemmings-inspired puzzle caper.",
+  "hook_pt": "Junte-se ao palhaço rabugento de Springfield para guiar e eliminar hordas de ratos neste quebra-cabeça inspirado em Lemmings.",
+  "id": "gb_krusty_s_fun_house",
+  "player_en": "Retro fans enjoy the clever spatial puzzles and recognizable Simpsons charm, though some note the tiny monochrome sprites take getting used to.",
+  "player_pt": "Fãs retrô curtem os quebra-cabeças espaciais inteligentes e o charme de Os Simpsons, embora notem que os sprites pequenos em monocromático exigem adaptação.",
+  "pub": "Acclaim",
+  "reception_en": "Praised by contemporary handheld reviewers for translating the multi-platform rat-trapping puzzle formula cleanly onto the Game Boy screen.",
+  "reception_pt": "Elogiado pela crítica portátil da época por adaptar com competência a fórmula multiplataforma de capturar ratos para a tela do Game Boy.",
+  "release_date": "1993-01-01",
+  "sources": "Libretro DB · Wikipedia (Krusty's Fun House)",
+  "story_en": "Originally designed by Audiogenic Software as Rat-Trap before Acclaim licensed The Simpsons, Krusty's Fun House challenges players to guide wandering rats into traps using blocks, fans, and pipes. The Game Boy port condensed the puzzle-platforming stages for portable play while keeping Bart, Homer, and Sideshow Mel as trap operators.",
+  "story_pt": "Originalmente criado pela Audiogenic Software como Rat-Trap antes de a Acclaim licenciar Os Simpsons, Krusty's Fun House desafia o jogador a conduzir ratos até armadilhas usando blocos, ventiladores e canos. A versão de Game Boy adaptou as fases de quebra-cabeça e plataforma para o portátil, mantendo Bart, Homer e Sideshow Mel no comando das armadilhas.",
+  "trivia_en": "Audiogenic originally pitched the game with an original non-licensed cast before Acclaim rebranded it around Krusty the Clown to tap into early-1990s Simpsons mania.",
+  "trivia_pt": "A Audiogenic concebeu o jogo com personagens originais antes de a Acclaim transformá-lo em um título do palhaço Krusty para aproveitar a febre de Os Simpsons no início dos anos 1990.",
+  "x_to_y": [
+    {
+      "game": "Lemmings",
+      "reason_en": "Built around the same brain-teasing loop of guiding oblivious creatures safely—or into traps.",
+      "reason_pt": "Segue o mesmo ciclo engenhoso de manipular o caminho de criaturas teimosas fase a fase.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bart vs. the Juggernauts",
+      "reason_en": "Another early Game Boy Simpsons release published by Acclaim.",
+      "reason_pt": "Outro lançamento clássico de Os Simpsons para Game Boy publicado pela Acclaim.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Krusty's Fun House",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

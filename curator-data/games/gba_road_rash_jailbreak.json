@@ -1,0 +1,36 @@
+{
+  "dev": "Magic Pockets",
+  "genre": "Racing",
+  "hook_en": "Tear down chaotic highways, swing chains at rival bikers, and outrun the law in the GBA's final Road Rash!",
+  "hook_pt": "Rasgue rodovias caóticas, acerte rivais com correntes e fuja da polícia no último Road Rash oficial do GBA!",
+  "id": "gba_road_rash_jailbreak",
+  "player_en": "Handheld racing fans appreciate Magic Pockets' Mode-7-style road scaling and classic combat spirit, even if the soundtrack feels thin compared to the 16-bit originals.",
+  "player_pt": "Fãs de corrida portátil elogiam a sensação de velocidade estilo Mode-7 da Magic Pockets e o espírito combativo, apesar da trilha sonora mais simples que nos 16 bits.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics generally considered it a serviceable portable adaptation that captured the series' biker-brawling attitude while showing rough edges in track variety and audio.",
+  "reception_pt": "A crítica considerou o jogo uma adaptação portátil competente, capturando a atitude briguenta da série, mas com limitações na variedade de pistas e áudio.",
+  "sources": "Libretro DB · Wikipedia (Road Rash: Jailbreak)",
+  "story_en": "Developed by Magic Pockets and published by Electronic Arts in 2003, Road Rash: Jailbreak brought EA's iconic motorcycle combat series to the Game Boy Advance three years after its PlayStation debut. Players race across illegal open-road circuits while kicking, clubbing, and chaining rival bikers out of the saddle as police cruisers close in.",
+  "story_pt": "Desenvolvido pela Magic Pockets e publicado pela Electronic Arts em 2003, Road Rash: Jailbreak levou a icônica série de corrida e pancadaria sobre duas rodas ao Game Boy Advance três anos após a estreia no PlayStation. Os jogadores disputam rachas em rodovias enquanto derrubam rivais com chutes e correntes sob perseguição policial.",
+  "trivia_en": "This GBA port stands as the sixth and final official installment ever released in the long-running Road Rash franchise.",
+  "trivia_pt": "Esta versão para GBA marca o sexto e último lançamento oficial da tradicional franquia Road Rash.",
+  "x_to_y": [
+    {
+      "game": "Road Rash II",
+      "reason_en": "The golden-era 16-bit classic that defined the series' chaotic highway brawling.",
+      "reason_pt": "O clássico da era 16 bits que consagrou as corridas caóticas e brigas de moto da franquia.",
+      "type": "series"
+    },
+    {
+      "game": "Moto Racer Advance",
+      "reason_en": "Showcases blistering pseudo-3D motorcycle racing physics on the Game Boy Advance.",
+      "reason_pt": "Demonstra corridas de moto em pseudo-3D de altíssima velocidade no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2003",
+  "title": "Road Rash - Jailbreak",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Step into the Monday Night Raw ring with unique finishers, signature taunts, and six-man mayhem.",
+  "hook_pt": "Suba ao ringue do Monday Night Raw com golpes finais exclusivos, provocações e caos com seis lutadores.",
+  "id": "snes_wwf_raw",
+  "player_en": "90s wrestling fans cherish its deep roster—featuring Bret Hart, Undertaker, and Diesel—plus the thrill of tossing rivals into steel chairs outside the ring.",
+  "player_pt": "Fãs de luta livre dos anos 90 adoram o elenco com Bret Hart, Undertaker e Diesel e a chance de jogar rivais nas cadeiras fora do ringue.",
+  "pub": "LJN",
+  "reception_en": "Well received as the pinnacle of Sculptured Software's 16-bit WWF trilogy, adding character-specific moves and wild match rules over Royal Rumble.",
+  "reception_pt": "Bem recebido como o auge da trilogia WWF de 16 bits da Sculptured Software, trazendo golpes exclusivos por lutador e regras variadas em relação a Royal Rumble.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Wrapping up Sculptured Software's 16-bit WWF grappling trilogy for LJN in 1994, WWF Raw builds directly on the tug-of-war lockup engine of Super WrestleMania and Royal Rumble. Twelve superstars—including Shawn Michaels, Razor Ramon, Owen Hart, and Luna Vachon—battle in One-on-One, Tag Team, Raw Endurance, Bedlam, and Royal Rumble bouts. Each wrestler sports distinct stats, unique mega moves, and signature finishing maneuvers rather than shared generic slams.",
+  "story_pt": "Encerrando a trilogia 16 bits de WWF da Sculptured Software para a LJN em 1994, WWF Raw evolui o sistema de agarrão dos antecessores. Doze astros — incluindo Shawn Michaels, Razor Ramon, Owen Hart e Luna Vachon — disputam lutas individuais, duplas, Bedlam e Royal Rumble. Cada lutador conta com atributos próprios, megagolpes inéditos e finalizações exclusivas em vez de movimentos genéricos compartilhados.",
+  "trivia_en": "WWF Raw was the first game in Sculptured Software's SNES wrestling trilogy to feature female wrestler Luna Vachon on the playable roster.",
+  "trivia_pt": "WWF Raw foi o primeiro título da trilogia de wrestling da Sculptured Software no SNES a incluir uma lutadora jogável, Luna Vachon.",
+  "x_to_y": [
+    {
+      "game": "WWF Royal Rumble",
+      "reason_en": "The 1993 predecessor that introduced finishers and the iconic Rumble match.",
+      "reason_pt": "O antecessor de 1993 que introduziu finalizações e a disputa Royal Rumble.",
+      "type": "series"
+    },
+    {
+      "game": "WWF Super WrestleMania",
+      "reason_en": "The 1992 opener that kicked off the 16-bit WWF grappling trilogy.",
+      "reason_pt": "O jogo de 1992 que deu início à trilogia de luta livre nos 16 bits.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "WWF Raw",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Tose",
+  "genre": "Sports",
+  "hook_en": "Hit the pitch in a Japan-only 1993 Game Boy soccer match endorsed by star striker Nobuhiro Takeda.",
+  "hook_pt": "Entre em campo neste futebol exclusivo do Japão de 1993 estrelado pelo atacante Nobuhiro Takeda.",
+  "id": "gb_takeda_nobuhiro_no_ace_striker",
+  "player_en": "Remembered fondly by Japanese handheld soccer fans and importers for accessible arcade pacing and crisp overhead/side-view pitch action.",
+  "player_pt": "Lembrado por fãs de futebol portátil e importadores pelo ritmo acessível de arcade e pela leitura clara das jogadas em campo.",
+  "pub": "Jaleco",
+  "reception_en": "A solid, region-exclusive sports release in Japan that rode the early-1990s J.League soccer boom on Nintendo's handheld.",
+  "reception_pt": "Um título esportivo sólido exclusivo do Japão que surfou o boom da J.League no início dos anos 1990 no portátil da Nintendo.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by prolific studio Tose and published by Jaleco in 1993, Takeda Nobuhiro no Ace Striker is a Japan-exclusive soccer title starring Verdy Kawasaki and national-team forward Nobuhiro Takeda. Players lead teams through brisk handheld matches with simple pass, shoot, and tackle controls suited to quick portable play.",
+  "story_pt": "Desenvolvido pela veterana Tose e publicado pela Jaleco em 1993, Takeda Nobuhiro no Ace Striker é um jogo de futebol exclusivo do Japão estrelado pelo atacante do Verdy Kawasaki e da seleção japonesa. O título entrega partidas ágeis no Game Boy com comandos diretos de passe, chute e carrinho.",
+  "trivia_en": "Nobuhiro Takeda was one of the poster stars of the J.League's inaugural 1993 season, making this one of several celebrity-endorsed sports cartridges from Jaleco's Goal! era.",
+  "trivia_pt": "Nobuhiro Takeda foi um dos grandes rostos da temporada inaugural da J.League em 1993, tornando o jogo parte da onda de títulos licenciados pela Jaleco.",
+  "x_to_y": [
+    {
+      "game": "Goal! (Game Boy)",
+      "reason_en": "Jaleco's flagship handheld soccer series released worldwide.",
+      "reason_pt": "A principal série portátil de futebol da Jaleco lançada no mundo todo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nintendo World Cup (Game Boy)",
+      "reason_en": "Punchy, arcade-style handheld soccer with unforgettable special shots.",
+      "reason_pt": "Futebol portátil estilo arcade com chutes especiais inesquecíveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Takeda Nobuhiro no Ace Striker",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

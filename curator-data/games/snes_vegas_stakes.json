@@ -1,0 +1,43 @@
+{
+  "dev": "HAL Laboratory",
+  "genre": "Simulation",
+  "hook_en": "Turn $1,000 into a high-roller fortune across five Strip casinos while dodging shady grifters in HAL Laboratory's charming gambling sim.",
+  "hook_pt": "Transforme US$ 1.000 em uma fortuna por cinco cassinos evitando golpistas nesta charmosa simulação da HAL Laboratory.",
+  "id": "snes_vegas_stakes",
+  "player_en": "Retro players adore Vegas Stakes not just for its smooth blackjack, roulette, and craps tables, but for its hilarious random encounters with casino oddballs.",
+  "player_pt": "Jogadores retrô adoram Vegas Stakes não só pelas mesas de blackjack, roleta e dados, mas pelos encontros aleatórios impagáveis com figuras excêntricas do cassino.",
+  "pub": "Nintendo",
+  "reception_en": "Critics applauded its addictive table variety, lively casino atmosphere, and four-player support, calling it a standout among 16-bit gambling titles.",
+  "reception_pt": "A crítica elogiou a variedade viciante das mesas, o clima animado de cassino e o suporte para até quatro jogadores, destacando-o entre os títulos do gênero nos 16-bit.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Vegas Stakes)",
+  "story_en": "Developed by HAL Laboratory and published by Nintendo in 1993 (and Imagineer in Japan as Las Vegas Dream), Vegas Stakes hands you a $1,000 bankroll and an open invitation to break the bank. Players bounce between five escalating casinos playing blackjack, poker, roulette, craps, and slots, aiming to amass $10 million to unlock the ultra-exclusive Laurel Palace. Along the way, colorful NPCs approach with side bets, lost jewelry, investment scams, and lucky tips that inject narrative personality into every session.",
+  "story_pt": "Desenvolvido pela HAL Laboratory e publicado pela Nintendo em 1993 (e pela Imagineer no Japão como Las Vegas Dream), Vegas Stakes entrega mil dólares iniciais para tentar quebrar a banca. O jogador percorre cinco cassinos cada vez mais luxuosos jogando blackjack, pôquer, roleta, dados e caça-níqueis rumo à meta de US$ 10 milhões para acessar o exclusivo Laurel Palace. No caminho, personagens curiosos surgem com apostas paralelas, joias perdidas e golpes disfarçados que dão personalidade única à jogatina.",
+  "trivia_en": "Like several early Nintendo-published sims, Vegas Stakes supports the Super NES Mouse and allows up to four players to pass the controller or compete together.",
+  "trivia_pt": "Como outros simuladores publicados pela Nintendo na época, Vegas Stakes oferece suporte ao Super NES Mouse e permite partidas com até quatro participantes.",
+  "x_to_y": [
+    {
+      "game": "Super Caesars Palace",
+      "reason_en": "Another popular 1993 SNES casino simulation featuring classic table games and crisp presentation.",
+      "reason_pt": "Outra simulação famosa de cassino de 1993 no SNES com jogos de mesa clássicos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SimCity",
+      "reason_en": "Another HAL Laboratory-involved SNES simulation famed for relaxed pacing and endless replay value.",
+      "reason_pt": "Outro simulador do SNES com participação da HAL Laboratory famoso pelo ritmo envolvente.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Monopoly",
+      "reason_en": "Classic SNES board-game adaptation great for cozy multiplayer nights.",
+      "reason_pt": "Adaptação clássica de tabuleiro no SNES ideal para partidas em grupo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Vegas Stakes",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

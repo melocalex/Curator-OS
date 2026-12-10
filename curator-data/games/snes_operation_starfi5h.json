@@ -1,0 +1,36 @@
+{
+  "dev": "Vectordean",
+  "genre": "Action",
+  "hook_en": "Bounce across a cheese-sculpted Moon as aquatic superspy James Pond to foil Dr. Maybe's lunar scheme.",
+  "hook_pt": "Salte por uma Lua feita de queijo como o superespião aquático James Pond para frustrar o plano lunar do Dr. Maybe.",
+  "id": "snes_operation_starfi5h",
+  "player_en": "Fans of European 16-bit platformers enjoy its huge interconnected levels, magnetic boots, and cheeky British humor.",
+  "player_pt": "Fãs de jogos de plataforma europeus em 16 bits curtem seus níveis amplos e interligados, botas magnéticas e humor britânico irreverente.",
+  "pub": "Electronic Arts",
+  "reception_en": "Well liked on European home systems and consoles for colorful sprawling levels and clever gadgetry, even with familiar mascot-platformer feel.",
+  "reception_pt": "Bem aceito nos sistemas europeus e consoles pelas fases coloridas e engenhocas criativas, mesmo seguindo a cartilha clássica dos mascotes da época.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Vectordean and published by Electronic Arts in 1994 (also known as James Pond 3: Operation Starfish), Operation Starfi5h sends the amphibious secret agent and his sidekick Finnius into space. Dr. Maybe has set up mining operations on the Moon—literally constructed of green cheese—forcing Pond to leap through sprawling worlds using jetpacks, fruit-firing guns, and gravity-defying boots. Over 100 interconnected zones reward exploration with secret exits and hidden cheese wedges.",
+  "story_pt": "Desenvolvido pela Vectordean e publicado pela Electronic Arts em 1994 (também conhecido como James Pond 3: Operation Starfish), Operation Starfi5h envia o agente anfíbio e seu parceiro Finnius ao espaço. O vilão Dr. Maybe montou minas na Lua — literalmente feita de queijo verde —, levando Pond a explorar mundos extensos com mochilas a jato, armas de frutas e botas magnéticas. Mais de cem áreas conectadas recompensam a exploração com saídas secretas e pedaços escondidos de queijo.",
+  "trivia_en": "In the series tradition of James Bond parodies, Operation Starfi5h playfully spoofs Goldfinger and 1960s spy thrillers across its gadget names and cutscenes.",
+  "trivia_pt": "Seguindo a tradição de paródias a James Bond da série, Operation Starfi5h brinca com Goldfinger e filmes de espionagem dos anos 60 nos nomes de equipamentos e cenas.",
+  "x_to_y": [
+    {
+      "game": "James Pond 2: Codename RoboCod",
+      "reason_en": "Direct predecessor introducing Pond's stretchy cyborg suit and toy-filled stages.",
+      "reason_pt": "Antecessor direto que apresentou o traje cibernético elástico de Pond e fases cheias de brinquedos.",
+      "type": "series"
+    },
+    {
+      "game": "Zool: Ninja of the Nth Dimension",
+      "reason_en": "Fellow Amiga-born 16-bit European platformer bursting with sweets and speed.",
+      "reason_pt": "Outro jogo de plataforma europeu nascido no Amiga, cheio de doces e velocidade nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Operation Starfi5h",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An elusive translated GBA action entry evoking tokusatsu \"Birdman\" heroes and thunder-charged stage battles.",
+  "hook_pt": "Um misterioso título de ação traduzido do catálogo de GBA que evoca heróis alados estilo tokusatsu e combates eletrizantes.",
+  "id": "gba_bird_man_team_dragon_thunder",
+  "player_en": "ROM preservationists flag Bird Man Team - Dragon Thunder as an intriguing Asian catalog translation—possibly tied to a Famicom PocketNES compilation or regional tokusatsu ROM label.",
+  "player_pt": "Preservacionistas apontam Bird Man Team - Dragon Thunder como uma tradução curiosa de catálogo asiático — possivelmente ligada a compilações de Famicom ou rótulos regionais de tokusatsu.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical scores or contemporary Western reviews exist for this unconfirmed translated catalog entry.",
+  "reception_pt": "Não existem notas críticas verificadas nem análises ocidentais da época para este registro traduzido sem confirmação.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Bird Man Team - Dragon Thunder surfaces in translated GBA archives without confirmed developer, publisher, or release date metadata. In Chinese-language gaming indexes, \"Bird Man Team\" often refers to classic winged hero squads like Choujin Sentai Jetman or Gatchaman, suggesting this entry may stem from a localized action ROM, unlicensed bootleg, or emulated retro cartridge repackaged for GBA.",
+  "story_pt": "Bird Man Team - Dragon Thunder aparece em arquivos traduzidos de GBA sem metadados confirmados de estúdio, publicadora ou ano. Em índices chineses, \"Bird Man Team\" costuma designar esquadrões clássicos como Choujin Sentai Jetman ou Gatchaman, sugerindo uma ROM regionalizada, cartucho não licenciado ou adaptação de clássico empacotada para GBA.",
+  "trivia_en": "Chinese multi-game and PocketNES-wrapped GBA cartridges frequently gave classic 8-bit tokusatsu games dramatic new translated subtitles.",
+  "trivia_pt": "Cartuchos chineses de GBA com emuladores embutidos como o PocketNES costumavam batizar clássicos 8 bits de tokusatsu com novos subtítulos traduzidos de forma dramática.",
+  "x_to_y": [
+    {
+      "game": "Birdman Team - Powerful Commando (GBA)",
+      "reason_en": "A companion translated catalog entry sharing the same winged-hero naming lineage.",
+      "reason_pt": "Entrada irmã no catálogo traduzido que compartilha a mesma linhagem de esquadrão alado.",
+      "type": "series"
+    },
+    {
+      "game": "Astro Boy: Omega Factor (GBA)",
+      "reason_en": "Delivers explosive, golden-standard 2D anime hero action crafted by Treasure for GBA.",
+      "reason_pt": "Entrega ação 2D explosiva e impecável de herói japonês assinada pela Treasure no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Bird Man Team - Dragon Thunder",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

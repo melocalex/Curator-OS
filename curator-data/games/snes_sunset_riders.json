@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Run-and-Gun",
+  "hook_en": "Grab your revolver or shotgun as four Wild West bounty hunters in Konami's sun-drenched SNES arcade classic.",
+  "hook_pt": "Saque seu revólver ou espingarda na pele de quatro caçadores de recompensas do Velho Oeste neste clássico arcade da Konami no SNES.",
+  "id": "snes_sunset_riders",
+  "player_en": "Retro gamers rank Sunset Riders among the greatest arcade-to-SNES conversions ever made, celebrating its catchy soundtrack, horse-riding chases, and quotable boss banter.",
+  "player_pt": "Jogadores retrô colocam Sunset Riders entre as maiores conversões de arcade para o SNES, celebrando a trilha contagiante, as cavalgadas e as frases icônicas dos chefes.",
+  "pub": "Konami",
+  "reception_en": "Critically acclaimed in 1993 for faithfully translating Konami's colorful 1991 coin-op onto the SNES with crisp graphics, great voice samples, and tight two-player co-op action.",
+  "reception_pt": "Aclamado pela crítica em 1993 por adaptar com extrema fidelidade o fliperama colorido de 1991 da Konami ao SNES, com ótimos gráficos, falas digitalizadas e ação cooperativa impecável para dois jogadores.",
+  "sources": "Libretro DB · Wikipedia (Sunset Riders)",
+  "story_en": "Originally a four-player arcade phenomenon from Konami in 1991, Sunset Riders rode onto the Super Nintendo in 1993 with remarkably intact presentation. Players choose among Steve, Billy, Bob, and Cormano, leaping across saloon roofs, galloping alongside runaway trains, and dodging dynamite in pursuit of flamboyant outlaws like Sir Richard Rose. Despite trimming four-player co-op down to two and toning down minor saloon elements for Nintendo of America, the cartridge preserved every stage and digitized boss taunt.",
+  "story_pt": "Originalmente um fenômeno para quatro jogadores nos fliperamas da Konami em 1991, Sunset Riders cavalgou até o Super Nintendo em 1993 com fidelidade impressionante. O jogador escolhe entre Steve, Billy, Bob e Cormano, saltando por telhados de saloons, galopando ao lado de trens em movimento e enfrentando foras da lei excêntricos como Sir Richard Rose. Mesmo reduzido a dois jogadores e com ajustes sutis de censura da Nintendo of America, preservou todas as fases e vozes dos chefes.",
+  "trivia_en": "In the SNES version, Native American enemies from Stage 6 were swapped for generic cowboys, and the saloon dancers' outfits were made slightly more modest compared to the 1991 arcade cabinet.",
+  "trivia_pt": "Na versão de SNES, os inimigos indígenas da fase 6 foram substituídos por caubóis comuns e os trajes das dançarinas do saloon ficaram mais comportados em comparação ao arcade de 1991.",
+  "x_to_y": [
+    {
+      "game": "Wild Guns",
+      "reason_en": "Natsume's beloved steampunk-Western SNES shooter packing equally thrilling gallery gunfire and co-op intensity.",
+      "reason_pt": "O adorado shooter de faroeste steampunk da Natsume no SNES com tiroteio intenso e ótimo modo cooperativo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "Konami's premier SNES run-and-gun powerhouse sharing the exact same tight arcade adrenaline.",
+      "reason_pt": "O grande colosso de corrida e tiro da Konami no SNES com a mesma adrenalina arcade precisa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Sunset Riders",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

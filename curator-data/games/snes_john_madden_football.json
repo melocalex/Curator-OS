@@ -1,0 +1,43 @@
+{
+  "dev": "Park Place Productions",
+  "genre": "Sports",
+  "hook_en": "Call plays from John Madden's actual playbook in the landmark gridiron hit that kicked off EA Sports' football dynasty on SNES!",
+  "hook_pt": "Chame jogadas do livro tático real de John Madden no marco esportivo que iniciou a dinastia do futebol americano da EA no SNES!",
+  "id": "snes_john_madden_football",
+  "player_en": "Retro sports historians cherish it as a foundational 16-bit football title, noting its crisp play-calling menus and surprisingly tactical vertical camera.",
+  "player_pt": "Historiadores dos jogos de esporte valorizam o título como um alicerce dos 16 bits, destacando os menus táticos e a câmera vertical estratégica.",
+  "pub": "Electronic Arts",
+  "reception_en": "Upon hitting the SNES in 1991, John Madden Football earned strong praise for delivering authentic gridiron strategy and smooth gameplay, cementing EA's sports dominance.",
+  "reception_pt": "Ao chegar ao SNES em 1991, John Madden Football recebeu grandes elogios por oferecer estratégia autêntica de futebol americano e jogabilidade fluida, consolidando a força esportiva da EA.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (Madden NFL) · Wikipedia PT",
+  "story_en": "Developed by Park Place Productions and published by Electronic Arts in 1991, John Madden Football brought the groundbreaking 16-bit football franchise to the Super Nintendo. Endorsed by Hall of Fame coach and broadcaster John Madden, it challenged players to master realistic offensive and defensive formations rather than simple arcade scrimmages.",
+  "story_pt": "Desenvolvido pela Park Place Productions e publicado pela Electronic Arts em 1991, John Madden Football levou a revolucionária franquia de futebol americano ao Super Nintendo. Com a assinatura do lendário técnico e comentarista John Madden, o jogo apostou em formações ofensivas e defensivas realistas em vez de ação puramente arcade.",
+  "trivia_en": "Because EA did not yet hold an official NFL team license in 1991, teams were identified only by city names, while the franchise went on to sell over 150 million copies worldwide.",
+  "trivia_pt": "Como a EA ainda não possuía licença oficial da NFL em 1991, as equipes apareciam apenas pelos nomes das cidades; ainda assim, a franquia superou 150 milhões de cópias vendidas no mundo todo.",
+  "x_to_y": [
+    {
+      "game": "John Madden Football '93",
+      "reason_en": "The follow-up SNES installment adding tournament brackets, sudden death, and classic teams.",
+      "reason_pt": "A continuação no SNES que adicionou chaves de torneio, morte súbita e times clássicos.",
+      "type": "series"
+    },
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "Another beloved 16-bit gridiron classic with full NFL licensing and fast arcade-tactical play.",
+      "reason_pt": "Outro clássico adorado dos 16 bits no futebol americano, com licença da NFL e ritmo ágil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Play Action Football",
+      "reason_en": "Nintendo's own SNES football offering featuring college, pro, and high school teams.",
+      "reason_pt": "A aposta própria da Nintendo no futebol americano para SNES, com ligas universitária e profissional.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "John Madden Football",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

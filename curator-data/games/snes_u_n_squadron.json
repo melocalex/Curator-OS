@@ -1,0 +1,43 @@
+{
+  "dev": "Capcom",
+  "genre": "Shooter",
+  "hook_en": "Pick your mercenary pilot, buy upgraded fighter jets, and blast through relentless aerial armadas in Capcom's 16-bit shmup classic.",
+  "hook_pt": "Escolha seu piloto mercenário, compre caças mais potentes e destrua armadas aéreas implacáveis neste clássico shoot 'em up da Capcom.",
+  "id": "snes_u_n_squadron",
+  "player_en": "Shmup fans love how the SNES version expands on the arcade game with a strategic shop system, selectable stages, and punchy synth music.",
+  "player_pt": "Fãs de shoot 'em up adoram como a versão de SNES expande o fliperama com loja tática de aviões, seleção de fases e trilha sonora marcante.",
+  "pub": "Capcom",
+  "reception_en": "Widely acclaimed on the Super NES, U.N. Squadron earned praise for its vibrant parallax graphics, tight controls, and high replayability.",
+  "reception_pt": "Amplamente aclamado no Super NES, U.N. Squadron recebeu elogios pelos gráficos vibrantes em parallax, controles precisos e ótimo fator replay.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (U.N. Squadron)",
+  "story_en": "Originally an arcade shooter titled Area 88 based on Kaoru Shintani's aviation manga, U.N. Squadron arrived on the Super NES as a major early-console showcase for Capcom. While the arcade release ran strictly linear, the SNES version lets players choose among three mercenaries—Shin, Mickey, and Greg—pick missions off a tactical map, and spend bounty cash on six distinct aircraft and special weapons. Its balanced risk-reward shield gauge and roaring boss encounters made it an enduring benchmark for 16-bit horizontal shooters.",
+  "story_pt": "Nascido nos fliperamas como Area 88, baseado no mangá de aviação de Kaoru Shintani, U.N. Squadron estreou no Super NES como uma das grandes vitrines iniciais da Capcom no console. Enquanto o arcade era estritamente linear, a versão de SNES permite escolher entre três mercenários — Shin, Mickey e Greg — selecionar missões em um mapa tático e investir recompensas em seis caças e armas especiais. Sua barra de escudo equilibrada e os chefes memoráveis o consolidaram como referência entre os shooters horizontais 16-bit.",
+  "trivia_en": "Unlike the Japanese Super Famicom release Area 88, the Western U.N. Squadron localization stripped out all manga branding and altered pilot storylines to avoid licensing hurdles.",
+  "trivia_pt": "Ao contrário da edição japonesa Area 88, a localização ocidental como U.N. Squadron removeu todas as referências ao mangá original e adaptou as histórias dos pilotos por questões de licença.",
+  "x_to_y": [
+    {
+      "game": "Gradius III",
+      "reason_en": "Another iconic early SNES horizontal shooter known for weapon customization and fierce bosses.",
+      "reason_pt": "Outro ícone inicial do SNES no gênero horizontal com customização de armas e chefes intensos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "Konami's technical SNES shmup tour-de-force mixing horizontal and vertical stages.",
+      "reason_pt": "Espetáculo técnico da Konami no SNES alternando fases horizontais e verticais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Carrier Air Wing",
+      "reason_en": "Capcom's arcade spiritual successor to U.N. Squadron with similar military jet action.",
+      "reason_pt": "Sucessor espiritual da Capcom nos arcades com a mesma pegada de combate aéreo militar.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "U.N. Squadron",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

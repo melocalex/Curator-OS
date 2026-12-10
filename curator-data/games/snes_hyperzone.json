@@ -1,0 +1,37 @@
+{
+  "dev": "HAL Laboratory",
+  "genre": "Action / Rail Shooter",
+  "hook_en": "Blast across dazzling Mode 7 neon horizons at blistering speed in HAL Laboratory's early SNES showcase.",
+  "hook_pt": "Dispare por horizontes neon em Mode 7 em alta velocidade neste cartão de visitas clássico da HAL Laboratory no início do SNES.",
+  "id": "snes_hyperzone",
+  "player_en": "Retro fans appreciate its hypnotic synth soundtrack, bold geometric enemies, and pure Space Harrier-inspired Mode 7 spectacle, despite its short length.",
+  "player_pt": "Fãs retrô valorizam a trilha sonora sintética hipnotizante, os inimigos geométricos marcantes e o espetáculo em Mode 7 à la Space Harrier, apesar da duração curta.",
+  "pub": "HAL Laboratory",
+  "reception_en": "Early SNES reviewers marveled at HyperZone's smooth Mode 7 scrolling and vibrant visuals in 1991, though later assessments noted repetitive shooting and thin replay value.",
+  "reception_pt": "No lançamento em 1991, a crítica ficou impressionada com a fluidez do Mode 7 e os gráficos vibrantes, embora análises posteriores apontassem repetição nos tiroteios.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (HyperZone)",
+  "story_en": "Developed and published by HAL Laboratory as a 1991 launch-window title for the Super Nintendo, HyperZone was built to flex the console's signature Mode 7 scaling and rotation hardware. Players pilot a futuristic craft skimming over scrolling checkered tracks, blasting abstract alien formations and towering polygon-like bosses. While simple in mechanics, its sleek aesthetic and thumping audio helped showcase what Nintendo's new 16-bit machine could do.",
+  "story_pt": "Desenvolvido e publicado pela HAL Laboratory na janela de lançamento do Super Nintendo em 1991, HyperZone foi criado para exibir o poder de rotação e escala do chip Mode 7. O jogador pilota uma nave futurista sobre pistas quadriculadas em movimento, destruindo formações alienígenas abstratas e chefes imponentes. Apesar das mecânicas simples, o visual estiloso e o som marcante mostraram cedo o potencial do 16-bit da Nintendo.",
+  "trivia_en": "HAL Laboratory co-developed HyperZone shortly before Future Kirby creator Masahiro Sakurai and Satoru Iwata propelled the studio into household-name status.",
+  "trivia_pt": "A HAL Laboratory lançou HyperZone pouco antes de Satoru Iwata e Masahiro Sakurai levarem o estúdio ao estrelato mundial com a série Kirby.",
+  "x_to_y": [
+    {
+      "game": "Star Fox",
+      "reason_en": "Takes SNES 3D rail-shooting to the next level with the Super FX chip.",
+      "reason_pt": "Leva o gênero de tiro sobre trilhos no SNES a outro patamar com o chip Super FX.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-Zero",
+      "reason_en": "Shares the same thrilling 1991 Mode 7 sense of speed and futuristic neon tracks.",
+      "reason_pt": "Compartilha a mesma sensação empolgante de velocidade em Mode 7 e pistas futuristas de 1991.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "HyperZone",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

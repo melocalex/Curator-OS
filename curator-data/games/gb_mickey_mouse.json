@@ -1,0 +1,37 @@
+{
+  "dev": "Kemco",
+  "genre": "Platform",
+  "hook_en": "Dash through multi-story castle rooms as Mickey Mouse, dodging Disney foes and tossing projectiles to rescue Minnie.",
+  "hook_pt": "Corra por salas de castelo com Mickey Mouse, desviando de inimigos e lançando objetos para resgatar Minnie.",
+  "id": "gb_mickey_mouse",
+  "player_en": "Retro collectors enjoy its breezy Crazy Castle puzzle-platforming loop and recognize its unique place in Kemco's cross-region mascot swaps.",
+  "player_pt": "Colecionadores curtem o ritmo leve de plataforma e quebra-cabeça estilo Crazy Castle e sua curiosa história de troca de mascotes entre regiões.",
+  "pub": "Kemco",
+  "reception_en": "Well regarded as an approachable, brisk handheld maze-platformer ideal for quick portable play sessions.",
+  "reception_pt": "Bem visto como um jogo portátil ágil e acessível de labirinto e plataforma, ideal para partidas rápidas.",
+  "release_date": "1991-01-01",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Kemco for the Game Boy in Japan and Europe in 1991 (distinct from Hudson's NES Mickey Mousecapade), Mickey Mouse belongs to Kemco's long-running Crazy Castle series. Players climb stairs, ride pipes, collect hearts or keys, and defeat roaming enemies with crates and weights across compact castle stages.",
+  "story_pt": "Desenvolvido e publicado pela Kemco para Game Boy no Japão e na Europa em 1991 (diferente do Mickey Mousecapade de NES), Mickey Mouse faz parte da longeva série Crazy Castle da Kemco. O jogador sobe escadas, usa canos, coleta itens e derrota inimigos arremessando caixotes e pesos em fases compactas de castelo.",
+  "trivia_en": "Due to regional licensing rights, this exact game was localized in North America as The Bugs Bunny Crazy Castle 2, swapping Mickey and Minnie for Bugs Bunny and Looney Tunes characters.",
+  "trivia_pt": "Por questões regionais de licença, exatamente este mesmo jogo foi lançado na América do Norte como The Bugs Bunny Crazy Castle 2, trocando Mickey pelos Looney Tunes.",
+  "x_to_y": [
+    {
+      "game": "The Bugs Bunny Crazy Castle",
+      "reason_en": "Uses the exact same Kemco castle-maze engine with Warner Bros. characters.",
+      "reason_pt": "Usa exatamente a mesma estrutura de castelo e labirinto da Kemco com personagens da Warner Bros.",
+      "type": "series"
+    },
+    {
+      "game": "Mickey Mouse - Magic Wands!",
+      "reason_en": "Kemco's later Game Boy Mickey outing with puzzle-platforming charm.",
+      "reason_pt": "Outro título posterior de Mickey pela Kemco no Game Boy com foco em quebra-cabeças.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "Mickey Mouse",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

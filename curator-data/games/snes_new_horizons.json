@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Adventure",
+  "hook_en": "Chart uncharted oceans, trade spices, hunt pirates, and carve your own Age of Discovery legend across six stories.",
+  "hook_pt": "Desbrave oceanos inexplorados, negocie especiarias, cace piratas e escreva sua própria lenda da Era dos Descobrimentos em seis histórias.",
+  "id": "snes_new_horizons",
+  "player_en": "Revered as a cozy, endlessly replayable sandbox RPG where mapping the globe, dodging storms, and bargaining in distant ports never gets old.",
+  "player_pt": "Venerado como um RPG sandbox acolhedor e altamente rejogável, em que mapear o globo, fugir de tempestades e pechinchar em portos distantes nunca cansa.",
+  "pub": "Koei",
+  "reception_en": "Celebrated by strategy and RPG fans alike as Koei's most accessible, charming 16-bit simulation thanks to its freedom and character variety.",
+  "reception_pt": "Celebrado por fãs de estratégia e RPG como a simulação 16 bits mais acessível e charmosa da Koei, graças à sua liberdade e variedade de personagens.",
+  "sources": "Libretro DB",
+  "story_en": "Released in North America in 1994 (and known in Japan as Daikoukai Jidai II), New Horizons expands on Koei's original Uncharted Waters with six distinct protagonists—from Portuguese explorer Joao Franco to fiery Spanish privateer Catalina Erantzo. Each hero begins with different ships, allegiances, and goals, yet the entire 16th-century world opens up for trade, cartography, naval duels, and treasure hunting. Rich town portraits and Yoko Kanno's sweeping soundtrack give every voyage real storybook warmth.",
+  "story_pt": "Lançado na América do Norte em 1994 (e conhecido no Japão como Daikoukai Jidai II), New Horizons expande o Uncharted Waters original da Koei com seis protagonistas distintos — do explorador português João Franco à impetuosa corsária espanhola Catalina Erantzo. Cada herói começa com navios, alianças e metas diferentes, mas o mundo do século XVI se abre para comércio, cartografia, duelos navais e caça ao tesouro. Retratos detalhados e a trilha marcante de Yoko Kanno dão calor épico a cada viagem.",
+  "trivia_en": "The soundtrack was composed by Yoko Kanno before she became internationally famous for Cowboy Bebop and Escaflowne.",
+  "trivia_pt": "A trilha sonora foi composta por Yoko Kanno antes de ela ficar mundialmente famosa por Cowboy Bebop e Escaflowne.",
+  "x_to_y": [
+    {
+      "game": "Uncharted Waters",
+      "reason_en": "The 16-bit predecessor that launched Koei's maritime RPG-strategy series.",
+      "reason_pt": "O antecessor de 16 bits que inaugurou a série marítima de RPG e estratégia da Koei.",
+      "type": "series"
+    },
+    {
+      "game": "Aerobiz Supersonic",
+      "reason_en": "Shares Koei's addictive global route-planning and economic management loop.",
+      "reason_pt": "Compartilha o viciante ciclo da Koei de rotas globais e gestão econômica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "New Horizons",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

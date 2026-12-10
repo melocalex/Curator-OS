@@ -1,0 +1,37 @@
+{
+  "dev": "Arcade Zone",
+  "genre": "Beat'em Up",
+  "hook_en": "Lock, load, and brawl through mutants in a cancelled 1995 French SNES beat-'em-up finally rescued for retro players decades later.",
+  "hook_pt": "Soque, atire e enfrente mutantes neste beat 'em up francês de 1995 cancelado pela Sony e resgatado décadas depois para fãs retrô.",
+  "id": "snes_iron_commando",
+  "player_en": "Beat-'em-up collectors celebrate its gritty post-apocalyptic vibe, vehicle segments, and the sheer joy of seeing an unreleased 90s gem finally get official physical carts.",
+  "player_pt": "Colecionadores de pancadaria celebram o clima pós-apocalíptico, as fases de veículos e a alegria de ver uma joia engavetada dos anos 90 ganhar cartuchos oficiais décadas depois.",
+  "pub": "Piko Interactive (2017) / Poppo (JP 1995)",
+  "reception_en": "Long known only through prototypes after Sony dropped third-party SNES publishing in Europe, Iron Commando drew warm cult praise upon its modern archival release as a tough, punchy brawler.",
+  "reception_pt": "Conhecido por anos apenas via protótipos após a saída da Sony do suporte ao SNES na Europa, Iron Commando recebeu elogios cult quando enfim ganhou lançamento oficial moderno.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Iron Commando)",
+  "story_en": "Developed in France by Arcade Zone—creators of the cult SNES brawler Legend—Iron Commando was slated for a 1995 European launch by Sony Electronic Publishing before Sony exited third-party SNES publishing to focus on PlayStation. While a Japanese release briefly materialized via Poppo, Western fans waited until Piko Interactive acquired the rights and released official SNES cartridges in 2017. Combining melee combos, firearms, and fast motorcycle chases, it stands as a gritty late-era curiosity.",
+  "story_pt": "Desenvolvido na França pela Arcade Zone — mesmo estúdio do cult Legend —, Iron Commando seria lançado na Europa em 1995 pela Sony Electronic Publishing, mas acabou engavetado quando a Sony migrou o foco para o PlayStation. Após uma aparição discreta no Japão pela Poppo, o público ocidental só o recebeu oficialmente em 2017 pela Piko Interactive. Misturando combos de pancadaria, armas de fogo e perseguições de moto, virou uma relíquia cult do console.",
+  "trivia_en": "Between its 1995 cancellation and Piko Interactive's 2017 release, Iron Commando spent over two decades circulating online only as a rare unreleased prototype ROM.",
+  "trivia_pt": "Entre o cancelamento em 1995 e o resgate da Piko Interactive em 2017, Iron Commando circulou por mais de duas décadas apenas como protótipo na internet.",
+  "x_to_y": [
+    {
+      "game": "Legend",
+      "reason_en": "Arcade Zone's earlier SNES beat-'em-up sharing the exact same gritty European brawler feel.",
+      "reason_pt": "O beat 'em up anterior da Arcade Zone no SNES, com o mesmo estilo europeu visceral.",
+      "type": "series"
+    },
+    {
+      "game": "The Peace Keepers",
+      "reason_en": "Delivers similarly weapon-friendly, co-op 16-bit street brawling action on the SNES.",
+      "reason_pt": "Entrega pancadaria cooperativa de rua no SNES com uso intenso de armas e múltiplos caminhos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Iron Commando",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

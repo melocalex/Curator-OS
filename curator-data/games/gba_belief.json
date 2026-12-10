@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure / Misc",
+  "hook_en": "A sparse, intriguing single-word mystery preserved from translated Game Boy Advance ROM archives.",
+  "hook_pt": "Um enigma de uma única palavra preservado em catálogos asiáticos traduzidos do Game Boy Advance.",
+  "id": "gba_belief",
+  "player_en": "Archive researchers treat Belief as a placeholder mystery in multi-region GBA catalogs whose exact original Japanese or Chinese cartridge awaits cross-referencing.",
+  "player_pt": "Pesquisadores de acervo tratam Belief como um mistério catalográfico das listas multirregionais de GBA, aguardando identificação do cartucho asiático original.",
+  "pub": "Unknown",
+  "reception_en": "No verified reviews or contemporary press records exist for this unconfirmed catalog title.",
+  "reception_pt": "Não há análises verificadas ou registros de imprensa da época para este título de catálogo sem confirmação.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Belief appears in retro indexes solely via a translated single-word catalog name, with developer, publisher, and release year absent from standard metadata. Like several East Asian GBA directory entries, it likely reflects a literal translation of a Japanese or Chinese adventure, RPG, or strategy title whose exact retail counterpart remains unconfirmed.",
+  "story_pt": "Belief figura em índices retrô apenas por um nome traduzido de uma única palavra, sem dados de estúdio, publicadora ou ano nos metadados padrão. Como várias outras entradas asiáticas de GBA, provavelmente resulta da tradução literal de uma aventura, RPG ou jogo de estratégia cujo equivalente comercial exato segue sem confirmação.",
+  "trivia_en": "Single-word English names in translated ROM lists often conceal multi-kanji RPG or anime titles shortened by archive maintainers.",
+  "trivia_pt": "Nomes em inglês de uma só palavra em listas traduzidas costumam esconder títulos longos em kanji de RPGs ou jogos de anime encurtados por organizadores de acervos.",
+  "x_to_y": [
+    {
+      "game": "Golden Sun (GBA)",
+      "reason_en": "Stands as a landmark handheld RPG if you are seeking rich, earnest GBA fantasy storytelling.",
+      "reason_pt": "É um marco absoluto dos RPGs portáteis para quem busca uma fantasia épica no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tactics Ogre: The Knight of Lodis (GBA)",
+      "reason_en": "Delivers deep, conviction-driven tactical drama on the Game Boy Advance.",
+      "reason_pt": "Entrega drama tático profundo movido por convicções e escolhas no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Belief",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

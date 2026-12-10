@@ -1,0 +1,43 @@
+{
+  "dev": "Accolade",
+  "genre": "Action",
+  "hook_en": "Jump to hyperspace, barter at orbital stations, and dogfight alien raiders across deep space in Accolade's 1992 flight sim.",
+  "hook_pt": "Salte no hiperespaço, negocie em estações orbitais e enfrente invasores no espaço profundo neste simulador de 1992 da Accolade.",
+  "id": "snes_warpspeed",
+  "player_en": "Retro space-sim fans respect WarpSpeed for bringing open-ended starfighter combat and basic sector navigation to an early 16-bit cartridge.",
+  "player_pt": "Fãs de simuladores espaciais retrô respeitam WarpSpeed por levar combates estelares abertos e navegação entre setores a um cartucho do início dos 16-bit.",
+  "pub": "Accolade",
+  "reception_en": "Reviews noted its ambitious scope and cockpit radar displays for 1992, though repetitive dogfights and austere starfield visuals drew mixed reactions.",
+  "reception_pt": "As análises elogiaram a ambição do escopo e os painéis de radar na cabine em 1992, embora os combates repetitivos e o visual esparso tenham gerado opiniões divididas.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (WarpSpeed)",
+  "story_en": "Developed and published by Accolade in 1992 for both the Super NES and Sega Genesis, WarpSpeed blends space-combat sim action with light strategic survival. From a first-person cockpit equipped with shields, warp drives, and missile bays, pilots cruise across star quadrants to defend friendly outposts from hostile alien armadas. Docking at friendly bases lets you repair hull damage, refuel, and gear up before plunging back into the void.",
+  "story_pt": "Desenvolvido e publicado pela Accolade em 1992 para Super NES e Mega Drive, WarpSpeed mistura simulação de combate espacial com sobrevivência estratégica leve. De dentro de um cockpit em primeira pessoa com escudos, propulsor de dobra e mísseis, o piloto patrulha quadrantes estelares para defender bases aliadas de frotas alienígenas. Acoplar em estações amigas permite reparar o casco, reabastecer e reforçar equipamentos antes de retornar ao vácuo.",
+  "trivia_en": "WarpSpeed was released simultaneously on both 16-bit rivals—SNES and Genesis—early in the generation, echoing PC space-combat pioneers like Wing Commander and Elite.",
+  "trivia_pt": "WarpSpeed chegou simultaneamente aos dois principais consoles de 16 bits logo no início da geração, ecoando pioneiros do PC como Wing Commander e Elite.",
+  "x_to_y": [
+    {
+      "game": "Wing Commander",
+      "reason_en": "Origin's legendary 16-bit space-combat port packed with cinematic dogfighting and story.",
+      "reason_pt": "A lendária conversão do clássico espacial da Origin com combates intensos e narrativa envolvente.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Star Fox",
+      "reason_en": "Faster, arcade-focused SNES space shooting powered by the Super FX chip.",
+      "reason_pt": "Combate espacial mais veloz e arcade no SNES impulsionado pelo chip Super FX.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Megaforce",
+      "reason_en": "Blistering 16-bit sci-fi shooting action for players craving tighter arcade intensity.",
+      "reason_pt": "Tiro espacial 16-bit frenético para quem busca ação arcade ainda mais direta.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "WarpSpeed",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

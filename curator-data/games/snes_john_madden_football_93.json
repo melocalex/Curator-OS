@@ -1,0 +1,43 @@
+{
+  "dev": "EA Canada",
+  "genre": "Sports",
+  "hook_en": "Draft historic championship squads, trigger sudden death overtimes, and feel every tackle in Madden's expanded 1992 return!",
+  "hook_pt": "Escale esquadrões campeões históricos, dispute prorrogações em morte súbita e sinta cada bloqueio no retorno ampliado de Madden em 1992!",
+  "id": "snes_john_madden_football_93",
+  "player_en": "Longtime football gamers fondly remember its \"All-Time Greats\" rosters and crunchier hitting animations compared to the 1991 debut.",
+  "player_pt": "Jogadores veteranos lembram com carinho dos elencos históricos \"All-Time Greats\" e das animações de impacto mais intensas que no primeiro jogo de 1991.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critics praised John Madden Football '93 for sharpening passing responsiveness, expanding team rosters with historic squads, and adding exciting tournament modes on SNES.",
+  "reception_pt": "A crítica elogiou John Madden Football '93 pela resposta mais precisa nos passes, pelos elencos históricos extras e pela chegada de modos de torneio no SNES.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (John Madden Football '93)",
+  "story_en": "Developed by EA Canada and published by Electronic Arts in 1992, John Madden Football '93 served as the second Madden installment on the Super Nintendo. Building on the 1991 blueprint, it added sudden death overtime rules, tournament play, and selectable historic championship teams.",
+  "story_pt": "Desenvolvido pela EA Canada e publicado pela Electronic Arts em 1992, John Madden Football '93 foi o segundo capítulo da série no Super Nintendo. Evoluindo a base de 1991, trouxe prorrogação por morte súbita, modo torneio e seleções históricas campeãs.",
+  "trivia_en": "It was the very last SNES entry without the full NFL license before Madden NFL '94 secured official pro team branding.",
+  "trivia_pt": "Foi o último jogo da série no SNES sem a licença oficial da NFL, antes de Madden NFL '94 estrear as marcas oficiais da liga.",
+  "x_to_y": [
+    {
+      "game": "John Madden Football",
+      "reason_en": "The 1991 SNES original that laid the tactical groundwork for the series.",
+      "reason_pt": "O título original de 1991 no SNES que lançou as bases táticas da série.",
+      "type": "series"
+    },
+    {
+      "game": "Madden NFL '94",
+      "reason_en": "Brought full NFL team licensing and refined passing mechanics to the SNES a year later.",
+      "reason_pt": "Trouxe a licença completa dos times da NFL e passes aprimorados ao SNES no ano seguinte.",
+      "type": "series"
+    },
+    {
+      "game": "Super High Impact",
+      "reason_en": "Offers a louder, over-the-top arcade contrast to Madden's tactical gridiron sim.",
+      "reason_pt": "Oferece um contraste arcade exagerado e barulhento frente à simulação tática de Madden.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "John Madden Football '93",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

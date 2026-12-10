@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action / Run and Gun",
+  "hook_en": "Blast demonic cults with chargeable mystic orbs and screen-clearing spells in this occult Genesis classic!",
+  "hook_pt": "Destrua seitas demoníacas com esferas carregadas e magias devastadoras neste clássico ocultista do Mega Drive!",
+  "id": "sega_mystic_defender",
+  "player_en": "Early-Genesis devotees appreciate its eerie dark-fantasy sprites, dramatic spells, and fierce arcade-style challenge.",
+  "player_pt": "Veteranos do início do Mega Drive curtem seus sprites de fantasia sombria, feitiços grandiosos e desafio intenso estilo fliperama.",
+  "pub": "Sega",
+  "reception_en": "Well received as an early Genesis showcase for gothic monster art and intense run-and-gun magic, though criticized by some for stiff platform jumps and brutal late stages.",
+  "reception_pt": "Bem recebido no início do Mega Drive pela arte gótica de monstros e ação mágica intensa, embora alguns tenham criticado saltos rígidos e fases finais punitivas.",
+  "sources": "Libretro DB · Wikipedia (Mystic Defender)",
+  "story_en": "Known in Japan as Kujaku Ō 2: Gen'eijō—and tied to Makoto Ogino's occult manga Peacock King—Mystic Defender serves as the 16-bit sequel to Master System's SpellCaster. Playing as sorcerer Joe Yamato, you charge magic fireballs, switch arcane shots, and unleash screen-filling dragon spirits to rescue Alexandra from the evil Zareth.",
+  "story_pt": "Lançado no Japão como Kujaku Ō 2: Gen'eijō e ligado ao mangá ocultista Peacock King, Mystic Defender é a sequência em 16 bits de SpellCaster, do Master System. No papel do feiticeiro Joe Yamato, você carrega bolas de fogo místicas, alterna disparos e invoca espíritos dracônicos para resgatar Alexandra das garras de Zareth.",
+  "trivia_en": "Western localizers removed direct references to the Peacock King anime/manga and toned down demonic imagery while renaming the game Mystic Defender.",
+  "trivia_pt": "A localização ocidental removeu as referências diretas ao mangá Peacock King e suavizou símbolos demoníacos ao rebatizar o jogo como Mystic Defender.",
+  "x_to_y": [
+    {
+      "game": "SpellCaster",
+      "reason_en": "The 8-bit Master System prequel that introduced the same Peacock King-based hero in action-adventure form.",
+      "reason_pt": "O antecessor de 8 bits no Master System que estreou o mesmo universo em formato de ação e aventura.",
+      "type": "series"
+    },
+    {
+      "game": "Altered Beast",
+      "reason_en": "Another early Genesis dark-mythology hit bursting with grotesque monsters and Sega arcade flair.",
+      "reason_pt": "Outro clássico inicial do Mega Drive repleto de monstros grotescos e estética sombria da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "Mystic Defender",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

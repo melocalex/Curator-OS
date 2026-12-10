@@ -1,0 +1,36 @@
+{
+  "dev": "Data East / Sega AM1",
+  "genre": "Racing",
+  "hook_en": "Pick from eight wild teams and race split-screen across global landmarks in AM1's vibrant OutRun tribute!",
+  "hook_pt": "Escolha entre oito duplas excêntricas e acelere em tela dividida por monumentos mundiais nesta homenagem a OutRun!",
+  "id": "sega_outrunners",
+  "player_en": "Arcade fans appreciate its playful character roster and permanent split-screen multiplayer, despite rougher Genesis visuals.",
+  "player_pt": "Fãs de fliperama curtem o elenco bem-humorado e o multiplayer em tela dividida permanente, mesmo com gráficos mais simples no Mega Drive.",
+  "pub": "Data East",
+  "reception_en": "Critics enjoyed the colorful characters and head-to-head split-screen energy, though the 1994 Genesis port drew criticism for noticeably toned-down graphics and choppy scrolling compared to the arcade original.",
+  "reception_pt": "Críticos elogiaram os personagens divertidos e o ritmo da tela dividida, mas a conversão de 1994 no Mega Drive sofreu críticas pelos gráficos bem simplificados em relação ao fliperama.",
+  "sources": "Libretro DB · Wikipedia (OutRunners)",
+  "story_en": "Originally built by Sega AM1 on System Multi 32 arcade boards in 1993, OutRunners celebrates the OutRun legacy with eight eccentric driving duos racing from San Francisco to Egypt, Tokyo, and Australia. Data East handled the 1994 Mega Drive/Genesis port, preserving its constant horizontal split-screen layout even during solo runs against the CPU.",
+  "story_pt": "Criado originalmente pela Sega AM1 nos fliperamas em 1993, OutRunners celebra o legado de OutRun com oito duplas carismáticas disputando corridas de São Francisco ao Egito, Tóquio e Austrália. A Data East assinou a conversão de 1994 para o Mega Drive, mantendo a tela dividida horizontalmente até nas partidas solo contra a máquina.",
+  "trivia_en": "OutRunners was the very last Sega arcade game developed for traditional 2D sprite-scaling hardware before Yu Suzuki's 3D Virtua Racing era took over.",
+  "trivia_pt": "OutRunners foi o último jogo de fliperama da série criado sobre hardware tradicional 2D de escala de sprites antes da chegada definitiva do 3D.",
+  "x_to_y": [
+    {
+      "game": "OutRun",
+      "reason_en": "The legendary 1986 highway icon whose music and branching road trips OutRunners joyfully celebrates.",
+      "reason_pt": "O ícone original de 1986 cujas músicas e rotas bifurcadas OutRunners homenageia com alegria.",
+      "type": "series"
+    },
+    {
+      "game": "OutRun 2019",
+      "reason_en": "The Mega Drive-exclusive sci-fi spin-off offering full-screen 16-bit turbo highway action.",
+      "reason_pt": "O derivado futurista exclusivo do Mega Drive que traz ação em tela cheia com propulsores a jato.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "OutRunners",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

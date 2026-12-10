@@ -1,0 +1,36 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Toss rivals over the top rope and unleash iconic finishers in the 1993 SNES grappling upgrade.",
+  "hook_pt": "Jogue os rivais por cima das cordas e aplique finalizações icônicas nesta evolução de 1993 no SNES.",
+  "id": "snes_wwf_royal_rumble",
+  "player_en": "Wrestling fans love the 12-star roster, steel chairs at ringside, and chaotic six-wrestler Royal Rumble mode that kept sleepovers loud.",
+  "player_pt": "Fãs de wrestling adoram o elenco de 12 estrelas, as cadeiras na beira do ringue e o modo Royal Rumble com seis lutadores na tela.",
+  "pub": "Acclaim",
+  "reception_en": "Praised as a massive leap over Super WrestleMania, finally adding character-specific finishers and the thrilling elimination-style Royal Rumble.",
+  "reception_pt": "Elogiado como um grande salto em relação a Super WrestleMania por finalmente incluir finalizações exclusivas e o empolgante modo Royal Rumble.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "Released in 1993 by LJN/Acclaim and developed by Sculptured Software, WWF Royal Rumble directly answered player complaints about its predecessor's generic movesets. While retaining the familiar tug-of-war grapple meter, it gave stars like Bret Hart, Randy Savage, Lex Luger, and Yokozuna their own signature finishers alongside Brawl matches without disqualifications. Its marquee Royal Rumble mode puts up to six wrestlers in the ring at once as players fight to toss opponents over the top rope.",
+  "story_pt": "Lançado em 1993 pela LJN/Acclaim e desenvolvido pela Sculptured Software, WWF Royal Rumble respondeu às críticas ao jogo anterior trazendo golpes finais próprios para cada astro. Mantendo o medidor de agarrão estilo cabo de guerra, deu a nomes como Bret Hart, Randy Savage, Lex Luger e Yokozuna suas finalizações características, além de lutas sem desclassificação. O modo Royal Rumble coloca até seis lutadores ao mesmo tempo no ringue em eliminações por cima das cordas.",
+  "trivia_en": "The SNES and Sega Genesis editions of WWF Royal Rumble featured slightly different 12-man rosters, with exclusive stars like Tatanka on SNES and Hacksaw Jim Duggan on Genesis.",
+  "trivia_pt": "As versões de SNES e Mega Drive tinham elencos diferentes de 12 nomes: Tatanka era exclusivo do SNES, enquanto Jim Duggan saía no Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "WWF Raw",
+      "reason_en": "Expands on Royal Rumble with unique mega moves and extra match types.",
+      "reason_pt": "Expande Royal Rumble com megagolpes exclusivos e mais modos de luta.",
+      "type": "series"
+    },
+    {
+      "game": "WWF Super WrestleMania",
+      "reason_en": "Where Sculptured Software's 16-bit WWF grappling engine got its start.",
+      "reason_pt": "Onde começou o sistema de agarrões de WWF da Sculptured Software nos 16 bits.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "WWF Royal Rumble",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

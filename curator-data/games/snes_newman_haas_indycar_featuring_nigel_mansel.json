@@ -1,0 +1,36 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Racing",
+  "hook_en": "Strap into Nigel Mansell's IndyCar and battle oval draft speeds and tight street circuits for CART glory.",
+  "hook_pt": "Sente-se no IndyCar de Nigel Mansell e enfrente vácuos em ovais e circuitos de rua apertados pela glória na CART.",
+  "id": "snes_newman_haas_indycar_featuring_nigel_mansel",
+  "player_en": "Racing enthusiasts enjoy the split-screen multiplayer and mix of ovals and road courses, despite choppy 16-bit frame rates on crowded turns.",
+  "player_pt": "Entusiastas de corrida curtem o multiplayer em tela dividida e a mistura de ovais e circuitos mistos, apesar da taxa de quadros irregular em curvas cheias.",
+  "pub": "Acclaim",
+  "reception_en": "Noted at release as an ambitious follow-up to Mansell's F1 title that traded a bit of smoothness for richer CART licensing and two-player racing.",
+  "reception_pt": "Notado no lançamento como uma sequência ambiciosa do título de F1 de Mansell, trocando parte da fluidez por maior licença da CART e corridas para dois jogadores.",
+  "sources": "Libretro DB",
+  "story_en": "Following Nigel Mansell's headline-grabbing move from Formula One to the 1993 IndyCar World Series with Newman/Haas Racing, Gremlin Interactive and Acclaim brought the championship to the SNES in 1994. Players tune wing angles, gear ratios, and tires before tackling ovals, temporary street circuits, and classic North American road courses. Its split-screen two-player mode and licensed driver roster set it apart from single-player-only 16-bit sims.",
+  "story_pt": "Após a histórica mudança de Nigel Mansell da Fórmula 1 para a IndyCar World Series de 1993 pela Newman/Haas Racing, a Gremlin Interactive e a Acclaim levaram o campeonato ao SNES em 1994. Os jogadores ajustam asas, câmbio e pneus antes de encarar ovais, traçados urbanos e autódromos clássicos da América do Norte. O modo para dois jogadores em tela dividida e o elenco licenciado o destacavam entre simuladores de 16 bits.",
+  "trivia_en": "British star Nigel Mansell became the first driver to hold both the Formula One and CART IndyCar titles simultaneously when he won in 1993.",
+  "trivia_pt": "O astro britânico Nigel Mansell tornou-se o primeiro piloto a deter simultaneamente os títulos da Fórmula 1 e da CART IndyCar ao vencer em 1993.",
+  "x_to_y": [
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Gremlin's earlier Formula One racer starring the same champion driver.",
+      "reason_pt": "O jogo anterior de Fórmula 1 da Gremlin estrelado pelo mesmo piloto campeão.",
+      "type": "series"
+    },
+    {
+      "game": "Michael Andretti's Indy Car Challenge",
+      "reason_en": "Another licensed 1994 SNES IndyCar racer with full season and car setup options.",
+      "reason_pt": "Outro jogo licenciado da IndyCar no SNES de 1994 com temporada completa e ajustes do carro.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Newman Haas IndyCar featuring Nigel Mansell",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

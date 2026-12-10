@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Puzzle",
+  "hook_en": "Aim your launcher, bank shots off the walls, and pop matching colored bubbles before the ceiling crushes Bub and Bob.",
+  "hook_pt": "Mire o lançador, faça tabelas nas paredes e estoure bolhas da mesma cor antes que o teto esmague Bub e Bob.",
+  "id": "snes_puzzle_bobble",
+  "player_en": "Retro players still swear by its razor-sharp physics, catchy soundtrack, and fiercely competitive two-player versus sessions.",
+  "player_pt": "Jogadores retrô continuam exaltando sua física precisa, a trilha cativante e as disputas acirradas no modo para dois jogadores.",
+  "pub": "Taito",
+  "reception_en": "Critics applauded the 1995 SNES conversion for faithfully capturing the arcade hit's addictive mechanics and charming Bubble Bobble presentation.",
+  "reception_pt": "A crítica celebrou a conversão de 1995 para SNES por preservar com fidelidade a mecânica viciante do arcade e todo o carisma do universo Bubble Bobble.",
+  "sources": "Libretro DB · Wikipedia (Puzzle Bobble)",
+  "story_en": "Spinning off Taito's 1986 arcade classic Bubble Bobble, Puzzle Bobble debuted in arcades in 1994 and reached the Super NES in 1995. Trading platforming for precision aim-and-match bubble shooting, its tight geometry, cheerful music, and escalating pressure turned it into one of the defining puzzle games of the 1990s.",
+  "story_pt": "Derivado do clássico arcade Bubble Bobble de 1986, Puzzle Bobble estreou nos fliperamas em 1994 e chegou ao Super NES em 1995. Trocando a ação em plataformas por disparos angulados para combinar bolhas coloridas, sua precisão geométrica, música alegre e tensão crescente o transformaram em um dos maiores sucessos do gênero nos anos 1990.",
+  "trivia_en": "Outside Japan, Taito rebranded the game as Bust-A-Move, sparking years of playful confusion with Enix's later rhythm game Bust a Groove.",
+  "trivia_pt": "Fora do Japão, a Taito rebatizou o jogo como Bust-A-Move, gerando anos de confusão amigável com o posterior jogo rítmico Bust a Groove, da Enix.",
+  "x_to_y": [
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "The beloved 1986 arcade platformer starring Bub and Bob that inspired this puzzle spin-off.",
+      "reason_pt": "O adorado arcade de plataforma de 1986 estrelado por Bub e Bob que originou este derivado.",
+      "type": "series"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "An equally frantic and deep 16-bit competitive puzzle classic on SNES.",
+      "reason_pt": "Outro clássico competitivo de quebra-cabeça igualmente frenético e profundo no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Puzzle Bobble",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

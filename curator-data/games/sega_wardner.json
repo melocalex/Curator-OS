@@ -1,0 +1,36 @@
+{
+  "dev": "Mentrix Software",
+  "genre": "Action",
+  "hook_en": "Toss fireballs, buy magic upgrades, and rescue your sweetheart from an evil warlock in this Toaplan arcade port.",
+  "hook_pt": "Lance bolas de fogo, compre melhorias mágicas e resgate sua amada de um feiticeiro maligno neste port da Toaplan.",
+  "id": "sega_wardner",
+  "player_en": "Retro platformer fans remember its catchy tune, tricky jumping physics, and classic shop-upgrade progression.",
+  "player_pt": "Fãs de plataforma retrô lembram da música grudenta, dos pulos exigentes e da progressão clássica com lojinhas de upgrades.",
+  "pub": "Toaplan",
+  "reception_en": "Received modest reviews on Genesis as a faithful, old-school arcade conversion that felt visually simple next to newer 16-bit platformers.",
+  "reception_pt": "Recebeu avaliações modestas no Mega Drive como conversão fiel de arcade à moda antiga, soando visualmente simples perto de jogos de plataforma mais recentes.",
+  "sources": "Libretro DB · Wikipedia (Wardner (video game))",
+  "story_en": "Originally a 1987 arcade platformer developed by Toaplan, Wardner arrived on the Sega Genesis in 1991. Players guide a young boy named Dover across haunted woods, caverns, and dungeons to save his girlfriend Mia from the warlock Wardner, tossing fireballs and spending gold on gear at shops along the way.",
+  "story_pt": "Originalmente um arcade de plataforma de 1987 da Toaplan, Wardner chegou ao Mega Drive em 1991. Os jogadores guiam o jovem Dover por florestas assombradas, cavernas e masmorras para salvar sua namorada Mia do bruxo Wardner, lançando bolas de fogo e gastando ouro em lojas pelo caminho.",
+  "trivia_en": "Both the Famicom Disk System and Sega Genesis ports introduced noticeable changes and new stage tweaks compared to Toaplan's 1987 coin-op original.",
+  "trivia_pt": "Tanto a versão de Famicom Disk System quanto a de Mega Drive trouxeram alterações notáveis e novos ajustes de fase em relação ao arcade original de 1987.",
+  "x_to_y": [
+    {
+      "game": "Ghouls 'n Ghosts",
+      "reason_en": "Tougher 16-bit arcade platforming through haunted fantasy worlds.",
+      "reason_pt": "Ação arcade de plataforma ainda mais desafiadora em mundos sombrios de fantasia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Chiki Chiki Boys",
+      "reason_en": "Bright arcade action-platforming with shop upgrades and swords.",
+      "reason_pt": "Plataforma arcade vibrante com espadas, magia e lojas de equipamentos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Wardner",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

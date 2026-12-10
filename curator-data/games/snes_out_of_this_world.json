@@ -1,0 +1,36 @@
+{
+  "dev": "Delphine Software International",
+  "genre": "Action",
+  "hook_en": "A lightning-struck lab experiment hurls a young scientist onto a lethal alien world in Éric Chahi's cinematic masterwork.",
+  "hook_pt": "Um experimento atingido por um raio arremessa um jovem cientista a um planeta alienígena letal na obra-prima cinematográfica de Éric Chahi.",
+  "id": "snes_out_of_this_world",
+  "player_en": "Adored as an unforgettable atmospheric journey—every fan remembers learning its brutal alien traps, laser duels, and silent buddy bond by heart.",
+  "player_pt": "Adorado como uma jornada atmosférica inesquecível — todo fã lembra de decorar armadilhas letais, duelos de laser e a parceria silenciosa com o aliado alienígena.",
+  "pub": "Interplay",
+  "reception_en": "Critically acclaimed for groundbreaking rotoscoped vector cinematics and minimalist storytelling, despite notorious trial-and-error difficulty.",
+  "reception_pt": "Aclamado pela crítica pelas animações vetoriais rotoscopadas pioneiras e narrativa minimalista, apesar da famosa dificuldade por tentativa e erro.",
+  "sources": "Libretro DB · Wikipedia (Another World (video game))",
+  "story_en": "Designed almost single-handedly by Éric Chahi at Delphine Software in 1991 and published on SNES in North America by Interplay as Out of This World in 1992 (known elsewhere as Another World), this cinematic adventure strips away every HUD bar and dialogue box. Playing as physicist Lester Chaykin, you survive monstrous beasts, subterranean floods, and laser-toting guards with the help of an alien companion. The SNES cartridge adds an exclusive expanded soundtrack by Charles Deenen alongside its signature polygon-shaded visuals.",
+  "story_pt": "Criado quase sozinho por Éric Chahi na Delphine Software em 1991 e publicado no SNES na América do Norte pela Interplay como Out of This World em 1992 (conhecido como Another World em outros países), este título dispensa barras de status e caixas de diálogo. Como o físico Lester Chaykin, você sobrevive a feras, inundações subterrâneas e guardas com ajuda de um companheiro alienígena. O cartucho de SNES traz trilha expandida de Charles Deenen aliada ao visual poligonal marcante.",
+  "trivia_en": "Interplay famously insisted on changing the North American title from Another World so players wouldn't confuse it with the long-running daytime soap opera of the same name.",
+  "trivia_pt": "A Interplay insistiu em mudar o título norte-americano de Another World para evitar confusão com a famosa novela homônima exibida nos Estados Unidos.",
+  "x_to_y": [
+    {
+      "game": "Flashback: The Quest for Identity",
+      "reason_en": "Delphine's spiritual successor refining rotoscoped platforming into a sprawling sci-fi thriller.",
+      "reason_pt": "Sucessor espiritual da Delphine que refina a plataforma rotoscopada em um thriller sci-fi grandioso.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Prince of Persia",
+      "reason_en": "Shares lifelike rotoscoped movement and razor-thin survival timing.",
+      "reason_pt": "Compartilha movimentos realistas por rotoscopia e ritmo milimétrico de sobrevivência.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Out of this World",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

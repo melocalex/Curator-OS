@@ -1,0 +1,36 @@
+{
+  "dev": "Black Pearl Software",
+  "genre": "Action",
+  "hook_en": "Clash with axes, swords, and chainsaws across history—where one brutal strike can literally disarm or decapitate your foe.",
+  "hook_pt": "Batalhe com machados, espadas e serras elétricas através da história — onde um golpe certeiro arranca braços ou cabeças.",
+  "id": "sega_time_killers",
+  "player_en": "Retro fighting fans remember its absurd arcade gore and novelty limb-severing system, even if its stiff controls feel rough today.",
+  "player_pt": "Fãs de jogos de luta lembram da carnificina exagerada e do sistema curioso de mutilação, mesmo com controles bem rígidos hoje em dia.",
+  "pub": "Black Pearl Software",
+  "reception_en": "Generally panned by critics in 1996 for dated visuals, awkward stiff animation, and arriving years after Samurai Shodown raised the bar.",
+  "reception_pt": "Mal recebido pela crítica em 1996 pelos gráficos datados, animação travada e por chegar tarde, muito depois de Samurai Shodown elevar o padrão do gênero.",
+  "sources": "Libretro DB · Wikipedia (Time Killers)",
+  "story_en": "Originally released in arcades in 1992 by Incredible Technologies and Strata, Time Killers reached the Sega Genesis via Black Pearl Software in 1996. Eight time-displaced warriors—from caveman Thugg to futuristic Matrix—clash in weapon-based duels where each limb maps to dedicated buttons. Land a clean Death Move or sever both arms, and fighters keep swinging desperately until the fatal blow.",
+  "story_pt": "Lançado nos fliperamas em 1992 pela Incredible Technologies e Strata, Time Killers chegou ao Mega Drive pela Black Pearl Software apenas em 1996. Oito guerreiros de épocas distintas — do homem das cavernas Thugg à ciborgue Matrix — duelam com armas em um esquema onde cada botão controla um membro. É possível decepar os dois braços do rival ou encerrar a luta instantaneamente com um golpe fatal.",
+  "trivia_en": "Time Killers debuted alongside Allumer's Blandia in 1992 as one of the earliest weapon-based 2D fighters modeled after Street Fighter II, preceding Samurai Shodown by a year.",
+  "trivia_pt": "Time Killers estreou em 1992 como um dos primeiros jogos de luta 2D com armas inspirados em Street Fighter II, chegando um ano antes de Samurai Shodown.",
+  "x_to_y": [
+    {
+      "game": "Samurai Shodown",
+      "reason_en": "SNK's 1993 weapon-fighter masterpiece that refined swordplay, tension, and Genesis arcade ports.",
+      "reason_pt": "A obra-prima de luta com armas da SNK de 1993 que refinou o duelo de lâminas no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mortal Kombat II",
+      "reason_en": "Delivers far sharper 16-bit fighting mechanics while scratching the same over-the-top fatality itch.",
+      "reason_pt": "Entrega mecânicas de luta muito mais afiadas nos 16 bits mantendo o apelo exagerado dos fatalities.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Time Killers",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "ImaginEngine",
+  "genre": "Card / Strategy",
+  "hook_en": "Build Z-Fighter decks and unleash tactical card combos in a faithful GBA adaptation of Score's tabletop TCG.",
+  "hook_pt": "Monte baralhos dos Guerreiros Z e dispare combos táticos nesta adaptação fiel do jogo de cartas colecionáveis para GBA.",
+  "id": "gba_dragon_ball_z_collectible_card_game",
+  "player_en": "Tabletop nostalgia fans appreciate how faithfully it translates Score Entertainment's physical DBZ ruleset, even with a steep learning curve.",
+  "player_pt": "Fãs do jogo de mesa físico elogiam a fidelidade às regras do TCG da Score Entertainment, apesar da curva de aprendizado exigente.",
+  "pub": "Infogrames",
+  "reception_en": "Received mixed reviews at release, commended for deep ruleset accuracy while faulted for slow pacing and dense tutorials.",
+  "reception_pt": "Teve recepção mista no lançamento, elogiado pela fidelidade às regras profundas, mas criticado pelo ritmo lento e tutoriais densos.",
+  "release_date": "2002-05-31",
+  "sources": "Libretro DB · GBA Release Records",
+  "story_en": "Developed by ImaginEngine and published by Infogrames in 2002, Dragon Ball Z: Collectible Card Game brings Score Entertainment's real-life trading card game to the Game Boy Advance. Players assemble 50-card decks around iconic heroes and villains, managing Anger levels, physical/energy attacks, and Dragon Ball victory conditions.",
+  "story_pt": "Desenvolvido pela ImaginEngine e publicado pela Infogrames em 2002, Dragon Ball Z: Collectible Card Game leva o jogo físico de cartas da Score Entertainment para o Game Boy Advance. Os jogadores montam baralhos de 50 cartas com heróis e vilões clássicos, gerenciando níveis de fúria e ataques físicos ou de energia.",
+  "trivia_en": "Select retail copies of the GBA cartridge came bundled with exclusive promotional physical Score DBZ trading cards.",
+  "trivia_pt": "Lotes iniciais do cartucho de GBA vinham acompanhados de cartas físicas promocionais exclusivas do TCG oficial de Dragon Ball Z.",
+  "x_to_y": [
+    {
+      "game": "Yu-Gi-Oh! The Eternal Duelist Soul",
+      "reason_en": "Deep, rules-faithful anime trading card adaptation that defined portable TCG play on GBA.",
+      "reason_pt": "Adaptação fiel e profunda de cartas de anime que definiu o gênero no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pokémon Trading Card Game (GBC)",
+      "reason_en": "Accessible handheld card-battle RPG with addictive deck-building progression.",
+      "reason_pt": "RPG portátil de batalha de cartas acessível e viciante na montagem de baralhos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Dragon Ball Z - Collectible Card Game",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

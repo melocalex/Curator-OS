@@ -1,0 +1,37 @@
+{
+  "dev": "Ubisoft Milan",
+  "genre": "Shooter",
+  "hook_en": "Plan careful squad breaches and clear terrorist threats one tactical room at a time in isometric GBA combat.",
+  "hook_pt": "Planeje invasões precisas com seu esquadrão e neutralize ameaças táticas sala por sala no GBA.",
+  "id": "gba_tom_clancy_s_rainbow_six_rogue_spear",
+  "player_en": "Tactical-shooter fans applaud how authentically it preserves Rainbow Six's lethal pacing, squad commands, and mission tension on a handheld.",
+  "player_pt": "Fãs de tiro tático elogiam como o jogo preserva a letalidade, os comandos de esquadrão e a tensão das missões de Rainbow Six em um portátil.",
+  "pub": "Ubisoft",
+  "reception_en": "Critically well received on GBA, earning praise for translating complex PC squad tactics into crisp isometric handheld action.",
+  "reception_pt": "Bem recebido pela crítica no GBA, com elogios por traduzir a tática complexa de PC para uma ação isométrica ágil no portátil.",
+  "release_date": "2002-03-11",
+  "sources": "Libretro DB · Wikipedia (Tom Clancy's Rainbow Six: Rogue Spear)",
+  "story_en": "Based on Red Storm Entertainment's acclaimed 1999 tactical PC shooter, Tom Clancy's Rainbow Six: Rogue Spear was adapted for Game Boy Advance by Ubisoft Milan in 2002. Swapping first-person 3D corridors for an isometric viewpoint, it keeps mission briefings, go-codes, teammate commands, and one-shot lethality intact across global counter-terror operations.",
+  "story_pt": "Baseado no aclamado jogo tático de PC de 1999 da Red Storm Entertainment, Tom Clancy's Rainbow Six: Rogue Spear foi adaptado para o Game Boy Advance pela Ubisoft Milan em 2002. Trocando a visão em primeira pessoa pela perspectiva isométrica, o título preserva relatórios táticos, comandos de equipe e combates letais ao redor do mundo.",
+  "trivia_en": "Ubisoft Milan's isometric engine for Rogue Spear on GBA was so well received that the studio reused and refined its tactical handheld expertise for future Tom Clancy titles.",
+  "trivia_pt": "O motor isométrico da Ubisoft Milan em Rogue Spear fez tanto sucesso que serviu de base para a experiência do estúdio em outros jogos portáteis da linha Tom Clancy.",
+  "x_to_y": [
+    {
+      "game": "Tom Clancy's Splinter Cell",
+      "reason_en": "Ubisoft's other flagship Tom Clancy covert-ops adaptation on the Game Boy Advance.",
+      "reason_pt": "Outra grande adaptação portátil da linha Tom Clancy publicada pela Ubisoft no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "CT Special Forces",
+      "reason_en": "Crisp military counter-terrorism action built specifically for GBA hardware.",
+      "reason_pt": "Ação militar antiterrorista feita sob medida para o hardware do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Tom Clancy's Rainbow Six - Rogue Spear",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

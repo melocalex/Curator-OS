@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "An unverified Game Boy archive title preserved in ROM catalogs without documented commercial release or studio credits.",
+  "hook_pt": "Um título não verificado dos arquivos de Game Boy preservado em catálogos sem registros comerciais ou créditos de estúdio.",
+  "id": "gb_mechanical_warfare_2",
+  "player_en": "Archival researchers flag entries like Mechanical warfare 2 when sorting obscure homebrew, prototype, or mislabeled catalog ROMs.",
+  "player_pt": "Pesquisadores de preservação analisam registros como Mechanical warfare 2 ao catalogar protótipos, homebrews ou ROMs com pouca documentação.",
+  "pub": "Unknown",
+  "reception_en": "No commercial press reviews or official publishing history exist in public retro game databases for this title.",
+  "reception_pt": "Não constam análises comerciais da época nem histórico oficial de publicação para este título nas bases públicas.",
+  "sources": "Museum Archive",
+  "story_en": "Listed as Mechanical warfare 2 in select Game Boy preservation indexes, this entry currently lacks verified developer, publisher, and release year records. It stands as an undocumented catalog item within archival ROM collections rather than an established commercial cartridge.",
+  "story_pt": "Listado como Mechanical warfare 2 em alguns índices de preservação do Game Boy, este registro atualmente carece de dados verificados sobre estúdio, publicadora e ano de lançamento. Permanece como um item arquivístico sem documentação comercial estabelecida.",
+  "trivia_en": "Unofficial, translated, and independent homebrew ROMs frequently appear alongside licensed carts in curated preservation packs, creating intriguing archival mysteries.",
+  "trivia_pt": "ROMs independentes, traduções e projetos não oficiais frequentemente aparecem ao lado de cartuchos licenciados em acervos completos, gerando curiosidades históricas.",
+  "x_to_y": [
+    {
+      "game": "Lehman",
+      "reason_en": "Shares the same sparsely documented archival status in the Game Boy catalog.",
+      "reason_pt": "Compartilha o mesmo status arquivístico pouco documentado no catálogo do Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mission",
+      "reason_en": "Another obscure Game Boy ROM listing lacking standard commercial metadata.",
+      "reason_pt": "Outro registro obscuro de Game Boy sem metadados comerciais padronizados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Mechanical warfare 2",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

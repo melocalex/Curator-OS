@@ -1,0 +1,37 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Platform",
+  "hook_en": "Glide, spin, and smack foes with oversized ears as a heroic dog rescuing Mini Bros across quirky worlds!",
+  "hook_pt": "Plane, gire e golpeie inimigos com orelhas gigantes na pele de um cão herói resgatando os Mini Bros!",
+  "id": "gba_blender_bros",
+  "player_en": "Platformer collectors praise its playful pixel art, upbeat soundtrack, and responsive ear-spin movement that feels great on handhelds.",
+  "player_pt": "Colecionadores de plataforma elogiam a pixel art charmosa, a trilha animada e os controles gostosos de girar e planar com as orelhas.",
+  "pub": "Infogrames",
+  "reception_en": "A cult-favorite GBA sleeper hit praised for bright visuals and lighthearted charm, though largely overlooked at retail.",
+  "reception_pt": "Um título cult do GBA bastante elogiado pelo visual vibrante e carisma leve, embora tenha passado despercebido nas lojas.",
+  "release_date": "2002-04-16",
+  "sources": "Libretro DB · Wikipedia (Blender Bros.)",
+  "story_en": "Developed by Hudson Soft and published by Infogrames in 2002, Blender Bros. stars Blender, a floppy-eared canine hero out to rescue tiny Mini Bros from the Zooligans. Levels unfold from a central hub with collectible companions that grant extra abilities, and the cult classic even received a Windows port by Piko Interactive in 2020.",
+  "story_pt": "Desenvolvido pela Hudson Soft e publicado pela Infogrames em 2002, Blender Bros. coloca o jogador no controle de Blender, um cão herói tentando salvar os Mini Bros dos Zooligans. As fases partem de um hub central com mascotes que dão habilidades extras, e o clássico cult ganhou até um port para Windows pela Piko Interactive em 2020.",
+  "trivia_en": "In 2020, nearly two decades after its GBA debut, Piko Interactive officially re-released Blender Bros. for Windows PCs.",
+  "trivia_pt": "Em 2020, quase duas décadas após estrear no GBA, a Piko Interactive relançou oficialmente Blender Bros. para Windows.",
+  "x_to_y": [
+    {
+      "game": "Klonoa: Empire of Dreams",
+      "reason_en": "Offers equally charming, ear-flapping 2D platforming with clever puzzle stages on GBA.",
+      "reason_pt": "Oferece plataforma 2D igualmente encantadora no GBA, com fases criativas e herói orelhudo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Drill Dozer",
+      "reason_en": "Another inventive, quirky GBA platformer built around one signature mechanical gimmick.",
+      "reason_pt": "Outro jogo de plataforma inventivo e carismático do GBA focado em uma mecânica central única.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Blender Bros.",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

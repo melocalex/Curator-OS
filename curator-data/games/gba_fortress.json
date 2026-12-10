@@ -1,0 +1,36 @@
+{
+  "dev": "Pipe Dream Interactive",
+  "genre": "Strategy",
+  "hook_en": "Stack walls like Tetris and fire catapults like Rampart in Majesco's clever castle-building GBA puzzler.",
+  "hook_pt": "Empilhe muralhas estilo Tetris e dispare catapultas à la Rampart neste criativo jogo de estratégia da Majesco no GBA.",
+  "id": "gba_fortress",
+  "player_en": "Cult strategy fans praise Fortress as a hidden GBA gem blending falling-block building with real-time siege defense.",
+  "player_pt": "Fãs de estratégia cult elogiam Fortress como uma joia escondida do GBA que mistura blocos estilo Tetris e defesa de cerco em tempo real.",
+  "pub": "Majesco",
+  "reception_en": "Earned pleasant surprise reviews from critics who admired its inventive Rampart-meets-Tetris twist and cheerful medieval theme.",
+  "reception_pt": "Recebeu boas surpresas da crítica, que admirou a mistura inventiva entre Rampart e Tetris e a temática medieval simpática.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Pipe Dream Interactive and published by Majesco in 2001, Fortress brings fresh strategic life to the classic Rampart formula on Game Boy Advance. Players assemble castle walls out of falling polyomino blocks, place cannons, and blast rival fortresses across historical and fantasy-themed eras while fending off attacks in real time.",
+  "story_pt": "Desenvolvido pela Pipe Dream Interactive e publicado pela Majesco em 2001, Fortress dá fôlego novo à clássica fórmula de Rampart no Game Boy Advance. O jogador ergue muralhas com peças que caem em blocos, posiciona canhões e bombardeia fortalezas rivais por eras históricas e fantásticas enquanto resiste a ataques em tempo real.",
+  "trivia_en": "Majesco released Fortress in North America in June 2001 right alongside the Game Boy Advance launch window, making it one of the system's earliest original strategy hybrids.",
+  "trivia_pt": "A Majesco lançou Fortress na América do Norte em junho de 2001, bem na janela de estreia do Game Boy Advance, tornando-o um dos primeiros híbridos originais de estratégia do portátil.",
+  "x_to_y": [
+    {
+      "game": "Rampart",
+      "reason_en": "The Midway arcade classic whose build-and-bombard loop directly inspired Fortress.",
+      "reason_pt": "O clássico de arcade da Midway cujo ciclo de construir e bombardear inspirou diretamente Fortress.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ChuChu Rocket!",
+      "reason_en": "If you enjoy clever, fast-thinking early GBA puzzle-strategy gems.",
+      "reason_pt": "Para quem curte joias inteligentes e rápidas de estratégia e puzzle no início do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Fortress",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

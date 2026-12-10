@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo / Tomcat System",
+  "genre": "Music / Puzzle",
+  "hook_en": "Explore Toshio Iwai's lost SNES musical playground where every pixel, beat, and minigame becomes an instrument.",
+  "hook_pt": "Explore o parque musical perdido de Toshio Iwai no SNES, onde cada pixel, batida e minijogo vira um instrumento.",
+  "id": "snes_sound_factory",
+  "player_en": "Preservationists and Nintendo historians treasure the leaked prototype as a fascinating bridge between Mario Paint and Toshio Iwai's later DS hit Electroplankton.",
+  "player_pt": "Preservacionistas e historiadores da Nintendo valorizam o protótipo vazado como uma ponte fascinante entre Mario Paint e Electroplankton, futuro sucesso de Toshio Iwai no DS.",
+  "pub": "Nintendo (Unreleased)",
+  "reception_en": "Never commercially released, the title remained obscure until prototype ROMs surfaced decades later, earning acclaim from gaming historians for its inventive audiovisual design.",
+  "reception_pt": "Nunca lançado comercialmente, o título permaneceu obscuro até que protótipos surgissem décadas depois, conquistando elogios de historiadores pelo design audiovisual inventivo.",
+  "sources": "Wikipedia (Sound Fantasy)",
+  "story_en": "Developed by Nintendo and Tomcat System with media artist Toshio Iwai, Sound Fantasy—known internally and in prototype builds as Sound Factory—was an experimental music game planned for the Super NES Mouse. Inspired by Iwai's interactive art installations, it combined visual sequencers, beat-making toys, and arcade-style musical mini-games like Beat Hopper. Despite near-completion around 1994, Nintendo ultimately shelved the project.",
+  "story_pt": "Desenvolvido pela Nintendo e pela Tomcat System em parceria com o artista multimídia Toshio Iwai, Sound Fantasy — chamado de Sound Factory durante o desenvolvimento — era um jogo musical experimental pensado para o Super NES Mouse. Inspirado nas instalações interativas de Iwai, o projeto unia sequenciadores visuais, brinquedos sonoros e minijogos musicais como Beat Hopper. Apesar de quase concluído por volta de 1994, a Nintendo acabou cancelando o lançamento.",
+  "trivia_en": "Elements from Sound Fantasy's Pixy Garden mode later inspired Iwai's cult-classic Nintendo DS software Electroplankton, and parts of the prototype were shown in pre-release magazines before disappearing.",
+  "trivia_pt": "Ideias do modo Pixy Garden de Sound Fantasy inspiraram mais tarde Electroplankton, clássico cult de Toshio Iwai no Nintendo DS, após o projeto desaparecer das revistas da época.",
+  "x_to_y": [
+    {
+      "game": "Mario Paint",
+      "reason_en": "Shares the creative Super NES Mouse sandbox spirit with its built-in music composer.",
+      "reason_pt": "Compartilha o espírito criativo do Super NES Mouse com seu compositor musical integrado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Electroplankton",
+      "reason_en": "Toshio Iwai's later interactive sound toy on Nintendo DS that evolved many of Sound Factory's ideas.",
+      "reason_pt": "O brinquedo sonoro interativo posterior de Toshio Iwai no Nintendo DS, que evoluiu várias ideias de Sound Factory.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unreleased",
+  "title": "Sound Factory",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

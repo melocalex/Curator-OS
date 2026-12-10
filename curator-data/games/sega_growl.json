@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Action",
+  "hook_en": "Crack your whip, toss grenades, and sic rescued elephants on ruthless 1920s poachers in Taito's wild arcade brawler.",
+  "hook_pt": "Estale o chicote, lance granadas e conte com elefantes resgatados para esmagar caçadores ilegais neste beat 'em up selvagem da Taito.",
+  "id": "sega_growl",
+  "player_en": "Beat 'em up fans adore its over-the-top weapon drops, multi-enemy explosions, and hilarious stampedes of grateful safari animals.",
+  "player_pt": "Fãs de beat 'em up adoram o exagero das armas derrubadas, as explosões em cadeia e as debandadas hilárias de animais agradecidos da savana.",
+  "pub": "Taito",
+  "reception_en": "Received solidly as a faithful Mega Drive port of Taito's 1991 arcade brawler, though limited to single-player on the home console unlike the 4-player arcade.",
+  "reception_pt": "Bem recebido como um porte fiel do arcade de 1991 da Taito para Mega Drive, embora restrito a um jogador no console, ao contrário do arcade para até 4 pessoas.",
+  "sources": "Libretro DB · Wikipedia (Growl (video game)) · Wikipedia PT",
+  "story_en": "Known in Japan as Runark, Taito's 1991 arcade beat 'em up Growl was ported directly to the Mega Drive/Genesis later that same year. Set in the early 20th century, players control a heroic forest ranger battling gun-toting poachers across savannahs, trains, and ruins—freeing caged lions, eagles, and elephants that immediately charge enemies.",
+  "story_pt": "Conhecido no Japão como Runark, o beat 'em up arcade Growl da Taito ganhou conversão direta para o Mega Drive ainda em 1991. Ambientado no início do século XX, você controla um guarda florestal enfrentando caçadores armados por savanas, trens e ruínas — libertando leões, águias e elefantes que avançam contra os vilões.",
+  "trivia_en": "Unlike most classic beat 'em ups, Growl leans heavily on heavy weaponry—allowing you to wield whips, swords, rocket launchers, and machine guns that send enemies flying across the screen.",
+  "trivia_pt": "Diferente da maioria dos beat 'em ups tradicionais, Growl abusa de armamentos pesados — de chicotes e espadas a lança-foguetes e metralhadoras que arremessam vários inimigos de uma só vez.",
+  "x_to_y": [
+    {
+      "game": "Streets of Rage 2",
+      "reason_en": "Top-tier Mega Drive street brawler action for beat 'em up fans.",
+      "reason_pt": "Referência absoluta de beat 'em up no Mega Drive para fãs de pancadaria.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Splatterhouse 2",
+      "reason_en": "Shares heavy weapon impacts and gritty early-90s arcade brawler punch.",
+      "reason_pt": "Compartilha golpes pesados com armas e o impacto bruto dos arcades do início dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Growl",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

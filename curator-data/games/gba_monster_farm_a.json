@@ -1,0 +1,36 @@
+{
+  "dev": "Tecmo",
+  "genre": "Simulation",
+  "hook_en": "Breed, train, and raise bizarre monsters from secret words in Monster Rancher's charming GBA debut.",
+  "hook_pt": "Crie, treine e evolua monstros curiosos a partir de palavras secretas na estreia cativante de Monster Rancher no GBA.",
+  "id": "gba_monster_farm_a",
+  "player_en": "Series fans adore entering custom words at the Shrine to summon unique monsters in place of the PlayStation's CD-swapping trick.",
+  "player_pt": "Fãs da série adoram digitar palavras personalizadas no santuário para invocar monstros únicos no lugar da troca de CDs do PlayStation.",
+  "pub": "Tecmo",
+  "reception_en": "Well liked by handheld simulation fans for translating the console breeding loop and tournament progression cleanly onto the GBA.",
+  "reception_pt": "Bem recebido por fãs de simulação portátil por adaptar com eficiência o ciclo de criação de monstros e os torneios para o GBA.",
+  "sources": "Catalog Title Mapping (Monster Farm Advance / Monster Rancher Advance)",
+  "story_en": "\"Monster Farm A\" is an abbreviated catalog listing for Monster Farm Advance—released internationally as Monster Rancher Advance—developed and published by Tecmo in 2001. Because the GBA lacked an optical drive for the PlayStation games' famous CD-scanning gimmick, Tecmo replaced it with a clever word-entry system that generates distinct monsters from passwords. Players balance workouts, rest, and diet to guide their creatures through ranked arena tournaments.",
+  "story_pt": "\"Monster Farm A\" é uma listagem abreviada de Monster Farm Advance — lançado no Ocidente como Monster Rancher Advance —, desenvolvido e publicado pela Tecmo em 2001. Como o GBA não possuía leitor de CD para o famoso truque das versões de PlayStation, a Tecmo substituiu a mecânica por um sistema inteligente de palavras-chave que gera monstros distintos. O jogador equilibra treinos, descanso e alimentação para levar suas criaturas aos títulos das arenas.",
+  "trivia_en": "Entering names of real-world games, celebrities, or friends at the Shrine became half the fun for GBA Monster Rancher players hunting rare breeds.",
+  "trivia_pt": "Digitar nomes de jogos famosos, celebridades ou amigos no santuário virou metade da diversão para jogadores em busca de raças raras.",
+  "x_to_y": [
+    {
+      "game": "Monster Rancher Advance",
+      "reason_en": "The full Western title for this exact 2001 Tecmo GBA breeding simulation.",
+      "reason_pt": "O título ocidental completo para esta mesma simulação de criação da Tecmo no GBA em 2001.",
+      "type": "series"
+    },
+    {
+      "game": "Monster Rancher Advance 2",
+      "reason_en": "Expands the GBA formula with more monster breeds, deeper training drills, and a bigger adventure.",
+      "reason_pt": "Expande a fórmula no GBA com mais raças de monstros, novos treinos e uma campanha maior.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Monster Farm A",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

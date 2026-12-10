@@ -1,0 +1,36 @@
+{
+  "dev": "Arcade Zone",
+  "genre": "Action",
+  "hook_en": "Lock, load, and blast monsters with leprechaun twins in a lost 1994 run-and-gun resurrected nearly two decades later.",
+  "hook_pt": "Engatilhe e detone monstros com gêmeos duendes em um run-and-gun perdido de 1994, resgatado quase duas décadas depois.",
+  "id": "snes_nightmare_busters",
+  "player_en": "Celebrated by SNES collectors and action fans for blistering Contra-style intensity, huge bosses, and its remarkable revival story.",
+  "player_pt": "Celebrado por colecionadores e fãs de ação no SNES pela intensidade estilo Contra, chefões enormes e história notável de resgate.",
+  "pub": "Super Fighter Team",
+  "reception_en": "Greeted enthusiastically by retro enthusiasts upon its 2013 physical release as a genuine lost 16-bit arcade-action gem.",
+  "reception_pt": "Recebido com entusiasmo por entusiastas retrô em seu lançamento físico de 2013 como uma legítima joia perdida de ação dos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Nightmare Busters)",
+  "story_en": "Originally created in 1994 by French studio Arcade Zone for Nichibutsu before being shelved near completion, Nightmare Busters finally saw an official SNES cartridge release in 2013 via Super Fighter Team. Players guide leprechaun brothers Flynn and Floyd through nightmare-haunted stages wielding rapid-fire playing cards, magic potions, and screen-clearing bombs. Fast two-player co-op and lavish pixel-art bosses capture peak mid-90s run-and-gun energy.",
+  "story_pt": "Criado originalmente em 1994 pelo estúdio francês Arcade Zone para a Nichibutsu antes de ser engavetado perto da conclusão, Nightmare Busters finalmente ganhou cartucho oficial de SNES em 2013 pela Super Fighter Team. Os jogadores controlam os irmãos duendes Flynn e Floyd por fases tomadas por pesadelos usando cartas mágicas, poções e bombas. O cooperativo ágil para dois jogadores e chefes ricos em pixel art capturam o auge do run-and-gun dos anos 90.",
+  "trivia_en": "Its 2013 release made Nightmare Busters the first new SNES game commercially published in North America since Frogger in 1998—14 years after the console's local discontinuation.",
+  "trivia_pt": "Seu lançamento em 2013 tornou Nightmare Busters o primeiro jogo inédito de SNES publicado comercialmente na América do Norte desde Frogger em 1998, 14 anos após o fim local do console.",
+  "x_to_y": [
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "Shares blistering run-and-gun pacing, co-op chaos, and towering multi-phase bosses.",
+      "reason_pt": "Compartilha o ritmo frenético de run-and-gun, caos cooperativo e chefes gigantes em múltiplas fases.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sunset Riders",
+      "reason_en": "Colorful 16-bit two-player arcade shooter with crisp sprites and relentless action.",
+      "reason_pt": "Tiroteio arcade colorido em 16 bits para dois jogadores com sprites caprichados e ação incessante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2013",
+  "title": "Nightmare Busters",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

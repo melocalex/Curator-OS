@@ -1,0 +1,36 @@
+{
+  "dev": "Johnson Voorsanger Productions",
+  "genre": "Roguelike / Co-op",
+  "hook_en": "Hunt missing spaceship parts across funky randomized islands with mystery presents and seamless split-screen co-op.",
+  "hook_pt": "Busque peças da nave por ilhas aleatórias cheias de presentes misteriosos e tela dividida dinâmica em dupla.",
+  "id": "sega_toejam",
+  "player_en": "Beloved as an all-time couch co-op classic for its laid-back funk soundtrack, wacky Earthling enemies, and endless replayability.",
+  "player_pt": "Idolatrado como clássico absoluto do cooperativo de sofá pelo baixo funk contagiante, terráqueos malucos e fator replay infinito.",
+  "pub": "Sega",
+  "reception_en": "Initially a sleeper hit in 1991, it quickly earned cult acclaim for inventing console-friendly roguelike co-op bursting with hip-hop attitude.",
+  "reception_pt": "Sucesso gradual em 1991, conquistou rapidamente status cult por adaptar ideias de roguelike para um cooperativo de console cheio de atitude hip-hop.",
+  "sources": "Libretro DB · Wikipedia (ToeJam & Earl)",
+  "story_en": "Created by Greg Johnson and Mark Voorsanger (Johnson Voorsanger Productions) and published by Sega in 1991, ToeJam & Earl brought PC roguelike ideas onto the Genesis. Stranded on a surreal parody of Earth, alien rappers ToeJam and Earl explore procedurally generated floating islands to recover ten wrecked spacecraft pieces. Unlabeled presents pack wild surprises—from Icarus wings to dreaded randomizers—while two players split screens dynamically whenever they wander apart.",
+  "story_pt": "Criado por Greg Johnson e Mark Voorsanger e publicado pela Sega em 1991, ToeJam & Earl levou ideias de roguelike de PC ao Mega Drive. Perdidos em uma paródia surreal da Terra, os rappers alienígenas ToeJam e Earl exploram ilhas flutuantes geradas aleatoriamente atrás de dez peças da nave. Presentes misteriosos guardam surpresas que vão de asas de Ícaro a armadilhas caóticas, com tela dividida automática quando a dupla se separa.",
+  "trivia_en": "Greg Johnson modeled the random island exploration and unidentified presents directly on the 1980 mainframe dungeon crawler Rogue.",
+  "trivia_pt": "Greg Johnson modelou os mapas aleatórios e os presentes não identificados diretamente a partir do clássico Rogue de 1980.",
+  "x_to_y": [
+    {
+      "game": "ToeJam & Earl in Panic on Funkotron",
+      "reason_en": "Continues the duo's saga back on their home planet in a vibrant side-scrolling platform adventure.",
+      "reason_pt": "Continua a saga da dupla em seu planeta natal, agora como aventura de plataforma lateral.",
+      "type": "series"
+    },
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Delivers similarly goofy 16-bit two-player co-op exploration packed with B-movie humor and wild items.",
+      "reason_pt": "Entrega exploração cooperativa igualmente maluca em 16 bits, cheia de humor B e itens bizarros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "ToeJam & Earl",
+  "platform": "sega",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

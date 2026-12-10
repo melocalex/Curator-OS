@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Brave 30 randomized floors of cursed gear, hungry traps, and lethal monsters in Sega's pioneering 16-bit roguelike.",
+  "hook_pt": "Enfrente 30 andares aleatórios cheios de itens amaldiçoados, fome e monstros impiedosos no pioneiro roguelike 16 bits da Sega.",
+  "id": "sega_fatal_labyrinth",
+  "player_en": "Roguelike enthusiasts have a soft spot for its brisk turn-based grid combat, mysterious potions, and classic 'eat too much and choke' mechanic.",
+  "player_pt": "Entusiastas de roguelikes têm carinho pelo combate ágil em turnos por grade, pelas poções misteriosas e pela clássica mecânica de comer demais e engasgar.",
+  "pub": "Sega",
+  "reception_en": "Met with mixed reviews in the early 1990s for its minimalist graphics and punishing luck, though it gained cult respect as an accessible console roguelike.",
+  "reception_pt": "Recebeu críticas mistas no início dos anos 90 pelos gráficos simples e fator sorte punitivo, mas conquistou respeito cult como um roguelike acessível nos consoles.",
+  "sources": "Libretro DB · Wikipedia (Fatal Labyrinth)",
+  "story_en": "Originally launched in Japan in 1990 via the Sega Meganet modem service as Shi no Meikyuu, Fatal Labyrinth received a physical Mega Drive/Genesis cartridge release in 1991. You control Trykaar, scaling a 30-level procedurally generated labyrinth to reclaim the Holy Goblet, managing food, unidentified rings, and cursed armor along the way.",
+  "story_pt": "Lançado originalmente no Japão em 1990 pelo serviço via modem Sega Meganet como Shi no Meikyuu, Fatal Labyrinth ganhou cartucho físico em 1991. Você controla Trykaar subindo um labirinto de 30 andares gerados proceduralmente para recuperar o Cálice Sagrado, gerenciando comida, anéis não identificados e armaduras amaldiçoadas.",
+  "trivia_en": "Fatal Labyrinth shares code, mechanics, and many visual assets with Dragon Crystal, Sega's Master System and Game Gear roguelike released around the same period.",
+  "trivia_pt": "Fatal Labyrinth compartilha código, mecânicas e vários recursos visuais com Dragon Crystal, o roguelike da Sega lançado para Master System e Game Gear na mesma época.",
+  "x_to_y": [
+    {
+      "game": "Dragon Crystal",
+      "reason_en": "Sister Sega roguelike built on the same design and visual assets.",
+      "reason_pt": "Jogo irmão da Sega construído com o mesmo estilo visual e mecânico.",
+      "type": "series"
+    },
+    {
+      "game": "Shiren the Wanderer",
+      "reason_en": "Refines the Mystery Dungeon console roguelike formula that Fatal Labyrinth pioneered.",
+      "reason_pt": "Refina a fórmula de roguelike em consoles que Fatal Labyrinth ajudou a abrir caminho.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Fatal Labyrinth",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

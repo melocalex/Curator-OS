@@ -1,0 +1,42 @@
+{
+  "dev": "Malibu Games",
+  "genre": "Shooter",
+  "hook_en": "Pilot a heavily armed Mad Cat Timber Wolf from an isometric view, stomping forests and torching Clan bases in crisp mech combat.",
+  "hook_pt": "Pilote um poderoso Mad Cat em visão isométrica esmagando florestas e incendiando bases inimigas neste combate intenso de mechas.",
+  "id": "snes_mechwarrior_3050",
+  "player_en": "Retro action fans love the destructible isometric terrain and unique two-player mode where one player steers legs while the other aims the torso.",
+  "player_pt": "Fãs de ação retrô curtem o cenário destrutível em visão isométrica e o modo cooperativo único em que um jogador controla as pernas e o outro gira o torso.",
+  "pub": "Activision",
+  "reception_en": "Praised for its punchy explosions, deep BattleTech arsenal, and inventive co-op pilot-gunner mode, though the Genesis original often ran slightly smoother.",
+  "reception_pt": "Elogiado pelas explosões impactantes, arsenal variado de BattleTech e modo cooperativo criativo, embora o original de Mega Drive mantivesse fluidez ligeiramente maior.",
+  "sources": "Libretro DB · Wikipedia (MechWarrior 3050) · Wikipedia PT",
+  "story_en": "Originally released on Sega Genesis as BattleTech in 1994 and ported to the SNES in 1995 by Tiburon/Malibu and Activision as MechWarrior 3050, this action-shooter trades cockpit sims for isometric destruction. Piloting an Inner Sphere Timber Wolf (Mad Cat) across five hostile worlds, players manage ammo, coolant, and torso rotation while blasting turrets, tanks, and rival BattleMechs. You can even split leg steering and turret aiming between two friends.",
+  "story_pt": "Lançado originalmente no Mega Drive como BattleTech em 1994 e adaptado para o SNES em 1995 como MechWarrior 3050, o jogo troca a cabine pela destruição isométrica. Pilotando um Timber Wolf (Mad Cat) por cinco planetas hostis, você gerencia munição, resfriamento e rotação independente do torso enquanto destrói torres, tanques e outros mechas. É possível até dividir o controle das pernas e das armas entre dois jogadores.",
+  "trivia_en": "Its two-player co-op mode lets Player 1 walk the mech's legs while Player 2 aims and fires the rotating upper torso—just like a real tank crew.",
+  "trivia_pt": "No modo cooperativo para dois jogadores, o Jogador 1 controla a movimentação das pernas do mecha enquanto o Jogador 2 gira a parte superior para mirar e atirar.",
+  "x_to_y": [
+    {
+      "game": "MechWarrior",
+      "reason_en": "The 1993 SNES cockpit-view BattleTech game focused on mercenary contracts and Mode 7 duels.",
+      "reason_pt": "O jogo de SNES de 1993 com visão de cabine focado em contratos mercenários e duelos em Mode 7.",
+      "type": "series"
+    },
+    {
+      "game": "Jungle Strike",
+      "reason_en": "Shares isometric military vehicle destruction, mission objectives, and ammo management on SNES.",
+      "reason_pt": "Compartilha a destruição militar isométrica, objetivos variados e gestão de munição no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Metal Warriors",
+      "reason_en": "Another punchy 16-bit mech shooter packed with varied weapons and tactical combat.",
+      "reason_pt": "Outro ótimo jogo de tiro com mechas nos 16 bits cheio de armas variadas e ação tática.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "MechWarrior 3050",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "Twist and slot falling or grid-locked shapes into place in this cryptic machine-translated GBA puzzler!",
+  "hook_pt": "Gire e encaixe blocos para preencher cada espaço neste misterioso quebra-cabeça traduzido do catálogo de GBA!",
+  "id": "gba_rotate_fill_block",
+  "player_en": "Identified in retro archives primarily as a literal translation of an Asian-region block puzzle entry, appealing mainly to curious puzzle completionists.",
+  "player_pt": "Identificado em arquivos retrô sobretudo como tradução literal de um quebra-cabeça de blocos asiático, atraindo principalmente curiosos e completistas do gênero.",
+  "pub": "Unknown",
+  "reception_en": "No documented review consensus exists for this unattributed translated title.",
+  "reception_pt": "Não há consenso crítico documentado para este título traduzido sem atribuição oficial.",
+  "sources": "Catalog Metadata",
+  "story_en": "\"Rotate fill block\" appears in multi-region GBA catalogs as a descriptive machine translation of a Japanese or Chinese puzzle game title. While its exact commercial counterpart is unverified in the provided records, the name clearly points to classic block-rotation and grid-filling spatial puzzle design on the handheld.",
+  "story_pt": "\"Rotate fill block\" surge em catálogos multirregionais do GBA como tradução automática descritiva de um jogo de quebra-cabeça japonês ou chinês. Embora sua correspondência comercial exata não esteja confirmada nos registros, o nome remete diretamente a puzzles espaciais de rotação e preenchimento de blocos no portátil.",
+  "trivia_en": "Spatial block-rotation games thrived on the GBA thanks to its crisp D-pad and shoulder buttons ideally suited for quick 90-degree turns.",
+  "trivia_pt": "Jogos de rotação de blocos prosperaram no GBA graças ao direcional preciso e aos botões L e R, perfeitos para giros rápidos de 90 graus.",
+  "x_to_y": [
+    {
+      "game": "Tetris Worlds (GBA)",
+      "reason_en": "The definitive GBA take on rotating falling blocks with multiple rule variations.",
+      "reason_pt": "A abordagem clássica do GBA para girar blocos em queda com várias variações de regras.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Guru Logic Champ",
+      "reason_en": "Takes block-filling logic and literally rotates the entire puzzle board around you.",
+      "reason_pt": "Leva a lógica de preenchimento de blocos a outro nível ao girar o tabuleiro inteiro.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Rotate fill block",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "3d6 Games",
+  "genre": "Puzzle",
+  "hook_en": "Master six distinct Tetris rule sets across alien worlds with multiplayer link-cable play on the GBA.",
+  "hook_pt": "Domine seis conjuntos de regras de Tetris por mundos alienígenas com disputas via cabo link no GBA.",
+  "id": "gba_tetris_worlds",
+  "player_en": "While purists prefer classic Game Boy or Tetris DX scoring, casual players enjoy its creative variants like Cascade and Sticky Tetris.",
+  "player_pt": "Embora puristas prefiram a pontuação do Game Boy clássico ou de Tetris DX, jogadores casuais curtem variantes criativas como Cascade e Sticky Tetris.",
+  "pub": "THQ",
+  "reception_en": "Received mixed-to-solid reviews; critics praised the sheer variety of modes while noting minor visual clutter and overly forgiving spin rules.",
+  "reception_pt": "Recebeu críticas mistas a sólidas; analisadores elogiaram a variedade de modos, mas apontaram poluição visual leve e regras de rotação permissivas demais.",
+  "release_date": "2001-09-05",
+  "sources": "Libretro DB · Wikipedia (Tetris Worlds)",
+  "story_en": "Developed by 3d6 Games for GBA and published by THQ in 2001, Tetris Worlds reimagined Alexey Pajitnov's classic across six themed planets, each introducing unique mechanics alongside traditional Marathon play. Variants such as Cascade, Sticky, Fusion, Square, and Hotline refreshed the formula while supporting up to four players via Game Link Cable.",
+  "story_pt": "Desenvolvido pela 3d6 Games no GBA e publicado pela THQ em 2001, Tetris Worlds reinventou o clássico de Alexey Pajitnov em seis planetas temáticos, cada um trazendo mecânicas inéditas além do modo tradicional. Variantes como Cascade, Sticky, Fusion, Square e Hotline renovaram a fórmula, com suporte para até quatro jogadores via cabo link.",
+  "trivia_en": "Tetris Worlds was one of the earliest releases to standardize the modern \"Tetris Guideline,\" introducing features like the Hold piece queue and Ghost piece preview.",
+  "trivia_pt": "Tetris Worlds foi um dos primeiros títulos a padronizar as regras modernas da Tetris Guideline, popularizando a peça reserva (Hold) e a prévia fantasma de encaixe.",
+  "x_to_y": [
+    {
+      "game": "Tetris DX",
+      "reason_en": "Classic handheld Tetris purity from Nintendo, prized by high-score chasers.",
+      "reason_pt": "A pureza clássica de Tetris portátil da Nintendo, adorada por caçadores de recordes.",
+      "type": "series"
+    },
+    {
+      "game": "ChuChu Rocket!",
+      "reason_en": "Fast multiplayer GBA puzzle chaos that shines with Link Cable competition.",
+      "reason_pt": "Caos multiplayer ágil de quebra-cabeça que brilha nas disputas por cabo link no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Tetris Worlds",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

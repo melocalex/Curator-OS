@@ -1,0 +1,36 @@
+{
+  "dev": "Sigma Pro-Tech",
+  "genre": "Puzzle",
+  "hook_en": "Outmaneuver bouncing foes to light up 3D grid squares in Sega's early Genesis puzzle port.",
+  "hook_pt": "Desvie de inimigos saltitantes para iluminar quadrados em grade 3D neste puzzle do início do Mega Drive.",
+  "id": "sega_zoom",
+  "player_en": "Puzzle fans remember its brisk two-player mode and Qix-like territory-claiming rush.",
+  "player_pt": "Fãs de puzzles lembram do modo ágil para dois jogadores e da corrida estratégica no estilo Qix.",
+  "pub": "Sega",
+  "reception_en": "Received modest reviews in 1990 as a straightforward, enjoyable puzzler whose simple presentation showed its 1988 computer roots.",
+  "reception_pt": "Teve avaliações modestas em 1990 como um puzzle direto e divertido, cuja apresentação simples denunciava sua origem nos computadores de 1988.",
+  "sources": "Libretro DB · Wikipedia (Zoom!)",
+  "story_en": "Created by Discovery Software for Amiga and Atari ST in 1988, Zoom! was ported to the Sega Genesis by Sigma Pro-Tech in 1990. Set on an angled 3D-style grid floating in space, up to two players steer Mr. Zoom around tile borders to enclose blocks and clear stages while dodging relentless chasers.",
+  "story_pt": "Criado pela Discovery Software para Amiga e Atari ST em 1988, Zoom! ganhou port para Mega Drive pela Sigma Pro-Tech em 1990. Em uma grade inclinada estilo 3D flutuando no espaço, até dois jogadores guiam o Sr. Zoom pelas bordas para fechar blocos e limpar o tabuleiro fugindo de perseguidores.",
+  "trivia_en": "Zoom! blends the square-tracing mechanics of arcade hit Amidar with the risk-reward board clearing of Qix.",
+  "trivia_pt": "Zoom! combina a mecânica de contornar quadrados do arcade Amidar com o domínio de território de Qix.",
+  "x_to_y": [
+    {
+      "game": "Qix",
+      "reason_en": "Classic arcade territory-claiming action with high-stakes dodging.",
+      "reason_pt": "Ação arcade clássica de cercar territórios com desvios arriscados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Columns",
+      "reason_en": "Sega's signature 1990 Genesis puzzle staple.",
+      "reason_pt": "O grande clássico de puzzle da Sega no Mega Drive em 1990.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Zoom!",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

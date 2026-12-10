@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Strategy",
+  "hook_en": "Test your deck-building mastery against hundreds of cards in a full-rules GBA Yu-Gi-Oh! tournament.",
+  "hook_pt": "Teste sua maestria na montagem de decks com centenas de cartas em um torneio completo de Yu-Gi-Oh! no GBA.",
+  "id": "gba_game_king_world_championship_2005",
+  "player_en": "Competitive GBA duelists rate it among the strongest handheld entries thanks to its huge card pool, faithful official rules, and story-mode twists.",
+  "player_pt": "Duelistas do GBA o colocam entre os melhores títulos portáteis da série pelo vasto acervo de cartas, regras oficiais fiéis e desafios no modo história.",
+  "pub": "Konami",
+  "reception_en": "Released officially as Yu-Gi-Oh! 7 Trials to Glory: World Championship Tournament 2005, it was praised by card-game fans for balancing authentic rules with an engaging campaign.",
+  "reception_pt": "Lançado oficialmente como Yu-Gi-Oh! 7 Trials to Glory: World Championship Tournament 2005, foi bem recebido pelos fãs por equilibrar regras autênticas com uma campanha envolvente.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Under the \"Game King\" literal catalog label, World Championship 2005 represents Konami's Yu-Gi-Oh! 7 Trials to Glory: World Championship Tournament 2005. Combining a town-roaming campaign with strict official TCG rules, it challenges players to win daily tournaments and unlock over a thousand cards. It remains a benchmark for portable deck-building strategy on the GBA.",
+  "story_pt": "Sob o rótulo literal \"Game King\", World Championship 2005 representa Yu-Gi-Oh! 7 Trials to Glory: World Championship Tournament 2005, da Konami. Unindo exploração de cidade com as regras oficiais rigorosas do card game, o título desafia o jogador a vencer torneios diários e desbloquear mais de mil cartas. Segue como referência em estratégia de construção de baralhos no GBA.",
+  "trivia_en": "In addition to standard duels, the game tracks an in-game calendar with special weekly tournaments and hidden shop inventories.",
+  "trivia_pt": "Além dos duelos comuns, o jogo acompanha um calendário interno com torneios semanais especiais e estoques secretos nas lojas.",
+  "x_to_y": [
+    {
+      "game": "gba_game_king_battle_of_the_monsters_internati",
+      "reason_en": "For the streamlined 2004 World Championship card-dueling predecessor.",
+      "reason_pt": "Pelo antecessor de 2004 focado em duelos puros do campeonato mundial.",
+      "type": "series"
+    },
+    {
+      "game": "Pokémon Trading Card Game (GBC)",
+      "reason_en": "For another beloved portable card-battle RPG built around collecting and strategy.",
+      "reason_pt": "Por outro RPG portátil inesquecível de cartas colecionáveis e estratégia.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Game King - World Championship 2005",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

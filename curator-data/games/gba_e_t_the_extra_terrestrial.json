@@ -1,0 +1,37 @@
+{
+  "dev": "Fluid Studios",
+  "genre": "Adventure",
+  "hook_en": "Help E.T. phone home alongside Elliott while dodging government agents across suburban streets in this GBA adventure.",
+  "hook_pt": "Ajude o E.T. a ligar para casa ao lado de Elliott fugindo de agentes do governo pelas ruas suburbanas nesta aventura de GBA.",
+  "id": "gba_e_t_the_extra_terrestrial",
+  "player_en": "Retro players view it as a curious, much more forgiving second chance for Spielberg's alien compared to the infamous 1982 Atari 2600 cartridge.",
+  "player_pt": "Jogadores retrô o encaram como uma segunda chance curiosa e bem mais amigável para o alienígena de Spielberg frente ao infame cartucho de Atari 2600 de 1982.",
+  "pub": "NewKidCo",
+  "reception_en": "Received modest to mixed reviews at release, praised for faithful 1982 film atmosphere while faulted for sluggish stealth and fetch quests.",
+  "reception_pt": "Teve recepção modesta a mista no lançamento, elogiado pelo clima fiel ao filme de 1982, mas criticado pelo ritmo lento de furtividade e buscas.",
+  "release_date": "2001-10-25",
+  "sources": "Libretro DB · GBA Release Records",
+  "story_en": "Developed by Fluid Studios and published by NewKidCo in 2001 ahead of the film's 20th anniversary, E.T.: The Extra-Terrestrial brings Steven Spielberg's classic sci-fi tale to the Game Boy Advance. Players guide E.T. and Elliott from an isometric view to gather phone parts, heal wilting plants, and evade federal agents.",
+  "story_pt": "Desenvolvido pela Fluid Studios e publicado pela NewKidCo em 2001 antes do 20º aniversário do filme, E.T.: The Extra-Terrestrial leva o clássico de Steven Spielberg ao Game Boy Advance. Em visão isométrica, os jogadores guiam E.T. e Elliott para reunir peças do comunicador e escapar dos agentes federais.",
+  "trivia_en": "This 2001 GBA release formed part of Universal's broader multi-console revival of E.T. games nearly two decades after the Atari 2600 version.",
+  "trivia_pt": "Este lançamento de GBA de 2001 integrou uma nova leva de jogos de E.T. quase vinte anos depois da polêmica versão de Atari 2600.",
+  "x_to_y": [
+    {
+      "game": "E.T.: The Extra-Terrestrial (Atari 2600)",
+      "reason_en": "The historic 1982 predecessor infamous in video game history for its rushed five-week development.",
+      "reason_pt": "O histórico antecessor de 1982 famoso na história dos games por seu desenvolvimento apressado.",
+      "type": "series"
+    },
+    {
+      "game": "Monster House (GBA)",
+      "reason_en": "Isometric GBA movie-tie-in adventure combining exploration, item hunting, and evasion.",
+      "reason_pt": "Aventura isométrica de filme no GBA que combina exploração, coleta de itens e fuga.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "E.T. - The Extra-Terrestrial",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

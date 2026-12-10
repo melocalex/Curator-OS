@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "An elusive, machine-translated GBA archive title hinting at a classic fantasy duo adventure.",
+  "hook_pt": "Um título elusivo traduzido por máquina no acervo de GBA que sugere uma aventura clássica de fantasia em dupla.",
+  "id": "gba_shining_duo",
+  "player_en": "Catalog researchers sometimes spot this name in Asian ROM compilations, often wondering whether it points to Sega's Shining Soul II or another RPG entry.",
+  "player_pt": "Pesquisadores de catálogo às vezes encontram este nome em coletâneas asiáticas, associando-o com frequência a Shining Soul II ou outro RPG da mesma geração.",
+  "pub": "Unknown",
+  "reception_en": "No official reviews exist under this unverified translated title, which lacks confirmed studio and release records.",
+  "reception_pt": "Não existem análises oficiais sob este título traduzido sem verificação de estúdio ou lançamento.",
+  "sources": "Catalog Metadata",
+  "story_en": "\"Shining duo\" appears in multi-region Game Boy Advance ROM catalogs as a literal translation of a non-English title, likely echoing a Japanese fantasy RPG or sequel (\"II\" / \"Duo\"). Without confirmed publisher or developer data in the archive, its exact retail match remains unverified.",
+  "story_pt": "\"Shining duo\" aparece em catálogos multirregionais de Game Boy Advance como tradução literal de um título estrangeiro, provavelmente remetendo a algum RPG japonês de fantasia ou continuação. Sem dados confirmados de estúdio ou publicadora no arquivo, sua correspondência oficial exata segue sem verificação.",
+  "trivia_en": "In Chinese ROM lists, \"光明\" (Shining) combined with \"2\" or \"双\" (Pair/Duo) frequently appeared on bootleg and multi-cart menus for Shining Soul II and similar fantasy RPGs.",
+  "trivia_pt": "Em listas chinesas de ROMs, o termo \"光明\" (Shining) junto de \"2\" ou \"双\" (Dupla/Duo) aparecia com frequência em menus de coletâneas para RPGs como Shining Soul II.",
+  "x_to_y": [
+    {
+      "game": "Shining Soul II",
+      "reason_en": "Sega and Nex Entertainment's beloved co-op GBA action-RPG set in the Shining universe.",
+      "reason_pt": "O querido RPG de ação cooperativo da Sega no GBA ambientado no universo Shining.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shining Force: Resurrection of the Dark Dragon",
+      "reason_en": "A richly remade GBA tactical RPG classic expanding Sega's Shining legacy.",
+      "reason_pt": "Um remake caprichado de RPG tático clássico no GBA que expande o legado Shining da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Shining duo",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

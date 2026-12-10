@@ -1,0 +1,36 @@
+{
+  "dev": "Bitmasters",
+  "genre": "Sports",
+  "hook_en": "Line up pinpoint English spin, clear 8-ball or 9-ball racks, and conquer trick-shot challenges in a true pool sim.",
+  "hook_pt": "Capriche no efeito da bola branca, feche mesas de bola 8 ou bola 9 e vença desafios de precisão neste autêntico simulador de sinuca.",
+  "id": "snes_championship_pool",
+  "player_en": "Retro billiards enthusiasts still rate its realistic cue-ball physics, English spin controls, and trick-shot puzzles among the best on 16-bit consoles.",
+  "player_pt": "Entusiastas de sinuca retrô ainda colocam sua física realista da bola branca, o controle de efeito e os desafios de tacadas entre os melhores dos 16-bit.",
+  "pub": "Mindscape",
+  "reception_en": "Critics praised its authentic Billiard Congress of America rule sets, detailed overhead table view, and relaxing pace across modes.",
+  "reception_pt": "A crítica elogiou as regras oficiais do Billiard Congress of America, a visão superior clara da mesa e o ritmo relaxante dos vários modos.",
+  "sources": "Libretro DB · Wikipedia (Championship Pool)",
+  "story_en": "Developed by Bitmasters and published by Mindscape in 1993 (and later reissued by Majesco), Championship Pool earned official endorsement from the Billiard Congress of America. Offering 8-ball, 9-ball, 14.1 continuous, rotation, and trick-shot tournaments, it emphasizes realistic bank angles, cue-ball spin, and tournament stamina.",
+  "story_pt": "Desenvolvido pela Bitmasters e publicado pela Mindscape em 1993 (com relançamento posterior pela Majesco), Championship Pool contou com chancela oficial do Billiard Congress of America. Com modalidades como bola 8, bola 9, 14.1 contínuo e torneios de tacadas especiais, prioriza ângulos reais e efeito na bola branca.",
+  "trivia_en": "Unlike many fast-paced arcade pool titles, Championship Pool supports up to eight players in tournament brackets and includes a dedicated trick-shot mode of preset table puzzles.",
+  "trivia_pt": "Diferente de jogos de sinuca puramente arcade, Championship Pool permite torneios com até oito participantes e traz um modo inteiro dedicado a quebra-cabeças de tacadas especiais.",
+  "x_to_y": [
+    {
+      "game": "Side Pocket",
+      "reason_en": "Data East's stylish 16-bit pool classic leaning harder into arcade trick shots and score targets.",
+      "reason_pt": "O estiloso clássico da Data East mais voltado a tacadas acrobáticas de fliperama e pontuação.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Brunswick World Tournament of Champions",
+      "reason_en": "Another thoughtful, physics-oriented 16-bit parlor sports simulation on SNES.",
+      "reason_pt": "Outro simulador de salão em 16-bit focado em física, efeito e precisão no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Championship Pool",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Titus Interactive Studio",
+  "genre": "Platform",
+  "hook_en": "Swing a giant wooden club, hoard food, and bash quirky dinosaurs as Sam the caveman in this vibrant 16-bit port.",
+  "hook_pt": "Gire um tacape gigante, junte comida e encare dinossauros malucos na pele de Sam neste vibrante port da era 16-bit.",
+  "id": "gba_prehistorik_man",
+  "player_en": "Platformer fans love its goofy humor, expressive animations, and secret-filled stages carried over from the SNES classic.",
+  "player_pt": "Fãs de plataforma adoram seu humor bobo, animações expressivas e fases cheias de segredos herdadas do clássico de SNES.",
+  "pub": "Titus",
+  "reception_en": "Praised as a faithful and colorful handheld conversion of the 1995 Super Nintendo platformer, though some found its jumping physics unforgiving.",
+  "reception_pt": "Elogiado como uma conversão portátil fiel e colorida do jogo de Super Nintendo de 1995, embora alguns critiquem a física exigente dos saltos.",
+  "sources": "Libretro DB · Wikipedia (Prehistorik Man)",
+  "story_en": "Originally developed and published by Titus Interactive for the Super Nintendo as a sequel to Prehistorik 2, Prehistorik Man arrived on Game Boy Advance in 2001. Players guide caveman Sam on a quest to recover his village's stolen food, aided by whimsical tribespeople offering tutorials and hints along the way.",
+  "story_pt": "Desenvolvido e publicado originalmente pela Titus Interactive no Super Nintendo como sequência de Prehistorik 2, Prehistorik Man chegou ao Game Boy Advance em 2001. Os jogadores guiam o homem das cavernas Sam para recuperar a comida roubada de sua aldeia, recebendo dicas de moradores excêntricos pelo caminho.",
+  "trivia_en": "Before becoming a handheld conversion, the SNES original stood out for its impressive multi-layered parallax backgrounds and loud \"scream\" weapon attack.",
+  "trivia_pt": "Antes de virar port portátil, o original de SNES se destacou pelos cenários com múltiplas camadas de parallax e pelo ataque especial de grito estridente.",
+  "x_to_y": [
+    {
+      "game": "Prehistorik 2 (DOS)",
+      "reason_en": "The lively computer predecessor that established Sam's food-hunting antics.",
+      "reason_pt": "O antecessor de computador que consolidou as trapalhadas de Sam atrás de comida.",
+      "type": "series"
+    },
+    {
+      "game": "Joe & Mac: Caveman Ninja (SNES / Arcade)",
+      "reason_en": "Another colorful, humorous prehistoric action-platformer full of dinosaurs.",
+      "reason_pt": "Outro jogo de ação e plataforma pré-histórico colorido e cheio de humor.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Prehistorik Man",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

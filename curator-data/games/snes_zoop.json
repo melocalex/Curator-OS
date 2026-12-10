@@ -1,0 +1,36 @@
+{
+  "dev": "Hookstone",
+  "genre": "Puzzle",
+  "hook_en": "Fire your color-swapping triangle around a central square to zap encroaching geometric waves before they collide.",
+  "hook_pt": "Dispare seu triângulo colorido ao redor de um quadrado central para eliminar ondas geométricas antes da colisão.",
+  "id": "snes_zoop",
+  "player_en": "Arcade-puzzle lovers find its \"shoot-and-swap\" color-matching loop dangerously hypnotic once speeds climb into double digits.",
+  "player_pt": "Fãs de quebra-cabeça arcade acham o ciclo de atirar e trocar de cor hipnótico quando a velocidade dispara nos níveis altos.",
+  "pub": "Viacom New Media",
+  "reception_en": "Remembered fondly as a clever, relentlessly fast action puzzler, though critics noted its aggressive marketing hype far outpaced its modest arcade scope.",
+  "reception_pt": "Lembrado com carinho como um quebra-cabeça de ação inteligente e viciante, embora críticos tenham notado que o marketing exagerado da época superava seu escopo modesto.",
+  "sources": "Libretro DB · Wikipedia (Zoop)",
+  "story_en": "Developed by Hookstone and pushed across nearly every mid-90s platform by Viacom New Media in 1995, Zoop reimagines arcade tile-shooting like Taito's Plotting. Players steer a triangular shooter around the four inner edges of a central square, firing down lanes to destroy matching-color shapes or swap colors when hitting a different hue. If any geometric piece reaches the inner square, it's game over, turning high-speed rounds into pure reflex testing.",
+  "story_pt": "Desenvolvido pela Hookstone e lançado em quase todas as plataformas de 1995 pela Viacom New Media, Zoop reinventa o quebra-cabeça de disparos como Plotting, da Taito. O jogador move um triângulo pelas bordas internas de um quadrado central, atirando nas fileiras para eliminar peças da mesma cor ou trocar de cor ao acertar outra tonalidade. Se qualquer peça alcançar o quadrado central, a partida acaba, exigindo reflexos puros nas fases mais rápidas.",
+  "trivia_en": "Viacom famously promoted Zoop in 1995 with bold ad campaigns comparing it to Tetris, aiming to turn the abstract puzzler into the next household craze.",
+  "trivia_pt": "A Viacom promoveu Zoop em 1995 com campanhas publicitárias ousadas que o comparavam a Tetris, tentando transformar o jogo no novo fenômeno mundial.",
+  "x_to_y": [
+    {
+      "game": "Bust-A-Move",
+      "reason_en": "Offers similarly fast color-matching shooting under escalating pressure.",
+      "reason_pt": "Oferece disparos coloridos igualmente rápidos sob pressão crescente.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tetris & Dr. Mario",
+      "reason_en": "Provides timeless 16-bit color-matching puzzle thrills on SNES.",
+      "reason_pt": "Entrega desafios clássicos de combinação e reflexo em 16 bits no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Zoop",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

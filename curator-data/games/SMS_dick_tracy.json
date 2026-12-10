@@ -1,0 +1,36 @@
+{
+  "dev": "Sega",
+  "genre": "Action",
+  "hook_en": "Grab your yellow trenchcoat, Tommy gun, and pistol to clean up Big Boy Caprice's mob across two planes of 1930s street firefights.",
+  "hook_pt": "Vista o sobretudo amarelo e enfrente a máfia de Big Boy Caprice em tiroteios com pistola e metralhadora em dois planos da tela.",
+  "id": "SMS_dick_tracy",
+  "player_en": "Retro players enjoy its unique dual-plane shooting mechanic—pistols for sidewalk thugs, Tommy gun for background cars—even if levels run short.",
+  "player_pt": "Jogadores curtem a mecânica de atirar em dois planos—pistola na calçada e submetralhadora nos carros ao fundo—mesmo com fases curtas.",
+  "pub": "Sega",
+  "reception_en": "Seen as a stylish, arcade-inspired adaptation of the 1990 movie that shines with punchy gunplay despite somewhat repetitive streets.",
+  "reception_pt": "Visto como uma adaptação estilosa do filme de 1990 com tiroteio ágil, apesar da repetição de cenários urbanos.",
+  "sources": "Libretro DB · Wikipedia (Dick Tracy (video game))",
+  "story_en": "Unlike the NES and computer games released by other studios for Warren Beatty's 1990 film, Sega crafted its own side-scrolling action shooter for Genesis and Master System. Detective Dick Tracy fights his way past mobsters and snipers, swapping between street-level punches/pistol shots and background Tommy-gun bursts to shatter getaway cars and store windows.",
+  "story_pt": "Diferente das versões de NES e computadores feitas por outros estúdios para o filme de 1990, a Sega criou seu próprio jogo de ação lateral para Mega Drive e Master System. O detetive Dick Tracy enfrenta gângsteres alternando socos e pistola na rua com rajadas de metralhadora contra carros e janelas ao fundo.",
+  "trivia_en": "Watch out for innocent hostages or exploding barrels while sweeping the background with your Tommy gun—shooting carelessly costs precious health!",
+  "trivia_pt": "Cuidado ao varrer o fundo da tela com a submetralhadora: acertar barris explosivos ou distrair-se no tiroteio pode custar caro à barra de vida!",
+  "x_to_y": [
+    {
+      "game": "ESWAT: City Under Siege (SMS)",
+      "reason_en": "Shares Sega's side-scrolling police shootout formula, upgrading from trenchcoat to cyber-armor.",
+      "reason_pt": "Compartilha a fórmula policial de ação lateral da Sega, evoluindo para uma armadura futurista.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shinobi (SMS)",
+      "reason_en": "Features similar arcade-style two-plane depth and crisp enemy-dodging gun/shuriken action.",
+      "reason_pt": "Apresenta ação arcade precisa com profundidade em dois planos e ritmo constante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Dick Tracy",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

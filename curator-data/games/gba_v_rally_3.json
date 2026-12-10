@@ -1,0 +1,36 @@
+{
+  "dev": "Velez & Dubail",
+  "genre": "Racing",
+  "hook_en": "Push the Game Boy Advance to its 3D limits across treacherous gravel, snow, and tarmac rally stages.",
+  "hook_pt": "Leve o Game Boy Advance ao limite do 3D em etapas traiçoeiras de cascalho, neve e asfalto neste rali portátil.",
+  "id": "gba_v_rally_3",
+  "player_en": "GBA enthusiasts frequently rank V-Rally 3 among the most impressive technical feats on the system, praising its sense of speed and authentic rally feel.",
+  "player_pt": "Entusiastas do GBA costumam colocar V-Rally 3 entre os feitos técnicos mais impressionantes do portátil, elogiando a sensação de velocidade e realismo.",
+  "pub": "Atari",
+  "reception_en": "V-Rally 3 received favorable reviews across platforms, with the GBA edition drawing special acclaim for achieving true 3D polygonal racing on handheld hardware.",
+  "reception_pt": "V-Rally 3 recebeu críticas favoráveis em várias plataformas, com a edição de GBA ganhando destaque especial por entregar corridas poligonais em 3D real no portátil.",
+  "sources": "Libretro DB · Wikipedia (V-Rally 3)",
+  "story_en": "Released in 2002 as the follow-up to V-Rally 2, V-Rally 3 hit PlayStation 2 via Eden Studios alongside a bespoke Game Boy Advance version engineered by Velez & Dubail and published by Infogrames/Atari. Drivers tackle multi-stage championships across varied terrain and weather while managing car repairs between legs.",
+  "story_pt": "Lançado em 2002 como sucessor de V-Rally 2, V-Rally 3 chegou ao PlayStation 2 pela Eden Studios ao lado de uma versão dedicada ao Game Boy Advance feita pela Velez & Dubail e publicada pela Infogrames/Atari. Os pilotos encaram campeonatos em múltiplos terrenos e climas enquanto gerenciam reparos entre as etapas.",
+  "trivia_en": "French duo Velez & Dubail later renamed their studio VD-dev and continued pushing Nintendo handheld hardware with games like Asterix & Obelix XXL and Ironfall: Invasion.",
+  "trivia_pt": "A dupla francesa Velez & Dubail mudou depois o nome do estúdio para VD-dev e seguiu extraindo o máximo dos portáteis da Nintendo em jogos como Asterix & Obelix XXL e Ironfall: Invasion.",
+  "x_to_y": [
+    {
+      "game": "V-Rally 2",
+      "reason_en": "Predecessor in the long-running European rally franchise.",
+      "reason_pt": "Antecessor na tradicional franquia europeia de rali.",
+      "type": "series"
+    },
+    {
+      "game": "Stuntman",
+      "reason_en": "Showcases another ambitious 3D engine built by Velez & Dubail on GBA.",
+      "reason_pt": "Mostra outro motor 3D ambicioso desenvolvido pela Velez & Dubail no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "V-Rally 3",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

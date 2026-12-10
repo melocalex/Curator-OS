@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Arcade / Puzzle",
+  "hook_en": "Bounce, smash, and clear vibrant brick walls in this obscure Game Boy Advance take on the classic arcade paddle formula.",
+  "hook_pt": "Rebata a bolinha e destrua muros coloridos nesta curiosa variante portátil do clássico arcade quebra-blocos no Game Boy Advance.",
+  "id": "gba_apple_arkanoid",
+  "player_en": "Retro collectors and ROM archivists value this entry as a curious artifact of Asian GBA cartridge compilations and fan-translated catalogs, offering pick-up-and-play brick-breaking loops.",
+  "player_pt": "Colecionadores retrô e arquivistas de ROMs encaram este título como uma curiosidade das coletâneas e catálogos asiáticos de GBA, oferecendo partidas rápidas de quebra-blocos.",
+  "pub": "Unknown",
+  "reception_en": "Because this is an obscure translated catalog entry without a documented mainstream Western retail release, no formal contemporary press reviews exist.",
+  "reception_pt": "Por se tratar de um título obscuro de catálogo traduzido, sem lançamento comercial documentado no Ocidente, não há análises formais da imprensa da época.",
+  "sources": "Catalog entry (unverified GBA ROM title)",
+  "story_en": "Apple Arkanoid appears in Game Boy Advance archive lists as a translated title pointing to an obscure or unlicensed brick-breaker inspired by Taito's Arkanoid. Players guide a horizontal paddle to deflect a bouncing ball and clear formations of blocks across arcade-style stages. Exact developer and publisher credits remain unconfirmed in standard Western databases.",
+  "story_pt": "Apple Arkanoid figura em acervos de Game Boy Advance como um título traduzido de um quebra-blocos obscuro ou não licenciado inspirado no clássico Arkanoid, da Taito. O jogador controla uma barra horizontal para rebater a bolinha e limpar formações de blocos em fases de estilo arcade. Os créditos exatos de estúdio e publicadora não constam nas bases de dados ocidentais tradicionais.",
+  "trivia_en": "Many GBA ROM lists circulate with literal English translations of Chinese cartridge labels, turning regional variants and bootleg arcade clones into intriguing museum curiosities.",
+  "trivia_pt": "Muitas listas de ROMs de GBA circulam com traduções literais do chinês para o inglês, transformando variantes regionais e clones de arcade em curiosidades intrigantes de acervo.",
+  "x_to_y": [
+    {
+      "game": "Arkanoid: Doh It Again (SNES)",
+      "reason_en": "Delivers the quintessential Nintendo-era Arkanoid sequel with power-ups and boss encounters.",
+      "reason_pt": "Entrega a continuação clássica de Arkanoid na era Nintendo, com power-ups e chefes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Breakout (GBA / Atari Anniversary Advance)",
+      "reason_en": "Offers authentic portable brick-smashing arcade action on the same handheld.",
+      "reason_pt": "Oferece ação arcade autêntica de quebra-blocos no próprio portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Apple arkanoid",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

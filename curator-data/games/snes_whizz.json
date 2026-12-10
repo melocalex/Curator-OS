@@ -1,0 +1,43 @@
+{
+  "dev": "Flair Software",
+  "genre": "Action",
+  "hook_en": "Spin through whimsical isometric obstacle courses as a wizard rabbit in Flair Software's 1996 SNES platformer.",
+  "hook_pt": "Gire por percursos isométricos cheios de armadilhas na pele de um coelho mago neste jogo de plataforma de 1996 da Flair Software.",
+  "id": "snes_whizz",
+  "player_en": "Retro fans appreciate its colorful Amiga-style isometric charm, though many note that diagonal jumping takes real patience to master.",
+  "player_pt": "Fãs retrô apreciam o charme isométrico colorido herdado do Amiga, embora muitos apontem que acertar os saltos em diagonal exige bastante paciência.",
+  "pub": "Titus",
+  "reception_en": "Reviews of the late-era SNES port noted bright, cheerful visuals and bouncy music, while criticizing stiff diagonal isometric controls and camera blind spots.",
+  "reception_pt": "As análises do port tardio de SNES elogiaram o visual alegre e a música animada, mas criticaram controles isométricos rígidos na diagonal e ângulos cegos de câmera.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Wikipedia (Whizz (video game))",
+  "story_en": "Originally launched on the Amiga, CD32, and MS-DOS in 1994 by Flair Software, Whizz hopped onto the Super NES via Titus in 1996 before reaching 32-bit consoles. Players guide a cheerful magical rabbit (\"Whizz,\" short for wizard) across twelve isometric floating worlds packed with collapsing tiles, clockwork toys, and grumpy enemies. Spinning attacks and leaping diagonally across narrow blocks form the heart of the brisk time-pressured challenge.",
+  "story_pt": "Lançado originalmente para Amiga, CD32 e MS-DOS em 1994 pela Flair Software, Whizz chegou ao Super NES pela Titus em 1996 antes de migrar para os consoles de 32 bits. O jogador guia um coelho mágico (\"Whizz\", abreviação de wizard) por doze mundos flutuantes em perspectiva isométrica repletos de pisos que desabam, brinquedos mecânicos e inimigos rabugentos. Ataques giratórios e saltos em diagonal sobre blocos estreitos comandam o desafio contra o relógio.",
+  "trivia_en": "A Sega Mega Drive conversion of Whizz was developed and planned alongside the other 16-bit builds, but it was cancelled prior to release.",
+  "trivia_pt": "Uma versão de Whizz para o Sega Mega Drive chegou a ser planejada e desenvolvida em paralelo, mas foi cancelada antes do lançamento.",
+  "x_to_y": [
+    {
+      "game": "Super Mario RPG: Legend of the Seven Stars",
+      "reason_en": "Demonstrates how clean diagonal isometric platforming feels on the Super NES.",
+      "reason_pt": "Mostra como saltos isométricos em diagonal podem funcionar com fluidez no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Equinox",
+      "reason_en": "Moody isometric SNES dungeon action-platformer built around tricky spatial jumps.",
+      "reason_pt": "Ação isométrica sombria em masmorras no SNES centrada em saltos espaciais precisos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sonic 3D Blast",
+      "reason_en": "16-bit isometric platforming featuring a speedy mascot navigating floating diagonal grids.",
+      "reason_pt": "Plataforma isométrico dos 16 bits estrelado por um mascote ágil em cenários diagonais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Whizz",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

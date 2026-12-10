@@ -1,0 +1,42 @@
+{
+  "dev": "Virgin Interactive",
+  "genre": "Platform",
+  "hook_en": "Bounce, climb, and pop soda bubbles as 7 Up's sunglasses-sporting red dot in a surprisingly slick 16-bit platformer.",
+  "hook_pt": "Salte, escale e dispare bolhas de refrigerante como o ponto vermelho da 7 Up neste surpreendente clássico 16 bits.",
+  "id": "snes_cool_spot",
+  "player_en": "Retro players still marvel at how fluidly Spot moves, praises Tommy Tallarico's groovy soundtrack, and hunts down every hidden Cool Coin.",
+  "player_pt": "Jogadores retrô ainda se admiram com a fluidez da animação de Spot, curtem a trilha contagiante de Tommy Tallarico e caçam todas as moedas ocultas.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Praised far beyond typical licensed advergames for its smooth Dave Perry animation, tight controls, and vibrant beachside art.",
+  "reception_pt": "Elogiado muito acima da média dos jogos publicitários pela animação suave de Dave Perry, pelos controles precisos e pela arte colorida.",
+  "sources": "Libretro DB · Wikipedia (Cool Spot)",
+  "story_en": "Created by Virgin Games in 1993 and brought to Europe on SNES in 1994, Cool Spot proved a corporate mascot game could rival pure platforming greats. Starring 7 Up's cheeky red Spot character, players traverse larger-than-life environments—from sunny beaches and toy boxes to dark basements—rescuing trapped fellow Spots. With crisp projectile aiming in eight directions and fluid frame-by-frame animation, it set a high bar for Western 16-bit platformers.",
+  "story_pt": "Criado pela Virgin Games em 1993 (com lançamento europeu no SNES em 1994), Cool Spot provou que um jogo de mascote publicitário podia competir de igual para igual com grandes clássicos. Estrelado pelo ponto vermelho da 7 Up, você explora cenários em escala gigante — de praias ensolaradas e caixas de brinquedos a porões escuros — para libertar outros Spots presos. A mira em oito direções e a animação super fluida marcaram época nos 16 bits ocidentais.",
+  "trivia_en": "In European territories, 7 Up's Spot mascot was less well known than Fido Dido, so Virgin removed the 7 Up bottle logos from the title screen and bonus stages in PAL versions.",
+  "trivia_pt": "Na Europa, onde o mascote Spot era bem menos famoso que o Fido Dido, a Virgin removeu os logotipos da garrafa de 7 Up da tela inicial e das fases bônus nas versões PAL.",
+  "x_to_y": [
+    {
+      "game": "Spot Goes to Hollywood",
+      "reason_en": "The isometric 32-bit/16-bit follow-up sending Spot through movie genre worlds.",
+      "reason_pt": "A continuação em visão isométrica que leva Spot por mundos inspirados no cinema.",
+      "type": "series"
+    },
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "Shares the same Virgin/Shiny animation flair and quirky, fast-paced 16-bit platforming DNA.",
+      "reason_pt": "Compartilha o mesmo brilho de animação da equipe da Virgin e humor absurdo nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aladdin (Genesis)",
+      "reason_en": "Another Dave Perry-led Virgin showcase celebrated for silky-smooth hand-drawn sprite motion.",
+      "reason_pt": "Outro marco liderado por Dave Perry na Virgin, célebre pela animação sedosa de sprites.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Cool Spot",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

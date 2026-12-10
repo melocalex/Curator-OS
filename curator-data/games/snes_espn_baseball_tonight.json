@@ -1,0 +1,37 @@
+{
+  "dev": "Park Place Productions",
+  "genre": "Sports",
+  "hook_en": "Step onto the diamond under TV broadcast lights with official ESPN presentation and 1990s Major League action.",
+  "hook_pt": "Entre em campo sob as luzes da transmissão esportiva com apresentação oficial da ESPN e beisebol dos anos 90.",
+  "id": "snes_espn_baseball_tonight",
+  "player_en": "Nostalgic sports fans appreciate the authentic ESPN broadcast jingles, even if gameplay feels stiffer than Ken Griffey Jr.'s SNES hits.",
+  "player_pt": "Fãs nostálgicos apreciam as vinhetas autênticas da ESPN, ainda que a jogabilidade pareça mais rígida que a dos sucessos de Ken Griffey Jr. no SNES.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Critics welcomed the TV-style presentation and voice clips, but noted average batting and fielding feel in a crowded SNES baseball field.",
+  "reception_pt": "A crítica elogiou a apresentação estilo TV e as vozes digitalizadas, mas apontou rebatidas e defesa medianas diante da forte concorrência no SNES.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (ESPN Baseball Tonight)",
+  "story_en": "Developed by Park Place Productions and published by Sony Imagesoft in 1994, ESPN Baseball Tonight brought the cable network's famous nightly highlight show to the Super Nintendo. Featuring MLBPA player rosters, digitized commentary snippets, and broadcast-style camera angles, it aimed to replicate watching a live game at home.",
+  "story_pt": "Desenvolvido pela Park Place Productions e publicado pela Sony Imagesoft em 1994, ESPN Baseball Tonight levou o famoso programa esportivo noturno para o Super Nintendo. Com elencos da associação de jogadores da MLB, falas digitalizadas e ângulos de transmissão de TV, buscou reproduzir a sensação de assistir a uma partida ao vivo.",
+  "trivia_en": "During development, troubles at Park Place Productions forced Sony Imagesoft's internal studio to step in and finish the separate Sega CD edition.",
+  "trivia_pt": "Durante a produção, problemas na Park Place Productions levaram a equipe interna da Sony Imagesoft a assumir e concluir a versão separada para Sega CD.",
+  "x_to_y": [
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "The undisputed arcade-style king of 16-bit SNES baseball fun.",
+      "reason_pt": "O rei indiscutível da diversão arcade de beisebol em 16 bits no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ESPN National Hockey Night",
+      "reason_en": "Part of Sony Imagesoft's 1994 ESPN sports lineup sharing the same broadcast-TV aesthetic.",
+      "reason_pt": "Parte da linha esportiva ESPN de 1994 da Sony Imagesoft com a mesma estética de transmissão televisiva.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "ESPN Baseball Tonight",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

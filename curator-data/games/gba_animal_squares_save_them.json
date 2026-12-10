@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "An unstandardized GBA catalog listing suggesting tile-matching rescue puzzles with charming animal blocks.",
+  "hook_pt": "Um registro não padronizado no catálogo do GBA que sugere quebra-cabeças de combinar blocos com bichinhos para resgatar.",
+  "id": "gba_animal_squares_save_them",
+  "player_en": "Puzzle-game hunters frequently associate \"Animal squares\" with GBA tile-swapping releases like Zoo Keeper or arcade block-clearing ports.",
+  "player_pt": "Caçadores de puzzles associam nomes como \"Animal squares\" a jogos de troca de peças do GBA no estilo de Zoo Keeper.",
+  "pub": "Unknown",
+  "reception_en": "No verified critical reception is tied directly to this literal catalog label.",
+  "reception_pt": "Não há recepção crítica verificada associada diretamente a este rótulo literal de catálogo.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "Cataloged as \"Animal squares - save them\" without developer, publisher, or release year records, this entry represents a literal translated listing in the Game Boy Advance database. Block-swapping and tile-clearing games starring cute animal faces—most famously Zoo Keeper—enjoyed brisk popularity on the GBA for quick-burst handheld play. Without confirmed ROM header data, this entry is preserved as an unverified catalog title.",
+  "story_pt": "Catalogado como \"Animal squares - save them\", sem desenvolvedora, publicadora ou ano confirmados, este item representa uma entrada traduzida literalmente na base do Game Boy Advance. Jogos de trocar peças e alinhar quadrados com rostos de animais — como o popular Zoo Keeper — fizeram bastante sucesso no GBA em partidas rápidas. Sem confirmação de cabeçalho oficial, o registro permanece documentado como entrada não verificada.",
+  "trivia_en": "Tile-matching animal puzzlers became a major handheld staple in the mid-2000s, bridging arcade score-attack action and casual touch/button play.",
+  "trivia_pt": "Quebra-cabeças de combinar blocos com animais viraram marca registrada dos portáteis em meados dos anos 2000, unindo pontuação arcade e jogabilidade casual.",
+  "x_to_y": [
+    {
+      "game": "Zoo Keeper (GBA)",
+      "reason_en": "Addictive animal-tile swapping puzzler that defined the handheld formula.",
+      "reason_pt": "Viciante quebra-cabeça de alinhar bichinhos que definiu a fórmula nos portáteis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ChuChu Rocket! (GBA)",
+      "reason_en": "Frantic animal-rescue grid puzzle packed with Sega's arcade polish.",
+      "reason_pt": "Quebra-cabeça frenético de resgatar ratinhos com o polimento arcade da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Animal squares - save them",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

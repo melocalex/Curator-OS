@@ -1,0 +1,36 @@
+{
+  "dev": "Taito",
+  "genre": "Action / Racing",
+  "hook_en": "Hit the siren, floor the turbo, and ram fleeing felons off the highway in Taito's high-octane 16-bit police pursuit.",
+  "hook_pt": "Ligue a sirene, pise fundo no turbo e tire criminosos em fuga da estrada nesta perseguição policial eletrizante da Taito em 16 bits.",
+  "id": "snes_super_chase_h_q",
+  "player_en": "Arcade racing fans dig the adrenaline rush of smashing getaway cars off Mode 7-styled roads before the pursuit timer runs dry.",
+  "player_pt": "Fãs de corrida arcade adoram a adrenalina de jogar os carros dos fugitivos para fora da pista antes que o cronômetro zere.",
+  "pub": "Taito",
+  "reception_en": "Received mixed-to-positive reactions on SNES: praised for thrilling arcade spirit and voice samples, though critics noted choppier road scaling than the arcade cabinet.",
+  "reception_pt": "Recebido de forma mista a positiva no SNES: elogiado pelo espírito arcade empolgante e pelas vozes digitalizadas, ainda que com sensação de velocidade inferior à do fliperama.",
+  "sources": "Libretro DB · Wikipedia (Super Chase H.Q.)",
+  "story_en": "Following the 1992 arcade hit Super Chase: Criminal Termination—the third entry in the Chase H.Q. franchise after Special Criminal Investigation—Taito brought Super Chase H.Q. to the Super NES in 1993. Players step into a first-person police cruiser cockpit, dodging oncoming traffic with nitro boosts until they catch and total the target criminal's vehicle.",
+  "story_pt": "Sucessor do sucesso de fliperama de 1992 Super Chase: Criminal Termination — o terceiro jogo da série Chase H.Q. após Special Criminal Investigation —, Super Chase H.Q. chegou ao Super Nintendo em 1993. Com visão de dentro da viatura, o jogador desvia do tráfego usando turbos até alcançar e destruir o veículo do criminoso.",
+  "trivia_en": "Unlike the first Chase H.Q., which used a third-person chase camera behind the Porsche 928, Super Chase H.Q. puts the dashboard and steering wheel right in front of the player.",
+  "trivia_pt": "Ao contrário do primeiro Chase H.Q., que mostrava o carro por trás, Super Chase H.Q. coloca o painel e o volante da viatura diretamente na frente do jogador.",
+  "x_to_y": [
+    {
+      "game": "Chase H.Q.",
+      "reason_en": "The 1988 Taito arcade phenomenon that launched high-speed ram-to-arrest police chases.",
+      "reason_pt": "O fenômeno de fliperama de 1988 da Taito que deu origem às perseguições policiais da série.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gear",
+      "reason_en": "Delivers blistering 16-bit SNES highway speed and unforgettable racing music.",
+      "reason_pt": "Entrega velocidade alucinante nas estradas de 16 bits do SNES com trilha sonora inesquecível.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Chase H.Q.",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

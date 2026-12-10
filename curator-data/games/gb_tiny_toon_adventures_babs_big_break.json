@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Platform",
+  "hook_en": "Swap between Buster, Plucky, and Hampton to save Acme Theatre in Tiny Toons' breezy handheld debut.",
+  "hook_pt": "Alterne entre Perninha, Plucky e Presuntinho para salvar o Teatro Acme na estreia portátil dos Tiny Toons.",
+  "id": "gb_tiny_toon_adventures_babs_big_break",
+  "player_en": "Players fondly remember it as a short, charming Saturday-morning cartoon romp with crisp sprites and catchy Konami melodies.",
+  "player_pt": "Jogadores lembram com carinho de uma aventura curta e encantadora com sprites nítidos e melodias cativantes da Konami.",
+  "pub": "Konami",
+  "reception_en": "Well received upon its 1992 release as a polished, accessible licensed platformer that captured the humor and look of the Warner Bros. cartoon.",
+  "reception_pt": "Bem recebido em 1992 como um jogo licenciado polido e acessível que capturou com fidelidade o humor e o visual da animação da Warner Bros.",
+  "sources": "Libretro DB · Wikipedia (Tiny Toon Adventures: Babs' Big Break)",
+  "story_en": "Released by Konami in 1992 for the Game Boy, Babs' Big Break sends Buster Bunny, Plucky Duck, and Hampton Pig racing to stop Montana Max from bulldozing the Acme Theatre before Babs' big audition. Players switch characters on the fly to use each toon's signature ability across cheerful movie-lot stages.",
+  "story_pt": "Lançado pela Konami em 1992 no Game Boy, Babs' Big Break coloca Perninha, Plucky e Presuntinho em corrida para impedir que Valentino Trocatapa demola o Teatro Acme antes da audição de Lilica. O jogador alterna entre os três personagens para usar habilidades únicas em cada fase.",
+  "trivia_en": "Between stages, Babs keeps the comedy alive with playful commentary, even teasing the player's progress as she waits at the theater.",
+  "trivia_pt": "Entre as fases, Lilica mantém o tom cômico da série animada comentando o progresso do jogador enquanto aguarda no teatro.",
+  "x_to_y": [
+    {
+      "game": "Tiny Toon Adventures 2: Montana's Movie Madness",
+      "reason_en": "Konami's direct 1993 Game Boy sequel set inside movie parodies.",
+      "reason_pt": "A sequência direta de 1993 da Konami ambientada em paródias de cinema.",
+      "type": "series"
+    },
+    {
+      "game": "Tiny Toon Adventures: Buster Busts Loose! (SNES)",
+      "reason_en": "Konami's standout 16-bit Tiny Toons platformer from the same era.",
+      "reason_pt": "O destaque de 16 bits dos Tiny Toons pela Konami na mesma época.",
+      "type": "series"
+    },
+    {
+      "game": "Animaniacs (Game Boy)",
+      "reason_en": "Another crisp, character-swapping Konami/Warner Bros. handheld platformer.",
+      "reason_pt": "Outro jogo de plataforma da Konami com troca de personagens da Warner Bros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Tiny Toon Adventures - Babs' Big Break",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

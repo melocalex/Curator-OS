@@ -1,0 +1,37 @@
+{
+  "dev": "Factor 5",
+  "genre": "Platform",
+  "hook_en": "Guide Yakko, Wakko, and Dot across Hollywood movie sets in Factor 5's charming 1995 platform port.",
+  "hook_pt": "Guie Yakko, Wakko e Dot por estúdios de cinema nesta encantadora adaptação de 1995 da Factor 5.",
+  "id": "gb_animaniacs",
+  "player_en": "Admired by Game Boy enthusiasts for Factor 5's technical polish and its secret Super Game Boy audio surprise.",
+  "player_pt": "Admirado por entusiastas do Game Boy pelo acabamento técnico da Factor 5 e pela surpresa sonora no Super Game Boy.",
+  "pub": "Konami",
+  "reception_en": "Praised for faithfully shrinking Konami's Mega Drive platformer onto the Game Boy with lively cartoon animations.",
+  "reception_pt": "Elogiado por adaptar com fidelidade o jogo do Mega Drive para o Game Boy com animações vivas fiéis ao desenho.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Animaniacs (video game))",
+  "story_en": "In 1995, German technical wizards Factor 5 ported Konami's Sega Mega Drive platformer Animaniacs to the Game Boy. Switching between Yakko, Wakko, and Dot to use each sibling's abilities, players race through parody film sets—from sci-fi spaceships to medieval castles—to recover stolen script pages for Warner Bros. Studios.",
+  "story_pt": "Em 1995, o estúdio alemão Factor 5 adaptou para o Game Boy o jogo de plataforma Animaniacs originalmente feito pela Konami para Mega Drive. Alternando entre Yakko, Wakko e Dot para usar as habilidades de cada irmão, os jogadores percorrem sets de filmagem paródicos para recuperar páginas de roteiro roubadas dos estúdios Warner Bros.",
+  "trivia_en": "When inserted into a Super Game Boy, the cartridge plays an exclusive SNES-powered soundtrack and digitized character voices instead of standard chiptunes.",
+  "trivia_pt": "Quando inserido em um Super Game Boy, o cartucho toca uma trilha sonora exclusiva gerada pelo hardware do SNES e vozes digitalizadas no lugar dos chiptunes padrão.",
+  "x_to_y": [
+    {
+      "game": "Animaniacs (Genesis / Mega Drive)",
+      "reason_en": "The colorful 16-bit Konami original that this Game Boy release adapts.",
+      "reason_pt": "O original colorido de 16 bits da Konami que serviu de base para este port.",
+      "type": "series"
+    },
+    {
+      "game": "Tiny Toon Adventures: Babs' Big Break (GB)",
+      "reason_en": "Konami's earlier beloved Warner Bros. cartoon platformer on the Game Boy.",
+      "reason_pt": "O adorado jogo anterior dos desenhos da Warner Bros. feito pela Konami no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Animaniacs",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

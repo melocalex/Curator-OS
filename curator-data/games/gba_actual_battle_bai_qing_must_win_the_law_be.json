@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Simulation",
+  "hook_en": "A machine-translated GBA catalog title pointing to a Japanese pachislot \"must-win\" strategy simulator.",
+  "hook_pt": "Um título de catálogo de GBA traduzido literalmente que remete a um simulador japonês de estratégias para pachislot.",
+  "id": "gba_actual_battle_bai_qing_must_win_the_law_be",
+  "player_en": "Import-savvy retro players recognize \"Bai Qing\" and \"must win the law\" as classic machine-translation clues for Japan's Jissen Pachi-Slot Hisshouhou series.",
+  "player_pt": "Jogadores acostumados a importados reconhecem \"Bai Qing\" e \"must win the law\" como pistas clássicas de tradução literal da série japonesa Jissen Pachi-Slot Hisshouhou.",
+  "pub": "Unknown",
+  "reception_en": "No Western critical reception exists for this translated listing; Japanese pachislot simulators target a dedicated domestic arcade niche.",
+  "reception_pt": "Não há recepção crítica ocidental para esta listagem traduzida; simuladores japoneses de pachislot atendem um nicho específico do mercado interno.",
+  "sources": "Catalog entry (unverified/translated naming)",
+  "story_en": "This convoluted catalog name is a hallmark word-for-word translation from Chinese ROM databases, where \"Bai Qing\" transliterates Japanese pachinko/pachislot and \"must win the law\" renders \"Hisshouhou\" (winning guide). Japan's Game Boy Advance library included numerous Sammy-published Jissen Pachi-Slot Hisshouhou cartridges—including beast-themed machine simulators—built to let enthusiasts practice reel timing and analyze payout odds. Because this entry lacks verified catalog metadata, it is documented conservatively as an unstandardized import listing.",
+  "story_pt": "Este nome longo e truncado é típico de traduções literais em catálogos chineses de ROMs, onde \"Bai Qing\" translitera o termo japonês para pachinko/pachislot e \"must win the law\" traduz \"Hisshouhou\" (método infalível). O acervo japonês do Game Boy Advance recebeu vários cartuchos da linha Jissen Pachi-Slot Hisshouhou voltados a treinar o tempo de parada dos rolos e analisar probabilidades. Como este registro não traz metadados confirmados, é tratado de forma conservadora como uma listagem de importação não padronizada.",
+  "trivia_en": "Pachislot strategy cartridges were wildly popular in Japan during the early 2000s, functioning as portable practice companions for real parlor machines.",
+  "trivia_pt": "Cartuchos de estratégia de pachislot eram muito populares no Japão no início dos anos 2000, servindo como treino portátil para máquinas reais de salão.",
+  "x_to_y": [
+    {
+      "game": "Jissen Pachi-Slot Hisshouhou! Juuou Advance (GBA)",
+      "reason_en": "Verified Japanese GBA pachislot simulator whose title patterns match this listing.",
+      "reason_pt": "Simulador japonês oficial de pachislot no GBA cujo padrão de título coincide com este registro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Monkey Ball Jr. (GBA)",
+      "reason_en": "Arcade-rooted portable precision game if you prefer pure Sega skill challenges.",
+      "reason_pt": "Jogo portátil de precisão vindo dos arcades para quem prefere desafios diretos de habilidade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Actual battle- Bai Qing- must win the law - Beastmaster a",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

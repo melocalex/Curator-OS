@@ -1,0 +1,37 @@
+{
+  "dev": "Ubisoft",
+  "genre": "Platform",
+  "hook_en": "Dash, dodge, and throw comic tantrums as Donald Duck rescues Daisy across classic 2D platform stages.",
+  "hook_pt": "Corra, desvie e tenha ataques de fúria enquanto o Pato Donald resgata Margarida em fases clássicas de plataforma 2D.",
+  "id": "gba_donald_duck_advance",
+  "player_en": "Platformer fans admire its fluid Disney-grade character animation, upbeat soundtrack, and brisk arcade-style stage pacing.",
+  "player_pt": "Fãs de plataforma admiram a animação fluida digna dos desenhos da Disney, a trilha empolgante e o ritmo ágil das fases.",
+  "pub": "Ubisoft",
+  "reception_en": "Critics praised its lush backgrounds, expressive animations, and catchy music, though many noted its brief runtime.",
+  "reception_pt": "A crítica elogiou os cenários detalhados, as animações expressivas e a trilha cativante, embora muitos tenham apontado a curta duração.",
+  "release_date": "2001-11-21",
+  "sources": "Libretro DB · Wikipedia (Donald Duck: Goin' Quackers)",
+  "story_en": "Developed and published by Ubisoft in 2001, Donald Duck Advance translates the spirit of Donald Duck: Goin' Quackers into a dedicated 2D Game Boy Advance platformer. Players race through Duckburg, haunted mansions, and Merlock's temple, powering up Donald's temper meter to smash obstacles and rescue Daisy Duck.",
+  "story_pt": "Desenvolvido e publicado pela Ubisoft em 2001, Donald Duck Advance adapta o espírito de Donald Duck: Goin' Quackers para um plataforma 2D dedicado ao Game Boy Advance. Os jogadores atravessam Patópolis, mansões assombradas e o templo de Merlock usando o medidor de fúria do Donald para abrir caminho e salvar Margarida.",
+  "trivia_en": "Instead of shrinking the 3D console versions, Ubisoft crafted Donald Duck Advance as a bespoke side-scroller tailored specifically for GBA hardware.",
+  "trivia_pt": "Em vez de tentar encolher as versões 3D dos consoles, a Ubisoft criou Donald Duck Advance como um jogo lateral feito sob medida para o GBA.",
+  "x_to_y": [
+    {
+      "game": "Donald Duck: Goin' Quackers",
+      "reason_en": "The 3D console/PC counterpart sharing the same story, worlds, and Merlock rivalry.",
+      "reason_pt": "A versão 3D de console e PC que compartilha a mesma história, mundos e rivalidade com Merlock.",
+      "type": "series"
+    },
+    {
+      "game": "Rayman Advance",
+      "reason_en": "Ubisoft's flagship early GBA 2D platformer packed with vibrant art and crisp controls.",
+      "reason_pt": "Outro grande plataforma 2D da Ubisoft no início do GBA com arte vibrante e controles precisos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Donald Duck Advance",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

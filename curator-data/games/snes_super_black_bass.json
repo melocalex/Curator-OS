@@ -1,0 +1,36 @@
+{
+  "dev": "Starfish / HOT-B",
+  "genre": "Hunting and Fishing",
+  "hook_en": "Cast your line across tranquil 16-bit lakes, read the water depth, and wrestle trophy largemouth bass onto the boat.",
+  "hook_pt": "Lance a isca em lagos tranquilos de 16 bits, leia a profundidade da água e trave batalhas tensas para fisgar grandes robalos.",
+  "id": "snes_super_black_bass",
+  "player_en": "Retro anglers still swear by its surprisingly tense reel-drag physics and relaxing ambient atmosphere when hunting record-breaking bass.",
+  "player_pt": "Pescadores virtuais ainda elogiam a física tensa da linha e do molinete, além do clima relaxante na busca por peixes recordistas.",
+  "pub": "HOT-B",
+  "reception_en": "Praised by simulation fans for depth-finder mechanics and realistic lure selection, establishing HOT-B's fishing formula on the Super NES.",
+  "reception_pt": "Elogiado por fãs de simulação graças ao uso de sonar e à seleção realista de iscas, consolidando a fórmula de pesca da HOT-B no Super Nintendo.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Released for the Super NES in 1992 by HOT-B, Super Black Bass brought the studio's cult fishing series into the 16-bit era with expanded boat navigation, sonar fish-finders, and weather variables. Players choose rods, lures, and casting angles across tournament lakes, carefully balancing line tension so trophy catches don't snap free.",
+  "story_pt": "Lançado para o Super Nintendo em 1992 pela HOT-B, Super Black Bass levou a cultuada série de pesca do estúdio aos 16 bits com navegação de barco, sonar detector de cardumes e variação climática. Os jogadores escolhem varas, iscas e ângulos de arremesso em torneios nos lagos, controlando a tensão da linha para não deixar o peixe escapar.",
+  "trivia_en": "HOT-B's fishing legacy proved so enduring that developers from the team later formed Starfish-SD and continued producing Black Bass titles on newer consoles.",
+  "trivia_pt": "O legado de pesca da HOT-B foi tão marcante que integrantes da equipe formaram depois o estúdio Starfish-SD e seguiram produzindo jogos da linha Black Bass em consoles posteriores.",
+  "x_to_y": [
+    {
+      "game": "The Black Bass",
+      "reason_en": "The 8-bit NES predecessor that introduced Western players to HOT-B's simulation fishing.",
+      "reason_pt": "O antecessor de 8 bits no NES que apresentou o simulador de pesca da HOT-B ao Ocidente.",
+      "type": "series"
+    },
+    {
+      "game": "Bass Masters Classic",
+      "reason_en": "Another dedicated 16-bit bass tournament sim with pro-angler flair.",
+      "reason_pt": "Outro simulador dedicado a torneios de pesca esportiva em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Black Bass",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

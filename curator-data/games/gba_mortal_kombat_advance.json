@@ -1,0 +1,36 @@
+{
+  "dev": "Virtucraft",
+  "genre": "Fighting",
+  "hook_en": "Step into Earthrealm's tournament on the go with classic MK fatalities, kombatants, and brutal 2D battles.",
+  "hook_pt": "Entre no torneio do Plano Terreno onde estiver com fatalities clássicos, lutadores icônicos e combates 2D brutais.",
+  "id": "gba_mortal_kombat_advance",
+  "player_en": "Retro players know it for notoriously unforgiving AI and stripped-down controls, making it a curious early GBA fighting artifact.",
+  "player_pt": "Jogadores retrô o conhecem pela inteligência artificial implacável e controles simplificados, tornando-o uma curiosidade marcante do início do GBA.",
+  "pub": "Midway",
+  "reception_en": "Widely panned by critics at launch for frustrating input responsiveness, extreme AI difficulty spikes, and missing visual polish compared to arcade UMK3.",
+  "reception_pt": "Amplamente criticado no lançamento por respostas imprecisas de comandos, picos extremos de dificuldade na IA e acabamento inferior ao arcade de UMK3.",
+  "sources": "Libretro DB · Wikipedia (Mortal Kombat Advance)",
+  "story_en": "Mortal Kombat Advance is a 2001 fighting game developed by Virtucraft and published by Midway for the Game Boy Advance. Designed as a handheld adaptation of Ultimate Mortal Kombat 3, it packs 22 playable kombatants, digitized sprites, and classic finishing moves onto a portable cartridge. However, squeezing a six-button arcade fighter onto the GBA's two-face-button and shoulder layout proved challenging in practice.",
+  "story_pt": "Mortal Kombat Advance é um jogo de luta de 2001 desenvolvido pela Virtucraft e publicado pela Midway para o Game Boy Advance. Concebido como adaptação portátil de Ultimate Mortal Kombat 3, reúne 22 lutadores jogáveis, sprites digitalizados e golpes finais clássicos no cartucho. Contudo, acomodar um jogo de fliperama de seis botões ao layout de dois botões frontais e ombros do GBA mostrou-se um desafio severo na prática.",
+  "trivia_en": "Midway redeemed Mortal Kombat on the GBA just one year later with the far better-received Mortal Kombat: Deadly Alliance.",
+  "trivia_pt": "A Midway se redimiu no GBA apenas um ano depois com o muito mais elogiado Mortal Kombat: Deadly Alliance.",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat: Deadly Alliance (GBA)",
+      "reason_en": "A dramatic leap forward for Mortal Kombat on GBA with smoother controls and isometric visuals.",
+      "reason_pt": "Um salto enorme para Mortal Kombat no GBA com controles bem mais fluidos e visual isométrico.",
+      "type": "series"
+    },
+    {
+      "game": "Super Street Fighter II Turbo Revival",
+      "reason_en": "Shows how a classic 6-button arcade fighter could be thoughtfully adapted to GBA's controls.",
+      "reason_pt": "Mostra como um clássico de seis botões dos fliperamas podia ser adaptado com inteligência aos controles do GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Mortal Kombat Advance",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

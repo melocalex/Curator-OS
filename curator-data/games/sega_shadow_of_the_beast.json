@@ -1,0 +1,36 @@
+{
+  "dev": "Reflections Interactive / WJS Design",
+  "genre": "Action / Platformer",
+  "hook_en": "Journey through a surreal alien fantasy world of sweeping parallax skies and haunting chiptune melodies to reclaim your humanity.",
+  "hook_pt": "Atravesse um mundo surreal de fantasia alienígena com céus em paralaxe e trilhas hipnotizantes para recuperar sua humanidade.",
+  "id": "sega_shadow_of_the_beast",
+  "player_en": "Retro enthusiasts admire its breathtaking 16-bit parallax spectacle and eerie atmosphere, while warning newcomers about its punishing, old-school Amiga difficulty.",
+  "player_pt": "Entusiastas retrô admiram o espetáculo de paralaxe e a atmosfera sombria, mas alertam os novatos para a dificuldade punitiva herdada dos tempos de Amiga.",
+  "pub": "Electronic Arts",
+  "reception_en": "Converted from the 1989 Amiga showpiece, the Genesis release earned admiration for its striking visual layers and moody fantasy aesthetic, though critics found the combat unforgiving.",
+  "reception_pt": "Convertido do fenômeno de Amiga de 1989, o lançamento de Mega Drive ganhou admiração pelas camadas visuais impressionantes e estética sombria, embora críticos tenham achado o combate implacável.",
+  "sources": "Libretro DB · Wikipedia (Shadow of the Beast)",
+  "story_en": "Originally crafted by Reflections Interactive in 1989 as a legendary graphical showcase for the Commodore Amiga, Shadow of the Beast was brought to the Sega Genesis by Electronic Arts in 1991. Players control Aarbron, a kidnapped boy twisted into a monstrous beast-warrior by the dark mage Maletoth, fighting through eerie landscapes and subterranean caverns. Its layered backgrounds and surreal Roger Dean-inspired art style set it apart from typical 16-bit platformers.",
+  "story_pt": "Criado pela Reflections Interactive em 1989 como um marco técnico lendário para o Commodore Amiga, Shadow of the Beast chegou ao Mega Drive pela Electronic Arts em 1991. O jogador controla Aarbron, um jovem sequestrado e transformado em fera guerreira pelo mago Maletoth, abrindo caminho por paisagens surreais e cavernas subterrâneas. Os planos de fundo em múltiplas camadas e a arte inspirada em Roger Dean o destacaram dos jogos de plataforma comuns.",
+  "trivia_en": "The Genesis version actually runs slightly faster than the original PAL Amiga release, making its already ferocious enemy swarms even trickier to dodge!",
+  "trivia_pt": "A versão de Mega Drive roda ligeiramente mais rápida que o original europeu de Amiga, tornando as já implacáveis hordas de inimigos ainda mais difíceis de esquivar!",
+  "x_to_y": [
+    {
+      "game": "Shadow of the Beast II",
+      "reason_en": "Continues Aarbron's dark, unforgiving quest on the Sega Genesis.",
+      "reason_pt": "Continua a jornada sombria e implacável de Aarbron no Mega Drive.",
+      "type": "series"
+    },
+    {
+      "game": "Altered Beast",
+      "reason_en": "Shares dark-fantasy monster brawling on Sega's 16-bit system.",
+      "reason_pt": "Compartilha combates monstruosos de fantasia sombria no console de 16 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Shadow of the Beast",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

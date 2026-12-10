@@ -1,0 +1,36 @@
+{
+  "dev": "Nichibutsu",
+  "genre": "Racing",
+  "hook_en": "Take the overhead racing line, fine-tune your aerodynamics, and outpace ruthless rivals in Nichibutsu's Japan-only F1 racer.",
+  "hook_pt": "Domine as curvas com visão aérea, ajuste a aerodinâmica do carro e supere rivais implacáveis neste clássico japonês de Fórmula 1 da Nichibutsu.",
+  "id": "sega_f1_circus_md",
+  "player_en": "Import racers enjoy the tactical pre-race garage tuning, tire wear management, and tight overhead cornering lines.",
+  "player_pt": "Jogadores de importados curtem o ajuste tático na garagem antes da corrida, o desgaste de pneus e as tangências apertadas em visão aérea.",
+  "pub": "Nichibutsu",
+  "reception_en": "Appreciated by Japanese Mega Drive fans as a capable conversion of Nichibutsu's popular PC Engine overhead racing series.",
+  "reception_pt": "Apreciado pelos fãs japoneses do Mega Drive como uma adaptação competente da popular série de corrida aérea da Nichibutsu nascida no PC Engine.",
+  "sources": "Libretro DB · Wikipedia (F1 Circus)",
+  "story_en": "Released exclusively in Japan in December 1991, F1 Circus MD brought Nichibutsu's popular PC Engine Formula One franchise to the Sega Mega Drive. Viewed from a top-down perspective, it balances brisk arcade-style track action with deep pre-race mechanical tuning for wings, gears, suspension, and brakes.",
+  "story_pt": "Lançado exclusivamente no Japão em dezembro de 1991, F1 Circus MD levou a popular franquia de Fórmula 1 da Nichibutsu, nascida no PC Engine, para o Mega Drive. Com visão de cima para baixo, o jogo equilibra ação rápida na pista com ajustes mecânicos profundos de asas, marchas, suspensão e freios.",
+  "trivia_en": "The F1 Circus series spawned multiple entries across the PC Engine, Mega Drive, Game Gear, and Super Famicom, using subtly altered team and driver names to evoke real early-90s F1 grids.",
+  "trivia_pt": "A série F1 Circus gerou diversos títulos para PC Engine, Mega Drive, Game Gear e Super Famicom, usando nomes levemente alterados para remeter ao grid real da F1 no início dos anos 90.",
+  "x_to_y": [
+    {
+      "game": "F1 Circus (PC Engine)",
+      "reason_en": "The 1990 series debut that established the overhead tuning formula.",
+      "reason_pt": "O jogo de estreia de 1990 no PC Engine que consagrou a fórmula da série.",
+      "type": "series"
+    },
+    {
+      "game": "Super Skidmarks",
+      "reason_en": "Delivers fast-paced overhead racing action on Mega Drive tracks.",
+      "reason_pt": "Entrega corridas frenéticas em visão aérea nas pistas do Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "F1 Circus MD",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

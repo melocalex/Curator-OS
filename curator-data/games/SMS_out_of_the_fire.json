@@ -1,0 +1,36 @@
+{
+  "dev": "Unverified / Community Archive",
+  "genre": "Action",
+  "hook_en": "An obscure Master System ROM archive entry not documented in Sega's official retail catalog, preserved for historical completeness.",
+  "hook_pt": "Uma entrada obscura de arquivo fora do catálogo comercial oficial da Sega, preservada em coleções retrô para registro histórico.",
+  "id": "SMS_out_of_the_fire",
+  "player_en": "Retro archivists classify this as an unverified, unofficial, or homebrew listing outside standard commercial Master System releases.",
+  "player_pt": "Arquivistas retrô classificam o registro como entrada não oficial, experimental ou sem documentação no catálogo comercial do Master System.",
+  "pub": "Unverified",
+  "reception_en": "No contemporary magazine reviews or retail records exist, as this title was not part of Sega's licensed Master System lineup.",
+  "reception_pt": "Não há registros comerciais nem análises da época, pois o título não fez parte da biblioteca oficial licenciada do Master System.",
+  "sources": "Curator OS Catalog Archive",
+  "story_en": "No commercial Sega, Tec Toy, or third-party licensed Master System cartridge is documented under the name 'Out of the fire.' Entries like this in broad retro playlists typically represent community homebrew projects, ROM hacks, or misnamed archival builds rather than retail releases.",
+  "story_pt": "Não há registro comercial oficial da Sega, da Tec Toy ou de parceiros licenciados para Master System com o nome 'Out of the fire'. Em playlists retrô amplas, entradas assim costumam indicar projetos independentes de fãs, modificações ou compilações de arquivo.",
+  "trivia_en": "Sega's Master System continues to enjoy an active indie homebrew scene decades after its 1980s debut!",
+  "trivia_pt": "O Master System continua ganhando projetos independentes e criações de fãs décadas após sua estreia nos anos 1980!",
+  "x_to_y": [
+    {
+      "game": "Line of Fire (SMS)",
+      "reason_en": "Official Sega 8-bit shooter packed with explosive arcade firefights.",
+      "reason_pt": "Tiroteio oficial da Sega nos 8-bits repleto de explosões e ritmo arcade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bonanza Bros. (SMS)",
+      "reason_en": "Offbeat Sega heist action for players exploring lesser-known corners of the 8-bit library.",
+      "reason_pt": "Ação irreverente de assalto da Sega para quem gosta de explorar cantos menos óbvios do catálogo 8-bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Out of the fire",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

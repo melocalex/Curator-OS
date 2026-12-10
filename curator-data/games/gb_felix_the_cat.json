@@ -1,0 +1,37 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Platform",
+  "hook_en": "Felix pulls tanks, planes, and umbrellas out of his Magic Bag of Tricks in a charming 8-bit cartoon romp.",
+  "hook_pt": "Felix tira tanques, aviões e guarda-chuvas de sua bolsa mágica em uma encantadora aventura cartunesca de 8 bits.",
+  "id": "gb_felix_the_cat",
+  "player_en": "Retro collectors prize this Game Boy version both for its upbeat platforming and its rarity compared to the NES edition.",
+  "player_pt": "Colecionadores retrô valorizam esta versão de Game Boy tanto pela jogabilidade simpática quanto pela raridade frente à edição de NES.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "Praised for capturing the playful spirit of the classic cartoon, it became a sought-after portable gem despite its forgiving difficulty.",
+  "reception_pt": "Elogiado por capturar o espírito divertido do desenho clássico, tornou-se uma joia portátil muito procurada apesar da dificuldade acessível.",
+  "release_date": "1993-07-01",
+  "sources": "Libretro DB · Wikipedia (Felix the Cat (video game))",
+  "story_en": "Developed by Hudson Soft in Japan and released in 1993 exclusively in North America and Europe for the Game Boy, Felix the Cat adapts the previous year's NES platformer for portable play. When the scheming Professor kidnaps Felix's girlfriend Kitty, our feline hero leaps across beaches, skies, and outer space armed with his Magic Bag of Tricks. Collecting icons upgrades Felix's bag into whimsical vehicles—from a tiny tank to a hot air balloon and even a submarine.",
+  "story_pt": "Desenvolvido pela Hudson Soft no Japão e lançado em 1993 apenas na América do Norte e Europa para o Game Boy, Felix the Cat adapta o clássico de NES do ano anterior para o portátil. Quando o Professor sequestra Kitty, a namorada de Felix, o gato parte por praias, céus e até pelo espaço com sua bolsa mágica de truques. Coletar ícones transforma o ataque de Felix em veículos malucos — de um minitanque a um balão ou submarino.",
+  "trivia_en": "Even though Hudson Soft developed the game in Japan, neither the NES nor the Game Boy version ever received an official Japanese retail release.",
+  "trivia_pt": "Apesar de ter sido desenvolvido no Japão pela Hudson Soft, nem a versão de NES nem a de Game Boy chegaram a ser lançadas oficialmente no mercado japonês.",
+  "x_to_y": [
+    {
+      "game": "Kirby's Dream Land 2",
+      "reason_en": "Shares bright, approachable platforming with playful transformation abilities.",
+      "reason_pt": "Compartilha a plataforma leve e acessível com habilidades e transformações divertidas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "DuckTales",
+      "reason_en": "Another classic animated cartoon adaptation with crisp 8-bit Game Boy charm.",
+      "reason_pt": "Outra adaptação clássica de desenho animado com o charme preciso dos 8 bits no Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Felix the Cat",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

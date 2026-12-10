@@ -1,0 +1,36 @@
+{
+  "dev": "Dragnet",
+  "genre": "Racing",
+  "hook_en": "Drift sideways around razor-sharp isometric hairpins in Visco's beloved top-down rally racer pushed to 16-bit life.",
+  "hook_pt": "Derrape de lado em curvas fechadas com visão isométrica neste adorado jogo de rali da Visco em 16 bits.",
+  "id": "snes_super_drift_out_world_rally_championships",
+  "player_en": "Top-down racing enthusiasts hail its tactile counter-steering physics and high-speed co-driver callouts as a Super Famicom hidden gem.",
+  "player_pt": "Entusiastas de corrida com câmera aérea elogiam a física precisa de contra-esterço e as chamadas do navegador, tratando-o como uma pérola escondida do Super Famicom.",
+  "pub": "Visco Corporation",
+  "reception_en": "Released exclusively in Japan in 1995, it won loyal praise from import reviewers for faithful isometric rally handling and crisp stage variety.",
+  "reception_pt": "Lançado exclusivamente no Japão em 1995, conquistou elogios de importadores pela dirigibilidade isométrica fiel aos fliperamas e variedade de terrenos.",
+  "sources": "Libretro DB · Wikipedia (Super Drift Out)",
+  "story_en": "Developed by Dragnet and published by Visco Corporation for the Super Famicom in 1995, Super Drift Out: World Rally Championships is the third game in the Drift Out series. Retaining the signature angled overhead view, players powerslide through dirt, snow, and tarmac stages across global rallies while racing against strict stage clocks.",
+  "story_pt": "Desenvolvido pela Dragnet e publicado pela Visco Corporation para o Super Famicom em 1995, Super Drift Out: World Rally Championships é o terceiro capítulo da série Drift Out. Mantendo a clássica visão aérea inclinada, o jogador faz curvas de lado na terra, neve e asfalto em etapas mundiais contra o relógio.",
+  "trivia_en": "Despite Accolade occasionally appearing in legacy ROM listings, Super Drift Out was published by Visco solely in Japan before spawning the Neo Geo cult hit Neo Drift Out.",
+  "trivia_pt": "Embora alguns catálogos citem a Accolade, o título saiu apenas no Japão pela Visco, abrindo caminho para o cultuado Neo Drift Out no Neo Geo.",
+  "x_to_y": [
+    {
+      "game": "Neo Drift Out: New Technology",
+      "reason_en": "The acclaimed Neo Geo successor that took Visco's isometric rally drifting to arcade perfection.",
+      "reason_pt": "O aclamado sucessor de Neo Geo que levou o rali isométrico da Visco à perfeição nos fliperamas.",
+      "type": "series"
+    },
+    {
+      "game": "Power Drive",
+      "reason_en": "Another demanding 16-bit top-down rally racer packed with weather hazards and car upgrades.",
+      "reason_pt": "Outro desafiador jogo de rali com visão aérea em 16 bits cheio de trechos escorregadios e melhorias no carro.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super Drift Out - World Rally Championships",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "SEGA",
+  "genre": "Shooter",
+  "hook_en": "Strap on a laser-firing jetpack and blast one-eyed mammoths across surreal checkerboard skies.",
+  "hook_pt": "Equipe uma mochila a jato com laser e enfrente mamutes ciclopes por céus surreais quadriculados.",
+  "id": "gg_space_harrier",
+  "player_en": "Arcade fans admire the courage of bringing Yu Suzuki's fast pseudo-3D shooter to a 1991 handheld, even if sprite flicker and choppy scrolling show the hardware working overtime.",
+  "player_pt": "Fãs de fliperama admiram a coragem de levar o rápido tiro em falsa perspectiva 3D de Yu Suzuki para um portátil de 1991, mesmo que a tela trepidante mostre o hardware no limite.",
+  "pub": "SEGA",
+  "reception_en": "Viewed as a nostalgic pocket taste of Sega's 1985 arcade landmark—impressive in concept and upbeat music, though naturally outpaced in smoothness by 16-bit and arcade editions.",
+  "reception_pt": "Visto como uma amostra portátil nostálgica do marco de 1985 da Sega — forte no conceito e na música contagiante, embora naturalmente menos fluido que nos fliperamas e em 16-bit.",
+  "sources": "Libretro DB · Wikipedia (Space Harrier) · Wikipedia PT",
+  "story_en": "Created by Yu Suzuki and released to arcades in December 1985, Space Harrier defined Sega's early \"Super Scaler\" era with flying jetpack action over scrolling checkerboard horizons. Sega scaled the Fantasy Zone down for the Game Gear in 1991, pitting the cannon-toting hero against dragon heads, stone Moai idols, and one-eyed mammoths. Dodging oncoming fireballs while locking onto surreal alien fleets preserves the coin-op's hypnotic arcade rush in miniature.",
+  "story_pt": "Criado por Yu Suzuki e lançado nos fliperamas em dezembro de 1985, Space Harrier marcou o início da era \"Super Scaler\" da Sega com ação aérea sobre horizontes quadriculados em alta velocidade. A Sega adaptou a Fantasy Zone para o Game Gear em 1991, colocando o herói voador diante de dragões chineses, cabeças de pedra Moai e mamutes de um olho só. Desviar de rajadas enquanto fuzila esquadrões alienígenas preserva em miniatura a adrenalina hipnótica do arcade.",
+  "trivia_en": "Yu Suzuki originally pitched Space Harrier as a realistic military combat jet game, before memory limits inspired him to swap the fighter jet for a human hero in a surreal alien wonderland.",
+  "trivia_pt": "Yu Suzuki originalmente planejou Space Harrier como um simulador militar de jatos realista, até que limitações de memória o levaram a trocar o caça por um herói humano em um mundo alienígena surreal.",
+  "x_to_y": [
+    {
+      "game": "OutRun (Game Gear)",
+      "reason_en": "Another 1991 handheld port of a Yu Suzuki arcade icon, trading skies for sun-drenched highways.",
+      "reason_pt": "Outro porte portátil de 1991 de um ícone arcade de Yu Suzuki, trocando os céus por rodovias ensolaradas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Harrier (Arcade)",
+      "reason_en": "The dazzling 1985 Super Scaler coin-op original with full hydraulic motion-cabinet speed.",
+      "reason_pt": "O deslumbrante fliperama original de 1985 com escala de sprites em velocidade máxima.",
+      "type": "series"
+    }
+  ],
+  "year": "1991",
+  "title": "Space Harrier",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

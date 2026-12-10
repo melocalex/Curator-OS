@@ -1,0 +1,36 @@
+{
+  "dev": "Epoch",
+  "genre": "Sports",
+  "hook_en": "Curl banana kicks, tackle rivals, and chase the World Cup or indoor glory in Capcom's breezy 16-bit soccer hit.",
+  "hook_pt": "Bata faltas com efeito, dê carrinhos e busque a taça mundial ou de salão neste ágil futebol 16-bit da Capcom.",
+  "id": "snes_capcom_s_soccer_shootout",
+  "player_en": "Brazilian and international retro fans fondly remember its fast arcade tempo, curved shots, and rare indoor-soccer mode, calling it a lively companion to ISS Deluxe.",
+  "player_pt": "Fãs brasileiros e internacionais lembram com carinho do ritmo veloz de fliperama, dos chutes com curva e do ótimo modo de futebol de salão, sendo um ótimo par para ISS Deluxe.",
+  "pub": "Capcom",
+  "reception_en": "Reviews highlighted its snappy arcade feel, vibrant stadiums, and indoor mode variety, though Konami's International Superstar Soccer soon overshadowed it.",
+  "reception_pt": "Críticos destacaram a pegada rápida de arcade, estádios vibrantes e a variedade do modo indoor, embora International Superstar Soccer tenha roubado os holofotes pouco depois.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Epoch and published by Capcom in 1994—originally released in Japan as J.League Excite Stage '94—Capcom's Soccer Shootout swaps club squads for 12 international nations. Featuring crisp overhead-angled turf, curved aftertouch kicks, and an indoor arena mode with rebounding walls, it delivers brisk, accessible 16-bit arcade soccer.",
+  "story_pt": "Desenvolvido pela Epoch e publicado pela Capcom em 1994 — originalmente lançado no Japão como J.League Excite Stage '94 — Capcom's Soccer Shootout adapta o jogo para seleções internacionais, incluindo o Brasil. Com gramado em visão inclinada, chutes com efeito e modo de futebol indoor com tabelas nas paredes, oferece futebol arcade ágil e divertido.",
+  "trivia_en": "In Japan, the game kicked off Epoch's long-running J.League Excite Stage series, which spawned annual sequels throughout the SNES era before Capcom brought the debut entry West.",
+  "trivia_pt": "No Japão, o jogo deu início à longeva série J.League Excite Stage da Epoch no SNES, antes de a Capcom trazê-lo adaptado ao Ocidente com seleções nacionais.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer Deluxe",
+      "reason_en": "Konami's undisputed king of 16-bit SNES soccer with unmatched animation and multiplayer depth.",
+      "reason_pt": "O rei absoluto do futebol 16-bit no SNES com animação e modo multiplayer insuperáveis.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Soccer",
+      "reason_en": "Human Entertainment's vibrant early-SNES arcade soccer staple with dramatic penalty shootouts.",
+      "reason_pt": "Outro clássico arcade inicial do SNES famoso pelos chutes fortes e disputas de pênaltis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Capcom's Soccer Shootout",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

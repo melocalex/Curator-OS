@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo R&D1 / Intelligent Systems",
+  "genre": "Action-Adventure",
+  "hook_en": "Descend alone into Zebes' labyrinthine caverns in the atmospheric sci-fi masterpiece that helped define the Metroidvania genre.",
+  "hook_pt": "Desça sozinho pelas cavernas labirínticas de Zebes na obra-prima de ficção científica que definiu o gênero Metroidvania.",
+  "id": "snes_super_metroid",
+  "player_en": "Speedrunners and explorers adore sequence-breaking with wall jumps and shinesparks, turning a haunting adventure into an endlessly replayable sandbox.",
+  "player_pt": "Speedrunners e exploradores adoram quebrar a sequência normal com saltos na parede e shinesparks, rendendo rejogabilidade infinita.",
+  "pub": "Nintendo",
+  "reception_en": "Revered as a landmark in atmospheric level design and environmental storytelling, Super Metroid remains one of the most influential action-adventures ever created.",
+  "reception_pt": "Reverenciado como um marco em design de mapas e narrativa ambiental silenciosa, Super Metroid segue entre os jogos de ação e aventura mais influentes da história.",
+  "sources": "Libretro DB · Wikipedia (Super Metroid)",
+  "story_en": "Directed by Yoshio Sakamoto on a 24-megabit cartridge—Nintendo's largest at the time—Super Metroid sent Samus Aran back to Planet Zebes to recover the stolen baby Metroid from Ridley and the Space Pirates. Its sprawling, interconnected map introduced an automap, item toggling, and moody environmental storytelling with almost no dialogue. Hidden techniques like wall-jumping and the shinespark quietly invited players to forge their own routes.",
+  "story_pt": "Dirigido por Yoshio Sakamoto em um cartucho de 24 megabits — o maior já feito pela Nintendo até então —, Super Metroid levou Samus Aran de volta ao planeta Zebes para resgatar o último Metroid das garras de Ridley. O mapa interconectado trouxe minimapa automático, seleção modular de armas e narrativa ambiental densa quase sem diálogos. Técnicas secretas como o salto na parede e o shinespark abriam rotas alternativas para quem dominava os controles.",
+  "trivia_en": "The friendly Etecoons and Dachora hidden in Zebes actually demonstrate wall-jumping and shinesparking without a single line of tutorial text.",
+  "trivia_pt": "As criaturas amigáveis Etecoons e Dachora ensinam na prática como fazer o salto na parede e o shinespark sem nenhuma caixa de texto.",
+  "x_to_y": [
+    {
+      "game": "Metroid: Zero Mission",
+      "reason_en": "Revisits the original Zebes mission with Super Metroid's tight physics and snappy pacing.",
+      "reason_pt": "Reconta a primeira missão em Zebes usando a física ágil e o ritmo refinado de Super Metroid.",
+      "type": "series"
+    },
+    {
+      "game": "Castlevania: Symphony of the Night",
+      "reason_en": "Paired Super Metroid's interconnected exploration with RPG progression to cement the Metroidvania template.",
+      "reason_pt": "Uniu a exploração interconectada no estilo de Super Metroid a elementos de RPG para consagrar o termo Metroidvania.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Metroid",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

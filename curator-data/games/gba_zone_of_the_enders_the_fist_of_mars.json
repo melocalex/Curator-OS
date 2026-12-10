@@ -1,0 +1,36 @@
+{
+  "dev": "WinkySoft",
+  "genre": "Strategy",
+  "hook_en": "Command Orbital Frames in grid-based tactical duels with real-time aiming minigames in this gripping ZOE spin-off.",
+  "hook_pt": "Comande Orbital Frames em duelos táticos com mira em tempo real neste envolvente spin-off de Zone of the Enders no GBA.",
+  "id": "gba_zone_of_the_enders_the_fist_of_mars",
+  "player_en": "Tactical RPG and mecha fans praise The Fist of Mars for its surprisingly mature sci-fi writing and interactive crosshair combat system.",
+  "player_pt": "Fãs de RPG tático e mechas elogiam The Fist of Mars pelo roteiro de ficção científica surpreendentemente maduro e pelo sistema interativo de mira em combate.",
+  "pub": "Konami",
+  "reception_en": "Critics praised Zone of the Enders: The Fist of Mars for its compelling story, expressive mecha animations, and clever manual targeting mechanic that kept turn-based battles lively.",
+  "reception_pt": "A crítica elogiou Zone of the Enders: The Fist of Mars pela história envolvente, animações caprichadas dos mechas e pela mecânica criativa de mira manual que dinamiza os turnos.",
+  "sources": "Libretro DB · Wikipedia (Zone of the Enders: The Fist of Mars)",
+  "story_en": "Developed by Super Robot Wars veteran WinkySoft and published by Konami (2001 in Japan as 2173 Testament; 2002 internationally), Zone of the Enders: The Fist of Mars trades PS2 hack-and-slash action for a story-driven tactical RPG. Set between the console entries, young pilot Cage Midwell commands LEV and Orbital Frame units across grid maps while aiming attacks and dodging shots in live crosshair duels.",
+  "story_pt": "Desenvolvido pela veterana WinkySoft (de Super Robot Wars) e publicado pela Konami (2001 no Japão como 2173 Testament; 2002 no Ocidente), Zone of the Enders: The Fist of Mars troca a ação 3D do PS2 por um RPG tático centrado na narrativa. Ambientado entre os títulos de console, o jovem piloto Cage Midwell comanda unidades LEV e Orbital Frames em mapas de grade enquanto mira e esquiva em tempo real.",
+  "trivia_en": "Its interactive aiming and evasion minigame—called LEV/Frame Action—rewarded player reflexes directly inside a turn-based strategy framework.",
+  "trivia_pt": "Seu minijogo interativo de mira e esquiva durante os ataques recompensava diretamente os reflexos do jogador dentro de uma estrutura tática em turnos.",
+  "x_to_y": [
+    {
+      "game": "Zone of the Enders",
+      "reason_en": "The 2001 Hideo Kojima-produced PlayStation 2 original that launched the Orbital Frame universe.",
+      "reason_pt": "O original de PlayStation 2 produzido por Hideo Kojima em 2001 que deu origem ao universo da série.",
+      "type": "series"
+    },
+    {
+      "game": "Super Robot Taisen: Original Generation",
+      "reason_en": "Shares explosive mecha animations and classic WinkySoft-rooted tactical grid DNA on GBA.",
+      "reason_pt": "Compartilha animações explosivas de mechas e o DNA tático clássico ligado à WinkySoft no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Zone of the Enders - The Fist of Mars",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

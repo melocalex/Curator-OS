@@ -1,0 +1,37 @@
+{
+  "dev": "Spectrum Holobyte",
+  "genre": "Simulation",
+  "hook_en": "Take the stick of an F-16 Fighting Falcon in this rare unreleased SNES prototype of Spectrum HoloByte's famed flight sim.",
+  "hook_pt": "Assuma o manche de um F-16 Fighting Falcon neste raro protótipo inédito de SNES do famoso simulador da Spectrum HoloByte.",
+  "id": "snes_falcon",
+  "player_en": "Preservationists treasure this unreleased cartridge prototype as a fascinating glimpse at how deep PC combat sims were adapted for SNES.",
+  "player_pt": "Preservacionistas valorizam este protótipo inédito como um vislumbre fascinante da tentativa de adaptar simuladores profundos de PC ao SNES.",
+  "pub": "Spectrum Holobyte",
+  "reception_en": "Never commercially released on Super Nintendo, the canceled port survives as a technical curiosity compared to the acclaimed Macintosh and DOS original.",
+  "reception_pt": "Nunca lançado comercialmente no Super Nintendo, o porte cancelado sobrevive como curiosidade técnica diante do aclamado original de Macintosh e DOS.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Falcon (video game))",
+  "story_en": "Originally developed by Sphere and published by Spectrum HoloByte for Macintosh and MS-DOS in 1987, Falcon became a landmark F-16 combat flight simulator. An ambitious Super Nintendo port was developed in the early 1990s to translate its instrument-heavy cockpit and aerial dogfights to 16-bit hardware, though the cartridge ultimately remained unreleased.",
+  "story_pt": "Desenvolvido originalmente pela Sphere e publicado pela Spectrum HoloByte para Macintosh e MS-DOS em 1987, Falcon tornou-se referência em simuladores de combate com o caça F-16. Uma versão ambiciosa para Super Nintendo foi produzida no início dos anos 90 para levar seu painel detalhado e combates aéreos aos 16 bits, mas o cartucho acabou não sendo lançado.",
+  "trivia_en": "The original PC Falcon series famously grew into Falcon 3.0 and Falcon 4.0, one of the longest-running hardcore military flight-sim franchises in PC history.",
+  "trivia_pt": "A série Falcon nos computadores originou Falcon 3.0 e Falcon 4.0, tornando-se uma das franquias de simulação aérea militar mais duradouras do PC.",
+  "x_to_y": [
+    {
+      "game": "F-15 Super Strike Eagle",
+      "reason_en": "A completed SNES jet-combat sim delivering similar radar and Mode 7 dogfighting thrills.",
+      "reason_pt": "Um simulador de caça concluído no SNES que entrega emoções parecidas com radar e Mode 7.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Turn and Burn: No-Fly Zone",
+      "reason_en": "Another cockpit-view SNES jet fighter game blending carrier takeoffs and missile locks.",
+      "reason_pt": "Outro jogo de caça em visão de cabine no SNES com decolagens de porta-aviões e mísseis teleguiados.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Falcon",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

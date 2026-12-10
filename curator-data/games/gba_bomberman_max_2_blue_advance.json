@@ -1,0 +1,37 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Action",
+  "hook_en": "Team up with Max and an army of Charaboms to shrink the competition in Hudson's dual-cartridge GBA adventure!",
+  "hook_pt": "Junte-se a Max e a um time de Charaboms para vencer desafios em escala miniatura nesta aventura dupla do GBA!",
+  "id": "gba_bomberman_max_2_blue_advance",
+  "player_en": "Fans love its brisk stage structure, quirky Charabom evolutions, and link-cable trades with friends who picked Red Advance.",
+  "player_pt": "Os fãs adoram as fases rápidas, as evoluções curiosas dos Charaboms e as trocas via cabo link com quem escolheu a versão Red.",
+  "pub": "Vivendi Universal Games",
+  "reception_en": "Received positive handheld reviews for bringing accessible mission-based Bomberman action and monster-raising depth to GBA.",
+  "reception_pt": "Recebeu boas avaliações no portátil por combinar ação acessível baseada em missões com profundidade na criação de monstros.",
+  "release_date": "2002-06-04",
+  "sources": "Libretro DB · Wikipedia (Bomberman Max 2)",
+  "story_en": "Following 2000's Game Boy Color original, Hudson Soft launched Bomberman Max 2 in two paired GBA versions in 2002 (reaching Europe in 2003 under Vivendi Universal Games). Blue Advance puts players in control of Max—shrunk to miniature size—clearing puzzle-action rooms, unlocking Charabom creatures, and linking with Red Advance to trade and battle.",
+  "story_pt": "Após o original de Game Boy Color em 2000, a Hudson Soft lançou Bomberman Max 2 em duas versões gêmeas para GBA em 2002 (chegando à Europa em 2003 pela Vivendi Universal Games). Em Blue Advance você controla Max em tamanho minúsculo, superando salas de ação e quebra-cabeça e conectando-se à versão Red para trocar Charaboms.",
+  "trivia_en": "Linking Blue Advance and Red Advance lets players fuse compatible Charaboms into rare forms unavailable on a single cartridge.",
+  "trivia_pt": "Conectar Blue Advance e Red Advance permite fundir Charaboms compatíveis em formas raras impossíveis de obter em um único cartucho.",
+  "x_to_y": [
+    {
+      "game": "Bomberman Max 2 - Red Advance",
+      "reason_en": "Features White Bomberman's campaign and version-exclusive Charaboms to trade.",
+      "reason_pt": "Traz a campanha do Bomberman clássico e Charaboms exclusivos para trocar.",
+      "type": "series"
+    },
+    {
+      "game": "Bomberman Tournament",
+      "reason_en": "Swaps stage-based missions for an open-ended Zelda-style GBA Bomberman quest.",
+      "reason_pt": "Troca as fases por missões por uma exploração aberta estilo Zelda no GBA.",
+      "type": "series"
+    }
+  ],
+  "year": "2003",
+  "title": "Bomberman Max 2 - Blue Advance",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

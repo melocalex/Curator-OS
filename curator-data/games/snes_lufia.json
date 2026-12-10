@@ -1,0 +1,42 @@
+{
+  "dev": "Neverland",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Set out 99 years after a mythic war against the Sinistrals in this heartfelt 16-bit RPG—released in Europe simply as 'Lufia'.",
+  "hook_pt": "Parta em uma jornada épica contra os Sinistrals neste clássico RPG de 16 bits — título usado na Europa para o segundo capítulo da saga.",
+  "id": "snes_lufia",
+  "player_en": "Retro RPG fans adore Lufia's clever Zelda-style dungeon puzzles, Capsule Monsters, and the legendary 99-floor Ancient Cave roguelike mode.",
+  "player_pt": "Fãs de RPG retrô adoram os enigmas de masmorra estilo Zelda, os Capsule Monsters e a lendária Ancient Cave com 99 andares aleatórios.",
+  "pub": "Taito",
+  "reception_en": "Wait-listed in Europe until 1997 (when PAL territories received Lufia II under the shortened name 'Lufia'), it earned glowing acclaim from RPG enthusiasts for its puzzle dungeons.",
+  "reception_pt": "Lançado na Europa em 1997 (quando a região recebeu Lufia II batizado simplesmente de 'Lufia'), conquistou elogios calorosos pela mistura impecável de RPG e enigmas.",
+  "sources": "Libretro DB · Wikipedia (Lufia & the Fortress of Doom) · Wikipedia PT",
+  "story_en": "In Europe and Australia, Neverland's acclaimed 16-bit RPG Lufia II: Rise of the Sinistrals was localized simply as Lufia (published in PAL regions in 1996–1997), as the first game had never released there. Serving as a chronological prequel starring hero Maxim, it blends classic turn-based battles with visible dungeon enemies, Capsule Monster pets, and tool-based room puzzles. Its emotional ending links directly into the opening of the original Fortress of Doom.",
+  "story_pt": "Na Europa e na Austrália, o aclamado RPG da Neverland Lufia II: Rise of the Sinistrals chegou com o título simplificado Lufia entre 1996 e 1997, já que o primeiro jogo não havia saído por lá. Funcionando como prelúdio protagonizado por Maxim, o título une combates por turnos, inimigos visíveis nas masmorras, mascotes evoluíveis e enigmas com ferramentas de exploração. Seu final emocionante se conecta diretamente ao início de The Fortress of Doom.",
+  "trivia_en": "Because Lufia & the Fortress of Doom skipped PAL regions, European players met the franchise through Lufia II under the single-word title 'Lufia'.",
+  "trivia_pt": "Como Lufia & the Fortress of Doom nunca saiu oficialmente na Europa, o público europeu conheceu a franquia diretamente por Lufia II sob o título único 'Lufia'.",
+  "x_to_y": [
+    {
+      "game": "Lufia & the Fortress of Doom",
+      "reason_en": "The 1993 original SNES entry chronologically set a century after Maxim's quest.",
+      "reason_pt": "O primeiro jogo da série no SNES (1993), ambientado um século após a jornada de Maxim.",
+      "type": "series"
+    },
+    {
+      "game": "Lufia II - Rise of the Sinistrals",
+      "reason_en": "The North American release of the exact same puzzle-rich RPG masterpiece.",
+      "reason_pt": "A edição norte-americana exatamente do mesmo RPG repleto de enigmas.",
+      "type": "series"
+    },
+    {
+      "game": "Chrono Trigger",
+      "reason_en": "Matches the heartfelt 16-bit SNES RPG storytelling, memorable cast, and brisk pacing.",
+      "reason_pt": "Entrega narrativa emocionante em 16 bits no SNES, elenco marcante e ritmo envolvente.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "Lufia",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

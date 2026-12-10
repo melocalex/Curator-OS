@@ -1,0 +1,43 @@
+{
+  "dev": "T&E Soft",
+  "genre": "Sports",
+  "hook_en": "Tee off on Honolulu's iconic Waialae Country Club in an early 16-bit golf sim built from real course blueprints.",
+  "hook_pt": "Dê a tacada inicial no lendário Waialae Country Club de Honolulu em um simulador de golfe 16-bit fiel à planta real do campo.",
+  "id": "snes_true_golf_classics_waialae_country_club",
+  "player_en": "Retro sports fans appreciate the strategic caddie advice, deliberate three-click swing timing, and relaxing Hawaiian atmosphere.",
+  "player_pt": "Fãs de esportes retrô elogiam as dicas táticas do caddie, o ritmo preciso da barra de tacada e o clima relaxante havaiano.",
+  "pub": "T&E Soft",
+  "reception_en": "Initial reviews praised its realistic course geometry and technical ambition on the early Super NES, though some noted its slow pace between shots.",
+  "reception_pt": "As críticas da época elogiaram a geometria realista do campo e a ambição técnica no início do SNES, embora algumas tenham apontado o ritmo lento entre as jogadas.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (True Golf Classics: Waialae Country Club)",
+  "story_en": "Developed and published by T&E Soft as part of its long-running golf simulation lineage, Waialae Country Club arrived on the SNES in 1991 after staggered multi-platform releases. Using official blueprints of the Honolulu course, the game renders fairways, bunkers, and greens with 3D elevation modeling and dynamic wind physics. Players select clubs, read green slopes, and consult a virtual caddie to tackle all 18 holes.",
+  "story_pt": "Desenvolvido e publicado pela T&E Soft como parte de sua tradicional linha de simuladores, Waialae Country Club chegou ao SNES em 1991 após lançamentos escalonados em outras plataformas. Usando plantas oficiais do clube de Honolulu, o jogo renderiza fairways, bancas de areia e greens com modelagem de relevo 3D e física de vento dinâmica. Os jogadores escolhem os tacos, analisam a inclinação do gramado e consultam um caddie virtual ao longo dos 18 buracos.",
+  "trivia_en": "Waialae Country Club was the very first golf simulation released for the Super Nintendo in North America, helping establish T&E Soft's 16-bit True Golf Classics line.",
+  "trivia_pt": "Waialae Country Club foi o primeiro simulador de golfe lançado para o Super Nintendo na América do Norte, inaugurando a linha True Golf Classics na era 16-bit.",
+  "x_to_y": [
+    {
+      "game": "True Golf Classics - Wicked 18",
+      "reason_en": "T&E Soft's wild fantasy follow-up built on the same golf engine.",
+      "reason_pt": "A sequência fantástica e extrema da T&E Soft usando o mesmo motor de golfe.",
+      "type": "series"
+    },
+    {
+      "game": "True Golf Classics - Pebble Beach Golf Links",
+      "reason_en": "Another blueprint-accurate entry in T&E Soft's SNES golf trilogy.",
+      "reason_pt": "Outro capítulo da trilogia da T&E Soft com reprodução fiel de um campo famoso.",
+      "type": "series"
+    },
+    {
+      "game": "Hal's Hole in One Golf",
+      "reason_en": "A crisp, approachable 16-bit alternative with brisker arcade pacing.",
+      "reason_pt": "Uma alternativa 16-bit ágil e acessível para quem prefere ritmo mais dinâmico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "True Golf Classics - Waialae Country Club",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

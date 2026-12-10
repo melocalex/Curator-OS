@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Adventure",
+  "hook_en": "An enigmatic GBA catalog title evoking wandering mice and pocket-sized miniature journeys.",
+  "hook_pt": "Um título enigmático do catálogo de GBA que evoca ratinhos errantes e jornadas em escala diminuta.",
+  "id": "gba_rat_country_wandering",
+  "player_en": "Cataloged strictly as an obscure translated listing, leaving retro players curious about its true Japanese source.",
+  "player_pt": "Catalogado apenas como uma listagem traduzida obscura, deixando jogadores curiosos sobre qual seria sua fonte japonesa original.",
+  "pub": "Unknown",
+  "reception_en": "No mainstream reception or review records exist under this unverified catalog name.",
+  "reception_pt": "Não há registros de recepção ou análises sob este nome não verificado de catálogo.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Listed as Rat country wandering without confirmed developer, publisher, or release year, this entry appears in ROM lists as a literal, likely machine-translated English title. No verified official GBA retail release bears this exact name.",
+  "story_pt": "Listado como Rat country wandering sem desenvolvedora, publicadora ou ano confirmados, este registro surge em listas de ROMs como uma tradução literal em inglês. Nenhum lançamento comercial oficial do GBA é documentado com esse nome exato.",
+  "trivia_en": "Automated translations of Japanese character games featuring hamsters, mice, or rodents often turn whimsical titles into surreal English phrases.",
+  "trivia_pt": "Traduções automáticas de jogos japoneses estrelados por hamsters ou camundongos frequentemente transformam nomes fofos em frases curiosas em inglês.",
+  "x_to_y": [
+    {
+      "game": "Stuart Little 2 (GBA)",
+      "reason_en": "An official mouse-sized platforming adventure on the Game Boy Advance.",
+      "reason_pt": "Uma aventura oficial em tamanho de camundongo no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ratatouille (GBA)",
+      "reason_en": "Verified GBA platforming through Parisian kitchens as Pixar's culinary rat.",
+      "reason_pt": "Plataforma oficial no GBA pelas cozinhas de Paris na pele do ratinho da Pixar.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Rat country wandering",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

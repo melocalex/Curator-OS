@@ -1,0 +1,36 @@
+{
+  "dev": "Konami Computer Entertainment Nagoya",
+  "genre": "Action-Adventure / RPG",
+  "hook_en": "Join Goemon and Ebisumaru in a charming feudal Japanese quest packed with top-down exploration, puzzles, and quirky Konami humor on Game Boy.",
+  "hook_pt": "Acompanhe Goemon e Ebisumaru em uma jornada pelo Japão feudal cheia de exploração vista de cima, quebra-cabeças e o humor excêntrico da Konami no Game Boy.",
+  "id": "gb_mystical_ninja_starring_goemon",
+  "player_en": "Retro handheld fans praise its Zelda-like dungeon structure, expressive sprites, and lively chiptune soundtrack, though some wish its combat hitboxes felt tighter.",
+  "player_pt": "Fãs de portáteis retrô elogiam sua estrutura de masmorras estilo Zelda, os sprites expressivos e a trilha chiptune animada, embora alguns apontem hitboxes um pouco rígidas no combate.",
+  "pub": "Konami",
+  "reception_en": "Critics welcomed the rare Western Game Boy localization of Goemon, noting its colorful Link's Awakening-inspired presentation and lighthearted comedy despite a modest challenge.",
+  "reception_pt": "A crítica recebeu bem a rara localização ocidental de Goemon no Game Boy, destacando a apresentação charmosa inspirada em Link's Awakening e o humor leve, apesar da dificuldade moderada.",
+  "sources": "Libretro DB · Wikipedia (Mystical Ninja Starring Goemon)",
+  "story_en": "Originally released in Japan as Ganbare Goemon: Kurofune-tō no Nazo in 1997, this portable entry was localized as Mystical Ninja Starring Goemon to coincide with the Nintendo 64 installment's Western push. Developed by Konami Computer Entertainment Nagoya, it swaps the series' usual side-scrolling action for top-down adventure exploration, town shops, and dungeon puzzles. Players alternate between Goemon, Ebisumaru, and Sasuke to foil a mysterious black-ship plot across Edo-inspired regions.",
+  "story_pt": "Lançado originalmente no Japão como Ganbare Goemon: Kurofune-tō no Nazo em 1997, este capítulo portátil chegou ao Ocidente como Mystical Ninja Starring Goemon para acompanhar o lançamento homônimo do Nintendo 64. Desenvolvido pela Konami Computer Entertainment Nagoya, o jogo troca a ação lateral clássica da série por exploração vista de cima, vilarejos e masmorras com quebra-cabeças. O jogador alterna entre Goemon, Ebisumaru e Sasuke para deter uma conspiração envolvendo navios misteriosos pelo Japão feudal.",
+  "trivia_en": "Despite sharing the exact English title as the 1997 Nintendo 64 3D platformer, the Game Boy release is a completely separate top-down adventure.",
+  "trivia_pt": "Apesar de dividir exatamente o mesmo título em inglês com o jogo 3D de Nintendo 64 de 1997, a versão de Game Boy é uma aventura totalmente diferente com visão superior.",
+  "x_to_y": [
+    {
+      "game": "The Legend of the Mystical Ninja",
+      "reason_en": "Explore the SNES classic that first introduced Goemon's blend of action, towns, and absurd comedy to Western audiences.",
+      "reason_pt": "Conheça o clássico de SNES que apresentou pela primeira vez ao Ocidente a mistura de ação, cidades e humor absurdo de Goemon.",
+      "type": "series"
+    },
+    {
+      "game": "The Legend of Zelda: Link's Awakening",
+      "reason_en": "Delivers the gold standard for top-down Game Boy action-adventure with unforgettable dungeons and charming quirks.",
+      "reason_pt": "Entrega o padrão máximo de ação e aventura com visão superior no Game Boy, com masmorras marcantes e muito carisma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1998",
+  "title": "Mystical Ninja Starring Goemon",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

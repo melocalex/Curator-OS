@@ -1,0 +1,36 @@
+{
+  "dev": "Hudson Soft",
+  "genre": "Action",
+  "hook_en": "Leap, roar, and smash through Gaston's mob as the Beast in a lush SNES adaptation of Disney's animated classic.",
+  "hook_pt": "Salte, ruja e enfrente a multidão de Gaston na pele da Fera nesta adaptação vibrante do clássico animado da Disney para o SNES.",
+  "id": "snes_beauty_and_the_beast",
+  "player_en": "Retro platformer fans admire its faithful animation and atmospheric castle stages, while warning newcomers about tight platform jumps and punishing boss encounters.",
+  "player_pt": "Fãs de jogos de plataforma retrô admiram suas animações fiéis e fases atmosféricas no castelo, mas alertam para saltos exigentes e chefes implacáveis.",
+  "pub": "Hudson Soft",
+  "reception_en": "Critics praised the colorful sprites and recognizable film music, though several reviews noted stiff hit detection and steep difficulty spikes compared to other Disney titles.",
+  "reception_pt": "Críticos elogiaram os sprites coloridos e as músicas fiéis ao filme, embora análises apontassem colisão rígida e picos de dificuldade acima da média dos jogos Disney.",
+  "sources": "Libretro DB",
+  "story_en": "Developed and published by Hudson Soft in the mid-1990s, this side-scrolling action-platformer retells Disney's 1991 animated feature entirely from the Beast's perspective. Players prowl dark forests, scale icy battlements, and battle enchanted foes and Gaston's villagers to win Belle's heart and break the castle's curse.",
+  "story_pt": "Desenvolvido e publicado pela Hudson Soft em meados dos anos 1990, este jogo de ação e plataforma reconta o longa animado da Disney de 1991 inteiramente sob a perspectiva da Fera. Você atravessa florestas sombrias, escala muralhas e enfrenta lobos e aldeões de Gaston para conquistar Bela e quebrar a maldição.",
+  "trivia_en": "Unlike the Sega Genesis version—which alternated between action stages for the Beast and puzzle segments for Belle—the SNES edition focuses solely on playing as the Beast.",
+  "trivia_pt": "Diferente da versão de Mega Drive, que alternava ação com a Fera e quebra-cabeças com a Bela, a edição de SNES foca inteiramente na Fera.",
+  "x_to_y": [
+    {
+      "game": "Disney's Aladdin (SNES)",
+      "reason_en": "Fast-paced 16-bit Disney platforming with fluid animation and memorable movie music.",
+      "reason_pt": "Plataforma ágil da Disney em 16-bit com animação fluida e trilha marcante do cinema.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lion King",
+      "reason_en": "Another gorgeous yet notoriously tough 16-bit Disney animal-hero platformer.",
+      "reason_pt": "Outro clássico Disney de 16-bit belíssimo e igualmente famoso pelo desafio elevado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Beauty and the Beast",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

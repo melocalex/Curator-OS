@@ -1,0 +1,36 @@
+{
+  "dev": "SIMS / Bandai",
+  "genre": "Sports / Basketball",
+  "hook_en": "Lead Shohoku High onto the hardwood with animated anime cut-ins and dramatic fast breaks in this Japan-only 1995 Mega Drive Slam Dunk hit.",
+  "hook_pt": "Comande o time de Shohoku nas quadras com cenas animadas fiéis ao anime e contra-ataques dramáticos neste sucesso exclusivo do Mega Drive japonês.",
+  "id": "sega_slam_dunk",
+  "player_en": "Manga and retro sports fans celebrate its energetic anime voice samples, dramatic dunk cutscenes, and surprisingly lively five-on-five basketball action.",
+  "player_pt": "Fãs do mangá e de esportes retrô celebram as vozes digitalizadas, as enterradas cinematográficas e o dinamismo surpreendente do basquete cinco contra cinco.",
+  "pub": "Bandai",
+  "reception_en": "Well received in Japan upon its 1995 release as an authentic, fan-pleasing adaptation of Takehiko Inoue's runaway basketball phenomenon.",
+  "reception_pt": "Bem recebido no Japão em 1995 como uma adaptação autêntica e empolgante do fenômeno dos mangás de basquete criado por Takehiko Inoue.",
+  "sources": "Libretro DB (From TV Animation Slam Dunk: Kyougou Makkou Taiketsu!)",
+  "story_en": "Released exclusively in Japan by Bandai in 1995 under the full title From TV Animation Slam Dunk: Kyougou Makkou Taiketsu!, this Mega Drive adaptation brings Hanamichi Sakuragi and the Shohoku High basketball team to 16-bit courts. Developed by SIMS, it pairs brisk side-view five-on-five court gameplay with full-screen illustrated anime cutaways whenever stars execute signature dunks, blocks, or three-pointers. Rival Kanagawa schools like Ryonan and Kainan stand in the way of national glory.",
+  "story_pt": "Lançado exclusivamente no Japão pela Bandai em 1995 com o título completo From TV Animation Slam Dunk: Kyougou Makkou Taiketsu!, este jogo de Mega Drive leva Hanamichi Sakuragi e o colégio Shohoku às quadras de 16 bits. Desenvolvido pela SIMS, combina partidas rápidas cinco contra cinco com cenas ilustradas em tela cheia nos momentos decisivos de enterradas, tocos e bolas de três. Escolas rivais como Ryonan e Kainan testam sua equipe rumo ao topo.",
+  "trivia_en": "Sakuragi's wild \"Hummm!\" rebound tenacity and Rukawa's icy jumper animations trigger special dramatic slow-down portraits right in the middle of live matches.",
+  "trivia_pt": "Os rebotes explosivos de Sakuragi e os arremessos frios de Rukawa disparam retratos dramáticos em plena partida, recriando o clímax dos episódios do anime.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam",
+      "reason_en": "Delivers over-the-top arcade dunks and explosive basketball thrills on Genesis.",
+      "reason_pt": "Entrega enterradas espetaculares e basquete arcade explosivo no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Yu Yu Hakusho: Makyou Toitsusen",
+      "reason_en": "Another standout Japan-only Mega Drive anime adaptation famed for faithful flair.",
+      "reason_pt": "Outra adaptação japonesa brilhante de anime no Mega Drive famosa pela fidelidade visual.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Slam dunk",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

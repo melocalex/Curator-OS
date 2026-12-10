@@ -1,0 +1,43 @@
+{
+  "dev": "Software Creations",
+  "genre": "Sports",
+  "hook_en": "Step into the ring with heavyweight legend George Foreman in Acclaim's digitized follow-up to KO Boxing.",
+  "hook_pt": "Suba ao ringue com a lenda dos pesos-pesados George Foreman nesta sequência digitalizada de KO Boxing da Acclaim.",
+  "id": "snes_foreman_for_real",
+  "player_en": "Boxing curios often revisit it for its digitized 1990s visuals and Software Creations' surprisingly punchy synth audio.",
+  "player_pt": "Curiosos por jogos de boxe costumam revisitá-lo pelos visuais digitalizados dos anos 90 e pela trilha surpreendentemente energética da Software Creations.",
+  "pub": "Acclaim",
+  "reception_en": "Critics panned Foreman For Real on release, faulting stiff boxer animations, sluggish punch detection, and repetitive bouts.",
+  "reception_pt": "A crítica detonou Foreman For Real no lançamento, apontando animações travadas, detecção lenta dos socos e combates repetitivos.",
+  "release_date": "1995-09",
+  "sources": "Libretro DB · Wikipedia (Foreman For Real)",
+  "story_en": "Following George Foreman's stunning 1994 heavyweight title comeback, Acclaim tapped British studio Software Creations to build a 1995 sequel to George Foreman's KO Boxing. Moving away from its predecessor's Punch-Out!!-style wireframe perspective, Foreman For Real used digitized boxer sprites and a tournament ladder against fictional contenders.",
+  "story_pt": "Após o surpreendente retorno de George Foreman ao título dos pesos-pesados em 1994, a Acclaim encarregou o estúdio britânico Software Creations de criar em 1995 uma sequência para George Foreman's KO Boxing. Abandonando a visão estilo Punch-Out!! do antecessor, Foreman For Real apostou em sprites digitalizados e um torneio contra desafiantes fictícios.",
+  "trivia_en": "At age 45, George Foreman had just become the oldest heavyweight champion in boxing history shortly before this game shipped across SNES, Genesis, Game Boy, and Game Gear.",
+  "trivia_pt": "Aos 45 anos, George Foreman havia acabado de se tornar o campeão peso-pesado mais velho da história pouco antes de o jogo sair para SNES, Mega Drive, Game Boy e Game Gear.",
+  "x_to_y": [
+    {
+      "game": "George Foreman's KO Boxing",
+      "reason_en": "Acclaim's earlier 1992 SNES Foreman game featuring classic behind-the-boxer Punch-Out!! action.",
+      "reason_pt": "O primeiro jogo de Foreman da Acclaim no SNES, em 1992, com ação clássica atrás do lutador ao estilo Punch-Out!!.",
+      "type": "series"
+    },
+    {
+      "game": "Super Punch-Out!!",
+      "reason_en": "Nintendo's fluid, razor-sharp 16-bit boxing masterpiece when you crave tight ring timing.",
+      "reason_pt": "A obra-prima fluida e precisa de boxe 16-bit da Nintendo para quem exige reflexos perfeitos no ringue.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Riddick Bowe Boxing",
+      "reason_en": "Another SNES boxing title using an angled perspective and career challenger progression.",
+      "reason_pt": "Outro jogo de boxe do SNES com perspectiva angulada e progressão em carreira.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Foreman for Real",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "An obscure Game Boy catalog entry linked in name to Sega's beloved tactical and dungeon-crawling Shining RPG legacy.",
+  "hook_pt": "Um registro obscuro do catálogo de Game Boy ligado pelo nome à amada linhagem de RPGs táticos e de masmorra Shining da Sega.",
+  "id": "gb_shining",
+  "player_en": "Because Sega never officially released a mainline Shining RPG on Game Boy, collectors mainly encounter this title as an unofficial or undocumented archival curiosity while seeking classic handheld tactics.",
+  "player_pt": "Como a Sega nunca lançou um Shining oficial da série principal para Game Boy, colecionadores encontram este registro como uma curiosidade não oficial ou sem documentação nos arquivos retrô.",
+  "pub": "",
+  "reception_en": "While Sega's Shining series earned acclaim on Genesis and Game Gear for Shining in the Darkness and Shining Force, this Game Boy listing has no verified press reviews.",
+  "reception_pt": "Enquanto a série Shining da Sega brilhou no Mega Drive e Game Gear com Shining in the Darkness e Shining Force, esta entrada no Game Boy não possui análises verificadas da imprensa.",
+  "sources": "Wikipedia (Shining (video game series)) · Catalog entry",
+  "story_en": "Sega's Shining RPG franchise debuted on Mega Drive/Genesis in 1991 with the first-person dungeon crawler Shining in the Darkness before evolving into tactical grid-based classics with Shining Force—and even visiting handhelds via Sega's own Game Gear spin-offs. By contrast, this standalone \"Shining\" Game Boy catalog entry has no verified official Nintendo or Sega release record in Libretro DB or Wikipedia. It likely reflects an obscure homebrew project, prototype, or unlicensed portable adaptation inspired by the genre.",
+  "story_pt": "A franquia de RPG Shining da Sega estreou no Mega Drive em 1991 com o dungeon crawler em primeira pessoa Shining in the Darkness antes de consagrar o RPG tático em turnos com Shining Force — chegando inclusive aos portáteis no Game Gear. Já este registro avulso \"Shining\" no Game Boy não consta em listas oficiais da Nintendo ou Sega no Libretro DB ou Wikipédia. Provavelmente trata-se de um projeto homebrew obscuro, protótipo ou adaptação não licenciada inspirada pelo gênero.",
+  "trivia_en": "Camelot (originally Sonic! Software Planning), the studio behind Sega's classic Shining games, later brought its tactical-RPG magic to Nintendo handhelds with Golden Sun on Game Boy Advance.",
+  "trivia_pt": "A Camelot (originalmente Sonic! Software Planning), criadora dos clássicos Shining da Sega, levou mais tarde seu talento em RPGs aos portáteis da Nintendo com Golden Sun no Game Boy Advance.",
+  "x_to_y": [
+    {
+      "game": "Shining Force: The Sword of Hajya",
+      "reason_en": "Play an official handheld tactical RPG in Sega's Shining universe on the Game Gear.",
+      "reason_pt": "Jogue um RPG tático portátil oficial do universo Shining da Sega no Game Gear.",
+      "type": "series"
+    },
+    {
+      "game": "Lufia: The Legend Returns",
+      "reason_en": "One of the finest official turn-based RPGs on Game Boy Color with deep dungeon crawling and party tactics.",
+      "reason_pt": "Um dos melhores RPGs por turnos oficiais do Game Boy Color, com exploração de masmorras e boa estratégia de grupo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Shining",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

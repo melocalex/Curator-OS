@@ -1,0 +1,43 @@
+{
+  "dev": "Loriciel",
+  "genre": "Sports",
+  "hook_en": "Carve down blazing Mode 7 alpine slopes on skis or a snowboard in this fast-flowing European winter sports racer.",
+  "hook_pt": "Desça encostas alpinas em alta velocidade no Mode 7 usando esquis ou snowboard neste clássico europeu de esportes de inverno.",
+  "id": "snes_val_d_isere_championship",
+  "player_en": "Retro winter-sports fans love its dizzying downhill sense of speed and the option to switch freely between alpine skiing and snowboarding.",
+  "player_pt": "Fãs de esportes de inverno retrô elogiam a sensação vertiginosa de velocidade nas descidas e a possibilidade de alternar entre esqui e snowboard.",
+  "pub": "Mindscape",
+  "reception_en": "Reviews highlighted the impressive Mode 7 track scaling and varied game modes, though steep difficulty spikes and tight gate turns tested players' reflexes.",
+  "reception_pt": "As análises destacaram o ótimo efeito de escala em Mode 7 e a variedade de modos, ainda que picos bruscos de dificuldade e curvas fechadas exigissem reflexos apurados.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Tommy Moe's Winter Extreme: Skiing and Snowboarding)",
+  "story_en": "Developed by French studio Loriciel and released in Europe as Val d'Isère Championship—and in North America as Tommy Moe's Winter Extreme—this 1994 SNES racer captures the rush of high-altitude competition. Players choose either skis or a snowboard to tackle slalom, giant slalom, downhill, and obstacle-filled freestyle courses rendered with fast scrolling Mode 7 snowfields. Training, Competition, and Freestyle modes let solo players or two split-screen rivals chase records down icy cliffs and pine forests.",
+  "story_pt": "Desenvolvido pelo estúdio francês Loriciel e lançado na Europa como Val d'Isère Championship — e na América do Norte como Tommy Moe's Winter Extreme —, este jogo de 1994 captura a adrenalina das montanhas nevadas. O jogador escolhe entre esqui ou snowboard para encarar provas de slalom, descida livre e percursos radicais renderizados com pistas velozes em Mode 7. Modos de treino, competição e estilo livre desafiam solo ou em tela dividida por florestas e penhascos gelados.",
+  "trivia_en": "For the North American release, Mindscape attached Olympic gold medalist Tommy Moe's name right after his breakout 1994 Winter Olympics victory in Lillehammer.",
+  "trivia_pt": "Para o lançamento norte-americano, a Mindscape licenciou o nome do campeão olímpico Tommy Moe logo após sua vitória nos Jogos de Inverno de 1994 em Lillehammer.",
+  "x_to_y": [
+    {
+      "game": "Winter Gold",
+      "reason_en": "Impressive late-era European SNES winter sports showcase pushing 3D-style downhill action.",
+      "reason_pt": "Impressionante jogo europeu do fim da era SNES focado em esportes de inverno.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kawasaki Superbike Challenge",
+      "reason_en": "High-speed SNES Mode 7 racing demanding sharp cornering lines and quick reflexes.",
+      "reason_pt": "Corrida de alta velocidade em Mode 7 no SNES que exige precisão nas curvas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-Zero",
+      "reason_en": "The premier showcase of Nintendo's Mode 7 speed and razor-thin track edges.",
+      "reason_pt": "A maior vitrine da velocidade em Mode 7 da Nintendo no Super NES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Val d'Isere Championship",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

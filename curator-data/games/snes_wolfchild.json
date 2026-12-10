@@ -1,0 +1,36 @@
+{
+  "dev": "Core Design",
+  "genre": "Action",
+  "hook_en": "Morph into a ferocious werewolf-warrior to rescue your kidnapped scientist father from Chimera.",
+  "hook_pt": "Transforme-se em um lobisomem guerreiro para resgatar seu pai cientista das garras da organização Chimera.",
+  "id": "snes_wolfchild",
+  "player_en": "Retro action fans dig its slick 16-bit transformation mechanic and synth-heavy music, though its stiff jumping and hit detection demand patience.",
+  "player_pt": "Fãs de ação retrô curtem a mecânica de transformação e a trilha sintética, embora os saltos rígidos e a detecção de golpes exijam paciência.",
+  "pub": "JVC",
+  "reception_en": "Praised for colorful European pixel art and Core Design's signature action flair, while critics found the SNES port less punchy than the Sega CD version.",
+  "reception_pt": "Elogiado pela pixel art europeia vibrante e pelo estilo de ação da Core Design, embora críticos tenham considerado o port de SNES menos marcante que o de Sega CD.",
+  "sources": "Libretro DB · Wikipedia (Wolfchild)",
+  "story_en": "Created by British studio Core Design for Amiga and Atari ST in 1992, Wolfchild reached the SNES in 1993 via JVC. When biotechnology researcher Kal Morrow is abducted by the sinister Chimera syndicate, his son Saul activates an experimental serum to become a wolf-human hybrid. Collecting energy orbs lets Saul morph from agile martial artist into a claw-slashing werewolf capable of firing plasma bolts across five hostile stages.",
+  "story_pt": "Criado pelo estúdio britânico Core Design para Amiga e Atari ST em 1992, Wolfchild chegou ao SNES em 1993 pela JVC. Quando o pesquisador Kal Morrow é sequestrado pelo sindicato Chimera, seu filho Saul usa um soro experimental para se transformar em um híbrido de humano e lobo. Ao coletar esferas de energia, Saul alterna entre lutador ágil e lobisomem armado com garras e disparos de plasma ao longo de cinco fases hostis.",
+  "trivia_en": "Core Design—the studio that later created Tomb Raider—scored Wolfchild's computer and Sega CD versions with music by famed chiptune composer Martin Galway.",
+  "trivia_pt": "A Core Design — estúdio que mais tarde criaria Tomb Raider — contou com o lendário compositor Martin Galway nas versões originais de Wolfchild.",
+  "x_to_y": [
+    {
+      "game": "Chuck Rock",
+      "reason_en": "Another Core Design 16-bit action platformer brought from Amiga to SNES.",
+      "reason_pt": "Outro jogo de ação e plataforma da Core Design levado do Amiga ao SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Blackthorne",
+      "reason_en": "Delivers heavier, cinematic 16-bit sci-fi action with deliberate pacing.",
+      "reason_pt": "Entrega ação 16 bits sombria e cinematográfica com ritmo cadenciado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Wolfchild",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

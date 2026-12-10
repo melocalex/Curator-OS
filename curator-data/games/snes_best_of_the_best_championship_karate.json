@@ -1,0 +1,36 @@
+{
+  "dev": "Loriciels",
+  "genre": "Sports",
+  "hook_en": "Train your fighter, customize dozens of authentic strikes, and climb the ranks in a tactical 16-bit kickboxing sim.",
+  "hook_pt": "Treine seu lutador, personalize dezenas de golpes reais e suba no ranking neste simulador tático de kickboxing em 16-bit.",
+  "id": "snes_best_of_the_best_championship_karate",
+  "player_en": "Fighting and sports simulation fans praise its deep move-customization system and realistic bout pacing compared to flashier arcade brawlers.",
+  "player_pt": "Fãs de simulação de luta elogiam o sistema profundo de personalização de golpes e o ritmo realista dos combates em comparação aos arcades espalhafatosos.",
+  "pub": "Electro Brain Corp.",
+  "reception_en": "Critics appreciated its rotoscoped animation and strategic training depth, though some felt the slower, realistic combat lacked the instant punch of Street Fighter II.",
+  "reception_pt": "Críticos valorizaram a animação rotoscopiada e a estratégia nos treinos, embora alguns achassem o combate cadenciado menos imediato que Street Fighter II.",
+  "sources": "Libretro DB · Wikipedia (Best of the Best: Championship Karate)",
+  "story_en": "Originally developed by French studio Loriciel and published on SNES by Electro Brain Corp. in 1993, Best of the Best: Championship Karate grew out of the acclaimed computer fighter Panza Kick Boxing. Players build attributes in gym minigames, assign custom kicks and punches to button inputs, and battle black-belt masters for the world title.",
+  "story_pt": "Desenvolvido originalmente pelo estúdio francês Loriciel e lançado no SNES pela Electro Brain Corp. em 1993, Best of the Best: Championship Karate descende do aclamado Panza Kick Boxing. O jogador evolui atributos em treinos de academia, escolhe golpes para cada comando e enfrenta mestres faixa-preta pelo cinturão mundial.",
+  "trivia_en": "The game shares its name with the 1989 martial arts movie Best of the Best, though in Europe it was originally tied to French kickboxing champion André Panza.",
+  "trivia_pt": "O título remete ao filme de artes marciais de 1989, mas na Europa a franquia começou ligada ao campeão francês de kickboxing André Panza.",
+  "x_to_y": [
+    {
+      "game": "Super Punch-Out!!",
+      "reason_en": "Tactical ring combat where reading opponent patterns and timing beats button mashing.",
+      "reason_pt": "Combate tático no ringue em que leitura do adversário e tempo de reação vencem o aperto aleatório de botões.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Riddick Bowe Boxing",
+      "reason_en": "Another serious 16-bit combat sports title emphasizing training stats and ring strategy.",
+      "reason_pt": "Outro título esportivo de luta em 16-bit focado em treinos, atributos e estratégia no ringue.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Best of the Best - Championship Karate",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

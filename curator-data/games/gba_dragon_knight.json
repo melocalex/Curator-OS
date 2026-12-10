@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown (Regional ROM Archive)",
+  "genre": "Role-playing (RPG) / Action",
+  "hook_en": "An intriguing translated title from regional GBA ROM archives invoking classic sword-and-dragon fantasy quests.",
+  "hook_pt": "Um título traduzido de acervos regionais de GBA que remete às aventuras clássicas de espada, magia e dragões.",
+  "id": "gba_dragon_knight",
+  "player_en": "Retro ROM researchers treat unlisted 'Dragon Knight' entries as regional Chinese-to-English renamings or homebrew/bootleg curiosities rather than official Western GBA cartridges.",
+  "player_pt": "Pesquisadores de ROMs tratam entradas como 'Dragon Knight' como renomeações regionais do chinês para o inglês ou curiosidades não oficiais, e não cartuchos ocidentais oficiais.",
+  "pub": "Regional ROM Archive",
+  "reception_en": "No official licensed Game Boy Advance title was released under the name Dragon Knight, leaving its reception tied to regional compilation curiosities.",
+  "reception_pt": "Nenhum título oficial licenciado de Game Boy Advance foi lançado com o nome Dragon Knight, restringindo sua presença a coletâneas regionais.",
+  "sources": "Curator Archive",
+  "story_en": "'Dragon Knight' appears in certain translated Game Boy Advance ROM collections without a matching official Nintendo-licensed GBA release under that exact title. In East Asian handheld catalogs, generic fantasy names like this often stem from literal translations of RPG, strategy, or bootleg cartridges repackaged for multi-game compilations.",
+  "story_pt": "'Dragon Knight' aparece em certas coletâneas traduzidas de ROMs de Game Boy Advance sem um lançamento oficial licenciado pela Nintendo com esse nome exato. Em catálogos portáteis asiáticos, títulos genéricos de fantasia como este costumam surgir de traduções literais de RPGs ou cartuchos não oficiais reunidos em compilações.",
+  "trivia_en": "Literal fan and distributor translations of Chinese ROM lists frequently turned unrelated Japanese fantasy titles into memorable English labels like 'Dragon Knight'.",
+  "trivia_pt": "Traduções literais de listas chinesas de ROMs frequentemente transformavam títulos japoneses de fantasia em nomes genéricos em inglês como 'Dragon Knight'.",
+  "x_to_y": [
+    {
+      "game": "Shining Force: Resurrection of the Dark Dragon",
+      "reason_en": "Official GBA tactical RPG brimming with knights, dragons, and classic fantasy battles.",
+      "reason_pt": "RPG tático oficial do GBA repleto de cavaleiros, dragões e batalhas clássicas de fantasia.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dragon Ball: Advanced Adventure",
+      "reason_en": "Official GBA action adventure if you are hunting verified dragon-themed handheld classics.",
+      "reason_pt": "Aventura oficial de ação no GBA para quem busca clássicos verificados com temática de dragões.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000s",
+  "title": "Dragon knight",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Shooter",
+  "hook_en": "Pilot a combat chopper behind enemy lines to rescue stranded hostages in this explosive arcade revival.",
+  "hook_pt": "Pilote um helicóptero de combate em território inimigo para resgatar reféns neste retorno explosivo de um clássico arcade.",
+  "id": "snes_choplifter_iii_rescue_survive",
+  "player_en": "Action fans appreciate the frantic juggling act between blasting tanks, dodging flak, and landing safely under fire to load hostages.",
+  "player_pt": "Fãs de ação elogiam a tensão constante de destruir tanques, desviar de disparos e pousar no meio do fogo cruzado para embarcar os reféns.",
+  "pub": "Ocean Software",
+  "reception_en": "Well liked on the SNES as a faithful, punchy modernization of Dan Gorlin's 1982 Apple II classic with solid Mode 7 flair.",
+  "reception_pt": "Bem recebido no SNES como uma modernização firme e empolgante do clássico de 1982 de Dan Gorlin, com bom uso de efeitos da época.",
+  "sources": "Libretro DB · Historical archives",
+  "story_en": "Developed by Australian studio Beam Software and published by Ocean Software in 1994, Choplifter III modernizes the beloved 1982 rescue-shooter formula for 16-bit hardware. Flying over jungles, deserts, and burning cities, players pivot their helicopter mid-air to strafe enemy turrets before touching down to evacuate survivors. Added weapons, boss encounters, and multi-tiered terrain bring fresh depth to the classic rescue loop.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Ocean Software em 1994, Choplifter III moderniza a famosa fórmula de resgate de 1982 para os 16 bits. Sobrevoando selvas, desertos e cidades em chamas, o jogador gira o helicóptero no ar para abrir caminho antes de pousar e recolher sobreviventes. Novas armas, chefes e terrenos em múltiplas camadas renovam o ciclo clássico da série.",
+  "trivia_en": "Despite being titled Choplifter III on SNES, it was a brand-new 16-bit entry rather than a port of the 1985 Sega arcade sequel Choplifter (sometimes informally called II) or the Game Boy Choplifter II.",
+  "trivia_pt": "Apesar do número III no título, esta versão de SNES é um projeto inédito de 16 bits, e não uma conversão direta do Choplifter II lançado anteriormente para Game Boy.",
+  "x_to_y": [
+    {
+      "game": "Desert Strike: Return to the Gulf",
+      "reason_en": "Tactical helicopter combat mixing rescues, fuel management, and enemy base raids.",
+      "reason_pt": "Combate tático de helicóptero combinando resgates e ataques a bases inimigas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super SWIV",
+      "reason_en": "Top-down 16-bit chopper action packed with firepower and relentless waves.",
+      "reason_pt": "Ação intensa de helicóptero nos 16 bits repleta de poder de fogo e inimigos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Choplifter III - Rescue-Survive",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Magic Pockets",
+  "genre": "Platform",
+  "hook_en": "Outsmart mischievous mogwai chaos as Gizmo—or wreak havoc as Stripe—in a dual-campaign GBA platformer.",
+  "hook_pt": "Enfrente a bagunça dos gremlins como Gizmo — ou cause o caos como Stripe — nesta aventura dupla no GBA.",
+  "id": "gba_gremlins_stripe_vs_gizmo",
+  "player_en": "Fans of the 1984 film appreciate being able to play from both Gizmo's and Stripe's viewpoints, even though platforming difficulty can spike sharply.",
+  "player_pt": "Fãs do filme de 1984 adoram poder jogar tanto na pele de Gizmo quanto na de Stripe, mesmo que a dificuldade de alguns saltos dê picos repentinos.",
+  "pub": "Wanadoo Edition",
+  "reception_en": "A Europe-focused release with modest press attention, praised by movie fans for capturing the franchise's playful spirit despite typical licensed-platformer rough edges.",
+  "reception_pt": "Um lançamento focado na Europa que recebeu atenção discreta da imprensa, elogiado por fãs do filme pelo espírito fiel à franquia, apesar de arestas comuns a jogos licenciados.",
+  "release_date": "2002",
+  "sources": "Libretro DB",
+  "story_en": "Developed by French studio Magic Pockets and published by Wanadoo Edition in 2002, Gremlins: Stripe vs. Gizmo brings the chaotic creatures of the classic film to Game Boy Advance. Players choose between Gizmo's heroic rescue mission or Stripe's mischievous rampage through interactive suburban and indoor stages. Colorful 2D sprites and distinct objectives give each side its own flavor.",
+  "story_pt": "Desenvolvido pelo estúdio francês Magic Pockets e publicado pela Wanadoo Edition em 2002, Gremlins: Stripe vs. Gizmo leva as criaturas caóticas do clássico do cinema ao Game Boy Advance. O jogador escolhe entre a missão de resgate de Gizmo ou a destruição travessa de Stripe por fases urbanas e domésticas. Sprites 2D coloridos e objetivos distintos dão personalidade própria a cada campanha.",
+  "trivia_en": "Magic Pockets specialized heavily in handheld licensed platformers during the early 2000s, crafting Gremlins alongside titles like Extreme Ghostbusters on GBA.",
+  "trivia_pt": "A Magic Pockets se especializou em jogos licenciados de plataforma para portáteis no início dos anos 2000, produzindo Gremlins ao lado de títulos como Extreme Ghostbusters no GBA.",
+  "x_to_y": [
+    {
+      "game": "Gremlins 2: The New Batch (NES)",
+      "reason_en": "For another beloved action game adapting the Gremlins universe.",
+      "reason_pt": "Por outro clássico de ação muito lembrado que adapta o universo de Gremlins.",
+      "type": "series"
+    },
+    {
+      "game": "Lilo & Stitch (GBA)",
+      "reason_en": "For snappy, character-driven early-2000s 2D film platforming on the GBA.",
+      "reason_pt": "Pela plataforma 2D ágil inspirada em filmes do início dos anos 2000 no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Gremlins - Stripe vs. Gizmo",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

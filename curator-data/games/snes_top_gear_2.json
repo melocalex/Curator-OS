@@ -1,0 +1,42 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Racing",
+  "hook_en": "Earn prize money, upgrade your engine, and battle rain-slicked curves across 64 global tracks in Gremlin's expanded 1993 sequel.",
+  "hook_pt": "Ganhe prêmios em dinheiro, melhore seu motor e enfrente curvas sob chuva em 64 pistas pelo mundo nesta continuação expandida de 1993.",
+  "id": "snes_top_gear_2",
+  "player_en": "Fans debate it fondly against the first game, praising the deep upgrade shop, damage system, and dynamic rainstorms across sixteen countries.",
+  "player_pt": "Fãs comparam com carinho ao primeiro jogo, elogiando a oficina de melhorias, o sistema de danos e as tempestades dinâmicas em dezesseis países.",
+  "pub": "Kemco",
+  "reception_en": "Acclaimed as a substantial step up in scope and visual polish, expanding the championship structure with car upgrades and shifting weather conditions.",
+  "reception_pt": "Aclamado como um avanço expressivo em escala e acabamento visual, ampliando o campeonato com oficina de peças e condições climáticas variáveis.",
+  "sources": "Libretro DB · Wikipedia (Top Gear 2)",
+  "story_en": "Released by Kemco for the Super Nintendo in 1993 (and known as Top Racer 2 in Japan), Top Gear 2 builds directly on Gremlin Interactive's 1992 smash hit. Replacing the mandatory four-car choice and pit-stop fuel management with a single upgradable racer, the sequel spans 64 tracks across 16 nations where cash winnings buy better engines, tires, gearboxes, and armor. Rain, night stages, and slick road surfaces keep every lap intense.",
+  "story_pt": "Lançado pela Kemco para Super Nintendo em 1993 (e chamado Top Racer 2 no Japão), Top Gear 2 evolui diretamente o sucesso da Gremlin Interactive de 1992. Trocando a escolha fixa de carros e os pit stops por um único veículo personalizável, a sequência traz 64 pistas em 16 países onde o prêmio das corridas financia motores, pneus, câmbios e blindagem melhores. Chuva, trechos noturnos e pistas escorregadias mantêm cada volta tensa.",
+  "trivia_en": "Unlike the original Top Gear, which always forced a split-screen view even in solo play, Top Gear 2 gave solo drivers a full-screen cockpit perspective.",
+  "trivia_pt": "Diferente do primeiro Top Gear, que mantinha a tela dividida mesmo jogando sozinho, Top Gear 2 passou a oferecer visão em tela cheia no modo solo.",
+  "x_to_y": [
+    {
+      "game": "Top Gear",
+      "reason_en": "The 1992 original famous for its four distinct cars, fuel stops, and Barry Leitch's music.",
+      "reason_pt": "O clássico original de 1992 famoso pelos quatro carros distintos, pit stops e trilha marcante.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gear 3000",
+      "reason_en": "Takes the upgrade shop into interstellar hyperspace with wild sci-fi gadgets.",
+      "reason_pt": "Leva a oficina de melhorias para o hiperespaço com equipamentos futuristas.",
+      "type": "series"
+    },
+    {
+      "game": "Nigel Mansell's World Championship Racing",
+      "reason_en": "Another Gremlin Interactive SNES racer offering crisp 16-bit Formula One speed.",
+      "reason_pt": "Outro jogo de corrida da Gremlin no SNES com foco em precisão na Fórmula 1.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Top Gear 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

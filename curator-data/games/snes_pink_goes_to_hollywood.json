@@ -1,0 +1,36 @@
+{
+  "dev": "Manley & Associates",
+  "genre": "Platformer",
+  "hook_en": "Slip into Tinseltown spoof sets as the suave Pink Panther, outsmarting Inspector Clouseau across classic film genres.",
+  "hook_pt": "Infiltre-se em sets de filmagem parodiados na pele da Pantera Cor-de-Rosa, despistando o Inspetor Clouseau por gêneros clássicos do cinema.",
+  "id": "snes_pink_goes_to_hollywood",
+  "player_en": "Players enjoy its jazzy Henry Mancini theme rendition and movie-parody stages, despite stiff jump physics and tricky hitboxes.",
+  "player_pt": "Jogadores curtem a versão chiptune do tema de Henry Mancini e as fases que parodiam filmes, apesar dos pulos rígidos.",
+  "pub": "Tecmagik",
+  "reception_en": "Met with mixed-to-positive reviews at launch—praised for faithful cartoon presentation and humor, though faulted for awkward platforming controls.",
+  "reception_pt": "Recebeu avaliações mistas a positivas no lançamento, elogiado pelo visual fiel ao desenho e pelo humor, mas criticado pelos controles imprecisos.",
+  "sources": "Libretro DB · Wikipedia (Pink Goes to Hollywood) · Wikipedia PT",
+  "story_en": "Published by TecMagik in 1993, Pink Goes to Hollywood sends the iconic Pink Panther leaping through spoofed Hollywood soundstages—from haunted mansions to Arabian palaces and western saloons. Manley & Associates built the Super Nintendo edition independently from the Sega Genesis version, giving it completely distinct level designs and gadgets.",
+  "story_pt": "Publicado pela TecMagik em 1993, Pink Goes to Hollywood coloca a icônica Pantera Cor-de-Rosa saltando por cenários de cinema — de mansões mal-assombradas a palácios árabes e saloons do Velho Oeste. A Manley & Associates desenvolveu a edição de Super Nintendo de forma independente da versão de Mega Drive, criando fases e engenhocas próprias.",
+  "trivia_en": "Although both 16-bit editions hit shelves under the same title in 1993, the SNES and Genesis games were coded by different studios with completely different layouts.",
+  "trivia_pt": "Embora as duas edições de 16-bit tenham saído com o mesmo nome em 1993, as versões de SNES e Mega Drive foram feitas por estúdios diferentes e têm fases totalmente distintas.",
+  "x_to_y": [
+    {
+      "game": "The Flintstones: The Treasure of Sierra Madrock",
+      "reason_en": "Another colorful 16-bit cartoon platformer filled with lighthearted movie and TV parody charm.",
+      "reason_pt": "Outro colorido jogo de plataforma 16-bit baseado em desenho animado clássico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Maui Mallard in Cold Shadow",
+      "reason_en": "If you enjoy slick cartoon animation, jazzy vibes, and whimsical themed worlds.",
+      "reason_pt": "Se você curte animação cartunesca fluida, clima estiloso e mundos temáticos criativos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Pink Goes to Hollywood",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

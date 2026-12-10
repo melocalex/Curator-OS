@@ -1,0 +1,43 @@
+{
+  "dev": "Affect",
+  "genre": "Action",
+  "hook_en": "Wield a talking wooden kendo sword and fight bizarre supernatural bullies as teenage heroine Josephine in this quirky cult gem!",
+  "hook_pt": "Empunhe uma espada de kendo falante e enfrente valentões sobrenaturais como a jovem Josephine nesta joia cult bem-humorada!",
+  "id": "snes_kendo_rage",
+  "player_en": "Cult SNES fans love its goofy 90s anime slapstick, inventive bosses, and wacky localization jokes, even though short length and stiff jumps keep it brief.",
+  "player_pt": "Fãs cult do SNES adoram o humor de anime dos anos 90, os chefes bizarros e as piadas da localização, mesmo com a duração curta e saltos um pouco rígidos.",
+  "pub": "SETA Corporation",
+  "reception_en": "Upon its 1993 Western release, Kendo Rage received mixed reviews—critics chuckled at its offbeat anime charm and music, while noting simple combat and uneven platforming difficulty.",
+  "reception_pt": "Em seu lançamento ocidental de 1993, Kendo Rage recebeu críticas mistas: os avaliadores se divertiram com o charme anime excêntrico e a trilha sonora, mas apontaram combate simples e dificuldade irregular.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Kendo Rage)",
+  "story_en": "Originally released in Japan as Makeruna! Makendō (\"Do Not Lose! Kendo Magic\") by Datam Polystar and Affect, Kendo Rage was localized for North America by SETA Corporation in 1993. Players guide high schooler Josephine \"Jo\" as she swings her enchanted shinai bamboo sword, charges magic blasts, and battles bizarre monsters on her way to summer school.",
+  "story_pt": "Lançado originalmente no Japão como Makeruna! Makendō pela Datam Polystar e Affect, Kendo Rage foi localizado para a América do Norte pela SETA Corporation em 1993. A estudante Josephine \"Jo\" empunha sua espada de bambu encantada, carrega magias e enfrenta monstros absurdos a caminho da escola de verão.",
+  "trivia_en": "The English localization famously rewrote the Japanese magical-girl plot into a tongue-in-cheek American teen comedy filled with Twinkie and mall jokes.",
+  "trivia_pt": "A localização americana reescreveu completamente a trama japonesa de garota mágica em uma comédia adolescente cheia de piadas sobre doces e shoppings.",
+  "x_to_y": [
+    {
+      "game": "Valis IV",
+      "reason_en": "Pairs sword-swinging 16-bit anime heroines with side-scrolling supernatural action.",
+      "reason_pt": "Combina heroínas de anime com espadas em ação lateral sobrenatural nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Run Saber",
+      "reason_en": "Delivers crisp SNES blade-slashing action with speedy anime-inspired heroes.",
+      "reason_pt": "Entrega ação cortante ágil no SNES com heróis inspirados em anime.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pocky & Rocky",
+      "reason_en": "Shares playful Japanese folklore creatures and vibrant mid-90s SNES personality.",
+      "reason_pt": "Compartilha criaturas folclóricas japonesas e personalidade vibrante no SNES dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Kendo Rage",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

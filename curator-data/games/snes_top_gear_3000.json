@@ -1,0 +1,42 @@
+{
+  "dev": "Gremlin Interactive",
+  "genre": "Racing",
+  "hook_en": "Blast across alien galaxies with jump thrusters, warp boosts, and four-player split-screen in the wild finale of Gremlin's trilogy.",
+  "hook_pt": "Acelere por galáxias alienígenas com propulsores de salto, turbos espaciais e tela dividida para quatro jogadores no capítulo final da trilogia.",
+  "id": "snes_top_gear_3000",
+  "player_en": "Beloved in Brazil and among SNES multiplayer crews for its four-player Multitap chaos, wild sci-fi upgrades, and cosmic speed.",
+  "player_pt": "Adorado no Brasil e entre grupos de amigos no SNES pela bagunça para quatro jogadores no Multitap, melhorias futuristas e velocidade cósmica.",
+  "pub": "Kemco",
+  "reception_en": "Earned praise for bold sci-fi flair, smooth DSP-4-assisted track curves, and rare four-player split-screen action, capping off Gremlin's SNES trilogy in style.",
+  "reception_pt": "Recebeu elogios pelo visual sci-fi ousado, curvas suaves auxiliadas pelo chip DSP-4 e raro modo para quatro jogadores em tela dividida, fechando a trilogia da Gremlin em grande estilo.",
+  "sources": "Libretro DB · Wikipedia (Top Gear 3000)",
+  "story_en": "Released in 1995 by Kemco (and known in Japan as The Planet's Champ: TG3000), Top Gear 3000 marked Gremlin Interactive's third and final entry in the original 16-bit trilogy. Trading Earth's highways for interplanetary circuits in the 30th century, players earn cosmic credits to outfit their hover-racers with fusion engines, jump thrusters, nuclear reactors, and magnetic weapons. Powered by a special DSP-4 coprocessor chip inside the cartridge, it also supports up to four players simultaneously via SNES Multitap.",
+  "story_pt": "Lançado em 1995 pela Kemco (e batizado no Japão de The Planet's Champ: TG3000), Top Gear 3000 foi o terceiro e último capítulo desenvolvido pela Gremlin Interactive para a trilogia original de 16 bits. Trocando as estradas da Terra por circuitos interplanetários do século XXX, os pilotos investem créditos em motores de fusão, propulsores de salto e ímãs de ultrapassagem. Equipado com o chip especial DSP-4 no cartucho, o jogo ainda suporta até quatro competidores simultâneos via Multitap.",
+  "trivia_en": "Top Gear 3000 was the only Super Nintendo cartridge ever to use Nintendo's specialized DSP-4 coprocessor chip to render branching and multi-lane track paths.",
+  "trivia_pt": "Top Gear 3000 foi o único cartucho de Super Nintendo a utilizar o chip coprocessador DSP-4 para calcular bifurcações e pistas de múltiplas faixas.",
+  "x_to_y": [
+    {
+      "game": "Top Gear 2",
+      "reason_en": "Introduced the cash-and-upgrade progression loop expanded into space by TG3000.",
+      "reason_pt": "Introduziu o sistema de prêmios e oficina que TG3000 levou para o espaço.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gear",
+      "reason_en": "The iconic 1992 earthly debut that ignited the entire 16-bit franchise.",
+      "reason_pt": "A estreia icônica de 1992 que deu origem a toda a franquia nos 16 bits.",
+      "type": "series"
+    },
+    {
+      "game": "F-Zero",
+      "reason_en": "Shares futuristic high-speed anti-gravity thrills on Super Nintendo hardware.",
+      "reason_pt": "Compartilha a emoção futurista em alta velocidade no hardware do Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Top Gear 3000",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

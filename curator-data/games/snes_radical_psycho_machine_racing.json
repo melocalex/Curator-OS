@@ -1,0 +1,36 @@
+{
+  "dev": "Silicon & Synapse",
+  "genre": "Racing",
+  "hook_en": "Customize armed buggies, lay traps for rivals, and build custom isometric circuits in Silicon & Synapse's 1991 SNES debut.",
+  "hook_pt": "Equipe buggies armados, deixe armadilhas para rivais e crie circuitos isométricos personalizados na estreia da Silicon & Synapse em 1991.",
+  "id": "snes_radical_psycho_machine_racing",
+  "player_en": "Players view it as a raw historical artifact from future Blizzard founders, notable for its track builder and cash-for-upgrades progression loop.",
+  "player_pt": "Jogadores o enxergam como um artefato histórico dos fundadores da Blizzard, marcante pelo editor de pistas e pelo sistema de dinheiro para upgrades.",
+  "pub": "Interplay",
+  "reception_en": "At release in late 1991, magazines highlighted its customization and high-res graphics while criticizing stiff steering and stuttering motion.",
+  "reception_pt": "No lançamento no fim de 1991, revistas destacaram a personalização e os gráficos nítidos, mas criticaram a direção travada e os engasgos na movimentação.",
+  "sources": "Libretro DB · Wikipedia (RPM Racing)",
+  "story_en": "Known in full as Radical Psycho Machine Racing (and shortened on shelves to RPM Racing), this November 1991 release was one of the earliest American-developed SNES titles and the very first game from Silicon & Synapse. Players race across 128 isometric stages or craft their own tracks, earning prize money to upgrade engines, tires, armor, and mines.",
+  "story_pt": "Conhecido pelo nome completo Radical Psycho Machine Racing (abreviado nas lojas para RPM Racing), este lançamento de novembro de 1991 foi um dos primeiros jogos norte-americanos de SNES e a estreia da Silicon & Synapse. Os jogadores disputam 128 fases isométricas ou criam pistas próprias, acumulando prêmios para melhorar motor, pneus, blindagem e minas.",
+  "trivia_en": "Silicon & Synapse initially struggled to get the game running smoothly in high-res SNES mode, an experience that directly shaped their far smoother follow-up, Rock n' Roll Racing.",
+  "trivia_pt": "A Silicon & Synapse enfrentou dificuldades para manter a fluidez no modo de alta resolução do SNES, aprendizado que moldou diretamente a suavidade da sequência Rock n' Roll Racing.",
+  "x_to_y": [
+    {
+      "game": "Rock n' Roll Racing",
+      "reason_en": "The direct spiritual successor from the same studio with smoother controls and rock anthems.",
+      "reason_pt": "O sucessor espiritual direto do mesmo estúdio, com controles bem mais fluidos e trilha de rock.",
+      "type": "series"
+    },
+    {
+      "game": "Micro Machines",
+      "reason_en": "Delivers chaotic top-down multiplayer racing and creative track obstacles.",
+      "reason_pt": "Entrega corridas caóticas vistas de cima e obstáculos criativos para jogar com amigos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Radical Psycho Machine Racing",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

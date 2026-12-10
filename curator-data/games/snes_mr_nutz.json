@@ -1,0 +1,42 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Action",
+  "hook_en": "Bound, tail-whip, and scamper through lush European-crafted worlds as a plucky squirrel stopping Mr. Yeti's icy plot.",
+  "hook_pt": "Salte, dê rabadas e explore mundos coloridos de estética europeia na pele de um esquilo decidido a deter o gélido plano de Mr. Yeti.",
+  "id": "snes_mr_nutz",
+  "player_en": "European retro fans fondly recall its gorgeous pastel pixel art and soothing soundtrack, even while noting punishing enemy placements and long levels.",
+  "player_pt": "Fãs europeus de jogos retrô guardam carinho pela bela pixel art em tons pastéis e trilha envolvente, mesmo com inimigos implacáveis e fases longas.",
+  "pub": "Ocean",
+  "reception_en": "Mr. Nutz earned praise in Europe and North America for its vivid 16-bit graphics, smooth animations, and cheerful charm, though critics noted its steep, old-school difficulty.",
+  "reception_pt": "Mr. Nutz recebeu elogios na Europa e na América do Norte pelos gráficos vívidos, animações suaves e carisma, ainda que críticos apontassem uma dificuldade elevada à moda antiga.",
+  "sources": "Libretro DB · Wikipedia (Mr. Nutz)",
+  "story_en": "Created by French developers Philippe Dessoly and Pierre Adane and published by Ocean Software in late 1993 (and 1994 in North America and Japan), Mr. Nutz stars a sneaker-wearing red squirrel battling Mr. Yeti. Jumping on foes, whipping his tail, and tossing acorns, Nutz traverses six bright, secret-filled worlds.",
+  "story_pt": "Criado pelos franceses Philippe Dessoly e Pierre Adane e publicado pela Ocean Software no fim de 1993 (e em 1994 na América do Norte e Japão), Mr. Nutz acompanha um esquilo de tênis enfrentando Mr. Yeti. Pulando nos rivais, dando rabadas e jogando nozes, ele atravessa seis mundos coloridos cheios de segredos.",
+  "trivia_en": "Mr. Nutz was Ocean Software's very first game published for the Sega Mega Drive in 1994, following its SNES debut.",
+  "trivia_pt": "Mr. Nutz marcou a estreia da Ocean Software como publicadora no Mega Drive em 1994, logo após o lançamento no SNES.",
+  "x_to_y": [
+    {
+      "game": "Super Mario World 2: Yoshi's Island",
+      "reason_en": "Shares storybook color palettes and expressive 16-bit platforming charm.",
+      "reason_pt": "Compartilha paletas vibrantes de livro ilustrado e carisma expressivo em plataforma 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Aero the Acro-Bat",
+      "reason_en": "Another agile 16-bit animal mascot platformer packed with tricky jumps.",
+      "reason_pt": "Outro jogo de plataforma 16 bits com mascote animal ágil e saltos exigentes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Plok",
+      "reason_en": "European-developed SNES platformer with quirky charm and vibrant art.",
+      "reason_pt": "Plataforma de desenvolvimento europeu no SNES com visual vibrante e personalidade própria.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mr Nutz",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

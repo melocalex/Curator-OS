@@ -1,0 +1,37 @@
+{
+  "dev": "Imagitec Design",
+  "genre": "Puzzle / Platform",
+  "hook_en": "Guide a tribe of inventive cavemen across treacherous prehistoric puzzles by stacking ladders, tossing spears, and inventing the wheel.",
+  "hook_pt": "Guie uma tribo de homens das cavernas por quebra-cabeças pré-históricos usando escadas humanas, lanças e até a invenção da roda.",
+  "id": "snes_the_humans",
+  "player_en": "Puzzle-platformer fans compare it fondly to Lemmings and The Lost Vikings, highlighting its quirky cooperative tribe abilities and prehistoric humor.",
+  "player_pt": "Fãs de puzzle-plataforma comparam o jogo com carinho a Lemmings e The Lost Vikings, destacando as habilidades em grupo e o humor pré-histórico.",
+  "pub": "GameTek (SNES) / Mirage Technologies (Amiga)",
+  "reception_en": "Critics praised The Humans for clever brain-teasing level design and charming personality, though some noted slower pacing and unforgiving traps compared to Lemmings.",
+  "reception_pt": "A crítica elogiou os enigmas inteligentes e a personalidade cativante de The Humans, embora alguns apontassem ritmo mais lento e armadilhas punitivas em comparação a Lemmings.",
+  "release_date": "1993",
+  "sources": "Wikipedia (The Humans (video game))",
+  "story_en": "Originally developed by Imagitec Design for the Amiga in 1992, The Humans was ported widely to home computers and consoles, arriving on the Super Nintendo via GameTek in 1993. Rather than steering one hero, players coordinate multiple tribespeople—forming human ladders, wielding torches, or carrying ropes—to guide at least one survivor onto the exit tile. Its blend of Lemmings-style problem solving with direct character control gave it a distinct identity among 16-bit puzzlers.",
+  "story_pt": "Desenvolvido originalmente pela Imagitec Design para Amiga em 1992, The Humans foi adaptado para diversos sistemas e chegou ao Super Nintendo pela GameTek em 1993. Em vez de controlar um único herói, o jogador coordena vários membros da tribo — formando escadas vivas, carregando tochas ou cordas — para levar ao menos um sobrevivente ao ponto de saída. Essa mistura de lógica estilo Lemmings com controle direto garantiu sua marca própria nos 16-bit.",
+  "trivia_en": "Each chapter unlocks new Stone Age \"inventions\" like fire, the spear, and the wheel, which immediately become tools needed to solve later stages.",
+  "trivia_pt": "Cada novo capítulo desbloqueia uma \"invenção\" da Idade da Pedra, como fogo, lança e roda, que passa a ser essencial para resolver as fases seguintes.",
+  "x_to_y": [
+    {
+      "game": "The Lost Vikings",
+      "reason_en": "Combines multi-character puzzle platforming with distinct hero skills and sharp humor.",
+      "reason_pt": "Combina plataforma com enigmas para vários personagens, habilidades únicas e ótimo humor.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Lemmings",
+      "reason_en": "Shares the puzzle challenge of guiding vulnerable little characters past lethal hazards.",
+      "reason_pt": "Compartilha o desafio de guiar pequenos personagens por perigos mortais até a saída.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "The Humans",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

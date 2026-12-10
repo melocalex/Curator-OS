@@ -1,0 +1,36 @@
+{
+  "dev": "Infogrames",
+  "genre": "Platform",
+  "hook_en": "Team up as both Asterix and Obelix to bash Romans, tackle Olympic trials, and feast on wild boar across Europe.",
+  "hook_pt": "Jogue com Asterix e Obelix para espantar romanos, encarar provas olímpicas e devorar javalis pela Europa antiga.",
+  "id": "snes_asterix_obelix",
+  "player_en": "Co-op players enjoy switching between Asterix's speed and Obelix's brute strength, though some find its tricky platforming tougher than expected.",
+  "player_pt": "Jogadores em cooperação curtem alternar entre a agilidade de Asterix e a força de Obelix, embora os saltos sejam mais exigentes que o esperado.",
+  "pub": "Infogrames",
+  "reception_en": "Well received in Europe in 1995 for vibrant comic-panel art, playful variety stages, and welcome two-player character switching.",
+  "reception_pt": "Bem recebido na Europa em 1995 pela arte vibrante fiel aos álbuns, fases variadas e a bem-vinda dupla jogável.",
+  "sources": "Libretro DB; Wikipedia (Asterix & Obelix (video game))",
+  "story_en": "Following its 1993 hit, Infogrames released Asterix & Obelix in 1995 across Super NES, DOS, and Game Boy. Taking inspiration from classic albums like Asterix in Britain and Asterix at the Olympic Games, players pick either fast-moving Asterix or powerhouse Obelix to smash through Roman camps, rugby pitches, and Egyptian ruins.",
+  "story_pt": "Dando sequência ao sucesso de 1993, a Infogrames lançou Asterix & Obelix em 1995 para Super NES, PC e Game Boy. Inspirado em álbuns clássicos como Asterix entre os Bretões e Asterix nos Jogos Olímpicos, o jogo permite escolher entre a velocidade de Asterix e a força bruta de Obelix para atravessar acampamentos romanos, campos de rúgbi e ruínas egípcias.",
+  "trivia_en": "It was later adapted to Game Boy Color in 1999 and also supported a two-player mode on home versions.",
+  "trivia_pt": "O jogo ganhou uma adaptação para Game Boy Color em 1999 e trazia suporte para partidas em dupla nos consoles e computadores.",
+  "x_to_y": [
+    {
+      "game": "Asterix (SNES)",
+      "reason_en": "The 1993 solo-Asterix predecessor with similar European comic-book charm.",
+      "reason_pt": "O antecessor de 1993 focado apenas em Asterix, com o mesmo charme dos quadrinhos.",
+      "type": "series"
+    },
+    {
+      "game": "Spirou (SNES)",
+      "reason_en": "Another lively mid-90s Franco-Belgian comic adaptation published by Infogrames.",
+      "reason_pt": "Outra adaptação animada dos quadrinhos franco-belgas publicada pela Infogrames nos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Asterix & Obelix",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

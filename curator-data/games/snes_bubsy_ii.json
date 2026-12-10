@@ -1,0 +1,36 @@
+{
+  "dev": "Accolade",
+  "genre": "Action",
+  "hook_en": "Explore themed history exhibits, shoot Nerf-style darts, and glide through eccentric worlds in Bubsy's second SNES outing.",
+  "hook_pt": "Explore exposições históricas malucas, dispare dardos e plane por mundos excêntricos na segunda aventura de Bubsy no SNES.",
+  "id": "snes_bubsy_ii",
+  "player_en": "Platformer fans appreciate that Bubsy II added health bars and hub-world freedom over the unforgiving first game, though many still find the camera and level layouts chaotic.",
+  "player_pt": "Fãs de plataforma reconhecem que Bubsy II melhorou ao trazer barra de vida e escolha de fases, embora muitos ainda achem a câmera e os mapas um pouco confusos.",
+  "pub": "Accolade",
+  "reception_en": "Contemporary reviews noted smoother difficulty and fun mini-games compared to the original Bubsy, yet felt the series still lacked Mario or Sonic's precision.",
+  "reception_pt": "Análises da época destacaram a dificuldade mais justa e os minigames divertidos frente ao primeiro Bubsy, embora faltasse a precisão de Mario ou Sonic.",
+  "sources": "Libretro DB · Wikipedia (Bubsy II)",
+  "story_en": "Released by Accolade in 1994 for SNES, Genesis, and Game Boy, Bubsy II trades linear stages for a museum hub—the Amazatorium—where players jump into Egyptian, medieval, musical, and outer-space exhibits. Equipped with a health meter, diving skills, and a projectile shooter, the chatty bobcat now chases collectible marbles and high scores across multi-layered levels.",
+  "story_pt": "Lançado pela Accolade em 1994 para SNES, Mega Drive e Game Boy, Bubsy II troca fases lineares por um museu central — o Amazatorium — com portais para mundos egípcios, medievais, musicais e espaciais. Agora com barra de energia, mergulho e arma de dardos, o lince falante caça bolinhas de gude em cenários cheios de rotas.",
+  "trivia_en": "Bubsy creator Michael Berlyn had little involvement in Bubsy II, as Accolade assigned an internal team to expand the sequel with minigames and themed portals.",
+  "trivia_pt": "Michael Berlyn, criador de Bubsy, quase não participou de Bubsy II, pois a Accolade escalou uma equipe interna para expandir a sequência com minigames e portais temáticos.",
+  "x_to_y": [
+    {
+      "game": "Bubsy in - Claws Encounters of the Furred Kind",
+      "reason_en": "The 1993 original adventure that introduced Accolade's wisecracking bobcat mascot.",
+      "reason_pt": "A estreia de 1993 que apresentou o tagarela mascote da Accolade ao mundo dos 16-bit.",
+      "type": "series"
+    },
+    {
+      "game": "Cool Spot",
+      "reason_en": "Another colorful mid-90s mascot platformer packing wide levels and hidden collectibles.",
+      "reason_pt": "Outro colorido jogo de plataforma de mascote dos anos 90 com fases amplas e muitos coletáveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Bubsy II",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

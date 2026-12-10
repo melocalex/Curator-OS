@@ -1,0 +1,42 @@
+{
+  "dev": "Disney Interactive",
+  "genre": "Action",
+  "hook_en": "Swap between suave detective Donald Duck and ninja alter-ego Cold Shadow in one of the SNES's sleekest hidden gems.",
+  "hook_pt": "Alterne entre o detetive Pato Donald e seu alter ego ninja Cold Shadow em uma das joias ocultas mais estilosas do Super Nintendo.",
+  "id": "snes_maui_mallard_in_cold_shadow",
+  "player_en": "Cult-favorite status among platformer fans, praised for gorgeous hand-drawn animation, spooky voodoo stages, and snappy ninja grappling.",
+  "player_pt": "Status cult entre fãs de plataforma, admirado pela animação feita à mão impecável, fases sombrias e o gancho ninja super ágil.",
+  "pub": "Eurocom",
+  "reception_en": "Praised for standout Disney-quality sprite animation, moody island music, and inventive ninja transformations, even if later levels spike sharply in difficulty.",
+  "reception_pt": "Elogiado pela animação digna da Disney, trilha sonora envolvente e transformações em ninja, apesar da dificuldade elevada nas fases finais.",
+  "sources": "Libretro DB · Wikipedia (Maui Mallard in Cold Shadow)",
+  "story_en": "Originally developed by Disney Interactive as Donald in Maui Mallard and ported to the SNES by Eurocom in 1996, this atmospheric platformer stars Donald Duck as a tropical private eye. Tasked with recovering the stolen Shabuhm Shabuhm idol on a haunted island, Maui wields a bug-firing blaster—or transforms into Cold Shadow, a staff-swinging ninja able to vault up walls. Vivid lighting and theatrical bosses give it unmistakable late-16-bit flair.",
+  "story_pt": "Desenvolvido originalmente pela Disney Interactive como Donald in Maui Mallard e convertido ao SNES pela Eurocom em 1996, o jogo coloca o Pato Donald no papel de um detetive particular tropical. Em busca do ídolo roubado Shabuhm Shabuhm em uma ilha assombrada, ele dispara munições especiais ou se transforma no ninja Cold Shadow, capaz de escalar paredes com seu bastão. O visual caprichado e chefes teatrais marcam o fim da era 16 bits.",
+  "trivia_en": "The Genesis version kept 'Donald' in the title in Europe and Brazil (launching in Brazil via Tectoy in 1997), while North American SNES releases dropped Donald's name to highlight the 'Cold Shadow' persona.",
+  "trivia_pt": "Nos Estados Unidos, a versão de SNES retirou o nome do Pato Donald da capa para destacar a identidade de 'Cold Shadow', enquanto no Mega Drive europeu e brasileiro ele manteve Donald no título.",
+  "x_to_y": [
+    {
+      "game": "The Magical Quest Starring Mickey Mouse",
+      "reason_en": "Shares Disney costume transformations and vibrant 16-bit platforming polish.",
+      "reason_pt": "Compartilha as transformações mágicas da Disney e o alto polimento de plataforma em 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Earthworm Jim 2",
+      "reason_en": "Matches the theatrical 16-bit animation, wild stage gimmicks, and crisp shooting-platformer flow.",
+      "reason_pt": "Combina animação teatral em 16 bits, mecânicas criativas por fase e ótimo ritmo de ação.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "QuackShot",
+      "reason_en": "Donald's earlier globe-trotting 16-bit treasure hunt featuring plunger-gun platforming.",
+      "reason_pt": "A aventura anterior de caça ao tesouro de Donald nos 16 bits com sua arma de desentupidor.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Maui Mallard in Cold Shadow",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Ukiyotei",
+  "genre": "Platform",
+  "hook_en": "Unleash necroplasmic fury as Al Simmons battles hellish foes across dark alleys to rescue thirteen kidnapped children.",
+  "hook_pt": "Liberte a fúria necroplásmica na pele de Al Simmons e enfrente forças infernais por becos sombrios para resgatar treze crianças.",
+  "id": "snes_todd_mcfarlane_s_spawn_the_video_game",
+  "player_en": "Comic fans praise its dark 90s art style and cool special moves, even if clunky platforming and Street Fighter-style inputs demand patience.",
+  "player_pt": "Fãs dos quadrinhos elogiam o visual sombrio fiel aos anos 90 e os golpes especiais, embora a movimentação dura e os comandos de luta exijam paciência.",
+  "pub": "Acclaim",
+  "reception_en": "Met with mixed reviews—praised for moody graphics and comic authenticity, yet criticized for awkward controls and stiff combat responsiveness.",
+  "reception_pt": "Recebeu críticas mistas: o clima sombrio e a fidelidade às HQs foram elogiados, mas os controles desajeitados e a resposta dura dos golpes renderam críticas.",
+  "sources": "Libretro DB · Wikipedia (Todd McFarlane's Spawn: The Video Game)",
+  "story_en": "Developed by Japanese studio Ukiyotei and published by Acclaim and Sony Electronic Publishing in late 1995 (reaching Europe in 1996), Todd McFarlane's Spawn adapts Image Comics' hit antihero for the Super Nintendo. Playing as resurrected assassin Al Simmons, players brawl and platform through gritty cityscapes and demonic realms to save thirteen children, including his daughter Cyan. Combat unusually blends beat 'em up stages with directional button inputs for Spawn's capes, chains, and magic powers.",
+  "story_pt": "Desenvolvido pelo estúdio japonês Ukiyotei e publicado pela Acclaim no fim de 1995 (chegando à Europa em 1996), Todd McFarlane's Spawn adapta o famoso anti-herói da Image Comics para o Super Nintendo. No papel do assassino ressuscitado Al Simmons, o jogador avança por becos sombrios e reinos demoníacos para salvar treze crianças, incluindo sua filha Cyan. O combate mistura pancadaria lateral com comandos direcionais de jogo de luta para disparar correntes, capa e magia necroplásmica.",
+  "trivia_en": "Developer Ukiyotei also created cult SNES action hits like Skyblazer and Hook, explaining Spawn's surprisingly lush 16-bit sprite work despite its stiff controls.",
+  "trivia_pt": "O estúdio Ukiyotei também criou jogos cult do SNES como Skyblazer e Hook, o que explica o excelente nível artístico dos sprites de Spawn apesar dos controles rígidos.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man and Venom: Maximum Carnage",
+      "reason_en": "Shares the edgy 1990s comic-book beat 'em up energy and gritty Acclaim-era flair.",
+      "reason_pt": "Compartilha a energia sombria dos quadrinhos dos anos 90 em ritmo beat 'em up.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Skyblazer",
+      "reason_en": "Showcases Ukiyotei's far tighter 16-bit action platforming craft on the SNES.",
+      "reason_pt": "Mostra o talento da própria Ukiyotei em ação e plataforma muito mais fluida no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Todd McFarlane's Spawn - The Video Game",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

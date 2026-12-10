@@ -1,0 +1,36 @@
+{
+  "dev": "Saurus",
+  "genre": "Fighting",
+  "hook_en": "More historical icons, projectile reflects, and wild Death Matches pack this sharper SNES fighting sequel.",
+  "hook_pt": "Mais ícones históricos, reflexão de projéteis e Death Matches insanos nesta sequência de luta mais afiada.",
+  "id": "snes_world_heroes_2",
+  "player_en": "Players love the expanded 14-fighter cast—adding Captain Kidd and Johnny Maximum—plus the addictive seesaw health bar in Death Match mode.",
+  "player_pt": "Jogadores adoram o elenco ampliado para 14 lutadores — com Capitão Kidd e Johnny Maximum — e a barra de vida estilo cabo de guerra no Death Match.",
+  "pub": "Takara",
+  "reception_en": "Praised over the first game for snappier responsiveness, richer character variety, and Takara's competent translation of the Neo Geo sequel.",
+  "reception_pt": "Elogiado por superar o primeiro jogo em resposta de comandos, variedade de lutadores e na boa adaptação da Takara do arcade de Neo Geo.",
+  "sources": "Libretro DB · Wikipedia (World Heroes 2)",
+  "story_en": "After ADK's 1993 arcade sequel expanded the World Heroes formula, Takara and developer Saurus brought World Heroes 2 to the Super Nintendo in 1994. Six new time-warped contenders join the original eight, including pirate Captain Kidd, football star Johnny Maximum, and kung-fu master Kim Dragon. It also adds projectile reflection and the signature seesaw-life Death Match mode where a single bar determines victory.",
+  "story_pt": "Depois que a sequência de arcade da ADK expandiu a fórmula em 1993, a Takara e o estúdio Saurus levaram World Heroes 2 ao Super Nintendo em 1994. Seis novos combatentes se juntam aos oito originais, entre eles o pirata Capitão Kidd, o astro do futebol americano Johnny Maximum e o mestre Kim Dragon. A sequência também trouxe reflexão de projéteis e o modo Death Match com barra de vida compartilhada em cabo de guerra.",
+  "trivia_en": "World Heroes 2 was the first arcade release to display the shortened \"ADK\" logo after Alpha Denshi officially rebranded.",
+  "trivia_pt": "World Heroes 2 foi o primeiro título da empresa a exibir a sigla \"ADK\" após a mudança de nome da Alpha Denshi.",
+  "x_to_y": [
+    {
+      "game": "World Heroes",
+      "reason_en": "The original 1993 SNES port that kicked off the time-traveling tournament.",
+      "reason_pt": "O primeiro port de 1993 no SNES que iniciou o torneio temporal.",
+      "type": "series"
+    },
+    {
+      "game": "Fatal Fury 2",
+      "reason_en": "Another Takara-published Neo Geo arcade fighter conversion with big colorful sprites.",
+      "reason_pt": "Outra conversão de luta do Neo Geo publicada pela Takara no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "World Heroes 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

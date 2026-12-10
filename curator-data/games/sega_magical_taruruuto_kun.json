@@ -1,0 +1,36 @@
+{
+  "dev": "Game Freak",
+  "genre": "Action / Platformer",
+  "hook_en": "Cast whimsical wand spells in a lush Japan-only anime platformer crafted by Pokémon's future creators!",
+  "hook_pt": "Lance feitiços bem-humorados neste plataforma exclusivo do Japão feito pelos futuros criadores de Pokémon!",
+  "id": "sega_magical_taruruuto_kun",
+  "player_en": "Import fans praise its bouncy animation, interactive destructible scenery, and clear early signs of Game Freak's craft.",
+  "player_pt": "Fãs de jogos importados elogiam a animação saltitante, os cenários interativos e os sinais claros do talento precoce da Game Freak.",
+  "pub": "Sega",
+  "reception_en": "Fondly regarded among retro import circles for its expressive cartoon visuals, playful physics, and polished stage design despite never leaving Japan.",
+  "reception_pt": "Querido entre fãs de importação retrô pelo visual cartunesco expressivo, física divertida e bom acabamento das fases, mesmo sem ter saído do Japão.",
+  "sources": "Libretro DB · Wikipedia (Magical Taruruto)",
+  "story_en": "Before creating Pokémon, Game Freak teamed up with Sega in 1992 to adapt Tatsuya Egawa's hit Weekly Shōnen Jump manga Magical Taruruuto-kun for the Mega Drive. Controlling the tiny round magician Taruruuto, players flick magic wand spells, lift and hurl scenery objects, and ride flying brooms through bright, comical stages.",
+  "story_pt": "Antes de criar Pokémon, a Game Freak se uniu à Sega em 1992 para adaptar o popular mangá Magical Taruruuto-kun, de Tatsuya Egawa, para o Mega Drive. No papel do pequeno mago Taruruuto, você usa sua varinha para arremessar objetos do cenário, soltar feitiços e voar em vassouras por fases coloridas e cheias de humor.",
+  "trivia_en": "Director Satoshi Tajiri and composer Junichi Masuda—later the core creative duo behind Pokémon—both worked on this 1992 Mega Drive release.",
+  "trivia_pt": "O diretor Satoshi Tajiri e o compositor Junichi Masuda — a futura dupla criativa por trás de Pokémon — trabalharam neste título de 1992 para Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "Pulseman",
+      "reason_en": "Game Freak's later, flashy 1994 Mega Drive action-platformer showcase.",
+      "reason_pt": "O espetacular jogo de ação e plataforma que a Game Freak lançou depois no Mega Drive em 1994.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Magical Hat no Buttobi Turbo! Daibouken",
+      "reason_en": "Another breezy Japan-only Mega Drive anime platformer brimming with slapstick charm.",
+      "reason_pt": "Outro plataforma de anime leve e exclusivo do Japão no Mega Drive cheio de humor visual.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Magical Taruruuto-kun",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

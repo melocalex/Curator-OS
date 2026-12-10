@@ -1,0 +1,37 @@
+{
+  "dev": "Hudson Soft / Agenda",
+  "genre": "Platform / Action",
+  "hook_en": "Go-go-Gadget hat, spring boots, and trench coat to thwart Dr. Claw's M.A.D. schemes across faithful cartoon capers.",
+  "hook_pt": "Acione o chapéu helicóptero, as molas e as engenhocas do Inspetor Bugiganga para frustrar os planos do Dr. Garra nesta aventura fiel ao desenho.",
+  "id": "snes_inspector_gadget",
+  "player_en": "Retro players cherish its spot-on cartoon animations—including Gadget losing his clothes to hit hazards—and lighthearted, approachable SNES platforming.",
+  "player_pt": "Jogadores retrô adoram as animações fiéis ao desenho — como Bugiganga ficando só de cueca ao tomar dano — e a aventura leve e divertida no SNES.",
+  "pub": "Hudson Soft",
+  "reception_en": "Critics praised Inspector Gadget for charming animation and pleasant fidelity to the animated series, though some felt the stage design was straightforward and brief.",
+  "reception_pt": "A crítica elogiou as animações carismáticas e a fidelidade ao desenho animado, embora alguns tenham achado as fases simples e curtas demais.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Inspector Gadget (video game))",
+  "story_en": "Published by Hudson Soft in late 1993—built by developers behind Hudson's SWAT Kats and An American Tail adaptations—Inspector Gadget brings the beloved bumbling cyborg detective to the Super Nintendo. Guiding Gadget through castles, trains, and Dr. Claw's hideouts to rescue Penny, players deploy iconic tools like extending limbs, suction cups, and a propeller hat. Its lively sprite work and upbeat tone captured the spirit of the 1980s cartoon far better than typical licensed games.",
+  "story_pt": "Publicado pela Hudson Soft no fim de 1993 — pela mesma equipe de adaptações como SWAT Kats —, Inspector Gadget leva o querido detetive atrapalhado ao Super Nintendo. Percorrendo castelos, trens e esconderijos do Dr. Garra para resgatar Penny, o jogador usa braços extensíveis, ventosas e o chapéu helicóptero. Os sprites expressivos e o ritmo leve capturaram com carinho o espírito do desenho dos anos 80.",
+  "trivia_en": "Instead of a normal health bar, Gadget loses his trench coat down to his polka-dot boxers when hit, echoing classic comic-strip slapstick.",
+  "trivia_pt": "Em vez de uma barra de vida comum, Bugiganga perde o sobretudo e fica só de cueca de bolinhas quando é atingido, lembrando o humor clássico dos desenhos.",
+  "x_to_y": [
+    {
+      "game": "SWAT Kats: The Radical Squadron",
+      "reason_en": "Developed by the same Hudson Soft team with crisp SNES cartoon presentation.",
+      "reason_pt": "Feito pela mesma equipe da Hudson Soft com ótima apresentação animada no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tiny Toon Adventures: Buster Busts Loose!",
+      "reason_en": "Delivers equally charming, faithful 90s Saturday-morning cartoon platforming on SNES.",
+      "reason_pt": "Entrega outro jogo de plataforma igualmente fiel e encantador de desenho animado no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Inspector Gadget",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

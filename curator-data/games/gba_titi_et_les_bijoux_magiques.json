@@ -1,0 +1,37 @@
+{
+  "dev": "Kemco",
+  "genre": "Board Game / Party",
+  "hook_en": "Roll the dice as Tweety in a whimsical Looney Tunes board-game quest to break a witch's curse.",
+  "hook_pt": "Role os dados como Piu-Piu em um divertido jogo de tabuleiro dos Looney Tunes para quebrar uma maldição mágica.",
+  "id": "gba_titi_et_les_bijoux_magiques",
+  "player_en": "Fans of light party games enjoy its colorful Looney Tunes cameos, playful minigames, and relaxed pass-and-play charm.",
+  "player_pt": "Fãs de jogos festivos curtem as aparições coloridas dos Looney Tunes, os minigames leves e o clima descontraído para jogar em grupo.",
+  "pub": "Kemco",
+  "reception_en": "Critics viewed it as a charming if simple family-friendly board game, best enjoyed in multiplayer rather than solo runs.",
+  "reception_pt": "A crítica o viu como um jogo de tabuleiro simpático e simples para toda a família, bem mais divertido no multiplayer do que sozinho.",
+  "release_date": "2001-03-21",
+  "sources": "Libretro DB · Kemco GBA Catalog (Tweety and the Magic Gems)",
+  "story_en": "Titi et les Bijoux Magiques is the French release title for Kemco's Tweety and the Magic Gems (2001), a Japanese and European Game Boy Advance launch-window title. Players guide Tweety across themed boards in search of five scattered magic jewels, triggering Looney Tunes minigames and dodging Sylvester's traps along the way.",
+  "story_pt": "Titi et les Bijoux Magiques é o título francês de Tweety and the Magic Gems (2001), lançamento da Kemco próximo à estreia do Game Boy Advance no Japão e na Europa. Os jogadores guiam Piu-Piu por tabuleiros temáticos em busca de cinco joias mágicas perdidas, ativando minigames dos Looney Tunes e escapando das armadilhas do Frajola.",
+  "trivia_en": "In France, Tweety Bird is famously localized as \"Titi,\" giving this Kemco board-game adventure its distinctive French title.",
+  "trivia_pt": "Na França, o personagem Piu-Piu (Tweety) é conhecido localmente como \"Titi\", o que deu origem ao título francês desta aventura de tabuleiro da Kemco.",
+  "x_to_y": [
+    {
+      "game": "Mario Party Advance",
+      "reason_en": "Single-cartridge portable board-game adventure packed with bite-sized minigames.",
+      "reason_pt": "Aventura portátil de tabuleiro cheia de minigames rápidos no Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bugs Bunny: Crazy Castle 3",
+      "reason_en": "Kemco's long-running handheld Looney Tunes puzzle-action lineage.",
+      "reason_pt": "A clássica linhagem portátil da Kemco com os personagens dos Looney Tunes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Titi et les Bijoux Magiques",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Adventure",
+  "hook_en": "Explore sunny vacation spots and breezy minigames in a 1994 Software Creations Barbie title that surfaced through preserved prototypes.",
+  "hook_pt": "Explore destinos de férias e minigames leves neste jogo da Barbie feito pela Software Creations em 1994 e preservado via protótipo.",
+  "id": "snes_barbie_vacation_adventure",
+  "player_en": "Preservationists value its clean Tim Follin-era Software Creations presentation, noting how complete the unreleased 1994 build feels.",
+  "player_pt": "Preservacionistas destacam o capricho visual típico da Software Creations, notando como o protótipo de 1994 parece praticamente finalizado.",
+  "pub": "HiTech Software",
+  "reception_en": "Cancelled prior to retail launch in 1994, leaving the game unreviewed at the time until prototype dumps surfaced online years later.",
+  "reception_pt": "Cancelado antes de chegar às lojas em 1994, não teve análises na época e só pôde ser conferido anos depois com o resgate de protótipos.",
+  "sources": "Libretro DB; SNES prototype preservation archives",
+  "story_en": "Developed by acclaimed British studio Software Creations for Hi Tech Expressions around 1994, Barbie Vacation Adventure sent Barbie on a cross-country trip packing clothes and playing themed minigames. Though finished enough to appear in previews, both the Super NES and Genesis versions were shelved before commercial release.",
+  "story_pt": "Desenvolvido pelo renomado estúdio britânico Software Creations para a Hi Tech Expressions por volta de 1994, Barbie Vacation Adventure levava a personagem para uma viagem repleta de malas e minigames temáticos. Apesar de aparecer em prévias da época, as versões de Super NES e Mega Drive foram engavetadas antes do lançamento.",
+  "trivia_en": "Software Creations also developed classics like Plok and Solstice, lending surprisingly polished pixel art to this cancelled licensed project.",
+  "trivia_pt": "A Software Creations também criou clássicos como Plok e Solstice, imprimindo uma pixel art surpreendentemente polida a esse projeto cancelado.",
+  "x_to_y": [
+    {
+      "game": "Barbie: Super Model",
+      "reason_en": "The 1993 predecessor that did reach SNES retail shelves.",
+      "reason_pt": "O antecessor de 1993 que chegou oficialmente às lojas no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Plok",
+      "reason_en": "Showcases Software Creations' vibrant 16-bit art style in a full commercial SNES release.",
+      "reason_pt": "Exibe o estilo artístico vibrante da Software Creations em um lançamento completo de SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Barbie Vacation Adventure",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

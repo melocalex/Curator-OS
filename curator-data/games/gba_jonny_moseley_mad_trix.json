@@ -1,0 +1,36 @@
+{
+  "dev": "GFX Construction",
+  "genre": "Sports",
+  "hook_en": "Hit massive powder ramps and nail gravity-defying flips with Olympic freeskier Jonny Moseley!",
+  "hook_pt": "Salte em rampas gigantes de neve e acerte manobras aéreas radicais com o esquiador olímpico Jonny Moseley!",
+  "id": "gba_jonny_moseley_mad_trix",
+  "player_en": "Retro extreme-sports fans enjoy its snappy trick buttons and quick downhill arcade runs.",
+  "player_pt": "Fãs de esportes radicais retrô curtem a resposta rápida dos botões de manobra e as descidas curtas no estilo arcade.",
+  "pub": "The 3DO Company",
+  "reception_en": "Received mixed reviews on handheld and console alike, though its fast-paced trick focus earned fans among SSX and Tony Hawk players.",
+  "reception_pt": "Teve recepção mista nos portáteis e consoles, embora o foco veloz em manobras tenha agradado fãs de SSX e Tony Hawk.",
+  "sources": "Libretro DB · Wikipedia (Jonny Moseley Mad Trix)",
+  "story_en": "Published by The 3DO Company and developed for Game Boy Advance by GFX Construction, Jonny Moseley Mad Trix cashed in on the early-2000s extreme-sports boom. Bearing the likeness of Nagano 1998 Olympic champion Jonny Moseley, it tasks players with carving slopes, hitting rails, and chaining freestyle grabs for high scores.",
+  "story_pt": "Publicado pela The 3DO Company e desenvolvido para Game Boy Advance pela GFX Construction, Jonny Moseley Mad Trix surfou na febre dos esportes radicais do início dos anos 2000. Com o nome do campeão olímpico de Nagano 1998 Jonny Moseley, desafia o jogador a deslizar por encostas, corrimãos e encadear manobras aéreas por recordes.",
+  "trivia_en": "The game launched alongside a PlayStation 2 version developed internally at 3DO, while GFX Construction adapted the downhill trick action for GBA.",
+  "trivia_pt": "O jogo saiu junto com uma versão de PlayStation 2 feita internamente pela 3DO, enquanto a GFX Construction adaptou a ação das pistas para o GBA.",
+  "x_to_y": [
+    {
+      "game": "Tony Hawk's Pro Skater 2 (GBA)",
+      "reason_en": "The gold standard of GBA extreme-sports trick chaining and high-score runs.",
+      "reason_pt": "A referência máxima em combos de manobras e recordes nos esportes radicais do GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Disney Sports: Snowboarding",
+      "reason_en": "Another downhill GBA snow-trick title offering colorful arcade slope action.",
+      "reason_pt": "Outro título de manobras na neve no GBA com visual colorido e ação arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Jonny Moseley Mad Trix",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

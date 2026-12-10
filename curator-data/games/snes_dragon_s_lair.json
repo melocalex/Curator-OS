@@ -1,0 +1,37 @@
+{
+  "dev": "MotiveTime",
+  "genre": "Action",
+  "hook_en": "Guide Dirk the Daring through trap-laden castle corridors in a brutal 16-bit action-platformer reimagining of the arcade classic.",
+  "hook_pt": "Guie Dirk the Daring por corredores cheios de armadilhas nesta releitura implacável em plataforma 16 bits do clássico dos fliperamas.",
+  "id": "snes_dragon_s_lair",
+  "player_en": "Notorious among retro players for its punishing difficulty and tricky controls, yet remembered fondly for its lush fantasy sprites and atmospheric castle.",
+  "player_pt": "Famoso entre jogadores retrô pela dificuldade punitiva e controles exigentes, mas lembrado com carinho pelos sprites caprichados e clima de castelo.",
+  "pub": "Data East",
+  "reception_en": "Critics admired the detailed graphics and music while heavily penalizing its unforgiving hazards, awkward jumps, and steep trial-and-error gameplay.",
+  "reception_pt": "A crítica elogiou os gráficos detalhados e a trilha sonora, mas criticou duramente as armadilhas implacáveis, os saltos imprecisos e a tentativa e erro constante.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Dragon's Lair)",
+  "story_en": "Inspired by Rick Dyer and Don Bluth's famous 1983 laserdisc arcade hit, the SNES edition published by Data East rebuilt Dirk the Daring's quest from scratch as a traditional side-scrolling action-platformer. Armed with throwing daggers and shields, players battle Singe's enchanted castle monsters, pitfalls, and Lizard Kings on a perilous mission to rescue Princess Daphne.",
+  "story_pt": "Inspirada no famoso sucesso de laserdisc de 1983 criado por Rick Dyer e Don Bluth, a edição de SNES publicada pela Data East reconstruiu a jornada de Dirk the Daring do zero como um jogo tradicional de ação e plataforma lateral. Equipado com adagas e escudos, o herói enfrenta monstros e armadilhas no castelo encantado de Singe para resgatar a Princesa Daphne.",
+  "trivia_en": "Instead of full-motion video quick-time events like the arcade original, this 16-bit version shares its platforming design with the earlier NES adaptation.",
+  "trivia_pt": "Em vez das sequências de vídeo interativo do fliperama original, esta versão de 16 bits segue uma proposta de plataforma tradicional herdada da adaptação anterior de NES.",
+  "x_to_y": [
+    {
+      "game": "Dragon's Magic",
+      "reason_en": "The Japanese Super Famicom release of Data East's 16-bit Dragon's Lair platformer.",
+      "reason_pt": "O lançamento japonês para Super Famicom da versão de plataforma de Dragon's Lair da Data East.",
+      "type": "series"
+    },
+    {
+      "game": "Super Ghouls 'n Ghosts",
+      "reason_en": "Offers similarly unforgiving knightly platforming through haunted castles with tighter controls.",
+      "reason_pt": "Oferece desafio igualmente implacável de cavaleiros em castelos assombrados, porém com controles mais precisos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Dragon's Lair",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

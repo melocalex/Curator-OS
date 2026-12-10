@@ -1,0 +1,37 @@
+{
+  "dev": "Saffire",
+  "genre": "Action",
+  "hook_en": "Harness elemental Toa masks and save the island of Mata Nui in the very first Bionicle video game adventure.",
+  "hook_pt": "Domine as máscaras elementais dos Toa e salve a ilha de Mata Nui na primeira aventura eletrônica da linha Bionicle.",
+  "id": "gba_lego_bionicle",
+  "player_en": "Bionicle fans cherish it as an early lore artifact from the 2001 Mata Nui storyline, even if its isometric platforming feels stiff.",
+  "player_pt": "Fãs de Bionicle valorizam o jogo como relíquia do início da mitologia de Mata Nui em 2001, apesar da jogabilidade isométrica travada.",
+  "pub": "Lego Media",
+  "reception_en": "Received lukewarm reviews at launch for awkward isometric controls and repetitive fetch quests, though young Bionicle fans appreciated the story ties.",
+  "reception_pt": "Recebeu notas mornas no lançamento devido aos controles isométricos imprecisos e missões repetitivas, ainda que tenha agradado aos fãs da linha.",
+  "release_date": "2001-10-03",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Saffire and published by Lego Media in late 2001, LEGO Bionicle (also known as Bionicle: Quest for the Toa or Tales of the Tohunga) serves as a direct prequel to the toy line's opening saga. Players guide Takua across Mata Nui's villages, collecting Kanohi masks, clearing isometric platform challenges, and competing in Koli matches to summon the Toa heroes.",
+  "story_pt": "Desenvolvido pela Saffire e publicado pela Lego Media no fim de 2001, LEGO Bionicle (também conhecido como Quest for the Toa) funciona como prelúdio direto da saga inaugural dos bonecos. Os jogadores guiam Takua pelas vilas de Mata Nui, reunindo máscaras Kanohi e encarando desafios isométricos para despertar os heróis Toa.",
+  "trivia_en": "Shortly after release, Lego changed the tribe name from 'Tohunga' to 'Matoran' following cultural objections from Maori communities in New Zealand, making early 'Tales of the Tohunga' packaging a collector curiosity.",
+  "trivia_pt": "Logo após o lançamento, a Lego trocou o nome da tribo de 'Tohunga' para 'Matoran' após questionamentos culturais da comunidade Maori, tornando as cópias iniciais curiosidades de coleção.",
+  "x_to_y": [
+    {
+      "game": "Bionicle: Matoran Adventures",
+      "reason_en": "Follow-up GBA platformer shifting from isometric quests to classic 2D stages.",
+      "reason_pt": "Jogo seguinte de GBA que troca a visão isométrica por fases 2D tradicionais.",
+      "type": "series"
+    },
+    {
+      "game": "Bionicle: Maze of Shadows",
+      "reason_en": "Surprising turn-based GBA RPG set in the Bionicle universe.",
+      "reason_pt": "Surpreendente RPG por turnos no GBA ambientado no universo Bionicle.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "LEGO Bionicle",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

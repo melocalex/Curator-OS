@@ -1,0 +1,37 @@
+{
+  "dev": "Takara",
+  "genre": "Fighting",
+  "hook_en": "Take Terry Bogard into Southtown's two-lane streets and topple crime boss Geese Howard in SNK's fighting pioneer.",
+  "hook_pt": "Leve Terry Bogard às ruas de dois planos de Southtown e derrube o chefão Geese Howard no pioneiro da SNK.",
+  "id": "snes_fatal_fury",
+  "player_en": "Retro fans respect its historic role launching SNK's fighting legacy, though the SNES port feels noticeably stiff next to later entries.",
+  "player_pt": "Fãs retrô respeitam seu papel histórico ao iniciar o legado de luta da SNK, embora o porte de SNES pareça rígido frente às sequências.",
+  "pub": "SNK",
+  "reception_en": "Critics applauded the ambition of bringing Neo Geo's signature two-plane brawler home in 1992, while noting trimmed animations and stiff controls.",
+  "reception_pt": "A crítica elogiou a ambição de levar a luta em dois planos do Neo Geo para casa em 1992, mas apontou animações cortadas e controles duros.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Fatal Fury: King of Fighters)",
+  "story_en": "Originally created by SNK for the Neo Geo in 1991 under Street Fighter co-creator Takashi Nishiyama, Fatal Fury (Garou Densetsu) introduced Terry Bogard, Andy Bogard, and Joe Higashi on their quest to avenge their father against Geese Howard. Takara's 1992 SNES port preserved the signature foreground-background lane shifting and fierce tournament bosses.",
+  "story_pt": "Criado originalmente pela SNK para Neo Geo em 1991 sob direção de Takashi Nishiyama, cocriador de Street Fighter, Fatal Fury (Garou Densetsu) apresentou Terry Bogard, Andy Bogard e Joe Higashi em busca de vingança contra Geese Howard. A versão de SNES da Takara em 1992 manteve a troca de planos na arena e os chefes marcantes.",
+  "trivia_en": "In arcade mode, only Terry, Andy, and Joe are playable by default—a quirk born from SNK's original vision of a cooperative street-fighting successor.",
+  "trivia_pt": "No modo principal, apenas Terry, Andy e Joe são selecionáveis inicialmente, herança da ideia original da SNK de criar um jogo cooperativo de luta de rua.",
+  "x_to_y": [
+    {
+      "game": "Fatal Fury 2",
+      "reason_en": "Greatly expands the playable roster and sharpens controls on SNES.",
+      "reason_pt": "Amplia muito o elenco jogável e melhora bastante os controles no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Art of Fighting",
+      "reason_en": "SNK's fellow Southtown Neo Geo fighting series ported to SNES by Takara.",
+      "reason_pt": "Outra série de luta da SNK ambientada em Southtown e trazida ao SNES pela Takara.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Fatal Fury",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

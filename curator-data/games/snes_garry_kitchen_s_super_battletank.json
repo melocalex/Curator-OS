@@ -1,0 +1,43 @@
+{
+  "dev": "Absolute Entertainment",
+  "genre": "Action / Simulation",
+  "hook_en": "Command an M1A1 Abrams tank from the gunner's seat and fight across Desert Storm battlefields in first-person 16-bit action.",
+  "hook_pt": "Assuma a mira de um tanque M1A1 Abrams e combata pelos campos da Tempestade no Deserto em ação em primeira pessoa 16-bit.",
+  "id": "snes_garry_kitchen_s_super_battletank",
+  "player_en": "Tank-sim fans enjoy juggling thermal scopes, smoke screens, and map waypoints while blasting enemy armor on the horizon.",
+  "player_pt": "Fãs de simuladores de tanque curtem alternar entre visão térmica, cortinas de fumaça e rotas no mapa enquanto abatem blindados no horizonte.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "Critics praised its immersive cockpit HUD, atmospheric desert sound design, and accessible blend of strategy map and first-person tank gunnery.",
+  "reception_pt": "A crítica elogiou o painel imersivo da cabine, o design sonoro do deserto e a mistura acessível entre mapa tático e artilharia em primeira pessoa.",
+  "release_date": "1992-06",
+  "sources": "Libretro DB · Wikipedia (Super Battletank)",
+  "story_en": "Designed by Activision co-founder Garry Kitchen and released by Absolute Entertainment in 1992, Super Battletank puts you inside an M1A1 Abrams rolling through Operation Desert Storm. Between switching shells, monitoring fuel and armor, and navigating a tactical grid map, players engage enemy tanks, Scud launchers, and choppers from a pseudo-3D turret view.",
+  "story_pt": "Projetado por Garry Kitchen — cofundador da Activision — e lançado pela Absolute Entertainment em 1992, Super Battletank coloca você dentro de um M1A1 Abrams durante a Operação Tempestade no Deserto. Entre trocas de munição, controle de combustível e navegação em mapa tático, você enfrenta tanques, lançadores Scud e helicópteros numa visão pseudo-3D da torre.",
+  "trivia_en": "Its follow-up, Super Battletank 2, arrived in 1994 with expanded missions, night vision combat, and even smoother pseudo-3D scaling.",
+  "trivia_pt": "Sua continuação, Super Battletank 2, chegou em 1994 com missões ampliadas, combate com visão noturna e escala pseudo-3D ainda mais fluida.",
+  "x_to_y": [
+    {
+      "game": "Garry Kitchen's Super Battletank: War in the Gulf",
+      "reason_en": "The North American full-titled edition of the same 1992 M1A1 Abrams tank simulator.",
+      "reason_pt": "A edição norte-americana com título completo do mesmo simulador de tanque M1A1 Abrams de 1992.",
+      "type": "series"
+    },
+    {
+      "game": "MechWarrior",
+      "reason_en": "Another tactical SNES first-person cockpit shooter balancing heat, radar, and heavy firepower.",
+      "reason_pt": "Outro jogo tático de cabine em primeira pessoa no SNES que equilibra calor, radar e poder de fogo pesado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Turn and Burn: No-Fly Zone",
+      "reason_en": "Absolute Entertainment's intense first-person jet-fighter cockpit sim on the same console.",
+      "reason_pt": "O intenso simulador de cabine de caça da própria Absolute Entertainment no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Garry Kitchen's Super Battletank",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "A.I. Co., Ltd. / Hudson Soft",
+  "genre": "Platform",
+  "hook_en": "Bonk brings his oversized prehistoric noggin to Europe in a vibrant 16-bit platformer packed with goofy transformations.",
+  "hook_pt": "O carismático homem das cavernas traz sua cabeçada pré-histórica à Europa em um plataforma colorido repleto de transformações malucas.",
+  "id": "snes_super_b_c_kid",
+  "player_en": "PAL collectors treasure it as a cheerful showcase of Hudson's mascot beyond the PC Engine, praised for its playful bonus rooms and crisp sprites.",
+  "player_pt": "Colecionadores da região PAL valorizam o título por levar o mascote da Hudson para além do PC Engine, destacando as salas bônus criativas e os sprites vibrantes.",
+  "pub": "Hudson Soft",
+  "reception_en": "European press praised its bright cartoon presentation and responsive headbutt combat, though some noted its forgiving difficulty compared to peers.",
+  "reception_pt": "A imprensa europeia elogiou o visual cartunesco e o combate divertido com cabeçadas, ainda que alguns críticos tenham achado a dificuldade mais branda que a dos concorrentes.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Super B.C. Kid is the European release title for Super Bonk, following the naming convention established when PC Kid was localized as B.C. Kid in PAL territories. Developed by A.I. Co., Ltd. for Hudson Soft, it sends the stone-age hero through whimsical prehistoric and modern stages using mid-air headbutts and meat-powered transformations.",
+  "story_pt": "Super B.C. Kid é o título europeu de Super Bonk, seguindo a tradição da região PAL iniciada com o primeiro B.C. Kid. Desenvolvido pela A.I. Co., Ltd. para a Hudson Soft, o jogo leva o herói pré-histórico por fases surreais que misturam dinossauros e cenários modernos, usando cabeçadas aéreas e transformações ativadas por pedaços de carne.",
+  "trivia_en": "In Japan the game was called Super Genjin, while North America received it as Super Bonk—giving the same 16-bit adventure three distinct regional titles.",
+  "trivia_pt": "No Japão o jogo saiu como Super Genjin e na América do Norte como Super Bonk, fazendo com que a mesma aventura de 16 bits tivesse três nomes diferentes pelo mundo.",
+  "x_to_y": [
+    {
+      "game": "Super Bonk",
+      "reason_en": "The North American counterpart of the exact same prehistoric platformer with identical core gameplay.",
+      "reason_pt": "A versão norte-americana do mesmo jogo de plataforma pré-histórico, com jogabilidade idêntica.",
+      "type": "series"
+    },
+    {
+      "game": "Joe & Mac",
+      "reason_en": "Another beloved SNES caveman platformer full of dinosaurs, humor, and arcade charm.",
+      "reason_pt": "Outro clássico de homens das cavernas no SNES cheio de dinossauros, humor e espírito arcade.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super B.C. Kid",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

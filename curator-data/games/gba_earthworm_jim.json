@@ -1,0 +1,37 @@
+{
+  "dev": "Shiny Entertainment / Game Titan",
+  "genre": "Platform / Run and gun",
+  "hook_en": "Whip foes, launch cows, and blast bizarre alien bosses as a super-suited worm in Shiny's wacky 90s classic on GBA.",
+  "hook_pt": "Dê chicotadas, lance vacas e enfrente chefes bizarros como uma minhoca superpoderosa no clássico maluco da Shiny no GBA.",
+  "id": "gba_earthworm_jim",
+  "player_en": "While fans love Earthworm Jim's surreal humor and Doug TenNapel's art, GBA players often note the 2001 port's stiffer controls and compressed audio compared to 16-bit originals.",
+  "player_pt": "Embora fãs amem o humor surreal e a arte de Doug TenNapel, jogadores de GBA apontam controles mais rígidos e áudio comprimido no port de 2001 frente aos originais de 16 bits.",
+  "pub": "THQ / Majesco",
+  "reception_en": "The 1994 original earned widespread acclaim for animation and comedy, whereas the 2001 Game Boy Advance port received mixed marks for rough screen scaling and sound.",
+  "reception_pt": "O original de 1994 conquistou aclamação pela animação e comédia, enquanto o port de Game Boy Advance de 2001 teve recepção mista por cortes de tela e áudio inferior.",
+  "release_date": "2001-06-11",
+  "sources": "Libretro DB · Wikipedia (Earthworm Jim (video game)) · Wikipedia PT",
+  "story_en": "Originally crafted by Shiny Entertainment for Sega Genesis and SNES in 1994, Earthworm Jim follows an ordinary worm supercharged by an ultra-high-tech cybernetic suit. Brought to Game Boy Advance in 2001, it preserves Jim's absurd slapstick stages—from Junkyard to Heck—alongside whip-swinging and blaster action.",
+  "story_pt": "Criado originalmente pela Shiny Entertainment para Mega Drive e Super Nintendo em 1994, Earthworm Jim acompanha uma minhoca comum fortalecida por uma armadura espacial cibernética. Levado ao Game Boy Advance em 2001, o título mantém as fases surreais — do lixão ao inferno — com chicotadas e tiros frenéticos.",
+  "trivia_en": "Playable boss Queen Slug-for-a-Butt, cow launching, and Tommy Tallarico's wacky soundtrack turned Earthworm Jim into an instant 1990s mascot icon.",
+  "trivia_pt": "O lançamento de vacas, chefes surreais como a Rainha Lesma e a trilha irreverente de Tommy Tallarico transformaram Earthworm Jim em um ícone instantâneo dos anos 90.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim 2",
+      "reason_en": "Even wilder sequel introducing Snott, accordion levels, and quiz-show absurdity.",
+      "reason_pt": "Sequência ainda mais maluca com Snott, fases de sanfona e perguntas absurdas.",
+      "type": "series"
+    },
+    {
+      "game": "Rayman Advance",
+      "reason_en": "Colorful mid-90s mascot platformer featuring expressive animation on GBA.",
+      "reason_pt": "Plataforma colorido de mascote dos anos 90 com animação expressiva no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Earthworm Jim",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

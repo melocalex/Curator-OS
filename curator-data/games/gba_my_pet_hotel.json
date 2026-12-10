@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Simulation",
+  "hook_en": "Run a bustling boarding resort for dogs, cats, and small critters while keeping every furry guest happy.",
+  "hook_pt": "Administre um hotel animado para cães, gatos e pequenos bichinhos, mantendo cada hóspede peludo feliz.",
+  "id": "gba_my_pet_hotel",
+  "player_en": "Nostalgic handheld fans enjoy its straightforward daily chores, colorful 2D sprites, and stress-free progression system.",
+  "player_pt": "Fãs nostálgicos curtem as tarefas diárias descomplicadas, os sprites coloridos em 2D e a progressão livre de estresse.",
+  "pub": "",
+  "reception_en": "Received modestly as a niche casual simulator tailored to younger players rather than hardcore strategy fans.",
+  "reception_pt": "Recebido de forma discreta como um simulador casual de nicho, feito sob medida para o público mais jovem.",
+  "sources": "Retro Archive Catalog",
+  "story_en": "Originating from the German-led pet-simulation boom of the 2000s, My Pet Hotel tasks players with running a cozy animal boarding house on the GBA. You feed, groom, and entertain visiting pets while expanding rooms and earning trust from pet owners.",
+  "story_pt": "Nascido durante o boom dos simuladores alemães de mascotes nos anos 2000, My Pet Hotel desafia o jogador a gerenciar uma pousada para animais no GBA. Você alimenta, escova e entretém os hóspedes enquanto amplia os quartos e conquista a confiança dos tutores.",
+  "trivia_en": "The franchise gained enough traction across Europe and portable consoles to spawn multiple sequels on handheld systems.",
+  "trivia_pt": "A série conquistou público suficiente na Europa e em portáteis para gerar diversas continuações nos consoles de bolso.",
+  "x_to_y": [
+    {
+      "game": "My African Animal Center",
+      "reason_en": "Similar pet-care management loop with wildlife instead of house pets.",
+      "reason_pt": "Ciclo parecido de gerenciamento e cuidados, trocando pets domésticos pela fauna selvagem.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Hamtaro: Ham-Ham Heartbreak",
+      "reason_en": "Delivers charming handheld animal character interactions with lots of personality.",
+      "reason_pt": "Entrega interações encantadoras com bichinhos carismáticos no portátil.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "My pet hotel",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

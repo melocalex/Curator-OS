@@ -1,0 +1,37 @@
+{
+  "dev": "Codemasters",
+  "genre": "Racing",
+  "hook_en": "Fire weapons and outmaneuver rival toy racers across vibrant Game Boy Color tabletops in this energetic handheld Micro Machines entry.",
+  "hook_pt": "Dispare armas e supere rivais em mesas coloridas do Game Boy Color nesta edição vibrante de Micro Machines.",
+  "id": "gb_micro_machines_v3",
+  "player_en": "Players appreciate the colorful tabletop circuits and chaotic weapon pickups, noting it smartly sticks to 2D top-down speed on GBC.",
+  "player_pt": "Jogadores apreciam os circuitos coloridos sobre mesas e os itens caóticos de ataque, destacando a escolha acertada da visão 2D veloz no GBC.",
+  "pub": "THQ",
+  "reception_en": "Viewed favorably as a fun, chaotic handheld adaptation that retained Micro Machines' arcade spirit even without the PlayStation edition's 3D graphics.",
+  "reception_pt": "Avaliado positivamente como uma adaptação portátil divertida e caótica que preservou o espírito arcade de Micro Machines mesmo em 2D.",
+  "release_date": "2000-11-01",
+  "sources": "Wikipedia (Micro Machines V3)",
+  "story_en": "While Micro Machines V3 debuted in full 3D on PlayStation in 1997, the 2000 Game Boy Color edition adapted the chaos back into vibrant 2D top-down racing. Featuring kitchen counters, science labs, and garden tracks alongside weapon power-ups, it let portable players battle across dozens of miniature courses.",
+  "story_pt": "Embora Micro Machines V3 tenha estreado em 3D no PlayStation em 1997, a edição de 2000 para Game Boy Color adaptou o caos de volta para corridas 2D vibrantes com visão superior. Trazendo bancadas de cozinha, laboratórios e jardins com armas e armadilhas, ofereceu dezenas de pistas em miniatura no portátil.",
+  "trivia_en": "Unlike the 3D PlayStation, PC, and N64 versions, the Game Boy Color release was built in 2D to preserve smooth scrolling speed on 8-bit hardware.",
+  "trivia_pt": "Ao contrário das edições 3D de PlayStation, PC e Nintendo 64, a versão de Game Boy Color foi feita em 2D para manter a fluidez da corrida no hardware de 8 bits.",
+  "x_to_y": [
+    {
+      "game": "Micro Machines",
+      "reason_en": "The original monochrome Game Boy miniature racer that started the portable line.",
+      "reason_pt": "O antecessor monocromático no Game Boy que iniciou a linha portátil de corridas em miniatura.",
+      "type": "series"
+    },
+    {
+      "game": "LEGO Racers",
+      "reason_en": "Combines toy-themed overhead racing with playful track power-ups on GBC.",
+      "reason_pt": "Combina corridas de brinquedos em visão superior com poderes divertidos no GBC.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Micro Machines V3",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy",
+  "hook_en": "Forge alliances, manage provinces, and command legendary generals across fractured Han-era China in Koei's 16-bit strategy staple.",
+  "hook_pt": "Firme alianças, administre províncias e comande generais lendários na China fragmentada neste pilar estratégico da Koei em 16-bit.",
+  "id": "snes_romance_of_the_three_kingdoms_ii",
+  "player_en": "Grand-strategy veterans respect it as the accessible 16-bit gateway to Koei's historical series, praised for brisker pacing than later, denser entries.",
+  "player_pt": "Veteranos da grande estratégia o respeitam como a porta de entrada acessível da série histórica da Koei em 16-bit, elogiado pelo ritmo mais ágil que capítulos posteriores.",
+  "pub": "Koei",
+  "reception_en": "Strategy critics applauded its deep diplomacy, one-on-one officer duels, and replayability on SNES, even if its menu-heavy interface demanded patience.",
+  "reception_pt": "Críticos de estratégia aplaudiram a diplomacia profunda, os duelos individuais entre oficiais e o fator replay no SNES, apesar da interface pesada em menus exigir paciência.",
+  "sources": "Libretro DB",
+  "story_en": "Bringing Koei's beloved historical strategy franchise to the Super NES in 1992, Romance of the Three Kingdoms II adapts Luo Guanzhong's epic 14th-century novel. Players choose warlords like Cao Cao, Liu Bei, or Sun Quan, balancing agriculture, espionage, diplomacy, and hex-based battlefield tactics to unite China's 41 provinces.",
+  "story_pt": "Levando a consagrada franquia histórica da Koei ao Super NES em 1992, Romance of the Three Kingdoms II adapta o clássico romance épico de Luo Guanzhong. Escolhendo líderes como Cao Cao, Liu Bei ou Sun Quan, o jogador equilibra agricultura, espionagem, diplomacia e batalhas táticas em hexágonos para unificar as 41 províncias chinesas.",
+  "trivia_en": "Players could create their own custom warlords and duel rival commanders one-on-one before or during large-scale provincial sieges.",
+  "trivia_pt": "O jogo já permitia criar líderes personalizados e travar duelos individuais entre comandantes antes ou durante cercos em larga escala.",
+  "x_to_y": [
+    {
+      "game": "Romance of the Three Kingdoms III - Dragon of Destiny",
+      "reason_en": "Expands the 16-bit saga with deeper city geography, naval tactics, and more officers.",
+      "reason_pt": "Expande a saga em 16-bit com geografia urbana detalhada, combates navais e mais oficiais.",
+      "type": "series"
+    },
+    {
+      "game": "Genghis Khan II: Clan of the Gray Wolf",
+      "reason_en": "Applies Koei's classic SNES diplomacy and conquest loop to the Mongol Empire.",
+      "reason_pt": "Aplica a fórmula clássica de diplomacia e conquista da Koei no SNES ao Império Mongol.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Romance of the Three Kingdoms II",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Sports",
+  "hook_en": "Grab your controller for the Atlanta '96 Games across ten classic track, field, and target events built for multiplayer sprints.",
+  "hook_pt": "Prepare o controle para os Jogos de Atlanta 96 em dez provas clássicas de pista, campo e tiro pensadas para disputas multiplayer.",
+  "id": "snes_olympic_summer_games",
+  "player_en": "Remembered primarily as a late-era SNES party novelty where rapid button tapping tests thumbs and friendships alike.",
+  "player_pt": "Lembrado sobretudo como uma curiosidade tardia de festa no SNES, em que apertar botões em alta velocidade testa polegares e amizades.",
+  "pub": "Black Pearl Software",
+  "reception_en": "Met with tepid reviews upon launch in 1996, as critics found its familiar button-mashing mechanics dated on 16-bit hardware.",
+  "reception_pt": "Teve recepção morna no lançamento em 1996, pois críticos consideraram a fórmula de apertar botões rapidamente já datada nos 16 bits.",
+  "sources": "Libretro DB · Wikipedia (Olympic Summer Games (video game))",
+  "story_en": "Developed by Tiertex Design Studios and published by Black Pearl Software in 1996, Olympic Summer Games serves as the official licensed game of the Atlanta Summer Olympics. Following earlier 16-bit entries like Olympic Gold, it lets up to four players compete across ten disciplines including the 100m dash, hurdles, javelin, pole vault, skeet shooting, and archery. Classic rhythmic tapping and well-timed release meters decide who takes home gold.",
+  "story_pt": "Desenvolvido pela Tiertex Design Studios e publicado pela Black Pearl Software em 1996, Olympic Summer Games é o jogo oficial licenciado das Olimpíadas de Verão de Atlanta. Dando sequência a títulos anteriores como Olympic Gold, permite que até quatro jogadores disputem dez modalidades, incluindo 100 metros rasos, barreiras, dardo, salto com vara, tiro ao prato e arco e flecha. Batidas rítmicas nos botões e barras de tempo definem quem leva o ouro.",
+  "trivia_en": "This was the final official Olympic-licensed video game released for the fourth-generation 16-bit consoles and the original Game Boy.",
+  "trivia_pt": "Este foi o último jogo oficial licenciado das Olimpíadas lançado para os consoles de 16 bits da quarta geração e para o Game Boy original.",
+  "x_to_y": [
+    {
+      "game": "Winter Olympic Games: Lillehammer '94",
+      "reason_en": "Earlier Tiertex-developed Olympic compilation bringing cold-weather events to the SNES.",
+      "reason_pt": "Coletânea olímpica anterior da Tiertex levando modalidades de inverno ao SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Tiny Toon Adventures: Wacky Sports Challenge",
+      "reason_en": "Trades realistic Olympic events for playful cartoon multiplayer mini-games.",
+      "reason_pt": "Troca as provas olímpicas realistas por minijogos cartunescos divertidos para vários jogadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Olympic Summer Games",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

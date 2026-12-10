@@ -1,0 +1,37 @@
+{
+  "dev": "Probe Software",
+  "genre": "Action / Platform",
+  "hook_en": "Spin, leap, and kick soccer balls through colorful fantasy lands in Probe Software's upbeat football-themed platformer.",
+  "hook_pt": "Salte, gire e chute bolas de futebol por mundos de fantasia coloridos neste plataforma vibrante da Probe Software.",
+  "id": "snes_hurricanes",
+  "player_en": "Platformer fans remember its bouncy European Amiga-style visuals, quirky football-as-a-weapon combat, and notoriously tough old-school jumps.",
+  "player_pt": "Fãs de plataforma lembram do visual vibrante com cara de Amiga europeu, dos ataques usando bolas de futebol e dos saltos desafiadores à moda antiga.",
+  "pub": "U.S. Gold",
+  "reception_en": "Reviews were middling upon release; critics liked the colorful graphics and soccer twist but found the controls floaty and stage layouts punishing.",
+  "reception_pt": "As notas no lançamento foram medianas: a crítica gostou do visual colorido e da temática esportiva, mas achou os controles imprecisos e as fases punitivas.",
+  "release_date": "1994",
+  "sources": "Libretro DB",
+  "story_en": "Developed by UK studio Probe Software and published by U.S. Gold in 1994, Hurricanes is based on the 1990s animated television series about a globetrotting soccer team. Rather than playing a standard football match, players control star midfielder Napper across vibrant 2D platform stages, kicking soccer balls to defeat rival thugs and bosses. Released across SNES, Genesis, and Game Gear, it blends Saturday-morning cartoon energy with classic British 16-bit platforming.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Probe Software e publicado pela U.S. Gold em 1994, Hurricanes é baseado no desenho animado homônimo dos anos 90 sobre um time de futebol que viaja o mundo. Em vez de uma partida tradicional, o jogador controla o craque Napper em fases de plataforma 2D, chutando bolas para derrotar capangas e chefes. Lançado também para Mega Drive e Game Gear, mistura clima de desenho matinal com o estilo clássico dos estúdios ingleses.",
+  "trivia_en": "The Hurricanes animated series featured real-life Scottish football legend Ally McCoist as a voice actor, tying soccer culture directly into the cartoon.",
+  "trivia_pt": "A série animada original contava com o lendário jogador escocês Ally McCoist no elenco de vozes, unindo futebol real e animação.",
+  "x_to_y": [
+    {
+      "game": "Soccer Kid",
+      "reason_en": "Shares the exact gimmick of dribbling and kicking a soccer ball as your primary platforming weapon.",
+      "reason_pt": "Compartilha exatamente a mecânica de driblar e chutar uma bola como arma principal em fases de plataforma.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zool",
+      "reason_en": "Delivers similar colorful, brisk British 16-bit platformer energy from the same era.",
+      "reason_pt": "Entrega energia parecida de plataforma 16-bit colorida e ágil da escola britânica dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Hurricanes",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Park Place Productions",
+  "genre": "Sports",
+  "hook_en": "Hit the ice under ESPN's broadcast banner for hard-checking 16-bit hockey with commentary and full season play.",
+  "hook_pt": "Entre no gelo sob a marca da ESPN para partidas intensas de hóquei em 16 bits com narração e temporada completa.",
+  "id": "snes_espn_national_hockey_night",
+  "player_en": "Retro hockey players view it as a neat historical curiosity from the ESPN-branded wave, though NHL '94 remains the clear favorite.",
+  "player_pt": "Fãs de hóquei retrô o veem como curiosidade histórica da onda de jogos da ESPN, embora NHL '94 siga como o favorito absoluto.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Reviews praised its broadcast touches and audio commentary while noting slower skating and less fluid passing than EA's NHL series.",
+  "reception_pt": "As análises elogiaram o visual de transmissão e a narração, mas notaram patinação mais lenta e passes menos fluidos do que na série NHL da EA.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (ESPN National Hockey Night (video game))",
+  "story_en": "Developed by Park Place Productions and released by Sony Imagesoft in 1994, ESPN National Hockey Night adapted ESPN's prime-time hockey broadcasts for the Super Nintendo. Supporting vertical and horizontal rink views alongside full playoff runs, it aimed for simulation realism wrapped in classic mid-90s sports television presentation.",
+  "story_pt": "Desenvolvido pela Park Place Productions e lançado pela Sony Imagesoft em 1994, ESPN National Hockey Night adaptou as transmissões de hóquei da emissora para o Super Nintendo. Com opções de câmera vertical e horizontal e disputa completa de playoffs, buscou realismo de simulação com a identidade televisiva dos anos 90.",
+  "trivia_en": "Because it carried only the ESPN and NHLPA licenses rather than the official NHL team license, teams were identified by city names instead of franchise logos.",
+  "trivia_pt": "Por contar apenas com as licenças da ESPN e da associação de jogadores, sem a marca oficial da NHL, as equipes apareciam pelos nomes das cidades em vez dos escudos.",
+  "x_to_y": [
+    {
+      "game": "NHL '94",
+      "reason_en": "The timeless 16-bit hockey standard for slick skating, one-timers, and arcade polish.",
+      "reason_pt": "O padrão atemporal do hóquei 16 bits em patinação ágil, finalizações rápidas e acabamento arcade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ESPN Baseball Tonight",
+      "reason_en": "Shares the same 1994 Sony Imagesoft and Park Place Productions ESPN broadcast formula.",
+      "reason_pt": "Compartilha a mesma fórmula de transmissão da ESPN criada em 1994 por Sony Imagesoft e Park Place Productions.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "ESPN National Hockey Night",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

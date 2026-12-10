@@ -1,0 +1,37 @@
+{
+  "dev": "Monolith Corp.",
+  "genre": "Fighting",
+  "hook_en": "Play as the bosses, chain blistering combos, and test your skills in the definitive 16-bit Fatal Fury 2 upgrade.",
+  "hook_pt": "Controle os chefes, encaixe combos velozes e encare a edição definitiva de Fatal Fury 2 em 16 bits.",
+  "id": "snes_fatal_fury_special",
+  "player_en": "Celebrated by fighting purists as the best Fatal Fury entry on SNES, boasting playable bosses, faster pace, and combo chains.",
+  "player_pt": "Celebrado por puristas de luta como o melhor Fatal Fury do SNES, com chefes selecionáveis, ritmo acelerado e sistema de combos.",
+  "pub": "SNK",
+  "reception_en": "Praised as a strong 16-bit conversion of SNK's 1993 Neo Geo arcade update, delivering slicker gameplay and an expanded 15-fighter roster.",
+  "reception_pt": "Elogiado como uma sólida conversão de 16 bits da atualização de fliperama de 1993 da SNK, entregando jogabilidade mais fluida e 15 lutadores.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Fatal Fury Special)",
+  "story_en": "Ported to the Super Nintendo in 1995 by Monolith Corp. from SNK's 1993 Neo Geo arcade classic, Fatal Fury Special rebalanced Fatal Fury 2 into a faster, combo-friendly powerhouse. It made all four CPU bosses—including Billy Kane and Wolfgang Krauser—playable, brought back Duck King, Tung Fu Rue, and Geese Howard, and even hid Ryo Sakazaki as a secret challenger.",
+  "story_pt": "Convertido para o Super Nintendo em 1995 pela Monolith Corp. a partir do clássico de 1993 da SNK no Neo Geo, Fatal Fury Special reequilibrou Fatal Fury 2 em um jogo mais veloz e voltado a combos. Tornou os quatro chefes jogáveis, trouxe de volta Duck King, Tung Fu Rue e Geese Howard, e incluiu Ryo Sakazaki como desafiante secreto.",
+  "trivia_en": "Defeating every opponent without losing a single round unlocks a surprise dream-match showdown against Art of Fighting hero Ryo Sakazaki.",
+  "trivia_pt": "Vencer todos os oponentes sem perder um único round libera uma luta secreta especial contra Ryo Sakazaki, herói de Art of Fighting.",
+  "x_to_y": [
+    {
+      "game": "Fatal Fury 2",
+      "reason_en": "The direct foundation whose roster and arenas Special transformed into a combo classic.",
+      "reason_pt": "A base direta cujo elenco e cenários Special transformou em um clássico dos combos.",
+      "type": "series"
+    },
+    {
+      "game": "Super Street Fighter II",
+      "reason_en": "The rival 1990s expanded arcade edition that defined head-to-head SNES combo mastery.",
+      "reason_pt": "A edição expandida rival dos fliperamas dos anos 90 que definiu o domínio de combos no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Fatal Fury Special",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

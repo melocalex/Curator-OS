@@ -1,0 +1,36 @@
+{
+  "dev": "Acclaim",
+  "genre": "Fighting / Platform",
+  "hook_en": "Relive Bruce Lee's legendary martial arts journey in an 8-bit fighter packed with combos, nunchaku mastery, and movie bosses.",
+  "hook_pt": "Reviva a trajetória marcial de Bruce Lee em um jogo de luta 8-bits cheio de combos, nunchaku e duelos inspirados no filme.",
+  "id": "SMS_dragon_the_bruce_lee_story",
+  "player_en": "Fighting fans admire its faithful nunchaku animations and theatrical story progression, though two-button Master System controls require adjustment.",
+  "player_pt": "Fãs de luta admiram as animações com nunchaku e a fidelidade ao filme, embora os dois botões do controle exijam adaptação nos golpes.",
+  "pub": "Acclaim",
+  "reception_en": "Generally seen as an ambitious late-era 8-bit fighter translating Virgin's 16-bit movie adaptation onto Master System hardware.",
+  "reception_pt": "Considerado um jogo de luta ambicioso para o fim da geração 8-bits, levando com esforço a adaptação cinematográfica ao Master System.",
+  "sources": "Libretro DB · Wikipedia (Dragon: The Bruce Lee Story (video game))",
+  "story_en": "Adapted from the 1993 biographical film starring Jason Scott Lee, Dragon: The Bruce Lee Story traces Bruce Lee's life through one-on-one martial arts battles. From Hong Kong rooftops and San Francisco kitchen brawls to his final battle against the Phantom, players build Chi energy to unleash Fighter Mode and nunchaku strikes.",
+  "story_pt": "Adaptado do filme biográfico de 1993, Dragon: The Bruce Lee Story acompanha a vida de Bruce Lee em combates um contra um. De brigas em becos de Hong Kong e cozinhas de São Francisco até o duelo simbólico contra o Fantasma, o jogador acumula energia Chi para liberar golpes de nunchaku.",
+  "trivia_en": "Unlike standard tournament fighters, three-way matches even pit Bruce against two attackers simultaneously just like the movie's restaurant brawl!",
+  "trivia_pt": "Diferente dos jogos de luta tradicionais, há momentos em que Bruce enfrenta dois oponentes ao mesmo tempo, recriando a briga do filme!",
+  "x_to_y": [
+    {
+      "game": "Mortal Kombat (SMS)",
+      "reason_en": "Another ambitious Acclaim-published 8-bit conversion squeezing arcade fighting onto two buttons.",
+      "reason_pt": "Outra conversão ambiciosa publicada pela Acclaim tentando encaixar lutas complexas em dois botões.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Black Belt (SMS)",
+      "reason_en": "Sega's classic Master System martial arts brawler inspired by Bruce Lee-era kung fu cinema.",
+      "reason_pt": "Clássico de artes marciais do Master System com espírito direto dos filmes de kung fu.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Dragon - The Bruce Lee Story",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

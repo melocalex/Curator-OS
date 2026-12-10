@@ -1,0 +1,43 @@
+{
+  "dev": "ShadowLine",
+  "genre": "Platform",
+  "hook_en": "Step into the boots of Image Comics' masked vigilante in an unreleased 1990s SNES action-platformer prototype.",
+  "hook_pt": "Vista o traje do vigilante mascarado da Image Comics neste protótipo nunca lançado de ação e plataforma dos anos 1990 para o SNES.",
+  "id": "snes_shadowhawk",
+  "player_en": "ROM historians treat the unearthed Shadowhawk build as an intriguing curiosity of 90s comic-book licensing, offering an unfinished glimpse into what could have been a dark superhero platformer.",
+  "player_pt": "Historiadores de ROMs tratam o protótipo de Shadowhawk como uma curiosidade fascinante dos licenciamentos em quadrinhos dos anos 90, revelando um vislumbre inacabado de um jogo sombrio de super-herói.",
+  "pub": "Unreleased",
+  "reception_en": "Never commercially published, Shadowhawk received no formal contemporary reviews and survives solely in collector and preservationist circles as an unreleased prototype build.",
+  "reception_pt": "Jamais publicado comercialmente, Shadowhawk não recebeu análises formais na época e sobrevive apenas em círculos de colecionadores e preservação digital como um protótipo inédito.",
+  "release_date": "Unreleased",
+  "sources": "Libretro DB · SNES Prototype Archives",
+  "story_en": "Based on Jim Valentino's gritty 1992 Image Comics vigilante series, Shadowhawk was developed as a dark action-platformer for the Super Nintendo during the mid-1990s superhero boom. Players were slated to guide Paul Johnstone—clad in metallic armor with retractable wrist blades—across urban streets fighting street thugs and supervillains. Like several ambitious Image Comics adaptations of the era, the project was quietly shelved prior to retail release, leaving only prototype data behind.",
+  "story_pt": "Baseado na série sombria de Jim Valentino criada em 1992 pela Image Comics, Shadowhawk foi desenvolvido como um jogo de ação e plataforma para o Super Nintendo durante o auge dos super-heróis dos anos 1990. O jogador controlaria Paul Johnstone — vestido com sua armadura metálica e lâminas retráteis — combatendo criminosos e supervilões pelas ruas. Como outras adaptações ambiciosas da Image Comics daquela época, o projeto foi engavetado antes de chegar às lojas, restando apenas dados de protótipo.",
+  "trivia_en": "During the early 1990s, multiple Image Comics properties—including Spawn, Youngblood, and Shadowhawk—entered 16-bit development, though several never survived to store shelves.",
+  "trivia_pt": "No início dos anos 1990, diversas séries da Image Comics — como Spawn, Youngblood e Shadowhawk — entraram em produção nos 16 bits, mas várias acabaram canceladas antes das prateleiras.",
+  "x_to_y": [
+    {
+      "game": "Todd McFarlane's Spawn: The Video Game",
+      "reason_en": "An Image Comics superhero SNES action game that did make it to retail with dark gothic flair.",
+      "reason_pt": "Um jogo de ação da Image Comics no SNES que conseguiu chegar às lojas com estética gótica e sombria.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Spider-Man / Venom: Maximum Carnage",
+      "reason_en": "1990s comic-book brawling on SNES packed with gritty city stages and superhero cameos.",
+      "reason_pt": "Briga de rua dos quadrinhos dos anos 90 no SNES com cenários urbanos intensos e participações especiais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Shadow",
+      "reason_en": "Another unreleased 1990s SNES crimefighter prototype preserved by the retro community.",
+      "reason_pt": "Outro protótipo inédito de justiceiro dos anos 90 para o SNES preservado pela comunidade retrô.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Shadowhawk",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

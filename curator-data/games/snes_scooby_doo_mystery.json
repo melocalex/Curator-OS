@@ -1,0 +1,43 @@
+{
+  "dev": "Sunsoft",
+  "genre": "Adventure",
+  "hook_en": "Join Shaggy and Scooby on a clue-hunting romp through spooky mansions and museums to unmask classic cartoon villains.",
+  "hook_pt": "Acompanhe Salsicha e Scooby em uma caça a pistas por mansões e museus mal-assombrados para desmascarar vilões clássicos.",
+  "id": "snes_scooby_doo_mystery",
+  "player_en": "Fans of the cartoon appreciate its faithful Hanna-Barbera humor and nostalgic sound cues, though players often note its repetitive fetch quests and stiff platforming compared to the Sega Genesis edition.",
+  "player_pt": "Fãs do desenho gostam do humor fiel à Hanna-Barbera e dos efeitos nostálgicos, mas apontam tarefas repetitivas e controles travados em comparação à versão totalmente diferente de Mega Drive.",
+  "pub": "Acclaim",
+  "reception_en": "Reviewers noted that the SNES version felt more simplistic and tedious than its point-and-click Sega Genesis counterpart, though younger players and cartoon fans enjoyed its spooky atmosphere and mystery framing.",
+  "reception_pt": "Críticos observaram que a edição de SNES parecia mais simples e cansativa que a versão point-and-click do Mega Drive, embora o público infantil e fãs da série tenham apreciado o clima de mistério e os cenários assombrados.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Scooby-Doo Mystery)",
+  "story_en": "Published by Acclaim Entertainment and produced by Sunsoft in 1995, Scooby-Doo Mystery actually represents two completely different games sharing the same box title across 16-bit consoles. While the Sega Genesis edition played as a traditional LucasArts-style point-and-click adventure, the SNES cartridge offers an action-adventure experience across four haunted mysteries. Players guide Shaggy and Scooby-Doo through rooms gathering evidence, munching Scooby Snacks for courage, and setting traps for costumed crooks.",
+  "story_pt": "Publicado pela Acclaim Entertainment e produzido pela Sunsoft em 1995, Scooby-Doo Mystery na prática representa dois jogos totalmente distintos sob o mesmo nome nos consoles de 16 bits. Enquanto a edição de Mega Drive seguia o estilo clássico de adventure point-and-click, o cartucho de SNES traz uma aventura de ação dividida em quatro mistérios assombrados. Você guia Salsicha e Scooby por cômodos recolhendo pistas, comendo Biscoitos Scooby e armando armadilhas para desmascarar os vilões.",
+  "trivia_en": "Argonaut Software developed the SNES game while Illusions Gaming Company built the Sega Genesis point-and-click version, resulting in two unrelated adventures released the same year.",
+  "trivia_pt": "A Argonaut Software desenvolveu a versão de SNES enquanto a Illusions Gaming Company criou o adventure de Mega Drive, resultando em dois jogos sem relação lançados no mesmo ano.",
+  "x_to_y": [
+    {
+      "game": "Scooby-Doo Mystery (Genesis)",
+      "reason_en": "The completely different 16-bit sister release built as a full point-and-click mystery adventure.",
+      "reason_pt": "A versão irmã de Mega Drive, construída como um verdadeiro adventure point-and-click de mistério.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Addams Family",
+      "reason_en": "Spooky 16-bit mansion exploration full of secret rooms and cartoon-inspired traps.",
+      "reason_pt": "Exploração de mansão assombrada em 16 bits repleta de salas secretas e armadilhas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Garfield: Caught in the Act",
+      "reason_en": "Mid-90s licensed cartoon platforming with expressive animation and comic-strip charm.",
+      "reason_pt": "Plataforma licenciado dos anos 90 com animações expressivas e charme de desenho animado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Scooby-Doo Mystery",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

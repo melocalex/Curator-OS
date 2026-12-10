@@ -1,0 +1,36 @@
+{
+  "dev": "Freestyle",
+  "genre": "Platform",
+  "hook_en": "Blast through a rare handheld remix of Mega Man 4 and 5 Robot Masters built exclusively for the Game Gear.",
+  "hook_pt": "Enfrente uma mistura rara de Robot Masters de Mega Man 4 e 5 feita exclusivamente para o Game Gear.",
+  "id": "gg_mega_man",
+  "player_en": "Mega Man collectors prize it as one of the rarest North American Game Gear carts, praising the faithful boss weapons while noting tough screen-crunch jumps.",
+  "player_pt": "Colecionadores valorizam o título como um dos cartuchos norte-americanos mais raros do Game Gear, elogiando as armas dos chefes apesar de pulos apertados pela tela menor.",
+  "pub": "U.S. Gold",
+  "reception_en": "Appreciated by fans of the Blue Bomber as a surprisingly solid late-era portable entry, though limited distribution in 1995 kept it out of most players' hands at launch.",
+  "reception_pt": "Apreciado por fãs do herói azul como uma aventura portátil surpreendentemente sólida da reta final, embora a distribuição limitada em 1995 o tenha mantido longe do grande público.",
+  "sources": "Libretro DB · Wikipedia (Mega Man) · Wikipedia PT",
+  "story_en": "Published exclusively in North America by U.S. Gold in 1995 and developed by Freestyle under Capcom's license, Mega Man on Game Gear is a curious remix rather than a straight NES port. Much like Capcom's Game Boy Dr. Wily's Revenge titles, it blends Robot Masters and stage motifs from Mega Man 4 and 5—pitting the Blue Bomber against Bright Man, Napalm Man, Stone Man, Star Man, Wave Man, and Toad Man. Armed with his charge Mega Buster and Rush Coil, Mega Man races through Dr. Wily's fortress on Sega hardware for one of the few times in 8-bit history.",
+  "story_pt": "Publicado apenas na América do Norte pela U.S. Gold em 1995 e desenvolvido pela Freestyle sob licença da Capcom, Mega Man no Game Gear é um remix curioso em vez de um porte direto de NES. Assim como os títulos de Game Boy, ele combina Robot Masters e cenários de Mega Man 4 e 5 — colocando o herói contra Bright Man, Napalm Man, Stone Man, Star Man, Wave Man e Toad Man. Com o tiro carregado e a ajuda de Rush, o jogo marca uma das raras aparições do herói em hardware 8-bit da Sega.",
+  "trivia_en": "Because U.S. Gold handled publishing late in the Game Gear's North American life, Mega Man never saw an official Japanese or European release and now commands steep collector prices.",
+  "trivia_pt": "Por ter sido lançado tarde pela U.S. Gold apenas na América do Norte, Mega Man no Game Gear nunca ganhou edição oficial japonesa ou europeia, tornando-se item disputadíssimo entre colecionadores.",
+  "x_to_y": [
+    {
+      "game": "Gunstar Heroes (Game Gear)",
+      "reason_en": "Top-tier 1995 Game Gear run-and-gun action if you want blistering handheld boss battles.",
+      "reason_pt": "Ação e tiro de ponta no Game Gear em 1995 para quem curte enfrentar chefes eletrizantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega Man IV (Game Boy)",
+      "reason_en": "Capcom's own black-and-white handheld remix drawing from the same NES Robot Master era.",
+      "reason_pt": "A mistura portátil oficial da Capcom no Game Boy inspirada na mesma geração de Robot Masters.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Mega Man",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

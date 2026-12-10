@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Action",
+  "hook_en": "It's morphin' time! Brawl as teenage heroes, morph into Rangers, and pilot the Megazord in Natsume's crisp SNES brawler.",
+  "hook_pt": "É hora de morfar! Lute como os adolescentes, ative o traje Ranger e comande o Megazord neste clássico de ação da Natsume no SNES.",
+  "id": "snes_power_rangers",
+  "player_en": "Nineties kids still rank it among the best licensed superhero games of the 16-bit era thanks to tight Natsume combat and Megazord duels.",
+  "player_pt": "Quem cresceu nos anos 90 ainda o coloca entre os melhores jogos licenciados da era 16-bit graças ao combate afiado da Natsume e às lutas de Megazord.",
+  "pub": "Natsume",
+  "reception_en": "Praised for surpassing low expectations for TV tie-ins with responsive action, vibrant sprites, and an awesome rock soundtrack.",
+  "reception_pt": "Elogiado por superar com folga as expectativas de adaptações televisivas graças aos controles ágeis, sprites vibrantes e trilha rock empolgante.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Natsume and released for the SNES in late 1994 (1995 in PAL regions), Mighty Morphin Power Rangers lets players pick one of the five original Rangers. Stages begin in civilian street clothes against Rita Repulsa's Putty Patrollers before you morph mid-level—culminating in towering Megazord boss battles.",
+  "story_pt": "Desenvolvido pela Natsume e lançado para o SNES no fim de 1994 (1995 na Europa), Mighty Morphin Power Rangers permite escolher um dos cinco Rangers originais. Cada fase começa em trajes civis contra os patrulheiros de massa antes da transformação no meio do caminho — culminando em batalhas gigantes com o Megazord.",
+  "trivia_en": "Natsume's rock-infused SNES soundtrack by Kinuyo Yamashita and Iku Mizutani became a fan favorite, cleverly echoing the TV show's high-energy guitar vibe.",
+  "trivia_pt": "A trilha sonora roqueira da Natsume virou favorita dos fãs por capturar perfeitamente a energia das guitarras da série de TV.",
+  "x_to_y": [
+    {
+      "game": "Mighty Morphin Power Rangers: The Movie",
+      "reason_en": "Natsume's 1995 SNES follow-up adding two-player co-op and multi-plane beat 'em up action.",
+      "reason_pt": "A sequência de 1995 da Natsume no SNES com modo cooperativo para dois jogadores e planos paralelos.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "reason_en": "If crisp, nostalgic '90s TV-hero brawling on the Super Nintendo hits your sweet spot.",
+      "reason_pt": "Se pancadaria nostálgica com heróis da TV dos anos 90 no Super Nintendo é o que você procura.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Power Rangers",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

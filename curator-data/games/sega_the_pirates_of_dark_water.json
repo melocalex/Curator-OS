@@ -1,0 +1,36 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Action / Platform",
+  "hook_en": "Set sail across the treacherous seas of Mer as Ren, Tula, and Ioz to recover the Thirteen Treasures of Rule in this swashbuckling cartoon adventure.",
+  "hook_pt": "Navegue pelos mares sombrios de Mer com Ren, Tula e Ioz para reunir os Treze Tesouros da Regra nesta aventura pirata animada.",
+  "id": "sega_the_pirates_of_dark_water",
+  "player_en": "Mega Drive fans appreciate the choice between three playable heroes and faithful cartoon atmosphere, though many compare its platforming against the SNES beat 'em up.",
+  "player_pt": "Fãs de Mega Drive valorizam poder alternar entre três heróis e a fidelidade ao desenho, embora muitos comparem o estilo plataforma com o beat 'em up do SNES.",
+  "pub": "Sunsoft",
+  "reception_en": "Reception in 1994 noted decent character art and dark fantasy mood, while finding the action-platforming gameplay repetitive and unforgiving in later stages.",
+  "reception_pt": "A recepção de 1994 destacou a boa direção de arte e o clima de fantasia sombria, mas considerou a jogabilidade de ação e plataforma repetitiva e punitiva nas fases finais.",
+  "sources": "Libretro DB · Wikipedia (The Pirates of Dark Water)",
+  "story_en": "Developed by Iguana Entertainment and published by Sunsoft in 1994, the Sega Genesis adaptation of Hanna-Barbera's The Pirates of Dark Water plays as a side-scrolling action-platformer, completely distinct from Sunsoft's co-op beat 'em up on SNES. Players choose between Ren, Tula, and Ioz, each bringing unique stats and weapons while battling Bloth's minions. Its sprawling maze-like stages and RPG-lite inventory items reward careful exploration.",
+  "story_pt": "Desenvolvido pela Iguana Entertainment e publicado pela Sunsoft em 1994, o jogo de Mega Drive baseado na animação da Hanna-Barbera segue o estilo ação e plataforma lateral, sendo totalmente distinto do beat 'em up cooperativo lançado no SNES. O jogador escolhe entre Ren, Tula e Ioz, cada um com atributos e armas próprios, para enfrentar os capangas de Bloth. As fases labirínticas e os itens de inventário dão um toque leve de RPG à exploração.",
+  "trivia_en": "Although both 16-bit consoles got a Pirates of Dark Water game from Sunsoft in 1994, the Genesis and SNES versions belong to completely different genres.",
+  "trivia_pt": "Embora os dois consoles de 16 bits tenham recebido um jogo da franquia pela Sunsoft em 1994, as versões de Mega Drive e SNES pertencem a gêneros totalmente diferentes.",
+  "x_to_y": [
+    {
+      "game": "The Pirates of Dark Water (SNES)",
+      "reason_en": "The sibling 16-bit adaptation that reimagines the same cartoon as a two-player beat 'em up.",
+      "reason_pt": "A adaptação irmã de 16 bits que transforma o mesmo desenho em um beat 'em up para dois jogadores.",
+      "type": "series"
+    },
+    {
+      "game": "Aladdin (Genesis)",
+      "reason_en": "Offers fluid sword-swinging 16-bit platforming inspired by an animated adventure.",
+      "reason_pt": "Oferece plataforma fluida com espada nos 16 bits inspirada em uma aventura animada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Pirates of Dark Water",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Full Fat",
+  "genre": "Sports",
+  "hook_en": "Link huge BMX combos across open isometric parks in this snappy handheld extreme-sports sequel.",
+  "hook_pt": "Emende combos gigantescos de BMX em pistas isométricas nesta ágil edição portátil de esportes radicais.",
+  "id": "gba_dave_mirra_freestyle_bmx_2",
+  "player_en": "Extreme-sports fans appreciate how cleanly Full Fat translated console trick-chaining into a brisk isometric GBA experience.",
+  "player_pt": "Fãs de esportes radicais valorizam como a Full Fat traduziu bem a sequência de manobras dos consoles para o estilo isométrico do GBA.",
+  "pub": "Acclaim",
+  "reception_en": "Earned generally favorable reviews for responsive controls and addictive trick goals, even with simpler isometric visuals than console editions.",
+  "reception_pt": "Teve recepção geralmente positiva pelos controles responsivos e metas viciantes de manobras, apesar do visual isométrico mais simples que nos consoles.",
+  "release_date": "2001-11-25",
+  "sources": "Libretro DB · Wikipedia (Dave Mirra Freestyle BMX 2)",
+  "story_en": "While Z-Axis created the home console versions of Dave Mirra Freestyle BMX 2, British studio Full Fat built this bespoke isometric Game Boy Advance edition for Acclaim in late 2001. Players ride as BMX icon Dave Mirra and fellow pros, chaining grinds, flips, and manuals across trick parks to unlock bikes and challenges.",
+  "story_pt": "Enquanto a Z-Axis produziu as versões de console de Dave Mirra Freestyle BMX 2, o estúdio britânico Full Fat criou esta edição isométrica exclusiva de Game Boy Advance para a Acclaim no fim de 2001. No papel do astro Dave Mirra e de outros profissionais, o jogador combina manobras e grinds para liberar bikes e desafios.",
+  "trivia_en": "Full Fat's isometric camera echoed the acclaimed GBA approach of Tony Hawk's Pro Skater 2 rather than attempting blocky 3D polygons.",
+  "trivia_pt": "A câmera isométrica escolhida pela Full Fat seguiu a elogiada solução de Tony Hawk's Pro Skater 2 no GBA em vez de forçar polígonos 3D pesados.",
+  "x_to_y": [
+    {
+      "game": "Dave Mirra Freestyle BMX 3",
+      "reason_en": "Full Fat's follow-up refining tricks, riders, and handheld park layouts.",
+      "reason_pt": "A sequência da Full Fat que aprimora manobras, atletas e pistas no portátil.",
+      "type": "series"
+    },
+    {
+      "game": "Tony Hawk's Pro Skater 2",
+      "reason_en": "The landmark isometric GBA extreme-sports hit that set the standard for handheld trick games.",
+      "reason_pt": "O marco isométrico dos esportes radicais no GBA que ditou o padrão do gênero no portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mat Hoffman's Pro BMX",
+      "reason_en": "Activision's rival isometric BMX trick challenger on the Game Boy Advance.",
+      "reason_pt": "O concorrente direto da Activision com manobras isométricas de BMX no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Dave Mirra Freestyle BMX 2",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Visual Concepts",
+  "genre": "Strategy",
+  "hook_en": "Command monstrous armies and spy on rival clans in an unreleased 16-bit port of a dark fantasy RTS.",
+  "hook_pt": "Comande exércitos monstruosos e espie clãs rivais nesta conversão cancelada de estratégia em tempo real.",
+  "id": "sega_dominus",
+  "player_en": "Known mostly to prototype hunters and PC strategy fans curious about how a Genesis RTS port might have played.",
+  "player_pt": "Conhecido sobretudo por caçadores de protótipos e fãs de estratégia curiosos sobre como um RTS funcionaria no Mega Drive.",
+  "pub": "ASCII Corporation (Planned)",
+  "reception_en": "Never officially released on Genesis, while the 1994 MS-DOS version drew modest attention for its ambitious mix of espionage and real-time warfare.",
+  "reception_pt": "Nunca lançado oficialmente no Mega Drive, enquanto a edição de MS-DOS de 1994 chamou atenção moderada pela mistura ambiciosa de espionagem e guerra em tempo real.",
+  "sources": "Libretro DB · Wikipedia (Dominus (video game))",
+  "story_en": "Developed by Visual Concepts and released for MS-DOS in 1994 by U.S. Gold, Dominus casts players as a besieged fantasy ruler fending off eight hostile clans simultaneously. A Sega Genesis port—associated with ASCII in catalog listings—was planned during development, yet never reached store shelves.",
+  "story_pt": "Desenvolvido pela Visual Concepts e lançado para MS-DOS em 1994, Dominus coloca o jogador como um governante de fantasia cercado por oito clãs hostis ao mesmo tempo. Uma versão para Mega Drive — associada à ASCII em listagens — chegou a ser planejada, mas acabou cancelada antes das lojas.",
+  "trivia_en": "Visual Concepts would later pivot away from niche PC strategy games to become the studio behind Sega's acclaimed NFL 2K and NBA 2K sports series.",
+  "trivia_pt": "Anos depois, a Visual Concepts deixaria jogos de estratégia de lado para se tornar o estúdio por trás das aclamadas séries esportivas NFL 2K e NBA 2K.",
+  "x_to_y": [
+    {
+      "game": "Dune: The Battle for Arrakis",
+      "reason_en": "A rare real-time strategy classic that actually made it to release on the Sega Genesis.",
+      "reason_pt": "Um raro clássico de estratégia em tempo real que realmente chegou às prateleiras do Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Herzog Zwei",
+      "reason_en": "Technosoft's pioneering 1989 Mega Drive action-RTS landmark.",
+      "reason_pt": "O pioneiro marco de estratégia em tempo real do Mega Drive criado pela Technosoft em 1989.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Dominus",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

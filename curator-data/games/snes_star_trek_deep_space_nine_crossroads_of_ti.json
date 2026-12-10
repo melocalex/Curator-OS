@@ -1,0 +1,36 @@
+{
+  "dev": "Novotrade International",
+  "genre": "Adventure",
+  "hook_en": "Step aboard Deep Space Nine as Sisko, Kira, and Odo in a puzzle-filled cinematic platformer across Bajoran space.",
+  "hook_pt": "Embarque em Deep Space Nine no papel de Sisko, Kira e Odo em uma aventura cinematográfica cheia de enigmas pelo espaço bajoriano.",
+  "id": "snes_star_trek_deep_space_nine_crossroads_of_ti",
+  "player_en": "Trekkies appreciate its faithful cast likenesses, moody station atmosphere, and Flashback-inspired rotoscoped animations, even if tricky jumps require precision.",
+  "player_pt": "Fãs de Star Trek apreciam os rostos fiéis ao elenco, o clima fiel da estação e a animação rotoscopada estilo Flashback, ainda que os saltos exijam precisão.",
+  "pub": "Playmates Interactive",
+  "reception_en": "Received mixed-to-positive marks in 1995; critics praised its authentic Deep Space Nine atmosphere and multi-character puzzle design while noting stiff platforming controls.",
+  "reception_pt": "Recebeu avaliações de mistas a positivas em 1995; elogiou-se a ambientação fiel a Deep Space Nine e os enigmas entre personagens, com ressalvas aos controles rígidos de plataforma.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Novotrade International and published by Playmates Interactive in 1995, Star Trek: Deep Space Nine - Crossroads of Time adapts the acclaimed sci-fi series into a cinematic action-adventure. Across four interconnected episodes, players switch between Commander Sisko, Major Kira, Odo, and Dr. Bashir to investigate a Bajoran terrorism plot and temporal anomalies. Its deliberate movement, ledge-grabbing, and dialogue trees echo classics like Prince of Persia and Flashback.",
+  "story_pt": "Desenvolvido pela Novotrade International e publicado pela Playmates Interactive em 1995, Star Trek: Deep Space Nine - Crossroads of Time adapta a aclamada série de ficção científica em uma aventura cinematográfica. Em quatro episódios interligados, você controla o Comandante Sisko, a Major Kira, Odo e o Dr. Bashir investigando atentados bajorianos e anomalias temporais. A movimentação cuidadosa, os diálogos e os saltos lembram clássicos como Prince of Persia e Flashback.",
+  "trivia_en": "True to his shapeshifting lore in the TV show, Odo's stages actually let him morph into small objects and creatures to slip past security barriers.",
+  "trivia_pt": "Fiel aos poderes da série de TV, as fases de Odo permitem que o chefe de segurança se transforme em objetos e criaturas para driblar barreiras.",
+  "x_to_y": [
+    {
+      "game": "Star Trek: The Next Generation - Future's Past",
+      "reason_en": "A strategic, bridge-and-away-team SNES Star Trek adventure with deep lore fidelity.",
+      "reason_pt": "Outra aventura de Star Trek no SNES com grande fidelidade ao universo, focada em ponte de comando e missões.",
+      "type": "series"
+    },
+    {
+      "game": "Flashback",
+      "reason_en": "The benchmark 16-bit cinematic platformer whose smooth rotoscoped exploration inspired Crossroads of Time.",
+      "reason_pt": "A referência máxima de plataforma cinematográfica nos 16 bits cuja exploração inspirou Crossroads of Time.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Star Trek - Deep Space Nine - Crossroads of Time",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

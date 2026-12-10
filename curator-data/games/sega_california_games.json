@@ -1,0 +1,36 @@
+{
+  "dev": "Epyx",
+  "genre": "Sports",
+  "hook_en": "Catch waves, shred the half-pipe, and juggle a footbag in Epyx's sun-soaked coastal sports classic.",
+  "hook_pt": "Pegue ondas, faça manobras no half-pipe e controle a peteca neste clássico ensolarado dos esportes radicais.",
+  "id": "sega_california_games",
+  "player_en": "Beloved across generations—especially in Brazil as Jogos de Verão—players treasure its quirky physics, surf score-chasing, and chaotic multiplayer parties.",
+  "player_pt": "Amado por gerações — especialmente no Brasil como Jogos de Verão —, o título é lembrado pela física peculiar, pelas manobras no surfe e pelas disputas animadas em grupo.",
+  "pub": "Sega",
+  "reception_en": "A multi-platform smash since its 1987 computer debut, the Mega Drive conversion kept its crowd-pleasing arcade charm alive, though 16-bit graphics looked fairly modest by 1991.",
+  "reception_pt": "Sucesso estrondoso desde a estreia nos computadores em 1987, a versão de Mega Drive manteve o carisma festivo, mesmo exibindo gráficos simples para o padrão de 16 bits de 1991.",
+  "sources": "Libretro DB · Wikipedia (California Games) · Wikipedia PT",
+  "story_en": "Created by Epyx in 1987 as a sunny spin-off to Summer Games and Winter Games, California Games became a global phenomenon ported to everything from the Atari Lynx to Sega's consoles. Players pick corporate sponsors and compete across six West Coast pastimes: half-pipe skateboarding, footbag, surfing, roller skating, BMX, and flying disc. On Sega systems—including the Genesis port—its approachable pick-up-and-play events turned living rooms into coastal tournaments.",
+  "story_pt": "Criado pela Epyx em 1987 como derivado descontraído de Summer Games e Winter Games, California Games virou fenômeno mundial em dezenas de plataformas, incluindo os consoles da Sega. O jogador escolhe patrocinadores e encara seis modalidades californianas: skate no half-pipe, embaixadinha (footbag), surfe, patins, BMX e disco (frisbee). Nos sistemas da Sega, inclusive no Mega Drive, virou presença garantida em campeonatos caseiros entre amigos.",
+  "trivia_en": "In Brazil, Tectoy released the Master System edition under the iconic title Jogos de Verão, cementing it as a household classic—and even spawning a follow-up in 1991.",
+  "trivia_pt": "No Brasil, a Tectoy imortalizou o jogo como Jogos de Verão, transformando-o em febre nacional nos lares brasileiros com direito a continuação.",
+  "x_to_y": [
+    {
+      "game": "California Games II",
+      "reason_en": "Follows up Epyx's coastal sports showcase with hang gliding, snowboarding, and jet skiing.",
+      "reason_pt": "Continua a coletânea radical da Epyx com asa-delta, snowboard e jet ski.",
+      "type": "series"
+    },
+    {
+      "game": "T&C Surf Designs: Wood & Water Rage",
+      "reason_en": "Another nostalgic late-80s beach-culture sports cartridge centered on skateboarding and surfing.",
+      "reason_pt": "Outro clássico nostálgico da cultura de praia focado em surfe e skate.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "California Games",
+  "platform": "sega",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

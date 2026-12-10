@@ -1,0 +1,37 @@
+{
+  "dev": "Sculptured Software",
+  "genre": "Sports",
+  "hook_en": "Tee off on classic championship fairways designed by the Golden Bear himself in Sculptured Software's clean 16-bit golf sim.",
+  "hook_pt": "Dê suas tacadas em campos icônicos projetados pelo próprio Urso Dourado neste simulador clássico e técnico de golfe da Sculptured Software.",
+  "id": "snes_jack_nicklaus_golf",
+  "player_en": "Classic golf fans appreciate its clean overhead-to-first-person view, adjustable wind and club physics, and four varied courses including Muirfield Village.",
+  "player_pt": "Fãs de golfe clássico elogiam a alternância clara de câmera, a física ajustável de vento e tacos e os quatro campos variados, incluindo Muirfield Village.",
+  "pub": "Tradewest",
+  "reception_en": "Reviews commended Jack Nicklaus Golf as a steady, faithful port of Accolade's computer hit, praised for realism while noted for slower screen redraws between shots.",
+  "reception_pt": "As análises elogiaram Jack Nicklaus Golf como uma conversão sólida e realista do sucesso de computador, apontando apenas a demora na renderização do cenário entre as tacadas.",
+  "release_date": "1992",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Sculptured Software and published by Tradewest for the Super Nintendo in 1992, Jack Nicklaus Golf adapts the popular Golden Bear computer golf franchise for living-room play. Offering four real-world and signature courses, it challenges players with classic three-click swing timing, wind gauges, and club selection. Its thoughtful, unhurried pace made it an early staple for SNES simulation fans.",
+  "story_pt": "Desenvolvido pela Sculptured Software e publicado pela Tradewest para Super Nintendo em 1992, Jack Nicklaus Golf adapta a consagrada franquia de golfe dos computadores para os consoles. Com quatro campos reais e assinados pelo lendário golfista, desafia o jogador com o clássico medidor de três cliques, leitura de vento e escolha precisa de tacos. O ritmo calmo e técnico fez dele um clássico inicial de simulação no SNES.",
+  "trivia_en": "The game's Japanese localization was titled Jack Nicklaus' World Golf Tour, featuring the exact same Sculptured Software engine.",
+  "trivia_pt": "No Japão, o título recebeu o nome de Jack Nicklaus' World Golf Tour, mantendo exatamente o mesmo motor gráfico da Sculptured Software.",
+  "x_to_y": [
+    {
+      "game": "PGA Tour Golf",
+      "reason_en": "Offers a brisker, broadcast-styled 16-bit tournament golf alternative on SNES.",
+      "reason_pt": "Oferece uma alternativa mais ágil com visual de transmissão televisiva de golfe no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Waialae Country Club: True Golf Classics",
+      "reason_en": "Delivers serene 16-bit fairway realism and deep club strategy on the Super Nintendo.",
+      "reason_pt": "Entrega realismo sereno e estratégia minuciosa de tacos nos campos do Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Jack Nicklaus Golf",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

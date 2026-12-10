@@ -1,0 +1,36 @@
+{
+  "dev": "Technōs Japan",
+  "genre": "Action / Beat 'em up",
+  "hook_en": "Billy and Jimmy Lee unleash counter-grabs, Hurricane Kicks, and Dragon-power strikes in their deepest 16-bit street brawl.",
+  "hook_pt": "Billy e Jimmy Lee aplicam contra-ataques, chutes giratórios e golpes com energia Dragon em sua briga de rua mais técnica nos 16 bits.",
+  "id": "snes_super_double_dragon",
+  "player_en": "Beat 'em up fans adore the guard-and-counter system and fluid martial arts animations, while lamenting the unfinished feel of its cut Japanese options.",
+  "player_pt": "Fãs de beat 'em up adoram o sistema de defesa com contra-ataque e as animações marciais, embora lamentem os cortes e a sensação de projeto apressado no lançamento ocidental.",
+  "pub": "Tradewest",
+  "reception_en": "Praised for strong fighting mechanics and two-player co-op, yet critics noticed slower pacing and noticeably pared-back polish compared to Streets of Rage 2.",
+  "reception_pt": "Elogiado pelas mecânicas de combate e pelo cooperativo para dois jogadores, mas criticado pelo ritmo mais lento e menor polimento diante de concorrentes como Streets of Rage 2.",
+  "sources": "Libretro DB · Wikipedia (Super Double Dragon)",
+  "story_en": "Developed by Technōs Japan (Return of Double Dragon in Japan) and published in the West by Tradewest, Super Double Dragon became the fourth console installment in the legendary brawler series. It deepened combat beyond simple punch combos by adding a block button, arm-catching counters, wall kicks, and a chargeable Dragon gauge for devastating finishers.",
+  "story_pt": "Desenvolvido pela Technōs Japan (lançado no Japão como Return of Double Dragon) e publicado no Ocidente pela Tradewest, Super Double Dragon foi o quarto título da lendária franquia nos consoles. O combate ficou mais técnico com botão de bloqueio, agarrões de contra-ataque, chutes na parede e uma barra Dragon carregável para finalizações poderosas.",
+  "trivia_en": "The Japanese edition, Return of Double Dragon, includes an options menu, tweaked enemy AI, and extra music tracks missing from the earlier Western release.",
+  "trivia_pt": "A edição japonesa, Return of Double Dragon, conta com menu de opções, ajustes na inteligência artificial dos inimigos e faixas musicais extras ausentes na versão ocidental.",
+  "x_to_y": [
+    {
+      "game": "Double Dragon II: The Revenge",
+      "reason_en": "The beloved 8-bit classic that cemented Billy and Jimmy's co-op brawler legacy.",
+      "reason_pt": "O amado clássico de 8 bits que consolidou o legado cooperativo de Billy e Jimmy.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fight 2",
+      "reason_en": "A tight, two-player co-op SNES street brawler delivering crisp arcade punch.",
+      "reason_pt": "Outro beat 'em up cooperativo de peso no SNES com impacto arcade afiado.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Double Dragon",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

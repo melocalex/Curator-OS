@@ -1,0 +1,36 @@
+{
+  "dev": "Vic Tokai",
+  "genre": "Action",
+  "hook_en": "Toss your own skull like a boomerang as a goofy mummy hero in this cult 16-bit Halloween platformer.",
+  "hook_pt": "Arremesse o próprio crânio como bumerangue na pele de uma múmia atrapalhada neste clássico cult de plataforma.",
+  "id": "sega_decapattack",
+  "player_en": "Beloved across the Genesis community for its quirky monster aesthetics, inventive level themes, and snappy action.",
+  "player_pt": "Querido na comunidade do Mega Drive pela estética monstruosa bem-humorada, fases temáticas inventivas e ação ágil.",
+  "pub": "Sega / Vic Tokai",
+  "reception_en": "Received positive reviews upon release for its imaginative spooky worlds, responsive platforming, and distinctive sense of humor.",
+  "reception_pt": "Recebeu avaliações positivas no lançamento pelos mundos assombrados criativos, boa resposta nos comandos e humor peculiar.",
+  "sources": "Libretro DB · Sega Genesis release history",
+  "story_en": "Developed by Vic Tokai and released in 1991, DEcapAttack stars Chuck D. Head, a headless mummy created by Dr. Frank N. Stein to battle the underworld army of Max D. Cap. Players bounce across seven skeletal island stages, hurling Chuck's detachable skull or launching his chest-mounted face at bizarre monsters.",
+  "story_pt": "Desenvolvido pela Vic Tokai e lançado em 1991, DEcapAttack coloca o jogador no controle de Chuck D. Head, uma múmia sem cabeça criada pelo Dr. Frank N. Stein para deter o exército de Max D. Cap. Você salta por sete ilhas temáticas de terror cômico, arremessando o crânio destacável de Chuck contra monstros bizarros.",
+  "trivia_en": "Western publisher Sega completely reskinned Vic Tokai's Japanese anime tie-in Magical Hat no Buttobi Turbo! Daibōken, changing all graphics, music, and story for international players.",
+  "trivia_pt": "Para o Ocidente, o jogo foi totalmente redesenhado a partir do título japonês Magical Hat no Buttobi Turbo! Daibōken, trocando gráficos, trilha sonora e história por uma temática de terror divertido.",
+  "x_to_y": [
+    {
+      "game": "Psycho Fox",
+      "reason_en": "Vic Tokai's earlier Master System platforming classic that shares DEcapAttack's kinetic jump feel and design DNA.",
+      "reason_pt": "Clássico anterior da Vic Tokai no Master System que compartilha o mesmo DNA de pulos e ritmo de fase.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kid Chameleon",
+      "reason_en": "Another offbeat, tough-as-nails Sega platformer brimming with bizarre transformations and 1990s attitude.",
+      "reason_pt": "Outro plataforma excêntrico e desafiador da Sega cheio de transformações e atitude dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "DEcapAttack",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

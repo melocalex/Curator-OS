@@ -1,0 +1,43 @@
+{
+  "dev": "SEGA",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Bump straight into enemies to slash them down and uncover six sacred books in Falcom's legendary action RPG.",
+  "hook_pt": "Atropelando inimigos para golpear em combate ágil, busque os seis livros sagrados neste lendário RPG de ação.",
+  "id": "SMS_ys_the_vanished_omens",
+  "player_en": "Retro RPG players love its brisk \"bump combat\" flow, soaring chiptune arrangements of Yuzo Koshiro's score, and approachable pacing.",
+  "player_pt": "Fãs de RPG retro adoram o ritmo veloz do combate por colisão, as versões marcantes das músicas de Yuzo Koshiro e a aventura envolvente sem enrolação.",
+  "pub": "SEGA",
+  "reception_en": "Highly praised as one of the Master System's crown jewels, standing alongside Phantasy Star as essential 8-bit console RPG history.",
+  "reception_pt": "Altamente elogiado como uma das joias do Master System, dividindo com Phantasy Star o pódio dos RPGs essenciais de 8 bits.",
+  "release_date": "1988-10-15",
+  "sources": "Libretro DB · Wikipedia (Ys I)",
+  "story_en": "Ported and published by SEGA in 1988 from Nihon Falcom's 1987 PC classic, Ys: The Vanished Omens sends red-haired adventurer Adol Christin across the land of Esteria. Searching for the six mystical Books of Ys to break a demon-spawned barrier, Adol fights using Falcom's signature bump-attack system—ramming foes off-center rather than pressing an attack button. Fast-paced progression, atmospheric towns, and dramatic tower boss fights made it unforgettable.",
+  "story_pt": "Convertido e publicado pela SEGA em 1988 a partir do clássico de computador de 1987 da Nihon Falcom, Ys: The Vanished Omens acompanha o aventureiro Adol Christin pelas terras de Esteria. Em busca dos seis Livros de Ys para quebrar uma barreira maligna, Adol combate no famoso sistema por colisão, atingindo inimigos em ângulo sem precisar apertar botão de ataque. Progressão ágil, vilarejos acolhedores e a escalada da torre final tornaram a jornada inesquecível.",
+  "trivia_en": "The Master System edition famously rearranged Yuzo Koshiro and Mieko Ishikawa's soundtrack and expanded the final Darm Tower with slightly tweaked layouts.",
+  "trivia_pt": "A edição de Master System ganhou arranjos próprios para a trilha de Yuzo Koshiro e Mieko Ishikawa, além de ajustes no visual e no ritmo da torre final.",
+  "x_to_y": [
+    {
+      "game": "Phantasy Star",
+      "reason_en": "SEGA's other essential 8-bit RPG landmark on the Master System.",
+      "reason_pt": "O outro grande marco histórico dos RPGs no Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Golden Axe Warrior",
+      "reason_en": "A lush top-down Master System action-RPG full of dungeons, shields, and exploration.",
+      "reason_pt": "Um RPG de ação em visão superior no Master System cheio de calabouços e exploração.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ys Book I & II",
+      "reason_en": "The celebrated TurboGrafx-CD remake pairing Ys I directly with its immediate sequel.",
+      "reason_pt": "O célebre remake em CD que une diretamente Ys I à sua continuação imediata.",
+      "type": "series"
+    }
+  ],
+  "year": "1988",
+  "title": "Ys - The Vanished Omens",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

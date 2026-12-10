@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An obscure, undocumented SNES entry cataloged under Superman Eggs - Going to the future with scarce public historical records.",
+  "hook_pt": "Um título obscuro e pouco documentado de SNES catalogado como Superman Eggs - Going to the future, sem registros oficiais comerciais.",
+  "id": "snes_superman_eggs_going_to_the_future",
+  "player_en": "Retro archivists occasionally stumble on this mystery title in ROM catalogs, though little verifiable gameplay documentation exists.",
+  "player_pt": "Arquivistas de jogos retrô encontram esse nome curioso em catálogos de ROMs, embora quase não haja documentação verificável sobre ele.",
+  "pub": "Unknown",
+  "reception_en": "Because it was never an officially licensed commercial SNES release, there is no historical critical reception on record.",
+  "reception_pt": "Por não se tratar de um lançamento comercial oficialmente licenciado do SNES, não há registro histórico de recepção crítica.",
+  "sources": "Curator archive entry (unverified SNES catalog listing)",
+  "story_en": "Listed in select preservation indexes without verified publisher, developer, or commercial release data, Superman Eggs - Going to the future appears to be an unofficial, homebrew, or hacked ROM entry rather than a licensed Nintendo cartridge. No confirmed retail history or development interviews document its origins. As such, it sits in archive catalogs as an unverified curiosity rather than part of the official SNES library.",
+  "story_pt": "Listado em alguns catálogos de preservação sem dados confirmados de desenvolvedora, publicadora ou lançamento oficial, Superman Eggs - Going to the future parece ser uma ROM não oficial, homebrew ou modificação, e não um cartucho licenciado do SNES. Não existem registros comerciais confirmados que detalhem sua origem. Por isso, figura apenas como uma curiosidade obscura fora da biblioteca oficial do console.",
+  "trivia_en": "Preservation databases occasionally include non-commercial hacks, translations, or obscure test ROMs alongside licensed retail cartridges.",
+  "trivia_pt": "Bancos de preservação às vezes misturam modificações feitas por fãs, homebrews ou testes obscuros aos cartuchos comerciais licenciados.",
+  "x_to_y": [
+    {
+      "game": "The Death and Return of Superman",
+      "reason_en": "An official, well-documented SNES beat-'em-up starring the Man of Steel.",
+      "reason_pt": "Um título oficial e bem documentado do Superman no SNES, no estilo pancadaria lateral.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Chrono Trigger",
+      "reason_en": "The celebrated SNES time-travel adventure for players seeking true \"going to the future\" storytelling.",
+      "reason_pt": "A célebre aventura temporal do SNES para quem busca grandes viagens ao futuro com história marcante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Superman Eggs - Going to the future",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

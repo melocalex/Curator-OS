@@ -1,0 +1,42 @@
+{
+  "dev": "Graphic State Games",
+  "genre": "Action / First-Person Shooter",
+  "hook_en": "Blast through mutant-infested sci-fi corridors in an early GBA first-person shooter pioneer.",
+  "hook_pt": "Abra caminho por corredores sci-fi infestados de mutantes em um dos pioneiros do tiro em primeira pessoa no GBA.",
+  "id": "gba_dark_arena",
+  "player_en": "Handheld FPS fans remember it as a brave early-2000s technical experiment, even if Doom and Duke Nukem Advance outshone it.",
+  "player_pt": "Fãs de FPS portátil lembram dele como um experimento técnico ousado do início dos anos 2000, mesmo superado por Doom e Duke Nukem Advance.",
+  "pub": "THQ",
+  "reception_en": "Critics gave it mixed marks, praising Graphic State's custom 3D effort on GBA while criticizing repetitive corridors and plain enemy sprites.",
+  "reception_pt": "Recebeu notas mistas da crítica, que elogiou o esforço de Graphic State em criar um 3D próprio no GBA, mas criticou corredores repetitivos e inimigos simples.",
+  "sources": "Libretro DB · Wikipedia (Dark Arena)",
+  "story_en": "Developed by Graphic State Games and published by THQ, Dark Arena holds a quirky place in handheld history as the first first-person shooter announced for the Game Boy Advance, though it ended up being the fourth released. Players battle genetic creatures across maze-like labs powered by the same engine Graphic State adapted for Cruis'n Velocity.",
+  "story_pt": "Desenvolvido pela Graphic State Games e publicado pela THQ, Dark Arena guarda uma curiosidade histórica: foi o primeiro jogo de tiro em primeira pessoa anunciado para o GBA, mas acabou sendo o quarto lançado. O jogador enfrenta criaturas genéticas em laboratórios labirínticos movidos pelo mesmo motor usado em Cruis'n Velocity.",
+  "trivia_en": "Dark Arena and the street racer Cruis'n Velocity look nothing alike, yet both run on the exact same custom Graphic State GBA engine.",
+  "trivia_pt": "Dark Arena e o jogo de corrida Cruis'n Velocity parecem opostos, mas ambos rodam exatamente no mesmo motor gráfico da Graphic State no GBA.",
+  "x_to_y": [
+    {
+      "game": "Doom",
+      "reason_en": "The benchmark 1993 FPS classic ported faithfully to the Game Boy Advance.",
+      "reason_pt": "O clássico definitivo de 1993 adaptado com competência para o Game Boy Advance.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Duke Nukem Advance",
+      "reason_en": "Widely regarded as one of the sharpest, smoothest native FPS releases on GBA.",
+      "reason_pt": "Amplamente considerado um dos melhores e mais fluidos jogos de tiro em primeira pessoa do GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cruis'n Velocity",
+      "reason_en": "Shares Dark Arena's underlying custom engine in an unexpected racing package.",
+      "reason_pt": "Compartilha o mesmo motor gráfico de Dark Arena em um surpreendente jogo de corrida.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Dark Arena",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

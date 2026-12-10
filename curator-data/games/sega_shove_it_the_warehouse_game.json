@@ -1,0 +1,36 @@
+{
+  "dev": "NCS / Masaya",
+  "genre": "Puzzle",
+  "hook_en": "Outsmart 160 devious warehouse rooms—one carefully pushed crate at a time—in this addictive 1990 Mega Drive take on Sokoban.",
+  "hook_pt": "Supere 160 salas traiçoeiras de armazém — empurrando uma caixa por vez — nesta viciante versão de Sokoban lançada em 1990 para Mega Drive.",
+  "id": "sega_shove_it_the_warehouse_game",
+  "player_en": "Puzzle devotees love its staggering 160-stage marathon, clean controls, and pure brain-burning spatial logic without time limits.",
+  "player_pt": "Devotos de quebra-cabeças adoram a maratona de 160 fases, os controles limpos e a pura lógica espacial sem cronômetro pressionando.",
+  "pub": "DreamWorks / Masaya",
+  "reception_en": "Praised in 1990 for delivering tremendous puzzle longevity on Genesis, even if its stark warehouse visuals couldn't hide its humble 8-bit brain-teaser roots.",
+  "reception_pt": "Elogiado em 1990 pela imensa longevidade de seus enigmas no Mega Drive, mesmo que os visuais simples de depósito entregassem suas raízes modestas.",
+  "sources": "Libretro DB (Shove It! ...The Warehouse Game)",
+  "story_en": "Developed by NCS (Masaya) in Japan as Shijou Saidai no Soukoban and brought to North America by DreamWorks in 1990 as Shove It! ...The Warehouse Game, this cartridge adapted Hiroyuki Imabayashi's classic Sokoban formula for 16-bit consoles. You play a humble warehouse worker trying to earn enough cash for a sports car by shoving heavy crates onto marked tiles without ever getting wedged into a dead end. With 160 stages and password saving, it rewarded patience above all else.",
+  "story_pt": "Desenvolvido pela NCS (Masaya) no Japão como Shijou Saidai no Soukoban e trazido à América do Norte pela DreamWorks em 1990 como Shove It! ...The Warehouse Game, o cartucho adaptou o clássico Sokoban de Hiroyuki Imabayashi para os 16 bits. Você controla um operário tentando juntar dinheiro para comprar um carro esportivo empurrando caixotes pesados até os pontos marcados sem trancar a passagem. Com 160 fases e senhas para salvar, recompensa paciência e raciocínio puro.",
+  "trivia_en": "One wrong push in Sokoban ruins a whole room, so Shove It! offers a helpful \"undo\" step function—a lifesaver on its brutal late-game stages.",
+  "trivia_pt": "Um único empurrão errado no estilo Sokoban pode travar a sala inteira, motivo pelo qual Shove It! inclui a preciosa função de desfazer passos nas fases mais avançadas.",
+  "x_to_y": [
+    {
+      "game": "Boxxle",
+      "reason_en": "The acclaimed handheld Sokoban cousin packed with hundreds of crate-pushing puzzles.",
+      "reason_pt": "O primo portátil de Sokoban igualmente recheado com centenas de enigmas de caixotes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pyramid Magic II",
+      "reason_en": "Offers another classic Mega Drive test of block-moving spatial logic.",
+      "reason_pt": "Oferece outro teste clássico de lógica espacial empurrando blocos no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Shove It! ...The Warehouse Game",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

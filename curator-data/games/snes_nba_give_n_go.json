@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Sports",
+  "hook_en": "Konami's vertical-court arcade powerhouse Run and Gun hits home with licensed NBA rosters, slick fast breaks, and four-player action.",
+  "hook_pt": "O sucesso arcade de quadra vertical Run and Gun da Konami ganha elencos oficiais da NBA, contra-ataques ágeis e modo para quatro jogadores.",
+  "id": "snes_nba_give_n_go",
+  "player_en": "Retro basketball fans rate it a hidden gem rivaling NBA Jam, loving its behind-the-back vertical camera, smooth alley-oops, and realistic-yet-snappy pace.",
+  "player_pt": "Fãs de basquete retrô o tratam como uma joia escondida rival de NBA Jam, adorando a câmera vertical atrás da ação, as pontes aéreas suaves e o ritmo ágil.",
+  "pub": "Konami",
+  "reception_en": "NBA Give 'n Go received enthusiastic praise for translating Konami's arcade Run and Gun feel onto SNES with fluid 5-on-5 pacing, clean visuals, and great multiplayer.",
+  "reception_pt": "NBA Give 'n Go recebeu elogios entusiásticos por adaptar a essência de Run and Gun ao SNES com ótimo ritmo em 5 contra 5, visual limpo e excelente multiplayer.",
+  "sources": "Libretro DB · Wikipedia (NBA Give 'n Go)",
+  "story_en": "Released in 1995 by Konami, NBA Give 'n Go brings the fast-paced vertical-camera gameplay of the 1993 arcade hit Run and Gun to the Super Nintendo—now backed by official NBA teams and players. Supporting up to four players via Multitap, it bridges the gap between arcade slam dunks and full-court 5-on-5 strategy.",
+  "story_pt": "Lançado em 1995 pela Konami, NBA Give 'n Go leva o ritmo veloz e a câmera vertical do sucesso de arcade Run and Gun (1993) para o Super Nintendo, agora com times e atletas licenciados da NBA. Suportando até quatro jogadores via Multitap, equilibra enterradas arcade com partidas 5 contra 5.",
+  "trivia_en": "While the arcade original Run and Gun used generic city teams due to lacking an NBA license, Konami secured official NBA branding specifically for the SNES home version.",
+  "trivia_pt": "Enquanto o arcade original Run and Gun usava times genéricos por falta de licença, a Konami garantiu os direitos oficiais da NBA especialmente para esta edição de SNES.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam",
+      "reason_en": "The loud, 2-on-2 arcade dunk phenomenon sharing the mid-90s SNES spotlight.",
+      "reason_pt": "O fenômeno arcade 2 contra 2 que dividiu os holofotes do SNES nos anos 90.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "NBA Live 95",
+      "reason_en": "Complements Konami's arcade flair with EA's landmark 5-on-5 isometric simulation.",
+      "reason_pt": "Complementa o estilo arcade da Konami com a marcante simulação isométrica da EA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tecmo Super NBA Basketball",
+      "reason_en": "Another crisp, fast-playing 16-bit 5-on-5 NBA cartridge.",
+      "reason_pt": "Outro cartucho ágil e bem construído de NBA 5 contra 5 nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "NBA Give 'n Go",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

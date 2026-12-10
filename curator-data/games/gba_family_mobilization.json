@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "A lively translated catalog entry from multilingual GBA packs bringing family-friendly cartoon action to the handheld.",
+  "hook_pt": "Uma entrada animada de catálogos multilíngues do GBA que traz ação familiar e leve para o portátil.",
+  "id": "gba_family_mobilization",
+  "player_en": "Retro players browsing translated Asian GBA lists recognize \"Mobilization\" as the hallmark phrasing for animated-film tie-ins.",
+  "player_pt": "Quem navega por listas asiáticas traduzidas do GBA logo reconhece o termo \"Mobilization\" como marca registrada de adaptações de animações.",
+  "pub": "Unknown",
+  "reception_en": "No standalone critical reviews exist under this back-translated label, which stems from regional compilation naming conventions.",
+  "reception_pt": "Não há análises críticas próprias sob esse rótulo retraduzido, fruto das convenções de nomenclatura de coletâneas regionais.",
+  "sources": "Multilingual GBA catalog index",
+  "story_en": "Family mobilization stems from Chinese GBA catalog indexes where animated and family movie games were commonly titled with the suffix \"总动员\" (\"Total Mobilization\"). Converted literally into English in multi-cart menus, the entry represents accessible, all-ages platforming or adventure gameplay built for younger players.",
+  "story_pt": "Family mobilization vem de índices chineses do GBA nos quais animações e jogos familiares frequentemente recebiam o sufixo \"总动员\" (\"Mobilização Total\"). Traduzido literalmente para o inglês em menus de coletâneas, o título remete a aventuras ou plataformas acessíveis voltadas para toda a família.",
+  "trivia_en": "Ever since Toy Story was localized in Chinese as \"Toy General Mobilization,\" countless family titles inherited \"Mobilization\" in back-translated ROM lists.",
+  "trivia_pt": "Desde que Toy Story recebeu o título chinês de \"Toy General Mobilization\", inúmeros jogos familiares herdaram a palavra \"Mobilization\" em listas retraduzidas.",
+  "x_to_y": [
+    {
+      "game": "The Incredibles",
+      "reason_en": "If you enjoy family-friendly superhero movie tie-ins with action-platforming stages on GBA.",
+      "reason_pt": "Para quem curte jogos de animação familiar com ação e plataforma inspirados no cinema no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Finding Nemo",
+      "reason_en": "Another colorful, all-ages animated movie adventure adapted for the Game Boy Advance.",
+      "reason_pt": "Outra aventura colorida de animação adaptada para todas as idades no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Family mobilization",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

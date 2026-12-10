@@ -1,0 +1,36 @@
+{
+  "dev": "Park Place Productions",
+  "genre": "Sports",
+  "hook_en": "Hard-nosed 16-bit gridiron tackles and strategic playbooks hit the Japanese Super Famicom via EA's classic Madden engine.",
+  "hook_pt": "Tackles pesados e livros de jogadas estratégicas chegam ao Super Famicom japonês com o clássico motor de Madden da EA.",
+  "id": "snes_pro_football",
+  "player_en": "Sports historians appreciate it as an early Japanese snapshot of Electronic Arts' iconic 16-bit American football engine.",
+  "player_pt": "Historiadores dos jogos esportivos o valorizam como o retrato inicial no Japão do icônico motor de futebol americano da EA em 16-bit.",
+  "pub": "Electronic Arts",
+  "reception_en": "Built on Park Place Productions' acclaimed John Madden Football blueprint, delivering solid tactical gridiron play to early Super Famicom adopters.",
+  "reception_pt": "Baseado no aclamado projeto de John Madden Football da Park Place Productions, entregando partidas táticas sólidas aos primeiros donos do Super Famicom.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Park Place Productions—the studio behind EA's pioneering John Madden Football—and published by Electronic Arts for the Japanese Super Famicom in 1992, Pro Football brings 16-bit American football to console turf. Players call offensive formations and blitzes from a classic vertical perspective with crisp, physical tackling.",
+  "story_pt": "Desenvolvido pela Park Place Productions — o estúdio por trás do pioneiro John Madden Football da EA — e publicado pela Electronic Arts no Super Famicom japonês em 1992, Pro Football leva o futebol americano em 16-bit aos gramados do console. O jogador escolhe formações ofensivas e marcações em perspectiva vertical clássica com bloqueios físicos marcantes.",
+  "trivia_en": "Park Place Productions originally coded John Madden Football for the Sega Genesis before adapting the engine to Nintendo's 16-bit hardware.",
+  "trivia_pt": "A Park Place Productions criou originalmente o motor de John Madden Football no Mega Drive antes de adaptá-lo ao hardware de 16-bit da Nintendo.",
+  "x_to_y": [
+    {
+      "game": "John Madden Football",
+      "reason_en": "The iconic Western counterpart powered by the very same Park Place Productions engine.",
+      "reason_pt": "A contraparte ocidental icônica movida pelo mesmo motor da Park Place Productions.",
+      "type": "series"
+    },
+    {
+      "game": "Pro Quarterback",
+      "reason_en": "Another 1992 SNES football alternative emphasizing passing plays and custom playbooks.",
+      "reason_pt": "Outra alternativa de futebol americano de 1992 no SNES focada em passes e táticas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Pro Football",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

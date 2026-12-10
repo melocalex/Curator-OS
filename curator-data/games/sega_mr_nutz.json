@@ -1,0 +1,36 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Platformer",
+  "hook_en": "Tail-whip snowmen and toss acorns as a spunky red squirrel across lush cartoon platform worlds!",
+  "hook_pt": "Dê rabadas em bonecos de neve e jogue nozes como um esquilo animado por belos cenários cartunescos!",
+  "id": "sega_mr_nutz",
+  "player_en": "European 16-bit fans fondly recall its vibrant fairy-tale sprites, catchy music, and tricky late-game jumps.",
+  "player_pt": "Fãs europeus de 16 bits recordam com carinho os sprites vibrantes de conto de fadas, a música cativante e os saltos desafiadores no fim.",
+  "pub": "Ocean Software",
+  "reception_en": "Praised for colorful European cartoon presentation and responsive controls, though some critics felt its gameplay played it safe compared to genre trailblazers.",
+  "reception_pt": "Elogiado pelo visual cartunesco europeu vibrante e controles responsivos, embora alguns críticos tenham achado a fórmula conservadora frente aos líderes do gênero.",
+  "sources": "Libretro DB · Wikipedia (Mr. Nutz)",
+  "story_en": "Originally debuting on the Super NES before arriving on the Mega Drive in 1994, Mr. Nutz stars a sneaker-wearing red squirrel racing to stop the sinister Yeti Mr. Blizzard from freezing the world. Created by Philippe Dessoly and Pierre Adane for Ocean Software, it marked Ocean's very first game published for a Sega console.",
+  "story_pt": "Lançado primeiro no Super Nintendo antes de chegar ao Mega Drive em 1994, Mr. Nutz é estrelado por um esquilo vermelho de tênis que corre para impedir o Yeti Mr. Blizzard de congelar o mundo. Criado por Philippe Dessoly e Pierre Adane para a Ocean Software, marcou o primeiro jogo da publicadora lançado para um console Sega.",
+  "trivia_en": "Mr. Nutz was Ocean Software's inaugural Sega Mega Drive release, opening the door for the publisher's mid-90s 16-bit lineup.",
+  "trivia_pt": "Mr. Nutz foi o título de estreia da Ocean Software no Mega Drive, abrindo caminho para os lançamentos da empresa no console da Sega.",
+  "x_to_y": [
+    {
+      "game": "Rolo to the Rescue",
+      "reason_en": "Another charming European-crafted 16-bit Mega Drive animal platformer filled with bright stages.",
+      "reason_pt": "Outro simpático plataforma europeu de 16 bits no Mega Drive estrelado por animais em fases coloridas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zero the Kamikaze Squirrel",
+      "reason_en": "Fellow mid-90s Genesis mascot platformer starring a nimble, attitude-packed squirrel hero.",
+      "reason_pt": "Outro mascote ágil dos anos 90 no Mega Drive estrelado por um esquilo cheio de atitude.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mr. Nutz",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

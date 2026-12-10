@@ -1,0 +1,36 @@
+{
+  "dev": "HotGen",
+  "genre": "Sports",
+  "hook_en": "Pedal through ramps and urban gaps in this alternate catalog listing of Mat Hoffman's debut GBA BMX game.",
+  "hook_pt": "Encare rampas e obstáculos urbanos nesta listagem alternativa do jogo de estreia de Mat Hoffman no GBA.",
+  "id": "gba_matt_hoffman_biking",
+  "player_en": "Players who track down this catalog variant find the same snappy isometric stunt loop that defined early Activision GBA sports ports.",
+  "player_pt": "Quem encontra esta variante de catálogo descobre o mesmo ciclo ágil de manobras isométricas que marcou os primeiros títulos radicais da Activision no GBA.",
+  "pub": "Activision",
+  "reception_en": "Shares the positive handheld reception of Mat Hoffman's Pro BMX, noted for crisp isometric sprites and responsive trick controls.",
+  "reception_pt": "Compartilha a boa recepção portátil de Mat Hoffman's Pro BMX, lembrado pelos sprites isométricos nítidos e controles responsivos.",
+  "sources": "Catalog Title Mapping (Mat Hoffman's Pro BMX)",
+  "story_en": "Cataloged as \"Matt Hoffman - Biking\" due to spelling drift and translated database naming, this entry corresponds to Mat Hoffman's Pro BMX on the Game Boy Advance. Developed by HotGen and published by Activision in 2001, it condensed console BMX trick-hunting into an isometric 2D format tailored for the GBA screen. Players chain jumps, grinds, and aerial spins to unlock new parks and compete for high scores.",
+  "story_pt": "Catalogado como \"Matt Hoffman - Biking\" por variação ortográfica e tradução em bancos de dados, este registro corresponde a Mat Hoffman's Pro BMX no Game Boy Advance. Desenvolvido pela HotGen e publicado pela Activision em 2001, o título condensou a caça às manobras dos consoles em um formato isométrico 2D sob medida para a tela do portátil. O jogador encadeia saltos, grinds e giros no ar para liberar novas pistas e bater recordes.",
+  "trivia_en": "Extreme-sports games on GBA often used Vicarious Visions' or HotGen's isometric sprite engines to mimic the trick depth of 3D console releases.",
+  "trivia_pt": "Jogos de esportes radicais no GBA costumavam usar motores isométricos de sprites da Vicarious Visions ou da HotGen para reproduzir a profundidade das versões 3D de console.",
+  "x_to_y": [
+    {
+      "game": "Mat Hoffman's Pro BMX",
+      "reason_en": "The primary Western release title corresponding to this catalog entry.",
+      "reason_pt": "O título principal ocidental correspondente a este registro de catálogo.",
+      "type": "series"
+    },
+    {
+      "game": "Dave Mirra Freestyle BMX 2 (GBA)",
+      "reason_en": "The rival early-2000s BMX handheld release offering a side-view take on bike stunts.",
+      "reason_pt": "O rival portátil de BMX do início dos anos 2000, oferecendo uma abordagem lateral das manobras.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Matt Hoffman - Biking",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

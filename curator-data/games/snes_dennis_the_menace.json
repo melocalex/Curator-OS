@@ -1,0 +1,36 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Platform",
+  "hook_en": "Grab your slingshot and skateboard to rescue Mr. Wilson's coins from Switchblade Sam in '90s suburban mayhem.",
+  "hook_pt": "Pegue seu estilingue e skate para recuperar as moedas do Sr. Wilson das garras de Sam Navalha em plena vizinhança.",
+  "id": "snes_dennis_the_menace",
+  "player_en": "Players remember the sprawling multi-layered house and sewer stages, alongside punishing jumps that test patience.",
+  "player_pt": "Jogadores lembram das fases enormes dentro da casa e dos esgotos, além dos pulos exigentes que testavam a paciência na infância.",
+  "pub": "Ocean",
+  "reception_en": "Critics acknowledged its bright graphics and playful suburban theme, while noting unforgiving enemy placement and slippery landings.",
+  "reception_pt": "Críticos reconheceram o visual colorido e o tema divertido de bairro, mas apontaram posicionamento punitivo de inimigos e pousos escorregadios.",
+  "sources": "Libretro DB · Wikipedia (Dennis the Menace (video game))",
+  "story_en": "Developed and published by Ocean Software in 1993, Dennis the Menace brings the live-action John Hughes-produced comedy film to the Super Nintendo. Playing as the irrepressible Dennis Mitchell, players dodge irritable Mr. Wilson, tackle household hazards, and defeat burglar Switchblade Sam across suburbia and forest hideouts. Dennis uses a slingshot, squirt gun, and pea shooter to clear mischievous obstacles and retrieve five stolen gold coins per stage.",
+  "story_pt": "Desenvolvido e publicado pela Ocean Software em 1993, Dennis the Menace leva aos 16 bits o filme produzido por John Hughes (Dennis, o Pimentinha). No controle do inquieto Dennis Mitchell, você foge do rabugento Sr. Wilson, encara armadilhas domésticas e persegue o ladrão Sam Navalha pelo bairro e pela floresta. Estilingue, pistola d'água e zarabatana ajudam a abrir caminho enquanto coleta cinco moedas de ouro por fase.",
+  "trivia_en": "In the UK, the game was renamed simply Dennis—and had its cover art tweaked—to avoid confusion with The Beano's completely unrelated British comic hero, Dennis the Menace.",
+  "trivia_pt": "No Reino Unido, o jogo saiu apenas como Dennis para evitar conflito de marca com o personagem britânico homônimo da revista The Beano.",
+  "x_to_y": [
+    {
+      "game": "Dennis",
+      "reason_en": "The European PAL counterpart under its trademark-friendly shortened name.",
+      "reason_pt": "A contraparte europeia lançada com o título encurtado por questões de marca.",
+      "type": "series"
+    },
+    {
+      "game": "Home Alone 2: Lost in New York",
+      "reason_en": "Fellow John Hughes comedy film turned into a tricky '90s SNES platformer.",
+      "reason_pt": "Outra comédia produzida por John Hughes transformada em plataforma desafiador no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Dennis the Menace",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

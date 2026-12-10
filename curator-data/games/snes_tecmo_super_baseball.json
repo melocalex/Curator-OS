@@ -1,0 +1,42 @@
+{
+  "dev": "Tecmo",
+  "genre": "Sports",
+  "hook_en": "Step up to the plate with all 28 pro lineups and Tecmo's signature 16-bit sports energy in this fast-paced baseball classic.",
+  "hook_pt": "Entre em campo com os 28 elencos da liga e o ritmo ágil dos jogos esportivos da Tecmo neste clássico de beisebol dos 16 bits.",
+  "id": "snes_tecmo_super_baseball",
+  "player_en": "Retro sports fans enjoy its brisk arcade pacing, accessible batting mechanics, and deep statistical tracking across full-season play.",
+  "player_pt": "Fãs de esportes retrô elogiam o ritmo ágil estilo arcade, a rebatida acessível e o acompanhamento detalhado de estatísticas na temporada completa.",
+  "pub": "Tecmo",
+  "reception_en": "Contemporary critics praised its clean presentation and snappy gameplay, though the absence of official MLB team branding slightly muted its realism compared to rivals.",
+  "reception_pt": "A crítica da época elogiou a apresentação limpa e a jogabilidade ágil, embora a falta de escudos e nomes oficiais da MLB tenha reduzido o realismo frente aos rivais.",
+  "sources": "Libretro DB · Wikipedia (Tecmo Super Baseball)",
+  "story_en": "Released in 1994 for the SNES and Sega Genesis, Tecmo Super Baseball brought Tecmo's beloved sports formula to the diamond. Holding an MLBPA license rather than an MLB team license, it featured real players from all 28 clubs dressed in generic city uniforms without official logos. Players could compete in exhibition matches, All-Star games, or full 162-game seasons with detailed stat tracking.",
+  "story_pt": "Lançado em 1994 para SNES e Mega Drive, Tecmo Super Baseball levou a fórmula esportiva consagrada da Tecmo para os campos de beisebol. Com licença apenas da associação de jogadores (MLBPA), o título trazia atletas reais dos 28 clubes da época, mas com uniformes genéricos sem logotipos oficiais da liga. Era possível disputar amistosos, Jogos das Estrelas ou temporadas completas com estatísticas detalhadas.",
+  "trivia_en": "Because Tecmo only secured the MLBPA license, teams were identified solely by their cities and color schemes rather than official team names or mascots.",
+  "trivia_pt": "Como a Tecmo obteve apenas a licença dos jogadores, as equipes apareciam identificadas somente pelas cidades e cores, sem nomes oficiais ou mascotes.",
+  "x_to_y": [
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "Faster arcade-style SNES baseball with rich presentation and memorable pitching duels.",
+      "reason_pt": "Beisebol de SNES com ritmo arcade ainda mais vibrante e duelos marcantes no montinho.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Bases Loaded",
+      "reason_en": "Another 16-bit baseball staple offering tactical pitching and classic SNES sports charm.",
+      "reason_pt": "Outro clássico do beisebol 16 bits com arremessos táticos e charme clássico do Super Nintendo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "The flagship Tecmo sports series that established the studio's arcade-meets-sim playbook.",
+      "reason_pt": "A série principal da Tecmo que consolidou sua mistura de agilidade arcade e simulação esportiva.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Tecmo Super Baseball",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Tengen",
+  "genre": "Action",
+  "hook_en": "Pedal through double-sided suburbs as Paperboy or Papergirl, dodging runaway tires and hurling headlines onto porch targets!",
+  "hook_pt": "Pedale por subúrbios de mão dupla como Paperboy ou Papergirl, desviando de pneus soltos e acertando jornais nas varandas!",
+  "id": "snes_paperboy_2",
+  "player_en": "Nostalgic players love throwing papers to both sides of the street and playing as Papergirl, though the isometric hit detection remains tough as nails.",
+  "player_pt": "Jogadores nostálgicos curtem entregar jornais nos dois lados da rua e jogar com a Papergirl, embora a detecção isométrica continue bem rigorosa.",
+  "pub": "Mindscape",
+  "reception_en": "Greeted as a fun, faithful console follow-up that broadened the arcade original's chaotic neighborhood slapstick without reinventing it.",
+  "reception_pt": "Recebido como uma sequência divertida e fiel nos consoles que ampliou o caos pastelão da vizinhança original sem reinventar a fórmula.",
+  "sources": "Libretro DB · Wikipedia (Paperboy 2) · Wikipedia PT",
+  "story_en": "Published for home consoles and PCs by Tengen/Mindscape in 1991–1992, Paperboy 2 expands Atari's beloved arcade newspaper-delivery formula exclusively for home systems. Players choose between Paperboy and newcomer Papergirl, pedaling along wider streets where subscribers—and non-subscribers ripe for broken windows—line both sides of the road. From angry dogs and gargoyles to haunted houses and good-deed stops, every week ends with an obstacle-filled training course.",
+  "story_pt": "Publicado para consoles e computadores pela Tengen e Mindscape entre 1991 e 1992, Paperboy 2 expande a querida fórmula arcade de entrega de jornais da Atari exclusivamente para os lares. O jogador escolhe entre Paperboy e a novata Papergirl, pedalando por ruas mais largas com assinantes — e casas alvo de vidraças quebradas — nos dois lados da via. De cães furiosos e gárgulas a casas mal-assombradas, cada semana termina em uma pista de obstáculos.",
+  "trivia_en": "Unlike the original Paperboy, which debuted in arcades first, Paperboy 2 was created exclusively for home computers and consoles.",
+  "trivia_pt": "Ao contrário do primeiro Paperboy, nascido nos fliperamas, Paperboy 2 foi desenvolvido exclusivamente para computadores domésticos e consoles.",
+  "x_to_y": [
+    {
+      "game": "Paperboy",
+      "reason_en": "The iconic 1985 arcade original that started the chaotic newspaper-tossing mayhem.",
+      "reason_pt": "O icônico original de arcade de 1985 que deu início às entregas caóticas de jornal.",
+      "type": "series"
+    },
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Shares chaotic suburban backyard humor and relentless 16-bit hazard dodging.",
+      "reason_pt": "Compartilha o humor caótico de subúrbio e a esquiva constante de perigos nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Paperboy 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

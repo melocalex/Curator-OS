@@ -1,0 +1,36 @@
+{
+  "dev": "Natsume",
+  "genre": "Shoot 'em up",
+  "hook_en": "Bigger bosses, summonable folklore allies, and possession magic elevate Pocky's moonlit return across feudal Japan.",
+  "hook_pt": "Chefes maiores, aliados invocáveis e magias de possessão elevam o retorno de Pocky sob a lua do Japão feudal.",
+  "id": "snes_pocky_rocky_2",
+  "player_en": "Collectors treasure it as an ultra-rare SNES gem, though some miss the pure, equal two-player co-op freedom of the first game.",
+  "player_pt": "Colecionadores o valorizam como uma raridade preciosa do SNES, embora parte dos fãs sinta falta do cooperativo totalmente simétrico do primeiro jogo.",
+  "pub": "Ocean",
+  "reception_en": "Well liked for its gorgeous pixel art, cinematic set pieces, and varied partner powers, even if its reworked co-op mechanics divided series fans.",
+  "reception_pt": "Bem quisto pela pixel art caprichada, cenas marcantes e variedade de parceiros, embora as mudanças no cooperativo tenham dividido os fãs.",
+  "sources": "Libretro DB · Wikipedia (Pocky & Rocky 2)",
+  "story_en": "Released in Japan as KiKi KaiKai: Tsukiyo Soushi in 1994 before arriving in North America via Natsume and Europe via Ocean in 1995, Pocky & Rocky 2 deepens the formula with towns, shops, and new allies. Alongside Rocky, players recruit Little Ninja, Tengy, and Bomber Bob, tossing or fusing with companions to unleash screen-clearing magic.",
+  "story_pt": "Lançado no Japão em 1994 como KiKi KaiKai: Tsukiyo Soushi e em 1995 no Ocidente pela Natsume e pela Ocean, Pocky & Rocky 2 aprofunda a fórmula com vilarejos, lojas e novos aliados. Além de Rocky, é possível recrutar Little Ninja, Tengy e Bomber Bob, arremessando ou se fundindo aos parceiros para soltar magias especiais.",
+  "trivia_en": "Because it arrived late in the SNES lifecycle in small print runs, Pocky & Rocky 2 became one of the most expensive and sought-after SNES cartridges among collectors.",
+  "trivia_pt": "Por ter chegado tarde no ciclo do SNES em tiragens pequenas, Pocky & Rocky 2 se tornou um dos cartuchos mais raros e valiosos do console.",
+  "x_to_y": [
+    {
+      "game": "Pocky & Rocky",
+      "reason_en": "The acclaimed 1992/1993 original featuring pure, non-stop two-player co-op shooting.",
+      "reason_pt": "O original aclamado com foco total em ação cooperativa direta para dois jogadores.",
+      "type": "series"
+    },
+    {
+      "game": "Wild Guns",
+      "reason_en": "Another Natsume-developed SNES action cult classic prized by collectors and co-op fans alike.",
+      "reason_pt": "Outro clássico cult de ação da Natsume no SNES muito disputado por colecionadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Pocky & Rocky 2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

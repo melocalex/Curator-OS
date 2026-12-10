@@ -1,0 +1,42 @@
+{
+  "dev": "Square",
+  "genre": "RPG",
+  "hook_en": "A \"Dream Team\" of RPG legends unites heroes across eras to rewrite history and stop an ancient cosmic doom.",
+  "hook_pt": "O \"Time dos Sonhos\" dos RPGs reúne heróis de várias eras para reescrever o destino e impedir um apocalipse ancestral.",
+  "id": "snes_chrono_trigger",
+  "player_en": "Adored for zero random-encounter interruptions, brisk combo Tech attacks, unforgettable music, and New Game+ with over a dozen endings.",
+  "player_pt": "Venerado por eliminar encontros aleatórios, pelos ataques combinados entre personagens, pela trilha imortal e pelo New Game+ com mais de uma dúzia de finais.",
+  "pub": "Square",
+  "reception_en": "Universally acclaimed upon release and widely revered ever since as one of the greatest video games of all time.",
+  "reception_pt": "Aclamado unanimemente no lançamento e reverenciado até hoje como um dos maiores jogos de todos os tempos.",
+  "sources": "Libretro DB · Wikipedia (Chrono Trigger) · Wikipedia PT",
+  "story_en": "Released in 1995 by Square, Chrono Trigger was crafted by a celebrated \"Dream Team\": Final Fantasy creator Hironobu Sakaguchi, Dragon Quest creator Yuji Horii, and Dragon Ball artist Akira Toriyama, with music composed largely by Yasunori Mitsuda and Nobuo Uematsu. What begins at a peaceful millennial fair in 1000 AD spirals into a time-hopping quest from prehistory to a ruined future to prevent the planet-devouring Lavos from awakening. Its seamless on-map battles, Double and Triple Techs, and branching choices set a permanent benchmark for Japanese RPGs.",
+  "story_pt": "Lançado pela Square em 1995, Chrono Trigger nasceu das mãos de um verdadeiro \"Time dos Sonhos\": Hironobu Sakaguchi (Final Fantasy), Yuji Horii (Dragon Quest) e Akira Toriyama (Dragon Ball), com trilha inesquecível de Yasunori Mitsuda e Nobuo Uematsu. O que começa em uma feira milenar no ano 1000 d.C. vira uma jornada por eras que vão da pré-história a um futuro devastado para deter Lavos. Batalhas direto no mapa, golpes em dupla ou trio e escolhas que mudam o desfecho definiram um marco eterno para os RPGs.",
+  "trivia_en": "Chrono Trigger popularized the term \"New Game+\" in console RPGs, letting players replay with endgame stats to challenge Lavos at almost any point and unlock 13 different endings.",
+  "trivia_pt": "Chrono Trigger popularizou o termo \"New Game+\" nos RPGs de console, permitindo recomeçar com todo o poder acumulado para enfrentar Lavos cedo e descobrir mais de uma dúzia de finais.",
+  "x_to_y": [
+    {
+      "game": "Chrono Cross",
+      "reason_en": "The thematic PlayStation successor exploring parallel dimensions and consequences of time travel.",
+      "reason_pt": "O sucessor espiritual e temático no PlayStation, explorando dimensões paralelas e os ecos da viagem no tempo.",
+      "type": "series"
+    },
+    {
+      "game": "Final Fantasy VI",
+      "reason_en": "Square's other 16-bit SNES masterpiece with unforgettable characters and sweeping drama.",
+      "reason_pt": "A outra obra-prima da Square nos 16 bits, com elenco marcante e narrativa grandiosa.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Secret of Mana",
+      "reason_en": "Lush Square action-RPG sharing vibrant 16-bit artistry and beloved musical storytelling.",
+      "reason_pt": "RPG de ação vibrante da Square que compartilha a beleza artística e o encanto musical do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Chrono Trigger",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

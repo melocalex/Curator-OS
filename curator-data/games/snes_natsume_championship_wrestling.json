@@ -1,0 +1,42 @@
+{
+  "dev": "Natsume",
+  "genre": "Sports",
+  "hook_en": "Time your grapples, climb the turnbuckle, and trade bone-rattling slams in one of the SNES's deepest technical wrestling brawls.",
+  "hook_pt": "Acerte o tempo das chaves, suba no corner e aplique quedas brutais em um dos jogos de luta livre mais técnicos do SNES.",
+  "id": "snes_natsume_championship_wrestling",
+  "player_en": "Wrestling purists consider it one of the finest 16-bit grappling games on the SNES thanks to its timing-based lockups, blood toggle, and crisp tag matches.",
+  "player_pt": "Puristas de luta livre o consideram um dos melhores jogos do gênero nos 16 bits graças às travas por tempo exato, opção de sangue e lutas em dupla afiadas.",
+  "pub": "Natsume",
+  "reception_en": "Critics praised Natsume Championship Wrestling for tight timing mechanics, deep move sets, and four-player tag action, outshining clunky licensed WWF titles of the era.",
+  "reception_pt": "A crítica elogiou Natsume Championship Wrestling pelas mecânicas precisas de tempo, vasto repertório de golpes e lutas em dupla para quatro jogadores, superando jogos licenciados da WWF da época.",
+  "sources": "Libretro DB · Wikipedia (Natsume Championship Wrestling)",
+  "story_en": "Released in North America in 1994, Natsume Championship Wrestling is a localized conversion of Japan's Zen-Nippon Pro Wrestling Dash: Sekai Saikyō Tag. Replacing real All Japan Pro Wrestling stars with 12 fictional grapplers inspired by legends of the ring, it rewards sharp timing during collar-and-elbow tie-ups rather than frantic button-mashing.",
+  "story_pt": "Lançado na América do Norte em 1994, Natsume Championship Wrestling é a adaptação ocidental de Zen-Nippon Pro Wrestling Dash: Sekai Saikyō Tag. Trocando astros reais do Japão por 12 lutadores fictícios inspirados em lendas dos ringues, o jogo premia o ritmo preciso nos agarrões em vez de esmagar botões.",
+  "trivia_en": "Many of the fictional wrestlers' movesets and appearances blatantly mirror real-life icons like Hulk Hogan, Stan Hansen, Mitsuharu Misawa, and Ric Flair.",
+  "trivia_pt": "Muitos dos lutadores fictícios preservam golpes e visuais claramente inspirados em ícones reais como Hulk Hogan, Stan Hansen, Mitsuharu Misawa e Ric Flair.",
+  "x_to_y": [
+    {
+      "game": "Saturday Night Slam Masters",
+      "reason_en": "Capcom's flashy arcade wrestling favorite on SNES with bold character designs.",
+      "reason_pt": "O clássico vibrante de luta livre arcade da Capcom no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Fire Pro Wrestling X Premium",
+      "reason_en": "Takes the same Japanese timing-based grappling philosophy even deeper.",
+      "reason_pt": "Leva ainda mais longe a mesma filosofia japonesa de agarrões por tempo exato.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "WWF WrestleMania: The Arcade Game",
+      "reason_en": "Delivers over-the-top arcade spectacle when you want pure comic-book slams.",
+      "reason_pt": "Entrega espetáculo arcade exagerado para quem busca pancadaria estilizada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Natsume Championship Wrestling",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

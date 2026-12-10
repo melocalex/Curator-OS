@@ -1,0 +1,36 @@
+{
+  "dev": "Scenario Developments",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Switch between first-person dungeon corridors and side-scrolling swordplay across the cursed medieval realm of Middlemere.",
+  "hook_pt": "Alterne entre corredores de masmorras em primeira pessoa e combates laterais de espada no reino medieval amaldiçoado de Middlemere.",
+  "id": "snes_obitus",
+  "player_en": "Remembered by RPG curious players as an atmospheric Amiga-era relic whose maze navigation and clunky combat demand real old-school patience.",
+  "player_pt": "Lembrado por curiosos de RPG como uma relíquia atmosférica da era Amiga cuja navegação em labirintos e combate travado exigem paciência clássica.",
+  "pub": "Psygnosis",
+  "reception_en": "Met with mixed reviews on SNES; critics noted its moody medieval presentation felt dated and stiff next to Japanese 16-bit RPGs of 1994.",
+  "reception_pt": "Teve recepção mista no SNES; críticos acharam a apresentação medieval sombria datada e rígida em comparação aos RPGs japoneses de 16 bits de 1994.",
+  "sources": "Libretro DB · Wikipedia (Obitus)",
+  "story_en": "Originally developed by Scenario Developments for Psygnosis on Amiga, Atari ST, and DOS in 1991, Obitus arrived on the Super NES in 1994 via Bullet-Proof Software. Players awaken as Wil, a university lecturer mysteriously transported to the beleaguered land of Middlemere, and must unite four warring towers. Gameplay blends first-person grid exploration inside dark keeps with side-scrolling forest and cavern skirmishes.",
+  "story_pt": "Desenvolvido originalmente pela Scenario Developments para a Psygnosis no Amiga, Atari ST e DOS em 1991, Obitus chegou ao Super NES em 1994 pela Bullet-Proof Software. O jogador desperta como Wil, um professor universitário misteriosamente transportado à terra conturbada de Middlemere, precisando unir quatro torres rivais. A jogabilidade mistura exploração em primeira pessoa dentro de fortalezas com trechos laterais de combate por florestas e cavernas.",
+  "trivia_en": "Unlike most SNES RPGs that relied purely on buttons, Obitus also supported the Super NES Mouse for managing its dense inventory and menu icons.",
+  "trivia_pt": "Diferente da maioria dos RPGs de SNES, Obitus também oferecia suporte ao Super NES Mouse para gerenciar seu inventário e ícones de menu.",
+  "x_to_y": [
+    {
+      "game": "Drakkhen",
+      "reason_en": "Another early 16-bit Western-styled RPG pairing first-person travel with quirky real-time battles.",
+      "reason_pt": "Outro RPG ocidental de 16 bits que combina exploração em primeira pessoa com batalhas peculiares em tempo real.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Eye of the Beholder",
+      "reason_en": "Delivers deeper grid-based first-person dungeon crawling on the SNES.",
+      "reason_pt": "Entrega exploração de masmorras em grade em primeira pessoa mais profunda no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Obitus",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Headgames",
+  "genre": "Action / Platform",
+  "hook_en": "Leap through classic Hollywood film sets as the Pink Panther, sneaking, disguising, and dodging slapstick hazards across the silver screen.",
+  "hook_pt": "Salte por cenários clássicos de cinema como a Pantera Cor-de-Rosa, usando disfarces e fugindo de armadilhas pastelão pelas telas de Hollywood.",
+  "id": "sega_pink_goes_to_hollywood",
+  "player_en": "Players enjoy the charming cartoon animation and clever movie-genre parodies, while noting its tricky jump physics and high trial-and-error difficulty.",
+  "player_pt": "Jogadores curtem a animação fiel ao desenho e as paródias de filmes clássicos, embora apontem saltos exigentes e trechos de tentativa e erro.",
+  "pub": "Tecmagik",
+  "reception_en": "Contemporary reviews praised the expressive sprite work and lighthearted Pink Panther humor, while criticizing inconsistent collision detection and steep difficulty spikes.",
+  "reception_pt": "Análises da época elogiaram os sprites expressivos e o humor leve da Pantera Cor-de-Rosa, mas criticaram falhas ocasionais de colisão e picos bruscos de dificuldade.",
+  "sources": "Libretro DB · Wikipedia (Pink Goes to Hollywood) · Wikipedia PT",
+  "story_en": "Published by TecMagik in 1993, Pink Goes to Hollywood sent the iconic feline through movie-themed stages parodying Frankenstein, Robin Hood, and westerns. Remarkably, the Genesis version was developed separately by HeadGames while Manley & Associates built the Super NES edition, resulting in distinct level layouts and mechanics despite shared aesthetics. The Genesis release leaned heavily on gadgets, disguises, and slapstick platforming.",
+  "story_pt": "Publicado pela TecMagik em 1993, Pink Goes to Hollywood coloca a famosa pantera em fases que parodiam clássicos como Frankenstein, Robin Hood e faroestes. Curiosamente, a versão de Mega Drive foi feita pela HeadGames de forma independente da edição de Super NES (desenvolvida pela Manley & Associates), resultando em mapas e mecânicas diferentes sob o mesmo tema. No Mega Drive, o foco fica nas engenhocas, disfarces e saltos cheios de humor físico.",
+  "trivia_en": "Even though both 16-bit versions launched under the same title and publisher, their level designs are completely different games under the hood.",
+  "trivia_pt": "Embora as duas versões de 16 bits tenham saído com o mesmo título e publicadora, seus mapas e estruturas são praticamente jogos diferentes por dentro.",
+  "x_to_y": [
+    {
+      "game": "Cool Spot",
+      "reason_en": "Features crisp 16-bit cartoon animation and vibrant licensed platforming.",
+      "reason_pt": "Traz animação caprichada de 16 bits e plataforma licenciada cheia de estilo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Animaniacs",
+      "reason_en": "Parodies Hollywood movie genres with slapstick humor on the Sega Genesis.",
+      "reason_pt": "Também parodia gêneros de Hollywood com humor cartunesco no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Pink Goes to Hollywood",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

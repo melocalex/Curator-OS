@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Platform",
+  "hook_en": "A translated regional GBA listing hinting at an ape-led journey across jungles, ruins, and classic platforming hazards.",
+  "hook_pt": "Entrada regional traduzida de GBA que aponta para uma jornada de plataforma com gorilas por selvas e obstáculos clássicos.",
+  "id": "gba_king_kong_tour",
+  "player_en": "Collectors tracking Asian multi-cartridge dumps recognize this naming style from literal Chinese-to-English ROM directory translations.",
+  "player_pt": "Colecionadores que catalogam coletâneas asiáticas reconhecem esse padrão de nome vindo de traduções literais de diretórios chineses de ROMs.",
+  "pub": "Unknown",
+  "reception_en": "No independent contemporary reviews exist under this translated listing, which serves as a catalog marker in retro databases.",
+  "reception_pt": "Não há análises contemporâneas independentes sob esse título traduzido, que funciona como registro de catálogo em acervos retrô.",
+  "sources": "Archive Catalog Metadata (Translated regional GBA ROM entry)",
+  "story_en": "King Kong Tour is a literal English translation found in regional GBA ROM archives, typically used for Chinese-labeled releases starring Donkey Kong or licensed Kong characters. Within preservation databases, these entries document how beloved Nintendo and movie-tie-in platformers were titled and circulated across Asian handheld markets.",
+  "story_pt": "King Kong Tour é uma tradução literal encontrada em acervos regionais de GBA, geralmente aplicada a edições chinesas de jogos do Donkey Kong ou de personagens licenciados de Kong. Nos bancos de preservação, esses registros mostram como títulos famosos de plataforma circulavam sob nomes próprios no mercado asiático.",
+  "trivia_en": "Many early-2000s handheld compilation menus translated 'Adventure' or 'World' into 'Tour', creating distinctive retro archive names.",
+  "trivia_pt": "Muitos menus de coletâneas portáteis dos anos 2000 traduziam palavras como 'Adventure' ou 'World' para 'Tour', criando nomes peculiares nos acervos.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "Acclaimed GBA port of Rare's jungle platforming classic.",
+      "reason_pt": "Aclamada conversão para GBA do clássico de plataforma na selva da Rare.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario vs. Donkey Kong",
+      "reason_en": "Clever puzzle-platformer starring Mario and Donkey Kong built for the GBA.",
+      "reason_pt": "Inteligente jogo de plataforma e quebra-cabeça com Mario e Donkey Kong no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "King Kong Tour",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

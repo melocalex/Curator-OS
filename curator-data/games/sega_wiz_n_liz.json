@@ -1,0 +1,36 @@
+{
+  "dev": "Bizarre Creations",
+  "genre": "Platform",
+  "hook_en": "Dash at breakneck speed rescuing hopping Wabbits and mixing magic spells in this frantic 16-bit gem.",
+  "hook_pt": "Corra em velocidade alucinante resgatando coelhos e misturando feitiços mágicos nesta joia frenética dos 16 bits.",
+  "id": "sega_wiz_n_liz",
+  "player_en": "Fans love its blistering 60fps pace, cheerful chaos, and addictive cauldron-mixing bonuses.",
+  "player_pt": "Fãs adoram o ritmo alucinante a 60fps, o caos colorido e os bônus viciantes de misturar frutas no caldeirão.",
+  "pub": "Psygnosis",
+  "reception_en": "Praised by 16-bit reviewers on Amiga and Mega Drive for razor-sharp speed, vibrant visuals, and creative arcade replayability.",
+  "reception_pt": "Elogiado pela crítica de 16 bits no Amiga e Mega Drive pela velocidade impressionante, visual vibrante e fator replay criativo.",
+  "sources": "Libretro DB",
+  "story_en": "Released in 1993 by Bizarre Creations and Psygnosis, Wiz 'N' Liz casts players as frantic wizards sprinting across wrapping stages to rescue Wabbits before the timer expires. Between levels, tossing harvested fruits into a cauldron brews wacky spells, bonus mini-games, and temporary power-ups.",
+  "story_pt": "Lançado em 1993 pela Bizarre Creations e Psygnosis, Wiz 'N' Liz coloca você no papel de magos frenéticos correndo por fases circulares para resgatar coelhos antes que o tempo acabe. Entre os estágios, jogar frutas no caldeirão cria feitiços malucos, minijogos e melhorias temporárias.",
+  "trivia_en": "Wiz 'N' Liz was the very first game released by Liverpool studio Bizarre Creations, who later created Project Gotham Racing and Geometry Wars.",
+  "trivia_pt": "Wiz 'N' Liz foi o primeiro jogo lançado pelo estúdio britânico Bizarre Creations, que anos depois criaria Project Gotham Racing e Geometry Wars.",
+  "x_to_y": [
+    {
+      "game": "Zool: Ninja of the 'Nth' Dimension",
+      "reason_en": "Fellow fast-paced European 16-bit platformer bursting with bright colors.",
+      "reason_pt": "Outro jogo europeu veloz de plataforma 16 bits cheio de cores vibrantes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "Classic single-screen arcade chaos built around fruit combos and timers.",
+      "reason_pt": "Caos arcade clássico focado em combos de frutas e corrida contra o relógio.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Wiz 'N' Liz",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

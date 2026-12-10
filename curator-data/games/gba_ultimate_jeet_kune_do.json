@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Unleash lightning-fast kicks and martial arts combos in this translated GBA catalog listing honoring Jeet Kune Do.",
+  "hook_pt": "Desencadeie chutes velozes e combos de artes marciais nesta listagem traduzida de catálogo do GBA inspirada no Jeet Kune Do.",
+  "id": "gba_ultimate_jeet_kune_do",
+  "player_en": "Martial arts game fans spot this title in retro GBA lists as a nod to portable Bruce Lee brawlers and crisp 2D hand-to-hand combat.",
+  "player_pt": "Fãs de jogos de luta reconhecem este título em listas retrô de GBA pela ligação com jogos portáteis de Bruce Lee e combates 2D ágeis.",
+  "pub": "Unknown",
+  "reception_en": "No formal critical consensus exists for this specific translated archive listing, though GBA martial arts brawlers of the era were valued for snappy sprites and straightforward action.",
+  "reception_pt": "Não há consenso crítico formal para esta listagem específica de catálogo traduzido, embora jogos de luta urbana desse estilo no GBA fossem apreciados pelos sprites ágeis e ação direta.",
+  "sources": "Retro GBA ROM catalog archive",
+  "story_en": "Appearing in regional GBA collections as \"Ultimate Jeet Kune Do,\" this entry refers to a handheld martial-arts action title inspired by Bruce Lee's fighting philosophy, frequently cross-listed with Vicarious Visions' Bruce Lee: Return of the Legend. Players brawl through waves of street thugs using fluid punch combinations, high kicks, and disciplined counterattacks.",
+  "story_pt": "Presente em acervos regionais de GBA como \"Ultimate Jeet Kune Do\", esta entrada aponta para um jogo portátil de ação em artes marciais inspirado na filosofia de combate de Bruce Lee, frequentemente associado nas listas a Bruce Lee: Return of the Legend. O jogador enfrenta ondas de adversários usando sequências rápidas de socos, chutes altos e contra-ataques precisos.",
+  "trivia_en": "Jeet Kune Do—translated as \"The Way of the Intercepting Fist\"—was founded by Bruce Lee in 1967 as a hybrid, non-classical martial art.",
+  "trivia_pt": "O Jeet Kune Do — traduzido como \"O Caminho do Punho Interceptador\" — foi criado por Bruce Lee em 1967 como uma arte marcial híbrida e prática.",
+  "x_to_y": [
+    {
+      "game": "Bruce Lee: Return of the Legend",
+      "reason_en": "Delivers authentic GBA martial-arts brawling starring Bruce Lee across cinematic stages.",
+      "reason_pt": "Entrega pancadaria autêntica de artes marciais no GBA estrelada por Bruce Lee em fases cinematográficas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Double Dragon Advance",
+      "reason_en": "Offers tight, hard-hitting 2D street-fighting action tuned for Game Boy Advance.",
+      "reason_pt": "Oferece ação de rua 2D precisa e impactante, lapidada especialmente para o Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Ultimate Jeet Kune Do",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

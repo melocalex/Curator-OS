@@ -1,0 +1,43 @@
+{
+  "dev": "Probe Software",
+  "genre": "Platform",
+  "hook_en": "Shape-shift into hammers, balloons, and helicopters to help a squishy hero escape a toy-filled factory!",
+  "hook_pt": "Transforme-se em martelos, balões e helicópteros para ajudar um herói gelatinoso a escapar de uma fábrica de brinquedos!",
+  "id": "snes_jelly_boy",
+  "player_en": "Retro platformer fans appreciate its colorful European charm, varied morphing powers, and brisk stages, even if its controls feel slippery at times.",
+  "player_pt": "Fãs de plataforma retrô elogiam seu charme europeu colorido, poderes variados de transformação e fases ágeis, apesar dos controles um pouco escorregadios.",
+  "pub": "Ocean Software",
+  "reception_en": "Released exclusively in Europe in 1995, Jelly Boy drew modest praise in PAL magazines for its cheerful visuals and morphing gimmick, though critics noted stiff competition from late-era SNES platformers.",
+  "reception_pt": "Lançado apenas na Europa em 1995, Jelly Boy recebeu elogios moderados da imprensa PAL pelo visual alegre e mecânica de transformação, embora enfrentasse forte concorrência no fim da era SNES.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Jelly Boy)",
+  "story_en": "Developed by British studio Probe Software and published by Ocean Software, Jelly Boy tells the story of a kid turned into a sentient jellybean inside a bizarre factory. Players bounce through themed worlds while transforming into different objects—such as umbrellas, drills, and rockets—to solve light puzzles and defeat toy enemies.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Probe Software e publicado pela Ocean Software, Jelly Boy acompanha um garoto transformado em uma jujuba viva dentro de uma fábrica maluca. O jogador salta por mundos temáticos enquanto muda de forma — virando guarda-chuva, furadeira ou foguete — para superar obstáculos e derrotar inimigos.",
+  "trivia_en": "Jelly Boy was originally planned as a sequel or tie-in concept alongside European mascot platformers, and a Game Boy version launched alongside the Super Nintendo release.",
+  "trivia_pt": "Jelly Boy chegou às lojas europeias acompanhado de uma versão para Game Boy, embora uma continuação planejada para o SNES tenha acabado cancelada.",
+  "x_to_y": [
+    {
+      "game": "Claymates",
+      "reason_en": "Another quirky SNES platformer built around transforming your hero into different shapes.",
+      "reason_pt": "Outro jogo de plataforma peculiar do SNES focado em transformar o protagonista em várias formas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Putty Squad",
+      "reason_en": "Features a squishy, stretchable European mascot with whimsical abilities and colorful stages.",
+      "reason_pt": "Traz outro mascote europeu elástico e gelatinoso com habilidades criativas e fases coloridas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Smart Ball",
+      "reason_en": "Shares the bouncy, shape-shifting blob premise on the Super Nintendo.",
+      "reason_pt": "Compartilha a premissa de uma bolha saltitante que muda de forma no Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Jelly Boy",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

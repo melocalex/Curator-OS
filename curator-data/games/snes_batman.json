@@ -1,0 +1,36 @@
+{
+  "dev": "Software Creations",
+  "genre": "Action",
+  "hook_en": "An unreleased Super NES Batman prototype linked to Software Creations in retro preservation catalogs, distinct from Konami's classics.",
+  "hook_pt": "Um protótipo não lançado de Batman para Super NES ligado à Software Creations em acervos retrô, distinto dos clássicos da Konami.",
+  "id": "snes_batman",
+  "player_en": "Rarely discussed outside SNES prototype archives, since Konami handled the official Batman Returns and Adventures of Batman & Robin hits.",
+  "player_pt": "Raramente comentado fora de arquivos de protótipos do SNES, já que a Konami assinou os sucessos oficiais Batman Returns e Adventures of Batman & Robin.",
+  "pub": "Unreleased",
+  "reception_en": "Never released commercially on Super NES, leaving no contemporary retail reviews.",
+  "reception_pt": "Nunca lançado comercialmente no Super NES, não existindo análises da época.",
+  "sources": "Libretro DB; SNES prototype preservation lists",
+  "story_en": "While Sunsoft delivered beloved Batman games on NES and Genesis, and Konami defined the Dark Knight on SNES with Batman Returns, no commercial SNES game titled simply Batman ever reached stores. Retro database listings link this entry to early unreleased 16-bit prototypes associated with British developer Software Creations.",
+  "story_pt": "Enquanto a Sunsoft entregou grandes jogos do Batman no NES e Mega Drive e a Konami marcou o SNES com Batman Returns, nenhum título comercial de Super Nintendo chamado apenas Batman chegou às lojas. Catálogos retrô ligam esse registro a protótipos iniciais de 16 bits associados ao estúdio britânico Software Creations.",
+  "trivia_en": "Software Creations did ship other notable SNES cartridges, including Plok, Equinox, and Spider-Man & Venom: Maximum Carnage.",
+  "trivia_pt": "A Software Creations lançou outros títulos marcantes no SNES, como Plok, Equinox e Spider-Man & Venom: Maximum Carnage.",
+  "x_to_y": [
+    {
+      "game": "Batman Returns (SNES)",
+      "reason_en": "Konami's iconic 1993 SNES Dark Knight brawler that actually hit retail shelves.",
+      "reason_pt": "O icônico beat 'em up de Batman da Konami no SNES que chegou às lojas em 1993.",
+      "type": "series"
+    },
+    {
+      "game": "The Adventures of Batman & Robin (SNES)",
+      "reason_en": "Celebrated 1994 Konami action game faithful to Batman: The Animated Series.",
+      "reason_pt": "Celebrado jogo de ação de 1994 da Konami fiel à série animada do Batman.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Batman",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

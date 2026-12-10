@@ -1,0 +1,36 @@
+{
+  "dev": "Malibu Games",
+  "genre": "Sports",
+  "hook_en": "Step between the ropes with heavyweight champ Riddick Bowe in a behind-the-shoulder SNES boxing clash packed with tactical jabs and uppercuts.",
+  "hook_pt": "Suba ao ringue com o campeão peso-pesado Riddick Bowe em lutas de boxe táticas por cima do ombro no SNES.",
+  "id": "snes_riddick_bowe_boxing",
+  "player_en": "Boxing fans appreciate its Punch-Out-meets-sim behind-the-fighter camera and custom boxer training mode, making bouts feel up close and physical.",
+  "player_pt": "Fãs de boxe apreciam a câmera por trás do lutador no estilo Punch-Out e o modo de treino personalizado, que deixam cada round mais intenso e tático.",
+  "pub": "Extreme Entertainment",
+  "reception_en": "Critics in 1993 praised its convincing sense of impact, responsive punches, and solid career progression among 16-bit boxing titles.",
+  "reception_pt": "A crítica de 1993 elogiou o impacto convincente dos socos, a boa resposta dos controles e a progressão de carreira entre os jogos de boxe 16-bit.",
+  "sources": "Libretro DB · Wikipedia (Riddick Bowe Boxing)",
+  "story_en": "Released in 1993 for the Super NES, Game Boy, and Game Gear, Riddick Bowe Boxing put players in the corner of the reigning undisputed heavyweight champion. Viewed from an intimate behind-the-shoulder angle, fighters weave, block, and counter-punch their way from amateur ranks to a title showdown against Bowe himself.",
+  "story_pt": "Lançado em 1993 para Super NES, Game Boy e Game Gear, Riddick Bowe Boxing colocou os jogadores na trajetória do então campeão mundial dos pesos-pesados. Com visão aproximada por trás do lutador, você esquiva, bloqueia e contra-ataca desde lutas amadoras até a disputa do cinturão contra o próprio Bowe.",
+  "trivia_en": "In Mexico and parts of the American Southwest, the SNES version was rebranded as Chavez and starred Mexican boxing legend Julio César Chávez instead of Riddick Bowe.",
+  "trivia_pt": "No México e em partes do sudoeste dos Estados Unidos, a versão de SNES foi relançada como Chavez, estrelada pela lenda mexicana Julio César Chávez no lugar de Riddick Bowe.",
+  "x_to_y": [
+    {
+      "game": "Super Punch-Out!!",
+      "reason_en": "Nintendo's gold-standard behind-the-back arcade boxing classic on SNES.",
+      "reason_pt": "O clássico absoluto de boxe arcade com visão traseira da Nintendo no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "George Foreman's KO Boxing",
+      "reason_en": "Another 16-bit heavyweight endorsement title built around timing blocks and haymakers.",
+      "reason_pt": "Outro título 16-bit licenciado por um campeão peso-pesado focado em bloqueios e golpes potentes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Riddick Bowe Boxing",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

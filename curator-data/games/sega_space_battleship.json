@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Shooter / Strategy",
+  "hook_en": "An obscure archival Sega-catalog entry whose title typically appears in unverified ROM preservation lists without confirmed retail history.",
+  "hook_pt": "Um registro obscuro de acervo da Sega que aparece em listas de preservação de ROMs sem histórico comercial ou estúdio confirmados.",
+  "id": "sega_space_battleship",
+  "player_en": "Mainly spotted by completionists sorting international 16-bit ROM sets, lacking an established player following or official manual documentation.",
+  "player_pt": "Encontrado principalmente por colecionadores organizando acervos internacionais de 16 bits, sem comunidade consolidada ou documentação oficial conhecida.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary critical reviews, official Sega catalog listings, or retail records exist under this title.",
+  "reception_pt": "Não há análises de época, registros oficiais da Sega ou histórico comercial documentado sob este título.",
+  "sources": "Libretro DB (Archival Sega Catalog)",
+  "story_en": "Cataloged as \"Space battleship\" in legacy Sega ROM sets, this entry does not match a verified licensed retail cartridge from Sega's North American, European, or Japanese Mega Drive libraries. Titles phrased this way typically originate from literal translations of Asian-market unlicensed cartridges, homebrew tests, or mislabeled compilation dumps. It is preserved here strictly for comprehensive archive tracking.",
+  "story_pt": "Catalogado como \"Space battleship\" em acervos antigos de ROMs da Sega, este registro não corresponde a nenhum cartucho comercial oficial licenciado nas bibliotecas americana, europeia ou japonesa do Mega Drive. Títulos com essa formulação costumam resultar de traduções literais de cartuchos asiáticos não licenciados, testes caseiros ou arquivos renomeados em coletâneas. Permanece registrado apenas para rastreamento completo do acervo.",
+  "trivia_en": "Countless unlicensed 1990s Mega Drive space shooters borrowed names inspired by Space Battleship Yamato when translated literally on overseas cart lists.",
+  "trivia_pt": "Diversos jogos espaciais não licenciados dos anos 1990 herdavam nomes inspirados em Patrulha Estelar (Space Battleship Yamato) ao serem traduzidos literalmente em listas internacionais.",
+  "x_to_y": [
+    {
+      "game": "Thunder Force III",
+      "reason_en": "Offers authentic, blistering 16-bit starship combat on Sega Mega Drive.",
+      "reason_pt": "Oferece combate espacial autêntico e frenético nos 16 bits do Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Gaiares",
+      "reason_en": "Another classic Mega Drive space shooter celebrated for weapon-stealing firepower.",
+      "reason_pt": "Outro clássico shooter espacial do Mega Drive célebre por absorver armas inimigas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Space battleship",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

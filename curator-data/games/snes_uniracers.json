@@ -1,0 +1,43 @@
+{
+  "dev": "DMA Design",
+  "genre": "Racing",
+  "hook_en": "Pull dizzying mid-air flips for turbo speed as a riderless unicycle in DMA Design's blazingly fast 60fps stunt racer.",
+  "hook_pt": "Execute piruetas alucinantes no ar para ganhar turbo com um monociclo autônomo neste jogo frenético a 60 quadros por segundo da DMA Design.",
+  "id": "snes_uniracers",
+  "player_en": "SNES fans still rave about its silky 60fps feel, rock-solid trick combos, and notorious legal history that kept it off digital storefronts.",
+  "player_pt": "Fãs de SNES ainda vibram com a fluidez a 60fps, os combos de manobras e a famosa disputa judicial que impediu qualquer relançamento digital.",
+  "pub": "Nintendo",
+  "reception_en": "Uniracers drew rave reviews upon release for its blistering sense of speed, responsive trick system, and vibrant Silicon Graphics-rendered visuals.",
+  "reception_pt": "Uniracers recebeu críticas entusiasmadas no lançamento pela sensação absurda de velocidade, sistema de manobras responsivo e visuais vibrantes pré-renderizados.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Uniracers)",
+  "story_en": "Created by Scottish studio DMA Design—before its fame with Grand Theft Auto—and published by Nintendo in December 1994, Uniracers strips racing down to pure speed and acrobatics. Riderless unicycles rocket across neon-lit 2D roller-coaster tracks, banking turbo boosts every time you land flips, rolls, and twists. Across 45 tracks split into time trials, circuit races, and stunt arenas, split-screen multiplayer turns every ramp into a fierce duel for momentum.",
+  "story_pt": "Criado pelo estúdio escocês DMA Design — antes da fama com Grand Theft Auto — e publicado pela Nintendo em dezembro de 1994, Uniracers reduz a corrida à velocidade pura e acrobacias. Monociclos sem piloto disparam por pistas 2D em estilo montanha-russa, acumulando impulso a cada giro, mortal ou manobra encaixada no ar. Ao longo de 45 traçados entre corridas, provas contra o relógio e arenas de manobras, o modo para dois jogadores transforma cada rampa em disputa acirrada.",
+  "trivia_en": "Pixar successfully sued DMA Design and Nintendo, claiming the sentient unicycle copied its 1987 short film Red's Dream—halting production after about 300,000 copies and preventing any rerelease.",
+  "trivia_pt": "A Pixar processou com sucesso a DMA Design e a Nintendo alegando que o monociclo copiava seu curta Red's Dream (1987), interrompendo a produção após cerca de 300 mil cópias e vetando relançamentos.",
+  "x_to_y": [
+    {
+      "game": "Unirally",
+      "reason_en": "The European PAL release of the exact same stunt-racing cartridge under a different name.",
+      "reason_pt": "A edição europeia PAL do mesmo cartucho lançada sob outro título.",
+      "type": "series"
+    },
+    {
+      "game": "F-Zero",
+      "reason_en": "Another blistering Nintendo SNES racer defined by razor-sharp speed and futuristic tracks.",
+      "reason_pt": "Outro clássico de corrida da Nintendo no SNES definido por velocidade extrema e pistas futuristas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Stunt Race FX",
+      "reason_en": "Playful Nintendo SNES racer combining quirky vehicle personality with trick-oriented courses.",
+      "reason_pt": "Corrida divertida da Nintendo no SNES unindo veículos carismáticos e pistas repletas de saltos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Uniracers",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Squaresoft",
+  "genre": "Tech Demo",
+  "hook_en": "Witness Squaresoft's early 16-bit engineering prowess in an archival Mode 7 flyover prototype built before their SNES classics.",
+  "hook_pt": "Confira a engenharia inicial da Squaresoft em 16 bits neste protótipo histórico de sobrevoo em Mode 7 anterior aos seus clássicos no SNES.",
+  "id": "snes_squaresoft_mode_7_demo",
+  "player_en": "SNES historians and hardware enthusiasts examine this demo to trace how Square experimented with tilting 3D planes before Secret of Mana and Final Fantasy VI.",
+  "player_pt": "Historiadores do SNES e entusiastas de hardware analisam esta demonstração para observar como a Square testou planos em 3D inclinado antes de Secret of Mana e Final Fantasy VI.",
+  "pub": "Unreleased (Tech Demo)",
+  "reception_en": "Never intended as a commercial game, the demo drew lasting curiosity among preservationists for illustrating Square's rapid mastery of Super Famicom hardware tricks.",
+  "reception_pt": "Sem nunca ter sido planejada como jogo comercial, a demonstração despertou interesse duradouro entre preservacionistas por revelar o rápido domínio da Square sobre o Super Famicom.",
+  "sources": "Libretro DB",
+  "story_en": "Preserved under the name Squaresoft Mode 7 Demo, this unreleased Super Famicom technical showcase highlights Square's early experiments with the SNES's signature scaling and rotation hardware. Rather than a full playable adventure, it demonstrates sweeping pseudo-3D landscapes and sprite perspective effects from the studio's formative 16-bit R&D period. Techniques tested in these internal prototypes directly paved the way for airship flights and world-map travel in Final Fantasy IV, V, and VI.",
+  "story_pt": "Preservada sob o nome Squaresoft Mode 7 Demo, esta demonstração técnica inédita de Super Famicom exibe os primeiros experimentos da Square com o recurso de rotação e escala do SNES. Mais do que um jogo completo, o arquivo mostra paisagens em falso 3D e efeitos de perspectiva vindos da fase inicial de pesquisa do estúdio nos 16 bits. Técnicas testadas nesses protótipos abriram caminho para os voos de aeronave e mapas-múndi de Final Fantasy IV, V e VI.",
+  "trivia_en": "Mode 7 could rotate and scale a single background layer per scanline, which Square famously combined with clever horizon math to make SNES airship flights feel genuinely 3D.",
+  "trivia_pt": "O Mode 7 rotacionava e escalonava uma única camada de fundo por linha de varredura, recurso que a Square combinou com cálculos de horizonte para dar sensação 3D às aeronaves.",
+  "x_to_y": [
+    {
+      "game": "Final Fantasy VI",
+      "reason_en": "See Square's Mode 7 mastery perfected in unforgettable airship flights and opening snow-field marches.",
+      "reason_pt": "Veja o domínio do Mode 7 pela Square aperfeiçoado em voos de aeronave e na abertura pela neve.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Pilotwings",
+      "reason_en": "Nintendo's launch-era showcase dedicated entirely to Mode 7 flight physics and terrain scaling.",
+      "reason_pt": "A vitrine de lançamento da Nintendo dedicada inteiramente à física de voo e terrenos em Mode 7.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unreleased",
+  "title": "Squaresoft Mode 7 Demo",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

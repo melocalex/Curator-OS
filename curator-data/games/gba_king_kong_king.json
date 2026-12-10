@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "A regional GBA catalog entry whose translated title points to a giant-ape action adventure from the handheld's era.",
+  "hook_pt": "Título de catálogo regional do GBA cujo nome traduzido remete a uma aventura de ação estrelada por um gorila gigante.",
+  "id": "gba_king_kong_king",
+  "player_en": "ROM archivists catalog this entry alongside Chinese-localized handheld packs where iconic movie and Nintendo ape titles were renamed.",
+  "player_pt": "Arquivistas de ROMs catalogam este título entre coletâneas chinesas do GBA em que jogos famosos de cinema e da Nintendo receberam nomes traduzidos.",
+  "pub": "Unknown",
+  "reception_en": "Documented primarily in regional ROM preservation lists rather than Western retail coverage, making standalone critical data unavailable.",
+  "reception_pt": "Registrado sobretudo em listas regionais de preservação de ROMs, sem histórico independente de avaliações pela crítica ocidental.",
+  "sources": "Archive Catalog Metadata (Translated regional GBA ROM entry)",
+  "story_en": "King Kong King appears in translated Asian GBA ROM collections, a common naming quirk resulting from literal English conversions of Chinese titles featuring giant apes or the Kong moniker. Because multiple Kong-themed GBA games—including Peter Jackson's King Kong and Kong: King of Atlantis—circulated in such packs, the entry reflects regional catalog preservation rather than a distinct Western retail title.",
+  "story_pt": "King Kong King surge em coletâneas asiáticas traduzidas de GBA, reflexo da conversão literal de títulos chineses ligados a gorilas gigantes ou à marca Kong. Como vários jogos do portátil compartilhavam esse tema — incluindo adaptações de cinema e aventura —, o registro representa uma entrada de catálogo regional, e não um lançamento ocidental distinto.",
+  "trivia_en": "In Chinese gaming parlance, 'King Kong' (Jin Gang) is frequently used for both cinema's Kong and Nintendo's Donkey Kong, often blending titles in translation.",
+  "trivia_pt": "Na tradução chinesa de jogos, o termo usado para 'King Kong' costuma se misturar ao de Donkey Kong, gerando títulos curiosos em listas retrô.",
+  "x_to_y": [
+    {
+      "game": "Kong: The Animated Series",
+      "reason_en": "Official GBA side-scrolling adventure starring the towering ape hero.",
+      "reason_pt": "Aventura lateral oficial do GBA estrelada pelo famoso gorila gigante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "DK: King of Swing",
+      "reason_en": "Offbeat Nintendo ape action game whose Chinese titles often overlap with Kong naming.",
+      "reason_pt": "Jogo de ação da Nintendo com o gorila clássico, frequentemente citado sob nomes parecidos na Ásia.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "King Kong King",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

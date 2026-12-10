@@ -1,0 +1,36 @@
+{
+  "dev": "Angel / Bandai",
+  "genre": "Action",
+  "hook_en": "Unleash super-deformed tokusatsu fury in a Japan-only 1994 Ultraman action brawler.",
+  "hook_pt": "Solte golpes especiais em estilo super-deformado neste jogo de ação japonês de Ultraman de 1994.",
+  "id": "gb_ultraman_chou_toushi_gekiden",
+  "player_en": "Tokusatsu and import collectors enjoy its chunky SD Ultraman sprites and fast boss brawls inspired by the manga tie-in.",
+  "player_pt": "Colecionadores de tokusatsu e importados apreciam os sprites carismáticos em estilo SD e os combates rápidos inspirados no mangá.",
+  "pub": "Angel",
+  "reception_en": "A niche Japan-only licensed release tailored for younger fans of Bandai's Ultraman SD spin-off series.",
+  "reception_pt": "Um lançamento japonês de nicho voltado aos jovens fãs da linha derivada Ultraman SD da Bandai.",
+  "sources": "Libretro DB · Japanese Game Boy release archives (Ultraman Chou Toushi Gekiden, 1994)",
+  "story_en": "Published in Japan in 1994 by Bandai subsidiary Angel, Ultraman Chou Toushi Gekiden adapts the popular manga and OVA series featuring armored, super-deformed Ultraman warriors. Players battle through waves of classic kaiju in brisk side-scrolling action and one-on-one showdowns.",
+  "story_pt": "Publicado no Japão em 1994 pela Angel, subsidiária da Bandai, Ultraman Chou Toushi Gekiden adapta o mangá e OVA com versões super-deformadas e com armaduras dos heróis Ultraman. O jogador enfrenta hordas de kaijus clássicos em fases ágeis de ação e duelos diretos.",
+  "trivia_en": "Chou Toushi Gekiden (\"Super Fighter Legend\") spun out of Bandai's huge early-90s SD (Super Deformed) gashapon craze in Japan.",
+  "trivia_pt": "Chou Toushi Gekiden nasceu no auge da febre japonesa dos anos 1990 pelos bonecos SD (Super Deformed) de máquinas gashapon da Bandai.",
+  "x_to_y": [
+    {
+      "game": "Ultraman Ball",
+      "reason_en": "Another quirky, Japan-exclusive Game Boy Ultraman spin-off by Bandai/Bec.",
+      "reason_pt": "Outro derivado curioso de Ultraman exclusivo do Japão no Game Boy.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SD Battle Oozumou / SD Sengokuden 2",
+      "reason_en": "More classic 1990s super-deformed Japanese tokusatsu & hero action on GB.",
+      "reason_pt": "Mais ação japonesa clássica em estilo SD nos anos 1990 para Game Boy.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ultraman Chou Toushi Gekiden",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

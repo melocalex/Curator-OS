@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Simulation",
+  "hook_en": "Refine your carrier strike plans, submarine blockades, and wartime diplomacy in Koei's expanded Pacific War sequel.",
+  "hook_pt": "Refine seus ataques de porta-aviões, bloqueios submarinos e diplomacia de guerra na sequência expandida da Koei no Pacífico.",
+  "id": "snes_p_t_o_ii_pacific_theater_of_operations",
+  "player_en": "Considered by wargame fans the superior SNES entry thanks to cleaner fleet menus, stronger AI, and richer geopolitical conferences.",
+  "player_pt": "Considerado por fãs de wargames o melhor título da série no SNES graças aos menus mais limpos, IA mais forte e conferências geopolíticas ricas.",
+  "pub": "Koei",
+  "reception_en": "Well regarded among console strategy circles for streamlining the dense original while expanding tactical air and submarine mechanics.",
+  "reception_pt": "Bem conceituado nos círculos de estratégia em console por refinar o original complexo enquanto ampliava mecânicas aéreas e submarinas.",
+  "sources": "Libretro DB",
+  "story_en": "Arriving on SNES in 1995, P.T.O. II: Pacific Theater of Operations builds ambitiously on Koei's 1993 naval simulation. Alongside managing shipyards, radar tech, and multi-carrier task forces, players attend military conferences where rival political factions argue over theater priorities. Improved tactical combat screens give clearer control over bombing runs, torpedo spreads, and island invasions.",
+  "story_pt": "Lançado no SNES em 1995, P.T.O. II: Pacific Theater of Operations expande com ambição a simulação naval de 1993 da Koei. Além de gerenciar estaleiros, radares e forças-tarefa de porta-aviões, o jogador participa de conferências militares nas quais facções políticas disputam prioridades. Telas táticas aprimoradas oferecem maior controle sobre bombardeios, torpedos e invasões anfíbias.",
+  "trivia_en": "P.T.O. II added political army-versus-navy faction disputes inside the player's own command staff—mirroring real wartime cabinet tensions.",
+  "trivia_pt": "P.T.O. II adicionou disputas internas entre exército e marinha no próprio comando do jogador, refletindo tensões históricas reais da guerra.",
+  "x_to_y": [
+    {
+      "game": "P.T.O. - Pacific Theater of Operations",
+      "reason_en": "The 1993 original that established Koei's Pacific naval strategy framework on SNES.",
+      "reason_pt": "O original de 1993 que estabeleceu a base estratégica naval do Pacífico da Koei no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Aerobiz Supersonic",
+      "reason_en": "Shares Koei's crisp 1990s menu aesthetics and global route logistics.",
+      "reason_pt": "Compartilha a estética clássica de menus da Koei nos anos 90 e logística em escala global.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "P.T.O. II - Pacific Theater of Operations",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

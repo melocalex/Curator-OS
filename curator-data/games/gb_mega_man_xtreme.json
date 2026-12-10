@@ -1,0 +1,37 @@
+{
+  "dev": "Capcom",
+  "genre": "Action",
+  "hook_en": "Dash, wall-jump, and slice Mavericks as X in a high-speed Game Boy Color remix of classic Super NES Mega Man X stages.",
+  "hook_pt": "Dê dashes, escale paredes e derrote Mavericks com X nesta adaptação veloz de Mega Man X para o Game Boy Color.",
+  "id": "gb_mega_man_xtreme",
+  "player_en": "Fans marvel at how well Capcom squeezed SNES-era X mobility, armor upgrades, and Zero assists onto an 8-bit handheld cartridge.",
+  "player_pt": "Fãs se impressionam com a forma como a Capcom comprimiu a agilidade do X de SNES, armaduras e apoios de Zero em um cartucho de 8 bits.",
+  "pub": "Capcom",
+  "reception_en": "Well received by critics and players in 2000 as a faithful, energetic portable distillation of Mega Man X and X2.",
+  "reception_pt": "Bem recebido pela crítica e pelo público em 2000 como uma síntese fiel e energética de Mega Man X e X2 no portátil.",
+  "release_date": "2000-10-20",
+  "sources": "Wikipedia (Mega Man Xtreme)",
+  "story_en": "Released in 2000 for the Game Boy Color, Mega Man Xtreme brings the 22nd-century Maverick Hunters into cyberspace when hackers called the Shadow Hunters infiltrate the Mother Computer. Blending stages, weapons, and Mavericks from Mega Man X and X2 alongside original bosses Zain and Geemel, it delivers classic wall-jumping action in three difficulty modes.",
+  "story_pt": "Lançado em 2000 para o Game Boy Color, Mega Man Xtreme leva os Maverick Hunters do século XXII ao ciberespaço quando os Shadow Hunters invadem o Computador Central. Combinando fases, armas e chefes de Mega Man X e X2 com os vilões inéditos Zain e Geemel, entrega ação ágil com escalada em paredes e três níveis de dificuldade.",
+  "trivia_en": "Because the Game Boy Color only has two face buttons, dashing is mapped either to double-tapping forward or pressing a dedicated button combo, which players debated hotly in 2000.",
+  "trivia_pt": "Como o Game Boy Color tem apenas dois botões de ação, o dash é feito com dois toques no direcional, um detalhe que marcou os jogadores da época.",
+  "x_to_y": [
+    {
+      "game": "Mega Man Xtreme 2",
+      "reason_en": "The direct sequel adding playable Zero and tag-team Xtreme Mode.",
+      "reason_pt": "A sequência direta que adiciona Zero jogável e troca de personagens em tempo real.",
+      "type": "series"
+    },
+    {
+      "game": "Mega Man - Dr. Wily's Revenge",
+      "reason_en": "The original 1991 blueprint for adapting console Mega Man into handheld remixes.",
+      "reason_pt": "O precursor de 1991 que estabeleceu a fórmula de remixar Mega Man nos portáteis.",
+      "type": "series"
+    }
+  ],
+  "year": "2000",
+  "title": "Mega Man Xtreme",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Action / Run and Gun",
+  "hook_en": "Hijack jeeps, choppers, and armored walkers through explosive enemy bases in Irem's loud arcade run-and-gun port.",
+  "hook_pt": "Sequestre jipes, helicópteros e robôs bípedes em meio a bases inimigas explosivas nesta conversão arcade explosiva da Irem.",
+  "id": "snes_gunforce",
+  "player_en": "Run-and-gun fans dig its vehicular mayhem and recognize early DNA that Irem's staff later perfected in Metal Slug.",
+  "player_pt": "Fãs de ação curtem o caos com veículos capturáveis e reconhecem aqui o DNA inicial que parte da equipe da Irem refinaria depois em Metal Slug.",
+  "pub": "Irem",
+  "reception_en": "Critics enjoyed the vehicle-jacking gimmick and co-op action in 1992, though Bits Studios' SNES port drew knocks for choppy frame rates and stiff movement compared to Contra III.",
+  "reception_pt": "Críticos gostaram da mecânica de roubar veículos e da ação cooperativa em 1992, embora a conversão da Bits Studios para SNES tenha sido criticada pela taxa de quadros irregular frente a Contra III.",
+  "release_date": "1992-11-27",
+  "sources": "Libretro DB · Wikipedia (GunForce)",
+  "story_en": "Originally unleashed in arcades by Irem in 1991 and ported to the SNES by Bits Studios in 1992, GunForce sends commando units into Terror Island to dismantle an armed uprising. On top of blasting infantry with spread lasers and flamethrowers, players can hop inside enemy jeeps, helicopters, and mechs scattered across every warzone.",
+  "story_pt": "Lançado originalmente nos fliperamas pela Irem em 1991 e convertido para o SNES pela Bits Studios em 1992, GunForce envia comandos à Ilha do Terror para conter um levante armado. Além de abrir caminho com lasers e lança-chamas, os jogadores podem pilotar jipes, helicópteros e mechas inimigos espalhados pelo campo de batalha.",
+  "trivia_en": "Several key developers behind GunForce and its sequel GunForce II later left Irem to form Nazca Corporation, creating the legendary Metal Slug series.",
+  "trivia_pt": "Vários desenvolvedores centrais de GunForce e de sua sequência GunForce II deixaram a Irem depois para fundar a Nazca Corporation e criar a lendária série Metal Slug.",
+  "x_to_y": [
+    {
+      "game": "GunForce: Battle Fire Engulfed Terror Island",
+      "reason_en": "The full arcade-subtitle variant of the exact same SNES run-and-gun release.",
+      "reason_pt": "A variante de título com o subtítulo completo do mesmo jogo de corrida e tiros no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Contra III: The Alien Wars",
+      "reason_en": "Konami's gold-standard SNES run-and-gun blockbuster for silky 16-bit boss spectacles.",
+      "reason_pt": "O padrão ouro da Konami em ação e tiros no SNES, com chefes cinematográficos e ritmo impecável.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cyber Spin",
+      "reason_en": "Another fast-action arcade-born Irem-era SNES thriller, or try Super Turrican for explosive firepower.",
+      "reason_pt": "Ou experimente Super Turrican para ainda mais poder de fogo explosivo em 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "GunForce",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

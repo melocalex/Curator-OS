@@ -1,0 +1,43 @@
+{
+  "dev": "Origin Systems",
+  "genre": "Action",
+  "hook_en": "Brave Britannia's dungeons in a top-down Zelda-style quest to reclaim the stolen Runes of Virtue from the Black Knight.",
+  "hook_pt": "Desbrave as masmorras de Britannia em uma jornada estilo Zelda visto de cima para recuperar as Runas da Virtude roubadas pelo Cavaleiro Negro.",
+  "id": "snes_ultima_runes_of_virtue_ii",
+  "player_en": "Retro RPG fans note its approachable action-puzzle pacing compared to mainline Ultima games, appreciating its crisp pixel art and humorous dialogue.",
+  "player_pt": "Fãs retrô destacam o ritmo acessível de ação e quebra-cabeças em comparação à linha principal de Ultima, elogiando a pixel art limpa e os diálogos bem-humorados.",
+  "pub": "FCI",
+  "reception_en": "Reviews at launch were mixed-to-average, often comparing it unfavorably to The Legend of Zelda: A Link to the Past while still crediting its accessible puzzle design.",
+  "reception_pt": "As críticas de lançamento foram medianas, frequentemente comparando o título de forma desfavorável a A Link to the Past, embora reconhecessem o bom desenho dos quebra-cabeças.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Ultima: Runes of Virtue II)",
+  "story_en": "Developed by Origin Systems and published by FCI and Pony Canyon in 1993–1994 for both Game Boy and Super NES, Ultima: Runes of Virtue II trades complex CRPG stats for brisk overhead action-adventure. Choosing from four classic Ultima heroes—Mariah, Iolo, Shamino, or Dupre—players explore towns, push blocks, disarm traps, and battle monsters to recover eight stolen runes. While sharing its title and premise with the handheld release, the SNES edition rebuilds the quest with richer 16-bit sprites and orchestral-style chiptunes.",
+  "story_pt": "Desenvolvido pela Origin Systems e publicado pela FCI e Pony Canyon entre 1993 e 1994 para Game Boy e Super NES, Ultima: Runes of Virtue II troca as planilhas complexas dos RPGs de PC por ação e aventura ágeis vistas de cima. Escolhendo entre quatro heróis clássicos — Mariah, Iolo, Shamino ou Dupre —, o jogador explora vilarejos, resolve enigmas de empurrar blocos e enfrenta monstros para resgatar oito runas roubadas. Mesmo dividindo o nome com o portátil, a versão de SNES traz gráficos 16-bit próprios e trilha elaborada.",
+  "trivia_en": "Several major Ultima characters make witty appearances in towns, and you can actually ask companions like Lord British for hints throughout the adventure.",
+  "trivia_pt": "Vários personagens tradicionais da franquia Ultima aparecem pelas cidades com falas espirituosas, incluindo o próprio Lord British oferecendo dicas durante a jornada.",
+  "x_to_y": [
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "reason_en": "The gold-standard SNES overhead action-adventure that directly inspired Runes of Virtue II's dungeon feel.",
+      "reason_pt": "A referência suprema de aventura vista de cima no SNES que inspirou diretamente sua jogabilidade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ultima: The False Prophet",
+      "reason_en": "A more traditional, party-based SNES adaptation of Origin's Britannia RPG universe.",
+      "reason_pt": "Uma adaptação de SNES bem mais tradicional e tática dentro do universo de Britannia.",
+      "type": "series"
+    },
+    {
+      "game": "Brain Lord",
+      "reason_en": "An underrated SNES action-RPG heavy on dungeon switches, riddles, and top-down combat.",
+      "reason_pt": "Um RPG de ação subestimado do SNES focado em enigmas de masmorra e combate em tempo real.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ultima - Runes of Virtue II",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

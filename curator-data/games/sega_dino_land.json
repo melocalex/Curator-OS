@@ -1,0 +1,36 @@
+{
+  "dev": "Wolf Team",
+  "genre": "Pinball",
+  "hook_en": "Flip through prehistoric volcanoes and friendly dinosaurs in Wolf Team's charming 16-bit pinball adventure.",
+  "hook_pt": "Dispare por vulcões pré-históricos e dinossauros simpáticos nesta charmosa aventura de pinball da Wolf Team.",
+  "id": "sega_dino_land",
+  "player_en": "Retro pinball fans appreciate its three distinct themed tables, cute dinosaur pixel art, and breezy arcade accessibility.",
+  "player_pt": "Fãs de pinball retrô valorizam as três mesas temáticas distintas, a pixel art fofa de dinossauros e a acessibilidade divertida.",
+  "pub": "Renovation Products / Wolf Team",
+  "reception_en": "Warmly received as a cheerful, solid console pinball title with multiple boards and boss fights, though simpler than Devil's Crush.",
+  "reception_pt": "Bem recebido como um pinball alegre e competente nos consoles com várias mesas e chefes, embora mais simples que Devil's Crush.",
+  "sources": "Libretro DB · Wikipedia (Dino Land)",
+  "story_en": "Developed by Wolf Team and released in 1991 for the Sega Genesis and Sharp X68000, Dino Land swaps gothic pinball gloom for sunny prehistoric fun. Players guide the hero Dino across Land, Water, and Air tables—battling boss creatures along the way—to rescue his kidnapped girlfriend Mecha.",
+  "story_pt": "Desenvolvido pela Wolf Team e lançado em 1991 para Mega Drive e Sharp X68000, Dino Land troca o clima sombrio tradicional do pinball por diversão pré-histórica ensolarada. Os jogadores guiam o herói Dino por mesas de Terra, Água e Ar — enfrentando chefes — para resgatar sua namorada sequestrada.",
+  "trivia_en": "Music was composed by Motoi Sakuraba (later famed for Tales of and Star Ocean), giving this lighthearted dinosaur pinball an unexpectedly energetic progressive-rock soundtrack.",
+  "trivia_pt": "A trilha sonora foi composta por Motoi Sakuraba (futuro nome de peso em Tales of e Star Ocean), dando ao pinball de dinossauros uma energia surpreendente de rock progressivo.",
+  "x_to_y": [
+    {
+      "game": "Devil Crash MD",
+      "reason_en": "Sits at the opposite, darker end of Mega Drive pinball design with fierce speed and depth.",
+      "reason_pt": "Representa o lado mais sombrio e frenético do pinball no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Sonic Spinball",
+      "reason_en": "Another Sega Genesis pinball-adventure hybrid featuring bosses and platform-inspired stages.",
+      "reason_pt": "Outro híbrido de pinball e aventura no Mega Drive com chefes e fases temáticas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Dino Land",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Beam Software",
+  "genre": "Shooter",
+  "hook_en": "Blast waves of mutants for cash and shiny toasters on the wildest deadly game show of 1999!",
+  "hook_pt": "Fuzile ondas de mutantes atrás de dinheiro e prêmios absurdos no game show mais mortal de 1999!",
+  "id": "snes_super_smash_t_v",
+  "player_en": "Players rave about mapping the SNES four face buttons as a second stick, giving the 16-bit port near-arcade twin-stick precision.",
+  "player_pt": "Jogadores celebram o uso dos quatro botões frontais do SNES como segunda alavanca de tiro, garantindo precisão digna do fliperama.",
+  "pub": "Acclaim",
+  "reception_en": "Widely hailed as one of the best home arcade conversions on the SNES, cleverly translating dual-joystick chaos onto a standard gamepad.",
+  "reception_pt": "Amplamente elogiado como uma das melhores conversões de fliperama do SNES, adaptando com genialidade os dois manches ao controle padrão.",
+  "sources": "Libretro DB · Wikipedia (Smash TV)",
+  "story_en": "Created by Robotron: 2084 veterans Eugene Jarvis and Mark Turmell at Williams in 1990, Smash TV arrived on the SNES via Beam Software and Acclaim as Super Smash T.V. Set in a satirical violent game show, one or two contestants sprint through arena rooms grabbing cash, keys, and spread guns while Mutoid Man and screaming bosses close in. Assigning movement to the D-pad and eight-way firing to the A/B/X/Y diamond made the port click instantly.",
+  "story_pt": "Criado por Eugene Jarvis e Mark Turmell na Williams em 1990, Smash TV chegou ao SNES pelas mãos da Beam Software e da Acclaim como Super Smash T.V. Em um programa de TV satírico e violento, um ou dois competidores varrem arenas coletando dinheiro, chaves e armas poderosas enquanto chefes e hordas avançam. Usar o direcional para mover e os botões A/B/X/Y para atirar em oito direções fez a conversão brilhar.",
+  "trivia_en": "\"Big money! Big prizes! I love it!\"—the arcade announcer's digitized catchphrases were faithfully squeezed onto the SNES cartridge.",
+  "trivia_pt": "As falas digitalizadas icônicas do apresentador — como \"Big money! Big prizes! I love it!\" — foram preservadas com clareza no cartucho de SNES.",
+  "x_to_y": [
+    {
+      "game": "Total Carnage",
+      "reason_en": "Mark Turmell's follow-up twin-stick shooter that brought the same frantic arcade firepower to SNES.",
+      "reason_pt": "O sucessor espiritual criado pela mesma equipe, levando tiroteios frenéticos e controle em duas direções ao SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Zombies Ate My Neighbors",
+      "reason_en": "Shares top-down co-op monster-blasting mayhem and campy B-movie humor on the SNES.",
+      "reason_pt": "Compartilha a ação cooperativa em visão superior e o humor trash irresistível no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Smash T.V.",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

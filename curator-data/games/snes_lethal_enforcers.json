@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Action",
+  "hook_en": "Grab the Konami Justifier light gun and blast digitized 90s gangsters across gritty urban shootouts.",
+  "hook_pt": "Empunhe a pistola Konami Justifier e enfrente gângsteres digitalizados em tiroteios urbanos intensos dos anos 90.",
+  "id": "snes_lethal_enforcers",
+  "player_en": "Light-gun collectors remember the blue Justifier revolver fondly, though SNES players note the toned-down palette and lack of blood compared to arcade and Sega CD.",
+  "player_pt": "Colecionadores de pistolas ópticas lembram com carinho do revólver azul Justifier, embora o SNES tenha menos detalhes e censura em comparação ao arcade e ao Sega CD.",
+  "pub": "Konami",
+  "reception_en": "While the arcade original was a hit and sparked Congressional controversy over violence, the censored SNES port drew mixed reviews for reduced visuals and stiff D-pad fallback.",
+  "reception_pt": "Enquanto o arcade fez sucesso e gerou debates políticos sobre violência, a versão censurada de SNES recebeu críticas mistas pelos cortes visuais e pela jogabilidade travada sem a pistola.",
+  "sources": "Libretro DB · Wikipedia (Lethal Enforcers) · Wikipedia PT",
+  "story_en": "Originally a 1992 arcade hit by Konami using digitized live-action photography, Lethal Enforcers cast players as Chicago police officers stopping armored-car heists, drug rings, and hijackers. The 1994 SNES port came bundled with Konami's blue Justifier revolver light gun, bringing gallery-style shooting into living rooms. To meet Nintendo of America's content policies, enemies wore neon palettes and blood effects were removed.",
+  "story_pt": "Originalmente um sucesso de arcade da Konami de 1992 com atores digitalizados, Lethal Enforcers coloca você como um policial enfrentando assaltos a carros-fortes, traficantes e sequestradores. A edição de SNES de 1994 vinha acompanhada do revólver azul Justifier da Konami, levando a experiência de tiro ao alvo para a sala de casa. Para atender às regras da Nintendo da época, os inimigos ganharam cores neon e o sangue foi removido.",
+  "trivia_en": "Lethal Enforcers was famously cited alongside Mortal Kombat during the 1993 U.S. Senate hearings on video game violence, directly helping trigger the creation of the ESRB rating system.",
+  "trivia_pt": "Lethal Enforcers foi citado ao lado de Mortal Kombat nas audiências do Senado dos EUA em 1993 sobre violência nos jogos, ajudando a motivar a criação do sistema de classificação ESRB.",
+  "x_to_y": [
+    {
+      "game": "Yoshi's Safari",
+      "reason_en": "A bright, Super Scope-powered Nintendo rail shooter that showcases SNES light-gun precision.",
+      "reason_pt": "Um jogo de tiro em trilhos colorido da Nintendo que aproveita com precisão a bazuca Super Scope no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "T2: The Arcade Game",
+      "reason_en": "Brings another digitized early-90s arcade light-gun shooter home to the 16-bit console.",
+      "reason_pt": "Traz outro sucesso de tiro arcade digitalizado do início dos anos 90 para os 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wild Guns",
+      "reason_en": "Drops the light gun for controller-friendly arcade gallery shooting with standout sci-fi Western flair.",
+      "reason_pt": "Troca a pistola óptica pelo controle tradicional em um tiroteio arcade impecável de faroeste futurista.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Lethal Enforcers",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

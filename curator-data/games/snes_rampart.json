@@ -1,0 +1,36 @@
+{
+  "dev": "Bitmasters",
+  "genre": "Strategy",
+  "hook_en": "Rebuild shattered castle walls with Tetris-like blocks, place cannons, and blast invading fleets before the timer hits zero.",
+  "hook_pt": "Reconstrua muralhas com peças ao estilo Tetris, posicione canhões e bombardeie frotas inimigas antes que o relógio zere.",
+  "id": "snes_rampart",
+  "player_en": "Strategy fans love its tense three-phase loop—build, fire, repair—especially in furious head-to-head multiplayer battles.",
+  "player_pt": "Fãs de estratégia adoram seu ciclo tenso em três etapas — construir, atirar e reparar — especialmente nas disputas frenéticas contra outro jogador.",
+  "pub": "Electronic Arts",
+  "reception_en": "Praised by 16-bit reviewers for seamlessly translating Atari's brilliant arcade hybrid of action and puzzle defense to the SNES controller.",
+  "reception_pt": "Elogiado pela crítica 16-bit por adaptar com inteligência o brilhante híbrido arcade de ação e defesa com quebra-cabeça da Atari para o controle do SNES.",
+  "sources": "Libretro DB · Wikipedia (Rampart (video game))",
+  "story_en": "Originally created by Atari Games for arcades in 1990, Rampart was ported to the Super NES in 1992 by Bitmasters and published by Electronic Arts. Players alternate between bombarding enemy ships and racing the clock to patch breached fortress walls with polyomino pieces, securing territory around their cannons.",
+  "story_pt": "Criado originalmente pela Atari Games para os fliperamas em 1990, Rampart chegou ao Super NES em 1992 pela Bitmasters e pela Electronic Arts. O jogador alterna entre bombardear navios inimigos e correr contra o tempo para remendar muralhas destruídas com peças de poliminós ao redor de seus canhões.",
+  "trivia_en": "The SNES edition even supports the Super NES Mouse, letting players place wall pieces and aim cannon volleys with point-and-click speed.",
+  "trivia_pt": "A edição de SNES conta com suporte ao Super NES Mouse, permitindo encaixar blocos de muralha e mirar canhões com agilidade de clique.",
+  "x_to_y": [
+    {
+      "game": "Tetris",
+      "reason_en": "Shares the iconic polyomino piece-fitting pressure under a ticking clock.",
+      "reason_pt": "Compartilha a pressão icônica de encaixar peças de poliminós sob um relógio implacável.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Cannon Fodder",
+      "reason_en": "Another sharp 16-bit tactical action title blending quick reflexes with battlefield control.",
+      "reason_pt": "Outro título tático de ação em 16-bit que mistura reflexos rápidos e controle de território.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Rampart",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

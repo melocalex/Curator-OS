@@ -1,0 +1,37 @@
+{
+  "dev": "Million",
+  "genre": "Sports",
+  "hook_en": "Unleash wild super-throws and knock rival teams off the court in this punchy GBA dodgeball favorite.",
+  "hook_pt": "Dispare superarremessos explosivos e derrube os rivais da quadra neste viciante clássico de queimada do GBA.",
+  "id": "gba_super_dodge_ball_advance",
+  "player_en": "Retro sports fans celebrate its crisp sprite animations, addictive special shots, and frantic local multiplayer matches.",
+  "player_pt": "Fãs de esportes retrô celebram os sprites expressivos, os arremessos especiais viciantes e as partidas frenéticas no multiplayer local.",
+  "pub": "Ubisoft",
+  "reception_en": "Earned favorable reviews in 2001 as a thrilling GBA launch-window highlight that faithfully preserved the arcade series' energetic soul.",
+  "reception_pt": "Teve recepção favorável em 2001 como um destaque energético da janela de lançamento do GBA, preservando com fidelidade a alma da série.",
+  "release_date": "2001-06-11",
+  "sources": "Libretro DB · Wikipedia (Super Dodge Ball Advance)",
+  "story_en": "Developed by Million—formed by ex-Technōs Japan staff—and published in 2001 by Atlus in North America and Ubisoft in Europe, Super Dodge Ball Advance brings the beloved arcade dodgeball series to the Game Boy Advance. Players lead custom teams around a global championship, timing dashes and jumps to unleash devastating elemental power throws that send opponents flying. Even without the Kunio-kun cast, its exaggerated expressions and crisp 2D action make every match electric.",
+  "story_pt": "Desenvolvido pela Million — formada por ex-integrantes da Technōs Japan — e publicado em 2001 pela Atlus na América do Norte e pela Ubisoft na Europa, Super Dodge Ball Advance trouxe a querida série de queimada ao Game Boy Advance. Os jogadores comandam equipes por um campeonato mundial, calculando corridas e saltos para disparar arremessos especiais devastadores. Mesmo sem o elenco tradicional de Kunio-kun, as expressões exageradas e a ação 2D ágil deixam cada partida eletrizante.",
+  "trivia_en": "Because Million acquired the rights after Technōs Japan folded, the original cast was replaced with original athletes like Team Rockets—though the signature super-shot physics remain unmistakably Technōs.",
+  "trivia_pt": "Como a Million assumiu a marca após o fechamento da Technōs Japan, o elenco clássico deu lugar a times inéditos como os Rockets, mantendo intacta a física icônica dos super-arremessos.",
+  "x_to_y": [
+    {
+      "game": "Super Dodge Ball (NES)",
+      "reason_en": "The beloved 8-bit classic that defined arcade dodgeball mayhem.",
+      "reason_pt": "O amado clássico de 8 bits que definiu a pancadaria divertida na quadra de queimada.",
+      "type": "series"
+    },
+    {
+      "game": "River City Ransom EX",
+      "reason_en": "A GBA brawler sharing Technōs Japan's unmistakable sprite style and humor.",
+      "reason_pt": "Um beat 'em up no GBA com o mesmo DNA visual e bom humor da escola Technōs Japan.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Super Dodge Ball Advance",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Aspect",
+  "genre": "Platform",
+  "hook_en": "Swing across snow-swept Gotham rooftops with Batman's grappling hook and batarangs to foil Catwoman and the Penguin.",
+  "hook_pt": "Balance-se pelos telhados nevados de Gotham com o gancho e os batarangues do Batman para deter a Mulher-Gato e o Pinguim.",
+  "id": "SMS_batman_returns",
+  "player_en": "Master System enthusiasts rank it among the console's hidden late-era gems thanks to its moody palette and fluid grapple platforming.",
+  "player_pt": "Fãs de Master System o colocam entre as joias tardias do console pelo visual sombrio caprichado e pela mecânica fluida do gancho.",
+  "pub": "Sega",
+  "reception_en": "Well received by 8-bit critics for crafting a tailored action-platformer with atmospheric sprites rather than a watered-down 16-bit port.",
+  "reception_pt": "Bem avaliado pela imprensa especializada por entregar uma aventura feita sob medida para os 8-bits, com ótima atmosfera e jogabilidade própria.",
+  "sources": "Libretro DB · Wikipedia (List of video games featuring Batman)",
+  "story_en": "Developed specifically for Sega's 8-bit systems by Aspect in 1993, Batman Returns stands apart from the 16-bit SNES and Genesis releases. Guided through dark Gothic stages inspired by Tim Burton's film, Batman leaps across gargoyles, swings over pitfalls, and battles circus thugs before confronting Gotham's deadliest villains.",
+  "story_pt": "Desenvolvido especialmente para os consoles 8-bits da Sega pela Aspect em 1993, Batman Returns segue um caminho próprio, distinto das versões de Mega Drive e Super Nintendo. Inspirado no filme de Tim Burton, o jogo leva o Cavaleiro das Trevas por cenários góticos usando batarangues e gancho contra a gangue do Pinguim.",
+  "trivia_en": "You can actually pick between different stage routes and challenge Batman's agility on both easy and hard branching paths.",
+  "trivia_pt": "O jogo permite escolher rotas diferentes em certos trechos, ajustando o desafio entre caminhos mais simples ou repletos de armadilhas.",
+  "x_to_y": [
+    {
+      "game": "Spider-Man vs. The Kingpin (SMS)",
+      "reason_en": "Another atmospheric Sega 8-bit superhero platformer featuring swinging traversal and iconic comic bosses.",
+      "reason_pt": "Outra excelente aventura de super-herói no Master System, com exploração ágil e vilões clássicos dos quadrinhos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Ninja Gaiden (SMS)",
+      "reason_en": "Shares crisp late-era Master System platforming, wall-clinging agility, and moody night stages.",
+      "reason_pt": "Compartilha a agilidade refinada dos jogos tardios do Master System, com fases noturnas e muita ação.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Batman Returns",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

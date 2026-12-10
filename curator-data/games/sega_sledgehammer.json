@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "An undocumented archival Sega ROM catalog entry preserved in legacy preservation sets without verified commercial or studio records.",
+  "hook_pt": "Um registro obscuro e sem documentação comercial preservado em catálogos retrô de ROMs da Sega, sem estúdio ou lançamento oficial confirmados.",
+  "id": "sega_sledgehammer",
+  "player_en": "Preservationists encounter the name solely when indexing comprehensive Sega ROM collections rather than as a recognized retail classic.",
+  "player_pt": "Preservacionistas encontram esse nome apenas ao indexar coleções completas de ROMs de Sega, e não como um título comercial reconhecido.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary press reviews, official Sega licensing data, or commercial sales history exist for this title.",
+  "reception_pt": "Não existem análises de época, registro oficial de licenciamento da Sega ou histórico comercial para este título.",
+  "sources": "Libretro DB (Archival Sega Catalog)",
+  "story_en": "Cataloged under the title \"Sledgehammer\" in certain Sega ROM lists, this entry lacks verified retail publication, developer credits, or official regional release records on the Mega Drive/Genesis. Obscure names of this sort in complete preservation sets generally originate from unlicensed regional cartridges, homebrew prototypes, or mislabeled archival files. It remains documented for historical catalog accuracy.",
+  "story_pt": "Catalogado sob o título \"Sledgehammer\" em certas listas de preservação da Sega, este registro não possui lançamento comercial oficial, desenvolvedora ou publicadora confirmadas no Mega Drive. Nomes obscuros assim em acervos completos geralmente vêm de cartuchos regionais não licenciados, protótipos independentes ou arquivos renomeados em pacotes antigos. Segue documentado apenas para fidelidade de catálogo.",
+  "trivia_en": "Uncataloged Mega Drive dumps from the 1990s gray market often borrowed punchy English action words like \"Sledgehammer\" when translated onto multicart menus.",
+  "trivia_pt": "Cartuchos do mercado paralelo dos anos 1990 costumavam adotar palavras fortes em inglês como \"Sledgehammer\" ao traduzir menus de coletâneas para o público internacional.",
+  "x_to_y": [
+    {
+      "game": "Heavy Nova",
+      "reason_en": "An official early-90s Sega Genesis sci-fi action title with similarly heavy mech combat.",
+      "reason_pt": "Um título oficial de ação sci-fi do início dos anos 1990 no Mega Drive com combates pesados.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Streets of Rage 2",
+      "reason_en": "Delivers iconic, hard-hitting 16-bit brawler impact on the same console.",
+      "reason_pt": "Entrega pancadaria contundente e icônica nos 16 bits do mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Sledgehammer",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

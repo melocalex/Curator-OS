@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "RPG",
+  "hook_en": "Summon dark allies and navigate turn-based battles in this catalog entry from multilingual GBA RPG archives.",
+  "hook_pt": "Invoque aliados sombrios e encare batalhas por turnos nesta entrada de catálogo oriunda de acervos multilíngues de RPG do GBA.",
+  "id": "gba_evil_demon_summoner",
+  "player_en": "Collectors recognize this name as an automated English back-translation used in Asian GBA compilation menus for monster-summoning RPGs.",
+  "player_pt": "Colecionadores reconhecem esse nome como uma tradução automática usada em menus asiáticos de coletâneas do GBA para RPGs de invocação de monstros.",
+  "pub": "Unknown",
+  "reception_en": "Because it is a catalog translation label rather than an official Western release title, it has no standalone Western critical score.",
+  "reception_pt": "Por ser um rótulo traduzido de catálogo e não um lançamento ocidental oficial, não possui avaliações independentes na crítica ocidental.",
+  "sources": "Multilingual GBA catalog index",
+  "story_en": "Evil Demon - Summoner appears in retro compilation indexes as a literal English translation of a Japanese or Chinese-localized GBA title centered on demon or monster summoning. Multilingual handheld ROM packs often converted regional RPG subtitles directly word-for-word, creating distinct catalog entries outside official Western naming.",
+  "story_pt": "Evil Demon - Summoner aparece em índices de coletâneas retrô como tradução literal para o inglês de um título de GBA japonês ou localizado em chinês focado na invocação de demônios e monstros. Pacotes multilíngues costumam converter subtítulos palavra por palavra, gerando entradas distintas fora dos nomes oficiais ocidentais.",
+  "trivia_en": "Literal machine translations of Japanese monster-taming and occult RPGs often produced dramatic titles like \"Evil Demon - Summoner\" in handheld emulation packs.",
+  "trivia_pt": "Traduções literais de RPGs japoneses de ocultismo e captura de monstros frequentemente geravam títulos dramáticos como \"Evil Demon - Summoner\" em pacotes de emulação.",
+  "x_to_y": [
+    {
+      "game": "Shin Megami Tensei: Devil Children - Light Version",
+      "reason_en": "If you enjoy GBA monster-summoning RPGs with dark fantasy themes and demon fusion.",
+      "reason_pt": "Para quem curte RPGs de GBA com invocação de criaturas, fantasia sombria e fusão de demônios.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Summon Night: Swordcraft Story",
+      "reason_en": "If you like vibrant GBA summoning RPGs packed with character charm and crafted gear.",
+      "reason_pt": "Para quem gosta de RPGs de invocação no GBA com muito carisma e criação de equipamentos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Evil Demon - Summoner",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

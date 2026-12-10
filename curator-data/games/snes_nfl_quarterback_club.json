@@ -1,0 +1,36 @@
+{
+  "dev": "Iguana Entertainment",
+  "genre": "Sports",
+  "hook_en": "Test your arm in NFL quarterback skills challenges before leading 11-on-11 drives through historic comebacks.",
+  "hook_pt": "Teste o braço nos desafios de habilidade dos quarterbacks da NFL antes de liderar campanhas 11 contra 11 em viradas históricas.",
+  "id": "snes_nfl_quarterback_club",
+  "player_en": "Fondly remembered for its addictive QB Challenge mini-events and scenario mode, which offered a refreshing break from standard seasons.",
+  "player_pt": "Lembrado com carinho pelos viciantes minieventos do QB Challenge e pelo modo de cenários, que fugiam da rotina das temporadas comuns.",
+  "pub": "LJN",
+  "reception_en": "Well regarded by 16-bit sports critics for pairing crisp pass-target mini-games with deep simulation options and strong multiplayer support.",
+  "reception_pt": "Bem avaliado pela crítica esportiva de 16 bits por combinar minijogos precisos de passe com opções profundas de simulação e bom multiplayer.",
+  "sources": "Libretro DB · Wikipedia (NFL Quarterback Club (video game))",
+  "story_en": "Developed by Iguana Entertainment and published under Acclaim's LJN label for home consoles in late 1994/1995, NFL Quarterback Club expanded an earlier Game Boy skills concept into a full football package. Alongside official Quarterback Challenge events like accuracy targets, obstacle courses, and long-distance throws, players could run full 11-on-11 games and season campaigns. A standout Simulation mode recreated famous nail-biting NFL situations to rewrite on the final drive.",
+  "story_pt": "Desenvolvido pela Iguana Entertainment e publicado pelo selo LJN da Acclaim entre o fim de 1994 e 1995, NFL Quarterback Club expandiu o conceito do título anterior de Game Boy para um pacote completo. Além dos eventos oficiais do Quarterback Challenge, como alvos de precisão, pista de obstáculos e lançamentos longos, dava para jogar partidas completas 11 contra 11 e temporadas. Um modo Simulation desafiava o jogador a reescrever momentos históricos da NFL na última posse de bola.",
+  "trivia_en": "The game supports up to five simultaneous players on SNES via the Super Multitap adapter.",
+  "trivia_pt": "O jogo suporta até cinco jogadores simultâneos no SNES por meio do adaptador Super Multitap.",
+  "x_to_y": [
+    {
+      "game": "NFL Quarterback Club 96",
+      "reason_en": "Follow-up entry adding updated rosters, sharper visuals, and 50 historic scenarios.",
+      "reason_pt": "Sequência que adiciona elencos atualizados, visual refinado e 50 cenários históricos.",
+      "type": "series"
+    },
+    {
+      "game": "Madden NFL '95",
+      "reason_en": "Rival 16-bit NFL simulation offering EA's classic vertical field feel.",
+      "reason_pt": "Simulador rival de NFL nos 16 bits com o estilo clássico de campo vertical da EA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "NFL Quarterback Club",
+  "platform": "snes",
+  "players": "5",
+  "llm_model": "gemini-3-flash"
+}

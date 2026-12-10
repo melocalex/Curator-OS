@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Action-Platformer",
+  "hook_en": "Brace for punishing 16-bit Gothic glory as Sir Arthur double-jumps through undead hordes and cursed armor upgrades.",
+  "hook_pt": "Prepare-se para uma glória gótica implacável em 16 bits enquanto Sir Arthur usa o salto duplo para enfrentar hordas demoníacas.",
+  "id": "snes_super_ghouls_n_ghosts",
+  "player_en": "Retro masochists and platformer veterans worship its crisp double jump, glorious pixel art, and infamous requirement to clear the game twice for the true ending.",
+  "player_pt": "Veteranos de plataforma adoram o salto duplo preciso, a pixel art majestosa e o famoso desafio de zerar a campanha duas vezes seguidas para ver o final verdadeiro.",
+  "pub": "Capcom",
+  "reception_en": "Critically acclaimed as a flagship early-90s Capcom showcase on SNES, lauded for atmospheric visuals and music despite notorious difficulty and occasional slowdown.",
+  "reception_pt": "Aclamado pela crítica como um dos grandes cartões de visita da Capcom no SNES, elogiado pelo visual e trilha sombria apesar da dificuldade brutal e de ocasionais quedas de quadros.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Created by Capcom specifically for the Super NES in 1991–1992, Super Ghouls 'N Ghosts sends valiant knight Sir Arthur back into demon-infested lands to rescue Princess Prin-Prin. It traded upward aiming from Ghouls 'N Ghosts for a signature mid-air double jump alongside bronze, gold, and magic-charging armor tiers.",
+  "story_pt": "Criado pela Capcom especialmente para o Super Nintendo entre 1991 e 1992, Super Ghouls 'N Ghosts manda o cavaleiro Sir Arthur de volta a terras demoníacas para resgatar a princesa Prin-Prin. O jogo trocou o tiro para cima de Ghouls 'N Ghosts por um icônico salto duplo no ar, além de armaduras de bronze e ouro capazes de carregar magias.",
+  "trivia_en": "Just like its arcade predecessors, reaching the final boss once isn't enough—you must replay the quest carrying the Goddess's Bracelet to unlock the true finale.",
+  "trivia_pt": "Assim como nos fliperamas anteriores, chegar ao chefe final uma única vez não basta: é preciso repetir a jornada carregando o bracelete da deusa para enfrentar o verdadeiro desfecho.",
+  "x_to_y": [
+    {
+      "game": "Ghouls 'N Ghosts",
+      "reason_en": "The 1988 arcade and Genesis masterpiece that preceded Sir Arthur's 16-bit SNES quest.",
+      "reason_pt": "A obra-prima de fliperama e Mega Drive de 1988 que antecedeu a aventura de Sir Arthur no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "Pairs naturally as another punishing, atmospheric 1991 SNES Gothic action-platformer.",
+      "reason_pt": "Combina perfeitamente como outro clássico gótico atmosférico e desafiador de 1991 no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Super Ghouls 'N Ghosts",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

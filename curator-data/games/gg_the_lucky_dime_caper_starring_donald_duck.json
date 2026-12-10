@@ -1,0 +1,36 @@
+{
+  "dev": "SEGA",
+  "genre": "Platform",
+  "hook_en": "Swing Donald's mallet and rescue Huey, Dewey, and Louie to reclaim Scrooge's lucky dime from Magica De Spell.",
+  "hook_pt": "Balançe o martelo de Donald e resgate Huguinho, Zezinho e Luisinho para recuperar a Moeda Número Um de Maga Patalójika.",
+  "id": "gg_the_lucky_dime_caper_starring_donald_duck",
+  "player_en": "Beloved by 8-bit platformer fans for its responsive mallet combat, charming Disney character animations, and timeless chiptune soundtrack.",
+  "player_pt": "Querido pelos fãs de plataforma 8-bit pelo combate divertido com o martelo, animações encantadoras e trilha sonora em chiptune inesquecível.",
+  "pub": "SEGA",
+  "reception_en": "Widely acclaimed in 1991 as one of the Game Gear's first killer Disney platformers, proving Sega's portable could rival dedicated home consoles for polish.",
+  "reception_pt": "Amplamente aclamado em 1991 como um dos primeiros grandes clássicos da Disney no Game Gear, provando que o portátil da Sega rivalizava com consoles de mesa em acabamento.",
+  "sources": "Wikipedia (The Lucky Dime Caper Starring Donald Duck)",
+  "story_en": "Developed and published by Sega in 1991 for both Game Gear and Master System, The Lucky Dime Caper Starring Donald Duck follows the hot-tempered duck across seven colorful stages. When sorceress Magica De Spell steals Scrooge McDuck's Number One Dime and kidnaps Donald's nephews, Donald sets out armed with a heavy mallet and throwable frisbees. Taking cues from Sega's hit Castle of Illusion, it pairs crisp platforming with vibrant cartoon bosses and selectable level order.",
+  "story_pt": "Desenvolvido e publicado pela Sega em 1991 para Game Gear e Master System, The Lucky Dime Caper Starring Donald Duck leva o pato temperamental por sete fases coloridas. Quando a bruxa Maga Patalójika rouba a Moeda Número Um do Tio Patinhas e sequestra os sobrinhos, Donald parte ao resgate armado com um martelo pesado e discos arremessáveis. Seguindo os passos de Castle of Illusion, o jogo une plataforma afiada, chefes carismáticos e escolha livre da ordem das fases.",
+  "trivia_en": "In Japan, the game launched as Donald Duck no Lucky Dime, and its success directly led Sega and Aspect to produce the 1993 sequel Deep Duck Trouble.",
+  "trivia_pt": "No Japão, o jogo saiu como Donald Duck no Lucky Dime, e seu sucesso levou a Sega e a Aspect a produzirem a sequência Deep Duck Trouble em 1993.",
+  "x_to_y": [
+    {
+      "game": "Donald Duck no 4-Tsu no Hihou",
+      "reason_en": "The 1993 direct sequel (Deep Duck Trouble) expanding Donald's 8-bit platforming escapades.",
+      "reason_pt": "A sequência direta de 1993 (Deep Duck Trouble) expandindo as aventuras 8-bit de Donald.",
+      "type": "series"
+    },
+    {
+      "game": "Sonic the Hedgehog (Game Gear)",
+      "reason_en": "Fellow 1991 8-bit Sega platforming flagship packed with bright pixel art and catchy tunes.",
+      "reason_pt": "Outro carro-chefe de plataforma 8-bit da Sega em 1991 com pixel art vibrante e músicas marcantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "The Lucky Dime Caper Starring Donald Duck",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

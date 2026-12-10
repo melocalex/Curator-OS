@@ -1,0 +1,36 @@
+{
+  "dev": "Shin'en Multimedia",
+  "genre": "Shooter",
+  "hook_en": "Blast through jaw-dropping pseudo-3D starfields in one of the GBA's boldest launch-day shooters!",
+  "hook_pt": "Rasgue campos estelares em pseudo-3D impressionante neste clássico shooter de estreia do GBA!",
+  "id": "gba_iridion_3d",
+  "player_en": "Hardware buffs marvel at its scaling 3D-like visuals and driving chiptune soundtrack, though some note awkward depth perception.",
+  "player_pt": "Fãs de hardware se impressionam com os gráficos escalonados em pseudo-3D e a trilha eletrônica marcante, embora alguns apontem noção de profundidade desafiadora.",
+  "pub": "THQ",
+  "reception_en": "Remembered as a technical showcase at the GBA's 2001 launch—widely admired for graphics and music despite forgiving shooter depth issues.",
+  "reception_pt": "Lembrado como vitrine técnica na estreia do GBA em 2001 — muito admirado pelo visual e pela trilha sonora, apesar de ressalvas na noção de profundidade.",
+  "sources": "Libretro DB · Wikipedia (Iridion 3D)",
+  "story_en": "Developed by German studio Shin'en Multimedia for the Game Boy Advance's 2001 launch (published by Majesco in North America and THQ in Europe), Iridion 3D is an exhilarating rail shooter. Piloting a lone starfighter across seven stages from Earth to the alien Iridion homeworld, players weave past incoming lasers and colossal bosses rendered via clever software scaling.",
+  "story_pt": "Desenvolvido pelo estúdio alemão Shin'en Multimedia para o lançamento do Game Boy Advance em 2001 (publicado pela Majesco na América do Norte e pela THQ na Europa), Iridion 3D é um rail shooter eletrizante. Pilotando uma nave solitária por sete fases da Terra ao planeta natal dos alienígenas Iridion, você desvia de lasers e enfrenta chefes gigantes com truques engenhosos de escala em software.",
+  "trivia_en": "Shin'en's Manfred Linzner famously pushed the GBA's modest sound chip to deliver crisp, synth-heavy music that stood out among early cartridges.",
+  "trivia_pt": "Manfred Linzner, da Shin'en, extraiu o máximo do chip de som do GBA para criar uma trilha eletrônica nítida que se destacou entre os primeiros cartuchos.",
+  "x_to_y": [
+    {
+      "game": "Iridion II",
+      "reason_en": "Shin'en's celebrated 2003 sequel that switched to an overhead shoot 'em up perspective with stellar polish.",
+      "reason_pt": "A aclamada sequência de 2003 da Shin'en, que mudou para visão aérea com acabamento impecável.",
+      "type": "series"
+    },
+    {
+      "game": "Star Fox (SNES)",
+      "reason_en": "Shares intense behind-the-ship corridor shooting against massive sci-fi bosses.",
+      "reason_pt": "Compartilha tiroteios espaciais intensos com visão traseira contra chefes gigantescos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Iridion 3D",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

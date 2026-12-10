@@ -1,0 +1,36 @@
+{
+  "dev": "Jaleco",
+  "genre": "Shoot'em Up",
+  "hook_en": "Choose your fighter loadout, deploy rotating satellite shields, and blast alien armadas across six sleek 16-bit horizontal stages.",
+  "hook_pt": "Escolha seu armamento, posicione satélites defensivos e destrua frotas alienígenas por seis fases estilosas de navinha horizontal em 16 bits.",
+  "id": "snes_super_e_d_f",
+  "player_en": "Shmup fans love its customizable weapon loadouts and leveling satellites, though early-SNES slowdown is an infamous badge of honor.",
+  "player_pt": "Fãs de navinha curtem a escolha livre de armas e os satélites que sobem de nível, embora a lentidão típica dos primeiros jogos do SNES seja famosa.",
+  "pub": "Jaleco",
+  "reception_en": "Well received in 1991 for colorful sci-fi visuals, punchy synth music, and strategic weapon selection, despite dropping the arcade's two-player co-op.",
+  "reception_pt": "Bem recebido em 1991 pelo visual sci-fi colorido, trilha sintética marcante e escolha estratégica de armas, apesar de cortar o modo cooperativo para dois jogadores do arcade.",
+  "sources": "Libretro DB · Wikipedia (Earth Defense Force (video game))",
+  "story_en": "Originally launched in arcades as E.D.F.: Earth Defense Force in 1991, Jaleco brought the horizontal shooter home to the Super NES later that year as Super E.D.F. Trading two-player co-op for selectable weapon kits and enhanced 16-bit backgrounds, it lets pilots upgrade dual-orbiting Options that automatically absorb fire and strike enemies.",
+  "story_pt": "Lançado primeiro nos fliperamas como E.D.F.: Earth Defense Force em 1991, o jogo ganhou versão caseira para o Super Nintendo no mesmo ano pela própria Jaleco como Super E.D.F. Trocando o cooperativo para dois jogadores por kits de armas selecionáveis e cenários melhorados em 16 bits, o título destaca os satélites orbitais que sobem de nível e bloqueiam tiros.",
+  "trivia_en": "Super E.D.F. later returned to Nintendo players through the Nintendo Switch Online Super NES library, bringing its 1991 shooter action to modern screens.",
+  "trivia_pt": "Super E.D.F. voltou recentemente aos consoles modernos pelo catálogo do Super Nintendo no Nintendo Switch Online.",
+  "x_to_y": [
+    {
+      "game": "Gradius III",
+      "reason_en": "Another flagship early-SNES horizontal space shooter packed with weapon customization and classic slowdown.",
+      "reason_pt": "Outro grande clássico inicial de navinha horizontal no SNES com customização de armas e lentidão lendária.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "Konami's dazzling 16-bit sci-fi shooter mixing horizontal and vertical stages with memorable loadouts.",
+      "reason_pt": "O deslumbrante jogo de nave da Konami em 16 bits que alterna fases horizontais e verticais com armas memoráveis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Super E.D.F.",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

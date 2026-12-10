@@ -1,0 +1,36 @@
+{
+  "dev": "Magic Pockets",
+  "genre": "Platform",
+  "hook_en": "Go-Go-Gadget action! Outsmart Dr. Claw's M.A.D. agents across classic side-scrolling stages!",
+  "hook_pt": "Bugigangas em ação! Supere os agentes da M.A.D. do Dr. Garra em fases clássicas de plataforma lateral!",
+  "id": "gba_inspector_gadget_advance_mission",
+  "player_en": "Cartoon nostalgics appreciate the gadget-swapping gimmick and upbeat GBA rendition of the classic theme spirit.",
+  "player_pt": "Nostálgicos do desenho curtem a mecânica de alternar bugigangas e o clima animado da adaptação portátil.",
+  "pub": "Light & Shadow Productions (LSP)",
+  "reception_en": "Met with lukewarm-to-mixed reviews, praised for licensed charm while critiqued for stiff platforming and trial-and-error traps.",
+  "reception_pt": "Teve recepção morna a mista, elogiado pelo carisma da licença, mas criticado por controles rígidos e armadilhas de tentativa e erro.",
+  "sources": "Libretro DB · Wikipedia (Inspector Gadget: Advance Mission)",
+  "story_en": "Developed by French studio Magic Pockets and published by Light & Shadow Productions (LSP) in 2001, Inspector Gadget: Advance Mission brings the bumbling cyborg detective to the Game Boy Advance. Armed with Inspector Gadget's signature spring-loaded tools—plus occasional assists from Penny and Brain—players thwart Dr. Claw's latest plot across platforming levels.",
+  "story_pt": "Desenvolvido pelo estúdio francês Magic Pockets e publicado pela Light & Shadow Productions (LSP) em 2001, Inspector Gadget: Advance Mission leva o atrapalhado detetive biônico ao Game Boy Advance. Usando as bugigangas clássicas do Inspetor Bugiganga — além da ajuda de Penny e Brain —, o jogador atravessa fases de plataforma para frustrar os planos do Dr. Garra.",
+  "trivia_en": "Magic Pockets became a prolific European handheld developer during the GBA era, crafting dozens of licensed platformers and racing spin-offs.",
+  "trivia_pt": "O estúdio francês Magic Pockets tornou-se um produtor muito ativo em portáteis na era GBA, assinando dezenas de jogos licenciados de plataforma e corrida.",
+  "x_to_y": [
+    {
+      "game": "Inspector Gadget Racing",
+      "reason_en": "Follows up the GBA Inspector Gadget license with a colorful kart-racing spin-off.",
+      "reason_pt": "Dá sequência à licença de Inspetor Bugiganga no GBA com um jogo colorido de corrida de kart.",
+      "type": "series"
+    },
+    {
+      "game": "Sabrina the Teenage Witch: Potion Commotion",
+      "reason_en": "Another European-developed, LSP-published early GBA cartoon platformer.",
+      "reason_pt": "Outro jogo de plataforma animado do início do GBA com desenvolvimento europeu e publicação da LSP.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Inspector Gadget - Advance Mission",
+  "platform": "gba",
+  "players": "3",
+  "llm_model": "gemini-3-flash"
+}

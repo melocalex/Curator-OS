@@ -1,0 +1,42 @@
+{
+  "dev": "Traveller's Tales",
+  "genre": "Platform",
+  "hook_en": "Leap through classic Disney cartoon eras—from black-and-white Steamboat Willie to color epics—in vibrant 16-bit animation.",
+  "hook_pt": "Salte pelas eras clássicas da animação Disney — do preto e branco de Steamboat Willie às cores vibrantes — com fluidez 16 bits.",
+  "id": "snes_mickey_mania",
+  "player_en": "Disney and platforming fans rave about the seamless black-to-color transition in Steamboat Willie and the technical Mode 7-style scaling tricks.",
+  "player_pt": "Fãs da Disney e de plataforma vibram com a transição suave do preto e branco para a cor em Steamboat Willie e com os truques visuais de escala nas fases.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Critics lauded Mickey Mania for capturing classic Disney animation with remarkable fidelity, though some found its trial-and-error jumps and short length unforgiving.",
+  "reception_pt": "A crítica aplaudiu Mickey Mania por reproduzir a animação clássica da Disney com fidelidade impressionante, embora alguns apontassem saltos de tentativa e erro e duração curta.",
+  "sources": "Libretro DB · Wikipedia (Mickey Mania)",
+  "story_en": "Developed by Traveller's Tales and published by Sony Imagesoft in 1994, Mickey Mania celebrates Mickey Mouse's filmography across levels modeled on Steamboat Willie, The Mad Doctor, Moose Hunters, and The Prince and the Pauper. Each stage adapts the visual palette, music, and gags of its source cartoon.",
+  "story_pt": "Desenvolvido pela Traveller's Tales e publicado pela Sony Imagesoft em 1994, Mickey Mania celebra a filmografia do Mickey em fases inspiradas em Steamboat Willie, The Mad Doctor, Moose Hunters e O Príncipe e o Mendigo. Cada etapa recria paleta, música e piadas do desenho original.",
+  "trivia_en": "Mickey Mania was the debut game for young designer David Jaffe, who later went on to direct Twisted Metal and God of War.",
+  "trivia_pt": "Mickey Mania marcou um dos primeiros trabalhos de design de David Jaffe, que anos depois dirigiria Twisted Metal e God of War.",
+  "x_to_y": [
+    {
+      "game": "The Magical Quest Starring Mickey Mouse",
+      "reason_en": "Capcom's beloved SNES Mickey platformer packed with magical costume abilities.",
+      "reason_pt": "O adorado jogo de plataforma do Mickey pela Capcom com roupas de poderes mágicos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Donald in Maui Mallard",
+      "reason_en": "Another lushly animated 16-bit Disney platformer from the mid-1990s.",
+      "reason_pt": "Outro título Disney 16 bits dos anos 90 com animação riquíssima.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Toy Story",
+      "reason_en": "A follow-up 16-bit Disney showcase also crafted by Traveller's Tales.",
+      "reason_pt": "Mais uma vitrine técnica da Disney nos 16 bits também produzida pela Traveller's Tales.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Mickey Mania",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

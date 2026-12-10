@@ -1,0 +1,37 @@
+{
+  "dev": "Graphic State Games",
+  "genre": "Shooter",
+  "hook_en": "Blast through polygonal alien armadas in this Star Fox-inspired 3D rail shooter built for the GBA.",
+  "hook_pt": "Atire contra frotas alienígenas poligonais neste rail shooter 3D inspirado em Star Fox feito para o GBA.",
+  "id": "gba_star_x",
+  "player_en": "Handheld tech enthusiasts admire how smoothly its software-rendered 3D polygons run on the GBA, even if missions feel brief.",
+  "player_pt": "Entusiastas técnicos do portátil admiram a fluidez dos polígonos 3D rodando via software no GBA, mesmo que as missões sejam curtas.",
+  "pub": "Bam Entertainment",
+  "reception_en": "Drew mixed reviews in 2002, applauded for impressive 3D graphics on the GBA hardware while criticized for uneven targeting and short campaign length.",
+  "reception_pt": "Teve recepção mista em 2002, elogiado pelos gráficos 3D impressionantes no hardware do GBA, mas criticado pela mira irregular e campanha curta.",
+  "release_date": "2002-04-15",
+  "sources": "Libretro DB · Wikipedia (Star X)",
+  "story_en": "Developed by British studio Graphic State and published by BAM! Entertainment in 2002, Star X brought behind-the-ship 3D rail-shooting to the Game Boy Advance at a time when Star Fox had yet to appear on the system. Piloting an agile starfighter across ten asteroid fields, planetary canyons, and space stations, players barrel-roll past laser fire and lock onto enemy squadrons. With its branching style and polygonal vessels, it served as an early showcase of 3D ambition on Nintendo's handheld.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Graphic State e publicado pela BAM! Entertainment em 2002, Star X levou o gênero rail shooter em 3D para o Game Boy Advance numa época em que Star Fox ainda não havia dado as caras no portátil. Pilotando um caça espacial por dez fases entre campos de asteroides, desfiladeiros e estações espaciais, o jogador executa manobras evasivas e trava mira em esquadrões inimigos. Suas naves poligonais serviram como uma vitrine precoce da ambição 3D no console.",
+  "trivia_en": "Graphic State created a custom software 3D engine from scratch for the GBA since the handheld lacked dedicated 3D hardware acceleration.",
+  "trivia_pt": "A Graphic State desenvolveu do zero um motor 3D via software para o GBA, já que o portátil não contava com hardware dedicado para aceleração 3D.",
+  "x_to_y": [
+    {
+      "game": "Iridion 3D",
+      "reason_en": "Another early GBA pseudo-3D space rail shooter chasing classic Star Fox thrills.",
+      "reason_pt": "Outro jogo espacial inicial do GBA que apostou em sensação 3D estilo Star Fox.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Star Fox 64",
+      "reason_en": "The Nintendo 64 rail-shooter benchmark whose dogfights Star X clearly channels.",
+      "reason_pt": "A referência do Nintendo 64 cujos combates espaciais serviram de clara inspiração para Star X.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Star X",
+  "platform": "gba",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Compile / HAL Laboratory",
+  "genre": "Puzzle",
+  "hook_en": "Chain colorful falling blobs and drop boulders on Dream Land rivals in Nintendo's snappy Kirby spin on Super Puyo Puyo!",
+  "hook_pt": "Conecte bolhas coloridas em cadeia e despeje pedregulhos nos rivais de Dream Land nesta versão de Super Puyo Puyo estrelada por Kirby!",
+  "id": "snes_kirby_s_avalanche",
+  "player_en": "Puzzle veterans still love its blistering two-player duels, cheeky dialogue cutscenes, and addictive chain-combo mastery.",
+  "player_pt": "Veteranos de quebra-cabeça adoram os duelos frenéticos para dois jogadores, as cenas de diálogo irônicas e a busca por grandes reações em cadeia.",
+  "pub": "Nintendo",
+  "reception_en": "Critics praised Kirby's Avalanche in 1995 as a smart, vibrant localization of Compile's Super Puyo Puyo, giving SNES owners an elite head-to-head competitive puzzler.",
+  "reception_pt": "A crítica elogiou Kirby's Avalanche em 1995 como uma adaptação inteligente e vibrante de Super Puyo Puyo da Compile, entregando aos donos de SNES um quebra-cabeça competitivo de primeira linha.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Kirby's Avalanche)",
+  "story_en": "Developed by Compile and HAL Laboratory and published by Nintendo in 1995, Kirby's Avalanche reimagined Japan's Super Puyo Puyo for Western audiences with Dream Land characters. Players rotate and match falling pairs of colored blobs in groups of four or more to trigger cascading chains that rain nuisance boulders onto an opponent's board.",
+  "story_pt": "Desenvolvido pela Compile e HAL Laboratory e publicado pela Nintendo em 1995, Kirby's Avalanche adaptou o japonês Super Puyo Puyo para o Ocidente com personagens de Dream Land. Os jogadores giram e agrupam pares de bolhas em conjuntos de quatro ou mais para disparar reações em cadeia que jogam pedregulhos no tabuleiro adversário.",
+  "trivia_en": "Ironically, Kirby—normally polite and silent in main games—is unusually snarky and trash-talks opponents between matches throughout Avalanche's story mode.",
+  "trivia_pt": "Curiosamente, Kirby — quase sempre calado e simpático nos jogos principais — aparece surpreendentemente afiado e provocador nos diálogos entre partidas.",
+  "x_to_y": [
+    {
+      "game": "Kirby's Ghost Trap",
+      "reason_en": "The European PAL name for this exact Compile and HAL Laboratory Puyo Puyo adaptation.",
+      "reason_pt": "O título europeu PAL desta mesma adaptação de Puyo Puyo feita pela Compile e HAL Laboratory.",
+      "type": "series"
+    },
+    {
+      "game": "Tetris Attack",
+      "reason_en": "Nintendo's other fiercely addictive 16-bit head-to-head SNES competitive puzzle gem.",
+      "reason_pt": "Outra joia viciante de quebra-cabeça competitivo da Nintendo para dois jogadores no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Dr. Robotnik's Mean Bean Machine",
+      "reason_en": "Sega's Sonic-themed Western localization of the exact same Compile Puyo Puyo formula.",
+      "reason_pt": "A versão ocidental temática de Sonic criada pela Sega sobre a mesma fórmula de Puyo Puyo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Kirby's Avalanche",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

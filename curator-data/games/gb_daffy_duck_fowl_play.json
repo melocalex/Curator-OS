@@ -1,0 +1,42 @@
+{
+  "dev": "Sunsoft / Espirit",
+  "genre": "Platform",
+  "hook_en": "Hunt for riches with Yosemite Sam hot on your heels in Daffy's colorful Game Boy Color platforming caper.",
+  "hook_pt": "Caçe riquezas com Eufrazino em seu encalço nesta divertida aventura de plataforma colorida do Patolino.",
+  "id": "gb_daffy_duck_fowl_play",
+  "player_en": "Fans enjoy the nostalgic Looney Tunes gags and vibrant sprites, though the forgiving platforming leans squarely toward younger players.",
+  "player_pt": "Fãs curtem as piadas nostálgicas dos Looney Tunes e os sprites vibrantes, embora a dificuldade acessível seja voltada ao público jovem.",
+  "pub": "Sunsoft",
+  "reception_en": "Viewed as a bright, cheerful licensed platformer with solid Game Boy Color presentation, though relatively short and uncomplicated.",
+  "reception_pt": "Visto como um jogo de plataforma licenciado alegre e colorido com boa apresentação no Game Boy Color, embora relativamente curto e simples.",
+  "sources": "Wikipedia (Daffy Duck: Fowl Play)",
+  "story_en": "Released in North America in late 1999 and across Japan and Europe in 2000 (as Subette Koron de Oogane Mochi in Japan), Daffy Duck: Fowl Play sends Daffy chasing a treasure map's promise of instant wealth. Across side-scrolling levels filled with slapstick hazards, Daffy dodges Yosemite Sam, Elmer Fudd, and Tasmanian Devil while collecting loot and using comical disguises. Backward compatibility lets original Game Boy owners join the gold rush too.",
+  "story_pt": "Lançado na América do Norte no fim de 1999 e no Japão e Europa em 2000, Daffy Duck: Fowl Play coloca Patolino atrás de um mapa do tesouro que promete riqueza instantânea. Em fases laterais cheias de armadilhas cômicas, ele despista Eufrazino, Hortelino e Taz enquanto coleta ouro e usa disfarces atrapalhados. A compatibilidade retroativa permite jogá-lo também no Game Boy clássico.",
+  "trivia_en": "Its Japanese subtitle, Subette Koron de Oogane Mochi, translates roughly to \"Slip, Tumble, and Get Filthy Rich\"—a fitting motto for Daffy Duck.",
+  "trivia_pt": "Seu subtítulo japonês, Subette Koron de Oogane Mochi, significa algo como \"Escorregue, tropece e fique podre de rico\" — um lema perfeito para o Patolino.",
+  "x_to_y": [
+    {
+      "game": "Daffy Duck (GB)",
+      "reason_en": "The earlier monochrome Game Boy Sunsoft outing starring Daffy as Duck Dodgers.",
+      "reason_pt": "O título anterior da Sunsoft no Game Boy monocromático estrelado por Patolino como Duck Dodgers.",
+      "type": "series"
+    },
+    {
+      "game": "Bugs Bunny: Crazy Castle 3",
+      "reason_en": "Another 1999 Game Boy Color Looney Tunes showcase built around lighthearted cartoon traps.",
+      "reason_pt": "Outro destaque dos Looney Tunes de 1999 no Game Boy Color focado em armadilhas cartunescas leves.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wario Land II",
+      "reason_en": "If greed-fueled platforming and slapstick transformations appeal to you, Wario takes it to genius heights.",
+      "reason_pt": "Se você curte plataforma movida a ganância e transformações cômicas, Wario leva a ideia ao auge.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1999",
+  "title": "Daffy Duck - Fowl Play",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

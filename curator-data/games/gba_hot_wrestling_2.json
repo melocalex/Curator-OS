@@ -1,0 +1,36 @@
+{
+  "dev": "Spike",
+  "genre": "Sports",
+  "hook_en": "Lock up in deep, timing-based pro wrestling bouts with Spike's legendary GBA grappler!",
+  "hook_pt": "Encare lutas técnicas de pro wrestling baseadas em tempo de golpe no lendário título da Spike no GBA!",
+  "id": "gba_hot_wrestling_2",
+  "player_en": "Wrestling purists revere Fire Pro Wrestling 2 for its massive move lists, deep wrestler editor, and skill-based grappling.",
+  "player_pt": "Puristas do wrestling veneram Fire Pro Wrestling 2 pela enorme lista de golpes, editor profundo de lutadores e sistema técnico de agarrões.",
+  "pub": "Spike",
+  "reception_en": "Critically acclaimed as one of the finest portable wrestling games ever made, praised for depth and customization.",
+  "reception_pt": "Aclamado pela crítica como um dos melhores jogos portáteis de wrestling já feitos, elogiado pela profundidade e personalização.",
+  "sources": "GBA Catalog · Fire Pro Wrestling 2 Release History",
+  "story_en": "\"Hot Wrestling 2\" is a literal translation of the Chinese title for Fire Pro Wrestling 2 (known in Japan as Final Fire Pro Wrestling: Yume no Dantai Unei!), developed by Spike in 2002. Built around rhythm-based lockups instead of button mashing, it offers hundreds of moves, multiple match rules, and a beloved Management of the Ring mode in the Japanese edition.",
+  "story_pt": "\"Hot Wrestling 2\" é a tradução literal do nome chinês de Fire Pro Wrestling 2 (lançado no Japão como Final Fire Pro Wrestling: Yume no Dantai Unei!), desenvolvido pela Spike em 2002. Baseado em ritmo e tempo exato nos agarrões em vez de esmagar botões, traz centenas de golpes, várias regras e um adorado modo de gerenciamento na edição japonesa.",
+  "trivia_en": "The Japanese edition included an extensive promotion-management career mode that was trimmed out of the Western release, making both versions prized by fans.",
+  "trivia_pt": "A edição japonesa incluía um extenso modo carreira de gerenciamento de federação que foi cortado da versão ocidental, tornando ambas valorizadas pelos fãs.",
+  "x_to_y": [
+    {
+      "game": "Fire Pro Wrestling (GBA)",
+      "reason_en": "The 2001 GBA launch-window original that brought the Fire Pro formula to handhelds.",
+      "reason_pt": "O original de 2001 no lançamento do GBA que trouxe a fórmula Fire Pro aos portáteis.",
+      "type": "series"
+    },
+    {
+      "game": "WWE Road to WrestleMania X8",
+      "reason_en": "Offers licensed pro-wrestling arcade action on GBA for fans of the squared circle.",
+      "reason_pt": "Oferece ação licenciada de pro wrestling no GBA para quem curte lutas no ringue.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Hot wrestling 2",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

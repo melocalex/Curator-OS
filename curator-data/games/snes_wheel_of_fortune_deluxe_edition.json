@@ -1,0 +1,43 @@
+{
+  "dev": "Imagitec Design",
+  "genre": "Quiz",
+  "hook_en": "Step back onto the studio stage with hundreds of fresh puzzles and sharper 16-bit showmanship in this 1994 Deluxe upgrade.",
+  "hook_pt": "Volte ao palco do programa com centenas de novos painéis e apresentação 16-bit aprimorada nesta edição Deluxe de 1994.",
+  "id": "snes_wheel_of_fortune_deluxe_edition",
+  "player_en": "Retro quiz-show fans prefer Deluxe Edition over the 1992 original thanks to its vastly expanded puzzle bank and cleaner menus.",
+  "player_pt": "Fãs de jogos de auditório preferem a Deluxe Edition ao original de 1992 graças ao banco de enigmas muito maior e aos menus mais ágeis.",
+  "pub": "GameTek",
+  "reception_en": "Critics viewed it as a welcome content refresh for fans of the television show, though core mechanics remained largely unchanged from 1992.",
+  "reception_pt": "A crítica viu o título como uma atualização bem-vinda de conteúdo para fãs do programa de TV, mantendo praticamente intacta a base mecânica de 1992.",
+  "release_date": "1994",
+  "sources": "Libretro DB",
+  "story_en": "Returning to the studio in 1994, Imagitec Design and GameTek upgraded their SNES adaptation with Wheel of Fortune: Deluxe Edition. Retaining the classic three-player wheel-spinning and vowel-buying rules, the cartridge expands the puzzle library with hundreds of fresh clues, refined studio visuals, and smoother Vanna White animations. Solo players can test their vocabulary against computer opponents or pass the pad in spirited couch competitions.",
+  "story_pt": "De volta ao estúdio em 1994, Imagitec Design e GameTek aprimoraram sua adaptação de SNES com Wheel of Fortune: Deluxe Edition. Mantendo as regras clássicas de girar a roleta e comprar vogais para até três jogadores, o cartucho amplia o catálogo com centenas de novos enigmas, cenários mais polidos e animações mais suaves de Vanna White. É possível testar o vocabulário contra o computador ou disputar no sofá com amigos.",
+  "trivia_en": "Deluxe Edition arrived alongside upgraded GameTek editions of Jeopardy! Deluxe Edition, refreshing their entire SNES game-show lineup for 1994.",
+  "trivia_pt": "Deluxe Edition chegou na mesma leva de Jeopardy! Deluxe Edition, renovando toda a linha de programas de auditório da GameTek no SNES em 1994.",
+  "x_to_y": [
+    {
+      "game": "Wheel of Fortune",
+      "reason_en": "The original 1992 SNES game-show cartridge that kicked off the console series.",
+      "reason_pt": "O cartucho original de 1992 que iniciou a série do programa no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Jeopardy! Deluxe Edition",
+      "reason_en": "The matching 1994 SNES trivia upgrade sharing GameTek's sharper mid-90s polish.",
+      "reason_pt": "A edição equivalente de 1994 de Jeopardy! com o mesmo capricho visual.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Monopoly",
+      "reason_en": "Relaxed turn-based SNES parlor favorite for casual family nights.",
+      "reason_pt": "Clássico relaxado de tabuleiro por turnos no SNES para noites em família.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Wheel of Fortune - Deluxe Edition",
+  "platform": "snes",
+  "players": "3",
+  "llm_model": "gemini-3-flash"
+}

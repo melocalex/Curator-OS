@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Strategy",
+  "hook_en": "Roll the dice, claim territory, and summon monsters on a tactical board in Yu-Gi-Oh!'s GBA spin-off.",
+  "hook_pt": "Role os dados, domine espaços e invoque monstros em um tabuleiro tático neste derivado de Yu-Gi-Oh! no GBA.",
+  "id": "gba_game_king_destiny_tour",
+  "player_en": "Yu-Gi-Oh! fans enjoy its relaxed Mario Party-meets-board-game twist, though matches can run long against cautious CPU duelists.",
+  "player_pt": "Fãs de Yu-Gi-Oh! curtem a mistura descontraída de jogo de tabuleiro com duelos, embora as partidas possam ficar longas contra a CPU cautelosa.",
+  "pub": "Konami",
+  "reception_en": "Under its official release title Yu-Gi-Oh! Destiny Board Traveler, critics found it a colorful, lighter board-game spin-off aimed squarely at younger series fans.",
+  "reception_pt": "Sob o título oficial Yu-Gi-Oh! Destiny Board Traveler, a crítica o viu como um derivado de tabuleiro leve e colorido, voltado diretamente aos fãs mais jovens da série.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Listed under \"Game King\"—the literal translation of Yu-Gi-Oh!—Destiny Tour corresponds to Konami's 2004 board-game spin-off Yu-Gi-Oh! Destiny Board Traveler. Instead of standard card-only duels, players roll dice across themed boards, summon monsters onto tiles, and clash to control spaces. It offered a playful change of pace from Konami's mainline GBA card simulators.",
+  "story_pt": "Listado sob \"Game King\" — tradução literal de Yu-Gi-Oh! —, Destiny Tour corresponde ao jogo de tabuleiro Yu-Gi-Oh! Destiny Board Traveler, lançado pela Konami em 2004. Em vez de duelos tradicionais só com cartas, os jogadores rolam dados em tabuleiros temáticos, invocam monstros nas casas e disputam território. A proposta trouxe uma pausa criativa em relação aos simuladores principais de cartas no GBA.",
+  "trivia_en": "In Chinese gaming regions, Yu-Gi-Oh! is literally called \"Youxi Wang\" (Game King), which frequently carried over into ROM index translations.",
+  "trivia_pt": "Em regiões de língua chinesa, Yu-Gi-Oh! é chamado literalmente de \"Youxi Wang\" (Rei dos Jogos / Game King), apelido que acabou migrando para muitas listas de ROMs.",
+  "x_to_y": [
+    {
+      "game": "gba_game_king_sacred_card",
+      "reason_en": "For story-driven GBA Yu-Gi-Oh! card battling from the same franchise.",
+      "reason_pt": "Por batalhas de cartas com modo história da mesma franquia no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "gba_game_king_world_championship_2005",
+      "reason_en": "For full-featured official rulebook dueling on Game Boy Advance.",
+      "reason_pt": "Por duelos completos seguindo as regras oficiais do card game no GBA.",
+      "type": "series"
+    }
+  ],
+  "year": "2004",
+  "title": "Game King - Destiny Tour",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Strategy",
+  "hook_en": "Build a deck, roam Battle City, and duel iconic rivals to claim the Egyptian God Cards on GBA.",
+  "hook_pt": "Monte seu deck, explore a Cidade das Batalhas e enfrente rivais icônicos pelas Cartas dos Deuses Egípcios no GBA.",
+  "id": "gba_game_king_sacred_card",
+  "player_en": "Nostalgic duelists remember its breezy overworld RPG exploration and simplified elemental card rules fondly, even if veterans miss full TCG mechanics.",
+  "player_pt": "Duelistas nostálgicos guardam boas lembranças da exploração em estilo RPG e das regras elementais simplificadas, mesmo que veteranos sintam falta do regulamento completo do TCG.",
+  "pub": "Konami",
+  "reception_en": "Known officially as Yu-Gi-Oh! The Sacred Cards, it drew mixed-to-positive marks for its RPG presentation while drawing critique from competitive players for streamlined rules.",
+  "reception_pt": "Conhecido oficialmente como Yu-Gi-Oh! The Sacred Cards, recebeu avaliações mistas a positivas pela apresentação em RPG, mas foi criticado por jogadores competitivos devido às regras simplificadas.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Cataloged under the literal \"Game King\" translation of Yu-Gi-Oh!, Sacred Card corresponds to Konami's Yu-Gi-Oh! The Sacred Cards (originally Duel Monsters 7 in Japan). Players walk the streets of Battle City, challenge familiar anime characters, and earn deck capacity to wield stronger monsters. Its simplified rock-paper-scissors attribute system made it one of the most approachable GBA entries.",
+  "story_pt": "Catalogado sob a tradução literal \"Game King\" de Yu-Gi-Oh!, Sacred Card corresponde a Yu-Gi-Oh! The Sacred Cards da Konami (originalmente Duel Monsters 7 no Japão). O jogador percorre as ruas da Cidade das Batalhas, desafia personagens clássicos do anime e aumenta a capacidade do deck para invocar monstros mais poderosos. O sistema simplificado de vantagens elementais o tornou um dos títulos mais acessíveis da série no GBA.",
+  "trivia_en": "The game famously lets players obtain and play the Egyptian God Cards in story duels—though each comes with quirky rules and limits.",
+  "trivia_pt": "O jogo ficou famoso por permitir conquistar e usar as Cartas dos Deuses Egípcios nos duelos da história — ainda que com regras e restrições próprias.",
+  "x_to_y": [
+    {
+      "game": "gba_game_king_7_duel_city_legend",
+      "reason_en": "The original Japanese release on which The Sacred Cards is based.",
+      "reason_pt": "A edição original japonesa que serviu de base para The Sacred Cards.",
+      "type": "series"
+    },
+    {
+      "game": "Yu-Gi-Oh! Reshef of Destruction",
+      "reason_en": "The direct GBA RPG sequel with tougher duels and an original follow-up plot.",
+      "reason_pt": "A sequência direta em RPG no GBA com duelos mais difíceis e história inédita.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Game King - Sacred Card",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

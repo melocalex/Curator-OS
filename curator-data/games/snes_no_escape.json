@@ -1,0 +1,36 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Platform",
+  "hook_en": "Scavenge parts, outsmart brutal island gangs, and craft your escape from the penal colony of Absolom.",
+  "hook_pt": "Reúna peças, supere gangues brutais na ilha e construa sua fuga da colônia penal de Absolom.",
+  "id": "snes_no_escape",
+  "player_en": "Retro players remember it as a surprisingly tough movie tie-in whose item-crafting puzzles set it apart from generic jump-and-shooters.",
+  "player_pt": "Jogadores retrô lembram dele como uma adaptação surpreendentemente difícil cujo sistema de criação de itens se destacava dos jogos genéricos de filme.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Met with lukewarm-to-mixed reviews on release due to clunky platforming and trial-and-error crafting, despite moody jungle and fortress visuals.",
+  "reception_pt": "Teve recepção morna a mista no lançamento devido a saltos travados e criação de itens por tentativa e erro, apesar dos cenários sombrios de selva e fortaleza.",
+  "sources": "Libretro DB · Wikipedia (No Escape (video game))",
+  "story_en": "Developed by Bits Studios and published for the SNES by Sony Imagesoft in 1994, No Escape adapts the sci-fi action film starring Ray Liotta. Playing as framed soldier John Robbins, you explore the jungle and wastelands of the prison island Absolom, fighting rival inmates while collecting scrap materials. Combining found parts in your inventory unlocks makeshift weapons and tools needed to build an escape boat.",
+  "story_pt": "Desenvolvido pela Bits Studios e publicado no SNES pela Sony Imagesoft em 1994, No Escape adapta o filme de ação e ficção científica estrelado por Ray Liotta. No papel do soldado John Robbins, você explora a selva e as terras áridas da ilha-prisão de Absolom, enfrentando detentos enquanto coleta sucatas. Combinar peças no inventário cria armas improvisadas e ferramentas indispensáveis para construir um barco de fuga.",
+  "trivia_en": "Unlike many licensed action games that hand out upgrades automatically, No Escape requires players to manually combine scavenged items—a mechanic that stumped many 90s renters without the manual.",
+  "trivia_pt": "Ao contrário de muitos jogos licenciados com melhorias automáticas, No Escape exige combinar itens manualmente no inventário — algo que confundia quem alugava o cartucho sem manual.",
+  "x_to_y": [
+    {
+      "game": "Flashback: The Quest for Identity",
+      "reason_en": "Shares methodical cinematic platforming and atmospheric sci-fi survival tension.",
+      "reason_pt": "Compartilha a plataforma cinematográfica metódica e a tensão atmosférica de sobrevivência sci-fi.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Judge Dredd",
+      "reason_en": "Fellow 16-bit movie adaptation mixing gritty sci-fi environments with side-scrolling combat.",
+      "reason_pt": "Outra adaptação cinematográfica dos 16 bits que mistura cenários sci-fi sombrios e combate lateral.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "No Escape",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

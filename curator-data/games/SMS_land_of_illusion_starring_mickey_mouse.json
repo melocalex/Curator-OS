@@ -1,0 +1,42 @@
+{
+  "dev": "Sega",
+  "genre": "Platform",
+  "hook_en": "Unlock new magical abilities, shrink to mouse-size, and backtrack across a fairy-tale kingdom in the Master System's finest Mickey adventure.",
+  "hook_pt": "Desbloqueie poderes mágicos, encolha de tamanho e explore um reino de contos de fadas na maior aventura do Mickey nos 8-bits.",
+  "id": "SMS_land_of_illusion_starring_mickey_mouse",
+  "player_en": "Universally hailed by Master System fans as one of the console's absolute greatest games, beloved for its exploration, charm, and tight controls.",
+  "player_pt": "Eleito quase por unanimidade pelos fãs como um dos melhores jogos do Master System pela exploração, carisma e controles perfeitos.",
+  "pub": "Sega",
+  "reception_en": "Critically acclaimed across Europe and Brazil as a masterpiece of 8-bit platforming that improved on Castle of Illusion in every way.",
+  "reception_pt": "Aclamado na Europa e no Brasil como uma obra-prima do plataforma 8-bits, superando Castle of Illusion em praticamente tudo.",
+  "sources": "Libretro DB · Wikipedia (Land of Illusion Starring Mickey Mouse)",
+  "story_en": "Created by Sega in 1993 as the 8-bit follow-up to Castle of Illusion, Land of Illusion weaves Metroidvania-style progression into classic Disney magic. When a mysterious Phantom steals a village's protective crystal, Mickey journeys across forests, deserts, and toy castles, earning new skills like climbing ropes and shrinking tiny to uncover hidden paths.",
+  "story_pt": "Criado pela Sega em 1993 como sequência 8-bits de Castle of Illusion, Land of Illusion mistura magia Disney com progressão estilo Metroidvania. Quando um fantasma rouba o cristal protetor de uma vila, Mickey explora florestas, desertos e castelos, ganhando poderes como escalar cordas e encolher para achar rotas secretas.",
+  "trivia_en": "Revisiting earlier levels with new magic powers lets you reach secret stars that permanently extend Mickey's health meter!",
+  "trivia_pt": "Voltar às fases anteriores depois de ganhar novos poderes permite alcançar estrelas secretas que aumentam a barra de vida do Mickey!",
+  "x_to_y": [
+    {
+      "game": "Castle of Illusion Starring Mickey Mouse (SMS)",
+      "reason_en": "The beloved 8-bit original that introduced Mickey's block-throwing illusion platforming.",
+      "reason_pt": "O clássico original de 8-bits que iniciou as aventuras Illusion do Mickey.",
+      "type": "series"
+    },
+    {
+      "game": "Legend of Illusion Starring Mickey Mouse (SMS)",
+      "reason_en": "The Brazilian-exclusive Master System finale of the 8-bit Illusion trilogy.",
+      "reason_pt": "O capítulo final da trilogia Illusion 8-bits, lançado no Master System exclusivamente no Brasil.",
+      "type": "series"
+    },
+    {
+      "game": "Wonder Boy III: The Dragon's Trap (SMS)",
+      "reason_en": "Shares the magic of unlocking new abilities to revisit earlier worlds and uncover secrets.",
+      "reason_pt": "Compartilha a magia de liberar novas habilidades para revisitar áreas e descobrir segredos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Land of Illusion Starring Mickey Mouse",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

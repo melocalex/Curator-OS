@@ -1,0 +1,36 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Sports",
+  "hook_en": "Lead your national squad through officially licensed USA '94 groups with Striker the mascot cheering you on.",
+  "hook_pt": "Comande sua seleção nos grupos oficiais da Copa de 94 sob os olhares do mascote Striker.",
+  "id": "snes_world_cup_usa_94",
+  "player_en": "Retro sports fans enjoy the authentic tournament bracket and nostalgic 1994 presentation, though its stiff top-down passing feels dated beside ISS.",
+  "player_pt": "Fãs de esportes retrô curtem a tabela oficial e o charme nostálgico de 1994, embora os passes rígidos de cima para baixo pareçam datados perto de ISS.",
+  "pub": "U.S. Gold",
+  "reception_en": "Scored modestly against stiffer 16-bit soccer rivals; praised for official FIFA branding and quick matches, but faulted for basic visuals and sticky AI.",
+  "reception_pt": "Teve recepção modesta diante de rivais mais fortes nos 16 bits; elogiado pela licença oficial da FIFA, mas criticado pelo visual simples e IA travada.",
+  "sources": "Libretro DB · Historical game records",
+  "story_en": "As the official licensed video game of the 1994 FIFA World Cup in the United States, World Cup USA '94 was developed by Tiertex and published across platforms by U.S. Gold. The SNES version features all 24 qualified nations plus eight extra teams, alongside editable tournament brackets and penalty shootout modes. Hosted by official mascot Striker the dog, it delivers fast overhead arcade soccer tuned for quick couch rivalries.",
+  "story_pt": "Jogo oficial licenciado da Copa do Mundo FIFA de 1994 nos Estados Unidos, World Cup USA '94 foi desenvolvido pela Tiertex e publicado pela U.S. Gold. A versão de SNES inclui as 24 seleções classificadas e oito equipes extras, com chaves editáveis e disputas de pênaltis. Apresentado pelo mascote oficial Striker, aposta em um futebol arcade rápido visto de cima para partidas diretas no sofá.",
+  "trivia_en": "Players could swap out real 1994 qualifiers for excluded countries like England or France—both of which famously missed the actual tournament.",
+  "trivia_pt": "Era possível substituir seleções classificadas por países que ficaram fora da Copa real de 1994, como Inglaterra e França.",
+  "x_to_y": [
+    {
+      "game": "International Superstar Soccer",
+      "reason_en": "Delivers far richer 16-bit World Cup spectacle and fluid ball control.",
+      "reason_pt": "Entrega um espetáculo de futebol 16 bits muito mais fluido e técnico.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "World Cup Striker",
+      "reason_en": "Another 1994 World Cup-era SNES soccer game with faster Mode 7 presentation.",
+      "reason_pt": "Outro título de futebol de 1994 no SNES com câmera em Mode 7 mais dinâmica.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "World Cup USA 94",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

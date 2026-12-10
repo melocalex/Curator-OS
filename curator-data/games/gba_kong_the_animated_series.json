@@ -1,0 +1,36 @@
+{
+  "dev": "Planet Interactive",
+  "genre": "Platform",
+  "hook_en": "Smash obstacles, climb cliffs, and rescue your human friend in this handheld tie-in to the animated Kong series.",
+  "hook_pt": "Derrube obstáculos, escale paredões e resgate seu amigo humano nesta adaptação portátil da série animada de Kong.",
+  "id": "gba_kong_the_animated_series",
+  "player_en": "Retro platformer players note its dual-character switching between nimble Jason and powerhouse Kong across colorful stages.",
+  "player_pt": "Jogadores de plataforma retrô destacam a troca entre o ágil Jason e o poderoso Kong ao longo das fases coloridas.",
+  "pub": "Bam Entertainment",
+  "reception_en": "Greeted with modest reviews as a straightforward licensed action-platformer that captured the look of the early-2000s cartoon.",
+  "reception_pt": "Recebeu críticas modestas como um jogo licenciado simples de ação e plataforma que capturava bem o visual do desenho dos anos 2000.",
+  "sources": "Libretro DB",
+  "story_en": "Based on the 2000 animated television series, Kong: The Animated Series sends Jason and the towering clone of King Kong on a quest to recover stolen Primal Stones. Developed by Planet Interactive for the GBA, levels mix Kong's brute-force smashing and climbing with nimble platforming segments and boss encounters.",
+  "story_pt": "Baseado na animação televisiva de 2000, Kong: The Animated Series coloca Jason e o clone gigante de King Kong em busca de pedras místicas roubadas. Desenvolvido pela Planet Interactive para o GBA, o jogo alterna a força bruta e escaladas de Kong com trechos ágeis de plataforma e batalhas contra chefes.",
+  "trivia_en": "In the animated show's lore, Dr. Lorna Jenkins cloned King Kong using DNA mixed with Jason's, allowing the two to merge in emergencies.",
+  "trivia_pt": "Na história da animação, a Dra. Lorna Jenkins clonou King Kong misturando o DNA dele ao de Jason, permitindo que os dois se fundissem em emergências.",
+  "x_to_y": [
+    {
+      "game": "Kong: King of Atlantis",
+      "reason_en": "Follow-up GBA tie-in based on the animated film featuring the same Kong cast.",
+      "reason_pt": "Jogo seguinte de GBA baseado no filme animado com o mesmo elenco de Kong.",
+      "type": "series"
+    },
+    {
+      "game": "Tarzan: Return to the Jungle",
+      "reason_en": "Jungle-themed GBA licensed platformer with swinging, climbing, and cartoon pixel art.",
+      "reason_pt": "Plataforma licenciado na selva para GBA com escaladas, cipós e pixel art estilizada.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Kong - The Animated Series",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

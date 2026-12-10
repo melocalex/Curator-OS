@@ -1,0 +1,36 @@
+{
+  "dev": "A.I. Co., Ltd. / Hudson Soft",
+  "genre": "Platform",
+  "hook_en": "Hudson's bald prehistoric hero leaps onto SNES with wild size-shifting candy, crazy transformations, and nonstop slapstick charm.",
+  "hook_pt": "O carequinha pré-histórico da Hudson salta para o SNES com doces que mudam de tamanho, transformações malucas e humor pastelão sem parar.",
+  "id": "snes_super_bonk",
+  "player_en": "Platformer fans love its surreal visual gags—from miniature Bonk climbing giant fruit to Godzilla-sized rampages—even if it plays easier than the TurboGrafx originals.",
+  "player_pt": "Fãs de plataforma adoram as piadas visuais surreais — como Bonk minúsculo escalando frutas gigantes ou crescendo feito um monstro — mesmo sendo mais acessível que os jogos do TurboGrafx.",
+  "pub": "Hudson Soft",
+  "reception_en": "Critics enjoyed its wacky art style and imaginative stage themes, noting it offered colorful family-friendly fun despite modest challenge.",
+  "reception_pt": "A crítica curtiu o estilo artístico excêntrico e os temas criativos das fases, destacando a diversão acessível para toda a família, ainda que sem grande desafio.",
+  "sources": "Libretro DB · Wikipedia (Super Bonk)",
+  "story_en": "Released in 1994 as the fourth entry in the Bonk series (Super Genjin in Japan and Super B.C. Kid in Europe), Super Bonk was developed by A.I. Co., Ltd. and published by Hudson Soft. Ditching strict realism even by series standards, Bonk chomps meat and candy to transform into fiery, crab-like, or colossal forms across prehistoric jungles and contemporary cityscapes.",
+  "story_pt": "Lançado em 1994 como o quarto capítulo da série Bonk (Super Genjin no Japão e Super B.C. Kid na Europa), Super Bonk foi desenvolvido pela A.I. Co., Ltd. e publicado pela Hudson Soft. Ainda mais surreal que os anteriores, o jogo faz Bonk devorar carnes e doces para se transformar em versões flamejantes, colossais ou caranguejo por selvas antigas e cidades modernas.",
+  "trivia_en": "In the Japanese version, a secret area even parodies Hudson's own Bomberman and other familiar studio mascots.",
+  "trivia_pt": "Na versão japonesa, há áreas secretas recheadas de referências bem-humoradas ao próprio Bomberman e a outros mascotes da Hudson.",
+  "x_to_y": [
+    {
+      "game": "Super B.C. Kid",
+      "reason_en": "The European PAL release of this exact same SNES adventure.",
+      "reason_pt": "A edição europeia PAL desta mesma aventura de SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Bonk's Adventure",
+      "reason_en": "The TurboGrafx-16 debut that turned Hudson's headbutting caveman into a cult icon.",
+      "reason_pt": "A estreia no TurboGrafx-16 que transformou o homem das cavernas cabeçudo da Hudson em ícone cult.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Bonk",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

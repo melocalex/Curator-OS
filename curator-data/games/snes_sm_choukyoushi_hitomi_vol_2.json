@@ -1,0 +1,37 @@
+{
+  "dev": "EJ Corporation",
+  "genre": "Adult",
+  "hook_en": "The second mainline disk entry in EJ Corporation's unlicensed 1990s Super Famicom adult visual novel series.",
+  "hook_pt": "O segundo volume principal da série não licenciada de visual novels adultas da EJ Corporation no Super Famicom.",
+  "id": "snes_sm_choukyoushi_hitomi_vol_2",
+  "player_en": "Preserved solely for software-history completeness, Vol. 2 interests collectors studying the technical quirks and underground distribution of unlicensed Japanese Super Famicom disks.",
+  "player_pt": "Preservado apenas para manter completo o registro histórico do console, o Vol. 2 interessa a pesquisadores das peculiaridades técnicas e da distribuição paralela de disquetes no Japão.",
+  "pub": "Seibu Kikaku",
+  "reception_en": "Distributed outside authorized retail channels, Vol. 2 was ignored by official gaming publications and has no mainstream critical record.",
+  "reception_pt": "Distribuído fora dos canais autorizados, o Vol. 2 foi ignorado pela imprensa especializada tradicional e não possui histórico de críticas oficiais.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Super Famicom Unlicensed Preservation Archives",
+  "story_en": "Following the initial installment, SM Choukyoushi Hitomi Vol. 2 continued EJ Corporation's unlicensed Super Famicom visual novel series via Seibu Kikaku in 1994. Players navigate Japanese command-menu prompts paired with static 16-bit scenes, packaged to load directly from backup floppy drives rather than licensed cartridges. Its rapid follow-up variants—including trial and remix editions—show the active underground demand among Japanese copier owners at the time.",
+  "story_pt": "Dando sequência ao primeiro volume, SM Choukyoushi Hitomi Vol. 2 continuou a série não licenciada da EJ Corporation no Super Famicom por meio da Seibu Kikaku em 1994. O título opera com comandos de texto em japonês e cenas estáticas em 16 bits, preparado para rodar direto de unidades de disquete em vez de cartuchos oficiais. O surgimento posterior de versões de teste e remix indica o nicho ativo entre donos de copiadores no Japão na época.",
+  "trivia_en": "Vol. 2 spawned more preserved alternate builds—a Trial Version and a Remix release—than any other chapter in the Hitomi series.",
+  "trivia_pt": "O Vol. 2 gerou mais versões alternativas preservadas — uma Trial Version e uma edição Remix — do que qualquer outro capítulo da série Hitomi.",
+  "x_to_y": [
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 2 Remix",
+      "reason_en": "An updated re-release of the second volume distributed by EJ Corporation in 1994.",
+      "reason_pt": "Uma relançamento atualizado do segundo volume distribuído pela própria EJ Corporation em 1994.",
+      "type": "series"
+    },
+    {
+      "game": "SM Choukyoushi Hitomi Vol. 1",
+      "reason_en": "The opening chapter of EJ Corporation's unlicensed Super Famicom series.",
+      "reason_pt": "O capítulo de estreia da série não licenciada da EJ Corporation no Super Famicom.",
+      "type": "series"
+    }
+  ],
+  "year": "1994",
+  "title": "SM Choukyoushi Hitomi Vol. 2",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

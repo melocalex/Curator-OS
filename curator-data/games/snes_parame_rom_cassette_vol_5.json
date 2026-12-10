@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Compilation / Homebrew",
+  "hook_en": "An obscure Japanese Super Famicom ROM cassette entry preserved as a curious relic of independent cartridge releases.",
+  "hook_pt": "Um obscuro cartucho japonês de Super Famicom preservado como uma curiosidade das edições independentes da era 16-bit.",
+  "id": "snes_parame_rom_cassette_vol_5",
+  "player_en": "Collectors and preservationists treat it as a niche archival curiosity rather than a mainstream playable classic.",
+  "player_pt": "Colecionadores e preservacionistas o encaram como uma raridade de arquivo, mais curiosa pelo formato do que pela jogabilidade tradicional.",
+  "pub": "Unknown",
+  "reception_en": "Never distributed through mainstream retail channels, it remains undocumented by contemporary gaming press and known mainly through ROM preservation catalogs.",
+  "reception_pt": "Sem distribuição comercial tradicional, não recebeu cobertura da imprensa da época e é conhecido hoje apenas por catálogos de preservação.",
+  "sources": "Libretro DB · Retro Museum Archive",
+  "story_en": "Parame ROM Cassette Vol. 5 appears in Super Famicom preservation archives as an obscure Japanese compilation or independent ROM cassette release. Little public documentation survives regarding its original creator, release date, or distribution channel beyond cataloged cartridge dumps.",
+  "story_pt": "Parame ROM Cassette Vol. 5 aparece em acervos de preservação de Super Famicom como um obscuro lançamento japonês independente em formato de cassete ROM. Quase não há registros públicos sobre seus autores originais, data exata ou forma de distribuição além das catalogações digitais.",
+  "trivia_en": "Its \"Vol. 5\" subtitle indicates it belonged to a numbered series of small-run Japanese ROM cassettes rather than a standard retail Super Famicom game.",
+  "trivia_pt": "O subtítulo \"Vol. 5\" sugere que fazia parte de uma série numerada de pequenos cartuchos japoneses, distinta dos lançamentos comerciais comuns da Nintendo.",
+  "x_to_y": [
+    {
+      "game": "Super Mario All-Stars",
+      "reason_en": "If you enjoy exploring multi-game Super Famicom cartridge compilations with much higher production polish.",
+      "reason_pt": "Se você curte coletâneas em cartucho para Super Nintendo com acabamento de estúdio consagrado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Action 52",
+      "reason_en": "Another oddball unlicensed multi-game cartridge artifact cherished by retro preservationists.",
+      "reason_pt": "Outro artefato não licenciado de coletânea em cartucho que desperta a curiosidade de preservacionistas retrô.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Parame ROM Cassette Vol. 5",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

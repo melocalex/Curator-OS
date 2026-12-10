@@ -1,0 +1,43 @@
+{
+  "dev": "Taito",
+  "genre": "Platform",
+  "hook_en": "Roll the stone dice across a Bedrock board game and tackle cartoon platform stages with Fred and Barney!",
+  "hook_pt": "Role os dados de pedra em um tabuleiro de Bedrock e encare fases de plataforma cartunescas com Fred e Barney!",
+  "id": "snes_the_flintstones_the_treasure_of_sierra_mad",
+  "player_en": "Fans adore its two-player alternating board-game race and whimsical Hanna-Barbera Saturday-morning cartoon presentation.",
+  "player_pt": "Fãs adoram a disputa alternada para dois jogadores no tabuleiro e o visual fiel aos desenhos clássicos da Hanna-Barbera.",
+  "pub": "Taito",
+  "reception_en": "Critics enjoyed the inventive fusion of board-game progression and side-scrolling platforming, praising its faithful cartoon charm.",
+  "reception_pt": "A crítica gostou da fusão criativa entre avanço em tabuleiro e fases de plataforma, elogiando o carisma fiel ao desenho animado.",
+  "release_date": "1994-03",
+  "sources": "Wikipedia (The Flintstones: The Treasure of Sierra Madrock)",
+  "story_en": "Released by Taito in 1994 and inspired by the classic 1960s cartoon rather than the live-action movie, The Treasure of Sierra Madrock sends Fred Flintstone and Barney Rubble racing to claim a legendary Bedrock fortune. Between side-scrolling club-swinging stages and mini-games, players navigate an interactive board where rival characters can steal turns or trigger hazards.",
+  "story_pt": "Lançado pela Taito em 1994 e inspirado no desenho clássico dos anos 60 — e não no filme —, The Treasure of Sierra Madrock coloca Fred Flintstone e Barney Rubble numa corrida por um tesouro lendário de Bedrock. Entre fases laterais de plataforma e minijogos, você percorre um tabuleiro interativo em que rivais podem roubar turnos ou ativar armadilhas.",
+  "trivia_en": "The title is a playful stone-age pun on B. Traven's 1927 adventure novel and classic film The Treasure of the Sierra Madre.",
+  "trivia_pt": "O título é um trocadilho pré-histórico com o clássico romance de 1927 e filme O Tesouro de Sierra Madre (The Treasure of the Sierra Madre).",
+  "x_to_y": [
+    {
+      "game": "The Flintstones",
+      "reason_en": "Ocean's 1995 platformer based on the live-action movie for a more traditional stage-by-stage run.",
+      "reason_pt": "O jogo de plataforma de 1995 da Ocean baseado no filme, para uma progressão linear tradicional.",
+      "type": "series"
+    },
+    {
+      "game": "The Flintstones: The Rescue of Dino & Hoppy",
+      "reason_en": "Taito's beloved NES predecessor featuring tight club platforming and classic Bedrock humor.",
+      "reason_pt": "O querido antecessor da Taito no NES, com plataforma precisa e humor clássico de Bedrock.",
+      "type": "series"
+    },
+    {
+      "game": "Tiny Toon Adventures: Buster Busts Loose!",
+      "reason_en": "Another vibrant early-90s SNES cartoon platformer brimming with faithful animation and mini-games.",
+      "reason_pt": "Outro vibrante jogo de plataforma de desenho animado dos anos 90 no SNES cheio de humor e minijogos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Flintstones - The Treasure of Sierra Madrock",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

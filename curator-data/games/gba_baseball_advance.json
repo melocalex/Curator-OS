@@ -1,0 +1,36 @@
+{
+  "dev": "Smilebit",
+  "genre": "Sports",
+  "hook_en": "Step into the batter's box in Sega's Smilebit swan song for the Greatest Nine lineage—one of GBA's finest baseball games.",
+  "hook_pt": "Entre na caixa de rebatida na despedida da linha Greatest Nine pela Smilebit — um dos melhores jogos de beisebol do GBA.",
+  "id": "gba_baseball_advance",
+  "player_en": "Retro sports communities consistently rank Baseball Advance at or near the top of GBA baseball games for its tight pitching-batting duel, deep MLB rosters, and crisp 16-bit-style presentation.",
+  "player_pt": "Comunidades de esportes retrô colocam Baseball Advance no topo dos jogos de beisebol do GBA pelo duelo afiado entre arremesso e rebatida, elencos completos da MLB e visual limpo estilo 16 bits.",
+  "pub": "SEGA",
+  "reception_en": "Critics praised Baseball Advance upon release for combining authentic MLB/MLBPA licensing with remarkably responsive arcade-sim gameplay and clean handheld readability.",
+  "reception_pt": "A crítica elogiou Baseball Advance no lançamento por unir licenças oficiais da MLB e MLBPA a uma jogabilidade incrivelmente responsiva e ótima leitura visual na tela do portátil.",
+  "sources": "Libretro DB · Wikipedia (Baseball Advance)",
+  "story_en": "Developed by Sega studio Smilebit—famous for Jet Set Radio and Panzer Dragoon Orta—and released in North America via THQ and Sega in March 2002 (known in Japan as Greatest Nine), Baseball Advance closed out Sega's long-running Greatest Nine baseball series. Featuring full 2002 MLB team rosters, crisp sprite animations, and intuitive pitch-location mechanics, it set a high bar for portable diamond action.",
+  "story_pt": "Desenvolvido pelo estúdio Smilebit da Sega — famoso por Jet Set Radio e Panzer Dragoon Orta — e lançado no Ocidente com apoio da THQ em março de 2002 (chamado Greatest Nine no Japão), Baseball Advance encerrou a tradicional série de beisebol Greatest Nine. Com elencos completos da MLB, sprites nítidos e mecânica precisa de arremessos, elevou o padrão do esporte no portátil.",
+  "trivia_en": "Smilebit's Greatest Nine franchise began on the Sega Saturn in 1995 and bowed out cleanly on Nintendo hardware seven years later with this GBA installment.",
+  "trivia_pt": "A série Greatest Nine da Smilebit começou no Sega Saturn em 1995 e teve sua despedida definitiva em um console da Nintendo sete anos depois com este título de GBA.",
+  "x_to_y": [
+    {
+      "game": "Backyard Baseball (GBA)",
+      "reason_en": "A lighter, power-up-packed arcade counterpoint on the same handheld.",
+      "reason_pt": "Uma alternativa arcade mais leve e cheia de power-ups no mesmo portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "World Series Baseball (Sega Genesis)",
+      "reason_en": "Shares Sega's heritage of crisp, fast-playing 2D baseball design.",
+      "reason_pt": "Compartilha a tradição da Sega em jogos de beisebol 2D ágeis e precisos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Baseball Advance",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

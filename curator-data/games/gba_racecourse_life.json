@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Simulation",
+  "hook_en": "An obscure GBA catalog title suggesting horse-breeding and trackside life in Japanese racing sims.",
+  "hook_pt": "Um título obscuro do catálogo de GBA que remete à criação de cavalos e rotina das pistas em simuladores japoneses.",
+  "id": "gba_racecourse_life",
+  "player_en": "Rarely encountered outside deep ROM databases, where collectors recognize it as a translated label for a niche turf sim.",
+  "player_pt": "Raramente encontrado fora de bancos profundos de ROMs, onde colecionadores o reconhecem como rótulo traduzido de um simulador de turfe de nicho.",
+  "pub": "Unknown",
+  "reception_en": "No Western critical reviews or verified publication scores exist for this catalog listing.",
+  "reception_pt": "Não existem análises ocidentais ou registros críticos verificados para esta listagem de catálogo.",
+  "sources": "Catalog entry (undocumented release)",
+  "story_en": "Listed as Racecourse life with no confirmed developer, publisher, or release year, this catalog entry reflects a literal translation of a Japanese horse-racing or turf-management GBA title. Without verified commercial metadata, it remains an archival placeholder alongside its numbered follow-up.",
+  "story_pt": "Listado como Racecourse life sem desenvolvedora, publicadora ou ano confirmados, este item reflete a tradução literal de um jogo japonês de corrida ou gestão de cavalos no GBA. Sem metadados comerciais verificados, permanece como registro de arquivo ao lado de sua continuação numerada.",
+  "trivia_en": "Horse-racing breeding sims—led by franchises like Derby Stallion—enjoyed huge popularity in Japan on handhelds.",
+  "trivia_pt": "Simuladores de criação de cavalos de corrida — liderados por séries como Derby Stallion — faziam enorme sucesso nos portáteis do Japão.",
+  "x_to_y": [
+    {
+      "game": "Racecourse life 2 (GBA)",
+      "reason_en": "The second cataloged entry in this obscure GBA turf-sim pair.",
+      "reason_pt": "O segundo item catalogado dessa dupla obscura de simulação de turfe no GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Derby Stallion Advance (GBA)",
+      "reason_en": "The premier documented Japanese horse-racing breeding simulation on GBA.",
+      "reason_pt": "O principal simulador japonês documentado de criação e corrida de cavalos no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Racecourse life",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

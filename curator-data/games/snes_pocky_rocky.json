@@ -1,0 +1,42 @@
+{
+  "dev": "Natsume",
+  "genre": "Shoot 'em up",
+  "hook_en": "Team up as a shrine maiden and a raccoon-dog in Natsume's charming co-op action-shooter packed with Japanese folklore.",
+  "hook_pt": "Junte forças como uma sacerdotisa xintoísta e um tanuki neste carismático jogo de ação e tiro cooperativo cheio de folclore japonês.",
+  "id": "snes_pocky_rocky",
+  "player_en": "Widely celebrated by SNES collectors as one of the console's finest two-player co-op shooters, loved for pixel art and frantic boss fights.",
+  "player_pt": "Celebrado por colecionadores como um dos melhores jogos cooperativos de tiro do SNES, amado pela pixel art e pelos chefes frenéticos.",
+  "pub": "Natsume",
+  "reception_en": "Praised at launch for lush 16-bit sprites, upbeat Japanese-inspired music, and seamless two-player co-op, though noted for steep single-player challenge.",
+  "reception_pt": "Elogiado no lançamento pelos sprites 16-bit detalhados, trilha sonora inspirada no Japão tradicional e ótimo cooperativo, apesar da dificuldade elevada jogando sozinho.",
+  "sources": "Libretro DB · Wikipedia (Pocky & Rocky (video game))",
+  "story_en": "Developed by Natsume and released in late 1992 in Japan (and 1993 in the West), Pocky & Rocky serves as a console sequel to Taito's 1986 arcade game KiKi KaiKai. Shrine maiden Pocky and tanuki Rocky blast waves of mischievous yokai across top-down scrolling stages using purification cards, leaf throws, and protective spin deflects.",
+  "story_pt": "Desenvolvido pela Natsume e lançado no Japão no fim de 1992 (e em 1993 no Ocidente), Pocky & Rocky continua o clássico arcade KiKi KaiKai de 1986. A sacerdotisa Pocky e o guaxinim mágico Rocky enfrentam hordas de yokais com talismãs, folhas e giros defensivos em fases de visão superior.",
+  "trivia_en": "In 2022, members of the original Natsume team reunited as Tengo Project to release Pocky & Rocky Reshrined, a modern remake-sequel for Switch and PS4.",
+  "trivia_pt": "Em 2022, veteranos da equipe original da Natsume se reuniram como Tengo Project para lançar Pocky & Rocky Reshrined nos consoles modernos.",
+  "x_to_y": [
+    {
+      "game": "Pocky & Rocky 2",
+      "reason_en": "The direct 1994/1995 sequel expanding the roster of folklore companions and abilities.",
+      "reason_pt": "A sequência direta que amplia o elenco de companheiros do folclore japonês e suas habilidades.",
+      "type": "series"
+    },
+    {
+      "game": "Super Smash T.V.",
+      "reason_en": "If you love frantic top-down two-player shooting action on the Super Nintendo.",
+      "reason_pt": "Se você curte ação frenética de tiro em visão superior para dois jogadores no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Legend of the Mystical Ninja",
+      "reason_en": "Another vibrant 16-bit SNES action gem steeped in playful Japanese mythology and co-op fun.",
+      "reason_pt": "Outra joia vibrante de ação 16-bit no SNES mergulhada em mitologia japonesa e diversão cooperativa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Pocky & Rocky",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

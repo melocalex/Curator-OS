@@ -1,0 +1,36 @@
+{
+  "dev": "Koei",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Chart unknown seas, trade exotic goods, and battle rival fleets in Koei's sweeping Age of Discovery RPG.",
+  "hook_pt": "Desbrave mares desconhecidos, negocie mercadorias e enfrente frotas rivais neste épico RPG da Era dos Descobrimentos.",
+  "id": "sega_uncharted_waters",
+  "player_en": "Retro fans praise its rare sense of maritime freedom, letting you thrive as a peaceful merchant, royal explorer, or ruthless pirate.",
+  "player_pt": "Fãs retrô elogiam a rara liberdade marítima do jogo, que permite vencer como mercador pacífico, explorador da coroa ou pirata implacável.",
+  "pub": "Koei",
+  "reception_en": "Well-regarded for bringing deep PC-style historical strategy and open-ended sea exploration to 16-bit consoles, establishing a cult-favorite Koei franchise.",
+  "reception_pt": "Bem recebido por levar a profundidade histórica e a exploração marítima dos PCs aos consoles de 16 bits, consolidando uma franquia cult da Koei.",
+  "sources": "Libretro DB · Wikipedia (Uncharted Waters (video game))",
+  "story_en": "Originally released on Japanese PCs in 1990 as Daikōkai Jidai, Uncharted Waters sailed onto the Sega Genesis in 1992. Stepping into the boots of young Portuguese nobleman Leon Franco, you navigate 16th-century oceans to trade cargo, map ports, clash with pirates, and restore your family's honor.",
+  "story_pt": "Lançado originalmente para PCs japoneses em 1990 como Daikōkai Jidai, Uncharted Waters aportou no Mega Drive em 1992. Na pele do jovem nobre português Leon Franco, você cruza os oceanos do século XVI para negociar cargas, mapear portos, enfrentar piratas e restaurar a honra da família.",
+  "trivia_en": "Its stirring maritime soundtrack was composed by Yoko Kanno, years before her legendary scores for Cowboy Bebop and The Vision of Escaflowne.",
+  "trivia_pt": "Sua trilha sonora marítima foi composta por Yoko Kanno, anos antes de ela se tornar famosa pelas trilhas de Cowboy Bebop e Escaflowne.",
+  "x_to_y": [
+    {
+      "game": "Uncharted Waters: New Horizons",
+      "reason_en": "Expands the formula with six playable captains and deeper storylines.",
+      "reason_pt": "Expande a fórmula com seis capitães jogáveis e histórias ainda mais ricas.",
+      "type": "series"
+    },
+    {
+      "game": "Sid Meier's Pirates!",
+      "reason_en": "Shares open-ended sailing, naval combat, and Caribbean treasure hunting.",
+      "reason_pt": "Compartilha navegação livre, batalhas navais e caça ao tesouro pelos mares.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Uncharted Waters",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

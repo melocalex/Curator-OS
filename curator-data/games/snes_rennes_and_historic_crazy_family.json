@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Action",
+  "hook_en": "Explore an obscure archival entry from the Super NES preservation catalog—a little-known curiosity outside standard retail releases.",
+  "hook_pt": "Explore uma entrada obscura e rara do catálogo de preservação do Super NES, uma curiosidade pouco documentada fora do circuito comercial padrão.",
+  "id": "snes_rennes_and_historic_crazy_family",
+  "player_en": "Preservationists and ROM catalogers encounter it as an obscure non-standard archival entry rather than a mainstream commercial SNES release.",
+  "player_pt": "Preservacionistas e catalogadores de ROMs o encontram como um registro obscuro e fora do padrão comercial tradicional do SNES.",
+  "pub": "Unknown",
+  "reception_en": "With no documented contemporary retail release or magazine coverage, it stands purely as an uncommon catalog item in community preservation lists.",
+  "reception_pt": "Sem registro de lançamento comercial contemporâneo ou cobertura de revistas da época, figura apenas como um item incomum em listas comunitárias de preservação.",
+  "sources": "Libretro DB",
+  "story_en": "Rennes and Historic - Crazy Family appears in niche retro catalog indexes without verified commercial developer, publisher, or retail release documentation. Unlike licensed Super NES cartridges, entries of this kind typically stem from obscure regional homebrews, custom modifications, or misindexed archival dumps preserved by emulation communities.",
+  "story_pt": "Rennes and Historic - Crazy Family aparece em catálogos retrô de nicho sem documentação comercial verificada de desenvolvedora, publicadora ou lançamento oficial em lojas. Diferente de cartuchos licenciados do Super NES, registros assim costumam derivar de projetos independentes obscuros, modificações personalizadas ou arquivos catalogados pela comunidade de preservação.",
+  "trivia_en": "Digital museum catalogs preserve unconventional entries alongside retail hits so historians can track every oddity linked to 16-bit emulation databases.",
+  "trivia_pt": "Catálogos digitais preservam até mesmo entradas incomuns ao lado dos grandes lançamentos para que pesquisadores possam rastrear cada curiosidade ligada aos bancos de dados 16-bit.",
+  "x_to_y": [
+    {
+      "game": "The Addams Family",
+      "reason_en": "An official 16-bit supernatural family action-platformer for players seeking classic retail SNES fare.",
+      "reason_pt": "Um jogo oficial de plataforma sobrenatural em família no SNES para quem busca clássicos comerciais.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Addams Family: Pugsley's Scavenger Hunt",
+      "reason_en": "Another licensed Super NES mansion-exploration platformer from the commercial era.",
+      "reason_pt": "Outro título licenciado de exploração e plataforma em mansão da era comercial do Super NES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Rennes and Historic - Crazy Family",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

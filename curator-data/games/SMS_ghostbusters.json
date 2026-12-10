@@ -1,0 +1,36 @@
+{
+  "dev": "Compile",
+  "genre": "Action",
+  "hook_en": "Buy your gear, cruise New York in the Ecto-1, trap mischievous ghosts, and storm Zuul's tower in Compile's beloved 8-bit classic.",
+  "hook_pt": "Compre equipamentos, patrulhe Nova York no Ecto-1, capture fantasmas e invada a torre de Zuul nesse clássico da Compile.",
+  "id": "SMS_ghostbusters",
+  "player_en": "Retro players often crown the Master System version the definitive 8-bit edition thanks to Compile's crisp visuals and added ending stairs sequence.",
+  "player_pt": "Jogadores costumam eleger a edição de Master System a melhor dos 8-bits pelo visual mais limpo da Compile e pela fase extra das escadas.",
+  "pub": "Sega",
+  "reception_en": "Praised as a major step up over earlier home computer conversions, capturing the film's ghost-trapping loop and catchy theme song.",
+  "reception_pt": "Elogiado como um grande salto em relação às versões anteriores de computador, capturando bem a caça aos fantasmas e o tema musical icônico.",
+  "sources": "Libretro DB · Wikipedia (List of Ghostbusters video games)",
+  "story_en": "Developed by Japanese shooter specialists Compile for Sega's Master System, Ghostbusters adapts David Crane's celebrated 1984 design into a sharper 8-bit adventure. Players outfit their Ecto-1, race across Manhattan to intercept roaming specters with proton streams, and climb the haunted skyscraper past the Stay Puft Marshmallow Man to face Gozer.",
+  "story_pt": "Desenvolvido pelos japoneses da Compile para o Master System, Ghostbusters adapta o clássico design de 1984 de David Crane com visual muito mais refinado. O jogador equipa o Ecto-1, corre por Manhattan para prender fantasmas com raios de prótons e sobe o prédio assombrado até enfrentar Gozer.",
+  "trivia_en": "Unlike the NES version, Compile added an actual playable on-foot sequence inside Zuul's building and crisp sprite work that made it a standout hit!",
+  "trivia_pt": "Diferente da versão de NES, a Compile incluiu uma fase jogável de subida e combate até o topo do prédio de Zuul!",
+  "x_to_y": [
+    {
+      "game": "Ghost House (SMS)",
+      "reason_en": "Playful Sega 8-bit haunted-house hunting packed with classic monsters and traps.",
+      "reason_pt": "Caça aos monstros bem-humorada em mansões mal-assombradas no próprio Master System.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Golvellius: Valley of Doom (SMS)",
+      "reason_en": "Another Master System gem crafted by Compile, blending top-down and side-scrolling adventure.",
+      "reason_pt": "Outra obra marcante da Compile no Master System, misturando aventura aérea e lateral.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1987",
+  "title": "Ghostbusters",
+  "platform": "SMS",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Tengen",
+  "genre": "Sports / Baseball",
+  "hook_en": "Step up to the batter's box for fast, arcade-tuned 16-bit baseball packed with real MLBPA stars and snappy two-player rivalries.",
+  "hook_pt": "Entre em campo para partidas ágeis de beisebol em 16 bits com estrelas reais da liga e rivalidades intensas para dois jogadores.",
+  "id": "sega_r_b_i_baseball_4",
+  "player_en": "Classic sports fans favor its breezy arcade pacing and pick-up-and-play batting over slower simulation titles of the early 1990s.",
+  "player_pt": "Fãs de esportes clássicos preferem seu ritmo arcade direto e rebatidas acessíveis frente às simulações mais lentas do início dos anos 1990.",
+  "pub": "Atari / Tengen",
+  "reception_en": "Praised in 1992 for bringing licensed players, crisp ballpark audio, and sharper 16-bit visuals to Tengen's popular arcade-style baseball formula.",
+  "reception_pt": "Elogiado em 1992 por trazer atletas licenciados, efeitos sonoros nítidos de estádio e gráficos aprimorados de 16 bits à popular fórmula arcade da Tengen.",
+  "sources": "Libretro DB · Wikipedia (R.B.I. Baseball)",
+  "story_en": "Built on the foundation of Namco's Japanese Family Stadium series, R.B.I. Baseball 4 arrived on the Sega Genesis in 1992 as Tengen's first 16-bit entry in the hit sports franchise. Featuring real rosters licensed through the MLB Players Association, the game kept its signature chunky sprites and fast batting-pitching duels while adding new stadiums and seasonal modes. It bridged the gap between 8-bit arcade simplicity and 16-bit sports presentation.",
+  "story_pt": "Nascido das raízes da série japonesa Family Stadium da Namco, R.B.I. Baseball 4 chegou ao Mega Drive em 1992 como a primeira incursão da Tengen nos 16 bits para a franquia. Com elencos reais licenciados pela associação de jogadores da MLB, manteve os sprites carismáticos e os duelos rápidos entre arremessador e rebatedor, somando novos estádios e campeonatos. Foi a ponte perfeita entre a simplicidade dos 8 bits e os esportes em 16 bits.",
+  "trivia_en": "R.B.I. Baseball 4 was the first game in the series designed natively for 16-bit hardware rather than being a port of an 8-bit NES cartridge.",
+  "trivia_pt": "R.B.I. Baseball 4 foi o primeiro título da série desenvolvido nativamente para hardware de 16 bits, em vez de adaptar um cartucho de NES.",
+  "x_to_y": [
+    {
+      "game": "R.B.I. Baseball 3",
+      "reason_en": "The direct 8-bit predecessor in Tengen's iconic baseball lineup.",
+      "reason_pt": "O antecessor direto de 8 bits na icônica linha de beisebol da Tengen.",
+      "type": "series"
+    },
+    {
+      "game": "World Series Baseball",
+      "reason_en": "Offers Sega's landmark behind-the-plate simulation take on Genesis baseball.",
+      "reason_pt": "Apresenta a marcante abordagem de simulação da Sega para o beisebol no Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "R.B.I. Baseball 4",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

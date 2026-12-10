@@ -1,0 +1,37 @@
+{
+  "dev": "Beam Software",
+  "genre": "Platform",
+  "hook_en": "Australia's beloved TV puppet Agro leaps into his own quirky 1991 Game Boy platformer.",
+  "hook_pt": "O famoso fantoche australiano Agro salta para sua própria aventura de plataforma no Game Boy em 1991.",
+  "id": "gb_agro_soar",
+  "player_en": "Sought after by regional Game Boy collectors as a rare Australian-market oddity with bouncy platforming.",
+  "player_pt": "Procurado por colecionadores do Game Boy como uma raridade curiosa do mercado australiano com jogabilidade saltitante.",
+  "pub": "Laser Beam Entertainment",
+  "reception_en": "Received minimal attention outside Australia, where it served as a lighthearted tie-in for young fans of Agro's Cartoon Connection.",
+  "reception_pt": "Teve pouca repercussão fora da Austrália, onde funcionou como um título leve voltado aos jovens fãs do programa Agro's Cartoon Connection.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Australian Game Boy Preservation Records",
+  "story_en": "Developed by Melbourne-based Beam Software and published by Laser Beam Entertainment in 1991, Agro Soar stars Agro, the wisecracking puppet host of Australia's Agro's Cartoon Connection. Players guide him through simple side-scrolling obstacle courses, stomping foes and collecting items across compact stages.",
+  "story_pt": "Desenvolvido pelo estúdio australiano Beam Software e publicado pela Laser Beam Entertainment em 1991, Agro Soar é estrelado por Agro, o fantoche irreverente do programa infantil Agro's Cartoon Connection. Os jogadores o guiam por fases simples de plataforma lateral, derrotando inimigos e coletando itens pelo caminho.",
+  "trivia_en": "Beam Software famously recycled this exact same Game Boy engine for Baby T-Rex in Europe, Bamse in Sweden, and We're Back! A Dinosaur's Story in North America.",
+  "trivia_pt": "A Beam Software reutilizou exatamente o mesmo motor de jogo em Baby T-Rex na Europa, Bamse na Suécia e We're Back! A Dinosaur's Story na América do Norte.",
+  "x_to_y": [
+    {
+      "game": "We're Back! A Dinosaur's Story (GB)",
+      "reason_en": "The North American reskin built on the exact same Beam Software engine.",
+      "reason_pt": "A versão norte-americana construída exatamente sobre o mesmo motor da Beam Software.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Baby T-Rex (GB)",
+      "reason_en": "The European counterpart sharing identical level geometry and mechanics.",
+      "reason_pt": "A contraparte europeia que compartilha exatamente o mesmo design de fases e mecânicas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Agro Soar",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Konami Computer Entertainment",
+  "genre": "Action",
+  "hook_en": "Survive dinosaur-infested Isla Sorna across Konami's varied 2001 Jurassic Park III GBA lineup!",
+  "hook_pt": "Sobreviva à Ilha Sorna infestada de dinossauros na variada linha Jurassic Park III da Konami no GBA!",
+  "id": "gba_jurassic_park_3",
+  "player_en": "Dinosaur fans recognize this umbrella listing for Konami's three distinct 2001 Jurassic Park III GBA releases.",
+  "player_pt": "Fãs de dinossauros reconhecem este registro guarda-chuva para os três títulos distintos de Jurassic Park III lançados pela Konami em 2001.",
+  "pub": "Konami",
+  "reception_en": "Konami's 2001 GBA trilogy drew mixed-to-positive marks, praised especially for offering three completely different genres.",
+  "reception_pt": "A trilogia de 2001 da Konami no GBA recebeu notas mistas a positivas, elogiada por explorar três gêneros completamente diferentes.",
+  "sources": "GBA Catalog · Konami Jurassic Park III GBA Series",
+  "story_en": "Listed simply as \"Jurassic Park 3,\" this catalog entry maps to Konami's 2001 Game Boy Advance lineup tied to the third film. Remarkably, Konami split the license into three separate GBA titles—The DNA Factor (platforming), Park Builder (management sim), and Island Attack / Dino Attack (isometric survival action).",
+  "story_pt": "Listado simplesmente como \"Jurassic Park 3\", este registro remete à linha de 2001 da Konami para Game Boy Advance inspirada no terceiro filme. De forma curiosa, a Konami dividiu a licença em três jogos distintos no GBA: The DNA Factor (plataforma), Park Builder (simulador de parque) e Island Attack / Dino Attack (ação isométrica).",
+  "trivia_en": "Few movie tie-ins ever launched as three separate single-platform games across three totally different genres in the very same year.",
+  "trivia_pt": "Pouquíssimas adaptações de cinema ganharam três jogos independentes na mesma plataforma e em gêneros totalmente diferentes no mesmo ano.",
+  "x_to_y": [
+    {
+      "game": "Jurassic Park III: Island Attack",
+      "reason_en": "The isometric survival-action chapter starring Dr. Alan Grant on Isla Sorna.",
+      "reason_pt": "O capítulo de ação e sobrevivência isométrica estrelado pelo Dr. Alan Grant na Ilha Sorna.",
+      "type": "series"
+    },
+    {
+      "game": "Jurassic Park III: Park Builder",
+      "reason_en": "The addictive dinosaur-park management sim in Konami's GBA trilogy.",
+      "reason_pt": "O viciante simulador de construção de parque de dinossauros da trilogia de GBA.",
+      "type": "series"
+    },
+    {
+      "game": "Jurassic Park III: The DNA Factor",
+      "reason_en": "The side-scrolling platforming and DNA-splicing entry of the 2001 trio.",
+      "reason_pt": "O jogo de plataforma lateral e combinação de DNA que abre o trio de 2001.",
+      "type": "series"
+    }
+  ],
+  "year": "2001",
+  "title": "Jurassic Park 3",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

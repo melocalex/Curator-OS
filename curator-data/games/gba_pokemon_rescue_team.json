@@ -1,0 +1,36 @@
+{
+  "dev": "Chunsoft",
+  "genre": "RPG",
+  "hook_en": "Wake up as a Pokémon and lead your own rescue squad through ever-changing Mystery Dungeons.",
+  "hook_pt": "Acorde transformado em Pokémon e lidere seu próprio esquadrão de resgate por masmorras aleatórias cheias de perigos.",
+  "id": "gba_pokemon_rescue_team",
+  "player_en": "Beloved by fans for its tear-jerking story, personality quiz intro, and addictive turn-based dungeon crawling.",
+  "player_pt": "Amado pelos fãs pela história emocionante, pelo teste de personalidade inicial e pela exploração viciante em turnos.",
+  "pub": "Nintendo / The Pokémon Company",
+  "reception_en": "Earned mixed-to-positive reviews at launch, praised for its emotional narrative and charm while critics noted repetitive roguelike dungeon loops.",
+  "reception_pt": "Recebeu críticas entre mistas e positivas no lançamento, elogiado pela narrativa emocionante e carisma, apesar da repetição típica de roguelikes.",
+  "sources": "Catalog entry · Pokémon Mystery Dungeon: Red Rescue Team history",
+  "story_en": "Cataloged as Pokemon Rescue Team, this GBA entry corresponds to Chunsoft's Pokémon Mystery Dungeon: Red Rescue Team (2005 in Japan, 2006 worldwide). Blending the Mystery Dungeon roguelike formula with the Pokémon universe, it transforms the player into a Pokémon forming a rescue team to save friends and uncover a growing natural disaster.",
+  "story_pt": "Catalogado como Pokemon Rescue Team, este registro corresponde a Pokémon Mystery Dungeon: Red Rescue Team, desenvolvido pela Chunsoft (2005 no Japão, 2006 no ocidente). Unindo a fórmula roguelike de Mystery Dungeon ao universo Pokémon, coloca o jogador na pele de um Pokémon que forma uma equipe de resgate diante de desastres naturais.",
+  "trivia_en": "Red Rescue Team on GBA and Blue Rescue Team on Nintendo DS were the first Pokémon spin-offs released simultaneously across two different Nintendo handhelds.",
+  "trivia_pt": "Red Rescue Team (GBA) e Blue Rescue Team (Nintendo DS) formaram a primeira dupla de spin-offs de Pokémon lançada simultaneamente em dois portáteis diferentes.",
+  "x_to_y": [
+    {
+      "game": "Pokémon Mystery Dungeon: Explorers of Sky (DS)",
+      "reason_en": "The acclaimed DS successor that expanded the Rescue Team formula.",
+      "reason_pt": "O aclamado sucessor de DS que expandiu a fórmula de Rescue Team.",
+      "type": "series"
+    },
+    {
+      "game": "Shiren the Wanderer (SNES / DS)",
+      "reason_en": "Chunsoft's flagship roguelike series that laid the groundwork for Mystery Dungeon.",
+      "reason_pt": "A série roguelike principal da Chunsoft que serviu de alicerce para Mystery Dungeon.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2005",
+  "title": "Pokemon Rescue Team",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

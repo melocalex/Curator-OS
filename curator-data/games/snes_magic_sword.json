@@ -1,0 +1,42 @@
+{
+  "dev": "Capcom",
+  "genre": "Platform",
+  "hook_en": "Ascend fifty perilous floors of a demon-infested tower with rescued AI companions in Capcom's punchy fantasy arcade port.",
+  "hook_pt": "Escale cinquenta andares traiçoeiros de uma torre demoníaca com aliados resgatados nesta conversão afiada de arcade da Capcom.",
+  "id": "snes_magic_sword",
+  "player_en": "Arcade purists love the snappy pacing and ally-recruiting system (from ninjas to wizards), though the SNES port trims the arcade's two-player co-op.",
+  "player_pt": "Puristas de arcade adoram o ritmo ágil e o recrutamento de aliados — de ninjas a magos —, embora lamentem a ausência do modo cooperativo para dois jogadores no SNES.",
+  "pub": "Capcom",
+  "reception_en": "Praised on SNES for crisp sprites, responsive swordplay, and rich fantasy atmosphere, with the missing arcade co-op mode as its main critique.",
+  "reception_pt": "Elogiado no SNES pelos sprites nítidos, combate responsivo e atmosfera de fantasia sombria, tendo como principal crítica a falta do modo cooperativo do arcade.",
+  "sources": "Libretro DB · Wikipedia (Magic Sword: Heroic Fantasy)",
+  "story_en": "Converted by Capcom from its 1990 CPS-1 arcade hit, Magic Sword: Heroic Fantasy (1992 on SNES) sends the Brave One climbing the 50-floor Dragon's Tower to stop the Dark Lord Drokmar. Along the ascent, players unlock cells to recruit one of eight AI-controlled partners—including Amazons, Clerics, Ninjas, and Wizards—who automatically fire projectiles and level up alongside you. Secret warp doors let skilled players skip floors straight toward tougher bosses.",
+  "story_pt": "Convertido pela Capcom de seu sucesso de arcade CPS-1 de 1990, Magic Sword: Heroic Fantasy (1992 no SNES) coloca o herói na escalada de 50 andares da Torre do Dragão para derrotar o lorde sombrio Drokmar. Pelo caminho, você abre celas para recrutar oito tipos de aliados controlados pelo jogo — como amazonas, clérigos, ninjas e magos — que disparam ataques automáticos e evoluem ao seu lado. Portas secretas permitem saltar andares para acelerar a subida.",
+  "trivia_en": "Magic Sword's hero and many enemies clearly nod to Black Tiger—Capcom's earlier 1987 arcade fantasy hit—and you can choose to either destroy or wield the evil Black Orb in the ending.",
+  "trivia_pt": "O visual e a estrutura de Magic Sword prestam clara homenagem a Black Tiger (arcade da Capcom de 1987), e no desfecho o jogador pode escolher entre destruir ou assumir o poder do Orbe Negro.",
+  "x_to_y": [
+    {
+      "game": "The King of Dragons",
+      "reason_en": "Another Capcom CPS-1 fantasy arcade conversion on SNES, complete with full co-op multiplayer.",
+      "reason_pt": "Outra excelente conversão de fantasia arcade da Capcom no SNES, esta com modo cooperativo completo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Ghouls'n Ghosts",
+      "reason_en": "Shares Capcom's gothic-fantasy 16-bit challenge, ornate armor, and tight jump commitment.",
+      "reason_pt": "Compartilha o desafio gótico de fantasia da Capcom nos 16 bits e visual ricamente detalhado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "ActRaiser",
+      "reason_en": "Delivers crisp SNES fantasy swordplay through monster-filled action stages with sweeping orchestral vibes.",
+      "reason_pt": "Entrega ação lateral com espada e fantasia épica no SNES com trilha sonora grandiosa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Magic Sword",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

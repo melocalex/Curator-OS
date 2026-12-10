@@ -1,0 +1,37 @@
+{
+  "dev": "Kemco",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Roam a strange pseudo-3D fantasy land and brawl through side-scrolling dungeons in this eccentric Drakkhen successor.",
+  "hook_pt": "Explore um mundo fantástico em pseudo-3D e enfrente masmorras laterais neste sucessor excêntrico de Drakkhen.",
+  "id": "snes_dragon_view",
+  "player_en": "Regarded as a hidden SNES gem by action-RPG fans who appreciate its smooth brawler combat and vast improvement over Drakkhen.",
+  "player_pt": "Considerado uma joia escondida do SNES por fãs de RPG de ação que valorizam seu combate ágil e a grande evolução em relação a Drakkhen.",
+  "pub": "Kemco",
+  "reception_en": "Generally well-received for replacing Drakkhen's stiff point-and-click battles with responsive real-time side-scrolling action, though its story remained modest.",
+  "reception_pt": "Recebeu avaliações positivas por substituir as batalhas travadas de Drakkhen por ação lateral em tempo real responsiva, mesmo com uma história simples.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Dragon View)",
+  "story_en": "Released in Japan as Super Drakkhen, Dragon View was developed and published by Kemco in 1994 as a spiritual follow-up to Infogrames' Drakkhen. Retaining the series' signature first-person pseudo-3D overworld, it transformed towns and dungeons into fluid side-scrolling action-RPG stages where hero Alex fights with sword, bow, and magic rings.",
+  "story_pt": "Lançado no Japão como Super Drakkhen, Dragon View foi desenvolvido e publicado pela Kemco em 1994 como sucessor espiritual de Drakkhen, da Infogrames. Mantendo o mapa em primeira pessoa em pseudo-3D característico da série, transformou cidades e masmorras em fases fluidas de ação lateral em que o herói Alex luta com espada, arco e anéis mágicos.",
+  "trivia_en": "Unlike the original Drakkhen created by French studio Infogrames, Dragon View was built entirely in Japan by Kemco's internal team.",
+  "trivia_pt": "Diferente do Drakkhen original criado pelo estúdio francês Infogrames, Dragon View foi desenvolvido inteiramente no Japão pela equipe interna da Kemco.",
+  "x_to_y": [
+    {
+      "game": "Drakkhen",
+      "reason_en": "The 1989 pioneer whose pseudo-3D overworld inspired Dragon View's exploration.",
+      "reason_pt": "O precursor de 1989 cujo mapa em pseudo-3D inspirou a exploração de Dragon View.",
+      "type": "series"
+    },
+    {
+      "game": "Brain Lord",
+      "reason_en": "Another cult 1994 SNES action-RPG filled with clever dungeons and weapon variety.",
+      "reason_pt": "Outro RPG de ação cult de 1994 no SNES repleto de masmorras criativas e variedade de armas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Dragon View",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

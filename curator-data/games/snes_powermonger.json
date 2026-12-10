@@ -1,0 +1,42 @@
+{
+  "dev": "Bullfrog Productions",
+  "genre": "Strategy",
+  "hook_en": "Trade divine miracles for steel, supply lines, and rotating 3D battlefields in Bullfrog's gritty medieval war strategy sim.",
+  "hook_pt": "Troque milagres divinos por aço, rotas de suprimentos e mapas 3D giratórios nesta exigente simulação medieval da Bullfrog.",
+  "id": "snes_powermonger",
+  "player_en": "Hardcore strategy fans admire its staggering ambition—simulating individual soldiers, food stocks, and changing weather on a 16-bit console.",
+  "player_pt": "Fãs de estratégia pesada admiram a ambição impressionante de simular soldados individuais, estoques de comida e clima variável em um console 16-bit.",
+  "pub": "Electronic Arts",
+  "reception_en": "Praised by strategy reviewers for bringing Bullfrog's deep tactical simulation to the SNES, though its dense interface demanded patience with a gamepad.",
+  "reception_pt": "Elogiado por críticos de estratégia ao levar a profunda simulação tática da Bullfrog ao SNES, embora a interface densa exigisse paciência no controle.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Bullfrog Productions as a tactical successor to Populous and ported to the Super Nintendo by Imagineering in 1993, PowerMonger puts players in charge of a medieval warlord conquering 195 territories. Instead of raising mountains like a god, you dispatch captains, forge weapons from local iron, gather food, and adapt to shifting snow and rain.",
+  "story_pt": "Desenvolvido pela Bullfrog Productions como sucessor tático de Populous e convertido para o SNES pela Imagineering em 1993, PowerMonger coloca o jogador como um senhor da guerra conquistando 195 territórios. Em vez de moldar montanhas como um deus, você comanda capitães, forja armas, estoca mantimentos e lida com neve e chuva.",
+  "trivia_en": "Every villager in PowerMonger's world actually has their own name, age, and loyalty stats simulated behind the scenes.",
+  "trivia_pt": "Cada aldeão no mundo de PowerMonger possui nome, idade e índice de lealdade próprios simulados nos bastidores.",
+  "x_to_y": [
+    {
+      "game": "Populous",
+      "reason_en": "Bullfrog's earlier 16-bit god game that laid the groundwork for PowerMonger's 3D-tilted landscape engine.",
+      "reason_pt": "O simulador divino anterior da Bullfrog que serviu de base para o motor de mapas inclinados de PowerMonger.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Populous II - Trials of the Olympian Gods",
+      "reason_en": "If you prefer Bullfrog's landscape warfare with mythological powers instead of medieval logistics.",
+      "reason_pt": "Se você prefere a guerra de terrenos da Bullfrog com poderes mitológicos em vez de logística medieval.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Romance of the Three Kingdoms III: Dragon of Destiny",
+      "reason_en": "Another deep SNES campaign built around troop supplies, captains, and territorial conquest.",
+      "reason_pt": "Outra campanha profunda de SNES centrada em suprimentos, generais e conquista territorial.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "PowerMonger",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

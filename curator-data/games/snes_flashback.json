@@ -1,0 +1,43 @@
+{
+  "dev": "Delphine Software International",
+  "genre": "Cinematic Platformer",
+  "hook_en": "Recover your erased memories and thwart a shapeshifting alien conspiracy in Delphine's rotoscoped sci-fi classic.",
+  "hook_pt": "Recupere suas memórias apagadas e desmantele uma conspiração alienígena neste clássico sci-fi rotoscopado da Delphine.",
+  "id": "snes_flashback",
+  "player_en": "Players admire the lifelike motion-captured animations, deliberate gunplay, and atmospheric cyberpunk New Washington hub.",
+  "player_pt": "Jogadores admiram as animações realistas por rotoscopia, os tiroteios calculados e a atmosfera cyberpunk de New Washington.",
+  "pub": "U.S. Gold",
+  "reception_en": "Widely acclaimed across platforms for its cinematic cutscenes, smooth animation, and suspenseful sci-fi storytelling, even on the slower-paced SNES port.",
+  "reception_pt": "Amplamente aclamado em todas as plataformas pelas cenas cinematográficas, animação fluida e suspense sci-fi envolvente, mesmo na conversão mais cadenciada do SNES.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Flashback (1992 video game))",
+  "story_en": "Directed by Paul Cuisset at Delphine Software and brought from the Amiga to the SNES in 1993, Flashback casts amnesiac agent Conrad B. Hart on a desperate escape from Saturn's moon Titan. Mixing methodical Prince of Persia-style platforming with force-field gunfights, cyberpunk job missions, and rotoscoped sprites, it defined 1990s cinematic action-adventure.",
+  "story_pt": "Dirigido por Paul Cuisset na Delphine Software e levado do Amiga para o SNES em 1993, Flashback coloca o agente amnésico Conrad B. Hart em uma fuga desesperada pela lua Titã. Misturando saltos metódicos no estilo Prince of Persia, tiroteios com escudo de energia, missões cyberpunk e sprites rotoscopados, definiu a aventura cinematográfica dos anos 90.",
+  "trivia_en": "Flashback entered the Guinness World Records as the best-selling French video game of all time at its peak.",
+  "trivia_pt": "Flashback entrou para o Guinness World Records como o jogo eletrônico francês mais vendido de todos os tempos em seu auge.",
+  "x_to_y": [
+    {
+      "game": "Flashback: The Quest for Identity",
+      "reason_en": "The North American subtitle release of the exact same Delphine sci-fi adventure.",
+      "reason_pt": "A edição norte-americana com subtítulo da mesma aventura sci-fi da Delphine.",
+      "type": "series"
+    },
+    {
+      "game": "Out of This World",
+      "reason_en": "Also known as Another World, Eric Chahi's fellow French cinematic platformer built on rotoscoped drama.",
+      "reason_pt": "Também conhecido como Another World, o outro clássico francês de plataforma cinematográfica de Eric Chahi.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Prince of Persia",
+      "reason_en": "The seminal rotoscoped action-platformer whose deliberate ledge-grabbing controls inspired Flashback.",
+      "reason_pt": "O jogo rotoscopado pioneiro cujos controles precisos de salto e escalada inspiraram Flashback.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Flashback",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

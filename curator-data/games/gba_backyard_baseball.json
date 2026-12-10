@@ -1,0 +1,42 @@
+{
+  "dev": "Game Brains",
+  "genre": "Sports",
+  "hook_en": "Step up to the neighborhood sandlot with Pablo Sanchez and miniature MLB stars in Humongous's beloved GBA baseball hit.",
+  "hook_pt": "Entre em campo no campinho do bairro com Pablo Sanchez e astros da MLB em miniatura neste querido clássico de beisebol do GBA.",
+  "id": "gba_backyard_baseball",
+  "player_en": "Nostalgic players endlessly celebrate Pablo Sanchez's legendary overpowered stats and the game's breezy pick-up-and-play charm during quick portable innings.",
+  "player_pt": "Jogadores nostálgicos celebram até hoje os atributos lendários de Pablo Sanchez e o charme descontraído de partidas rápidas para jogar no portátil.",
+  "pub": "Infogrames",
+  "reception_en": "The GBA edition earned solid-to-favorable reception for translating the PC classic's accessible batting, goofy power-ups, and upbeat personality onto a handheld screen.",
+  "reception_pt": "A edição de GBA recebeu avaliações de medianas a positivas por traduzir bem a rebatida acessível, os power-ups divertidos e o carisma do clássico de PC para a tela do portátil.",
+  "sources": "Libretro DB · Wikipedia (Backyard Baseball (1997 video game))",
+  "story_en": "Originally born on Windows and Macintosh in 1997 courtesy of Humongous Entertainment, Backyard Baseball leaped onto the Game Boy Advance in 2002 via developer Game Brains and publisher Infogrames. Pairing original neighborhood kids with kid-sized caricatures of real Major League Baseball pros, it stripped away sim complexity in favor of intuitive swings, wacky power-up pitches, and playful backyard fields.",
+  "story_pt": "Nascido originalmente para Windows e Macintosh em 1997 pelas mãos da Humongous Entertainment, Backyard Baseball chegou ao Game Boy Advance em 2002 com desenvolvimento da Game Brains e publicação da Infogrames. Reunindo garotos do bairro e versões mirins de astros reais da MLB, o título trocou a simulação pesada por rebatidas intuitivas, arremessos especiais malucos e campos improvisados.",
+  "trivia_en": "Neighborhood dynamo Pablo Sanchez became a genuine gaming cult icon, widely regarded by fans as one of the most unstoppable secret-weapon athletes in sports-game history.",
+  "trivia_pt": "O pequeno craque Pablo Sanchez virou um verdadeiro ícone cult dos videogames, lembrado pelos fãs como um dos atletas mais apelões da história dos jogos de esporte.",
+  "x_to_y": [
+    {
+      "game": "Backyard Baseball 2006 (GBA)",
+      "reason_en": "Updates the handheld rosters and refines the arcade sandlot formula a few years later.",
+      "reason_pt": "Atualiza os elencos no portátil e refina a fórmula arcade de campinho anos depois.",
+      "type": "series"
+    },
+    {
+      "game": "Backyard Basketball (GBA)",
+      "reason_en": "Brings the same Backyard Kids humor and power-ups onto neighborhood blacktop courts.",
+      "reason_pt": "Leva o mesmo humor e os power-ups da turma do bairro para as quadras de basquete de rua.",
+      "type": "series"
+    },
+    {
+      "game": "Baseball Advance (GBA)",
+      "reason_en": "The go-to choice if you want deeper, simulation-minded 2D baseball on the GBA.",
+      "reason_pt": "A escolha ideal para quem busca beisebol 2D mais técnico e próximo da simulação no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Backyard Baseball",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

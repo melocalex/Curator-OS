@@ -1,0 +1,37 @@
+{
+  "dev": "Bits Studios",
+  "genre": "Shooter",
+  "hook_en": "Swap run-and-gun action for tense top-down survival through the claustrophobic corridors of Fiorina 161.",
+  "hook_pt": "Troque o tiro lateral por uma tensa sobrevivência em visão aérea pelos corredores sufocantes de Fiorina 161.",
+  "id": "gb_alien_3",
+  "player_en": "Praised by retro players as a genuinely tense, underrated handheld take that feels closer to horror than the 16-bit ports.",
+  "player_pt": "Elogiado por jogadores retrô como uma versão portátil tensa e subestimada, com clima mais próximo ao terror do que os ports de 16 bits.",
+  "pub": "LJN",
+  "reception_en": "Surprised critics by ditching Probe's side-scrolling template for an atmospheric top-down adventure with clever item management.",
+  "reception_pt": "Surpreendeu a crítica ao abandonar o formato lateral da Probe em favor de uma aventura atmosférica com visão superior e bom uso de itens.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Alien 3 (video game))",
+  "story_en": "While Probe Software handled the 16-bit and NES run-and-gun versions of Alien 3, British developer Bits Studios built an entirely different 1993 Game Boy entry for LJN. Framed from a top-down perspective, Ellen Ripley explores the dark prison complex, welding vents shut, rescuing inmates, and fending off Xenomorphs with her motion tracker and limited ammo.",
+  "story_pt": "Enquanto a Probe Software cuidou das versões de ação lateral para consoles de 16 bits e NES, o estúdio britânico Bits Studios criou um jogo totalmente próprio para o Game Boy em 1993 pela LJN. Em visão aérea, Ellen Ripley explora o complexo prisional sombrio, soldando dutos, resgatando prisioneiros e enfrentando Xenomorfos com detector de movimento e munição limitada.",
+  "trivia_en": "Its top-down map design, keycard hunting, and ammo rationing anticipate survival horror tropes rarely seen on the original monochrome Game Boy.",
+  "trivia_pt": "Seu mapa em visão superior, coleta de cartões e racionamento de munição antecipam elementos de survival horror raros no Game Boy original.",
+  "x_to_y": [
+    {
+      "game": "Aliens: Thanatos Encounter (GBC)",
+      "reason_en": "A spiritual successor of sorts in top-down Alien shooter action on Game Boy Color.",
+      "reason_pt": "Uma espécie de sucessor espiritual em tiro aéreo da franquia Alien no Game Boy Color.",
+      "type": "series"
+    },
+    {
+      "game": "Alien 3 (SNES)",
+      "reason_en": "The 16-bit Probe run-and-gun interpretation for players wanting mission-based side-scrolling.",
+      "reason_pt": "A interpretação em ação lateral de 16 bits da Probe para quem prefere missões em 2D tradicional.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Alien 3",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

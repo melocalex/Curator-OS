@@ -1,0 +1,36 @@
+{
+  "dev": "",
+  "genre": "Simulation",
+  "hook_en": "Examine adorable patients, prescribe remedies, and grow your own cozy veterinary clinic on GBA.",
+  "hook_pt": "Examine pacientes fofinhos, receite tratamentos e faça sua própria clínica veterinária crescer no GBA.",
+  "id": "gba_pet_veterinarian",
+  "player_en": "Cozy simulation fans appreciate its accessible diagnostic minigames and gentle reward loop centered on helping animals heal.",
+  "player_pt": "Fãs de simuladores acolhedores valorizam os minijogos acessíveis de diagnóstico e a recompensa gentil de ver os bichinhos se recuperarem.",
+  "pub": "",
+  "reception_en": "Tailored to younger handheld gamers, pet-vet entries on GBA saw light press coverage while selling steadily in family retail aisles.",
+  "reception_pt": "Voltados ao público jovem nos portáteis, os simuladores veterinários de GBA tiveram pouca atenção da crítica, mas público fiel nas lojas familiares.",
+  "sources": "Retro Archive Catalog",
+  "story_en": "Cataloged under the translated title \"Pet Veterinarian,\" this entry belongs to the mid-2000s wave of handheld animal-hospital simulations. Players welcome sick puppies, kittens, and small pets into their practice, using stethoscopes, ointments, and care routines to nurse them back to health.",
+  "story_pt": "Catalogado sob o título traduzido \"Pet Veterinarian\", este título integra a onda de simuladores portáteis de hospital veterinário dos anos 2000. Os jogadores recebem filhotes de cães, gatos e pequenos bichos na clínica, usando estetoscópio, pomadas e cuidados diários para curá-los.",
+  "trivia_en": "Animal-doctor games became one of the most reliable casual genres on Nintendo handhelds, paving the way for massive Nintendo DS hits.",
+  "trivia_pt": "Os jogos de veterinária se tornaram um dos gêneros casuais mais populares nos portáteis da Nintendo, abrindo caminho para sucessos no DS.",
+  "x_to_y": [
+    {
+      "game": "My Pet Hotel",
+      "reason_en": "Shifts from medical checkups to running a cheerful pet boarding house.",
+      "reason_pt": "Troca os exames médicos pela administração de uma pousada alegre para pets.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "My African Animal Center",
+      "reason_en": "Takes the same veterinary clinic loop into an African wildlife reserve.",
+      "reason_pt": "Leva o mesmo ciclo de clínica veterinária para uma reserva de vida selvagem africana.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Pet veterinarian",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

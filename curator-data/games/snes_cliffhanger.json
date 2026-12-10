@@ -1,0 +1,36 @@
+{
+  "dev": "Malibu Games",
+  "genre": "Action",
+  "hook_en": "Scale frozen Rockies and battle ruthless mercenaries in this movie tie-in starring Sylvester Stallone's Gabe Walker.",
+  "hook_pt": "Escale montanhas congeladas e enfrente mercenários implacáveis nesta adaptação do filme estrelado por Sylvester Stallone.",
+  "id": "snes_cliffhanger",
+  "player_en": "Players recall its steep, unforgiving jumps and punishing beat-'em-up encounters that demand careful timing on narrow ledges.",
+  "player_pt": "Jogadores lembram dos saltos traiçoeiros e dos combates exigentes em beiradas estreitas que testam a paciência.",
+  "pub": "Sony Imagesoft",
+  "reception_en": "Met with lukewarm reception at release, criticized for repetitive brawling and finicky climbing controls compared to top SNES action titles.",
+  "reception_pt": "Recebeu avaliações mornas no lançamento, criticado pelos combates repetitivos e pela escalada pouco precisa frente aos grandes nomes do SNES.",
+  "sources": "Libretro DB · Wikipedia (Cliffhanger (video game))",
+  "story_en": "Developed by Malibu Interactive and published by Sony Imagesoft in 1993, the SNES adaptation of Cliffhanger puts players in the boots of mountain rescuer Gabe Walker. Following the plot of the Renny Harlin action thriller, stages alternate between side-scrolling brawling, cliff climbing, and treacherous avalanche escapes. Separate versions were produced for 8-bit systems by Spidersoft, making the 16-bit edition distinct in layout and presentation.",
+  "story_pt": "Desenvolvido pela Malibu Interactive e publicado pela Sony Imagesoft em 1993, o jogo de Cliffhanger para SNES coloca você no papel do alpinista Gabe Walker. Seguindo a trama do filme de ação de Renny Harlin, as fases alternam pancadaria lateral, trechos de escalada e fugas de avalanches. Enquanto os consoles 8 bits receberam outro projeto da Spidersoft, a edição 16 bits teve design próprio.",
+  "trivia_en": "While the game follows the 1993 film closely—even down to snowy helicopter confrontations—it leaves out Stallone's likeness on the title sprite due to licensing limitations.",
+  "trivia_pt": "Embora siga de perto as cenas do filme de 1993, o jogo evita reproduzir diretamente o rosto de Sylvester Stallone em detalhes por questões de licenciamento.",
+  "x_to_y": [
+    {
+      "game": "True Lies",
+      "reason_en": "A much tighter 16-bit movie adaptation blending action film spectacle with solid shooting.",
+      "reason_pt": "Uma adaptação cinematográfica dos 16 bits bem mais afiada e envolvente na ação.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Demolition Man",
+      "reason_en": "Another Stallone '90s action movie brought to the SNES with run-and-gun stages.",
+      "reason_pt": "Outro filme de ação dos anos 90 com Stallone adaptado para o SNES em ritmo de tiroteio.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Cliffhanger",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

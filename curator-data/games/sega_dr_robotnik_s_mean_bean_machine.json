@@ -1,0 +1,36 @@
+{
+  "dev": "Compile",
+  "genre": "Puzzle",
+  "hook_en": "Chain explosive bean combos to outsmart Robotnik's quirky henchbots in Sega's addictive Puyo Puyo adaptation.",
+  "hook_pt": "Encadeie combos explosivos de feijões para derrotar os robôs de Robotnik nesta viciante adaptação de Puyo Puyo.",
+  "id": "sega_dr_robotnik_s_mean_bean_machine",
+  "player_en": "Celebrated by puzzle lovers as an endlessly replayable two-player duel and a beloved gateway to Puyo Puyo in the West.",
+  "player_pt": "Celebrado por fãs de quebra-cabeça como um duelo para dois jogadores altamente rejogável e a porta de entrada de Puyo Puyo no Ocidente.",
+  "pub": "Sega",
+  "reception_en": "Earned strong praise across Genesis and Game Gear for razor-sharp, addictive gameplay and fiendishly tough late-stage AI.",
+  "reception_pt": "Conquistou fortes elogios no Mega Drive e Game Gear pela jogabilidade viciante e pela inteligência artificial feroz das fases finais.",
+  "sources": "Libretro DB · Wikipedia (Dr. Robotnik's Mean Bean Machine)",
+  "story_en": "Developed by Compile and published by Sega in 1993, Dr. Robotnik's Mean Bean Machine re-skinned the Japanese puzzle hit Puyo Puyo with villains from the Adventures of Sonic the Hedgehog cartoon. Matching four or more colored beans triggers chain reactions that dump gray \"refugee\" nuisance beans onto your opponent's board until one side overflows.",
+  "story_pt": "Desenvolvido pela Compile e publicado pela Sega em 1993, Dr. Robotnik's Mean Bean Machine vestiu o sucesso japonês Puyo Puyo com os vilões do desenho Adventures of Sonic the Hedgehog. Combinar quatro ou mais feijões da mesma cor gera reações em cadeia que despejam feijões cinzentos na tela do rival até fazê-la transbordar.",
+  "trivia_en": "Sonic himself does not appear as a playable character—instead, the game turns Robotnik's robotic minions Scratch, Grounder, and Coconuts into puzzle bosses.",
+  "trivia_pt": "Sonic sequer aparece como personagem jogável — em vez disso, o jogo transforma os capangas robóticos de Robotnik em chefes desafiadores do quebra-cabeça.",
+  "x_to_y": [
+    {
+      "game": "Puyo Puyo",
+      "reason_en": "The original Japanese Compile puzzle classic beneath Mean Bean Machine's Sonic-universe coat of paint.",
+      "reason_pt": "O clássico japonês original da Compile que deu base mecânica ao duelo de Robotnik.",
+      "type": "series"
+    },
+    {
+      "game": "Columns III",
+      "reason_en": "Another fast-paced, competitive 1993 Sega Mega Drive puzzle battler.",
+      "reason_pt": "Outro duelo competitivo e veloz de quebra-cabeça lançado para Mega Drive em 1993.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Dr. Robotnik's Mean Bean Machine",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

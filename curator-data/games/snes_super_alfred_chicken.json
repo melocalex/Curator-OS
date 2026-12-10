@@ -1,0 +1,36 @@
+{
+  "dev": "Twilight Games",
+  "genre": "Action",
+  "hook_en": "Dive-bomb weird mechanical toys and rescue your kidnapped teddy bear as an eccentric bird-suited hero.",
+  "hook_pt": "Mergulhe sobre brinquedos mecânicos bizarros e resgate seu ursinho sequestrado na pele de um herói em traje de galinha.",
+  "id": "snes_super_alfred_chicken",
+  "player_en": "Euro-platformer fans enjoy Super Alfred Chicken as a charmingly odd Amiga import—famous for its dive-bombing puzzles, hidden secrets, and whimsical British humor.",
+  "player_pt": "Fãs de plataforma europeus curtem Super Alfred Chicken como um clássico excêntrico vindo do Amiga — famoso pelos mergulhos estratégicos, segredos escondidos e humor britânico peculiar.",
+  "pub": "Mindscape",
+  "reception_en": "Earned decent marks across 1993–1994 for colorful sprites, cheerful music, and clever puzzle-platforming twists, though critics noted its floaty physics and tough enemy hits took getting used to.",
+  "reception_pt": "Teve boas avaliações entre 1993 e 1994 pelo visual colorido, música alegre e mistura criativa de plataforma e quebra-cabeça, com ressalvas à física flutuante e exigência nos pulos.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by British studio Twilight Games and published by Mindscape in 1994, Super Alfred Chicken brings the Amiga and NES cult hero onto the Super Nintendo. Players guide Alfred—a diminutive hero dressed as a chicken—on a mission to rescue his beloved teddy bear Billy from the villainous Meka-Chickens. Rather than standard stomps, Alfred flaps upward and dive-bombs headfirst onto mechanical enemies and hidden switches across surreal toy-box worlds.",
+  "story_pt": "Desenvolvido pelo estúdio britânico Twilight Games e publicado pela Mindscape em 1994, Super Alfred Chicken traz o herói cult do Amiga e do NES para o Super Nintendo. Você guia Alfred — um herói baixinho vestido de galinha — para resgatar seu ursinho Billy das garras das Meka-Chickens. Em vez de ataques comuns, Alfred bate asas e mergulha de cabeça sobre inimigos mecânicos e interruptores secretos em mundos surreais de brinquedo.",
+  "trivia_en": "Before soaring onto consoles, Alfred Chicken starred as an Amiga mascot whose SNES edition packed vibrant 16-bit redesigns of its puzzle-heavy stages.",
+  "trivia_pt": "Antes de pousar nos consoles, Alfred Chicken nasceu como mascote do Amiga, ganhando no SNES uma repaginada colorida em 16 bits para suas fases cheias de segredos.",
+  "x_to_y": [
+    {
+      "game": "James Pond II: Codename: RoboCod",
+      "reason_en": "Another whimsical British 16-bit platformer packed with toy-box worlds and quirky secrets.",
+      "reason_pt": "Outro plataforma britânico excêntrico dos 16 bits repleto de mundos de brinquedo e segredos curiosos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Putty",
+      "reason_en": "A fellow British-born Amiga-to-SNES puzzle-platformer brimming with surreal 1990s charm.",
+      "reason_pt": "Outro jogo britânico de plataforma e enigmas vindo do Amiga para o SNES cheio de charme surreal dos anos 90.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Alfred Chicken",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

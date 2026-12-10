@@ -1,0 +1,43 @@
+{
+  "dev": "Square",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Known outside Japan as Final Fantasy III, Square's 1994 magnum opus pairs steampunk rebellion with an unforgettable 14-hero cast.",
+  "hook_pt": "Conhecido fora do Japão como Final Fantasy III, o clássico máximo de 1994 une rebelião steampunk a um elenco inesquecível de 14 heróis.",
+  "id": "snes_final_fantasy_iii",
+  "player_en": "Players highlight the haunting World of Ruin, Terra and Celes's parallel arcs, and hidden secrets like recruiting Shadow, Mog, and Gogo.",
+  "player_pt": "Jogadores destacam o melancólico Mundo da Ruína, os arcos paralelos de Terra e Celes e segredos como recrutar Shadow, Mog e Gogo.",
+  "pub": "Square",
+  "reception_en": "North American critics hailed Final Fantasy III as a pinnacle of 16-bit storytelling, audio design, and visual presentation upon its 1994 launch.",
+  "reception_pt": "Críticos norte-americanos aclamaram Final Fantasy III como o auge da narrativa, do áudio e da apresentação visual nos 16 bits em seu lançamento de 1994.",
+  "release_date": "1994-10-11",
+  "sources": "Libretro DB · Wikipedia (Final Fantasy VI)",
+  "story_en": "Published in North America in 1994 as Final Fantasy III—before Square unified its global numbering around Final Fantasy VI—this epic follows resistance fighters wielding Esper magic against Emperor Gestahl and the nihilistic Kefka. Its mid-game cataclysm shatters the world map and lets players rebuild their party in any order before storming Kefka's Tower.",
+  "story_pt": "Publicado na América do Norte em 1994 como Final Fantasy III — antes de a Square unificar a numeração global em torno de Final Fantasy VI —, este épico acompanha rebeldes que usam magia de Espers contra o Império Gestahl e o niilista Kefka. Um cataclismo no meio da jornada destrói o mapa e permite reunir o grupo na ordem que o jogador escolher antes de invadir a Torre de Kefka.",
+  "trivia_en": "Ted Woolsey famously translated the entire massive script in roughly 30 days under tight cartridge memory limits, coining lines like \"Son of a submariner!\"",
+  "trivia_pt": "Ted Woolsey traduziu todo o roteiro gigantesco em cerca de 30 dias sob rígidos limites de memória do cartucho, criando falas memoráveis como \"Son of a submariner!\".",
+  "x_to_y": [
+    {
+      "game": "Final Fantasy II (IV)",
+      "reason_en": "Its predecessor on Western SNES shelves, offering a tighter linear tale on the same ATB foundation.",
+      "reason_pt": "Seu antecessor nas prateleiras ocidentais de SNES, com uma trama mais linear sobre a mesma base ATB.",
+      "type": "series"
+    },
+    {
+      "game": "Chrono Trigger",
+      "reason_en": "Co-directed by Yoshinori Kitase with the same peak-era Square polish, ensemble charm, and non-linear endgame.",
+      "reason_pt": "Codirigido por Yoshinori Kitase com o mesmo esmero da era de ouro da Square, carisma de elenco e reta final aberta.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Secret of Evermore",
+      "reason_en": "Another moody 16-bit Square adventure rich in atmosphere and distinct regional worlds.",
+      "reason_pt": "Outra aventura atmosférica de 16 bits da Square repleta de mundos distintos e personalidade própria.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Final Fantasy III (VI)",
+  "platform": "snes",
+  "players": "1-2",
+  "llm_model": "gemini-3-flash"
+}

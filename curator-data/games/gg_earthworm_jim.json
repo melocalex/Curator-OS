@@ -1,0 +1,36 @@
+{
+  "dev": "Shiny Entertainment",
+  "genre": "Platform",
+  "hook_en": "Swing by your own wormy head and blast intergalactic oddballs in this absurdly funny 1990s action classic.",
+  "hook_pt": "Balance-se usando a própria cabeça e fuzile figuras bizarras espaciais neste clássico hilário e anárquico dos anos 90.",
+  "id": "gg_earthworm_jim",
+  "player_en": "Retro fans love the irreverent humor and intact cow-launching gags, though handheld players admit the cramped screen height makes blind jumps tougher than on 16-bit consoles.",
+  "player_pt": "Fãs retrô adoram o humor escrachado e as piadas intactas, embora admitam que a tela menor dificulta alguns saltos cegos em comparação aos consoles de 16-bit.",
+  "pub": "Virgin Interactive",
+  "reception_en": "Viewed as a brave 8-bit port that captured Jim's personality and wild stage concepts, though reviewers noted reduced animation smoothness and trickier platforming visibility.",
+  "reception_pt": "Visto como um porte 8-bit corajoso que preservou o carisma de Jim e as fases malucas, embora críticos notassem animações menos fluidas e visibilidade mais apertada nos pulos.",
+  "sources": "Libretro DB · Wikipedia (Earthworm Jim (video game)) · Wikipedia PT",
+  "story_en": "Created by Shiny Entertainment's Doug TenNapel and David Perry in 1994, Earthworm Jim turned an ordinary earthworm inside a fallen cosmic super-suit into an instant mascot icon. Brought to the Game Gear in 1995 by Virgin Interactive, the portable version carries Jim through New Junk City, Heck, and Andy Asteroids? using his blaster, head-whip, and snot-bungee tricks to rescue Princess What's-Her-Name. Despite the 8-bit hardware gap, it keeps the original's surreal enemy roster—from lawyers and crow-riding cats to Queen Slug-for-a-Butt.",
+  "story_pt": "Criado por Doug TenNapel e David Perry na Shiny Entertainment em 1994, Earthworm Jim transformou uma minhoca comum dentro de um traje espacial poderoso em um ícone instantâneo. Trazido ao Game Gear em 1995 pela Virgin Interactive, o porte portátil leva Jim por New Junk City, Heck e corridas espaciais usando sua pistola, chicotadas com o próprio corpo e até pulos de bungee jump bizarros. Mesmo com a diferença de hardware para os 16-bit, o cartucho mantém o elenco surreal de vilões e piadas do original.",
+  "trivia_en": "Earthworm Jim's famous \"Groovy!\" catchphrase and absurd cow-launching opening gag made the character popular enough to land an animated TV series the very same year the Game Gear port launched.",
+  "trivia_pt": "O bordão \"Groovy!\" e o humor absurdo de Earthworm Jim fizeram tanto sucesso que o personagem ganhou uma série animada na TV exatamente em 1995, ano da chegada ao Game Gear.",
+  "x_to_y": [
+    {
+      "game": "Dynamite Headdy (Game Gear)",
+      "reason_en": "Equally offbeat mid-90s mascot platforming packed with visual gags and inventive attacks.",
+      "reason_pt": "Plataforma excêntrico de meados dos anos 90 repleto de piadas visuais e ataques criativos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Earthworm Jim (Mega Drive)",
+      "reason_en": "Shiny Entertainment's flagship 16-bit edition with fluid hand-drawn animation and extra stages.",
+      "reason_pt": "A edição principal em 16-bit da Shiny Entertainment, com animação exuberante e fases extras.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Earthworm Jim",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

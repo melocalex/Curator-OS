@@ -1,0 +1,36 @@
+{
+  "dev": "Tecmo",
+  "genre": "Sports",
+  "hook_en": "Close out the 16-bit gridiron era with custom-built stars, free-agent signings, and Tecmo's sharpest arcade playbook.",
+  "hook_pt": "Encerre a era 16 bits dos gramados criando seus próprios craques, contratando agentes livres e dominando o playbook da Tecmo.",
+  "id": "sega_tecmo_super_bowl_iii_final_edition",
+  "player_en": "Dedicated fans consider it the most feature-complete 16-bit Tecmo football entry, prized for multi-season longevity and custom rosters.",
+  "player_pt": "Fãs dedicados o consideram o capítulo mais completo da Tecmo nos 16 bits, valorizado pelas temporadas seguidas e elencos editáveis.",
+  "pub": "Tecmo",
+  "reception_en": "Praised for expanding Tecmo's beloved arcade formula with meaningful season management and player creation before the 32-bit transition.",
+  "reception_pt": "Elogiado por ampliar a querida fórmula arcade da Tecmo com gerenciamento de temporada e criação de jogadores antes da transição para os 32 bits.",
+  "sources": "Libretro DB · Wikipedia (Tecmo Super Bowl III: Final Edition)",
+  "story_en": "Released for the Sega Genesis and Super NES in 1995, Tecmo Super Bowl III: Final Edition served as Tecmo's swan song for 16-bit American football. Building upon its beloved arcade playbook, it introduced 1995 NFL expansion franchises, free-agency trades, and a full create-a-player suite. Despite realistic simulation rivals rising at the time, Tecmo stayed true to brisk, high-scoring gridiron fun.",
+  "story_pt": "Lançado para Mega Drive e Super NES em 1995, Tecmo Super Bowl III: Final Edition marcou a despedida da Tecmo no futebol americano de 16 bits. Expandindo sua fórmula arcade consagrada, o título incluiu as equipes de expansão da NFL de 1995, trocas de agentes livres e um editor completo para criar jogadores. Mesmo com simuladores mais realistas ganhando espaço, manteve o foco em partidas rápidas e placares empolgantes.",
+  "trivia_en": "Tecmo confirmed the \"Final Edition\" subtitle specifically meant this would be the company's last football title for 16-bit consoles.",
+  "trivia_pt": "A Tecmo confirmou que o subtítulo \"Final Edition\" indicava exatamente que aquele seria o último jogo de futebol americano da empresa para consoles de 16 bits.",
+  "x_to_y": [
+    {
+      "game": "Tecmo Super Bowl",
+      "reason_en": "Return to the 16-bit blueprint that brought Tecmo's iconic NES formula to Genesis.",
+      "reason_pt": "Volte ao marco de 16 bits que trouxe a fórmula clássica da Tecmo ao Mega Drive.",
+      "type": "series"
+    },
+    {
+      "game": "Madden NFL '96",
+      "reason_en": "Contrasts Tecmo's brisk arcade pace with EA's simulation-focused 16-bit gridiron dynasty.",
+      "reason_pt": "Contrasta o ritmo arcade direto da Tecmo com a pegada mais simuladora da série da EA nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Tecmo Super Bowl III - Final Edition",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "TOSE / Hudson Soft",
+  "genre": "Sports",
+  "hook_en": "Bump, set, and spike across both men's indoor courts and women's sunny beach tournaments on SNES.",
+  "hook_pt": "Faça manchetes, levantamentos e cortadas tanto nas quadras cobertas quanto na areia ensolarada neste clássico do vôlei.",
+  "id": "snes_dig_spike_volleyball",
+  "player_en": "Sports fans appreciate the snappy two-on-two beach mode and accessible timing-based spike mechanics with friends.",
+  "player_pt": "Fãs de esportes curtem especialmente o modo ágil de vôlei de praia em dupla e o tempo gostoso das cortadas com amigos.",
+  "pub": "Hudson Soft",
+  "reception_en": "Viewed as a solid, easy-to-learn 16-bit volleyball title that stands out for bundling two distinct rulesets on one cartridge.",
+  "reception_pt": "Visto como um título de vôlei sólido e fácil de aprender nos 16 bits, destacado por reunir duas modalidades bem diferentes no mesmo cartucho.",
+  "sources": "Libretro DB · Wikipedia (Dig & Spike Volleyball)",
+  "story_en": "Developed by TOSE and released on Super Famicom and SNES in late 1993 (under Hudson Soft in the West and Nintendo in Japan as Volleyball Twin), Dig & Spike Volleyball offers two sports in one. Players can enter competitive six-on-six men's indoor championships or switch to agile two-on-two women's beach volleyball on sunlit sands. Tight block timing, dive saves, and custom team strategies keep rallies brisk and tactical.",
+  "story_pt": "Desenvolvido pela TOSE e lançado em 1993 pela Hudson Soft no Ocidente (e pela Nintendo no Japão como Volleyball Twin), Dig & Spike Volleyball entrega duas modalidades em um só cartucho. É possível disputar campeonatos masculinos de quadra com seis jogadores ou partir para o ágil vôlei de praia feminino em duplas sob o sol. Bloqueios no tempo certo, defesas de peixinho e ajustes táticos mantêm os ralis intensos.",
+  "trivia_en": "Its Japanese title, Volleyball Twin, refers directly to the dual indoor and beach modes—effectively packing two complementary volleyball experiences together.",
+  "trivia_pt": "O título japonês Volleyball Twin faz referência direta aos dois modos gêmeos de quadra e praia reunidos no mesmo lançamento.",
+  "x_to_y": [
+    {
+      "game": "Hyper V-Ball",
+      "reason_en": "Another SNES indoor volleyball contender featuring even wilder super-power spikes and robotic leagues.",
+      "reason_pt": "Outro jogo de vôlei do SNES, famoso pelos superpoderes exagerados e liga de robôs.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Tennis",
+      "reason_en": "Crisp, tournament-driven SNES court sports action with spot-on multiplayer pacing.",
+      "reason_pt": "Esporte de quadra no SNES com ritmo impecável e torneios viciantes no multiplayer.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Dig & Spike Volleyball",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Aspect",
+  "genre": "Platform",
+  "hook_en": "Bounce, glide, and hunt four ancient treasures to rescue Uncle Scrooge from a magical floating curse.",
+  "hook_pt": "Salte, explore e busque quatro tesouros antigos para salvar o Tio Patinhas de uma maldição que o faz flutuar como um balão.",
+  "id": "gg_donald_duck_no_4_tsu_no_hihou",
+  "player_en": "Retro platformer fans adore its whimsical cartoon animations, tight jump physics, and memorable soundtrack—often ranking it among the best 8-bit Disney games.",
+  "player_pt": "Fãs de plataforma retrô adoram as animações cartunescas, os pulos precisos e a trilha marcante, colocando-o entre os melhores jogos 8-bit da Disney.",
+  "pub": "SEGA",
+  "reception_en": "Widely praised upon release (known internationally as Deep Duck Trouble Starring Donald Duck) as a polished follow-up to The Lucky Dime Caper with top-tier 8-bit presentation.",
+  "reception_pt": "Amplamente elogiado no lançamento (conhecido no Ocidente como Deep Duck Trouble) como uma sequência caprichada de The Lucky Dime Caper, com apresentação 8-bit de primeira linha.",
+  "sources": "Libretro DB",
+  "story_en": "Released in 1993 by Sega and developed by Aspect—known internationally as Deep Duck Trouble Starring Donald Duck—this direct follow-up to The Lucky Dime Caper sends Donald on another globe-trotting rescue mission. After Scrooge McDuck touches a cursed golden idol and floats helplessly upward like a balloon, Donald must retrieve four sacred relics across volcanic caves, jungle temples, and icy peaks. Armed with kicks, heavy blocks, and power-boosting red chili peppers, Donald tackles tightly crafted stages at any order he chooses.",
+  "story_pt": "Lançado pela Sega em 1993 e desenvolvido pela Aspect — conhecido no Ocidente como Deep Duck Trouble Starring Donald Duck —, esta continuação direta de The Lucky Dime Caper leva Donald a outra aventura pelo mundo. Quando o Tio Patinhas toca um ídolo amaldiçoado e começa a flutuar sem parar como um balão, Donald precisa recuperar quatro tesouros sagrados em vulcões, selvas e geleiras. Com chutes, blocos arremessáveis e pimentas que liberam corridas furiosas, o jogador escolhe a ordem das fases.",
+  "trivia_en": "In a nod to Mickey Mouse's Castle of Illusion and DuckTales, picking up a red chili pepper turns Donald bright red and invincible, letting him sprint through hazards in classic cartoon rage.",
+  "trivia_pt": "Pegar uma pimenta vermelha deixa Donald fervendo de raiva e invencível por alguns segundos, permitindo atropelar inimigos num clássico momento de desenho animado.",
+  "x_to_y": [
+    {
+      "game": "The Lucky Dime Caper Starring Donald Duck",
+      "reason_en": "The 1991 original that kicked off Donald Duck's beloved 8-bit Sega platforming adventures.",
+      "reason_pt": "O jogo original de 1991 que deu início às adoradas aventuras 8-bit do Pato Donald na Sega.",
+      "type": "series"
+    },
+    {
+      "game": "Ristar (Game Gear)",
+      "reason_en": "Bright, expressive 8-bit Sega platforming full of imaginative gimmicks and bouncy charm.",
+      "reason_pt": "Plataforma 8-bit da Sega vibrante e expressivo, cheio de mecânicas criativas e carisma.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Donald Duck no 4-Tsu no Hihou",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Eurocom / Virgin Interactive",
+  "genre": "Platform",
+  "hook_en": "Swing across tropical vines and outsmart Shere Khan in a lush Disney platformer packed with classic cartoon energy!",
+  "hook_pt": "Balance em cipós tropicais e engane Shere Khan neste vibrante clássico de plataforma da Disney cheio de energia animada!",
+  "id": "snes_the_jungle_book",
+  "player_en": "90s Disney fans cherish its fluid Mowgli animations and upbeat Tommy Tallarico-era soundtrack, even if slippery jumps and hidden gem hunts spike the challenge.",
+  "player_pt": "Fãs da Disney dos anos 90 adoram a animação fluida de Mogli e a trilha animada, mesmo quando saltos escorregadios e a busca por joias elevam a dificuldade.",
+  "pub": "Virgin Interactive",
+  "reception_en": "The Jungle Book earned favorable reviews in 1994 for capturing the warmth and swing of Disney's 1967 animated classic, though critics noticed slight hit-detection quirks across platforms.",
+  "reception_pt": "The Jungle Book recebeu boas críticas em 1994 por capturar o carisma e o ritmo musical da animação de 1967 da Disney, apesar de pequenas imprecisões na detecção de golpes.",
+  "release_date": "1994",
+  "sources": "Wikipedia (The Jungle Book (video game))",
+  "story_en": "Published by Virgin Interactive in 1994 for the Super Nintendo alongside multiple home platforms, The Jungle Book adapts Disney's beloved 1967 film into a fast vertical-and-horizontal platformer. As Mowgli, players collect sparkling gems across dense treetops and ancient ruins while dodging Kaa, King Louie, and Shere Khan using boomerangs, coconuts, and bananas.",
+  "story_pt": "Publicado pela Virgin Interactive em 1994 para Super Nintendo e diversos outros sistemas, The Jungle Book adapta a clássica animação de 1967 da Disney para um plataforma ágil. No papel de Mogli, o jogador coleta joias pelas copas das árvores e ruínas antigas enfrentando Kaa, Rei Louie e Shere Khan com bumerangues, cocos e bananas.",
+  "trivia_en": "Chiptune arrangements of Sherman Brothers favorites like \"The Bare Necessities\" and \"I Wan'na Be Like You\" play throughout the stages.",
+  "trivia_pt": "Arranjos em 16 bits de músicas clássicas do filme, como \"The Bare Necessities\" e \"I Wan'na Be Like You\", embalam as fases do jogo.",
+  "x_to_y": [
+    {
+      "game": "Disney's Aladdin",
+      "reason_en": "Another iconic 16-bit Disney animated adaptation with lively platforming and vibrant art.",
+      "reason_pt": "Outra adaptação icônica da Disney nos 16 bits com plataforma ágil e arte vibrante.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Lion King",
+      "reason_en": "Virgin Interactive's companion 1994 Disney hit sharing lush animation and tough jumps.",
+      "reason_pt": "O sucesso paralelo da Disney em 1994 pela Virgin Interactive, com animação caprichada e saltos exigentes.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Maui Mallard in Cold Shadow",
+      "reason_en": "Offers similarly acrobatic tropical platforming and rich 16-bit Disney character animation.",
+      "reason_pt": "Oferece acrobacias tropicais semelhantes e rica animação de personagens Disney nos 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Jungle Book",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

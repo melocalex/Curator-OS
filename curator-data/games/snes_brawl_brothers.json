@@ -1,0 +1,42 @@
+{
+  "dev": "Jaleco",
+  "genre": "Beat'em Up",
+  "hook_en": "Hit the streets with five customizable brawlers and unleash rage-fueled combos in Jaleco's beefed-up Rushing Beat sequel.",
+  "hook_pt": "Caia na porrada pelas ruas com cinco lutadores e libere combos em modo fúria nesta robusta sequência da série Rushing Beat.",
+  "id": "snes_brawl_brothers",
+  "player_en": "16-bit brawler fans consider it a major leap over Rival Turf!, loving the five distinct fighters, co-op chaos, and unlockable options menu.",
+  "player_pt": "Fãs de beat 'em up 16-bit o consideram um salto enorme em relação a Rival Turf!, elogiando os cinco lutadores distintos, o cooperativo e os modos extras.",
+  "pub": "Jaleco",
+  "reception_en": "Critics praised its larger roster, tighter hit impact, and improved soundtrack over the first game, though it still trailed Final Fight and Streets of Rage in polish.",
+  "reception_pt": "A crítica elogiou o elenco maior, os golpes mais firmes e a trilha superior ao primeiro jogo, ainda que ficasse um degrau abaixo de Final Fight e Streets of Rage.",
+  "sources": "Libretro DB · Wikipedia (Brawl Brothers)",
+  "story_en": "Developed and published by Jaleco, Brawl Brothers (known as Rushing Beat Ran in Japan) arrived on North American SNES consoles in 1993 as the second chapter of the Rushing Beat trilogy. With five playable vigilantes—including pro wrestler Kazan and ninja Wendy—players brawl through Neo Cisco to rescue kidnapped allies and expose a cloning conspiracy.",
+  "story_pt": "Desenvolvido e publicado pela Jaleco, Brawl Brothers (chamado Rushing Beat Ran no Japão) chegou ao SNES norte-americano em 1993 como o segundo capítulo da trilogia Rushing Beat. Com cinco justiceiros jogáveis — incluindo o lutador Kazan e a ninja Wendy — a equipe limpa as ruas de Neo Cisco para resgatar aliados e desmascarar uma conspiração de clones.",
+  "trivia_en": "Inputting a quick button code at the title screen unlocks the Japanese \"Rushing Beat Ran\" options, letting players tweak the soundtrack and restore unedited level layouts.",
+  "trivia_pt": "Um código simples na tela título libera as opções da versão japonesa Rushing Beat Ran, permitindo ajustar músicas e acessar o traçado original das fases.",
+  "x_to_y": [
+    {
+      "game": "Brawl Brothers - Rival Turf! 2",
+      "reason_en": "The European PAL release of the same Jaleco beat 'em up under the Rival Turf! banner.",
+      "reason_pt": "A edição europeia PAL do mesmo beat 'em up da Jaleco sob o selo Rival Turf!.",
+      "type": "series"
+    },
+    {
+      "game": "Rival Turf!",
+      "reason_en": "The first Rushing Beat entry on SNES that launched Jaleco's 16-bit street-brawling trilogy.",
+      "reason_pt": "O primeiro capítulo da série Rushing Beat no SNES que abriu a trilogia de pancadaria da Jaleco.",
+      "type": "series"
+    },
+    {
+      "game": "The Peace Keepers",
+      "reason_en": "The third and most story-heavy chapter of Jaleco's Rushing Beat series on SNES.",
+      "reason_pt": "O terceiro e mais ambicioso capítulo da série Rushing Beat no SNES.",
+      "type": "series"
+    }
+  ],
+  "year": "1993",
+  "title": "Brawl Brothers",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

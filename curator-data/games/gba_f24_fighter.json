@@ -1,0 +1,36 @@
+{
+  "dev": "Virtucraft",
+  "genre": "Simulation",
+  "hook_en": "Slip past enemy radar and unleash precision strikes in Virtucraft's stealth-jet GBA combat simulator.",
+  "hook_pt": "Fure o radar inimigo e lance ataques cirúrgicos no simulador portátil de caça furtivo da Virtucraft para o GBA.",
+  "id": "gba_f24_fighter",
+  "player_en": "Fans of Virtucraft's F-14 Tomcat enjoy its refined cockpit action, stealth mission framing, and crisp scaling terrain.",
+  "player_pt": "Fãs de F-14 Tomcat elogiam a evolução na ação de cockpit, a temática furtiva das missões e o terreno com bom efeito de escala.",
+  "pub": "Majesco",
+  "reception_en": "Viewed as a solid, budget-friendly portable flight shooter that built reliably on Virtucraft's established GBA combat engine.",
+  "reception_pt": "Visto como um jogo de combate aéreo portátil sólido e acessível, apoiado no motor já testado da Virtucraft no GBA.",
+  "sources": "Wikipedia (F-14 Tomcat (video game))",
+  "story_en": "Released as F24: Stealth Fighter on the Game Boy Advance, this aerial combat title was built by Virtucraft on the exact same engine that powered F-14 Tomcat and Super Hornet F/A 18F. Players take to the skies in a futuristic stealth jet, juggling radar evasion, ground targets, and air-to-air interceptions from inside the cockpit.",
+  "story_pt": "Lançado como F24: Stealth Fighter no Game Boy Advance, este título de combate aéreo foi criado pela Virtucraft usando o mesmo motor gráfico de F-14 Tomcat e Super Hornet F/A 18F. O jogador pilota um caça furtivo futurista direto do cockpit, alternando entre evasão de radar, ataques ao solo e interceptações aéreas.",
+  "trivia_en": "Its shortened catalog listing \"F24 fighter\" trims the \"Stealth\" subtitle while referencing Virtucraft's third GBA entry in the same cockpit-shooter family.",
+  "trivia_pt": "A listagem abreviada \"F24 fighter\" suprime o termo \"Stealth\", mas refere-se ao terceiro título da família de combate aéreo da Virtucraft no GBA.",
+  "x_to_y": [
+    {
+      "game": "F-14 Tomcat",
+      "reason_en": "Virtucraft's earlier GBA flight shooter sharing the same 3D-scaled cockpit engine.",
+      "reason_pt": "Título anterior da Virtucraft no GBA construído sobre o mesmo motor de cockpit em escala.",
+      "type": "series"
+    },
+    {
+      "game": "Wings",
+      "reason_en": "If you enjoy portable aerial dogfights and tactical mission-based flying on the GBA.",
+      "reason_pt": "Para quem gosta de dogfights portáteis e missões aéreas táticas no Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "F24 fighter",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Beat'em Up",
+  "hook_en": "Cowabunga through time in Konami's iconic 16-bit brawler, packed with slick co-op combos and screen-shattering Foot throws.",
+  "hook_pt": "Viaje no tempo quebrando tudo no beat 'em up icônico da Konami, cheio de combos cooperativos e arremessos na tela em Mode 7.",
+  "id": "snes_teenage_mutant_ninja_turtles_iv_turtles_in",
+  "player_en": "Universally adored by retro gamers for responsive hits, catchy tunes, and endlessly replayable two-player couch co-op.",
+  "player_pt": "Universalmente adorado pelos jogadores retrô pela precisão dos golpes, trilha contagiante e fator replay imbatível em dupla no sofá.",
+  "pub": "Konami",
+  "reception_en": "Hailed as a definitive SNES classic and arguably the pinnacle of licensed 16-bit beat 'em ups, improving on the arcade original with richer content.",
+  "reception_pt": "Aclamado como um clássico definitivo do SNES e um dos ápices dos jogos licenciados de pancadaria em 16 bits, superando até o fliperama original em conteúdo.",
+  "sources": "Libretro DB · Wikipedia (Teenage Mutant Ninja Turtles: Turtles in Time) · Wikipedia PT",
+  "story_en": "Following its 1991 arcade triumph, Konami reimagined Turtles in Time for the Super Nintendo in 1992 as the fourth console installment in its hit TMNT lineage. Players battle through prehistoric jungles, pirate ships, and neon futures to foil Shredder's theft of the Statue of Liberty. Console-exclusive additions like the Technodrome stage, new bosses, and a one-on-one versus mode made it a towering milestone of the 16-bit era.",
+  "story_pt": "Após o triunfo nos fliperamas em 1991, a Konami recriou Turtles in Time para o Super Nintendo em 1992 como o quarto capítulo doméstico da série. Os jogadores enfrentam selvas pré-históricas, navios piratas e um futuro neon para impedir que o Destruidor roube a Estátua da Liberdade. Novidades exclusivas como a fase do Tecnódromo, chefes inéditos e modo versus transformaram o cartucho em um marco absoluto dos 16 bits.",
+  "trivia_en": "While the arcade cabinet supported four simultaneous players, the SNES version traded two extra player slots for extra stages, bosses, and Mode 7 throwing mechanics.",
+  "trivia_pt": "Enquanto o fliperama aceitava até quatro jogadores simultâneos, a versão de SNES compensou o limite de dois jogadores com fases extras, novos chefes e arremessos em Mode 7.",
+  "x_to_y": [
+    {
+      "game": "Teenage Mutant Hero Turtles IV: Turtles in Time",
+      "reason_en": "The European release bearing the regional \"Hero Turtles\" branding.",
+      "reason_pt": "A edição europeia lançada sob a marca regional \"Hero Turtles\".",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+      "reason_en": "Konami's follow-up SNES fighter swapping co-op streets for tournament arenas.",
+      "reason_pt": "O jogo de luta seguinte da Konami no SNES, trocando as ruas pelas arenas de torneio.",
+      "type": "series"
+    },
+    {
+      "game": "The Ninja Warriors",
+      "reason_en": "Tight, combo-friendly SNES side-scrolling brawling with terrific sprite work.",
+      "reason_pt": "Pancadaria lateral precisa no SNES com ótimo trabalho de sprites e ritmo firme.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Teenage Mutant Ninja Turtles IV - Turtles in Time",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

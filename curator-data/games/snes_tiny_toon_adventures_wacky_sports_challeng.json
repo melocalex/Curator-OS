@@ -1,0 +1,42 @@
+{
+  "dev": "Konami",
+  "genre": "Sports",
+  "hook_en": "Plug in the Multitap and settle cartoon rivalries across hilarious, chaotic four-player events starring the Tiny Toon cast.",
+  "hook_pt": "Conecte o Multitap e resolva rivalidades cartunescas em provas olímpicas malucas para até quatro jogadores com a turma dos Tiny Toons.",
+  "id": "snes_tiny_toon_adventures_wacky_sports_challeng",
+  "player_en": "Retro party-game fans praise its slapstick minigame energy and four-player Multitap mayhem as a forerunner to Mario Party.",
+  "player_pt": "Fãs de jogos festivos retrô elogiam o humor pastelão e a bagunça para quatro jogadores no Multitap como um precursor divertido de Mario Party.",
+  "pub": "Konami",
+  "reception_en": "Well received for bright cartoon visuals and lively four-player multiplayer, though solo sessions felt slighter than Konami's platforming Tiny Toons outings.",
+  "reception_pt": "Bem avaliado pelo visual fiel ao desenho e pela diversão em quatro jogadores, embora partidas solo fossem mais simples que as aventuras de plataforma da série.",
+  "sources": "Libretro DB · Wikipedia (Tiny Toon Adventures: Wacky Sports Challenge)",
+  "story_en": "Released by Konami for the Super Nintendo in 1994, Tiny Toon Adventures: Wacky Sports Challenge turns classic Olympic-style competition upside down with Acme Looniversity flair. Up to four players pick Buster, Babs, Plucky, or Dizzy Devil to compete in eccentric events like bungee jumping, saucer throwing, obstacle courses, and birdman flying. Its full SNES Multitap support turned living rooms into noisy cartoon tournaments.",
+  "story_pt": "Lançado pela Konami para Super Nintendo em 1994, Tiny Toon Adventures: Wacky Sports Challenge vira as competições olímpicas de cabeça para baixo com o humor da Acme Looniversity. Até quatro jogadores escolhem entre Buster, Babs, Plucky ou Tazinho para disputar modalidades malucas como bungee jump, arremesso de pires, corrida de obstáculos e voo com asas improvisadas. O suporte ao acessório Multitap transformava a sala de casa em uma gincana animada.",
+  "trivia_en": "Wacky Sports Challenge is one of the relatively few SNES titles engineered specifically around four-player SNES Multitap support.",
+  "trivia_pt": "Wacky Sports Challenge está entre os poucos jogos do Super Nintendo projetados especialmente para brilhar com o adaptador Multitap de quatro controles.",
+  "x_to_y": [
+    {
+      "game": "Tiny Toon Adventures: Wild & Wacky Sports",
+      "reason_en": "The European release of this exact four-player Konami cartoon sports collection.",
+      "reason_pt": "A edição europeia desta exata coletânea esportiva cartunesca da Konami.",
+      "type": "series"
+    },
+    {
+      "game": "Tiny Toon Adventures: Buster Busts Loose!",
+      "reason_en": "Konami's 1993 SNES solo platforming hit with the same animated cast.",
+      "reason_pt": "O sucesso solo de plataforma da Konami de 1993 com o mesmo elenco animado.",
+      "type": "series"
+    },
+    {
+      "game": "Super Bomberman 2",
+      "reason_en": "Another essential four-player SNES Multitap party staple for couch competition.",
+      "reason_pt": "Outro clássico indispensável para quatro jogadores no Multitap do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Tiny Toon Adventures - Wacky Sports Challenge",
+  "platform": "snes",
+  "players": "4",
+  "llm_model": "gemini-3-flash"
+}

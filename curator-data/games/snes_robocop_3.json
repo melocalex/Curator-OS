@@ -1,0 +1,36 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Platform",
+  "hook_en": "Patrol Old Detroit's war-torn streets and blast rogue cyborgs in Ocean's notoriously punishing 16-bit adaptation of RoboCop 3.",
+  "hook_pt": "Patrulhe as ruas devastadas da Velha Detroit e enfrente ciborgues nesta adaptação implacável da Ocean para RoboCop 3 em 16-bit.",
+  "id": "snes_robocop_3",
+  "player_en": "Retro players remember its atmospheric music and chunky RoboCop sprite, alongside its infamous status as one of the SNES's most brutally unforgiving action-platformers.",
+  "player_pt": "Jogadores retrô recordam a trilha atmosférica e o sprite imponente de RoboCop, ao lado da fama de ser um dos jogos mais impiedosos e difíceis do SNES.",
+  "pub": "Ocean",
+  "reception_en": "While home-computer 3D versions drew praise, the 1992 SNES side-scroller drew criticism for punishing difficulty, sluggish movement, and scarce health drops.",
+  "reception_pt": "Enquanto as versões 3D de computadores receberam elogios, o jogo lateral de SNES de 1992 foi criticado pela dificuldade extrema, lentidão e escassez de energia.",
+  "sources": "Libretro DB · Wikipedia (RoboCop 3 (video game))",
+  "story_en": "Published by Ocean Software in 1992 ahead of the third film's delayed US theatrical run, the SNES version of RoboCop 3 reimagined Digital Image Design's multi-genre 3D computer game as a side-scrolling action-platformer. RoboCop battles heavily armed Rehab mercenaries, ED-209s, and ninja androids using his Auto-9, jetpack, and repair stations between stages.",
+  "story_pt": "Publicado pela Ocean Software em 1992 antes da estreia atrasada do terceiro filme nos EUA, o RoboCop 3 de SNES transformou o jogo 3D de computadores da Digital Image Design em ação lateral em plataforma. RoboCop enfrenta mercenários da Rehab, ED-209 e androides ninjas com sua Auto-9 e mochila a jato.",
+  "trivia_en": "Because the film's release was delayed due to Orion Pictures' bankruptcy, Ocean's RoboCop 3 game actually hit shelves well before moviegoers saw the film.",
+  "trivia_pt": "Devido ao atraso nos cinemas causado pela falência da Orion Pictures, o jogo RoboCop 3 da Ocean chegou às lojas muito antes do filme estrear.",
+  "x_to_y": [
+    {
+      "game": "RoboCop versus The Terminator",
+      "reason_en": "A much faster, smoother 16-bit run-and-gun starring Detroit's cyborg officer.",
+      "reason_pt": "Um run-and-gun 16-bit muito mais ágil e fluido estrelado pelo policial ciborgue de Detroit.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Terminator",
+      "reason_en": "Another tough-as-nails early-90s sci-fi movie action platformer on SNES.",
+      "reason_pt": "Outro jogo de ação e plataforma sci-fi dos anos 90 no SNES conhecido pela dificuldade severa.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "RoboCop 3",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

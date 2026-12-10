@@ -1,0 +1,36 @@
+{
+  "dev": "Copya System",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Sacrifice your own HP to cast elemental spirits across a surreal, pastel-toned alien world in Enix's offbeat 16-bit RPG.",
+  "hook_pt": "Sacrifique seu próprio HP para conjurar espíritos elementais em um mundo alienígena surreal e pastel neste RPG singular da Enix.",
+  "id": "snes_paladin_s_quest",
+  "player_en": "A polarizing cult gem adored for alien worldbuilding, pastel aesthetics, and bold HP-based magic, despite grindy battles and rough localization.",
+  "player_pt": "Uma joia cult polarizadora admirada pelo mundo alienígena único, paleta pastel e magia que consome HP, apesar de batalhas repetitivas e tradução áspera.",
+  "pub": "Enix",
+  "reception_en": "Received modestly in the West for unconventional art and brisk menus, later earning deeper appreciation for its inventive sci-fi fantasy setting.",
+  "reception_pt": "Recebido de forma discreta no Ocidente pela arte incomum e menus ágeis, conquistando admiração posterior pelo cenário inventivo de fantasia e ficção científica.",
+  "sources": "Libretro DB · Wikipedia (Paladin's Quest)",
+  "story_en": "Developed by Copya System and released in Japan as Lennus (1992) before Enix brought it west in 1993, Paladin's Quest stands out from typical medieval SNES RPGs. Young student Chezni accidentally awakens an ancient super-weapon named Dal Gren and must journey across bizarre twin-world landscapes with hired mercenaries to stop it. Instead of MP, spells draw straight from your health pool and grow stronger through frequent casting across eight elemental spirits.",
+  "story_pt": "Desenvolvido pela Copya System e lançado no Japão como Lennus (1992) antes de chegar ao Ocidente pela Enix em 1993, Paladin's Quest foge dos RPGs medievais tradicionais do SNES. O jovem estudante Chezni desperta por acidente a antiga superarma Dal Gren e viaja por paisagens exóticas com mercenários contratados para detê-la. Em vez de MP, as magias consomem pontos de vida e evoluem conforme você combina e usa oito espíritos elementais.",
+  "trivia_en": "Its Japanese sequel, Lennus II: The Apostles of the Seals, stayed exclusive to Japan for years before receiving a dedicated fan translation.",
+  "trivia_pt": "Sua sequência japonesa, Lennus II: The Apostles of the Seals, permaneceu exclusiva do Japão por anos antes de receber tradução feita por fãs.",
+  "x_to_y": [
+    {
+      "game": "7th Saga, The",
+      "reason_en": "Fellow early Enix SNES RPG known for unconventional fantasy design and tough battles.",
+      "reason_pt": "Outro RPG inicial da Enix no SNES conhecido pelo design incomum e combates desafiadores.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Secret of the Stars",
+      "reason_en": "Quirky 16-bit cult RPG offering party experimentation and offbeat charm.",
+      "reason_pt": "RPG cult excêntrico dos 16 bits com experimentação de grupo e charme peculiar.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Paladin's Quest",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

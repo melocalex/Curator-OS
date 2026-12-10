@@ -1,0 +1,36 @@
+{
+  "dev": "Act Studio",
+  "genre": "Sports / Racing",
+  "hook_en": "Carve powder across nine downhill courses and pull tricks on Natsume's pocket snowboarding engine.",
+  "hook_pt": "Desça nove pistas na neve e mande manobras radicais neste snowboard portátil com o motor de Tony Hawk.",
+  "id": "gb_trick_boarder",
+  "player_en": "Players appreciate its brisk downhill speed and trick variety, noting a clear kinship with Natsume's Game Boy Color Tony Hawk titles.",
+  "player_pt": "Jogadores apreciam a sensação de velocidade nas descidas e a variedade de manobras, notando o parentesco claro com os Tony Hawk da Natsume no GBC.",
+  "pub": "Natsume",
+  "reception_en": "Received modest, positive marks as a solid budget-friendly extreme-sports racer on Game Boy Color, benefiting from proven trick-engine bones.",
+  "reception_pt": "Teve recepção moderadamente positiva como um jogo competente de esportes radicais no Game Boy Color, beneficiado por uma base sólida de manobras.",
+  "sources": "Wikipedia (Trick Boarder)",
+  "story_en": "Developed by Act Studio and published by Natsume in 2000 (as Trickboarder GP in Japan), Trick Boarder puts eight selectable riders onto nine winding alpine slopes. Cleverly adapting the engine Natsume built for Tony Hawk's Pro Skater on Game Boy Color, it blends downhill racing gates with mid-air grabs and spins.",
+  "story_pt": "Desenvolvido pela Act Studio e publicado pela Natsume em 2000 (como Trickboarder GP no Japão), Trick Boarder coloca oito atletas em nove pistas alpinas cheias de curvas. Reaproveitando o motor de Tony Hawk's Pro Skater no Game Boy Color, mistura corrida ladeira abaixo com manobras aéreas.",
+  "trivia_en": "Natsume directly adapted its Game Boy Color Tony Hawk's Pro Skater framework so riders could chain tricks while racing down snowy courses.",
+  "trivia_pt": "A Natsume adaptou diretamente a estrutura de Tony Hawk's Pro Skater do Game Boy Color para permitir manobras durante as descidas na neve.",
+  "x_to_y": [
+    {
+      "game": "Tony Hawk's Pro Skater (GBC)",
+      "reason_en": "The skateboarding hit whose Game Boy Color engine powers Trick Boarder.",
+      "reason_pt": "O jogo de skate cujo motor no Game Boy Color deu vida a Trick Boarder.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Boarder Zone / Shaun Palmer's Pro Snowboarder (GBA)",
+      "reason_en": "Follow-up handheld snowboarding once Nintendo moved to Game Boy Advance.",
+      "reason_pt": "A evolução portátil do snowboard na geração seguinte do Game Boy Advance.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "Trick Boarder",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

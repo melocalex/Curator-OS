@@ -1,0 +1,36 @@
+{
+  "dev": "Realtime Associates",
+  "genre": "Platform",
+  "hook_en": "Guide MTV's dimwitted metalhead duo across Highland in a chaotic quest to score tickets to a GWAR concert.",
+  "hook_pt": "Guie a dupla mais sem noção da MTV por Highland em uma jornada caótica para garantir ingressos para o show do GWAR.",
+  "id": "snes_beavis_and_butt_head",
+  "player_en": "Fans of 1990s MTV nostalgia enjoy the show's voice clips and absurd humor, though players often prefer the Sega Genesis adventure version for its puzzle-driven design.",
+  "player_pt": "Fãs da nostalgia da MTV nos anos 90 curtem as falas digitalizadas e o humor ácido, embora muitos prefiram a versão de Mega Drive pela pegada de aventura e quebra-cabeças.",
+  "pub": "Viacom New Media",
+  "reception_en": "Reviews generally acknowledged the faithful cartoon presentation and digitized quips, while criticizing repetitive platforming and frustrating enemy placement.",
+  "reception_pt": "As análises destacaram a apresentação fiel ao desenho e as falas digitalizadas, mas criticaram a jogabilidade repetitiva e o posicionamento frustrante de inimigos.",
+  "sources": "Libretro DB · Wikipedia (Beavis and Butt-Head (video game))",
+  "story_en": "Published by Viacom New Media in 1994–1995, the SNES edition of Beavis and Butt-Head was developed by Realtime Associates as a wholly separate game from its Sega Genesis counterpart. Rather than hunting torn concert tickets in an adventure format, this version plays as a side-scrolling action-platformer through school hallways, streets, and hospitals on the way to see GWAR.",
+  "story_pt": "Publicado pela Viacom New Media entre 1994 e 1995, o Beavis and Butt-Head de SNES foi desenvolvido pela Realtime Associates como um jogo totalmente distinto da versão de Mega Drive. Em vez de seguir o formato adventure, esta edição aposta em ação e plataforma lateral por escolas, ruas e hospitais rumo ao show do GWAR.",
+  "trivia_en": "Viacom released three completely different Beavis and Butt-Head games across SNES, Genesis, and Game Gear, sharing only the same concert premise.",
+  "trivia_pt": "A Viacom lançou três jogos completamente diferentes de Beavis and Butt-Head para SNES, Mega Drive e Game Gear, compartilhando apenas a premissa do show.",
+  "x_to_y": [
+    {
+      "game": "Ren & Stimpy Show: Veediots!",
+      "reason_en": "Another quirky 1990s cartoon-licensed SNES platformer packed with slapstick antics.",
+      "reason_pt": "Outro jogo de plataforma licenciado dos anos 90 no SNES recheado de humor bizarro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wayne's World",
+      "reason_en": "Comedy-fueled 16-bit rock-'n'-roll platforming from the same era of pop-culture tie-ins.",
+      "reason_pt": "Plataforma 16-bit movida a comédia e rock da mesma safra de adaptações da cultura pop.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Beavis and Butt-Head",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "ASCII Corporation",
+  "genre": "Platform",
+  "hook_en": "Bounce your blue buddy Pec and hunt down seven Rainbow fragments across vibrant fairytale stages in this charming SNES gem.",
+  "hook_pt": "Arremesse seu companheiro azul Pec e recupere sete fragmentos do Arco-Íris por fases vibrantes nesta joia charmosa do SNES.",
+  "id": "snes_ardy_lightfoot",
+  "player_en": "Hidden-gem hunters treasure its expressive sprite animation, cheerful visuals, and clever buddy-toss mechanics, despite occasional cheap hits.",
+  "player_pt": "Caçadores de joias escondidas adoram suas animações expressivas, visual vibrante e mecânica criativa com Pec, apesar de alguns golpes injustos.",
+  "pub": "Titus",
+  "reception_en": "Received positive marks in Japan and Europe for storybook charm and tight platforming, though its late-1994 Western release flew quietly under the radar.",
+  "reception_pt": "Recebeu boas avaliações no Japão e Europa pelo charme de conto de fadas e jogabilidade sólida, embora seu lançamento ocidental em 1994 tenha passado discreto.",
+  "sources": "Libretro DB; Wikipedia (Ardy Lightfoot)",
+  "story_en": "Released by ASCII Corporation in Japan in 1993 and published in the West by Titus in 1994, Ardy Lightfoot stars a nimble fox-like hero seeking the shattered Rainbow before the villainous King Visconti claims absolute power. Using his stretchy blue sidekick Pec to gobble enemies, dig treasure, and bounce upward, Ardy traverses colorful forests, mines, and sky castles.",
+  "story_pt": "Lançado pela ASCII Corporation no Japão em 1993 e trazido ao Ocidente pela Titus em 1994, Ardy Lightfoot acompanha um ágil herói raposa em busca do Arco-Íris despedaçado antes que o Rei Visconti domine o mundo. Usando o amigo azul Pec para engolir inimigos, cavar e impulsionar saltos, Ardy cruza florestas, minas e castelos celestes.",
+  "trivia_en": "Pec doesn't just bounce—grabbing a power-up transforms him into an exploding bomb or an invincible balloon-shield.",
+  "trivia_pt": "Pec faz mais do que quicar: ao pegar itens especiais, ele se transforma em bomba ou escudo protetor.",
+  "x_to_y": [
+    {
+      "game": "Yoshi's Island",
+      "reason_en": "Playful 16-bit storybook visuals and creative sidekick/projectile platforming.",
+      "reason_pt": "Visual lúdico de livro infantil em 16 bits e mecânicas criativas com companheiro.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Magical Pop'n",
+      "reason_en": "Colorful, expressive SNES action-platforming prized by hidden-gem collectors.",
+      "reason_pt": "Ação e plataforma colorida e expressiva de SNES muito valorizada por colecionadores.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Ardy Lightfoot",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

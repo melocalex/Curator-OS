@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Compilation / Utility",
+  "hook_en": "An obscure, undocumented Sega-catalog ROM entry lacking verified commercial release details, developer credits, or gameplay records.",
+  "hook_pt": "Um registro obscuro e pouco documentado nos acervos de ROMs da Sega, sem créditos comerciais, desenvolvedora ou histórico confirmado.",
+  "id": "sega_scenery",
+  "player_en": "Only encountered by preservationists auditing raw Mega Drive ROM directories, with no active player community around the title itself.",
+  "player_pt": "Encontrado apenas por preservacionistas ao auditar diretórios completos de ROMs de Mega Drive, sem uma comunidade ativa de jogadores em torno do título.",
+  "pub": "Unknown",
+  "reception_en": "No contemporary critical reviews, retail history, or verified press coverage exist for this catalog entry.",
+  "reception_pt": "Não há análises de época, histórico de varejo ou cobertura jornalística verificada para este registro de catálogo.",
+  "sources": "Libretro DB (Archival Sega Catalog)",
+  "story_en": "Listed simply as \"Scenery\" in certain Sega archival datasets, this obscure entry has no verified licensed retail release, developer attribution, or publisher record on the Mega Drive/Genesis. Names like this in legacy ROM catalogs typically stem from early homebrew experiments, untranslated demo screens, or literal English labels attached to undocumented Asian carts. It is retained in archival indexes purely for cataloging completeness.",
+  "story_pt": "Listado simplesmente como \"Scenery\" em certos acervos arquivísticos da Sega, este registro não possui lançamento comercial licenciado, estúdio ou publicadora confirmados no Mega Drive. Nomes assim em catálogos antigos costumam surgir de experimentos caseiros, telas de demonstração ou traduções literais aplicadas a cartuchos asiáticos sem documentação. Ele permanece nos índices apenas para completude histórica.",
+  "trivia_en": "Unverified single-word titles often appear in older ROM curation packs where visual demo disks or test cartridges were bundled alongside retail games.",
+  "trivia_pt": "Títulos de uma única palavra sem origem oficial costumam aparecer em pacotes antigos de preservação onde discos de demonstração ou cartuchos de teste eram agrupados com jogos comerciais.",
+  "x_to_y": [
+    {
+      "game": "Ecco the Dolphin",
+      "reason_en": "Renowned across the Mega Drive for its lush, atmospheric aquatic scenery.",
+      "reason_pt": "Famoso no Mega Drive pelos cenários aquáticos deslumbrantes e atmosféricos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Art Alive!",
+      "reason_en": "Sega's official creative drawing and backdrop studio cartridge for Genesis.",
+      "reason_pt": "O cartucho oficial de desenho e criação de cenários da Sega para o Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Scenery",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Activision",
+  "genre": "Platformer",
+  "hook_en": "Swing on vines and outrun jungle traps in the Japanese Super Famicom edition of Activision's animated Pitfall revival.",
+  "hook_pt": "Balance-se em cipós e escape de armadilhas na edição japonesa para Super Famicom do retorno animado de Pitfall.",
+  "id": "snes_pitfall_maya_no_daibouken",
+  "player_en": "Platformer enthusiasts value its fluid cel-inspired animation and the hidden playable Atari 2600 Pitfall! classic tucked inside.",
+  "player_pt": "Fãs de plataforma valorizam a animação fluida digna de desenho animado e o clássico original de Atari 2600 escondido dentro do cartucho.",
+  "pub": "Activision",
+  "reception_en": "Well received in Japan as an atmospheric, visually expressive Western action-platformer with old-school challenge.",
+  "reception_pt": "Bem recebido no Japão como um jogo de ação e plataforma ocidental expressivo, atmosférico e de desafio clássico.",
+  "sources": "Libretro DB",
+  "story_en": "Released in Japan in 1995 as Pitfall: Maya no Daibouken, this Super Famicom edition delivers Activision's 1994 reboot of Pitfall! to Japanese players. Guiding Pitfall Harry Jr. through lush Central American ruins, players wield whips, boomerangs, and slingshots animated in collaboration with Kroyer Films to rescue his missing father.",
+  "story_pt": "Lançado no Japão em 1995 como Pitfall: Maya no Daibouken, este cartucho de Super Famicom leva ao público japonês o retorno de Pitfall! criado pela Activision. Controlando Pitfall Harry Jr. por ruínas da América Central, o jogador usa chicote, bumerangue e estilingue com animação da Kroyer Films para resgatar seu pai.",
+  "trivia_en": "Just like its Western counterpart, finding a secret portal unlocks a full playable version of the original 1982 Atari 2600 Pitfall!.",
+  "trivia_pt": "Assim como na edição ocidental, encontrar um portal secreto libera uma versão jogável completa do Pitfall! original de Atari 2600, lançado em 1982.",
+  "x_to_y": [
+    {
+      "game": "Pitfall - The Mayan Adventure",
+      "reason_en": "The Western SNES version of the exact same animated jungle adventure.",
+      "reason_pt": "A versão ocidental para SNES da mesma aventura animada na selva maia.",
+      "type": "series"
+    },
+    {
+      "game": "Earthworm Jim",
+      "reason_en": "Another 1994 16-bit showcase celebrated for hand-drawn cartoon animation and inventive stages.",
+      "reason_pt": "Outro destaque de 1994 em 16-bit célebre pela animação artesanal e fases criativas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Pitfall - Maya no Daibouken",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

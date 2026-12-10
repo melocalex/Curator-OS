@@ -1,0 +1,37 @@
+{
+  "dev": "Torus Games",
+  "genre": "Action / Platform",
+  "hook_en": "Duke Nukem blasts onto the Game Boy Color in a fast-paced 2D run-and-gun adventure packing attitude and explosions.",
+  "hook_pt": "Duke Nukem invade o Game Boy Color em uma aventura 2D de ação e tiros cheia de atitude e explosões.",
+  "id": "gb_duke_nukem",
+  "player_en": "Handheld collectors appreciate its punchy sprite animations, digitized voice clips, and nod back to Apogee's classic 2D side-scrolling roots.",
+  "player_pt": "Colecionadores de portáteis curtem suas animações ágeis em pixel art, falas digitalizadas e a homenagem às raízes 2D da era Apogee.",
+  "pub": "GT Interactive",
+  "reception_en": "Reviews noted that while its platforming formula felt straightforward, the colorful GBC presentation and voice samples gave it genuine arcade flair.",
+  "reception_pt": "As análises destacaram que, embora a fórmula de plataforma fosse direta, o visual colorido no GBC e as vozes digitalizadas davam um ótimo clima arcade.",
+  "release_date": "1999-09-10",
+  "sources": "Wikipedia (Duke Nukem (video game)) · Wikipedia PT",
+  "story_en": "Before Duke became a 3D icon, Apogee Software launched him in a 1991 MS-DOS side-scrolling platformer battling Dr. Proton's robot army. In 1999, Australian studio Torus Games brought the action hero to the Game Boy Color in an original 2D run-and-gun entry inspired by those classic platforming roots. Armed with rapid-fire blasters and jetpacks, Duke tears through alien bases, temples, and futuristic labs.",
+  "story_pt": "Antes de virar ícone em 3D, Duke estreou em 1991 no MS-DOS em um jogo de plataforma 2D da Apogee Software contra os robôs do Dr. Proton. Em 1999, o estúdio australiano Torus Games levou o herói ao Game Boy Color em uma aventura 2D inédita inspirada nessas origens clássicas. Armado com rifles pesados e mochila a jato, Duke atravessa bases alienígenas, templos e laboratórios futuristas.",
+  "trivia_en": "The original 1991 MS-DOS game was briefly renamed 'Duke Nukum' to dodge a trademark dispute with Captain Planet's villain before returning to the famous spelling.",
+  "trivia_pt": "O jogo original de 1991 no MS-DOS chegou a ser rebatizado temporariamente como 'Duke Nukum' para evitar problemas de marca com o vilão de Capitão Planeta antes de voltar ao nome famoso.",
+  "x_to_y": [
+    {
+      "game": "Earthworm Jim: Menace 2 the Galaxy",
+      "reason_en": "Delivers similarly chaotic 2D run-and-gun platforming on the Game Boy Color.",
+      "reason_pt": "Entrega ação 2D caótica de tiros e plataforma no mesmo estilo no Game Boy Color.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Duke Nukem Advance",
+      "reason_en": "Takes the series back into full first-person 3D shooting on the Game Boy Advance.",
+      "reason_pt": "Leva a série de volta ao tiro em primeira pessoa em 3D no Game Boy Advance.",
+      "type": "series"
+    }
+  ],
+  "year": "1999",
+  "title": "Duke Nukem",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

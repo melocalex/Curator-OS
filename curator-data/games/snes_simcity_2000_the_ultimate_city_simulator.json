@@ -1,0 +1,43 @@
+{
+  "dev": "Maxis Software",
+  "genre": "Strategy",
+  "hook_en": "Sculpt terrain, lay underground subways, and raise futuristic arcologies in Maxis's isometric city-building sequel squeezed onto the SNES.",
+  "hook_pt": "Esculpa o terreno, construa metrôs subterrâneos e erga arcologias futuristas na sequência isométrica da Maxis espremida no SNES.",
+  "id": "snes_simcity_2000_the_ultimate_city_simulator",
+  "player_en": "Retro fans admire the sheer technical audacity of putting SimCity 2000 on a 16-bit cartridge, even while warning newcomers about long wait times and heavy framerate slowdown in huge cities.",
+  "player_pt": "Fãs retrô admiram a ousadia técnica de colocar SimCity 2000 em um cartucho de 16 bits, embora alertem os novatos sobre a lentidão severa e as longas pausas quando a metrópole cresce demais.",
+  "pub": "Electronic Arts",
+  "reception_en": "While SimCity 2000 was hailed as a landmark masterpiece on PC, critics regarded its late-era 1995/1996 SNES port as a sluggish technical curiosity that struggled under the CPU weight of its isometric simulation.",
+  "reception_pt": "Enquanto SimCity 2000 foi celebrado como obra-prima no PC, a crítica viu o port tardio de SNES (1995/1996) como uma curiosidade técnica pesada, que sofria bastante com o esforço de processamento exigido pela simulação isométrica.",
+  "release_date": "1996",
+  "sources": "Libretro DB · Historical SNES Catalog",
+  "story_en": "Following the massive success of SimCity, Maxis launched SimCity 2000 on computers in 1993 before bringing it to the SNES in 1995/1996 (published by Black Pearl Software in North America and Electronic Arts in Europe). Shifting from a flat overhead grid to a rich isometric viewpoint, the sequel introduced uneven terrain, water pipes, subways, neighboring cities, and colossal futuristic arcologies. Even scaled down for 16-bit hardware, it preserved an astonishing array of civic tools and newspaper updates.",
+  "story_pt": "Após o enorme sucesso de SimCity, a Maxis lançou SimCity 2000 nos computadores em 1993 antes de levá-lo ao SNES entre 1995 e 1996 (publicado pela Black Pearl na América do Norte e pela Electronic Arts na Europa). Trocando a grade plana por uma visão isométrica detalhada, a continuação trouxe relevo, encanamento de água, metrô, cidades vizinhas e arcologias gigantescas. Mesmo reduzido para caber nos 16 bits, preservou uma quantidade impressionante de ferramentas urbanas e manchetes de jornal.",
+  "trivia_en": "Unlike the original SNES SimCity, which had full Nintendo EAD support and the SNES Mouse, SimCity 2000 on SNES relied on standard controller navigation and arrived very late in the console's lifecycle.",
+  "trivia_pt": "Diferente do primeiro SimCity de SNES, que contou com o apoio direto da Nintendo EAD e do SNES Mouse, SimCity 2000 no console usou apenas o controle padrão e chegou bem no fim da vida do aparelho.",
+  "x_to_y": [
+    {
+      "game": "SimCity",
+      "reason_en": "The smoother, Nintendo-polished SNES original that runs effortlessly on 16-bit hardware.",
+      "reason_pt": "O original muito mais fluido e polido pela Nintendo que roda com leveza absoluta no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "SimCity 3000",
+      "reason_en": "The next evolutionary PC step expanding isometric cities with detailed landmarks and waste management.",
+      "reason_pt": "O próximo salto no PC que expandiu as cidades isométricas com marcos arquitetônicos e gestão de resíduos.",
+      "type": "series"
+    },
+    {
+      "game": "Sid Meier's Civilization",
+      "reason_en": "Another sprawling PC strategy powerhouse ambitiously compressed onto a Super Nintendo cartridge.",
+      "reason_pt": "Outro gigante de estratégia dos PCs comprimido com ambição em um cartucho de Super Nintendo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "SimCity 2000 - The Ultimate City Simulator",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

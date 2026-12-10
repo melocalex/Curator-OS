@@ -1,0 +1,43 @@
+{
+  "dev": "Morning Star Multimedia",
+  "genre": "Sports",
+  "hook_en": "Feel every strike rumble right in your hands in one of the rare Game Boy Color carts with a built-in rumble motor.",
+  "hook_pt": "Sinta cada strike vibrar nas mãos neste raro cartucho de Game Boy Color com motor de vibração embutido.",
+  "id": "gb_10_pin_bowling",
+  "player_en": "Handheld collectors hunt it down mainly for its quirky built-in Rumble Pak cartridge shell, though the bowling itself is a brief, simple arcade diversion.",
+  "player_pt": "Colecionadores procuram o cartucho principalmente pelo curioso motor de vibração integrado, enquanto o boliche em si oferece partidas simples e rápidas.",
+  "pub": "Majesco",
+  "reception_en": "Met with tepid reviews at release, viewed as a bare-bones bowling game whose rumble gimmick couldn't mask repetitive lanes and basic audio.",
+  "reception_pt": "Teve recepção morna na época, visto como um boliche básico cujo efeito de vibração não disfarçava a simplicidade sonora e das pistas.",
+  "release_date": "1999-08",
+  "sources": "Libretro DB · Wikipedia (10-Pin Bowling (video game))",
+  "story_en": "Developed by Morning Star Multimedia and published by Majesco in 1999, 10-Pin Bowling was one of the few Game Boy Color cartridges manufactured with an integrated Rumble Pak powered by an AAA battery. Originally planned for the monochrome Game Boy before shifting to GBC, it lets players pick lane oil conditions, ball weight, spin, and aim across solo or pass-and-play matches. Its vibrating feedback triggers whenever your ball crashes into the pins.",
+  "story_pt": "Desenvolvido pela Morning Star Multimedia e publicado pela Majesco em 1999, 10-Pin Bowling foi um dos raros cartuchos de Game Boy Color equipados com motor de vibração interno alimentado por pilha AAA. Planejado inicialmente para o Game Boy clássico antes de migrar para o modelo colorido, permite ajustar peso da bola, efeito e mira em partidas solo ou revezando o portátil. O cartucho vibra a cada impacto da bola contra os pinos.",
+  "trivia_en": "It was one of the first non-Nintendo-published Game Boy Color games to feature a built-in rumble cartridge shell.",
+  "trivia_pt": "Foi um dos primeiros cartuchos de Game Boy Color fora da própria Nintendo a incluir um sistema de vibração embutido na carcaça.",
+  "x_to_y": [
+    {
+      "game": "Pokémon Pinball",
+      "reason_en": "Nintendo's standout Game Boy Color rumble cartridge delivering addictive arcade physics.",
+      "reason_pt": "O grande destaque com vibração do Game Boy Color, cheio de física viciante de fliperama.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "3D Pocket Pool",
+      "reason_en": "Another portable tabletop sports simulation on Game Boy Color focused on precision angles.",
+      "reason_pt": "Outra simulação esportiva de precisão no Game Boy Color voltada a partidas rápidas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Black Bass: Real Fight",
+      "reason_en": "Another Game Boy Color sports cartridge built around tactile rumble feedback.",
+      "reason_pt": "Outro jogo esportivo do Game Boy Color projetado em torno da resposta por vibração.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1999",
+  "title": "10-Pin Bowling",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

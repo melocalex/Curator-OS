@@ -1,0 +1,43 @@
+{
+  "dev": "Jaleco",
+  "genre": "Fighting / Wrestling",
+  "hook_en": "Slam rivals onto the mat and trigger dramatic anime-style close-up finishers in Jaleco's over-the-top SNES wrestling show.",
+  "hook_pt": "Derrube rivais na lona e dispare finalizadores com closes dramáticos em estilo anime neste espetáculo de luta livre da Jaleco.",
+  "id": "snes_hammer_lock_wrestling",
+  "player_en": "Wrestling fans get a kick out of its explosive portrait cut-ins on signature slams and tag-team tornado brawls.",
+  "player_pt": "Fãs de luta livre se divertem com os quadros explosivos de close nos golpes especiais e com as batalhas frenéticas em duplas.",
+  "pub": "Jaleco",
+  "reception_en": "Critics praised the flashy animated finisher cut-ins and colorful roster, while noting the grappling timing felt looser than Saturday Night Slam Masters.",
+  "reception_pt": "Críticos elogiaram os cortes animados chamativos dos golpes finais e o elenco carismático, embora o tempo de agarrão parecesse mais solto que o de Saturday Night Slam Masters.",
+  "release_date": "1994-10",
+  "sources": "Libretro DB · Wikipedia (Hammer Lock Wrestling)",
+  "story_en": "Originally launched in Japan in 1994 under the banner of pro wrestling icon Genichiro Tenryu (Tenryu Genichiro no Pro Wrestling Revolution), Jaleco brought Hammer Lock Wrestling west later that year with flamboyant fictional grapplers. Matches blend arcade strikes, turnbuckle dives, and dramatic full-screen animated panels whenever wrestlers connect with signature finishers.",
+  "story_pt": "Lançado originalmente no Japão em 1994 sob a marca do ícone Genichiro Tenryu (Tenryu Genichiro no Pro Wrestling Revolution), Hammer Lock Wrestling chegou ao Ocidente pela Jaleco no mesmo ano com lutadores fictícios extravagantes. As lutas unem golpes arcade, saltos do córner e painéis animados em tela cheia sempre que um lutador encaixa seu golpe final.",
+  "trivia_en": "While the Western version replaced real Japanese pro wrestlers with original characters like \"The Great Wall,\" the wild anime close-up animations stayed intact.",
+  "trivia_pt": "Embora a versão ocidental tenha substituído lutadores reais japoneses por personagens inéditos como \"The Great Wall\", as animações exageradas em close foram mantidas intactas.",
+  "x_to_y": [
+    {
+      "game": "Saturday Night Slam Masters",
+      "reason_en": "Capcom's legendary arcade-born SNES wrestler featuring Tetsuo Hara character designs and co-op tag bouts.",
+      "reason_pt": "O lendário wrestling de fliperama da Capcom no SNES com arte de Tetsuo Hara e lutas em dupla.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Fire Pro Wrestling X Premium",
+      "reason_en": "The deep Japanese Super Famicom benchmark for simulation-focused grapple timing and massive rosters.",
+      "reason_pt": "A referência profunda do Super Famicom para fãs de simulação técnica de agarrões e elencos imensos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "WWF WrestleMania: The Arcade Game",
+      "reason_en": "Midway's loud, over-the-top digitized wrestling spectacle full of arcade combos.",
+      "reason_pt": "O espetáculo exagerado e digitalizado da Midway cheio de combos de fliperama no ringue.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Hammer Lock Wrestling",
+  "platform": "snes",
+  "players": "8",
+  "llm_model": "gemini-3-flash"
+}

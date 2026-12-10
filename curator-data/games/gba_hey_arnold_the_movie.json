@@ -1,0 +1,36 @@
+{
+  "dev": "Altron",
+  "genre": "Platform",
+  "hook_en": "Team up with Arnold, Helga, and Gerald to stop a sneaky corporate takeover of Hillwood!",
+  "hook_pt": "Junte-se a Arnold, Helga e Gerald para impedir que uma megacorporação derrube o bairro de Hillwood!",
+  "id": "gba_hey_arnold_the_movie",
+  "player_en": "Retro Nickelodeon fans appreciate the playable cast variety and colorful cartoon sprites, despite forgiving difficulty.",
+  "player_pt": "Fãs nostálgicos da Nickelodeon valorizam a variedade de personagens jogáveis e os sprites coloridos, apesar da dificuldade branda.",
+  "pub": "THQ",
+  "reception_en": "Critics gave it modest marks for conventional platforming, though fans appreciated its faithful movie tie-in presentation.",
+  "reception_pt": "A crítica deu notas modestas pela jogabilidade convencional de plataforma, embora fãs tenham gostado da adaptação fiel ao filme.",
+  "sources": "Libretro DB · Wikipedia (Hey Arnold!: The Movie (video game)) · Wikipedia PT",
+  "story_en": "Developed by Altron and published by THQ in 2002, Hey Arnold!: The Movie brings the animated film's neighborhood-saving caper to the Game Boy Advance. Players swap between Arnold, Gerald, Grandpa Phil, and Helga across 2D stages filled with hazards, gadgets, and sneaky security guards.",
+  "story_pt": "Desenvolvido pela Altron e publicado pela THQ em 2002, Hey Arnold!: The Movie leva para o Game Boy Advance a corrida para salvar o bairro do filme animado. O jogador alterna entre Arnold, Gerald, Vovô Phil e Helga em fases 2D cheias de obstáculos, bugigangas e seguranças.",
+  "trivia_en": "Beyond Nicktoons Racing, this GBA platformer is the only dedicated video game ever based strictly on Hey Arnold!.",
+  "trivia_pt": "Além de participações como em Nicktoons Racing, este jogo de GBA é o único título dedicado exclusivamente ao universo de Hey Arnold!.",
+  "x_to_y": [
+    {
+      "game": "SpongeBob SquarePants: SuperSponge",
+      "reason_en": "Contemporary THQ-published Nickelodeon platformer with bright early-2000s cartoon charm.",
+      "reason_pt": "Jogo de plataforma da Nickelodeon publicado pela THQ na mesma época com charme colorido de desenho animado.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Fairly OddParents!: Breakin' Da Rules",
+      "reason_en": "Another Nickelodeon GBA tie-in featuring light side-scrolling stages and animated humor.",
+      "reason_pt": "Mais uma adaptação da Nickelodeon para GBA com fases leves em rolagem lateral e humor da série.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2002",
+  "title": "Hey Arnold! - The Movie",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

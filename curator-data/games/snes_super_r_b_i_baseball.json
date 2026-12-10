@@ -1,0 +1,36 @@
+{
+  "dev": "Gray Matter",
+  "genre": "Sports",
+  "hook_en": "Step up to the batter's box with full MLBPA pros and fast-paced arcade pitching in the R.B.I. Baseball series' lone SNES outing.",
+  "hook_pt": "Suba ao montinho e rebata com atletas da MLBPA nesta rápida adaptação de beisebol que marcou a única aparição de R.B.I. no SNES.",
+  "id": "snes_super_r_b_i_baseball",
+  "player_en": "Arcade baseball fans appreciate its straightforward controls and brisk innings, even if its visuals felt plain next to Ken Griffey Jr.'s SNES entries.",
+  "player_pt": "Fãs de beisebol arcade elogiam os controles diretos e partidas rápidas, mesmo com visual mais simples que os títulos de Ken Griffey Jr.",
+  "pub": "Time Warner Interactive",
+  "reception_en": "Seen as a serviceable late-era SNES baseball cartridge that preserved R.B.I.'s accessible pick-up-and-play charm without breaking new ground.",
+  "reception_pt": "Recebido como um jogo correto do fim de vida do SNES, mantendo a acessibilidade da linha R.B.I. sem trazer grandes revoluções.",
+  "sources": "Libretro DB · Wikipedia (Super R.B.I. Baseball)",
+  "story_en": "Developed by Gray Matter and published exclusively in North America by Time Warner Interactive in 1995, Super R.B.I. Baseball brought the long-running arcade and NES franchise to the Super Nintendo. Using an MLB Players Association license without official team trademarks, it featured real player stats alongside exhibition, season, and Home Run Derby modes. Its simple batting and curving pitches prioritized arcade speed over deep simulation.",
+  "story_pt": "Desenvolvido pela Gray Matter e lançado apenas na América do Norte pela Time Warner Interactive em 1995, Super R.B.I. Baseball trouxe ao SNES a tradicional franquia nascida nos fliperamas e no NES. Licenciado pela associação de jogadores MLBPA, o cartucho reuniu estatísticas reais em modos de exibição, temporada e torneio de home runs. O foco seguiu na acessibilidade imediata de rebatidas e arremessos com efeito.",
+  "trivia_en": "It was the final R.B.I. Baseball release for nearly two decades until MLB revived the brand in 2014.",
+  "trivia_pt": "Foi o último jogo da linha R.B.I. Baseball por quase vinte anos, até a marca ser revivida pela MLB em 2014.",
+  "x_to_y": [
+    {
+      "game": "R.B.I. Baseball",
+      "reason_en": "The NES classic that kicked off the console branch of the franchise.",
+      "reason_pt": "O clássico de NES que iniciou a popularidade da franquia nos consoles domésticos.",
+      "type": "series"
+    },
+    {
+      "game": "Ken Griffey Jr. Presents Major League Baseball",
+      "reason_en": "Nintendo's flashier, faster SNES arcade baseball powerhouse from the same era.",
+      "reason_pt": "O maior expoente de beisebol arcade do SNES, com visual mais vistoso e ritmo igualmente direto.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Super R.B.I. Baseball",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

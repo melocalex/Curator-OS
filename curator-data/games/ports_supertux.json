@@ -1,0 +1,37 @@
+{
+  "dev": "Bill Kendrick & SuperTux Team",
+  "genre": "Homebrew / Port",
+  "hook_en": "Slide on your belly and stomp icy foes as Linux mascot Tux in a loving open-source tribute to Super Mario Bros.",
+  "hook_pt": "Deslize de barriga e pise em inimigos gelados como o pinguim Tux nesta homenagem de código aberto a Super Mario Bros.",
+  "id": "ports_supertux",
+  "player_en": "Open-source fans and platformer lovers praise its charming winter worlds, smooth physics, and thriving community level packs.",
+  "player_pt": "Fãs de software livre e de jogos de plataforma elogiam seus mundos gelados encantadores, física fluida e a riqueza de fases criadas pela comunidade.",
+  "pub": "Open Source / GPL",
+  "reception_en": "Widely celebrated as one of the finest free open-source platformers ever created, growing from a simple Mario clone into a polished multi-world adventure.",
+  "reception_pt": "Amplamente celebrado como um dos melhores jogos de plataforma gratuitos e de código aberto já criados, evoluindo de um clone simples de Mario para uma aventura polida de vários mundos.",
+  "release_date": "2000",
+  "sources": "Wikipedia (SuperTux)",
+  "story_en": "Originally started by Bill Kendrick in 2000 and vastly expanded by the SuperTux Development Team from 2003 onward, SuperTux puts Linux mascot Tux on a quest to rescue his girlfriend Penny from the villainous Nolok. Across icy hills, caverns, and castles, Tux collects power-ups like fire flowers and ice blooms in classic 2D side-scrolling style.",
+  "story_pt": "Iniciado por Bill Kendrick em 2000 e muito expandido pelo SuperTux Development Team a partir de 2003, SuperTux coloca o mascote do Linux em uma jornada para resgatar sua namorada Penny do vilão Nolok. Por colinas geladas, cavernas e castelos, Tux coleta poderes como flores de fogo e de gelo no melhor estilo plataforma 2D clássico.",
+  "trivia_en": "SuperTux was originally built for Linux, yet community ports brought the penguin to Windows, macOS, Android, PSP, Nintendo Wii, and retro handhelds!",
+  "trivia_pt": "O SuperTux nasceu para Linux, mas portes da comunidade levaram o pinguim ao Windows, macOS, Android, PSP, Nintendo Wii e portáteis retrô!",
+  "x_to_y": [
+    {
+      "game": "Tux Racer",
+      "reason_en": "Starring the very same Linux penguin in high-speed 3D downhill belly-sliding action.",
+      "reason_pt": "Estrelado pelo mesmo pinguim do Linux em corridas 3D velozes deslizando morro abaixo.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Nikwi Deluxe",
+      "reason_en": "Fellow cheerful open-source 2D platformer built in SDL for Linux and handhelds.",
+      "reason_pt": "Outro alegre jogo de plataforma 2D de código aberto feito em SDL para Linux e portáteis.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000",
+  "title": "SuperTux",
+  "platform": "ports",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

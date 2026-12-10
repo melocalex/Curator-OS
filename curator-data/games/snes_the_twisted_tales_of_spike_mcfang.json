@@ -1,0 +1,43 @@
+{
+  "dev": "Red Company",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Unleash a twirling vampire cape and magical tarot cards in this charming, fairytale-bright action RPG from Red Company.",
+  "hook_pt": "Gire sua capa de vampiro e lance cartas mágicas neste cativante RPG de ação com clima de conto de fadas da Red Company.",
+  "id": "snes_the_twisted_tales_of_spike_mcfang",
+  "player_en": "SNES RPG enthusiasts cherish Spike McFang as a hidden gem brimming with colorful pixel art, quirky humor, and breezy real-time combat.",
+  "player_pt": "Entusiastas de RPGs do SNES celebram Spike McFang como uma joia escondida cheia de pixel art vibrante, humor peculiar e combate ágil em tempo real.",
+  "pub": "Bullet-Proof Software",
+  "reception_en": "Though overlooked next to Squaresoft's giants in 1994, reviewers praised its cheerful visuals and approachable action-RPG pacing.",
+  "reception_pt": "Embora tenha passado despercebido diante dos gigantes da Squaresoft em 1994, críticos elogiaram seu visual alegre e ritmo acessível de RPG de ação.",
+  "release_date": "1994",
+  "sources": "Wikipedia (The Twisted Tales of Spike McFang)",
+  "story_en": "Developed by Red Company and published by Naxat Soft in Japan (1993) and Bullet-Proof Software in North America (1994), The Twisted Tales of Spike McFang follows young vampire prince Spike on a quest to save his kidnapped parents from the scheming General Von Hesler. Instead of turn-based menus, Spike fights in real time by spinning his cape, tossing his hat, and deploying consumable magic cards, aided by his loyal flying buddy Camembert. Playful towns, lighthearted dialogue, and whimsical dungeons give the adventure a Saturday-morning storybook charm.",
+  "story_pt": "Desenvolvido pela Red Company e publicado pela Naxat Soft no Japão (1993) e pela Bullet-Proof Software na América do Norte (1994), The Twisted Tales of Spike McFang acompanha o jovem príncipe vampiro Spike na missão de resgatar seus pais sequestrados pelo general Von Hesler. Em vez de menus por turnos, Spike luta em tempo real girando sua capa, arremessando o chapéu e usando cartas mágicas, acompanhado do amigo alado Camembert. Vilarejos simpáticos, diálogos bem-humorados e masmorras criativas garantem um charme lúdico à aventura.",
+  "trivia_en": "Spike McFang is actually a sequel to Makai Prince Dorabocchan, an earlier PC Engine platformer released exclusively in Japan in 1990.",
+  "trivia_pt": "Spike McFang é, na verdade, a continuação de Makai Prince Dorabocchan, um jogo de plataforma de PC Engine lançado exclusivamente no Japão em 1990.",
+  "x_to_y": [
+    {
+      "game": "Soul Blazer",
+      "reason_en": "Breezy, charming SNES action RPG with snappy real-time swordplay and town restoration.",
+      "reason_pt": "RPG de ação ágil no SNES com combate em tempo real e progressão envolvente.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Secret of Mana",
+      "reason_en": "Vibrant 16-bit action RPG featuring colorful fantasy worlds and real-time battles.",
+      "reason_pt": "RPG de ação vibrante dos 16-bit com mundos fantásticos coloridos e batalhas em tempo real.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mystic Quest Legend",
+      "reason_en": "Approachable entry-level SNES RPG with lighthearted tone and crisp sprite art.",
+      "reason_pt": "RPG acessível do SNES com tom leve e sprites expressivos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "The Twisted Tales of Spike McFang",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

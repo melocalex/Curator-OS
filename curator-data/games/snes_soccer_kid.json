@@ -1,0 +1,43 @@
+{
+  "dev": "Krisalis Software",
+  "genre": "Action",
+  "hook_en": "Juggle, dribble, and blast a soccer ball at alien goons across five countries to rebuild the stolen World Cup trophy.",
+  "hook_pt": "Faça embaixadinhas, drible e chute a bola contra invasores espaciais em cinco países para remontar a taça da Copa do Mundo.",
+  "id": "snes_soccer_kid",
+  "player_en": "Fans of Amiga-to-SNES ports fondly remember its creative ball-juggling platforming—using headers and bicycle kicks to reach high ledges—even though keeping track of the ball mid-chaos takes practice.",
+  "player_pt": "Fãs de conversões do Amiga lembram com carinho da jogabilidade criativa com a bola — usando cabeçadas e bicicletas para alcançar plataformas altas —, embora controlar a bola no meio da ação exija prática.",
+  "pub": "Krisalis Software",
+  "reception_en": "Originally praised on the Amiga in 1993, the 1994 SNES port (developed with Yanoman for Japan and Europe) earned positive reviews for its inventive ball-based mechanics and vibrant world-tour stages.",
+  "reception_pt": "Originalmente elogiado no Amiga em 1993, o port de SNES de 1994 (com participação da Yanoman no Japão e Europa) recebeu boas críticas pelas mecânicas inventivas com a bola nos pés e pelas fases vibrantes ao redor do mundo.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Soccer Kid)",
+  "story_en": "Created by British developer Krisalis Software for the Amiga in 1993 and brought to the SNES in 1994, Soccer Kid (known as The Adventures of Kid Kleets in North America) turns football skills into pure platforming action. When the alien pirate Scab accidentally shatters the World Cup trophy across England, Italy, Russia, Japan, and the USA, a young soccer prodigy heads out armed only with his trusty ball. Instead of stomping enemies directly, you kick, bounce, header, and bicycle-kick the ball to defeat foes and vault to hidden rooftops.",
+  "story_pt": "Criado pelo estúdio britânico Krisalis Software para o Amiga em 1993 e levado ao SNES em 1994, Soccer Kid (chamado The Adventures of Kid Kleets na América do Norte) transforma habilidades de futebol em plataforma pura. Quando o pirata alienígena Scab estilhaça a taça da Copa do Mundo pela Inglaterra, Itália, Rússia, Japão e EUA, um jovem craque parte armado apenas com sua bola. Em vez de pular na cabeça dos inimigos, você chuta, domina no peito, cabeceia e dá bicicletas para vencer ameaças e alcançar telhados secretos.",
+  "trivia_en": "For its North American SNES release by Ocean, Soccer Kid was retitled The Adventures of Kid Kleets and tweaked with minor sprite changes, while a sequel, Soccer Kid 2000, was later planned for PlayStation.",
+  "trivia_pt": "No lançamento norte-americano pela Ocean, o jogo foi rebatizado como The Adventures of Kid Kleets, e o título recebeu até conversões para Jaguar e 3DO na mesma época.",
+  "x_to_y": [
+    {
+      "game": "Zool: Ninja of the \"Nth\" Dimension",
+      "reason_en": "Colorful European Amiga-born 16-bit mascot platformer full of bright stages and fast movement.",
+      "reason_pt": "Colorido mascote europeu nascido no Amiga e levado aos 16 bits com fases vibrantes e ritmo ágil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Super Putty",
+      "reason_en": "Another British-developed SNES platformer built around unusual physics-driven object interactions.",
+      "reason_pt": "Outro plataforma britânico no SNES apoiado em interações físicas fora do comum.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mega Man Soccer",
+      "reason_en": "Lighthearted SNES arcade soccer mashup combining football flair with playful action tropes.",
+      "reason_pt": "Mistura descontraída de futebol e ação arcade no SNES com muito bom humor.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Soccer Kid",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Twilight",
+  "genre": "Platform",
+  "hook_en": "Dive-bomb foes beak-first and solve quirky egg-rescue puzzles as Britain's plucky chicken hero.",
+  "hook_pt": "Mergulhe de bico contra inimigos e resolva desafios criativos como o destemido frango herói britânico.",
+  "id": "gb_alfred_chicken",
+  "player_en": "Fondly remembered for its offbeat British humor, tight aerial dive controls, and clever hidden secrets.",
+  "player_pt": "Lembrado com carinho pelo humor britânico excêntrico, controle preciso dos mergulhos no ar e segredos bem escondidos.",
+  "pub": "Mindscape",
+  "reception_en": "Praised in 1993 for bringing original puzzle-platforming and strong sprite clarity to the Game Boy before its console ports arrived.",
+  "reception_pt": "Elogiado em 1993 por trazer plataforma com quebra-cabeças originais e ótima clareza visual ao Game Boy antes mesmo das versões de console.",
+  "release_date": "1993",
+  "sources": "Libretro DB · Wikipedia (Alfred Chicken) · Wikipedia PT",
+  "story_en": "Created by UK developer Twilight and published by Mindscape in 1993, Alfred Chicken debuted on the Game Boy alongside Amiga and NES editions. Players guide the titular rooster through surreal stages filled with balloons, switches, and odd enemies, using a signature mid-air beak dive to bounce higher and smash targets.",
+  "story_pt": "Criado pelo estúdio britânico Twilight e publicado pela Mindscape em 1993, Alfred Chicken estreou no Game Boy ao lado das versões de Amiga e NES. Os jogadores guiam o galo protagonista por fases surreais cheias de balões, alavancas e inimigos peculiares, usando seu mergulho de bico no ar para alcançar alturas maiores e destruir alvos.",
+  "trivia_en": "Its popularity in Europe later led to a Game Boy Color exclusive remake called Alfred's Adventure, developed by Möbius Entertainment.",
+  "trivia_pt": "Sua popularidade na Europa rendeu mais tarde um remake exclusivo de Game Boy Color chamado Alfred's Adventure, feito pela Möbius Entertainment.",
+  "x_to_y": [
+    {
+      "game": "Alfred's Adventure (GBC)",
+      "reason_en": "The colorful Europe-only Game Boy Color remake of Alfred's original adventure.",
+      "reason_pt": "O remake colorido para Game Boy Color lançado apenas na Europa.",
+      "type": "series"
+    },
+    {
+      "game": "James Pond II: Codename RoboCod (GB)",
+      "reason_en": "Another colorful early-90s British mascot platformer with secret-filled levels.",
+      "reason_pt": "Outro jogo de plataforma britânico dos anos 90 repleto de segredos e humor excêntrico.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Alfred Chicken",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

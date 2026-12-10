@@ -1,0 +1,36 @@
+{
+  "dev": "WaveQuest",
+  "genre": "Platform",
+  "hook_en": "Team up with diabetic elephants Packy and Marlon to balance insulin, fight lunchbox raiders, and save Camp Wa-Kee!",
+  "hook_pt": "Junte-se aos elefantes diabéticos Packy e Marlon para equilibrar insulina, enfrentar invasores e salvar o Acampamento Wa-Kee!",
+  "id": "snes_packy_marlon",
+  "player_en": "Prized by SNES collectors for its rarity and earnest heart, standing out as one of gaming's pioneering health-education titles.",
+  "player_pt": "Valorizado por colecionadores do SNES pela raridade e sinceridade, destacando-se como um dos títulos pioneiros de educação em saúde nos games.",
+  "pub": "Raya Systems",
+  "reception_en": "Noted more for its clinically tested educational mission than arcade polish, with studies showing it genuinely helped young players manage diabetes.",
+  "reception_pt": "Reconhecido mais pela missão educativa testada clinicamente do que pelo brilho arcade, com estudos mostrando ajuda real a jovens pacientes diabéticos.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by WaveQuest and published by Raya Systems in 1995, Packy & Marlon blends colorful 16-bit platforming with practical juvenile-diabetes education. Playing as elephant siblings Packy or Marlon, kids leap through summer-camp stages while taking blood-glucose readings, choosing balanced meals, and adjusting insulin doses before boss battles against the mischievous Lunchbox Gang. Neglecting your health meter slows your hero down, turning everyday medical care into a clear, encouraging game loop.",
+  "story_pt": "Desenvolvido pela WaveQuest e publicado pela Raya Systems em 1995, Packy & Marlon mistura plataforma colorida de 16 bits com educação prática sobre diabetes juvenil. Controlando os irmãos elefantes Packy ou Marlon, crianças exploram o acampamento de verão medindo glicemia, escolhendo refeições equilibradas e ajustando doses de insulina antes de enfrentar a gangue das lancheiras. Descuidar da saúde reduz o desempenho do herói, traduzindo o cuidado diário em mecânica clara e positiva.",
+  "trivia_en": "Raya Systems originally distributed many copies directly to hospitals, clinics, and diabetes camps rather than retail toy aisles—making loose carts scarce today.",
+  "trivia_pt": "A Raya Systems distribuiu muitas cópias diretamente a hospitais, clínicas e acampamentos para diabéticos em vez de lojas comuns, tornando o cartucho raro hoje.",
+  "x_to_y": [
+    {
+      "game": "Bronkie the Bronchiasaurus",
+      "reason_en": "Sister Raya Systems educational SNES platformer focused on managing childhood asthma.",
+      "reason_pt": "Jogo irmão educativo da Raya Systems para SNES focado no controle da asma infantil.",
+      "type": "series"
+    },
+    {
+      "game": "Captain Novolin",
+      "reason_en": "Earlier Raya Systems diabetes-education superhero action game on the Super NES.",
+      "reason_pt": "Título anterior de super-herói da Raya Systems sobre educação em diabetes no Super NES.",
+      "type": "series"
+    }
+  ],
+  "year": "1995",
+  "title": "Packy & Marlon",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

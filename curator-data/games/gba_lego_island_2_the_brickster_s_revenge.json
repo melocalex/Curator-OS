@@ -1,0 +1,37 @@
+{
+  "dev": "Silicon Dreams Studio",
+  "genre": "Casual Game",
+  "hook_en": "Chase the mischievous Brickster across four brick-built worlds to rescue Pepper Roni's beloved Lego Island.",
+  "hook_pt": "Persiga o trapaceiro Brickster por quatro mundos de pecinhas para salvar a querida Lego Island ao lado de Pepper Roni.",
+  "id": "gba_lego_island_2_the_brickster_s_revenge",
+  "player_en": "Nostalgic Lego fans fondly recall its quirky mini-games and upbeat island soundtrack, despite uneven isometric controls.",
+  "player_pt": "Fãs nostálgicos da Lego lembram com carinho dos minijogos divertidos e da trilha animada, mesmo com controles isométricos irregulares.",
+  "pub": "Lego Media",
+  "reception_en": "Critics gave the GBA edition mixed-to-modest marks, praising its variety of activities while noting repetitive backtracking.",
+  "reception_pt": "A versão de GBA recebeu notas mistas, elogiada pela variedade de atividades, mas criticada pelas idas e vindas repetitivas.",
+  "release_date": "2001-03-30",
+  "sources": "Libretro DB · Wikipedia (Lego Island 2: The Brickster's Revenge)",
+  "story_en": "Developed by Silicon Dreams Studio as a portable adaptation of the 2001 PC and PlayStation adventure, LEGO Island 2: The Brickster's Revenge puts skateboarder Pepper Roni back on delivery duty after the Brickster steals the Infomaniac's Constructopedia. Players explore Lego Island, Castle Island, Adventurers' Island, and Ogel Island through top-down skateboarding and bite-sized mini-games.",
+  "story_pt": "Desenvolvido pela Silicon Dreams Studio como adaptação portátil da aventura de 2001, LEGO Island 2: The Brickster's Revenge coloca o entregador Pepper Roni em ação após o vilão Brickster roubar o livro Constructopedia. Os jogadores percorrem várias ilhas temáticas de skate e superam minijogos variados para recuperar as páginas perdidas.",
+  "trivia_en": "Pepper Roni's pizza-delivering heroics began in the landmark 1997 PC game Lego Island before expanding into a handheld trilogy ending with Island Xtreme Stunts.",
+  "trivia_pt": "As aventuras do entregador Pepper Roni começaram no clássico de PC Lego Island em 1997 e seguiram nos portáteis até Island Xtreme Stunts.",
+  "x_to_y": [
+    {
+      "game": "Island Xtreme Stunts",
+      "reason_en": "Direct GBA follow-up featuring Pepper Roni performing movie stunts across Lego Island.",
+      "reason_pt": "Continuação direta no GBA com Pepper Roni realizando manobras de cinema em Lego Island.",
+      "type": "series"
+    },
+    {
+      "game": "LEGO Bionicle",
+      "reason_en": "Early 2001 GBA Lego adventure sharing a top-down isometric quest structure.",
+      "reason_pt": "Aventura inicial da Lego no GBA em 2001 com exploração isométrica semelhante.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "LEGO Island 2 - The Brickster's Revenge",
+  "platform": "gba",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

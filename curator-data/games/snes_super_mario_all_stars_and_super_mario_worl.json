@@ -1,0 +1,36 @@
+{
+  "dev": "Nintendo EAD",
+  "genre": "Platform / Compilation",
+  "hook_en": "Five timeless Mario masterpieces share one cartridge in this cataloged variant of Nintendo's legendary SNES bundle.",
+  "hook_pt": "Cinco obras-primas atemporais de Mario dividem o mesmo cartucho nesta variante catalogada do lendário pacote de SNES da Nintendo.",
+  "id": "snes_super_mario_all_stars_and_super_mario_worl",
+  "player_en": "Preservationists recognize this naming variant as the exact five-game Super Mario anthology featuring the updated Luigi sprites in Dinosaur Land.",
+  "player_pt": "Preservacionistas reconhecem esta variante de nomenclatura como a mesma coletânea completa de cinco jogos de Mario com o Luigi redesenhado em Dinosaur Land.",
+  "pub": "Nintendo",
+  "reception_en": "Shares the universal acclaim of the 1994 five-in-one bundle, widely regarded as one of the highest-value cartridges of the 16-bit era.",
+  "reception_pt": "Compartilha a aclamação universal do pacote 5 em 1 de 1994, amplamente reconhecido como um dos cartuchos de maior valor da era 16 bits.",
+  "sources": "Libretro DB · Retro Museum Curator Knowledge",
+  "story_en": "Cataloged in Libretro and preservation lists as Super Mario All-Stars and Super Mario World, this entry corresponds to Nintendo EAD's 1994 five-game compilation cartridge. Uniting the 16-bit remakes of Super Mario Bros. 1, Lost Levels, 2, and 3 alongside an updated Super Mario World, it gave SNES newcomers a complete Mario history tour in one slot.",
+  "story_pt": "Catalogado em listas de preservação como Super Mario All-Stars and Super Mario World, este registro corresponde ao cartucho de cinco jogos lançado pela Nintendo EAD em 1994. Reunindo os remakes em 16 bits de Super Mario Bros. 1, Lost Levels, 2 e 3 junto de uma versão atualizada de Super Mario World, entregou toda a história clássica do herói em um só cartucho.",
+  "trivia_en": "Replacing the '+' symbol with 'and' is a common regional or database naming variation for the 1994 five-in-one bundle cartridge.",
+  "trivia_pt": "A troca do símbolo '+' por 'and' é apenas uma variação de nomenclatura de região ou catálogo referente ao mesmo pacote 5 em 1 de 1994.",
+  "x_to_y": [
+    {
+      "game": "Super Mario All-Stars + Super Mario World",
+      "reason_en": "The standard '+'-titled archive entry for this exact five-in-one Nintendo bundle.",
+      "reason_pt": "A entrada padrão com '+' referente exatamente a este mesmo pacote 5 em 1 da Nintendo.",
+      "type": "series"
+    },
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "Another 1994 Nintendo SNES landmark redefining 16-bit platforming alongside Mario's anthology.",
+      "reason_pt": "Outro marco de 1994 no SNES que redefiniu o gênero de plataforma nos 16 bits ao lado da coletânea de Mario.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Mario All-Stars and Super Mario World",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,37 @@
+{
+  "dev": "Ocean Software",
+  "genre": "Platform",
+  "hook_en": "Guide Gomez Addams through a sprawling haunted mansion packed with secret doors to rescue his eccentric family.",
+  "hook_pt": "Guie Gomez Addams por uma mansão mal-assombrada cheia de passagens secretas para resgatar sua família excêntrica.",
+  "id": "sega_adams_family",
+  "player_en": "Retro players love its non-linear mansion exploration, spooky catchy music, and classic Ocean charm, even though no password save means finishing in one sitting.",
+  "player_pt": "Jogadores retrô adoram a exploração não linear da mansão, a trilha macabra contagiante e o charme clássico da Ocean, embora a falta de senhas exija zerar de uma vez.",
+  "pub": "Flying Edge",
+  "reception_en": "Well received in 1992 as one of Ocean Software's stronger movie tie-ins, praised for generous secret rooms and lively animation across its Mega Drive and SNES editions.",
+  "reception_pt": "Bem recebido em 1992 como uma das melhores adaptações de cinema da Ocean Software, elogiado pelas salas secretas generosas e animação caprichada no Mega Drive e SNES.",
+  "release_date": "1992",
+  "sources": "Sega Mega Drive / Genesis catalog (The Addams Family)",
+  "story_en": "Developed by Ocean Software and published on the Sega Genesis by Flying Edge in 1992 (often cataloged under variants like \"Adams family\"), The Addams Family adapts the 1991 hit film. Players control Gomez Addams as he explores the spooky estate—from the freezer to the graveyard—collecting wads of cash and rescuing Morticia, Wednesday, Pugsley, Fester, and Granny.",
+  "story_pt": "Desenvolvido pela Ocean Software e publicado no Mega Drive pela Flying Edge em 1992 (catalogado em listas como \"Adams family\"), The Addams Family adapta o filme de 1991. O jogador controla Gomez Addams explorando a mansão macabra — do freezer ao cemitério — recolhendo maços de dinheiro e resgatando Mortícia, Wandinha, Feioso, Fester e Vovó.",
+  "trivia_en": "The mansion is packed with hidden rooms and invisible doors—walking through suspicious walls is often the only way to reach extra hearts and 1-Ups!",
+  "trivia_pt": "A mansão é repleta de salas escondidas e portas invisíveis — atravessar paredes suspeitas muitas vezes é o único jeito de achar corações extras e vidas!",
+  "x_to_y": [
+    {
+      "game": "Pugsley's Scavenger Hunt (SNES / NES)",
+      "reason_en": "Ocean's follow-up starring Pugsley Addams on another quirky, room-hopping mansion quest.",
+      "reason_pt": "A continuação da Ocean estrelada por Feioso Addams em outra busca cheia de segredos pela mansão.",
+      "type": "series"
+    },
+    {
+      "game": "QuackShot Starring Donald Duck (Mega Drive / Genesis)",
+      "reason_en": "Classic 16-bit Sega platform-adventure blending expressive animation with treasure-hunting stages.",
+      "reason_pt": "Clássico de aventura e plataforma de 16 bits da Sega unindo animação expressiva e caça ao tesouro.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Adams family",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

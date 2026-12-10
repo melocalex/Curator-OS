@@ -1,0 +1,36 @@
+{
+  "dev": "Homebrew / Regional ROM Variant",
+  "genre": "Shooter / Flight Combat",
+  "hook_en": "Take the stick in an obscure Mega Drive flight-combat ROM entry—distinct from Namco's famous arcade hit.",
+  "hook_pt": "Assuma o manche em uma entrada obscura de combate aéreo do Mega Drive — distinta do famoso arcade da Namco.",
+  "id": "sega_air_combat",
+  "player_en": "16-bit archivists examine this entry mostly to distinguish relabeled or homebrew flight shooters from Namco's 1993 arcade/PlayStation Air Combat.",
+  "player_pt": "Arquivistas de 16 bits analisam esta entrada sobretudo para diferenciar jogos de caça renomeados ou homebrew do famoso Air Combat da Namco para arcade e PlayStation.",
+  "pub": "Unlicensed / Compilation Distribution",
+  "reception_en": "No official Sega Genesis release titled Air Combat ever shipped; the label circulates in ROM collections as an unofficial, misnamed, or homebrew flight-combat dump.",
+  "reception_pt": "Nenhum lançamento oficial de Mega Drive chamado Air Combat existiu comercialmente; o rótulo circula em acervos como um dump não oficial, renomeado ou homebrew de combate aéreo.",
+  "sources": "Mega Drive / Genesis ROM catalog archives",
+  "story_en": "While Namco's landmark Air Combat launched in arcades (1993) and on PlayStation (1995) as the start of Ace Combat, \"Air combat\" in Sega Mega Drive catalogs refers to an unofficial, relabeled, or homebrew flight-combat ROM. In 16-bit archives, pirate distributors and multicarts frequently attached blockbuster arcade names to unrelated jet shooters or custom hacks.",
+  "story_pt": "Embora o famoso Air Combat da Namco tenha estreado nos fliperamas (1993) e no PlayStation (1995) iniciando a série Ace Combat, o título \"Air combat\" em catálogos de Mega Drive refere-se a uma ROM não oficial, renomeada ou homebrew de combate aéreo. Nos acervos de 16 bits, cartuchos paralelos frequentemente aplicavam nomes famosos de arcade a jogos de caça ou hacks distintos.",
+  "trivia_en": "Official 16-bit Sega jet-combat fans actually played games like After Burner II, F-22 Interceptor, or Super Airwolf on the Mega Drive instead.",
+  "trivia_pt": "Quem buscava combate aéreo oficial nos 16 bits da Sega jogava clássicos como After Burner II, F-22 Interceptor ou Super Airwolf no Mega Drive.",
+  "x_to_y": [
+    {
+      "game": "After Burner II (Mega Drive / Genesis)",
+      "reason_en": "Sega's iconic official supersonic jet arcade shooter on the 16-bit console.",
+      "reason_pt": "O icônico jogo oficial de caça supersônico da Sega nos 16 bits.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-22 Interceptor (Mega Drive / Genesis)",
+      "reason_en": "Electronic Arts' genuine 16-bit Mega Drive cockpit flight combat simulator.",
+      "reason_pt": "O verdadeiro simulador de combate aéreo em cockpit da Electronic Arts para o Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "",
+  "title": "Air combat",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

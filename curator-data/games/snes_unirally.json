@@ -1,0 +1,43 @@
+{
+  "dev": "DMA Design",
+  "genre": "Racing",
+  "hook_en": "Hit Europe's high-speed 2D tracks as a sentient unicycle in the PAL edition of DMA Design's beloved 60fps stunt racer.",
+  "hook_pt": "Acelere pelas pistas 2D europeias com um monociclo cheio de estilo na edição PAL do adorado jogo de manobras a 60fps da DMA Design.",
+  "id": "snes_unirally",
+  "player_en": "European SNES veterans fondly remember Unirally's split-screen rivalries, rock soundtrack, and instant-restart addictiveness.",
+  "player_pt": "Veteranos europeus do SNES lembram com carinho das rivalidades em tela dividida de Unirally, da trilha de rock e do ritmo viciante.",
+  "pub": "Nintendo",
+  "reception_en": "PAL-region magazines lauded Unirally's technical polish and sheer fun factor, ranking it among the quickest, tightest multiplayer racers on the system.",
+  "reception_pt": "Revistas da região PAL exaltaram o polimento técnico e a diversão imediata de Unirally, colocando-o entre os jogos de corrida mais velozes e precisos do console.",
+  "release_date": "1995",
+  "sources": "Libretro DB · Wikipedia (Uniracers)",
+  "story_en": "Released in Europe and Australia in April 1995, Unirally is the PAL version of DMA Design's North American hit Uniracers, published by Nintendo. Built around Silicon Graphics pre-rendered sprites running at a locked 60 frames per second, the game rewards daring mid-air tricks with instant speed surges across twisting tracks. Whether chasing gold medals against AI rivals or battling a friend in split-screen stunt zones, momentum is everything.",
+  "story_pt": "Lançado na Europa e Austrália em abril de 1995, Unirally é a versão PAL do sucesso norte-americano Uniracers, desenvolvido pela DMA Design e publicado pela Nintendo. Com sprites pré-renderizados em estações Silicon Graphics rodando a firmes 60 quadros por segundo, o jogo premia manobras arriscadas no ar com rajadas instantâneas de velocidade. Seja buscando medalhas de ouro ou desafiando um amigo em tela dividida, manter o embalo é essencial.",
+  "trivia_en": "Because of Pixar's legal action against Nintendo over the unicycle design, Unirally has never been re-released on Virtual Console or Nintendo Switch Online.",
+  "trivia_pt": "Por causa da ação judicial da Pixar contra a Nintendo pelo visual do monociclo, Unirally nunca voltou no Virtual Console nem no Nintendo Switch Online.",
+  "x_to_y": [
+    {
+      "game": "Uniracers",
+      "reason_en": "The North American release of the same DMA Design cult racing classic.",
+      "reason_pt": "A versão norte-americana do mesmo clássico cult de corrida da DMA Design.",
+      "type": "series"
+    },
+    {
+      "game": "Top Gear 2",
+      "reason_en": "Beloved PAL-favorite SNES racer boasting crisp speed and memorable split-screen play.",
+      "reason_pt": "Favorito de corrida no SNES com ótima sensação de velocidade e tela dividida memorável.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Rock n' Roll Racing",
+      "reason_en": "High-energy 16-bit arcade racer pairing driving chaos with a hard-driving soundtrack.",
+      "reason_pt": "Corrida arcade 16-bit de alta energia que une disputas intensas a uma trilha roqueira.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Unirally",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

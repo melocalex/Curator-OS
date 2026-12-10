@@ -1,0 +1,36 @@
+{
+  "dev": "Konami",
+  "genre": "Strategy",
+  "hook_en": "Challenge Battle City's finest duelists in the original Japanese GBA chapter of Yu-Gi-Oh!'s RPG spin-off.",
+  "hook_pt": "Enfrente os melhores duelistas da Cidade das Batalhas no capítulo japonês original desse RPG de Yu-Gi-Oh! no GBA.",
+  "id": "gba_game_king_7_duel_city_legend",
+  "player_en": "Import players and series historians compare its deck costs and brisk duel pace with its later English localization, The Sacred Cards.",
+  "player_pt": "Jogadores de importados e historiadores da série comparam o custo das cartas e o ritmo ágil dos duelos com sua posterior localização ocidental, The Sacred Cards.",
+  "pub": "Konami",
+  "reception_en": "Well-liked by Japanese handheld audiences in 2002, it helped cement the overworld-RPG format for portable Yu-Gi-Oh! tie-ins.",
+  "reception_pt": "Bem recebido pelo público japonês de portáteis em 2002, ajudou a consolidar o formato de RPG com exploração nas adaptações portáteis de Yu-Gi-Oh!.",
+  "sources": "Retro catalog metadata (GBA)",
+  "story_en": "Game King 7 - Duel City Legend is a literal translation of Yu-Gi-Oh! Duel Monsters 7: The Duelcity Legend, published by Konami in Japan in 2002. Set during the iconic Battle City arc, it lets players walk across town maps, earn ante cards from defeated foes, and climb toward the finals. It was later localized in the West as Yu-Gi-Oh! The Sacred Cards.",
+  "story_pt": "Game King 7 - Duel City Legend é a tradução literal de Yu-Gi-Oh! Duel Monsters 7: The Duelcity Legend, publicado pela Konami no Japão em 2002. Ambientado no arco da Cidade das Batalhas, permite andar pela cidade, conquistar cartas dos adversários vencidos e avançar rumo às finais. Mais tarde, chegou ao Ocidente como Yu-Gi-Oh! The Sacred Cards.",
+  "trivia_en": "Because it used a simplified anime-inspired elemental chart rather than strict official card text, battles play much faster than in the Worldwide Edition series.",
+  "trivia_pt": "Por usar uma tabela elemental inspirada no anime em vez das regras complexas oficiais, as partidas fluem muito mais rápido que na linha Worldwide Edition.",
+  "x_to_y": [
+    {
+      "game": "gba_game_king_sacred_card",
+      "reason_en": "The localized Western version of Duelcity Legend.",
+      "reason_pt": "A versão ocidental localizada de Duelcity Legend.",
+      "type": "series"
+    },
+    {
+      "game": "gba_game_king_world_championship_2005",
+      "reason_en": "For the deeper, full-rules GBA dueling experience that followed.",
+      "reason_pt": "Pela experiência mais profunda e fiel às regras oficiais lançada depois no GBA.",
+      "type": "series"
+    }
+  ],
+  "year": "2002",
+  "title": "Game King 7 - Duel City Legend",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

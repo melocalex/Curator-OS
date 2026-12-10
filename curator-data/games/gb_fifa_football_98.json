@@ -1,0 +1,37 @@
+{
+  "dev": "Tiertex Design Studios",
+  "genre": "Sports",
+  "hook_en": "Lead your nation through World Cup '98 qualifiers on the classic Game Boy with crisp, fast-paced pitch action.",
+  "hook_pt": "Leve sua seleção pelas eliminatórias da Copa de 98 no Game Boy clássico com partidas rápidas e diretas.",
+  "id": "gb_fifa_football_98",
+  "player_en": "Nostalgic players fondly remember curling shots into the top corner during road trips in the lead-up to France '98.",
+  "player_pt": "Jogadores nostálgicos lembram com carinho de mandar chutes colocados no ângulo durante viagens às vésperas da Copa da França de 98.",
+  "pub": "THQ",
+  "reception_en": "Praised as a solid late-era Game Boy sports cartridge, delivering responsive controls and tournament variety despite the 4-shade monochrome display.",
+  "reception_pt": "Elogiado como um bom cartucho de esporte da reta final do Game Boy clássico, entregando controles responsivos e variedade de torneios mesmo na tela monocromática.",
+  "release_date": "1997-12-01",
+  "sources": "Curator OS Archive",
+  "story_en": "Released in late 1997 as FIFA: Road to World Cup 98 in North America and FIFA Football 98 in Europe, this handheld entry brought the excitement of the 1998 FIFA World Cup qualifiers to the original Game Boy. Developed by Tiertex Design Studios and published by THQ, it swaps the 3D stadiums of home consoles for nimble overhead soccer. Players pick from dozens of national sides and battle from regional qualification all the way to the finals.",
+  "story_pt": "Lançado no fim de 1997 como FIFA Football 98 na Europa (e FIFA: Road to World Cup 98 na América do Norte), este título levou a empolgação das eliminatórias da Copa de 1998 ao Game Boy original. Desenvolvido pela Tiertex Design Studios e publicado pela THQ, o jogo troca os estádios 3D dos consoles de mesa por um futebol ágil visto de cima. Você escolhe entre dezenas de seleções para encarar desde as eliminatórias regionais até a grande final.",
+  "trivia_en": "It was the last mainline FIFA title released for the original black-and-white Game Boy before the series moved to the Game Boy Color with FIFA 2000.",
+  "trivia_pt": "Foi o último título principal da franquia FIFA lançado para o Game Boy original preto e branco antes de a série migrar para o Game Boy Color em FIFA 2000.",
+  "x_to_y": [
+    {
+      "game": "FIFA 2000",
+      "reason_en": "Upgrades the handheld Tiertex engine with full Game Boy Color visuals and club leagues.",
+      "reason_pt": "Evolui a engine portátil da Tiertex com cores do GBC e ligas de clubes.",
+      "type": "series"
+    },
+    {
+      "game": "World Cup 98 (GB)",
+      "reason_en": "Ties directly into the 1998 tournament finals in France.",
+      "reason_pt": "Liga-se diretamente à fase final do torneio de 1998 na França.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1997",
+  "title": "FIFA Football 98",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

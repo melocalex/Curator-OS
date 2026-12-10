@@ -1,0 +1,36 @@
+{
+  "dev": "Jaleco",
+  "genre": "Shoot'em Up",
+  "hook_en": "Pilot the R-9Ø Ragnarok through blistering Mode 7 warzones and choose your Force unit in Irem's 16-bit shmup tour de force.",
+  "hook_pt": "Pilote o caça R-9Ø Ragnarok por cenários intensos em Mode 7 e escolha sua unidade Force nesta obra-prima 16-bit da Irem.",
+  "id": "snes_r_type_iii",
+  "player_en": "Shoot-'em-up veterans revere it as one of the SNES's finest technical showcases, praising its three selectable Force pods and punishing memorization-driven stages.",
+  "player_pt": "Veteranos de jogos de navinha o reverenciam como uma das maiores exibições técnicas do SNES, elogiando os três tipos de Force e as fases exigentes baseadas em memorização.",
+  "pub": "Irem",
+  "reception_en": "Critics widely praised its towering bosses, dramatic rotation effects, and relentless arcade challenge, cementing it among the system's premier shooters.",
+  "reception_pt": "A crítica elogiou amplamente os chefes gigantescos, os efeitos dramáticos de rotação e o desafio implacável, consolidando o jogo entre os melhores shooters do console.",
+  "sources": "Libretro DB · Wikipedia (R-Type III: The Third Lightning)",
+  "story_en": "Developed by Tamtex for Irem in 1993 and published internationally for SNES in 1994 (by Jaleco in North America), R-Type III: The Third Lightning was built specifically for 16-bit home hardware rather than ported from arcades. Players pilot the R-9Ø Ragnarok against the Bydo Empire, picking among three distinct Force attachments and charging devastating Hyper Wave shots.",
+  "story_pt": "Desenvolvido pela Tamtex para a Irem em 1993 e publicado no Ocidente para SNES em 1994 (pela Jaleco na América do Norte), R-Type III: The Third Lightning foi projetado diretamente para o hardware caseiro 16-bit, sem depender de uma versão de arcade. Nele, você pilota o R-9Ø Ragnarok contra o Império Bydo, escolhendo entre três unidades Force distintas e disparos Hyper Wave devastadores.",
+  "trivia_en": "The SNES hardware's Mode 7 rotation and scaling effects allowed developers to twist entire corridors and warp the battlefield mid-flight.",
+  "trivia_pt": "O recurso Mode 7 do SNES permitiu que os desenvolvedores girassem corredores inteiros e distorcessem o campo de batalha em pleno voo.",
+  "x_to_y": [
+    {
+      "game": "Super R-Type",
+      "reason_en": "Its immediate 16-bit predecessor on SNES, offering classic R-Type stages and music.",
+      "reason_pt": "Seu antecessor imediato em 16-bit no SNES, com fases clássicas e trilha marcante de R-Type.",
+      "type": "series"
+    },
+    {
+      "game": "Axelay",
+      "reason_en": "Another flagship SNES shoot-'em-up famous for bold visual tricks and selectable weapon loadouts.",
+      "reason_pt": "Outro grande shoot 'em up do SNES famoso por truques visuais ousados e seleção de armamentos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "R-Type III",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

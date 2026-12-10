@@ -1,0 +1,36 @@
+{
+  "dev": "Hot-B / Sage's Creation",
+  "genre": "Shoot'em Up",
+  "hook_en": "Blast swarming cyber-bugs across gritty biomechanical hives in a surprisingly dark 16-bit horizontal shmup conversion.",
+  "hook_pt": "Detone enxames de insetos cibernéticos por colmeias biomecânicas sombrias em uma conversão horizontal surpreendentemente intensa para Mega Drive.",
+  "id": "sega_insector_x",
+  "player_en": "Shmup fans love contrasting the Mega Drive version's dark, R-Type-like biomechanical tone against the cute cartoon Famicom port.",
+  "player_pt": "Fãs de navinha adoram comparar o clima sombrio e biomecânico estilo R-Type da versão de Mega Drive com o visual fofo e cartunesco do porte de Famicom.",
+  "pub": "Taito",
+  "reception_en": "Received decently in 1990 as an accessible, brisk arcade shooter for Genesis players seeking a less punishing alternative to Hellfire.",
+  "reception_pt": "Teve recepção positiva em 1990 como um shooter arcade ágil e acessível no Mega Drive, servindo de alternativa menos punitiva a Hellfire.",
+  "sources": "Libretro DB · Wikipedia (Insector X)",
+  "story_en": "Originally developed by Hot-B and released in arcades by Taito in 1989, Insector X was ported to the Sega Mega Drive by Sage's Creation in 1990. Players fly an insectoid cyber-fighter equipped with upgradeable lasers and protective mini-drones through five stages overflowing with mechanical beetles, dragonflies, and mantis bosses.",
+  "story_pt": "Desenvolvido originalmente pela Hot-B e lançado nos arcades pela Taito em 1989, Insector X foi portado para o Mega Drive pela Sage's Creation em 1990. O jogador pilota um caça cibernético insetoide com lasers evoluíveis e minidrones protetores por cinco fases lotadas de besouros mecânicos, libélulas e chefes louva-a-deus.",
+  "trivia_en": "Whereas the 1990 Famicom version turned the sprites into cheerful, cute cartoon characters, Sage's Creation redesigned the Mega Drive art into a noticeably darker, grittier sci-fi look.",
+  "trivia_pt": "Enquanto a versão de Famicom transformou os gráficos em personagens fofinhos e coloridos, a Sage's Creation deu ao porte de Mega Drive uma estética sci-fi bem mais sombria e séria.",
+  "x_to_y": [
+    {
+      "game": "Bio-Hazard Battle",
+      "reason_en": "Another creepy biomechanical Mega Drive horizontal shmup starring alien insects.",
+      "reason_pt": "Outro shmup horizontal biomecânico e sinistro do Mega Drive com insetos alienígenas.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Whip Rush",
+      "reason_en": "Fellow 1990 Genesis horizontal shooter with snappy drone-option mechanics.",
+      "reason_pt": "Outro shooter horizontal de 1990 no Mega Drive com mecânica ágil de drones auxiliares.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Insector X",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

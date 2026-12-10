@@ -1,0 +1,42 @@
+{
+  "dev": "Funcom",
+  "genre": "Sports",
+  "hook_en": "Midway's high-flying successor to NBA Jam brings spin moves, alley-oops, and create-a-player madness to the SNES.",
+  "hook_pt": "O sucessor aéreo da Midway para NBA Jam traz giros, pontes aéreas e criação de jogadores ao Super Nintendo.",
+  "id": "snes_nba_hang_time",
+  "player_en": "Arcade hoop heads love the deeper offensive bag—especially spin moves and double dunks—plus classic announcer hype and wild custom rookies.",
+  "player_pt": "Fãs de basquete arcade adoram o repertório ampliado — com giros e enterradas duplas — além da narração empolgante e dos novatos criados pelo jogador.",
+  "pub": "Midway",
+  "reception_en": "Critics praised NBA Hang Time on SNES for keeping the electric 2-on-2 formula alive with sharper mechanics and player creation, though some noted 16-bit visuals lagged behind 32-bit ports.",
+  "reception_pt": "Críticos elogiaram NBA Hang Time no SNES por manter a fórmula elétrica 2 contra 2 viva com mecânicas refinadas e criação de atletas, embora o visual 16 bits já ficasse atrás das versões 32 bits.",
+  "sources": "Libretro DB",
+  "story_en": "After Acclaim retained the 'NBA Jam' name, original arcade creator Midway teamed with Funcom in 1996 to bring spiritual sequel NBA Hang Time to the Super Nintendo. Retaining explosive 2-on-2 dunks and 'He's on fire!' streaks, it added spin dribbles, alley-oops, and a create-a-player trivia system.",
+  "story_pt": "Depois que a Acclaim manteve os direitos do nome 'NBA Jam', a Midway se uniu à Funcom em 1996 para levar o sucessor espiritual NBA Hang Time ao Super Nintendo. Mantendo enterradas explosivas 2 contra 2 e o famoso modo 'On Fire', o jogo estreou giros, pontes aéreas e criação de atletas.",
+  "trivia_en": "NBA Hang Time was essentially Midway's true follow-up to NBA Jam Tournament Edition after licensing rights split between Midway and Acclaim.",
+  "trivia_pt": "NBA Hang Time foi na prática a continuação legítima da Midway para NBA Jam Tournament Edition após a separação dos direitos de marca com a Acclaim.",
+  "x_to_y": [
+    {
+      "game": "NBA Jam - Tournament Edition",
+      "reason_en": "The direct 16-bit precursor that perfected the original Jam formula.",
+      "reason_pt": "O antecessor direto dos 16 bits que aperfeiçoou a fórmula original de Jam.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Jam",
+      "reason_en": "The 1994 SNES smash hit that sparked the 2-on-2 basketball craze.",
+      "reason_pt": "O sucesso estrondoso de 1994 no SNES que iniciou a febre do basquete 2 contra 2.",
+      "type": "series"
+    },
+    {
+      "game": "NBA Give 'n Go",
+      "reason_en": "Delivers another punchy, high-energy SNES arcade basketball fix.",
+      "reason_pt": "Entrega outra dose vibrante e rápida de basquete arcade no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "NBA Hang Time",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

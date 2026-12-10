@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Unknown",
+  "hook_en": "An obscure Sega catalog entry whose origins remain unverified across standard 16-bit retail records.",
+  "hook_pt": "Um registro obscuro de catálogo da Sega cujas origens permanecem sem confirmação nos acervos oficiais de 16 bits.",
+  "id": "sega_magic_boy",
+  "player_en": "Rarely documented in community playlogs, appearing mainly as an unidentified entry in older Mega Drive preservation lists.",
+  "player_pt": "Pouco documentado pela comunidade, surgindo apenas como entrada não identificada em listas antigas de preservação do Mega Drive.",
+  "pub": "Unknown",
+  "reception_en": "No verified contemporary reviews or official Sega Genesis retail documentation exist for a title named Magic Boy.",
+  "reception_pt": "Não há análises contemporâneas verificadas nem registros comerciais oficiais de um título chamado Magic Boy no Mega Drive.",
+  "sources": "Curator OS Retro Catalog (Unverified metadata)",
+  "story_en": "While a licensed platformer titled Magic Boy was released by Empire Software on the Amiga, DOS, and Super NES in 1993, no official Sega Mega Drive edition is documented under that name. In Sega catalog archives, this entry appears without verified developer or publisher credits, likely reflecting a catalog misfiling or obscure regional ROM title.",
+  "story_pt": "Embora um jogo de plataforma chamado Magic Boy tenha sido lançado pela Empire Software para Amiga, DOS e Super Nintendo em 1993, não há edição oficial documentada para Mega Drive com esse nome. Nos acervos da Sega, a entrada aparece sem créditos confirmados, sugerindo erro de catalogação ou uma ROM regional obscura.",
+  "trivia_en": "Players seeking official boy-magician platforming on Mega Drive usually turn to Wonder Boy titles or Game Freak's Magical Taruruuto-kun.",
+  "trivia_pt": "Quem procura aventuras oficiais de garotos mágicos no Mega Drive geralmente recorre à série Wonder Boy ou a Magical Taruruuto-kun, da Game Freak.",
+  "x_to_y": [
+    {
+      "game": "Magical Taruruuto-kun",
+      "reason_en": "An authentic 1992 Mega Drive platformer starring a cheerful young magician, developed by Game Freak.",
+      "reason_pt": "Um plataforma autêntico de 1992 no Mega Drive estrelado por um jovem mago alegre, feito pela Game Freak.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Wonder Boy in Monster World",
+      "reason_en": "Sega's beloved 16-bit magical action-adventure starring a young sword-and-spell hero.",
+      "reason_pt": "A querida aventura mágica de 16 bits da Sega com um jovem herói de espada e feitiços.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Magic boy",
+  "platform": "sega",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

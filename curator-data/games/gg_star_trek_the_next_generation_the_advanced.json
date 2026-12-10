@@ -1,0 +1,37 @@
+{
+  "dev": "Imagineer",
+  "genre": "Simulation",
+  "hook_en": "Take command of the USS Enterprise-D bridge in an ambitious handheld tactical simulation for the Game Gear.",
+  "hook_pt": "Assuma o comando da ponte da USS Enterprise-D em um ambicioso simulador tático portátil para o Game Gear.",
+  "id": "gg_star_trek_the_next_generation_the_advanced",
+  "player_en": "Trekkies and retro handheld fans appreciate its surprisingly deep ship-management systems, though newcomers often note a steep learning curve without the manual.",
+  "player_pt": "Fãs de Star Trek e de portáteis retrô apreciam seus sistemas profundos de gestão da nave, embora iniciantes notem uma curva de aprendizado íngreme sem o manual.",
+  "pub": "Absolute Entertainment",
+  "reception_en": "Praised at the time by Trek enthusiasts for packing authentic bridge stations onto a portable screen, though mainstream critics found its pace slow and menu-heavy.",
+  "reception_pt": "Elogiado na época por entusiastas de Star Trek por levar estações autênticas da ponte a uma tela portátil, embora críticos gerais tenham achado o ritmo lento e cheio de menus.",
+  "release_date": "1993",
+  "sources": "Libretro DB; Game Gear release records",
+  "story_en": "Developed by Imagineer and published by Absolute Entertainment in 1993, this Game Gear simulation puts players in the captain's chair during simulated Holodeck scenarios. You manage shields, phasers, photon torpedoes, warp navigation, and damage control across distinct bridge stations to survive Klingon and Romulan encounters.",
+  "story_pt": "Desenvolvido pela Imagineer e publicado pela Absolute Entertainment em 1993, este simulador de Game Gear coloca o jogador na cadeira do capitão em cenários simulados do Holodeque. É preciso gerenciar escudos, fasers, torpedos de fótons, navegação em dobra e controle de danos em diferentes estações da ponte para sobreviver a confrontos com klingons e romulanos.",
+  "trivia_en": "Absolute Entertainment reused and expanded this game's space combat engine just a year later for Star Trek Generations: Beyond the Nexus.",
+  "trivia_pt": "A Absolute Entertainment reaproveitou e expandiu o motor de combate espacial deste jogo apenas um ano depois em Star Trek Generations: Beyond the Nexus.",
+  "x_to_y": [
+    {
+      "game": "Star Trek Generations: Beyond the Nexus",
+      "reason_en": "Direct follow-up by Absolute Entertainment that builds directly on this title's space combat mechanics.",
+      "reason_pt": "Sucessor direto da Absolute Entertainment que expande as mecânicas de combate espacial deste título.",
+      "type": "series"
+    },
+    {
+      "game": "Star Trek: 25th Anniversary (Game Boy)",
+      "reason_en": "Another portable 1990s Star Trek release blending franchise lore with tactical ship encounters.",
+      "reason_pt": "Outro título portátil de Star Trek dos anos 1990 que combina a mitologia da série com encontros táticos espaciais.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Star Trek - The Next Generation - The Advanced Holodeck Tutorial",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

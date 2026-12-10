@@ -1,0 +1,36 @@
+{
+  "dev": "Unknown",
+  "genre": "Puzzle",
+  "hook_en": "Untangle clever logic challenges in short pocket sessions with this obscure translated GBA puzzle entry.",
+  "hook_pt": "Desvende desafios inteligentes de lógica em sessões rápidas nesta obscura entrada traduzida de quebra-cabeça para GBA.",
+  "id": "gba_wit_puzzle",
+  "player_en": "Puzzle enthusiasts browsing obscure GBA catalogs value titles in this mold for pure, distraction-free brainteasers built for travel play.",
+  "player_pt": "Entusiastas de quebra-cabeças que exploram catálogos obscuros do GBA valorizam jogos desse perfil pelos desafios diretos de raciocínio feitos para jogar em viagens.",
+  "pub": "Unknown",
+  "reception_en": "As an obscure translated catalog listing, it has no documented mainstream reviews, sitting alongside niche handheld logic releases.",
+  "reception_pt": "Por ser uma listagem obscura de catálogo traduzido, não há análises documentadas na imprensa tradicional, figurando entre títulos de nicho de lógica portátil.",
+  "sources": "Retro GBA ROM catalog archive",
+  "story_en": "Appearing in retro ROM lists under the terse translated name \"Wit puzzle,\" this Game Boy Advance listing covers a compact logic and brain-teaser title. Stripped of flashy spectacle, gameplay centers on pattern recognition, spatial reasoning, and clearing progressively trickier puzzle boards.",
+  "story_pt": "Presente em listas retrô sob o nome traduzido conciso \"Wit puzzle\", este item de Game Boy Advance descreve um jogo compacto de lógica e raciocínio. Sem firulas visuais, a experiência foca em reconhecimento de padrões, raciocínio espacial e tabuleiros progressivamente mais difíceis.",
+  "trivia_en": "Minimalist logic games thrived on GBA thanks to Japan's massive market for pocket crosswords, number puzzles, and spatial brainteasers.",
+  "trivia_pt": "Jogos minimalistas de lógica prosperaram no GBA impulsionados pelo forte mercado japonês de passatempos numéricos, palavras cruzadas e enigmas espaciais portáteis.",
+  "x_to_y": [
+    {
+      "game": "Guru Logi Champ",
+      "reason_en": "Offers brilliant, razor-sharp spatial block puzzles from Compile on GBA.",
+      "reason_pt": "Oferece quebra-cabeças espaciais brilhantes e afiados da Compile no GBA.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Polarium Advance",
+      "reason_en": "Delivers crisp, minimalist flip-tile logic puzzles tailored for quick portable sessions.",
+      "reason_pt": "Entrega enigmas lógicos minimalistas e inteligentes pensados para sessões portáteis rápidas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Wit puzzle",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,43 @@
+{
+  "dev": "Quintet",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Journey across mythical ancient ruins as Will, unlocking shadowy transformations to save a fantasy Earth from a looming comet.",
+  "hook_pt": "Viaje por ruínas antigas misteriosas como Will, desbloqueando transformações sombrias para salvar uma Terra fantástica de um cometa iminente.",
+  "id": "snes_illusion_of_gaia",
+  "player_en": "Retro RPG fans treasure its melancholic story, gorgeous pixel-art landmarks like Angkor Wat and Nazca, and unforgettable transformation into the dark knight Freedan.",
+  "player_pt": "Fãs de RPG retrô valorizam a história melancólica, os cenários inspirados em Angkor Wat e Nazca e a inesquecível transformação no cavaleiro Freedan.",
+  "pub": "Nintendo (US) / Enix (JP)",
+  "reception_en": "Illusion of Gaia received widespread acclaim upon its 1994 release for its emotional narrative, crisp action-RPG combat, and rich audiovisual presentation.",
+  "reception_pt": "Illusion of Gaia foi amplamente aclamado em 1994 pela narrativa emocionante, pelo combate ágil de RPG de ação e pelo capricho audiovisual.",
+  "release_date": "1994",
+  "sources": "Libretro DB · Wikipedia (Illusion of Gaia) · Wikipedia PT",
+  "story_en": "Developed by Quintet and published by Enix in Japan (1993) and Nintendo in North America (1994), Illusion of Gaia serves as the thematic middle chapter of Quintet's beloved \"Soul Blazer\" trilogy. Playing as young explorer Will, players battle monsters in real time using a flute and unlock mystical alter egos—Freedan and Shadow—inside Dark Spaces. Blending globe-trotting real-world ruins with bittersweet themes of loss and coming of age, it stands as one of the SNES era's signature action RPGs.",
+  "story_pt": "Desenvolvido pela Quintet e publicado pela Enix no Japão (1993) e pela Nintendo na América do Norte (1994), Illusion of Gaia forma o capítulo central da aclamada trilogia temática de Soul Blazer. No papel do jovem explorador Will, o jogador enfrenta monstros em tempo real com sua flauta e desperta formas místicas como Freedan e Shadow. Misturando ruínas inspiradas no mundo real com uma trama agridoce sobre amadurecimento e perda, tornou-se um dos maiores RPGs de ação do SNES.",
+  "trivia_en": "Famous manga artist Moto Hagio contributed character designs, while bestselling novelist Mariko Ōhara helped shape the game's philosophical story.",
+  "trivia_pt": "A renomada mangaká Moto Hagio assinou o visual dos personagens, enquanto a escritora Mariko Ōhara ajudou a moldar o roteiro filosófico do jogo.",
+  "x_to_y": [
+    {
+      "game": "Soul Blazer",
+      "reason_en": "The 1992 Quintet predecessor that kicks off the studio's thematic SNES action-RPG trilogy.",
+      "reason_pt": "O antecessor de 1992 da Quintet que dá início à trilogia temática de RPGs de ação no SNES.",
+      "type": "series"
+    },
+    {
+      "game": "Terranigma",
+      "reason_en": "Completes Quintet's legendary SNES trilogy with even grander world-revival storytelling.",
+      "reason_pt": "Completa a lendária trilogia da Quintet no SNES com uma história ainda mais grandiosa de renascimento do mundo.",
+      "type": "series"
+    },
+    {
+      "game": "Secret of Mana",
+      "reason_en": "Pairs brilliantly with Gaia for real-time 16-bit action-RPG magic and sweeping atmosphere.",
+      "reason_pt": "Combina perfeitamente com Gaia na magia dos RPGs de ação em tempo real da era 16-bit.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Illusion of Gaia",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

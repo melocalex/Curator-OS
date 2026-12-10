@@ -1,0 +1,36 @@
+{
+  "dev": "Toaplan",
+  "genre": "Action",
+  "hook_en": "Switch between Japanese V-V and Western Grind Stormer modes in Toaplan's razor-sharp arcade shooter.",
+  "hook_pt": "Alterne entre os modos V-V e Grind Stormer neste shooter arcade afiado da lendária Toaplan.",
+  "id": "sega_v_v",
+  "player_en": "Collectors treasure this cartridge for packing both distinct arcade rule sets and crisp, high-speed dodging.",
+  "player_pt": "Colecionadores valorizam este cartucho por reunir duas regras distintas de arcade com desvio veloz e preciso.",
+  "pub": "Tengen",
+  "reception_en": "Well-received by shoot-'em-up fans for faithfully translating Toaplan's late-era arcade intensity and offering two distinct weapon systems at home.",
+  "reception_pt": "Bem recebido por fãs de shoot 'em up por traduzir com fidelidade a intensidade arcade da Toaplan e oferecer dois sistemas distintos de armas em casa.",
+  "sources": "Libretro DB · Wikipedia (Grind Stormer)",
+  "story_en": "Released in Japanese arcades as V-V and internationally as Grind Stormer in 1993, Toaplan's vertical shooter landed on Mega Drive via Tengen in 1994. Framed as a secret agent battling inside a lethal virtual-reality arcade game, it lets players choose between V-V's Gradius-style power bar and Grind Stormer's instant weapon pickups.",
+  "story_pt": "Lançado nos arcades japoneses como V-V e no Ocidente como Grind Stormer em 1993, o shooter vertical da Toaplan chegou ao Mega Drive pela Tengen em 1994. Na pele de um agente infiltrado em um arcade letal de realidade virtual, você escolhe entre a barra de upgrades estilo Gradius de V-V ou as armas diretas de Grind Stormer.",
+  "trivia_en": "V-V was one of Toaplan's final releases before closing in 1994, after which key developers formed bullet-hell pioneer Cave.",
+  "trivia_pt": "V-V foi um dos últimos lançamentos da Toaplan antes de fechar em 1994; logo depois, parte da equipe fundou a pioneira dos bullet-hells, a Cave.",
+  "x_to_y": [
+    {
+      "game": "Slap Fight MD",
+      "reason_en": "Its spiritual predecessor, featuring a fantastic Mega Drive port and remix mode.",
+      "reason_pt": "Seu predecessor espiritual, com ótimo port e modo remix no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Truxton",
+      "reason_en": "Classic Toaplan vertical shooting action on the same 16-bit console.",
+      "reason_pt": "Ação clássica da Toaplan em shooter vertical no mesmo console de 16 bits.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "V-V",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Bullfrog",
+  "genre": "Strategy",
+  "hook_en": "Command four cybernetically enhanced agents across rain-slicked isometric cities in a ruthless corporate cyberpunk war.",
+  "hook_pt": "Comande quatro agentes cibernéticos por cidades isométricas chuvosas em uma guerra corporativa implacável e cyberpunk.",
+  "id": "sega_syndicate",
+  "player_en": "Console strategy fans admire how cleanly Bullfrog condensed its dense mouse-driven PC hit onto a standard Mega Drive controller.",
+  "player_pt": "Fãs de estratégia no console admiram como a Bullfrog adaptou tão bem um clássico complexo de mouse e teclado para o controle do Mega Drive.",
+  "pub": "Electronic Arts",
+  "reception_en": "Praised as an impressively playable conversion of Bullfrog's dark 1993 PC classic, preserving its grim atmosphere and tactical squad freedom.",
+  "reception_pt": "Elogiado como uma conversão surpreendentemente jogável do clássico sombrio de PC de 1993 da Bullfrog, preservando o clima opressivo e a liberdade tática.",
+  "sources": "Libretro DB",
+  "story_en": "Bringing Bullfrog Productions' 1993 PC phenomenon to the Sega Mega Drive/Genesis, Syndicate puts you in charge of a ruthless mega-corporation battling rivals for global control. Between missions, you research cybernetic limbs, weapons, and tax rates; on the streets, you direct a squad of four trench-coated cyborgs to assassinate targets, persuade civilians with the Persuadertron, and level city blocks. It brought gritty European cyberpunk strategy right into 16-bit living rooms.",
+  "story_pt": "Trazendo o fenômeno de PC de 1993 da Bullfrog Productions para o Mega Drive, Syndicate coloca você no comando de uma megacorporação implacável em guerra pelo domínio global. Entre as missões, você pesquisa implantes cibernéticos, armamentos e impostos; nas ruas, orienta quatro ciborgues de sobretudo para eliminar alvos, converter civis com o Persuadertron e trocar tiros no meio do trânsito. Um marco da estratégia cyberpunk europeia nos 16 bits.",
+  "trivia_en": "Unlike the PC original, the Genesis version uses smart auto-aiming and streamlined squad commands so players can manage chaotic firefights smoothly on a D-pad.",
+  "trivia_pt": "Diferente da versão original de PC, o Mega Drive usa mira automática inteligente e comandos simplificados para que o jogador controle tiroteios caóticos sem dificuldade no direcional.",
+  "x_to_y": [
+    {
+      "game": "Theme Park",
+      "reason_en": "Another clever Bullfrog simulation successfully translated from mouse-driven PCs to the Genesis.",
+      "reason_pt": "Outra simulação inteligente da Bullfrog adaptada com sucesso dos computadores para o Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Shadowrun",
+      "reason_en": "Delivers rich Genesis cyberpunk intrigue, corporate espionage, and gritty street-level combat.",
+      "reason_pt": "Entrega intriga cyberpunk, espionagem corporativa e combate urbano sombrio no mesmo console.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Syndicate",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Technos Japan",
+  "genre": "Beat'em Up",
+  "hook_en": "Take to the gritty streets as Billy Lee and brawl the Black Warriors in this punchy handheld arcade adaptation.",
+  "hook_pt": "Invada as ruas perigosas como Billy Lee e enfrente os Black Warriors nesta adaptação portátil cheia de pancadaria.",
+  "id": "gb_double_dragon",
+  "player_en": "Retro brawler fans appreciate its surprisingly crisp hits, solid music, and link-cable one-on-one versus duels.",
+  "player_pt": "Fãs de beat 'em up retrô apreciam os golpes bem definidos, a ótima trilha sonora e os duelos um contra um via cabo link.",
+  "pub": "Tradewest",
+  "reception_en": "Well received in 1990 for bringing recognizable Double Dragon street fighting onto the Game Boy, despite dropping two-player co-op in story mode.",
+  "reception_pt": "Bem recebido em 1990 por levar a pancadaria reconhecível de Double Dragon ao Game Boy, apesar de abrir mão do modo cooperativo para dois jogadores na campanha.",
+  "sources": "Libretro DB · Wikipedia (Double Dragon (video game))",
+  "story_en": "Adapted by Technos Japan from Yoshihisa Kishimoto's landmark 1987 arcade brawler, Double Dragon hit the Game Boy in 1990 via Tradewest. Players guide martial artist Billy Lee across city slums, factories, and hideouts to rescue Marian from the Black Warriors gang, unleashing punches, kicks, elbow strikes, and picked-up bats. Rather than two-player co-op, the cartridge includes a competitive Link Cable versus mode where players battle head-to-head.",
+  "story_pt": "Adaptado pela Technos Japan a partir do histórico arcade de 1987 dirigido por Yoshihisa Kishimoto, Double Dragon chegou ao Game Boy em 1990 pela Tradewest. O jogador controla o lutador Billy Lee por becos urbanos, fábricas e esconderijos para resgatar Marian da gangue Black Warriors, usando socos, chutes, cotoveladas e bastões. Em vez de campanha cooperativa, o cartucho inclui um modo competitivo via cabo link.",
+  "trivia_en": "In the Game Boy edition, Billy Lee starts with his full repertoire of moves—unlike the NES port, where skills had to be unlocked by earning hearts.",
+  "trivia_pt": "Na edição de Game Boy, Billy Lee começa com todo o seu repertório de golpes liberado — ao contrário do port de NES, que exigia evoluir por pontos de experiência.",
+  "x_to_y": [
+    {
+      "game": "Double Dragon (Arcade)",
+      "reason_en": "The 1987 coin-op trailblazer that popularized cooperative belt-scrolling beat 'em ups worldwide.",
+      "reason_pt": "O precursor de 1987 nos fliperamas que popularizou os jogos cooperativos de luta de rua pelo mundo.",
+      "type": "series"
+    },
+    {
+      "game": "Double Dragon II (GB)",
+      "reason_en": "Follows up on Game Boy with completely different Kunio-kun-derived brawling action.",
+      "reason_pt": "Continua no Game Boy com pancadaria totalmente diferente derivada da série Kunio-kun.",
+      "type": "series"
+    },
+    {
+      "game": "Teenage Mutant Ninja Turtles: Fall of the Foot Clan",
+      "reason_en": "Konami's accessible 1990 Game Boy street-brawling hit from the exact same handheld era.",
+      "reason_pt": "O acessível sucesso de pancadaria da Konami no Game Boy lançado exatamente no mesmo ano.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Double Dragon",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,42 @@
+{
+  "dev": "Sims",
+  "genre": "Shooter",
+  "hook_en": "Blast through infested space stations to rescue trapped crewmates before the self-destruct timer hits zero.",
+  "hook_pt": "Abra caminho a tiros por estações espaciais infestadas e salve sua equipe antes que a autodestruição zere o relógio.",
+  "id": "gg_alien_syndrome",
+  "player_en": "Arcade purists appreciate the tense hostage-rescue loop and grotesque alien bosses, making it a punchy pick-up-and-play shooter for short handheld sessions.",
+  "player_pt": "Puristas de fliperama apreciam o ritmo tenso de resgate de reféns e os chefes grotescos, tornando o título uma pedida ágil e direta para partidas portáteis rápidas.",
+  "pub": "SEGA",
+  "reception_en": "Regarded as a solid portable adaptation of Sega's 1987 arcade hit, offering brisk arcade shooting though constrained slightly by the Game Gear's narrower field of view.",
+  "reception_pt": "Considerado uma boa adaptação portátil do sucesso de fliperama de 1987 da Sega, oferecendo tiroteio arcade ágil mesmo com o campo de visão mais estreito do Game Gear.",
+  "sources": "Libretro DB · Wikipedia (Alien Syndrome)",
+  "story_en": "Originally unleashed in arcades by Sega in 1987, Alien Syndrome was brought to the Game Gear by SIMS in 1992 as a solo handheld rescue mission. Controlling soldier Ricky—or Mary in the broader series—players explore sprawling, parasite-ridden sci-fi bases from an overhead perspective to locate hostages and unlock the exit. Once every crewmate is saved, a towering biomechanical boss guards the path to the next sector before the base explodes.",
+  "story_pt": "Lançado originalmente pela Sega nos fliperamas em 1987, Alien Syndrome chegou ao Game Gear pelas mãos da SIMS em 1992 em uma missão de resgate portátil. No controle do soldado Ricky, o jogador percorre bases espaciais infestadas de parasitas em visão superior para localizar reféns e destravar a saída. Após salvar toda a equipe, é preciso derrotar um chefe biomecânico gigante antes que a estação vá pelos ares.",
+  "trivia_en": "Alien Syndrome helped pioneer the bio-horror run-and-gun template in 1987, wearing its Ridley Scott Alien inspirations proudly on its pixelated sleeve.",
+  "trivia_pt": "Alien Syndrome ajudou a consolidar o subgênero de ação e horror biológico em 1987, exibindo com orgulho suas influências diretas do clássico Alien nos cinemas.",
+  "x_to_y": [
+    {
+      "game": "Alien 3 (Game Gear)",
+      "reason_en": "Shares the frantic rescue-against-the-clock structure and Xenomorph-inspired terror.",
+      "reason_pt": "Compartilha a corrida frenética para salvar sobreviventes contra o relógio e o clima de terror espacial.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Space Harrier (Game Gear)",
+      "reason_en": "Another classic 1980s Sega arcade shooter shrunk down for the Game Gear's color screen.",
+      "reason_pt": "Outro clássico de tiro arcade da Sega dos anos 80 adaptado para a tela colorida do portátil.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Alien Syndrome (Arcade)",
+      "reason_en": "The 1987 coin-op original featuring two-player co-op and wider arcade mazes.",
+      "reason_pt": "O fliperama original de 1987 com modo cooperativo para dois jogadores e mapas mais amplos.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Alien Syndrome",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

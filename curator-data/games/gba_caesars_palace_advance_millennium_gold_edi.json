@@ -1,0 +1,36 @@
+{
+  "dev": "Pipe Dream Interactive",
+  "genre": "Gambling",
+  "hook_en": "Try your luck at virtual blackjack, craps, roulette, and slot machines inside a pocket-sized Las Vegas resort!",
+  "hook_pt": "Teste a sorte no blackjack, dados, roleta e caça-níqueis dentro de um resort de Las Vegas de bolso!",
+  "id": "gba_caesars_palace_advance_millennium_gold_edi",
+  "player_en": "Table-game players appreciate the variety of classic odds-based casino staples packed onto an early 2001 GBA cartridge.",
+  "player_pt": "Jogadores de cartas e mesa apreciam a variedade de modalidades clássicas de cassino reunidas em um cartucho de 2001 do GBA.",
+  "pub": "THQ",
+  "reception_en": "Delivered a serviceable, no-frills handheld casino floor for gambling enthusiasts during the GBA's launch year.",
+  "reception_pt": "Entregou um cassino portátil competente e sem exageros para entusiastas de jogos de azar logo no ano de estreia do GBA.",
+  "sources": "Libretro DB",
+  "story_en": "Developed by Pipe Dream Interactive and published by THQ in 2001, Caesars Palace Advance: Millennium Gold Edition brings the famous Las Vegas hotel-casino to the Game Boy Advance. Players manage a virtual bankroll across table games like poker, blackjack, roulette, and craps alongside slots and video poker.",
+  "story_pt": "Desenvolvido pela Pipe Dream Interactive e publicado pela THQ em 2001, Caesars Palace Advance: Millennium Gold Edition leva o famoso cassino de Las Vegas ao Game Boy Advance. O jogador gerencia suas fichas virtuais em mesas de pôquer, blackjack, roleta e dados, além de caça-níqueis e videopôquer.",
+  "trivia_en": "Released in 2001, it was one of the very first dedicated gambling simulations on the Game Boy Advance.",
+  "trivia_pt": "Lançado em 2001, foi uma das primeiras simulações dedicadas de cassino a chegar ao Game Boy Advance.",
+  "x_to_y": [
+    {
+      "game": "Caesars Palace (GBC)",
+      "reason_en": "The earlier Game Boy Color entry in the portable Caesars Palace line.",
+      "reason_pt": "O título anterior da linha portátil Caesars Palace no Game Boy Color.",
+      "type": "series"
+    },
+    {
+      "game": "World Championship Poker",
+      "reason_en": "Focuses specifically on deeper handheld Texas Hold'em and tournament poker on GBA.",
+      "reason_pt": "Foca especificamente em torneios e variantes de pôquer mais profundas no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2001",
+  "title": "Caesars Palace Advance - Millennium Gold Edition",
+  "platform": "gba",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

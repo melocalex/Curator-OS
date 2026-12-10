@@ -1,0 +1,36 @@
+{
+  "dev": "Capcom",
+  "genre": "Beat'em Up",
+  "hook_en": "Lead five iconic X-Men into battle against Magneto and Apocalypse in Capcom's fierce SNES action brawler.",
+  "hook_pt": "Lidere cinco X-Men icônicos contra Magneto e Apocalipse neste eletrizante beat 'em up da Capcom para SNES.",
+  "id": "snes_x_men_mutant_apocalypse",
+  "player_en": "Widely hailed as one of the finest superhero games of the 16-bit era thanks to Street Fighter-style special motions and distinct mutant playstyles.",
+  "player_pt": "Amplamente celebrado como um dos melhores jogos de super-heróis dos 16 bits graças aos comandos especiais estilo Street Fighter e estilos únicos de cada mutante.",
+  "pub": "Capcom",
+  "reception_en": "Praised across the board for lush Capcom sprites, explosive special attacks, and faithful comic book spirit, even with steep late-game difficulty.",
+  "reception_pt": "Muito elogiado pelos sprites caprichados da Capcom, ataques especiais marcantes e fidelidade às HQs, apesar da dificuldade elevada no final.",
+  "sources": "Libretro DB · Wikipedia (X-Men: Mutant Apocalypse) · Wikipedia PT",
+  "story_en": "Developed and published by Capcom for the SNES in late 1994, X-Men: Mutant Apocalypse marked the studio's first Marvel game—arriving just ahead of arcade hit X-Men: Children of the Atom. Professor Xavier dispatches Cyclops, Wolverine, Psylocke, Beast, and Gambit to Genosha to rescue captured mutants from Magneto's forces and Apocalypse. Each hero handles like a fighting-game character, featuring directional special moves alongside stage-specific platforming challenges.",
+  "story_pt": "Desenvolvido e publicado pela Capcom para o SNES no fim de 1994, X-Men: Mutant Apocalypse foi o primeiro título Marvel do estúdio, chegando pouco antes do arcade X-Men: Children of the Atom. O Professor Xavier envia Ciclope, Wolverine, Psylocke, Fera e Gambit à ilha de Genosha para resgatar mutantes capturados pelas forças de Magneto e Apocalipse. Cada herói usa comandos especiais de jogo de luta em fases de ação e plataforma sob medida.",
+  "trivia_en": "Capcom followed up Mutant Apocalypse in 1995 with Marvel Super Heroes in War of the Gems, which reused much of the same SNES action engine.",
+  "trivia_pt": "Em 1995, a Capcom lançou Marvel Super Heroes in War of the Gems reutilizando grande parte da mesma base de ação de Mutant Apocalypse no SNES.",
+  "x_to_y": [
+    {
+      "game": "Marvel Super Heroes in War of the Gems",
+      "reason_en": "Capcom's spiritual SNES successor using the same Street Fighter-inspired action engine.",
+      "reason_pt": "Sucessor espiritual da Capcom no SNES com o mesmo motor de ação inspirado em Street Fighter.",
+      "type": "series"
+    },
+    {
+      "game": "Spider-Man and the X-Men in Arcade's Revenge",
+      "reason_en": "An earlier, tougher SNES X-Men multi-hero action outing.",
+      "reason_pt": "Uma aventura anterior e mais punitiva dos X-Men no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "X-Men - Mutant Apocalypse",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

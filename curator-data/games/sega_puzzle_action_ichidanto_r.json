@@ -1,0 +1,36 @@
+{
+  "dev": "Sega / Biox",
+  "genre": "Puzzle / Party Action",
+  "hook_en": "Tackle dozens of frantic, bite-sized arcade minigames—solo or with a friend—in Sega's quirky 1995 sequel to Tant-R.",
+  "hook_pt": "Encare dezenas de minijogos frenéticos de arcade — sozinho ou em dupla — nesta sequência excêntrica de Tant-R lançada pela Sega em 1995.",
+  "id": "sega_puzzle_action_ichidanto_r",
+  "player_en": "Retro party-game fans love its absurd humor, rapid-fire reflex challenges, and charming medieval storybook framing on Mega Drive.",
+  "player_pt": "Fãs de jogos festivos retrô adoram o humor absurdo, os desafios relâmpago de reflexo e o charme medieval de livro de histórias no Mega Drive.",
+  "pub": "Sega",
+  "reception_en": "Praised in Japan as an inventive, laugh-out-loud multiplayer party package that faithfully captured Sega's 1994 arcade hit on 16-bit home hardware.",
+  "reception_pt": "Elogiado no Japão como um pacote multiplayer hilário e inventivo que trouxe com fidelidade o sucesso de arcade de 1994 da Sega para os 16 bits.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Sega in 1995 exclusively in Japan for the Mega Drive, Puzzle & Action: Ichidant-R adapts the studio's beloved 1994 arcade minigame gauntlet. Casting its bumbling detective duo as knights rescuing a princess, the game throws players into rapid-fire puzzles testing memory, timing, counting, and quick button mashing. Its cooperative and competitive modes made it a cult favorite for couch multiplayer.",
+  "story_pt": "Publicado pela Sega em 1995 exclusivamente no Japão para o Mega Drive, Puzzle & Action: Ichidant-R adapta a querida maratona de minijogos de arcade de 1994. Colocando sua dupla atrapalhada de detetives no papel de cavaleiros tentando salvar uma princesa, o título exige memória rápida, reflexos, contagem e agilidade nos botões. Os modos cooperativo e competitivo garantiram status cult nas partidas de sofá.",
+  "trivia_en": "Ichidant-R prefigured the microgame craze later popularized by WarioWare by nearly a decade, cramming dozens of distinct challenges into brisk seconds-long rounds.",
+  "trivia_pt": "Ichidant-R antecipou em quase uma década a febre dos microjogos popularizada por WarioWare, condensando dezenas de desafios em rodadas de poucos segundos.",
+  "x_to_y": [
+    {
+      "game": "Puzzle & Action: Tant-R",
+      "reason_en": "The 1994 Mega Drive predecessor introducing the detective duo's rapid-fire minigames.",
+      "reason_pt": "O antecessor de 1994 no Mega Drive que apresentou os minijogos velozes da dupla de detetives.",
+      "type": "series"
+    },
+    {
+      "game": "Baku Baku Animal",
+      "reason_en": "Shares Sega's playful, fast-paced Japanese arcade puzzle energy.",
+      "reason_pt": "Compartilha a mesma energia divertida e acelerada dos puzzles japoneses da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1995",
+  "title": "Puzzle & Action - Ichidanto-R",
+  "platform": "sega",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

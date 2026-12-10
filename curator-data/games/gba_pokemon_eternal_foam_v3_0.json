@@ -1,0 +1,36 @@
+{
+  "dev": "Community ROM Hack",
+  "genre": "RPG",
+  "hook_en": "An unofficial v3.0 GBA Pokémon ROM hack reimagining the Gen III formula with fan-crafted twists.",
+  "hook_pt": "Um ROM hack não oficial v3.0 de Pokémon no GBA que reinventa a fórmula da 3ª geração com ideias da comunidade.",
+  "id": "gba_pokemon_eternal_foam_v3_0",
+  "player_en": "Niche hack collectors seek out numbered builds like v3.0 to sample obscure fan storylines and custom encounter tables.",
+  "player_pt": "Colecionadores de hacks de nicho procuram versões numeradas como a v3.0 para experimentar histórias alternativas e encontros modificados.",
+  "pub": "Unofficial",
+  "reception_en": "Never commercially reviewed, existing solely as an independent fan-made modification within retro emulation circles.",
+  "reception_pt": "Nunca avaliado comercialmente, existindo apenas como modificação independente de fãs nos círculos de emulação retrô.",
+  "sources": "Community ROM hack catalog",
+  "story_en": "Pokemon Eternal Foam v3.0 is an unofficial fan-made modification of a Generation III Game Boy Advance Pokémon title. As a v3.0 build, it reflects ongoing community experimentation—modifying dialogue, regions, or Pokémon availability on top of Nintendo's handheld RPG framework.",
+  "story_pt": "Pokemon Eternal Foam v3.0 é uma modificação não oficial feita por fãs sobre um título de Pokémon da 3ª geração no Game Boy Advance. Como edição v3.0, reflete experimentações contínuas da comunidade, alterando diálogos, regiões ou disponibilidade de monstrinhos sobre a estrutura clássica do portátil.",
+  "trivia_en": "Numbered version tags in ROM hack filenames help archivists distinguish early demos from later, more polished fan builds.",
+  "trivia_pt": "Numerações de versão nos nomes de ROM hacks ajudam arquivistas a diferenciar demos iniciais de compilações posteriores mais completas.",
+  "x_to_y": [
+    {
+      "game": "Pokémon Emerald (GBA)",
+      "reason_en": "Explore the official GBA powerhouse at the heart of the Gen III hacking scene.",
+      "reason_pt": "Explore a obra oficial de GBA que serviu de coração para a cena de hacks da 3ª geração.",
+      "type": "series"
+    },
+    {
+      "game": "Pokémon Ruby / Sapphire (GBA)",
+      "reason_en": "Frequent foundation for early GBA custom region and story hacks.",
+      "reason_pt": "Base frequente para os primeiros hacks de regiões e histórias inéditas no GBA.",
+      "type": "series"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Pokemon Eternal Foam v3.0",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

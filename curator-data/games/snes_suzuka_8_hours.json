@@ -1,0 +1,36 @@
+{
+  "dev": "Namco",
+  "genre": "Racing",
+  "hook_en": "Lean into sweeping corners and outlast rival superbikes in Namco's 16-bit adaptation of Japan's iconic eight-hour endurance race.",
+  "hook_pt": "Incline a moto nas curvas velozes e supere rivais nesta adaptação 16 bits da famosa corrida de resistência japonesa de oito horas.",
+  "id": "snes_suzuka_8_hours",
+  "player_en": "Motorcycle racing fans enjoy its crisp leaning animations and split-screen two-player duels, though endurance pacing takes steady focus.",
+  "player_pt": "Fãs de motovelocidade curtem a animação de inclinação das motos e os duelos em tela dividida, embora o foco nas curvas exija concentração.",
+  "pub": "Namco",
+  "reception_en": "Received as a competent console translation of Namco's arcade racer, offering slick track speed even without the arcade cabinet's handlebar rig.",
+  "reception_pt": "Recebido como uma conversão competente do fliperama da Namco, mantendo boa sensação de velocidade mesmo sem o guidão do gabinete original.",
+  "sources": "Libretro DB · Wikipedia (Suzuka 8 Hours (video game))",
+  "story_en": "Adapted from Namco's 1992 System 2 arcade hit endorsed by Coca-Cola, Suzuka 8 Hours arrived on the SNES in 1993. Players race superbikes across Suzuka Circuit and fictional endurance tracks, timing gear shifts and sweeping leans past packs of rivals. A two-player split-screen mode lets friends battle wheel-to-wheel for the checkered flag.",
+  "story_pt": "Adaptado do fliperama de 1992 da Namco rodando na placa System 2, Suzuka 8 Hours chegou ao SNES em 1993. Os pilotos disputam curvas fechadas do circuito de Suzuka e pistas extras controlando marchas e inclinação das motos no limite da pista. O modo de tela dividida permite disputas diretas roda a roda para dois jogadores.",
+  "trivia_en": "The arcade original featured twin sit-down motorcycle cabinets with real tilting handlebars and Coca-Cola branding throughout the trackside banners.",
+  "trivia_pt": "O fliperama original contava com gabinetes em formato de moto com guidão inclinável e patrocínio estampado da Coca-Cola pela pista.",
+  "x_to_y": [
+    {
+      "game": "Top Gear 2",
+      "reason_en": "Shares the fast behind-the-vehicle SNES split-screen racing thrill.",
+      "reason_pt": "Compartilha a adrenalina de velocidade em tela dividida com câmera traseira no SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Kawasaki Superbike Challenge",
+      "reason_en": "Another 16-bit superbike racer focused on clean cornering lines and authentic track speed.",
+      "reason_pt": "Outro título 16 bits de motovelocidade focado em traçados limpos e velocidade nas curvas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Suzuka 8 Hours",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Hudson Soft / Make Software",
+  "genre": "Action",
+  "hook_en": "Sail from island to island collecting armor, magic spells, and hidden hearts in Master Higgins's Metroidvania-style quest.",
+  "hook_pt": "Navegue de ilha em ilha coletando armaduras, magias e corações secretos nesta jornada de Master Higgins no estilo ação-aventura.",
+  "id": "snes_super_adventure_island_ii",
+  "player_en": "Retro adventure fans regard Super Adventure Island II as a hidden SNES gem—celebrating its Zelda II and Wonder Boy III vibes, interconnected world, and charming upgrades.",
+  "player_pt": "Fãs de aventura retrô consideram Super Adventure Island II uma joia escondida do SNES, celebrando suas semelhanças com Zelda II e Wonder Boy III, o mundo interligado e os equipamentos desbloqueáveis.",
+  "pub": "Hudson Soft",
+  "reception_en": "Well received for trading linear arcade stages for deep exploration, RPG-style gear progression, and replayable secret-packed islands, though its late-SNES release kept sales modest.",
+  "reception_pt": "Bem recebido por trocar fases lineares por exploração profunda, evolução de equipamentos estilo RPG e ilhas cheias de segredos, embora o lançamento tardio no SNES tenha limitado sua popularidade na época.",
+  "sources": "Libretro DB · Wikipedia (Super Adventure Island II)",
+  "story_en": "Released by Hudson Soft in late 1994 in North America and 1995 in Japan and Europe, Super Adventure Island II completely reinvents the franchise formula. Shipwrecked and stripped of his memories alongside a missing Tina, Master Higgins sails across an interconnected archipelago of elemental islands, gaining new swords, shields, armor, and spells along the way. Abandoning the dreaded hunger timer, it plays like an accessible, breezy hybrid of Zelda II and Wonder Boy in Monster World.",
+  "story_pt": "Lançado pela Hudson Soft no fim de 1994 na América do Norte e em 1995 no Japão e Europa, Super Adventure Island II reinventa totalmente a fórmula da série. Náufrago e sem memória enquanto procura por Tina, Master Higgins navega por um arquipélago interligado de ilhas elementais, conquistando novas espadas, escudos, armaduras e feitiços. Deixando de lado o estressante medidor de fome, o jogo flui como um híbrido acessível entre Zelda II e Wonder Boy in Monster World.",
+  "trivia_en": "The series itself originally began in 1986 as an adaptation of Sega/Westone's Wonder Boy, making this 1994 shift toward Wonder Boy's later Monster World RPG style a fitting full-circle moment.",
+  "trivia_pt": "A própria série Adventure Island nasceu em 1986 como adaptação do primeiro Wonder Boy, fazendo desta guinada ao estilo Monster World em 1994 um curioso retorno às origens.",
+  "x_to_y": [
+    {
+      "game": "Super Adventure Island",
+      "reason_en": "The linear, Yuzo Koshiro-scored SNES original starring Master Higgins on his signature skateboard.",
+      "reason_pt": "O título original linear no SNES com trilha de Yuzo Koshiro e Master Higgins em seu clássico skate.",
+      "type": "series"
+    },
+    {
+      "game": "Demon's Crest",
+      "reason_en": "Another late-SNES side-scrolling adventure rich in world-map exploration, spells, and backtracking secrets.",
+      "reason_pt": "Outra aventura lateral do SNES rica em exploração por mapa, magias e segredos ao revisitar áreas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Super Adventure Island II",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

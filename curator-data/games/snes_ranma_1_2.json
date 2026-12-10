@@ -1,0 +1,36 @@
+{
+  "dev": "Atelier Double",
+  "genre": "Fighting",
+  "hook_en": "Battle rival martial artists from Rumiko Takahashi's hit comedy manga in this early Super Famicom 2D fighter.",
+  "hook_pt": "Enfrente lutadores excêntricos do famoso mangá de comédia de Rumiko Takahashi neste primeiro jogo de luta 2D da série no Super Famicom.",
+  "id": "snes_ranma_1_2",
+  "player_en": "Anime and retro fighting fans cherish it as a charming 1992 curiosity, noting how its Western localization famously replaced every Ranma sprite with generic heroes as Street Combat.",
+  "player_pt": "Fãs de anime e jogos de luta retrô o guardam como uma curiosidade cativante de 1992, lembrando que sua versão ocidental trocou todo o elenco pelo título genérico Street Combat.",
+  "pub": "Ocean",
+  "reception_en": "Japanese fans welcomed its faithful anime likenesses and comedic tone, though critics noted its stiff pace compared to Street Fighter II.",
+  "reception_pt": "O público japonês recebeu bem a fidelidade visual ao anime e o tom cômico, embora a crítica apontasse ritmo mais travado em relação a Street Fighter II.",
+  "sources": "Libretro DB",
+  "story_en": "Released on Super Famicom in 1992 as Ranma 1/2: Chōnai Gekitōhen (Neighborhood Combat), this 2D versus fighter brought the chaotic Anything-Goes Martial Arts cast to 16-bit consoles. Players pick fighters like Ranma, Ryoga, and Shampoo, unleashing quirky special moves ripped from the anime series.",
+  "story_pt": "Lançado no Super Famicom em 1992 como Ranma 1/2: Chōnai Gekitōhen, este jogo de luta 2D levou o elenco caótico das artes marciais de vale-tudo do anime aos 16-bit. O jogador escolhe personagens como Ranma, Ryoga e Shampoo, executando golpes especiais bem-humorados fiéis à série.",
+  "trivia_en": "When Irem localized the game for North America as Street Combat, every anime character was redrawn—turning Ranma into an armored warrior named Steven—though the original Japanese cast returned in the sequel.",
+  "trivia_pt": "Ao localizar o jogo na América do Norte como Street Combat, a Irem redesenhou todo o elenco, transformando Ranma em um guerreiro de armadura chamado Steven — felizmente, o elenco original voltou na sequência.",
+  "x_to_y": [
+    {
+      "game": "Ranma 1-2 - Hard Battle",
+      "reason_en": "The much-improved sequel that finally brought the real Ranma cast to Western SNES owners.",
+      "reason_pt": "A sequência muito aprimorada que enfim trouxe os personagens oficiais de Ranma ao Ocidente.",
+      "type": "series"
+    },
+    {
+      "game": "Street Combat",
+      "reason_en": "The bizarre North American reskin built directly atop this exact game engine.",
+      "reason_pt": "A curiosa adaptação norte-americana construída exatamente sobre este mesmo motor de jogo.",
+      "type": "series"
+    }
+  ],
+  "year": "1992",
+  "title": "Ranma 1-2",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

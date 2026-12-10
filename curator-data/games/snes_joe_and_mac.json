@@ -1,0 +1,43 @@
+{
+  "dev": "Data East",
+  "genre": "Platform",
+  "hook_en": "Swing stone clubs and dodge rampaging T-Rexes in this classic SNES edition of Data East's beloved caveman arcade romp!",
+  "hook_pt": "Gire porretes de pedra e desvie de tiranossauros furiosos nesta edição clássica de SNES da famosa aventura pré-histórica da Data East!",
+  "id": "snes_joe_and_mac",
+  "player_en": "Longtime SNES fans still enjoy firing up two-player mode to race for meat power-ups, roast enemies, and topple giant dinosaur bosses.",
+  "player_pt": "Fãs antigos de SNES ainda adoram jogar em dupla para disputar carnes restauradoras, atirar fogo e derrubar chefes dinossauros gigantes.",
+  "pub": "Data East",
+  "reception_en": "Praised during the early SNES years for vibrant colors and fun co-op energy, Joe & Mac remains a staple of Data East's accessible 16-bit arcade catalog.",
+  "reception_pt": "Elogiado nos primeiros anos do SNES pelas cores vibrantes e energia cooperativa, Joe & Mac segue como um dos pilares mais acessíveis da Data East nos 16 bits.",
+  "release_date": "1991",
+  "sources": "Libretro DB · Wikipedia (Joe & Mac)",
+  "story_en": "An alternate cartridge release of Data East's Joe & Mac for the Super Nintendo, adapting the 1991 arcade hit Caveman Ninja. Players run, jump, and charge up primitive weapons across branching paths on an island map to rescue their tribe's kidnapped women from rival cavemen.",
+  "story_pt": "Uma edição alternativa do clássico Joe & Mac da Data East para Super Nintendo, adaptando o sucesso de fliperama Caveman Ninja de 1991. Os jogadores correm, saltam e carregam armas primitivas por rotas em um mapa de ilha para resgatar as mulheres de sua tribo.",
+  "trivia_en": "Even though the SNES port looks very close to the arcade version, its stage layouts, bonus rooms, and world map were rebuilt specifically for home play.",
+  "trivia_pt": "Embora o port de SNES pareça muito fiel ao arcade, o desenho das fases, salas bônus e o mapa de seleção foram refeitos especialmente para o console.",
+  "x_to_y": [
+    {
+      "game": "Joe & Mac 2 - Lost in the Tropics",
+      "reason_en": "Follows up with upgraded visuals, a hub village, and expanded co-op secrets.",
+      "reason_pt": "Continua a série com visual aprimorado, vila central e segredos ampliados no modo cooperativo.",
+      "type": "series"
+    },
+    {
+      "game": "Congo's Caper",
+      "reason_en": "Built by the same Data East lineage with brisk platforming and transformation power-ups.",
+      "reason_pt": "Criado na mesma linhagem da Data East, com plataforma ágil e poderes de transformação.",
+      "type": "series"
+    },
+    {
+      "game": "Bonk's Adventure",
+      "reason_en": "Offers similar cartoon Stone Age charm and boss-heavy platforming fun.",
+      "reason_pt": "Oferece o mesmo charme cartunesco da Idade da Pedra e chefes marcantes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "JOE AND MAC",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

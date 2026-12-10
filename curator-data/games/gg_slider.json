@@ -1,0 +1,36 @@
+{
+  "dev": "Victor Entertainment",
+  "genre": "Puzzle",
+  "hook_en": "Dash across grid boards as a fuzzy hero, painting every tile while dodging spiky traps and quirky foes.",
+  "hook_pt": "Corra por tabuleiros coloridos como uma criaturinha fofa, pintando cada piso enquanto foge de armadilhas e inimigos.",
+  "id": "gg_slider",
+  "player_en": "Puzzle fans love its upbeat pace and easy-to-grasp \"paint the whole board\" goal, making it a hidden gem for quick portable bursts.",
+  "player_pt": "Fãs de quebra-cabeças adoram o ritmo animado e a meta simples de pintar todo o tabuleiro, tornando-o uma joia discreta para partidas portáteis rápidas.",
+  "pub": "SEGA",
+  "reception_en": "Praised in early Game Gear reviews for bright, cheerful visuals and addictive arcade-puzzle simplicity, though later stages ramp up with tense ice-tile and switch puzzles.",
+  "reception_pt": "Elogiado nas primeiras análises de Game Gear pelos visuais alegres e simplicidade viciante de fliperama, ainda que fases avançadas exijam bastante reflexo com pisos escorregadios e botões.",
+  "sources": "Libretro DB",
+  "story_en": "Published by Sega in 1991 after an adaptation by Victor Entertainment (and known as Skweek in Japan and Europe), Slider converts Loriciel's French microcomputer puzzle-action hit for Sega's handheld. Players guide a bright little fuzzball across tile grids—sliding over blue squares to paint them pink before the timer expires. Arrow conveyors, cracked floors, teleporters, and patrolling monsters turn simple tile-painting into brisk tactical dashes.",
+  "story_pt": "Publicado pela Sega em 1991 após adaptação da Victor Entertainment (e conhecido como Skweek no Japão e na Europa), Slider traz aos portáteis o sucesso francês de ação e quebra-cabeça da Loriciel. O jogador guia uma bolinha peluda por tabuleiros quadriculados, passando sobre os pisos azuis para pintá-los de rosa antes que o tempo acabe. Esteiras direcionais, pisos rachados, teleportes e monstros patrulheiros transformam a tarefa em corridas táticas ágeis.",
+  "trivia_en": "While North America renamed the game Slider, Europe and Japan kept its original French title, Skweek—reflecting its roots on Amiga and Atari ST computers in 1989.",
+  "trivia_pt": "Enquanto a América do Norte rebatizou o cartucho de Slider, a Europa e o Japão mantiveram o nome francês original, Skweek — referência à estreia nos computadores Amiga e Atari ST em 1989.",
+  "x_to_y": [
+    {
+      "game": "Bust-A-Move (Game Gear)",
+      "reason_en": "Vibrant color-driven handheld puzzle bliss made for quick bursts of strategy.",
+      "reason_pt": "Quebra-cabeça portátil vibrante movido a cores e reflexos rápidos.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mickey's Ultimate Challenge (Game Gear)",
+      "reason_en": "Relaxed, family-friendly 8-bit brain-teasers on the Game Gear.",
+      "reason_pt": "Desafios cerebrais leves e acessíveis em 8-bit no Game Gear.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1991",
+  "title": "Slider",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

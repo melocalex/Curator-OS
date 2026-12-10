@@ -1,0 +1,37 @@
+{
+  "dev": "Distinctive Software",
+  "genre": "Racing",
+  "hook_en": "Push a Porsche 959 or Ferrari F40 past coastal cliffs while dodging traffic and highway patrol radar.",
+  "hook_pt": "Acelere um Porsche 959 ou Ferrari F40 por penhascos costeiros desviando do tráfego e da polícia rodoviária.",
+  "id": "snes_the_duel_test_drive_ii",
+  "player_en": "PC and 16-bit racing veterans fondly recall its iconic supercar dashboards, radar detector beeps, and tense highway passing.",
+  "player_pt": "Veteranos de corrida no PC e nos 16 bits recordam com carinho os painéis clássicos dos supercarros, o bip do detector de radar e as ultrapassagens tensas.",
+  "pub": "Accolade",
+  "reception_en": "While the original computer release was a hit, the 1992 SNES port drew modest reviews for choppy frame rates compared to native console racers.",
+  "reception_pt": "Embora o original para computadores tenha sido um sucesso, a versão de 1992 no SNES teve críticas modestas pela taxa de quadros irregular frente a jogos nativos do console.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (The Duel: Test Drive II)",
+  "story_en": "Originally created by Distinctive Software and published by Accolade for home computers in 1989, The Duel: Test Drive II brought exotic supercar highway racing to the SNES in 1992. Players choose between iconic speed machines like the Ferrari F40 and Porsche 959, racing against the clock, rival drivers, and pursuing police across scenic point-to-point stages.",
+  "story_pt": "Criado originalmente pela Distinctive Software e publicado pela Accolade para computadores em 1989, The Duel: Test Drive II levou as corridas rodoviárias com supercarros exóticos ao SNES em 1992. O jogador escolhe máquinas icônicas como Ferrari F40 e Porsche 959 para correr contra o relógio, rivais e viaturas policiais em trechos cênicos ponto a ponto.",
+  "trivia_en": "The SNES cartridge included extra vehicles and scenery tracks that originally sold separately as expansion disks on PC and Amiga.",
+  "trivia_pt": "O cartucho de SNES já incluía carros e cenários extras que eram vendidos separadamente como discos de expansão no PC e no Amiga.",
+  "x_to_y": [
+    {
+      "game": "Top Gear",
+      "reason_en": "Delivers silky-smooth arcade highway racing with unforgettable SNES chiptune music.",
+      "reason_pt": "Entrega corridas rodoviárias arcade super fluidas com trilha sonora inesquecível do SNES.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "OutRun",
+      "reason_en": "The arcade pioneer that popularized exotic sports car cruises against the clock.",
+      "reason_pt": "O pioneiro dos fliperamas que popularizou passeios velozes em carros esportivos contra o tempo.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "The Duel - Test Drive II",
+  "platform": "snes",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Telenet Japan",
+  "genre": "Action",
+  "hook_en": "Wield the mystical Valis sword as Lena slices through demonic forces in a fast, reimagined SNES chapter of the anime-styled series.",
+  "hook_pt": "Empunhe a espada mística Valis com Lena contra forças demoníacas nesta versão ágil e reimaginada da série para o SNES.",
+  "id": "snes_super_valis_iv",
+  "player_en": "Action fans appreciate the snappy slide dodge, three distinct elemental weapons, and crisp 16-bit boss fights, despite losing the PC Engine's animated cutscenes.",
+  "player_pt": "Fãs de ação curtem a esquiva deslizante ágil, três armas elementais e bons chefes em 16 bits, mesmo sem as cenas animadas da versão de CD.",
+  "pub": "Atlus",
+  "reception_en": "Viewed favorably as a tight, playable SNES action-platformer, though series veterans note it plays very differently from the voiced PC Engine CD original.",
+  "reception_pt": "Bem visto como um bom jogo de ação e plataforma no SNES, embora veteranos da série destaquem o quanto muda em relação ao original de PC Engine CD.",
+  "sources": "Libretro DB · Wikipedia (Valis IV)",
+  "story_en": "While Laser Soft originally created Valis IV for the PC Engine CD-ROM² in 1991, Telenet Japan rebuilt the adventure significantly for the Super Famicom in 1992, with Atlus publishing it in North America in 1993 as Super Valis IV. Instead of multiple playable heroes and CD anime cutscenes, Lena solos the quest with acrobatic slides, high jumps, and magical blade upgrades. Its brisk stages lean into classic arcade precision.",
+  "story_pt": "Após a versão original de Valis IV sair no PC Engine CD em 1991, a Telenet Japan reconstruiu o jogo profundamente para o Super Famicom em 1992, chegando à América do Norte pela Atlus em 1993 como Super Valis IV. Em vez de três personagens e vídeos em CD, Lena assume a missão sozinha com deslizes ágeis, saltos altos e magias de espada. As fases seguem um ritmo enxuto e direto de ação clássica.",
+  "trivia_en": "Unlike the PC Engine CD release, Super Valis IV removes playable allies Amu and Asfal altogether, refocusing the entire campaign around Lena.",
+  "trivia_pt": "Diferente do lançamento em CD no PC Engine, Super Valis IV remove os aliados jogáveis Amu e Asfal e concentra toda a jornada em Lena.",
+  "x_to_y": [
+    {
+      "game": "Valis III",
+      "reason_en": "Another 16-bit entry showcasing the Valis swordswomen and classic dark-fantasy action.",
+      "reason_pt": "Outro capítulo 16 bits destacando as guerreiras da espada Valis em ação de fantasia sombria.",
+      "type": "series"
+    },
+    {
+      "game": "Super Castlevania IV",
+      "reason_en": "Shares deliberate 16-bit gothic action-platforming, whipping/slashing cadence, and moody bosses.",
+      "reason_pt": "Compartilha o ritmo firme de ação gótica em plataforma nos 16 bits e chefes imponentes.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Super Valis IV",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

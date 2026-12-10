@@ -1,0 +1,37 @@
+{
+  "dev": "Tiertex",
+  "genre": "Platform",
+  "hook_en": "Relive Luke Skywalker's journey from Tatooine to the Death Star trench run in crisp 8-bit portable form.",
+  "hook_pt": "Reviva a jornada de Luke Skywalker de Tatooine até a trincheira da Estrela da Morte em versão portátil de 8 bits.",
+  "id": "gg_star_wars",
+  "player_en": "Fans praise how faithfully it condenses the film's set pieces onto the Game Gear, though the unforgiving platforming and scarce continues test players' patience.",
+  "player_pt": "Fãs elogiam como o jogo condensa fielmente as cenas do filme no Game Gear, embora os saltos exigentes e poucos continues testem a paciência.",
+  "pub": "U.S. Gold",
+  "reception_en": "Well received on handhelds for delivering John Williams-inspired chiptunes, recognizable movie scenes, and varied vehicle stages alongside tough 8-bit difficulty.",
+  "reception_pt": "Bem recebido nos portáteis por entregar chiptunes inspiradas em John Williams, cenas reconhecíveis do filme e fases de veículos variadas, apesar da dificuldade elevada dos 8 bits.",
+  "release_date": "1993",
+  "sources": "Libretro DB; Wikipedia (Star Wars video games)",
+  "story_en": "Published by U.S. Gold and ported by Tiertex in 1993 from Beam Software's NES original, Star Wars adapts the 1977 film into side-scrolling action stages and first-person X-Wing battles. Players guide Luke across Tatooine's sands, rescue Princess Leia aboard the Death Star, and pilot the trench run to destroy the battle station.",
+  "story_pt": "Publicado pela U.S. Gold e convertido pela Tiertex em 1993 a partir do original de NES da Beam Software, Star Wars adapta o filme de 1977 em fases de ação lateral e batalhas de X-Wing em primeira pessoa. O jogador guia Luke pelas areias de Tatooine, resgata a Princesa Leia na Estrela da Morte e pilota o ataque à trincheira para destruir a estação espacial.",
+  "trivia_en": "In the Game Gear port, you can switch between Luke, Han Solo, and Princess Leia on the fly to leverage their unique weapons and abilities.",
+  "trivia_pt": "Na versão de Game Gear, é possível alternar entre Luke, Han Solo e a Princesa Leia a qualquer momento para aproveitar suas armas e habilidades próprias.",
+  "x_to_y": [
+    {
+      "game": "Super Star Wars: Return of the Jedi (Game Gear)",
+      "reason_en": "Later portable Star Wars platformer on Game Gear bringing Episode VI's Endor and Death Star II battles to the handheld.",
+      "reason_pt": "Jogo portátil posterior de Star Wars no Game Gear, trazendo as batalhas de Endor e da Estrela da Morte II.",
+      "type": "series"
+    },
+    {
+      "game": "Indiana Jones and the Last Crusade (Game Gear)",
+      "reason_en": "Another Lucasfilm-inspired U.S. Gold / Tiertex action-platformer for Sega's 8-bit handheld.",
+      "reason_pt": "Outro jogo de ação e plataforma licenciado da U.S. Gold/Tiertex no portátil de 8 bits da Sega.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Star Wars",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

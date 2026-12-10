@@ -1,0 +1,42 @@
+{
+  "dev": "Griptonite Games",
+  "genre": "RPG",
+  "hook_en": "Step back into Hogwarts in a classic turn-based RPG packed with spells, secrets, and Dementors.",
+  "hook_pt": "Volte a Hogwarts em um RPG clássico por turnos repleto de feitiços, segredos e Dementadores.",
+  "id": "gba_harry_potter_and_the_prisoners_of_azkaban",
+  "player_en": "Retro RPG fans praise it as a hidden GBA gem, celebrating its strategic three-hero party combat and faithful Hogwarts exploration.",
+  "player_pt": "Fãs de RPG retrô o elogiam como uma joia escondida do GBA, destacando o combate estratégico em trio e a exploração fiel de Hogwarts.",
+  "pub": "EA Games",
+  "reception_en": "Well received by critics and handheld RPG players for trading simple action stages for a surprisingly deep turn-based combat system.",
+  "reception_pt": "Bem recebido pela crítica e por fãs de RPG portátil por trocar fases simples de ação por um sistema de combate por turnos surpreendentemente profundo.",
+  "sources": "GBA Catalog · Harry Potter GBA Series History",
+  "story_en": "Developed by Griptonite Games and published by EA Games in 2004, this adaptation of the third Harry Potter chapter reinvented the handheld series as a full turn-based RPG. Controlling Harry, Ron, and Hermione together, players explore Hogwarts, solve environmental puzzles, and cast coordinated spells in tactical battles.",
+  "story_pt": "Desenvolvido pela Griptonite Games e publicado pela EA Games em 2004, este capítulo adaptou o terceiro ano de Harry Potter como um RPG completo por turnos no portátil. Controlando Harry, Rony e Hermione em grupo, o jogador explora Hogwarts, resolve enigmas e combina feitiços em batalhas táticas.",
+  "trivia_en": "Unlike the first two GBA entries, Prisoner of Azkaban borrowed classic 16-bit JRPG structure—even letting you collect Wizard Cards to unlock passive combat bonuses.",
+  "trivia_pt": "Diferente dos dois primeiros jogos da série no GBA, Prisioneiro de Azkaban seguiu a estrutura dos JRPGs clássicos de 16 bits, permitindo coletar figurinhas de bruxos para ganhar bônus em batalha.",
+  "x_to_y": [
+    {
+      "game": "Harry Potter and the Chamber of Secrets (GBA)",
+      "reason_en": "Direct predecessor on GBA that bridged action-adventure exploration with light RPG elements.",
+      "reason_pt": "Antecessor direto no GBA que misturava exploração de ação e aventura com leves elementos de RPG.",
+      "type": "series"
+    },
+    {
+      "game": "Golden Sun",
+      "reason_en": "Offers similarly crisp GBA turn-based party combat, spell-driven puzzles, and rich sprite work.",
+      "reason_pt": "Oferece combate por turnos igualmente refinado no GBA, enigmas com magias e belo visual em sprites.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Mario & Luigi: Superstar Saga",
+      "reason_en": "Another charming handheld RPG that blends lively exploration with interactive turn-based battles.",
+      "reason_pt": "Outro RPG portátil cativante que combina exploração bem-humorada com batalhas por turnos dinâmicas.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2004",
+  "title": "Harry Potter and the prisoners of Azkaban",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Taito / Aisystem Tokyo",
+  "genre": "Action / Platformer",
+  "hook_en": "Climb ever upward on magical rainbows, trap enemies in shimmering arcs, and race the rising tide in Taito's joyful Bubble Bobble sequel.",
+  "hook_pt": "Escale sempre para o alto criando arco-íris mágicos, prenda inimigos e fuja da maré subindo nesta vibrante sequência de Bubble Bobble.",
+  "id": "sega_rainbow_islands_extra",
+  "player_en": "Arcade purists prize the Japanese Mega Drive \"Extra\" cartridge for faithfully packing both original and remixed Extra-mode stages with crisp controls.",
+  "player_pt": "Puristas de arcade valorizam o cartucho japonês de Mega Drive por reunir com controles afiados tanto o modo original quanto as fases remixadas do modo Extra.",
+  "pub": "Taito",
+  "reception_en": "Celebrated for preserving the infectious charm and brisk vertical climb of Taito's 1987 arcade classic while offering tougher Extra levels for veterans.",
+  "reception_pt": "Celebrado por preservar o charme contagiante e a escalada vertical acelerada do clássico de arcade de 1987 da Taito, acrescentando fases Extra desafiadoras para veteranos.",
+  "sources": "Libretro DB · Wikipedia (Rainbow Islands)",
+  "story_en": "Subtitled The Story of Bubble Bobble 2 in arcades, Rainbow Islands traded single-screen bubble trapping for vertical platforming where Bub and Bob—restored to human form as Bubby and Bobby—shoot solid rainbows to climb and crush foes. Released exclusively in Japan for the Mega Drive in 1990 as Rainbow Islands Extra, this cartridge combined the 1987 arcade campaign with the remixed 1988 Extra version. Collecting colored diamonds in strict order unlocks secret rooms and the true ending.",
+  "story_pt": "Sequência direta de Bubble Bobble, Rainbow Islands trocou as telas fixas de bolhas por uma escalada vertical em que Bubby e Bobby — agora em forma humana — disparam arco-íris sólidos para subir e derrubar inimigos. Lançado apenas no Japão para o Mega Drive em 1990 como Rainbow Islands Extra, o cartucho reuniu a campanha arcade de 1987 e a versão remixada Extra de 1988. Coletar os diamantes coloridos na ordem exata ainda revela salas secretas e o final verdadeiro.",
+  "trivia_en": "Several islands playfully parody famous Sega and Taito hits, including Arkanoid, Darius, and Space Harrier, complete with themed enemies.",
+  "trivia_pt": "Várias ilhas do jogo parodiam clássicos da própria Taito e da Sega, incluindo referências bem-humoradas a Arkanoid, Darius e Space Harrier.",
+  "x_to_y": [
+    {
+      "game": "Bubble Bobble",
+      "reason_en": "The 1986 arcade original where Bub and Bob first teamed up.",
+      "reason_pt": "O clássico arcade de 1986 onde Bub e Bob estrearam juntos.",
+      "type": "series"
+    },
+    {
+      "game": "Parasol Stars",
+      "reason_en": "Continues Bubby and Bobby's colorful arcade adventures with magical umbrellas.",
+      "reason_pt": "Continua as aventuras coloridas de Bubby e Bobby com guarda-chuvas mágicos.",
+      "type": "series"
+    }
+  ],
+  "year": "1990",
+  "title": "Rainbow Islands Extra",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

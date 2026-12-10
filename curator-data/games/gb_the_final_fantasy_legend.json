@@ -1,0 +1,37 @@
+{
+  "dev": "Square",
+  "genre": "Role-playing (RPG)",
+  "hook_en": "Climb a mysterious tower to reach Paradise in Square's groundbreaking 1989 hit—the very first Game Boy RPG.",
+  "hook_pt": "Escale uma torre misteriosa rumo ao Paraíso no marco histórico de 1989 da Square — o primeiro RPG do Game Boy.",
+  "id": "gb_the_final_fantasy_legend",
+  "player_en": "RPG historians treasure its bold, weird mechanics—like monsters eating enemies' meat to mutate—and Nobuo Uematsu's iconic portable score.",
+  "player_pt": "Historiadores de RPG adoram suas mecânicas ousadas — como monstros que devoram carne de inimigos para sofrer mutações — e a trilha marcante de Nobuo Uematsu.",
+  "pub": "Square",
+  "reception_en": "A commercial milestone that sold over a million copies worldwide, proving epic turn-based role-playing could thrive on a pocket handheld.",
+  "reception_pt": "Um marco comercial que ultrapassou um milhão de cópias vendidas no mundo todo, provando que RPGs épicos por turnos podiam brilhar em um portátil de bolso.",
+  "release_date": "1989-12-15",
+  "sources": "Wikipedia (The Final Fantasy Legend)",
+  "story_en": "Released in Japan in December 1989 as Makai Toushi Sa·Ga and localized in North America in 1990 under the Final Fantasy banner, this landmark title was both the first entry in the SaGa series and the first RPG on the Game Boy. Designed by Akitoshi Kawazu, it lets players build a four-member party of Humans, Mutants, and Monsters to ascend a colossal tower linking distinct worlds. Rather than standard experience levels, characters grow through purchased stat boosters, random battle mutations, or monster transformations.",
+  "story_pt": "Lançado no Japão em dezembro de 1989 como Makai Toushi Sa·Ga e trazido ao Ocidente em 1990 com o selo Final Fantasy, este marco foi tanto a estreia da série SaGa quanto o primeiro RPG do Game Boy. Projetado por Akitoshi Kawazu, o jogo permite montar um grupo com Humanos, Mutantes e Monstros para escalar uma torre colossal que conecta mundos distintos. Em vez de níveis tradicionais de experiência, os heróis evoluem com itens de atributo, mutações pós-batalha ou transformações de monstros.",
+  "trivia_en": "Its North American localization marked Square's very first million-selling game, convincing the studio that Western players had a huge appetite for Japanese RPGs.",
+  "trivia_pt": "A versão ocidental ajudou o título a se tornar o primeiro jogo da Square a alcançar um milhão de cópias vendidas, provando ao estúdio o apetite do público fora do Japão por JRPGs.",
+  "x_to_y": [
+    {
+      "game": "Final Fantasy Legend II",
+      "reason_en": "Refines the SaGa formula with deeper world-hopping stories, robots, and smoother balance.",
+      "reason_pt": "Refina a fórmula SaGa com mundos mais ricos, robôs jogáveis e melhor equilíbrio.",
+      "type": "series"
+    },
+    {
+      "game": "Dragon Warrior Monsters (GBC)",
+      "reason_en": "Combines classic portable turn-based battles with monster-collecting and evolution.",
+      "reason_pt": "Combina batalhas portáteis por turnos com captura e evolução de monstros.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1989",
+  "title": "The Final Fantasy Legend",
+  "platform": "gb",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

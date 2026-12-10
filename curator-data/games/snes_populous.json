@@ -1,0 +1,42 @@
+{
+  "dev": "Bullfrog Productions",
+  "genre": "Strategy",
+  "hook_en": "Raise mountains, flood valleys, and smite rival followers in Peter Molyneux's genre-defining god game on the SNES.",
+  "hook_pt": "Erga montanhas, inunde vales e fulmine seguidores rivais no jogo que inventou o gênero \"simulador de deus\", agora no SNES.",
+  "id": "snes_populous",
+  "player_en": "Strategy fans praise how cleanly the cursor-driven terrain sculpting adapted to a gamepad, plus the weird console-exclusive worlds.",
+  "player_pt": "Fãs de estratégia elogiam como a modelagem de terreno se adaptou bem ao controle tradicional e adoram os mundos exclusivos da edição de console.",
+  "pub": "Electronic Arts",
+  "reception_en": "Critically acclaimed as a landmark strategy port on the Super Famicom and SNES, proving complex PC god games could thrive in living rooms.",
+  "reception_pt": "Aclamado pela crítica como uma conversão marcante no Super Famicom e no SNES, provando que jogos complexos de estratégia de PC funcionavam na sala de estar.",
+  "sources": "Libretro DB · Wikipedia (Populous (video game)) · Wikipedia PT",
+  "story_en": "Originally designed by Peter Molyneux at Bullfrog Productions for the Amiga in 1989, Populous arrived on the Super Famicom in late 1990 as one of the console's earliest strategy hits. Playing as a deity, you flatten land so your tribe builds settlements and grows stronger, then unleash earthquakes, volcanoes, and knights to crush an opposing god.",
+  "story_pt": "Criado originalmente por Peter Molyneux na Bullfrog Productions para o Amiga em 1989, Populous chegou ao Super Famicom no fim de 1990 como um dos primeiros sucessos de estratégia do console. No papel de uma divindade, você nivela terras para que sua tribo prospere e depois desencadeia terremotos, vulcões e cavaleiros para esmagar o deus rival.",
+  "trivia_en": "The Japanese/SNES edition introduced whimsical new landscape themes absent from the original Amiga release, including Wild West, Samurai, and even Candy worlds!",
+  "trivia_pt": "A edição de Super Nintendo acrescentou cenários inéditos e bem-humorados ausentes no Amiga, incluindo temas de Velho Oeste, Samurais e até um mundo de doces!",
+  "x_to_y": [
+    {
+      "game": "Populous II - Trials of the Olympian Gods",
+      "reason_en": "The mythical Greek sequel expanding your divine powers with whirlwinds and lightning.",
+      "reason_pt": "A sequência ambientada na mitologia grega que amplia seus poderes divinos com furacões e raios.",
+      "type": "series"
+    },
+    {
+      "game": "PowerMonger",
+      "reason_en": "Bullfrog's tactical medieval follow-up trading divine miracles for armies and supply lines.",
+      "reason_pt": "O sucessor tático medieval da Bullfrog, trocando milagres divinos por exércitos e logística.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "SimCity",
+      "reason_en": "Another legendary SNES strategy conversion that rewards patient planning and world-shaping.",
+      "reason_pt": "Outra conversão lendária de estratégia no SNES que recompensa planejamento e construção.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1990",
+  "title": "Populous",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

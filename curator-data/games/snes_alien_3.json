@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Software",
+  "genre": "Action",
+  "hook_en": "Weld sealed doors, track motion blips, and blast Xenomorphs across Ripley's gloomy Fiorina 161 prison complex.",
+  "hook_pt": "Solde portas metálicas, acompanhe o radar de movimento e detone Xenomorfos pelos corredores sombrios da prisão de Fiorina 161.",
+  "id": "snes_alien_3",
+  "player_en": "Many SNES players consider this the strongest 16-bit Alien 3 version, praising its tense mission design, flamethrower effects, and moody soundtrack.",
+  "player_pt": "Muitos jogadores de SNES consideram esta a melhor versão 16-bit de Alien 3, elogiando as missões tensas, o lança-chamas e a trilha sombria.",
+  "pub": "LJN / Acclaim",
+  "reception_en": "Generally well received on SNES, earning praise for atmospheric lighting, non-linear mission terminals, and stronger presentation than the 8-bit ports.",
+  "reception_pt": "Bem recebido no SNES pela iluminação atmosférica, terminais de missão não lineares e apresentação superior às versões de 8 bits.",
+  "sources": "Libretro DB; Wikipedia (Alien 3 (video game))",
+  "story_en": "Developed by Probe Software and published in 1993, the Super NES edition of Alien 3 diverges sharply from the timed stage runs of the Sega Genesis version. Players guide Ellen Ripley through sprawling interconnected corridors, checking computer terminals for objectives like welding breaches, rescuing inmates, and clearing Xenomorph nests.",
+  "story_pt": "Desenvolvido pela Probe Software e lançado em 1993, o Alien 3 de Super NES segue um caminho bem diferente das fases cronometradas do Mega Drive. O jogador conduz Ellen Ripley por corredores interconectados, consultando terminais para soldar escotilhas, resgatar prisioneiros e destruir ninhos de Xenomorfos.",
+  "trivia_en": "Unlike the Genesis and Amiga editions, the SNES version removes the strict level countdown timers, letting players explore at a survival-oriented pace.",
+  "trivia_pt": "Ao contrário das edições de Mega Drive e Amiga, a versão de SNES remove os cronômetros rígidos de fase, permitindo explorar com foco em sobrevivência.",
+  "x_to_y": [
+    {
+      "game": "Super Metroid",
+      "reason_en": "Shares interconnected alien corridors, atmospheric isolation, and heavy sci-fi tension.",
+      "reason_pt": "Compartilha corredores alienígenas interconectados, isolamento atmosférico e forte tensão sci-fi.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "The Terminator (SNES)",
+      "reason_en": "Another gritty early-90s 16-bit movie tie-in run-and-gun packed with heavy firepower.",
+      "reason_pt": "Outro jogo de tiro e ação 16-bit sombrio dos anos 90 baseado em cinema de ficção.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Alien 3",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

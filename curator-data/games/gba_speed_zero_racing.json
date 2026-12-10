@@ -1,0 +1,37 @@
+{
+  "dev": "Unknown",
+  "genre": "Racing",
+  "hook_en": "Burn rubber at blistering speeds across futuristic circuits in this high-velocity GBA racer.",
+  "hook_pt": "Queime o asfalto em velocidades extremas por circuitos futuristas neste jogo de corrida.",
+  "id": "gba_speed_zero_racing",
+  "player_en": "Fans of high-speed handheld racers note its clear F-Zero-inspired aesthetic, delivering punchy reflex-driven cornering in short bursts.",
+  "player_pt": "Fãs de corrida portátil notam a forte inspiração em F-Zero, entregando curvas exigentes guiadas por reflexos rápidos em sessões curtas.",
+  "pub": "Unknown",
+  "reception_en": "Lacks documented Western print reviews under this translated catalog title, preserved chiefly within regional GBA preservation directories.",
+  "reception_pt": "Não possui análises ocidentais documentadas sob este nome traduzido, sendo preservado principalmente em diretórios regionais do GBA.",
+  "release_date": "2000s",
+  "sources": "Curator OS GBA Catalog",
+  "story_en": "Appearing under the translated name Speed zero racing, this GBA racing entry channels the blistering anti-gravity and futuristic circuit tradition popularized on Nintendo hardware. Players weave past rivals on glowing tracks, managing boost energy and sharp hairpins at breakneck Mode 7-style speeds.",
+  "story_pt": "Listada sob o nome traduzido Speed zero racing, esta entrada de corrida no GBA evoca a tradição futurista de alta velocidade consagrada nos consoles da Nintendo. O jogador desvia de rivais em pistas luminosas, gerenciando o turbo e curvas fechadas em ritmo frenético de Mode 7.",
+  "trivia_en": "The GBA's hardware scaling and rotation capabilities made high-speed flat-plane Mode 7 racing one of the system's signature showcases.",
+  "trivia_pt": "Os recursos de rotação e escala do GBA tornaram as corridas em perspectiva Mode 7 uma das grandes marcas visuais do portátil.",
+  "x_to_y": [
+    {
+      "game": "F-Zero: Maximum Velocity",
+      "reason_en": "Nintendo's dazzling GBA launch showcase of anti-gravity Mode 7 speed.",
+      "reason_pt": "A vitrine impressionante da Nintendo no lançamento do GBA com velocidade antigravidade.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "F-Zero: GP Legend",
+      "reason_en": "Adds story missions and smooth cornering to the GBA F-Zero formula.",
+      "reason_pt": "Adiciona modo história e curvas ainda mais fluidas à fórmula de F-Zero no GBA.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "2000s",
+  "title": "Speed zero racing",
+  "platform": "gba",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

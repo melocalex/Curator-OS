@@ -1,0 +1,36 @@
+{
+  "dev": "Probe Entertainment",
+  "genre": "Action",
+  "hook_en": "Dash through classic Looney Tunes nightmares as Bugs Bunny in a late-90s pre-rendered Genesis romp.",
+  "hook_pt": "Corra por pesadelos clássicos dos Looney Tunes na pele do Pernalonga em um cartucho tardio de visuais 3D pré-renderizados.",
+  "id": "sega_bugs_bunny_in_double_trouble",
+  "player_en": "Looney Tunes fans enjoy its faithful cartoon references and lush pre-rendered backgrounds, though platform veterans note stiff jumping and unforgiving hazards.",
+  "player_pt": "Fãs de Looney Tunes curtem as referências fiéis aos desenhos clássicos e os cenários pré-renderizados, ainda que veteranos critiquem saltos rígidos e armadilhas punitivas.",
+  "pub": "Sega",
+  "reception_en": "Reviews in 1996 praised its Donkey Kong Country-inspired 3D-rendered visuals and varied cartoon scenarios, while critiquing uneven difficulty and sluggish controls.",
+  "reception_pt": "Análises de 1996 elogiaram os gráficos pré-renderizados inspirados em Donkey Kong Country e os cenários variados, mas criticaram o controle pesado e picos de dificuldade.",
+  "sources": "Libretro DB · Wikipedia (Bugs Bunny in Double Trouble)",
+  "story_en": "Released by Sega in 1996 for both the Genesis and Game Gear (developed by Probe Entertainment), Bugs Bunny in Double Trouble strands the wisecracking rabbit inside a nightmare machine created by Yosemite Sam and Elmer Fudd. Each stage recreates iconic Chuck Jones and Friz Freleng shorts—complete with Gossamer, Marvin the Martian, and Bully for Bugs bullfighting—using digitized pre-rendered 3D sprites. Arriving near the twilight of the 16-bit era, it relied heavily on Looney Tunes nostalgia and visual flair.",
+  "story_pt": "Lançado pela Sega em 1996 para Mega Drive e Game Gear (com desenvolvimento da Probe Entertainment), Bugs Bunny in Double Trouble prende o Pernalonga em uma máquina de pesadelos criada por Eufrazino e Hortelino. Cada fase recria curtas clássicos dos Looney Tunes — incluindo o monstro Gossamer, Marvin o Marciano e a tourada de Bully for Bugs — com sprites pré-renderizados em 3D. Chegando no crepúsculo dos 16 bits, o jogo apostou alto no carisma e no impacto visual.",
+  "trivia_en": "The Genesis version was one of the last licensed Looney Tunes cartridges ever released for Sega's 16-bit console.",
+  "trivia_pt": "Foi um dos últimos jogos licenciados dos Looney Tunes lançados para o Mega Drive na reta final do console.",
+  "x_to_y": [
+    {
+      "game": "Desert Demolition starring Road Runner and Wile E. Coyote",
+      "reason_en": "Delivers even tighter Looney Tunes cartoon slapstick and fast-paced Genesis platforming.",
+      "reason_pt": "Entrega humor pastelão dos Looney Tunes e plataforma ainda mais ágil no Mega Drive.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Vectorman",
+      "reason_en": "Showcases Sega's peak pre-rendered 3D-style sprite technology on the same Genesis hardware.",
+      "reason_pt": "Mostra o auge da tecnologia de sprites pré-renderizados em 3D no próprio hardware do Mega Drive.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1996",
+  "title": "Bugs Bunny in Double Trouble",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

@@ -1,0 +1,36 @@
+{
+  "dev": "Gamtec",
+  "genre": "Platform",
+  "hook_en": "Leap across unlicensed 16-bit jungles in Gamtec's cheeky Taiwanese take on classic barrel-tossing ape platformers.",
+  "hook_pt": "Salte por selvas não licenciadas de 16 bits na irreverente versão taiwanesa da Gamtec inspirada nos clássicos de macacos.",
+  "id": "sega_super_king_kong_99",
+  "player_en": "Collectors of unlicensed Mega Drive oddities enjoy its colorful pre-rendered style sprites and surreal bootleg charm.",
+  "player_pt": "Colecionadores de raridades piratas do Mega Drive se divertem com seus sprites pré-renderizados coloridos e o charme bizarro de clone taiwanês.",
+  "pub": "Gamtec",
+  "reception_en": "Never formally reviewed by mainstream 1990s press due to its unlicensed status, it remains a curious footnote in Taiwanese 16-bit history.",
+  "reception_pt": "Nunca avaliado pela imprensa tradicional dos anos 90 por ser não licenciado, permanece como curiosidade folclórica da produção 16 bits em Taiwan.",
+  "sources": "Libretro DB",
+  "story_en": "Created by Taiwanese developer Gamtec for the Sega Mega Drive without official Sega licensing, Super King Kong 99 borrows liberally from 16-bit ape platforming trends. Players guide a bulky primate through jungle, mine, and cavern stages, stomping enemies and grabbing bananas while chasing a kidnapped companion. Despite rough physics and repetitive enemy loops, it stands out as one of the era's more elaborate unlicensed Mega Drive originals.",
+  "story_pt": "Produzido pelo estúdio taiwanês Gamtec para o Mega Drive sem licença oficial da Sega, Super King Kong 99 bebe sem cerimônia na fonte dos grandes jogos de plataforma com símios dos anos 90. Você guia um primata parrudo por fases de selva, mina e caverna, esmagando inimigos e coletando bananas. Apesar da física áspera e fases repetitivas, destaca-se entre os títulos não licenciados mais elaborados do console.",
+  "trivia_en": "Gamtec became famous among retro collectors for producing full unlicensed Genesis cartridges—including Squirrel King and Super Donkey Kong 99—long after official support wound down.",
+  "trivia_pt": "A Gamtec ficou famosa entre colecionadores por fabricar cartuchos completos não licenciados para Mega Drive — incluindo Squirrel King e Super Donkey Kong 99 — mesmo no fim da vida do console.",
+  "x_to_y": [
+    {
+      "game": "Donkey Kong Country",
+      "reason_en": "The Rare 16-bit sensation whose pre-rendered jungle aesthetic inspired Gamtec's unlicensed tribute.",
+      "reason_pt": "O fenômeno de 16 bits da Rare cuja estética pré-renderizada inspirou diretamente o tributo não oficial da Gamtec.",
+      "type": "if_you_like"
+    },
+    {
+      "game": "Squirrel King",
+      "reason_en": "Another colorful unlicensed Mega Drive platformer crafted by Gamtec.",
+      "reason_pt": "Outro jogo de plataforma colorido e não licenciado de Mega Drive criado pela Gamtec.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "Unknown",
+  "title": "Super King Kong 99",
+  "platform": "sega",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}

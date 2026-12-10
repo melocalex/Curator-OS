@@ -1,0 +1,42 @@
+{
+  "dev": "Koei",
+  "genre": "Strategy",
+  "hook_en": "Command the Continental Army or British forces in Koei's deep, meticulous turn-based American Revolution wargame.",
+  "hook_pt": "Comande o Exército Continental ou as forças britânicas neste estratégico jogo de guerra em turnos da Koei sobre a Independência dos EUA.",
+  "id": "snes_liberty_or_death",
+  "player_en": "Grand-strategy fans admire the authentic Revolutionary War logistics, commander morale, and parliamentary politics rarely seen on consoles.",
+  "player_pt": "Fãs de grande estratégia admiram a logística fiel da Guerra de Independência, a moral dos comandantes e a política parlamentar raramente vista em consoles.",
+  "pub": "Koei",
+  "reception_en": "Strategy reviewers praised its historical depth and replayability, while casual console critics found its dense menus and slow pacing intimidating.",
+  "reception_pt": "Críticos de estratégia elogiaram a profundidade histórica e a rejogabilidade, enquanto parte da imprensa de consoles achou os menus densos e o ritmo lento.",
+  "sources": "Libretro DB · Wikipedia (Liberty or Death (video game))",
+  "story_en": "Part of Koei's Historical Simulation Series and released in North America in 1994, Liberty or Death recreates the American Revolutionary War across 16 military districts from 1775 to 1783. Players step into the boots of George Washington or British generals Thomas Gage and William Howe, balancing troop training, naval blockades, winter attrition, and political backing from Congress or Parliament. Every skirmish plays out on a hex-style tactical grid where terrain and supply lines decide victory.",
+  "story_pt": "Integrante da linha Historical Simulation Series da Koei e lançado no Ocidente em 1994, Liberty or Death recria a Guerra da Independência dos Estados Unidos em 16 distritos militares entre 1775 e 1783. Você assume o comando de George Washington ou dos generais britânicos Thomas Gage e William Howe, equilibrando treinamento, bloqueios navais, inverno rigoroso e apoio político. As batalhas acontecem em mapas táticos onde terreno e suprimentos definem o resultado.",
+  "trivia_en": "Despite tackling the American Revolution, Koei's Japanese release was titled Dokuritsu Sensō: Liberty or Death and arrived on PC-9801 before the SNES port.",
+  "trivia_pt": "Apesar do tema americano, o jogo foi desenvolvido no Japão com o título Dokuritsu Sensō: Liberty or Death e estreou no PC-9801 antes de chegar ao SNES.",
+  "x_to_y": [
+    {
+      "game": "Romance of the Three Kingdoms IV: Wall of Fire",
+      "reason_en": "Koei's flagship SNES grand strategy epic packed with diplomacy, sieges, and historical officers.",
+      "reason_pt": "O principal épico de estratégia histórica da Koei no SNES, repleto de diplomacia, cercos e generais.",
+      "type": "series"
+    },
+    {
+      "game": "Genghis Khan II: Clan of the Gray Wolf",
+      "reason_en": "Shares the same Koei historical war-room loop of supply lines, conquest, and turn-based hex battles.",
+      "reason_pt": "Compartilha a fórmula estratégica da Koei de conquistas, logística e batalhas em turnos.",
+      "type": "series"
+    },
+    {
+      "game": "Aerobiz Supersonic",
+      "reason_en": "Swaps cannons for airlines in another engrossing, menu-driven Koei SNES simulation.",
+      "reason_pt": "Troca os canhões por companhias aéreas em outra simulação envolvente da Koei no SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1994",
+  "title": "Liberty or Death",
+  "platform": "snes",
+  "players": "2",
+  "llm_model": "gemini-3-flash"
+}

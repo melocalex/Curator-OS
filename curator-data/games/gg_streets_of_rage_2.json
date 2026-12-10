@@ -1,0 +1,37 @@
+{
+  "dev": "Japan System House",
+  "genre": "Beat'em Up",
+  "hook_en": "Bigger sprites, blitz attacks, and Skate on rollerblades bring 16-bit brawler energy to the Game Gear.",
+  "hook_pt": "Sprites maiores, golpes blitz e Skate de patins trazem a energia dos brawlers de 16 bits ao Game Gear.",
+  "id": "gg_streets_of_rage_2",
+  "player_en": "Community favorites highlight the flashy special moves and tight boss fights, even though Max Thunder was cut from the handheld roster.",
+  "player_pt": "Fãs na comunidade destacam os golpes especiais vistosos e chefes intensos, mesmo com a ausência de Max Thunder no elenco portátil.",
+  "pub": "SEGA",
+  "reception_en": "Widely regarded as a showcase title for the Game Gear, applauded for squeezing the Genesis sequel's visual flair, weapon pickups, and aggressive pacing onto 8-bit silicon.",
+  "reception_pt": "Amplamente considerado um jogo vitrine do Game Gear, aplaudido por comprimir o estilo visual, as armas e o ritmo agressivo da sequência de Mega Drive em um portátil de 8 bits.",
+  "release_date": "1993",
+  "sources": "Libretro DB; Wikipedia (Streets of Rage 2)",
+  "story_en": "Developed by Japan System House and published by Sega in 1993, the Game Gear version of Streets of Rage 2 translates Ancient's landmark Genesis sequel to portable screens. Returning heroes Axel Stone and Blaze Fielding team up with newcomer Eddie \"Skate\" Hunter to rescue Adam from Mr. X's syndicate using signature blitz and defensive specials.",
+  "story_pt": "Desenvolvido pela Japan System House e publicado pela Sega em 1993, o Streets of Rage 2 de Game Gear traduz o marco de Mega Drive da Ancient para a tela portátil. Os heróis Axel Stone e Blaze Fielding se unem ao estreante Eddie \"Skate\" Hunter para resgatar Adam do sindicato de Mr. X usando golpes blitz e especiais defensivos.",
+  "trivia_en": "Because of cartridge memory limits on 8-bit hardware, powerhouse grappler Max Thunder was omitted from the Game Gear and Master System versions, leaving three playable fighters.",
+  "trivia_pt": "Por limitações de memória nos cartuchos de 8 bits, o lutador brutamontes Max Thunder ficou de fora das versões de Game Gear e Master System, deixando três personagens jogáveis.",
+  "x_to_y": [
+    {
+      "game": "Streets of Rage (Game Gear)",
+      "reason_en": "The original portable entry featuring Adam Hunter and classic 8-bit street-brawling stages.",
+      "reason_pt": "O primeiro capítulo portátil com Adam Hunter e fases clássicas de briga de rua em 8 bits.",
+      "type": "series"
+    },
+    {
+      "game": "Ninja Gaiden (Game Gear)",
+      "reason_en": "Fast, crisp side-scrolling combat on the Game Gear with sharp controls and stylish bosses.",
+      "reason_pt": "Combate lateral ágil e preciso no Game Gear, com controles afiados e chefes estilosos.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1993",
+  "title": "Streets of Rage 2",
+  "platform": "gg",
+  "players": "",
+  "llm_model": "gemini-3-flash"
+}

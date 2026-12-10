@@ -1,0 +1,37 @@
+{
+  "dev": "Imagineering",
+  "genre": "Platform / Action",
+  "hook_en": "Booby-trap the McCallister house, dodge the Wet Bandits, and stash valuables safely before Christmas morning arrives.",
+  "hook_pt": "Arme armadilhas pela casa dos McCallister, despiste os Bandidos Molhados e proteja os objetos de valor antes que o Natal chegue.",
+  "id": "snes_home_alone",
+  "player_en": "Nostalgic players fondly recall zipping down laundry chutes and battling giant basement spiders, even if the repetitive item-hauling loop feels quirky today.",
+  "player_pt": "Jogadores nostálgicos lembram com humor dos escorregadores de roupa e da aranha gigante no porão, mesmo com a repetição de carregar itens até o cofre.",
+  "pub": "THQ",
+  "reception_en": "Contemporary reviews were lukewarm, noting that while the SNES cartridge looked nicer than its NES cousin, the repetitive fetch-and-escape gameplay grew tiresome quickly.",
+  "reception_pt": "As análises da época foram mornas, apontando que o visual do SNES superava o do Nintendinho, mas a rotina repetitiva de buscar e guardar itens cansava rápido.",
+  "release_date": "1992",
+  "sources": "Libretro DB · Wikipedia (Home Alone (video game))",
+  "story_en": "Developed by Imagineering and published by THQ in 1992, the Super Nintendo version of Home Alone took a noticeably different approach from the NES and Genesis editions. Instead of simply surviving a timed siege, Kevin McCallister must gather his family's valuables scattered around the house and drop them down a laundry chute into a basement vault while fending off Harry and Marv. Culminating in bizarre subterranean boss fights, it remains a curious slice of early-90s licensed tie-in design.",
+  "story_pt": "Desenvolvido pela Imagineering e publicado pela THQ em 1992, Esqueceram de Mim no Super Nintendo seguiu um rumo diferente das versões de NES e Mega Drive. Em vez de apenas segurar a invasão por tempo limitado, Kevin McCallister precisa recolher objetos valiosos pela mansão e jogá-los pelo duto de roupas até o cofre do porão enquanto despista Harry e Marv. Culminando em chefes bizarros no subsolo, virou uma curiosidade clássica da era dos jogos licenciados.",
+  "trivia_en": "Unlike the movie's grounded slapstick, the SNES game sends Kevin into an underground cavern beneath the house to fight oversized spiders, bats, and rats.",
+  "trivia_pt": "Ao contrário do filme, o jogo do SNES faz Kevin descer a cavernas abaixo do porão para enfrentar aranhas, morcegos e ratos gigantes.",
+  "x_to_y": [
+    {
+      "game": "Home Alone 2: Lost in New York",
+      "reason_en": "Continues Kevin's 16-bit movie adventures across New York hotels and Central Park.",
+      "reason_pt": "Continua as aventuras 16-bit de Kevin pelos hotéis de Nova York e pelo Central Park.",
+      "type": "series"
+    },
+    {
+      "game": "The Simpsons: Bart's Nightmare",
+      "reason_en": "Shares Imagineering's quirky early-90s SNES licensed platforming style and steep difficulty.",
+      "reason_pt": "Compartilha o estilo peculiar e desafiador dos jogos licenciados da Imagineering no início do SNES.",
+      "type": "if_you_like"
+    }
+  ],
+  "year": "1992",
+  "title": "Home Alone",
+  "platform": "snes",
+  "players": "1",
+  "llm_model": "gemini-3-flash"
+}
