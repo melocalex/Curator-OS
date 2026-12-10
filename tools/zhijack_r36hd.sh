@@ -91,6 +91,34 @@ save_crash_bundle() {
     log_event "CRASH_SAVED file=$CFILE kind=$1 rc=$3 elapsed=${4}s target=$2"
 }
 
+record_playtime() {
+    # Args: $1=rom_path $2=elapsed_secs
+    [ -z "$1" ] && return
+    [ -z "$2" ] || [ "$2" -lt 5 ] && return
+    PT_FILE=/mnt/sdcard/frogui/curator/playtime.tsv
+    mkdir -p /mnt/sdcard/frogui/curator
+    ROM_BASE=$(basename "$1")
+    NOW_EP=$(date +%s 2>/dev/null || echo 0)
+    PREV_SECS=0
+    PREV_SESS=0
+    if [ -f "$PT_FILE" ]; then
+        OLD_LINE=$(awk -F'\t' -v k="$ROM_BASE" '$1==k {print $2" "$4; exit}' "$PT_FILE" 2>/dev/null)
+        if [ -n "$OLD_LINE" ]; then
+            PREV_SECS=$(echo "$OLD_LINE" | awk '{print $1}')
+            PREV_SESS=$(echo "$OLD_LINE" | awk '{print $2}')
+        fi
+    fi
+    case "$PREV_SECS" in ''|*[!0-9]*) PREV_SECS=0 ;; esac
+    case "$PREV_SESS" in ''|*[!0-9]*) PREV_SESS=0 ;; esac
+    NEW_SECS=$((PREV_SECS + $2))
+    NEW_SESS=$((PREV_SESS + 1))
+    {
+        printf '%s\t%s\t%s\t%s\n' "$ROM_BASE" "$NEW_SECS" "$NOW_EP" "$NEW_SESS"
+        [ -f "$PT_FILE" ] && awk -F'\t' -v k="$ROM_BASE" '$1!=k {print}' "$PT_FILE" 2>/dev/null
+    } > /tmp/playtime.tsv.tmp 2>/dev/null && mv /tmp/playtime.tsv.tmp "$PT_FILE" 2>/dev/null
+    log_event "PLAYTIME_SAVED rom=$ROM_BASE added=${2}s total=${NEW_SECS}s sessions=$NEW_SESS"
+}
+
 prune_24h_logs
 log_event "=== zhijack boot [r36sx / Curator OS v5.0] pid=$$ ==="
 log_event "RAM check: $(free -m 2>/dev/null | tr '\n' '; ')"
@@ -228,6 +256,21 @@ process_running() {
 
 ITER=0
 LAUNCH_PENDING=0
+
+# Optional OnionOS-style Boot-to-Last-Game (opt-in: auto_relaunch=1 in prefs.cfg)
+if grep -q '^auto_relaunch=1' /mnt/sdcard/frogui/curator/prefs.cfg 2>/dev/null && [ -s /mnt/sdcard/frogui/recent.txt ]; then
+    TOP_REC=$(head -n 1 /mnt/sdcard/frogui/recent.txt 2>/dev/null)
+    AR_CORE=$(printf '%s' "$TOP_REC" | cut -d'|' -f1)
+    AR_ROM=$(printf '%s' "$TOP_REC" | cut -d'|' -f3)
+    if [ -n "$AR_CORE" ] && [ -n "$AR_ROM" ] && [ -f "$AR_ROM" ]; then
+        if [ "$AR_CORE" = standalone ] || [ -f "$AR_CORE" ]; then
+            printf '%s\n%s\n' "$AR_CORE" "$AR_ROM" > "$LAUNCH"
+            LAUNCH_PENDING=1
+            log_event "AUTO_RESUME queued last game: core=$AR_CORE rom=$AR_ROM"
+        fi
+    fi
+fi
+
 while true; do
     ITER=$((ITER+1))
 
@@ -417,6 +460,7 @@ while true; do
                 log_event "game frontend returned a FrogUI launch request"
             fi
             log_event "GAME_EXIT pid=$GAME_PID rc=$GRC elapsed=${GAME_ELAPSED}s core=$(basename "$CORE_PATH") rom=$(basename "$ROM_PATH") free=$(free -m 2>/dev/null | awk '/Mem:/{print $4"MB"}')"
+            record_playtime "$ROM_PATH" "$GAME_ELAPSED"
             mkdir -p /mnt/sdcard/cubegm/logs
             tail -c 65536 /tmp/treefrog_ui.log > /mnt/sdcard/cubegm/logs/last_game.log 2>/dev/null
             if [ "$GRC" != 0 ] || [ "$GAME_ELAPSED" -lt 5 ]; then

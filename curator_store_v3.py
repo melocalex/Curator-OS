@@ -32,7 +32,7 @@ OUT_SD = SD / "frogui" / "curator"
 R565_SD = OUT_SD / "r565"
 BAKE_BIN = BASE / "build" / "bake_r565"
 
-PLAT_ORDER = ["snes", "sega", "gba", "gb", "SMS", "gg", "nes", "32x", "ngpc", "ports"]
+PLAT_ORDER = ["snes", "sega", "gba", "gb", "SMS", "gg", "nes", "32x", "ngpc", "ps1", "arcade", "ports"]
 PLAT_CANON = {
     "snes": "snes", "sfc": "snes",
     "sega": "sega", "md": "sega", "genesis": "sega", "megadrive": "sega",
@@ -43,6 +43,8 @@ PLAT_CANON = {
     "nes": "nes", "fc": "nes",
     "32x": "32x", "sega32x": "32x",
     "ngpc": "ngpc", "ngp": "ngpc",
+    "ps1": "ps1", "psx": "ps1", "ps1r": "ps1", "qpsx": "ps1",
+    "arcade": "arcade", "cps1": "arcade", "cps2": "arcade", "cps3": "arcade", "neogeo": "arcade", "fba": "arcade", "mame": "arcade",
     "ports": "ports",
 }
 PLAT_IDX = {p: i for i, p in enumerate(PLAT_ORDER)}
@@ -639,17 +641,18 @@ def main() -> None:
     gal_dups_removed = 0
     for gi, gl in raw_gal_by_idx.items():
         cov_ahash = bake_res.get(cov_card_dst.get(gi, ""), ("", 0, 0, ""))[3]
-        seen_hashes: list[str] = [cov_ahash] if cov_ahash else []
+        seen_hashes: list[str] = [cov_ahash] if (cov_ahash and cov_ahash != "0000000000000000") else []
         kept = []
         for item in gl:
             br = bake_res.get(item["gf_fs"])
             if not br or br[0] not in ("OK", "SKIP"):
                 continue
             ah = br[3]
-            if any(hamming64(ah, prev) <= 5 for prev in seen_hashes):
+            if ah and ah != "0000000000000000" and any(hamming64(ah, prev) <= 5 for prev in seen_hashes):
                 gal_dups_removed += 1
                 continue
-            seen_hashes.append(ah)
+            if ah and ah != "0000000000000000":
+                seen_hashes.append(ah)
             kept.append(item)
         if kept:
             verified_gal_by_idx[gi] = kept

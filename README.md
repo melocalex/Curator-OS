@@ -2,14 +2,14 @@
 
 <img src="docs/screenshots/00_boot_splash.png" alt="Curator OS Atomic R36HD+ Boot Splash" width="520" />
 
-# Curator OS v5.0 & R36HD Studio
+# Curator OS v5.1 & R36HD Studio
 
 **A warm, contemporary, controller-first gaming library, animated franchise showcase & interactive museum — engineered from scratch in C99 for MIPS32r2 retro handhelds (`640×480`) with complete English & Português (Brasil) parity.**
 
-![Version](https://img.shields.io/badge/Curator%20OS-v5.0-0b6b62?style=flat-square)
+![Version](https://img.shields.io/badge/Curator%20OS-v5.1-0b6b62?style=flat-square)
 ![Platform](https://img.shields.io/badge/Hardware-HiChip%20HC16xx%20MIPS32r2-6366f1?style=flat-square)
-![RAM](https://img.shields.io/badge/Own%20RAM-1.75%E2%80%932.31%20MiB%20(6%2C125%20Games)-246343?style=flat-square)
-![Consoles](https://img.shields.io/badge/Consoles-9%20Systems%20%2B%20Pixel--Art%20Pads-8a3d00?style=flat-square)
+![RAM](https://img.shields.io/badge/Own%20RAM-1.71%E2%80%932.31%20MiB%20(6%2C120%20Games)-246343?style=flat-square)
+![Consoles](https://img.shields.io/badge/Consoles-11%20Systems%20%2B%20Pixel--Art%20Pads-8a3d00?style=flat-square)
 ![Series](https://img.shields.io/badge/Discover%20Series-96%20Animated%20Themes-b3263e?style=flat-square)
 ![Logging](https://img.shields.io/badge/Diagnostics-24h%20Rotating%20SD%20Logger-192332?style=flat-square)
 
@@ -21,18 +21,17 @@
 
 ---
 
-## What's New in Curator OS v5.0
+## What's New in Curator OS v5.1
 
-- **9 Consoles with Handcrafted Pixel-Art Controllers & Dual-Cover Mosaics:** Super Nintendo, Mega Drive / Genesis, Game Boy Advance, Game Boy & Color, Master System, Game Gear, **Nintendo (NES)**, **Sega 32X**, and **Neo Geo Pocket Color** — each with a fast **`[Classics]`** filter + curated **`[Essentials]`** collection right in the console toolbar.
+- **Real Hardware Playtime, True Save Resume & In-OS Utilities:**
+  - `zhijack.sh` records real gameplay duration into `/frogui/curator/playtime.tsv`, powering real hours/minutes played and the new **Gaming Journal & Stats** modal.
+  - On-demand detection of `/cubegm/states/` and `/cubegm/saves/` flips **Play → Continue** honestly with save timestamps — plus an opt-in **"Boot straight to last game"** OnionOS toggle in Settings.
+  - **Never pull the SD card just to tweak basics:** Built-in **Offline Clock Set** (`/cubegm/time_save.txt`), **On-Device 24h Health & Crash Log Viewer**, and **USB Transfer Mode** (`usb_mode.sh`) right inside Settings.
+- **Warm Procedural Lobby Music + TV / 2-Player Mini-HDMI Night:** Upgraded the zero-alloc integer-LUT audio engine in `curator_audio.h` with a calm stereo Rhodes/electric-piano ambient lobby theme (3DS/Wii-Shop warmth, `< 1%` MIPS CPU), plus a dedicated **"TV / 2-Player Night (Mini-HDMI)"** shelf prioritizing classic co-op & fighters.
+- **Instant `O(1)` Museum Acervo & PS1 / Arcade Readiness:** Eliminated the 6,120-game `qsort` when entering Museum Acervo (pre-sorted in `CDB3` for `0 ms` open on single-core MIPS32), and added **PlayStation 1 (`ps1`)** and **Arcade (`cps1`/`cps2`/`neogeo`)** support with handcrafted pixel-art PS1 & Fight Stick controllers alongside all 9 active consoles.
 - **96 Animated "Discover Series" Worlds + `[R2]` Instant Discovery:** Bespoke 60 FPS pixel-art animated scenes (Castlevania's vampire castle & flying bats, Mega Man firing charge shots, Super Mario jumping under `?` blocks, Zelda's Triforce, Sonic loops, and more) reachable anytime from the bottom-right **`[R2] Discover ...`** pill.
-- **Full-Library 4-Mode Museum (100% Coverage Invariant):**
-  1. **Collection (`Acervo`)** — every single game in your library is browsable by cover and console (`set(library_ids) == set(museum_acervo_ids)`, zero missing titles).
-  2. **Dynamic Timeline (`Linha do tempo`)** — spans **all real release years** present in your library (e.g., 1983 Famicom/NES through modern homebrew) plus an honest *Undated* shelf, paginated with no 16-game cap.
-  3. **Pathways (`Percursos`)** — explore by Series, Studio, Genre, or Platform.
-  4. **Exhibitions (`Exposições`)** — 25 curated bilingual narratives (including Brazilian cartridge rental & Tec Toy history) with platform-qualified game links and dual-cover mosaics.
-- **On-Demand `CDB3` Storage & Pre-Baked `.r565` Pipeline (~15× Lower RAM):** Replaced the legacy resident `CuratorGame[]` mega-array with a **`0.80 MiB`** compact resident index + on-disk lazy dossiers + **`12,301` pre-sized native RGB565 (`.r565`) variants** — delivering **`0` runtime PNG decodes**, **`0` file I/O inside `render_*()`**, and **`0` layout rebuilds** while scrolling long articles.
-- **Virtualized Deep Game Dossiers, Verified Galleries & Honest Press Reviews:** Unlimited UTF-8 typed-block reading with preserved reading anchor, 4-image verified galleries with 64-bit perceptual aHash deduplication + full-screen Lightbox, and real attributed historical reviews (*Famitsu*, *EGM*, etc.) with zero fabricated community quotes.
-- **24-Hour Rotating Hardware, App & Gameplay Logger:** Continuous automatic diagnostics on the SD card (`curator_log.h` + `zhijack_r36hd.sh` + `tools/collect_logs.py`) capturing boot RAM, every game/app launch, missing cores/ROMs, instant crashes (`dmesg` + stderr), and 30s gameplay heartbeats with automatic **24-hour retention**.
+- **Expanded Flagship Deep Dossiers, 400+ Verified Classics Galleries & Clean EN/PT-BR Catalog:** Cleaned 85 noisy Wikipedia list/disambiguation blurbs, removed 5 stray `(Ja)`-only ROMs, rescued missing iconic covers (*Super Mario Land 1 & 2*), expanded verified Libretro screenshot galleries across **400+ Classics**, and authored **30+ deep 400–600 word bilingual dossiers** with verified historical magazine reviews (*Famitsu*, *EGM*, *Mean Machines*, *IGN*).
+- **24-Hour Rotating Hardware, App & Gameplay Logger:** Continuous USB-safe diagnostics on SD (`curator_log.h` + `zhijack_r36hd.sh` + `tools/collect_logs.py`) capturing boot RAM, every game/app launch, missing cores/ROMs, instant crashes (`dmesg` + stderr), and 30s gameplay heartbeats with automatic **24-hour retention**.
 
 ---
 
@@ -68,6 +67,11 @@ Every screenshot below is captured **1:1 at native `640×480` RGB565** directly 
 | Attributed Historical Press Reviews (No Fake Quotes) | Live RAM & 24h Diagnostic Log Readout in Settings | Adaptive Cover + Scene & Quick Switcher (`L2`) |
 | :---: | :---: | :---: |
 | ![Chrono Honest Opinions](docs/screenshots/v5_08_chrono_opinions.png) | ![Settings RAM & Logs](docs/screenshots/v5_10_settings.png) | ![Quick Switcher](docs/screenshots/v2_16_quick_switcher.png) |
+
+### In-OS Hardware Utilities (Gaming Journal, Offline Clock & 24h On-Device Log Viewer)
+| Personal Gaming Journal & Playtime Stats | Offline Clock Set (`/cubegm/time_save.txt`) | On-Device 24h Health & Crash Log Viewer |
+| :---: | :---: | :---: |
+| ![Gaming Journal](docs/screenshots/v5_12_gaming_journal_stats.png) | ![Clock Set](docs/screenshots/v5_13_clock_set_modal.png) | ![Health Logs 24h](docs/screenshots/v5_14_health_logs_24h.png) |
 
 ---
 

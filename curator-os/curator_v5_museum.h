@@ -79,7 +79,8 @@ static int tl_year_nth_game(int yi, int nth) {
     return -1;
 }
 
-/* Rebuild Acervo (100% of library when g_acervo_plat_filter == 0!) into g_list_idx */
+/* Rebuild Acervo (100% of library when g_acervo_plat_filter == 0!) into g_list_idx
+ * O(N) linear scan with ZERO qsort — CDB3 already stores games pre-sorted by sort_title! */
 static void rebuild_acervo_list(void) {
     int n = gm_count();
     g_list_count = 0;
@@ -87,8 +88,6 @@ static void rebuild_acervo_list(void) {
         if (g_acervo_plat_filter > 0 && gm_plat_idx(i) != g_acervo_plat_filter - 1) continue;
         g_list_idx[g_list_count++] = i;
     }
-    g_sort_cmp_mode = 0;
-    if (g_list_count > 1) qsort(g_list_idx, (size_t)g_list_count, sizeof(int), cmp_game_idx);
     if (g_st.sel >= g_list_count) g_st.sel = g_list_count > 0 ? g_list_count - 1 : 0;
     g_list_dirty = 0;
 }

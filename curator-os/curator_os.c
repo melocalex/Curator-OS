@@ -972,6 +972,7 @@ static void render_collection(const CuratorPalette *P) {
 
 #include "curator_v5_details.h"
 #include "curator_v5_museum.h"
+#include "curator_utils_ui.h"
 
 /* ---- SCREEN 8: SEARCH (Full 6,125+ Catalog Instant Resident Index Search!) ---- */
 static const char *const KBD_ROWS[4] = {
@@ -1034,8 +1035,8 @@ static void render_search(const CuratorPalette *P) {
     render_footer(P, T(STR_CONFIRM), g_search_kbd_focus ? T(STR_NAV_LIBRARY) : T(STR_GAME_DETAILS), T(STR_CLEAR_SEARCH), T(STR_BACK));
 }
 
-/* ---- SCREEN 9: SETTINGS (with Live Instrumented RAM Readout!) ---- */
-#define SETTINGS_COUNT 14
+/* ---- SCREEN 9: SETTINGS (with Live RAM, 24h Logs & In-OS Hardware Utilities!) ---- */
+#define SETTINGS_COUNT 19
 
 static void render_settings(const CuratorPalette *P) {
     int large = g_prefs.text_large;
@@ -1054,18 +1055,24 @@ static void render_settings(const CuratorPalette *P) {
     int iw = typo_measure(TYPE_BADGE, info);
     draw_role_text(g_fb, C_W - 18 - iw, 58, iw + 4, info, P->text2, TYPE_BADGE);
 
+    int pt = (g_prefs.language == LANG_PT);
     const StrId acc_names[ACCENT_COUNT] = { STR_ACCENT_TEAL, STR_ACCENT_PURPLE, STR_ACCENT_SFC, STR_ACCENT_MEGA, STR_ACCENT_DMG };
     const char *labels[SETTINGS_COUNT] = {
         T(STR_APPEARANCE), T(STR_ACCENT_THEME), T(STR_SCHEDULE), T(STR_LANGUAGE),
         T(STR_HIGH_CONTRAST), T(STR_TEXT_SIZE), T(STR_DENSITY), T(STR_BACKGROUNDS),
         T(STR_REDUCE_MOTION), T(STR_UI_SOUNDS), T(STR_AMBIENT_MUSIC), T(STR_SWAP_AB),
+        pt ? "Retomar último jogo ao ligar" : "Boot straight to last game",
+        pt ? "Diário Gamer & Estatísticas"  : "Gaming Journal & Stats",
+        pt ? "Ajustar Relógio Offline"      : "Set Offline Clock",
+        pt ? "Saúde & Logs (Últimas 24h)"   : "Health & Crash Logs (24h)",
+        pt ? "Modo Transferência USB (PC)"  : "USB Transfer Mode (PC)",
         T(STR_CLEAR_ART_CACHE), T(STR_POWER_SHUTDOWN)
     };
     char vals[SETTINGS_COUNT][64];
     snprintf(vals[0], sizeof(vals[0]), "%s", g_prefs.appearance == APPEAR_DAY ? T(STR_DAY) : g_prefs.appearance == APPEAR_NIGHT ? T(STR_NIGHT) : T(STR_AUTOMATIC));
     snprintf(vals[1], sizeof(vals[1]), "%s", T(acc_names[g_prefs.accent_theme % ACCENT_COUNT]));
     snprintf(vals[2], sizeof(vals[2]), "%02d:00 – %02d:00", g_prefs.auto_day_start, g_prefs.auto_night_start);
-    snprintf(vals[3], sizeof(vals[3]), "%s", g_prefs.language == LANG_PT ? T(STR_LANG_NAME_PT) : T(STR_LANG_NAME_EN));
+    snprintf(vals[3], sizeof(vals[3]), "%s", pt ? T(STR_LANG_NAME_PT) : T(STR_LANG_NAME_EN));
     snprintf(vals[4], sizeof(vals[4]), "%s", g_prefs.high_contrast ? T(STR_ON) : T(STR_OFF));
     snprintf(vals[5], sizeof(vals[5]), "%s", g_prefs.text_large ? T(STR_LARGE) : T(STR_STANDARD));
     snprintf(vals[6], sizeof(vals[6]), "%s", g_prefs.density_compact ? T(STR_COMPACT) : T(STR_STANDARD));
@@ -1074,8 +1081,13 @@ static void render_settings(const CuratorPalette *P) {
     snprintf(vals[9], sizeof(vals[9]), "%s", g_prefs.ui_sounds ? T(STR_QUIET) : T(STR_OFF));
     snprintf(vals[10], sizeof(vals[10]), "%s", g_prefs.ambient_music ? T(STR_ON) : T(STR_OFF));
     snprintf(vals[11], sizeof(vals[11]), "%s", g_prefs.swap_ab ? "B = OK / A = Back" : "A = OK / B = Back");
-    snprintf(vals[12], sizeof(vals[12]), ">");
-    snprintf(vals[13], sizeof(vals[13]), ">");
+    snprintf(vals[12], sizeof(vals[12]), "%s", g_prefs.auto_relaunch ? T(STR_ON) : T(STR_OFF));
+    snprintf(vals[13], sizeof(vals[13]), "%s", pt ? "Abrir >" : "Open >");
+    snprintf(vals[14], sizeof(vals[14]), "%s", pt ? "Ajustar >" : "Set >");
+    snprintf(vals[15], sizeof(vals[15]), "%d %s >", log_files, pt ? "arq." : "files");
+    snprintf(vals[16], sizeof(vals[16]), "USB >");
+    snprintf(vals[17], sizeof(vals[17]), ">");
+    snprintf(vals[18], sizeof(vals[18]), ">");
 
     int by = 86, bh = C_H - 38 - by, row_h = large ? 42 : 36;
     int vis = bh / (row_h + 4); if (vis < 1) vis = 1;
@@ -1227,6 +1239,7 @@ static void act_open_series(int si) {
 
 static void act_open_details_tab(int gi, int tab) {
     if (gi < 0 || gi >= gm_count()) return;
+    gm_probe_save_state(gi, NULL, 0);
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
     nav_push(SCR_DETAILS, gi);
     g_st.sub_tab = tab;
@@ -1292,12 +1305,36 @@ static void act_apply_setting(int idx, int dir) {
         case 9: g_prefs.ui_sounds = !g_prefs.ui_sounds; break;
         case 10: g_prefs.ambient_music = !g_prefs.ambient_music; break;
         case 11: g_prefs.swap_ab = !g_prefs.swap_ab; break;
-        case 12: res_clear_all(); show_toast(T(STR_CACHE_CLEARED)); break;
-        case 13: {
-            char lf[512];
+        case 12: g_prefs.auto_relaunch = !g_prefs.auto_relaunch; break;
+        case 13: g_stats_modal_open = 1; break;
+        case 14: util_open_clock_modal(); break;
+        case 15: util_open_logs_modal(); break;
+        case 16: {
+            char lf[512], ltmp[520];
             snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
-            FILE *f = fopen(lf, "w");
-            if (f) { fprintf(f, "builtin\n%s/cubegm/shutdown.sh\n", SD_ROOT); fclose(f); }
+            snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
+            FILE *f = fopen(ltmp, "w");
+            if (f) {
+                fprintf(f, "standalone\n/mnt/sdcard/cubegm/usb_mode.sh\n");
+                fflush(f); fsync(fileno(f)); fclose(f);
+                rename(ltmp, lf);
+            }
+            clog_write("INFO", "UTIL_LAUNCH usb_mode.sh");
+            if (env_cb) env_cb(RETRO_ENVIRONMENT_SHUTDOWN, NULL);
+            break;
+        }
+        case 17: res_clear_all(); show_toast(T(STR_CACHE_CLEARED)); break;
+        case 18: {
+            char lf[512], ltmp[520];
+            snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
+            snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
+            FILE *f = fopen(ltmp, "w");
+            if (f) {
+                fprintf(f, "standalone\n/mnt/sdcard/cubegm/shutdown.sh\n");
+                fflush(f); fsync(fileno(f)); fclose(f);
+                rename(ltmp, lf);
+            }
+            clog_write("INFO", "UTIL_LAUNCH shutdown.sh");
             if (env_cb) env_cb(RETRO_ENVIRONMENT_SHUTDOWN, NULL);
             break;
         }
@@ -1322,6 +1359,34 @@ static void handle_input(void) {
             g_lightbox_idx = (g_lightbox_idx + gcnt - 1) % gcnt; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         } else if (input_repeat(FROG_BTN_RIGHT) && gcnt > 1) {
             g_lightbox_idx = (g_lightbox_idx + 1) % gcnt; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        }
+        return;
+    }
+
+    /* 0a. In-OS Hardware Utility Modals (Clock / 24h Logs / Gaming Journal Stats) */
+    if (g_stats_modal_open) {
+        if (btn_back_pressed() || btn_confirm_pressed()) { g_stats_modal_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
+        return;
+    }
+    if (g_logs_modal_open) {
+        if (btn_back_pressed()) { g_logs_modal_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
+        else if (input_repeat(FROG_BTN_UP) && g_log_scroll > 0) g_log_scroll--;
+        else if (input_repeat(FROG_BTN_DOWN)) g_log_scroll++;
+        return;
+    }
+    if (g_clock_modal_open) {
+        if (btn_back_pressed()) { g_clock_modal_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
+        else if (btn_confirm_pressed()) { util_save_clock(); curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); }
+        else if (input_repeat(FROG_BTN_LEFT))  { g_clk_field = (g_clk_field + 4) % 5; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_repeat(FROG_BTN_RIGHT)) { g_clk_field = (g_clk_field + 1) % 5; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_repeat(FROG_BTN_UP) || input_repeat(FROG_BTN_DOWN)) {
+            int delta = input_repeat(FROG_BTN_UP) ? 1 : -1;
+            if      (g_clk_field == 0) { g_clk_y += delta;  if (g_clk_y < 2024) g_clk_y = 2035; if (g_clk_y > 2035) g_clk_y = 2024; }
+            else if (g_clk_field == 1) { g_clk_mo = ((g_clk_mo - 1 + delta + 12) % 12) + 1; }
+            else if (g_clk_field == 2) { g_clk_d  = ((g_clk_d  - 1 + delta + 31) % 31) + 1; }
+            else if (g_clk_field == 3) { g_clk_h  = (g_clk_h  + delta + 24) % 24; }
+            else                       { g_clk_mi = (g_clk_mi + delta + 60) % 60; }
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         }
         return;
     }
@@ -1873,6 +1938,9 @@ void retro_run(void) {
     if (g_switcher_open)      render_switcher_modal(P);
     if (g_error_modal)        render_error_modal(P);
     if (g_lightbox_open)      render_lightbox(P);
+    if (g_stats_modal_open)   render_stats_modal(P);
+    if (g_clock_modal_open)   render_clock_modal(P);
+    if (g_logs_modal_open)    render_logs_modal(P);
 
     if (g_toast_frames > 0) {
         g_toast_frames--;
@@ -1896,6 +1964,7 @@ int curator_handle_click(int x, int y) {
             case HIT_NONE: return 1;
             case HIT_MODAL_CLOSE:
                 g_letter_picker_open = g_year_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = 0;
+                g_stats_modal_open = g_clock_modal_open = g_logs_modal_open = 0;
                 res_slot_free(&g_res.lightbox, &g_res.mem_lightbox_bytes);
                 curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return 1;
             case HIT_TOP_TAB: nav_switch_top_tab(h->a); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
@@ -2052,6 +2121,12 @@ int curator_qa_layout_rebuilds(void)   { return (int)g_art_layout.rebuilds; }
 void curator_qa_open_series(int si)    { act_open_series(si); }
 void curator_qa_open_exhibit(int ei)   { act_open_exhibit(ei); }
 void curator_qa_open_lightbox(int gi, int idx) { open_gallery_lightbox(gi, idx); }
+void curator_qa_open_modal(int which) {
+    g_stats_modal_open = g_clock_modal_open = g_logs_modal_open = 0;
+    if (which == 1) g_stats_modal_open = 1;
+    else if (which == 2) util_open_clock_modal();
+    else if (which == 3) util_open_logs_modal();
+}
 void curator_qa_set_filter(int f)      { g_st.filter_mode = f; g_list_dirty = 1; rebuild_current_list(); }
 void curator_qa_set_details_scroll(int px, int zone) { g_details_scroll_px = px; g_st.focus_zone = zone; }
 int curator_qa_details_scroll(void)    { return g_details_scroll_px; }

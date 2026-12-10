@@ -1,10 +1,9 @@
 /*
- * curator_audio.h — Quiet Optional Interface Sounds & Optional Ambient Music
+ * curator_audio.h — Quiet Optional Interface Sounds & Warm Procedural Lobby Music
  *
- * Per Section 16:
- * - Small, restrained family of confirm, back, and error sounds (no loud scroll ticks).
- * - Ambient background music is OFF by default and independently toggleable.
- * - Precomputed 256-entry sine LUT -> zero sinf() in the 44.1 kHz inner loop (<1% MIPS CPU).
+ * - Small, restrained family of confirm, back, and error sounds.
+ * - Warm stereo Rhodes-style ambient lobby music (3DS/Wii-Shop-inspired) synthesized
+ *   purely with a 256-entry integer sine LUT — zero sinf() in the 44.1 kHz loop (<1% MIPS CPU).
  */
 #ifndef CURATOR_AUDIO_H
 #define CURATOR_AUDIO_H
@@ -28,6 +27,7 @@ static int      g_cs_lut_ok = 0;
 static int      g_cs_sfx = CSFX_NONE;
 static uint32_t g_cs_pos = 0, g_cs_len = 0, g_cs_p1 = 0;
 static uint32_t g_cs_bgm_ph[4] = {0};
+static uint32_t g_cs_bgm_mel_ph = 0;
 static uint32_t g_cs_bgm_t = 0;
 
 static void curator_audio_init(void) {
@@ -54,11 +54,20 @@ static void curator_sfx(int sfx, int enabled) {
     }
 }
 
+/* Warm nostalgic 4-bar chord bed: Cmaj9 -> Am9 -> Fmaj7 -> G6/9 */
 static const uint32_t g_cs_chords[4][4] = {
-    { CS_HZ(130.81), CS_HZ(196.00), CS_HZ(246.94), CS_HZ(293.66) },
-    { CS_HZ(110.00), CS_HZ(164.81), CS_HZ(196.00), CS_HZ(246.94) },
-    { CS_HZ( 87.31), CS_HZ(130.81), CS_HZ(164.81), CS_HZ(196.00) },
-    { CS_HZ( 98.00), CS_HZ(146.83), CS_HZ(164.81), CS_HZ(220.00) },
+    { CS_HZ(130.81), CS_HZ(196.00), CS_HZ(246.94), CS_HZ(293.66) }, /* Cmaj9 */
+    { CS_HZ(110.00), CS_HZ(164.81), CS_HZ(196.00), CS_HZ(246.94) }, /* Am9   */
+    { CS_HZ( 87.31), CS_HZ(130.81), CS_HZ(164.81), CS_HZ(220.00) }, /* Fmaj7 */
+    { CS_HZ( 98.00), CS_HZ(146.83), CS_HZ(164.81), CS_HZ(220.00) }, /* G6/9  */
+};
+
+/* Delicate pentatonic electric-piano lobby motif (16 steps, 0 = gentle rest) */
+static const uint32_t g_cs_melody[16] = {
+    CS_HZ(523.25), CS_HZ(659.25), CS_HZ(783.99), 0,
+    CS_HZ(659.25), CS_HZ(587.33), CS_HZ(523.25), 0,
+    CS_HZ(440.00), CS_HZ(523.25), CS_HZ(659.25), CS_HZ(587.33),
+    CS_HZ(523.25), 0,             CS_HZ(392.00), 0,
 };
 
 static void curator_audio_step(int sfx_on, int bgm_on,
@@ -70,7 +79,8 @@ static void curator_audio_step(int sfx_on, int bgm_on,
 
     static int16_t buf[735 * 2];
     const int frames = 735;
-    const uint32_t CHORD_LEN = 220500;
+    const uint32_t CHORD_LEN = 176400; /* 4.0 sec per chord */
+    const uint32_t STEP_LEN  = 44100;  /* 1.0 sec gentle arpeggio/bell step */
 
     for (int i = 0; i < frames; i++) {
         int32_t l = 0, r = 0;
@@ -79,15 +89,35 @@ static void curator_audio_step(int sfx_on, int bgm_on,
             uint32_t ci = (t / CHORD_LEN) & 3;
             uint32_t cp = t % CHORD_LEN;
             int32_t env = 256;
-            if (cp < 18000) env = (int32_t)(cp * 256 / 18000);
-            else if (cp > CHORD_LEN - 18000) env = (int32_t)((CHORD_LEN - cp) * 256 / 18000);
-            int32_t pad = 0;
+            if (cp < 20000) env = (int32_t)(cp * 256 / 20000);
+            else if (cp > CHORD_LEN - 20000) env = (int32_t)((CHORD_LEN - cp) * 256 / 20000);
+
+            /* Warm stereo pad (slight L/R shimmer) */
+            int32_t pad_l = 0, pad_r = 0;
             for (int v = 0; v < 4; v++) {
                 g_cs_bgm_ph[v] += g_cs_chords[ci][v];
-                pad += cs_sin(g_cs_bgm_ph[v]) >> 3;
+                int32_t w = cs_sin(g_cs_bgm_ph[v]) >> 3;
+                if (v & 1) { pad_l += w; pad_r += (w * 7) >> 3; }
+                else       { pad_r += w; pad_l += (w * 7) >> 3; }
             }
-            int32_t s = (pad * env) >> 12;
-            l += s; r += s;
+            l += (pad_l * env) >> 12;
+            r += (pad_r * env) >> 12;
+
+            /* Gentle Rhodes bell melody voice (fundamental + 2nd harmonic tint) */
+            uint32_t mi = (t / STEP_LEN) & 15;
+            uint32_t mp = t % STEP_LEN;
+            uint32_t mfreq = g_cs_melody[mi];
+            if (mfreq > 0 && mp < 36000) {
+                g_cs_bgm_mel_ph += mfreq;
+                int32_t menv = (mp < 600) ? (int32_t)(mp * 256 / 600)
+                                          : (int32_t)((36000 - mp) * 256 / 35400);
+                menv = (menv * menv) >> 8; /* Smooth exponential Rhodes decay */
+                int32_t bell = cs_sin(g_cs_bgm_mel_ph) + (cs_sin(g_cs_bgm_mel_ph << 1) >> 2);
+                int32_t ms = (bell * menv) >> 13;
+                /* Subtle L/R bounce per note */
+                if (mi & 1) { l += ms; r += (ms * 3) >> 2; }
+                else        { r += ms; l += (ms * 3) >> 2; }
+            }
         }
         if (sfx_on && g_cs_sfx != CSFX_NONE && g_cs_pos < g_cs_len) {
             uint32_t p = g_cs_pos++;

@@ -239,7 +239,10 @@ static void build_home_feed(void) {
     int large = g_prefs.text_large;
 
     int hero_gi = find_hero_game();
-    if (hero_gi >= 0) used[ucnt++] = hero_gi;
+    if (hero_gi >= 0) {
+        used[ucnt++] = hero_gi;
+        gm_probe_save_state(hero_gi, g_hero_save_label, sizeof(g_hero_save_label));
+    }
 
     /* ROW 0: Dominant Last-Played Hero */
     {
@@ -397,16 +400,18 @@ static void build_home_feed(void) {
         }
     }
 
-    /* ROW 8: Play Together (2P / Couch Co-op) */
+    /* ROW 8: TV / 2-Player Couch Night (Mini-HDMI + OTG USB Controller — prioritizes 2P Classics!) */
     if (g_home_row_cnt < HOME_MAX_ROWS) {
         HomeRow r;
         memset(&r, 0, sizeof(r));
         r.kind = HROW_GAME_SHELF;
         r.height = large ? 176 : 164;
-        snprintf(r.title_en, sizeof(r.title_en), "%s", STR_EN[STR_PLAY_TOGETHER]);
-        snprintf(r.title_pt, sizeof(r.title_pt), "%s", STR_PT[STR_PLAY_TOGETHER]);
-        for (int i = 0; i < n && r.count < 10; i++) {
-            if (gm_avail(i) && gm_has_cover(i) && gm_is_2p(i) && !home_is_dup(i, used, ucnt)) {
+        snprintf(r.title_en, sizeof(r.title_en), "TV / 2-Player Night (Mini-HDMI)");
+        snprintf(r.title_pt, sizeof(r.title_pt), "Noite a Dois · TV (Mini-HDMI)");
+        for (int pass = 0; pass < 2 && r.count < 10; pass++) {
+            for (int i = 0; i < n && r.count < 10; i++) {
+                if (!gm_avail(i) || !gm_has_cover(i) || !gm_is_2p(i) || home_is_dup(i, used, ucnt)) continue;
+                if (pass == 0 && !(gm_is_classic(i) || gm_is_masterpiece(i))) continue;
                 r.items[r.count] = i;
                 snprintf(r.sub[r.count], sizeof(r.sub[0]), "2P · %s", gm_plat_name(i));
                 r.count++;
@@ -533,9 +538,14 @@ static void render_home(const CuratorPalette *P) {
             draw_role_text(g_fb, rx, y + 33, rw, gm_title(gi), P->text, TYPE_SECTION);
 
             char meta[160];
-            if (gm_playtime(gi) > 0) {
+            if (gm_playtime(gi) > 0 && gm_has_savestate(gi) && g_hero_save_label[0]) {
+                char pt[40]; i18n_fmt_playtime(gm_playtime(gi), pt, sizeof(pt));
+                snprintf(meta, sizeof(meta), "%s · %s · %s", gm_active_edition(gi, hd), pt, g_hero_save_label);
+            } else if (gm_playtime(gi) > 0) {
                 char pt[40]; i18n_fmt_playtime(gm_playtime(gi), pt, sizeof(pt));
                 snprintf(meta, sizeof(meta), "%s  ·  %s", gm_active_edition(gi, hd), pt);
+            } else if (gm_has_savestate(gi) && g_hero_save_label[0]) {
+                snprintf(meta, sizeof(meta), "%s  ·  %s", gm_active_edition(gi, hd), g_hero_save_label);
             } else {
                 snprintf(meta, sizeof(meta), "%s  ·  %s", gm_active_edition(gi, hd),
                          gm_has_savestate(gi) ? T(STR_SESSION_SAVED) : T(STR_NO_SESSION_SAVED));

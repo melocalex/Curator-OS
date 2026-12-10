@@ -663,6 +663,40 @@ static void draw_console_controller(uint16_t *fb, const CuratorPalette *P,
         fill_rect(fb, x + 12, y + 22, 6, 2, RGB565(38, 40, 46));
         fill_rect(fb, x + 25, y + 23, 3, 3, mag);
         fill_rect(fb, x + 29, y + 20, 3, 3, mag);
+    } else if (strcasecmp(plat_id, "ps1") == 0) {
+        /* Iconic PlayStation 1 classic gray controller with twin grips & △○×□ face buttons */
+        uint16_t body = RGB565(198, 200, 206), shade = RGB565(132, 136, 146), dark = RGB565(58, 62, 72);
+        fill_rounded(fb, x + 3, y + 6, 38, 13, 6, body, 255);
+        fill_rounded(fb, x + 2, y + 12, 11, 14, 5, body, 255);  /* left grip */
+        fill_rounded(fb, x + 31, y + 12, 11, 14, 5, body, 255); /* right grip */
+        stroke_rounded(fb, x + 3, y + 6, 38, 13, 6, 1, shade);
+        /* Split D-pad */
+        fill_rect(fb, x + 8, y + 9, 3, 7, dark);
+        fill_rect(fb, x + 6, y + 11, 7, 3, dark);
+        /* Select / Start */
+        fill_rect(fb, x + 17, y + 12, 3, 2, dark);
+        fill_rect(fb, x + 23, y + 12, 3, 2, dark);
+        /* Iconic △ green, ○ red, × blue, □ pink buttons */
+        fill_rect(fb, x + 33, y + 8,  2, 2, RGB565(64, 208, 148));  /* △ */
+        fill_rect(fb, x + 37, y + 11, 2, 2, RGB565(236, 86, 92));   /* ○ */
+        fill_rect(fb, x + 33, y + 14, 2, 2, RGB565(108, 152, 242)); /* × */
+        fill_rect(fb, x + 29, y + 11, 2, 2, RGB565(228, 126, 198)); /* □ */
+    } else if (strcasecmp(plat_id, "arcade") == 0 || strcasecmp(plat_id, "neogeo") == 0 || strcasecmp(plat_id, "cps1") == 0 || strcasecmp(plat_id, "cps2") == 0) {
+        /* Iconic Arcade Fight Stick: dark deck + red ball-top stick + 6 colorful Japanese buttons */
+        uint16_t deck = RGB565(34, 38, 48), rim = RGB565(96, 104, 122);
+        fill_rounded(fb, x + 2, y + 10, 40, 17, 4, deck, 255);
+        stroke_rounded(fb, x + 2, y + 10, 40, 17, 4, 1, rim);
+        /* Stick shaft + bright red ball top */
+        fill_rect(fb, x + 11, y + 10, 2, 7, RGB565(198, 204, 214));
+        fill_rounded(fb, x + 8, y + 3, 8, 8, 4, RGB565(232, 54, 54), 255);
+        fill_rect(fb, x + 10, y + 5, 2, 2, RGB565(255, 170, 170));
+        /* 6 arcade buttons (2 rows of 3) */
+        fill_rect(fb, x + 22, y + 14, 4, 4, RGB565(236, 68, 68));
+        fill_rect(fb, x + 28, y + 13, 4, 4, RGB565(242, 202, 54));
+        fill_rect(fb, x + 34, y + 14, 4, 4, RGB565(68, 198, 108));
+        fill_rect(fb, x + 22, y + 20, 4, 4, RGB565(74, 144, 236));
+        fill_rect(fb, x + 28, y + 19, 4, 4, RGB565(184, 102, 236));
+        fill_rect(fb, x + 34, y + 20, 4, 4, RGB565(236, 142, 62));
     } else if (strcasecmp(plat_id, "sms") == 0 || strcasecmp(plat_id, "ms") == 0) {
         /* Iconic angular Master System black/red grid pad */
         uint16_t body = RGB565(28, 30, 36), red = RGB565(216, 48, 56);

@@ -12,12 +12,13 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <sys/stat.h>
 #include <unistd.h>
 #include "curator_tokens.h"
 #include "curator_cdb3.h"
 #include "curator_res.h"
 
-#define MAX_PLATFORMS 10
+#define MAX_PLATFORMS 12
 
 typedef struct {
     const char *id;
@@ -59,6 +60,12 @@ static const PlatformInfo g_platforms[MAX_PLATFORMS] = {
     { "ngpc", "Neo Geo Pocket Color", "Neo Geo Pocket Color", "SNK", 1999, "race_libretro.so",
       "SNK's beloved pocket fighter with its iconic clicky micro-switch thumbstick.",
       "O cultuado portátil da SNK com sua alavanca micro-switch e clássicos de luta.", "ex_fighting_evolution" },
+    { "ps1",  "PlayStation", "PlayStation (PS1)", "Sony", 1994, "pcsx_rearmed_libretro.so",
+      "Sony's 32-bit CD-ROM revolution that defined cinematic RPGs and early 3D classics.",
+      "A revolução 32-bit em CD da Sony que definiu RPGs cinematográficos e clássicos 3D.", "ex_2d_to_3d" },
+    { "arcade","Arcade (CPS / Neo Geo)", "Fliperama (CPS / Neo Geo)", "Capcom / SNK", 1990, "fbalpha2012_neogeo_libretro.so",
+      "Pure coin-op arcade action: Capcom CPS1/CPS2 fighters, beat-'em-ups, and SNK Neo Geo.",
+      "Ação pura de fliperama: clássicos de luta e beat 'em up da Capcom e SNK Neo Geo.", "ex_fighting_evolution" },
     { "ports","Native Ports", "Portes Nativos", "Open Source", 2024, "",
       "Native MIPS32 engines and homebrew apps compiled directly for this handheld.",
       "Motores nativos MIPS32 e apps feitos sob medida para este portátil.", "" },
@@ -493,7 +500,105 @@ static void journal_free(void) {
     g_journal_count = g_journal_cap = 0;
 }
 
-/* Load CDB3 store + user state (NO legacy giant 33 MiB array!) */
+/* ---- Real Playtime Tracking & On-Demand Save-State Detection (v5.1) ---- */
+static uint32_t g_total_playtime_secs = 0;
+static int      g_total_played_games = 0;
+static char     g_hero_save_label[48] = {0};
+
+static void db_extract_stem(const char *path, char *out, size_t sz) {
+    out[0] = '\0';
+    if (!path || !*path) return;
+    const char *base = strrchr(path, '/');
+    base = base ? base + 1 : path;
+    snprintf(out, sz, "%s", base);
+    char *dot = strrchr(out, '.');
+    if (dot && dot > out) *dot = '\0';
+}
+
+/* On-demand save-state / SRAM probe for Home Hero & active Details game (ZERO calls in render_*!) */
+static int gm_probe_save_state(int gi, char *out_label, size_t label_sz) {
+    if (out_label && label_sz) out_label[0] = '\0';
+    if (gi < 0 || gi >= gm_count() || !gm_avail(gi)) return 0;
+    const Cdb3Dossier *d = cdb3_get_dossier(gi);
+    const char *rom = gm_active_rom_path(gi, d);
+    if (!rom || !*rom) return 0;
+    char stem[160];
+    db_extract_stem(rom, stem, sizeof(stem));
+    if (!stem[0]) return 0;
+
+    static const char *dirs[2] = { "cubegm/states", "cubegm/saves" };
+    static const char *exts[5] = { ".state", ".state.auto", ".state0", ".srm", ".sav" };
+    time_t best_mt = 0;
+    int found = 0;
+    for (int di = 0; di < 2 && !found; di++) {
+        for (int ei = 0; ei < 5; ei++) {
+            char cand[512];
+            snprintf(cand, sizeof(cand), "%s/%s/%s%s", SD_ROOT, dirs[di], stem, exts[ei]);
+            struct stat st;
+            if (stat(cand, &st) == 0 && st.st_size > 0) {
+                found = 1;
+                best_mt = st.st_mtime;
+                break;
+            }
+        }
+    }
+    gm_set_savestate(gi, found);
+    if (found && out_label && label_sz) {
+        if (best_mt >= 1577836800) {
+            struct tm tmv;
+            if (localtime_r(&best_mt, &tmv)) {
+                snprintf(out_label, label_sz,
+                         g_prefs.language == LANG_PT ? "Save: %02d/%02d %02d:%02d" : "Save: %02d/%02d %02d:%02d",
+                         tmv.tm_mday, tmv.tm_mon + 1, tmv.tm_hour, tmv.tm_min);
+                return 1;
+            }
+        }
+        snprintf(out_label, label_sz, "%s", g_prefs.language == LANG_PT ? "Save pronto" : "Save ready");
+    }
+    return found;
+}
+
+/* Load real hardware playtime recorded by zhijack.sh into /frogui/curator/playtime.tsv */
+static void db_load_playtime(void) {
+    g_total_playtime_secs = 0;
+    g_total_played_games = 0;
+    char p[512];
+    snprintf(p, sizeof(p), "%s/frogui/curator/playtime.tsv", SD_ROOT);
+    FILE *f = fopen(p, "r");
+    if (!f) return;
+    char line[384];
+    int rank_next = 1;
+    while (fgets(line, sizeof(line), f)) {
+        char rom_base[192] = "";
+        unsigned long secs = 0, last_ep = 0, sess = 0;
+        if (sscanf(line, "%191[^\t]\t%lu\t%lu\t%lu", rom_base, &secs, &last_ep, &sess) < 2) continue;
+        if (!rom_base[0] || secs == 0) continue;
+        g_total_playtime_secs += (uint32_t)secs;
+        g_total_played_games++;
+        /* Normalize stem for fast matching against game titles in resident index */
+        char stem[192];
+        db_extract_stem(rom_base, stem, sizeof(stem));
+        char clean[192];
+        size_t j = 0;
+        for (size_t i = 0; stem[i] && stem[i] != '(' && stem[i] != '[' && j + 1 < sizeof(clean); i++)
+            clean[j++] = stem[i];
+        while (j > 0 && clean[j - 1] == ' ') j--;
+        clean[j] = '\0';
+        if (!clean[0]) continue;
+        int n = gm_count();
+        for (int i = 0; i < n; i++) {
+            if (strcasecmp(gm_title(i), clean) == 0) {
+                g_cdb3.games[i].playtime_sec = (uint32_t)secs;
+                if (g_cdb3.games[i].recent_rank == 0)
+                    g_cdb3.games[i].recent_rank = (uint32_t)(rank_next++);
+                break;
+            }
+        }
+    }
+    fclose(f);
+}
+
+/* Load CDB3 store + user state + real playtime (NO legacy giant 33 MiB array!) */
 static void db_load_all(void) {
     char p[512];
     snprintf(p, sizeof(p), "%s/frogui/curator/curator_store.cdb3", SD_ROOT);
@@ -503,6 +608,7 @@ static void db_load_all(void) {
     }
     g_storage_ok = 1;
     db_load_user_status();
+    db_load_playtime();
 }
 
 #endif /* CURATOR_MODEL_H */

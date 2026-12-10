@@ -72,14 +72,14 @@ int main(void) {
 
         const char *src = line;
         const char *dst = t1;
-        int max_w = atoi(t2);
+        int raw_w = atoi(t2);
+        int want_hash = (raw_w < 0);
+        int max_w = want_hash ? -raw_w : raw_w;
         int max_h = atoi(t3);
         if (max_w <= 0 || max_w > 640) max_w = 160;
         if (max_h <= 0 || max_h > 480) max_h = 150;
 
         /* Fast skip if dst already exists with valid R565 header (and not requesting aHash via negative max_w) */
-        int want_hash = (max_w < 0);
-        if (max_w < 0) max_w = -max_w;
         if (!want_hash) {
             FILE *chk = fopen(dst, "rb");
             if (chk) {
