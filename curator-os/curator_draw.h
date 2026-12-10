@@ -254,19 +254,24 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
     char buf[156];
     strncpy(buf, text, sizeof(buf) - 1);
     buf[sizeof(buf) - 1] = '\0';
-    size_t lo = 0, hi = strlen(buf), best = 0;
+    /* Search over the list of UTF-8 character boundaries, not raw byte offsets. Snapping a byte
+     * midpoint back to a boundary could land below `lo` and never advance: with `hi` on a
+     * continuation byte (any "·", "é", "ç") the old loop spun forever and froze the UI. */
+    size_t len = strlen(buf), best = 0;
+    uint8_t bnd[160];
+    int nb = 0;
+    for (size_t i = 1; i <= len; i++) {
+        if (i == len || ((unsigned char)buf[i] & 0xC0) != 0x80) bnd[nb++] = (uint8_t)i;
+    }
     char tmp[160];
+    int lo = 0, hi = nb - 1;
     while (lo <= hi) {
-        size_t mid = (lo + hi) / 2;
-        while (mid > 0 && ((unsigned char)buf[mid] & 0xC0) == 0x80) mid--;
-        snprintf(tmp, sizeof(tmp), "%.*s...", (int)mid, buf);
+        int mid = lo + (hi - lo) / 2;
+        snprintf(tmp, sizeof(tmp), "%.*s...", (int)bnd[mid], buf);
         if (font_measure_text(tmp) <= max_w) {
-            best = mid;
-            if (mid == hi) break;
+            best = bnd[mid];
             lo = mid + 1;
-            while (lo < hi && ((unsigned char)buf[lo] & 0xC0) == 0x80) lo++;
         } else {
-            if (mid == 0) break;
             hi = mid - 1;
         }
     }
