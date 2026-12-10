@@ -450,7 +450,7 @@ static void attempt_launch_game(int gi) {
     const char *rom_mnt = gm_active_rom_path(gi, d);
     if (!rom_mnt[0]) {
         clog_write("ERR", "LAUNCH_FAIL id=%s plat=%s reason=empty_rom_path", gm_id(gi), gm_plat_id(gi));
-        g_error_modal = 1; g_error_game_idx = gi;
+        g_error_modal = 3; g_error_game_idx = gi;
         curator_sfx(CSFX_ERROR, g_prefs.ui_sounds);
         return;
     }
@@ -459,7 +459,7 @@ static void attempt_launch_game(int gi) {
     struct stat st_rom;
     if (access(fs_rom, R_OK) != 0 || stat(fs_rom, &st_rom) != 0) {
         clog_write("ERR", "LAUNCH_FAIL id=%s plat=%s reason=missing_rom path=%s", gm_id(gi), gm_plat_id(gi), rom_mnt);
-        g_error_modal = 1; g_error_game_idx = gi;
+        g_error_modal = 3; g_error_game_idx = gi;
         curator_sfx(CSFX_ERROR, g_prefs.ui_sounds);
         return;
     }
@@ -474,7 +474,7 @@ static void attempt_launch_game(int gi) {
         snprintf(fs_core, sizeof(fs_core), "%s/cubegm/cores/%s", SD_ROOT, pi->core_so);
         if (access(fs_core, R_OK) != 0 || stat(fs_core, &st_core) != 0) {
             clog_write("ERR", "LAUNCH_FAIL id=%s plat=%s reason=missing_core core=%s", gm_id(gi), pi->id, core_mnt);
-            g_error_modal = 1; g_error_game_idx = gi;
+            g_error_modal = 4; g_error_game_idx = gi;
             curator_sfx(CSFX_ERROR, g_prefs.ui_sounds);
             return;
         }
@@ -1310,8 +1310,25 @@ static void render_error_modal(const CuratorPalette *P) {
     const char *t = (g_error_modal == 1) ? T(STR_STORAGE_DISCONNECTED) : T(STR_SAVE_INCOMPATIBLE);
     const char *d = (g_error_modal == 1) ? T(STR_STORAGE_DISCONNECTED_DESC) : T(STR_SAVE_INCOMPATIBLE_DESC);
     const char *a = (g_error_modal == 1) ? T(STR_RETRY_STORAGE) : T(STR_LAUNCH_NORMAL);
+    /* Codes 3 and 4: the card is fine, one file is missing. Say which, and do not offer "Retry storage". */
+    int file_missing = (g_error_modal == 3 || g_error_modal == 4);
+    int pt = (g_prefs.language == LANG_PT);
+    if (g_error_modal == 3) {
+        t = pt ? "Arquivo do jogo não encontrado" : "Game file not found";
+        d = pt ? "A ROM deste jogo não está no cartão SD. Confira a pasta roms ou reconstrua a biblioteca no Studio."
+               : "This game's ROM is not on the SD card. Check the roms folder or rebuild the library in Studio.";
+    } else if (g_error_modal == 4) {
+        t = pt ? "Emulador não encontrado" : "Emulator core not found";
+        d = pt ? "O núcleo deste console não está em cubegm/cores no cartão SD."
+               : "The core for this console is missing from cubegm/cores on the SD card.";
+    }
     draw_role_text(g_fb, mx + 24, my + 18, mw - 40, t, P->error, TYPE_SECTION);
     draw_role_wrapped(g_fb, mx + 24, my + 50, mw - 40, 3, d, P->text, TYPE_BODY, my + 46, my + mh - 54);
+    if (file_missing) {
+        draw_primary_btn(g_fb, P, mx + 24, my + mh - 50, 210, 34, T(STR_BACK), 1, 0);
+        hit_add(mx + 24, my + mh - 50, 210, 34, HIT_ERROR_BTN, 1, 0);
+        return;
+    }
     draw_primary_btn(g_fb, P, mx + 24, my + mh - 50, 210, 34, a, 1, 0);
     hit_add(mx + 24, my + mh - 50, 210, 34, HIT_ERROR_BTN, 0, 0);
     draw_secondary_btn(g_fb, P, mx + 246, my + mh - 50, 140, 34, T(STR_BACK), 0, 0);
@@ -1534,7 +1551,9 @@ static void handle_input(void) {
     if (g_error_modal) {
         if (btn_back_pressed()) { g_error_modal = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
         else if (btn_confirm_pressed()) {
-            g_error_modal = 0; g_force_storage_err = 0; db_load_all();
+            int retry_storage = (g_error_modal == 1);
+            g_error_modal = 0;
+            if (retry_storage) { g_force_storage_err = 0; db_load_all(); }
             curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
         }
         return;
