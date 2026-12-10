@@ -1,0 +1,389 @@
+/*
+ * curator_draw.h — Warm Matte Tactile RGB565 Renderer & Unified Geometric Icons
+ *
+ * Principles (Sections 3, 4, 6, 7):
+ * - 4-unit spacing scale, 8-12px radii, 3 matte surface levels.
+ * - Zero scanlines, zero decorative particles, zero pervasive frosted glass.
+ * - Unmistakable focus ring separated by a visible theme-surface gap from filled buttons,
+ *   plus a contrasting outer ring whenever artwork sits behind it.
+ * - One unified geometric icon family + restrained platform silhouette motifs.
+ */
+#ifndef CURATOR_DRAW_H
+#define CURATOR_DRAW_H
+
+#include <stdint.h>
+#include <string.h>
+#include <math.h>
+#include "curator_tokens.h"
+#include "font.h"
+
+#define C_W 640
+#define C_H 480
+
+static inline uint16_t blend565(uint16_t dst, uint16_t src, uint8_t alpha) {
+    if (alpha >= 252) return src;
+    if (alpha <= 3)   return dst;
+    uint32_t a = alpha;
+    uint32_t inv = 255 - a;
+    uint32_t sr = (src >> 11) & 31, sg = (src >> 5) & 63, sb = src & 31;
+    uint32_t dr = (dst >> 11) & 31, dg = (dst >> 5) & 63, db = dst & 31;
+    uint32_t r = (sr * a + dr * inv) / 255;
+    uint32_t g = (sg * a + dg * inv) / 255;
+    uint32_t b = (sb * a + db * inv) / 255;
+    return (uint16_t)((r << 11) | (g << 5) | b);
+}
+
+static inline void put_px(uint16_t *fb, int x, int y, uint16_t col) {
+    if ((unsigned)x < C_W && (unsigned)y < C_H) fb[y * C_W + x] = col;
+}
+
+static inline void put_px_a(uint16_t *fb, int x, int y, uint16_t col, uint8_t a) {
+    if ((unsigned)x < C_W && (unsigned)y < C_H)
+        fb[y * C_W + x] = blend565(fb[y * C_W + x], col, a);
+}
+
+static void fill_rect(uint16_t *fb, int x, int y, int w, int h, uint16_t col) {
+    int x0 = x < 0 ? 0 : x, y0 = y < 0 ? 0 : y;
+    int x1 = x + w > C_W ? C_W : x + w;
+    int y1 = y + h > C_H ? C_H : y + h;
+    for (int yy = y0; yy < y1; yy++) {
+        uint16_t *row = fb + yy * C_W + x0;
+        for (int xx = x0; xx < x1; xx++) *row++ = col;
+    }
+}
+
+static void fill_rect_alpha(uint16_t *fb, int x, int y, int w, int h, uint16_t col, uint8_t a) {
+    int x0 = x < 0 ? 0 : x, y0 = y < 0 ? 0 : y;
+    int x1 = x + w > C_W ? C_W : x + w;
+    int y1 = y + h > C_H ? C_H : y + h;
+    for (int yy = y0; yy < y1; yy++) {
+        uint16_t *row = fb + yy * C_W;
+        for (int xx = x0; xx < x1; xx++) row[xx] = blend565(row[xx], col, a);
+    }
+}
+
+static void fill_rounded(uint16_t *fb, int x, int y, int w, int h, int r, uint16_t col, uint8_t alpha) {
+    if (w <= 0 || h <= 0) return;
+    if (r * 2 > w) r = w / 2;
+    if (r * 2 > h) r = h / 2;
+    if (r < 0) r = 0;
+    for (int dy = 0; dy < h; dy++) {
+        int py = y + dy;
+        if (py < 0 || py >= C_H) continue;
+        int inset = 0;
+        if (dy < r) {
+            int cy = r - dy - 1;
+            int dx = (int)sqrtf((float)(r * r - cy * cy));
+            inset = r - dx;
+        } else if (dy >= h - r) {
+            int cy = dy - (h - r);
+            int dx = (int)sqrtf((float)(r * r - cy * cy));
+            inset = r - dx;
+        }
+        int x0 = x + inset;
+        int x1 = x + w - inset;
+        if (x0 < 0) x0 = 0;
+        if (x1 > C_W) x1 = C_W;
+        uint16_t *row = fb + py * C_W;
+        if (alpha >= 252) {
+            for (int xx = x0; xx < x1; xx++) row[xx] = col;
+        } else {
+            for (int xx = x0; xx < x1; xx++) row[xx] = blend565(row[xx], col, alpha);
+        }
+    }
+}
+
+static void stroke_rounded(uint16_t *fb, int x, int y, int w, int h, int r, int thick, uint16_t col) {
+    if (w <= 0 || h <= 0 || thick <= 0) return;
+    if (r * 2 > w) r = w / 2;
+    if (r * 2 > h) r = h / 2;
+    for (int t = 0; t < thick; t++) {
+        int rx = x + t, ry = y + t, rw = w - 2 * t, rh = h - 2 * t;
+        int rr = r - t; if (rr < 0) rr = 0;
+        if (rw <= 2 || rh <= 2) break;
+        for (int xx = rx + rr; xx < rx + rw - rr; xx++) {
+            put_px(fb, xx, ry, col);
+            put_px(fb, xx, ry + rh - 1, col);
+        }
+        for (int yy = ry + rr; yy < ry + rh - rr; yy++) {
+            put_px(fb, rx, yy, col);
+            put_px(fb, rx + rw - 1, yy, col);
+        }
+        int prev_in = rr;
+        for (int dy = 0; dy < rr; dy++) {
+            int cy = rr - dy - 1;
+            int dx = (int)sqrtf((float)(rr * rr - cy * cy));
+            int cur_in = rr - dx;
+            int hi = (dy == 0) ? rr : prev_in;
+            if (hi < cur_in) hi = cur_in;
+            for (int k = cur_in; k <= hi; k++) {
+                put_px(fb, rx + k,          ry + dy, col);
+                put_px(fb, rx + rw - 1 - k, ry + dy, col);
+                put_px(fb, rx + k,          ry + rh - 1 - dy, col);
+                put_px(fb, rx + rw - 1 - k, ry + rh - 1 - dy, col);
+            }
+            prev_in = cur_in;
+        }
+    }
+}
+
+/* Matte elevated card surface (zero glassmorphism; crisp hairline border + subtle shadow) */
+static void draw_card(uint16_t *fb, const CuratorPalette *P,
+                      int x, int y, int w, int h, int r, int raised) {
+    if (!P->is_hc)
+        fill_rounded(fb, x, y + 2, w, h, r, P->shadow, P->is_dark ? 110 : 95);
+    fill_rounded(fb, x, y, w, h, r, raised ? P->raised : P->surface, 255);
+    stroke_rounded(fb, x, y, w, h, r, P->is_hc ? 2 : 1, P->border);
+}
+
+/* Accessible focus ring: 2px visible theme-surface gap + 2px crisp focus stroke
+ * + optional contrasting outer ring when over artwork. */
+static void draw_focus_ring(uint16_t *fb, const CuratorPalette *P,
+                            int x, int y, int w, int h, int r, int over_artwork) {
+    int gap = 2;
+    int th  = P->is_hc ? 3 : 2;
+    if (over_artwork)
+        stroke_rounded(fb, x - gap - th - 1, y - gap - th - 1,
+                       w + (gap + th + 1) * 2, h + (gap + th + 1) * 2,
+                       r + gap + th + 1, 1, P->focus_outer);
+    stroke_rounded(fb, x - gap - th, y - gap - th,
+                   w + (gap + th) * 2, h + (gap + th) * 2,
+                   r + gap + th, th, P->focus);
+}
+
+/* Dominant Primary Action Button (with visible theme-surface focus gap!) */
+static void draw_primary_btn(uint16_t *fb, const CuratorPalette *P,
+                             int x, int y, int w, int h, const char *label,
+                             int focused, int text_scale) {
+    int r = 10;
+    fill_rounded(fb, x, y, w, h, r, P->accent, 255);
+    if (focused) {
+        /* 2px visible gap on canvas/surface between button fill and focus outline */
+        draw_focus_ring(fb, P, x, y, w, h, r, 1);
+    }
+    font_set_render_scale(text_scale);
+    int tw = font_measure_text(label);
+    int bl, ch;
+    font_cap_metrics(&bl, &ch);
+    int tx = x + (w - tw) / 2;
+    int ty = y + (h - ch) / 2 - (bl - ch);
+    font_draw_text_clipped(fb, C_W, C_H, tx, ty, label, P->on_accent, x + 6, y, w - 12, h);
+    font_set_render_scale(100);
+}
+
+/* Secondary matte button (outlined surface) */
+static void draw_secondary_btn(uint16_t *fb, const CuratorPalette *P,
+                               int x, int y, int w, int h, const char *label,
+                               int focused, int text_scale) {
+    int r = 9;
+    fill_rounded(fb, x, y, w, h, r, focused ? P->raised : P->surface, 255);
+    stroke_rounded(fb, x, y, w, h, r, P->is_hc ? 2 : 1, focused ? P->focus : P->border);
+    if (focused) draw_focus_ring(fb, P, x, y, w, h, r, 0);
+    font_set_render_scale(text_scale);
+    int tw = font_measure_text(label);
+    int bl, ch;
+    font_cap_metrics(&bl, &ch);
+    int tx = x + (w - tw) / 2;
+    int ty = y + (h - ch) / 2 - (bl - ch);
+    font_draw_text_clipped(fb, C_W, C_H, tx, ty, label, P->text, x + 6, y, w - 12, h);
+    font_set_render_scale(100);
+}
+
+/* Clean text helper that ellipsizes gracefully without breaking UTF-8 accents */
+static void draw_text_ellipsized(uint16_t *fb, int x, int y, int max_w,
+                                 const char *text, uint16_t col, int scale) {
+    if (!text || !*text || max_w < 12) return;
+    font_set_render_scale(scale);
+    if (font_measure_text(text) <= max_w) {
+        font_draw_text(fb, C_W, C_H, x, y, text, col);
+        font_set_render_scale(100);
+        return;
+    }
+    char buf[256];
+    strncpy(buf, text, sizeof(buf) - 1);
+    buf[sizeof(buf) - 1] = '\0';
+    size_t len = strlen(buf);
+    while (len > 3) {
+        /* Step back cleanly over UTF-8 continuation bytes */
+        len--;
+        while (len > 0 && ((unsigned char)buf[len] & 0xC0) == 0x80) len--;
+        buf[len] = '\0';
+        char tmp[260];
+        snprintf(tmp, sizeof(tmp), "%s...", buf);
+        if (font_measure_text(tmp) <= max_w) {
+            font_draw_text(fb, C_W, C_H, x, y, tmp, col);
+            font_set_render_scale(100);
+            return;
+        }
+    }
+    font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, y - 4, max_w, 36);
+    font_set_render_scale(100);
+}
+
+/* Word-wrapped multiline reader (for Game Details stories & Museum exhibits!).
+ * Returns total Y height consumed. Supports "||" paragraph breaks. */
+static int draw_wrapped_text(uint16_t *fb, int x, int y, int max_w, int max_lines,
+                             int line_h, const char *text, uint16_t col, int scale) {
+    if (!text || !*text || max_w < 40 || max_lines <= 0) return 0;
+    font_set_render_scale(scale);
+    int lines_drawn = 0;
+    int cur_y = y;
+    const char *p = text;
+
+    while (*p && lines_drawn < max_lines) {
+        /* Handle explicit "||" paragraph break */
+        if (p[0] == '|' && p[1] == '|') {
+            p += 2;
+            cur_y += line_h / 2;
+            continue;
+        }
+        char line[256] = "";
+        int line_len = 0;
+        while (*p) {
+            if (p[0] == '|' && p[1] == '|') break;
+            /* Skip leading spaces at start of line */
+            if (line_len == 0 && *p == ' ') { p++; continue; }
+            /* Grab next word */
+            const char *wstart = p;
+            while (*p && *p != ' ' && !(p[0] == '|' && p[1] == '|')) p++;
+            int wlen = (int)(p - wstart);
+            if (wlen <= 0) break;
+
+            char cand[256];
+            if (line_len == 0)
+                snprintf(cand, sizeof(cand), "%.*s", wlen, wstart);
+            else
+                snprintf(cand, sizeof(cand), "%s %.*s", line, wlen, wstart);
+
+            if (font_measure_text(cand) <= max_w || line_len == 0) {
+                strncpy(line, cand, sizeof(line) - 1);
+                line[sizeof(line) - 1] = '\0';
+                line_len = (int)strlen(line);
+                if (*p == ' ') p++;
+            } else {
+                p = wstart; /* put word back for next line */
+                break;
+            }
+        }
+        if (line_len > 0) {
+            font_draw_text_clipped(fb, C_W, C_H, x, cur_y, line, col, x, cur_y - 4, max_w + 4, line_h + 6);
+            cur_y += line_h;
+            lines_drawn++;
+        }
+    }
+    font_set_render_scale(100);
+    return cur_y - y;
+}
+
+/* ---- Unified Geometric Icon Family (14x14 crisp vector-style primitives) ---- */
+static void icon_play(uint16_t *fb, int x, int y, uint16_t col) {
+    for (int i = 0; i < 11; i++) {
+        int h = (i < 6) ? (i * 2 + 1) : ((10 - i) * 2 + 1);
+        int yy = y + 6 - h / 2;
+        for (int j = 0; j < h; j++) put_px(fb, x + 2 + i, yy + j, col);
+    }
+}
+
+static void icon_star(uint16_t *fb, int x, int y, uint16_t col, int filled) {
+    /* Clean 12x12 diamond-star badge */
+    int cx = x + 6, cy = y + 6;
+    for (int dy = -5; dy <= 5; dy++) {
+        for (int dx = -5; dx <= 5; dx++) {
+            int adx = dx < 0 ? -dx : dx, ady = dy < 0 ? -dy : dy;
+            int in = (adx + ady <= 5) || (adx <= 1 && ady <= 5) || (ady <= 1 && adx <= 5);
+            if (!in) continue;
+            if (filled || adx + ady >= 4) put_px(fb, cx + dx, cy + dy, col);
+        }
+    }
+}
+
+static void icon_check(uint16_t *fb, int x, int y, uint16_t col) {
+    for (int i = 0; i < 4; i++) {
+        put_px(fb, x + 2 + i, y + 6 + i, col);
+        put_px(fb, x + 2 + i, y + 7 + i, col);
+    }
+    for (int i = 0; i < 7; i++) {
+        put_px(fb, x + 5 + i, y + 9 - i, col);
+        put_px(fb, x + 5 + i, y + 10 - i, col);
+    }
+}
+
+static void icon_book(uint16_t *fb, int x, int y, uint16_t col) {
+    stroke_rounded(fb, x + 1, y + 2, 6, 10, 1, 1, col);
+    stroke_rounded(fb, x + 6, y + 2, 6, 10, 1, 1, col);
+}
+
+static void icon_search(uint16_t *fb, int x, int y, uint16_t col) {
+    stroke_rounded(fb, x + 1, y + 1, 9, 9, 4, 2, col);
+    for (int i = 0; i < 4; i++) {
+        put_px(fb, x + 8 + i, y + 8 + i, col);
+        put_px(fb, x + 9 + i, y + 8 + i, col);
+    }
+}
+
+static void icon_lock(uint16_t *fb, int x, int y, uint16_t col) {
+    stroke_rounded(fb, x + 3, y + 1, 6, 6, 3, 1, col);
+    fill_rounded(fb, x + 2, y + 6, 8, 6, 2, col, 255);
+}
+
+/* Crisp mini Brazil flag indicator (used on translated game details, NOT in language selector!) */
+static void draw_mini_br_flag(uint16_t *fb, int x, int y, int w, int h) {
+    if (w < 12 || h < 8) return;
+    uint16_t c_g = RGB565(0, 156, 59), c_y = RGB565(255, 223, 0),
+             c_b = RGB565(0, 39, 118), c_w = RGB565(255, 255, 255);
+    stroke_rounded(fb, x - 1, y - 1, w + 2, h + 2, 2, 1, c_w);
+    float cx = (w - 1) * 0.5f, cy = (h - 1) * 0.5f;
+    float rx = w * 0.40f, ry = h * 0.39f, gr = h * 0.27f;
+    for (int j = 0; j < h; j++) {
+        for (int i = 0; i < w; i++) {
+            float dx = i - cx, dy = j - cy;
+            uint16_t c = c_g;
+            if ((fabsf(dx) / rx + fabsf(dy) / ry) <= 1.0f) {
+                c = c_y;
+                if (dx * dx + dy * dy <= gr * gr) {
+                    c = c_b;
+                    if (fabsf(dy - (dx * 0.22f - gr * 0.08f)) <= 0.72f) c = c_w;
+                }
+            }
+            put_px(fb, x + i, y + j, c);
+        }
+    }
+}
+
+/* Restrained geometric cartridge/console motif for Missing-Art fallbacks & Console headers */
+static void draw_platform_motif(uint16_t *fb, const CuratorPalette *P,
+                                const char *plat, int x, int y, int w, int h) {
+    uint16_t acc = platform_accent_color(plat, P->is_dark);
+    fill_rounded(fb, x, y, w, h, 8, P->raised, 255);
+    /* Top platform accent stripe */
+    fill_rounded(fb, x + 8, y + 8, w - 16, 4, 2, acc, 255);
+    /* Minimal cartridge / handheld silhouette centered in upper half */
+    int cw = w / 2; if (cw > 64) cw = 64; if (cw < 28) cw = 28;
+    int ch = cw * 3 / 4;
+    int cx = x + (w - cw) / 2;
+    int cy = y + h / 2 - ch / 2 - 8;
+    stroke_rounded(fb, cx, cy, cw, ch, 5, 2, acc);
+    fill_rect(fb, cx + 6, cy + 6, cw - 12, ch / 2 - 4, blend565(P->raised, acc, 70));
+    /* Subtle grip ridges */
+    for (int i = 0; i < 3; i++)
+        fill_rect(fb, cx + 8, cy + ch - 10 + i * 3, cw - 16, 1, acc);
+}
+
+/* Footer controller hint glyph pill + readable localized label */
+static int draw_action_hint(uint16_t *fb, const CuratorPalette *P,
+                            int x, int y, const char *glyph, const char *label) {
+    font_set_render_scale(65);
+    int gw = font_measure_text(glyph) + 10;
+    if (gw < 20) gw = 20;
+    fill_rounded(fb, x, y, gw, 18, 5, P->raised, 255);
+    stroke_rounded(fb, x, y, gw, 18, 5, 1, P->border);
+    int gtw = font_measure_text(glyph);
+    font_draw_text(fb, C_W, C_H, x + (gw - gtw) / 2, y + 1, glyph, P->text);
+    int lx = x + gw + 5;
+    font_draw_text(fb, C_W, C_H, lx, y + 1, label, P->text2);
+    int lw = font_measure_text(label);
+    font_set_render_scale(100);
+    return lx + lw + 12;
+}
+
+#endif /* CURATOR_DRAW_H */

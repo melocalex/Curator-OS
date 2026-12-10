@@ -1,0 +1,1370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>R36HD Studio — Covers & PT-BR Patcher</title>
+<style>
+  :root {
+    --bg: #0c0d10;
+    --surface: #14161b;
+    --surface-2: #1b1e25;
+    --border: #262a34;
+    --text: #eceff4;
+    --muted: #8b93a6;
+    --accent: #8b5cf6;
+    --accent-dim: rgba(139, 92, 246, 0.16);
+    --green: #10b981;
+    --green-dim: rgba(16, 185, 129, 0.15);
+    --amber: #f59e0b;
+    --amber-dim: rgba(245, 158, 11, 0.15);
+    --red: #ef4444;
+    --radius: 10px;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: var(--sans); font-size: 14px; line-height: 1.45;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 20;
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    padding: 12px 20px; background: rgba(12,13,16,0.92); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .brand { font-weight: 700; font-size: 15px; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; }
+  .brand-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+  select, input[type="text"] {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 11px; font: inherit; outline: none;
+  }
+  select:focus, input:focus { border-color: var(--accent); }
+  button {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 13px; font: inherit; font-weight: 500;
+    cursor: pointer; transition: background 0.12s, border-color 0.12s;
+  }
+  button:hover { background: #242833; border-color: #3a4050; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.primary:hover { background: #7c3aed; }
+  button.good { background: var(--green); border-color: var(--green); color: #052e16; font-weight: 600; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  .spacer { flex: 1; }
+  .tabs { display: flex; gap: 6px; padding: 14px 20px 0; border-bottom: 1px solid var(--border); }
+  .tab {
+    padding: 9px 15px; border-radius: 8px 8px 0 0; border: 1px solid transparent;
+    border-bottom: none; background: transparent; color: var(--muted); font-weight: 500;
+  }
+  .tab.active { background: var(--surface); border-color: var(--border); color: var(--text); margin-bottom: -1px; }
+  .container { max-width: 1280px; margin: 0 auto; padding: 20px; }
+  .stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .stat {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px;
+  }
+  .stat-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  .stat-val { font-size: 24px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .console-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-bottom: 18px; }
+  .console-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 12px 14px; cursor: pointer; transition: border-color 0.12s, background 0.12s;
+  }
+  .console-card:hover { border-color: #3f4657; background: var(--surface-2); }
+  .console-card.selected { border-color: var(--accent); background: var(--accent-dim); }
+  .console-head { display: flex; justify-content: space-between; align-items: center; }
+  .badge {
+    display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 6px;
+    font-family: var(--mono); background: var(--surface-2); color: var(--muted);
+  }
+  .badge.green { background: var(--green-dim); color: var(--green); }
+  .badge.amber { background: var(--amber-dim); color: var(--amber); }
+  .bar { height: 5px; background: var(--surface-2); border-radius: 4px; overflow: hidden; margin-top: 8px; }
+  .bar-fill { height: 100%; background: var(--green); transition: width 0.25s; }
+  .toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .game-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 12px; }
+  .game-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .game-art {
+    height: 150px; background: #090a0d; display: flex; align-items: center; justify-content: center;
+    border-bottom: 1px solid var(--border); position: relative;
+  }
+  .game-art img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .game-art .no-art { font-size: 12px; color: var(--muted); }
+  .game-body { padding: 10px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .game-title { font-size: 12.5px; font-weight: 500; word-break: break-word; }
+  .game-actions { margin-top: auto; display: flex; gap: 6px; flex-wrap: wrap; }
+  .game-actions a, .game-actions button { font-size: 11px; padding: 4px 8px; text-decoration: none; }
+  .link-btn {
+    display: inline-block; background: var(--surface-2); color: var(--muted);
+    border: 1px solid var(--border); border-radius: 6px;
+  }
+  .link-btn:hover { color: var(--text); border-color: #3f4657; }
+  .dropzone {
+    border: 2px dashed var(--border); border-radius: 12px; padding: 34px 20px; text-align: center;
+    background: var(--surface); cursor: pointer; transition: border-color 0.15s, background 0.15s;
+  }
+  .dropzone.over { border-color: var(--accent); background: var(--accent-dim); }
+  .patch-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px 16px; margin-top: 12px;
+  }
+  .match-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    padding: 8px 10px; background: var(--surface-2); border-radius: 8px; margin-top: 8px;
+  }
+  .mono { font-family: var(--mono); font-size: 12px; }
+  .muted { color: var(--muted); }
+  .modal-bg {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.72); z-index: 50;
+    display: none; align-items: center; justify-content: center; padding: 20px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    max-width: 780px; width: 100%; max-height: 85vh; overflow: auto; padding: 18px;
+  }
+  .cover-picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; margin-top: 12px; }
+  .cover-pick {
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px;
+    padding: 8px; cursor: pointer; text-align: center;
+  }
+  .cover-pick:hover { border-color: var(--accent); }
+  .cover-pick img { width: 100%; height: 110px; object-fit: contain; }
+  .cover-pick div { font-size: 11px; color: var(--muted); margin-top: 5px; word-break: break-word; }
+  .hidden { display: none !important; }
+  .progress-box {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px 16px; margin-bottom: 16px;
+  }
+  /* Virtual Translucent Purple R36HD Handheld */
+  .emu-layout { display: grid; grid-template-columns: 440px 1fr; gap: 20px; align-items: start; }
+  @media (max-width: 980px) { .emu-layout { grid-template-columns: 1fr; } }
+  .r36-shell {
+    background: linear-gradient(165deg, rgba(110,58,195,0.42), rgba(54,28,112,0.62));
+    border: 1px solid rgba(176,128,255,0.38);
+    border-radius: 26px; padding: 18px 18px 22px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.16), 0 18px 42px rgba(0,0,0,0.55);
+    user-select: none;
+  }
+  .r36-bezel {
+    background: #08090c; border-radius: 14px; padding: 12px 12px 10px;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .r36-viewport {
+    position: relative; width: 100%; aspect-ratio: 4/3; border-radius: 6px;
+    overflow: hidden; background: #07080c;
+  }
+  .r36-screen {
+    width: 100%; height: 100%; display: block; cursor: pointer;
+    background: #000; image-rendering: pixelated;
+  }
+  .r36-iframe {
+    width: 100%; height: 100%; border: 0; display: block; background: #000;
+  }
+  /* TreeFrogUI Virtual OS Overlay inside 4:3 Screen */
+  .tf-os {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    background: radial-gradient(circle at 20% 0%, #1d1533 0%, #0b0d14 70%);
+    color: #eef2ff; font-family: var(--sans); overflow: hidden;
+  }
+  .tf-bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 6px 10px; background: rgba(10,12,20,0.85);
+    border-bottom: 1px solid rgba(139,92,246,0.28); font-size: 11px; font-weight: 600;
+  }
+  .tf-body { flex: 1; min-height: 0; display: flex; overflow: hidden; padding: 8px; gap: 8px; }
+  .tf-sys-h {
+    flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; overflow: hidden;
+  }
+  .tf-sys-card {
+    width: 128px; height: 158px; border-radius: 12px; padding: 10px;
+    background: rgba(24,27,40,0.88); border: 2px solid rgba(255,255,255,0.08);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; transition: transform 0.12s, border-color 0.12s; flex-shrink: 0;
+  }
+  .tf-sys-card.active {
+    border-color: #a78bfa; background: rgba(139,92,246,0.26);
+    transform: scale(1.06); box-shadow: 0 0 22px rgba(139,92,246,0.35);
+  }
+  .tf-sys-grid {
+    flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; overflow: auto; align-content: start;
+  }
+  .tf-sys-grid .tf-sys-card { width: auto; height: 74px; padding: 6px; transform: none; }
+  .tf-list {
+    flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; overflow: hidden;
+  }
+  .tf-row {
+    padding: 5px 8px; border-radius: 6px; font-size: 11.5px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    color: #c5cbe0;
+  }
+  .tf-row.active { background: #8b5cf6; color: #fff; font-weight: 600; }
+  .tf-art-pane {
+    width: 155px; flex-shrink: 0; background: rgba(8,10,16,0.75);
+    border: 1px solid rgba(255,255,255,0.08); border-radius: 8px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 6px; text-align: center;
+  }
+  .tf-art-pane img { max-width: 100%; max-height: 150px; object-fit: contain; border-radius: 4px; }
+  .tf-foot {
+    display: flex; justify-content: space-between; padding: 5px 10px;
+    background: rgba(10,12,20,0.88); border-top: 1px solid rgba(255,255,255,0.08);
+    font-size: 10px; color: #9aa3ba; font-family: var(--mono);
+  }
+  .r36-status {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 8px; font-size: 11px; color: var(--muted); font-family: var(--mono);
+  }
+  .r36-shoulders { display: flex; justify-content: space-between; margin-bottom: 10px; gap: 8px; }
+  .r36-btn {
+    background: #1a1b22; color: #d7dbe8; border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 8px; font-weight: 700; font-size: 12px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 3px 0 #090a0e; transition: transform 0.05s, background 0.06s;
+  }
+  .r36-btn.active, .r36-btn:active {
+    transform: translateY(2px); box-shadow: 0 1px 0 #090a0e;
+    background: var(--accent); color: #fff; border-color: #c4b5fd;
+  }
+  .r36-controls {
+    display: grid; grid-template-columns: 120px 1fr 120px; align-items: center;
+    gap: 10px; margin-top: 18px;
+  }
+  .dpad { display: grid; grid-template-columns: repeat(3, 36px); grid-template-rows: repeat(3, 36px); gap: 3px; justify-content: center; }
+  .abxy { display: grid; grid-template-columns: repeat(3, 36px); grid-template-rows: repeat(3, 36px); gap: 3px; justify-content: center; }
+  .abxy .r36-btn { border-radius: 50%; }
+  .mid-btns { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+  .pill-btn { padding: 5px 12px; border-radius: 999px; font-size: 10px; letter-spacing: 0.05em; }
+  .code-editor {
+    width: 100%; height: 470px; background: #0a0b0f; color: #e2e8f0;
+    border: 1px solid var(--border); border-radius: var(--radius); padding: 12px;
+    font-family: var(--mono); font-size: 12.5px; line-height: 1.5; resize: vertical; tab-size: 4;
+  }
+  .console-out {
+    background: #0a0b0f; border: 1px solid var(--border); border-radius: 8px;
+    padding: 10px 12px; font-family: var(--mono); font-size: 12px; margin-top: 10px;
+    white-space: pre-wrap; max-height: 120px; overflow: auto;
+  }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand"><span class="brand-dot"></span>R36HD Studio</div>
+    <select id="rootSelect" style="min-width:250px"></select>
+    <input id="customRoot" type="text" placeholder="Or custom /Volumes/... path" style="width:220px" />
+    <button onclick="loadLibrary()">Load</button>
+    <div class="spacer"></div>
+    <button id="ejectBtn" onclick="ejectSD()">Safe Eject SD</button>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="emulator" onclick="switchTab('emulator')">R36HD Live Emulator & App Lab</button>
+    <button class="tab" data-tab="library" onclick="switchTab('library')">Library & Covers</button>
+    <button class="tab" data-tab="patcher" onclick="switchTab('patcher')">PT-BR Auto-Patcher</button>
+  </div>
+
+  <div class="container">
+    <div id="scrapeProgress" class="progress-box hidden"></div>
+
+    <!-- R36HD LIVE EMULATOR & APP LAB TAB -->
+    <div id="tab-emulator">
+      <div class="emu-layout">
+        <!-- Left: Translucent Purple R36HD Virtual Handheld -->
+        <div>
+          <div class="r36-shell">
+            <div class="r36-shoulders">
+              <button class="r36-btn" style="flex:1;height:26px" data-bit="12">L2 (1)</button>
+              <button class="r36-btn" style="flex:1;height:26px" data-bit="10">L1 (A)</button>
+              <button class="r36-btn" style="flex:1;height:26px" data-bit="11">R1 (E)</button>
+              <button class="r36-btn" style="flex:1;height:26px" data-bit="13">R2 (2)</button>
+            </div>
+            <div class="r36-bezel">
+              <div class="r36-viewport">
+                <!-- Live 640x480 canvas: renders REAL TreeFrogUI (frogui_real.dylib) AND 60FPS Native C Apps! -->
+                <canvas id="emuCanvas" class="r36-screen" width="640" height="480"></canvas>
+                <!-- Retro ROM EmulatorJS iframe (auto-launched when you press A on a ROM inside REAL TreeFrogUI!) -->
+                <iframe id="romFrame" class="r36-iframe hidden" allow="autoplay"></iframe>
+              </div>
+              <div class="r36-status">
+                <span id="emuConn">Booting REAL TreeFrogUI...</span>
+                <span id="emuFps">640×480</span>
+              </div>
+            </div>
+            <div class="r36-controls">
+              <div class="dpad">
+                <div></div><button class="r36-btn" data-bit="4">▲</button><div></div>
+                <button class="r36-btn" data-bit="6">◀</button><div style="background:#14151c;border-radius:6px;"></div><button class="r36-btn" data-bit="7">▶</button>
+                <div></div><button class="r36-btn" data-bit="5">▼</button><div></div>
+              </div>
+              <div class="mid-btns">
+                <button class="r36-btn pill-btn" data-bit="2">SELECT (Shift)</button>
+                <button class="r36-btn pill-btn" data-bit="3">START (Enter)</button>
+              </div>
+              <div class="abxy">
+                <div></div><button class="r36-btn" data-bit="9" title="Key Q">X<span style="font-size:9px;opacity:.6;margin-left:1px">Q</span></button><div></div>
+                <button class="r36-btn" data-bit="1" title="Key W">Y<span style="font-size:9px;opacity:.6;margin-left:1px">W</span></button><div></div><button class="r36-btn" data-bit="8" title="Key D">A<span style="font-size:9px;opacity:.6;margin-left:1px">D</span></button>
+                <div></div><button class="r36-btn" data-bit="0" title="Key S">B<span style="font-size:9px;opacity:.6;margin-left:1px">S</span></button><div></div>
+              </div>
+            </div>
+          </div>
+          <div class="toolbar" style="margin-top:12px;">
+            <button class="primary" onclick="exitToTreeFrogOS()">TreeFrogUI Home (Esc)</button>
+            <button id="audioBtn" onclick="toggleAudio()">Enable Sound</button>
+            <button onclick="resetEmu()">Reset</button>
+          </div>
+          <div class="muted" style="font-size:11.5px;margin-top:4px;">
+            Controls: <strong>Arrows</strong> = D-Pad · <strong>Q/W</strong> = X/Y · <strong>S/D</strong> = B/A · <strong>A/E</strong> = L1/R1 · <strong>1/2</strong> = L2/R2 · <strong>Enter</strong> = Start · <strong>Shift</strong> = Select · <strong>Esc</strong> = Menu
+          </div>
+        </div>
+
+        <!-- Right: Live Native App Editor & MIPS32 Cross-Compiler -->
+        <div>
+          <div class="toolbar">
+            <select id="appSelect" style="min-width:190px" onchange="selectApp(this.value)"></select>
+            <button class="primary" onclick="saveAndRunApp()">Build & Run Live</button>
+            <button class="good" onclick="deployAppToSD()">Deploy MIPS32 to R36HD SD</button>
+            <button onclick="createNewApp()">+ New App</button>
+          </div>
+          <textarea id="codeEditor" class="code-editor" spellcheck="false"></textarea>
+          <div id="buildOut" class="console-out muted">Ready — edits compile to native Mac .dylib (live preview) & MIPS32r2 .so (real R36HD hardware).</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIBRARY & COVERS TAB -->
+    <div id="tab-library" class="hidden">
+      <div class="stats-row" id="statsRow"></div>
+
+      <div class="toolbar">
+        <button class="primary" id="scrapeAllBtn" onclick="startScrape(false)">Scrape Missing Covers (All Consoles)</button>
+        <button id="scrapeSelBtn" onclick="startScrape(true)" disabled>Scrape Selected Console</button>
+        <label style="display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px;">
+          <input type="checkbox" id="overwriteChk" /> Overwrite existing
+        </label>
+      </div>
+
+      <div class="console-grid" id="consoleGrid"></div>
+
+      <div id="gamesSection" class="hidden">
+        <div class="toolbar">
+          <strong id="gamesHeading"></strong>
+          <input id="gameSearch" type="text" placeholder="Filter games..." oninput="loadGames()" style="width:240px" />
+          <label style="display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px;">
+            <input type="checkbox" id="missingOnlyChk" onchange="loadGames()" /> Missing covers only
+          </label>
+          <span class="muted" id="gamesCount"></span>
+        </div>
+        <div class="game-grid" id="gameGrid"></div>
+      </div>
+    </div>
+
+    <!-- PT-BR AUTO-PATCHER TAB -->
+    <div id="tab-patcher" class="hidden">
+      <div class="stats-row" id="pobreStatsRow"></div>
+
+      <div class="toolbar">
+        <button class="primary" onclick="loadPobreMatches(false)">Refresh PT-BR Matches</button>
+        <select id="pobreFolderFilter" onchange="renderPobreList()">
+          <option value="">All Consoles</option>
+        </select>
+        <input id="pobreSearch" type="text" placeholder="Search matched PT-BR games (Chrono, Zelda, Mario, Sonic...)" style="width:320px" oninput="renderPobreList()" />
+        <label style="display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px;">
+          <input type="checkbox" id="pobreExactOnly" checked onchange="renderPobreList()" /> Exact CRC32 verified only
+        </label>
+        <div class="spacer"></div>
+        <label style="display:flex;align-items:center;gap:6px;">
+          Output:
+          <select id="patchMode">
+            <option value="copy_ptbr">Create "(PT-BR)" copy + keep cover</option>
+            <option value="replace_inplace">Patch in-place (backs up original)</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="pobreList" style="display:flex;flex-direction:column;gap:10px;margin-bottom:24px;"></div>
+
+      <details style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;">
+        <summary style="cursor:pointer;font-weight:600;">Manual Patch Upload / Scan ~/Downloads (for custom .bps / .ips / .zip patches)</summary>
+        <div class="toolbar" style="margin-top:12px;">
+          <button onclick="scanDownloadsForPatches()">Scan ~/Downloads for Patches</button>
+          <button onclick="loadRomHashTable(true)">Re-Hash SD Card ROMs</button>
+        </div>
+        <div class="dropzone" id="dropzone" onclick="document.getElementById('patchInput').click()">
+          <div style="font-size:15px;font-weight:600;">Drop .bps, .ips, or .zip patches here</div>
+          <div class="muted" style="margin-top:4px;">Auto-matches CRC32 + SNES 512B header variants on your SD card.</div>
+          <input id="patchInput" type="file" multiple accept=".bps,.ips,.zip" class="hidden" onchange="handlePatchFiles(this.files)" />
+        </div>
+        <div id="patchStatus" class="muted" style="margin-top:10px;"></div>
+        <div id="patchResults"></div>
+        <div style="margin-top:16px;">
+          <div class="toolbar">
+            <strong>All SD Card ROMs (CRC32 Index)</strong>
+            <select id="hashFolderFilter" onchange="loadRomHashTable(false)"><option value="">All Consoles</option></select>
+            <input id="hashSearch" type="text" placeholder="Filter by name or CRC32..." style="width:240px" oninput="loadRomHashTable(false)" />
+            <span id="hashTableCount" class="muted"></span>
+          </div>
+          <div id="romHashTable" style="display:flex;flex-direction:column;gap:6px;"></div>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- MANUAL COVER PICKER MODAL -->
+  <div class="modal-bg" id="coverModal" onclick="if(event.target===this)closeModal()">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <strong id="modalTitle">Pick Box Art</strong>
+        <button onclick="closeModal()">Close</button>
+      </div>
+      <div class="toolbar" style="margin-top:12px;">
+        <input id="coverSearchInput" type="text" style="flex:1" placeholder="Search Libretro Thumbnails..." onkeydown="if(event.key==='Enter')searchCover()" />
+        <button class="primary" onclick="searchCover()">Search</button>
+      </div>
+      <div id="coverResults" class="cover-picks"></div>
+    </div>
+  </div>
+
+<script>
+let currentRoot = "";
+let libraryData = null;
+let selectedFolder = null;
+let modalRom = null;
+let scrapeTimer = null;
+
+async function api(url, opts) {
+  const r = await fetch(url, opts);
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.error || r.statusText);
+  return d;
+}
+
+function switchTab(name) {
+  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+  document.getElementById('tab-emulator').classList.toggle('hidden', name !== 'emulator');
+  document.getElementById('tab-library').classList.toggle('hidden', name !== 'library');
+  document.getElementById('tab-patcher').classList.toggle('hidden', name !== 'patcher');
+  if (name === 'patcher' && currentRoot) loadPobreMatches(false);
+}
+
+let pobreData = null;
+
+async function loadPobreMatches(force) {
+  if (pobreData && !force) { renderPobreList(); return; }
+  const list = document.getElementById('pobreList');
+  list.innerHTML = '<div class="muted">Scanning your SD card ROMs against 970+ PO.B.R.E. Portuguese translations...</div>';
+  try {
+    pobreData = await api('/api/pobre/matches?root=' + encodeURIComponent(currentRoot));
+    const stats = document.getElementById('pobreStatsRow');
+    const byStr = Object.entries(pobreData.by_folder).map(([k, v]) => `${k.toUpperCase()}: ${v}`).join(' · ');
+    stats.innerHTML = `
+      <div class="stat"><div class="stat-label">PO.B.R.E. Catalog</div><div class="stat-val">${pobreData.catalog_size}</div></div>
+      <div class="stat"><div class="stat-label">Matched On Your SD</div><div class="stat-val" style="color:var(--accent)">${pobreData.matched_games}</div></div>
+      <div class="stat"><div class="stat-label">Exact CRC32 Verified</div><div class="stat-val" style="color:var(--green)">${pobreData.exact_crc_games}</div></div>
+      <div class="stat"><div class="stat-label">By Console</div><div class="stat-val" style="font-size:14px;margin-top:10px;">${byStr || '—'}</div></div>
+    `;
+    const fSel = document.getElementById('pobreFolderFilter');
+    fSel.innerHTML = '<option value="">All Consoles (' + pobreData.matched_games + ')</option>' +
+      Object.entries(pobreData.by_folder).sort((a,b) => b[1]-a[1]).map(([k,v]) => `<option value="${k}">${k.toUpperCase()} (${v})</option>`).join('');
+    renderPobreList();
+  } catch (e) {
+    list.innerHTML = `<div style="color:var(--red)">Error: ${escapeHtml(e.message)}</div>`;
+  }
+}
+
+function renderPobreList() {
+  if (!pobreData) return;
+  const folder = document.getElementById('pobreFolderFilter').value;
+  const q = document.getElementById('pobreSearch').value.trim().toLowerCase();
+  const exactOnly = document.getElementById('pobreExactOnly').checked;
+
+  const filtered = pobreData.items.filter(it => {
+    if (folder && it.rom.folder !== folder) return false;
+    if (exactOnly && it.best_match_kind !== 'exact_crc') return false;
+    if (q) {
+      const hay = (it.rom.filename + ' ' + it.translations.map(t => t.title + ' ' + t.game_title).join(' ')).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const list = document.getElementById('pobreList');
+  if (!filtered.length) {
+    list.innerHTML = '<div class="muted">No matching translations for this filter.</div>';
+    return;
+  }
+
+  list.innerHTML = filtered.slice(0, 120).map((it, idx) => {
+    const r = it.rom;
+    const tr0 = it.translations[0];
+    const selId = 'pobre-sel-' + idx;
+    const isExact = it.best_match_kind === 'exact_crc';
+    const badge = isExact
+      ? '<span class="badge green">EXACT CRC32</span>'
+      : `<span class="badge amber">${it.best_match_kind.toUpperCase()}</span>`;
+    const opts = it.translations.map(t =>
+      `<option value="${escapeAttr(t.id)}">${escapeHtml(t.title)} — ${escapeHtml(t.progress || 'PT-BR')} (${escapeHtml(t.patch_type || 'IPS/BPS')})</option>`
+    ).join('');
+    return `
+      <div class="patch-card" style="margin-top:0;display:flex;gap:14px;align-items:center;flex-wrap:wrap;">
+        ${tr0.preview_img ? `<img loading="lazy" src="${escapeAttr(tr0.preview_img)}" style="width:96px;height:72px;object-fit:cover;border-radius:6px;border:1px solid var(--border);background:#000;" onerror="this.style.display='none'" />` : ''}
+        <div style="flex:1;min-width:260px;">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="badge">${escapeHtml(r.folder)}</span>
+            ${badge}
+            ${it.already_translated ? '<span class="badge green">ALREADY PT-BR</span>' : ''}
+            <strong>${escapeHtml(tr0.game_title)}</strong>
+          </div>
+          <div class="mono muted" style="margin-top:4px;font-size:11.5px;">
+            SD ROM: ${escapeHtml(r.filename)} · CRC ${r.crc32 || 'N/A'}
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <select id="${selId}" style="max-width:440px;font-size:12.5px;">${opts}</select>
+            <button class="good" onclick="applyPobrePatch('${selId}', ${escapeAttr(JSON.stringify(r))}, this)">Download & Translate to PT-BR</button>
+            <a class="link-btn" style="padding:5px 9px;font-size:11.5px;text-decoration:none;" href="${escapeAttr(tr0.page_url)}" target="_blank">Info</a>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('') + (filtered.length > 120 ? `<div class="muted">Showing first 120 of ${filtered.length} — use filter or search to narrow down.</div>` : '');
+}
+
+async function applyPobrePatch(selId, romInfo, btn) {
+  const trId = document.getElementById(selId).value;
+  const mode = document.getElementById('patchMode').value;
+  btn.disabled = true;
+  btn.textContent = 'Downloading & patching...';
+  try {
+    const res = await api('/api/pobre/apply', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ translation_id: trId, rom_path: romInfo.rom_path, mode }),
+    });
+    btn.textContent = 'Translated (PT-BR)!';
+    btn.className = 'good';
+    const playBtn = document.createElement('button');
+    playBtn.className = 'primary';
+    playBtn.textContent = 'Play PT-BR Live!';
+    const outName = res.output_rom.split('/').pop();
+    playBtn.onclick = () => testRomInEmulator({
+      filename: outName, rom_path: res.output_rom, folder: romInfo.folder, system_id: romInfo.system_id,
+    });
+    btn.parentElement.appendChild(playBtn);
+    pobreData = null;
+    await loadLibrary();
+  } catch (e) {
+    btn.disabled = false;
+    btn.textContent = 'Download & Translate to PT-BR';
+    alert('Auto-patch note:\n' + e.message);
+  }
+}
+
+/* ---------------- REAL TreeFrogUI + 60 FPS Native C Apps + Retro ROMs ---------------- */
+let emuMode = "frogui"; // "frogui" | "native" | "rom"
+let emuWs = null;
+let emuAppId = "pocket_synth";
+let btnMask = 0;
+let audioCtx = null;
+let audioEnabled = false;
+let nextAudioTime = 0;
+let fpsFrames = 0, fpsLast = performance.now();
+
+/* Precomputed 65536-entry RGB565 -> ABGR32 LUT (unpacks 640x480 in ~0.3ms!) */
+const RGB565_LUT = new Uint32Array(65536);
+for (let p = 0; p < 65536; p++) {
+  const r = (((p >> 11) & 0x1F) * 255 / 31) | 0;
+  const g = (((p >> 5)  & 0x3F) * 255 / 63) | 0;
+  const b = ((p & 0x1F) * 255 / 31) | 0;
+  RGB565_LUT[p] = (255 << 24) | (b << 16) | (g << 8) | r;
+}
+
+const SYS_TO_EJS = {
+  gba: "gba", snes: "snes", sega: "segaMD", sms: "segaMS", gg: "segaGG",
+  gb: "gb", nes: "nes", ps1: "psx", pce: "pce", ngpc: "ngp", wswan: "ws",
+  segacd: "segaCD", "32x": "sega32x", a26: "atari2600", a78: "atari7800", lnx: "lynx", arcade: "arcade",
+};
+
+/* Exact user keybindings: Arrows = D-Pad, Q = X, W = Y, S = B, D = A, A = L1, E = R1, Enter = Start, Shift = Select */
+const KEY_TO_BIT = {
+  ArrowUp: 4,
+  ArrowDown: 5,
+  ArrowLeft: 6,
+  ArrowRight: 7,
+  KeyQ: 9,        // X
+  KeyW: 1,        // Y
+  KeyS: 0,        // B
+  KeyD: 8,        // A
+  KeyA: 10,       // L1
+  KeyE: 11,       // R1
+  Digit1: 12,     // L2
+  Digit2: 13,     // R2
+  Enter: 3,       // START
+  ShiftLeft: 2, ShiftRight: 2, // SELECT
+};
+
+const BIT_TO_KEYEVT = {
+  4: { key: "ArrowUp", code: "ArrowUp", keyCode: 38 },
+  5: { key: "ArrowDown", code: "ArrowDown", keyCode: 40 },
+  6: { key: "ArrowLeft", code: "ArrowLeft", keyCode: 37 },
+  7: { key: "ArrowRight", code: "ArrowRight", keyCode: 39 },
+  9: { key: "q", code: "KeyQ", keyCode: 81 },
+  1: { key: "w", code: "KeyW", keyCode: 87 },
+  0: { key: "s", code: "KeyS", keyCode: 83 },
+  8: { key: "d", code: "KeyD", keyCode: 68 },
+  10: { key: "a", code: "KeyA", keyCode: 65 },
+  11: { key: "e", code: "KeyE", keyCode: 69 },
+  12: { key: "1", code: "Digit1", keyCode: 49 },
+  13: { key: "2", code: "Digit2", keyCode: 50 },
+  3: { key: "Enter", code: "Enter", keyCode: 13 },
+  2: { key: "Shift", code: "ShiftLeft", keyCode: 16 },
+};
+
+function syncBtnUI() {
+  document.querySelectorAll('.r36-btn[data-bit]').forEach(el => {
+    const bit = Number(el.dataset.bit);
+    el.classList.toggle('active', Boolean(btnMask & (1 << bit)));
+  });
+  if ((emuMode === 'frogui' || emuMode === 'native') && emuWs && emuWs.readyState === 1) {
+    emuWs.send('btn:' + btnMask);
+  }
+}
+
+function setBit(bit, on) {
+  const prev = btnMask;
+  if (on) btnMask |= (1 << bit); else btnMask &= ~(1 << bit);
+  if (btnMask !== prev) {
+    syncBtnUI();
+    if (emuMode === 'rom') {
+      const f = document.getElementById('romFrame');
+      const k = BIT_TO_KEYEVT[bit];
+      if (f && f.contentWindow && k) {
+        f.contentWindow.postMessage({ type: 'synth-key', down: on, ...k }, '*');
+      }
+    }
+    if (emuMode !== 'frogui' && (btnMask & (1 << 2)) && (btnMask & (1 << 3))) {
+      exitToTreeFrogOS();
+    }
+  }
+}
+
+window.addEventListener('message', ev => {
+  if (ev.data && ev.data.type === 'exit-rom') exitToTreeFrogOS();
+});
+
+window.addEventListener('keydown', e => {
+  if (document.activeElement && (document.activeElement.tagName === 'TEXTAREA' || document.activeElement.tagName === 'INPUT')) return;
+  if (e.key === 'Escape' && emuMode !== 'frogui') {
+    e.preventDefault();
+    exitToTreeFrogOS();
+    return;
+  }
+  if (e.code in KEY_TO_BIT) {
+    e.preventDefault();
+    if (!audioEnabled && emuMode === 'native') enableAudioSilent();
+    setBit(KEY_TO_BIT[e.code], true);
+  }
+});
+window.addEventListener('keyup', e => {
+  if (e.code in KEY_TO_BIT) {
+    setBit(KEY_TO_BIT[e.code], false);
+  }
+});
+
+document.querySelectorAll('.r36-btn[data-bit]').forEach(el => {
+  const bit = Number(el.dataset.bit);
+  const down = e => { e.preventDefault(); if (!audioEnabled && emuMode === 'native') enableAudioSilent(); setBit(bit, true); };
+  const up   = e => { e.preventDefault(); setBit(bit, false); };
+  el.addEventListener('pointerdown', down);
+  el.addEventListener('pointerup', up);
+  el.addEventListener('pointerleave', up);
+});
+
+function setEmuView(mode) {
+  emuMode = mode;
+  document.getElementById('emuCanvas').classList.toggle('hidden', mode === 'rom');
+  document.getElementById('romFrame').classList.toggle('hidden', mode !== 'rom');
+  if (mode === 'rom' && emuWs) { try { emuWs.close(); } catch {} emuWs = null; }
+  if (mode !== 'rom') { document.getElementById('romFrame').src = 'about:blank'; }
+}
+
+function exitToTreeFrogOS() {
+  connectRealFrogUI();
+}
+
+function launchRomInScreen(systemId, romPath, title) {
+  const core = SYS_TO_EJS[systemId] || 'snes';
+  const romUrl = '/api/rom?path=' + encodeURIComponent(romPath);
+  const biosUrl = core === 'gba' ? ('/api/bios?root=' + encodeURIComponent(currentRoot) + '&name=gba_bios.bin') : '';
+  setEmuView('rom');
+  const frame = document.getElementById('romFrame');
+  frame.src = `/emu-frame?core=${encodeURIComponent(core)}&rom=${encodeURIComponent(romUrl)}&bios=${encodeURIComponent(biosUrl)}&title=${encodeURIComponent(title)}`;
+  frame.onload = () => { try { frame.contentWindow.focus(); } catch {} };
+  document.getElementById('emuConn').textContent = `${core.toUpperCase()} · ${title}`;
+  document.getElementById('emuConn').style.color = '#38bdf8';
+  document.getElementById('emuFps').textContent = 'LIVE ROM';
+}
+
+function _attachBinaryFrameRenderer(ws, label) {
+  const canvas = document.getElementById('emuCanvas');
+  const ctx = canvas.getContext('2d');
+  let imgData = null;
+  let img32 = null;
+
+  ws.binaryType = 'arraybuffer';
+  ws.onopen = () => {
+    document.getElementById('emuConn').textContent = label;
+    document.getElementById('emuConn').style.color = 'var(--green)';
+    ws.send('btn:' + btnMask);
+  };
+  ws.onclose = () => {
+    if (emuWs === ws) {
+      document.getElementById('emuConn').textContent = 'Stopped';
+      document.getElementById('emuConn').style.color = 'var(--muted)';
+    }
+  };
+  ws.onmessage = ev => {
+    if (typeof ev.data === 'string') {
+      try {
+        const msg = JSON.parse(ev.data);
+        if (msg.launch) {
+          const L = msg.launch;
+          if (L.type === 'rom') {
+            launchRomInScreen(L.system_id, L.rom_path, L.title);
+          } else if (L.type === 'native') {
+            emuAppId = L.app_id;
+            document.getElementById('appSelect').value = emuAppId;
+            selectApp(emuAppId, true);
+          } else {
+            alert(`"${L.name}" is a pre-compiled MIPS32 port/app that runs natively on your physical R36HD! Returning to TreeFrogUI.`);
+            connectRealFrogUI();
+          }
+        }
+      } catch {}
+      return;
+    }
+
+    const buf = ev.data;
+    const view = new DataView(buf);
+    const w = view.getUint16(0, true);
+    const h = view.getUint16(2, true);
+    const af = view.getUint16(4, true);
+    const fmt = view.getUint16(6, true); // 0=RGBA, 1=RGB565 (8-byte aligned header!)
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w; canvas.height = h; imgData = null; img32 = null;
+    }
+    if (!imgData) {
+      imgData = ctx.createImageData(w, h);
+      img32 = new Uint32Array(imgData.data.buffer);
+    }
+    let audioOff = 8;
+    if (fmt === 1) {
+      const pxCount = w * h;
+      const src16 = new Uint16Array(buf, 8, pxCount);
+      for (let i = 0; i < pxCount; i++) img32[i] = RGB565_LUT[src16[i]];
+      audioOff = 8 + pxCount * 2;
+    } else {
+      const rgbaLen = w * h * 4;
+      imgData.data.set(new Uint8ClampedArray(buf, 8, rgbaLen));
+      audioOff = 8 + rgbaLen;
+    }
+    ctx.putImageData(imgData, 0, 0);
+
+    if (audioEnabled && audioCtx && af > 0) {
+      const pcm = new Int16Array(buf, audioOff, af * 2);
+      const ab = audioCtx.createBuffer(2, af, 44100);
+      const L = ab.getChannelData(0), R = ab.getChannelData(1);
+      for (let i = 0; i < af; i++) { L[i] = pcm[i * 2] / 32768; R[i] = pcm[i * 2 + 1] / 32768; }
+      const src = audioCtx.createBufferSource();
+      src.buffer = ab;
+      src.connect(audioCtx.destination);
+      const now = audioCtx.currentTime;
+      if (nextAudioTime < now || nextAudioTime > now + 0.15) nextAudioTime = now + 0.03;
+      src.start(nextAudioTime);
+      nextAudioTime += af / 44100;
+    }
+
+    fpsFrames++;
+    const nowMs = performance.now();
+    if (nowMs - fpsLast >= 500) {
+      document.getElementById('emuFps').textContent = `${w}×${h} · ${Math.round(fpsFrames * 1000 / (nowMs - fpsLast))} FPS`;
+      fpsFrames = 0; fpsLast = nowMs;
+    }
+  };
+}
+
+function connectRealFrogUI() {
+  if (!currentRoot) return;
+  if (emuWs) { try { emuWs.close(); } catch {} emuWs = null; }
+  setEmuView('frogui');
+  const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
+  const ws = new WebSocket(`${proto}//${location.host}/ws/frogui?root=${encodeURIComponent(currentRoot)}`);
+  emuWs = ws;
+  _attachBinaryFrameRenderer(ws, 'REAL TreeFrogUI · ' + currentRoot.split('/').pop());
+}
+
+function connectEmulator(appId) {
+  emuAppId = appId;
+  if (emuWs) { try { emuWs.close(); } catch {} emuWs = null; }
+  setEmuView('native');
+  const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
+  const ws = new WebSocket(`${proto}//${location.host}/ws/emu?app=${encodeURIComponent(appId)}`);
+  emuWs = ws;
+  _attachBinaryFrameRenderer(ws, 'NATIVE 60FPS · ' + appId);
+}
+
+function enableAudioSilent() {
+  if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)({ sampleRate: 44100 });
+  if (audioCtx.state === 'suspended') audioCtx.resume();
+  audioEnabled = true;
+  nextAudioTime = audioCtx.currentTime + 0.04;
+  document.getElementById('audioBtn').textContent = 'Mute Sound';
+}
+
+function toggleAudio() {
+  if (audioEnabled) {
+    audioEnabled = false;
+    document.getElementById('audioBtn').textContent = 'Enable Sound';
+  } else {
+    enableAudioSilent();
+  }
+}
+
+function pulseBit(bit, ms = 65) {
+  setBit(bit, true);
+  setTimeout(() => setBit(bit, false), ms);
+}
+
+/* Make the 640x480 screen directly clickable, double-clickable, right-clickable, and scrollable! */
+(function setupClickableScreen() {
+  const cv = document.getElementById('emuCanvas');
+  let wheelAcc = 0;
+
+  cv.addEventListener('wheel', e => {
+    if (emuMode !== 'frogui') return;
+    e.preventDefault();
+    wheelAcc += e.deltaY;
+    if (wheelAcc >= 28) { wheelAcc = 0; pulseBit(5, 45); }       // Down
+    else if (wheelAcc <= -28) { wheelAcc = 0; pulseBit(4, 45); } // Up
+  }, { passive: false });
+
+  cv.addEventListener('contextmenu', e => {
+    e.preventDefault();
+    if (document.activeElement) document.activeElement.blur();
+    pulseBit(0, 70); // Right-click = B (Back)
+  });
+
+  cv.addEventListener('click', e => {
+    if (document.activeElement) document.activeElement.blur();
+    if (!audioEnabled && emuMode === 'native') enableAudioSilent();
+    if (emuMode !== 'frogui') {
+      pulseBit(8, 70); // Tap A in native apps
+      return;
+    }
+    const r = cv.getBoundingClientRect();
+    const nx = (e.clientX - r.left) / r.width;   // 0..1 (640px)
+    const ny = (e.clientY - r.top) / r.height;   // 0..1 (480px)
+
+    // Top bar (RECENTS | GAMES | APPS | SETTINGS) -> L1 / R1 tab switch
+    if (ny < 0.11) {
+      pulseBit(nx < 0.35 ? 10 : 11, 70);
+      return;
+    }
+    // Bottom legend bar (X-SEARCH | SEL-OPTIONS | A-ENTER | B-BACK)
+    if (ny > 0.89) {
+      if (nx < 0.56) pulseBit(9, 70);       // X-SEARCH
+      else if (nx < 0.75) pulseBit(2, 70);  // SEL-OPTIONS
+      else if (nx < 0.88) pulseBit(8, 70);  // A-ENTER
+      else pulseBit(0, 70);                 // B-BACK
+      return;
+    }
+    // Right-side Box Art / Preview panel -> A (Enter / Launch)
+    if (nx > 0.65) {
+      pulseBit(8, 70);
+      return;
+    }
+    // Left/center list area: top third = Up, bottom third = Down, middle = A (Enter)
+    if (ny < 0.38) pulseBit(4, 55);         // UP
+    else if (ny > 0.62) pulseBit(5, 55);    // DOWN
+    else pulseBit(8, 70);                   // A (Enter)
+  });
+
+  cv.addEventListener('dblclick', e => {
+    e.preventDefault();
+    if (emuMode === 'frogui') pulseBit(8, 75); // Double-click = A (Enter / Launch)
+  });
+})();
+
+function resetEmu() {
+  if (emuMode === 'frogui') {
+    connectRealFrogUI();
+  } else if (emuMode === 'native') {
+    if (emuWs && emuWs.readyState === 1) emuWs.send('reset');
+    else connectEmulator(emuAppId);
+  } else if (emuMode === 'rom') {
+    const f = document.getElementById('romFrame');
+    if (f && f.src && f.src !== 'about:blank') {
+      const u = new URL(f.src, location.origin);
+      u.searchParams.set('_r', String(Date.now()));
+      f.src = u.pathname + u.search;
+    }
+  }
+}
+
+async function loadApps() {
+  const { apps } = await api('/api/apps');
+  const sel = document.getElementById('appSelect');
+  sel.innerHTML = apps.map(a => `<option value="${a.id}">${a.name} (${a.id}.c)</option>`).join('');
+  if (apps.length) {
+    if (!apps.some(a => a.id === emuAppId)) emuAppId = apps[0].id;
+    sel.value = emuAppId;
+    await selectApp(emuAppId, false);
+  }
+}
+
+async function selectApp(appId, launchNow = true) {
+  emuAppId = appId;
+  const { code } = await api('/api/apps/source?id=' + encodeURIComponent(appId));
+  document.getElementById('codeEditor').value = code;
+  if (launchNow) connectEmulator(appId);
+}
+
+async function saveAndRunApp() {
+  const out = document.getElementById('buildOut');
+  out.textContent = 'Compiling ' + emuAppId + '.c ...';
+  try {
+    const res = await api('/api/apps/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: emuAppId, code: document.getElementById('codeEditor').value }),
+    });
+    if (!res.build.ok) {
+      out.style.color = 'var(--red)';
+      out.textContent = 'Compile error:\n' + res.build.error;
+      return;
+    }
+    out.style.color = 'var(--green)';
+    out.textContent = 'Built native Mac preview in <0.2s — streaming live to Virtual R36HD!';
+    connectEmulator(emuAppId);
+  } catch (e) {
+    out.style.color = 'var(--red)';
+    out.textContent = e.message;
+  }
+}
+
+async function deployAppToSD() {
+  const out = document.getElementById('buildOut');
+  out.style.color = 'var(--muted)';
+  out.textContent = 'Cross-compiling MIPS32r2 .so & deploying to ' + currentRoot + '/roms/ports/ ...';
+  try {
+    await api('/api/apps/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: emuAppId, code: document.getElementById('codeEditor').value }),
+    });
+    const res = await api('/api/apps/deploy', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: emuAppId, root: currentRoot }),
+    });
+    if (!res.ok) {
+      out.style.color = 'var(--red)';
+      out.textContent = 'MIPS32 build/deploy failed:\n' + res.error;
+      return;
+    }
+    out.style.color = 'var(--green)';
+    out.textContent = `DEPLOYED "${res.name}" to R36HD!\n` +
+      `Binary: ${res.so_path} (${(res.size/1024).toFixed(1)} KB)\n` +
+      `ELF: MIPS32r2=${res.elf.mips32r2} O32=${res.elf.o32} flags=${res.elf.e_flags} ✓\n` +
+      `Launcher + auto boxart ready under Games -> Ports!`;
+  } catch (e) {
+    out.style.color = 'var(--red)';
+    out.textContent = e.message;
+  }
+}
+
+async function createNewApp() {
+  const name = prompt('New app name (e.g. "Cyber Clock" or "Brick Breaker"):');
+  if (!name) return;
+  const id = name.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '') || 'my_app';
+  const tpl = `#define R36_APP_NAME "${name.replace(/"/g, '')}"\n#define R36_APP_VERSION "1.0"\n#include "r36hd_app.h"\n\nstatic int x = 160, y = 120;\n\nstatic void app_init(void) { x = 160; y = 120; }\n\nstatic void app_frame(const R36Input *in, uint16_t *fb, int16_t *audio, int frames) {\n    (void)audio; (void)frames;\n    if (in->left) x -= 3;\n    if (in->right) x += 3;\n    if (in->up) y -= 3;\n    if (in->down) y += 3;\n    r36_clear(fb, r36_rgb(12, 13, 20));\n    r36_text(fb, 12, 12, R36_APP_NAME, r36_rgb(165, 105, 255), 2);\n    r36_circle(fb, x, y, 12, r36_rgb(45, 235, 255));\n}\n`;
+  await api('/api/apps/save', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ id, code: tpl }),
+  });
+  emuAppId = id;
+  await loadApps();
+  connectEmulator(id);
+}
+
+async function init() {
+  const { roots } = await api('/api/roots');
+  const sel = document.getElementById('rootSelect');
+  sel.innerHTML = roots.map(r => `<option value="${r.path}">${r.label}</option>`).join('');
+  if (roots.length) {
+    currentRoot = roots[0].path;
+    await loadLibrary();
+  }
+  await loadApps();
+  connectRealFrogUI();
+  pollScrape();
+}
+
+function getActiveRoot() {
+  const custom = document.getElementById('customRoot').value.trim();
+  return custom || document.getElementById('rootSelect').value;
+}
+
+async function loadLibrary() {
+  currentRoot = getActiveRoot();
+  if (!currentRoot) return;
+  try {
+    libraryData = await api('/api/library?root=' + encodeURIComponent(currentRoot));
+    renderStats();
+    renderConsoles();
+    if (emuMode === 'frogui' && emuWs) connectRealFrogUI();
+    if (selectedFolder) loadGames();
+  } catch (e) {
+    alert('Failed to load: ' + e.message);
+  }
+}
+
+function renderStats() {
+  const pct = libraryData.total_games ? Math.round(100 * libraryData.total_covers / libraryData.total_games) : 0;
+  document.getElementById('statsRow').innerHTML = `
+    <div class="stat"><div class="stat-label">Consoles Detected</div><div class="stat-val">${libraryData.consoles.length}</div></div>
+    <div class="stat"><div class="stat-label">Total Games</div><div class="stat-val">${libraryData.total_games.toLocaleString()}</div></div>
+    <div class="stat"><div class="stat-label">Covers Ready</div><div class="stat-val" style="color:var(--green)">${libraryData.total_covers.toLocaleString()}</div></div>
+    <div class="stat"><div class="stat-label">Coverage</div><div class="stat-val">${pct}%</div></div>
+  `;
+}
+
+function renderConsoles() {
+  const grid = document.getElementById('consoleGrid');
+  grid.innerHTML = libraryData.consoles.map(c => {
+    const pct = c.games ? Math.round(100 * c.covers / c.games) : 0;
+    const sel = selectedFolder === c.folder ? 'selected' : '';
+    return `
+      <div class="console-card ${sel}" onclick="selectConsole('${c.folder}')">
+        <div class="console-head">
+          <strong>${c.name}</strong>
+          <span class="badge">${c.folder}</span>
+        </div>
+        <div class="muted" style="margin-top:6px;font-size:12.5px;">
+          ${c.games} games · ${c.covers} covers (${pct}%)
+        </div>
+        <div class="bar"><div class="bar-fill" style="width:${pct}%"></div></div>
+      </div>
+    `;
+  }).join('');
+}
+
+async function selectConsole(folder) {
+  selectedFolder = folder;
+  document.getElementById('scrapeSelBtn').disabled = false;
+  renderConsoles();
+  document.getElementById('gamesSection').classList.remove('hidden');
+  document.getElementById('gamesHeading').textContent = 'roms/' + folder;
+  await loadGames();
+}
+
+async function loadGames() {
+  if (!selectedFolder) return;
+  const q = document.getElementById('gameSearch').value;
+  const missing = document.getElementById('missingOnlyChk').checked ? '1' : '0';
+  const { games } = await api(`/api/games?root=${encodeURIComponent(currentRoot)}&folder=${encodeURIComponent(selectedFolder)}&q=${encodeURIComponent(q)}&missing=${missing}`);
+  document.getElementById('gamesCount').textContent = `${games.length} shown`;
+  const slice = games.slice(0, 120);
+  document.getElementById('gameGrid').innerHTML = slice.map(g => {
+    const art = g.has_cover
+      ? `<img loading="lazy" src="/api/cover?path=${encodeURIComponent(g.cover_path)}&t=${Date.now()}" />`
+      : `<div class="no-art">No Cover</div>`;
+    const rhUrl = `https://www.romhacking.net/?page=translations&languageid=16&title=${encodeURIComponent(g.stem.replace(/\s*[\(\[][^\)\]]*[\)\]]/g,'').trim())}`;
+    return `
+      <div class="game-card">
+        <div class="game-art">${art}</div>
+        <div class="game-body">
+          <div class="game-title">${escapeHtml(g.stem)} ${g.is_ptbr ? '<span class="badge green">PT-BR</span>' : ''}</div>
+          <div class="game-actions">
+            <button onclick="openCoverModal(${escapeAttr(JSON.stringify(g))})">Pick Cover</button>
+            <a class="link-btn" href="${rhUrl}" target="_blank">PT-BR?</a>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('') + (games.length > 120 ? `<div class="muted" style="grid-column:1/-1;padding:12px;">Showing first 120 of ${games.length} — use search to filter.</div>` : '');
+}
+
+async function startScrape(selectedOnly) {
+  const folders = selectedOnly && selectedFolder ? [selectedFolder] : libraryData.consoles.map(c => c.folder);
+  const overwrite = document.getElementById('overwriteChk').checked;
+  await api('/api/scrape/start', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ root: currentRoot, folders, overwrite }),
+  });
+  pollScrape();
+}
+
+async function pollScrape() {
+  const st = await api('/api/scrape/status');
+  const box = document.getElementById('scrapeProgress');
+  if (st.running) {
+    box.classList.remove('hidden');
+    const c = st.current || {};
+    const pct = c.total ? Math.round(100 * (c.done || 0) / c.total) : 0;
+    box.innerHTML = `
+      <div style="display:flex;justify-content:space-between;">
+        <strong>Scraping ${c.system || '...'} (${c.folder || ''})</strong>
+        <span class="mono">${c.done || 0} / ${c.total || 0} (${pct}%)</span>
+      </div>
+      <div class="bar"><div class="bar-fill" style="width:${pct}%"></div></div>
+      <div class="muted" style="margin-top:6px;font-size:12px;">
+        +${c.downloaded || 0} new · ${c.skipped || 0} existing · ${c.unmatched || 0} unmatched ${c.last ? '· ' + escapeHtml(c.last) : ''}
+      </div>
+    `;
+    clearTimeout(scrapeTimer);
+    scrapeTimer = setTimeout(pollScrape, 1000);
+  } else if (st.summary) {
+    box.classList.remove('hidden');
+    const dl = st.summary.reduce((a, x) => a + x.downloaded, 0);
+    const un = st.summary.reduce((a, x) => a + x.unmatched_count, 0);
+    box.innerHTML = `<strong style="color:var(--green)">Scrape complete!</strong> +${dl} covers downloaded (${un} unmatched). <button style="margin-left:10px" onclick="document.getElementById('scrapeProgress').classList.add('hidden')">Dismiss</button>`;
+    await loadLibrary();
+  } else if (st.error) {
+    box.classList.remove('hidden');
+    box.innerHTML = `<strong style="color:var(--red)">Scrape error:</strong> ${escapeHtml(st.error)}`;
+  }
+}
+
+function openCoverModal(game) {
+  modalRom = game;
+  document.getElementById('modalTitle').textContent = 'Pick cover for: ' + game.stem;
+  const clean = game.stem.replace(/\s*[\(\[][^\)\]]*[\)\]]/g, '').trim();
+  document.getElementById('coverSearchInput').value = clean;
+  document.getElementById('coverModal').classList.add('open');
+  searchCover();
+}
+
+function closeModal() {
+  document.getElementById('coverModal').classList.remove('open');
+}
+
+async function searchCover() {
+  const q = document.getElementById('coverSearchInput').value.trim();
+  const box = document.getElementById('coverResults');
+  box.innerHTML = '<div class="muted">Searching Libretro Thumbnails...</div>';
+  const { results } = await api(`/api/cover/search?folder=${encodeURIComponent(selectedFolder)}&q=${encodeURIComponent(q)}`);
+  if (!results.length) {
+    box.innerHTML = '<div class="muted">No box art found — try a shorter keyword.</div>';
+    return;
+  }
+  box.innerHTML = results.map(r => `
+    <div class="cover-pick" onclick="assignCover(${escapeAttr(JSON.stringify(r))})">
+      <img loading="lazy" src="${r.preview_url}" />
+      <div>${escapeHtml(r.filename.replace(/\.png$/i, ''))}</div>
+    </div>
+  `).join('');
+}
+
+async function assignCover(pick) {
+  await api('/api/cover/assign', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ rom_path: modalRom.path, repo: pick.repo, filename: pick.filename }),
+  });
+  closeModal();
+  await loadLibrary();
+}
+
+// Drag & Drop Patches
+const dz = document.getElementById('dropzone');
+dz.addEventListener('dragover', e => { e.preventDefault(); dz.classList.add('over'); });
+dz.addEventListener('dragleave', () => dz.classList.remove('over'));
+dz.addEventListener('drop', e => { e.preventDefault(); dz.classList.remove('over'); handlePatchFiles(e.dataTransfer.files); });
+
+async function handlePatchFiles(fileList) {
+  if (!fileList || !fileList.length) return;
+  const status = document.getElementById('patchStatus');
+  status.textContent = 'Hashing your SD card ROMs & inspecting patches...';
+  const files = [];
+  for (const f of fileList) {
+    const buf = await f.arrayBuffer();
+    const bytes = new Uint8Array(buf);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i += 8192) {
+      bin += String.fromCharCode(...bytes.subarray(i, i + 8192));
+    }
+    files.push({ name: f.name, b64: btoa(bin) });
+  }
+  try {
+    const res = await api('/api/patch/inspect', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ root: currentRoot, files }),
+    });
+    status.textContent = `Indexed ${res.indexed_roms} ROMs on SD card · Found ${res.patches.length} patch(es).`;
+    renderPatches(res.patches);
+  } catch (e) {
+    status.textContent = 'Error: ' + e.message;
+  }
+}
+
+function renderPatches(patches) {
+  const container = document.getElementById('patchResults');
+  container.innerHTML = patches.map(p => {
+    if (p.error) {
+      return `<div class="patch-card"><strong style="color:var(--red)">${escapeHtml(p.filename)}</strong>: ${escapeHtml(p.error)}</div>`;
+    }
+    const info = p.info;
+    const matchHtml = p.matches.length ? p.matches.map(m => {
+      const exact = m.match_type.startsWith('exact_crc');
+      const badgeCls = exact ? 'green' : 'amber';
+      const label = m.match_type === 'exact_crc' ? 'EXACT CRC32 MATCH'
+        : m.match_type === 'exact_crc_header_fix' ? `EXACT CRC32 (${m.header_fix})`
+        : m.match_type === 'title_hint_crc_mismatch' ? `TITLE HINT (CRC MISMATCH — ${Math.round(m.confidence*100)}%)`
+        : `TITLE MATCH (${Math.round(m.confidence*100)}%)`;
+      const canApply = info.format !== 'bps' || exact;
+      return `
+        <div class="match-row">
+          <span class="badge ${badgeCls}">${label}</span>
+          <strong>${escapeHtml(m.rom.folder)}/${escapeHtml(m.rom.filename)}</strong>
+          <span class="mono muted">CRC ${m.rom.crc32 || 'N/A'}</span>
+          <div class="spacer"></div>
+          <button class="${exact ? 'good' : 'primary'}" ${canApply ? '' : 'disabled'}
+            onclick="applyPatch('${p.patch_id}', ${escapeAttr(JSON.stringify(m.rom.rom_path))}, ${escapeAttr(JSON.stringify(m.header_fix || null))}, this)">
+            Apply Patch
+          </button>
+        </div>
+      `;
+    }).join('') : `<div class="muted" style="margin-top:8px;">No compatible ROM found on SD card${info.source_crc32 ? ' (needs CRC32 ' + info.source_crc32 + ')' : ''}.</div>`;
+
+    return `
+      <div class="patch-card">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <strong>${escapeHtml(info.filename)}</strong>
+          <span class="badge">${info.format.toUpperCase()}</span>
+          ${info.source_crc32 ? `<span class="mono muted">Requires CRC32: ${info.source_crc32}</span>` : '<span class="muted">IPS (no embedded CRC)</span>'}
+        </div>
+        ${matchHtml}
+      </div>
+    `;
+  }).join('');
+}
+
+async function scanDownloadsForPatches() {
+  const status = document.getElementById('patchStatus');
+  status.textContent = 'Scanning ~/Downloads for .bps / .ips / .zip patches & matching against ' + currentRoot + ' ...';
+  try {
+    const res = await api('/api/patch/scan_downloads?root=' + encodeURIComponent(currentRoot));
+    status.textContent = `Indexed ${res.indexed_roms} ROMs on SD card · Found ${res.patches.length} patch(es) in ~/Downloads.`;
+    renderPatches(res.patches);
+  } catch (e) {
+    status.textContent = 'Error: ' + e.message;
+  }
+}
+
+async function loadRomHashTable(force) {
+  const box = document.getElementById('romHashTable');
+  const cnt = document.getElementById('hashTableCount');
+  if (libraryData) {
+    const fSel = document.getElementById('hashFolderFilter');
+    if (fSel.options.length <= 1) {
+      libraryData.consoles.forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c.folder; opt.textContent = `${c.name} (${c.folder})`;
+        fSel.appendChild(opt);
+      });
+    }
+  }
+  const folder = document.getElementById('hashFolderFilter').value;
+  const q = document.getElementById('hashSearch').value;
+  cnt.textContent = 'Scanning SD ROM CRC32s...';
+  try {
+    const res = await api(`/api/patch/index?root=${encodeURIComponent(currentRoot)}&folder=${encodeURIComponent(folder)}&q=${encodeURIComponent(q)}&force=${force ? '1' : '0'}`);
+    cnt.textContent = `${res.matched} of ${res.total} ROMs`;
+    box.innerHTML = res.roms.slice(0, 60).map(r => {
+      const clean = r.filename.replace(/\.[^.]+$/, '').replace(/\s*[\(\[][^\)\]]*[\)\]]/g, '').trim();
+      const rh = `https://www.romhacking.net/?page=translations&languageid=16&title=${encodeURIComponent(clean)}`;
+      const br = `https://www.google.com/search?q=${encodeURIComponent('site:romhacking.net.br ' + clean)}`;
+      const isPt = r.filename.toLowerCase().includes('pt-br');
+      return `<div class="match-row" style="margin-top:0;">
+        <span class="badge">${escapeHtml(r.folder)}</span>
+        <strong style="flex:1;min-width:180px;">${escapeHtml(r.filename)} ${isPt ? '<span class="badge green">PT-BR</span>' : ''}</strong>
+        <span class="mono muted">CRC: ${r.crc32 || 'DISC'}${r.alt_crc32 ? ' / ' + r.alt_crc32 : ''}</span>
+        <a class="link-btn" style="padding:4px 8px;font-size:11px;text-decoration:none;" href="${rh}" target="_blank">ROMhacking PT-BR</a>
+        <a class="link-btn" style="padding:4px 8px;font-size:11px;text-decoration:none;" href="${br}" target="_blank">PO.B.R.E.</a>
+        <button style="padding:4px 8px;font-size:11px;" onclick="testRomInEmulator(${escapeAttr(JSON.stringify(r))})">Play Live</button>
+      </div>`;
+    }).join('');
+  } catch (e) {
+    cnt.textContent = 'Error: ' + e.message;
+  }
+}
+
+function testRomInEmulator(romInfo) {
+  switchTab('emulator');
+  launchRomInScreen(
+    romInfo.system_id || 'snes',
+    romInfo.rom_path,
+    romInfo.filename.replace(/\.[^.]+$/, '')
+  );
+}
+
+async function applyPatch(patchId, romPath, headerFix, btn) {
+  const mode = document.getElementById('patchMode').value;
+  btn.disabled = true;
+  btn.textContent = 'Patching...';
+  try {
+    const res = await api('/api/patch/apply', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ patch_id: patchId, rom_path: romPath, mode, header_fix: headerFix }),
+    });
+    btn.textContent = 'Patched!';
+    btn.className = 'good';
+    const playBtn = document.createElement('button');
+    playBtn.className = 'primary';
+    playBtn.textContent = 'Play Patched ROM Live!';
+    const outName = res.output_rom.split('/').pop();
+    const outFolder = res.output_rom.split('/').slice(-2, -1)[0];
+    playBtn.onclick = () => testRomInEmulator({
+      filename: outName, rom_path: res.output_rom, folder: outFolder,
+      system_id: (libraryData.consoles.find(c => c.folder === outFolder) || {}).system_id || 'snes',
+    });
+    btn.parentElement.appendChild(playBtn);
+    await loadLibrary();
+    await loadRomHashTable(true);
+  } catch (e) {
+    btn.disabled = false;
+    btn.textContent = 'Apply Patch';
+    alert('Patch failed: ' + e.message);
+  }
+}
+
+async function ejectSD() {
+  if (!confirm('Safely eject ' + currentRoot + '?')) return;
+  try {
+    const res = await api('/api/eject', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ root: currentRoot }),
+    });
+    alert(res.output || (res.ok ? 'Ejected!' : 'Failed'));
+  } catch (e) {
+    alert(e.message);
+  }
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function escapeAttr(s) { return escapeHtml(s); }
+
+init();
+</script>
+</body>
+</html>

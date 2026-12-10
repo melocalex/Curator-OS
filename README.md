@@ -1,0 +1,171 @@
+<div align="center">
+
+<img src="docs/screenshots/00_boot_splash.png" alt="Curator OS Atomic R36HD+ Boot Splash" width="540" />
+
+# Curator OS & R36HD Studio
+
+**A warm, contemporary, controller-first gaming library & interactive museum — engineered from scratch in C for MIPS32r2 retro handhelds (`640×480`) with complete English & Português (Brasil) parity.**
+
+![Platform](https://img.shields.io/badge/Hardware-HiChip%20HC16xx%20MIPS32r2-6366f1?style=flat-square)
+![Binary](https://img.shields.io/badge/MIPS32%20Core-1.0%20MB%20C-0b6b62?style=flat-square)
+![Languages](https://img.shields.io/badge/i18n-English%20%26%20Português%20(Brasil)-246343?style=flat-square)
+![Accessibility](https://img.shields.io/badge/Contrast-WCAG%202.2%20Verified%20Day%2FNight%2FHC-8a3d00?style=flat-square)
+![Offline](https://img.shields.io/badge/Runtime-100%25%20Offline--First-192332?style=flat-square)
+![Agentic](https://img.shields.io/badge/Workflow-AGENTS.md%20%2B%20ROM%20Scanner-70d7c7?style=flat-square)
+
+</div>
+
+---
+
+> **Curator OS** transforms an inexpensive retro handheld from a bare ROM file manager into a tactile, calm, visually rich interactive museum of video game history — combining the immediacy of Nintendo Switch, the library craft of SteamOS, the predictability of PSP XMB, the resume focus of OnionOS, and the lightweight speed of MinUI.
+
+---
+
+## Visual Tour (Native `640×480` Hardware Captures)
+
+Every screenshot below is captured **1:1 at native `640×480` RGB565** directly from the compiled C engine — zero desktop mockups.
+
+### Home — Authored Day (Warm Ivory) & Night (Quiet Cinema Lobby)
+| Day Palette (`#F4F1E9`) · English | Night Palette (`#101722`) · Português (Brasil) |
+| :---: | :---: |
+| ![Home Day EN](docs/screenshots/01_home_day_en.png) | ![Home Night PT-BR](docs/screenshots/02_home_night_pt.png) |
+
+### Console Browser, Controller A–Z Picker & Honest Classics (Present vs. Missing)
+| 55/45 Split + Progressive Thumbnails | Controller A–Z Letter Picker | Editorial Classics (`11/12` + Missing *EarthBound*) |
+| :---: | :---: | :---: |
+| ![SNES Browser](docs/screenshots/03_snes_browser_day_pt.png) | ![Letter Picker](docs/screenshots/04_snes_letter_picker_night_en.png) | ![Classics Missing](docs/screenshots/05_classics_missing_day_pt.png) |
+
+### Canonical Game Pages — Release Dates, Critical Reception, Fun Facts, Story & Player Voices
+| Overview: Dates, Metacritic/Famitsu & Fun Facts | Story Behind the Game & Sources | Missing-Art Fallback (No Play Button) |
+| :---: | :---: | :---: |
+| ![Details Overview](docs/screenshots/06b_details_overview_reception_pt.png) | ![Details Story](docs/screenshots/06_details_story_night_pt.png) | ![Missing Art](docs/screenshots/13_missing_classic_details_en.png) |
+
+### Interactive Gaming Museum (Featuring Brazilian Gaming History)
+| Tec Toy & Sega in Brazil + Playable Linked Games | Honest English Archival Fallback in PT-BR |
+| :---: | :---: |
+| ![Museum Brazil](docs/screenshots/07_museum_brazil_day_pt.png) | ![Museum Fallback](docs/screenshots/08_museum_en_fallback_pt.png) |
+
+### Forgiving Search, Settings, Accessibility Reflow & Storage Recovery
+| Forgiving Accent/Alias Search (`1.35 ms`) | Settings & Offline Auto Schedule | High Contrast + Large Text Reflow | Disconnected Storage Recovery |
+| :---: | :---: | :---: | :---: |
+| ![Search](docs/screenshots/09_search_forgiving_night_pt.png) | ![Settings](docs/screenshots/10_settings_night_en.png) | ![A11y Reflow](docs/screenshots/11_a11y_large_text_hc.png) | ![Storage Error](docs/screenshots/12_error_storage_disconnected.png) |
+
+---
+
+## Target Hardware & Device Tree Teardown
+
+Reverse-engineered directly from the device's unencrypted 271-node Flattened Device Tree (`dtb.bin`):
+
+| Component | Verified Hardware Specification | Notes |
+|---|---|---|
+| **SoC** | **HiChip HC16xx (`Hichip,1600`)** | Multimedia TV/projector SoC (not a Rockchip RK3326) |
+| **Main CPU** | Single-core **32-bit MIPS 74Kc (`MIPS32r2`)**, hard-float FPU, legacy NaN | PLL clocks `900 MHz` / `1188 MHz` · ELF `machine=8`, `flags=0x70001007` |
+| **Co-Processor** | **HiChip AVP RTOS** (`avp.uImage`) via `amprpc` | Offloads display engine, Mini-HDMI TX, I2S audio, and video decode |
+| **RAM** | **256 MB DDR total** (`175.6 MB` stock Linux → **`207.6 MB`** with `+32 MB` `mmz0` DTB reclaim) | Reclaims 32 MB from the unused 50.4 MB 1080p MP4 hardware decoder pool (`mmz0`) with instant `dtb.bin.orig` rollback |
+| **Graphics** | **No 3D GPU** · Hardware 2D blitter (`hc16xx-ge`) | Ideal for SNES, Mega Drive, GBA, GB/GBC, Master System, Game Gear, 2D/early-3D PS1 (`pcsx4all`), and native MIPS32 ports |
+| **Display & Video** | **640×480 4:3 IPS LCD** (PWM backlight) + **Mini-HDMI TX** | Full-speed TV output driven by AVP |
+| **USB / OTG** | **2× MUSB controllers** (`dr_mode = "host"` by default) | Supports external USB controllers via OTG adapter + MTP transfer mode via `libcomposite.ko` |
+| **Wireless / RTC** | No Wi-Fi/BT · Software fake-RTC (`zhijack.sh`) | Entire OS, search, classics, and Museum work **100% offline** |
+
+### Measured Performance Budgets
+- **Cold init + 2,647-game TSV catalog load:** `1,191.8 ms`
+- **Forgiving local search** (accents + aliases across 2,647 games): **`1.35 ms` avg**
+- **Sustained rapid scrolling** (120 frames, 180 ms settled-art debounce): **`0.69 ms / frame`**
+- **Bounded 24-slot artwork LRU cache:** **`660.6 KB`** (hard cap `< 4 MB` to protect emulator headroom)
+- **Compiled binary footprint:** `1.0 MB` stripped MIPS32r2 `.so` · `312 KB` macOS `.dylib`
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart TB
+    subgraph HW["R36HD Handheld (MIPS32r2 · 640x480 · Offline SD)"]
+        BOOT["U-Boot + Linux 4.4.186\n+ dtb.bin (+32 MB RAM)"] --> ZHI["zhijack.sh\n(Fast Launch Loop)"]
+        ZHI --> CUR["Curator OS (frogui_libretro.so)\n1.0 MB Native C Frontend"]
+        CUR --> DB["/frogui/curator/\ncatalog.tsv · collections.tsv · museum.tsv"]
+        CUR --> LAUNCH["frogui_launch.txt\n→ picoarch / Libretro Cores"]
+    end
+
+    subgraph MAC["R36HD Studio (macOS Companion & Live Emulator)"]
+        SRV["server.py + emulator.py\n(60 FPS WebSocket + Local /ejs-data/ WASM Cores)"]
+        SCAN["rom_scanner.py\n(Binary Header Sniffer + No-Intro CRC32 + Wikipedia)"]
+        PTBR["pobre.py + patcher.py + mass_translate.py\n(BPS/IPS + ZIP/RAR/7z + Brazil Flag Badge)"]
+        SYNC["curator_sync.py\n(Offline Bilingual Database Builder)"]
+        ZIG["build_curator.sh\n(clang macOS + zig cc MIPS32r2)"]
+    end
+
+    SCAN --> SYNC
+    PTBR --> SYNC
+    SYNC --> DB
+    ZIG --> CUR
+```
+
+---
+
+## Authored Semantic Color System (WCAG 2.2 Verified)
+
+Defined centrally in [`curator-os/curator_tokens.h`](curator-os/curator_tokens.h). Focus outlines use a visible **2px theme-surface gap** around filled primary actions plus a contrasting outer border over artwork.
+
+| Semantic Role | Day (Reading Room) | Night (Cinema Lobby) | High Contrast | Verified Min Contrast |
+|---|---|---|---|---|
+| Canvas | `#F4F1E9` | `#101722` | `#000000` | — |
+| Surface / Raised | `#FFFDF8` / `#E8E3DA` | `#192332` / `#263449` | `#0E1116` / `#1C2430` | — |
+| Primary / Secondary Text | `#20282B` / `#566267` | `#F1F4F7` / `#B7C4D3` | `#FFFFFF` / `#E2E8F0` | **4.92:1 – 21.00:1** |
+| Primary Action / Label | `#0B6B62` / `#FFFFFF` | `#70D7C7` / `#10211E` | `#FFE066` / `#000000` | **6.38:1 – 16.11:1** |
+| Focus Outline | `#8A3D00` | `#FFD27A` | `#00F0FF` | **5.98:1 – 14.91:1** |
+
+---
+
+## Core Tools Included
+
+### 1. ROM Scanner (`rom_scanner.py`)
+Drop in any unknown or Chinese-mangled cartridge ROM — **ROM Scanner** inspects its real binary header (`SNES LoROM/HiROM`, `GBA`, `Mega Drive SEGA`, `GB/GBC`, `Master System TMR SEGA`), hashes CRC32/SHA1 against No-Intro DATs, finds exact Brazilian Portuguese translations in PO.B.R.E., fetches verified Wikipedia EN/PT historical context, and maps it straight into Curator OS:
+
+```bash
+# Inspect an unknown ROM + pull verified Wikipedia EN/PT summary
+python3 rom_scanner.py "/path/to/mystery_rom.zip" --web
+
+# Full automated onboarding: identify → copy/rename → scrape box art → patch PT-BR → rebuild catalog
+python3 rom_scanner.py "/path/to/mystery_rom.zip" --web --apply --sd /Volumes/R36HD
+```
+
+### 2. R36HD Studio — Live 60 FPS Virtual Handheld & App Lab (`server.py`)
+Run the **exact compiled C Curator OS** on your Mac at 60 FPS reading/writing live to your SD card, play ROMs with **100% offline pre-downloaded WASM cores**, scrape covers, 1-click patch PT-BR translations, and live-code/cross-compile native C apps (`sdk/r36hd_app.h`):
+
+```bash
+# 1. Pre-download all 14 console WASM cores (~99 MB) for 100% offline play
+python3 scripts/fetch_ejs_cores.py
+
+# 2. Launch R36HD Studio at http://127.0.0.1:8765/
+python3 server.py --port 8765
+```
+
+### 3. Build Curator OS From Source (macOS + MIPS32r2 via Zig)
+Requires Homebrew `freetype`, `harfbuzz`, and `zig` (`0.13+`):
+
+```bash
+# Build both macOS preview (.dylib) and R36HD MIPS32r2 (.so)
+./build_curator.sh both
+
+# Deploy cleanly to SD card (without macOS ._ dotfiles)
+COPYFILE_DISABLE=1 cp build/frogui_libretro_mips.so /Volumes/R36HD/cubegm/cores/frogui_libretro.so
+dot_clean -m /Volumes/R36HD && sync
+```
+
+---
+
+## Agentic Development (`AGENTS.md`)
+
+This repository ships with a comprehensive **[`AGENTS.md`](AGENTS.md)** documenting:
+- Exact MIPS32r2 ABI flags, hardware limits, and rollback safety rules
+- Complete module architecture and WCAG/i18n/no-fabrication editorial rules
+- The exact **7-step Agentic New-Game Onboarding Pipeline** so any AI agent can analyze, rename, scrape, translate, enrich, and verify new games cleanly.
+
+---
+
+## Legal & Data Policy
+- **Zero copyrighted ROMs or BIOS files** are included in this repository (enforced via `.gitignore`).
+- Included `curator-data/` contains open editorial metadata, bilingual Museum essays, and collection definitions.
+- Included `covers/` contains resized box art thumbnails sourced from the community-maintained [Libretro Thumbnails](https://github.com/libretro-thumbnails) project for offline convenience.
+- Brazilian Portuguese fan-translation matching uses the open [PO.B.R.E. (`romhackersbr/romhackersbr-db`)](https://github.com/romhackersbr/romhackersbr-db) catalog.

@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""CLI for R36HD Studio: Box Art Scraper + PT-BR Translation Auto-Patcher."""
+from __future__ import annotations
+
+import argparse
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+from patcher import (
+    apply_patch_to_rom,
+    compute_rom_hashes,
+    extract_patches_from_upload,
+    inspect_patch_bytes,
+    match_patch_to_roms,
+)
+from scraper import scrape_folder
+from server import BACKUP_ROOT, resolve_roms_dir, scan_library, serve
+from systems import is_rom_file, resolve_system
+
+
+def cmd_scan(args: argparse.Namespace) -> None:
+    lib = scan_library(args.root)
+    print(f"Root: {lib['roms_dir']}")
+    print(f"Total: {lib['total_games']} games | {lib['total_covers']} covers")
+    for c in lib["consoles"]:
+        pct = (100.0 * c["covers"] / c["games"]) if c["games"] else 0.0
+        print(f"  {c['folder']:8s} ({c['name']:24s}): {c['games']:4d} games | {c['covers']:4d} covers ({pct:5.1f}%)")
+
+
+def cmd_scrape(args: argparse.Namespace) -> None:
+    roms_dir = resolve_roms_dir(args.root)
+    folders = args.folders or [
+        d.name for d in sorted(roms_dir.iterdir())
+        if d.is_dir() and not d.name.startswith(".") and resolve_system(d.name)
+    ]
+    total_dl = total_skip = total_unmatched = total_fail = 0
+    for folder in folders:
+        fp = roms_dir / folder
+        sys_def = resolve_system(folder)
+        if not fp.is_dir() or not sys_def:
+            continue
+        roms = [p for p in fp.iterdir() if p.is_file() and is_rom_file(p.name, sys_def)]
+        if not roms:
+            continue
+        print(f"\n[{folder}] {sys_def.name} ({len(roms)} ROMs)...", flush=True)
+
+        def _cb(p):
+            if p.get("done", 0) % 25 == 0 or p.get("done") == p.get("total"):
+                print(
+                    f"  {p['done']}/{p['total']} | +{p['downloaded']} new, {p['skipped']} cached, {p['unmatched']} unmatched",
+                    flush=True,
+                )
+
+        res = scrape_folder(fp, sys_def, overwrite=args.overwrite, workers=args.workers, progress_cb=_cb)
+        total_dl += res["downloaded"]
+        total_skip += res["skipped"]
+        total_unmatched += res["unmatched_count"]
+        total_fail += res["failed"]
+        print(
+            f"  DONE {folder}: +{res['downloaded']} covers, {res['skipped']} existing, {res['unmatched_count']} unmatched, {res['failed']} failed",
+            flush=True,
+        )
+
+    subprocess.run(["dot_clean", "-m", str(roms_dir)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    subprocess.run(["sync"])
+    print(f"\nALL DONE: +{total_dl} downloaded | {total_skip} skipped | {total_unmatched} unmatched | {total_fail} failed")
+
+
+def cmd_patch(args: argparse.Namespace) -> None:
+    roms_dir = resolve_roms_dir(args.root)
+    print(f"Indexing ROM CRC32 hashes in {roms_dir}...", flush=True)
+    rom_index = []
+    for entry in sorted(roms_dir.iterdir()):
+        if not entry.is_dir() or entry.name.startswith("."):
+            continue
+        sys_def = resolve_system(entry.name)
+        if not sys_def:
+            continue
+        for p in entry.iterdir():
+            if p.is_file() and is_rom_file(p.name, sys_def):
+                info = compute_rom_hashes(p, sys_def)
+                if info:
+                    rom_index.append(info)
+    print(f"Indexed {len(rom_index)} ROMs.", flush=True)
+
+    patch_paths: list[Path] = []
+    for raw_p in args.patches:
+        p = Path(raw_p)
+        if p.is_dir():
+            patch_paths.extend(sorted(x for x in p.rglob("*") if x.is_file() and x.suffix.lower() in (".bps", ".ips", ".zip")))
+        elif p.is_file():
+            patch_paths.append(p)
+
+    for pp in patch_paths:
+        for pname, pbytes in extract_patches_from_upload(pp.name, pp.read_bytes()):
+            try:
+                pinfo = inspect_patch_bytes(pname, pbytes)
+            except Exception as exc:
+                print(f"SKIP {pname}: {exc}")
+                continue
+            matches = match_patch_to_roms(pinfo, rom_index)
+            if not matches:
+                print(f"NO MATCH: {pname} (src CRC: {pinfo.get('source_crc32') or 'N/A'})")
+                continue
+            best = matches[0]
+            rom = best["rom"]
+            print(
+                f"MATCH [{best['match_type']} {best['confidence']:.0%}]: {pname} -> {rom['folder']}/{rom['filename']}"
+            )
+            if args.apply:
+                if pinfo["format"] == "bps" and not best["match_type"].startswith("exact_crc"):
+                    print("  Skipping BPS without exact CRC32 match.")
+                    continue
+                res = apply_patch_to_rom(
+                    rom_path=Path(rom["rom_path"]),
+                    patch_bytes=pbytes,
+                    patch_name=pname,
+                    backup_root=BACKUP_ROOT,
+                    mode="replace_inplace" if args.inplace else "copy_ptbr",
+                    header_fix=best.get("header_fix"),
+                )
+                print(f"  APPLIED -> {res['output_rom']} (CRC {res['output_crc32']})")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="R36HD Studio — Box Art Scraper & PT-BR Auto-Patcher")
+    sub = parser.add_subparsers(dest="cmd", required=True)
+
+    p_scan = sub.add_parser("scan", help="Scan SD card ROMs and cover art coverage")
+    p_scan.add_argument("--root", default="/Volumes/R36HD")
+
+    p_scrape = sub.add_parser("scrape", help="Download & resize box art into .res/ folders")
+    p_scrape.add_argument("--root", default="/Volumes/R36HD")
+    p_scrape.add_argument("--folders", nargs="*", help="Specific rom folders (default: all)")
+    p_scrape.add_argument("--overwrite", action="store_true")
+    p_scrape.add_argument("--workers", type=int, default=12)
+
+    p_patch = sub.add_parser("patch", help="Match (and optionally apply) .bps/.ips/.zip patches")
+    p_patch.add_argument("--root", default="/Volumes/R36HD")
+    p_patch.add_argument("patches", nargs="+", help="Patch files, zips, or directories")
+    p_patch.add_argument("--apply", action="store_true", help="Actually apply matched patches")
+    p_patch.add_argument("--inplace", action="store_true", help="Replace ROM in-place instead of creating (PT-BR) copy")
+
+    p_serve = sub.add_parser("serve", help="Start local web studio UI")
+    p_serve.add_argument("--port", type=int, default=8765)
+
+    args = parser.parse_args()
+    if args.cmd == "scan":
+        cmd_scan(args)
+    elif args.cmd == "scrape":
+        cmd_scrape(args)
+    elif args.cmd == "patch":
+        cmd_patch(args)
+    elif args.cmd == "serve":
+        serve(port=args.port)
+
+
+if __name__ == "__main__":
+    main()
