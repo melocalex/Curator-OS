@@ -257,11 +257,75 @@ def analyze_rom(rom_path: Path, fetch_web: bool = False) -> dict[str, Any]:
     return result
 
 
+def backup_databases(sd_root: Path) -> Path:
+    """Create a timestamped rollback snapshot of all Curator OS databases before any write."""
+    from datetime import datetime
+    ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+    bdir = STUDIO / "backups" / f"db_{ts}"
+    bdir.mkdir(parents=True, exist_ok=True)
+    for src in (
+        STUDIO / "curator-data" / "catalog.tsv",
+        STUDIO / "curator-data" / "collections.tsv",
+        STUDIO / "curator-data" / "museum.tsv",
+        STUDIO / "curator-data" / "curator.sqlite3",
+        STUDIO / "curator-data" / "curator_extra.cdb",
+        STUDIO / "curator-data" / "custom_games.json",
+    ):
+        if src.exists():
+            shutil.copy2(src, bdir / src.name)
+    sd_cur = sd_root / "frogui" / "curator"
+    if sd_cur.exists():
+        (bdir / "sd").mkdir(exist_ok=True)
+        for fn in ("catalog.tsv", "collections.tsv", "museum.tsv", "curator_extra.cdb"):
+            p = sd_cur / fn
+            if p.exists():
+                shutil.copy2(p, bdir / "sd" / fn)
+    return bdir
+
+
+def rollback_databases(backup_dir: Path, sd_root: Path) -> list[str]:
+    """Restore Curator OS databases cleanly from a timestamped backup directory."""
+    restored = []
+    if not backup_dir.exists():
+        raise FileNotFoundError(f"Backup directory not found: {backup_dir}")
+    for fn in ("catalog.tsv", "collections.tsv", "museum.tsv", "curator.sqlite3", "curator_extra.cdb", "custom_games.json"):
+        src = backup_dir / fn
+        if src.exists():
+            shutil.copy2(src, STUDIO / "curator-data" / fn)
+            restored.append(f"Restored curator-data/{fn}")
+            sd_dst = sd_root / "frogui" / "curator" / fn
+            if fn in ("catalog.tsv", "collections.tsv", "museum.tsv", "curator_extra.cdb") and sd_dst.parent.exists():
+                shutil.copy2(src, sd_dst)
+                restored.append(f"Restored SD/{fn}")
+    return restored
+
+
+def reindex_all(sd_root: Path) -> dict[str, Any]:
+    """Safe 1-command agentic reindex: timestamped backup -> curator_sync.py -> curator_graph.py --sync-sd."""
+    bdir = backup_databases(sd_root)
+    actions = [f"Created rollback backup -> {bdir}"]
+    r1 = subprocess.run([sys.executable, str(STUDIO / "curator_sync.py")], capture_output=True, text=True)
+    if r1.returncode != 0:
+        raise RuntimeError(f"curator_sync.py failed (backup safe at {bdir}): {r1.stderr}")
+    actions.append("Rebuilt catalog.tsv + collections.tsv + museum.tsv")
+    g_cmd = [sys.executable, str(STUDIO / "curator_graph.py")]
+    if (sd_root / "frogui" / "curator").exists():
+        g_cmd.append("--sync-sd")
+    r2 = subprocess.run(g_cmd, capture_output=True, text=True)
+    if r2.returncode != 0:
+        raise RuntimeError(f"curator_graph.py failed (backup safe at {bdir}): {r2.stderr}")
+    actions.append("Rebuilt curator.sqlite3 + compiled binary curator_extra.cdb (and synced to SD)")
+    return {"backup_dir": str(bdir), "actions": actions}
+
+
 def map_rom_to_sd(info: dict[str, Any], sd_root: Path, apply_ptbr: bool = True) -> dict[str, Any]:
-    """Install identified ROM into sd_root/roms/<platform>/, scrape cover, apply PT-BR, sync catalog."""
+    """Install identified ROM into sd_root/roms/<platform>/, backup DBs, scrape cover, apply PT-BR, seed sidecar & reindex."""
     plat = info["platform"]
     if plat == "unknown":
         raise ValueError("Could not detect console platform for ROM")
+
+    bdir = backup_databases(sd_root)
+    actions = [f"Created rollback backup -> {bdir}"]
 
     src = Path(info["input_file"])
     clean_stem = re.sub(r'[<>:"/\\|?*]', "_", info["official_name"]).strip().rstrip(".")
@@ -271,17 +335,36 @@ def map_rom_to_sd(info: dict[str, Any], sd_root: Path, apply_ptbr: bool = True) 
 
     if src.resolve() != dst.resolve():
         shutil.copy2(src, dst)
+    actions.append(f"Mapped ROM -> {dst}")
 
-    actions = [f"Mapped ROM -> {dst}"]
+    # 1. Seed curator-data/custom_games.json automatically when --web fetched Wikipedia EN/PT context!
+    if info.get("wikipedia_en") or info.get("wikipedia_pt"):
+        cpath = STUDIO / "curator-data" / "custom_games.json"
+        cdata = json.loads(cpath.read_text("utf-8")) if cpath.exists() else {"games": {}}
+        games_dict = cdata.setdefault("games", {})
+        base_title = re.sub(r"\s*\([^)]*\)", "", info["official_name"]).strip()
+        entry = games_dict.setdefault(base_title, {})
+        if info.get("wikipedia_en") and not entry.get("story_en"):
+            s_en = info["wikipedia_en"]["summary"]
+            entry["hook_en"] = s_en.split(".")[0][:185] + "."
+            entry["story_en"] = s_en[:520]
+            entry["sources"] = "Wikipedia"
+        if info.get("wikipedia_pt") and not entry.get("story_pt"):
+            s_pt = info["wikipedia_pt"]["summary"]
+            entry["hook_pt"] = s_pt.split(".")[0][:185] + "."
+            entry["story_pt"] = s_pt[:520]
+            entry["sources"] = "Wikipedia (EN / PT-BR)"
+        cpath.write_text(json.dumps(cdata, indent=2, ensure_ascii=False), encoding="utf-8")
+        actions.append(f"Seeded sidecar metadata in curator-data/custom_games.json ({base_title})")
 
-    # 1. Scrape box art via cli.py
+    # 2. Scrape box art via cli.py
     subprocess.run(
         [sys.executable, str(STUDIO / "cli.py"), "scrape", "--root", str(sd_root), "--folders", plat, "--workers", "8"],
         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
     )
     actions.append("Checked/scraped Libretro box art")
 
-    # 2. Apply top PT-BR patch if available
+    # 3. Apply top PT-BR patch if available
     if apply_ptbr and info.get("ptbr_translations"):
         best_tr = info["ptbr_translations"][0]
         try:
@@ -292,20 +375,36 @@ def map_rom_to_sd(info: dict[str, Any], sd_root: Path, apply_ptbr: bool = True) 
         except Exception as e:
             actions.append(f"PT-BR skipped: {e}")
 
-    # 3. Rebuild Curator OS offline catalog.tsv
+    # 4. Reindex BOTH catalog.tsv AND SQLite + binary curator_extra.cdb
     subprocess.run([sys.executable, str(STUDIO / "curator_sync.py")], check=False)
-    actions.append("Rebuilt Curator OS catalog.tsv")
-    return {"mapped_path": str(dst), "actions": actions}
+    subprocess.run([sys.executable, str(STUDIO / "curator_graph.py"), "--sync-sd"], check=False)
+    actions.append("Reindexed catalog.tsv + curator.sqlite3 + binary curator_extra.cdb")
+    return {"mapped_path": str(dst), "backup_dir": str(bdir), "actions": actions}
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="ROM Scanner — Identify, enrich & map ROMs for Curator OS")
-    ap.add_argument("target", help="Path to a ROM file (.zip/.sfc/.gba/.md/.gb/.sms/.gg)")
-    ap.add_argument("--web", action="store_true", help="Fetch verified Wikipedia EN/PT summary")
-    ap.add_argument("--apply", action="store_true", help="Copy/rename onto SD, scrape cover, patch PT-BR & rebuild catalog")
+    ap = argparse.ArgumentParser(description="ROM Scanner — Identify, enrich, backup & reindex ROMs for Curator OS")
+    ap.add_argument("target", nargs="?", help="Path to a ROM file (.zip/.sfc/.gba/.md/.gb/.sms/.gg)")
+    ap.add_argument("--web", action="store_true", help="Fetch verified Wikipedia EN/PT summary & seed sidecar")
+    ap.add_argument("--apply", action="store_true", help="Backup DBs, copy/rename onto SD, scrape cover, patch PT-BR & reindex")
+    ap.add_argument("--reindex", action="store_true", help="Backup DBs and reindex catalog.tsv + SQLite + binary CDB")
+    ap.add_argument("--rollback", type=Path, help="Restore DBs from a backup directory (e.g. backups/db_20261210_103000)")
     ap.add_argument("--sd", default="/Volumes/R36HD", help="Target SD root (default: /Volumes/R36HD)")
     ap.add_argument("--json", action="store_true", help="Output machine-readable JSON")
     args = ap.parse_args()
+
+    if args.rollback:
+        restored = rollback_databases(args.rollback, Path(args.sd))
+        print(json.dumps({"restored": restored}, indent=2) if args.json else "\n".join(restored))
+        return
+
+    if args.reindex:
+        res = reindex_all(Path(args.sd))
+        print(json.dumps(res, indent=2) if args.json else "\n".join(res["actions"]))
+        return
+
+    if not args.target:
+        ap.error("Provide a ROM path, --reindex, or --rollback <backup_dir>")
 
     info = analyze_rom(Path(args.target), fetch_web=args.web)
     if args.apply:

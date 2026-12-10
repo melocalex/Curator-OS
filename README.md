@@ -35,15 +35,28 @@ Every screenshot below is captured **1:1 at native `640×480` RGB565** directly 
 | :---: | :---: | :---: |
 | ![SNES Browser](docs/screenshots/03_snes_browser_day_pt.png) | ![Letter Picker](docs/screenshots/04_snes_letter_picker_night_en.png) | ![Classics Missing](docs/screenshots/05_classics_missing_day_pt.png) |
 
-### Canonical Game Pages — Release Dates, Critical Reception, Fun Facts, Story & Player Voices
-| Overview: Dates, Metacritic/Famitsu & Fun Facts | Story Behind the Game & Sources | Missing-Art Fallback (No Play Button) |
+### Immersive Game Pages (v2) — `640×224` Hero Art, Source Sans 3 & Full-Screen Story Reader
+| Before (v1 Catalog Card) | After (v2 Night PT-BR · `640×224` Hero) | After (v2 Day EN · `640×224` Hero) |
 | :---: | :---: | :---: |
-| ![Details Overview](docs/screenshots/06b_details_overview_reception_pt.png) | ![Details Story](docs/screenshots/06_details_story_night_pt.png) | ![Missing Art](docs/screenshots/13_missing_classic_details_en.png) |
+| ![Before v1](docs/screenshots/06b_details_overview_reception_pt.png) | ![After v2 Night](docs/screenshots/v2_01_ct_hero_night_pt.png) | ![After v2 Day](docs/screenshots/v2_02_ct_hero_day_en.png) |
+
+| Full-Screen Story Reader (Collapsed Header) | Series & "If You Play X, You'll Like Y" (`CDB1`) | Pocket Move Lists, Fatalities & Secret Codes |
+| :---: | :---: | :---: |
+| ![Story Reader](docs/screenshots/v2_03_ct_story_reader_pt.png) | ![Series & Recs](docs/screenshots/v2_05_sf2_related_pt.png) | ![Moves & Codes](docs/screenshots/v2_06_sf2_moves_pt.png) |
+
+| Intentional Portrait Fallback (No Stretched Cover) | Long 2-Line Title + No-Art Fallback | High Contrast + Large Text Reflow |
+| :---: | :---: | :---: |
+| ![Portrait Fallback](docs/screenshots/v2_07_portrait_fallback_day_en.png) | ![Long Title](docs/screenshots/v2_08_long_title_night_pt.png) | ![HC Large](docs/screenshots/v2_11_details_large_hc.png) |
+
+### Refined Home, Console Browser, Museum (`Brasil`), "Surprise Me" & Quick Game Switcher
+| Home: "Because You Played" (3-Card Shelf) | SNES Browser (Reduced Border Noise) | "Surprise Me" Classic Shuffle (Atomic Purple) | OnionOS-Style Quick Switcher (`L2`) |
+| :---: | :---: | :---: | :---: |
+| ![Home v2](docs/screenshots/v2_12_home_refined_night_pt.png) | ![SNES v2](docs/screenshots/v2_13_snes_browser_refined_day_pt.png) | ![Surprise Me](docs/screenshots/v2_15_surprise_me.png) | ![Quick Switcher](docs/screenshots/v2_16_quick_switcher.png) |
 
 ### Interactive Gaming Museum (Featuring Brazilian Gaming History)
-| Tec Toy & Sega in Brazil + Playable Linked Games | Honest English Archival Fallback in PT-BR |
-| :---: | :---: |
-| ![Museum Brazil](docs/screenshots/07_museum_brazil_day_pt.png) | ![Museum Fallback](docs/screenshots/08_museum_en_fallback_pt.png) |
+| Museum Exhibits (`Brasil · 1989–Atual`) | Tec Toy & Sega in Brazil + Playable Linked Games | Honest English Archival Fallback in PT-BR |
+| :---: | :---: | :---: |
+| ![Museum Brasil](docs/screenshots/v2_14_museum_brasil_pt.png) | ![Museum Brazil](docs/screenshots/07_museum_brazil_day_pt.png) | ![Museum Fallback](docs/screenshots/08_museum_en_fallback_pt.png) |
 
 ### Forgiving Search, Settings, Accessibility Reflow & Storage Recovery
 | Forgiving Accent/Alias Search (`1.35 ms`) | Settings & Offline Auto Schedule | High Contrast + Large Text Reflow | Disconnected Storage Recovery |
@@ -80,12 +93,14 @@ Reverse-engineered directly from the device's unencrypted 271-node Flattened Dev
 
 > **How to check if your handheld is HiChip HC16xx in 5 seconds:** Plug your stock SD card into a computer. If the root folder contains `/cubegm/` and `/frogui/` (or `dtb.bin` + `avp.uImage`), you have a **HiChip HC16xx MIPS32r2** unit and Curator OS runs natively! If you see `BOOT` / `EASYROMS` with `rk3326-*.dtb`, you have a Rockchip ARM64 unit.
 
-### Measured Performance Budgets
-- **Cold init + 2,647-game TSV catalog load:** `1,191.8 ms`
+### Measured Performance Budgets (v2 — Mac Preview & MIPS32r2 ABI Verified)
+> **Note:** Frame timings below were measured on the macOS native C preview build (`frogui_real.dylib`, `640×480` RGB565 software renderer); the stripped `1.1 MB` MIPS32r2 binary (`frogui_libretro_mips.so`) is ABI-verified (`machine=8`, `flags=0x70001007`) and flashed to SD.
+- **Cold init + 2,647 games + `curator_extra.cdb` (`384 KB`) + Source Sans 3 dual weights:** **`421.2 ms`**
+- **640×224 Hero Art + Scrim + Source Sans 3 Details frame time:** **`1.81 ms / frame`**
 - **Forgiving local search** (accents + aliases across 2,647 games): **`1.35 ms` avg**
-- **Sustained rapid scrolling** (120 frames, 180 ms settled-art debounce): **`0.69 ms / frame`**
-- **Bounded 24-slot artwork LRU cache:** **`660.6 KB`** (hard cap `< 4 MB` to protect emulator headroom)
-- **Compiled binary footprint:** `1.0 MB` stripped MIPS32r2 `.so` · `312 KB` macOS `.dylib`
+- **Dedicated single-slot Hero Art budget:** **`280.0 KB` exact** (isolated from the 24-slot 256px cover LRU cache `~660 KB`)
+- **Zero-dependency binary relational index (`curator_extra.cdb`):** **`384.3 KB`** compiled from `curator.sqlite3` (`10,162` Series & "If You Like" edges, `67` pocket move lists/cheats, `118` RetroAchievements/Curator Medals, `24` dated milestones, unlimited-length stories — zero SQLite runtime overhead on MIPS!)
+- **Compiled binary footprint:** `1.1 MB` stripped MIPS32r2 `.so` · `346 KB` macOS `.dylib`
 
 ---
 

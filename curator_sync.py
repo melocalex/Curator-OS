@@ -1337,10 +1337,38 @@ def main() -> None:
             }
             missing_added += 1
 
+    # 2b. Merge agent-editable sidecar `curator-data/custom_games.json` (history, reception, community, trivia!)
+    custom_path = Path(__file__).resolve().parent / "curator-data" / "custom_games.json"
+    if custom_path.exists():
+        try:
+            import json
+            cdata = json.loads(custom_path.read_text("utf-8"))
+            for key, meta in (cdata.get("games") or {}).items():
+                if not isinstance(meta, dict):
+                    continue
+                target = games.get(key)
+                if not target:
+                    k_norm = re.sub(r"[^a-z0-9]+", " ", key.lower()).strip()
+                    for g in games.values():
+                        t_norm = re.sub(r"[^a-z0-9]+", " ", g["title"].lower()).strip()
+                        if t_norm == k_norm or g["id"].lower() == key.lower():
+                            target = g
+                            break
+                if target:
+                    for field in ("dev", "pub", "year", "genre", "players", "aliases",
+                                  "hook_en", "hook_pt", "story_en", "story_pt",
+                                  "trivia_en", "trivia_pt", "sources", "related",
+                                  "release_date", "reception_en", "reception_pt",
+                                  "player_en", "player_pt"):
+                        if meta.get(field):
+                            target[field] = str(meta[field])
+        except Exception as e:
+            print(f"[warn] Could not merge custom_games.json: {e}")
+
     # Sort canonical catalog by (platform, sort_title)
     ordered = sorted(games.values(), key=lambda g: (g["platform"], g["sort_title"], g["title"].lower()))
 
-    # Write catalog.tsv
+    # Write catalog.tsv (and mirror into repo curator-data/ if present)
     cat_cols = [
         "id", "platform", "title", "sort_title", "aliases",
         "dev", "pub", "year", "genre", "players",
@@ -1353,6 +1381,10 @@ def main() -> None:
         f.write("\t".join(cat_cols) + "\n")
         for g in ordered:
             f.write("\t".join(tsv_safe(g[c]) for c in cat_cols) + "\n")
+    repo_data = Path(__file__).resolve().parent / "curator-data"
+    if repo_data.exists() and repo_data.resolve() != OUT_DIR.resolve():
+        import shutil
+        shutil.copy2(OUT_DIR / "catalog.tsv", repo_data / "catalog.tsv")
 
     # Write collections.tsv
     col_cols = ["id", "platform", "title_en", "title_pt", "rationale_en", "rationale_pt", "editor", "rev", "games"]

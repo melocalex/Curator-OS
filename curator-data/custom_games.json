@@ -1,0 +1,4 @@
+{
+  "_comment": "Agent-friendly sidecar metadata for newly added games. Any entry here is merged automatically by curator_sync.py and curator_graph.py when reindexing.",
+  "games": {}
+}

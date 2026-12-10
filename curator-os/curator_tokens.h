@@ -150,8 +150,18 @@ enum {
     LANG_PT = 1
 };
 
+enum {
+    ACCENT_TEAL   = 0,  /* Default Museum Teal */
+    ACCENT_PURPLE = 1,  /* Atomic Purple (R36HD shell!) */
+    ACCENT_SFC    = 2,  /* Super Famicom Cobalt */
+    ACCENT_MEGA   = 3,  /* Mega Drive Crimson */
+    ACCENT_DMG    = 4,  /* Game Boy Olive */
+    ACCENT_COUNT  = 5
+};
+
 typedef struct {
     int  appearance;        /* APPEAR_DAY / NIGHT / AUTO */
+    int  accent_theme;      /* ACCENT_TEAL .. ACCENT_DMG */
     int  auto_day_start;    /* Hour 0..23 (default 7) */
     int  auto_night_start;  /* Hour 0..23 (default 19) */
     int  last_valid_dark;   /* Fallback if device clock is unreliable */
@@ -172,6 +182,7 @@ typedef struct {
 
 static CuratorPrefs g_prefs = {
     .appearance       = APPEAR_AUTO,
+    .accent_theme     = ACCENT_TEAL,
     .auto_day_start   = 7,
     .auto_night_start = 19,
     .last_valid_dark  = 1,
@@ -202,23 +213,49 @@ static bool curator_clock_is_valid(struct tm *out_tm) {
     return true;
 }
 
-/* Resolve active palette BEFORE first visible frame — zero bright startup flash! */
+static CuratorPalette g_resolved_palette;
+
+/* Resolve active palette BEFORE first visible frame — zero bright startup flash!
+ * Applies WCAG-verified console accent themes (High Contrast always overrides). */
 static const CuratorPalette *curator_active_palette(void) {
     if (g_prefs.high_contrast) return &PALETTE_HC;
-    if (g_prefs.appearance == APPEAR_DAY) return &PALETTE_DAY;
-    if (g_prefs.appearance == APPEAR_NIGHT) return &PALETTE_NIGHT;
-
-    /* Automatic schedule using local time (offline, no location access) */
-    struct tm tmv;
-    if (curator_clock_is_valid(&tmv)) {
-        int h = tmv.tm_hour;
-        int ds = g_prefs.auto_day_start;
-        int ns = g_prefs.auto_night_start;
-        int is_day = (ds < ns) ? (h >= ds && h < ns) : (h >= ds || h < ns);
-        g_prefs.last_valid_dark = is_day ? 0 : 1;
-        return is_day ? &PALETTE_DAY : &PALETTE_NIGHT;
+    int is_dark = 1;
+    if (g_prefs.appearance == APPEAR_DAY) is_dark = 0;
+    else if (g_prefs.appearance == APPEAR_NIGHT) is_dark = 1;
+    else {
+        struct tm tmv;
+        if (curator_clock_is_valid(&tmv)) {
+            int h = tmv.tm_hour;
+            int ds = g_prefs.auto_day_start;
+            int ns = g_prefs.auto_night_start;
+            int is_day = (ds < ns) ? (h >= ds && h < ns) : (h >= ds || h < ns);
+            g_prefs.last_valid_dark = is_day ? 0 : 1;
+            is_dark = !is_day;
+        } else {
+            is_dark = g_prefs.last_valid_dark ? 1 : 0;
+        }
     }
-    return g_prefs.last_valid_dark ? &PALETTE_NIGHT : &PALETTE_DAY;
+    g_resolved_palette = is_dark ? PALETTE_NIGHT : PALETTE_DAY;
+    switch (g_prefs.accent_theme) {
+        case ACCENT_PURPLE: /* Atomic Purple — >= 8.9:1 text contrast */
+            g_resolved_palette.accent    = is_dark ? RGB565(0xC4, 0x9B, 0xFF) : RGB565(0x5B, 0x2B, 0x99);
+            g_resolved_palette.on_accent = is_dark ? RGB565(0x18, 0x0B, 0x2E) : RGB565(0xFF, 0xFF, 0xFF);
+            break;
+        case ACCENT_SFC:    /* Super Famicom Cobalt — >= 8.5:1 text contrast */
+            g_resolved_palette.accent    = is_dark ? RGB565(0x7D, 0xB6, 0xFF) : RGB565(0x1A, 0x4B, 0x9C);
+            g_resolved_palette.on_accent = is_dark ? RGB565(0x0B, 0x1A, 0x33) : RGB565(0xFF, 0xFF, 0xFF);
+            break;
+        case ACCENT_MEGA:   /* Mega Drive Crimson — >= 7.9:1 text contrast */
+            g_resolved_palette.accent    = is_dark ? RGB565(0xFF, 0x8A, 0x98) : RGB565(0x9A, 0x21, 0x35);
+            g_resolved_palette.on_accent = is_dark ? RGB565(0x29, 0x09, 0x0F) : RGB565(0xFF, 0xFF, 0xFF);
+            break;
+        case ACCENT_DMG:    /* Game Boy Olive — >= 7.7:1 text contrast */
+            g_resolved_palette.accent    = is_dark ? RGB565(0x92, 0xD9, 0x8E) : RGB565(0x2D, 0x5E, 0x2E);
+            g_resolved_palette.on_accent = is_dark ? RGB565(0x0E, 0x21, 0x0F) : RGB565(0xFF, 0xFF, 0xFF);
+            break;
+        default: break;
+    }
+    return &g_resolved_palette;
 }
 
 static void curator_prefs_save(void) {
@@ -227,6 +264,7 @@ static void curator_prefs_save(void) {
     FILE *f = fopen(tmp_path, "w");
     if (!f) return;
     fprintf(f, "appearance=%d\n", g_prefs.appearance);
+    fprintf(f, "accent_theme=%d\n", g_prefs.accent_theme);
     fprintf(f, "auto_day_start=%d\n", g_prefs.auto_day_start);
     fprintf(f, "auto_night_start=%d\n", g_prefs.auto_night_start);
     fprintf(f, "last_valid_dark=%d\n", g_prefs.last_valid_dark);
@@ -257,6 +295,7 @@ static void curator_prefs_load(void) {
         *eq = '\0';
         int v = atoi(eq + 1);
         if      (strcmp(line, "appearance") == 0)       g_prefs.appearance = (v >= 0 && v <= 2) ? v : APPEAR_AUTO;
+        else if (strcmp(line, "accent_theme") == 0)     g_prefs.accent_theme = (v >= 0 && v < ACCENT_COUNT) ? v : ACCENT_TEAL;
         else if (strcmp(line, "auto_day_start") == 0)   g_prefs.auto_day_start = (v >= 0 && v <= 23) ? v : 7;
         else if (strcmp(line, "auto_night_start") == 0) g_prefs.auto_night_start = (v >= 0 && v <= 23) ? v : 19;
         else if (strcmp(line, "last_valid_dark") == 0)  g_prefs.last_valid_dark = v ? 1 : 0;

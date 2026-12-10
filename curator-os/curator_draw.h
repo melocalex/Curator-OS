@@ -15,6 +15,7 @@
 #include <string.h>
 #include <math.h>
 #include "curator_tokens.h"
+#include "curator_typo.h"
 #include "font.h"
 
 #define C_W 640
@@ -127,17 +128,21 @@ static void stroke_rounded(uint16_t *fb, int x, int y, int w, int h, int r, int 
     }
 }
 
-/* Matte elevated card surface (zero glassmorphism; crisp hairline border + subtle shadow) */
+/* Matte elevated card surface: subtle surface separation without noisy borders on every box!
+ * Borders are reserved for High Contrast or explicit interactive focus states. */
 static void draw_card(uint16_t *fb, const CuratorPalette *P,
                       int x, int y, int w, int h, int r, int raised) {
     if (!P->is_hc)
-        fill_rounded(fb, x, y + 2, w, h, r, P->shadow, P->is_dark ? 110 : 95);
+        fill_rounded(fb, x, y + 2, w, h, r, P->shadow, P->is_dark ? 90 : 75);
     fill_rounded(fb, x, y, w, h, r, raised ? P->raised : P->surface, 255);
-    stroke_rounded(fb, x, y, w, h, r, P->is_hc ? 2 : 1, P->border);
+    if (P->is_hc)
+        stroke_rounded(fb, x, y, w, h, r, 2, P->border);
+    else if (raised)
+        stroke_rounded(fb, x, y, w, h, r, 1, P->separator);
 }
 
 /* Accessible focus ring: 2px visible theme-surface gap + 2px crisp focus stroke
- * + optional contrasting outer ring when over artwork. */
+ * + optional contrasting outer ring ONLY when over artwork. */
 static void draw_focus_ring(uint16_t *fb, const CuratorPalette *P,
                             int x, int y, int w, int h, int r, int over_artwork) {
     int gap = 2;
@@ -151,17 +156,14 @@ static void draw_focus_ring(uint16_t *fb, const CuratorPalette *P,
                    r + gap + th, th, P->focus);
 }
 
-/* Dominant Primary Action Button (with visible theme-surface focus gap!) */
-static void draw_primary_btn(uint16_t *fb, const CuratorPalette *P,
-                             int x, int y, int w, int h, const char *label,
-                             int focused, int text_scale) {
+/* Dominant Primary Action Button (true Semibold typography, outer art ring only when over_art=1) */
+static void draw_primary_btn_ex(uint16_t *fb, const CuratorPalette *P,
+                                int x, int y, int w, int h, const char *label,
+                                int focused, TypoRole role, int over_art) {
     int r = 10;
     fill_rounded(fb, x, y, w, h, r, P->accent, 255);
-    if (focused) {
-        /* 2px visible gap on canvas/surface between button fill and focus outline */
-        draw_focus_ring(fb, P, x, y, w, h, r, 1);
-    }
-    font_set_render_scale(text_scale);
+    if (focused) draw_focus_ring(fb, P, x, y, w, h, r, over_art);
+    typo_apply(role);
     int tw = font_measure_text(label);
     int bl, ch;
     font_cap_metrics(&bl, &ch);
@@ -171,15 +173,26 @@ static void draw_primary_btn(uint16_t *fb, const CuratorPalette *P,
     font_set_render_scale(100);
 }
 
-/* Secondary matte button (outlined surface) */
+static void draw_primary_btn(uint16_t *fb, const CuratorPalette *P,
+                             int x, int y, int w, int h, const char *label,
+                             int focused, int text_scale) {
+    (void)text_scale;
+    draw_primary_btn_ex(fb, P, x, y, w, h, label, focused, TYPE_ACTION, 0);
+}
+
+/* Secondary matte button (clean surface, border only when focused or High Contrast) */
 static void draw_secondary_btn(uint16_t *fb, const CuratorPalette *P,
                                int x, int y, int w, int h, const char *label,
                                int focused, int text_scale) {
+    (void)text_scale;
     int r = 9;
     fill_rounded(fb, x, y, w, h, r, focused ? P->raised : P->surface, 255);
-    stroke_rounded(fb, x, y, w, h, r, P->is_hc ? 2 : 1, focused ? P->focus : P->border);
+    if (P->is_hc || focused)
+        stroke_rounded(fb, x, y, w, h, r, P->is_hc ? 2 : 1, focused ? P->focus : P->border);
+    else
+        stroke_rounded(fb, x, y, w, h, r, 1, P->separator);
     if (focused) draw_focus_ring(fb, P, x, y, w, h, r, 0);
-    font_set_render_scale(text_scale);
+    typo_apply(TYPE_ACTION);
     int tw = font_measure_text(label);
     int bl, ch;
     font_cap_metrics(&bl, &ch);
@@ -187,6 +200,84 @@ static void draw_secondary_btn(uint16_t *fb, const CuratorPalette *P,
     int ty = y + (h - ch) / 2 - (bl - ch);
     font_draw_text_clipped(fb, C_W, C_H, tx, ty, label, P->text, x + 6, y, w - 12, h);
     font_set_render_scale(100);
+}
+
+/* Typo-role text helpers (true native px + Regular/Semibold weight!) */
+static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
+                           const char *text, uint16_t col, TypoRole role) {
+    if (!text || !*text || max_w < 12) return;
+    typo_apply(role);
+    if (font_measure_text(text) <= max_w) {
+        font_draw_text(fb, C_W, C_H, x, y, text, col);
+        font_set_render_scale(100);
+        return;
+    }
+    char buf[256];
+    strncpy(buf, text, sizeof(buf) - 1);
+    buf[sizeof(buf) - 1] = '\0';
+    size_t len = strlen(buf);
+    while (len > 3) {
+        len--;
+        while (len > 0 && ((unsigned char)buf[len] & 0xC0) == 0x80) len--;
+        buf[len] = '\0';
+        char tmp[260];
+        snprintf(tmp, sizeof(tmp), "%s...", buf);
+        if (font_measure_text(tmp) <= max_w) {
+            font_draw_text(fb, C_W, C_H, x, y, tmp, col);
+            font_set_render_scale(100);
+            return;
+        }
+    }
+    font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, y - 4, max_w, 40);
+    font_set_render_scale(100);
+}
+
+/* Typo-role multi-line wrapped text (with optional max_lines; 0 = unlimited, clipped to [clip_y0, clip_y1]) */
+static int draw_role_wrapped(uint16_t *fb, int x, int y, int max_w, int max_lines,
+                             const char *text, uint16_t col, TypoRole role,
+                             int clip_y0, int clip_y1) {
+    if (!text || !*text || max_w < 40) return 0;
+    TypoSpec sp = typo_spec(role);
+    typo_apply(role);
+    int cur_y = y, lines = 0;
+    const char *p = text;
+    while (*p && (max_lines <= 0 || lines < max_lines)) {
+        if (p[0] == '|' && p[1] == '|') { p += 2; cur_y += sp.line_h / 2 + 2; continue; }
+        if (*p == '\n') { p++; cur_y += 2; continue; }
+        char line[256] = "";
+        int line_len = 0;
+        while (*p && *p != '\n') {
+            if (p[0] == '|' && p[1] == '|') break;
+            if (line_len == 0 && *p == ' ') { p++; continue; }
+            const char *wstart = p;
+            while (*p && *p != ' ' && *p != '\n' && !(p[0] == '|' && p[1] == '|')) p++;
+            int wlen = (int)(p - wstart);
+            if (wlen <= 0) break;
+            char cand[256];
+            if (line_len == 0) snprintf(cand, sizeof(cand), "%.*s", wlen, wstart);
+            else               snprintf(cand, sizeof(cand), "%s %.*s", line, wlen, wstart);
+            if (font_measure_text(cand) <= max_w || line_len == 0) {
+                strncpy(line, cand, sizeof(line) - 1);
+                line[sizeof(line) - 1] = '\0';
+                line_len = (int)strlen(line);
+                if (*p == ' ') p++;
+            } else {
+                p = wstart;
+                break;
+            }
+        }
+        if (line_len > 0) {
+            if (cur_y + sp.line_h > clip_y0 && cur_y < clip_y1) {
+                font_draw_text_clipped(fb, C_W, C_H, x, cur_y, line, col,
+                                       x, clip_y0, max_w + 4, clip_y1 - clip_y0);
+            }
+            cur_y += sp.line_h;
+            lines++;
+        }
+        if (*p == '\n') p++;
+    }
+    font_set_render_scale(100);
+    return cur_y - y;
 }
 
 /* Clean text helper that ellipsizes gracefully without breaking UTF-8 accents */
@@ -273,6 +364,95 @@ static int draw_wrapped_text(uint16_t *fb, int x, int y, int max_w, int max_line
     }
     font_set_render_scale(100);
     return cur_y - y;
+}
+
+/* Viewport-clipped scrollable wrapped text (supports '\n' and "||" breaks).
+ * Always returns total virtual height in px so callers know exact scroll max! */
+static int draw_wrapped_text_vp(uint16_t *fb, int x, int y, int max_w, int line_h,
+                                const char *text, uint16_t col, int scale,
+                                int clip_y0, int clip_y1) {
+    if (!text || !*text || max_w < 40) return 0;
+    font_set_render_scale(scale);
+    int cur_y = y;
+    const char *p = text;
+
+    while (*p) {
+        if (p[0] == '|' && p[1] == '|') {
+            p += 2;
+            cur_y += line_h / 2 + 2;
+            continue;
+        }
+        if (*p == '\n') {
+            p++;
+            cur_y += 2;
+            continue;
+        }
+        char line[256] = "";
+        int line_len = 0;
+        while (*p && *p != '\n') {
+            if (p[0] == '|' && p[1] == '|') break;
+            if (line_len == 0 && *p == ' ') { p++; continue; }
+            const char *wstart = p;
+            while (*p && *p != ' ' && *p != '\n' && !(p[0] == '|' && p[1] == '|')) p++;
+            int wlen = (int)(p - wstart);
+            if (wlen <= 0) break;
+
+            char cand[256];
+            if (line_len == 0)
+                snprintf(cand, sizeof(cand), "%.*s", wlen, wstart);
+            else
+                snprintf(cand, sizeof(cand), "%s %.*s", line, wlen, wstart);
+
+            if (font_measure_text(cand) <= max_w || line_len == 0) {
+                strncpy(line, cand, sizeof(line) - 1);
+                line[sizeof(line) - 1] = '\0';
+                line_len = (int)strlen(line);
+                if (*p == ' ') p++;
+            } else {
+                p = wstart;
+                break;
+            }
+        }
+        if (line_len > 0) {
+            if (cur_y + line_h > clip_y0 && cur_y < clip_y1) {
+                font_draw_text_clipped(fb, C_W, C_H, x, cur_y, line, col,
+                                       x, clip_y0, max_w + 4, clip_y1 - clip_y0);
+            }
+            cur_y += line_h;
+        }
+        if (*p == '\n') p++;
+    }
+    font_set_render_scale(100);
+    return cur_y - y;
+}
+
+/* Sleek matte scrollbar indicator (only shown when content overflows viewport) */
+static void draw_scrollbar(uint16_t *fb, const CuratorPalette *P,
+                           int x, int y, int h, int scroll_px, int content_h, int view_h) {
+    if (content_h <= view_h || h < 20) return;
+    fill_rounded(fb, x, y, 5, h, 2, P->separator, 255);
+    int thumb_h = (h * view_h) / content_h;
+    if (thumb_h < 18) thumb_h = 18;
+    if (thumb_h > h) thumb_h = h;
+    int max_scroll = content_h - view_h;
+    int sp = scroll_px < 0 ? 0 : (scroll_px > max_scroll ? max_scroll : scroll_px);
+    int thumb_y = y + ((h - thumb_h) * sp) / (max_scroll > 0 ? max_scroll : 1);
+    fill_rounded(fb, x, thumb_y, 5, thumb_h, 2, P->accent, 255);
+}
+
+/* Viewport-clipped section heading inside scrollable cards */
+static int draw_section_hdr_vp(uint16_t *fb, const CuratorPalette *P,
+                               int x, int y, int w, const char *label, uint16_t col,
+                               int scale, int clip_y0, int clip_y1) {
+    if (y + 20 > clip_y0 && y < clip_y1) {
+        if (y - 3 >= clip_y0 && y - 3 < clip_y1)
+            fill_rect(fb, x, y - 3, w, 1, P->separator);
+        font_set_render_scale(scale);
+        font_draw_text_clipped(fb, C_W, C_H, x, y + 1, label, col,
+                               x, clip_y0, w, clip_y1 - clip_y0);
+        font_set_render_scale(100);
+    }
+    return 22;
 }
 
 /* ---- Unified Geometric Icon Family (14x14 crisp vector-style primitives) ---- */

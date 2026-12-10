@@ -119,6 +119,35 @@ typedef enum {
     STR_WELCOME_START,
     STR_MUSEUM_SUB,
     STR_REFERENCED_GAMES,
+    STR_GUIDES_TAB,
+    STR_TROPHIES_TAB,
+    STR_IN_THIS_SERIES,
+    STR_IF_YOU_LIKED,
+    STR_BECAUSE_YOU_PLAYED,
+    STR_SURPRISE_ME,
+    STR_TONIGHTS_PICK,
+    STR_ROLL_AGAIN,
+    STR_QUICK_SWITCHER,
+    STR_COUCH_2P,
+    STR_ON_THIS_DAY,
+    STR_ACCENT_THEME,
+    STR_ACCENT_TEAL,
+    STR_ACCENT_PURPLE,
+    STR_ACCENT_SFC,
+    STR_ACCENT_MEGA,
+    STR_ACCENT_DMG,
+    STR_YOUR_RATING,
+    STR_SESSIONS,
+    STR_NO_GUIDES_YET,
+    STR_NO_TROPHIES_YET,
+    STR_MEDAL_TOGGLE_HINT,
+    STR_SCROLL_HINT,
+    STR_GAME_SPEC,
+    STR_RECEPTION,
+    STR_PLAYERS_SAY,
+    STR_FRANCHISE,
+    STR_RELEASE_DATES,
+    STR_RA_OFFLINE_NOTE,
     STR_COUNT
 } StrId;
 
@@ -230,6 +259,35 @@ static const char *const STR_EN[STR_COUNT] = {
     [STR_WELCOME_START]        = "Open library",
     [STR_MUSEUM_SUB]           = "Stories, hardware milestones, and Brazilian gaming history.",
     [STR_REFERENCED_GAMES]     = "Games featured in this exhibit",
+    [STR_GUIDES_TAB]           = "Moves & Codes",
+    [STR_TROPHIES_TAB]         = "Trophies",
+    [STR_IN_THIS_SERIES]       = "In this series",
+    [STR_IF_YOU_LIKED]         = "If you play this, you'll like",
+    [STR_BECAUSE_YOU_PLAYED]   = "Because you played",
+    [STR_SURPRISE_ME]          = "Surprise me",
+    [STR_TONIGHTS_PICK]        = "Tonight's classic pick",
+    [STR_ROLL_AGAIN]           = "Roll another",
+    [STR_QUICK_SWITCHER]       = "Quick Switcher",
+    [STR_COUCH_2P]             = "2P Couch",
+    [STR_ON_THIS_DAY]          = "Gaming history milestone",
+    [STR_ACCENT_THEME]         = "Console accent",
+    [STR_ACCENT_TEAL]          = "Museum Teal",
+    [STR_ACCENT_PURPLE]        = "Atomic Purple",
+    [STR_ACCENT_SFC]           = "Super Famicom",
+    [STR_ACCENT_MEGA]          = "Mega Drive Crimson",
+    [STR_ACCENT_DMG]           = "Game Boy Olive",
+    [STR_YOUR_RATING]          = "Your rating",
+    [STR_SESSIONS]             = "Sessions played",
+    [STR_NO_GUIDES_YET]        = "Quick Controls Reference",
+    [STR_NO_TROPHIES_YET]      = "No RetroAchievements set cached for this title yet. Sync via R36HD Studio on Mac.",
+    [STR_MEDAL_TOGGLE_HINT]    = "Confirm toggles offline Curator Medal",
+    [STR_SCROLL_HINT]          = "Up/Down: Scroll sections",
+    [STR_GAME_SPEC]            = "Details & credits",
+    [STR_RECEPTION]            = "Critical reception",
+    [STR_PLAYERS_SAY]          = "What players say",
+    [STR_FRANCHISE]            = "Series",
+    [STR_RELEASE_DATES]        = "Release dates",
+    [STR_RA_OFFLINE_NOTE]      = "Offline trophy checklist (sync live RetroAchievements in R36HD Studio)",
 };
 
 static const char *const STR_PT[STR_COUNT] = {
@@ -340,6 +398,35 @@ static const char *const STR_PT[STR_COUNT] = {
     [STR_WELCOME_START]        = "Abrir biblioteca",
     [STR_MUSEUM_SUB]           = "Histórias, marcos de hardware e a história dos games no Brasil.",
     [STR_REFERENCED_GAMES]     = "Jogos citados nesta exposição",
+    [STR_GUIDES_TAB]           = "Golpes e códigos",
+    [STR_TROPHIES_TAB]         = "Conquistas",
+    [STR_IN_THIS_SERIES]       = "Na mesma série",
+    [STR_IF_YOU_LIKED]         = "Se você gostou, vai curtir",
+    [STR_BECAUSE_YOU_PLAYED]   = "Porque você jogou",
+    [STR_SURPRISE_ME]          = "Me surpreenda",
+    [STR_TONIGHTS_PICK]        = "Clássico escolhido para hoje",
+    [STR_ROLL_AGAIN]           = "Sortear outro",
+    [STR_QUICK_SWITCHER]       = "Troca rápida",
+    [STR_COUCH_2P]             = "2P / TV",
+    [STR_ON_THIS_DAY]          = "Marco na história dos games",
+    [STR_ACCENT_THEME]         = "Cor de destaque",
+    [STR_ACCENT_TEAL]          = "Verde Museu",
+    [STR_ACCENT_PURPLE]        = "Roxo Atômico",
+    [STR_ACCENT_SFC]           = "Super Famicom",
+    [STR_ACCENT_MEGA]          = "Mega Drive Carmesim",
+    [STR_ACCENT_DMG]           = "Game Boy Oliva",
+    [STR_YOUR_RATING]          = "Sua nota",
+    [STR_SESSIONS]             = "Sessões jogadas",
+    [STR_NO_GUIDES_YET]        = "Referência rápida de controles",
+    [STR_NO_TROPHIES_YET]      = "Sem conquistas em cache para este jogo. Sincronize via R36HD Studio no Mac.",
+    [STR_MEDAL_TOGGLE_HINT]    = "Confirmar marca/desmarca Medalha offline",
+    [STR_SCROLL_HINT]          = "Cima/Baixo: Rolar seções",
+    [STR_GAME_SPEC]            = "Ficha técnica",
+    [STR_RECEPTION]            = "Recepção e crítica",
+    [STR_PLAYERS_SAY]          = "O que dizem os jogadores",
+    [STR_FRANCHISE]            = "Série",
+    [STR_RELEASE_DATES]        = "Datas de lançamento",
+    [STR_RA_OFFLINE_NOTE]      = "Checklist offline de conquistas (sincronize RetroAchievements no R36HD Studio)",
 };
 
 static inline const char *T(StrId id) {
@@ -378,6 +465,68 @@ static inline void i18n_fmt_playtime(long secs, char *out, size_t sz) {
     long m = (secs % 3600) / 60;
     if (h > 0) snprintf(out, sz, "%ldh %ldmin", h, m);
     else       snprintf(out, sz, "%ld min", m);
+}
+
+/* Localize Museum exhibit categories (e.g. "Brazil" -> "Brasil" in pt-BR) */
+static inline const char *i18n_localize_category(const char *cat) {
+    if (!cat || !*cat) return "";
+    if (g_prefs.language != LANG_PT) return cat;
+    if (strcmp(cat, "Brazil") == 0)    return "Brasil";
+    if (strcmp(cat, "Culture") == 0)   return "Cultura";
+    if (strcmp(cat, "Franchise") == 0) return "Franquias";
+    if (strcmp(cat, "Genre") == 0)     return "Gêneros";
+    if (strcmp(cat, "Timeline") == 0)  return "Linha do tempo";
+    if (strcmp(cat, "Studio") == 0)    return "Estúdios";
+    return cat;
+}
+
+/* Localize English regional dates ("JP Mar 11, 1995 · US Aug 11, 1995") to pt-BR ("JP 11 mar 1995 · EUA 11 ago 1995") */
+static inline void i18n_localize_dates(const char *in, char *out, size_t sz) {
+    if (!in || !*in) { if (sz) out[0] = '\0'; return; }
+    if (g_prefs.language != LANG_PT) {
+        strncpy(out, in, sz - 1);
+        out[sz - 1] = '\0';
+        return;
+    }
+    static const char *const m_en[12] = {"Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"};
+    static const char *const m_pt[12] = {"jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"};
+    size_t w = 0;
+    const char *p = in;
+    while (*p && w + 12 < sz) {
+        if (strncmp(p, "US ", 3) == 0) {
+            memcpy(out + w, "EUA ", 4); w += 4; p += 3; continue;
+        }
+        if (strncmp(p, "EU ", 3) == 0) {
+            memcpy(out + w, "EUR ", 4); w += 4; p += 3; continue;
+        }
+        if (strncmp(p, "BR ", 3) == 0) {
+            memcpy(out + w, "BR ", 3); w += 3; p += 3; continue;
+        }
+        /* Match "Mon DD, YYYY" -> "DD mon YYYY" */
+        int matched = 0;
+        for (int m = 0; m < 12; m++) {
+            if (strncmp(p, m_en[m], 3) == 0 && p[3] == ' ') {
+                const char *q = p + 4;
+                int day = 0, yr = 0;
+                if (*q >= '0' && *q <= '9') {
+                    while (*q >= '0' && *q <= '9') { day = day * 10 + (*q - '0'); q++; }
+                    if (*q == ',' && q[1] == ' ') {
+                        q += 2;
+                        while (*q >= '0' && *q <= '9') { yr = yr * 10 + (*q - '0'); q++; }
+                        w += (size_t)snprintf(out + w, sz - w, "%d %s %d", day, m_pt[m], yr);
+                        p = q; matched = 1; break;
+                    }
+                }
+                /* Match "Mon YYYY" -> "mon YYYY" */
+                if (!matched) {
+                    w += (size_t)snprintf(out + w, sz - w, "%s ", m_pt[m]);
+                    p += 4; matched = 1; break;
+                }
+            }
+        }
+        if (!matched) out[w++] = *p++;
+    }
+    out[w] = '\0';
 }
 
 #endif /* CURATOR_I18N_H */

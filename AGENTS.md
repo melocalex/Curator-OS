@@ -26,21 +26,18 @@ Never assume this handheld is a Rockchip RK3326 ARM64 R36S. The verified target 
 ### Native C Frontend (`curator-os/`)
 Compiled into both `build/frogui_real.dylib` (macOS live preview) and `build/frogui_libretro_mips.so` (R36HD hardware binary, deployed to `/Volumes/R36HD/cubegm/cores/frogui_libretro.so`):
 
-- `curator-os/curator_tokens.h` — Authored **Day** (`#F4F1E9` warm ivory), **Night** (`#101722` cinema lobby), and **High Contrast** (`#000000`) semantic palettes; offline Automatic schedule (`07:00–19:00`); persisted `prefs.cfg`.
-- `curator-os/curator_i18n.h` — Complete externalized **`en`** and **`pt-BR`** string catalogs + locale-aware `0 / 1 / many` plural helpers. **Never hardcode UI strings in C screens; never use national flags in the language selector.**
-- `curator-os/curator_draw.h` — Matte tactile RGB565 primitives, seamless rounded strokes, 2px theme-surface focus gaps, unified geometric icon family, restrained platform silhouette motifs, word-wrapped paragraph typography.
-- `curator-os/curator_art.h` — Bounded 24-slot LRU artwork cache + 180 ms settled-selection decode debounce + aspect-preserving blitting + intentional missing-art fallback cards.
-- `curator-os/curator_db.h` — Fast zero-dependency C loader for `catalog.tsv`, `collections.tsv`, `museum.tsv`, `user_status.tsv` (atomic temp-file + `rename()`), forgiving case- and Portuguese-accent-folding local search, and `frogui_launch.txt` handoff.
-- `curator-os/curator_audio.h` — Precomputed 256-entry sine LUT quiet confirm/back/error SFX (no loud held-scroll ticks) + optional ambient music (**OFF by default**).
-- `curator-os/curator_os.c` — Complete 4-destination controller-first UI (`Home`, `Library`, `Museum`, `Settings`) + `Console Browser`, `A–Z Letter Picker`, `Editorial Classics (Present vs. Missing)`, `Canonical Game Details`, `Article Reader`, `Global Search`, and `Storage/Save Recovery Modals`.
+- `curator-os/curator_typo.h` — Centralized semantic typography roles using **Source Sans 3 Regular + Semibold** (`fonts/SourceSans3-{Regular,Semibold}.ttf`, true FreeType/HarfBuzz native pixel rasterization via `font_set_px()`, zero synthetic bolding): Hero Title `26/29 px` Semibold, Section `19/22 px` Semibold, Body `16/19 px` Regular (`22/26 px` line height), Action `15/18 px` Semibold, Meta `13/15 px` Regular.
+- `curator-os/curator_tokens.h` — Authored **Day** (`#F4F1E9`), **Night** (`#101722`), **High Contrast** (`#000000`), and 5 WCAG-verified **Console Accent Themes** (`Museum Teal`, `Atomic Purple`, `Super Famicom`, `Mega Drive Crimson`, `Game Boy Olive`).
+- `curator-os/curator_cdb.h` — Zero-dependency binary indexed DB reader (`CDB1` format, `384 KB` compiled from `curator.sqlite3`) serving `O(log N)` lookups (<0.01 ms on MIPS32r2) for Franchise/Series links, internet-backed "If You Play X, You'll Like Y" recommendations, unlimited-length structured stories, Pocket Move Lists/Cheats, RetroAchievements/Offline Curator Medals, "On This Day" milestones, `2P / TV` tags, and persistent 5-star Gaming Journal (`journal.tsv`).
+- `curator-os/curator_art.h` — Strictly separated media budgets: (1) 24-slot `256px` cover LRU cache (~660 KB) + 180 ms settled-selection debounce, AND (2) a single dedicated `640×224` (`280 KiB`) Hero Landscape Art slot (`hero/<game_id>.png`) prepared by `prepare_hero_media.py` — never stretching box covers.
+- `curator-os/curator_os.c` — Complete controller-first UI including the v2 **Immersive 224px Hero Game Page**, **Full-Screen Collapsed-Header Story Reader Mode**, `"Because You Played"` Home shelf, `Select` **"Surprise Me"** classic shuffle, `L2`/`L2+R2` **OnionOS-style Quick Game Switcher**, and `2P / TV` Couch filter.
 
-### Companion Toolchain & Live Studio (Python + Web UI)
-- `server.py` + `emulator.py` + `static/index.html` — **R36HD Studio** (`http://127.0.0.1:8765/`): live 60 FPS Virtual Purple R36HD running the real compiled Curator OS, 100% offline pre-downloaded EmulatorJS WASM cores (`/ejs-data/`), Cover Scraper, PT-BR Auto-Patcher, and Native C App Lab (`sdk/r36hd_app.h`, `apps/pocket_synth.c`, `apps/neon_void.c`).
-- `rom_scanner.py` — **ROM Scanner**: binary header sniffer (SNES/GBA/Mega Drive/GB/GBC/SMS/GG) + No-Intro CRC32/SHA1 identification + PO.B.R.E. PT-BR match + verified Wikipedia EN/PT summary fetcher + `--apply` one-command SD onboarding.
-- `curator_sync.py` — Generates `/Volumes/R36HD/frogui/curator/{catalog,collections,museum}.tsv` (grouping Original + PT-BR editions under one canonical Game ID, preserving verified history/reception/fun facts/player perspectives).
-- `patcher.py` & `pobre.py` & `mass_translate.py` — Pure-Python BPS/IPS patcher + `.zip`/`.rar`/`.7z` (`unar`) extractor + PO.B.R.E. (`romhackersbr-db`) matcher + 16-worker Mac NVMe mass translator.
-- `scraper.py` & `cli.py` — Parallel Libretro Thumbnails box art scraper + macOS `sips` 250px resize.
-- `scripts/fetch_ejs_cores.py` — Pre-downloads all 56 offline EmulatorJS WASM core bundles (~99 MB) into `static/ejs-data/` so browser gameplay works 100% offline.
+### Companion Toolchain, SQLite Graph & Live Studio (Python + Web UI)
+- `curator_graph.py` — Builds canonical relational SQLite (`curator-data/curator.sqlite3`) and compiles it to ultra-fast `curator-data/curator_extra.cdb` (`384 KB`) for MIPS32r2 hardware.
+- `prepare_hero_media.py` — Downloads authentic Libretro `Named_Snaps` screenshots and crops crisp nearest-neighbor `640×224` pixel-art hero banners into `hero/` and `/Volumes/R36HD/frogui/curator/hero/`.
+- `ra_sync.py` — Syncs real RetroAchievements trophy sets & unlocked progress via the official RA Web API (saved locally in gitignored `cache/ra_config.json` & `cache/ra_synced.json`) into `curator_extra.cdb` for offline handheld viewing, and powers live RA in R36HD Studio (`/api/ra/config`, `/api/ra/sync`).
+- `curator-data/custom_games.json` — Clean agent-editable sidecar JSON for onboarding new games (history, fun facts, reception/Metacritic, community/player comments, series, `if_you_like` edges, move lists/codes, achievements) merged automatically by `curator_sync.py` + `curator_graph.py`.
+- `rom_scanner.py` — **ROM Scanner & Safe Reindexer**: binary header sniffer + No-Intro CRC32/SHA1 + PO.B.R.E. PT-BR + Wikipedia EN/PT fetcher + **automatic timestamped backups (`backups/db_<timestamp>/`)** + `--apply` / `--reindex` / `--rollback <backup_dir>`.
 
 ---
 
@@ -64,19 +61,21 @@ Whenever a user or agent adds one or more new games to the library, follow this 
 4. **Check & Apply Verified Brazilian Portuguese (PT-BR) Translation (If Compatible):**
    - Match by exact CRC32 against PO.B.R.E. (`pobre.py`) using non-destructive `mode="copy_ptbr"` so both `Original` and `Português (Brasil)` editions stay selectable in Game Details.
    - Stamp the glossy mini Brazil flag onto `.res/<stem> (PT-BR).png` (always stamping from the clean unbadged original cover so re-runs never double-stamp!).
-5. **Enrich Verified Editorial Metadata (Strict No-Fabrication Rule):**
-   - Add or update the canonical entry in `curator_sync.py` with **verified** fields only:
-     - `dev`, `pub`, `year`, `release_date` (by region), `genre`, `players`
-     - `hook_en` / `hook_pt` (concise 1-line premise)
-     - `story_en` / `story_pt` (verified development history, mechanics, or cultural context)
-     - `trivia_en` / `trivia_pt` ("Did you know? / Você sabia?" sourced fact)
-     - `reception_en` / `reception_pt` (verified Famitsu / EGM / Metacritic / SuperGamePower / sales notes — **never invent review scores**)
-     - `player_en` / `player_pt` (clearly labeled community / player perspectives — **never fabricate direct quotes**)
-     - `sources` (explicit provenance string) & `related` (canonical IDs)
-   - If verified history is unavailable, leave narrative fields blank — Curator OS will honestly show *"No verified historical notes yet"*.
-6. **Rebuild Offline Catalog & Sync:**
+5. **Enrich Verified Editorial Metadata via `curator-data/custom_games.json` (Strict No-Fabrication Rule):**
+   - `rom_scanner.py --apply --web` automatically backs up all DBs to `backups/db_<timestamp>/` and seeds `curator-data/custom_games.json`.
+   - Enrich the game's JSON entry with **verified** fields only:
+     - `dev`, `pub`, `year`, `release_date` (by region), `genre`, `players`, `series`
+     - `hook_en` / `hook_pt`, `story_en` / `story_pt`, `long_story_en` / `long_story_pt` (unlimited length!)
+     - `trivia_en` / `trivia_pt` ("Did you know? / Você sabia?")
+     - `reception_en` / `reception_pt` (explicitly attributing edition scores — e.g. DS Metacritic vs original SNES!)
+     - `player_en` / `player_pt` (clearly labeled community perspectives — never fabricate quotes)
+     - `if_you_like` (list of `{game, reason_en, reason_pt, source}`), `guides` (move lists/cheats), `achievements`
+     - `sources` (explicit provenance string)
+6. **Safe 1-Command Reindex (Auto-Backup + SQLite + Binary `CDB1` + SD Sync):**
    ```bash
-   python3 curator_sync.py
+   python3 rom_scanner.py --reindex
+   # Rollback anytime if anything looks wrong:
+   # python3 rom_scanner.py --rollback backups/db_<timestamp>
    dot_clean -m /Volumes/R36HD && sync
    ```
 7. **Verify Live:**

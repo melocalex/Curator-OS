@@ -455,6 +455,20 @@ class StudioHandler(BaseHTTPRequestHandler):
             rom_url = qs.get("rom", [""])[0]
             bios_url = qs.get("bios", [""])[0]
             title = qs.get("title", ["ROM"])[0]
+            ra_js = ""
+            ra_cfg_p = Path(__file__).resolve().parent / "cache" / "ra_config.json"
+            if ra_cfg_p.exists():
+                try:
+                    rc = json.loads(ra_cfg_p.read_text("utf-8"))
+                    if rc.get("user") and (rc.get("token") or rc.get("password")):
+                        ra_js = (
+                            f'window.EJS_defaultOptions = Object.assign(window.EJS_defaultOptions || {{}}, '
+                            f'{{"cheevos_enable": "true", "cheevos_username": {json.dumps(rc["user"])}, '
+                            f'"cheevos_token": {json.dumps(rc.get("token", ""))}, '
+                            f'"cheevos_password": {json.dumps(rc.get("password", ""))}}});\n'
+                        )
+                except Exception:
+                    pass
             # Exact user controls: Arrows = D-Pad, Q = X, W = Y, S = B, D = A, A = L1, E = R1, Enter = Start, Shift = Select
             frame_html = f"""<!doctype html>
 <html><head><meta charset="utf-8"><style>
@@ -471,6 +485,7 @@ window.EJS_pathtodata = "/ejs-data/";
 window.EJS_startOnLoaded = true;
 window.EJS_color = "#8b5cf6";
 window.EJS_backgroundColor = "#000000";
+{ra_js}
 window.EJS_defaultControls = {{
   0: {{
     0: {{ value: "s", value2: "BUTTON_2" }},
@@ -620,6 +635,31 @@ window.addEventListener("message", function(ev) {{
             body = self._read_json()
         except Exception as exc:
             return self._send_json({"error": f"Invalid JSON: {exc}"}, 400)
+
+        if parsed.path == "/api/ra/config":
+            ra_cfg_p = Path(__file__).resolve().parent / "cache" / "ra_config.json"
+            ra_cfg_p.parent.mkdir(parents=True, exist_ok=True)
+            cfg = {
+                "user": str(body.get("user", "")).strip(),
+                "api_key": str(body.get("api_key", "")).strip(),
+                "token": str(body.get("token", "")).strip(),
+            }
+            ra_cfg_p.write_text(json.dumps(cfg, indent=2), encoding="utf-8")
+            return self._send_json({"ok": True, "user": cfg["user"], "saved": True})
+
+        if parsed.path == "/api/ra/sync":
+            try:
+                import ra_sync
+                ra_cfg_p = Path(__file__).resolve().parent / "cache" / "ra_config.json"
+                cfg = json.loads(ra_cfg_p.read_text("utf-8")) if ra_cfg_p.exists() else {}
+                user = body.get("user") or cfg.get("user")
+                key = body.get("api_key") or cfg.get("api_key")
+                if not user or not key:
+                    return self._send_json({"error": "RetroAchievements user and api_key required"}, 400)
+                res = ra_sync.sync_retroachievements(user, key, sync_sd=True)
+                return self._send_json({"ok": True, **res})
+            except Exception as exc:
+                return self._send_json({"error": str(exc)}, 500)
 
         if parsed.path == "/api/apps/save":
             app_id = sanitize_id(body.get("id", ""))

@@ -38,6 +38,115 @@ typedef struct {
 static ArtSlot  g_art_cache[ART_CACHE_SLOTS];
 static unsigned g_art_age = 0;
 
+/* Dedicated single-slot 640x224 Hero Landscape Art cache (~280 KiB RGB565 max,
+ * strictly isolated from the 24-slot 256px cover thumbnail cache!). */
+typedef struct {
+    char      game_id[64];
+    uint16_t *rgb565;
+    int       w, h;
+    int       valid;
+    int       missing;
+} HeroArtSlot;
+
+static HeroArtSlot g_hero_slot = {0};
+
+static void curator_hero_clear(void) {
+    free(g_hero_slot.rgb565);
+    memset(&g_hero_slot, 0, sizeof(g_hero_slot));
+}
+
+static HeroArtSlot *hero_get_slot(const char *game_id) {
+    if (!game_id || !*game_id) return NULL;
+    if (g_hero_slot.valid && strcmp(g_hero_slot.game_id, game_id) == 0)
+        return &g_hero_slot;
+
+    curator_hero_clear();
+    strncpy(g_hero_slot.game_id, game_id, sizeof(g_hero_slot.game_id) - 1);
+    g_hero_slot.valid = 1;
+
+    char fs_path[512];
+    snprintf(fs_path, sizeof(fs_path), "%s/frogui/curator/hero/%s.png", SD_ROOT, game_id);
+    FILE *f = fopen(fs_path, "rb");
+    if (!f) { g_hero_slot.missing = 1; return &g_hero_slot; }
+    fseek(f, 0, SEEK_END);
+    long sz = ftell(f);
+    fseek(f, 0, SEEK_SET);
+    if (sz <= 0 || sz > 2 * 1024 * 1024) { fclose(f); g_hero_slot.missing = 1; return &g_hero_slot; }
+    unsigned char *raw = (unsigned char *)malloc((size_t)sz);
+    if (!raw) { fclose(f); g_hero_slot.missing = 1; return &g_hero_slot; }
+    if ((long)fread(raw, 1, (size_t)sz, f) != sz) {
+        free(raw); fclose(f); g_hero_slot.missing = 1; return &g_hero_slot;
+    }
+    fclose(f);
+
+    int iw = 0, ih = 0, ch = 0;
+    unsigned char *rgb = stbi_load_from_memory(raw, (int)sz, &iw, &ih, &ch, 3);
+    free(raw);
+    if (!rgb || iw <= 0 || ih <= 0 || iw > 640 || ih > 256) {
+        if (rgb) stbi_image_free(rgb);
+        g_hero_slot.missing = 1;
+        return &g_hero_slot;
+    }
+    uint16_t *out = (uint16_t *)malloc((size_t)iw * (size_t)ih * sizeof(uint16_t));
+    if (!out) { stbi_image_free(rgb); g_hero_slot.missing = 1; return &g_hero_slot; }
+    for (int i = 0; i < iw * ih; i++) {
+        const unsigned char *p = rgb + (size_t)i * 3;
+        out[i] = RGB565(p[0], p[1], p[2]);
+    }
+    stbi_image_free(rgb);
+    g_hero_slot.rgb565 = out;
+    g_hero_slot.w = iw;
+    g_hero_slot.h = ih;
+    g_hero_slot.missing = 0;
+    return &g_hero_slot;
+}
+
+/* Blit pre-sized 640x224 authentic landscape scene with authored canvas scrim gradient
+ * (zero live blur, zero stretched box covers). Returns 1 if hero scene drawn, 0 if fallback needed. */
+static int draw_hero_banner(uint16_t *fb, const CuratorPalette *P,
+                            const char *game_id, int y0, int h) {
+    if (P->is_hc || g_prefs.static_bg) return 0;
+    HeroArtSlot *hs = hero_get_slot(game_id);
+    if (!hs || hs->missing || !hs->rgb565 || hs->w <= 0 || hs->h <= 0) return 0;
+
+    int draw_h = (h < hs->h) ? h : hs->h;
+    int draw_w = (C_W < hs->w) ? C_W : hs->w;
+    for (int dy = 0; dy < draw_h; dy++) {
+        int py = y0 + dy;
+        if (py < 0 || py >= C_H) continue;
+        /* Smooth vertical scrim: top keeps crisp authentic scene, bottom blends into P->canvas
+         * so Title + CTA always meet >= 7:1 contrast in BOTH Day and Night! */
+        int t = (dy * 255) / (draw_h > 1 ? draw_h - 1 : 1);
+        int base_a;
+        if (P->is_dark) {
+            /* Night: gentle dark veil at top (55) rising smoothly to solid canvas at bottom (250) */
+            base_a = (t < 80) ? (48 + (t * 40) / 80)
+                   : (t < 175) ? (88 + ((t - 80) * 135) / 95)
+                   : (223 + ((t - 175) * 32) / 80);
+        } else {
+            /* Day: warm reading-room veil rising cleanly to opaque ivory behind dark title/CTA */
+            base_a = (t < 70) ? (32 + (t * 48) / 70)
+                   : (t < 155) ? (80 + ((t - 70) * 155) / 85)
+                   : (235 + ((t - 155) * 20) / 100);
+        }
+        if (base_a > 255) base_a = 255;
+
+        const uint16_t *srow = hs->rgb565 + (size_t)dy * (size_t)hs->w;
+        uint16_t *drow = fb + py * C_W;
+        for (int dx = 0; dx < draw_w; dx++) {
+            /* Subtle left-side reading protection behind title while right side breathes */
+            int a = base_a;
+            if (dx < 260 && t > 90) {
+                int extra = ((260 - dx) * 36) / 260;
+                a += extra;
+                if (a > 255) a = 255;
+            }
+            drow[dx] = blend565(srow[dx], P->canvas, (uint8_t)a);
+        }
+    }
+    return 1;
+}
+
 /* Normalize /mnt/sdcard -> SD_ROOT on macOS so identical catalog paths work everywhere */
 static void art_resolve_path(const char *in, char *out, size_t sz) {
     if (!in || !*in) { out[0] = '\0'; return; }
@@ -57,6 +166,7 @@ static void curator_art_clear_cache(void) {
         memset(&g_art_cache[i], 0, sizeof(ArtSlot));
     }
     g_art_age = 0;
+    curator_hero_clear();
 }
 
 static size_t curator_art_cache_bytes(void) {
@@ -64,6 +174,8 @@ static size_t curator_art_cache_bytes(void) {
     for (int i = 0; i < ART_CACHE_SLOTS; i++)
         if (g_art_cache[i].valid && g_art_cache[i].rgb565)
             total += (size_t)g_art_cache[i].w * (size_t)g_art_cache[i].h * 2;
+    if (g_hero_slot.valid && g_hero_slot.rgb565)
+        total += (size_t)g_hero_slot.w * (size_t)g_hero_slot.h * 2;
     return total;
 }
 
