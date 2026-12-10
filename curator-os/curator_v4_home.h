@@ -56,10 +56,50 @@ typedef struct {
 
 static SeriesBucket g_series_list[MAX_SERIES_CATALOG];
 static int          g_series_count = 0;
+static int          g_random_series_idx = 0;
+
+static int pick_random_series(int avoid_idx) {
+    if (g_series_count <= 0) return 0;
+    if (g_series_count == 1) return 0;
+    static unsigned s_rng = 0;
+    if (s_rng == 0) s_rng = (unsigned)time(NULL) ^ (unsigned)(g_home_session_seed * 2654435761u) ^ 0xA53C91u;
+    int cand = 0;
+    for (int tries = 0; tries < 8; tries++) {
+        s_rng = s_rng * 1664525u + 1013904223u;
+        cand = (int)((s_rng >> 8) % (unsigned)g_series_count);
+        if (cand != avoid_idx) break;
+    }
+    return cand;
+}
+
+/* Determine prestige tier: 2 = Masterpiece (flagship critic/player score or collection+gallery),
+ * 1 = Classic (in any editorial collection or gem pick), 0 = standard. */
+static int game_prestige_tier(int gi) {
+    if (gi < 0 || gi >= g_game_count) return 0;
+    const CuratorGame *g = &g_games[gi];
+    const CdbGame *cg = cdb_find_game(g->id);
+    int in_col = 0;
+    for (int c = 0; c < g_collection_count && !in_col; c++) {
+        for (int k = 0; k < g_collections[c].game_count; k++) {
+            if (g_collections[c].game_idx[k] == gi) { in_col = 1; break; }
+        }
+    }
+    int has_score = 0;
+    if (cg && cg->opinion_count > 0) {
+        for (uint16_t i = 0; i < cg->opinion_count; i++) {
+            const char *sc = cdb_str(g_cdb.opinions[cg->opinion_start + i].score_str);
+            if (sc && *sc) { has_score = 1; break; }
+        }
+    }
+    if (has_score || (in_col && cg && cg->gallery_count >= 3)) return 2;
+    if (in_col || (cg && (cg->flags & CDB_FLAG_GEM_PICK))) return 1;
+    return 0;
+}
 
 static void build_series_catalog(void) {
     g_series_count = 0;
-    /* 1. Seed flagship themed series first in curated order so Castlevania, Mario, Zelda, Mega Man, Sonic, Metroid shine! */
+    /* 1. Seed all 56 handcrafted themed series first in curated order so Castlevania, Mega Man,
+     *    Super Mario, Zelda, Sonic, Metroid & 50+ iconic series shine! */
     for (int t = 0; t < SERIES_THEME_COUNT && g_series_count < MAX_SERIES_CATALOG; t++) {
         const SeriesTheme *th = &g_series_themes[t];
         SeriesBucket b;
@@ -71,17 +111,18 @@ static void build_series_catalog(void) {
             const CuratorGame *g = &g_games[i];
             const char *ser = cdb_game_series(g->id);
             int hit = 0;
-            if (ser[0] && strstr(ser, th->key)) hit = 1;
-            else if (strstr(g->title, th->key)) hit = 1;
-            else if (strcmp(th->key, "Pokemon") == 0 && (strstr(g->title, "Pok") != NULL && (strstr(g->title, "mon") != NULL))) hit = 1;
-            else if (strcmp(th->key, "Super Mario") == 0 && (strstr(g->title, "Mario") != NULL || strstr(g->title, "Yoshi's Island") != NULL)) hit = 1;
+            if (ser[0] && strcasestr(ser, th->key)) hit = 1;
+            else if (strcasestr(g->title, th->key)) hit = 1;
+            else if (th->alt_key && ser[0] && strcasestr(ser, th->alt_key)) hit = 1;
+            else if (th->alt_key && strcasestr(g->title, th->alt_key)) hit = 1;
+            else if (strcmp(th->key, "Super Mario") == 0 && strcasestr(g->title, "Yoshi's Island")) hit = 1;
             if (hit) {
                 b.games[b.count++] = i;
                 if (g->year > 0 && g->year < b.year_min) b.year_min = g->year;
                 if (g->year > b.year_max) b.year_max = g->year;
             }
         }
-        if (b.count >= 2) {
+        if (b.count >= 1) {
             /* Sort chronologically (earliest release first!) */
             for (int a = 0; a < b.count - 1; a++) {
                 for (int c = a + 1; c < b.count; c++) {
@@ -96,14 +137,15 @@ static void build_series_catalog(void) {
         }
     }
 
-    /* 2. Add any other multi-game franchises from CDB2 */
+    /* 2. Add any other multi-game franchises from CDB2 so we always exceed 50+ Discover Series! */
     for (int i = 0; i < g_game_count && g_series_count < MAX_SERIES_CATALOG; i++) {
         const char *ser = cdb_game_series(g_games[i].id);
         if (!ser || !*ser) continue;
         int exists = 0;
         for (int s = 0; s < g_series_count; s++) {
             if (strcasecmp(g_series_list[s].name, ser) == 0 ||
-                (g_series_list[s].theme && strstr(ser, g_series_list[s].theme->key))) {
+                (g_series_list[s].theme && (strcasestr(ser, g_series_list[s].theme->key) ||
+                 (g_series_list[s].theme->alt_key && strcasestr(ser, g_series_list[s].theme->alt_key))))) {
                 exists = 1; break;
             }
         }
@@ -121,10 +163,49 @@ static void build_series_catalog(void) {
                 if (g_games[j].year > b.year_max) b.year_max = g_games[j].year;
             }
         }
-        if (b.count >= 3) {
+        if (b.count >= 2) {
             g_series_list[g_series_count++] = b;
         }
     }
+    if (g_series_count > 0) g_random_series_idx = pick_random_series(-1);
+}
+
+/* Vibrant Random "Discover <Series>" Quick-Open Pill Button pinned at the right of the bottom bar! */
+static void draw_random_discover_pill(const CuratorPalette *P, int fy, int is_next_mode) {
+    if (g_series_count <= 0) return;
+    if (g_random_series_idx < 0 || g_random_series_idx >= g_series_count)
+        g_random_series_idx = 0;
+    const SeriesBucket *sb = &g_series_list[g_random_series_idx];
+    const char *sname = sb->theme
+        ? (g_prefs.language == LANG_PT ? sb->theme->name_pt : sb->theme->name_en)
+        : sb->name;
+    char lbl[72];
+    if (is_next_mode) {
+        snprintf(lbl, sizeof(lbl), "%s: %s",
+                 g_prefs.language == LANG_PT ? "Próxima" : "Next", sname);
+    } else {
+        snprintf(lbl, sizeof(lbl), "%s %s",
+                 g_prefs.language == LANG_PT ? "Descubra" : "Discover", sname);
+    }
+    int max_text_w = 182;
+    int tw = typo_measure(TYPE_BADGE, lbl);
+    if (tw > max_text_w) tw = max_text_w;
+    int pill_w = 24 + 14 + tw + 12; /* [R2] + star + text + pad */
+    int px = C_W - 10 - pill_w;
+    int py = fy + 4;
+    int ph = 24;
+
+    uint16_t bg = (!P->is_hc && sb->theme) ? sb->theme->surface : P->raised;
+    uint16_t acc = (!P->is_hc && sb->theme) ? sb->theme->accent : P->accent;
+    uint16_t fg = (!P->is_hc && sb->theme) ? sb->theme->text : P->text;
+    fill_rounded(g_fb, px, py, pill_w, ph, 7, bg, 255);
+    stroke_rounded(g_fb, px, py, pill_w, ph, 7, 1, acc);
+    /* [R2] mini cap inside the pill */
+    fill_rounded(g_fb, px + 3, py + 3, 22, 18, 4, acc, 255);
+    draw_role_text(g_fb, px + 6, py + 4, 18, "R2", (!P->is_hc && sb->theme) ? sb->theme->on_accent : P->on_accent, TYPE_BADGE);
+    icon_star(g_fb, px + 28, py + 6, acc, 1);
+    draw_role_text(g_fb, px + 42, py + 4, max_text_w, lbl, fg, TYPE_BADGE);
+    hit_add(px, fy, pill_w + 10, 32, HIT_RANDOM_SERIES, g_random_series_idx, 0);
 }
 
 static int find_series_for_game(int gi) {
@@ -495,10 +576,14 @@ static void render_home(const CuratorPalette *P) {
 
             int rx = 30 + aw + 16;
             int rw = (C_W - 32) - (rx - 16) - 14;
+            int htier = game_prestige_tier(row->spotlight_gi);
             char eye[128];
             if (hg->year > 0) snprintf(eye, sizeof(eye), "%s  ·  %d", db_platform_name(hg->platform), hg->year);
             else snprintf(eye, sizeof(eye), "%s", db_platform_name(hg->platform));
-            draw_role_text(g_fb, rx, y + 12, rw, eye, P->text2, TYPE_META);
+            draw_role_text(g_fb, rx, y + 12, htier ? rw - 114 : rw, eye, P->text2, TYPE_META);
+            if (htier > 0) {
+                draw_classic_badge(g_fb, P, C_W - 142, y + 10, htier >= 2);
+            }
             draw_role_text(g_fb, rx, y + 33, rw, hg->title, P->text, TYPE_SECTION);
 
             char meta[160];
@@ -523,6 +608,7 @@ static void render_home(const CuratorPalette *P) {
             if (bw1 < 164) bw1 = 164;
             if (bw1 > rw - 116) bw1 = rw - 116;
             draw_primary_btn(g_fb, P, rx, btn_y, bw1, 34, cta, row_foc && cur_col == 0, 0);
+            icon_play(g_fb, rx + 12, btn_y + 11, P->on_accent);
             hit_add(rx, btn_y, bw1, 34, HIT_HOME_HERO_PLAY, row->spotlight_gi, 0);
 
             int bw2 = rw - bw1 - 10;
@@ -548,7 +634,7 @@ static void render_home(const CuratorPalette *P) {
             int gal_w = (has_gal && !large) ? 132 : 0;
             int rw = (C_W - 32) - (rx - 16) - (gal_w ? gal_w + 18 : 14);
 
-            /* Top eyebrow: "CONHEÇA ESTE JOGO · <Score Badge if verified>" */
+            /* Top eyebrow: "CONHEÇA ESTE JOGO · <Score Badge if verified>" + Classic prestige tag */
             char badge[120], sc_b[64];
             if (find_verified_score_badge(sg->id, sc_b, sizeof(sc_b)))
                 snprintf(badge, sizeof(badge), "%s  ·  %s", T(STR_DISCOVER_GAME), sc_b);
@@ -556,6 +642,12 @@ static void render_home(const CuratorPalette *P) {
                 snprintf(badge, sizeof(badge), "%s  ·  %s", T(STR_DISCOVER_GAME), db_platform_name(sg->platform));
             draw_role_text(g_fb, rx, y + 10, rw, badge, P->accent, TYPE_BADGE);
             draw_role_text(g_fb, rx, y + 28, rw, sg->title, P->text, TYPE_SECTION);
+            {
+                int stier = game_prestige_tier(row->spotlight_gi);
+                if (stier > 0 && gal_w == 0) {
+                    draw_classic_badge(g_fb, P, C_W - 142, y + 10, stier >= 2);
+                }
+            }
 
             const char *hk = (g_prefs.language == LANG_PT && sg->hook_pt[0]) ? sg->hook_pt : sg->hook_en;
             const char *tr = (g_prefs.language == LANG_PT && sg->trivia_pt[0]) ? sg->trivia_pt : sg->trivia_en;
@@ -584,6 +676,7 @@ static void render_home(const CuratorPalette *P) {
             int b2w = typo_measure(TYPE_ACTION, T(STR_LEARN_STORY)) + 28;
             if (b2w < 164) b2w = 164;
             draw_primary_btn(g_fb, P, rx, btn_y, b1w, 32, T(STR_PLAY), row_foc && cur_col == 0, 0);
+            icon_play(g_fb, rx + 12, btn_y + 10, P->on_accent);
             hit_add(rx, btn_y, b1w, 32, HIT_HOME_SPOT_PLAY, row->spotlight_gi, 0);
             draw_secondary_btn(g_fb, P, rx + b1w + 10, btn_y, b2w, 32, T(STR_LEARN_STORY), row_foc && cur_col == 1, 0);
             hit_add(rx + b1w + 10, btn_y, b2w, 32, HIT_HOME_SPOT_STORY, row->spotlight_gi, 0);
@@ -660,7 +753,8 @@ static void render_home(const CuratorPalette *P) {
             }
         } else if (visible && row->kind == HROW_MUSEUM_SHELF) {
             const char *stitle = (g_prefs.language == LANG_PT) ? row->title_pt : row->title_en;
-            draw_role_text(g_fb, 18, y, C_W - 80, stitle, row_foc ? P->text : P->text2, TYPE_ACTION);
+            icon_book(g_fb, 18, y + 3, row_foc ? P->accent : P->text2);
+            draw_role_text(g_fb, 36, y, C_W - 96, stitle, row_foc ? P->text : P->text2, TYPE_ACTION);
             int cy = y + 24, ch = rh - 26;
             int vis = 2;
             int first = (cur_col >= vis) ? cur_col - vis + 1 : 0;
@@ -717,7 +811,7 @@ static void render_home(const CuratorPalette *P) {
         draw_scrollbar(g_fb, P, C_W - 8, 50, C_H - 90, g_home_scroll_y, total_h, C_H - 84);
     }
 
-    /* Contextual Home Footer */
+    /* Contextual Home Footer + Random "Discover <Series>" Quick-Open Pill Button! */
     {
         int fy = C_H - 32;
         fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
@@ -726,8 +820,8 @@ static void render_home(const CuratorPalette *P) {
         fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_CONFIRM));
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", T(STR_SURPRISE_ME));
-        draw_action_hint(g_fb, P, fx, fy + 7, "L2", T(STR_QUICK_SWITCHER));
+        draw_action_hint(g_fb, P, fx, fy + 7, "SEL", T(STR_SURPRISE_ME));
+        draw_random_discover_pill(P, fy, 0);
     }
 }
 

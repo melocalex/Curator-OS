@@ -116,11 +116,18 @@ static void render_details(const CuratorPalette *P) {
     draw_role_text(g_fb, C_W - 16 - clkw, 7, clkw + 4, clk, P->text2, TYPE_META);
 
     int ser_idx = find_series_for_game(g_st.param);
+    int ptier = game_prestige_tier(g_st.param);
     const char *ser_top = cdb_game_series(g->id);
+    int right_edge = C_W - 26 - clkw;
+    if (ptier > 0) {
+        int bw_est = (ptier >= 2) ? 108 : 88;
+        draw_classic_badge(g_fb, P, right_edge - bw_est, 6, ptier >= 2);
+        right_edge -= (bw_est + 10);
+    }
     if (ser_top[0]) {
         int sw = typo_measure(TYPE_META, ser_top);
-        if (sw < 230) {
-            int sx = C_W - 30 - clkw - sw;
+        if (sw < 190 && right_edge - sw > 170) {
+            int sx = right_edge - sw;
             draw_role_text(g_fb, sx, 7, sw + 4, ser_top, P->accent, TYPE_META);
             if (ser_idx >= 0) hit_add(sx - 4, 0, sw + 10, 32, HIT_DET_SERIES, ser_idx, 0);
         }
@@ -150,7 +157,7 @@ static void render_details(const CuratorPalette *P) {
         /* Compact 54px header on ALL secondary tabs! */
         hero_h = 54;
         fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
-        fill_rect(g_fb, 0, hero_y, 4, hero_h, platform_accent_color(g->platform, P->is_dark));
+        fill_rect(g_fb, 0, hero_y, 5, hero_h, (!P->is_hc && ptier >= 2) ? RGB565(214, 158, 36) : platform_accent_color(g->platform, P->is_dark));
         int tx0 = 16;
         if (has_cov) {
             art_blit_contained(g_fb, P, cov_slot, 14, hero_y + 7, 42, 40, 0);
@@ -228,7 +235,7 @@ static void render_details(const CuratorPalette *P) {
         } else if (has_cov) {
             hero_h = large ? 152 : 140;
             fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
-            fill_rect(g_fb, 0, hero_y, 5, hero_h, platform_accent_color(g->platform, P->is_dark));
+            fill_rect(g_fb, 0, hero_y, 5, hero_h, (!P->is_hc && ptier >= 2) ? RGB565(214, 158, 36) : platform_accent_color(g->platform, P->is_dark));
             int aw = 102, ah = hero_h - 18;
             art_blit_contained(g_fb, P, cov_slot, 20, hero_y + 9, aw, ah, 1);
             int rx = 20 + aw + 18, rw = C_W - rx - 18;

@@ -368,7 +368,7 @@ static int draw_wrapped_text(uint16_t *fb, int x, int y, int max_w, int max_line
 
 /* Viewport-clipped scrollable wrapped text (supports '\n' and "||" breaks).
  * Always returns total virtual height in px so callers know exact scroll max! */
-static int draw_wrapped_text_vp(uint16_t *fb, int x, int y, int max_w, int line_h,
+static __attribute__((unused)) int draw_wrapped_text_vp(uint16_t *fb, int x, int y, int max_w, int line_h,
                                 const char *text, uint16_t col, int scale,
                                 int clip_y0, int clip_y1) {
     if (!text || !*text || max_w < 40) return 0;
@@ -457,8 +457,10 @@ static int draw_section_hdr_vp(uint16_t *fb, const CuratorPalette *P,
 
 /* ---- Unified Geometric Icon Family (14x14 crisp vector-style primitives) ---- */
 static void icon_play(uint16_t *fb, int x, int y, uint16_t col) {
-    for (int i = 0; i < 11; i++) {
-        int h = (i < 6) ? (i * 2 + 1) : ((10 - i) * 2 + 1);
+    /* Crisp right-pointing ▶ play triangle */
+    for (int i = 0; i < 9; i++) {
+        int h = 11 - (i * 10) / 8;
+        if (h < 1) h = 1;
         int yy = y + 6 - h / 2;
         for (int j = 0; j < h; j++) put_px(fb, x + 2 + i, yy + j, col);
     }

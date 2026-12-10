@@ -379,20 +379,21 @@ static void render_museum(const CuratorPalette *P) {
         draw_scrollbar(g_fb, P, C_W - 14, body_y, body_h, g_st.scroll, g_list_count, vis);
     }
 
-    /* Footer */
-    {
-        int fy = C_H - 32;
-        fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
-        fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
-        int fx = 14;
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_CONFIRM));
-        if (g_st.sub_tab == 2)
-            fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_JUMP_TO_YEAR));
-        else if (g_st.sub_tab == 3)
-            fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_FILTER));
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Seções" : "Sections");
-        draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
-    }
+        /* Footer + Random "Discover <Series>" Quick-Open Pill Button */
+        {
+            int fy = C_H - 32;
+            fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
+            fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
+            int fx = 14;
+            fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_CONFIRM));
+            if (g_st.sub_tab == 2)
+                fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_JUMP_TO_YEAR));
+            else if (g_st.sub_tab == 3)
+                fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_FILTER));
+            fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Seções" : "Sections");
+            draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
+            draw_random_discover_pill(P, fy, 0);
+        }
 }
 
 /* ---- SCREEN 7: RICH SCROLLABLE EXHIBITION VIEW (ZERO empty white box, real cited game covers!) ---- */
@@ -542,17 +543,20 @@ static void render_series_detail(const CuratorPalette *base_P) {
         draw_role_text(g_fb, C_W - 16 - mw, 8, mw + 4, mood, P->accent, TYPE_BADGE);
     }
 
-    /* Atmospheric Series Banner (y = 32..136) with bespoke animated scene (e.g. Castlevania vampire castle & bats!) */
+    /* Grand 120px Atmospheric Series Banner (y = 32..152) with bespoke 60 FPS animated pixel-art scene!
+     * (Huge Dracula's Vampire Castle + 5 flapping bats, Mega Man shooting buster plasma, Mario ? block...) */
     static unsigned s_series_frame = 0;
     s_series_frame++;
-    fill_rect(g_fb, 0, 32, C_W, 104, P->surface);
-    series_draw_backdrop(g_fb, P, sb->theme, 32, 104, s_series_frame);
-    fill_rect(g_fb, 0, 32, 6, 104, P->accent);
-    fill_rect(g_fb, 0, 136, C_W, 1, P->separator);
+    int ban_h = 120;
+    fill_rect(g_fb, 0, 32, C_W, ban_h, P->surface);
+    series_draw_backdrop(g_fb, P, sb->theme, 32, ban_h, s_series_frame);
+    fill_rect(g_fb, 0, 32, 6, ban_h, P->accent);
+    fill_rect(g_fb, 0, 32 + ban_h, C_W, 1, P->separator);
 
     const char *sname = sb->theme ? (g_prefs.language == LANG_PT ? sb->theme->name_pt : sb->theme->name_en) : sb->name;
     const char *stag  = sb->theme ? (g_prefs.language == LANG_PT ? sb->theme->tagline_pt : sb->theme->tagline_en) : "";
-    draw_role_text(g_fb, 20, 40, C_W - 40, sname, P->text, TYPE_HERO_TITLE);
+    int left_text_w = 322; /* Keep right half open so Vampire Castle / Mega Man / Mario art shines unobstructed! */
+    draw_role_text(g_fb, 20, 42, left_text_w, sname, P->text, TYPE_HERO_TITLE);
 
     char meta[96];
     if (sb->year_max > 0 && sb->year_min < 9999)
@@ -560,16 +564,16 @@ static void render_series_detail(const CuratorPalette *base_P) {
                  g_prefs.language == LANG_PT ? "jogos na coleção" : "games in collection");
     else
         i18n_fmt_games_count(sb->count, meta, sizeof(meta));
-    draw_role_text(g_fb, 20, 72, C_W - 40, meta, P->accent, TYPE_META);
+    draw_role_text(g_fb, 20, 76, left_text_w, meta, P->accent, TYPE_META);
     if (stag[0])
-        draw_role_wrapped(g_fb, 20, 92, C_W - 40, 2, stag, P->text2, TYPE_META, 90, 132);
+        draw_role_wrapped(g_fb, 20, 98, left_text_w, 2, stag, P->text2, TYPE_META, 96, 148);
 
     /* Chronological Visual Cover Grid of ALL Games in this Series! */
-    int gy0 = 144, gh = C_H - 36 - gy0;
+    int gy0 = 158, gh = C_H - 36 - gy0;
     int cols = g_prefs.text_large ? 2 : 3;
     int gap = 8;
     int cw = (C_W - 38 - gap * (cols - 1)) / cols;
-    int ch = 138;
+    int ch = 134;
     int vis_rows = gh / (ch + gap);
     if (vis_rows < 1) vis_rows = 1;
     if (g_st.sel >= sb->count) g_st.sel = sb->count > 0 ? sb->count - 1 : 0;
@@ -612,6 +616,7 @@ static void render_series_detail(const CuratorPalette *base_P) {
         fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_GAME_DETAILS));
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_PLAY));
         draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
+        draw_random_discover_pill(P, fy, 1);
     }
 }
 

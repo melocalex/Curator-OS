@@ -86,9 +86,6 @@ static int  g_list_idx[MAX_GAMES];
 static int  g_list_count = 0;
 static int  g_list_dirty = 1;
 
-/* Home shelf memory (0=Hero, 1=Because You Played, 2=Favs, 3=Consoles, 4=History & Museum) */
-static int  g_home_shelf_sel[5] = {0, 0, 0, 0, 0};
-
 /* Overlays */
 static int  g_letter_picker_open = 0;
 static int  g_letter_picker_sel  = 0; /* 0='#', 1='A'..26='Z' */
@@ -455,6 +452,7 @@ typedef enum {
     HIT_SURPRISE_BTN,
     HIT_SWITCHER_ROW,
     HIT_ERROR_BTN,
+    HIT_RANDOM_SERIES,
     HIT_MODAL_CLOSE
 } HitAction;
 
@@ -464,7 +462,7 @@ typedef struct {
     int a, b;
 } HitRect;
 
-#define MAX_HIT_RECTS 128
+#define MAX_HIT_RECTS 256
 static HitRect g_hits[MAX_HIT_RECTS];
 static int     g_hit_count = 0;
 
@@ -551,17 +549,13 @@ static void render_library(const CuratorPalette *P) {
     int tx = 16;
     for (int i = 0; i < 4; i++) {
         const char *lbl = T(subs[i]);
-        font_set_render_scale(large ? 74 : 68);
-        int tw = font_measure_text(lbl) + 18;
-        font_set_render_scale(100);
+        int tw = typo_measure(TYPE_ACTION, lbl) + 18;
         int active = (g_st.sub_tab == i);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
         fill_rounded(g_fb, tx, y, tw, 28, 8, active ? P->accent : P->surface, 255);
-        if (!active) stroke_rounded(g_fb, tx, y, tw, 28, 8, 1, P->border);
+        if (!active) stroke_rounded(g_fb, tx, y, tw, 28, 8, 1, P->separator);
         if (foc) draw_focus_ring(g_fb, P, tx, y, tw, 28, 8, active);
-        font_set_render_scale(large ? 74 : 68);
-        font_draw_text(g_fb, C_W, C_H, tx + 9, y + 5, lbl, active ? P->on_accent : P->text);
-        font_set_render_scale(100);
+        draw_role_text(g_fb, tx + 9, y + 5, tw - 14, lbl, active ? P->on_accent : P->text, TYPE_ACTION);
         hit_add(tx, y, tw, 28, HIT_LIB_SUBTAB, i, 0);
         tx += tw + 8;
     }
@@ -593,20 +587,27 @@ static void render_library(const CuratorPalette *P) {
                 fill_rounded(g_fb, cx, cy, 6, row_h, 3, platform_accent_color(pi->id, P->is_dark), 255);
                 if (foc) draw_focus_ring(g_fb, P, cx, cy, cw, row_h, 10, 0);
 
-                int text_w = large ? (cw - 28) : (cw - 118);
+                int text_x = cx + 16;
+                int text_w = large ? (cw - 82) : (cw - 146);
                 if (!large) {
-                    draw_console_cover_mosaic(P, pi->id, cx + cw - 98, cy + 10, 88, row_h - 20);
+                    /* Handcrafted pixel-art controller on left + 2-cover mosaic on right! */
+                    draw_console_controller(g_fb, P, pi->id, cx + 10, cy + 12, 44, 30);
+                    text_x = cx + 56;
+                    draw_console_cover_mosaic(P, pi->id, cx + cw - 86, cy + 10, 78, row_h - 20);
+                } else {
+                    draw_console_controller(g_fb, P, pi->id, cx + 12, cy + 18, 44, 30);
+                    text_x = cx + 62;
                 }
-                draw_role_text(g_fb, cx + 16, cy + 10, text_w,
-                               db_platform_name(pi->id), P->text, TYPE_SECTION);
+                draw_role_text(g_fb, text_x, cy + 12, text_w,
+                               db_platform_name(pi->id), P->text, large ? TYPE_SECTION : TYPE_ACTION);
                 char cnt[48];
                 i18n_fmt_games_count(count_platform_games(pi->id), cnt, sizeof(cnt));
                 char sub[96];
                 snprintf(sub, sizeof(sub), "%s · %d · %s", pi->maker, pi->year, cnt);
-                draw_role_text(g_fb, cx + 16, cy + (large ? 38 : 35), text_w, sub, P->text2, TYPE_META);
+                draw_role_text(g_fb, text_x, cy + (large ? 38 : 34), text_w, sub, P->text2, TYPE_META);
                 if (!large) {
                     const char *sm = (g_prefs.language == LANG_PT) ? pi->summary_pt : pi->summary_en;
-                    draw_role_text(g_fb, cx + 16, cy + 55, text_w, sm, P->text2, TYPE_BADGE);
+                    draw_role_text(g_fb, cx + 14, cy + 56, cw - 108, sm, P->text2, TYPE_BADGE);
                 }
                 hit_add(cx, cy, cw, row_h, HIT_LIB_ITEM, idx, 0);
             }
@@ -677,6 +678,7 @@ static void render_library(const CuratorPalette *P) {
 
     render_footer(P, T(STR_CONFIRM), (g_st.sub_tab == 1 || g_st.sub_tab == 3) ? T(STR_GAME_DETAILS) : NULL,
                   T(STR_SEARCH), T(STR_BACK));
+    draw_random_discover_pill(P, C_H - 32, 0);
 }
 
 /* ---- SCREEN 3: CONSOLE BROWSER (55/45 split or Single-Column Large Reflow + Letter Picker!) ---- */
@@ -685,14 +687,15 @@ static void render_console_browser(const CuratorPalette *P) {
     const PlatformInfo *pi = &g_platforms[g_st.param];
     int large = g_prefs.text_large;
 
-    /* Compact Platform Identity Header (y = 50..88) */
+    /* Compact Platform Identity Header (y = 50..88) with iconic pixel-art controller sprite! */
     int hy = 50;
     fill_rounded(g_fb, 16, hy, 5, 34, 2, platform_accent_color(pi->id, P->is_dark), 255);
-    draw_text_ellipsized(g_fb, 28, hy, 250, db_platform_name(pi->id), P->text, large ? 88 : 82);
+    draw_console_controller(g_fb, P, pi->id, 26, hy + 2, 44, 30);
+    draw_role_text(g_fb, 76, hy, 310, db_platform_name(pi->id), P->text, TYPE_SECTION);
 
     char sub[80];
     i18n_fmt_games_count(g_list_count, sub, sizeof(sub));
-    draw_text_ellipsized(g_fb, 28, hy + 22, 240, sub, P->text2, 58);
+    draw_role_text(g_fb, 76, hy + 22, 310, sub, P->text2, TYPE_META);
 
     /* Visible Controller-Operable Toolbar (Zone 2): [A-Z] [Filter] [Classics] [Sort] */
     const char *az_lbl = (g_st.sort_mode == 0) ? T(STR_JUMP_TO_LETTER) : T(STR_BROWSE_AZ);
@@ -706,17 +709,13 @@ static void render_console_browser(const CuratorPalette *P) {
     int tb_y = 92;
     int tx = 16;
     for (int i = 0; i < 4; i++) {
-        font_set_render_scale(60);
-        int bw = font_measure_text(tb_labels[i]) + 16;
-        font_set_render_scale(100);
+        int bw = typo_measure(TYPE_META, tb_labels[i]) + 16;
         int active = (i == 1 && g_st.filter_mode > 0);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
         fill_rounded(g_fb, tx, tb_y, bw, 24, 7, active ? P->accent : P->surface, 255);
-        if (!active) stroke_rounded(g_fb, tx, tb_y, bw, 24, 7, 1, P->border);
+        if (!active) stroke_rounded(g_fb, tx, tb_y, bw, 24, 7, 1, P->separator);
         if (foc) draw_focus_ring(g_fb, P, tx, tb_y, bw, 24, 7, active);
-        font_set_render_scale(60);
-        font_draw_text(g_fb, C_W, C_H, tx + 8, tb_y + 4, tb_labels[i], active ? P->on_accent : P->text);
-        font_set_render_scale(100);
+        draw_role_text(g_fb, tx + 8, tb_y + 3, bw - 12, tb_labels[i], active ? P->on_accent : P->text, TYPE_META);
         hit_add(tx, tb_y, bw, 24, HIT_CON_TOOLBAR, i, 0);
         tx += bw + 7;
     }
@@ -864,21 +863,24 @@ static void render_console_browser(const CuratorPalette *P) {
             draw_role_text(g_fb, prev_x + 14, cy0 + ch - 40, prev_w - 28, nc, P->disabled, TYPE_META);
         }
 
-        /* Index + mini Brazil flag if translated */
+        /* Index + mini Brazil flag + Classic/Masterpiece badge if applicable */
         int by = cy0 + ch - 24;
+        int ptier = game_prestige_tier(cur_gi);
+        if (ptier > 0 && pst == ART_LOADED) {
+            draw_classic_badge(g_fb, P, prev_x + 14, cy0 + 14, ptier >= 2);
+        }
         if (cg->has_ptbr) {
             draw_mini_br_flag(g_fb, prev_x + 13, by + 2, 18, 12);
-            draw_text_ellipsized(g_fb, prev_x + 37, by, 72, "PT-BR", P->positive, 56);
+            draw_role_text(g_fb, prev_x + 37, by, 72, "PT-BR", P->positive, TYPE_BADGE);
         }
         char idxs[24];
         snprintf(idxs, sizeof(idxs), "%d / %d", g_st.sel + 1, g_list_count);
-        font_set_render_scale(56);
-        int iw = font_measure_text(idxs);
-        font_draw_text(g_fb, C_W, C_H, prev_x + prev_w - 12 - iw, by, idxs, P->text2);
-        font_set_render_scale(100);
+        int iw = typo_measure(TYPE_BADGE, idxs);
+        draw_role_text(g_fb, prev_x + prev_w - 12 - iw, by, iw + 4, idxs, P->text2, TYPE_BADGE);
     }
 
     render_footer(P, T(STR_PLAY), T(STR_GAME_DETAILS), T(STR_SEARCH), T(STR_BACK));
+    draw_random_discover_pill(P, C_H - 32, 0);
 }
 
 /* ---- SCREEN 4: EDITORIAL CLASSICS (All / Available / Missing — Honest, Never Fake Play!) ---- */
@@ -908,17 +910,13 @@ static void render_collection(const CuratorPalette *P) {
     const StrId ft[3] = { STR_ALL, STR_AVAILABLE, STR_MISSING };
     int ty = hy + 64, tx = 16;
     for (int i = 0; i < 3; i++) {
-        font_set_render_scale(64);
-        int bw = font_measure_text(T(ft[i])) + 18;
-        font_set_render_scale(100);
+        int bw = typo_measure(TYPE_META, T(ft[i])) + 18;
         int act = (g_st.sub_tab == i);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
         fill_rounded(g_fb, tx, ty, bw, 24, 7, act ? P->accent : P->surface, 255);
-        if (!act) stroke_rounded(g_fb, tx, ty, bw, 24, 7, 1, P->border);
+        if (!act) stroke_rounded(g_fb, tx, ty, bw, 24, 7, 1, P->separator);
         if (foc) draw_focus_ring(g_fb, P, tx, ty, bw, 24, 7, act);
-        font_set_render_scale(64);
-        font_draw_text(g_fb, C_W, C_H, tx + 9, ty + 3, T(ft[i]), act ? P->on_accent : P->text);
-        font_set_render_scale(100);
+        draw_role_text(g_fb, tx + 9, ty + 3, bw - 12, T(ft[i]), act ? P->on_accent : P->text, TYPE_META);
         hit_add(tx, ty, bw, 24, HIT_COL_SUBTAB, i, 0);
         tx += bw + 8;
     }
@@ -1111,12 +1109,10 @@ static void render_settings(const CuratorPalette *P) {
         stroke_rounded(g_fb, 16, ry, C_W - 32, row_h, 8, 1, foc ? P->focus : P->separator);
         if (foc) draw_focus_ring(g_fb, P, 16, ry, C_W - 32, row_h, 8, 0);
 
-        draw_text_ellipsized(g_fb, 28, ry + (large ? 9 : 7), 340, labels[idx], P->text, large ? 74 : 68);
-        font_set_render_scale(large ? 72 : 66);
-        int vw = font_measure_text(vals[idx]);
-        font_draw_text(g_fb, C_W, C_H, C_W - 28 - vw, ry + (large ? 9 : 7), vals[idx],
-                       foc ? P->accent : P->text2);
-        font_set_render_scale(100);
+        draw_role_text(g_fb, 28, ry + (large ? 9 : 7), 340, labels[idx], P->text, TYPE_ACTION);
+        int vw = typo_measure(TYPE_ACTION, vals[idx]);
+        draw_role_text(g_fb, C_W - 28 - vw, ry + (large ? 9 : 7), vw + 4, vals[idx],
+                       foc ? P->accent : P->text2, TYPE_ACTION);
         hit_add(16, ry, C_W - 32, row_h, HIT_SETTING_ROW, idx, 0);
     }
 
@@ -1453,6 +1449,25 @@ static void handle_input(void) {
         return;
     }
 
+    /* Global Random "Discover <Series>" shortcut (R2 when L2 is not held, on Home/Library/Console/Museum/Series!) */
+    if (!input_is_pressed(FROG_BTN_L2) && input_was_pressed(FROG_BTN_R2) && g_series_count > 0 &&
+        (g_st.screen == SCR_HOME || g_st.screen == SCR_LIBRARY || g_st.screen == SCR_CONSOLE ||
+         g_st.screen == SCR_MUSEUM || g_st.screen == SCR_SERIES_DETAIL)) {
+        int target_si = g_random_series_idx;
+        g_random_series_idx = pick_random_series(target_si);
+        if (g_st.screen == SCR_SERIES_DETAIL) {
+            /* Surf cleanly between random Discover Series without deepening Back stack! */
+            g_st.param = target_si;
+            g_st.sel = 0;
+            g_st.scroll = 0;
+            g_input_lock_frames = 3;
+            curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+        } else {
+            act_open_series(target_si);
+        }
+        return;
+    }
+
     /* Global Surprise Me shortcut (Select on Home or Library) */
     if ((g_st.screen == SCR_HOME || g_st.screen == SCR_LIBRARY) && input_was_pressed(FROG_BTN_SELECT)) {
         open_surprise_modal();
@@ -1588,8 +1603,8 @@ static void handle_input(void) {
         }
     } else if (g_st.screen == SCR_CONSOLE) {
         if (btn_back_pressed()) { curator_sfx(CSFX_BACK, g_prefs.ui_sounds); nav_pop(); return; }
-        /* Shoulder L2/R2 quick jump to A-Z Letter Picker */
-        if (input_was_pressed(FROG_BTN_L2) || input_was_pressed(FROG_BTN_R2)) {
+        /* Shoulder L2 quick jump to A-Z Letter Picker (R2 opens Random Discover Series!) */
+        if (input_was_pressed(FROG_BTN_L2)) {
             if (g_st.sort_mode != 0) { g_st.sort_mode = 0; rebuild_current_list(); }
             compute_letter_buckets();
             g_letter_picker_open = 1;
@@ -2191,13 +2206,11 @@ void retro_run(void) {
 
     if (g_toast_frames > 0) {
         g_toast_frames--;
-        font_set_render_scale(66);
-        int tw = font_measure_text(g_toast_msg) + 28;
-        font_set_render_scale(100);
+        int tw = typo_measure(TYPE_ACTION, g_toast_msg) + 28;
         if (tw > C_W - 40) tw = C_W - 40;
         int tx = (C_W - tw) / 2, ty = C_H - 72;
         fill_rounded(g_fb, tx, ty, tw, 30, 8, P->text, 255);
-        draw_text_ellipsized(g_fb, tx + 14, ty + 6, tw - 28, g_toast_msg, P->canvas, 66);
+        draw_role_text(g_fb, tx + 14, ty + 6, tw - 28, g_toast_msg, P->canvas, TYPE_ACTION);
     }
 
     curator_audio_step(g_prefs.ui_sounds, g_prefs.ambient_music, audio_batch_cb, audio_cb);
@@ -2346,6 +2359,7 @@ int curator_handle_click(int x, int y) {
                     CuratorGame *g = &g_games[g_st.param];
                     g_st.focus_zone = 1; g_st.sel = 1;
                     g->favorite = !g->favorite;
+                    g_home_dirty = 1;
                     db_save_user_status();
                     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
                     show_toast(g->favorite ? T(STR_REMOVE_FAVORITE) : T(STR_ADD_FAVORITE));
@@ -2525,6 +2539,21 @@ int curator_handle_click(int x, int y) {
                 if (h->a == 0) { g_force_storage_err = 0; db_load_all(); curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); }
                 else { curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
                 return 1;
+            case HIT_RANDOM_SERIES: {
+                int target_si = h->a;
+                if (target_si < 0 || target_si >= g_series_count) target_si = g_random_series_idx;
+                g_random_series_idx = pick_random_series(target_si);
+                if (g_st.screen == SCR_SERIES_DETAIL) {
+                    g_st.param = target_si;
+                    g_st.sel = 0;
+                    g_st.scroll = 0;
+                    g_input_lock_frames = 3;
+                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                } else {
+                    act_open_series(target_si);
+                }
+                return 1;
+            }
             default:
                 break;
         }
@@ -2593,6 +2622,7 @@ int curator_qa_sel(void) { return g_st.sel; }
 int curator_qa_subtab(void) { return g_st.sub_tab; }
 int curator_qa_focus_zone(void) { return g_st.focus_zone; }
 int curator_qa_series_count(void) { return g_series_count; }
+int curator_qa_random_series_idx(void) { return g_random_series_idx; }
 int curator_qa_find_game(const char *id) { return db_find_by_id(id); }
 void curator_qa_open_lightbox(int gi, int idx) { open_gallery_lightbox(gi, idx); }
 void curator_qa_open_series(int si) { act_open_series(si); }

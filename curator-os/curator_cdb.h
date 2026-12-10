@@ -274,7 +274,7 @@ static inline const char *cdb_game_series(const char *game_id) {
 }
 
 /* Pick the best "On This Day in Gaming" milestone for current calendar date (or deterministic rotation) */
-static const CdbMilestone *cdb_today_milestone(int offset) {
+static __attribute__((unused)) const CdbMilestone *cdb_today_milestone(int offset) {
     if (!g_cdb.loaded || g_cdb.hdr.milestone_count == 0) return NULL;
     int best = 0;
     time_t now = time(NULL);
