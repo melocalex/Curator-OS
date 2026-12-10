@@ -275,6 +275,26 @@ process_running() {
 
 ITER=0
 LAUNCH_PENDING=0
+UI_CRASH_STREAK=0
+
+# Plugged-in USB Debug Hook: if /mnt/sdcard/cubegm/debug_exec.sh exists (dropped over USB),
+# execute it once, save output to /mnt/sdcard/cubegm/logs/debug_exec.log, and mark .done.
+run_usb_debug_hook() {
+    DBG_SH=/mnt/sdcard/cubegm/debug_exec.sh
+    [ -f "$DBG_SH" ] || return 0
+    cp "$DBG_SH" /tmp/curator_debug_exec.sh 2>/dev/null || return 0
+    mv -f "$DBG_SH" /mnt/sdcard/cubegm/debug_exec.done 2>/dev/null || rm -f "$DBG_SH"
+    log_event "USB_DEBUG_EXEC start"
+    {
+        echo "=== USB DEBUG EXEC $(date '+%Y-%m-%d %H:%M:%S' 2>/dev/null) ==="
+        /bin/sh /tmp/curator_debug_exec.sh 2>&1
+        echo "=== EXIT rc=$? ==="
+    } > /mnt/sdcard/cubegm/logs/debug_exec.log 2>&1
+    rm -f /tmp/curator_debug_exec.sh
+    sync
+    log_event "USB_DEBUG_EXEC done"
+}
+run_usb_debug_hook
 
 # Optional OnionOS-style Boot-to-Last-Game (opt-in: auto_relaunch=1 in prefs.cfg)
 if grep -q '^auto_relaunch=1' /mnt/sdcard/frogui/curator/prefs.cfg 2>/dev/null && [ -s /mnt/sdcard/frogui/recent.txt ]; then
@@ -336,8 +356,24 @@ while true; do
             cp /tmp/treefrog_ui.log /mnt/sdcard/cubegm/logs/last_picoarch_crash.log
             [ -f /tmp/j2me_memory.log ] && cp /tmp/j2me_memory.log /mnt/sdcard/cubegm/logs/j2me_memory.log
             save_crash_bundle "ui" "$FROGUI_CORE" "$RC" "$UI_ELAPSED"
+            if [ "$UI_ELAPSED" -lt 5 ]; then
+                UI_CRASH_STREAK=$((UI_CRASH_STREAK + 1))
+            else
+                UI_CRASH_STREAK=0
+            fi
+        else
+            UI_CRASH_STREAK=0
         fi
-        log_event "frogui exited pid=$UI_PID rc=$RC elapsed=${UI_ELAPSED}s launched=$UI_LAUNCHED"
+        log_event "frogui exited pid=$UI_PID rc=$RC elapsed=${UI_ELAPSED}s launched=$UI_LAUNCHED streak=$UI_CRASH_STREAK"
+        # Boot-loop USB Rescue: if UI crashes 3x in a row (<5s), expose SD over USB Mass Storage
+        # so the handheld can be debugged & fixed over USB-C without removing the microSD card!
+        if [ "$UI_CRASH_STREAK" -ge 3 ] && [ -f /mnt/sdcard/cubegm/usb_mode.sh ]; then
+            log_event "USB_RESCUE triggered after $UI_CRASH_STREAK consecutive fast UI crashes"
+            UI_CRASH_STREAK=0
+            /bin/sh /mnt/sdcard/cubegm/usb_mode.sh run >> /tmp/treefrog_ui.log 2>&1
+            run_usb_debug_hook
+            continue
+        fi
         if [ "$RC" = 138 ] && [ ! -f "$DRV_FLAG" ] && [ -f "$DRV_SAFE" ]; then
             SIGBUS_N=$((SIGBUS_N+1))
             if [ "$SIGBUS_N" -ge 2 ]; then
@@ -408,6 +444,7 @@ while true; do
             save_clock_atomic
             prune_24h_logs
             sync
+            run_usb_debug_hook
             sleep 0.2
             continue
         fi

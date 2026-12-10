@@ -1126,7 +1126,7 @@ static void render_search(const CuratorPalette *P) {
 }
 
 /* ---- SCREEN 9: SETTINGS (with Live RAM, 24h Logs, Grid View & In-OS Hardware Utilities!) ---- */
-#define SETTINGS_COUNT 20
+#define SETTINGS_COUNT 21
 
 static void render_settings(const CuratorPalette *P) {
     int large = g_prefs.text_large;
@@ -1157,7 +1157,8 @@ static void render_settings(const CuratorPalette *P) {
         pt ? "Diário Gamer & Estatísticas"  : "Gaming Journal & Stats",
         pt ? "Ajustar Relógio Offline"      : "Set Offline Clock",
         pt ? "Saúde & Logs (Últimas 24h)"   : "Health & Crash Logs (24h)",
-        pt ? "Modo Transferência USB (PC)"  : "USB Transfer Mode (PC)",
+        pt ? "USB Debug / Drive (Mac/PC)"   : "USB Debug / Drive (Mac/PC)",
+        pt ? "USB Live MTP (SD Montado)"    : "USB Live MTP (Keep SD Mounted)",
         T(STR_CLEAR_ART_CACHE), T(STR_POWER_SHUTDOWN)
     };
     char vals[SETTINGS_COUNT][64];
@@ -1179,8 +1180,9 @@ static void render_settings(const CuratorPalette *P) {
     snprintf(vals[15], sizeof(vals[15]), "%s", pt ? "Ajustar >" : "Set >");
     snprintf(vals[16], sizeof(vals[16]), "%d %s >", log_files, pt ? "arq." : "files");
     snprintf(vals[17], sizeof(vals[17]), "USB >");
-    snprintf(vals[18], sizeof(vals[18]), ">");
+    snprintf(vals[18], sizeof(vals[18]), "MTP >");
     snprintf(vals[19], sizeof(vals[19]), ">");
+    snprintf(vals[20], sizeof(vals[20]), ">");
 
     int by = 86, bh = C_H - 38 - by, row_h = large ? 42 : 36;
     int vis = bh / (row_h + 4); if (vis < 1) vis = 1;
@@ -1431,8 +1433,22 @@ static void act_apply_setting(int idx, int dir) {
             if (env_cb) env_cb(RETRO_ENVIRONMENT_SHUTDOWN, NULL);
             break;
         }
-        case 18: res_clear_all(); show_toast(T(STR_CACHE_CLEARED)); break;
-        case 19: {
+        case 18: {
+            char lf[512], ltmp[520];
+            snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
+            snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
+            FILE *f = fopen(ltmp, "w");
+            if (f) {
+                fprintf(f, "standalone\n/mnt/sdcard/cubegm/usb_mtp.sh\n");
+                fflush(f); fsync(fileno(f)); fclose(f);
+                rename(ltmp, lf);
+            }
+            clog_write("INFO", "UTIL_LAUNCH usb_mtp.sh");
+            if (env_cb) env_cb(RETRO_ENVIRONMENT_SHUTDOWN, NULL);
+            break;
+        }
+        case 19: res_clear_all(); show_toast(T(STR_CACHE_CLEARED)); break;
+        case 20: {
             char lf[512], ltmp[520];
             snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
             snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
