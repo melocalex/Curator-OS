@@ -502,7 +502,7 @@ static void render_museum(const CuratorPalette *P) {
 static void render_article(const CuratorPalette *P) {
     if (!g_cdb3.loaded || g_st.param < 0 || (uint32_t)g_st.param >= g_cdb3.exhibit_count) return;
     const Cdb3ExhibitHdr *ex = &g_cdb3.exhibits[g_st.param];
-    const Cdb3ExhibitBody *eb = cdb3_get_exhibit_body(g_st.param);
+    const Cdb3ExhibitBody *eb = cdb3_peek_exhibit_body(g_st.param);   /* loaded in input handling */
 
     int clip_y0 = 46, clip_y1 = C_H - 34, view_h = clip_y1 - clip_y0, content_w = C_W - 48;
     int cy = clip_y0 + 8 - g_article_scroll_px;

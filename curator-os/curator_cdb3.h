@@ -812,6 +812,71 @@ static const Cdb3Dossier *cdb3_get_dossier(int game_idx) {
     return d;
 }
 
+/* ---- Render-safe access: render_*() must never touch the SD card ----
+ * cdb3_get_dossier() reads from disk on a cache miss, so it belongs to input handling and to the
+ * per-frame service step, not to drawing code. Drawing code calls cdb3_render_dossier(): it returns
+ * the dossier only if it is already in RAM and otherwise records a request. cdb3_service_requests()
+ * runs once per frame outside the render pass and loads at most one requested dossier.
+ * `settle_frames` delays the load until the same game has been asked for that many frames in a row,
+ * so holding the D-pad through a list does not read the card once per row. */
+#define C3_REQ_MAX 4
+typedef struct {
+    int      gi;
+    uint16_t age;
+    uint16_t settle;
+    uint8_t  seen;      /* asked for again since the last service step */
+} Cdb3Req;
+static Cdb3Req g_c3_req[C3_REQ_MAX];
+static int     g_c3_req_cnt = 0;
+
+static const Cdb3Dossier *cdb3_peek_dossier(int game_idx) {
+    if (!g_cdb3.loaded || game_idx < 0 || (uint32_t)game_idx >= g_cdb3.game_count) return NULL;
+    for (int i = 0; i < CDB3_DOSSIER_SLOTS; i++) {
+        if (g_cdb3.dossiers[i].game_idx == game_idx && g_cdb3.dossiers[i].raw_buf) {
+            g_cdb3.dossiers[i].last_use = ++g_cdb3.lru_clock;
+            g_cdb3.dossier_cache_hits++;
+            return &g_cdb3.dossiers[i];
+        }
+    }
+    return NULL;
+}
+
+static const Cdb3Dossier *cdb3_render_dossier(int game_idx, int settle_frames) {
+    const Cdb3Dossier *d = cdb3_peek_dossier(game_idx);
+    if (d || !g_cdb3.loaded || game_idx < 0 || (uint32_t)game_idx >= g_cdb3.game_count) return d;
+    for (int i = 0; i < g_c3_req_cnt; i++) {
+        if (g_c3_req[i].gi == game_idx) { g_c3_req[i].seen = 1; return NULL; }
+    }
+    if (g_c3_req_cnt < C3_REQ_MAX) {
+        Cdb3Req r;
+        r.gi = game_idx;
+        r.age = 0;
+        r.settle = (uint16_t)(settle_frames < 0 ? 0 : settle_frames);
+        r.seen = 1;
+        g_c3_req[g_c3_req_cnt++] = r;
+    }
+    return NULL;
+}
+
+/* Once per frame, OUTSIDE rendering. Returns 1 when a dossier became available (screen must redraw). */
+static int cdb3_service_requests(void) {
+    int did_io = 0, became_ready = 0, w = 0;
+    for (int i = 0; i < g_c3_req_cnt; i++) {
+        Cdb3Req r = g_c3_req[i];
+        if (!r.seen) continue;                   /* the screen stopped asking for it: drop */
+        r.seen = 0;
+        if (!did_io && r.age >= r.settle) {
+            did_io = 1;                          /* one card read per frame at most */
+            if (cdb3_get_dossier(r.gi)) became_ready = 1;
+            continue;                            /* loaded, or failed and remembered as bad */
+        }
+        if (r.age < 0xFFFFu) r.age++;
+        g_c3_req[w++] = r;
+    }
+    g_c3_req_cnt = w;
+    return became_ready;
+}
+
 /* Lazy On-Demand Exhibition Narrative Loader (single active slot, freed on exit!) */
 static const Cdb3ExhibitBody *cdb3_get_exhibit_body(int ex_idx) {
     if (!g_cdb3.loaded || !g_cdb3.fp || ex_idx < 0 || (uint32_t)ex_idx >= g_cdb3.exhibit_count)
@@ -884,6 +949,14 @@ static const Cdb3ExhibitBody *cdb3_get_exhibit_body(int ex_idx) {
         (size_t)(ben_c + bpt_c) * sizeof(Cdb3Block);
     g_cdb3.mem_exhibit_bytes = eb->total_alloc_bytes;
     return eb;
+}
+
+/* Render-safe: the exhibition body only if it is already loaded. Never reads the SD card. */
+static const Cdb3ExhibitBody *cdb3_peek_exhibit_body(int ex_idx) {
+    if (!g_cdb3.loaded || ex_idx < 0) return NULL;
+    if (g_cdb3.active_exhibit.exhibit_idx == ex_idx && g_cdb3.active_exhibit.raw_buf)
+        return &g_cdb3.active_exhibit;
+    return NULL;
 }
 
 #endif /* CURATOR_CDB3_H */

@@ -57,7 +57,7 @@ static const char *opinion_kind_label(uint8_t kind) {
 static void render_details(const CuratorPalette *P) {
     int gi = g_st.param;
     if (gi < 0 || gi >= gm_count()) return;
-    const Cdb3Dossier *d = cdb3_get_dossier(gi);
+    const Cdb3Dossier *d = cdb3_render_dossier(gi, 0);
     const JournalEntry *je = journal_get(gm_id(gi), 0);
     int large = g_prefs.text_large;
 
@@ -582,7 +582,7 @@ static void render_details(const CuratorPalette *P) {
 /* Full-Screen Non-Blocking Gallery Lightbox (Single 0.375 MiB slot — DB + Personal SD Captures!) */
 static void render_lightbox(const CuratorPalette *P) {
     if (!g_lightbox_open || g_lightbox_gi < 0 || g_lightbox_gi >= gm_count()) return;
-    const Cdb3Dossier *d = cdb3_get_dossier(g_lightbox_gi);
+    const Cdb3Dossier *d = cdb3_render_dossier(g_lightbox_gi, 0);
     int db_gcnt = d ? (int)d->gallery_cnt : 0;
     int total_g = db_gcnt + g_user_shot_cnt;
     if (total_g == 0) { g_lightbox_open = 0; return; }

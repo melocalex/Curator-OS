@@ -399,7 +399,7 @@ static int pick_surprise_gem(int avoid_idx) {
 }
 
 static void open_surprise_modal(void) {
-    g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx);
+    g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); (void)cdb3_get_dossier(g_surprise_game_idx);
     if (g_surprise_game_idx < 0) return;
     g_surprise_btn = 0;
     g_surprise_open = 1;
@@ -952,7 +952,8 @@ static void render_console_browser(const CuratorPalette *P) {
         gm_art_path(cur_gi, RES_VAR_CARD, cpath, sizeof(cpath));
         const ResImgSlot *pslot = NULL;
         int pst = cpath[0] ? res_art_query(cpath, RES_VAR_CARD, 0, &pslot) : RES_ST_MISSING;
-        const Cdb3Dossier *pd = cdb3_get_dossier(cur_gi);
+        /* Loaded outside the render pass, and only once the selection has rested for 8 frames. */
+        const Cdb3Dossier *pd = cdb3_render_dossier(cur_gi, 8);
         const char *hk = pd ? ((g_prefs.language == LANG_PT && pd->hook_pt_off) ? c3_dstr(pd, pd->hook_pt_off) : c3_dstr(pd, pd->hook_en_off)) : "";
 
         if (pst == RES_ST_READY && pslot) {
@@ -1228,7 +1229,7 @@ static void render_letter_picker(const CuratorPalette *P) {
 static void render_surprise_modal(const CuratorPalette *P) {
     int gi = g_surprise_game_idx;
     if (gi < 0 || gi >= gm_count()) return;
-    const Cdb3Dossier *sd = cdb3_get_dossier(gi);
+    const Cdb3Dossier *sd = cdb3_render_dossier(gi, 0);
     fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 235 : 175);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int mw = 520, mh = 256, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
@@ -1351,6 +1352,7 @@ static void act_toggle_favorite(int gi) {
 
 static void act_open_exhibit(int ei) {
     if (!g_cdb3.loaded || ei < 0 || (uint32_t)ei >= g_cdb3.exhibit_count) return;
+    (void)cdb3_get_exhibit_body(ei);   /* read here, in input handling: render_article never touches the card */
     g_article_scroll_px = 0;
     g_article_game_sel = 0;
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
@@ -1365,6 +1367,7 @@ static void act_open_series(int si) {
 
 static void act_open_details_tab(int gi, int tab) {
     if (gi < 0 || gi >= gm_count()) return;
+    (void)cdb3_get_dossier(gi);        /* read here, in input handling: render_details never touches the card */
     gm_probe_save_state(gi, NULL, 0);
     gm_scan_user_screenshots(gi);
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
@@ -1564,13 +1567,13 @@ static void handle_input(void) {
         if (btn_back_pressed()) { g_surprise_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
         else if (input_was_pressed(FROG_BTN_LEFT) && g_surprise_btn > 0) { g_surprise_btn--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
         else if (input_was_pressed(FROG_BTN_RIGHT) && g_surprise_btn < 2) { g_surprise_btn++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-        else if (input_was_pressed(FROG_BTN_L1)) { g_surprise_mode = (g_surprise_mode + 2) % 3; g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-        else if (input_was_pressed(FROG_BTN_R1)) { g_surprise_mode = (g_surprise_mode + 1) % 3; g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-        else if (input_was_pressed(FROG_BTN_SELECT)) { g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_was_pressed(FROG_BTN_L1)) { g_surprise_mode = (g_surprise_mode + 2) % 3; g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); (void)cdb3_get_dossier(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_was_pressed(FROG_BTN_R1)) { g_surprise_mode = (g_surprise_mode + 1) % 3; g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); (void)cdb3_get_dossier(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_was_pressed(FROG_BTN_SELECT)) { g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); (void)cdb3_get_dossier(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
         else if (btn_confirm_pressed()) {
             if (g_surprise_btn == 0) { g_surprise_open = 0; attempt_launch_game(g_surprise_game_idx); }
             else if (g_surprise_btn == 1) { g_surprise_open = 0; act_open_details_tab(g_surprise_game_idx, 0); }
-            else { g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+            else { g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); (void)cdb3_get_dossier(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
         }
         return;
     }
@@ -1933,6 +1936,7 @@ static void handle_input(void) {
             else if (btn_confirm_pressed() && g_st.sel < ecnt) act_open_exhibit(g_st.sel);
         }
     } else if (g_st.screen == SCR_ARTICLE) {
+        (void)cdb3_get_exhibit_body(g_st.param);   /* cache hit after the first frame */
         const Cdb3ExhibitHdr *ex = (g_cdb3.loaded && g_st.param >= 0 && (uint32_t)g_st.param < g_cdb3.exhibit_count) ? &g_cdb3.exhibits[g_st.param] : NULL;
         int gcnt = ex ? (int)ex->game_count : 0;
         if (btn_back_pressed()) { curator_sfx(CSFX_BACK, g_prefs.ui_sounds); nav_pop(); return; }
@@ -2066,6 +2070,19 @@ static uint32_t g_idle_frames = 0;
 static int      g_attract_active = 0;
 static int      g_attract_gi = -1;
 
+/* Redraw-on-change. The screen is static between inputs, so drawing it 60 times a second only
+ * burns the single core and the battery. A frame is drawn while g_redraw_frames > 0; anything that
+ * can change the picture re-arms it. REDRAW_MAX_GAP bounds how long a missed trigger could leave a
+ * stale picture. Build with -DCURATOR_NO_IDLE_SKIP to draw every frame (used to compare output). */
+#define REDRAW_SETTLE_FRAMES 3
+#define REDRAW_MAX_GAP       120
+static uint32_t g_prev_raw = 0;
+static int      g_redraw_frames = REDRAW_SETTLE_FRAMES;
+static int      g_frames_since_render = 0;
+static long     g_last_minute = -1;
+static uint64_t g_render_count = 0;
+static int      g_in_render = 0;   /* 1 only while render_*() runs; file I/O in that window is a bug */
+
 static uint64_t monotonic_us(void) {
     struct timespec ts;
     clock_gettime(CLOCK_MONOTONIC, &ts);
@@ -2128,12 +2145,10 @@ bool retro_load_game(const struct retro_game_info *game) {
 void retro_unload_game(void) {}
 
 static void render_attract_mode(const CuratorPalette *P) {
-    if (g_attract_gi < 0 || (g_idle_frames % 360) == 0)
-        g_attract_gi = pick_surprise_gem(g_attract_gi);
-    int gi = g_attract_gi;
+    int gi = g_attract_gi;   /* picked and preloaded in retro_run, outside the render pass */
     fill_rect(g_fb, 0, 0, C_W, C_H, RGB565(8, 12, 20));
     if (gi >= 0) {
-        const Cdb3Dossier *d = cdb3_get_dossier(gi);
+        const Cdb3Dossier *d = cdb3_render_dossier(gi, 0);
         draw_game_art(g_fb, P, gi, RES_VAR_CARD, 48, 56, 200, 270, 0);
         int tx = 272, tw = C_W - tx - 32;
         draw_role_text(g_fb, tx, 64, tw, gm_plat_name(gi), P->accent, TYPE_META);
@@ -2187,14 +2202,46 @@ void retro_run(void) {
     /* 1. Input & State Transition */
     if (!g_attract_active) handle_input();
 
-    /* 2. Budgeted Non-Render I/O Pump (OUTSIDE drawing!) */
+    /* 2. Per-frame work that may touch the SD card. All of it runs OUTSIDE drawing. */
     res_begin_frame(g_cdb3.generation);
+    int q_before = g_res.q_cnt;
     res_pump_io(3, 2500);
+    int art_changed = (g_res.q_cnt != q_before);
+    int dossier_ready = cdb3_service_requests();
+    if (g_attract_active && (g_attract_gi < 0 || (g_idle_frames % 360) == 0)) {
+        g_attract_gi = pick_surprise_gem(g_attract_gi);   /* next slide: pick and load it here */
+        (void)cdb3_get_dossier(g_attract_gi);
+        g_redraw_frames = REDRAW_SETTLE_FRAMES;
+    }
+    if (!g_attract_active && g_st.screen == SCR_HOME && g_home_dirty) build_home_feed();
 
-    /* 3. Pure Non-Blocking Render Pass (Skip hidden pages under full-screen Lightbox & 5 FPS in Attract Mode!) */
+    /* 3. Can the picture have changed since the last drawn frame? */
     const CuratorPalette *P = curator_active_palette();
-    if (g_attract_active) {
-        if ((g_idle_frames % 12) == 0) render_attract_mode(P); /* 5 FPS calm HDMI slideshow */
+    long minute_now = (long)(time(NULL) / 60);
+    int changed = (raw != 0) || (raw != g_prev_raw) || (g_input_lock_frames > 0)
+               || art_changed || (g_res.q_cnt > 0)             /* art arrived or is still queued */
+               || dossier_ready || (g_c3_req_cnt > 0)          /* text arrived or is still wanted */
+               || (g_toast_frames > 0)
+               /* g_list_dirty / g_home_dirty are NOT triggers: they are only ever set by input, which
+                * already re-arms the redraw, and they stay set on screens that have no list to rebuild. */
+               || (minute_now != g_last_minute)                /* clock in the top bar, day/night switch */
+               || (!g_attract_active && g_st.screen == SCR_SERIES_DETAIL && !g_prefs.reduce_motion);
+    g_prev_raw = raw;
+    g_last_minute = minute_now;
+    if (changed) g_redraw_frames = REDRAW_SETTLE_FRAMES;
+    if (++g_frames_since_render >= REDRAW_MAX_GAP && g_redraw_frames == 0) g_redraw_frames = 1;
+#ifdef CURATOR_NO_IDLE_SKIP
+    g_redraw_frames = REDRAW_SETTLE_FRAMES;
+#endif
+    int do_render = (g_redraw_frames > 0);
+    if (do_render) { g_redraw_frames--; g_frames_since_render = 0; g_render_count++; }
+
+    /* 4. Render pass. No file I/O in here: dossiers and art are cache lookups only. */
+    g_in_render = 1;
+    if (!do_render) {
+        /* Nothing changed: g_fb still holds the last picture and is presented again below. */
+    } else if (g_attract_active) {
+        render_attract_mode(P);
     } else if (g_lightbox_open) {
         hit_clear();
         render_lightbox(P); /* Skip hidden Details page — saves 178,584 blended px/frame! */
@@ -2237,6 +2284,7 @@ void retro_run(void) {
             draw_role_text(g_fb, tx + 14, ty + 6, tw - 28, g_toast_msg, P->canvas, TYPE_ACTION);
         }
     }
+    g_in_render = 0;
 
     uint64_t dt_us = monotonic_us() - t_start;
     g_ft_frames++;
@@ -2250,6 +2298,7 @@ void retro_run(void) {
 
 /* ---- Exact 640x480 Pointer Click Dispatch (100% Unified with Controller Actions!) ---- */
 int curator_handle_click(int x, int y) {
+    g_redraw_frames = REDRAW_SETTLE_FRAMES;
     for (int i = g_hit_count - 1; i >= 0; i--) {
         const HitRect *h = &g_hits[i];
         if (x < h->x || x >= h->x + h->w || y < h->y || y >= h->y + h->h) continue;
@@ -2371,7 +2420,7 @@ int curator_handle_click(int x, int y) {
                 g_surprise_btn = h->a;
                 if (h->a == 0) { g_surprise_open = 0; attempt_launch_game(g_surprise_game_idx); }
                 else if (h->a == 1) { g_surprise_open = 0; act_open_details_tab(g_surprise_game_idx, 0); }
-                else { g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+                else { g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx); (void)cdb3_get_dossier(g_surprise_game_idx); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
                 return 1;
             case HIT_SWITCHER_ROW: if (h->a < g_switcher_cnt) { int gi = g_switcher_games[h->a]; g_switcher_open = 0; attempt_launch_game(gi); } return 1;
             case HIT_ERROR_BTN: g_error_modal = 0; if (h->a == 0) { g_force_storage_err = 0; db_load_all(); curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); } else curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return 1;
@@ -2384,6 +2433,7 @@ int curator_handle_click(int x, int y) {
 
 /* ---- Instrumented QA & Memory Audit Export Hooks (Requirement #13!) ---- */
 void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int storage_err) {
+    g_redraw_frames = REDRAW_SETTLE_FRAMES;
     g_prefs.appearance = appearance;
     g_prefs.language = lang;
     g_prefs.high_contrast = hc;
@@ -2395,6 +2445,7 @@ void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int 
 }
 
 void curator_qa_goto(int screen, int param, int sub_tab, int sel) {
+    g_redraw_frames = REDRAW_SETTLE_FRAMES;
     g_letter_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = g_year_picker_open = 0;
     g_details_scroll_px = 0;
     g_st.screen = (ScreenId)screen;
@@ -2423,17 +2474,20 @@ int curator_qa_random_series_idx(void) { return g_random_series_idx; }
 int curator_qa_find_game(const char *id) { return cdb3_find_id(id); }
 int curator_qa_year_count(void)        { return g_cdb3.loaded ? (int)g_cdb3.year_count : 0; }
 int curator_qa_layout_rebuilds(void)   { return (int)g_art_layout.rebuilds; }
-void curator_qa_open_series(int si)    { act_open_series(si); }
-void curator_qa_open_exhibit(int ei)   { act_open_exhibit(ei); }
-void curator_qa_open_lightbox(int gi, int idx) { open_gallery_lightbox(gi, idx); }
+void curator_qa_open_series(int si)    { g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_series(si); }
+void curator_qa_open_exhibit(int ei)   { g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_exhibit(ei); }
+void curator_qa_open_lightbox(int gi, int idx) { g_redraw_frames = REDRAW_SETTLE_FRAMES; open_gallery_lightbox(gi, idx); }
 void curator_qa_open_modal(int which) {
+    g_redraw_frames = REDRAW_SETTLE_FRAMES;
     g_stats_modal_open = g_clock_modal_open = g_logs_modal_open = 0;
     if (which == 1) g_stats_modal_open = 1;
     else if (which == 2) util_open_clock_modal();
     else if (which == 3) util_open_logs_modal();
 }
-void curator_qa_set_filter(int f)      { g_st.filter_mode = f; g_list_dirty = 1; rebuild_current_list(); }
-void curator_qa_set_details_scroll(int px, int zone) { g_details_scroll_px = px; g_st.focus_zone = zone; }
+void curator_qa_set_filter(int f)      { g_redraw_frames = REDRAW_SETTLE_FRAMES; g_st.filter_mode = f; g_list_dirty = 1; rebuild_current_list(); }
+void curator_qa_set_details_scroll(int px, int zone) { g_redraw_frames = REDRAW_SETTLE_FRAMES; g_details_scroll_px = px; g_st.focus_zone = zone; }
+int curator_qa_in_render(void)         { return g_in_render; }
+unsigned long long curator_qa_render_count(void) { return (unsigned long long)g_render_count; }
 int curator_qa_details_scroll(void)    { return g_details_scroll_px; }
 
 /* Writes a clean JSON memory breakdown + OS RSS (macOS & Linux VmRSS/VmHWM) + frame timing into `out`! */

@@ -486,6 +486,12 @@ static void build_home_feed(void) {
         r->count = 1;
         r->height = 84;
     }
+    /* Load what the visible feed needs while we are outside the render pass. */
+    for (int i = 0; i < g_home_row_cnt; i++) {
+        if ((g_home_rows[i].kind == HROW_HERO || g_home_rows[i].kind == HROW_SPOTLIGHT) &&
+            g_home_rows[i].spotlight_gi >= 0)
+            (void)cdb3_get_dossier(g_home_rows[i].spotlight_gi);
+    }
     g_home_dirty = 0;
 }
 
@@ -550,7 +556,7 @@ static void render_home(const CuratorPalette *P) {
 
         if (visible && row->kind == HROW_HERO && row->spotlight_gi >= 0) {
             int gi = row->spotlight_gi;
-            const Cdb3Dossier *hd = cdb3_get_dossier(gi);
+            const Cdb3Dossier *hd = cdb3_render_dossier(gi, 0);
             draw_card(g_fb, P, 16, y, C_W - 32, rh, 12, 0);
             fill_rounded(g_fb, 16, y, 6, rh, 3, platform_accent_color(gm_plat_id(gi), P->is_dark), 255);
 
@@ -615,7 +621,7 @@ static void render_home(const CuratorPalette *P) {
             }
         } else if (visible && row->kind == HROW_SPOTLIGHT && row->spotlight_gi >= 0) {
             int gi = row->spotlight_gi;
-            const Cdb3Dossier *sd = cdb3_get_dossier(gi);
+            const Cdb3Dossier *sd = cdb3_render_dossier(gi, 0);
             draw_card(g_fb, P, 16, y, C_W - 32, rh, 12, row_foc);
             fill_rounded(g_fb, 16, y, 6, rh, 3, P->accent, 255);
 
