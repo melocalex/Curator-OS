@@ -74,10 +74,44 @@ static int game_prestige_tier(int gi) {
     return 0;
 }
 
+/* Word-boundary case-insensitive substring match (fixes "Mana" matching "Manager", "Pok" matching "Poker"!) */
+static int word_match_ci(const char *hay, const char *needle) {
+    if (!hay || !needle || !*needle) return 0;
+    size_t nlen = strlen(needle);
+    const char *p = hay;
+    while ((p = strcasestr(p, needle)) != NULL) {
+        int left_ok  = (p == hay) || !isalnum((unsigned char)p[-1]);
+        int right_ok = (p[nlen] == '\0') || !isalnum((unsigned char)p[nlen]);
+        /* Allow plurals/possessives like "Mario's" or "Pokemon" with accented e */
+        if (left_ok && (right_ok || p[nlen] == '\'')) return 1;
+        p++;
+    }
+    return 0;
+}
+
+static int series_theme_matches_game(const SeriesTheme *th, const char *ser, const char *ttl) {
+    /* Explicit false-positive exclusions caught by v5.0 audit */
+    if (strcasecmp(th->key, "Sonic") == 0 && (strcasestr(ttl, "Sonic Blast Man") || strcasestr(ttl, "Supersonic"))) return 0;
+    if (strcasecmp(th->key, "Super Mario") == 0 && (strcasestr(ttl, "Mario Andretti") || strcasestr(ttl, "Mario Lemieux"))) return 0;
+    if (strcasecmp(th->key, "Pokemon") == 0 && (strcasestr(ttl, "Poker") || strcasestr(ttl, "Apokolips"))) return 0;
+    if (strcasecmp(th->key, "Mana") == 0 && strcasestr(ttl, "Manager")) return 0;
+
+    if (ser[0] && word_match_ci(ser, th->key)) return 1;
+    if (word_match_ci(ttl, th->key)) return 1;
+    if (th->alt_key && strlen(th->alt_key) >= 4) {
+        if (ser[0] && word_match_ci(ser, th->alt_key)) return 1;
+        if (word_match_ci(ttl, th->alt_key)) return 1;
+    } else if (strcasecmp(th->key, "Pokemon") == 0) {
+        if (strcasestr(ttl, "Pokémon") || strcasestr(ttl, "Pokemon")) return 1;
+    }
+    if (strcmp(th->key, "Super Mario") == 0 && strcasestr(ttl, "Yoshi's Island")) return 1;
+    return 0;
+}
+
 static void build_series_catalog(void) {
     g_series_count = 0;
     int n = gm_count();
-    /* 1. Seed all 56 handcrafted themed series first in curated order */
+    /* 1. Seed all 56 handcrafted themed series first using word-boundary matching */
     for (int t = 0; t < SERIES_THEME_COUNT && g_series_count < MAX_SERIES_CATALOG; t++) {
         const SeriesTheme *th = &g_series_themes[t];
         SeriesBucket b;
@@ -86,15 +120,8 @@ static void build_series_catalog(void) {
         b.theme = th;
         b.year_min = 9999; b.year_max = 0;
         for (int i = 0; i < n; i++) {
-            const char *ser = gm_series(i);
-            const char *ttl = gm_title(i);
-            int hit = 0;
-            if (ser[0] && strcasestr(ser, th->key)) hit = 1;
-            else if (strcasestr(ttl, th->key)) hit = 1;
-            else if (th->alt_key && ser[0] && strcasestr(ser, th->alt_key)) hit = 1;
-            else if (th->alt_key && strcasestr(ttl, th->alt_key)) hit = 1;
-            else if (strcmp(th->key, "Super Mario") == 0 && strcasestr(ttl, "Yoshi's Island")) hit = 1;
-            if (hit) {
+            if (gm_hidden(i)) continue;
+            if (series_theme_matches_game(th, gm_series(i), gm_title(i))) {
                 b.total_matching++;
                 if (b.count < 64) b.games[b.count++] = i;
                 int y = gm_year(i);
@@ -116,34 +143,50 @@ static void build_series_catalog(void) {
         }
     }
 
-    /* 2. Add additional multi-game franchises from CDB3 series facet table */
-    for (uint32_t s = 0; s < g_cdb3.series_name_count && g_series_count < MAX_SERIES_CATALOG; s++) {
-        const char *ser = c3_series_name((uint16_t)s);
-        if (!ser[0]) continue;
-        int exists = 0;
-        for (int e = 0; e < g_series_count; e++) {
-            if (strcasecmp(g_series_list[e].name, ser) == 0 ||
-                (g_series_list[e].theme && (strcasestr(ser, g_series_list[e].theme->key) ||
-                 (g_series_list[e].theme->alt_key && strcasestr(ser, g_series_list[e].theme->alt_key))))) {
-                exists = 1; break;
+    /* 2. Add largest remaining multi-game franchises from CDB3 (sorted by game count DESC!) */
+    uint32_t scnt = g_cdb3.loaded ? g_cdb3.series_name_count : 0;
+    if (scnt > 0 && g_series_count < MAX_SERIES_CATALOG) {
+        uint16_t *counts = (uint16_t *)calloc(scnt, sizeof(uint16_t));
+        if (counts) {
+            for (int i = 0; i < n; i++) {
+                uint16_t sid = g_cdb3.games[i].series_id;
+                if (sid < scnt && !gm_hidden(i)) counts[sid]++;
             }
-        }
-        if (exists) continue;
-        SeriesBucket b;
-        memset(&b, 0, sizeof(b));
-        strncpy(b.name, ser, sizeof(b.name) - 1);
-        b.theme = series_find_theme(ser);
-        b.year_min = 9999; b.year_max = 0;
-        for (int i = 0; i < n; i++) {
-            if (g_cdb3.games[i].series_id == (uint16_t)s) {
-                b.total_matching++;
-                if (b.count < 64) b.games[b.count++] = i;
-                int y = gm_year(i);
-                if (y > 0 && y < b.year_min) b.year_min = y;
-                if (y > b.year_max) b.year_max = y;
+            while (g_series_count < MAX_SERIES_CATALOG) {
+                int best_s = -1; uint16_t best_c = 1;
+                for (uint32_t s = 0; s < scnt; s++) {
+                    if (counts[s] > best_c) { best_c = counts[s]; best_s = (int)s; }
+                }
+                if (best_s < 0) break;
+                counts[best_s] = 0;
+                const char *ser = c3_series_name((uint16_t)best_s);
+                if (!ser[0]) continue;
+                int exists = 0;
+                for (int e = 0; e < g_series_count; e++) {
+                    if (strcasecmp(g_series_list[e].name, ser) == 0 ||
+                        (g_series_list[e].theme && word_match_ci(ser, g_series_list[e].theme->key))) {
+                        exists = 1; break;
+                    }
+                }
+                if (exists) continue;
+                SeriesBucket b;
+                memset(&b, 0, sizeof(b));
+                strncpy(b.name, ser, sizeof(b.name) - 1);
+                b.theme = series_find_theme(ser);
+                b.year_min = 9999; b.year_max = 0;
+                for (int i = 0; i < n; i++) {
+                    if (g_cdb3.games[i].series_id == (uint16_t)best_s && !gm_hidden(i)) {
+                        b.total_matching++;
+                        if (b.count < 64) b.games[b.count++] = i;
+                        int y = gm_year(i);
+                        if (y > 0 && y < b.year_min) b.year_min = y;
+                        if (y > b.year_max) b.year_max = y;
+                    }
+                }
+                if (b.count >= 2) g_series_list[g_series_count++] = b;
             }
+            free(counts);
         }
-        if (b.count >= 2) g_series_list[g_series_count++] = b;
     }
     if (g_series_count > 0) g_random_series_idx = pick_random_series(-1);
 }
@@ -158,9 +201,9 @@ static int find_series_for_game(int gi) {
     return -1;
 }
 
-/* Vibrant Random "Discover <Series>" Quick-Open Pill Button pinned at bottom-right! */
-static void draw_random_discover_pill(const CuratorPalette *P, int fy, int is_next_mode) {
-    if (g_series_count <= 0) return;
+/* Vibrant Random "Discover <Series>" Quick-Open Pill Button pinned at bottom-right! Returns left X of pill. */
+static int draw_random_discover_pill(const CuratorPalette *P, int fy, int is_next_mode) {
+    if (g_series_count <= 0) return C_W - 10;
     if (g_random_series_idx < 0 || g_random_series_idx >= g_series_count) g_random_series_idx = 0;
     const SeriesBucket *sb = &g_series_list[g_random_series_idx];
     const char *sname = sb->theme
@@ -191,6 +234,7 @@ static void draw_random_discover_pill(const CuratorPalette *P, int fy, int is_ne
     icon_star(g_fb, px + 28, py + 6, acc, 1);
     draw_role_text(g_fb, px + 42, py + 4, max_text_w, lbl, fg, TYPE_BADGE);
     hit_add(px, fy, pill_w + 10, 32, HIT_RANDOM_SERIES, g_random_series_idx, 0);
+    return px;
 }
 
 static int home_is_dup(int gi, const int *used, int used_cnt) {
@@ -445,25 +489,13 @@ static void build_home_feed(void) {
     g_home_dirty = 0;
 }
 
-/* 2-Cover Representative Mosaic for Library Console Cards (ZERO disk I/O!) */
+/* 2-Cover Representative Mosaic for Library Console Cards (O(1) cached at load — ZERO index scan!) */
 static void draw_console_cover_mosaic(const CuratorPalette *P, uint8_t plat_idx, int x, int y, int w, int h) {
-    int n = gm_count();
-    int found[2] = {-1, -1}, fc = 0;
-    for (int i = 0; i < n && fc < 2; i++) {
-        if (gm_avail(i) && gm_plat_idx(i) == plat_idx && gm_has_cover(i) &&
-            (gm_is_masterpiece(i) || gm_is_classic(i))) {
-            found[fc++] = i;
-        }
-    }
-    if (fc < 2) {
-        for (int i = 0; i < n && fc < 2; i++) {
-            if (gm_avail(i) && gm_plat_idx(i) == plat_idx && gm_has_cover(i) && i != found[0])
-                found[fc++] = i;
-        }
-    }
+    if (plat_idx >= MAX_PLATFORMS) return;
     int cw = (w - 6) / 2;
-    for (int k = 0; k < fc; k++) {
-        draw_game_art(g_fb, P, found[k], RES_VAR_THUMB, x + k * (cw + 6), y, cw, h, 1);
+    for (int k = 0; k < 2; k++) {
+        int gi = g_plat_mosaic[plat_idx][k];
+        if (gi >= 0) draw_game_art(g_fb, P, gi, RES_VAR_THUMB, x + k * (cw + 6), y, cw, h, 1);
     }
 }
 
@@ -523,7 +555,14 @@ static void render_home(const CuratorPalette *P) {
             fill_rounded(g_fb, 16, y, 6, rh, 3, platform_accent_color(gm_plat_id(gi), P->is_dark), 255);
 
             int aw = large ? 142 : 158, ah = rh - 24;
-            draw_game_art(g_fb, P, gi, RES_VAR_CARD, 30, y + 12, aw, ah, 0);
+            if (g_hero_state_shot[0]) {
+                const ResImgSlot *sslot = NULL;
+                int sst = res_art_query(g_hero_state_shot, RES_VAR_CARD, 0, &sslot);
+                if (sst == RES_ST_READY && sslot) res_blit_contained(g_fb, P, sslot, 30, y + 12, aw, ah, 1);
+                else draw_game_art(g_fb, P, gi, RES_VAR_CARD, 30, y + 12, aw, ah, 0);
+            } else {
+                draw_game_art(g_fb, P, gi, RES_VAR_CARD, 30, y + 12, aw, ah, 0);
+            }
             hit_add(30, y + 12, aw, ah, HIT_HOME_HERO_DETAIL, gi, 0);
 
             int rx = 30 + aw + 16;
@@ -750,12 +789,18 @@ static void render_home(const CuratorPalette *P) {
         int fy = C_H - 32;
         fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
         fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
+        int pill_left = draw_random_discover_pill(P, fy, 0);
+        int max_x = pill_left - 8;
         int fx = 14;
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_CONFIRM));
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
-        draw_action_hint(g_fb, P, fx, fy + 7, "SEL", T(STR_SURPRISE_ME));
-        draw_random_discover_pill(P, fy, 0);
+        const char *h_keys[4] = { glyph_confirm(), "Y", "X", "SEL" };
+        const char *h_lbls[4] = { T(STR_CONFIRM), T(STR_GAME_DETAILS), T(STR_SEARCH), T(STR_SURPRISE_ME) };
+        for (int hi = 0; hi < 4; hi++) {
+            int kw = typo_measure(TYPE_BADGE, h_keys[hi]) + 10;
+            if (kw < 20) kw = 20;
+            int need = kw + 5 + typo_measure(TYPE_META, h_lbls[hi]);
+            if (fx + need <= max_x)
+                fx = draw_action_hint(g_fb, P, fx, fy + 7, h_keys[hi], h_lbls[hi]);
+        }
     }
 }
 

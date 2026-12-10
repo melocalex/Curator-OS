@@ -540,12 +540,20 @@ static int cdb3_open(const char *path) {
     g_cdb3.col_games_cnt = cg_cnt;
     for (uint32_t i = 0; i < cg_cnt; i++) { g_cdb3.col_games[i] = c3_rd32(fbuf + pos); pos += 4; }
 
-    /* Name tables (series, genre, dev) & migration map */
-    NEED_FAC((uint64_t)(ser_cnt + gen_cnt + dev_cnt) * 4u + (uint64_t)mig_cnt * 8u);
+    /* Name tables (series, genre, dev) & migration map — cap counts to prevent 32-bit overflow! */
+    if (ser_cnt > 65535u || gen_cnt > 65535u || dev_cnt > 65535u || mig_cnt > 65535u) {
+        free(fbuf); fclose(f); cdb3_close(); return 0;
+    }
+    NEED_FAC(((uint64_t)ser_cnt + (uint64_t)gen_cnt + (uint64_t)dev_cnt) * 4u + (uint64_t)mig_cnt * 8u);
     g_cdb3.series_names = (uint32_t *)malloc((ser_cnt ? ser_cnt : 1) * sizeof(uint32_t));
     g_cdb3.genre_names  = (uint32_t *)malloc((gen_cnt ? gen_cnt : 1) * sizeof(uint32_t));
     g_cdb3.dev_names    = (uint32_t *)malloc((dev_cnt ? dev_cnt : 1) * sizeof(uint32_t));
     g_cdb3.migs         = (Cdb3MigEntry *)malloc((mig_cnt ? mig_cnt : 1) * sizeof(Cdb3MigEntry));
+    if (!g_cdb3.series_names || !g_cdb3.genre_names || !g_cdb3.dev_names || !g_cdb3.migs ||
+        !g_cdb3.years || !g_cdb3.year_games || !g_cdb3.exhibits || !g_cdb3.exhibit_games ||
+        !g_cdb3.cols || !g_cdb3.col_games) {
+        free(fbuf); fclose(f); cdb3_close(); return 0;
+    }
     g_cdb3.series_name_count = ser_cnt;
     g_cdb3.genre_name_count  = gen_cnt;
     g_cdb3.dev_name_count    = dev_cnt;
@@ -557,6 +565,22 @@ static int cdb3_open(const char *path) {
         g_cdb3.migs[i].old_id_str   = c3_rd32(fbuf + pos);
         g_cdb3.migs[i].new_game_idx = c3_rd32(fbuf + pos + 4);
         pos += 8;
+    }
+    /* Validate EVERY start + count range once at load so render_*() can never read out of bounds! */
+    for (uint32_t i = 0; i < year_cnt; i++) {
+        if ((uint64_t)g_cdb3.years[i].first_idx + (uint64_t)g_cdb3.years[i].count > (uint64_t)yg_cnt) {
+            g_cdb3.years[i].first_idx = 0; g_cdb3.years[i].count = 0;
+        }
+    }
+    for (uint32_t i = 0; i < exh_cnt; i++) {
+        if ((uint64_t)g_cdb3.exhibits[i].game_start + (uint64_t)g_cdb3.exhibits[i].game_count > (uint64_t)eg_cnt) {
+            g_cdb3.exhibits[i].game_start = 0; g_cdb3.exhibits[i].game_count = 0;
+        }
+    }
+    for (uint32_t i = 0; i < col_cnt; i++) {
+        if ((uint64_t)g_cdb3.cols[i].game_start + (uint64_t)g_cdb3.cols[i].game_count > (uint64_t)cg_cnt) {
+            g_cdb3.cols[i].game_start = 0; g_cdb3.cols[i].game_count = 0;
+        }
     }
     #undef NEED_FAC
     free(fbuf);
@@ -638,6 +662,13 @@ static const Cdb3Dossier *cdb3_get_dossier(int game_idx) {
     if (slot < 0) return NULL;
     c3_dossier_clear_slot(&g_cdb3.dossiers[slot]);
 
+    /* Negative cache for corrupted dossier blobs so we NEVER retry a bad CRC 60x/sec */
+    static int s_bad_dos[32];
+    static int s_bad_dos_cnt = 0;
+    for (int i = 0; i < s_bad_dos_cnt; i++) {
+        if (s_bad_dos[i] == game_idx) return NULL;
+    }
+
     /* 3. Read & CRC32-verify on-demand blob from SD card */
     uint8_t *buf = (uint8_t *)malloc(rec->blob_len + 1u);
     if (!buf) return NULL;
@@ -648,7 +679,9 @@ static const Cdb3Dossier *cdb3_get_dossier(int game_idx) {
     buf[rec->blob_len] = '\0';
     if (c3_crc32(buf, rec->blob_len) != rec->blob_crc32 ||
         memcmp(buf, CDB3_DOS_MAGIC, 4) != 0) {
-        free(buf); return NULL;
+        free(buf);
+        if (s_bad_dos_cnt < 32) s_bad_dos[s_bad_dos_cnt++] = game_idx;
+        return NULL;
     }
 
     Cdb3Dossier *d = &g_cdb3.dossiers[slot];

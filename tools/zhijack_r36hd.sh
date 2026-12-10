@@ -119,26 +119,45 @@ record_playtime() {
     log_event "PLAYTIME_SAVED rom=$ROM_BASE added=${2}s total=${NEW_SECS}s sessions=$NEW_SESS"
 }
 
+save_clock_atomic() {
+    NOW_CLK=$(date '+%Y-%m-%d %H:%M:%S' 2>/dev/null)
+    YR=$(printf '%s' "$NOW_CLK" | cut -c1-4)
+    case "$YR" in ''|*[!0-9]*) YR=0 ;; esac
+    if [ "$YR" -ge 2026 ]; then
+        printf '%s\n' "$NOW_CLK" > /tmp/time_save.tmp 2>/dev/null && mv /tmp/time_save.tmp "$TIME_FILE_REG" 2>/dev/null
+    fi
+}
+
+# 1. Restore Fake RTC FIRST (before pruning or writing any log!) so boot records get real timestamps
+#    and are NEVER clamped to 1980 or pruned on boot!
+TIME_FILE_REG=/mnt/sdcard/cubegm/time_save.txt
+LAST_SAVED_CLK=""
+if [ -s "$TIME_FILE_REG" ]; then
+    LAST_SAVED_CLK=$(head -n 1 "$TIME_FILE_REG" 2>/dev/null)
+    SAVED_YR=$(printf '%s' "$LAST_SAVED_CLK" | cut -c1-4)
+    case "$SAVED_YR" in ''|*[!0-9]*) SAVED_YR=0 ;; esac
+    if [ "$SAVED_YR" -ge 2026 ] && date -s "$LAST_SAVED_CLK" >/dev/null 2>&1; then
+        RTC_STATUS="Fake RTC restored from SD: $LAST_SAVED_CLK"
+    else
+        INIT_CLK_BASE="2026-10-10 12:00:00"
+        date -s "$INIT_CLK_BASE" >/dev/null 2>&1
+        save_clock_atomic
+        RTC_STATUS="Fake RTC repaired corrupted/empty file to baseline: $INIT_CLK_BASE"
+    fi
+else
+    INIT_CLK_BASE="2026-10-10 12:00:00"
+    date -s "$INIT_CLK_BASE" >/dev/null 2>&1
+    save_clock_atomic
+    RTC_STATUS="Fake RTC initialized to baseline: $INIT_CLK_BASE"
+fi
+
+# 2. NOW prune logs > 24h (using restored clock) and log the boot banner + RAM + SD!
 prune_24h_logs
-log_event "=== zhijack boot [r36sx / Curator OS v5.0] pid=$$ ==="
+log_event "=== zhijack boot [r36sx / Curator OS v5.2] pid=$$ ==="
+log_event "$RTC_STATUS"
 log_event "RAM check: $(free -m 2>/dev/null | tr '\n' '; ')"
 log_event "SD check: $(df -h /mnt/sdcard 2>/dev/null | tail -n 1)"
 sync
-
-# Simulate a battery-backed clock on devices without an RTC. FrogUI updates
-# this file when the user sets the clock or explicitly syncs from USB.
-TIME_FILE_REG=/mnt/sdcard/cubegm/time_save.txt
-if [ -f "$TIME_FILE_REG" ]; then
-    LAST_SAVED_CLK=$(cat "$TIME_FILE_REG" 2>/dev/null)
-    date -s "$LAST_SAVED_CLK" 2>/dev/null
-    log_event "Fake RTC restored from SD: $LAST_SAVED_CLK"
-else
-    INIT_CLK_BASE="2026-10-10 12:00:00"
-    printf '%s\n' "$INIT_CLK_BASE" > "$TIME_FILE_REG"
-    date -s "$INIT_CLK_BASE" 2>/dev/null
-    log_event "Fake RTC initialized to baseline: $INIT_CLK_BASE"
-    sync
-fi
 
 # Advance the saved clock once per launcher boot.
 RTC_BUMP_MIN=$(sed -n 's/^rtc_bump_minutes=//p' /mnt/sdcard/frogui/settings.txt 2>/dev/null | head -n 1)
@@ -310,7 +329,7 @@ while true; do
         UI_T1=$(date +%s 2>/dev/null || echo 0)
         UI_ELAPSED=$((UI_T1 - UI_T0))
         [ "$UI_ELAPSED" -lt 0 ] && UI_ELAPSED=0
-        date "+%Y-%m-%d %H:%M:%S" 2>/dev/null > "$TIME_FILE_REG"
+        save_clock_atomic
         sync
         if [ "$RC" != 0 ] && [ "$UI_LAUNCHED" = 0 ]; then
             mkdir -p /mnt/sdcard/cubegm/logs
@@ -360,15 +379,17 @@ while true; do
                     *)    "$BIN_PATH" >> /tmp/treefrog_ui.log 2>&1 & STANDALONE_PID=$! ;;
                 esac
             fi
+            APP_LAUNCHED=0
             while process_running "$STANDALONE_PID"; do
                 if [ -s "$LAUNCH" ]; then
+                    APP_LAUNCHED=1
                     log_event "standalone frontend requested next launch; stopping pid=$STANDALONE_PID"
                     kill -TERM "$STANDALONE_PID" 2>/dev/null
                     sleep 0.1
                     process_running "$STANDALONE_PID" && kill -KILL "$STANDALONE_PID" 2>/dev/null
                     break
                 fi
-                sleep 0.2
+                sleep 1
             done
             wait "$STANDALONE_PID"
             STANDALONE_RC=$?
@@ -381,10 +402,10 @@ while true; do
             fi
             log_event "standalone child exited pid=$STANDALONE_PID rc=$STANDALONE_RC elapsed=${APP_ELAPSED}s bin=$BIN_PATH"
             cp /tmp/treefrog_ui.log /mnt/sdcard/cubegm/logs/last_standalone.log 2>/dev/null
-            if [ "$STANDALONE_RC" != 0 ] || [ "$APP_ELAPSED" -lt 3 ]; then
+            if [ "$APP_LAUNCHED" = 0 ] && { [ "$STANDALONE_RC" != 0 ] || [ "$APP_ELAPSED" -lt 3 ]; }; then
                 save_crash_bundle "app" "$BIN_PATH" "$STANDALONE_RC" "$APP_ELAPSED"
             fi
-            date "+%Y-%m-%d %H:%M:%S" 2>/dev/null > "$TIME_FILE_REG"
+            save_clock_atomic
             prune_24h_logs
             sync
             sleep 0.2
@@ -423,38 +444,24 @@ while true; do
             "$BIN" "$CORE_PATH" "$ROM_PATH" >> /tmp/treefrog_ui.log 2>&1 &
             GAME_PID=$!
             log_event "game pid=$GAME_PID exe=$(readlink "/proc/$GAME_PID/exe" 2>/dev/null)"
-            GAME_LOG_TICK=0
-            HEARTBEAT_TICK=0
+            GAME_LAUNCHED=0
             while process_running "$GAME_PID"; do
                 if [ -s "$LAUNCH" ]; then
+                    GAME_LAUNCHED=1
                     log_event "game frontend requested next launch; stopping pid=$GAME_PID"
                     kill -TERM "$GAME_PID" 2>/dev/null
                     sleep 0.1
                     process_running "$GAME_PID" && kill -KILL "$GAME_PID" 2>/dev/null
                     break
                 fi
-                sleep 0.2
-                GAME_LOG_TICK=$((GAME_LOG_TICK + 1))
-                HEARTBEAT_TICK=$((HEARTBEAT_TICK + 1))
-                if [ "$GAME_LOG_TICK" -ge 50 ]; then
-                    mkdir -p /mnt/sdcard/cubegm/logs
-                    tail -c 65536 /tmp/treefrog_ui.log > /mnt/sdcard/cubegm/logs/last_game.log 2>/dev/null
-                    GAME_LOG_TICK=0
-                fi
-                if [ "$HEARTBEAT_TICK" -ge 150 ]; then
-                    NOW_S=$(date +%s 2>/dev/null || echo 0)
-                    ELAP=$((NOW_S - GAME_T0))
-                    [ "$ELAP" -lt 0 ] && ELAP=0
-                    log_event "PLAY_HEARTBEAT elapsed=${ELAP}s free=$(free -m 2>/dev/null | awk '/Mem:/{print $4"MB"}') rom=$(basename "$ROM_PATH")"
-                    HEARTBEAT_TICK=0
-                fi
+                sleep 1
             done
             wait "$GAME_PID"
             GRC=$?
             GAME_T1=$(date +%s 2>/dev/null || echo 0)
             GAME_ELAPSED=$((GAME_T1 - GAME_T0))
             [ "$GAME_ELAPSED" -lt 0 ] && GAME_ELAPSED=0
-            date "+%Y-%m-%d %H:%M:%S" 2>/dev/null > "$TIME_FILE_REG"
+            save_clock_atomic
             if [ -s "$LAUNCH" ]; then
                 LAUNCH_PENDING=1
                 log_event "game frontend returned a FrogUI launch request"
@@ -463,7 +470,7 @@ while true; do
             record_playtime "$ROM_PATH" "$GAME_ELAPSED"
             mkdir -p /mnt/sdcard/cubegm/logs
             tail -c 65536 /tmp/treefrog_ui.log > /mnt/sdcard/cubegm/logs/last_game.log 2>/dev/null
-            if [ "$GRC" != 0 ] || [ "$GAME_ELAPSED" -lt 5 ]; then
+            if [ "$GAME_LAUNCHED" = 0 ] && { [ "$GRC" != 0 ] || [ "$GAME_ELAPSED" -lt 5 ]; }; then
                 save_crash_bundle "game" "$ROM_PATH" "$GRC" "$GAME_ELAPSED"
             fi
             prune_24h_logs

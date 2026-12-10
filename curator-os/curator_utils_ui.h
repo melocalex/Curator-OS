@@ -239,7 +239,7 @@ static void render_stats_modal(const CuratorPalette *P) {
     const char *title = g_prefs.language == LANG_PT ? "Diário Gamer & Estatísticas" : "Gaming Journal & Stats";
     draw_role_text(g_fb, mx + 22, my + 14, mw - 44, title, P->text, TYPE_SECTION);
 
-    int n = gm_count(), favs = 0, ptbr = 0, classics = 0, covers = 0, finished = 0;
+    int n = gm_count(), favs = 0, ptbr = 0, classics = 0, covers = 0, finished = 0, abandoned = 0, shelf = 0;
     int top_gi[4] = {-1, -1, -1, -1};
     for (int i = 0; i < n; i++) {
         if (gm_fav(i)) favs++;
@@ -247,6 +247,8 @@ static void render_stats_modal(const CuratorPalette *P) {
         if (gm_is_classic(i) || gm_is_masterpiece(i)) classics++;
         if (gm_has_cover(i)) covers++;
         if (gm_status(i) == USTATUS_FINISHED) finished++;
+        if (gm_in_shelf(i)) shelf++;
+        if (gm_playtime(i) > 0 && gm_playtime(i) < 300) abandoned++;
         if (gm_playtime(i) > 0) {
             for (int k = 0; k < 4; k++) {
                 if (top_gi[k] < 0 || gm_playtime(i) > gm_playtime(top_gi[k])) {
@@ -283,16 +285,29 @@ static void render_stats_modal(const CuratorPalette *P) {
         draw_role_text(g_fb, cx + 10, cy + 28, cw - 16, k_val[i], i == 0 ? P->accent : P->text, TYPE_SECTION);
     }
 
-    char sub2[128];
+    char sub2[160];
     snprintf(sub2, sizeof(sub2), g_prefs.language == LANG_PT
-             ? "Capas validadas: %d/%d  ·  Clássicos: %d  ·  Séries: %d  ·  Concluídos: %d"
-             : "Validated covers: %d/%d  ·  Classics: %d  ·  Series: %d  ·  Finished: %d",
-             covers, n, classics, g_series_count, finished);
-    draw_role_text(g_fb, mx + 22, cy + 78, mw - 44, sub2, P->text2, TYPE_META);
+             ? "Capas: %d/%d · Clássicos: %d · Concluídos: %d · <5min: %d · Prateleira: %d"
+             : "Covers: %d/%d · Classics: %d · Finished: %d · <5min: %d · Shelf: %d",
+             covers, n, classics, finished, abandoned, shelf);
+    draw_role_text(g_fb, mx + 22, cy + 74, mw - 44, sub2, P->text2, TYPE_META);
+
+    /* Weekly Recap Strip (last 7 days from playtime.tsv) */
+    {
+        char wk_pt[40], wk_line[128];
+        if (g_weekly_playtime_secs > 0) i18n_fmt_playtime(g_weekly_playtime_secs, wk_pt, sizeof(wk_pt));
+        else snprintf(wk_pt, sizeof(wk_pt), "0 min");
+        snprintf(wk_line, sizeof(wk_line), g_prefs.language == LANG_PT
+                 ? "Resumo da Semana (7d): %s em %d sessões"
+                 : "Weekly Recap (7d): %s across %d sessions",
+                 wk_pt, g_weekly_sessions);
+        fill_rounded(g_fb, mx + 22, cy + 96, mw - 44, 24, 6, P->raised, 255);
+        draw_role_text(g_fb, mx + 32, cy + 99, mw - 64, wk_line, g_weekly_sessions > 0 ? P->positive : P->text2, TYPE_BADGE);
+    }
 
     const char *most_hdr = g_prefs.language == LANG_PT ? "Mais jogados no aparelho" : "Most played on this device";
-    draw_role_text(g_fb, mx + 22, cy + 108, mw - 44, most_hdr, P->accent, TYPE_ACTION);
-    int ry = cy + 136;
+    draw_role_text(g_fb, mx + 22, cy + 128, mw - 44, most_hdr, P->accent, TYPE_ACTION);
+    int ry = cy + 154;
     if (top_gi[0] < 0) {
         const char *none = g_prefs.language == LANG_PT
             ? "O tempo real de jogo será registrado automaticamente ao jogar no R36HD."

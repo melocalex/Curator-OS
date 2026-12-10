@@ -354,6 +354,7 @@ def main() -> None:
     exhibits_db = json.loads((DATA / "museum_exhibitions.json").read_text("utf-8")) if (DATA / "museum_exhibitions.json").is_file() else []
     gal_manifest = json.loads((DATA / "gallery_manifest.json").read_text("utf-8")) if (DATA / "gallery_manifest.json").is_file() else {}
     deep_dossiers = json.loads((DATA / "deep_dossiers.json").read_text("utf-8")) if (DATA / "deep_dossiers.json").is_file() else {}
+    year_prov = json.loads((DATA / "year_provenance.json").read_text("utf-8")) if (DATA / "year_provenance.json").is_file() else {}
 
     # Load per-game Gemini standardized JSONs
     per_game_dir = DATA / "games"
@@ -387,9 +388,9 @@ def main() -> None:
         pub = (r.get("pub") or pg.get("pub") or hm.get("pub") or "").strip()
         genre = (r.get("genre") or pg.get("genre") or hm.get("genre") or "").strip()
         players = (r.get("players") or pg.get("players") or hm.get("players") or "").strip()
-        yr_raw = str(r.get("year") or pg.get("year") or hm.get("year") or "").strip()
-        ym = re.search(r"(19\d{2}|20\d{2})", yr_raw)
-        year = int(ym.group(1)) if ym else 0
+        # STRICT YEAR PROVENANCE: ONLY checksum-keyed / platform-row verified years inside commercial life!
+        yp = year_prov.get(gid)
+        year = int(yp["year"]) if (isinstance(yp, dict) and yp.get("year")) else 0
         series = (pg.get("series") or hm.get("franchise") or hm.get("series") or "").strip()
 
         hook_en = (r.get("hook_en") or pg.get("hook_en") or "").strip()
@@ -400,21 +401,25 @@ def main() -> None:
         trivia_pt = (r.get("trivia_pt") or pg.get("trivia_pt") or "").strip()
         sources = (r.get("sources") or pg.get("sources") or hm.get("sources") or "").strip()
 
+        def safe_first_sentence(txt: str) -> str:
+            prot = re.sub(r"\b(Dr|Mr|Mrs|Ms|St|Jr|Sr|vs|Vol|No|Prof|R\.C|U\.S)\.", r"\1<DOT>", txt)
+            prot = re.sub(r"\b([A-Z])\.", r"\1<DOT>", prot)
+            s1 = re.split(r"(?<=[.!?])\s+", prot)[0].replace("<DOT>", ".").strip()
+            return (s1[:187] + "...") if len(s1) > 190 else s1
+
         # Use clean Wikipedia harvest extract when story is empty (honestly tagged with Wikipedia source!)
         if not story_en and hm.get("extract_en"):
             ext_e = hm["extract_en"].strip()
             story_en = ext_e
             if not hook_en:
-                s1 = re.split(r"(?<=[.!?])\s+", ext_e)[0]
-                hook_en = (s1[:187] + "...") if len(s1) > 190 else s1
+                hook_en = safe_first_sentence(ext_e)
             if not sources:
                 sources = hm.get("sources") or "Wikipedia (EN) · Libretro DB"
         if not story_pt and hm.get("extract_pt"):
             ext_p = hm["extract_pt"].strip()
             story_pt = ext_p
             if not hook_pt:
-                s1 = re.split(r"(?<=[.!?])\s+", ext_p)[0]
-                hook_pt = (s1[:187] + "...") if len(s1) > 190 else s1
+                hook_pt = safe_first_sentence(ext_p)
         elif not story_pt and story_en:
             # Keep PT honestly empty -> UI falls back explicitly rather than silently mixing!
             pass
@@ -545,7 +550,9 @@ def main() -> None:
         if gidxs:
             resolved_cols.append((cdef, gidxs))
 
-    # Apply deep researched bilingual dossiers (400-650 words, concrete historical sources!)
+    # Apply verified bilingual dossiers (31 curated + 215 Wikipedia CC BY-SA, structured multi-section!)
+    SEC_HDRS_EN = [("why", "WHY IT MATTERS"), ("play", "HOW IT PLAYS"), ("dev", "DEVELOPMENT & CRAFT"), ("launch", "LAUNCH & RECEPTION"), ("legacy", "LEGACY")]
+    SEC_HDRS_PT = [("why", "POR QUE IMPORTA"), ("play", "COMO SE JOGA"), ("dev", "DESENVOLVIMENTO"), ("launch", "LANÇAMENTO E RECEPÇÃO"), ("legacy", "LEGADO")]
     for dgid, dd in deep_dossiers.items():
         gi = id_to_idx.get(dgid) or mig_map.get(dgid)
         if gi is None:
@@ -553,8 +560,26 @@ def main() -> None:
             if len(parts) == 2:
                 gi = find_best_game(norm_plat(parts[0]), parts[1].replace("_", " "))
         if gi is not None:
-            if dd.get("story_en"): games[gi]["story_en"] = dd["story_en"]
-            if dd.get("story_pt"): games[gi]["story_pt"] = dd["story_pt"]
+            if dd.get("story_en"):
+                games[gi]["story_en"] = dd["story_en"]
+            else:
+                en_chunks = []
+                for sk, sh in SEC_HDRS_EN:
+                    v = (dd.get(f"{sk}_en") or "").strip()
+                    if v:
+                        en_chunks.append(f"{sh}||{v}")
+                if en_chunks:
+                    games[gi]["story_en"] = "||".join(en_chunks)
+            if dd.get("story_pt"):
+                games[gi]["story_pt"] = dd["story_pt"]
+            else:
+                pt_chunks = []
+                for sk, sh in SEC_HDRS_PT:
+                    v = (dd.get(f"{sk}_pt") or "").strip()
+                    if v:
+                        pt_chunks.append(f"{sh}||{v}")
+                if pt_chunks:
+                    games[gi]["story_pt"] = "||".join(pt_chunks)
             if dd.get("sources"):  games[gi]["sources"]  = dd["sources"]
             games[gi]["enrich_tier"] = 2
 
@@ -880,7 +905,8 @@ def main() -> None:
                 int(op.get("kind", 6)), 0, int(op.get("year", 0)),
                 dstr(op.get("source", "")), dstr(op.get("score", "")),
                 dstr(op.get("edition", "")), dstr(op.get("locator", "")),
-                dstr(op.get("en", "")), dstr(op.get("pt", "")),
+                dstr(op.get("text_en") or op.get("en") or ""),
+                dstr(op.get("text_pt") or op.get("pt") or ""),
             ))
         for ga in gals:
             blob.extend(struct.pack(
@@ -997,7 +1023,8 @@ def main() -> None:
     out_cdb3_repo = DATA / "curator_store.cdb3"
     out_cdb3_sd   = OUT_SD / "curator_store.cdb3"
     for dst in (out_cdb3_repo, out_cdb3_sd):
-        with dst.open("wb") as f:
+        tmp_dst = dst.with_suffix(".cdb3.tmp")
+        with tmp_dst.open("wb") as f:
             f.write(hdr)
             f.write(idx_buf)
             f.write(str_bytes)
@@ -1006,6 +1033,9 @@ def main() -> None:
                 f.write(b)
             for b in ex_body_blobs:
                 f.write(b)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp_dst, dst)
 
     # Save explicit migration map & honest coverage report
     (DATA / "id_migration.json").write_text(
@@ -1018,6 +1048,11 @@ def main() -> None:
     year_ids = {games[gi]["id"] for gi in year_games_flat}
     assert lib_ids == acervo_ids, "FATAL: Library IDs != Museum Acervo IDs!"
     assert lib_ids == year_ids, f"FATAL: Timeline+Undated missing {len(lib_ids - year_ids)} games!"
+
+    curated_cnt = sum(1 for gid, d in deep_dossiers.items() if isinstance(d, dict) and d.get("tier") == "curated")
+    wiki_dos_cnt = sum(1 for gid, d in deep_dossiers.items() if isinstance(d, dict) and d.get("tier") == "wikipedia")
+    rev_ver_games = sum(1 for ops in opinions_by_idx.values() if any(op.get("tier") == "verified" for op in ops))
+    rev_wiki_games = sum(1 for ops in opinions_by_idx.values() if any(op.get("tier") == "via_wikipedia" for op in ops))
 
     resident_est = len(idx_buf) + len(str_bytes) + len(fac_buf)
     report = {
@@ -1034,18 +1069,23 @@ def main() -> None:
         "gallery_games_verified": len(verified_gal_by_idx),
         "gallery_games_3plus": sum(1 for v in verified_gal_by_idx.values() if len(v) >= 3),
         "gallery_dups_removed_by_ahash": gal_dups_removed,
+        "dossiers_curated": curated_cnt,
+        "dossiers_wikipedia_cc_by_sa": wiki_dos_cnt,
         "enrichment_tiers": {
-            "deep_dossier": sum(1 for g in games if g["enrich_tier"] == 2),
+            "curated_dossier": curated_cnt,
+            "wikipedia_cc_by_sa_dossier": wiki_dos_cnt,
             "researched": sum(1 for g in games if g["enrich_tier"] == 1),
             "basic_inventory": sum(1 for g in games if g["enrich_tier"] == 0),
         },
-        "opinions_games_verified": len(opinions_by_idx),
+        "reviews_games_verified_direct_link": rev_ver_games,
+        "reviews_games_via_wikipedia": rev_wiki_games,
         "orphan_opinion_ids": orphan_op_ids,
         "exhibitions_count": len(exhibit_hdrs),
         "collections_count": len(col_hdrs),
         "classics_flagged": sum(1 for g in games if g["classic"]),
         "masterpieces_flagged": sum(1 for g in games if g["masterpiece"]),
         "timeline_years_count": len(year_buckets),
+        "years_verified_in_commercial_life": len(games) - len(year_groups.get(0, [])),
         "undated_games_count": len(year_groups.get(0, [])),
         "by_platform": {p: sum(1 for g in games if g["plat"] == p) for p in PLAT_ORDER},
         "invariant_library_minus_museum": len(lib_ids - acervo_ids),

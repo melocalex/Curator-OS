@@ -1,0 +1,41 @@
+{
+  "total_catalog_games": 6120,
+  "dossiers_curated": {
+    "harvested": 31,
+    "passed": 31,
+    "rejected": 0,
+    "rejected_by_reason": {}
+  },
+  "dossiers_wikipedia_cc_by_sa": {
+    "harvested": 215,
+    "passed": 215,
+    "rejected": 0,
+    "rejected_by_reason": {}
+  },
+  "years_verified_in_commercial_life": {
+    "harvested": 3974,
+    "passed": 3974,
+    "rejected": 0,
+    "rejected_by_reason": {}
+  },
+  "reviews_verified_direct_link": {
+    "harvested": 0,
+    "passed": 0,
+    "rejected": 0,
+    "rejected_by_reason": {}
+  },
+  "reviews_via_wikipedia": {
+    "harvested": 204,
+    "passed": 204,
+    "rejected": 0,
+    "rejected_by_reason": {}
+  },
+  "galleries_3plus_same_platform": {
+    "harvested_games_with_gallery": 1358,
+    "passed_any_valid_image": 1358,
+    "passed_3plus_distinct": 17,
+    "not_3plus_by_reason": {
+      "fewer_than_3_distinct_images": 1341
+    }
+  }
+}

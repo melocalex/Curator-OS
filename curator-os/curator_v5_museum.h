@@ -446,18 +446,36 @@ static void render_museum(const CuratorPalette *P) {
             }
             int rx = (drawn > 0) ? 146 : 28;
             int rw = (C_W - 38) - (rx - 16) - 12;
-            char tag[96];
-            snprintf(tag, sizeof(tag), "%s  ·  %s  ·  %u %s",
+            /* Museum Passport: count how many games in this exhibition the player has actually played! */
+            int played_n = 0;
+            for (uint16_t k = 0; k < ex->game_count; k++) {
+                uint32_t gi = g_cdb3.exhibit_games[ex->game_start + k];
+                if (gi < g_cdb3.game_count && (gm_playtime((int)gi) > 0 || gm_recent_rank((int)gi) > 0)) played_n++;
+            }
+            char tag[112];
+            snprintf(tag, sizeof(tag), "%s · %s",
                      g_prefs.language == LANG_PT ? c3_str(ex->cat_pt_str) : c3_str(ex->cat_en_str),
-                     c3_str(ex->era_str), (unsigned)ex->game_count,
-                     g_prefs.language == LANG_PT ? "jogos" : "games");
-            draw_role_text(g_fb, rx, ry + 8, rw, tag, P->accent, TYPE_BADGE);
-            draw_role_text(g_fb, rx, ry + 26, rw,
+                     c3_str(ex->era_str));
+            draw_role_text(g_fb, rx, ry + 6, rw - 118, tag, P->accent, TYPE_BADGE);
+            /* Visual Museum Passport Stamp Pill (top-right of Exhibition card) */
+            {
+                char stmp[40];
+                int complete = (ex->game_count > 0 && played_n >= (int)ex->game_count);
+                if (complete)
+                    snprintf(stmp, sizeof(stmp), "★ %s %d/%u", g_prefs.language == LANG_PT ? "COMPLETO" : "STAMPED", played_n, (unsigned)ex->game_count);
+                else
+                    snprintf(stmp, sizeof(stmp), "%s %d/%u", g_prefs.language == LANG_PT ? "Jogados" : "Played", played_n, (unsigned)ex->game_count);
+                int sw = typo_measure(TYPE_BADGE, stmp) + 12;
+                int sx = (C_W - 22) - sw - 8;
+                fill_rounded(g_fb, sx, ry + 5, sw, 18, 5, complete ? P->positive : (played_n > 0 ? P->accent : P->raised), 255);
+                draw_role_text(g_fb, sx + 6, ry + 7, sw - 8, stmp, (complete || played_n > 0) ? P->on_accent : P->text2, TYPE_BADGE);
+            }
+            draw_role_text(g_fb, rx, ry + 23, rw,
                            g_prefs.language == LANG_PT ? c3_str(ex->title_pt_str) : c3_str(ex->title_en_str),
                            P->text, TYPE_ACTION);
-            draw_role_wrapped(g_fb, rx, ry + 48, rw, 2,
+            draw_role_wrapped(g_fb, rx, ry + 45, rw, 2,
                               g_prefs.language == LANG_PT ? c3_str(ex->hook_pt_str) : c3_str(ex->hook_en_str),
-                              P->text2, TYPE_META, ry + 44, ry + row_h - 4);
+                              P->text2, TYPE_META, ry + 42, ry + row_h - 1);
             hit_add(16, ry, C_W - 38, row_h, HIT_MUSEUM_ROW, ei, 0);
         }
         draw_scrollbar(g_fb, P, C_W - 14, body_y, body_h, g_st.scroll, ecnt, vis);
@@ -470,7 +488,7 @@ static void render_museum(const CuratorPalette *P) {
         fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
         int fx = 14;
         fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_CONFIRM));
-        if (g_st.sub_tab == 0)      fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", "Console");
+        if (g_st.sub_tab == 0)      { fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", "Console"); fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", "A-Z"); }
         else if (g_st.sub_tab == 1) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_JUMP_TO_YEAR));
         else if (g_st.sub_tab == 2) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Modo" : "Mode");
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Seções" : "Sections");
@@ -667,8 +685,8 @@ static void render_series_detail(const CuratorPalette *base_P) {
         fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
         fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
         int fx = 14;
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_GAME_DETAILS));
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_PLAY));
+        fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_PLAY));
+        fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
         draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
         draw_random_discover_pill(P, fy, 1);
     }
@@ -679,28 +697,31 @@ static void render_year_picker(const CuratorPalette *P) {
     if (!g_year_picker_open || !g_cdb3.loaded || g_cdb3.year_count == 0) return;
     fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 235 : 175);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
-    int mw = 480, mh = 292;
-    int mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
-    draw_card(g_fb, P, mx, my, mw, mh, 12, 0);
-    hit_add(mx, my, mw, mh, HIT_NONE, 0, 0);
-    draw_role_text(g_fb, mx + 18, my + 12, mw - 36, T(STR_JUMP_TO_YEAR), P->text, TYPE_SECTION);
-
-    int cols = 5;
+    int cols = 6;
     int yc = (int)g_cdb3.year_count;
-    int show = yc > 30 ? 30 : yc;
-    for (int i = 0; i < show; i++) {
-        int r = i / cols, c = i % cols;
-        int bx = mx + 18 + c * 89;
-        int by = my + 48 + r * 38;
+    int max_vis = 36; /* 6x6 grid fits ALL 34+ years + Undated! */
+    int page_start = (g_year_picker_sel / max_vis) * max_vis;
+    int show = (yc - page_start > max_vis) ? max_vis : (yc - page_start);
+    int mw2 = 528, mh2 = 312;
+    int mx2 = (C_W - mw2) / 2, my2 = (C_H - mh2) / 2;
+    draw_card(g_fb, P, mx2, my2, mw2, mh2, 12, 0);
+    hit_add(mx2, my2, mw2, mh2, HIT_NONE, 0, 0);
+    draw_role_text(g_fb, mx2 + 18, my2 + 12, mw2 - 36, T(STR_JUMP_TO_YEAR), P->text, TYPE_SECTION);
+
+    for (int k = 0; k < show; k++) {
+        int i = page_start + k;
+        int r = k / cols, c = k % cols;
+        int bx = mx2 + 18 + c * 83;
+        int by = my2 + 48 + r * 41;
         int foc = (g_year_picker_sel == i);
-        fill_rounded(g_fb, bx, by, 81, 32, 7, foc ? P->accent : P->raised, 255);
-        if (foc) draw_focus_ring(g_fb, P, bx, by, 81, 32, 7, 1);
+        fill_rounded(g_fb, bx, by, 76, 34, 7, foc ? P->accent : P->raised, 255);
+        if (foc) draw_focus_ring(g_fb, P, bx, by, 76, 34, 7, 1);
         char ybuf[16];
         if (g_cdb3.years[i].year > 0) snprintf(ybuf, sizeof(ybuf), "%u", (unsigned)g_cdb3.years[i].year);
         else                          snprintf(ybuf, sizeof(ybuf), "%s", g_prefs.language == LANG_PT ? "S/ ano" : "N/A");
         int tw = typo_measure(TYPE_ACTION, ybuf);
-        draw_role_text(g_fb, bx + (81 - tw) / 2, by + 6, 74, ybuf, foc ? P->on_accent : P->text, TYPE_ACTION);
-        hit_add(bx, by, 81, 32, HIT_YEAR_CELL, i, 0);
+        draw_role_text(g_fb, bx + (76 - tw) / 2, by + 7, 70, ybuf, foc ? P->on_accent : P->text, TYPE_ACTION);
+        hit_add(bx, by, 76, 34, HIT_YEAR_CELL, i, 0);
     }
 }
 

@@ -336,6 +336,18 @@ static void render_details(const CuratorPalette *P) {
         }
         if (d && blks && bcnt > 0) {
             int top_off = clip_y0;
+            /* Explicit on-screen tier & license attribution (Rule #2: Wikipedia CC BY-SA vs Curated Dossier!) */
+            const char *src_all = c3_dstr(d, d->sources_off);
+            int is_wiki = (strstr(src_all, "Wikipedia") != NULL || strstr(src_all, "wikipedia") != NULL || strstr(src_all, "CC BY-SA") != NULL);
+            if (is_wiki || gm_enrich_tier(gi) >= 2) {
+                const char *badge_lbl = is_wiki
+                    ? "Wikipedia (CC BY-SA)"
+                    : (use_pt ? "Dossiê Curado · Fontes Citadas" : "Curated Dossier · Sources Cited");
+                int bw = typo_measure(TYPE_BADGE, badge_lbl) + 14;
+                fill_rounded(g_fb, 20, top_off, bw, 18, 5, P->raised, 255);
+                draw_role_text(g_fb, 27, top_off + 2, bw - 10, badge_lbl, is_wiki ? P->text2 : P->positive, TYPE_BADGE);
+                top_off += 22;
+            }
             if (fallback_lang_notice) {
                 const char *fl = use_pt
                     ? "Tradução em PT-BR pendente — exibindo texto original em inglês."
@@ -369,9 +381,11 @@ static void render_details(const CuratorPalette *P) {
         }
 
     } else if (g_st.sub_tab == 2) {
-        /* TAB 2: VERIFIED GALLERY (2x2 Grid + Honest Distinct Media States!) */
-        if (d && d->gallery_cnt > 0) {
-            int n = d->gallery_cnt > 4 ? 4 : (int)d->gallery_cnt;
+        /* TAB 2: VERIFIED GALLERY + USER PERSONAL SCREENSHOTS (2x2 Grid + Honest Distinct Media States!) */
+        int db_gcnt = d ? (int)d->gallery_cnt : 0;
+        int total_g = db_gcnt + g_user_shot_cnt;
+        if (total_g > 0) {
+            int n = total_g > 4 ? 4 : total_g;
             int gap = 12, cw = (content_w - gap) / 2, ch = (view_h - gap) / 2;
             if (g_st.scroll >= n) g_st.scroll = n - 1;
             for (int k = 0; k < n; k++) {
@@ -380,13 +394,23 @@ static void render_details(const CuratorPalette *P) {
                 int foc = (body_foc && g_st.scroll == k);
                 draw_card(g_fb, P, gx, gy, cw, ch, 8, foc);
                 if (foc) draw_focus_ring(g_fb, P, gx, gy, cw, ch, 8, 0);
-                const char *gp = c3_dstr(d, d->gallery[k].thumb_r565_off);
-                if (!gp[0]) gp = c3_dstr(d, d->gallery[k].path_off);
-                draw_path_art(g_fb, P, gp, RES_VAR_CARD, gx + 6, gy + 6, cw - 12, ch - 34, 0);
-                const char *cap = (g_prefs.language == LANG_PT && d->gallery[k].cap_pt_off)
-                                ? c3_dstr(d, d->gallery[k].cap_pt_off) : c3_dstr(d, d->gallery[k].cap_en_off);
-                draw_role_text(g_fb, gx + 8, gy + ch - 24, cw - 16,
-                               cap[0] ? cap : gallery_kind_label(d->gallery[k].kind), P->text2, TYPE_BADGE);
+                if (d && k < db_gcnt) {
+                    const char *gp = c3_dstr(d, d->gallery[k].thumb_r565_off);
+                    if (!gp[0]) gp = c3_dstr(d, d->gallery[k].path_off);
+                    draw_path_art(g_fb, P, gp, RES_VAR_CARD, gx + 6, gy + 6, cw - 12, ch - 34, 0);
+                    const char *cap = (g_prefs.language == LANG_PT && d->gallery[k].cap_pt_off)
+                                    ? c3_dstr(d, d->gallery[k].cap_pt_off) : c3_dstr(d, d->gallery[k].cap_en_off);
+                    draw_role_text(g_fb, gx + 8, gy + ch - 24, cw - 16,
+                                   cap[0] ? cap : gallery_kind_label(d->gallery[k].kind), P->text2, TYPE_BADGE);
+                } else {
+                    int uk = k - db_gcnt;
+                    if (uk >= 0 && uk < g_user_shot_cnt) {
+                        draw_path_art(g_fb, P, g_user_shots[uk], RES_VAR_CARD, gx + 6, gy + 6, cw - 12, ch - 34, 0);
+                        draw_role_text(g_fb, gx + 8, gy + ch - 24, cw - 16,
+                                       g_prefs.language == LANG_PT ? "Captura pessoal (SD)" : "Personal capture (SD)",
+                                       P->accent, TYPE_BADGE);
+                    }
+                }
                 hit_add(gx, gy, cw, ch, HIT_DET_GALLERY_IMG, k, 0);
             }
         } else {
@@ -417,15 +441,19 @@ static void render_details(const CuratorPalette *P) {
                 const char *ed   = c3_dstr(d, op->edition_off);
                 const char *loc  = c3_dstr(d, op->locator_off);
                 const char *txt  = (g_prefs.language == LANG_PT && op->pt_off) ? c3_dstr(d, op->pt_off) : c3_dstr(d, op->en_off);
-                char hdr[160];
+                int is_via_wiki  = (strstr(loc, "wikipedia.org") != NULL);
+                const char *tier_tag = is_via_wiki
+                    ? "via Wikipedia"
+                    : (g_prefs.language == LANG_PT ? "Crítica verificada" : "Verified review");
+                char hdr[192];
                 if (op->year > 0 && sc[0])
-                    snprintf(hdr, sizeof(hdr), "%s · %s (%u) — %s", opinion_kind_label(op->kind), src, (unsigned)op->year, sc);
+                    snprintf(hdr, sizeof(hdr), "%s · %s (%u) — %s · %s", opinion_kind_label(op->kind), src, (unsigned)op->year, sc, tier_tag);
                 else if (sc[0])
-                    snprintf(hdr, sizeof(hdr), "%s · %s — %s", opinion_kind_label(op->kind), src, sc);
+                    snprintf(hdr, sizeof(hdr), "%s · %s — %s · %s", opinion_kind_label(op->kind), src, sc, tier_tag);
                 else if (op->year > 0)
-                    snprintf(hdr, sizeof(hdr), "%s · %s (%u)", opinion_kind_label(op->kind), src, (unsigned)op->year);
+                    snprintf(hdr, sizeof(hdr), "%s · %s (%u) · %s", opinion_kind_label(op->kind), src, (unsigned)op->year, tier_tag);
                 else
-                    snprintf(hdr, sizeof(hdr), "%s · %s", opinion_kind_label(op->kind), src);
+                    snprintf(hdr, sizeof(hdr), "%s · %s · %s", opinion_kind_label(op->kind), src, tier_tag);
 
                 if (cy + 20 > clip_y0 && cy < clip_y1)
                     draw_role_text(g_fb, 20, cy, content_w, hdr, sc[0] ? P->positive : P->accent, TYPE_ACTION);
@@ -506,29 +534,34 @@ static void render_details(const CuratorPalette *P) {
         g_details_max_px = 0;
 
     } else {
-        /* TAB 5: MAIS — Personal Status, 5-Star Rating & Edition Switcher */
+        /* TAB 5: MAIS — Personal Status, 5-Star Rating, Edition Switcher, Custom Shelf & Hide */
         const char *st_names[4] = { T(STR_STATUS_NONE), T(STR_WANT_TO_PLAY), T(STR_PLAYING), T(STR_FINISHED) };
         int st = gm_status(gi);
         int stars = je ? je->stars : 0;
-        const char *rows_lbl[3] = {
+        const char *rows_lbl[5] = {
             g_prefs.language == LANG_PT ? "Status pessoal" : "Personal status",
             g_prefs.language == LANG_PT ? "Sua avaliação" : "Your rating",
-            g_prefs.language == LANG_PT ? "Edição ativa" : "Active edition"
+            g_prefs.language == LANG_PT ? "Edição ativa" : "Active edition",
+            g_prefs.language == LANG_PT ? "Minha Prateleira" : "My Custom Shelf",
+            g_prefs.language == LANG_PT ? "Ocultar da Biblioteca" : "Hide from Library"
         };
-        char vals[3][80];
+        char vals[5][80];
         snprintf(vals[0], sizeof(vals[0]), "%s", st_names[st % 4]);
         snprintf(vals[1], sizeof(vals[1]), "%d / 5", stars);
         snprintf(vals[2], sizeof(vals[2]), "%s", gm_active_edition(gi, d));
+        snprintf(vals[3], sizeof(vals[3]), "%s", gm_in_shelf(gi) ? T(STR_ON) : T(STR_OFF));
+        snprintf(vals[4], sizeof(vals[4]), "%s", gm_hidden(gi) ? T(STR_ON) : T(STR_OFF));
 
-        for (int i = 0; i < 3; i++) {
-            int ry = clip_y0 + i * 48;
+        for (int i = 0; i < 5; i++) {
+            int ry = clip_y0 + i * 44;
+            if (ry + 38 > clip_y1) break;
             int foc = (body_foc && g_st.scroll == i);
-            draw_card(g_fb, P, 20, ry, content_w, 42, 8, foc);
-            if (foc) draw_focus_ring(g_fb, P, 20, ry, content_w, 42, 8, 0);
-            draw_role_text(g_fb, 34, ry + 11, 240, rows_lbl[i], P->text, TYPE_ACTION);
+            draw_card(g_fb, P, 20, ry, content_w, 38, 8, foc);
+            if (foc) draw_focus_ring(g_fb, P, 20, ry, content_w, 38, 8, 0);
+            draw_role_text(g_fb, 34, ry + 9, 260, rows_lbl[i], P->text, TYPE_ACTION);
             int vw = typo_measure(TYPE_ACTION, vals[i]);
-            draw_role_text(g_fb, 20 + content_w - 14 - vw, ry + 11, vw + 4, vals[i], foc ? P->accent : P->text2, TYPE_ACTION);
-            hit_add(20, ry, content_w, 42, HIT_DET_MORE_ROW, i, 0);
+            draw_role_text(g_fb, 20 + content_w - 14 - vw, ry + 9, vw + 4, vals[i], foc ? P->accent : P->text2, TYPE_ACTION);
+            hit_add(20, ry, content_w, 38, HIT_DET_MORE_ROW, i, 0);
         }
         g_details_max_px = 0;
     }
@@ -546,38 +579,51 @@ static void render_details(const CuratorPalette *P) {
     }
 }
 
-/* Full-Screen Non-Blocking Gallery Lightbox (Single 0.375 MiB slot!) */
+/* Full-Screen Non-Blocking Gallery Lightbox (Single 0.375 MiB slot — DB + Personal SD Captures!) */
 static void render_lightbox(const CuratorPalette *P) {
     if (!g_lightbox_open || g_lightbox_gi < 0 || g_lightbox_gi >= gm_count()) return;
     const Cdb3Dossier *d = cdb3_get_dossier(g_lightbox_gi);
-    if (!d || d->gallery_cnt == 0) { g_lightbox_open = 0; return; }
+    int db_gcnt = d ? (int)d->gallery_cnt : 0;
+    int total_g = db_gcnt + g_user_shot_cnt;
+    if (total_g == 0) { g_lightbox_open = 0; return; }
     if (g_lightbox_idx < 0) g_lightbox_idx = 0;
-    if (g_lightbox_idx >= (int)d->gallery_cnt) g_lightbox_idx = (int)d->gallery_cnt - 1;
+    if (g_lightbox_idx >= total_g) g_lightbox_idx = total_g - 1;
 
     fill_rect(g_fb, 0, 0, C_W, C_H, RGB565(12, 16, 22));
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
-    const Cdb3GalleryItem *im = &d->gallery[g_lightbox_idx];
-    const char *fp = c3_dstr(d, im->full_r565_off);
-    if (!fp[0]) fp = c3_dstr(d, im->path_off);
+    const char *fp = "", *cap = "", *src = "";
+    if (d && g_lightbox_idx < db_gcnt) {
+        const Cdb3GalleryItem *im = &d->gallery[g_lightbox_idx];
+        fp = c3_dstr(d, im->full_r565_off);
+        if (!fp[0]) fp = c3_dstr(d, im->path_off);
+        cap = (g_prefs.language == LANG_PT && im->cap_pt_off) ? c3_dstr(d, im->cap_pt_off) : c3_dstr(d, im->cap_en_off);
+        if (!cap[0]) cap = gallery_kind_label(im->kind);
+        src = c3_dstr(d, im->source_off);
+    } else {
+        int uk = g_lightbox_idx - db_gcnt;
+        if (uk >= 0 && uk < g_user_shot_cnt) {
+            fp  = g_user_shots[uk];
+            cap = g_prefs.language == LANG_PT ? "Captura pessoal no aparelho" : "Personal gameplay capture";
+            src = "SD /screenshots/";
+        }
+    }
     draw_path_art(g_fb, P, fp, RES_VAR_LIGHTBOX, 40, 44, 560, 344, 0);
 
     /* Top bar: Title + Counter */
     uint16_t hi = RGB565(112, 215, 199);
     draw_role_text(g_fb, 18, 10, 440, gm_title(g_lightbox_gi), RGB565(242, 246, 250), TYPE_ACTION);
     char cnt[32];
-    snprintf(cnt, sizeof(cnt), "%d / %d", g_lightbox_idx + 1, (int)d->gallery_cnt);
+    snprintf(cnt, sizeof(cnt), "%d / %d", g_lightbox_idx + 1, total_g);
     int cw = typo_measure(TYPE_ACTION, cnt);
     draw_role_text(g_fb, C_W - 18 - cw, 10, cw + 4, cnt, hi, TYPE_ACTION);
 
     /* Bottom caption & source provenance */
-    const char *cap = (g_prefs.language == LANG_PT && im->cap_pt_off) ? c3_dstr(d, im->cap_pt_off) : c3_dstr(d, im->cap_en_off);
-    const char *src = c3_dstr(d, im->source_off);
-    draw_role_text(g_fb, 20, 400, C_W - 40, cap[0] ? cap : gallery_kind_label(im->kind), RGB565(240, 244, 248), TYPE_BODY);
+    draw_role_text(g_fb, 20, 400, C_W - 40, cap, RGB565(240, 244, 248), TYPE_BODY);
     if (src[0]) draw_role_text(g_fb, 20, 424, C_W - 40, src, RGB565(168, 184, 200), TYPE_BADGE);
 
     /* Left/Right tap arrows */
-    if (d->gallery_cnt > 1) {
+    if (total_g > 1) {
         fill_rounded(g_fb, 6, 200, 28, 48, 8, RGB565(28, 36, 48), 220);
         draw_role_text(g_fb, 15, 213, 14, "<", hi, TYPE_SECTION);
         hit_add(0, 160, 44, 128, HIT_LIGHTBOX_NAV, -1, 0);

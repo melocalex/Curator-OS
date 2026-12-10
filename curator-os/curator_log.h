@@ -51,10 +51,10 @@ typedef struct {
     uint32_t size;
 } CLogEntry;
 
-static int clog_cmp_mtime_desc(const void *a, const void *b) {
+/* Sort newest FIRST by filename order (immune to Mac vs device fake-RTC mtime jumps!) */
+static int clog_cmp_name_desc(const void *a, const void *b) {
     const CLogEntry *ea = (const CLogEntry *)a;
     const CLogEntry *eb = (const CLogEntry *)b;
-    if (eb->mtime != ea->mtime) return (eb->mtime > ea->mtime) ? 1 : -1;
     return strcmp(eb->name, ea->name);
 }
 
@@ -93,7 +93,7 @@ static void clog_prune_24h(void) {
     }
     closedir(d);
 
-    if (n > 1) qsort(ents, (size_t)n, sizeof(CLogEntry), clog_cmp_mtime_desc);
+    if (n > 1) qsort(ents, (size_t)n, sizeof(CLogEntry), clog_cmp_name_desc);
 
     /* Enforce bounded count (<= 24 hourly files) even if RTC clock is frozen */
     int kept = 0;
@@ -141,10 +141,12 @@ static void clog_write(const char *level, const char *fmt, ...) {
         snprintf(ts, sizeof(ts), "UP+%ld", (long)now);
     }
 
-    /* Cap single file size to prevent runaway growth */
+    /* Rotate file at 256 KiB instead of silently dropping records (works even in nortc mode!) */
     struct stat st;
     if (stat(fname, &st) == 0 && st.st_size >= CLOG_MAX_FILE_BYTES) {
-        return;
+        char prev[528];
+        snprintf(prev, sizeof(prev), "%s.prev", fname);
+        rename(fname, prev);
     }
 
     FILE *f = fopen(fname, "a");

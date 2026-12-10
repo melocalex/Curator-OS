@@ -128,12 +128,14 @@ static void stroke_rounded(uint16_t *fb, int x, int y, int w, int h, int r, int 
     }
 }
 
-/* Matte elevated card surface: subtle surface separation without noisy borders on every box!
+/* Matte elevated card surface: subtle 2px bottom shadow strip (ZERO wasted hidden blending!)
  * Borders are reserved for High Contrast or explicit interactive focus states. */
 static void draw_card(uint16_t *fb, const CuratorPalette *P,
                       int x, int y, int w, int h, int r, int raised) {
-    if (!P->is_hc)
-        fill_rounded(fb, x, y + 2, w, h, r, P->shadow, P->is_dark ? 90 : 75);
+    if (!P->is_hc && w > r * 2) {
+        int sx = x + r / 2, sw = w - r;
+        fill_rect_alpha(fb, sx, y + h, sw, 2, P->shadow, P->is_dark ? 95 : 75);
+    }
     fill_rounded(fb, x, y, w, h, r, raised ? P->raised : P->surface, 255);
     if (P->is_hc)
         stroke_rounded(fb, x, y, w, h, r, 2, P->border);
@@ -163,14 +165,13 @@ static void draw_primary_btn_ex(uint16_t *fb, const CuratorPalette *P,
     int r = 10;
     fill_rounded(fb, x, y, w, h, r, P->accent, 255);
     if (focused) draw_focus_ring(fb, P, x, y, w, h, r, over_art);
+    int tw = typo_measure(role, label);
     typo_apply(role);
-    int tw = font_measure_text(label);
     int bl, ch;
     font_cap_metrics(&bl, &ch);
     int tx = x + (w - tw) / 2;
     int ty = y + (h - ch) / 2 - (bl - ch);
     font_draw_text_clipped(fb, C_W, C_H, tx, ty, label, P->on_accent, x + 6, y, w - 12, h);
-    font_set_render_scale(100);
 }
 
 static void draw_primary_btn(uint16_t *fb, const CuratorPalette *P,
@@ -192,44 +193,92 @@ static void draw_secondary_btn(uint16_t *fb, const CuratorPalette *P,
     else
         stroke_rounded(fb, x, y, w, h, r, 1, P->separator);
     if (focused) draw_focus_ring(fb, P, x, y, w, h, r, 0);
+    int tw = typo_measure(TYPE_ACTION, label);
     typo_apply(TYPE_ACTION);
-    int tw = font_measure_text(label);
     int bl, ch;
     font_cap_metrics(&bl, &ch);
     int tx = x + (w - tw) / 2;
     int ty = y + (h - ch) / 2 - (bl - ch);
     font_draw_text_clipped(fb, C_W, C_H, tx, ty, label, P->text, x + 6, y, w - 12, h);
-    font_set_render_scale(100);
 }
 
-/* Typo-role text helpers (true native px + Regular/Semibold weight!) */
+/* 512-entry O(1) Ellipsized-String Cache (eliminates quadratic re-shaping & double-shaping!) */
+#define ELLIP_CACHE_SZ 512
+typedef struct {
+    uint64_t hash;
+    int16_t  max_w;
+    uint8_t  role;
+    uint8_t  large;
+    uint8_t  clipped;
+    char     out[160];
+} EllipCacheEntry;
+static EllipCacheEntry g_ellip_cache[ELLIP_CACHE_SZ];
+
+static inline uint64_t ellip_fnv1a(const char *s) {
+    uint64_t h = 14695981039346656037ULL;
+    for (const unsigned char *p = (const unsigned char *)s; *p; p++) {
+        h ^= (uint64_t)(*p);
+        h *= 1099511628211ULL;
+    }
+    return h;
+}
+
+/* Typo-role text helpers (cached ellipsization + zero redundant font-size resets!) */
 static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
                            const char *text, uint16_t col, TypoRole role) {
     if (!text || !*text || max_w < 12) return;
+    uint64_t h = ellip_fnv1a(text);
+    uint32_t slot = (uint32_t)((h ^ ((uint64_t)role * 2654435761ULL) ^ ((uint64_t)(uint32_t)max_w * 40503ULL)) & (ELLIP_CACHE_SZ - 1));
+    EllipCacheEntry *ce = &g_ellip_cache[slot];
+    uint8_t lg = (uint8_t)(g_prefs.text_large ? 1 : 0);
+
     typo_apply(role);
-    if (font_measure_text(text) <= max_w) {
-        font_draw_text(fb, C_W, C_H, x, y, text, col);
-        font_set_render_scale(100);
+    if (ce->hash == h && ce->max_w == (int16_t)max_w && ce->role == (uint8_t)role && ce->large == lg) {
+        if (!ce->clipped) {
+            font_draw_text(fb, C_W, C_H, x, y, text, col);
+        } else if (ce->out[0]) {
+            font_draw_text(fb, C_W, C_H, x, y, ce->out, col);
+        } else {
+            font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, y - 4, max_w, 40);
+        }
         return;
     }
-    char buf[256];
+
+    if (font_measure_text(text) <= max_w) {
+        ce->hash = h; ce->max_w = (int16_t)max_w; ce->role = (uint8_t)role;
+        ce->large = lg; ce->clipped = 0; ce->out[0] = '\0';
+        font_draw_text(fb, C_W, C_H, x, y, text, col);
+        return;
+    }
+    /* Binary search for UTF-8 prefix that fits with "..." (O(log N) instead of O(N)!) */
+    char buf[156];
     strncpy(buf, text, sizeof(buf) - 1);
     buf[sizeof(buf) - 1] = '\0';
-    size_t len = strlen(buf);
-    while (len > 3) {
-        len--;
-        while (len > 0 && ((unsigned char)buf[len] & 0xC0) == 0x80) len--;
-        buf[len] = '\0';
-        char tmp[260];
-        snprintf(tmp, sizeof(tmp), "%s...", buf);
+    size_t lo = 0, hi = strlen(buf), best = 0;
+    char tmp[160];
+    while (lo <= hi) {
+        size_t mid = (lo + hi) / 2;
+        while (mid > 0 && ((unsigned char)buf[mid] & 0xC0) == 0x80) mid--;
+        snprintf(tmp, sizeof(tmp), "%.*s...", (int)mid, buf);
         if (font_measure_text(tmp) <= max_w) {
-            font_draw_text(fb, C_W, C_H, x, y, tmp, col);
-            font_set_render_scale(100);
-            return;
+            best = mid;
+            if (mid == hi) break;
+            lo = mid + 1;
+            while (lo < hi && ((unsigned char)buf[lo] & 0xC0) == 0x80) lo++;
+        } else {
+            if (mid == 0) break;
+            hi = mid - 1;
         }
     }
-    font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, y - 4, max_w, 40);
-    font_set_render_scale(100);
+    ce->hash = h; ce->max_w = (int16_t)max_w; ce->role = (uint8_t)role;
+    ce->large = lg; ce->clipped = 1;
+    if (best > 0) {
+        snprintf(ce->out, sizeof(ce->out), "%.*s...", (int)best, buf);
+        font_draw_text(fb, C_W, C_H, x, y, ce->out, col);
+    } else {
+        ce->out[0] = '\0';
+        font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, y - 4, max_w, 40);
+    }
 }
 
 /* Typo-role multi-line wrapped text (with optional max_lines; 0 = unlimited, clipped to [clip_y0, clip_y1]) */

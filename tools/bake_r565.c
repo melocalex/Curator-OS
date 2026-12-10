@@ -87,11 +87,16 @@ int main(void) {
                 if (fread(eh, 1, 16, chk) == 16 && memcmp(eh, "R565", 4) == 0) {
                     uint16_t ew = (uint16_t)eh[4] | ((uint16_t)eh[5] << 8);
                     uint16_t ehg = (uint16_t)eh[6] | ((uint16_t)eh[7] << 8);
+                    fseek(chk, 0, SEEK_END);
+                    long fsz = ftell(chk);
                     fclose(chk);
-                    printf("SKIP\t%s\t%u\t%u\t0000000000000000\n", dst, ew, ehg);
-                    continue;
+                    if (ew > 0 && ehg > 0 && fsz == (long)(16 + (size_t)ew * (size_t)ehg * 2)) {
+                        printf("SKIP\t%s\t%u\t%u\t0000000000000000\n", dst, ew, ehg);
+                        continue;
+                    }
+                } else {
+                    fclose(chk);
                 }
-                fclose(chk);
             }
         }
 
@@ -168,16 +173,24 @@ int main(void) {
         hdr[14] = (uint8_t)((crc >> 16) & 0xFFu);
         hdr[15] = (uint8_t)((crc >> 24) & 0xFFu);
 
-        FILE *wf = fopen(dst, "wb");
+        char tmp_dst[2048];
+        snprintf(tmp_dst, sizeof(tmp_dst), "%s.tmp", dst);
+        FILE *wf = fopen(tmp_dst, "wb");
         if (!wf) {
             free(out);
             printf("ERR\t%s\t0\t0\t0\n", dst);
             continue;
         }
-        fwrite(hdr, 1, 16, wf);
-        fwrite(out, 1, nbytes, wf);
+        size_t w1 = fwrite(hdr, 1, 16, wf);
+        size_t w2 = fwrite(out, 1, nbytes, wf);
+        int ok_w = (w1 == 16 && w2 == nbytes && fflush(wf) == 0);
         fclose(wf);
         free(out);
+        if (!ok_w || rename(tmp_dst, dst) != 0) {
+            remove(tmp_dst);
+            printf("ERR\t%s\t0\t0\t0\n", dst);
+            continue;
+        }
         printf("OK\t%s\t%d\t%d\t%016llx\n", dst, dw, dh, (unsigned long long)ahash);
     }
     return 0;

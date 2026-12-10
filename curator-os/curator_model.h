@@ -9,6 +9,7 @@
 #define CURATOR_MODEL_H
 
 #include <ctype.h>
+#include <dirent.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -131,6 +132,8 @@ static inline int gm_fav(int gi)           { return (gi >= 0 && gi < gm_count())
 static inline int gm_status(int gi)        { return (gi >= 0 && gi < gm_count()) ? (int)((g_cdb3.games[gi].user_flags >> 1) & 3u) : 0; }
 static inline int gm_prefer_orig(int gi)   { return (gi >= 0 && gi < gm_count()) ? ((g_cdb3.games[gi].user_flags & 8u) != 0) : 0; }
 static inline int gm_has_savestate(int gi) { return (gi >= 0 && gi < gm_count()) ? ((g_cdb3.games[gi].user_flags & 16u) != 0) : 0; }
+static inline int gm_hidden(int gi)        { return (gi >= 0 && gi < gm_count()) ? ((g_cdb3.games[gi].user_flags & 32u) != 0) : 0; }
+static inline int gm_in_shelf(int gi)      { return (gi >= 0 && gi < gm_count()) ? ((g_cdb3.games[gi].user_flags & 64u) != 0) : 0; }
 static inline uint32_t gm_recent_rank(int gi) { return (gi >= 0 && gi < gm_count()) ? g_cdb3.games[gi].recent_rank : 0; }
 static inline uint32_t gm_playtime(int gi)    { return (gi >= 0 && gi < gm_count()) ? g_cdb3.games[gi].playtime_sec : 0; }
 
@@ -152,6 +155,16 @@ static inline void gm_set_savestate(int gi, int v) {
     if (gi < 0 || gi >= gm_count()) return;
     if (v) g_cdb3.games[gi].user_flags |= 16u;
     else   g_cdb3.games[gi].user_flags &= (uint8_t)~16u;
+}
+static inline void gm_set_hidden(int gi, int v) {
+    if (gi < 0 || gi >= gm_count()) return;
+    if (v) g_cdb3.games[gi].user_flags |= 32u;
+    else   g_cdb3.games[gi].user_flags &= (uint8_t)~32u;
+}
+static inline void gm_set_in_shelf(int gi, int v) {
+    if (gi < 0 || gi >= gm_count()) return;
+    if (v) g_cdb3.games[gi].user_flags |= 64u;
+    else   g_cdb3.games[gi].user_flags &= (uint8_t)~64u;
 }
 
 /* Deterministic Pre-Baked .r565 Paths (O(1), ZERO dossier read required for list/grid browsing!) */
@@ -289,9 +302,9 @@ static void db_load_user_status(void) {
         fclose(f);
     }
 
-    /* Also seed from stock TreeFrogUI /mnt/sdcard/frogui/recents.txt if present */
+    /* Also seed from TreeFrogUI /mnt/sdcard/frogui/recent.txt if present */
     char rp[512];
-    snprintf(rp, sizeof(rp), "%s/frogui/recents.txt", SD_ROOT);
+    snprintf(rp, sizeof(rp), "%s/frogui/recent.txt", SD_ROOT);
     FILE *rf = fopen(rp, "r");
     if (rf) {
         char line[512];
@@ -323,27 +336,52 @@ static void db_load_user_status(void) {
     }
 }
 
-/* ---- Non-Blocking Art Blitting Helpers (ZERO I/O inside render_*()!) ---- */
+/* ---- Fast Non-Blocking Art Blitter (ZERO div in inner loop, 1:1 memcpy, 2px shadow strip!) ---- */
 static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResImgSlot *slot,
                                int x, int y, int w, int h, int with_shadow) {
     if (!slot || !slot->pixels || slot->w == 0 || slot->h == 0 || w <= 2 || h <= 2) return;
-    int dw = w, dh = (w * (int)slot->h) / (int)slot->w;
-    if (dh > h) { dh = h; dw = (h * (int)slot->w) / (int)slot->h; }
+    int sw = (int)slot->w, sh = (int)slot->h;
+    int dw = w, dh = (w * sh) / sw;
+    if (dh > h) { dh = h; dw = (h * sw) / sh; }
     if (dw < 1) dw = 1;
     if (dh < 1) dh = 1;
     int ox = x + (w - dw) / 2;
     int oy = y + (h - dh) / 2;
-    if (with_shadow && !P->is_hc)
-        fill_rounded(fb, ox + 2, oy + 3, dw, dh, 4, P->shadow, 70);
-    for (int py = 0; py < dh; py++) {
-        int dy = oy + py;
-        if (dy < 0 || dy >= C_H) continue;
-        int sy = (py * (int)slot->h) / dh;
-        for (int px = 0; px < dw; px++) {
-            int dx = ox + px;
-            if (dx < 0 || dx >= C_W) continue;
-            int sx = (px * (int)slot->w) / dw;
-            fb[dy * C_W + dx] = slot->pixels[sy * slot->w + sx];
+    if (with_shadow && !P->is_hc) {
+        fill_rect_alpha(fb, ox + 2, oy + dh, dw, 2, P->shadow, 70);
+        fill_rect_alpha(fb, ox + dw, oy + 2, 2, dh, P->shadow, 70);
+    }
+    const uint16_t *src = slot->pixels;
+    if (dw == sw && dh == sh) {
+        int x0 = ox < 0 ? -ox : 0;
+        int cw = dw - x0;
+        if (ox + x0 + cw > C_W) cw = C_W - (ox + x0);
+        if (cw > 0) {
+            for (int py = 0; py < dh; py++) {
+                int dy = oy + py;
+                if (dy < 0 || dy >= C_H) continue;
+                memcpy(&fb[dy * C_W + ox + x0], &src[py * sw + x0], (size_t)cw * sizeof(uint16_t));
+            }
+        }
+    } else {
+        uint32_t step_x = ((uint32_t)sw << 16) / (uint32_t)dw;
+        uint32_t step_y = ((uint32_t)sh << 16) / (uint32_t)dh;
+        uint32_t sy_fp = 0;
+        int x0 = ox < 0 ? -ox : 0;
+        int x1 = dw;
+        if (ox + x1 > C_W) x1 = C_W - ox;
+        uint32_t sx_start = (uint32_t)x0 * step_x;
+        for (int py = 0; py < dh; py++, sy_fp += step_y) {
+            int dy = oy + py;
+            if (dy < 0 || dy >= C_H) continue;
+            int sy = (int)(sy_fp >> 16);
+            if (sy >= sh) sy = sh - 1;
+            const uint16_t *srow = src + sy * sw;
+            uint16_t *drow = fb + dy * C_W + ox;
+            uint32_t sx_fp = sx_start;
+            for (int px = x0; px < x1; px++, sx_fp += step_x) {
+                drow[px] = srow[sx_fp >> 16];
+            }
         }
     }
     stroke_rounded(fb, ox, oy, dw, dh, 3, 1, P->is_hc ? P->border : P->separator);
@@ -500,10 +538,14 @@ static void journal_free(void) {
     g_journal_count = g_journal_cap = 0;
 }
 
-/* ---- Real Playtime Tracking & On-Demand Save-State Detection (v5.1) ---- */
-static uint32_t g_total_playtime_secs = 0;
-static int      g_total_played_games = 0;
-static char     g_hero_save_label[48] = {0};
+/* ---- Real Playtime Tracking, Weekly Recap & Personal Screenshots (v5.2) ---- */
+static uint32_t g_total_playtime_secs  = 0;
+static int      g_total_played_games   = 0;
+static uint32_t g_weekly_playtime_secs = 0;
+static int      g_weekly_sessions      = 0;
+static char     g_hero_save_label[48]  = {0};
+static char     g_user_shots[4][256];
+static int      g_user_shot_cnt        = 0;
 
 static void db_extract_stem(const char *path, char *out, size_t sz) {
     out[0] = '\0';
@@ -515,9 +557,102 @@ static void db_extract_stem(const char *path, char *out, size_t sz) {
     if (dot && dot > out) *dot = '\0';
 }
 
-/* On-demand save-state / SRAM probe for Home Hero & active Details game (ZERO calls in render_*!) */
+/* Scan user's own handheld screenshots on SD for this game (called ONCE on Details open, ZERO render I/O!) */
+static void gm_scan_user_screenshots(int gi) {
+    g_user_shot_cnt = 0;
+    if (gi < 0 || gi >= gm_count() || !gm_avail(gi)) return;
+    const Cdb3Dossier *d = cdb3_get_dossier(gi);
+    const char *rom = gm_active_rom_path(gi, d);
+    if (!rom || !*rom) return;
+    char stem[160];
+    db_extract_stem(rom, stem, sizeof(stem));
+    if (!stem[0]) return;
+    size_t slen = strlen(stem);
+    static const char *sdirs[3] = { "frogui/screenshots", "roms/save/screenshots", "cubegm/screenshots" };
+    for (int di = 0; di < 3 && g_user_shot_cnt < 4; di++) {
+        char dpath[512];
+        snprintf(dpath, sizeof(dpath), "%s/%s", SD_ROOT, sdirs[di]);
+        DIR *dp = opendir(dpath);
+        if (!dp) continue;
+        struct dirent *de;
+        while ((de = readdir(dp)) != NULL && g_user_shot_cnt < 4) {
+            if (de->d_name[0] == '.') continue;
+            if (strncasecmp(de->d_name, stem, slen) != 0) continue;
+            const char *ext = strrchr(de->d_name, '.');
+            if (!ext || (strcasecmp(ext, ".png") != 0 && strcasecmp(ext, ".jpg") != 0 && strcasecmp(ext, ".r565") != 0)) continue;
+            snprintf(g_user_shots[g_user_shot_cnt], sizeof(g_user_shots[0]), "%s/%s", dpath, de->d_name);
+            g_user_shot_cnt++;
+        }
+        closedir(dp);
+    }
+}
+
+/* ---- Cached Platform Counts & Cover Mosaics (O(1) on Library -> ZERO per-frame 49k scans!) ---- */
+static int g_plat_avail_cnt[MAX_PLATFORMS];
+static int g_plat_mosaic[MAX_PLATFORMS][2];
+static char g_hero_state_shot[256] = {0};
+
+static void db_rebuild_platform_cache(void) {
+    for (int p = 0; p < MAX_PLATFORMS; p++) {
+        g_plat_avail_cnt[p] = 0;
+        g_plat_mosaic[p][0] = g_plat_mosaic[p][1] = -1;
+    }
+    int n = gm_count();
+    for (int i = 0; i < n; i++) {
+        if (!gm_avail(i) || gm_hidden(i)) continue;
+        int p = gm_plat_idx(i);
+        if (p < 0 || p >= MAX_PLATFORMS) continue;
+        g_plat_avail_cnt[p]++;
+        if (gm_has_cover(i) && (gm_is_masterpiece(i) || gm_is_classic(i))) {
+            if (g_plat_mosaic[p][0] < 0) g_plat_mosaic[p][0] = i;
+            else if (g_plat_mosaic[p][1] < 0) g_plat_mosaic[p][1] = i;
+        }
+    }
+    for (int i = 0; i < n; i++) {
+        if (!gm_avail(i) || gm_hidden(i) || !gm_has_cover(i)) continue;
+        int p = gm_plat_idx(i);
+        if (p < 0 || p >= MAX_PLATFORMS) continue;
+        if (g_plat_mosaic[p][0] < 0) g_plat_mosaic[p][0] = i;
+        else if (g_plat_mosaic[p][1] < 0 && g_plat_mosaic[p][0] != i) g_plat_mosaic[p][1] = i;
+    }
+}
+
+/* Persist Hidden Games & User Custom Shelf (atomic write) */
+static void db_save_hidden_and_shelf(void) {
+    char p[512], tmp[520];
+    snprintf(p, sizeof(p), "%s/frogui/curator/user_shelves.tsv", SD_ROOT);
+    snprintf(tmp, sizeof(tmp), "%s.tmp", p);
+    FILE *f = fopen(tmp, "w");
+    if (!f) return;
+    int n = gm_count();
+    for (int i = 0; i < n; i++) {
+        if (gm_hidden(i) || gm_in_shelf(i))
+            fprintf(f, "%s\t%d\t%d\n", gm_id(i), gm_hidden(i), gm_in_shelf(i));
+    }
+    fflush(f); fsync(fileno(f)); fclose(f);
+    rename(tmp, p);
+}
+
+static void db_load_hidden_and_shelf(void) {
+    char p[512];
+    snprintf(p, sizeof(p), "%s/frogui/curator/user_shelves.tsv", SD_ROOT);
+    FILE *f = fopen(p, "r");
+    if (!f) return;
+    char line[160];
+    while (fgets(line, sizeof(line), f)) {
+        char id[96] = ""; int hid = 0, sh = 0;
+        if (sscanf(line, "%95[^\t]\t%d\t%d", id, &hid, &sh) >= 2) {
+            int gi = cdb3_find_id(id);
+            if (gi >= 0) { gm_set_hidden(gi, hid); gm_set_in_shelf(gi, sh); }
+        }
+    }
+    fclose(f);
+}
+
+/* On-demand save-state / SRAM + state-screenshot probe (checks cubegm/states, roms/save/states & cubegm/saves!) */
 static int gm_probe_save_state(int gi, char *out_label, size_t label_sz) {
     if (out_label && label_sz) out_label[0] = '\0';
+    g_hero_state_shot[0] = '\0';
     if (gi < 0 || gi >= gm_count() || !gm_avail(gi)) return 0;
     const Cdb3Dossier *d = cdb3_get_dossier(gi);
     const char *rom = gm_active_rom_path(gi, d);
@@ -526,11 +661,11 @@ static int gm_probe_save_state(int gi, char *out_label, size_t label_sz) {
     db_extract_stem(rom, stem, sizeof(stem));
     if (!stem[0]) return 0;
 
-    static const char *dirs[2] = { "cubegm/states", "cubegm/saves" };
+    static const char *dirs[3] = { "roms/save/states", "cubegm/states", "cubegm/saves" };
     static const char *exts[5] = { ".state", ".state.auto", ".state0", ".srm", ".sav" };
     time_t best_mt = 0;
     int found = 0;
-    for (int di = 0; di < 2 && !found; di++) {
+    for (int di = 0; di < 3 && !found; di++) {
         for (int ei = 0; ei < 5; ei++) {
             char cand[512];
             snprintf(cand, sizeof(cand), "%s/%s/%s%s", SD_ROOT, dirs[di], stem, exts[ei]);
@@ -538,6 +673,13 @@ static int gm_probe_save_state(int gi, char *out_label, size_t label_sz) {
             if (stat(cand, &st) == 0 && st.st_size > 0) {
                 found = 1;
                 best_mt = st.st_mtime;
+                /* Check for matching state screenshot (.state.png / .png) */
+                char shot[520];
+                snprintf(shot, sizeof(shot), "%s.png", cand);
+                struct stat sst;
+                if (stat(shot, &sst) == 0 && sst.st_size > 200) {
+                    snprintf(g_hero_state_shot, sizeof(g_hero_state_shot), "%s", shot);
+                }
                 break;
             }
         }
@@ -547,8 +689,7 @@ static int gm_probe_save_state(int gi, char *out_label, size_t label_sz) {
         if (best_mt >= 1577836800) {
             struct tm tmv;
             if (localtime_r(&best_mt, &tmv)) {
-                snprintf(out_label, label_sz,
-                         g_prefs.language == LANG_PT ? "Save: %02d/%02d %02d:%02d" : "Save: %02d/%02d %02d:%02d",
+                snprintf(out_label, label_sz, "Save: %02d/%02d %02d:%02d",
                          tmv.tm_mday, tmv.tm_mon + 1, tmv.tm_hour, tmv.tm_min);
                 return 1;
             }
@@ -562,6 +703,9 @@ static int gm_probe_save_state(int gi, char *out_label, size_t label_sz) {
 static void db_load_playtime(void) {
     g_total_playtime_secs = 0;
     g_total_played_games = 0;
+    g_weekly_playtime_secs = 0;
+    g_weekly_sessions = 0;
+    time_t now = time(NULL);
     char p[512];
     snprintf(p, sizeof(p), "%s/frogui/curator/playtime.tsv", SD_ROOT);
     FILE *f = fopen(p, "r");
@@ -575,6 +719,10 @@ static void db_load_playtime(void) {
         if (!rom_base[0] || secs == 0) continue;
         g_total_playtime_secs += (uint32_t)secs;
         g_total_played_games++;
+        if (now >= 1577836800 && last_ep >= 1577836800 && (time_t)last_ep <= now + 86400 && (now - (time_t)last_ep) <= 7 * 86400) {
+            g_weekly_playtime_secs += (uint32_t)secs;
+            g_weekly_sessions += (sess > 0 ? (int)sess : 1);
+        }
         /* Normalize stem for fast matching against game titles in resident index */
         char stem[192];
         db_extract_stem(rom_base, stem, sizeof(stem));
@@ -608,7 +756,9 @@ static void db_load_all(void) {
     }
     g_storage_ok = 1;
     db_load_user_status();
+    db_load_hidden_and_shelf();
     db_load_playtime();
+    db_rebuild_platform_cache();
 }
 
 #endif /* CURATOR_MODEL_H */

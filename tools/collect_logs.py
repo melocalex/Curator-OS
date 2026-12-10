@@ -15,18 +15,22 @@ from pathlib import Path
 
 RETENTION_SECS = 86400
 
-def collect_dir(d: Path, cutoff: float, include_all_top: bool = False) -> list[Path]:
+def collect_dir(d: Path, cutoff: float, include_all_top: bool = False, max_files: int = 36) -> list[Path]:
+    """Fake-RTC safe log collector: keeps newest files even when device clock differs from Mac clock!"""
     if not d.is_dir():
         return []
-    out = []
-    for p in sorted(d.iterdir(), key=lambda x: x.stat().st_mtime if x.is_file() else 0):
+    cands = []
+    for p in d.iterdir():
         if not p.is_file() or p.name.startswith("."):
             continue
         if not p.name.endswith(".log") and not p.name.endswith(".prev"):
             continue
-        if include_all_top or p.stat().st_mtime >= cutoff:
-            out.append(p)
-    return out
+        cands.append(p)
+    # Sort by filename descending (YYYYMMDD_HH), keep up to max_files regardless of host vs fake-RTC drift
+    cands.sort(key=lambda x: x.name, reverse=True)
+    if not include_all_top:
+        cands = cands[:max_files]
+    return list(reversed(cands))
 
 def main():
     ap = argparse.ArgumentParser(description="Collect last-24h Curator OS & R36HD hardware logs from SD card")
