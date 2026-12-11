@@ -617,7 +617,7 @@ def main() -> None:
             tdst = str(R565_SD / "thumb" / f"{gid_safe}.r565")
             cdst = str(R565_SD / "card" / f"{gid_safe}.r565")
             bake_jobs.append((g["active_cov_fs"], tdst, 48, 48))
-            bake_jobs.append((g["active_cov_fs"], cdst, 160, 150))
+            bake_jobs.append((g["active_cov_fs"], cdst, 184, 184))
             cov_thumb_dst[gi] = tdst
             cov_card_dst[gi] = cdst
         # Check optional hero banner

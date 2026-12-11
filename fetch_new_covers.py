@@ -153,7 +153,7 @@ def download_one(job: tuple[str, str, Path]) -> bool:
         tf.write(data)
         tmp = tf.name
     try:
-        subprocess.run(["sips", "-Z", "250", "-s", "format", "png", tmp, "--out", str(dst)],
+        subprocess.run(["sips", "-Z", "400", "-s", "format", "png", tmp, "--out", str(dst)],
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False)
         if not dst.is_file() or dst.stat().st_size < 100:
             dst.write_bytes(data)

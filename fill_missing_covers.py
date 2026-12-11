@@ -128,7 +128,7 @@ def resize_to_png250(raw_bytes: bytes, dst_png: Path) -> bool:
     tmp = TMP_DIR / f"tmp_{os.getpid()}_{abs(hash(str(dst_png))) % 999999}.img"
     tmp.write_bytes(raw_bytes)
     r = subprocess.run(
-        ["sips", "-s", "format", "png", "-Z", "250", str(tmp), "--out", str(dst_png)],
+        ["sips", "-s", "format", "png", "-Z", "400", str(tmp), "--out", str(dst_png)],
         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
     )
     tmp.unlink(missing_ok=True)

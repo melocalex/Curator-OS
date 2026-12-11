@@ -336,7 +336,14 @@ static void db_load_user_status(void) {
     }
 }
 
-/* ---- Fast Non-Blocking Art Blitter (ZERO div in inner loop, 1:1 memcpy, 2px shadow strip!) ---- */
+/* ---- Fast Filtered Art Blitter (ZERO floats, ZERO div in inner loop, 1:1 memcpy + packed-RGB565 bilinear/box!) ---- */
+static inline uint32_t r565_pack32(uint16_t c) {
+    return ((uint32_t)c | ((uint32_t)c << 16)) & 0x07E0F81Fu;
+}
+static inline uint16_t r565_unpack32(uint32_t p) {
+    return (uint16_t)(p | (p >> 16));
+}
+
 static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResImgSlot *slot,
                                int x, int y, int w, int h, int with_shadow) {
     if (!slot || !slot->pixels || slot->w == 0 || slot->h == 0 || w <= 2 || h <= 2) return;
@@ -363,7 +370,8 @@ static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResI
                 memcpy(&fb[dy * C_W + ox + x0], &src[py * sw + x0], (size_t)cw * sizeof(uint16_t));
             }
         }
-    } else {
+    } else if (slot->variant == RES_VAR_LIGHTBOX || sw < 2 || sh < 2) {
+        /* Crisp pixel-art nearest-neighbor for full-screen Lightbox screenshots */
         uint32_t step_x = ((uint32_t)sw << 16) / (uint32_t)dw;
         uint32_t step_y = ((uint32_t)sh << 16) / (uint32_t)dh;
         uint32_t sy_fp = 0;
@@ -381,6 +389,69 @@ static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResI
             uint32_t sx_fp = sx_start;
             for (int px = x0; px < x1; px++, sx_fp += step_x) {
                 drow[px] = srow[sx_fp >> 16];
+            }
+        }
+    } else {
+        /* Smooth integer-only RGB565 filtering for box covers & gallery thumbs (ZERO jagged text!) */
+        uint32_t step_x = ((uint32_t)sw << 16) / (uint32_t)dw;
+        uint32_t step_y = ((uint32_t)sh << 16) / (uint32_t)dh;
+        int x0 = ox < 0 ? -ox : 0;
+        int x1 = dw;
+        if (ox + x1 > C_W) x1 = C_W - ox;
+        int32_t max_sx = (sw - 1) << 16;
+        int32_t max_sy = (sh - 1) << 16;
+        int32_t sy_fp = (int32_t)(step_y >> 1) - 32768;
+        int32_t sx_start = (int32_t)((int64_t)x0 * (int64_t)step_x + (int64_t)(step_x >> 1) - 32768);
+
+        if (step_x > 131072u || step_y > 131072u) {
+            /* >2x downscale: 4-tap supersampled box average (eliminates dropped scanlines/aliasing) */
+            int32_t qx = (int32_t)(step_x >> 2);
+            int32_t qy = (int32_t)(step_y >> 2);
+            for (int py = 0; py < dh; py++, sy_fp += (int32_t)step_y) {
+                int dy = oy + py;
+                if (dy < 0 || dy >= C_H) continue;
+                int32_t ya = sy_fp - qy; if (ya < 0) ya = 0; else if (ya > max_sy) ya = max_sy;
+                int32_t yb = sy_fp + qy; if (yb < 0) yb = 0; else if (yb > max_sy) yb = max_sy;
+                const uint16_t *r0 = src + (ya >> 16) * sw;
+                const uint16_t *r1 = src + (yb >> 16) * sw;
+                uint16_t *drow = fb + dy * C_W + ox;
+                int32_t sx_fp = sx_start;
+                for (int px = x0; px < x1; px++, sx_fp += (int32_t)step_x) {
+                    int32_t xa = sx_fp - qx; if (xa < 0) xa = 0; else if (xa > max_sx) xa = max_sx;
+                    int32_t xb = sx_fp + qx; if (xb < 0) xb = 0; else if (xb > max_sx) xb = max_sx;
+                    int ix0 = xa >> 16, ix1 = xb >> 16;
+                    uint32_t sum = r565_pack32(r0[ix0]) + r565_pack32(r0[ix1])
+                                 + r565_pack32(r1[ix0]) + r565_pack32(r1[ix1]) + 0x00401002u;
+                    drow[px] = r565_unpack32((sum >> 2) & 0x07E0F81Fu);
+                }
+            }
+        } else {
+            /* 0.5x..2x+ scale: pixel-center aligned 4-tap bilinear RGB565 (zero overflow, zero floats!) */
+            for (int py = 0; py < dh; py++, sy_fp += (int32_t)step_y) {
+                int dy = oy + py;
+                if (dy < 0 || dy >= C_H) continue;
+                int32_t cy = sy_fp;
+                if (cy < 0) cy = 0; else if (cy > max_sy) cy = max_sy;
+                int iy0 = cy >> 16;
+                int iy1 = (iy0 + 1 < sh) ? (iy0 + 1) : iy0;
+                uint32_t wy = (uint32_t)((cy >> 11) & 31);
+                uint32_t iy = 32u - wy;
+                const uint16_t *r0 = src + iy0 * sw;
+                const uint16_t *r1 = src + iy1 * sw;
+                uint16_t *drow = fb + dy * C_W + ox;
+                int32_t sx_fp = sx_start;
+                for (int px = x0; px < x1; px++, sx_fp += (int32_t)step_x) {
+                    int32_t cx = sx_fp;
+                    if (cx < 0) cx = 0; else if (cx > max_sx) cx = max_sx;
+                    int ix0 = cx >> 16;
+                    int ix1 = (ix0 + 1 < sw) ? (ix0 + 1) : ix0;
+                    uint32_t wx = (uint32_t)((cx >> 11) & 31);
+                    uint32_t ix = 32u - wx;
+                    uint32_t top = ((r565_pack32(r0[ix0]) * ix + r565_pack32(r0[ix1]) * wx + 0x02008010u) >> 5) & 0x07E0F81Fu;
+                    uint32_t bot = ((r565_pack32(r1[ix0]) * ix + r565_pack32(r1[ix1]) * wx + 0x02008010u) >> 5) & 0x07E0F81Fu;
+                    uint32_t res = ((top * iy + bot * wy + 0x02008010u) >> 5) & 0x07E0F81Fu;
+                    drow[px] = r565_unpack32(res);
+                }
             }
         }
     }
