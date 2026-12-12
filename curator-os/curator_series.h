@@ -37,8 +37,14 @@ typedef enum {
     SCENE_NEON_CITY,    /* 90s Midnight Skyscrapers + Pulsing Neon Windows + Headlights (SoR / Beat'em) */
     SCENE_STARFIGHTER,  /* Animated Starfighter / Arwing Firing Lasers Across Scrolling Stars (Contra/StarFox/Shmup) */
     SCENE_HIGHWAY,      /* Animated Perspective Night Highway + Sports Car Taillights (Top Gear / F-Zero / Racing) */
-    SCENE_STAR_DREAM,   /* Floating Animated Warp Star + Pastel Clouds + Sparkles (Kirby / Disney / Platformers) */
-    SCENE_TACTICS       /* Royal Crest Shield + Glowing Isometric Tactical Grid (Fire Emblem / Shining / Wars) */
+    SCENE_STAR_DREAM,   /* Floating 5-Point Golden Warp Star + Layered Clouds + Sparkles (Kirby/Disney/Cartoon) */
+    SCENE_TACTICS,      /* Royal Crest Shield + Glowing Isometric Tactical Grid (Fire Emblem/Shining/Wars) */
+    SCENE_NINJA,        /* Moonlit Japanese Pagoda + Streaking Spinning Silver Shurikens (Shinobi/Ninja) */
+    SCENE_MANA_TREE,    /* Radiant Ancient Mana Tree + Rising Luminous Spirit Orbs (Mana/Fantasy) */
+    SCENE_MIRACLE,      /* Miracle World Floating Blocks + Golden Crown + Emerald Hills (Alex Kidd) */
+    SCENE_ARENA,        /* Sweeping Stadium Floodlights + Pitch/Ring Lines (Soccer/WWF/Sports) */
+    SCENE_BOMBER,       /* Brick Maze Grid + Ticking Pixel Bomb + Sparkling Fuse (Bomberman/Maze) */
+    SCENE_SCIFI_RADAR   /* Glowing Green Motion-Tracker Radar Sweep + Pulsing Blips (Alien/Sci-Fi) */
 } SeriesSceneKind;
 
 typedef struct {
@@ -243,7 +249,7 @@ static const SeriesTheme g_series_themes[] = {
     { "Mana", NULL, "Mana Series", "Série Mana",
       "Lush real-time action-RPGs blooming with color, co-op magic, and unforgettable music.",
       "RPGs de ação em tempo real cheios de cor, magia cooperativa e trilhas inesquecíveis.",
-      "Mana Tree", "Árvore de Mana", SCENE_ZELDA,
+      "Mana Tree", "Árvore de Mana", SCENE_MANA_TREE,
       RGB565(12,24,18), RGB565(20,38,30), RGB565(32,58,46), RGB565(242,250,244), RGB565(182,212,196),
       RGB565(112,222,164), RGB565(12,28,20), RGB565(255,216,104), RGB565(54,98,78), 1 },
     /* 28. Teenage Mutant Ninja Turtles */
@@ -278,7 +284,7 @@ static const SeriesTheme g_series_themes[] = {
     { "Shinobi", NULL, "Shinobi", "Shinobi",
       "Joe Musashi's razor-sharp shuriken action, ninjutsu, and Yuzo Koshiro beats.",
       "Shurikens precisos, ninjutsu e a elegância ninja de Joe Musashi na Sega.",
-      "Moonlit Ninja", "Ninja ao Luar", SCENE_CASTLE,
+      "Moonlit Ninja", "Ninja ao Luar", SCENE_NINJA,
       RGB565(12,14,22), RGB565(20,24,38), RGB565(34,40,60), RGB565(242,244,250), RGB565(184,192,214),
       RGB565(228,74,82), RGB565(255,255,255), RGB565(255,216,104), RGB565(64,74,108), 1 },
     /* 33. Wonder Boy / Monster World */
@@ -292,14 +298,14 @@ static const SeriesTheme g_series_themes[] = {
     { "Alex Kidd", NULL, "Alex Kidd", "Alex Kidd",
       "Sega's original 8-bit mascot built right into classic Master System consoles.",
       "O primeiro mascote da Sega gravado na memória de tantos Master Systems brasileiros.",
-      "Miracle World", "Mundo dos Milagres", SCENE_MARIO,
+      "Miracle World", "Mundo dos Milagres", SCENE_MIRACLE,
       RGB565(22,14,14), RGB565(36,22,22), RGB565(56,34,34), RGB565(252,244,242), RGB565(216,192,188),
       RGB565(240,86,74), RGB565(255,255,255), RGB565(255,214,84), RGB565(102,58,58), 1 },
     /* 35. Bomberman */
     { "Bomberman", NULL, "Bomberman", "Bomberman",
       "Explosive maze strategy and frantic multiplayer chaos across every retro system.",
       "Estratégia explosiva em labirintos e partidas multiplayer inesquecíveis.",
-      "Blast Arena", "Arena Explosiva", SCENE_STAR_DREAM,
+      "Blast Arena", "Arena Explosiva", SCENE_BOMBER,
       RGB565(14,18,30), RGB565(24,30,50), RGB565(38,48,78), RGB565(244,248,254), RGB565(186,198,224),
       RGB565(252,186,62), RGB565(24,16,6), RGB565(112,216,255), RGB565(64,82,126), 1 },
     /* 36. Ghosts 'n Goblins */
@@ -397,7 +403,7 @@ static const SeriesTheme g_series_themes[] = {
     { "Soccer", "FIFA", "Retro Soccer & Allejo", "Futebol Retrô e Allejo",
       "From Konami's legendary 'Allejo' in ISS Deluxe to 16-bit weekend tournaments.",
       "Do lendário 'Allejo' de ISS Deluxe aos campeonatos de sofá nos anos 90.",
-      "Pitch Emerald", "Gramado Clássico", SCENE_MARIO,
+      "Pitch Emerald", "Gramado Clássico", SCENE_ARENA,
       RGB565(10,22,16), RGB565(18,36,26), RGB565(28,56,40), RGB565(242,250,244), RGB565(182,212,192),
       RGB565(108,218,136), RGB565(10,28,14), RGB565(255,218,86), RGB565(52,96,70), 1 },
     /* 50. Star Wars */
@@ -453,6 +459,124 @@ static const SeriesTheme g_series_themes[] = {
 
 #define SERIES_THEME_COUNT ((int)(sizeof(g_series_themes) / sizeof(g_series_themes[0])))
 
+/* Genre-aware fallback themes (key[0] == '*' tells UI to display the real franchise name!)
+ * Guarantees ZERO blank banners across all 96 Discover Series! */
+static const SeriesTheme g_series_fallbacks[] = {
+    /* 0: Sci-Fi / Alien / Space / Cyber */
+    { "*scifi", NULL, "Sci-Fi Classic", "Clássico Sci-Fi",
+      "Motion trackers, deep-space corridors, and high-tension retro sci-fi action.",
+      "Sensores de movimento, corredores espaciais e tensão sci-fi dos 8 e 16 bits.",
+      "Deep Space Radar", "Radar Espacial", SCENE_SCIFI_RADAR,
+      RGB565(8,18,16), RGB565(14,30,26), RGB565(24,48,40), RGB565(234,250,244), RGB565(168,210,196),
+      RGB565(72,232,148), RGB565(8,24,16), RGB565(255,218,88), RGB565(42,88,72), 1 },
+    /* 1: Racing / MicroMachines / Rally / Motorsport */
+    { "*racing", NULL, "Arcade Racing", "Corrida Arcade",
+      "High-speed laps, split-screen rivalries, and pure arcade asphalt thrills.",
+      "Voltas em alta velocidade, disputas em tela dividida e pura adrenalina arcade.",
+      "Turbo Asphalt", "Asfalto Turbo", SCENE_HIGHWAY,
+      RGB565(14,12,24), RGB565(24,22,42), RGB565(38,34,66), RGB565(246,246,252), RGB565(188,192,218),
+      RGB565(244,104,58), RGB565(255,255,255), RGB565(255,218,86), RGB565(78,72,118), 1 },
+    /* 2: Sports / Wrestling / WWF / NBA / NFL / NHL */
+    { "*sports", NULL, "Stadium Arena", "Arena de Esportes",
+      "Under the bright arena lights — classic couch rivalries and arcade showdowns.",
+      "Sob os holofotes da arena — rivalidades clássicas de sofá e espetáculo arcade.",
+      "Arena Spotlight", "Holofotes da Arena", SCENE_ARENA,
+      RGB565(12,18,26), RGB565(20,30,44), RGB565(32,48,70), RGB565(244,248,252), RGB565(184,202,222),
+      RGB565(96,214,164), RGB565(10,24,18), RGB565(255,214,88), RGB565(56,84,116), 1 },
+    /* 3: Fighting / Martial Arts / Beat'em */
+    { "*fight", NULL, "Arcade Combat", "Combate Arcade",
+      "Special moves, street rivalries, and explosive 90s arcade energy.",
+      "Golpes especiais, rivalidades de rua e pura energia dos fliperamas anos 90.",
+      "Arcade Ring", "Ringue Arcade", SCENE_HADOUKEN,
+      RGB565(22,12,16), RGB565(36,20,26), RGB565(56,30,38), RGB565(250,244,246), RGB565(212,188,196),
+      RGB565(238,88,68), RGB565(255,255,255), RGB565(255,216,92), RGB565(102,52,64), 1 },
+    /* 4: RPG / Fantasy / Quest */
+    { "*rpg", NULL, "Fantasy Saga", "Saga de Fantasia",
+      "Sweeping quests, memorable parties, and richly woven worlds to explore.",
+      "Jornadas épicas, grupos inesquecíveis e mundos ricos para explorar sem pressa.",
+      "Arcane Lore", "Fantasia Clássica", SCENE_CRYSTAL,
+      RGB565(12,16,28), RGB565(20,28,48), RGB565(34,44,76), RGB565(244,246,252), RGB565(186,198,224),
+      RGB565(128,186,248), RGB565(12,18,32), RGB565(255,216,112), RGB565(62,80,126), 1 },
+    /* 5: Puzzle / Maze / Board */
+    { "*puzzle", NULL, "Arcade Puzzle", "Quebra-Cabeça",
+      "Sharp logic, fast reflexes, and addictive one-more-round classic loops.",
+      "Raciocínio rápido, reflexos afiados e partidas viciantes de 'só mais uma'.",
+      "Arcade Grid", "Grade Arcade", SCENE_BOMBER,
+      RGB565(14,18,28), RGB565(24,30,48), RGB565(38,48,74), RGB565(244,248,254), RGB565(186,200,224),
+      RGB565(248,192,64), RGB565(24,16,6), RGB565(112,218,248), RGB565(64,82,122), 1 },
+    /* 6: Shooter / Shmup / Action */
+    { "*shmup", NULL, "Star Action", "Ação Estelar",
+      "Laser barrages, boss patterns, and pure arcade precision at 60 FPS.",
+      "Rajadas de laser, padrões de chefes e precisão pura dos fliperamas.",
+      "Arcade Starfield", "Ação Arcade", SCENE_STARFIGHTER,
+      RGB565(10,14,26), RGB565(18,24,44), RGB565(30,40,70), RGB565(242,246,254), RGB565(182,196,224),
+      RGB565(96,198,255), RGB565(10,18,32), RGB565(255,196,76), RGB565(58,76,120), 1 },
+    /* 7: Cartoon / Comedy / Movie / Family / Platformer */
+    { "*cartoon", NULL, "Retro Adventure", "Aventura Retrô",
+      "Colorful stages, expressive animation, and nostalgic Saturday-morning charm.",
+      "Fases coloridas, animação expressiva e nostalgia pura das tardes de videogame.",
+      "Retro Spotlight", "Clássico Retrô", SCENE_STAR_DREAM,
+      RGB565(20,14,24), RGB565(34,24,42), RGB565(54,38,66), RGB565(250,244,252), RGB565(212,192,220),
+      RGB565(244,158,68), RGB565(24,14,6), RGB565(255,222,96), RGB565(96,66,112), 1 },
+    /* 8: Urban / Movie Action / Crime / Comic */
+    { "*urban", NULL, "Midnight Streets", "Ruas de Neon",
+      "Neon rooftops, action set-pieces, and unmistakable 90s console atmosphere.",
+      "Telhados em neon, cenas de ação e a atmosfera inconfundível dos anos 90.",
+      "Neon Skyline", "Horizonte Neon", SCENE_NEON_CITY,
+      RGB565(14,12,24), RGB565(24,20,42), RGB565(38,32,66), RGB565(246,244,254), RGB565(194,186,220),
+      RGB565(234,92,148), RGB565(255,255,255), RGB565(255,214,96), RGB565(80,58,118), 1 },
+    /* 9: Strategy / Tactics / War */
+    { "*tactics", NULL, "Tactical Command", "Comando Tático",
+      "Careful positioning, turn-by-turn command, and strategic retro mastery.",
+      "Posicionamento inteligente, comando por turnos e estratégia clássica.",
+      "Command Grid", "Grade Tática", SCENE_TACTICS,
+      RGB565(14,16,24), RGB565(24,28,42), RGB565(40,44,66), RGB565(244,246,250), RGB565(188,194,214),
+      RGB565(112,215,199), RGB565(12,26,24), RGB565(255,212,102), RGB565(68,78,110), 1 },
+};
+
+static const SeriesTheme *series_fallback_theme(const char *series_name, const char *genre_hint) {
+    const char *s = series_name ? series_name : "";
+    const char *g = genre_hint  ? genre_hint  : "";
+    if (strcasestr(s, "Alien") || strcasestr(s, "Predator") || strcasestr(s, "Terminator") ||
+        strcasestr(s, "RoboCop") || strcasestr(s, "Star Trek") || strcasestr(s, "Doom") ||
+        strcasestr(s, "Turrican") || strcasestr(s, "Space"))
+        return &g_series_fallbacks[0];
+    if (strcasestr(s, "Micro") || strcasestr(s, "Race") || strcasestr(s, "Racing") ||
+        strcasestr(s, "Moto") || strcasestr(s, "Rally") || strcasestr(s, "Formula") ||
+        strcasestr(s, "Drift") || strcasestr(s, "NASCAR") || strcasestr(s, "Lotus") ||
+        strcasestr(g, "Racing") || strcasestr(g, "Driving"))
+        return &g_series_fallbacks[1];
+    if (strcasestr(s, "WWF") || strcasestr(s, "WCW") || strcasestr(s, "WWE") || strcasestr(s, "Wrestl") ||
+        strcasestr(s, "NBA") || strcasestr(s, "NFL") || strcasestr(s, "NHL") || strcasestr(s, "MLB") ||
+        strcasestr(s, "Madden") || strcasestr(s, "Golf") || strcasestr(s, "Tennis") || strcasestr(s, "Box") ||
+        strcasestr(s, "Baseball") || strcasestr(s, "Hockey") || strcasestr(g, "Sport"))
+        return &g_series_fallbacks[2];
+    if (strcasestr(s, "Fight") || strcasestr(s, "Samurai") || strcasestr(s, "Virtua") ||
+        strcasestr(s, "Killer") || strcasestr(s, "Primal") || strcasestr(s, "Art of") ||
+        strcasestr(g, "Fight"))
+        return &g_series_fallbacks[3];
+    if (strcasestr(s, "Dragon") || strcasestr(s, "Quest") || strcasestr(s, "Fantasy") ||
+        strcasestr(s, "Tales") || strcasestr(s, "Sword") || strcasestr(s, "Legend") ||
+        strcasestr(s, "Wizard") || strcasestr(s, "Soul") || strcasestr(g, "RPG") || strcasestr(g, "Role"))
+        return &g_series_fallbacks[4];
+    if (strcasestr(s, "Puzzle") || strcasestr(s, "Columns") || strcasestr(s, "Bubble") ||
+        strcasestr(s, "Arkanoid") || strcasestr(s, "Lemmings") || strcasestr(s, "Lode") ||
+        strcasestr(s, "Monopoly") || strcasestr(s, "Chess") || strcasestr(g, "Puzzle"))
+        return &g_series_fallbacks[5];
+    if (strcasestr(s, "Strike") || strcasestr(s, "Thunder") || strcasestr(s, "Wing") ||
+        strcasestr(s, "Galaga") || strcasestr(s, "194") || strcasestr(s, "Darius") ||
+        strcasestr(s, "Aero") || strcasestr(s, "Shoot") || strcasestr(g, "Shoot"))
+        return &g_series_fallbacks[6];
+    if (strcasestr(s, "Strategy") || strcasestr(s, "SimCity") || strcasestr(s, "Ogre") ||
+        strcasestr(s, "War") || strcasestr(g, "Strategy") || strcasestr(g, "Tactic"))
+        return &g_series_fallbacks[9];
+    if (strcasestr(s, "Judge") || strcasestr(s, "Lethal") || strcasestr(s, "Die Hard") ||
+        strcasestr(s, "Shadow") || strcasestr(s, "James Bond") || strcasestr(s, "007") ||
+        strcasestr(s, "Punisher") || strcasestr(g, "Beat"))
+        return &g_series_fallbacks[8];
+    return &g_series_fallbacks[7];
+}
+
 static const SeriesTheme *series_find_theme(const char *series_name) {
     if (!series_name || !*series_name) return NULL;
     for (int i = 0; i < SERIES_THEME_COUNT; i++) {
@@ -500,7 +624,14 @@ static void format_card_title(const char *full_title, const char *series_hint,
         snprintf(short_out, ssz, "%s", sep + sep_len);
         return;
     }
-    if (eyebrow_out && esz && series_hint && *series_hint) snprintf(eyebrow_out, esz, "%s", series_hint);
+    if (eyebrow_out && esz && series_hint && *series_hint) {
+        size_t sl = strlen(series_hint);
+        /* Avoid repeating the game title as its own eyebrow (e.g. "Chrono Trigger" / "Chrono Trigger") */
+        if (strcasecmp(series_hint, full_title) != 0 &&
+            !(sl >= 5 && strncasecmp(series_hint, full_title, sl) == 0 && strlen(full_title) <= sl + 3)) {
+            snprintf(eyebrow_out, esz, "%s", series_hint);
+        }
+    }
     snprintf(short_out, ssz, "%s", full_title);
 }
 
@@ -1214,16 +1345,194 @@ static void series_draw_backdrop(uint16_t *fb, const CuratorPalette *P,
             icon_star(fb, cx - 6, cy - 8, st->on_accent, 1);
             break;
         }
+        case SCENE_NINJA: {
+            /* Moonlit Japanese Pagoda Silhouette + Spinning Silver Shurikens! (Shinobi) */
+            sdraw_circle_a(fb, 566, y0 + 36, 26, RGB565(242, 244, 224), 215, y0, y1);
+            sdraw_circle_a(fb, 566, y0 + 36, 36, st->accent, 36, y0, y1);
+            /* Tiered pagoda silhouette */
+            int px = 508;
+            sdraw_rect_clip(fb, px - 24, y1 - 24, 48, 24, RGB565(14, 16, 26), 245, y0, y1);
+            sdraw_rect_clip(fb, px - 34, y1 - 28, 68, 5,  RGB565(18, 20, 32), 250, y0, y1);
+            sdraw_rect_clip(fb, px - 18, y1 - 46, 36, 18, RGB565(14, 16, 26), 245, y0, y1);
+            sdraw_rect_clip(fb, px - 28, y1 - 50, 56, 5,  RGB565(18, 20, 32), 250, y0, y1);
+            sdraw_rect_clip(fb, px - 12, y1 - 66, 24, 16, RGB565(14, 16, 26), 245, y0, y1);
+            sdraw_rect_clip(fb, px - 20, y1 - 70, 40, 5,  RGB565(18, 20, 32), 250, y0, y1);
+            sdraw_rect_clip(fb, px - 2,  y1 - 82, 4,  12, st->accent, 230, y0, y1);
+            /* Two streaking spinning silver shurikens */
+            for (int k = 0; k < 2; k++) {
+                int sx = 370 + (int)((t * 6 + k * 125) % 245);
+                int sy = y0 + 30 + k * 34;
+                int spin = (int)((t / 3) % 2);
+                sdraw_rect_clip(fb, sx - 18, sy, 14, 2, st->accent, 110, y0, y1);
+                if (spin == 0) {
+                    sdraw_rect_clip(fb, sx - 6, sy - 1, 13, 3, RGB565(228, 234, 246), 255, y0, y1);
+                    sdraw_rect_clip(fb, sx - 1, sy - 6, 3, 13, RGB565(228, 234, 246), 255, y0, y1);
+                } else {
+                    for (int d = -4; d <= 4; d++) {
+                        sdraw_rect_clip(fb, sx + d, sy + d, 2, 2, RGB565(228, 234, 246), 255, y0, y1);
+                        sdraw_rect_clip(fb, sx + d, sy - d, 2, 2, RGB565(228, 234, 246), 255, y0, y1);
+                    }
+                }
+                sdraw_rect_clip(fb, sx - 1, sy - 1, 3, 3, RGB565(32, 36, 48), 255, y0, y1);
+            }
+            break;
+        }
+        case SCENE_MANA_TREE: {
+            /* Radiant Ancient Mana Tree Canopy + Rising Spirit Orbs! (Mana Series) */
+            int tx = 532;
+            sdraw_circle_a(fb, tx, y0 + 42, 54, st->accent, 42, y0, y1);
+            /* Trunk & roots */
+            sdraw_rect_clip(fb, tx - 10, y0 + 52, 20, h - 52, RGB565(58, 42, 30), 245, y0, y1);
+            sdraw_rect_clip(fb, tx - 22, y1 - 12, 44, 12, RGB565(46, 34, 24), 240, y0, y1);
+            /* Lush layered emerald canopy */
+            sdraw_circle_a(fb, tx,      y0 + 38, 34, RGB565(32, 118, 72), 235, y0, y1);
+            sdraw_circle_a(fb, tx - 26, y0 + 48, 24, RGB565(42, 138, 84), 230, y0, y1);
+            sdraw_circle_a(fb, tx + 26, y0 + 48, 24, RGB565(42, 138, 84), 230, y0, y1);
+            sdraw_circle_a(fb, tx,      y0 + 30, 22, RGB565(82, 186, 118), 190, y0, y1);
+            /* Floating golden/cyan Mana spirit orbs */
+            for (int i = 0; i < 12; i++) {
+                int ox = 390 + ((i * 29) % 230) + (int)(5.0f * sinf((float)t * 0.06f + (float)i));
+                int oy = y1 - 8 - (int)((t + i * 17) % (h - 16));
+                uint16_t oc = (i % 2 == 0) ? RGB565(255, 228, 112) : RGB565(132, 248, 212);
+                sdraw_circle_a(fb, ox, oy, 3, oc, 210, y0, y1);
+            }
+            break;
+        }
+        case SCENE_MIRACLE: {
+            /* Miracle World Hills + Floating Stone Blocks + Golden Crown! (Alex Kidd) */
+            sdraw_circle_a(fb, 468, y1 + 14, 52, RGB565(36, 108, 64), 205, y0, y1);
+            sdraw_circle_a(fb, 566, y1 + 20, 62, RGB565(28, 88, 56), 215, y0, y1);
+            /* Classic star/skull floating stone blocks */
+            int bob = (int)(3.0f * sinf((float)t * 0.1f));
+            for (int b = 0; b < 3; b++) {
+                int bx = 424 + b * 46;
+                int by = y0 + 48 + (b == 1 ? bob : -bob);
+                sdraw_rect_clip(fb, bx, by, 24, 24, RGB565(214, 146, 72), 245, y0, y1);
+                sdraw_rect_clip(fb, bx + 2, by + 2, 20, 20, RGB565(242, 188, 96), 245, y0, y1);
+                icon_star(fb, bx + 6, by + 6, RGB565(224, 54, 54), 1);
+            }
+            /* Floating golden crown on right */
+            int cx = 576, cy = y0 + 36 + bob;
+            sdraw_rect_clip(fb, cx - 14, cy + 6, 28, 8, RGB565(252, 208, 62), 255, y0, y1);
+            sdraw_rect_clip(fb, cx - 14, cy - 2, 6, 8, RGB565(252, 208, 62), 255, y0, y1);
+            sdraw_rect_clip(fb, cx - 3,  cy - 6, 6, 12, RGB565(252, 208, 62), 255, y0, y1);
+            sdraw_rect_clip(fb, cx + 8,  cy - 2, 6, 8, RGB565(252, 208, 62), 255, y0, y1);
+            sdraw_rect_clip(fb, cx - 2,  cy + 8, 4, 4, RGB565(234, 56, 68), 255, y0, y1);
+            break;
+        }
+        case SCENE_ARENA: {
+            /* Sweeping Stadium Floodlights + Pitch / Ring Stripes! (Soccer / WWF / Sports) */
+            for (int s = 0; s < 6; s++) {
+                int sy = y0 + 56 + s * 11;
+                sdraw_rect_clip(fb, 340, sy, 300, 5, (s % 2 == 0) ? st->accent : st->raised, 58, y0, y1);
+            }
+            /* Twin animated sweeping spotlight beams from upper corners */
+            int sway = (int)(36.0f * sinf((float)t * 0.05f));
+            for (int dy = 0; dy < h; dy += 2) {
+                int x1 = 440 + (dy * (40 + sway)) / h;
+                int x2 = 595 - (dy * (45 - sway)) / h;
+                int w1 = 10 + (dy * 34) / h;
+                sdraw_rect_clip(fb, x1 - w1 / 2, y0 + dy, w1, 2, RGB565(255, 246, 200), 34, y0, y1);
+                sdraw_rect_clip(fb, x2 - w1 / 2, y0 + dy, w1, 2, st->accent, 34, y0, y1);
+            }
+            /* Floodlight towers */
+            sdraw_rect_clip(fb, 428, y0 + 8, 24, 10, RGB565(250, 250, 236), 240, y0, y1);
+            sdraw_rect_clip(fb, 584, y0 + 8, 24, 10, RGB565(250, 250, 236), 240, y0, y1);
+            /* Bouncing arena ball / emblem */
+            int bx = 516 + (int)(26.0f * sinf((float)t * 0.08f));
+            int by = y1 - 24 - (int)(16.0f * fabsf(sinf((float)t * 0.12f)));
+            sdraw_circle_a(fb, bx, by, 12, RGB565(246, 248, 252), 245, y0, y1);
+            sdraw_circle_a(fb, bx - 3, by - 3, 4, RGB565(34, 40, 52), 220, y0, y1);
+            sdraw_circle_a(fb, bx + 5, by + 3, 3, RGB565(34, 40, 52), 220, y0, y1);
+            break;
+        }
+        case SCENE_BOMBER: {
+            /* Brick Maze Grid + Ticking Pixel Bomb with Sparkling Fuse! (Bomberman / Maze) */
+            for (int r = 0; r < 3; r++) {
+                for (int c = 0; c < 6; c++) {
+                    if ((r + c) % 2 == 0) {
+                        int bx = 382 + c * 42, by = y0 + 18 + r * 32;
+                        sdraw_rect_clip(fb, bx, by, 26, 22, st->raised, 195, y0, y1);
+                        sdraw_rect_clip(fb, bx, by, 26, 3, st->border, 180, y0, y1);
+                    }
+                }
+            }
+            int pulse = ((t / 8) % 2 == 0) ? 2 : 0;
+            int bx = 534, by = y0 + 66;
+            sdraw_circle_a(fb, bx, by, 22 + pulse, st->accent, 52, y0, y1);
+            sdraw_circle_a(fb, bx, by, 18 + pulse, RGB565(28, 34, 48), 255, y0, y1);
+            sdraw_circle_a(fb, bx - 6, by - 6, 4, RGB565(132, 152, 196), 210, y0, y1);
+            sdraw_rect_clip(fb, bx - 5, by - 23, 10, 6, RGB565(96, 108, 134), 255, y0, y1);
+            /* Fuse + animated spark */
+            sdraw_rect_clip(fb, bx, by - 32, 3, 10, RGB565(214, 178, 120), 255, y0, y1);
+            sdraw_rect_clip(fb, bx + 2, by - 34, 8, 3, RGB565(214, 178, 120), 255, y0, y1);
+            sdraw_circle_a(fb, bx + 11, by - 33, 5 + pulse, RGB565(255, 196, 56), 245, y0, y1);
+            sdraw_circle_a(fb, bx + 11, by - 33, 3, RGB565(255, 250, 210), 255, y0, y1);
+            break;
+        }
+        case SCENE_SCIFI_RADAR: {
+            /* Glowing Green Motion-Tracker Radar Sweep + Pulsing Blips! (Alien / Sci-Fi) */
+            int rx = 534, ry = y0 + 60;
+            for (int rad = 16; rad <= 48; rad += 16) {
+                for (int a = 0; a < 36; a++) {
+                    float ang = (float)a * 0.1745f;
+                    int px = rx + (int)((float)rad * cosf(ang));
+                    int py = ry + (int)((float)rad * sinf(ang));
+                    sdraw_rect_clip(fb, px, py, 2, 2, st->accent, 130, y0, y1);
+                }
+            }
+            sdraw_rect_clip(fb, rx - 50, ry, 100, 1, st->accent, 85, y0, y1);
+            sdraw_rect_clip(fb, rx, ry - 50, 1, 100, st->accent, 85, y0, y1);
+            /* Rotating radar sweep beam */
+            float swa = (float)t * 0.08f;
+            for (int r = 4; r <= 48; r += 3) {
+                int px = rx + (int)((float)r * cosf(swa));
+                int py = ry + (int)((float)r * sinf(swa));
+                sdraw_rect_clip(fb, px, py, 3, 3, RGB565(132, 255, 186), 220, y0, y1);
+            }
+            /* Pulsing alien blips */
+            uint8_t ba = (uint8_t)(130 + (int)(110.0f * fabsf(sinf((float)t * 0.14f))));
+            sdraw_circle_a(fb, rx - 22, ry - 16, 3, RGB565(255, 92, 84), ba, y0, y1);
+            sdraw_circle_a(fb, rx + 26, ry + 12, 3, RGB565(255, 214, 86), ba, y0, y1);
+            sdraw_circle_a(fb, rx + 10, ry - 28, 2, RGB565(132, 255, 186), 220, y0, y1);
+            break;
+        }
         default: { /* SCENE_STAR_DREAM */
-            /* Floating Animated Golden Warp Star + Pastel Clouds + Twinkling Sparkles! */
+            /* 5-Pointed Animated Golden Warp Star + Layered Pastel Clouds + Sparkles! (Kirby / Disney) */
+            /* Soft puffy layered clouds */
+            int cshift = (int)((t / 2) % 60);
+            for (int cl = 0; cl < 3; cl++) {
+                int cx = 390 + cl * 86 - (cshift / 2);
+                int cy = y1 - 16 - (cl % 2) * 14;
+                sdraw_circle_a(fb, cx,      cy, 16, RGB565(240, 232, 248), 58, y0, y1);
+                sdraw_circle_a(fb, cx + 14, cy - 4, 18, RGB565(240, 232, 248), 64, y0, y1);
+                sdraw_circle_a(fb, cx + 28, cy, 14, RGB565(240, 232, 248), 58, y0, y1);
+            }
             int wy = y0 + 48 + (int)(7.0f * sinf((float)t * 0.1f));
-            int wx = 532 + (int)(14.0f * cosf((float)t * 0.06f));
-            sdraw_circle_a(fb, wx, wy, 30, st->accent, 56, y0, y1);
-            sdraw_circle_a(fb, wx, wy, 15, RGB565(255, 224, 92), 245, y0, y1);
-            for (int i = 0; i < 8; i++) {
+            int wx = 532 + (int)(16.0f * cosf((float)t * 0.06f));
+            /* Star trail */
+            for (int k = 1; k <= 4; k++)
+                sdraw_circle_a(fb, wx - k * 14, wy + k * 3, 8 - k, RGB565(255, 212, 92), (uint8_t)(120 - k * 24), y0, y1);
+            /* Crisp pixel-art 5-point Warp Star */
+            sdraw_circle_a(fb, wx, wy, 28, st->accent, 52, y0, y1);
+            for (int dy = -20; dy <= 18; dy++) {
+                int hw = 0;
+                if (dy < -4) hw = ((dy + 20) * 6) / 16;
+                else if (dy <= 2) hw = 20 - (dy + 4) * 2;
+                else hw = 10 + ((dy - 2) * 5) / 16;
+                if (dy > 10) {
+                    int gap = (dy - 10) * 2;
+                    sdraw_rect_clip(fb, wx - hw, wy + dy, hw - gap, 1, RGB565(255, 222, 72), 255, y0, y1);
+                    sdraw_rect_clip(fb, wx + gap, wy + dy, hw - gap, 1, RGB565(255, 222, 72), 255, y0, y1);
+                } else {
+                    sdraw_rect_clip(fb, wx - hw, wy + dy, hw * 2 + 1, 1, RGB565(255, 222, 72), 255, y0, y1);
+                }
+            }
+            sdraw_circle_a(fb, wx, wy, 6, RGB565(255, 248, 196), 235, y0, y1);
+            for (int i = 0; i < 10; i++) {
                 int sx = 350 + ((i * 39 + (int)(t)) % 270);
-                int sy = y0 + 14 + ((i * 21) % (h - 22));
-                sdraw_circle_a(fb, sx, sy, 2, RGB565(255, 244, 180), 195, y0, y1);
+                int sy = y0 + 12 + ((i * 21) % (h - 22));
+                sdraw_circle_a(fb, sx, sy, 2, RGB565(255, 244, 180), 205, y0, y1);
             }
             break;
         }

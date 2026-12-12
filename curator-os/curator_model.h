@@ -512,16 +512,30 @@ static int draw_game_hero_banner(uint16_t *fb, const CuratorPalette *P, int gi, 
         int dy = y0 + py;
         if (dy < 0 || dy >= C_H) continue;
         int sy = (py * (int)slot->h) / h;
-        uint8_t fade = 0;
-        if (py > h / 3) {
-            int t = ((py - h / 3) * 255) / (h - h / 3);
+        /* Protective vertical fade into P->canvas so Details title & metadata pass high contrast
+         * in BOTH Day (bright scrim) and Night (dark scrim) themes over any screenshot! */
+        int base_fade = 0;
+        if (py > h / 5) {
+            int t = ((py - h / 5) * 255) / (h - h / 5);
             if (t > 255) t = 255;
-            fade = (uint8_t)((t * t) / 255);
+            /* Linear+quadratic blend gives >= 82% canvas protection across the title/meta band */
+            base_fade = (t * 110 + (t * t * 145) / 255) / 255;
+            if (base_fade > 255) base_fade = 255;
         }
+        uint16_t *dst_row = fb + dy * C_W;
+        const uint16_t *src_row = slot->pixels + sy * slot->w;
+        int sw = (int)slot->w;
         for (int px = 0; px < C_W; px++) {
-            int sx = (px * (int)slot->w) / C_W;
-            uint16_t src = slot->pixels[sy * slot->w + sx];
-            fb[dy * C_W + px] = fade ? blend565(src, P->canvas, fade) : src;
+            int sx = (px * sw) / C_W;
+            uint16_t src = src_row[sx];
+            int f = base_fade;
+            /* Extra subtle protection behind the right-side title & metadata block (py >= h-128, px >= 132) */
+            if (py >= h - 128 && px >= 132) {
+                int extra = ((py - (h - 128)) * 96) / 128;
+                f += extra;
+                if (f > 248) f = 248;
+            }
+            dst_row[px] = f ? blend565(src, P->canvas, (uint8_t)f) : src;
         }
     }
     return 1;

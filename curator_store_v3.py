@@ -309,8 +309,45 @@ def hamming64(h1: str, h2: str) -> int:
         return 64
 
 
+CJK_RE = re.compile(r"[\u3000-\u303F\u3040-\u309F\u30A0-\u30FF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF\uAC00-\uD7AF]+")
+JP_PAREN_RE = re.compile(
+    r"\s*\((?:[^()]*?(?:Japanese:|Hepburn:|Nihongo|lit\.|japon[êe]s|[\u3040-\u30FF\u4E00-\u9FFF])[^()]*?)\)",
+    re.IGNORECASE,
+)
+
+def scrub_clean_text(s: str) -> str:
+    """Remove all Japanese/CJK glyphs, Hepburn/Japanese parentheticals, and dangling fragments."""
+    if not s:
+        return ""
+    out = JP_PAREN_RE.sub("", s)
+    out = CJK_RE.sub("", out)
+    # Clean leftover romaji/Hepburn fragments or empty parens
+    out = re.sub(r"\(\s*[,;:\-/·\s]*\)", "", out)
+    out = re.sub(r"\(\s*(?:Hepburn|Japanese|japon[êe]s)\s*:?[^)]*\)", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"\s+([,.;:!?])", r"\1", out)
+    out = re.sub(r" {2,}", " ", out)
+    return out.strip()
+
+def parse_score_100(score_str: str) -> float:
+    """Parse review score string ('9.5/10', '94%', '92/100', '4.5/5', '36/40') into 0..100."""
+    if not score_str:
+        return 0.0
+    s = score_str.strip()
+    m = re.search(r"(\d+(?:\.\d+)?)\s*/\s*(\d+(?:\.\d+)?)", s)
+    if m:
+        num, den = float(m.group(1)), float(m.group(2))
+        return (num / den * 100.0) if den > 0 else 0.0
+    m = re.search(r"(\d+(?:\.\d+)?)\s*%", s)
+    if m:
+        return float(m.group(1))
+    return 0.0
+
 def parse_typed_blocks(text: str, lang_tag: str, trivia: str = "", sources: str = "") -> list[tuple[int, int, str]]:
     """Convert raw or structured HEADING||Body text into clean typed (kind, block_id, text) blocks."""
+    text = scrub_clean_text(text)
+    trivia = scrub_clean_text(trivia)
+    if not text and not trivia:
+        return []
     blocks: list[tuple[int, int, str]] = []
     bid = 1
     if text:
@@ -336,17 +373,24 @@ def parse_typed_blocks(text: str, lang_tag: str, trivia: str = "", sources: str 
 def main() -> None:
     os.environ["COPYFILE_DISABLE"] = "1"
     t0 = time.time()
-    OUT_SD.mkdir(parents=True, exist_ok=True)
-    R565_SD.mkdir(parents=True, exist_ok=True)
-    for sub in ("thumb", "card", "hero", "gal_t", "gal_f"):
-        (R565_SD / sub).mkdir(parents=True, exist_ok=True)
+    sd_mounted = SD.is_dir() and (SD / "roms").is_dir()
+    if sd_mounted:
+        OUT_SD.mkdir(parents=True, exist_ok=True)
+        R565_SD.mkdir(parents=True, exist_ok=True)
+        for sub in ("thumb", "card", "hero", "gal_t", "gal_f"):
+            (R565_SD / sub).mkdir(parents=True, exist_ok=True)
+    else:
+        print("Notice: /Volumes/R36HD not mounted — running clean offline CDB3 rebuild for USB-C OTA push!", flush=True)
 
     # 1. Load canonical catalog.tsv (EVERY game on SD + curated historical records)
-    cat_path = OUT_SD / "catalog.tsv"
-    if not cat_path.is_file():
-        cat_path = DATA / "catalog.tsv"
+    cat_path = (OUT_SD / "catalog.tsv") if (sd_mounted and (OUT_SD / "catalog.tsv").is_file()) else (DATA / "catalog.tsv")
     raw_rows = list(csv.DictReader(cat_path.open(encoding="utf-8", errors="ignore"), delimiter="\t"))
-    print(f"Loaded {len(raw_rows)} catalog records from {cat_path}", flush=True)
+    # Pre-sort globally A-Z so Museum › Acervo opens in 0 ms on MIPS32 in true alphabetical order!
+    raw_rows.sort(key=lambda r: (
+        norm_ascii((r.get("sort_title") or r.get("title") or r.get("id") or "").strip()).lower(),
+        (r.get("title") or "").strip().lower(),
+    ))
+    print(f"Loaded & globally A-Z sorted {len(raw_rows)} catalog records from {cat_path}", flush=True)
 
     # Load supplementary JSON sources
     harvest = json.loads((DATA / "multi_source_harvest.json").read_text("utf-8")) if (DATA / "multi_source_harvest.json").is_file() else {}
@@ -393,30 +437,34 @@ def main() -> None:
         year = int(yp["year"]) if (isinstance(yp, dict) and yp.get("year")) else 0
         series = (pg.get("series") or hm.get("franchise") or hm.get("series") or "").strip()
 
-        hook_en = (r.get("hook_en") or pg.get("hook_en") or "").strip()
-        hook_pt = (r.get("hook_pt") or pg.get("hook_pt") or "").strip()
-        story_en = (r.get("story_en") or pg.get("story_en") or "").strip()
-        story_pt = (r.get("story_pt") or pg.get("story_pt") or "").strip()
-        trivia_en = (r.get("trivia_en") or pg.get("trivia_en") or "").strip()
-        trivia_pt = (r.get("trivia_pt") or pg.get("trivia_pt") or "").strip()
+        hook_en = scrub_clean_text(r.get("hook_en") or pg.get("hook_en") or "")
+        hook_pt = scrub_clean_text(r.get("hook_pt") or pg.get("hook_pt") or "")
+        story_en = scrub_clean_text(r.get("story_en") or pg.get("story_en") or "")
+        story_pt = scrub_clean_text(r.get("story_pt") or pg.get("story_pt") or "")
+        trivia_en = scrub_clean_text(r.get("trivia_en") or pg.get("trivia_en") or "")
+        trivia_pt = scrub_clean_text(r.get("trivia_pt") or pg.get("trivia_pt") or "")
         sources = (r.get("sources") or pg.get("sources") or hm.get("sources") or "").strip()
 
         def safe_first_sentence(txt: str) -> str:
+            txt = scrub_clean_text(txt)
             prot = re.sub(r"\b(Dr|Mr|Mrs|Ms|St|Jr|Sr|vs|Vol|No|Prof|R\.C|U\.S)\.", r"\1<DOT>", txt)
             prot = re.sub(r"\b([A-Z])\.", r"\1<DOT>", prot)
             s1 = re.split(r"(?<=[.!?])\s+", prot)[0].replace("<DOT>", ".").strip()
-            return (s1[:187] + "...") if len(s1) > 190 else s1
+            if len(s1) > 190:
+                cut = s1[:187].rsplit(" ", 1)[0].rstrip(",;:- ")
+                return cut + "..."
+            return s1
 
         # Use clean Wikipedia harvest extract when story is empty (honestly tagged with Wikipedia source!)
         if not story_en and hm.get("extract_en"):
-            ext_e = hm["extract_en"].strip()
+            ext_e = scrub_clean_text(hm["extract_en"])
             story_en = ext_e
             if not hook_en:
                 hook_en = safe_first_sentence(ext_e)
             if not sources:
                 sources = hm.get("sources") or "Wikipedia (EN) · Libretro DB"
         if not story_pt and hm.get("extract_pt"):
-            ext_p = hm["extract_pt"].strip()
+            ext_p = scrub_clean_text(hm["extract_pt"])
             story_pt = ext_p
             if not hook_pt:
                 hook_pt = safe_first_sentence(ext_p)
@@ -426,27 +474,31 @@ def main() -> None:
 
         orig_cov = (r.get("orig_cover") or "").strip()
         ptbr_cov = (r.get("ptbr_cover") or "").strip()
-        # Check actual cover file existence on SD (never trust stale paths!)
-        orig_cov_ok = bool(orig_cov and os.path.isfile(mnt_to_fs(orig_cov)) and os.path.getsize(mnt_to_fs(orig_cov)) > 120)
-        ptbr_cov_ok = bool(ptbr_cov and os.path.isfile(mnt_to_fs(ptbr_cov)) and os.path.getsize(mnt_to_fs(ptbr_cov)) > 120)
-        if not orig_cov_ok:
-            # Also auto-check .res/<rom_stem>.png in case fetch_new_covers just downloaded it!
-            op = mnt_to_fs(r.get("orig_path", ""))
-            if op:
-                cand = Path(op).parent / ".res" / f"{Path(op).stem}.png"
-                if cand.is_file() and cand.stat().st_size > 120:
-                    orig_cov = fs_to_mnt(cand)
-                    orig_cov_ok = True
-        if not ptbr_cov_ok and r.get("ptbr_path"):
-            pp = mnt_to_fs(r.get("ptbr_path", ""))
-            if pp:
-                cand = Path(pp).parent / ".res" / f"{Path(pp).stem}.png"
-                if cand.is_file() and cand.stat().st_size > 120:
-                    ptbr_cov = fs_to_mnt(cand)
-                    ptbr_cov_ok = True
-
-        active_cov_fs = mnt_to_fs(ptbr_cov if ptbr_cov_ok else (orig_cov if orig_cov_ok else ""))
-        has_cov = bool(active_cov_fs)
+        if sd_mounted:
+            # Check actual cover file existence on SD (never trust stale paths!)
+            orig_cov_ok = bool(orig_cov and os.path.isfile(mnt_to_fs(orig_cov)) and os.path.getsize(mnt_to_fs(orig_cov)) > 120)
+            ptbr_cov_ok = bool(ptbr_cov and os.path.isfile(mnt_to_fs(ptbr_cov)) and os.path.getsize(mnt_to_fs(ptbr_cov)) > 120)
+            if not orig_cov_ok:
+                op = mnt_to_fs(r.get("orig_path", ""))
+                if op:
+                    cand = Path(op).parent / ".res" / f"{Path(op).stem}.png"
+                    if cand.is_file() and cand.stat().st_size > 120:
+                        orig_cov = fs_to_mnt(cand)
+                        orig_cov_ok = True
+            if not ptbr_cov_ok and r.get("ptbr_path"):
+                pp = mnt_to_fs(r.get("ptbr_path", ""))
+                if pp:
+                    cand = Path(pp).parent / ".res" / f"{Path(pp).stem}.png"
+                    if cand.is_file() and cand.stat().st_size > 120:
+                        ptbr_cov = fs_to_mnt(cand)
+                        ptbr_cov_ok = True
+            active_cov_fs = mnt_to_fs(ptbr_cov if ptbr_cov_ok else (orig_cov if orig_cov_ok else ""))
+            has_cov = bool(active_cov_fs)
+        else:
+            orig_cov_ok = bool(orig_cov)
+            ptbr_cov_ok = bool(ptbr_cov)
+            active_cov_fs = ""
+            has_cov = orig_cov_ok or ptbr_cov_ok
 
         # Compute enrichment tier honestly (Requirement #4: never call stub "complete"!)
         w_en = len(story_en.split())
@@ -560,30 +612,36 @@ def main() -> None:
             if len(parts) == 2:
                 gi = find_best_game(norm_plat(parts[0]), parts[1].replace("_", " "))
         if gi is not None:
+            if dd.get("hook_en"):   games[gi]["hook_en"]   = scrub_clean_text(dd["hook_en"])
+            if dd.get("hook_pt"):   games[gi]["hook_pt"]   = scrub_clean_text(dd["hook_pt"])
+            if dd.get("trivia_en"): games[gi]["trivia_en"] = scrub_clean_text(dd["trivia_en"])
+            if dd.get("trivia_pt"): games[gi]["trivia_pt"] = scrub_clean_text(dd["trivia_pt"])
             if dd.get("story_en"):
-                games[gi]["story_en"] = dd["story_en"]
+                games[gi]["story_en"] = scrub_clean_text(dd["story_en"])
             else:
                 en_chunks = []
                 for sk, sh in SEC_HDRS_EN:
-                    v = (dd.get(f"{sk}_en") or "").strip()
+                    v = scrub_clean_text(dd.get(f"{sk}_en") or "")
                     if v:
                         en_chunks.append(f"{sh}||{v}")
                 if en_chunks:
                     games[gi]["story_en"] = "||".join(en_chunks)
             if dd.get("story_pt"):
-                games[gi]["story_pt"] = dd["story_pt"]
+                games[gi]["story_pt"] = scrub_clean_text(dd["story_pt"])
             else:
                 pt_chunks = []
                 for sk, sh in SEC_HDRS_PT:
-                    v = (dd.get(f"{sk}_pt") or "").strip()
+                    v = scrub_clean_text(dd.get(f"{sk}_pt") or "")
                     if v:
                         pt_chunks.append(f"{sh}||{v}")
                 if pt_chunks:
                     games[gi]["story_pt"] = "||".join(pt_chunks)
             if dd.get("sources"):  games[gi]["sources"]  = dd["sources"]
             games[gi]["enrich_tier"] = 2
+            if dd.get("tier") == "curated":
+                games[gi]["classic"] = True
 
-    # Resolve verified opinions (flag Masterpiece for games with real verified press scores!)
+    # Resolve verified opinions (flag Masterpiece ONLY for genuinely high scores >= 88/100, Classic >= 80/100!)
     opinions_by_idx: dict[int, list[dict]] = {}
     orphan_op_ids = []
     for ogid, olist in opinions_db.items():
@@ -591,14 +649,17 @@ def main() -> None:
         if gi is None:
             gi = mig_map.get(ogid)
         if gi is None:
-            # Try platform-qualified title match (e.g. nes_super_mario_bros -> plat=nes, title="super mario bros")
             parts = ogid.split("_", 1)
             if len(parts) == 2:
                 gi = find_best_game(norm_plat(parts[0]), parts[1].replace("_", " "))
         if gi is not None:
             opinions_by_idx.setdefault(gi, []).extend(olist)
-            if any(o.get("score") for o in olist):
+            scores = [parse_score_100(o.get("score", "")) for o in olist if o.get("score")]
+            best_sc = max(scores) if scores else 0.0
+            if best_sc >= 88.0:
                 games[gi]["masterpiece"] = True
+                games[gi]["classic"] = True
+            elif best_sc >= 80.0:
                 games[gi]["classic"] = True
         else:
             orphan_op_ids.append(ogid)
@@ -642,11 +703,13 @@ def main() -> None:
                 continue
             p_mnt = im.get("sd_path", im.get("path", ""))
             p_fs = mnt_to_fs(p_mnt)
-            if p_fs and os.path.isfile(p_fs) and os.path.getsize(p_fs) > 150:
+            ok_item = (bool(p_fs) and os.path.isfile(p_fs) and os.path.getsize(p_fs) > 150) if sd_mounted else bool(p_mnt)
+            if ok_item:
                 gt = str(R565_SD / "gal_t" / f"{gid_safe}_{k}.r565")
                 gf = str(R565_SD / "gal_f" / f"{gid_safe}_{k}.r565")
-                bake_jobs.append((p_fs, gt, 160, 120))
-                bake_jobs.append((p_fs, gf, -560, 340))  # negative width -> compute 64-bit perceptual aHash!
+                if sd_mounted:
+                    bake_jobs.append((p_fs, gt, 160, 120))
+                    bake_jobs.append((p_fs, gf, -560, 340))  # negative width -> compute 64-bit perceptual aHash!
                 raw_gal_by_idx.setdefault(gi, []).append({
                     "kind": int(im.get("kind", 1)),
                     "path": p_mnt,
@@ -657,14 +720,21 @@ def main() -> None:
                     "edition": im.get("edition", games[gi]["plat"]),
                 })
 
-    bake_res = run_r565_baker(bake_jobs)
-    baked_ok = sum(1 for v in bake_res.values() if v[0] in ("OK", "SKIP"))
-    print(f"  Baked/verified {baked_ok}/{len(bake_jobs)} native .r565 variants in {time.time() - t0:.1f}s!", flush=True)
+    if sd_mounted:
+        bake_res = run_r565_baker(bake_jobs)
+        baked_ok = sum(1 for v in bake_res.values() if v[0] in ("OK", "SKIP"))
+        print(f"  Baked/verified {baked_ok}/{len(bake_jobs)} native .r565 variants in {time.time() - t0:.1f}s!", flush=True)
+    else:
+        bake_res = {}
+        baked_ok = 0
 
     # Perceptually deduplicate gallery images per game using 64-bit aHash (Hamming <= 5 = duplicate!)
     verified_gal_by_idx: dict[int, list[dict]] = {}
     gal_dups_removed = 0
     for gi, gl in raw_gal_by_idx.items():
+        if not sd_mounted:
+            verified_gal_by_idx[gi] = gl
+            continue
         cov_ahash = bake_res.get(cov_card_dst.get(gi, ""), ("", 0, 0, ""))[3]
         seen_hashes: list[str] = [cov_ahash] if (cov_ahash and cov_ahash != "0000000000000000") else []
         kept = []
@@ -1021,8 +1091,10 @@ def main() -> None:
     hdr = hdr_zero[:12] + struct.pack("<I", hcrc) + hdr_zero[16:]
 
     out_cdb3_repo = DATA / "curator_store.cdb3"
-    out_cdb3_sd   = OUT_SD / "curator_store.cdb3"
-    for dst in (out_cdb3_repo, out_cdb3_sd):
+    dsts = [out_cdb3_repo]
+    if sd_mounted:
+        dsts.append(OUT_SD / "curator_store.cdb3")
+    for dst in dsts:
         tmp_dst = dst.with_suffix(".cdb3.tmp")
         with tmp_dst.open("wb") as f:
             f.write(hdr)

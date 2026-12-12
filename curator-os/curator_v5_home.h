@@ -57,13 +57,33 @@ static int          g_random_series_idx = 0;
 static int pick_random_series(int avoid_idx) {
     if (g_series_count <= 1) return 0;
     static unsigned s_rng = 0;
-    if (s_rng == 0) s_rng = (unsigned)time(NULL) ^ (unsigned)(g_home_session_seed * 2654435761u) ^ 0xA53C91u;
-    int cand = 0;
-    for (int tries = 0; tries < 8; tries++) {
-        s_rng = s_rng * 1664525u + 1013904223u;
-        cand = (int)((s_rng >> 8) % (unsigned)g_series_count);
-        if (cand != avoid_idx) break;
+    static int s_recent[16];
+    static int s_recent_n = 0;
+    if (s_rng == 0) {
+        s_rng = (unsigned)time(NULL) ^ (unsigned)(g_home_session_seed * 2654435761u) ^ 0xA53C91u;
+        for (int i = 0; i < 16; i++) s_recent[i] = -1;
     }
+    if (avoid_idx >= 0) {
+        s_recent[s_recent_n % 16] = avoid_idx;
+        s_recent_n++;
+    }
+    int hist_lim = g_series_count > 20 ? 16 : (g_series_count / 2);
+    int cand = 0;
+    for (int tries = 0; tries < 32; tries++) {
+        s_rng = s_rng * 1664525u + 1013904223u;
+        /* Favor bespoke handcrafted franchises (first 56) ~75% of the time, still surfacing all 96 */
+        int pool = (tries < 16 && (s_rng & 3u) != 0 && g_series_count > 48) ? 56 : g_series_count;
+        if (pool > g_series_count) pool = g_series_count;
+        cand = (int)((s_rng >> 8) % (unsigned)pool);
+        if (cand == avoid_idx) continue;
+        int seen = 0;
+        for (int h = 0; h < hist_lim; h++) {
+            if (s_recent[h] == cand) { seen = 1; break; }
+        }
+        if (!seen) break;
+    }
+    s_recent[s_recent_n % 16] = cand;
+    s_recent_n++;
     return cand;
 }
 
@@ -174,15 +194,18 @@ static void build_series_catalog(void) {
                 strncpy(b.name, ser, sizeof(b.name) - 1);
                 b.theme = series_find_theme(ser);
                 b.year_min = 9999; b.year_max = 0;
+                const char *first_genre = "";
                 for (int i = 0; i < n; i++) {
                     if (g_cdb3.games[i].series_id == (uint16_t)best_s && !gm_hidden(i)) {
                         b.total_matching++;
                         if (b.count < 64) b.games[b.count++] = i;
+                        if (!first_genre[0]) first_genre = gm_genre(i);
                         int y = gm_year(i);
                         if (y > 0 && y < b.year_min) b.year_min = y;
                         if (y > b.year_max) b.year_max = y;
                     }
                 }
+                if (!b.theme) b.theme = series_fallback_theme(ser, first_genre);
                 if (b.count >= 2) g_series_list[g_series_count++] = b;
             }
             free(counts);
@@ -206,7 +229,7 @@ static int draw_random_discover_pill(const CuratorPalette *P, int fy, int is_nex
     if (g_series_count <= 0) return C_W - 10;
     if (g_random_series_idx < 0 || g_random_series_idx >= g_series_count) g_random_series_idx = 0;
     const SeriesBucket *sb = &g_series_list[g_random_series_idx];
-    const char *sname = sb->theme
+    const char *sname = (sb->theme && sb->theme->key[0] != '*')
         ? (g_prefs.language == LANG_PT ? sb->theme->name_pt : sb->theme->name_en)
         : sb->name;
     char lbl[72];
@@ -731,7 +754,7 @@ static void render_home(const CuratorPalette *P) {
                     draw_game_art(g_fb, P, sb->games[m], RES_VAR_THUMB,
                                   cx + 10 + m * (mw + 4), cy + 12, mw, ch - 58, 1);
                 }
-                const char *sname = sb->theme ? (g_prefs.language == LANG_PT ? sb->theme->name_pt : sb->theme->name_en) : sb->name;
+                const char *sname = (sb->theme && sb->theme->key[0] != '*') ? (g_prefs.language == LANG_PT ? sb->theme->name_pt : sb->theme->name_en) : sb->name;
                 draw_role_text(g_fb, cx + 10, cy + ch - 42, cw - 20, sname, fg, TYPE_ACTION);
                 char gcnt[48];
                 i18n_fmt_games_count(sb->total_matching, gcnt, sizeof(gcnt));

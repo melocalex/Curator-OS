@@ -183,6 +183,7 @@ typedef struct {
     int  clock_24h;         /* 1=24h, 0=12h */
     int  first_boot_done;   /* 0=Show quick welcome, 1=Done */
     int  auto_relaunch;     /* 0=Off (default: land on Home Hero), 1=Opt-in */
+    int  font_style;        /* 0=Console Gamer (Chakra Petch), 1=Nunito, 2=GamePocket, 3=SourceSans3 */
 } CuratorPrefs;
 
 static CuratorPrefs g_prefs = {
@@ -204,6 +205,7 @@ static CuratorPrefs g_prefs = {
     .clock_24h        = 1,
     .first_boot_done  = 1,
     .auto_relaunch    = 0,
+    .font_style       = 0,
 };
 
 #define CURATOR_PREFS_FILE SD_ROOT "/frogui/curator/prefs.cfg"
@@ -286,6 +288,7 @@ static void curator_prefs_save(void) {
     fprintf(f, "clock_24h=%d\n", g_prefs.clock_24h);
     fprintf(f, "first_boot_done=%d\n", g_prefs.first_boot_done);
     fprintf(f, "auto_relaunch=%d\n", g_prefs.auto_relaunch);
+    fprintf(f, "font_style=%d\n", g_prefs.font_style);
     fclose(f);
     rename(tmp_path, CURATOR_PREFS_FILE);
 }
@@ -317,6 +320,7 @@ static void curator_prefs_load(void) {
         else if (strcmp(line, "clock_24h") == 0)        g_prefs.clock_24h = v ? 1 : 0;
         else if (strcmp(line, "first_boot_done") == 0)  g_prefs.first_boot_done = v ? 1 : 0;
         else if (strcmp(line, "auto_relaunch") == 0)    g_prefs.auto_relaunch = v ? 1 : 0;
+        else if (strcmp(line, "font_style") == 0)       g_prefs.font_style = (v >= 0 && v <= 3) ? v : 0;
     }
     fclose(f);
 }

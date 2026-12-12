@@ -279,6 +279,7 @@ static void render_details(const CuratorPalette *P) {
         if (d && d->gallery_cnt > 0) {
             int show_n = d->gallery_cnt > 3 ? 3 : (int)d->gallery_cnt;
             int gw = (content_w - (show_n - 1) * 10) / show_n;
+            if (gw > 184) gw = 184;
             int gh = 92;
             if (cy + gh > clip_y0 && cy < clip_y1) {
                 for (int k = 0; k < show_n; k++) {
@@ -306,13 +307,29 @@ static void render_details(const CuratorPalette *P) {
         /* Compact Technical Specs Strip */
         if (d) {
             char sp_line[220];
+            char ply_fmt[48] = "";
             const char *pub = c3_dstr(d, d->pub_off);
             const char *gen = c3_dstr(d, d->genre_off);
             const char *ply = c3_dstr(d, d->players_off);
+            if (ply[0]) {
+                int only_num = 1;
+                for (const char *q = ply; *q; q++) {
+                    if (!isdigit((unsigned char)*q) && *q != '-' && *q != '+' && *q != ' ') { only_num = 0; break; }
+                }
+                if (only_num) {
+                    int single = (strcmp(ply, "1") == 0);
+                    if (g_prefs.language == LANG_PT)
+                        snprintf(ply_fmt, sizeof(ply_fmt), "%s %s", ply, single ? "jogador" : "jogadores");
+                    else
+                        snprintf(ply_fmt, sizeof(ply_fmt), "%s %s", ply, single ? "player" : "players");
+                } else {
+                    snprintf(ply_fmt, sizeof(ply_fmt), "%s", ply);
+                }
+            }
             snprintf(sp_line, sizeof(sp_line), "%s%s%s%s%s",
                      gen[0] ? gen : gm_plat_name(gi),
                      pub[0] ? "  ·  " : "", pub,
-                     ply[0] ? "  ·  " : "", ply);
+                     ply_fmt[0] ? "  ·  " : "", ply_fmt);
             if (cy + 20 > clip_y0 && cy < clip_y1)
                 draw_role_text(g_fb, 20, cy, content_w, sp_line, P->text2, TYPE_META);
             cy += 24;
@@ -334,7 +351,13 @@ static void render_details(const CuratorPalette *P) {
             else if (d->blocks_en_cnt > 0)           { blks = d->blocks_en; bcnt = d->blocks_en_cnt; fallback_lang_notice = 1; }
             else if (d->blocks_pt_cnt > 0)           { blks = d->blocks_pt; bcnt = d->blocks_pt_cnt; fallback_lang_notice = 1; }
         }
+        int has_prose = 0;
         if (d && blks && bcnt > 0) {
+            for (uint16_t b = 0; b < bcnt; b++) {
+                if (blks[b].kind != C3BLK_SOURCE && blks[b].text_len >= 12) { has_prose = 1; break; }
+            }
+        }
+        if (d && blks && bcnt > 0 && has_prose) {
             int top_off = clip_y0;
             /* Explicit on-screen tier & license attribution (Rule #2: Wikipedia CC BY-SA vs Curated Dossier!) */
             const char *src_all = c3_dstr(d, d->sources_off);

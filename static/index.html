@@ -1049,16 +1049,22 @@ async function createNewApp() {
 }
 
 async function init() {
-  const { roots } = await api('/api/roots');
-  const sel = document.getElementById('rootSelect');
-  sel.innerHTML = roots.map(r => `<option value="${r.path}">${r.label}</option>`).join('');
-  if (roots.length) {
-    currentRoot = roots[0].path;
-    await loadLibrary();
+  const qsTab = new URLSearchParams(location.search).get('tab');
+  if (qsTab === 'liveusb') {
+    switchTab('liveusb');
   }
-  await loadApps();
-  connectRealFrogUI();
-  pollScrape();
+  try {
+    const { roots } = await api('/api/roots');
+    const sel = document.getElementById('rootSelect');
+    sel.innerHTML = roots.map(r => `<option value="${r.path}">${r.label}</option>`).join('');
+    if (roots.length && qsTab !== 'liveusb') {
+      currentRoot = roots[0].path;
+      loadLibrary().catch(() => {});
+    }
+    loadApps().catch(() => {});
+    if (qsTab !== 'liveusb') connectRealFrogUI();
+    pollScrape();
+  } catch (e) {}
 }
 
 function getActiveRoot() {
@@ -1464,6 +1470,11 @@ async function pollUsbOnce() {
     const r = await fetch('/api/device/frame?since=' + usbLastSeq, { cache: 'no-store' });
     if (r.status === 204) {
       document.getElementById('usbConn').textContent = 'CONECTADO · R36HD Real (USB 2.0 Live)';
+      const now = performance.now();
+      if (now - usbFpsTs >= 1200) {
+        document.getElementById('usbFps').textContent = 'Ao vivo (idle)';
+        usbFpsTs = now;
+      }
     } else if (r.ok) {
       const seq = parseInt(r.headers.get('X-Frame-Seq') || '0', 10);
       const fmt = parseInt(r.headers.get('X-Frame-Fmt') || '1', 10);
@@ -1490,7 +1501,7 @@ async function pollUsbOnce() {
   } finally {
     usbBusy = false;
     if (usbStreaming) {
-      const delay = document.getElementById('usbFps').textContent === 'Offline' ? 800 : 35;
+      const delay = document.getElementById('usbFps').textContent === 'Offline' ? 800 : 20;
       usbPollTimer = setTimeout(pollUsbOnce, delay);
     }
   }
@@ -1583,6 +1594,19 @@ document.addEventListener('DOMContentLoaded', () => {
         body: JSON.stringify({ x, y }),
       }).catch(() => {});
     });
+    let lastWheel = 0;
+    c.addEventListener('wheel', (ev) => {
+      ev.preventDefault();
+      const now = performance.now();
+      if (now - lastWheel < 140) return;
+      if (Math.abs(ev.deltaY) >= Math.abs(ev.deltaX) && Math.abs(ev.deltaY) > 6) {
+        lastWheel = now;
+        usbTap(ev.deltaY > 0 ? 'DOWN' : 'UP', 90);
+      } else if (Math.abs(ev.deltaX) > 10) {
+        lastWheel = now;
+        usbTap(ev.deltaX > 0 ? 'RIGHT' : 'LEFT', 90);
+      }
+    }, { passive: false });
   }
 });
 

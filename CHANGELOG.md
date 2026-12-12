@@ -2,6 +2,29 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v5.4] — 2026-12-12
+
+### Live Hardware Polish, Click-Free Audio, Console Typography & Deep Museum Exhibitions
+- **Audio Crackling Fix (Root Cause Eliminated on R36HD):**
+  - Added exact **60.00 Hz monotonic frame pacing** in `retro_run()` ([`curator-os/curator_os.c`](curator-os/curator_os.c)), eliminating the 104 FPS idle spin that previously overfed ~76.4 kHz of samples into the 44.1 kHz `driver_r36sx.so` I2S audio buffer.
+  - Rewrote [`curator-os/curator_audio.h`](curator-os/curator_audio.h) with a branchless linearly interpolated sine LUT, 4-voice polyphonic SFX mixer (eliminating hard waveform phase-reset pops on rapid D-pad presses), independent two-tone envelopes, smooth BGM gain ramp, and clean zero-filled silence output.
+- **Console-Grade Typography Selector (`Settings › Fonte do Sistema`):**
+  - Added live hot-reloadable font switching (`font_style` preference in [`curator-os/curator_tokens.h`](curator-os/curator_tokens.h)) with **`Console Gamer (Chakra Petch)`** as default alongside `Portátil (Nunito)`, `Retrô (GamePocket)`, and `Editorial (Source Sans 3)`.
+- **Navigation & Big-List Fast Travel Across 6,120 Games:**
+  - Fixed top-bar `L1`/`R1` tab cycling so pressing `R1` 3× from *Início* reliably reaches *Configurações* without getting trapped inside *Museu* sub-tabs.
+  - Pre-sorted `curator_store.cdb3` globally A–Z in [`curator_store_v3.py`](curator_store_v3.py) so *Museu › Acervo* opens in 0 ms in true alphabetical order (instead of Sega 32X first).
+  - Added progressive **Turbo Scroll + Floating Giant Letter Card**, universal `L2`/`START` A–Z Letter Picker, `SELECT` Quick Filter (`Todos → Clássicos → PT-BR`), live position counters (`1 / 6120`), page jumps (`←`/`→`), and universal `X` Search across *Museu › Acervo*, *Console Browser*, *Percursos › Gêneros e Estúdios*, and *Coleções*.
+- **Museu › Exposições (5× Deeper Multi-Chapter Reading) & Curated Dossiers:**
+  - Expanded [`curator-data/museum_exhibitions.json`](curator-data/museum_exhibitions.json) to **30 multi-chapter historical essays** (`13,036` words in PT-BR + full EN — 5–6 chapters each, including 5 new essays on the YM2612 FM chip, Gunpei Yokoi, Arcade-to-Home heritage, Censorship & Localization, and 8/16-bit Composers) with `L1`/`R1` page scroll and reading progress `%`.
+  - Expanded non-Wikipedia curated dossiers to **41 games** (adding *Ghost House*, *Aladdin SMS*, *Wonder Boy in Monster Land*, *ISS Deluxe*, *Super Mario RPG*, *EarthBound*, *Secret of Mana*, *Yoshi's Island*, *Shinobi III*, *Tetris*, *Link's Awakening*).
+- **Museum Kiosk Attract Mode (HD Covers + `[A] Jogar agora`):**
+  - Redesigned `render_attract_mode()` with full-resolution cover PNGs via the idle lightbox slot (eliminating 150px→270px upscaling blur), explicit cinema-light Day/Night contrast, top clock bar, rich hook + trivia, and direct interactive **`[A] Jogar agora`**, **`[Y] Ver história`**, and **`[←/→] Próximo jogo`** controls.
+- **Discover Series (`curator-os/curator_series.h`) & UI Polish:**
+  - Added 6 dedicated animated scenes (`SCENE_NINJA`, `SCENE_MANA_TREE`, `SCENE_MIRACLE`, `SCENE_ARENA`, `SCENE_BOMBER`, `SCENE_SCIFI_RADAR`), upgraded `SCENE_STAR_DREAM` to a real 5-point Warp Star with layered clouds, eliminated all wrong IP leaks (Alex Kidd, Mana, Shinobi, Soccer), added 10 genre-aware fallbacks (0 blank banners across all 96 series!), and added a 16-item anti-repeat ring buffer to `R2`.
+  - Scrubbed **100% of CJK/Japanese/Hepburn strings** (`7,635 → 0` text characters) from `curator_store.cdb3`, fixed `OBRA-PRIMA` threshold (`>= 88/100`), fixed empty `História` blocks when PT text is absent, fixed Console Cards count truncation, strengthened Details hero gradient scrim, formatted player counts (`1 jogador`), and prevented duplicate title/eyebrow on Home shelves.
+- **USB-C OTA Uploader (`tools/push_over_usb.py`) & Trackpad Scroll (`static/index.html`):**
+  - Added MD5-verified gzipped live OTA deployment over the direct USB-C bridge (`frogui_libretro.so`, fonts, and `curator_store.cdb3` without removing the SD card) plus trackpad/mouse wheel navigation in R36HD Studio's live USB tab.
+
 ## [v5.3] — 2026-12-12
 
 ### Direct USB-C Live Screen Mirror, Remote Control & Hardware Bring-Up
