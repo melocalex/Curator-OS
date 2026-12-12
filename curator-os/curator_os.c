@@ -874,31 +874,33 @@ static void render_top_bar(const CuratorPalette *P) {
     draw_role_text(g_fb, C_W - 14 - cw, 14, cw + 4, clk, P->text2, TYPE_META);
 
     const char *mode_s = P->is_hc ? "HC" : (P->is_dark ? T(STR_NIGHT) : T(STR_DAY));
-    int mw = typo_measure(TYPE_BADGE, mode_s);
-    int mx = C_W - 22 - cw - mw - 12;
-    fill_rounded(g_fb, mx, 11, mw + 12, 22, 6, P->raised, 255);
-    stroke_rounded(g_fb, mx, 11, mw + 12, 22, 6, 1, P->separator);
-    draw_role_text(g_fb, mx + 6, 15, mw + 4, mode_s, P->text2, TYPE_BADGE);
-    hit_add(mx - 2, 6, mw + 16, 32, HIT_TOP_THEME, 0, 0);
+    int mw = typo_measure(TYPE_META, mode_s);
+    int mx = C_W - 22 - cw - mw - 14;
+    fill_rounded(g_fb, mx, 9, mw + 14, 26, 7, P->raised, 255);
+    stroke_rounded(g_fb, mx, 9, mw + 14, 26, 7, 1, P->border);
+    draw_role_text(g_fb, mx + 7, 13, mw + 4, mode_s, P->text, TYPE_META);
+    hit_add(mx - 2, 5, mw + 18, 34, HIT_TOP_THEME, 0, 0);
 
-    int sx = mx - 28;
+    int sx = mx - 34;
     /* Subtle USB Live status badge when bridge is active */
     if (strcmp(g_usb_state, "ready") == 0 || strcmp(g_usb_state, "connected") == 0) {
         int conn = (strcmp(g_usb_state, "connected") == 0);
         const char *ulbl = conn ? "USB LIVE" : "USB";
         int uw = typo_measure(TYPE_BADGE, ulbl) + 18;
         int ux = mx - 8 - uw;
-        if (ux > x + 34) {
-            fill_rounded(g_fb, ux, 11, uw, 22, 6, conn ? P->positive : P->raised, 255);
-            if (!conn) stroke_rounded(g_fb, ux, 11, uw, 22, 6, 1, P->accent);
+        if (ux > x + 38) {
+            fill_rounded(g_fb, ux, 10, uw, 24, 6, conn ? P->positive : P->raised, 255);
+            if (!conn) stroke_rounded(g_fb, ux, 10, uw, 24, 6, 1, P->accent);
             fill_rounded(g_fb, ux + 5, 19, 6, 6, 3, conn ? P->on_accent : P->accent, 255);
             draw_role_text(g_fb, ux + 14, 15, uw - 16, ulbl, conn ? P->on_accent : P->accent, TYPE_BADGE);
-            sx = ux - 26;
+            sx = ux - 34;
         }
     }
-    if (sx > x + 6) {
-        icon_search(g_fb, sx, 15, P->text2);
-        hit_add(sx - 6, 6, 26, 32, HIT_TOP_SEARCH, 0, 0);
+    if (sx > x + 4) {
+        fill_rounded(g_fb, sx, 9, 28, 26, 7, P->raised, 255);
+        stroke_rounded(g_fb, sx, 9, 28, 26, 7, 1, P->border);
+        icon_search(g_fb, sx + 8, 16, P->text);
+        hit_add(sx - 2, 5, 32, 34, HIT_TOP_SEARCH, 0, 0);
     }
 }
 
@@ -1070,54 +1072,55 @@ static void render_console_browser(const CuratorPalette *P) {
     int large = g_prefs.text_large;
     int pt = (g_prefs.language == LANG_PT);
 
-    /* Compact single-row header (y=46..80, 34px) with crisp, readable 15px pills! */
-    int hy = 46;
-    fill_rounded(g_fb, 14, hy + 4, 4, 24, 2, platform_accent_color(pi->id, P->is_dark), 255);
-    draw_console_controller(g_fb, P, pi->id, 22, hy + 4, 34, 24);
+    /* Row 1 (y=47..73): Clean console title (zero icon collision!) + live counter on right */
+    int hy = 47;
+    fill_rounded(g_fb, 14, hy + 2, 4, 22, 2, platform_accent_color(pi->id, P->is_dark), 255);
+    draw_console_controller(g_fb, P, pi->id, 22, hy + 1, 38, 24);
     const char *pname = db_platform_name(pi->id);
-    int pnw = typo_measure(TYPE_ACTION, pname);
-    if (pnw > 170) pnw = 170;
-    draw_role_text(g_fb, 60, hy + 6, pnw + 4, pname, P->text, TYPE_ACTION);
+    draw_role_text(g_fb, 70, hy + 1, 370, pname, P->text, TYPE_SECTION);
 
-    char cnt_s[24];
-    snprintf(cnt_s, sizeof(cnt_s), "(%d)", g_list_count);
-    draw_role_text(g_fb, 64 + pnw + 2, hy + 8, 56, cnt_s, P->text2, TYPE_META);
+    char cnt_s[48];
+    if (g_list_count > 0)
+        snprintf(cnt_s, sizeof(cnt_s), "%d / %d %s", g_st.sel + 1, g_list_count, pt ? "jogos" : "games");
+    else
+        i18n_fmt_games_count(g_list_count, cnt_s, sizeof(cnt_s));
+    int cnt_w = typo_measure(TYPE_META, cnt_s);
+    draw_role_text(g_fb, C_W - 14 - cnt_w, hy + 5, cnt_w + 4, cnt_s, P->text2, TYPE_META);
 
-    /* Right-aligned 4 readable pills (TYPE_META 15px, height 28px, clear border!) */
-    const char *az_lbl  = "A-Z";
-    const char *flt_lbl = g_st.filter_mode == 0 ? T(STR_ALL)
+    /* Row 2 (y=76..106, 30px tall!): 4 LARGE, crystal-clear buttons spanning full 612px width (Zone 2) */
+    const char *flt_val = g_st.filter_mode == 0 ? T(STR_ALL)
                         : g_st.filter_mode == 1 ? T(STR_CLASSICS)
                         : g_st.filter_mode == 2 ? T(STR_PTBR_ONLY)
                         : g_st.filter_mode == 3 ? T(STR_FAVORITES)
                         : g_st.filter_mode == 4 ? T(STR_UNPLAYED) : T(STR_COUCH_2P);
-    const char *srt_lbl = g_st.sort_mode == 3 ? (pt ? "Clássicos" : "Classics")
+    const char *srt_val = g_st.sort_mode == 3 ? (pt ? "Clássicos" : "Classics")
                         : g_st.sort_mode == 0 ? "A-Z"
                         : g_st.sort_mode == 1 ? T(STR_SORT_YEAR) : T(STR_SORT_PLAYTIME);
-    const char *vw_lbl  = g_prefs.view_mode ? (pt ? "Grade" : "Grid") : (pt ? "Lista" : "List");
-    const char *tb_labels[4] = { az_lbl, flt_lbl, srt_lbl, vw_lbl };
-    int tb_w[4], total_tb = 0;
+    char tb_buf[4][48];
+    snprintf(tb_buf[0], sizeof(tb_buf[0]), "L2 · A-Z");
+    snprintf(tb_buf[1], sizeof(tb_buf[1]), "%s: %s", pt ? "Filtro" : "Filter", flt_val);
+    snprintf(tb_buf[2], sizeof(tb_buf[2]), "%s: %s", pt ? "Ordem" : "Sort", srt_val);
+    snprintf(tb_buf[3], sizeof(tb_buf[3]), "SEL · %s", g_prefs.view_mode ? (pt ? "Grade" : "Grid") : (pt ? "Lista" : "List"));
+
+    int tb_y = 76, tb_h = 30, tb_gap = 8;
+    int tb_widths[4] = { 106, 178, 178, 126 }; /* 106+178+178+126 + 24 = 612px exact! */
+    int tx = 14;
     for (int i = 0; i < 4; i++) {
-        tb_w[i] = typo_measure(TYPE_META, tb_labels[i]) + 18;
-        total_tb += tb_w[i] + (i > 0 ? 6 : 0);
-    }
-    int tx = C_W - 14 - total_tb;
-    int min_tx = 64 + pnw + 46;
-    if (tx < min_tx) tx = min_tx;
-    int tb_y = hy + 2;
-    for (int i = 0; i < 4; i++) {
-        int bw = tb_w[i];
-        if (tx + bw > C_W - 10) break;
+        int bw = tb_widths[i];
         int active = (i == 1 && g_st.filter_mode > 0) || (i == 3 && g_prefs.view_mode);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
-        fill_rounded(g_fb, tx, tb_y, bw, 28, 7, active ? P->accent : P->raised, 255);
-        if (!active) stroke_rounded(g_fb, tx, tb_y, bw, 28, 7, 1, P->border);
-        if (foc) draw_focus_ring(g_fb, P, tx, tb_y, bw, 28, 7, active);
-        draw_role_text(g_fb, tx + 9, tb_y + 5, bw - 14, tb_labels[i], active ? P->on_accent : P->text, TYPE_META);
-        hit_add(tx, tb_y, bw, 28, HIT_CON_TOOLBAR, i, 0);
-        tx += bw + 6;
+        fill_rounded(g_fb, tx, tb_y, bw, tb_h, 8, active ? P->accent : P->raised, 255);
+        if (!active) stroke_rounded(g_fb, tx, tb_y, bw, tb_h, 8, 1, P->border);
+        if (foc) draw_focus_ring(g_fb, P, tx, tb_y, bw, tb_h, 8, active);
+        int tw = typo_measure(TYPE_ACTION, tb_buf[i]);
+        int tx_in = tx + (bw - tw) / 2;
+        if (tx_in < tx + 8) tx_in = tx + 8;
+        draw_role_text(g_fb, tx_in, tb_y + 5, bw - 12, tb_buf[i], active ? P->on_accent : P->text, TYPE_ACTION);
+        hit_add(tx, tb_y, bw, tb_h, HIT_CON_TOOLBAR, i, 0);
+        tx += bw + tb_gap;
     }
 
-    int cy0 = 82, ch = C_H - 36 - cy0; /* 362px tall — fills the screen cleanly! */
+    int cy0 = 112, ch = C_H - 36 - cy0; /* 332px tall -> 8 crisp game rows or 8 large grid covers! */
     if (g_list_count == 0) {
         draw_card(g_fb, P, 14, cy0, C_W - 28, 96, 10, 0);
         draw_role_text(g_fb, 30, cy0 + 22, C_W - 60, T(STR_NO_SEARCH_RESULTS), P->text, TYPE_ACTION);
@@ -1170,9 +1173,9 @@ static void render_console_browser(const CuratorPalette *P) {
         }
         draw_scrollbar(g_fb, P, C_W - 12, cy0, ch, g_st.scroll, g_list_count, vis);
     } else {
-        /* Optimized Split View: 9 spacious game rows on left (364px) + rich clean preview on right (236px)! */
+        /* Optimized Split View: 8 spacious game rows on left (364px) + rich clean preview on right (236px)! */
         int list_w = 364, prev_x = 14 + list_w + 10, prev_w = C_W - prev_x - 14;
-        int row_h = g_prefs.density_compact ? 30 : 37;
+        int row_h = g_prefs.density_compact ? 31 : 38;
         int stride = row_h + 3;
         int vis = ch / stride;
         if (vis < 1) vis = 1;
@@ -1234,19 +1237,15 @@ static void render_console_browser(const CuratorPalette *P) {
         const char *hk = pd ? ((g_prefs.language == LANG_PT && pd->hook_pt_off) ? c3_dstr(pd, pd->hook_pt_off) : c3_dstr(pd, pd->hook_en_off)) : "";
         int ptier = game_prestige_tier(cur_gi);
 
-        /* Top strip inside preview card: prestige badge on left, position counter on right */
+        /* Top strip inside preview card: prestige badge cleanly ABOVE cover art (never overlaps!) */
         int art_y = cy0 + 10;
         if (ptier > 0) {
             draw_classic_badge(g_fb, P, prev_x + 10, cy0 + 8, ptier >= 2);
             art_y = cy0 + 32;
         }
-        char idxs[24];
-        snprintf(idxs, sizeof(idxs), "%d / %d", g_st.sel + 1, g_list_count);
-        int iw = typo_measure(TYPE_BADGE, idxs);
-        draw_role_text(g_fb, prev_x + prev_w - 10 - iw, cy0 + 10, iw + 4, idxs, P->text2, TYPE_BADGE);
 
         if (pst == RES_ST_READY && pslot) {
-            int art_h = (ptier > 0) ? 164 : 186;
+            int art_h = (ptier > 0) ? 148 : 170;
             res_blit_contained(g_fb, P, pslot, prev_x + 10, art_y, prev_w - 20, art_h, 1);
             int ty = art_y + art_h + 8;
             int th = draw_role_wrapped(g_fb, prev_x + 10, ty, prev_w - 20, 2, gm_title(cur_gi), P->text, TYPE_ACTION, ty, ty + 42);
@@ -1255,7 +1254,7 @@ static void render_console_browser(const CuratorPalette *P) {
             ty += 20;
             if (hk[0]) draw_role_wrapped(g_fb, prev_x + 10, ty, prev_w - 20, 4, hk, P->text2, TYPE_BADGE, ty, cy0 + ch - 22);
         } else if (pst == RES_ST_PENDING) {
-            int art_h = (ptier > 0) ? 164 : 186;
+            int art_h = (ptier > 0) ? 148 : 170;
             fill_rounded(g_fb, prev_x + 10, art_y, prev_w - 20, art_h, 8, P->raised, 255);
             int ty = art_y + art_h + 8;
             draw_role_text(g_fb, prev_x + 10, ty, prev_w - 20, gm_title(cur_gi), P->text, TYPE_ACTION);
@@ -1409,7 +1408,7 @@ static void render_search(const CuratorPalette *P) {
             const char *tag = gm_recent_rank(gi) > 0 ? (g_prefs.language == LANG_PT ? " · Jogado" : " · Played")
                             : is_rel                 ? (g_prefs.language == LANG_PT ? " · Relacionado" : " · Related")
                             : gm_has_ptbr(gi)        ? " · PT-BR"
-                            : gm_is_masterpiece(gi)  ? " · ★" : "";
+                            : gm_is_masterpiece(gi)  ? (g_prefs.language == LANG_PT ? " · Obra-Prima" : " · Masterpiece") : "";
             snprintf(ssub, sizeof(ssub), "%s%s", gm_plat_name(gi), tag);
             draw_role_text(g_fb, rx + 47, ry + 23, rw - 62, ssub,
                            gm_recent_rank(gi) > 0 ? P->accent : (is_rel ? P->warning : (gm_has_ptbr(gi) ? P->positive : P->text2)), TYPE_BADGE);
