@@ -29,6 +29,7 @@ from patcher import (
 from pobre import download_and_apply_pobre_patch, find_translations_for_roms
 from scraper import ThumbnailIndex, download_and_resize_cover, scrape_folder
 from systems import SYSTEMS, is_rom_file, resolve_system
+from usb_bridge import BRIDGE as USB_BRIDGE
 
 APP_DIR = Path(__file__).resolve().parent
 STATIC_DIR = APP_DIR / "static"
@@ -322,6 +323,51 @@ class StudioHandler(BaseHTTPRequestHandler):
             session = EmulatorSession(build["dylib"])
             run_ws_emulator_loop(self.connection, session)
             self.close_connection = True
+            return
+
+        if parsed.path == "/api/device/status":
+            return self._send_json(USB_BRIDGE.status())
+
+        if parsed.path == "/api/device/frame":
+            since = int(qs.get("since", ["0"])[0] or "0")
+            try:
+                fr = USB_BRIDGE.fetch_frame(since_seq=since)
+            except Exception as exc:
+                return self._send_json({"error": str(exc)}, 503)
+            if fr["unchanged"]:
+                self.send_response(204)
+                self.send_header("X-Frame-Seq", str(fr["seq"]))
+                self.send_header("Cache-Control", "no-store")
+                self.end_headers()
+                return
+            payload = fr["payload"]
+            self.send_response(200)
+            self.send_header("Content-Type", "application/octet-stream")
+            self.send_header("Content-Length", str(len(payload)))
+            self.send_header("X-Frame-Seq", str(fr["seq"]))
+            self.send_header("X-Frame-Fmt", str(fr["fmt"]))
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(payload)
+            return
+
+        if parsed.path == "/api/device/screenshot.png":
+            try:
+                png, seq = USB_BRIDGE.capture_png()
+            except Exception as exc:
+                return self._send_json({"error": str(exc)}, 503)
+            if qs.get("save", ["0"])[0] == "1":
+                shot_dir = APP_DIR / "cache" / "live_screenshots"
+                shot_dir.mkdir(parents=True, exist_ok=True)
+                fname = f"r36hd_{time.strftime('%Y%m%d_%H%M%S')}_seq{seq}.png"
+                (shot_dir / fname).write_bytes(png)
+            self.send_response(200)
+            self.send_header("Content-Type", "image/png")
+            self.send_header("Content-Length", str(len(png)))
+            self.send_header("Content-Disposition", f'inline; filename="r36hd_live_{seq}.png"')
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(png)
             return
 
         if parsed.path == "/api/apps":
@@ -635,6 +681,35 @@ window.addEventListener("message", function(ev) {{
             body = self._read_json()
         except Exception as exc:
             return self._send_json({"error": f"Invalid JSON: {exc}"}, 400)
+
+        if parsed.path == "/api/device/input":
+            try:
+                hold_ms = int(body.get("hold_ms", 120))
+                if "mask" in body:
+                    res = USB_BRIDGE.send_input(int(body["mask"]), hold_ms)
+                else:
+                    btns = body.get("buttons") or ([body["button"]] if body.get("button") else [])
+                    res = USB_BRIDGE.send_buttons([str(b) for b in btns], hold_ms)
+                return self._send_json(res)
+            except Exception as exc:
+                return self._send_json({"error": str(exc)}, 503)
+
+        if parsed.path == "/api/device/click":
+            try:
+                x = int(body.get("x", 0))
+                y = int(body.get("y", 0))
+                return self._send_json(USB_BRIDGE.send_click(x, y))
+            except Exception as exc:
+                return self._send_json({"error": str(exc)}, 503)
+
+        if parsed.path == "/api/device/exec":
+            try:
+                cmd = str(body.get("cmd", "")).strip()
+                if not cmd:
+                    return self._send_json({"error": "Missing cmd"}, 400)
+                return self._send_json(USB_BRIDGE.exec_cmd(cmd))
+            except Exception as exc:
+                return self._send_json({"error": str(exc)}, 503)
 
         if parsed.path == "/api/ra/config":
             ra_cfg_p = Path(__file__).resolve().parent / "cache" / "ra_config.json"

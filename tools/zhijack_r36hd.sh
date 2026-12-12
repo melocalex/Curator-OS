@@ -301,6 +301,17 @@ run_usb_debug_hook() {
 }
 run_usb_debug_hook
 
+# Live USB Bridge (Mac Mirror + Remote Control over /dev/mtp_usb, SD stays mounted!)
+# Auto-starts on boot when /mnt/sdcard/frogui/curator/usb_live_boot exists.
+if [ -f /mnt/sdcard/cubegm/usb_live_bridge.sh ]; then
+    cp /mnt/sdcard/cubegm/usb_live_bridge.sh /tmp/usb_live_bridge.sh 2>/dev/null
+    chmod 755 /tmp/usb_live_bridge.sh 2>/dev/null
+    if [ -f /mnt/sdcard/frogui/curator/usb_live_boot ]; then
+        /bin/sh /tmp/usb_live_bridge.sh start >/dev/null 2>&1 &
+        log_event "USB_LIVE_BRIDGE auto-started"
+    fi
+fi
+
 # Optional OnionOS-style Boot-to-Last-Game (opt-in: auto_relaunch=1 in prefs.cfg)
 if grep -q '^auto_relaunch=1' /mnt/sdcard/frogui/curator/prefs.cfg 2>/dev/null && [ -s /mnt/sdcard/frogui/recent.txt ]; then
     TOP_REC=$(head -n 1 /mnt/sdcard/frogui/recent.txt 2>/dev/null)
@@ -377,12 +388,12 @@ while true; do
             UI_CRASH_STREAK=0
         fi
         log_event "frogui exited pid=$UI_PID rc=$RC elapsed=${UI_ELAPSED}s launched=$UI_LAUNCHED streak=$UI_CRASH_STREAK"
-        # Boot-loop USB Rescue: if UI crashes 3x in a row (<5s), expose SD over USB Mass Storage
-        # so the handheld can be debugged & fixed over USB-C without removing the microSD card!
-        if [ "$UI_CRASH_STREAK" -ge 3 ] && [ -f /mnt/sdcard/cubegm/usb_mode.sh ]; then
-            log_event "USB_RESCUE triggered after $UI_CRASH_STREAK consecutive fast UI crashes"
+        # Boot-loop USB Rescue: if UI crashes 3x in a row (<5s), start USB Live Bridge (never kills icube!)
+        if [ "$UI_CRASH_STREAK" -ge 3 ] && [ -f /tmp/usb_live_bridge.sh ]; then
+            log_event "USB_RESCUE live bridge triggered after $UI_CRASH_STREAK consecutive fast UI crashes"
             UI_CRASH_STREAK=0
-            /bin/sh /mnt/sdcard/cubegm/usb_mode.sh run >> /tmp/treefrog_ui.log 2>&1
+            /bin/sh /tmp/usb_live_bridge.sh start >> /tmp/treefrog_ui.log 2>&1
+            sleep 5
             run_usb_debug_hook
             continue
         fi
@@ -457,6 +468,10 @@ while true; do
             prune_24h_logs
             sync
             run_usb_debug_hook
+            # Re-enable USB Live Bridge after standalone MTP exits if configured
+            if [ -f /tmp/usb_live_bridge.sh ] && [ -f /mnt/sdcard/frogui/curator/usb_live_boot ]; then
+                /bin/sh /tmp/usb_live_bridge.sh start >/dev/null 2>&1 &
+            fi
             sleep 0.2
             continue
         fi

@@ -263,6 +263,7 @@
 
   <div class="tabs">
     <button class="tab active" data-tab="emulator" onclick="switchTab('emulator')">R36HD Live Emulator & App Lab</button>
+    <button class="tab" data-tab="liveusb" onclick="switchTab('liveusb')">R36HD Real USB (Ao Vivo)</button>
     <button class="tab" data-tab="library" onclick="switchTab('library')">Library & Covers</button>
     <button class="tab" data-tab="patcher" onclick="switchTab('patcher')">PT-BR Auto-Patcher</button>
   </div>
@@ -331,6 +332,75 @@
           </div>
           <textarea id="codeEditor" class="code-editor" spellcheck="false"></textarea>
           <div id="buildOut" class="console-out muted">Ready — edits compile to native Mac .dylib (live preview) & MIPS32r2 .so (real R36HD hardware).</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- R36HD REAL HARDWARE USB LIVE MIRROR & REMOTE CONTROL TAB -->
+    <div id="tab-liveusb" class="hidden">
+      <div class="emu-layout">
+        <div>
+          <div class="r36-shell">
+            <div class="r36-shoulders">
+              <button class="r36-btn" style="flex:1;height:26px" onclick="usbTap('L2')">L2</button>
+              <button class="r36-btn" style="flex:1;height:26px" onclick="usbTap('L1')">L1</button>
+              <button class="r36-btn" style="flex:1;height:26px" onclick="usbTap('R1')">R1</button>
+              <button class="r36-btn" style="flex:1;height:26px" onclick="usbTap('R2')">R2</button>
+            </div>
+            <div class="r36-bezel">
+              <div class="r36-viewport">
+                <canvas id="usbCanvas" class="r36-screen" width="640" height="480" style="cursor:crosshair"></canvas>
+              </div>
+              <div class="r36-status">
+                <span id="usbConn">Aguardando R36HD via USB-C (1209:3001)...</span>
+                <span id="usbFps">0 FPS</span>
+              </div>
+            </div>
+            <div class="r36-controls">
+              <div class="dpad">
+                <div></div><button class="r36-btn" onclick="usbTap('UP')">▲</button><div></div>
+                <button class="r36-btn" onclick="usbTap('LEFT')">◀</button><div style="background:#14151c;border-radius:6px;"></div><button class="r36-btn" onclick="usbTap('RIGHT')">▶</button>
+                <div></div><button class="r36-btn" onclick="usbTap('DOWN')">▼</button><div></div>
+              </div>
+              <div class="mid-btns">
+                <button class="r36-btn pill-btn" onclick="usbTap('SELECT')">SELECT</button>
+                <button class="r36-btn pill-btn" onclick="usbTap('START')">START</button>
+              </div>
+              <div class="abxy">
+                <div></div><button class="r36-btn" onclick="usbTap('X')">X</button><div></div>
+                <button class="r36-btn" onclick="usbTap('Y')">Y</button><div></div><button class="r36-btn" onclick="usbTap('A')">A</button>
+                <div></div><button class="r36-btn" onclick="usbTap('B')">B</button><div></div>
+              </div>
+            </div>
+          </div>
+          <div class="toolbar" style="margin-top:12px;">
+            <button class="primary" id="usbStreamBtn" onclick="toggleUsbStream()">Pausar Espelhamento</button>
+            <button class="good" onclick="takeUsbScreenshot()">Tirar Print (PNG)</button>
+            <button onclick="refreshUsbStatus()">Reconectar USB</button>
+          </div>
+          <div class="muted" style="font-size:11.5px;margin-top:4px;">
+            Clique direto na tela acima para tocar no R36HD real, ou use o teclado: <strong>Setas</strong> = D-Pad · <strong>Enter/D</strong> = A · <strong>Esc/S/Backspace</strong> = B · <strong>Q/W</strong> = X/Y · <strong>A/E</strong> = L1/R1
+          </div>
+        </div>
+
+        <div>
+          <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px;margin-bottom:12px;">
+            <div style="font-weight:700;margin-bottom:6px;">R36HD Físico — Telemetria & Diagnóstico USB Live</div>
+            <div id="usbMeta" class="muted" style="font-size:12.5px;line-height:1.5;">
+              Conecte o cabo USB-C de dados na porta <strong>DATA/OTG</strong> do R36HD (com Modo USB Live ativo) para espelhar a tela ao vivo, controlar pelo Mac e capturar prints sem tirar o cartão SD.
+            </div>
+          </div>
+          <div class="toolbar">
+            <input id="usbShellCmd" type="text" value="tail -n 30 /mnt/sdcard/cubegm/logs/curator.log" style="flex:1;min-width:220px;" onkeydown="if(event.key==='Enter')runUsbShell()">
+            <button class="primary" onclick="runUsbShell()">Executar no R36HD</button>
+          </div>
+          <div class="toolbar" style="gap:6px;">
+            <button onclick="quickUsbCmd('free -m; uptime; ps | grep -E \"picoarch|curator|cubevol\"')">RAM & Processos</button>
+            <button onclick="quickUsbCmd('tail -n 40 /mnt/sdcard/cubegm/logs/curator.log')">Curator Log</button>
+            <button onclick="quickUsbCmd('tail -n 40 /mnt/sdcard/cubegm/logs/zhijack.log')">Boot Log</button>
+            <button onclick="quickUsbCmd('cat /tmp/curator_usb_bridge.log')">USB Bridge Log</button>
+          </div>
+          <pre id="usbShellOut" class="console-out" style="max-height:360px;min-height:240px;">Pronto — aguardando conexão com o R36HD real...</pre>
         </div>
       </div>
     </div>
@@ -445,9 +515,12 @@ async function api(url, opts) {
 function switchTab(name) {
   document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
   document.getElementById('tab-emulator').classList.toggle('hidden', name !== 'emulator');
+  document.getElementById('tab-liveusb').classList.toggle('hidden', name !== 'liveusb');
   document.getElementById('tab-library').classList.toggle('hidden', name !== 'library');
   document.getElementById('tab-patcher').classList.toggle('hidden', name !== 'patcher');
   if (name === 'patcher' && currentRoot) loadPobreMatches(false);
+  if (name === 'liveusb') startUsbStream();
+  else stopUsbStream();
 }
 
 let pobreData = null;
@@ -1338,6 +1411,194 @@ function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 function escapeAttr(s) { return escapeHtml(s); }
+
+/* ---- R36HD REAL HARDWARE LIVE USB MIRROR & REMOTE CONTROL ---- */
+let usbStreaming = false;
+let usbLastSeq = 0;
+let usbFrameCount = 0;
+let usbFpsTs = performance.now();
+let usbPollTimer = null;
+let usbBusy = false;
+const usbLut32 = new Uint32Array(65536);
+for (let v = 0; v < 65536; v++) {
+  const r = ((v >> 11) & 31); const g = ((v >> 5) & 63); const b = (v & 31);
+  const R = (r << 3) | (r >> 2);
+  const G = (g << 2) | (g >> 4);
+  const B = (b << 3) | (b >> 2);
+  usbLut32[v] = (255 << 24) | (B << 16) | (G << 8) | R; // ABGR little-endian for ImageData
+}
+
+function drawUsbFrameBuffer(buf, fmt) {
+  const canvas = document.getElementById('usbCanvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const img = ctx.createImageData(640, 480);
+  const dst = new Uint32Array(img.data.buffer);
+  const words = new Uint16Array(buf);
+  if (fmt === 2) {
+    let di = 0, si = 0, n = words.length;
+    while (si < n && di < 307200) {
+      const hdr = words[si++];
+      const cnt = (hdr & 0x7FFF) + 1;
+      if (hdr & 0x8000) {
+        const px32 = usbLut32[words[si++] || 0];
+        const end = Math.min(307200, di + cnt);
+        dst.fill(px32, di, end);
+        di = end;
+      } else {
+        const end = Math.min(307200, di + cnt);
+        while (di < end && si < n) dst[di++] = usbLut32[words[si++]];
+      }
+    }
+  } else {
+    const n = Math.min(307200, words.length);
+    for (let i = 0; i < n; i++) dst[i] = usbLut32[words[i]];
+  }
+  ctx.putImageData(img, 0, 0);
+}
+
+async function pollUsbOnce() {
+  if (!usbStreaming || usbBusy) return;
+  usbBusy = true;
+  try {
+    const r = await fetch('/api/device/frame?since=' + usbLastSeq, { cache: 'no-store' });
+    if (r.status === 204) {
+      document.getElementById('usbConn').textContent = 'CONECTADO · R36HD Real (USB 2.0 Live)';
+    } else if (r.ok) {
+      const seq = parseInt(r.headers.get('X-Frame-Seq') || '0', 10);
+      const fmt = parseInt(r.headers.get('X-Frame-Fmt') || '1', 10);
+      const ab = await r.arrayBuffer();
+      usbLastSeq = seq;
+      drawUsbFrameBuffer(ab, fmt);
+      usbFrameCount++;
+      const now = performance.now();
+      if (now - usbFpsTs >= 1000) {
+        const fps = (usbFrameCount * 1000 / (now - usbFpsTs)).toFixed(1);
+        document.getElementById('usbFps').textContent = fps + ' FPS · ' + Math.round(ab.byteLength / 1024) + ' KB';
+        usbFrameCount = 0;
+        usbFpsTs = now;
+      }
+      document.getElementById('usbConn').textContent = 'CONECTADO · R36HD Real (USB 2.0 Live)';
+    } else {
+      usbLastSeq = 0;
+      document.getElementById('usbConn').textContent = 'Aguardando R36HD via USB-C (1209:3001)...';
+      document.getElementById('usbFps').textContent = 'Offline';
+    }
+  } catch (e) {
+    usbLastSeq = 0;
+    document.getElementById('usbConn').textContent = 'Aguardando R36HD via USB-C...';
+  } finally {
+    usbBusy = false;
+    if (usbStreaming) {
+      const delay = document.getElementById('usbFps').textContent === 'Offline' ? 800 : 35;
+      usbPollTimer = setTimeout(pollUsbOnce, delay);
+    }
+  }
+}
+
+function startUsbStream() {
+  if (usbStreaming) return;
+  usbStreaming = true;
+  usbLastSeq = 0;
+  const btn = document.getElementById('usbStreamBtn');
+  if (btn) btn.textContent = 'Pausar Espelhamento';
+  refreshUsbStatus();
+  pollUsbOnce();
+}
+
+function stopUsbStream() {
+  usbStreaming = false;
+  if (usbPollTimer) { clearTimeout(usbPollTimer); usbPollTimer = null; }
+  const btn = document.getElementById('usbStreamBtn');
+  if (btn) btn.textContent = 'Retomar Espelhamento';
+}
+
+function toggleUsbStream() {
+  if (usbStreaming) stopUsbStream();
+  else startUsbStream();
+}
+
+async function refreshUsbStatus() {
+  try {
+    const st = await api('/api/device/status');
+    const meta = document.getElementById('usbMeta');
+    if (st.connected) {
+      const inf = st.info || {};
+      meta.innerHTML = `<strong style="color:var(--good)">CONECTADO AO R36HD FÍSICO</strong> · Endpoints ${st.ep_in}/${st.ep_out} · Fonte: <strong>${escapeHtml(inf.fb || '?')}</strong> · RAM livre: <strong>${Math.round((parseInt(inf.memfree_kb||0,10))/1024)} MB</strong>`;
+    } else {
+      meta.innerHTML = `<span style="color:var(--warn)">Desconectado:</span> ${escapeHtml(st.error || 'Plugue o R36HD na porta DATA/OTG')}`;
+    }
+  } catch (e) {}
+}
+
+async function usbTap(btnName, holdMs = 120) {
+  try {
+    await api('/api/device/input', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ button: btnName, hold_ms: holdMs }),
+    });
+  } catch (e) {}
+}
+
+function takeUsbScreenshot() {
+  const a = document.createElement('a');
+  a.href = '/api/device/screenshot.png?save=1&t=' + Date.now();
+  a.download = 'r36hd_live_' + Date.now() + '.png';
+  a.click();
+}
+
+async function runUsbShell() {
+  const cmd = document.getElementById('usbShellCmd').value.trim();
+  if (!cmd) return;
+  const out = document.getElementById('usbShellOut');
+  out.textContent = '$ ' + cmd + '\n...';
+  try {
+    const r = await api('/api/device/exec', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ cmd }),
+    });
+    out.textContent = '$ ' + cmd + '\n' + (r.output || '(sem saída)') + '\n[rc=' + r.rc + ']';
+  } catch (e) {
+    out.textContent = 'Erro: ' + e.message;
+  }
+}
+
+function quickUsbCmd(cmd) {
+  document.getElementById('usbShellCmd').value = cmd;
+  runUsbShell();
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const c = document.getElementById('usbCanvas');
+  if (c) {
+    c.addEventListener('click', (ev) => {
+      const rect = c.getBoundingClientRect();
+      const x = Math.round(((ev.clientX - rect.left) / rect.width) * 640);
+      const y = Math.round(((ev.clientY - rect.top) / rect.height) * 480);
+      api('/api/device/click', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ x, y }),
+      }).catch(() => {});
+    });
+  }
+});
+
+window.addEventListener('keydown', (ev) => {
+  const tab = document.getElementById('tab-liveusb');
+  if (!tab || tab.classList.contains('hidden')) return;
+  if (document.activeElement && ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+  const map = {
+    ArrowUp: 'UP', ArrowDown: 'DOWN', ArrowLeft: 'LEFT', ArrowRight: 'RIGHT',
+    Enter: 'A', KeyD: 'A', Backspace: 'B', Escape: 'B', KeyS: 'B',
+    KeyQ: 'X', KeyW: 'Y', KeyA: 'L1', KeyE: 'R1', Digit1: 'L2', Digit2: 'R2',
+    ShiftLeft: 'SELECT', ShiftRight: 'SELECT',
+  };
+  const b = map[ev.code];
+  if (b) { ev.preventDefault(); usbTap(b, 120); }
+});
 
 init();
 </script>

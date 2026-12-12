@@ -21,6 +21,8 @@
 #include <math.h>
 #include <time.h>
 #include <unistd.h>
+#include <fcntl.h>
+#include <sys/mman.h>
 #include <sys/time.h>
 #if defined(__APPLE__)
 #include <mach/mach.h>
@@ -46,6 +48,7 @@
 #include "curator_layout.h"
 #include "curator_series.h"
 #include "curator_log.h"
+#include "curator_ipc.h"
 
 #define SAMPLE_RATE   44100
 #define NAV_STACK_MAX 16
@@ -59,6 +62,93 @@ static retro_input_poll_t         input_poll_cb  = NULL;
 static retro_input_state_t        input_state_cb = NULL;
 
 static uint16_t g_fb[C_W * C_H]; /* 640x480 RGB565 = 614,400 B (0.586 MiB) */
+#ifdef __linux__
+static CuratorFbShm *g_fb_shm = NULL;
+static int           g_fb_shm_fd = -1;
+#endif
+static int  g_usb_modal_open = 0;
+static int  g_pending_mtp_launch = 0;
+static char g_usb_state[24] = "off"; /* "off" | "waiting" | "ready" | "connected" | "error" */
+static uint32_t g_usb_poll_tick = 0;
+
+static void usb_fb_shm_init(void) {
+#ifdef __linux__
+    if (g_fb_shm) return;
+    int fd = open(CURATOR_FB_SHM_PATH, O_RDWR | O_CREAT, 0666);
+    if (fd < 0) return;
+    if (ftruncate(fd, (off_t)sizeof(CuratorFbShm)) != 0) { close(fd); return; }
+    void *p = mmap(NULL, sizeof(CuratorFbShm), PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
+    if (p == MAP_FAILED) { close(fd); return; }
+    g_fb_shm = (CuratorFbShm *)p;
+    g_fb_shm_fd = fd;
+    g_fb_shm->magic  = CURATOR_FB_MAGIC;
+    g_fb_shm->width  = C_W;
+    g_fb_shm->height = C_H;
+    g_fb_shm->active = 1;
+    __sync_synchronize();
+#endif
+}
+
+static void usb_fb_shm_deinit(void) {
+#ifdef __linux__
+    if (g_fb_shm) {
+        g_fb_shm->active = 0;
+        __sync_synchronize();
+        munmap(g_fb_shm, sizeof(CuratorFbShm));
+        g_fb_shm = NULL;
+    }
+    if (g_fb_shm_fd >= 0) { close(g_fb_shm_fd); g_fb_shm_fd = -1; }
+#endif
+}
+
+static void usb_fb_shm_publish(void) {
+#ifdef __linux__
+    if (!g_fb_shm) return;
+    memcpy(g_fb_shm->pixels, g_fb, sizeof(g_fb));
+    __sync_synchronize();
+    g_fb_shm->seq++;
+#endif
+}
+
+static int usb_refresh_state(void) {
+#ifdef __linux__
+    char buf[24] = "off";
+    FILE *f = fopen(CURATOR_USB_STATE_PATH, "r");
+    if (f) {
+        if (fgets(buf, sizeof(buf), f)) {
+            char *nl = strpbrk(buf, "\r\n ");
+            if (nl) *nl = '\0';
+        }
+        fclose(f);
+    }
+    if (strcmp(buf, g_usb_state) != 0) {
+        snprintf(g_usb_state, sizeof(g_usb_state), "%s", buf);
+        return 1;
+    }
+#endif
+    return 0;
+}
+
+static void usb_live_set_enabled(int enable) {
+    char flagp[512];
+    snprintf(flagp, sizeof(flagp), "%s/frogui/curator/usb_live_boot", SD_ROOT);
+    if (enable) {
+        FILE *f = fopen(flagp, "w");
+        if (f) { fputs("1\n", f); fclose(f); }
+#ifdef __linux__
+        snprintf(g_usb_state, sizeof(g_usb_state), "waiting");
+        (void)!system("/bin/sh /mnt/sdcard/cubegm/usb_live_bridge.sh start >/dev/null 2>&1 &");
+#else
+        snprintf(g_usb_state, sizeof(g_usb_state), "ready");
+#endif
+    } else {
+        unlink(flagp);
+#ifdef __linux__
+        (void)!system("/bin/sh /mnt/sdcard/cubegm/usb_live_bridge.sh stop >/dev/null 2>&1 &");
+#endif
+        snprintf(g_usb_state, sizeof(g_usb_state), "off");
+    }
+}
 
 typedef enum {
     SCR_HOME = 0,
@@ -643,6 +733,20 @@ static void render_top_bar(const CuratorPalette *P) {
     hit_add(mx - 2, 6, mw + 16, 32, HIT_TOP_THEME, 0, 0);
 
     int sx = mx - 28;
+    /* Subtle USB Live status badge when bridge is active */
+    if (strcmp(g_usb_state, "ready") == 0 || strcmp(g_usb_state, "connected") == 0) {
+        int conn = (strcmp(g_usb_state, "connected") == 0);
+        const char *ulbl = conn ? "USB LIVE" : "USB";
+        int uw = typo_measure(TYPE_BADGE, ulbl) + 18;
+        int ux = mx - 8 - uw;
+        if (ux > x + 34) {
+            fill_rounded(g_fb, ux, 11, uw, 22, 6, conn ? P->positive : P->raised, 255);
+            if (!conn) stroke_rounded(g_fb, ux, 11, uw, 22, 6, 1, P->accent);
+            fill_rounded(g_fb, ux + 5, 19, 6, 6, 3, conn ? P->on_accent : P->accent, 255);
+            draw_role_text(g_fb, ux + 14, 15, uw - 16, ulbl, conn ? P->on_accent : P->accent, TYPE_BADGE);
+            sx = ux - 26;
+        }
+    }
     if (sx > x + 6) {
         icon_search(g_fb, sx, 15, P->text2);
         hit_add(sx - 6, 6, 26, 32, HIT_TOP_SEARCH, 0, 0);
@@ -1158,8 +1262,8 @@ static void render_settings(const CuratorPalette *P) {
         pt ? "Diário Gamer & Estatísticas"  : "Gaming Journal & Stats",
         pt ? "Ajustar Relógio Offline"      : "Set Offline Clock",
         pt ? "Saúde & Logs (Últimas 24h)"   : "Health & Crash Logs (24h)",
-        pt ? "USB Debug / Drive (Mac/PC)"   : "USB Debug / Drive (Mac/PC)",
-        pt ? "USB Live MTP (SD Montado)"    : "USB Live MTP (Keep SD Mounted)",
+        pt ? "Modo USB Live (Espelhar Mac)" : "USB Live Mode (Mac Mirror)",
+        pt ? "USB MTP (Transferir Arquivos)" : "USB MTP (File Transfer)",
         T(STR_CLEAR_ART_CACHE), T(STR_POWER_SHUTDOWN)
     };
     char vals[SETTINGS_COUNT][64];
@@ -1180,7 +1284,11 @@ static void render_settings(const CuratorPalette *P) {
     snprintf(vals[14], sizeof(vals[14]), "%s", pt ? "Abrir >" : "Open >");
     snprintf(vals[15], sizeof(vals[15]), "%s", pt ? "Ajustar >" : "Set >");
     snprintf(vals[16], sizeof(vals[16]), "%d %s >", log_files, pt ? "arq." : "files");
-    snprintf(vals[17], sizeof(vals[17]), "USB >");
+    snprintf(vals[17], sizeof(vals[17]), "%s >",
+             strcmp(g_usb_state, "connected") == 0 ? (pt ? "Conectado" : "Connected") :
+             strcmp(g_usb_state, "ready") == 0     ? (pt ? "Ativo" : "Active") :
+             strcmp(g_usb_state, "waiting") == 0   ? (pt ? "Iniciando" : "Starting") :
+                                                     (pt ? "Desligado" : "Off"));
     snprintf(vals[18], sizeof(vals[18]), "MTP >");
     snprintf(vals[19], sizeof(vals[19]), ">");
     snprintf(vals[20], sizeof(vals[20]), ">");
@@ -1337,6 +1445,71 @@ static void render_error_modal(const CuratorPalette *P) {
     hit_add(mx + 246, my + mh - 50, 140, 34, HIT_ERROR_BTN, 1, 0);
 }
 
+static void render_usb_modal(const CuratorPalette *P) {
+    int pt = (g_prefs.language == LANG_PT);
+    int conn = (strcmp(g_usb_state, "connected") == 0);
+    int ready = (strcmp(g_usb_state, "ready") == 0);
+    int on = (conn || ready || strcmp(g_usb_state, "waiting") == 0);
+
+    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 235 : 185);
+    hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
+    int mw = 520, mh = 286, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
+    draw_card(g_fb, P, mx, my, mw, mh, 14, 0);
+    hit_add(mx, my, mw, mh, HIT_NONE, 0, 0);
+    fill_rounded(g_fb, mx, my, 6, mh, 3, conn ? P->positive : (on ? P->accent : P->border), 255);
+
+    draw_role_text(g_fb, mx + 24, my + 18, mw - 140,
+                   pt ? "Modo USB Ativo · R36HD Live" : "USB Mode Active · R36HD Live",
+                   P->text, TYPE_SECTION);
+
+    const char *badge = conn  ? (pt ? "CONECTADO AO MAC" : "CONNECTED TO MAC")
+                      : ready ? (pt ? "AGUARDANDO MAC" : "WAITING FOR MAC")
+                      : on    ? (pt ? "INICIANDO..." : "STARTING...")
+                              : (pt ? "DESLIGADO" : "OFF");
+    int bw = typo_measure(TYPE_BADGE, badge) + 18;
+    fill_rounded(g_fb, mx + mw - 20 - bw, my + 18, bw, 24, 6,
+                 conn ? P->positive : (on ? P->accent : P->raised), 255);
+    draw_role_text(g_fb, mx + mw - 11 - bw, my + 22, bw - 12, badge,
+                   (conn || on) ? P->on_accent : P->text2, TYPE_BADGE);
+
+    const char *desc = conn
+        ? (pt ? "Espelhamento de tela ao vivo e controle remoto pelo Mac (R36HD Studio) estão ativos. Você pode fechar esta janela com B e navegar normalmente pelo Curator OS!"
+              : "Live screen mirroring and remote control from Mac (R36HD Studio) are active. Press B to close this window and browse Curator OS normally!")
+        : on
+        ? (pt ? "Conecte um cabo USB-C de dados na porta DATA/OTG do R36HD ao seu Mac e abra a aba 'R36HD Ao Vivo' no R36HD Studio. O cartão SD permanece montado e seguro."
+              : "Plug a USB-C data cable into the R36HD DATA/OTG port and your Mac, then open 'Live R36HD' in R36HD Studio. The SD card stays safely mounted.")
+        : (pt ? "A ponte USB Live está desligada (porta USB em modo Host para controles externos). Pressione A para ativar o Modo USB Live."
+              : "USB Live Bridge is off (USB port in Host mode for external controllers). Press A to enable USB Live Mode.");
+
+    draw_role_wrapped(g_fb, mx + 24, my + 58, mw - 48, 4, desc, P->text, TYPE_BODY, my + 54, my + 186);
+
+    char tech[128];
+    snprintf(tech, sizeof(tech), "USB-C Direto · 169.254.99.2 · 480 Mbps · %s",
+             pt ? "SD Montado · Sem Reinício" : "SD Mounted · No Reboot");
+    fill_rounded(g_fb, mx + 24, my + 184, mw - 48, 30, 8, P->raised, 255);
+    draw_role_text(g_fb, mx + 36, my + 191, mw - 72, tech, P->text2, TYPE_META);
+
+    draw_primary_btn(g_fb, P, mx + 24, my + mh - 52, 230, 36,
+                     on ? (pt ? "X: Desligar USB Live" : "X: Turn Off USB Live")
+                        : (pt ? "A: Ativar Modo USB"   : "A: Enable USB Mode"), 1, 0);
+    draw_secondary_btn(g_fb, P, mx + 268, my + mh - 52, 228, 36,
+                       pt ? "B: Voltar ao Sistema" : "B: Back to OS", 0, 0);
+}
+
+static void render_mtp_splash(const CuratorPalette *P) {
+    int pt = (g_prefs.language == LANG_PT);
+    fill_rect(g_fb, 0, 0, C_W, C_H, P->canvas);
+    int mw = 520, mh = 230, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
+    draw_card(g_fb, P, mx, my, mw, mh, 16, 0);
+    fill_rounded(g_fb, mx, my, 8, mh, 4, P->accent, 255);
+    draw_role_text(g_fb, mx + 28, my + 28, mw - 56,
+                   pt ? "Modo USB MTP Ativo" : "USB MTP Mode Active", P->accent, TYPE_HERO_TITLE);
+    draw_role_wrapped(g_fb, mx + 28, my + 76, mw - 56, 4,
+                      pt ? "O R36HD está pronto para transferência de arquivos via USB-C (MTP) com o cartão SD montado.\n\nDesconecte o cabo ou pressione B no aparelho para voltar ao Curator OS."
+                         : "R36HD is ready for USB-C file transfer (MTP) with the SD card safely mounted.\n\nUnplug the cable or press B on the handheld to return to Curator OS.",
+                      P->text, TYPE_BODY, my + 72, my + mh - 20);
+}
+
 /* ---- Unified Application Actions (Controller == Click, ZERO Divergence!) ---- */
 static void act_toggle_favorite(int gi) {
     if (gi < 0 || gi >= gm_count()) return;
@@ -1441,31 +1614,25 @@ static void act_apply_setting(int idx, int dir) {
         case 15: util_open_clock_modal(); break;
         case 16: util_open_logs_modal(); break;
         case 17: {
-            char lf[512], ltmp[520];
-            snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
-            snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
-            FILE *f = fopen(ltmp, "w");
-            if (f) {
-                fprintf(f, "standalone\n/mnt/sdcard/cubegm/usb_mode.sh\n");
-                fflush(f); fsync(fileno(f)); fclose(f);
-                rename(ltmp, lf);
+            usb_refresh_state();
+            if (strcmp(g_usb_state, "off") == 0 || strcmp(g_usb_state, "error") == 0) {
+                usb_live_set_enabled(1);
             }
-            clog_write("INFO", "UTIL_LAUNCH usb_mode.sh");
-            if (env_cb) env_cb(RETRO_ENVIRONMENT_SHUTDOWN, NULL);
+            g_usb_modal_open = 1;
+            clog_write("INFO", "UTIL_OPEN usb_live_modal state=%s", g_usb_state);
             break;
         }
         case 18: {
-            char lf[512], ltmp[520];
-            snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
-            snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
-            FILE *f = fopen(ltmp, "w");
-            if (f) {
-                fprintf(f, "standalone\n/mnt/sdcard/cubegm/usb_mtp.sh\n");
-                fflush(f); fsync(fileno(f)); fclose(f);
-                rename(ltmp, lf);
-            }
-            clog_write("INFO", "UTIL_LAUNCH usb_mtp.sh");
-            if (env_cb) env_cb(RETRO_ENVIRONMENT_SHUTDOWN, NULL);
+            /* Stop USB live bridge synchronously first, then show visible MTP splash */
+            char flagp[512];
+            snprintf(flagp, sizeof(flagp), "%s/frogui/curator/usb_live_boot", SD_ROOT);
+            unlink(flagp);
+#ifdef __linux__
+            (void)!system("/bin/sh /mnt/sdcard/cubegm/usb_live_bridge.sh stop >/dev/null 2>&1");
+#endif
+            snprintf(g_usb_state, sizeof(g_usb_state), "off");
+            g_pending_mtp_launch = 4;
+            clog_write("INFO", "UTIL_LAUNCH usb_mtp.sh (with splash)");
             break;
         }
         case 19: res_clear_all(); show_toast(T(STR_CACHE_CLEARED)); break;
@@ -1508,7 +1675,24 @@ static void handle_input(void) {
         return;
     }
 
-    /* 0a. In-OS Hardware Utility Modals (Clock / 24h Logs / Gaming Journal Stats) */
+    /* 0a. In-OS Hardware Utility Modals (USB Live / Clock / 24h Logs / Gaming Journal Stats) */
+    if (g_usb_modal_open) {
+        if (btn_back_pressed()) { g_usb_modal_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
+        else if (input_was_pressed(FROG_BTN_X)) {
+            int is_on = (strcmp(g_usb_state, "off") != 0 && strcmp(g_usb_state, "error") != 0);
+            usb_live_set_enabled(!is_on);
+            curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+        } else if (btn_confirm_pressed()) {
+            if (strcmp(g_usb_state, "off") == 0 || strcmp(g_usb_state, "error") == 0) {
+                usb_live_set_enabled(1);
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+            } else {
+                g_usb_modal_open = 0;
+                curator_sfx(CSFX_BACK, g_prefs.ui_sounds);
+            }
+        }
+        return;
+    }
     if (g_stats_modal_open) {
         if (btn_back_pressed() || btn_confirm_pressed()) { g_stats_modal_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
         return;
@@ -2035,6 +2219,8 @@ void retro_init(void) {
     clog_init(SD_ROOT);
     curator_prefs_load();
     input_init();
+    usb_fb_shm_init();
+    usb_refresh_state();
     font_init();
     int dual_font = font_load_dual("SourceSans3-Regular.ttf", "SourceSans3-Semibold.ttf");
     if (!dual_font) font_load_from_settings("alium_Nunito.ttf");
@@ -2131,6 +2317,7 @@ void retro_deinit(void) {
     journal_free();
     free(g_list_idx); g_list_idx = NULL; g_list_cap = g_list_count = 0;
     free(g_tl_row_sel); g_tl_row_sel = NULL; g_tl_row_cap = 0;
+    usb_fb_shm_deinit();
     input_deinit();
 }
 
@@ -2174,6 +2361,8 @@ static void render_attract_mode(const CuratorPalette *P) {
                    P->text2, TYPE_META);
 }
 
+int curator_handle_click(int x, int y);
+
 void retro_run(void) {
     uint64_t t_start = monotonic_us();
     uint32_t raw = 0;
@@ -2190,13 +2379,49 @@ void retro_run(void) {
         #undef RB
         input_set_ext_raw(raw);
     }
+    raw = input_get_raw_state();
 
-    if (raw != 0) {
+    /* Poll remote USB 640x480 clicks from Mac R36HD Studio */
+    int vcx = 0, vcy = 0, got_vclick = 0;
+    if (input_poll_virt_click(&vcx, &vcy)) {
+        got_vclick = 1;
+        g_idle_frames = 0;
+        if (g_attract_active) { g_attract_active = 0; g_input_lock_frames = 2; }
+        curator_handle_click(vcx, vcy);
+    }
+
+    if (raw != 0 || got_vclick) {
         g_idle_frames = 0;
         if (g_attract_active) { g_attract_active = 0; g_input_lock_frames = 4; }
     } else {
         g_idle_frames++;
         if (g_idle_frames == 3600) g_attract_active = 1; /* 60s idle -> Museum Attract Mode */
+    }
+
+    /* Refresh USB bridge status from tmpfs every ~0.5s (0 SD I/O) */
+    int usb_st_changed = 0;
+    if ((++g_usb_poll_tick % 30u) == 0) usb_st_changed = usb_refresh_state();
+
+    /* Pending USB MTP splash countdown: draw visible "Modo USB MTP Ativo" screen before exit */
+    if (g_pending_mtp_launch > 0) {
+        const CuratorPalette *P = curator_active_palette();
+        render_mtp_splash(P);
+        usb_fb_shm_publish();
+        if (video_cb) video_cb(g_fb, C_W, C_H, C_W * sizeof(uint16_t));
+        g_pending_mtp_launch--;
+        if (g_pending_mtp_launch == 0) {
+            char lf[512], ltmp[520];
+            snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
+            snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
+            FILE *f = fopen(ltmp, "w");
+            if (f) {
+                fprintf(f, "standalone\n/mnt/sdcard/cubegm/usb_mtp.sh\n");
+                fflush(f); fsync(fileno(f)); fclose(f);
+                rename(ltmp, lf);
+            }
+            if (env_cb) env_cb(RETRO_ENVIRONMENT_SHUTDOWN, NULL);
+        }
+        return;
     }
 
     /* 1. Input & State Transition */
@@ -2219,6 +2444,7 @@ void retro_run(void) {
     const CuratorPalette *P = curator_active_palette();
     long minute_now = (long)(time(NULL) / 60);
     int changed = (raw != 0) || (raw != g_prev_raw) || (g_input_lock_frames > 0)
+               || got_vclick || usb_st_changed
                || art_changed || (g_res.q_cnt > 0)             /* art arrived or is still queued */
                || dossier_ready || (g_c3_req_cnt > 0)          /* text arrived or is still wanted */
                || (g_toast_frames > 0)
@@ -2274,6 +2500,7 @@ void retro_run(void) {
         if (g_stats_modal_open)   render_stats_modal(P);
         if (g_clock_modal_open)   render_clock_modal(P);
         if (g_logs_modal_open)    render_logs_modal(P);
+        if (g_usb_modal_open)     render_usb_modal(P);
 
         if (g_toast_frames > 0) {
             g_toast_frames--;
@@ -2293,6 +2520,7 @@ void retro_run(void) {
     if (dt_us > g_ft_max_us) g_ft_max_us = dt_us;
 
     curator_audio_step(g_prefs.ui_sounds, g_prefs.ambient_music, audio_batch_cb, audio_cb);
+    if (do_render) usb_fb_shm_publish();
     if (video_cb) video_cb(g_fb, C_W, C_H, C_W * sizeof(uint16_t));
 }
 
@@ -2306,7 +2534,7 @@ int curator_handle_click(int x, int y) {
             case HIT_NONE: return 1;
             case HIT_MODAL_CLOSE:
                 g_letter_picker_open = g_year_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = 0;
-                g_stats_modal_open = g_clock_modal_open = g_logs_modal_open = 0;
+                g_stats_modal_open = g_clock_modal_open = g_logs_modal_open = g_usb_modal_open = 0;
                 res_slot_free(&g_res.lightbox, &g_res.mem_lightbox_bytes);
                 curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return 1;
             case HIT_TOP_TAB: nav_switch_top_tab(h->a); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;

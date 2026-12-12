@@ -10,6 +10,7 @@
 *.md
 !README.md
 !AGENTS.md
+!CHANGELOG.md
 !docs/**/*.md
 *.gen
 *.smd
@@ -56,6 +57,7 @@ __pycache__/
 *.pyo
 *.dylib
 *.so
+*.ko
 *.o
 .DS_Store
 ._*

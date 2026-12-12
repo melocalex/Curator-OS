@@ -91,6 +91,50 @@ build_mips() {
     exit 1
   fi
   ls -lh "$OUT/frogui_libretro_mips.so"
+
+  echo "==> Building Curator USB Live Bridge for R36HD MIPS32r2 ($OUT/curator_usb_bridge_mips)..."
+  zig cc -target mipsel-linux-gnueabihf.2.17 -mcpu=mips32r2 -mnan=legacy -mfp32 \
+    -O2 -Wl,-s -I"$CUR" \
+    "$ROOT/tools/curator_usb_bridge.c" \
+    -o "$OUT/curator_usb_bridge_mips"
+  ls -lh "$OUT/curator_usb_bridge_mips"
+
+  echo "==> Building Curator Direct USB-C Mac Kernel Module ($OUT/curator_mac_usb.ko)..."
+  zig cc -target mipsel-freestanding-none \
+    -mcpu=mips32r2 -mnan=legacy -msoft-float \
+    -fno-pic -fno-PIE -mlong-calls -fno-sanitize=undefined -fno-stack-protector \
+    -g0 -O0 -ffreestanding -nostdlib -Wall -Wextra \
+    -c "$ROOT/tools/curator_mac_usb.c" \
+    -o "$OUT/curator_mac_usb.ko"
+  # Safety gate: verify ZERO $gp ($28) touches (Linux MIPS current_thread_info!) & ZERO external R_MIPS_26!
+  python3 - "$OUT/curator_mac_usb.ko" <<'PYEOF'
+import struct, sys
+d = open(sys.argv[1], "rb").read()
+e_shoff = struct.unpack_from("<I", d, 32)[0]
+e_shentsize, e_shnum, e_shstrndx = struct.unpack_from("<HHH", d, 46)
+secs = [struct.unpack_from("<10I", d, e_shoff + i*e_shentsize) for i in range(e_shnum)]
+shstr = d[secs[e_shstrndx][4]:secs[e_shstrndx][4]+secs[e_shstrndx][5]]
+def sname(idx): return shstr[idx:shstr.index(b'\x00', idx)].decode()
+text_sh = [sh for sh in secs if sname(sh[0]) == ".text"][0]
+for i in range(0, text_sh[5], 4):
+    w = struct.unpack_from("<I", d, text_sh[4]+i)[0]
+    regs = ((w>>21)&31, (w>>16)&31, (w>>11)&31)
+    if 28 in regs or 26 in regs or 27 in regs:
+        sys.exit(f"FATAL: kernel reserved reg ($gp/$k0/$k1) touched at .text+0x{i:x}: 0x{w:08x}")
+sym_sh = [sh for sh in secs if sh[1] == 2][0]
+strtab = d[secs[sym_sh[6]][4]:secs[sym_sh[6]][4]+secs[sym_sh[6]][5]]
+syms = [(strtab[struct.unpack_from("<I", d, sym_sh[4]+o)[0]:strtab.index(b'\x00', struct.unpack_from("<I", d, sym_sh[4]+o)[0])].decode(),
+         struct.unpack_from("<IIIBBH", d, sym_sh[4]+o)[5]) for o in range(0, sym_sh[5], sym_sh[9])]
+for sh in secs:
+    if sh[1] == 9:
+        for o in range(0, sh[5], 8):
+            r_off, r_info = struct.unpack_from("<II", d, sh[4]+o)
+            if (r_info & 0xff) == 4 and syms[r_info >> 8][1] == 0:
+                sys.exit(f"FATAL: external R_MIPS_26 on {syms[r_info >> 8][0]}")
+undef = [nm for nm, shndx in syms if shndx == 0 and nm]
+print(f"curator_mac_usb.ko ABI GATE PASS: .text={text_sh[5]}B, $gp/$k0/$k1=0, ext_R_MIPS_26=0, syms={undef}")
+PYEOF
+  ls -lh "$OUT/curator_mac_usb.ko"
 }
 
 if [ "$TARGET" = "mac" ] || [ "$TARGET" = "both" ]; then build_mac; fi

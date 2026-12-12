@@ -2,11 +2,11 @@
 
 <img src="docs/screenshots/00_boot_splash.png" alt="Curator OS Atomic R36HD+ Boot Splash" width="520" />
 
-# Curator OS v5.2 & R36HD Studio
+# Curator OS v5.3 & R36HD Studio
 
-**A warm, contemporary, controller-first gaming library, animated franchise showcase & interactive museum — engineered from scratch in C99 for MIPS32r2 retro handhelds (`640×480`) with complete English & Português (Brasil) parity.**
+**A warm, contemporary, controller-first gaming library, animated franchise showcase & interactive museum — engineered from scratch in C99 for MIPS32r2 retro handhelds (`640×480`) with complete English & Português (Brasil) parity, plus live USB-C mirroring & remote control from macOS.**
 
-![Version](https://img.shields.io/badge/Curator%20OS-v5.2-0b6b62?style=flat-square)
+![Version](https://img.shields.io/badge/Curator%20OS-v5.3-0b6b62?style=flat-square)
 ![Platform](https://img.shields.io/badge/Hardware-HiChip%20HC16xx%20MIPS32r2-6366f1?style=flat-square)
 ![ELF](https://img.shields.io/badge/MIPS32%20.bss-3.00%20MiB%20(Tracked%20Pools%201.75--2.87%20MiB)-246343?style=flat-square)
 ![Consoles](https://img.shields.io/badge/Consoles-9%20Active%20%2B%20PS1%2FArcade%20Ready-8a3d00?style=flat-square)
@@ -20,6 +20,14 @@
 > **Curator OS v5.2** turns an inexpensive MIPS32r2 handheld into a tactile, fast, visually alive gaming collection and museum — combining Switch immediacy, SteamOS library craft, PSP XMB predictability, OnionOS quick-switching, and MinUI speed while keeping tracked frontend pools at **1.75–2.87 MiB** (designed ceiling `~4.3 MiB`, MIPS32 ELF `.bss = 3.00 MiB`) across **6,120 games**.
 
 ---
+
+## What's New in Curator OS v5.3 (see full [`CHANGELOG.md`](CHANGELOG.md))
+
+- **Direct USB-C ↔ USB-C Live Screen Mirroring, Remote Control & Shell Bridge (No USB-A Hub Needed!):**
+  - Custom 7.8 KB MIPS32r2 Linux `4.4.186` kernel module ([`tools/curator_mac_usb.c`](tools/curator_mac_usb.c)) that binds directly to an Apple Silicon MacBook (`05ac:1905` `AppleUSBDeviceNCM` / `en3`–`en4`) over a plain USB-C cable while keeping `/mnt/sdcard` mounted, verified by an automated `$gp`/`$k0/$k1`/relocation ABI gate in [`build_curator.sh`](build_curator.sh).
+  - Fast 16-bit RLE565 framebuffer streaming (`/tmp/curator_fb` SHM + `/dev/fb0` in-game fallback), remote controller + direct `640×480` click injection (`/tmp/curator_virt_joy` SHM), 1-click PNG screenshots, and remote shell diagnostics via the new **R36HD Real USB (Ao Vivo)** tab in R36HD Studio (`server.py` + `usb_bridge.py`).
+- **On-Device USB Status UI & Real Hardware Verification:**
+  - Top-bar **`USB`** / **`USB LIVE`** pill, dedicated **"Modo USB Ativo · R36HD Live"** settings modal, visible **"Modo USB MTP Ativo"** splash before `usb_mtp.sh`, and verified real-hardware R36HD MIPS32 telemetry (**`0.87–1.78 ms` avg frame time** across `49,416` frames, **`ft_min = 27–32 µs`**, **`0` PNG fallbacks**, **`69–79 MB` free RAM** during gameplay).
 
 ## What's New in Curator OS v5.2
 
