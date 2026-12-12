@@ -85,7 +85,7 @@ static void render_details(const CuratorPalette *P) {
         draw_classic_badge(g_fb, P, right_edge - bw_est, 6, ptier >= 2);
         right_edge -= (bw_est + 10);
     }
-    if (ser_top[0]) {
+    if (ser_top[0] && strcasecmp(ser_top, gm_title(gi)) != 0) {
         int sw = typo_measure(TYPE_META, ser_top);
         if (sw < 190 && right_edge - sw > 170) {
             int sx = right_edge - sw;
@@ -114,30 +114,33 @@ static void render_details(const CuratorPalette *P) {
     int fav = gm_fav(gi);
 
     if (g_st.sub_tab != 0) {
-        /* Compact 54px header on ALL secondary tabs (História, Galeria, Opiniões, Relacionados, Mais) */
-        hero_h = 54;
+        /* Compact 46px contextual reading/browsing header on secondary tabs (reclaims reading height!) */
+        hero_h = 46;
         fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
-        fill_rect(g_fb, 0, hero_y, 5, hero_h, (!P->is_hc && ptier >= 2) ? RGB565(214, 158, 36) : platform_accent_color(gm_plat_id(gi), P->is_dark));
+        fill_rect(g_fb, 0, hero_y, 4, hero_h, (!P->is_hc && ptier >= 2) ? RGB565(214, 158, 36) : platform_accent_color(gm_plat_id(gi), P->is_dark));
         int tx0 = 16;
-        if (has_cov) { res_blit_contained(g_fb, P, cov_slot, 14, hero_y + 7, 42, 40, 0); tx0 = 64; }
-        draw_role_text(g_fb, tx0, hero_y + 6, C_W - tx0 - 130, gm_title(gi), P->text, TYPE_SECTION);
-        draw_role_text(g_fb, tx0, hero_y + 30, C_W - tx0 - 130, sub, P->text2, TYPE_META);
+        if (has_cov) { res_blit_contained(g_fb, P, cov_slot, 14, hero_y + 5, 36, 36, 0); tx0 = 58; }
+        draw_role_text(g_fb, tx0, hero_y + 4, C_W - tx0 - 126, gm_title(gi), P->text, TYPE_ACTION);
+        draw_role_text(g_fb, tx0, hero_y + 24, C_W - tx0 - 126, sub, P->text2, TYPE_BADGE);
         if (avail) {
             const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
-            draw_primary_btn_ex(g_fb, P, C_W - 118, hero_y + 11, 102, 32, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
-            hit_add(C_W - 118, hero_y + 11, 102, 32, HIT_DET_PLAY, 0, 0);
+            draw_primary_btn_ex(g_fb, P, C_W - 114, hero_y + 8, 98, 30, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
+            hit_add(C_W - 114, hero_y + 8, 98, 30, HIT_DET_PLAY, 0, 0);
         }
     } else {
         int has_hero = draw_game_hero_banner(g_fb, P, gi, hero_y, 200);
         if (has_hero && has_cov) {
             hero_h = 200;
+            /* draw_game_hero_banner fades bottom into P->canvas, so P->text/P->text2 guarantee high contrast in Day & Night! */
+            uint16_t h_title = P->text;
+            uint16_t h_sub   = P->text2;
             int cov_w = 108, cov_h = 108;
             res_blit_contained(g_fb, P, cov_slot, 18, hero_y + hero_h - cov_h - 10, cov_w, cov_h, 1);
             int rx = 18 + cov_w + 16, rw = C_W - rx - 18;
             int t_single = (typo_measure(TYPE_HERO_TITLE, gm_title(gi)) <= rw);
             int title_y = t_single ? (hero_y + hero_h - 96) : (hero_y + hero_h - 122);
-            draw_role_wrapped(g_fb, rx, title_y, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, hero_y, hero_y + hero_h - 58);
-            draw_role_text(g_fb, rx, hero_y + hero_h - 65, rw - 80, sub, P->text2, TYPE_META);
+            draw_role_wrapped(g_fb, rx, title_y, rw, 2, gm_title(gi), h_title, TYPE_HERO_TITLE, hero_y, hero_y + hero_h - 58);
+            draw_role_text(g_fb, rx, hero_y + hero_h - 65, rw - 80, sub, h_sub, TYPE_META);
             if (je && je->stars > 0) {
                 for (int s = 0; s < 5; s++)
                     icon_star(g_fb, C_W - 90 + s * 14, hero_y + hero_h - 63, s < je->stars ? P->warning : P->separator, s < je->stars);
@@ -161,10 +164,9 @@ static void render_details(const CuratorPalette *P) {
                 hit_add(rx, btn_y, 174, 34, HIT_DET_PLAY, 0, 0);
             }
         } else if (has_cov || cov_st == RES_ST_PENDING) {
-            hero_h = large ? 152 : 140;
-            fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
-            fill_rect(g_fb, 0, hero_y, 5, hero_h, (!P->is_hc && ptier >= 2) ? RGB565(214, 158, 36) : platform_accent_color(gm_plat_id(gi), P->is_dark));
-            int aw = 102, ah = hero_h - 18;
+            hero_h = large ? 156 : 144;
+            draw_atmos_stage(g_fb, P, 0, hero_y, C_W, hero_h, platform_accent_color(gm_plat_id(gi), P->is_dark));
+            int aw = 106, ah = hero_h - 18;
             if (has_cov) res_blit_contained(g_fb, P, cov_slot, 20, hero_y + 9, aw, ah, 1);
             else         fill_rounded(g_fb, 20, hero_y + 9, aw, ah, 8, P->raised, 255);
             int rx = 20 + aw + 18, rw = C_W - rx - 18;
@@ -189,13 +191,14 @@ static void render_details(const CuratorPalette *P) {
                 hit_add(rx, btn_y, 174, 34, HIT_DET_PLAY, 0, 0);
             }
         } else {
-            /* Clean No-Image Compact Header (zero giant void!) */
-            hero_h = large ? 124 : 114;
-            fill_rect(g_fb, 0, hero_y, C_W, hero_h, P->surface);
-            fill_rect(g_fb, 0, hero_y, 5, hero_h, platform_accent_color(gm_plat_id(gi), P->is_dark));
+            /* Clean No-Image Compact Stage (dynamic height prevents long 2-line titles from colliding with buttons!) */
             int rx = 22, rw = C_W - 44;
-            int th = draw_role_wrapped(g_fb, rx, hero_y + 10, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, hero_y, hero_y + 66);
-            draw_role_text(g_fb, rx, hero_y + 12 + th, rw, sub, P->text2, TYPE_META);
+            int th_est = draw_role_wrapped(g_fb, rx, -9999, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, -1, 0);
+            hero_h = 10 + th_est + 26 + 44;
+            if (hero_h < (large ? 124 : 114)) hero_h = large ? 124 : 114;
+            draw_atmos_stage(g_fb, P, 0, hero_y, C_W, hero_h, platform_accent_color(gm_plat_id(gi), P->is_dark));
+            int th = draw_role_wrapped_clean(g_fb, rx, hero_y + 10, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, hero_y, hero_y + hero_h - 60);
+            draw_role_text(g_fb, rx, hero_y + 13 + th, rw, sub, P->text2, TYPE_META);
             int btn_y = hero_y + hero_h - 40;
             if (avail) {
                 const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
@@ -277,25 +280,48 @@ static void render_details(const CuratorPalette *P) {
             cy += 32;
         }
         if (d && d->gallery_cnt > 0) {
-            int show_n = d->gallery_cnt > 3 ? 3 : (int)d->gallery_cnt;
-            int gw = (content_w - (show_n - 1) * 10) / show_n;
-            if (gw > 184) gw = 184;
-            int gh = 92;
-            if (cy + gh > clip_y0 && cy < clip_y1) {
-                for (int k = 0; k < show_n; k++) {
-                    int gx = 20 + k * (gw + 10);
-                    const char *gp = c3_dstr(d, d->gallery[k].thumb_r565_off);
-                    if (!gp[0]) gp = c3_dstr(d, d->gallery[k].path_off);
-                    draw_path_art(g_fb, P, gp, RES_VAR_CARD, gx, cy, gw, gh, 1);
-                    hit_add(gx, cy, gw, gh, HIT_DET_GALLERY_IMG, k, 0);
-                }
+            /* Only render verified gallery strip if at least 1 asset is READY or PENDING (never 3 blank dark slabs!) */
+            int valid_k[3], valid_n = 0;
+            for (int k = 0; k < (int)d->gallery_cnt && valid_n < 3; k++) {
+                const char *gp = c3_dstr(d, d->gallery[k].thumb_r565_off);
+                if (!gp[0]) gp = c3_dstr(d, d->gallery[k].path_off);
+                const ResImgSlot *gslot = NULL;
+                int gst = gp[0] ? res_art_query(gp, RES_VAR_CARD, 1, &gslot) : RES_ST_MISSING;
+                if (gst == RES_ST_READY || gst == RES_ST_PENDING) valid_k[valid_n++] = k;
             }
-            cy += gh + 12;
+            if (valid_n > 0) {
+                int gw = (content_w - (valid_n - 1) * 10) / valid_n;
+                if (gw > 184) gw = 184;
+                int gh = 92;
+                if (cy + gh > clip_y0 && cy < clip_y1) {
+                    for (int vi = 0; vi < valid_n; vi++) {
+                        int k = valid_k[vi];
+                        int gx = 20 + vi * (gw + 10);
+                        const char *gp = c3_dstr(d, d->gallery[k].thumb_r565_off);
+                        if (!gp[0]) gp = c3_dstr(d, d->gallery[k].path_off);
+                        draw_path_art(g_fb, P, gp, RES_VAR_CARD, gx, cy, gw, gh, 1);
+                        hit_add(gx, cy, gw, gh, HIT_DET_GALLERY_IMG, k, 0);
+                    }
+                }
+                cy += gh + 12;
+            }
         }
         if (tr[0]) {
-            cy += draw_section_hdr_vp(g_fb, P, 20, cy, content_w, T(STR_DID_YOU_KNOW), P->accent, 60, clip_y0, clip_y1);
-            cy += draw_role_wrapped(g_fb, 20, cy, content_w, 0, tr, P->text2, TYPE_BODY, clip_y0, clip_y1);
-            cy += 10;
+            /* Editorial Trivia Callout — left accent bar, quiet surface wash (no noisy rounded box!) */
+            int tr_h = draw_role_wrapped(g_fb, 34, -9999, content_w - 22, 0, tr, P->text2, TYPE_BODY, -1, 0);
+            int box_h = 26 + tr_h + 10;
+            if (cy + box_h > clip_y0 && cy < clip_y1) {
+                int y0 = cy < clip_y0 ? clip_y0 : cy;
+                int y1 = (cy + box_h) > clip_y1 ? clip_y1 : (cy + box_h);
+                if (y1 > y0) {
+                    fill_rect(g_fb, 20, y0, content_w, y1 - y0, P->surface);
+                    fill_rect(g_fb, 20, y0, 3, y1 - y0, P->accent);
+                }
+                if (cy + 6 >= clip_y0 && cy + 24 <= clip_y1)
+                    draw_role_text(g_fb, 34, cy + 6, content_w - 22, T(STR_DID_YOU_KNOW), P->accent, TYPE_BADGE);
+                draw_role_wrapped(g_fb, 34, cy + 25, content_w - 22, 0, tr, P->text, TYPE_BODY, clip_y0, clip_y1);
+            }
+            cy += box_h + 10;
         }
         if (!hk[0] && !tr[0]) {
             const char *msg = (g_prefs.language == LANG_PT)
@@ -359,29 +385,27 @@ static void render_details(const CuratorPalette *P) {
         }
         if (d && blks && bcnt > 0 && has_prose) {
             int top_off = clip_y0;
-            /* Explicit on-screen tier & license attribution (Rule #2: Wikipedia CC BY-SA vs Curated Dossier!) */
+            /* Explicit on-screen tier & license attribution via SourceReference primitive! */
             const char *src_all = c3_dstr(d, d->sources_off);
             int is_wiki = (strstr(src_all, "Wikipedia") != NULL || strstr(src_all, "wikipedia") != NULL || strstr(src_all, "CC BY-SA") != NULL);
             if (is_wiki || gm_enrich_tier(gi) >= 2) {
                 const char *badge_lbl = is_wiki
                     ? "Wikipedia (CC BY-SA)"
                     : (use_pt ? "Dossiê Curado · Fontes Citadas" : "Curated Dossier · Sources Cited");
-                int bw = typo_measure(TYPE_BADGE, badge_lbl) + 14;
-                fill_rounded(g_fb, 20, top_off, bw, 18, 5, P->raised, 255);
-                draw_role_text(g_fb, 27, top_off + 2, bw - 10, badge_lbl, is_wiki ? P->text2 : P->positive, TYPE_BADGE);
-                top_off += 22;
+                top_off += draw_source_ref(g_fb, P, 26, top_off, content_w - 8, badge_lbl, NULL, is_wiki, clip_y0, clip_y1);
             }
             if (fallback_lang_notice) {
                 const char *fl = use_pt
                     ? "Tradução em PT-BR pendente — exibindo texto original em inglês."
                     : "English version pending — showing Portuguese text.";
-                draw_role_text(g_fb, 20, top_off, content_w, fl, P->warning, TYPE_BADGE);
+                draw_role_text(g_fb, 26, top_off, content_w - 8, fl, P->warning, TYPE_BADGE);
                 top_off += 20;
             }
+            int read_w = content_w - 10;
             uint64_t okey = ((uint64_t)(uint32_t)gi << 24) ^ ((uint64_t)(use_pt ? 1 : 0) << 20)
-                          ^ ((uint64_t)(large ? 1 : 0) << 19) ^ ((uint64_t)content_w << 4)
+                          ^ ((uint64_t)(large ? 1 : 0) << 19) ^ ((uint64_t)read_w << 4)
                           ^ (uint64_t)g_cdb3.generation ^ 0x1000000000000000ULL;
-            layout_ensure_blocks(okey, d->raw_buf, d->raw_len, blks, bcnt, content_w);
+            layout_ensure_blocks(okey, d->raw_buf, d->raw_len, blks, bcnt, read_w);
 
             /* If returning from Search or language toggle with an anchor, restore once! */
             if (g_restore_anchor_pending) {
@@ -393,7 +417,7 @@ static void render_details(const CuratorPalette *P) {
             if (g_details_scroll_px > g_details_max_px) g_details_scroll_px = g_details_max_px;
             if (g_details_scroll_px < 0) g_details_scroll_px = 0;
 
-            layout_draw_visible(g_fb, P, d->raw_buf, d->raw_len, 20, top_off, clip_y1, g_details_scroll_px);
+            layout_draw_visible(g_fb, P, d->raw_buf, d->raw_len, 26, top_off, clip_y1, g_details_scroll_px);
             draw_scrollbar(g_fb, P, C_W - 14, top_off, vh, g_details_scroll_px, g_art_layout.total_height, vh);
         } else {
             const char *nh = (g_prefs.language == LANG_PT)
@@ -415,21 +439,25 @@ static void render_details(const CuratorPalette *P) {
                 int r = k / 2, c = k % 2;
                 int gx = 20 + c * (cw + gap), gy = clip_y0 + r * (ch + gap);
                 int foc = (body_foc && g_st.scroll == k);
-                draw_card(g_fb, P, gx, gy, cw, ch, 8, foc);
-                if (foc) draw_focus_ring(g_fb, P, gx, gy, cw, ch, 8, 0);
+                if (foc) {
+                    fill_rounded(g_fb, gx - 2, gy - 2, cw + 4, ch + 4, 9, P->raised, 255);
+                    draw_focus_frame(g_fb, P, gx - 2, gy - 2, cw + 4, ch + 4, 9, 0);
+                } else if (P->is_hc) {
+                    stroke_rounded(g_fb, gx, gy, cw, ch, 8, 1, P->separator);
+                }
                 if (d && k < db_gcnt) {
                     const char *gp = c3_dstr(d, d->gallery[k].thumb_r565_off);
                     if (!gp[0]) gp = c3_dstr(d, d->gallery[k].path_off);
-                    draw_path_art(g_fb, P, gp, RES_VAR_CARD, gx + 6, gy + 6, cw - 12, ch - 34, 0);
+                    draw_path_art(g_fb, P, gp, RES_VAR_CARD, gx + 4, gy + 4, cw - 8, ch - 28, 1);
                     const char *cap = (g_prefs.language == LANG_PT && d->gallery[k].cap_pt_off)
                                     ? c3_dstr(d, d->gallery[k].cap_pt_off) : c3_dstr(d, d->gallery[k].cap_en_off);
-                    draw_role_text(g_fb, gx + 8, gy + ch - 24, cw - 16,
-                                   cap[0] ? cap : gallery_kind_label(d->gallery[k].kind), P->text2, TYPE_BADGE);
+                    draw_role_text(g_fb, gx + 6, gy + ch - 21, cw - 12,
+                                   cap[0] ? cap : gallery_kind_label(d->gallery[k].kind), foc ? P->text : P->text2, TYPE_BADGE);
                 } else {
                     int uk = k - db_gcnt;
                     if (uk >= 0 && uk < g_user_shot_cnt) {
-                        draw_path_art(g_fb, P, g_user_shots[uk], RES_VAR_CARD, gx + 6, gy + 6, cw - 12, ch - 34, 0);
-                        draw_role_text(g_fb, gx + 8, gy + ch - 24, cw - 16,
+                        draw_path_art(g_fb, P, g_user_shots[uk], RES_VAR_CARD, gx + 4, gy + 4, cw - 8, ch - 28, 1);
+                        draw_role_text(g_fb, gx + 6, gy + ch - 21, cw - 12,
                                        g_prefs.language == LANG_PT ? "Captura pessoal (SD)" : "Personal capture (SD)",
                                        P->accent, TYPE_BADGE);
                     }
@@ -453,7 +481,7 @@ static void render_details(const CuratorPalette *P) {
         g_details_max_px = 0;
 
     } else if (g_st.sub_tab == 3) {
-        /* TAB 3: HONEST ATTRIBUTED OPINIONS & VERIFIED SCORES (ZERO synthetic 2024!) */
+        /* TAB 3: LEARN MODE — Distinct Editorial ReviewExcerpts (Source-Aware, Zero Fabricated Scores!) */
         int cy = clip_y0 - g_details_scroll_px;
         int start_y = cy;
         if (d && d->opinions_cnt > 0) {
@@ -468,31 +496,9 @@ static void render_details(const CuratorPalette *P) {
                 const char *tier_tag = is_via_wiki
                     ? "via Wikipedia"
                     : (g_prefs.language == LANG_PT ? "Crítica verificada" : "Verified review");
-                char hdr[192];
-                if (op->year > 0 && sc[0])
-                    snprintf(hdr, sizeof(hdr), "%s · %s (%u) — %s · %s", opinion_kind_label(op->kind), src, (unsigned)op->year, sc, tier_tag);
-                else if (sc[0])
-                    snprintf(hdr, sizeof(hdr), "%s · %s — %s · %s", opinion_kind_label(op->kind), src, sc, tier_tag);
-                else if (op->year > 0)
-                    snprintf(hdr, sizeof(hdr), "%s · %s (%u) · %s", opinion_kind_label(op->kind), src, (unsigned)op->year, tier_tag);
-                else
-                    snprintf(hdr, sizeof(hdr), "%s · %s · %s", opinion_kind_label(op->kind), src, tier_tag);
-
-                if (cy + 20 > clip_y0 && cy < clip_y1)
-                    draw_role_text(g_fb, 20, cy, content_w, hdr, sc[0] ? P->positive : P->accent, TYPE_ACTION);
-                cy += 22;
-                if (txt[0]) {
-                    cy += draw_role_wrapped(g_fb, 20, cy, content_w, 0, txt, P->text, TYPE_BODY, clip_y0, clip_y1);
-                    cy += 4;
-                }
-                if (ed[0] || loc[0]) {
-                    char prov[180];
-                    snprintf(prov, sizeof(prov), "%s%s%s", ed, (ed[0] && loc[0]) ? " · " : "", loc);
-                    if (cy + 16 > clip_y0 && cy < clip_y1)
-                        draw_role_text(g_fb, 20, cy, content_w, prov, P->text2, TYPE_BADGE);
-                    cy += 20;
-                }
-                cy += 8;
+                cy += draw_review_excerpt(g_fb, P, 20, cy, content_w,
+                                          opinion_kind_label(op->kind), src, (unsigned)op->year,
+                                          sc, ed, tier_tag, txt, clip_y0, clip_y1);
             }
         } else {
             const char *no_op = (g_prefs.language == LANG_PT)
@@ -506,9 +512,9 @@ static void render_details(const CuratorPalette *P) {
         draw_scrollbar(g_fb, P, C_W - 14, clip_y0, view_h, g_details_scroll_px, total_h, view_h);
 
     } else if (g_st.sub_tab == 4) {
-        /* TAB 4: RELATED GAMES + DISCOVER SERIES JUMP */
+        /* TAB 4: DISCOVER MODE — Cover-Led Related Games & Franchise Journey Link */
         int row_y = clip_y0;
-        int row_h = 54, gap = 8;
+        int row_h = 72, gap = 8;
         int vis = view_h / (row_h + gap);
         if (vis < 1) vis = 1;
         int rel_cnt = d ? (int)d->relations_cnt : 0;
@@ -525,27 +531,56 @@ static void render_details(const CuratorPalette *P) {
                 uint16_t bg  = (!P->is_hc && sb->theme) ? sb->theme->surface : P->raised;
                 uint16_t acc = (!P->is_hc && sb->theme) ? sb->theme->accent  : P->accent;
                 uint16_t fg  = (!P->is_hc && sb->theme) ? sb->theme->text    : P->text;
+                uint16_t fg2 = (!P->is_hc && sb->theme) ? sb->theme->text2   : P->text2;
                 fill_rounded(g_fb, 20, ry, content_w, row_h, 10, bg, 255);
-                fill_rounded(g_fb, 20, ry, 6, row_h, 3, acc, 255);
-                if (foc) draw_focus_ring(g_fb, P, 20, ry, content_w, row_h, 10, 0);
+                fill_rounded(g_fb, 20, ry, 5, row_h, 2, acc, 255);
+                if (foc) draw_focus_frame(g_fb, P, 20, ry, content_w, row_h, 10, 0);
+                /* Preview up to 2 franchise covers on right */
+                for (int m = 0; m < 2 && m < sb->count; m++)
+                    draw_game_cover(g_fb, P, sb->games[m], RES_VAR_THUMB, 20 + content_w - 110 + m * 50, ry + 8, 46, row_h - 16, 1);
+                draw_role_text(g_fb, 34, ry + 10, content_w - 150, T(STR_DISCOVER_SERIES), acc, TYPE_BADGE);
                 char sl[96];
-                snprintf(sl, sizeof(sl), "%s: %s (%d)", T(STR_DISCOVER_SERIES),
-                         sb->theme ? (g_prefs.language == LANG_PT ? sb->theme->name_pt : sb->theme->name_en) : sb->name,
-                         sb->total_matching);
-                draw_role_text(g_fb, 36, ry + 15, content_w - 48, sl, fg, TYPE_ACTION);
+                snprintf(sl, sizeof(sl), "%s", sb->theme ? (g_prefs.language == LANG_PT ? sb->theme->name_pt : sb->theme->name_en) : sb->name);
+                draw_role_text(g_fb, 34, ry + 27, content_w - 150, sl, fg, TYPE_SECTION);
+                char sub_s[64];
+                if (sb->year_max > 0 && sb->year_min < 9999)
+                    snprintf(sub_s, sizeof(sub_s), "%d–%d · %d %s", sb->year_min, sb->year_max, sb->total_matching,
+                             sb->total_matching == 1
+                                 ? (g_prefs.language == LANG_PT ? "jogo na coleção" : "game in library")
+                                 : (g_prefs.language == LANG_PT ? "jogos na coleção" : "games in library"));
+                else
+                    i18n_fmt_games_count(sb->total_matching, sub_s, sizeof(sub_s));
+                draw_role_text(g_fb, 34, ry + 51, content_w - 150, sub_s, fg2, TYPE_BADGE);
                 hit_add(20, ry, content_w, row_h, HIT_DET_SERIES, ser_idx, 0);
             } else if (d) {
                 int r = row - (ser_idx >= 0 ? 1 : 0);
                 if (r < 0 || r >= rel_cnt) continue;
                 int tgi = (int)d->relations[r].target_idx;
                 if (tgi < 0 || tgi >= gm_count()) continue;
-                draw_card(g_fb, P, 20, ry, content_w, row_h, 8, foc);
-                if (foc) draw_focus_ring(g_fb, P, 20, ry, content_w, row_h, 8, 0);
-                draw_game_art(g_fb, P, tgi, RES_VAR_THUMB, 28, ry + 6, 42, row_h - 12, 1);
-                draw_role_text(g_fb, 80, ry + 7, content_w - 96, gm_title(tgi), P->text, TYPE_ACTION);
+                /* Frameless quiet discovery row; focused row lifts into raised surface + FocusFrame */
+                if (foc) {
+                    fill_rounded(g_fb, 20, ry, content_w, row_h, 9, P->raised, 255);
+                    draw_focus_frame(g_fb, P, 20, ry, content_w, row_h, 9, 0);
+                } else {
+                    fill_rect(g_fb, 20, ry + row_h + 3, content_w, 1, P->separator);
+                }
+                draw_game_cover(g_fb, P, tgi, RES_VAR_CARD, 26, ry + 5, 62, row_h - 10, 0);
+                /* Meaningful relationship label + platform/year */
+                int same_ser = (gm_series(gi)[0] && gm_series(tgi)[0] && strcasecmp(gm_series(gi), gm_series(tgi)) == 0);
+                int same_dev = (gm_dev(gi)[0] && gm_dev(tgi)[0] && strcasecmp(gm_dev(gi), gm_dev(tgi)) == 0);
+                const char *rel_tag = same_ser ? (g_prefs.language == LANG_PT ? "Mesma franquia" : "Same franchise")
+                                    : same_dev ? (g_prefs.language == LANG_PT ? "Mesmo estúdio" : "Same developer")
+                                               : (g_prefs.language == LANG_PT ? "Relacionado" : "Related");
+                char meta_r[80];
+                int tyr = gm_year(tgi);
+                if (tyr > 0) snprintf(meta_r, sizeof(meta_r), "%s  ·  %s · %d", rel_tag, gm_plat_name(tgi), tyr);
+                else         snprintf(meta_r, sizeof(meta_r), "%s  ·  %s", rel_tag, gm_plat_name(tgi));
+                draw_role_text(g_fb, 98, ry + 6, content_w - 110, meta_r, foc ? P->accent : P->text2, TYPE_BADGE);
+                draw_role_text(g_fb, 98, ry + 22, content_w - 110, gm_title(tgi), P->text, TYPE_ACTION);
                 const char *rs = (g_prefs.language == LANG_PT && d->relations[r].reason_pt_off)
                                ? c3_dstr(d, d->relations[r].reason_pt_off) : c3_dstr(d, d->relations[r].reason_en_off);
-                draw_role_text(g_fb, 80, ry + 28, content_w - 96, rs[0] ? rs : gm_plat_name(tgi), P->text2, TYPE_META);
+                if (rs[0])
+                    draw_role_wrapped_clean(g_fb, 98, ry + 43, content_w - 110, 1, rs, P->text2, TYPE_META, clip_y0, clip_y1);
                 hit_add(20, ry, content_w, row_h, HIT_DET_REL_ROW, tgi, 0);
             }
         }
@@ -554,6 +589,7 @@ static void render_details(const CuratorPalette *P) {
                            g_prefs.language == LANG_PT ? "Nenhuma relação verificada cadastrada ainda." : "No verified related titles yet.",
                            P->text2, TYPE_BODY);
         }
+        draw_scrollbar(g_fb, P, C_W - 14, clip_y0, view_h, first, total_rows, vis);
         g_details_max_px = 0;
 
     } else {

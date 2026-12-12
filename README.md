@@ -2,11 +2,11 @@
 
 <img src="docs/screenshots/00_boot_splash.png" alt="Curator OS Atomic R36HD+ Boot Splash" width="520" />
 
-# Curator OS v5.5 & R36HD Studio
+# Curator OS v5.6 & R36HD Studio
 
-**A warm, contemporary, controller-first gaming library, semantic search engine, animated franchise showcase & interactive museum — engineered from scratch in C99 for MIPS32r2 retro handhelds (`640×480`) with deep `picoarch` integration, updated MIPS32 cores, direct USB-C live mirroring/OTA from macOS, and complete English & Português (Brasil) parity.**
+**A warm, contemporary, controller-first gaming library, semantic search engine, animated franchise showcase & interactive museum — engineered from scratch in C99 for MIPS32r2 retro handhelds (`640×480`) with PLAY / DISCOVER / LEARN console visual craft, deep `picoarch` integration, updated MIPS32 cores, direct USB-C live mirroring/OTA from macOS, and complete English & Português (Brasil) parity.**
 
-![Version](https://img.shields.io/badge/Curator%20OS-v5.5-0b6b62?style=flat-square)
+![Version](https://img.shields.io/badge/Curator%20OS-v5.6-0b6b62?style=flat-square)
 ![Platform](https://img.shields.io/badge/Hardware-HiChip%20HC16xx%20MIPS32r2-6366f1?style=flat-square)
 ![Search](https://img.shields.io/badge/Search-SQLite%20%2B%20CSX1%20482KB%20(%3C0.3ms)-246343?style=flat-square)
 ![Cores](https://img.shields.io/badge/MIPS32%20Cores-6%20Updated%20%2B%20Single--Finger%20Hotkeys-8a3d00?style=flat-square)
@@ -24,6 +24,15 @@
 ## Visual Tour (`640×480` Native RGB565 Captures)
 
 Every image below is captured **1:1 at native `640×480` RGB565** directly from the compiled C99 frontend — zero desktop mockups. Captures with the green **`• USB LIVE`** badge were grabbed live off a physical **R36HD** handheld over USB-C.
+
+### v5.6 Console Identity Overhaul — PLAY / DISCOVER / LEARN (`640×480` Native RGB565)
+| Cinematic Full-Bleed Home Hero & Frameless 4-Box Shelves | Day Mode (English) — Warm Reading Room + Mint Contrast | High Contrast + Large Text Accessibility Reflow |
+| :---: | :---: | :---: |
+| ![v5.6 Home Night](docs/screenshots/v56_01_home_hero_night.png) | ![v5.6 Home Day EN](docs/screenshots/v56_02_home_hero_day_en.png) | ![v5.6 Home HC Large](docs/screenshots/v56_03_home_hc_large.png) |
+
+| Editorial History Reader (Left Heading Bars · Zero Boxes) | Source-Aware `ReviewExcerpt` Cards (Score Pills) | Magazine Masthead Exhibition Reader (Untruncated Intro) |
+| :---: | :---: | :---: |
+| ![v5.6 Details History Day](docs/screenshots/v56_04_details_history_day.png) | ![v5.6 Details Opinions Night](docs/screenshots/v56_05_details_opinions_night.png) | ![v5.6 Exhibit Magazine Day](docs/screenshots/v56_06_exhibit_magazine_day.png) |
 
 ### v5.5 Highlights — Home, Polished Console Browser & Cover Grid *(Physical R36HD Hardware Captures)*
 | Home + "Jogados recentemente" Shelf (`• USB LIVE`) | Polished SNES Browser (`30px` Controls · `◆ OBRA-PRIMA`) | 4×2 Cover Grid Mode (`SELECT` Toggle) |
@@ -60,6 +69,7 @@ Every image below is captured **1:1 at native `640×480` RGB565** directly from 
 
 | Version | Date | Major Milestones |
 |---|---|---|
+| **[v5.6](CHANGELOG.md#v56--2026-12-12)** | 2026-12-12 | **Console Identity Overhaul (PLAY / DISCOVER / LEARN)**: full-bleed cinematic Home Hero, frameless 4-box shelves with focused `-3px` lift, magazine-style Editorial Feature & Exhibition Reader masthead, source-aware `ReviewExcerpt` score cards, cover-led Related Games, live-count Museum Destination Strip, `CSFX_DISCOVER` chime + non-blocking focus micro-pulse, and automated 10-flow regression suite (`tools/test_console_overhaul.py`, 10/10 PASS). |
 | **[v5.5](CHANGELOG.md#v55--2026-12-12)** | 2026-12-12 | **Smart Timeline & Franchise Evolution** (zero empty years, clickable Year Scrubber, 96-series Evolution picker), **Deep `picoarch` Integration** (video filters, HW sharpness, aspect ratio, per-game overrides, real `.st0–.st9` save state detection), **Single-Finger In-Game Hotkeys** (`curator_hotkeyd`: Hold `SELECT`, Double-tap `SELECT`, `SELECT+L2`, 1-button `R2` RPG Turbo), **`O(log T)` Semantic Search** (`SQLite+FTS5` → `482 KB` `CSX1` binary index with related-games graph & `0→o`/`1→i` typo recovery), **6 Updated MIPS32r2 Libretro Cores**, **Home "Jogados recentemente" Shelf**, **Polished Console Browser**, and **Anti-Crackle Audio Pipeline** (LUT-based USB capture + `audio_buffer_size = 8` + `t_start`-anchored 60 Hz pacing). |
 | **[v5.4](CHANGELOG.md#v54--2026-12-12)** | 2026-12-12 | **Click-Free 60.00 Hz Audio & 4-Voice Polyphonic Synth**, **Console Gamer Typography (`Chakra Petch`) + 4-Font Selector**, **30 Multi-Chapter Museum Exhibitions** (`13,036` PT-BR words + full EN), **41 Curated Dossiers**, **HD Cover Kiosk Attract Mode** (`[A] Jogar agora`), **22 Animated Discover Series Scenes**, **Big-List Turbo Scroll + `L2`/`START` A–Z Picker**, **100% CJK Scrub**, and **MD5-Verified USB-C OTA Uploader (`tools/push_over_usb.py`)**. |
 | **[v5.3](CHANGELOG.md#v53--2026-12-12)** | 2026-12-12 | **Direct USB-C ↔ USB-C Live Screen Mirroring & Remote Control** via custom 7.8 KB MIPS32 kernel module (`curator_mac_usb.ko` with automated zero-`$gp` ABI gate) + 480 Mbps CDC-NCM bridge (`curator_usb_bridge`) + R36HD Studio **R36HD Real USB (Ao Vivo)** tab, plus first verified physical R36HD hardware telemetry (**`0.87–1.78 ms` avg frame time**, `0` PNG fallbacks). |

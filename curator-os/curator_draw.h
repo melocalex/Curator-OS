@@ -209,10 +209,23 @@ typedef struct {
     int16_t  max_w;
     uint8_t  role;
     uint8_t  large;
+    uint8_t  font_style;
     uint8_t  clipped;
     char     out[160];
 } EllipCacheEntry;
 static EllipCacheEntry g_ellip_cache[ELLIP_CACHE_SZ];
+
+/* Subtle non-blocking focus micro-pulse & screen transition state (0 allocs, respects reduce_motion!) */
+static int g_focus_pulse = 0;
+static int g_trans_frames = 0;
+static int g_trans_dir = 0; /* +1 forward/down, -1 back/up */
+
+static inline void ui_trigger_focus_pulse(void) {
+    if (!g_prefs.reduce_motion) g_focus_pulse = 5;
+}
+static inline void ui_trigger_transition(int dir) {
+    if (!g_prefs.reduce_motion) { g_trans_frames = 5; g_trans_dir = dir; }
+}
 
 static inline uint64_t ellip_fnv1a(const char *s) {
     uint64_t h = 14695981039346656037ULL;
@@ -231,9 +244,10 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
     uint32_t slot = (uint32_t)((h ^ ((uint64_t)role * 2654435761ULL) ^ ((uint64_t)(uint32_t)max_w * 40503ULL)) & (ELLIP_CACHE_SZ - 1));
     EllipCacheEntry *ce = &g_ellip_cache[slot];
     uint8_t lg = (uint8_t)(g_prefs.text_large ? 1 : 0);
+    uint8_t fs = (uint8_t)(g_prefs.font_style & 7);
 
     typo_apply(role);
-    if (ce->hash == h && ce->max_w == (int16_t)max_w && ce->role == (uint8_t)role && ce->large == lg) {
+    if (ce->hash == h && ce->max_w == (int16_t)max_w && ce->role == (uint8_t)role && ce->large == lg && ce->font_style == fs) {
         if (!ce->clipped) {
             font_draw_text(fb, C_W, C_H, x, y, text, col);
         } else if (ce->out[0]) {
@@ -246,7 +260,7 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
 
     if (font_measure_text(text) <= max_w) {
         ce->hash = h; ce->max_w = (int16_t)max_w; ce->role = (uint8_t)role;
-        ce->large = lg; ce->clipped = 0; ce->out[0] = '\0';
+        ce->large = lg; ce->font_style = fs; ce->clipped = 0; ce->out[0] = '\0';
         font_draw_text(fb, C_W, C_H, x, y, text, col);
         return;
     }
@@ -276,7 +290,7 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
         }
     }
     ce->hash = h; ce->max_w = (int16_t)max_w; ce->role = (uint8_t)role;
-    ce->large = lg; ce->clipped = 1;
+    ce->large = lg; ce->font_style = fs; ce->clipped = 1;
     if (best > 0) {
         snprintf(ce->out, sizeof(ce->out), "%.*s...", (int)best, buf);
         font_draw_text(fb, C_W, C_H, x, y, ce->out, col);
@@ -627,6 +641,211 @@ static int draw_action_hint(uint16_t *fb, const CuratorPalette *P,
     int lw = font_measure_text(label);
     font_set_render_scale(100);
     return lx + lw + 12;
+}
+
+/* ============================================================================
+ * STAGE 1 ROLE-BASED CONSOLE VISUAL PRIMITIVES (Zero Heap Allocations!)
+ * Distinct visual grammar for PLAY, DISCOVER, and LEARN modes.
+ * ============================================================================ */
+
+/* FocusFrame: Consistent selection indicator independent of theme/art, with subtle instant micro-pulse */
+static void draw_focus_frame(uint16_t *fb, const CuratorPalette *P,
+                             int x, int y, int w, int h, int r, int over_artwork) {
+    draw_focus_ring(fb, P, x, y, w, h, r, over_artwork);
+    if (!P->is_hc && !g_prefs.reduce_motion && g_focus_pulse > 0) {
+        uint8_t glow_a = (uint8_t)(g_focus_pulse * 18);
+        int gx = x - 5, gy = y - 5, gw = w + 10, gh = h + 10;
+        if (gx >= 0 && gy >= 0 && gx + gw <= C_W && gy + gh <= C_H)
+            stroke_rounded(fb, gx, gy, gw, gh, r + 5, 1, blend565(P->canvas, P->focus, glow_a));
+    }
+}
+
+/* Fast integer atmospheric horizontal/vertical stage gradient (ZERO live blur, pure RGB565!) */
+static void draw_atmos_stage(uint16_t *fb, const CuratorPalette *P,
+                             int x, int y, int w, int h, uint16_t tint_col) {
+    if (P->is_hc || g_prefs.static_bg) {
+        fill_rect(fb, x, y, w, h, P->surface);
+        return;
+    }
+    uint16_t top_col = blend565(P->surface, tint_col, P->is_dark ? 58 : 28);
+    uint16_t mid_col = blend565(P->canvas,  tint_col, P->is_dark ? 28 : 14);
+    for (int dy = 0; dy < h; dy++) {
+        int py = y + dy;
+        if (py < 0 || py >= C_H) continue;
+        uint8_t t = (uint8_t)((dy * 255) / (h > 1 ? h - 1 : 1));
+        uint16_t row_col = (t < 150) ? blend565(top_col, mid_col, (uint8_t)((t * 255) / 150))
+                                     : blend565(mid_col, P->canvas, (uint8_t)(((t - 150) * 255) / 105));
+        int x0 = x < 0 ? 0 : x;
+        int x1 = x + w > C_W ? C_W : x + w;
+        uint16_t *row = fb + py * C_W + x0;
+        for (int xx = x0; xx < x1; xx++) *row++ = row_col;
+    }
+}
+
+/* ShelfHeading: Clean console shelf header with subtle active accent tick & right progress counter */
+static void draw_shelf_heading(uint16_t *fb, const CuratorPalette *P,
+                               int x, int y, const char *title, const char *counter, int focused) {
+    if (focused) fill_rounded(fb, x, y + 3, 4, 15, 2, P->accent, 255);
+    draw_role_text(fb, focused ? x + 10 : x, y, C_W - x - 90, title, focused ? P->text : P->text2, TYPE_ACTION);
+    if (counter && counter[0] && focused) {
+        int cw = typo_measure(TYPE_BADGE, counter);
+        draw_role_text(fb, C_W - 18 - cw, y + 3, cw + 4, counter, P->accent, TYPE_BADGE);
+    }
+}
+
+/* Clean wrapped text that NEVER leaves a truncated mid-word or dangling preposition when max_lines hits! */
+static int draw_role_wrapped_clean(uint16_t *fb, int x, int y, int max_w, int max_lines,
+                                   const char *text, uint16_t col, TypoRole role,
+                                   int clip_y0, int clip_y1) {
+    if (!text || !*text || max_w < 40) return 0;
+    TypoSpec sp = typo_spec(role);
+    typo_apply(role);
+    int cur_y = y, lines = 0;
+    const char *p = text;
+    while (*p && (max_lines <= 0 || lines < max_lines)) {
+        if (p[0] == '|' && p[1] == '|') { p += 2; cur_y += sp.line_h / 2 + 2; continue; }
+        if (*p == '\n') { p++; cur_y += 2; continue; }
+        char line[256] = "";
+        int line_len = 0;
+        while (*p && *p != '\n') {
+            if (p[0] == '|' && p[1] == '|') break;
+            if (line_len == 0 && *p == ' ') { p++; continue; }
+            const char *wstart = p;
+            while (*p && *p != ' ' && *p != '\n' && !(p[0] == '|' && p[1] == '|')) p++;
+            int wlen = (int)(p - wstart);
+            if (wlen <= 0) break;
+            char cand[256];
+            if (line_len == 0) snprintf(cand, sizeof(cand), "%.*s", wlen, wstart);
+            else               snprintf(cand, sizeof(cand), "%s %.*s", line, wlen, wstart);
+            if (font_measure_text(cand) <= max_w || line_len == 0) {
+                strncpy(line, cand, sizeof(line) - 1);
+                line[sizeof(line) - 1] = '\0';
+                line_len = (int)strlen(line);
+                if (*p == ' ') p++;
+            } else {
+                p = wstart;
+                break;
+            }
+        }
+        /* If this is the final allowed line and more text remains, cleanly ellipsize without dangling connectors */
+        if (max_lines > 0 && lines + 1 == max_lines && *p != '\0') {
+            while (*p == ' ' || *p == '\n') p++;
+            if (*p != '\0' && line_len > 0) {
+                /* Trim trailing punctuation/spaces and short dangling connectors ("e", "de", "da", "do", "dos", "a", "o", "em") */
+                for (int trim = 0; trim < 3 && line_len > 8; trim++) {
+                    while (line_len > 0 && (line[line_len - 1] == ' ' || line[line_len - 1] == ',' ||
+                                            line[line_len - 1] == ';' || line[line_len - 1] == '-'))
+                        line[--line_len] = '\0';
+                    const char *sp_last = strrchr(line, ' ');
+                    if (!sp_last) break;
+                    const char *lw = sp_last + 1;
+                    int drop = (strlen(lw) <= 2 || strcasecmp(lw, "dos") == 0 || strcasecmp(lw, "das") == 0 ||
+                                strcasecmp(lw, "com") == 0 || strcasecmp(lw, "que") == 0 || strcasecmp(lw, "the") == 0 ||
+                                strcasecmp(lw, "and") == 0 || strcasecmp(lw, "for") == 0);
+                    char test[264];
+                    snprintf(test, sizeof(test), "%s...", line);
+                    if (!drop && font_measure_text(test) <= max_w) break;
+                    line_len = (int)(sp_last - line);
+                    line[line_len] = '\0';
+                }
+                while (line_len > 0 && (line[line_len - 1] == ' ' || line[line_len - 1] == ',' || line[line_len - 1] == '.'))
+                    line[--line_len] = '\0';
+                if (line_len + 4 < (int)sizeof(line)) strcat(line, "...");
+            }
+        }
+        if (line_len > 0) {
+            if (cur_y + sp.line_h > clip_y0 && cur_y < clip_y1) {
+                font_draw_text_clipped(fb, C_W, C_H, x, cur_y, line, col,
+                                       x, clip_y0, max_w + 4, clip_y1 - clip_y0);
+            }
+            cur_y += sp.line_h;
+            lines++;
+        }
+        if (*p == '\n') p++;
+    }
+    font_set_render_scale(100);
+    return cur_y - y;
+}
+
+/* SourceReference: Compact, readable editorial attribution pill (no bulky box!) */
+static int draw_source_ref(uint16_t *fb, const CuratorPalette *P,
+                           int x, int y, int w, const char *badge, const char *detail,
+                           int is_wiki, int clip_y0, int clip_y1) {
+    int h = 22;
+    if (y + h > clip_y0 && y < clip_y1) {
+        int bx = x;
+        if (badge && badge[0]) {
+            int bw = typo_measure(TYPE_BADGE, badge) + 14;
+            fill_rounded(fb, bx, y, bw, 19, 5, is_wiki ? P->raised : P->positive_bg, 255);
+            draw_role_text(fb, bx + 7, y + 2, bw - 10, badge, is_wiki ? P->text2 : P->positive, TYPE_BADGE);
+            bx += bw + 8;
+        }
+        if (detail && detail[0] && bx < x + w - 40) {
+            draw_role_text(fb, bx, y + 2, (x + w) - bx, detail, P->text2, TYPE_BADGE);
+        }
+    }
+    return h + 4;
+}
+
+/* ReviewExcerpt: Distinct editorial opinion block (left accent bar, right score pill, quiet source) */
+static int draw_review_excerpt(uint16_t *fb, const CuratorPalette *P,
+                               int x, int y, int w,
+                               const char *kind_lbl, const char *pub, unsigned year,
+                               const char *score, const char *edition, const char *via_tag,
+                               const char *body, int clip_y0, int clip_y1) {
+    /* Measure body height cleanly first so we can draw the subtle background wash + left bar */
+    int pad_x = 14, inner_w = w - pad_x - 12;
+    int body_h = 0;
+    if (body && body[0]) {
+        /* Fast line count via dry-run outside clip range */
+        body_h = draw_role_wrapped(fb, x + pad_x, -9999, inner_w, 0, body, P->text, TYPE_BODY, -1, 0);
+    }
+    int has_prov = ((edition && edition[0]) || (via_tag && via_tag[0]));
+    int total_h = 10 + 24 + (body_h ? body_h + 6 : 0) + (has_prov ? 18 : 0) + 8;
+
+    if (y + total_h > clip_y0 && y < clip_y1) {
+        int y0 = y < clip_y0 ? clip_y0 : y;
+        int y1 = (y + total_h) > clip_y1 ? clip_y1 : (y + total_h);
+        if (y1 > y0) {
+            fill_rect(fb, x, y0, w, y1 - y0, P->surface);
+            uint16_t bar_c = (score && score[0]) ? P->positive : P->accent;
+            fill_rect(fb, x, y0, 3, y1 - y0, bar_c);
+            if (P->is_hc) stroke_rounded(fb, x, y0, w, y1 - y0, 4, 1, P->border);
+        }
+        /* Top row: Publication + Year on left, crisp Score pill on right */
+        int sc_w = 0;
+        if (score && score[0]) {
+            sc_w = typo_measure(TYPE_ACTION, score) + 18;
+            if (y + 8 >= clip_y0 && y + 30 <= clip_y1) {
+                fill_rounded(fb, x + w - 12 - sc_w, y + 8, sc_w, 24, 6, P->positive_bg, 255);
+                if (P->is_hc) stroke_rounded(fb, x + w - 12 - sc_w, y + 8, sc_w, 24, 6, 1, P->positive);
+                draw_role_text(fb, x + w - 12 - sc_w + 9, y + 11, sc_w - 14, score, P->positive, TYPE_ACTION);
+            }
+        }
+        char pub_hdr[128];
+        if (pub && pub[0] && year > 0) snprintf(pub_hdr, sizeof(pub_hdr), "%s  ·  %u", pub, year);
+        else if (pub && pub[0])        snprintf(pub_hdr, sizeof(pub_hdr), "%s", pub);
+        else                           snprintf(pub_hdr, sizeof(pub_hdr), "%s", kind_lbl ? kind_lbl : "");
+        if (y + 10 >= clip_y0 && y + 30 <= clip_y1)
+            draw_role_text(fb, x + pad_x, y + 10, inner_w - (sc_w ? sc_w + 10 : 0), pub_hdr, P->text, TYPE_ACTION);
+
+        int cy = y + 36;
+        if (body && body[0]) {
+            cy += draw_role_wrapped(fb, x + pad_x, cy, inner_w, 0, body, P->text, TYPE_BODY, clip_y0, clip_y1);
+            cy += 6;
+        }
+        if (has_prov && cy + 16 > clip_y0 && cy < clip_y1) {
+            char prov[160];
+            snprintf(prov, sizeof(prov), "%s%s%s%s%s",
+                     (kind_lbl && kind_lbl[0]) ? kind_lbl : "",
+                     (kind_lbl && kind_lbl[0] && edition && edition[0]) ? " · " : "",
+                     (edition && edition[0]) ? edition : "",
+                     (via_tag && via_tag[0]) ? " · " : "",
+                     (via_tag && via_tag[0]) ? via_tag : "");
+            draw_role_text(fb, x + pad_x, cy, inner_w, prov, P->text2, TYPE_BADGE);
+        }
+    }
+    return total_h + 10;
 }
 
 #endif /* CURATOR_DRAW_H */

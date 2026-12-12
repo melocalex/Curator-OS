@@ -574,41 +574,58 @@ static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResI
     stroke_rounded(fb, ox, oy, dw, dh, 3, 1, P->is_hc ? P->border : P->separator);
 }
 
-/* Draw game cover art non-blockingly using pre-baked .r565 (thumb or card)! */
-static void draw_game_art(uint16_t *fb, const CuratorPalette *P, int gi, uint8_t variant,
-                          int x, int y, int w, int h, int compact) {
+/* GameCover: aspect-preserving cover image with explicit, non-repetitive missing-art cartridge motif */
+static int draw_game_cover(uint16_t *fb, const CuratorPalette *P, int gi, uint8_t variant,
+                           int x, int y, int w, int h, int compact) {
     char pbuf[160];
     gm_art_path(gi, variant, pbuf, sizeof(pbuf));
     const ResImgSlot *slot = NULL;
     int st = pbuf[0] ? res_art_query(pbuf, variant, compact ? 1 : 0, &slot) : RES_ST_MISSING;
     if (st == RES_ST_READY && slot) {
         res_blit_contained(fb, P, slot, x, y, w, h, !compact);
-        return;
+        return 1;
     }
-    /* Calm non-jumping placeholder */
+    /* Explicit non-jumping cartridge placeholder — never duplicates title text already shown below! */
     uint16_t acc = platform_accent_color(gm_plat_id(gi), P->is_dark);
     if (compact) {
         fill_rounded(fb, x, y, w, h, 5, P->raised, 255);
         if (st == RES_ST_MISSING) {
-            fill_rounded(fb, x + 3, y + h - 5, w - 6, 2, 1, acc, 160);
+            fill_rounded(fb, x + 3, y + h - 5, w - 6, 2, 1, acc, 180);
         }
-        return;
+        return 0;
     }
-    fill_rounded(fb, x, y, w, h, 8, P->surface, 255);
-    stroke_rounded(fb, x, y, w, h, 8, 1, P->border);
-    fill_rounded(fb, x + 6, y + 6, w - 12, 4, 2, acc, 255);
-    if (w >= 72 && h >= 64) {
-        draw_role_wrapped(fb, x + 8, y + 18, w - 16, 3, gm_title(gi), P->text2, TYPE_BADGE, y + 14, y + h - 18);
-        draw_role_text(fb, x + 8, y + h - 18, w - 16, gm_plat_name(gi), P->disabled, TYPE_BADGE);
+    uint16_t bg = P->is_hc ? P->surface : blend565(P->surface, acc, P->is_dark ? 22 : 12);
+    fill_rounded(fb, x, y, w, h, 8, bg, 255);
+    stroke_rounded(fb, x, y, w, h, 8, 1, P->is_hc ? P->border : P->separator);
+    fill_rounded(fb, x + 8, y + 6, w - 16, 3, 1, acc, 255);
+
+    const char *pid = gm_plat_id(gi);
+    char tag[10];
+    size_t j = 0;
+    for (size_t i = 0; pid[i] && j < 5; i++) tag[j++] = (char)toupper((unsigned char)pid[i]);
+    tag[j] = '\0';
+
+    if (w >= 68 && h >= 64) {
+        /* Crisp minimalist cartridge silhouette + platform monogram (zero repeated title clutter!) */
+        int cw = w / 2; if (cw > 52) cw = 52; if (cw < 28) cw = 28;
+        int ch = (cw * 3) / 4;
+        int cx = x + (w - cw) / 2;
+        int cy = y + (h - ch) / 2 - 4;
+        stroke_rounded(fb, cx, cy, cw, ch, 4, 2, acc);
+        fill_rect(fb, cx + 5, cy + 5, cw - 10, ch / 2 - 3, blend565(bg, acc, 65));
+        int tw = typo_measure(TYPE_BADGE, tag);
+        draw_role_text(fb, x + (w - tw) / 2, cy + ch + 4, w - 10, tag, P->text2, TYPE_BADGE);
     } else if (w >= 36 && h >= 44) {
-        const char *pid = gm_plat_id(gi);
-        char tag[10];
-        size_t j = 0;
-        for (size_t i = 0; pid[i] && j < 5; i++) tag[j++] = (char)toupper((unsigned char)pid[i]);
-        tag[j] = '\0';
         int tw = typo_measure(TYPE_BADGE, tag);
         draw_role_text(fb, x + (w - tw) / 2, y + h / 2 - 4, w - 6, tag, P->text2, TYPE_BADGE);
     }
+    return 0;
+}
+
+/* Draw game cover art non-blockingly using pre-baked .r565 (thumb or card)! */
+static void draw_game_art(uint16_t *fb, const CuratorPalette *P, int gi, uint8_t variant,
+                          int x, int y, int w, int h, int compact) {
+    (void)draw_game_cover(fb, P, gi, variant, x, y, w, h, compact);
 }
 
 /* Draw arbitrary image path non-blockingly (gallery thumb, lightbox, or hero!) */

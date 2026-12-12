@@ -216,17 +216,26 @@ static void layout_draw_visible(uint16_t *fb, const CuratorPalette *P,
         tmp[len] = '\0';
 
         uint16_t col = P->text;
+        int draw_x = x;
         if (ln->kind == C3BLK_HEADING) {
             col = P->accent;
-            if (sy - 2 >= clip_y0 && sy + 18 <= clip_y1)
-                fill_rounded(fb, x, sy + 18, 48, 2, 1, P->accent, 255);
+            /* Clean editorial vertical bar to the left (never collides with descenders!) + quiet top rule */
+            if (ln->y_rel > 8 && sy - 7 >= clip_y0 && sy - 7 < clip_y1)
+                fill_rect(fb, x, sy - 7, C_W - x - 28, 1, P->separator);
+            if (sy + 2 >= clip_y0 && sy + 18 <= clip_y1)
+                fill_rounded(fb, x - 9, sy + 2, 3, 15, 1, P->accent, 255);
         } else if (ln->kind == C3BLK_SOURCE || ln->kind == C3BLK_CAPTION) {
             col = P->text2;
+            if (ln->kind == C3BLK_SOURCE && i > 0 && g_art_layout.lines[i - 1].kind != C3BLK_SOURCE &&
+                sy - 5 >= clip_y0 && sy - 5 < clip_y1)
+                fill_rect(fb, x, sy - 5, 120, 1, P->separator);
         } else if (ln->kind == C3BLK_FACT) {
             col = P->positive;
+            if (sy >= clip_y0 && sy + 20 <= clip_y1)
+                fill_rect(fb, x - 9, sy + 1, 3, 18, P->positive);
         }
         typo_apply((TypoRole)ln->role);
-        font_draw_text(fb, C_W, C_H, x, sy, tmp, col);
+        font_draw_text(fb, C_W, C_H, draw_x, sy, tmp, col);
         (void)view_h;
     }
     font_set_render_scale(100);

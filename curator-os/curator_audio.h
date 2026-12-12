@@ -22,7 +22,8 @@ enum {
     CSFX_CONFIRM = 1,
     CSFX_BACK = 2,
     CSFX_ERROR = 3,
-    CSFX_FOCUS_SOFT = 4
+    CSFX_FOCUS_SOFT = 4,
+    CSFX_DISCOVER = 5
 };
 
 #define CS_HZ(hz) ((uint32_t)((double)(hz) * 97391.54868843537))
@@ -97,6 +98,10 @@ static void curator_sfx(int sfx, int enabled) {
         case CSFX_FOCUS_SOFT:
             v->f1 = CS_HZ(740.00); v->f2 = 0;
             v->delay2 = 0; v->len = 900; v->gain_shift = 14; break;
+        case CSFX_DISCOVER:
+            /* Warm playful discovery interval (E5 -> B5 gentle bell shimmer) */
+            v->f1 = CS_HZ(659.25); v->f2 = CS_HZ(987.77);
+            v->delay2 = 1750; v->len = 5600; v->gain_shift = 12; break;
         default:
             v->active = 0; break;
     }

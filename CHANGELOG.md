@@ -2,6 +2,25 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v5.6] — 2026-12-12
+
+### Console Identity Overhaul — PLAY / DISCOVER / LEARN Visual Grammar, Frameless Shelves & Editorial Craft
+- **Three Complementary Visual Languages (`curator-os/curator_draw.h`, `curator-os/curator_layout.h`, `curator-os/curator_model.h`, `curator-os/curator_os.c`):**
+  - Replaced repetitive dashboard boxes with role-based, zero-allocation C99 drawing primitives: `draw_game_cover()` (aspect-preserving art + minimalist cartridge silhouette placeholder eliminating repeated titles), `draw_focus_frame()` (theme-independent focus indicator with non-blocking 5-frame subtle micro-pulse), `draw_atmos_stage()`, `draw_shelf_heading()`, `draw_role_wrapped_clean()` (eliminates mid-word/dangling-connector truncation), `draw_source_ref()`, and `draw_review_excerpt()`.
+  - Slimmed global console top bar from `44px → 38px` with frameless inactive tabs, clean accent underline, and `font_style`-keyed ellipsization cache safety.
+  - Upgraded **LEARN** reading typography in `curator_layout.h`: replaced descender-colliding heading underlines with crisp `3×15px` left editorial bars + subtle section hairlines and `C3BLK_FACT` callouts.
+- **Home Overhaul (`curator-os/curator_v5_home.h`):**
+  - Full-bleed cinematic **PLAY** boot hero (`draw_game_hero_banner` + atmospheric fallback stage, large `26/29px` title, authentic cover, WCAG-verified status contrast in both Day & Night, dominant Play/Continue CTA).
+  - Frameless **DISCOVER** 4-box shelves (unfocused covers sit quiet directly on the canvas; ONLY the focused cover lifts `-3px` with `FocusFrame` + raised halo).
+  - Magazine-style full-width **Editorial Feature** band with clean non-truncated hook and verified trivia callout.
+- **Game Details Overhaul (`curator-os/curator_v5_details.h`):**
+  - Distinct layouts per tab: cinematic **Overview** (dynamic compact no-cover height fixing long 2-line title overlap, collapsing missing local gallery slabs cleanly, editorial `Você sabia?` callout), compact `46px`-header **History** reader, frameless **Gallery**, editorial **`ReviewExcerpt`** cards (left accent bar, publication/year, right score pill, quiet provenance), and cover-led **Related Games** with meaningful relationship tags.
+- **Museum Overhaul (`curator-os/curator_v5_museum.h`):**
+  - Live-count **Museum Destination Masthead** (`Acervo (6120) | Linha do tempo | Percursos (96) | Exposições (30)`), frameless **Acervo** & **Timeline** game covers, expressive active-year typography + vertical **Franchise Evolution** spine, hairline-separated **Exhibitions** index, and a tinted **Magazine Masthead** exhibition reader with untruncated introduction.
+- **Playful Microinteractions & Regression Suite (`curator-os/curator_audio.h`, `tools/test_console_overhaul.py`):**
+  - Added distinct `CSFX_DISCOVER` bell interval chime on discovery transitions alongside instant non-blocking focus feedback.
+  - Added automated 10-flow controller navigation, 16-fixture visual (Day/Night/HC/PT/EN/Large), and 10-stage memory regression suite (`tools/test_console_overhaul.py` — **10/10 PASS**, peak tracked pools `3.07 MiB`, covers `1504 KB <= 1536 KB`, `0` PNG fallbacks).
+
 ## [v5.5] — 2026-12-12
 
 ### Smart Museum Timeline (Year Scrubber + Franchise Evolution), Deep `picoarch` Integration, Single-Finger Hotkeys & Semantic Search

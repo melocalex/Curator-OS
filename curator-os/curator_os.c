@@ -848,10 +848,10 @@ static void hit_add(int x, int y, int w, int h, HitAction act, int a, int b) {
     if (g_hit_count < MAX_HIT_RECTS) g_hits[g_hit_count++] = (HitRect){ x, y, w, h, act, a, b };
 }
 
-/* ---- Shared Chrome ---- */
+/* ---- Shared Chrome: Compact 38px Console Header (Quiet, Frameless, Content-First!) ---- */
 static void render_top_bar(const CuratorPalette *P) {
-    fill_rect(g_fb, 0, 0, C_W, 44, P->surface);
-    fill_rect(g_fb, 0, 44, C_W, 1, P->separator);
+    fill_rect(g_fb, 0, 0, C_W, 38, P->surface);
+    fill_rect(g_fb, 0, 38, C_W, 1, P->separator);
 
     const StrId nav_ids[4] = { STR_NAV_HOME, STR_NAV_LIBRARY, STR_NAV_MUSEUM, STR_NAV_SETTINGS };
     int x = 14;
@@ -861,14 +861,14 @@ static void render_top_bar(const CuratorPalette *P) {
         int focused = (g_st.focus_zone == 0 && g_st.nav_tab == i);
         TypoRole role = active ? TYPE_ACTION : TYPE_BODY;
         int tw = typo_measure(role, lbl);
-        int bw = tw + 18;
+        int bw = tw + 16;
         if (active) {
-            fill_rounded(g_fb, x, 8, bw, 28, 8, P->raised, 255);
-            fill_rounded(g_fb, x + 8, 34, bw - 16, 3, 1, P->accent, 255);
+            fill_rounded(g_fb, x, 6, bw, 25, 7, P->raised, 255);
+            fill_rounded(g_fb, x + 6, 35, bw - 12, 3, 1, P->accent, 255);
         }
-        if (focused) draw_focus_ring(g_fb, P, x, 8, bw, 28, 8, 0);
-        draw_role_text(g_fb, x + 9, 13, tw + 4, lbl, active ? P->text : P->text2, role);
-        hit_add(x, 4, bw, 36, HIT_TOP_TAB, i, 0);
+        if (focused) draw_focus_frame(g_fb, P, x, 6, bw, 25, 7, 0);
+        draw_role_text(g_fb, x + 8, 9, tw + 4, lbl, active ? P->text : P->text2, role);
+        hit_add(x, 2, bw, 34, HIT_TOP_TAB, i, 0);
         x += bw + 6;
     }
 
@@ -877,15 +877,15 @@ static void render_top_bar(const CuratorPalette *P) {
     if (curator_clock_is_valid(&tmv)) snprintf(clk, sizeof(clk), "%02d:%02d", tmv.tm_hour, tmv.tm_min);
     else snprintf(clk, sizeof(clk), "--:--");
     int cw = typo_measure(TYPE_META, clk);
-    draw_role_text(g_fb, C_W - 14 - cw, 14, cw + 4, clk, P->text2, TYPE_META);
+    draw_role_text(g_fb, C_W - 14 - cw, 11, cw + 4, clk, P->text2, TYPE_META);
 
     const char *mode_s = P->is_hc ? "HC" : (P->is_dark ? T(STR_NIGHT) : T(STR_DAY));
     int mw = typo_measure(TYPE_META, mode_s);
     int mx = C_W - 22 - cw - mw - 14;
-    fill_rounded(g_fb, mx, 9, mw + 14, 26, 7, P->raised, 255);
-    stroke_rounded(g_fb, mx, 9, mw + 14, 26, 7, 1, P->border);
-    draw_role_text(g_fb, mx + 7, 13, mw + 4, mode_s, P->text, TYPE_META);
-    hit_add(mx - 2, 5, mw + 18, 34, HIT_TOP_THEME, 0, 0);
+    fill_rounded(g_fb, mx, 7, mw + 14, 24, 6, P->raised, 255);
+    if (P->is_hc) stroke_rounded(g_fb, mx, 7, mw + 14, 24, 6, 1, P->border);
+    draw_role_text(g_fb, mx + 7, 10, mw + 4, mode_s, P->text, TYPE_META);
+    hit_add(mx - 2, 3, mw + 18, 32, HIT_TOP_THEME, 0, 0);
 
     int sx = mx - 34;
     /* Subtle USB Live status badge when bridge is active */
@@ -895,18 +895,18 @@ static void render_top_bar(const CuratorPalette *P) {
         int uw = typo_measure(TYPE_BADGE, ulbl) + 18;
         int ux = mx - 8 - uw;
         if (ux > x + 38) {
-            fill_rounded(g_fb, ux, 10, uw, 24, 6, conn ? P->positive : P->raised, 255);
-            if (!conn) stroke_rounded(g_fb, ux, 10, uw, 24, 6, 1, P->accent);
-            fill_rounded(g_fb, ux + 5, 19, 6, 6, 3, conn ? P->on_accent : P->accent, 255);
-            draw_role_text(g_fb, ux + 14, 15, uw - 16, ulbl, conn ? P->on_accent : P->accent, TYPE_BADGE);
+            fill_rounded(g_fb, ux, 8, uw, 22, 6, conn ? P->positive : P->raised, 255);
+            if (!conn) stroke_rounded(g_fb, ux, 8, uw, 22, 6, 1, P->accent);
+            fill_rounded(g_fb, ux + 5, 16, 6, 6, 3, conn ? P->on_accent : P->accent, 255);
+            draw_role_text(g_fb, ux + 14, 12, uw - 16, ulbl, conn ? P->on_accent : P->accent, TYPE_BADGE);
             sx = ux - 34;
         }
     }
     if (sx > x + 4) {
-        fill_rounded(g_fb, sx, 9, 28, 26, 7, P->raised, 255);
-        stroke_rounded(g_fb, sx, 9, 28, 26, 7, 1, P->border);
-        icon_search(g_fb, sx + 8, 16, P->text);
-        hit_add(sx - 2, 5, 32, 34, HIT_TOP_SEARCH, 0, 0);
+        fill_rounded(g_fb, sx, 7, 26, 24, 6, P->raised, 255);
+        if (P->is_hc) stroke_rounded(g_fb, sx, 7, 26, 24, 6, 1, P->border);
+        icon_search(g_fb, sx + 7, 13, P->text);
+        hit_add(sx - 2, 3, 30, 32, HIT_TOP_SEARCH, 0, 0);
     }
 }
 
@@ -1993,13 +1993,15 @@ static void act_open_exhibit(int ei) {
     (void)cdb3_get_exhibit_body(ei);   /* read here, in input handling: render_article never touches the card */
     g_article_scroll_px = 0;
     g_article_game_sel = 0;
-    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+    ui_trigger_transition(1);
+    curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds);
     nav_push(SCR_ARTICLE, ei);
 }
 
 static void act_open_series(int si) {
     if (si < 0 || si >= g_series_count) return;
-    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+    ui_trigger_transition(1);
+    curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds);
     nav_push(SCR_SERIES_DETAIL, si);
 }
 
@@ -2011,6 +2013,7 @@ static void act_open_details_tab(int gi, int tab) {
     if (g_det_save_info.has_autosave || g_det_save_info.manual_count > 0)
         gm_set_savestate(gi, 1);
     gm_scan_user_screenshots(gi);
+    ui_trigger_transition(1);
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
     nav_push(SCR_DETAILS, gi);
     g_st.sub_tab = tab;
@@ -2027,7 +2030,8 @@ static void act_open_random_series(int target_si) {
         g_st.sel = 0;
         g_st.scroll = 0;
         g_input_lock_frames = 3;
-        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+        ui_trigger_transition(1);
+        curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds);
     } else {
         act_open_series(target_si);
     }
@@ -2366,6 +2370,7 @@ static void handle_input(void) {
                     g_home_row_sel[g_st.sel] = (prev_col <= maxc) ? prev_col : maxc;
                 }
             } else g_st.focus_zone = 0;
+            ui_trigger_focus_pulse();
             curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         } else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + 1 < g_home_row_cnt) {
             int prev_col = g_home_row_sel[g_st.sel], from_hero = (g_st.sel == 0);
@@ -2375,11 +2380,12 @@ static void handle_input(void) {
                 int maxc = g_home_rows[g_st.sel].count - 1;
                 g_home_row_sel[g_st.sel] = (prev_col <= maxc) ? prev_col : maxc;
             }
+            ui_trigger_focus_pulse();
             curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         } else if (input_repeat(FROG_BTN_LEFT) && row && g_home_row_sel[g_st.sel] > 0) {
-            g_home_row_sel[g_st.sel]--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+            g_home_row_sel[g_st.sel]--; ui_trigger_focus_pulse(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         } else if (input_repeat(FROG_BTN_RIGHT) && row && g_home_row_sel[g_st.sel] + 1 < row->count) {
-            g_home_row_sel[g_st.sel]++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+            g_home_row_sel[g_st.sel]++; ui_trigger_focus_pulse(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         } else if (input_was_pressed(FROG_BTN_Y) && row) {
             int col = g_home_row_sel[g_st.sel];
             if ((row->kind == HROW_HERO || row->kind == HROW_SPOTLIGHT) && row->spotlight_gi >= 0) act_open_details_tab(row->spotlight_gi, 0);
@@ -2397,10 +2403,10 @@ static void handle_input(void) {
             int max_n = (g_st.sub_tab == 0) ? MAX_PLATFORMS
                       : (g_st.sub_tab == 2) ? (int)g_cdb3.col_count : g_list_count;
             int step = (g_st.sub_tab == 0 && !g_prefs.text_large) ? 2 : 1;
-            if (input_repeat(FROG_BTN_UP)) { if (g_st.sel >= step) g_st.sel -= step; else g_st.focus_zone = 2; }
-            else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + step < max_n) g_st.sel += step;
-            else if (g_st.sub_tab == 0 && !g_prefs.text_large && input_was_pressed(FROG_BTN_LEFT) && (g_st.sel % 2) == 1) g_st.sel--;
-            else if (g_st.sub_tab == 0 && !g_prefs.text_large && input_was_pressed(FROG_BTN_RIGHT) && (g_st.sel % 2) == 0 && g_st.sel + 1 < max_n) g_st.sel++;
+            if (input_repeat(FROG_BTN_UP)) { if (g_st.sel >= step) { g_st.sel -= step; ui_trigger_focus_pulse(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); } else { g_st.focus_zone = 2; ui_trigger_focus_pulse(); } }
+            else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + step < max_n) { g_st.sel += step; ui_trigger_focus_pulse(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+            else if (g_st.sub_tab == 0 && !g_prefs.text_large && input_was_pressed(FROG_BTN_LEFT) && (g_st.sel % 2) == 1) { g_st.sel--; ui_trigger_focus_pulse(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+            else if (g_st.sub_tab == 0 && !g_prefs.text_large && input_was_pressed(FROG_BTN_RIGHT) && (g_st.sel % 2) == 0 && g_st.sel + 1 < max_n) { g_st.sel++; ui_trigger_focus_pulse(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
             else if (input_was_pressed(FROG_BTN_Y) && (g_st.sub_tab == 1 || g_st.sub_tab == 3 || g_st.sub_tab == 4) && g_st.sel < g_list_count) act_open_details_tab(g_list_idx[g_st.sel], 0);
             else if (btn_confirm_pressed() && g_st.sel < max_n) {
                 curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
@@ -3177,6 +3183,8 @@ void retro_run(void) {
                || dossier_ready || (g_c3_req_cnt > 0)          /* text arrived or is still wanted */
                || (g_toast_frames > 0)
                || (g_turbo_overlay_frames > 0)
+               || (g_focus_pulse > 0)
+               || (g_trans_frames > 0)
                /* g_list_dirty / g_home_dirty are NOT triggers: they are only ever set by input, which
                 * already re-arms the redraw, and they stay set on screens that have no list to rebuild. */
                || (minute_now != g_last_minute)                /* clock in the top bar, day/night switch */
@@ -3189,7 +3197,11 @@ void retro_run(void) {
     g_redraw_frames = REDRAW_SETTLE_FRAMES;
 #endif
     int do_render = (g_redraw_frames > 0);
-    if (do_render) { g_redraw_frames--; g_frames_since_render = 0; g_render_count++; }
+    if (do_render) {
+        g_redraw_frames--; g_frames_since_render = 0; g_render_count++;
+        if (g_focus_pulse > 0) g_focus_pulse--;
+        if (g_trans_frames > 0) g_trans_frames--;
+    }
 
     /* 4. Render pass. No file I/O in here: dossiers and art are cache lookups only. */
     g_in_render = 1;
@@ -3413,7 +3425,7 @@ int curator_handle_click(int x, int y) {
             case HIT_CAT_SLICE: g_cat_bucket = h->a; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_CAT_GAME: g_st.sel = h->a; if (h->a < g_list_count) act_open_details_tab(g_list_idx[h->a], 0); return 1;
             case HIT_YEAR_CELL: g_st.sel = h->a; g_st.scroll = h->a; g_st.focus_zone = 1; g_year_picker_open = 0; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
-            case HIT_TL_SERIES_CELL: g_tl_series_picker_open = 0; tl_select_series_filter(h->a); curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
+            case HIT_TL_SERIES_CELL: g_tl_series_picker_open = 0; tl_select_series_filter(h->a); ui_trigger_transition(1); curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds); return 1;
             case HIT_ARTICLE_GAME: act_open_details_tab(h->a, 0); return 1;
             case HIT_SEARCH_KEY: {
                 g_search_kbd_focus = 1; g_search_kbd_r = h->a; g_search_kbd_c = h->b;
