@@ -467,10 +467,34 @@ static void rebuild_current_list(void) {
     } else if (g_st.screen == SCR_SEARCH) {
         char fq[64];
         fold_str_ascii(g_search_query, fq, sizeof(fq));
+        /* Trim leading/trailing spaces so accidental trailing SPC never empties search results */
+        char *q = fq;
+        while (*q == ' ') q++;
+        size_t ql = strlen(q);
+        while (ql > 0 && q[ql - 1] == ' ') q[--ql] = '\0';
         for (int i = 0; i < n; i++) {
-            if (!gm_hidden(i) && gm_matches_query(i, fq)) g_list_idx[g_list_count++] = i;
+            if (gm_hidden(i)) continue;
+            if (!*q) { g_list_idx[g_list_count++] = i; continue; }
+            /* Match full phrase OR all space-separated tokens */
+            int ok = gm_matches_query(i, q);
+            if (!ok && strchr(q, ' ')) {
+                char tmpq[64];
+                snprintf(tmpq, sizeof(tmpq), "%s", q);
+                ok = 1;
+                char *tok = tmpq;
+                while (tok && *tok) {
+                    while (*tok == ' ') tok++;
+                    if (!*tok) break;
+                    char *sp = strchr(tok, ' ');
+                    if (sp) *sp = '\0';
+                    if (!gm_matches_query(i, tok)) { ok = 0; break; }
+                    tok = sp ? (sp + 1) : NULL;
+                }
+            }
+            if (ok) g_list_idx[g_list_count++] = i;
         }
-        g_sort_cmp_mode = 0;
+        /* Rank Classics & Masterpieces first when searching so "MARIO" puts Super Mario World at the very top! */
+        g_sort_cmp_mode = (*q) ? 3 : 0;
         if (g_list_count > 1) qsort(g_list_idx, (size_t)g_list_count, sizeof(int), cmp_game_idx);
     } else if (g_st.screen == SCR_LIBRARY && g_st.sub_tab == 1) {
         for (int i = 0; i < n; i++) if (gm_fav(i)) g_list_idx[g_list_count++] = i;

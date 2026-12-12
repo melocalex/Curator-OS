@@ -321,7 +321,47 @@ static void build_home_feed(void) {
         r->height = large ? 196 : 182;
     }
 
-    /* ROW 1: "Because you played <Hero>" (if real history + relations) OR "Curated for you" */
+    /* ROW 1: "Jogados recentemente" / "Recently Played" (always visible whenever any history exists!) */
+    if (g_home_row_cnt < HOME_MAX_ROWS && n > 0) {
+        int rec_idx[32], rec_cnt = 0;
+        for (int i = 0; i < n && rec_cnt < 32; i++) {
+            if (!gm_avail(i) || gm_hidden(i)) continue;
+            if (gm_recent_rank(i) > 0) rec_idx[rec_cnt++] = i;
+        }
+        /* Sort ascending by recent_rank (1 = most recent) */
+        for (int a = 0; a < rec_cnt; a++) {
+            for (int b = a + 1; b < rec_cnt; b++) {
+                if (gm_recent_rank(rec_idx[b]) < gm_recent_rank(rec_idx[a])) {
+                    int t = rec_idx[a]; rec_idx[a] = rec_idx[b]; rec_idx[b] = t;
+                }
+            }
+        }
+        if (rec_cnt > 0) {
+            HomeRow r;
+            memset(&r, 0, sizeof(r));
+            r.kind = HROW_GAME_SHELF;
+            r.height = large ? 176 : 164;
+            snprintf(r.title_en, sizeof(r.title_en), "Recently Played");
+            snprintf(r.title_pt, sizeof(r.title_pt), "Jogados recentemente");
+            for (int k = 0; k < rec_cnt && r.count < HOME_MAX_ITEMS; k++) {
+                int gi = rec_idx[k];
+                r.items[r.count] = gi;
+                uint32_t pt_s = gm_playtime(gi);
+                if (pt_s >= 3600)
+                    snprintf(r.sub[r.count], sizeof(r.sub[0]), "%uh%02um · %s",
+                             (unsigned)(pt_s / 3600), (unsigned)((pt_s % 3600) / 60), gm_plat_name(gi));
+                else if (pt_s >= 60)
+                    snprintf(r.sub[r.count], sizeof(r.sub[0]), "%u min · %s", (unsigned)(pt_s / 60), gm_plat_name(gi));
+                else
+                    snprintf(r.sub[r.count], sizeof(r.sub[0]), "%s", gm_plat_name(gi));
+                r.count++;
+                if (ucnt < 128 && !home_is_dup(gi, used, ucnt)) used[ucnt++] = gi;
+            }
+            if (r.count > 0) g_home_rows[g_home_row_cnt++] = r;
+        }
+    }
+
+    /* ROW 2: "Because you played <Hero>" (if real history + relations) OR "Curated for you" */
     if (hero_gi >= 0 && g_home_row_cnt < HOME_MAX_ROWS) {
         HomeRow r;
         memset(&r, 0, sizeof(r));
