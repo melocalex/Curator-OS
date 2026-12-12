@@ -53,6 +53,8 @@ build/
 static/ejs-data/
 __pycache__/
 *.cdb3
+*.idx
+*.sqlite
 *.r565
 *.pyc
 *.pyo
