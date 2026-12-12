@@ -191,17 +191,21 @@ static NavState g_st;
 static NavState g_stack[NAV_STACK_MAX];
 static int      g_stack_top = 0;
 
-/* Dynamic working index list (ZERO fixed MAX_GAMES cap!) */
-static int *g_list_idx   = NULL;
-static int  g_list_cap   = 0;
-static int  g_list_count = 0;
-static int  g_list_dirty = 1;
+/* Dynamic working index list + smart search relevance scores (ZERO fixed MAX_GAMES cap!) */
+static int *g_list_idx      = NULL;
+static int *g_search_scores = NULL;
+static int  g_list_cap      = 0;
+static int  g_list_count    = 0;
+static int  g_list_dirty    = 1;
 
 static void ensure_list_capacity(int need) {
     if (need <= g_list_cap) return;
     int ncap = need < 64 ? 64 : need;
     int *nl = (int *)realloc(g_list_idx, (size_t)ncap * sizeof(int));
-    if (nl) { g_list_idx = nl; g_list_cap = ncap; }
+    int *ns = (int *)realloc(g_search_scores, (size_t)ncap * sizeof(int));
+    if (nl) g_list_idx = nl;
+    if (ns) g_search_scores = ns;
+    if (nl && ns) g_list_cap = ncap;
 }
 
 /* Overlays */
@@ -388,7 +392,12 @@ static const char *glyph_back(void)    { return g_prefs.swap_ab ? "A" : "B"; }
 static int g_sort_cmp_mode = 0;
 static int cmp_game_idx(const void *a, const void *b) {
     int ia = *(const int *)a, ib = *(const int *)b;
-    if (g_sort_cmp_mode == 3) {
+    if (g_sort_cmp_mode == 4 && g_search_scores) {
+        /* Smart Relevance Search: score descending (played + franchise + exact match + prestige) */
+        int sa = (ia >= 0 && ia < g_list_cap) ? g_search_scores[ia] : 0;
+        int sb = (ib >= 0 && ib < g_list_cap) ? g_search_scores[ib] : 0;
+        if (sa != sb) return sb - sa;
+    } else if (g_sort_cmp_mode == 3) {
         /* Classics First: Masterpieces -> Classics -> Gems -> A-Z (ALL games stay below!) */
         int ta = gm_is_masterpiece(ia) ? 3 : gm_is_classic(ia) ? 2 : gm_is_gem(ia) ? 1 : 0;
         int tb = gm_is_masterpiece(ib) ? 3 : gm_is_classic(ib) ? 2 : gm_is_gem(ib) ? 1 : 0;
@@ -472,29 +481,55 @@ static void rebuild_current_list(void) {
         while (*q == ' ') q++;
         size_t ql = strlen(q);
         while (ql > 0 && q[ql - 1] == ' ') q[--ql] = '\0';
+
+        if (g_search_scores && n <= g_list_cap) memset(g_search_scores, 0, (size_t)n * sizeof(int));
+
+        /* Check if query matches any known franchise/series so associated spin-offs (e.g. Yoshi's Island for "mario") also rise! */
+        const char *alias = search_expand_alias(q);
+        uint16_t matched_series[8];
+        int ms_cnt = 0;
+        if (*q && g_cdb3.loaded) {
+            for (int i = 0; i < n && ms_cnt < 8; i++) {
+                uint16_t sid = g_cdb3.games[i].series_id;
+                if (!sid) continue;
+                int dup = 0;
+                for (int k = 0; k < ms_cnt; k++) if (matched_series[k] == sid) { dup = 1; break; }
+                if (dup) continue;
+                char sbuf[96];
+                fold_str_ascii(c3_series_name(sid), sbuf, sizeof(sbuf));
+                if ((sbuf[0] && strstr(sbuf, q)) || (alias && sbuf[0] && strstr(sbuf, alias)))
+                    matched_series[ms_cnt++] = sid;
+            }
+        }
+
         for (int i = 0; i < n; i++) {
             if (gm_hidden(i)) continue;
-            if (!*q) { g_list_idx[g_list_count++] = i; continue; }
-            /* Match full phrase OR all space-separated tokens */
-            int ok = gm_matches_query(i, q);
-            if (!ok && strchr(q, ' ')) {
-                char tmpq[64];
-                snprintf(tmpq, sizeof(tmpq), "%s", q);
-                ok = 1;
-                char *tok = tmpq;
-                while (tok && *tok) {
-                    while (*tok == ' ') tok++;
-                    if (!*tok) break;
-                    char *sp = strchr(tok, ' ');
-                    if (sp) *sp = '\0';
-                    if (!gm_matches_query(i, tok)) { ok = 0; break; }
-                    tok = sp ? (sp + 1) : NULL;
+            if (!*q) {
+                /* Empty search: show Recently Played & Masterpieces first! */
+                int sc = (gm_recent_rank(i) > 0 ? (400 - (int)gm_recent_rank(i) * 10) : 0)
+                       + (gm_is_masterpiece(i) ? 200 : gm_is_classic(i) ? 100 : 0)
+                       + (gm_avail(i) ? 50 : 0);
+                if (g_search_scores && i < g_list_cap) g_search_scores[i] = sc;
+                g_list_idx[g_list_count++] = i;
+                continue;
+            }
+            int sc = gm_search_score(i, q);
+            if (ms_cnt > 0 && g_cdb3.games[i].series_id) {
+                for (int k = 0; k < ms_cnt; k++) {
+                    if (g_cdb3.games[i].series_id == matched_series[k]) {
+                        if (sc == 0) sc = 240 + (gm_avail(i) ? 90 : 0) + (gm_is_masterpiece(i) ? 160 : gm_is_classic(i) ? 90 : 0)
+                                        + (gm_recent_rank(i) > 0 ? 220 : 0);
+                        else sc += 140;
+                        break;
+                    }
                 }
             }
-            if (ok) g_list_idx[g_list_count++] = i;
+            if (sc > 0) {
+                if (g_search_scores && i < g_list_cap) g_search_scores[i] = sc;
+                g_list_idx[g_list_count++] = i;
+            }
         }
-        /* Rank Classics & Masterpieces first when searching so "MARIO" puts Super Mario World at the very top! */
-        g_sort_cmp_mode = (*q) ? 3 : 0;
+        g_sort_cmp_mode = 4;
         if (g_list_count > 1) qsort(g_list_idx, (size_t)g_list_count, sizeof(int), cmp_game_idx);
     } else if (g_st.screen == SCR_LIBRARY && g_st.sub_tab == 1) {
         for (int i = 0; i < n; i++) if (gm_fav(i)) g_list_idx[g_list_count++] = i;
@@ -1376,8 +1411,15 @@ static void render_search(const CuratorPalette *P) {
             int foc = (!g_search_kbd_focus && g_st.sel == idx);
             fill_rounded(g_fb, rx + 8, ry, rw - 16, row_h, 7, foc ? P->raised : P->canvas, 255);
             if (foc) draw_focus_ring(g_fb, P, rx + 8, ry, rw - 16, row_h, 7, 0);
-            draw_role_text(g_fb, rx + 16, ry + 5, rw - 32, gm_title(gi), P->text, TYPE_META);
-            draw_role_text(g_fb, rx + 16, ry + 23, rw - 32, gm_plat_name(gi), P->text2, TYPE_BADGE);
+            draw_game_art(g_fb, P, gi, RES_VAR_THUMB, rx + 13, ry + 5, 28, 32, 1);
+            draw_role_text(g_fb, rx + 47, ry + 4, rw - 62, gm_title(gi), P->text, TYPE_META);
+            char ssub[80];
+            const char *tag = gm_recent_rank(gi) > 0 ? (g_prefs.language == LANG_PT ? " · Jogado" : " · Played")
+                            : gm_has_ptbr(gi)        ? " · PT-BR"
+                            : gm_is_masterpiece(gi)  ? " · ★" : "";
+            snprintf(ssub, sizeof(ssub), "%s%s", gm_plat_name(gi), tag);
+            draw_role_text(g_fb, rx + 47, ry + 23, rw - 62, ssub,
+                           gm_recent_rank(gi) > 0 ? P->accent : (gm_has_ptbr(gi) ? P->positive : P->text2), TYPE_BADGE);
             hit_add(rx + 8, ry, rw - 16, row_h, HIT_SEARCH_ROW, idx, 0);
         }
     }

@@ -237,20 +237,136 @@ static void fold_str_ascii(const char *src, char *dst, size_t dst_sz) {
     dst[o] = '\0';
 }
 
-/* Search across full 6,125+ resident index (Title, Sort Title, Series, Developer, Genre — ZERO disk I/O!) */
-static int gm_matches_query(int gi, const char *folded_q) {
-    if (!folded_q || !*folded_q) return 1;
+/* Smart Relevance Scorer across full 6,120+ resident CDB3 index (~1.5 ms in RAM, ZERO disk I/O!).
+ * Ranks: exact/word-boundary title + associated series/franchise + recently played / playtime / favorites
+ *        + Masterpiece/Classic prestige + PT-BR + developer/genre + common retro aliases (dk, smw, ff, sf2...). */
+static const char *search_expand_alias(const char *q) {
+    if (!q || !*q) return NULL;
+    if (strcmp(q, "dk") == 0 || strcmp(q, "dkc") == 0) return "donkey kong";
+    if (strcmp(q, "smw") == 0) return "super mario world";
+    if (strcmp(q, "smb") == 0 || strcmp(q, "smb3") == 0) return "super mario bros";
+    if (strcmp(q, "smrpg") == 0) return "super mario rpg";
+    if (strcmp(q, "alttp") == 0 || strcmp(q, "lttp") == 0) return "link to the past";
+    if (strcmp(q, "ff") == 0) return "final fantasy";
+    if (strcmp(q, "sf") == 0 || strcmp(q, "sf2") == 0) return "street fighter";
+    if (strcmp(q, "mk") == 0) return "mortal kombat";
+    if (strcmp(q, "mmx") == 0) return "mega man x";
+    if (strcmp(q, "mm") == 0) return "mega man";
+    if (strcmp(q, "iss") == 0) return "international superstar soccer";
+    if (strcmp(q, "sotn") == 0) return "symphony of the night";
+    if (strcmp(q, "poke") == 0) return "pokemon";
+    if (strcmp(q, "kof") == 0) return "king of fighters";
+    if (strcmp(q, "ct") == 0) return "chrono trigger";
+    return NULL;
+}
+
+static int str_has_word_match(const char *hay, const char *needle) {
+    const char *p = strstr(hay, needle);
+    if (!p) return 0;
+    size_t nlen = strlen(needle);
+    int left_ok  = (p == hay || !isalnum((unsigned char)p[-1]));
+    int right_ok = (!p[nlen] || !isalnum((unsigned char)p[nlen]));
+    return (left_ok && right_ok) ? 2 : (left_ok ? 1 : 0);
+}
+
+static int gm_search_score_single(int gi, const char *q) {
+    if (!q || !*q) return 1;
+    int score = 0;
     char buf[160];
-    if (strstr(gm_sort(gi), folded_q)) return 1;
+
+    /* 1. Title & Sort-Title match (highest precision) */
     fold_str_ascii(gm_title(gi), buf, sizeof(buf));
-    if (strstr(buf, folded_q)) return 1;
+    if (strcmp(buf, q) == 0) {
+        score += 700;
+    } else if (strncmp(buf, q, strlen(q)) == 0) {
+        score += 520;
+    } else {
+        int wm = str_has_word_match(buf, q);
+        if (wm == 2)      score += 420; /* whole word in title ("super mario world" for "mario") */
+        else if (wm == 1) score += 320; /* word prefix in title */
+        else if (strstr(buf, q) || strstr(gm_sort(gi), q)) score += 160;
+    }
+
+    /* 2. Associated Series / Franchise match (groups Mario / Yoshi / Luigi / Zelda / Sonic together!) */
     const char *ser = gm_series(gi);
-    if (ser[0]) { fold_str_ascii(ser, buf, sizeof(buf)); if (strstr(buf, folded_q)) return 1; }
+    if (ser[0]) {
+        fold_str_ascii(ser, buf, sizeof(buf));
+        int swm = str_has_word_match(buf, q);
+        if (swm == 2)      score += 360;
+        else if (swm == 1) score += 260;
+        else if (strstr(buf, q)) score += 180;
+    }
+
+    /* 3. Developer & Genre match (lets you search "capcom", "nintendo", "rpg", "corrida") */
     const char *dev = gm_dev(gi);
-    if (dev[0]) { fold_str_ascii(dev, buf, sizeof(buf)); if (strstr(buf, folded_q)) return 1; }
+    if (dev[0]) {
+        fold_str_ascii(dev, buf, sizeof(buf));
+        if (strstr(buf, q)) score += 150;
+    }
     const char *gen = gm_genre(gi);
-    if (gen[0]) { fold_str_ascii(gen, buf, sizeof(buf)); if (strstr(buf, folded_q)) return 1; }
+    if (gen[0]) {
+        fold_str_ascii(gen, buf, sizeof(buf));
+        if (strstr(buf, q)) score += 110;
+    }
+
+    if (score == 0) return 0;
+
+    /* 4. Personal relevance boost: Recently Played, Playtime, Favorites & Availability */
+    uint32_t rr = gm_recent_rank(gi);
+    if (rr > 0) {
+        int rboost = 280 - (int)(rr * 10);
+        if (rboost < 80) rboost = 80;
+        score += rboost;
+    }
+    if (gm_playtime(gi) >= 60) score += 110;
+    if (gm_fav(gi))            score += 120;
+    if (gm_has_savestate(gi))  score += 60;
+
+    /* 5. Editorial quality & Playability boost */
+    if (gm_avail(gi))          score += 90;
+    if (gm_is_masterpiece(gi)) score += 180;
+    else if (gm_is_classic(gi))score += 110;
+    else if (gm_is_gem(gi))    score += 70;
+    if (gm_has_ptbr(gi))       score += 45;
+    if (gm_has_cover(gi))      score += 25;
+
+    return score;
+}
+
+static int gm_search_score(int gi, const char *folded_q) {
+    if (!folded_q || !*folded_q) return 1;
+    const char *alias = search_expand_alias(folded_q);
+    int s = gm_search_score_single(gi, folded_q);
+    if (alias) {
+        int sa = gm_search_score_single(gi, alias);
+        if (sa > s) s = sa;
+    }
+    if (s > 0) return s;
+
+    /* Multi-word fallback: all space-separated tokens must match somewhere */
+    if (strchr(folded_q, ' ')) {
+        char tmp[64];
+        snprintf(tmp, sizeof(tmp), "%s", folded_q);
+        int sum = 0, toks = 0;
+        char *p = tmp;
+        while (p && *p) {
+            while (*p == ' ') p++;
+            if (!*p) break;
+            char *sp = strchr(p, ' ');
+            if (sp) *sp = '\0';
+            int ts = gm_search_score_single(gi, p);
+            if (ts <= 0) return 0;
+            sum += ts;
+            toks++;
+            p = sp ? (sp + 1) : NULL;
+        }
+        return (toks > 0) ? (sum / toks) : 0;
+    }
     return 0;
+}
+
+static int gm_matches_query(int gi, const char *folded_q) {
+    return gm_search_score(gi, folded_q) > 0;
 }
 
 /* ---- User Status Persistence (Atomic Write + Legacy ID Migration!) ---- */
