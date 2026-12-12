@@ -114,8 +114,10 @@ record_playtime() {
     NEW_SESS=$((PREV_SESS + 1))
     {
         printf '%s\t%s\t%s\t%s\n' "$ROM_BASE" "$NEW_SECS" "$NOW_EP" "$NEW_SESS"
-        [ -f "$PT_FILE" ] && awk -F'\t' -v k="$ROM_BASE" '$1!=k {print}' "$PT_FILE" 2>/dev/null
-    } > "$PT_FILE.tmp" 2>/dev/null && sync && mv "$PT_FILE.tmp" "$PT_FILE" 2>/dev/null
+        if [ -f "$PT_FILE" ]; then
+            awk -F'\t' -v k="$ROM_BASE" '$1!=k {print}' "$PT_FILE" 2>/dev/null
+        fi
+    } > "$PT_FILE.tmp" 2>/dev/null && sync && mv -f "$PT_FILE.tmp" "$PT_FILE" 2>/dev/null
     # The temp file must sit on the SD card next to its target: `mv` from /tmp (tmpfs) to the card
     # is a copy that truncates the target first, so a power cut there would erase all play time.
     log_event "PLAYTIME_SAVED rom=$ROM_BASE added=${2}s total=${NEW_SECS}s sessions=$NEW_SESS"
