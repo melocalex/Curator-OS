@@ -64,6 +64,18 @@ build_mips() {
   zig cc "${MIPS_FLAGS[@]}" -c "$FSRC/input.c" -o "$OBJ/input.o"
   zig cc "${MIPS_FLAGS[@]}" -c "$FSRC/common/i18n.c" -o "$OBJ/i18n.o"
 
+  # SheenBidi (cached if already built)
+  if [ ! -f "$OBJ/SheenBidi.o" ]; then
+    zig cc "${MIPS_FLAGS[@]}" -DSB_CONFIG_UNITY -w -c "$FSRC/external/SheenBidi/Source/SheenBidi.c" -o "$OBJ/SheenBidi.o"
+  fi
+  # HarfBuzz (MUST compile with -DHB_NO_MT so zero libc++ std::mutex symbols leak into MIPS .so!)
+  if [ ! -f "$OBJ/harfbuzz.o" ]; then
+    zig c++ "${MIPS_FLAGS[@]}" -Os -fno-exceptions -fno-rtti \
+      -DHB_MINI -DHB_LEAN -DHB_NO_MT -DHB_NO_CDECL -DHB_NO_SETLOCALE \
+      -DHB_NO_OT_FONT -DHB_NO_FALLBACK_SHAPE -DHAVE_FREETYPE -w \
+      -c "$FSRC/external/harfbuzz/src/harfbuzz.cc" -o "$OBJ/harfbuzz.o"
+  fi
+
   FT_LIB="/Volumes/R36HD/rootfs/usr/lib/libfreetype.so.6"
   [ -f "$FT_LIB" ] || FT_LIB="/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/stock-system/rootfs/usr/lib/libfreetype.so.6"
 
@@ -73,6 +85,11 @@ build_mips() {
     "$OBJ/SheenBidi.o" "$OBJ/harfbuzz.o" \
     "$FT_LIB" -lm -lpthread -ldl \
     -o "$OUT/frogui_libretro_mips.so"
+  # Safety gate: reject any libc++/libstdc++ symbol in the linked MIPS .so!
+  if strings "$OUT/frogui_libretro_mips.so" | grep -qE '^_ZNSt3__1|^_ZSt20__throw'; then
+    echo "FATAL: C++ stdlib symbol leaked into $OUT/frogui_libretro_mips.so (rebuild harfbuzz.o with -DHB_NO_MT)!" >&2
+    exit 1
+  fi
   ls -lh "$OUT/frogui_libretro_mips.so"
 }
 
