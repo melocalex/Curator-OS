@@ -1020,20 +1020,20 @@ static void render_console_browser(const CuratorPalette *P) {
     int large = g_prefs.text_large;
     int pt = (g_prefs.language == LANG_PT);
 
-    /* Compact single-row header (y=46..78, 32px -> reclaims +44px vertical space for games!) */
-    int hy = 48;
-    fill_rounded(g_fb, 14, hy + 2, 4, 24, 2, platform_accent_color(pi->id, P->is_dark), 255);
-    draw_console_controller(g_fb, P, pi->id, 22, hy + 2, 34, 24);
+    /* Compact single-row header (y=46..80, 34px) with crisp, readable 15px pills! */
+    int hy = 46;
+    fill_rounded(g_fb, 14, hy + 4, 4, 24, 2, platform_accent_color(pi->id, P->is_dark), 255);
+    draw_console_controller(g_fb, P, pi->id, 22, hy + 4, 34, 24);
     const char *pname = db_platform_name(pi->id);
     int pnw = typo_measure(TYPE_ACTION, pname);
-    if (pnw > 164) pnw = 164;
-    draw_role_text(g_fb, 60, hy + 4, pnw + 4, pname, P->text, TYPE_ACTION);
+    if (pnw > 170) pnw = 170;
+    draw_role_text(g_fb, 60, hy + 6, pnw + 4, pname, P->text, TYPE_ACTION);
 
     char cnt_s[24];
     snprintf(cnt_s, sizeof(cnt_s), "(%d)", g_list_count);
-    draw_role_text(g_fb, 64 + pnw + 2, hy + 6, 56, cnt_s, P->text2, TYPE_BADGE);
+    draw_role_text(g_fb, 64 + pnw + 2, hy + 8, 56, cnt_s, P->text2, TYPE_META);
 
-    /* Right-aligned compact 4-pill toolbar on the SAME row (Zone 2): [A-Z] [Filter] [Sort] [List/Grid] */
+    /* Right-aligned 4 readable pills (TYPE_META 15px, height 28px, clear border!) */
     const char *az_lbl  = "A-Z";
     const char *flt_lbl = g_st.filter_mode == 0 ? T(STR_ALL)
                         : g_st.filter_mode == 1 ? T(STR_CLASSICS)
@@ -1047,11 +1047,11 @@ static void render_console_browser(const CuratorPalette *P) {
     const char *tb_labels[4] = { az_lbl, flt_lbl, srt_lbl, vw_lbl };
     int tb_w[4], total_tb = 0;
     for (int i = 0; i < 4; i++) {
-        tb_w[i] = typo_measure(TYPE_BADGE, tb_labels[i]) + 16;
+        tb_w[i] = typo_measure(TYPE_META, tb_labels[i]) + 18;
         total_tb += tb_w[i] + (i > 0 ? 6 : 0);
     }
     int tx = C_W - 14 - total_tb;
-    int min_tx = 64 + pnw + 48;
+    int min_tx = 64 + pnw + 46;
     if (tx < min_tx) tx = min_tx;
     int tb_y = hy + 2;
     for (int i = 0; i < 4; i++) {
@@ -1059,11 +1059,11 @@ static void render_console_browser(const CuratorPalette *P) {
         if (tx + bw > C_W - 10) break;
         int active = (i == 1 && g_st.filter_mode > 0) || (i == 3 && g_prefs.view_mode);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
-        fill_rounded(g_fb, tx, tb_y, bw, 24, 7, active ? P->accent : P->surface, 255);
-        if (!active) stroke_rounded(g_fb, tx, tb_y, bw, 24, 7, 1, P->separator);
-        if (foc) draw_focus_ring(g_fb, P, tx, tb_y, bw, 24, 7, active);
-        draw_role_text(g_fb, tx + 8, tb_y + 4, bw - 12, tb_labels[i], active ? P->on_accent : P->text, TYPE_BADGE);
-        hit_add(tx, tb_y, bw, 24, HIT_CON_TOOLBAR, i, 0);
+        fill_rounded(g_fb, tx, tb_y, bw, 28, 7, active ? P->accent : P->raised, 255);
+        if (!active) stroke_rounded(g_fb, tx, tb_y, bw, 28, 7, 1, P->border);
+        if (foc) draw_focus_ring(g_fb, P, tx, tb_y, bw, 28, 7, active);
+        draw_role_text(g_fb, tx + 9, tb_y + 5, bw - 14, tb_labels[i], active ? P->on_accent : P->text, TYPE_META);
+        hit_add(tx, tb_y, bw, 28, HIT_CON_TOOLBAR, i, 0);
         tx += bw + 6;
     }
 
