@@ -4,7 +4,12 @@ All notable changes to **Curator OS** and **R36HD Studio** are documented here. 
 
 ## [v5.5] — 2026-12-12
 
-### Deep `picoarch` Integration, Single-Finger In-Game Hotkeys, Compact Game List, Anti-Crackle Audio & Updated MIPS32r2 Cores
+### Smart Museum Timeline (Year Scrubber + Franchise Evolution), Deep `picoarch` Integration, Single-Finger Hotkeys & Semantic Search
+- **Interactive Museum Timeline & Franchise Evolution Mode ([`curator-os/curator_v5_museum.h`](curator-os/curator_v5_museum.h), [`curator-os/curator_os.c`](curator-os/curator_os.c), [`curator-os/curator_model.h`](curator-os/curator_model.h)):**
+  - **Zero Empty Years:** Automatically filters out `0/0` years whenever a Console or Franchise filter is active (e.g. filtering `Console: Super Nintendo` starts cleanly at `1990`, and `Console:` only cycles platforms with matching games).
+  - **Interactive Chronological Year Scrubber:** Added a clickable `< 1985 1988 [1990] 1991 ... >` strip right below the Timeline toolbar + `L2`/`START` 5-year fast-jump shortcuts + filtered **`Y · Ano`** modal showing exact game counts per active year.
+  - **Franchise Evolution Across Years (`SEL · Evolução`):** Added a 2-column scrollable Franchise Evolution picker covering all 96 library series (with each franchise's theme accent, vertical evolution spine, and one-press `SELECT` shortcut directly from any Discover Series showcase).
+  - **Exhibition Thumbnails & Cover Placeholders:** Prioritized cited games with real box art for Exhibition preview thumbnails, replaced missing-glyph `★` stamps with `◆`, and upgraded compact missing-cover placeholders to crisp bordered cards with platform tags.
 - **Deep Emulation, Filters, Save States & Per-Console Core Settings ([`curator-os/curator_emu.h`](curator-os/curator_emu.h), [`curator-os/curator_os.c`](curator-os/curator_os.c), [`curator-os/curator_tokens.h`](curator-os/curator_tokens.h)):**
   - Added top-level **`Emulação, Filtros & Atalhos`** panel in *Settings* syncing directly to `/mnt/sdcard/frogui/settings.txt`, `/mnt/sdcard/picoarch/<sys>/picoarch.cfg`, per-game `<RomStem>.cfg`, and `/mnt/sdcard/cubegm/skin/skin.txt` (preserving all existing core-specific options).
   - Full control over **Video Scale Filter** (`Bilinear HW`, `Pixel Nítido / Nearest`, `Sharp`), **Hardware Edge-Sharpen** (`sf3000_sharpness` `0–10`), **Aspect Ratio** (`Original / Native`, `Pixel Exato / Integer`, `Tela Cheia / Fill`), **RPG Turbo Fast-Forward** (`ff_enabled = 1`, `SELECT+R1` & 1-button `R2`), **Rewind** (`SELECT+B`), **Auto-Save / Auto-Resume (Slot 99)**, **In-Game FPS**, **Mono Speaker Downmix**, **Audio Buffer (`5 / 8 / 10 / 12 frames`)**, and **Per-Console Default Emulator (Core)** selection across all installed cores.

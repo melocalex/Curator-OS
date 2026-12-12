@@ -594,11 +594,20 @@ static void draw_game_art(uint16_t *fb, const CuratorPalette *P, int gi, uint8_t
         }
         return;
     }
-    fill_rounded(fb, x, y, w, h, 8, P->raised, 255);
-    fill_rounded(fb, x + 8, y + 8, w - 16, 4, 2, acc, 255);
+    fill_rounded(fb, x, y, w, h, 8, P->surface, 255);
+    stroke_rounded(fb, x, y, w, h, 8, 1, P->border);
+    fill_rounded(fb, x + 6, y + 6, w - 12, 4, 2, acc, 255);
     if (w >= 72 && h >= 64) {
         draw_role_wrapped(fb, x + 8, y + 18, w - 16, 3, gm_title(gi), P->text2, TYPE_BADGE, y + 14, y + h - 18);
         draw_role_text(fb, x + 8, y + h - 18, w - 16, gm_plat_name(gi), P->disabled, TYPE_BADGE);
+    } else if (w >= 36 && h >= 44) {
+        const char *pid = gm_plat_id(gi);
+        char tag[10];
+        size_t j = 0;
+        for (size_t i = 0; pid[i] && j < 5; i++) tag[j++] = (char)toupper((unsigned char)pid[i]);
+        tag[j] = '\0';
+        int tw = typo_measure(TYPE_BADGE, tag);
+        draw_role_text(fb, x + (w - tw) / 2, y + h / 2 - 4, w - 6, tag, P->text2, TYPE_BADGE);
     }
 }
 

@@ -807,10 +807,16 @@ typedef enum {
     HIT_SERIES_GAME,
     HIT_TL_YEAR_BTN,
     HIT_TL_PLAT_BTN,
+    HIT_TL_SERIES_BTN,
+    HIT_TL_CLEAR_BTN,
+    HIT_TL_CHIP,
+    HIT_TL_JUMP_PREV,
+    HIT_TL_JUMP_NEXT,
     HIT_TL_GAME,
     HIT_CAT_SLICE,
     HIT_CAT_GAME,
     HIT_YEAR_CELL,
+    HIT_TL_SERIES_CELL,
     HIT_ARTICLE_GAME,
     HIT_SEARCH_KEY,
     HIT_SEARCH_ROW,
@@ -2208,17 +2214,43 @@ static void handle_input(void) {
         return;
     }
 
-    /* 0b. Year Picker (ALL 34+ years + Undated, 6-column grid!) */
+    /* 0b. Year Picker (ONLY active non-empty years under active filters, 6-column grid!) */
     if (g_year_picker_open) {
-        int yc = g_cdb3.loaded ? (int)g_cdb3.year_count : 0;
-        if (btn_back_pressed()) { g_year_picker_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return; }
+        tl_ensure_ready();
+        int ac = g_tl_active_cnt;
+        if (btn_back_pressed() || ac <= 0) { g_year_picker_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return; }
         if (input_repeat(FROG_BTN_LEFT) && g_year_picker_sel > 0) { g_year_picker_sel--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-        else if (input_repeat(FROG_BTN_RIGHT) && g_year_picker_sel + 1 < yc) { g_year_picker_sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_repeat(FROG_BTN_RIGHT) && g_year_picker_sel + 1 < ac) { g_year_picker_sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
         else if (input_repeat(FROG_BTN_UP) && g_year_picker_sel >= 6) { g_year_picker_sel -= 6; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-        else if (input_repeat(FROG_BTN_DOWN) && g_year_picker_sel + 6 < yc) { g_year_picker_sel += 6; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-        else if (btn_confirm_pressed() && g_year_picker_sel < yc) {
+        else if (input_repeat(FROG_BTN_DOWN) && g_year_picker_sel + 6 < ac) { g_year_picker_sel += 6; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (btn_confirm_pressed() && g_year_picker_sel < ac) {
             g_st.sel = g_year_picker_sel; g_st.scroll = g_year_picker_sel;
             g_st.focus_zone = 1; g_year_picker_open = 0;
+            curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+        }
+        return;
+    }
+
+    /* 0c. Timeline Franchise Evolution Picker (choose any series to see year-by-year evolution!) */
+    if (g_tl_series_picker_open) {
+        int total = g_series_count + 1;
+        if (btn_back_pressed()) { g_tl_series_picker_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return; }
+        if (input_repeat(FROG_BTN_LEFT) && g_tl_series_picker_sel > 0) { g_tl_series_picker_sel--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_repeat(FROG_BTN_RIGHT) && g_tl_series_picker_sel + 1 < total) { g_tl_series_picker_sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_repeat(FROG_BTN_UP) && g_tl_series_picker_sel >= 2) { g_tl_series_picker_sel -= 2; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_repeat(FROG_BTN_DOWN) && g_tl_series_picker_sel + 2 < total) { g_tl_series_picker_sel += 2; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_repeat(FROG_BTN_L1)) {
+            g_tl_series_picker_sel -= 10;
+            if (g_tl_series_picker_sel < 0) g_tl_series_picker_sel = 0;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (input_repeat(FROG_BTN_R1)) {
+            g_tl_series_picker_sel += 10;
+            if (g_tl_series_picker_sel >= total) g_tl_series_picker_sel = total - 1;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (btn_confirm_pressed() && g_tl_series_picker_sel < total) {
+            int chosen = g_tl_series_picker_sel;
+            g_tl_series_picker_open = 0;
+            tl_select_series_filter(chosen);
             curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
         }
         return;
@@ -2561,18 +2593,44 @@ static void handle_input(void) {
             else if (input_repeat(FROG_BTN_RIGHT) && g_st.sel + 1 < g_list_count) { g_st.sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
             else if (btn_confirm_pressed() && g_st.sel < g_list_count) act_open_details_tab(g_list_idx[g_st.sel], 0);
         } else if (g_st.sub_tab == 1) {
-            /* MODE 1: DYNAMIC TIMELINE (ALL years + Undated, paginated across ALL games per year!) */
-            museum_ensure_tl_state();
-            int yc = g_cdb3.loaded ? (int)g_cdb3.year_count : 0;
-            if (input_was_pressed(FROG_BTN_Y) && yc > 0) { g_year_picker_sel = g_st.sel < yc ? g_st.sel : 0; g_year_picker_open = 1; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return; }
-            if (input_was_pressed(FROG_BTN_SELECT)) { g_tl_plat_filter = (g_tl_plat_filter + 1) % (MAX_PLATFORMS + 1); g_st.sel = 0; g_st.scroll = 0; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return; }
-            if (input_repeat(FROG_BTN_UP)) { if (g_st.sel > 0) { g_st.sel--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); } else g_st.focus_zone = 2; }
-            else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + 1 < yc) { g_st.sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-            else if (input_repeat(FROG_BTN_LEFT) && g_st.sel < yc && g_tl_row_sel && g_tl_row_sel[g_st.sel] > 0) { g_tl_row_sel[g_st.sel]--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-            else if (input_repeat(FROG_BTN_RIGHT) && g_st.sel < yc && g_tl_row_sel && g_tl_row_sel[g_st.sel] + 1 < tl_year_filtered_count(g_st.sel)) { g_tl_row_sel[g_st.sel]++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-            else if (btn_confirm_pressed() && g_st.sel < yc && g_tl_row_sel) {
-                int gi = tl_year_nth_game(g_st.sel, g_tl_row_sel[g_st.sel]);
-                if (gi >= 0) act_open_details_tab(gi, 0);
+            /* MODE 1: SMART VISUAL TIMELINE (Zero empty years + Fast Year Jump + Franchise Evolution!) */
+            tl_ensure_ready();
+            int ac = g_tl_active_cnt;
+            if (input_was_pressed(FROG_BTN_Y) && ac > 0) {
+                g_year_picker_sel = (g_st.sel < ac) ? g_st.sel : 0;
+                g_year_picker_open = 1;
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return;
+            }
+            if (input_was_pressed(FROG_BTN_SELECT)) {
+                g_tl_series_picker_sel = g_tl_series_filter;
+                g_tl_series_picker_open = 1;
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return;
+            }
+            if (input_was_pressed(FROG_BTN_L2) && ac > 0) {
+                g_st.sel = (g_st.sel >= 5) ? g_st.sel - 5 : 0;
+                g_st.scroll = g_st.sel;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return;
+            }
+            if (input_was_pressed(FROG_BTN_START) && ac > 0) {
+                g_st.sel = (g_st.sel + 5 < ac) ? g_st.sel + 5 : ac - 1;
+                g_st.scroll = g_st.sel;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return;
+            }
+            if (input_repeat(FROG_BTN_UP)) {
+                if (g_st.sel > 0) { g_st.sel--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+                else g_st.focus_zone = 2;
+            } else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + 1 < ac) {
+                g_st.sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+            } else if (ac > 0 && g_st.sel < ac) {
+                int yi = g_tl_active_years[g_st.sel];
+                if (input_repeat(FROG_BTN_LEFT) && g_tl_row_sel && g_tl_row_sel[yi] > 0) {
+                    g_tl_row_sel[yi]--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                } else if (input_repeat(FROG_BTN_RIGHT) && g_tl_row_sel && g_tl_row_sel[yi] + 1 < tl_year_filtered_count(yi)) {
+                    g_tl_row_sel[yi]++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                } else if (btn_confirm_pressed() && g_tl_row_sel) {
+                    int gi = tl_year_nth_game(yi, g_tl_row_sel[yi]);
+                    if (gi >= 0) act_open_details_tab(gi, 0);
+                }
             }
         } else if (g_st.sub_tab == 2) {
             /* MODE 2: PERCURSOS (80+ Discover Series <-> Genre/Studio Pathways with Turbo Scroll & A-Z!) */
@@ -2670,6 +2728,13 @@ static void handle_input(void) {
         else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + cols < sb->count) { g_st.sel += cols; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
         else if (input_repeat(FROG_BTN_LEFT) && g_st.sel > 0) { g_st.sel--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
         else if (input_repeat(FROG_BTN_RIGHT) && g_st.sel + 1 < sb->count) { g_st.sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+        else if (input_was_pressed(FROG_BTN_SELECT)) {
+            int sf = g_st.param + 1;
+            nav_switch_top_tab(2);
+            g_st.sub_tab = 1;
+            tl_select_series_filter(sf);
+            curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+        }
         else if (input_was_pressed(FROG_BTN_Y) && g_st.sel < sb->count) act_open_details_tab(sb->games[g_st.sel], 0);
         else if (btn_confirm_pressed() && g_st.sel < sb->count) attempt_launch_game(sb->games[g_st.sel]);
     } else if (g_st.screen == SCR_SEARCH) {
@@ -2754,7 +2819,8 @@ void retro_init(void) {
     memset(&g_st, 0, sizeof(g_st));
     g_st.screen = SCR_HOME; g_st.nav_tab = 0; g_st.focus_zone = 1;
     g_stack_top = 0; g_list_dirty = 1;
-    g_letter_picker_open = g_surprise_open = g_switcher_open = g_lightbox_open = g_year_picker_open = g_error_modal = 0;
+    g_letter_picker_open = g_surprise_open = g_switcher_open = g_lightbox_open = g_year_picker_open = g_tl_series_picker_open = g_error_modal = 0;
+    g_tl_dirty = 1;
     g_details_scroll_px = g_home_scroll_y = 0;
     g_home_session_seed = (int)(time(NULL) % 10000);
     memset(g_home_row_sel, 0, sizeof(g_home_row_sel));
@@ -3155,8 +3221,9 @@ void retro_run(void) {
             case SCR_SERIES_DETAIL: render_series_detail(P); break;
         }
 
-        if (g_letter_picker_open) render_letter_picker(P);
-        if (g_year_picker_open)   render_year_picker(P);
+        if (g_letter_picker_open)    render_letter_picker(P);
+        if (g_year_picker_open)      render_year_picker(P);
+        if (g_tl_series_picker_open) render_tl_series_picker(P);
         if (g_surprise_open)      render_surprise_modal(P);
         if (g_switcher_open)      render_switcher_modal(P);
         if (g_error_modal)        render_error_modal(P);
@@ -3216,7 +3283,7 @@ int curator_handle_click(int x, int y) {
         switch (h->act) {
             case HIT_NONE: return 1;
             case HIT_MODAL_CLOSE:
-                g_letter_picker_open = g_year_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = 0;
+                g_letter_picker_open = g_year_picker_open = g_tl_series_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = 0;
                 g_stats_modal_open = g_clock_modal_open = g_logs_modal_open = g_usb_modal_open = g_emu_modal_open = 0;
                 res_slot_free(&g_res.lightbox, &g_res.mem_lightbox_bytes);
                 curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return 1;
@@ -3286,18 +3353,67 @@ int curator_handle_click(int x, int y) {
             case HIT_PERCURSOS_QUICK_BTN: g_percursos_quick_filter = (g_percursos_quick_filter + 1) % 3; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
             case HIT_SERIES_CARD: g_st.focus_zone = 1; g_st.sel = h->a; act_open_series(h->a); return 1;
             case HIT_SERIES_GAME: g_st.sel = h->b; act_open_details_tab(h->a, 0); return 1;
-            case HIT_TL_YEAR_BTN: g_year_picker_sel = g_st.sel < (int)g_cdb3.year_count ? g_st.sel : 0; g_year_picker_open = 1; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
-            case HIT_TL_PLAT_BTN: g_tl_plat_filter = (g_tl_plat_filter + 1) % (MAX_PLATFORMS + 1); g_st.sel = 0; g_st.scroll = 0; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
+            case HIT_TL_YEAR_BTN:
+                tl_ensure_ready();
+                if (g_tl_active_cnt > 0) {
+                    g_year_picker_sel = (g_st.sel < g_tl_active_cnt) ? g_st.sel : 0;
+                    g_year_picker_open = 1;
+                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                }
+                return 1;
+            case HIT_TL_PLAT_BTN:
+                tl_cycle_plat_filter();
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
+            case HIT_TL_SERIES_BTN:
+                g_tl_series_picker_sel = g_tl_series_filter;
+                g_tl_series_picker_open = 1;
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
+            case HIT_TL_CLEAR_BTN:
+                g_tl_plat_filter = 0;
+                g_tl_series_filter = 0;
+                g_tl_dirty = 1;
+                tl_ensure_ready();
+                g_st.sel = 0; g_st.scroll = 0; g_st.focus_zone = 1;
+                show_toast(g_prefs.language == LANG_PT ? "Filtros limpos" : "Filters cleared");
+                curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return 1;
+            case HIT_TL_CHIP:
+                tl_ensure_ready();
+                if (h->a >= 0 && h->a < g_tl_active_cnt) {
+                    g_st.sel = h->a; g_st.scroll = h->a; g_st.focus_zone = 1;
+                    curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                }
+                return 1;
+            case HIT_TL_JUMP_PREV:
+                tl_ensure_ready();
+                if (g_tl_active_cnt > 0) {
+                    g_st.sel = (g_st.sel >= 5) ? g_st.sel - 5 : 0;
+                    g_st.scroll = g_st.sel; g_st.focus_zone = 1;
+                    curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                }
+                return 1;
+            case HIT_TL_JUMP_NEXT:
+                tl_ensure_ready();
+                if (g_tl_active_cnt > 0) {
+                    g_st.sel = (g_st.sel + 5 < g_tl_active_cnt) ? g_st.sel + 5 : g_tl_active_cnt - 1;
+                    g_st.scroll = g_st.sel; g_st.focus_zone = 1;
+                    curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                }
+                return 1;
             case HIT_TL_GAME: {
-                g_st.sel = h->a;
-                if (g_tl_row_sel && h->a < g_tl_row_cap) g_tl_row_sel[h->a] = h->b;
-                int gi = tl_year_nth_game(h->a, h->b);
-                if (gi >= 0) act_open_details_tab(gi, 0);
+                tl_ensure_ready();
+                if (h->a >= 0 && h->a < g_tl_active_cnt) {
+                    int yi = g_tl_active_years[h->a];
+                    g_st.sel = h->a;
+                    if (g_tl_row_sel && yi < g_tl_row_cap) g_tl_row_sel[yi] = h->b;
+                    int gi = tl_year_nth_game(yi, h->b);
+                    if (gi >= 0) act_open_details_tab(gi, 0);
+                }
                 return 1;
             }
             case HIT_CAT_SLICE: g_cat_bucket = h->a; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_CAT_GAME: g_st.sel = h->a; if (h->a < g_list_count) act_open_details_tab(g_list_idx[h->a], 0); return 1;
             case HIT_YEAR_CELL: g_st.sel = h->a; g_st.scroll = h->a; g_st.focus_zone = 1; g_year_picker_open = 0; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
+            case HIT_TL_SERIES_CELL: g_tl_series_picker_open = 0; tl_select_series_filter(h->a); curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
             case HIT_ARTICLE_GAME: act_open_details_tab(h->a, 0); return 1;
             case HIT_SEARCH_KEY: {
                 g_search_kbd_focus = 1; g_search_kbd_r = h->a; g_search_kbd_c = h->b;
@@ -3355,7 +3471,7 @@ void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int 
 
 void curator_qa_goto(int screen, int param, int sub_tab, int sel) {
     g_redraw_frames = REDRAW_SETTLE_FRAMES;
-    g_letter_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = g_year_picker_open = 0;
+    g_letter_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = g_year_picker_open = g_tl_series_picker_open = 0;
     g_details_scroll_px = 0;
     g_st.screen = (ScreenId)screen;
     g_st.param = param;

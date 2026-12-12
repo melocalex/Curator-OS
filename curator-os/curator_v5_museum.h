@@ -18,9 +18,18 @@
 /* Dynamic Timeline horizontal selection (grows to match g_cdb3.year_count, NO 32-year cap!) */
 static int *g_tl_row_sel = NULL;
 static int  g_tl_row_cap = 0;
-static int  g_tl_plat_filter = 0; /* 0=All, 1..MAX_PLATFORMS */
+static int  g_tl_plat_filter = 0;   /* 0=All, 1..MAX_PLATFORMS */
+static int  g_tl_series_filter = 0; /* 0=All, 1..g_series_count (Franchise Evolution!) */
+static uint8_t *g_tl_series_mask = NULL;
+static int      g_tl_series_mask_cap = 0;
+static int  g_tl_active_years[128];
+static int  g_tl_active_cnt = 0;
+static int  g_tl_dirty = 1;
 static int  g_year_picker_open = 0;
 static int  g_year_picker_sel  = 0;
+static int  g_tl_series_picker_open   = 0;
+static int  g_tl_series_picker_sel    = 0;
+static int  g_tl_series_picker_scroll = 0;
 
 /* Acervo (Full Collection) platform & quick filter (0=All 100% of library!) */
 static int  g_acervo_plat_filter  = 0; /* 0=All, 1..MAX_PLATFORMS */
@@ -48,16 +57,24 @@ static void museum_ensure_tl_state(void) {
     }
 }
 
-/* Count games in year bucket yi respecting optional console filter (O(count) fast scan) */
+static inline int tl_game_matches(int gi) {
+    if (!g_cdb3.loaded || gi < 0 || (uint32_t)gi >= g_cdb3.game_count) return 0;
+    if (g_tl_plat_filter > 0 && g_cdb3.games[gi].plat_idx != g_tl_plat_filter - 1) return 0;
+    if (g_tl_series_filter > 0) {
+        if (!g_tl_series_mask || gi >= g_tl_series_mask_cap || !g_tl_series_mask[gi]) return 0;
+    }
+    return 1;
+}
+
+/* Count games in year bucket yi respecting active console + franchise evolution filters */
 static int tl_year_filtered_count(int yi) {
     if (!g_cdb3.loaded || yi < 0 || (uint32_t)yi >= g_cdb3.year_count) return 0;
     const Cdb3YearBucket *yb = &g_cdb3.years[yi];
-    if (g_tl_plat_filter == 0) return (int)yb->count;
-    int target_p = g_tl_plat_filter - 1;
+    if (g_tl_plat_filter == 0 && g_tl_series_filter == 0) return (int)yb->count;
     int c = 0;
     for (uint32_t k = 0; k < yb->count; k++) {
         uint32_t gi = g_cdb3.year_games[yb->first_idx + k];
-        if (gi < g_cdb3.game_count && g_cdb3.games[gi].plat_idx == target_p) c++;
+        if (tl_game_matches((int)gi)) c++;
     }
     return c;
 }
@@ -65,20 +82,111 @@ static int tl_year_filtered_count(int yi) {
 static int tl_year_nth_game(int yi, int nth) {
     if (!g_cdb3.loaded || yi < 0 || (uint32_t)yi >= g_cdb3.year_count || nth < 0) return -1;
     const Cdb3YearBucket *yb = &g_cdb3.years[yi];
-    if (g_tl_plat_filter == 0) {
+    if (g_tl_plat_filter == 0 && g_tl_series_filter == 0) {
         if ((uint32_t)nth >= yb->count) return -1;
         return (int)g_cdb3.year_games[yb->first_idx + (uint32_t)nth];
     }
-    int target_p = g_tl_plat_filter - 1;
     int seen = 0;
     for (uint32_t k = 0; k < yb->count; k++) {
         uint32_t gi = g_cdb3.year_games[yb->first_idx + k];
-        if (gi < g_cdb3.game_count && g_cdb3.games[gi].plat_idx == target_p) {
+        if (tl_game_matches((int)gi)) {
             if (seen == nth) return (int)gi;
             seen++;
         }
     }
     return -1;
+}
+
+static const char *tl_series_display_name(int si) {
+    if (si < 0 || si >= g_series_count) return "";
+    const SeriesBucket *sb = &g_series_list[si];
+    if (sb->theme && sb->theme->key[0] != '*')
+        return (g_prefs.language == LANG_PT) ? sb->theme->name_pt : sb->theme->name_en;
+    return sb->name;
+}
+
+/* Rebuild active non-empty year list (ZERO empty 0/0 rows when filtering console or franchise!) */
+static void tl_rebuild_active_years(void) {
+    museum_ensure_tl_state();
+    g_tl_active_cnt = 0;
+    if (!g_cdb3.loaded || g_cdb3.year_count == 0) { g_tl_dirty = 0; return; }
+    if (g_tl_series_filter < 0 || g_tl_series_filter > g_series_count) g_tl_series_filter = 0;
+
+    if (g_tl_series_filter > 0) {
+        int n = gm_count();
+        if (n > g_tl_series_mask_cap) {
+            uint8_t *nm = (uint8_t *)realloc(g_tl_series_mask, (size_t)n);
+            if (nm) { g_tl_series_mask = nm; g_tl_series_mask_cap = n; }
+        }
+        if (g_tl_series_mask && g_tl_series_mask_cap >= n) {
+            memset(g_tl_series_mask, 0, (size_t)n);
+            const SeriesBucket *sb = &g_series_list[g_tl_series_filter - 1];
+            for (int k = 0; k < sb->count; k++) {
+                int gi = sb->games[k];
+                if (gi >= 0 && gi < n) g_tl_series_mask[gi] = 1;
+            }
+            for (int i = 0; i < n; i++) {
+                if (gm_hidden(i) || g_tl_series_mask[i]) continue;
+                if (sb->theme && sb->theme->key[0] != '*') {
+                    if (series_theme_matches_game(sb->theme, gm_series(i), gm_title(i)))
+                        g_tl_series_mask[i] = 1;
+                } else if (gm_series(i)[0] && strcasecmp(gm_series(i), sb->name) == 0) {
+                    g_tl_series_mask[i] = 1;
+                }
+            }
+        }
+    }
+
+    int yc = (int)g_cdb3.year_count;
+    for (int yi = 0; yi < yc && g_tl_active_cnt < 128; yi++) {
+        if (tl_year_filtered_count(yi) > 0) g_tl_active_years[g_tl_active_cnt++] = yi;
+    }
+    g_tl_dirty = 0;
+}
+
+static void tl_ensure_ready(void) {
+    museum_ensure_tl_state();
+    if (g_tl_dirty) tl_rebuild_active_years();
+}
+
+static void tl_cycle_plat_filter(void) {
+    tl_ensure_ready();
+    int start = g_tl_plat_filter;
+    for (int step = 1; step <= MAX_PLATFORMS + 1; step++) {
+        int cand = (start + step) % (MAX_PLATFORMS + 1);
+        g_tl_plat_filter = cand;
+        tl_rebuild_active_years();
+        if (cand == 0 || g_tl_active_cnt > 0) break;
+    }
+    g_st.sel = 0; g_st.scroll = 0;
+}
+
+static void tl_select_series_filter(int sfilt) {
+    if (sfilt < 0 || sfilt > g_series_count) sfilt = 0;
+    g_tl_series_filter = sfilt;
+    tl_rebuild_active_years();
+    int cleared_plat = 0;
+    if (g_tl_active_cnt == 0 && g_tl_plat_filter > 0) {
+        g_tl_plat_filter = 0;
+        cleared_plat = 1;
+        tl_rebuild_active_years();
+    }
+    g_st.sel = 0; g_st.scroll = 0; g_st.focus_zone = 1;
+    char msg[96];
+    if (g_tl_series_filter > 0) {
+        const char *sn = tl_series_display_name(g_tl_series_filter - 1);
+        if (cleared_plat)
+            snprintf(msg, sizeof(msg), "%s: %s (%s)",
+                     g_prefs.language == LANG_PT ? "Evolução" : "Evolution", sn,
+                     g_prefs.language == LANG_PT ? "todos os consoles" : "all consoles");
+        else
+            snprintf(msg, sizeof(msg), "%s: %s",
+                     g_prefs.language == LANG_PT ? "Evolução" : "Evolution", sn);
+    } else {
+        snprintf(msg, sizeof(msg), "%s",
+                 g_prefs.language == LANG_PT ? "Linha do tempo: Todas as franquias" : "Timeline: All franchises");
+    }
+    show_toast(msg);
 }
 
 /* Rebuild Acervo (100% of library when g_acervo_plat_filter == 0!) into g_list_idx
@@ -269,81 +377,214 @@ static void render_museum(const CuratorPalette *P) {
         draw_scrollbar(g_fb, P, C_W - 14, gy0, gh, g_st.scroll, tot_rows, vis_rows);
 
     } else if (g_st.sub_tab == 1) {
-        /* MODE 1: DYNAMIC VISUAL TIMELINE (ALL release years + Undated year=0, ZERO 16-game cap!) */
-        museum_ensure_tl_state();
-        int yc = (int)g_cdb3.year_count;
+        /* MODE 1: SMART VISUAL TIMELINE — Auto-skips empty years + Year Scrubber + Franchise Evolution! */
+        tl_ensure_ready();
+        int ac = g_tl_active_cnt;
+        const SeriesBucket *active_sb = (g_tl_series_filter > 0 && g_tl_series_filter <= g_series_count)
+                                      ? &g_series_list[g_tl_series_filter - 1] : NULL;
+        uint16_t evo_acc = (active_sb && active_sb->theme && !P->is_hc) ? active_sb->theme->accent : P->accent;
+        uint16_t evo_on  = (active_sb && active_sb->theme && !P->is_hc) ? active_sb->theme->on_accent : P->on_accent;
 
-        int bar_y = body_y;
-        int jy_w = typo_measure(TYPE_META, T(STR_JUMP_TO_YEAR)) + 20;
-        fill_rounded(g_fb, 16, bar_y, jy_w, 24, 6, P->surface, 255);
-        stroke_rounded(g_fb, 16, bar_y, jy_w, 24, 6, 1, P->separator);
-        draw_role_text(g_fb, 26, bar_y + 3, jy_w - 16, T(STR_JUMP_TO_YEAR), P->text, TYPE_META);
-        hit_add(16, bar_y, jy_w, 24, HIT_TL_YEAR_BTN, 0, 0);
+        /* Row 1: Action Toolbar — [Y · Ano]  [Console: ...]  [SEL · Evolução: ...]  [×] */
+        int bar_y = body_y - 2;
+        int bx = 16;
 
-        char flt_s[64];
+        char yr_btn[32];
+        snprintf(yr_btn, sizeof(yr_btn), "Y · %s", g_prefs.language == LANG_PT ? "Ano" : "Year");
+        int jy_w = typo_measure(TYPE_META, yr_btn) + 18;
+        fill_rounded(g_fb, bx, bar_y, jy_w, 26, 6, P->surface, 255);
+        stroke_rounded(g_fb, bx, bar_y, jy_w, 26, 6, 1, P->separator);
+        draw_role_text(g_fb, bx + 9, bar_y + 4, jy_w - 14, yr_btn, P->text, TYPE_META);
+        hit_add(bx, bar_y, jy_w, 26, HIT_TL_YEAR_BTN, 0, 0);
+        bx += jy_w + 6;
+
+        char flt_s[48];
         snprintf(flt_s, sizeof(flt_s), "Console: %s",
                  g_tl_plat_filter == 0 ? T(STR_ALL) : db_platform_name(g_platforms[g_tl_plat_filter - 1].id));
-        int fw = typo_measure(TYPE_META, flt_s) + 20;
-        fill_rounded(g_fb, 24 + jy_w, bar_y, fw, 24, 6, g_tl_plat_filter ? P->accent : P->surface, 255);
-        stroke_rounded(g_fb, 24 + jy_w, bar_y, fw, 24, 6, 1, P->separator);
-        draw_role_text(g_fb, 34 + jy_w, bar_y + 3, fw - 16, flt_s, g_tl_plat_filter ? P->on_accent : P->text, TYPE_META);
-        hit_add(24 + jy_w, bar_y, fw, 24, HIT_TL_PLAT_BTN, 0, 0);
+        int fw = typo_measure(TYPE_META, flt_s) + 18;
+        if (fw > 192) fw = 192;
+        fill_rounded(g_fb, bx, bar_y, fw, 26, 6, g_tl_plat_filter ? P->accent : P->surface, 255);
+        stroke_rounded(g_fb, bx, bar_y, fw, 26, 6, 1, P->separator);
+        draw_role_text(g_fb, bx + 9, bar_y + 4, fw - 16, flt_s, g_tl_plat_filter ? P->on_accent : P->text, TYPE_META);
+        hit_add(bx, bar_y, fw, 26, HIT_TL_PLAT_BTN, 0, 0);
+        bx += fw + 6;
 
-        int ly = bar_y + 32;
-        int lh = C_H - 36 - ly;
-        int row_h = 148;
-        int vis = lh / (row_h + 8);
+        int clear_w = (g_tl_plat_filter || g_tl_series_filter) ? 62 : 0;
+        int max_sw = (C_W - 18 - clear_w - (clear_w ? 6 : 0)) - bx;
+        char ser_s[64];
+        if (active_sb)
+            snprintf(ser_s, sizeof(ser_s), "SEL · %s: %s",
+                     g_prefs.language == LANG_PT ? "Evolução" : "Evolution",
+                     tl_series_display_name(g_tl_series_filter - 1));
+        else
+            snprintf(ser_s, sizeof(ser_s), "SEL · %s",
+                     g_prefs.language == LANG_PT ? "Evolução: Todas" : "Evolution: All");
+        int sw = typo_measure(TYPE_META, ser_s) + 18;
+        if (sw > max_sw) sw = max_sw;
+        if (sw < 90) sw = 90;
+        fill_rounded(g_fb, bx, bar_y, sw, 26, 6, active_sb ? evo_acc : P->surface, 255);
+        stroke_rounded(g_fb, bx, bar_y, sw, 26, 6, 1, active_sb ? evo_acc : P->separator);
+        draw_role_text(g_fb, bx + 9, bar_y + 4, sw - 16, ser_s, active_sb ? evo_on : P->text, TYPE_META);
+        hit_add(bx, bar_y, sw, 26, HIT_TL_SERIES_BTN, 0, 0);
+
+        if (clear_w > 0) {
+            int clx = C_W - 18 - clear_w;
+            const char *clbl = (g_prefs.language == LANG_PT) ? "Limpar" : "Reset";
+            fill_rounded(g_fb, clx, bar_y, clear_w, 26, 6, P->raised, 255);
+            stroke_rounded(g_fb, clx, bar_y, clear_w, 26, 6, 1, P->border);
+            int cltw = typo_measure(TYPE_BADGE, clbl);
+            draw_role_text(g_fb, clx + (clear_w - cltw) / 2, bar_y + 6, clear_w - 8, clbl, P->text2, TYPE_BADGE);
+            hit_add(clx, bar_y, clear_w, 26, HIT_TL_CLEAR_BTN, 0, 0);
+        }
+
+        if (g_st.sel >= ac) g_st.sel = ac > 0 ? ac - 1 : 0;
+        if (g_st.sel < 0) g_st.sel = 0;
+
+        /* Row 2: Interactive Chronological Year Scrubber Strip (< 1990 1991 [1992] 1993 ... >) */
+        int scrub_y = bar_y + 30;
+        fill_rounded(g_fb, 16, scrub_y, C_W - 34, 24, 6, P->surface, 255);
+        stroke_rounded(g_fb, 16, scrub_y, C_W - 34, 24, 6, 1, P->separator);
+        if (ac > 0) {
+            /* Left quick jump button (<) */
+            int has_prev = (g_st.sel > 0);
+            fill_rounded(g_fb, 19, scrub_y + 2, 24, 20, 4, has_prev ? P->raised : P->surface, 255);
+            draw_role_text(g_fb, 27, scrub_y + 4, 14, "<", has_prev ? P->text : P->disabled, TYPE_META);
+            hit_add(19, scrub_y + 2, 24, 20, HIT_TL_JUMP_PREV, 0, 0);
+
+            /* Right quick jump button (>) */
+            int rx_arr = C_W - 18 - 27;
+            int has_next = (g_st.sel + 1 < ac);
+            fill_rounded(g_fb, rx_arr, scrub_y + 2, 24, 20, 4, has_next ? P->raised : P->surface, 255);
+            draw_role_text(g_fb, rx_arr + 8, scrub_y + 4, 14, ">", has_next ? P->text : P->disabled, TYPE_META);
+            hit_add(rx_arr, scrub_y + 2, 24, 20, HIT_TL_JUMP_NEXT, 0, 0);
+
+            /* Up to 9 centered active-year pills */
+            int strip_x0 = 47;
+            int strip_w  = rx_arr - strip_x0 - 4;
+            int max_chips = 9;
+            int show_chips = (ac < max_chips) ? ac : max_chips;
+            int start_ai = g_st.sel - show_chips / 2;
+            if (start_ai < 0) start_ai = 0;
+            if (start_ai + show_chips > ac) start_ai = ac - show_chips;
+            if (start_ai < 0) start_ai = 0;
+
+            int chip_gap = 4;
+            int chip_w = (strip_w - chip_gap * (max_chips - 1)) / max_chips;
+            if (chip_w < 50) chip_w = 50;
+            for (int k = 0; k < show_chips; k++) {
+                int ai = start_ai + k;
+                int yi = g_tl_active_years[ai];
+                const Cdb3YearBucket *yb = &g_cdb3.years[yi];
+                int cx = strip_x0 + k * (chip_w + chip_gap);
+                int act = (ai == g_st.sel);
+                char cb[16];
+                if (yb->year > 0) snprintf(cb, sizeof(cb), "%u", (unsigned)yb->year);
+                else              snprintf(cb, sizeof(cb), "%s", g_prefs.language == LANG_PT ? "S/ano" : "N/A");
+                if (act) {
+                    fill_rounded(g_fb, cx, scrub_y + 2, chip_w, 20, 4, evo_acc, 255);
+                } else {
+                    fill_rounded(g_fb, cx, scrub_y + 2, chip_w, 20, 4, P->raised, 180);
+                }
+                int ctw = typo_measure(TYPE_BADGE, cb);
+                draw_role_text(g_fb, cx + (chip_w - ctw) / 2, scrub_y + 5, chip_w - 4, cb,
+                               act ? evo_on : P->text2, TYPE_BADGE);
+                hit_add(cx, scrub_y + 2, chip_w, 20, HIT_TL_CHIP, ai, 0);
+            }
+        } else {
+            draw_role_text(g_fb, 28, scrub_y + 4, C_W - 64,
+                           g_prefs.language == LANG_PT ? "Nenhum ano com jogos neste filtro" : "No years matching this filter",
+                           P->text2, TYPE_META);
+        }
+
+        int ly = scrub_y + 28;
+        int lh = C_H - 34 - ly;
+        int row_h = 142;
+        int row_gap = 6;
+        int vis = (lh + row_gap) / (row_h + row_gap);
         if (vis < 1) vis = 1;
-        if (g_st.sel >= yc) g_st.sel = yc > 0 ? yc - 1 : 0;
         if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
         if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
+        if (g_st.scroll < 0) g_st.scroll = 0;
 
-        for (int i = 0; i < vis && g_st.scroll + i < yc; i++) {
-            int yi = g_st.scroll + i;
-            const Cdb3YearBucket *yb = &g_cdb3.years[yi];
-            int ycnt = tl_year_filtered_count(yi);
-            int ry = ly + i * (row_h + 8);
-            int rfoc = (g_st.focus_zone == 1 && g_st.sel == yi);
-
-            char ybuf[32];
-            if (yb->year > 0) snprintf(ybuf, sizeof(ybuf), "%u", (unsigned)yb->year);
-            else              snprintf(ybuf, sizeof(ybuf), "%s", g_prefs.language == LANG_PT ? "Sem ano" : "Undated");
-            int ybw = typo_measure(TYPE_ACTION, ybuf) + 18;
-            fill_rounded(g_fb, 16, ry, ybw, 24, 6, rfoc ? P->accent : P->raised, 255);
-            draw_role_text(g_fb, 25, ry + 3, ybw - 12, ybuf, rfoc ? P->on_accent : P->text, TYPE_ACTION);
-
-            /* True total year count + milestone! */
-            char info[140];
-            const char *ms = (g_prefs.language == LANG_PT) ? c3_str(yb->mile_pt_str) : c3_str(yb->mile_en_str);
-            int cur_g = g_tl_row_sel ? g_tl_row_sel[yi] : 0;
-            if (cur_g >= ycnt) cur_g = ycnt > 0 ? ycnt - 1 : 0;
-            if (g_tl_row_sel) g_tl_row_sel[yi] = cur_g;
-            if (ms[0]) snprintf(info, sizeof(info), "%d/%d · %s", ycnt ? cur_g + 1 : 0, ycnt, ms);
-            else       snprintf(info, sizeof(info), "%d/%d %s", ycnt ? cur_g + 1 : 0, ycnt,
-                                g_prefs.language == LANG_PT ? "jogos" : "games");
-            draw_role_text(g_fb, 24 + ybw, ry + 4, C_W - 44 - ybw, info, P->text2, TYPE_META);
-
-            int gvis = large ? 2 : 4;
-            int first = (cur_g >= gvis) ? cur_g - gvis + 1 : 0;
-            int gap = 10;
-            int cw = (C_W - 38 - gap * (gvis - 1)) / gvis;
-            int cy = ry + 30, ch = row_h - 30;
-            for (int k = 0; k < gvis && first + k < ycnt; k++) {
-                int gi = tl_year_nth_game(yi, first + k);
-                if (gi < 0) continue;
-                int cx = 16 + k * (cw + gap);
-                int cfoc = rfoc && (first + k == cur_g);
-                draw_card(g_fb, P, cx, cy, cw, ch, 8, cfoc);
-                if (cfoc) draw_focus_ring(g_fb, P, cx, cy, cw, ch, 8, 0);
-                draw_game_art(g_fb, P, gi, RES_VAR_CARD, cx + 6, cy + 6, cw - 12, ch - 44, 0);
-                char eye[48], st[80];
-                format_card_title(gm_title(gi), gm_series(gi), eye, sizeof(eye), st, sizeof(st));
-                draw_role_text(g_fb, cx + 8, cy + ch - 35, cw - 16, st, P->text, TYPE_META);
-                draw_role_text(g_fb, cx + 8, cy + ch - 17, cw - 16, gm_plat_name(gi), P->text2, TYPE_BADGE);
-                hit_add(cx, cy, cw, ch, HIT_TL_GAME, yi, first + k);
+        if (ac == 0) {
+            draw_card(g_fb, P, 16, ly + 8, C_W - 36, 118, 10, 0);
+            draw_role_text(g_fb, 32, ly + 24, C_W - 68,
+                           g_prefs.language == LANG_PT ? "Nenhum jogo encontrado para esta combinação" : "No games match this filter combination",
+                           P->text, TYPE_SECTION);
+            draw_role_text(g_fb, 32, ly + 56, C_W - 68,
+                           g_prefs.language == LANG_PT ? "Clique em Limpar ou troque o console/franquia acima." : "Click Reset or switch the console/franchise above.",
+                           P->text2, TYPE_META);
+            fill_rounded(g_fb, 32, ly + 84, 150, 28, 7, P->accent, 255);
+            draw_role_text(g_fb, 46, ly + 89, 130,
+                           g_prefs.language == LANG_PT ? "Limpar filtros" : "Reset filters",
+                           P->on_accent, TYPE_ACTION);
+            hit_add(32, ly + 84, 150, 28, HIT_TL_CLEAR_BTN, 0, 0);
+        } else {
+            /* Subtle vertical evolution spine along the left edge connecting visible years */
+            if (active_sb && ac > 1 && vis > 1 && g_st.scroll + 1 < ac) {
+                fill_rect(g_fb, 8, ly + 12, 3, row_h + row_gap, evo_acc);
+                fill_rounded(g_fb, 6, ly + 8, 7, 7, 3, evo_acc, 255);
+                fill_rounded(g_fb, 6, ly + row_h + row_gap + 8, 7, 7, 3, evo_acc, 255);
             }
+            for (int i = 0; i < vis && g_st.scroll + i < ac; i++) {
+                int ai = g_st.scroll + i;
+                int yi = g_tl_active_years[ai];
+                const Cdb3YearBucket *yb = &g_cdb3.years[yi];
+                int ycnt = tl_year_filtered_count(yi);
+                int ry = ly + i * (row_h + row_gap);
+                int rfoc = (g_st.focus_zone == 1 && g_st.sel == ai);
+
+                char ybuf[32];
+                if (yb->year > 0) snprintf(ybuf, sizeof(ybuf), "%u", (unsigned)yb->year);
+                else              snprintf(ybuf, sizeof(ybuf), "%s", g_prefs.language == LANG_PT ? "Sem ano" : "Undated");
+                int ybw = typo_measure(TYPE_ACTION, ybuf) + 18;
+                fill_rounded(g_fb, 16, ry, ybw, 24, 6, rfoc ? evo_acc : P->raised, 255);
+                if (!rfoc && active_sb) stroke_rounded(g_fb, 16, ry, ybw, 24, 6, 1, evo_acc);
+                draw_role_text(g_fb, 25, ry + 3, ybw - 12, ybuf, rfoc ? evo_on : P->text, TYPE_ACTION);
+
+                /* True filtered year count + milestone (or Evolution progress!) */
+                char info[160];
+                const char *ms = (g_prefs.language == LANG_PT) ? c3_str(yb->mile_pt_str) : c3_str(yb->mile_en_str);
+                int cur_g = g_tl_row_sel ? g_tl_row_sel[yi] : 0;
+                if (cur_g >= ycnt) cur_g = ycnt > 0 ? ycnt - 1 : 0;
+                if (g_tl_row_sel) g_tl_row_sel[yi] = cur_g;
+                if (active_sb) {
+                    if (ms[0]) snprintf(info, sizeof(info), "%d/%d · %s · %s",
+                                        ycnt ? cur_g + 1 : 0, ycnt,
+                                        tl_series_display_name(g_tl_series_filter - 1), ms);
+                    else       snprintf(info, sizeof(info), "%d/%d · %s (%d/%d %s)",
+                                        ycnt ? cur_g + 1 : 0, ycnt,
+                                        tl_series_display_name(g_tl_series_filter - 1),
+                                        ai + 1, ac, g_prefs.language == LANG_PT ? "marcos" : "years");
+                } else {
+                    if (ms[0]) snprintf(info, sizeof(info), "%d/%d · %s", ycnt ? cur_g + 1 : 0, ycnt, ms);
+                    else       snprintf(info, sizeof(info), "%d/%d %s", ycnt ? cur_g + 1 : 0, ycnt,
+                                        g_prefs.language == LANG_PT ? "jogos" : "games");
+                }
+                draw_role_text(g_fb, 24 + ybw, ry + 4, C_W - 44 - ybw, info, P->text2, TYPE_META);
+
+                int gvis = large ? 2 : 4;
+                int first = (cur_g >= gvis) ? cur_g - gvis + 1 : 0;
+                int gap = 10;
+                int cw = (C_W - 38 - gap * (gvis - 1)) / gvis;
+                int cy = ry + 28, ch = row_h - 28;
+                for (int k = 0; k < gvis && first + k < ycnt; k++) {
+                    int gi = tl_year_nth_game(yi, first + k);
+                    if (gi < 0) continue;
+                    int cx = 16 + k * (cw + gap);
+                    int cfoc = rfoc && (first + k == cur_g);
+                    draw_card(g_fb, P, cx, cy, cw, ch, 8, cfoc);
+                    if (cfoc) draw_focus_ring(g_fb, P, cx, cy, cw, ch, 8, 0);
+                    draw_game_art(g_fb, P, gi, RES_VAR_CARD, cx + 6, cy + 5, cw - 12, ch - 42, 0);
+                    char eye[48], st[80];
+                    format_card_title(gm_title(gi), gm_series(gi), eye, sizeof(eye), st, sizeof(st));
+                    draw_role_text(g_fb, cx + 8, cy + ch - 34, cw - 16, st, P->text, TYPE_META);
+                    draw_role_text(g_fb, cx + 8, cy + ch - 17, cw - 16, gm_plat_name(gi), P->text2, TYPE_BADGE);
+                    hit_add(cx, cy, cw, ch, HIT_TL_GAME, ai, first + k);
+                }
+            }
+            draw_scrollbar(g_fb, P, C_W - 14, ly, lh, g_st.scroll, ac, vis);
         }
-        draw_scrollbar(g_fb, P, C_W - 14, ly, lh, g_st.scroll, yc, vis);
 
     } else if (g_st.sub_tab == 2) {
         /* MODE 2: PERCURSOS — 80+ Animated Discover Series + Indexed Genre/Studio Pathways! */
@@ -487,12 +728,23 @@ static void render_museum(const CuratorPalette *P) {
             if (foc) draw_focus_ring(g_fb, P, 16, ry, C_W - 38, row_h, 10, 0);
 
             int drawn = 0;
+            int picked[2] = { -1, -1 };
+            /* Pass 1: prefer cited games that have real cover artwork! */
             for (uint16_t k = 0; k < ex->game_count && drawn < 2; k++) {
                 uint32_t gi = g_cdb3.exhibit_games[ex->game_start + k];
-                if (gi < g_cdb3.game_count) {
-                    draw_game_art(g_fb, P, (int)gi, RES_VAR_THUMB, 24 + drawn * 58, ry + 8, 54, row_h - 16, 0);
-                    drawn++;
+                if (gi < g_cdb3.game_count && gm_has_cover((int)gi)) {
+                    picked[drawn++] = (int)gi;
                 }
+            }
+            /* Pass 2: fallback only if fewer than 2 cited games had cover flags */
+            for (uint16_t k = 0; k < ex->game_count && drawn < 2; k++) {
+                uint32_t gi = g_cdb3.exhibit_games[ex->game_start + k];
+                if (gi < g_cdb3.game_count && (int)gi != picked[0]) {
+                    picked[drawn++] = (int)gi;
+                }
+            }
+            for (int d = 0; d < drawn; d++) {
+                draw_game_art(g_fb, P, picked[d], RES_VAR_THUMB, 24 + d * 58, ry + 8, 54, row_h - 16, 0);
             }
             int rx = (drawn > 0) ? 146 : 28;
             int rw = (C_W - 38) - (rx - 16) - 12;
@@ -512,7 +764,7 @@ static void render_museum(const CuratorPalette *P) {
                 char stmp[40];
                 int complete = (ex->game_count > 0 && played_n >= (int)ex->game_count);
                 if (complete)
-                    snprintf(stmp, sizeof(stmp), "★ %s %d/%u", g_prefs.language == LANG_PT ? "COMPLETO" : "STAMPED", played_n, (unsigned)ex->game_count);
+                    snprintf(stmp, sizeof(stmp), "◆ %s %d/%u", g_prefs.language == LANG_PT ? "COMPLETO" : "STAMPED", played_n, (unsigned)ex->game_count);
                 else
                     snprintf(stmp, sizeof(stmp), "%s %d/%u", g_prefs.language == LANG_PT ? "Jogados" : "Played", played_n, (unsigned)ex->game_count);
                 int sw = typo_measure(TYPE_BADGE, stmp) + 12;
@@ -544,8 +796,9 @@ static void render_museum(const CuratorPalette *P) {
             if (fx + 56 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", "A-Z");
             if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
         } else if (g_st.sub_tab == 1) {
-            if (fx + 76 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Ano" : "Year");
-            if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
+            if (fx + 70 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Ano" : "Year");
+            if (fx + 98 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", g_prefs.language == LANG_PT ? "Evolução" : "Evolution");
+            if (fx + 66 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", g_prefs.language == LANG_PT ? "Pular" : "Jump");
         } else if (g_st.sub_tab == 2) {
             if (fx + 68 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Modo" : "Mode");
             if (g_percursos_mode == 1 && fx + 56 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", "A-Z");
@@ -754,45 +1007,141 @@ static void render_series_detail(const CuratorPalette *base_P) {
         int fy = C_H - 32;
         fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
         fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
+        int pill_x = draw_random_discover_pill(P, fy, 1);
         int fx = 14;
         fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_PLAY));
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
-        draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
-        draw_random_discover_pill(P, fy, 1);
+        if (fx + 98 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", g_prefs.language == LANG_PT ? "Evolução" : "Timeline");
+        if (fx + 62 < pill_x) draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
     }
 }
 
-/* ---- OVERLAY: DYNAMIC TIMELINE "JUMP TO YEAR" PICKER MODAL ---- */
+/* ---- OVERLAY: SMART TIMELINE "JUMP TO YEAR" PICKER (ONLY ACTIVE YEARS WITH COUNTS!) ---- */
 static void render_year_picker(const CuratorPalette *P) {
-    if (!g_year_picker_open || !g_cdb3.loaded || g_cdb3.year_count == 0) return;
+    if (!g_year_picker_open || !g_cdb3.loaded) return;
+    tl_ensure_ready();
+    int ac = g_tl_active_cnt;
+    if (ac <= 0) { g_year_picker_open = 0; return; }
     fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 235 : 175);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int cols = 6;
-    int yc = (int)g_cdb3.year_count;
-    int max_vis = 36; /* 6x6 grid fits ALL 34+ years + Undated! */
+    int max_vis = 36;
+    if (g_year_picker_sel >= ac) g_year_picker_sel = ac - 1;
+    if (g_year_picker_sel < 0) g_year_picker_sel = 0;
     int page_start = (g_year_picker_sel / max_vis) * max_vis;
-    int show = (yc - page_start > max_vis) ? max_vis : (yc - page_start);
-    int mw2 = 528, mh2 = 312;
+    int show = (ac - page_start > max_vis) ? max_vis : (ac - page_start);
+    int rows = (show + cols - 1) / cols;
+    if (rows < 1) rows = 1;
+    int mw2 = 534;
+    int mh2 = 66 + rows * 46;
+    if (mh2 < 140) mh2 = 140;
+    if (mh2 > 360) mh2 = 360;
     int mx2 = (C_W - mw2) / 2, my2 = (C_H - mh2) / 2;
     draw_card(g_fb, P, mx2, my2, mw2, mh2, 12, 0);
     hit_add(mx2, my2, mw2, mh2, HIT_NONE, 0, 0);
-    draw_role_text(g_fb, mx2 + 18, my2 + 12, mw2 - 36, T(STR_JUMP_TO_YEAR), P->text, TYPE_SECTION);
+
+    char hdr[96];
+    if (g_tl_series_filter > 0)
+        snprintf(hdr, sizeof(hdr), "%s · %s", T(STR_JUMP_TO_YEAR), tl_series_display_name(g_tl_series_filter - 1));
+    else if (g_tl_plat_filter > 0)
+        snprintf(hdr, sizeof(hdr), "%s · %s", T(STR_JUMP_TO_YEAR), db_platform_name(g_platforms[g_tl_plat_filter - 1].id));
+    else
+        snprintf(hdr, sizeof(hdr), "%s (%d)", T(STR_JUMP_TO_YEAR), ac);
+    draw_role_text(g_fb, mx2 + 18, my2 + 12, mw2 - 36, hdr, P->text, TYPE_SECTION);
 
     for (int k = 0; k < show; k++) {
-        int i = page_start + k;
+        int ai = page_start + k;
+        int yi = g_tl_active_years[ai];
+        int cnt = tl_year_filtered_count(yi);
         int r = k / cols, c = k % cols;
-        int bx = mx2 + 18 + c * 83;
-        int by = my2 + 48 + r * 41;
-        int foc = (g_year_picker_sel == i);
-        fill_rounded(g_fb, bx, by, 76, 34, 7, foc ? P->accent : P->raised, 255);
-        if (foc) draw_focus_ring(g_fb, P, bx, by, 76, 34, 7, 1);
-        char ybuf[16];
-        if (g_cdb3.years[i].year > 0) snprintf(ybuf, sizeof(ybuf), "%u", (unsigned)g_cdb3.years[i].year);
-        else                          snprintf(ybuf, sizeof(ybuf), "%s", g_prefs.language == LANG_PT ? "S/ ano" : "N/A");
+        int bx = mx2 + 18 + c * 84;
+        int by = my2 + 48 + r * 46;
+        int foc = (g_year_picker_sel == ai);
+        fill_rounded(g_fb, bx, by, 78, 40, 7, foc ? P->accent : P->raised, 255);
+        if (foc) draw_focus_ring(g_fb, P, bx, by, 78, 40, 7, 1);
+        char ybuf[16], cbuf[16];
+        if (g_cdb3.years[yi].year > 0) snprintf(ybuf, sizeof(ybuf), "%u", (unsigned)g_cdb3.years[yi].year);
+        else                           snprintf(ybuf, sizeof(ybuf), "%s", g_prefs.language == LANG_PT ? "S/ ano" : "N/A");
+        snprintf(cbuf, sizeof(cbuf), "%d %s", cnt, cnt == 1 ? (g_prefs.language == LANG_PT ? "jogo" : "game") : (g_prefs.language == LANG_PT ? "jogos" : "games"));
         int tw = typo_measure(TYPE_ACTION, ybuf);
-        draw_role_text(g_fb, bx + (76 - tw) / 2, by + 7, 70, ybuf, foc ? P->on_accent : P->text, TYPE_ACTION);
-        hit_add(bx, by, 76, 34, HIT_YEAR_CELL, i, 0);
+        draw_role_text(g_fb, bx + (78 - tw) / 2, by + 3, 72, ybuf, foc ? P->on_accent : P->text, TYPE_ACTION);
+        int cw2 = typo_measure(TYPE_BADGE, cbuf);
+        draw_role_text(g_fb, bx + (78 - cw2) / 2, by + 22, 72, cbuf, foc ? P->on_accent : P->text2, TYPE_BADGE);
+        hit_add(bx, by, 78, 40, HIT_YEAR_CELL, ai, 0);
     }
+}
+
+/* ---- OVERLAY: TIMELINE FRANCHISE EVOLUTION PICKER ("Evolução ao longo dos anos") ---- */
+static void render_tl_series_picker(const CuratorPalette *P) {
+    if (!g_tl_series_picker_open || !g_cdb3.loaded) return;
+    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 235 : 185);
+    hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
+
+    int total = g_series_count + 1; /* 0 = All franchises, 1..g_series_count = franchise evolution */
+    int cols = 2, vis_rows = 5;
+    if (g_tl_series_picker_sel >= total) g_tl_series_picker_sel = total - 1;
+    if (g_tl_series_picker_sel < 0) g_tl_series_picker_sel = 0;
+    int cur_row = g_tl_series_picker_sel / cols;
+    if (cur_row < g_tl_series_picker_scroll) g_tl_series_picker_scroll = cur_row;
+    if (cur_row >= g_tl_series_picker_scroll + vis_rows) g_tl_series_picker_scroll = cur_row - vis_rows + 1;
+    if (g_tl_series_picker_scroll < 0) g_tl_series_picker_scroll = 0;
+
+    int mw = 564, mh = 366;
+    int mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
+    draw_card(g_fb, P, mx, my, mw, mh, 12, 0);
+    hit_add(mx, my, mw, mh, HIT_NONE, 0, 0);
+
+    draw_role_text(g_fb, mx + 18, my + 12, mw - 36,
+                   g_prefs.language == LANG_PT ? "Evolução de franquias ao longo dos anos" : "Franchise evolution across the years",
+                   P->text, TYPE_SECTION);
+    draw_role_text(g_fb, mx + 18, my + 36, mw - 36,
+                   g_prefs.language == LANG_PT ? "Escolha uma série para ver cada lançamento ano a ano (L1/R1 troca página)"
+                                               : "Pick a series to inspect every release year by year (L1/R1 page)",
+                   P->text2, TYPE_BADGE);
+
+    int gy = my + 58;
+    int row_h = 50, gap = 7;
+    int cw = (mw - 48 - gap) / cols;
+    for (int r = 0; r < vis_rows; r++) {
+        for (int c = 0; c < cols; c++) {
+            int idx = (g_tl_series_picker_scroll + r) * cols + c;
+            if (idx >= total) break;
+            int bx = mx + 18 + c * (cw + gap);
+            int by = gy + r * (row_h + gap);
+            int foc = (g_tl_series_picker_sel == idx);
+            int active = (g_tl_series_filter == idx);
+            uint16_t acc = P->accent;
+            const char *name = (g_prefs.language == LANG_PT) ? "Todas as franquias (Visão geral)" : "All franchises (Overview)";
+            char sub[64];
+            if (idx == 0) {
+                snprintf(sub, sizeof(sub), "%d %s", gm_count(), g_prefs.language == LANG_PT ? "jogos · linha do tempo completa" : "games · complete timeline");
+            } else {
+                const SeriesBucket *sb = &g_series_list[idx - 1];
+                if (sb->theme && !P->is_hc) acc = sb->theme->accent;
+                name = tl_series_display_name(idx - 1);
+                if (sb->year_max > 0 && sb->year_min < 9999)
+                    snprintf(sub, sizeof(sub), "%d–%d · %d %s", sb->year_min, sb->year_max, sb->total_matching,
+                             g_prefs.language == LANG_PT ? "jogos" : "games");
+                else
+                    snprintf(sub, sizeof(sub), "%d %s", sb->total_matching,
+                             g_prefs.language == LANG_PT ? "jogos" : "games");
+            }
+            fill_rounded(g_fb, bx, by, cw, row_h, 8, active ? P->accent : (foc ? P->raised : P->surface), 255);
+            stroke_rounded(g_fb, bx, by, cw, row_h, 8, 1, active ? P->accent : P->separator);
+            fill_rounded(g_fb, bx, by, 5, row_h, 3, active ? P->on_accent : acc, 255);
+            if (foc) draw_focus_ring(g_fb, P, bx, by, cw, row_h, 8, active);
+            draw_role_text(g_fb, bx + 12, by + 6, cw - 18, name, active ? P->on_accent : P->text, TYPE_ACTION);
+            draw_role_text(g_fb, bx + 12, by + 28, cw - 18, sub, active ? P->on_accent : P->text2, TYPE_BADGE);
+            hit_add(bx, by, cw, row_h, HIT_TL_SERIES_CELL, idx, 0);
+        }
+    }
+    int tot_rows = (total + cols - 1) / cols;
+    draw_scrollbar(g_fb, P, mx + mw - 12, gy, vis_rows * (row_h + gap) - gap, g_tl_series_picker_scroll, tot_rows, vis_rows);
+
+    int fy = my + mh - 24;
+    draw_role_text(g_fb, mx + 18, fy, mw - 36,
+                   g_prefs.language == LANG_PT ? "A Confirmar  ·  L1/R1 Página  ·  B Fechar" : "A Confirm  ·  L1/R1 Page  ·  B Close",
+                   P->text2, TYPE_BADGE);
 }
 
 #endif /* CURATOR_V5_MUSEUM_H */
