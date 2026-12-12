@@ -158,7 +158,7 @@ fi
 
 # 2. NOW prune logs > 24h (using restored clock) and log the boot banner + RAM + SD!
 prune_24h_logs
-log_event "=== zhijack boot [r36sx / Curator OS v5.2] pid=$$ ==="
+log_event "=== zhijack boot [r36sx / Curator OS v5.5] pid=$$ ==="
 log_event "$RTC_STATUS"
 log_event "RAM check: $(free -m 2>/dev/null | tr '\n' '; ')"
 log_event "SD check: $(df -h /mnt/sdcard 2>/dev/null | tail -n 1)"
@@ -504,6 +504,23 @@ while true; do
             esac
             log_event "GAME_START iter=$ITER core=$CORE_PATH rom=$ROM_PATH frontend=$BIN free=$(free -m 2>/dev/null | awk '/Mem:/{print $4"MB"}')"
             : > /tmp/treefrog_ui.log
+            # Start lightweight in-game hotkey helper (Hold SELECT / 2x SELECT / L2+R2 -> Menu; R2 -> 1-button RPG Turbo!)
+            HOTKEY_PID=""
+            if [ -x /mnt/sdcard/cubegm/curator_hotkeyd ]; then
+                HK_MODE=$(sed -n 's/^emu_menu_hotkey=//p' /mnt/sdcard/frogui/curator/prefs.cfg 2>/dev/null | head -n 1)
+                HK_R2=$(sed -n 's/^emu_r2_turbo=//p' /mnt/sdcard/frogui/curator/prefs.cfg 2>/dev/null | head -n 1)
+                case "$HK_MODE" in ''|*[!0-9]*) HK_MODE=0 ;; esac
+                case "$HK_R2"   in ''|*[!0-9]*) HK_R2=1 ;; esac
+                # Disable single-button R2 turbo on PS1/Arcade where R2 can be a real game button
+                case "$CORE_PATH" in *pcsx*|*qpsx*|*ps1*|*fbalpha*|*fbneo*|*mame*) HK_R2=0 ;; esac
+                if [ "$HK_MODE" != 3 ] || [ "$HK_R2" = 1 ]; then
+                    cp /mnt/sdcard/cubegm/curator_hotkeyd /tmp/curator_hotkeyd 2>/dev/null
+                    chmod 755 /tmp/curator_hotkeyd 2>/dev/null
+                    /tmp/curator_hotkeyd --menu-mode="$HK_MODE" --r2-turbo="$HK_R2" >/dev/null 2>&1 &
+                    HOTKEY_PID=$!
+                    log_event "HOTKEYD started pid=$HOTKEY_PID mode=$HK_MODE r2_turbo=$HK_R2"
+                fi
+            fi
             GAME_T0=$(date +%s 2>/dev/null || echo 0)
             "$BIN" "$CORE_PATH" "$ROM_PATH" >> /tmp/treefrog_ui.log 2>&1 &
             GAME_PID=$!
@@ -522,6 +539,10 @@ while true; do
             done
             wait "$GAME_PID"
             GRC=$?
+            if [ -n "$HOTKEY_PID" ]; then
+                kill -TERM "$HOTKEY_PID" 2>/dev/null
+                wait "$HOTKEY_PID" 2>/dev/null
+            fi
             GAME_T1=$(date +%s 2>/dev/null || echo 0)
             GAME_ELAPSED=$((GAME_T1 - GAME_T0))
             [ "$GAME_ELAPSED" -lt 0 ] && GAME_ELAPSED=0

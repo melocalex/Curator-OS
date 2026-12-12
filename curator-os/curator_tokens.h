@@ -184,6 +184,19 @@ typedef struct {
     int  first_boot_done;   /* 0=Show quick welcome, 1=Done */
     int  auto_relaunch;     /* 0=Off (default: land on Home Hero), 1=Opt-in */
     int  font_style;        /* 0=Console Gamer (Chakra Petch), 1=Nunito, 2=GamePocket, 3=SourceSans3 */
+    /* v5.5 Deep picoarch & Emulator Integration */
+    int  emu_menu_hotkey;   /* 0=Hold SELECT (0.7s), 1=2x SELECT, 2=L2+R2, 3=FN native */
+    int  emu_r2_turbo;      /* 1=Tap R2 toggles RPG Fast-Forward (disabled on PS1/Arcade) */
+    int  emu_ff_enabled;    /* 1=Enable Fast-Forward (SELECT+R1 / R2) in picoarch.cfg */
+    int  emu_rewind_enabled;/* 0=Off (default), 1=Enable Rewind (hold SELECT+B) */
+    int  emu_scale_filter;  /* 0=Nearest (Crisp), 1=Bilinear HW, 2=Sharp */
+    int  emu_sharpness;     /* 0..10 Hardware edge-sharpen (sf3000_sharpness) */
+    int  emu_aspect_mode;   /* 0=Native (Original), 1=Integer, 2=Fill (Full Screen) */
+    int  emu_autosave;      /* 1=Auto-Save/Load Slot 99 on menu/exit */
+    int  emu_show_fps;      /* 0=Off, 1=Show FPS counter */
+    int  emu_audio_mono;    /* 0=Stereo, 1=Mono downmix for handheld speaker */
+    int  emu_audio_buf;     /* Audio buffer in frames (5, 8, 10, 12 — 8 eliminates crackling!) */
+    int  emu_core_idx[12];  /* Selected core index per platform (0=default) */
 } CuratorPrefs;
 
 static CuratorPrefs g_prefs = {
@@ -206,6 +219,18 @@ static CuratorPrefs g_prefs = {
     .first_boot_done  = 1,
     .auto_relaunch    = 0,
     .font_style       = 0,
+    .emu_menu_hotkey    = 0, /* Hold SELECT (0.7s) — single-finger menu! */
+    .emu_r2_turbo       = 1, /* Tap R2 = 1-button RPG Fast-Forward! */
+    .emu_ff_enabled     = 1, /* Fast-Forward ON by default! */
+    .emu_rewind_enabled = 0, /* Rewind OFF by default (saves RAM/FPS) */
+    .emu_scale_filter   = 1, /* Hardware Bilinear + edge-sharpen */
+    .emu_sharpness      = 4, /* Balanced crisp hardware edge-sharpen */
+    .emu_aspect_mode    = 0, /* Original Native aspect ratio */
+    .emu_autosave       = 1, /* Auto-Save / Auto-Resume ON */
+    .emu_show_fps       = 0,
+    .emu_audio_mono     = 0,
+    .emu_audio_buf      = 8, /* 8 frames (~133ms) prevents audio underrun crackling on HC16xx */
+    .emu_core_idx       = { 0 },
 };
 
 #define CURATOR_PREFS_FILE SD_ROOT "/frogui/curator/prefs.cfg"
@@ -289,6 +314,21 @@ static void curator_prefs_save(void) {
     fprintf(f, "first_boot_done=%d\n", g_prefs.first_boot_done);
     fprintf(f, "auto_relaunch=%d\n", g_prefs.auto_relaunch);
     fprintf(f, "font_style=%d\n", g_prefs.font_style);
+    fprintf(f, "emu_menu_hotkey=%d\n", g_prefs.emu_menu_hotkey);
+    fprintf(f, "emu_r2_turbo=%d\n", g_prefs.emu_r2_turbo);
+    fprintf(f, "emu_ff_enabled=%d\n", g_prefs.emu_ff_enabled);
+    fprintf(f, "emu_rewind_enabled=%d\n", g_prefs.emu_rewind_enabled);
+    fprintf(f, "emu_scale_filter=%d\n", g_prefs.emu_scale_filter);
+    fprintf(f, "emu_sharpness=%d\n", g_prefs.emu_sharpness);
+    fprintf(f, "emu_aspect_mode=%d\n", g_prefs.emu_aspect_mode);
+    fprintf(f, "emu_autosave=%d\n", g_prefs.emu_autosave);
+    fprintf(f, "emu_show_fps=%d\n", g_prefs.emu_show_fps);
+    fprintf(f, "emu_audio_mono=%d\n", g_prefs.emu_audio_mono);
+    fprintf(f, "emu_audio_buf=%d\n", g_prefs.emu_audio_buf);
+    for (int pi = 0; pi < 12; pi++) {
+        if (g_prefs.emu_core_idx[pi] > 0)
+            fprintf(f, "emu_core_%d=%d\n", pi, g_prefs.emu_core_idx[pi]);
+    }
     fclose(f);
     rename(tmp_path, CURATOR_PREFS_FILE);
 }
@@ -321,6 +361,21 @@ static void curator_prefs_load(void) {
         else if (strcmp(line, "first_boot_done") == 0)  g_prefs.first_boot_done = v ? 1 : 0;
         else if (strcmp(line, "auto_relaunch") == 0)    g_prefs.auto_relaunch = v ? 1 : 0;
         else if (strcmp(line, "font_style") == 0)       g_prefs.font_style = (v >= 0 && v <= 3) ? v : 0;
+        else if (strcmp(line, "emu_menu_hotkey") == 0)  g_prefs.emu_menu_hotkey = (v >= 0 && v <= 3) ? v : 0;
+        else if (strcmp(line, "emu_r2_turbo") == 0)     g_prefs.emu_r2_turbo = v ? 1 : 0;
+        else if (strcmp(line, "emu_ff_enabled") == 0)   g_prefs.emu_ff_enabled = v ? 1 : 0;
+        else if (strcmp(line, "emu_rewind_enabled") == 0) g_prefs.emu_rewind_enabled = v ? 1 : 0;
+        else if (strcmp(line, "emu_scale_filter") == 0) g_prefs.emu_scale_filter = (v >= 0 && v <= 2) ? v : 1;
+        else if (strcmp(line, "emu_sharpness") == 0)    g_prefs.emu_sharpness = (v >= 0 && v <= 10) ? v : 4;
+        else if (strcmp(line, "emu_aspect_mode") == 0)  g_prefs.emu_aspect_mode = (v >= 0 && v <= 2) ? v : 0;
+        else if (strcmp(line, "emu_autosave") == 0)     g_prefs.emu_autosave = v ? 1 : 0;
+        else if (strcmp(line, "emu_show_fps") == 0)     g_prefs.emu_show_fps = v ? 1 : 0;
+        else if (strcmp(line, "emu_audio_mono") == 0)   g_prefs.emu_audio_mono = v ? 1 : 0;
+        else if (strcmp(line, "emu_audio_buf") == 0)    g_prefs.emu_audio_buf = (v >= 4 && v <= 16) ? v : 8;
+        else if (strncmp(line, "emu_core_", 9) == 0) {
+            int pi = atoi(line + 9);
+            if (pi >= 0 && pi < 12 && v >= 0 && v < 8) g_prefs.emu_core_idx[pi] = v;
+        }
     }
     fclose(f);
 }

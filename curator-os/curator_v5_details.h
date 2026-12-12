@@ -557,35 +557,90 @@ static void render_details(const CuratorPalette *P) {
         g_details_max_px = 0;
 
     } else {
-        /* TAB 5: MAIS — Personal Status, 5-Star Rating, Edition Switcher, Custom Shelf & Hide */
+        /* TAB 5: MAIS — Save States, Per-Game Emulator/Filter/Aspect + Personal Status, Rating, Edition, Shelf & Hide */
+        int pt = (g_prefs.language == LANG_PT);
         const char *st_names[4] = { T(STR_STATUS_NONE), T(STR_WANT_TO_PLAY), T(STR_PLAYING), T(STR_FINISHED) };
         int st = gm_status(gi);
         int stars = je ? je->stars : 0;
-        const char *rows_lbl[5] = {
-            g_prefs.language == LANG_PT ? "Status pessoal" : "Personal status",
-            g_prefs.language == LANG_PT ? "Sua avaliação" : "Your rating",
-            g_prefs.language == LANG_PT ? "Edição ativa" : "Active edition",
-            g_prefs.language == LANG_PT ? "Minha Prateleira" : "My Custom Shelf",
-            g_prefs.language == LANG_PT ? "Ocultar da Biblioteca" : "Hide from Library"
-        };
-        char vals[5][80];
-        snprintf(vals[0], sizeof(vals[0]), "%s", st_names[st % 4]);
-        snprintf(vals[1], sizeof(vals[1]), "%d / 5", stars);
-        snprintf(vals[2], sizeof(vals[2]), "%s", gm_active_edition(gi, d));
-        snprintf(vals[3], sizeof(vals[3]), "%s", gm_in_shelf(gi) ? T(STR_ON) : T(STR_OFF));
-        snprintf(vals[4], sizeof(vals[4]), "%s", gm_hidden(gi) ? T(STR_ON) : T(STR_OFF));
+        EmuGameOverride *ovr = emu_get_override(gm_id(gi), 0);
 
-        for (int i = 0; i < 5; i++) {
-            int ry = clip_y0 + i * 44;
-            if (ry + 38 > clip_y1) break;
-            int foc = (body_foc && g_st.scroll == i);
-            draw_card(g_fb, P, 20, ry, content_w, 38, 8, foc);
-            if (foc) draw_focus_ring(g_fb, P, 20, ry, content_w, 38, 8, 0);
-            draw_role_text(g_fb, 34, ry + 9, 260, rows_lbl[i], P->text, TYPE_ACTION);
-            int vw = typo_measure(TYPE_ACTION, vals[i]);
-            draw_role_text(g_fb, 20 + content_w - 14 - vw, ry + 9, vw + 4, vals[i], foc ? P->accent : P->text2, TYPE_ACTION);
-            hit_add(20, ry, content_w, 38, HIT_DET_MORE_ROW, i, 0);
+        const char *rows_lbl[9] = {
+            pt ? "Save States"           : "Save States",
+            pt ? "Emulador deste jogo"   : "Game emulator (core)",
+            pt ? "Filtro de vídeo"       : "Video filter",
+            pt ? "Proporção da tela"     : "Aspect ratio",
+            pt ? "Status pessoal"        : "Personal status",
+            pt ? "Sua avaliação"         : "Your rating",
+            pt ? "Edição ativa"          : "Active edition",
+            pt ? "Minha Prateleira"      : "My Custom Shelf",
+            pt ? "Ocultar da Biblioteca" : "Hide from Library"
+        };
+        char vals[9][96];
+        /* Row 0: Save States status & Start-Fresh option */
+        if (g_det_save_info.has_autosave && g_det_save_info.manual_count > 0)
+            snprintf(vals[0], sizeof(vals[0]), pt ? "Auto-Save + %d slots (A: Zerar)" : "Auto-Save + %d slots (A: Fresh)", g_det_save_info.manual_count);
+        else if (g_det_save_info.has_autosave)
+            snprintf(vals[0], sizeof(vals[0]), "%s", pt ? "Auto-Save ativo (A: Iniciar do zero)" : "Auto-Save ready (A: Start fresh)");
+        else if (g_det_save_info.manual_count > 0)
+            snprintf(vals[0], sizeof(vals[0]), pt ? "%d slot(s) manual" : "%d manual slot(s)", g_det_save_info.manual_count);
+        else if (g_det_save_info.has_sram)
+            snprintf(vals[0], sizeof(vals[0]), "%s", pt ? "Save de cartucho (.sav)" : "Cartridge SRAM (.sav)");
+        else
+            snprintf(vals[0], sizeof(vals[0]), "%s", pt ? "Nenhum ainda" : "None yet");
+
+        /* Row 1: Per-game core override */
+        const char *plat_id = gm_plat_id(gi);
+        if (ovr && ovr->core_so[0]) {
+            snprintf(vals[1], sizeof(vals[1]), "%s", emu_core_pretty_label(plat_id, ovr->core_so, pt));
+        } else {
+            const char *eff = emu_resolve_core_so(gi);
+            snprintf(vals[1], sizeof(vals[1]), "%s (%s)", pt ? "Padrão" : "Default", emu_core_pretty_label(plat_id, eff, pt));
         }
+
+        /* Row 2: Per-game filter override */
+        if (ovr && ovr->scale_filter >= 0)
+            snprintf(vals[2], sizeof(vals[2]), "%s", emu_filter_label(ovr->scale_filter, pt));
+        else
+            snprintf(vals[2], sizeof(vals[2]), "%s", pt ? "Padrão Global" : "Global Default");
+
+        /* Row 3: Per-game aspect override */
+        if (ovr && ovr->aspect_mode >= 0)
+            snprintf(vals[3], sizeof(vals[3]), "%s", emu_aspect_label(ovr->aspect_mode, pt));
+        else
+            snprintf(vals[3], sizeof(vals[3]), "%s", pt ? "Padrão Global" : "Global Default");
+
+        snprintf(vals[4], sizeof(vals[4]), "%s", st_names[st % 4]);
+        snprintf(vals[5], sizeof(vals[5]), "%d / 5", stars);
+        snprintf(vals[6], sizeof(vals[6]), "%s", gm_active_edition(gi, d));
+        snprintf(vals[7], sizeof(vals[7]), "%s", gm_in_shelf(gi) ? T(STR_ON) : T(STR_OFF));
+        snprintf(vals[8], sizeof(vals[8]), "%s", gm_hidden(gi) ? T(STR_ON) : T(STR_OFF));
+
+        int total_more = 9;
+        int row_h = 38, stride = 42;
+        int vis = (clip_y1 - clip_y0) / stride;
+        if (vis < 1) vis = 1;
+        if (g_st.scroll < 0) g_st.scroll = 0;
+        if (g_st.scroll >= total_more) g_st.scroll = total_more - 1;
+        int first = 0;
+        if (g_st.scroll >= vis) first = g_st.scroll - vis + 1;
+        if (first + vis > total_more) first = total_more - vis;
+        if (first < 0) first = 0;
+
+        for (int k = 0; k < vis && first + k < total_more; k++) {
+            int i = first + k;
+            int ry = clip_y0 + k * stride;
+            int foc = (body_foc && g_st.scroll == i);
+            draw_card(g_fb, P, 20, ry, content_w - 10, row_h, 8, foc);
+            if (foc) draw_focus_ring(g_fb, P, 20, ry, content_w - 10, row_h, 8, 0);
+            draw_role_text(g_fb, 34, ry + 9, 230, rows_lbl[i], P->text, TYPE_ACTION);
+            int vw = typo_measure(TYPE_ACTION, vals[i]);
+            int max_vw = content_w - 270;
+            if (vw > max_vw) vw = max_vw;
+            uint16_t vc = foc ? P->accent : (i == 0 && g_det_save_info.has_autosave ? P->positive : P->text2);
+            draw_role_text(g_fb, 20 + content_w - 24 - vw, ry + 9, vw + 4, vals[i], vc, TYPE_ACTION);
+            hit_add(20, ry, content_w - 10, row_h, HIT_DET_MORE_ROW, i, 0);
+        }
+        draw_scrollbar(g_fb, P, C_W - 14, clip_y0, clip_y1 - clip_y0, first, total_more, vis);
         g_details_max_px = 0;
     }
 

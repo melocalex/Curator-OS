@@ -2,6 +2,29 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v5.5] — 2026-12-12
+
+### Deep `picoarch` Integration, Single-Finger In-Game Hotkeys, Compact Game List, Anti-Crackle Audio & Updated MIPS32r2 Cores
+- **Deep Emulation, Filters, Save States & Per-Console Core Settings ([`curator-os/curator_emu.h`](curator-os/curator_emu.h), [`curator-os/curator_os.c`](curator-os/curator_os.c), [`curator-os/curator_tokens.h`](curator-os/curator_tokens.h)):**
+  - Added top-level **`Emulação, Filtros & Atalhos`** panel in *Settings* syncing directly to `/mnt/sdcard/frogui/settings.txt`, `/mnt/sdcard/picoarch/<sys>/picoarch.cfg`, per-game `<RomStem>.cfg`, and `/mnt/sdcard/cubegm/skin/skin.txt` (preserving all existing core-specific options).
+  - Full control over **Video Scale Filter** (`Bilinear HW`, `Pixel Nítido / Nearest`, `Sharp`), **Hardware Edge-Sharpen** (`sf3000_sharpness` `0–10`), **Aspect Ratio** (`Original / Native`, `Pixel Exato / Integer`, `Tela Cheia / Fill`), **RPG Turbo Fast-Forward** (`ff_enabled = 1`, `SELECT+R1` & 1-button `R2`), **Rewind** (`SELECT+B`), **Auto-Save / Auto-Resume (Slot 99)**, **In-Game FPS**, **Mono Speaker Downmix**, **Audio Buffer (`5 / 8 / 10 / 12 frames`)**, and **Per-Console Default Emulator (Core)** selection across all installed cores.
+  - Enhanced **Details › `Mais` tab ([`curator-os/curator_v5_details.h`](curator-os/curator_v5_details.h))** with real `/mnt/sdcard/picoarch/<folder>/` Save State discovery (`.st9` Auto-Save, `.st0..st8` manual slots, `.sav` SRAM), safe **"Iniciar do zero"** (archives `.st9 → .st9.bak` without losing data), and per-game **Emulator**, **Video Filter**, and **Aspect Ratio** overrides (`game_overrides.tsv`).
+- **Ergonomic Single-Finger In-Game Hotkey Helper ([`tools/curator_hotkeyd.c`](tools/curator_hotkeyd.c), [`tools/zhijack_r36hd.sh`](tools/zhijack_r36hd.sh)):**
+  - Built 7.6 KB MIPS32r2 helper daemon launched by `zhijack.sh` only during gameplay (`<0.1%` CPU on `/tmp/joy_key` SHM) supporting **Hold `SELECT` (0.7s)** (default), **Double-tap `SELECT`**, **`SELECT + L2` (1-hand safe on PS1!)**, or native **`FN`** to open the in-game `picoarch` menu, plus **1-button `R2` RPG Fast-Forward toggle** (automatically disabled on PS1/Arcade).
+- **Space-Optimized Console Game List & Cover Grid (`render_console_browser`):**
+  - Collapsed header + filter bar into a single compact 32 px top strip (+44 px reclaimed vertically → **9 visible games** in List+Preview with inline year/PT-BR/fav indicators, or **8 large covers** in 4×2 Grid mode).
+  - Moved the `◆ OBRA-PRIMA` / `★ CLÁSSICO` prestige badge into a clean strip **above** the preview cover art (zero box-art obstruction) with expanded multi-line synopsis space.
+- **Audio Anti-Crackle Fixes (Emulator + Menu + Live USB Mirror):**
+  - Eliminated 614,400 MIPS32 integer divisions per frame in [`tools/curator_usb_bridge.c`](tools/curator_usb_bridge.c) `capture_fb0()` using precomputed row/col LUTs + periodic `sched_yield()`, preventing live mirroring from starving emulator audio during gameplay.
+  - Added `audio_buffer_size = 8` default in synced `picoarch.cfg` and anchored `retro_run()` 60.00 Hz pacing to `t_start` so it never double-sleeps on top of `picoarch`'s audio/vsync sync.
+- **Cross-Compiled & Hardware-Verified Updated MIPS32r2 Libretro Cores (deployed OTA over USB-C with stock backups in `/mnt/sdcard/cubegm/cores/backup_stock/`):**
+  - **FCEUmm (NES):** `e6111e6` (2024-06) → **`fb919fb` (2026-11)**
+  - **Snes9x 2005 Plus (SNES):** `fa25aaf` (2025-08) → **`a79dfe9` (2026-09)**
+  - **gpSP (GBA, MIPS32r2 dynarec):** `v1.1.0-2db57b1` (2026-06) → **`v1.1.0-5819380` (2026-09)**
+  - **PicoDrive (MD / SMS / 32X):** `2.05-f0d4a01` (2026-04) → **`2.05-1890c29` (2026-09)**
+  - **Genesis Plus GX (MD / SMS / GG):** `v1.7.4 162c343` (2026-05) → **`v1.7.4 51348f6` (2026-11)**
+  - **RACE (NGPC):** `v2.16 2c543a6` (2026-04) → **`v2.16 c660d9a` (2026-11)**
+
 ## [v5.4] — 2026-12-12
 
 ### Live Hardware Polish, Click-Free Audio, Console Typography & Deep Museum Exhibitions
