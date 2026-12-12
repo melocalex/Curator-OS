@@ -1376,11 +1376,23 @@ static void render_search(const CuratorPalette *P) {
             else if (ch == '<') lbl = "DEL"; else if (ch == '>') lbl = "OK"; else lbl = one;
             int bx = 24 + c * 30, by = ky + 12 + r * 44;
             int foc = (g_search_kbd_focus && g_search_kbd_r == r && g_search_kbd_c == c);
-            fill_rounded(g_fb, bx, by, 26, 36, 6, foc ? P->accent : P->raised, 255);
+            int is_digit = (ch >= '0' && ch <= '9');
+            int is_ctrl  = (ch == ' ' || ch == '_' || ch == '<' || ch == '>');
+            uint16_t kbg = foc ? P->accent : (is_digit ? P->canvas : (is_ctrl ? P->surface : P->raised));
+            fill_rounded(g_fb, bx, by, 26, 36, 6, kbg, 255);
+            if (!foc && (is_digit || is_ctrl)) stroke_rounded(g_fb, bx, by, 26, 36, 6, 1, P->separator);
             if (foc) draw_focus_ring(g_fb, P, bx, by, 26, 36, 6, 1);
-            TypoRole kr = (ch < '0' || ch == '_' || ch == '<' || ch == '>') ? TYPE_BADGE : TYPE_ACTION;
+            TypoRole kr = is_ctrl ? TYPE_BADGE : TYPE_ACTION;
             int tw = typo_measure(kr, lbl);
-            draw_role_text(g_fb, bx + (26 - tw) / 2, by + 9, 24, lbl, foc ? P->on_accent : P->text, kr);
+            uint16_t kfg = foc ? P->on_accent : (is_digit ? P->text2 : (is_ctrl ? P->accent : P->text));
+            draw_role_text(g_fb, bx + (26 - tw) / 2, by + 9, 24, lbl, kfg, kr);
+            /* Slash inside digit '0' so it is NEVER confused with letter 'O' in Chakra Petch! */
+            if (ch == '0') {
+                for (int d = -3; d <= 3; d++) {
+                    int px = bx + 13 - d, py = by + 18 + d;
+                    if (px >= 0 && px < C_W && py >= 0 && py < C_H) g_fb[py * C_W + px] = kfg;
+                }
+            }
             hit_add(bx, by, 26, 36, HIT_SEARCH_KEY, r, c);
         }
     }

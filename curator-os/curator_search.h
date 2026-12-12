@@ -269,6 +269,26 @@ static int csx_run_search(const char *raw_query, int n_games, int *scores, uint8
     for (int i = 0; i < n_games; i++) {
         if (scores[i] > 0) out_idx[cnt++] = i;
     }
+
+    /* Smart typo fallback: if 0 hits and query has '0'/'1' mixed with letters (e.g. "P0KE" -> "POKE"),
+     * retry automatically with 0->o and 1->i! */
+    if (cnt == 0) {
+        char fixed[64];
+        int changed = 0, has_alpha = 0;
+        for (size_t i = 0; raw_query[i] && i + 1 < sizeof(fixed); i++) {
+            char c = raw_query[i];
+            if (isalpha((unsigned char)c)) has_alpha = 1;
+            fixed[i] = c;
+            fixed[i + 1] = '\0';
+        }
+        if (has_alpha) {
+            for (size_t i = 0; fixed[i]; i++) {
+                if (fixed[i] == '0') { fixed[i] = 'o'; changed = 1; }
+                else if (fixed[i] == '1') { fixed[i] = 'i'; changed = 1; }
+            }
+            if (changed) return csx_run_search(fixed, n_games, scores, rel_flags, out_idx);
+        }
+    }
     return cnt;
 }
 
