@@ -336,6 +336,7 @@ while true; do
         UI_PID=$!
         log_event "ui started pid=$UI_PID iter=$ITER"
         UI_LAUNCHED=0
+        UI_TICKS=0
         while process_running "$UI_PID"; do
             if [ -s "$LAUNCH" ]; then
                 UI_LAUNCHED=1
@@ -344,6 +345,12 @@ while true; do
                 sleep 0.1
                 process_running "$UI_PID" && kill -KILL "$UI_PID" 2>/dev/null
                 break
+            fi
+            UI_TICKS=$((UI_TICKS + 1))
+            if [ "$UI_TICKS" = 20 ] && [ "$ITER" = 1 ]; then
+                # Flush first 4s of picoarch startup output to SD so hangs are always diagnosable
+                tail -c 32768 /tmp/treefrog_ui.log > /mnt/sdcard/cubegm/logs/last_ui_startup.log 2>/dev/null
+                sync
             fi
             sleep 0.2
         done
