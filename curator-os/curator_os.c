@@ -842,6 +842,7 @@ typedef enum {
     HIT_LIGHTBOX_NAV,
     HIT_DET_REL_ROW,
     HIT_DET_MORE_ROW,
+    HIT_DET_RA_CARD,
     HIT_MUSEUM_SUBTAB,
     HIT_MUSEUM_WING,
     HIT_MUSEUM_ROW,
@@ -1485,6 +1486,7 @@ static void render_collection(const CuratorPalette *P) {
 static void act_open_fm_session(int stage);
 #include "curator_v6_hub.h"
 #include "curator_v6_discovery.h"
+#include "curator_ra_panel.h"
 #include "curator_v5_details.h"
 #include "curator_v5_museum.h"
 #include "curator_utils_ui.h"
@@ -2073,30 +2075,9 @@ static void act_apply_det_more(int gi, int row, int dir) {
         }
     } else if (rk == DET_MORE_RA) {
         const RaIndexRec *ra_r = ra_lookup_game(gi);
-        int act_ptbr = gm_use_ptbr(gi);
-        if (ra_r && (ra_r->flags & RA_FLAG_VERIFIED_ROM_SET)) {
-            if (act_ptbr && !(ra_r->flags & RA_FLAG_PTBR_HASH_SET) && (ra_r->flags & RA_FLAG_ORIG_HASH_SET)) {
-                gm_set_prefer_orig(gi, !gm_prefer_orig(gi));
-                db_save_user_status();
-                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
-                show_toast(pt ? "Edição alterada para Original (compatível com RA!)"
-                              : "Switched to verified Original ROM (RA compatible!)");
-            } else {
-                const char *rso = ra_recommended_core_so(ra_r->core_id);
-                if (rso[0]) {
-                    EmuGameOverride *o = emu_get_override(gm_id(gi), 1);
-                    if (o) {
-                        snprintf(o->core_so, sizeof(o->core_so), "%s", rso);
-                        emu_save_overrides();
-                    }
-                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
-                    char tb[120];
-                    snprintf(tb, sizeof(tb), pt ? "Core RA definido: %s (Casual · Sync via Mac Studio)"
-                                                : "RA Core set: %s (Casual · Sync via Mac Studio)",
-                             ra_recommended_core_name(ra_r->core_id));
-                    show_toast(tb);
-                }
-            }
+        if (ra_r && ra_r->ra_game_id > 0) {
+            open_ra_panel(gi);
+            curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
         } else if (ra_r && (ra_r->flags & RA_FLAG_DIFF_ROM_NEEDED)) {
             show_toast(pt ? "Hash da ROM difere do RA oficial (outra revisão necessária)"
                           : "Installed ROM hash differs from official RA set");
@@ -2546,6 +2527,64 @@ static void handle_input(void) {
         return;
     }
 
+    if (g_ra_panel_open) {
+        int gi = g_ra_panel_gi;
+        int pt = (g_prefs.language == LANG_PT);
+        int view[RA_PANEL_MAX_ITEMS];
+        int vcnt = ra_panel_build_view(view, RA_PANEL_MAX_ITEMS);
+        if (btn_back_pressed()) {
+            close_ra_panel();
+            curator_sfx(CSFX_BACK, g_prefs.ui_sounds);
+        } else if (input_was_pressed(FROG_BTN_START) && gi >= 0 && gm_avail(gi)) {
+            close_ra_panel();
+            attempt_launch_game(gi);
+        } else if (input_was_pressed(FROG_BTN_L1)) {
+            g_ra_panel_filter = (g_ra_panel_filter + 2) % 3;
+            g_ra_panel_sel = 0; g_ra_panel_scroll = 0;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (input_was_pressed(FROG_BTN_R1)) {
+            g_ra_panel_filter = (g_ra_panel_filter + 1) % 3;
+            g_ra_panel_sel = 0; g_ra_panel_scroll = 0;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (input_repeat(FROG_BTN_UP) && g_ra_panel_sel > 0) {
+            g_ra_panel_sel--;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (input_repeat(FROG_BTN_DOWN) && g_ra_panel_sel + 1 < vcnt) {
+            g_ra_panel_sel++;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (input_repeat(FROG_BTN_LEFT) && vcnt > 0) {
+            g_ra_panel_sel = (g_ra_panel_sel >= 5) ? g_ra_panel_sel - 5 : 0;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (input_repeat(FROG_BTN_RIGHT) && vcnt > 0) {
+            g_ra_panel_sel = (g_ra_panel_sel + 5 < vcnt) ? g_ra_panel_sel + 5 : vcnt - 1;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (input_was_pressed(FROG_BTN_X) && gi >= 0) {
+            const RaIndexRec *ra_r = ra_lookup_game(gi);
+            int act_ptbr = gm_use_ptbr(gi);
+            if (ra_r && (ra_r->flags & RA_FLAG_VERIFIED_ROM_SET)) {
+                if (act_ptbr && !(ra_r->flags & RA_FLAG_PTBR_HASH_SET) && (ra_r->flags & RA_FLAG_ORIG_HASH_SET)) {
+                    gm_set_prefer_orig(gi, !gm_prefer_orig(gi));
+                    db_save_user_status();
+                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                    show_toast(pt ? "Edição alterada para Original (compatível com RA!)"
+                                  : "Switched to verified Original ROM (RA compatible!)");
+                } else {
+                    const char *rso = ra_recommended_core_so(ra_r->core_id);
+                    if (rso[0]) {
+                        EmuGameOverride *o = emu_get_override(gm_id(gi), 1);
+                        if (o) { snprintf(o->core_so, sizeof(o->core_so), "%s", rso); emu_save_overrides(); }
+                        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                        char tb[120];
+                        snprintf(tb, sizeof(tb), pt ? "Core RA ativado: %s (Casual)" : "RA Core set: %s (Casual)",
+                                 ra_recommended_core_name(ra_r->core_id));
+                        show_toast(tb);
+                    }
+                }
+            }
+        }
+        return;
+    }
+
     if (g_secrets_open) {
         int cnt = csp_secrets_count(gm_id(g_secrets_gi));
         if (btn_back_pressed()) { g_secrets_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
@@ -2900,6 +2939,11 @@ static void handle_input(void) {
         if (btn_back_pressed()) { g_details_scroll_px = 0; g_det_about_sel = -1; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); nav_pop(); return; }
         if (!input_is_pressed(FROG_BTN_R2) && input_was_pressed(FROG_BTN_L2)) {
             act_toggle_shelf_pin(gi); return;
+        }
+        if (input_was_pressed(FROG_BTN_SELECT) && g_prefs.ra_enabled && ra_lookup_game(gi) != NULL) {
+            open_ra_panel(gi);
+            curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+            return;
         }
         if (input_was_pressed(FROG_BTN_L1) && g_st.sub_tab > 0) {
             g_st.sub_tab--; g_st.scroll = 0; g_details_scroll_px = 0; g_det_about_sel = -1;
@@ -3499,6 +3543,7 @@ static size_t read_os_rss_bytes(size_t *out_hwm) {
 }
 
 void retro_deinit(void) {
+    close_ra_panel();
     ra_shutdown();
     if (g_st.screen == SCR_ARTICLE) article_save_reading_progress(1);
     close_sound_museum();
@@ -3858,7 +3903,7 @@ void retro_run(void) {
          * blend per frame, and the hidden screen can no longer fight the modal for the hero image slot. */
         g_modal_bg_flat = g_surprise_open || g_secrets_open || g_ver_exp_open || g_stats_modal_open ||
                           g_hw_modal_open || g_sound_museum_open || g_note_ed_open || g_logs_modal_open ||
-                          g_emu_modal_open;
+                          g_emu_modal_open || g_ra_panel_open;
 
         if (g_modal_bg_flat) {
             /* screen intentionally skipped */
@@ -3897,6 +3942,7 @@ void retro_run(void) {
         if (g_surprise_open)         render_surprise_modal(P);
         if (g_switcher_open)         render_switcher_modal(P);
         if (g_secrets_open)          render_secrets_drawer(P);
+        if (g_ra_panel_open)         render_ra_panel(P);
         if (g_ver_exp_open)          render_version_explorer_modal(P);
         if (g_error_modal)           render_error_modal(P);
         if (g_stats_modal_open)   render_journal_passport_modal(P);
@@ -3964,6 +4010,7 @@ int curator_handle_click(int x, int y) {
                 g_letter_picker_open = g_year_picker_open = g_tl_series_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = 0;
                 g_stats_modal_open = g_clock_modal_open = g_logs_modal_open = g_usb_modal_open = g_emu_modal_open = g_secrets_open = g_ver_exp_open = 0;
                 g_note_ed_open = g_hw_modal_open = 0;
+                close_ra_panel();
                 close_sound_museum();
                 res_slot_free(&g_res.lightbox, &g_res.mem_lightbox_bytes);
                 curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return 1;
@@ -4036,6 +4083,12 @@ int curator_handle_click(int x, int y) {
                 if (g_st.param >= 0 && g_st.param < gm_count()) {
                     g_st.focus_zone = 3; g_st.scroll = h->a;
                     act_apply_det_more(g_st.param, h->a, 1);
+                }
+                return 1;
+            case HIT_DET_RA_CARD:
+                if (h->a >= 0 && h->a < gm_count()) {
+                    open_ra_panel(h->a);
+                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
                 }
                 return 1;
             case HIT_MUSEUM_WING: open_archive_wing(h->a); return 1;
@@ -4440,6 +4493,7 @@ void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int 
 void curator_qa_goto(int screen, int param, int sub_tab, int sel) {
     g_redraw_frames = REDRAW_SETTLE_FRAMES;
     g_letter_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = g_year_picker_open = g_tl_series_picker_open = g_secrets_open = g_ver_exp_open = 0;
+    close_ra_panel();
     g_lang_welcome_open = 0;
     g_note_ed_open = g_hw_modal_open = g_stats_modal_open = 0;
     close_sound_museum();

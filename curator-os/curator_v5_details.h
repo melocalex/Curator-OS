@@ -402,8 +402,12 @@ static void render_details(const CuratorPalette *P) {
                     fill_rounded(g_fb, 20, cy, content_w, ch_ra, 8, P->surface, 255);
                     fill_rounded(g_fb, 20, cy, 4, ch_ra, 2, acc_c, 255);
                     stroke_rounded(g_fb, 20, cy, content_w, ch_ra, 8, 1, P->separator);
-                    draw_role_text(g_fb, 32, cy + 7, content_w - 20, ra_t, acc_c, TYPE_BADGE);
+                    draw_role_text(g_fb, 32, cy + 7, content_w - 140, ra_t, acc_c, TYPE_BADGE);
+                    const char *ra_cta = pt_ra ? "SEL: Ver lista >" : "SEL: View list >";
+                    int ctaw = typo_measure(TYPE_BADGE, ra_cta);
+                    draw_role_text(g_fb, 20 + content_w - 12 - ctaw, cy + 7, ctaw + 4, ra_cta, P->accent, TYPE_BADGE);
                     draw_role_text(g_fb, 32, cy + 27, content_w - 20, ra_s, P->text2, TYPE_META);
+                    hit_add(20, cy, content_w, ch_ra, HIT_DET_RA_CARD, gi, 0);
                 }
                 cy += ch_ra + 10;
             }
@@ -930,12 +934,12 @@ static void render_details(const CuratorPalette *P) {
                         int unl = ra_user_unlocked_count(ra_r->ra_game_id);
                         const char *rcore = ra_recommended_core_name(ra_r->core_id);
                         if (act_ptbr && !(ra_r->flags & RA_FLAG_PTBR_HASH_SET) && (ra_r->flags & RA_FLAG_ORIG_HASH_SET)) {
-                            snprintf(val, sizeof(val), pt ? "PT-BR sem RA · A: Usar Original (%s)" : "PT-BR no RA · A: Use Original (%s)", rcore);
+                            snprintf(val, sizeof(val), pt ? "PT-BR sem RA · A: Conquistas >" : "PT-BR no RA · A: View list >");
                         } else if (unl >= 0) {
-                            snprintf(val, sizeof(val), pt ? "%d/%u · A: Core %s" : "%d/%u · A: Core %s", unl, (unsigned)ra_r->num_achievements, rcore);
+                            snprintf(val, sizeof(val), pt ? "%d/%u · A: Ver conquistas >" : "%d/%u · A: View list >", unl, (unsigned)ra_r->num_achievements);
                             is_pos = 1;
                         } else {
-                            snprintf(val, sizeof(val), pt ? "%u conq. · A: Core %s" : "%u ach. · A: Core %s", (unsigned)ra_r->num_achievements, rcore);
+                            snprintf(val, sizeof(val), pt ? "%u conq. · A: Ver conquistas >" : "%u ach. · A: View list >", (unsigned)ra_r->num_achievements);
                             is_pos = 1;
                         }
                     } else if (ra_r && (ra_r->flags & RA_FLAG_DIFF_ROM_NEEDED)) {
@@ -1014,7 +1018,10 @@ static void render_details(const CuratorPalette *P) {
         int fx = 14;
         fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_CONFIRM));
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Abas" : "Tabs");
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", gm_in_shelf(gi) ? T(STR_SHELF_UNPIN) : T(STR_QUICK_PIN));
+        if (g_prefs.ra_enabled && ra_lookup_game(gi) != NULL)
+            fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", g_prefs.language == LANG_PT ? "Conquistas" : "Achievements");
+        else
+            fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", gm_in_shelf(gi) ? T(STR_SHELF_UNPIN) : T(STR_QUICK_PIN));
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "D-Pad", T(STR_SCROLL_HINT));
         draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
     }
