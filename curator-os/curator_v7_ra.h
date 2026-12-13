@@ -217,6 +217,16 @@ static int ra_has_verified_set(int gi) {
     return (r && (r->flags & RA_FLAG_VERIFIED_ROM_SET) && r->num_achievements > 0) ? 1 : 0;
 }
 
+/* Returns 1 when RA is ON + ra_prefer_orig is ON, Original ROM is RA-verified,
+ * and the PT-BR translation is NOT approved on RetroAchievements.
+ * RA-approved PT-BR translations (53 titles) and non-RA games still default to PT-BR! */
+static int ra_ptbr_blocked_by_ra(int gi) {
+    if (!g_prefs.ra_enabled || !g_prefs.ra_prefer_orig) return 0;
+    const RaIndexRec *r = ra_lookup_game(gi);
+    if (!r) return 0;
+    return ((r->flags & RA_FLAG_ORIG_HASH_SET) && !(r->flags & RA_FLAG_PTBR_HASH_SET)) ? 1 : 0;
+}
+
 static const char *ra_recommended_core_so(uint8_t core_id) {
     switch (core_id) {
         case 1: return "fceumm_libretro.so";

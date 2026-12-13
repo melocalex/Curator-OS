@@ -312,23 +312,35 @@ def main() -> int:
     if lib.curator_qa_lang_welcome_open() != 0 or lib.curator_qa_get_language() != 1:
         failures.append(f"First-run language picker failed to apply PT-BR (open={lib.curator_qa_lang_welcome_open()}, lang={lib.curator_qa_get_language()})")
 
-    # Verify language-aware ROM edition selection (EN -> Original USA ROM; PT -> PT-BR ROM; Brazil-only exclusive falls back cleanly!)
+    # Verify language & RA-aware ROM edition selection:
+    #   - EN -> Original USA ROM (falls back to PT-BR only on Brazil-only exclusives like Monica)
+    #   - PT -> RA-approved PT-BR translation (Breath of Fire II) stays PT-BR;
+    #           non-RA PT-BR (Chrono Trigger) automatically selects RA-verified Original when ra_prefer_orig=1!
     rbuf = ctypes.create_string_buffer(512)
     ct_gi = id_to_idx["snes_chrono_trigger"]
+    bof2_gi = id_to_idx["snes_breath_of_fire_ii"]
     mon_gi = id_to_idx["SMS_monica_no_castelo_do_dragao"]
     set_prefs(theme=1, lang=0)  # English
     lib.curator_qa_active_rom(ct_gi, rbuf, 512)
     ct_en_rom = rbuf.value.decode("utf-8", errors="ignore")
+    lib.curator_qa_active_rom(bof2_gi, rbuf, 512)
+    bof2_en_rom = rbuf.value.decode("utf-8", errors="ignore")
     lib.curator_qa_active_rom(mon_gi, rbuf, 512)
     mon_en_rom = rbuf.value.decode("utf-8", errors="ignore")
     set_prefs(theme=1, lang=1)  # Portuguese
     lib.curator_qa_active_rom(ct_gi, rbuf, 512)
     ct_pt_rom = rbuf.value.decode("utf-8", errors="ignore")
-    print(f"Language-aware ROM check: CT(EN)={Path(ct_en_rom).name} | CT(PT)={Path(ct_pt_rom).name} | Monica(EN)={Path(mon_en_rom).name}")
+    lib.curator_qa_active_rom(bof2_gi, rbuf, 512)
+    bof2_pt_rom = rbuf.value.decode("utf-8", errors="ignore")
+    print(f"Language+RA ROM check: CT(EN)={Path(ct_en_rom).name} | CT(PT/RA-orig)={Path(ct_pt_rom).name} | BoF2(PT/RA-ok)={Path(bof2_pt_rom).name} | Monica(EN)={Path(mon_en_rom).name}")
     if "(PT-BR)" in ct_en_rom or not ct_en_rom:
         failures.append(f"English mode launched PT-BR ROM on dual-ROM Chrono Trigger: {ct_en_rom}")
-    if "(PT-BR)" not in ct_pt_rom:
-        failures.append(f"Portuguese mode failed to launch PT-BR ROM on Chrono Trigger: {ct_pt_rom}")
+    if "(PT-BR)" in bof2_en_rom or not bof2_en_rom:
+        failures.append(f"English mode launched PT-BR ROM on Breath of Fire II: {bof2_en_rom}")
+    if "(PT-BR)" in ct_pt_rom:
+        failures.append(f"RA-priority mode should keep Original ROM on unapproved PT-BR Chrono Trigger: {ct_pt_rom}")
+    if "(PT-BR)" not in bof2_pt_rom:
+        failures.append(f"Portuguese mode should keep RA-approved PT-BR ROM on Breath of Fire II: {bof2_pt_rom}")
     if not mon_en_rom:
         failures.append("English mode failed to fall back cleanly on Brazil-only exclusive Monica")
 

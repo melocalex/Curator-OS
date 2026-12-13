@@ -212,13 +212,16 @@ static void gm_art_path(int gi, uint8_t variant, char *out, size_t sz) {
     }
 }
 
-/* Language-aware ROM edition selector:
- *   - LANG_PT: defaults to PT-BR translation when available; per-game Version Explorer toggle overrides to Original.
- *   - LANG_EN: defaults to Original (English/World) ROM when available; falls back to PT-BR only on Brazil-only
- *              exclusives (no orig_path); per-game Version Explorer toggle overrides to PT-BR. */
+/* Language & RA-aware ROM edition selector:
+ *   - LANG_PT: defaults to PT-BR ONLY when PT-BR is RA-approved (or the game has no RA set);
+ *              when ra_prefer_orig==1 and PT-BR would break RA while Original is RA-verified,
+ *              automatically selects Original so achievements work out of the box!
+ *   - LANG_EN: defaults to Original (English/World) ROM; falls back to PT-BR on Brazil-only exclusives.
+ *   - Per-game Version Explorer toggle still overrides either way. */
 static inline int gm_use_ptbr(int gi) {
     if (!gm_has_ptbr(gi)) return 0;
     int default_pt = (g_prefs.language == LANG_PT) ? 1 : 0;
+    if (default_pt && ra_ptbr_blocked_by_ra(gi)) default_pt = 0;
     return gm_prefer_orig(gi) ? !default_pt : default_pt;
 }
 
