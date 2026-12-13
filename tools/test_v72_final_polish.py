@@ -125,6 +125,33 @@ def main() -> int:
     lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
     snap("01_home.png")
 
+    # Use the real Home portal and verify that Back restores its focus.
+    press(BTN_DOWN)
+    openings = []
+    for _ in range(12):
+        press(BTN_A)
+        assert lib.curator_qa_fm_stage() == 0
+        openings.append(lib.curator_qa_fm_game())
+        press(BTN_B)
+        assert (lib.curator_qa_screen(), lib.curator_qa_sel()) == (SCR_HOME, 1)
+    check("Home portal rotates new invitations", len(set(openings)) == 12, str(openings))
+
+    press(BTN_RIGHT)
+    press(BTN_A)
+    assert lib.curator_qa_screen() == SCR_RADAR
+    press(BTN_RIGHT)
+    press(BTN_DOWN)
+    press(BTN_RIGHT)
+    press(BTN_RIGHT)
+    press(BTN_UP)
+    assert lib.curator_qa_sel() == 1
+    press(BTN_DOWN)
+    assert lib.curator_qa_sel() == 2
+    press(9)  # X opens the Museum from the vault.
+    assert lib.curator_qa_screen() == SCR_MUSEUM
+    press(BTN_B)
+    check("Museum returns to the selected cartridge", (lib.curator_qa_screen(), lib.curator_qa_subtab(), lib.curator_qa_sel()) == (SCR_RADAR, 1, 2))
+
     # Shot 02: Discovery Vault (with START · Masterpiece entrance!)
     lib.curator_qa_open_radar(0)
     snap("02_discovery_vault.png")
@@ -136,6 +163,8 @@ def main() -> int:
     check("04. Discovery Vault [START] opens Forgotten Masterpiece Stage 1",
           st_enter == (SCR_FM_SESSION, 0) and fm_cnt_rt == len(fm_items),
           f"screen_stage={st_enter}, pool={fm_cnt_rt}/{len(fm_items)}")
+    # Use the known Studio Hall fixture for the Museum wing test below.
+    lib.curator_qa_fm_select_pos(0)
     snap("03_fm_invitation.png")
 
     # Test How Curator Chooses toggle (RIGHT -> A -> A) then Start Discovery (LEFT -> A) -> Stage 2!
@@ -186,7 +215,7 @@ def main() -> int:
 
     # Test Save to Shelf via R2 on Stage 5 (and verify user_shelves.tsv!)
     press(BTN_R2)
-    shelf_file = Path("/tmp/r36hd_sd/frogui/curator/user_shelves.tsv")
+    shelf_file = SD_CLEAN / "frogui/curator/user_shelves.tsv"
     shelf_txt = shelf_file.read_text("utf-8", errors="ignore") if shelf_file.exists() else ""
     target_gid = rows[g_s2]["id"]
     check("10. Stage 5 [R2] Save to Shelf persists", target_gid in shelf_txt, f"gid={target_gid}")

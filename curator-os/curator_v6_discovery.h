@@ -429,15 +429,32 @@ static int v7_vault_filtered_list(int cat_tab, int qf, int *out_idx, int cap) {
     return n;
 }
 
+/* Indices only. Art is requested for the two visible shelves. */
+static int vault_items[V7_VAULT_CATS][600], vault_count[V7_VAULT_CATS];
+static int vault_cursor[V7_VAULT_CATS];
+
+static void vault_refresh(void) {
+    for (int row = 0; row < V7_VAULT_CATS; row++) {
+        vault_count[row] = v7_vault_filtered_list(row, g_vault_qual_filter, vault_items[row], 600);
+        vault_cursor[row] = 0;
+    }
+}
+
 static void act_open_radar(int tab) {
     nav_push(SCR_RADAR, 0);
     g_st.sub_tab = (tab >= 0 && tab < V7_VAULT_CATS) ? tab : 0;
-    g_st.sel = 0;
-    g_st.scroll = 0;
-    g_st.focus_zone = 1;
     g_vault_qual_filter = 0;
+    vault_refresh();
     ui_trigger_stage_fade();
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+}
+
+static void vault_focus(int row, int pos) {
+    vault_cursor[g_st.sub_tab] = g_st.sel;
+    g_st.sub_tab = row;
+    g_st.sel = pos;
+    vault_cursor[row] = pos;
+    curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
 }
 
 /* Reusable tactile horizontal Cartridge Display Tray (used by Discovery Vault & Brazilian Memory Vault!) */
@@ -505,251 +522,106 @@ static void draw_vault_cartridge_tray(const CuratorPalette *P, const int *game_i
     }
 }
 
+static void vault_open_museum(void) {
+    nav_push(SCR_MUSEUM, 0);
+    g_st.nav_tab = 2;
+    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+}
+
 static void render_radar(const CuratorPalette *P) {
-    int pt = (g_prefs.language == LANG_PT);
-    int tab = g_st.sub_tab % V7_VAULT_CATS;
+    const int pt = g_prefs.language == LANG_PT;
+    const int tab = g_st.sub_tab, count = vault_count[tab];
+    const char *names[] = { pt ? "Pérolas certificadas" : "Certified gems",
+                            pt ? "Da comunidade" : "Community picks",
+                            pt ? "Esquecidos e curiosos" : "Forgotten & curious" };
+    fill_rect(g_fb, 0, 0, C_W, C_H, P->canvas);
+    draw_role_text(g_fb, 16, 7, 220, pt ? "< Baú de jogos" : "< Game Vault", P->text, TYPE_ACTION);
+    hit_add(0, 0, 220, 32, HIT_DET_BACK, 0, 0);
+    draw_role_text(g_fb, 250, 8, 175, v7_vault_qual_name(g_vault_qual_filter, pt), P->text2, TYPE_META);
+    draw_action_hint(g_fb, P, 430, 6, "START", pt ? "Obra-prima" : "Masterpiece");
+    hit_add(430, 0, 210, 32, HIT_FM_OPEN, 0, 0);
 
-    /* 1. Top Bar: Vault Identity + 3 Honest Discovery Category Tabs (ZERO cramped 7-pill row!) */
-    fill_rect(g_fb, 0, 0, C_W, 32, P->surface);
-    fill_rect(g_fb, 0, 31, C_W, 1, P->separator);
-    char hdr[96];
-    snprintf(hdr, sizeof(hdr), pt ? "< Cofre de Descobertas · %d jogos" : "< Discovery Vault · %d games",
-             v6_disc_radar_count());
-    draw_role_text(g_fb, 16, 7, 360, hdr, P->text, TYPE_ACTION);
-    hit_add(0, 0, 290, 32, HIT_DET_BACK, 0, 0);
-
-    /* Right L2 Quality Filter + brass START Forgotten Masterpiece Session portal! */
-    char qf_lbl[48];
-    snprintf(qf_lbl, sizeof(qf_lbl), "L2 · %s", v7_vault_qual_name(g_vault_qual_filter, pt));
-    int qfw = typo_measure(TYPE_BADGE, qf_lbl) + 14;
-    int qfx = C_W - 14 - qfw;
-    fill_rounded(g_fb, qfx, 5, qfw, 22, 6, g_vault_qual_filter ? P->accent : P->raised, 255);
-    draw_role_text(g_fb, qfx + 7, 8, qfw - 10, qf_lbl,
-                   g_vault_qual_filter ? P->on_accent : P->text2, TYPE_BADGE);
-
-    const char *fm_lbl = pt ? "START · Obra-Prima" : "START · Masterpiece";
-    int fmw = typo_measure(TYPE_BADGE, fm_lbl) + 16;
-    int fmx = qfx - 8 - fmw;
-    if (fmx > 250) {
-        fill_rounded(g_fb, fmx, 5, fmw, 22, 6, P->raised, 255);
-        stroke_rounded(g_fb, fmx, 5, fmw, 22, 6, 1, P->focus);
-        draw_role_text(g_fb, fmx + 8, 8, fmw - 10, fm_lbl, P->focus, TYPE_BADGE);
-        hit_add(fmx, 0, fmw, 32, HIT_FM_OPEN, 0, 0);
-    }
-
-    /* Category Bar (3 spacious tabs: Certified Hidden Gems | Community Discoveries | Forgotten & Curious) */
-    fill_rect(g_fb, 0, 32, C_W, 32, P->canvas);
-    fill_rect(g_fb, 0, 63, C_W, 1, P->separator);
-    int c0 = v6_disc_cat_count(0), c1 = v6_disc_cat_count(1), c2 = v6_disc_cat_count(2);
-    char tlbl[3][48];
-    if (pt) {
-        snprintf(tlbl[0], sizeof(tlbl[0]), "Pérolas Certificadas (%d)", c0);
-        snprintf(tlbl[1], sizeof(tlbl[1]), "Comunidade (%d)", c1);
-        snprintf(tlbl[2], sizeof(tlbl[2]), "Esquecidos & Curiosos (%d)", c2);
+    if (count && g_st.sel >= 0 && g_st.sel < count) {
+        const V6RadarItem *item = v6_disc_radar_get(vault_items[tab][g_st.sel]);
+        int gi = item->game_idx;
+        fill_rect(g_fb, 0, 32, C_W, 112, P->surface);
+        int art_x = 430;
+        if (!draw_game_stage_backdrop(g_fb, P, gi, art_x, 32, C_W-art_x, 112, 0))
+            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, art_x, 32, C_W-art_x, 112, 0);
+        draw_role_text(g_fb, 16, 38, 398, gm_plat_name(gi), P->accent, TYPE_META);
+        int title_h = draw_role_wrapped(g_fb, 16, 58, 398, 2, gm_title(gi), P->text, TYPE_SECTION, 55, 118);
+        draw_role_text(g_fb, 16, 62 + title_h, 398, v6_disc_str(pt ? item->why_pt_off : item->why_en_off), P->text2, TYPE_META);
     } else {
-        snprintf(tlbl[0], sizeof(tlbl[0]), "Certified Gems (%d)", c0);
-        snprintf(tlbl[1], sizeof(tlbl[1]), "Community Picks (%d)", c1);
-        snprintf(tlbl[2], sizeof(tlbl[2]), "Forgotten & Curious (%d)", c2);
-    }
-    int tx = 16;
-    for (int i = 0; i < V7_VAULT_CATS; i++) {
-        int bw = typo_measure(TYPE_ACTION, tlbl[i]) + 16;
-        int act = (tab == i);
-        int foc = (g_st.focus_zone == 2 && tab == i);
-        if (act) fill_rounded(g_fb, tx, 35, bw, 24, 6, P->raised, 255);
-        if (foc) draw_focus_frame(g_fb, P, tx, 35, bw, 24, 6, 0);
-        draw_role_text(g_fb, tx + 8, 38, bw - 10, tlbl[i], act ? P->text : P->text2, TYPE_ACTION);
-        if (act) fill_rounded(g_fb, tx + 6, 60, bw - 12, 3, 1, P->focus, 255);
-        hit_add(tx, 32, bw, 31, HIT_V6_RADAR_TAB, i, 0);
-        tx += bw + 10;
+        draw_role_text(g_fb, 16, 72, 608, pt ? "Sem jogos nesta fileira." : "No games on this shelf.", P->text, TYPE_SECTION);
     }
 
-    static int s_rad_list[600];
-    static int s_rad_games[600];
-    static uint8_t s_rad_scores[600];
-    int cnt = v7_vault_filtered_list(tab, g_vault_qual_filter, s_rad_list, 600);
-    if (cnt <= 0) {
-        draw_role_wrapped(g_fb, 28, 120, C_W - 56, 3,
-                          pt ? "Nenhum jogo encontrado neste filtro. Pressione L2 para voltar a Todas as Qualidades."
-                             : "No games match this quality filter. Press L2 to reset to All Qualities.",
-                          P->text2, TYPE_BODY, 100, 300);
-        render_footer(P, NULL, NULL, NULL, T(STR_BACK));
-        return;
-    }
-    for (int i = 0; i < cnt; i++) {
-        const V6RadarItem *ri = v6_disc_radar_get(s_rad_list[i]);
-        s_rad_games[i]  = ri ? (int)ri->game_idx : -1;
-        s_rad_scores[i] = ri ? ri->gem_score : 0;
-    }
-    if (g_st.sel < 0) g_st.sel = 0;
-    if (g_st.sel >= cnt) g_st.sel = cnt - 1;
-
-    /* 2. FULL-WIDTH CINEMATIC GAMEPLAY SPOTLIGHT STAGE (y=64..322, 640x258!) */
-    const V6RadarItem *sel_r = v6_disc_radar_get(s_rad_list[g_st.sel]);
-    int stage_y = 64, stage_h = 258;
-    if (sel_r) {
-        int gi = (int)sel_r->game_idx;
-        uint16_t pacc = platform_accent_color(gm_plat_id(gi), P->is_dark);
-        int has_bg = draw_game_stage_backdrop(g_fb, P, gi, 0, stage_y, C_W, stage_h, 1);
-        if (!has_bg) draw_atmos_stage(g_fb, P, 0, stage_y, C_W, stage_h, pacc);
-
-        /* Right-side framed authentic Cover / Gameplay Plaque inside museum vitrine */
-        int cov_w = 104, cov_h = 132;
-        int cov_x = C_W - cov_w - 20, cov_y = stage_y + 16;
-        fill_rounded(g_fb, cov_x - 3, cov_y - 3, cov_w + 6, cov_h + 6, 6, P->surface, 200);
-        draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cov_x, cov_y, cov_w, cov_h, 0);
-        draw_brass_brackets(g_fb, cov_x - 3, cov_y - 3, cov_w + 6, cov_h + 6, P->focus);
-
-        /* Left Editorial Storytelling Column (x=22..498) */
-        int lx = 22, lw = cov_x - lx - 18;
-
-        /* Honest Category + Confidence Kicker (NEVER hides weak evidence!) */
-        const char *kicker = "";
-        uint16_t kcol = P->accent;
-        if (tab == 0) {
-            kicker = (sel_r->conf_tier >= 3)
-                ? (pt ? "PÉROLA CERTIFICADA · ALTA CONFIANÇA" : "CERTIFIED HIDDEN GEM · HIGH CONFIDENCE")
-                : (pt ? "PÉROLA CERTIFICADA · CONFIANÇA MÉDIA" : "CERTIFIED HIDDEN GEM · MEDIUM CONFIDENCE");
-            kcol = P->positive;
-        } else if (tab == 1) {
-            kicker = (sel_r->pos_voices >= 2)
-                ? (pt ? "DESCOBERTA DA COMUNIDADE · MÚLTIPLAS VOZES" : "COMMUNITY DISCOVERY · MULTIPLE VOICES")
-                : (pt ? "DESCOBERTA DA COMUNIDADE · 1 RELATO DETALHADO" : "COMMUNITY DISCOVERY · 1 DETAILED VOICE");
-            kcol = (sel_r->pos_voices >= 2) ? P->accent : P->warning;
-        } else {
-            kicker = pt ? "ESQUECIDO & CURIOSO · ACERVO HISTÓRICO" : "FORGOTTEN & CURIOUS · ARCHIVAL SPOTLIGHT";
-            kcol = P->warning;
+    const int first_row = tab == 2 ? 1 : 0;
+    const int visible = g_prefs.text_large ? 3 : 4;
+    const int w = (C_W - 32 - 10 * (visible - 1)) / visible;
+    for (int r = first_row; r < first_row + 2; r++) {
+        int top = 148 + 150 * (r - first_row), n = vault_count[r];
+        int pos = r == tab ? g_st.sel : vault_cursor[r];
+        int first = pos >= visible ? pos - visible + 1 : 0;
+        char counter[30];
+        snprintf(counter, sizeof(counter), "%d / %d", n ? pos + 1 : 0, n);
+        draw_shelf_heading(g_fb, P, 16, top, names[r], counter, r == tab);
+        for (int k = 0; k < visible && first + k < n; k++) {
+            int i = first + k, x = 16 + (w + 10)*k, y = top + 28;
+            int gi = v6_disc_radar_get(vault_items[r][i])->game_idx;
+            int focus = r == tab && i == pos;
+            fill_rect(g_fb, x, y, w, 88, P->surface);
+            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, x + 2, y + 2, w - 4, 84, 0);
+            if (focus) draw_focus_frame(g_fb, P, x, y, w, 88, 3, 0);
+            draw_role_text(g_fb, x, y + 93, w, gm_title(gi), focus ? P->text : P->text2, TYPE_META);
+            hit_add(x, y, w, 116, HIT_V6_RADAR_ITEM, i, r);
         }
-        fill_rect(g_fb, lx, stage_y + 15, 3, 14, kcol);
-        draw_role_text(g_fb, lx + 10, stage_y + 14, lw - 10, kicker, kcol, TYPE_BADGE);
-
-        /* Bold Console Display Title + Platform/Year */
-        int th = draw_role_wrapped(g_fb, lx, stage_y + 34, lw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, stage_y + 30, stage_y + 96);
-        char pmeta[96];
-        int yr = gm_year(gi);
-        if (yr > 0) snprintf(pmeta, sizeof(pmeta), "%s  ·  %d  ·  %s  ·  #%d / %d",
-                             gm_plat_name(gi), yr, gm_genre(gi), g_st.sel + 1, cnt);
-        else        snprintf(pmeta, sizeof(pmeta), "%s  ·  %s  ·  #%d / %d",
-                             gm_plat_name(gi), gm_genre(gi), g_st.sel + 1, cnt);
-        draw_role_text(g_fb, lx, stage_y + 36 + th, lw, pmeta, P->text2, TYPE_META);
-
-        /* Editorial Magazine Headline ("Why should I play this?") in warm Source Sans 3! */
-        int hy = stage_y + 60 + th;
-        const char *why_s = pt ? v6_disc_str(sel_r->why_pt_off) : v6_disc_str(sel_r->why_en_off);
-        draw_role_wrapped_clean(g_fb, lx, hy, lw, 2, why_s, P->text, TYPE_BODY, hy - 2, stage_y + 162);
-
-        /* Up to 3 Concise Evidence-Backed Quality Tags + Transparent Evidence Line */
-        int qy = stage_y + 166;
-        int qx = lx, drawn_q = 0;
-        for (int b = 0; b < V6_QUAL_COUNT && drawn_q < 3; b++) {
-            if (!(sel_r->qual_mask & (uint16_t)(1u << b))) continue;
-            const char *ql = v6_qual_label(b, pt);
-            int qw = typo_measure(TYPE_BADGE, ql) + 14;
-            if (qx + qw > C_W - 20) break;
-            fill_rounded(g_fb, qx, qy, qw, 20, 5, P->raised, 235);
-            stroke_rounded(g_fb, qx, qy, qw, 20, 5, 1, P->accent);
-            draw_role_text(g_fb, qx + 7, qy + 2, qw - 10, ql, P->accent, TYPE_BADGE);
-            qx += qw + 6;
-            drawn_q++;
-        }
-        const char *ev_s = pt ? v6_disc_str(sel_r->evid_pt_off) : v6_disc_str(sel_r->evid_en_off);
-        draw_role_text(g_fb, lx, stage_y + 192, C_W - 44, ev_s, P->positive, TYPE_BADGE);
-
-        /* Tactile Action Bar: Play | Dossier | Museum */
-        int by = stage_y + stage_h - 42;
-        draw_primary_btn_ex(g_fb, P, lx, by, 134, 32, T(STR_PLAY), 1, TYPE_ACTION, 1);
-        icon_play(g_fb, lx + 12, by + 10, P->on_accent);
-        hit_add(lx, by, 134, 32, HIT_V6_RADAR_PLAY, gi, 0);
-
-        draw_secondary_btn(g_fb, P, lx + 144, by, 146, 32, T(STR_GAME_DETAILS), 0, 0);
-        hit_add(lx + 144, by, 146, 32, HIT_V6_RADAR_DOSSIER, gi, 0);
-
-        const char *mus_lbl = pt ? "X · Museu" : "X · Museum";
-        draw_secondary_btn(g_fb, P, lx + 300, by, 126, 32, mus_lbl, 0, 0);
-        hit_add(lx + 300, by, 126, 32, HIT_TOP_TAB, 2, 0);
     }
-
-    /* 3. BOTTOM HORIZONTAL SLIDING CARTRIDGE DISPLAY TRAY (y=322..448, 5 tactile cartridges!) */
-    draw_vault_cartridge_tray(P, s_rad_games, s_rad_scores, cnt, g_st.sel, &g_st.scroll,
-                              HIT_V6_RADAR_ITEM, 322, 126, g_st.focus_zone == 1);
-
-    /* 4. Footer */
-    {
-        int fy = C_H - 32;
-        fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
-        fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
-        int fx = 14;
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_PLAY));
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", pt ? "Categoria" : "Category");
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", pt ? "Qualidade" : "Quality");
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", pt ? "Próxima" : "Next Gem");
-        draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
+    int x = 12;
+    fill_rect(g_fb, 0, 448, C_W, 32, P->surface);
+    if (count && g_st.sel >= 0 && g_st.sel < count) {
+        int gi = v6_disc_radar_get(vault_items[tab][g_st.sel])->game_idx;
+        int left = x;
+        x = draw_action_hint(g_fb, P, x, 455, glyph_confirm(), T(STR_PLAY));
+        hit_add(left, 448, x - left, 32, HIT_V6_RADAR_PLAY, gi, 0);
+        left = x;
+        x = draw_action_hint(g_fb, P, x, 455, "Y", pt ? "Dossiê" : "Dossier");
+        hit_add(left, 448, x - left, 32, HIT_V6_RADAR_DOSSIER, gi, 0);
     }
+    int left = x;
+    x = draw_action_hint(g_fb, P, x, 455, "X", pt ? "Museu" : "Museum");
+    hit_add(left, 448, x - left, 32, HIT_VAULT_MUSEUM, 0, 0);
+    x = draw_action_hint(g_fb, P, x, 455, "L2", pt ? "Filtro" : "Filter");
+    x = draw_action_hint(g_fb, P, x, 455, "SEL", pt ? "Sortear" : "Shuffle");
+    draw_action_hint(g_fb, P, x, 455, glyph_back(), T(STR_BACK));
 }
 
 static void handle_radar_input(void) {
-    if (btn_back_pressed()) { nav_pop(); ui_trigger_transition(-1); curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return; }
-    static int s_rad_list[600];
-    int cnt = v7_vault_filtered_list(g_st.sub_tab % V7_VAULT_CATS, g_vault_qual_filter, s_rad_list, 600);
-
-    if (input_was_pressed(FROG_BTN_L1) || (g_st.focus_zone == 2 && input_was_pressed(FROG_BTN_LEFT))) {
-        g_st.sub_tab = (g_st.sub_tab + V7_VAULT_CATS - 1) % V7_VAULT_CATS;
-        g_st.sel = 0; g_st.scroll = 0;
-        ui_trigger_stage_fade();
-        curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return;
-    }
-    if (input_was_pressed(FROG_BTN_R1) || (g_st.focus_zone == 2 && input_was_pressed(FROG_BTN_RIGHT))) {
-        g_st.sub_tab = (g_st.sub_tab + 1) % V7_VAULT_CATS;
-        g_st.sel = 0; g_st.scroll = 0;
-        ui_trigger_stage_fade();
-        curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return;
-    }
+    int row = g_st.sub_tab, pos = g_st.sel, n = vault_count[row];
+    if (btn_back_pressed()) { nav_pop(); curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return; }
+    if (input_was_pressed(FROG_BTN_START)) { act_open_fm_session(0); return; }
     if (input_was_pressed(FROG_BTN_L2)) {
         g_vault_qual_filter = (g_vault_qual_filter + 1) % V7_QUAL_FILTS;
-        g_st.sel = 0; g_st.scroll = 0;
-        ui_trigger_stage_fade();
-        curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return;
-    }
-    if (input_was_pressed(FROG_BTN_START)) {
-        act_open_fm_session(0);
-        return;
-    }
-    if (input_was_pressed(FROG_BTN_X)) {
-        nav_switch_top_tab(2);
-        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return;
-    }
-    if (g_st.focus_zone == 2) {
-        if (input_was_pressed(FROG_BTN_DOWN) || btn_confirm_pressed()) { g_st.focus_zone = 1; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-        return;
-    }
-    if (cnt <= 0) return;
-
-    /* Horizontal Cartridge Tray navigation (LEFT/RIGHT glides smoothly; UP focuses category bar; DOWN jumps +5!) */
-    if (input_repeat(FROG_BTN_LEFT)) {
-        if (g_st.sel > 0) { g_st.sel--; ui_trigger_focus_pulse(); ui_trigger_stage_fade(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-    } else if (input_repeat(FROG_BTN_RIGHT) && g_st.sel + 1 < cnt) {
-        g_st.sel++; ui_trigger_focus_pulse(); ui_trigger_stage_fade(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
-    } else if (input_was_pressed(FROG_BTN_UP)) {
-        g_st.focus_zone = 2; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
-    } else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + 1 < cnt) {
-        g_st.sel += 5;
-        if (g_st.sel >= cnt) g_st.sel = cnt - 1;
-        ui_trigger_stage_fade();
+        vault_refresh();
+        g_st.sel = 0;
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
-    } else if (input_was_pressed(FROG_BTN_SELECT) && cnt > 1) {
+        return;
+    }
+    int next = row;
+    if (input_repeat(FROG_BTN_UP) && row > 0) next--;
+    else if (input_repeat(FROG_BTN_DOWN) && row + 1 < V7_VAULT_CATS) next++;
+    else if (input_was_pressed(FROG_BTN_L1)) next = (row + 2) % 3;
+    else if (input_was_pressed(FROG_BTN_R1)) next = (row + 1) % 3;
+    if (next != row) { vault_focus(next, vault_cursor[next]); return; }
+    if (!n) return;
+    if (input_repeat(FROG_BTN_LEFT) && pos > 0) vault_focus(row, pos - 1);
+    else if (input_repeat(FROG_BTN_RIGHT) && pos + 1 < n) vault_focus(row, pos + 1);
+    else if (input_was_pressed(FROG_BTN_SELECT) && n > 1) {
         g_rng_state = g_rng_state * 1664525u + 1013904223u;
-        int nxt = (int)((g_rng_state >> 8) % (unsigned)cnt);
-        if (nxt == g_st.sel) nxt = (g_st.sel + 1) % cnt;
-        g_st.sel = nxt;
-        ui_trigger_stage_fade();
-        curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds);
-    } else if (input_was_pressed(FROG_BTN_Y) && g_st.sel < cnt) {
-        const V6RadarItem *ri = v6_disc_radar_get(s_rad_list[g_st.sel]);
-        if (ri) act_open_details_tab((int)ri->game_idx, 0);
-    } else if (btn_confirm_pressed() && g_st.sel < cnt) {
-        const V6RadarItem *ri = v6_disc_radar_get(s_rad_list[g_st.sel]);
-        if (ri) attempt_launch_game((int)ri->game_idx);
+        vault_focus(row, (pos + 1 + (int)((g_rng_state >> 8) % (unsigned)(n-1))) % n);
+    } else {
+        int gi = v6_disc_radar_get(vault_items[row][pos])->game_idx;
+        if (input_was_pressed(FROG_BTN_Y)) act_open_details_tab(gi, 0);
+        else if (btn_confirm_pressed()) attempt_launch_game(gi);
     }
 }
 

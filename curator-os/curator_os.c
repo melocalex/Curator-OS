@@ -884,7 +884,7 @@ typedef enum {
     HIT_MUSEUM_ENTITIES,
     HIT_MUSEUM_RADAR,
     HIT_MUSEUM_BRAZIL,
-    HIT_V6_RADAR_TAB,
+    HIT_VAULT_MUSEUM,
     HIT_V6_RADAR_ITEM,
     HIT_V6_RADAR_PLAY,
     HIT_V6_RADAR_DOSSIER,
@@ -2176,9 +2176,10 @@ static void act_activate_home_item(int ri, int col) {
         }
         act_open_details_tab(gi, 0);
     } else if (row->kind == HROW_VAULT_PORTALS && col >= 0 && col < row->count) {
-        if (col == 0)      act_open_radar(0);
-        else if (col == 1) nav_switch_top_tab(2);
-        else               open_mystery_modal();
+        if (col == 0 && v6_disc_radar_count() > 0) act_open_fm_session(0);
+        else if (col == 0) open_mystery_modal();
+        else if (col == 1) act_open_radar(0);
+        else nav_switch_top_tab(2);
     } else if (row->kind == HROW_QUICKPICK && col >= 0 && col < row->count) {
         if (col == 5)      open_mystery_modal();
         else if (col == 6) act_open_voices(0);
@@ -2590,6 +2591,7 @@ static void handle_input(void) {
     }
     if (input_was_pressed(FROG_BTN_X) && g_st.screen != SCR_SEARCH && g_st.screen != SCR_SETTINGS) {
         curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+        if (g_st.screen == SCR_RADAR) { vault_open_museum(); return; }
         g_search_kbd_focus = 1;
         nav_push(SCR_SEARCH, 0);
         return;
@@ -2651,9 +2653,7 @@ static void handle_input(void) {
             if ((row->kind == HROW_HERO || row->kind == HROW_SPOTLIGHT) && row->spotlight_gi >= 0) act_open_details_tab(row->spotlight_gi, 0);
             else if ((row->kind == HROW_GAME_SHELF || row->kind == HROW_JOURNEY_SHELF) && col >= 0 && col < row->count) act_open_details_tab(row->items[col], 0);
             else if (row->kind == HROW_VAULT_PORTALS && col >= 0 && col < row->count) {
-                if (col == 0)      act_open_radar(0);
-                else if (col == 1) nav_switch_top_tab(2);
-                else               open_mystery_modal();
+                act_activate_home_item(g_st.sel, col);
             } else if (row->kind == HROW_QUICKPICK && col >= 0 && col < row->count) {
                 if (col == 5)      open_mystery_modal();
                 else if (col == 6) act_open_voices(0);
@@ -2919,7 +2919,9 @@ static void handle_input(void) {
                 g_journey_active_idx = -1; g_st.sel = 0; g_st.scroll = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return;
             }
             if (g_st.focus_zone == 3) { g_st.focus_zone = 1; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return; }
-            nav_switch_top_tab(0); curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return;
+            if (g_stack_top > 0) nav_pop();
+            else nav_switch_top_tab(0);
+            curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return;
         }
         if (g_st.focus_zone == 2) {
             if (input_was_pressed(FROG_BTN_LEFT) && g_st.sub_tab > 0) { g_st.sub_tab--; g_st.sel = 0; g_st.scroll = 0; g_journey_active_idx = -1; g_list_dirty = 1; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
@@ -3293,6 +3295,8 @@ void retro_init(void) {
     g_article_last_large = g_prefs.text_large;
     g_article_last_font  = g_prefs.font_style;
     g_home_session_seed = (int)(time(NULL) % 10000);
+    g_rng_state ^= (unsigned)time(NULL) ^ (unsigned)clock();
+    g_fm_pool_cnt = g_fm_seen_head = g_fm_seen_cnt = 0;
     memset(g_home_row_sel, 0, sizeof(g_home_row_sel));
     build_series_catalog();
     build_home_feed();
@@ -4060,14 +4064,10 @@ int curator_handle_click(int x, int y) {
                 act_open_radar(0); return 1;
             case HIT_MUSEUM_BRAZIL:
                 act_open_brazil_shelf(0); return 1;
-            case HIT_V6_RADAR_TAB:
-                g_st.sub_tab = h->a % 3; g_st.sel = 0; g_st.scroll = 0; g_st.focus_zone = 1;
-                ui_trigger_stage_fade();
-                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
+            case HIT_VAULT_MUSEUM: vault_open_museum(); return 1;
             case HIT_V6_RADAR_ITEM:
-                g_st.focus_zone = 1; g_st.sel = h->a;
-                ui_trigger_stage_fade();
-                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
+                vault_focus(h->b, h->a);
+                return 1;
             case HIT_V6_RADAR_PLAY:
                 if (h->a >= 0 && h->a < gm_count()) attempt_launch_game(h->a);
                 return 1;
