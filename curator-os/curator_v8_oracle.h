@@ -272,7 +272,9 @@ static int v8_is_compilation_game(int gi) {
     const char *g = gm_genre(gi);
     const char *t = gm_title(gi);
     if (g && (strstr(g, "Compilation") || strstr(g, "compilation"))) return 1;
-    if (t && (strstr(t, " in 1") || strstr(t, " em 1") || strstr(t, "Super Jogos") || strstr(t, "Top Five"))) return 1;
+    if (t && (strstr(t, " in 1") || strstr(t, " em 1") || strstr(t, "Super Jogos") ||
+              strstr(t, "Top Five") || strstr(t, "Double Pack") || strstr(t, "Arcade Legends") ||
+              strstr(t, "Collection") || strstr(t, "Anthology"))) return 1;
     return 0;
 }
 

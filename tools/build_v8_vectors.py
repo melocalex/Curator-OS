@@ -78,10 +78,10 @@ TAG_PATTERNS: list[tuple[int, str, re.Pattern[str], re.Pattern[str]]] = [
     # Moods (strictly semantic — never confuse PT-BR "emocionante" (exciting) with "triste" (sad)!)
     (TAG_MOOD_SAD, "mood_sad",
      re.compile(r"$^"),
-     re.compile(r"\b(melanchol\w*|tragic|tragedy|bittersweet|heartbreak\w*|poignant|somber|sombre|grief|mourn\w*|lonely|loneliness|sorrow\w*|tearjerker|bleak|despair|loss of|doomed|sacrific\w*|melancol\w*|tristeza|tragic\w*|luto|solidao)\b")),
+     re.compile(r"\b(melanchol\w*|tragic|tragedy|bittersweet|heartbreak\w*|poignant|somber|sombre|grief|mourn\w*|lonely|loneliness|sorrow\w*|tearjerker|bleak|despair|loss of|doomed|sacrific\w*|haunting|shatters the world|vengeance|melancol\w*|tristeza|tragic\w*|luto|solidao)\b")),
     (TAG_MOOD_HAPPY, "mood_happy",
      re.compile(r"\b(family|kids|cartoon|party|educational)\b"),
-     re.compile(r"\b(cheerful|whimsical|lighthearted|joyful|joyous|playful|colorful|colourful|sunny|humor\w*|humour|funny|comedy|comic|slapstick|upbeat|cute|alegre|divertido|colorido)\b")),
+     re.compile(r"\b(cheerful|whimsical|lighthearted|joyful|joyous|playful|sunny|humor\w*|humour|funny|comedy|slapstick|upbeat|cute|charming|alegre|divertido)\b")),
     (TAG_MOOD_DARK, "mood_dark",
      re.compile(r"\b(horror|survival horror|gothic)\b"),
      re.compile(r"\b(gothic|horror|haunted|macabre|nightmare|bleak|oppressive|sinister|dread|creepy|vampire|vampires|dracula|zombie|zombies|demon|demons|undead|grim|occult|apocalyp\w*|post-apocalyp\w*|splatter|gore|ghoul|hellish|cursed|dark fantasy|noir|gritty|dystopian|sombrio|terror|assombrado|gotico|maldicao)\b")),
@@ -96,14 +96,14 @@ TAG_PATTERNS: list[tuple[int, str, re.Pattern[str], re.Pattern[str]]] = [
      re.compile(r"\b(rpg|role.?playing|jrpg|arpg|tactical rpg|action rpg)\b"),
      re.compile(r"\b(role-playing|jrpg|turn-based|party members|level up|experience points|magic system|dungeons?|quests?|inventory|equipment|hit points|mana|overworld)\b")),
     (TAG_STYLE_RACING, "style_racing",
-     re.compile(r"\b(rac(ing|er|e)|driv(ing|er)|kart|rally|grand prix|motocross|speedway)\b"),
-     re.compile(r"\b(racing|racer|race track|circuits?|laps?|asphalt|drift\w*|nitro|grand prix|rally|kart|formula|f1|pit stop|finish line|checkered flag|speedster|championship race|corrida)\b")),
+     re.compile(r"\b(rac(ing|er)|driv(ing|er)|kart|rally|grand prix|motocross|speedway)\b"),
+     re.compile(r"\b(racing game|car racing|arcade racer|race track|circuits?|asphalt|drift\w*|grand prix|rally car|kart racing|formula one|f1|pit stop|finish line|checkered flag|speedster|vehicular combat|combat racing|championship race|corrida)\b")),
     (TAG_STYLE_SHOOTER, "style_shooter",
      re.compile(r"\b(shoot(er|ing)?|shoot.?em.?up|shmup|run.?and.?gun|fps|light.?gun|rail shooter|vehicular combat)\b"),
      re.compile(r"\b(gunfire|machine gun|missiles?|lasers?|blaster|cannons?|turret|bullets?|firepower|run-and-gun|shoot-?em-?up|shmup|vehicular combat|armed vehicle|weaponized|blast rivals|sniper|rifle)\b")),
     (TAG_STYLE_BRAWLER, "style_brawler",
      re.compile(r"\b(beat.?em.?up|brawler|belt.?scroller|hack.?and.?slash)\b"),
-     re.compile(r"\b(beat.?em.?up|brawler|brawling|street fight\w*|trading blows|physically attack|attack your rivals|clubs? and chains?|melee combat|hordes? of enemies|waves? of enemies|thugs|street gangs?|belt-scroller|crowd control|whip.+monsters?|slash.+enemies|briga de rua)\b")),
+     re.compile(r"\b(beat.?em.?up|brawler|brawling|street brawl\w*|trading blows|physically attack|attack your rivals|clubs? and chains?|melee combat|hordes? of enemies|waves? of enemies|thugs|street gangs?|belt-scroller|crowd control|whip.+monsters?|terror mask|bashes his way|slash.+enemies|briga de rua)\b")),
     (TAG_STYLE_PLATFORM, "style_platform",
      re.compile(r"\b(platform(er|ing)?|side.?scroller)\b"),
      re.compile(r"\b(platformer|platforming|side-scrolling|run-and-jump|double jump|pitfalls|scrolling levels|plataforma)\b")),
@@ -146,7 +146,8 @@ TAG_PATTERNS: list[tuple[int, str, re.Pattern[str], re.Pattern[str]]] = [
      re.compile(r"\b(unique mechanic|experimental|unusual|inventive|genre-blending|hybrid|unconventional|clever twist|mixing .+ and .+|innovative|mecanica unica)\b")),
 ]
 
-FAMILY_GUARD_RE = re.compile(r"\b(disney|goof troop|goofy|mickey|donald duck|barbie|sesame|smurfs|looney|care bears|winnie|pooh|elmo|dora|rugrats|spongebob|hello kitty|kirby|mario party)\b")
+FAMILY_GUARD_RE = re.compile(r"\b(disney|goof troop|goofy|mickey|donald duck|barbie|sesame|smurfs|looney|care bears|winnie|pooh|elmo|dora|rugrats|spongebob|hello kitty|kirby|mario party|hamtaro|pokemon|yu-gi-oh|digimon|snoopy|peanuts|garfield|toy story|shrek|tom and jerry|flintstones|scooby|pink panther|peppa|barney|my little pony|powerpuff)\b")
+COMPILATION_TITLE_RE = re.compile(r"\b(\d+\s*(in|em)\s*1|double pack|triple pack|arcade legends|collection|anthology|super jogos|top five|classic nes series)\b")
 
 STOPWORDS = {
     "the", "and", "for", "with", "that", "this", "from", "are", "was", "were", "has", "have",
@@ -308,7 +309,7 @@ def main() -> None:
 
         genre_raw = norm_ascii(r.get("genre") or "").lower()
         title_raw = norm_ascii(r.get("title") or "").lower()
-        if "compilation" in genre_raw or "multi" in genre_raw or re.search(r"\b\d+\s*(in|em)\s*1\b", title_raw):
+        if "compilation" in genre_raw or "multi" in genre_raw or COMPILATION_TITLE_RE.search(title_raw):
             is_compilation[gi] = True
 
         play_en = str(d.get("play_en") or "")
@@ -320,36 +321,49 @@ def main() -> None:
         trivia_en = str(d.get("trivia_en") or "")
         story_en = str(r.get("story_en") or "")
 
-        full_body = norm_ascii(" ".join([
-            title_raw, genre_raw, play_en, hook_en, why_en, world_en, audio_en, legacy_en, story_en,
-            str(d.get("play_pt") or ""), str(d.get("hook_pt") or ""),
-        ])).lower()
+        # Strict field separation:
+        #   - Core gameplay styles scan ONLY genre + play_en + hook_en (NEVER audio_en "tracks" or legacy_en comparisons!)
+        #   - Moods scan hook_en + why_en + story_en + world_en + play_en
+        play_only = norm_ascii(" ".join([genre_raw, play_en, hook_en, str(d.get("play_pt") or "")])).lower()
+        mood_body = norm_ascii(" ".join([title_raw, genre_raw, hook_en, why_en, story_en, world_en, play_en, str(d.get("hook_pt") or "")])).lower()
+        full_body = norm_ascii(" ".join([mood_body, audio_en, legacy_en])).lower()
 
-        # Compute 24-bit style_tags from real genre + dossier text + community qualities!
+        # Compute 24-bit style_tags from real genre + separated dossier text + community qualities!
         is_family = bool(FAMILY_GUARD_RE.search(title_raw + " " + genre_raw))
         mask = 0
         for bit, tname, g_re, b_re in TAG_PATTERNS:
             g_hit = bool(g_re.search(genre_raw))
-            b_hits = len(b_re.findall(full_body))
+            is_core_style = (TAG_STYLE_RPG <= bit <= TAG_STYLE_MOTO)
+            is_mood = (TAG_MOOD_SAD <= bit <= TAG_MOOD_BR)
+            target_txt = play_only if is_core_style else (mood_body if is_mood else full_body)
+            b_hits = len(b_re.findall(target_txt))
             if bit in (TAG_MOOD_DARK, TAG_MOOD_SAD) and is_family and not g_hit:
                 continue
-            if g_hit or b_hits >= (1 if bit in (TAG_MOOD_SAD, TAG_MOOD_DARK, TAG_STYLE_MOTO, TAG_STYLE_BRAWLER) else 2) or (
-                bit in (TAG_STYLE_RACING, TAG_STYLE_SHOOTER, TAG_STYLE_RPG, TAG_STYLE_PLATFORM, TAG_STYLE_EXPLORE, TAG_STYLE_FIGHTING, TAG_STYLE_PUZZLE, TAG_STYLE_SPORTS) and b_hits >= 1
-            ):
-                if not g_hit and bit in (TAG_STYLE_RPG, TAG_STYLE_PLATFORM, TAG_STYLE_SPORTS, TAG_STYLE_PUZZLE, TAG_STYLE_FIGHTING) and b_hits < 2:
+            if is_core_style:
+                # Core gameplay styles: direct genre match OR strong unmistakable gameplay description
+                min_hits = 1 if bit in (TAG_STYLE_MOTO, TAG_STYLE_BRAWLER, TAG_STYLE_EXPLORE) else 2
+                if not g_hit and b_hits < min_hits:
                     continue
-                if not g_hit and bit == TAG_STYLE_BRAWLER and ("puzzle" in genre_raw or "fighting" in genre_raw):
+                if not g_hit and bit == TAG_STYLE_BRAWLER and ("puzzle" in genre_raw or "fighting" in genre_raw or "street fighter" in title_raw or "karate" in title_raw or "mortal kombat" in title_raw):
                     continue
-                mask |= (1 << bit)
-                # Inject functional concept into bag so synonyms (e.g. "trading blows" == "beat 'em up") align naturally!
-                w_concept = 5.5 if bit in (TAG_STYLE_RPG, TAG_STYLE_RACING, TAG_STYLE_SHOOTER, TAG_STYLE_BRAWLER,
-                                           TAG_STYLE_PLATFORM, TAG_STYLE_EXPLORE, TAG_STYLE_FIGHTING,
-                                           TAG_STYLE_PUZZLE, TAG_STYLE_SPORTS, TAG_STYLE_MOTO) else 2.2
-                bag[f"fn:{tname}"] += w_concept * (1.2 if g_hit else 0.95)
+                if not g_hit and bit == TAG_STYLE_RACING and ("platform" in genre_raw or "rpg" in genre_raw or "puzzle" in genre_raw or "action-platformer" in genre_raw):
+                    continue
+                if not g_hit and bit == TAG_STYLE_RPG and ("racing" in genre_raw or "sports" in genre_raw or "fighting" in genre_raw or "puzzle" in genre_raw or "platform" in genre_raw):
+                    continue
+            else:
+                min_hits = 1 if bit in (TAG_MOOD_SAD, TAG_MOOD_DARK) else 2
+                if not g_hit and b_hits < min_hits:
+                    continue
+            mask |= (1 << bit)
+            w_concept = 5.5 if is_core_style else 2.2
+            bag[f"fn:{tname}"] += w_concept * (1.2 if g_hit else 0.95)
 
         if gid in br_ids or "tectoy" in full_body or "locadora" in full_body:
             mask |= (1 << TAG_MOOD_BR)
             bag["fn:mood_br"] += 2.0
+        # Dark/horror/gothic games should NOT also be tagged "Happy/Upbeat" unless explicitly family/cartoon!
+        if (mask & (1 << TAG_MOOD_DARK)) and not is_family:
+            mask &= ~(1 << TAG_MOOD_HAPPY)
         if gid in gem_ids:
             mask |= (1 << TAG_VIBE_GEM)
         pl_raw = (r.get("players") or "").strip().lower()
