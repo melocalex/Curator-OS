@@ -1,64 +1,92 @@
-# Curator OS v7.3 — The Living Gaming Museum, Cartridge Shelf & Offline-First RetroAchievements
+# Curator OS v7.4 — The Living Gaming Museum, Console Cursor & Offline-First RetroAchievements
 
 > **Curator OS should make you fall in love with a game before you even press Play.**
 
 **Curator OS** is an offline-first, controller-native (`640×480` RGB565 C99) retro gaming console OS, interactive video game museum, community-driven discovery engine, and **offline-first RetroAchievements platform** built for the **R36HD** handheld (`HiChip HC16xx MIPS32r2`) and paired with **R36HD Studio** on macOS.
 
-Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **full-bleed gameplay photography (`19,211` screenshots · `99.57%` console coverage)**, **unified cartridge-shelf visual craft & controller prompts (`design/estante-de-cartuchos`)**, **bilingual historical dossiers restructured into clean `Story` + `Gameplay` + `Development` + `Sound` + `Legacy` spreads (English & Português do Brasil)**, **5,220 structured community insights**, **464 ranked discoveries (`91` Certified Hidden Gems, `320` Community Discoveries, `198` Forgotten & Curious)**, the **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`90` premier titles across all 9 consoles)**, **official `rcheevos 12.5` RetroAchievements integration (`2,776` hash-verified games on R36HD SD — `98.8%` of all available RA sets, dedicated `Achievements` Library tab, and MIPS32r2 in-game RGB565 pop-up proxy)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **secondary offline Museum Progression** (7 Archivist Ranks, 24 Milestones, 3 Curatorial Missions, and 5 Unlockable Collector Palettes — zero locked games or exhibits).
+Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **full-bleed gameplay photography (`19,211` screenshots · `99.57%` console coverage)**, **one console-style selection cursor, solid action keys & colored controller prompts across every screen**, **bilingual historical dossiers restructured into clean `Story` + `Gameplay` + `Development` + `Sound` + `Legacy` spreads (English & Português do Brasil)**, **5,220 structured community insights**, **464 ranked discoveries (`91` Certified Hidden Gems, `320` Community Discoveries, `198` Forgotten & Curious)**, the **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`90` premier titles across all 9 consoles)**, **official `rcheevos 12.5` RetroAchievements integration (`2,776` hash-verified games on R36HD SD — `98.8%` of all available RA sets, dedicated `Achievements` Library tab, and MIPS32r2 in-game RGB565 pop-up proxy)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **secondary offline Museum Progression** (7 Archivist Ranks, 24 Milestones, 3 Curatorial Missions, and 5 Unlockable Collector Palettes — zero locked games or exhibits).
 
 All public statistics below are synchronized from [`curator-data/discovery_manifest.json`](curator-data/discovery_manifest.json) and [`curator-data/ra_compatibility_report.json`](curator-data/ra_compatibility_report.json).
 
 ---
 
-## Visual Tour — Real Native `640×480` Output (Curator OS v7.2)
+## Visual Tour — Real Native `640×480` Output (Curator OS v7.4)
 
-Every screenshot below was captured directly from the compiled C99 frontend (`640×480` RGB565 — zero desktop mockups):
+Every screenshot below was captured directly from the compiled C99 frontend (`640×480` RGB565 — zero desktop mockups), here from the v7.4 macOS build:
 
 ### Home, Discovery Vault & First-Run Language Picker
 
 | First-Run Language Picker | Home — Play, Discover & Living Museum |
 |---|---|
-| ![First-Run Language Picker](docs/screenshots/v61_00_first_run_language.png) | ![Curator OS v7.2 Home](docs/screenshots/v72_final/01_home.png) |
+| ![First-Run Language Picker](docs/screenshots/v74/00_first_run_language.png) | ![Curator OS v7.4 Home](docs/screenshots/v74/01_home.png) |
 
-| Discovery Vault — Tactile Cartridge Vitrine (448 Games) | Discovery Vault — Community & Curious Shelves |
+| Discovery Vault — Tactile Cartridge Vitrine (464 Games) | Discovery Vault — Community & Curious Shelves |
 |---|---|
-| ![Discovery Vault](docs/screenshots/v72_final/02_discovery_vault.png) | ![Discovery Vault Community](docs/screenshots/v7_after/14_vault_community.png) |
+| ![Discovery Vault](docs/screenshots/v74/02_discovery_vault.png) | ![Discovery Vault Community](docs/screenshots/v74/02b_vault_community.png) |
 
 ### Forgotten Masterpiece — 5-Stage Guided Discovery Session (`90` Titles Across All 9 Consoles)
 
 | Stage 1 — Invitation (`START · Masterpiece`) | Stage 1 — How Curator Chooses (Transparent Criteria) |
 |---|---|
-| ![Forgotten Masterpiece Invitation](docs/screenshots/v72_final/03_fm_invitation.png) | ![How Curator Chooses](docs/screenshots/v72_final/03b_fm_how_curator_chooses.png) |
+| ![Forgotten Masterpiece Invitation](docs/screenshots/v74/03_fm_invitation.png) | ![How Curator Chooses](docs/screenshots/v74/03b_fm_how_curator_chooses.png) |
 
 | Stage 2 — The Reveal (EN) | Stage 2 — The Reveal (PT-BR Live Switch) |
 |---|---|
-| ![Forgotten Masterpiece Reveal EN](docs/screenshots/v72_final/04_fm_reveal.png) | ![Forgotten Masterpiece Reveal PT-BR](docs/screenshots/v72_final/04b_fm_reveal_ptbr.png) |
+| ![Forgotten Masterpiece Reveal EN](docs/screenshots/v74/04_fm_reveal.png) | ![Forgotten Masterpiece Reveal PT-BR](docs/screenshots/v74/04b_fm_reveal_ptbr.png) |
 
 | Stage 3 — Why It Matters (Magazine Spread) | Stage 4 — Verified Museum Connections (`B` Restores Session) |
 |---|---|
-| ![Why It Matters](docs/screenshots/v72_final/05_fm_why_it_matters.png) | ![Museum Connections](docs/screenshots/v72_final/06_fm_museum_connections.png) |
+| ![Why It Matters](docs/screenshots/v74/05_fm_why_it_matters.png) | ![Museum Connections](docs/screenshots/v74/06_fm_museum_connections.png) |
 
 | Stage 5 — Play Now, Save to Shelf (`R2`) or Keep Exploring | Mystery Cartridge — Progressive Clues & Reveal |
 |---|---|
-| ![Play or Continue Exploring](docs/screenshots/v72_final/12_fm_stage5_play_and_shelf.png) | ![Mystery Revealed](docs/screenshots/v7_after/16_mystery_revealed.png) |
+| ![Play or Continue Exploring](docs/screenshots/v74/12_fm_stage5_play_and_shelf.png) | ![Mystery Revealed](docs/screenshots/v74/16_mystery_revealed.png) |
 
 ### Living Museum, Game Details, Magazine, Voz do Sofá & Passport
 
-| Living Museum — Grand Hall & 5 Exhibition Wings | Game Details — Artwork-First Dossier & Why People Love It |
+| Living Museum — Archive & 5 Exhibition Wings | Game Details — Artwork-First Dossier & Why People Love It |
 |---|---|
-| ![Museum Grand Hall](docs/screenshots/v72_final/07_museum_grand_hall.png) | ![Game Details](docs/screenshots/v72_final/08_game_details.png) |
+| ![Museum Archive](docs/screenshots/v74/07_museum_grand_hall.png) | ![Game Details](docs/screenshots/v74/08_game_details.png) |
 
-| Curator Magazine — Cover Stage & 30 Bilingual Essays | Voz do Sofá — 720 Player Memories & Dev Stories |
+| Curator Magazine — Essay Preview & 30 Bilingual Essays | Voz do Sofá — Player Memories & Dev Stories |
 |---|---|
-| ![Curator Magazine](docs/screenshots/v72_final/09_magazine.png) | ![Voz do Sofa](docs/screenshots/v72_final/10_voz_do_sofa.png) |
+| ![Curator Magazine](docs/screenshots/v74/09_magazine.png) | ![Voz do Sofa](docs/screenshots/v74/10_voz_do_sofa.png) |
 
 | Brazilian Memory Vault — 74 Verified Classics | Creators & Studios Hall (90/96 Baked Logos & Portraits) |
 |---|---|
-| ![Brazilian Memory Vault](docs/screenshots/v7_after/13_brazil_shelf.png) | ![Studios Hall](docs/screenshots/v7_after/11_studio_hall.png) |
+| ![Brazilian Memory Vault](docs/screenshots/v74/13_brazil_shelf.png) | ![Studios Hall](docs/screenshots/v74/11_studio_hall.png) |
 
-| Gaming Passport, Milestones & Curatorial Missions | Collector Themes — Famicom Crimson & TecToy Brazil |
+| Gaming Passport, Milestones & Curatorial Missions | Collector Themes — TecToy Brazil Edition |
 |---|---|
-| ![Passport and Milestones](docs/screenshots/v72_final/11_passport_milestones.png) | ![TecToy Brazil Theme](docs/screenshots/v7_after/21_theme_tectoy_brazil.png) |
+| ![Passport and Milestones](docs/screenshots/v74/11b_passport_milestones.png) | ![TecToy Brazil Theme](docs/screenshots/v74/21_theme_tectoy_brazil.png) |
+
+---
+
+## What's New in v7.4 — Console Cursor & Keys, Night Legibility, No Repeated Information + Performance
+
+- **One selection cursor everywhere:** the stepped corner brackets, the `▶` menu triangle and the gold bracket frames around covers are replaced by a single rounded ring floating just outside the focused item (cyan in High Contrast). It is painted after the screen, so neighbouring items never cut through it, and snaps in over 4 frames when focus jumps (off under *Reduce Motion*).
+- **Real buttons again:** Play, Favorite, *Learn the story*, modal actions, the console toolbar (`L2 · A-Z`, Filter, Sort, `SEL` view) and the Museum wing portals are solid keys instead of floating text.
+- **Night mode legibility:** night surfaces are spaced further apart so cards, tiles and keys no longer melt into the background (worst case on raised surfaces: text `10.7:1`, secondary text `6.5:1`).
+- **Aligned grids:** Archive and Home shelves put every game on the same tile with the same title size; the Archive double selector is gone.
+- **No repeated information:** the Home pick strip no longer repeats the featured title, the Magazine preview shows the teaser while the rows carry title/category/era, and Spotlight no longer shows the same screenshot twice.
+- **No wasted rows:** lists stopped dropping their last visible row (e.g. Creator pages show 4 games instead of 3).
+- **Performance (verified in the macOS build; R36HD timings not yet measured):** division-free full-bleed backdrop loop, packed RGB565 blending, large modals no longer render the hidden screen behind them, table-driven CRC32, binary-search game id lookup, 30 Hz redraw for animated screens only while they move, USB mirror copy only while the bridge runs.
+
+| v7.3 — Archive (Night) | v7.4 — Archive (Night) |
+|---|---|
+| ![v7.3 Archive](docs/screenshots/v74/before_v73_archive.png) | ![v7.4 Archive](docs/screenshots/v74/after_v74_archive.png) |
+
+| v7.3 — Magazine (Night) | v7.4 — Magazine (Night) |
+|---|---|
+| ![v7.3 Magazine](docs/screenshots/v74/before_v73_exhibitions.png) | ![v7.4 Magazine](docs/screenshots/v74/after_v74_exhibitions.png) |
+
+| v7.3 — Creator Page (3 of 28 games visible) | v7.4 — Creator Page (4 of 28 games visible) |
+|---|---|
+| ![v7.3 Creator](docs/screenshots/v74/before_v73_creator.png) | ![v7.4 Creator](docs/screenshots/v74/after_v74_creator.png) |
+
+| Day Theme — Archive (v7.4) |
+|---|
+| ![v7.4 Archive Day](docs/screenshots/v74/22_archive_day.png) |
 
 ---
 
