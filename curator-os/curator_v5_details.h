@@ -387,26 +387,46 @@ static void render_details(const CuratorPalette *P) {
             cy += draw_role_wrapped(g_fb, 20, cy, content_w, 0, hk, P->text, TYPE_BODY, clip_y0, clip_y1);
             cy += 10;
         }
-        /* RetroAchievements Native Compatibility & Synced Progress Card (strictly honest, offline-first!) */
+        /* RetroAchievements Native Progress Bar (clean player-facing 1-liner; tech core details live in Mais!) */
         if (g_prefs.ra_enabled) {
             const RaIndexRec *ra_r = ra_lookup_game(gi);
             if (ra_r && ra_r->ra_game_id > 0) {
                 int pt_ra = (g_prefs.language == LANG_PT);
                 int act_ptbr = gm_use_ptbr(gi);
-                char ra_t[120], ra_s[160];
-                ra_format_game_summary(gi, pt_ra, act_ptbr, ra_t, sizeof(ra_t), ra_s, sizeof(ra_s));
                 int verified = (ra_r->flags & RA_FLAG_VERIFIED_ROM_SET) != 0;
-                int ch_ra = 52;
+                int ptbr_warn = (verified && act_ptbr && !(ra_r->flags & RA_FLAG_PTBR_HASH_SET) && (ra_r->flags & RA_FLAG_ORIG_HASH_SET));
+                int unl = ra_user_unlocked_count(ra_r->ra_game_id);
+                char ra_t[120], ra_warn[128] = "";
+                if (verified) {
+                    if (unl >= 0)
+                        snprintf(ra_t, sizeof(ra_t), pt_ra ? "Conquistas · %d/%u (%u pts)" : "Achievements · %d/%u (%u pts)",
+                                 unl, (unsigned)ra_r->num_achievements, (unsigned)ra_r->points);
+                    else
+                        snprintf(ra_t, sizeof(ra_t), pt_ra ? "Conquistas · %u (%u pts)" : "Achievements · %u (%u pts)",
+                                 (unsigned)ra_r->num_achievements, (unsigned)ra_r->points);
+                    if (ptbr_warn)
+                        snprintf(ra_warn, sizeof(ra_warn), "%s",
+                                 pt_ra ? "Tradução PT-BR sem RA · aperte SEL para usar a Original"
+                                       : "PT-BR translation has no RA · press SEL to switch to Original");
+                } else {
+                    snprintf(ra_t, sizeof(ra_t), pt_ra ? "Conquistas · %u (%u pts)" : "Achievements · %u (%u pts)",
+                             (unsigned)ra_r->num_achievements, (unsigned)ra_r->points);
+                    snprintf(ra_warn, sizeof(ra_warn), "%s",
+                             pt_ra ? "Esta revisão de ROM não corresponde ao set oficial"
+                                   : "This ROM revision does not match the official RA set");
+                }
+                int ch_ra = ra_warn[0] ? 50 : 34;
                 if (cy + ch_ra > clip_y0 && cy < clip_y1) {
-                    uint16_t acc_c = verified ? P->positive : P->warning;
+                    uint16_t acc_c = (verified && !ptbr_warn) ? P->positive : P->warning;
                     fill_rounded(g_fb, 20, cy, content_w, ch_ra, 8, P->surface, 255);
                     fill_rounded(g_fb, 20, cy, 4, ch_ra, 2, acc_c, 255);
                     stroke_rounded(g_fb, 20, cy, content_w, ch_ra, 8, 1, P->separator);
-                    draw_role_text(g_fb, 32, cy + 7, content_w - 140, ra_t, acc_c, TYPE_BADGE);
                     const char *ra_cta = pt_ra ? "SEL: Ver lista >" : "SEL: View list >";
                     int ctaw = typo_measure(TYPE_BADGE, ra_cta);
-                    draw_role_text(g_fb, 20 + content_w - 12 - ctaw, cy + 7, ctaw + 4, ra_cta, P->accent, TYPE_BADGE);
-                    draw_role_text(g_fb, 32, cy + 27, content_w - 20, ra_s, P->text2, TYPE_META);
+                    draw_role_text(g_fb, 32, cy + 9, content_w - ctaw - 34, ra_t, acc_c, TYPE_BADGE);
+                    draw_role_text(g_fb, 20 + content_w - 12 - ctaw, cy + 9, ctaw + 4, ra_cta, P->accent, TYPE_BADGE);
+                    if (ra_warn[0])
+                        draw_role_text(g_fb, 32, cy + 28, content_w - 20, ra_warn, P->text2, TYPE_META);
                     hit_add(20, cy, content_w, ch_ra, HIT_DET_RA_CARD, gi, 0);
                 }
                 cy += ch_ra + 10;

@@ -622,12 +622,12 @@ static void render_museum(const CuratorPalette *P) {
         {
             int chrono_foc = (g_st.focus_zone == 3);
             const char *clbl = T(STR_PLAY_CHRONOLOGICALLY);
-            int cw = typo_measure(TYPE_BADGE, clbl) + 22;
+            int cw = typo_measure(TYPE_BADGE, clbl) + 34;
             fill_rounded(g_fb, 16, run_y, cw, 24, 6, chrono_foc ? P->accent : P->raised, 255);
             if (chrono_foc) draw_focus_ring(g_fb, P, 16, run_y, cw, 24, 6, 0);
             else            stroke_rounded(g_fb, 16, run_y, cw, 24, 6, 1, P->border);
             icon_play(g_fb, 24, run_y + 6, chrono_foc ? P->on_accent : P->accent);
-            draw_role_text(g_fb, 38, run_y + 5, cw - 24, clbl, chrono_foc ? P->on_accent : P->text, TYPE_BADGE);
+            draw_role_text(g_fb, 38, run_y + 5, cw - 26, clbl, chrono_foc ? P->on_accent : P->text, TYPE_BADGE);
             hit_add(16, run_y, cw, 24, HIT_TL_PLAY_CHRONO, 0, 0);
 
             int played_yrs = 0, real_yrs = 0;

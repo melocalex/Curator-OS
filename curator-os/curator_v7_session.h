@@ -412,14 +412,28 @@ static void render_fm_session(const CuratorPalette *P) {
         /* ================================================================
          * STAGE 1 — INVITATION ("FORGOTTEN MASTERPIECE")
          * ================================================================ */
-        /* Printed sleeve at left, game art and box at right. */
+        /* Printed sleeve at left, sealed mystery cartridge at right (never spoil the cover before Stage 2!). */
         const int split = 394;
         fill_rect(g_fb, 0, body_y, split, body_h, P->canvas);
-        if (!draw_game_stage_backdrop(g_fb, P, gi, split, body_y, C_W - split, body_h, 0))
-            draw_atmos_stage(g_fb, P, split, body_y, C_W - split, body_h, pacc);
+        draw_atmos_stage(g_fb, P, split, body_y, C_W - split, body_h, pacc);
         int pw = 158, ph = 202, px = split + (C_W - split - pw)/2, py = body_y + 68;
-        fill_rect(g_fb, px - 4, py - 4, pw + 8, ph + 8, P->surface);
-        draw_game_cover(g_fb, P, gi, RES_VAR_CARD, px, py, pw, ph, 0);
+        fill_rounded(g_fb, px, py, pw, ph, 10, P->surface, 240);
+        stroke_rounded(g_fb, px, py, pw, ph, 10, 2, P->focus);
+        /* Cartridge grip ridges at top */
+        for (int g = 0; g < 3; g++) fill_rect(g_fb, px + 26, py + 12 + g * 5, pw - 52, 2, P->separator);
+        /* Sealed label plate */
+        fill_rounded(g_fb, px + 16, py + 38, pw - 32, ph - 66, 7, P->raised, 255);
+        stroke_rounded(g_fb, px + 16, py + 38, pw - 32, ph - 66, 7, 1, P->border);
+        {
+            int qw = typo_measure(TYPE_HERO_TITLE, "?");
+            draw_role_text(g_fb, px + (pw - qw) / 2, py + 64, qw + 4, "?", P->focus, TYPE_HERO_TITLE);
+            const char *sl = pt ? "CARTUCHO SELADO" : "SEALED CARTRIDGE";
+            int slw = typo_measure(TYPE_BADGE, sl);
+            draw_role_text(g_fb, px + (pw - slw) / 2, py + 124, slw + 4, sl, P->text2, TYPE_BADGE);
+            const char *sp = db_platform_name(gm_plat_id(gi));
+            int spw = typo_measure(TYPE_META, sp);
+            draw_role_text(g_fb, px + (pw - spw) / 2, py + 144, pw - 40, sp, P->accent, TYPE_META);
+        }
         fill_rect(g_fb, 0, C_H - 106, C_W, 74, P->surface);
         int lx = 24, lw = split - 2 * lx;
         char kbuf[80];

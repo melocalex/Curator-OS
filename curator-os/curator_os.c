@@ -1392,7 +1392,7 @@ static void render_console_browser(const CuratorPalette *P) {
             ty += (th > 0 ? th + 2 : 21);
             draw_role_text(g_fb, prev_x + 10, ty, prev_w - 20, mline, P->text2, TYPE_META);
             ty += 20;
-            if (hk[0]) draw_role_wrapped(g_fb, prev_x + 10, ty, prev_w - 20, 4, hk, P->text2, TYPE_BADGE, ty, cy0 + ch - 22);
+            if (hk[0]) draw_role_wrapped_clean(g_fb, prev_x + 10, ty, prev_w - 20, 4, hk, P->text2, TYPE_BADGE, ty, cy0 + ch - 22);
         } else if (pst == RES_ST_PENDING) {
             int art_h = (ptier > 0) ? 148 : 170;
             fill_rounded(g_fb, prev_x + 10, art_y, prev_w - 20, art_h, 8, P->raised, 255);
@@ -3672,11 +3672,11 @@ static void render_attract_mode(const CuratorPalette *P) {
             const char *hk = (pt && d->hook_pt_off) ? c3_dstr(d, d->hook_pt_off) : c3_dstr(d, d->hook_en_off);
             const char *tr = (pt && d->trivia_pt_off) ? c3_dstr(d, d->trivia_pt_off) : c3_dstr(d, d->trivia_en_off);
             if (hk[0]) {
-                ty += draw_role_wrapped(g_fb, tx, ty, tw, 4, hk, c_fg, TYPE_BODY, ty - 2, 266);
+                ty += draw_role_wrapped_clean(g_fb, tx, ty, tw, 4, hk, c_fg, TYPE_BODY, ty - 2, 266);
                 ty += 6;
             }
             if (tr[0] && ty + 22 < 268) {
-                draw_role_wrapped(g_fb, tx, ty, tw, 2, tr, c_fg2, TYPE_META, ty - 2, 268);
+                draw_role_wrapped_clean(g_fb, tx, ty, tw, 2, tr, c_fg2, TYPE_META, ty - 2, 268);
             }
         }
 
@@ -3714,7 +3714,7 @@ static void render_attract_mode(const CuratorPalette *P) {
         snprintf(ex_eye, sizeof(ex_eye), "%s  ·  %s", pt ? "EXPOSIÇÃO DO MUSEU" : "MUSEUM EXHIBITION", c3_str(ex->era_str));
         draw_role_text(g_fb, 40, 346, C_W - 80, ex_eye, c_acc, TYPE_BADGE);
         draw_role_text(g_fb, 40, 364, C_W - 80, et, c_fg, TYPE_ACTION);
-        draw_role_wrapped(g_fb, 40, 386, C_W - 80, 2, eh, c_fg2, TYPE_META, 382, 430);
+        draw_role_wrapped_clean(g_fb, 40, 386, C_W - 80, 2, eh, c_fg2, TYPE_META, 382, 430);
         hit_add(24, 338, C_W - 48, 96, HIT_ATTRACT_EXHIBIT, (int)ei, 0);
     }
 
