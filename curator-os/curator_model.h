@@ -212,22 +212,35 @@ static void gm_art_path(int gi, uint8_t variant, char *out, size_t sz) {
     }
 }
 
+/* Language-aware ROM edition selector:
+ *   - LANG_PT: defaults to PT-BR translation when available; per-game Version Explorer toggle overrides to Original.
+ *   - LANG_EN: defaults to Original (English/World) ROM when available; falls back to PT-BR only on Brazil-only
+ *              exclusives (no orig_path); per-game Version Explorer toggle overrides to PT-BR. */
+static inline int gm_use_ptbr(int gi) {
+    if (!gm_has_ptbr(gi)) return 0;
+    int default_pt = (g_prefs.language == LANG_PT) ? 1 : 0;
+    return gm_prefer_orig(gi) ? !default_pt : default_pt;
+}
+
 /* Active ROM path & edition label (from lazy dossier) */
 static const char *gm_active_rom_path(int gi, const Cdb3Dossier *d) {
     if (!d || !gm_avail(gi)) return "";
     const char *pt = c3_dstr(d, d->ptbr_path_off);
     const char *og = c3_dstr(d, d->orig_path_off);
-    if (gm_has_ptbr(gi) && !gm_prefer_orig(gi) && pt[0]) return pt;
+    if (gm_use_ptbr(gi) && pt[0]) return pt;
     return og[0] ? og : pt;
 }
 static const char *gm_active_edition(int gi, const Cdb3Dossier *d) {
     if (d) {
-        const char *pt = c3_dstr(d, d->ed_ptbr_off);
-        const char *og = c3_dstr(d, d->ed_orig_off);
-        if (gm_has_ptbr(gi) && !gm_prefer_orig(gi) && pt[0]) return pt;
-        if (og[0]) return og;
+        const char *pt   = c3_dstr(d, d->ed_ptbr_off);
+        const char *og   = c3_dstr(d, d->ed_orig_off);
+        const char *pt_p = c3_dstr(d, d->ptbr_path_off);
+        const char *og_p = c3_dstr(d, d->orig_path_off);
+        if (gm_use_ptbr(gi) && pt_p[0]) return pt[0] ? pt : "Português (Brasil)";
+        if (og_p[0]) return og[0] ? og : "Original";
+        if (pt_p[0]) return pt[0] ? pt : "Português (Brasil)";
     }
-    return (gm_has_ptbr(gi) && !gm_prefer_orig(gi)) ? "Português (Brasil)" : "Original";
+    return gm_use_ptbr(gi) ? "Português (Brasil)" : "Original";
 }
 
 /* Accent-folding ASCII helper for forgiving search */

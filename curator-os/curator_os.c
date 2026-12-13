@@ -779,7 +779,7 @@ static void attempt_launch_game(int gi) {
 
     clog_write("PLAY", "LAUNCH id=%s title=\"%s\" plat=%s ed=%s core=%s (%ldKB) rom=%s (%ldKB)",
                gm_id(gi), gm_title(gi), pi->id,
-               (gm_has_ptbr(gi) && !gm_prefer_orig(gi)) ? "PT-BR" : "ORIG",
+               gm_use_ptbr(gi) ? "PT-BR" : "ORIG",
                is_port ? "standalone" : eff_core_so, (long)(st_core.st_size / 1024),
                rom_mnt, (long)(st_rom.st_size / 1024));
 
@@ -3423,7 +3423,7 @@ static void render_attract_mode(const CuratorPalette *P) {
         stroke_rounded(g_fb, 24, 46, 210, 276, 12, 1, pacc);
         int drew_hd = 0;
         if (d) {
-            const char *hd_cov = (gm_has_ptbr(gi) && !gm_prefer_orig(gi) && d->ptbr_cov_off)
+            const char *hd_cov = (gm_use_ptbr(gi) && d->ptbr_cov_off)
                                ? c3_dstr(d, d->ptbr_cov_off) : c3_dstr(d, d->orig_cov_off);
             if (!hd_cov[0] && d->orig_cov_off) hd_cov = c3_dstr(d, d->orig_cov_off);
             if (hd_cov[0]) {
@@ -4281,6 +4281,14 @@ int curator_qa_mystery_game(void)          { return g_surprise_game_idx; }
 void curator_qa_open_lang_welcome(int sel) { g_redraw_frames = REDRAW_SETTLE_FRAMES; g_lang_welcome_sel = sel ? 1 : 0; g_lang_welcome_open = 1; }
 int curator_qa_lang_welcome_open(void)     { return g_lang_welcome_open; }
 int curator_qa_get_language(void)          { return g_prefs.language; }
+int curator_qa_active_rom(int gi, char *out, int out_sz) {
+    if (!out || out_sz <= 0) return 0;
+    out[0] = '\0';
+    if (gi < 0 || gi >= gm_count()) return 0;
+    const Cdb3Dossier *d = cdb3_get_dossier(gi);
+    const char *p = gm_active_rom_path(gi, d);
+    return snprintf(out, (size_t)out_sz, "%s", p ? p : "");
+}
 
 /* Writes a clean JSON memory breakdown + OS RSS (macOS & Linux VmRSS/VmHWM) + frame timing into `out`! */
 int curator_qa_mem_report(char *out, int out_sz) {

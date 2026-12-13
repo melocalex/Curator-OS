@@ -713,9 +713,11 @@ static void render_version_explorer_modal(const CuratorPalette *P) {
 
         char bot[128];
         if (r == 0) {
+            int has_both = (d && d->orig_path_off && d->ptbr_path_off &&
+                            c3_dstr(d, d->orig_path_off)[0] && c3_dstr(d, d->ptbr_path_off)[0]);
             snprintf(bot, sizeof(bot), "%s%s%s",
                      gm_active_edition(gi, d),
-                     gm_has_ptbr(gi) ? (pt ? "  (←/→ Trocar Original / PT-BR)" : "  (←/→ Switch Orig / PT-BR)") : "",
+                     has_both ? (pt ? "  (←/→ Trocar Original / PT-BR)" : "  (←/→ Switch Orig / PT-BR)") : "",
                      gm_has_savestate(gi) ? (pt ? " · Save pronto" : " · Save ready") : "");
         } else {
             const Cdb3Relation *rel = d ? cdb3_get_port_relation_rec(d, r - 1) : NULL;
