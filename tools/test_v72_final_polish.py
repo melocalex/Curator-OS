@@ -242,6 +242,20 @@ def main() -> int:
     lib.curator_qa_goto(SCR_MUSEUM, 0, 0, 0)
     snap("07_museum_grand_hall.png")
 
+    press(BTN_UP)
+    archive_route = []
+    for wing in range(5):
+        if wing:
+            press(BTN_RIGHT)
+        press(BTN_A)
+        destination = (lib.curator_qa_screen(), lib.curator_qa_subtab())
+        press(BTN_B)
+        archive_route.append((destination, lib.curator_qa_screen(), lib.curator_qa_focus_zone()))
+    # Sound opens a modal over the archive. B must dismiss it and retain wing focus.
+    expected = [(11, 0), (11, 1), (10, 0), (14, 0), (SCR_MUSEUM, 0)]
+    check("Archive wings open by D-pad and restore the selected wing",
+          archive_route == [(dest, SCR_MUSEUM, 4) for dest in expected], str(archive_route))
+
     lib.curator_qa_goto(SCR_DETAILS, id_to_idx["sega_arcus_odyssey"], 0, 0)
     snap("08_game_details.png")
 

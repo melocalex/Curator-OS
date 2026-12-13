@@ -402,12 +402,7 @@ static void render_voices(const CuratorPalette *P) {
         int bw = typo_measure(TYPE_ACTION, lbl) + 14;
         int act = (tab == i);
         int foc = (g_st.focus_zone == 2 && tab == i);
-        if (act) {
-            fill_rounded(g_fb, tx, 36, bw, 25, 7, P->raised, 255);
-            fill_rounded(g_fb, tx + 6, 62, bw - 12, 3, 1, P->accent, 255);
-        }
-        if (foc) draw_focus_frame(g_fb, P, tx, 36, bw, 25, 7, 0);
-        draw_role_text(g_fb, tx + 7, 40, bw - 10, lbl, act ? P->text : P->text2, TYPE_ACTION);
+        draw_index_tab(g_fb, P, tx, 35, bw, 29, lbl, act, foc);
         hit_add(tx, 33, bw, 32, HIT_V6_VOICE_TAB, i, 0);
         tx += bw + 6;
     }
@@ -577,12 +572,7 @@ static void render_entities(const CuratorPalette *P) {
         int bw = typo_measure(TYPE_ACTION, tlbl[i]) + 20;
         int act = (tab == i);
         int foc = (g_st.focus_zone == 2 && tab == i);
-        if (act) {
-            fill_rounded(g_fb, tx, 36, bw, 25, 7, P->raised, 255);
-            fill_rounded(g_fb, tx + 6, 62, bw - 12, 3, 1, P->accent, 255);
-        }
-        if (foc) draw_focus_frame(g_fb, P, tx, 36, bw, 25, 7, 0);
-        draw_role_text(g_fb, tx + 10, 40, bw - 12, tlbl[i], act ? P->text : P->text2, TYPE_ACTION);
+        draw_index_tab(g_fb, P, tx, 35, bw, 29, tlbl[i], act, foc);
         hit_add(tx, 33, bw, 32, HIT_V6_ENT_TAB, i, 0);
         tx += bw + 10;
     }

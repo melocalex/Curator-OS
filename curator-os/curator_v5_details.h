@@ -283,12 +283,7 @@ static void render_details(const CuratorPalette *P) {
         int bw = typo_measure(TYPE_ACTION, tab_lbls[i]) + 8;
         int act = (g_st.sub_tab == i);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
-        if (foc) {
-            fill_rounded(g_fb, tx - 4, ty + 3, bw + 8, 24, 6, P->raised, 255);
-            stroke_rounded(g_fb, tx - 4, ty + 3, bw + 8, 24, 6, 2, P->focus);
-        }
-        draw_role_text(g_fb, tx + 4, ty + 6, bw, tab_lbls[i], act ? P->text : P->text2, TYPE_ACTION);
-        if (act) fill_rounded(g_fb, tx + 2, ty + 28, bw - 4, 3, 1, P->accent, 255);
+        draw_index_tab(g_fb, P, tx - 4, ty + 2, bw + 10, 29, tab_lbls[i], act, foc);
         hit_add(tx - 4, ty, bw + 10, 32, HIT_DET_TAB, i, 0);
         tx += bw + 12;
     }

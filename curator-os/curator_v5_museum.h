@@ -377,12 +377,7 @@ static void render_museum(const CuratorPalette *P) {
         int tw = typo_measure(TYPE_ACTION, mtab_buf[i]) + 18;
         int act = (g_st.sub_tab == i);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
-        if (act) {
-            fill_rounded(g_fb, tx, ty, tw, 27, 7, P->raised, 255);
-            fill_rounded(g_fb, tx + 6, 73, tw - 12, 3, 1, P->accent, 255);
-        }
-        if (foc) draw_focus_frame(g_fb, P, tx, ty, tw, 27, 7, 0);
-        draw_role_text(g_fb, tx + 9, ty + 4, tw - 12, mtab_buf[i], act ? P->text : P->text2, TYPE_ACTION);
+        draw_index_tab(g_fb, P, tx, ty, tw, 28, mtab_buf[i], act, foc);
         hit_add(tx, 39, tw, 37, HIT_MUSEUM_SUBTAB, i, 0);
         tx += tw + 8;
     }
@@ -412,24 +407,16 @@ static void render_museum(const CuratorPalette *P) {
         /* Living Museum Wing Portals Strip (y = 82..106): Immediate sense of place across all wings! */
         {
             int wy = body_y - 2, wx = 16;
-            struct { const char *pt; const char *en; int hit; int arg; uint16_t col; } m_wings[5] = {
-                { "Criadores",  "Creators",    HIT_MUSEUM_ENTITIES, 0, P->warning },
-                { "Estúdios",   "Studios",     HIT_MUSEUM_ENTITIES, 1, P->accent },
-                { "Vozes",      "Voices",      HIT_MUSEUM_VOICES,   0, P->positive },
-                { "Brasil",     "Brazil",      HIT_MUSEUM_BRAZIL,   0, P->positive },
-                { "Som",        "Sound",       HIT_MUSEUM_SOUND,    1, P->accent },
-            };
+            const char *names_pt[] = { "Criadores", "Estúdios", "Vozes", "Brasil", "Som" };
+            const char *names_en[] = { "Creators", "Studios", "Voices", "Brazil", "Sound" };
             int gap_w = 6;
             int pw = (C_W - 32 - gap_w * 4) / 5;
             for (int w = 0; w < 5; w++) {
                 int x = wx + w * (pw + gap_w);
-                fill_rounded(g_fb, x, wy, pw, 24, 6, P->surface, 255);
-                fill_rounded(g_fb, x, wy + 3, 3, 18, 1, m_wings[w].col, 255);
-                stroke_rounded(g_fb, x, wy, pw, 24, 6, 1, P->separator);
-                const char *wl = pt ? m_wings[w].pt : m_wings[w].en;
-                int lw = typo_measure(TYPE_BADGE, wl);
-                draw_role_text(g_fb, x + (pw - lw) / 2 + 2, wy + 4, pw - 10, wl, P->text, TYPE_BADGE);
-                hit_add(x, wy, pw, 24, m_wings[w].hit, m_wings[w].arg, 0);
+                int focused = g_st.focus_zone == 4 && g_st.museum_wing == w;
+                draw_secondary_btn(g_fb, P, x, wy, pw, 24,
+                                   pt ? names_pt[w] : names_en[w], focused, 0);
+                hit_add(x, wy, pw, 24, HIT_MUSEUM_WING, w, 0);
             }
         }
 
@@ -1210,8 +1197,14 @@ static void render_museum(const CuratorPalette *P) {
         fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
         int pill_x = draw_random_discover_pill(P, fy, 0);
         int fx = 12;
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), g_st.sub_tab == 3 ? (g_prefs.language == LANG_PT ? "Ler" : "Read") : T(STR_CONFIRM));
-        if (g_st.sub_tab == 0) {
+        int wing_focus = g_st.sub_tab == 0 && g_st.focus_zone == 4;
+        int pt = g_prefs.language == LANG_PT;
+        const char *action = wing_focus ? (pt ? "Entrar" : "Enter")
+                           : g_st.sub_tab == 3 ? (pt ? "Ler" : "Read") : T(STR_CONFIRM);
+        fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), action);
+        if (wing_focus) {
+            fx = draw_action_hint(g_fb, P, fx, fy + 7, "D-Pad", pt ? "Escolher ala" : "Choose wing");
+        } else if (g_st.sub_tab == 0) {
             if (fx + 76 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", "Console");
             if (fx + 56 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", "A-Z");
             if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));

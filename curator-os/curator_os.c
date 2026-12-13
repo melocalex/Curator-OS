@@ -183,6 +183,7 @@ typedef struct {
     int      nav_tab;       /* 0=Home, 1=Library, 2=Museum, 3=Settings */
     int      param;         /* platform idx, collection idx, game idx, exhibit idx, or series idx */
     int      focus_zone;
+    int      museum_wing;
     int      sel;
     int      scroll;
     int      sub_tab;
@@ -391,6 +392,7 @@ static void nav_switch_top_tab(int tab) {
     g_st.sel = 0;
     g_st.scroll = 0;
     g_st.sub_tab = 0;
+    g_st.museum_wing = 0;
     g_st.filter_mode = 0;
     g_st.sort_mode = 0;
     g_list_dirty = 1;
@@ -830,6 +832,7 @@ typedef enum {
     HIT_DET_REL_ROW,
     HIT_DET_MORE_ROW,
     HIT_MUSEUM_SUBTAB,
+    HIT_MUSEUM_WING,
     HIT_MUSEUM_ROW,
     HIT_ACERVO_PLAT_BTN,
     HIT_ACERVO_QUICK_BTN,
@@ -942,22 +945,16 @@ static void render_top_bar(const CuratorPalette *P) {
     fill_rect(g_fb, 0, 38, C_W, 1, P->separator);
 
     const StrId nav_ids[4] = { STR_NAV_HOME, STR_NAV_LIBRARY, STR_NAV_MUSEUM, STR_NAV_SETTINGS };
-    int x = 14;
+    fill_rect(g_fb, 9, 10, 16, 17, P->accent);
+    fill_rect(g_fb, 12, 12, 10, 7, P->surface);
+    for (int pin = 0; pin < 3; pin++) fill_rect(g_fb, 12 + pin * 4, 23, 2, 4, P->surface);
+    int x = 35;
     for (int i = 0; i < 4; i++) {
         const char *lbl = T(nav_ids[i]);
-        int active = (g_st.nav_tab == i);
-        int focused = (g_st.focus_zone == 0 && g_st.nav_tab == i);
-        TypoRole role = active ? TYPE_ACTION : TYPE_BODY;
-        int tw = typo_measure(role, lbl);
-        int bw = tw + 16;
-        if (active) {
-            fill_rounded(g_fb, x, 6, bw, 25, 7, P->raised, 255);
-            fill_rounded(g_fb, x + 6, 35, bw - 12, 3, 1, P->accent, 255);
-        }
-        if (focused) draw_focus_frame(g_fb, P, x, 6, bw, 25, 7, 0);
-        draw_role_text(g_fb, x + 8, 9, tw + 4, lbl, active ? P->text : P->text2, role);
+        int bw = typo_measure(TYPE_ACTION, lbl) + 12;
+        draw_index_tab(g_fb, P, x, 4, bw, 30, lbl, g_st.nav_tab == i, g_st.focus_zone == 0 && g_st.nav_tab == i);
         hit_add(x, 2, bw, 34, HIT_TOP_TAB, i, 0);
-        x += bw + 6;
+        x += bw + 4;
     }
 
     struct tm tmv;
@@ -1038,10 +1035,7 @@ static void render_library(const CuratorPalette *P) {
         int tw = typo_measure(TYPE_ACTION, lbl) + 16;
         int active = (g_st.sub_tab == i);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
-        fill_rounded(g_fb, tx, y, tw, 28, 8, active ? P->accent : P->surface, 255);
-        if (!active) stroke_rounded(g_fb, tx, y, tw, 28, 8, 1, P->separator);
-        if (foc) draw_focus_ring(g_fb, P, tx, y, tw, 28, 8, active);
-        draw_role_text(g_fb, tx + 8, y + 5, tw - 12, lbl, active ? P->on_accent : P->text, TYPE_ACTION);
+        draw_index_tab(g_fb, P, tx, y, tw, 28, lbl, active, foc);
         hit_add(tx, y, tw, 28, HIT_LIB_SUBTAB, i, 0);
         tx += tw + 6;
     }
@@ -1069,30 +1063,21 @@ static void render_library(const CuratorPalette *P) {
                 int cx = 16 + c * (cw + gap);
                 int cy = body_y + r * (row_h + gap);
                 int foc = (g_st.focus_zone == 1 && g_st.sel == idx);
-                draw_card(g_fb, P, cx, cy, cw, row_h, 10, foc);
-                fill_rounded(g_fb, cx, cy, 6, row_h, 3, platform_accent_color(pi->id, P->is_dark), 255);
-                if (foc) draw_focus_ring(g_fb, P, cx, cy, cw, row_h, 10, 0);
-
-                int text_x = cx + 16;
-                int text_w = large ? (cw - 82) : (cw - 134);
-                if (!large) {
-                    draw_console_controller(g_fb, P, pi->id, cx + 10, cy + 10, 44, 30);
-                    text_x = cx + 56;
-                    draw_console_cover_mosaic(P, (uint8_t)idx, cx + cw - 78, cy + 10, 70, row_h - 20);
-                } else {
-                    draw_console_controller(g_fb, P, pi->id, cx + 12, cy + 18, 44, 30);
-                    text_x = cx + 62;
-                }
-                draw_role_text(g_fb, text_x, cy + 10, text_w, db_platform_name(pi->id), P->text, large ? TYPE_SECTION : TYPE_ACTION);
-                char cnt[48], sub[96];
-                i18n_fmt_games_count(count_platform_games(idx), cnt, sizeof(cnt));
-                if (large) snprintf(sub, sizeof(sub), "%s · %d · %s", pi->maker, pi->year, cnt);
-                else       snprintf(sub, sizeof(sub), "%s · %d", cnt, pi->year);
-                draw_role_text(g_fb, text_x, cy + (large ? 38 : 33), text_w, sub, P->text2, large ? TYPE_META : TYPE_BADGE);
-                if (!large) {
-                    const char *sm = (g_prefs.language == LANG_PT) ? pi->summary_pt : pi->summary_en;
-                    draw_role_text(g_fb, cx + 14, cy + 56, cw - 100, sm, P->text2, TYPE_BADGE);
-                }
+                uint16_t tint = platform_accent_color(pi->id, P->is_dark);
+                int sleeve = large ? 74 : 84;
+                draw_card(g_fb, P, cx, cy, cw, row_h, 3, foc);
+                fill_rect(g_fb, cx, cy, sleeve, row_h, P->is_hc ? P->canvas : blend565(P->surface, tint, 62));
+                fill_rect(g_fb, cx, cy, sleeve, 3, tint);
+                draw_console_controller(g_fb, P, pi->id, cx + (sleeve - 44) / 2, cy + (row_h - 32) / 2 - 2, 44, 32);
+                for (int j = 0; j < 3; j++) fill_rect(g_fb, cx + 9, cy + row_h - 10 + 2*j, sleeve - 18, 1, tint);
+                int text_x = cx + sleeve + 12, text_w = cw - sleeve - 22;
+                char count[48], maker[80];
+                i18n_fmt_games_count(count_platform_games(idx), count, sizeof(count));
+                snprintf(maker, sizeof(maker), "%s  ·  %d", pi->maker, pi->year);
+                draw_role_text(g_fb, text_x, cy + 5, text_w, maker, P->text2, TYPE_BADGE);
+                draw_role_text(g_fb, text_x, cy + 22, text_w, db_platform_name(pi->id), P->text, TYPE_SECTION);
+                draw_role_text(g_fb, text_x, cy + row_h - 20, text_w, count, P->text2, TYPE_META);
+                if (foc) draw_focus_frame(g_fb, P, cx, cy, cw, row_h, 3, 0);
                 hit_add(cx, cy, cw, row_h, HIT_LIB_ITEM, idx, 0);
             }
         }
@@ -1230,13 +1215,7 @@ static void render_console_browser(const CuratorPalette *P) {
         int bw = tb_widths[i];
         int active = (i == 1 && g_st.filter_mode > 0) || (i == 3 && g_prefs.view_mode);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
-        fill_rounded(g_fb, tx, tb_y, bw, tb_h, 8, active ? P->accent : P->raised, 255);
-        if (!active) stroke_rounded(g_fb, tx, tb_y, bw, tb_h, 8, 1, P->border);
-        if (foc) draw_focus_ring(g_fb, P, tx, tb_y, bw, tb_h, 8, active);
-        int tw = typo_measure(TYPE_ACTION, tb_buf[i]);
-        int tx_in = tx + (bw - tw) / 2;
-        if (tx_in < tx + 8) tx_in = tx + 8;
-        draw_role_text(g_fb, tx_in, tb_y + 5, bw - 12, tb_buf[i], active ? P->on_accent : P->text, TYPE_ACTION);
+        draw_index_tab(g_fb, P, tx, tb_y, bw, tb_h, tb_buf[i], active, foc);
         hit_add(tx, tb_y, bw, tb_h, HIT_CON_TOOLBAR, i, 0);
         tx += bw + tb_gap;
     }
@@ -1424,13 +1403,9 @@ static void render_collection(const CuratorPalette *P) {
     const StrId ft[3] = { STR_ALL, STR_AVAILABLE, STR_MISSING };
     int ty = hy + 64, tx = 16;
     for (int i = 0; i < 3; i++) {
-        int bw = typo_measure(TYPE_META, T(ft[i])) + 18;
+        int bw = typo_measure(TYPE_ACTION, T(ft[i])) + 18;
         int act = (g_st.sub_tab == i);
-        int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
-        fill_rounded(g_fb, tx, ty, bw, 24, 7, act ? P->accent : P->surface, 255);
-        if (!act) stroke_rounded(g_fb, tx, ty, bw, 24, 7, 1, P->separator);
-        if (foc) draw_focus_ring(g_fb, P, tx, ty, bw, 24, 7, act);
-        draw_role_text(g_fb, tx + 9, ty + 3, bw - 12, T(ft[i]), act ? P->on_accent : P->text, TYPE_META);
+        draw_index_tab(g_fb, P, tx, ty, bw, 24, T(ft[i]), act, act && g_st.focus_zone == 2);
         hit_add(tx, ty, bw, 24, HIT_COL_SUBTAB, i, 0);
         tx += bw + 8;
     }
@@ -1516,9 +1491,9 @@ static void render_search(const CuratorPalette *P) {
             int is_digit = (ch >= '0' && ch <= '9');
             int is_ctrl  = (ch == ' ' || ch == '_' || ch == '<' || ch == '>');
             uint16_t kbg = foc ? P->accent : (is_digit ? P->canvas : (is_ctrl ? P->surface : P->raised));
-            fill_rounded(g_fb, bx, by, 26, 36, 6, kbg, 255);
-            if (!foc && (is_digit || is_ctrl)) stroke_rounded(g_fb, bx, by, 26, 36, 6, 1, P->separator);
-            if (foc) draw_focus_ring(g_fb, P, bx, by, 26, 36, 6, 1);
+            fill_rounded(g_fb, bx, by, 26, 36, 2, kbg, 255);
+            fill_rect(g_fb, bx + 2, by + 32, 22, 3, P->separator);
+            if (foc) draw_focus_ring(g_fb, P, bx, by, 26, 36, 2, 1);
             TypoRole kr = is_ctrl ? TYPE_BADGE : TYPE_ACTION;
             int tw = typo_measure(kr, lbl);
             uint16_t kfg = foc ? P->on_accent : (is_digit ? P->text2 : (is_ctrl ? P->accent : P->text));
@@ -1681,11 +1656,14 @@ static void render_settings(const CuratorPalette *P) {
     for (int i = 0; i < vis && g_st.scroll + i < SETTINGS_COUNT; i++) {
         int idx = g_st.scroll + i, ry = by + i * (row_h + 4);
         int foc = (g_st.focus_zone == 1 && g_st.sel == idx);
-        fill_rounded(g_fb, 16, ry, C_W - 38, row_h, 8, foc ? P->raised : P->surface, 255);
-        if (foc) draw_focus_ring(g_fb, P, 16, ry, C_W - 38, row_h, 8, 0);
-        draw_role_text(g_fb, 28, ry + (large ? 9 : 7), 340, labels[idx], P->text, TYPE_ACTION);
+        fill_rect(g_fb, 16, ry, C_W - 38, row_h, foc ? P->raised : P->canvas);
+        fill_rect(g_fb, 16, ry + row_h - 1, C_W - 38, 1, P->separator);
+        if (foc) draw_focus_ring(g_fb, P, 16, ry, C_W - 38, row_h, 0, 0);
         int vw = typo_measure(TYPE_ACTION, vals[idx]);
-        draw_role_text(g_fb, C_W - 32 - vw, ry + (large ? 9 : 7), vw + 4, vals[idx], foc ? P->accent : P->text2, TYPE_ACTION);
+        if (vw > 232) vw = 232;
+        int vx = C_W - 32 - vw;
+        draw_role_text(g_fb, 30, ry + (large ? 9 : 7), vx - 44, labels[idx], foc ? P->text : P->text2, TYPE_ACTION);
+        draw_role_text(g_fb, vx, ry + (large ? 9 : 7), vw + 4, vals[idx], foc ? P->accent : P->text, TYPE_ACTION);
         hit_add(16, ry, C_W - 38, row_h, HIT_SETTING_ROW, idx, 0);
     }
     draw_scrollbar(g_fb, P, C_W - 14, by, bh, g_st.scroll, SETTINGS_COUNT, vis);
@@ -2288,6 +2266,17 @@ static void act_apply_setting(int idx, int dir) {
 }
 
 /* ---- Input Handling ---- */
+static void open_archive_wing(int wing) {
+    g_st.focus_zone = 4;
+    g_st.museum_wing = wing;
+    switch (wing) {
+        case 0: case 1: act_open_entities(wing); break;
+        case 2: act_open_voices(0); break;
+        case 3: act_open_brazil_shelf(0); break;
+        case 4: open_sound_museum(1); break;
+    }
+}
+
 static void handle_input(void) {
     input_update();
     if (g_input_lock_frames > 0) { g_input_lock_frames--; return; }
@@ -2927,7 +2916,18 @@ static void handle_input(void) {
             if (input_was_pressed(FROG_BTN_LEFT) && g_st.sub_tab > 0) { g_st.sub_tab--; g_st.sel = 0; g_st.scroll = 0; g_journey_active_idx = -1; g_list_dirty = 1; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
             else if (input_was_pressed(FROG_BTN_RIGHT) && g_st.sub_tab < 3) { g_st.sub_tab++; g_st.sel = 0; g_st.scroll = 0; g_journey_active_idx = -1; g_list_dirty = 1; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
             else if (input_was_pressed(FROG_BTN_UP)) g_st.focus_zone = 0;
-            else if (input_was_pressed(FROG_BTN_DOWN) || btn_confirm_pressed()) g_st.focus_zone = 1;
+            else if (input_was_pressed(FROG_BTN_DOWN) || btn_confirm_pressed())
+                g_st.focus_zone = g_st.sub_tab == 0 ? 4 : 1;
+            return;
+        }
+        if (g_st.focus_zone == 4 && g_st.sub_tab == 0) {
+            if (input_repeat(FROG_BTN_LEFT) && g_st.museum_wing > 0) g_st.museum_wing--;
+            else if (input_repeat(FROG_BTN_RIGHT) && g_st.museum_wing < 4) g_st.museum_wing++;
+            else if (input_was_pressed(FROG_BTN_UP)) g_st.focus_zone = 2;
+            else if (input_was_pressed(FROG_BTN_DOWN)) g_st.focus_zone = 1;
+            else if (btn_confirm_pressed()) { open_archive_wing(g_st.museum_wing); return; }
+            else return;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
             return;
         }
 
@@ -2952,7 +2952,7 @@ static void handle_input(void) {
             int cols = g_prefs.text_large ? 2 : 3;
             if (input_repeat(FROG_BTN_UP)) {
                 if (g_st.sel >= cols) { biglist_turbo_step(-1, cols, 1); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-                else g_st.focus_zone = 2;
+                else g_st.focus_zone = 4;
             } else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + 1 < g_list_count) {
                 if (biglist_turbo_step(1, cols, 1)) curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
             } else if (input_repeat(FROG_BTN_LEFT) && g_st.sel > 0) { g_st.sel--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
@@ -3867,6 +3867,7 @@ int curator_handle_click(int x, int y) {
                     act_apply_det_more(g_st.param, h->a, 1);
                 }
                 return 1;
+            case HIT_MUSEUM_WING: open_archive_wing(h->a); return 1;
             case HIT_MUSEUM_SUBTAB: g_st.sub_tab = h->a; g_st.sel = 0; g_st.scroll = 0; g_st.focus_zone = 1; g_list_dirty = 1; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_MUSEUM_ROW:
                 g_st.focus_zone = 1;

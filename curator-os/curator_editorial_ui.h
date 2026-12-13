@@ -472,16 +472,15 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
 
     /* 4-Tab Strip: Overview | Played & Notes | Passport | Missions & Trophies */
     const char *tabs[4] = {
-        T(STR_TAB_OVERVIEW_RECAP), T(STR_TAB_PLAYED_NOTES), T(STR_TAB_PASSPORT),
-        pt ? "Missões & Conquistas" : "Missions & Trophies"
+        pt ? "Resumo" : "Overview", T(STR_TAB_PLAYED_NOTES), T(STR_TAB_PASSPORT),
+        pt ? "Missões" : "Missions"
     };
     int tx = mx + 20, ty = my + 42;
     for (int t = 0; t < 4; t++) {
-        int tw = typo_measure(TYPE_BADGE, tabs[t]) + 16;
-        int act = (g_journal_tab == t);
-        fill_rounded(g_fb, tx, ty, tw, 24, 6, act ? P->accent : P->raised, 255);
-        if (!act) stroke_rounded(g_fb, tx, ty, tw, 24, 6, 1, P->separator);
-        draw_role_text(g_fb, tx + 8, ty + 4, tw - 10, tabs[t], act ? P->on_accent : P->text, TYPE_BADGE);
+        int tw = typo_measure(TYPE_ACTION, tabs[t]) + 12;
+        int available = (mw - 40 - 3 * 6) / 4;
+        if (tw > available) tw = available;
+        draw_index_tab(g_fb, P, tx, ty, tw, 24, tabs[t], g_journal_tab == t, 0);
         hit_add(tx, ty, tw, 24, HIT_JOURNAL_TAB, t, 0);
         tx += tw + 6;
     }

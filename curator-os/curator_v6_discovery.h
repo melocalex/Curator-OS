@@ -683,10 +683,7 @@ static void render_brazil_shelf(const CuratorPalette *P) {
         int bw = typo_measure(TYPE_ACTION, lbl) + 16;
         int act = (tab == i);
         int foc = (g_st.focus_zone == 2 && tab == i);
-        if (act) fill_rounded(g_fb, tx, 35, bw, 24, 6, P->raised, 255);
-        if (foc) draw_focus_frame(g_fb, P, tx, 35, bw, 24, 6, 0);
-        draw_role_text(g_fb, tx + 8, 38, bw - 10, lbl, act ? P->text : P->text2, TYPE_ACTION);
-        if (act) fill_rounded(g_fb, tx + 6, 60, bw - 12, 3, 1, P->positive, 255);
+        draw_index_tab(g_fb, P, tx, 34, bw, 29, lbl, act, foc);
         hit_add(tx, 32, bw, 31, HIT_V6_BR_TAB, i, 0);
         tx += bw + 10;
     }

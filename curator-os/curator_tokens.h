@@ -47,13 +47,13 @@ typedef struct {
 
 /* Authored Day Palette — Warm Ivory Reading Room */
 static const CuratorPalette PALETTE_DAY = {
-    .canvas      = RGB565(0xF4, 0xF1, 0xE9), /* #F4F1E9 warm ivory */
-    .surface     = RGB565(0xFF, 0xFD, 0xF8), /* #FFFDF8 paper card */
-    .raised      = RGB565(0xE8, 0xE3, 0xDA), /* #E8E3DA warm stone */
-    .border      = RGB565(0xC4, 0xBD, 0xB0), /* #C4BDB0 matte rim */
-    .separator   = RGB565(0xDD, 0xD6, 0xCA), /* #DDD6CA hairline */
-    .text        = RGB565(0x20, 0x28, 0x2B), /* #20282B charcoal ink */
-    .text2       = RGB565(0x56, 0x62, 0x67), /* #566267 slate muted */
+    .canvas      = RGB565(224, 218, 198),
+    .surface     = RGB565(247, 242, 223),
+    .raised      = RGB565(211, 204, 180),
+    .border      = RGB565(137, 131, 109),
+    .separator   = RGB565(190, 182, 157),
+    .text        = RGB565(38, 37, 31),
+    .text2       = RGB565(76, 74, 61),
     .accent      = RGB565(0x0B, 0x6B, 0x62), /* #0B6B62 deep teal */
     .on_accent   = RGB565(0xFF, 0xFF, 0xFF), /* #FFFFFF */
     .focus       = RGB565(0x8A, 0x3D, 0x00), /* #8A3D00 warm ochre focus */
@@ -74,13 +74,13 @@ static const CuratorPalette PALETTE_DAY = {
 
 /* Authored Night Palette — Quiet Cinema Lobby */
 static const CuratorPalette PALETTE_NIGHT = {
-    .canvas      = RGB565(0x10, 0x17, 0x22), /* #101722 deep ink */
-    .surface     = RGB565(0x19, 0x23, 0x32), /* #192332 slate card */
-    .raised      = RGB565(0x26, 0x34, 0x49), /* #263449 raised slate */
-    .border      = RGB565(0x48, 0x59, 0x70), /* #485970 crisp border */
-    .separator   = RGB565(0x2C, 0x3A, 0x4E), /* #2C3A4E hairline */
-    .text        = RGB565(0xF1, 0xF4, 0xF7), /* #F1F4F7 crisp off-white */
-    .text2       = RGB565(0xB7, 0xC4, 0xD3), /* #B7C4D3 cool silver */
+    .canvas      = RGB565(19, 18, 17),
+    .surface     = RGB565(34, 32, 30),
+    .raised      = RGB565(54, 51, 46),
+    .border      = RGB565(110, 103, 92),
+    .separator   = RGB565(72, 67, 59),
+    .text        = RGB565(250, 246, 230),
+    .text2       = RGB565(202, 193, 174),
     .accent      = RGB565(0x70, 0xD7, 0xC7), /* #70D7C7 calm mint-teal */
     .on_accent   = RGB565(0x10, 0x21, 0x1E), /* #10211E deep forest ink */
     .focus       = RGB565(0xFF, 0xD2, 0x7A), /* #FFD27A warm gold focus */
