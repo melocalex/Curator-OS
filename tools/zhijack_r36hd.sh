@@ -460,6 +460,19 @@ while true; do
                 log_event "standalone frontend returned a FrogUI launch request"
             fi
             log_event "standalone child exited pid=$STANDALONE_PID rc=$STANDALONE_RC elapsed=${APP_ELAPSED}s bin=$BIN_PATH"
+            # CRITICAL: Never respawn Curator OS after an explicit shutdown request!
+            # If USB 5V is keeping the SoC alive after power-pin was dropped, halt cleanly instead of looping.
+            case "$BIN_PATH" in
+                *shutdown.sh|*curator_poweroff|*powergpio)
+                    log_event "POWEROFF_GUARD halting loop after $BIN_PATH (rc=$STANDALONE_RC)"
+                    save_clock_atomic
+                    sync
+                    sync
+                    umount /mnt/sdcard 2>/dev/null
+                    poweroff -f 2>/dev/null || halt -f 2>/dev/null
+                    while true; do sleep 60; done
+                    ;;
+            esac
             cp /tmp/treefrog_ui.log /mnt/sdcard/cubegm/logs/last_standalone.log 2>/dev/null
             if [ "$APP_LAUNCHED" = 0 ] && { [ "$STANDALONE_RC" != 0 ] || [ "$APP_ELAPSED" -lt 3 ]; }; then
                 save_crash_bundle "app" "$BIN_PATH" "$STANDALONE_RC" "$APP_ELAPSED"

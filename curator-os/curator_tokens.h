@@ -206,6 +206,7 @@ typedef struct {
     int  emu_core_idx[12];  /* Selected core index per platform (0=default) */
     int  ra_enabled;        /* 1=Show RetroAchievements & achievements-aware core selection (Casual) */
     int  ra_prefer_orig;    /* 1=Prefer verified Original ROM over unapproved PT-BR translations when RA is ON */
+    int  auto_poweroff_min; /* 0=Off, 5/10/15/30 min idle auto-poweroff on battery (default 10) */
 } CuratorPrefs;
 
 static CuratorPrefs g_prefs = {
@@ -242,6 +243,7 @@ static CuratorPrefs g_prefs = {
     .emu_core_idx       = { 0 },
     .ra_enabled         = 1, /* RetroAchievements Casual availability & core awareness ON */
     .ra_prefer_orig     = 1, /* Prefer verified Original ROM over non-RA PT-BR; keep RA-approved PT-BR! */
+    .auto_poweroff_min  = 10, /* Auto power-off after 10 min idle on battery (never triggers while charging) */
 };
 
 #define CURATOR_PREFS_FILE SD_ROOT "/frogui/curator/prefs.cfg"
@@ -389,6 +391,7 @@ static void curator_prefs_save(void) {
     fprintf(f, "emu_audio_buf=%d\n", g_prefs.emu_audio_buf);
     fprintf(f, "ra_enabled=%d\n", g_prefs.ra_enabled);
     fprintf(f, "ra_prefer_orig=%d\n", g_prefs.ra_prefer_orig);
+    fprintf(f, "auto_poweroff_min=%d\n", g_prefs.auto_poweroff_min);
     for (int pi = 0; pi < 12; pi++) {
         if (g_prefs.emu_core_idx[pi] > 0)
             fprintf(f, "emu_core_%d=%d\n", pi, g_prefs.emu_core_idx[pi]);
@@ -444,6 +447,7 @@ static void curator_prefs_load(void) {
         else if (strcmp(line, "emu_audio_buf") == 0)    g_prefs.emu_audio_buf = (v >= 4 && v <= 16) ? v : 8;
         else if (strcmp(line, "ra_enabled") == 0)       g_prefs.ra_enabled = v ? 1 : 0;
         else if (strcmp(line, "ra_prefer_orig") == 0)   g_prefs.ra_prefer_orig = v ? 1 : 0;
+        else if (strcmp(line, "auto_poweroff_min") == 0) g_prefs.auto_poweroff_min = (v == 0 || v == 5 || v == 10 || v == 15 || v == 30) ? v : 10;
         else if (strncmp(line, "emu_core_", 9) == 0) {
             int pi = atoi(line + 9);
             if (pi >= 0 && pi < 12 && v >= 0 && v < 8) g_prefs.emu_core_idx[pi] = v;

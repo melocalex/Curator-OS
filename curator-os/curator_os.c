@@ -65,6 +65,7 @@ static retro_input_poll_t         input_poll_cb  = NULL;
 static retro_input_state_t        input_state_cb = NULL;
 
 static uint16_t g_fb[C_W * C_H]; /* 640x480 RGB565 = 614,400 B (0.586 MiB) */
+#include "curator_hw_power.h"
 #ifdef __linux__
 static CuratorFbShm *g_fb_shm = NULL;
 static int           g_fb_shm_fd = -1;
@@ -972,9 +973,11 @@ static void render_top_bar(const CuratorPalette *P) {
     int cw = typo_measure(TYPE_META, clk);
     draw_role_text(g_fb, C_W - 14 - cw, 11, cw + 4, clk, P->text2, TYPE_META);
 
+    int right_edge = render_top_battery(P, C_W - 22 - cw);
+
     const char *mode_s = P->is_hc ? "HC" : (P->is_dark ? T(STR_NIGHT) : T(STR_DAY));
     int mw = typo_measure(TYPE_META, mode_s);
-    int mx = C_W - 22 - cw - mw - 14;
+    int mx = right_edge - mw - 14;
     fill_rounded(g_fb, mx, 7, mw + 14, 24, 6, P->raised, 255);
     if (P->is_hc) stroke_rounded(g_fb, mx, 7, mw + 14, 24, 6, 1, P->border);
     draw_role_text(g_fb, mx + 7, 10, mw + 4, mode_s, P->text, TYPE_META);
@@ -1622,22 +1625,45 @@ static const char *curator_apply_font_style(int style) {
 }
 
 /* ---- SCREEN 9: SETTINGS (with Live RAM, 24h Logs, Font Style, Grid View & In-OS Hardware Utilities!) ---- */
-#define SETTINGS_COUNT 25
+#define SETTINGS_COUNT 26
+
+static void trigger_safe_shutdown(const char *reason) {
+    curator_prefs_save();
+    char lf[512], ltmp[520];
+    snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
+    snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
+    FILE *f = fopen(ltmp, "w");
+    if (f) {
+        fprintf(f, "standalone\n/mnt/sdcard/cubegm/shutdown.sh\n");
+        fflush(f); fsync(fileno(f)); fclose(f);
+        rename(ltmp, lf);
+    }
+    clog_write("INFO", "UTIL_LAUNCH shutdown.sh reason=%s batt=%d%% chg=%d",
+               reason ? reason : "manual", hw_power_pct(), hw_power_is_charging());
+    if (env_cb) env_cb(RETRO_ENVIRONMENT_SHUTDOWN, NULL);
+}
 
 static void render_settings(const CuratorPalette *P) {
     int large = g_prefs.text_large;
     draw_role_text(g_fb, 16, 52, 260, T(STR_NAV_SETTINGS), P->text, TYPE_SECTION);
 
-    /* Honest live instrumented RAM + 24h diagnostic log readout */
+    /* Honest live instrumented RAM + 24h diagnostic log + live battery ADC readout */
     size_t own_kb = (g_cdb3.mem_index_bytes + g_cdb3.mem_dossier_bytes + g_cdb3.mem_exhibit_bytes +
                      g_res.mem_cover_bytes + g_res.mem_hero_bytes + g_res.mem_lightbox_bytes +
                      g_art_layout.alloc_bytes + g_ra.mem_bytes + sizeof(g_fb)) / 1024u;
     int log_files = 0; uint32_t log_bytes = 0;
     clog_get_stats(&log_files, &log_bytes);
-    char info[128];
-    snprintf(info, sizeof(info), "RAM: %zu KB · %d %s · Logs 24h: %d (%u KB)",
-             own_kb, gm_count(), g_prefs.language == LANG_PT ? "jogos" : "games",
-             log_files, (unsigned)((log_bytes + 1023u) / 1024u));
+    char info[160];
+    if (hw_power_pct() >= 0) {
+        snprintf(info, sizeof(info), "BAT: %d%%%s · RAM: %zu KB · %d %s · Logs: %d",
+                 hw_power_pct(),
+                 hw_power_is_charging() ? (g_prefs.language == LANG_PT ? " (Carreg.)" : " (Chg)") : "",
+                 own_kb, gm_count(), g_prefs.language == LANG_PT ? "jogos" : "games", log_files);
+    } else {
+        snprintf(info, sizeof(info), "RAM: %zu KB · %d %s · Logs 24h: %d (%u KB)",
+                 own_kb, gm_count(), g_prefs.language == LANG_PT ? "jogos" : "games",
+                 log_files, (unsigned)((log_bytes + 1023u) / 1024u));
+    }
     int iw = typo_measure(TYPE_BADGE, info);
     draw_role_text(g_fb, C_W - 18 - iw, 58, iw + 4, info, P->text2, TYPE_BADGE);
 
@@ -1661,7 +1687,9 @@ static void render_settings(const CuratorPalette *P) {
         pt ? "Saúde & Logs (Últimas 24h)"   : "Health & Crash Logs (24h)",
         pt ? "Modo USB Live (Espelhar Mac)" : "USB Live Mode (Mac Mirror)",
         pt ? "USB MTP (Transferir Arquivos)" : "USB MTP (File Transfer)",
-        T(STR_CLEAR_ART_CACHE), T(STR_POWER_SHUTDOWN)
+        T(STR_CLEAR_ART_CACHE),
+        pt ? "Auto-desligar (inativo)"      : "Auto Power-Off (Idle)",
+        T(STR_POWER_SHUTDOWN)
     };
     char vals[SETTINGS_COUNT][64];
     snprintf(vals[0], sizeof(vals[0]), "%s >", pt ? "Configurar" : "Configure");
@@ -1701,7 +1729,9 @@ static void render_settings(const CuratorPalette *P) {
                                                      (pt ? "Desligado" : "Off"));
     snprintf(vals[22], sizeof(vals[22]), "MTP >");
     snprintf(vals[23], sizeof(vals[23]), ">");
-    snprintf(vals[24], sizeof(vals[24]), ">");
+    if (g_prefs.auto_poweroff_min <= 0) snprintf(vals[24], sizeof(vals[24]), "%s", T(STR_OFF));
+    else snprintf(vals[24], sizeof(vals[24]), "%d min", g_prefs.auto_poweroff_min);
+    snprintf(vals[25], sizeof(vals[25]), ">");
 
     int by = 86, bh = C_H - 38 - by, row_h = large ? 42 : 36;
     int vis = bh / (row_h + 4); if (vis < 1) vis = 1;
@@ -2342,17 +2372,14 @@ static void act_apply_setting(int idx, int dir) {
         }
         case 23: res_clear_all(); show_toast(T(STR_CACHE_CLEARED)); break;
         case 24: {
-            char lf[512], ltmp[520];
-            snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
-            snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
-            FILE *f = fopen(ltmp, "w");
-            if (f) {
-                fprintf(f, "standalone\n/mnt/sdcard/cubegm/shutdown.sh\n");
-                fflush(f); fsync(fileno(f)); fclose(f);
-                rename(ltmp, lf);
-            }
-            clog_write("INFO", "UTIL_LAUNCH shutdown.sh");
-            if (env_cb) env_cb(RETRO_ENVIRONMENT_SHUTDOWN, NULL);
+            static const int mins[5] = { 0, 5, 10, 15, 30 };
+            int cur = 2;
+            for (int i = 0; i < 5; i++) if (mins[i] == g_prefs.auto_poweroff_min) { cur = i; break; }
+            g_prefs.auto_poweroff_min = mins[(cur + (dir >= 0 ? 1 : 4)) % 5];
+            break;
+        }
+        case 25: {
+            trigger_safe_shutdown("settings");
             break;
         }
     }
@@ -3714,9 +3741,24 @@ void retro_run(void) {
         if (g_idle_frames == 3600) g_attract_active = 1; /* 60s idle -> Museum Attract Mode */
     }
 
-    /* Refresh USB bridge status from tmpfs every ~0.5s (0 SD I/O) */
+    /* Refresh USB bridge status from tmpfs (~0.5s) and battery/charging ADC (~2s) */
     int usb_st_changed = 0;
     if ((++g_usb_poll_tick % 30u) == 0) usb_st_changed = usb_refresh_state();
+    int batt_changed = hw_power_poll();
+
+    /* Automatic Idle Power-Off on battery (disabled while charging or connected to Mac USB Live) */
+    int idle_po_secs = -1;
+    if (g_prefs.auto_poweroff_min > 0 && !hw_power_is_charging() &&
+        strcmp(g_usb_state, "connected") != 0) {
+        uint32_t limit_frames = (uint32_t)g_prefs.auto_poweroff_min * 60u * 60u;
+        if (g_idle_frames >= limit_frames) {
+            trigger_safe_shutdown("idle_timeout");
+            return;
+        }
+        if (g_idle_frames + 1800u >= limit_frames) {
+            idle_po_secs = (int)((limit_frames - g_idle_frames + 59u) / 60u);
+        }
+    }
 
     /* Pending USB MTP splash countdown: draw visible "Modo USB MTP Ativo" screen before exit */
     if (g_pending_mtp_launch > 0) {
@@ -3760,7 +3802,8 @@ void retro_run(void) {
     const CuratorPalette *P = curator_active_palette();
     long minute_now = (long)(time(NULL) / 60);
     int changed = (raw != 0) || (raw != g_prev_raw) || (g_input_lock_frames > 0)
-               || got_vclick || usb_st_changed
+               || got_vclick || usb_st_changed || batt_changed
+               || (idle_po_secs >= 0 && (g_idle_frames % 30u) == 0)
                || art_changed || (g_res.q_cnt > 0)             /* art arrived or is still queued */
                || dossier_ready || (g_c3_req_cnt > 0)          /* text arrived or is still wanted */
                || (g_toast_frames > 0)
@@ -3794,9 +3837,11 @@ void retro_run(void) {
         /* Nothing changed: g_fb still holds the last picture and is presented again below. */
     } else if (g_attract_active) {
         render_attract_mode(P);
+        if (idle_po_secs >= 0) render_idle_poweroff_banner(P, idle_po_secs);
     } else if (g_lightbox_open) {
         hit_clear();
         render_lightbox(P); /* Skip hidden Details page — saves 178,584 blended px/frame! */
+        if (idle_po_secs >= 0) render_idle_poweroff_banner(P, idle_po_secs);
     } else {
         hit_clear();
         fill_rect(g_fb, 0, 0, C_W, C_H, P->canvas);
@@ -3854,6 +3899,7 @@ void retro_run(void) {
             fill_rounded(g_fb, tx, ty, tw, 30, 8, P->text, 255);
             draw_role_text(g_fb, tx + 14, ty + 6, tw - 28, g_toast_msg, P->canvas, TYPE_ACTION);
         }
+        if (idle_po_secs >= 0) render_idle_poweroff_banner(P, idle_po_secs);
     }
     g_in_render = 0;
 

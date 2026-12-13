@@ -115,6 +115,13 @@ build_mips() {
     -o "$OUT/curator_usb_bridge_mips"
   ls -lh "$OUT/curator_usb_bridge_mips"
 
+  echo "==> Building Curator Hardware Power-Off Utility for R36HD MIPS32r2 ($OUT/curator_poweroff_mips)..."
+  zig cc -target mipsel-linux-gnueabihf.2.17 -mcpu=mips32r2 -mnan=legacy -mfp32 \
+    -O2 -Wl,-s \
+    "$ROOT/tools/curator_poweroff.c" \
+    -o "$OUT/curator_poweroff_mips"
+  ls -lh "$OUT/curator_poweroff_mips"
+
   echo "==> Building Curator Direct USB-C Mac Kernel Module ($OUT/curator_mac_usb.ko)..."
   zig cc -target mipsel-freestanding-none \
     -mcpu=mips32r2 -mnan=legacy -msoft-float \
