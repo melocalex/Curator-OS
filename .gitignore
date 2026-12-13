@@ -41,6 +41,12 @@
 *.ips
 *.ups
 
+# Local secrets & environment files (NEVER commit real API keys!)
+.env
+.env.local
+.env.*.local
+!.env.example
+
 # Local caches, backups, build outputs, and downloaded runtime bundles
 backups/
 cache/
@@ -52,9 +58,12 @@ frogui-src/
 build/
 static/ejs-data/
 __pycache__/
+*.cdb
 *.cdb3
 *.idx
 *.sqlite
+*.sqlite3
+*.rtf
 *.r565
 *.pyc
 *.pyo

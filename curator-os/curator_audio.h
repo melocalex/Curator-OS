@@ -51,6 +51,73 @@ static uint32_t   g_cs_bgm_mel_ph = 0;
 static uint32_t   g_cs_bgm_t = 0;
 static int32_t    g_cs_bgm_gain = 0; /* 0..4096 smooth master fade */
 
+/* ---- Sound Museum Procedural Chip Synth (fixed-point uint32_t phase + LUT, 0 alloc, 0 float div) ---- */
+typedef struct {
+    int      playing;
+    int      chip_id;        /* 1..7 matching CSP_CHIP_* */
+    uint32_t sample_in_step;
+    uint32_t step_idx;       /* 0..15 */
+    uint32_t ph[4];          /* 4 channel phase accumulators */
+    uint32_t lfsr;           /* 15-bit noise shift register */
+    int32_t  fade_gain;      /* 0..4096 smooth ramp */
+    int32_t  bars[4];        /* 0..100 live channel levels for RGB565 bars */
+    int32_t  ch_peak[4];     /* per-tick peak tracker */
+} SoundMuseumSynth;
+
+static SoundMuseumSynth g_sm_synth = { .lfsr = 0x4001u };
+
+/* Original procedural chip demo phrases (zero copyrighted game melodies!) */
+static const uint32_t g_sm_lead_notes[16] = {
+    CS_HZ(329.63), CS_HZ(392.00), CS_HZ(493.88), CS_HZ(659.25),
+    CS_HZ(587.33), CS_HZ(493.88), CS_HZ(440.00), CS_HZ(392.00),
+    CS_HZ(349.23), CS_HZ(440.00), CS_HZ(523.25), CS_HZ(659.25),
+    CS_HZ(587.33), CS_HZ(523.25), CS_HZ(493.88), CS_HZ(392.00)
+};
+static const uint32_t g_sm_bass_notes[16] = {
+    CS_HZ(164.81), CS_HZ(164.81), CS_HZ(196.00), CS_HZ(164.81),
+    CS_HZ(146.83), CS_HZ(146.83), CS_HZ(164.81), CS_HZ(146.83),
+    CS_HZ(130.81), CS_HZ(130.81), CS_HZ(174.61), CS_HZ(130.81),
+    CS_HZ(146.83), CS_HZ(164.81), CS_HZ(196.00), CS_HZ(146.83)
+};
+static const uint32_t g_sm_arp_notes[4][3] = {
+    { CS_HZ(261.63), CS_HZ(329.63), CS_HZ(392.00) },
+    { CS_HZ(293.66), CS_HZ(349.23), CS_HZ(440.00) },
+    { CS_HZ(220.00), CS_HZ(261.63), CS_HZ(329.63) },
+    { CS_HZ(246.94), CS_HZ(293.66), CS_HZ(392.00) }
+};
+
+static void sound_museum_audition(int chip_id) {
+    if (chip_id < 1 || chip_id > 7) chip_id = 1;
+    g_sm_synth.chip_id = chip_id;
+    g_sm_synth.playing = 1;
+    g_sm_synth.sample_in_step = 0;
+    g_sm_synth.step_idx = 0;
+    memset(g_sm_synth.ph, 0, sizeof(g_sm_synth.ph));
+    g_sm_synth.lfsr = 0x4001u;
+}
+
+static void sound_museum_stop(void) {
+    g_sm_synth.playing = 0;
+    memset(g_sm_synth.bars, 0, sizeof(g_sm_synth.bars));
+    memset(g_sm_synth.ch_peak, 0, sizeof(g_sm_synth.ch_peak));
+}
+
+static int sound_museum_is_playing(void) {
+    return g_sm_synth.playing;
+}
+
+static int sound_museum_active_chip(void) {
+    return g_sm_synth.chip_id;
+}
+
+static void sound_museum_get_bars(int out_bars[4]) {
+    for (int i = 0; i < 4; i++) out_bars[i] = g_sm_synth.bars[i];
+}
+
+static size_t sound_museum_mem_bytes(void) {
+    return sizeof(g_sm_synth);
+}
+
 static void curator_audio_init(void) {
     if (g_cs_lut_ok) return;
     for (int i = 0; i <= 256; i++)
@@ -145,14 +212,17 @@ static void curator_audio_step(int sfx_on, int bgm_on,
     for (int v = 0; v < CS_MAX_VOICES; v++) {
         if (g_cs_voices[v].active) { any_voice = 1; break; }
     }
+    int sm_active = (g_sm_synth.playing || g_sm_synth.fade_gain > 0);
 
     /* Fast path: when completely silent & BGM fully faded out, emit clean zero buffer (prevents DMA loop crackle!) */
-    if (!bgm_on && g_cs_bgm_gain == 0 && !any_voice) {
+    if (!bgm_on && g_cs_bgm_gain == 0 && !any_voice && !sm_active) {
         memset(buf, 0, sizeof(buf));
         if (batch_cb) batch_cb(buf, frames);
         else if (sample_cb) for (int i = 0; i < frames; i++) sample_cb(0, 0);
         return;
     }
+
+    if (sm_active) memset(g_sm_synth.ch_peak, 0, sizeof(g_sm_synth.ch_peak));
 
     for (int i = 0; i < frames; i++) {
         int32_t l = 0, r = 0;
@@ -195,6 +265,142 @@ static void curator_audio_step(int sfx_on, int bgm_on,
             r += (br * g_cs_bgm_gain) >> 12;
         }
 
+        if (sm_active) {
+            if (g_sm_synth.playing && g_sm_synth.fade_gain < 4096) g_sm_synth.fade_gain += 8;
+            else if (!g_sm_synth.playing && g_sm_synth.fade_gain > 0) {
+                g_sm_synth.fade_gain -= 16;
+                if (g_sm_synth.fade_gain < 0) g_sm_synth.fade_gain = 0;
+            }
+            if (g_sm_synth.fade_gain > 0) {
+                uint32_t sp = g_sm_synth.sample_in_step++;
+                if (g_sm_synth.sample_in_step >= 8820u) {
+                    g_sm_synth.sample_in_step = 0;
+                    g_sm_synth.step_idx = (g_sm_synth.step_idx + 1u) & 15u;
+                }
+                uint32_t si = g_sm_synth.step_idx;
+                uint32_t f_lead = g_sm_lead_notes[si];
+                uint32_t f_bass = g_sm_bass_notes[si];
+                uint32_t arp_i = (si >> 2) & 3u;
+                uint32_t arp_n = g_sm_arp_notes[arp_i][(sp >> 11) & 2u];
+                /* Fast decay envelope via bit shift (zero division!) */
+                int32_t dec = 256 - (int32_t)(sp >> 5);
+                if (dec < 24) dec = 24;
+                int32_t atk = (sp < 256u) ? (int32_t)sp : 256;
+                int32_t env = (atk * dec) >> 8;
+                int32_t ch[4] = {0, 0, 0, 0};
+                int32_t sl = 0, sr = 0;
+
+                switch (g_sm_synth.chip_id) {
+                    case 1: /* SPC700: 16-bit BRR-style warm pad + vibrato bell + stereo echo */
+                        g_sm_synth.ph[0] += f_lead;
+                        g_sm_synth.ph[1] += arp_n;
+                        g_sm_synth.ph[2] += f_bass;
+                        g_sm_synth.ph[3] += g_sm_arp_notes[arp_i][2];
+                        ch[0] = ((cs_sin(g_sm_synth.ph[0]) + (cs_sin(g_sm_synth.ph[0] << 1) >> 2)) * env) >> 10;
+                        ch[1] = (cs_sin(g_sm_synth.ph[1]) >> 3);
+                        ch[2] = (cs_sin(g_sm_synth.ph[2]) >> 3);
+                        ch[3] = ((cs_sin(g_sm_synth.ph[3]) * dec) >> 11);
+                        sl = ch[0] + ch[1] + ch[2] + (ch[3] >> 1);
+                        sr = ((ch[0] * 3) >> 2) + ch[1] + ch[2] + ch[3];
+                        break;
+                    case 2: { /* YM2612: 4-Op FM Bell & Slap Bass */
+                        g_sm_synth.ph[0] += f_lead;
+                        g_sm_synth.ph[1] += f_lead * 3u;
+                        g_sm_synth.ph[2] += f_bass;
+                        g_sm_synth.ph[3] += f_bass << 1;
+                        int32_t mod1 = (cs_sin(g_sm_synth.ph[1]) * env) >> 6;
+                        int32_t mod2 = (cs_sin(g_sm_synth.ph[3]) * dec) >> 6;
+                        ch[0] = (cs_sin(g_sm_synth.ph[0] + ((uint32_t)mod1 << 14)) * env) >> 10;
+                        ch[1] = (cs_sin(g_sm_synth.ph[1]) * dec) >> 12;
+                        ch[2] = (cs_sin(g_sm_synth.ph[2] + ((uint32_t)mod2 << 14)) >> 3);
+                        ch[3] = (g_sm_synth.ph[3] & 0x80000000u) ? 700 : -700;
+                        sl = ch[0] + ch[2] + (ch[1] >> 1);
+                        sr = ((ch[0] * 7) >> 3) + ch[2] + ch[3];
+                        break;
+                    }
+                    case 3: /* Game Boy DMG: 25% Pulse + 50% Pulse + 4-bit Wave + Noise */
+                        g_sm_synth.ph[0] += f_lead;
+                        g_sm_synth.ph[1] += arp_n;
+                        g_sm_synth.ph[2] += f_bass;
+                        g_sm_synth.ph[3] += f_lead >> 1;
+                        ch[0] = (((g_sm_synth.ph[0] >> 30) == 0 ? 1 : -1) * 18 * env) >> 2;
+                        ch[1] = (((g_sm_synth.ph[1] >> 31) ? 1 : -1) * 900);
+                        ch[2] = (((int32_t)((g_sm_synth.ph[2] >> 28) & 15u) - 8) << 7);
+                        if ((sp & 15u) == 0) {
+                            uint32_t bit = ((g_sm_synth.lfsr >> 0) ^ (g_sm_synth.lfsr >> 1)) & 1u;
+                            g_sm_synth.lfsr = (g_sm_synth.lfsr >> 1) | (bit << 14);
+                        }
+                        ch[3] = ((sp < 1100u && (si & 1u)) ? ((g_sm_synth.lfsr & 1u) ? 900 : -900) : 0);
+                        sl = ch[0] + ch[2] + ch[3];
+                        sr = ch[1] + ch[2] + (ch[0] >> 1);
+                        break;
+                    case 4: { /* NES 2A03: Dual Pulse + Quantized 4-bit Triangle + Noise */
+                        g_sm_synth.ph[0] += f_lead;
+                        g_sm_synth.ph[1] += arp_n;
+                        g_sm_synth.ph[2] += f_bass;
+                        uint32_t tri = (g_sm_synth.ph[2] >> 27) & 31u;
+                        int32_t tri_s = (int32_t)((tri < 16u) ? tri : (31u - tri)) - 8;
+                        ch[0] = (((g_sm_synth.ph[0] >> 29) == 0 ? 1 : -1) * 16 * env) >> 2;
+                        ch[1] = (((g_sm_synth.ph[1] >> 30) == 0 ? 1 : -1) * 850);
+                        ch[2] = tri_s << 8;
+                        if ((sp & 15u) == 0) {
+                            uint32_t bit = ((g_sm_synth.lfsr >> 0) ^ (g_sm_synth.lfsr >> 1)) & 1u;
+                            g_sm_synth.lfsr = (g_sm_synth.lfsr >> 1) | (bit << 14);
+                        }
+                        ch[3] = ((sp < 900u && (si & 3u) == 2u) ? ((g_sm_synth.lfsr & 1u) ? 1000 : -1000) : 0);
+                        sl = ch[0] + ch[1] + ch[2] + ch[3];
+                        sr = sl;
+                        break;
+                    }
+                    case 5: /* SN76489 (SMS / Game Gear): 3 Square PSG + Noise */
+                        g_sm_synth.ph[0] += f_lead;
+                        g_sm_synth.ph[1] += arp_n;
+                        g_sm_synth.ph[2] += f_bass;
+                        ch[0] = (((g_sm_synth.ph[0] >> 31) ? 1 : -1) * 14 * env) >> 2;
+                        ch[1] = (((g_sm_synth.ph[1] >> 31) ? 1 : -1) * 850);
+                        ch[2] = (((g_sm_synth.ph[2] >> 31) ? 1 : -1) * 950);
+                        if ((sp & 15u) == 0) {
+                            uint32_t bit = ((g_sm_synth.lfsr >> 0) ^ (g_sm_synth.lfsr >> 3)) & 1u;
+                            g_sm_synth.lfsr = (g_sm_synth.lfsr >> 1) | (bit << 14);
+                        }
+                        ch[3] = ((sp < 800u && (si & 1u) == 0u) ? ((g_sm_synth.lfsr & 1u) ? 800 : -800) : 0);
+                        sl = ch[0] + ch[1] + ch[2] + ch[3];
+                        sr = (g_sm_synth.chip_id == 5) ? sl : ((ch[0] >> 1) + ch[1] + ch[2]);
+                        break;
+                    case 6: /* GBA Dual PWM: Crisp 8-bit PCM Chord + Triangle-Sine Lead */
+                        g_sm_synth.ph[0] += f_lead;
+                        g_sm_synth.ph[1] += arp_n;
+                        g_sm_synth.ph[2] += f_bass;
+                        g_sm_synth.ph[3] += g_sm_arp_notes[arp_i][1];
+                        ch[0] = (cs_sin(g_sm_synth.ph[0]) * env) >> 10;
+                        ch[1] = (cs_sin(g_sm_synth.ph[1]) >> 3);
+                        ch[2] = (cs_sin(g_sm_synth.ph[2]) >> 3);
+                        ch[3] = (cs_sin(g_sm_synth.ph[3]) >> 4);
+                        sl = ch[0] + ch[1] + ch[2] + ch[3];
+                        sr = ((ch[0] * 3) >> 2) + ch[1] + ch[2] + (ch[3] << 1);
+                        break;
+                    default: /* NGPC T6W28: Stereo Dual-PSG */
+                        g_sm_synth.ph[0] += f_lead;
+                        g_sm_synth.ph[1] += arp_n;
+                        g_sm_synth.ph[2] += f_bass;
+                        ch[0] = (((g_sm_synth.ph[0] >> 31) ? 1 : -1) * 14 * env) >> 2;
+                        ch[1] = (((g_sm_synth.ph[1] >> 30) == 0 ? 1 : -1) * 900);
+                        ch[2] = (((g_sm_synth.ph[2] >> 31) ? 1 : -1) * 950);
+                        ch[3] = ((sp < 700u) ? ((sp & 32u) ? 600 : -600) : 0);
+                        sl = ch[0] + ch[2] + (ch[3] >> 1);
+                        sr = ch[1] + ch[2] + ch[3];
+                        break;
+                }
+
+                for (int c = 0; c < 4; c++) {
+                    int32_t av = ch[c] < 0 ? -ch[c] : ch[c];
+                    if (av > g_sm_synth.ch_peak[c]) g_sm_synth.ch_peak[c] = av;
+                }
+                l += (sl * g_sm_synth.fade_gain) >> 12;
+                r += (sr * g_sm_synth.fade_gain) >> 12;
+            }
+        }
+
         if (any_voice) {
             for (int vi = 0; vi < CS_MAX_VOICES; vi++) {
                 CsSfxVoice *v = &g_cs_voices[vi];
@@ -223,6 +429,15 @@ static void curator_audio_step(int sfx_on, int bgm_on,
         if (r > 26000) r = 26000; else if (r < -26000) r = -26000;
         buf[i * 2]     = (int16_t)l;
         buf[i * 2 + 1] = (int16_t)r;
+    }
+
+    if (sm_active) {
+        for (int c = 0; c < 4; c++) {
+            int32_t target = g_sm_synth.playing ? ((g_sm_synth.ch_peak[c] * 100) >> 11) : 0;
+            if (target > 100) target = 100;
+            if (target > g_sm_synth.bars[c]) g_sm_synth.bars[c] = target;
+            else g_sm_synth.bars[c] = (g_sm_synth.bars[c] * 3 + target) >> 2;
+        }
     }
 
     if (batch_cb) batch_cb(buf, frames);

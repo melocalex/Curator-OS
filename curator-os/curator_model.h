@@ -393,6 +393,9 @@ static void db_save_user_status(void) {
 }
 
 static void db_load_user_status(void) {
+    int n = gm_count();
+    uint8_t *seen_explicit = (n > 0) ? (uint8_t *)calloc((size_t)n, 1) : NULL;
+
     char p[512];
     snprintf(p, sizeof(p), "%s/frogui/curator/user_status.tsv", SD_ROOT);
     FILE *f = fopen(p, "r");
@@ -406,6 +409,7 @@ static void db_load_user_status(void) {
                 if (sscanf(line, "%63[^\t]\t%d\t%d\t%d\t%u\t%u", id, &fav, &st, &po, &rr, &pt) >= 2) {
                     int idx = cdb3_find_id(id); /* automatically resolves legacy migrated IDs! */
                     if (idx >= 0) {
+                        if (seen_explicit) seen_explicit[idx] = 1;
                         gm_set_fav(idx, fav);
                         gm_set_status(idx, st);
                         gm_set_prefer_orig(idx, po);
@@ -417,6 +421,112 @@ static void db_load_user_status(void) {
         }
         fclose(f);
     }
+
+    /* Read-only seeding from TreeFrogUI /mnt/sdcard/frogui/favorites.txt (NEVER overwritten!).
+     * Only seeds favorite=1 when user_status.tsv has no explicit entry for that game. */
+    char fp[512];
+    snprintf(fp, sizeof(fp), "%s/frogui/favorites.txt", SD_ROOT);
+    FILE *ff = fopen(fp, "r");
+    if (ff) {
+        char line[512];
+        while (fgets(line, sizeof(line), ff)) {
+            size_t l = strlen(line);
+            while (l > 0 && (line[l - 1] == '\n' || line[l - 1] == '\r')) line[--l] = '\0';
+            if (!l || line[0] == '#') continue;
+
+            int idx = cdb3_find_id(line);
+            if (idx < 0) {
+                char *p1 = strchr(line, '|');
+                char *p2 = p1 ? strchr(p1 + 1, '|') : NULL;
+                const char *title_col = p2 ? (p1 + 1) : (p1 ? line : line);
+                size_t title_len = p2 ? (size_t)(p2 - (p1 + 1)) : (p1 ? (size_t)(p1 - line) : strlen(line));
+                const char *path_col = p2 ? (p2 + 1) : (p1 ? (p1 + 1) : line);
+
+                char title_buf[160];
+                if (title_len >= sizeof(title_buf)) title_len = sizeof(title_buf) - 1;
+                memcpy(title_buf, title_col, title_len);
+                title_buf[title_len] = '\0';
+
+                int plat_hint = -1;
+                const char *rdir = strstr(path_col, "/roms/");
+                if (rdir) {
+                    rdir += 6;
+                    const char *sl = strchr(rdir, '/');
+                    if (sl && sl > rdir) {
+                        char pbuf[24];
+                        size_t plen = (size_t)(sl - rdir);
+                        if (plen >= sizeof(pbuf)) plen = sizeof(pbuf) - 1;
+                        memcpy(pbuf, rdir, plen);
+                        pbuf[plen] = '\0';
+                        const char *canon = pbuf;
+                        if (strcasecmp(pbuf, "sfc") == 0) canon = "snes";
+                        else if (strcasecmp(pbuf, "fc") == 0) canon = "nes";
+                        else if (strcasecmp(pbuf, "md") == 0 || strcasecmp(pbuf, "genesis") == 0 || strcasecmp(pbuf, "megadrive") == 0) canon = "sega";
+                        else if (strcasecmp(pbuf, "mastersystem") == 0 || strcasecmp(pbuf, "ms") == 0) canon = "SMS";
+                        else if (strcasecmp(pbuf, "gamegear") == 0) canon = "gg";
+                        else if (strcasecmp(pbuf, "gbc") == 0) canon = "gb";
+                        else if (strcasecmp(pbuf, "sega32x") == 0) canon = "32x";
+                        else if (strcasecmp(pbuf, "ngp") == 0) canon = "ngpc";
+                        for (int pi = 0; pi < MAX_PLATFORMS; pi++) {
+                            if (strcasecmp(g_platforms[pi].id, canon) == 0) { plat_hint = pi; break; }
+                        }
+                    }
+                }
+
+                const char *slash = strrchr(path_col, '/');
+                const char *fn = slash ? slash + 1 : path_col;
+                char clean[160];
+                snprintf(clean, sizeof(clean), "%s", fn);
+                char *dot = strrchr(clean, '.'); if (dot) *dot = '\0';
+                char *par = strchr(clean, '(');  if (par) *par = '\0';
+                char *brk = strchr(clean, '[');  if (brk) *brk = '\0';
+                char folded_stem[160], folded_title[160];
+                fold_str_ascii(clean, folded_stem, sizeof(folded_stem));
+                fold_str_ascii(title_buf, folded_title, sizeof(folded_title));
+                size_t slen = strlen(folded_stem);
+                while (slen > 0 && folded_stem[slen - 1] == ' ') folded_stem[--slen] = '\0';
+                size_t tlen = strlen(folded_title);
+                while (tlen > 0 && folded_title[tlen - 1] == ' ') folded_title[--tlen] = '\0';
+
+                /* Pass 1: Exact match with platform hint */
+                if (plat_hint >= 0) {
+                    for (int i = 0; i < n; i++) {
+                        if (gm_plat_idx(i) != plat_hint) continue;
+                        if ((tlen > 0 && strcasecmp(gm_title(i), title_buf) == 0) ||
+                            (slen > 0 && strcmp(gm_sort(i), folded_stem) == 0) ||
+                            (tlen > 0 && strcmp(gm_sort(i), folded_title) == 0)) {
+                            idx = i;
+                            if (gm_avail(i)) break;
+                        }
+                    }
+                }
+                /* Pass 2: Platform-agnostic exact match */
+                if (idx < 0) {
+                    for (int i = 0; i < n; i++) {
+                        if ((tlen > 0 && strcasecmp(gm_title(i), title_buf) == 0) ||
+                            (slen > 0 && strcmp(gm_sort(i), folded_stem) == 0) ||
+                            (tlen > 0 && strcmp(gm_sort(i), folded_title) == 0)) {
+                            idx = i;
+                            if (gm_avail(i)) break;
+                        }
+                    }
+                }
+                /* Pass 3: Substring fallback on available titles */
+                if (idx < 0 && slen >= 3) {
+                    for (int i = 0; i < n; i++) {
+                        if (!gm_avail(i)) continue;
+                        if (plat_hint >= 0 && gm_plat_idx(i) != plat_hint) continue;
+                        if (strstr(gm_sort(i), folded_stem)) { idx = i; break; }
+                    }
+                }
+            }
+            if (idx >= 0 && (!seen_explicit || !seen_explicit[idx])) {
+                gm_set_fav(idx, 1);
+            }
+        }
+        fclose(ff);
+    }
+    free(seen_explicit);
 
     /* Also seed from TreeFrogUI /mnt/sdcard/frogui/recent.txt if present */
     char rp[512];
@@ -438,7 +548,6 @@ static void db_load_user_status(void) {
             char folded[128]; fold_str_ascii(clean, folded, sizeof(folded));
             while (strlen(folded) > 0 && folded[strlen(folded) - 1] == ' ') folded[strlen(folded) - 1] = '\0';
             if (strlen(folded) >= 3) {
-                int n = gm_count();
                 for (int i = 0; i < n; i++) {
                     if (gm_avail(i) && strstr(gm_sort(i), folded)) {
                         if (g_cdb3.games[i].recent_rank == 0) g_cdb3.games[i].recent_rank = rank;
@@ -759,10 +868,50 @@ static void journal_save(const char *sd_root) {
     rename(tmp, dst);
 }
 
+static void db_free_user_state(void);
+
 static void journal_free(void) {
     free(g_journal);
     g_journal = NULL;
     g_journal_count = g_journal_cap = 0;
+    db_free_user_state();
+}
+
+static void model_sanitize_tsv_field(const char *in, char *out, size_t out_sz) {
+    if (!out || out_sz == 0) return;
+    if (!in) { out[0] = '\0'; return; }
+    size_t j = 0;
+    for (size_t i = 0; in[i] && j + 1 < out_sz; i++) {
+        char c = in[i];
+        out[j++] = (c == '\t' || c == '\r' || c == '\n') ? ' ' : c;
+    }
+    out[j] = '\0';
+}
+
+static int journal_set_note(const char *game_id, const char *note) {
+    JournalEntry *e = journal_get(game_id, 1);
+    if (!e) return 0;
+    model_sanitize_tsv_field(note, e->note, sizeof(e->note));
+    journal_save(SD_ROOT);
+    return 1;
+}
+
+static int journal_set_stars(const char *game_id, int stars) {
+    JournalEntry *e = journal_get(game_id, 1);
+    if (!e) return 0;
+    if (stars < 0) stars = 0;
+    if (stars > 5) stars = 5;
+    e->stars = (uint8_t)stars;
+    journal_save(SD_ROOT);
+    return 1;
+}
+
+static int journal_set_completed(const char *game_id, int completed) {
+    JournalEntry *e = journal_get(game_id, 1);
+    if (!e) return 0;
+    e->completed = (uint8_t)(completed ? 1 : 0);
+    journal_save(SD_ROOT);
+    return 1;
 }
 
 /* ---- Real Playtime Tracking, Weekly Recap & Personal Screenshots (v5.2) ---- */
@@ -844,7 +993,52 @@ static void db_rebuild_platform_cache(void) {
     }
 }
 
-/* Persist Hidden Games & User Custom Shelf (atomic write) */
+/* ---- Backward-Compatible User Shelves (3-col id\thidden\tin_shelf + optional 4th col shelf_tag) ---- */
+typedef struct {
+    int  game_idx;
+    char tag[32];
+} UserShelfTag;
+
+static UserShelfTag *g_shelf_tags      = NULL;
+static int           g_shelf_tag_count = 0;
+static int           g_shelf_tag_cap   = 0;
+
+static const char *gm_shelf_tag(int gi) {
+    if (gi < 0 || gi >= gm_count()) return "";
+    for (int i = 0; i < g_shelf_tag_count; i++) {
+        if (g_shelf_tags[i].game_idx == gi) return g_shelf_tags[i].tag;
+    }
+    return "";
+}
+
+static void gm_set_shelf_tag(int gi, const char *tag) {
+    if (gi < 0 || gi >= gm_count()) return;
+    char clean[32];
+    model_sanitize_tsv_field(tag, clean, sizeof(clean));
+    for (int i = 0; i < g_shelf_tag_count; i++) {
+        if (g_shelf_tags[i].game_idx == gi) {
+            if (!clean[0]) {
+                g_shelf_tags[i] = g_shelf_tags[--g_shelf_tag_count];
+            } else {
+                snprintf(g_shelf_tags[i].tag, sizeof(g_shelf_tags[i].tag), "%s", clean);
+            }
+            return;
+        }
+    }
+    if (!clean[0]) return;
+    if (g_shelf_tag_count >= g_shelf_tag_cap) {
+        int ncap = g_shelf_tag_cap ? g_shelf_tag_cap * 2 : 16;
+        UserShelfTag *nt = (UserShelfTag *)realloc(g_shelf_tags, (size_t)ncap * sizeof(UserShelfTag));
+        if (!nt) return;
+        g_shelf_tags = nt;
+        g_shelf_tag_cap = ncap;
+    }
+    g_shelf_tags[g_shelf_tag_count].game_idx = gi;
+    snprintf(g_shelf_tags[g_shelf_tag_count].tag, sizeof(g_shelf_tags[0].tag), "%s", clean);
+    g_shelf_tag_count++;
+}
+
+/* Persist Hidden Games & User Custom Shelf (atomic write; 3-col or 4-col when shelf_tag set) */
 static void db_save_hidden_and_shelf(void) {
     char p[512], tmp[520];
     snprintf(p, sizeof(p), "%s/frogui/curator/user_shelves.tsv", SD_ROOT);
@@ -853,24 +1047,37 @@ static void db_save_hidden_and_shelf(void) {
     if (!f) return;
     int n = gm_count();
     for (int i = 0; i < n; i++) {
-        if (gm_hidden(i) || gm_in_shelf(i))
-            fprintf(f, "%s\t%d\t%d\n", gm_id(i), gm_hidden(i), gm_in_shelf(i));
+        const char *tag = gm_shelf_tag(i);
+        if (gm_hidden(i) || gm_in_shelf(i) || tag[0]) {
+            if (tag[0])
+                fprintf(f, "%s\t%d\t%d\t%s\n", gm_id(i), gm_hidden(i), gm_in_shelf(i), tag);
+            else
+                fprintf(f, "%s\t%d\t%d\n", gm_id(i), gm_hidden(i), gm_in_shelf(i));
+        }
     }
     fflush(f); fsync(fileno(f)); fclose(f);
     rename(tmp, p);
 }
 
 static void db_load_hidden_and_shelf(void) {
+    g_shelf_tag_count = 0;
     char p[512];
     snprintf(p, sizeof(p), "%s/frogui/curator/user_shelves.tsv", SD_ROOT);
     FILE *f = fopen(p, "r");
     if (!f) return;
-    char line[160];
+    char line[256];
     while (fgets(line, sizeof(line), f)) {
-        char id[96] = ""; int hid = 0, sh = 0;
-        if (sscanf(line, "%95[^\t]\t%d\t%d", id, &hid, &sh) >= 2) {
+        if (line[0] == '#' || strncmp(line, "id\t", 3) == 0) continue;
+        char id[96] = "", tag[32] = "";
+        int hid = 0, sh = 0;
+        int cols = sscanf(line, "%95[^\t]\t%d\t%d\t%31[^\r\n]", id, &hid, &sh, tag);
+        if (cols >= 2) {
             int gi = cdb3_find_id(id);
-            if (gi >= 0) { gm_set_hidden(gi, hid); gm_set_in_shelf(gi, sh); }
+            if (gi >= 0) {
+                gm_set_hidden(gi, hid);
+                gm_set_in_shelf(gi, sh);
+                if (cols >= 4 && tag[0]) gm_set_shelf_tag(gi, tag);
+            }
         }
     }
     fclose(f);
@@ -973,7 +1180,481 @@ static void db_load_playtime(void) {
     fclose(f);
 }
 
-/* Load CDB3 store + user state + real playtime (NO legacy giant 33 MiB array!) */
+/* ---- Versioned User Journeys State (user_journeys.tsv, #v1) ---- */
+enum {
+    JSTEP_UNVISITED = 0,
+    JSTEP_READ      = 1,
+    JSTEP_PLAYED    = 2
+};
+
+typedef struct {
+    char     journey_id[48];
+    char     game_id[64];
+    uint8_t  step_state;     /* JSTEP_* */
+    uint32_t updated_epoch;  /* 0 when !curator_clock_is_valid() */
+} UserJourneyStep;
+
+static UserJourneyStep *g_user_journeys      = NULL;
+static int              g_user_journey_count = 0;
+static int              g_user_journey_cap   = 0;
+
+static UserJourneyStep *user_journey_find(const char *journey_id, const char *game_id, int create) {
+    if (!journey_id || !*journey_id || !game_id || !*game_id) return NULL;
+    for (int i = 0; i < g_user_journey_count; i++) {
+        if (strcmp(g_user_journeys[i].journey_id, journey_id) == 0 &&
+            strcmp(g_user_journeys[i].game_id, game_id) == 0) {
+            return &g_user_journeys[i];
+        }
+    }
+    if (!create) return NULL;
+    if (g_user_journey_count >= g_user_journey_cap) {
+        int ncap = g_user_journey_cap ? g_user_journey_cap * 2 : 32;
+        UserJourneyStep *np = (UserJourneyStep *)realloc(g_user_journeys, (size_t)ncap * sizeof(UserJourneyStep));
+        if (!np) return NULL;
+        g_user_journeys = np;
+        g_user_journey_cap = ncap;
+    }
+    UserJourneyStep *s = &g_user_journeys[g_user_journey_count++];
+    memset(s, 0, sizeof(*s));
+    snprintf(s->journey_id, sizeof(s->journey_id), "%s", journey_id);
+    snprintf(s->game_id, sizeof(s->game_id), "%s", game_id);
+    return s;
+}
+
+static void user_journeys_load(const char *sd_root) {
+    g_user_journey_count = 0;
+    if (!sd_root || !*sd_root) return;
+    char p[512];
+    snprintf(p, sizeof(p), "%s/frogui/curator/user_journeys.tsv", sd_root);
+    FILE *f = fopen(p, "r");
+    if (!f) return;
+    char line[256];
+    while (fgets(line, sizeof(line), f)) {
+        if (line[0] == '#' || strncmp(line, "journey_id\t", 11) == 0) continue;
+        char jid[48] = "", gid[64] = "";
+        int st = 0;
+        unsigned long ep = 0;
+        if (sscanf(line, "%47[^\t]\t%63[^\t]\t%d\t%lu", jid, gid, &st, &ep) >= 3) {
+            int gi = cdb3_find_id(gid);
+            const char *cid = (gi >= 0) ? gm_id(gi) : gid;
+            UserJourneyStep *u = user_journey_find(jid, cid, 1);
+            if (u) {
+                if (st < 0) st = 0;
+                if (st > JSTEP_PLAYED) st = JSTEP_PLAYED;
+                u->step_state = (uint8_t)st;
+                u->updated_epoch = (uint32_t)ep;
+            }
+        }
+    }
+    fclose(f);
+}
+
+static void user_journeys_save(const char *sd_root) {
+    if (!sd_root || !*sd_root) return;
+    char tmp[520], dst[512];
+    snprintf(dst, sizeof(dst), "%s/frogui/curator/user_journeys.tsv", sd_root);
+    snprintf(tmp, sizeof(tmp), "%s.tmp", dst);
+    FILE *f = fopen(tmp, "w");
+    if (!f) return;
+    fprintf(f, "#v1\n");
+    for (int i = 0; i < g_user_journey_count; i++) {
+        const UserJourneyStep *u = &g_user_journeys[i];
+        if (u->step_state > JSTEP_UNVISITED) {
+            fprintf(f, "%s\t%s\t%u\t%u\n",
+                    u->journey_id, u->game_id, (unsigned)u->step_state, (unsigned)u->updated_epoch);
+        }
+    }
+    fflush(f); fsync(fileno(f)); fclose(f);
+    rename(tmp, dst);
+}
+
+static int user_journey_get_state(const char *journey_id, const char *game_id) {
+    const UserJourneyStep *u = user_journey_find(journey_id, game_id, 0);
+    return u ? (int)u->step_state : JSTEP_UNVISITED;
+}
+
+static int user_journey_set_state(const char *journey_id, const char *game_id, int state, int save) {
+    if (state < 0) state = 0;
+    if (state > JSTEP_PLAYED) state = JSTEP_PLAYED;
+    int gi = cdb3_find_id(game_id);
+    const char *cid = (gi >= 0) ? gm_id(gi) : game_id;
+    UserJourneyStep *u = user_journey_find(journey_id, cid, 1);
+    if (!u) return 0;
+    u->step_state = (uint8_t)state;
+    u->updated_epoch = curator_clock_is_valid(NULL) ? (uint32_t)time(NULL) : 0u;
+    if (save) user_journeys_save(SD_ROOT);
+    return 1;
+}
+
+static int user_journey_advance_state(const char *journey_id, const char *game_id, int min_state, int save) {
+    int cur = user_journey_get_state(journey_id, game_id);
+    if (min_state <= cur) return 0;
+    return user_journey_set_state(journey_id, game_id, min_state, save);
+}
+
+static void user_journey_progress(int journey_idx, int *out_visited, int *out_played, int *out_total) {
+    int visited = 0, played = 0, total = 0;
+    const CspJourneyHdr *jh = csp_journey_hdr(journey_idx);
+    if (jh) {
+        const char *jid = csp_journey_str(jh->id_off);
+        total = (int)jh->stop_count;
+        for (int s = 0; s < total; s++) {
+            const CspJourneyStop *st = csp_journey_stop(journey_idx, s);
+            if (!st) continue;
+            const char *gid = csp_journey_str(st->game_id_off);
+            int gi = cdb3_find_id(gid);
+            const char *cid = (gi >= 0) ? gm_id(gi) : gid;
+            int step_st = user_journey_get_state(jid, cid);
+            if (gi >= 0 && (gm_playtime(gi) > 0 || gm_recent_rank(gi) > 0) && step_st < JSTEP_PLAYED)
+                step_st = JSTEP_PLAYED;
+            if (step_st >= JSTEP_READ) visited++;
+            if (step_st >= JSTEP_PLAYED) played++;
+        }
+    }
+    if (out_visited) *out_visited = visited;
+    if (out_played)  *out_played  = played;
+    if (out_total)   *out_total   = total;
+}
+
+/* ---- Versioned Magazine Reading Bookmarks (user_reading.tsv, #v1) ---- */
+typedef struct {
+    char    exhibit_id[64];
+    int     scroll_px;
+    uint8_t pct;       /* 0..100 */
+    uint8_t completed; /* 0 or 1 */
+} UserReadingEntry;
+
+static UserReadingEntry *g_user_reading       = NULL;
+static int               g_user_reading_count = 0;
+static int               g_user_reading_cap   = 0;
+
+static UserReadingEntry *user_reading_find(const char *exhibit_id, int create) {
+    if (!exhibit_id || !*exhibit_id) return NULL;
+    for (int i = 0; i < g_user_reading_count; i++) {
+        if (strcmp(g_user_reading[i].exhibit_id, exhibit_id) == 0) return &g_user_reading[i];
+    }
+    if (!create) return NULL;
+    if (g_user_reading_count >= g_user_reading_cap) {
+        int ncap = g_user_reading_cap ? g_user_reading_cap * 2 : 32;
+        UserReadingEntry *np = (UserReadingEntry *)realloc(g_user_reading, (size_t)ncap * sizeof(UserReadingEntry));
+        if (!np) return NULL;
+        g_user_reading = np;
+        g_user_reading_cap = ncap;
+    }
+    UserReadingEntry *e = &g_user_reading[g_user_reading_count++];
+    memset(e, 0, sizeof(*e));
+    snprintf(e->exhibit_id, sizeof(e->exhibit_id), "%s", exhibit_id);
+    return e;
+}
+
+static const UserReadingEntry *user_reading_get(const char *exhibit_id) {
+    return user_reading_find(exhibit_id, 0);
+}
+
+static void user_reading_load(const char *sd_root) {
+    g_user_reading_count = 0;
+    if (!sd_root || !*sd_root) return;
+    char p[512];
+    snprintf(p, sizeof(p), "%s/frogui/curator/user_reading.tsv", sd_root);
+    FILE *f = fopen(p, "r");
+    if (!f) return;
+    char line[256];
+    while (fgets(line, sizeof(line), f)) {
+        if (line[0] == '#' || strncmp(line, "exhibit_id\t", 11) == 0) continue;
+        char eid[64] = "";
+        int spx = 0, pct = 0, comp = 0;
+        if (sscanf(line, "%63[^\t]\t%d\t%d\t%d", eid, &spx, &pct, &comp) >= 3) {
+            UserReadingEntry *e = user_reading_find(eid, 1);
+            if (e) {
+                e->scroll_px = (spx < 0) ? 0 : spx;
+                e->pct = (uint8_t)(pct < 0 ? 0 : (pct > 100 ? 100 : pct));
+                e->completed = (uint8_t)(comp ? 1 : 0);
+            }
+        }
+    }
+    fclose(f);
+}
+
+static void user_reading_save(const char *sd_root) {
+    if (!sd_root || !*sd_root) return;
+    char tmp[520], dst[512];
+    snprintf(dst, sizeof(dst), "%s/frogui/curator/user_reading.tsv", sd_root);
+    snprintf(tmp, sizeof(tmp), "%s.tmp", dst);
+    FILE *f = fopen(tmp, "w");
+    if (!f) return;
+    fprintf(f, "#v1\n");
+    for (int i = 0; i < g_user_reading_count; i++) {
+        const UserReadingEntry *e = &g_user_reading[i];
+        if (e->scroll_px > 0 || e->pct > 0 || e->completed) {
+            fprintf(f, "%s\t%d\t%u\t%u\n",
+                    e->exhibit_id, e->scroll_px, (unsigned)e->pct, (unsigned)e->completed);
+        }
+    }
+    fflush(f); fsync(fileno(f)); fclose(f);
+    rename(tmp, dst);
+}
+
+static void user_reading_update(const char *exhibit_id, int scroll_px, int max_px, int completed, int save) {
+    UserReadingEntry *e = user_reading_find(exhibit_id, 1);
+    if (!e) return;
+    if (scroll_px < 0) scroll_px = 0;
+    if (max_px > 0 && scroll_px > max_px) scroll_px = max_px;
+    e->scroll_px = scroll_px;
+    int pct = (max_px > 0) ? (int)(((int64_t)scroll_px * 100) / max_px) : (completed ? 100 : 0);
+    if (pct < 0) pct = 0;
+    if (pct > 100) pct = 100;
+    if (completed || pct >= 95) {
+        e->completed = 1;
+        e->pct = 100;
+    } else if (pct > (int)e->pct || !e->completed) {
+        e->pct = (uint8_t)pct;
+    }
+    if (save) user_reading_save(SD_ROOT);
+}
+
+/* Restores article scroll position clamped to [0, max_px]; opens completed exhibits at top (0). */
+static int user_reading_restore_scroll(const char *exhibit_id, int max_px, int prefer_pct_recompute) {
+    const UserReadingEntry *e = user_reading_find(exhibit_id, 0);
+    if (!e || e->completed || max_px <= 0) return 0;
+    int px = prefer_pct_recompute
+        ? (int)(((int64_t)e->pct * (int64_t)max_px) / 100)
+        : e->scroll_px;
+    if (px < 0) px = 0;
+    if (px > max_px) px = max_px;
+    return px;
+}
+
+/* ---- Versioned Gaming Passport Stamps (user_passport.tsv, #v1) ---- */
+typedef struct {
+    char     stamp_id[64];
+    uint32_t earned_epoch; /* 0 when !curator_clock_is_valid() */
+} UserPassportStamp;
+
+typedef struct {
+    int consoles_earned, consoles_total;
+    int eras_earned, eras_total;
+    int exhibits_earned, exhibits_total;
+    int collections_earned, collections_total;
+    int total_earned, total_possible;
+} PassportSummary;
+
+static UserPassportStamp *g_user_passport       = NULL;
+static int                g_user_passport_count = 0;
+static int                g_user_passport_cap   = 0;
+
+static UserPassportStamp *user_passport_find(const char *stamp_id, int create) {
+    if (!stamp_id || !*stamp_id) return NULL;
+    for (int i = 0; i < g_user_passport_count; i++) {
+        if (strcmp(g_user_passport[i].stamp_id, stamp_id) == 0) return &g_user_passport[i];
+    }
+    if (!create) return NULL;
+    if (g_user_passport_count >= g_user_passport_cap) {
+        int ncap = g_user_passport_cap ? g_user_passport_cap * 2 : 64;
+        UserPassportStamp *np = (UserPassportStamp *)realloc(g_user_passport, (size_t)ncap * sizeof(UserPassportStamp));
+        if (!np) return NULL;
+        g_user_passport = np;
+        g_user_passport_cap = ncap;
+    }
+    UserPassportStamp *s = &g_user_passport[g_user_passport_count++];
+    memset(s, 0, sizeof(*s));
+    snprintf(s->stamp_id, sizeof(s->stamp_id), "%s", stamp_id);
+    return s;
+}
+
+static void user_passport_load(const char *sd_root) {
+    g_user_passport_count = 0;
+    if (!sd_root || !*sd_root) return;
+    char p[512];
+    snprintf(p, sizeof(p), "%s/frogui/curator/user_passport.tsv", sd_root);
+    FILE *f = fopen(p, "r");
+    if (!f) return;
+    char line[160];
+    while (fgets(line, sizeof(line), f)) {
+        if (line[0] == '#' || strncmp(line, "stamp_id\t", 9) == 0) continue;
+        char sid[64] = "";
+        unsigned long ep = 0;
+        if (sscanf(line, "%63[^\t]\t%lu", sid, &ep) >= 1 && sid[0]) {
+            UserPassportStamp *s = user_passport_find(sid, 1);
+            if (s) s->earned_epoch = (uint32_t)ep;
+        }
+    }
+    fclose(f);
+}
+
+static void user_passport_save(const char *sd_root) {
+    if (!sd_root || !*sd_root) return;
+    char tmp[520], dst[512];
+    snprintf(dst, sizeof(dst), "%s/frogui/curator/user_passport.tsv", sd_root);
+    snprintf(tmp, sizeof(tmp), "%s.tmp", dst);
+    FILE *f = fopen(tmp, "w");
+    if (!f) return;
+    fprintf(f, "#v1\n");
+    for (int i = 0; i < g_user_passport_count; i++) {
+        fprintf(f, "%s\t%u\n", g_user_passport[i].stamp_id, (unsigned)g_user_passport[i].earned_epoch);
+    }
+    fflush(f); fsync(fileno(f)); fclose(f);
+    rename(tmp, dst);
+}
+
+static int gm_is_played_for_stamp(int gi) {
+    if (gi < 0 || gi >= gm_count()) return 0;
+    return (gm_playtime(gi) > 0 || gm_recent_rank(gi) > 0 || gm_status(gi) == USTATUS_FINISHED);
+}
+
+static int user_passport_grant(const char *stamp_id, uint32_t epoch_now) {
+    if (!stamp_id || !*stamp_id) return 0;
+    if (user_passport_find(stamp_id, 0)) return 0;
+    UserPassportStamp *s = user_passport_find(stamp_id, 1);
+    if (!s) return 0;
+    s->earned_epoch = epoch_now;
+    return 1;
+}
+
+/* Lists the active console platform indices (up to 10 in catalog) for Passport Console Stamps */
+static int passport_active_consoles(int *out_pidx, int max_out) {
+    int has_game[MAX_PLATFORMS];
+    memset(has_game, 0, sizeof(has_game));
+    int n = gm_count();
+    for (int i = 0; i < n; i++) {
+        int pi = gm_plat_idx(i);
+        if (pi >= 0 && pi < MAX_PLATFORMS) has_game[pi] = 1;
+    }
+    int cnt = 0;
+    for (int p = 0; p < MAX_PLATFORMS && cnt < max_out; p++) {
+        if (has_game[p]) out_pidx[cnt++] = p;
+    }
+    return cnt;
+}
+
+static int user_passport_reconcile(int save_if_changed) {
+    if (!g_cdb3.loaded) return 0;
+    uint32_t ep = curator_clock_is_valid(NULL) ? (uint32_t)time(NULL) : 0u;
+    int changed = 0;
+
+    /* 1. Console Stamps (10 active consoles) */
+    int con_played[MAX_PLATFORMS];
+    int era_played[3] = { 0, 0, 0 }; /* 80s, 90s, 00s */
+    memset(con_played, 0, sizeof(con_played));
+    int n = gm_count();
+    for (int i = 0; i < n; i++) {
+        if (!gm_is_played_for_stamp(i)) continue;
+        int pi = gm_plat_idx(i);
+        if (pi >= 0 && pi < MAX_PLATFORMS) con_played[pi] = 1;
+        int yr = gm_year(i);
+        if (yr >= 1980 && yr <= 1989) era_played[0] = 1;
+        else if (yr >= 1990 && yr <= 1999) era_played[1] = 1;
+        else if (yr >= 2000 && yr <= 2009) era_played[2] = 1;
+    }
+    int cpidx[MAX_PLATFORMS];
+    int ccnt = passport_active_consoles(cpidx, MAX_PLATFORMS);
+    for (int k = 0; k < ccnt; k++) {
+        int pi = cpidx[k];
+        if (con_played[pi]) {
+            char sid[48];
+            snprintf(sid, sizeof(sid), "con_%s", g_platforms[pi].id);
+            if (user_passport_grant(sid, ep)) changed = 1;
+        }
+    }
+
+    /* 2. Era Stamps (80s / 90s / 00s) */
+    static const char *const era_ids[3] = { "era_80s", "era_90s", "era_00s" };
+    for (int e = 0; e < 3; e++) {
+        if (era_played[e] && user_passport_grant(era_ids[e], ep)) changed = 1;
+    }
+
+    /* 3. Exhibition Stamps (30 exhibitions) */
+    for (uint32_t ei = 0; ei < g_cdb3.exhibit_count; ei++) {
+        const Cdb3ExhibitHdr *ex = &g_cdb3.exhibits[ei];
+        if (ex->game_count == 0) continue;
+        int played_n = 0;
+        for (uint16_t k = 0; k < ex->game_count; k++) {
+            uint32_t gi = g_cdb3.exhibit_games[ex->game_start + k];
+            if (gi < g_cdb3.game_count && gm_is_played_for_stamp((int)gi)) played_n++;
+        }
+        if (played_n >= (int)ex->game_count) {
+            const char *eid = c3_str(ex->id_str);
+            if (eid[0] && user_passport_grant(eid, ep)) changed = 1;
+        }
+    }
+
+    /* 4. Collection Stamps (9 collections) */
+    for (uint32_t ci = 0; ci < g_cdb3.col_count; ci++) {
+        const Cdb3CollectionHdr *ch = &g_cdb3.cols[ci];
+        if (ch->game_count == 0) continue;
+        int played_n = 0;
+        for (uint16_t k = 0; k < ch->game_count; k++) {
+            uint32_t gi = g_cdb3.col_games[ch->game_start + k];
+            if (gi < g_cdb3.game_count && gm_is_played_for_stamp((int)gi)) played_n++;
+        }
+        if (played_n >= (int)ch->game_count) {
+            const char *cid = c3_str(ch->id_str);
+            if (cid[0] && user_passport_grant(cid, ep)) changed = 1;
+        }
+    }
+
+    if (changed && save_if_changed) user_passport_save(SD_ROOT);
+    return changed;
+}
+
+static int user_passport_has_stamp(const char *stamp_id, uint32_t *out_epoch) {
+    const UserPassportStamp *s = user_passport_find(stamp_id, 0);
+    if (!s) {
+        if (out_epoch) *out_epoch = 0;
+        return 0;
+    }
+    if (out_epoch) *out_epoch = s->earned_epoch;
+    return 1;
+}
+
+static void user_passport_summary(PassportSummary *out) {
+    if (!out) return;
+    memset(out, 0, sizeof(*out));
+    int cpidx[MAX_PLATFORMS];
+    int ccnt = passport_active_consoles(cpidx, MAX_PLATFORMS);
+    out->consoles_total = ccnt;
+    for (int k = 0; k < ccnt; k++) {
+        char sid[48];
+        snprintf(sid, sizeof(sid), "con_%s", g_platforms[cpidx[k]].id);
+        if (user_passport_has_stamp(sid, NULL)) out->consoles_earned++;
+    }
+    static const char *const era_ids[3] = { "era_80s", "era_90s", "era_00s" };
+    out->eras_total = 3;
+    for (int e = 0; e < 3; e++) {
+        if (user_passport_has_stamp(era_ids[e], NULL)) out->eras_earned++;
+    }
+    out->exhibits_total = g_cdb3.loaded ? (int)g_cdb3.exhibit_count : 0;
+    for (int ei = 0; ei < out->exhibits_total; ei++) {
+        if (user_passport_has_stamp(c3_str(g_cdb3.exhibits[ei].id_str), NULL)) out->exhibits_earned++;
+    }
+    out->collections_total = g_cdb3.loaded ? (int)g_cdb3.col_count : 0;
+    for (int ci = 0; ci < out->collections_total; ci++) {
+        if (user_passport_has_stamp(c3_str(g_cdb3.cols[ci].id_str), NULL)) out->collections_earned++;
+    }
+    out->total_earned   = out->consoles_earned + out->eras_earned + out->exhibits_earned + out->collections_earned;
+    out->total_possible = out->consoles_total + out->eras_total + out->exhibits_total + out->collections_total;
+}
+
+static void db_free_user_state(void) {
+    free(g_shelf_tags);    g_shelf_tags = NULL;    g_shelf_tag_count = g_shelf_tag_cap = 0;
+    free(g_user_journeys); g_user_journeys = NULL; g_user_journey_count = g_user_journey_cap = 0;
+    free(g_user_reading);  g_user_reading = NULL;  g_user_reading_count = g_user_reading_cap = 0;
+    free(g_user_passport); g_user_passport = NULL; g_user_passport_count = g_user_passport_cap = 0;
+}
+
+static size_t model_user_state_bytes(void) {
+    return (size_t)g_shelf_tag_cap   * sizeof(UserShelfTag)
+         + (size_t)g_user_journey_cap * sizeof(UserJourneyStep)
+         + (size_t)g_user_reading_cap * sizeof(UserReadingEntry)
+         + (size_t)g_user_passport_cap * sizeof(UserPassportStamp);
+}
+
+static size_t model_mem_usage_bytes(void) {
+    return (size_t)g_journal_cap * sizeof(JournalEntry)
+         + model_user_state_bytes()
+         + csp_mem_usage_bytes();
+}
+
+/* Load CDB3 store + CSP1 sidecar packs + user state + real playtime (NO legacy giant 33 MiB array!) */
 static void db_load_all(void) {
     char p[512];
     snprintf(p, sizeof(p), "%s/frogui/curator/curator_store.cdb3", SD_ROOT);
@@ -982,9 +1663,14 @@ static void db_load_all(void) {
         return;
     }
     g_storage_ok = 1;
+    csp_load_all(SD_ROOT);
     db_load_user_status();
     db_load_hidden_and_shelf();
     db_load_playtime();
+    user_journeys_load(SD_ROOT);
+    user_reading_load(SD_ROOT);
+    user_passport_load(SD_ROOT);
+    user_passport_reconcile(0);
     db_rebuild_platform_cache();
 }
 

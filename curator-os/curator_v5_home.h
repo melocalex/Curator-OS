@@ -14,10 +14,12 @@ typedef enum {
     HROW_SPOTLIGHT,
     HROW_SERIES_SHELF,
     HROW_MUSEUM_SHELF,
+    HROW_QUICKPICK,
+    HROW_JOURNEY_SHELF,
     HROW_END_CTA
 } HomeRowKind;
 
-#define HOME_MAX_ROWS  12
+#define HOME_MAX_ROWS  14
 #define HOME_MAX_ITEMS 14
 
 typedef struct {
@@ -423,7 +425,7 @@ static void build_home_feed(void) {
         if (r.count > 0) g_home_rows[g_home_row_cnt++] = r;
     }
 
-    /* ROW 3: Editorial Spotlight #1 — "Conheça este jogo / Discover this game" */
+    /* ROW 3+: Editorial Spotlight #1 — "Conheça este jogo / Discover this game" */
     if (g_home_row_cnt < HOME_MAX_ROWS) {
         int sp1 = pick_spotlight_game(used, ucnt, 0);
         if (sp1 >= 0) {
@@ -435,6 +437,61 @@ static void build_home_feed(void) {
             r->height = large ? 198 : 186;
             if (ucnt < 128) used[ucnt++] = sp1;
         }
+    }
+
+    /* Phase B (strictly row >= 3): "Continue your journey" shelf if any Guided Journey is started */
+    if (g_home_row_cnt >= 3 && g_home_row_cnt < HOME_MAX_ROWS && csp_journey_count() > 0) {
+        int jcnt = csp_journey_count();
+        int best_j = -1;
+        for (int ji = 0; ji < jcnt; ji++) {
+            int vis = 0, ply = 0, tot = 0;
+            user_journey_progress(ji, &vis, &ply, &tot);
+            if ((vis > 0 || ply > 0) && tot > 0 && ply < tot) { best_j = ji; break; }
+            if ((vis > 0 || ply > 0) && best_j < 0) best_j = ji;
+        }
+        if (best_j >= 0) {
+            const CspJourneyHdr *jh = csp_journey_hdr(best_j);
+            if (jh && jh->stop_count > 0) {
+                HomeRow r;
+                memset(&r, 0, sizeof(r));
+                r.kind = HROW_JOURNEY_SHELF;
+                r.spotlight_gi = best_j;
+                r.height = large ? 176 : 164;
+                snprintf(r.title_en, sizeof(r.title_en), "%s: %s",
+                         STR_EN[STR_CONTINUE_JOURNEY], csp_journey_str(jh->title_en_off));
+                snprintf(r.title_pt, sizeof(r.title_pt), "%s: %s",
+                         STR_PT[STR_CONTINUE_JOURNEY], csp_journey_str(jh->title_pt_off));
+                const char *jid = csp_journey_str(jh->id_off);
+                for (int s = 0; s < (int)jh->stop_count && r.count < HOME_MAX_ITEMS; s++) {
+                    const CspJourneyStop *st = csp_journey_stop(best_j, s);
+                    if (!st) continue;
+                    int gi = cdb3_find_id(csp_journey_str(st->game_id_off));
+                    if (gi >= 0 && gi < n) {
+                        int jst = user_journey_get_state(jid, gm_id(gi));
+                        if ((gm_playtime(gi) > 0 || gm_recent_rank(gi) > 0) && jst < JSTEP_PLAYED) jst = JSTEP_PLAYED;
+                        r.items[r.count] = gi;
+                        snprintf(r.sub[r.count], sizeof(r.sub[0]), "#%d · %s", (int)st->step_num,
+                                 jst == JSTEP_PLAYED ? T(STR_JOURNEY_PLAYED)
+                                 : (jst == JSTEP_READ ? T(STR_JOURNEY_READ) : T(STR_JOURNEY_UNVISITED)));
+                        r.count++;
+                    }
+                }
+                if (r.count > 0) g_home_rows[g_home_row_cnt++] = r;
+            }
+        }
+    }
+
+    /* Phase A (strictly row >= 3): "What Should We Play? & Mystery Cartridge" Quick-Pick shelf */
+    if (g_home_row_cnt >= 3 && g_home_row_cnt < HOME_MAX_ROWS && n > 0) {
+        HomeRow r;
+        memset(&r, 0, sizeof(r));
+        r.kind = HROW_QUICKPICK;
+        r.height = large ? 112 : 102;
+        snprintf(r.title_en, sizeof(r.title_en), "%s", STR_EN[STR_WHAT_TO_PLAY]);
+        snprintf(r.title_pt, sizeof(r.title_pt), "%s", STR_PT[STR_WHAT_TO_PLAY]);
+        r.count = 8;
+        for (int i = 0; i < 8; i++) r.items[i] = i; /* 0..4 presets, 5=Mystery, 6=Voz do Sofá, 7=Criadores & Empresas */
+        g_home_rows[g_home_row_cnt++] = r;
     }
 
     /* ROW 4: "Descubra a série / Discover series" */
@@ -770,7 +827,7 @@ static void render_home(const CuratorPalette *P) {
             hit_add(rx, btn_y, b1w, 32, HIT_HOME_SPOT_PLAY, gi, 0);
             draw_secondary_btn(g_fb, P, rx + b1w + 10, btn_y, b2w, 32, T(STR_LEARN_STORY), row_foc && cur_col == 1, 0);
             hit_add(rx + b1w + 10, btn_y, b2w, 32, HIT_HOME_SPOT_STORY, gi, 0);
-        } else if (visible && row->kind == HROW_GAME_SHELF) {
+        } else if (visible && (row->kind == HROW_GAME_SHELF || row->kind == HROW_JOURNEY_SHELF)) {
             /* DISCOVER MODE — Tactile Frameless Game-Box Shelf (No Repetitive Boxes Around Unfocused Covers!) */
             const char *stitle = (g_prefs.language == LANG_PT) ? row->title_pt : row->title_en;
             char cnt_s[24];
@@ -805,13 +862,57 @@ static void render_home(const CuratorPalette *P) {
                 const char *disp_title = (st[0]) ? st : gm_title(gi);
                 draw_role_text(g_fb, cx + 4, iy + art_h + 7, cw - 8, disp_title,
                                foc ? P->text : P->text2, foc ? TYPE_ACTION : TYPE_META);
-                if (foc) {
+                if (foc || row->kind == HROW_JOURNEY_SHELF) {
                     const char *sub_txt = row->sub[first + k][0] ? row->sub[first + k] : gm_plat_name(gi);
-                    draw_role_text(g_fb, cx + 4, iy + art_h + 25, cw - 8, sub_txt, P->accent, TYPE_BADGE);
+                    draw_role_text(g_fb, cx + 4, iy + art_h + 25, cw - 8, sub_txt, foc ? P->accent : P->text2, TYPE_BADGE);
                 } else {
                     draw_role_text(g_fb, cx + 4, iy + art_h + 25, cw - 8, gm_plat_name(gi), P->disabled, TYPE_BADGE);
                 }
                 hit_add(cx, cy, cw, ch, HIT_HOME_SHELF_ITEM, ri, first + k);
+            }
+        } else if (visible && row->kind == HROW_QUICKPICK) {
+            const char *stitle = (g_prefs.language == LANG_PT) ? row->title_pt : row->title_en;
+            char cnt_s[24];
+            snprintf(cnt_s, sizeof(cnt_s), "%d / %d", cur_col + 1, row->count);
+            draw_shelf_heading(g_fb, P, 18, y, stitle, cnt_s, row_foc);
+
+            static const StrId qp_lbls[6] = {
+                STR_PRESET_QUICK10, STR_PRESET_COUCH2P, STR_PRESET_DEEP_STORY,
+                STR_PRESET_PUZZLE_CHILL, STR_PRESET_PTBR_GEMS, STR_MYSTERY_MODE
+            };
+            int cy = y + 25, ch = rh - 26;
+            int vis = large ? 2 : 3;
+            int first = (cur_col >= vis) ? cur_col - vis + 1 : 0;
+            int gap = 10;
+            int cw = (C_W - 34 - gap * (vis - 1)) / vis;
+            for (int k = 0; k < vis && first + k < row->count; k++) {
+                int slot = first + k;
+                int cx = 16 + k * (cw + gap);
+                int foc = row_foc && (slot == cur_col);
+                int is_mys = (slot == 5);
+                int is_v6_voices = (slot == 6);
+                int is_v6_ent    = (slot == 7);
+                uint16_t bar_c = is_mys ? P->warning : (is_v6_voices ? P->positive : P->accent);
+                fill_rounded(g_fb, cx, cy, cw, ch, 10, foc ? P->raised : P->surface, 255);
+                fill_rounded(g_fb, cx, cy, 5, ch, 2, bar_c, 255);
+                if (foc) draw_focus_frame(g_fb, P, cx, cy, cw, ch, 10, 0);
+                else if (P->is_hc) stroke_rounded(g_fb, cx, cy, cw, ch, 10, 1, P->separator);
+
+                const char *eyelbl = is_v6_voices ? (g_prefs.language == LANG_PT ? "COMUNIDADE & CAUSOS" : "VOICES & STORIES")
+                                   : is_v6_ent    ? (g_prefs.language == LANG_PT ? "MUSEU CONECTADO" : "CONNECTED MUSEUM")
+                                   : is_mys       ? (g_prefs.language == LANG_PT ? "DESAFIO" : "BLIND PICK")
+                                                  : (g_prefs.language == LANG_PT ? "3 SUGESTÕES" : "3 PICKS");
+                const char *title_lbl = is_v6_voices ? (g_prefs.language == LANG_PT ? "Voz do Sofá" : "Couch Voices")
+                                      : is_v6_ent    ? (g_prefs.language == LANG_PT ? "Criadores & Empresas" : "Creators & Studios")
+                                                     : T(qp_lbls[slot]);
+                const char *sub_lbl = is_v6_voices ? (g_prefs.language == LANG_PT ? "Pérolas, humor e Brasil >" : "Gems, humor & Brazil >")
+                                    : is_v6_ent    ? (g_prefs.language == LANG_PT ? "Estúdios, autores e logos >" : "Studios, authors & logos >")
+                                    : is_mys       ? (g_prefs.language == LANG_PT ? "Pistas sem capa" : "Clues & reveal")
+                                                   : (g_prefs.language == LANG_PT ? "Abrir seleção >" : "Open shortlist >");
+                draw_role_text(g_fb, cx + 14, cy + 10, cw - 22, eyelbl, bar_c, TYPE_BADGE);
+                draw_role_text(g_fb, cx + 14, cy + 30, cw - 22, title_lbl, P->text, TYPE_ACTION);
+                draw_role_text(g_fb, cx + 14, cy + ch - 22, cw - 22, sub_lbl, P->text2, TYPE_BADGE);
+                hit_add(cx, cy, cw, ch, HIT_HOME_SHELF_ITEM, ri, slot);
             }
         } else if (visible && row->kind == HROW_SERIES_SHELF) {
             const char *stitle = (g_prefs.language == LANG_PT) ? row->title_pt : row->title_en;

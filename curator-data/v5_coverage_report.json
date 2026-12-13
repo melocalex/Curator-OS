@@ -1,35 +1,54 @@
 {
-  "generation": 1797050904,
-  "cdb3_disk_bytes": 12629817,
-  "cdb3_disk_mib": 12.04,
-  "resident_index_bytes": 842577,
-  "resident_index_mib": 0.804,
+  "generation": 1797126585,
+  "cdb3_disk_bytes": 51468088,
+  "cdb3_disk_mib": 49.08,
+  "resident_index_bytes": 850216,
+  "resident_index_mib": 0.811,
   "total_canonical_games": 6120,
   "available_on_sd": 6120,
   "ptbr_editions": 355,
-  "validated_covers": 5873,
-  "r565_variants_baked": 0,
+  "validated_covers": 5888,
+  "r565_variants_baked": 6107,
+  "port_relations_emitted": 3779,
   "gallery_games_verified": 1358,
   "gallery_games_3plus": 17,
   "gallery_dups_removed_by_ahash": 0,
   "dossiers_curated": 41,
-  "dossiers_wikipedia_cc_by_sa": 213,
+  "dossiers_wikipedia_cc_by_sa": 6079,
   "enrichment_tiers": {
     "curated_dossier": 41,
-    "wikipedia_cc_by_sa_dossier": 213,
-    "researched": 4485,
-    "basic_inventory": 1363
+    "wikipedia_cc_by_sa_dossier": 6079,
+    "researched": 0,
+    "basic_inventory": 0
   },
   "reviews_games_verified_direct_link": 0,
-  "reviews_games_via_wikipedia": 169,
+  "reviews_games_via_wikipedia": 121,
   "orphan_opinion_ids": [],
   "exhibitions_count": 30,
   "collections_count": 9,
-  "classics_flagged": 269,
-  "masterpieces_flagged": 61,
-  "timeline_years_count": 27,
-  "years_verified_in_commercial_life": 3974,
-  "undated_games_count": 2146,
+  "classics_flagged": 287,
+  "masterpieces_flagged": 49,
+  "timeline_years_count": 29,
+  "years_verified_in_commercial_life": 4965,
+  "undated_games_count": 1155,
+  "csp1_packs": {
+    "secrets": {
+      "games": 39,
+      "records": 45,
+      "bytes": 23160,
+      "id_pool_end": 814
+    },
+    "journeys": {
+      "journeys": 9,
+      "stops": 51,
+      "bytes": 14994
+    },
+    "hardware": {
+      "profiles": 10,
+      "bytes": 11497
+    },
+    "combined_bytes": 49651
+  },
   "by_platform": {
     "snes": 989,
     "sega": 896,

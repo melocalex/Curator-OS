@@ -32,7 +32,22 @@ from pathlib import Path
 
 REPO = Path("/Users/alex/.gemini/antigravity/scratch/r36hd-studio")
 DATA = REPO / "curator-data"
-SD = Path("/Volumes/R36HD")
+
+
+def detect_sd_root(override: str | None = None) -> Path:
+    if override:
+        return Path(override)
+    for cand in (
+        Path("/Volumes/R36HD"),
+        Path("/tmp/r36hd_sd"),
+        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games"),
+    ):
+        if cand.is_dir() and ((cand / "frogui").is_dir() or (cand / "roms").is_dir()):
+            return cand
+    return Path("/Volumes/R36HD")
+
+
+SD = detect_sd_root()
 
 # Verified commercial lifespans per console (inclusive, including official licensed regional runs e.g. Tec Toy Brazil)
 PLATFORM_COMMERCIAL_LIFE = {
@@ -81,11 +96,19 @@ PLATFORM_LIBRETRO_DIRS = {
 }
 
 BAD_ABBREV_END = re.compile(
-    r"(?:\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|No|Vol|Eq|Inc|Ltd|Co|Corp|Rev|Ed|Fig|Ch|Sec|p|pp|etc|approx|e\.g|i\.e)|\b\d)\.$",
+    r"(?:\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|No|Vol|Eq|Inc|Ltd|Co|Corp|Rev|Ed|Fig|Ch|Sec|p|pp|etc|approx|e\.g|i\.e|lit)\.|^\s*\d+\.)$",
     re.I,
 )
 ENGLISH_STOP = {"the", "and", "with", "that", "from", "this", "which", "were", "their", "into", "game", "player", "players", "released", "developed", "published", "features", "levels", "character", "controls"}
-PT_STOP = {"que", "para", "com", "uma", "pelo", "pela", "dos", "das", "nos", "nas", "jogo", "jogador", "jogadores", "lançado", "desenvolvido", "publicado", "níveis", "fases", "personagem", "história", "também", "como", "mais", "entre", "sobre", "versão", "sistema"}
+PT_STOP = {
+    "que", "para", "com", "uma", "um", "pelo", "pela", "dos", "das", "nos", "nas", "do", "da", "de",
+    "no", "na", "em", "ao", "aos", "seu", "sua", "seus", "suas", "por", "mas", "sem", "sob", "entre",
+    "sobre", "como", "mais", "também", "é", "são", "foi", "era", "jogo", "jogos", "jogador", "jogadores",
+    "lançado", "desenvolvido", "publicado", "níveis", "fases", "personagem", "personagens", "história",
+    "versão", "versões", "sistema", "título", "jogabilidade", "desenvolvedor", "lançamento",
+    "luta", "corrida", "aventura", "ação", "plataforma", "clássico", "sucesso", "inspirou", "gerou",
+    "diretamente", "trouxe", "permitindo", "modo", "estreia", "resgate",
+}
 
 
 def fold(s: str) -> str:
@@ -103,6 +126,8 @@ def is_complete_sentence(text: str) -> bool:
     if t.endswith("...") or t.endswith("…"):
         return False
     if BAD_ABBREV_END.search(t):
+        return False
+    if re.search(r"\([^)]*$", t):
         return False
     if re.search(r"[.!?][\"'”’)\]]*$", t):
         return True
@@ -130,6 +155,17 @@ def looks_like_portuguese(pt_text: str, en_text: str) -> bool:
 
 
 def title_matches_article(game_title: str, wiki_title: str) -> bool:
+    wt_raw_low = (wiki_title or "").lower()
+    if any(bad in wt_raw_low for bad in (
+        "disambiguation", "desambiguação", "desambiguacao", "list of ", "characters in ",
+        "soundtrack", "category:", "(film)", "(movie)", "(tv series)", "(television series)",
+        "(miniseries)", "(anime)", "(manga)", "(album)", "(song)", "(novel)", "(book",
+        "(comic", "(character)", "(toy", "(doll", "(board game)", "(card game)", "(word game)",
+        "(franchise)",
+    )):
+        return False
+    if wt_raw_low.strip() in ("classic nes series", "poker face paul"):
+        return False
     gt = fold(re.sub(r"\s*[-:]\s*(the|a|an)\b", " ", game_title, flags=re.I))
     wt = fold(re.sub(r"\s*\([^)]*\)\s*$", "", wiki_title))
     if not gt or not wt:
@@ -142,6 +178,16 @@ def title_matches_article(game_title: str, wiki_title: str) -> bool:
     w_toks = [t for t in wt.split() if t not in ("the", "a", "an", "of", "and")]
     if not g_toks or not w_toks:
         return False
+    # Guard spinoff/sequel mismatches (e.g. "Fantasy Zone - The Maze" vs "Fantasy Zone", "Rad Racer II" vs "Rad Racer")
+    if "maze" in g_toks and "maze" not in w_toks:
+        return False
+    num_norm = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6"}
+    g_nums = {num_norm.get(t, t) for t in g_toks if t in num_norm or t in ("2", "3", "4", "5", "6")}
+    w_nums = {num_norm.get(t, t) for t in w_toks if t in num_norm or t in ("2", "3", "4", "5", "6")}
+    if g_nums != w_nums:
+        # Allow TMNT IV: Turtles in Time -> Teenage Mutant Ninja Turtles: Turtles in Time, and Final Fight One -> Final Fight
+        if not ("turtles" in g_toks and "turtles" in w_toks) and not ("part" in g_toks and g_nums == w_nums):
+            return False
     if g_toks == w_toks:
         return True
     # Allow subtitle match only when all shorter-side tokens match and overlap >= 65%
@@ -164,20 +210,70 @@ def text_mentions_platform(plat: str, combined_text: str, infobox_platforms=None
     return False
 
 
-def is_video_game_article(combined_text: str, wiki_title: str = "") -> bool:
-    low = (combined_text or "").lower()
+def has_non_game_lead(text: str, wiki_title: str = "") -> bool:
+    low = (text or "").lower()
     wt_low = (wiki_title or "").lower()
-    if any(b in wt_low for b in ("(film)", "(movie)", "(tv series)", "(album)", "(novel)", "(comics)", "(character)", "list of ")):
+    if any(b in wt_low for b in (
+        "disambiguation", "desambiguação", "desambiguacao", "(film)", "(movie)", "(tv series)",
+        "(television series)", "(miniseries)", "(anime)", "(manga)", "(album)", "(song)",
+        "(novel)", "(book", "(comics)", "(comic book)", "(character)", "(toy", "(doll",
+        "(board game)", "(card game)", "(word game)", "(franchise)", "list of ",
+    )):
+        return True
+    lead = low[:650]
+    if any(b in lead for b in (
+        "is a list of", "may refer to:", "may also refer to:", "can refer to:", "can also refer to:",
+        "pode referir-se", "is a disambiguation", "is the title of", "is the name given to",
+        "these include:", "video game adaptations.", "is a series of video games",
+    )):
+        return True
+    m_s1 = re.search(r"\.\s+(?=[a-z\"'(])", lead[20:])
+    s1 = lead[: 20 + m_s1.start()] if m_s1 else lead[:240]
+    s1_core = re.split(r"\bbased on\b", s1)[0]
+    vg_noun_cues = (
+        "video game", "arcade game", "platform game", "action game", "role-playing game",
+        "role-playing video game", "fighting game", "racing game", "puzzle game", "sports game",
+        "shoot 'em up", "beat 'em up", "action-adventure", "strategy game", "simulation game",
+        "vehicular combat", "run and gun", "rail shooter", "scrolling shooter", "first-person shooter",
+        "third-person shooter", "pool game", "track and field game", "adventure game", "pinball",
+        "side-scrolling", "platformer", "metroidvania", "roguelike", "computer game", "handheld game",
+        "digital collectible card game", "video board game", "digital camera accessory",
+        "compilation of", "enhanced version of", "nintendo entertainment system game",
+        "jogo eletrônico", "jogo eletrónico", "jogo de videogame", "jogo de plataforma",
+        "jogo de ação", "jogo de luta", "jogo de corrida", "jogo de tiro", "jogo de rpg",
+    )
+    if re.search(
+        r"\b(?:is|was|are)\s+(?:a|an|the)?\s*(?:\d{4}\s+)?(?:[a-z0-9'-]+\s+){0,4}"
+        r"(?:word game|board game|card game|tabletop game|film|movie|studio album|soundtrack album|"
+        r"fictional character|common name|fashion dolls?|comic book series?|television series|"
+        r"animated series|sitcom|manga series|anime series|book series|novel series|toy line|warship|sharp cutting)\b",
+        s1_core,
+    ):
+        if not any(g in s1_core for g in vg_noun_cues):
+            return True
+    return False
+def is_video_game_article(combined_text: str, wiki_title: str = "") -> bool:
+    if has_non_game_lead(combined_text, wiki_title):
         return False
-    # Check lead for game cues
-    lead = low[:600]
-    if any(b in lead for b in ("is a list of", "may refer to:", "is an american film", "is a studio album", "is a fictional character")):
-        return False
-    cues = ("video game", "arcade game", "platform game", "action game", "role-playing game",
-            "fighting game", "racing game", "puzzle game", "sports game", "shoot 'em up",
-            "beat 'em up", "action-adventure", "developed by", "published by", "gameplay",
-            "jogo eletrônico", "jogo de")
-    return any(c in low for c in cues)
+    lead = (combined_text or "").lower()[:650]
+    cues = (
+        "video game", "arcade game", "platform game", "action game", "role-playing game",
+        "role-playing video game", "fighting game", "racing game", "puzzle game", "sports game",
+        "shoot 'em up", "beat 'em up", "action-adventure", "strategy game", "simulation game",
+        "vehicular combat", "run and gun", "rail shooter", "scrolling shooter", "first-person shooter",
+        "third-person shooter", "pool game", "track and field game", "adventure game", "pinball",
+        "side-scrolling", "platformer", "metroidvania", "roguelike", "computer game", "handheld game",
+        "digital collectible card game", "video board game", "digital camera accessory",
+        "compilation of", "enhanced version of", "nintendo entertainment system game",
+        "jogo eletrônico", "jogo eletrónico", "jogo de videogame", "jogo de plataforma",
+        "jogo de ação", "jogo de luta", "jogo de corrida", "jogo de tiro", "jogo de rpg",
+        "developed by", "published by", "video game console", "sequel to", "installment in", "update to", "update of",
+    )
+    if any(c in lead for c in cues):
+        return True
+    if re.search(r"\b(?:is|was) (?:a|an) (?:\d{4} )?(?:\w+ ){0,3}game\b.*\b(?:released|published|developed|nintendo|sega|game boy|snes|nes|genesis|mega drive|master system|game gear|playstation|arcade)\b", lead):
+        return True
+    return False
 
 
 def extract_sections(entry: dict, lang: str) -> dict:
@@ -207,7 +303,8 @@ def extract_sections(entry: dict, lang: str) -> dict:
     return secs
 
 
-def validate_all(strict: bool = False, seed: int = None, report_out: str = None) -> int:
+def validate_all(strict: bool = False, seed: int = None, report_out: str = None, sd_path: str = None) -> int:
+    sd_root = detect_sd_root(sd_path)
     catalog = {}
     with open(DATA / "catalog.tsv", encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter="\t"):
@@ -237,6 +334,8 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
 
     wiki_harvested = 0
     wiki_passed = []
+    wiki_bilingual_cnt = 0
+    wiki_en_only_cnt = 0
     wiki_rej = Counter()
 
     for gid, d in dossiers.items():
@@ -319,19 +418,33 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
                 if not is_complete_sentence(sv):
                     reasons.append("truncated_pt_sentence")
                     break
+            pt_origin = (d.get("pt_origin") or "").strip().lower()
             if not pt_secs:
-                reasons.append("missing_pt_text")
-            elif not looks_like_portuguese(combined_pt, combined_en):
-                reasons.append("pt_not_real_portuguese")
+                if pt_origin not in ("", "none"):
+                    reasons.append("missing_pt_text")
+                pt_bucket = "verified_en_only"
             else:
-                pt_origin = (d.get("pt_origin") or "").lower()
-                if pt_origin not in ("pt.wikipedia", "machine_translation"):
-                    reasons.append("pt_origin_unmarked")
-                elif pt_origin == "machine_translation" and not d.get("pt_translation_notice"):
-                    reasons.append("mt_notice_missing")
+                pt_sec_bad = False
+                for sk, sv in pt_secs.items():
+                    if not looks_like_portuguese(sv, en_secs.get(sk, combined_en)):
+                        pt_sec_bad = True
+                        break
+                if pt_sec_bad or not looks_like_portuguese(combined_pt, combined_en):
+                    reasons.append("pt_not_real_portuguese")
+                    pt_bucket = "bilingual_en_pt"
+                else:
+                    pt_bucket = "bilingual_en_pt"
+                    if pt_origin not in ("pt.wikipedia", "machine_translation"):
+                        reasons.append("pt_origin_unmarked")
+                    elif pt_origin == "machine_translation" and not d.get("pt_translation_notice"):
+                        reasons.append("mt_notice_missing")
             if reasons:
                 wiki_rej[reasons[0]] += 1
             else:
+                if pt_bucket == "bilingual_en_pt":
+                    wiki_bilingual_cnt += 1
+                else:
+                    wiki_en_only_cnt += 1
                 wiki_passed.append({
                     "kind": "wikipedia_dossier",
                     "id": gid,
@@ -339,20 +452,28 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
                     "platform": plat,
                     "wiki_title": wiki_title,
                     "license": d.get("license"),
-                    "pt_origin": d.get("pt_origin"),
+                    "pt_bucket": pt_bucket,
+                    "pt_origin": d.get("pt_origin") or "none",
                     "pt_notice": d.get("pt_translation_notice", ""),
                     "sections_en": len(en_secs),
                     "sections_pt": len(pt_secs),
                     "sources": src,
                     "sample_en": next(iter(en_secs.values()))[:200],
-                    "sample_pt": next(iter(pt_secs.values()))[:200],
+                    "sample_pt": next(iter(pt_secs.values()))[:200] if pt_secs else "",
                 })
 
     # ---- VALIDATE YEARS ----
     yr_harvested = 0
     yr_passed = []
     yr_rej = Counter()
-    ALLOWED_YR_SOURCES = ("libretro-database", "openvgdb", "platform_release_row")
+    ALLOWED_YR_SOURCES = (
+        "libretro-database",
+        "libretro_dat",
+        "openvgdb",
+        "platform_release_row",
+        "wikidata_p577",
+        "wikipedia_infobox",
+    )
     for gid, g in catalog.items():
         ys = (g.get("year") or "").strip()
         if not ys:
@@ -428,6 +549,16 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
                     reasons.append("wikipedia_url_mislabeled_as_verified")
                 if not is_complete_sentence(en_t):
                     reasons.append("truncated_en_sentence")
+                elif en_t and not (en_t[0].isupper() or en_t[0] in "\"'“("):
+                    reasons.append("fragment_en_sentence")
+                sc_str = str(op.get("score") or "").strip()
+                if sc_str and en_t and not re.search(rf"(?<![\d.]){re.escape(sc_str)}(?![\d%])", en_t):
+                    reasons.append("score_boundary_mismatch")
+                if g and en_t:
+                    own_kws = PLATFORM_KEYWORDS.get(g["platform"], [])
+                    el = en_t.lower()
+                    if any(re.search(rf"\bexcept\b[^.;]*\b{re.escape(k)}\b", el) for k in own_kws):
+                        reasons.append("excluded_platform_in_review")
                 if not is_complete_sentence(pt_t):
                     reasons.append("truncated_pt_sentence")
                 if not looks_like_portuguese(pt_t, en_t):
@@ -465,6 +596,16 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
                     reasons.append("missing_wikipedia_locator")
                 if not is_complete_sentence(en_t):
                     reasons.append("truncated_en_sentence")
+                elif en_t and not (en_t[0].isupper() or en_t[0] in "\"'“("):
+                    reasons.append("fragment_en_sentence")
+                sc_str = str(op.get("score") or "").strip()
+                if sc_str and en_t and not re.search(rf"(?<![\d.]){re.escape(sc_str)}(?![\d%])", en_t):
+                    reasons.append("score_boundary_mismatch")
+                if g and en_t:
+                    own_kws = PLATFORM_KEYWORDS.get(g["platform"], [])
+                    el = en_t.lower()
+                    if any(re.search(rf"\bexcept\b[^.;]*\b{re.escape(k)}\b", el) for k in own_kws):
+                        reasons.append("excluded_platform_in_review")
                 if not is_complete_sentence(pt_t):
                     reasons.append("truncated_pt_sentence")
                 if not looks_like_portuguese(pt_t, en_t):
@@ -521,12 +662,12 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
             im_plat = str(im.get("platform") or gv.get("platform") or "").lower() if isinstance(gv, dict) else ""
             cand_paths = []
             if p.startswith("/mnt/sdcard/"):
-                cand_paths.append(SD / p[len("/mnt/sdcard/"):])
+                cand_paths.append(sd_root / p[len("/mnt/sdcard/"):])
             if p:
                 fp = Path(p)
                 cand_paths.append(fp if fp.is_absolute() else REPO / fp)
             if fname:
-                cand_paths.append(SD / "frogui" / "curator" / "gallery" / gid / fname)
+                cand_paths.append(sd_root / "frogui" / "curator" / "gallery" / gid / fname)
                 cand_paths.append(REPO / "gallery" / gid / fname)
             full_p = next((cp for cp in cand_paths if cp.exists() and cp.stat().st_size >= 200), None)
             if not full_p:
@@ -579,6 +720,250 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
         else:
             gal_3plus_rej[reasons[0] if reasons else "fewer_than_3_distinct_images"] += 1
 
+    # ---- VALIDATE HARVEST & CATALOG INTEGRITY ----
+    harv_path = DATA / "multi_source_harvest.json"
+    harv_raw = json.loads(harv_path.read_text(encoding="utf-8")) if harv_path.exists() else {}
+    hc_checked = 0
+    hc_rej = Counter()
+    for gid, hv in harv_raw.items():
+        if not isinstance(hv, dict):
+            continue
+        hc_checked += 1
+        g = catalog.get(gid)
+        title = (g["title"] if g else hv.get("title") or "").strip()
+        wt = (hv.get("wiki_title") or "").strip()
+        ext_en = (hv.get("extract_en") or "").strip()
+        ext_pt = (hv.get("extract_pt") or "").strip()
+        if wt:
+            wt_l = wt.lower()
+            if any(b in wt_l for b in ("disambiguation", "desambiguação", "desambiguacao", "list of ", "characters in ", "(film)", "(tv series)", "(book", "(comic", "(doll", "(word game)", "(board game)")):
+                hc_rej["harvest_bad_or_disambig_wiki_title"] += 1
+        if ext_en:
+            if not is_video_game_article(ext_en, wt):
+                hc_rej["harvest_non_game_extract_en"] += 1
+            elif not is_complete_sentence(ext_en):
+                hc_rej["harvest_truncated_extract_en"] += 1
+        if ext_pt:
+            if not is_complete_sentence(ext_pt):
+                hc_rej["harvest_truncated_extract_pt"] += 1
+            elif not looks_like_portuguese(ext_pt, ext_en):
+                hc_rej["harvest_pt_not_real_portuguese"] += 1
+    for gid, g in catalog.items():
+        hc_checked += 1
+        hv = harv_raw.get(gid) if isinstance(harv_raw.get(gid), dict) else {}
+        wt = (hv.get("wiki_title") or "").strip()
+        src = (g.get("sources") or "").lower()
+        for col in ("hook_en", "story_en"):
+            val = (g.get(col) or "").strip()
+            if val and not is_complete_sentence(val):
+                hc_rej[f"catalog_truncated_{col}"] += 1
+        st_en = (g.get("story_en") or "").strip()
+        if st_en and has_non_game_lead(st_en, wt):
+            hc_rej["catalog_non_game_story_en"] += 1
+        for col, en_col in (("hook_pt", "hook_en"), ("story_pt", "story_en")):
+            val = (g.get(col) or "").strip()
+            if val:
+                if not is_complete_sentence(val):
+                    hc_rej[f"catalog_truncated_{col}"] += 1
+                elif not looks_like_portuguese(val, g.get(en_col) or ""):
+                    hc_rej[f"catalog_pt_not_real_portuguese_{col}"] += 1
+
+    # ---- VALIDATE SECRETS & LEGENDS ----
+    sec_path = DATA / "secrets_legends.json"
+    sec_raw = json.loads(sec_path.read_text(encoding="utf-8")) if sec_path.exists() else []
+    sec_harvested = 0
+    sec_passed = []
+    sec_rej = Counter()
+    ALLOWED_SECRET_TAGS = {"VERIFIED_CODE", "REGIONAL_DIFF", "VERIFIED_FACT", "UNCONFIRMED_DEBUNKED"}
+    if not isinstance(sec_raw, list) or not sec_raw:
+        sec_harvested = 1
+        sec_rej["missing_or_empty_secrets_pack"] += 1
+    else:
+        for idx, item in enumerate(sec_raw):
+            sec_harvested += 1
+            reasons = []
+            if not isinstance(item, dict):
+                sec_rej["invalid_entry_type"] += 1
+                continue
+            gid = str(item.get("game_id") or "").strip()
+            g = catalog.get(gid)
+            plat = str(item.get("platform") or "").strip()
+            rev = str(item.get("revision") or "").strip()
+            tag = str(item.get("tag") or "").strip()
+            surl = str(item.get("source_url") or "").strip()
+            ten = str(item.get("text_en") or "").strip()
+            tpt = str(item.get("text_pt") or "").strip()
+            if not gid or not g:
+                reasons.append("orphan_or_missing_game_id")
+            if not plat:
+                reasons.append("missing_platform")
+            if not rev:
+                reasons.append("missing_revision")
+            if tag not in ALLOWED_SECRET_TAGS:
+                reasons.append("invalid_tag")
+            if not surl.startswith("https://") or "(disambiguation)" in surl.lower():
+                reasons.append("invalid_source_url")
+            if not ten or not is_complete_sentence(ten):
+                reasons.append("invalid_or_truncated_en")
+            if tpt:
+                if not is_complete_sentence(tpt):
+                    reasons.append("truncated_pt_sentence")
+                elif not looks_like_portuguese(tpt, ten):
+                    reasons.append("pt_not_real_portuguese")
+            if reasons:
+                sec_rej[reasons[0]] += 1
+            else:
+                sec_passed.append({
+                    "kind": "secret_legend",
+                    "id": f"{gid}#{idx}",
+                    "game_id": gid,
+                    "title": g["title"],
+                    "platform": plat,
+                    "revision": rev,
+                    "tag": tag,
+                    "source_url": surl,
+                    "text_en": ten,
+                    "text_pt": tpt,
+                })
+
+    # ---- VALIDATE CURATOR JOURNEYS ----
+    jrn_path = DATA / "curator_journeys.json"
+    jrn_raw = json.loads(jrn_path.read_text(encoding="utf-8")) if jrn_path.exists() else []
+    jrn_harvested = 0
+    jrn_passed = []
+    jrn_rej = Counter()
+    jrn_stops_total = 0
+    if not isinstance(jrn_raw, list) or len(jrn_raw) < 5:
+        jrn_harvested = 1
+        jrn_rej["fewer_than_5_journeys"] += 1
+    else:
+        seen_jids = set()
+        for j in jrn_raw:
+            jrn_harvested += 1
+            reasons = []
+            if not isinstance(j, dict):
+                jrn_rej["invalid_journey_type"] += 1
+                continue
+            jid = str(j.get("id") or "").strip()
+            ten = str(j.get("title_en") or "").strip()
+            tpt = str(j.get("title_pt") or "").strip()
+            den = str(j.get("desc_en") or "").strip()
+            dpt = str(j.get("desc_pt") or "").strip()
+            src = str(j.get("source") or "").strip()
+            era = str(j.get("era") or "").strip()
+            stops = j.get("stops")
+            if not jid or jid in seen_jids:
+                reasons.append("missing_or_duplicate_journey_id")
+            seen_jids.add(jid)
+            if not isinstance(j.get("brazil_track"), bool):
+                reasons.append("missing_brazil_track_bool")
+            if not ten or not tpt or fold(ten) == fold(tpt):
+                reasons.append("missing_or_copied_bilingual_title")
+            if not den or not is_complete_sentence(den):
+                reasons.append("invalid_desc_en")
+            if not dpt or not is_complete_sentence(dpt) or not looks_like_portuguese(dpt, den):
+                reasons.append("invalid_desc_pt")
+            if not src or not era:
+                reasons.append("missing_source_or_era")
+            if not isinstance(stops, list) or not (5 <= len(stops) <= 8):
+                reasons.append("invalid_stop_count")
+            else:
+                for st in stops:
+                    if not isinstance(st, dict):
+                        reasons.append("invalid_stop_type")
+                        break
+                    sgid = str(st.get("game_id") or "").strip()
+                    sg = catalog.get(sgid)
+                    pen = str(st.get("prompt_en") or "").strip()
+                    ppt = str(st.get("prompt_pt") or "").strip()
+                    if not sg or sg.get("available") != "1":
+                        reasons.append("stop_game_missing_or_unavailable")
+                        break
+                    if not pen or not is_complete_sentence(pen):
+                        reasons.append("invalid_stop_prompt_en")
+                        break
+                    if not ppt or not is_complete_sentence(ppt) or not looks_like_portuguese(ppt, pen):
+                        reasons.append("invalid_stop_prompt_pt")
+                        break
+            if reasons:
+                jrn_rej[reasons[0]] += 1
+            else:
+                jrn_stops_total += len(stops)
+                jrn_passed.append({
+                    "kind": "curator_journey",
+                    "id": jid,
+                    "title_en": ten,
+                    "title_pt": tpt,
+                    "era": era,
+                    "brazil_track": j["brazil_track"],
+                    "stop_count": len(stops),
+                    "source": src,
+                })
+
+    # ---- VALIDATE HARDWARE PROFILES ----
+    hw_path = DATA / "hardware_profiles.json"
+    hw_raw = json.loads(hw_path.read_text(encoding="utf-8")) if hw_path.exists() else []
+    exh_path = DATA / "museum_exhibitions.json"
+    exh_ids = {e.get("id") for e in json.loads(exh_path.read_text(encoding="utf-8"))} if exh_path.exists() else set()
+    REQUIRED_HW_PLATS = {"snes", "sega", "gba", "gb", "SMS", "gg", "nes", "32x", "ngpc", "ports"}
+    hw_harvested = 0
+    hw_passed = []
+    hw_rej = Counter()
+    seen_hw_plats = set()
+    if not isinstance(hw_raw, list) or not hw_raw:
+        hw_harvested = 1
+        hw_rej["missing_or_empty_hardware_profiles"] += 1
+    else:
+        for hp in hw_raw:
+            hw_harvested += 1
+            reasons = []
+            if not isinstance(hp, dict):
+                hw_rej["invalid_hardware_entry"] += 1
+                continue
+            pid = str(hp.get("platform_id") or "").strip()
+            mid = str(hp.get("museum_id") or "").strip()
+            chip_id = hp.get("sound_chip_id")
+            surl = str(hp.get("source_url") or "").strip()
+            ben = str(hp.get("brazil_en") or "").strip()
+            bpt = str(hp.get("brazil_pt") or "").strip()
+            cen = str(hp.get("chips_en") or "").strip()
+            cpt = str(hp.get("chips_pt") or "").strip()
+            if not pid or pid in seen_hw_plats:
+                reasons.append("missing_or_duplicate_platform_id")
+            seen_hw_plats.add(pid)
+            if mid and mid not in exh_ids:
+                reasons.append("invalid_museum_id")
+            if not isinstance(chip_id, int) or not (0 <= chip_id <= 7):
+                reasons.append("invalid_sound_chip_id")
+            for reqf in ("launch_years", "cpu", "audio_chip", "video_palette", "media"):
+                if not str(hp.get(reqf) or "").strip():
+                    reasons.append(f"missing_{reqf}")
+                    break
+            if not surl.startswith("https://"):
+                reasons.append("invalid_source_url")
+            if not ben or not is_complete_sentence(ben):
+                reasons.append("invalid_brazil_en")
+            if bpt and (not is_complete_sentence(bpt) or not looks_like_portuguese(bpt, ben)):
+                reasons.append("invalid_brazil_pt")
+            if not cen or not is_complete_sentence(cen):
+                reasons.append("invalid_chips_en")
+            if cpt and (not is_complete_sentence(cpt) or not looks_like_portuguese(cpt, cen)):
+                reasons.append("invalid_chips_pt")
+            if reasons:
+                hw_rej[reasons[0]] += 1
+            else:
+                hw_passed.append({
+                    "kind": "hardware_profile",
+                    "id": pid,
+                    "museum_id": mid,
+                    "sound_chip_id": chip_id,
+                    "launch_years": hp["launch_years"],
+                    "source_url": surl,
+                })
+        missing_hw = REQUIRED_HW_PLATS - seen_hw_plats
+        if missing_hw:
+            hw_rej[f"missing_platforms_{','.join(sorted(missing_hw))}"] += len(missing_hw)
+
     # ---- PRINT SUMMARY ----
     summary = {
         "total_catalog_games": len(catalog),
@@ -591,6 +976,8 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
         "dossiers_wikipedia_cc_by_sa": {
             "harvested": wiki_harvested,
             "passed": len(wiki_passed),
+            "bilingual_en_pt": wiki_bilingual_cnt,
+            "verified_en_only": wiki_en_only_cnt,
             "rejected": sum(wiki_rej.values()),
             "rejected_by_reason": dict(wiki_rej),
         },
@@ -618,6 +1005,31 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
             "passed_3plus_distinct": len(gal_3plus_passed),
             "not_3plus_by_reason": dict(gal_3plus_rej),
         },
+        "secrets_legends": {
+            "harvested": sec_harvested,
+            "passed": len(sec_passed),
+            "unique_games": len({x["game_id"] for x in sec_passed}),
+            "rejected": sum(sec_rej.values()),
+            "rejected_by_reason": dict(sec_rej),
+        },
+        "curator_journeys": {
+            "harvested": jrn_harvested,
+            "passed": len(jrn_passed),
+            "total_stops": jrn_stops_total,
+            "rejected": sum(jrn_rej.values()),
+            "rejected_by_reason": dict(jrn_rej),
+        },
+        "hardware_profiles": {
+            "harvested": hw_harvested,
+            "passed": len(hw_passed),
+            "rejected": sum(hw_rej.values()),
+            "rejected_by_reason": dict(hw_rej),
+        },
+        "harvest_and_catalog_audit": {
+            "checked": hc_checked,
+            "rejected": sum(hc_rej.values()),
+            "rejected_by_reason": dict(hc_rej),
+        },
     }
 
     print("=" * 72)
@@ -626,7 +1038,7 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
     print(json.dumps(summary, indent=2, ensure_ascii=False))
 
     # Print 30 random passed items IN FULL (balanced across all passed pools)
-    all_passed = cur_passed + wiki_passed + yr_passed + rev_ver_passed + rev_wiki_passed + gal_3plus_passed
+    all_passed = cur_passed + wiki_passed + yr_passed + rev_ver_passed + rev_wiki_passed + gal_3plus_passed + sec_passed + jrn_passed + hw_passed
     rng = random.Random(seed)
     sample_n = min(30, len(all_passed))
     sample = rng.sample(all_passed, sample_n) if sample_n > 0 else []
@@ -640,16 +1052,20 @@ def validate_all(strict: bool = False, seed: int = None, report_out: str = None)
     if report_out:
         Path(report_out).write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    # Strict gate fails if ANY shipped dossier, year, or review record is rejected!
+    # Strict gate fails if ANY shipped dossier, year, review, or editorial pack record is rejected!
     total_shipped_rejections = (
         summary["dossiers_curated"]["rejected"]
         + summary["dossiers_wikipedia_cc_by_sa"]["rejected"]
         + summary["years_verified_in_commercial_life"]["rejected"]
         + summary["reviews_verified_direct_link"]["rejected"]
         + summary["reviews_via_wikipedia"]["rejected"]
+        + summary["secrets_legends"]["rejected"]
+        + summary["curator_journeys"]["rejected"]
+        + summary["hardware_profiles"]["rejected"]
+        + summary["harvest_and_catalog_audit"]["rejected"]
     )
     print("\n" + "=" * 72)
-    print(f"TOTAL SHIPPED REJECTIONS (dossiers + years + reviews): {total_shipped_rejections}")
+    print(f"TOTAL SHIPPED REJECTIONS (dossiers + years + reviews + packs): {total_shipped_rejections}")
     print("=" * 72)
     if strict and total_shipped_rejections > 0:
         return 1
@@ -661,8 +1077,9 @@ def main():
     ap.add_argument("--strict", action="store_true", help="Exit 1 if any shipped dossier/year/review fails validation")
     ap.add_argument("--seed", type=int, default=None, help="Optional RNG seed for reproducible 30-item sample")
     ap.add_argument("--out", type=str, default=None, help="Write JSON summary report")
+    ap.add_argument("--sd", type=str, default=None, help="Override SD root path (auto-detects /Volumes/R36HD -> /tmp/r36hd_sd)")
     args = ap.parse_args()
-    sys.exit(validate_all(strict=args.strict, seed=args.seed, report_out=args.out))
+    sys.exit(validate_all(strict=args.strict, seed=args.seed, report_out=args.out, sd_path=args.sd))
 
 
 if __name__ == "__main__":

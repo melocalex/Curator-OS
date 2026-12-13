@@ -13,6 +13,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <time.h>
+#include <unistd.h>
 
 #ifndef RGB565
 #define RGB565(r, g, b) ((uint16_t)((((r) & 0xF8) << 8) | (((g) & 0xFC) << 3) | ((b) >> 3)))
@@ -329,6 +330,8 @@ static void curator_prefs_save(void) {
         if (g_prefs.emu_core_idx[pi] > 0)
             fprintf(f, "emu_core_%d=%d\n", pi, g_prefs.emu_core_idx[pi]);
     }
+    fflush(f);
+    fsync(fileno(f));
     fclose(f);
     rename(tmp_path, CURATOR_PREFS_FILE);
 }

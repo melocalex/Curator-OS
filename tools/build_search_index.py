@@ -19,6 +19,7 @@ Outputs BOTH:
 """
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import re
@@ -36,6 +37,20 @@ DOSSIERS_PATH = DATA / "deep_dossiers.json"
 EXHIBITS_PATH = DATA / "museum_exhibitions.json"
 OUT_SQLITE = DATA / "search_index.sqlite"
 OUT_CSX = DATA / "curator_search.idx"
+
+
+def detect_sd_root(override: str | None = None) -> Path | None:
+    if override:
+        p = Path(override)
+        return p if p.is_dir() else None
+    for cand in (
+        Path("/Volumes/R36HD"),
+        Path("/tmp/r36hd_sd"),
+        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games"),
+    ):
+        if cand.is_dir() and ((cand / "frogui").is_dir() or (cand / "roms").is_dir()):
+            return cand
+    return None
 
 PLAT_META = [
     ("snes",   ["snes", "super", "supernintendo", "sfc", "16bit"]),
@@ -223,6 +238,11 @@ def load_cdb3(path: Path):
     return games
 
 def main():
+    ap = argparse.ArgumentParser(description="Build CSX1 & SQLite search indexes from CDB3")
+    ap.add_argument("--sd", type=str, default=None, help="Optional SD root to sync curator_search.idx")
+    args = ap.parse_args()
+    sd_root = detect_sd_root(args.sd)
+
     t0 = time.time()
     games = load_cdb3(CDB3_PATH)
     n = len(games)
@@ -480,6 +500,16 @@ def main():
         f.flush()
         os.fsync(f.fileno())
     os.replace(tmp_csx, OUT_CSX)
+    if sd_root:
+        sd_csx = sd_root / "frogui" / "curator" / "curator_search.idx"
+        sd_csx.parent.mkdir(parents=True, exist_ok=True)
+        sd_tmp = sd_csx.with_suffix(".idx.tmp")
+        sd_tmp.write_bytes(OUT_CSX.read_bytes())
+        with sd_tmp.open("r+b") as sf:
+            sf.flush()
+            os.fsync(sf.fileno())
+        os.replace(sd_tmp, sd_csx)
+        print(f"Synced {OUT_CSX.name} -> {sd_csx}", flush=True)
 
     # ---- 2. Write SQLite + FTS5 Search Database: curator-data/search_index.sqlite ----
     tmp_sql = OUT_SQLITE.with_suffix(".sqlite.tmp")

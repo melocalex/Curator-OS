@@ -1,0 +1,366 @@
+{
+  "fixture_id": "adventure_island_ii_gb_gemini_3_8_verbatim",
+  "immutable": true,
+  "trust_level": "untrusted_model_output",
+  "notes": "Exact verbatim prompt and Gemini 3.8 Flash response provided by the user for Adventure Island II: Aliens in Paradise (Game Boy, USA, 1993, pt-BR). Preserved unmodified as a regression fixture for structural repair, schema validation, claim/evidence quarantine, and local identity resolution.",
+  "input": {
+    "game_title": "Adventure Island II: Aliens in Paradise",
+    "platform": "Game Boy",
+    "release_year": 1993,
+    "region": "USA",
+    "language": "pt-BR"
+  },
+  "raw_model_output": {
+    "schema_version": "1.0",
+    "language": "pt-BR",
+    "identity": {
+      "title": "Adventure Island II: Aliens in Paradise",
+      "original_title": "高橋名人の冒険島III",
+      "platform": "Game Boy",
+      "release_year": 1993,
+      "region": "USA",
+      "franchise": "Adventure Island",
+      "alternate_titles": [
+        "Takahashi Meijin no Bōken Jima III",
+        "Takahashi Meijin no Bouken Jima III",
+        "Adventure Island II",
+        "Adventure Island 2: Aliens in Paradise"
+      ],
+      "genre": [
+        "Plataforma",
+        "Ação"
+      ],
+      "developers": [
+        "Now Production"
+      ],
+      "publishers": [
+        "Hudson Soft",
+        "Hudson Soft USA"
+      ],
+      "release_dates": [
+        {
+          "region": "USA",
+          "date": "1993-02-01"
+        },
+        {
+          "region": "JP",
+          "date": "1993-02-26"
+        },
+        {
+          "region": "EU",
+          "date": "1993-10-01"
+        }
+      ],
+      "players_min": 1,
+      "players_max": 1,
+      "gameplay_modes": [
+        "Single-player"
+      ]
+    },
+    "editorial": {
+      "headline": "A Odisseia Portátil de Master Higgins Contra Invasores Cósmicos",
+      "short_description": "Lançado em 1993 para o Game Boy, Adventure Island II: Aliens in Paradise adapta com maestria o terceiro título da franquia no NES. Enfrentando uma invasão alienígena com cinco montarias jurássicas, o jogo traz refinamentos ergonômicos essenciais, como sistema de senhas e mapa livre, consolidando-se como um dos melhores jogos de plataforma do portátil.",
+      "historical_narrative": "No início de 1993, o Game Boy da Nintendo já havia transcendido o status de mero fenômeno passageiro para se estabelecer como uma das plataformas mais duradouras da história dos videogames. Simultaneamente, a indústria japonesa vivia um momento de transição acelerada: o Super Nintendo e o Sega Mega Drive dominavam as atenções domésticas com gráficos de 16 bits, relegando os consoles de 8 bits ao papel de mercado secundário. Para a Hudson Soft, contudo, o hardware clássico ainda era uma mina de ouro conceitual, especialmente sua prolífica série estrelada por Master Higgins (conhecido no Japão como Takahashi Meijin).\n\nQuando a desenvolvedora externa Now Production foi incumbida de transportar as aventuras tropicais para o formato portátil, enfrentou um dilema de nomenclatura no Ocidente. O primeiro cartucho de Game Boy, lançado em 1992 apenas como 'Adventure Island', era na verdade uma conversão de Adventure Island II do NES. Consequentemente, ao adaptarem o recém-lançado Adventure Island 3 do console de mesa para a tela monocromática em 1993, a publicadora americana optou pelo subtítulo 'Adventure Island II: Aliens in Paradise', evitando confusão direta com o catálogo caseiro, mas criando uma peculiaridade cronológica que intriga historiadores até hoje.\n\nMais do que uma simples redução gráfica em tons de cinza, Aliens in Paradise representou uma das adaptações mais inteligentes de um jogo de console de mesa para o ambiente móvel. Ao invés de forçar uma réplica cega, a Now Production reestruturou o ritmo da jornada: implementou um sistema nativo de senhas para contornar a fragilidade das pilhas do portátil e alterou a navegação do mapa-múndi para permitir que fases concluídas pudessem ser revisitadas livremente. Em uma era em que muitas conversões portáteis sofriam com lentidão, detecção de colisão truncada e campo visual claustrofóbico, esta produção destacou-se por sua fluidez notável e responsividade exemplar, entregando uma experiência de escala comparável aos clássicos de mesa diretamente no bolso do jogador.",
+      "story_and_setting": "A trama rompe sutilmente com a rotina mística dos jogos anteriores, nos quais o arqui-inimigo era invariavelmente o feiticeiro Witch Doctor. Em Aliens in Paradise, Master Higgins desfruta de um dia sereno em sua ilha paradisíaca ao lado de sua namorada — identificada ora como Tina, ora como Jeannie Jungle nos manuais ocidentais — quando um disco voador alienígena rasga os céus tropicais e a sequestra por meio de um feixe de luz trator. Sem hesitar, Higgins parte em uma expedição de resgate que se estende por oito arquipélagos inexplorados, cada um dominado por monstros nativos modificados pela influência extraterrestre. A atmosfera combina o folclore pré-histórico de praias, florestas densas, vulcões incandescentes e geleiras escorregadias com a presença inusitada de naves espaciais e tecnologia alienígena.",
+      "gameplay_analysis": "Em seu núcleo, Adventure Island II: Aliens in Paradise preserva a fórmula clássica de progressão lateral ritmada por urgência constante: a barra de energia de Master Higgins funciona como um cronômetro regressivo implacável, obrigando o jogador a coletar frutas, carne e leite com frequência ininterrupta para evitar a morte por inanição. A grande evolução estrutural reside no arsenal e na gestão de inventário pré-fase. Antes de adentrar qualquer estágio, o jogador pode equipar itens armazenados, incluindo o tradicional machado de pedra, o bumerangue — que ataca em trajetória parabólica e recolhe itens à distância —, cristais de proteção que garantem um impacto de tolerância e cinco espécies distintas de dinossauros aliados.\n\nCada réptil parceiro altera drasticamente a travessia: o Camptossauro azul desfere ataques com a cauda e não derrapa no gelo; o vermelho cospe bolas de fogo e caminha imune sobre lava; o Pteranodonte sobrevoa abismos bombardeando inimigos com pedras; o Elasmossauro cruza trechos subaquáticos com grande agilidade; e o novo Triceratops verde enrola-se em uma esfera rolante destruidora, sendo invulnerável a areias movediças. Higgins também dispõe da capacidade de agachar, ausente nos primeiros títulos da franquia, oferecendo maior precisão para esquivar-se de projéteis em uma tela de dimensões restritas.",
+      "development_history": "A trajetória de desenvolvimento de Aliens in Paradise está intimamente ligada à Now Production, estúdio fundado em Osaka em 1986 que atuou como força de trabalho anônima em dezenas de sucessos para Namco, Capcom e Hudson Soft. Após o êxito técnico obtido em Adventure Island II e Adventure Island 3 no Famicom/NES, a equipe foi encarregada de sintetizar o terceiro jogo para a arquitetura do processador Sharp LR35902 do Game Boy.\n\nO principal obstáculo residia no gerenciamento de espaço e resolução. O display de matriz de pontos do portátil oferecia apenas 160 por 144 pixels com quatro tons de cinza, o que tornava inviável transferir os cenários do NES sem ajustes de legibilidade. Para contornar a desorientação espacial do jogador, a equipe refez os mapas das fases, espaçando armadilhas e diminuindo o tamanho relativo de alguns elementos interativos. O time de engenharia gráfica redesenhou os sprites para maximizar o contraste contra cenários pontilhados, garantindo que projéteis pequenos e insetos voadores não desaparecessem em meio à ação frenética.\n\nNa parte de áudio, os compositores Miyoshi Okuyama e Hirohiko Takayama adaptaram a trilha sonora original do NES para os quatro canais sonoros do Game Boy (dois canais de onda quadrada, um de onda programável e um gerador de ruído branco). O resultado foi uma trilha enérgica e vibrante, que manteve o suingue caribenho e o ritmo acelerado característicos da franquia, demonstrando domínio maduro das peculiaridades sonoras do circuito de áudio integrado do portátil.",
+      "technical_analysis": "Operando em um cartucho convencional sem chips auxiliares de memória complexos, o jogo atinge uma taxa de quadros notavelmente estável, com ausência quase total de cintilação ('sprite flickering') ou desacelerações, mesmo quando múltiplos projéteis e companheiros de montaria compartilham a tela. O gerenciamento de memória RAM é otimizado para comportar o inventário expansivo de até oito categorias de itens salvos entre os estágios. O motor de jogo lida com física de inércia escorregadia, aceleração em esteiras e rolagem multidirecional suave em áreas secretas, estabelecendo-se como uma vitrine de precisão técnica para o hardware da primeira geração do Game Boy.",
+      "critical_reception": "Na época de seu lançamento em 1993, Adventure Island II: Aliens in Paradise recebeu avaliações mistas a favoráveis da imprensa especializada. Revistas europeias e americanas apontaram que, embora a mecânica de sobrevivência por coleta de comida estivesse se tornando um padrão repetitivo em comparação à revolução trazida por lançamentos contemporâneos de plataforma, o título era tecnicamente irretocável para o Game Boy. Na Alemanha, a revista Total! concedeu nota 55%, criticando a monotonia da fórmula e comparando-o desfavoravelmente à variedade lúdica de Super Mario Land 2: 6 Golden Coins, embora reconhecesse seus méritos para os fãs obstinados do gênero. No Japão, a revista Famicom Tsūshin (Famitsu) atribuiu uma pontuação agregada de 22 de 40 pontos em sua edição de março de 1993.\n\nRetrospectivamente, a percepção crítica melhorou de maneira substancial. Críticos modernos destacam que a versão portátil muitas vezes supera a encarnação original de NES graças à introdução do sistema de senhas e à liberdade de locomoção no mapa. Em análise retrospectiva de 2009, o portal Nintendo Life conferiu nota 9/10, definindo o cartucho como uma das experiências de plataforma pura mais refinadas e satisfatórias disponíveis na biblioteca monocromática do portátil.",
+      "public_reception": "Entre o público entusiasta e a comunidade retrô, Adventure Island II: Aliens in Paradise é lembrado com carinho como uma joia oculta ('hidden gem') do Game Boy. Os jogadores celebram com frequência a variedade proporcionada pelas cinco montarias de dinossauros, que transformam trechos punitivos em travessias dinâmicas e empoderadoras. A inclusão do sistema de senhas é amplamente apontada pela comunidade como o fator determinante que tornou a conclusão do jogo acessível em partidas móveis, diferenciando-o do nível de frustração brutal do primeiro cartucho da série. Algumas queixas recorrentes giram em torno da quebra de expectativa provocada pelo enredo: apesar da promessa de uma temátia alienígena vibrante, o grosso dos cenários e adversários continua sendo composto por fauna e flora tropicais tradicionais.",
+      "legacy": "Aliens in Paradise encerrou a trajetória de Master Higgins no Game Boy original com chave de ouro, servindo como o ápice de design dos títulos da franquia desenvolvidos sob a fórmula tradicional de rolagem lateral e barra de fome. O modelo de inventário flexível e multiplicidade de animais de montaria influenciou diretamente plataformas portáteis posteriores da Hudson Soft e reafirmou a viabilidade técnica de converter grandes produções domésticas sem desidratar a jogabilidade original. Embora a série tenha tomado rumos inspirados em exploração no estilo Metroidvania em lançamentos como Takahashi Meijin no Bōken Jima IV no Famicom e Super Adventure Island II no SNES, esta edição portátil permaneceu como a expressão definitiva e mais acessível da fórmula clássica de ação arcade de Master Higgins."
+    },
+    "development": {
+      "historical_context": "Em 1993, com a era de ouro dos 8 bits se encerrando perante a ascensão incontestável dos consoles de 16 bits, desenvolvedoras japonesas redirecionaram suas principais propriedades consagradas do Famicom/NES para o mercado portátil, onde o Game Boy desfrutava de vendas massivas e demanda contínua por jogos de plataforma de alta qualidade.",
+      "known_creators": [
+        {
+          "name": "Miyoshi Okuyama",
+          "role": "Sound Composer",
+          "notes": "Compositor da trilha sonora e efeitos de áudio, veterano da equipe sonora de produções da Now Production e Hudson Soft."
+        },
+        {
+          "name": "Hirohiko Takayama",
+          "role": "Sound Composer",
+          "notes": "Co-compositor responsável pela adaptação e programação dos temas musicais para os canais de síntese de som do Game Boy."
+        },
+        {
+          "name": "J. Koyanagi",
+          "role": "Game Designer",
+          "notes": "Planejador de mecânicas e layout de fases creditado na linhagem dos títulos da franquia pela Now Production."
+        },
+        {
+          "name": "Nobuyuki Shinohara",
+          "role": "Lead Programmer",
+          "notes": "Programador principal responsável pela rotina de colisão e estabilidade do motor de jogo."
+        },
+        {
+          "name": "Toshiyuki Takahashi",
+          "role": "Inspiration & Spokesperson",
+          "notes": "O célebre 'Takahashi Meijin' da Hudson Soft, figura pública que inspirou diretamente o personagem Master Higgins e suas animações."
+        }
+      ],
+      "technical_constraints": [
+        "Adaptação das fases elaboradas originalmente para telas de 256x240 pixels (NES) ao espaço visível reduzido de 160x144 pixels da tela do Game Boy.",
+        "Paleta cromática limitada a quatro graduações de verde/cinza da tela de cristal líquido monocromática original (DMG).",
+        "Restrição de memória ROM em cartuchos padrão, demandando compactação de dados para comportar dezenas de fases, oito chefes e cinco montarias.",
+        "Tradução dos canais PSG do NES para os registros de som do chip de áudio do Game Boy sem provocar estalos ou cortes nos canais de efeito sonoro."
+      ],
+      "design_decisions": [
+        "Implementação de um sistema de senhas de 4x4 caracteres, inexistente na versão NES ocidental padrão, adaptando a jogabilidade à natureza portátil de sessões curtas.",
+        "Reformulação do mapa de seleção de mundos para permitir a reexecução e exploração de rotas alternativas em fases já superadas.",
+        "Ajuste nos padrões de ataque dos chefes de fim de mundo, reduzindo deslocamentos imprevisíveis para evitar mortes injustas decorrentes do menor campo de visão.",
+        "Preservação do movimento de agachamento para Higgins, facilitando a esquiva em corredores baixos."
+      ],
+      "development_anecdotes": [
+        "A confusão de nomes no Ocidente aconteceu porque a Hudson Soft nunca adaptou o primeiro 'Adventure Island' do NES para o Game Boy. Quando portaram Adventure Island II para o portátil em 1992, chamaram-no simplesmente de 'Adventure Island'. Logo, ao adaptarem Adventure Island 3 em 1993, precisaram batizá-lo de 'Adventure Island II: Aliens in Paradise'.",
+        "Uma das animações mais lembradas pelos desenvolvedores é a celebração enérgica que Higgins faz no mapa ao selecionar fases, mesmo quando o texto de rodapé indica locais sombrios como 'The Desolation' ou 'In the Abyss'."
+      ],
+      "regional_differences": [
+        "No Japão, o jogo foi lançado com numeração coerente como 'Takahashi Meijin no Bōken Jima III', enquanto nos Estados Unidos recebeu o título 'Adventure Island II: Aliens in Paradise' e, na Europa, apenas 'Adventure Island II' em algumas capas.",
+        "Nos lançamentos orientais, a donzela em perigo é chamada de Tina, enquanto manuais americanos grafaram seu nome como Jeannie Jungle para se adequar ao histórico de localização da subsidiária Hudson Soft USA."
+      ],
+      "platform_differences": [
+        "Comparado ao Adventure Island 3 do NES, a versão de Game Boy oferece navegação bidirecional no mapa com opção de rejogar fases e um menu de senhas embutido.",
+        "Cenários de fundo perderam detalhes multicamadas e texturas coloridas, ganhando tramas pontilhadas monocromáticas ajustadas para visualização nítida na tela LCD do Game Boy.",
+        "Alguns chefes e seções de plataforma tiveram sua velocidade ligeiramente atenuada para compensar a taxa de resposta e o efeito de 'ghosting' comum na tela da época."
+      ]
+    },
+    "reception": {
+      "editorial_scores": [
+        {
+          "source": "Nintendo Life",
+          "score": 9,
+          "scale": 10,
+          "normalized_100": 90,
+          "review_type": "editorial",
+          "platform": "Game Boy",
+          "review_date": "2009-08-18",
+          "url": "https://www.nintendolife.com/reviews/gb/adventure_island_ii_aliens_in_paradise"
+        },
+        {
+          "source": "Total! (Germany)",
+          "score": 55,
+          "scale": 100,
+          "normalized_100": 55,
+          "review_type": "editorial",
+          "platform": "Game Boy",
+          "review_date": "1993-07-01",
+          "url": null
+        },
+        {
+          "source": "Weekly Famicom Tsūshin (Famitsu)",
+          "score": 22,
+          "scale": 40,
+          "normalized_100": 55,
+          "review_type": "editorial",
+          "platform": "Game Boy",
+          "review_date": "1993-03-05",
+          "url": null
+        }
+      ],
+      "user_scores": [
+        {
+          "source": "GameFAQs",
+          "score": 3.79,
+          "scale": 5,
+          "normalized_100": 76,
+          "review_type": "user",
+          "platform": "Game Boy",
+          "review_date": null,
+          "url": "https://gamefaqs.gamespot.com/gameboy/585601-adventure-island-ii-aliens-in-paradise"
+        },
+        {
+          "source": "Nintendo Life Community",
+          "score": 6.9,
+          "scale": 10,
+          "normalized_100": 69,
+          "review_type": "user",
+          "platform": "Game Boy",
+          "review_date": null,
+          "url": "https://www.nintendolife.com/games/gb/adventure_island_ii_aliens_in_paradise"
+        }
+      ],
+      "commonly_praised": [
+        "Inclusão do sistema de senhas e mapa livre que tornam o título perfeito para o formato portátil.",
+        "Excelente variedade estratégica introduzida pelas cinco montarias de dinossauro.",
+        "Controles responsivos com fluidez surpreendente e ausência quase total de lentidão.",
+        "Trilha sonora dinâmica que traduz perfeitamente o espírito animado da franquia."
+      ],
+      "commonly_criticized": [
+        "Pouco aproveitamento prático do tema extraterrestre no design geral dos inimigos normais.",
+        "A barra de fome implacável ainda pode frustrar jogadores acostumados a plataformas contemporâneas mais contemplativas.",
+        "Semelhança estética excessiva com o primeiro cartucho de Game Boy lançado um ano antes."
+      ],
+      "contemporary_reception": "Em 1993, os críticos receberam Aliens in Paradise como um trabalho competente e sólido da Hudson Soft, mas notaram que a mecânica fundamental da série já demonstrava sinais de estagnação perante gigantes como Super Mario Land 2. Veículos europeus como a Total! consideraram-no um jogo mediano voltado quase exclusivamente aos devotos da série, ao passo que a imprensa japonesa concedeu notas razoáveis (22/40 na Famitsu), aplaudindo a estabilidade da conversão técnica.",
+      "retrospective_reception": "Com o passar dos anos, a crítica retrô reavaliou o título com grande entusiasmo. Portais modernos enxergam em Aliens in Paradise um dos melhores exemplos de como adaptar um clássico doméstico para a portabilidade, destacando que a inserção de senhas e a redução pontual de picos de dificuldade transformaram o cartucho em uma experiência mais balanceada e agradável do que sua contraparte original de NES.",
+      "community_sentiment": "A comunidade de colecionadores e entusiastas do Game Boy clássico mantém uma opinião muito positiva, frequentemente citando o jogo como uma das grandes surpresas esquecidas da biblioteca do portátil. A sensação de poder concedida ao pilotar o Pteranodonte ou rolar com o Triceratops sobre superfícies instáveis permanece como memória marcante entre os fãs de jogos retrô de plataforma.",
+      "overall_consensus": "Uma das adaptações mais competentes do catálogo de 8 bits para o Game Boy, superando certas limitações de seu jogo de origem através de recursos ergonômicos bem-vindos e mantendo uma ação ágil de plataforma."
+    },
+    "museum": {
+      "historical_significance": "Adventure Island II: Aliens in Paradise representa o ponto culminante do design clássico da franquia da Hudson Soft antes da transição da indústria para universos abertos e gráficos poligonais. Demonstrou como um estúdio talentoso como a Now Production podia aproveitar a maturidade do ciclo de vida do Game Boy para entregar uma jogabilidade rápida, sem quedas de frames e com recursos modernos de qualidade de vida como saves por senha e mapa interativo.",
+      "historical_context": "Lançado no início de 1993, o jogo reflete o ápice comercial da portabilidade nos anos 90, período em que estúdios investiam recursos de primeira linha para alimentar a gigantesca base instalada do Game Boy com títulos equivalentes aos seus pares de console.",
+      "timeline_events": [
+        {
+          "year": 1991,
+          "event": "Lançamento de Adventure Island II no NES, estabelecendo a introdução de dinossauros aliados e inventário pré-fase."
+        },
+        {
+          "year": 1992,
+          "event": "A Hudson Soft lança Adventure Island no Game Boy (port de AI2) e lança Adventure Island 3 no NES."
+        },
+        {
+          "year": 1993,
+          "event": "Lançamento de Adventure Island II: Aliens in Paradise no Game Boy nos EUA e no Japão (como Takahashi Meijin no Bōken Jima III)."
+        },
+        {
+          "year": 2006,
+          "event": "Inclusão da base de Adventure Island 3 na coletânea Hudson Best Collection Vol. 6 para Game Boy Advance no Japão."
+        }
+      ],
+      "verified_facts": [
+        "Apesar de carregar o numeral 'II' na América do Norte, o jogo é estruturalmente uma adaptação direta de Adventure Island 3 do NES.",
+        "Foi o primeiro título portátil da série a permitir que o protagonista se agache.",
+        "Apresenta cinco montarias jurássicas utilizáveis, adicionando o Triceratops verde ao quarteto do título portátil anterior.",
+        "Possui um sistema de senhas alfanumérico que armazena tanto o progresso nos mundos quanto a quantidade de itens acumulados no inventário."
+      ],
+      "trivia": [
+        "No manual japonês, a namorada de Higgins é a Princesa Tina, mas no material norte-americano ela foi renomeada como Jeannie Jungle.",
+        "O bumerangue incluído neste jogo possui a utilidade secundária de quebrar certas pedras que os machados comuns não conseguem quebrar.",
+        "Se o jogador conseguir terminar o jogo sem perder montarias de dinossauro, o inventário final exibe uma contagem especial de sobreviventes.",
+        "O personagem Higgins foi modelado com base em Toshiyuki Takahashi, executivo de relações públicas e famoso jogador da Hudson Soft nos anos 80 célebre por conseguir pressionar um botão 16 vezes por segundo ('16 Shot').",
+        "Existe uma animação cômica de comemoração de Master Higgins toda vez que o cursor confirma a entrada em uma fase no mapa do mundo.",
+        "A música do chefe final do disco voador alienígena reutiliza de maneira condensada os temas compostos para a batalha culminante do terceiro jogo do NES."
+      ],
+      "secrets_and_easter_eggs": [
+        "Fases secretas de bônus podem ser encontradas atirando em pontos específicos no ar para revelar ovos invisíveis contendo chaves de teletransporte para áreas de surfe nas ondas.",
+        "Inserindo a senha especial de desenvolvedor presente nos arquivos do cartucho, o jogador pode iniciar a partida na oitava ilha com o inventário completamente preenchido por montarias e itens máximos.",
+        "Encontrar a fada Honey Girl concede invencibilidade temporária que permite atropelar inimigos e obstáculos mortais instantaneamente sem gastar a energia de comida."
+      ],
+      "notable_technical_features": [
+        "Mecanismo de mapa com navegação aberta e reentrada em níveis prévios.",
+        "Rotina avançada de gerenciamento de sprites que evita degradação de desempenho em tiroteios e combates contra chefes.",
+        "Gerador de senhas matematicamente compacto para guardar estados de mundos e itens sem bateria interna no cartucho."
+      ],
+      "suggested_exhibitions": [
+        "A Era de Ouro dos Portáteis Monocromáticos: Obras-Primas do Game Boy",
+        "Dinossauros nos Videogames: Das Montarias de Higgins ao Yoshi de Super Mario",
+        "As Peculiaridades da Localização de Jogos nos Anos 90: Casos de Numeração Trocada"
+      ],
+      "curator_journey_topics": [
+        "Evolução dos jogos de plataforma 2D sob limitações extremas de display monocromático",
+        "O ecossistema criativo da Hudson Soft e a criação de mascotes carismáticos no Japão",
+        "A transição geracional entre o NES e o Game Boy no crepúsculo da era dos 8 bits"
+      ]
+    },
+    "media": {
+      "suggested_screenshots": [
+        "Tela de título apresentando Master Higgins e a tipografia alienígena clássica.",
+        "Mapa-múndi da primeira ilha demonstrando os nós de fases e a comemoração do herói.",
+        "Master Higgins montado no Pteranodonte sobrevoando abismos tropicais.",
+        "Batalha contra o disco voador alienígena no clímax do oitavo mundo.",
+        "Tela de inventário e seleção de itens pré-fase."
+      ],
+      "suggested_artwork": [
+        "Arte da capa norte-americana ilustrando Master Higgins correndo de um disco voador.",
+        "Ilustrações conceituais dos cinco dinossauros aliados em estilo anime dos anos 90.",
+        "Cartaz promocional japonês de Takahashi Meijin no Bōken Jima III."
+      ],
+      "official_trailer_urls": [],
+      "interview_urls": []
+    },
+    "related_games": [
+      {
+        "title": "Adventure Island 3",
+        "platform": "NES",
+        "release_year": 1992,
+        "aliases": [
+          "Takahashi Meijin no Bouken Jima III",
+          "Adventure Island III"
+        ],
+        "relationship": "based_on",
+        "relationship_description": "A versão de Game Boy Aliens in Paradise é uma adaptação direta e reestruturada deste terceiro jogo de NES.",
+        "resolution": {
+          "strategy": "canonical_title_alias_platform",
+          "confidence": "high"
+        }
+      },
+      {
+        "title": "Adventure Island",
+        "platform": "Game Boy",
+        "release_year": 1992,
+        "aliases": [
+          "Takahashi Meijin no Bouken Jima II (GB)"
+        ],
+        "relationship": "predecessor",
+        "relationship_description": "Primeiro título da série no Game Boy, que por sua vez adaptou o Adventure Island II do NES.",
+        "resolution": {
+          "strategy": "canonical_title_alias_platform",
+          "confidence": "high"
+        }
+      },
+      {
+        "title": "Adventure Island II",
+        "platform": "NES",
+        "release_year": 1991,
+        "aliases": [
+          "Takahashi Meijin no Bouken Jima II"
+        ],
+        "relationship": "predecessor",
+        "relationship_description": "Precursor mecânico que introduziu a fórmula de ilhas, montarias de dinossauros e gestão de inventário.",
+        "resolution": {
+          "strategy": "canonical_title_alias_platform",
+          "confidence": "high"
+        }
+      },
+      {
+        "title": "Super Adventure Island II",
+        "platform": "SNES",
+        "release_year": 1994,
+        "aliases": [
+          "Takahashi Meijin no Daibouken Jima II"
+        ],
+        "relationship": "same_series",
+        "relationship_description": "Continuação da franquia para a geração 16 bits que adotou elementos de ação e exploração estilo RPG.",
+        "resolution": {
+          "strategy": "canonical_title_alias_platform",
+          "confidence": "high"
+        }
+      },
+      {
+        "title": "Takahashi Meijin no Bouken Jima IV",
+        "platform": "NES",
+        "release_year": 1994,
+        "aliases": [
+          "Adventure Island IV"
+        ],
+        "relationship": "sequel",
+        "relationship_description": "Quarto e último capítulo da linha principal de 8 bits lançado exclusivamente no Japão.",
+        "resolution": {
+          "strategy": "canonical_title_alias_platform",
+          "confidence": "high"
+        }
+      }
+    ],
+    "references": [
+      {
+        "id": "wiki_ai3",
+        "citation": "Wikipedia contributors. (2023). Adventure Island 3. Wikipedia, The Free Encyclopedia.",
+        "url": "https://en.wikipedia.org/wiki/Adventure_Island_3"
+      },
+      {
+        "id": "nintendo_life_rev",
+        "citation": "Dillard, C. (2009). Adventure Island II: Aliens in Paradise Review (Game Boy). Nintendo Life.",
+        "url": "https://www.nintendolife.com/reviews/gb/adventure_island_ii_aliens_in_paradise"
+      },
+      {
+        "id": "gamefaqs_gb_ai2",
+        "citation": "GameFAQs Database. (1993). Adventure Island II: Aliens in Paradise Game Boy Data & Guides.",
+        "url": "https://gamefaqs.gamespot.com/gameboy/585601-adventure-island-ii-aliens-in-paradise"
+      },
+      {
+        "id": "vgdb_br_ai2",
+        "citation": "Vídeo Game Data Base. (2020). Adventure Island II: Aliens in Paradise (Game Boy). VGDB.",
+        "url": "https://www.vgdb.com.br"
+      }
+    ]
+  }
+}

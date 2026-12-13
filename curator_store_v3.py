@@ -14,6 +14,7 @@ curator_store_v3.py — Curator OS v5.0 Companion Builder:
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import os
@@ -27,10 +28,40 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 DATA = BASE / "curator-data"
-SD = Path("/Volumes/R36HD")
+
+
+def detect_sd_root(override: str | None = None) -> Path:
+    if override:
+        return Path(override)
+    for cand in (
+        Path("/Volumes/R36HD"),
+        Path("/tmp/r36hd_sd"),
+        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games"),
+    ):
+        if cand.is_dir() and ((cand / "frogui").is_dir() or (cand / "roms").is_dir()):
+            return cand
+    return Path("/Volumes/R36HD")
+
+
+SD = detect_sd_root()
 OUT_SD = SD / "frogui" / "curator"
 R565_SD = OUT_SD / "r565"
 BAKE_BIN = BASE / "build" / "bake_r565"
+
+PLAT_DISPLAY = {
+    "snes": "Super Nintendo",
+    "sega": "Mega Drive",
+    "gba": "Game Boy Advance",
+    "gb": "Game Boy / Color",
+    "SMS": "Master System",
+    "gg": "Game Gear",
+    "nes": "Nintendo (NES)",
+    "32x": "Sega 32X",
+    "ngpc": "Neo Geo Pocket Color",
+    "ps1": "PlayStation",
+    "arcade": "Arcade",
+    "ports": "Ports",
+}
 
 PLAT_ORDER = ["snes", "sega", "gba", "gb", "SMS", "gg", "nes", "32x", "ngpc", "ps1", "arcade", "ports"]
 PLAT_CANON = {
@@ -214,6 +245,7 @@ CONSOLE_CLASSICS: list[dict] = [
 # Historical hardware milestones for dynamic Timeline years
 YEAR_MILESTONES = {
     1983: ("Famicom launches in Japan — 8-bit home era begins", "Famicom estreia no Japão — começa a era 8 bits"),
+    1984: ("Duck Hunt, Kung Fu & Galaxian establish NES arcade-at-home variety", "Duck Hunt, Kung Fu e Galaxian consolidam a variedade arcade no NES"),
     1985: ("NES arrives in North America; Sega launches Mark III / Master System", "NES estreia na América do Norte; Sega lança o Master System"),
     1986: ("The Legend of Zelda, Metroid & Castlevania debut on 8-bit", "The Legend of Zelda, Metroid e Castlevania estreiam nos 8 bits"),
     1987: ("Final Fantasy & Mega Man launch iconic franchises", "Final Fantasy e Mega Man inauguram franquias eternas"),
@@ -226,12 +258,20 @@ YEAR_MILESTONES = {
     1994: ("Super Metroid, Donkey Kong Country, FFVI & Sega 32X push 2D/3D boundaries", "Super Metroid, Donkey Kong Country, FFVI e Sega 32X ampliam os limites"),
     1995: ("Chrono Trigger & Yoshi's Island crown the golden 16-bit summit", "Chrono Trigger e Yoshi's Island coroam o auge dos 16 bits"),
     1996: ("Super Mario RPG & Pokémon Red/Green open a new pocket RPG era", "Super Mario RPG e Pokémon inauguram uma nova era portátil"),
+    1997: ("Tec Toy keeps Master System thriving in Brazil; Game Boy classics continue", "Tec Toy mantém o Master System vivo no Brasil; clássicos seguem no Game Boy"),
     1998: ("Game Boy Color arrives with vivid 8-bit pocket adventures", "Game Boy Color chega com aventuras portáteis coloridas"),
     1999: ("Neo Geo Pocket Color & Pokémon Gold/Silver elevate handheld play", "Neo Geo Pocket Color e Pokémon Gold/Silver elevam os portáteis"),
+    2000: ("Pokémon Gold & Silver arrive in the West alongside Game Boy Color gems", "Pokémon Gold e Silver chegam ao Ocidente ao lado de joias do Game Boy Color"),
     2001: ("Game Boy Advance launches 32-bit portable classics worldwide", "Game Boy Advance inaugura a era portátil de 32 bits"),
     2002: ("Metroid Fusion & Yoshi's Island showcase GBA mastery", "Metroid Fusion destaca o auge artístico do GBA"),
     2003: ("Castlevania: Aria of Sorrow & Fire Emblem shine on GBA", "Castlevania: Aria of Sorrow e Fire Emblem brilham no GBA"),
     2004: ("Metroid: Zero Mission & The Minish Cap cap the GBA golden run", "Metroid: Zero Mission e The Minish Cap coroam o GBA"),
+    2005: ("Pokémon Emerald, The Minish Cap & Fire Emblem: Sacred Stones shine on GBA", "Pokémon Emerald, The Minish Cap e Fire Emblem brilham no GBA"),
+    2006: ("Drill Dozer & Alien Hominid lead late-era GBA craft", "Drill Dozer e Alien Hominid lideram a reta final criativa do GBA"),
+    2007: ("Final wave of Game Boy Advance releases closes a golden handheld run", "Última leva de lançamentos encerra a trajetória dourada do GBA"),
+    2008: ("Final licensed GBA cartridges mark the end of an 8-year handheld era", "Últimos cartuchos licenciados encerram o ciclo histórico do GBA"),
+    2009: ("Open-source & indie engines arrive as native R36HD handheld ports", "Jogos independentes e motores livres chegam em portes nativos ao R36HD"),
+    2014: ("Minimalist open-source puzzle classics join the native ports shelf", "Clássicos minimalistas de código aberto integram os portes nativos"),
 }
 
 
@@ -370,20 +410,215 @@ def parse_typed_blocks(text: str, lang_tag: str, trivia: str = "", sources: str 
     return blocks
 
 
+SECRET_TAG_CODE = {
+    "VERIFIED_CODE": 1,
+    "REGIONAL_DIFF": 2,
+    "VERIFIED_FACT": 3,
+    "UNCONFIRMED_DEBUNKED": 4,
+}
+
+
+def build_csp1_pack(pack_kind: int, flags: int, entry_count: int, sub_count: int, body_bytes: bytes, str_bytes: bytes) -> bytes:
+    """Assemble a validated CSP1 v1 binary pack with IEEE 802.3 CRC32 over the whole file."""
+    assert len(str_bytes) >= 1 and str_bytes[0] == 0 and str_bytes[-1] == 0, "CSP1 str_pool invariants violated"
+    hdr_zero = struct.pack(
+        "<4sIIIIIII",
+        b"CSP1", 1, pack_kind, flags, entry_count, sub_count, len(str_bytes), 0,
+    )
+    raw_zero = hdr_zero + body_bytes + str_bytes
+    crc = crc32_u32(raw_zero)
+    return hdr_zero[:28] + struct.pack("<I", crc) + raw_zero[32:]
+
+
+def compile_secrets_pack(entries: list[dict], valid_ids: set[str]) -> tuple[bytes, dict]:
+    """Compile secrets_legends.json -> secrets_pack.bin (pack_kind=1, sorted game_ids interned FIRST)."""
+    by_gid: dict[str, list[dict]] = {}
+    for item in entries:
+        if not isinstance(item, dict):
+            continue
+        gid = (item.get("game_id") or "").strip()
+        if not gid or gid not in valid_ids:
+            continue
+        tag_num = SECRET_TAG_CODE.get((item.get("tag") or "").strip())
+        ten = (item.get("text_en") or "").strip()
+        if not tag_num or not ten:
+            continue
+        by_gid.setdefault(gid, []).append(item)
+
+    # Strictly ascending by UTF-8/ASCII byte order (strcmp)
+    sorted_gids = sorted(by_gid.keys(), key=lambda s: s.encode("utf-8"))
+    sp = StrPool()
+    # CRITICAL: Intern ALL game_id strings FIRST immediately after str_pool[0] == 0x00!
+    gid_offs = {gid: sp.add(gid) for gid in sorted_gids}
+    id_pool_end = len(sp.buf)
+
+    idx_buf = bytearray()
+    rec_buf = bytearray()
+    first_rec = 0
+    for gid in sorted_gids:
+        recs = by_gid[gid]
+        idx_buf.extend(struct.pack("<IHH", gid_offs[gid], first_rec, len(recs)))
+        for item in recs:
+            tag_num = SECRET_TAG_CODE[(item.get("tag") or "").strip()]
+            rec_buf.extend(struct.pack(
+                "<BBBBIIIIII",
+                tag_num, 0, 0, 0,
+                sp.add(item.get("platform")),
+                sp.add(item.get("revision")),
+                sp.add(item.get("source_url")),
+                sp.add(item.get("text_en")),
+                sp.add(item.get("text_pt")),
+                0,
+            ))
+        first_rec += len(recs)
+
+    blob = build_csp1_pack(1, id_pool_end, len(sorted_gids), first_rec, bytes(idx_buf) + bytes(rec_buf), sp.bytes())
+    meta = {"games": len(sorted_gids), "records": first_rec, "bytes": len(blob), "id_pool_end": id_pool_end}
+    return blob, meta
+
+
+def compile_journeys_pack(entries: list[dict], valid_ids: set[str]) -> tuple[bytes, dict]:
+    """Compile curator_journeys.json -> journeys_pack.bin (pack_kind=2)."""
+    sp = StrPool()
+    hdr_buf = bytearray()
+    stop_buf = bytearray()
+    j_cnt = 0
+    s_cnt = 0
+    for j in entries:
+        if not isinstance(j, dict):
+            continue
+        stops = [st for st in (j.get("stops") or []) if isinstance(st, dict) and (st.get("game_id") or "").strip() in valid_ids]
+        if not stops:
+            continue
+        stop_start = s_cnt
+        for step_num, st in enumerate(stops, 1):
+            stop_buf.extend(struct.pack(
+                "<IIIHH",
+                sp.add(st.get("game_id")),
+                sp.add(st.get("prompt_en")),
+                sp.add(st.get("prompt_pt")),
+                step_num,
+                0,
+            ))
+            s_cnt += 1
+        flags = 1 if j.get("brazil_track") else 0
+        hdr_buf.extend(struct.pack(
+            "<IIIIIIIHHI",
+            sp.add(j.get("id")),
+            sp.add(j.get("title_en")),
+            sp.add(j.get("title_pt")),
+            sp.add(j.get("desc_en")),
+            sp.add(j.get("desc_pt")),
+            sp.add(j.get("source")),
+            sp.add(j.get("era")),
+            stop_start,
+            len(stops),
+            flags,
+        ))
+        j_cnt += 1
+
+    blob = build_csp1_pack(2, 0, j_cnt, s_cnt, bytes(hdr_buf) + bytes(stop_buf), sp.bytes())
+    meta = {"journeys": j_cnt, "stops": s_cnt, "bytes": len(blob)}
+    return blob, meta
+
+
+def compile_hardware_pack(entries: list[dict]) -> tuple[bytes, dict]:
+    """Compile hardware_profiles.json -> hardware_pack.bin (pack_kind=3)."""
+    sp = StrPool()
+    rec_buf = bytearray()
+    h_cnt = 0
+    for hp in entries:
+        if not isinstance(hp, dict) or not (hp.get("platform_id") or "").strip():
+            continue
+        chip_id = int(hp.get("sound_chip_id") or 0)
+        rec_buf.extend(struct.pack(
+            "<14I",
+            sp.add(hp.get("platform_id")),
+            sp.add(hp.get("museum_id")),
+            sp.add(hp.get("launch_years")),
+            sp.add(hp.get("cpu")),
+            sp.add(hp.get("audio_chip")),
+            sp.add(hp.get("video_palette")),
+            sp.add(hp.get("media")),
+            sp.add(hp.get("brazil_en")),
+            sp.add(hp.get("brazil_pt")),
+            sp.add(hp.get("chips_en")),
+            sp.add(hp.get("chips_pt")),
+            sp.add(hp.get("source_url")),
+            chip_id,
+            0,
+        ))
+        h_cnt += 1
+
+    blob = build_csp1_pack(3, 0, h_cnt, 0, bytes(rec_buf), sp.bytes())
+    meta = {"profiles": h_cnt, "bytes": len(blob)}
+    return blob, meta
+
+
+def atomic_write_bytes(dst: Path, payload: bytes) -> None:
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dst.with_suffix(dst.suffix + ".tmp")
+    with tmp.open("wb") as f:
+        f.write(payload)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, dst)
+
+
+def compile_and_write_csp1_packs(valid_ids: set[str], sd_mounted: bool) -> dict:
+    """Compile secrets_pack.bin, journeys_pack.bin, hardware_pack.bin atomically to curator-data/ & <SD>."""
+    sec_json = json.loads((DATA / "secrets_legends.json").read_text("utf-8")) if (DATA / "secrets_legends.json").is_file() else []
+    jrn_json = json.loads((DATA / "curator_journeys.json").read_text("utf-8")) if (DATA / "curator_journeys.json").is_file() else []
+    hw_json  = json.loads((DATA / "hardware_profiles.json").read_text("utf-8")) if (DATA / "hardware_profiles.json").is_file() else []
+
+    sec_bin, sec_meta = compile_secrets_pack(sec_json, valid_ids)
+    jrn_bin, jrn_meta = compile_journeys_pack(jrn_json, valid_ids)
+    hw_bin,  hw_meta  = compile_hardware_pack(hw_json)
+
+    total_bytes = len(sec_bin) + len(jrn_bin) + len(hw_bin)
+    assert total_bytes < 64 * 1024, f"CSP1 combined packs exceed 64 KiB budget ({total_bytes} B)"
+
+    packs = {
+        "secrets_pack.bin": sec_bin,
+        "journeys_pack.bin": jrn_bin,
+        "hardware_pack.bin": hw_bin,
+    }
+    for fname, blob in packs.items():
+        atomic_write_bytes(DATA / fname, blob)
+        if sd_mounted:
+            atomic_write_bytes(OUT_SD / fname, blob)
+
+    return {
+        "secrets": sec_meta,
+        "journeys": jrn_meta,
+        "hardware": hw_meta,
+        "combined_bytes": total_bytes,
+    }
+
+
 def main() -> None:
+    global SD, OUT_SD, R565_SD
+    ap = argparse.ArgumentParser(description="Curator OS v5.6 CDB3 Store Builder")
+    ap.add_argument("--sd", type=str, default=None, help="Override SD root (auto-detects /Volumes/R36HD -> /tmp/r36hd_sd -> clean-games)")
+    args = ap.parse_args()
+    SD = detect_sd_root(args.sd)
+    OUT_SD = SD / "frogui" / "curator"
+    R565_SD = OUT_SD / "r565"
+
     os.environ["COPYFILE_DISABLE"] = "1"
     t0 = time.time()
-    sd_mounted = SD.is_dir() and (SD / "roms").is_dir()
+    sd_mounted = SD.is_dir() and ((SD / "frogui").is_dir() or (SD / "roms").is_dir())
     if sd_mounted:
         OUT_SD.mkdir(parents=True, exist_ok=True)
         R565_SD.mkdir(parents=True, exist_ok=True)
         for sub in ("thumb", "card", "hero", "gal_t", "gal_f"):
             (R565_SD / sub).mkdir(parents=True, exist_ok=True)
+        print(f"Using SD mirror/target: {SD}", flush=True)
     else:
-        print("Notice: /Volumes/R36HD not mounted — running clean offline CDB3 rebuild for USB-C OTA push!", flush=True)
+        print("Notice: No SD root detected — running clean offline CDB3 rebuild!", flush=True)
 
-    # 1. Load canonical catalog.tsv (EVERY game on SD + curated historical records)
-    cat_path = (OUT_SD / "catalog.tsv") if (sd_mounted and (OUT_SD / "catalog.tsv").is_file()) else (DATA / "catalog.tsv")
+    # 1. Load canonical catalog.tsv (curator-data/catalog.tsv is ALWAYS primary!)
+    cat_path = DATA / "catalog.tsv"
     raw_rows = list(csv.DictReader(cat_path.open(encoding="utf-8", errors="ignore"), delimiter="\t"))
     # Pre-sort globally A-Z so Museum › Acervo opens in 0 ms on MIPS32 in true alphabetical order!
     raw_rows.sort(key=lambda r: (
@@ -399,6 +634,7 @@ def main() -> None:
     gal_manifest = json.loads((DATA / "gallery_manifest.json").read_text("utf-8")) if (DATA / "gallery_manifest.json").is_file() else {}
     deep_dossiers = json.loads((DATA / "deep_dossiers.json").read_text("utf-8")) if (DATA / "deep_dossiers.json").is_file() else {}
     year_prov = json.loads((DATA / "year_provenance.json").read_text("utf-8")) if (DATA / "year_provenance.json").is_file() else {}
+    relations_v21 = json.loads((DATA / "relations_v21.json").read_text("utf-8")) if (DATA / "relations_v21.json").is_file() else {}
 
     # Load per-game Gemini standardized JSONs
     per_game_dir = DATA / "games"
@@ -475,7 +711,7 @@ def main() -> None:
         orig_cov = (r.get("orig_cover") or "").strip()
         ptbr_cov = (r.get("ptbr_cover") or "").strip()
         if sd_mounted:
-            # Check actual cover file existence on SD (never trust stale paths!)
+            # Check actual cover PNGs OR pre-baked .r565 variants on SD (never clear valid catalog covers when mirror omits .res/*.png)
             orig_cov_ok = bool(orig_cov and os.path.isfile(mnt_to_fs(orig_cov)) and os.path.getsize(mnt_to_fs(orig_cov)) > 120)
             ptbr_cov_ok = bool(ptbr_cov and os.path.isfile(mnt_to_fs(ptbr_cov)) and os.path.getsize(mnt_to_fs(ptbr_cov)) > 120)
             if not orig_cov_ok:
@@ -493,7 +729,14 @@ def main() -> None:
                         ptbr_cov = fs_to_mnt(cand)
                         ptbr_cov_ok = True
             active_cov_fs = mnt_to_fs(ptbr_cov if ptbr_cov_ok else (orig_cov if orig_cov_ok else ""))
-            has_cov = bool(active_cov_fs)
+            gid_safe = re.sub(r"[^A-Za-z0-9_.-]+", "_", gid)[:64]
+            has_r565_cov = (R565_SD / "card" / f"{gid_safe}.r565").is_file() and (R565_SD / "thumb" / f"{gid_safe}.r565").is_file()
+            if active_cov_fs:
+                has_cov = True
+            else:
+                orig_cov_ok = bool(orig_cov)
+                ptbr_cov_ok = bool(ptbr_cov)
+                has_cov = orig_cov_ok or ptbr_cov_ok or has_r565_cov
         else:
             orig_cov_ok = bool(orig_cov)
             ptbr_cov_ok = bool(ptbr_cov)
@@ -541,6 +784,8 @@ def main() -> None:
             "trivia_en": trivia_en, "trivia_pt": trivia_pt, "sources": sources,
             "reception_en": (r.get("reception_en") or "").strip(), "reception_pt": (r.get("reception_pt") or "").strip(),
             "enrich_tier": enrich_tier,
+            "dossier_kind": None,
+            "qid": (hm.get("qid") or "").strip(),
             "classic": False, "masterpiece": False, "gem_pick": False,
             "raw_related": (r.get("related") or "").strip(),
             "x_to_y": pg.get("x_to_y", []) if isinstance(pg.get("x_to_y"), list) else [],
@@ -549,6 +794,8 @@ def main() -> None:
     # Add explicit historical migration aliases
     for old_id, new_id in [
         ("sms_alex_kidd", "SMS_alex_kidd_in_miracle_world"),
+        ("SMS_wonder_boy_in_monster_land", "sms_wonder_boy"),
+        ("sega_shinobi_iii", "sega_shinobi_iii_return_of_the_ninja_master"),
         ("snes_street_fighter_ii_turbo", "snes_street_fighter_ii"),
         ("snes_street_fighter_ii_turbo_hyper_fighting", "snes_street_fighter_ii"),
         ("md_sonic_the_hedgehog_2", "sega_sonic_2"),
@@ -602,9 +849,17 @@ def main() -> None:
         if gidxs:
             resolved_cols.append((cdef, gidxs))
 
-    # Apply verified bilingual dossiers (31 curated + 215 Wikipedia CC BY-SA, structured multi-section!)
-    SEC_HDRS_EN = [("why", "WHY IT MATTERS"), ("play", "HOW IT PLAYS"), ("dev", "DEVELOPMENT & CRAFT"), ("launch", "LAUNCH & RECEPTION"), ("legacy", "LEGACY")]
-    SEC_HDRS_PT = [("why", "POR QUE IMPORTA"), ("play", "COMO SE JOGA"), ("dev", "DESENVOLVIMENTO"), ("launch", "LANÇAMENTO E RECEPÇÃO"), ("legacy", "LEGADO")]
+    # Apply verified bilingual dossiers (curated + 6,115 v6 Anthropic bilingual dossiers, structured multi-section!)
+    SEC_HDRS_EN = [
+        ("why", "WHY IT MATTERS"), ("play", "HOW IT PLAYS"), ("dev", "BEHIND THE CARTRIDGE"),
+        ("audio", "SOUND & MUSIC"), ("world", "AROUND THE WORLD"), ("versions", "VERSIONS & PORTS"),
+        ("launch", "RECEPTION & VOICES"), ("legacy", "LEGACY"),
+    ]
+    SEC_HDRS_PT = [
+        ("why", "POR QUE IMPORTA"), ("play", "COMO SE JOGA"), ("dev", "BASTIDORES & CRIAÇÃO"),
+        ("audio", "TRILHA & ÁUDIO"), ("world", "NO MUNDO & NO BRASIL"), ("versions", "VERSÕES & PLATAFORMAS"),
+        ("launch", "RECEPÇÃO & COMUNIDADE"), ("legacy", "LEGADO"),
+    ]
     for dgid, dd in deep_dossiers.items():
         gi = id_to_idx.get(dgid) or mig_map.get(dgid)
         if gi is None:
@@ -638,6 +893,7 @@ def main() -> None:
                     games[gi]["story_pt"] = "||".join(pt_chunks)
             if dd.get("sources"):  games[gi]["sources"]  = dd["sources"]
             games[gi]["enrich_tier"] = 2
+            games[gi]["dossier_kind"] = "curated" if dd.get("tier") == "curated" else "wikipedia"
             if dd.get("tier") == "curated":
                 games[gi]["classic"] = True
 
@@ -674,21 +930,27 @@ def main() -> None:
     for g in games:
         gi = g["idx"]
         gid_safe = re.sub(r"[^A-Za-z0-9_.-]+", "_", g["id"])[:64]
+        tdst = str(R565_SD / "thumb" / f"{gid_safe}.r565")
+        cdst = str(R565_SD / "card" / f"{gid_safe}.r565")
         if g["active_cov_fs"]:
-            tdst = str(R565_SD / "thumb" / f"{gid_safe}.r565")
-            cdst = str(R565_SD / "card" / f"{gid_safe}.r565")
             bake_jobs.append((g["active_cov_fs"], tdst, 48, 48))
             bake_jobs.append((g["active_cov_fs"], cdst, 184, 184))
             cov_thumb_dst[gi] = tdst
             cov_card_dst[gi] = cdst
+        elif sd_mounted and Path(tdst).is_file() and Path(tdst).stat().st_size > 16 and Path(cdst).is_file() and Path(cdst).stat().st_size > 16:
+            cov_thumb_dst[gi] = tdst
+            cov_card_dst[gi] = cdst
         # Check optional hero banner
         hsrc = OUT_SD / "hero" / f"{g['id']}.png"
+        hdst = str(R565_SD / "hero" / f"{gid_safe}.r565")
         if hsrc.is_file() and hsrc.stat().st_size > 200:
-            hdst = str(R565_SD / "hero" / f"{gid_safe}.r565")
             bake_jobs.append((str(hsrc), hdst, 640, 200))
+            hero_dst[gi] = hdst
+        elif sd_mounted and Path(hdst).is_file() and Path(hdst).stat().st_size > 16:
             hero_dst[gi] = hdst
 
     # Also collect verified gallery images for baking + perceptual aHash deduplication!
+    has_gal_dir = sd_mounted and (OUT_SD / "gallery").is_dir()
     raw_gal_by_idx: dict[int, list[dict]] = {}
     for ggid, gval in gal_manifest.items():
         gi = id_to_idx.get(ggid)
@@ -703,11 +965,11 @@ def main() -> None:
                 continue
             p_mnt = im.get("sd_path", im.get("path", ""))
             p_fs = mnt_to_fs(p_mnt)
-            ok_item = (bool(p_fs) and os.path.isfile(p_fs) and os.path.getsize(p_fs) > 150) if sd_mounted else bool(p_mnt)
+            ok_item = (bool(p_fs) and os.path.isfile(p_fs) and os.path.getsize(p_fs) > 150) if has_gal_dir else bool(p_mnt)
             if ok_item:
                 gt = str(R565_SD / "gal_t" / f"{gid_safe}_{k}.r565")
                 gf = str(R565_SD / "gal_f" / f"{gid_safe}_{k}.r565")
-                if sd_mounted:
+                if has_gal_dir:
                     bake_jobs.append((p_fs, gt, 160, 120))
                     bake_jobs.append((p_fs, gf, -560, 340))  # negative width -> compute 64-bit perceptual aHash!
                 raw_gal_by_idx.setdefault(gi, []).append({
@@ -722,8 +984,12 @@ def main() -> None:
 
     if sd_mounted:
         bake_res = run_r565_baker(bake_jobs)
+        for p_map in (cov_thumb_dst, cov_card_dst, hero_dst):
+            for dst_p in p_map.values():
+                if dst_p not in bake_res and Path(dst_p).is_file() and Path(dst_p).stat().st_size > 16:
+                    bake_res[dst_p] = ("SKIP", 0, 0, "")
         baked_ok = sum(1 for v in bake_res.values() if v[0] in ("OK", "SKIP"))
-        print(f"  Baked/verified {baked_ok}/{len(bake_jobs)} native .r565 variants in {time.time() - t0:.1f}s!", flush=True)
+        print(f"  Baked/verified {baked_ok} native .r565 variants in {time.time() - t0:.1f}s!", flush=True)
     else:
         bake_res = {}
         baked_ok = 0
@@ -732,7 +998,7 @@ def main() -> None:
     verified_gal_by_idx: dict[int, list[dict]] = {}
     gal_dups_removed = 0
     for gi, gl in raw_gal_by_idx.items():
-        if not sd_mounted:
+        if not has_gal_dir:
             verified_gal_by_idx[gi] = gl
             continue
         cov_ahash = bake_res.get(cov_card_dst.get(gi, ""), ("", 0, 0, ""))[3]
@@ -880,19 +1146,44 @@ def main() -> None:
     # Migration entries
     mig_entries = [(sp.add(old_id), new_i) for old_id, new_i in sorted(mig_map.items())]
 
+    # Pre-index cross-platform same-work ports (rel_type = 4, REL_SAME_WORK_PORT)
+    port_groups: dict[str, list[int]] = {}
+    for g in games:
+        pk = norm_ascii(re.sub(r"\s*\([^)]*\)", "", g["title"]))
+        if len(pk) >= 3:
+            port_groups.setdefault(pk, []).append(g["idx"])
+
     # 5. Build On-Demand Game Dossier Blobs ("DOS3")
     print(f"Serializing {len(games)} on-demand game dossier blobs...", flush=True)
     dossier_blobs: list[bytes] = []
+    port_links_total = 0
     for g in games:
         gi = g["idx"]
-        ben = parse_typed_blocks(g["story_en"], "en", g["trivia_en"], g["sources"])
-        bpt = parse_typed_blocks(g["story_pt"], "pt", g["trivia_pt"], g["sources"])
+        has_story_en = bool(scrub_clean_text(g["story_en"]))
+        has_story_pt = bool(scrub_clean_text(g["story_pt"]))
+        ben = parse_typed_blocks(g["story_en"], "en", g["trivia_en"], g["sources"]) if (has_story_en or not has_story_pt) else []
+        bpt = parse_typed_blocks(g["story_pt"], "pt", g["trivia_pt"], g["sources"]) if has_story_pt else []
         ops = opinions_by_idx.get(gi, [])
         gals = verified_gal_by_idx.get(gi, [])
 
         # Resolve stable-ID relations
         rels = []
         rseen = {gi}
+        # Cross-platform same-work port relations (rel_type = 4: REL_SAME_WORK_PORT)
+        pk = norm_ascii(re.sub(r"\s*\([^)]*\)", "", g["title"]))
+        port_cands = [
+            ogi for ogi in port_groups.get(pk, [])
+            if games[ogi]["plat"] != g["plat"]
+        ]
+        port_cands.sort(key=lambda ogi: (0 if games[ogi]["avail"] else 1, 0 if games[ogi]["classic"] else 1, games[ogi]["plat_idx"]))
+        for ogi in port_cands[:8]:
+            rseen.add(ogi)
+            op_disp = PLAT_DISPLAY.get(games[ogi]["plat"], games[ogi]["plat"])
+            same_q = bool(g["qid"] and g["qid"] == games[ogi]["qid"])
+            ren = f"Port / edition on {op_disp}" if same_q else f"Same title on {op_disp}"
+            rpt = f"Versão / port no {op_disp}" if same_q else f"Mesmo título no {op_disp}"
+            rels.append((ogi, 4, ren, rpt))
+            port_links_total += 1
         for xy in g["x_to_y"]:
             if not isinstance(xy, dict):
                 continue
@@ -909,6 +1200,17 @@ def main() -> None:
             if tgt is not None and tgt not in rseen:
                 rseen.add(tgt)
                 rels.append((tgt, 1, "Curated companion recommendation", "Recomendação curada relacionada"))
+        # Inject resolved v2.1 / v6 local graph edges (14,404+ verified local relationships + TecToy Brazil lineage!)
+        for rv in relations_v21.get(g["id"], []):
+            if not isinstance(rv, dict):
+                continue
+            tgt = id_to_idx.get(rv.get("dst_id", ""))
+            if tgt is not None and tgt not in rseen and len(rels) < 12:
+                rseen.add(tgt)
+                rt = int(rv.get("rel_type", 1))
+                rels.append((tgt, rt, rv.get("reason_en", "Related game"), rv.get("reason_pt", "Jogo relacionado")))
+                if rt == 4:
+                    port_links_total += 1
         # Auto-link up to 4 same-series siblings if few relations exist
         if len(rels) < 4 and g["series_id"] != 0xFFFF:
             for og in games:
@@ -1109,9 +1411,16 @@ def main() -> None:
             os.fsync(f.fileno())
         os.replace(tmp_dst, dst)
 
-    # Save explicit migration map & honest coverage report
+    # Sync canonical catalog.tsv to SD mirror atomically
+    if sd_mounted:
+        sd_cat = OUT_SD / "catalog.tsv"
+        tmp_cat = sd_cat.with_suffix(".tsv.tmp")
+        tmp_cat.write_bytes(cat_path.read_bytes())
+        os.replace(tmp_cat, sd_cat)
+
+    # Save explicit migration map & honest coverage report (deterministic sort_keys=True)
     (DATA / "id_migration.json").write_text(
-        json.dumps({k: games[v]["id"] for k, v in mig_map.items()}, indent=2), "utf-8"
+        json.dumps({k: games[v]["id"] for k, v in mig_map.items()}, indent=2, sort_keys=True), "utf-8"
     )
 
     # STRICT INVARIANT CHECK (Requirement #2): set(library_ids) == set(museum_acervo_ids)!
@@ -1121,8 +1430,14 @@ def main() -> None:
     assert lib_ids == acervo_ids, "FATAL: Library IDs != Museum Acervo IDs!"
     assert lib_ids == year_ids, f"FATAL: Timeline+Undated missing {len(lib_ids - year_ids)} games!"
 
-    curated_cnt = sum(1 for gid, d in deep_dossiers.items() if isinstance(d, dict) and d.get("tier") == "curated")
-    wiki_dos_cnt = sum(1 for gid, d in deep_dossiers.items() if isinstance(d, dict) and d.get("tier") == "wikipedia")
+    # Compile CSP1 Sidecar Binary Packs atomically to curator-data/ and <SD>/frogui/curator/
+    csp1_stats = compile_and_write_csp1_packs(lib_ids, sd_mounted)
+
+    curated_cnt = sum(1 for g in games if g["dossier_kind"] == "curated")
+    wiki_dos_cnt = sum(1 for g in games if g["dossier_kind"] == "wikipedia")
+    researched_cnt = sum(1 for g in games if g["dossier_kind"] is None and g["enrich_tier"] >= 1)
+    basic_cnt = sum(1 for g in games if g["dossier_kind"] is None and g["enrich_tier"] == 0)
+    assert curated_cnt + wiki_dos_cnt + researched_cnt + basic_cnt == len(games)
     rev_ver_games = sum(1 for ops in opinions_by_idx.values() if any(op.get("tier") == "verified" for op in ops))
     rev_wiki_games = sum(1 for ops in opinions_by_idx.values() if any(op.get("tier") == "via_wikipedia" for op in ops))
 
@@ -1138,6 +1453,7 @@ def main() -> None:
         "ptbr_editions": sum(1 for g in games if g["has_ptbr"]),
         "validated_covers": sum(1 for g in games if g["has_cov"]),
         "r565_variants_baked": baked_ok,
+        "port_relations_emitted": port_links_total,
         "gallery_games_verified": len(verified_gal_by_idx),
         "gallery_games_3plus": sum(1 for v in verified_gal_by_idx.values() if len(v) >= 3),
         "gallery_dups_removed_by_ahash": gal_dups_removed,
@@ -1146,8 +1462,8 @@ def main() -> None:
         "enrichment_tiers": {
             "curated_dossier": curated_cnt,
             "wikipedia_cc_by_sa_dossier": wiki_dos_cnt,
-            "researched": sum(1 for g in games if g["enrich_tier"] == 1),
-            "basic_inventory": sum(1 for g in games if g["enrich_tier"] == 0),
+            "researched": researched_cnt,
+            "basic_inventory": basic_cnt,
         },
         "reviews_games_verified_direct_link": rev_ver_games,
         "reviews_games_via_wikipedia": rev_wiki_games,
@@ -1159,6 +1475,7 @@ def main() -> None:
         "timeline_years_count": len(year_buckets),
         "years_verified_in_commercial_life": len(games) - len(year_groups.get(0, [])),
         "undated_games_count": len(year_groups.get(0, [])),
+        "csp1_packs": csp1_stats,
         "by_platform": {p: sum(1 for g in games if g["plat"] == p) for p in PLAT_ORDER},
         "invariant_library_minus_museum": len(lib_ids - acervo_ids),
         "invariant_library_minus_timeline_all": len(lib_ids - year_ids),

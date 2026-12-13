@@ -180,9 +180,18 @@ typedef struct {
     uint32_t edition_off;
 } Cdb3GalleryItem;
 
+/* Relation Types inside DOS3 Cdb3Relation */
+enum {
+    REL_SERIES         = 0,
+    REL_IF_YOU_LIKE    = 1,
+    REL_SAME_STUDIO    = 2,
+    REL_HISTORICAL     = 3,
+    REL_SAME_WORK_PORT = 4  /* Version Explorer: cross-platform same-work port */
+};
+
 typedef struct {
     uint32_t target_idx;     /* stable resolved index into g_cdb3.games[] */
-    uint8_t  rel_type;       /* 0=series, 1=if_you_like, 2=same_studio, 3=historical */
+    uint8_t  rel_type;       /* REL_* (0=series, 1=if_you_like, 2=same_studio, 3=historical, 4=same_work_port) */
     uint8_t  reserved[3];
     uint32_t reason_en_off;
     uint32_t reason_pt_off;
@@ -282,15 +291,20 @@ static inline uint64_t c3_rd64(const uint8_t *p) {
     return (uint64_t)c3_rd32(p) | ((uint64_t)c3_rd32(p + 4) << 32);
 }
 
-static uint32_t c3_crc32(const uint8_t *data, size_t len) {
-    uint32_t crc = 0xFFFFFFFFu;
+static uint32_t c3_crc32_update(uint32_t crc, const uint8_t *data, size_t len) {
     for (size_t i = 0; i < len; i++) {
         crc ^= (uint32_t)data[i];
         for (int b = 0; b < 8; b++)
             crc = (crc >> 1) ^ (0xEDB88320u & (uint32_t)(-(int32_t)(crc & 1u)));
     }
-    return ~crc;
+    return crc;
 }
+
+static uint32_t c3_crc32(const uint8_t *data, size_t len) {
+    return ~c3_crc32_update(0xFFFFFFFFu, data, len);
+}
+
+static void csp_close_all(void);
 
 static inline const char *c3_str(uint32_t off) {
     if (!g_cdb3.str_pool || off >= g_cdb3.str_bytes) return "";
@@ -345,6 +359,7 @@ static void c3_exhibit_body_clear(void) {
 }
 
 static void cdb3_close(void) {
+    csp_close_all();
     for (int i = 0; i < CDB3_DOSSIER_SLOTS; i++) c3_dossier_clear_slot(&g_cdb3.dossiers[i]);
     c3_exhibit_body_clear();
     if (g_cdb3.fp) { fclose(g_cdb3.fp); g_cdb3.fp = NULL; }
@@ -956,6 +971,713 @@ static const Cdb3ExhibitBody *cdb3_peek_exhibit_body(int ex_idx) {
     if (!g_cdb3.loaded || ex_idx < 0) return NULL;
     if (g_cdb3.active_exhibit.exhibit_idx == ex_idx && g_cdb3.active_exhibit.raw_buf)
         return &g_cdb3.active_exhibit;
+    return NULL;
+}
+
+/* ---- Version Explorer: Cross-Platform Port Relation Helpers (REL_SAME_WORK_PORT) ---- */
+static int cdb3_count_port_relations(const Cdb3Dossier *d) {
+    if (!d || !g_cdb3.loaded) return 0;
+    int cnt = 0;
+    for (uint16_t i = 0; i < d->relations_cnt; i++) {
+        if (d->relations[i].rel_type == REL_SAME_WORK_PORT &&
+            d->relations[i].target_idx < g_cdb3.game_count) {
+            cnt++;
+        }
+    }
+    return cnt;
+}
+
+static int cdb3_get_port_relations(const Cdb3Dossier *d, int *out_indices, int max_out) {
+    if (!d || !g_cdb3.loaded || !out_indices || max_out <= 0) return 0;
+    int cnt = 0;
+    for (uint16_t i = 0; i < d->relations_cnt && cnt < max_out; i++) {
+        if (d->relations[i].rel_type == REL_SAME_WORK_PORT &&
+            d->relations[i].target_idx < g_cdb3.game_count) {
+            out_indices[cnt++] = (int)d->relations[i].target_idx;
+        }
+    }
+    return cnt;
+}
+
+static const Cdb3Relation *cdb3_get_port_relation_rec(const Cdb3Dossier *d, int port_n) {
+    if (!d || !g_cdb3.loaded || port_n < 0) return NULL;
+    int seen = 0;
+    for (uint16_t i = 0; i < d->relations_cnt; i++) {
+        if (d->relations[i].rel_type == REL_SAME_WORK_PORT &&
+            d->relations[i].target_idx < g_cdb3.game_count) {
+            if (seen == port_n) return &d->relations[i];
+            seen++;
+        }
+    }
+    return NULL;
+}
+
+/* ============================================================================
+ * CSP1 Compact Sidecar Pack Readers (< 64 KiB total resident RAM!)
+ *   - secrets_pack.bin  (pack_kind = 1): Secrets & Legends, O(log G) by game_id
+ *   - journeys_pack.bin (pack_kind = 2): Curator Journeys + ordered stops
+ *   - hardware_pack.bin (pack_kind = 3): Inside the Machine console specs
+ *
+ * Lookup order: <SD_ROOT>/frogui/curator/<pack>.bin -> curator-data/<pack>.bin
+ * ============================================================================ */
+#define CSP1_MAGIC            "CSP1"
+#define CSP1_VERSION          1u
+#define CSP1_KIND_SECRETS     1u
+#define CSP1_KIND_JOURNEYS    2u
+#define CSP1_KIND_HARDWARE    3u
+#define CSP1_HDR_BYTES        32u
+#define CSP1_TOTAL_BUDGET     (64u * 1024u)
+#define CSP1_SECRETS_RAM_CAP  (44u * 1024u)
+
+enum {
+    CSP_SEC_VERIFIED_CODE      = 1,
+    CSP_SEC_REGIONAL_DIFF      = 2,
+    CSP_SEC_VERIFIED_FACT      = 3,
+    CSP_SEC_UNCONFIRMED_DEBUNKED = 4
+};
+
+enum {
+    CSP_CHIP_NONE       = 0,
+    CSP_CHIP_SPC700     = 1,
+    CSP_CHIP_YM2612     = 2,
+    CSP_CHIP_DMG        = 3,
+    CSP_CHIP_NES_2A03   = 4,
+    CSP_CHIP_SN76489    = 5,
+    CSP_CHIP_GBA_PWM    = 6,
+    CSP_CHIP_NGPC_T6W28 = 7
+};
+
+typedef struct {
+    uint8_t     tag;
+    const char *platform;
+    const char *revision;
+    const char *source_url;
+    const char *text_en;
+    const char *text_pt;
+} CspSecretView;
+
+typedef struct {
+    uint32_t id_off;
+    uint32_t title_en_off;
+    uint32_t title_pt_off;
+    uint32_t desc_en_off;
+    uint32_t desc_pt_off;
+    uint32_t source_off;
+    uint32_t era_off;
+    uint16_t stop_start;
+    uint16_t stop_count;
+    uint32_t flags;
+} CspJourneyHdr;
+
+typedef struct {
+    uint32_t game_id_off;
+    uint32_t prompt_en_off;
+    uint32_t prompt_pt_off;
+    uint16_t step_num;
+    uint16_t flags;
+} CspJourneyStop;
+
+typedef struct {
+    uint32_t platform_id_off;
+    uint32_t museum_id_off;
+    uint32_t launch_years_off;
+    uint32_t cpu_off;
+    uint32_t audio_chip_off;
+    uint32_t video_palette_off;
+    uint32_t media_off;
+    uint32_t brazil_en_off;
+    uint32_t brazil_pt_off;
+    uint32_t chips_en_off;
+    uint32_t chips_pt_off;
+    uint32_t source_url_off;
+    uint32_t sound_chip_id;
+    uint32_t flags;
+} CspHardwareProfile;
+
+/* Secrets pack state: full-resident when <= 44 KiB, or index+IDs resident + active game cache when larger */
+typedef struct {
+    int      loaded;
+    int      full_resident;
+    FILE    *fp;
+    uint32_t game_count;
+    uint32_t rec_count;
+    uint32_t str_len;
+    uint32_t id_pool_len;
+    uint8_t *raw;           /* full file bytes when full_resident */
+    size_t   raw_len;
+    uint8_t *idx_buf;       /* G * 8 bytes when lazy mode */
+    char    *id_pool;       /* id_pool_len bytes when lazy mode */
+    char     active_id[64]; /* lazy active game_id */
+    uint8_t *active_buf;    /* lazy active recs + strings */
+    size_t   active_bytes;
+    uint16_t active_cnt;
+    size_t   mem_bytes;
+} CspSecretsStore;
+
+typedef struct {
+    int            loaded;
+    uint8_t       *raw;
+    size_t         raw_len;
+    uint32_t       journey_count;
+    uint32_t       stop_count;
+    uint32_t       str_len;
+    CspJourneyHdr *hdrs;
+    CspJourneyStop *stops;
+    const char    *str_pool;
+    size_t         mem_bytes;
+} CspJourneysStore;
+
+typedef struct {
+    int                 loaded;
+    uint8_t            *raw;
+    size_t              raw_len;
+    uint32_t            profile_count;
+    uint32_t            str_len;
+    CspHardwareProfile *profiles;
+    const char         *str_pool;
+    size_t              mem_bytes;
+} CspHardwareStore;
+
+static CspSecretsStore  g_csp_secrets;
+static CspJourneysStore g_csp_journeys;
+static CspHardwareStore g_csp_hardware;
+
+static size_t csp_mem_usage_bytes(void) {
+    return g_csp_secrets.mem_bytes + g_csp_journeys.mem_bytes + g_csp_hardware.mem_bytes;
+}
+
+static void csp_close_secrets(void) {
+    if (g_csp_secrets.fp) fclose(g_csp_secrets.fp);
+    free(g_csp_secrets.raw);
+    free(g_csp_secrets.idx_buf);
+    free(g_csp_secrets.id_pool);
+    free(g_csp_secrets.active_buf);
+    memset(&g_csp_secrets, 0, sizeof(g_csp_secrets));
+}
+
+static void csp_close_journeys(void) {
+    free(g_csp_journeys.raw);
+    free(g_csp_journeys.hdrs);
+    free(g_csp_journeys.stops);
+    memset(&g_csp_journeys, 0, sizeof(g_csp_journeys));
+}
+
+static void csp_close_hardware(void) {
+    free(g_csp_hardware.raw);
+    free(g_csp_hardware.profiles);
+    memset(&g_csp_hardware, 0, sizeof(g_csp_hardware));
+}
+
+static void csp_close_all(void) {
+    csp_close_secrets();
+    csp_close_journeys();
+    csp_close_hardware();
+}
+
+static FILE *csp_open_pack_file(const char *sd_root, const char *filename, uint64_t *out_size) {
+    if (out_size) *out_size = 0;
+    char path[512];
+    FILE *f = NULL;
+    if (sd_root && *sd_root) {
+        snprintf(path, sizeof(path), "%s/frogui/curator/%s", sd_root, filename);
+        f = fopen(path, "rb");
+    }
+    if (!f) {
+        snprintf(path, sizeof(path), "curator-data/%s", filename);
+        f = fopen(path, "rb");
+    }
+    if (!f) return NULL;
+    if (fseeko(f, 0, SEEK_END) != 0) { fclose(f); return NULL; }
+    off_t sz = ftello(f);
+    if (sz < (off_t)(CSP1_HDR_BYTES + 1u) || sz > (off_t)(256u * 1024u)) { fclose(f); return NULL; }
+    rewind(f);
+    if (out_size) *out_size = (uint64_t)sz;
+    return f;
+}
+
+static int csp_verify_file_crc_and_hdr(FILE *f, uint64_t file_size, uint32_t expected_kind,
+                                       uint32_t *out_flags, uint32_t *out_entry_cnt,
+                                       uint32_t *out_sub_cnt, uint32_t *out_str_len) {
+    uint8_t hdr[CSP1_HDR_BYTES];
+    if (fseeko(f, 0, SEEK_SET) != 0 || fread(hdr, 1, sizeof(hdr), f) != sizeof(hdr)) return 0;
+    if (memcmp(hdr, CSP1_MAGIC, 4) != 0) return 0;
+    if (c3_rd32(hdr + 4) != CSP1_VERSION) return 0;
+    if (c3_rd32(hdr + 8) != expected_kind) return 0;
+
+    uint32_t flags      = c3_rd32(hdr + 12);
+    uint32_t entry_cnt  = c3_rd32(hdr + 16);
+    uint32_t sub_cnt    = c3_rd32(hdr + 20);
+    uint32_t str_len    = c3_rd32(hdr + 24);
+    uint32_t stored_crc = c3_rd32(hdr + 28);
+    if (str_len < 1u || str_len > file_size) return 0;
+
+    uint32_t crc = 0xFFFFFFFFu;
+    uint8_t hdr_chk[CSP1_HDR_BYTES];
+    memcpy(hdr_chk, hdr, sizeof(hdr_chk));
+    memset(hdr_chk + 28, 0, 4);
+    crc = c3_crc32_update(crc, hdr_chk, sizeof(hdr_chk));
+
+    uint8_t sbuf[1024];
+    uint64_t rem = file_size - CSP1_HDR_BYTES;
+    while (rem > 0) {
+        size_t chunk = (rem > sizeof(sbuf)) ? sizeof(sbuf) : (size_t)rem;
+        if (fread(sbuf, 1, chunk, f) != chunk) return 0;
+        crc = c3_crc32_update(crc, sbuf, chunk);
+        rem -= chunk;
+    }
+    if ((~crc) != stored_crc) return 0;
+
+    if (out_flags) *out_flags = flags;
+    if (out_entry_cnt) *out_entry_cnt = entry_cnt;
+    if (out_sub_cnt) *out_sub_cnt = sub_cnt;
+    if (out_str_len) *out_str_len = str_len;
+    return 1;
+}
+
+static int csp_load_hardware(const char *sd_root) {
+    csp_close_hardware();
+    uint64_t fsz = 0;
+    FILE *f = csp_open_pack_file(sd_root, "hardware_pack.bin", &fsz);
+    if (!f) return 0;
+    uint32_t flags = 0, cnt = 0, sub = 0, slen = 0;
+    if (!csp_verify_file_crc_and_hdr(f, fsz, CSP1_KIND_HARDWARE, &flags, &cnt, &sub, &slen)) {
+        fclose(f); return 0;
+    }
+    (void)flags;
+    if (sub != 0 || cnt > 64u) { fclose(f); return 0; }
+    uint64_t need = (uint64_t)CSP1_HDR_BYTES + (uint64_t)cnt * 56u + (uint64_t)slen;
+    if (need != fsz) { fclose(f); return 0; }
+    size_t alloc_est = (size_t)fsz + (size_t)cnt * sizeof(CspHardwareProfile);
+    if (csp_mem_usage_bytes() + alloc_est > CSP1_TOTAL_BUDGET) { fclose(f); return 0; }
+
+    uint8_t *buf = (uint8_t *)malloc((size_t)fsz);
+    CspHardwareProfile *profs = (CspHardwareProfile *)calloc(cnt ? cnt : 1u, sizeof(CspHardwareProfile));
+    if (!buf || !profs) { free(buf); free(profs); fclose(f); return 0; }
+    if (fseeko(f, 0, SEEK_SET) != 0 || fread(buf, 1, (size_t)fsz, f) != (size_t)fsz) {
+        free(buf); free(profs); fclose(f); return 0;
+    }
+    fclose(f);
+
+    const char *spool = (const char *)(buf + CSP1_HDR_BYTES + (size_t)cnt * 56u);
+    if (spool[0] != '\0' || spool[slen - 1u] != '\0') {
+        free(buf); free(profs); return 0;
+    }
+    for (uint32_t i = 0; i < cnt; i++) {
+        const uint8_t *p = buf + CSP1_HDR_BYTES + (size_t)i * 56u;
+        CspHardwareProfile *hp = &profs[i];
+        hp->platform_id_off   = c3_rd32(p + 0);
+        hp->museum_id_off     = c3_rd32(p + 4);
+        hp->launch_years_off  = c3_rd32(p + 8);
+        hp->cpu_off           = c3_rd32(p + 12);
+        hp->audio_chip_off    = c3_rd32(p + 16);
+        hp->video_palette_off = c3_rd32(p + 20);
+        hp->media_off         = c3_rd32(p + 24);
+        hp->brazil_en_off     = c3_rd32(p + 28);
+        hp->brazil_pt_off     = c3_rd32(p + 32);
+        hp->chips_en_off      = c3_rd32(p + 36);
+        hp->chips_pt_off      = c3_rd32(p + 40);
+        hp->source_url_off    = c3_rd32(p + 44);
+        hp->sound_chip_id     = c3_rd32(p + 48);
+        hp->flags             = c3_rd32(p + 52);
+        if (hp->platform_id_off >= slen || hp->museum_id_off >= slen ||
+            hp->launch_years_off >= slen || hp->cpu_off >= slen ||
+            hp->audio_chip_off >= slen || hp->video_palette_off >= slen ||
+            hp->media_off >= slen || hp->brazil_en_off >= slen ||
+            hp->brazil_pt_off >= slen || hp->chips_en_off >= slen ||
+            hp->chips_pt_off >= slen || hp->source_url_off >= slen) {
+            free(buf); free(profs); return 0;
+        }
+    }
+
+    g_csp_hardware.raw = buf;
+    g_csp_hardware.raw_len = (size_t)fsz;
+    g_csp_hardware.profile_count = cnt;
+    g_csp_hardware.str_len = slen;
+    g_csp_hardware.profiles = profs;
+    g_csp_hardware.str_pool = spool;
+    g_csp_hardware.mem_bytes = alloc_est;
+    g_csp_hardware.loaded = 1;
+    return 1;
+}
+
+static int csp_load_journeys(const char *sd_root) {
+    csp_close_journeys();
+    uint64_t fsz = 0;
+    FILE *f = csp_open_pack_file(sd_root, "journeys_pack.bin", &fsz);
+    if (!f) return 0;
+    uint32_t flags = 0, jcnt = 0, scnt = 0, slen = 0;
+    if (!csp_verify_file_crc_and_hdr(f, fsz, CSP1_KIND_JOURNEYS, &flags, &jcnt, &scnt, &slen)) {
+        fclose(f); return 0;
+    }
+    (void)flags;
+    if (jcnt > 128u || scnt > 2048u) { fclose(f); return 0; }
+    uint64_t need = (uint64_t)CSP1_HDR_BYTES + (uint64_t)jcnt * 36u + (uint64_t)scnt * 16u + (uint64_t)slen;
+    if (need != fsz) { fclose(f); return 0; }
+    size_t alloc_est = (size_t)fsz + (size_t)jcnt * sizeof(CspJourneyHdr) + (size_t)scnt * sizeof(CspJourneyStop);
+    if (csp_mem_usage_bytes() + alloc_est > CSP1_TOTAL_BUDGET) { fclose(f); return 0; }
+
+    uint8_t *buf = (uint8_t *)malloc((size_t)fsz);
+    CspJourneyHdr *hdrs = (CspJourneyHdr *)calloc(jcnt ? jcnt : 1u, sizeof(CspJourneyHdr));
+    CspJourneyStop *stops = (CspJourneyStop *)calloc(scnt ? scnt : 1u, sizeof(CspJourneyStop));
+    if (!buf || !hdrs || !stops) { free(buf); free(hdrs); free(stops); fclose(f); return 0; }
+    if (fseeko(f, 0, SEEK_SET) != 0 || fread(buf, 1, (size_t)fsz, f) != (size_t)fsz) {
+        free(buf); free(hdrs); free(stops); fclose(f); return 0;
+    }
+    fclose(f);
+
+    size_t off_stops = CSP1_HDR_BYTES + (size_t)jcnt * 36u;
+    size_t off_str   = off_stops + (size_t)scnt * 16u;
+    const char *spool = (const char *)(buf + off_str);
+    if (spool[0] != '\0' || spool[slen - 1u] != '\0') {
+        free(buf); free(hdrs); free(stops); return 0;
+    }
+    for (uint32_t i = 0; i < jcnt; i++) {
+        const uint8_t *p = buf + CSP1_HDR_BYTES + (size_t)i * 36u;
+        CspJourneyHdr *h = &hdrs[i];
+        h->id_off       = c3_rd32(p + 0);
+        h->title_en_off = c3_rd32(p + 4);
+        h->title_pt_off = c3_rd32(p + 8);
+        h->desc_en_off  = c3_rd32(p + 12);
+        h->desc_pt_off  = c3_rd32(p + 16);
+        h->source_off   = c3_rd32(p + 20);
+        h->era_off      = c3_rd32(p + 24);
+        h->stop_start   = c3_rd16(p + 28);
+        h->stop_count   = c3_rd16(p + 30);
+        h->flags        = c3_rd32(p + 32);
+        if (h->id_off >= slen || h->title_en_off >= slen || h->title_pt_off >= slen ||
+            h->desc_en_off >= slen || h->desc_pt_off >= slen || h->source_off >= slen ||
+            h->era_off >= slen || (uint32_t)h->stop_start + (uint32_t)h->stop_count > scnt) {
+            free(buf); free(hdrs); free(stops); return 0;
+        }
+    }
+    for (uint32_t i = 0; i < scnt; i++) {
+        const uint8_t *p = buf + off_stops + (size_t)i * 16u;
+        CspJourneyStop *s = &stops[i];
+        s->game_id_off   = c3_rd32(p + 0);
+        s->prompt_en_off = c3_rd32(p + 4);
+        s->prompt_pt_off = c3_rd32(p + 8);
+        s->step_num      = c3_rd16(p + 12);
+        s->flags         = c3_rd16(p + 14);
+        if (s->game_id_off >= slen || s->prompt_en_off >= slen || s->prompt_pt_off >= slen) {
+            free(buf); free(hdrs); free(stops); return 0;
+        }
+    }
+
+    g_csp_journeys.raw = buf;
+    g_csp_journeys.raw_len = (size_t)fsz;
+    g_csp_journeys.journey_count = jcnt;
+    g_csp_journeys.stop_count = scnt;
+    g_csp_journeys.str_len = slen;
+    g_csp_journeys.hdrs = hdrs;
+    g_csp_journeys.stops = stops;
+    g_csp_journeys.str_pool = spool;
+    g_csp_journeys.mem_bytes = alloc_est;
+    g_csp_journeys.loaded = 1;
+    return 1;
+}
+
+static int csp_load_secrets(const char *sd_root) {
+    csp_close_secrets();
+    uint64_t fsz = 0;
+    FILE *f = csp_open_pack_file(sd_root, "secrets_pack.bin", &fsz);
+    if (!f) return 0;
+    uint32_t id_pool_end = 0, gcnt = 0, rcnt = 0, slen = 0;
+    if (!csp_verify_file_crc_and_hdr(f, fsz, CSP1_KIND_SECRETS, &id_pool_end, &gcnt, &rcnt, &slen)) {
+        fclose(f); return 0;
+    }
+    if (gcnt > 16384u || rcnt > 65535u) { fclose(f); return 0; }
+    uint64_t off_recs = (uint64_t)CSP1_HDR_BYTES + (uint64_t)gcnt * 8u;
+    uint64_t off_str  = off_recs + (uint64_t)rcnt * 28u;
+    if (off_str + (uint64_t)slen != fsz) { fclose(f); return 0; }
+
+    size_t cur_mem = csp_mem_usage_bytes();
+    if (fsz <= CSP1_SECRETS_RAM_CAP && cur_mem + (size_t)fsz <= CSP1_TOTAL_BUDGET) {
+        uint8_t *buf = (uint8_t *)malloc((size_t)fsz);
+        if (!buf) { fclose(f); return 0; }
+        if (fseeko(f, 0, SEEK_SET) != 0 || fread(buf, 1, (size_t)fsz, f) != (size_t)fsz) {
+            free(buf); fclose(f); return 0;
+        }
+        fclose(f);
+        const char *spool = (const char *)(buf + off_str);
+        if (spool[0] != '\0' || spool[slen - 1u] != '\0') { free(buf); return 0; }
+        for (uint32_t i = 0; i < gcnt; i++) {
+            const uint8_t *g = buf + CSP1_HDR_BYTES + (size_t)i * 8u;
+            uint32_t gid_off = c3_rd32(g + 0);
+            uint16_t first_r = c3_rd16(g + 4);
+            uint16_t cnt_r   = c3_rd16(g + 6);
+            if (gid_off >= slen || (uint32_t)first_r + (uint32_t)cnt_r > rcnt) { free(buf); return 0; }
+        }
+        for (uint32_t i = 0; i < rcnt; i++) {
+            const uint8_t *r = buf + off_recs + (size_t)i * 28u;
+            if (c3_rd32(r + 4) >= slen || c3_rd32(r + 8) >= slen ||
+                c3_rd32(r + 12) >= slen || c3_rd32(r + 16) >= slen || c3_rd32(r + 20) >= slen) {
+                free(buf); return 0;
+            }
+        }
+        g_csp_secrets.loaded = 1;
+        g_csp_secrets.full_resident = 1;
+        g_csp_secrets.game_count = gcnt;
+        g_csp_secrets.rec_count = rcnt;
+        g_csp_secrets.str_len = slen;
+        g_csp_secrets.raw = buf;
+        g_csp_secrets.raw_len = (size_t)fsz;
+        g_csp_secrets.mem_bytes = (size_t)fsz;
+        return 1;
+    }
+
+    /* Large-pack bounded fallback: keep ONLY sorted game_id index + id_pool in RAM (< 20 KiB) */
+    if (id_pool_end == 0 || id_pool_end > slen) { fclose(f); return 0; }
+    size_t idx_bytes = (size_t)gcnt * 8u;
+    size_t budget_rem = (cur_mem < CSP1_TOTAL_BUDGET) ? (CSP1_TOTAL_BUDGET - cur_mem) : 0;
+    if (idx_bytes + (size_t)id_pool_end + 4096u > budget_rem) { fclose(f); return 0; }
+
+    uint8_t *ibuf = (uint8_t *)malloc(idx_bytes ? idx_bytes : 1u);
+    char    *ipool = (char *)malloc((size_t)id_pool_end + 1u);
+    if (!ibuf || !ipool) { free(ibuf); free(ipool); fclose(f); return 0; }
+    if (fseeko(f, (off_t)CSP1_HDR_BYTES, SEEK_SET) != 0 ||
+        (idx_bytes && fread(ibuf, 1, idx_bytes, f) != idx_bytes) ||
+        fseeko(f, (off_t)off_str, SEEK_SET) != 0 ||
+        fread(ipool, 1, id_pool_end, f) != id_pool_end) {
+        free(ibuf); free(ipool); fclose(f); return 0;
+    }
+    ipool[id_pool_end] = '\0';
+    for (uint32_t i = 0; i < gcnt; i++) {
+        const uint8_t *g = ibuf + (size_t)i * 8u;
+        uint32_t gid_off = c3_rd32(g + 0);
+        uint16_t first_r = c3_rd16(g + 4);
+        uint16_t cnt_r   = c3_rd16(g + 6);
+        if (gid_off >= id_pool_end || (uint32_t)first_r + (uint32_t)cnt_r > rcnt) {
+            free(ibuf); free(ipool); fclose(f); return 0;
+        }
+    }
+    g_csp_secrets.loaded = 1;
+    g_csp_secrets.full_resident = 0;
+    g_csp_secrets.fp = f;
+    g_csp_secrets.game_count = gcnt;
+    g_csp_secrets.rec_count = rcnt;
+    g_csp_secrets.str_len = slen;
+    g_csp_secrets.id_pool_len = id_pool_end;
+    g_csp_secrets.idx_buf = ibuf;
+    g_csp_secrets.id_pool = ipool;
+    g_csp_secrets.mem_bytes = idx_bytes + (size_t)id_pool_end + 1u;
+    return 1;
+}
+
+static void csp_load_all(const char *sd_root) {
+    csp_close_all();
+    (void)csp_load_hardware(sd_root);
+    (void)csp_load_journeys(sd_root);
+    (void)csp_load_secrets(sd_root);
+}
+
+/* Binary search game_id in Secrets index (O(log G), zero disk I/O!) */
+static int csp_secrets_find_slot(const char *game_id, uint16_t *out_first, uint16_t *out_cnt) {
+    if (out_first) *out_first = 0;
+    if (out_cnt)   *out_cnt = 0;
+    if (!g_csp_secrets.loaded || !game_id || !*game_id || g_csp_secrets.game_count == 0) return -1;
+
+    const uint8_t *idx_base = g_csp_secrets.full_resident
+        ? (g_csp_secrets.raw + CSP1_HDR_BYTES)
+        : g_csp_secrets.idx_buf;
+    const char *id_pool = g_csp_secrets.full_resident
+        ? (const char *)(g_csp_secrets.raw + CSP1_HDR_BYTES +
+                         (size_t)g_csp_secrets.game_count * 8u +
+                         (size_t)g_csp_secrets.rec_count * 28u)
+        : g_csp_secrets.id_pool;
+    uint32_t max_off = g_csp_secrets.full_resident ? g_csp_secrets.str_len : g_csp_secrets.id_pool_len;
+
+    uint32_t lo = 0, hi = g_csp_secrets.game_count;
+    while (lo < hi) {
+        uint32_t mid = lo + (hi - lo) / 2u;
+        const uint8_t *e = idx_base + (size_t)mid * 8u;
+        uint32_t off = c3_rd32(e + 0);
+        const char *mid_id = (off < max_off) ? (id_pool + off) : "";
+        int cmp = strcmp(game_id, mid_id);
+        if (cmp == 0) {
+            if (out_first) *out_first = c3_rd16(e + 4);
+            if (out_cnt)   *out_cnt   = c3_rd16(e + 6);
+            return (int)mid;
+        }
+        if (cmp < 0) hi = mid;
+        else         lo = mid + 1u;
+    }
+    return -1;
+}
+
+static int csp_secrets_count(const char *game_id) {
+    uint16_t first = 0, cnt = 0;
+    if (csp_secrets_find_slot(game_id, &first, &cnt) < 0) return 0;
+    return (int)cnt;
+}
+
+static int csp_secrets_total_games(void) {
+    return g_csp_secrets.loaded ? (int)g_csp_secrets.game_count : 0;
+}
+
+static int csp_secrets_total_records(void) {
+    return g_csp_secrets.loaded ? (int)g_csp_secrets.rec_count : 0;
+}
+
+/* Call from input handler / pre-render when opening a game's Details or Secrets drawer.
+ * No-op when secrets_pack.bin is full-resident; loads active game records on demand if pack > 44 KiB. */
+static int csp_secrets_prepare(const char *game_id) {
+    if (!g_csp_secrets.loaded || !game_id || !*game_id) return 0;
+    if (g_csp_secrets.full_resident) return csp_secrets_count(game_id) > 0;
+    if (strcmp(g_csp_secrets.active_id, game_id) == 0 && g_csp_secrets.active_buf) return g_csp_secrets.active_cnt > 0;
+
+    uint16_t first = 0, cnt = 0;
+    if (csp_secrets_find_slot(game_id, &first, &cnt) < 0 || cnt == 0 || !g_csp_secrets.fp) return 0;
+    if (cnt > 32u) cnt = 32u;
+
+    /* Clear previous lazy slot */
+    if (g_csp_secrets.active_bytes <= g_csp_secrets.mem_bytes)
+        g_csp_secrets.mem_bytes -= g_csp_secrets.active_bytes;
+    free(g_csp_secrets.active_buf);
+    g_csp_secrets.active_buf = NULL;
+    g_csp_secrets.active_bytes = 0;
+    g_csp_secrets.active_cnt = 0;
+    g_csp_secrets.active_id[0] = '\0';
+
+    size_t rec_bytes = (size_t)cnt * 28u;
+    uint8_t *rbuf = (uint8_t *)malloc(rec_bytes);
+    if (!rbuf) return 0;
+    uint64_t off_recs = (uint64_t)CSP1_HDR_BYTES + (uint64_t)g_csp_secrets.game_count * 8u;
+    uint64_t off_str  = off_recs + (uint64_t)g_csp_secrets.rec_count * 28u;
+    if (fseeko(g_csp_secrets.fp, (off_t)(off_recs + (uint64_t)first * 28u), SEEK_SET) != 0 ||
+        fread(rbuf, 1, rec_bytes, g_csp_secrets.fp) != rec_bytes) {
+        free(rbuf); return 0;
+    }
+
+    /* Compute needed string bytes across these records (reserve byte 0 of active string slice for "") */
+    size_t str_cap = 4096u;
+    uint8_t *abuf = (uint8_t *)malloc(rec_bytes + str_cap);
+    if (!abuf) { free(rbuf); return 0; }
+    memcpy(abuf, rbuf, rec_bytes);
+    free(rbuf);
+    abuf[rec_bytes] = '\0';
+    size_t pos = rec_bytes + 1u;
+    for (uint16_t i = 0; i < cnt; i++) {
+        uint8_t *rec = abuf + (size_t)i * 28u;
+        uint32_t offs[5] = { c3_rd32(rec + 4), c3_rd32(rec + 8), c3_rd32(rec + 12), c3_rd32(rec + 16), c3_rd32(rec + 20) };
+        for (int k = 0; k < 5; k++) {
+            uint32_t rel_off = 0;
+            if (offs[k] > 0 && offs[k] < g_csp_secrets.str_len) {
+                char tmp[1024];
+                size_t rlen = 0;
+                if (fseeko(g_csp_secrets.fp, (off_t)(off_str + offs[k]), SEEK_SET) == 0) {
+                    size_t avail = (size_t)(g_csp_secrets.str_len - offs[k]);
+                    size_t to_rd = avail < sizeof(tmp) - 1u ? avail : sizeof(tmp) - 1u;
+                    size_t got = fread(tmp, 1, to_rd, g_csp_secrets.fp);
+                    tmp[got] = '\0';
+                    rlen = strlen(tmp) + 1u;
+                    if (pos + rlen > rec_bytes + str_cap) {
+                        if (pos + rlen > 8192u) { free(abuf); return 0; }
+                        size_t ncap = str_cap * 2u + rlen;
+                        if (rec_bytes + ncap > 8192u) ncap = 8192u - rec_bytes;
+                        uint8_t *nb = (uint8_t *)realloc(abuf, rec_bytes + ncap);
+                        if (!nb) { free(abuf); return 0; }
+                        abuf = nb; str_cap = ncap;
+                    }
+                    rel_off = (uint32_t)(pos - rec_bytes);
+                    memcpy(abuf + pos, tmp, rlen);
+                    pos += rlen;
+                }
+            }
+            /* Rewrite offset relative to active string slice */
+            uint8_t *wp = abuf + (size_t)i * 28u + 4u + (size_t)k * 4u;
+            wp[0] = (uint8_t)(rel_off & 0xFFu);
+            wp[1] = (uint8_t)((rel_off >> 8) & 0xFFu);
+            wp[2] = (uint8_t)((rel_off >> 16) & 0xFFu);
+            wp[3] = (uint8_t)((rel_off >> 24) & 0xFFu);
+        }
+    }
+    g_csp_secrets.active_buf = abuf;
+    g_csp_secrets.active_bytes = pos;
+    g_csp_secrets.active_cnt = cnt;
+    g_csp_secrets.mem_bytes += pos;
+    snprintf(g_csp_secrets.active_id, sizeof(g_csp_secrets.active_id), "%s", game_id);
+    return 1;
+}
+
+static int csp_secrets_get(const char *game_id, int idx, CspSecretView *out) {
+    if (!out) return 0;
+    memset(out, 0, sizeof(*out));
+    if (!g_csp_secrets.loaded || !game_id || !*game_id || idx < 0) return 0;
+
+    if (g_csp_secrets.full_resident) {
+        uint16_t first = 0, cnt = 0;
+        if (csp_secrets_find_slot(game_id, &first, &cnt) < 0 || idx >= (int)cnt) return 0;
+        size_t off_recs = CSP1_HDR_BYTES + (size_t)g_csp_secrets.game_count * 8u;
+        size_t off_str  = off_recs + (size_t)g_csp_secrets.rec_count * 28u;
+        const uint8_t *r = g_csp_secrets.raw + off_recs + (size_t)(first + (uint16_t)idx) * 28u;
+        const char *sp = (const char *)(g_csp_secrets.raw + off_str);
+        uint32_t sl = g_csp_secrets.str_len;
+        uint32_t po = c3_rd32(r + 4), ro = c3_rd32(r + 8), uo = c3_rd32(r + 12);
+        uint32_t eo = c3_rd32(r + 16), to = c3_rd32(r + 20);
+        out->tag        = r[0];
+        out->platform   = (po < sl) ? (sp + po) : "";
+        out->revision   = (ro < sl) ? (sp + ro) : "";
+        out->source_url = (uo < sl) ? (sp + uo) : "";
+        out->text_en    = (eo < sl) ? (sp + eo) : "";
+        out->text_pt    = (to < sl) ? (sp + to) : "";
+        return 1;
+    }
+
+    if (strcmp(g_csp_secrets.active_id, game_id) != 0 || !g_csp_secrets.active_buf || idx >= (int)g_csp_secrets.active_cnt)
+        return 0;
+    size_t rec_bytes = (size_t)g_csp_secrets.active_cnt * 28u;
+    const uint8_t *r = g_csp_secrets.active_buf + (size_t)idx * 28u;
+    const char *sp = (const char *)(g_csp_secrets.active_buf + rec_bytes);
+    size_t sl = g_csp_secrets.active_bytes - rec_bytes;
+    uint32_t po = c3_rd32(r + 4), ro = c3_rd32(r + 8), uo = c3_rd32(r + 12);
+    uint32_t eo = c3_rd32(r + 16), to = c3_rd32(r + 20);
+    out->tag        = r[0];
+    out->platform   = (po > 0 && po < sl) ? (sp + po) : "";
+    out->revision   = (ro > 0 && ro < sl) ? (sp + ro) : "";
+    out->source_url = (uo > 0 && uo < sl) ? (sp + uo) : "";
+    out->text_en    = (eo > 0 && eo < sl) ? (sp + eo) : "";
+    out->text_pt    = (to > 0 && to < sl) ? (sp + to) : "";
+    return 1;
+}
+
+/* Journeys accessors (O(1), zero disk I/O in render!) */
+static int csp_journey_count(void) {
+    return g_csp_journeys.loaded ? (int)g_csp_journeys.journey_count : 0;
+}
+static const CspJourneyHdr *csp_journey_hdr(int ji) {
+    if (!g_csp_journeys.loaded || ji < 0 || (uint32_t)ji >= g_csp_journeys.journey_count) return NULL;
+    return &g_csp_journeys.hdrs[ji];
+}
+static const CspJourneyStop *csp_journey_stop(int ji, int stop_idx) {
+    const CspJourneyHdr *h = csp_journey_hdr(ji);
+    if (!h || stop_idx < 0 || stop_idx >= (int)h->stop_count) return NULL;
+    uint32_t idx = (uint32_t)h->stop_start + (uint32_t)stop_idx;
+    if (idx >= g_csp_journeys.stop_count) return NULL;
+    return &g_csp_journeys.stops[idx];
+}
+static const char *csp_journey_str(uint32_t off) {
+    if (!g_csp_journeys.loaded || !g_csp_journeys.str_pool || off >= g_csp_journeys.str_len) return "";
+    return g_csp_journeys.str_pool + off;
+}
+
+/* Hardware Profiles accessors (O(1), zero disk I/O in render!) */
+static int csp_hardware_count(void) {
+    return g_csp_hardware.loaded ? (int)g_csp_hardware.profile_count : 0;
+}
+static const CspHardwareProfile *csp_hardware_by_idx(int hi) {
+    if (!g_csp_hardware.loaded || hi < 0 || (uint32_t)hi >= g_csp_hardware.profile_count) return NULL;
+    return &g_csp_hardware.profiles[hi];
+}
+static const char *csp_hardware_str(uint32_t off) {
+    if (!g_csp_hardware.loaded || !g_csp_hardware.str_pool || off >= g_csp_hardware.str_len) return "";
+    return g_csp_hardware.str_pool + off;
+}
+static const CspHardwareProfile *csp_hardware_find(const char *plat_id) {
+    if (!g_csp_hardware.loaded || !plat_id || !*plat_id) return NULL;
+    for (uint32_t i = 0; i < g_csp_hardware.profile_count; i++) {
+        const char *pid = csp_hardware_str(g_csp_hardware.profiles[i].platform_id_off);
+        if (strcasecmp(pid, plat_id) == 0) return &g_csp_hardware.profiles[i];
+    }
     return NULL;
 }
 

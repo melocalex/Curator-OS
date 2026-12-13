@@ -35,15 +35,60 @@ static int  g_tl_series_picker_scroll = 0;
 static int  g_acervo_plat_filter  = 0; /* 0=All, 1..MAX_PLATFORMS */
 static int  g_acervo_quick_filter = 0; /* 0=All, 1=Classics, 2=PT-BR */
 
-/* Percursos mode: 0 = 80+ Discover Series, 1 = Indexed Genre/Studio/Co-op Slices */
+/* Percursos mode: 0 = 80+ Discover Series, 1 = Indexed Genre/Studio/Co-op Slices, 2 = Guided Journeys */
 static int  g_percursos_mode         = 0;
 static int  g_cat_bucket             = 0;
 static int  g_percursos_quick_filter = 0; /* 0=All, 1=Classics, 2=PT-BR */
+static int  g_journey_active_idx     = -1; /* -1 = journey list, >= 0 = active journey stops */
+static int  g_tl_history_run         = 0; /* 1 = hide Undated (year==0) during chronological run */
 
 /* Exhibition vertical scroll & cited-game focus */
 static int  g_article_scroll_px = 0;
 static int  g_article_max_px    = 0;
 static int  g_article_game_sel  = 0;
+static int  g_article_restore_pending = 0;
+static int  g_article_last_large = -1;
+static int  g_article_last_font  = -1;
+
+/* Curator Magazine category filter (sub_tab == 3) */
+static int  g_mag_cat = 0; /* 0=All, 1=Brazil, 2=Hardware, 3=Genres, 4=Music & Studios, 5=Franchises */
+
+static int mag_exhibit_matches_cat(int ei, int cat) {
+    if (!g_cdb3.loaded || ei < 0 || (uint32_t)ei >= g_cdb3.exhibit_count) return 0;
+    if (cat == 0) return 1;
+    const Cdb3ExhibitHdr *ex = &g_cdb3.exhibits[ei];
+    const char *cat_en = c3_str(ex->cat_en_str);
+    if (cat == 1) return ((ex->flags & 1u) != 0 || strcasestr(cat_en, "Brazil") != NULL);
+    if (cat == 2) return (strcasestr(cat_en, "Hardware") || strcasestr(cat_en, "Audio") ||
+                          strcasestr(cat_en, "Visual") || strcasestr(cat_en, "Handheld") ||
+                          strcasestr(cat_en, "Console") || strcasestr(cat_en, "Philosophy"));
+    if (cat == 3) return (strcasestr(cat_en, "Genre") || strcasestr(cat_en, "Design") ||
+                          strcasestr(cat_en, "Multiplayer") || strcasestr(cat_en, "Arcade") ||
+                          strcasestr(cat_en, "Speed") || strcasestr(cat_en, "Mood") ||
+                          strcasestr(cat_en, "Strategy") || strcasestr(cat_en, "History"));
+    if (cat == 4) return (strcasestr(cat_en, "Music") || strcasestr(cat_en, "Audio") ||
+                          strcasestr(cat_en, "Creators") || strcasestr(cat_en, "Philosophy"));
+    if (cat == 5) return (strcasestr(cat_en, "Franchise") || strcasestr(cat_en, "Cultural") ||
+                          strcasestr(cat_en, "Licensed") || strcasestr(cat_en, "Curator"));
+    return 1;
+}
+
+static int mag_build_list(int *out_idx, int max_out) {
+    if (!g_cdb3.loaded || !out_idx || max_out <= 0) return 0;
+    int cnt = 0;
+    for (uint32_t i = 0; i < g_cdb3.exhibit_count && cnt < max_out; i++) {
+        if (mag_exhibit_matches_cat((int)i, g_mag_cat)) out_idx[cnt++] = (int)i;
+    }
+    return cnt;
+}
+
+static int article_sound_chip_for_exhibit(const char *ex_id) {
+    if (!ex_id || !*ex_id) return 0;
+    if (strcmp(ex_id, "ex_spc700_audio") == 0) return CSP_CHIP_SPC700;
+    if (strcmp(ex_id, "ex_ym2612_synth") == 0) return CSP_CHIP_YM2612;
+    if (strcmp(ex_id, "ex_maestros_chiptune") == 0) return CSP_CHIP_NES_2A03;
+    return 0;
+}
 
 static void museum_ensure_tl_state(void) {
     int yc = g_cdb3.loaded ? (int)g_cdb3.year_count : 0;
@@ -139,9 +184,48 @@ static void tl_rebuild_active_years(void) {
 
     int yc = (int)g_cdb3.year_count;
     for (int yi = 0; yi < yc && g_tl_active_cnt < 128; yi++) {
+        if (g_tl_history_run && g_cdb3.years[yi].year == 0) continue;
         if (tl_year_filtered_count(yi) > 0) g_tl_active_years[g_tl_active_cnt++] = yi;
     }
     g_tl_dirty = 0;
+}
+
+static void tl_jump_next_unplayed_milestone(void) {
+    g_tl_history_run = 1;
+    tl_rebuild_active_years();
+    if (g_tl_active_cnt <= 0) {
+        show_toast(T(STR_ALL_MILESTONES_PLAYED));
+        return;
+    }
+    for (int ai = 0; ai < g_tl_active_cnt; ai++) {
+        int yi = g_tl_active_years[ai];
+        if (g_cdb3.years[yi].year == 0) continue;
+        int ycnt = tl_year_filtered_count(yi);
+        int best_nth = -1;
+        for (int pass = 0; pass < 2 && best_nth < 0; pass++) {
+            for (int k = 0; k < ycnt; k++) {
+                int gi = tl_year_nth_game(yi, k);
+                if (gi < 0 || !gm_avail(gi) || gm_is_played_for_stamp(gi)) continue;
+                if (pass == 0 && !(gm_is_masterpiece(gi) || gm_is_classic(gi) || gm_is_gem(gi))) continue;
+                best_nth = k;
+                break;
+            }
+        }
+        if (best_nth >= 0) {
+            int gi = tl_year_nth_game(yi, best_nth);
+            g_st.sel = ai;
+            g_st.scroll = ai;
+            if (g_tl_row_sel && yi < g_tl_row_cap) g_tl_row_sel[yi] = best_nth;
+            g_st.focus_zone = 1;
+            char msg[96];
+            snprintf(msg, sizeof(msg), "%u · %s", (unsigned)g_cdb3.years[yi].year, gm_title(gi));
+            show_toast(msg);
+            curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds);
+            return;
+        }
+    }
+    show_toast(T(STR_ALL_MILESTONES_PLAYED));
+    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
 }
 
 static void tl_ensure_ready(void) {
@@ -301,6 +385,18 @@ static void render_museum(const CuratorPalette *P) {
         draw_role_text(g_fb, tx + 9, ty + 4, tw - 12, mtab_buf[i], act ? P->text : P->text2, TYPE_ACTION);
         hit_add(tx, 39, tw, 37, HIT_MUSEUM_SUBTAB, i, 0);
         tx += tw + 8;
+    }
+    /* Optional compact Passport badge on right of masthead when horizontal space permits */
+    {
+        const char *plbl = g_prefs.language == LANG_PT ? "Passaporte" : "Passport";
+        int pw = typo_measure(TYPE_BADGE, plbl) + 16;
+        int px = C_W - 14 - pw;
+        if (px >= tx + 4) {
+            fill_rounded(g_fb, px, ty + 2, pw, 23, 6, P->raised, 255);
+            stroke_rounded(g_fb, px, ty + 2, pw, 23, 6, 1, P->accent);
+            draw_role_text(g_fb, px + 8, ty + 6, pw - 12, plbl, P->accent, TYPE_BADGE);
+            hit_add(px, 39, pw, 37, HIT_MUSEUM_PASSPORT, 0, 0);
+        }
     }
 
     int body_y = 84;
@@ -506,9 +602,40 @@ static void render_museum(const CuratorPalette *P) {
                            P->text2, TYPE_META);
         }
 
-        int ly = scrub_y + 28;
+        /* Row 3: Play Through History ("Play Chronologically / Próximo Marco" pill at focus_zone == 3) */
+        int run_y = scrub_y + 28;
+        {
+            int chrono_foc = (g_st.focus_zone == 3);
+            const char *clbl = T(STR_PLAY_CHRONOLOGICALLY);
+            int cw = typo_measure(TYPE_BADGE, clbl) + 22;
+            fill_rounded(g_fb, 16, run_y, cw, 24, 6, chrono_foc ? P->accent : P->raised, 255);
+            if (chrono_foc) draw_focus_ring(g_fb, P, 16, run_y, cw, 24, 6, 0);
+            else            stroke_rounded(g_fb, 16, run_y, cw, 24, 6, 1, P->border);
+            icon_play(g_fb, 24, run_y + 6, chrono_foc ? P->on_accent : P->accent);
+            draw_role_text(g_fb, 38, run_y + 5, cw - 24, clbl, chrono_foc ? P->on_accent : P->text, TYPE_BADGE);
+            hit_add(16, run_y, cw, 24, HIT_TL_PLAY_CHRONO, 0, 0);
+
+            int played_yrs = 0, real_yrs = 0;
+            for (int ai = 0; ai < ac; ai++) {
+                int yi = g_tl_active_years[ai];
+                if (g_cdb3.years[yi].year == 0) continue;
+                real_yrs++;
+                int ycnt = tl_year_filtered_count(yi);
+                for (int k = 0; k < ycnt; k++) {
+                    int gi = tl_year_nth_game(yi, k);
+                    if (gi >= 0 && gm_is_played_for_stamp(gi)) { played_yrs++; break; }
+                }
+            }
+            char prog[64];
+            snprintf(prog, sizeof(prog), "%s: %d / %d",
+                     g_prefs.language == LANG_PT ? "Marcos jogados" : "Milestones played",
+                     played_yrs, real_yrs);
+            draw_role_text(g_fb, 24 + cw, run_y + 5, C_W - 42 - cw, prog, P->text2, TYPE_BADGE);
+        }
+
+        int ly = scrub_y + 56;
         int lh = C_H - 34 - ly;
-        int row_h = 142;
+        int row_h = 132;
         int row_gap = 6;
         int vis = (lh + row_gap) / (row_h + row_gap);
         if (vis < 1) vis = 1;
@@ -593,6 +720,11 @@ static void render_museum(const CuratorPalette *P) {
                         stroke_rounded(g_fb, cx, iy, cw, ch, 8, 1, P->separator);
                     }
                     draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cx + 4, iy + 3, cw - 8, ch - 40, 0);
+                    if (gm_is_played_for_stamp(gi)) {
+                        int bx = cx + cw - 24, by_b = iy + 6;
+                        fill_rounded(g_fb, bx, by_b, 18, 18, 5, P->positive, 240);
+                        icon_check(g_fb, bx + 3, by_b + 1, P->on_accent);
+                    }
                     char eye[48], st[80];
                     format_card_title(gm_title(gi), gm_series(gi), eye, sizeof(eye), st, sizeof(st));
                     draw_role_text(g_fb, cx + 4, iy + ch - 34, cw - 8, st, cfoc ? P->text : P->text2, cfoc ? TYPE_ACTION : TYPE_META);
@@ -604,17 +736,25 @@ static void render_museum(const CuratorPalette *P) {
         }
 
     } else if (g_st.sub_tab == 2) {
-        /* MODE 2: PERCURSOS — 80+ Animated Discover Series + Indexed Genre/Studio Pathways! */
-        char m0[32];
+        /* MODE 2: PERCURSOS — 80+ Discover Series + Genre/Studio Pathways + Guided Curator Journeys! */
+        char m0[32], m2[40];
         snprintf(m0, sizeof(m0), "%s (%d)", g_prefs.language == LANG_PT ? "Séries" : "Series", g_series_count);
         const char *m1 = g_prefs.language == LANG_PT ? "Gêneros e Estúdios" : "Genres & Studios";
-        int w0 = typo_measure(TYPE_META, m0) + 18, w1 = typo_measure(TYPE_META, m1) + 18;
+        snprintf(m2, sizeof(m2), "%s (%d)", g_prefs.language == LANG_PT ? "Jornadas" : "Journeys", csp_journey_count());
+        int w0 = typo_measure(TYPE_META, m0) + 16;
+        int w1 = typo_measure(TYPE_META, m1) + 16;
+        int w2 = typo_measure(TYPE_META, m2) + 16;
         fill_rounded(g_fb, 16, body_y, w0, 24, 6, g_percursos_mode == 0 ? P->accent : P->surface, 255);
-        draw_role_text(g_fb, 25, body_y + 3, w0 - 14, m0, g_percursos_mode == 0 ? P->on_accent : P->text, TYPE_META);
+        draw_role_text(g_fb, 24, body_y + 3, w0 - 12, m0, g_percursos_mode == 0 ? P->on_accent : P->text, TYPE_META);
         hit_add(16, body_y, w0, 24, HIT_PERCURSOS_MODE, 0, 0);
-        fill_rounded(g_fb, 24 + w0, body_y, w1, 24, 6, g_percursos_mode == 1 ? P->accent : P->surface, 255);
-        draw_role_text(g_fb, 33 + w0, body_y + 3, w1 - 14, m1, g_percursos_mode == 1 ? P->on_accent : P->text, TYPE_META);
-        hit_add(24 + w0, body_y, w1, 24, HIT_PERCURSOS_MODE, 1, 0);
+        int x1 = 22 + w0;
+        fill_rounded(g_fb, x1, body_y, w1, 24, 6, g_percursos_mode == 1 ? P->accent : P->surface, 255);
+        draw_role_text(g_fb, x1 + 8, body_y + 3, w1 - 12, m1, g_percursos_mode == 1 ? P->on_accent : P->text, TYPE_META);
+        hit_add(x1, body_y, w1, 24, HIT_PERCURSOS_MODE, 1, 0);
+        int x2 = x1 + w1 + 6;
+        fill_rounded(g_fb, x2, body_y, w2, 24, 6, g_percursos_mode == 2 ? P->accent : P->surface, 255);
+        draw_role_text(g_fb, x2 + 8, body_y + 3, w2 - 12, m2, g_percursos_mode == 2 ? P->on_accent : P->text, TYPE_META);
+        hit_add(x2, body_y, w2, 24, HIT_PERCURSOS_MODE, 2, 0);
 
         if (g_percursos_mode == 1) {
             if (g_list_dirty) rebuild_percursos_slice_list();
@@ -686,6 +826,148 @@ static void render_museum(const CuratorPalette *P) {
             }
             int tot_rows = (g_series_count + cols - 1) / cols;
             draw_scrollbar(g_fb, P, C_W - 14, py, ph, g_st.scroll, tot_rows, vis_rows);
+        } else if (g_percursos_mode == 2) {
+            /* MODE 2.2: GUIDED CURATOR JOURNEYS (Phase B — CSP1 journeys_pack.bin + user_journeys.tsv!) */
+            int pt = (g_prefs.language == LANG_PT);
+            int jcnt = csp_journey_count();
+            if (jcnt <= 0) {
+                draw_card(g_fb, P, 16, py + 6, C_W - 32, 88, 10, 0);
+                draw_role_text(g_fb, 32, py + 32, C_W - 64, T(STR_NO_JOURNEYS_YET), P->text2, TYPE_BODY);
+            } else if (g_journey_active_idx < 0 || g_journey_active_idx >= jcnt) {
+                /* Journey Overview List */
+                int row_h = large ? 96 : 86, gap = 8;
+                int vis = ph / (row_h + gap);
+                if (vis < 1) vis = 1;
+                if (g_st.sel >= jcnt) g_st.sel = jcnt - 1;
+                if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
+                if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
+
+                for (int i = 0; i < vis && g_st.scroll + i < jcnt; i++) {
+                    int ji = g_st.scroll + i;
+                    const CspJourneyHdr *jh = csp_journey_hdr(ji);
+                    if (!jh) continue;
+                    int ry = py + i * (row_h + gap);
+                    int foc = (g_st.focus_zone == 1 && g_st.sel == ji);
+                    draw_card(g_fb, P, 16, ry, C_W - 38, row_h, 10, foc);
+                    fill_rounded(g_fb, 16, ry, 5, row_h, 2, P->accent, 255);
+                    if (foc) draw_focus_ring(g_fb, P, 16, ry, C_W - 38, row_h, 10, 0);
+
+                    /* Up to 2 stop covers on left */
+                    int drawn = 0;
+                    for (int s = 0; s < (int)jh->stop_count && drawn < 2; s++) {
+                        const CspJourneyStop *st = csp_journey_stop(ji, s);
+                        if (!st) continue;
+                        int gi = cdb3_find_id(csp_journey_str(st->game_id_off));
+                        if (gi >= 0) {
+                            draw_game_cover(g_fb, P, gi, RES_VAR_THUMB, 26 + drawn * 52, ry + 10, 48, row_h - 20, 0);
+                            drawn++;
+                        }
+                    }
+                    int rx = (drawn > 0) ? (26 + drawn * 52 + 8) : 30;
+                    int rw = C_W - 34 - rx;
+
+                    int visited = 0, played = 0, total = 0;
+                    user_journey_progress(ji, &visited, &played, &total);
+                    int complete = (total > 0 && played >= total);
+                    char pbuf[48];
+                    if (complete)
+                        snprintf(pbuf, sizeof(pbuf), "★ %s", T(STR_JOURNEY_COMPLETE));
+                    else
+                        snprintf(pbuf, sizeof(pbuf), "%d/%d %s · %d %s",
+                                 played, total, T(STR_JOURNEY_PLAYED), total, T(STR_JOURNEY_STOPS));
+                    int pw = typo_measure(TYPE_BADGE, pbuf) + 14;
+                    fill_rounded(g_fb, C_W - 30 - pw, ry + 8, pw, 20, 5,
+                                 complete ? P->positive : (visited > 0 ? P->accent : P->raised), 255);
+                    draw_role_text(g_fb, C_W - 23 - pw, ry + 10, pw - 10, pbuf,
+                                   (complete || visited > 0) ? P->on_accent : P->text2, TYPE_BADGE);
+
+                    const char *era = csp_journey_str(jh->era_off);
+                    draw_role_text(g_fb, rx, ry + 8, rw - pw - 12, era[0] ? era : T(STR_GUIDED_JOURNEYS), P->accent, TYPE_BADGE);
+                    const char *jtitle = pt ? csp_journey_str(jh->title_pt_off) : csp_journey_str(jh->title_en_off);
+                    if (!jtitle[0]) jtitle = csp_journey_str(jh->title_en_off);
+                    draw_role_text(g_fb, rx, ry + 26, rw - 8, jtitle, P->text, TYPE_ACTION);
+                    const char *jdesc = pt ? csp_journey_str(jh->desc_pt_off) : csp_journey_str(jh->desc_en_off);
+                    if (!jdesc[0]) jdesc = csp_journey_str(jh->desc_en_off);
+                    draw_role_wrapped_clean(g_fb, rx, ry + 48, rw - 8, 2, jdesc, P->text2, TYPE_META, ry + 45, ry + row_h - 4);
+                    hit_add(16, ry, C_W - 38, row_h, HIT_JOURNEY_CARD, ji, 0);
+                }
+                draw_scrollbar(g_fb, P, C_W - 14, py, ph, g_st.scroll, jcnt, vis);
+            } else {
+                /* Active Journey Stops View */
+                int ji = g_journey_active_idx;
+                const CspJourneyHdr *jh = csp_journey_hdr(ji);
+                int scnt = jh ? (int)jh->stop_count : 0;
+                const char *jid = jh ? csp_journey_str(jh->id_off) : "";
+                int visited = 0, played = 0, total = 0;
+                user_journey_progress(ji, &visited, &played, &total);
+
+                fill_rounded(g_fb, 16, py, C_W - 32, 40, 8, P->surface, 255);
+                stroke_rounded(g_fb, 16, py, C_W - 32, 40, 8, 1, P->separator);
+                const char *back_lbl = pt ? "< Jornadas" : "< Journeys";
+                int bw = typo_measure(TYPE_BADGE, back_lbl) + 14;
+                fill_rounded(g_fb, 22, py + 8, bw, 24, 6, P->raised, 255);
+                draw_role_text(g_fb, 29, py + 12, bw - 10, back_lbl, P->accent, TYPE_BADGE);
+                hit_add(22, py + 8, bw, 24, HIT_JOURNEY_BACK, 0, 0);
+
+                const char *jtitle = jh ? (pt ? csp_journey_str(jh->title_pt_off) : csp_journey_str(jh->title_en_off)) : "";
+                char jhdr[96];
+                snprintf(jhdr, sizeof(jhdr), "%s (%d/%d %s)", jtitle, played, total, T(STR_JOURNEY_PLAYED));
+                draw_role_text(g_fb, 30 + bw, py + 10, C_W - 56 - bw, jhdr, P->text, TYPE_ACTION);
+
+                int sy0 = py + 48, sh = ph - 48;
+                int row_h = large ? 72 : 64, gap = 6;
+                int vis = sh / (row_h + gap);
+                if (vis < 1) vis = 1;
+                if (g_st.sel >= scnt) g_st.sel = scnt > 0 ? scnt - 1 : 0;
+                if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
+                if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
+
+                for (int i = 0; i < vis && g_st.scroll + i < scnt; i++) {
+                    int s = g_st.scroll + i;
+                    const CspJourneyStop *st = csp_journey_stop(ji, s);
+                    if (!st) continue;
+                    const char *gid = csp_journey_str(st->game_id_off);
+                    int gi = cdb3_find_id(gid);
+                    const char *cid = (gi >= 0) ? gm_id(gi) : gid;
+                    int jst = user_journey_get_state(jid, cid);
+                    if (gi >= 0 && gm_is_played_for_stamp(gi) && jst < JSTEP_PLAYED) jst = JSTEP_PLAYED;
+
+                    int ry = sy0 + i * (row_h + gap);
+                    int foc = (g_st.focus_zone == 1 && g_st.sel == s);
+                    fill_rounded(g_fb, 16, ry, C_W - 38, row_h, 9, foc ? P->raised : P->surface, 255);
+                    if (foc) draw_focus_ring(g_fb, P, 16, ry, C_W - 38, row_h, 9, 0);
+
+                    /* Step circle badge */
+                    char snum[8];
+                    snprintf(snum, sizeof(snum), "%d", (int)st->step_num);
+                    fill_rounded(g_fb, 24, ry + row_h / 2 - 12, 24, 24, 12,
+                                 jst == JSTEP_PLAYED ? P->positive : (jst == JSTEP_READ ? P->accent : P->raised), 255);
+                    draw_role_text(g_fb, 32, ry + row_h / 2 - 7, 16, snum,
+                                   jst > JSTEP_UNVISITED ? P->on_accent : P->text, TYPE_BADGE);
+
+                    if (gi >= 0) draw_game_art(g_fb, P, gi, RES_VAR_THUMB, 54, ry + 8, 44, row_h - 16, 1);
+
+                    int tx = (gi >= 0) ? 106 : 56;
+                    int tw = C_W - 30 - tx;
+                    const char *st_lbl = (gi >= 0 && !gm_avail(gi)) ? T(STR_NOT_IN_LIBRARY)
+                                       : (jst == JSTEP_PLAYED)      ? T(STR_JOURNEY_PLAYED)
+                                       : (jst == JSTEP_READ)        ? T(STR_JOURNEY_READ)
+                                                                    : T(STR_JOURNEY_UNVISITED);
+                    int sw = typo_measure(TYPE_BADGE, st_lbl) + 12;
+                    uint16_t sbg = (jst == JSTEP_PLAYED) ? P->positive_bg : (jst == JSTEP_READ ? P->raised : P->canvas);
+                    uint16_t sfg = (gi >= 0 && !gm_avail(gi)) ? P->warning : (jst == JSTEP_PLAYED ? P->positive : (jst == JSTEP_READ ? P->accent : P->text2));
+                    fill_rounded(g_fb, C_W - 28 - sw, ry + 7, sw, 18, 5, sbg, 255);
+                    draw_role_text(g_fb, C_W - 22 - sw, ry + 9, sw - 8, st_lbl, sfg, TYPE_BADGE);
+
+                    const char *gtitle = (gi >= 0) ? gm_title(gi) : gid;
+                    draw_role_text(g_fb, tx, ry + 6, tw - sw - 12, gtitle, P->text, TYPE_ACTION);
+                    const char *prompt = pt ? csp_journey_str(st->prompt_pt_off) : csp_journey_str(st->prompt_en_off);
+                    if (!prompt[0]) prompt = csp_journey_str(st->prompt_en_off);
+                    draw_role_wrapped_clean(g_fb, tx, ry + 26, tw - 6, 2, prompt, P->text2, TYPE_BADGE, ry + 24, ry + row_h - 3);
+                    hit_add(16, ry, C_W - 38, row_h, HIT_JOURNEY_STOP, s, 0);
+                }
+                draw_scrollbar(g_fb, P, C_W - 14, sy0, sh, g_st.scroll, scnt, vis);
+            }
         } else {
             if (g_list_dirty) rebuild_percursos_slice_list();
             int lw = 196;
@@ -726,21 +1008,95 @@ static void render_museum(const CuratorPalette *P) {
         }
 
     } else {
-        /* MODE 3: 25 PLATFORM-QUALIFIED EDITORIAL EXHIBITIONS */
-        int ecnt = (int)g_cdb3.exhibit_count;
-        int row_h = large ? 96 : 86;
-        int gap = 8;
-        int vis = body_h / (row_h + gap);
+        /* MODE 3: CURATOR MAGAZINE (Category Pills + Reading Bookmarks + Sound Museum & Passport Entries) */
+        int pt = (g_prefs.language == LANG_PT);
+        static const StrId mag_cats[6] = {
+            STR_MAG_ALL, STR_MAG_BRAZIL, STR_MAG_HARDWARE, STR_MAG_GENRES, STR_MAG_MUSIC, STR_MAG_FRANCHISES
+        };
+        int cat_y = body_y - 2, cx = 16;
+        for (int c = 0; c < 6; c++) {
+            const char *cl = T(mag_cats[c]);
+            int cw = typo_measure(TYPE_BADGE, cl) + 14;
+            int act = (g_mag_cat == c);
+            int foc = (g_st.focus_zone == 3 && act);
+            fill_rounded(g_fb, cx, cat_y, cw, 22, 6, act ? P->accent : P->surface, 255);
+            if (!act) stroke_rounded(g_fb, cx, cat_y, cw, 22, 6, 1, P->separator);
+            if (foc) draw_focus_ring(g_fb, P, cx, cat_y, cw, 22, 6, act);
+            draw_role_text(g_fb, cx + 7, cat_y + 3, cw - 10, cl, act ? P->on_accent : P->text, TYPE_BADGE);
+            hit_add(cx, cat_y, cw, 22, HIT_MAG_CAT, c, 0);
+            cx += cw + 5;
+        }
+
+        /* Quick Action Strip: Sound Museum | Curator Passport | Showcase (Attract Mode) */
+        int act_y = cat_y + 26, ax = 16;
+        {
+            char sm_lbl[48];
+            snprintf(sm_lbl, sizeof(sm_lbl), "Y · %s", T(STR_SOUND_MUSEUM));
+            int sw = typo_measure(TYPE_BADGE, sm_lbl) + 14;
+            fill_rounded(g_fb, ax, act_y, sw, 22, 6, P->raised, 255);
+            stroke_rounded(g_fb, ax, act_y, sw, 22, 6, 1, P->accent);
+            draw_role_text(g_fb, ax + 7, act_y + 3, sw - 10, sm_lbl, P->accent, TYPE_BADGE);
+            hit_add(ax, act_y, sw, 22, HIT_MUSEUM_SOUND, 1, 0);
+            ax += sw + 6;
+
+            PassportSummary ps;
+            user_passport_summary(&ps);
+            char pp_lbl[48];
+            snprintf(pp_lbl, sizeof(pp_lbl), "L2 · %s (%d/%d)", pt ? "Passaporte" : "Passport", ps.total_earned, ps.total_possible);
+            int pw = typo_measure(TYPE_BADGE, pp_lbl) + 14;
+            fill_rounded(g_fb, ax, act_y, pw, 22, 6, P->raised, 255);
+            stroke_rounded(g_fb, ax, act_y, pw, 22, 6, 1, P->border);
+            draw_role_text(g_fb, ax + 7, act_y + 3, pw - 10, pp_lbl, P->text, TYPE_BADGE);
+            hit_add(ax, act_y, pw, 22, HIT_MUSEUM_PASSPORT, 0, 0);
+            ax += pw + 6;
+
+            char sh_lbl[48];
+            snprintf(sh_lbl, sizeof(sh_lbl), "START · %s", pt ? "Vitrine" : "Showcase");
+            int shw = typo_measure(TYPE_BADGE, sh_lbl) + 14;
+            if (ax + shw <= C_W - 16) {
+                fill_rounded(g_fb, ax, act_y, shw, 22, 6, P->surface, 255);
+                stroke_rounded(g_fb, ax, act_y, shw, 22, 6, 1, P->separator);
+                draw_role_text(g_fb, ax + 7, act_y + 3, shw - 10, sh_lbl, P->text2, TYPE_BADGE);
+                hit_add(ax, act_y, shw, 22, HIT_MUSEUM_ATTRACT, 0, 0);
+                ax += shw + 6;
+            }
+            const char *ent_lbl = pt ? "Criadores" : "Creators";
+            int ew = typo_measure(TYPE_BADGE, ent_lbl) + 14;
+            if (ax + ew <= C_W - 16) {
+                fill_rounded(g_fb, ax, act_y, ew, 22, 6, P->raised, 255);
+                stroke_rounded(g_fb, ax, act_y, ew, 22, 6, 1, P->warning);
+                draw_role_text(g_fb, ax + 7, act_y + 3, ew - 10, ent_lbl, P->warning, TYPE_BADGE);
+                hit_add(ax, act_y, ew, 22, HIT_MUSEUM_ENTITIES, 0, 0);
+                ax += ew + 6;
+            }
+            const char *vc_lbl = pt ? "Vozes" : "Voices";
+            int vw = typo_measure(TYPE_BADGE, vc_lbl) + 14;
+            if (ax + vw <= C_W - 16) {
+                fill_rounded(g_fb, ax, act_y, vw, 22, 6, P->raised, 255);
+                stroke_rounded(g_fb, ax, act_y, vw, 22, 6, 1, P->positive);
+                draw_role_text(g_fb, ax + 7, act_y + 3, vw - 10, vc_lbl, P->positive, TYPE_BADGE);
+                hit_add(ax, act_y, vw, 22, HIT_MUSEUM_VOICES, 0, 0);
+            }
+        }
+
+        int mag_idx[64];
+        int ecnt = mag_build_list(mag_idx, 64);
+        int list_y = act_y + 28;
+        int list_h = C_H - 36 - list_y;
+        int row_h = large ? 90 : 84;
+        int gap = 7;
+        int vis = list_h / (row_h + gap);
         if (vis < 1) vis = 1;
         if (g_st.sel >= ecnt) g_st.sel = ecnt > 0 ? ecnt - 1 : 0;
         if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
         if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
 
         for (int i = 0; i < vis && g_st.scroll + i < ecnt; i++) {
-            int ei = g_st.scroll + i;
+            int pos_i = g_st.scroll + i;
+            int ei = mag_idx[pos_i];
             const Cdb3ExhibitHdr *ex = &g_cdb3.exhibits[ei];
-            int ry = body_y + i * (row_h + gap);
-            int foc = (g_st.focus_zone == 1 && g_st.sel == ei);
+            int ry = list_y + i * (row_h + gap);
+            int foc = (g_st.focus_zone == 1 && g_st.sel == pos_i);
             /* LEARN MODE: Editorial Exhibition Index — clean hairlines, NO repetitive boxes around unfocused essays! */
             if (foc) {
                 fill_rounded(g_fb, 16, ry, C_W - 38, row_h, 10, P->raised, 255);
@@ -777,33 +1133,48 @@ static void render_museum(const CuratorPalette *P) {
                 uint32_t gi = g_cdb3.exhibit_games[ex->game_start + k];
                 if (gi < g_cdb3.game_count && (gm_playtime((int)gi) > 0 || gm_recent_rank((int)gi) > 0)) played_n++;
             }
-            char tag[112];
-            snprintf(tag, sizeof(tag), "%s · %s",
-                     g_prefs.language == LANG_PT ? c3_str(ex->cat_pt_str) : c3_str(ex->cat_en_str),
-                     c3_str(ex->era_str));
-            draw_role_text(g_fb, rx, ry + 6, rw - 118, tag, P->accent, TYPE_BADGE);
-            /* Visual Museum Passport Stamp Pill (top-right of Exhibition card) */
+            /* Reading Status Pill (Read / Reading X%) + Passport Stamp Pill */
+            const UserReadingEntry *ur = user_reading_get(c3_str(ex->id_str));
+            int right_edge = C_W - 30;
             {
                 char stmp[40];
                 int complete = (ex->game_count > 0 && played_n >= (int)ex->game_count);
                 if (complete)
-                    snprintf(stmp, sizeof(stmp), "◆ %s %d/%u", g_prefs.language == LANG_PT ? "COMPLETO" : "STAMPED", played_n, (unsigned)ex->game_count);
+                    snprintf(stmp, sizeof(stmp), "◆ %s %d/%u", pt ? "COMPLETO" : "STAMPED", played_n, (unsigned)ex->game_count);
                 else
-                    snprintf(stmp, sizeof(stmp), "%s %d/%u", g_prefs.language == LANG_PT ? "Jogados" : "Played", played_n, (unsigned)ex->game_count);
+                    snprintf(stmp, sizeof(stmp), "%s %d/%u", pt ? "Jogados" : "Played", played_n, (unsigned)ex->game_count);
                 int sw = typo_measure(TYPE_BADGE, stmp) + 12;
-                int sx = (C_W - 22) - sw - 8;
+                int sx = right_edge - sw;
                 fill_rounded(g_fb, sx, ry + 5, sw, 18, 5, complete ? P->positive : (played_n > 0 ? P->accent : P->raised), 255);
                 draw_role_text(g_fb, sx + 6, ry + 7, sw - 8, stmp, (complete || played_n > 0) ? P->on_accent : P->text2, TYPE_BADGE);
+                right_edge = sx - 6;
             }
+            if (ur && (ur->completed || ur->pct > 0)) {
+                char rbuf[28];
+                if (ur->completed) snprintf(rbuf, sizeof(rbuf), "%s", T(STR_BADGE_READ));
+                else               snprintf(rbuf, sizeof(rbuf), "%s %u%%", T(STR_BADGE_READING), (unsigned)ur->pct);
+                int rbw = typo_measure(TYPE_BADGE, rbuf) + 12;
+                int rbx = right_edge - rbw;
+                if (rbx > rx + 70) {
+                    fill_rounded(g_fb, rbx, ry + 5, rbw, 18, 5, ur->completed ? P->positive_bg : P->raised, 255);
+                    draw_role_text(g_fb, rbx + 6, ry + 7, rbw - 8, rbuf, ur->completed ? P->positive : P->accent, TYPE_BADGE);
+                    right_edge = rbx - 6;
+                }
+            }
+            char tag[112];
+            snprintf(tag, sizeof(tag), "%s · %s",
+                     pt ? c3_str(ex->cat_pt_str) : c3_str(ex->cat_en_str),
+                     c3_str(ex->era_str));
+            draw_role_text(g_fb, rx, ry + 6, right_edge - rx - 4, tag, P->accent, TYPE_BADGE);
             draw_role_text(g_fb, rx, ry + 23, rw,
-                           g_prefs.language == LANG_PT ? c3_str(ex->title_pt_str) : c3_str(ex->title_en_str),
+                           pt ? c3_str(ex->title_pt_str) : c3_str(ex->title_en_str),
                            P->text, TYPE_ACTION);
-            draw_role_wrapped_clean(g_fb, rx, ry + 45, rw, 2,
-                                    g_prefs.language == LANG_PT ? c3_str(ex->hook_pt_str) : c3_str(ex->hook_en_str),
+            draw_role_wrapped_clean(g_fb, rx, ry + 44, rw, 2,
+                                    pt ? c3_str(ex->hook_pt_str) : c3_str(ex->hook_en_str),
                                     P->text2, TYPE_META, ry + 42, ry + row_h - 1);
-            hit_add(16, ry, C_W - 38, row_h, HIT_MUSEUM_ROW, ei, 0);
+            hit_add(16, ry, C_W - 38, row_h, HIT_MUSEUM_ROW, ei, pos_i);
         }
-        draw_scrollbar(g_fb, P, C_W - 14, body_y, body_h, g_st.scroll, ecnt, vis);
+        draw_scrollbar(g_fb, P, C_W - 14, list_y, list_h, g_st.scroll, ecnt, vis);
     }
 
     /* Footer + Random Bottom Discover Pill */
@@ -823,10 +1194,16 @@ static void render_museum(const CuratorPalette *P) {
             if (fx + 98 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", g_prefs.language == LANG_PT ? "Evolução" : "Evolution");
             if (fx + 66 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", g_prefs.language == LANG_PT ? "Pular" : "Jump");
         } else if (g_st.sub_tab == 2) {
-            if (fx + 68 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Modo" : "Mode");
-            if (g_percursos_mode == 1 && fx + 56 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", "A-Z");
-            if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
+            if (g_percursos_mode == 2 && g_journey_active_idx >= 0) {
+                if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
+            } else {
+                if (fx + 68 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Modo" : "Mode");
+                if (g_percursos_mode == 1 && fx + 56 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", "A-Z");
+                if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
+            }
         } else {
+            if (fx + 86 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Som" : "Sound");
+            if (fx + 76 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", g_prefs.language == LANG_PT ? "Tema" : "Filter");
             if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
         }
         if (fx + 72 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Abas" : "Tabs");
@@ -872,6 +1249,21 @@ static void render_article(const CuratorPalette *P) {
 
     /* Untruncated editorial introduction (max_lines = 0 — never cuts mid-sentence!) */
     if (eh[0]) { cy += draw_role_wrapped(g_fb, 26, cy, content_w, 0, eh, P->text2, TYPE_BODY, clip_y0, clip_y1); cy += 14; }
+
+    /* Sound Museum direct link on Music exhibitions */
+    int sm_chip = article_sound_chip_for_exhibit(c3_str(ex->id_str));
+    if (sm_chip > 0) {
+        if (cy + 30 > clip_y0 && cy < clip_y1) {
+            char sm_b[64];
+            snprintf(sm_b, sizeof(sm_b), "START · %s", T(STR_SOUND_MUSEUM));
+            int sw = typo_measure(TYPE_BADGE, sm_b) + 18;
+            fill_rounded(g_fb, 26, cy, sw, 24, 6, P->raised, 255);
+            stroke_rounded(g_fb, 26, cy, sw, 24, 6, 1, P->accent);
+            draw_role_text(g_fb, 35, cy + 4, sw - 14, sm_b, P->accent, TYPE_BADGE);
+            hit_add(26, cy, sw, 24, HIT_MUSEUM_SOUND, sm_chip, 0);
+        }
+        cy += 32;
+    }
 
     /* Visual cover strip (cleanly framed, zero boxed clutter) */
     if (ex->game_count > 0) {
@@ -934,6 +1326,14 @@ static void render_article(const CuratorPalette *P) {
 
     int total_h = cy - start_y + 16;
     g_article_max_px = (total_h > view_h) ? (total_h - view_h) : 0;
+    if (g_article_restore_pending) {
+        int layout_changed = (g_article_last_large >= 0 &&
+            (g_article_last_large != g_prefs.text_large || g_article_last_font != g_prefs.font_style));
+        g_article_scroll_px = user_reading_restore_scroll(c3_str(ex->id_str), g_article_max_px, layout_changed ? 1 : 0);
+        g_article_restore_pending = 0;
+        g_article_last_large = g_prefs.text_large;
+        g_article_last_font  = g_prefs.font_style;
+    }
     if (g_article_scroll_px > g_article_max_px) g_article_scroll_px = g_article_max_px;
 
     render_top_bar(P);
@@ -949,14 +1349,18 @@ static void render_article(const CuratorPalette *P) {
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Página" : "Page");
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Jogos" : "Games");
         draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
-        /* Reading progress percentage pill on right side of footer */
+        /* Reading progress percentage pill (or Read badge) on right side of footer */
+        const UserReadingEntry *ur_cur = user_reading_get(c3_str(ex->id_str));
         int pct = (g_article_max_px > 0) ? ((g_article_scroll_px * 100) / g_article_max_px) : 100;
         if (pct > 100) pct = 100;
-        char pbuf[24];
-        snprintf(pbuf, sizeof(pbuf), "%d%%", pct);
+        char pbuf[28];
+        if (ur_cur && ur_cur->completed)
+            snprintf(pbuf, sizeof(pbuf), "%s · %d%%", T(STR_BADGE_READ), pct);
+        else
+            snprintf(pbuf, sizeof(pbuf), "%d%%", pct);
         int pw = typo_measure(TYPE_BADGE, pbuf) + 14;
-        fill_rounded(g_fb, C_W - 14 - pw, fy + 6, pw, 20, 6, P->raised, 255);
-        draw_role_text(g_fb, C_W - 14 - pw + 7, fy + 8, pw - 10, pbuf, P->accent, TYPE_BADGE);
+        fill_rounded(g_fb, C_W - 14 - pw, fy + 6, pw, 20, 6, (ur_cur && ur_cur->completed) ? P->positive_bg : P->raised, 255);
+        draw_role_text(g_fb, C_W - 14 - pw + 7, fy + 8, pw - 10, pbuf, (ur_cur && ur_cur->completed) ? P->positive : P->accent, TYPE_BADGE);
     }
 }
 

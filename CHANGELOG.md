@@ -2,6 +2,37 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v6.0] — 2026-12-12
+
+### Connected Knowledge Experience — 6,120 Bilingual Dossiers, Voz do Sofá (720 Cards), Creators & Studios Hall (76 `.r565` Logos/Portraits) & 14,339 Local Relationships
+
+- **6,120-Game Resumable Dossier & Community Pipeline (`tools/dossier_pipeline/`, `tools/build_v6_packs.py`, `tools/fetch_missing_entity_art.py`):**
+  - Built end-to-end resumable multi-provider pipeline (`Gemini`, `Anthropic Batch + Prompt Caching`, `X API v2 Full Archive`, `Wikidata/Wikimedia Commons`) with strict v1/v2.1 schema validation, deterministic game identity resolver (`resolver.py`), alias learning, and zero-key dry-run mode (`.env.example`).
+  - Reached **100% catalog editorial coverage (`6,120 / 6,120` games)** in `curator-data/deep_dossiers.json` (`41` human-curated + `6,079` bilingual PT-BR/EN dossiers) with structured `audio`, `world`, and `versions` sections added to `curator_store_v3.py`.
+  - Harvested **7,165 real X community posts** across all 6,120 games (`EN/PT` + Wave 1E multi-language `JA/ES/FR` rescue recovering `265` games at `11.8%` recovery rate / `\$0.0149` per rescued game), then cleaned, noise-filtered (`1,295` off-topic posts dropped), and translated into natural bilingual **PT-BR + EN** (`5,534` clean posts) preserving original language provenance (`X · Original: JA/EN/PT/ES/FR`) with **zero CJK/emoji font leaks**.
+  - Exported complete open JSON knowledge base in `curator-data/` (`deep_dossiers.json`, `verified_opinions.json`, `relations_v21.json`, `entities_v6.json`, `voices_v6.json`, `secrets_legends.json`, `curator_journeys.json`, `entity_art_attribution.json`).
+- **Three New Offline 640×480 Connected Screens (`curator-os/curator_v6_hub.h`, `curator-os/curator_os.c`, `curator-os/curator_v5_details.h`, `curator-os/curator_v5_home.h`, `curator-os/curator_v5_museum.h`):**
+  - **Voz do Sofá & Bastidores (`SCR_VOICES`, `v6_voices.bin` `231.8 KiB`):** 720 bilingual cards across 4 tabs (`Pérolas 180`, `Humor 180`, `Brasil 180`, `Bastidores 180`) with `A` Play Now, `Y` Open Dossier, `SELECT` Random Shuffle, and `L2/R2` fast page jump.
+  - **Sala dos Criadores & Empresas (`SCR_ENTITIES` + `SCR_ENTITY_DETAIL`, `v6_entities.bin` `42.9 KiB`):** 48 Studios + 48 Creators with **76 pre-baked white-composited `.r565` logos & portraits** (*TecToy, Sega, Nintendo, Capcom, Konami, Treasure, Rare, Square, Miyamoto, Yuzo Koshiro, Shinji Mikami…*), bilingual bios, and playable chronological SD catalogs.
+  - **Bidirectional Game Details Links & Brazil Lineage:** Clickable `Estúdio: ... >` and `Criador: ... >` chips on every game's `Sobre` tab (`3,867` games linked to specialized Studios, `286+` to Creators), 14,339 local related-game edges (*Mônica* ↔ *Wonder Boy*, *Chapolim* ↔ *Ghost House*, *Aladdin SNES* ↔ *Mega Drive*), and 3 new Curator Journeys (`9` total / `51` stops).
+- **Verification & Build:** Built for macOS (`781 KB`) + R36HD MIPS32r2 (`1.6 MB`) + `curator_mac_usb.ko` (ABI gate pass); passed `test_console_overhaul.py` (10/10), `test_v56_features.py` (21/21), and `test_v6_vertical_slice.py` (`0` PNG fallbacks, peak tracked pools `3.47 MiB`).
+
+## [v5.6.1] — 2026-12-12
+
+### Production Update — 6,120-Game Data Enrichment & "Beyond Emulation" Phases A–D
+See [`docs/V56_BEYOND_EMULATION_AUDIT.md`](docs/V56_BEYOND_EMULATION_AUDIT.md) for the complete 13-feature redundancy matrix, verified coverage numbers, honest incomplete-content inventory, and SD backup/rollback guide.
+
+- **Track 1 — 6,120-Game Verifiable Data Enrichment (`tools/enrich_library_v56.py`, `tools/validate_harvest.py`, `curator_store_v3.py`, `tools/build_search_index.py`):**
+  - Enriched and strictly audited all 6,120 canonical games across Wikipedia (CC BY-SA), Wikidata (CC0), and Libretro DB (`0` rejections across `12,240` harvest/catalog checks): dated games rose `3,974 → 4,965` (`+991`, leaving `1,155` honestly undated), deep dossiers rose `254 → 2,921` (`41` curated + `2,880` Wikipedia CC BY-SA: `873` bilingual EN+PT, `2,007` `verified_en_only`), `multi_source_harvest.json` aligned 1:1 at `6,120` (`3,933` `wiki_title`/`extract_en`, `1,343` `wiki_pt_title`, `1,287` `extract_pt`, `1,256` `Wikipedia PT` sources in `catalog.tsv`, `1,155` true empty EN stubs honestly un-filled), `verified_opinions.json` holds `121` games (`139` `via_wikipedia` reviews after strict boundary/platform purge), and `enrichment_tiers` totals `41 + 2,880 + 2,020 + 1,179 = 6,120`.
+  - Fixed `blocks_pt = []` fallback in `curator_store_v3.py` when `story_pt` is absent, baked `6,107` `.r565` variants, emitted `3,722` `REL_SAME_WORK_PORT` (`rel_type = 4`) cross-platform links, regenerated `curator_store.cdb3` (`18.52 MiB`, `850,216 B` / `0.811 MiB` resident index) and `curator_search.idx` (`504,858 B`, `8,267` terms, `60,676` postings, `20,357` edges), and atomically synced `/tmp/r36hd_sd/frogui/curator/`.
+- **Track 2 — "Beyond Emulation" Phases A–D (Zero New Top-Level Tabs; Compact `CSP1` Packs `48,703 B < 64 KiB`):**
+  - **Phase A (`curator-os/curator_discover_ui.h`):** Extended Surprise Me into **What Should We Play?** (5 presets, 3-pick shortlist, reason badges, Home `HROW_QUICKPICK` at row >= 3) + **Mystery Cartridge** (`L2` blind clue reveal), added content-gated **Secrets & Legends** (`secrets_pack.bin`: `39` games / `45` sourced entries), and upgraded **Virtual Game Shelf** (`SCR_LIBRARY` `sub_tab == 4` matte shelf ledges, filter chips, `[L2]` quick-pin).
+  - **Phase B (`curator-os/curator_v5_museum.h`, `curator-os/curator_discover_ui.h`):** Added **Curator Journeys** (`journeys_pack.bin`: `6` bilingual journeys, `35` stops, `user_journeys.tsv`, Home `HROW_JOURNEY_SHELF` at row >= 3), extended **Play Through History** (all `28` dated years in `YEAR_MILESTONES`, played checkmarks, `"Play Chronologically"` run), and added **Version Explorer** (`REL_SAME_WORK_PORT` cross-platform ports + Original/PT-BR switcher).
+  - **Phase C (`curator-os/curator_editorial_ui.h`, `curator-os/curator_os.c`):** Added on-screen **Gaming Journal Note Editor** (`KBD_ROWS` + quick retro tags) and interactive 3-tab **Journal & Curator Passport** modal (`user_passport.tsv`), plus **Curator Attract Mode** High-Contrast support, Settings/`[START]` launch, and `[X]` exhibit jump.
+  - **Phase D (`curator-os/curator_editorial_ui.h`, `curator-os/curator_audio.h`, `curator-os/curator_v5_museum.h`):** Upgraded **Curator Magazine** with 6 category filters and `user_reading.tsv` bookmarks, wired **Inside the Machine** (`hardware_pack.bin`: `10` console profiles linked to `PlatformInfo.museum_id`), and added **Sound Museum** (7 fixed-point procedural chip demos, silent on entry, `reduce_motion` static bars, `do_render` gate).
+- **User Data Safety & Migration (`curator-os/curator_model.h`, `curator-os/curator_tokens.h`, `curator-os/curator_cdb3.h`):**
+  - Separated replaceable `.cdb3`/`.idx`/`CSP1` packs from user state (`favorites.txt` read-only seeding, `recent.txt`, `user_status.tsv`, `user_shelves.tsv`, `journal.tsv`, `playtime.tsv`, `user_journeys.tsv`, `user_reading.tsv`, `user_passport.tsv`, `prefs.cfg`, `game_overrides.tsv`) with `cdb3_find_id()` legacy ID migration and atomic `tmp -> fflush -> fsync -> rename` writes.
+
 ## [v5.6] — 2026-12-12
 
 ### Console Identity Overhaul — PLAY / DISCOVER / LEARN Visual Grammar, Frameless Shelves & Editorial Craft
