@@ -21,10 +21,12 @@
 #define _POSIX_C_SOURCE 200809L
 #include <ctype.h>
 #include <dlfcn.h>
+#include <pthread.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <sys/resource.h>
 #include <time.h>
 #include <unistd.h>
 
@@ -32,6 +34,7 @@
 #include "rc_client.h"
 #include "rc_consoles.h"
 #include "rc_libretro.h"
+#include "curator_couch_llm.h"
 
 /* ---- Compact Pure-C99 SHA-256 (for atomic journal row checksum matching ra_service.py!) ---- */
 static const uint32_t SHA_K[64] = {
@@ -155,6 +158,20 @@ static const uint16_t TROPHY_ICON[10] = {
     0x03FC, /* 001111111100 */
 };
 
+/* 10x12 Friendly Couch Speech-Bubble Icon Bitmap */
+static const uint16_t SPEECH_ICON[10] = {
+    0x03FC, /* 001111111100 */
+    0x07FE, /* 011111111110 */
+    0x0FFF, /* 111111111111 */
+    0x0D6B, /* 110101101011 (three friendly dots) */
+    0x0FFF, /* 111111111111 */
+    0x07FE, /* 011111111110 */
+    0x03FC, /* 001111111100 */
+    0x0380, /* 001110000000 (bubble tail) */
+    0x0600, /* 011000000000 */
+    0x0400, /* 010000000000 */
+};
+
 /* Map common UTF-8 Latin accents to clean ASCII for crisp 5x7 pixel font rendering */
 static void sanitize_toast_ascii(const char *src, char *dst, size_t cap) {
     size_t j = 0;
@@ -209,10 +226,10 @@ typedef size_t (*f_mem_size)(unsigned);
 #define TOAST_QUEUE_MAX 16
 typedef struct {
     char header[48];
-    char title[64];
+    char title[128];
     int  frames_left;
     int  frames_total;
-    int  is_unlock; /* 1=gold trophy unlock, 0=teal info/progress */
+    int  is_unlock; /* 2=Couch Friend AI bubble, 1=gold trophy unlock, 0=teal info/progress */
 } ToastItem;
 
 typedef struct {
@@ -225,6 +242,40 @@ typedef struct {
     uint32_t ra_game_id;
     int      lang_pt;
     char     core_short[64];
+
+    /* Couch Friend On-Device PLE TinyLM config & async worker state */
+    int      couch_mode;         /* 0=Off, 1=Discreto, 2=Companheiro */
+    char     couch_model_path[512];
+    char     couch_tok_path[512];
+    char     game_title[64];
+    char     game_plat[24];
+    char     game_hint[112];
+
+    pthread_mutex_t toast_mtx;
+    int             toast_mtx_init;
+
+    pthread_t       couch_thr;
+    pthread_mutex_t couch_mtx;
+    pthread_cond_t  couch_cond;
+    int             couch_running;
+    int             couch_stop;
+    int             couch_req_pending;
+    char            couch_req_prompt[320];
+    uint32_t        couch_req_seed;
+
+    /* Live RAM-Sense Rich Presence monitor state (1 Hz) */
+    uint32_t        frame_count;
+    int             couch_start_sent;
+    uint32_t        couch_last_msg_frame;
+    uint32_t        couch_last_zone_frame;
+    uint32_t        couch_last_boss_frame;
+    uint32_t        couch_last_life_frame;
+    uint32_t        couch_last_ach_frame;
+    int             couch_quiet_used_hint;
+    int             rp_in_boss;
+    int             rp_in_low_life;
+    char            rp_last_raw[128];
+    char            rp_last_zone[64];
 
     /* Real core dynamic library & symbols */
     void       *dl;
@@ -284,16 +335,233 @@ typedef struct {
 
 static ProxyState g_px;
 
+static void toast_mtx_ensure(void) {
+    if (!g_px.toast_mtx_init) {
+        pthread_mutex_init(&g_px.toast_mtx, NULL);
+        g_px.toast_mtx_init = 1;
+    }
+}
+
 static void toast_push(const char *hdr, const char *title, int frames, int is_unlock) {
+    toast_mtx_ensure();
+    pthread_mutex_lock(&g_px.toast_mtx);
     int next = (g_px.t_tail + 1) % TOAST_QUEUE_MAX;
-    if (next == g_px.t_head) return;
-    ToastItem *ti = &g_px.toasts[g_px.t_tail];
-    sanitize_toast_ascii(hdr, ti->header, sizeof(ti->header));
-    sanitize_toast_ascii(title, ti->title, sizeof(ti->title));
-    ti->frames_left = frames;
-    ti->frames_total = frames;
-    ti->is_unlock = is_unlock;
-    g_px.t_tail = next;
+    if (next != g_px.t_head) {
+        ToastItem *ti = &g_px.toasts[g_px.t_tail];
+        sanitize_toast_ascii(hdr, ti->header, sizeof(ti->header));
+        sanitize_toast_ascii(title, ti->title, sizeof(ti->title));
+        ti->frames_left = frames;
+        ti->frames_total = frames;
+        ti->is_unlock = is_unlock;
+        g_px.t_tail = next;
+    }
+    pthread_mutex_unlock(&g_px.toast_mtx);
+}
+
+/* ---- Background Low-Priority PLE TinyLM Worker (0 ms Gameplay Stall!) ---- */
+static void *couch_worker_main(void *arg) {
+    (void)arg;
+    (void)setpriority(PRIO_PROCESS, 0, 10); /* Yield CPU to 60 FPS emulation core */
+
+    CouchLLM llm;
+    if (couch_llm_init(&llm, g_px.couch_model_path, g_px.couch_tok_path) != 0) {
+        fprintf(stderr, "[CuratorCouchAI] Failed to load model=%s tok=%s\n",
+                g_px.couch_model_path, g_px.couch_tok_path);
+        return NULL;
+    }
+
+    for (;;) {
+        char prompt[320];
+        uint32_t seed = 0;
+
+        pthread_mutex_lock(&g_px.couch_mtx);
+        while (!g_px.couch_req_pending && !g_px.couch_stop) {
+            pthread_cond_wait(&g_px.couch_cond, &g_px.couch_mtx);
+        }
+        if (g_px.couch_stop) {
+            pthread_mutex_unlock(&g_px.couch_mtx);
+            break;
+        }
+        snprintf(prompt, sizeof(prompt), "%s", g_px.couch_req_prompt);
+        seed = g_px.couch_req_seed;
+        g_px.couch_req_pending = 0;
+        pthread_mutex_unlock(&g_px.couch_mtx);
+
+        char reply[120];
+        int n = couch_llm_generate(&llm, prompt, reply, sizeof(reply), 52, 0.28f, seed);
+        if (n >= 8) {
+            toast_push(g_px.lang_pt ? "AMIGO DE SOFA" : "COUCH FRIEND", reply, 300, 2);
+        }
+    }
+
+    couch_llm_free(&llm);
+    return NULL;
+}
+
+static void couch_request_comment(const char *ev_tag, const char *detail) {
+    if (!g_px.couch_running || g_px.couch_mode <= 0) return;
+    char prompt[320];
+    const char *lang_t = g_px.lang_pt ? "<PT>" : "<EN>";
+    const char *title  = g_px.game_title[0] ? g_px.game_title : "Retro Game";
+    const char *plat   = g_px.game_plat[0]  ? g_px.game_plat  : "RETRO";
+
+    char plat_up[24];
+    const char *praw = g_px.game_plat[0] ? g_px.game_plat : "RETRO";
+    size_t pi = 0;
+    for (; praw[pi] && pi + 1 < sizeof(plat_up); pi++) plat_up[pi] = (char)toupper((unsigned char)praw[pi]);
+    plat_up[pi] = '\0';
+
+    if (detail && detail[0]) {
+        snprintf(prompt, sizeof(prompt), "%s %.40s | %.16s | %s | %.72s <OUT>",
+                 lang_t, title, plat_up, ev_tag, detail);
+    } else {
+        snprintf(prompt, sizeof(prompt), "%s %.40s | %.16s | %s <OUT>",
+                 lang_t, title, plat_up, ev_tag);
+    }
+
+    pthread_mutex_lock(&g_px.couch_mtx);
+    if (!g_px.couch_stop) {
+        snprintf(g_px.couch_req_prompt, sizeof(g_px.couch_req_prompt), "%s", prompt);
+        g_px.couch_req_seed = (uint32_t)time(NULL) ^ (g_px.frame_count * 2654435761u) ^ 0xA511E9B3u;
+        g_px.couch_req_pending = 1;
+        pthread_cond_signal(&g_px.couch_cond);
+    }
+    pthread_mutex_unlock(&g_px.couch_mtx);
+    g_px.couch_last_msg_frame = g_px.frame_count;
+}
+
+static void proxy_start_couch_friend(void) {
+    if (g_px.couch_running || g_px.couch_mode <= 0) return;
+    if (!g_px.couch_model_path[0])
+        snprintf(g_px.couch_model_path, sizeof(g_px.couch_model_path), "/mnt/sdcard/frogui/curator/curator_couch_llm.bin");
+    if (!g_px.couch_tok_path[0])
+        snprintf(g_px.couch_tok_path, sizeof(g_px.couch_tok_path), "/mnt/sdcard/frogui/curator/curator_couch_tok.bin");
+    if (access(g_px.couch_model_path, R_OK) != 0 || access(g_px.couch_tok_path, R_OK) != 0) return;
+
+    toast_mtx_ensure();
+    pthread_mutex_init(&g_px.couch_mtx, NULL);
+    pthread_cond_init(&g_px.couch_cond, NULL);
+    g_px.couch_stop = 0;
+    g_px.couch_req_pending = 0;
+    if (pthread_create(&g_px.couch_thr, NULL, couch_worker_main, NULL) == 0) {
+        g_px.couch_running = 1;
+    } else {
+        pthread_cond_destroy(&g_px.couch_cond);
+        pthread_mutex_destroy(&g_px.couch_mtx);
+    }
+}
+
+static void proxy_stop_couch_friend(void) {
+    if (!g_px.couch_running) return;
+    pthread_mutex_lock(&g_px.couch_mtx);
+    g_px.couch_stop = 1;
+    pthread_cond_signal(&g_px.couch_cond);
+    pthread_mutex_unlock(&g_px.couch_mtx);
+    pthread_join(g_px.couch_thr, NULL);
+    pthread_cond_destroy(&g_px.couch_cond);
+    pthread_mutex_destroy(&g_px.couch_mtx);
+    g_px.couch_running = 0;
+}
+
+static int ci_contains(const char *hay, const char *ndl) {
+    if (!hay || !ndl || !ndl[0]) return 0;
+    size_t nl = strlen(ndl);
+    for (const char *p = hay; *p; p++) {
+        size_t i = 0;
+        while (i < nl && p[i] && tolower((unsigned char)p[i]) == tolower((unsigned char)ndl[i])) i++;
+        if (i == nl) return 1;
+    }
+    return 0;
+}
+
+static void couch_tick_1hz(void) {
+    if (!g_px.couch_running || g_px.couch_mode <= 0) return;
+
+    /* 1. Warm session intro ~4 seconds after game boot */
+    if (!g_px.couch_start_sent && g_px.frame_count >= 240u) {
+        g_px.couch_start_sent = 1;
+        couch_request_comment("<START>", g_px.game_hint[0] ? g_px.game_hint : NULL);
+        return;
+    }
+    if (!g_px.couch_start_sent) return;
+
+    /* Respect global quiet gap between consecutive comments */
+    uint32_t min_gap = (g_px.couch_mode >= 2) ? (35u * 60u) : (75u * 60u);
+    int can_talk_normal = (g_px.frame_count - g_px.couch_last_msg_frame >= min_gap);
+
+    /* 2. Live RichPresencePatch RAM-Sense (2,508 / 2,683 games!) */
+    if (g_px.rc && g_px.ra_loaded && rc_client_has_rich_presence(g_px.rc)) {
+        char rp[128];
+        size_t rlen = rc_client_get_rich_presence_message(g_px.rc, rp, sizeof(rp));
+        if (rlen > 0 && strcmp(rp, g_px.rp_last_raw) != 0) {
+            snprintf(g_px.rp_last_raw, sizeof(g_px.rp_last_raw), "%s", rp);
+
+            int is_menu = (ci_contains(rp, "title screen") || ci_contains(rp, "main menu") ||
+                           ci_contains(rp, "select screen") || ci_contains(rp, "loading") ||
+                           ci_contains(rp, "demo mode") || ci_contains(rp, "attract"));
+
+            if (!is_menu) {
+                /* LAST LIFE / CRITICAL HP detection */
+                int low_life = (ci_contains(rp, "1 life") || ci_contains(rp, "lives: 1") ||
+                                ci_contains(rp, "lives 1") || ci_contains(rp, "last life") ||
+                                ci_contains(rp, "0 rings") || ci_contains(rp, "1up") ||
+                                ci_contains(rp, "critical hp"));
+                if (low_life && !g_px.rp_in_low_life &&
+                    (g_px.frame_count - g_px.couch_last_life_frame >= 60u * 60u)) {
+                    g_px.rp_in_low_life = 1;
+                    g_px.couch_last_life_frame = g_px.frame_count;
+                    couch_request_comment("<LIFE>", rp);
+                    return;
+                }
+                if (!low_life) g_px.rp_in_low_life = 0;
+
+                /* BOSS BATTLE detection */
+                int in_boss = (ci_contains(rp, "boss") || ci_contains(rp, "fighting ") ||
+                               ci_contains(rp, "battle vs") || ci_contains(rp, "bowser") ||
+                               ci_contains(rp, "ridley") || ci_contains(rp, "kraid") ||
+                               ci_contains(rp, "robotnik") || ci_contains(rp, "dr. wily"));
+                if (in_boss && !g_px.rp_in_boss &&
+                    (g_px.frame_count - g_px.couch_last_boss_frame >= 60u * 60u)) {
+                    g_px.rp_in_boss = 1;
+                    g_px.couch_last_boss_frame = g_px.frame_count;
+                    couch_request_comment("<BOSS>", rp);
+                    return;
+                }
+                if (!in_boss) g_px.rp_in_boss = 0;
+
+                /* STAGE / ZONE transition detection */
+                char zshort[48];
+                size_t zl = 0;
+                for (size_t i = 0; rp[i] && zl + 1 < sizeof(zshort); i++) {
+                    if (rp[i] == '|' || rp[i] == '(' || rp[i] == '[' || rp[i] == ';') break;
+                    zshort[zl++] = rp[i];
+                }
+                while (zl > 0 && (zshort[zl - 1] == ' ' || zshort[zl - 1] == '-')) zl--;
+                zshort[zl] = '\0';
+
+                uint32_t zone_cd = (g_px.couch_mode >= 2) ? (75u * 60u) : (150u * 60u);
+                if (zl >= 4 && can_talk_normal &&
+                    strncmp(zshort, g_px.rp_last_zone, 18) != 0 &&
+                    (g_px.frame_count - g_px.couch_last_zone_frame >= zone_cd)) {
+                    int had_prev_zone = (g_px.rp_last_zone[0] != '\0');
+                    snprintf(g_px.rp_last_zone, sizeof(g_px.rp_last_zone), "%s", zshort);
+                    if (had_prev_zone) {
+                        g_px.couch_last_zone_frame = g_px.frame_count;
+                        couch_request_comment("<ZONE>", zshort);
+                        return;
+                    }
+                }
+            }
+        }
+    }
+
+    /* 3. Quiet companionship check (never intrusive: every 3.5 min in Companheiro / 6 min in Discreto) */
+    uint32_t quiet_cd = (g_px.couch_mode >= 2) ? (210u * 60u) : (360u * 60u);
+    if (g_px.frame_count - g_px.couch_last_msg_frame >= quiet_cd) {
+        const char *h = (!g_px.couch_quiet_used_hint && g_px.game_hint[0]) ? g_px.game_hint : NULL;
+        g_px.couch_quiet_used_hint = 1;
+        couch_request_comment("<QUIET>", h);
+    }
 }
 
 static void proxy_load_launch_cfg(void) {
@@ -316,6 +584,12 @@ static void proxy_load_launch_cfg(void) {
         else if (strcmp(line, "console_id") == 0)   g_px.console_id = (uint32_t)strtoul(v, NULL, 10);
         else if (strcmp(line, "ra_game_id") == 0)   g_px.ra_game_id = (uint32_t)strtoul(v, NULL, 10);
         else if (strcmp(line, "lang") == 0)         g_px.lang_pt = (strcmp(v, "pt") == 0 || strcmp(v, "1") == 0) ? 1 : 0;
+        else if (strcmp(line, "couch_mode") == 0)   g_px.couch_mode = atoi(v);
+        else if (strcmp(line, "couch_model") == 0)  snprintf(g_px.couch_model_path, sizeof(g_px.couch_model_path), "%s", v);
+        else if (strcmp(line, "couch_tok") == 0)    snprintf(g_px.couch_tok_path, sizeof(g_px.couch_tok_path), "%s", v);
+        else if (strcmp(line, "game_title") == 0)   snprintf(g_px.game_title, sizeof(g_px.game_title), "%s", v);
+        else if (strcmp(line, "game_plat") == 0)    snprintf(g_px.game_plat, sizeof(g_px.game_plat), "%s", v);
+        else if (strcmp(line, "game_hint") == 0)    snprintf(g_px.game_hint, sizeof(g_px.game_hint), "%s", v);
     }
     fclose(f);
 
@@ -433,17 +707,45 @@ static void px_offline_server_call(
                     p++;
                 }
                 size_t arr_len = (size_t)(p - ach_arr);
-                size_t cap = arr_len + 512u;
+
+                /* Also extract real RichPresencePatch JSON string literal (enables live RAM-Sense on 2,508 games!) */
+                const char *rp_raw = "\"\"";
+                size_t rp_len = 2;
+                const char *rp_k = strstr(g_px.patch_json_buf, "\"RichPresencePatch\"");
+                if (rp_k) {
+                    const char *colon = strchr(rp_k + 19, ':');
+                    if (colon) {
+                        const char *q0 = colon + 1;
+                        while (*q0 == ' ' || *q0 == '\t' || *q0 == '\r' || *q0 == '\n') q0++;
+                        if (*q0 == '"') {
+                            const char *q1 = q0 + 1;
+                            int r_esc = 0;
+                            while (*q1) {
+                                if (r_esc) r_esc = 0;
+                                else if (*q1 == '\\') r_esc = 1;
+                                else if (*q1 == '"') { q1++; break; }
+                                q1++;
+                            }
+                            if (q1 > q0 + 1 && q1[-1] == '"') {
+                                rp_raw = q0;
+                                rp_len = (size_t)(q1 - q0);
+                            }
+                        }
+                    }
+                }
+
+                size_t cap = arr_len + rp_len + 640u;
                 char *v2 = (char *)malloc(cap);
                 if (v2) {
                     int n = snprintf(v2, cap,
                         "{\"Success\":true,\"GameId\":%u,\"Title\":\"Curator RA\",\"ConsoleId\":%u,"
                         "\"ImageIconUrl\":\"https://media.retroachievements.org/Images/000000.png\","
-                        "\"RichPresenceGameId\":%u,\"RichPresencePatch\":\"\","
+                        "\"RichPresenceGameId\":%u,\"RichPresencePatch\":%.*s,"
                         "\"Sets\":[{\"AchievementSetId\":%u,\"GameId\":%u,\"Title\":\"Core\",\"Type\":\"core\","
                         "\"ImageIconUrl\":\"https://media.retroachievements.org/Images/000000.png\","
                         "\"Achievements\":%.*s,\"Leaderboards\":[]}]}",
                         (unsigned)g_px.ra_game_id, (unsigned)g_px.console_id, (unsigned)g_px.ra_game_id,
+                        (int)rp_len, rp_raw,
                         (unsigned)g_px.ra_game_id, (unsigned)g_px.ra_game_id, (int)arr_len, ach_arr);
                     resp.body = v2; resp.body_length = (size_t)n; resp.http_status_code = 200;
                     callback(&resp, callback_data);
@@ -485,6 +787,11 @@ static void px_ra_event(const rc_client_event_t *ev, rc_client_t *client) {
                  (unsigned)ev->achievement->points);
         toast_push(hdr, ev->achievement->title ? ev->achievement->title : "Unlocked!", 240, 1);
         journal_record_unlock(ev->achievement->id);
+        if (g_px.couch_running && g_px.couch_mode > 0 &&
+            (g_px.frame_count - g_px.couch_last_ach_frame >= 15u * 60u)) {
+            g_px.couch_last_ach_frame = g_px.frame_count;
+            couch_request_comment("<ACH>", ev->achievement->title ? ev->achievement->title : "Achievement");
+        }
     } else if ((ev->type == RC_CLIENT_EVENT_ACHIEVEMENT_PROGRESS_INDICATOR_SHOW ||
                 ev->type == RC_CLIENT_EVENT_ACHIEVEMENT_PROGRESS_INDICATOR_UPDATE) && ev->achievement) {
         char hdr[48];
@@ -571,53 +878,127 @@ static void ov_draw_text(uint8_t *buf, unsigned w, unsigned h, size_t pitch, int
     }
 }
 
-static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t pitch, int fmt) {
-    if (g_px.t_head == g_px.t_tail) return;
-    ToastItem *ti = &g_px.toasts[g_px.t_head];
-    if (ti->frames_left <= 0) {
-        g_px.t_head = (g_px.t_head + 1) % TOAST_QUEUE_MAX;
-        return;
+/* Word-wrap ASCII text into up to 3 crisp lines (word-boundary ellipsis if overflowing) */
+static void ov_wrap_3lines(const char *src, int max_chars,
+                           char *l1, size_t c1, char *l2, size_t c2, char *l3, size_t c3) {
+    l1[0] = '\0'; l2[0] = '\0'; l3[0] = '\0';
+    if (!src || max_chars < 8) return;
+    char *outs[3] = { l1, l2, l3 };
+    size_t caps[3] = { c1, c2, c3 };
+    const char *p = src;
+    for (int li = 0; li < 3 && *p; li++) {
+        while (*p == ' ') p++;
+        if (!*p) break;
+        size_t rem = strlen(p);
+        if ((int)rem <= max_chars) {
+            snprintf(outs[li], caps[li], "%s", p);
+            break;
+        }
+        if (li == 2) {
+            /* Last line: trim cleanly at word boundary and append "..." */
+            int lim = max_chars - 3;
+            if (lim < 4) lim = 4;
+            int brk = lim;
+            while (brk > lim / 2 && p[brk] != ' ') brk--;
+            if (p[brk] != ' ') brk = lim;
+            while (brk > 0 && p[brk - 1] == ' ') brk--;
+            size_t n = (size_t)brk;
+            if (n + 4 >= caps[li]) n = caps[li] - 4;
+            memcpy(outs[li], p, n);
+            memcpy(outs[li] + n, "...", 4);
+            break;
+        }
+        int brk = max_chars;
+        while (brk > max_chars / 2 && p[brk] != ' ') brk--;
+        if (p[brk] != ' ') brk = max_chars;
+        size_t n = (size_t)brk;
+        if (n >= caps[li]) n = caps[li] - 1;
+        memcpy(outs[li], p, n);
+        outs[li][n] = '\0';
+        p += brk;
     }
-    int elapsed = ti->frames_total - ti->frames_left;
-    ti->frames_left--;
+}
+
+static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t pitch, int fmt) {
+    ToastItem cur;
+    int have = 0;
+    toast_mtx_ensure();
+    if (pthread_mutex_trylock(&g_px.toast_mtx) != 0) return;
+    if (g_px.t_head != g_px.t_tail) {
+        ToastItem *ti = &g_px.toasts[g_px.t_head];
+        if (ti->frames_left <= 0) {
+            g_px.t_head = (g_px.t_head + 1) % TOAST_QUEUE_MAX;
+        } else {
+            cur = *ti;
+            ti->frames_left--;
+            have = 1;
+        }
+    }
+    pthread_mutex_unlock(&g_px.toast_mtx);
+    if (!have) return;
+
+    int elapsed = cur.frames_total - cur.frames_left;
+    int is_couch = (cur.is_unlock == 2);
 
     /* Compact banner scaled safely for 160x144 (GB/GG), 240x160 (GBA), 256x224 (NES/SNES), 320x224 (MD) */
     int bw = (int)w - 8;
-    if (bw > 224) bw = 224;
+    int max_bw = is_couch ? 248 : 224;
+    if (bw > max_bw) bw = max_bw;
     if (bw < 132) bw = (int)w - 4;
-    int bh = 24;
+
+    int tx_rel = 21;
+    int max_chars = (bw - tx_rel - 4) / 6;
+    char l1[80], l2[80], l3[80];
+    l1[0] = l2[0] = l3[0] = '\0';
+    if (is_couch) ov_wrap_3lines(cur.title, max_chars, l1, sizeof(l1), l2, sizeof(l2), l3, sizeof(l3));
+
+    int bh = is_couch ? (l3[0] ? 42 : 33) : 24;
     int bx = ((int)w - bw) / 2;
-    int by = 4;
+    int by = is_couch ? ((int)h - bh - 4) : 4;
 
-    /* Smooth 12-frame slide-in / slide-out animation */
-    if (elapsed < 12) by = -bh + ((bh + 4) * elapsed) / 12;
-    else if (ti->frames_left < 12) by = -bh + ((bh + 4) * ti->frames_left) / 12;
+    /* Smooth 12-frame slide-in / slide-out animation (bottom-up for Couch Friend, top-down for RA!) */
+    if (is_couch) {
+        if (elapsed < 12) by = (int)h - ((bh + 4) * elapsed) / 12;
+        else if (cur.frames_left < 12) by = (int)h - ((bh + 4) * cur.frames_left) / 12;
+    } else {
+        if (elapsed < 12) by = -bh + ((bh + 4) * elapsed) / 12;
+        else if (cur.frames_left < 12) by = -bh + ((bh + 4) * cur.frames_left) / 12;
+    }
 
-    uint16_t bg_c   = 0x0842u; /* Deep museum slate */
-    uint16_t acc_c  = ti->is_unlock ? 0xFE64u /* Gold */ : 0x3E74u /* Museum Teal */;
-    uint16_t txt_c  = 0xFFFFu; /* Crisp white */
-    uint16_t sub_c  = ti->is_unlock ? 0xFE64u : 0x9EFBu;
+    uint16_t bg_c  = is_couch ? 0x10C6u /* Warm indigo-slate */ : 0x0842u /* Deep museum slate */;
+    uint16_t acc_c = is_couch ? 0x56DFu /* Warm sky-cyan */
+                   : cur.is_unlock ? 0xFE64u /* Gold */ : 0x3E74u /* Museum Teal */;
+    uint16_t txt_c = 0xFFFFu; /* Crisp white */
+    uint16_t sub_c = is_couch ? 0xFE8Au /* Warm amber label */
+                   : cur.is_unlock ? 0xFE64u : 0x9EFBu;
 
     /* Semi-transparent dark card + crisp accent border + left accent bar */
-    ov_fill_rect(buf, w, h, pitch, fmt, bx, by, bw, bh, bg_c, 224);
+    ov_fill_rect(buf, w, h, pitch, fmt, bx, by, bw, bh, bg_c, 228);
     ov_fill_rect(buf, w, h, pitch, fmt, bx, by, bw, 1, acc_c, 255);
     ov_fill_rect(buf, w, h, pitch, fmt, bx, by + bh - 1, bw, 1, acc_c, 255);
     ov_fill_rect(buf, w, h, pitch, fmt, bx, by, 3, bh, acc_c, 255);
     ov_fill_rect(buf, w, h, pitch, fmt, bx + bw - 1, by, 1, bh, acc_c, 255);
 
-    /* Golden 10x10 Trophy Icon on left */
-    int ix = bx + 6, iy = by + 7;
+    /* Icon on left (Speech Bubble for Couch Friend, Golden Trophy for RA!) */
+    const uint16_t *icon = is_couch ? SPEECH_ICON : TROPHY_ICON;
+    int ix = bx + 6, iy = by + (bh - 10) / 2;
     for (int r = 0; r < 10; r++) {
-        uint16_t row = TROPHY_ICON[r];
+        uint16_t row = icon[r];
         for (int c = 0; c < 12; c++) {
             if (row & (1u << (11 - c))) ov_put_px(buf, w, h, pitch, fmt, ix + c, iy + r, acc_c, 255);
         }
     }
 
-    int tx = bx + 21;
+    int tx = bx + tx_rel;
     int max_x = bx + bw - 4;
-    ov_draw_text(buf, w, h, pitch, fmt, tx, by + 4,  max_x, ti->header, sub_c);
-    ov_draw_text(buf, w, h, pitch, fmt, tx, by + 13, max_x, ti->title,  txt_c);
+    ov_draw_text(buf, w, h, pitch, fmt, tx, by + 4, max_x, cur.header, sub_c);
+    if (is_couch) {
+        ov_draw_text(buf, w, h, pitch, fmt, tx, by + 13, max_x, l1, txt_c);
+        if (l2[0]) ov_draw_text(buf, w, h, pitch, fmt, tx, by + 22, max_x, l2, txt_c);
+        if (l3[0]) ov_draw_text(buf, w, h, pitch, fmt, tx, by + 31, max_x, l3, txt_c);
+    } else {
+        ov_draw_text(buf, w, h, pitch, fmt, tx, by + 13, max_x, cur.title, txt_c);
+    }
 }
 
 /* ---- Intercepted Callbacks Passed to Real Core ---- */
@@ -781,10 +1162,12 @@ void retro_init(void) {
 }
 
 void retro_deinit(void) {
+    proxy_stop_couch_friend();
     if (g_px.rc) { rc_client_unload_game(g_px.rc); rc_client_destroy(g_px.rc); g_px.rc = NULL; }
     if (g_px.mem_ready) { rc_libretro_memory_destroy(&g_px.mem_regions); g_px.mem_ready = 0; }
     if (g_px.deinit) g_px.deinit();
     if (g_px.dl) { dlclose(g_px.dl); g_px.dl = NULL; }
+    if (g_px.toast_mtx_init) { pthread_mutex_destroy(&g_px.toast_mtx); g_px.toast_mtx_init = 0; }
     free(g_px.mmap_descs); free(g_px.patch_json_buf); free(g_px.ov_buf);
     memset(&g_px, 0, sizeof(g_px));
 }
@@ -793,18 +1176,25 @@ bool retro_load_game(const struct retro_game_info *game) {
     proxy_open_real_core();
     if (!g_px.load_game) return false;
     bool ok = g_px.load_game(game);
-    if (ok) proxy_start_rcheevos();
+    if (ok) {
+        proxy_start_rcheevos();
+        proxy_start_couch_friend();
+    }
     return ok;
 }
 
 bool retro_load_game_special(unsigned type, const struct retro_game_info *info, size_t num) {
     proxy_open_real_core();
     bool ok = g_px.load_game_special ? g_px.load_game_special(type, info, num) : false;
-    if (ok) proxy_start_rcheevos();
+    if (ok) {
+        proxy_start_rcheevos();
+        proxy_start_couch_friend();
+    }
     return ok;
 }
 
 void retro_unload_game(void) {
+    proxy_stop_couch_friend();
     if (g_px.rc) { rc_client_unload_game(g_px.rc); rc_client_destroy(g_px.rc); g_px.rc = NULL; g_px.ra_loaded = 0; }
     if (g_px.mem_ready) { rc_libretro_memory_destroy(&g_px.mem_regions); g_px.mem_ready = 0; }
     if (g_px.unload_game) g_px.unload_game();
@@ -819,6 +1209,10 @@ void retro_run(void) {
     if (g_px.run) g_px.run();
     if (g_px.rc && g_px.ra_loaded && g_px.mem_ready) {
         rc_client_do_frame(g_px.rc);
+    }
+    g_px.frame_count++;
+    if (g_px.couch_running && (g_px.frame_count % 60u) == 0u) {
+        couch_tick_1hz();
     }
 }
 

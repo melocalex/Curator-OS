@@ -668,6 +668,7 @@ static void open_switcher_modal(void) {
 }
 
 /* ---- Launch Contract (Preserves exact R36HD zhijack.sh + Studio frogui_launch.txt!) ---- */
+static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap);
 static void attempt_launch_game(int gi) {
     if (gi < 0 || gi >= gm_count()) return;
     if (g_force_storage_err || !g_storage_ok) {
@@ -782,16 +783,19 @@ static void attempt_launch_game(int gi) {
                is_port ? "standalone" : eff_core_so, (long)(st_core.st_size / 1024),
                rom_mnt, (long)(st_rom.st_size / 1024));
 
-    /* 3. If RA is enabled + verified ROM + RA-capable core + offline patch cached, launch via transparent RA proxy! */
+    /* 3. Engage transparent RA + Offline Couch Friend AI proxy when RA or Couch Friend is active! */
     char final_core_mnt[256];
     snprintf(final_core_mnt, sizeof(final_core_mnt), "%s", core_mnt);
     if (!is_port) {
-        char proxy_core[256];
+        char proxy_core[256], couch_hint[88];
+        v8_extract_game_hint(gi, g_prefs.language == LANG_PT, couch_hint, sizeof(couch_hint));
         if (ra_prepare_proxy_launch(SD_ROOT, gi, gm_id(gi), gm_use_ptbr(gi),
                                     core_mnt, g_prefs.language == LANG_PT,
+                                    gm_title(gi), pi->id, couch_hint,
                                     proxy_core, sizeof(proxy_core))) {
             snprintf(final_core_mnt, sizeof(final_core_mnt), "%s", proxy_core);
-            clog_write("PLAY", "RA_PROXY_ENGAGED id=%s real_core=%s", gm_id(gi), core_mnt);
+            clog_write("PLAY", "RA_COUCH_PROXY_ENGAGED id=%s real_core=%s couch=%d",
+                       gm_id(gi), core_mnt, g_prefs.couch_friend_mode);
         }
     }
 
@@ -1487,6 +1491,7 @@ static void act_open_fm_session(int stage);
 #include "curator_v6_hub.h"
 #include "curator_v6_discovery.h"
 #include "curator_ra_panel.h"
+#include "curator_v8_oracle.h"
 #include "curator_v5_details.h"
 #include "curator_v5_museum.h"
 #include "curator_utils_ui.h"
@@ -1630,7 +1635,7 @@ static const char *curator_apply_font_style(int style) {
 }
 
 /* ---- SCREEN 9: SETTINGS (with Live RAM, 24h Logs, Font Style, Grid View & In-OS Hardware Utilities!) ---- */
-#define SETTINGS_COUNT 26
+#define SETTINGS_COUNT 27
 
 static void trigger_safe_shutdown(const char *reason) {
     curator_prefs_save();
@@ -1694,6 +1699,7 @@ static void render_settings(const CuratorPalette *P) {
         pt ? "USB MTP (Transferir Arquivos)" : "USB MTP (File Transfer)",
         T(STR_CLEAR_ART_CACHE),
         pt ? "Auto-desligar (inativo)"      : "Auto Power-Off (Idle)",
+        pt ? "Amigo de Sofá (IA Offline)"   : "Couch Friend (Offline AI)",
         T(STR_POWER_SHUTDOWN)
     };
     char vals[SETTINGS_COUNT][64];
@@ -1736,7 +1742,8 @@ static void render_settings(const CuratorPalette *P) {
     snprintf(vals[23], sizeof(vals[23]), ">");
     if (g_prefs.auto_poweroff_min <= 0) snprintf(vals[24], sizeof(vals[24]), "%s", T(STR_OFF));
     else snprintf(vals[24], sizeof(vals[24]), "%d min", g_prefs.auto_poweroff_min);
-    snprintf(vals[25], sizeof(vals[25]), ">");
+    snprintf(vals[25], sizeof(vals[25]), "%s", couch_mode_label(g_prefs.couch_friend_mode, pt));
+    snprintf(vals[26], sizeof(vals[26]), ">");
 
     int by = 86, bh = C_H - 38 - by, row_h = large ? 42 : 36;
     int vis = fit_rows(bh, row_h, 4); if (vis < 1) vis = 1;
@@ -2162,6 +2169,9 @@ static void act_apply_det_more(int gi, int row, int dir) {
         curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
         show_toast(gm_hidden(gi) ? (pt ? "Jogo ocultado da Biblioteca" : "Hidden from Library")
                                  : (pt ? "Jogo visível novamente" : "Visible in Library again"));
+    } else if (rk == DET_MORE_COUCH_ORACLE) {
+        v8_oracle_open(gi, 0);
+        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
     }
 }
 
@@ -2363,6 +2373,17 @@ static void act_apply_setting(int idx, int dir) {
             break;
         }
         case 25: {
+            g_prefs.couch_friend_mode = (g_prefs.couch_friend_mode + (dir >= 0 ? 1 : 2)) % 3;
+            show_toast(g_prefs.couch_friend_mode == 0
+                ? (g_prefs.language == LANG_PT ? "Amigo de Sofá desligado" : "Couch Friend OFF")
+                : g_prefs.couch_friend_mode == 2
+                    ? (g_prefs.language == LANG_PT ? "Amigo de Sofá: Companheiro (reage mais nas fases e chefões)"
+                                                   : "Couch Friend: Companion (more active during gameplay)")
+                    : (g_prefs.language == LANG_PT ? "Amigo de Sofá: Discreto (comenta só nos momentos-chave)"
+                                                   : "Couch Friend: Subtle (key moments only)"));
+            break;
+        }
+        case 26: {
             trigger_safe_shutdown("settings");
             break;
         }
@@ -2524,6 +2545,63 @@ static void handle_input(void) {
             if (retry_storage) { g_force_storage_err = 0; db_load_all(); }
             curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
         }
+        return;
+    }
+
+    if (g_v8_oracle_open) {
+        int gi = g_v8_oracle_gi;
+        int pt = (g_prefs.language == LANG_PT);
+        const V8Match *res = (g_v8_oracle_tab == 1) ? g_v8_swap_res : g_v8_mash_res;
+        int rcnt = (g_v8_oracle_tab == 1) ? g_v8_swap_cnt : g_v8_mash_cnt;
+        if (btn_back_pressed()) {
+            v8_oracle_close();
+            curator_sfx(CSFX_BACK, g_prefs.ui_sounds);
+        } else if (input_was_pressed(FROG_BTN_L1)) {
+            g_v8_oracle_tab = (g_v8_oracle_tab + 2) % 3;
+            g_v8_oracle_sel = 0;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (input_was_pressed(FROG_BTN_R1)) {
+            g_v8_oracle_tab = (g_v8_oracle_tab + 1) % 3;
+            g_v8_oracle_sel = 0;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        } else if (g_v8_oracle_tab == 0) {
+            if (input_was_pressed(FROG_BTN_Y)) {
+                g_v8_oracle_prompt_i++;
+                v8_oracle_generate_pitch();
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+            } else if (input_was_pressed(FROG_BTN_X)) {
+                g_prefs.couch_friend_mode = (g_prefs.couch_friend_mode + 1) % 3;
+                curator_prefs_save();
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+            } else if (input_was_pressed(FROG_BTN_START) && gi >= 0 && gm_avail(gi)) {
+                v8_oracle_close();
+                attempt_launch_game(gi);
+            }
+        } else {
+            if (input_repeat(FROG_BTN_UP) && g_v8_oracle_sel > 0) {
+                g_v8_oracle_sel--;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+            } else if (input_repeat(FROG_BTN_DOWN) && g_v8_oracle_sel + 1 < rcnt) {
+                g_v8_oracle_sel++;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+            } else if (g_v8_oracle_tab == 2 && input_was_pressed(FROG_BTN_X)) {
+                g_v8_oracle_anchor_i++;
+                g_v8_oracle_partner = v8_find_anchor_gi(g_v8_oracle_anchor_i, gi);
+                if (g_v8_oracle_partner >= 0) v8_compute_mashup(gi, g_v8_oracle_partner);
+                g_v8_oracle_sel = 0;
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+            } else if (btn_confirm_pressed() && g_v8_oracle_sel >= 0 && g_v8_oracle_sel < rcnt) {
+                int target_gi = res[g_v8_oracle_sel].gi;
+                v8_oracle_close();
+                act_open_details_tab(target_gi, 0);
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+            } else if (input_was_pressed(FROG_BTN_START) && g_v8_oracle_sel >= 0 && g_v8_oracle_sel < rcnt) {
+                int target_gi = res[g_v8_oracle_sel].gi;
+                v8_oracle_close();
+                if (gm_avail(target_gi)) attempt_launch_game(target_gi);
+            }
+        }
+        (void)pt;
         return;
     }
 
@@ -3440,6 +3518,7 @@ void retro_init(void) {
     v6_load_packs();
     v6_disc_load();
     ra_init(SD_ROOT);
+    v8_vec_init(SD_ROOT);
     prog_load(SD_ROOT);
     prog_recompute(0);
     csx_load(SD_ROOT);
@@ -3545,6 +3624,7 @@ static size_t read_os_rss_bytes(size_t *out_hwm) {
 void retro_deinit(void) {
     close_ra_panel();
     ra_shutdown();
+    v8_vec_shutdown();
     if (g_st.screen == SCR_ARTICLE) article_save_reading_progress(1);
     close_sound_museum();
     size_t hwm_b = 0;
@@ -3903,7 +3983,7 @@ void retro_run(void) {
          * blend per frame, and the hidden screen can no longer fight the modal for the hero image slot. */
         g_modal_bg_flat = g_surprise_open || g_secrets_open || g_ver_exp_open || g_stats_modal_open ||
                           g_hw_modal_open || g_sound_museum_open || g_note_ed_open || g_logs_modal_open ||
-                          g_emu_modal_open || g_ra_panel_open;
+                          g_emu_modal_open || g_ra_panel_open || g_v8_oracle_open;
 
         if (g_modal_bg_flat) {
             /* screen intentionally skipped */
@@ -3943,6 +4023,7 @@ void retro_run(void) {
         if (g_switcher_open)         render_switcher_modal(P);
         if (g_secrets_open)          render_secrets_drawer(P);
         if (g_ra_panel_open)         render_ra_panel(P);
+        if (g_v8_oracle_open)        render_v8_oracle(P);
         if (g_ver_exp_open)          render_version_explorer_modal(P);
         if (g_error_modal)           render_error_modal(P);
         if (g_stats_modal_open)   render_journal_passport_modal(P);

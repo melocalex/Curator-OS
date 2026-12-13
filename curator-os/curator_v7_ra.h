@@ -296,33 +296,55 @@ static int ra_lookup_disk_hash(const char *sd_root, const char *game_id, int wan
     return found;
 }
 
-/* Prepare transparent Libretro RA proxy launch (for real in-game RGB565 pop-ups on R36HD offline!).
- * Returns 1 and writes proxy core path to out_core_mnt when ALL prerequisites are met;
- * otherwise returns 0 so normal direct launch runs untouched with zero risk. */
+/* Prepare transparent Libretro RA + Offline Couch Friend AI proxy launch!
+ * Engages when:
+ *   (A) RA is enabled + verified ROM + RA-capable core + offline patch cached -> Full RA + Couch Friend!
+ *   (B) Couch Friend mode > 0 + offline PLE TinyLM present on SD             -> Couch-Only Companion mode!
+ * Otherwise returns 0 so direct core launch runs untouched with zero overhead. */
 static int ra_prepare_proxy_launch(
     const char *sd_root, int gi, const char *game_id, int active_is_ptbr,
     const char *real_core_mnt, int lang_pt,
+    const char *game_title, const char *game_plat, const char *game_hint,
     char *out_core_mnt, size_t out_cap
 ) {
-    if (!g_prefs.ra_enabled || !sd_root || !real_core_mnt || !real_core_mnt[0]) return 0;
-    const RaIndexRec *r = ra_lookup_game(gi);
-    if (!r || !(r->flags & RA_FLAG_VERIFIED_ROM_SET) || r->ra_game_id == 0) return 0;
+    if (!sd_root || !real_core_mnt || !real_core_mnt[0]) return 0;
 
-    /* Respect exact ROM variant compatibility: NEVER force RA on an unsupported PT-BR hash! */
-    if (active_is_ptbr && !(r->flags & RA_FLAG_PTBR_HASH_SET)) return 0;
-    if (!active_is_ptbr && !(r->flags & RA_FLAG_ORIG_HASH_SET)) return 0;
-
-    /* Only engage proxy if the selected core actually exposes RA-compatible memory! */
-    if (!ra_core_is_ra_capable(real_core_mnt)) return 0;
-
-    /* Verify proxy core binary AND offline cached achievement set JSON both exist on SD */
-    char fs_proxy[512], fs_patch[512];
+    char fs_proxy[512];
     snprintf(fs_proxy, sizeof(fs_proxy), "%s/cubegm/cores/curator_ra_proxy_libretro.so", sd_root);
-    snprintf(fs_patch, sizeof(fs_patch), "%s/frogui/curator/ra_cache/%u.json", sd_root, (unsigned)r->ra_game_id);
-    if (access(fs_proxy, R_OK) != 0 || access(fs_patch, R_OK) != 0) return 0;
+    if (access(fs_proxy, R_OK) != 0) return 0;
 
-    char rhash[40];
-    if (!ra_lookup_disk_hash(sd_root, game_id, active_is_ptbr, rhash)) return 0;
+    /* 1. Check Full RA eligibility (respects exact ROM hash & core memory capability) */
+    int use_ra = 0;
+    const RaIndexRec *r = NULL;
+    char rhash[40] = "";
+    if (g_prefs.ra_enabled) {
+        r = ra_lookup_game(gi);
+        if (r && (r->flags & RA_FLAG_VERIFIED_ROM_SET) && r->ra_game_id > 0) {
+            int variant_ok = active_is_ptbr ? ((r->flags & RA_FLAG_PTBR_HASH_SET) != 0)
+                                            : ((r->flags & RA_FLAG_ORIG_HASH_SET) != 0);
+            if (variant_ok && ra_core_is_ra_capable(real_core_mnt)) {
+                char fs_patch[512];
+                snprintf(fs_patch, sizeof(fs_patch), "%s/frogui/curator/ra_cache/%u.json",
+                         sd_root, (unsigned)r->ra_game_id);
+                if (access(fs_patch, R_OK) == 0 && ra_lookup_disk_hash(sd_root, game_id, active_is_ptbr, rhash)) {
+                    use_ra = 1;
+                }
+            }
+        }
+    }
+
+    /* 2. Check Offline Couch Friend PLE TinyLM eligibility */
+    int use_couch = 0;
+    if (g_prefs.couch_friend_mode > 0) {
+        char fs_m[512], fs_t[512];
+        snprintf(fs_m, sizeof(fs_m), "%s/frogui/curator/curator_couch_llm.bin", sd_root);
+        snprintf(fs_t, sizeof(fs_t), "%s/frogui/curator/curator_couch_tok.bin", sd_root);
+        if (access(fs_m, R_OK) == 0 && access(fs_t, R_OK) == 0) {
+            use_couch = 1;
+        }
+    }
+
+    if (!use_ra && !use_couch) return 0;
 
     char cfg_dst[512], cfg_tmp[520];
     snprintf(cfg_dst, sizeof(cfg_dst), "%s/frogui/curator/ra_launch.cfg", sd_root);
@@ -330,12 +352,22 @@ static int ra_prepare_proxy_launch(
     FILE *f = fopen(cfg_tmp, "w");
     if (!f) return 0;
     fprintf(f, "real_core=%s\n", real_core_mnt);
-    fprintf(f, "patch_path=/mnt/sdcard/frogui/curator/ra_cache/%u.json\n", (unsigned)r->ra_game_id);
-    fprintf(f, "journal_path=/mnt/sdcard/frogui/curator/ra_pending_awards.tsv\n");
-    fprintf(f, "ra_hash=%s\n", rhash);
-    fprintf(f, "console_id=%u\n", (unsigned)r->ra_console_id);
-    fprintf(f, "ra_game_id=%u\n", (unsigned)r->ra_game_id);
+    if (use_ra && r) {
+        fprintf(f, "patch_path=/mnt/sdcard/frogui/curator/ra_cache/%u.json\n", (unsigned)r->ra_game_id);
+        fprintf(f, "journal_path=/mnt/sdcard/frogui/curator/ra_pending_awards.tsv\n");
+        fprintf(f, "ra_hash=%s\n", rhash);
+        fprintf(f, "console_id=%u\n", (unsigned)r->ra_console_id);
+        fprintf(f, "ra_game_id=%u\n", (unsigned)r->ra_game_id);
+    }
     fprintf(f, "lang=%s\n", lang_pt ? "pt" : "en");
+    fprintf(f, "couch_mode=%d\n", use_couch ? g_prefs.couch_friend_mode : 0);
+    if (use_couch) {
+        fprintf(f, "couch_model=/mnt/sdcard/frogui/curator/curator_couch_llm.bin\n");
+        fprintf(f, "couch_tok=/mnt/sdcard/frogui/curator/curator_couch_tok.bin\n");
+        if (game_title && game_title[0]) fprintf(f, "game_title=%s\n", game_title);
+        if (game_plat  && game_plat[0])  fprintf(f, "game_plat=%s\n",  game_plat);
+        if (game_hint  && game_hint[0])  fprintf(f, "game_hint=%s\n",  game_hint);
+    }
     fflush(f);
     fsync(fileno(f));
     fclose(f);

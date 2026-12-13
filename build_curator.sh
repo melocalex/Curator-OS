@@ -17,6 +17,8 @@ build_mac() {
   clang -O2 -shared -fPIC \
     -include "$FSRC/platform_sd.h" \
     -I"$CUR" \
+    -I"$ROOT/tools" \
+    -I"$ROOT/third_party/esp32-ai/runtime" \
     -I"$FSRC/mac_compat" \
     -I"$FSRC" \
     -I"$FSRC/common" \
@@ -41,7 +43,8 @@ build_mac() {
   if [ -d "$ROOT/third_party/rcheevos/src" ]; then
     echo "==> Building Curator RA Proxy Core for macOS ($OUT/curator_ra_proxy_libretro.dylib)..."
     clang -O2 -shared -fPIC \
-      -I"$ROOT/third_party/rcheevos/include" -I"$ROOT/third_party/rcheevos/src/libretro" -I"$FSRC" \
+      -I"$ROOT/third_party/rcheevos/include" -I"$ROOT/third_party/rcheevos/src/libretro" \
+      -I"$ROOT/third_party/esp32-ai/runtime" -I"$ROOT/tools" -I"$FSRC" \
       -DRC_CLIENT_SUPPORTS_HASH \
       "$ROOT/tools/curator_ra_proxy.c" \
       "$ROOT"/third_party/rcheevos/src/api/*.c \
@@ -50,6 +53,7 @@ build_mac() {
       "$ROOT"/third_party/rcheevos/src/libretro/rc_libretro.c \
       "$ROOT"/third_party/rcheevos/src/runtime/*.c \
       "$ROOT"/third_party/rcheevos/src/util/*.c \
+      -lm -lpthread \
       -o "$OUT/curator_ra_proxy_libretro.dylib"
     ls -lh "$OUT/curator_ra_proxy_libretro.dylib"
   fi
@@ -65,6 +69,8 @@ build_mips() {
     -ffunction-sections -fdata-sections
     -include "$FSRC/platform_sd.h"
     -I"$CUR"
+    -I"$ROOT/tools"
+    -I"$ROOT/third_party/esp32-ai/runtime"
     -I"$FSRC"
     -I"$FSRC/common"
     -I"$FSRC/external/SheenBidi"
@@ -163,7 +169,8 @@ PYEOF
     echo "==> Building Curator RA Proxy Core for R36HD MIPS32r2 ($OUT/curator_ra_proxy_libretro.so)..."
     zig cc -target mipsel-linux-gnueabihf.2.17 -mcpu=mips32r2 -mnan=legacy -mfp32 \
       -O2 -shared -fPIC -ffunction-sections -fdata-sections -Wl,--gc-sections -Wl,-s \
-      -I"$ROOT/third_party/rcheevos/include" -I"$ROOT/third_party/rcheevos/src/libretro" -I"$FSRC" \
+      -I"$ROOT/third_party/rcheevos/include" -I"$ROOT/third_party/rcheevos/src/libretro" \
+      -I"$ROOT/third_party/esp32-ai/runtime" -I"$ROOT/tools" -I"$FSRC" \
       -DRC_CLIENT_SUPPORTS_HASH -Wno-unused-function \
       "$ROOT/tools/curator_ra_proxy.c" \
       "$ROOT"/third_party/rcheevos/src/api/*.c \
@@ -172,7 +179,7 @@ PYEOF
       "$ROOT"/third_party/rcheevos/src/libretro/rc_libretro.c \
       "$ROOT"/third_party/rcheevos/src/runtime/*.c \
       "$ROOT"/third_party/rcheevos/src/util/*.c \
-      -lm -ldl \
+      -lm -lpthread -ldl \
       -o "$OUT/curator_ra_proxy_libretro.so"
     ls -lh "$OUT/curator_ra_proxy_libretro.so"
   fi

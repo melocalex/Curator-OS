@@ -31,10 +31,11 @@ typedef enum {
     DET_MORE_SHELF,
     DET_MORE_JOURNAL_NOTE, /* Hook for M4 Journal Note editor */
     DET_MORE_SECRETS,      /* Conditional: ONLY when csp_secrets_count(id) > 0 */
-    DET_MORE_HIDE
+    DET_MORE_HIDE,
+    DET_MORE_COUCH_ORACLE  /* On-device PLE TinyLM Pitch + Offline Vector Console Swap & Mashup */
 } DetMoreRowKind;
 
-#define DET_MORE_MAX 13
+#define DET_MORE_MAX 14
 
 static int det_build_more_rows(int gi, DetMoreRowKind *out_kinds, int max_rows) {
     if (!out_kinds || max_rows <= 0) return 0;
@@ -53,6 +54,8 @@ static int det_build_more_rows(int gi, DetMoreRowKind *out_kinds, int max_rows) 
     if (cnt < max_rows) out_kinds[cnt++] = DET_MORE_HIDE;
     if (g_prefs.ra_enabled && gi >= 0 && gi < gm_count() && ra_lookup_game(gi) != NULL && cnt < max_rows)
         out_kinds[cnt++] = DET_MORE_RA;
+    if (cnt < max_rows)
+        out_kinds[cnt++] = DET_MORE_COUCH_ORACLE;
     return cnt;
 }
 
@@ -1011,6 +1014,11 @@ static void render_details(const CuratorPalette *P) {
                 case DET_MORE_HIDE:
                     lbl = pt ? "Ocultar da Biblioteca" : "Hide from Library";
                     snprintf(val, sizeof(val), "%s", gm_hidden(gi) ? T(STR_ON) : T(STR_OFF));
+                    break;
+                case DET_MORE_COUCH_ORACLE:
+                    lbl = pt ? "Amigo de Sofá · Oráculo IA" : "Couch Friend · AI Oracle";
+                    snprintf(val, sizeof(val), "%s", pt ? "Pitch IA + Misturar >" : "AI Pitch + Mashup >");
+                    is_pos = 1;
                     break;
             }
 
