@@ -73,18 +73,18 @@ TAG_VIBE_PIXELART   = 21  # Pixel Art Incrível
 TAG_VIBE_UNIQUE     = 22  # Mecânica Única
 TAG_VIBE_GEM        = 23  # Pérola Escondida
 
-# Pure functional gameplay & mood concept patterns (ZERO game titles or franchise names!)
+# Pure functional gameplay & mood concept patterns (strict precision — ZERO false positives!)
 TAG_PATTERNS: list[tuple[int, str, re.Pattern[str], re.Pattern[str]]] = [
-    # Moods
+    # Moods (strictly semantic — never confuse PT-BR "emocionante" (exciting) with "triste" (sad)!)
     (TAG_MOOD_SAD, "mood_sad",
      re.compile(r"$^"),
-     re.compile(r"\b(melanchol\w*|tragic|tragedy|bittersweet|heartbreak\w*|poignant|somber|sombre|grief|mourn\w*|lonely|loneliness|sorrow\w*|emotional\w*|tearjerker|sadness|sacrific\w*|melancol\w*|emocionante|triste\w*)\b")),
+     re.compile(r"\b(melanchol\w*|tragic|tragedy|bittersweet|heartbreak\w*|poignant|somber|sombre|grief|mourn\w*|lonely|loneliness|sorrow\w*|tearjerker|bleak|despair|loss of|doomed|sacrific\w*|melancol\w*|tristeza|tragic\w*|luto|solidao)\b")),
     (TAG_MOOD_HAPPY, "mood_happy",
      re.compile(r"\b(family|kids|cartoon|party|educational)\b"),
-     re.compile(r"\b(cheerful|whimsical|lighthearted|joyful|joyous|playful|colorful|colourful|bright|charming|sunny|humor\w*|humour|funny|comedy|comic|slapstick|upbeat|cute|vibrant|alegre|divertido|colorido)\b")),
+     re.compile(r"\b(cheerful|whimsical|lighthearted|joyful|joyous|playful|colorful|colourful|sunny|humor\w*|humour|funny|comedy|comic|slapstick|upbeat|cute|alegre|divertido|colorido)\b")),
     (TAG_MOOD_DARK, "mood_dark",
      re.compile(r"\b(horror|survival horror|gothic)\b"),
-     re.compile(r"\b(dark|gothic|eerie|horror|haunted|macabre|nightmare|bleak|oppressive|sinister|dread|creepy|vampire|zombie|demon|undead|grim|occult|apocalyp\w*|post-apocalyp\w*|sombrio|terror|assombrado)\b")),
+     re.compile(r"\b(gothic|horror|haunted|macabre|nightmare|bleak|oppressive|sinister|dread|creepy|vampire|vampires|dracula|zombie|zombies|demon|demons|undead|grim|occult|apocalyp\w*|post-apocalyp\w*|splatter|gore|ghoul|hellish|cursed|dark fantasy|noir|gritty|dystopian|sombrio|terror|assombrado|gotico|maldicao)\b")),
     (TAG_MOOD_CHILL, "mood_chill",
      re.compile(r"\b(puzzle|board|card|fishing|golf|simulation|trivia|mahjong|chess)\b"),
      re.compile(r"\b(relax\w*|cozy|cosy|calm\w*|zen|peaceful|gentle|laid-back|soothing|unhurried|meditative|tranquil|fishing|gardening|farming|golf|solitaire|chill|tranquilo)\b")),
@@ -94,25 +94,25 @@ TAG_PATTERNS: list[tuple[int, str, re.Pattern[str], re.Pattern[str]]] = [
     # Core functional gameplay styles
     (TAG_STYLE_RPG, "style_rpg",
      re.compile(r"\b(rpg|role.?playing|jrpg|arpg|tactical rpg|action rpg)\b"),
-     re.compile(r"\b(role-playing|jrpg|turn-based|party members|level up|experience points|spells?|magic system|dungeons?|quests?|inventory|towns?|equipment|hit points|mana|overworld|npc)\b")),
+     re.compile(r"\b(role-playing|jrpg|turn-based|party members|level up|experience points|magic system|dungeons?|quests?|inventory|equipment|hit points|mana|overworld)\b")),
     (TAG_STYLE_RACING, "style_racing",
      re.compile(r"\b(rac(ing|er|e)|driv(ing|er)|kart|rally|grand prix|motocross|speedway)\b"),
-     re.compile(r"\b(racing|racer|race track|circuits?|laps?|asphalt|drift\w*|turbo|nitro|grand prix|rally|kart|formula|f1|pit stop|finish line|checkered flag|speedster|championship race|corrida)\b")),
+     re.compile(r"\b(racing|racer|race track|circuits?|laps?|asphalt|drift\w*|nitro|grand prix|rally|kart|formula|f1|pit stop|finish line|checkered flag|speedster|championship race|corrida)\b")),
     (TAG_STYLE_SHOOTER, "style_shooter",
      re.compile(r"\b(shoot(er|ing)?|shoot.?em.?up|shmup|run.?and.?gun|fps|light.?gun|rail shooter|vehicular combat)\b"),
-     re.compile(r"\b(shoot\w*|gunfire|machine gun|missiles?|lasers?|blaster|cannons?|turret|bullets?|firepower|run-and-gun|shoot-?em-?up|shmup|vehicular combat|armed vehicle|weaponized|blast rivals|rockets?|sniper|rifle)\b")),
+     re.compile(r"\b(gunfire|machine gun|missiles?|lasers?|blaster|cannons?|turret|bullets?|firepower|run-and-gun|shoot-?em-?up|shmup|vehicular combat|armed vehicle|weaponized|blast rivals|sniper|rifle)\b")),
     (TAG_STYLE_BRAWLER, "style_brawler",
      re.compile(r"\b(beat.?em.?up|brawler|belt.?scroller|hack.?and.?slash)\b"),
-     re.compile(r"\b(beat.?em.?up|brawler|brawling|street fight\w*|punch\w*|kick\w*|trading blows|physically attack|attack your rivals|knock.+off|clubs? and chains?|melee combat|thugs|gangs?|belt-scroller|fists|crowd control|combos?|briga de rua)\b")),
+     re.compile(r"\b(beat.?em.?up|brawler|brawling|street fight\w*|trading blows|physically attack|attack your rivals|clubs? and chains?|melee combat|hordes? of enemies|waves? of enemies|thugs|street gangs?|belt-scroller|crowd control|whip.+monsters?|slash.+enemies|briga de rua)\b")),
     (TAG_STYLE_PLATFORM, "style_platform",
      re.compile(r"\b(platform(er|ing)?|side.?scroller)\b"),
-     re.compile(r"\b(platformer|platforming|side-scrolling|run-and-jump|jumping|double jump|pitfalls|spikes|ledge|mascot|stages|scrolling levels|plataforma)\b")),
+     re.compile(r"\b(platformer|platforming|side-scrolling|run-and-jump|double jump|pitfalls|scrolling levels|plataforma)\b")),
     (TAG_STYLE_EXPLORE, "style_explore",
      re.compile(r"\b(metroidvania|exploration|action.?adventure)\b"),
      re.compile(r"\b(metroidvania|backtrack\w*|interconnected|labyrinth\w*|non-linear|nonlinear|exploration|explore.+map|new abilities|unlock.+areas|open world|caverns?|hidden passages?|secret rooms?|exploracao)\b")),
     (TAG_STYLE_FIGHTING, "style_fighting",
      re.compile(r"\b(fighting|fighter|wrestling|boxing|martial arts)\b"),
-     re.compile(r"\b(one-on-one|1-on-1|fighting game|tournament|special moves|health bar|best of three|wrestling|boxing|karate|martial arts|roster of fighters|vs mode|luta)\b")),
+     re.compile(r"\b(one-on-one|1-on-1|fighting game|tournament|special moves|best of three|wrestling|boxing|karate|martial arts|roster of fighters|vs mode|luta)\b")),
     (TAG_STYLE_PUZZLE, "style_puzzle",
      re.compile(r"\b(puzzle|strategy|tactics|tactical|board|card|chess|simulation|rts)\b"),
      re.compile(r"\b(puzzle|falling blocks|matching|grid|tiles|maze|brain teaser|logic|strategy|tactical|turn-based strategy|commander|units|territory|resource management|chess|board game|estrategia)\b")),
@@ -137,7 +137,7 @@ TAG_PATTERNS: list[tuple[int, str, re.Pattern[str], re.Pattern[str]]] = [
      re.compile(r"\b(boss fights?|boss battles?|multi-phase boss|giant boss|screen-filling boss|boss rush|end-of-stage boss|chefoes|chefao)\b")),
     (TAG_VIBE_HARDCORE, "vibe_hardcore",
      re.compile(r"$^"),
-     re.compile(r"\b(punishing|brutal|unforgiving|relentless difficulty|challenging|memorization|precision|one-hit|hardcore|steep difficulty|desafio)\b")),
+     re.compile(r"\b(punishing|brutal|unforgiving|relentless difficulty|memorization|precision|one-hit|hardcore|steep difficulty|desafio)\b")),
     (TAG_VIBE_PIXELART, "vibe_pixelart",
      re.compile(r"$^"),
      re.compile(r"\b(pixel art|gorgeous sprites|parallax|detailed animation|hand-drawn|expressive sprites|visual showcase|mode 7|sprite scaling|graficos)\b")),
@@ -145,6 +145,8 @@ TAG_PATTERNS: list[tuple[int, str, re.Pattern[str], re.Pattern[str]]] = [
      re.compile(r"$^"),
      re.compile(r"\b(unique mechanic|experimental|unusual|inventive|genre-blending|hybrid|unconventional|clever twist|mixing .+ and .+|innovative|mecanica unica)\b")),
 ]
+
+FAMILY_GUARD_RE = re.compile(r"\b(disney|goof troop|goofy|mickey|donald duck|barbie|sesame|smurfs|looney|care bears|winnie|pooh|elmo|dora|rugrats|spongebob|hello kitty|kirby|mario party)\b")
 
 STOPWORDS = {
     "the", "and", "for", "with", "that", "this", "from", "are", "was", "were", "has", "have",
@@ -294,7 +296,6 @@ def main() -> None:
         "excellent_boss_fights": TAG_VIBE_BOSSES,
         "boss_fights": TAG_VIBE_BOSSES,
         "brazilian_nostalgia": TAG_MOOD_BR,
-        "strong_atmosphere": TAG_MOOD_DARK,
         "compelling_story": TAG_STYLE_RPG,
         "underrated_platformer": TAG_STYLE_PLATFORM,
         "cult_classic": TAG_VIBE_GEM,
@@ -325,15 +326,19 @@ def main() -> None:
         ])).lower()
 
         # Compute 24-bit style_tags from real genre + dossier text + community qualities!
+        is_family = bool(FAMILY_GUARD_RE.search(title_raw + " " + genre_raw))
         mask = 0
         for bit, tname, g_re, b_re in TAG_PATTERNS:
             g_hit = bool(g_re.search(genre_raw))
             b_hits = len(b_re.findall(full_body))
-            if g_hit or b_hits >= (1 if bit in (TAG_MOOD_SAD, TAG_STYLE_MOTO, TAG_STYLE_BRAWLER) else 2) or (
+            if bit in (TAG_MOOD_DARK, TAG_MOOD_SAD) and is_family and not g_hit:
+                continue
+            if g_hit or b_hits >= (1 if bit in (TAG_MOOD_SAD, TAG_MOOD_DARK, TAG_STYLE_MOTO, TAG_STYLE_BRAWLER) else 2) or (
                 bit in (TAG_STYLE_RACING, TAG_STYLE_SHOOTER, TAG_STYLE_RPG, TAG_STYLE_PLATFORM, TAG_STYLE_EXPLORE, TAG_STYLE_FIGHTING, TAG_STYLE_PUZZLE, TAG_STYLE_SPORTS) and b_hits >= 1
             ):
-                # Require stronger signal for core genres from body-only to avoid false positives
-                if not g_hit and bit in (TAG_STYLE_RPG, TAG_STYLE_PLATFORM, TAG_STYLE_SPORTS, TAG_STYLE_PUZZLE) and b_hits < 2:
+                if not g_hit and bit in (TAG_STYLE_RPG, TAG_STYLE_PLATFORM, TAG_STYLE_SPORTS, TAG_STYLE_PUZZLE, TAG_STYLE_FIGHTING) and b_hits < 2:
+                    continue
+                if not g_hit and bit == TAG_STYLE_BRAWLER and ("puzzle" in genre_raw or "fighting" in genre_raw):
                     continue
                 mask |= (1 << bit)
                 # Inject functional concept into bag so synonyms (e.g. "trading blows" == "beat 'em up") align naturally!

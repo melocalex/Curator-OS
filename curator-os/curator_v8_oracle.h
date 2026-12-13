@@ -370,13 +370,15 @@ static void v8_compute_tag_query(void) {
         if (want_cnt > 0 && hits == 0) continue;
         if (want_cnt > 0 && hits == want_cnt) g_v8_tag_total_hits++;
 
-        /* Score: exact multi-tag match dominates; tie-break by richness + Hidden Gem + subtle context vector! */
+        /* Score strictly by tag match precision + curation richness (NO background-game bias!) */
         int32_t sc = hits * 10000;
         if (want_cnt > 0 && hits == want_cnt) sc += 5000;
-        if (tj & V8T_GEM) sc += 320;
-        if (tj & V8T_OST) sc += 180;
-        if (gm_has_cover(j)) sc += 250;
-        if (v_ctx && j != g_v8_oracle_gi) sc += v8_dot(v_ctx, g_v8_vec.vecs + (size_t)j * (size_t)dims, dims) / 64;
+        if (tj & V8T_GEM) sc += 450;
+        if (tj & V8T_OST) sc += 260;
+        if (tj & V8T_PIXELART) sc += 220;
+        if (tj & V8T_BOSSES) sc += 180;
+        if (gm_has_cover(j)) sc += 300;
+        sc += (int32_t)v8_popcount32(tj) * 35;
 
         if (sc > best_sc[V8_ORACLE_MAX_RES - 1]) {
             int dup = -1;
