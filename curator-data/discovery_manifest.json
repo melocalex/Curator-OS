@@ -1,12 +1,13 @@
 {
-  "schema_version": "7.0.0",
-  "generated_at": "2026-12-13T03:44:39Z",
+  "schema_version": "7.2.0",
+  "generated_at": "2026-12-13T04:23:59Z",
   "catalog_games": 6120,
-  "hidden_gems_radar_count": 450,
+  "hidden_gems_radar_count": 448,
   "discovery_category_counts": {
-    "certified_hidden_gems": 112,
-    "community_discoveries": 321,
-    "forgotten_and_curious": 191
+    "certified_hidden_gems": 91,
+    "community_discoveries": 320,
+    "forgotten_and_curious": 183,
+    "forgotten_masterpieces": 90
   },
   "brazil_memory_shelf_count": 74,
   "structured_insights_count": 5220,
@@ -38,20 +39,20 @@
       "sha256": "afd216abf9a88dbc0618cefd54f58b5c74dd037446a4a8fd7a9c59c811dd63f2"
     },
     "deep_dossiers.json": {
-      "bytes": 39680733,
-      "sha256": "99ac1e3ae18972b35cebbc678d5f855e281d3d10c0cd74eb5862510e07f4c8a5"
+      "bytes": 40248665,
+      "sha256": "9ef0b086488ea8c6a44deb6d5e3433079eb7beda9c2280efed43604ee8d216cc"
     },
     "community_insights.json": {
       "bytes": 3870060,
-      "sha256": "d2a41c02855ec1c058d7633146e2aa0dee3af3e7e17a998b13327e2f4de471da"
+      "sha256": "abc003fc8176328e9eae3b0f75f4cb31d4a61dd9d93c3b35b47c4196a93c1248"
     },
     "hidden_gems_radar.json": {
-      "bytes": 425315,
-      "sha256": "7f793850fdb29df4a7ef18f40316c9f2bcf15fa4bf9e568ea4de636c63a72f98"
+      "bytes": 439559,
+      "sha256": "28e2e68f9d511ca72eabfa1a57aededef29c5e072393218da3d2e9eb97099eb8"
     },
     "brazil_memory_shelf.json": {
-      "bytes": 57518,
-      "sha256": "0702c9492785a22b3809e7e11f7dfb367aea4c1b82174d3d931ae412565adcf4"
+      "bytes": 57399,
+      "sha256": "0455f8c5e401ee7c860d8fe353266d56990995cbfc2b1e4054b69e6aca9e4d42"
     },
     "verified_opinions.json": {
       "bytes": 1814431,

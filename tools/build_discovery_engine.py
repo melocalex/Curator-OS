@@ -164,35 +164,42 @@ HEURISTIC_WEIGHTS = {
 CANONICAL_BLOCKBUSTER_IDS = {
     "snes_super_mario_world", "snes_super_mario_all_stars", "snes_super_mario_all_stars_super_mario_world",
     "snes_super_mario_all_stars_and_super_mario_worl", "snes_super_mario_kart",
-    "snes_super_mario_rpg_legend_of_the_seven_stars", "snes_super_mario_world_2_yoshi_s_island", "snes_yoshis_island",
-    "nes_super_mario_bros", "nes_super_mario_bros_2", "nes_super_mario_bros_3",
+    "snes_super_mario_rpg", "snes_super_mario_rpg_legend_of_the_seven_stars",
+    "snes_super_mario_world_2_yoshi_s_island", "snes_yoshis_island", "snes_mario_paint",
+    "nes_mario_bros", "nes_super_mario_bros", "nes_super_mario_bros_2", "nes_super_mario_bros_3",
     "gb_super_mario_land", "gb_super_mario_land_2_6_golden_coins",
     "gba_mario_kart_super_circuit", "gba_super_mario_advance", "gba_super_mario_advance_2",
     "gba_super_mario_advance_2_super_mario_world", "gba_super_mario_advance_3", "gba_super_mario_advance_4",
     "gba_mario_luigi_superstar_saga",
-    "snes_the_legend_of_zelda_a_link_to_the_past", "nes_the_legend_of_zelda", "nes_zelda_ii_the_adventure_of_link",
+    "snes_zelda_alttp", "snes_the_legend_of_zelda_a_link_to_the_past",
+    "nes_the_legend_of_zelda", "nes_zelda_ii_the_adventure_of_link",
     "gb_zelda_links_awakening", "gb_the_legend_of_zelda_link_s_awakening", "gb_the_legend_of_zelda_link_s_awakening_dx",
+    "gb_the_legend_of_zelda_oracle_of_ages", "gb_the_legend_of_zelda_oracle_of_seasons",
     "gba_the_legend_of_zelda_the_minish_cap",
-    "snes_chrono_trigger", "snes_final_fantasy_iii", "snes_final_fantasy_ii", "snes_secret_of_mana",
-    "snes_earthbound", "snes_super_metroid", "gba_metroid_fusion", "gba_metroid_zero_mission",
-    "snes_donkey_kong_country", "snes_donkey_kong_country_2", "snes_donkey_kong_country_3",
-    "sega_sonic_the_hedgehog", "sega_sonic_the_hedgehog_2", "sega_sonic_the_hedgehog_3",
-    "sega_sonic_knuckles", "gba_sonic_advance", "sega_streets_of_rage_2",
+    "snes_chrono_trigger", "nes_final_fantasy", "snes_final_fantasy_iii", "snes_final_fantasy_ii", "snes_secret_of_mana",
+    "snes_earthbound", "snes_super_metroid", "gb_metroid_ii_return_of_samus", "gba_metroid_fusion", "gba_metroid_zero_mission",
+    "gb_donkey_kong", "snes_donkey_kong_country", "snes_donkey_kong_country_2", "snes_donkey_kong_country_3",
+    "gba_donkey_kong_country", "gba_donkey_kong_country_2", "gba_donkey_kong_country_3",
+    "sega_sonic_the_hedgehog", "sega_sonic_2", "sega_sonic_the_hedgehog_2",
+    "sega_sonic_3", "sega_sonic_the_hedgehog_3", "sega_sonic_knuckles", "gba_sonic_advance",
+    "sega_streets_of_rage", "sega_streets_of_rage_2",
     "snes_street_fighter_ii", "snes_street_fighter_ii_turbo", "snes_super_street_fighter_ii",
-    "snes_street_fighter_alpha_2", "sega_street_fighter_ii_special_champion_edition",
+    "snes_street_fighter_alpha_2", "sega_street_fighter_ii_special_champion_edition", "SMS_street_fighter_ii",
     "snes_mortal_kombat", "snes_mortal_kombat_ii", "sega_mortal_kombat", "sega_mortal_kombat_ii",
     "snes_ultimate_mortal_kombat_3", "sega_ultimate_mortal_kombat_3",
-    "nes_mega_man_2", "nes_mega_man_3", "snes_mega_man_x", "gba_castlevania_aria_of_sorrow",
-    "snes_super_castlevania_iv", "nes_castlevania", "nes_contra", "snes_contra_iii_the_alien_wars",
-    "gb_tetris", "nes_tetris", "nes_pac_man", "gba_golden_sun", "gba_golden_sun_the_lost_age",
+    "nes_mega_man_2", "nes_mega_man_3", "nes_mega_man_4", "nes_mega_man_6", "snes_mega_man_x", "snes_mega_man_x3",
+    "gba_castlevania_aria_of_sorrow", "snes_super_castlevania_iv", "nes_castlevania", "nes_contra", "snes_contra_iii_the_alien_wars",
+    "nes_metal_gear", "gb_tetris", "nes_tetris", "nes_pac_man", "gba_golden_sun", "gba_golden_sun_the_lost_age",
     "gba_fire_emblem", "gba_fire_emblem_the_sacred_stones", "gba_advance_wars",
     "snes_aladdin", "sega_aladdin", "snes_the_lion_king", "sega_the_lion_king",
     "snes_f_zero", "snes_star_fox", "snes_kirby_super_star", "nes_kirby_s_adventure",
+    "gba_kirby_nightmare_in_dream_land", "gba_kirby_the_amazing_mirror",
+    "snes_top_gear", "SMS_phantasy_star", "sms_alex_kidd",
 }
 
 # Only mass-market annual sports / licensed kids tie-ins (NEVER blanket-ban Nintendo/Sega/Capcom/Konami franchises!)
 MASS_LICENSE_NOISE_RE = re.compile(
-    r"(?i)\b(pok[eé]mon (?:red|blue|yellow|gold|silver|crystal|ruby|sapphire|emerald|firered|leafgreen)|"
+    r"(?i)\b(pok[eé]mon\s*[-:]?\s*(?:red|blue|yellow|gold|silver|crystal|ruby|sapphire|emerald|firered|leafgreen)|"
     r"fifa \d|madden|nba live|nhl \d|wwf |wwe |barbie|spongebob|bratz|dora the explorer|"
     r"mary[- ]kate|hannah montana|high school musical|lizzie mcguire|cheetah girls|"
     r"power rangers|yu-gi-oh|ben 10|scooby[- ]doo|harry potter|shrek|madagascar|cars \d|"
@@ -874,14 +881,14 @@ def main() -> int:
             hook_en = (d.get("hook_en") or "").strip()
             ql_pt = _qual_labels(all_qual_mask, "pt", 3)
             ql_en = _qual_labels(all_qual_mask, "en", 3)
-            if hook_pt and len(hook_pt) <= 185:
-                r_why_pt = hook_pt
+            if hook_pt and len(hook_pt) >= 24:
+                r_why_pt = _smart_trim(hook_pt, 185)
             elif ql_pt:
                 r_why_pt = f"Joia pouco óbvia de {plat.upper()} elogiada por {', '.join(q.lower() for q in ql_pt)}."
             else:
                 r_why_pt = why_pt
-            if hook_en and len(hook_en) <= 185:
-                r_why_en = hook_en
+            if hook_en and len(hook_en) >= 24:
+                r_why_en = _smart_trim(hook_en, 185)
             elif ql_en:
                 r_why_en = f"Overlooked {plat.upper()} gem praised for {', '.join(q.lower() for q in ql_en)}."
             else:
@@ -983,10 +990,57 @@ def main() -> int:
     brazil_candidates.sort(key=lambda x: (x["br_conf"], 1 if x["has_br_history"] else 0, x["br_voices"], x["pos_voices"]), reverse=True)
     brazil_final = brazil_candidates[:100]
 
+    # Forgotten Masterpiece Session Adapter (bit 3 = 0x08 in cat_mask — reuses existing Discovery Engine!)
+    # Strictly requires local availability, defensible obscurity, real artistic/editorial merit, and >=2 quality/voice signals.
+    gal_manifest = {}
+    gm_p = DATA / "gallery_manifest.json"
+    if gm_p.is_file():
+        gal_manifest = json.loads(gm_p.read_text("utf-8"))
+
+    fm_pool: list[dict[str, Any]] = []
+    for rc in radar_final:
+        gid = rc["game_id"]
+        d = dd.get(gid) or {}
+        is_avail = (cat_rows[rc["gi"]].get("available", "1") == "1")
+        has_gal = int((gal_manifest.get(gid) or {}).get("count") or 0) > 0
+        has_hook = len((d.get("hook_en") or "").strip()) >= 30 and len((d.get("hook_pt") or "").strip()) >= 30
+        has_merit = (
+            (rc["cat_mask"] & 1) != 0
+            or (rc["pos_voices"] >= 2 and rc["all_qual_mask"].bit_count() >= 2)
+            or (rc["avg_press"] is not None and rc["avg_press"] >= 80 and rc["all_qual_mask"].bit_count() >= 2)
+        )
+        if is_avail and has_gal and has_hook and has_merit:
+            fm_pool.append(rc)
+
+    # Interleave across platforms for maximum Forgotten Masterpiece session variety (no 5 NES games in a row!)
+    by_plat: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for rc in fm_pool:
+        by_plat[rc["platform"]].append(rc)
+    for p_list in by_plat.values():
+        p_list.sort(key=lambda x: (1 if (x["cat_mask"] & 1) else 0, x["gem_conf"], x["gem_score"], x["pos_voices"]), reverse=True)
+    plat_order = ["sega", "snes", "nes", "gba", "SMS", "gb", "32x", "gg", "ngpc"]
+    for p in by_plat:
+        if p not in plat_order:
+            plat_order.append(p)
+    fm_selected_ids: list[str] = []
+    while len(fm_selected_ids) < 90:
+        progressed = False
+        for p in plat_order:
+            if by_plat.get(p):
+                rc = by_plat[p].pop(0)
+                rc["cat_mask"] |= 8  # bit 3 = Forgotten Masterpiece Session!
+                fm_selected_ids.append(rc["game_id"])
+                progressed = True
+                if len(fm_selected_ids) >= 90:
+                    break
+        if not progressed:
+            break
+
     n_cert = sum(1 for x in radar_final if x["cat_mask"] & 1)
     n_comm = sum(1 for x in radar_final if x["cat_mask"] & 2)
     n_cur  = sum(1 for x in radar_final if x["cat_mask"] & 4)
-    print(f"Discovery Vault v7: {len(radar_final)} unique games (from {len(radar_candidates)} candidates) | Certified={n_cert} | Community={n_comm} | Forgotten&Curious={n_cur}", flush=True)
+    n_fm   = sum(1 for x in radar_final if x["cat_mask"] & 8)
+    print(f"Discovery Vault v7.2: {len(radar_final)} unique games (from {len(radar_candidates)} candidates) | Certified={n_cert} | Community={n_comm} | Forgotten&Curious={n_cur} | ForgottenMasterpiece={n_fm}", flush=True)
     print(f"Brazilian Memory Shelf: {len(brazil_final)} verified games (conf=3: {sum(1 for x in brazil_final if x['br_conf']==3)}, conf=2: {sum(1 for x in brazil_final if x['br_conf']==2)})", flush=True)
 
     # 5. Build "If You Love This, Try..." Algorithmic Shared-Quality Adjacent Recommendations!
@@ -1157,6 +1211,7 @@ def main() -> int:
                     "certified_hidden_gems": n_cert,
                     "community_discoveries": n_comm,
                     "forgotten_and_curious": n_cur,
+                    "forgotten_masterpieces": n_fm,
                 },
                 "items": [
                     {
@@ -1167,7 +1222,7 @@ def main() -> int:
                         "gem_score": x["gem_score"],
                         "confidence": ["none", "single_voice_or_editorial", "medium", "high"][x["gem_conf"]],
                         "categories": [
-                            c for bit, c in ((1, "certified_hidden_gems"), (2, "community_discoveries"), (4, "forgotten_and_curious"))
+                            c for bit, c in ((1, "certified_hidden_gems"), (2, "community_discoveries"), (4, "forgotten_and_curious"), (8, "forgotten_masterpiece"))
                             if x["cat_mask"] & bit
                         ],
                         "popularity_signal": x["pop_score"],
@@ -1246,7 +1301,7 @@ def main() -> int:
         "year_provenance.json", "id_migration.json", "multi_source_harvest.json",
     ]
     manifest = {
-        "schema_version": "7.0.0",
+        "schema_version": "7.2.0",
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "catalog_games": n_games,
         "hidden_gems_radar_count": len(radar_final),
@@ -1254,6 +1309,7 @@ def main() -> int:
             "certified_hidden_gems": n_cert,
             "community_discoveries": n_comm,
             "forgotten_and_curious": n_cur,
+            "forgotten_masterpieces": n_fm,
         },
         "brazil_memory_shelf_count": len(brazil_final),
         "structured_insights_count": len(all_insights),

@@ -15,11 +15,12 @@
     "curious_max_popularity": 48.0,
     "max_negative_ratio": 0.4
   },
-  "total_qualified": 450,
+  "total_qualified": 448,
   "category_counts": {
-    "certified_hidden_gems": 112,
-    "community_discoveries": 321,
-    "forgotten_and_curious": 191
+    "certified_hidden_gems": 91,
+    "community_discoveries": 320,
+    "forgotten_and_curious": 183,
+    "forgotten_masterpieces": 90
   },
   "items": [
     {
@@ -32,7 +33,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 14.0,
       "positive_evidence": 75.9,
@@ -44,7 +46,7 @@
         "brazilian_nostalgia",
         "tight_arcade_feel"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por pixel art primorosa, clássico cult, memória brasileira.",
+      "why_play_pt": "Dragon Ball Advanced Adventure: a saga clássica de Goku comprimida num cartucho de GBA com 30 lutadores — “Trinta lutadores, cinco modos e a aventura original de Goku num único...",
       "why_play_en": "Dragon Ball Advanced Adventure: Goku's original saga squeezed into a GBA cartridge with 30 fighters — “Thirty fighters, five modes, and Goku's original adventure on a single cartridge.”",
       "evidence_pt": "4 vozes independentes · citado como pérola",
       "evidence_en": "4 independent voices · nominated as gem"
@@ -59,7 +61,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 70.6,
@@ -71,8 +74,8 @@
         "cult_classic",
         "brazilian_nostalgia"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, plataforma subestimado, clássico cult.",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, underrated platformer, cult classic.",
+      "why_play_pt": "Quando sonhar vira crime: Klonoa retorna ao Império de Jillius — “Num império onde sonhar é crime, um pequeno herói de orelhas longas usa um anel para erguer o que o regime quer...",
+      "why_play_en": "When dreaming becomes a crime: Klonoa returns to the Empire of Jillius — “In an empire where dreaming is a crime, a small long-eared hero uses a ring to lift what the regime wants...",
       "evidence_pt": "4 vozes independentes · citado como pérola",
       "evidence_en": "4 independent voices · nominated as gem"
     },
@@ -86,7 +89,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 13.5,
       "positive_evidence": 65.8,
@@ -100,38 +104,10 @@
         "tight_arcade_feel",
         "standout_port"
       ],
-      "why_play_pt": "Quatro heróis, uma espada roubada e um mundo isométrico para salvar — “\"Um dos melhores exemplos do gênero aventura de ação no Mega Drive.\" — ACE”",
-      "why_play_en": "Four heroes, a stolen sword, and an isometric world to save — “\"One of the finest examples of the arcade adventure genre to appear on the Megadrive.\" — ACE”",
+      "why_play_pt": "Quatro heróis, uma espada roubada e um mundo isométrico para salvar — “Um dos melhores exemplos do gênero aventura de ação no Mega Drive.\" — ACE”",
+      "why_play_en": "Four heroes, a stolen sword, and an isometric world to save — “One of the finest examples of the arcade adventure genre to appear on the Megadrive.\" — ACE”",
       "evidence_pt": "2 vozes independentes · crítica 76/100 · citado como pérola",
       "evidence_en": "2 independent voices · press 76/100 · nominated as gem"
-    },
-    {
-      "game_id": "nes_mario_bros",
-      "title": "Mario Bros.",
-      "platform": "nes",
-      "year": 1985,
-      "gem_score": 87,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries",
-        "forgotten_and_curious"
-      ],
-      "popularity_signal": 0.0,
-      "positive_evidence": 61.6,
-      "obscurity_signal": 100.0,
-      "positive_voices": 2,
-      "qualities": [
-        "great_soundtrack",
-        "beautiful_pixel_art",
-        "excellent_boss_fights",
-        "cult_classic",
-        "brazilian_nostalgia"
-      ],
-      "why_play_pt": "Dois encanadores, um esgoto infestado e um chute que mudou tudo — “Os esgotos de Nova York nunca foram tão barulhentos.”",
-      "why_play_en": "Two plumbers, one infested sewer, and a kick that changed everything — “New York's sewers have never been this noisy.”",
-      "evidence_pt": "2 vozes independentes · citado como pérola",
-      "evidence_en": "2 independent voices · nominated as gem"
     },
     {
       "game_id": "32x_virtua_racing_deluxe",
@@ -143,7 +119,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 57.5,
@@ -171,7 +148,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 55.8,
@@ -199,7 +177,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 67.4,
@@ -209,8 +188,8 @@
         "great_soundtrack",
         "cult_classic"
       ],
-      "why_play_pt": "Abaixo há uma série de jogos do mascote da Sega Sonic e outros personagens.",
-      "why_play_en": "Overlooked 32X gem praised for great soundtrack, cult classic.",
+      "why_play_pt": "Física elástica ligada por anéis e mundos psicodélicos em 32-bits — o experimento mais ousado e curioso do universo Sonic.",
+      "why_play_en": "Rubber-band ring-tether physics and surreal 32-bit pastel worlds — Sega's boldest, strangest Sonic-universe experiment.",
       "evidence_pt": "5 vozes independentes · citado como pérola",
       "evidence_en": "5 independent voices · nominated as gem"
     },
@@ -223,7 +202,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 62.5,
@@ -248,7 +228,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 57.8,
@@ -273,7 +254,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 61.9,
@@ -289,54 +271,6 @@
       "evidence_en": "5 independent voices · nominated as gem"
     },
     {
-      "game_id": "nes_mega_man_4",
-      "title": "Mega Man 4",
-      "platform": "nes",
-      "year": 1992,
-      "gem_score": 80,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 16.0,
-      "positive_evidence": 56.6,
-      "obscurity_signal": 99.0,
-      "positive_voices": 2,
-      "qualities": [
-        "great_soundtrack",
-        "excellent_boss_fights",
-        "cult_classic"
-      ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por trilha marcante, chefes memoráveis, clássico cult.",
-      "why_play_en": "Mega Man 4 and the Rise of a Russian Threat: A New Villain for a Veteran Hero — “After beating Wily three times, the blue hero discovers the world was not yet safe.”",
-      "evidence_pt": "2 vozes independentes · citado como pérola",
-      "evidence_en": "2 independent voices · nominated as gem"
-    },
-    {
-      "game_id": "nes_final_fantasy",
-      "title": "Final Fantasy",
-      "platform": "nes",
-      "year": 1990,
-      "gem_score": 79,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 16.0,
-      "positive_evidence": 66.2,
-      "obscurity_signal": 99.0,
-      "positive_voices": 5,
-      "qualities": [
-        "cult_classic"
-      ],
-      "why_play_pt": "O RPG que quase se chamou Fighting Fantasy — e que talvez tenha sido a última aposta de um estúdio — “Um nome de despedida que virou começo de uma das maiores franquias de RPG.”",
-      "why_play_en": "Overlooked NES gem praised for cult classic.",
-      "evidence_pt": "5 vozes independentes · citado como pérola",
-      "evidence_en": "5 independent voices · nominated as gem"
-    },
-    {
       "game_id": "sega_kid_chameleon",
       "title": "Kid Chameleon",
       "platform": "sega",
@@ -346,7 +280,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 14.0,
       "positive_evidence": 55.1,
@@ -358,7 +293,7 @@
         "cult_classic"
       ],
       "why_play_pt": "Máscaras, bandeiras e um herói que vira o que precisar: Kid Chameleon invade o Mega Drive — “Um herói que vira o que a fase exigir, preso dentro de um videogame de realidade virtual.”",
-      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, unique mechanics, cult classic.",
+      "why_play_en": "Masks, flags and a hero who becomes whatever the level demands: Kid Chameleon storms the Mega Drive — “A hero who becomes whatever the level demands, trapped inside a virtual reality...",
       "evidence_pt": "3 vozes independentes · citado como pérola",
       "evidence_en": "3 independent voices · nominated as gem"
     },
@@ -372,7 +307,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 9.0,
       "positive_evidence": 59.2,
@@ -382,8 +318,8 @@
         "great_soundtrack",
         "cult_classic"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, clássico cult.",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack, cult classic.",
+      "why_play_pt": "Um RPG sem encontros aleatórios nas masmorras — e com uma caverna de 99 andares que ainda assombra jogadores — “Uma masmorra de 99 andares que apaga tudo o que você conquistou — e você...",
+      "why_play_en": "A 16-bit RPG with no random dungeon encounters — and a 99-floor cave that still haunts players — “A 99-floor dungeon that wipes out everything you've earned — and you go back in...",
       "evidence_pt": "3 vozes independentes · citado como pérola",
       "evidence_en": "3 independent voices · nominated as gem"
     },
@@ -397,7 +333,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 55.1,
@@ -422,7 +359,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 16.0,
       "positive_evidence": 54.3,
@@ -433,8 +371,8 @@
         "beautiful_pixel_art",
         "cult_classic"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, pixel art primorosa, clássico cult.",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, beautiful pixel art, cult classic.",
+      "why_play_pt": "Um Homem-Aranha de bolso: o GBA ganhou seu próprio Spider-Man 3, bem diferente do que rolou nos consoles grandes — “Um título, vários jogos: o Spider-Man 3 do GBA não é o mesmo que...",
+      "why_play_en": "A pocket-sized web-slinger: the GBA got its own Spider-Man 3, very different from the console blockbusters — “One title, many games: the GBA's Spider-Man 3 is not the one that ran on...",
       "evidence_pt": "3 vozes independentes · citado como pérola",
       "evidence_en": "3 independent voices · nominated as gem"
     },
@@ -447,7 +385,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 55.6,
@@ -471,7 +410,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 9.0,
       "positive_evidence": 55.1,
@@ -487,31 +427,6 @@
       "evidence_en": "4 independent voices · nominated as gem"
     },
     {
-      "game_id": "SMS_street_fighter_ii",
-      "title": "Street Fighter II'",
-      "platform": "SMS",
-      "year": 1997,
-      "gem_score": 77,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 3.0,
-      "positive_evidence": 50.2,
-      "obscurity_signal": 100.0,
-      "positive_voices": 3,
-      "qualities": [
-        "great_soundtrack",
-        "excellent_coop",
-        "standout_port"
-      ],
-      "why_play_pt": "O Master System também quis ter o seu Street Fighter II' — e foi a Tec Toy quem fez — “O Master System também quis ter o seu Street Fighter II'.”",
-      "why_play_en": "The Master System wanted its own Street Fighter II' too, and Tec Toy made it happen — “The Master System wanted its own Street Fighter II' too.”",
-      "evidence_pt": "3 vozes independentes",
-      "evidence_en": "3 independent voices"
-    },
-    {
       "game_id": "sega_batman_revenge_of_the_joker",
       "title": "Batman - Revenge of the Joker",
       "platform": "sega",
@@ -520,7 +435,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 16.0,
       "positive_evidence": 47.7,
@@ -546,7 +462,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 54.4,
@@ -569,7 +486,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 6.0,
       "positive_evidence": 45.8,
@@ -595,7 +513,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 6.0,
       "positive_evidence": 46.5,
@@ -607,7 +526,7 @@
         "standout_port"
       ],
       "why_play_pt": "Um cenário de Amiga virou pesadelo em 16 bits: a fera Aarbron chega ao Mega Drive — “Um pesadelo pintado em camadas: a fera Aarbron deixou o Amiga e chegou ao Mega Drive.”",
-      "why_play_en": "Overlooked SEGA gem praised for strong atmosphere, excellent boss fights, standout edition.",
+      "why_play_en": "A graphical showcase from the Amiga becomes a 16-bit nightmare: the beast Aarbron arrives on the Mega Drive — “A nightmare painted in layers: the beast Aarbron left the Amiga and...",
       "evidence_pt": "3 vozes independentes",
       "evidence_en": "3 independent voices"
     },
@@ -620,7 +539,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 51.8,
@@ -630,7 +550,7 @@
         "great_soundtrack",
         "beautiful_pixel_art"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, pixel art primorosa.",
+      "why_play_pt": "Pikachu virou bola de pinball: a gambiarra genial que fez Hoenn caber em duas mesas — “Pokémon Pinball: Ruby & Sapphire pega a Pokédex de Hoenn e a transforma em uma partida de...",
       "why_play_en": "Pikachu Becomes a Pinball: The Genius Hack That Fit Hoenn Into Two Tables — “Pokémon Pinball: Ruby & Sapphire takes the Hoenn Pokédex and turns it into a game of pinball.”",
       "evidence_pt": "3 vozes independentes",
       "evidence_en": "3 independent voices"
@@ -644,7 +564,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 47.5,
@@ -669,7 +590,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 16.0,
       "positive_evidence": 44.8,
@@ -695,7 +617,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 50.4,
@@ -719,7 +642,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 50.7,
@@ -734,30 +658,6 @@
       "evidence_en": "3 independent voices"
     },
     {
-      "game_id": "gb_metroid_ii_return_of_samus",
-      "title": "Metroid II - Return of Samus",
-      "platform": "gb",
-      "year": 1991,
-      "gem_score": 72,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 6.0,
-      "positive_evidence": 47.8,
-      "obscurity_signal": 97.0,
-      "positive_voices": 3,
-      "qualities": [
-        "great_soundtrack",
-        "strong_atmosphere"
-      ],
-      "why_play_pt": "Samus desce ao buraco do coelho: a caçada aos Metroids cabe no bolso — “Samus parte para SR388 com um objetivo: erradicar a ameaça Metroid de uma vez por todas.”",
-      "why_play_en": "Samus goes down the rabbit hole: the hunt for the Metroids fits in your pocket — “Samus heads to planet SR388 with one goal: to eradicate the Metroid threat once and for all.”",
-      "evidence_pt": "3 vozes independentes",
-      "evidence_en": "3 independent voices"
-    },
-    {
       "game_id": "gba_mmbn",
       "title": "Mega Man Battle Network",
       "platform": "gba",
@@ -766,7 +666,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 40.2,
@@ -791,7 +692,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 16.0,
       "positive_evidence": 48.4,
@@ -816,7 +718,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 42.9,
@@ -827,7 +730,7 @@
         "excellent_coop"
       ],
       "why_play_pt": "Duas mãos, uma caixa de madeira e um gato mafioso: a Capcom põe os esquilos do Disney Afternoon para trabalhar",
-      "why_play_en": "Overlooked NES gem praised for great soundtrack, excellent co-op.",
+      "why_play_en": "Two hands, one wooden crate and a mobster cat: Capcom puts the Disney Afternoon chipmunks to work — “Two chipmunks, a mobster cat and a rescue mission: Capcom turned a TV cartoon into...",
       "evidence_pt": "3 vozes independentes",
       "evidence_en": "3 independent voices"
     },
@@ -840,7 +743,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 39.3,
@@ -865,7 +769,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 12.0,
       "positive_evidence": 52.4,
@@ -888,7 +793,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 38.0,
@@ -905,82 +811,6 @@
       "evidence_en": "2 independent voices"
     },
     {
-      "game_id": "gba_kirby_nightmare_in_dream_land",
-      "title": "Kirby - Nightmare in Dream Land",
-      "platform": "gba",
-      "year": 2002,
-      "gem_score": 70,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 3.0,
-      "positive_evidence": 38.0,
-      "obscurity_signal": 95.0,
-      "positive_voices": 2,
-      "qualities": [
-        "great_soundtrack",
-        "beautiful_pixel_art",
-        "excellent_coop"
-      ],
-      "why_play_pt": "Kirby ganha cor nova e um cavaleiro mascarado de brinde — “Sem o Star Rod, ninguém em Dream Land consegue sonhar.”",
-      "why_play_en": "Kirby gets a fresh coat of paint and a masked knight as a bonus — “Without the Star Rod, nobody in Dream Land can dream.”",
-      "evidence_pt": "2 vozes independentes",
-      "evidence_en": "2 independent voices"
-    },
-    {
-      "game_id": "sms_alex_kidd",
-      "title": "Alex Kidd in Miracle World",
-      "platform": "SMS",
-      "year": 1986,
-      "gem_score": 69,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 4.5,
-      "positive_evidence": 48.7,
-      "obscurity_signal": 92.5,
-      "positive_voices": 3,
-      "qualities": [
-        "brazilian_nostalgia"
-      ],
-      "why_play_pt": "Joia pouco óbvia de SMS elogiada por memória brasileira.",
-      "why_play_en": "Overlooked SMS gem praised for brazilian nostalgia.",
-      "evidence_pt": "3 vozes independentes · crítica 90/100 · segredos documentados",
-      "evidence_en": "3 independent voices · press 90/100 · documented secrets"
-    },
-    {
-      "game_id": "snes_zelda_alttp",
-      "title": "The Legend of Zelda: A Link to the Past",
-      "platform": "snes",
-      "year": 1992,
-      "gem_score": 69,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries",
-        "forgotten_and_curious"
-      ],
-      "popularity_signal": 30.0,
-      "positive_evidence": 41.9,
-      "obscurity_signal": 68.0,
-      "positive_voices": 2,
-      "qualities": [
-        "great_soundtrack",
-        "excellent_coop",
-        "strong_atmosphere",
-        "brazilian_nostalgia",
-        "standout_port"
-      ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, excelente cooperativo, atmosfera envolvente.",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack, excellent co-op, strong atmosphere.",
-      "evidence_pt": "2 vozes independentes",
-      "evidence_en": "2 independent voices"
-    },
-    {
       "game_id": "gba_wario_land_4",
       "title": "Wario Land 4",
       "platform": "gba",
@@ -989,7 +819,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 9.0,
       "positive_evidence": 48.5,
@@ -1012,7 +843,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 42.7,
@@ -1035,7 +867,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 12.0,
       "positive_evidence": 36.7,
@@ -1060,7 +893,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 16.0,
       "positive_evidence": 45.5,
@@ -1070,55 +904,8 @@
         "great_soundtrack",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, versão memorável.",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, standout edition.",
-      "evidence_pt": "3 vozes independentes",
-      "evidence_en": "3 independent voices"
-    },
-    {
-      "game_id": "gb_donkey_kong",
-      "title": "Donkey Kong",
-      "platform": "gb",
-      "year": 1994,
-      "gem_score": 67,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 6.0,
-      "positive_evidence": 43.1,
-      "obscurity_signal": 97.0,
-      "positive_voices": 4,
-      "qualities": [
-        "great_soundtrack"
-      ],
-      "why_play_pt": "Mario volta a perseguir o gorila: um remake que vira 97 fases extras — “Começa como o arcade de 1981 e só então revela suas 97 fases inéditas.”",
-      "why_play_en": "Mario Chases the Gorilla Again: A Remake That Hides 97 Extra Stages — “It starts as the 1981 arcade game and only then reveals its 97 original stages.”",
-      "evidence_pt": "4 vozes independentes",
-      "evidence_en": "4 independent voices"
-    },
-    {
-      "game_id": "gba_kirby_the_amazing_mirror",
-      "title": "Kirby & The Amazing Mirror",
-      "platform": "gba",
-      "year": 2004,
-      "gem_score": 67,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 0.0,
-      "positive_evidence": 37.0,
-      "obscurity_signal": 98.0,
-      "positive_voices": 3,
-      "qualities": [
-        "excellent_coop",
-        "innovative_level_design"
-      ],
-      "why_play_pt": "Kirby troca o corredor reto por um labirinto de espelhos — e ainda chama três amigos — “Kirby trocou o corredor reto por um labirinto de espelhos — e chamou três amigos.”",
-      "why_play_en": "Kirby swaps the straight line for a mirror maze — and brings three friends — “Kirby swapped the straight line for a mirror maze — and brought three friends.”",
+      "why_play_pt": "Um Sonic de bolso em 2006: a coletânea que levou os clássicos do Mega Drive para o Game Boy Advance — “Velocidade azul numa tela de bolso: o Sonic chegou ao GBA com o nome do Genesis...",
+      "why_play_en": "A pocket Sonic in 2006: the collection that brought Mega Drive classics to the Game Boy Advance — “Blue speed on a pocket screen: Sonic reached the GBA with the Genesis name on the...",
       "evidence_pt": "3 vozes independentes",
       "evidence_en": "3 independent voices"
     },
@@ -1131,7 +918,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 9.0,
       "positive_evidence": 46.9,
@@ -1146,30 +934,6 @@
       "evidence_en": "3 independent voices · press 89/100"
     },
     {
-      "game_id": "gb_pokemon_blue_version",
-      "title": "Pokemon - Blue Version",
-      "platform": "gb",
-      "year": 1998,
-      "gem_score": 67,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 16.0,
-      "positive_evidence": 41.5,
-      "obscurity_signal": 87.0,
-      "positive_voices": 3,
-      "qualities": [
-        "excellent_coop",
-        "tight_arcade_feel"
-      ],
-      "why_play_pt": "O cartucho azul que transformou trocas de Game Boy em fenômeno mundial — “Para completar a Pokédex, você precisa de um amigo e de um cabo.”",
-      "why_play_en": "The Blue Cartridge That Turned Game Boy Trading Into a Worldwide Phenomenon — “To complete the Pokédex, you need a friend and a cable.”",
-      "evidence_pt": "3 vozes independentes",
-      "evidence_en": "3 independent voices"
-    },
-    {
       "game_id": "snes_super_bomberman",
       "title": "Super Bomberman",
       "platform": "snes",
@@ -1178,7 +942,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 6.0,
       "positive_evidence": 37.8,
@@ -1202,7 +967,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 12.0,
       "positive_evidence": 37.8,
@@ -1226,7 +992,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 9.0,
       "positive_evidence": 39.0,
@@ -1238,55 +1005,6 @@
       ],
       "why_play_pt": "O adeus de Zero: quando a Resistência foi parar no último pedaço habitável do planeta — “O último refúgio da Terra é a Area Zero, e Zero é tudo o que a defende.”",
       "why_play_en": "Zero's farewell: when the Resistance ended up guarding the planet's last livable corner — “The last refuge on Earth is Area Zero, and Zero is all that stands between it and a tyrant.”",
-      "evidence_pt": "3 vozes independentes",
-      "evidence_en": "3 independent voices"
-    },
-    {
-      "game_id": "snes_super_mario_rpg",
-      "title": "Super Mario RPG: Legend of the Seven Stars",
-      "platform": "snes",
-      "year": 1996,
-      "gem_score": 66,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries",
-        "forgotten_and_curious"
-      ],
-      "popularity_signal": 18.5,
-      "positive_evidence": 46.6,
-      "obscurity_signal": 73.5,
-      "positive_voices": 3,
-      "qualities": [
-        "excellent_boss_fights",
-        "unusual_hardware_achievement"
-      ],
-      "why_play_pt": "A parceria dos sonhos de 1996 entre Nintendo e Square — unindo o carisma de Mario a batalhas por turnos com timing interativo, chip SA-1 e os inesquecíveis Geno e Mallow.",
-      "why_play_en": "Nintendo and Square's dream 1996 collaboration—pairing Mario's charm with timed-hit turn-based battles, SA-1 graphics, and beloved new allies Geno and Mallow.",
-      "evidence_pt": "3 vozes independentes · crítica 100/100 · segredos documentados",
-      "evidence_en": "3 independent voices · press 100/100 · documented secrets"
-    },
-    {
-      "game_id": "nes_mega_man_6",
-      "title": "Mega Man 6",
-      "platform": "nes",
-      "year": 1994,
-      "gem_score": 65,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 16.0,
-      "positive_evidence": 37.2,
-      "obscurity_signal": 87.0,
-      "positive_voices": 3,
-      "qualities": [
-        "great_soundtrack",
-        "brazilian_nostalgia"
-      ],
-      "why_play_pt": "O adeus de 8 bits: Mega Man 6 e a última grande festa da Capcom no NES — “Uma rocha de diversão confiável de NES em uma série tão previsível quanto a maré. — GamePro, via Wikipédia”",
-      "why_play_en": "An 8-bit farewell: Mega Man 6 and Capcom's last big NES party — “A reliable rock of NES fun in a series as predictable as the tide. — GamePro, via Wikipedia”",
       "evidence_pt": "3 vozes independentes",
       "evidence_en": "3 independent voices"
     },
@@ -1322,7 +1040,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 6.0,
       "positive_evidence": 37.1,
@@ -1337,29 +1056,6 @@
       "evidence_en": "3 independent voices"
     },
     {
-      "game_id": "gb_the_legend_of_zelda_oracle_of_ages",
-      "title": "The Legend of Zelda - Oracle of Ages",
-      "platform": "gb",
-      "year": 2001,
-      "gem_score": 63,
-      "confidence": "high",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 16.0,
-      "positive_evidence": 38.2,
-      "obscurity_signal": 87.0,
-      "positive_voices": 3,
-      "qualities": [
-        "excellent_boss_fights"
-      ],
-      "why_play_pt": "Um harpa, duas eras e uma Labrynna que não cabe numa linha do tempo só — “Duas eras, uma harpa e um Zelda que pede cabeça fria.”",
-      "why_play_en": "One harp, two eras, and a Labrynna that won't fit on a single timeline — “Two eras, one harp, and a Zelda that rewards a cool head.”",
-      "evidence_pt": "3 vozes independentes",
-      "evidence_en": "3 independent voices"
-    },
-    {
       "game_id": "nes_battletoads",
       "title": "Battletoads",
       "platform": "nes",
@@ -1368,7 +1064,8 @@
       "confidence": "high",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 16.0,
       "positive_evidence": 37.1,
@@ -1383,33 +1080,6 @@
       "evidence_en": "3 independent voices · documented secrets"
     },
     {
-      "game_id": "nes_metal_gear",
-      "title": "Metal Gear",
-      "platform": "nes",
-      "year": 1987,
-      "gem_score": 76,
-      "confidence": "medium",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries",
-        "forgotten_and_curious"
-      ],
-      "popularity_signal": 0.0,
-      "positive_evidence": 51.6,
-      "obscurity_signal": 100.0,
-      "positive_voices": 2,
-      "qualities": [
-        "compelling_story",
-        "cult_classic",
-        "tight_arcade_feel",
-        "standout_port"
-      ],
-      "why_play_pt": "O soldado que aprendeu a se esconder: o primeiro jogo de Hideo Kojima chegou ao NES — “Evitar o inimigo, e não enfrentá-lo: a ideia que mudou o rumo dos jogos de ação.”",
-      "why_play_en": "The Soldier Who Learned to Hide: Hideo Kojima's First Game Hits the NES — “Avoid the enemy instead of facing them: the idea that changed the course of action games.”",
-      "evidence_pt": "2 vozes independentes · citado como pérola",
-      "evidence_en": "2 independent voices · nominated as gem"
-    },
-    {
       "game_id": "nes_startropics",
       "title": "StarTropics",
       "platform": "nes",
@@ -1418,7 +1088,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 55.6,
@@ -1443,7 +1114,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 7.5,
       "positive_evidence": 55.8,
@@ -1469,7 +1141,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 50.6,
@@ -1494,7 +1167,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 9.0,
       "positive_evidence": 62.4,
@@ -1519,7 +1193,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 17.0,
       "positive_evidence": 55.4,
@@ -1545,7 +1220,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 4.5,
       "positive_evidence": 14.0,
@@ -1571,7 +1247,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 4.5,
       "positive_evidence": 44.1,
@@ -1597,7 +1274,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 48.0,
@@ -1608,33 +1286,8 @@
         "challenging_combat",
         "cult_classic"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, combate desafiador, clássico cult.",
+      "why_play_pt": "Cadash: a fusão de plataforma e RPG que a Taito pôs nas arcades antes de chegar ao Mega Drive — “Cadash põe um RPG de estatísticas dentro de um jogo de plataforma que você joga com um...",
       "why_play_en": "Cadash: the platform-RPG hybrid Taito built for arcades before it reached the Mega Drive — “Cadash puts RPG stats inside a platformer you play with a friend.”",
-      "evidence_pt": "2 vozes independentes · citado como pérola",
-      "evidence_en": "2 independent voices · nominated as gem"
-    },
-    {
-      "game_id": "snes_mario_paint",
-      "title": "Mario Paint",
-      "platform": "snes",
-      "year": 1992,
-      "gem_score": 71,
-      "confidence": "medium",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries",
-        "forgotten_and_curious"
-      ],
-      "popularity_signal": 0.0,
-      "positive_evidence": 52.2,
-      "obscurity_signal": 100.0,
-      "positive_voices": 2,
-      "qualities": [
-        "great_soundtrack",
-        "cult_classic"
-      ],
-      "why_play_pt": "O SNES virou prancheta: o jogo que veio com um mouse debaixo do braço — “O cartucho que veio com um mouse e transformou o SNES em ateliê.”",
-      "why_play_en": "The SNES becomes a sketchpad: the game that shipped with a mouse in the box — “The cartridge that came with a mouse and turned the SNES into an art studio.”",
       "evidence_pt": "2 vozes independentes · citado como pérola",
       "evidence_en": "2 independent voices · nominated as gem"
     },
@@ -1647,7 +1300,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 48.0,
@@ -1673,7 +1327,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 46.7,
@@ -1698,7 +1353,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 44.0,
@@ -1724,7 +1380,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 6.0,
       "positive_evidence": 42.3,
@@ -1750,7 +1407,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 9.0,
       "positive_evidence": 52.0,
@@ -1773,7 +1431,8 @@
       "gem_score": 71,
       "confidence": "medium",
       "categories": [
-        "certified_hidden_gems"
+        "certified_hidden_gems",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 15.0,
       "positive_evidence": 14.0,
@@ -1797,7 +1456,8 @@
       "gem_score": 70,
       "confidence": "medium",
       "categories": [
-        "certified_hidden_gems"
+        "certified_hidden_gems",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 18.0,
       "positive_evidence": 14.0,
@@ -1808,8 +1468,8 @@
         "tight_arcade_feel",
         "standout_port"
       ],
-      "why_play_pt": "Rambo III chega ao Master System com 86% da Mean Machines — “\"Toda a diversão e as travessuras de um matadouro\" — Mean Machines, 1989”",
-      "why_play_en": "Rambo III lands on the Master System with an 86% from Mean Machines — “\"All the fun and frolics of an abattoir\" — Mean Machines, 1989”",
+      "why_play_pt": "Rambo III chega ao Master System com 86% da Mean Machines — “Toda a diversão e as travessuras de um matadouro\" — Mean Machines, 1989”",
+      "why_play_en": "Rambo III lands on the Master System with an 86% from Mean Machines — “All the fun and frolics of an abattoir\" — Mean Machines, 1989”",
       "evidence_pt": "acervo histórico & editorial · crítica 86/100",
       "evidence_en": "historical & editorial record · press 86/100"
     },
@@ -1822,7 +1482,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 43.0,
@@ -1847,7 +1508,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 37.4,
@@ -1874,7 +1536,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 48.4,
@@ -1897,7 +1560,8 @@
       "gem_score": 69,
       "confidence": "medium",
       "categories": [
-        "certified_hidden_gems"
+        "certified_hidden_gems",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 12.0,
       "positive_evidence": 14.0,
@@ -1920,7 +1584,8 @@
       "gem_score": 69,
       "confidence": "medium",
       "categories": [
-        "certified_hidden_gems"
+        "certified_hidden_gems",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 14.0,
       "positive_evidence": 14.0,
@@ -1970,7 +1635,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 46.9,
@@ -1981,7 +1647,7 @@
         "cult_classic"
       ],
       "why_play_pt": "Da Game Boy Color ao GBA: o jogo de Banjo que nasceu com outro nome e outra plataforma — “Antes de ser Grunty's Revenge, era Grunty's Curse — e quase nasceu no Game Boy Color.”",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, cult classic.",
+      "why_play_en": "From Game Boy Color to GBA: the Banjo game that started with another name and another platform — “Before it was Grunty's Revenge, it was Grunty's Curse — and it almost started life on...",
       "evidence_pt": "2 vozes independentes · citado como pérola",
       "evidence_en": "2 independent voices · nominated as gem"
     },
@@ -2019,7 +1685,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 44.6,
@@ -2029,7 +1696,7 @@
         "great_soundtrack",
         "cult_classic"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, clássico cult.",
+      "why_play_pt": "Quando o Munch tentou sair da sombra do Abe — “Anunciado para o PlayStation 2, lançado no Xbox, e chegando ao Game Boy Advance: a odisseia do Munch teve mais paradas que o próprio...",
       "why_play_en": "The Oddworld Detour Nobody Planned — “Announced for the PlayStation 2, launched on Xbox, and landing on the Game Boy Advance: Munch's odyssey had more stops than its hero.”",
       "evidence_pt": "2 vozes independentes · citado como pérola",
       "evidence_en": "2 independent voices · nominated as gem"
@@ -2079,7 +1746,7 @@
         "unique_mechanics",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por trilha marcante, mecânicas únicas, versão memorável.",
+      "why_play_pt": "O Noid de Domino's que virou ninja no NES: a Capcom reciclou um jogo japonês inteiro e trocou espadas por pizza — “Um ninja japonês vestido de entregador de pizza: o NES nunca esteve...",
       "why_play_en": "The Domino's Noid turned NES ninja: Capcom recycled a Japan-only game and swapped swords for pizza — “A Japanese ninja dressed as a pizza delivery man: the NES never looked so curious.”",
       "evidence_pt": "2 vozes independentes · segredos documentados",
       "evidence_en": "2 independent voices · documented secrets"
@@ -2118,7 +1785,8 @@
       "gem_score": 67,
       "confidence": "medium",
       "categories": [
-        "certified_hidden_gems"
+        "certified_hidden_gems",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 19.5,
       "positive_evidence": 14.0,
@@ -2128,7 +1796,7 @@
         "challenging_combat",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SMS elogiada por combate desafiador, versão memorável.",
+      "why_play_pt": "Bolas elétricas, domos quicando e violência esportiva: o futebol-ciberpunk dos Bitmap Brothers chega ao Master System — “Gols, golpes e domos traiçoeiros: o esporte do futuro não tem...",
       "why_play_en": "Electrified balls, bouncing domes and sporting violence: the Bitmap Brothers' cyberpunk football arrives on the Master System",
       "evidence_pt": "acervo histórico & editorial · crítica 90/100",
       "evidence_en": "historical & editorial record · press 90/100"
@@ -2142,7 +1810,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 39.5,
@@ -2192,7 +1861,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 36.6,
@@ -2242,7 +1912,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 14.0,
       "positive_evidence": 38.7,
@@ -2268,7 +1939,8 @@
       "categories": [
         "certified_hidden_gems",
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 29.7,
@@ -2341,7 +2013,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 38.0,
@@ -2402,29 +2075,6 @@
       "evidence_en": "2 independent voices"
     },
     {
-      "game_id": "snes_mega_man_x3",
-      "title": "Mega Man X3",
-      "platform": "snes",
-      "year": 1996,
-      "gem_score": 61,
-      "confidence": "medium",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries"
-      ],
-      "popularity_signal": 0.0,
-      "positive_evidence": 38.5,
-      "obscurity_signal": 98.0,
-      "positive_voices": 2,
-      "qualities": [
-        "great_soundtrack"
-      ],
-      "why_play_pt": "Zero finalmente assume o controle: o canto do cisne de X no Super Nintendo — “Zero enfim sai das sombras e pega o controle em Mega Man X3.”",
-      "why_play_en": "Zero finally takes the controls: X's 16-bit swan song on the SNES — “Zero finally steps out of the shadows and grabs the controller in Mega Man X3.”",
-      "evidence_pt": "2 vozes independentes",
-      "evidence_en": "2 independent voices"
-    },
-    {
       "game_id": "nes_crystalis",
       "title": "Crystalis",
       "platform": "nes",
@@ -2473,31 +2123,6 @@
       "evidence_en": "2 independent voices"
     },
     {
-      "game_id": "gba_donkey_kong_country_2",
-      "title": "Donkey Kong Country 2",
-      "platform": "gba",
-      "year": 0,
-      "gem_score": 60,
-      "confidence": "medium",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries",
-        "forgotten_and_curious"
-      ],
-      "popularity_signal": 16.0,
-      "positive_evidence": 39.2,
-      "obscurity_signal": 82.0,
-      "positive_voices": 2,
-      "qualities": [
-        "brazilian_nostalgia",
-        "standout_port"
-      ],
-      "why_play_pt": "Diddy e Dixie no bolso: o resgate de Donkey Kong ganha versão portátil — “Quem salva o rei da selva quando ele mesmo vira refém?”",
-      "why_play_en": "Diddy and Dixie in your pocket: the rescue of Donkey Kong goes handheld — “Who rescues the king of the jungle when he becomes the hostage?”",
-      "evidence_pt": "2 vozes independentes",
-      "evidence_en": "2 independent voices"
-    },
-    {
       "game_id": "nes_legendary_wings",
       "title": "Legendary Wings",
       "platform": "nes",
@@ -2541,8 +2166,8 @@
       "qualities": [
         "great_soundtrack"
       ],
-      "why_play_pt": "O \"Zelda da Sega\" tinha uma braçadeira de ouro e quatro espíritos para invocar — “\"O Zelda da Sega\" tinha uma braçadeira de ouro e quatro espíritos.”",
-      "why_play_en": "Sega's \"Zelda\" had a gold armlet and four spirits to summon — “\"Sega's Zelda\" had a gold armlet and four spirits.”",
+      "why_play_pt": "O \"Zelda da Sega\" tinha uma braçadeira de ouro e quatro espíritos para invocar — “O Zelda da Sega\" tinha uma braçadeira de ouro e quatro espíritos.”",
+      "why_play_en": "Sega's \"Zelda\" had a gold armlet and four spirits to summon — “Sega's Zelda\" had a gold armlet and four spirits.”",
       "evidence_pt": "2 vozes independentes · crítica 80/100",
       "evidence_en": "2 independent voices · press 80/100"
     },
@@ -2555,7 +2180,8 @@
       "confidence": "medium",
       "categories": [
         "certified_hidden_gems",
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 4.5,
       "positive_evidence": 32.0,
@@ -2569,32 +2195,6 @@
       "why_play_en": "A cane-wielding psychologist takes on Jack the Ripper and Dracula — “When Dracula is already dead, who is spilling the blood? Jack the Ripper.”",
       "evidence_pt": "1 relato detalhado da comunidade · crítica 80/100",
       "evidence_en": "1 detailed player voice · press 80/100"
-    },
-    {
-      "game_id": "SMS_phantasy_star",
-      "title": "Phantasy Star",
-      "platform": "SMS",
-      "year": 1991,
-      "gem_score": 58,
-      "confidence": "medium",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries",
-        "forgotten_and_curious"
-      ],
-      "popularity_signal": 9.0,
-      "positive_evidence": 25.3,
-      "obscurity_signal": 94.0,
-      "positive_voices": 1,
-      "qualities": [
-        "great_soundtrack",
-        "excellent_boss_fights",
-        "brazilian_nostalgia"
-      ],
-      "why_play_pt": "Joia pouco óbvia de SMS elogiada por trilha marcante, chefes memoráveis, memória brasileira.",
-      "why_play_en": "Overlooked SMS gem praised for great soundtrack, excellent boss fights, brazilian nostalgia.",
-      "evidence_pt": "1 relato detalhado da comunidade · segredos documentados",
-      "evidence_en": "1 detailed player voice · documented secrets"
     },
     {
       "game_id": "sega_super_thunder_blade",
@@ -2621,32 +2221,6 @@
       "evidence_en": "1 detailed player voice · press 80/100"
     },
     {
-      "game_id": "sega_sonic_2",
-      "title": "Sonic the Hedgehog 2",
-      "platform": "sega",
-      "year": 1992,
-      "gem_score": 56,
-      "confidence": "medium",
-      "categories": [
-        "certified_hidden_gems",
-        "community_discoveries",
-        "forgotten_and_curious"
-      ],
-      "popularity_signal": 16.0,
-      "positive_evidence": 24.4,
-      "obscurity_signal": 87.0,
-      "positive_voices": 2,
-      "qualities": [
-        "great_soundtrack",
-        "challenging_combat",
-        "excellent_coop"
-      ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, combate desafiador, excelente cooperativo.",
-      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, challenging combat, excellent co-op.",
-      "evidence_pt": "2 vozes independentes · segredos documentados",
-      "evidence_en": "2 independent voices · documented secrets"
-    },
-    {
       "game_id": "gb_toki_tori",
       "title": "Toki Tori",
       "platform": "gb",
@@ -2654,7 +2228,8 @@
       "gem_score": 52,
       "confidence": "medium",
       "categories": [
-        "certified_hidden_gems"
+        "certified_hidden_gems",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 4.5,
       "positive_evidence": 23.3,
@@ -2676,7 +2251,8 @@
       "gem_score": 52,
       "confidence": "medium",
       "categories": [
-        "certified_hidden_gems"
+        "certified_hidden_gems",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 21.0,
       "positive_evidence": 31.3,
@@ -2685,36 +2261,10 @@
       "qualities": [
         "standout_port"
       ],
-      "why_play_pt": "Dois dragões, 100 fases e um arcade de 1986 espremido numa telinha verde — “\"Proporciona muito vício e desafio.\" — Mean Machines (1990)”",
-      "why_play_en": "Two dragons, 100 levels and a 1986 arcade hit squeezed onto a green LCD — “\"Provides much addiction and challenge.\" — Mean Machines (1990)”",
+      "why_play_pt": "Dois dragões, 100 fases e um arcade de 1986 espremido numa telinha verde — “Proporciona muito vício e desafio.\" — Mean Machines (1990)”",
+      "why_play_en": "Two dragons, 100 levels and a 1986 arcade hit squeezed onto a green LCD — “Provides much addiction and challenge.\" — Mean Machines (1990)”",
       "evidence_pt": "1 relato detalhado da comunidade · crítica 91/100",
       "evidence_en": "1 detailed player voice · press 91/100"
-    },
-    {
-      "game_id": "snes_top_gear",
-      "title": "Top Gear",
-      "platform": "snes",
-      "year": 1992,
-      "gem_score": 70,
-      "confidence": "single_voice_or_editorial",
-      "categories": [
-        "certified_hidden_gems",
-        "forgotten_and_curious"
-      ],
-      "popularity_signal": 6.0,
-      "positive_evidence": 21.0,
-      "obscurity_signal": 92.0,
-      "positive_voices": 0,
-      "qualities": [
-        "great_soundtrack",
-        "excellent_coop",
-        "brazilian_nostalgia",
-        "unusual_hardware_achievement"
-      ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, excelente cooperativo, memória brasileira.",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack, excellent co-op, brazilian nostalgia.",
-      "evidence_pt": "acervo histórico & editorial · segredos documentados",
-      "evidence_en": "historical & editorial record · documented secrets"
     },
     {
       "game_id": "sega_gunstar_heroes",
@@ -2735,8 +2285,8 @@
         "great_soundtrack",
         "challenging_combat"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, combate desafiador.",
-      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, challenging combat.",
+      "why_play_pt": "A estreia explosiva da Treasure: combinações livres de armas, chefes multiarticulados e ação frenética do começo ao fim.",
+      "why_play_en": "Treasure's explosive debut: mix-and-match weapon combos, wild multi-jointed bosses, and non-stop 16-bit run-and-gun spectacle.",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -2748,7 +2298,8 @@
       "gem_score": 63,
       "confidence": "single_voice_or_editorial",
       "categories": [
-        "certified_hidden_gems"
+        "certified_hidden_gems",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 16.0,
       "positive_evidence": 0.0,
@@ -2772,7 +2323,8 @@
       "confidence": "single_voice_or_editorial",
       "categories": [
         "certified_hidden_gems",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 29.0,
       "positive_evidence": 8.0,
@@ -2841,7 +2393,8 @@
       "gem_score": 58,
       "confidence": "high",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 29.6,
@@ -2851,8 +2404,8 @@
         "great_soundtrack",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, versão memorável.",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack, standout edition.",
+      "why_play_pt": "Lagoon: o Campeão da Luz parte em busca de rios purificados num SNES de 1991 — “Um Campeão da Luz, rios envenenados e dragões gigantes: Lagoon leva o RPG de ação do computador japonês...",
+      "why_play_en": "Lagoon: the Champion of Light sets out to cleanse poisoned rivers on the SNES — “A Champion of Light, poisoned rivers, and giant dragons: Lagoon brings a Japanese computer action RPG...",
       "evidence_pt": "3 vozes independentes",
       "evidence_en": "3 independent voices"
     },
@@ -2875,30 +2428,7 @@
         "challenging_combat"
       ],
       "why_play_pt": "Quando a Konami largou o Nintendo e mandou a Contra para o Mega Drive — com chefão terrorista, final ramificado e um bando de soldados nada convencionais",
-      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, challenging combat.",
-      "evidence_pt": "3 vozes independentes",
-      "evidence_en": "3 independent voices"
-    },
-    {
-      "game_id": "sega_streets_of_rage",
-      "title": "Streets of Rage",
-      "platform": "sega",
-      "year": 1991,
-      "gem_score": 58,
-      "confidence": "high",
-      "categories": [
-        "community_discoveries"
-      ],
-      "popularity_signal": 16.0,
-      "positive_evidence": 35.7,
-      "obscurity_signal": 87.0,
-      "positive_voices": 3,
-      "qualities": [
-        "great_soundtrack",
-        "excellent_coop"
-      ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, excelente cooperativo.",
-      "why_play_en": "Three ex-cops, a crime-ridden city, and a techno soundtrack that changed the beat 'em up — “A city overrun by crime, three ex-cops, and a techno soundtrack that became a trademark.”",
+      "why_play_en": "When Konami took Contra to the Mega Drive — with a renegade colonel, branching story paths and a squad of unconventional soldiers — “Five years after the alien war, Konami sent Contra...",
       "evidence_pt": "3 vozes independentes",
       "evidence_en": "3 independent voices"
     },
@@ -2911,7 +2441,8 @@
       "confidence": "high",
       "categories": [
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 28.6,
@@ -3005,7 +2536,8 @@
       "gem_score": 62,
       "confidence": "medium",
       "categories": [
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 15.0,
       "positive_evidence": 19.0,
@@ -3015,7 +2547,7 @@
         "great_soundtrack",
         "brazilian_nostalgia"
       ],
-      "why_play_pt": "Joia pouco óbvia de NGPC elogiada por trilha marcante, memória brasileira.",
+      "why_play_pt": "SNK vs. Capcom: The Match of the Millennium é um jogo de luta que foi desenvolvido para Neo-Geo Pocket Color.",
       "why_play_en": "SNK vs. Capcom: The Match of the Millennium is a 1999 crossover fighting game developed and published by SNK for the Neo Geo Pocket Color in 1999.",
       "evidence_pt": "acervo histórico & editorial · crítica 88/100 · segredos documentados",
       "evidence_en": "historical & editorial record · press 88/100 · documented secrets"
@@ -3143,7 +2675,7 @@
         "cult_classic"
       ],
       "why_play_pt": "Megaman - Battle Chip Challenge: quando a Capcom e a Inti Creates transformaram chips de batalha em um jogo de cartas para o GBA",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, challenging combat, cult classic.",
+      "why_play_en": "Megaman - Battle Chip Challenge: when Capcom and Inti Creates turned battle chips into a GBA card game — “Mega Man without jumping or shooting: a deck of chips and a grid that asks for...",
       "evidence_pt": "1 relato detalhado da comunidade · citado como pérola",
       "evidence_en": "1 detailed player voice · nominated as gem"
     },
@@ -3156,7 +2688,8 @@
       "confidence": "medium",
       "categories": [
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 35.1,
@@ -3194,7 +2727,7 @@
         "standout_port"
       ],
       "why_play_pt": "Um helicóptero, um cartucho e um bunker que cospe reforço: a receita que a Toaplan levou ao NES em 1987 — “Um helicóptero, uma tela que rola e a bomba que virou assinatura da Toaplan.”",
-      "why_play_en": "Overlooked NES gem praised for great soundtrack, brazilian nostalgia, tight arcade feel.",
+      "why_play_en": "A helicopter, a scrolling screen and the bomb that became Toaplan's signature: how Tiger-Heli reached the NES — “A helicopter, a scrolling screen and the bomb that became Toaplan's...",
       "evidence_pt": "2 vozes independentes · segredos documentados",
       "evidence_en": "2 independent voices · documented secrets"
     },
@@ -3247,7 +2780,7 @@
         "standout_port"
       ],
       "why_play_pt": "O monstro de Frankenstein volta ao NES com pancada, plataforma e um chefe final que dá trabalho — “Um banger gótico de NES, com monstros clássicos e um chefe final que cobra caro.”",
-      "why_play_en": "Overlooked NES gem praised for great soundtrack, challenging combat, strong atmosphere.",
+      "why_play_en": "Frankenstein's monster returns to the NES with side-scrolling brawling and a final boss that puts up a fight — “A gothic NES banger with classic monsters and a final boss that charges...",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
     },
@@ -3259,7 +2792,8 @@
       "gem_score": 58,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 34.7,
@@ -3270,32 +2804,8 @@
         "beautiful_pixel_art",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, pixel art primorosa, versão memorável.",
+      "why_play_pt": "Timon e Pumba assumem o controle neste platformer de exploração com cara de Game Boy Advance — “Quem disse que o Rei Leão não podia ter um spin-off com a dupla mais engraçada da...",
       "why_play_en": "Timon and Pumba take the controls in this exploration platformer for the Game Boy Advance — “Who said the Lion King couldn't have a spin-off starring the funniest duo on the savanna?”",
-      "evidence_pt": "2 vozes independentes",
-      "evidence_en": "2 independent voices"
-    },
-    {
-      "game_id": "sega_sonic_3",
-      "title": "Sonic 3",
-      "platform": "sega",
-      "year": 1994,
-      "gem_score": 58,
-      "confidence": "medium",
-      "categories": [
-        "community_discoveries"
-      ],
-      "popularity_signal": 9.0,
-      "positive_evidence": 35.4,
-      "obscurity_signal": 94.0,
-      "positive_voices": 2,
-      "qualities": [
-        "great_soundtrack",
-        "beautiful_pixel_art",
-        "brazilian_nostalgia"
-      ],
-      "why_play_pt": "O Sonic que nasceu isométrico, virou plataforma 2D e ainda precisou ser cortado ao meio — “Era para ser isométrico, virou 2D e ainda precisou ser cortado ao meio.”",
-      "why_play_en": "The Sonic that started out isometric, became a 2D platformer, and then got cut in half — “It was meant to be isometric, became 2D, and still had to be cut in half.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -3345,7 +2855,7 @@
         "tight_arcade_feel",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por atmosfera envolvente, ação arcade afiada, versão memorável.",
+      "why_play_pt": "Antes de virar 'Stinger' nos EUA, TwinBee já era uma sequência feita para ser jogada a três — “Um TwinBee que nasceu no disco, cresceu no cartucho e ainda guarda o mistério do próprio...",
       "why_play_en": "Before it became 'Stinger' in the US, TwinBee was already a sequel built for three players — “A TwinBee born on disk, grown on cartridge, still guarding the mystery of its own name.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
@@ -3369,7 +2879,7 @@
         "tight_arcade_feel",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, ação arcade afiada, versão memorável.",
+      "why_play_pt": "Um shooter de Bionicle que virou run 'n' gun de Game Boy Advance — “Na tela do Game Boy Advance, os Toa Inika deixaram de ser shooters em terceira pessoa para virar um run 'n' gun de...",
       "why_play_en": "A Bionicle shooter that became a Game Boy Advance run 'n' gun — “On the Game Boy Advance screen, the Toa Inika stopped being third-person shooters and became a fast-paced run 'n' gun.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
@@ -3398,31 +2908,6 @@
       "why_play_en": "Konami dresses the Dark Knight as a brawler on the NES — with a soundtrack from the Mega Man 2 crowd — “Batman throws hands, with a score from a Mega Man 2 veteran.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
-    },
-    {
-      "game_id": "gb_pokemon_silver_version",
-      "title": "Pokemon - Silver Version",
-      "platform": "gb",
-      "year": 2000,
-      "gem_score": 57,
-      "confidence": "medium",
-      "categories": [
-        "community_discoveries"
-      ],
-      "popularity_signal": 16.0,
-      "positive_evidence": 31.6,
-      "obscurity_signal": 87.0,
-      "positive_voices": 1,
-      "qualities": [
-        "great_soundtrack",
-        "challenging_combat",
-        "excellent_coop",
-        "standout_port"
-      ],
-      "why_play_pt": "Joia pouco óbvia de GB elogiada por trilha marcante, combate desafiador, excelente cooperativo.",
-      "why_play_en": "Overlooked GB gem praised for great soundtrack, challenging combat, excellent co-op.",
-      "evidence_pt": "1 relato detalhado da comunidade",
-      "evidence_en": "1 detailed player voice"
     },
     {
       "game_id": "nes_friday_the_13th",
@@ -3478,7 +2963,8 @@
       "gem_score": 56,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 34.9,
@@ -3512,8 +2998,8 @@
         "cult_classic",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por clássico cult, versão memorável.",
-      "why_play_en": "Overlooked GBA gem praised for cult classic, standout edition.",
+      "why_play_pt": "Dois jogos, um mesmo nome: o caça portátil que emprestou só o enredo da série Airforce Delta — “Mesmo nome, enredo emprestado e outra máquina: o Airforce Delta Storm portátil é um caso...",
+      "why_play_en": "Two games, one name: the handheld fighter that borrowed only the Airforce Delta story — “Same name, borrowed plot, different machine: the handheld Airforce Delta Storm is a case apart...",
       "evidence_pt": "1 relato detalhado da comunidade · citado como pérola",
       "evidence_en": "1 detailed player voice · nominated as gem"
     },
@@ -3609,7 +3095,7 @@
         "cult_classic",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por clássico cult, versão memorável.",
+      "why_play_pt": "Do telhado de Nova York às armadilhas da Mundo Assassino: o Homem-Aranha convoca os X-Men para uma vingança de Arcade — “Cinco heróis, cinco estilos de luta e uma arena mortal que...",
       "why_play_en": "From a New York rooftop to Murderworld traps: Spider-Man recruits the X-Men for Arcade's revenge — “Five heroes, five fighting styles, and a deadly arena that tests every one of them.”",
       "evidence_pt": "1 relato detalhado da comunidade · citado como pérola",
       "evidence_en": "1 detailed player voice · nominated as gem"
@@ -3622,7 +3108,8 @@
       "gem_score": 55,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 32.6,
@@ -3632,7 +3119,7 @@
         "great_soundtrack",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GB elogiada por trilha marcante, versão memorável.",
+      "why_play_pt": "Um RPG de bolso que nasceu como spin-off e acabou sendo o primeiro Final Fantasy a chegar à Europa — “Simplificado de propósito, Mystic Quest foi a porta de entrada que Final Fantasy...",
       "why_play_en": "A pocket RPG born as a spin-off that became the first Final Fantasy to reach Europe — “Simplified on purpose, Mystic Quest was the doorway Final Fantasy opened to Europe.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
@@ -3655,7 +3142,7 @@
         "beautiful_pixel_art",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por pixel art primorosa, versão memorável.",
+      "why_play_pt": "Pocahontas no Mega Drive: a aventura da Disney que chegou às telas antes do próprio filme sair de cartaz no mundo todo — “Um platformer da Disney que quase ganhou uma versão para o...",
       "why_play_en": "Pocahontas on Mega Drive: a Disney platformer that reached consoles within a year of its film — “A Disney platformer that nearly got a Super Nintendo version.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
@@ -3668,7 +3155,8 @@
       "gem_score": 55,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 32.1,
@@ -3796,8 +3284,8 @@
         "challenging_combat",
         "tight_arcade_feel"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, combate desafiador, ação arcade afiada.",
-      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, challenging combat, tight arcade feel.",
+      "why_play_pt": "O guerreiro de metal da Compile: um shmup que trocou o espaço sideral pelo Japão feudal (e ganhou trilha de speed metal) — “Era para ser Aleste 2, mas virou um guerreiro de metal com...",
+      "why_play_en": "Compile's metal warrior: a shmup that traded deep space for feudal Japan (and picked up a speed metal soundtrack) — “It was supposed to be Aleste 2, but it became a metal warrior with...",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
     },
@@ -3835,7 +3323,8 @@
       "confidence": "medium",
       "categories": [
         "community_discoveries",
-        "forgotten_and_curious"
+        "forgotten_and_curious",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 30.4,
@@ -3965,7 +3454,7 @@
         "beautiful_pixel_art",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por trilha marcante, pixel art primorosa, versão memorável.",
+      "why_play_pt": "Um RPG tático da Capcom que trocou o encontro aleatório genérico por generais recrutáveis — “No NES, o general que você derrotou hoje pode estar na sua equipe amanhã, desde que você...",
       "why_play_en": "A Capcom tactical RPG that swapped generic random battles for recruitable generals — “On the NES, the general you defeated today may be on your team tomorrow, if you pay the bribe.”",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
@@ -4010,7 +3499,7 @@
         "cult_classic"
       ],
       "why_play_pt": "Wolverine, Noturno e Homem de Gelo cruzam as fases laterais do GBA para cobrir a lacuna entre dois filmes",
-      "why_play_en": "Overlooked GBA gem praised for cult classic.",
+      "why_play_en": "Wolverine, Nightcrawler and Iceman cross GBA side-scrolling stages to fill the gap between two films — “Between two films, one handheld and three mutants: the game that tried to...",
       "evidence_pt": "1 relato detalhado da comunidade · citado como pérola",
       "evidence_en": "1 detailed player voice · nominated as gem"
     },
@@ -4022,7 +3511,8 @@
       "gem_score": 53,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 29.5,
@@ -4045,7 +3535,8 @@
       "gem_score": 53,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 28.8,
@@ -4068,7 +3559,8 @@
       "gem_score": 53,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 28.8,
@@ -4101,8 +3593,8 @@
         "great_soundtrack",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por trilha marcante, versão memorável.",
-      "why_play_en": "Overlooked NES gem praised for great soundtrack, standout edition.",
+      "why_play_pt": "Terroristas, reféns e seis comandos: o NES que transformou uma embaixada em Paris num tabuleiro de tensão — “Seis homens, uma embaixada tomada e reféns à espera: o NES também tinha...",
+      "why_play_en": "Terrorists, hostages and six commandos: the NES game that turned a Paris embassy into a tense tactical puzzle — “Six men, a seized embassy and hostages waiting: the NES had room for...",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -4114,7 +3606,8 @@
       "gem_score": 53,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 28.4,
@@ -4137,7 +3630,8 @@
       "gem_score": 53,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 0.0,
       "positive_evidence": 29.3,
@@ -4160,7 +3654,8 @@
       "gem_score": 53,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 3.0,
       "positive_evidence": 28.4,
@@ -4194,7 +3689,7 @@
         "beautiful_pixel_art"
       ],
       "why_play_pt": "Um parasita alienígena, uma caçadora de recompensas e um corpo que vai sendo tomado: o estranho RPG de ação que o GBA recebeu em 2006",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, beautiful pixel art.",
+      "why_play_en": "A parasite that takes over the body of its own hero: the odd action-adventure that reached the GBA in 2006 — “A huntress born infected and an arsenal that plays like...",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -4262,8 +3757,8 @@
         "compelling_story",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por história cativante, versão memorável.",
-      "why_play_en": "Overlooked NES gem praised for compelling story, standout edition.",
+      "why_play_pt": "Wizardry - Knight of Diamonds: o segundo cenário chega ao NES com masmorras em primeira pessoa — “Masmorras escuras, grupos de aventureiros e um console que aprendeu a falar a língua...",
+      "why_play_en": "Wizardry - Knight of Diamonds: the second scenario reaches the NES with first-person dungeons — “Dark dungeons, adventuring parties, and a console learning to speak the language of the...",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -4299,7 +3794,8 @@
       "gem_score": 53,
       "confidence": "medium",
       "categories": [
-        "community_discoveries"
+        "community_discoveries",
+        "forgotten_masterpiece"
       ],
       "popularity_signal": 16.0,
       "positive_evidence": 29.1,
@@ -4404,8 +3900,8 @@
         "great_soundtrack",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, versão memorável.",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, standout edition.",
+      "why_play_pt": "Um agente 007 em miniatura: a versão portátil de Everything or Nothing levou Bond ao Game Boy Advance — “Bond no bolso: a missão de Everything or Nothing ganhou a tela pequena do Game...",
+      "why_play_en": "A pocket-sized 007: the Game Boy Advance version brought Everything or Nothing's Bond to the handheld — “Bond in your pocket: the Everything or Nothing mission took over the Game Boy...",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -4427,8 +3923,8 @@
         "great_soundtrack",
         "brazilian_nostalgia"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, memória brasileira.",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack, brazilian nostalgia.",
+      "why_play_pt": "Duas barras de vida e um cartucho preto: o arcade que invadiu o Super Nintendo — “Duas barras de vida, um monge tibetano e um velociraptor: o torneio da Ultratech chegou ao Super...",
+      "why_play_en": "Two life bars and a black cartridge: the arcade hit that landed on the Super Nintendo — “Two life bars, a Tibetan monk and a velociraptor: Ultratech's tournament came to the Super...",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -4451,8 +3947,8 @@
         "great_soundtrack",
         "challenging_combat"
       ],
-      "why_play_pt": "Mickey tem uma viagem no tempo pela própria história nos desenhos animados clássicos — “\"Mickey volta no tempo para os próprios cartoons, e o resultado é mágico.\"”",
-      "why_play_en": "Mickey takes a trip back in time through his own classic cartoons — “\"Mickey goes back to his own cartoons, and the result is magical.\"”",
+      "why_play_pt": "Mickey tem uma viagem no tempo pela própria história nos desenhos animados clássicos — “Mickey volta no tempo para os próprios cartoons, e o resultado é mágico.”",
+      "why_play_en": "Mickey takes a trip back in time through his own classic cartoons — “Mickey goes back to his own cartoons, and the result is magical.”",
       "evidence_pt": "2 vozes independentes · segredos documentados",
       "evidence_en": "2 independent voices · documented secrets"
     },
@@ -4474,7 +3970,7 @@
         "great_soundtrack",
         "challenging_combat"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, combate desafiador.",
+      "why_play_pt": "Zero acorda em 2002 e transforma o Game Boy Advance em um campo de batalha de ação frenética — “Zero desperta em um mundo onde robôs são caçados, e a resistência começa com um único...",
       "why_play_en": "Zero wakes up in 2002 and turns the Game Boy Advance into a frantic action battlefield — “Zero wakes in a world where robots are hunted, and the resistance begins with one hero.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
@@ -4499,6 +3995,31 @@
       ],
       "why_play_pt": "Os irmãos Lee voltam para o NES: a vingança de Marian chega ao console da Nintendo — “Dois irmãos, uma gangue e uma vingança: o NES recebeu um Double Dragon II só seu.”",
       "why_play_en": "The Lee brothers hit the NES: Marian's revenge arrives on Nintendo's 8-bit console — “Two brothers, one gang, and a revenge mission: the NES got a Double Dragon II all its own.”",
+      "evidence_pt": "2 vozes independentes",
+      "evidence_en": "2 independent voices"
+    },
+    {
+      "game_id": "gg_streets_of_rage",
+      "title": "Streets of Rage",
+      "platform": "gg",
+      "year": 1992,
+      "gem_score": 52,
+      "confidence": "medium",
+      "categories": [
+        "community_discoveries",
+        "forgotten_masterpiece"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 28.4,
+      "obscurity_signal": 87.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "excellent_coop",
+        "standout_port"
+      ],
+      "why_play_pt": "Os punhos do Mega Drive cabem no bolso: Streets of Rage ganha versão Game Gear — “Ex-policiais, um sindicato do crime e uma trilha techno — agora no bolso.”",
+      "why_play_en": "Mega Drive fists in your pocket: Streets of Rage hits the Game Gear — “Ex-cops, a crime syndicate, and a techno soundtrack — now in your pocket.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -4543,8 +4064,8 @@
         "excellent_coop",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por excelente cooperativo, versão memorável.",
-      "why_play_en": "Overlooked NES gem praised for excellent co-op, standout edition.",
+      "why_play_pt": "Uma pirâmide isométrica, saltos frenéticos e raciocínio rápido trazidos direto dos fliperamas para os 8-bits.",
+      "why_play_en": "An isometric pyramid, bouncing hazards, and deceptively tense arcade puzzle flow brought straight to the 8-bit living room.",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
     },
@@ -4567,8 +4088,8 @@
         "challenging_combat",
         "tight_arcade_feel"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por combate desafiador, ação arcade afiada.",
-      "why_play_en": "Overlooked NES gem praised for challenging combat, tight arcade feel.",
+      "why_play_pt": "Star Soldier: a nave Caesar, os Starbrains e a 'zona de armadilha' que faz o jogador se esconder sob a estação espacial — “Um shooter que se esconde debaixo da estação espacial, mas...",
+      "why_play_en": "Star Soldier: the Caesar starship, the Starbrains, and the 'trap zone' that lets you hide under the space station — “A shooter that hides beneath the space station, but not without...",
       "evidence_pt": "1 relato detalhado da comunidade · segredos documentados",
       "evidence_en": "1 detailed player voice · documented secrets"
     },
@@ -4679,8 +4200,8 @@
       "qualities": [
         "tight_arcade_feel"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por ação arcade afiada.",
-      "why_play_en": "Overlooked NES gem praised for tight arcade feel.",
+      "why_play_pt": "Queimada ao redor do mundo com arremessos especiais e o humor inconfundível da série Kunio-kun da Technōs Japan.",
+      "why_play_en": "Globetrotting arcade dodgeball packed with super-shot curveballs and Technōs Japan's unmistakable Kunio-kun slapstick energy.",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -4863,8 +4384,8 @@
       "qualities": [
         "great_soundtrack"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante.",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack.",
+      "why_play_pt": "Arremesse os próprios braços como bumerangues num dos plataformas mais criativos do SNES, embalado pela trilha lendária de Tim Follin.",
+      "why_play_en": "Detach your own limbs as boomerangs in one of the SNES's most inventive platformers, backed by Tim Follin's legendary soundtrack.",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -5395,7 +4916,7 @@
         "brazilian_nostalgia",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, atmosfera envolvente, memória brasileira.",
+      "why_play_pt": "Antes de virar ícone de neon, ESWAT já era um policial ciborgue pronto para o combate no Mega Drive — “Um policial ciborgue, uma cidade de neon e o Mega Drive mostrando o que sabia...",
       "why_play_en": "Before becoming a neon icon, ESWAT was already a cyborg cop ready for combat on the Mega Drive — “A cyborg cop, a neon city and the Mega Drive showing what it could do in 1990.”",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
@@ -5493,7 +5014,7 @@
         "standout_port"
       ],
       "why_play_pt": "Um menino de fita vermelha, um circo sequestrado e uma irmã em apuros: o que se esconde por trás do Circus Caper",
-      "why_play_en": "Overlooked NES gem praised for great soundtrack, compelling story, standout edition.",
+      "why_play_en": "A boy, a kidnapped sister and a circus that's not what it seems: the story behind Circus Caper — “A Japanese game about a boy raised in the jungle became, on the other side of the...",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -5517,7 +5038,7 @@
         "standout_port"
       ],
       "why_play_pt": "Um crocodilo 3D ganha uma versão 2D de bolso no Game Boy Color — “De uma recusa da Nintendo nasceu um crocodilo que salvaria os Gobbos em três dimensões e, depois, na palma da mão.”",
-      "why_play_en": "Overlooked GB gem praised for great soundtrack, hardware achievement, standout edition.",
+      "why_play_en": "A crocodile goes 3D on consoles, then pocket-sized 2D on the Game Boy Color — “From a Nintendo rejection came a crocodile who would rescue the Gobbos in three dimensions and, later...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -5565,7 +5086,7 @@
         "standout_port"
       ],
       "why_play_pt": "Mísseis caindo do céu em um Game Boy: a defesa de cidades que atravessou a Guerra Fria — “Seis cidades, três bases e uma mira: a Guerra Fria cabia num fliperama.”",
-      "why_play_en": "Overlooked GB gem praised for great soundtrack, strong atmosphere, standout edition.",
+      "why_play_en": "Missiles falling from the sky on a Game Boy: the city-defense classic that survived the Cold War — “Six cities, three bases, and one crosshair: the Cold War fit inside an arcade...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -5612,8 +5133,8 @@
         "excellent_coop",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, excelente cooperativo, versão memorável.",
-      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, excellent co-op, standout edition.",
+      "why_play_pt": "Dois pistoleiros, quatro chefes e um Velho Oeste remontado do zero no Mega Drive — “Sunset Riders no Mega Drive: menos fiel ao arcade, mas com mira travada e duelo versus que ninguém...",
+      "why_play_en": "Two gunslingers, four bosses and an Old West rebuilt from scratch on the Mega Drive — “Sunset Riders on Mega Drive: less faithful to the arcade, but with aim-lock and a versus duel...",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -5757,7 +5278,7 @@
         "standout_port"
       ],
       "why_play_pt": "Um golfe sem humanos: o robô Eagle é banido dos torneios e decide provar o seu valor — “Num futuro onde robôs jogam melhor golfe que humanos, quem decide quem é melhor é o jogador.”",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack, hardware achievement, standout edition.",
+      "why_play_en": "A golf game without human players: Eagle, a banned robot, sets out to prove he's the best — “In a future where robots play better golf than humans, the player decides who's really the...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -5828,8 +5349,8 @@
         "unusual_hardware_achievement",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, feito técnico, versão memorável.",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack, hardware achievement, standout edition.",
+      "why_play_pt": "Um herói alado, saltos ninja e um mundo inspirado na mitologia hindu: o Skyblazer chega ao SNES — “Um herói com nome emprestado da mitologia hindu, oito magias e saltos ágeis para...",
+      "why_play_en": "A winged hero, ninja-style leaps, and a Hindu-mythology world arrive on the SNES — “A hero with a name borrowed from Hindu mythology, eight spells, and agile leaps to rescue a...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -5852,7 +5373,7 @@
         "unusual_hardware_achievement",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por excelente cooperativo, feito técnico, versão memorável.",
+      "why_play_pt": "Um tanque flutuante, uma malha de neon e um clássico de rede que virou cartucho de SNES — “Um tanque flutuante, uma malha de neon e a prova de que o SNES podia desenhar polígonos sem...",
       "why_play_en": "A hover-tank, a neon grid, and a networked Mac hit that became an SNES cartridge — “A hover-tank, a neon mesh, and proof the SNES could draw polygons with no extra help.”",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
@@ -5877,7 +5398,7 @@
         "standout_port"
       ],
       "why_play_pt": "Mach 5 na pista e Speed a pé: o híbrido de corrida e pancadaria que colocou o anime na tela do Super Nintendo — “Ao volante do Mach 5 na pista, a pé na briga entre uma corrida e outra.”",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack, hardware achievement, standout edition.",
+      "why_play_en": "Mach 5 on the track, Speed on foot: the racing-and-brawling hybrid that put the anime on the Super Nintendo — “Behind the wheel of the Mach 5 on the track, on foot in the brawl between...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -5972,7 +5493,7 @@
         "excellent_coop",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, excelente cooperativo, versão memorável.",
+      "why_play_pt": "Um fliperama que cabia na sala: como Total Carnage transformou a guerra fictícia de Kookistan em tiroteio de dois controles — “Dois controles, uma guerra fictícia e um bug que deu o...",
       "why_play_en": "A Two-Stick Arcade War Squeezed Onto Four Buttons: How Total Carnage Survived the SNES — “Two sticks, a fictional war, and a bug that gave you the good ending with the bad text.”",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
@@ -5996,7 +5517,7 @@
         "excellent_coop",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GG elogiada por trilha marcante, excelente cooperativo, versão memorável.",
+      "why_play_pt": "Batman Forever no Game Gear: o Homem-Morcego em versão de bolso, com sprites digitalizados e briga de rua — “Gráficos virtualmente idênticos aos do Genesis e do Super NES.",
       "why_play_en": "Batman Forever on Game Gear: The Dark Knight in your pocket, with digitized sprites and street brawling — “Graphics virtually identical to Genesis and Super NES. Controls, not so much.”",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
@@ -6136,8 +5657,8 @@
         "tight_arcade_feel",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SMS elogiada por ação arcade afiada, versão memorável.",
-      "why_play_en": "Overlooked SMS gem praised for tight arcade feel, standout edition.",
+      "why_play_pt": "Um macaco nas nuvens: a fuga de Sun Wukong que a Taito levou ao Master System — “Um macaco que voa numa nuvem e atira bolas de energia: o Rei Macaco dos fliperamas chegou ao Master...",
+      "why_play_en": "A monkey on a cloud: the Journey to the West hero Taito sent to the Master System — “A monkey riding a cloud and firing energy balls: the arcade's Monkey King landed on the Master...",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -6183,7 +5704,7 @@
         "standout_port"
       ],
       "why_play_pt": "Um agente cibernético, um laboratório fora de controle e um shooter em primeira pessoa que chegou ao Mega Drive antes do tempo",
-      "why_play_en": "Overlooked SEGA gem praised for strong atmosphere, standout edition.",
+      "why_play_en": "A cyber-agent, a lab out of control, and a first-person shooter that reached the Mega Drive ahead of its time — “Before Doom, a cyber-agent was already walking corridors in first...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -6343,8 +5864,8 @@
         "strong_atmosphere",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GB elogiada por atmosfera envolvente, versão memorável.",
-      "why_play_en": "Overlooked GB gem praised for strong atmosphere, standout edition.",
+      "why_play_pt": "Antes de ser o pequeno vampiro de Konami na linha Castlevania, Kid Dracula foi um cult exclusivo do Famicom que ganhou versão portátil em 1993 — “O Drácula mais fofo que o Game Boy já...",
+      "why_play_en": "Before becoming Konami's cutest Castlevania spin-off, Kid Dracula started as a Japan-only Famicom cult hit that got a handheld reimagining in 1993 — “The cutest Dracula the Game Boy...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -6504,7 +6025,7 @@
         "great_soundtrack",
         "compelling_story"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por trilha marcante, história cativante.",
+      "why_play_pt": "Vegas Dream: uma roleta-russa de cassino com enredo, encontros aleatórios e um jogo de senha de 26 caracteres — “Um cassino de NES com memória de ruas, batedores de carteira e...",
       "why_play_en": "Vegas Dream: an NES casino game with a storyline, random encounters, and a 26-character password — “An NES casino with street memory, pickpockets, and marriages.”",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
@@ -6597,7 +6118,7 @@
         "unusual_hardware_achievement",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GG elogiada por trilha marcante, feito técnico, versão memorável.",
+      "why_play_pt": "Cinco heróis, um palácio de Jabba e a Estrela da Morte cabendo na tela minúscula do Game Gear — “Cinco heróis jogáveis e uma Leia que troca de roupa e de arma conforme a história...",
       "why_play_en": "Five heroes, Jabba's palace and the Death Star squeezed onto the Game Gear's tiny screen — “Five playable heroes and a Leia who changes clothes and weapons as the story unfolds.”",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
@@ -6646,7 +6167,7 @@
         "standout_port"
       ],
       "why_play_pt": "Piratas, portos em chamas e espadas no fim da vida do SNES — “Portos em chamas, brigas de taverna e espadas em várias direções: o fim do SNES ainda tinha fôlego de capa e espada.”",
-      "why_play_en": "Overlooked SNES gem praised for beautiful pixel art, strong atmosphere, standout edition.",
+      "why_play_en": "Burning ports, tavern brawls, and swordplay at the twilight of the SNES — “Burning ports, tavern brawls, and swords in every direction: the SNES's final years still had swashbuckling...",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -6717,8 +6238,8 @@
         "brazilian_nostalgia",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, memória brasileira, versão memorável.",
-      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, brazilian nostalgia, standout edition.",
+      "why_play_pt": "Quem quer ser milionário no Mega Drive? A Tec Toy levou o programa de auditório para a sala de estar. — “Quem sabe as respostas, sobe a escada.",
+      "why_play_en": "Who wants to be a millionaire on the Mega Drive? Tec Toy brought the studio game show into the living room. — “Know the answers, climb the ladder.",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -6788,8 +6309,8 @@
         "great_soundtrack",
         "cult_classic"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, clássico cult.",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, cult classic.",
+      "why_play_pt": "A garota que furou o Game Boy Advance: Drill Dozer e o motor escondido no cartucho — “Um motor dentro do cartucho e uma broca que gira nos dois sentidos: Jill transformou o GBA em...",
+      "why_play_en": "The Girl Who Drilled Through the Game Boy Advance: Drill Dozer and the Motor Inside the Cartridge — “A motor inside the cartridge and a drill that spins both ways: Jill turned the GBA...",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -6811,7 +6332,7 @@
         "cult_classic",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por clássico cult, versão memorável.",
+      "why_play_pt": "Um gato e rato perseguindo uma bomba de espadas: a estranha corrida isométrica da Kemco no SNES — “Um palhaço, um pavio aceso e uma princesa presa: a corrida isométrica da Kemco que...",
       "why_play_en": "A clown, a burning fuse and a spade bomb: Kemco's odd isometric chase on the SNES — “A clown, a burning fuse and a caged princess: Kemco's isometric chase that still divides opinion.”",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
@@ -6835,7 +6356,7 @@
         "standout_port"
       ],
       "why_play_pt": "Seis clássicos da Konami em um cartucho só, com o nome que ninguém esperava — “Seis arcades da Konami em um cartucho só, escondidos sob um nome que parece vindo de outro mundo.”",
-      "why_play_en": "Overlooked GBA gem praised for tight arcade feel, standout edition.",
+      "why_play_en": "Six Konami arcade classics on one cartridge, under a name nobody expected — “Six Konami arcade classics on one cartridge, hiding under a name that sounds like it came from another...",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -6881,7 +6402,7 @@
         "brazilian_nostalgia"
       ],
       "why_play_pt": "Lan, MegaMan e uma máfia digital chamada Gospel: a sequência que aprendeu a customizar tudo — “Em Battle Network 2, a vida não volta sozinha depois de cada luta — e isso muda tudo.”",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, brazilian nostalgia.",
+      "why_play_en": "Lan, MegaMan and a digital mob called Gospel: the sequel that learned to customize everything — “In Battle Network 2, health no longer comes back on its own after every fight — and...",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -6903,7 +6424,7 @@
         "great_soundtrack",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, versão memorável.",
+      "why_play_pt": "Um mascote dourado de estatueta do Oscar salta por sets de cinema mudo, terror, ficção científica e faroeste — “Uma estatueta dourada de Hollywood saindo do computador para o Super...",
       "why_play_en": "A golden Oscar statuette runs through silent-film, horror, sci-fi and Western movie sets — “A golden Hollywood statuette leaves the computer for the Super NES.”",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
@@ -6995,8 +6516,8 @@
         "great_soundtrack",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, versão memorável.",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, standout edition.",
+      "why_play_pt": "Um Puzzle Fighter com cara de rua: como a Capcom transformou um hit de arcade em desafio portátil no Game Boy Advance — “Um Puzzle Fighter que quer provar que o bolso também pode ter...",
+      "why_play_en": "A Puzzle Fighter with street attitude: how Capcom turned an arcade hit into a portable challenge on the Game Boy Advance — “A Puzzle Fighter that proves the pocket can have arcade...",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -7042,7 +6563,7 @@
         "standout_port"
       ],
       "why_play_pt": "Da quadra universitária americana para o Mode 7: o basquete de SNES que deu uma câmera nova ao esporte",
-      "why_play_en": "Overlooked SNES gem praised for hardware achievement, standout edition.",
+      "why_play_en": "From American college courts to Mode 7: the SNES basketball that gave the sport a new camera — “A camera behind the player, built with the SNES Mode 7, for a basketball game that had...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -7110,7 +6631,7 @@
         "great_soundtrack",
         "strong_atmosphere"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, atmosfera envolvente.",
+      "why_play_pt": "Quando um craque do beisebol empresta o nome e o rosto a um cartucho de Super Nintendo — “Um cartucho de 1994 que colocava o estádio real na tela, mesmo quando os jogadores não podiam...",
       "why_play_en": "When a baseball star lends his name and face to a Super Nintendo cartridge — “A 1994 cartridge that put real stadiums on screen, even when the players couldn't carry their real names.”",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
@@ -7251,7 +6772,7 @@
         "standout_port"
       ],
       "why_play_pt": "O NES que virou sinônimo de frustração: Dragon's Lair e o seu gameplay implacável — “'Progress is almost always rewarded by instant death' — Richard Leadbetter, Mean Machines”",
-      "why_play_en": "Overlooked NES gem praised for challenging combat, tight arcade feel, standout edition.",
+      "why_play_en": "The NES game that became synonymous with frustration: Dragon's Lair and its relentless gameplay — “'Progress is almost always rewarded by instant death' — Richard Leadbetter, Mean...",
       "evidence_pt": "acervo histórico & editorial · crítica 21/100 · segredos documentados",
       "evidence_en": "historical & editorial record · press 21/100 · documented secrets"
     },
@@ -7274,7 +6795,7 @@
         "brazilian_nostalgia"
       ],
       "why_play_pt": "A sequência que trocou o delírio arcade pelo asfalto com cara de simulação — sem largar o pé no acelerador — “Mais realista que o primeiro, mas ainda com a alma arcade de Top Gear.”",
-      "why_play_en": "Overlooked SNES gem praised for short & memorable, brazilian nostalgia.",
+      "why_play_en": "The sequel that swapped some arcade madness for a more grounded asphalt — without lifting its foot off the gas — “More realistic than the first, but still with the arcade soul of Top...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -7320,8 +6841,8 @@
         "unusual_hardware_achievement",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, feito técnico, versão memorável.",
-      "why_play_en": "Overlooked SNES gem praised for great soundtrack, hardware achievement, standout edition.",
+      "why_play_pt": "Uma barriga, uma pedra e uma esposa sequestrada: o herói da Core Design chega ao SNES — “Pedras, barrigadas e um tiranossauro com o nome de um cantor famoso: Chuck Rock chegou ao SNES...",
+      "why_play_en": "A belly, a rock, and a kidnapped wife: Core Design's caveman hero hits the SNES — “Rocks, belly bumps, and a T-Rex named after a famous singer: Chuck Rock arrived on the SNES with...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -7393,7 +6914,7 @@
         "brazilian_nostalgia"
       ],
       "why_play_pt": "O encore de Mario no GBA: a última cortina da série Advance sobe com e-Reader e vozes de Charles Martinet — “A cortina da série Advance cai com Mario, Luigi e um escâner de cartões.”",
-      "why_play_en": "Overlooked GBA gem praised for innovative level design, brazilian nostalgia.",
+      "why_play_en": "Mario's GBA encore: the Advance series takes its final bow with e-Reader tricks and Charles Martinet's voice — “The Advance series takes its final bow with Mario, Luigi, and a card...",
       "evidence_pt": "acervo histórico & editorial · segredos documentados",
       "evidence_en": "historical & editorial record · documented secrets"
     },
@@ -7530,7 +7051,7 @@
         "standout_port"
       ],
       "why_play_pt": "Pica-Pau perde as férias para o Zeca Urubu, e a Tec Toy transforma a bronca em aventura de Master System — “Pica-Pau tira férias, o Zeca Urubu aprontou, e agora é com o bico.”",
-      "why_play_en": "Overlooked SMS gem praised for brazilian nostalgia, standout edition.",
+      "why_play_en": "Woody loses his vacation to Buzz Buzzard, and Tec Toy turns the grudge into a Master System adventure — “Woody takes a vacation, Buzz Buzzard causes trouble, and now it's up to his...",
       "evidence_pt": "acervo histórico & editorial",
       "evidence_en": "historical & editorial record"
     },
@@ -7715,8 +7236,8 @@
         "strong_atmosphere",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, atmosfera envolvente, versão memorável.",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack, strong atmosphere, standout edition.",
+      "why_play_pt": "O Leitão que entra nos sonhos dos amigos para vencer o medo — e a França por trás da façanha — “Um Leitão assustado que vence monstros fazendo careta — e uma estranha aura de pesadelo...",
+      "why_play_en": "The Piglet who enters his friends' dreams to beat fear — and the French studio behind it — “A frightened little Piglet who beats monsters by pulling faces — and a strange nightmare...",
       "evidence_pt": "1 relato detalhado da comunidade · crítica 70/100",
       "evidence_en": "1 detailed player voice · press 70/100"
     },
@@ -7930,6 +7451,30 @@
       "evidence_en": "1 detailed player voice"
     },
     {
+      "game_id": "nes_donkey_kong",
+      "title": "Donkey Kong",
+      "platform": "nes",
+      "year": 1983,
+      "gem_score": 48,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries",
+        "forgotten_and_curious"
+      ],
+      "popularity_signal": 6.0,
+      "positive_evidence": 30.0,
+      "obscurity_signal": 97.0,
+      "positive_voices": 1,
+      "qualities": [
+        "excellent_coop",
+        "standout_port"
+      ],
+      "why_play_pt": "O gorila que salvou um estoque de gabinetes encalhados e deu à Nintendo seu primeiro herói — “Um carpinteiro, um gorila e um estoque encalhado: assim nasceu o herói que a Nintendo...",
+      "why_play_en": "The gorilla that rescued a pile of unsold cabinets and handed Nintendo its first hero — “A carpenter, a gorilla, and unsold stock: that is how the hero Nintendo would carry for decades...",
+      "evidence_pt": "1 relato detalhado da comunidade · segredos documentados",
+      "evidence_en": "1 detailed player voice · documented secrets"
+    },
+    {
       "game_id": "gba_dave_mirra_freestyle_bmx_2",
       "title": "Dave Mirra Freestyle BMX 2",
       "platform": "gba",
@@ -8088,8 +7633,8 @@
         "tight_arcade_feel",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, ação arcade afiada, versão memorável.",
-      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, tight arcade feel, standout edition.",
+      "why_play_pt": "Phelios: o shoot'em up da Namco que chegou ao Mega Drive dois anos depois de ficar restrito aos arcades japoneses — “Um shoot'em up de salão que atravessou o oceano e os anos para...",
+      "why_play_en": "Phelios: the Namco shoot'em up that reached the Mega Drive two years after staying confined to Japanese arcades — “An arcade shoot'em up that crossed the ocean and the years to become...",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
     },
@@ -8160,7 +7705,7 @@
         "challenging_combat",
         "excellent_coop"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, combate desafiador, excelente cooperativo.",
+      "why_play_pt": "Zombies: quando a Konami precisou trocar o nome e a motosserra virou machado — “Quando a censura europeia pediu menos sangue, a Konami respondeu com gosma roxa e lenhadores com...",
       "why_play_en": "Zombies: when Konami had to shorten the title and chainsaws became axes — “When European censors asked for less blood, Konami answered with purple ooze and axe-wielding lumberjacks.”",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
@@ -8230,7 +7775,7 @@
         "standout_port"
       ],
       "why_play_pt": "Galaxy Force: a nave TRY-Z contra o Quarto Império, num shooter sobre trilhos que nasceu nos fliperamas e chegou ao Master System",
-      "why_play_en": "Overlooked SMS gem praised for compelling story, standout edition.",
+      "why_play_en": "Galaxy Force: the TRY-Z against the Fourth Empire, a rail shooter born in arcades that came to the Master System — “Rails, lasers and a starship called the TRY-Z: Sega brought the...",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
     },
@@ -8369,7 +7914,7 @@
         "brazilian_nostalgia",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, memória brasileira, versão memorável.",
+      "why_play_pt": "O herói da Taito que troca os socos de rua por um medidor de força — e um soco que quase fura a tela — “Mesmo herói, outro jogo: a versão de Super Nintendo reinventou a jogabilidade do...",
       "why_play_en": "Taito's hero trades arcade swagger for a very different SNES brawl — “Same hero, different game: the Super Nintendo version reinvented the arcade's gameplay.”",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
@@ -8444,7 +7989,7 @@
         "great_soundtrack",
         "brazilian_nostalgia"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, memória brasileira.",
+      "why_play_pt": "O último round da trilogia: robôs, cérebro em cápsula e finais que mudam conforme seu desempenho — “Cada herói agora corre, rola e luta contra robôs de um vilão que virou cérebro numa...",
       "why_play_en": "The final round of the trilogy: robots, a brain in a jar, and endings that react to how you play — “Every hero can now run and roll, and the boss turned out to be a brain in a capsule.”",
       "evidence_pt": "1 relato detalhado da comunidade · segredos documentados",
       "evidence_en": "1 detailed player voice · documented secrets"
@@ -8975,8 +8520,8 @@
       "qualities": [
         "great_soundtrack"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por trilha marcante.",
-      "why_play_en": "Overlooked NES gem praised for great soundtrack.",
+      "why_play_pt": "Como uma equipe de RPG criou um dos primeiros jogos de corrida em 3D do NES — “Com a sensação de velocidade do NES e uns óculos de papel colorido, a Square mostrou que o console podia...",
+      "why_play_en": "How an RPG studio built one of the NES's first 3D racers with paper glasses — “With the NES's sense of speed and some colored paper glasses, Square showed the console could take a deep...",
       "evidence_pt": "2 vozes independentes · segredos documentados",
       "evidence_en": "2 independent voices · documented secrets"
     },
@@ -8998,7 +8543,7 @@
         "strong_atmosphere"
       ],
       "why_play_pt": "Uma aventura de terror sem uma única nota musical: o point-and-click que atravessou décadas e plataformas — “Sem uma única nota musical, Uninvited faz o medo nascer na sua cabeça.”",
-      "why_play_en": "Overlooked NES gem praised for strong atmosphere.",
+      "why_play_en": "A horror adventure with not a single note of music: the point-and-click that crossed decades and platforms — “Without a single musical note, Uninvited lets the fear be born in your...",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -9039,7 +8584,7 @@
       "obscurity_signal": 98.0,
       "positive_voices": 2,
       "qualities": [],
-      "why_play_pt": "Comunidade (2 vozes · EN): relatos positivos recomendam conhecer este título.",
+      "why_play_pt": "Kendo Rage: a espada de bambu encantada que desafiou a América do Norte em 1993 — “Uma espada de bambu encantada, uma estudante a caminho da escola e monstros que não respeitam o...",
       "why_play_en": "Kendo Rage: the enchanted bamboo sword that took on North America in 1993 — “An enchanted bamboo sword, a student on her way to school, and monsters who don't respect the timetable.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
@@ -9127,7 +8672,7 @@
         "tight_arcade_feel",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de NES elogiada por ação arcade afiada, versão memorável.",
+      "why_play_pt": "Do mangá japonês ao gramado europeu: a estranha metamorfose de Captain Tsubasa no NES — “Quem esperava controlar cada chute acabava escolhendo ações em um menu cronometrado, e...",
       "why_play_en": "From Japanese manga to European pitch: the strange metamorphosis of Captain Tsubasa on the NES",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
@@ -9219,8 +8764,8 @@
         "great_soundtrack",
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de SMS elogiada por trilha marcante, versão memorável.",
-      "why_play_en": "Overlooked SMS gem praised for great soundtrack, standout edition.",
+      "why_play_pt": "Um clássico das arcades que chegou ao Master System em múltiplas versões — “Quatro títulos OutRun no Master System, numa era em que o console não replicava o escalonamento de sprites...",
+      "why_play_en": "An arcade racer that arrived on the Master System in multiple versions — “Four OutRun titles on the Master System, in an era when the console could not replicate the arcade's sprite...",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
     },
@@ -9420,8 +8965,8 @@
       "qualities": [
         "standout_port"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por versão memorável.",
-      "why_play_en": "Overlooked GBA gem praised for standout edition.",
+      "why_play_pt": "Caminhões, estradas vazias e um mundo aberto que nasceu no Xbox e chegou ao Game Boy Advance — “Quilômetros de estrada, cargas para entregar e um condado inteiro para descobrir ao...",
+      "why_play_en": "Trucks, empty highways, and an open world that began on Xbox and reached the Game Boy Advance — “Miles of highway, cargo to deliver, and an entire county to discover behind the wheel...",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
     },
@@ -9486,7 +9031,7 @@
       "qualities": [
         "great_soundtrack"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante.",
+      "why_play_pt": "Cinco fliperamas clássicos cabem no bolso: o Namco Museum da Mass Media chegou ao Game Boy Advance em 2001 — “Fliperama no bolso: Pac-Man, Galaga e Dig Dug, prontos para qualquer...",
       "why_play_en": "Five arcade classics in your pocket: Mass Media's Namco Museum hit the Game Boy Advance in 2001 — “Arcade in your pocket: Pac-Man, Galaga and Dig Dug, ready for any trip.”",
       "evidence_pt": "2 vozes independentes",
       "evidence_en": "2 independent voices"
@@ -9553,7 +9098,7 @@
       "qualities": [
         "great_soundtrack"
       ],
-      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante.",
+      "why_play_pt": "Um selo com capa de super-herói atravessa navios piratas no Mega Drive europeu — “Uma foca de capa, navios piratas e um sequestro para resgatar: o Mega Drive europeu ganhou um herói...",
       "why_play_en": "A caped seal sails through pirate ships on the European Mega Drive — “A caped seal, pirate ships, and a kidnapping to undo: the European Mega Drive gained an unlikely hero.”",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
@@ -10001,8 +9546,8 @@
       "qualities": [
         "challenging_combat"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por combate desafiador.",
-      "why_play_en": "Overlooked GBA gem praised for challenging combat.",
+      "why_play_pt": "Papai Noel em fuga: o jogo de plataforma de 2006 que acompanha a franquia The Santa Clause no Game Boy Advance — “Quando o Papai Noel tem que cumprir uma cláusula contratual, até o...",
+      "why_play_en": "Santa on the run: the 2006 platformer that carries The Santa Clause franchise onto the Game Boy Advance — “When Santa has to honor a contract clause, even the Game Boy Advance joins...",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
     },
@@ -10382,8 +9927,8 @@
       "qualities": [
         "great_soundtrack"
       ],
-      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante.",
-      "why_play_en": "Overlooked GBA gem praised for great soundtrack.",
+      "why_play_pt": "Kelly Slater embarca no Game Boy Advance e leva o surfe portátil para o mapa da Activision — “Quando o surfe encontrou o portátil, o desafio era caber a onda perfeita na tela de um...",
+      "why_play_en": "Kelly Slater takes his surfboard to the Game Boy Advance in Activision's 2002 portable outing — “When surfing met the handheld, the challenge was fitting the perfect wave onto a Game...",
       "evidence_pt": "1 relato detalhado da comunidade",
       "evidence_en": "1 detailed player voice"
     },
@@ -10523,6 +10068,208 @@
       "evidence_en": "1 detailed player voice"
     },
     {
+      "game_id": "gb_double_dragon",
+      "title": "Double Dragon",
+      "platform": "gb",
+      "year": 1990,
+      "gem_score": 41,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 21.0,
+      "obscurity_signal": 87.0,
+      "positive_voices": 1,
+      "qualities": [
+        "excellent_coop",
+        "standout_port"
+      ],
+      "why_play_pt": "Billy Lee cabe no bolso: a pancadaria das ruas ganha uma tela de quatro tons de verde — “No arcade, os irmãos lutavam lado a lado; no Game Boy, o cabo link os põe frente a frente.”",
+      "why_play_en": "Billy Lee Goes Pocket-Sized: Street Brawling in Four Shades of Green — “In the arcade the brothers fought side by side; on Game Boy, the Link Cable sets them face to face.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
+      "game_id": "gba_castlevania_cotm",
+      "title": "Castlevania: Circle of the Moon",
+      "platform": "gba",
+      "year": 2001,
+      "gem_score": 41,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 17.6,
+      "obscurity_signal": 82.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "innovative_level_design",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "O Drácula que chegou de lançamento no GBA: Nathan Graves e o sistema de cartas que misturava magias — “Um castelo de Drácula inteiro no bolso, no dia do lançamento do portátil.”",
+      "why_play_en": "Dracula's Launch-Day Castle on the GBA: Nathan Graves and the Mix-and-Match Magic Cards — “An entire Dracula castle in your pocket, on the handheld's launch day.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
+      "game_id": "gba_final_fantasy_iv_advance",
+      "title": "Final Fantasy IV Advance",
+      "platform": "gba",
+      "year": 2005,
+      "gem_score": 41,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 23.3,
+      "obscurity_signal": 82.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat"
+      ],
+      "why_play_pt": "O clássico do Super Nintendo que coube no bolso: Cecil, o Cavaleiro Negro, chega ao Game Boy Advance — “Um cavaleiro negro, um mago e o fim do mundo no bolso.”",
+      "why_play_en": "The Super Nintendo classic that fit in your pocket: Cecil the Dark Knight arrives on Game Boy Advance — “A dark knight, a mage and the end of the world, all in your pocket.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
+      "game_id": "nes_castlevania_ii_simon_s_quest",
+      "title": "Castlevania II - Simon's Quest",
+      "platform": "nes",
+      "year": 1988,
+      "gem_score": 41,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 30.0,
+      "positive_evidence": 22.3,
+      "obscurity_signal": 73.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "strong_atmosphere",
+        "innovative_level_design"
+      ],
+      "why_play_pt": "O dia em que Simon Belmont largou a fase reta e ganhou um mapa inteiro para se perder — “A sequência que trocou a fórmula por um mapa e acabou ajudando a abrir caminho para o...",
+      "why_play_en": "The day Simon Belmont left the straight-line stages behind and got a whole map to get lost in — “The sequel that swapped the formula for a map and helped pave the way for the...",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
+      "game_id": "nes_dragon_warrior_ii",
+      "title": "Dragon Warrior II",
+      "platform": "nes",
+      "year": 1990,
+      "gem_score": 40,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 15.0,
+      "positive_evidence": 24.0,
+      "obscurity_signal": 88.0,
+      "positive_voices": 2,
+      "qualities": [
+        "beautiful_pixel_art"
+      ],
+      "why_play_pt": "Três heróis, um navio e uma dificuldade que virou lenda — “Começa com um herói só e termina com um mundo inteiro para atravessar.”",
+      "why_play_en": "Three heroes, one ship, and a difficulty that became legend — “It starts with a lone hero and ends with a whole world to cross.”",
+      "evidence_pt": "2 vozes independentes",
+      "evidence_en": "2 independent voices"
+    },
+    {
+      "game_id": "nes_the_flintstones_the_surprise_at_dinosaur_p",
+      "title": "The Flintstones - The Surprise at Dinosaur Peak!",
+      "platform": "nes",
+      "year": 1994,
+      "gem_score": 40,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 23.0,
+      "obscurity_signal": 87.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Dino, Hoppy e uma escalada vertical rumo ao topo do Dinosaur Peak — “Aqui, cada passo para cima é uma aposta contra o vazio.”",
+      "why_play_en": "Up the mountain: Dinosaur Peak is one long, dizzying climb — “Here, every step upward is a bet against the void.”",
+      "evidence_pt": "2 vozes independentes",
+      "evidence_en": "2 independent voices"
+    },
+    {
+      "game_id": "snes_final_fantasy_5",
+      "title": "FINAL FANTASY 5",
+      "platform": "snes",
+      "year": 0,
+      "gem_score": 40,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 25.6,
+      "obscurity_signal": 82.0,
+      "positive_voices": 2,
+      "qualities": [
+        "unusual_hardware_achievement"
+      ],
+      "why_play_pt": "22 profissões, um cristal rachado e a liberdade de montar o seu próprio herói — “Vinte e duas profissões, um cristal rachado e a liberdade de ser quem você quiser.”",
+      "why_play_en": "22 jobs, a cracked crystal, and the freedom to build your own hero — “Twenty-two jobs, one cracked crystal, and the freedom to be whoever you want.”",
+      "evidence_pt": "2 vozes independentes",
+      "evidence_en": "2 independent voices"
+    },
+    {
+      "game_id": "snes_nba_jam",
+      "title": "NBA Jam",
+      "platform": "snes",
+      "year": 1994,
+      "gem_score": 40,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 27.0,
+      "obscurity_signal": 82.0,
+      "positive_voices": 2,
+      "qualities": [
+        "standout_port"
+      ],
+      "why_play_pt": "Sem faltas, sem pudor: o basquete 2 contra 2 que quebrava a tabela — “Sem faltas, com empurrões e enterradas que quebram a tabela.”",
+      "why_play_en": "No fouls, no shame: the 2-on-2 basketball game that shattered backboards — “No fouls, with shoves and dunks that shatter the backboard.”",
+      "evidence_pt": "2 vozes independentes",
+      "evidence_en": "2 independent voices"
+    },
+    {
+      "game_id": "gba_lego_star_wars_ii_the_original_trilogy",
+      "title": "LEGO Star Wars II - The Original Trilogy",
+      "platform": "gba",
+      "year": 2006,
+      "gem_score": 40,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 6.0,
+      "positive_evidence": 27.4,
+      "obscurity_signal": 92.0,
+      "positive_voices": 1,
+      "qualities": [],
+      "why_play_pt": "Star Wars em blocos de LEGO: a trilogia clássica chega ao bolso do Game Boy Advance — “Os heróis não falam, só resmungam, e mesmo assim a galáxia inteira entende a piada.”",
+      "why_play_en": "Star Wars in LEGO bricks: the classic trilogy lands on the Game Boy Advance — “The heroes don't speak, they just mumble, and the whole galaxy still gets the joke.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
       "game_id": "gba_street_fighter_alpha_3",
       "title": "Street Fighter Alpha 3",
       "platform": "gba",
@@ -10544,6 +10291,96 @@
       "why_play_en": "Three bonus fighters and a giant arcade roster squeezed into a handheld — “Pick your ism before you fight: every character becomes three.”",
       "evidence_pt": "1 relato detalhado da comunidade · segredos documentados",
       "evidence_en": "1 detailed player voice · documented secrets"
+    },
+    {
+      "game_id": "gba_medal_of_honor_infiltrator",
+      "title": "Medal of Honor - Infiltrator",
+      "platform": "gba",
+      "year": 2003,
+      "gem_score": 40,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 9.0,
+      "positive_evidence": 23.3,
+      "obscurity_signal": 89.0,
+      "positive_voices": 1,
+      "qualities": [
+        "standout_port"
+      ],
+      "why_play_pt": "Medal of Honor: Infiltrator leva a série de tiro da EA para a palma da mão no Game Boy Advance — “Guerra vista de cima, direto na palma da sua mão.”",
+      "why_play_en": "Medal of Honor: Infiltrator brings EA's war shooter to the Game Boy Advance from above — “War seen from above, right in the palm of your hand.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
+      "game_id": "gb_metal_gear_solid",
+      "title": "Metal Gear Solid",
+      "platform": "gb",
+      "year": 2000,
+      "gem_score": 40,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 14.0,
+      "positive_evidence": 17.5,
+      "obscurity_signal": 89.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "O Metal Gear Solid que nasceu no bolso: Snake rasteja pelo Game Boy Color — “Mesmo nome de um clássico do PlayStation, mas uma missão totalmente nova no bolso.”",
+      "why_play_en": "The Metal Gear Solid That Fit in Your Pocket: Snake Sneaks onto Game Boy Color — “Same name as a PlayStation classic, but a completely new mission in your pocket.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
+      "game_id": "snes_thunder_spirits",
+      "title": "Thunder Spirits",
+      "platform": "snes",
+      "year": 1992,
+      "gem_score": 40,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 4.5,
+      "positive_evidence": 23.3,
+      "obscurity_signal": 87.5,
+      "positive_voices": 1,
+      "qualities": [
+        "standout_port"
+      ],
+      "why_play_pt": "O Thunder Force que atravessou o fliperama para cair no Super Nintendo — “Um tiro espacial do Mega Drive que atravessou o fliperama para parar no Super Nintendo.”",
+      "why_play_en": "The Thunder Force That Detoured Through the Arcade and Landed on the Super Nintendo — “A Mega Drive space shooter that took a detour through the arcade and landed on the Super...",
+      "evidence_pt": "1 relato detalhado da comunidade · crítica 58/100",
+      "evidence_en": "1 detailed player voice · press 58/100"
+    },
+    {
+      "game_id": "gba_need_for_speed_most_wanted",
+      "title": "Need for Speed - Most Wanted",
+      "platform": "gba",
+      "year": 0,
+      "gem_score": 40,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 15.0,
+      "positive_evidence": 20.7,
+      "obscurity_signal": 83.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Need for Speed - Most Wanted no Game Boy Advance: informações limitadas — “Velocidade na palma da mão: a série Need for Speed chegou ao Game Boy Advance.”",
+      "why_play_en": "Need for Speed - Most Wanted on Game Boy Advance: limited information — “Speed in the palm of your hand: the Need for Speed series arrives on Game Boy Advance.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
     },
     {
       "game_id": "snes_alien",
@@ -10570,6 +10407,50 @@
       "evidence_en": "1 detailed player voice · documented secrets"
     },
     {
+      "game_id": "nes_godzilla_2_war_of_the_monsters",
+      "title": "Godzilla 2 - War of the Monsters",
+      "platform": "nes",
+      "year": 1992,
+      "gem_score": 39,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 15.0,
+      "positive_evidence": 20.7,
+      "obscurity_signal": 88.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Godzilla chega aos EUA com outro nome e um estúdio escondido nos créditos — “Mesmo kaiju, outro nome, outros créditos.”",
+      "why_play_en": "Godzilla crosses the Pacific under a new name and a hidden studio credit — “Same kaiju, new name, new credits.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
+      "game_id": "SMS_mortal_kombat_3",
+      "title": "Mortal Kombat 3",
+      "platform": "SMS",
+      "year": 1995,
+      "gem_score": 39,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 22.6,
+      "obscurity_signal": 87.0,
+      "positive_voices": 1,
+      "qualities": [
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "O Mortal Kombat 3 que o Brasil ganhou no console de 8 bits — “Duas tranqueiras exclusivas do Brasil! — post de colecionador no X (relato da comunidade)”",
+      "why_play_en": "The Mortal Kombat 3 that Brazil got on an 8-bit console — “Two exclusive Brazilian junkers! — collector post on X (community claim)”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
       "game_id": "gba_gauntlet_dark_legacy",
       "title": "Gauntlet - Dark Legacy",
       "platform": "gba",
@@ -10593,6 +10474,72 @@
       "evidence_en": "1 detailed player voice · documented secrets"
     },
     {
+      "game_id": "gba_need_for_speed_porsche",
+      "title": "Need for Speed - Porsche",
+      "platform": "gba",
+      "year": 0,
+      "gem_score": 39,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 15.0,
+      "positive_evidence": 23.6,
+      "obscurity_signal": 83.0,
+      "positive_voices": 1,
+      "qualities": [
+        "beautiful_pixel_art"
+      ],
+      "why_play_pt": "Porsche no bolso: como o GBA levou cinquenta anos de história da marca para uma fita de bolso — “Cinquenta anos de história da Porsche, espremidos num cartucho de bolso.”",
+      "why_play_en": "Fifty Years of Porsche in Your Pocket: How the GBA Squeezed a Car Legacy onto a Cartridge — “Fifty years of Porsche history, squeezed into a pocket cartridge.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
+      "game_id": "snes_pitfall_maya_no_daibouken",
+      "title": "Pitfall - Maya no Daibouken",
+      "platform": "snes",
+      "year": 1995,
+      "gem_score": 38,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 23.0,
+      "obscurity_signal": 82.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Um Pitfall Harry Jr. com chicote, bumerangue e animação de cinema no Super Famicom — “Pitfall ganha um novo herdeiro, armado de chicote, nas ruínas maias do Super Famicom.”",
+      "why_play_en": "A Pitfall Harry Jr. with a whip, boomerang, and cinema-grade animation on the Super Famicom — “Pitfall gets a new heir, armed with a whip, in the Mayan ruins of the Super Famicom.”",
+      "evidence_pt": "2 vozes independentes",
+      "evidence_en": "2 independent voices"
+    },
+    {
+      "game_id": "sega_tecmo_super_bowl_ii_special_edition",
+      "title": "Tecmo Super Bowl II - Special Edition",
+      "platform": "sega",
+      "year": 1994,
+      "gem_score": 38,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 20.3,
+      "obscurity_signal": 87.0,
+      "positive_voices": 1,
+      "qualities": [
+        "challenging_combat"
+      ],
+      "why_play_pt": "Tecmo Super Bowl II - Special Edition: a rodada de atualização do futebol americano da Tecmo no Mega Drive — “Segundo a Wikipédia, uma atualização do Tecmo Super Bowl anterior, para...",
+      "why_play_en": "Tecmo Super Bowl II - Special Edition: Tecmo's gridiron refresh on the Mega Drive — “Per Wikipedia, an update of the previous Tecmo Super Bowl for Super NES and Genesis.”",
+      "evidence_pt": "1 relato detalhado da comunidade",
+      "evidence_en": "1 detailed player voice"
+    },
+    {
       "game_id": "gba_the_sims_2",
       "title": "The Sims 2",
       "platform": "gba",
@@ -10614,6 +10561,50 @@
       "why_play_en": "When The Sims 2 became a surreal reality show on the Game Boy Advance — “A Sim stars in a surreal reality show without knowing they're being filmed.”",
       "evidence_pt": "1 relato detalhado da comunidade · segredos documentados",
       "evidence_en": "1 detailed player voice · documented secrets"
+    },
+    {
+      "game_id": "snes_prince_of_persia_2",
+      "title": "Prince of Persia 2",
+      "platform": "snes",
+      "year": 1996,
+      "gem_score": 38,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 16.0,
+      "positive_evidence": 22.1,
+      "obscurity_signal": 82.0,
+      "positive_voices": 1,
+      "qualities": [
+        "standout_port"
+      ],
+      "why_play_pt": "Onze dias depois da vitória, o Príncipe já perdeu a princesa e o próprio rosto — “O Príncipe venceu o vilão, pediu a mão da princesa e ainda assim perdeu tudo em onze dias.”",
+      "why_play_en": "Eleven days after victory, the Prince has already lost the princess and his own face — “The Prince beat the villain, won the princess's hand, and still lost everything in eleven days.”",
+      "evidence_pt": "1 relato detalhado da comunidade · segredos documentados",
+      "evidence_en": "1 detailed player voice · documented secrets"
+    },
+    {
+      "game_id": "gba_the_simpsons_road_rage",
+      "title": "The Simpsons - Road Rage",
+      "platform": "gba",
+      "year": 2001,
+      "gem_score": 36,
+      "confidence": "single_voice_or_editorial",
+      "categories": [
+        "community_discoveries"
+      ],
+      "popularity_signal": 30.0,
+      "positive_evidence": 24.4,
+      "obscurity_signal": 68.0,
+      "positive_voices": 2,
+      "qualities": [
+        "standout_port"
+      ],
+      "why_play_pt": "Táxi em Springfield: Os Simpsons pisam fundo no Game Boy Advance — “Homer ao volante em Springfield: o táxi mais caótico da TV chega ao portátil.”",
+      "why_play_en": "Taxi Time in Springfield: The Simpsons Floor It on Game Boy Advance — “Homer behind the wheel in Springfield: TV's most chaotic cab ride hits the handheld.”",
+      "evidence_pt": "2 vozes independentes",
+      "evidence_en": "2 independent voices"
     },
     {
       "game_id": "SMS_pro_wrestling",

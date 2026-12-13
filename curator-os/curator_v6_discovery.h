@@ -518,13 +518,24 @@ static void render_radar(const CuratorPalette *P) {
     draw_role_text(g_fb, 16, 7, 360, hdr, P->text, TYPE_ACTION);
     hit_add(0, 0, 290, 32, HIT_DET_BACK, 0, 0);
 
-    /* Right L2 Quality Filter indicator pill */
+    /* Right L2 Quality Filter + brass START Forgotten Masterpiece Session portal! */
     char qf_lbl[48];
     snprintf(qf_lbl, sizeof(qf_lbl), "L2 · %s", v7_vault_qual_name(g_vault_qual_filter, pt));
-    int qfw = typo_measure(TYPE_BADGE, qf_lbl) + 16;
-    fill_rounded(g_fb, C_W - 14 - qfw, 5, qfw, 22, 6, g_vault_qual_filter ? P->accent : P->raised, 255);
-    draw_role_text(g_fb, C_W - 14 - qfw + 8, 8, qfw - 12, qf_lbl,
+    int qfw = typo_measure(TYPE_BADGE, qf_lbl) + 14;
+    int qfx = C_W - 14 - qfw;
+    fill_rounded(g_fb, qfx, 5, qfw, 22, 6, g_vault_qual_filter ? P->accent : P->raised, 255);
+    draw_role_text(g_fb, qfx + 7, 8, qfw - 10, qf_lbl,
                    g_vault_qual_filter ? P->on_accent : P->text2, TYPE_BADGE);
+
+    const char *fm_lbl = pt ? "START · Obra-Prima" : "START · Masterpiece";
+    int fmw = typo_measure(TYPE_BADGE, fm_lbl) + 16;
+    int fmx = qfx - 8 - fmw;
+    if (fmx > 250) {
+        fill_rounded(g_fb, fmx, 5, fmw, 22, 6, P->raised, 255);
+        stroke_rounded(g_fb, fmx, 5, fmw, 22, 6, 1, P->focus);
+        draw_role_text(g_fb, fmx + 8, 8, fmw - 10, fm_lbl, P->focus, TYPE_BADGE);
+        hit_add(fmx, 0, fmw, 32, HIT_FM_OPEN, 0, 0);
+    }
 
     /* Category Bar (3 spacious tabs: Certified Hidden Gems | Community Discoveries | Forgotten & Curious) */
     fill_rect(g_fb, 0, 32, C_W, 32, P->canvas);
@@ -699,6 +710,10 @@ static void handle_radar_input(void) {
         g_st.sel = 0; g_st.scroll = 0;
         ui_trigger_stage_fade();
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return;
+    }
+    if (input_was_pressed(FROG_BTN_START)) {
+        act_open_fm_session(0);
+        return;
     }
     if (input_was_pressed(FROG_BTN_X)) {
         nav_switch_top_tab(2);

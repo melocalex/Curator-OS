@@ -171,7 +171,8 @@ typedef enum {
     SCR_ENTITIES,
     SCR_ENTITY_DETAIL,
     SCR_RADAR,
-    SCR_BRAZIL_SHELF
+    SCR_BRAZIL_SHELF,
+    SCR_FM_SESSION
 } ScreenId;
 
 static int g_input_lock_frames = 0;
@@ -912,6 +913,9 @@ typedef enum {
     HIT_MAG_CAT,
     HIT_MUSEUM_PASSPORT,
     HIT_PROG_MISSION,
+    HIT_FM_OPEN,
+    HIT_FM_ACTION,
+    HIT_FM_CONN,
     HIT_MUSEUM_SOUND,
     HIT_MUSEUM_ATTRACT,
     HIT_MODAL_CLOSE
@@ -1461,6 +1465,7 @@ static void render_collection(const CuratorPalette *P) {
     render_footer(P, c_hint, T(STR_GAME_DETAILS), NULL, T(STR_BACK));
 }
 
+static void act_open_fm_session(int stage);
 #include "curator_v6_hub.h"
 #include "curator_v6_discovery.h"
 #include "curator_v5_details.h"
@@ -1473,6 +1478,7 @@ static const char *const KBD_ROWS[4] = {
 };
 
 #include "curator_editorial_ui.h"
+#include "curator_v7_session.h"
 
 static void article_save_reading_progress(int save_disk) {
     if (g_st.screen != SCR_ARTICLE || !g_cdb3.loaded ||
@@ -3219,6 +3225,8 @@ static void handle_input(void) {
         handle_radar_input();
     } else if (g_st.screen == SCR_BRAZIL_SHELF) {
         handle_brazil_shelf_input();
+    } else if (g_st.screen == SCR_FM_SESSION) {
+        handle_fm_session_input();
     } else if (g_st.screen == SCR_SETTINGS) {
         if (input_repeat(FROG_BTN_UP)) { if (g_st.sel > 0) g_st.sel--; else g_st.focus_zone = 0; }
         else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + 1 < SETTINGS_COUNT) g_st.sel++;
@@ -3240,7 +3248,7 @@ void retro_set_input_state(retro_input_state_t cb) { input_state_cb = cb; }
 unsigned retro_api_version(void) { return RETRO_API_VERSION; }
 void retro_get_system_info(struct retro_system_info *info) {
     memset(info, 0, sizeof(*info));
-    info->library_name = "Curator OS"; info->library_version = "7.0.0";
+    info->library_name = "Curator OS"; info->library_version = "7.2.0";
     info->valid_extensions = ""; info->need_fullpath = false;
 }
 void retro_get_system_av_info(struct retro_system_av_info *info) {
@@ -3699,7 +3707,7 @@ void retro_run(void) {
             g_st.screen != SCR_HOME && g_st.screen != SCR_ARTICLE &&
             g_st.screen != SCR_VOICES && g_st.screen != SCR_ENTITIES &&
             g_st.screen != SCR_ENTITY_DETAIL && g_st.screen != SCR_RADAR &&
-            g_st.screen != SCR_BRAZIL_SHELF) {
+            g_st.screen != SCR_BRAZIL_SHELF && g_st.screen != SCR_FM_SESSION) {
             render_top_bar(P);
         }
         switch (g_st.screen) {
@@ -3718,6 +3726,7 @@ void retro_run(void) {
             case SCR_ENTITY_DETAIL: render_entity_detail(P); break;
             case SCR_RADAR:         render_radar(P); break;
             case SCR_BRAZIL_SHELF:  render_brazil_shelf(P); break;
+            case SCR_FM_SESSION:    render_fm_session(P); break;
         }
 
         if (g_letter_picker_open)    render_letter_picker(P);
@@ -4195,6 +4204,41 @@ int curator_handle_click(int x, int y) {
             case HIT_PROG_MISSION:
                 prog_activate_mission(h->a);
                 return 1;
+            case HIT_FM_OPEN:
+                act_open_fm_session(h->a);
+                return 1;
+            case HIT_FM_ACTION: {
+                const V6RadarItem *ri = fm_current_radar(g_st.param);
+                int fgi = ri ? (int)ri->game_idx : -1;
+                g_st.sel = h->a;
+                if (g_st.sub_tab == FM_STAGE_INVITE) {
+                    if (h->a == 0) { g_st.sub_tab = FM_STAGE_REVEAL; g_st.sel = 0; g_fm_how_open = 0; if (fgi >= 0) fm_prepare_game(fgi); ui_trigger_stage_fade(); curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds); }
+                    else if (h->a == 1) { g_fm_how_open = !g_fm_how_open; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+                    else { nav_pop(); curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
+                } else if (g_st.sub_tab == FM_STAGE_REVEAL) {
+                    if (h->a == 0 && fgi >= 0 && gm_avail(fgi)) attempt_launch_game(fgi);
+                    else if (h->a == 1) { g_st.sub_tab = FM_STAGE_MATTERS; g_st.sel = 0; if (fgi >= 0) fm_prepare_game(fgi); ui_trigger_stage_fade(); curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); }
+                    else { g_st.param = fm_pick_next_pos(g_st.param, 1); g_st.sel = 0; ui_trigger_stage_fade(); curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds); }
+                } else if (g_st.sub_tab == FM_STAGE_MATTERS) {
+                    if (h->a == 0) { g_st.sub_tab = FM_STAGE_MUSEUM; g_st.sel = 0; g_st.scroll = 0; if (fgi >= 0) fm_build_connections(fgi); ui_trigger_stage_fade(); curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); }
+                    else if (h->a == 1 && fgi >= 0 && gm_avail(fgi)) attempt_launch_game(fgi);
+                    else { g_st.sub_tab = FM_STAGE_REVEAL; g_st.sel = 1; ui_trigger_stage_fade(); curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
+                } else if (g_st.sub_tab == FM_STAGE_OUTRO) {
+                    if (h->a == 0 && fgi >= 0 && gm_avail(fgi)) attempt_launch_game(fgi);
+                    else if (h->a == 1 && fgi >= 0) fm_toggle_shelf(fgi);
+                    else if (h->a == 2 && fgi >= 0) act_open_details_tab(fgi, 0);
+                    else if (h->a == 3) { g_st.param = fm_pick_next_pos(g_st.param, 1); g_st.sub_tab = FM_STAGE_REVEAL; g_st.sel = 0; ui_trigger_stage_fade(); curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds); }
+                    else { nav_pop(); curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
+                }
+                return 1;
+            }
+            case HIT_FM_CONN: {
+                const V6RadarItem *ri = fm_current_radar(g_st.param);
+                int fgi = ri ? (int)ri->game_idx : -1;
+                g_st.sel = h->a;
+                if (fgi >= 0) fm_activate_connection(h->a, fgi);
+                return 1;
+            }
             case HIT_MUSEUM_SOUND:
                 open_sound_museum(h->a > 0 ? h->a : 1);
                 return 1;
@@ -4300,6 +4344,12 @@ int curator_qa_prog_rank(void)             { return g_prog.rank_idx + 1; }
 int curator_qa_prog_milestones(void)       { return g_prog.milestones_earned; }
 void curator_qa_open_passport(int tab)     { g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; open_journal_passport_modal(tab); }
 void curator_qa_set_accent(int theme)      { g_prefs.accent_theme = (theme >= 0 && theme < ACCENT_COUNT) ? theme : 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; }
+void curator_qa_open_fm_session(int stage) { g_stats_modal_open = g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_fm_session(stage); }
+int  curator_qa_fm_count(void)             { return fm_pool_count(); }
+int  curator_qa_fm_game(void)              { const V6RadarItem *ri = fm_current_radar(g_st.param); return ri ? (int)ri->game_idx : -1; }
+int  curator_qa_fm_stage(void)             { return (g_st.screen == SCR_FM_SESSION) ? g_st.sub_tab : -1; }
+int  curator_qa_fm_conn_count(void)        { int gi = curator_qa_fm_game(); if (gi >= 0) fm_build_connections(gi); return g_fm_conn_cnt; }
+void curator_qa_fm_select_pos(int pos)     { g_st.param = pos; g_redraw_frames = REDRAW_SETTLE_FRAMES; int gi = curator_qa_fm_game(); if (gi >= 0) fm_prepare_game(gi); }
 int curator_qa_active_rom(int gi, char *out, int out_sz) {
     if (!out || out_sz <= 0) return 0;
     out[0] = '\0';

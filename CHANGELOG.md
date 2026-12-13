@@ -2,6 +2,20 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v7.2.0] — 2026-12-13
+
+### Final Polish & Experience Integration — 5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session & Zero-Leak Audit
+
+- **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`curator-os/curator_v7_session.h`, `curator-os/curator_v6_discovery.h`, `curator-os/curator_os.c`, `tools/build_discovery_engine.py`):**
+  - Added an offline mood-specific adapter (`cat_mask |= 8`) reusing the existing Discovery Engine (zero second algorithm, zero new top-level tabs) to surface **90 locally playable Forgotten Masterpieces** balanced across **all 9 consoles** (`32x, SMS, gb, gba, gg, nes, ngpc, sega, snes`) with verified gameplay art and clean bilingual editorial hooks (`v6_discovery.bin` `478.3 KiB` disk / `452.8 KiB` RAM).
+  - Implemented `SCR_FM_SESSION` accessible directly from Discovery Vault (`START · Masterpiece`) with 5 progressive stages: **Stage 1 Invitation** (+ inline *How Curator Chooses*), **Stage 2 The Reveal** (rare-cartridge vitrine, concise hook, player praise, evidence strength), **Stage 3 Why It Matters** (2-column magazine spread separating gameplay craft, historical dossier blocks, community perspective, and verified trivia/secrets), **Stage 4 Museum Connections** (real Studio Hall, Creator Hall, Timeline Year, Related Games, Magazine, Version Explorer, and Sound Museum links with exact `[B]` Back restoration at `0 B` extra `NavState` footprint), and **Stage 5 Play or Continue Exploring** (`Play Now`, `[R2]` Save to Shelf, Enter Museum, `[SELECT]` Next Masterpiece with `32`-game anti-repeat).
+- **Editorial & Blockbuster Integrity Audit (`curator-data/deep_dossiers.json`, `tools/build_discovery_engine.py`, `curator_store.cdb3`):**
+  - Aligned `CANONICAL_BLOCKBUSTER_IDS` to exact `catalog.tsv` short IDs and fixed hyphenated `Pokemon - ...` regex filtering → **`0` household blockbuster leaks** verified across all `448` Discovery Vault titles (`91` Certified Hidden Gems, `320` Community Discoveries, `183` Forgotten & Curious, `90` Forgotten Masterpieces; `74` Brazilian Memory Vault).
+  - Rewrote **31** Wikipedia-boilerplate lead hooks (`hook_en` / `hook_pt`), cleaned **54** malformed nested quote strings, and fixed `why_play_en`/`why_play_pt` to trim real editorial hooks cleanly instead of falling back to generic templates.
+- **Unified Authoritative Manifest & Verification (`docs/V72_FINAL_AUDIT_AND_RELEASE.md`, `tools/test_v72_final_polish.py`, `docs/screenshots/v72_final/`):**
+  - Synchronized all public counts across `README.md`, `CHANGELOG.md`, `docs/V72_FINAL_AUDIT_AND_RELEASE.md`, and `curator-data/discovery_manifest.json` (`schema_version: "7.2.0"`).
+  - Built macOS (`914 KB`) + R36HD MIPS32r2 (`1.7 MB`) + `curator_mac_usb.ko` (ABI gate PASS); passed **all 5 automated C99 suites** (`test_v72_final_polish.py` **12/12**, `test_v61_discovery_eval.py` **PASS**, `test_v6_vertical_slice.py` **23/23**, `test_v56_features.py` **21/21**, `test_console_overhaul.py` **10/10**; `cold=2.80 MiB`, `session_peak=3.73 MiB`, `stress_peak=4.06 MiB <= 4.30 MiB`, `0` PNG fallbacks, `0` CJK tofu) and visually verified all `14` native `640×480` captures in `docs/screenshots/v72_final/`.
+
 ## [v7.1] — 2026-12-13
 
 ### Targeted X Research Wave 2 (`112` Certified Gems) & Offline Museum Progression (Ranks, 24 Milestones, Missions & 5 Collector Themes)
