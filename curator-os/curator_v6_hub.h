@@ -423,7 +423,7 @@ static void render_voices(const CuratorPalette *P) {
     /* 3. Left Rail: Scrollable List of Stories (x=14..242, y=72..442) */
     int ly = 72, lh = 370;
     int row_h = 56, gap = 5;
-    int vis = lh / (row_h + gap);
+    int vis = fit_rows(lh, row_h, gap);
     if (vis < 1) vis = 1;
     if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
     if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
@@ -469,7 +469,6 @@ static void render_voices(const CuratorPalette *P) {
 
         /* Top Game Identity Strip */
         draw_game_cover(g_fb, P, gi, RES_VAR_CARD, sx + 14, sy + 14, 84, 108, 0);
-        draw_brass_brackets(g_fb, sx + 11, sy + 11, 90, 114, tab == 2 ? P->positive : P->focus);
         int tx0 = sx + 110, tw0 = sw - 124;
 
         char top_meta[96];
@@ -618,7 +617,6 @@ static void render_entities(const CuratorPalette *P) {
             fill_rounded(g_fb, cx, cy, card_w, card_h, 10, foc ? P->raised : P->surface, 255);
             if (foc) {
                 draw_focus_frame(g_fb, P, cx, cy, card_w, card_h, 10, 0);
-                draw_brass_brackets(g_fb, cx - 2, cy - 2, card_w + 4, card_h + 4, P->focus);
             } else if (P->is_hc) stroke_rounded(g_fb, cx, cy, card_w, card_h, 10, 1, P->separator);
 
             v6_draw_entity_avatar(P, ent, cx + 10, cy + 10, 64, 64, foc);
@@ -721,7 +719,7 @@ static void render_entity_detail(const CuratorPalette *P) {
 
     int ly = 206, lh = 236;
     int row_h = 54, gap = 6;
-    int vis = lh / (row_h + gap);
+    int vis = fit_rows(lh, row_h, gap);
     if (vis < 1) vis = 1;
     if (g_st.sel < 0) g_st.sel = 0;
     if (g_st.sel >= cnt) g_st.sel = cnt > 0 ? cnt - 1 : 0;

@@ -238,7 +238,7 @@ static int handle_note_editor_input(void) {
 static void render_note_editor_modal(const CuratorPalette *P) {
     if (!g_note_ed_open || g_note_ed_gi < 0 || g_note_ed_gi >= gm_count()) return;
     int pt = (g_prefs.language == LANG_PT);
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 245 : 205);
+    modal_scrim(g_fb, P, P->is_hc ? 245 : 205);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
     int mw = 576, mh = 416, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
@@ -460,7 +460,7 @@ static int handle_journal_passport_input(void) {
 static void render_journal_passport_modal(const CuratorPalette *P) {
     if (!g_stats_modal_open) return;
     int pt = (g_prefs.language == LANG_PT);
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 245 : 200);
+    modal_scrim(g_fb, P, P->is_hc ? 245 : 200);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
     int mw = 596, mh = 428, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
@@ -532,7 +532,6 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
         int rcard_y = body_y + 2, rcard_h = 54;
         fill_rounded(g_fb, mx + 20, rcard_y, mw - 40, rcard_h, 8, P->raised, 255);
         fill_rounded(g_fb, mx + 20, rcard_y, 4, rcard_h, 2, P->focus, 255);
-        draw_brass_brackets(g_fb, mx + 20, rcard_y, mw - 40, rcard_h, P->focus);
         char rttl[96], rxp[96], rsub[112];
         snprintf(rttl, sizeof(rttl), "◆ %s %d · %s",
                  pt ? "Nível" : "Rank", rk + 1,
@@ -955,7 +954,7 @@ static void render_hardware_modal(const CuratorPalette *P) {
     const CspHardwareProfile *hp = csp_hardware_find(pi->id);
     uint16_t pacc = platform_accent_color(pi->id, P->is_dark);
 
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 245 : 200);
+    modal_scrim(g_fb, P, P->is_hc ? 245 : 200);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
     int mw = 596, mh = 428, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
@@ -1148,7 +1147,7 @@ static void render_sound_museum(const CuratorPalette *P) {
     const SoundChipProfile *cp = &g_sm_chips[g_sm_chip_sel % 7];
     uint16_t pacc = platform_accent_color(cp->plat_id, P->is_dark);
 
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 250 : 210);
+    modal_scrim(g_fb, P, P->is_hc ? 250 : 210);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
     int mw = 612, mh = 440, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;

@@ -420,7 +420,6 @@ static void render_fm_session(const CuratorPalette *P) {
         int pw = 158, ph = 202, px = split + (C_W - split - pw)/2, py = body_y + 68;
         fill_rect(g_fb, px - 4, py - 4, pw + 8, ph + 8, P->surface);
         draw_game_cover(g_fb, P, gi, RES_VAR_CARD, px, py, pw, ph, 0);
-        draw_brass_brackets(g_fb, px - 4, py - 4, pw + 8, ph + 8, P->focus);
         fill_rect(g_fb, 0, C_H - 106, C_W, 74, P->surface);
         int lx = 24, lw = split - 2 * lx;
         char kbuf[80];
@@ -475,7 +474,6 @@ static void render_fm_session(const CuratorPalette *P) {
         int cov_x = C_W - cov_w - 24, cov_y = body_y + 26;
         fill_rounded(g_fb, cov_x - 4, cov_y - 4, cov_w + 8, cov_h + 8, 8, P->surface, 210);
         draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cov_x, cov_y, cov_w, cov_h, 0);
-        draw_brass_brackets(g_fb, cov_x - 4, cov_y - 4, cov_w + 8, cov_h + 8, P->focus);
 
         /* Candidate counter pill under cover */
         char cnt_s[32];
@@ -558,7 +556,6 @@ static void render_fm_session(const CuratorPalette *P) {
 
         /* Compact Masthead Strip */
         draw_game_cover(g_fb, P, gi, RES_VAR_THUMB, 20, body_y + 12, 64, 68, 0);
-        draw_brass_brackets(g_fb, 18, body_y + 10, 68, 72, P->focus);
         draw_role_text(g_fb, 98, body_y + 12, C_W - 116,
                        pt ? "POR QUE ESTE JOGO IMPORTA" : "WHY IT MATTERS", P->focus, TYPE_BADGE);
         draw_role_text(g_fb, 98, body_y + 30, C_W - 116, gm_title(gi), P->text, TYPE_SECTION);
@@ -671,7 +668,6 @@ static void render_fm_session(const CuratorPalette *P) {
         fill_rect(g_fb, 0, body_y + 84, C_W, 1, P->separator);
 
         draw_game_cover(g_fb, P, gi, RES_VAR_THUMB, 20, body_y + 10, 58, 64, 0);
-        draw_brass_brackets(g_fb, 18, body_y + 8, 62, 68, P->focus);
         draw_role_text(g_fb, 92, body_y + 12, C_W - 110,
                        pt ? "CONEXÕES REAIS NO MUSEU · B VOLTA PARA ESTA SESSÃO"
                           : "VERIFIED MUSEUM CONNECTIONS · BACK RETURNS TO THIS SESSION", P->focus, TYPE_BADGE);
@@ -682,7 +678,7 @@ static void render_fm_session(const CuratorPalette *P) {
 
         int ly = body_y + 94, lh = C_H - 36 - ly;
         int row_h = 44, gap = 6;
-        int vis = lh / (row_h + gap);
+        int vis = fit_rows(lh, row_h, gap);
         if (vis < 1) vis = 1;
         if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
         if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
@@ -727,7 +723,6 @@ static void render_fm_session(const CuratorPalette *P) {
         int cov_w = 154, cov_h = 198, cov_x = 28, cov_y = body_y + 38;
         fill_rounded(g_fb, cov_x - 4, cov_y - 4, cov_w + 8, cov_h + 8, 8, P->surface, 215);
         draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cov_x, cov_y, cov_w, cov_h, 0);
-        draw_brass_brackets(g_fb, cov_x - 4, cov_y - 4, cov_w + 8, cov_h + 8, P->focus);
 
         int rx = cov_x + cov_w + 26, rw = C_W - rx - 24;
         fill_rect(g_fb, rx, body_y + 30, 3, 14, P->focus);

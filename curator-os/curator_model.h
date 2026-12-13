@@ -828,6 +828,40 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
     }
     int fade_extra = (!g_prefs.reduce_motion && g_stage_fade > 0) ? (g_stage_fade * 24) : 0;
 
+    /* Per-call column tables: the source column and the horizontal veil only depend on px, so the
+     * per-pixel loop below does no integer division (the 74Kc has no fast divider). */
+    int px0 = x0 < 0 ? -x0 : 0;
+    int px1 = (x0 + w > C_W) ? (C_W - x0) : w;
+    if (px1 <= px0) return 1;
+    uint16_t col_sx[C_W];
+    uint8_t  col_lf[C_W];
+    {
+        int flat_w = (w * 60) / 100;
+        int ramp_end = (w * 94) / 100;
+        int peak_v = P->is_dark ? 228 : 234;
+        int tail_v = P->is_dark ? 42 : 96;
+        int q = off_x + (px0 * crop_w) / w, rem = (px0 * crop_w) % w;
+        for (int px = px0; px < px1; px++) {
+            int sx = q < sw ? q : sw - 1;
+            col_sx[px - px0] = (uint16_t)sx;
+            rem += crop_w;
+            while (rem >= w) { rem -= w; q++; }
+            int lf = 0;
+            if (scrim_mode == 1) {
+                /* High-contrast editorial text plateau across left 60% -> smooth feather to vivid right art! */
+                lf = tail_v;
+                if (px <= flat_w) {
+                    lf = peak_v;
+                } else if (px < ramp_end && ramp_end > flat_w) {
+                    int lt = ((ramp_end - px) * 255) / (ramp_end - flat_w);
+                    int sm = (lt * lt * (3 * 255 - 2 * lt)) / (255 * 255);
+                    lf = tail_v + (sm * (peak_v - tail_v)) / 255;
+                }
+            }
+            col_lf[px - px0] = (uint8_t)lf;
+        }
+    }
+
     for (int py = 0; py < h; py++) {
         int dy = y0 + py;
         if (dy < 0 || dy >= C_H) continue;
@@ -861,33 +895,15 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
             if (v_fade > 252) v_fade = 252;
         }
 
-        for (int px = 0; px < w; px++) {
-            int dx = x0 + px;
-            if (dx < 0 || dx >= C_W) continue;
-            int sx = off_x + (px * crop_w) / w;
-            if (sx >= sw) sx = sw - 1;
-            uint16_t src = src_row[sx];
+        uint16_t *drow = dst_row + x0;
+        for (int px = px0; px < px1; px++) {
+            uint16_t src = src_row[col_sx[px - px0]];
             int f = v_fade;
-            if (scrim_mode == 1) {
-                /* High-contrast editorial text plateau across left 60% -> smooth feather to vivid right art! */
-                int flat_w = (w * 60) / 100;
-                int ramp_end = (w * 94) / 100;
-                int peak_v = P->is_dark ? 228 : 234;
-                int tail_v = P->is_dark ? 42 : 96;
-                int lf = tail_v;
-                if (px <= flat_w) {
-                    lf = peak_v;
-                } else if (px < ramp_end && ramp_end > flat_w) {
-                    int lt = ((ramp_end - px) * 255) / (ramp_end - flat_w);
-                    /* Smoothstep curve: crisp transition with zero harsh seam */
-                    int sm = (lt * lt * (3 * 255 - 2 * lt)) / (255 * 255);
-                    lf = tail_v + (sm * (peak_v - tail_v)) / 255;
-                }
-                if (lf > f) f = lf;
-            }
-            if (fade_extra > 0) f += fade_extra;
+            int lf = col_lf[px - px0];
+            if (lf > f) f = lf;
+            f += fade_extra;
             if (f > 250) f = 250;
-            dst_row[dx] = f ? blend565(src, P->canvas, (uint8_t)f) : src;
+            drow[px] = f ? blend565(src, P->canvas, (uint8_t)f) : src;
         }
     }
     return 1;

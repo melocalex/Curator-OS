@@ -111,7 +111,9 @@ static void usb_fb_shm_deinit(void) {
 
 static void usb_fb_shm_publish(void) {
 #ifdef __linux__
-    if (!g_fb_shm) return;
+    /* Only mirror while the USB bridge is running: skips a 600 KiB copy per drawn frame and leaves
+     * the tmpfs pages untouched (not resident) when USB Live is off. */
+    if (!g_fb_shm || strcmp(g_usb_state, "off") == 0) return;
     memcpy(g_fb_shm->pixels, g_fb, sizeof(g_fb));
     __sync_synchronize();
     g_fb_shm->seq++;
@@ -1060,7 +1062,7 @@ static void render_library(const CuratorPalette *P) {
         int row_h = large ? 66 : 80;
         int gap = 9;
         int cw = (C_W - 38 - (cols - 1) * gap) / cols;
-        int vis_rows = body_h / (row_h + gap);
+        int vis_rows = fit_rows(body_h, row_h, gap);
         if (vis_rows < 1) vis_rows = 1;
         if (g_st.sel >= MAX_PLATFORMS) g_st.sel = MAX_PLATFORMS - 1;
         int cur_row = g_st.sel / cols;
@@ -1099,7 +1101,7 @@ static void render_library(const CuratorPalette *P) {
     } else if (g_st.sub_tab == 2) {
         int col_cnt = g_cdb3.loaded ? (int)g_cdb3.col_count : 0;
         int row_h = large ? 76 : 68, gap = 8;
-        int vis = body_h / (row_h + gap);
+        int vis = fit_rows(body_h, row_h, gap);
         if (vis < 1) vis = 1;
         if (g_st.sel >= col_cnt) g_st.sel = col_cnt > 0 ? col_cnt - 1 : 0;
         if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
@@ -1142,7 +1144,7 @@ static void render_library(const CuratorPalette *P) {
             draw_role_text(g_fb, 32, body_y + 30, C_W - 64, T(STR_NO_SEARCH_RESULTS), P->text2, TYPE_BODY);
         } else {
             int row_h = large ? 48 : 42;
-            int vis = body_h / (row_h + 4);
+            int vis = fit_rows(body_h, row_h, 4);
             if (vis < 1) vis = 1;
             if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
             if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
@@ -1246,7 +1248,8 @@ static void render_console_browser(const CuratorPalette *P) {
         int bw = tb_widths[i];
         int active = (i == 1 && g_st.filter_mode > 0) || (i == 3 && g_prefs.view_mode);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
-        draw_index_tab(g_fb, P, tx, tb_y, bw, tb_h, tb_buf[i], active, foc);
+        /* Toolbar actions are keys, not tabs: an engaged filter / grid view lights up in accent. */
+        draw_menu_command(g_fb, P, tx, tb_y, bw, tb_h - 2, tb_buf[i], foc, TYPE_ACTION, active, 0);
         hit_add(tx, tb_y, bw, tb_h, HIT_CON_TOOLBAR, i, 0);
         tx += bw + tb_gap;
     }
@@ -1288,7 +1291,7 @@ static void render_console_browser(const CuratorPalette *P) {
         draw_scrollbar(g_fb, P, C_W - 12, cy0, ch, g_st.scroll, (g_list_count + cols - 1) / cols, vis_rows);
     } else if (large) {
         int row_h = 46;
-        int vis = ch / (row_h + 4);
+        int vis = fit_rows(ch, row_h, 4);
         if (vis < 1) vis = 1;
         if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
         if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
@@ -1450,7 +1453,7 @@ static void render_collection(const CuratorPalette *P) {
 
     int ly = ty + 32, lh = C_H - 36 - ly;
     int row_h = large ? 54 : 46;
-    int vis = lh / (row_h + 4);
+    int vis = fit_rows(lh, row_h, 4);
     if (vis < 1) vis = 1;
     if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
     if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
@@ -1554,7 +1557,7 @@ static void render_search(const CuratorPalette *P) {
         draw_role_wrapped(g_fb, rx + 14, ky + 24, rw - 28, 3, T(STR_NO_SEARCH_RESULTS), P->text2, TYPE_BODY, ky, ky + rh);
         draw_secondary_btn(g_fb, P, rx + 14, ky + 96, rw - 28, 34, T(STR_CLEAR_SEARCH), !g_search_kbd_focus, 0);
     } else {
-        int row_h = 42, vis = (rh - 16) / (row_h + 4);
+        int row_h = 42, vis = fit_rows(rh - 16, row_h, 4);
         if (vis < 1) vis = 1;
         if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
         if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
@@ -1734,7 +1737,7 @@ static void render_settings(const CuratorPalette *P) {
     snprintf(vals[25], sizeof(vals[25]), ">");
 
     int by = 86, bh = C_H - 38 - by, row_h = large ? 42 : 36;
-    int vis = bh / (row_h + 4); if (vis < 1) vis = 1;
+    int vis = fit_rows(bh, row_h, 4); if (vis < 1) vis = 1;
     if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
     if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
 
@@ -1757,7 +1760,7 @@ static void render_settings(const CuratorPalette *P) {
 
 /* ---- OVERLAYS ---- */
 static void render_letter_picker(const CuratorPalette *P) {
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 230 : 165);
+    modal_scrim(g_fb, P, P->is_hc ? 230 : 165);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int mw = 420, mh = 256, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
     draw_card(g_fb, P, mx, my, mw, mh, 12, 0);
@@ -1779,7 +1782,7 @@ static void render_letter_picker(const CuratorPalette *P) {
 
 static void render_switcher_modal(const CuratorPalette *P) {
     if (g_switcher_cnt <= 0) return;
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 240 : 185);
+    modal_scrim(g_fb, P, P->is_hc ? 240 : 185);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int mw = 584, mh = 292, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
     draw_card(g_fb, P, mx, my, mw, mh, 14, 0);
@@ -1808,7 +1811,7 @@ static void render_switcher_modal(const CuratorPalette *P) {
 }
 
 static void render_error_modal(const CuratorPalette *P) {
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 240 : 180);
+    modal_scrim(g_fb, P, P->is_hc ? 240 : 180);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int mw = 460, mh = 180, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
     draw_card(g_fb, P, mx, my, mw, mh, 12, 0);
@@ -1848,7 +1851,7 @@ static void render_usb_modal(const CuratorPalette *P) {
     int ready = (strcmp(g_usb_state, "ready") == 0);
     int on = (conn || ready || strcmp(g_usb_state, "waiting") == 0);
 
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 235 : 185);
+    modal_scrim(g_fb, P, P->is_hc ? 235 : 185);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int mw = 520, mh = 286, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
     draw_card(g_fb, P, mx, my, mw, mh, 14, 0);
@@ -1913,7 +1916,7 @@ static const int g_emu_modal_plats[9] = { 0, 1, 2, 3, 4, 5, 6, 9, 10 }; /* snes,
 
 static void render_emu_modal(const CuratorPalette *P) {
     int pt = (g_prefs.language == LANG_PT);
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 240 : 195);
+    modal_scrim(g_fb, P, P->is_hc ? 240 : 195);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
     int mw = 596, mh = 436, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
@@ -3813,9 +3816,14 @@ void retro_run(void) {
                || (g_stage_fade > 0)
                /* g_list_dirty / g_home_dirty are NOT triggers: they are only ever set by input, which
                 * already re-arms the redraw, and they stay set on screens that have no list to rebuild. */
-               || (minute_now != g_last_minute)                /* clock in the top bar, day/night switch */
-               || (!g_attract_active && g_st.screen == SCR_SERIES_DETAIL && !g_prefs.reduce_motion)
-               || (!g_attract_active && g_sound_museum_open && sound_museum_is_playing());
+               || (minute_now != g_last_minute);               /* clock in the top bar, day/night switch */
+    /* Animated screens: only while something actually moves (the series backdrop is skipped in High
+     * Contrast / Static Backgrounds; Sound Museum bars are frozen under Reduce Motion), and one frame at a
+     * time at 30 Hz instead of re-arming the 3-frame settle: pixel art and level meters do not need 60. */
+    int anim = !g_attract_active && !g_prefs.reduce_motion && (g_usb_poll_tick & 1u)
+            && ((g_st.screen == SCR_SERIES_DETAIL && !P->is_hc && !g_prefs.static_bg)
+                || (g_sound_museum_open && sound_museum_is_playing()));
+    if (anim && g_redraw_frames == 0) g_redraw_frames = 1;
     g_prev_raw = raw;
     g_last_minute = minute_now;
     if (changed) g_redraw_frames = REDRAW_SETTLE_FRAMES;
@@ -3845,7 +3853,16 @@ void retro_run(void) {
     } else {
         hit_clear();
         fill_rect(g_fb, 0, 0, C_W, C_H, P->canvas);
+        /* Large modals cover 78-88% of the screen: the screen behind them is not drawn at all and the
+         * margin becomes a flat dimmed canvas (modal_scrim). Saves a full screen render plus a 307,200-px
+         * blend per frame, and the hidden screen can no longer fight the modal for the hero image slot. */
+        g_modal_bg_flat = g_surprise_open || g_secrets_open || g_ver_exp_open || g_stats_modal_open ||
+                          g_hw_modal_open || g_sound_museum_open || g_note_ed_open || g_logs_modal_open ||
+                          g_emu_modal_open;
 
+        if (g_modal_bg_flat) {
+            /* screen intentionally skipped */
+        } else {
         if (g_st.screen != SCR_DETAILS && g_st.screen != SCR_SERIES_DETAIL &&
             g_st.screen != SCR_HOME && g_st.screen != SCR_ARTICLE &&
             g_st.screen != SCR_VOICES && g_st.screen != SCR_ENTITIES &&
@@ -3871,6 +3888,8 @@ void retro_run(void) {
             case SCR_BRAZIL_SHELF:  render_brazil_shelf(P); break;
             case SCR_FM_SESSION:    render_fm_session(P); break;
         }
+        }
+        focus_ring_flush(g_fb, 0);   /* screen cursor goes under any overlay */
 
         if (g_letter_picker_open)    render_letter_picker(P);
         if (g_year_picker_open)      render_year_picker(P);
@@ -3901,6 +3920,7 @@ void retro_run(void) {
         }
         if (idle_po_secs >= 0) render_idle_poweroff_banner(P, idle_po_secs);
     }
+    if (do_render) focus_ring_flush(g_fb, 1);   /* overlay / attract / lightbox cursors; decides snap-in */
     g_in_render = 0;
 
     uint64_t dt_us = monotonic_us() - t_start;

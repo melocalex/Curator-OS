@@ -181,7 +181,6 @@ static void render_details(const CuratorPalette *P) {
             int cov_x = 18, cov_y = hero_y + hero_h - cov_h - 10;
             fill_rounded(g_fb, cov_x - 3, cov_y - 3, cov_w + 6, cov_h + 6, 6, P->surface, 200);
             res_blit_contained(g_fb, P, cov_slot, cov_x, cov_y, cov_w, cov_h, 1);
-            draw_brass_brackets(g_fb, cov_x - 3, cov_y - 3, cov_w + 6, cov_h + 6, P->is_hc ? P->accent : RGB565(224, 174, 52));
             int rx = 18 + cov_w + 16, rw = C_W - rx - 18;
             int t_single = (typo_measure(TYPE_HERO_TITLE, gm_title(gi)) <= rw);
             int title_y = t_single ? (hero_y + hero_h - 96) : (hero_y + hero_h - 122);
@@ -757,7 +756,7 @@ static void render_details(const CuratorPalette *P) {
         /* TAB 4: DISCOVER MODE — Documented Relations + Experience C ("If You Love This, Try...") */
         int row_y = clip_y0;
         int row_h = 72, gap = 8;
-        int vis = view_h / (row_h + gap);
+        int vis = fit_rows(view_h, row_h, gap);
         if (vis < 1) vis = 1;
         int rel_cnt = d ? (int)d->relations_cnt : 0;
         int adj_cnt = v6_disc_adj_count(gi);

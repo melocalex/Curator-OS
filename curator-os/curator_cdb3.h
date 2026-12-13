@@ -291,14 +291,28 @@ static inline uint64_t c3_rd64(const uint8_t *p) {
     return (uint64_t)c3_rd32(p) | ((uint64_t)c3_rd32(p + 4) << 32);
 }
 
+/* Table-driven CRC32 (same polynomial and result as the bitwise loop, ~8x fewer operations per byte). */
+static uint32_t g_c3_crc_tab[256];
+static int      g_c3_crc_tab_ok = 0;
+
 static uint32_t c3_crc32_update(uint32_t crc, const uint8_t *data, size_t len) {
-    for (size_t i = 0; i < len; i++) {
-        crc ^= (uint32_t)data[i];
-        for (int b = 0; b < 8; b++)
-            crc = (crc >> 1) ^ (0xEDB88320u & (uint32_t)(-(int32_t)(crc & 1u)));
+    if (!g_c3_crc_tab_ok) {
+        for (uint32_t n = 0; n < 256; n++) {
+            uint32_t c = n;
+            for (int b = 0; b < 8; b++) c = (c >> 1) ^ (0xEDB88320u & (uint32_t)(-(int32_t)(c & 1u)));
+            g_c3_crc_tab[n] = c;
+        }
+        g_c3_crc_tab_ok = 1;
     }
+    for (size_t i = 0; i < len; i++)
+        crc = g_c3_crc_tab[(crc ^ data[i]) & 0xFFu] ^ (crc >> 8);
     return crc;
 }
+
+/* id -> game index lookup: game indices sorted by id string, built once per store open.
+ * NULL when the store has more than 65,535 games (cdb3_find_id then falls back to a linear scan). */
+static uint16_t *g_c3_id_sorted = NULL;
+static void c3_build_id_index(void);
 
 static uint32_t c3_crc32(const uint8_t *data, size_t len) {
     return ~c3_crc32_update(0xFFFFFFFFu, data, len);
@@ -360,6 +374,8 @@ static void c3_exhibit_body_clear(void) {
 
 static void cdb3_close(void) {
     csp_close_all();
+    free(g_c3_id_sorted);
+    g_c3_id_sorted = NULL;
     for (int i = 0; i < CDB3_DOSSIER_SLOTS; i++) c3_dossier_clear_slot(&g_cdb3.dossiers[i]);
     c3_exhibit_body_clear();
     if (g_cdb3.fp) { fclose(g_cdb3.fp); g_cdb3.fp = NULL; }
@@ -603,6 +619,7 @@ static int cdb3_open(const char *path) {
     g_cdb3.fp = f;
     g_cdb3.file_size = file_size;
     g_cdb3.loaded = 1;
+    c3_build_id_index();
     g_cdb3.mem_index_bytes =
         (size_t)game_cnt * sizeof(Cdb3IdxRec) +
         (size_t)str_len + 1u +
@@ -615,10 +632,38 @@ static int cdb3_open(const char *path) {
 }
 
 /* Resolve canonical OR migrated legacy game ID -> exact game index (-1 if absent) */
+static int c3_cmp_id_idx(const void *a, const void *b) {
+    uint16_t ia = *(const uint16_t *)a, ib = *(const uint16_t *)b;
+    int c = strcmp(c3_str(g_cdb3.games[ia].id_str), c3_str(g_cdb3.games[ib].id_str));
+    return c ? c : (ia < ib ? -1 : (ia > ib));   /* duplicates: lowest index first, like the linear scan */
+}
+
+static void c3_build_id_index(void) {
+    free(g_c3_id_sorted);
+    g_c3_id_sorted = NULL;
+    uint32_t n = g_cdb3.game_count;
+    if (n == 0 || n > 65535u) return;
+    g_c3_id_sorted = (uint16_t *)malloc((size_t)n * sizeof(uint16_t));
+    if (!g_c3_id_sorted) return;
+    for (uint32_t i = 0; i < n; i++) g_c3_id_sorted[i] = (uint16_t)i;
+    qsort(g_c3_id_sorted, n, sizeof(uint16_t), c3_cmp_id_idx);
+}
+
 static int cdb3_find_id(const char *id) {
     if (!g_cdb3.loaded || !id || !*id) return -1;
-    for (uint32_t i = 0; i < g_cdb3.game_count; i++) {
-        if (strcmp(c3_str(g_cdb3.games[i].id_str), id) == 0) return (int)i;
+    if (g_c3_id_sorted) {
+        uint32_t lo = 0, hi = g_cdb3.game_count;
+        while (lo < hi) {
+            uint32_t mid = lo + (hi - lo) / 2u;
+            if (strcmp(c3_str(g_cdb3.games[g_c3_id_sorted[mid]].id_str), id) < 0) lo = mid + 1u;
+            else hi = mid;
+        }
+        if (lo < g_cdb3.game_count && strcmp(c3_str(g_cdb3.games[g_c3_id_sorted[lo]].id_str), id) == 0)
+            return (int)g_c3_id_sorted[lo];
+    } else {
+        for (uint32_t i = 0; i < g_cdb3.game_count; i++) {
+            if (strcmp(c3_str(g_cdb3.games[i].id_str), id) == 0) return (int)i;
+        }
     }
     for (uint32_t m = 0; m < g_cdb3.mig_count; m++) {
         if (strcmp(c3_str(g_cdb3.migs[m].old_id_str), id) == 0) {

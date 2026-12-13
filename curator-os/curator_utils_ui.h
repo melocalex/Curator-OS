@@ -67,7 +67,7 @@ static void util_save_clock(void) {
 }
 
 static void render_clock_modal(const CuratorPalette *P) {
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 240 : 185);
+    modal_scrim(g_fb, P, P->is_hc ? 240 : 185);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int mw = 480, mh = 228, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
     draw_card(g_fb, P, mx, my, mw, mh, 14, 0);
@@ -194,7 +194,7 @@ static void util_open_logs_modal(void) {
 }
 
 static void render_logs_modal(const CuratorPalette *P) {
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 245 : 210);
+    modal_scrim(g_fb, P, P->is_hc ? 245 : 210);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int mw = 604, mh = 420, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
     draw_card(g_fb, P, mx, my, mw, mh, 12, 0);
@@ -230,7 +230,7 @@ static void render_logs_modal(const CuratorPalette *P) {
 
 /* ---- Gaming Journal & Personal Stats Modal ---- */
 static void render_stats_modal(const CuratorPalette *P) {
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 240 : 195);
+    modal_scrim(g_fb, P, P->is_hc ? 240 : 195);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int mw = 544, mh = 340, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
     draw_card(g_fb, P, mx, my, mw, mh, 14, 0);

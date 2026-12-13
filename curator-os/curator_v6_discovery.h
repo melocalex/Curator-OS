@@ -491,7 +491,6 @@ static void draw_vault_cartridge_tray(const CuratorPalette *P, const int *game_i
         fill_rounded(g_fb, cx + 6, cy + 3, cw - 12, 3, 1, pacc, 255);
         if (foc) {
             draw_focus_frame(g_fb, P, cx, cy, cw, ch, 8, 0);
-            draw_brass_brackets(g_fb, cx - 2, cy - 2, cw + 4, ch + 4, P->focus);
         } else if (P->is_hc) {
             stroke_rounded(g_fb, cx, cy, cw, ch, 8, 1, P->separator);
         }
@@ -730,7 +729,6 @@ static void render_brazil_shelf(const CuratorPalette *P) {
         int cov_x = C_W - cov_w - 20, cov_y = stage_y + 16;
         fill_rounded(g_fb, cov_x - 3, cov_y - 3, cov_w + 6, cov_h + 6, 6, P->surface, 200);
         draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cov_x, cov_y, cov_w, cov_h, 0);
-        draw_brass_brackets(g_fb, cov_x - 3, cov_y - 3, cov_w + 6, cov_h + 6, P->positive);
 
         int lx = 22, lw = cov_x - lx - 18;
         const char *basis = pt ? v6_disc_str(sel_b->basis_pt_off) : v6_disc_str(sel_b->basis_en_off);
@@ -852,7 +850,7 @@ static void apply_lang_welcome_choice(int sel) {
 }
 
 static void render_lang_welcome_modal(const CuratorPalette *P) {
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 245 : 210);
+    modal_scrim(g_fb, P, P->is_hc ? 245 : 210);
     hit_add(0, 0, C_W, C_H, HIT_NONE, 0, 0);
 
     int mw = 588, mh = 344, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
@@ -871,7 +869,6 @@ static void render_lang_welcome_modal(const CuratorPalette *P) {
         fill_rounded(g_fb, cx, cy, cw, 5, 2, foc ? P->accent : P->border, 255);
         if (foc) {
             draw_focus_frame(g_fb, P, cx, cy, cw, ch, 12, 0);
-            draw_brass_brackets(g_fb, cx - 2, cy - 2, cw + 4, ch + 4, P->focus);
         } else {
             stroke_rounded(g_fb, cx, cy, cw, ch, 12, 1, P->border);
         }

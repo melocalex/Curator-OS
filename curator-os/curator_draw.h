@@ -34,17 +34,21 @@ static inline void draw_reset_clip_y(void) {
     g_clip_y1 = C_H;
 }
 
+/* RGB565 alpha blend on all three channels at once: the pixel is spread to 0x07E0F81F so every channel
+ * has headroom for a 5-bit alpha multiply (2 multiplies per pixel instead of 6 + 3 divides).
+ * Alpha is quantized to 1/32 steps, which is below what RGB565 can show on most gradients. */
+#define R565_SPREAD(c) ((((uint32_t)(c)) | ((uint32_t)(c) << 16)) & 0x07E0F81Fu)
 static inline uint16_t blend565(uint16_t dst, uint16_t src, uint8_t alpha) {
     if (alpha >= 252) return src;
     if (alpha <= 3)   return dst;
-    uint32_t a = alpha;
-    uint32_t inv = 255 - a;
-    uint32_t sr = (src >> 11) & 31, sg = (src >> 5) & 63, sb = src & 31;
-    uint32_t dr = (dst >> 11) & 31, dg = (dst >> 5) & 63, db = dst & 31;
-    uint32_t r = (sr * a + dr * inv) / 255;
-    uint32_t g = (sg * a + dg * inv) / 255;
-    uint32_t b = (sb * a + db * inv) / 255;
-    return (uint16_t)((r << 11) | (g << 5) | b);
+    uint32_t a = ((uint32_t)alpha + 4u) >> 3;          /* 1..32 */
+    uint32_t r = ((R565_SPREAD(src) * a + R565_SPREAD(dst) * (32u - a)) >> 5) & 0x07E0F81Fu;
+    return (uint16_t)(r | (r >> 16));
+}
+/* Same blend with the constant source term precomputed once per fill (1 multiply per pixel). */
+static inline uint16_t blend565_pre(uint16_t dst, uint32_t src_x_a, uint32_t inv_a) {
+    uint32_t r = ((src_x_a + R565_SPREAD(dst) * inv_a) >> 5) & 0x07E0F81Fu;
+    return (uint16_t)(r | (r >> 16));
 }
 
 static inline void put_px(uint16_t *fb, int x, int y, uint16_t col) {
@@ -70,10 +74,26 @@ static void fill_rect_alpha(uint16_t *fb, int x, int y, int w, int h, uint16_t c
     int x0 = x < 0 ? 0 : x, y0 = y < g_clip_y0 ? g_clip_y0 : y;
     int x1 = x + w > C_W ? C_W : x + w;
     int y1 = y + h > g_clip_y1 ? g_clip_y1 : y + h;
+    if (a <= 3) return;
+    if (a >= 252) { fill_rect(fb, x, y, w, h, col); return; }
+    uint32_t a5 = ((uint32_t)a + 4u) >> 3, sa = R565_SPREAD(col) * a5, inv = 32u - a5;
     for (int yy = y0; yy < y1; yy++) {
         uint16_t *row = fb + yy * C_W;
-        for (int xx = x0; xx < x1; xx++) row[xx] = blend565(row[xx], col, a);
+        for (int xx = x0; xx < x1; xx++) row[xx] = blend565_pre(row[xx], sa, inv);
     }
+}
+
+/* Exact floor(sqrt(n)) without the FPU/libm (same result as (int)sqrtf for the small radii used here). */
+static inline int isqrt_i(int n) {
+    if (n <= 0) return 0;
+    unsigned v = (unsigned)n, res = 0, bit = 1u << 30;
+    while (bit > v) bit >>= 2;
+    while (bit) {
+        if (v >= res + bit) { v -= res + bit; res = (res >> 1) + bit; }
+        else res >>= 1;
+        bit >>= 2;
+    }
+    return (int)res;
 }
 
 static void fill_rounded(uint16_t *fb, int x, int y, int w, int h, int r, uint16_t col, uint8_t alpha) {
@@ -87,11 +107,11 @@ static void fill_rounded(uint16_t *fb, int x, int y, int w, int h, int r, uint16
         int inset = 0;
         if (dy < r) {
             int cy = r - dy - 1;
-            int dx = (int)sqrtf((float)(r * r - cy * cy));
+            int dx = isqrt_i(r * r - cy * cy);
             inset = r - dx;
         } else if (dy >= h - r) {
             int cy = dy - (h - r);
-            int dx = (int)sqrtf((float)(r * r - cy * cy));
+            int dx = isqrt_i(r * r - cy * cy);
             inset = r - dx;
         }
         int x0 = x + inset;
@@ -101,8 +121,9 @@ static void fill_rounded(uint16_t *fb, int x, int y, int w, int h, int r, uint16
         uint16_t *row = fb + py * C_W;
         if (alpha >= 252) {
             for (int xx = x0; xx < x1; xx++) row[xx] = col;
-        } else {
-            for (int xx = x0; xx < x1; xx++) row[xx] = blend565(row[xx], col, alpha);
+        } else if (alpha > 3) {
+            uint32_t a5 = ((uint32_t)alpha + 4u) >> 3, sa = R565_SPREAD(col) * a5, inv = 32u - a5;
+            for (int xx = x0; xx < x1; xx++) row[xx] = blend565_pre(row[xx], sa, inv);
         }
     }
 }
@@ -126,7 +147,7 @@ static void stroke_rounded(uint16_t *fb, int x, int y, int w, int h, int r, int 
         int prev_in = rr;
         for (int dy = 0; dy < rr; dy++) {
             int cy = rr - dy - 1;
-            int dx = (int)sqrtf((float)(rr * rr - cy * cy));
+            int dx = isqrt_i(rr * rr - cy * cy);
             int cur_in = rr - dx;
             int hi = (dy == 0) ? rr : prev_in;
             if (hi < cur_in) hi = cur_in;
@@ -152,28 +173,90 @@ static void draw_card(uint16_t *fb, const CuratorPalette *P,
         fill_rect(fb, x + corner, y + h - 1, w - 2 * corner, 1, P->separator);
 }
 
-/* Four corner brackets with an optional contrasting edge over artwork. */
+/* Subtle non-blocking focus micro-pulse & screen transition state (0 allocs, respects reduce_motion!) */
+static int g_focus_pulse = 0;
+static int g_trans_frames = 0;
+static int g_trans_dir = 0; /* +1 forward/down, -1 back/up */
+static int g_stage_fade = 0; /* 0..6 non-blocking artwork crossfade on selection change */
+
+/* ---- Selection cursor ----
+ * One cursor for every screen: a rounded 3 px ring (4 px in High Contrast) floating 2 px outside the
+ * focused item, so the item itself stays untouched. When focus moves it snaps in from a few pixels
+ * further out (the 5-frame focus pulse; off under Reduce Motion).
+ * Rings are queued and painted by focus_ring_flush() after the screen (and again after overlays), so a
+ * neighbour drawn later in the same loop can never cut through the cursor. Colours and the vertical clip
+ * are captured at queue time: some screens pass a palette that lives on their stack. */
+typedef struct {
+    int16_t  x, y, w, h, r, clip_y0, clip_y1;
+    uint16_t col, outer;
+    uint8_t  thick, over;
+} FocusRingReq;
+#define FOCUS_RING_MAX 8
+static FocusRingReq g_focus_q[FOCUS_RING_MAX];
+static int          g_focus_qn = 0;
+
+static void focus_ring_paint(uint16_t *fb, const FocusRingReq *q) {
+    int pulse = (!g_prefs.reduce_motion && g_focus_pulse > 0) ? g_focus_pulse : 0;
+    int o = 2 + q->thick + pulse;
+    int r = (q->r < 4 ? 4 : q->r) + o;
+    int sy0 = g_clip_y0, sy1 = g_clip_y1;
+    g_clip_y0 = q->clip_y0; g_clip_y1 = q->clip_y1;
+    if (q->over)
+        stroke_rounded(fb, q->x - o - 1, q->y - o - 1, q->w + 2 * o + 2, q->h + 2 * o + 2, r + 1, 1, q->outer);
+    stroke_rounded(fb, q->x - o, q->y - o, q->w + 2 * o, q->h + 2 * o, r, q->thick, q->col);
+    g_clip_y0 = sy0; g_clip_y1 = sy1;
+}
+
 static void draw_focus_ring(uint16_t *fb, const CuratorPalette *P,
                             int x, int y, int w, int h, int r, int over_artwork) {
-    (void)r;
-    /* Stepped corners stay legible on a busy cover. Keep the interior clear. */
-    int edge = P->is_hc ? 3 : 2;
-    int left = x - 3, right = x + w + 2, top = y - 3, bottom = y + h + 2;
-    int arm = w < 40 || h < 24 ? 6 : 11;
-    for (int side = 0; side < 2; side++) {
-        int vx = side ? right - edge + 1 : left;
-        int hx = side ? right - arm + 1 : left;
-        for (int end = 0; end < 2; end++) {
-            int hy = end ? bottom - edge + 1 : top;
-            int vy = end ? bottom - arm + 1 : top;
-            if (over_artwork) {
-                fill_rect(fb, hx-1, hy-1, arm+2, edge+2, P->focus_outer);
-                fill_rect(fb, vx-1, vy-1, edge+2, arm+2, P->focus_outer);
-            }
-            fill_rect(fb, hx, hy, arm, edge, P->focus);
-            fill_rect(fb, vx, vy, edge, arm, P->focus);
-        }
+    FocusRingReq q;
+    q.x = (int16_t)x; q.y = (int16_t)y; q.w = (int16_t)w; q.h = (int16_t)h; q.r = (int16_t)r;
+    q.clip_y0 = (int16_t)g_clip_y0; q.clip_y1 = (int16_t)g_clip_y1;
+    q.col = P->focus; q.outer = P->focus_outer;
+    q.thick = (uint8_t)(P->is_hc ? 4 : 3);
+    q.over = (uint8_t)(over_artwork ? 1 : 0);
+    if (g_focus_qn < FOCUS_RING_MAX) g_focus_q[g_focus_qn++] = q;
+    else focus_ring_paint(fb, &q);
+}
+
+/* Topmost cursor painted this frame (overlays flush after the screen, so theirs wins). */
+static FocusRingReq g_focus_frame_top;
+static int          g_focus_frame_has = 0;
+
+/* Paint queued rings. `end_of_frame` = 1 on the last flush of a rendered frame: only then is the
+ * snap-in decided, from the topmost ring, so a screen ring and an overlay ring in the same frame can
+ * never look like a "move" to each other (that would re-arm the pulse, and the redraw, forever). */
+static void focus_ring_flush(uint16_t *fb, int end_of_frame) {
+    for (int i = 0; i < g_focus_qn; i++) focus_ring_paint(fb, &g_focus_q[i]);
+    if (g_focus_qn > 0) { g_focus_frame_top = g_focus_q[g_focus_qn - 1]; g_focus_frame_has = 1; }
+    g_focus_qn = 0;
+    if (!end_of_frame) return;
+    /* Snap-in when the cursor lands on a different item (a jump, a new size), not when content scrolls
+     * under it by a few pixels. The pulse re-arms the redraw for its frames, then everything is still. */
+    static int16_t s_last_x = -1, s_last_y = -1, s_last_w = -1, s_last_h = -1;
+    if (g_focus_frame_has) {
+        const FocusRingReq *q = &g_focus_frame_top;
+        int dx = q->x - s_last_x, dy = q->y - s_last_y;
+        if (s_last_w >= 0 && !g_prefs.reduce_motion && g_focus_pulse == 0 &&
+            (q->w != s_last_w || q->h != s_last_h || dx > 30 || dx < -30 || dy > 30 || dy < -30))
+            g_focus_pulse = 4;
+        s_last_x = q->x; s_last_y = q->y; s_last_w = q->w; s_last_h = q->h;
     }
+    g_focus_frame_has = 0;
+}
+
+/* Full-screen modal dim. When the frame skipped the screen behind a large modal (g_modal_bg_flat), the
+ * framebuffer is plain canvas, so the dim is one flat colour instead of a per-pixel blend. */
+static int g_modal_bg_flat = 0;
+static void modal_scrim(uint16_t *fb, const CuratorPalette *P, uint8_t a) {
+    if (g_modal_bg_flat) fill_rect(fb, 0, 0, C_W, C_H, blend565(P->canvas, P->scrim, a));
+    else                 fill_rect_alpha(fb, 0, 0, C_W, C_H, P->scrim, a);
+}
+
+/* Number of rows of height `row` separated by `gap` that fit in `avail` px (the last row needs no gap). */
+static inline int fit_rows(int avail, int row, int gap) {
+    int n = (avail + gap) / (row + gap);
+    return n < 1 ? 1 : n;
 }
 
 /* 512-entry O(1) Ellipsized-String Cache (eliminates quadratic re-shaping & double-shaping!) */
@@ -189,12 +272,6 @@ typedef struct {
 } EllipCacheEntry;
 static EllipCacheEntry g_ellip_cache[ELLIP_CACHE_SZ];
 
-/* Subtle non-blocking focus micro-pulse & screen transition state (0 allocs, respects reduce_motion!) */
-static int g_focus_pulse = 0;
-static int g_trans_frames = 0;
-static int g_trans_dir = 0; /* +1 forward/down, -1 back/up */
-static int g_stage_fade = 0; /* 0..6 non-blocking artwork crossfade on selection change */
-
 static inline void ui_trigger_focus_pulse(void) {
     if (!g_prefs.reduce_motion) g_focus_pulse = 5;
 }
@@ -203,24 +280,6 @@ static inline void ui_trigger_transition(int dir) {
 }
 static inline void ui_trigger_stage_fade(void) {
     if (!g_prefs.reduce_motion) g_stage_fade = 6;
-}
-
-/* Signature Living Cartridge Museum corner brackets (crisp 9px tactile selection ticks) */
-static void draw_brass_brackets(uint16_t *fb, int x, int y, int w, int h, uint16_t col) {
-    int arm = 9, th = 2;
-    if (w < 24 || h < 24) return;
-    /* Top-left */
-    fill_rect(fb, x, y, arm, th, col);
-    fill_rect(fb, x, y, th, arm, col);
-    /* Top-right */
-    fill_rect(fb, x + w - arm, y, arm, th, col);
-    fill_rect(fb, x + w - th, y, th, arm, col);
-    /* Bottom-left */
-    fill_rect(fb, x, y + h - th, arm, th, col);
-    fill_rect(fb, x, y + h - arm, th, arm, col);
-    /* Bottom-right */
-    fill_rect(fb, x + w - arm, y + h - th, arm, th, col);
-    fill_rect(fb, x + w - th, y + h - arm, th, arm, col);
 }
 
 static inline uint64_t ellip_fnv1a(const char *s) {
@@ -312,23 +371,25 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
 static void draw_menu_command(uint16_t *fb, const CuratorPalette *P, int x, int y,
                               int w, int h, const char *label, int focus, TypoRole role,
                               int primary, int artwork) {
-    int indent = 17, width = w - indent - 3;
-    if (width < 12) return;
+    /* Solid console-style key: primary = accent cap, secondary = raised cap, both with a 2 px darker
+     * bottom lip so they read as pressable over any background (photography included). Focus is the
+     * shared cursor ring around the key. */
+    if (w < 16 || h < 12) return;
+    int r = h >= 28 ? 8 : 6;
+    uint16_t cap = primary ? P->accent : (focus ? P->raised : P->surface);
+    uint16_t ink = primary ? P->on_accent : P->text;
+    uint16_t lip = blend565(cap, P->is_dark ? RGB565(0, 0, 0) : P->text, P->is_dark ? 120 : 70);
+    if (P->is_hc) lip = P->border;
+    fill_rounded(fb, x, y + 2, w, h - 2, r, lip, 255);
+    fill_rounded(fb, x, y, w, h - 2, r, cap, 255);
+    if (!primary) stroke_rounded(fb, x, y, w, h - 2, r, 1, P->is_hc ? P->border : P->separator);
+    int width = w - 16;
     int tw = typo_measure(role, label);
     if (tw > width) tw = width;
-    int tx = x + (w - tw - indent) / 2 + indent;
-    int ty = y + (h - typo_spec(role).line_h) / 2;
-    /* A small backing protects the lettering over gameplay photography. */
-    if (artwork || P->is_hc)
-        fill_rect(fb, tx - indent, y + 1, tw + indent + 2, h - 2, P->surface);
-    draw_role_text(fb, tx + 1, ty + 1, width, label, P->canvas, role);
-    draw_role_text(fb, tx, ty, width, label, focus || primary ? P->text : P->text2, role);
-    if (focus) {
-        int cx = tx - 13, cy = y + h / 2;
-        for (int i = 0; i < 5; i++)
-            fill_rect(fb, cx + 2 * i, cy - (4 - i), 2, 9 - 2 * i, P->focus);
-        fill_rect(fb, tx, y + h - 3, tw, P->is_hc ? 3 : 2, P->focus);
-    }
+    int tx = x + (w - tw) / 2;
+    int ty = y + (h - 2 - typo_spec(role).line_h) / 2;
+    draw_role_text(fb, tx, ty, width, label, (primary || focus) ? ink : P->text2, role);
+    if (focus) draw_focus_ring(fb, P, x, y, w, h, r, artwork);
 }
 
 static void draw_primary_btn_ex(uint16_t *fb, const CuratorPalette *P, int x, int y,

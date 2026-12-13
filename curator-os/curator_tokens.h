@@ -74,11 +74,14 @@ static const CuratorPalette PALETTE_DAY = {
 
 /* Authored Night Palette — Quiet Cinema Lobby */
 static const CuratorPalette PALETTE_NIGHT = {
-    .canvas      = RGB565(19, 18, 17),
-    .surface     = RGB565(34, 32, 30),
-    .raised      = RGB565(54, 51, 46),
-    .border      = RGB565(110, 103, 92),
-    .separator   = RGB565(72, 67, 59),
+    /* Night tiers are spaced ~20 levels apart so cards, keys and tiles stay visible against the canvas
+     * on a 3.5" LCD (they were 15 apart and read as floating text). Worst case (on `raised`):
+     * text 10.7:1, text2 6.5:1, accent 6.8:1, focus 8.2:1. */
+    .canvas      = RGB565(16, 15, 14),
+    .surface     = RGB565(36, 34, 31),
+    .raised      = RGB565(60, 56, 50),
+    .border      = RGB565(118, 110, 98),
+    .separator   = RGB565(80, 74, 65),
     .text        = RGB565(250, 246, 230),
     .text2       = RGB565(202, 193, 174),
     .accent      = RGB565(0x70, 0xD7, 0xC7), /* #70D7C7 calm mint-teal */

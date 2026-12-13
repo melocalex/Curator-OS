@@ -2,6 +2,24 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v7.4.0] — 2026-12-13
+
+### Console Cursor & Keys, Night Legibility, No Repeated Information + Render/IO Performance
+
+- **One selection cursor everywhere (`curator_draw.h`):** the stepped corner brackets, the `▶` menu triangle and the decorative gold bracket frames around covers are gone. Every focusable item now uses a single rounded 3 px ring (4 px in High Contrast) floating 2 px outside the item, painted after the screen and again after overlays so neighbours can never cut through it. It snaps in over 4 frames when focus jumps to another item (off under Reduce Motion).
+- **Real buttons again:** primary / secondary actions (Play, Favorite, Learn the story, modal actions, console toolbar `L2 / Filter / Sort / SEL`, Museum wing portals) render as solid keys with a bottom lip instead of floating text.
+- **Night palette spacing:** canvas / surface / raised / separator tiers spaced ~20 levels apart so cards, tiles and keys stay visible. Worst-case contrast on `raised`: text 10.7:1, text2 6.5:1, accent 6.8:1, focus 8.2:1.
+- **Aligned grids:** Archive and Home shelves give every game the same tile and the same title type role (no lift, no font-size jump on focus); Archive's double selector removed.
+- **No repeated information:** Home hero pick strip no longer repeats the featured title; Exhibitions preview shows the teaser and cited-game count while compact rows carry category, era and title; Spotlight no longer shows the same screenshot twice.
+- **Wasted rows fixed:** visible-row math counted a trailing gap and dropped the last row in ~18 lists (`fit_rows()`); e.g. Creator detail now shows 4 games instead of 3.
+- **Performance (macOS sim verified, device timing not yet measured):**
+  - Stage backdrop inner loop: per-call column tables, zero per-pixel integer division (byte-identical output).
+  - `blend565` on packed RGB565 (2 multiplies, constant-colour fills 1 multiply per pixel).
+  - Large modals skip rendering the hidden screen behind them (flat dimmed margin), removing a full screen render + 307,200-px blend per frame and the hero-image slot contention.
+  - Table-driven CRC32; sorted id index for `cdb3_find_id` (binary search, 12 KiB); integer `isqrt` for rounded corners.
+  - Series and Sound Museum redraw at 30 Hz and only while something moves; USB mirror copy only while the bridge is running (Linux path, compile-verified).
+  - What-to-Play no longer preloads 3 unused dossiers per reroll.
+
 ## [v7.3.0] — 2026-12-13
 
 ### Offline-First RetroAchievements (`2,501` Verified Games + MIPS32r2 In-Game Pop-Ups), Cartridge Shelf Visual Overhaul (`design/estante-de-cartuchos`) & Dossier Polish

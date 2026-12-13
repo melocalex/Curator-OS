@@ -389,9 +389,10 @@ static void render_museum(const CuratorPalette *P) {
         int pw = typo_measure(TYPE_BADGE, plbl) + 16;
         int px = C_W - 14 - pw;
         if (px >= tx + 4) {
+            /* Accent, not the cursor colour: this badge is never the selection. */
             fill_rounded(g_fb, px, ty + 2, pw, 23, 6, P->raised, 255);
-            stroke_rounded(g_fb, px, ty + 2, pw, 23, 6, 1, P->focus);
-            draw_role_text(g_fb, px + 8, ty + 6, pw - 12, plbl, P->focus, TYPE_BADGE);
+            stroke_rounded(g_fb, px, ty + 2, pw, 23, 6, 1, P->separator);
+            draw_role_text(g_fb, px + 8, ty + 6, pw - 12, plbl, P->accent, TYPE_BADGE);
             hit_add(px, 39, pw, 37, HIT_MUSEUM_PASSPORT, 3, 0);
         }
     }
@@ -476,22 +477,20 @@ static void render_museum(const CuratorPalette *P) {
                 int cx = 16 + c * (cw + gap);
                 int cy = gy0 + r * (ch + gap);
                 int foc = (g_st.focus_zone == 1 && g_st.sel == idx);
-                int iy = cy + ((foc && !g_prefs.reduce_motion) ? -2 : 0);
-                /* Quiet archive exhibits; focused exhibit elevates with brass museum brackets! */
-                if (foc) {
-                    fill_rounded(g_fb, cx - 2, iy - 2, cw + 4, ch + 4, 10, P->raised, 255);
-                    draw_focus_frame(g_fb, P, cx - 2, iy - 2, cw + 4, ch + 4, 10, 0);
-                    draw_brass_brackets(g_fb, cx + 4, iy + 2, cw - 8, ch - 44, P->is_hc ? P->accent : RGB565(224, 174, 52));
-                } else if (P->is_hc) {
-                    stroke_rounded(g_fb, cx, iy, cw, ch, 8, 1, P->separator);
-                }
-                draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cx + 6, iy + 4, cw - 12, ch - 48, 0);
-                draw_role_text(g_fb, cx + 6, iy + ch - 40, cw - 12, gm_title(gi), foc ? P->text : P->text2, foc ? TYPE_ACTION : TYPE_META);
+                int iy = cy;
+                /* Every exhibit sits on the same tile so the grid reads as a grid whatever the art's
+                 * aspect; the focused tile lifts to `raised` and gets the shared cursor. Same type role
+                 * in both states so titles never jump. */
+                fill_rounded(g_fb, cx, iy, cw, ch, 8, foc ? P->raised : P->surface, 255);
+                if (P->is_hc) stroke_rounded(g_fb, cx, iy, cw, ch, 8, 1, P->separator);
+                if (foc) draw_focus_frame(g_fb, P, cx, iy, cw, ch, 8, 0);
+                draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cx + 6, iy + 6, cw - 12, ch - 50, 0);
+                draw_role_text(g_fb, cx + 8, iy + ch - 40, cw - 16, gm_title(gi), foc ? P->text : P->text2, TYPE_ACTION);
                 char m[64];
                 int yr = gm_year(gi);
                 if (yr > 0) snprintf(m, sizeof(m), "%d · %s", yr, gm_plat_name(gi));
                 else        snprintf(m, sizeof(m), "%s", gm_plat_name(gi));
-                draw_role_text(g_fb, cx + 6, iy + ch - 20, cw - 12, m, foc ? P->accent : P->disabled, TYPE_BADGE);
+                draw_role_text(g_fb, cx + 8, iy + ch - 20, cw - 16, m, foc ? P->accent : P->text2, TYPE_BADGE);
                 hit_add(cx, cy, cw, ch, HIT_CAT_GAME, idx, 0);
             }
         }
@@ -798,7 +797,7 @@ static void render_museum(const CuratorPalette *P) {
             int row_h = large ? 84 : 90;
             int gap = 8;
             int cw = (C_W - 38 - (cols - 1) * gap) / cols;
-            int vis_rows = ph / (row_h + gap);
+            int vis_rows = fit_rows(ph, row_h, gap);
             if (vis_rows < 1) vis_rows = 1;
             if (g_st.sel >= g_series_count) g_st.sel = g_series_count > 0 ? g_series_count - 1 : 0;
             int cur_row = g_st.sel / cols;
@@ -852,7 +851,7 @@ static void render_museum(const CuratorPalette *P) {
             } else if (g_journey_active_idx < 0 || g_journey_active_idx >= jcnt) {
                 /* Journey Overview List */
                 int row_h = large ? 96 : 86, gap = 8;
-                int vis = ph / (row_h + gap);
+                int vis = fit_rows(ph, row_h, gap);
                 if (vis < 1) vis = 1;
                 if (g_st.sel >= jcnt) g_st.sel = jcnt - 1;
                 if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
@@ -932,7 +931,7 @@ static void render_museum(const CuratorPalette *P) {
 
                 int sy0 = py + 48, sh = ph - 48;
                 int row_h = large ? 72 : 64, gap = 6;
-                int vis = sh / (row_h + gap);
+                int vis = fit_rows(sh, row_h, gap);
                 if (vis < 1) vis = 1;
                 if (g_st.sel >= scnt) g_st.sel = scnt > 0 ? scnt - 1 : 0;
                 if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
@@ -999,7 +998,7 @@ static void render_museum(const CuratorPalette *P) {
             }
             int rx = 16 + lw + 12, rw = C_W - rx - 20;
             int row_h = 42;
-            int vis = ph / (row_h + 4);
+            int vis = fit_rows(ph, row_h, 4);
             if (vis < 1) vis = 1;
             if (g_st.sel >= g_list_count) g_st.sel = g_list_count > 0 ? g_list_count - 1 : 0;
             if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
@@ -1075,31 +1074,36 @@ static void render_museum(const CuratorPalette *P) {
                         ? (int)g_cdb3.exhibit_games[fex->game_start] : -1;
             int has_bg = (lead_gi >= 0) ? draw_game_stage_backdrop(g_fb, P, lead_gi, 16, feat_y, C_W - 32, feat_h, 1) : 0;
             if (!has_bg) draw_atmos_stage(g_fb, P, 16, feat_y, C_W - 32, feat_h, P->accent);
-            stroke_rounded(g_fb, 16, feat_y, C_W - 32, feat_h, 10, 1, g_st.focus_zone == 1 ? P->focus : P->separator);
-            if (g_st.focus_zone == 1) draw_brass_brackets(g_fb, 14, feat_y - 2, C_W - 28, feat_h + 4, P->focus);
+            /* Preview of the focused essay, not a second selection: the cursor lives on the list row. */
+            stroke_rounded(g_fb, 16, feat_y, C_W - 32, feat_h, 10, 1, P->separator);
 
             if (lead_gi >= 0) {
                 draw_game_cover(g_fb, P, lead_gi, RES_VAR_CARD, C_W - 120, feat_y + 12, 90, feat_h - 24, 0);
             }
             int tx0 = 30, tw0 = C_W - 166;
+            /* Preview pane: the focused row right below already names the essay (category, era, title),
+             * so this pane shows what the row cannot: the teaser and how many cited games it walks through. */
             char fmeta[96];
-            snprintf(fmeta, sizeof(fmeta), "CURATOR MAGAZINE · #%02d · %s · %s",
-                     fei + 1, pt ? c3_str(fex->cat_pt_str) : c3_str(fex->cat_en_str), c3_str(fex->era_str));
-            fill_rect(g_fb, tx0, feat_y + 15, 3, 13, P->focus);
-            draw_role_text(g_fb, tx0 + 9, feat_y + 14, tw0 - 10, fmeta, P->focus, TYPE_BADGE);
+            snprintf(fmeta, sizeof(fmeta), "CURATOR MAGAZINE · #%02d  ·  %u %s",
+                     fei + 1, (unsigned)fex->game_count, pt ? "jogos citados" : "games featured");
+            fill_rect(g_fb, tx0, feat_y + 15, 3, 13, P->accent);
+            draw_role_text(g_fb, tx0 + 9, feat_y + 14, tw0 - 10, fmeta, P->accent, TYPE_BADGE);
 
-            const char *fttl = pt ? c3_str(fex->title_pt_str) : c3_str(fex->title_en_str);
-            const char *fhk  = pt ? c3_str(fex->hook_pt_str)  : c3_str(fex->hook_en_str);
-            int fth = draw_role_wrapped(g_fb, tx0, feat_y + 34, tw0, 2, fttl, P->text, TYPE_SECTION, feat_y + 30, feat_y + 84);
-            if (fhk[0]) draw_role_wrapped_clean(g_fb, tx0, feat_y + 38 + fth, tw0, 2, fhk, P->text2, TYPE_META, feat_y + 36 + fth, feat_y + feat_h - 10);
+            const char *fhk = pt ? c3_str(fex->hook_pt_str) : c3_str(fex->hook_en_str);
+            if (!fhk[0]) fhk = pt ? c3_str(fex->title_pt_str) : c3_str(fex->title_en_str);
+            int hk_lines = (feat_h - 50) / typo_spec(TYPE_BODY).line_h;
+            draw_role_wrapped_clean(g_fb, tx0, feat_y + 38, tw0, hk_lines, fhk, P->text, TYPE_BODY,
+                                    feat_y + 34, feat_y + feat_h - 6);
             hit_add(16, feat_y, C_W - 32, feat_h, HIT_MUSEUM_ROW, fei, g_st.sel);
         }
 
         int list_y = feat_y + feat_h + 6;
         int list_h = C_H - 36 - list_y;
-        int row_h = large ? 84 : 80;
+        /* Compact index rows (cover pair + category/era + title): the hook is already shown in the
+         * preview above, so repeating it per row only cost a row of space. */
+        int row_h = large ? 60 : 52;
         int gap = 6;
-        int vis = list_h / (row_h + gap);
+        int vis = fit_rows(list_h, row_h, gap);
         if (vis < 1) vis = 1;
         if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
         if (g_st.sel >= g_st.scroll + vis) g_st.scroll = g_st.sel - vis + 1;
@@ -1136,9 +1140,9 @@ static void render_museum(const CuratorPalette *P) {
                 }
             }
             for (int d = 0; d < drawn; d++) {
-                draw_game_cover(g_fb, P, picked[d], RES_VAR_THUMB, 24 + d * 58, ry + 8, 54, row_h - 16, 0);
+                draw_game_cover(g_fb, P, picked[d], RES_VAR_THUMB, 24 + d * 44, ry + 5, 40, row_h - 10, 0);
             }
-            int rx = (drawn > 0) ? 146 : 28;
+            int rx = (drawn > 0) ? 118 : 28;
             int rw = (C_W - 38) - (rx - 16) - 12;
             /* Museum Passport: count how many games in this exhibition the player has actually played! */
             int played_n = 0;
@@ -1179,12 +1183,9 @@ static void render_museum(const CuratorPalette *P) {
                      pt ? c3_str(ex->cat_pt_str) : c3_str(ex->cat_en_str),
                      c3_str(ex->era_str));
             draw_role_text(g_fb, rx, ry + 6, right_edge - rx - 4, tag, P->accent, TYPE_BADGE);
-            draw_role_text(g_fb, rx, ry + 22, rw,
+            draw_role_text(g_fb, rx, ry + row_h - 27, rw,
                            pt ? c3_str(ex->title_pt_str) : c3_str(ex->title_en_str),
-                           P->text, TYPE_ACTION);
-            draw_role_wrapped_clean(g_fb, rx, ry + 42, rw, 2,
-                                    pt ? c3_str(ex->hook_pt_str) : c3_str(ex->hook_en_str),
-                                    P->text2, TYPE_META, ry + 40, ry + row_h - 2);
+                           foc ? P->text : P->text2, TYPE_ACTION);
             hit_add(16, ry, C_W - 38, row_h, HIT_MUSEUM_ROW, ei, pos_i);
         }
         draw_scrollbar(g_fb, P, C_W - 14, list_y, list_h, g_st.scroll, ecnt, vis);
@@ -1411,8 +1412,8 @@ static void render_series_detail(const CuratorPalette *base_P) {
         draw_role_text(g_fb, C_W - 16 - mw, 8, mw + 4, mood, P->accent, TYPE_BADGE);
     }
 
-    static unsigned s_series_frame = 0;
-    s_series_frame++;
+    /* Wall-clock frame counter (not a render counter): the backdrop is redrawn at 30 Hz, motion speed stays the same. */
+    unsigned s_series_frame = g_usb_poll_tick;
     int ban_h = 120;
     fill_rect(g_fb, 0, 32, C_W, ban_h, P->surface);
     series_draw_backdrop(g_fb, P, sb->theme, 32, ban_h, s_series_frame);
@@ -1438,7 +1439,7 @@ static void render_series_detail(const CuratorPalette *base_P) {
     int gap = 8;
     int cw = (C_W - 38 - gap * (cols - 1)) / cols;
     int ch = 134;
-    int vis_rows = gh / (ch + gap);
+    int vis_rows = fit_rows(gh, ch, gap);
     if (vis_rows < 1) vis_rows = 1;
     if (g_st.sel >= sb->count) g_st.sel = sb->count > 0 ? sb->count - 1 : 0;
     int cur_row = g_st.sel / cols;
@@ -1490,7 +1491,7 @@ static void render_year_picker(const CuratorPalette *P) {
     tl_ensure_ready();
     int ac = g_tl_active_cnt;
     if (ac <= 0) { g_year_picker_open = 0; return; }
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 235 : 175);
+    modal_scrim(g_fb, P, P->is_hc ? 235 : 175);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
     int cols = 6;
     int max_vis = 36;
@@ -1542,7 +1543,7 @@ static void render_year_picker(const CuratorPalette *P) {
 /* ---- OVERLAY: TIMELINE FRANCHISE EVOLUTION PICKER ("Evolução ao longo dos anos") ---- */
 static void render_tl_series_picker(const CuratorPalette *P) {
     if (!g_tl_series_picker_open || !g_cdb3.loaded) return;
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 235 : 185);
+    modal_scrim(g_fb, P, P->is_hc ? 235 : 185);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
     int total = g_series_count + 1; /* 0 = All franchises, 1..g_series_count = franchise evolution */

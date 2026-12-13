@@ -835,12 +835,18 @@ static void render_home(const CuratorPalette *P) {
             for (int k = 0; k < row->count; k++) {
                 int x = 16 + k * (width + 8), selected = k == cur_col;
                 int game = row->items[k];
-                fill_rect(g_fb, x, rail_y, width, 50, selected ? P->raised : P->canvas);
+                fill_rounded(g_fb, x, rail_y, width, 50, 6, selected ? P->raised : P->canvas, 255);
                 draw_game_cover(g_fb, P, game, RES_VAR_THUMB, x + 4, rail_y + 4, 46, 41, 1);
-                draw_role_text(g_fb, x + 57, rail_y + 4, width - 63, row->sub[k], P->text2, TYPE_BADGE);
-                draw_role_text(g_fb, x + 57, rail_y + 22, width - 63, gm_title(game), P->text, TYPE_ACTION);
-                if (selected) fill_rect(g_fb, x, rail_y + 48, width, 2, P->accent);
-                if (selected && row_foc) draw_focus_frame(g_fb, P, x, rail_y, width, 50, 2, 0);
+                if (selected) {
+                    /* The hero above already shows this pick's title: the tab just names the slot. */
+                    draw_role_text(g_fb, x + 57, rail_y + 6, width - 63, row->sub[k], P->accent, TYPE_ACTION);
+                    draw_role_text(g_fb, x + 57, rail_y + 27, width - 63, pt ? "Em destaque" : "Now showing", P->text2, TYPE_BADGE);
+                } else {
+                    draw_role_text(g_fb, x + 57, rail_y + 4, width - 63, row->sub[k], P->text2, TYPE_BADGE);
+                    draw_role_text(g_fb, x + 57, rail_y + 22, width - 63, gm_title(game), P->text, TYPE_ACTION);
+                }
+                if (selected) fill_rect(g_fb, x + 6, rail_y + 47, width - 12, 3, P->accent);
+                if (selected && row_foc) draw_focus_frame(g_fb, P, x, rail_y, width, 50, 6, 0);
                 hit_add(x, rail_y, width, 50, HIT_HOME_PICK, k, 0);
             }
         } else if (visible && row->kind == HROW_VAULT_PORTALS) {
@@ -886,9 +892,12 @@ static void render_home(const CuratorPalette *P) {
             /* Only reserve right gallery column if a real screenshot asset actually exists or is loading */
             int gal_w = 0;
             const char *gp = "";
-            if (sd && sd->gallery_cnt > 0 && !large) {
-                gp = c3_dstr(sd, sd->gallery[0].thumb_r565_off);
-                if (!gp[0]) gp = c3_dstr(sd, sd->gallery[0].path_off);
+            /* Without box art the cover slot already shows screenshot #0, so the side column uses #1
+             * (or is dropped) instead of printing the same picture twice. */
+            int gk = gm_has_cover(gi) ? 0 : 1;
+            if (sd && sd->gallery_cnt > gk && !large) {
+                gp = c3_dstr(sd, sd->gallery[gk].thumb_r565_off);
+                if (!gp[0]) gp = c3_dstr(sd, sd->gallery[gk].path_off);
                 const ResImgSlot *gslot = NULL;
                 int gst = gp[0] ? res_art_query(gp, RES_VAR_CARD, 1, &gslot) : RES_ST_MISSING;
                 if (gst == RES_ST_READY || gst == RES_ST_PENDING) gal_w = 136;
@@ -950,30 +959,26 @@ static void render_home(const CuratorPalette *P) {
                 int gi = row->items[first + k];
                 int cx = 16 + k * (cw + gap);
                 int foc = row_foc && (first + k == cur_col);
-                int lift = (foc && !g_prefs.reduce_motion) ? -3 : 0;
-                int iy = cy + lift;
+                int iy = cy;
 
-                /* Unfocused game boxes sit quiet & frameless on the canvas; ONLY the focused box elevates! */
-                if (foc) {
-                    fill_rounded(g_fb, cx - 2, iy - 2, cw + 4, ch + 4, 10, P->raised, 255);
-                    draw_focus_frame(g_fb, P, cx - 2, iy - 2, cw + 4, ch + 4, 10, 0);
-                } else if (P->is_hc) {
-                    stroke_rounded(g_fb, cx, iy, cw, ch, 8, 1, P->separator);
-                }
+                /* Same tile under every box (art aspects vary a lot); the focused one lifts to `raised`
+                 * and gets the cursor. Same type role in both states so the row never jumps. */
+                fill_rounded(g_fb, cx, iy, cw, ch, 8, foc ? P->raised : P->surface, 255);
+                if (P->is_hc) stroke_rounded(g_fb, cx, iy, cw, ch, 8, 1, P->separator);
+                if (foc) draw_focus_frame(g_fb, P, cx, iy, cw, ch, 8, 0);
 
-                int art_h = ch - 42;
-                draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cx + 4, iy + 4, cw - 8, art_h, 0);
+                int art_h = ch - 44;
+                draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cx + 5, iy + 5, cw - 10, art_h, 0);
 
                 char eye[64], st[96];
                 format_card_title(gm_title(gi), gm_series(gi), eye, sizeof(eye), st, sizeof(st));
                 const char *disp_title = (st[0]) ? st : gm_title(gi);
-                draw_role_text(g_fb, cx + 4, iy + art_h + 7, cw - 8, disp_title,
-                               foc ? P->text : P->text2, foc ? TYPE_ACTION : TYPE_META);
-                if (foc || row->kind == HROW_JOURNEY_SHELF) {
-                    const char *sub_txt = row->sub[first + k][0] ? row->sub[first + k] : gm_plat_name(gi);
-                    draw_role_text(g_fb, cx + 4, iy + art_h + 25, cw - 8, sub_txt, foc ? P->accent : P->text2, TYPE_BADGE);
-                } else {
-                    draw_role_text(g_fb, cx + 4, iy + art_h + 25, cw - 8, gm_plat_name(gi), P->disabled, TYPE_BADGE);
+                draw_role_text(g_fb, cx + 7, iy + art_h + 8, cw - 14, disp_title,
+                               foc ? P->text : P->text2, TYPE_ACTION);
+                {
+                    const char *sub_txt = ((foc || row->kind == HROW_JOURNEY_SHELF) && row->sub[first + k][0])
+                                        ? row->sub[first + k] : gm_plat_name(gi);
+                    draw_role_text(g_fb, cx + 7, iy + art_h + 26, cw - 14, sub_txt, foc ? P->accent : P->text2, TYPE_BADGE);
                 }
                 hit_add(cx, cy, cw, ch, HIT_HOME_SHELF_ITEM, ri, first + k);
             }

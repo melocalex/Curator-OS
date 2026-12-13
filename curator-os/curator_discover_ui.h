@@ -114,9 +114,8 @@ static void wtp_build_picks(void) {
             g_wtp_picks[g_wtp_count++] = gi;
         }
     }
-    for (int k = 0; k < g_wtp_count; k++) {
-        (void)cdb3_get_dossier(g_wtp_picks[k]);
-    }
+    /* No dossier preload: the What-to-Play cards only use the resident index, and Play / Details load
+     * their own dossier. Preloading 3 here cost 3 SD reads per reroll and evicted useful cache slots. */
     if (g_wtp_sel >= g_wtp_count) g_wtp_sel = g_wtp_count > 0 ? g_wtp_count - 1 : 0;
 }
 
@@ -252,7 +251,7 @@ static void draw_reason_badge_pill(const CuratorPalette *P, int x, int y, const 
 
 static void render_surprise_modal(const CuratorPalette *P) {
     int pt = (g_prefs.language == LANG_PT);
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 240 : 185);
+    modal_scrim(g_fb, P, P->is_hc ? 240 : 185);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
     int mw = 596, mh = 408, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
@@ -285,7 +284,6 @@ static void render_surprise_modal(const CuratorPalette *P) {
             int cw = 166, ch = 236, cx = mx + 22, cy = my + 50;
             draw_platform_motif(g_fb, P, gm_plat_id(gi), cx, cy, cw, ch);
             stroke_rounded(g_fb, cx, cy, cw, ch, 10, 2, pacc);
-            draw_brass_brackets(g_fb, cx - 3, cy - 3, cw + 6, ch + 6, P->focus);
             int qw = typo_measure(TYPE_HERO_TITLE, "???");
             draw_role_text(g_fb, cx + (cw - qw) / 2, cy + ch - 68, cw - 16, "???", P->focus, TYPE_HERO_TITLE);
             int uw = typo_measure(TYPE_BADGE, T(STR_MYSTERY_UNIDENTIFIED));
@@ -376,7 +374,6 @@ static void render_surprise_modal(const CuratorPalette *P) {
             int cw = 152, ch = 200, cx = mx + 22, cy = my + 58;
             fill_rounded(g_fb, cx - 3, cy - 3, cw + 6, ch + 6, 6, P->surface, 205);
             draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cx, cy, cw, ch, 0);
-            draw_brass_brackets(g_fb, cx - 3, cy - 3, cw + 6, ch + 6, P->focus);
 
             int rx = cx + cw + 18, rw = mx + mw - 22 - rx;
             draw_role_wrapped(g_fb, rx, cy, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, cy, cy + 66);
@@ -555,7 +552,7 @@ static void render_secrets_drawer(const CuratorPalette *P) {
     if (cnt > 0 && g_secrets_sel >= cnt) g_secrets_sel = cnt - 1;
     if (g_secrets_sel < 0) g_secrets_sel = 0;
 
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 240 : 195);
+    modal_scrim(g_fb, P, P->is_hc ? 240 : 195);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
     int mw = 584, mh = 412, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
@@ -655,7 +652,7 @@ static void render_version_explorer_modal(const CuratorPalette *P) {
     int gi = g_ver_exp_gi;
     const Cdb3Dossier *d = cdb3_render_dossier(gi, 0);
 
-    fill_rect_alpha(g_fb, 0, 0, C_W, C_H, P->scrim, P->is_hc ? 240 : 195);
+    modal_scrim(g_fb, P, P->is_hc ? 240 : 195);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
 
     int mw = 592, mh = 408, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
@@ -862,7 +859,7 @@ static void render_virtual_shelf(const CuratorPalette *P, int body_y, int body_h
         draw_scrollbar(g_fb, P, C_W - 14, sy, sh, g_st.scroll, (g_list_count + cols - 1) / cols, vis_rows);
     } else {
         int row_h = large ? 48 : 42;
-        int vis = sh / (row_h + 4);
+        int vis = fit_rows(sh, row_h, 4);
         if (vis < 1) vis = 1;
         if (g_st.sel >= g_list_count) g_st.sel = g_list_count - 1;
         if (g_st.sel < g_st.scroll) g_st.scroll = g_st.sel;
