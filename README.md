@@ -1,10 +1,10 @@
-# Curator OS v7.0 — The Living Cartridge Museum
+# Curator OS v7.1 — The Living Cartridge Museum
 
 > **Curator OS should make you fall in love with a game before you even press Play.**
 
 **Curator OS** is an offline-first, controller-native (`640×480` RGB565 C99) retro gaming console OS, interactive video game museum, and community-driven discovery engine built for the **R36HD** handheld (`HiChip HC16xx MIPS32r2`) and developed/previewed live on macOS via **R36HD Studio**.
 
-Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **full-bleed gameplay photography**, **dual-font console & print-magazine typography**, **bilingual historical dossiers (English & Português do Brasil)**, **4,747 structured community insights**, **453 ranked discoveries across 3 honest categories**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, and **63 verified Brazilian gaming memories**.
+Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **full-bleed gameplay photography**, **dual-font console & print-magazine typography**, **bilingual historical dossiers (English & Português do Brasil)**, **5,220 structured community insights**, **450 ranked discoveries across 3 honest categories (`112` Certified Hidden Gems)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **100% offline Museum Progression (Curator XP, 7 Archivist Ranks, 24 Handcrafted Milestones, 3 Curatorial Missions & 5 Unlockable Collector Palettes)**.
 
 ---
 
@@ -16,11 +16,11 @@ Every screenshot below was captured directly from the compiled C99 frontend (`64
 |---|---|
 | ![First-Run Language Picker](docs/screenshots/v61_00_first_run_language.png) | ![Curator OS v7 Home](docs/screenshots/v7_after/01_home.png) |
 
-| Discovery Vault — Certified Gems (78) | Discovery Vault — Community Picks (322) |
+| Discovery Vault — Certified Gems (112) | Discovery Vault — Community Picks (321) |
 |---|---|
 | ![Discovery Vault Certified](docs/screenshots/v7_after/04_hidden_gems_radar.png) | ![Discovery Vault Community](docs/screenshots/v7_after/14_vault_community.png) |
 
-| Discovery Vault — Forgotten & Curious (184) | Game Details — Full-Bleed Stage & Why People Love It |
+| Discovery Vault — Forgotten & Curious (191) | Game Details — Full-Bleed Stage & Why People Love It |
 |---|---|
 | ![Discovery Vault Curious](docs/screenshots/v7_after/15_vault_curious.png) | ![Game Details](docs/screenshots/v7_after/03_details_about.png) |
 
@@ -43,6 +43,29 @@ Every screenshot below was captured directly from the compiled C99 frontend (`64
 | Console Library (99.57% Real Gameplay Art) | Warm Parchment Day Mode |
 |---|---|
 | ![Console Library](docs/screenshots/v7_after/02_library.png) | ![Day Mode Home](docs/screenshots/v7_after/17_home_day_en.png) |
+
+| Curator Rank, XP & Collector Unlocks | Offline Curatorial Missions & 24 Milestones |
+|---|---|
+| ![Curator Rank Overview](docs/screenshots/v7_after/18_progression_overview.png) | ![Missions and Milestones](docs/screenshots/v7_after/19_missions_trophies.png) |
+
+| Unlockable Collector Theme — Famicom Crimson & Gold | Unlockable Collector Theme — TecToy Brazil Edition |
+|---|---|
+| ![Famicom Collector Theme](docs/screenshots/v7_after/20_theme_famicom_gold.png) | ![TecToy Brazil Theme](docs/screenshots/v7_after/21_theme_tectoy_brazil.png) |
+
+---
+
+## What's New in v7.1 — Wave 2 Discovery Boost & Offline Museum Progression
+
+- **Targeted X Research Wave 2 (`274` Borderline Games → `+34` New Certified Hidden Gems):**
+  - Ran multilingual alias/original-title X queries across all `274` borderline candidates (`134` games enriched, `+482` real gaming posts translated & noise-filtered via Anthropic Haiku 5.5 Batch).
+  - **Structured Insights:** `4,747` → **`5,220`** across `1,934` games (`2,207` games with clean X posts).
+  - **Certified Hidden Gems:** `78` → **`112`** (`+43.6%`), alongside **`321` Community Picks**, **`191` Forgotten & Curious** (`450` unique discoveries), and **`74` Brazilian Memory Vault** titles (`51` high-confidence).
+- **100% Offline Museum Progression & Collector Rewards (`curator-os/curator_v7_progression.h`):**
+  - **Curator XP & 7 Archivist Ranks:** Automatically computed from real SD activity (playing games, finishing titles, exploring Discovery Vault & Brazilian Memory Vault, reading Magazine essays, completing Journeys, earning Passport Stamps, writing Journal Notes, launching Mystery Cartridges, and completing Missions) — *Visitor → Cartridge Hunter → Rental Shop Regular → Field Historian → Senior Archivist → Museum Director → Living Legend*.
+  - **24 Handcrafted Museum Milestones:** Real retro-gaming achievements (*First Cartridge*, *Vault Diver*, *Certified Taste*, *Friday Rental Night*, *Child of TecToy*, *Time Traveler*, *Console Collector*, *Mystery Gambler*, *Cover to Cover*, *Journey Master*, *The Critic*, etc.) with subtle brass notifications.
+  - **3 Active Offline Curatorial Missions:** Rerollable anytime with `SELECT`; pressing `A` jumps straight to that unplayed Certified Gem, Brazilian Classic, Magazine Essay, or Mystery Cartridge. Zero broken calendar/daily streaks (R36HD has no RTC battery).
+  - **5 Unlockable Collector Palettes:** Ranks 2–6 unlock full console themes (*Famicom Crimson & Gold*, *Super Famicom 4-Color*, *Mega Drive Midnight Brass*, *TecToy Brazil Edition*, *Museum Emerald & Brass*) — **zero games or Museum wings are ever locked**.
+- **Language-Aware Default ROM Selection:** Choosing **English** automatically launches Original (English/World) ROMs across all `295` dual-ROM titles (falling back gracefully on Brazil-only exclusives), while **Português (Brasil)** launches PT-BR translations; per-game overrides stay available in *Version Explorer*.
 
 ---
 
@@ -77,9 +100,11 @@ Full BEFORE vs AFTER evaluation, pixel critique, and honest limitations: [`docs/
 | **Offline-First `640×480` C99 Console OS** | **Implemented** | Native macOS (`frogui_real.dylib`) + R36HD MIPS32r2 (`frogui_libretro_mips.so`), 100% offline from SD card |
 | **Supported Systems (9 Consoles + Ports)** | **Implemented** | NES, SNES, Mega Drive/Genesis, Master System, Game Gear, Sega 32X, Game Boy / GBC, GBA, Neo Geo Pocket Color + Ports (`6,120` catalog entries) |
 | **First-Run Language Picker (EN / PT-BR)** | **Implemented** | Prompts on first boot when `curator_prefs.cfg` is absent; instant live switching in Settings (`LANG_EN=0`, `LANG_PT=1`) |
-| **Discovery Vault (3 Categories · 453 Games)** | **Implemented** | `v6_discovery.bin` v2 (`428.2 KiB` RAM, `3.5–5.2 ms` load): `78` Certified + `322` Community + `184` Forgotten & Curious (`16` controlled qualities, anti-viral dominance cap) |
-| **Why People Love It & If You Love This, Try...** | **Implemented** | Controlled quality chips on `About` & `Opinions`; `14,339` documented + `13,068` algorithmic local links (`3,546` games) on `Related` |
-| **Brazilian Memory Vault (TecToy & Locadoras)** | **Implemented** | `63` gated titles (`40` high + `23` medium confidence, `0` isolated single-tweet leaks) with full-bleed stage & Cartridge Display Tray |
+| **Discovery Vault (3 Categories · 450 Games)** | **Implemented** | `v6_discovery.bin` v2 (`438.4 KiB` RAM, `3.7 ms` load): **`112` Certified** + **`321` Community** + **`191` Forgotten & Curious** (`16` controlled qualities, anti-viral dominance cap) |
+| **Why People Love It & If You Love This, Try...** | **Implemented** | Controlled quality chips on `About` & `Opinions`; `14,339` documented + `13,068` algorithmic local links (`3,553` games) on `Related` |
+| **Brazilian Memory Vault (TecToy & Locadoras)** | **Implemented** | **`74` gated titles** (`51` high + `23` medium confidence, `0` isolated single-tweet leaks) with full-bleed stage & Cartridge Display Tray |
+| **Offline Museum Progression & Collector Themes** | **Implemented** | Curator XP, `7` Archivist Ranks, `24` Handcrafted Milestones, `3` Rerollable Curatorial Missions, `5` Unlockable Collector Palettes (`user_progression.tsv`, zero locked games) |
+| **Language-Aware Default ROM Selection** | **Implemented** | English automatically launches Original (`USA`/World) ROMs on all `295` dual-ROM titles; PT-BR launches PT-BR translations; per-game override in *Version Explorer* |
 | **Surprise Me — Mystery Cartridge** | **Implemented** | Connected to Discovery Vault with `32`-game anti-repeat ring (`12/12` unique verified), `R1` progressive extra clue, and full-bleed gameplay reveal |
 | **Living Museum & Historical Timeline** | **Implemented** | 5-wing Grand Hall, `6,120`-game Archive, `29`-year Timeline (`1983–2008`) with Play Through History, `96` Series, Passport stamps |
 | **Curator Magazine (30 Bilingual Essays)** | **Implemented** | Featured Cover Stage, gameplay photography mastheads, playable cartridge strip, reading bookmarks, Attract Mode |
@@ -90,7 +115,7 @@ Full BEFORE vs AFTER evaluation, pixel critique, and honest limitations: [`docs/
 | **Inside the Machine & Sound Museum** | **Implemented** | Hardware exhibits + real-time 16-bit PCM chiptune synthesizer (silent on entry, zero exit leak, Reduce Motion respected) |
 | **Accessibility & Themes** | **Implemented** | Night, Warm Day Parchment, High Contrast (`#000000`), Large Text, Reduce Motion, Static Backgrounds, UI Sounds mute |
 | **Direct USB-C Live Mirror (`curator_mac_usb.ko`)** | **Experimental** | MIPS32r2 kernel module compiled & ABI-gated (`.text=3404B, $gp/$k0/$k1=0`); physical device streaming depends on host/cable setup |
-| **Targeted X Research Wave 2 (`275` borderline games)** | **Planned** | Ranked & costed (`\$2.25` for top `150` candidates in [`docs/V7_X_RESEARCH_OPPORTUNITIES.md`](docs/V7_X_RESEARCH_OPPORTUNITIES.md)); not yet executed |
+| **Targeted X Research Wave 2 (`274` borderline games)** | **Implemented** | Completed (`134` games enriched, `+482` translated posts, `78 -> 112` Certified Hidden Gems, `63 -> 74` Brazilian Memories) |
 
 ---
 

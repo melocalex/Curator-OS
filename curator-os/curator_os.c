@@ -911,6 +911,7 @@ typedef enum {
     HIT_CON_HARDWARE,
     HIT_MAG_CAT,
     HIT_MUSEUM_PASSPORT,
+    HIT_PROG_MISSION,
     HIT_MUSEUM_SOUND,
     HIT_MUSEUM_ATTRACT,
     HIT_MODAL_CLOSE
@@ -1014,6 +1015,7 @@ static void act_toggle_favorite(int gi);
 #define CURATOR_V6_DISC_DATA_ONLY
 #include "curator_v6_discovery.h"
 #undef CURATOR_V6_DISC_DATA_ONLY
+#include "curator_v7_progression.h"
 #include "curator_discover_ui.h"
 #include "curator_v5_home.h"
 
@@ -1613,7 +1615,6 @@ static void render_settings(const CuratorPalette *P) {
     draw_role_text(g_fb, C_W - 18 - iw, 58, iw + 4, info, P->text2, TYPE_BADGE);
 
     int pt = (g_prefs.language == LANG_PT);
-    const StrId acc_names[ACCENT_COUNT] = { STR_ACCENT_TEAL, STR_ACCENT_PURPLE, STR_ACCENT_SFC, STR_ACCENT_MEGA, STR_ACCENT_DMG };
     const char *font_names_pt[4] = { "Console Gamer (Chakra)", "Portátil (Nunito)", "Retrô (GamePocket)", "Editorial (Source)" };
     const char *font_names_en[4] = { "Console Gamer (Chakra)", "Handheld (Nunito)", "Retro (GamePocket)", "Editorial (Source)" };
     const char *labels[SETTINGS_COUNT] = {
@@ -1637,7 +1638,9 @@ static void render_settings(const CuratorPalette *P) {
     char vals[SETTINGS_COUNT][64];
     snprintf(vals[0], sizeof(vals[0]), "%s >", pt ? "Configurar" : "Configure");
     snprintf(vals[1], sizeof(vals[1]), "%s", g_prefs.appearance == APPEAR_DAY ? T(STR_DAY) : g_prefs.appearance == APPEAR_NIGHT ? T(STR_NIGHT) : T(STR_AUTOMATIC));
-    snprintf(vals[2], sizeof(vals[2]), "%s", T(acc_names[g_prefs.accent_theme % ACCENT_COUNT]));
+    snprintf(vals[2], sizeof(vals[2]), "%s%s",
+             prog_palette_name(g_prefs.accent_theme % ACCENT_COUNT, pt),
+             (g_prog.collector_unlocked < 5) ? (pt ? " (+temas)" : " (+unlocks)") : "");
     snprintf(vals[3], sizeof(vals[3]), "%s", (pt ? font_names_pt : font_names_en)[g_prefs.font_style % 4]);
     snprintf(vals[4], sizeof(vals[4]), "%02d:00 – %02d:00", g_prefs.auto_day_start, g_prefs.auto_night_start);
     snprintf(vals[5], sizeof(vals[5]), "%s", pt ? T(STR_LANG_NAME_PT) : T(STR_LANG_NAME_EN));
@@ -2196,10 +2199,16 @@ static void act_apply_setting(int idx, int dir) {
             curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
             return;
         case 1: g_prefs.appearance = (g_prefs.appearance + dir + 3) % 3; break;
-        case 2:
-            g_prefs.accent_theme = (g_prefs.accent_theme + dir + ACCENT_COUNT) % ACCENT_COUNT;
+        case 2: {
+            int next_t = g_prefs.accent_theme;
+            for (int tries = 0; tries < ACCENT_COUNT; tries++) {
+                next_t = (next_t + dir + ACCENT_COUNT) % ACCENT_COUNT;
+                if (prog_palette_unlocked(next_t)) break;
+            }
+            g_prefs.accent_theme = next_t;
             emu_sync_picoarch_skin();
             break;
+        }
         case 3:
             g_prefs.font_style = (g_prefs.font_style + dir + 4) % 4;
             curator_apply_font_style(g_prefs.font_style);
@@ -2484,7 +2493,7 @@ static void handle_input(void) {
                 else if (input_was_pressed(FROG_BTN_SELECT)) { mystery_pick_next(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
                 else if (input_was_pressed(FROG_BTN_Y) && gi >= 0) { g_surprise_open = 0; act_open_details_tab(gi, 0); }
                 else if (btn_confirm_pressed()) {
-                    if (g_surprise_btn == 0 && avail) { g_surprise_open = 0; attempt_launch_game(gi); }
+                    if (g_surprise_btn == 0 && avail) { g_surprise_open = 0; prog_on_mystery_launch(); attempt_launch_game(gi); }
                     else if (g_surprise_btn <= 1 && gi >= 0) { g_surprise_open = 0; act_open_details_tab(gi, 0); }
                     else { mystery_pick_next(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
                 }
@@ -3256,6 +3265,8 @@ void retro_init(void) {
     db_load_all();
     v6_load_packs();
     v6_disc_load();
+    prog_load(SD_ROOT);
+    prog_recompute(0);
     csx_load(SD_ROOT);
     journal_load(SD_ROOT);
     emu_load_overrides();
@@ -4121,7 +4132,7 @@ int curator_handle_click(int x, int y) {
                 else { g_note_ed_open = 0; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
                 return 1;
             case HIT_JOURNAL_TAB:
-                g_journal_tab = h->a % 3;
+                g_journal_tab = h->a % 4;
                 curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
                 return 1;
             case HIT_JOURNAL_ROW:
@@ -4179,7 +4190,10 @@ int curator_handle_click(int x, int y) {
                 curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
                 return 1;
             case HIT_MUSEUM_PASSPORT:
-                open_journal_passport_modal(2);
+                open_journal_passport_modal(h->a >= 0 && h->a <= 3 ? h->a : 2);
+                return 1;
+            case HIT_PROG_MISSION:
+                prog_activate_mission(h->a);
                 return 1;
             case HIT_MUSEUM_SOUND:
                 open_sound_museum(h->a > 0 ? h->a : 1);
@@ -4272,8 +4286,8 @@ int curator_qa_v6_radar_count(void)        { return v6_disc_radar_count(); }
 int curator_qa_v6_cat_count(int cat)       { return v6_disc_cat_count(cat); }
 int curator_qa_v6_brazil_count(void)       { return v6_disc_brazil_count(); }
 int curator_qa_v6_adj_count(int gi)        { return v6_disc_adj_count(gi); }
-void curator_qa_open_radar(int tab)        { g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_radar(tab); }
-void curator_qa_open_brazil(int tab)       { g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_brazil_shelf(tab); }
+void curator_qa_open_radar(int tab)        { g_stats_modal_open = g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_radar(tab); }
+void curator_qa_open_brazil(int tab)       { g_stats_modal_open = g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_brazil_shelf(tab); }
 void curator_qa_open_mystery(void)         { g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; open_mystery_modal(); }
 void curator_qa_mystery_next(void)         { g_redraw_frames = REDRAW_SETTLE_FRAMES; mystery_pick_next(); }
 void curator_qa_mystery_reveal(void)       { g_redraw_frames = REDRAW_SETTLE_FRAMES; g_mystery_revealed = 1; }
@@ -4281,6 +4295,11 @@ int curator_qa_mystery_game(void)          { return g_surprise_game_idx; }
 void curator_qa_open_lang_welcome(int sel) { g_redraw_frames = REDRAW_SETTLE_FRAMES; g_lang_welcome_sel = sel ? 1 : 0; g_lang_welcome_open = 1; }
 int curator_qa_lang_welcome_open(void)     { return g_lang_welcome_open; }
 int curator_qa_get_language(void)          { return g_prefs.language; }
+int curator_qa_prog_xp(void)               { return g_prog.total_xp; }
+int curator_qa_prog_rank(void)             { return g_prog.rank_idx + 1; }
+int curator_qa_prog_milestones(void)       { return g_prog.milestones_earned; }
+void curator_qa_open_passport(int tab)     { g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; open_journal_passport_modal(tab); }
+void curator_qa_set_accent(int theme)      { g_prefs.accent_theme = (theme >= 0 && theme < ACCENT_COUNT) ? theme : 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; }
 int curator_qa_active_rom(int gi, char *out, int out_sz) {
     if (!out || out_sz <= 0) return 0;
     out[0] = '\0';

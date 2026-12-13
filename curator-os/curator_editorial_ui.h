@@ -365,12 +365,33 @@ static void journal_rebuild_played_list(void) {
 
 static void open_journal_passport_modal(int tab) {
     user_passport_reconcile(1);
+    prog_recompute(0);
     journal_rebuild_played_list();
-    g_journal_tab = (tab >= 0 && tab <= 2) ? tab : 0;
+    g_journal_tab = (tab >= 0 && tab <= 3) ? tab : 0;
     g_passport_scroll = 0;
     g_passport_max_px = 0;
+    g_prog_ui_sel = 0;
+    g_prog_ms_scroll = 0;
+    g_prog_ms_max_px = 0;
     g_stats_modal_open = 1;
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+}
+
+static void prog_activate_mission(int m_idx) {
+    if (m_idx < 0 || m_idx >= PROG_MISSION_COUNT) return;
+    const ProgMission *m = &g_prog.missions[m_idx];
+    g_stats_modal_open = 0;
+    if ((m->kind == PMISS_VAULT_GAME || m->kind == PMISS_BRAZIL_GAME) && m->target_idx >= 0 && m->target_idx < gm_count()) {
+        act_open_details_tab(m->target_idx, 0);
+    } else if (m->kind == PMISS_VAULT_GAME) {
+        act_open_radar(0);
+    } else if (m->kind == PMISS_BRAZIL_GAME) {
+        act_open_brazil_shelf(0);
+    } else if (m->kind == PMISS_MAGAZINE_OR_MYSTERY && m->target_idx >= 0 && (uint32_t)m->target_idx < g_cdb3.exhibit_count) {
+        act_open_exhibit(m->target_idx);
+    } else {
+        open_mystery_modal();
+    }
 }
 
 static int handle_journal_passport_input(void) {
@@ -381,12 +402,12 @@ static int handle_journal_passport_input(void) {
         return 1;
     }
     if (input_was_pressed(FROG_BTN_L1) || input_was_pressed(FROG_BTN_LEFT)) {
-        g_journal_tab = (g_journal_tab + 2) % 3;
+        g_journal_tab = (g_journal_tab + 3) % 4;
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         return 1;
     }
     if (input_was_pressed(FROG_BTN_R1) || input_was_pressed(FROG_BTN_RIGHT)) {
-        g_journal_tab = (g_journal_tab + 1) % 3;
+        g_journal_tab = (g_journal_tab + 1) % 4;
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         return 1;
     }
@@ -413,6 +434,25 @@ static int handle_journal_passport_input(void) {
         } else if (input_repeat(FROG_BTN_DOWN) && g_passport_scroll < g_passport_max_px) {
             g_passport_scroll += 36; if (g_passport_scroll > g_passport_max_px) g_passport_scroll = g_passport_max_px;
         }
+    } else if (g_journal_tab == 3) {
+        if (input_was_pressed(FROG_BTN_SELECT)) {
+            prog_reroll_missions();
+            curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds);
+        } else if (input_repeat(FROG_BTN_UP)) {
+            if (g_prog_ui_sel == 3 && g_prog_ms_scroll > 0) {
+                g_prog_ms_scroll -= 34; if (g_prog_ms_scroll < 0) g_prog_ms_scroll = 0;
+            } else if (g_prog_ui_sel > 0) {
+                g_prog_ui_sel--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+            }
+        } else if (input_repeat(FROG_BTN_DOWN)) {
+            if (g_prog_ui_sel < 3) {
+                g_prog_ui_sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+            } else if (g_prog_ms_scroll < g_prog_ms_max_px) {
+                g_prog_ms_scroll += 34; if (g_prog_ms_scroll > g_prog_ms_max_px) g_prog_ms_scroll = g_prog_ms_max_px;
+            }
+        } else if (btn_confirm_pressed() && g_prog_ui_sel >= 0 && g_prog_ui_sel < PROG_MISSION_COUNT) {
+            prog_activate_mission(g_prog_ui_sel);
+        }
     }
     return 1;
 }
@@ -430,19 +470,20 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
     const char *title = pt ? "Diário Gamer & Passaporte" : "Gaming Journal & Passport";
     draw_role_text(g_fb, mx + 20, my + 12, 340, title, P->text, TYPE_SECTION);
 
-    /* 3-Tab Strip */
-    const char *tabs[3] = {
-        T(STR_TAB_OVERVIEW_RECAP), T(STR_TAB_PLAYED_NOTES), T(STR_TAB_PASSPORT)
+    /* 4-Tab Strip: Overview | Played & Notes | Passport | Missions & Trophies */
+    const char *tabs[4] = {
+        T(STR_TAB_OVERVIEW_RECAP), T(STR_TAB_PLAYED_NOTES), T(STR_TAB_PASSPORT),
+        pt ? "Missões & Conquistas" : "Missions & Trophies"
     };
     int tx = mx + 20, ty = my + 42;
-    for (int t = 0; t < 3; t++) {
-        int tw = typo_measure(TYPE_BADGE, tabs[t]) + 18;
+    for (int t = 0; t < 4; t++) {
+        int tw = typo_measure(TYPE_BADGE, tabs[t]) + 16;
         int act = (g_journal_tab == t);
         fill_rounded(g_fb, tx, ty, tw, 24, 6, act ? P->accent : P->raised, 255);
         if (!act) stroke_rounded(g_fb, tx, ty, tw, 24, 6, 1, P->separator);
-        draw_role_text(g_fb, tx + 9, ty + 4, tw - 12, tabs[t], act ? P->on_accent : P->text, TYPE_BADGE);
+        draw_role_text(g_fb, tx + 8, ty + 4, tw - 10, tabs[t], act ? P->on_accent : P->text, TYPE_BADGE);
         hit_add(tx, ty, tw, 24, HIT_JOURNAL_TAB, t, 0);
-        tx += tw + 8;
+        tx += tw + 6;
     }
 
     int body_y = ty + 32, body_h = (my + mh - 34) - body_y;
@@ -487,12 +528,55 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
         snprintf(k_val[2], sizeof(k_val[2]), "%d", ptbr);
         snprintf(k_val[3], sizeof(k_val[3]), "%d", favs);
 
-        int cw = (mw - 40 - 24) / 4, cy = body_y + 4;
+        /* v7.1 Curator Rank & XP Progress Crest Card */
+        int rk = g_prog.rank_idx;
+        int rcard_y = body_y + 2, rcard_h = 54;
+        fill_rounded(g_fb, mx + 20, rcard_y, mw - 40, rcard_h, 8, P->raised, 255);
+        fill_rounded(g_fb, mx + 20, rcard_y, 4, rcard_h, 2, P->focus, 255);
+        draw_brass_brackets(g_fb, mx + 20, rcard_y, mw - 40, rcard_h, P->focus);
+        char rttl[96], rxp[96], rsub[112];
+        snprintf(rttl, sizeof(rttl), "◆ %s %d · %s",
+                 pt ? "Nível" : "Rank", rk + 1,
+                 pt ? g_prog_ranks[rk].pt : g_prog_ranks[rk].en);
+        if (g_prog.next_rank_xp > 0)
+            snprintf(rxp, sizeof(rxp), "%d / %d XP", g_prog.total_xp, g_prog.next_rank_xp);
+        else
+            snprintf(rxp, sizeof(rxp), "%d XP · MAX", g_prog.total_xp);
+        draw_role_text(g_fb, mx + 32, rcard_y + 6, 330, rttl, P->text, TYPE_ACTION);
+        int rxw = typo_measure(TYPE_BADGE, rxp);
+        draw_role_text(g_fb, mx + mw - 30 - rxw, rcard_y + 8, rxw + 4, rxp, P->focus, TYPE_BADGE);
+
+        /* Brass XP Bar */
+        int bx0 = mx + 32, by0 = rcard_y + 28, bw0 = mw - 64;
+        fill_rounded(g_fb, bx0, by0, bw0, 6, 3, P->canvas, 255);
+        int fill_w = bw0;
+        if (g_prog.next_rank_xp > g_prog.rank_floor_xp) {
+            int span = g_prog.next_rank_xp - g_prog.rank_floor_xp;
+            int got = g_prog.total_xp - g_prog.rank_floor_xp;
+            if (got < 0) got = 0; if (got > span) got = span;
+            fill_w = (bw0 * got) / span;
+        }
+        if (fill_w > 0) fill_rounded(g_fb, bx0, by0, fill_w, 6, 3, P->focus, 255);
+
+        if (rk + 1 < PROG_RANK_COUNT)
+            snprintf(rsub, sizeof(rsub), pt
+                     ? "Conquistas: %d/%d · Temas Colecionador: %d/5 · Próx.: %s"
+                     : "Milestones: %d/%d · Collector Themes: %d/5 · Next: %s",
+                     g_prog.milestones_earned, PROG_MILESTONE_COUNT, g_prog.collector_unlocked,
+                     pt ? g_prog_ranks[rk + 1].reward_pt : g_prog_ranks[rk + 1].reward_en);
+        else
+            snprintf(rsub, sizeof(rsub), pt
+                     ? "Conquistas: %d/%d · Todos os 5 Temas Colecionador desbloqueados!"
+                     : "Milestones: %d/%d · All 5 Collector Themes unlocked!",
+                     g_prog.milestones_earned, PROG_MILESTONE_COUNT);
+        draw_role_text(g_fb, mx + 32, rcard_y + 37, mw - 64, rsub, P->text2, TYPE_BADGE);
+
+        int cw = (mw - 40 - 24) / 4, cy = rcard_y + rcard_h + 8;
         for (int i = 0; i < 4; i++) {
             int cx = mx + 20 + i * (cw + 8);
-            fill_rounded(g_fb, cx, cy, cw, 62, 8, P->raised, 255);
-            draw_role_text(g_fb, cx + 10, cy + 7, cw - 16, k_lbl[i], P->text2, TYPE_BADGE);
-            draw_role_text(g_fb, cx + 10, cy + 27, cw - 16, k_val[i], i == 0 ? P->accent : P->text, TYPE_SECTION);
+            fill_rounded(g_fb, cx, cy, cw, 54, 8, P->raised, 255);
+            draw_role_text(g_fb, cx + 10, cy + 5, cw - 16, k_lbl[i], P->text2, TYPE_BADGE);
+            draw_role_text(g_fb, cx + 10, cy + 23, cw - 16, k_val[i], i == 0 ? P->accent : P->text, TYPE_SECTION);
         }
 
         char sub2[160];
@@ -500,7 +584,7 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
                  ? "Capas: %d/%d · Clássicos: %d · Finalizados: %d · Prateleira: %d · Notas: %d"
                  : "Covers: %d/%d · Classics: %d · Finished: %d · Shelf: %d · Notes: %d",
                  covers, n, classics, finished, shelf, noted);
-        draw_role_text(g_fb, mx + 20, cy + 72, mw - 40, sub2, P->text2, TYPE_META);
+        draw_role_text(g_fb, mx + 20, cy + 62, mw - 40, sub2, P->text2, TYPE_META);
 
         /* Weekly Recap (Honest clock check: zero fabricated dates when !curator_clock_is_valid()) */
         char wk_line[144];
@@ -515,30 +599,30 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
                      wk_pt, g_weekly_sessions);
         } else {
             snprintf(wk_line, sizeof(wk_line), pt
-                     ? "Relógio offline não ajustado — exibindo totais reais acumulados (%d jogos)"
+                     ? "Relógio offline não ajustado — totais reais acumulados (%d jogos)"
                      : "Clock unverified — showing real accumulated totals (%d games played)",
                      g_total_played_games);
         }
-        fill_rounded(g_fb, mx + 20, cy + 96, mw - 40, 26, 6, P->raised, 255);
-        draw_role_text(g_fb, mx + 30, cy + 100, mw - 60, wk_line,
+        fill_rounded(g_fb, mx + 20, cy + 84, mw - 40, 24, 6, P->raised, 255);
+        draw_role_text(g_fb, mx + 30, cy + 88, mw - 60, wk_line,
                        (clk_ok && g_weekly_sessions > 0) ? P->positive : P->text2, TYPE_BADGE);
 
-        draw_role_text(g_fb, mx + 20, cy + 132, mw - 40,
+        draw_role_text(g_fb, mx + 20, cy + 116, mw - 40,
                        pt ? "Mais jogados no aparelho" : "Most played on this device",
                        P->accent, TYPE_ACTION);
-        int ry = cy + 158;
+        int ry = cy + 140;
         if (top_gi[0] < 0) {
             draw_role_text(g_fb, mx + 20, ry, mw - 40,
                            pt ? "O tempo real de jogo é registrado automaticamente no R36HD."
                               : "Real playtime is tracked automatically as you play on your R36HD.",
                            P->text2, TYPE_META);
         } else {
-            for (int k = 0; k < 4 && top_gi[k] >= 0; k++) {
+            for (int k = 0; k < 3 && top_gi[k] >= 0; k++) {
                 int gi = top_gi[k];
                 char ptb[40]; i18n_fmt_playtime(gm_playtime(gi), ptb, sizeof(ptb));
                 char row[140];
                 snprintf(row, sizeof(row), "%d. %s (%s) — %s", k + 1, gm_title(gi), gm_plat_name(gi), ptb);
-                draw_role_text(g_fb, mx + 20, ry + k * 24, mw - 40, row, P->text, TYPE_META);
+                draw_role_text(g_fb, mx + 20, ry + k * 21, mw - 40, row, P->text, TYPE_META);
             }
         }
     } else if (g_journal_tab == 1) {
@@ -592,7 +676,7 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
             }
             draw_scrollbar(g_fb, P, mx + mw - 14, body_y, body_h, g_jplay_scroll, g_jplay_cnt, vis);
         }
-    } else {
+    } else if (g_journal_tab == 2) {
         /* TAB 2: Curator Passport */
         PassportSummary ps;
         user_passport_summary(&ps);
@@ -600,12 +684,15 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
         int cy = clip_y0 + 4 - g_passport_scroll;
         int start_y = cy;
 
-        /* Passport Summary Header */
-        char psum[96];
+        /* Passport Summary Header + Live Curator Rank Crest */
+        char psum[96], prk[64];
         snprintf(psum, sizeof(psum), "%s: %d / %d", T(STR_CURATOR_PASSPORT), ps.total_earned, ps.total_possible);
+        snprintf(prk, sizeof(prk), "◆ %s %d · %d XP", pt ? "Nível" : "Rank", g_prog.rank_idx + 1, g_prog.total_xp);
         if (cy + 28 > clip_y0 && cy < clip_y1) {
             fill_rounded(g_fb, mx + 20, cy, mw - 48, 28, 7, P->raised, 255);
-            draw_role_text(g_fb, mx + 30, cy + 5, mw - 68, psum, P->accent, TYPE_ACTION);
+            int rkw = typo_measure(TYPE_BADGE, prk);
+            draw_role_text(g_fb, mx + 30, cy + 5, mw - 84 - rkw, psum, P->accent, TYPE_ACTION);
+            draw_role_text(g_fb, mx + mw - 38 - rkw, cy + 7, rkw + 4, prk, P->focus, TYPE_BADGE);
         }
         cy += 36;
 
@@ -707,12 +794,81 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
         g_passport_max_px = (total_h > body_h) ? (total_h - body_h) : 0;
         if (g_passport_scroll > g_passport_max_px) g_passport_scroll = g_passport_max_px;
         draw_scrollbar(g_fb, P, mx + mw - 14, clip_y0, body_h, g_passport_scroll, total_h, body_h);
+    } else {
+        /* TAB 3: v7.1 Offline Curatorial Missions (Top) + 24 Handcrafted Museum Milestones (Bottom) */
+        int my0 = body_y + 2;
+        char mhdr[80];
+        snprintf(mhdr, sizeof(mhdr), pt ? "Missões Curatoriais Ativas (%d concluídas · SEL Trocar)"
+                                        : "Active Curatorial Missions (%d completed · SEL Reroll)",
+                 g_prog.missions_completed);
+        draw_role_text(g_fb, mx + 20, my0, mw - 40, mhdr, P->focus, TYPE_BADGE);
+        my0 += 18;
+
+        for (int k = 0; k < PROG_MISSION_COUNT; k++) {
+            const ProgMission *m = &g_prog.missions[k];
+            int ry = my0 + k * 42;
+            int foc = (g_prog_ui_sel == k);
+            uint16_t acc = (k == 0) ? P->positive : ((k == 1) ? P->warning : P->accent);
+            fill_rounded(g_fb, mx + 20, ry, mw - 40, 38, 7, foc ? P->raised : P->canvas, 255);
+            fill_rounded(g_fb, mx + 20, ry, 4, 38, 2, acc, 255);
+            if (foc) {
+                draw_focus_frame(g_fb, P, mx + 20, ry, mw - 40, 38, 7, 0);
+            } else {
+                stroke_rounded(g_fb, mx + 20, ry, mw - 40, 38, 7, 1, P->separator);
+            }
+            const char *mttl = pt ? m->title_pt : m->title_en;
+            const char *msub = pt ? m->sub_pt   : m->sub_en;
+            draw_role_text(g_fb, mx + 32, ry + 3, mw - 122, mttl, P->text, TYPE_META);
+            draw_role_text(g_fb, mx + 32, ry + 21, mw - 122, msub, P->text2, TYPE_BADGE);
+            const char *go_lbl = pt ? "A Ir >" : "A Go >";
+            int gw = typo_measure(TYPE_BADGE, go_lbl) + 12;
+            fill_rounded(g_fb, mx + mw - 28 - gw, ry + 10, gw, 18, 5, foc ? P->accent : P->raised, 255);
+            draw_role_text(g_fb, mx + mw - 22 - gw, ry + 12, gw - 8, go_lbl, foc ? P->on_accent : P->accent, TYPE_BADGE);
+            hit_add(mx + 20, ry, mw - 40, 38, HIT_PROG_MISSION, k, 0);
+        }
+
+        int msy0 = my0 + PROG_MISSION_COUNT * 42 + 6;
+        char t_hdr[80];
+        snprintf(t_hdr, sizeof(t_hdr), pt ? "Conquistas do Museu (%d / %d)" : "Museum Milestones (%d / %d)",
+                 g_prog.milestones_earned, PROG_MILESTONE_COUNT);
+        draw_role_text(g_fb, mx + 20, msy0, mw - 40, t_hdr, g_prog_ui_sel == 3 ? P->focus : P->accent, TYPE_BADGE);
+        int clip_y0 = msy0 + 18, clip_y1 = body_y + body_h;
+        int clip_h = clip_y1 - clip_y0;
+        int cw2 = (mw - 56) / 2;
+        int row_h = 34;
+        int rows_n = (PROG_MILESTONE_COUNT + 1) / 2;
+        int total_h = rows_n * (row_h + 4);
+        g_prog_ms_max_px = (total_h > clip_h) ? (total_h - clip_h) : 0;
+        if (g_prog_ms_scroll > g_prog_ms_max_px) g_prog_ms_scroll = g_prog_ms_max_px;
+
+        for (int i = 0; i < PROG_MILESTONE_COUNT; i++) {
+            int r = i / 2, c = i % 2;
+            int bx = mx + 20 + c * (cw2 + 8);
+            int by = clip_y0 + r * (row_h + 4) - g_prog_ms_scroll;
+            if (by + row_h <= clip_y0 || by >= clip_y1) continue;
+            int got = (g_prog.milestones_mask & (1u << i)) != 0;
+            fill_rounded(g_fb, bx, by, cw2, row_h, 6, got ? P->positive_bg : P->canvas, 255);
+            stroke_rounded(g_fb, bx, by, cw2, row_h, 6, 1, got ? P->positive : P->separator);
+            const char *mt = pt ? g_prog_milestone_defs[i].title_pt : g_prog_milestone_defs[i].title_en;
+            const char *md = pt ? g_prog_milestone_defs[i].desc_pt  : g_prog_milestone_defs[i].desc_en;
+            char pbuf[20];
+            if (got) snprintf(pbuf, sizeof(pbuf), "◆");
+            else     snprintf(pbuf, sizeof(pbuf), "%d/%d", g_prog.milestone_prog[i], g_prog_milestone_defs[i].target);
+            int pw = typo_measure(TYPE_BADGE, pbuf);
+            draw_role_text(g_fb, bx + 8, by + 3, cw2 - pw - 18, mt, got ? P->text : P->text2, TYPE_BADGE);
+            draw_role_text(g_fb, bx + cw2 - pw - 8, by + 3, pw + 4, pbuf, got ? P->focus : P->disabled, TYPE_BADGE);
+            draw_role_text(g_fb, bx + 8, by + 18, cw2 - 14, md, got ? P->positive : P->disabled, TYPE_BADGE);
+        }
+        draw_scrollbar(g_fb, P, mx + mw - 14, clip_y0, clip_h, g_prog_ms_scroll, total_h, clip_h);
     }
 
     const char *hint = (g_journal_tab == 1)
         ? (pt ? "L1/R1 Abas · A Detalhes · Y Editar Nota · B Fechar" : "L1/R1 Tabs · A Details · Y Edit Note · B Close")
         : (g_journal_tab == 2)
         ? (pt ? "L1/R1 Abas · ↑/↓ Rolar · B Fechar" : "L1/R1 Tabs · ↑/↓ Scroll · B Close")
+        : (g_journal_tab == 3)
+        ? (pt ? "L1/R1 Abas · A Abrir Missão · SEL Novas Missões · ↑/↓ Rolar · B Fechar"
+              : "L1/R1 Tabs · A Start Mission · SEL Reroll · ↑/↓ Scroll · B Close")
         : (pt ? "L1/R1 Abas · A / B Fechar" : "L1/R1 Tabs · A / B Close");
     draw_role_text(g_fb, mx + 20, my + mh - 26, mw - 40, hint, P->text2, TYPE_BADGE);
 }

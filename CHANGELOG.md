@@ -2,6 +2,21 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v7.1] — 2026-12-13
+
+### Targeted X Research Wave 2 (`112` Certified Gems) & Offline Museum Progression (Ranks, 24 Milestones, Missions & 5 Collector Themes)
+
+- **Targeted X Research Wave 2 (`tools/dossier_pipeline/run_x_wave2_borderline.py`, `tools/dossier_pipeline/translate_x_posts_batch.py`, `tools/build_discovery_engine.py`, `tools/build_v6_packs.py`):**
+  - Queried all `274` borderline candidates on X (`EN/PT/JA/ES/FR` alias & original-title queries, `max_results=15`): **`134 / 274` games (`48.9%`)** recovered `+385` brand-new posts (`\$6.22`), translated and noise-filtered via Anthropic Haiku 5.5 Batch (`+482` real gaming posts, `53` off-topic filtered, `\$0.1703`).
+  - **Discovery Coverage Jump:** Structured insights `4,747 -> 5,220` (`1,934` games), **Certified Hidden Gems `78 -> 112` (`+43.6%`)**, Forgotten & Curious `184 -> 191`, **Brazilian Memory Vault `63 -> 74`** (`51` high-confidence), `v6_discovery.bin` (`464.0 KiB` / `438.4 KiB` RAM), `v6_voices.bin` (`246.7 KiB`).
+  - Added automatic CJK/emoji scrubbing in `_smart_trim()` guaranteeing `0` font tofu leaks across all bilingual discovery strings.
+- **100% Offline Museum Progression & Collector Rewards (`curator-os/curator_v7_progression.h`, `curator-os/curator_tokens.h`, `curator-os/curator_editorial_ui.h`, `curator-os/curator_v5_museum.h`, `curator-os/curator_os.c`):**
+  - **Curator XP & 7 Archivist Ranks:** Real deterministic XP from playtime, finished games, Discovery Vault & Brazil Vault play, Passport stamps, Curator Magazine essays, Journeys, Journal notes, Mystery Cartridge reveals, and completed Missions (*Visitor → Living Legend*), persisted in `#v1 user_progression.tsv`.
+  - **24 Handcrafted Museum Milestones:** Genuine retro-gaming milestones (*First Cartridge*, *Vault Diver*, *Certified Taste*, *Friday Rental Night*, *Child of TecToy*, *Time Traveler*, *Console Collector*, *Mystery Gambler*, *Cover to Cover*, *Journey Master*, *The Critic*, etc.) with subtle `◆` unlock toasts.
+  - **3 Interactive Offline Curatorial Missions:** Displayed in **Journal & Passport Tab 3 (`Missions & Trophies`)**; press `A` to jump straight to that unplayed Certified Gem, Brazilian Classic, Magazine Essay, or Mystery Cartridge, or `SELECT` to reroll anytime (zero broken wall-clock daily streaks on RTC-less R36HD hardware).
+  - **5 Unlockable Collector Palettes:** Ranks 2–6 unlock full console themes (*Famicom Crimson & Gold*, *Super Famicom 4-Color*, *Mega Drive Midnight Brass*, *TecToy Brazil Edition*, *Museum Emerald & Brass*) selectable in Settings → Accent Theme while keeping all games and Museum wings 100% unlocked from day 1.
+- **Verification & Build:** Built macOS (`881 KB`) + R36HD MIPS32r2 (`1.7 MB`) + `curator_mac_usb.ko` (ABI gate PASS); passed **all 4 regression suites** (`test_v61_discovery_eval.py` PASS, `test_v6_vertical_slice.py` 23/23, `test_v56_features.py` 21/21, `test_console_overhaul.py` 10/10, `PEAK=4.04 MiB`, `0` PNG fallbacks, `0` CJK tofu) and visually verified `18..21` native `640×480` captures.
+
 ## [v7.0] — 2026-12-12
 
 ### The Living Cartridge Museum & 3-Category Discovery Vault (`76 -> 453` Games)

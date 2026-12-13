@@ -386,16 +386,18 @@ static void render_museum(const CuratorPalette *P) {
         hit_add(tx, 39, tw, 37, HIT_MUSEUM_SUBTAB, i, 0);
         tx += tw + 8;
     }
-    /* Optional compact Passport badge on right of masthead when horizontal space permits */
+    /* Compact live Curator Rank & Passport crest badge on right of masthead when horizontal space permits */
     {
-        const char *plbl = g_prefs.language == LANG_PT ? "Passaporte" : "Passport";
+        char plbl[40];
+        snprintf(plbl, sizeof(plbl), "◆ %s %d · %d XP",
+                 g_prefs.language == LANG_PT ? "Nv" : "Rk", g_prog.rank_idx + 1, g_prog.total_xp);
         int pw = typo_measure(TYPE_BADGE, plbl) + 16;
         int px = C_W - 14 - pw;
         if (px >= tx + 4) {
             fill_rounded(g_fb, px, ty + 2, pw, 23, 6, P->raised, 255);
-            stroke_rounded(g_fb, px, ty + 2, pw, 23, 6, 1, P->accent);
-            draw_role_text(g_fb, px + 8, ty + 6, pw - 12, plbl, P->accent, TYPE_BADGE);
-            hit_add(px, 39, pw, 37, HIT_MUSEUM_PASSPORT, 0, 0);
+            stroke_rounded(g_fb, px, ty + 2, pw, 23, 6, 1, P->focus);
+            draw_role_text(g_fb, px + 8, ty + 6, pw - 12, plbl, P->focus, TYPE_BADGE);
+            hit_add(px, 39, pw, 37, HIT_MUSEUM_PASSPORT, 3, 0);
         }
     }
 

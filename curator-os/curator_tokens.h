@@ -157,12 +157,18 @@ enum {
 };
 
 enum {
-    ACCENT_TEAL   = 0,  /* Default Museum Teal */
-    ACCENT_PURPLE = 1,  /* Atomic Purple (R36HD shell!) */
-    ACCENT_SFC    = 2,  /* Super Famicom Cobalt */
-    ACCENT_MEGA   = 3,  /* Mega Drive Crimson */
-    ACCENT_DMG    = 4,  /* Game Boy Olive */
-    ACCENT_COUNT  = 5
+    ACCENT_TEAL           = 0,  /* Default Museum Teal */
+    ACCENT_PURPLE         = 1,  /* Atomic Purple (R36HD shell!) */
+    ACCENT_SFC            = 2,  /* Super Famicom Cobalt */
+    ACCENT_MEGA           = 3,  /* Mega Drive Crimson */
+    ACCENT_DMG            = 4,  /* Game Boy Olive */
+    /* v7.1 Unlockable Collector Palettes (Ranks 2..6 — zero locked games!) */
+    ACCENT_FAMICOM        = 5,  /* Rank 2: Famicom Crimson & Gold */
+    ACCENT_SFC_PASTEL     = 6,  /* Rank 3: Super Famicom 4-Color */
+    ACCENT_MD_BRASS       = 7,  /* Rank 4: Mega Drive Midnight Brass */
+    ACCENT_TECTOY         = 8,  /* Rank 5: TecToy Brazil Edition */
+    ACCENT_MUSEUM_EMERALD = 9,  /* Rank 6: Museum Emerald & Brass */
+    ACCENT_COUNT          = 10
 };
 
 typedef struct {
@@ -285,6 +291,57 @@ static const CuratorPalette *curator_active_palette(void) {
         case ACCENT_DMG:    /* Game Boy Olive — >= 7.7:1 text contrast */
             g_resolved_palette.accent    = is_dark ? RGB565(0x92, 0xD9, 0x8E) : RGB565(0x2D, 0x5E, 0x2E);
             g_resolved_palette.on_accent = is_dark ? RGB565(0x0E, 0x21, 0x0F) : RGB565(0xFF, 0xFF, 0xFF);
+            break;
+        case ACCENT_FAMICOM: /* Rank 2 Collector: Famicom Crimson & Gold */
+            if (is_dark) {
+                g_resolved_palette.canvas    = RGB565(0x18, 0x10, 0x14);
+                g_resolved_palette.surface   = RGB565(0x24, 0x17, 0x1D);
+                g_resolved_palette.raised    = RGB565(0x34, 0x21, 0x29);
+                g_resolved_palette.separator = RGB565(0x46, 0x2D, 0x36);
+            }
+            g_resolved_palette.accent    = is_dark ? RGB565(0xF5, 0xC4, 0x53) : RGB565(0x9E, 0x1B, 0x2E);
+            g_resolved_palette.on_accent = is_dark ? RGB565(0x26, 0x12, 0x08) : RGB565(0xFF, 0xFF, 0xFF);
+            g_resolved_palette.focus     = is_dark ? RGB565(0xFF, 0x7A, 0x8A) : RGB565(0xA6, 0x6A, 0x00);
+            break;
+        case ACCENT_SFC_PASTEL: /* Rank 3 Collector: Super Famicom 4-Color */
+            if (is_dark) {
+                g_resolved_palette.canvas    = RGB565(0x13, 0x16, 0x26);
+                g_resolved_palette.surface   = RGB565(0x1C, 0x21, 0x36);
+                g_resolved_palette.raised    = RGB565(0x28, 0x30, 0x4D);
+            }
+            g_resolved_palette.accent    = is_dark ? RGB565(0x74, 0xC0, 0xFC) : RGB565(0x23, 0x4E, 0xA8);
+            g_resolved_palette.on_accent = is_dark ? RGB565(0x0B, 0x18, 0x2B) : RGB565(0xFF, 0xFF, 0xFF);
+            g_resolved_palette.focus     = is_dark ? RGB565(0xFF, 0xD4, 0x3B) : RGB565(0xB8, 0x25, 0x34);
+            break;
+        case ACCENT_MD_BRASS: /* Rank 4 Collector: Mega Drive Midnight Brass */
+            if (is_dark) {
+                g_resolved_palette.canvas    = RGB565(0x0C, 0x11, 0x1C);
+                g_resolved_palette.surface   = RGB565(0x14, 0x1C, 0x2B);
+                g_resolved_palette.raised    = RGB565(0x1F, 0x2A, 0x3F);
+            }
+            g_resolved_palette.accent    = is_dark ? RGB565(0xE8, 0xBD, 0x5A) : RGB565(0x7A, 0x53, 0x08);
+            g_resolved_palette.on_accent = is_dark ? RGB565(0x1A, 0x12, 0x04) : RGB565(0xFF, 0xFF, 0xFF);
+            g_resolved_palette.focus     = is_dark ? RGB565(0x63, 0xB3, 0xED) : RGB565(0x1B, 0x4B, 0x8A);
+            break;
+        case ACCENT_TECTOY: /* Rank 5 Collector: TecToy Brazil Edition */
+            if (is_dark) {
+                g_resolved_palette.canvas    = RGB565(0x0D, 0x19, 0x1A);
+                g_resolved_palette.surface   = RGB565(0x15, 0x27, 0x29);
+                g_resolved_palette.raised    = RGB565(0x20, 0x39, 0x3C);
+            }
+            g_resolved_palette.accent    = is_dark ? RGB565(0x52, 0xDC, 0x96) : RGB565(0x0F, 0x6B, 0x3E);
+            g_resolved_palette.on_accent = is_dark ? RGB565(0x07, 0x21, 0x13) : RGB565(0xFF, 0xFF, 0xFF);
+            g_resolved_palette.focus     = is_dark ? RGB565(0xFF, 0xD8, 0x4D) : RGB565(0x0F, 0x43, 0x92);
+            break;
+        case ACCENT_MUSEUM_EMERALD: /* Rank 6 Collector: Museum Emerald & Brass */
+            if (is_dark) {
+                g_resolved_palette.canvas    = RGB565(0x0D, 0x17, 0x14);
+                g_resolved_palette.surface   = RGB565(0x15, 0x24, 0x1F);
+                g_resolved_palette.raised    = RGB565(0x20, 0x35, 0x2E);
+            }
+            g_resolved_palette.accent    = is_dark ? RGB565(0xE6, 0xC1, 0x6C) : RGB565(0x14, 0x5B, 0x43);
+            g_resolved_palette.on_accent = is_dark ? RGB565(0x1A, 0x14, 0x06) : RGB565(0xFF, 0xFF, 0xFF);
+            g_resolved_palette.focus     = is_dark ? RGB565(0x7A, 0xE5, 0xB8) : RGB565(0x8C, 0x5B, 0x06);
             break;
         default: break;
     }

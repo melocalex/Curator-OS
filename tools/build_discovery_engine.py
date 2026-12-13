@@ -324,7 +324,8 @@ def _qual_labels(mask: int, lang: str, limit: int = 3) -> list[str]:
 
 
 def _smart_trim(text: str, max_len: int = 215) -> str:
-    s = re.sub(r"\(\s*,\s*", "(", text or "")
+    s = re.sub(r"[\u3000-\u9fff\uf900-\ufaff\U0001f000-\U0001ffff]+", "", text or "")
+    s = re.sub(r"\(\s*,\s*", "(", s)
     s = re.sub(r"\(\s*\)", "", s)
     s = re.sub(r"\s+", " ", s).strip()
     if len(s) <= max_len:
@@ -1188,18 +1189,17 @@ def main() -> int:
         encoding="utf-8",
     )
 
-    # Export Ranked X Research Opportunities (ZERO API calls spent — actionable budget plan!)
+    # Export Ranked X Research Opportunities (full borderline list!)
     research_opportunities.sort(key=lambda x: (x["info_gain_score"], x["current_pos_voices"]), reverse=True)
-    top_opp = research_opportunities[:150]
     (REPO / "cache" / "v7_x_research_plan.json").write_text(
         json.dumps(
             {
                 "total_borderline_candidates": len(research_opportunities),
-                "recommended_wave_size": len(top_opp),
-                "estimated_x_api_requests": len(top_opp),
-                "estimated_cost_usd_at_0_015_per_game": round(len(top_opp) * 0.015, 2),
+                "recommended_wave_size": len(research_opportunities),
+                "estimated_x_api_requests": len(research_opportunities),
+                "estimated_cost_usd_at_0_015_per_game": round(len(research_opportunities) * 0.015, 2),
                 "api_credits_spent_during_audit": 0.0,
-                "candidates": top_opp,
+                "candidates": research_opportunities,
             },
             ensure_ascii=False,
             indent=2,
