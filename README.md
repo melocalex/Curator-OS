@@ -4,7 +4,7 @@
 
 **Curator OS** is an offline-first, controller-native (`640×480` RGB565 C99) retro gaming console OS, interactive video game museum, community-driven discovery engine, and **offline-first RetroAchievements platform** built for the **R36HD** handheld (`HiChip HC16xx MIPS32r2`) and paired with **R36HD Studio** on macOS.
 
-Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **full-bleed gameplay photography (`19,211` screenshots · `99.57%` console coverage)**, **unified cartridge-shelf visual craft & controller prompts (`design/estante-de-cartuchos`)**, **bilingual historical dossiers restructured into clean `Story` + `Gameplay` + `Development` + `Sound` + `Legacy` spreads (English & Português do Brasil)**, **5,220 structured community insights**, **464 ranked discoveries (`91` Certified Hidden Gems, `320` Community Discoveries, `198` Forgotten & Curious)**, the **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`90` premier titles across all 9 consoles)**, **official `rcheevos 12.5` RetroAchievements integration (`2,501` hash-verified games on R36HD SD, dedicated `Achievements` Library tab, and MIPS32r2 in-game RGB565 pop-up proxy)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **secondary offline Museum Progression** (7 Archivist Ranks, 24 Milestones, 3 Curatorial Missions, and 5 Unlockable Collector Palettes — zero locked games or exhibits).
+Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **full-bleed gameplay photography (`19,211` screenshots · `99.57%` console coverage)**, **unified cartridge-shelf visual craft & controller prompts (`design/estante-de-cartuchos`)**, **bilingual historical dossiers restructured into clean `Story` + `Gameplay` + `Development` + `Sound` + `Legacy` spreads (English & Português do Brasil)**, **5,220 structured community insights**, **464 ranked discoveries (`91` Certified Hidden Gems, `320` Community Discoveries, `198` Forgotten & Curious)**, the **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`90` premier titles across all 9 consoles)**, **official `rcheevos 12.5` RetroAchievements integration (`2,776` hash-verified games on R36HD SD — `98.8%` of all available RA sets, dedicated `Achievements` Library tab, and MIPS32r2 in-game RGB565 pop-up proxy)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **secondary offline Museum Progression** (7 Archivist Ranks, 24 Milestones, 3 Curatorial Missions, and 5 Unlockable Collector Palettes — zero locked games or exhibits).
 
 All public statistics below are synchronized from [`curator-data/discovery_manifest.json`](curator-data/discovery_manifest.json) and [`curator-data/ra_compatibility_report.json`](curator-data/ra_compatibility_report.json).
 
@@ -70,21 +70,21 @@ Every screenshot below was captured directly from the compiled C99 frontend (`64
 
 | Platform | Catalog | Orig Hashed | PT-BR Hashed | Verified Official RA Sets | PT-BR Supported | PT-BR Needs Orig | Different ROM Rev Needed | Recommended RA Core |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| **NES** | 757 | 757 | 0 | **534** | 0 | 0 | 23 | `FCEUmm` (default) |
-| **Game Boy / Color** | 1,189 | 1,188 | 1 | **490** | 0 | 0 | 37 | `Gambatte` (default) |
-| **Game Boy Advance** | 1,598 | 1,598 | 91 | **427** | 16 | 44 | 85 | `mGBA` (opt-in vs `gpSP`) |
-| **SNES** | 989 | 987 | 117 | **397** | 6 | 86 | 95 | `Snes9x` (`snes9x-Z`) |
-| **Mega Drive / Genesis** | 896 | 880 | 105 | **390** | 15 | 73 | 37 | `Genesis Plus GX` |
-| **Master System** | 323 | 282 | 41 | **130** | 16 | 0 | 10 | `Genesis Plus GX` |
-| **Game Gear** | 273 | 273 | 0 | **103** | 0 | 0 | 8 | `Genesis Plus GX` |
-| **Neo Geo Pocket Color** | 40 | 40 | 0 | **16** | 0 | 0 | 7 | `Beetle NeoPop` (Studio) |
-| **Sega 32X** | 32 | 32 | 0 | **14** | 0 | 0 | 8 | `PicoDrive` (default) |
-| **Total (Console Catalog)** | **6,097** | **6,037** | **355** | **2,501** | **53** | **203** | **310** | `2,485` R36HD + `16` Studio |
+| **NES** | 757 | 757 | 0 | **555** | 0 | 0 | 2 | `FCEUmm` (default) |
+| **Game Boy / Color** | 1,189 | 1,188 | 1 | **525** | 0 | 0 | 2 | `Gambatte` (default) |
+| **Game Boy Advance** | 1,598 | 1,598 | 91 | **504** | 16 | 51 | 8 | `mGBA` (opt-in vs `gpSP`) |
+| **SNES** | 989 | 987 | 117 | **486** | 6 | 93 | 6 | `Snes9x` (`snes9x-Z`) |
+| **Mega Drive / Genesis** | 896 | 880 | 105 | **419** | 15 | 77 | 8 | `Genesis Plus GX` |
+| **Master System** | 323 | 282 | 41 | **138** | 16 | 0 | 2 | `Genesis Plus GX` |
+| **Game Gear** | 273 | 273 | 0 | **110** | 0 | 0 | 1 | `Genesis Plus GX` |
+| **Sega 32X** | 32 | 32 | 0 | **22** | 0 | 0 | 0 | `PicoDrive` (default) |
+| **Neo Geo Pocket Color** | 40 | 40 | 0 | **17** | 0 | 0 | 6 | `Beetle NeoPop` (Studio) |
+| **Total (Console Catalog)** | **6,097** | **6,037** | **355** | **2,776** | **53** | **221** | **35** | `2,759` R36HD + `17` Studio |
 
 - **Real In-Game RGB565 Achievement Pop-Ups on R36HD Offline (`tools/curator_ra_proxy.c` → `curator_ra_proxy_libretro.so`, `477 KiB` MIPS32r2):** Transparent Libretro proxy core loaded by stock `picoarch` (preserving 100% of R36HD audio, controls, hotkeys, save states, and SRAM). Evaluates cached official sets at 60 FPS, composites a golden RGB565 trophy toast banner directly into the game framebuffer, and atomically appends `LOCAL_PENDING` entries to `/mnt/sdcard/frogui/curator/ra_pending_awards.tsv` for authorized 14-day Casual sync via **R36HD Studio**.
-- **Native Curator OS UI (`curator-os/curator_v7_ra.h`, `ra_index.bin` `54.9 KiB`):** Dedicated **`Achievements` / `Conquistas`** Library tab listing all `2,501` verified games across all consoles, per-console `RA` filter & badge, Game Details `About` & `More` RA card with explicit PT-BR vs Original hash notice and per-game RA core toggle, separate Passport summary (zero mixing with Curator XP/Milestones), and Settings Casual toggle.
+- **Native Curator OS UI (`curator-os/curator_v7_ra.h`, `ra_index.bin` `54.9 KiB`):** Dedicated **`Achievements` / `Conquistas`** Library tab listing all `2,776` verified games across all consoles, per-console `RA` filter & badge, Game Details `About` & `More` RA card with explicit PT-BR vs Original hash notice and per-game RA core toggle, separate Passport summary (zero mixing with Curator XP/Milestones), and Settings Casual toggle.
 
-| In-Game RGB565 Achievement Pop-Up (Chrono Trigger) | Dedicated `Achievements` Library Tab (`2,501` Verified Games) |
+| In-Game RGB565 Achievement Pop-Up (Chrono Trigger) | Dedicated `Achievements` Library Tab (`2,776` Verified Games) |
 |---|---|
 | ![In-Game RA Pop-Up](docs/screenshots/v73_ra/ra_06_ingame_popup_chrono.png) | ![Achievements Library Tab](docs/screenshots/v73_ra/ra_03b_library_achievements_tab.png) |
 
