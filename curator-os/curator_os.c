@@ -445,19 +445,6 @@ static int find_hero_game(void) {
     if (best >= 0) return best;
     for (int i = 0; i < n; i++)
         if (gm_avail(i) && !gm_hidden(i) && gm_fav(i) && gm_has_cover(i)) return i;
-    /* Curated flagship default when no history exists (avoids alphabetical 32X default!) */
-    static const char *flagships[5] = {
-        "snes_chrono_trigger", "snes_super_mario_world", "snes_legend_of_zelda_the_a_link_to_the_past",
-        "snes_super_metroid", "sega_sonic_the_hedgehog_2"
-    };
-    for (int k = 0; k < 5; k++) {
-        int gi = cdb3_find_id(flagships[k]);
-        if (gi >= 0 && gm_avail(gi) && !gm_hidden(gi) && gm_has_cover(gi)) return gi;
-    }
-    for (int i = 0; i < n; i++)
-        if (gm_avail(i) && !gm_hidden(i) && gm_is_masterpiece(i) && gm_has_cover(i)) return i;
-    for (int i = 0; i < n; i++)
-        if (gm_avail(i) && !gm_hidden(i)) return i;
     return -1;
 }
 
@@ -810,6 +797,8 @@ typedef enum {
     HIT_TOP_TAB,
     HIT_TOP_SEARCH,
     HIT_TOP_THEME,
+    HIT_HOME_REFRESH,
+    HIT_HOME_PICK,
     HIT_HOME_HERO_PLAY,
     HIT_HOME_HERO_DETAIL,
     HIT_HOME_SPOT_PLAY,
@@ -2137,9 +2126,8 @@ static void act_activate_home_item(int ri, int col) {
     g_st.focus_zone = 1; g_st.sel = ri;
     if (col >= 0 && col < row->count) g_home_row_sel[ri] = col;
 
-    if (row->kind == HROW_HERO && row->spotlight_gi >= 0) {
-        if (col == 0) attempt_launch_game(row->spotlight_gi);
-        else          act_open_details_tab(row->spotlight_gi, 0);
+    if (row->kind == HROW_HERO && col >= 0 && col < row->count) {
+        attempt_launch_game(row->items[col]);
     } else if (row->kind == HROW_SPOTLIGHT && row->spotlight_gi >= 0) {
         if (col == 0) attempt_launch_game(row->spotlight_gi);
         else          act_open_details_tab(row->spotlight_gi, 1);
@@ -2157,7 +2145,7 @@ static void act_activate_home_item(int ri, int col) {
         if (col == 0 && v6_disc_radar_count() > 0) act_open_fm_session(0);
         else if (col == 0) open_mystery_modal();
         else if (col == 1) act_open_radar(0);
-        else nav_switch_top_tab(2);
+        else vault_open_museum();
     } else if (row->kind == HROW_QUICKPICK && col >= 0 && col < row->count) {
         if (col == 5)      open_mystery_modal();
         else if (col == 6) act_open_voices(0);
@@ -2612,6 +2600,10 @@ static void handle_input(void) {
         if (g_home_dirty) build_home_feed();
         if (g_st.sel >= g_home_row_cnt) g_st.sel = g_home_row_cnt > 0 ? g_home_row_cnt - 1 : 0;
         const HomeRow *row = g_home_row_cnt > 0 ? &g_home_rows[g_st.sel] : NULL;
+        if (row && row->kind == HROW_HERO && gm_count() > row->count && input_was_pressed(FROG_BTN_START)) {
+            home_refresh_picks();
+            return;
+        }
         if (input_repeat(FROG_BTN_UP)) {
             if (g_st.sel > 0) {
                 int prev_col = g_home_row_sel[g_st.sel];
@@ -2639,7 +2631,8 @@ static void handle_input(void) {
             g_home_row_sel[g_st.sel]++; ui_trigger_focus_pulse(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         } else if (input_was_pressed(FROG_BTN_Y) && row) {
             int col = g_home_row_sel[g_st.sel];
-            if ((row->kind == HROW_HERO || row->kind == HROW_SPOTLIGHT) && row->spotlight_gi >= 0) act_open_details_tab(row->spotlight_gi, 0);
+            if (row->kind == HROW_HERO && col < row->count) act_open_details_tab(row->items[col], 0);
+            else if (row->kind == HROW_SPOTLIGHT && row->spotlight_gi >= 0) act_open_details_tab(row->spotlight_gi, 0);
             else if ((row->kind == HROW_GAME_SHELF || row->kind == HROW_JOURNEY_SHELF) && col >= 0 && col < row->count) act_open_details_tab(row->items[col], 0);
             else if (row->kind == HROW_VAULT_PORTALS && col >= 0 && col < row->count) {
                 act_activate_home_item(g_st.sel, col);
@@ -3296,6 +3289,8 @@ void retro_init(void) {
     g_article_last_font  = g_prefs.font_style;
     g_home_session_seed = (int)(time(NULL) % 10000);
     g_rng_state ^= (unsigned)time(NULL) ^ (unsigned)clock();
+    g_home_pick_seed = g_rng_state * 2654435761u;
+    g_home_seen_next = g_home_seen_count = 0;
     g_fm_pool_cnt = g_fm_seen_head = g_fm_seen_cnt = 0;
     memset(g_home_row_sel, 0, sizeof(g_home_row_sel));
     build_series_catalog();
@@ -3813,8 +3808,15 @@ int curator_handle_click(int x, int y) {
                 if (g_prefs.high_contrast) g_prefs.high_contrast = 0;
                 else g_prefs.appearance = curator_active_palette()->is_dark ? APPEAR_DAY : APPEAR_NIGHT;
                 curator_prefs_save(); curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
-            case HIT_HOME_HERO_PLAY:   act_activate_home_item(0, 0); return 1;
-            case HIT_HOME_HERO_DETAIL: act_activate_home_item(0, 1); return 1;
+            case HIT_HOME_REFRESH: home_refresh_picks(); return 1;
+            case HIT_HOME_PICK:
+                g_st.sel = 0;
+                g_st.focus_zone = 1;
+                g_home_row_sel[0] = h->a;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                return 1;
+            case HIT_HOME_HERO_PLAY:   act_activate_home_item(0, h->a); return 1;
+            case HIT_HOME_HERO_DETAIL: act_open_details_tab(h->a, 0); return 1;
             case HIT_HOME_SPOT_PLAY:   attempt_launch_game(h->a); return 1;
             case HIT_HOME_SPOT_STORY:  act_open_details_tab(h->a, 1); return 1;
             case HIT_HOME_SHELF_ITEM:  act_activate_home_item(h->a, h->b); return 1;
@@ -4302,6 +4304,12 @@ int curator_qa_focus_zone(void)        { return g_st.focus_zone; }
 int curator_qa_series_count(void)      { return g_series_count; }
 int curator_qa_random_series_idx(void) { return g_random_series_idx; }
 int curator_qa_find_game(const char *id) { return cdb3_find_id(id); }
+int curator_qa_preview_game(void) {
+    if (g_st.screen == SCR_DETAILS) return g_st.param;
+    if (g_st.screen == SCR_HOME && g_st.sel == 0 && g_home_rows[0].kind == HROW_HERO)
+        return g_home_rows[0].items[g_home_row_sel[0]];
+    return -1;
+}
 int curator_qa_year_count(void)        { return g_cdb3.loaded ? (int)g_cdb3.year_count : 0; }
 int curator_qa_layout_rebuilds(void)   { return (int)g_art_layout.rebuilds; }
 void curator_qa_open_series(int si)    { g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_series(si); }

@@ -29,7 +29,7 @@ sys.path.insert(0, str(REPO / "tools"))
 from curator_store_v3 import norm_ascii
 from emulator import RealFrogUISession
 from tools.test_v56_features import (
-    BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_LEFT, BTN_R1, BTN_R2, BTN_RIGHT, BTN_SELECT, BTN_START, BTN_UP,
+    BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_LEFT, BTN_R1, BTN_R2, BTN_RIGHT, BTN_SELECT, BTN_START, BTN_UP, BTN_Y,
     SCR_DETAILS, SCR_HOME, SCR_MUSEUM, save_png,
 )
 
@@ -121,9 +121,26 @@ def main() -> int:
     check("03. Cold boot memory under budget", mem_cold["own_total_bytes"] < 3_500_000,
           f"cold={mem_cold['own_total_bytes']/1048576:.2f} MiB, png={mem_cold['png_fallbacks']}")
 
-    # Shot 01: Home (with polished Chrono Trigger editorial hook & USA edition!)
+    # Home preview in a fresh library.
     lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
     snap("01_home.png")
+
+    # Browse actual Home previews, open the selected dossier, then ask for another set.
+    picks = []
+    for page in range(4):
+        for column in range(3):
+            if column:
+                press(BTN_RIGHT)
+            gi = lib.curator_qa_preview_game()
+            assert gi >= 0
+            press(BTN_Y)
+            assert (lib.curator_qa_screen(), lib.curator_qa_preview_game()) == (SCR_DETAILS, gi)
+            press(BTN_B)
+            assert (lib.curator_qa_screen(), lib.curator_qa_preview_game()) == (SCR_HOME, gi)
+            picks.append(gi)
+        press(BTN_START)
+    check("Home compares 12 distinct games across four sets on a fresh profile",
+          len(set(picks)) == 12, str(picks))
 
     # Use the real Home portal and verify that Back restores its focus.
     press(BTN_DOWN)
