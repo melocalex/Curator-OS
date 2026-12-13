@@ -1385,7 +1385,7 @@ static void render_console_browser(const CuratorPalette *P) {
 
         if (pst == RES_ST_READY && pslot) {
             int art_h = (ptier > 0) ? 148 : 170;
-            res_blit_contained(g_fb, P, pslot, prev_x + 10, art_y, prev_w - 20, art_h, 1);
+            res_blit_contained_ex(g_fb, P, pslot, prev_x + 10, art_y, prev_w - 20, art_h, 1, gm_has_cover(cur_gi));
             int ty = art_y + art_h + 8;
             int th = draw_role_wrapped(g_fb, prev_x + 10, ty, prev_w - 20, 2, gm_title(cur_gi), P->text, TYPE_ACTION, ty, ty + 42);
             ty += (th > 0 ? th + 2 : 21);

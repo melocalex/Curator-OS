@@ -2,6 +2,14 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v7.4.1] — 2026-12-13
+
+### Crisp Box-Art Covers
+
+- **No fractional resampling of box art (`res_blit_contained_ex`, `curator_model.h`):** covers were drawn by stretching the baked card (e.g. `105×150` → `120×172` in the Forgotten Masterpiece Reveal) with bilinear filtering, which blurred them and turned the RGB565 dither into grain. Box-art covers now draw `1:1` centred in their slot when the fit is between `0.9×` and `1.5×` (cropping a few edge pixels when slightly larger), use exact whole-factor pixel doubling at `2×`+, and keep smooth filtering only outside those ranges.
+- Applies to box art only (shelves, Forgotten Masterpiece, Mystery Cartridge, Game Details hero, console preview). Gameplay screenshots, creator portraits and gallery images keep filling their boxes.
+- Trade-off: some covers appear slightly smaller inside larger slots. Re-baking `card` variants closer to the largest slot (~`136×180`) would make them both sharp and full-size.
+
 ## [v7.4.0] — 2026-12-13
 
 ### Console Cursor & Keys, Night Legibility, No Repeated Information + Render/IO Performance

@@ -606,34 +606,51 @@ static inline uint16_t r565_unpack32(uint32_t p) {
     return (uint16_t)(p | (p >> 16));
 }
 
-static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResImgSlot *slot,
-                               int x, int y, int w, int h, int with_shadow) {
+/* `crisp` (box-art covers): never resample a cover by a small fraction. A 105x150 card filtered up to
+ * 120x172 (or down to 104x148) only gets softer and its RGB565 dither turns into grain. So within
+ * 0.9x..1.5x the card is drawn 1:1 centred in the slot (cropping a few edge pixels when it is slightly
+ * larger), at 2x or more it is enlarged by a whole factor with crisp pixel doubling, and only between
+ * 1.5x and 2x, or below 0.9x, is the smooth filter used. Screenshots, portraits and gallery art keep the
+ * fill-the-box behaviour (crisp = 0). */
+static void res_blit_contained_ex(uint16_t *fb, const CuratorPalette *P, const ResImgSlot *slot,
+                                  int x, int y, int w, int h, int with_shadow, int crisp) {
     if (!slot || !slot->pixels || slot->w == 0 || slot->h == 0 || w <= 2 || h <= 2) return;
     int sw = (int)slot->w, sh = (int)slot->h;
     int dw = w, dh = (w * sh) / sw;
     if (dh > h) { dh = h; dw = (h * sw) / sh; }
     if (dw < 1) dw = 1;
     if (dh < 1) dh = 1;
+    int int_up = 0;
+    if (crisp) {
+        if (dw > sw) {
+            int k = (w / sw < h / sh) ? (w / sw) : (h / sh);
+            if (k >= 2)               { dw = sw * k; dh = sh * k; int_up = 1; }
+            else if (dw * 2 < sw * 3) { dw = sw; dh = sh; }
+        } else if (dw * 10 >= sw * 9) {
+            dw = sw; dh = sh;
+        }
+    }
     int ox = x + (w - dw) / 2;
     int oy = y + (h - dh) / 2;
+    /* Visible rectangle: the drawn art, never outside the slot (a 1:1 card may be a few px larger). */
+    int vx0 = ox > x ? ox : x, vy0 = oy > y ? oy : y;
+    int vx1 = (ox + dw < x + w) ? ox + dw : x + w, vy1 = (oy + dh < y + h) ? oy + dh : y + h;
     if (with_shadow && !P->is_hc) {
-        fill_rect_alpha(fb, ox + 2, oy + dh, dw, 2, P->shadow, 70);
-        fill_rect_alpha(fb, ox + dw, oy + 2, 2, dh, P->shadow, 70);
+        fill_rect_alpha(fb, vx0 + 2, vy1, vx1 - vx0, 2, P->shadow, 70);
+        fill_rect_alpha(fb, vx1, vy0 + 2, 2, vy1 - vy0, P->shadow, 70);
     }
     const uint16_t *src = slot->pixels;
     if (dw == sw && dh == sh) {
-        int x0 = ox < 0 ? -ox : 0;
-        int cw = dw - x0;
-        if (ox + x0 + cw > C_W) cw = C_W - (ox + x0);
+        int cx0 = vx0 < 0 ? 0 : vx0, cx1 = vx1 > C_W ? C_W : vx1;
+        int cw = cx1 - cx0;
         if (cw > 0) {
-            for (int py = 0; py < dh; py++) {
-                int dy = oy + py;
+            for (int dy = vy0; dy < vy1; dy++) {
                 if (dy < g_clip_y0 || dy >= g_clip_y1) continue;
-                memcpy(&fb[dy * C_W + ox + x0], &src[py * sw + x0], (size_t)cw * sizeof(uint16_t));
+                memcpy(&fb[dy * C_W + cx0], &src[(dy - oy) * sw + (cx0 - ox)], (size_t)cw * sizeof(uint16_t));
             }
         }
-    } else if (slot->variant == RES_VAR_LIGHTBOX || sw < 2 || sh < 2) {
-        /* Crisp pixel-art nearest-neighbor for full-screen Lightbox screenshots */
+    } else if (int_up || slot->variant == RES_VAR_LIGHTBOX || sw < 2 || sh < 2) {
+        /* Crisp nearest-neighbor: whole-factor enlargements and full-screen Lightbox screenshots */
         uint32_t step_x = ((uint32_t)sw << 16) / (uint32_t)dw;
         uint32_t step_y = ((uint32_t)sh << 16) / (uint32_t)dh;
         uint32_t sy_fp = 0;
@@ -717,7 +734,12 @@ static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResI
             }
         }
     }
-    stroke_rounded(fb, ox, oy, dw, dh, 3, 1, P->is_hc ? P->border : P->separator);
+    stroke_rounded(fb, vx0, vy0, vx1 - vx0, vy1 - vy0, 3, 1, P->is_hc ? P->border : P->separator);
+}
+
+static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResImgSlot *slot,
+                               int x, int y, int w, int h, int with_shadow) {
+    res_blit_contained_ex(fb, P, slot, x, y, w, h, with_shadow, 0);
 }
 
 /* GameCover: aspect-preserving cover image with explicit, non-repetitive missing-art cartridge motif */
@@ -727,15 +749,17 @@ static int draw_game_cover(uint16_t *fb, const CuratorPalette *P, int gi, uint8_
     gm_art_path(gi, variant, pbuf, sizeof(pbuf));
     const ResImgSlot *slot = NULL;
     int st = pbuf[0] ? res_art_query(pbuf, variant, compact ? 1 : 0, &slot) : RES_ST_MISSING;
+    int box_art = gm_has_cover(gi);   /* pbuf is the box-art file; without a cover it is a gameplay thumb */
     if (st == RES_ST_MISSING && gm_gal_count(gi) > 0) {
         char gbuf[160];
         gm_gameplay_path(gi, 0, gbuf, sizeof(gbuf));
         if (gbuf[0] && strcmp(gbuf, pbuf) != 0) {
             st = res_art_query(gbuf, RES_VAR_CARD, compact ? 1 : 0, &slot);
+            box_art = 0;
         }
     }
     if (st == RES_ST_READY && slot) {
-        res_blit_contained(fb, P, slot, x, y, w, h, !compact);
+        res_blit_contained_ex(fb, P, slot, x, y, w, h, !compact, box_art);
         return 1;
     }
     /* Explicit non-jumping cartridge placeholder — never duplicates title text already shown below! */

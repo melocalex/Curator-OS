@@ -147,9 +147,11 @@ static void render_details(const CuratorPalette *P) {
     gm_art_path(gi, RES_VAR_CARD, cov_path, sizeof(cov_path));
     const ResImgSlot *cov_slot = NULL;
     int cov_st = cov_path[0] ? res_art_query(cov_path, RES_VAR_CARD, 0, &cov_slot) : RES_ST_MISSING;
+    int cov_box = gm_has_cover(gi);   /* box art: drawn crisp (no fractional resample) */
     if (cov_st == RES_ST_MISSING && gm_gal_count(gi) > 0) {
         gm_gameplay_path(gi, 0, cov_path, sizeof(cov_path));
         cov_st = cov_path[0] ? res_art_query(cov_path, RES_VAR_CARD, 0, &cov_slot) : RES_ST_MISSING;
+        cov_box = 0;
     }
     int has_cov = (cov_st == RES_ST_READY && cov_slot != NULL);
     int avail = gm_avail(gi);
@@ -180,7 +182,7 @@ static void render_details(const CuratorPalette *P) {
             int cov_w = 108, cov_h = 108;
             int cov_x = 18, cov_y = hero_y + hero_h - cov_h - 10;
             fill_rounded(g_fb, cov_x - 3, cov_y - 3, cov_w + 6, cov_h + 6, 6, P->surface, 200);
-            res_blit_contained(g_fb, P, cov_slot, cov_x, cov_y, cov_w, cov_h, 1);
+            res_blit_contained_ex(g_fb, P, cov_slot, cov_x, cov_y, cov_w, cov_h, 1, cov_box);
             int rx = 18 + cov_w + 16, rw = C_W - rx - 18;
             int t_single = (typo_measure(TYPE_HERO_TITLE, gm_title(gi)) <= rw);
             int title_y = t_single ? (hero_y + hero_h - 96) : (hero_y + hero_h - 122);
@@ -210,7 +212,7 @@ static void render_details(const CuratorPalette *P) {
             hero_h = large ? 156 : 144;
             draw_atmos_stage(g_fb, P, 0, hero_y, C_W, hero_h, platform_accent_color(gm_plat_id(gi), P->is_dark));
             int aw = 106, ah = hero_h - 18;
-            if (has_cov) res_blit_contained(g_fb, P, cov_slot, 20, hero_y + 9, aw, ah, 1);
+            if (has_cov) res_blit_contained_ex(g_fb, P, cov_slot, 20, hero_y + 9, aw, ah, 1, cov_box);
             else         fill_rounded(g_fb, 20, hero_y + 9, aw, ah, 8, P->raised, 255);
             int rx = 20 + aw + 18, rw = C_W - rx - 18;
             int th = draw_role_wrapped(g_fb, rx, hero_y + 10, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, hero_y, hero_y + 74);
