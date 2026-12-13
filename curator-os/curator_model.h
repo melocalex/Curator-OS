@@ -178,17 +178,38 @@ static void gm_safe_id(int gi, char *out, size_t sz) {
     out[j] = '\0';
 }
 
-static void gm_art_path(int gi, uint8_t variant, char *out, size_t sz) {
+static void gm_gameplay_path(int gi, int full_size, char *out, size_t sz) {
     out[0] = '\0';
-    if (gi < 0 || gi >= gm_count()) return;
-    if (variant != RES_VAR_HERO && !gm_has_cover(gi)) return;
+    if (gi < 0 || gi >= gm_count() || gm_gal_count(gi) == 0) return;
     char sid[68];
     gm_safe_id(gi, sid, sizeof(sid));
     if (!sid[0]) return;
-    const char *sub = (variant == RES_VAR_THUMB) ? "thumb"
-                    : (variant == RES_VAR_HERO)  ? "hero"
-                    : "card";
-    snprintf(out, sz, "/mnt/sdcard/frogui/curator/r565/%s/%s.r565", sub, sid);
+    snprintf(out, sz, "/mnt/sdcard/frogui/curator/r565/%s/%s_0.r565",
+             full_size ? "gal_f" : "gal_t", sid);
+}
+
+static void gm_art_path(int gi, uint8_t variant, char *out, size_t sz) {
+    out[0] = '\0';
+    if (gi < 0 || gi >= gm_count()) return;
+    char sid[68];
+    gm_safe_id(gi, sid, sizeof(sid));
+    if (!sid[0]) return;
+    if (variant == RES_VAR_HERO) {
+        /* Prefer authentic full-bleed pre-baked gameplay screenshot (6,071 / 6,097 games = 99.57%!) */
+        if (gm_gal_count(gi) > 0) {
+            snprintf(out, sz, "/mnt/sdcard/frogui/curator/r565/gal_f/%s_0.r565", sid);
+        } else {
+            snprintf(out, sz, "/mnt/sdcard/frogui/curator/r565/hero/%s.r565", sid);
+        }
+        return;
+    }
+    if (gm_has_cover(gi)) {
+        const char *sub = (variant == RES_VAR_THUMB) ? "thumb" : "card";
+        snprintf(out, sz, "/mnt/sdcard/frogui/curator/r565/%s/%s.r565", sub, sid);
+    } else if (gm_gal_count(gi) > 0) {
+        /* Seamless gameplay thumbnail fallback eliminates blank dark boxes across 99.57% of catalog! */
+        snprintf(out, sz, "/mnt/sdcard/frogui/curator/r565/gal_t/%s_0.r565", sid);
+    }
 }
 
 /* Active ROM path & edition label (from lazy dossier) */
@@ -690,6 +711,13 @@ static int draw_game_cover(uint16_t *fb, const CuratorPalette *P, int gi, uint8_
     gm_art_path(gi, variant, pbuf, sizeof(pbuf));
     const ResImgSlot *slot = NULL;
     int st = pbuf[0] ? res_art_query(pbuf, variant, compact ? 1 : 0, &slot) : RES_ST_MISSING;
+    if (st == RES_ST_MISSING && gm_gal_count(gi) > 0) {
+        char gbuf[160];
+        gm_gameplay_path(gi, 0, gbuf, sizeof(gbuf));
+        if (gbuf[0] && strcmp(gbuf, pbuf) != 0) {
+            st = res_art_query(gbuf, RES_VAR_CARD, compact ? 1 : 0, &slot);
+        }
+    }
     if (st == RES_ST_READY && slot) {
         res_blit_contained(fb, P, slot, x, y, w, h, !compact);
         return 1;
@@ -750,46 +778,101 @@ static int draw_path_art(uint16_t *fb, const CuratorPalette *P, const char *path
     return st;
 }
 
-/* Draw full-bleed atmospheric hero banner with bottom gradient scrim (ZERO I/O in render!) */
-static int draw_game_hero_banner(uint16_t *fb, const CuratorPalette *P, int gi, int y0, int h) {
-    if (P->is_hc || g_prefs.static_bg) return 0;
+/* Draw full-bleed cinematic gameplay stage backdrop with directional readability veil (ZERO I/O in render!)
+ * scrim_mode:
+ *   0 = Hero / Details (bottom fade + right-side title protection)
+ *   1 = Cartridge Vault Spotlight (vivid upper-right gameplay frame + strong left/bottom reading veil)
+ *   2 = Magazine / Museum Masthead (subtle editorial wash across full header)
+ */
+static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int gi,
+                                    int x0, int y0, int w, int h, int scrim_mode) {
+    if (P->is_hc || g_prefs.static_bg || w <= 0 || h <= 0) return 0;
     char hpath[160];
     gm_art_path(gi, RES_VAR_HERO, hpath, sizeof(hpath));
     const ResImgSlot *slot = NULL;
     if (!hpath[0] || res_art_query(hpath, RES_VAR_HERO, 0, &slot) != RES_ST_READY || !slot || !slot->pixels)
         return 0;
 
+    int sw = (int)slot->w, sh = (int)slot->h;
+    if (sw <= 0 || sh <= 0) return 0;
+
+    /* Aspect-preserving center-cover crop so 4:3 / 3:2 gameplay pixels never stretch awkwardly! */
+    int crop_w = sw, crop_h = sh, off_x = 0, off_y = 0;
+    if (sw * h > sh * w) {
+        crop_w = (sh * w) / h;
+        if (crop_w < 1) crop_w = 1;
+        off_x = (sw - crop_w) / 2;
+    } else {
+        crop_h = (sw * h) / w;
+        if (crop_h < 1) crop_h = 1;
+        off_y = (sh - crop_h) / 3; /* bias slightly toward upper-middle gameplay action */
+    }
+    int fade_extra = (!g_prefs.reduce_motion && g_stage_fade > 0) ? (g_stage_fade * 24) : 0;
+
     for (int py = 0; py < h; py++) {
         int dy = y0 + py;
         if (dy < 0 || dy >= C_H) continue;
-        int sy = (py * (int)slot->h) / h;
-        /* Protective vertical fade into P->canvas so Details title & metadata pass high contrast
-         * in BOTH Day (bright scrim) and Night (dark scrim) themes over any screenshot! */
-        int base_fade = 0;
-        if (py > h / 5) {
-            int t = ((py - h / 5) * 255) / (h - h / 5);
-            if (t > 255) t = 255;
-            /* Linear+quadratic blend gives >= 82% canvas protection across the title/meta band */
-            base_fade = (t * 110 + (t * t * 145) / 255) / 255;
-            if (base_fade > 255) base_fade = 255;
-        }
+        int sy = off_y + (py * crop_h) / h;
+        if (sy >= sh) sy = sh - 1;
         uint16_t *dst_row = fb + dy * C_W;
-        const uint16_t *src_row = slot->pixels + sy * slot->w;
-        int sw = (int)slot->w;
-        for (int px = 0; px < C_W; px++) {
-            int sx = (px * sw) / C_W;
-            uint16_t src = src_row[sx];
-            int f = base_fade;
-            /* Extra subtle protection behind the right-side title & metadata block (py >= h-128, px >= 132) */
-            if (py >= h - 128 && px >= 132) {
-                int extra = ((py - (h - 128)) * 96) / 128;
-                f += extra;
-                if (f > 248) f = 248;
+        const uint16_t *src_row = slot->pixels + sy * sw;
+
+        int v_fade = 0;
+        if (scrim_mode == 0) {
+            if (py > h / 5) {
+                int t = ((py - h / 5) * 255) / (h - h / 5);
+                if (t > 255) t = 255;
+                v_fade = (t * 105 + (t * t * 150) / 255) / 255;
             }
-            dst_row[px] = f ? blend565(src, P->canvas, (uint8_t)f) : src;
+        } else if (scrim_mode == 1) {
+            /* Vault Spotlight: crisp vivid gameplay on right, smooth melt into canvas at bottom */
+            if (py > (h * 45) / 100) {
+                int t = ((py - (h * 45) / 100) * 255) / (h - (h * 45) / 100);
+                if (t > 255) t = 255;
+                v_fade = (t * 95 + (t * t * 160) / 255) / 255;
+            } else {
+                v_fade = P->is_dark ? 44 : 115;
+            }
+        } else {
+            /* Editorial Magazine / Museum Masthead: refined calm wash + bottom melt */
+            int t = (py * 255) / h;
+            v_fade = (P->is_dark ? 115 : 165) + (t * (P->is_dark ? 135 : 90)) / 255;
+            if (v_fade > 252) v_fade = 252;
+        }
+
+        for (int px = 0; px < w; px++) {
+            int dx = x0 + px;
+            if (dx < 0 || dx >= C_W) continue;
+            int sx = off_x + (px * crop_w) / w;
+            if (sx >= sw) sx = sw - 1;
+            uint16_t src = src_row[sx];
+            int f = v_fade;
+            if (scrim_mode == 0 && py >= h - 128 && px >= 132) {
+                int extra = ((py - (h - 128)) * 90) / 128;
+                f += extra;
+            } else if (scrim_mode == 1) {
+                /* Continuous smooth left-to-right editorial veil (ZERO vertical seam!) */
+                int ramp_w = (w * 90) / 100;
+                if (ramp_w > 0 && px < ramp_w) {
+                    int lt = ((ramp_w - px) * 255) / ramp_w; /* 255 at left -> 0 at 90% */
+                    int lt_q = (lt * lt) / 255;              /* smooth quadratic ease-out */
+                    int base_v = P->is_dark ? 36 : 92;
+                    int span_v = P->is_dark ? 186 : 148;
+                    int lf = base_v + (lt_q * span_v) / 255;
+                    if (lf > f) f = lf;
+                }
+            }
+            if (fade_extra > 0) f += fade_extra;
+            if (f > 250) f = 250;
+            dst_row[dx] = f ? blend565(src, P->canvas, (uint8_t)f) : src;
         }
     }
     return 1;
+}
+
+/* Draw full-bleed atmospheric hero banner with bottom gradient scrim (ZERO I/O in render!) */
+static int draw_game_hero_banner(uint16_t *fb, const CuratorPalette *P, int gi, int y0, int h) {
+    return draw_game_stage_backdrop(fb, P, gi, 0, y0, C_W, h, 0);
 }
 
 /* ---- Dynamic Personal Journal (stars & notes — ZERO fixed MAX_JOURNAL cap, migration-safe!) ---- */
@@ -979,13 +1062,13 @@ static void db_rebuild_platform_cache(void) {
         int p = gm_plat_idx(i);
         if (p < 0 || p >= MAX_PLATFORMS) continue;
         g_plat_avail_cnt[p]++;
-        if (gm_has_cover(i) && (gm_is_masterpiece(i) || gm_is_classic(i))) {
+        if (gm_gal_count(i) > 0 && (gm_is_masterpiece(i) || gm_is_classic(i))) {
             if (g_plat_mosaic[p][0] < 0) g_plat_mosaic[p][0] = i;
             else if (g_plat_mosaic[p][1] < 0) g_plat_mosaic[p][1] = i;
         }
     }
     for (int i = 0; i < n; i++) {
-        if (!gm_avail(i) || gm_hidden(i) || !gm_has_cover(i)) continue;
+        if (!gm_avail(i) || gm_hidden(i) || (gm_gal_count(i) == 0 && !gm_has_cover(i))) continue;
         int p = gm_plat_idx(i);
         if (p < 0 || p >= MAX_PLATFORMS) continue;
         if (g_plat_mosaic[p][0] < 0) g_plat_mosaic[p][0] = i;

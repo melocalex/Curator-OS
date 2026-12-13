@@ -13,8 +13,9 @@
 #define CURATOR_DISCOVER_UI_H
 
 /* ---- Shared Phase A/B Modal & View State (minimal .bss footprint) ---- */
-static int g_surprise_mystery = 0; /* 0 = What Should We Play?, 1 = Mystery Cartridge */
-static int g_mystery_revealed = 0; /* 0 = clues only, 1 = revealed */
+static int g_surprise_mystery  = 0; /* 0 = What Should We Play?, 1 = Mystery Cartridge */
+static int g_mystery_revealed  = 0; /* 0 = clues only, 1 = revealed */
+static int g_mystery_clue_step = 0; /* 0 = Era+Quality, 1 = +Editorial Clue (progressive reveal!) */
 static int g_wtp_preset       = 0; /* 0..4 decision presets */
 static int g_wtp_picks[3]     = { -1, -1, -1 };
 static int g_wtp_count        = 0;
@@ -173,7 +174,9 @@ static void mystery_pick_next(void) {
     mystery_mark_seen(chosen);
     if (g_surprise_game_idx >= 0) (void)cdb3_get_dossier(g_surprise_game_idx);
     g_mystery_revealed = 0;
+    g_mystery_clue_step = 0;
     g_surprise_btn = 0;
+    ui_trigger_stage_fade();
 }
 
 static void open_surprise_modal(void) {
@@ -278,15 +281,16 @@ static void render_surprise_modal(const CuratorPalette *P) {
         uint16_t pacc = platform_accent_color(gm_plat_id(gi), P->is_dark);
 
         if (!g_mystery_revealed) {
-            /* Blind Clue State: Procedural Cartridge Silhouette + 3 Verifiable Clues */
-            int cw = 166, ch = 228, cx = mx + 22, cy = my + 52;
+            /* Blind Clue State: Mysterious Cartridge Silhouette + Progressive Verifiable Clues */
+            int cw = 166, ch = 236, cx = mx + 22, cy = my + 50;
             draw_platform_motif(g_fb, P, gm_plat_id(gi), cx, cy, cw, ch);
             stroke_rounded(g_fb, cx, cy, cw, ch, 10, 2, pacc);
+            draw_brass_brackets(g_fb, cx - 3, cy - 3, cw + 6, ch + 6, P->focus);
             int qw = typo_measure(TYPE_HERO_TITLE, "???");
-            draw_role_text(g_fb, cx + (cw - qw) / 2, cy + ch - 64, cw - 16, "???", pacc, TYPE_HERO_TITLE);
+            draw_role_text(g_fb, cx + (cw - qw) / 2, cy + ch - 68, cw - 16, "???", P->focus, TYPE_HERO_TITLE);
             int uw = typo_measure(TYPE_BADGE, T(STR_MYSTERY_UNIDENTIFIED));
             if (uw > cw - 16) uw = cw - 16;
-            draw_role_text(g_fb, cx + (cw - uw) / 2, cy + ch - 28, cw - 16, T(STR_MYSTERY_UNIDENTIFIED), P->text2, TYPE_BADGE);
+            draw_role_text(g_fb, cx + (cw - uw) / 2, cy + ch - 30, cw - 16, T(STR_MYSTERY_UNIDENTIFIED), P->text2, TYPE_BADGE);
 
             int rx = cx + cw + 18, rw = mx + mw - 22 - rx;
             /* Clue 1: Era & Console */
@@ -294,11 +298,12 @@ static void render_surprise_modal(const CuratorPalette *P) {
             int yr = gm_year(gi);
             if (yr > 0) snprintf(clue1, sizeof(clue1), "%s  ·  %d", gm_plat_name(gi), yr);
             else        snprintf(clue1, sizeof(clue1), "%s", gm_plat_name(gi));
-            fill_rounded(g_fb, rx, cy, rw, 54, 8, P->raised, 255);
+            fill_rounded(g_fb, rx, cy, rw, 52, 8, P->raised, 255);
+            fill_rect(g_fb, rx, cy + 8, 3, 36, pacc);
             draw_role_text(g_fb, rx + 12, cy + 7, rw - 24, T(STR_MYSTERY_CLUE_ERA), P->accent, TYPE_BADGE);
-            draw_role_text(g_fb, rx + 12, cy + 26, rw - 24, clue1, P->text, TYPE_ACTION);
+            draw_role_text(g_fb, rx + 12, cy + 25, rw - 24, clue1, P->text, TYPE_ACTION);
 
-            /* Clue 2: Genre & Controlled Discovery Qualities (Hidden Gem Edition!) */
+            /* Clue 2: Controlled Discovery Qualities (from Discovery Vault!) */
             const V6RadarItem *rad_i = v6_disc_radar_find_game(gi);
             const V6GameDisc  *gd_i  = v6_disc_for_game(gi);
             const char *gen = gm_genre(gi);
@@ -312,14 +317,15 @@ static void render_surprise_modal(const CuratorPalette *P) {
             else if (gen[0])      snprintf(clue2, sizeof(clue2), "%s", gen);
             else if (dev[0])      snprintf(clue2, sizeof(clue2), "%s", dev);
             else                  snprintf(clue2, sizeof(clue2), "%s", pt ? "Arquivo verificado" : "Verified archive");
-            fill_rounded(g_fb, rx, cy + 62, rw, 54, 8, P->raised, 255);
-            draw_role_text(g_fb, rx + 12, cy + 69, rw - 24,
-                           rad_i ? (pt ? "PISTA 2 · QUALIDADES DO RADAR DE PÉROLAS" : "CLUE 2 · HIDDEN GEMS RADAR QUALITIES")
+            fill_rounded(g_fb, rx, cy + 60, rw, 52, 8, P->raised, 255);
+            fill_rect(g_fb, rx, cy + 68, 3, 36, P->positive);
+            draw_role_text(g_fb, rx + 12, cy + 67, rw - 24,
+                           rad_i ? (pt ? "PISTA 2 · QUALIDADE DO COFRE" : "CLUE 2 · VAULT SIGNATURE QUALITY")
                                  : T(STR_MYSTERY_CLUE_GENRE),
                            rad_i ? P->positive : P->accent, TYPE_BADGE);
-            draw_role_text(g_fb, rx + 12, cy + 88, rw - 24, clue2, P->text, TYPE_ACTION);
+            draw_role_text(g_fb, rx + 12, cy + 85, rw - 24, clue2, P->text, TYPE_ACTION);
 
-            /* Clue 3: Masked Radar "Why Play" / Hook / Trivia */
+            /* Clue 3: Masked Vault Editorial Headline / Archival Clue (progressive unlock via R1/X or shown cleanly!) */
             const char *raw_hint = "";
             if (rad_i) {
                 raw_hint = pt ? v6_disc_str(rad_i->why_pt_off) : v6_disc_str(rad_i->why_en_off);
@@ -341,9 +347,22 @@ static void render_surprise_modal(const CuratorPalette *P) {
                          gm_has_ptbr(gi) ? " · PT-BR" : "",
                          gm_is_2p(gi) ? " · 2P" : "");
             }
-            fill_rounded(g_fb, rx, cy + 124, rw, 104, 8, P->raised, 255);
-            draw_role_text(g_fb, rx + 12, cy + 131, rw - 24, T(STR_MYSTERY_CLUE_HINT), P->accent, TYPE_BADGE);
-            draw_role_wrapped_clean(g_fb, rx + 12, cy + 150, rw - 24, 3, masked, P->text, TYPE_META, cy + 148, cy + 224);
+            fill_rounded(g_fb, rx, cy + 120, rw, 114, 8, P->raised, 255);
+            fill_rect(g_fb, rx, cy + 128, 3, 98, P->focus);
+            draw_role_text(g_fb, rx + 12, cy + 128, rw - 24,
+                           g_mystery_clue_step > 0 ? (pt ? "PISTA 3 · EVIDÊNCIA COMPLETA" : "CLUE 3 · FULL EVIDENCE REVEALED")
+                                                   : T(STR_MYSTERY_CLUE_HINT),
+                           P->focus, TYPE_BADGE);
+            draw_role_wrapped_clean(g_fb, rx + 12, cy + 148, rw - 24, 3, masked, P->text, TYPE_BODY, cy + 146, cy + 210);
+            if (g_mystery_clue_step > 0 && rad_i) {
+                const char *ev = pt ? v6_disc_str(rad_i->evid_pt_off) : v6_disc_str(rad_i->evid_en_off);
+                draw_role_text(g_fb, rx + 12, cy + 212, rw - 24, ev, P->positive, TYPE_BADGE);
+            } else {
+                draw_role_text(g_fb, rx + 12, cy + 212, rw - 24,
+                               pt ? "R1 · Revelar evidência extra  ·  A · Abrir cartucho!"
+                                  : "R1 · Reveal extra evidence  ·  A · Flip cartridge!",
+                               P->text2, TYPE_BADGE);
+            }
 
             /* Action buttons */
             int by = my + mh - 74;
@@ -352,9 +371,12 @@ static void render_surprise_modal(const CuratorPalette *P) {
             draw_secondary_btn(g_fb, P, mx + 244, by, 180, 36, T(STR_MYSTERY_NEXT), g_surprise_btn == 1, 0);
             hit_add(mx + 244, by, 180, 36, HIT_MYSTERY_BTN, 2, 0);
         } else {
-            /* Revealed State */
-            int cw = 166, ch = 228, cx = mx + 22, cy = my + 52;
+            /* Revealed State: FULL-BLEED GAMEPLAY STAGE BACKDROP INSIDE THE MODAL + FRAMED COVER! */
+            draw_game_stage_backdrop(g_fb, P, gi, mx + 6, my + 44, mw - 12, 248, 1);
+            int cw = 152, ch = 200, cx = mx + 22, cy = my + 58;
+            fill_rounded(g_fb, cx - 3, cy - 3, cw + 6, ch + 6, 6, P->surface, 205);
             draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cx, cy, cw, ch, 0);
+            draw_brass_brackets(g_fb, cx - 3, cy - 3, cw + 6, ch + 6, P->focus);
 
             int rx = cx + cw + 18, rw = mx + mw - 22 - rx;
             draw_role_wrapped(g_fb, rx, cy, rw, 2, gm_title(gi), P->text, TYPE_HERO_TITLE, cy, cy + 66);
@@ -385,7 +407,7 @@ static void render_surprise_modal(const CuratorPalette *P) {
             }
 
             const char *hk = sd ? ((pt && sd->hook_pt_off) ? c3_dstr(sd, sd->hook_pt_off) : c3_dstr(sd, sd->hook_en_off)) : "";
-            draw_role_wrapped_clean(g_fb, rx, cy + 122, rw, 4, hk[0] ? hk : T(STR_ESSENTIAL_CLASSICS), P->text, TYPE_BODY, cy + 120, cy + ch);
+            draw_role_wrapped_clean(g_fb, rx, cy + 122, rw, 3, hk[0] ? hk : T(STR_ESSENTIAL_CLASSICS), P->text, TYPE_BODY, cy + 120, cy + ch - 4);
 
             int by = my + mh - 74;
             int avail = gm_avail(gi);

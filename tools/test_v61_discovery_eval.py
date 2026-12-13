@@ -249,6 +249,8 @@ def main() -> int:
     lib.curator_qa_mem_report.argtypes = [ctypes.c_char_p, ctypes.c_int]
     lib.curator_qa_mem_report.restype = ctypes.c_int
     lib.curator_qa_v6_radar_count.restype = ctypes.c_int
+    lib.curator_qa_v6_cat_count.argtypes = [ctypes.c_int]
+    lib.curator_qa_v6_cat_count.restype = ctypes.c_int
     lib.curator_qa_v6_brazil_count.restype = ctypes.c_int
     lib.curator_qa_v6_adj_count.argtypes = [ctypes.c_int]
     lib.curator_qa_v6_adj_count.restype = ctypes.c_int
@@ -280,10 +282,16 @@ def main() -> int:
 
     step(6)
     rt_radar = lib.curator_qa_v6_radar_count()
+    rt_cats = [lib.curator_qa_v6_cat_count(c) for c in (0, 1, 2)]
     rt_brazil = lib.curator_qa_v6_brazil_count()
-    print(f"Runtime v6_discovery.bin loaded: radar={rt_radar} brazil={rt_brazil}")
-    if rt_radar != len(rad["items"]) or rt_brazil != len(br["items"]):
-        failures.append(f"Runtime count mismatch: radar={rt_radar}/{len(rad['items'])}, br={rt_brazil}/{len(br['items'])}")
+    cat_keys = ("certified_hidden_gems", "community_discoveries", "forgotten_and_curious")
+    exp_cats = [
+        sum(1 for x in rad["items"] if cat_keys[c] in (x.get("categories") or []))
+        for c in (0, 1, 2)
+    ]
+    print(f"Runtime v6_discovery.bin loaded: radar={rt_radar} cats={rt_cats} brazil={rt_brazil}")
+    if rt_radar != len(rad["items"]) or rt_brazil != len(br["items"]) or rt_cats != exp_cats:
+        failures.append(f"Runtime count mismatch: radar={rt_radar}/{len(rad['items'])}, cats={rt_cats}/{exp_cats}, br={rt_brazil}/{len(br['items'])}")
 
     # Test First-Run Language Picker (open -> screenshot -> select English via A -> verify LANG_EN=0, then PT -> LANG_PT=1!)
     set_prefs(theme=1, lang=1)
@@ -382,8 +390,15 @@ def main() -> int:
         "insights_total": len(ins_list),
         "insights_games_covered": ci["games_covered"],
         "radar_total": len(rad["items"]),
+        "radar_categories": {
+            "certified_hidden_gems": exp_cats[0],
+            "community_discoveries": exp_cats[1],
+            "forgotten_and_curious": exp_cats[2],
+        },
+        "radar_consoles_covered": len({x["platform"] for x in rad["items"]}),
         "radar_high_conf": sum(1 for x in rad["items"] if x["confidence"] == "high"),
         "radar_med_conf": sum(1 for x in rad["items"] if x["confidence"] == "medium"),
+        "radar_emerging_conf": sum(1 for x in rad["items"] if x["confidence"] == "emerging"),
         "radar_coverage_pct": round(100.0 * len(rad["items"]) / len(cat_rows), 2),
         "brazil_shelf_total": len(br["items"]),
         "algorithmic_adj_links": manifest["algorithmic_adjacent_links"],

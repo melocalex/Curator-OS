@@ -144,6 +144,10 @@ static void render_details(const CuratorPalette *P) {
     gm_art_path(gi, RES_VAR_CARD, cov_path, sizeof(cov_path));
     const ResImgSlot *cov_slot = NULL;
     int cov_st = cov_path[0] ? res_art_query(cov_path, RES_VAR_CARD, 0, &cov_slot) : RES_ST_MISSING;
+    if (cov_st == RES_ST_MISSING && gm_gal_count(gi) > 0) {
+        gm_gameplay_path(gi, 0, cov_path, sizeof(cov_path));
+        cov_st = cov_path[0] ? res_art_query(cov_path, RES_VAR_CARD, 0, &cov_slot) : RES_ST_MISSING;
+    }
     int has_cov = (cov_st == RES_ST_READY && cov_slot != NULL);
     int avail = gm_avail(gi);
     int fav = gm_fav(gi);
@@ -163,14 +167,18 @@ static void render_details(const CuratorPalette *P) {
             hit_add(C_W - 114, hero_y + 8, 98, 30, HIT_DET_PLAY, 0, 0);
         }
     } else {
-        int has_hero = draw_game_hero_banner(g_fb, P, gi, hero_y, 200);
+        int has_hero = draw_game_stage_backdrop(g_fb, P, gi, 0, hero_y, C_W, 200, 0);
+        if (!has_hero) has_hero = draw_game_hero_banner(g_fb, P, gi, hero_y, 200);
         if (has_hero && has_cov) {
             hero_h = 200;
-            /* draw_game_hero_banner fades bottom into P->canvas, so P->text/P->text2 guarantee high contrast in Day & Night! */
+            /* draw_game_stage_backdrop blends bottom into P->canvas, so P->text/P->text2 guarantee high contrast in Day & Night! */
             uint16_t h_title = P->text;
             uint16_t h_sub   = P->text2;
             int cov_w = 108, cov_h = 108;
-            res_blit_contained(g_fb, P, cov_slot, 18, hero_y + hero_h - cov_h - 10, cov_w, cov_h, 1);
+            int cov_x = 18, cov_y = hero_y + hero_h - cov_h - 10;
+            fill_rounded(g_fb, cov_x - 3, cov_y - 3, cov_w + 6, cov_h + 6, 6, P->surface, 200);
+            res_blit_contained(g_fb, P, cov_slot, cov_x, cov_y, cov_w, cov_h, 1);
+            draw_brass_brackets(g_fb, cov_x - 3, cov_y - 3, cov_w + 6, cov_h + 6, P->is_hc ? P->accent : RGB565(224, 174, 52));
             int rx = 18 + cov_w + 16, rw = C_W - rx - 18;
             int t_single = (typo_measure(TYPE_HERO_TITLE, gm_title(gi)) <= rw);
             int title_y = t_single ? (hero_y + hero_h - 96) : (hero_y + hero_h - 122);

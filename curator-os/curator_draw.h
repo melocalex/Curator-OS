@@ -219,12 +219,34 @@ static EllipCacheEntry g_ellip_cache[ELLIP_CACHE_SZ];
 static int g_focus_pulse = 0;
 static int g_trans_frames = 0;
 static int g_trans_dir = 0; /* +1 forward/down, -1 back/up */
+static int g_stage_fade = 0; /* 0..6 non-blocking artwork crossfade on selection change */
 
 static inline void ui_trigger_focus_pulse(void) {
     if (!g_prefs.reduce_motion) g_focus_pulse = 5;
 }
 static inline void ui_trigger_transition(int dir) {
     if (!g_prefs.reduce_motion) { g_trans_frames = 5; g_trans_dir = dir; }
+}
+static inline void ui_trigger_stage_fade(void) {
+    if (!g_prefs.reduce_motion) g_stage_fade = 6;
+}
+
+/* Signature Living Cartridge Museum corner brackets (crisp 9px tactile selection ticks) */
+static void draw_brass_brackets(uint16_t *fb, int x, int y, int w, int h, uint16_t col) {
+    int arm = 9, th = 2;
+    if (w < 24 || h < 24) return;
+    /* Top-left */
+    fill_rect(fb, x, y, arm, th, col);
+    fill_rect(fb, x, y, th, arm, col);
+    /* Top-right */
+    fill_rect(fb, x + w - arm, y, arm, th, col);
+    fill_rect(fb, x + w - th, y, th, arm, col);
+    /* Bottom-left */
+    fill_rect(fb, x, y + h - th, arm, th, col);
+    fill_rect(fb, x, y + h - arm, th, arm, col);
+    /* Bottom-right */
+    fill_rect(fb, x + w - arm, y + h - th, arm, th, col);
+    fill_rect(fb, x + w - th, y + h - arm, th, arm, col);
 }
 
 static inline uint64_t ellip_fnv1a(const char *s) {

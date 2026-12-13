@@ -1564,8 +1564,12 @@ static const char *curator_apply_font_style(int style) {
     int ok = 0;
     const char *used = "fallback";
     if (style == 0) {
-        ok = font_load_dual("ChakraPetch-Medium.ttf", "ChakraPetch-Bold.ttf");
-        if (ok) used = "ChakraPetch";
+        /* Curator OS v7 Dual-Font Editorial Pairing:
+         * Display Headlines/Titles/Actions = Chakra Petch Bold (console identity)
+         * Long-Form Editorial Body/Meta    = Source Sans 3 Regular (magazine readability) */
+        ok = font_load_dual("SourceSans3-Regular.ttf", "ChakraPetch-Bold.ttf");
+        if (!ok) ok = font_load_dual("ChakraPetch-Medium.ttf", "ChakraPetch-Bold.ttf");
+        if (ok) used = "CuratorV7-Dual";
     } else if (style == 1) {
         ok = font_load_dual("alium_Nunito.ttf", "alium_Nunito.ttf");
         if (ok) used = "Nunito";
@@ -2162,6 +2166,10 @@ static void act_activate_home_item(int ri, int col) {
                 g_home_dirty = 1;
         }
         act_open_details_tab(gi, 0);
+    } else if (row->kind == HROW_VAULT_PORTALS && col >= 0 && col < row->count) {
+        if (col == 0)      act_open_radar(0);
+        else if (col == 1) nav_switch_top_tab(2);
+        else               open_mystery_modal();
     } else if (row->kind == HROW_QUICKPICK && col >= 0 && col < row->count) {
         if (col == 5)      open_mystery_modal();
         else if (col == 6) act_open_voices(0);
@@ -2461,10 +2469,11 @@ static void handle_input(void) {
             if (!g_mystery_revealed) {
                 if (input_was_pressed(FROG_BTN_LEFT) && g_surprise_btn > 0) { g_surprise_btn--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
                 else if (input_was_pressed(FROG_BTN_RIGHT) && g_surprise_btn < 1) { g_surprise_btn++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+                else if (input_was_pressed(FROG_BTN_R1) && g_mystery_clue_step == 0) { g_mystery_clue_step = 1; curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds); }
                 else if (input_was_pressed(FROG_BTN_SELECT)) { mystery_pick_next(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
                 else if (input_was_pressed(FROG_BTN_Y)) { g_surprise_mystery = 0; wtp_build_picks(); g_wtp_focus = 1; g_wtp_sel = 0; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); }
                 else if (btn_confirm_pressed()) {
-                    if (g_surprise_btn == 0) { g_mystery_revealed = 1; g_surprise_btn = 0; curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds); }
+                    if (g_surprise_btn == 0) { g_mystery_revealed = 1; g_surprise_btn = 0; ui_trigger_stage_fade(); curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds); }
                     else { mystery_pick_next(); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
                 }
             } else {
@@ -2626,7 +2635,11 @@ static void handle_input(void) {
             int col = g_home_row_sel[g_st.sel];
             if ((row->kind == HROW_HERO || row->kind == HROW_SPOTLIGHT) && row->spotlight_gi >= 0) act_open_details_tab(row->spotlight_gi, 0);
             else if ((row->kind == HROW_GAME_SHELF || row->kind == HROW_JOURNEY_SHELF) && col >= 0 && col < row->count) act_open_details_tab(row->items[col], 0);
-            else if (row->kind == HROW_QUICKPICK && col >= 0 && col < row->count) {
+            else if (row->kind == HROW_VAULT_PORTALS && col >= 0 && col < row->count) {
+                if (col == 0)      act_open_radar(0);
+                else if (col == 1) nav_switch_top_tab(2);
+                else               open_mystery_modal();
+            } else if (row->kind == HROW_QUICKPICK && col >= 0 && col < row->count) {
                 if (col == 5)      open_mystery_modal();
                 else if (col == 6) act_open_voices(0);
                 else if (col == 7) act_open_entities(0);
@@ -3218,7 +3231,7 @@ void retro_set_input_state(retro_input_state_t cb) { input_state_cb = cb; }
 unsigned retro_api_version(void) { return RETRO_API_VERSION; }
 void retro_get_system_info(struct retro_system_info *info) {
     memset(info, 0, sizeof(*info));
-    info->library_name = "Curator OS"; info->library_version = "6.1.0";
+    info->library_name = "Curator OS"; info->library_version = "7.0.0";
     info->valid_extensions = ""; info->need_fullpath = false;
 }
 void retro_get_system_av_info(struct retro_system_av_info *info) {
@@ -3637,6 +3650,7 @@ void retro_run(void) {
                || (g_turbo_overlay_frames > 0)
                || (g_focus_pulse > 0)
                || (g_trans_frames > 0)
+               || (g_stage_fade > 0)
                /* g_list_dirty / g_home_dirty are NOT triggers: they are only ever set by input, which
                 * already re-arms the redraw, and they stay set on screens that have no list to rebuild. */
                || (minute_now != g_last_minute)                /* clock in the top bar, day/night switch */
@@ -3654,6 +3668,7 @@ void retro_run(void) {
         g_redraw_frames--; g_frames_since_render = 0; g_render_count++;
         if (g_focus_pulse > 0) g_focus_pulse--;
         if (g_trans_frames > 0) g_trans_frames--;
+        if (g_stage_fade > 0) g_stage_fade--;
     }
 
     /* 4. Render pass. No file I/O in here: dossiers and art are cache lookups only. */
@@ -4020,16 +4035,18 @@ int curator_handle_click(int x, int y) {
             case HIT_MUSEUM_VOICES:
                 act_open_voices(0); return 1;
             case HIT_MUSEUM_ENTITIES:
-                act_open_entities(0); return 1;
+                act_open_entities(h->a); return 1;
             case HIT_MUSEUM_RADAR:
                 act_open_radar(0); return 1;
             case HIT_MUSEUM_BRAZIL:
                 act_open_brazil_shelf(0); return 1;
             case HIT_V6_RADAR_TAB:
-                g_st.sub_tab = h->a % V6_RADAR_FILT_CNT; g_st.sel = 0; g_st.scroll = 0; g_st.focus_zone = 1;
+                g_st.sub_tab = h->a % 3; g_st.sel = 0; g_st.scroll = 0; g_st.focus_zone = 1;
+                ui_trigger_stage_fade();
                 curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_V6_RADAR_ITEM:
                 g_st.focus_zone = 1; g_st.sel = h->a;
+                ui_trigger_stage_fade();
                 curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_V6_RADAR_PLAY:
                 if (h->a >= 0 && h->a < gm_count()) attempt_launch_game(h->a);
@@ -4252,11 +4269,12 @@ int curator_qa_v6_creator_for_game(int gi) { return v6_creator_for_game(gi); }
 int curator_qa_v6_entity_count(void)       { return (int)g_v6_ent.entity_count; }
 int curator_qa_v6_voice_count(int tab)     { return v6_voices_tab_count(tab); }
 int curator_qa_v6_radar_count(void)        { return v6_disc_radar_count(); }
+int curator_qa_v6_cat_count(int cat)       { return v6_disc_cat_count(cat); }
 int curator_qa_v6_brazil_count(void)       { return v6_disc_brazil_count(); }
 int curator_qa_v6_adj_count(int gi)        { return v6_disc_adj_count(gi); }
-void curator_qa_open_radar(int tab)        { g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_radar(tab); }
-void curator_qa_open_brazil(int tab)       { g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_brazil_shelf(tab); }
-void curator_qa_open_mystery(void)         { g_redraw_frames = REDRAW_SETTLE_FRAMES; open_mystery_modal(); }
+void curator_qa_open_radar(int tab)        { g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_radar(tab); }
+void curator_qa_open_brazil(int tab)       { g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_brazil_shelf(tab); }
+void curator_qa_open_mystery(void)         { g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; open_mystery_modal(); }
 void curator_qa_mystery_next(void)         { g_redraw_frames = REDRAW_SETTLE_FRAMES; mystery_pick_next(); }
 void curator_qa_mystery_reveal(void)       { g_redraw_frames = REDRAW_SETTLE_FRAMES; g_mystery_revealed = 1; }
 int curator_qa_mystery_game(void)          { return g_surprise_game_idx; }

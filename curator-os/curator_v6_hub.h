@@ -465,11 +465,14 @@ static void render_voices(const CuratorPalette *P) {
     const V6Voice *cur = v6_voices_tab_get(tab, g_st.sel);
     if (cur && (int)cur->game_idx < gm_count()) {
         int gi = (int)cur->game_idx;
+        /* v7 Living Voices Stage: real gameplay backdrop behind top header + brass-framed cover! */
         int sx = 254, sy = 72, sw = C_W - sx - 14, sh = 370;
         draw_card(g_fb, P, sx, sy, sw, sh, 12, 0);
+        draw_game_stage_backdrop(g_fb, P, gi, sx + 2, sy + 2, sw - 4, 128, 1);
 
         /* Top Game Identity Strip */
         draw_game_cover(g_fb, P, gi, RES_VAR_CARD, sx + 14, sy + 14, 84, 108, 0);
+        draw_brass_brackets(g_fb, sx + 11, sy + 11, 90, 114, tab == 2 ? P->positive : P->focus);
         int tx0 = sx + 110, tw0 = sw - 124;
 
         char top_meta[96];
@@ -620,8 +623,10 @@ static void render_entities(const CuratorPalette *P) {
             int foc = (g_st.focus_zone == 1 && g_st.sel == idx);
 
             fill_rounded(g_fb, cx, cy, card_w, card_h, 10, foc ? P->raised : P->surface, 255);
-            if (foc) draw_focus_frame(g_fb, P, cx, cy, card_w, card_h, 10, 0);
-            else if (P->is_hc) stroke_rounded(g_fb, cx, cy, card_w, card_h, 10, 1, P->separator);
+            if (foc) {
+                draw_focus_frame(g_fb, P, cx, cy, card_w, card_h, 10, 0);
+                draw_brass_brackets(g_fb, cx - 2, cy - 2, card_w + 4, card_h + 4, P->focus);
+            } else if (P->is_hc) stroke_rounded(g_fb, cx, cy, card_w, card_h, 10, 1, P->separator);
 
             v6_draw_entity_avatar(P, ent, cx + 10, cy + 10, 64, 64, foc);
 

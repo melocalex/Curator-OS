@@ -2,6 +2,22 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v7.0] — 2026-12-12
+
+### The Living Cartridge Museum & 3-Category Discovery Vault (`76 -> 453` Games)
+
+- **Discovery Funnel Audit & 3-Category Engine Rebuild (`tools/build_discovery_engine.py`, `v6_discovery.bin` v2 `453.8 KiB` / `428.2 KiB` RAM):**
+  - Audited why v6.1 qualified only `76` games ([`docs/V7_DISCOVERY_FUNNEL_AUDIT.md`](docs/V7_DISCOVERY_FUNNEL_AUDIT.md)), replaced blanket franchise regex bans with release-level `CANONICAL_BLOCKBUSTER_IDS` + `MASS_LICENSE_NOISE_RE`, and expanded controlled qualities to **16 bits** (`uint16_t`: added `tight_arcade_feel` and `standout_port`).
+  - Expanded coverage from `76` to **453 unique discoveries** across **all 9 consoles** and **all 3 decades** split into 3 honest categories: **Certified Hidden Gems (`78`)**, **Community Discoveries (`322`)** with transparent voice-count labeling (`MULTIPLE VOICES` vs `1 DETAILED VOICE`), and **Forgotten & Curious (`184`)**, plus **`13,068`** algorithmic *"If You Love This, Try..."* links across `3,546` games (`0` popular blockbuster leaks, `0` unsupported explanations, `0` CJK tofu).
+  - Exported ranked borderline X research plan (`275` candidates, top `150` estimated at `\$2.25` — `\$0.00` spent) to [`docs/V7_X_RESEARCH_OPPORTUNITIES.md`](docs/V7_X_RESEARCH_OPPORTUNITIES.md).
+- **Art Direction & Living Cartridge Museum Visual Redesign (`curator_draw.h`, `curator_model.h`, `curator_os.c`, `curator_v5_home.h`, `curator_v5_details.h`, `curator_v5_museum.h`, `curator_v6_discovery.h`, `curator_v6_hub.h`, `curator_discover_ui.h`):**
+  - Wired `19,211` pre-baked `.r565` gameplay screenshots (`6,071 / 6,097` console games = `99.57%`) into full-bleed `draw_game_stage_backdrop()` (`gal_f`, smooth seamless directional veil + 6-frame `g_stage_fade` crossfade) and `draw_game_cover()` (`gal_t` fallback), eliminating blank gray boxes across Archive, Timeline (`8/8` visible in 1983–84), Library (`16/16` matched console thumbnails), Discovery Vault, Brazil Vault, Voices, Exhibitions, and Game Details.
+  - Enabled **Dual-Font Console + Print Magazine Typography** (`font_load_dual("SourceSans3-Regular.ttf", "ChakraPetch-Bold.ttf")`) at `0 B` extra RAM and added brass museum vitrine corner brackets (`draw_brass_brackets`).
+  - Redesigned **Home** (full-bleed hero + 3 first-viewport portals: *Discovery Vault*, *Living Museum*, *Mystery Cartridge*; suppressed duplicate 1-card Recent row), **Discovery Vault** & **Brazilian Memory Vault** (full-width `640×258` gameplay spotlight + sliding 5-cartridge horizontal **Cartridge Display Tray**), **Museum Grand Hall** (5-wing entrance bar), **Curator Magazine** (Featured Cover Stage + gameplay photography article mastheads), and **Mystery Cartridge** (`R1` progressive extra-evidence clue + full-bleed gameplay reveal).
+- **Verification & Documentation:**
+  - Wrote [`docs/V7_VISUAL_AUDIT.md`](docs/V7_VISUAL_AUDIT.md), [`docs/V7_ART_DIRECTION_AND_DESIGN_SYSTEM.md`](docs/V7_ART_DIRECTION_AND_DESIGN_SYSTEM.md), [`docs/V7_BEFORE_AFTER_EVALUATION.md`](docs/V7_BEFORE_AFTER_EVALUATION.md), updated English [`README.md`](README.md), and captured 13 BEFORE + 17 AFTER native `640×480` screenshots (`docs/screenshots/v7_before/`, `docs/screenshots/v7_after/`).
+  - Built macOS (`831 KB`) + R36HD MIPS32r2 (`1.6 MB`) + `curator_mac_usb.ko` (ABI gate PASS) and passed **all 4 regression suites**: `test_v61_discovery_eval.py` (113 games, **PASS**), `test_v6_vertical_slice.py` (**23/23**), `test_v56_features.py` (**21/21**), `test_console_overhaul.py` (**10/10**), `avg_frame=514 us` (`0.51 ms`), `own=3.65 MiB` (`4.03 MiB` peak), `0` PNG fallbacks.
+
 ## [v6.1] — 2026-12-12
 
 ### Community-Driven Discovery Engine, First-Run Language Picker & 99.57% Screenshot Coverage (19,211 Verified Images)

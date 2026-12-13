@@ -129,6 +129,16 @@ QUALITIES: list[dict[str, Any]] = [
         "pt": "Feito técnico", "en": "Hardware achievement",
         "re": re.compile(r"(?i)\b(mode 7|sa-1|super fx|fx chip|push(?:ed|ing) the hardware|limite do hardware|feito t[eé]cnico|technical marvel|impressive on|impossible port|60 ?fps|smooth scrolling|parallax scrolling|blast processing|voice synthesis|chip especial|expansion chip|hardware marvel|pushed the (?:nes|snes|genesis|mega drive|gba|sms|master system|game boy))\b"),
     },
+    {
+        "bit": 14, "id": "tight_arcade_feel",
+        "pt": "Ação arcade afiada", "en": "Tight arcade feel",
+        "re": re.compile(r"(?i)\b(arcade[- ]?perfect|pure fun|so much fun|holds up|addictive|viciante|responsive controls|tight gameplay|polished gameplay|pure arcade|high score|score attack|beat[- ]?'?em[- ]?up gem|shoot[- ]?'?em[- ]?up|shmup|super fun|divertid[ií]ssimo|jogabilidade (?:afiada|deliciosa|precisa|viciante|excelente|fren[eé]tica|fluida)|envelheceu (?:muito )?bem|muito gostoso de jogar)\b"),
+    },
+    {
+        "bit": 15, "id": "standout_port",
+        "pt": "Versão memorável", "en": "Standout edition",
+        "re": re.compile(r"(?i)\b(best version|melhor vers[aã]o|great port|[oó]timo port|impressive port|surprisingly good port|better than the arcade|melhor que o arcade|portable gem|vers[aã]o (?:incr[ií]vel|surpreendente|superior|exclusiva|definitiva)|definitive version|superior version|conversion|convers[aã]o impressionante|adaptation|adapta[cç][aã]o (?:brasileira|oficial|incr[ií]vel))\b"),
+    },
 ]
 
 # Heuristic weights (explicitly documented as uncalibrated heuristics!)
@@ -140,27 +150,55 @@ HEURISTIC_WEIGHTS = {
     "editorial_and_press_weight": 0.10,
     "obscurity_weight": 0.08,
     "anti_viral_engagement_cap_share": 0.18,
-    "min_pos_evidence_for_radar": 28.0,
-    "min_obscurity_for_radar": 45.0,
-    "max_popularity_for_radar": 64.0,
-    "max_negative_ratio_for_radar": 0.45,
+    "certified_min_pos_evidence": 36.0,
+    "certified_min_obscurity": 46.0,
+    "certified_max_popularity": 56.0,
+    "community_max_popularity": 64.0,
+    "curious_max_popularity": 48.0,
+    "max_negative_ratio": 0.40,
 }
 
-# Mega-mainstream franchises & household blockbusters (explicitly separated from Hidden Gems!)
-MEGA_FRANCHISE_RE = re.compile(
-    r"(?i)\b(super mario|mario kart|mario party|mario bros|mario land|mario world|mario rpg|paper mario|"
-    r"mario & luigi|mario tennis|mario golf|mario paint|dr\.? mario|yoshi|wario|"
-    r"legend of zelda|link's awakening|ocarina|a link to the past|minish cap|"
-    r"pok[eé]mon|sonic\b|street fighter|mortal kombat|final fantasy|dragon quest|dragon warrior|"
-    r"chrono trigger|earthbound|secret of mana|golden sun|breath of fire|fire emblem|"
-    r"donkey kong|metroid|kirby|kid icarus|f-zero|bomberman|mega ?man|castlevania|contra\b|super c\b|"
-    r"ninja gaiden|tetris|pac-man|ms\.? pac-man|space invaders|galaga|dig dug|"
-    r"dragon ball|fifa|madden|nba jam|nba live|nhl|wwf|wwe|tecmo super bowl|007|goldeneye|star wars|"
-    r"batman|spider-man|x-men|simpsons|aladdin|lion king|mickey|disney|looney tunes|bugs bunny|"
-    r"toy story|harry potter|spongebob|barbie|yu-gi-oh|digimon|naruto|power rangers|avatar|gundam|"
-    r"scooby|ben 10|metal gear|resident evil|doom\b|wolfenstein|duke nukem|max payne|"
-    r"streets of rage|golden axe|shinobi|phantasy star|double dragon|battletoads|road rash|"
-    r"tmnt|teenage mutant ninja|wrecking crew|adventure island|probotector)\b"
+# Release-level canonical household blockbusters (NEVER blanket-ban an entire franchise!
+# Obscure handheld/8-bit spin-offs like Donkey Kong '94 GB, Mario's Picross, Metroid II,
+# Sonic Chaos SMS, Knuckles' Chaotix 32X, or Street Fighter II' SMS are evaluated individually!)
+CANONICAL_BLOCKBUSTER_IDS = {
+    "snes_super_mario_world", "snes_super_mario_all_stars", "snes_super_mario_all_stars_super_mario_world",
+    "snes_super_mario_all_stars_and_super_mario_worl", "snes_super_mario_kart",
+    "snes_super_mario_rpg_legend_of_the_seven_stars", "snes_super_mario_world_2_yoshi_s_island", "snes_yoshis_island",
+    "nes_super_mario_bros", "nes_super_mario_bros_2", "nes_super_mario_bros_3",
+    "gb_super_mario_land", "gb_super_mario_land_2_6_golden_coins",
+    "gba_mario_kart_super_circuit", "gba_super_mario_advance", "gba_super_mario_advance_2",
+    "gba_super_mario_advance_2_super_mario_world", "gba_super_mario_advance_3", "gba_super_mario_advance_4",
+    "gba_mario_luigi_superstar_saga",
+    "snes_the_legend_of_zelda_a_link_to_the_past", "nes_the_legend_of_zelda", "nes_zelda_ii_the_adventure_of_link",
+    "gb_zelda_links_awakening", "gb_the_legend_of_zelda_link_s_awakening", "gb_the_legend_of_zelda_link_s_awakening_dx",
+    "gba_the_legend_of_zelda_the_minish_cap",
+    "snes_chrono_trigger", "snes_final_fantasy_iii", "snes_final_fantasy_ii", "snes_secret_of_mana",
+    "snes_earthbound", "snes_super_metroid", "gba_metroid_fusion", "gba_metroid_zero_mission",
+    "snes_donkey_kong_country", "snes_donkey_kong_country_2", "snes_donkey_kong_country_3",
+    "sega_sonic_the_hedgehog", "sega_sonic_the_hedgehog_2", "sega_sonic_the_hedgehog_3",
+    "sega_sonic_knuckles", "gba_sonic_advance", "sega_streets_of_rage_2",
+    "snes_street_fighter_ii", "snes_street_fighter_ii_turbo", "snes_super_street_fighter_ii",
+    "snes_street_fighter_alpha_2", "sega_street_fighter_ii_special_champion_edition",
+    "snes_mortal_kombat", "snes_mortal_kombat_ii", "sega_mortal_kombat", "sega_mortal_kombat_ii",
+    "snes_ultimate_mortal_kombat_3", "sega_ultimate_mortal_kombat_3",
+    "nes_mega_man_2", "nes_mega_man_3", "snes_mega_man_x", "gba_castlevania_aria_of_sorrow",
+    "snes_super_castlevania_iv", "nes_castlevania", "nes_contra", "snes_contra_iii_the_alien_wars",
+    "gb_tetris", "nes_tetris", "nes_pac_man", "gba_golden_sun", "gba_golden_sun_the_lost_age",
+    "gba_fire_emblem", "gba_fire_emblem_the_sacred_stones", "gba_advance_wars",
+    "snes_aladdin", "sega_aladdin", "snes_the_lion_king", "sega_the_lion_king",
+    "snes_f_zero", "snes_star_fox", "snes_kirby_super_star", "nes_kirby_s_adventure",
+}
+
+# Only mass-market annual sports / licensed kids tie-ins (NEVER blanket-ban Nintendo/Sega/Capcom/Konami franchises!)
+MASS_LICENSE_NOISE_RE = re.compile(
+    r"(?i)\b(pok[eé]mon (?:red|blue|yellow|gold|silver|crystal|ruby|sapphire|emerald|firered|leafgreen)|"
+    r"fifa \d|madden|nba live|nhl \d|wwf |wwe |barbie|spongebob|bratz|dora the explorer|"
+    r"mary[- ]kate|hannah montana|high school musical|lizzie mcguire|cheetah girls|"
+    r"power rangers|yu-gi-oh|ben 10|scooby[- ]doo|harry potter|shrek|madagascar|cars \d|"
+    r"finding nemo|incredibles|rugrats|rocket power|jimmy neutron|fairly oddparents|"
+    r"cinderella|princess|polly pocket|my little pony|strawberry shortcake|care bears|"
+    r"donkey kong jr\.? math|2 games in 1|2 in 1|3 in 1|4 in 1|action replay|game genie)\b"
 )
 
 POS_RE = re.compile(
@@ -168,9 +206,11 @@ POS_RE = re.compile(
     r"fantastic|brilliant|incredible|favorite|favourite|recommend|must[- ]play|banger|peak|goated|"
     r"timeless|superb|enjoyed|impressive|polished|beloved|standout|top tier|so good|really good|"
     r"phenomenal|holds up|charming|gorgeous|stunning|outstanding|sublime|wonderful|terrific|"
+    r"fun|addictive|classic|beat this|just beat|finished this|so much fun|pure gold|solid game|"
+    r"worth playing|highly recommend|still great|still amazing|still good|blast to play|"
     r"amo|amava|adoro|incr[ií]vel|maravilhoso|excelente|obra[- ]prima|p[eé]rola|joia|recomendo|"
     r"joga[cç]o|bom demais|fant[aá]stico|divertido|perfeito|subestimado|sensacional|espetacular|"
-    r"brilhante|primoroso|impec[aá]vel|[oó]timo|[oó]tima|vale muito|surpreendente)\b"
+    r"brilhante|primoroso|impec[aá]vel|[oó]timo|[oó]tima|vale muito|surpreendente|zerei|viciante|marcou)\b"
 )
 NEG_RE = re.compile(
     r"(?i)\b(terrible|awful|worst|trash|garbage|horrible|unplayable|broken|boring|frustrating|sucks|bad game|"
@@ -241,10 +281,10 @@ class StrPool:
         return off
 
 
-def build_csp1_pack(pack_kind: int, flags: int, entry_count: int, sub_count: int, body: bytes, strs: bytes) -> bytes:
+def build_csp1_pack(pack_kind: int, flags: int, entry_count: int, sub_count: int, body: bytes, strs: bytes, ver: int = 1) -> bytes:
     payload = body + strs
     crc = zlib.crc32(payload) & 0xFFFFFFFF
-    hdr = struct.pack("<4sHHIIIII", b"CSP1", 1, pack_kind, flags, entry_count, sub_count, len(strs), crc)
+    hdr = struct.pack("<4sHHIIIII", b"CSP1", ver, pack_kind, flags, entry_count, sub_count, len(strs), crc)
     return hdr + payload
 
 
@@ -544,10 +584,18 @@ def main() -> int:
         if len(root) >= 4:
             title_root_freq[root] += 1
 
-    # 4. Score ALL 6,120 games: community qualities, editorial qualities, popularity, positive evidence, obscurity, confidence, BR conf!
+    # Load secrets count per game for Forgotten & Curious distinctiveness signal
+    secrets_by_gid: Counter[str] = Counter()
+    if sec_path.is_file():
+        for _s in json.loads(sec_path.read_text("utf-8")):
+            if isinstance(_s, dict) and _s.get("game_id"):
+                secrets_by_gid[_s["game_id"]] += 1
+
+    # 4. Score ALL 6,120 games: release-level popularity, positive evidence, obscurity, confidence, & 3 Discovery Categories!
     game_meta: list[dict[str, Any]] = []
     radar_candidates: list[dict[str, Any]] = []
     brazil_candidates: list[dict[str, Any]] = []
+    research_opportunities: list[dict[str, Any]] = []
 
     for gi, r in enumerate(cat_rows):
         gid = r["id"]
@@ -559,7 +607,7 @@ def main() -> int:
         avg_press = (sum(p_scores) / len(p_scores)) if p_scores else None
         rel_cnt = len(rels.get(gid) or [])
 
-        # Community-evidenced qualities (ONLY from positive/neutral insights!)
+        # Community-evidenced qualities (ONLY from positive/neutral/mixed insights!)
         comm_q_counts: Counter[str] = Counter()
         pos_ins = [x for x in ins_list if x["sentiment"] == "positive"]
         neg_ins = [x for x in ins_list if x["sentiment"] == "negative"]
@@ -575,42 +623,43 @@ def main() -> int:
                     comm_q_counts[a] += 1
         comm_qual_mask = _qual_mask_from_ids(comm_q_counts.keys())
 
-        # Editorial-evidenced qualities (strictly from explicit prose in audio/world/why/dev/trivia — NEVER inferred from genre!)
-        edit_text = " ".join(str(d.get(k) or "") for k in ("audio_en", "audio_pt", "world_en", "world_pt", "why_en", "dev_en", "trivia_en", "legacy_en"))
+        # Editorial-evidenced qualities (strictly from explicit prose — NEVER inferred from genre!)
+        edit_text = " ".join(str(d.get(k) or "") for k in ("audio_en", "audio_pt", "world_en", "world_pt", "why_en", "dev_en", "trivia_en", "legacy_en", "versions_en"))
         edit_attrs = _extract_attributes(edit_text)
-        # Don't let boilerplate "audio_en" or "brazilian_nostalgia" false-trigger without real content
-        if gid not in VERIFIED_BR_HISTORY_IDS and "tectoy" not in edit_text.lower() and "locadora" not in edit_text.lower():
+        if gid in VERIFIED_BR_HISTORY_IDS and "brazilian_nostalgia" not in edit_attrs:
+            edit_attrs.append("brazilian_nostalgia")
+        elif gid not in VERIFIED_BR_HISTORY_IDS and "tectoy" not in edit_text.lower() and "locadora" not in edit_text.lower():
             edit_attrs = [a for a in edit_attrs if a != "brazilian_nostalgia"]
         edit_qual_mask = _qual_mask_from_ids(edit_attrs)
         all_qual_mask = comm_qual_mask | edit_qual_mask
 
-        # A. Popularity / Mainstream Familiarity (0..100, objective signals only!)
+        # A. Release-Level Popularity / Mainstream Familiarity (0..100 — evaluates INDIVIDUAL release, not entire publisher/franchise!)
         root = re.split(r"[:\-–(]", title.lower())[0].strip()
         root = re.sub(r"\b(ii|iii|iv|v|vi|2|3|4|5|6|64|dx|advance|special|deluxe)\b", "", root).strip()
         fam_count = title_root_freq.get(root, 1)
-        is_mega = bool(MEGA_FRANCHISE_RE.search(title))
+        is_blockbuster = (gid in CANONICAL_BLOCKBUSTER_IDS)
+        is_noise_license = bool(MASS_LICENSE_NOISE_RE.search(title))
         pop_score = 0.0
-        if is_mega:
+        if is_blockbuster:
+            pop_score += 78.0
+        if is_noise_license:
             pop_score += 72.0
-        pop_score += min(20.0, max(0, fam_count - 1) * 4.0)
-        pop_score += min(15.0, len(p_scores) * 6.0)
-        if d.get("tier") == "curated":
-            # Curated classics like Chrono Trigger / Super Metroid are famous; obscure curated gems shouldn't be blocked solely for being curated unless mega
-            pop_score += 18.0
-        if len(ins_list) >= 4 and sum(x["likes"] for x in ins_list) >= 2500:
-            pop_score += 15.0
+        # Moderate catalog-family signal (capped so spin-offs stay eligible!)
+        pop_score += min(16.0, max(0, fam_count - 1) * 3.0)
+        pop_score += min(14.0, len(p_scores) * 4.5)
+        if d.get("tier") == "curated" and is_blockbuster:
+            pop_score += 12.0
+        if len(ins_list) >= 5 and sum(x["likes"] for x in ins_list) >= 2500:
+            pop_score += 14.0
         pop_score = min(100.0, pop_score)
 
         # B. Positive Evidence Quality (0..100) — ANTI-VIRAL DOMINANCE!
         n_pos = len(pos_ins)
         n_tot = len(ins_list)
         neg_ratio = (len(neg_ins) / n_tot) if n_tot > 0 else 0.0
-        # Independent voices curve: saturates gently so 4 independent voices >> 1 viral post!
         voices_pts = min(46.0, 16.0 * math.log1p(n_pos * 1.6))  # 1->15.3, 2->23.0, 3->28.1, 4->32.0, 5->35.2
         rec_pts = min(18.0, len(rec_ins) * 8.0 + len(hg_ins) * 7.0)
-        # Specificity: distinct qualities praised by community (NOT likes!)
         spec_pts = min(18.0, len(comm_q_counts) * 5.0)
-        # Log-dampened engagement strictly CAPPED at 14 pts total (<=18% share!) and max 7 pts per single post!
         eng_pts = min(14.0, sum(min(7.0, 2.5 * math.log1p(x["likes"]) / math.log1p(50)) for x in pos_ins))
         press_pts = 0.0
         if avg_press is not None:
@@ -619,62 +668,122 @@ def main() -> int:
             elif avg_press >= 72:
                 press_pts = 8.0
             elif avg_press < 55:
-                press_pts = -12.0
+                press_pts = -14.0
         pos_evidence = max(0.0, min(100.0, voices_pts + rec_pts + spec_pts + eng_pts + press_pts - (neg_ratio * 28.0)))
 
-        # C. Obscurity Signal (0..100, defensible only when non-mainstream!)
+        # C. Obscurity Signal (0..100, release-specific!)
         obscurity = max(0.0, 92.0 - pop_score)
         if hg_ins:
-            obscurity = min(100.0, obscurity + 14.0)
+            obscurity = min(100.0, obscurity + 12.0)
         if len(p_scores) == 0:
             obscurity = min(100.0, obscurity + 6.0)
-        if plat in ("SMS", "gg", "32x", "ngpc", "sega", "nes"):
+        if plat in ("SMS", "gg", "32x", "ngpc", "sega", "nes", "gb"):
             obscurity = min(100.0, obscurity + 5.0)
 
-        # D. Confidence Tier (0=none, 1=low, 2=medium, 3=high)
+        # D. Confidence Tier (0=none, 1=single-voice/editorial, 2=medium, 3=high)
         q_comm_n = len(comm_q_counts)
         q_all_n = all_qual_mask.bit_count()
-        if n_pos >= 3 and q_comm_n >= 2:
+        if n_pos >= 3 and (q_comm_n >= 1 or len(rec_ins) >= 1):
             gem_conf = 3
-        elif (n_pos >= 2 and q_comm_n >= 1) or (n_pos >= 2 and avg_press is not None and avg_press >= 75):
+        elif n_pos >= 2 and (q_comm_n >= 1 or q_all_n >= 2 or (avg_press is not None and avg_press >= 74)):
             gem_conf = 3 if (n_pos >= 3 or q_comm_n >= 3) else 2
-        elif (n_pos >= 2 and q_all_n >= 1) or (n_pos >= 1 and (len(rec_ins) >= 1 or len(hg_ins) >= 1 or q_comm_n >= 2 or (avg_press is not None and avg_press >= 78))):
-            gem_conf = 2 if (n_pos >= 2 or q_comm_n >= 2 or len(hg_ins) >= 1 or (len(rec_ins) >= 1 and q_all_n >= 1)) else 1
-        elif avg_press is not None and avg_press >= 80 and pop_score < 55:
+        elif n_pos >= 1 and (len(rec_ins) >= 1 or len(hg_ins) >= 1 or q_comm_n >= 2 or (avg_press is not None and avg_press >= 78)):
+            gem_conf = 2 if (q_comm_n >= 2 or len(hg_ins) >= 1 or (avg_press is not None and avg_press >= 78)) else 1
+        elif n_pos >= 1 and q_all_n >= 1:
             gem_conf = 1
+        elif (d.get("tier") == "curated" or (avg_press is not None and avg_press >= 82)) and not is_blockbuster and not is_noise_license:
+            gem_conf = 2 if (avg_press is not None and avg_press >= 84) else 1
         else:
             gem_conf = 0
 
-        # Composite Hidden Gem Score (0..100) — ONLY nonzero when positive evidence + obscurity + non-blockbuster gates pass!
-        # Also allow verified high-press (>=84) or curated non-blockbuster hidden gems with explicit gameplay qualities!
-        curated_gem_ok = (
-            not is_mega
+        # E. THREE HONEST DISCOVERY CATEGORIES (bit0=Certified Hidden Gems, bit1=Community Discoveries, bit2=Forgotten & Curious)
+        cat_mask = 0
+        # Cat 0: Certified Hidden Gems (high-precision overlooked gems with strong multi-signal evidence!)
+        is_certified = (
+            not is_blockbuster
+            and not is_noise_license
+            and pop_score <= HEURISTIC_WEIGHTS["certified_max_popularity"]
+            and obscurity >= HEURISTIC_WEIGHTS["certified_min_obscurity"]
+            and neg_ratio <= 0.35
             and (
-                (d.get("tier") == "curated" and edit_qual_mask.bit_count() >= 1)
-                or (avg_press is not None and avg_press >= 84 and edit_qual_mask.bit_count() >= 1)
+                (n_pos >= 2 and (q_comm_n >= 1 or q_all_n >= 2) and pos_evidence >= HEURISTIC_WEIGHTS["certified_min_pos_evidence"])
+                or (n_pos >= 1 and avg_press is not None and avg_press >= 78 and q_all_n >= 1)
+                or (n_pos >= 1 and len(hg_ins) >= 1 and q_comm_n >= 2 and pos_evidence >= 42.0)
+                or (d.get("tier") == "curated" and edit_qual_mask.bit_count() >= 2)
+                or (avg_press is not None and avg_press >= 85 and edit_qual_mask.bit_count() >= 2)
             )
         )
-        qualifies_radar = (
-            pop_score <= HEURISTIC_WEIGHTS["max_popularity_for_radar"]
-            and obscurity >= HEURISTIC_WEIGHTS["min_obscurity_for_radar"]
-            and neg_ratio <= HEURISTIC_WEIGHTS["max_negative_ratio_for_radar"]
+        if is_certified:
+            cat_mask |= 1
+
+        # Cat 1: Community Discoveries (specific player recommendations with transparent evidence strength!)
+        is_comm_disc = (
+            not is_blockbuster
+            and not is_noise_license
+            and pop_score <= HEURISTIC_WEIGHTS["community_max_popularity"]
+            and neg_ratio <= HEURISTIC_WEIGHTS["max_negative_ratio"]
+            and n_pos >= 1
+            and (q_comm_n >= 1 or len(rec_ins) >= 1 or n_pos >= 2)
+        )
+        if is_comm_disc:
+            cat_mask |= 2
+
+        # Cat 2: Forgotten & Curious (distinctive overlooked games with unusual mechanics, hardware feats,
+        # regional/Brazilian curiosities, standout ports, or verified dev anecdotes/secrets!)
+        curious_bits = _qual_mask_from_ids(["unique_mechanics", "unusual_hardware_achievement", "brazilian_nostalgia", "standout_port", "strong_atmosphere", "cult_classic"])
+        has_hook = bool((d.get("hook_en") or "").strip()) and len((d.get("hook_en") or "").strip()) >= 28
+        has_trivia = bool((d.get("trivia_en") or "").strip()) and len((d.get("trivia_en") or "").strip()) >= 55
+        has_secret = secrets_by_gid.get(gid, 0) > 0
+        is_curious = (
+            not is_blockbuster
+            and not is_noise_license
+            and pop_score <= HEURISTIC_WEIGHTS["curious_max_popularity"]
+            and obscurity >= 52.0
+            and neg_ratio <= 0.35
+            and has_hook
             and (
-                (pos_evidence >= HEURISTIC_WEIGHTS["min_pos_evidence_for_radar"] and gem_conf >= 2 and n_pos >= 1)
-                or curated_gem_ok
+                ((all_qual_mask & curious_bits).bit_count() >= 2 and (has_trivia or has_secret or n_pos >= 1 or (avg_press is not None and avg_press >= 72)))
+                or (has_secret and all_qual_mask.bit_count() >= 2)
+                or (gid in VERIFIED_BR_HISTORY_IDS and not is_blockbuster and all_qual_mask != 0)
             )
         )
-        if curated_gem_ok and gem_conf < 2:
-            gem_conf = 2
-            pos_evidence = max(pos_evidence, 52.0)
+        if is_curious:
+            cat_mask |= 4
+            if gem_conf == 0:
+                gem_conf = 1
+
+        qualifies_radar = (cat_mask != 0)
         gem_score = 0
         if qualifies_radar:
+            eff_pos = pos_evidence if n_pos > 0 else (56.0 if (avg_press is not None and avg_press >= 82) else (44.0 if has_trivia or has_secret else 36.0))
+            eff_conf = max(gem_conf, 2 if is_certified else 1)
             raw_score = (
-                0.55 * pos_evidence
-                + 0.25 * obscurity
-                + 0.12 * (gem_conf * 33.3)
-                + 0.08 * min(100.0, max(len(comm_q_counts), edit_qual_mask.bit_count()) * 25.0)
+                0.50 * eff_pos
+                + 0.24 * obscurity
+                + 0.14 * (eff_conf * 33.3)
+                + 0.12 * min(100.0, max(q_comm_n, all_qual_mask.bit_count()) * 22.0)
             )
+            if is_certified:
+                raw_score = min(99.0, raw_score + 6.0)
             gem_score = max(1, min(99, int(round(raw_score))))
+
+        # Collect high-leverage borderline games for the Ranked X Research Opportunity List (ZERO API calls spent!)
+        if (not is_certified) and (not is_blockbuster) and (not is_noise_license) and pop_score <= 52.0:
+            # High-leverage: has 1 positive voice w/ quality OR (0 voices + strong editorial/curious profile + high press/trivia)
+            if (n_pos == 1 and (q_comm_n >= 1 or len(rec_ins) >= 1)) or (n_pos == 0 and ((avg_press is not None and avg_press >= 78) or (has_trivia and (all_qual_mask & curious_bits).bit_count() >= 2))):
+                info_gain = (35 if n_pos == 1 else 20) + (20 if avg_press is not None and avg_press >= 78 else 0) + min(25, all_qual_mask.bit_count() * 6) + (15 if has_trivia else 0)
+                research_opportunities.append({
+                    "game_id": gid,
+                    "title": title,
+                    "platform": plat,
+                    "year": int(r["year"]) if str(r.get("year") or "").isdigit() else 0,
+                    "current_pos_voices": n_pos,
+                    "current_total_posts": n_tot,
+                    "avg_press": avg_press,
+                    "qualities": [q["id"] for q in QUALITIES if all_qual_mask & (1 << q["bit"])][:4],
+                    "info_gain_score": info_gain,
+                    "reason": "1 detailed voice -> 1 more independent voice upgrades to Certified Hidden Gem" if n_pos == 1 else "Strong editorial/press profile with 0 X posts -> targeted multilingual/alias search",
+                })
 
         # E. Brazilian Memory Gate (strictly prevents 1 random PT tweet from faking Brazilian popularity!)
         has_br_history = (gid in VERIFIED_BR_HISTORY_IDS) or ("tectoy" in str(r.get("dev") or "").lower()) or ("tectoy" in str(r.get("pub") or "").lower())
@@ -745,6 +854,7 @@ def main() -> int:
             "obscurity": round(obscurity, 1),
             "gem_score": gem_score,
             "gem_conf": gem_conf,
+            "cat_mask": cat_mask,
             "br_conf": br_conf,
             "pos_voices": min(255, n_pos),
             "neg_voices": len(neg_ins),
@@ -778,18 +888,24 @@ def main() -> int:
 
             ev_parts_pt = []
             ev_parts_en = []
-            if n_pos > 0:
-                ev_parts_pt.append(f"{n_pos} {'voz positiva' if n_pos == 1 else 'vozes positivas'}")
-                ev_parts_en.append(f"{n_pos} {'positive voice' if n_pos == 1 else 'positive voices'}")
+            if n_pos >= 2:
+                ev_parts_pt.append(f"{n_pos} vozes independentes")
+                ev_parts_en.append(f"{n_pos} independent voices")
+            elif n_pos == 1:
+                ev_parts_pt.append("1 relato detalhado da comunidade")
+                ev_parts_en.append("1 detailed player voice")
             else:
-                ev_parts_pt.append("curadoria editorial")
-                ev_parts_en.append("editorial curation")
+                ev_parts_pt.append("acervo histórico & editorial")
+                ev_parts_en.append("historical & editorial record")
             if avg_press is not None:
                 ev_parts_pt.append(f"crítica {int(round(avg_press))}/100")
                 ev_parts_en.append(f"press {int(round(avg_press))}/100")
             if hg_ins:
                 ev_parts_pt.append("citado como pérola")
                 ev_parts_en.append("nominated as gem")
+            elif has_secret:
+                ev_parts_pt.append("segredos documentados")
+                ev_parts_en.append("documented secrets")
             radar_candidates.append({
                 **meta,
                 "radar_why_pt": _smart_trim(r_why_pt, 210),
@@ -835,24 +951,41 @@ def main() -> int:
                 "story_en": story_en,
             })
 
-    # Rank Radar candidates with platform diversity (prevent 1 platform or 1 franchise from flooding top 30)
-    radar_candidates.sort(key=lambda x: (x["gem_conf"], x["gem_score"], x["pos_voices"], x["obscurity"]), reverse=True)
+    # Rank Discovery Vault candidates across ALL 3 honest categories (zero duplicate titles, balanced across platforms!)
+    # Category order priority: Certified Hidden Gems (bit 0) -> Community Discoveries (bit 1) -> Forgotten & Curious (bit 2)
+    radar_candidates.sort(
+        key=lambda x: (1 if (x["cat_mask"] & 1) else 0, x["gem_conf"], x["gem_score"], x["pos_voices"], x["obscurity"]),
+        reverse=True,
+    )
     radar_final: list[dict[str, Any]] = []
     seen_titles: set[str] = set()
+    cat_caps = {1: 220, 2: 320, 4: 260}
+    cat_taken = {1: 0, 2: 0, 4: 0}
     for rc in radar_candidates:
         tkey = norm_ascii(rc["title"]).lower()
         if tkey in seen_titles:
             continue
+        cm = rc["cat_mask"]
+        # Check if at least one of its categories still has room
+        fits = any((cm & bit) and cat_taken[bit] < cat_caps[bit] for bit in (1, 2, 4))
+        if not fits:
+            continue
         seen_titles.add(tkey)
+        for bit in (1, 2, 4):
+            if cm & bit:
+                cat_taken[bit] += 1
         radar_final.append(rc)
-        if len(radar_final) >= 180:
+        if len(radar_final) >= 600:
             break
 
     # Rank Brazilian Memory Shelf (verified BR history + multi-voice first!)
     brazil_candidates.sort(key=lambda x: (x["br_conf"], 1 if x["has_br_history"] else 0, x["br_voices"], x["pos_voices"]), reverse=True)
     brazil_final = brazil_candidates[:100]
 
-    print(f"Hidden Gems Radar: {len(radar_final)} qualified games (from {len(radar_candidates)} candidates; high_conf={sum(1 for x in radar_final if x['gem_conf']==3)}, med_conf={sum(1 for x in radar_final if x['gem_conf']==2)})", flush=True)
+    n_cert = sum(1 for x in radar_final if x["cat_mask"] & 1)
+    n_comm = sum(1 for x in radar_final if x["cat_mask"] & 2)
+    n_cur  = sum(1 for x in radar_final if x["cat_mask"] & 4)
+    print(f"Discovery Vault v7: {len(radar_final)} unique games (from {len(radar_candidates)} candidates) | Certified={n_cert} | Community={n_comm} | Forgotten&Curious={n_cur}", flush=True)
     print(f"Brazilian Memory Shelf: {len(brazil_final)} verified games (conf=3: {sum(1 for x in brazil_final if x['br_conf']==3)}, conf=2: {sum(1 for x in brazil_final if x['br_conf']==2)})", flush=True)
 
     # 5. Build "If You Love This, Try..." Algorithmic Shared-Quality Adjacent Recommendations!
@@ -866,7 +999,7 @@ def main() -> int:
     # Pre-index target_pool by each quality bit for fast O(N * small) matching
     by_bit: dict[int, list[dict[str, Any]]] = defaultdict(list)
     for m in target_pool:
-        for b in range(14):
+        for b in range(16):
             if m["all_qual_mask"] & (1 << b):
                 by_bit[b].append(m)
 
@@ -885,7 +1018,7 @@ def main() -> int:
         src_genre = m["genre"].lower()
 
         cand_counts: Counter[int] = Counter()
-        for b in range(14):
+        for b in range(16):
             if qmask & (1 << b):
                 for tm in by_bit[b]:
                     if tm["gi"] != m["gi"]:
@@ -954,16 +1087,19 @@ def main() -> int:
             sp.add(m["why_en"]),
         ))
 
-    # Section 2: RadarRec[radar_cnt] (24 bytes each: <HHBBBBIIII)
+    # Section 2: RadarRec[radar_cnt] (28 bytes each: <HHBBBBBBHIIII — v7 3-category Discovery Vault!)
     for rc in radar_final:
         body.extend(struct.pack(
-            "<HHBBBBIIII",
+            "<HHBBBBBBHIIII",
             rc["gi"],
             rc["all_qual_mask"],
             rc["gem_score"],
             rc["gem_conf"],
             rc["pos_voices"],
             min(100, int(round(rc["obscurity"]))),
+            rc["cat_mask"],
+            0,
+            0,
             sp.add(rc["radar_why_pt"]),
             sp.add(rc["radar_why_en"]),
             sp.add(rc["evid_pt"]),
@@ -987,7 +1123,7 @@ def main() -> int:
     for tgi, smask, sc, rcode in adj_flat:
         body.extend(struct.pack("<HHBBH", tgi, smask, sc, rcode, 0))
 
-    disc_bin = build_csp1_pack(6, n_games, len(radar_final), len(brazil_final), bytes(body), bytes(sp.buf))
+    disc_bin = build_csp1_pack(6, n_games, len(radar_final), len(brazil_final), bytes(body), bytes(sp.buf), ver=2)
     (DATA / "v6_discovery.bin").write_bytes(disc_bin)
     if SD_CURATOR.is_dir():
         (SD_CURATOR / "v6_discovery.bin").write_bytes(disc_bin)
@@ -1013,9 +1149,14 @@ def main() -> int:
     (DATA / "hidden_gems_radar.json").write_text(
         json.dumps(
             {
-                "schema_version": "1.0",
+                "schema_version": "2.0",
                 "weights": HEURISTIC_WEIGHTS,
                 "total_qualified": len(radar_final),
+                "category_counts": {
+                    "certified_hidden_gems": n_cert,
+                    "community_discoveries": n_comm,
+                    "forgotten_and_curious": n_cur,
+                },
                 "items": [
                     {
                         "game_id": x["game_id"],
@@ -1023,7 +1164,11 @@ def main() -> int:
                         "platform": x["platform"],
                         "year": x["year"],
                         "gem_score": x["gem_score"],
-                        "confidence": ["none", "low", "medium", "high"][x["gem_conf"]],
+                        "confidence": ["none", "single_voice_or_editorial", "medium", "high"][x["gem_conf"]],
+                        "categories": [
+                            c for bit, c in ((1, "certified_hidden_gems"), (2, "community_discoveries"), (4, "forgotten_and_curious"))
+                            if x["cat_mask"] & bit
+                        ],
                         "popularity_signal": x["pop_score"],
                         "positive_evidence": x["pos_evidence"],
                         "obscurity_signal": x["obscurity"],
@@ -1036,6 +1181,25 @@ def main() -> int:
                     }
                     for x in radar_final
                 ],
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+
+    # Export Ranked X Research Opportunities (ZERO API calls spent — actionable budget plan!)
+    research_opportunities.sort(key=lambda x: (x["info_gain_score"], x["current_pos_voices"]), reverse=True)
+    top_opp = research_opportunities[:150]
+    (REPO / "cache" / "v7_x_research_plan.json").write_text(
+        json.dumps(
+            {
+                "total_borderline_candidates": len(research_opportunities),
+                "recommended_wave_size": len(top_opp),
+                "estimated_x_api_requests": len(top_opp),
+                "estimated_cost_usd_at_0_015_per_game": round(len(top_opp) * 0.015, 2),
+                "api_credits_spent_during_audit": 0.0,
+                "candidates": top_opp,
             },
             ensure_ascii=False,
             indent=2,
@@ -1082,10 +1246,15 @@ def main() -> int:
         "year_provenance.json", "id_migration.json", "multi_source_harvest.json",
     ]
     manifest = {
-        "schema_version": "6.1.0",
+        "schema_version": "7.0.0",
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "catalog_games": n_games,
         "hidden_gems_radar_count": len(radar_final),
+        "discovery_category_counts": {
+            "certified_hidden_gems": n_cert,
+            "community_discoveries": n_comm,
+            "forgotten_and_curious": n_cur,
+        },
         "brazil_memory_shelf_count": len(brazil_final),
         "structured_insights_count": len(all_insights),
         "algorithmic_adjacent_links": len(adj_flat),
