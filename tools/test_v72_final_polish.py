@@ -29,7 +29,7 @@ sys.path.insert(0, str(REPO / "tools"))
 from curator_store_v3 import norm_ascii
 from emulator import RealFrogUISession
 from tools.test_v56_features import (
-    BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_LEFT, BTN_R1, BTN_R2, BTN_RIGHT, BTN_SELECT, BTN_START, BTN_UP,
+    BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_LEFT, BTN_R1, BTN_R2, BTN_RIGHT, BTN_SELECT, BTN_START, BTN_UP, BTN_X, BTN_Y,
     SCR_DETAILS, SCR_HOME, SCR_MUSEUM, save_png,
 )
 
@@ -121,9 +121,101 @@ def main() -> int:
     check("03. Cold boot memory under budget", mem_cold["own_total_bytes"] < 3_500_000,
           f"cold={mem_cold['own_total_bytes']/1048576:.2f} MiB, png={mem_cold['png_fallbacks']}")
 
-    # Shot 01: Home (with polished Chrono Trigger editorial hook & USA edition!)
+    # Home preview in a fresh library.
     lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
     snap("01_home.png")
+
+    # Browse actual Home previews, open the selected dossier, then ask for another set.
+    picks = []
+    for page in range(4):
+        for column in range(3):
+            if column:
+                press(BTN_RIGHT)
+            gi = lib.curator_qa_preview_game()
+            assert gi >= 0
+            press(BTN_Y)
+            assert (lib.curator_qa_screen(), lib.curator_qa_preview_game()) == (SCR_DETAILS, gi)
+            press(BTN_B)
+            assert (lib.curator_qa_screen(), lib.curator_qa_preview_game()) == (SCR_HOME, gi)
+            picks.append(gi)
+        press(BTN_START)
+    check("Home compares 12 distinct games across four sets on a fresh profile",
+          len(set(picks)) == 12, str(picks))
+
+    # A blocked SD lets us inspect which game reaches the real launcher, without running a ROM.
+    lib.curator_qa_set_prefs(1, 0, 0, 0, 1)
+    for screen in (SCR_HOME, 2, SCR_MUSEUM, 10, SCR_RADAR, 14):
+        if screen == SCR_RADAR:
+            lib.curator_qa_open_radar(0)
+        else:
+            lib.curator_qa_goto(screen, 0, 0, 0)
+        step()
+        press(BTN_Y)
+        assert lib.curator_qa_screen() == SCR_DETAILS
+        game = lib.curator_qa_preview_game()
+        press(BTN_B)
+        assert lib.curator_qa_screen() == screen
+        press(BTN_A)
+        assert lib.curator_qa_blocked_launch_game() == game
+        press(BTN_B)
+    check("Six game browsers use A to play and Y for the same game's dossier", True)
+
+    lib.curator_qa_goto(8, 0, 0, 0)  # Reach Swap A/B via the actual Settings menu.
+    step()
+    for _ in range(14):
+        press(BTN_DOWN)
+    assert lib.curator_qa_sel() == 14
+    press(BTN_A)
+    lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
+    step()
+    game = lib.curator_qa_preview_game()
+    press(BTN_B)
+    swapped = lib.curator_qa_blocked_launch_game() == game
+    press(BTN_A)
+    press(BTN_Y)
+    press(BTN_A)
+    check("Swapped B confirms and A returns to the same Home game",
+          swapped and lib.curator_qa_screen() == SCR_HOME and lib.curator_qa_preview_game() == game)
+    lib.curator_qa_goto(8, 0, 0, 0)
+    step()
+    for _ in range(14):
+        press(BTN_DOWN)
+    assert lib.curator_qa_sel() == 14
+    press(BTN_B)
+    lib.curator_qa_set_prefs(1, 0, 0, 0, 0)
+    lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
+    step()
+
+    # Use the real Home portal and verify that Back restores its focus.
+    press(BTN_DOWN)
+    openings = []
+    for _ in range(12):
+        press(BTN_A)
+        assert lib.curator_qa_fm_stage() == 0
+        openings.append(lib.curator_qa_fm_game())
+        press(BTN_B)
+        assert (lib.curator_qa_screen(), lib.curator_qa_sel()) == (SCR_HOME, 1)
+    check("Home portal rotates new invitations", len(set(openings)) == 12, str(openings))
+
+    press(BTN_RIGHT)
+    press(BTN_A)
+    assert lib.curator_qa_screen() == SCR_RADAR
+    press(BTN_RIGHT)
+    press(BTN_DOWN)
+    press(BTN_RIGHT)
+    press(BTN_RIGHT)
+    press(BTN_UP)
+    assert lib.curator_qa_sel() == 1
+    press(BTN_DOWN)
+    assert lib.curator_qa_sel() == 2
+    press(BTN_X)
+    assert lib.curator_qa_screen() == 7  # Search
+    press(BTN_B)
+    assert (lib.curator_qa_screen(), lib.curator_qa_subtab(), lib.curator_qa_sel()) == (SCR_RADAR, 1, 2)
+    press(BTN_R2)  # Museum
+    assert lib.curator_qa_screen() == SCR_MUSEUM
+    press(BTN_B)
+    check("Museum returns to the selected cartridge", (lib.curator_qa_screen(), lib.curator_qa_subtab(), lib.curator_qa_sel()) == (SCR_RADAR, 1, 2))
 
     # Shot 02: Discovery Vault (with START · Masterpiece entrance!)
     lib.curator_qa_open_radar(0)
@@ -136,6 +228,8 @@ def main() -> int:
     check("04. Discovery Vault [START] opens Forgotten Masterpiece Stage 1",
           st_enter == (SCR_FM_SESSION, 0) and fm_cnt_rt == len(fm_items),
           f"screen_stage={st_enter}, pool={fm_cnt_rt}/{len(fm_items)}")
+    # Use the known Studio Hall fixture for the Museum wing test below.
+    lib.curator_qa_fm_select_pos(0)
     snap("03_fm_invitation.png")
 
     # Test How Curator Chooses toggle (RIGHT -> A -> A) then Start Discovery (LEFT -> A) -> Stage 2!
@@ -186,7 +280,7 @@ def main() -> int:
 
     # Test Save to Shelf via R2 on Stage 5 (and verify user_shelves.tsv!)
     press(BTN_R2)
-    shelf_file = Path("/tmp/r36hd_sd/frogui/curator/user_shelves.tsv")
+    shelf_file = SD_CLEAN / "frogui/curator/user_shelves.tsv"
     shelf_txt = shelf_file.read_text("utf-8", errors="ignore") if shelf_file.exists() else ""
     target_gid = rows[g_s2]["id"]
     check("10. Stage 5 [R2] Save to Shelf persists", target_gid in shelf_txt, f"gid={target_gid}")
@@ -212,6 +306,20 @@ def main() -> int:
     # Remaining mandatory visual captures (07..11)
     lib.curator_qa_goto(SCR_MUSEUM, 0, 0, 0)
     snap("07_museum_grand_hall.png")
+
+    press(BTN_UP)
+    archive_route = []
+    for wing in range(5):
+        if wing:
+            press(BTN_RIGHT)
+        press(BTN_A)
+        destination = (lib.curator_qa_screen(), lib.curator_qa_subtab())
+        press(BTN_B)
+        archive_route.append((destination, lib.curator_qa_screen(), lib.curator_qa_focus_zone()))
+    # Sound opens a modal over the archive. B must dismiss it and retain wing focus.
+    expected = [(11, 0), (11, 1), (10, 0), (14, 0), (SCR_MUSEUM, 0)]
+    check("Archive wings open by D-pad and restore the selected wing",
+          archive_route == [(dest, SCR_MUSEUM, 4) for dest in expected], str(archive_route))
 
     lib.curator_qa_goto(SCR_DETAILS, id_to_idx["sega_arcus_odyssey"], 0, 0)
     snap("08_game_details.png")

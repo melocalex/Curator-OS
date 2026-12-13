@@ -285,11 +285,20 @@ static void act_open_fm_session(int stage) {
     fm_ensure_pool();
     nav_push(SCR_FM_SESSION, 0);
     g_st.sub_tab = (stage >= 0 && stage <= 4) ? stage : FM_STAGE_INVITE;
-    g_st.param   = 0;
+    static int last_start = -1;
+    int start = 0;
+    if (g_fm_pool_cnt > 1) {
+        g_rng_state = g_rng_state * 1664525u + 1013904223u;
+        int offset = (int)((g_rng_state >> 8) % (unsigned)g_fm_pool_cnt);
+        start = fm_pick_next_pos(offset, 1);
+        if (start == last_start) start = fm_pick_next_pos(start, 1);
+    }
+    last_start = start;
+    g_st.param   = start;
     g_st.sel     = 0;
     g_st.scroll  = 0;
     g_fm_how_open = 0;
-    const V6RadarItem *ri = fm_current_radar(0);
+    const V6RadarItem *ri = fm_current_radar(start);
     if (ri) {
         fm_mark_seen((int)ri->game_idx);
         fm_prepare_game((int)ri->game_idx);
@@ -379,20 +388,13 @@ static void render_fm_session(const CuratorPalette *P) {
                    P->focus, TYPE_ACTION);
     hit_add(0, 0, 230, 34, HIT_DET_BACK, 0, 0);
 
-    static const char *const st_en[5] = { "1 Invite", "2 Reveal", "3 Why", "4 Museum", "5 Play" };
-    static const char *const st_pt[5] = { "1 Convite", "2 Revelar", "3 Valor", "4 Museu", "5 Jogar" };
-    int sx = C_W - 14;
-    for (int i = 4; i >= 0; i--) {
-        const char *lbl = pt ? st_pt[i] : st_en[i];
-        int w = typo_measure(TYPE_BADGE, lbl) + 12;
-        sx -= w;
-        int act = (stage == i);
-        int past = (i < stage);
-        fill_rounded(g_fb, sx, 7, w, 20, 5, act ? P->focus : (past ? P->raised : P->canvas), 255);
-        draw_role_text(g_fb, sx + 6, 9, w - 8, lbl,
-                       act ? P->on_accent : (past ? P->text : P->disabled), TYPE_BADGE);
-        sx -= 5;
-    }
+    static const char *const st_en[] = {"Invitation", "Reveal", "The story", "Museum", "Play"};
+    static const char *const st_pt[] = {"Convite", "Revelação", "História", "Museu", "Jogar"};
+    char progress[64];
+    snprintf(progress, sizeof(progress), "%d/5   %s", stage + 1, pt ? st_pt[stage] : st_en[stage]);
+    draw_role_text(g_fb, C_W - 184, 8, 128, progress, P->text2, TYPE_META);
+    for (int i = 0; i < 5; i++)
+        fill_rect(g_fb, C_W - 52 + i * 8, 14, 5, 6, i <= stage ? P->focus : P->separator);
 
     int body_y = 34, body_h = C_H - 32 - body_y;
     if (gi < 0 || !ri) {
@@ -410,19 +412,19 @@ static void render_fm_session(const CuratorPalette *P) {
         /* ================================================================
          * STAGE 1 — INVITATION ("FORGOTTEN MASTERPIECE")
          * ================================================================ */
-        int has_bg = draw_game_stage_backdrop(g_fb, P, gi, 0, body_y, C_W, body_h, 1);
-        if (!has_bg) draw_atmos_stage(g_fb, P, 0, body_y, C_W, body_h, pacc);
-
-        /* Right-side subtle framed archival preview plaque */
-        int pw = 148, ph = 180, px = C_W - pw - 26, py = body_y + 42;
-        fill_rounded(g_fb, px - 4, py - 4, pw + 8, ph + 8, 8, P->surface, 205);
+        /* Printed sleeve at left, game art and box at right. */
+        const int split = 394;
+        fill_rect(g_fb, 0, body_y, split, body_h, P->canvas);
+        if (!draw_game_stage_backdrop(g_fb, P, gi, split, body_y, C_W - split, body_h, 0))
+            draw_atmos_stage(g_fb, P, split, body_y, C_W - split, body_h, pacc);
+        int pw = 158, ph = 202, px = split + (C_W - split - pw)/2, py = body_y + 68;
+        fill_rect(g_fb, px - 4, py - 4, pw + 8, ph + 8, P->surface);
         draw_game_cover(g_fb, P, gi, RES_VAR_CARD, px, py, pw, ph, 0);
         draw_brass_brackets(g_fb, px - 4, py - 4, pw + 8, ph + 8, P->focus);
-
-        int lx = 28, lw = px - lx - 24;
+        fill_rect(g_fb, 0, C_H - 106, C_W, 74, P->surface);
+        int lx = 24, lw = split - 2 * lx;
         char kbuf[80];
-        snprintf(kbuf, sizeof(kbuf), pt ? "SESSÃO GUIADA DO CURADOR · %d OBRAS SELECIONADAS"
-                                        : "CURATOR GUIDED SESSION · %d HANDPICKED GEMS", g_fm_pool_cnt);
+        snprintf(kbuf, sizeof(kbuf), pt ? "%d CARTUCHOS NA COLEÇÃO" : "%d CARTRIDGES IN THE COLLECTION", g_fm_pool_cnt);
         fill_rect(g_fb, lx, body_y + 48, 3, 14, P->focus);
         draw_role_text(g_fb, lx + 10, body_y + 47, lw - 10, kbuf, P->focus, TYPE_BADGE);
 
@@ -431,8 +433,8 @@ static void render_fm_session(const CuratorPalette *P) {
                           P->text, TYPE_HERO_TITLE, body_y + 68, body_y + 150);
 
         draw_role_wrapped_clean(g_fb, lx, body_y + 152, lw, 2,
-                                pt ? "Jogos brilhantes que mereciam um legado mais alto."
-                                   : "Brilliant games that deserved a louder legacy.",
+                                pt ? "Qual cartucho você deixou passar?"
+                                   : "Which cartridge did you miss?",
                                 P->text, TYPE_SECTION, body_y + 148, body_y + 206);
 
         if (g_fm_how_open) {
@@ -446,8 +448,8 @@ static void render_fm_session(const CuratorPalette *P) {
                                     P->text2, TYPE_META, body_y + 236, body_y + 304);
         } else {
             draw_role_wrapped_clean(g_fb, lx, body_y + 218, lw, 3,
-                                    pt ? "Cinco passos rápidos: revelação do cartucho, por que importa, conexões no Museu e botão Jogar."
-                                       : "Five tactile steps: cartridge reveal, why it matters, real Museum connections, and instant Play.",
+                                    pt ? "Revele o jogo. Você pode jogar na hora ou conhecer sua história no Museu."
+                                       : "Reveal the game. Play it now or follow its story into the Museum.",
                                     P->text2, TYPE_META, body_y + 214, body_y + 290);
         }
 
@@ -526,7 +528,6 @@ static void render_fm_session(const CuratorPalette *P) {
         /* Tactile Actions */
         int by = C_H - 90;
         draw_primary_btn_ex(g_fb, P, lx, by, 152, 38, T(STR_PLAY), g_st.sel == 0, TYPE_ACTION, 1);
-        icon_play(g_fb, lx + 14, by + 13, P->on_accent);
         hit_add(lx, by, 152, 38, HIT_FM_ACTION, 0, 0);
 
         draw_secondary_btn(g_fb, P, lx + 162, by, 174, 38, pt ? "Explorar Mais >" : "Explore Further >", g_st.sel == 1, 0);
@@ -752,7 +753,6 @@ static void render_fm_session(const CuratorPalette *P) {
             int foc = (g_st.sel == i);
             if (i == 0) {
                 draw_primary_btn_ex(g_fb, P, rx, ry, rw, 38, opts[i], foc, TYPE_ACTION, 1);
-                icon_play(g_fb, rx + 14, ry + 13, P->on_accent);
             } else {
                 fill_rounded(g_fb, rx, ry, rw, 36, 8, foc ? P->raised : P->surface, 238);
                 if (foc) draw_focus_frame(g_fb, P, rx, ry, rw, 36, 8, 0);

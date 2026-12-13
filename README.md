@@ -1,12 +1,12 @@
-# Curator OS v7.2 — The Living Gaming Museum
+# Curator OS v7.3 — The Living Gaming Museum, Cartridge Shelf & Offline-First RetroAchievements
 
 > **Curator OS should make you fall in love with a game before you even press Play.**
 
-**Curator OS** is an offline-first, controller-native (`640×480` RGB565 C99) retro gaming console OS, interactive video game museum, and community-driven discovery engine built for the **R36HD** handheld (`HiChip HC16xx MIPS32r2`) and developed/previewed live on macOS via **R36HD Studio**.
+**Curator OS** is an offline-first, controller-native (`640×480` RGB565 C99) retro gaming console OS, interactive video game museum, community-driven discovery engine, and **offline-first RetroAchievements platform** built for the **R36HD** handheld (`HiChip HC16xx MIPS32r2`) and paired with **R36HD Studio** on macOS.
 
-Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **full-bleed gameplay photography (`19,211` screenshots · `99.57%` console coverage)**, **dual-font console & print-magazine typography**, **bilingual historical dossiers (English & Português do Brasil)**, **5,220 structured community insights**, **448 ranked discoveries across 3 honest categories (`91` Certified Hidden Gems, `320` Community Discoveries, `183` Forgotten & Curious)**, the **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`90` premier titles across all 9 consoles)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **secondary offline Museum Progression** (7 Archivist Ranks, 24 Milestones, 3 Curatorial Missions, and 5 Unlockable Collector Palettes — zero locked games or exhibits).
+Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **full-bleed gameplay photography (`19,211` screenshots · `99.57%` console coverage)**, **unified cartridge-shelf visual craft & controller prompts (`design/estante-de-cartuchos`)**, **bilingual historical dossiers restructured into clean `Story` + `Gameplay` + `Development` + `Sound` + `Legacy` spreads (English & Português do Brasil)**, **5,220 structured community insights**, **464 ranked discoveries (`91` Certified Hidden Gems, `320` Community Discoveries, `198` Forgotten & Curious)**, the **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`90` premier titles across all 9 consoles)**, **official `rcheevos 12.5` RetroAchievements integration (`2,501` hash-verified games on R36HD SD, dedicated `Achievements` Library tab, and MIPS32r2 in-game RGB565 pop-up proxy)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **secondary offline Museum Progression** (7 Archivist Ranks, 24 Milestones, 3 Curatorial Missions, and 5 Unlockable Collector Palettes — zero locked games or exhibits).
 
-All public statistics below are synchronized from one authoritative manifest: [`curator-data/discovery_manifest.json`](curator-data/discovery_manifest.json) (`schema_version: "7.2.0"`).
+All public statistics below are synchronized from [`curator-data/discovery_manifest.json`](curator-data/discovery_manifest.json) and [`curator-data/ra_compatibility_report.json`](curator-data/ra_compatibility_report.json).
 
 ---
 
@@ -59,6 +59,43 @@ Every screenshot below was captured directly from the compiled C99 frontend (`64
 | Gaming Passport, Milestones & Curatorial Missions | Collector Themes — Famicom Crimson & TecToy Brazil |
 |---|---|
 | ![Passport and Milestones](docs/screenshots/v72_final/11_passport_milestones.png) | ![TecToy Brazil Theme](docs/screenshots/v7_after/21_theme_tectoy_brazil.png) |
+
+---
+
+## What's New in v7.3 — Offline-First RetroAchievements, Cartridge Shelf Overhaul & Dossier Polish
+
+### 1. Offline-First RetroAchievements (`rcheevos 12.5` MIT + MIPS32r2 In-Game Pop-Up Proxy)
+- **Architecture & Compliance ([`docs/RA_ARCHITECTURE_ADR.md`](docs/RA_ARCHITECTURE_ADR.md)):** Hybrid offline-first integration using upstream MIT-licensed `RetroAchievements/rcheevos` (`v12.5`). Strictly **Casual mode (`h=0`)** only until official Hardcore approval; honest client User-Agent `CuratorOS-Studio/7.3` (never impersonates RetroArch); zero passwords stored (`chmod 0600` connect tokens in Studio only); offline unlocks are persisted as `LOCAL_PENDING` with SHA-256 checksums and are never presented as `OFFICIAL_SYNCED` until acknowledged by the RetroAchievements server.
+- **Full Physical SD Catalog Hash Audit (`tools/build_ra_index.py` + `tools/ra_hash_bridge.c`):** Hashed **6,037 Original + 355 PT-BR ROMs (`6,392` files)** directly from the physical R36HD SD card (always extracting payloads from `.zip` archives, never hashing containers) against **8,508 official RA hashes**:
+
+| Platform | Catalog | Orig Hashed | PT-BR Hashed | Verified Official RA Sets | PT-BR Supported | PT-BR Needs Orig | Different ROM Rev Needed | Recommended RA Core |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| **NES** | 757 | 757 | 0 | **534** | 0 | 0 | 23 | `FCEUmm` (default) |
+| **Game Boy / Color** | 1,189 | 1,188 | 1 | **490** | 0 | 0 | 37 | `Gambatte` (default) |
+| **Game Boy Advance** | 1,598 | 1,598 | 91 | **427** | 16 | 44 | 85 | `mGBA` (opt-in vs `gpSP`) |
+| **SNES** | 989 | 987 | 117 | **397** | 6 | 86 | 95 | `Snes9x` (`snes9x-Z`) |
+| **Mega Drive / Genesis** | 896 | 880 | 105 | **390** | 15 | 73 | 37 | `Genesis Plus GX` |
+| **Master System** | 323 | 282 | 41 | **130** | 16 | 0 | 10 | `Genesis Plus GX` |
+| **Game Gear** | 273 | 273 | 0 | **103** | 0 | 0 | 8 | `Genesis Plus GX` |
+| **Neo Geo Pocket Color** | 40 | 40 | 0 | **16** | 0 | 0 | 7 | `Beetle NeoPop` (Studio) |
+| **Sega 32X** | 32 | 32 | 0 | **14** | 0 | 0 | 8 | `PicoDrive` (default) |
+| **Total (Console Catalog)** | **6,097** | **6,037** | **355** | **2,501** | **53** | **203** | **310** | `2,485` R36HD + `16` Studio |
+
+- **Real In-Game RGB565 Achievement Pop-Ups on R36HD Offline (`tools/curator_ra_proxy.c` → `curator_ra_proxy_libretro.so`, `477 KiB` MIPS32r2):** Transparent Libretro proxy core loaded by stock `picoarch` (preserving 100% of R36HD audio, controls, hotkeys, save states, and SRAM). Evaluates cached official sets at 60 FPS, composites a golden RGB565 trophy toast banner directly into the game framebuffer, and atomically appends `LOCAL_PENDING` entries to `/mnt/sdcard/frogui/curator/ra_pending_awards.tsv` for authorized 14-day Casual sync via **R36HD Studio**.
+- **Native Curator OS UI (`curator-os/curator_v7_ra.h`, `ra_index.bin` `54.9 KiB`):** Dedicated **`Achievements` / `Conquistas`** Library tab listing all `2,501` verified games across all consoles, per-console `RA` filter & badge, Game Details `About` & `More` RA card with explicit PT-BR vs Original hash notice and per-game RA core toggle, separate Passport summary (zero mixing with Curator XP/Milestones), and Settings Casual toggle.
+
+| In-Game RGB565 Achievement Pop-Up (Chrono Trigger) | Dedicated `Achievements` Library Tab (`2,501` Verified Games) |
+|---|---|
+| ![In-Game RA Pop-Up](docs/screenshots/v73_ra/ra_06_ingame_popup_chrono.png) | ![Achievements Library Tab](docs/screenshots/v73_ra/ra_03b_library_achievements_tab.png) |
+
+| Game Details — Verified RA Card & PT-BR Hash Notice | Settings — RetroAchievements (Casual) & Live RAM |
+|---|---|
+| ![Game Details RA](docs/screenshots/v73_ra/ra_01_details_sobre_chrono.png) | ![Settings RA](docs/screenshots/v73_ra/ra_04_settings_ra.png) |
+
+### 2. Visual Consistency Overhaul (`design/estante-de-cartuchos`) & Dossier QA Polish
+- **Unified Cartridge Shelf & Playable Home:** Merged all 4 commits from `design/estante-de-cartuchos` — playable 3-slot Home discovery selection with `[START]` rotation, unified colored controller action prompts (`A Play`, `Y Game details`, `B Back`), crisp cartridge selection brackets across every shelf, and D-pad wing navigation in the Living Museum.
+- **Dossier Restructure & Live QA Fixes:** Restructured all `6,120` dossiers into clean `Story` / `Gameplay` / `Development` / `Sound & Music` / `Around the World` / `Legacy` sections (scrubbing AI boilerplate & deduplicating paragraphs), enforced global vertical clipping across all scrollable views (`draw_set_clip_y`), repaired `1,108` exact per-console box arts (`425 -> 8` collisions), and filtered `Voz do Sofá` to `585` clean community cards.
+- **Verification (`79/79` Automated Checks Across 6 Suites):** `test_v72_final_polish.py` (**18/18**), `test_ra_integration.py` (**7/7**), `test_v61_discovery_eval.py` (**PASS**), `test_v6_vertical_slice.py` (**23/23**), `test_v56_features.py` (**21/21**), `test_console_overhaul.py` (**10/10**); cold boot **`2.53 MiB`**, stress peak **`4.09 MiB <= 4.30 MiB`**, **`0` PNG fallbacks**.
 
 ---
 

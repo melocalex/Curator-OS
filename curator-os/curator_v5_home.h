@@ -310,26 +310,98 @@ static int pick_spotlight_game(const int *used, int used_cnt, int offset) {
     return pool[idx];
 }
 
+/* Picks stay fixed while browsing. Only a feed refresh or START builds the selection. */
+#define HOME_PICK_COUNT 3
+static int g_home_pick_radar[HOME_PICK_COUNT];
+static int g_home_personal_pick;
+static unsigned g_home_pick_seed;
+static int g_home_seen[18], g_home_seen_count, g_home_seen_next;
+
+
+static void home_add_pick(HomeRow *row, int gi, int radar, const char *label) {
+    int slot = row->count++;
+    row->items[slot] = gi;
+    g_home_pick_radar[slot] = radar;
+    snprintf(row->sub[slot], sizeof(row->sub[slot]), "%s", label);
+}
+
+static void home_build_picks(HomeRow *row) {
+    int pt = g_prefs.language == LANG_PT;
+    int personal = g_home_personal_pick;
+    row->count = 0;
+    if (personal >= 0) {
+        const char *label = gm_recent_rank(personal) ? (pt ? "Último jogado" : "Last played")
+                                                    : (pt ? "Seu favorito" : "Your favorite");
+        home_add_pick(row, personal, -1, label);
+    }
+    const char *labels_pt[] = { "Pérola do acervo", "Da comunidade", "Vale redescobrir" };
+    const char *labels_en[] = { "Hidden gem", "Community pick", "Rediscover" };
+    int pool = v6_disc_radar_count();
+    for (int category = personal >= 0 ? 1 : 0; category < 3; category++) {
+        int best = -1, best_score = -1;
+        for (int i = 0; i < pool; i++) {
+            int k = (g_home_pick_seed % pool + 71 * category + i) % pool;
+            const V6RadarItem *item = v6_disc_radar_get(k);
+            int gi = item->game_idx;
+            if (!(item->cat_mask & (1 << category)) || !gm_avail(gi) || gm_hidden(gi) ||
+                home_is_dup(gi, row->items, row->count)) continue;
+            int new_platform = 1;
+            for (int j = 0; j < row->count; j++)
+                if (gm_plat_idx(gi) == gm_plat_idx(row->items[j])) new_platform = 0;
+            int score = 2 * (!gm_recent_rank(gi) && !gm_playtime(gi)) + new_platform;
+            if (!home_is_dup(gi, g_home_seen, g_home_seen_count)) score += 4;
+            if (score > best_score) { best = k; best_score = score; }
+            if (score == 7) break;
+        }
+        if (best >= 0)
+            home_add_pick(row, v6_disc_radar_get(best)->game_idx, best,
+                          pt ? labels_pt[category] : labels_en[category]);
+    }
+    int n = gm_count();
+    for (int reuse = 0; reuse < 2 && row->count < HOME_PICK_COUNT; reuse++) {
+        for (int i = 0; i < n && row->count < HOME_PICK_COUNT; i++) {
+            int gi = (g_home_pick_seed % n + i) % n;
+            if (!gm_avail(gi) || gm_hidden(gi) || home_is_dup(gi, row->items, row->count)) continue;
+            if (!reuse && home_is_dup(gi, g_home_seen, g_home_seen_count)) continue;
+            home_add_pick(row, gi, -1, pt ? "Na biblioteca" : "In your library");
+        }
+    }
+    row->spotlight_gi = row->count ? row->items[0] : -1;
+}
+
+static void home_refresh_picks(void) {
+    HomeRow *row = &g_home_rows[0];
+    if (row->kind != HROW_HERO || !row->count) return;
+    int capacity = (int)(sizeof(g_home_seen) / sizeof(g_home_seen[0]));
+    for (int i = 0; i < row->count; i++) {
+        if (row->items[i] == g_home_personal_pick) continue;
+        g_home_seen[g_home_seen_next] = row->items[i];
+        g_home_seen_next = (g_home_seen_next + 1) % capacity;
+        if (g_home_seen_count < capacity) g_home_seen_count++;
+    }
+    g_home_pick_seed = g_home_pick_seed * 1664525u + 1013904223u;
+    home_build_picks(row);
+    g_home_row_sel[0] = g_home_personal_pick >= 0 && row->count > 1 ? 1 : 0;
+    curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds);
+}
+
 static void build_home_feed(void) {
     g_home_row_cnt = 0;
     int n = gm_count();
     int used[128], ucnt = 0;
     int large = g_prefs.text_large;
 
-    int hero_gi = find_hero_game();
+    HomeRow *lead = &g_home_rows[0];
+    memset(lead, 0, sizeof(*lead));
+    lead->kind = HROW_HERO;
+    g_home_personal_pick = find_hero_game();
+    home_build_picks(lead);
+    int hero_gi = lead->count ? lead->items[0] : -1;
     if (hero_gi >= 0) {
-        used[ucnt++] = hero_gi;
+        g_home_row_cnt++;
+        lead->height = large ? 282 : 264;
+        for (int i = 0; i < lead->count; i++) used[ucnt++] = lead->items[i];
         gm_probe_save_state(hero_gi, g_hero_save_label, sizeof(g_hero_save_label));
-    }
-
-    /* ROW 0: Dominant Full-Bleed Gameplay Console Hero */
-    {
-        HomeRow *r = &g_home_rows[g_home_row_cnt++];
-        memset(r, 0, sizeof(*r));
-        r->kind = HROW_HERO;
-        r->spotlight_gi = hero_gi;
-        r->count = 2;
-        r->height = large ? 228 : 216;
     }
 
     /* ROW 1: Living Cartridge Museum 3-Portal Invitation Strip (visible in first viewport — zero empty void!) */
@@ -337,13 +409,19 @@ static void build_home_feed(void) {
         HomeRow r;
         memset(&r, 0, sizeof(r));
         r.kind = HROW_VAULT_PORTALS;
-        r.height = large ? 136 : 126;
+        r.height = large ? 104 : 98;
         snprintf(r.title_en, sizeof(r.title_en), "Explore the Living Museum & Vault");
         snprintf(r.title_pt, sizeof(r.title_pt), "Explore o Cofre & o Museu Vivo");
         r.count = 3;
-        r.items[0] = 0; /* Discovery Vault (450 games) */
-        r.items[1] = 1; /* The Living Museum */
-        r.items[2] = 2; /* Mystery Cartridge */
+        r.spotlight_gi = -1;
+        int pt = g_prefs.language == LANG_PT;
+        int vault_total = 0;
+        for (int i = 0; i < v6_disc_radar_count(); i++) {
+            const V6RadarItem *rec = v6_disc_radar_get(i);
+            if ((rec->cat_mask & 7) && gm_avail(rec->game_idx)) vault_total++;
+        }
+        snprintf(r.sub[1], sizeof(r.sub[1]), pt ? "%d descobertas" : "%d discoveries", vault_total);
+        i18n_fmt_games_count(n, r.sub[2], sizeof(r.sub[2]));
         g_home_rows[g_home_row_cnt++] = r;
     }
 
@@ -705,155 +783,92 @@ static void render_home(const CuratorPalette *P) {
         g_home_row_sel[ri] = cur_col;
 
         if (visible && row->kind == HROW_HERO && row->spotlight_gi >= 0) {
-            /* PLAY MODE — Full-Bleed Cinematic Console Hero (Zero Admin Dashboard Box!) */
-            int gi = row->spotlight_gi;
-            const Cdb3Dossier *hd = cdb3_render_dossier(gi, 0);
-            uint16_t plat_acc = platform_accent_color(gm_plat_id(gi), P->is_dark);
+            int pt = g_prefs.language == LANG_PT;
+            int gi = row->items[cur_col];
+            const V6RadarItem *item = v6_disc_radar_get(g_home_pick_radar[cur_col]);
+            const Cdb3Dossier *d = cdb3_render_dossier(gi, 0);
+            int rail_y = y + rh - 56;
+            int art_x = large ? 401 : 378, art_w = C_W - art_x - 16;
+            int text_w = art_x - 34, art_y = y + 10, art_h = rail_y - art_y - 12;
+            fill_rect(g_fb, 0, y, C_W, rh, P->surface);
+            char path[256];
+            gm_gameplay_path(gi, 0, path, sizeof(path));
+            const char *art = gi == g_home_personal_pick && g_hero_state_shot[0] ? g_hero_state_shot : path;
+            if (!art[0] || draw_path_art(g_fb, P, art, RES_VAR_CARD, art_x, art_y, art_w, art_h, 0) != RES_ST_READY)
+                draw_game_cover(g_fb, P, gi, RES_VAR_CARD, art_x, art_y, art_w, art_h, 0);
 
-            int has_hero_art = draw_game_hero_banner(g_fb, P, gi, y, rh);
-            if (!has_hero_art) {
-                draw_atmos_stage(g_fb, P, 0, y, C_W, rh, plat_acc);
-            } else if (!P->is_hc) {
-                /* Extra protective left-to-right readability veil behind title & buttons */
-                for (int dy = 0; dy < rh; dy++) {
-                    int py = y + dy;
-                    if (py < vp_top || py >= vp_bot) continue;
-                    uint8_t a = (uint8_t)(70 + (dy * 120) / (rh > 1 ? rh - 1 : 1));
-                    uint16_t *rptr = g_fb + py * C_W;
-                    for (int xx = 0; xx < C_W; xx++) rptr[xx] = blend565(rptr[xx], P->scrim, a);
-                }
-            }
-            /* Quiet bottom hairline separating Play stage from Discover shelves */
-            if (y + rh - 1 >= vp_top && y + rh - 1 < vp_bot)
-                fill_rect(g_fb, 0, y + rh - 1, C_W, 1, P->separator);
-
-            /* Authentic Cover Art inside framed museum vitrine (aspect-ratio preserved, never stretched!) */
-            int aw = large ? 132 : 146, ah = rh - 26;
-            fill_rounded(g_fb, 17, y + 11, aw + 6, ah + 6, 6, P->surface, 195);
-            if (g_hero_state_shot[0]) {
-                const ResImgSlot *sslot = NULL;
-                int sst = res_art_query(g_hero_state_shot, RES_VAR_CARD, 0, &sslot);
-                if (sst == RES_ST_READY && sslot) res_blit_contained(g_fb, P, sslot, 20, y + 14, aw, ah, 1);
-                else draw_game_cover(g_fb, P, gi, RES_VAR_CARD, 20, y + 14, aw, ah, 0);
-            } else {
-                draw_game_cover(g_fb, P, gi, RES_VAR_CARD, 20, y + 14, aw, ah, 0);
-            }
-            draw_brass_brackets(g_fb, 17, y + 11, aw + 6, ah + 6, row_foc ? P->focus : plat_acc);
-            hit_add(20, y + 14, aw, ah, HIT_HOME_HERO_DETAIL, gi, 0);
-
-            int rx = 20 + aw + 18;
-            int rw = C_W - rx - 20;
-            uint16_t title_col = (has_hero_art && !P->is_hc) ? RGB565(248, 250, 252) : P->text;
-            uint16_t sub_col   = (has_hero_art && !P->is_hc) ? RGB565(206, 218, 232) : P->text2;
-
-            /* Restrained console identity eyebrow */
-            char eye[128];
+            char meta[120];
             int yr = gm_year(gi);
-            if (yr > 0) snprintf(eye, sizeof(eye), "%s  ·  %d", gm_plat_name(gi), yr);
-            else        snprintf(eye, sizeof(eye), "%s", gm_plat_name(gi));
-            fill_rounded(g_fb, rx, y + 17, 8, 8, 4, plat_acc, 255);
-            draw_role_text(g_fb, rx + 14, y + 13, rw - 14, eye, sub_col, TYPE_META);
-
-            /* Bold dominant console game title (26/29px Hero Title!) */
-            int th = draw_role_wrapped(g_fb, rx, y + 34, rw, 2, gm_title(gi), title_col, TYPE_HERO_TITLE, vp_top, y + rh - 96);
-
-            /* Memorable 1-line Editorial Hook (Source Sans 3) so you fall in love before pressing Play! */
-            const char *hero_hk = hd ? ((g_prefs.language == LANG_PT && hd->hook_pt_off) ? c3_dstr(hd, hd->hook_pt_off) : c3_dstr(hd, hd->hook_en_off)) : "";
-            int meta_y = y + 36 + th;
-            if (hero_hk[0] && meta_y + 20 < y + rh - 66) {
-                draw_role_wrapped_clean(g_fb, rx, meta_y, rw, 2, hero_hk, sub_col, TYPE_META, vp_top, y + rh - 68);
-                meta_y = y + rh - 66;
+            if (yr) snprintf(meta, sizeof(meta), "%s  ·  %d", gm_plat_name(gi), yr);
+            else snprintf(meta, sizeof(meta), "%s", gm_plat_name(gi));
+            draw_role_text(g_fb, 18, y + 10, text_w, row->sub[cur_col], P->accent, TYPE_ACTION);
+            int title_h = draw_role_wrapped_clean(g_fb, 18, y + 33, text_w, 2, gm_title(gi),
+                                                  P->text, TYPE_HERO_TITLE, vp_top, rail_y - 60);
+            int my = y + 36 + title_h;
+            draw_role_text(g_fb, 18, my, text_w, meta, P->text2, TYPE_META);
+            const char *reason = item ? v6_disc_str(pt ? item->why_pt_off : item->why_en_off) : "";
+            if (!reason[0] && d) reason = c3_dstr(d, pt ? d->hook_pt_off : d->hook_en_off);
+            if (!reason[0]) reason = gm_genre(gi);
+            int actions_y = rail_y - 40;
+            const char *quote = strstr(reason, " — “");
+            char excerpt[512];
+            if (quote && quote - reason < (int)sizeof(excerpt)) {
+                snprintf(excerpt, sizeof(excerpt), "%.*s", (int)(quote - reason), reason);
+                reason = excerpt;
             }
-            char meta[160];
-            if (gm_playtime(gi) > 0 && gm_has_savestate(gi) && g_hero_save_label[0]) {
-                char pt[40]; i18n_fmt_playtime(gm_playtime(gi), pt, sizeof(pt));
-                snprintf(meta, sizeof(meta), "%s · %s · %s", gm_active_edition(gi, hd), pt, g_hero_save_label);
-            } else if (gm_playtime(gi) > 0) {
-                char pt[40]; i18n_fmt_playtime(gm_playtime(gi), pt, sizeof(pt));
-                snprintf(meta, sizeof(meta), "%s  ·  %s", gm_active_edition(gi, hd), pt);
-            } else if (gm_has_savestate(gi) && g_hero_save_label[0]) {
-                snprintf(meta, sizeof(meta), "%s  ·  %s", gm_active_edition(gi, hd), g_hero_save_label);
-            } else {
-                snprintf(meta, sizeof(meta), "%s  ·  %s", gm_active_edition(gi, hd),
-                         gm_has_savestate(gi) ? T(STR_SESSION_SAVED) : T(STR_NO_SESSION_SAVED));
-            }
-            if (meta_y > y + rh - 66) meta_y = y + rh - 66;
-            uint16_t status_col = (has_hero_art && !P->is_hc) ? RGB565(138, 224, 178) : P->positive;
-            draw_role_text(g_fb, rx, meta_y, rw, meta, status_col, TYPE_BADGE);
+            int reason_y = my + 22;
+            int lines = (actions_y - reason_y) / typo_spec(TYPE_BODY).line_h;
+            if (lines > 0)
+                draw_role_wrapped_clean(g_fb, 18, reason_y, text_w, lines, reason,
+                                        P->text, TYPE_BODY, vp_top, actions_y);
 
-            /* Dominant Play / Continue CTA + quiet secondary Details action */
-            int btn_y = y + rh - 46;
-            const char *cta = (!g_storage_ok || g_force_storage_err) ? T(STR_RETRY_STORAGE)
-                            : (gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY));
-            int bw1 = typo_measure(TYPE_ACTION, cta) + 44;
-            if (bw1 < 172) bw1 = 172;
-            if (bw1 > rw - 122) bw1 = rw - 122;
-            draw_primary_btn_ex(g_fb, P, rx, btn_y, bw1, 36, cta, row_foc && cur_col == 0, TYPE_ACTION, has_hero_art);
-            icon_play(g_fb, rx + 14, btn_y + 12, P->on_accent);
-            hit_add(rx, btn_y, bw1, 36, HIT_HOME_HERO_PLAY, gi, 0);
+            const char *play = (!g_storage_ok || g_force_storage_err) ? T(STR_RETRY_STORAGE)
+                             : gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+            int next_x = draw_face_command(g_fb, P, 18, actions_y + 2, glyph_confirm()[0],
+                                           play, 1, text_w / 2);
+            hit_add(14, actions_y - 2, next_x - 18, 32, HIT_HOME_HERO_PLAY, cur_col, 0);
+            draw_face_command(g_fb, P, next_x, actions_y + 2, 'Y', T(STR_GAME_DETAILS),
+                              1, art_x - next_x - 8);
+            hit_add(next_x, actions_y - 2, art_x - next_x - 8, 32, HIT_HOME_HERO_DETAIL, gi, 0);
 
-            int bw2 = rw - bw1 - 12;
-            if (bw2 >= 84) {
-                if (bw2 > 168) bw2 = 168;
-                draw_secondary_btn(g_fb, P, rx + bw1 + 12, btn_y, bw2, 36, T(STR_GAME_DETAILS),
-                                   row_foc && cur_col == 1, 0);
-                hit_add(rx + bw1 + 12, btn_y, bw2, 36, HIT_HOME_HERO_DETAIL, gi, 0);
+            int width = (C_W - 32 - (row->count - 1) * 8) / row->count;
+            for (int k = 0; k < row->count; k++) {
+                int x = 16 + k * (width + 8), selected = k == cur_col;
+                int game = row->items[k];
+                fill_rect(g_fb, x, rail_y, width, 50, selected ? P->raised : P->canvas);
+                draw_game_cover(g_fb, P, game, RES_VAR_THUMB, x + 4, rail_y + 4, 46, 41, 1);
+                draw_role_text(g_fb, x + 57, rail_y + 4, width - 63, row->sub[k], P->text2, TYPE_BADGE);
+                draw_role_text(g_fb, x + 57, rail_y + 22, width - 63, gm_title(game), P->text, TYPE_ACTION);
+                if (selected) fill_rect(g_fb, x, rail_y + 48, width, 2, P->accent);
+                if (selected && row_foc) draw_focus_frame(g_fb, P, x, rail_y, width, 50, 2, 0);
+                hit_add(x, rail_y, width, 50, HIT_HOME_PICK, k, 0);
             }
         } else if (visible && row->kind == HROW_VAULT_PORTALS) {
-            /* v7 FIRST-VIEWPORT 3-PORTAL ENTRANCE: Discovery Vault | Living Museum | Mystery Cartridge */
-            int pt = (g_prefs.language == LANG_PT);
-            const char *stitle = pt ? row->title_pt : row->title_en;
-            draw_shelf_heading(g_fb, P, 18, y, stitle, NULL, row_foc);
-
-            int cy = y + 26, ch = rh - 28, gap = 12;
-            int cw = (C_W - 36 - gap * 2) / 3; /* 3 spacious 193px portals */
-            const V6RadarItem *gem0 = v6_disc_radar_get(0);
-            int gem_gi = (gem0 && gem0->game_idx < (uint16_t)gm_count()) ? (int)gem0->game_idx : -1;
-            int mus_gi = (g_cdb3.loaded && g_cdb3.exhibit_count > 0 && g_cdb3.exhibits[0].game_count > 0)
-                       ? (int)g_cdb3.exhibit_games[g_cdb3.exhibits[0].game_start] : -1;
-
+            int pt = g_prefs.language == LANG_PT;
+            int has_pool = v6_disc_radar_count() > 0;
+            const char *labels[] = {
+                has_pool ? (pt ? "Obra-prima esquecida" : "Forgotten Masterpiece")
+                         : (pt ? "Cartucho misterioso" : "Mystery Cartridge"),
+                pt ? "Baú de jogos" : "Game Vault", pt ? "Museu vivo" : "Living Museum"
+            };
+            const char *notes[] = { pt ? "Revelar um jogo" : "Reveal a game",
+                                    has_pool ? row->sub[1] : (pt ? "Ver as capas" : "Browse covers"),
+                                    row->sub[2] };
+            const int widths[] = {238, 176, 178};
+            draw_shelf_heading(g_fb, P, 16, y, pt ? "Explorar" : "Explore", NULL, row_foc);
+            int x = 16, cy = y + 27, h = rh - 36;
             for (int k = 0; k < 3; k++) {
-                int cx = 18 + k * (cw + gap);
-                int foc = (row_foc && cur_col == k);
-                int py_c = cy - (foc ? 4 : 0);
-                uint16_t bar_c = (k == 0) ? P->positive : ((k == 1) ? P->accent : P->warning);
-                fill_rounded(g_fb, cx, py_c, cw, ch, 10, foc ? P->raised : P->surface, 255);
-                fill_rounded(g_fb, cx, py_c, cw, 4, 2, bar_c, 255);
-
-                /* Authentic miniature gameplay thumbnail preview in top-right of Portal 0 & Portal 1 */
-                int art_gi = (k == 0) ? gem_gi : ((k == 1) ? mus_gi : -1);
-                if (art_gi >= 0 && !P->is_hc) {
-                    char gp[160];
-                    gm_gameplay_path(art_gi, 0, gp, sizeof(gp));
-                    if (gp[0]) draw_path_art(g_fb, P, gp, RES_VAR_THUMB, cx + cw - 52, py_c + 10, 42, 32, 0);
-                }
-
-                if (foc) {
-                    draw_focus_frame(g_fb, P, cx, py_c, cw, ch, 10, 0);
-                    draw_brass_brackets(g_fb, cx - 2, py_c - 2, cw + 4, ch + 4, P->focus);
-                } else if (P->is_hc) {
-                    stroke_rounded(g_fb, cx, py_c, cw, ch, 10, 1, P->separator);
-                }
-
-                char eye[40], ttl[40], sub[56];
-                if (k == 0) {
-                    snprintf(eye, sizeof(eye), pt ? "COFRE · %d JOGOS" : "VAULT · %d GAMES", v6_disc_radar_count());
-                    snprintf(ttl, sizeof(ttl), "%s", pt ? "Cofre de Pérolas" : "Discovery Vault");
-                    snprintf(sub, sizeof(sub), "%s", pt ? "Certificadas, Comunidade e Curiosos" : "Gems, Community & Curiosities");
-                } else if (k == 1) {
-                    snprintf(eye, sizeof(eye), "%s", pt ? "MUSEU · 30 ENSAIOS" : "MUSEUM · 30 ESSAYS");
-                    snprintf(ttl, sizeof(ttl), "%s", pt ? "Museu Vivo" : "Living Museum");
-                    snprintf(sub, sizeof(sub), "%s", pt ? "Linha do Tempo, Criadores e Som" : "Timeline, Creators & Sound");
-                } else {
-                    snprintf(eye, sizeof(eye), "%s", pt ? "SURPRESA · PISTAS" : "SURPRISE · CLUES");
-                    snprintf(ttl, sizeof(ttl), "%s", pt ? "Cartucho Misterioso" : "Mystery Cartridge");
-                    snprintf(sub, sizeof(sub), "%s", pt ? "Descubra pelas pistas sem capa" : "Uncover a gem by real clues");
-                }
-                int tw_l = (art_gi >= 0 && !P->is_hc) ? (cw - 66) : (cw - 20);
-                draw_role_text(g_fb, cx + 10, py_c + 12, tw_l, eye, bar_c, TYPE_BADGE);
-                draw_role_text(g_fb, cx + 10, py_c + 34, tw_l, ttl, P->text, TYPE_ACTION);
-                draw_role_wrapped_clean(g_fb, cx + 10, py_c + 58, cw - 20, 2, sub, P->text2, TYPE_BADGE, py_c + 54, py_c + ch - 4);
-                hit_add(cx, py_c, cw, ch, HIT_HOME_SHELF_ITEM, ri, k);
+                int w = widths[k], selected = row_foc && cur_col == k;
+                fill_rounded(g_fb, x, cy, w, h, 4, selected ? P->raised : P->surface, 255);
+                /* Cartridge shell: recessed grip at the top, paper label below. */
+                for (int j = 0; j < 3; j++)
+                    fill_rect(g_fb, x + w - 43, cy + 5 + 3*j, 32, 1, P->separator);
+                fill_rect(g_fb, x + 6, cy + 19, 3, h - 26, selected ? P->focus : P->accent);
+                draw_role_text(g_fb, x + 15, cy + 11, w - 24, labels[k], P->text, TYPE_ACTION);
+                draw_role_text(g_fb, x + 15, cy + 35, w - 24, notes[k], P->text2, TYPE_META);
+                if (selected) draw_focus_frame(g_fb, P, x, cy, w, h, 4, 0);
+                hit_add(x, cy, w, h, HIT_HOME_SHELF_ITEM, ri, k);
+                x += w + 8;
             }
         } else if (visible && row->kind == HROW_SPOTLIGHT && row->spotlight_gi >= 0) {
             /* EDITORIAL FEATURE — Magazine-Style Band (Distinct from Game Shelves & Hero!) */
@@ -916,7 +931,6 @@ static void render_home(const CuratorPalette *P) {
             int b2w = typo_measure(TYPE_ACTION, T(STR_LEARN_STORY)) + 28;
             if (b2w < 164) b2w = 164;
             draw_primary_btn(g_fb, P, rx, btn_y, b1w, 32, T(STR_PLAY), row_foc && cur_col == 0, 0);
-            icon_play(g_fb, rx + 12, btn_y + 10, P->on_accent);
             hit_add(rx, btn_y, b1w, 32, HIT_HOME_SPOT_PLAY, gi, 0);
             draw_secondary_btn(g_fb, P, rx + b1w + 10, btn_y, b2w, 32, T(STR_LEARN_STORY), row_foc && cur_col == 1, 0);
             hit_add(rx + b1w + 10, btn_y, b2w, 32, HIT_HOME_SPOT_STORY, gi, 0);
@@ -1119,12 +1133,36 @@ static void render_home(const CuratorPalette *P) {
         int fy = C_H - 32;
         fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
         fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
+        if (g_st.focus_zone == 1 && g_home_rows[g_st.sel].kind == HROW_VAULT_PORTALS) {
+            int pt = g_prefs.language == LANG_PT;
+            int x = draw_action_hint(g_fb, P, 14, fy + 7, "◀ ▶", pt ? "Escolher destino" : "Choose destination");
+            x = draw_action_hint(g_fb, P, x, fy + 7, glyph_confirm(), pt ? "Entrar" : "Enter");
+            draw_action_hint(g_fb, P, x, fy + 7, "X", T(STR_SEARCH));
+            return;
+        }
+        if (g_st.focus_zone == 1 && g_home_rows[g_st.sel].kind == HROW_HERO) {
+            const HomeRow *lead = &g_home_rows[g_st.sel];
+            int x = 14;
+            if (lead->count > 1)
+                x = draw_action_hint(g_fb, P, x, fy + 7, "◀ ▶", g_prefs.language == LANG_PT ? "Escolher jogo" : "Pick a game");
+            x = draw_action_hint(g_fb, P, x, fy + 7, "X", T(STR_SEARCH));
+            if (gm_count() > lead->count) {
+                int end = draw_action_hint(g_fb, P, x, fy + 7, "START", g_prefs.language == LANG_PT ? "Trocar jogos" : "New picks");
+                hit_add(x, fy, end - x, 32, HIT_HOME_REFRESH, 0, 0);
+            }
+            return;
+        }
         int pill_left = draw_random_discover_pill(P, fy, 0);
         int max_x = pill_left - 8;
         int fx = 14;
         const char *h_keys[4] = { glyph_confirm(), "Y", "X", "SEL" };
-        const char *h_lbls[4] = { T(STR_CONFIRM), T(STR_GAME_DETAILS), T(STR_SEARCH), T(STR_SURPRISE_ME) };
+        HomeRowKind kind = g_home_rows[g_st.sel].kind;
+        int game = g_st.focus_zone == 1 && kind == HROW_GAME_SHELF;
+        int info = g_st.focus_zone == 1 && (game || kind == HROW_JOURNEY_SHELF || kind == HROW_SPOTLIGHT);
+        const char *h_lbls[4] = { game ? T(STR_PLAY) : T(STR_CONFIRM), info ? T(STR_GAME_DETAILS) : NULL,
+                                  T(STR_SEARCH), T(STR_SURPRISE_ME) };
         for (int hi = 0; hi < 4; hi++) {
+            if (!h_lbls[hi]) continue;
             int kw = typo_measure(TYPE_BADGE, h_keys[hi]) + 10;
             if (kw < 20) kw = 20;
             int need = kw + 5 + typo_measure(TYPE_META, h_lbls[hi]);

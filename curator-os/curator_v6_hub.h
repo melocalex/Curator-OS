@@ -402,12 +402,7 @@ static void render_voices(const CuratorPalette *P) {
         int bw = typo_measure(TYPE_ACTION, lbl) + 14;
         int act = (tab == i);
         int foc = (g_st.focus_zone == 2 && tab == i);
-        if (act) {
-            fill_rounded(g_fb, tx, 36, bw, 25, 7, P->raised, 255);
-            fill_rounded(g_fb, tx + 6, 62, bw - 12, 3, 1, P->accent, 255);
-        }
-        if (foc) draw_focus_frame(g_fb, P, tx, 36, bw, 25, 7, 0);
-        draw_role_text(g_fb, tx + 7, 40, bw - 10, lbl, act ? P->text : P->text2, TYPE_ACTION);
+        draw_index_tab(g_fb, P, tx, 35, bw, 29, lbl, act, foc);
         hit_add(tx, 33, bw, 32, HIT_V6_VOICE_TAB, i, 0);
         tx += bw + 6;
     }
@@ -524,11 +519,10 @@ static void render_voices(const CuratorPalette *P) {
         int btn_y = sy + sh - 46;
         int b1w = 166;
         int b2w = sw - 28 - b1w - 10;
-        draw_primary_btn(g_fb, P, sx + 14, btn_y, b1w, 34, pt ? "Jogar agora" : "Play now", 0, 0);
-        icon_play(g_fb, sx + 26, btn_y + 11, P->on_accent);
+        draw_face_command(g_fb, P, sx + 14, btn_y + 4, glyph_confirm()[0], T(STR_PLAY), 1, b1w);
         hit_add(sx + 14, btn_y, b1w, 34, HIT_V6_VOICE_PLAY, gi, 0);
 
-        draw_secondary_btn(g_fb, P, sx + 14 + b1w + 10, btn_y, b2w, 34, pt ? "Abrir dossiê" : "Open dossier", 0, 0);
+        draw_face_command(g_fb, P, sx + 14 + b1w + 10, btn_y + 4, 'Y', T(STR_GAME_DETAILS), 1, b2w);
         hit_add(sx + 14 + b1w + 10, btn_y, b2w, 34, HIT_V6_VOICE_DOSSIER, gi, 0);
     }
 
@@ -581,12 +575,7 @@ static void render_entities(const CuratorPalette *P) {
         int bw = typo_measure(TYPE_ACTION, tlbl[i]) + 20;
         int act = (tab == i);
         int foc = (g_st.focus_zone == 2 && tab == i);
-        if (act) {
-            fill_rounded(g_fb, tx, 36, bw, 25, 7, P->raised, 255);
-            fill_rounded(g_fb, tx + 6, 62, bw - 12, 3, 1, P->accent, 255);
-        }
-        if (foc) draw_focus_frame(g_fb, P, tx, 36, bw, 25, 7, 0);
-        draw_role_text(g_fb, tx + 10, 40, bw - 12, tlbl[i], act ? P->text : P->text2, TYPE_ACTION);
+        draw_index_tab(g_fb, P, tx, 35, bw, 29, tlbl[i], act, foc);
         hit_add(tx, 33, bw, 32, HIT_V6_ENT_TAB, i, 0);
         tx += bw + 10;
     }

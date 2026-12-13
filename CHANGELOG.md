@@ -2,6 +2,21 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v7.3.0] — 2026-12-13
+
+### Offline-First RetroAchievements (`2,501` Verified Games + MIPS32r2 In-Game Pop-Ups), Cartridge Shelf Visual Overhaul (`design/estante-de-cartuchos`) & Dossier Polish
+
+- **Offline-First RetroAchievements Integration (`docs/RA_ARCHITECTURE_ADR.md`, `tools/build_ra_index.py`, `tools/ra_hash_bridge.c`, `tools/ra_runner.c`, `tools/curator_ra_proxy.c`, `ra_service.py`, `curator-os/curator_v7_ra.h`):**
+  - Integrated upstream MIT-licensed `RetroAchievements/rcheevos` (`v12.5`) strictly in **Casual mode (`h=0`)** with honest client identity `CuratorOS-Studio/7.3` (zero RetroArch impersonation, zero GPL code, zero plaintext password persistence, `chmod 0600` connect tokens in R36HD Studio).
+  - Hashed all **6,037 Original + 355 PT-BR ROMs (`6,392` files)** from the physical R36HD SD card using official `rc_hash` (extracting `.zip` payloads, never hashing containers) against `8,508` official RA hashes: **`2,501` verified official achievement sets** (`2,485` R36HD core-compatible + `16` NGPC via Studio; `53` PT-BR hashes supported; `203` PT-BR variants flagged with verified Original available; `310` requiring a different ROM revision), compiled into compact `ra_index.bin` (`54.9 KiB`, O(log N) lookup).
+  - Built **Transparent Libretro Proxy Core (`curator_ra_proxy_libretro.so`, `477 KiB` MIPS32r2 + `.dylib` macOS)** enabling real **60 FPS RGB565 golden trophy achievement pop-ups directly inside games offline on R36HD** without modifying stock `picoarch`, recording crash-safe SHA-256 checksummed `LOCAL_PENDING` Casual unlocks to `ra_pending_awards.tsv` for official 14-day Casual sync in **R36HD Studio** (`server.py`, `emulator.py`, `static/index.html` RetroAchievements tab).
+  - Added dedicated **`Achievements` / `Conquistas`** Library tab (`sub_tab == 5`), per-console `RA` filter & badge, Game Details `About` & `More` RA cards with explicit PT-BR vs Original hash notices and per-game core switcher, separate Passport RA summary, and Settings Casual toggle.
+- **Visual Consistency Overhaul (`design/estante-de-cartuchos` merged cleanly):**
+  - Integrated playable 3-slot Home discovery selection with `[START]` rotation, unified colored controller action prompts (`A Play` / `Y Game details` / `B Back`), cartridge selection brackets across Home/Vault/Library/Museum, and D-pad Museum wing navigation.
+- **Live QA Polish & Dossier Restructure (`curator_draw.h`, `curator_model.h`, `curator_layout.h`, `curator_v5_details.h`, `curator_store_v3.py`, `tools/build_v6_packs.py`, `tools/fix_duplicate_boxarts.py`):**
+  - Restructured all `6,120` dossiers into clean `Story` / `Gameplay` / `Development` / `Sound & Music` / `Around the World` / `Legacy` sections with AI-boilerplate scrubbing and cross-section deduplication; fixed vertical scroll clipping, Day-mode readability scrims, `1,108` exact per-console box arts (`425 -> 8` cross-console collisions), and `Voz do Sofá` filtering (`585` verified cards).
+- **Verification & Builds:** Built macOS (`frogui_real.dylib` `931K`, `curator_ra_proxy_libretro.dylib` `352K`) + R36HD MIPS32r2 (`frogui_libretro_mips.so` `1.7M`, `curator_ra_proxy_libretro.so` `477K`, `curator_usb_bridge_mips` `32K`, `curator_mac_usb.ko` `10K` ABI gate PASS); passed **all 6 automated suites (`79/79` checks)**: `test_v72_final_polish.py` (**18/18**), `test_ra_integration.py` (**7/7**), `test_v61_discovery_eval.py` (**PASS**), `test_v6_vertical_slice.py` (**23/23**), `test_v56_features.py` (**21/21**), `test_console_overhaul.py` (**10/10**); cold boot `2.53 MiB`, stress peak `4.09 MiB <= 4.30 MiB`, `0` PNG fallbacks.
+
 ## [v7.2.0] — 2026-12-13
 
 ### Final Polish & Experience Integration — 5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session & Zero-Leak Audit

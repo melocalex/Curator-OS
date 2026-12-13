@@ -141,78 +141,39 @@ static void stroke_rounded(uint16_t *fb, int x, int y, int w, int h, int r, int 
     }
 }
 
-/* Matte elevated card surface: subtle 2px bottom shadow strip (ZERO wasted hidden blending!)
- * Borders are reserved for High Contrast or explicit interactive focus states. */
+/* Matte panel with a bottom seam. High contrast uses a full outline. */
 static void draw_card(uint16_t *fb, const CuratorPalette *P,
                       int x, int y, int w, int h, int r, int raised) {
-    if (!P->is_hc && w > r * 2) {
-        int sx = x + r / 2, sw = w - r;
-        fill_rect_alpha(fb, sx, y + h, sw, 2, P->shadow, P->is_dark ? 95 : 75);
-    }
-    fill_rounded(fb, x, y, w, h, r, raised ? P->raised : P->surface, 255);
+    int corner = r > 3 ? 3 : r;
+    fill_rounded(fb, x, y, w, h, corner, raised ? P->raised : P->surface, 255);
     if (P->is_hc)
-        stroke_rounded(fb, x, y, w, h, r, 2, P->border);
-    else if (raised)
-        stroke_rounded(fb, x, y, w, h, r, 1, P->separator);
+        stroke_rounded(fb, x, y, w, h, corner, 2, P->border);
+    else
+        fill_rect(fb, x + corner, y + h - 1, w - 2 * corner, 1, P->separator);
 }
 
-/* Accessible focus ring: 2px visible theme-surface gap + 2px crisp focus stroke
- * + optional contrasting outer ring ONLY when over artwork. */
+/* Four corner brackets with an optional contrasting edge over artwork. */
 static void draw_focus_ring(uint16_t *fb, const CuratorPalette *P,
                             int x, int y, int w, int h, int r, int over_artwork) {
-    int gap = 2;
-    int th  = P->is_hc ? 3 : 2;
-    if (over_artwork)
-        stroke_rounded(fb, x - gap - th - 1, y - gap - th - 1,
-                       w + (gap + th + 1) * 2, h + (gap + th + 1) * 2,
-                       r + gap + th + 1, 1, P->focus_outer);
-    stroke_rounded(fb, x - gap - th, y - gap - th,
-                   w + (gap + th) * 2, h + (gap + th) * 2,
-                   r + gap + th, th, P->focus);
-}
-
-/* Dominant Primary Action Button (true Semibold typography, outer art ring only when over_art=1) */
-static void draw_primary_btn_ex(uint16_t *fb, const CuratorPalette *P,
-                                int x, int y, int w, int h, const char *label,
-                                int focused, TypoRole role, int over_art) {
-    int r = 10;
-    fill_rounded(fb, x, y, w, h, r, P->accent, 255);
-    if (focused) draw_focus_ring(fb, P, x, y, w, h, r, over_art);
-    int tw = typo_measure(role, label);
-    typo_apply(role);
-    int bl, ch;
-    font_cap_metrics(&bl, &ch);
-    int tx = x + (w - tw) / 2;
-    int ty = y + (h - ch) / 2 - (bl - ch);
-    font_draw_text_clipped(fb, C_W, C_H, tx, ty, label, P->on_accent, x + 6, y, w - 12, h);
-}
-
-static void draw_primary_btn(uint16_t *fb, const CuratorPalette *P,
-                             int x, int y, int w, int h, const char *label,
-                             int focused, int text_scale) {
-    (void)text_scale;
-    draw_primary_btn_ex(fb, P, x, y, w, h, label, focused, TYPE_ACTION, 0);
-}
-
-/* Secondary matte button (clean surface, border only when focused or High Contrast) */
-static void draw_secondary_btn(uint16_t *fb, const CuratorPalette *P,
-                               int x, int y, int w, int h, const char *label,
-                               int focused, int text_scale) {
-    (void)text_scale;
-    int r = 9;
-    fill_rounded(fb, x, y, w, h, r, focused ? P->raised : P->surface, 255);
-    if (P->is_hc || focused)
-        stroke_rounded(fb, x, y, w, h, r, P->is_hc ? 2 : 1, focused ? P->focus : P->border);
-    else
-        stroke_rounded(fb, x, y, w, h, r, 1, P->separator);
-    if (focused) draw_focus_ring(fb, P, x, y, w, h, r, 0);
-    int tw = typo_measure(TYPE_ACTION, label);
-    typo_apply(TYPE_ACTION);
-    int bl, ch;
-    font_cap_metrics(&bl, &ch);
-    int tx = x + (w - tw) / 2;
-    int ty = y + (h - ch) / 2 - (bl - ch);
-    font_draw_text_clipped(fb, C_W, C_H, tx, ty, label, P->text, x + 6, y, w - 12, h);
+    (void)r;
+    /* Stepped corners stay legible on a busy cover. Keep the interior clear. */
+    int edge = P->is_hc ? 3 : 2;
+    int left = x - 3, right = x + w + 2, top = y - 3, bottom = y + h + 2;
+    int arm = w < 40 || h < 24 ? 6 : 11;
+    for (int side = 0; side < 2; side++) {
+        int vx = side ? right - edge + 1 : left;
+        int hx = side ? right - arm + 1 : left;
+        for (int end = 0; end < 2; end++) {
+            int hy = end ? bottom - edge + 1 : top;
+            int vy = end ? bottom - arm + 1 : top;
+            if (over_artwork) {
+                fill_rect(fb, hx-1, hy-1, arm+2, edge+2, P->focus_outer);
+                fill_rect(fb, vx-1, vy-1, edge+2, arm+2, P->focus_outer);
+            }
+            fill_rect(fb, hx, hy, arm, edge, P->focus);
+            fill_rect(fb, vx, vy, edge, arm, P->focus);
+        }
+    }
 }
 
 /* 512-entry O(1) Ellipsized-String Cache (eliminates quadratic re-shaping & double-shaping!) */
@@ -347,6 +308,46 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
 }
 
 /* Typo-role multi-line wrapped text (with optional max_lines; 0 = unlimited, clipped to [clip_y0, clip_y1]) */
+/* A selectable menu command carries the cursor; its entire original hit area stays active. */
+static void draw_menu_command(uint16_t *fb, const CuratorPalette *P, int x, int y,
+                              int w, int h, const char *label, int focus, TypoRole role,
+                              int primary, int artwork) {
+    int indent = 17, width = w - indent - 3;
+    if (width < 12) return;
+    int tw = typo_measure(role, label);
+    if (tw > width) tw = width;
+    int tx = x + (w - tw - indent) / 2 + indent;
+    int ty = y + (h - typo_spec(role).line_h) / 2;
+    /* A small backing protects the lettering over gameplay photography. */
+    if (artwork || P->is_hc)
+        fill_rect(fb, tx - indent, y + 1, tw + indent + 2, h - 2, P->surface);
+    draw_role_text(fb, tx + 1, ty + 1, width, label, P->canvas, role);
+    draw_role_text(fb, tx, ty, width, label, focus || primary ? P->text : P->text2, role);
+    if (focus) {
+        int cx = tx - 13, cy = y + h / 2;
+        for (int i = 0; i < 5; i++)
+            fill_rect(fb, cx + 2 * i, cy - (4 - i), 2, 9 - 2 * i, P->focus);
+        fill_rect(fb, tx, y + h - 3, tw, P->is_hc ? 3 : 2, P->focus);
+    }
+}
+
+static void draw_primary_btn_ex(uint16_t *fb, const CuratorPalette *P, int x, int y,
+                                int w, int h, const char *label, int focus, TypoRole role, int artwork) {
+    draw_menu_command(fb, P, x, y, w, h, label, focus, role, 1, artwork);
+}
+
+static void draw_primary_btn(uint16_t *fb, const CuratorPalette *P, int x, int y,
+                             int w, int h, const char *label, int focus, int text_scale) {
+    (void)text_scale;
+    draw_menu_command(fb, P, x, y, w, h, label, focus, TYPE_ACTION, 1, 0);
+}
+
+static void draw_secondary_btn(uint16_t *fb, const CuratorPalette *P, int x, int y,
+                               int w, int h, const char *label, int focus, int text_scale) {
+    (void)text_scale;
+    draw_menu_command(fb, P, x, y, w, h, label, focus, TYPE_ACTION, 0, 0);
+}
+
 static int draw_role_wrapped(uint16_t *fb, int x, int y, int max_w, int max_lines,
                              const char *text, uint16_t col, TypoRole role,
                              int clip_y0, int clip_y1) {
@@ -665,15 +666,48 @@ static __attribute__((unused)) void draw_platform_motif(uint16_t *fb, const Cura
         fill_rect(fb, cx + 8, cy + ch - 10 + i * 3, cw - 16, 1, acc);
 }
 
-/* Footer controller hint glyph pill + readable localized label */
+/* Face-button sprites use a pixel alphabet that remains readable at native resolution. */
+static int draw_face_command(uint16_t *fb, const CuratorPalette *P, int x, int y,
+                             char letter, const char *label, int prominent, int max_w) {
+    static const struct { char letter; uint8_t pixels[7]; uint16_t color; } faces[] = {
+        { 'A', {14,17,17,31,17,17,17}, RGB565(247,135,114) },
+        { 'B', {30,17,17,30,17,17,30}, RGB565(249,207,105) },
+        { 'X', {17,17,10,4,10,17,17},  RGB565(137,192,248) },
+        { 'Y', {17,17,10,4,4,4,4},     RGB565(143,214,149) }
+    };
+    int i = 0;
+    while (i < 3 && faces[i].letter != letter) i++;
+    int size = prominent ? 24 : 18;
+    int scale = prominent ? 2 : 1;
+    uint16_t face = P->is_hc ? P->text : faces[i].color;
+    uint16_t ink = P->is_hc ? P->canvas : RGB565(23,24,28);
+    fill_rounded(fb, x, y + 2, size, size, size / 2, blend565(face, ink, 150), 255);
+    fill_rounded(fb, x, y, size, size, size / 2, face, 255);
+    int gx = x + (size - 5 * scale) / 2, gy = y + (size - 7 * scale) / 2;
+    for (int r = 0; r < 7; r++)
+        for (int c = 0; c < 5; c++)
+            if (faces[i].pixels[r] & (16 >> c))
+                fill_rect(fb, gx + c * scale, gy + r * scale, scale, scale, ink);
+    TypoRole role = prominent ? TYPE_ACTION : TYPE_META;
+    int lx = x + size + (prominent ? 8 : 5);
+    int ty = y + (size - typo_spec(role).line_h) / 2;
+    int width = max_w - (lx - x);
+    draw_role_text(fb, lx, ty, width, label, prominent ? P->text : P->text2, role);
+    int tw = typo_measure(role, label);
+    return lx + (tw < width ? tw : width) + 12;
+}
+
 static int draw_action_hint(uint16_t *fb, const CuratorPalette *P,
                             int x, int y, const char *glyph, const char *label) {
+    if (glyph[0] && !glyph[1] && strchr("ABXY", glyph[0]))
+        return draw_face_command(fb, P, x, y, glyph[0], label, 0, C_W - x);
     typo_apply(TYPE_BADGE);
     int gtw = font_measure_text(glyph);
     int gw = gtw + 10;
     if (gw < 20) gw = 20;
-    fill_rounded(fb, x, y, gw, 18, 5, P->raised, 255);
-    stroke_rounded(fb, x, y, gw, 18, 5, 1, P->border);
+    fill_rounded(fb, x, y + 2, gw, 18, 3, P->border, 255);
+    fill_rounded(fb, x, y, gw, 18, 3, P->raised, 255);
+    if (P->is_hc) stroke_rounded(fb, x, y, gw, 18, 3, 1, P->border);
     int bl = 0, ch = 0;
     font_cap_metrics(&bl, &ch);
     int gty = y + (18 - ch) / 2 - (bl - ch);
@@ -694,16 +728,22 @@ static int draw_action_hint(uint16_t *fb, const CuratorPalette *P,
  * Distinct visual grammar for PLAY, DISCOVER, and LEARN modes.
  * ============================================================================ */
 
-/* FocusFrame: Consistent selection indicator independent of theme/art, with subtle instant micro-pulse */
+/* Shared focus treatment for screen-level components. */
 static void draw_focus_frame(uint16_t *fb, const CuratorPalette *P,
                              int x, int y, int w, int h, int r, int over_artwork) {
     draw_focus_ring(fb, P, x, y, w, h, r, over_artwork);
-    if (!P->is_hc && !g_prefs.reduce_motion && g_focus_pulse > 0) {
-        uint8_t glow_a = (uint8_t)(g_focus_pulse * 18);
-        int gx = x - 5, gy = y - 5, gw = w + 10, gh = h + 10;
-        if (gx >= 0 && gy >= 0 && gx + gw <= C_W && gy + gh <= C_H)
-            stroke_rounded(fb, gx, gy, gw, gh, r + 5, 1, blend565(P->canvas, P->focus, glow_a));
+}
+
+/* A continuous index strip for navigation in system and editorial screens. */
+static void draw_index_tab(uint16_t *fb, const CuratorPalette *P, int x, int y, int w, int h,
+                           const char *label, int active, int focused) {
+    if (active) {
+        fill_rect(fb, x, y, w, h, P->raised);
+        fill_rect(fb, x, y + h - 3, w, 3, P->accent);
     }
+    if (focused) draw_focus_ring(fb, P, x, y, w, h, 2, 0);
+    draw_role_text(fb, x + 5, y + (h - typo_spec(TYPE_ACTION).line_h)/2,
+                   w - 10, label, active ? P->text : P->text2, TYPE_ACTION);
 }
 
 /* Fast integer atmospheric horizontal/vertical stage gradient (ZERO live blur, pure RGB565!) */
