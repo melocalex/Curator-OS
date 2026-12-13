@@ -2,6 +2,29 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v6.1] — 2026-12-12
+
+### Community-Driven Discovery Engine, First-Run Language Picker & 99.57% Screenshot Coverage (19,211 Verified Images)
+
+- **First-Run Language Picker (`curator-os/curator_v6_discovery.h`, `curator-os/curator_tokens.h`, `curator-os/curator_os.c`):**
+  - Automatically prompts new users on first launch (when `curator_prefs.cfg` does not exist yet) to select **English** or **Português (Brasil)** via D-Pad/L/R + `A`, persisting `language` and `first_boot_done=1` atomically to SD.
+- **Deterministic Offline Discovery Engine (`tools/build_discovery_engine.py`, `v6_discovery.bin` CSP1 `kind=6`, `289.9 KiB` / `273.2 KiB` RAM / `2.26 ms` load):**
+  - Extracted **4,747 deduplicated structured community insights** across **1,922 games** (`curator-data/community_insights.json`) with exact game IDs, original language codes (`EN/PT/JA/ES/FR`), real `source_post_id` & permalinks, **14 controlled discoverable qualities**, and compliant original bilingual editorial summaries (zero verbatim redistribution of restricted third-party social posts on GitHub).
+  - Normalized 281 lowercase tags in `curator-data/secrets_legends.json` to uppercase `VERIFIED_FACT` / `UNCONFIRMED_DEBUNKED`, expanding `secrets_pack.bin` to `277` games / `326` entries (automatically lazy-loaded on demand to keep resident `csp_bytes` at `36.0 KiB < 64 KiB`).
+  - Published SHA-256 versioned distribution manifest ([`curator-data/discovery_manifest.json`](curator-data/discovery_manifest.json)).
+- **Five Connected `640×480` Discovery Experiences (`curator-os/curator_v6_discovery.h`, `curator_v5_details.h`, `curator_discover_ui.h`, `curator_v5_home.h`, `curator_v5_museum.h`):**
+  - **A. Hidden Gems Radar (`SCR_RADAR`):** 76 qualified overlooked gems (`10 high`, `66 medium`, `0` household blockbuster false positives, anti-viral dominance cap: `1` viral `5,000`-like post `33.70` vs. `10` independent recs `89.72`), 7 controlled-quality filter tabs, *"Why should I play this?"* showcase, confidence badge, evidence basis, direct Play & Dossier actions.
+  - **B. Why People Love It (`SCR_DETAILS` `About` & `Opinions`):** Controlled quality chips (`comm_qual_mask` vs. `edit_qual_mask`) and community synthesis cleanly separated from historical narrative and press reviews.
+  - **C. If You Love This, Try... (`SCR_DETAILS` `Related`):** Combines `14,339` documented relations with `8,560` algorithmic shared-quality local recommendations across `2,540` games, explicitly distinguishing `Documented` vs. `If you love this · Algorithmic match`.
+  - **D. The Brazilian Memory Shelf (`SCR_BRAZIL_SHELF`):** 63 gated titles celebrating TecToy, rental-shop classics, and multi-voice Brazilian memories (`0` single-isolated-PT-tweet leaks).
+  - **E. Surprise Me — Hidden Gem Edition (`Mystery Cartridge`):** Connected to Hidden Gems Radar with a 32-game anti-repeat ring buffer (`12/12` unique draws verified) and controlled quality + masked editorial clues before reveal.
+- **Massive Screenshot Harvest (`tools/harvest_screenshots.py`, `curator-data/gallery_manifest.json`):**
+  - Raised verified screenshot coverage from `1,358` (`22.3%`) to **6,071 / 6,097 console games (`99.57%`)** — **19,211 perceptually deduplicated (`64-bit aHash`) screenshots** (`6,001` with `>=2`, `4,472` with `>=3`, `2,667` with `4`), including **1,291 real gameplay captures** from headless emulation of 550 unmatched local ROMs.
+  - Increased baked official `.r565` entity logos & creator portraits from `76` to **90 / 96 (`93.8%`)**.
+- **Verification & Documentation:**
+  - Wrote full English [`README.md`](README.md) (explicit Implemented / Experimental / Planned matrix + SHA-256 database verification), [`docs/V61_DISCOVERY_DATAFLOW_AUDIT.md`](docs/V61_DISCOVERY_DATAFLOW_AUDIT.md), [`docs/V61_EVALUATION_REPORT.md`](docs/V61_EVALUATION_REPORT.md), and [`docs/V61_EDITORIAL_PROVENANCE.md`](docs/V61_EDITORIAL_PROVENANCE.md).
+  - Passed **all 4 automated suites**: `test_v61_discovery_eval.py` (111 diverse games, **PASS**), `test_console_overhaul.py` (**10/10**), `test_v56_features.py` (**21/21**), `test_v6_vertical_slice.py` (**23/23**), with `own=2.68–3.72 MiB`, `csp=36.0 KiB`, and `0` PNG fallbacks.
+
 ## [v6.0] — 2026-12-12
 
 ### Connected Knowledge Experience — 6,120 Bilingual Dossiers, Voz do Sofá (720 Cards), Creators & Studios Hall (76 `.r565` Logos/Portraits) & 14,339 Local Relationships

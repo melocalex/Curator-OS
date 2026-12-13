@@ -169,7 +169,9 @@ typedef enum {
     SCR_SERIES_DETAIL,
     SCR_VOICES,
     SCR_ENTITIES,
-    SCR_ENTITY_DETAIL
+    SCR_ENTITY_DETAIL,
+    SCR_RADAR,
+    SCR_BRAZIL_SHELF
 } ScreenId;
 
 static int g_input_lock_frames = 0;
@@ -879,6 +881,17 @@ typedef enum {
     HIT_V6_ENT_GAME,
     HIT_MUSEUM_VOICES,
     HIT_MUSEUM_ENTITIES,
+    HIT_MUSEUM_RADAR,
+    HIT_MUSEUM_BRAZIL,
+    HIT_V6_RADAR_TAB,
+    HIT_V6_RADAR_ITEM,
+    HIT_V6_RADAR_PLAY,
+    HIT_V6_RADAR_DOSSIER,
+    HIT_V6_BR_TAB,
+    HIT_V6_BR_ITEM,
+    HIT_V6_BR_PLAY,
+    HIT_V6_BR_DOSSIER,
+    HIT_LANG_WELCOME_PICK,
     HIT_VER_EXP_ROW,
     HIT_TL_PLAY_CHRONO,
     HIT_JOURNEY_CARD,
@@ -998,6 +1011,9 @@ static void act_open_exhibit(int ei);
 static void act_open_series(int si);
 static void act_toggle_favorite(int gi);
 
+#define CURATOR_V6_DISC_DATA_ONLY
+#include "curator_v6_discovery.h"
+#undef CURATOR_V6_DISC_DATA_ONLY
 #include "curator_discover_ui.h"
 #include "curator_v5_home.h"
 
@@ -1444,6 +1460,7 @@ static void render_collection(const CuratorPalette *P) {
 }
 
 #include "curator_v6_hub.h"
+#include "curator_v6_discovery.h"
 #include "curator_v5_details.h"
 #include "curator_v5_museum.h"
 #include "curator_utils_ui.h"
@@ -2149,6 +2166,8 @@ static void act_activate_home_item(int ri, int col) {
         if (col == 5)      open_mystery_modal();
         else if (col == 6) act_open_voices(0);
         else if (col == 7) act_open_entities(0);
+        else if (col == 8) act_open_radar(0);
+        else if (col == 9) act_open_brazil_shelf(0);
         else               open_what_to_play_modal(col);
     } else if (row->kind == HROW_SERIES_SHELF && col >= 0 && col < row->count) {
         act_open_series(row->items[col]);
@@ -2249,7 +2268,13 @@ static void handle_input(void) {
     input_update();
     if (g_input_lock_frames > 0) { g_input_lock_frames--; return; }
 
-    /* 0. Lightbox */
+    /* 0. First-Run Language Picker (strictly highest priority on initial boot!) */
+    if (g_lang_welcome_open) {
+        handle_lang_welcome_input();
+        return;
+    }
+
+    /* 0b. Lightbox */
     if (g_lightbox_open) {
         const Cdb3Dossier *d = (g_lightbox_gi >= 0) ? cdb3_get_dossier(g_lightbox_gi) : NULL;
         int gcnt = (d ? (int)d->gallery_cnt : 0) + g_user_shot_cnt;
@@ -2605,6 +2630,8 @@ static void handle_input(void) {
                 if (col == 5)      open_mystery_modal();
                 else if (col == 6) act_open_voices(0);
                 else if (col == 7) act_open_entities(0);
+                else if (col == 8) act_open_radar(0);
+                else if (col == 9) act_open_brazil_shelf(0);
                 else               open_what_to_play_modal(col);
             }
         } else if (btn_confirm_pressed() && row) {
@@ -2831,14 +2858,20 @@ static void handle_input(void) {
                 else if (btn_confirm_pressed() && gcnt > 0) open_gallery_lightbox(gi, g_st.scroll);
             } else if (g_st.sub_tab == 4) {
                 int rcnt = d ? (int)d->relations_cnt : 0;
-                int total_rows = rcnt + (ser_idx >= 0 ? 1 : 0);
+                int acnt = v6_disc_adj_count(gi);
+                int total_rows = rcnt + acnt + (ser_idx >= 0 ? 1 : 0);
                 if (input_repeat(FROG_BTN_UP)) { if (g_st.scroll > 0) g_st.scroll--; else g_st.focus_zone = 2; }
                 else if (input_repeat(FROG_BTN_DOWN) && g_st.scroll + 1 < total_rows) g_st.scroll++;
                 else if (btn_confirm_pressed() && g_st.scroll < total_rows) {
                     if (ser_idx >= 0 && g_st.scroll == 0) act_open_series(ser_idx);
-                    else if (d) {
+                    else {
                         int r = g_st.scroll - (ser_idx >= 0 ? 1 : 0);
-                        if (r >= 0 && r < rcnt) act_open_details_tab((int)d->relations[r].target_idx, 0);
+                        if (d && r >= 0 && r < rcnt) {
+                            act_open_details_tab((int)d->relations[r].target_idx, 0);
+                        } else {
+                            const V6AdjRec *ar = v6_disc_adj_get(gi, r - rcnt);
+                            if (ar) act_open_details_tab((int)ar->target_idx, 0);
+                        }
                     }
                 }
             } else {
@@ -3160,6 +3193,10 @@ static void handle_input(void) {
         handle_entities_input();
     } else if (g_st.screen == SCR_ENTITY_DETAIL) {
         handle_entity_detail_input();
+    } else if (g_st.screen == SCR_RADAR) {
+        handle_radar_input();
+    } else if (g_st.screen == SCR_BRAZIL_SHELF) {
+        handle_brazil_shelf_input();
     } else if (g_st.screen == SCR_SETTINGS) {
         if (input_repeat(FROG_BTN_UP)) { if (g_st.sel > 0) g_st.sel--; else g_st.focus_zone = 0; }
         else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + 1 < SETTINGS_COUNT) g_st.sel++;
@@ -3181,7 +3218,7 @@ void retro_set_input_state(retro_input_state_t cb) { input_state_cb = cb; }
 unsigned retro_api_version(void) { return RETRO_API_VERSION; }
 void retro_get_system_info(struct retro_system_info *info) {
     memset(info, 0, sizeof(*info));
-    info->library_name = "Curator OS"; info->library_version = "6.0.0";
+    info->library_name = "Curator OS"; info->library_version = "6.1.0";
     info->valid_extensions = ""; info->need_fullpath = false;
 }
 void retro_get_system_av_info(struct retro_system_av_info *info) {
@@ -3205,6 +3242,7 @@ void retro_init(void) {
 
     db_load_all();
     v6_load_packs();
+    v6_disc_load();
     csx_load(SD_ROOT);
     journal_load(SD_ROOT);
     emu_load_overrides();
@@ -3216,6 +3254,8 @@ void retro_init(void) {
     g_st.screen = SCR_HOME; g_st.nav_tab = 0; g_st.focus_zone = 1;
     g_stack_top = 0; g_list_dirty = 1;
     g_letter_picker_open = g_surprise_open = g_switcher_open = g_lightbox_open = g_year_picker_open = g_tl_series_picker_open = g_error_modal = 0;
+    g_lang_welcome_open = (g_prefs.first_boot_done == 0) ? 1 : 0;
+    g_lang_welcome_sel  = (g_prefs.language == LANG_PT) ? 1 : 0;
     g_tl_dirty = 1;
     g_details_scroll_px = g_home_scroll_y = 0;
     g_article_last_large = g_prefs.text_large;
@@ -3313,6 +3353,7 @@ void retro_deinit(void) {
     res_clear_all();
     layout_clear();
     v6_free_packs();
+    v6_disc_free();
     cdb3_close();
     journal_free();
     free(g_list_idx); g_list_idx = NULL; g_list_cap = g_list_count = 0;
@@ -3631,7 +3672,8 @@ void retro_run(void) {
         if (g_st.screen != SCR_DETAILS && g_st.screen != SCR_SERIES_DETAIL &&
             g_st.screen != SCR_HOME && g_st.screen != SCR_ARTICLE &&
             g_st.screen != SCR_VOICES && g_st.screen != SCR_ENTITIES &&
-            g_st.screen != SCR_ENTITY_DETAIL) {
+            g_st.screen != SCR_ENTITY_DETAIL && g_st.screen != SCR_RADAR &&
+            g_st.screen != SCR_BRAZIL_SHELF) {
             render_top_bar(P);
         }
         switch (g_st.screen) {
@@ -3648,6 +3690,8 @@ void retro_run(void) {
             case SCR_VOICES:        render_voices(P); break;
             case SCR_ENTITIES:      render_entities(P); break;
             case SCR_ENTITY_DETAIL: render_entity_detail(P); break;
+            case SCR_RADAR:         render_radar(P); break;
+            case SCR_BRAZIL_SHELF:  render_brazil_shelf(P); break;
         }
 
         if (g_letter_picker_open)    render_letter_picker(P);
@@ -3666,6 +3710,7 @@ void retro_run(void) {
         if (g_logs_modal_open)    render_logs_modal(P);
         if (g_usb_modal_open)     render_usb_modal(P);
         if (g_emu_modal_open)     render_emu_modal(P);
+        if (g_lang_welcome_open)  render_lang_welcome_modal(P);
         if (g_turbo_overlay_frames > 0) render_turbo_letter_overlay(P);
 
         if (g_toast_frames > 0) {
@@ -3976,6 +4021,38 @@ int curator_handle_click(int x, int y) {
                 act_open_voices(0); return 1;
             case HIT_MUSEUM_ENTITIES:
                 act_open_entities(0); return 1;
+            case HIT_MUSEUM_RADAR:
+                act_open_radar(0); return 1;
+            case HIT_MUSEUM_BRAZIL:
+                act_open_brazil_shelf(0); return 1;
+            case HIT_V6_RADAR_TAB:
+                g_st.sub_tab = h->a % V6_RADAR_FILT_CNT; g_st.sel = 0; g_st.scroll = 0; g_st.focus_zone = 1;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
+            case HIT_V6_RADAR_ITEM:
+                g_st.focus_zone = 1; g_st.sel = h->a;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
+            case HIT_V6_RADAR_PLAY:
+                if (h->a >= 0 && h->a < gm_count()) attempt_launch_game(h->a);
+                return 1;
+            case HIT_V6_RADAR_DOSSIER:
+                if (h->a >= 0 && h->a < gm_count()) act_open_details_tab(h->a, 0);
+                return 1;
+            case HIT_V6_BR_TAB:
+                g_st.sub_tab = h->a % 3; g_st.sel = 0; g_st.scroll = 0; g_st.focus_zone = 1;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
+            case HIT_V6_BR_ITEM:
+                g_st.focus_zone = 1; g_st.sel = h->a;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
+            case HIT_V6_BR_PLAY:
+                if (h->a >= 0 && h->a < gm_count()) attempt_launch_game(h->a);
+                return 1;
+            case HIT_V6_BR_DOSSIER:
+                if (h->a >= 0 && h->a < gm_count()) act_open_details_tab(h->a, 0);
+                return 1;
+            case HIT_LANG_WELCOME_PICK:
+                g_lang_welcome_sel = (h->a == 0) ? 0 : 1;
+                apply_lang_welcome_choice(g_lang_welcome_sel);
+                return 1;
             case HIT_VER_EXP_ROW: {
                 int tgi = (h->a == 0) ? g_ver_exp_gi : ((h->a - 1 < g_ver_exp_cnt) ? g_ver_exp_ports[h->a - 1] : -1);
                 if (g_ver_exp_sel == h->a && tgi >= 0) {
@@ -4106,6 +4183,7 @@ void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int 
     g_prefs.language = lang;
     g_prefs.high_contrast = hc;
     g_prefs.text_large = text_large;
+    g_lang_welcome_open = 0;
     g_force_storage_err = storage_err;
     g_list_dirty = 1;
     g_home_dirty = 1;
@@ -4115,6 +4193,7 @@ void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int 
 void curator_qa_goto(int screen, int param, int sub_tab, int sel) {
     g_redraw_frames = REDRAW_SETTLE_FRAMES;
     g_letter_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = g_year_picker_open = g_tl_series_picker_open = g_secrets_open = g_ver_exp_open = 0;
+    g_lang_welcome_open = 0;
     g_note_ed_open = g_hw_modal_open = g_stats_modal_open = 0;
     close_sound_museum();
     g_details_scroll_px = 0;
@@ -4172,6 +4251,18 @@ int curator_qa_v6_studio_for_game(int gi)  { return v6_studio_for_game(gi); }
 int curator_qa_v6_creator_for_game(int gi) { return v6_creator_for_game(gi); }
 int curator_qa_v6_entity_count(void)       { return (int)g_v6_ent.entity_count; }
 int curator_qa_v6_voice_count(int tab)     { return v6_voices_tab_count(tab); }
+int curator_qa_v6_radar_count(void)        { return v6_disc_radar_count(); }
+int curator_qa_v6_brazil_count(void)       { return v6_disc_brazil_count(); }
+int curator_qa_v6_adj_count(int gi)        { return v6_disc_adj_count(gi); }
+void curator_qa_open_radar(int tab)        { g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_radar(tab); }
+void curator_qa_open_brazil(int tab)       { g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_brazil_shelf(tab); }
+void curator_qa_open_mystery(void)         { g_redraw_frames = REDRAW_SETTLE_FRAMES; open_mystery_modal(); }
+void curator_qa_mystery_next(void)         { g_redraw_frames = REDRAW_SETTLE_FRAMES; mystery_pick_next(); }
+void curator_qa_mystery_reveal(void)       { g_redraw_frames = REDRAW_SETTLE_FRAMES; g_mystery_revealed = 1; }
+int curator_qa_mystery_game(void)          { return g_surprise_game_idx; }
+void curator_qa_open_lang_welcome(int sel) { g_redraw_frames = REDRAW_SETTLE_FRAMES; g_lang_welcome_sel = sel ? 1 : 0; g_lang_welcome_open = 1; }
+int curator_qa_lang_welcome_open(void)     { return g_lang_welcome_open; }
+int curator_qa_get_language(void)          { return g_prefs.language; }
 
 /* Writes a clean JSON memory breakdown + OS RSS (macOS & Linux VmRSS/VmHWM) + frame timing into `out`! */
 int curator_qa_mem_report(char *out, int out_sz) {
@@ -4185,9 +4276,10 @@ int curator_qa_mem_report(char *out, int out_sz) {
     size_t fb_b    = sizeof(g_fb);
     size_t csp_b   = csp_mem_usage_bytes();
     size_t v6_b    = v6_mem_usage_bytes();
+    size_t disc_b  = v6_disc_mem_usage_bytes();
     size_t model_b = model_mem_usage_bytes();
     size_t synth_b = sound_museum_mem_bytes();
-    size_t state_b = sizeof(g_res) + sizeof(g_cdb3) + sizeof(g_home_rows) + sizeof(g_series_list) + sizeof(g_hits) + sizeof(g_jplay_list) + model_b + synth_b + v6_b;
+    size_t state_b = sizeof(g_res) + sizeof(g_cdb3) + sizeof(g_home_rows) + sizeof(g_series_list) + sizeof(g_hits) + sizeof(g_jplay_list) + model_b + synth_b + v6_b + disc_b;
     size_t own_tot = idx_b + dos_b + cov_b + hero_b + lb_b + fb_b + state_b;
     uint64_t avg_us = g_ft_frames ? (g_ft_sum_us / g_ft_frames) : 0;
 
@@ -4195,14 +4287,14 @@ int curator_qa_mem_report(char *out, int out_sz) {
         "{\"games\":%d,\"years\":%u,\"exhibits\":%u,\"series\":%d,"
         "\"index_bytes\":%zu,\"dossier_layout_bytes\":%zu,\"covers_bytes\":%zu,"
         "\"hero_bytes\":%zu,\"lightbox_bytes\":%zu,\"fb_bytes\":%zu,\"state_bytes\":%zu,"
-        "\"csp_bytes\":%zu,\"model_bytes\":%zu,\"audio_synth_bytes\":%zu,"
+        "\"csp_bytes\":%zu,\"v6_disc_bytes\":%zu,\"v6_disc_load_us\":%llu,\"model_bytes\":%zu,\"audio_synth_bytes\":%zu,"
         "\"own_total_bytes\":%zu,\"io_peak_bytes\":%zu,\"host_rss_bytes\":%zu,\"host_hwm_bytes\":%zu,"
         "\"frame_avg_us\":%llu,\"frame_max_us\":%llu,"
         "\"r565_hits\":%u,\"png_fallbacks\":%u,\"neg_hits\":%u,\"evictions\":%u,"
         "\"dossier_disk_reads\":%u,\"dossier_cache_hits\":%u,\"layout_rebuilds\":%u}",
         gm_count(), g_cdb3.year_count, g_cdb3.exhibit_count, g_series_count,
         idx_b, dos_b, cov_b, hero_b, lb_b, fb_b, state_b,
-        csp_b, model_b, synth_b,
+        csp_b, disc_b, (unsigned long long)g_v6_disc.load_us, model_b, synth_b,
         own_tot, g_res.mem_io_peak_bytes, rss_bytes, hwm_bytes,
         (unsigned long long)avg_us, (unsigned long long)g_ft_max_us,
         g_res.r565_hits, g_res.png_fallbacks, g_res.neg_hits, g_res.evictions,

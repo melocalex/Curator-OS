@@ -489,8 +489,8 @@ static void build_home_feed(void) {
         r.height = large ? 112 : 102;
         snprintf(r.title_en, sizeof(r.title_en), "%s", STR_EN[STR_WHAT_TO_PLAY]);
         snprintf(r.title_pt, sizeof(r.title_pt), "%s", STR_PT[STR_WHAT_TO_PLAY]);
-        r.count = 8;
-        for (int i = 0; i < 8; i++) r.items[i] = i; /* 0..4 presets, 5=Mystery, 6=Voz do Sofá, 7=Criadores & Empresas */
+        r.count = 10;
+        for (int i = 0; i < 10; i++) r.items[i] = i; /* 0..4 presets, 5=Mystery, 6=Voz do Sofá, 7=Criadores & Empresas, 8=Radar de Pérolas, 9=Memórias do Brasil */
         g_home_rows[g_home_row_cnt++] = r;
     }
 
@@ -889,25 +889,33 @@ static void render_home(const CuratorPalette *P) {
                 int slot = first + k;
                 int cx = 16 + k * (cw + gap);
                 int foc = row_foc && (slot == cur_col);
-                int is_mys = (slot == 5);
+                int is_mys       = (slot == 5);
                 int is_v6_voices = (slot == 6);
                 int is_v6_ent    = (slot == 7);
-                uint16_t bar_c = is_mys ? P->warning : (is_v6_voices ? P->positive : P->accent);
+                int is_v6_radar  = (slot == 8);
+                int is_v6_br     = (slot == 9);
+                uint16_t bar_c = is_mys ? P->warning : ((is_v6_voices || is_v6_br) ? P->positive : P->accent);
                 fill_rounded(g_fb, cx, cy, cw, ch, 10, foc ? P->raised : P->surface, 255);
                 fill_rounded(g_fb, cx, cy, 5, ch, 2, bar_c, 255);
                 if (foc) draw_focus_frame(g_fb, P, cx, cy, cw, ch, 10, 0);
                 else if (P->is_hc) stroke_rounded(g_fb, cx, cy, cw, ch, 10, 1, P->separator);
 
-                const char *eyelbl = is_v6_voices ? (g_prefs.language == LANG_PT ? "COMUNIDADE & CAUSOS" : "VOICES & STORIES")
+                const char *eyelbl = is_v6_radar  ? (g_prefs.language == LANG_PT ? "DESCOBERTA v6.1" : "DISCOVERY v6.1")
+                                   : is_v6_br     ? (g_prefs.language == LANG_PT ? "ESTANTE BRASILEIRA" : "BRAZILIAN SHELF")
+                                   : is_v6_voices ? (g_prefs.language == LANG_PT ? "COMUNIDADE & CAUSOS" : "VOICES & STORIES")
                                    : is_v6_ent    ? (g_prefs.language == LANG_PT ? "MUSEU CONECTADO" : "CONNECTED MUSEUM")
-                                   : is_mys       ? (g_prefs.language == LANG_PT ? "DESAFIO" : "BLIND PICK")
+                                   : is_mys       ? (g_prefs.language == LANG_PT ? "DESAFIO · PÉROLA" : "HIDDEN GEM BLIND")
                                                   : (g_prefs.language == LANG_PT ? "3 SUGESTÕES" : "3 PICKS");
-                const char *title_lbl = is_v6_voices ? (g_prefs.language == LANG_PT ? "Voz do Sofá" : "Couch Voices")
+                const char *title_lbl = is_v6_radar  ? (g_prefs.language == LANG_PT ? "Radar de Pérolas" : "Hidden Gems Radar")
+                                      : is_v6_br     ? (g_prefs.language == LANG_PT ? "Memórias do Brasil" : "Brazilian Memories")
+                                      : is_v6_voices ? (g_prefs.language == LANG_PT ? "Voz do Sofá" : "Couch Voices")
                                       : is_v6_ent    ? (g_prefs.language == LANG_PT ? "Criadores & Empresas" : "Creators & Studios")
                                                      : T(qp_lbls[slot]);
-                const char *sub_lbl = is_v6_voices ? (g_prefs.language == LANG_PT ? "Pérolas, humor e Brasil >" : "Gems, humor & Brazil >")
+                const char *sub_lbl = is_v6_radar  ? (g_prefs.language == LANG_PT ? "Joias explicadas por evidência >" : "Evidence-backed gems >")
+                                    : is_v6_br     ? (g_prefs.language == LANG_PT ? "TecToy, locadoras e relatos >" : "TecToy, rentals & memories >")
+                                    : is_v6_voices ? (g_prefs.language == LANG_PT ? "Pérolas, humor e Brasil >" : "Gems, humor & Brazil >")
                                     : is_v6_ent    ? (g_prefs.language == LANG_PT ? "Estúdios, autores e logos >" : "Studios, authors & logos >")
-                                    : is_mys       ? (g_prefs.language == LANG_PT ? "Pistas sem capa" : "Clues & reveal")
+                                    : is_mys       ? (g_prefs.language == LANG_PT ? "Pistas de pérolas sem capa" : "Hidden gem clues & reveal")
                                                    : (g_prefs.language == LANG_PT ? "Abrir seleção >" : "Open shortlist >");
                 draw_role_text(g_fb, cx + 14, cy + 10, cw - 22, eyelbl, bar_c, TYPE_BADGE);
                 draw_role_text(g_fb, cx + 14, cy + 30, cw - 22, title_lbl, P->text, TYPE_ACTION);

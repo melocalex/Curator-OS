@@ -1,0 +1,102 @@
+{
+  "schema_version": "6.1.0",
+  "generated_at": "2026-12-13T02:16:27Z",
+  "catalog_games": 6120,
+  "hidden_gems_radar_count": 76,
+  "brazil_memory_shelf_count": 63,
+  "structured_insights_count": 4747,
+  "algorithmic_adjacent_links": 8560,
+  "weights": {
+    "weights_status": "heuristic_uncalibrated",
+    "positive_evidence_weight": 0.42,
+    "independent_voices_weight": 0.24,
+    "specificity_weight": 0.16,
+    "editorial_and_press_weight": 0.1,
+    "obscurity_weight": 0.08,
+    "anti_viral_engagement_cap_share": 0.18,
+    "min_pos_evidence_for_radar": 28.0,
+    "min_obscurity_for_radar": 45.0,
+    "max_popularity_for_radar": 64.0,
+    "max_negative_ratio_for_radar": 0.45
+  },
+  "compliance": {
+    "contains_roms": false,
+    "contains_bios": false,
+    "contains_api_keys": false,
+    "contains_verbatim_restricted_social_dumps": false
+  },
+  "files": {
+    "catalog.tsv": {
+      "bytes": 8856575,
+      "sha256": "afd216abf9a88dbc0618cefd54f58b5c74dd037446a4a8fd7a9c59c811dd63f2"
+    },
+    "deep_dossiers.json": {
+      "bytes": 39680733,
+      "sha256": "99ac1e3ae18972b35cebbc678d5f855e281d3d10c0cd74eb5862510e07f4c8a5"
+    },
+    "community_insights.json": {
+      "bytes": 3515868,
+      "sha256": "45f4bb34466e977ff2a5fc125fe58c775b6612c41d512ba40c1a60f454400dcd"
+    },
+    "hidden_gems_radar.json": {
+      "bytes": 62715,
+      "sha256": "6858f0fbc0befc462981461984d62ad20acb6aa849c7319bdc277a3dcb20ba71"
+    },
+    "brazil_memory_shelf.json": {
+      "bytes": 49052,
+      "sha256": "426c3fc07daae34f74b59ccee102916d7008e5afe211f9337a0e558c96a6aac0"
+    },
+    "verified_opinions.json": {
+      "bytes": 1792485,
+      "sha256": "c00565a0301f0909980dc5db61670368f670e5cd68487276c4a7a54154ebd8e5"
+    },
+    "voices_v6.json": {
+      "bytes": 377001,
+      "sha256": "89fe4cb4037600697995a5c6dc5bbbbb14b0058b58d828bdfdfc0757643e6043"
+    },
+    "gallery_manifest.json": {
+      "bytes": 14549292,
+      "sha256": "392ed5e40b08a55d5dac5bd0f83256a4b5c8bc7e0f8bb0ba253431ee7c9e67ef"
+    },
+    "relations_v21.json": {
+      "bytes": 1727019,
+      "sha256": "a0cd122d50e9038c82f8a3b6243094e099e389a6e100c8babe673a1e79f21ec2"
+    },
+    "entities_v6.json": {
+      "bytes": 157503,
+      "sha256": "0ebba957b25245236c3838f3ee0188795b26dfc7e834950fa931aee2711d29b9"
+    },
+    "entity_art_attribution.json": {
+      "bytes": 30385,
+      "sha256": "6552ecc5e4975688540f78262928c7550f38591b477fedd129465a662b192466"
+    },
+    "secrets_legends.json": {
+      "bytes": 181054,
+      "sha256": "38f2e0e7ee8991071d0e11f1ad4b9c87888cdf2ad40287de360992b54b3037f8"
+    },
+    "curator_journeys.json": {
+      "bytes": 22734,
+      "sha256": "fcbd7454d3405cf8724eacc923ef7c2652f3b45b42d3c7d2e913dbfff387b100"
+    },
+    "museum_exhibitions.json": {
+      "bytes": 162192,
+      "sha256": "9d8cf7c9de1090bc30ece5e8964482545648c15c50613e3518d864928e217e98"
+    },
+    "hardware_profiles.json": {
+      "bytes": 13678,
+      "sha256": "eeb92681c9f5b2cb053ac94acd30e28aa8e0d85d88b121c6a07aec6abe235963"
+    },
+    "year_provenance.json": {
+      "bytes": 903607,
+      "sha256": "10643fe40a94e1869e7ece949a3c818ba6db683f7c98b44cd836892a9591153f"
+    },
+    "id_migration.json": {
+      "bytes": 65832,
+      "sha256": "16aeede6ff0bdf06905c6ab97a128943c3b8d3c5bb37efa36cedd450026fb84e"
+    },
+    "multi_source_harvest.json": {
+      "bytes": 6364977,
+      "sha256": "fae9fe58fadefceffb27263e593175fd3f6ffc7891969d5f50077c7351b9dcdf"
+    }
+  }
+}

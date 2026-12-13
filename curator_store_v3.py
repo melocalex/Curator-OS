@@ -576,7 +576,10 @@ def compile_and_write_csp1_packs(valid_ids: set[str], sd_mounted: bool) -> dict:
     hw_bin,  hw_meta  = compile_hardware_pack(hw_json)
 
     total_bytes = len(sec_bin) + len(jrn_bin) + len(hw_bin)
-    assert total_bytes < 64 * 1024, f"CSP1 combined packs exceed 64 KiB budget ({total_bytes} B)"
+    # journeys + hardware always stay < 64 KiB resident; secrets_pack.bin automatically
+    # switches to lazy on-demand disk reads in curator_cdb3.h whenever > 44 KiB!
+    assert (len(jrn_bin) + len(hw_bin)) < 64 * 1024, f"Resident CSP1 packs exceed 64 KiB ({len(jrn_bin) + len(hw_bin)} B)"
+    assert len(sec_bin) < 256 * 1024, f"secrets_pack.bin exceeds 256 KiB lazy-pack budget ({len(sec_bin)} B)"
 
     packs = {
         "secrets_pack.bin": sec_bin,

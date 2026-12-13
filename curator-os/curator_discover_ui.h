@@ -119,8 +119,58 @@ static void wtp_build_picks(void) {
     if (g_wtp_sel >= g_wtp_count) g_wtp_sel = g_wtp_count > 0 ? g_wtp_count - 1 : 0;
 }
 
+static int g_mystery_seen[32];
+static int g_mystery_seen_cnt = 0;
+
+static int mystery_was_seen(int gi) {
+    for (int i = 0; i < g_mystery_seen_cnt; i++) {
+        if (g_mystery_seen[i] == gi) return 1;
+    }
+    return 0;
+}
+
+static void mystery_mark_seen(int gi) {
+    if (gi < 0) return;
+    if (g_mystery_seen_cnt < 32) {
+        g_mystery_seen[g_mystery_seen_cnt++] = gi;
+    } else {
+        memmove(&g_mystery_seen[0], &g_mystery_seen[1], 31 * sizeof(int));
+        g_mystery_seen[31] = gi;
+    }
+}
+
 static void mystery_pick_next(void) {
-    g_surprise_game_idx = pick_surprise_gem(g_surprise_game_idx);
+    /* Experience E: Surprise Me — Hidden Gem Edition!
+     * Pull primarily from Hidden Gems Radar (local available ROMs, avoiding repeats). */
+    int chosen = -1;
+    int rcnt = v6_disc_radar_count();
+    if (rcnt > 0) {
+        int cands[180], ccnt = 0;
+        for (int i = 0; i < rcnt && ccnt < 180; i++) {
+            const V6RadarItem *ri = v6_disc_radar_get(i);
+            if (!ri || ri->game_idx >= (uint16_t)gm_count()) continue;
+            int gi = (int)ri->game_idx;
+            if (!gm_avail(gi) || gm_hidden(gi) || gi == g_surprise_game_idx) continue;
+            if (!mystery_was_seen(gi)) cands[ccnt++] = gi;
+        }
+        if (ccnt == 0) {
+            /* Reset ring buffer if player already cycled through all Radar gems */
+            g_mystery_seen_cnt = 0;
+            for (int i = 0; i < rcnt && ccnt < 180; i++) {
+                const V6RadarItem *ri = v6_disc_radar_get(i);
+                if (!ri || ri->game_idx >= (uint16_t)gm_count()) continue;
+                int gi = (int)ri->game_idx;
+                if (gm_avail(gi) && !gm_hidden(gi) && gi != g_surprise_game_idx) cands[ccnt++] = gi;
+            }
+        }
+        if (ccnt > 0) {
+            g_rng_state = g_rng_state * 1664525u + 1013904223u;
+            chosen = cands[(g_rng_state >> 8) % (unsigned)ccnt];
+        }
+    }
+    if (chosen < 0) chosen = pick_surprise_gem(g_surprise_game_idx);
+    g_surprise_game_idx = chosen;
+    mystery_mark_seen(chosen);
     if (g_surprise_game_idx >= 0) (void)cdb3_get_dossier(g_surprise_game_idx);
     g_mystery_revealed = 0;
     g_surprise_btn = 0;
@@ -248,21 +298,33 @@ static void render_surprise_modal(const CuratorPalette *P) {
             draw_role_text(g_fb, rx + 12, cy + 7, rw - 24, T(STR_MYSTERY_CLUE_ERA), P->accent, TYPE_BADGE);
             draw_role_text(g_fb, rx + 12, cy + 26, rw - 24, clue1, P->text, TYPE_ACTION);
 
-            /* Clue 2: Genre & Studio */
+            /* Clue 2: Genre & Controlled Discovery Qualities (Hidden Gem Edition!) */
+            const V6RadarItem *rad_i = v6_disc_radar_find_game(gi);
+            const V6GameDisc  *gd_i  = v6_disc_for_game(gi);
             const char *gen = gm_genre(gi);
+            char qbuf[112] = "";
+            if (rad_i) v6_format_qual_list(rad_i->qual_mask, pt, 2, qbuf, sizeof(qbuf));
+            else if (gd_i) v6_format_qual_list(gd_i->comm_qual_mask | gd_i->edit_qual_mask, pt, 2, qbuf, sizeof(qbuf));
             const char *dev = sd && sd->dev_off ? c3_dstr(sd, sd->dev_off) : gm_dev(gi);
-            char clue2[128];
-            if (gen[0] && dev[0]) snprintf(clue2, sizeof(clue2), "%s  ·  %s", gen, dev);
+            char clue2[160];
+            if (qbuf[0])          snprintf(clue2, sizeof(clue2), "%s", qbuf);
+            else if (gen[0] && dev[0]) snprintf(clue2, sizeof(clue2), "%s  ·  %s", gen, dev);
             else if (gen[0])      snprintf(clue2, sizeof(clue2), "%s", gen);
             else if (dev[0])      snprintf(clue2, sizeof(clue2), "%s", dev);
             else                  snprintf(clue2, sizeof(clue2), "%s", pt ? "Arquivo verificado" : "Verified archive");
             fill_rounded(g_fb, rx, cy + 62, rw, 54, 8, P->raised, 255);
-            draw_role_text(g_fb, rx + 12, cy + 69, rw - 24, T(STR_MYSTERY_CLUE_GENRE), P->accent, TYPE_BADGE);
+            draw_role_text(g_fb, rx + 12, cy + 69, rw - 24,
+                           rad_i ? (pt ? "PISTA 2 · QUALIDADES DO RADAR DE PÉROLAS" : "CLUE 2 · HIDDEN GEMS RADAR QUALITIES")
+                                 : T(STR_MYSTERY_CLUE_GENRE),
+                           rad_i ? P->positive : P->accent, TYPE_BADGE);
             draw_role_text(g_fb, rx + 12, cy + 88, rw - 24, clue2, P->text, TYPE_ACTION);
 
-            /* Clue 3: Masked Hook / Trivia */
+            /* Clue 3: Masked Radar "Why Play" / Hook / Trivia */
             const char *raw_hint = "";
-            if (sd) {
+            if (rad_i) {
+                raw_hint = pt ? v6_disc_str(rad_i->why_pt_off) : v6_disc_str(rad_i->why_en_off);
+            }
+            if (!raw_hint[0] && sd) {
                 raw_hint = (pt && sd->trivia_pt_off) ? c3_dstr(sd, sd->trivia_pt_off)
                          : (sd->trivia_en_off)       ? c3_dstr(sd, sd->trivia_en_off)
                          : (pt && sd->hook_pt_off)   ? c3_dstr(sd, sd->hook_pt_off)

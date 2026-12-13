@@ -1,7 +1,7 @@
 {
-  "generation": 1797126585,
-  "cdb3_disk_bytes": 51468088,
-  "cdb3_disk_mib": 49.08,
+  "generation": 1797128048,
+  "cdb3_disk_bytes": 57567967,
+  "cdb3_disk_mib": 54.9,
   "resident_index_bytes": 850216,
   "resident_index_mib": 0.811,
   "total_canonical_games": 6120,
@@ -10,8 +10,8 @@
   "validated_covers": 5888,
   "r565_variants_baked": 6107,
   "port_relations_emitted": 3779,
-  "gallery_games_verified": 1358,
-  "gallery_games_3plus": 17,
+  "gallery_games_verified": 6071,
+  "gallery_games_3plus": 4472,
   "gallery_dups_removed_by_ahash": 0,
   "dossiers_curated": 41,
   "dossiers_wikipedia_cc_by_sa": 6079,
@@ -33,10 +33,10 @@
   "undated_games_count": 1155,
   "csp1_packs": {
     "secrets": {
-      "games": 39,
-      "records": 45,
-      "bytes": 23160,
-      "id_pool_end": 814
+      "games": 277,
+      "records": 326,
+      "bytes": 133684,
+      "id_pool_end": 6497
     },
     "journeys": {
       "journeys": 9,
@@ -47,7 +47,7 @@
       "profiles": 10,
       "bytes": 11497
     },
-    "combined_bytes": 49651
+    "combined_bytes": 160175
   },
   "by_platform": {
     "snes": 989,

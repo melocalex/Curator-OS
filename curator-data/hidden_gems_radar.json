@@ -1,0 +1,1524 @@
+{
+  "schema_version": "1.0",
+  "weights": {
+    "weights_status": "heuristic_uncalibrated",
+    "positive_evidence_weight": 0.42,
+    "independent_voices_weight": 0.24,
+    "specificity_weight": 0.16,
+    "editorial_and_press_weight": 0.1,
+    "obscurity_weight": 0.08,
+    "anti_viral_engagement_cap_share": 0.18,
+    "min_pos_evidence_for_radar": 28.0,
+    "min_obscurity_for_radar": 45.0,
+    "max_popularity_for_radar": 64.0,
+    "max_negative_ratio_for_radar": 0.45
+  },
+  "total_qualified": 76,
+  "items": [
+    {
+      "game_id": "snes_goof_troop",
+      "title": "Goof Troop",
+      "platform": "snes",
+      "year": 1993,
+      "gem_score": 77,
+      "confidence": "high",
+      "popularity_signal": 0.0,
+      "positive_evidence": 62.5,
+      "obscurity_signal": 100.0,
+      "positive_voices": 3,
+      "qualities": [
+        "great_soundtrack",
+        "excellent_coop",
+        "cult_classic"
+      ],
+      "why_play_pt": "Pateta, Max e o primeiro passo de Shinji Mikami: o puzzle pirata da Capcom — “Antes de Resident Evil, Shinji Mikami já fazia piratas e puzzles com Pateta.”",
+      "why_play_en": "Goofy, Max and Shinji Mikami's first steps: Capcom's pirate puzzle romp — “Before Resident Evil, Shinji Mikami was already making pirates and puzzles with Goofy.”",
+      "evidence_pt": "3 vozes positivas · citado como pérola",
+      "evidence_en": "3 positive voices · nominated as gem"
+    },
+    {
+      "game_id": "sega_arcus_odyssey",
+      "title": "Arcus Odyssey",
+      "platform": "sega",
+      "year": 1991,
+      "gem_score": 77,
+      "confidence": "high",
+      "popularity_signal": 15.0,
+      "positive_evidence": 62.8,
+      "obscurity_signal": 96.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "beautiful_pixel_art",
+        "excellent_coop",
+        "cult_classic"
+      ],
+      "why_play_pt": "Quatro heróis, uma espada roubada e um mundo isométrico para salvar — “\"Um dos melhores exemplos do gênero aventura de ação no Mega Drive.\" — ACE”",
+      "why_play_en": "Four heroes, a stolen sword, and an isometric world to save — “\"One of the finest examples of the arcade adventure genre to appear on the Megadrive.\" — ACE”",
+      "evidence_pt": "2 vozes positivas · crítica 76/100 · citado como pérola",
+      "evidence_en": "2 positive voices · press 76/100 · nominated as gem"
+    },
+    {
+      "game_id": "gba_kronoa_of_the_wind_empire_of_dreams",
+      "title": "Kronoa of the Wind - Empire of Dreams",
+      "platform": "gba",
+      "year": 0,
+      "gem_score": 76,
+      "confidence": "high",
+      "popularity_signal": 0.0,
+      "positive_evidence": 59.4,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "underrated_platformer",
+        "cult_classic",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, plataforma subestimado, clássico cult.",
+      "why_play_en": "Overlooked GBA gem praised for great soundtrack, underrated platformer, cult classic.",
+      "evidence_pt": "2 vozes positivas · citado como pérola",
+      "evidence_en": "2 positive voices · nominated as gem"
+    },
+    {
+      "game_id": "32x_knuckles_chaotix",
+      "title": "Knuckles' Chaotix",
+      "platform": "32x",
+      "year": 1995,
+      "gem_score": 75,
+      "confidence": "high",
+      "popularity_signal": 18.0,
+      "positive_evidence": 63.1,
+      "obscurity_signal": 99.0,
+      "positive_voices": 4,
+      "qualities": [
+        "great_soundtrack",
+        "cult_classic"
+      ],
+      "why_play_pt": "Abaixo há uma série de jogos do mascote da Sega Sonic e outros personagens.",
+      "why_play_en": "Overlooked 32X gem praised for great soundtrack, cult classic.",
+      "evidence_pt": "4 vozes positivas · citado como pérola",
+      "evidence_en": "4 positive voices · nominated as gem"
+    },
+    {
+      "game_id": "nes_journey_to_silius",
+      "title": "Journey to Silius",
+      "platform": "nes",
+      "year": 1990,
+      "gem_score": 74,
+      "confidence": "high",
+      "popularity_signal": 0.0,
+      "positive_evidence": 55.8,
+      "obscurity_signal": 100.0,
+      "positive_voices": 3,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat",
+        "compelling_story",
+        "cult_classic"
+      ],
+      "why_play_pt": "Quando um filme de ficção científica sai do cinema e vira um run and gun para o NES — “Um jogo que começou como filme de ação e terminou como run and gun do NES.”",
+      "why_play_en": "When a sci-fi movie license fell apart and the NES got a run-and-gun instead — “A game that started as a movie action project and ended as an NES run-and-gun.”",
+      "evidence_pt": "3 vozes positivas · citado como pérola",
+      "evidence_en": "3 positive voices · nominated as gem"
+    },
+    {
+      "game_id": "nes_phantom_fighter",
+      "title": "Phantom Fighter",
+      "platform": "nes",
+      "year": 1990,
+      "gem_score": 69,
+      "confidence": "high",
+      "popularity_signal": 0.0,
+      "positive_evidence": 55.1,
+      "obscurity_signal": 100.0,
+      "positive_voices": 3,
+      "qualities": [
+        "excellent_coop",
+        "cult_classic"
+      ],
+      "why_play_pt": "Um mestre do kung-fu contra um exército de zumbis saltitantes: a história de Phantom Fighter",
+      "why_play_en": "A kung-fu master against an army of hopping zombies: the story of Phantom Fighter",
+      "evidence_pt": "3 vozes positivas",
+      "evidence_en": "3 positive voices"
+    },
+    {
+      "game_id": "nes_tag_team_wrestling",
+      "title": "Tag Team Wrestling",
+      "platform": "nes",
+      "year": 1986,
+      "gem_score": 65,
+      "confidence": "high",
+      "popularity_signal": 0.0,
+      "positive_evidence": 47.5,
+      "obscurity_signal": 100.0,
+      "positive_voices": 4,
+      "qualities": [
+        "compelling_story"
+      ],
+      "why_play_pt": "Dois lutadores, um ringue e uma máquina de moedas de 1983 que virou clássico no NES — “Um ringue de 1983 que chegou ao NES e ainda ensina a agarrar o adversário no tempo certo.”",
+      "why_play_en": "Two wrestlers, one ring, and a 1983 arcade cabinet that became an NES classic — “A 1983 ring that made it to the NES and still teaches you to grapple at the right moment.”",
+      "evidence_pt": "4 vozes positivas",
+      "evidence_en": "4 positive voices"
+    },
+    {
+      "game_id": "snes_demons_crest",
+      "title": "Demon's Crest",
+      "platform": "snes",
+      "year": 1994,
+      "gem_score": 63,
+      "confidence": "high",
+      "popularity_signal": 0.0,
+      "positive_evidence": 38.0,
+      "obscurity_signal": 98.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat",
+        "excellent_boss_fights"
+      ],
+      "why_play_pt": "O demônio que Capcom não soube vender: Firebrand e seu pesadelo de 16 bits — “Um dos grandes clássicos do Super Nintendo — com chefes tão brutais que ainda assustam.”",
+      "why_play_en": "The Demon Capcom Couldn't Sell: Firebrand's 16-Bit Nightmare — “One of the great Super Nintendo classics — with bosses so brutal they still bite.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "SMS_action_fighter",
+      "title": "Action Fighter",
+      "platform": "SMS",
+      "year": 1986,
+      "gem_score": 61,
+      "confidence": "high",
+      "popularity_signal": 12.0,
+      "positive_evidence": 46.9,
+      "obscurity_signal": 85.0,
+      "positive_voices": 3,
+      "qualities": [
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Moto, carro, jato e helicóptero: um só jogo da Sega faz tudo isso — “Superbike, carro, jato, jet ski, helicóptero e Fórmula 1: todos armados, todos no mesmo jogo.”",
+      "why_play_en": "Bike, car, jet and helicopter: one Sega game does it all — “Superbike, car, jet, jet ski, helicopter and Formula One: all armed, all in the same game.”",
+      "evidence_pt": "3 vozes positivas · crítica 89/100",
+      "evidence_en": "3 positive voices · press 89/100"
+    },
+    {
+      "game_id": "sms_alex_kidd",
+      "title": "Alex Kidd in Miracle World",
+      "platform": "SMS",
+      "year": 1986,
+      "gem_score": 61,
+      "confidence": "high",
+      "popularity_signal": 24.0,
+      "positive_evidence": 51.8,
+      "obscurity_signal": 73.0,
+      "positive_voices": 3,
+      "qualities": [
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Joia pouco óbvia de SMS elogiada por memória brasileira.",
+      "why_play_en": "Overlooked SMS gem praised for brazilian nostalgia.",
+      "evidence_pt": "3 vozes positivas · crítica 90/100",
+      "evidence_en": "3 positive voices · press 90/100"
+    },
+    {
+      "game_id": "nes_startropics",
+      "title": "StarTropics",
+      "platform": "nes",
+      "year": 1990,
+      "gem_score": 68,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 55.6,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat",
+        "cult_classic"
+      ],
+      "why_play_pt": "O jogo da Nintendo que nunca pisou no Japão — “Uma aventura da Nintendo que nunca viu o Japão, mas ganhou o coração do Ocidente.”",
+      "why_play_en": "The Nintendo game that never set foot in Japan — “A Nintendo adventure that never saw Japan, yet won the West's heart.”",
+      "evidence_pt": "2 vozes positivas · citado como pérola",
+      "evidence_en": "2 positive voices · nominated as gem"
+    },
+    {
+      "game_id": "sega_vectorman_2",
+      "title": "Vectorman 2",
+      "platform": "sega",
+      "year": 1996,
+      "gem_score": 68,
+      "confidence": "medium",
+      "popularity_signal": 10.0,
+      "positive_evidence": 55.8,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat",
+        "cult_classic"
+      ],
+      "why_play_pt": "Vectorman 2: o robô de lixo tóxico volta para a despedida de 16 bits da Sega — “Várias propostas de um Vectorman 3 foram levadas à Sega, e nenhuma saiu do papel.”",
+      "why_play_en": "Vectorman 2: the junk-built robot hero returns for Sega's 16-bit swan song — “Several Vectorman 3 pitches went to Sega, and none ever made it out of the door.”",
+      "evidence_pt": "1 voz positiva · crítica 90/100 · citado como pérola",
+      "evidence_en": "1 positive voice · press 90/100 · nominated as gem"
+    },
+    {
+      "game_id": "sega_cadash",
+      "title": "Cadash",
+      "platform": "sega",
+      "year": 1991,
+      "gem_score": 63,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 48.0,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat",
+        "cult_classic"
+      ],
+      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, combate desafiador, clássico cult.",
+      "why_play_en": "Cadash: the platform-RPG hybrid Taito built for arcades before it reached the Mega Drive — “Cadash puts RPG stats inside a platformer you play with a friend.”",
+      "evidence_pt": "2 vozes positivas · citado como pérola",
+      "evidence_en": "2 positive voices · nominated as gem"
+    },
+    {
+      "game_id": "sega_gynoug",
+      "title": "Gynoug",
+      "platform": "sega",
+      "year": 1991,
+      "gem_score": 63,
+      "confidence": "medium",
+      "popularity_signal": 12.0,
+      "positive_evidence": 57.4,
+      "obscurity_signal": 85.0,
+      "positive_voices": 2,
+      "qualities": [
+        "challenging_combat"
+      ],
+      "why_play_pt": "Um anjo de asas negras num shooter que o Ocidente só conheceu como Wings of Wor — “Um shooter de 1991 que mudou de nome ao cruzar o Atlântico.”",
+      "why_play_en": "A winged hero in a shooter the West knew as Wings of Wor — “A 1991 shooter that changed its name crossing the Atlantic.”",
+      "evidence_pt": "2 vozes positivas · crítica 88/100",
+      "evidence_en": "2 positive voices · press 88/100"
+    },
+    {
+      "game_id": "nes_metal_storm",
+      "title": "Metal Storm",
+      "platform": "nes",
+      "year": 1991,
+      "gem_score": 63,
+      "confidence": "medium",
+      "popularity_signal": 12.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 99.0,
+      "positive_voices": 1,
+      "qualities": [
+        "challenging_combat",
+        "cult_classic"
+      ],
+      "why_play_pt": "O robô que andava no teto: Metal Storm vira a gravidade de cabeça para baixo no fim da era 8-bit — “Um pulo, e o teto vira chão.”",
+      "why_play_en": "The Robot That Walked on the Ceiling: Metal Storm Flips Gravity at the End of the 8-bit Era — “One jump, and the ceiling becomes the floor.”",
+      "evidence_pt": "1 voz positiva · crítica 88/100 · citado como pérola",
+      "evidence_en": "1 positive voice · press 88/100 · nominated as gem"
+    },
+    {
+      "game_id": "gb_alone_in_the_dark_the_new_nightmare",
+      "title": "Alone in the Dark - The New Nightmare",
+      "platform": "gb",
+      "year": 2001,
+      "gem_score": 62,
+      "confidence": "medium",
+      "popularity_signal": 6.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 86.0,
+      "positive_voices": 0,
+      "qualities": [
+        "great_soundtrack",
+        "strong_atmosphere"
+      ],
+      "why_play_pt": "Um survival horror de bolso que aposta tudo na luz da lanterna — “Na versão de bolso, a lanterna deixa de ser detalhe e vira a única forma de enxergar o horror.”",
+      "why_play_en": "A pocket survival horror that bets everything on flashlight light — “In the pocket version, the flashlight stops being a detail and becomes the only way to see the horror.”",
+      "evidence_pt": "curadoria editorial · crítica 90/100",
+      "evidence_en": "editorial curation · press 90/100"
+    },
+    {
+      "game_id": "sega_gunstar_heroes",
+      "title": "Gunstar Heroes",
+      "platform": "sega",
+      "year": 1993,
+      "gem_score": 62,
+      "confidence": "medium",
+      "popularity_signal": 18.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 85.0,
+      "positive_voices": 0,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat"
+      ],
+      "why_play_pt": "Joia pouco óbvia de SEGA elogiada por trilha marcante, combate desafiador.",
+      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, challenging combat.",
+      "evidence_pt": "curadoria editorial",
+      "evidence_en": "editorial curation"
+    },
+    {
+      "game_id": "gba_van_helsing",
+      "title": "Van Helsing",
+      "platform": "gba",
+      "year": 2004,
+      "gem_score": 61,
+      "confidence": "medium",
+      "popularity_signal": 6.0,
+      "positive_evidence": 44.1,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "strong_atmosphere",
+        "cult_classic",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "O Caçador de Monstros que Perdeu a Briga no Portátil — “Um dos jogos de pior nota do Game Boy Advance no Metacritic, nascido de uma superprodução de Hollywood.”",
+      "why_play_en": "The Monster Hunter That Lost the Fight on Handheld — “One of the lowest-rated games on the Game Boy Advance at Metacritic, born from a Hollywood blockbuster.”",
+      "evidence_pt": "1 voz positiva · crítica 65/100 · citado como pérola",
+      "evidence_en": "1 positive voice · press 65/100 · nominated as gem"
+    },
+    {
+      "game_id": "snes_top_gear",
+      "title": "Top Gear",
+      "platform": "snes",
+      "year": 1992,
+      "gem_score": 61,
+      "confidence": "medium",
+      "popularity_signal": 26.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 72.0,
+      "positive_voices": 0,
+      "qualities": [
+        "great_soundtrack",
+        "excellent_coop",
+        "brazilian_nostalgia",
+        "unusual_hardware_achievement"
+      ],
+      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, excelente cooperativo, memória brasileira.",
+      "why_play_en": "Overlooked SNES gem praised for great soundtrack, excellent co-op, brazilian nostalgia.",
+      "evidence_pt": "curadoria editorial",
+      "evidence_en": "editorial curation"
+    },
+    {
+      "game_id": "gba_oddworld_munch_s_oddysee",
+      "title": "Oddworld - Munch's Oddysee",
+      "platform": "gba",
+      "year": 2001,
+      "gem_score": 60,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 44.6,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "cult_classic"
+      ],
+      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, clássico cult.",
+      "why_play_en": "The Oddworld Detour Nobody Planned — “Announced for the PlayStation 2, launched on Xbox, and landing on the Game Boy Advance: Munch's odyssey had more stops than its hero.”",
+      "evidence_pt": "2 vozes positivas · citado como pérola",
+      "evidence_en": "2 positive voices · nominated as gem"
+    },
+    {
+      "game_id": "nes_sqoon",
+      "title": "Sqoon",
+      "platform": "nes",
+      "year": 1987,
+      "gem_score": 60,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 45.1,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "cult_classic"
+      ],
+      "why_play_pt": "Um submarino rosa, uma invasão alienígena e um combustível que acaba a cada minuto — “Aliens de Netuno, um pirata relutante e um submarino rosa: é o NES em sua forma mais estranha.”",
+      "why_play_en": "A pink submarine, an alien invasion, and fuel that runs out every minute — “Aliens from Neptune, a reluctant pirate, and a pink submarine: the NES at its strangest.”",
+      "evidence_pt": "2 vozes positivas · citado como pérola",
+      "evidence_en": "2 positive voices · nominated as gem"
+    },
+    {
+      "game_id": "sms_wonder_boy",
+      "title": "Wonder Boy in Monster Land",
+      "platform": "SMS",
+      "year": 1988,
+      "gem_score": 60,
+      "confidence": "medium",
+      "popularity_signal": 18.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 85.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "O pioneiro dos RPGs de ação da Westone (1987) — e o exato jogo que a Tec Toy transformou oficialmente no Brasil em 'Mônica no Castelo do Dragão'!",
+      "why_play_en": "Westone's 1987 action-RPG pioneer—and the exact game Tec Toy officially transformed in Brazil into 'Mônica no Castelo do Dragão'!",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    },
+    {
+      "game_id": "gba_racing_gears_advance",
+      "title": "Racing Gears Advance",
+      "platform": "gba",
+      "year": 2005,
+      "gem_score": 60,
+      "confidence": "medium",
+      "popularity_signal": 6.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 86.0,
+      "positive_voices": 0,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Corrida com carros de verdade e armas na pista, no bolso do Game Boy Advance — “Cadillac, Dodge, Lotus e Mitsubishi na mesma largada, com armas, num portátil.”",
+      "why_play_en": "Real cars and weapons on the track, squeezed into a Game Boy Advance cartridge — “Cadillac, Dodge, Lotus and Mitsubishi on the same grid, weapons included, on a handheld.”",
+      "evidence_pt": "curadoria editorial · crítica 85/100",
+      "evidence_en": "editorial curation · press 85/100"
+    },
+    {
+      "game_id": "SMS_fire_forget_ii",
+      "title": "Fire & Forget II",
+      "platform": "SMS",
+      "year": 1989,
+      "gem_score": 60,
+      "confidence": "medium",
+      "popularity_signal": 12.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 85.0,
+      "positive_voices": 0,
+      "qualities": [
+        "unusual_hardware_achievement"
+      ],
+      "why_play_pt": "Fire & Forget II: Titus pisa fundo no rastro do Out Run — com mísseis — “Um dos primeiros jogos lançados simultaneamente em dois consoles.”",
+      "why_play_en": "Fire & Forget II: Titus floors it in Out Run's wake — with missiles — “One of the first games launched simultaneously on two consoles.”",
+      "evidence_pt": "curadoria editorial · crítica 86/100",
+      "evidence_en": "editorial curation · press 86/100"
+    },
+    {
+      "game_id": "sega_rolling_thunder_2",
+      "title": "Rolling Thunder 2",
+      "platform": "sega",
+      "year": 1992,
+      "gem_score": 60,
+      "confidence": "medium",
+      "popularity_signal": 20.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 77.0,
+      "positive_voices": 0,
+      "qualities": [
+        "challenging_combat",
+        "excellent_coop"
+      ],
+      "why_play_pt": "Um agente secreto, uma parceira e uma base no deserto: Rolling Thunder 2 chega ao Mega Drive — “O agente voltou, agora com parceira de missão.”",
+      "why_play_en": "One secret agent, one partner and a desert base: Rolling Thunder 2 hits the Mega Drive — “The agent is back, now with a mission partner.”",
+      "evidence_pt": "curadoria editorial · crítica 85/100",
+      "evidence_en": "editorial curation · press 85/100"
+    },
+    {
+      "game_id": "snes_lufia",
+      "title": "Lufia",
+      "platform": "snes",
+      "year": 1997,
+      "gem_score": 59,
+      "confidence": "medium",
+      "popularity_signal": 12.0,
+      "positive_evidence": 44.1,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "cult_classic"
+      ],
+      "why_play_pt": "O RPG de Neverland que cruzou o oceano com um destino: impedir o retorno dos quatro Sinistrais — “Um mundo inteiro numa biografia: Estpolis começa aqui.”",
+      "why_play_en": "Neverland's RPG that set out to stop the return of four Sinistrals — “A whole world in one biography: Estpolis starts here.”",
+      "evidence_pt": "2 vozes positivas · citado como pérola",
+      "evidence_en": "2 positive voices · nominated as gem"
+    },
+    {
+      "game_id": "snes_run_saber",
+      "title": "Run Saber",
+      "platform": "snes",
+      "year": 1993,
+      "gem_score": 59,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 40.3,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "excellent_coop",
+        "cult_classic",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Dois ciborgues, um planeta mutante e um clássico de ação que só saiu no Ocidente — “Dois agentes, uma Terra mutante e um cooperativo que Strider nunca teve.”",
+      "why_play_en": "Two cyborgs, a mutant-infested Earth, and a side-scroller the Japanese never got — “Two agents, a mutant Earth, and a co-op Strider never had.”",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "snes_shooter",
+      "title": "Shooter",
+      "platform": "snes",
+      "year": 0,
+      "gem_score": 59,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 33.3,
+      "obscurity_signal": 98.0,
+      "positive_voices": 1,
+      "qualities": [
+        "underrated_platformer",
+        "challenging_combat",
+        "excellent_boss_fights",
+        "unusual_hardware_achievement"
+      ],
+      "why_play_pt": "Um tiro no escuro: o misterioso 'Shooter' do SNES — “Um tiro dado no escuro: o SNES guarda projetos que a história esqueceu.”",
+      "why_play_en": "A shot in the dark: the mysterious SNES 'Shooter' — “A shot in the dark: the SNES keeps projects history forgot.”",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    },
+    {
+      "game_id": "sega_pete_sampras_tennis",
+      "title": "Pete Sampras Tennis",
+      "platform": "sega",
+      "year": 1994,
+      "gem_score": 59,
+      "confidence": "medium",
+      "popularity_signal": 16.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 81.0,
+      "positive_voices": 0,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Um saque de Codemasters: o tênis de Pete Sampras chega ao Mega Drive em 1994 — “Quatro jogadores na mesma quadra: a Codemasters levou o tênis para a sala de estar.”",
+      "why_play_en": "Codemasters serves up Pete Sampras on the Mega Drive in 1994 — “Four players on the same court: Codemasters brought tennis into the living room.”",
+      "evidence_pt": "curadoria editorial · crítica 84/100",
+      "evidence_en": "editorial curation · press 84/100"
+    },
+    {
+      "game_id": "ngpc_metal_slug_1st_mission",
+      "title": "Metal Slug - 1st Mission",
+      "platform": "ngpc",
+      "year": 1999,
+      "gem_score": 58,
+      "confidence": "medium",
+      "popularity_signal": 26.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 77.0,
+      "positive_voices": 0,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Joia pouco óbvia de NGPC elogiada por trilha marcante.",
+      "why_play_en": "Overlooked NGPC gem praised for great soundtrack.",
+      "evidence_pt": "curadoria editorial",
+      "evidence_en": "editorial curation"
+    },
+    {
+      "game_id": "nes_astyanax",
+      "title": "Astyanax",
+      "platform": "nes",
+      "year": 1990,
+      "gem_score": 57,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 36.9,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "underrated_platformer",
+        "challenging_combat"
+      ],
+      "why_play_pt": "Antes de ser um clássico de ação e plataforma no NES, Astyanax era um jogo de arcade com outra história, e a versão doméstica decidiu seguir um caminho próprio.",
+      "why_play_en": "Before it became an NES action-platformer classic, Astyanax was an arcade game with a different story, and the home version chose its own path.",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "nes_blades_of_steel",
+      "title": "Blades of Steel",
+      "platform": "nes",
+      "year": 1988,
+      "gem_score": 57,
+      "confidence": "medium",
+      "popularity_signal": 4.0,
+      "positive_evidence": 37.4,
+      "obscurity_signal": 99.0,
+      "positive_voices": 2,
+      "qualities": [
+        "challenging_combat",
+        "excellent_coop",
+        "short_but_memorable"
+      ],
+      "why_play_pt": "Blades of Steel: o hóquei de 1988 que trocou socos por penalidades — “Quando dois jogadores trombam três vezes, o gelo vira ringue.”",
+      "why_play_en": "Blades of Steel: the 1988 hockey game that traded punches for penalties — “When two players bump three times, the ice becomes a ring.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "sega_kid_chameleon",
+      "title": "Kid Chameleon",
+      "platform": "sega",
+      "year": 1992,
+      "gem_score": 57,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 35.7,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "cult_classic"
+      ],
+      "why_play_pt": "Máscaras, bandeiras e um herói que vira o que precisar: Kid Chameleon invade o Mega Drive — “Um herói que vira o que a fase exigir, preso dentro de um videogame de realidade virtual.”",
+      "why_play_en": "Overlooked SEGA gem praised for great soundtrack, cult classic.",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "SMS_rambo_iii",
+      "title": "Rambo III",
+      "platform": "SMS",
+      "year": 1989,
+      "gem_score": 57,
+      "confidence": "medium",
+      "popularity_signal": 24.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 73.0,
+      "positive_voices": 0,
+      "qualities": [
+        "challenging_combat"
+      ],
+      "why_play_pt": "Rambo III chega ao Master System com 86% da Mean Machines — “\"Toda a diversão e as travessuras de um matadouro\" — Mean Machines, 1989”",
+      "why_play_en": "Rambo III lands on the Master System with an 86% from Mean Machines — “\"All the fun and frolics of an abattoir\" — Mean Machines, 1989”",
+      "evidence_pt": "curadoria editorial · crítica 86/100",
+      "evidence_en": "editorial curation · press 86/100"
+    },
+    {
+      "game_id": "32x_space_harrier",
+      "title": "Space Harrier",
+      "platform": "32x",
+      "year": 1995,
+      "gem_score": 56,
+      "confidence": "medium",
+      "popularity_signal": 16.0,
+      "positive_evidence": 47.4,
+      "obscurity_signal": 87.0,
+      "positive_voices": 3,
+      "qualities": [],
+      "why_play_pt": "O jato humano de Yu Suzuki tenta voar de novo, agora com o turbo do 32X — “Um jogo que deveria ser simulador militar e virou fantasia por falta de memória.”",
+      "why_play_en": "Yu Suzuki's jet-powered hero takes flight again, now with 32X turbo — “A game meant to be a military sim, turned fantasy for lack of memory.”",
+      "evidence_pt": "3 vozes positivas",
+      "evidence_en": "3 positive voices"
+    },
+    {
+      "game_id": "nes_yo_noid",
+      "title": "Yo! Noid",
+      "platform": "nes",
+      "year": 1990,
+      "gem_score": 56,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 39.1,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "unique_mechanics"
+      ],
+      "why_play_pt": "Joia pouco óbvia de NES elogiada por trilha marcante, mecânicas únicas.",
+      "why_play_en": "The Domino's Noid turned NES ninja: Capcom recycled a Japan-only game and swapped swords for pizza — “A Japanese ninja dressed as a pizza delivery man: the NES never looked so curious.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "snes_axelay",
+      "title": "Axelay",
+      "platform": "snes",
+      "year": 1992,
+      "gem_score": 56,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 39.5,
+      "obscurity_signal": 98.0,
+      "positive_voices": 2,
+      "qualities": [
+        "unusual_hardware_achievement"
+      ],
+      "why_play_pt": "Axelay: o shooter da Konami que fez o Mode 7 do SNES virar espetáculo de nave espacial — “Um shooter espacial da Konami que transformou o Mode 7 em espetáculo.”",
+      "why_play_en": "Axelay: Konami's SNES shooter that turned Mode 7 into a space-fighter spectacle — “A Konami space shooter that turned Mode 7 into a spectacle.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "nes_balloon_fight",
+      "title": "Balloon Fight",
+      "platform": "nes",
+      "year": 1986,
+      "gem_score": 56,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 35.3,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "excellent_coop",
+        "cult_classic"
+      ],
+      "why_play_pt": "Balões, bicos e muito flap: o duelo aéreo que a Nintendo criou olhando para Joust — “Um jogo subestimado, apontado pela comunidade como uma obra-prima.”",
+      "why_play_en": "Balloons, beaks and a whole lot of flapping: Nintendo's aerial duel with a Joust-shaped hook — “An underrated game that the community calls a masterpiece.”",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "nes_dragon_spirit_the_new_legend",
+      "title": "Dragon Spirit - The New Legend",
+      "platform": "nes",
+      "year": 1990,
+      "gem_score": 56,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 37.6,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "excellent_boss_fights",
+        "cult_classic"
+      ],
+      "why_play_pt": "Um dragão que vira lenda: a sequência não oficial que recontou a arcade de 1987 no NES — “Morra cedo e você vira o Dragão Dourado.”",
+      "why_play_en": "A dragon that becomes a legend: the pseudo-sequel that remixed the 1987 arcade hit on the NES — “Die early and you become the Golden Dragon.”",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "nes_frankenstein_the_monster_returns",
+      "title": "Frankenstein - The Monster Returns",
+      "platform": "nes",
+      "year": 1991,
+      "gem_score": 56,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 30.7,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat",
+        "strong_atmosphere"
+      ],
+      "why_play_pt": "O monstro de Frankenstein volta ao NES com pancada, plataforma e um chefe final que dá trabalho — “Um banger gótico de NES, com monstros clássicos e um chefe final que cobra caro.”",
+      "why_play_en": "Overlooked NES gem praised for great soundtrack, challenging combat, strong atmosphere.",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    },
+    {
+      "game_id": "nes_solstice_the_quest_for_the_staff_of_demnos",
+      "title": "Solstice - The Quest for the Staff of Demnos",
+      "platform": "nes",
+      "year": 1990,
+      "gem_score": 56,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 35.3,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "innovative_level_design",
+        "cult_classic"
+      ],
+      "why_play_pt": "Um quebra-cabeça de 250 salas escondido numa fortaleza do NES — “250 salas, seis pedaços de cajado e um barão que não pode ser subestimado.”",
+      "why_play_en": "A 250-room puzzle maze hidden inside an NES fortress — “250 rooms, six staff fragments, and a baron you should never underestimate.”",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "32x_virtua_racing_deluxe",
+      "title": "Virtua Racing Deluxe",
+      "platform": "32x",
+      "year": 1994,
+      "gem_score": 56,
+      "confidence": "medium",
+      "popularity_signal": 4.0,
+      "positive_evidence": 34.9,
+      "obscurity_signal": 99.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat",
+        "unusual_hardware_achievement"
+      ],
+      "why_play_pt": "Virtua Racing Deluxe: o arcade poligonal da Sega ganha turbo no 32X — “Um teste de laboratório que virou revolução poligonal.”",
+      "why_play_en": "Virtua Racing Deluxe: Sega's polygon arcade hit gets a 32X turbo boost — “A lab experiment that became a polygon revolution.”",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    },
+    {
+      "game_id": "SMS_speedball",
+      "title": "Speedball",
+      "platform": "SMS",
+      "year": 1988,
+      "gem_score": 56,
+      "confidence": "medium",
+      "popularity_signal": 26.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 71.0,
+      "positive_voices": 0,
+      "qualities": [
+        "challenging_combat"
+      ],
+      "why_play_pt": "Joia pouco óbvia de SMS elogiada por combate desafiador.",
+      "why_play_en": "Electrified balls, bouncing domes and sporting violence: the Bitmap Brothers' cyberpunk football arrives on the Master System",
+      "evidence_pt": "curadoria editorial · crítica 90/100",
+      "evidence_en": "editorial curation · press 90/100"
+    },
+    {
+      "game_id": "nes_darkwing_duck",
+      "title": "Darkwing Duck",
+      "platform": "nes",
+      "year": 1992,
+      "gem_score": 55,
+      "confidence": "medium",
+      "popularity_signal": 4.0,
+      "positive_evidence": 37.4,
+      "obscurity_signal": 99.0,
+      "positive_voices": 2,
+      "qualities": [
+        "unique_mechanics"
+      ],
+      "why_play_pt": "Quando um pato vigilante de Disney encontrou a dificuldade da Capcom — “Um pato vigilante, uma licença da Disney e a exigência da Capcom.”",
+      "why_play_en": "When a Disney vigilante duck met Capcom's notorious difficulty — “A vigilante duck, a Disney license, and Capcom's notorious difficulty.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "sega_shining_force",
+      "title": "Shining Force",
+      "platform": "sega",
+      "year": 1993,
+      "gem_score": 54,
+      "confidence": "medium",
+      "popularity_signal": 12.0,
+      "positive_evidence": 34.7,
+      "obscurity_signal": 91.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Shining Force: o RPG tático que ensinou o Mega Drive a pensar em grade — “Um RPG tático de fantasia com toques de ficção científica, no Mega Drive.”",
+      "why_play_en": "Shining Force: the tactical RPG that taught the Mega Drive to think in grids — “A fantasy tactical RPG with touches of science fiction, on the Mega Drive.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "gba_airforce_delta_storm",
+      "title": "AirForce Delta Storm",
+      "platform": "gba",
+      "year": 2002,
+      "gem_score": 54,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 35.3,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "cult_classic"
+      ],
+      "why_play_pt": "Joia pouco óbvia de GBA elogiada por clássico cult.",
+      "why_play_en": "Overlooked GBA gem praised for cult classic.",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "gb_battle_arena_toshinden",
+      "title": "Battle Arena Toshinden",
+      "platform": "gb",
+      "year": 1996,
+      "gem_score": 54,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 35.3,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "cult_classic"
+      ],
+      "why_play_pt": "Quando o ringue 3D de PlayStation virou sprite de Game Boy — “Um lutador tridimensional comprimido em sprites super-deformed para caber na tela de um Game Boy.”",
+      "why_play_en": "When PlayStation's 3D arena became a Game Boy sprite — “A three-dimensional brawler compressed into super-deformed sprites to fit a Game Boy screen.”",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "snes_illusion_of_gaia",
+      "title": "Illusion of Gaia",
+      "platform": "snes",
+      "year": 1994,
+      "gem_score": 54,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 35.3,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "cult_classic"
+      ],
+      "why_play_pt": "Ele nunca ganha XP, nunca compra espada e ainda assim virou cult: Illusion of Gaia — “Sem XP, sem loja e sem equipamento: só um garoto, uma flauta e o mundo inteiro para salvar.”",
+      "why_play_en": "No XP, no shops, no gear — and it still became a cult favorite: Illusion of Gaia — “No XP, no shop, no gear: just a boy, a flute, and the whole world to save.”",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "snes_lufia_ii_rise_of_the_sinistrals",
+      "title": "Lufia II - Rise of the Sinistrals",
+      "platform": "snes",
+      "year": 1996,
+      "gem_score": 54,
+      "confidence": "medium",
+      "popularity_signal": 12.0,
+      "positive_evidence": 35.3,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "cult_classic"
+      ],
+      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante, clássico cult.",
+      "why_play_en": "Overlooked SNES gem praised for great soundtrack, cult classic.",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "gb_tom_clancy_s_rainbow_six",
+      "title": "Tom Clancy's Rainbow Six",
+      "platform": "gb",
+      "year": 1998,
+      "gem_score": 54,
+      "confidence": "medium",
+      "popularity_signal": 4.0,
+      "positive_evidence": 35.3,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "cult_classic"
+      ],
+      "why_play_pt": "Tom Clancy's Rainbow Six no Game Boy Color: planejamento tático de bolso em 1998 — “Antes de atirar, é preciso planejar: a Rainbow entra em ação só depois do briefing.”",
+      "why_play_en": "Tom Clancy's Rainbow Six on the Game Boy Color: pocket tactical planning from 1998 — “Before you shoot, you plan: Rainbow only moves after the briefing.”",
+      "evidence_pt": "1 voz positiva · citado como pérola",
+      "evidence_en": "1 positive voice · nominated as gem"
+    },
+    {
+      "game_id": "sega_super_hang_on",
+      "title": "Super Hang-On",
+      "platform": "sega",
+      "year": 1989,
+      "gem_score": 53,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 33.5,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "280 km/h e um botão de turbo: a Sega leva o fliperama de moto para dentro do Mega Drive — “Segurar o turbo acima de 280 km/h ainda entrega pura adrenalina arcade da Sega.”",
+      "why_play_en": "280 km/h and a turbo button: Sega brings the arcade bike racer home to the Mega Drive — “Holding the turbo button above 280 km/h still captures pure late-1980s Sega arcade adrenaline.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "ngpc_snk_vs_capcom_the_match_of_the_millennium",
+      "title": "SNK vs. Capcom - The Match of the Millennium",
+      "platform": "ngpc",
+      "year": 1999,
+      "gem_score": 53,
+      "confidence": "medium",
+      "popularity_signal": 38.0,
+      "positive_evidence": 52.0,
+      "obscurity_signal": 59.0,
+      "positive_voices": 0,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Joia pouco óbvia de NGPC elogiada por trilha marcante.",
+      "why_play_en": "SNK vs. Capcom: The Match of the Millennium is a 1999 crossover fighting game developed and published by SNK for the Neo Geo Pocket Color in 1999.",
+      "evidence_pt": "curadoria editorial · crítica 88/100",
+      "evidence_en": "editorial curation · press 88/100"
+    },
+    {
+      "game_id": "nes_stinger",
+      "title": "Stinger",
+      "platform": "nes",
+      "year": 1987,
+      "gem_score": 52,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 31.4,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "strong_atmosphere"
+      ],
+      "why_play_pt": "Joia pouco óbvia de NES elogiada por atmosfera envolvente.",
+      "why_play_en": "Before it became 'Stinger' in the US, TwinBee was already a sequel built for three players — “A TwinBee born on disk, grown on cartridge, still guarding the mystery of its own name.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "gba_bionicle_heroes",
+      "title": "Bionicle Heroes",
+      "platform": "gba",
+      "year": 2006,
+      "gem_score": 52,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 32.0,
+      "obscurity_signal": 98.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante.",
+      "why_play_en": "A Bionicle shooter that became a Game Boy Advance run 'n' gun — “On the Game Boy Advance screen, the Toa Inika stopped being third-person shooters and became a fast-paced run 'n' gun.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "gb_mystic_quest",
+      "title": "Mystic Quest",
+      "platform": "gb",
+      "year": 1993,
+      "gem_score": 52,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 32.6,
+      "obscurity_signal": 98.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Joia pouco óbvia de GB elogiada por trilha marcante.",
+      "why_play_en": "A pocket RPG born as a spin-off that became the first Final Fantasy to reach Europe — “Simplified on purpose, Mystic Quest was the doorway Final Fantasy opened to Europe.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "gb_shantae",
+      "title": "Shantae",
+      "platform": "gb",
+      "year": 2002,
+      "gem_score": 52,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 32.1,
+      "obscurity_signal": 98.0,
+      "positive_voices": 2,
+      "qualities": [
+        "innovative_level_design",
+        "cult_classic"
+      ],
+      "why_play_pt": "A meio-gênio que chegou tarde demais à festa do Game Boy Color — “Bom demais para o momento em que nasceu.”",
+      "why_play_en": "The half-genie who showed up late to the Game Boy Color party — “Too good for the moment it was born into.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "SMS_kenseiden",
+      "title": "Kenseiden",
+      "platform": "SMS",
+      "year": 1988,
+      "gem_score": 52,
+      "confidence": "medium",
+      "popularity_signal": 15.0,
+      "positive_evidence": 38.7,
+      "obscurity_signal": 82.0,
+      "positive_voices": 2,
+      "qualities": [
+        "strong_atmosphere",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Um samurai com sangue de dragão e uma espada que vale uma nação — “Um samurai, cinco pergaminhos e uma espada: o Master System em tom sombrio.”",
+      "why_play_en": "A dragon-blooded samurai and a sword worth a nation — “One samurai, five scrolls and a sword: the Master System in a darker key.”",
+      "evidence_pt": "2 vozes positivas · crítica 82/100",
+      "evidence_en": "2 positive voices · press 82/100"
+    },
+    {
+      "game_id": "snes_lagoon",
+      "title": "Lagoon",
+      "platform": "snes",
+      "year": 1991,
+      "gem_score": 51,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 29.6,
+      "obscurity_signal": 98.0,
+      "positive_voices": 3,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante.",
+      "why_play_en": "Overlooked SNES gem praised for great soundtrack.",
+      "evidence_pt": "3 vozes positivas",
+      "evidence_en": "3 positive voices"
+    },
+    {
+      "game_id": "nes_friday_the_13th",
+      "title": "Friday the 13th",
+      "platform": "nes",
+      "year": 1989,
+      "gem_score": 51,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 29.5,
+      "obscurity_signal": 100.0,
+      "positive_voices": 2,
+      "qualities": [
+        "challenging_combat"
+      ],
+      "why_play_pt": "Sexta-feira 13 no NES: acampamento, machado e pânico sem trégua — “No NES de 1989, o acampamento nunca esteve tão perto da sala de estar.”",
+      "why_play_en": "Friday the 13th on the NES: camp, machete and relentless dread — “On the 1989 NES, the camp had never been so close to the living room.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "gb_heiankyo_alien",
+      "title": "Heiankyo Alien",
+      "platform": "gb",
+      "year": 1990,
+      "gem_score": 51,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 29.5,
+      "obscurity_signal": 98.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Um labirinto de 1979 que ganhou vida nova no Game Boy — “Antes de Pac-Man, já havia um labirinto japonês ensinando a fugir.”",
+      "why_play_en": "A 1979 maze game that found new life on the Game Boy — “Before Pac-Man, a Japanese maze was already teaching players how to run.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "gb_spot_the_video_game",
+      "title": "Spot - The Video Game",
+      "platform": "gb",
+      "year": 1990,
+      "gem_score": 51,
+      "confidence": "medium",
+      "popularity_signal": 8.0,
+      "positive_evidence": 33.7,
+      "obscurity_signal": 90.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Um jogo de tabuleiro com um refrigerante como protagonista — “Um tabuleiro de sete por sete com um refrigerante como peça em movimento.”",
+      "why_play_en": "A board game starring a soft drink mascot — “A seven-by-seven board with a soda as the moving piece.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "sega_mega_turrican",
+      "title": "Mega Turrican",
+      "platform": "sega",
+      "year": 1994,
+      "gem_score": 51,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 29.2,
+      "obscurity_signal": 100.0,
+      "positive_voices": 1,
+      "qualities": [
+        "challenging_combat"
+      ],
+      "why_play_pt": "O Turrican que nasceu para o Mega Drive e ficou quase um ano sem editora — “Um Turrican pensado para o Mega Drive que viu seu porte chegar primeiro às lojas.”",
+      "why_play_en": "The Turrican built for the Mega Drive that waited months for a publisher — “A Turrican built for the Mega Drive that watched its own port hit shelves first.”",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    },
+    {
+      "game_id": "gb_atomic_punk",
+      "title": "Atomic Punk",
+      "platform": "gb",
+      "year": 1991,
+      "gem_score": 51,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 29.4,
+      "obscurity_signal": 98.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Atomic Punk: o Bomberman que trocou a grade clássica por um labirinto de oito fases — “Três jogos em um cartucho portátil: campanha, relíquia do NES e duelo via cabo.”",
+      "why_play_en": "Atomic Punk: the Bomberman that traded the classic grid for an eight-level maze — “Three games in one portable cartridge: a campaign, an NES relic, and a link-cable duel.”",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    },
+    {
+      "game_id": "SMS_zillion",
+      "title": "Zillion",
+      "platform": "SMS",
+      "year": 0,
+      "gem_score": 50,
+      "confidence": "medium",
+      "popularity_signal": 4.0,
+      "positive_evidence": 28.4,
+      "obscurity_signal": 99.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack",
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "A pistola do anime que virou a Light Phaser: Zillion e a invasão da base Norsa — “A pistola do anime virou a Light Phaser do Master System.”",
+      "why_play_en": "The anime gun that became the Light Phaser: Zillion and the raid on the Norsa base — “The anime's gun became the Master System's Light Phaser.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "snes_plok",
+      "title": "Plok",
+      "platform": "snes",
+      "year": 1993,
+      "gem_score": 50,
+      "confidence": "medium",
+      "popularity_signal": 0.0,
+      "positive_evidence": 29.1,
+      "obscurity_signal": 98.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "Joia pouco óbvia de SNES elogiada por trilha marcante.",
+      "why_play_en": "Overlooked SNES gem praised for great soundtrack.",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "nes_baseball",
+      "title": "Baseball",
+      "platform": "nes",
+      "year": 1983,
+      "gem_score": 50,
+      "confidence": "medium",
+      "popularity_signal": 8.0,
+      "positive_evidence": 29.8,
+      "obscurity_signal": 95.0,
+      "positive_voices": 2,
+      "qualities": [
+        "excellent_coop",
+        "compelling_story"
+      ],
+      "why_play_pt": "Baseball, o taco e a bola do NES chegam aos Estados Unidos — “Um taco, uma bola e um console que ainda estava aprendendo a jogar em equipe.”",
+      "why_play_en": "Baseball arrives on the NES in the United States — “A bat, a ball, and a console still learning to play as a team.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "nes_ducktales",
+      "title": "DuckTales",
+      "platform": "nes",
+      "year": 1989,
+      "gem_score": 50,
+      "confidence": "medium",
+      "popularity_signal": 12.0,
+      "positive_evidence": 30.5,
+      "obscurity_signal": 91.0,
+      "positive_voices": 2,
+      "qualities": [
+        "great_soundtrack"
+      ],
+      "why_play_pt": "O dia em que a equipe de Mega Man largou os robôs e foi caçar tesouros com o Tio Patinhas — “O licenciado que a equipe de Mega Man transformou em clássico do NES.”",
+      "why_play_en": "The Day the Mega Man Crew Traded Robots for Scrooge McDuck's Treasure Hunt — “The licensed game the Mega Man crew turned into an NES classic.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "gg_vampire_master_of_darkness",
+      "title": "Vampire - Master of Darkness",
+      "platform": "gg",
+      "year": 1993,
+      "gem_score": 50,
+      "confidence": "medium",
+      "popularity_signal": 6.0,
+      "positive_evidence": 32.0,
+      "obscurity_signal": 91.0,
+      "positive_voices": 1,
+      "qualities": [
+        "strong_atmosphere"
+      ],
+      "why_play_pt": "Um psicólogo de bengala e pistola contra Jack, o Estripador e Drácula — “Quando Drácula já está morto, quem derrama o sangue? Jack, o Estripador.”",
+      "why_play_en": "A cane-wielding psychologist takes on Jack the Ripper and Dracula — “When Dracula is already dead, who is spilling the blood? Jack the Ripper.”",
+      "evidence_pt": "1 voz positiva · crítica 80/100",
+      "evidence_en": "1 positive voice · press 80/100"
+    },
+    {
+      "game_id": "gba_medabots_metabee",
+      "title": "Medabots - Metabee",
+      "platform": "gba",
+      "year": 2003,
+      "gem_score": 49,
+      "confidence": "medium",
+      "popularity_signal": 4.0,
+      "positive_evidence": 28.4,
+      "obscurity_signal": 94.0,
+      "positive_voices": 2,
+      "qualities": [
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Um remake de Game Boy Color que atravessou o Pacífico: Metabee chega ao Ocidente — “Apenas três jogos da série Medabots saíram do Japão, e este é um deles.”",
+      "why_play_en": "A Game Boy Color remake that crossed the Pacific: Metabee arrives in the West — “Only three Medabots games ever left Japan, and this is one of them.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "gba_piglet_s_big_game",
+      "title": "Piglet's Big Game",
+      "platform": "gba",
+      "year": 2003,
+      "gem_score": 49,
+      "confidence": "medium",
+      "popularity_signal": 6.0,
+      "positive_evidence": 31.9,
+      "obscurity_signal": 86.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "strong_atmosphere"
+      ],
+      "why_play_pt": "Joia pouco óbvia de GBA elogiada por trilha marcante, atmosfera envolvente.",
+      "why_play_en": "Overlooked GBA gem praised for great soundtrack, strong atmosphere.",
+      "evidence_pt": "1 voz positiva · crítica 70/100",
+      "evidence_en": "1 positive voice · press 70/100"
+    },
+    {
+      "game_id": "SMS_alien_3",
+      "title": "Alien 3",
+      "platform": "SMS",
+      "year": 1992,
+      "gem_score": 49,
+      "confidence": "medium",
+      "popularity_signal": 20.0,
+      "positive_evidence": 28.7,
+      "obscurity_signal": 83.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "challenging_combat",
+        "strong_atmosphere"
+      ],
+      "why_play_pt": "Ripley, um rifle de pulso e um relógio contra os xenomorfos no 8 bits da Sega — “Rifle de pulso, lança-chamas e um relógio implacável.”",
+      "why_play_en": "Ripley, a pulse rifle and a ticking clock against the xenomorphs on Sega's 8-bit — “A pulse rifle, a flamethrower and a relentless clock.”",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    },
+    {
+      "game_id": "nes_strider",
+      "title": "Strider",
+      "platform": "nes",
+      "year": 1989,
+      "gem_score": 48,
+      "confidence": "medium",
+      "popularity_signal": 16.0,
+      "positive_evidence": 28.8,
+      "obscurity_signal": 87.0,
+      "positive_voices": 2,
+      "qualities": [
+        "unique_mechanics"
+      ],
+      "why_play_pt": "Strider: o ninja futurista que chegou ao NES com a grife da Capcom — “Hiryu corta, salta e escala em direção ao coração de um regime tirânico.”",
+      "why_play_en": "Strider: the futuristic ninja who reached the NES under Capcom's banner — “Hiryu slashes, leaps and climbs toward the heart of a tyrannical regime.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "gb_pinball_revenge_of_the_gator",
+      "title": "Pinball - Revenge of the 'Gator",
+      "platform": "gb",
+      "year": 0,
+      "gem_score": 48,
+      "confidence": "medium",
+      "popularity_signal": 12.0,
+      "positive_evidence": 33.0,
+      "obscurity_signal": 86.0,
+      "positive_voices": 2,
+      "qualities": [],
+      "why_play_pt": "Uma mesa de pinball na palma da mão: o primeiro pinball simulado do Game Boy — “Sessenta e seis crocodilos e uma bola de aço: o pinball chegou ao Game Boy pela mão da HAL.”",
+      "why_play_en": "A pinball table in your palm: the Game Boy's first simulated pinball — “Sixty-six crocodiles and a steel ball: pinball came to the Game Boy through HAL's hands.”",
+      "evidence_pt": "2 vozes positivas",
+      "evidence_en": "2 positive voices"
+    },
+    {
+      "game_id": "nes_punch_out",
+      "title": "Punch-Out!!",
+      "platform": "nes",
+      "year": 1990,
+      "gem_score": 48,
+      "confidence": "medium",
+      "popularity_signal": 15.0,
+      "positive_evidence": 29.2,
+      "obscurity_signal": 88.0,
+      "positive_voices": 1,
+      "qualities": [
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Dois monitores, um boxeador verde e a escola do 'leia o olhar do adversário' — “O jogador precisa prever o que o oponente vai fazer e reagir a tempo.”",
+      "why_play_en": "Two screens, a green-haired boxer, and the art of reading your opponent's eyes — “The player must ultimately predict what moves the opponent will make and react appropriately.”",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    },
+    {
+      "game_id": "32x_virtua_fighter",
+      "title": "Virtua Fighter",
+      "platform": "32x",
+      "year": 1995,
+      "gem_score": 47,
+      "confidence": "medium",
+      "popularity_signal": 19.0,
+      "positive_evidence": 29.2,
+      "obscurity_signal": 84.0,
+      "positive_voices": 1,
+      "qualities": [
+        "great_soundtrack",
+        "unique_mechanics"
+      ],
+      "why_play_pt": "O primeiro lutador totalmente poligonal dos arcades tenta caber no 32X — “Cem palavras num grão de arroz: a AM2 inventou a luta 3D à mão.”",
+      "why_play_en": "The first fully polygonal arcade fighter tries to squeeze into the 32X — “A hundred words on a grain of rice: AM2 hand-crafted 3D fighting.”",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    },
+    {
+      "game_id": "SMS_ghost_house",
+      "title": "Ghost House",
+      "platform": "SMS",
+      "year": 1986,
+      "gem_score": 44,
+      "confidence": "medium",
+      "popularity_signal": 18.0,
+      "positive_evidence": 23.3,
+      "obscurity_signal": 85.0,
+      "positive_voices": 1,
+      "qualities": [
+        "brazilian_nostalgia"
+      ],
+      "why_play_pt": "Clássico gótico de 1986 do Master System — lançado originalmente no formato Sega Card — onde Mick enfrenta cinco Dráculas dentro de uma mansão cheia de armadilhas.",
+      "why_play_en": "Sega's 1986 gothic haunted-mansion maze—originally released on a credit-card-sized Sega Card—pit players against five awakened Draculas inside a trap-filled manor.",
+      "evidence_pt": "1 voz positiva",
+      "evidence_en": "1 positive voice"
+    }
+  ]
+}

@@ -1,232 +1,263 @@
 <div align="center">
 
-<img src="docs/screenshots/00_boot_splash.png" alt="Curator OS Atomic R36HD+ Boot Splash" width="520" />
+<img src="docs/screenshots/00_boot_splash.png" alt="Curator OS Boot Splash" width="520" />
 
-# Curator OS v6.0 & R36HD Studio
+# Curator OS v6.1 & R36HD Studio
 
-**"O Curator OS deve fazer você se apaixonar por um jogo antes mesmo de apertar Play."**
+### *"Curator OS should make you fall in love with a game before you even press Play."*
 
-**A warm, controller-first gaming console OS, connected interactive museum, creator & studio hall, community voices magazine, and `<0.3 ms` semantic search engine — engineered from scratch in C99 for MIPS32r2 retro handhelds (`640×480` RGB565, 100% offline SD) with 6,120 bilingual (`PT-BR` + `EN`) dossiers, 14,339 local game relationships, 720 community & behind-the-scenes stories, 76 official `.r565` studio logos & creator portraits, deep `picoarch` integration, 6 updated MIPS32 cores, and direct USB-C live mirroring/OTA from macOS.**
+**An offline-first, controller-first retro gaming console OS, community-driven Hidden Gems Discovery Engine, and interactive gaming history museum — written from scratch in C99 for `640×480` RGB565 MIPS32r2 handhelds (`169 MB` RAM, zero Wi-Fi required) with full English and Brazilian Portuguese (`PT-BR`) support, a first-run language picker, 6,120 bilingual game dossiers, 19,211 verified screenshots (`99.57%` coverage), 4,747 structured community insights, 96 studios & creators, `<0.3 ms` offline semantic search, deep `picoarch` emulation integration, and direct USB-C live mirroring/OTA from macOS.**
 
-![Version](https://img.shields.io/badge/Curator%20OS-v6.0-0b6b62?style=flat-square)
-![Catalog](https://img.shields.io/badge/Catalog-6%2C120%20Bilingual%20Dossiers%20(PT%2BEN)-246343?style=flat-square)
-![Platform](https://img.shields.io/badge/Hardware-HiChip%20HC16xx%20MIPS32r2-6366f1?style=flat-square)
-![Graph](https://img.shields.io/badge/Knowledge%20Graph-96%20Entities%20%2B%2014%2C339%20Links-8a3d00?style=flat-square)
-![Voices](https://img.shields.io/badge/Voz%20do%20Sof%C3%A1-720%20Bilingual%20Stories%20(4%20Tabs)-b3263e?style=flat-square)
-![USB Live](https://img.shields.io/badge/USB--C%20Live-480Mbps%20Mirror%20%2B%20OTA%20%2B%20Remote-192332?style=flat-square)
+![Version](https://img.shields.io/badge/Curator%20OS-v6.1-0b6b62?style=flat-square)
+![Catalog](https://img.shields.io/badge/Catalog-6%2C120%20Bilingual%20Dossiers%20(EN%2BPT--BR)-246343?style=flat-square)
+![Discovery](https://img.shields.io/badge/Discovery%20Engine-76%20Hidden%20Gems%20%2B%2063%20Brazil%20Shelf-8a3d00?style=flat-square)
+![Gallery](https://img.shields.io/badge/Screenshots-19%2C211%20Verified%20(99.57%25)-1e40af?style=flat-square)
+![Hardware](https://img.shields.io/badge/Hardware-HiChip%20HC16xx%20MIPS32r2%20640x480-6366f1?style=flat-square)
+![Compliance](https://img.shields.io/badge/Distribution-Zero%20ROMs%20%C2%B7%20Zero%20BIOS%20%C2%B7%20SHA--256-192332?style=flat-square)
 
 </div>
 
 ---
 
-> **Curator OS v6.0** transforms an inexpensive HiChip HC16xx MIPS32r2 handheld (`169 MB` RAM, no Wi-Fi, `640×480`) into a tactile, fast, deeply connected gaming console and interactive museum — running at a rock-solid **60 FPS (`0.87–1.78 ms` avg frame time on real hardware)** with **`0` runtime PNG fallbacks** and **`~2.3–3.5 MiB` tracked frontend memory** across **6,120 games**.
+## Why Curator OS Exists
+
+Most retro handhelds hand you an alphabetical list of 6,000 filenames and leave you staring at the same five games you already know.
+
+**Curator OS** turns an inexpensive, offline `640×480` handheld into a curated console and living museum. It does not just tell you a game is "good" — it explains **why real players loved it**, what makes it unusual, where it belongs in gaming history, who built it, and which overlooked treasure in your own library you should try next.
 
 ---
 
 ## Visual Tour (`640×480` Native RGB565 Captures)
 
-Every image below is captured **1:1 at native `640×480` RGB565** directly from the compiled C99 frontend — zero desktop mockups.
+Every screenshot below is captured **1:1 at native `640×480` RGB565** directly from the compiled C99 frontend — zero desktop mockups.
 
-### v6.0 Connected Knowledge Experience — Studios, Creators, Brazil Memories & Voices
-| Game Details with Clickable `Estúdio: TecToy >` Chip & Real X Badge | TecToy Studio Hall (`Fundado em 1987` · 26 Playable SD Games) | Yuzo Koshiro Creator Dossier (`.r565` Portrait + Playable SD Catalog) |
-| :---: | :---: | :---: |
-| ![v6 Monica TecToy](docs/screenshots/v6_01_monica_tectoy_sobre.png) | ![v6 TecToy Detail](docs/screenshots/v6_02_tectoy_studio_detail.png) | ![v6 Yuzo Koshiro](docs/screenshots/v6_03_yuzo_koshiro_creator.png) |
+### v6.1 First-Run Language Picker & Community-Driven Discovery Engine
 
-| Studios & Publishers Hall (48 Studios · Official `.r565` Logos) | Creators Hall (48 Creators · Official `.r565` Portraits) | Bilingual X Community Opinions (`X · Original: EN` in PT-BR) |
+| First-Run Language Picker (`English` / `Português (Brasil)`) | Hidden Gems Radar (`EN · Night Mode` — *"Why Should I Play This?"*) | Hidden Gems Radar (`PT-BR · Day Mode` — Quality Filter) |
 | :---: | :---: | :---: |
-| ![v6 Studios Hall](docs/screenshots/v6_04_entities_studios_night.png) | ![v6 Creators Hall](docs/screenshots/v6_05_entities_creators_night.png) | ![v6 Aladdin Opinions](docs/screenshots/v6_09_aladdin_opinioes_x.png) |
+| ![First-Run Language Picker](docs/screenshots/v61_00_first_run_language.png) | ![Hidden Gems Radar EN](docs/screenshots/v61_01_radar_en.png) | ![Hidden Gems Radar PT Day](docs/screenshots/v61_02_radar_pt_day.png) |
 
-| Voz do Sofá — Pérolas (`180` Cards · `SEL` Shuffle) | Voz do Sofá — Humor & Debates (`180` Cards) | Voz do Sofá — Brazil Memories (`180` Cards · Day Mode EN) |
+| Why People Love It — Quality Chips & Community Perspective (`About`) | Why People Love It — Quality Synthesis + Attributed Reviews (`Opinions`) | If You Love This, Try... (`Documented` vs. `Algorithmic Match`) |
 | :---: | :---: | :---: |
-| ![v6 Voices Perolas](docs/screenshots/v6_06_voices_perolas_pt.png) | ![v6 Voices Humor](docs/screenshots/v6_07_voices_humor_pt.png) | ![v6 Voices Brazil Day EN](docs/screenshots/v6_08_voices_brazil_day_en.png) |
+| ![Why People Love It About](docs/screenshots/v61_03_why_love_it_about_en.png) | ![Why People Love It Opinions](docs/screenshots/v61_04_why_love_it_opinions_en.png) | ![If You Love This Try](docs/screenshots/v61_05_if_you_love_this_en.png) |
 
-### v5.6 Console Identity Overhaul — PLAY / DISCOVER / LEARN
-| Cinematic Full-Bleed Home Hero & Frameless 4-Box Shelves | Day Mode (English) — Warm Reading Room | High Contrast + Large Text Accessibility Reflow |
+| The Brazilian Memory Shelf (`PT-BR · TecToy & Rental Era`) | The Brazilian Memory Shelf (`EN · Day Mode · Verified BR History`) | Surprise Me — Hidden Gem Edition (Blind Quality Clues Before Reveal) |
 | :---: | :---: | :---: |
-| ![v5.6 Home Night](docs/screenshots/v56_01_home_hero_night.png) | ![v5.6 Home Day EN](docs/screenshots/v56_02_home_hero_day_en.png) | ![v5.6 Home HC Large](docs/screenshots/v56_03_home_hc_large.png) |
+| ![Brazilian Memory Shelf PT](docs/screenshots/v61_06_brazil_shelf_pt.png) | ![Brazilian Memory Shelf EN Day](docs/screenshots/v61_07_brazil_shelf_en_day.png) | ![Mystery Cartridge Blind](docs/screenshots/v61_08_mystery_gem_blind_en.png) |
 
-| Editorial History Reader (Left Heading Bars · Zero Boxes) | Source-Aware `ReviewExcerpt` Cards | Magazine Masthead Exhibition Reader |
-| :---: | :---: | :---: |
-| ![v5.6 Details History Day](docs/screenshots/v56_04_details_history_day.png) | ![v5.6 Details Opinions Night](docs/screenshots/v56_05_details_opinions_night.png) | ![v5.6 Exhibit Magazine Day](docs/screenshots/v56_06_exhibit_magazine_day.png) |
+### Connected Museum — Studios, Creators, Couch Voices & Reading Room
 
-### v5.5 Hardware & Emulation Highlights *(Physical R36HD USB-C Captures)*
-| Home + "Jogados recentemente" (`• USB LIVE`) | Polished SNES Browser (`◆ OBRA-PRIMA`) | 4×2 Cover Grid Mode (`SELECT` Toggle) |
+| Game Details with Clickable `Studio: TecToy >` Chip | TecToy Studio Dossier (`Founded 1987` · Playable SD Games) | Yuzo Koshiro Creator Dossier (`.r565` Portrait + Playable Games) |
 | :---: | :---: | :---: |
-| ![Home Recent R36HD](docs/screenshots/v55_01_home_recent_usb.png) | ![SNES Polished List](docs/screenshots/v55_02_snes_polished_list.png) | ![GB Cover Grid](docs/screenshots/v55_03_gb_cover_grid.png) |
+| ![Monica TecToy](docs/screenshots/v6_01_monica_tectoy_sobre.png) | ![TecToy Detail](docs/screenshots/v6_02_tectoy_studio_detail.png) | ![Yuzo Koshiro](docs/screenshots/v6_03_yuzo_koshiro_creator.png) |
 
-| Deep `picoarch` Settings, Filters & Single-Finger Hotkeys | Per-Game Save States & Core Overrides (`Mais`) | `CSX1` Semantic Search (`<0.3 ms` · Slashed `0`) |
+| Studios & Publishers Hall (`48` Studios · Official `.r565` Logos) | Creators Hall (`48` Creators · Official `.r565` Portraits) | Voz do Sofá — Community Voices (`720` Cards · `4` Tabs) |
 | :---: | :---: | :---: |
-| ![Emulation Settings Modal](docs/screenshots/v55_04_emu_settings_modal.png) | ![Details More Overrides](docs/screenshots/v55_05_details_more_overrides.png) | ![Semantic Search Mario](docs/screenshots/v55_06_search_semantic_mario.png) |
+| ![Studios Hall](docs/screenshots/v6_04_entities_studios_night.png) | ![Creators Hall](docs/screenshots/v6_05_entities_creators_night.png) | ![Voz do Sofa](docs/screenshots/v6_06_voices_perolas_pt.png) |
 
-| Franchise Evolution Picker (96 Series) | Super Mario Evolution (`1990 → 1991`) | Animated Discover Series Showcases (22 Scenes) |
+| Home Hero (Night Mode) | Home Hero (Day Mode · English) | High-Contrast + Large Text Accessibility Reflow |
 | :---: | :---: | :---: |
-| ![Franchise Evolution Picker](docs/screenshots/v55_07_timeline_evo_picker.png) | ![Mario Evolution Timeline](docs/screenshots/v55_08_timeline_mario_evo.png) | ![Discover Castlevania](docs/screenshots/v5_09_discover_castlevania.png) |
+| ![Home Night](docs/screenshots/v56_01_home_hero_night.png) | ![Home Day EN](docs/screenshots/v56_02_home_hero_day_en.png) | ![Home HC Large](docs/screenshots/v56_03_home_hc_large.png) |
+
+| Deep `picoarch` Settings & Hotkeys *(Physical R36HD Capture)* | `<0.3 ms` `CSX1` Semantic Search *(Physical R36HD Capture)* | Franchise Evolution Timeline *(Physical R36HD Capture)* |
+| :---: | :---: | :---: |
+| ![Emulation Settings](docs/screenshots/v55_04_emu_settings_modal.png) | ![Semantic Search](docs/screenshots/v55_06_search_semantic_mario.png) | ![Mario Evolution](docs/screenshots/v55_08_timeline_mario_evo.png) |
 
 ---
 
-## Complete Feature Inventory (Curator OS v6.0)
+## Feature Status Matrix (Implemented vs. Experimental vs. Planned)
 
-### 1. Connected Knowledge Base & Interactive Museum (NEW in v6.0)
-- **6,120 Bilingual Game Dossiers (`PT-BR` + `EN`, 100% Catalog Coverage):** Stored cleanly in open JSON ([`curator-data/deep_dossiers.json`](curator-data/deep_dossiers.json)) and compiled into the lazy-loaded on-demand binary store (`curator_store.cdb3`). Covers historical narrative (`99.7%`), editorial hooks (`99%+`), development history (`98.1%`), gameplay analysis (`97.3%`), legacy (`98.3%`), world & Brazil cultural context (`57.3%`), audio/OST highlights (`51.7%`), platform version comparisons (`50.8%`), and curated trivia (`35.6%`) — with **zero CJK/emoji font-tofu leaks** and strict source provenance.
-- **Voz do Sofá & Bastidores (`SCR_VOICES`, [`curator-os/curator_v6_hub.h`](curator-os/curator_v6_hub.h), `v6_voices.bin`):** **720 bilingual (`PT-BR` + `EN`) stories** across 4 controller-navigable tabs (`L1/R1`):
-  - **Pérolas / Gems (`180`)** — community-nominated hidden gems, translated Japanese/European retro memories, and top classics.
-  - **Humor & Debates (`180`)** — hot takes, jokes, and 16-bit console war debates (*Aladdin Mega Drive vs SNES*, etc.).
-  - **Memórias do Brasil (`180`)** — real Brazilian player memories (TecToy, rental shops, Master System, Mega Drive, SNES).
-  - **Bastidores & Segredos (`180`)** — verified development anecdotes paired with community tips & secrets.
-  - Supports **`A` Play Now**, **`Y` Open Dossier**, **`SELECT` Random Shuffle (Zapping)**, and **`L2/R2` 6-item page jump**.
-- **Sala dos Criadores & Empresas (`SCR_ENTITIES` + `SCR_ENTITY_DETAIL`, `v6_entities.bin`):**
-  - **48 Iconic Studios & Publishers** (*TecToy, Sega, Nintendo, Capcom, Konami, Treasure, Rare, Square, Hudson Soft, Kemco, Irem, SNK, Namco, Taito, Sunsoft, Virgin Interactive…*) and **48 Legendary Creators** (*Shigeru Miyamoto, Yuzo Koshiro, Shinji Mikami, David Wise, David Perry, Yu Suzuki, Keiji Inafune, Koji Kondo, Yuji Naka, Gunpei Yokoi, Nobuo Uematsu, Yasunori Mitsuda, Shigesato Itoi…*).
-  - **76 pre-baked `.r565` official logos & portraits** (PD/CC Wikimedia Commons with full license attribution in [`curator-data/entity_art_attribution.json`](curator-data/entity_art_attribution.json)), white-composited alpha for crystal-clear display in both Day and Night modes.
-  - **O(1) Bidirectional Navigation:** Clickable **`Estúdio: ... >`** and **`Criador: ... >`** chips right inside every game's `Sobre` tab (**3,867 games** linked to specialized Studios + **286 games** linked to Creators) jump directly into the entity's bio and playable chronological SD catalog (`A` Play / `Y` Dossier / `B` Back).
-- **14,339 Local Related-Game Edges ([`curator-data/relations_v21.json`](curator-data/relations_v21.json)):** Deterministic game identity resolver (`tools/dossier_pipeline/resolver.py`) connecting **4,219 games** locally — including Brazilian TecToy adaptations (*Mônica no Castelo do Dragão* ↔ *Wonder Boy in Monster Land*, *Chapolim x Drácula* ↔ *Ghost House*), 16-bit rivals (*Aladdin SNES* ↔ *Aladdin Mega Drive*), sequels, ports, and spiritual successors without ever fabricating IDs.
-- **5-Language Real X Community Opinions (`PT-BR` + `EN` Bilingual):** Collected across `EN`, `PT`, `JA`, `ES`, and `FR` (including Wave 1E multi-language rescue recovering 265 overlooked games using original Japanese titles), noise-filtered and translated cleanly into both PT-BR and EN while preserving original language provenance (`X · Original: JA / EN / PT / ES / FR`).
+Curator OS strictly distinguishes **shipped features** from **experimental** and **planned** work:
 
-### 2. "Beyond Emulation" Discovery, Editorial & Audio Suite
-- **What Should We Play? & Mystery Cartridge (`curator-os/curator_discover_ui.h`):** 5 mood/session presets (3-pick shortlist with reasons + reroll) + `L2` **Mystery Cartridge** blind-clue challenge (`6,069` games with mystery clues), plus quick-pick tiles on Home (`Voz do Sofá` & `Criadores & Empresas`).
-- **9 Guided Curator Journeys (`curator-data/curator_journeys.json`, `51` stops):** Including *Memórias do Brasil: TecToy, Locadoras e Clássicos*, *Golden Nuggets da Comunidade*, and *Mesma Capa, Jogos Diferentes (16 Bits)*, with persistent `user_journeys.tsv` progress and Home continuation shelf.
-- **Version Explorer & Secrets & Legends (`secrets_pack.bin` + `REL_SAME_WORK_PORT`):** Compare cross-platform editions, toggle Original vs `PT-BR` fan-translation ROMs on the fly, and inspect sourced cheat codes & easter eggs (`326` entries across `277` games).
-- **4-Mode Full-Library Museum (`curator-os/curator_v5_museum.h`):**
-  1. **Acervo (`6,120` games A–Z):** 0 ms globally pre-sorted collection with Turbo Scroll, `L2`/`START` A–Z Letter Picker, and `SELECT` Classics/PT-BR filter.
-  2. **Linha do Tempo & Evolução de Franquias:** Zero empty years (`1983–2008` + Undated), clickable Year Scrubber, *Play Through History* chronological run, and 96-series Franchise Evolution spine.
-  3. **Percursos:** 96 Discover Series (56 handcrafted themes, **22 animated pixel-art scenes**), Genre/Decade/Studio slices, and 9 Guided Journeys.
-  4. **Curator Magazine (30 Multi-Chapter Essays):** `13,036+` words in PT-BR + EN, 6 category filters, `user_reading.tsv` reading bookmarks, plus quick access to **Sound Museum**, **Passport**, **Showcase**, **Creators**, and **Voices**.
-- **Inside the Machine (`hardware_pack.bin`) & Procedural Sound Museum (`curator-os/curator_audio.h`):** 10 console hardware profiles linked to essays + **7 fixed-point procedural audio chip demos** (NES 2A03, Game Boy DMG, Master System PSG, Mega Drive YM2612, SNES SPC700, GBA, NGPC) — 100% offline, silent on entry, click-free 60.00 Hz audio.
-- **Personal Collection & Curation:** **Virtual Game Shelf** (`L2` quick-pin, 5 filters, Grid/List), **Gaming Journal Note Editor** (on-screen keyboard + retro tags), **3-Tab Journal & Curator Passport** (`user_passport.tsv`), and **HD Museum Kiosk Attract Mode** (`[A] Jogar agora`).
-
-### 3. Deep `picoarch` Integration, `<0.3 ms` Semantic Search & Direct USB-C Live Bridge
-- **Deep `picoarch` Settings & Overrides ([`curator-os/curator_emu.h`](curator-os/curator_emu.h)):** Global & per-game Core, Video Scale Filter (`Bilinear HW` / `Nearest` / `Sharp`), Hardware Edge-Sharpen, Aspect Ratio, RPG Fast-Forward (`5x–10x`), Rewind, Auto-Save (`.st9`), manual slots (`.st0–.st8`), SRAM (`.sav`), and safe *"Iniciar do zero"*.
-- **Single-Finger In-Game Hotkeys ([`tools/curator_hotkeyd.c`](tools/curator_hotkeyd.c)):** 7.6 KB MIPS32r2 daemon for Hold `SELECT`, Double-tap `SELECT`, `SELECT+L2`, and 1-button `R2` RPG Turbo.
-- **6 Updated MIPS32r2 Libretro Cores:** `fceumm`, `snes9x2005_plus`, `gpsp`, `picodrive`, `genesis_plus_gx`, and `race` (cross-compiled for `glibc 2.20` legacy NaN + verified via `dlopen` ABI gate).
-- **`O(log T)` Semantic Search ([`curator-os/curator_search.h`](curator-os/curator_search.h)):** Offline `SQLite + FTS5` compiled into a `~500 KB` `CSX1` binary inverted index (`<0.3 ms` in RAM) supporting PT-BR/EN concepts, retro aliases (`smw`, `dk`, `sf2`, `sotn`), related-game expansion, and `0→o`/`1→i` typo recovery.
-- **Direct USB-C ↔ USB-C Live Mirror, Remote Control & MD5 OTA:** Custom 10 KB Linux `4.4.186` MIPS32 kernel module (`curator_mac_usb.ko` with automated zero-`$gp` ABI gate) + 480 Mbps CDC-NCM bridge (`curator_usb_bridge`) + **R36HD Studio** live web UI (`http://127.0.0.1:8765/`) + `tools/push_over_usb.py`.
-- **Accessibility & Craft:** Authored WCAG 2.2 Day / Night / High-Contrast palettes (`curator_tokens.h`), Large Text live reflow, Reduce Motion toggle, 4 hot-reloadable fonts (`Chakra Petch` default), 24h rotating crash & playtime logger, and offline clock setter.
+| Feature Area | Status | Details & Evidence |
+| :--- | :---: | :--- |
+| **Offline-First Gaming Library & Supported Systems** | **Implemented** | 6,120 canonical entries across **9 console platforms** (`NES`, `SNES`, `Game Boy / Color`, `GBA`, `Master System`, `Game Gear`, `Mega Drive / Genesis`, `Sega 32X`, `Neo Geo Pocket Color`) + `Ports`. 100% offline FAT32 SD operation. |
+| **First-Run Language Picker & Full Bilingual Localization (`EN` / `PT-BR`)** | **Implemented** | Automatic first-boot modal (`English` / `Português (Brasil)`) persisted in `curator_prefs.cfg`, plus instant live language toggle in Settings across UI, 6,120 dossiers, essays, and discovery packs. |
+| **Controller-First `640×480` Interface & Accessibility** | **Implemented** | D-Pad / `A` / `B` / `Y` / `L1` / `R1` / `L2` / `R2` / `SELECT` / `START` navigation. WCAG 2.2 Day, Night, Auto-Clock, and High-Contrast (`#000000`) palettes, Large Text live reflow, Reduce Motion toggle, and 4 hot-reloadable fonts (`Chakra Petch` default). |
+| **Hidden Gems Discovery Engine & Radar (`SCR_RADAR`)** | **Implemented** | Deterministic, explainable offline engine (`v6_discovery.bin`, `289.9 KiB`, `2.26 ms` load) separating popularity, positive evidence, obscurity, and confidence (`76` qualified gems, anti-viral dominance cap, 14 controlled qualities, 7 filter tabs, direct Play & Dossier). *Heuristic weights are documented as uncalibrated until community calibration.* |
+| **Why People Love It (`About` & `Opinions` Tabs)** | **Implemented** | Evidence-backed controlled quality chips (community-evidenced vs. editorial-evidenced visually separated) + bilingual *"Why People Love It"* synthesis cleanly separated from verified historical context and contemporary press reviews. |
+| **If You Love This, Try... (`Related` Tab)** | **Implemented** | Combines **14,339 documented relationships** (sequels, ports, TecToy adaptations) with **8,560 algorithmic shared-quality local recommendations** across 2,540 games — explicitly distinguishing `Documented` vs. `If you love this · Algorithmic match` and strictly targeting local library games. |
+| **The Brazilian Memory Shelf (`SCR_BRAZIL_SHELF`)** | **Implemented** | **63 verified games** celebrating TecToy, 1990s Brazilian rental shops, Portuguese translations, and authentic multi-voice Brazilian player memories — strictly gated so 1 isolated Portuguese post never fakes Brazilian popularity. |
+| **Surprise Me — Hidden Gem Edition (`Mystery Cartridge`)** | **Implemented** | Blind-clue discovery modal connected directly to Hidden Gems Radar with a 32-game anti-repeat ring buffer, revealing console/era, controlled quality clues, and masked editorial hints before flipping the cover. |
+| **Voz do Sofá & Bastidores (`SCR_VOICES`)** | **Implemented** | 720 bilingual stories across 4 controller tabs (`Gems`, `Humor & Debates`, `Memories of Brazil`, `Behind the Scenes & Secrets`) with `SELECT` shuffle, `L2/R2` page jump, direct Play, and Dossier links. |
+| **Creators & Studios Hall (`SCR_ENTITIES` + `SCR_ENTITY_DETAIL`)** | **Implemented** | 48 studios & publishers (*TecToy, Sega, Nintendo, Capcom, Konami, Treasure, Rare, Square, Sunsoft...*) and 48 creators (*Shigeru Miyamoto, Yuzo Koshiro, Shinji Mikami, Hideyuki Suganami, David Wise, Yasunori Mitsuda...*) with **90 pre-baked `.r565` logos/portraits** and O(1) bidirectional game links (`3,902` games → Studio, `273` → Creator). |
+| **Interactive 4-Mode Museum & Curator Journeys** | **Implemented** | Full-library A–Z Archive (`6,120`), Timeline & 96-Series Franchise Evolution (`1983–2008`, Play Through History), Discover Series (22 animated pixel-art scenes) + **9 Guided Curator Journeys** (`51` stops), and **Curator Magazine** (`30` multi-chapter essays with reading bookmarks). |
+| **19,211 Verified Screenshots & Lightbox Gallery** | **Implemented** | **6,071 / 6,097 console games (`99.57%`)** have 1–4 perceptually deduplicated (`64-bit aHash`) screenshots (`6,001` with `>=2`, `4,472` with `>=3`, `2,667` with `4`), including 1,291 real gameplay captures from headless emulation, pre-baked as `.r565` thumbnails & fullscreen assets. |
+| **Secrets & Legends, Version Explorer, Sound Museum & Journal** | **Implemented** | 326 sourced secrets across 277 games (`secrets_pack.bin`, lazy on-demand disk reads), cross-platform Version Explorer + Original/`PT-BR` ROM switcher, 10 console hardware profiles, 7 fixed-point procedural sound-chip demos, Virtual Game Shelf, Gaming Journal Note Editor, and Curator Passport. |
+| **`<0.3 ms` Offline Semantic Search (`CSX1`)** | **Implemented** | Compact `729.5 KiB` binary inverted index (`13,910` terms, `92,632` postings, `20,357` related edges) supporting EN/PT concepts, retro aliases (`smw`, `dk`, `sf2`), and typo recovery. |
+| **Deep `picoarch` Integration & 6 Updated MIPS32r2 Cores** | **Implemented** | Global & per-game Core, Video Scale Filter, Sharpness, Aspect Ratio, RPG Fast-Forward (`5x–10x`), Rewind, Auto-Save (`.st9`), manual slots (`.st0–.st8`), SRAM, and single-finger hotkey daemon (`curator_hotkeyd`, `7.6 KB`). |
+| **Direct USB-C Live Mirroring, Remote Control & MD5 OTA** | **Experimental** | Custom `10 KB` Linux `4.4.186` MIPS32 kernel module (`curator_mac_usb.ko` with automated zero-`$gp` ABI gate) + `curator_usb_bridge` + R36HD Studio (`http://127.0.0.1:8765/`). Verified on macOS ↔ R36HD USB-C; requires matching kernel `4.4.186` on target device. |
+| **PS1 & Arcade Catalog Ingestion** | **Planned** | Platform slots exist in `catalog.tsv` (`0` current entries); full curation, dossiers, and CHD/FBA core validation are planned for a future release. |
+| **Community Weight Calibration & User-Driven Preference Profiling** | **Planned** | Hidden Gems Radar weights are currently transparent heuristics (`HEURISTIC_WEIGHTS`); play-history affinity weighting and community calibration tooling are planned for v6.2. |
 
 ---
 
-## Knowledge Pipeline & Open Database in `curator-data/`
+## Community-Driven Discovery Engine (How It Works)
 
-This repository includes the **complete open editorial & relational knowledge base** under [`curator-data/`](curator-data/) (zero copyrighted ROMs, BIOS, or API keys) plus the resumable ingestion & packaging pipeline under [`tools/dossier_pipeline/`](tools/dossier_pipeline/):
+Curator OS v6.1 separates **historical proof** from **community sentiment** at every layer:
 
-| File in `curator-data/` | Contents | Role |
-|---|---|---|
-| `catalog.tsv` | 6,120 canonical games across 9 consoles + ports | Master catalog & metadata |
-| `deep_dossiers.json` | 6,120 bilingual (`PT-BR` + `EN`) game dossiers | Narrative, dev, gameplay, audio, world, versions, trivia |
-| `verified_opinions.json` | 2,400+ games · 4,800+ bilingual X + press reviews | Source-attributed opinions (`X · Original: JA/EN/PT/ES/FR`) |
-| `relations_v21.json` | 4,219 source games · 14,339 local typed edges | Ports, sequels, adaptations, TecToy Brazil links |
-| `entities_v6.json` | 48 studios + 48 creators + Wikidata QIDs + bios | Powers `v6_entities.bin` & reverse Studio/Creator chips |
-| `voices_v6.json` | 720 bilingual stories across 4 curated tabs | Powers `v6_voices.bin` (*Voz do Sofá & Bastidores*) |
-| `secrets_legends.json` | 326 sourced secrets & easter eggs (277 games) | Powers `secrets_pack.bin` |
-| `curator_journeys.json` | 9 bilingual guided journeys (51 stops) | Powers `journeys_pack.bin` |
-| `museum_exhibitions.json` | 30 multi-chapter historical essays (`PT-BR` + `EN`) | Powers *Curator Magazine* |
-| `hardware_profiles.json` | 10 console architecture & sound-chip profiles | Powers *Inside the Machine* |
-| `entity_art_attribution.json` | 76 Wikimedia Commons / Wikipedia licenses & credits | Attribution for pre-baked `.r565` logos & portraits |
-
-> **Reproducible Binary Packs:** Large compiled artifacts (`curator_store.cdb3`, `curator_search.idx`, `*.bin`, `*.r565`, `*.so`, `*.dylib`, `*.ko`) are kept out of git via `.gitignore` and rebuilt deterministically from `curator-data/` using `tools/build_v6_packs.py`, `curator_store_v3.py`, `tools/build_search_index.py`, and `./build_curator.sh both`.
+1. **Structured Player Insights (`curator-data/community_insights.json`):**
+   - **4,747 deduplicated insights** across **1,922 games**, originally collected across `EN`, `PT`, `JA`, `ES`, and `FR` (preserving `original_language`, exact `game_id`, `source_post_id`, and `source_permalink`).
+   - Extracted deterministically into sentiment (`positive` / `mixed` / `negative` / `neutral`), topic, recommendation / personal-memory / comparison / unverified-claim flags, and **14 controlled discoverable qualities**:
+     `Great soundtrack` · `Beautiful pixel art` · `Underrated platformer` · `Challenging combat` · `Excellent co-op` · `Unique mechanics` · `Strong atmosphere` · `Compelling story` · `Innovative level design` · `Short & memorable` · `Excellent boss fights` · `Cult classic` · `Brazilian nostalgia` · `Hardware achievement`.
+   - Qualities are **never inferred solely from genre** — every tag requires community or editorial prose evidence.
+2. **Explainable Hidden Gems Ranking (Anti-Viral Dominance):**
+   - Separates **popularity**, **positive evidence quality**, **obscurity**, and **confidence tier** (`high` / `medium` / `low` / `none`).
+   - Mega-blockbuster franchises (*Mario, Sonic, Zelda, Pokémon, Street Fighter, Final Fantasy, Castlevania, Metroid, Donkey Kong, Mega Man*) are strictly excluded from the Hidden Gems Radar (`0` false positives in evaluation).
+   - Engagement is log-dampened and hard-capped (`<=18%` share): **1 viral post with 5,000 likes (`33.70`) scores far below 10 independent detailed recommendations with 5 likes each (`89.72`)**.
+3. **Strict Brazilian Memory Gating:**
+   - A game enters the **Brazilian Memory Shelf** only with **verified Brazilian historical context** (TecToy localization/adaptation or documented Brazilian cultural milestone) OR **`>=2` independent Brazilian community voices**. A single isolated Portuguese post never qualifies (`0` leaks verified).
 
 ---
 
-## Verified Telemetry (`Curator OS v6.0`)
+## Public Knowledge Database Download & Integrity Verification
 
-| Metric | Measured Result | Source |
-|---|---|---|
-| **Catalog & Bilingual Dossier Coverage** | **6,120 / 6,120 (`100%`)** (`41` Curated + `6,079` v6 Bilingual) | `curator_store_v3.py` (`invariant = 0`) |
-| **Connected Graph & Entities** | **96 Entities** (`76` `.r565` logos/portraits) · **14,339 local edges** · **720 Voz do Sofá cards** | `v6_entities.bin` (`42.9 KiB`) + `v6_voices.bin` (`231.8 KiB`) |
-| **Tracked Frontend Memory (`macOS` QA)** | **`2.08–3.47 MiB` peak** (`index=850 KiB`, `csp=50.1 KiB`, `0` PNG fallbacks) | `test_console_overhaul.py` (10/10) & `test_v56_features.py` (21/21) |
-| **Physical R36HD Frame Time & RAM** | **`0.87–1.78 ms` avg** (`60.00 Hz`) · **`8.6–22.3 MiB` `VmRSS`** · **`69–79 MB` free in-game** | Physical HiChip HC16xx R36HD (`49,416` frames logged) |
-| **MIPS32r2 Binaries** | **`1.6 MB`** `frogui_libretro_mips.so` · **`32 KB`** `usb_bridge` · **`10 KB`** `mac_usb.ko` (ABI gate pass) | `./build_curator.sh both` |
+You can download and compile the complete Curator OS v6.1 knowledge database directly from this GitHub repository **without any AI API keys, accounts, or scraping**:
 
----
+### What Is Included in `curator-data/` (100% Open & Compliant)
 
-## System Architecture
+| File in `curator-data/` | Contents | Compliance & Role |
+| :--- | :--- | :--- |
+| [`discovery_manifest.json`](curator-data/discovery_manifest.json) | Version `6.1.0` manifest with **SHA-256 checksums** for every distributable file | Reproducible integrity verification |
+| [`catalog.tsv`](curator-data/catalog.tsv) | 6,120 canonical games across 9 consoles + ports | Master catalog & metadata |
+| [`deep_dossiers.json`](curator-data/deep_dossiers.json) | 6,120 bilingual (`EN` + `PT-BR`) game dossiers (`41` curated + `6,079` research) | Historical, dev, gameplay, audio, world, versions, trivia |
+| [`community_insights.json`](curator-data/community_insights.json) | 4,747 structured player insights across 1,922 games | Controlled qualities, real post IDs, original editorial summaries |
+| [`hidden_gems_radar.json`](curator-data/hidden_gems_radar.json) | 76 qualified hidden gems with scores, confidence & explanations | Powers `SCR_RADAR` & Mystery Cartridge |
+| [`brazil_memory_shelf.json`](curator-data/brazil_memory_shelf.json) | 63 gated Brazilian memory titles | Powers `SCR_BRAZIL_SHELF` |
+| [`gallery_manifest.json`](curator-data/gallery_manifest.json) | 6,071 verified game galleries (`19,211` deduplicated screenshot entries) | Powers `Gallery` tab & Lightbox |
+| [`relations_v21.json`](curator-data/relations_v21.json) | 14,339 documented local relationships across 4,219 games | Ports, sequels, adaptations, TecToy Brazil links |
+| [`entities_v6.json`](curator-data/entities_v6.json) | 48 studios + 48 creators + Wikidata QIDs + bilingual bios | Powers `SCR_ENTITIES` & reverse game chips |
+| [`entity_art_attribution.json`](curator-data/entity_art_attribution.json) | 90 Wikimedia Commons / Wikipedia licenses & author attributions | Licensing record for studio logos & creator portraits |
+| [`verified_opinions.json`](curator-data/verified_opinions.json) | Press reviews (`kind=1`) + compliant community insight summaries (`kind=5`) | Powers `Opinions` tab |
+| [`voices_v6.json`](curator-data/voices_v6.json) | 720 curated cards across 4 tabs (original summaries & verified anecdotes) | Powers `SCR_VOICES` |
+| [`secrets_legends.json`](curator-data/secrets_legends.json) | 326 sourced secrets & easter eggs across 277 games (`VERIFIED_FACT` / `UNCONFIRMED_DEBUNKED`) | Powers `secrets_pack.bin` |
+| [`curator_journeys.json`](curator-data/curator_journeys.json) | 9 guided bilingual journeys (`51` stops) | Powers `journeys_pack.bin` |
+| [`museum_exhibitions.json`](curator-data/museum_exhibitions.json) | 30 multi-chapter historical essays (`EN` + `PT-BR`) | Powers *Curator Magazine* |
+| [`hardware_profiles.json`](curator-data/hardware_profiles.json) | 10 console architecture & sound-chip profiles | Powers *Inside the Machine* |
 
-```mermaid
-flowchart TB
-    subgraph HW["R36HD Handheld (HiChip HC16xx MIPS32r2 · 640x480 · 100% Offline SD)"]
-        BOOT["U-Boot + Linux 4.4.186"] --> ZHI["zhijack.sh\n(Launch Loop + 24h Crash Logger + Hotkey Helper)"]
-        ZHI --> CUR["Curator OS v6.0 (frogui_libretro_mips.so · C99)\n60.00 Hz Paced · 4-Voice Synth · Chakra Petch"]
-        ZHI --> HK["curator_hotkeyd (7.6 KB)\nHold SELECT / Double-Tap / SEL+L2 / R2 Turbo"]
-        ZHI --> USB["curator_mac_usb.ko (10 KB) + curator_usb_bridge (32 KB)\nDirect USB-C CDC-NCM · Live RLE565 Mirror + Remote Input"]
-        CUR --> CDB["curator_store.cdb3 (0.81 MiB Index + Lazy 6,120 Dossiers/30 Essays)"]
-        CUR --> V6["CSP1 Packs (v6_entities.bin + v6_voices.bin + secrets/journeys/hardware)"]
-        CUR --> CSX["curator_search.idx (~500 KB CSX1)\nO(log T) Semantic Search + Related Graph"]
-        CUR --> R565["/frogui/curator/r565/ & r565_entities/\nPre-Baked RGB565 Covers, Galleries, Logos & Portraits"]
-        CUR --> PICO["picoarch + 6 Updated MIPS32r2 Cores\nPer-Game Filters, Sharpness, Aspect & .st0-.st9 Save States"]
-    end
+> **Strictly Excluded from GitHub:** Zero ROMs, zero BIOS files, zero API credentials (`.env` / `*.rtf`), zero private caches (`cache/`, `*.sqlite3`), and **zero bulk verbatim redistribution of restricted third-party social posts**. See [`docs/V61_EDITORIAL_PROVENANCE.md`](docs/V61_EDITORIAL_PROVENANCE.md) for the full compliance policy.
 
-    subgraph MAC["R36HD Studio & Knowledge Pipeline (macOS Companion)"]
-        SRV["server.py + emulator.py + usb_bridge.py\n(60 FPS Live Emulator + R36HD Real USB Ao Vivo)"]
-        OTA["tools/push_over_usb.py\n(MD5-Verified Gzipped Live OTA Deploy over USB-C)"]
-        PIPE["tools/dossier_pipeline/ + tools/build_v6_packs.py\n(Resumable Dossier + X + Wikimedia Harvest -> Open JSONs & CSP1)"]
-        COMP["curator_store_v3.py + tools/build_search_index.py + bake_r565\n(CDB3 Store + .r565 Art + CSX1 Semantic Index)"]
-        ZIG["build_curator.sh\n(clang macOS + zig cc MIPS32r2 + Kernel ABI Gate)"]
-    end
+### Verify SHA-256 Checksums & Build Offline Handheld Packs
 
-    PIPE --> COMP
-    COMP --> CDB
-    COMP --> V6
-    COMP --> CSX
-    COMP --> R565
-    ZIG --> CUR
-    ZIG --> USB
-    OTA -. "USB-C 480 Mbps" .-> USB
-    SRV <-. "Live Mirror & Clicks" .-> USB
+```bash
+# 1. Clone the repository (includes the complete curator-data/ knowledge base)
+git clone https://github.com/melocalex/Curator-OS.git
+cd Curator-OS
+
+# 2. Verify SHA-256 integrity of every database file against discovery_manifest.json
+python3 - <<'PY'
+import hashlib, json, pathlib
+m = json.loads(pathlib.Path("curator-data/discovery_manifest.json").read_text())
+for fn, info in m["files"].items():
+    p = pathlib.Path("curator-data") / fn
+    got = hashlib.sha256(p.read_bytes()).hexdigest()
+    assert got == info["sha256"], f"Checksum mismatch: {fn}"
+print(f"Verified {len(m['files'])} files OK (schema {m['schema_version']})")
+PY
+
+# 3. Compile compact offline binary packs (zero AI API keys required!)
+python3 tools/build_discovery_engine.py   # -> v6_discovery.bin (289.9 KiB)
+python3 curator_store_v3.py               # -> curator_store.cdb3 + secrets/journeys/hardware packs
+python3 tools/build_search_index.py       # -> curator_search.idx (729.5 KiB)
 ```
 
 ---
 
-## Quick Start & Build Commands
+## Verified Benchmarks & Evaluation (`Curator OS v6.1`)
 
-### 1. Build Curator OS v6.0 (macOS + R36HD MIPS32r2 + USB Kernel Module)
-Requires Homebrew `freetype`, `harfbuzz`, and `zig` (`0.13+`):
+Full measured details live in [`docs/V61_EVALUATION_REPORT.md`](docs/V61_EVALUATION_REPORT.md) and [`docs/V61_DISCOVERY_DATAFLOW_AUDIT.md`](docs/V61_DISCOVERY_DATAFLOW_AUDIT.md):
+
+| Metric | Measured Result | Environment |
+| :--- | :--- | :--- |
+| **111-Game Diverse Cohort Evaluation** | **0** blockbuster false positives · **0** unsupported explanations · **0** ID/platform errors · **12/12** Mystery anti-repeat | `tools/test_v61_discovery_eval.py` (**PASS**) |
+| **Regression Suites** | `test_console_overhaul` (**10/10**) · `test_v56_features` (**21/21**) · `test_v6_vertical_slice` (**23/23**) | Compiled `frogui_real.dylib` |
+| **Discovery Index Footprint & Load Time** | **`273.2 KiB` RAM** (`289.9 KiB` disk) · **`2.26 ms` cold load** | `v6_discovery.bin` (CSP1 `kind=6`) |
+| **Total Tracked Frontend Memory** | **`2.68–3.72 MiB` peak** (`index=854 KiB`, `csp=36.0 KiB`, **`0` PNG fallbacks**) | macOS Studio QA (`6,120` games) |
+| **Physical R36HD Hardware Baseline** | **`0.87–1.78 ms` avg frame** (`60.00 Hz`) · **`8.6–22.3 MiB` `VmRSS`** · **`69–79 MB` free in-game** | HiChip HC16xx MIPS32r2 (`49,416` frames logged) |
+| **Screenshot Coverage** | **6,071 / 6,097 console games (`99.57%`)** · **19,211 deduplicated `.r565` images** | `curator-data/gallery_manifest.json` |
+
+---
+
+## Hardware Compatibility
+
+| Target | Architecture / Display | Status | Notes |
+| :--- | :--- | :---: | :--- |
+| **R36HD / HiChip HC16xx** | MIPS32r2 · Linux `4.4.186` · `169 MB` RAM · `640×480` RGB565 | **Primary Target** | Built via `zig cc` (`glibc 2.20` legacy NaN) + `picoarch` + 6 updated cores + optional USB-C mirror (`curator_mac_usb.ko`) |
+| **macOS Studio Live Emulator** | Apple Silicon / x86_64 · `frogui_real.dylib` | **Full Companion** | Native `60 FPS` browser preview (`server.py --port 8765`), automated QA suites, database compiler, and USB-C OTA pusher |
+
+---
+
+## Installation & Build Instructions
+
+### Prerequisites (macOS Companion & Cross-Compiler)
+- Python `3.11+`
+- Homebrew `freetype`, `harfbuzz`, and `zig` (`0.13+`) for MIPS32r2 cross-compilation
+
+### 1. Build Binaries (macOS + R36HD MIPS32r2 + USB Kernel Module)
 ```bash
-# Compile native .r565 baker + macOS (.dylib), MIPS32 (.so), USB bridge & mac_usb.ko (ABI gate)
+# Build native .r565 image baker
 clang -O3 -Ifrogui-src tools/bake_r565.c -o build/bake_r565
+
+# Compile macOS preview (.dylib), R36HD MIPS32r2 core (.so), USB bridge & kernel module (ABI gate)
 ./build_curator.sh both
-
-# Compile v6 CSP1 packs, CDB3 store, .r565 covers, and CSX1 semantic search index
-python3 tools/build_v6_packs.py
-python3 curator_store_v3.py
-python3 tools/build_search_index.py
 ```
 
-### 2. Run Automated Acceptance & Regression Suites
+### 2. Run All Automated Tests
 ```bash
-python3 tools/test_console_overhaul.py   # 10/10 navigation, visual & memory checks
-python3 tools/test_v56_features.py       # 21/21 Beyond Emulation, migration & RAM checks
-python3 tools/test_v6_vertical_slice.py  # 23/23 v6 Voices, Studios, Creators & slice checks
+python3 tools/test_v61_discovery_eval.py  # 111-game diverse evaluation + First-Run Language Picker
+python3 tools/test_console_overhaul.py    # 10/10 navigation, visual & memory lifecycle checks
+python3 tools/test_v56_features.py        # 21/21 Beyond Emulation, migration & lazy-pack checks
+python3 tools/test_v6_vertical_slice.py   # 23/23 Voices, Studios, Creators & vertical slice checks
 ```
 
-### 3. Launch R36HD Studio (Live 60 FPS Emulator + USB-C Handheld Mirror)
+### 3. Launch R36HD Studio (Live Browser Emulator)
 ```bash
 python3 server.py --port 8765
 # Open http://127.0.0.1:8765/
 ```
 
-### 4. Deploy to Physical R36HD (USB-C Live OTA or SD Card)
+### 4. Deploy to Physical R36HD (SD Card or USB-C Live OTA)
 ```bash
-# Option A: Live OTA over USB-C (MD5-verified gzipped transfer)
-python3 tools/push_over_usb.py build/frogui_libretro_mips.so /mnt/sdcard/cubegm/cores/frogui_libretro.so
-python3 tools/push_over_usb.py curator-data/v6_entities.bin /mnt/sdcard/frogui/curator/v6_entities.bin
-python3 tools/push_over_usb.py curator-data/v6_voices.bin /mnt/sdcard/frogui/curator/v6_voices.bin
-
-# Option B: Direct SD card copy (zero macOS ._ dotfiles)
+# Option A: Direct SD Card Copy (zero macOS ._ dotfiles)
 COPYFILE_DISABLE=1 cp build/frogui_libretro_mips.so /Volumes/R36HD/cubegm/cores/frogui_libretro.so
 COPYFILE_DISABLE=1 cp curator-data/curator_store.cdb3 curator-data/v6_*.bin curator-data/*_pack.bin curator-data/curator_search.idx /Volumes/R36HD/frogui/curator/
 COPYFILE_DISABLE=1 cp -R curator-data/r565_entities /Volumes/R36HD/frogui/curator/
 dot_clean -m /Volumes/R36HD && sync
+
+# Option B: Live OTA over USB-C (MD5-verified gzipped transfer)
+python3 tools/push_over_usb.py build/frogui_libretro_mips.so /mnt/sdcard/cubegm/cores/frogui_libretro.so
+python3 tools/push_over_usb.py curator-data/v6_discovery.bin /mnt/sdcard/frogui/curator/v6_discovery.bin
+python3 tools/push_over_usb.py curator-data/v6_entities.bin /mnt/sdcard/frogui/curator/v6_entities.bin
+python3 tools/push_over_usb.py curator-data/v6_voices.bin /mnt/sdcard/frogui/curator/v6_voices.bin
 ```
 
-### 5. Running the Resumable Dossier Pipeline (Optional / Local Credentials Only)
-Copy [`.env.example`](.env.example) to `.env` locally (never commit keys!) and run dry-run or pilot modes:
-```bash
-python3 -m tools.dossier_pipeline.cli --mode dry-run --limit 10
-python3 -m tools.dossier_pipeline.cli --mode validate-only
-```
+*On your very first boot with a clean SD card (no `curator_prefs.cfg`), Curator OS automatically opens the **First-Run Language Picker** so you can choose **English** or **Português (Brasil)** with the D-Pad and `A` button.*
 
 ---
 
-## Legal, Attribution & Security Policy
-- **Zero copyrighted ROMs, BIOS dumps, saves, API keys, compiled binaries, or local caches** are included in this repository (strictly enforced via [`.gitignore`](.gitignore)).
-- Studio logos & creator portraits are sourced from Wikimedia Commons / Wikipedia with full per-file license metadata in [`curator-data/entity_art_attribution.json`](curator-data/entity_art_attribution.json).
-- Box art thumbnails follow [Libretro Thumbnails](https://github.com/libretro-thumbnails), and PT-BR fan-translation matching uses [PO.B.R.E. (`romhackersbr/romhackersbr-db`)](https://github.com/romhackersbr/romhackersbr-db).
-- See [`CHANGELOG.md`](CHANGELOG.md) for the complete version history and [`AGENTS.md`](AGENTS.md) for architecture & MIPS32 ABI guardrails.
+## Contributing
+
+Contributions are welcome across C99 frontend polish, manually curated game dossiers, bilingual translations, historical essays, verified secrets, and evaluation calibration:
+
+1. **Read [`AGENTS.md`](AGENTS.md)** for MIPS32r2 alignment rules (`c3_rd16`/`c3_rd32`), zero-file-I/O-in-render invariants, and kernel ABI guardrails.
+2. **Never commit ROMs, BIOS files, API keys, `.sqlite3`, `.cdb3`, `.r565`, `.bin`, or raw social media dumps.**
+3. **Protect manually curated dossiers** (`tier == "curated"` in `curator-data/deep_dossiers.json`) and cite verifiable sources for every historical claim, score, or secret.
+4. **Run the full test suite** (`test_v61_discovery_eval.py`, `test_console_overhaul.py`, `test_v56_features.py`, `test_v6_vertical_slice.py`) before opening a Pull Request.
+
+---
+
+## Architecture & Documentation
+
+- [`docs/V61_DISCOVERY_DATAFLOW_AUDIT.md`](docs/V61_DISCOVERY_DATAFLOW_AUDIT.md) — End-to-end data-flow map from raw sources to `640×480` frontend experiences
+- [`docs/V61_EVALUATION_REPORT.md`](docs/V61_EVALUATION_REPORT.md) — 111-game diverse evaluation, memory, and performance telemetry
+- [`docs/V61_EDITORIAL_PROVENANCE.md`](docs/V61_EDITORIAL_PROVENANCE.md) — Evidence separation, licensing, and third-party compliance policy
+- [`CHANGELOG.md`](CHANGELOG.md) — Complete version history
+- [`AGENTS.md`](AGENTS.md) — C99 architecture & MIPS32r2 ABI engineering guidelines
+
+---
+
+## Legal & Attribution
+
+- **Zero copyrighted ROMs, BIOS dumps, saves, API keys, or restricted social dumps** are distributed in this repository.
+- Studio logos and creator portraits come from Wikimedia Commons / Wikipedia with per-file attribution in [`curator-data/entity_art_attribution.json`](curator-data/entity_art_attribution.json).
+- Open game screenshots combine [Libretro Thumbnails](https://github.com/libretro-thumbnails) and [LaunchBox GamesDB](https://gamesdb.launchbox-app.com/) metadata, and Brazilian Portuguese fan-translation matching references [PO.B.R.E. (`romhackersbr/romhackersbr-db`)](https://github.com/romhackersbr/romhackersbr-db).

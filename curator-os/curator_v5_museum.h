@@ -1076,6 +1076,24 @@ static void render_museum(const CuratorPalette *P) {
                 stroke_rounded(g_fb, ax, act_y, vw, 22, 6, 1, P->positive);
                 draw_role_text(g_fb, ax + 7, act_y + 3, vw - 10, vc_lbl, P->positive, TYPE_BADGE);
                 hit_add(ax, act_y, vw, 22, HIT_MUSEUM_VOICES, 0, 0);
+                ax += vw + 6;
+            }
+            const char *rd_lbl = pt ? "Radar" : "Radar";
+            int rdw = typo_measure(TYPE_BADGE, rd_lbl) + 14;
+            if (ax + rdw <= C_W - 16) {
+                fill_rounded(g_fb, ax, act_y, rdw, 22, 6, P->raised, 255);
+                stroke_rounded(g_fb, ax, act_y, rdw, 22, 6, 1, P->accent);
+                draw_role_text(g_fb, ax + 7, act_y + 3, rdw - 10, rd_lbl, P->accent, TYPE_BADGE);
+                hit_add(ax, act_y, rdw, 22, HIT_MUSEUM_RADAR, 0, 0);
+                ax += rdw + 6;
+            }
+            const char *br_lbl = pt ? "Brasil" : "Brazil";
+            int brw = typo_measure(TYPE_BADGE, br_lbl) + 14;
+            if (ax + brw <= C_W - 16) {
+                fill_rounded(g_fb, ax, act_y, brw, 22, 6, P->raised, 255);
+                stroke_rounded(g_fb, ax, act_y, brw, 22, 6, 1, P->positive);
+                draw_role_text(g_fb, ax + 7, act_y + 3, brw - 10, br_lbl, P->positive, TYPE_BADGE);
+                hit_add(ax, act_y, brw, 22, HIT_MUSEUM_BRAZIL, 0, 0);
             }
         }
 

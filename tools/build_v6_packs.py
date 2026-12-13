@@ -470,24 +470,41 @@ def main() -> int:
                 "game_id": gid,
                 "platform": cat_by_id[gid]["platform"],
                 "revision": str(spt.get("edition_scope") or ""),
-                "tag": "verified" if (vstat == "verified" and s0 and s0.get("url")) else "reported",
+                "tag": "VERIFIED_FACT" if (vstat == "verified" and s0 and s0.get("url")) else "UNCONFIRMED_DEBUNKED",
                 "source_url": (s0 or {}).get("url", ""),
                 "text_en": txt_en[:460],
                 "text_pt": txt_pt[:460],
             })
             merge_counts["secrets_added"] += 1
 
-    # Add up to 3 curated real X community posts per game into verified_opinions.json (kind=5 C3OP_ATTRIBUTED_PLAYER!)
+    # Add up to 3 compliant original editorial summaries per game from X insights into verified_opinions.json
+    # (kind=5 C3OP_ATTRIBUTED_PLAYER — NEVER bulk-redistributes verbatim third-party social post bodies to GitHub!)
+    ci_path = DATA / "community_insights.json"
+    ci_by_tid: dict[str, dict[str, Any]] = {}
+    if ci_path.is_file():
+        try:
+            for _ins in json.loads(ci_path.read_text("utf-8")).get("insights") or []:
+                if _ins.get("source_post_id"):
+                    ci_by_tid[str(_ins["source_post_id"])] = _ins
+        except Exception:
+            pass
+
     x_ops_added = 0
     for gid, plist in x_by_game.items():
         opl = merged_ops.setdefault(gid, [])
         # Remove any stale previous X entries on re-runs so idempotent
         opl[:] = [o for o in opl if not str(o.get("source", "")).startswith("X · ")]
+        title = cat_by_id[gid]["title"]
         for xp in plist[:3]:
-            txt_pt = xp.get("text_pt") or ""
-            txt_en = xp.get("text_en") or ""
-            if len(txt_pt) < 20 or len(txt_en) < 20:
-                continue
+            tid = str(xp.get("tweet_id") or "")
+            ins_row = ci_by_tid.get(tid)
+            if ins_row and ins_row.get("summary_pt") and ins_row.get("summary_en"):
+                sum_pt = ins_row["summary_pt"]
+                sum_en = ins_row["summary_en"]
+            else:
+                lg_tmp = (xp.get("lang") or "en").upper()
+                sum_pt = f"Relato da comunidade ({lg_tmp}) comentando a experiência em {title}."
+                sum_en = f"Community player report ({lg_tmp}) sharing impressions of {title}."
             lg = (xp.get("lang") or "en").upper()
             likes = int(xp.get("like_count") or 0)
             src_lbl = f"X · Original: {lg}"
@@ -496,12 +513,13 @@ def main() -> int:
             opl.append({
                 "kind": 5,
                 "source": src_lbl,
+                "source_post_id": tid,
                 "year": yr,
                 "score": sc_lbl,
                 "edition": xp.get("category", "player_opinion"),
                 "locator": xp.get("permalink", ""),
-                "text_en": txt_en[:340],
-                "text_pt": txt_pt[:340],
+                "text_en": sum_en[:340],
+                "text_pt": sum_pt[:340],
             })
             x_ops_added += 1
 
@@ -700,7 +718,12 @@ def main() -> int:
             if nk in games_map and len(games_map[nk]) > 0 and nk not in seen:
                 chosen_norms.append(nk)
                 seen.add(nk)
-        for nk, gset in sorted(games_map.items(), key=lambda kv: len(kv[1]), reverse=True):
+        def _cand_rank(kv: tuple[str, set[int]]) -> tuple[int, int]:
+            nk_c, gset_c = kv
+            has_med = 1 if isinstance((meta_map.get(nk_c) or {}).get("media"), dict) and (meta_map[nk_c]["media"].get("thumb_url")) else 0
+            return (has_med, len(gset_c))
+
+        for nk, gset in sorted(games_map.items(), key=_cand_rank, reverse=True):
             if len(chosen_norms) >= limit:
                 break
             if nk in seen or len(gset) < (2 if kind == "creator" else 4):
@@ -742,6 +765,19 @@ def main() -> int:
                 "media": media,
             })
         return out
+
+    # Guarantee iconic creator links for vertical-slice classics (even when curated dossiers override v2.1 fields)
+    for cname, gids_list, rlbl in (
+        ("Shinji Mikami", ["snes_aladdin", "snes_goof_troop"], "director"),
+        ("Hideyuki Suganami", ["sega_alien_soldier", "sega_gunstar_heroes"], "director"),
+        ("Yuzo Koshiro", ["sega_streets_of_rage_2", "sega_streets_of_rage", "sega_the_revenge_of_shinobi"], "composer"),
+    ):
+        nk = _norm_key(cname)
+        for _g in gids_list:
+            if _g in id_to_idx:
+                creator_games_map[nk].add(id_to_idx[_g])
+                creator_disp_map[nk][cname] += 5
+                creator_role_map[nk][rlbl] += 5
 
     top_studios = _pick_entities("studio", MUST_INCLUDE_STUDIOS, studio_games_map, studio_disp_map, meta_st_by_norm, None, 48)
     top_creators = _pick_entities("creator", MUST_INCLUDE_CREATORS, creator_games_map, creator_disp_map, meta_cr_by_norm, creator_role_map, 48)
@@ -936,15 +972,21 @@ def main() -> int:
         tab_seen[target_tab].add(gid)
         tab_counts[target_tab] += 1
         lg_tag = lang.upper()[:2]
+        tid = str(xp.get("tweet_id") or "")
+        ins_row = ci_by_tid.get(tid) or {}
         voices_items.append({
             "gi": id_to_idx[gid],
             "tab": target_tab,
             "likes": min(65535, likes),
             "lang": lg_tag,
+            "source_post_id": tid,
+            "permalink": xp.get("permalink", ""),
             "headline_pt": cat_by_id[gid]["title"],
             "headline_en": cat_by_id[gid]["title"],
             "quote_pt": _trim_words(txt_pt, 255),
             "quote_en": _trim_words(txt_en, 255),
+            "pub_summary_pt": ins_row.get("summary_pt") or f"Relato da comunidade ({lg_tag}) sobre {cat_by_id[gid]['title']}.",
+            "pub_summary_en": ins_row.get("summary_en") or f"Community report ({lg_tag}) on {cat_by_id[gid]['title']}.",
             "source": f"X · Original: {lg_tag}",
         })
 
@@ -1004,16 +1046,20 @@ def main() -> int:
         }
         for e in all_entities
     ]
+    # Public GitHub voices_v6.json stores compliant editorial summaries + source_post_id/permalink
+    # (Tab 3 verified editorial anecdotes are original Curator OS content; X tabs use compliant summaries).
     voices_json = [
         {
             "game_id": cat_rows[v["gi"]]["id"],
             "tab": v["tab"],
             "likes": v["likes"],
             "orig_lang": v["lang"],
+            "source_post_id": v.get("source_post_id", ""),
+            "source_permalink": v.get("permalink", ""),
             "headline_pt": v["headline_pt"],
             "headline_en": v["headline_en"],
-            "quote_pt": v["quote_pt"],
-            "quote_en": v["quote_en"],
+            "summary_pt": v["quote_pt"] if v["source"] == "Bastidores Verificados" else v.get("pub_summary_pt", ""),
+            "summary_en": v["quote_en"] if v["source"] == "Bastidores Verificados" else v.get("pub_summary_en", ""),
             "source": v["source"],
         }
         for v in voices_items

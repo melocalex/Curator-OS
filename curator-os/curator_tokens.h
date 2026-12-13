@@ -217,7 +217,7 @@ static CuratorPrefs g_prefs = {
     .swap_ab          = 0,
     .view_mode        = 0,
     .clock_24h        = 1,
-    .first_boot_done  = 1,
+    .first_boot_done  = 0,
     .auto_relaunch    = 0,
     .font_style       = 0,
     .emu_menu_hotkey    = 0, /* Hold SELECT (0.7s) — single-finger menu! */
@@ -338,7 +338,11 @@ static void curator_prefs_save(void) {
 
 static void curator_prefs_load(void) {
     FILE *f = fopen(CURATOR_PREFS_FILE, "r");
-    if (!f) return;
+    if (!f) {
+        g_prefs.first_boot_done = 0; /* Brand-new SD / first launch: show language picker! */
+        return;
+    }
+    g_prefs.first_boot_done = 1; /* Existing prefs file: skip first-run picker unless explicitly 0 */
     char line[128];
     while (fgets(line, sizeof(line), f)) {
         char *eq = strchr(line, '=');
