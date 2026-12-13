@@ -528,7 +528,6 @@ static void render_fm_session(const CuratorPalette *P) {
         /* Tactile Actions */
         int by = C_H - 90;
         draw_primary_btn_ex(g_fb, P, lx, by, 152, 38, T(STR_PLAY), g_st.sel == 0, TYPE_ACTION, 1);
-        icon_play(g_fb, lx + 14, by + 13, P->on_accent);
         hit_add(lx, by, 152, 38, HIT_FM_ACTION, 0, 0);
 
         draw_secondary_btn(g_fb, P, lx + 162, by, 174, 38, pt ? "Explorar Mais >" : "Explore Further >", g_st.sel == 1, 0);
@@ -754,7 +753,6 @@ static void render_fm_session(const CuratorPalette *P) {
             int foc = (g_st.sel == i);
             if (i == 0) {
                 draw_primary_btn_ex(g_fb, P, rx, ry, rw, 38, opts[i], foc, TYPE_ACTION, 1);
-                icon_play(g_fb, rx + 14, ry + 13, P->on_accent);
             } else {
                 fill_rounded(g_fb, rx, ry, rw, 36, 8, foc ? P->raised : P->surface, 238);
                 if (foc) draw_focus_frame(g_fb, P, rx, ry, rw, 36, 8, 0);

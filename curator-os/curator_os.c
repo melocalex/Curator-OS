@@ -1141,9 +1141,10 @@ static void render_library(const CuratorPalette *P) {
         }
     }
 
-    render_footer(P, T(STR_CONFIRM),
-                  g_st.sub_tab == 0 ? "Hardware" :
-                  (g_st.sub_tab == 1 || g_st.sub_tab == 3 || g_st.sub_tab == 4) ? T(STR_GAME_DETAILS) : NULL,
+    int on_item = g_st.focus_zone == 1;
+    int on_game = on_item && (g_st.sub_tab == 1 || g_st.sub_tab == 3 || g_st.sub_tab == 4) && g_list_count;
+    render_footer(P, on_game ? T(STR_PLAY) : T(STR_CONFIRM),
+                  on_item && g_st.sub_tab == 0 ? "Hardware" : on_game ? T(STR_GAME_DETAILS) : NULL,
                   T(STR_SEARCH), T(STR_BACK));
     draw_random_discover_pill(P, C_H - 32, 0);
 }
@@ -1367,7 +1368,9 @@ static void render_console_browser(const CuratorPalette *P) {
         }
     }
 
-    render_footer(P, T(STR_PLAY), T(STR_GAME_DETAILS), T(STR_SEARCH), T(STR_BACK));
+    int on_game = g_st.focus_zone == 1 && g_list_count;
+    render_footer(P, on_game ? T(STR_PLAY) : T(STR_CONFIRM), on_game ? T(STR_GAME_DETAILS) : NULL,
+                  T(STR_SEARCH), T(STR_BACK));
     draw_random_discover_pill(P, C_H - 32, 0);
 }
 
@@ -1426,7 +1429,8 @@ static void render_collection(const CuratorPalette *P) {
     draw_scrollbar(g_fb, P, C_W - 14, ly, lh, g_st.scroll, g_list_count, vis);
 
     const char *c_hint = (g_list_count > 0 && g_st.sel < g_list_count && gm_avail(g_list_idx[g_st.sel])) ? T(STR_PLAY) : T(STR_MISSING_PLAY_HINT);
-    render_footer(P, c_hint, T(STR_GAME_DETAILS), NULL, T(STR_BACK));
+    render_footer(P, g_st.focus_zone == 1 ? c_hint : T(STR_CONFIRM),
+                  g_st.focus_zone == 1 && g_list_count ? T(STR_GAME_DETAILS) : NULL, T(STR_SEARCH), T(STR_BACK));
 }
 
 static void act_open_fm_session(int stage);
@@ -1528,7 +1532,17 @@ static void render_search(const CuratorPalette *P) {
             hit_add(rx + 8, ry, rw - 16, row_h, HIT_SEARCH_ROW, idx, 0);
         }
     }
-    render_footer(P, T(STR_CONFIRM), g_search_kbd_focus ? T(STR_NAV_LIBRARY) : T(STR_GAME_DETAILS), T(STR_CLEAR_SEARCH), T(STR_BACK));
+    const char *confirm = g_search_kbd_focus ? T(STR_CONFIRM) : g_list_count ? T(STR_PLAY) : T(STR_CLEAR_SEARCH);
+    if (g_search_kbd_focus) {
+        int fy = C_H - 32;
+        fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
+        int x = draw_action_hint(g_fb, P, 14, fy + 7, glyph_confirm(), confirm);
+        if (g_list_count)
+            x = draw_action_hint(g_fb, P, x, fy + 7, "START", g_prefs.language == LANG_PT ? "Resultados" : "Results");
+        draw_action_hint(g_fb, P, x, fy + 7, glyph_back(), T(STR_BACK));
+    } else {
+        render_footer(P, confirm, g_list_count ? T(STR_GAME_DETAILS) : NULL, T(STR_SEARCH), T(STR_BACK));
+    }
 }
 
 /* Live hot-reloadable Console Typography Selector (0=ChakraPetch, 1=Nunito, 2=GamePocket, 3=SourceSans3) */
@@ -1656,7 +1670,7 @@ static void render_settings(const CuratorPalette *P) {
         hit_add(16, ry, C_W - 38, row_h, HIT_SETTING_ROW, idx, 0);
     }
     draw_scrollbar(g_fb, P, C_W - 14, by, bh, g_st.scroll, SETTINGS_COUNT, vis);
-    render_footer(P, T(STR_CONFIRM), NULL, NULL, T(STR_BACK));
+    render_footer(P, T(STR_CONFIRM), NULL, T(STR_SEARCH), T(STR_BACK));
 }
 
 /* ---- OVERLAYS ---- */
@@ -2132,7 +2146,7 @@ static void act_activate_home_item(int ri, int col) {
         if (col == 0) attempt_launch_game(row->spotlight_gi);
         else          act_open_details_tab(row->spotlight_gi, 1);
     } else if (row->kind == HROW_GAME_SHELF && col >= 0 && col < row->count) {
-        act_open_details_tab(row->items[col], 0);
+        attempt_launch_game(row->items[col]);
     } else if (row->kind == HROW_JOURNEY_SHELF && col >= 0 && col < row->count) {
         int gi = row->items[col];
         const CspJourneyHdr *jh = csp_journey_hdr(row->spotlight_gi);
@@ -2566,11 +2580,10 @@ static void handle_input(void) {
     if ((g_st.screen == SCR_HOME || g_st.screen == SCR_LIBRARY) && input_was_pressed(FROG_BTN_SELECT)) {
         open_surprise_modal(); return;
     }
-    if (input_was_pressed(FROG_BTN_X) && g_st.screen != SCR_SEARCH && g_st.screen != SCR_SETTINGS) {
+    if (input_was_pressed(FROG_BTN_X)) {
         curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
-        if (g_st.screen == SCR_RADAR) { vault_open_museum(); return; }
         g_search_kbd_focus = 1;
-        nav_push(SCR_SEARCH, 0);
+        if (g_st.screen != SCR_SEARCH) nav_push(SCR_SEARCH, 0);
         return;
     }
 
@@ -2589,6 +2602,7 @@ static void handle_input(void) {
     }
 
     if (g_st.focus_zone == 0) {
+        if (btn_back_pressed()) { g_st.focus_zone = 1; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return; }
         if (input_was_pressed(FROG_BTN_LEFT) && g_st.nav_tab > 0) { nav_switch_top_tab(g_st.nav_tab - 1); g_st.focus_zone = 0; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
         else if (input_was_pressed(FROG_BTN_RIGHT) && g_st.nav_tab < 3) { nav_switch_top_tab(g_st.nav_tab + 1); g_st.focus_zone = 0; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
         else if (input_was_pressed(FROG_BTN_DOWN) || btn_confirm_pressed()) { g_st.focus_zone = 1; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
@@ -2634,16 +2648,6 @@ static void handle_input(void) {
             if (row->kind == HROW_HERO && col < row->count) act_open_details_tab(row->items[col], 0);
             else if (row->kind == HROW_SPOTLIGHT && row->spotlight_gi >= 0) act_open_details_tab(row->spotlight_gi, 0);
             else if ((row->kind == HROW_GAME_SHELF || row->kind == HROW_JOURNEY_SHELF) && col >= 0 && col < row->count) act_open_details_tab(row->items[col], 0);
-            else if (row->kind == HROW_VAULT_PORTALS && col >= 0 && col < row->count) {
-                act_activate_home_item(g_st.sel, col);
-            } else if (row->kind == HROW_QUICKPICK && col >= 0 && col < row->count) {
-                if (col == 5)      open_mystery_modal();
-                else if (col == 6) act_open_voices(0);
-                else if (col == 7) act_open_entities(0);
-                else if (col == 8) act_open_radar(0);
-                else if (col == 9) act_open_brazil_shelf(0);
-                else               open_what_to_play_modal(col);
-            }
         } else if (btn_confirm_pressed() && row) {
             act_activate_home_item(g_st.sel, g_home_row_sel[g_st.sel]);
         }
@@ -2927,7 +2931,7 @@ static void handle_input(void) {
         if (g_st.sub_tab == 0) {
             /* MODE 0: ACERVO (100% of library, global A-Z, Turbo Scroll + Floating Letter + L2/START A-Z + SELECT Filter!) */
             if (g_list_dirty) rebuild_acervo_list();
-            if ((input_was_pressed(FROG_BTN_L2) || input_was_pressed(FROG_BTN_START)) && g_list_count > 0) {
+            if (input_was_pressed(FROG_BTN_L2) && g_list_count > 0) {
                 compute_letter_buckets(); g_letter_picker_open = 1; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return;
             }
             if (input_was_pressed(FROG_BTN_SELECT)) {
@@ -2938,7 +2942,7 @@ static void handle_input(void) {
                 show_toast((g_prefs.language == LANG_PT ? qn_pt : qn_en)[g_acervo_quick_filter]);
                 return;
             }
-            if (input_was_pressed(FROG_BTN_Y)) {
+            if (input_was_pressed(FROG_BTN_START)) {
                 g_acervo_plat_filter = (g_acervo_plat_filter + 1) % (MAX_PLATFORMS + 1);
                 g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return;
             }
@@ -2950,7 +2954,8 @@ static void handle_input(void) {
                 if (biglist_turbo_step(1, cols, 1)) curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
             } else if (input_repeat(FROG_BTN_LEFT) && g_st.sel > 0) { g_st.sel--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
             else if (input_repeat(FROG_BTN_RIGHT) && g_st.sel + 1 < g_list_count) { g_st.sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
-            else if (btn_confirm_pressed() && g_st.sel < g_list_count) act_open_details_tab(g_list_idx[g_st.sel], 0);
+            else if (input_was_pressed(FROG_BTN_Y) && g_st.sel < g_list_count) act_open_details_tab(g_list_idx[g_st.sel], 0);
+            else if (btn_confirm_pressed() && g_st.sel < g_list_count) attempt_launch_game(g_list_idx[g_st.sel]);
         } else if (g_st.sub_tab == 1) {
             /* MODE 1: SMART VISUAL TIMELINE (Zero empty years + Fast Year Jump + Franchise Evolution + Play Through History!) */
             tl_ensure_ready();
@@ -3050,7 +3055,7 @@ static void handle_input(void) {
                 }
             } else {
                 if (g_list_dirty) rebuild_percursos_slice_list();
-                if ((input_was_pressed(FROG_BTN_L2) || input_was_pressed(FROG_BTN_START)) && g_list_count > 0) {
+                if (input_was_pressed(FROG_BTN_L2) && g_list_count > 0) {
                     compute_letter_buckets(); g_letter_picker_open = 1; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return;
                 }
                 if (input_was_pressed(FROG_BTN_SELECT)) {
@@ -3184,13 +3189,12 @@ static void handle_input(void) {
         else if (btn_confirm_pressed() && g_st.sel < sb->count) attempt_launch_game(sb->games[g_st.sel]);
     } else if (g_st.screen == SCR_SEARCH) {
         if (btn_back_pressed()) { if (!g_search_kbd_focus) g_search_kbd_focus = 1; else { curator_sfx(CSFX_BACK, g_prefs.ui_sounds); nav_pop(); } return; }
-        if (input_was_pressed(FROG_BTN_X)) { g_search_query[0] = '\0'; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; return; }
         if (g_search_kbd_focus) {
             if (input_repeat(FROG_BTN_LEFT))  g_search_kbd_c = (g_search_kbd_c + 9) % 10;
             if (input_repeat(FROG_BTN_RIGHT)) g_search_kbd_c = (g_search_kbd_c + 1) % 10;
             if (input_repeat(FROG_BTN_UP))    g_search_kbd_r = (g_search_kbd_r + 3) % 4;
             if (input_repeat(FROG_BTN_DOWN))  g_search_kbd_r = (g_search_kbd_r + 1) % 4;
-            if (input_was_pressed(FROG_BTN_Y) && g_list_count > 0) { g_search_kbd_focus = 0; return; }
+            if (input_was_pressed(FROG_BTN_START) && g_list_count > 0) { g_search_kbd_focus = 0; return; }
             if (btn_confirm_pressed()) {
                 char ch = KBD_ROWS[g_search_kbd_r][g_search_kbd_c];
                 size_t l = strlen(g_search_query);
@@ -3803,7 +3807,11 @@ int curator_handle_click(int x, int y) {
                 res_slot_free(&g_res.lightbox, &g_res.mem_lightbox_bytes);
                 curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return 1;
             case HIT_TOP_TAB: nav_switch_top_tab(h->a); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
-            case HIT_TOP_SEARCH: curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); g_search_kbd_focus = 1; nav_push(SCR_SEARCH, 0); return 1;
+            case HIT_TOP_SEARCH:
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                g_search_kbd_focus = 1;
+                if (g_st.screen != SCR_SEARCH) nav_push(SCR_SEARCH, 0);
+                return 1;
             case HIT_TOP_THEME:
                 if (g_prefs.high_contrast) g_prefs.high_contrast = 0;
                 else g_prefs.appearance = curator_active_palette()->is_dark ? APPEAR_DAY : APPEAR_NIGHT;
@@ -4304,6 +4312,7 @@ int curator_qa_focus_zone(void)        { return g_st.focus_zone; }
 int curator_qa_series_count(void)      { return g_series_count; }
 int curator_qa_random_series_idx(void) { return g_random_series_idx; }
 int curator_qa_find_game(const char *id) { return cdb3_find_id(id); }
+int curator_qa_blocked_launch_game(void) { return g_error_modal ? g_error_game_idx : -1; }
 int curator_qa_preview_game(void) {
     if (g_st.screen == SCR_DETAILS) return g_st.param;
     if (g_st.screen == SCR_HOME && g_st.sel == 0 && g_home_rows[0].kind == HROW_HERO)

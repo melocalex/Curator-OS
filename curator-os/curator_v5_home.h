@@ -821,10 +821,12 @@ static void render_home(const CuratorPalette *P) {
 
             const char *play = (!g_storage_ok || g_force_storage_err) ? T(STR_RETRY_STORAGE)
                              : gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
-            draw_primary_btn(g_fb, P, 18, actions_y, 164, 30, play, 0, 0);
-            hit_add(18, actions_y, 164, 30, HIT_HOME_HERO_PLAY, cur_col, 0);
-            draw_action_hint(g_fb, P, 195, actions_y + 6, "Y", T(STR_GAME_DETAILS));
-            hit_add(190, actions_y, text_w - 174, 30, HIT_HOME_HERO_DETAIL, gi, 0);
+            int next_x = draw_face_command(g_fb, P, 18, actions_y + 2, glyph_confirm()[0],
+                                           play, 1, text_w / 2);
+            hit_add(14, actions_y - 2, next_x - 18, 32, HIT_HOME_HERO_PLAY, cur_col, 0);
+            draw_face_command(g_fb, P, next_x, actions_y + 2, 'Y', T(STR_GAME_DETAILS),
+                              1, art_x - next_x - 8);
+            hit_add(next_x, actions_y - 2, art_x - next_x - 8, 32, HIT_HOME_HERO_DETAIL, gi, 0);
 
             int width = (C_W - 32 - (row->count - 1) * 8) / row->count;
             for (int k = 0; k < row->count; k++) {
@@ -926,7 +928,6 @@ static void render_home(const CuratorPalette *P) {
             int b2w = typo_measure(TYPE_ACTION, T(STR_LEARN_STORY)) + 28;
             if (b2w < 164) b2w = 164;
             draw_primary_btn(g_fb, P, rx, btn_y, b1w, 32, T(STR_PLAY), row_foc && cur_col == 0, 0);
-            icon_play(g_fb, rx + 12, btn_y + 10, P->on_accent);
             hit_add(rx, btn_y, b1w, 32, HIT_HOME_SPOT_PLAY, gi, 0);
             draw_secondary_btn(g_fb, P, rx + b1w + 10, btn_y, b2w, 32, T(STR_LEARN_STORY), row_foc && cur_col == 1, 0);
             hit_add(rx + b1w + 10, btn_y, b2w, 32, HIT_HOME_SPOT_STORY, gi, 0);
@@ -1141,11 +1142,6 @@ static void render_home(const CuratorPalette *P) {
             int x = 14;
             if (lead->count > 1)
                 x = draw_action_hint(g_fb, P, x, fy + 7, "◀ ▶", g_prefs.language == LANG_PT ? "Escolher jogo" : "Pick a game");
-            int gi = lead->items[g_home_row_sel[g_st.sel]];
-            const char *action = (!g_storage_ok || g_force_storage_err) ? T(STR_RETRY_STORAGE)
-                               : gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
-            x = draw_action_hint(g_fb, P, x, fy + 7, glyph_confirm(), action);
-            x = draw_action_hint(g_fb, P, x, fy + 7, "Y", T(STR_GAME_DETAILS));
             x = draw_action_hint(g_fb, P, x, fy + 7, "X", T(STR_SEARCH));
             if (gm_count() > lead->count) {
                 int end = draw_action_hint(g_fb, P, x, fy + 7, "START", g_prefs.language == LANG_PT ? "Trocar jogos" : "New picks");
@@ -1157,8 +1153,13 @@ static void render_home(const CuratorPalette *P) {
         int max_x = pill_left - 8;
         int fx = 14;
         const char *h_keys[4] = { glyph_confirm(), "Y", "X", "SEL" };
-        const char *h_lbls[4] = { T(STR_CONFIRM), T(STR_GAME_DETAILS), T(STR_SEARCH), T(STR_SURPRISE_ME) };
+        HomeRowKind kind = g_home_rows[g_st.sel].kind;
+        int game = g_st.focus_zone == 1 && kind == HROW_GAME_SHELF;
+        int info = g_st.focus_zone == 1 && (game || kind == HROW_JOURNEY_SHELF || kind == HROW_SPOTLIGHT);
+        const char *h_lbls[4] = { game ? T(STR_PLAY) : T(STR_CONFIRM), info ? T(STR_GAME_DETAILS) : NULL,
+                                  T(STR_SEARCH), T(STR_SURPRISE_ME) };
         for (int hi = 0; hi < 4; hi++) {
+            if (!h_lbls[hi]) continue;
             int kw = typo_measure(TYPE_BADGE, h_keys[hi]) + 10;
             if (kw < 20) kw = 20;
             int need = kw + 5 + typo_measure(TYPE_META, h_lbls[hi]);

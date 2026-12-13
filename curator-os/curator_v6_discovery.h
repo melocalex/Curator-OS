@@ -587,8 +587,9 @@ static void render_radar(const CuratorPalette *P) {
         x = draw_action_hint(g_fb, P, x, 455, "Y", pt ? "Dossiê" : "Dossier");
         hit_add(left, 448, x - left, 32, HIT_V6_RADAR_DOSSIER, gi, 0);
     }
+    x = draw_action_hint(g_fb, P, x, 455, "X", T(STR_SEARCH));
     int left = x;
-    x = draw_action_hint(g_fb, P, x, 455, "X", pt ? "Museu" : "Museum");
+    x = draw_action_hint(g_fb, P, x, 455, "R2", pt ? "Museu" : "Museum");
     hit_add(left, 448, x - left, 32, HIT_VAULT_MUSEUM, 0, 0);
     x = draw_action_hint(g_fb, P, x, 455, "L2", pt ? "Filtro" : "Filter");
     x = draw_action_hint(g_fb, P, x, 455, "SEL", pt ? "Sortear" : "Shuffle");
@@ -597,6 +598,7 @@ static void render_radar(const CuratorPalette *P) {
 
 static void handle_radar_input(void) {
     int row = g_st.sub_tab, pos = g_st.sel, n = vault_count[row];
+    if (input_was_pressed(FROG_BTN_R2)) { vault_open_museum(); return; }
     if (btn_back_pressed()) { nav_pop(); curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return; }
     if (input_was_pressed(FROG_BTN_START)) { act_open_fm_session(0); return; }
     if (input_was_pressed(FROG_BTN_L2)) {
@@ -742,10 +744,9 @@ static void render_brazil_shelf(const CuratorPalette *P) {
 
         int by = stage_y + stage_h - 42;
         if (gm_avail(gi)) {
-            draw_primary_btn_ex(g_fb, P, lx, by, 134, 32, T(STR_PLAY), 1, TYPE_ACTION, 1);
-            icon_play(g_fb, lx + 12, by + 10, P->on_accent);
+            draw_face_command(g_fb, P, lx, by + 4, glyph_confirm()[0], T(STR_PLAY), 1, 134);
             hit_add(lx, by, 134, 32, HIT_V6_BR_PLAY, gi, 0);
-            draw_secondary_btn(g_fb, P, lx + 144, by, 152, 32, T(STR_GAME_DETAILS), 0, 0);
+            draw_face_command(g_fb, P, lx + 144, by + 4, 'Y', T(STR_GAME_DETAILS), 1, 152);
             hit_add(lx + 144, by, 152, 32, HIT_V6_BR_DOSSIER, gi, 0);
         } else {
             draw_primary_btn_ex(g_fb, P, lx, by, 176, 32, T(STR_GAME_DETAILS), 1, TYPE_ACTION, 1);

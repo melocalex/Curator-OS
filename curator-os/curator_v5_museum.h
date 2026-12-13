@@ -433,7 +433,7 @@ static void render_museum(const CuratorPalette *P) {
         draw_role_text(g_fb, 18, bar_y + 2, 236, hdr, P->text, TYPE_ACTION);
 
         char flt[64];
-        snprintf(flt, sizeof(flt), "Y · %s",
+        snprintf(flt, sizeof(flt), "START · %s",
                  g_acervo_plat_filter == 0 ? (pt ? "Console: Todos" : "Console: All")
                                            : db_platform_name(g_platforms[g_acervo_plat_filter - 1].id));
         int fw = typo_measure(TYPE_META, flt) + 16;
@@ -1200,12 +1200,13 @@ static void render_museum(const CuratorPalette *P) {
         int wing_focus = g_st.sub_tab == 0 && g_st.focus_zone == 4;
         int pt = g_prefs.language == LANG_PT;
         const char *action = wing_focus ? (pt ? "Entrar" : "Enter")
+                           : g_st.sub_tab == 0 && g_st.focus_zone == 1 ? T(STR_PLAY)
                            : g_st.sub_tab == 3 ? (pt ? "Ler" : "Read") : T(STR_CONFIRM);
         fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), action);
         if (wing_focus) {
             fx = draw_action_hint(g_fb, P, fx, fy + 7, "D-Pad", pt ? "Escolher ala" : "Choose wing");
         } else if (g_st.sub_tab == 0) {
-            if (fx + 76 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", "Console");
+            if (g_st.focus_zone == 1 && fx + 105 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
             if (fx + 56 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", "A-Z");
             if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
         } else if (g_st.sub_tab == 1) {

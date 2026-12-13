@@ -29,7 +29,7 @@ sys.path.insert(0, str(REPO / "tools"))
 from curator_store_v3 import norm_ascii
 from emulator import RealFrogUISession
 from tools.test_v56_features import (
-    BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_LEFT, BTN_R1, BTN_R2, BTN_RIGHT, BTN_SELECT, BTN_START, BTN_UP, BTN_Y,
+    BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_LEFT, BTN_R1, BTN_R2, BTN_RIGHT, BTN_SELECT, BTN_START, BTN_UP, BTN_X, BTN_Y,
     SCR_DETAILS, SCR_HOME, SCR_MUSEUM, save_png,
 )
 
@@ -142,6 +142,50 @@ def main() -> int:
     check("Home compares 12 distinct games across four sets on a fresh profile",
           len(set(picks)) == 12, str(picks))
 
+    # A blocked SD lets us inspect which game reaches the real launcher, without running a ROM.
+    lib.curator_qa_set_prefs(1, 0, 0, 0, 1)
+    for screen in (SCR_HOME, 2, SCR_MUSEUM, 10, SCR_RADAR, 14):
+        if screen == SCR_RADAR:
+            lib.curator_qa_open_radar(0)
+        else:
+            lib.curator_qa_goto(screen, 0, 0, 0)
+        step()
+        press(BTN_Y)
+        assert lib.curator_qa_screen() == SCR_DETAILS
+        game = lib.curator_qa_preview_game()
+        press(BTN_B)
+        assert lib.curator_qa_screen() == screen
+        press(BTN_A)
+        assert lib.curator_qa_blocked_launch_game() == game
+        press(BTN_B)
+    check("Six game browsers use A to play and Y for the same game's dossier", True)
+
+    lib.curator_qa_goto(8, 0, 0, 0)  # Reach Swap A/B via the actual Settings menu.
+    step()
+    for _ in range(14):
+        press(BTN_DOWN)
+    assert lib.curator_qa_sel() == 14
+    press(BTN_A)
+    lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
+    step()
+    game = lib.curator_qa_preview_game()
+    press(BTN_B)
+    swapped = lib.curator_qa_blocked_launch_game() == game
+    press(BTN_A)
+    press(BTN_Y)
+    press(BTN_A)
+    check("Swapped B confirms and A returns to the same Home game",
+          swapped and lib.curator_qa_screen() == SCR_HOME and lib.curator_qa_preview_game() == game)
+    lib.curator_qa_goto(8, 0, 0, 0)
+    step()
+    for _ in range(14):
+        press(BTN_DOWN)
+    assert lib.curator_qa_sel() == 14
+    press(BTN_B)
+    lib.curator_qa_set_prefs(1, 0, 0, 0, 0)
+    lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
+    step()
+
     # Use the real Home portal and verify that Back restores its focus.
     press(BTN_DOWN)
     openings = []
@@ -164,7 +208,11 @@ def main() -> int:
     assert lib.curator_qa_sel() == 1
     press(BTN_DOWN)
     assert lib.curator_qa_sel() == 2
-    press(9)  # X opens the Museum from the vault.
+    press(BTN_X)
+    assert lib.curator_qa_screen() == 7  # Search
+    press(BTN_B)
+    assert (lib.curator_qa_screen(), lib.curator_qa_subtab(), lib.curator_qa_sel()) == (SCR_RADAR, 1, 2)
+    press(BTN_R2)  # Museum
     assert lib.curator_qa_screen() == SCR_MUSEUM
     press(BTN_B)
     check("Museum returns to the selected cartridge", (lib.curator_qa_screen(), lib.curator_qa_subtab(), lib.curator_qa_sel()) == (SCR_RADAR, 1, 2))

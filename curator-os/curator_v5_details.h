@@ -194,13 +194,11 @@ static void render_details(const CuratorPalette *P) {
                 int pw = typo_measure(TYPE_ACTION, act) + 44;
                 if (pw < 176) pw = 176; if (pw > 236) pw = 236;
                 draw_primary_btn_ex(g_fb, P, rx, btn_y, pw, 34, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 1);
-                icon_play(g_fb, rx + 12, btn_y + 11, P->on_accent);
                 hit_add(rx, btn_y, pw, 34, HIT_DET_PLAY, 0, 0);
                 const char *fav_s = fav ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
                                         : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
                 int fw = typo_measure(TYPE_ACTION, fav_s) + 40; if (fw < 114) fw = 114;
                 draw_secondary_btn(g_fb, P, rx + pw + 10, btn_y, fw, 34, fav_s, btn_foc && g_st.sel == 1, 0);
-                icon_star(g_fb, rx + pw + 18, btn_y + 11, fav ? P->warning : P->text2, fav);
                 hit_add(rx + pw + 10, btn_y, fw, 34, HIT_DET_FAV, 0, 0);
             } else {
                 draw_secondary_btn(g_fb, P, rx, btn_y, 174, 34, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
@@ -221,13 +219,11 @@ static void render_details(const CuratorPalette *P) {
                 int pw = typo_measure(TYPE_ACTION, act) + 44;
                 if (pw < 176) pw = 176; if (pw > rw - 134) pw = rw - 134;
                 draw_primary_btn_ex(g_fb, P, rx, btn_y, pw, 34, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
-                icon_play(g_fb, rx + 12, btn_y + 11, P->on_accent);
                 hit_add(rx, btn_y, pw, 34, HIT_DET_PLAY, 0, 0);
                 const char *fav_s = fav ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
                                         : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
                 int fw = typo_measure(TYPE_ACTION, fav_s) + 40; if (fw < 114) fw = 114;
                 draw_secondary_btn(g_fb, P, rx + pw + 10, btn_y, fw, 34, fav_s, btn_foc && g_st.sel == 1, 0);
-                icon_star(g_fb, rx + pw + 18, btn_y + 11, fav ? P->warning : P->text2, fav);
                 hit_add(rx + pw + 10, btn_y, fw, 34, HIT_DET_FAV, 0, 0);
             } else {
                 draw_secondary_btn(g_fb, P, rx, btn_y, 174, 34, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
@@ -246,12 +242,10 @@ static void render_details(const CuratorPalette *P) {
             if (avail) {
                 const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
                 draw_primary_btn_ex(g_fb, P, rx, btn_y, 176, 32, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
-                icon_play(g_fb, rx + 12, btn_y + 10, P->on_accent);
                 hit_add(rx, btn_y, 176, 32, HIT_DET_PLAY, 0, 0);
                 const char *fav_s = fav ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
                                         : (g_prefs.language == LANG_PT ? "Favoritar" : "Favorite");
                 draw_secondary_btn(g_fb, P, rx + 186, btn_y, 122, 32, fav_s, btn_foc && g_st.sel == 1, 0);
-                icon_star(g_fb, rx + 194, btn_y + 10, fav ? P->warning : P->text2, fav);
                 hit_add(rx + 186, btn_y, 122, 32, HIT_DET_FAV, 0, 0);
             } else {
                 draw_secondary_btn(g_fb, P, rx, btn_y, 176, 32, T(STR_WANT_TO_PLAY), btn_foc && g_st.sel == 0, 0);
