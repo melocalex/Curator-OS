@@ -46,6 +46,7 @@
 #include "curator_res.h"
 #include "curator_model.h"
 #include "curator_emu.h"
+#include "curator_v7_ra.h"
 #include "curator_search.h"
 #include "curator_layout.h"
 #include "curator_series.h"
@@ -477,6 +478,7 @@ static void rebuild_current_list(void) {
             if (g_st.filter_mode == 3 && !gm_fav(i)) continue;
             if (g_st.filter_mode == 4 && (gm_playtime(i) > 0 || gm_recent_rank(i) > 0)) continue;
             if (g_st.filter_mode == 5 && !gm_is_2p(i)) continue;
+            if (g_st.filter_mode == 6 && !ra_has_verified_set(i)) continue;
             g_list_idx[g_list_count++] = i;
         }
         g_sort_cmp_mode = g_st.sort_mode;
@@ -543,6 +545,10 @@ static void rebuild_current_list(void) {
         for (int i = 0; i < n; i++) if (gm_status(i) != USTATUS_NONE) g_list_idx[g_list_count++] = i;
     } else if (g_st.screen == SCR_LIBRARY && g_st.sub_tab == 4) {
         rebuild_virtual_shelf_list();
+    } else if (g_st.screen == SCR_LIBRARY && g_st.sub_tab == 5) {
+        for (int i = 0; i < n; i++) {
+            if (!gm_hidden(i) && ra_has_verified_set(i)) g_list_idx[g_list_count++] = i;
+        }
     }
 
     if (prev_gid >= 0 && g_list_count > 0) {
@@ -784,14 +790,27 @@ static void attempt_launch_game(int gi) {
                is_port ? "standalone" : eff_core_so, (long)(st_core.st_size / 1024),
                rom_mnt, (long)(st_rom.st_size / 1024));
 
-    /* 3. Rename frogui_launch.txt LAST so zhijack.sh never SIGKILLs us mid-write! */
+    /* 3. If RA is enabled + verified ROM + RA-capable core + offline patch cached, launch via transparent RA proxy! */
+    char final_core_mnt[256];
+    snprintf(final_core_mnt, sizeof(final_core_mnt), "%s", core_mnt);
+    if (!is_port) {
+        char proxy_core[256];
+        if (ra_prepare_proxy_launch(SD_ROOT, gi, gm_id(gi), gm_use_ptbr(gi),
+                                    core_mnt, g_prefs.language == LANG_PT,
+                                    proxy_core, sizeof(proxy_core))) {
+            snprintf(final_core_mnt, sizeof(final_core_mnt), "%s", proxy_core);
+            clog_write("PLAY", "RA_PROXY_ENGAGED id=%s real_core=%s", gm_id(gi), core_mnt);
+        }
+    }
+
+    /* 4. Rename frogui_launch.txt LAST so zhijack.sh never SIGKILLs us mid-write! */
     char lf[512], ltmp[520];
     snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
     snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
     FILE *f = fopen(ltmp, "w");
     if (f) {
         if (is_port) fprintf(f, "standalone\n%s\n", rom_mnt);
-        else         fprintf(f, "%s\n%s\n", core_mnt, rom_mnt);
+        else         fprintf(f, "%s\n%s\n", final_core_mnt, rom_mnt);
         fflush(f); fsync(fileno(f)); fclose(f);
         rename(ltmp, lf);
     } else {
@@ -1028,22 +1047,23 @@ static void render_library(const CuratorPalette *P) {
     int large = g_prefs.text_large;
     int y = 52;
 
-    const char *sub_lbls[5] = {
+    const char *sub_lbls[6] = {
         T(STR_CONSOLES), T(STR_FAVORITES), T(STR_COLLECTIONS), T(STR_WANT_TO_PLAY),
-        g_prefs.language == LANG_PT ? "Prateleira" : "My Shelf"
+        g_prefs.language == LANG_PT ? "Prateleira" : "My Shelf",
+        g_prefs.language == LANG_PT ? "Conquistas RA" : "Achievements"
     };
     int tx = 16;
-    for (int i = 0; i < 5; i++) {
+    for (int i = 0; i < 6; i++) {
         const char *lbl = sub_lbls[i];
-        int tw = typo_measure(TYPE_ACTION, lbl) + 16;
+        int tw = typo_measure(TYPE_META, lbl) + 14;
         int active = (g_st.sub_tab == i);
         int foc = (g_st.focus_zone == 2 && g_st.sub_tab == i);
         fill_rounded(g_fb, tx, y, tw, 28, 8, active ? P->accent : P->surface, 255);
         if (!active) stroke_rounded(g_fb, tx, y, tw, 28, 8, 1, P->separator);
         if (foc) draw_focus_ring(g_fb, P, tx, y, tw, 28, 8, active);
-        draw_role_text(g_fb, tx + 8, y + 5, tw - 12, lbl, active ? P->on_accent : P->text, TYPE_ACTION);
+        draw_role_text(g_fb, tx + 7, y + 6, tw - 10, lbl, active ? P->on_accent : P->text, TYPE_META);
         hit_add(tx, y, tw, 28, HIT_LIB_SUBTAB, i, 0);
-        tx += tw + 6;
+        tx += tw + 5;
     }
 
     int body_y = y + 36;
@@ -1157,10 +1177,27 @@ static void render_library(const CuratorPalette *P) {
                 fill_rounded(g_fb, 16, cy, C_W - 38, row_h, 8, foc ? P->raised : P->surface, 255);
                 if (foc) draw_focus_ring(g_fb, P, 16, cy, C_W - 38, row_h, 8, 0);
                 draw_game_art(g_fb, P, gi, RES_VAR_THUMB, 24, cy + 5, row_h - 10, row_h - 10, 1);
-                draw_role_text(g_fb, 24 + row_h, cy + 5, C_W - 220, gm_title(gi), P->text, TYPE_ACTION);
-                draw_role_text(g_fb, 24 + row_h, cy + 23, 260, gm_plat_name(gi), P->text2, TYPE_META);
-                const char *av = gm_avail(gi) ? (gm_has_ptbr(gi) ? "PT-BR" : T(STR_AVAILABLE)) : T(STR_NOT_IN_LIBRARY);
-                draw_role_text(g_fb, C_W - 155, cy + 12, 124, av, gm_avail(gi) ? P->positive : P->warning, TYPE_BADGE);
+                draw_role_text(g_fb, 24 + row_h, cy + 5, C_W - 230, gm_title(gi), P->text, TYPE_ACTION);
+                if (g_st.sub_tab == 5) {
+                    const RaIndexRec *ra_r = ra_lookup_game(gi);
+                    char rasub[96], rabadge[48];
+                    snprintf(rasub, sizeof(rasub), "%s · %s", gm_plat_name(gi),
+                             ra_r ? ra_recommended_core_name(ra_r->core_id) : "");
+                    draw_role_text(g_fb, 24 + row_h, cy + 23, 280, rasub, P->text2, TYPE_META);
+                    if (ra_r) {
+                        int unl = ra_user_unlocked_count(ra_r->ra_game_id);
+                        if (unl >= 0) snprintf(rabadge, sizeof(rabadge), "%d/%u · %u pts", unl, (unsigned)ra_r->num_achievements, (unsigned)ra_r->points);
+                        else          snprintf(rabadge, sizeof(rabadge), "%u %s · %u pts", (unsigned)ra_r->num_achievements, g_prefs.language == LANG_PT ? "conq." : "ach.", (unsigned)ra_r->points);
+                    } else {
+                        snprintf(rabadge, sizeof(rabadge), "RA");
+                    }
+                    int rw = typo_measure(TYPE_BADGE, rabadge);
+                    draw_role_text(g_fb, C_W - 30 - rw, cy + 12, rw + 4, rabadge, P->warning, TYPE_BADGE);
+                } else {
+                    draw_role_text(g_fb, 24 + row_h, cy + 23, 260, gm_plat_name(gi), P->text2, TYPE_META);
+                    const char *av = gm_avail(gi) ? (gm_has_ptbr(gi) ? "PT-BR" : T(STR_AVAILABLE)) : T(STR_NOT_IN_LIBRARY);
+                    draw_role_text(g_fb, C_W - 155, cy + 12, 124, av, gm_avail(gi) ? P->positive : P->warning, TYPE_BADGE);
+                }
                 hit_add(16, cy, C_W - 38, row_h, HIT_LIB_ITEM, idx, 0);
             }
             draw_scrollbar(g_fb, P, C_W - 14, body_y, body_h, g_st.scroll, g_list_count, vis);
@@ -1169,7 +1206,7 @@ static void render_library(const CuratorPalette *P) {
 
     render_footer(P, T(STR_CONFIRM),
                   g_st.sub_tab == 0 ? "Hardware" :
-                  (g_st.sub_tab == 1 || g_st.sub_tab == 3 || g_st.sub_tab == 4) ? T(STR_GAME_DETAILS) : NULL,
+                  (g_st.sub_tab == 1 || g_st.sub_tab == 3 || g_st.sub_tab == 4 || g_st.sub_tab == 5) ? T(STR_GAME_DETAILS) : NULL,
                   T(STR_SEARCH), T(STR_BACK));
     draw_random_discover_pill(P, C_H - 32, 0);
 }
@@ -1213,7 +1250,8 @@ static void render_console_browser(const CuratorPalette *P) {
                         : g_st.filter_mode == 1 ? T(STR_CLASSICS)
                         : g_st.filter_mode == 2 ? T(STR_PTBR_ONLY)
                         : g_st.filter_mode == 3 ? T(STR_FAVORITES)
-                        : g_st.filter_mode == 4 ? T(STR_UNPLAYED) : T(STR_COUCH_2P);
+                        : g_st.filter_mode == 4 ? T(STR_UNPLAYED)
+                        : g_st.filter_mode == 5 ? T(STR_COUCH_2P) : (pt ? "Conquistas RA" : "RA Sets");
     const char *srt_val = g_st.sort_mode == 3 ? (pt ? "Clássicos" : "Classics")
                         : g_st.sort_mode == 0 ? "A-Z"
                         : g_st.sort_mode == 1 ? T(STR_SORT_YEAR) : T(STR_SORT_PLAYTIME);
@@ -1267,9 +1305,10 @@ static void render_console_browser(const CuratorPalette *P) {
                 draw_game_art(g_fb, P, gi, RES_VAR_CARD, cx + 6, ry + 6, cw - 12, row_h - 44, 0);
                 draw_role_text(g_fb, cx + 8, ry + row_h - 34, cw - 16, gm_title(gi), P->text, TYPE_BADGE);
                 int yr = gm_year(gi);
-                char subg[32];
-                if (yr > 0) snprintf(subg, sizeof(subg), "%d%s", yr, gm_has_ptbr(gi) ? " · PT-BR" : "");
-                else        snprintf(subg, sizeof(subg), "%s", gm_has_ptbr(gi) ? "PT-BR" : gm_plat_name(gi));
+                int has_ra = (g_prefs.ra_enabled && ra_has_verified_set(gi));
+                char subg[40];
+                if (yr > 0) snprintf(subg, sizeof(subg), "%d%s%s", yr, gm_has_ptbr(gi) ? " · PT-BR" : "", has_ra ? " · RA" : "");
+                else        snprintf(subg, sizeof(subg), "%s%s", gm_has_ptbr(gi) ? "PT-BR" : gm_plat_name(gi), has_ra ? " · RA" : "");
                 draw_role_text(g_fb, cx + 8, ry + row_h - 17, cw - 16, subg, P->text2, TYPE_BADGE);
                 hit_add(cx, ry, cw, row_h, HIT_CON_ROW, idx, 0);
             }
@@ -1321,6 +1360,10 @@ static void render_console_browser(const CuratorPalette *P) {
             if (gm_fav(gi)) {
                 icon_star(g_fb, right_x - 12, ry + row_h / 2 - 6, P->warning, 1);
                 right_x -= 16;
+            }
+            if (g_prefs.ra_enabled && ra_has_verified_set(gi)) {
+                draw_role_text(g_fb, right_x - 20, ry + row_h / 2 - 7, 20, "RA", P->warning, TYPE_BADGE);
+                right_x -= 24;
             }
             if (gm_has_ptbr(gi)) {
                 draw_role_text(g_fb, right_x - 38, ry + row_h / 2 - 7, 38, "PT-BR", P->positive, TYPE_BADGE);
@@ -1601,7 +1644,7 @@ static const char *curator_apply_font_style(int style) {
 }
 
 /* ---- SCREEN 9: SETTINGS (with Live RAM, 24h Logs, Font Style, Grid View & In-OS Hardware Utilities!) ---- */
-#define SETTINGS_COUNT 24
+#define SETTINGS_COUNT 25
 
 static void render_settings(const CuratorPalette *P) {
     int large = g_prefs.text_large;
@@ -1610,7 +1653,7 @@ static void render_settings(const CuratorPalette *P) {
     /* Honest live instrumented RAM + 24h diagnostic log readout */
     size_t own_kb = (g_cdb3.mem_index_bytes + g_cdb3.mem_dossier_bytes + g_cdb3.mem_exhibit_bytes +
                      g_res.mem_cover_bytes + g_res.mem_hero_bytes + g_res.mem_lightbox_bytes +
-                     g_art_layout.alloc_bytes + sizeof(g_fb)) / 1024u;
+                     g_art_layout.alloc_bytes + g_ra.mem_bytes + sizeof(g_fb)) / 1024u;
     int log_files = 0; uint32_t log_bytes = 0;
     clog_get_stats(&log_files, &log_bytes);
     char info[128];
@@ -1634,6 +1677,7 @@ static void render_settings(const CuratorPalette *P) {
         T(STR_REDUCE_MOTION), T(STR_UI_SOUNDS), T(STR_AMBIENT_MUSIC), T(STR_SWAP_AB),
         pt ? "Retomar último jogo ao ligar" : "Boot straight to last game",
         pt ? "Diário Gamer & Passaporte"    : "Gaming Journal & Passport",
+        "RetroAchievements (Casual)",
         T(STR_MUSEUM_SHOWCASE),
         pt ? "Ajustar Relógio Offline"      : "Set Offline Clock",
         pt ? "Saúde & Logs (Últimas 24h)"   : "Health & Crash Logs (24h)",
@@ -1661,17 +1705,25 @@ static void render_settings(const CuratorPalette *P) {
     snprintf(vals[14], sizeof(vals[14]), "%s", g_prefs.swap_ab ? "B = OK / A = Back" : "A = OK / B = Back");
     snprintf(vals[15], sizeof(vals[15]), "%s", g_prefs.auto_relaunch ? T(STR_ON) : T(STR_OFF));
     snprintf(vals[16], sizeof(vals[16]), "%s", pt ? "Abrir >" : "Open >");
-    snprintf(vals[17], sizeof(vals[17]), "%s", pt ? "Iniciar >" : "Launch >");
-    snprintf(vals[18], sizeof(vals[18]), "%s", pt ? "Ajustar >" : "Set >");
-    snprintf(vals[19], sizeof(vals[19]), "%d %s >", log_files, pt ? "arq." : "files");
-    snprintf(vals[20], sizeof(vals[20]), "%s >",
+    if (g_prefs.ra_enabled) {
+        if (g_ra.profile_connected && g_ra.username[0])
+            snprintf(vals[17], sizeof(vals[17]), "%s (%d)", g_ra.username, g_ra.verified_set_count);
+        else
+            snprintf(vals[17], sizeof(vals[17]), pt ? "Ligado (%d ROMs)" : "On (%d ROMs)", g_ra.verified_set_count);
+    } else {
+        snprintf(vals[17], sizeof(vals[17]), "%s", T(STR_OFF));
+    }
+    snprintf(vals[18], sizeof(vals[18]), "%s", pt ? "Iniciar >" : "Launch >");
+    snprintf(vals[19], sizeof(vals[19]), "%s", pt ? "Ajustar >" : "Set >");
+    snprintf(vals[20], sizeof(vals[20]), "%d %s >", log_files, pt ? "arq." : "files");
+    snprintf(vals[21], sizeof(vals[21]), "%s >",
              strcmp(g_usb_state, "connected") == 0 ? (pt ? "Conectado" : "Connected") :
              strcmp(g_usb_state, "ready") == 0     ? (pt ? "Ativo" : "Active") :
              strcmp(g_usb_state, "waiting") == 0   ? (pt ? "Iniciando" : "Starting") :
                                                      (pt ? "Desligado" : "Off"));
-    snprintf(vals[21], sizeof(vals[21]), "MTP >");
-    snprintf(vals[22], sizeof(vals[22]), ">");
+    snprintf(vals[22], sizeof(vals[22]), "MTP >");
     snprintf(vals[23], sizeof(vals[23]), ">");
+    snprintf(vals[24], sizeof(vals[24]), ">");
 
     int by = 86, bh = C_H - 38 - by, row_h = large ? 42 : 36;
     int vis = bh / (row_h + 4); if (vis < 1) vis = 1;
@@ -2005,6 +2057,39 @@ static void act_apply_det_more(int gi, int row, int dir) {
             show_toast(pt ? "Abra o jogo e use o Menu para criar Save States"
                           : "Launch game and open Menu to create Save States");
         }
+    } else if (rk == DET_MORE_RA) {
+        const RaIndexRec *ra_r = ra_lookup_game(gi);
+        int act_ptbr = gm_use_ptbr(gi);
+        if (ra_r && (ra_r->flags & RA_FLAG_VERIFIED_ROM_SET)) {
+            if (act_ptbr && !(ra_r->flags & RA_FLAG_PTBR_HASH_SET) && (ra_r->flags & RA_FLAG_ORIG_HASH_SET)) {
+                gm_set_prefer_orig(gi, !gm_prefer_orig(gi));
+                db_save_user_status();
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                show_toast(pt ? "Edição alterada para Original (compatível com RA!)"
+                              : "Switched to verified Original ROM (RA compatible!)");
+            } else {
+                const char *rso = ra_recommended_core_so(ra_r->core_id);
+                if (rso[0]) {
+                    EmuGameOverride *o = emu_get_override(gm_id(gi), 1);
+                    if (o) {
+                        snprintf(o->core_so, sizeof(o->core_so), "%s", rso);
+                        emu_save_overrides();
+                    }
+                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                    char tb[120];
+                    snprintf(tb, sizeof(tb), pt ? "Core RA definido: %s (Casual · Sync via Mac Studio)"
+                                                : "RA Core set: %s (Casual · Sync via Mac Studio)",
+                             ra_recommended_core_name(ra_r->core_id));
+                    show_toast(tb);
+                }
+            }
+        } else if (ra_r && (ra_r->flags & RA_FLAG_DIFF_ROM_NEEDED)) {
+            show_toast(pt ? "Hash da ROM difere do RA oficial (outra revisão necessária)"
+                          : "Installed ROM hash differs from official RA set");
+        } else {
+            show_toast(pt ? "Conecte o SD no R36HD Studio para verificar o hash desta ROM"
+                          : "Connect SD in R36HD Studio to verify this ROM hash");
+        }
     } else if (rk == DET_MORE_CORE) {
         const EmuPlatCores *pc = emu_find_plat_cores(gm_plat_id(gi));
         if (!pc || pc->count <= 1) {
@@ -2241,10 +2326,18 @@ static void act_apply_setting(int idx, int dir) {
             emu_sync_frogui_settings(g_prefs.emu_scale_filter);
             break;
         case 16: open_journal_passport_modal(0); return;
-        case 17: launch_attract_mode_now(); return;
-        case 18: util_open_clock_modal(); break;
-        case 19: util_open_logs_modal(); break;
-        case 20: {
+        case 17:
+            g_prefs.ra_enabled = !g_prefs.ra_enabled;
+            show_toast(g_prefs.ra_enabled
+                ? (g_prefs.language == LANG_PT ? "RetroAchievements (Casual) ligado · Sync via R36HD Studio"
+                                               : "RetroAchievements (Casual) ON · Sync via R36HD Studio")
+                : (g_prefs.language == LANG_PT ? "RetroAchievements desligado · Emulador padrão sem alterações"
+                                               : "RetroAchievements OFF · Default emulator unchanged"));
+            break;
+        case 18: launch_attract_mode_now(); return;
+        case 19: util_open_clock_modal(); break;
+        case 20: util_open_logs_modal(); break;
+        case 21: {
             usb_refresh_state();
             if (strcmp(g_usb_state, "off") == 0 || strcmp(g_usb_state, "error") == 0) {
                 usb_live_set_enabled(1);
@@ -2253,7 +2346,7 @@ static void act_apply_setting(int idx, int dir) {
             clog_write("INFO", "UTIL_OPEN usb_live_modal state=%s", g_usb_state);
             break;
         }
-        case 21: {
+        case 22: {
             /* Stop USB live bridge synchronously first, then show visible MTP splash */
             char flagp[512];
             snprintf(flagp, sizeof(flagp), "%s/frogui/curator/usb_live_boot", SD_ROOT);
@@ -2266,8 +2359,8 @@ static void act_apply_setting(int idx, int dir) {
             clog_write("INFO", "UTIL_LAUNCH usb_mtp.sh (with splash)");
             break;
         }
-        case 22: res_clear_all(); show_toast(T(STR_CACHE_CLEARED)); break;
-        case 23: {
+        case 23: res_clear_all(); show_toast(T(STR_CACHE_CLEARED)); break;
+        case 24: {
             char lf[512], ltmp[520];
             snprintf(lf, sizeof(lf), "%s/cubegm/frogui_launch.txt", SD_ROOT);
             snprintf(ltmp, sizeof(ltmp), "%s.tmp", lf);
@@ -2668,7 +2761,7 @@ static void handle_input(void) {
     } else if (g_st.screen == SCR_LIBRARY) {
         if (g_st.focus_zone == 2) {
             if (input_was_pressed(FROG_BTN_LEFT) && g_st.sub_tab > 0) { g_st.sub_tab--; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; }
-            else if (input_was_pressed(FROG_BTN_RIGHT) && g_st.sub_tab < 4) { g_st.sub_tab++; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; }
+            else if (input_was_pressed(FROG_BTN_RIGHT) && g_st.sub_tab < 5) { g_st.sub_tab++; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; }
             else if (input_was_pressed(FROG_BTN_UP)) g_st.focus_zone = 0;
             else if (input_was_pressed(FROG_BTN_DOWN) || btn_confirm_pressed()) g_st.focus_zone = 1;
         } else if (g_st.sub_tab == 4 && g_st.focus_zone == 3) {
@@ -2680,7 +2773,7 @@ static void handle_input(void) {
             else if (btn_back_pressed()) { g_st.focus_zone = 1; curator_sfx(CSFX_BACK, g_prefs.ui_sounds); }
         } else {
             if (!input_is_pressed(FROG_BTN_R2) && input_was_pressed(FROG_BTN_L2) &&
-                (g_st.sub_tab == 1 || g_st.sub_tab == 3 || g_st.sub_tab == 4) &&
+                (g_st.sub_tab == 1 || g_st.sub_tab == 3 || g_st.sub_tab == 4 || g_st.sub_tab == 5) &&
                 g_st.sel >= 0 && g_st.sel < g_list_count) {
                 act_toggle_shelf_pin(g_list_idx[g_st.sel]);
                 return;
@@ -2705,7 +2798,7 @@ static void handle_input(void) {
                 open_hardware_modal(g_st.sel);
                 return;
             }
-            else if (input_was_pressed(FROG_BTN_Y) && (g_st.sub_tab == 1 || g_st.sub_tab == 3 || g_st.sub_tab == 4) && g_st.sel < g_list_count) act_open_details_tab(g_list_idx[g_st.sel], 0);
+            else if (input_was_pressed(FROG_BTN_Y) && (g_st.sub_tab == 1 || g_st.sub_tab == 3 || g_st.sub_tab == 4 || g_st.sub_tab == 5) && g_st.sel < g_list_count) act_open_details_tab(g_list_idx[g_st.sel], 0);
             else if (btn_confirm_pressed() && g_st.sel < max_n) {
                 curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
                 if (g_st.sub_tab == 0) {
@@ -2738,7 +2831,7 @@ static void handle_input(void) {
             else if (btn_confirm_pressed()) {
                 curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
                 if (g_st.sub_tab == 0) { if (g_st.sort_mode != 0) { g_st.sort_mode = 0; rebuild_current_list(); } compute_letter_buckets(); g_letter_picker_open = 1; }
-                else if (g_st.sub_tab == 1) { g_st.filter_mode = (g_st.filter_mode + 1) % 6; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; }
+                else if (g_st.sub_tab == 1) { g_st.filter_mode = (g_st.filter_mode + 1) % 7; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; }
                 else if (g_st.sub_tab == 2) { g_st.sort_mode = (g_st.sort_mode + 1) % 4; g_list_dirty = 1; }
                 else if (g_st.sub_tab == 3) { g_prefs.view_mode = !g_prefs.view_mode; curator_prefs_save(); }
             }
@@ -3273,6 +3366,7 @@ void retro_init(void) {
     db_load_all();
     v6_load_packs();
     v6_disc_load();
+    ra_init(SD_ROOT);
     prog_load(SD_ROOT);
     prog_recompute(0);
     csx_load(SD_ROOT);
@@ -3372,6 +3466,7 @@ static size_t read_os_rss_bytes(size_t *out_hwm) {
 }
 
 void retro_deinit(void) {
+    ra_shutdown();
     if (g_st.screen == SCR_ARTICLE) article_save_reading_progress(1);
     close_sound_museum();
     size_t hwm_b = 0;
@@ -3824,7 +3919,7 @@ int curator_handle_click(int x, int y) {
             case HIT_CON_TOOLBAR:
                 g_st.focus_zone = 2; g_st.sub_tab = h->a; curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
                 if (h->a == 0) { if (g_st.sort_mode != 0) { g_st.sort_mode = 0; rebuild_current_list(); } compute_letter_buckets(); g_letter_picker_open = 1; }
-                else if (h->a == 1) { g_st.filter_mode = (g_st.filter_mode + 1) % 6; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; }
+                else if (h->a == 1) { g_st.filter_mode = (g_st.filter_mode + 1) % 7; g_st.sel = 0; g_st.scroll = 0; g_list_dirty = 1; }
                 else if (h->a == 2) { g_st.sort_mode = (g_st.sort_mode + 1) % 4; g_list_dirty = 1; }
                 else if (h->a == 3) { g_prefs.view_mode = !g_prefs.view_mode; curator_prefs_save(); }
                 return 1;

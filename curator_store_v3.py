@@ -633,6 +633,22 @@ def main() -> None:
     # Load supplementary JSON sources
     harvest = json.loads((DATA / "multi_source_harvest.json").read_text("utf-8")) if (DATA / "multi_source_harvest.json").is_file() else {}
     opinions_db = json.loads((DATA / "verified_opinions.json").read_text("utf-8")) if (DATA / "verified_opinions.json").is_file() else {}
+    # Local-only translated player comments overlay (git-ignored) so local CDB3 displays rich real voices
+    _local_ov_p = BASE / "cache" / "local_opinions_overlay.json"
+    if _local_ov_p.is_file():
+        try:
+            _loc_ov = json.loads(_local_ov_p.read_text("utf-8"))
+            for _gid, _ops in opinions_db.items():
+                if not isinstance(_ops, list) or _gid not in _loc_ov:
+                    continue
+                _tmap = _loc_ov[_gid]
+                for _o in _ops:
+                    _tid = str(_o.get("source_post_id") or "")
+                    if _tid and _tid in _tmap:
+                        _o["text_pt"] = _tmap[_tid]["text_pt"]
+                        _o["text_en"] = _tmap[_tid]["text_en"]
+        except Exception as _e:
+            print(f"Warning: local_opinions_overlay load skipped: {_e}", flush=True)
     exhibits_db = json.loads((DATA / "museum_exhibitions.json").read_text("utf-8")) if (DATA / "museum_exhibitions.json").is_file() else []
     gal_manifest = json.loads((DATA / "gallery_manifest.json").read_text("utf-8")) if (DATA / "gallery_manifest.json").is_file() else {}
     deep_dossiers = json.loads((DATA / "deep_dossiers.json").read_text("utf-8")) if (DATA / "deep_dossiers.json").is_file() else {}
@@ -852,16 +868,16 @@ def main() -> None:
         if gidxs:
             resolved_cols.append((cdef, gidxs))
 
-    # Apply verified bilingual dossiers (curated + 6,115 v6 Anthropic bilingual dossiers, structured multi-section!)
+    # Apply verified bilingual dossiers (clean game-focused sections: Story -> Gameplay -> Development -> Sound -> World -> Legacy!)
     SEC_HDRS_EN = [
-        ("why", "WHY IT MATTERS"), ("play", "HOW IT PLAYS"), ("dev", "BEHIND THE CARTRIDGE"),
+        ("why", "STORY"), ("play", "GAMEPLAY"), ("dev", "DEVELOPMENT"),
         ("audio", "SOUND & MUSIC"), ("world", "AROUND THE WORLD"), ("versions", "VERSIONS & PORTS"),
-        ("launch", "RECEPTION & VOICES"), ("legacy", "LEGACY"),
+        ("legacy", "LEGACY"),
     ]
     SEC_HDRS_PT = [
-        ("why", "POR QUE IMPORTA"), ("play", "COMO SE JOGA"), ("dev", "BASTIDORES & CRIAÇÃO"),
-        ("audio", "TRILHA & ÁUDIO"), ("world", "NO MUNDO & NO BRASIL"), ("versions", "VERSÕES & PLATAFORMAS"),
-        ("launch", "RECEPÇÃO & COMUNIDADE"), ("legacy", "LEGADO"),
+        ("why", "HISTÓRIA"), ("play", "GAMEPLAY"), ("dev", "BASTIDORES"),
+        ("audio", "TRILHA & ÁUDIO"), ("world", "NO BRASIL & NO MUNDO"), ("versions", "VERSÕES & PLATAFORMAS"),
+        ("legacy", "LEGADO"),
     ]
     for dgid, dd in deep_dossiers.items():
         gi = id_to_idx.get(dgid) or mig_map.get(dgid)

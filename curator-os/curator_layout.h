@@ -235,8 +235,7 @@ static void layout_draw_visible(uint16_t *fb, const CuratorPalette *P,
                 fill_rect(fb, x - 9, sy + 1, 3, 18, P->positive);
         }
         typo_apply((TypoRole)ln->role);
-        font_draw_text(fb, C_W, C_H, draw_x, sy, tmp, col);
-        (void)view_h;
+        font_draw_text_clipped(fb, C_W, C_H, draw_x, sy, tmp, col, draw_x - 2, clip_y0, C_W - draw_x, view_h);
     }
     font_set_render_scale(100);
 }

@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-13T06:04:45Z",
+  "hashing_engine": "RetroAchievements/rcheevos rc_hash (official MIT C library)",
+  "duration_s": 4.95,
+  "totals": {
+    "catalog_total": 6120,
+    "games_missing_rom": 4310,
+    "catalog_hint_unverified_rom_missing": 1961,
+    "roms_hashed_orig": 1784,
+    "games_with_installed_rom": 1787,
+    "games_hash_recognized": 503,
+    "games_with_official_set": 503,
+    "studio_runnable_with_ra": 503,
+    "r36hd_core_compatible": 503,
+    "unsupported_platform": 23,
+    "games_no_official_set_on_installed_rom": 1156,
+    "games_different_rom_version_needed": 128,
+    "roms_hashed_ptbr": 3,
+    "ptbr_hash_supported": 1
+  },
+  "ra_index_bin_bytes": 51869,
+  "ra_index_records": 2592,
+  "by_platform": {
+    "32x": {
+      "catalog_total": 32,
+      "games_missing_rom": 32,
+      "catalog_hint_unverified_rom_missing": 20
+    },
+    "SMS": {
+      "catalog_total": 323,
+      "games_missing_rom": 293,
+      "catalog_hint_unverified_rom_missing": 117,
+      "roms_hashed_orig": 29,
+      "games_with_installed_rom": 30,
+      "games_different_rom_version_needed": 2,
+      "games_hash_recognized": 10,
+      "games_with_official_set": 10,
+      "studio_runnable_with_ra": 10,
+      "r36hd_core_compatible": 10,
+      "games_no_official_set_on_installed_rom": 18,
+      "roms_hashed_ptbr": 1,
+      "ptbr_hash_supported": 1
+    },
+    "gb": {
+      "catalog_total": 1189,
+      "games_missing_rom": 1136,
+      "catalog_hint_unverified_rom_missing": 453,
+      "roms_hashed_orig": 53,
+      "games_with_installed_rom": 53,
+      "games_hash_recognized": 18,
+      "games_with_official_set": 18,
+      "studio_runnable_with_ra": 18,
+      "r36hd_core_compatible": 18,
+      "games_different_rom_version_needed": 4,
+      "games_no_official_set_on_installed_rom": 31
+    },
+    "gba": {
+      "catalog_total": 1598,
+      "games_missing_rom": 951,
+      "catalog_hint_unverified_rom_missing": 373,
+      "roms_hashed_orig": 647,
+      "games_with_installed_rom": 647,
+      "games_no_official_set_on_installed_rom": 560,
+      "games_different_rom_version_needed": 25,
+      "games_hash_recognized": 62,
+      "games_with_official_set": 62,
+      "studio_runnable_with_ra": 62,
+      "r36hd_core_compatible": 62
+    },
+    "gg": {
+      "catalog_total": 273,
+      "games_missing_rom": 232,
+      "roms_hashed_orig": 41,
+      "games_with_installed_rom": 41,
+      "games_hash_recognized": 25,
+      "games_with_official_set": 25,
+      "studio_runnable_with_ra": 25,
+      "r36hd_core_compatible": 25,
+      "catalog_hint_unverified_rom_missing": 77,
+      "games_different_rom_version_needed": 4,
+      "games_no_official_set_on_installed_rom": 12
+    },
+    "nes": {
+      "catalog_total": 757,
+      "games_missing_rom": 757,
+      "catalog_hint_unverified_rom_missing": 506
+    },
+    "ngpc": {
+      "catalog_total": 40,
+      "games_missing_rom": 40,
+      "catalog_hint_unverified_rom_missing": 19
+    },
+    "ports": {
+      "catalog_total": 23,
+      "unsupported_platform": 23
+    },
+    "sega": {
+      "catalog_total": 896,
+      "games_missing_rom": 814,
+      "roms_hashed_orig": 82,
+      "games_with_installed_rom": 82,
+      "games_no_official_set_on_installed_rom": 72,
+      "catalog_hint_unverified_rom_missing": 377,
+      "games_hash_recognized": 10,
+      "games_with_official_set": 10,
+      "studio_runnable_with_ra": 10,
+      "r36hd_core_compatible": 10
+    },
+    "snes": {
+      "catalog_total": 989,
+      "roms_hashed_orig": 932,
+      "games_with_installed_rom": 934,
+      "games_hash_recognized": 378,
+      "games_with_official_set": 378,
+      "studio_runnable_with_ra": 378,
+      "r36hd_core_compatible": 378,
+      "games_no_official_set_on_installed_rom": 463,
+      "games_different_rom_version_needed": 93,
+      "games_missing_rom": 55,
+      "catalog_hint_unverified_rom_missing": 19,
+      "roms_hashed_ptbr": 2
+    }
+  },
+  "core_matrix": {
+    "nes": {
+      "core_id": 1,
+      "core_so": "fceumm_libretro.so",
+      "r36hd_installed": true,
+      "studio_supported": true,
+      "default_matches": true
+    },
+    "snes": {
+      "core_id": 2,
+      "core_so": "snes9x-Z_libretro.so",
+      "r36hd_installed": true,
+      "studio_supported": true,
+      "default_matches": false
+    },
+    "gb": {
+      "core_id": 3,
+      "core_so": "gambatte_libretro.so",
+      "r36hd_installed": true,
+      "studio_supported": true,
+      "default_matches": true
+    },
+    "gba": {
+      "core_id": 4,
+      "core_so": "mgba_libretro.so",
+      "r36hd_installed": true,
+      "studio_supported": true,
+      "default_matches": false
+    },
+    "sega": {
+      "core_id": 5,
+      "core_so": "genesis_plus_gx_libretro.so",
+      "r36hd_installed": true,
+      "studio_supported": true,
+      "default_matches": false
+    },
+    "SMS": {
+      "core_id": 5,
+      "core_so": "genesis_plus_gx_libretro.so",
+      "r36hd_installed": true,
+      "studio_supported": true,
+      "default_matches": false
+    },
+    "gg": {
+      "core_id": 5,
+      "core_so": "genesis_plus_gx_libretro.so",
+      "r36hd_installed": true,
+      "studio_supported": true,
+      "default_matches": false
+    },
+    "32x": {
+      "core_id": 6,
+      "core_so": "picodrive_libretro.so",
+      "r36hd_installed": true,
+      "studio_supported": true,
+      "default_matches": true
+    },
+    "ngpc": {
+      "core_id": 7,
+      "core_so": "mednafen_ngp_libretro.so",
+      "r36hd_installed": false,
+      "studio_supported": true,
+      "default_matches": false
+    }
+  }
+}

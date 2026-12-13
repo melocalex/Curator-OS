@@ -625,7 +625,7 @@ static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResI
         if (cw > 0) {
             for (int py = 0; py < dh; py++) {
                 int dy = oy + py;
-                if (dy < 0 || dy >= C_H) continue;
+                if (dy < g_clip_y0 || dy >= g_clip_y1) continue;
                 memcpy(&fb[dy * C_W + ox + x0], &src[py * sw + x0], (size_t)cw * sizeof(uint16_t));
             }
         }
@@ -640,7 +640,7 @@ static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResI
         uint32_t sx_start = (uint32_t)x0 * step_x;
         for (int py = 0; py < dh; py++, sy_fp += step_y) {
             int dy = oy + py;
-            if (dy < 0 || dy >= C_H) continue;
+            if (dy < g_clip_y0 || dy >= g_clip_y1) continue;
             int sy = (int)(sy_fp >> 16);
             if (sy >= sh) sy = sh - 1;
             const uint16_t *srow = src + sy * sw;
@@ -668,7 +668,7 @@ static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResI
             int32_t qy = (int32_t)(step_y >> 2);
             for (int py = 0; py < dh; py++, sy_fp += (int32_t)step_y) {
                 int dy = oy + py;
-                if (dy < 0 || dy >= C_H) continue;
+                if (dy < g_clip_y0 || dy >= g_clip_y1) continue;
                 int32_t ya = sy_fp - qy; if (ya < 0) ya = 0; else if (ya > max_sy) ya = max_sy;
                 int32_t yb = sy_fp + qy; if (yb < 0) yb = 0; else if (yb > max_sy) yb = max_sy;
                 const uint16_t *r0 = src + (ya >> 16) * sw;
@@ -688,7 +688,7 @@ static void res_blit_contained(uint16_t *fb, const CuratorPalette *P, const ResI
             /* 0.5x..2x+ scale: pixel-center aligned 4-tap bilinear RGB565 (zero overflow, zero floats!) */
             for (int py = 0; py < dh; py++, sy_fp += (int32_t)step_y) {
                 int dy = oy + py;
-                if (dy < 0 || dy >= C_H) continue;
+                if (dy < g_clip_y0 || dy >= g_clip_y1) continue;
                 int32_t cy = sy_fp;
                 if (cy < 0) cy = 0; else if (cy > max_sy) cy = max_sy;
                 int iy0 = cy >> 16;
@@ -809,14 +809,17 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
     int sw = (int)slot->w, sh = (int)slot->h;
     if (sw <= 0 || sh <= 0) return 0;
 
-    /* Aspect-preserving center-cover crop so 4:3 / 3:2 gameplay pixels never stretch awkwardly! */
-    int crop_w = sw, crop_h = sh, off_x = 0, off_y = 0;
-    if (sw * h > sh * w) {
+    /* Aspect-preserving center-cover crop (+ subtle 3% overscan trim to eliminate black console borders) */
+    int trim_x = sw / 32;
+    int eff_sw = sw - trim_x * 2;
+    if (eff_sw < 32) { trim_x = 0; eff_sw = sw; }
+    int crop_w = eff_sw, crop_h = sh, off_x = trim_x, off_y = 0;
+    if (eff_sw * h > sh * w) {
         crop_w = (sh * w) / h;
         if (crop_w < 1) crop_w = 1;
-        off_x = (sw - crop_w) / 2;
+        off_x = trim_x + (eff_sw - crop_w) / 2;
     } else {
-        crop_h = (sw * h) / w;
+        crop_h = (eff_sw * h) / w;
         if (crop_h < 1) crop_h = 1;
         off_y = (sh - crop_h) / 3; /* bias slightly toward upper-middle gameplay action */
     }
@@ -832,24 +835,26 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
 
         int v_fade = 0;
         if (scrim_mode == 0) {
-            if (py > h / 5) {
-                int t = ((py - h / 5) * 255) / (h - h / 5);
-                if (t > 255) t = 255;
-                v_fade = (t * 105 + (t * t * 150) / 255) / 255;
-            }
+            /* Smooth full-width vertical gradient (ZERO hard rectangular box seams behind titles!) */
+            int t = (py * 255) / h;
+            int sm = (t * t * (3 * 255 - 2 * t)) / (255 * 255);
+            int top_a = P->is_dark ? 20 : 62;
+            int bot_a = P->is_dark ? 246 : 248;
+            v_fade = top_a + (sm * (bot_a - top_a)) / 255;
+            if (v_fade > 250) v_fade = 250;
         } else if (scrim_mode == 1) {
-            /* Vault Spotlight: crisp vivid gameplay on right, smooth melt into canvas at bottom */
-            if (py > (h * 45) / 100) {
-                int t = ((py - (h * 45) / 100) * 255) / (h - (h * 45) / 100);
+            /* Vault Spotlight: crisp vivid gameplay on right, strong editorial reading veil on left/bottom */
+            if (py > (h * 52) / 100) {
+                int t = ((py - (h * 52) / 100) * 255) / (h - (h * 52) / 100);
                 if (t > 255) t = 255;
-                v_fade = (t * 95 + (t * t * 160) / 255) / 255;
+                v_fade = (P->is_dark ? 54 : 118) + (t * (P->is_dark ? 196 : 132)) / 255;
             } else {
-                v_fade = P->is_dark ? 44 : 115;
+                v_fade = P->is_dark ? 50 : 118;
             }
         } else {
             /* Editorial Magazine / Museum Masthead: refined calm wash + bottom melt */
             int t = (py * 255) / h;
-            v_fade = (P->is_dark ? 115 : 165) + (t * (P->is_dark ? 135 : 90)) / 255;
+            v_fade = (P->is_dark ? 135 : 188) + (t * (P->is_dark ? 115 : 64)) / 255;
             if (v_fade > 252) v_fade = 252;
         }
 
@@ -860,20 +865,22 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
             if (sx >= sw) sx = sw - 1;
             uint16_t src = src_row[sx];
             int f = v_fade;
-            if (scrim_mode == 0 && py >= h - 128 && px >= 132) {
-                int extra = ((py - (h - 128)) * 90) / 128;
-                f += extra;
-            } else if (scrim_mode == 1) {
-                /* Continuous smooth left-to-right editorial veil (ZERO vertical seam!) */
-                int ramp_w = (w * 90) / 100;
-                if (ramp_w > 0 && px < ramp_w) {
-                    int lt = ((ramp_w - px) * 255) / ramp_w; /* 255 at left -> 0 at 90% */
-                    int lt_q = (lt * lt) / 255;              /* smooth quadratic ease-out */
-                    int base_v = P->is_dark ? 36 : 92;
-                    int span_v = P->is_dark ? 186 : 148;
-                    int lf = base_v + (lt_q * span_v) / 255;
-                    if (lf > f) f = lf;
+            if (scrim_mode == 1) {
+                /* High-contrast editorial text plateau across left 60% -> smooth feather to vivid right art! */
+                int flat_w = (w * 60) / 100;
+                int ramp_end = (w * 94) / 100;
+                int peak_v = P->is_dark ? 228 : 234;
+                int tail_v = P->is_dark ? 42 : 96;
+                int lf = tail_v;
+                if (px <= flat_w) {
+                    lf = peak_v;
+                } else if (px < ramp_end && ramp_end > flat_w) {
+                    int lt = ((ramp_end - px) * 255) / (ramp_end - flat_w);
+                    /* Smoothstep curve: crisp transition with zero harsh seam */
+                    int sm = (lt * lt * (3 * 255 - 2 * lt)) / (255 * 255);
+                    lf = tail_v + (sm * (peak_v - tail_v)) / 255;
                 }
+                if (lf > f) f = lf;
             }
             if (fade_extra > 0) f += fade_extra;
             if (f > 250) f = 250;

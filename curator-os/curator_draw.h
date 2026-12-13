@@ -21,6 +21,19 @@
 #define C_W 640
 #define C_H 480
 
+/* Active vertical clipping window for scrollable views (prevents any bleed over sticky headers/tabs!) */
+static int g_clip_y0 = 0;
+static int g_clip_y1 = C_H;
+
+static inline void draw_set_clip_y(int y0, int y1) {
+    g_clip_y0 = (y0 < 0) ? 0 : (y0 > C_H ? C_H : y0);
+    g_clip_y1 = (y1 > C_H) ? C_H : (y1 < g_clip_y0 ? g_clip_y0 : y1);
+}
+static inline void draw_reset_clip_y(void) {
+    g_clip_y0 = 0;
+    g_clip_y1 = C_H;
+}
+
 static inline uint16_t blend565(uint16_t dst, uint16_t src, uint8_t alpha) {
     if (alpha >= 252) return src;
     if (alpha <= 3)   return dst;
@@ -35,18 +48,18 @@ static inline uint16_t blend565(uint16_t dst, uint16_t src, uint8_t alpha) {
 }
 
 static inline void put_px(uint16_t *fb, int x, int y, uint16_t col) {
-    if ((unsigned)x < C_W && (unsigned)y < C_H) fb[y * C_W + x] = col;
+    if ((unsigned)x < C_W && y >= g_clip_y0 && y < g_clip_y1) fb[y * C_W + x] = col;
 }
 
 static inline void put_px_a(uint16_t *fb, int x, int y, uint16_t col, uint8_t a) {
-    if ((unsigned)x < C_W && (unsigned)y < C_H)
+    if ((unsigned)x < C_W && y >= g_clip_y0 && y < g_clip_y1)
         fb[y * C_W + x] = blend565(fb[y * C_W + x], col, a);
 }
 
 static void fill_rect(uint16_t *fb, int x, int y, int w, int h, uint16_t col) {
-    int x0 = x < 0 ? 0 : x, y0 = y < 0 ? 0 : y;
+    int x0 = x < 0 ? 0 : x, y0 = y < g_clip_y0 ? g_clip_y0 : y;
     int x1 = x + w > C_W ? C_W : x + w;
-    int y1 = y + h > C_H ? C_H : y + h;
+    int y1 = y + h > g_clip_y1 ? g_clip_y1 : y + h;
     for (int yy = y0; yy < y1; yy++) {
         uint16_t *row = fb + yy * C_W + x0;
         for (int xx = x0; xx < x1; xx++) *row++ = col;
@@ -54,9 +67,9 @@ static void fill_rect(uint16_t *fb, int x, int y, int w, int h, uint16_t col) {
 }
 
 static void fill_rect_alpha(uint16_t *fb, int x, int y, int w, int h, uint16_t col, uint8_t a) {
-    int x0 = x < 0 ? 0 : x, y0 = y < 0 ? 0 : y;
+    int x0 = x < 0 ? 0 : x, y0 = y < g_clip_y0 ? g_clip_y0 : y;
     int x1 = x + w > C_W ? C_W : x + w;
-    int y1 = y + h > C_H ? C_H : y + h;
+    int y1 = y + h > g_clip_y1 ? g_clip_y1 : y + h;
     for (int yy = y0; yy < y1; yy++) {
         uint16_t *row = fb + yy * C_W;
         for (int xx = x0; xx < x1; xx++) row[xx] = blend565(row[xx], col, a);
@@ -70,7 +83,7 @@ static void fill_rounded(uint16_t *fb, int x, int y, int w, int h, int r, uint16
     if (r < 0) r = 0;
     for (int dy = 0; dy < h; dy++) {
         int py = y + dy;
-        if (py < 0 || py >= C_H) continue;
+        if (py < g_clip_y0 || py >= g_clip_y1) continue;
         int inset = 0;
         if (dy < r) {
             int cy = r - dy - 1;
@@ -269,11 +282,13 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
     uint8_t fs = (uint8_t)(g_prefs.font_style & 7);
 
     typo_apply(role);
+    int use_yclip = (g_clip_y0 > 0 || g_clip_y1 < C_H);
     if (ce->hash == h && ce->max_w == (int16_t)max_w && ce->role == (uint8_t)role && ce->large == lg && ce->font_style == fs) {
-        if (!ce->clipped) {
-            font_draw_text(fb, C_W, C_H, x, y, text, col);
-        } else if (ce->out[0]) {
-            font_draw_text(fb, C_W, C_H, x, y, ce->out, col);
+        const char *s = (!ce->clipped) ? text : (ce->out[0] ? ce->out : text);
+        if (use_yclip) {
+            font_draw_text_clipped(fb, C_W, C_H, x, y, s, col, x, g_clip_y0, max_w + 4, g_clip_y1 - g_clip_y0);
+        } else if (!ce->clipped || ce->out[0]) {
+            font_draw_text(fb, C_W, C_H, x, y, s, col);
         } else {
             font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, y - 4, max_w, 40);
         }
@@ -283,7 +298,10 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
     if (font_measure_text(text) <= max_w) {
         ce->hash = h; ce->max_w = (int16_t)max_w; ce->role = (uint8_t)role;
         ce->large = lg; ce->font_style = fs; ce->clipped = 0; ce->out[0] = '\0';
-        font_draw_text(fb, C_W, C_H, x, y, text, col);
+        if (use_yclip)
+            font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, g_clip_y0, max_w + 4, g_clip_y1 - g_clip_y0);
+        else
+            font_draw_text(fb, C_W, C_H, x, y, text, col);
         return;
     }
     /* Binary search for UTF-8 prefix that fits with "..." (O(log N) instead of O(N)!) */
@@ -315,10 +333,16 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
     ce->large = lg; ce->font_style = fs; ce->clipped = 1;
     if (best > 0) {
         snprintf(ce->out, sizeof(ce->out), "%.*s...", (int)best, buf);
-        font_draw_text(fb, C_W, C_H, x, y, ce->out, col);
+        if (use_yclip)
+            font_draw_text_clipped(fb, C_W, C_H, x, y, ce->out, col, x, g_clip_y0, max_w + 4, g_clip_y1 - g_clip_y0);
+        else
+            font_draw_text(fb, C_W, C_H, x, y, ce->out, col);
     } else {
         ce->out[0] = '\0';
-        font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, y - 4, max_w, 40);
+        if (use_yclip)
+            font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, g_clip_y0, max_w, g_clip_y1 - g_clip_y0);
+        else
+            font_draw_text_clipped(fb, C_W, C_H, x, y, text, col, x, y - 4, max_w, 40);
     }
 }
 

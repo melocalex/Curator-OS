@@ -343,11 +343,17 @@ def _smart_trim(text: str, max_len: int = 215) -> str:
         idx = cut.rfind(sep)
         if idx >= max_len // 2:
             return cut[: idx + 1].strip()
-    # Otherwise cut cleanly at word boundary
+    # Otherwise cut cleanly at word boundary without dangling prepositions/connectors
     sp = cut.rfind(" ")
-    if sp >= max_len // 2:
-        return cut[:sp].rstrip(",;:-– ") + "..."
-    return cut[: max_len - 3].rstrip() + "..."
+    base = cut[:sp].rstrip(",;:-– ") if sp >= max_len // 2 else cut[: max_len - 3].rstrip()
+    dangling = {"de", "da", "do", "dos", "das", "em", "no", "na", "nos", "nas", "com", "para", "por", "e", "ou", "que", "um", "uma", "o", "a", "os", "as", "of", "in", "on", "to", "for", "with", "and", "or", "the", "a", "an"}
+    for _ in range(3):
+        parts = base.rsplit(" ", 1)
+        if len(parts) == 2 and parts[1].lower().strip(",;:-") in dangling and len(parts[0]) >= max_len // 3:
+            base = parts[0].rstrip(",;:-– ")
+        else:
+            break
+    return base + "..."
 
 
 def _classify_sentiment(text: str, category: str, attrs: list[str] | None = None) -> str:
@@ -426,8 +432,8 @@ def _build_editorial_summary(title: str, lang: str, attrs: list[str], sentiment:
             en = f"Community perspective ({lg}) noting {join_en}."
     else:
         if topic == "secret_claim":
-            pt = f"Relato da comunidade ({lg}) sobre segredo ou detalhe não verificado."
-            en = f"Community report ({lg}) about an unverified secret or detail."
+            pt = f"Comentário da comunidade ({lg}) citando uma dica ou curiosidade sobre {title}."
+            en = f"Community commentary ({lg}) sharing a gameplay tip or trivia about {title}."
         elif topic == "version_comparison":
             pt = f"Comparação da comunidade ({lg}) entre edições de plataformas diferentes."
             en = f"Community comparison ({lg}) across platform editions."

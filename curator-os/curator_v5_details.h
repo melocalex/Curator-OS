@@ -22,6 +22,7 @@ static int g_det_about_sel = -1; /* -1 = body scroll default, 0 = Version Explor
 typedef enum {
     DET_MORE_SAVESTATE = 0,
     DET_MORE_CORE,
+    DET_MORE_RA,           /* RetroAchievements compatibility, core switch & Original/PT-BR notice */
     DET_MORE_FILTER,
     DET_MORE_ASPECT,
     DET_MORE_STATUS,
@@ -33,7 +34,7 @@ typedef enum {
     DET_MORE_HIDE
 } DetMoreRowKind;
 
-#define DET_MORE_MAX 12
+#define DET_MORE_MAX 13
 
 static int det_build_more_rows(int gi, DetMoreRowKind *out_kinds, int max_rows) {
     if (!out_kinds || max_rows <= 0) return 0;
@@ -46,10 +47,12 @@ static int det_build_more_rows(int gi, DetMoreRowKind *out_kinds, int max_rows) 
     if (cnt < max_rows) out_kinds[cnt++] = DET_MORE_RATING;
     if (cnt < max_rows) out_kinds[cnt++] = DET_MORE_VERSION_EXP; /* Row 6 */
     if (cnt < max_rows) out_kinds[cnt++] = DET_MORE_SHELF;
-    if (cnt < max_rows) out_kinds[cnt++] = DET_MORE_JOURNAL_NOTE;
+    if (cnt < max_rows) out_kinds[cnt++] = DET_MORE_JOURNAL_NOTE; /* Row 8 */
     if (gi >= 0 && gi < gm_count() && csp_secrets_count(gm_id(gi)) > 0 && cnt < max_rows)
-        out_kinds[cnt++] = DET_MORE_SECRETS;
+        out_kinds[cnt++] = DET_MORE_SECRETS; /* Row 9 when present */
     if (cnt < max_rows) out_kinds[cnt++] = DET_MORE_HIDE;
+    if (g_prefs.ra_enabled && gi >= 0 && gi < gm_count() && ra_lookup_game(gi) != NULL && cnt < max_rows)
+        out_kinds[cnt++] = DET_MORE_RA;
     return cnt;
 }
 
@@ -303,7 +306,8 @@ static void render_details(const CuratorPalette *P) {
     int content_w = C_W - 52;
 
     if (g_st.sub_tab == 0) {
-        /* TAB 0: SOBRE */
+        /* TAB 0: SOBRE (hard-clipped to [clip_y0, clip_y1] so scrolled images/badges NEVER bleed over tabs!) */
+        draw_set_clip_y(clip_y0, clip_y1);
         int cy = clip_y0 - g_details_scroll_px;
         int start_y = cy;
         int port_cnt = cdb3_count_port_relations(d);
@@ -393,6 +397,27 @@ static void render_details(const CuratorPalette *P) {
             cy += draw_role_wrapped(g_fb, 20, cy, content_w, 0, hk, P->text, TYPE_BODY, clip_y0, clip_y1);
             cy += 10;
         }
+        /* RetroAchievements Native Compatibility & Synced Progress Card (strictly honest, offline-first!) */
+        if (g_prefs.ra_enabled) {
+            const RaIndexRec *ra_r = ra_lookup_game(gi);
+            if (ra_r && ra_r->ra_game_id > 0) {
+                int pt_ra = (g_prefs.language == LANG_PT);
+                int act_ptbr = gm_use_ptbr(gi);
+                char ra_t[120], ra_s[160];
+                ra_format_game_summary(gi, pt_ra, act_ptbr, ra_t, sizeof(ra_t), ra_s, sizeof(ra_s));
+                int verified = (ra_r->flags & RA_FLAG_VERIFIED_ROM_SET) != 0;
+                int ch_ra = 52;
+                if (cy + ch_ra > clip_y0 && cy < clip_y1) {
+                    uint16_t acc_c = verified ? P->positive : P->warning;
+                    fill_rounded(g_fb, 20, cy, content_w, ch_ra, 8, P->surface, 255);
+                    fill_rounded(g_fb, 20, cy, 4, ch_ra, 2, acc_c, 255);
+                    stroke_rounded(g_fb, 20, cy, content_w, ch_ra, 8, 1, P->separator);
+                    draw_role_text(g_fb, 32, cy + 7, content_w - 20, ra_t, acc_c, TYPE_BADGE);
+                    draw_role_text(g_fb, 32, cy + 27, content_w - 20, ra_s, P->text2, TYPE_META);
+                }
+                cy += ch_ra + 10;
+            }
+        }
         /* Experience B: "Why People Love It" — Controlled Qualities + Community Synthesis (visually separate from history!) */
         {
             const V6GameDisc *gd = v6_disc_for_game(gi);
@@ -472,7 +497,9 @@ static void render_details(const CuratorPalette *P) {
                         const char *gp = c3_dstr(d, d->gallery[k].thumb_r565_off);
                         if (!gp[0]) gp = c3_dstr(d, d->gallery[k].path_off);
                         draw_path_art(g_fb, P, gp, RES_VAR_CARD, gx, cy, gw, gh, 1);
-                        hit_add(gx, cy, gw, gh, HIT_DET_GALLERY_IMG, k, 0);
+                        int hy0 = cy < clip_y0 ? clip_y0 : cy;
+                        int hy1 = (cy + gh) > clip_y1 ? clip_y1 : (cy + gh);
+                        if (hy1 > hy0) hit_add(gx, hy0, gw, hy1 - hy0, HIT_DET_GALLERY_IMG, k, 0);
                     }
                 }
                 cy += gh + 12;
@@ -535,6 +562,7 @@ static void render_details(const CuratorPalette *P) {
         int total_h = cy - start_y + 12;
         g_details_max_px = (total_h > view_h) ? (total_h - view_h) : 0;
         if (g_details_scroll_px > g_details_max_px) g_details_scroll_px = g_details_max_px;
+        draw_reset_clip_y();
         draw_scrollbar(g_fb, P, C_W - 14, clip_y0, view_h, g_details_scroll_px, total_h, view_h);
 
     } else if (g_st.sub_tab == 1) {
@@ -584,12 +612,15 @@ static void render_details(const CuratorPalette *P) {
                 g_details_scroll_px = layout_restore_anchor(g_st.anchor_block_id, g_st.anchor_line_off);
                 g_restore_anchor_pending = 0;
             }
+            top_off += 4;
             int vh = clip_y1 - top_off;
             g_details_max_px = (g_art_layout.total_height > vh) ? (g_art_layout.total_height - vh) : 0;
             if (g_details_scroll_px > g_details_max_px) g_details_scroll_px = g_details_max_px;
             if (g_details_scroll_px < 0) g_details_scroll_px = 0;
 
+            draw_set_clip_y(top_off, clip_y1);
             layout_draw_visible(g_fb, P, d->raw_buf, d->raw_len, 26, top_off, clip_y1, g_details_scroll_px);
+            draw_reset_clip_y();
             draw_scrollbar(g_fb, P, C_W - 14, top_off, vh, g_details_scroll_px, g_art_layout.total_height, vh);
         } else {
             const char *nh = (g_prefs.language == LANG_PT)
@@ -653,7 +684,8 @@ static void render_details(const CuratorPalette *P) {
         g_details_max_px = 0;
 
     } else if (g_st.sub_tab == 3) {
-        /* TAB 3: LEARN MODE — Why People Love It Synthesis + Distinct ReviewExcerpts (Source-Aware!) */
+        /* TAB 3: LEARN MODE — Why People Love It Synthesis + Distinct ReviewExcerpts (hard-clipped!) */
+        draw_set_clip_y(clip_y0, clip_y1);
         int cy = clip_y0 - g_details_scroll_px;
         int start_y = cy;
         {
@@ -691,14 +723,34 @@ static void render_details(const CuratorPalette *P) {
                 const char *txt  = (g_prefs.language == LANG_PT && op->pt_off) ? c3_dstr(d, op->pt_off) : c3_dstr(d, op->en_off);
                 int is_via_wiki  = (strstr(loc, "wikipedia.org") != NULL);
                 int is_x_post    = (strncmp(src, "X · ", 4) == 0 || strstr(loc, "x.com/") != NULL);
+                int pt_l         = (g_prefs.language == LANG_PT);
+                /* Humanize internal category tags (NEVER expose raw snake_case like hidden_gem / dev_trivia!) */
+                const char *ed_clean = ed;
+                if (strcmp(ed, "hidden_gem") == 0)           ed_clean = pt_l ? "Pérola esquecida" : "Hidden gem";
+                else if (strcmp(ed, "dev_trivia") == 0)      ed_clean = pt_l ? "Curiosidade" : "Development trivia";
+                else if (strcmp(ed, "tip_secret") == 0)      ed_clean = pt_l ? "Dica da comunidade" : "Community tip";
+                else if (strcmp(ed, "funny_hot_take") == 0)  ed_clean = pt_l ? "Comentário divertido" : "Player hot take";
+                else if (strcmp(ed, "brazil_memory") == 0)   ed_clean = pt_l ? "Memória do Brasil" : "Brazilian memory";
+                else if (strcmp(ed, "version_compare") == 0) ed_clean = pt_l ? "Comparação de versões" : "Version comparison";
+                else if (strcmp(ed, "player_opinion") == 0)  ed_clean = pt_l ? "Opinião de jogador" : "Player opinion";
+                /* Localize "68 likes" -> "68 curtidas" (and singular "1 curtida") in PT-BR */
+                char sc_loc[48];
+                const char *sc_disp = sc;
+                if (is_x_post && pt_l && sc[0]) {
+                    unsigned lv = 0;
+                    if (sscanf(sc, "%u likes", &lv) == 1 || sscanf(sc, "%u like", &lv) == 1) {
+                        snprintf(sc_loc, sizeof(sc_loc), "%u %s", lv, lv == 1 ? "curtida" : "curtidas");
+                        sc_disp = sc_loc;
+                    }
+                }
                 const char *tier_tag = is_x_post
-                    ? (g_prefs.language == LANG_PT ? "Post real no X" : "Real X post")
+                    ? (pt_l ? "Comunidade no X" : "X Community")
                     : is_via_wiki
                         ? "via Wikipedia"
-                        : (g_prefs.language == LANG_PT ? "Crítica verificada" : "Verified review");
+                        : (pt_l ? "Crítica verificada" : "Verified review");
                 cy += draw_review_excerpt(g_fb, P, 20, cy, content_w,
                                           opinion_kind_label(op->kind), src, (unsigned)op->year,
-                                          sc, ed, tier_tag, txt, clip_y0, clip_y1);
+                                          sc_disp, ed_clean, tier_tag, txt, clip_y0, clip_y1);
             }
         } else {
             const char *no_op = (g_prefs.language == LANG_PT)
@@ -709,6 +761,7 @@ static void render_details(const CuratorPalette *P) {
         int total_h = cy - start_y + 12;
         g_details_max_px = (total_h > view_h) ? (total_h - view_h) : 0;
         if (g_details_scroll_px > g_details_max_px) g_details_scroll_px = g_details_max_px;
+        draw_reset_clip_y();
         draw_scrollbar(g_fb, P, C_W - 14, clip_y0, view_h, g_details_scroll_px, total_h, view_h);
 
     } else if (g_st.sub_tab == 4) {
@@ -879,6 +932,29 @@ static void render_details(const CuratorPalette *P) {
                         snprintf(val, sizeof(val), "%s (%s)", pt ? "Padrão" : "Default", emu_core_pretty_label(plat_id, eff, pt));
                     }
                     break;
+                case DET_MORE_RA: {
+                    const RaIndexRec *ra_r = ra_lookup_game(gi);
+                    int act_ptbr = gm_use_ptbr(gi);
+                    lbl = "RetroAchievements (Casual)";
+                    if (ra_r && (ra_r->flags & RA_FLAG_VERIFIED_ROM_SET)) {
+                        int unl = ra_user_unlocked_count(ra_r->ra_game_id);
+                        const char *rcore = ra_recommended_core_name(ra_r->core_id);
+                        if (act_ptbr && !(ra_r->flags & RA_FLAG_PTBR_HASH_SET) && (ra_r->flags & RA_FLAG_ORIG_HASH_SET)) {
+                            snprintf(val, sizeof(val), pt ? "PT-BR sem RA · A: Usar Original (%s)" : "PT-BR no RA · A: Use Original (%s)", rcore);
+                        } else if (unl >= 0) {
+                            snprintf(val, sizeof(val), pt ? "%d/%u · A: Core %s" : "%d/%u · A: Core %s", unl, (unsigned)ra_r->num_achievements, rcore);
+                            is_pos = 1;
+                        } else {
+                            snprintf(val, sizeof(val), pt ? "%u conq. · A: Core %s" : "%u ach. · A: Core %s", (unsigned)ra_r->num_achievements, rcore);
+                            is_pos = 1;
+                        }
+                    } else if (ra_r && (ra_r->flags & RA_FLAG_DIFF_ROM_NEEDED)) {
+                        snprintf(val, sizeof(val), "%s", pt ? "Outra revisão de ROM necessária" : "Different ROM revision needed");
+                    } else {
+                        snprintf(val, sizeof(val), "%s", pt ? "Hash pendente (verifique no Studio)" : "Hash pending (scan in Studio)");
+                    }
+                    break;
+                }
                 case DET_MORE_FILTER:
                     lbl = pt ? "Filtro de vídeo" : "Video filter";
                     if (ovr && ovr->scale_filter >= 0) snprintf(val, sizeof(val), "%s", emu_filter_label(ovr->scale_filter, pt));

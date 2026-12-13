@@ -16,7 +16,8 @@ from pathlib import Path
 from typing import Any
 
 from builder import APPS_DIR, build_mac_dylib, build_mips_so, deploy_app_to_sd, list_apps, sanitize_id
-from emulator import EmulatorSession, run_ws_emulator_loop, run_ws_frogui_loop, ws_accept_key
+from emulator import EmulatorSession, run_ws_emulator_loop, run_ws_frogui_loop, run_ws_ra_loop, ws_accept_key
+import ra_service
 from patcher import (
     RomHashInfo,
     apply_patch_to_rom,
@@ -324,6 +325,75 @@ class StudioHandler(BaseHTTPRequestHandler):
             run_ws_emulator_loop(self.connection, session)
             self.close_connection = True
             return
+
+        if parsed.path == "/ws/ra":
+            ws_key = self.headers.get("Sec-WebSocket-Key")
+            if not ws_key:
+                self.send_error(HTTPStatus.BAD_REQUEST, "Missing WebSocket key")
+                return
+            game_id = qs.get("game_id", [""])[0]
+            offline_mode = qs.get("offline", ["0"])[0] == "1"
+            prefer_ptbr = qs.get("ptbr", ["0"])[0] == "1"
+            sd_root = qs.get("root", [""])[0] or None
+            if not game_id:
+                self.send_error(HTTPStatus.BAD_REQUEST, "Missing game_id")
+                return
+            accept = ws_accept_key(ws_key)
+            resp = (
+                "HTTP/1.1 101 Switching Protocols\r\n"
+                "Upgrade: websocket\r\n"
+                "Connection: Upgrade\r\n"
+                f"Sec-WebSocket-Accept: {accept}\r\n\r\n"
+            )
+            self.connection.sendall(resp.encode("ascii"))
+            run_ws_ra_loop(self.connection, game_id, offline_mode=offline_mode, prefer_ptbr=prefer_ptbr, sd_root=sd_root)
+            self.close_connection = True
+            return
+
+        if parsed.path == "/api/ra/status":
+            rep_p = APP_DIR / "curator-data" / "ra_compatibility_report.json"
+            rep = json.loads(rep_p.read_text("utf-8")) if rep_p.is_file() else {}
+            return self._send_json({
+                **ra_service.public_session_status(),
+                "coverage": rep.get("totals", {}),
+                "by_platform": rep.get("by_platform", {}),
+            })
+
+        if parsed.path == "/api/ra/journal":
+            return self._send_json({"entries": ra_service.read_journal()})
+
+        if parsed.path == "/api/ra/select_core":
+            gid = qs.get("game_id", [""])[0]
+            ra_en = qs.get("ra_enabled", ["1"])[0] != "0"
+            ptbr = qs.get("ptbr", ["0"])[0] == "1"
+            return self._send_json(ra_service.select_core_for_game(gid, ra_enabled=ra_en, prefer_ptbr=ptbr))
+
+        if parsed.path == "/api/ra/games":
+            q = (qs.get("q", [""])[0] or "").strip().lower()
+            plat = (qs.get("platform", [""])[0] or "").strip()
+            compat = json.loads(ra_service.COMPAT_JSON.read_text("utf-8")) if ra_service.COMPAT_JSON.is_file() else {}
+            items = []
+            for v in compat.values():
+                if not (v.get("orig_supported") or v.get("ptbr_supported")):
+                    continue
+                if plat and v.get("platform") != plat:
+                    continue
+                if q and q not in (v.get("title") or "").lower():
+                    continue
+                items.append({
+                    "game_id": v["game_id"],
+                    "title": v["title"],
+                    "platform": v["platform"],
+                    "ra_id": v["ra_id"],
+                    "num_achievements": v["num_achievements"],
+                    "points": v["points"],
+                    "recommended_core": v["recommended_core"],
+                    "orig_supported": v["orig_supported"],
+                    "ptbr_supported": v["ptbr_supported"],
+                    "cached_offline": (ra_service.PATCHES_DIR / f"{v['ra_id']}.json").is_file(),
+                })
+            items.sort(key=lambda x: (-x["num_achievements"], x["title"]))
+            return self._send_json({"total": len(items), "games": items[:150]})
 
         if parsed.path == "/api/device/status":
             return self._send_json(USB_BRIDGE.status())
@@ -711,30 +781,42 @@ window.addEventListener("message", function(ev) {{
             except Exception as exc:
                 return self._send_json({"error": str(exc)}, 503)
 
-        if parsed.path == "/api/ra/config":
-            ra_cfg_p = Path(__file__).resolve().parent / "cache" / "ra_config.json"
-            ra_cfg_p.parent.mkdir(parents=True, exist_ok=True)
-            cfg = {
-                "user": str(body.get("user", "")).strip(),
-                "api_key": str(body.get("api_key", "")).strip(),
-                "token": str(body.get("token", "")).strip(),
-            }
-            ra_cfg_p.write_text(json.dumps(cfg, indent=2), encoding="utf-8")
-            return self._send_json({"ok": True, "user": cfg["user"], "saved": True})
+        if parsed.path == "/api/ra/login":
+            user = str(body.get("username") or body.get("user") or "").strip()
+            pwd = str(body.get("password") or "")
+            tok = str(body.get("token") or "").strip()
+            res = ra_service.login_with_credentials(user, password=pwd, token=tok)
+            if res.get("ok"):
+                sd_r = body.get("root") or ""
+                if sd_r and Path(sd_r).is_dir():
+                    ra_service.write_sd_ra_profile(Path(sd_r))
+                return self._send_json(res)
+            return self._send_json(res, 400)
+
+        if parsed.path == "/api/ra/logout":
+            sd_r = body.get("root") or None
+            return self._send_json(ra_service.logout_account(sd_r))
+
+        if parsed.path == "/api/ra/prepare":
+            sd_r = str(body.get("root") or "/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games")
+            max_g = max(1, min(100, int(body.get("max_games") or 20)))
+            ra_ids = body.get("ra_game_ids") or None
+            res = ra_service.prepare_offline_cache(sd_r, ra_game_ids=ra_ids, max_games=max_g)
+            return self._send_json(res, 200 if res.get("ok") else 400)
 
         if parsed.path == "/api/ra/sync":
-            try:
-                import ra_sync
-                ra_cfg_p = Path(__file__).resolve().parent / "cache" / "ra_config.json"
-                cfg = json.loads(ra_cfg_p.read_text("utf-8")) if ra_cfg_p.exists() else {}
-                user = body.get("user") or cfg.get("user")
-                key = body.get("api_key") or cfg.get("api_key")
-                if not user or not key:
-                    return self._send_json({"error": "RetroAchievements user and api_key required"}, 400)
-                res = ra_sync.sync_retroachievements(user, key, sync_sd=True)
-                return self._send_json({"ok": True, **res})
-            except Exception as exc:
-                return self._send_json({"error": str(exc)}, 500)
+            sd_r = body.get("root") or None
+            res = ra_service.sync_pending_awards(sd_r)
+            return self._send_json(res, 200 if res.get("ok") else 400)
+
+        if parsed.path == "/api/ra/config":
+            # Backwards-compatible alias that validates via login_with_credentials (no plaintext password!)
+            user = str(body.get("user") or body.get("username") or "").strip()
+            tok = str(body.get("token") or "").strip()
+            if user and tok:
+                res = ra_service.login_with_credentials(user, token=tok)
+                return self._send_json(res, 200 if res.get("ok") else 400)
+            return self._send_json({"ok": False, "error": "Use /api/ra/login with username + password or connect token"}, 400)
 
         if parsed.path == "/api/apps/save":
             app_id = sanitize_id(body.get("id", ""))

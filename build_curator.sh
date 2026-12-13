@@ -37,6 +37,22 @@ build_mac() {
     -lm -lpthread \
     -o "$OUT/frogui_real.dylib"
   ls -lh "$OUT/frogui_real.dylib"
+
+  if [ -d "$ROOT/third_party/rcheevos/src" ]; then
+    echo "==> Building Curator RA Proxy Core for macOS ($OUT/curator_ra_proxy_libretro.dylib)..."
+    clang -O2 -shared -fPIC \
+      -I"$ROOT/third_party/rcheevos/include" -I"$ROOT/third_party/rcheevos/src/libretro" -I"$FSRC" \
+      -DRC_CLIENT_SUPPORTS_HASH \
+      "$ROOT/tools/curator_ra_proxy.c" \
+      "$ROOT"/third_party/rcheevos/src/api/*.c \
+      "$ROOT"/third_party/rcheevos/src/client/*.c \
+      "$ROOT"/third_party/rcheevos/src/hash/*.c \
+      "$ROOT"/third_party/rcheevos/src/libretro/rc_libretro.c \
+      "$ROOT"/third_party/rcheevos/src/runtime/*.c \
+      "$ROOT"/third_party/rcheevos/src/util/*.c \
+      -o "$OUT/curator_ra_proxy_libretro.dylib"
+    ls -lh "$OUT/curator_ra_proxy_libretro.dylib"
+  fi
 }
 
 build_mips() {
@@ -135,6 +151,24 @@ undef = [nm for nm, shndx in syms if shndx == 0 and nm]
 print(f"curator_mac_usb.ko ABI GATE PASS: .text={text_sh[5]}B, $gp/$k0/$k1=0, ext_R_MIPS_26=0, syms={undef}")
 PYEOF
   ls -lh "$OUT/curator_mac_usb.ko"
+
+  if [ -d "$ROOT/third_party/rcheevos/src" ]; then
+    echo "==> Building Curator RA Proxy Core for R36HD MIPS32r2 ($OUT/curator_ra_proxy_libretro.so)..."
+    zig cc -target mipsel-linux-gnueabihf.2.17 -mcpu=mips32r2 -mnan=legacy -mfp32 \
+      -O2 -shared -fPIC -ffunction-sections -fdata-sections -Wl,--gc-sections -Wl,-s \
+      -I"$ROOT/third_party/rcheevos/include" -I"$ROOT/third_party/rcheevos/src/libretro" -I"$FSRC" \
+      -DRC_CLIENT_SUPPORTS_HASH -Wno-unused-function \
+      "$ROOT/tools/curator_ra_proxy.c" \
+      "$ROOT"/third_party/rcheevos/src/api/*.c \
+      "$ROOT"/third_party/rcheevos/src/client/*.c \
+      "$ROOT"/third_party/rcheevos/src/hash/*.c \
+      "$ROOT"/third_party/rcheevos/src/libretro/rc_libretro.c \
+      "$ROOT"/third_party/rcheevos/src/runtime/*.c \
+      "$ROOT"/third_party/rcheevos/src/util/*.c \
+      -lm -ldl \
+      -o "$OUT/curator_ra_proxy_libretro.so"
+    ls -lh "$OUT/curator_ra_proxy_libretro.so"
+  fi
 }
 
 if [ "$TARGET" = "mac" ] || [ "$TARGET" = "both" ]; then build_mac; fi

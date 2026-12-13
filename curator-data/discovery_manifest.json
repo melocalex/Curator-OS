@@ -1,17 +1,17 @@
 {
   "schema_version": "7.2.0",
-  "generated_at": "2026-12-13T04:23:59Z",
+  "generated_at": "2026-12-13T05:47:22Z",
   "catalog_games": 6120,
-  "hidden_gems_radar_count": 448,
+  "hidden_gems_radar_count": 464,
   "discovery_category_counts": {
     "certified_hidden_gems": 91,
     "community_discoveries": 320,
-    "forgotten_and_curious": 183,
+    "forgotten_and_curious": 198,
     "forgotten_masterpieces": 90
   },
   "brazil_memory_shelf_count": 74,
   "structured_insights_count": 5220,
-  "algorithmic_adjacent_links": 13068,
+  "algorithmic_adjacent_links": 12128,
   "weights": {
     "weights_status": "heuristic_uncalibrated",
     "positive_evidence_weight": 0.42,
@@ -39,28 +39,28 @@
       "sha256": "afd216abf9a88dbc0618cefd54f58b5c74dd037446a4a8fd7a9c59c811dd63f2"
     },
     "deep_dossiers.json": {
-      "bytes": 40248665,
-      "sha256": "9ef0b086488ea8c6a44deb6d5e3433079eb7beda9c2280efed43604ee8d216cc"
+      "bytes": 28607381,
+      "sha256": "b2e328c14b800536f58519caecd635731562087b0c1d01bbc3afa8ec6f4b548c"
     },
     "community_insights.json": {
-      "bytes": 3870060,
-      "sha256": "abc003fc8176328e9eae3b0f75f4cb31d4a61dd9d93c3b35b47c4196a93c1248"
+      "bytes": 3878378,
+      "sha256": "880352470c655deb80040b7b0ed49d0412ec0b917407ec6a0bcb94094ea07b45"
     },
     "hidden_gems_radar.json": {
-      "bytes": 439559,
-      "sha256": "28e2e68f9d511ca72eabfa1a57aededef29c5e072393218da3d2e9eb97099eb8"
+      "bytes": 454001,
+      "sha256": "0510c07108033101012361d90ade67c5b301497f4b93805287435ea61399ea95"
     },
     "brazil_memory_shelf.json": {
-      "bytes": 57399,
-      "sha256": "0455f8c5e401ee7c860d8fe353266d56990995cbfc2b1e4054b69e6aca9e4d42"
+      "bytes": 56987,
+      "sha256": "4e73198cf976cddea79e1719c4ca2a13c1facc7b00b26f2c8a819a6d0bfbf672"
     },
     "verified_opinions.json": {
-      "bytes": 1814431,
-      "sha256": "8c4906014dc248dd90b684edb54cc5210a418203a08c80f78b56c8b9a590cd4d"
+      "bytes": 1152199,
+      "sha256": "dc780f8bd328ce930c8c4f7978754a69e56d19a4b0c21865fd811d2183430260"
     },
     "voices_v6.json": {
-      "bytes": 375809,
-      "sha256": "62d1ae3836751efa75d9e6e5bc6fef89ae6e1c8cb084434e7a76d2ad72cf88ae"
+      "bytes": 327943,
+      "sha256": "89e82dbf00086011fa76db9c3a43026c017720c427f9af224580af803eb2b0e5"
     },
     "gallery_manifest.json": {
       "bytes": 14549292,

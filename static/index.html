@@ -266,6 +266,7 @@
     <button class="tab" data-tab="liveusb" onclick="switchTab('liveusb')">R36HD Real USB (Ao Vivo)</button>
     <button class="tab" data-tab="library" onclick="switchTab('library')">Library & Covers</button>
     <button class="tab" data-tab="patcher" onclick="switchTab('patcher')">PT-BR Auto-Patcher</button>
+    <button class="tab" data-tab="ra" onclick="switchTab('ra')">RetroAchievements</button>
   </div>
 
   <div class="container">
@@ -483,6 +484,69 @@
     </div>
   </div>
 
+    <!-- RETROACHIEVEMENTS TAB (Optional Companion Prep, Sync & Native rcheevos Casual Runner) -->
+    <div id="tab-ra" class="hidden">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;">
+        <div class="card" style="padding:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong style="font-size:15px;">RetroAchievements Account</strong>
+            <span id="raConnBadge" class="badge">Checking...</span>
+          </div>
+          <div id="raAccountInfo" class="muted" style="font-size:13px;margin-bottom:12px;">
+            Casual mode only (Hardcore disabled until official approval). Passwords are never saved; only session tokens are stored locally (0600).
+          </div>
+          <div id="raLoginForm" style="display:flex;flex-direction:column;gap:8px;">
+            <input id="raUser" type="text" placeholder="RetroAchievements Username" />
+            <input id="raPass" type="password" placeholder="Password (used once to obtain session token)" />
+            <div style="display:flex;gap:8px;">
+              <button class="primary" onclick="raLogin()">Connect Account</button>
+              <button onclick="raLogout()">Disconnect</button>
+            </div>
+          </div>
+          <div id="raMsg" class="muted" style="font-size:12px;margin-top:10px;"></div>
+        </div>
+
+        <div class="card" style="padding:16px;">
+          <strong style="font-size:15px;">Offline Preparation & Synchronization</strong>
+          <div id="raCoverageStats" class="muted" style="font-size:13px;margin:10px 0 12px;line-height:1.6;">Loading coverage...</div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button class="primary" onclick="raPrepareOffline()">Prepare RetroAchievements for Offline Play</button>
+            <button onclick="raSyncPending()">Synchronize Achievements</button>
+            <button onclick="loadRaPanel()">Refresh</button>
+          </div>
+          <div id="raSyncLog" class="muted" style="font-size:12px;margin-top:10px;white-space:pre-wrap;"></div>
+        </div>
+      </div>
+
+      <div class="card" style="padding:16px;margin-bottom:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+          <strong>Verified Local ROMs (Official rcheevos Hash Match)</strong>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <input id="raSearch" type="text" placeholder="Filter verified games..." oninput="loadRaGames()" />
+            <label style="font-size:12px;display:flex;align-items:center;gap:4px;">
+              <input id="raOfflinePlay" type="checkbox" /> Offline Cached Mode
+            </label>
+          </div>
+        </div>
+        <div id="raToast" style="display:none;background:#0f5132;color:#fff;padding:10px 14px;border-radius:8px;margin-bottom:10px;font-size:13px;"></div>
+        <div id="raPlayerWrap" class="hidden" style="margin-bottom:12px;background:#111;border-radius:10px;padding:12px;display:flex;gap:14px;align-items:center;">
+          <canvas id="raCanvas" width="320" height="240" style="width:320px;height:240px;image-rendering:pixelated;border-radius:6px;background:#000;"></canvas>
+          <div style="flex:1;">
+            <div id="raNowPlaying" style="font-weight:700;margin-bottom:6px;"></div>
+            <div id="raRunnerMeta" class="muted" style="font-size:12px;margin-bottom:10px;"></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button onclick="raSendCmd('save:0')">Save State (Isolated)</button>
+              <button onclick="raSendCmd('load:0')">Load State</button>
+              <button onclick="raSendCmd('reset')">Reset</button>
+              <button onclick="stopRaPlayer()">Stop</button>
+            </div>
+            <div class="muted" style="font-size:11px;margin-top:8px;">Keys: Arrows = D-Pad · Z = B · X = A · A = Y · S = X · Enter = Start · Shift = Select</div>
+          </div>
+        </div>
+        <div id="raGamesList" style="max-height:320px;overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:8px;"></div>
+      </div>
+    </div>
+
   <!-- MANUAL COVER PICKER MODAL -->
   <div class="modal-bg" id="coverModal" onclick="if(event.target===this)closeModal()">
     <div class="modal">
@@ -518,9 +582,165 @@ function switchTab(name) {
   document.getElementById('tab-liveusb').classList.toggle('hidden', name !== 'liveusb');
   document.getElementById('tab-library').classList.toggle('hidden', name !== 'library');
   document.getElementById('tab-patcher').classList.toggle('hidden', name !== 'patcher');
+  document.getElementById('tab-ra').classList.toggle('hidden', name !== 'ra');
   if (name === 'patcher' && currentRoot) loadPobreMatches(false);
+  if (name === 'ra') loadRaPanel();
+  else stopRaPlayer();
   if (name === 'liveusb') startUsbStream();
   else stopUsbStream();
+}
+
+let raWs = null;
+let raBtnMask = 0;
+
+async function loadRaPanel() {
+  try {
+    const st = await api('/api/ra/status');
+    const badge = document.getElementById('raConnBadge');
+    badge.textContent = st.connected ? `Connected: ${st.username}` : 'Offline / Not Connected';
+    badge.style.background = st.connected ? '#14532d' : '#334155';
+    document.getElementById('raAccountInfo').innerHTML = st.connected
+      ? `Signed in as <b>${st.username}</b> · Casual pts: <b>${st.softcore_points}</b> · Hardcore pts: <b>${st.points}</b> · Mode: <b>Casual only</b> · Pending offline unlocks: <b>${st.pending_casual_unlocks}</b>`
+      : `Casual mode only (Hardcore disabled until official approval). Passwords are never saved; only session tokens are stored locally (0600).`;
+    const c = st.coverage || {};
+    document.getElementById('raCoverageStats').innerHTML =
+      `Catalog: <b>${c.catalog_total || 0}</b> · Installed ROMs hashed (rcheevos): <b>${c.roms_hashed_orig || 0}</b><br>` +
+      `Verified official RA sets: <b>${c.games_with_official_set || 0}</b> · Different ROM revision needed: <b>${c.games_different_rom_version_needed || 0}</b><br>` +
+      `Cached offline patches: <b>${st.cached_offline_games}</b> · Pending Casual unlocks: <b>${st.pending_casual_unlocks}</b> (Rejected: ${st.rejected_unlocks})`;
+    await loadRaGames();
+  } catch (e) {
+    document.getElementById('raMsg').textContent = 'Error: ' + e.message;
+  }
+}
+
+async function loadRaGames() {
+  const q = document.getElementById('raSearch').value || '';
+  const data = await api('/api/ra/games?q=' + encodeURIComponent(q));
+  const box = document.getElementById('raGamesList');
+  box.innerHTML = data.games.map(g => `
+    <div class="card" style="padding:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;">
+      <div style="min-width:0;">
+        <div style="font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${g.title}</div>
+        <div class="muted" style="font-size:11px;">${g.platform.toUpperCase()} · ${g.num_achievements} ach (${g.points} pts) · ${g.cached_offline ? 'Offline Ready' : 'Online'}</div>
+      </div>
+      <button class="primary" style="font-size:11px;padding:5px 9px;" onclick="startRaPlayer('${g.game_id}', '${g.title.replace(/'/g, '')}')">Play RA</button>
+    </div>
+  `).join('') || '<div class="muted">No verified local ROMs matched filter.</div>';
+}
+
+async function raLogin() {
+  const username = document.getElementById('raUser').value.trim();
+  const password = document.getElementById('raPass').value;
+  document.getElementById('raMsg').textContent = 'Signing in via official RetroAchievements login2...';
+  try {
+    await api('/api/ra/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ username, password, root: currentRoot })
+    });
+    document.getElementById('raPass').value = '';
+    document.getElementById('raMsg').textContent = 'Connected! Session token stored safely with 0600 permissions.';
+    loadRaPanel();
+  } catch (e) {
+    document.getElementById('raMsg').textContent = 'Login failed: ' + e.message;
+  }
+}
+
+async function raLogout() {
+  await api('/api/ra/logout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ root: currentRoot }) });
+  document.getElementById('raMsg').textContent = 'Disconnected and cleared local credentials.';
+  loadRaPanel();
+}
+
+async function raPrepareOffline() {
+  document.getElementById('raSyncLog').textContent = 'Scanning installed ROM hashes with official rcheevos & caching definitions (1 req/s)...';
+  try {
+    const r = await api('/api/ra/prepare', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ root: currentRoot, max_games: 20 })
+    });
+    document.getElementById('raSyncLog').textContent = JSON.stringify(r, null, 2);
+    loadRaPanel();
+  } catch (e) {
+    document.getElementById('raSyncLog').textContent = 'Error: ' + e.message;
+  }
+}
+
+async function raSyncPending() {
+  document.getElementById('raSyncLog').textContent = 'Validating journal checksums & syncing pending Casual unlocks...';
+  try {
+    const r = await api('/api/ra/sync', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ root: currentRoot })
+    });
+    document.getElementById('raSyncLog').textContent = JSON.stringify(r, null, 2);
+    loadRaPanel();
+  } catch (e) {
+    document.getElementById('raSyncLog').textContent = 'Error: ' + e.message;
+  }
+}
+
+function stopRaPlayer() {
+  if (raWs) { try { raWs.close(); } catch(e){} raWs = null; }
+  const w = document.getElementById('raPlayerWrap');
+  if (w) w.classList.add('hidden');
+}
+
+function raSendCmd(cmd) {
+  if (raWs && raWs.readyState === 1) raWs.send(cmd);
+}
+
+function startRaPlayer(gameId, title) {
+  stopRaPlayer();
+  const offline = document.getElementById('raOfflinePlay').checked ? '1' : '0';
+  const wrap = document.getElementById('raPlayerWrap');
+  wrap.classList.remove('hidden');
+  document.getElementById('raNowPlaying').textContent = `${title} — Official rcheevos Casual Runner`;
+  document.getElementById('raRunnerMeta').textContent = 'Starting Libretro core + rcheevos memory map...';
+  const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
+  raWs = new WebSocket(`${proto}//${location.host}/ws/ra?game_id=${encodeURIComponent(gameId)}&offline=${offline}&root=${encodeURIComponent(currentRoot)}`);
+  raWs.binaryType = 'arraybuffer';
+  const canvas = document.getElementById('raCanvas');
+  const ctx = canvas.getContext('2d');
+  raWs.onmessage = (ev) => {
+    if (typeof ev.data === 'string') {
+      const msg = JSON.parse(ev.data);
+      if (msg.ra_error) {
+        document.getElementById('raRunnerMeta').textContent = 'Error: ' + msg.ra_error;
+      } else if (msg.ra_status) {
+        const s = msg.ra_status;
+        document.getElementById('raRunnerMeta').textContent =
+          `Core: ${msg.selection.recommended_core} · Mode: CASUAL · RAM mapped: ${(s.mem_bytes/1024).toFixed(0)} KiB · ` +
+          `Achievements: ${s.unlocked_achievements}/${s.total_achievements} · ${s.user_agent}`;
+      } else if (msg.ra_event) {
+        const e = msg.ra_event;
+        const t = document.getElementById('raToast');
+        t.style.display = 'block';
+        t.textContent = e.type === 1
+          ? `Achievement Unlocked (${e.sync_state}): ${e.title} (+${e.points} pts) — ${e.description}`
+          : `RA Event #${e.type}: ${e.title || e.description || e.progress}`;
+        setTimeout(() => { t.style.display = 'none'; }, 6000);
+      }
+      return;
+    }
+    const dv = new DataView(ev.data);
+    const w = dv.getUint16(0, true), h = dv.getUint16(2, true);
+    if (!w || !h) return;
+    if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+    const img = ctx.createImageData(w, h);
+    const px = new Uint16Array(ev.data, 8, w * h);
+    const out = img.data;
+    for (let i = 0; i < px.length; i++) {
+      const c = px[i];
+      out[i*4]   = ((c >> 11) & 31) * 255 / 31;
+      out[i*4+1] = ((c >> 5) & 63) * 255 / 63;
+      out[i*4+2] = (c & 31) * 255 / 31;
+      out[i*4+3] = 255;
+    }
+    ctx.putImageData(img, 0, 0);
+  };
 }
 
 let pobreData = null;

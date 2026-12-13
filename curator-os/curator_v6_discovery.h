@@ -484,11 +484,19 @@ static void draw_vault_cartridge_tray(const CuratorPalette *P, const int *game_i
         draw_game_cover(g_fb, P, gi, RES_VAR_CARD, cx + 6, cy + 8, cw - 12, art_h, 0);
 
         draw_role_text(g_fb, cx + 6, cy + ch - 30, cw - 12, gm_title(gi), foc ? P->text : P->text2, TYPE_BADGE);
-        char sub[28];
-        if (scores && scores[pos] > 0)
-            snprintf(sub, sizeof(sub), "%s · %u", gm_plat_id(gi), (unsigned)scores[pos]);
+        char sub[32];
+        (void)scores;
+        const char *pid = gm_plat_id(gi);
+        char pup[12];
+        int pi = 0;
+        for (; pid[pi] && pi < 10; pi++) pup[pi] = (char)toupper((unsigned char)pid[pi]);
+        pup[pi] = '\0';
+        if (strcmp(pup, "SEGA") == 0) strcpy(pup, "MD");
+        int gyr = gm_year(gi);
+        if (gyr > 0)
+            snprintf(sub, sizeof(sub), "%s · %d", pup, gyr);
         else
-            snprintf(sub, sizeof(sub), "%s", gm_plat_name(gi));
+            snprintf(sub, sizeof(sub), "%s", pup);
         draw_role_text(g_fb, cx + 6, cy + ch - 16, cw - 12, sub, foc ? P->accent : P->text2, TYPE_BADGE);
 
         hit_add(cx, cy, cw, ch, hit_action, pos, 0);

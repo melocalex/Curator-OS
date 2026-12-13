@@ -280,9 +280,12 @@ static int find_verified_score_badge(const Cdb3Dossier *d, char *out, size_t sz)
     if (out && sz) out[0] = '\0';
     if (!d || d->opinions_cnt == 0) return 0;
     for (uint16_t i = 0; i < d->opinions_cnt; i++) {
+        if (d->opinions[i].kind == C3OP_ATTRIBUTED_PLAYER) continue;
+        const char *src = c3_dstr(d, d->opinions[i].source_off);
+        if (strncmp(src, "X · ", 4) == 0) continue;
         const char *sc = c3_dstr(d, d->opinions[i].score_off);
         if (sc[0]) {
-            snprintf(out, sz, "%s · %s", c3_dstr(d, d->opinions[i].source_off), sc);
+            snprintf(out, sz, "%s · %s", src, sc);
             return 1;
         }
     }

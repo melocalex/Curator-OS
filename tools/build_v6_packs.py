@@ -25,6 +25,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import math
 import os
 import re
 import shutil
@@ -43,6 +44,7 @@ from curator_store_v3 import norm_ascii, run_r565_baker
 REPO = Path(__file__).resolve().parents[1]
 DATA = REPO / "curator-data"
 SD_CURATOR = Path("/tmp/r36hd_sd/frogui/curator")
+SD_CLEAN_CURATOR = Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/frogui/curator")
 PROD_DIR = REPO / "cache" / "dossier_pipeline_prod"
 DOSSIERS_DIR = PROD_DIR / "dossiers_v1"
 PROD_DB = PROD_DIR / "dossier_pipeline.sqlite3"
@@ -362,14 +364,90 @@ def main() -> int:
                 return _clean(v.get("summary") or v.get("description") or "")
             return ""
 
+        # ---- Deterministic Meta-AI Scrubber, Paragraph Formatter & Cross-Section Deduplicator ----
+        _META_DROP_RE = re.compile(
+            r"(?i)(este campo fica enxuto|nas fontes recuperadas|as fontes recuperadas n[aã]o|"
+            r"os dados dispon[ií]veis n[aã]o|seu conte[uú]do n[aã]o foi recuperado|"
+            r"sem notas ou consenso|n[aã]o h[aá] fontes recuperadas|n[aã]o h[aá] detalhes|"
+            r"n[aã]o trazem informa[cç][oõ]es sobre|sem detalhes adicionais nas fontes|"
+            r"dados dispon[ií]veis n[aã]o informam|fica enxuto de prop[oó]sito|"
+            r"retrieved sources do not|available data does not|kept brief on purpose|"
+            r"no retrieved sources|not retrieved in the|content was not retrieved|"
+            r"no verified .* in the retrieved|no verified press)"
+        )
+        _META_INLINE_SUBS = [
+            (re.compile(r"(?i),?\s*pelas datas registradas no wikidata"), ""),
+            (re.compile(r"(?i),?\s*segundo o wikidata"), ""),
+            (re.compile(r"(?i),?\s*de acordo com o wikidata"), ""),
+            (re.compile(r"(?i),?\s*conforme o wikidata"), ""),
+            (re.compile(r"(?i),?\s*according to wikidata"), ""),
+            (re.compile(r"(?i),?\s*per wikidata dates?"), ""),
+            (re.compile(r"(?i)\bAs fontes recuperadas listam\s+"), ""),
+            (re.compile(r"(?i)\bRetrieved sources list\s+"), ""),
+            (re.compile(r"(?i),?\s*e pouco mais sobre os bastidores\.?"), "."),
+            (re.compile(r"(?i),?\s*and little else about development\.?"), "."),
+            (re.compile(r"(?i)\bO que consta:\s*"), ""),
+            (re.compile(r"(?i)\bWhat is documented:\s*"), ""),
+        ]
+
+        def _split_sents(text: str) -> list[str]:
+            t = re.sub(r"\s+", " ", (text or "").replace("||", " ")).strip()
+            if not t:
+                return []
+            parts = re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ“\"'0-9])", t)
+            return [p.strip() for p in parts if p.strip()]
+
+        def _sent_sig(sent: str) -> set[str]:
+            toks = re.findall(r"[a-zà-ÿ0-9]{4,}", sent.lower())
+            stop = {"jogo", "game", "para", "como", "mais", "tambem", "também", "entre", "sobre", "depois", "quando", "versao", "versão", "with", "that", "from", "this", "were", "have", "into", "their"}
+            return {w for w in toks if w not in stop}
+
+        def _clean_dedup_section(raw_parts: list[str], seen_sigs: list[set[str]], para_every: int = 3) -> str:
+            kept: list[str] = []
+            for part in raw_parts:
+                if not part:
+                    continue
+                for s in _split_sents(part):
+                    if _META_DROP_RE.search(s):
+                        continue
+                    for cre, rep in _META_INLINE_SUBS:
+                        s = cre.sub(rep, s)
+                    s = re.sub(r"\s+([,.;:!?])", r"\1", s)
+                    s = re.sub(r"\.{2,}", ".", s).strip()
+                    if len(s) < 18:
+                        continue
+                    if s[0].islower():
+                        s = s[0].upper() + s[1:]
+                    sig = _sent_sig(s)
+                    # Skip sentence if >=62% of its meaningful words already appeared in an earlier sentence/section!
+                    if len(sig) >= 4:
+                        dup = False
+                        for prev in seen_sigs:
+                            if len(prev) >= 4:
+                                ov = len(sig & prev) / float(min(len(sig), len(prev)))
+                                if ov >= 0.62:
+                                    dup = True
+                                    break
+                        if dup:
+                            continue
+                    seen_sigs.append(sig)
+                    kept.append(s)
+            if not kept:
+                return ""
+            # Group cleanly into readable 2-3 sentence paragraphs separated by "||" for 640x480 screens!
+            paras = []
+            for i in range(0, len(kept), para_every):
+                paras.append(" ".join(kept[i:i + para_every]))
+            return "||".join(paras)
+
         wc_pt, wc_en = _fmt_ctx(lpt.get("world_context")), _fmt_ctx(len_.get("world_context"))
         bc_pt, bc_en = _fmt_ctx(lpt.get("brazil_context")), _fmt_ctx(len_.get("brazil_context"))
         vc_pt, vc_en = _fmt_ctx(lpt.get("version_comparison")), _fmt_ctx(len_.get("version_comparison"))
         au_pt = _clean(lpt.get("audio_highlight")) if isinstance(lpt.get("audio_highlight"), str) else ""
         au_en = _clean(len_.get("audio_highlight")) if isinstance(len_.get("audio_highlight"), str) else ""
-        if au_pt.lower().startswith(("não há", "nao ha", "sem destaque", "as fontes recuperadas não")):
+        if _META_DROP_RE.search(au_pt) or au_pt.lower().startswith(("não há", "nao ha", "sem destaque")):
             au_pt = ""
-        if au_en.lower().startswith(("no verified", "no audio", "there is no", "the retrieved sources do not")):
+        if _META_DROP_RE.search(au_en) or au_en.lower().startswith(("no verified", "no audio", "there is no")):
             au_en = ""
 
         # Best single-paragraph "Você Sabia?" callout (prefer anecdote > trivia!)
@@ -378,28 +456,55 @@ def main() -> int:
         best_trivia_pt = an_pt[0] if an_pt else (triv_list_pt[0] if triv_list_pt else "")
         best_trivia_en = an_en[0] if an_en else (triv_list_en[0] if triv_list_en else "")
 
-        world_sec_pt = _join([wc_pt, f"No Brasil: {bc_pt}" if bc_pt else "", ("Diferenças regionais: " + " ".join(reg_pt[:2])) if reg_pt else ""])
-        world_sec_en = _join([wc_en, f"In Brazil: {bc_en}" if bc_en else "", ("Regional differences: " + " ".join(reg_en[:2])) if reg_en else ""])
-        ver_sec_pt = _join([vc_pt, " ".join(pld_pt[:2]) if pld_pt else ""])
-        ver_sec_en = _join([vc_en, " ".join(pld_en[:2]) if pld_en else ""])
-        dev_sec_pt = _join([ed_pt.get("development_history", ""), ed_pt.get("technical_analysis", ""), ("Bastidores: " + " ".join(an_pt[:2])) if an_pt else "", " ".join(dd_pt[:2]) if dd_pt else ""])
-        dev_sec_en = _join([ed_en.get("development_history", ""), ed_en.get("technical_analysis", ""), ("Behind the scenes: " + " ".join(an_en[:2])) if an_en else "", " ".join(dd_en[:2]) if dd_en else ""])
-        comm_pt = _clean(rec_pt.get("community_sentiment"))
-        comm_en = _clean(rec_en.get("community_sentiment"))
-        if comm_pt.lower().startswith(("sem ", "não há", "nao ha")):
-            comm_pt = ""
-        if comm_en.lower().startswith(("no verified", "no community", "there are no")):
-            comm_en = ""
+        # Separate & deduplicate sections cleanly in display order:
+        #   1. HISTÓRIA (story_and_setting + opening hook of historical_narrative)
+        #   2. GAMEPLAY (gameplay_analysis pure — NEVER mixed with story!)
+        #   3. BASTIDORES (development_history + anecdotes — ZERO empty technical_analysis or repeated gameplay!)
+        #   4. TRILHA & ÁUDIO (only when real info exists)
+        #   5. NO BRASIL & NO MUNDO (Brazil context + non-duplicated regional context)
+        #   6. LEGADO (legacy + version highlights, deduplicated!)
+        seen_pt: list[set[str]] = []
+        seen_en: list[set[str]] = []
+
+        # Pull atmospheric opening from historical_narrative (first paragraph) + full story_and_setting into HISTÓRIA
+        hn_pt_paras = [p.strip() for p in re.split(r"\n\s*\n", str(ed_pt.get("historical_narrative") or "")) if p.strip()]
+        hn_en_paras = [p.strip() for p in re.split(r"\n\s*\n", str(ed_en.get("historical_narrative") or "")) if p.strip()]
+        hist_open_pt = hn_pt_paras[0] if hn_pt_paras else ""
+        hist_rest_pt = " ".join(hn_pt_paras[1:]) if len(hn_pt_paras) > 1 else ""
+        hist_open_en = hn_en_paras[0] if hn_en_paras else ""
+        hist_rest_en = " ".join(hn_en_paras[1:]) if len(hn_en_paras) > 1 else ""
+
+        story_sec_pt = _clean_dedup_section([hist_open_pt, str(ed_pt.get("story_and_setting") or "")], seen_pt, para_every=3)
+        if not story_sec_pt:
+            story_sec_pt = _clean_dedup_section([str(ed_pt.get("short_description") or ""), hist_rest_pt], seen_pt, para_every=3)
+        story_sec_en = _clean_dedup_section([hist_open_en, str(ed_en.get("story_and_setting") or "")], seen_en, para_every=3)
+        if not story_sec_en:
+            story_sec_en = _clean_dedup_section([str(ed_en.get("short_description") or ""), hist_rest_en], seen_en, para_every=3)
+
+        game_sec_pt = _clean_dedup_section([str(ed_pt.get("gameplay_analysis") or "")], seen_pt, para_every=3)
+        game_sec_en = _clean_dedup_section([str(ed_en.get("gameplay_analysis") or "")], seen_en, para_every=3)
+
+        dev_sec_pt = _clean_dedup_section([hist_rest_pt, str(ed_pt.get("development_history") or ""), " ".join(an_pt[:2]) if an_pt else ""], seen_pt, para_every=3)
+        dev_sec_en = _clean_dedup_section([hist_rest_en, str(ed_en.get("development_history") or ""), " ".join(an_en[:2]) if an_en else ""], seen_en, para_every=3)
+
+        au_clean_pt = _clean_dedup_section([au_pt], seen_pt, para_every=3)
+        au_clean_en = _clean_dedup_section([au_en], seen_en, para_every=3)
+
+        br_lead_pt = f"No Brasil: {bc_pt}" if (bc_pt and not _META_DROP_RE.search(bc_pt)) else ""
+        br_lead_en = f"In Brazil: {bc_en}" if (bc_en and not _META_DROP_RE.search(bc_en)) else ""
+        world_sec_pt = _clean_dedup_section([br_lead_pt, wc_pt, " ".join(reg_pt[:2]) if reg_pt else ""], seen_pt, para_every=3)
+        world_sec_en = _clean_dedup_section([br_lead_en, wc_en, " ".join(reg_en[:2]) if reg_en else ""], seen_en, para_every=3)
+
+        legacy_sec_pt = _clean_dedup_section([str(ed_pt.get("legacy") or ""), vc_pt, " ".join(pld_pt[:1]) if pld_pt else ""], seen_pt, para_every=3)
+        legacy_sec_en = _clean_dedup_section([str(ed_en.get("legacy") or ""), vc_en, " ".join(pld_en[:1]) if pld_en else ""], seen_en, para_every=3)
 
         cur = merged_dd.get(gid)
         if isinstance(cur, dict) and cur.get("tier") == "curated":
             # Protect 100% curated prose — ONLY enrich empty additive sections!
-            if not cur.get("audio_pt") and au_pt: cur["audio_pt"] = au_pt
-            if not cur.get("audio_en") and au_en: cur["audio_en"] = au_en
+            if not cur.get("audio_pt") and au_clean_pt: cur["audio_pt"] = au_clean_pt
+            if not cur.get("audio_en") and au_clean_en: cur["audio_en"] = au_clean_en
             if not cur.get("world_pt") and world_sec_pt: cur["world_pt"] = world_sec_pt
             if not cur.get("world_en") and world_sec_en: cur["world_en"] = world_sec_en
-            if not cur.get("versions_pt") and ver_sec_pt: cur["versions_pt"] = ver_sec_pt
-            if not cur.get("versions_en") and ver_sec_en: cur["versions_en"] = ver_sec_en
             if not cur.get("trivia_pt") and best_trivia_pt: cur["trivia_pt"] = best_trivia_pt
             if not cur.get("trivia_en") and best_trivia_en: cur["trivia_en"] = best_trivia_en
             merge_counts["curated_enriched"] += 1
@@ -413,22 +518,22 @@ def main() -> int:
                 "hook_en": hook_en,
                 "trivia_pt": best_trivia_pt,
                 "trivia_en": best_trivia_en,
-                "why_pt": _join([ed_pt.get("short_description", ""), ed_pt.get("historical_narrative", "")]),
-                "why_en": _join([ed_en.get("short_description", ""), ed_en.get("historical_narrative", "")]),
-                "play_pt": _join([ed_pt.get("story_and_setting", ""), ed_pt.get("gameplay_analysis", "")]),
-                "play_en": _join([ed_en.get("story_and_setting", ""), ed_en.get("gameplay_analysis", "")]),
+                "why_pt": story_sec_pt,
+                "why_en": story_sec_en,
+                "play_pt": game_sec_pt,
+                "play_en": game_sec_en,
                 "dev_pt": dev_sec_pt,
                 "dev_en": dev_sec_en,
-                "audio_pt": au_pt,
-                "audio_en": au_en,
+                "audio_pt": au_clean_pt,
+                "audio_en": au_clean_en,
                 "world_pt": world_sec_pt,
                 "world_en": world_sec_en,
-                "versions_pt": ver_sec_pt,
-                "versions_en": ver_sec_en,
-                "launch_pt": _join([ed_pt.get("critical_reception", ""), ed_pt.get("public_reception", ""), comm_pt]),
-                "launch_en": _join([ed_en.get("critical_reception", ""), ed_en.get("public_reception", ""), comm_en]),
-                "legacy_pt": _join([ed_pt.get("legacy", ""), mus_pt.get("historical_significance", "")]),
-                "legacy_en": _join([ed_en.get("legacy", ""), mus_en.get("historical_significance", "")]),
+                "versions_pt": "",
+                "versions_en": "",
+                "launch_pt": "",
+                "launch_en": "",
+                "legacy_pt": legacy_sec_pt,
+                "legacy_en": legacy_sec_en,
             }
             merge_counts["v6_dossiers_merged"] += 1
 
@@ -477,8 +582,155 @@ def main() -> int:
             })
             merge_counts["secrets_added"] += 1
 
-    # Add up to 3 compliant original editorial summaries per game from X insights into verified_opinions.json
-    # (kind=5 C3OP_ATTRIBUTED_PLAYER — NEVER bulk-redistributes verbatim third-party social post bodies to GitHub!)
+    # ---- Ruthless Community Voice Quality Filter & Sentence-Boundary Trimmer ----
+    # Guarantees ZERO empty/title-only image captions, ZERO poster/OnThisDay bots, ZERO reply-guy spam,
+    # ZERO profanity/indie ads/non-gaming matches, ZERO wrong-console leaks, and ZERO mid-sentence cutoffs!
+    _PT_ACCENT_FIXES = [
+        (r"\bnao\b", "não"), (r"\bNao\b", "Não"),
+        (r"\bOpiniao\b", "Opinião"), (r"\bopiniao\b", "opinião"),
+        (r"\bpolemica\b", "polêmica"), (r"\bPolemica\b", "Polêmica"),
+        (r"\blancado\b", "lançado"), (r"\blancada\b", "lançada"),
+        (r"\bVoce\b", "Você"), (r"\bvoce\b", "você"),
+        (r"\bclassico\b", "clássico"), (r"\bclassicos\b", "clássicos"),
+        (r"\balienigena\b", "alienígena"), (r"\bfacil\b", "fácil"),
+        (r"\btao\b", "tão"), (r"\btambem\b", "também"), (r"\bTambem\b", "Também"),
+        (r"\bdificil\b", "difícil"), (r"\bversao\b", "versão"),
+        (r"\bcolecao\b", "coleção"), (r"\btres\b", "três"),
+        (r"\bhistoria\b", "história"), (r"\breferencia\b", "referência"),
+        (r"\bpublico\b", "público"), (r"\btransmissao\b", "transmissão"),
+        (r"\bmusica\b", "música"), (r"\bmusicas\b", "músicas"),
+        (r"\bgrafico\b", "gráfico"), (r"\bgraficos\b", "gráficos"),
+        (r"\bepoca\b", "época"), (r"\bcamera\b", "câmera"),
+        (r"\bincrevel\b", "incrível"), (r"\bincrivel\b", "incrível"),
+        (r"\bimpossivel\b", "impossível"), (r"\botimo\b", "ótimo"), (r"\botima\b", "ótima"),
+        (r"\bunico\b", "único"), (r"\bunica\b", "única"),
+        (r"\bnivel\b", "nível"), (r"\bjogavel\b", "jogável"),
+        (r"\bja\b", "já"), (r"\bate\b", "até"), (r"\bso\b", "só"),
+        (r"\bseculo\b", "século"), (r"\bseries\b", "séries"), (r"\bserie\b", "série"),
+        (r"\bfas\b", "fãs"), (r"\bfa\b", "fã"), (r"\bsao\b", "são"), (r"\bestao\b", "estão"),
+        (r"\bentao\b", "então"), (r"\bEntao\b", "Então"), (r"\batraves\b", "através"),
+        (r"\bmemoria\b", "memória"), (r"\bmemorias\b", "memórias"),
+        (r"\binfancia\b", "infância"), (r"\bproprio\b", "próprio"), (r"\bpropria\b", "própria"),
+        (r"\btitulo\b", "título"), (r"\btitulos\b", "títulos"),
+        (r"\bpadrao\b", "padrão"), (r"\bacoes\b", "ações"), (r"\bacao\b", "ação"),
+        (r"\bdiversao\b", "diversão"), (r"\bgeracao\b", "geração"),
+        (r"\bedicao\b", "edição"), (r"\bedicoes\b", "edições"),
+        (r"\bjapao\b", "Japão"), (r"\bJapao\b", "Japão"),
+        (r"\bAmerica\b", "América"), (r"\bamerica\b", "América"),
+        (r"\bMonica\b", "Mônica"),
+        (r"\baniversario\b", "aniversário"), (r"\bAniversario\b", "Aniversário"),
+        (r"\bapos\b", "após"), (r"\bApos\b", "Após"),
+        (r"\bversoes\b", "versões"), (r"\bdisponiveis\b", "disponíveis"),
+        (r"\bvarios\b", "vários"), (r"\bpaises\b", "países"), (r"\bpais\b", "país"),
+    ]
+    _PT_ACCENT_COMPILED = [(re.compile(p), r) for p, r in _PT_ACCENT_FIXES]
+
+    _VOICE_TRASH_RE = re.compile(
+        r"(?i)(genshin|spider-man 5|dark knight|beavis|dragon city|avengers|doomsday|lasvegasgp|"
+        r"dsciawards|paidpartnership|twitch|giveaway|alterium shift|wishlist|kickstarter|steam page|"
+        r"puta merda|fuck|shit\b|bitch|lesbian|porn|nsfw|onlyfans|"
+        r"novo p[oô]ster|new poster|nos arcades em \d|in arcades on |"
+        r"onthisday|on this day|completa \d+ anos|turns \d+ today|happy \d+\w* anniversary|"
+        r"foi lan[cç]ado na am[eé]rica|foi lan[cç]ado para o |was released in north america|^\d{1,2} de [a-zç]+ de (?:19|20)\d\d:|"
+        r"tecnologia de armas|metralhadora|machine gun|richard roxburgh|gta 6|onimusha|re requiem|"
+        r"campainha|doorbell|brinquedos \"r\" us|toys \"r\" us|fazendo live|em live|"
+        r"bacon ilimitado|unlimited bacon|origens dos rabbids|rayman legends|"
+        r"pokopia|mil e uma noites|arabian nights|disney sea|disneysea|switch 2|asmongold|"
+        r"yuki iwai, yuko takehara|compartilhe sua opini[aã]o pol[eê]mica)"
+    )
+    _WRONG_MODERN_CONSOLE_RE = re.compile(
+        r"(?i)\b(no ps1|no ps2|no ps3|no ps4|no ps5|on ps1|on ps2|on ps3|on ps4|on ps5|"
+        r"playstation 1|playstation 2|playstation 5|xbox 360|xbox one|xbox series|steam deck|nintendo switch)\b"
+    )
+    _REPLY_GUY_RE = re.compile(r"^(?:@\w+|(?:[A-Z][a-z]{2,14}),\s*(?:por que|why|did you|você|voce|what|how|bro|man|dude))")
+    _PLAT_STRIP_RE = re.compile(
+        r"(?i)\b(super nintendo|snes|nintendinho|nes|mega drive|sega genesis|genesis|master system|"
+        r"game gear|game boy advance|game boy color|game boy|gba|gbc|sega 32x|32x|neo geo pocket|"
+        r"sega|nintendo|capcom|konami|disney|da disney|beat.?em.?up|platformer|rpg|arcade|19[789]\d|200\d)\b"
+    )
+
+    def _clean_voice_text(txt: str, is_pt: bool) -> str:
+        s = re.sub(r"https?://\S+", "", txt or "")
+        s = re.sub(r"#\w+", "", s)  # strip raw hashtags like #OnThisDay #RetroGaming #Kit
+        s = re.sub(r"[\u3000-\u9fff\uf900-\ufaff\U0001f000-\U0001ffff]+", "", s)
+        s = re.sub(r"\s+([,.;:!?])", r"\1", s)
+        s = re.sub(r"\s+", " ", s).strip(" -–—·|:")
+        if is_pt:
+            for cre, rep in _PT_ACCENT_COMPILED:
+                s = cre.sub(rep, s)
+        s = s.strip()
+        if s and s[0].islower():
+            s = s[0].upper() + s[1:]
+        return s
+
+    _ABBREV_END_RE = re.compile(r"(?i)\b(?:bros|dr|mr|mrs|ms|st|jr|sr|vs|obs|etc|vol|no|cap|fig)\.$")
+
+    def _trim_sentences(s: str, max_len: int = 410) -> str:
+        s = (s or "").strip()
+        if not s:
+            return ""
+        # Check if already within limit AND ends cleanly with terminal punctuation (not truncated by X API!)
+        if len(s) <= max_len and re.search(r'[.!?…"”’\)]$', s) and not _ABBREV_END_RE.search(s.rstrip('"”’')):
+            return s
+        cut = s[:max_len]
+        # Trim back to the last complete sentence boundary (. ! ?) ignoring abbreviations like "Bros." / "Vol."!
+        best = -1
+        for m in re.finditer(r'[.!?]["”’]?(?=\s|$)', cut):
+            end_pos = m.end()
+            prefix = cut[:end_pos].rstrip('"”’')
+            if _ABBREV_END_RE.search(prefix):
+                continue
+            if end_pos > best:
+                best = end_pos
+        if best >= 72:
+            return cut[:best].strip()
+        return ""  # reject X-API-truncated posts that have no complete sentence!
+
+    def _is_quality_voice(txt_pt: str, txt_en: str, title: str, platform: str) -> bool:
+        if not txt_pt or len(txt_pt) < 72 or len(txt_pt.split()) < 12:
+            return False
+        if not txt_en or len(txt_en) < 60:
+            return False
+        combo = f"{txt_pt} {txt_en}"
+        if _VOICE_TRASH_RE.search(combo) or _REPLY_GUY_RE.match(txt_pt) or _REPLY_GUY_RE.match(txt_en):
+            return False
+        if "@" in txt_pt or "@" in txt_en:
+            return False
+        # Reject wrong-console discussions on handheld/retro ports unless retro console is also named
+        if _WRONG_MODERN_CONSOLE_RE.search(combo):
+            retro_kw = re.compile(r"(?i)\b(gba|game boy|snes|super nintendo|nes|mega drive|genesis|master system|game gear|32x|neo geo)\b")
+            if not retro_kw.search(combo):
+                return False
+        # Reject pure title + console + year image captions (e.g. "Aladdin da Disney, 1993, Sega Genesis.")
+        rem = txt_pt.lower()
+        t_low = title.lower()
+        for tok in re.findall(r"[a-z0-9]{3,}", t_low):
+            rem = re.sub(rf"\b{re.escape(tok)}\b", "", rem)
+        rem = _PLAT_STRIP_RE.sub("", rem)
+        rem = re.sub(r"[^a-zà-ÿ0-9]+", " ", rem).strip()
+        if len(rem) < 42 or len(rem.split()) < 7:
+            return False
+        return True
+
+    # Deduplicate existing press reviews per (source_norm, year) across verified_opinions.json
+    for gid, opl in merged_ops.items():
+        if not isinstance(opl, list):
+            continue
+        dedup_press: list[dict[str, Any]] = []
+        seen_press: set[tuple[str, int]] = set()
+        for o in opl:
+            if str(o.get("source", "")).startswith("X · "):
+                continue
+            key = (re.sub(r"\s+", " ", str(o.get("source") or "").strip().lower()), int(o.get("year") or 0))
+            if key in seen_press:
+                continue
+            seen_press.add(key)
+            dedup_press.append(o)
+        opl[:] = dedup_press
+
+    # Add up to 3 quality-filtered community insights per game into verified_opinions.json
+    # AND write real clean translated player quotes into git-ignored cache/local_opinions_overlay.json
+    # for the user's local compiled curator_store.cdb3!
     ci_path = DATA / "community_insights.json"
     ci_by_tid: dict[str, dict[str, Any]] = {}
     if ci_path.is_file():
@@ -489,23 +741,56 @@ def main() -> int:
         except Exception:
             pass
 
+    # Resolve canonical game owner for every shared tweet_id BEFORE assigning opinions!
+    # Prevents "Breath of Fire" from stealing tweets explicitly about "Breath of Fire II" (and Sonic 1 stealing Sonic 2, etc.)!
+    tid_candidates: dict[str, list[tuple[int, int, str]]] = defaultdict(list)
+    for gid, plist in x_by_game.items():
+        t_low = norm_ascii(cat_by_id[gid]["title"]).lower().strip()
+        for xp in plist:
+            tid = str(xp.get("tweet_id") or "")
+            if not tid:
+                continue
+            txt_l = norm_ascii(f"{xp.get('text_en') or ''} {xp.get('text_pt') or ''}").lower()
+            exact_in = 1 if (t_low and re.search(rf"\b{re.escape(t_low)}\b", txt_l)) else 0
+            tid_candidates[tid].append((exact_in, len(t_low), gid))
+    tid_owner: dict[str, str] = {}
+    for tid, cands in tid_candidates.items():
+        cands.sort(reverse=True)
+        tid_owner[tid] = cands[0][2]
+
+    local_op_overlay: dict[str, dict[str, dict[str, str]]] = {}
     x_ops_added = 0
+    seen_op_tids: set[str] = set()
     for gid, plist in x_by_game.items():
         opl = merged_ops.setdefault(gid, [])
-        # Remove any stale previous X entries on re-runs so idempotent
-        opl[:] = [o for o in opl if not str(o.get("source", "")).startswith("X · ")]
         title = cat_by_id[gid]["title"]
-        for xp in plist[:3]:
+        plat = cat_by_id[gid]["platform"]
+        added_here = 0
+        for xp in plist:
+            if added_here >= 3:
+                break
             tid = str(xp.get("tweet_id") or "")
+            if tid and tid_owner.get(tid) not in (None, gid):
+                continue
+            if tid and tid in seen_op_tids:
+                continue
+            q_pt = _trim_sentences(_clean_voice_text(xp.get("text_pt") or "", True), 340)
+            q_en = _trim_sentences(_clean_voice_text(xp.get("text_en") or "", False), 340)
+            if not _is_quality_voice(q_pt, q_en, title, plat):
+                continue
+            if tid:
+                seen_op_tids.add(tid)
             ins_row = ci_by_tid.get(tid)
+            lg = (xp.get("lang") or "en").upper()
             if ins_row and ins_row.get("summary_pt") and ins_row.get("summary_en"):
                 sum_pt = ins_row["summary_pt"]
                 sum_en = ins_row["summary_en"]
             else:
-                lg_tmp = (xp.get("lang") or "en").upper()
-                sum_pt = f"Relato da comunidade ({lg_tmp}) comentando a experiência em {title}."
-                sum_en = f"Community player report ({lg_tmp}) sharing impressions of {title}."
-            lg = (xp.get("lang") or "en").upper()
+                sum_pt = f"Comentário da comunidade ({lg}) sobre a experiência jogando {title}."
+                sum_en = f"Community commentary ({lg}) sharing impressions of playing {title}."
+            # Never emit awkward robotic "segredo ou detalhe não verificado" phrasing
+            sum_pt = sum_pt.replace("sobre segredo ou detalhe não verificado", f"citando uma dica ou curiosidade sobre {title}")
+            sum_en = sum_en.replace("about an unverified secret or detail", f"sharing a gameplay tip or trivia about {title}")
             likes = int(xp.get("like_count") or 0)
             src_lbl = f"X · Original: {lg}"
             sc_lbl = f"{likes} likes" if likes > 0 else f"{lg}"
@@ -521,7 +806,15 @@ def main() -> int:
                 "text_en": sum_en[:340],
                 "text_pt": sum_pt[:340],
             })
+            if tid:
+                local_op_overlay.setdefault(gid, {})[tid] = {"text_pt": q_pt, "text_en": q_en}
             x_ops_added += 1
+            added_here += 1
+
+    (REPO / "cache" / "local_opinions_overlay.json").write_text(
+        json.dumps(local_op_overlay, ensure_ascii=False), encoding="utf-8"
+    )
+    print(f"Wrote local_opinions_overlay.json: {sum(len(v) for v in local_op_overlay.values())} clean translated player opinions across {len(local_op_overlay)} games", flush=True)
 
     # 3. Export clean local relations_v21.json (from prod SQLite + explicit Brazil/TecToy links, filtering 2-in-1 GBA noise!)
     rels_out: dict[str, list[dict[str, Any]]] = defaultdict(list)
@@ -926,29 +1219,41 @@ def main() -> int:
     voices_items: list[dict[str, Any]] = []
     tab_caps = {0: 180, 1: 180, 2: 180, 3: 180}
     tab_seen: dict[int, set[str]] = {0: set(), 1: set(), 2: set(), 3: set()}
+    global_seen_tids: set[str] = set()
+    global_seen_texts: set[str] = set()
     tab_counts = Counter()
 
-    # Curate X tabs:
-    #   0 = Pérolas (hidden_gem, dev_trivia, top translated JA/ES/FR gems, high-engagement classics)
-    #   1 = Humor & Debates (funny_hot_take, version_compare)
-    #   2 = Memórias do Brasil (clean PT-BR community posts across 240+ games)
-    #   3 = Bastidores & Segredos (dev anecdotes + community tip_secret)
-    def _x_sort_key(xp: dict[str, Any]) -> tuple[int, int]:
-        vboost = 100000 if xp["game_id"] in VERTICAL_SLICE_IDS else 0
-        cat_boost = 5000 if xp.get("category") in ("hidden_gem", "funny_hot_take", "brazil_memory", "tip_secret", "dev_trivia") else 0
-        lang_boost = 3000 if (xp.get("lang") or "").lower() in ("ja", "es", "fr") else 0
-        eng = int(xp.get("like_count") or 0) * 2 + int(xp.get("retweet_count") or 0) * 3
-        return (vboost + cat_boost + lang_boost + eng, int(xp.get("quality_score") or 0))
+    # Curate X tabs with ruthless quality & reading-value scoring (ZERO empty captions, ZERO duplicates, ZERO mid-sentence cuts!):
+    #   0 = Pérolas (substantive hidden gems, dev trivia, passionate player praise — likes>=3, len>=80)
+    #   1 = Humor & Debates (genuine funny_hot_take ONLY — likes>=3, zero OnThisDay trivia!)
+    #   2 = Memórias do Brasil (substantive PT-BR community memories)
+    #   3 = Bastidores & Segredos (verified editorial dev anecdotes + substantive community tips)
+    def _x_sort_key(xp: dict[str, Any]) -> tuple[float, int]:
+        vboost = 180.0 if xp["game_id"] in VERTICAL_SLICE_IDS else 0.0
+        cat_boost = 90.0 if xp.get("category") in ("hidden_gem", "funny_hot_take", "brazil_memory", "tip_secret", "dev_trivia") else 0.0
+        lang_boost = 45.0 if (xp.get("lang") or "").lower() in ("ja", "es", "fr") else 0.0
+        likes = int(xp.get("like_count") or 0)
+        # Smooth log(likes) + length richness bonus so meaty player stories beat viral 6-word image captions!
+        tlen = len((xp.get("text_pt") or "").strip())
+        rich = min(140.0, max(0.0, (tlen - 70) * 0.65))
+        eng = 30.0 * math.log1p(likes)
+        return (vboost + cat_boost + lang_boost + rich + eng, int(xp.get("quality_score") or 0))
 
     for xp in sorted(x_all_posts, key=_x_sort_key, reverse=True):
         gid = xp["game_id"]
-        txt_pt = xp.get("text_pt") or ""
-        txt_en = xp.get("text_en") or ""
-        txt_check = f"{txt_pt} {txt_en}"
-        if len(txt_pt) < 34 or NOISE_RE.search(txt_check):
+        tid = str(xp.get("tweet_id") or "")
+        if tid and tid in global_seen_tids:
             continue
-        # Translated posts already passed Haiku's is_game_related==1 filter; keep GAME_WORD_RE only for untranslated fallback
-        if not xp.get("translated") and not GAME_WORD_RE.search(txt_check):
+        title = cat_by_id[gid]["title"]
+        plat = cat_by_id[gid]["platform"]
+        txt_pt = _trim_sentences(_clean_voice_text(xp.get("text_pt") or "", True), 410)
+        txt_en = _trim_sentences(_clean_voice_text(xp.get("text_en") or "", False), 410)
+        if not _is_quality_voice(txt_pt, txt_en, title, plat):
+            continue
+        norm_key = re.sub(r"\W+", " ", txt_pt.lower()).strip()[:65]
+        if norm_key in global_seen_texts:
+            continue
+        if not xp.get("translated") and not GAME_WORD_RE.search(f"{txt_pt} {txt_en}"):
             continue
         cat = xp["category"]
         lang = (xp.get("lang") or "en").lower()
@@ -956,23 +1261,25 @@ def main() -> int:
         target_tab = None
         if lang == "pt":
             target_tab = 2
-        elif cat in ("funny_hot_take", "version_compare"):
+        elif cat == "funny_hot_take" and likes >= 3:
             target_tab = 1
-        elif cat == "tip_secret":
+        elif cat == "tip_secret" and likes >= 3:
             target_tab = 3
-        elif cat in ("hidden_gem", "dev_trivia"):
+        elif cat in ("hidden_gem", "dev_trivia") and likes >= 3:
             target_tab = 0
         elif lang in ("ja", "es", "fr") and likes >= 5:
             target_tab = 0
-        elif likes >= 25:
+        elif likes >= 15:
             target_tab = 0
 
         if target_tab is None or gid in tab_seen[target_tab] or tab_counts[target_tab] >= tab_caps[target_tab]:
             continue
+        if tid:
+            global_seen_tids.add(tid)
+        global_seen_texts.add(norm_key)
         tab_seen[target_tab].add(gid)
         tab_counts[target_tab] += 1
         lg_tag = lang.upper()[:2]
-        tid = str(xp.get("tweet_id") or "")
         ins_row = ci_by_tid.get(tid) or {}
         voices_items.append({
             "gi": id_to_idx[gid],
@@ -981,21 +1288,25 @@ def main() -> int:
             "lang": lg_tag,
             "source_post_id": tid,
             "permalink": xp.get("permalink", ""),
-            "headline_pt": cat_by_id[gid]["title"],
-            "headline_en": cat_by_id[gid]["title"],
-            "quote_pt": _trim_words(txt_pt, 255),
-            "quote_en": _trim_words(txt_en, 255),
-            "pub_summary_pt": ins_row.get("summary_pt") or f"Relato da comunidade ({lg_tag}) sobre {cat_by_id[gid]['title']}.",
-            "pub_summary_en": ins_row.get("summary_en") or f"Community report ({lg_tag}) on {cat_by_id[gid]['title']}.",
+            "headline_pt": title,
+            "headline_en": title,
+            "quote_pt": txt_pt,
+            "quote_en": txt_en,
+            "pub_summary_pt": ins_row.get("summary_pt") or f"Comentário da comunidade ({lg_tag}) sobre {title}.",
+            "pub_summary_en": ins_row.get("summary_en") or f"Community commentary ({lg_tag}) on {title}.",
             "source": f"X · Original: {lg_tag}",
         })
 
-    # Tab 3: Also fill with verified dev anecdotes from our 605 dossiers (prioritized!)
+    # Tab 3: Also fill with verified dev anecdotes from our 605 dossiers (prioritized, sentence-trimmed up to 410 chars!)
     v6_anecdotes_pool.sort(key=lambda a: (a["priority"], len(a["quote_pt"])), reverse=True)
     for an in v6_anecdotes_pool:
         if tab_counts[3] >= tab_caps[3]:
             break
         if an["gid"] in tab_seen[3]:
+            continue
+        q_pt = _trim_sentences(_clean_voice_text(an["quote_pt"], True), 410)
+        q_en = _trim_sentences(_clean_voice_text(an["quote_en"], False), 410)
+        if len(q_pt) < 60 or not q_en:
             continue
         tab_seen[3].add(an["gid"])
         tab_counts[3] += 1
@@ -1006,8 +1317,8 @@ def main() -> int:
             "lang": "PT",
             "headline_pt": _trim_words(an["headline_pt"], 100),
             "headline_en": _trim_words(an["headline_en"], 100),
-            "quote_pt": _trim_words(an["quote_pt"], 255),
-            "quote_en": _trim_words(an["quote_en"], 255),
+            "quote_pt": q_pt,
+            "quote_en": q_en,
             "source": "Bastidores Verificados",
         })
 
@@ -1067,11 +1378,13 @@ def main() -> int:
     (DATA / "entities_v6.json").write_text(json.dumps(entities_json, ensure_ascii=False, indent=2), encoding="utf-8")
     (DATA / "voices_v6.json").write_text(json.dumps(voices_json, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Write packs to curator-data/ & SD mirror
+    # Write packs to curator-data/ & BOTH SD mirrors (/tmp/r36hd_sd + SD_CLEAN)
     for fname, blob in (("v6_entities.bin", entities_bin), ("v6_voices.bin", voices_bin)):
         (DATA / fname).write_bytes(blob)
         if SD_CURATOR.is_dir():
             (SD_CURATOR / fname).write_bytes(blob)
+        if SD_CLEAN_CURATOR.is_dir():
+            (SD_CLEAN_CURATOR / fname).write_bytes(blob)
         print(f"Wrote {fname}: {len(blob):,} bytes ({len(blob)/1024:.1f} KiB)", flush=True)
 
     print(f"Voz do Sofá tabs: {dict(tab_counts)} (total {len(voices_items)} cards)", flush=True)

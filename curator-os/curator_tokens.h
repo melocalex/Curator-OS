@@ -204,6 +204,7 @@ typedef struct {
     int  emu_audio_mono;    /* 0=Stereo, 1=Mono downmix for handheld speaker */
     int  emu_audio_buf;     /* Audio buffer in frames (5, 8, 10, 12 — 8 eliminates crackling!) */
     int  emu_core_idx[12];  /* Selected core index per platform (0=default) */
+    int  ra_enabled;        /* 1=Show RetroAchievements & achievements-aware core selection (Casual) */
 } CuratorPrefs;
 
 static CuratorPrefs g_prefs = {
@@ -238,6 +239,7 @@ static CuratorPrefs g_prefs = {
     .emu_audio_mono     = 0,
     .emu_audio_buf      = 8, /* 8 frames (~133ms) prevents audio underrun crackling on HC16xx */
     .emu_core_idx       = { 0 },
+    .ra_enabled         = 1, /* RetroAchievements Casual availability & core awareness ON */
 };
 
 #define CURATOR_PREFS_FILE SD_ROOT "/frogui/curator/prefs.cfg"
@@ -383,6 +385,7 @@ static void curator_prefs_save(void) {
     fprintf(f, "emu_show_fps=%d\n", g_prefs.emu_show_fps);
     fprintf(f, "emu_audio_mono=%d\n", g_prefs.emu_audio_mono);
     fprintf(f, "emu_audio_buf=%d\n", g_prefs.emu_audio_buf);
+    fprintf(f, "ra_enabled=%d\n", g_prefs.ra_enabled);
     for (int pi = 0; pi < 12; pi++) {
         if (g_prefs.emu_core_idx[pi] > 0)
             fprintf(f, "emu_core_%d=%d\n", pi, g_prefs.emu_core_idx[pi]);
@@ -436,6 +439,7 @@ static void curator_prefs_load(void) {
         else if (strcmp(line, "emu_show_fps") == 0)     g_prefs.emu_show_fps = v ? 1 : 0;
         else if (strcmp(line, "emu_audio_mono") == 0)   g_prefs.emu_audio_mono = v ? 1 : 0;
         else if (strcmp(line, "emu_audio_buf") == 0)    g_prefs.emu_audio_buf = (v >= 4 && v <= 16) ? v : 8;
+        else if (strcmp(line, "ra_enabled") == 0)       g_prefs.ra_enabled = v ? 1 : 0;
         else if (strncmp(line, "emu_core_", 9) == 0) {
             int pi = atoi(line + 9);
             if (pi >= 0 && pi < 12 && v >= 0 && v < 8) g_prefs.emu_core_idx[pi] = v;

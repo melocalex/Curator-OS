@@ -452,7 +452,9 @@ static void render_voices(const CuratorPalette *P) {
             draw_role_text(g_fb, 64, ry + 7, 166, gm_title(gi), sel_row ? P->text : P->text2, TYPE_META);
             char meta[64];
             if (v->likes > 0)
-                snprintf(meta, sizeof(meta), "%s · %s · %u likes", gm_plat_name(gi), v6_voice_str(v->lang_off), (unsigned)v->likes);
+                snprintf(meta, sizeof(meta), "%s · %s · %u %s", gm_plat_name(gi), v6_voice_str(v->lang_off),
+                         (unsigned)v->likes,
+                         pt ? (v->likes == 1 ? "curtida" : "curtidas") : (v->likes == 1 ? "like" : "likes"));
             else
                 snprintf(meta, sizeof(meta), "%s · %s", gm_plat_name(gi), tab == 3 ? (pt ? "Bastidores" : "Story") : v6_voice_str(v->lang_off));
             draw_role_text(g_fb, 64, ry + 29, 166, meta, sel_row ? P->accent : P->text2, TYPE_BADGE);
@@ -490,9 +492,11 @@ static void render_voices(const CuratorPalette *P) {
         if (tab == 3 && cur->likes == 0)
             snprintf(prov, sizeof(prov), "%s", pt ? "Bastidores verificados" : "Verified dev story");
         else if (tab == 3 && cur->likes > 0)
-            snprintf(prov, sizeof(prov), "%s (%s)  ·  %u %s", pt ? "Dica X" : "X Tip", lg[0] ? lg : "EN", (unsigned)cur->likes, pt ? "curtidas" : "likes");
+            snprintf(prov, sizeof(prov), "%s (%s)  ·  %u %s", pt ? "Dica X" : "X Tip", lg[0] ? lg : "EN", (unsigned)cur->likes,
+                     pt ? (cur->likes == 1 ? "curtida" : "curtidas") : (cur->likes == 1 ? "like" : "likes"));
         else if (cur->likes > 0)
-            snprintf(prov, sizeof(prov), "X (%s)  ·  %u %s", lg[0] ? lg : "EN", (unsigned)cur->likes, pt ? "curtidas" : "likes");
+            snprintf(prov, sizeof(prov), "X (%s)  ·  %u %s", lg[0] ? lg : "EN", (unsigned)cur->likes,
+                     pt ? (cur->likes == 1 ? "curtida" : "curtidas") : (cur->likes == 1 ? "like" : "likes"));
         else
             snprintf(prov, sizeof(prov), "%s (%s)", pt ? "Comunidade X" : "X Community", lg[0] ? lg : "EN");
         int pw = typo_measure(TYPE_BADGE, prov) + 16;
@@ -514,7 +518,7 @@ static void render_voices(const CuratorPalette *P) {
             draw_role_text(g_fb, qx + 14, q_text_y, qw - 24, hl, P->accent, TYPE_ACTION);
             q_text_y += 24;
         }
-        draw_role_wrapped(g_fb, qx + 14, q_text_y, qw - 24, 7, qt, P->text, TYPE_BODY, qy + 6, qy + qh - 8);
+        draw_role_wrapped_clean(g_fb, qx + 14, q_text_y, qw - 24, 8, qt, P->text, TYPE_BODY, qy + 6, qy + qh - 6);
 
         /* Bottom Action Buttons: [A] Jogar agora  +  [Y] Abrir dossiê */
         int btn_y = sy + sh - 46;

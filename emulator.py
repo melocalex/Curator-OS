@@ -442,3 +442,91 @@ def run_ws_frogui_loop(sock: Any, sd_root: str) -> None:
         finally:
             stop.set()
             session.close()
+
+
+def run_ws_ra_loop(sock: Any, game_id: str, offline_mode: bool = False, prefer_ptbr: bool = False, sd_root: str | None = None) -> None:
+    """Stream native 60 FPS Libretro + Official rcheevos Casual session with live achievement events."""
+    import ra_service
+
+    sel = ra_service.select_core_for_game(game_id, ra_enabled=True, prefer_ptbr=prefer_ptbr)
+    if not sel.get("ra_supported") or not sel.get("core_installed") or not sel.get("rom_path"):
+        ws_send_frame(sock, json.dumps({"ra_error": sel.get("reason", "Unsupported game/core")}).encode("utf-8"), opcode=1)
+        return
+
+    stop = threading.Event()
+    btn_box = [0]
+    cmd_queue: list[str] = []
+    cmd_lock = threading.Lock()
+
+    def _reader():
+        try:
+            while not stop.is_set():
+                frame = ws_recv_frame(sock)
+                if frame is None:
+                    break
+                op, data = frame
+                if op == 8:
+                    break
+                elif op == 9:
+                    ws_send_frame(sock, data, opcode=10)
+                elif op in (1, 2):
+                    txt = data.decode("utf-8", errors="ignore").strip()
+                    if txt.startswith("btn:"):
+                        try:
+                            btn_box[0] = int(txt[4:])
+                        except ValueError:
+                            pass
+                    elif txt in ("reset", "save:0", "load:0"):
+                        with cmd_lock:
+                            cmd_queue.append(txt)
+        except Exception:
+            pass
+        finally:
+            stop.set()
+
+    threading.Thread(target=_reader, daemon=True).start()
+
+    with ra_service.RA_RUNNER_LOCK:
+        session = ra_service.RaEmulatorSession(
+            core_dylib_path=ra_service.CORES_MACOS_DIR / sel["recommended_core"],
+            rom_zip_or_file=Path(sel["rom_path"]),
+            console_id=int(sel["ra_console_id"]),
+            ra_hash=sel["ra_hash"],
+            ra_game_id=int(sel["ra_id"]),
+            offline_mode=offline_mode,
+            sd_root=Path(sd_root) if sd_root else None,
+        )
+        ws_send_frame(sock, json.dumps({"ra_status": session.status(), "selection": sel}).encode("utf-8"), opcode=1)
+        target_dt = 1.0 / max(30.0, min(65.0, float(session.status().get("fps") or 60.0)))
+        next_t = time.perf_counter()
+        try:
+            while not stop.is_set():
+                with cmd_lock:
+                    cmds = list(cmd_queue)
+                    cmd_queue.clear()
+                for c in cmds:
+                    if c == "reset":
+                        session.reset()
+                    elif c == "save:0":
+                        ok = session.save_state(0)
+                        ws_send_frame(sock, json.dumps({"ra_state": "saved" if ok else "save_failed"}).encode("utf-8"), opcode=1)
+                    elif c == "load:0":
+                        ok = session.load_state(0)
+                        ws_send_frame(sock, json.dumps({"ra_state": "loaded" if ok else "load_failed"}).encode("utf-8"), opcode=1)
+                session.btn_mask = btn_box[0]
+                pkt, events = session.step_packet()
+                if pkt is not None:
+                    ws_send_frame(sock, pkt, opcode=2)
+                for ev in events:
+                    ws_send_frame(sock, json.dumps({"ra_event": ev}).encode("utf-8"), opcode=1)
+                next_t += target_dt
+                sleep_s = next_t - time.perf_counter()
+                if sleep_s > 0:
+                    time.sleep(sleep_s)
+                else:
+                    next_t = time.perf_counter()
+        except Exception:
+            pass
+        finally:
+            stop.set()
+            session.close()

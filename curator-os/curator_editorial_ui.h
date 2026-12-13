@@ -790,6 +790,33 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
         }
         cy += ((ps.collections_total + 1) / 2) * 26 + 10;
 
+        /* Section 5: Optional RetroAchievements Summary (strictly separate from Curator XP & Museum Milestones!) */
+        {
+            const char *ra_hdr = pt ? "RetroAchievements (Opcional · Separado do Museu)"
+                                    : "RetroAchievements (Optional · Separate from Museum)";
+            cy += draw_section_hdr_vp(g_fb, P, mx + 20, cy, mw - 48, ra_hdr, P->warning, 75, clip_y0, clip_y1) + 4;
+            if (cy + 50 > clip_y0 && cy < clip_y1) {
+                fill_rounded(g_fb, mx + 20, cy, mw - 48, 48, 7, P->canvas, 255);
+                stroke_rounded(g_fb, mx + 20, cy, mw - 48, 48, 7, 1, P->separator);
+                char r1[128], r2[128];
+                if (g_ra.profile_connected && g_ra.username[0]) {
+                    snprintf(r1, sizeof(r1), pt ? "Conta: %s · %d pts Casual · %d ROMs verificadas"
+                                                : "Account: %s · %d Casual pts · %d verified ROMs",
+                             g_ra.username, g_ra.softcore_points, g_ra.verified_set_count);
+                } else {
+                    snprintf(r1, sizeof(r1), pt ? "Offline · %d ROMs verificadas (rcheevos) · Modo Casual"
+                                                : "Offline · %d verified ROMs (rcheevos) · Casual Mode",
+                             g_ra.verified_set_count);
+                }
+                snprintf(r2, sizeof(r2), pt ? "Cache offline: %d jogos · Pendentes p/ sync: %d · Use R36HD Studio no Mac"
+                                            : "Offline cache: %d games · Pending sync: %d · Use R36HD Studio on Mac",
+                         g_ra.cached_games, g_ra.pending_unlocks);
+                draw_role_text(g_fb, mx + 30, cy + 7, mw - 68, r1, P->text, TYPE_BADGE);
+                draw_role_text(g_fb, mx + 30, cy + 25, mw - 68, r2, P->text2, TYPE_META);
+            }
+            cy += 56;
+        }
+
         int total_h = cy - start_y;
         g_passport_max_px = (total_h > body_h) ? (total_h - body_h) : 0;
         if (g_passport_scroll > g_passport_max_px) g_passport_scroll = g_passport_max_px;
