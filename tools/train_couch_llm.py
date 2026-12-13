@@ -52,7 +52,7 @@ GROUP = 32
 SPECIAL_TOKENS = [
     "<PAD>", "<BOS>", "<END>", "<OUT>",
     "<PT>", "<EN>",
-    "<START>", "<ZONE>", "<LIFE>", "<BOSS>", "<ACH>", "<QUIET>", "<PITCH>",
+    "<START>", "<ZONE>", "<LIFE>", "<BOSS>", "<ACH>", "<QUIET>", "<PITCH>", "<NEXT>",
 ]
 
 
@@ -107,10 +107,14 @@ def load_real_curator_data() -> tuple[list[dict], dict[str, list[str]], dict[str
                     "plat": plat or "RETRO",
                     "year": (row.get("year") or "").strip(),
                     "dev": to_clean_ascii(row.get("dev") or "", 28),
-                    "hook_pt": first_sentence(dd.get("hook_pt") or row.get("hook_pt") or "", 76),
-                    "hook_en": first_sentence(dd.get("hook_en") or row.get("hook_en") or "", 76),
-                    "trivia_pt": first_sentence(dd.get("trivia_pt") or row.get("trivia_pt") or "", 76),
-                    "trivia_en": first_sentence(dd.get("trivia_en") or row.get("trivia_en") or "", 76),
+                    "hook_pt": first_sentence(dd.get("hook_pt") or row.get("hook_pt") or "", 80),
+                    "hook_en": first_sentence(dd.get("hook_en") or row.get("hook_en") or "", 80),
+                    "play_pt": first_sentence(dd.get("play_pt") or "", 80),
+                    "play_en": first_sentence(dd.get("play_en") or "", 80),
+                    "why_pt": first_sentence(dd.get("why_pt") or "", 80),
+                    "why_en": first_sentence(dd.get("why_en") or "", 80),
+                    "trivia_pt": first_sentence(dd.get("trivia_pt") or row.get("trivia_pt") or "", 80),
+                    "trivia_en": first_sentence(dd.get("trivia_en") or row.get("trivia_en") or "", 80),
                 })
 
     secrets_by_id: dict[str, list[str]] = {}
@@ -122,7 +126,7 @@ def load_real_curator_data() -> tuple[list[dict], dict[str, list[str]], dict[str
             if not isinstance(it, dict):
                 continue
             gid = it.get("game_id") or it.get("id") or ""
-            txt = first_sentence(it.get("body_pt") or it.get("desc_pt") or it.get("title_pt") or it.get("text") or "", 74)
+            txt = first_sentence(it.get("text_pt") or it.get("text_en") or it.get("body_pt") or "", 78)
             if gid and txt:
                 secrets_by_id.setdefault(gid, []).append(txt)
 
@@ -188,13 +192,18 @@ def build_training_pairs(games, secrets_by_id, voices_by_id, ach_samples) -> lis
         "0 Rings · 1 Life", "1UP remaining", "Critical HP",
     ]
 
-    # Templates carefully crafted to sound like a warm, real friend on the couch (NOT robotic!)
+    # Rich conversational variety so pressing "Nova frase IA" / playing multiple sessions always feels fresh!
     pt_start_h = [
         "Opa, {g}! {h} Bora mandar ver!",
         "Boa escolha com {g}! {h}",
         "Adoro {g}! {h} Puxa o controle e bora!",
         "Clima de sofa ligado com {g}. {h}",
         "Esse {g} e classico demais! {h}",
+        "Senta ai que {g} merece respeito: {h}",
+        "Se liga em {g} no {p}! {h}",
+        "Liguei o modo sofa pra {g}. {h} Aproveita!",
+        "Que pedida, {g}! {h} Vai ser bom demais.",
+        "Cartucho de peso na tela: {g}! {h}",
     ]
     pt_start_no = [
         "Opa, {g}! Puxa o controle que essa sessao promete.",
@@ -202,6 +211,8 @@ def build_training_pairs(games, secrets_by_id, voices_by_id, ach_samples) -> lis
         "Clima de locadora com {g}! Vamos nessa.",
         "Boa pedida! {g} sempre rende uma jogatina da boa.",
         "Liguei o modo sofa pra acompanhar seu {g}!",
+        "Partiu {g}! Quero ver ate onde voce chega hoje.",
+        "Olha so, {g} no {p}! Ajeita a postura e manda ver.",
     ]
     en_start_h = [
         "Nice pick, {g}! {h} Let's roll!",
@@ -209,12 +220,18 @@ def build_training_pairs(games, secrets_by_id, voices_by_id, ach_samples) -> lis
         "Couch mode on for {g}! {h}",
         "Classic {g} vibes! {h} You got this.",
         "Alright, {g}! {h}",
+        "Solid cartridge choice with {g}: {h}",
+        "Oh yeah, {g} on {p}! {h} Enjoy the run.",
+        "Grab the pad for {g}! {h}",
+        "Always excited to watch {g}. {h}",
     ]
     en_start_no = [
         "Nice pick with {g}! Grab the pad and let's go.",
         "Always down for {g} on {p}. I'm right here with you!",
         "Classic couch session with {g}. Let's see how far you get!",
         "Fired up {g}! Let's have a great run.",
+        "Great mood for {g} on {p}. Let's dive in!",
+        "Settling in for {g}! Show this game who's boss.",
     ]
 
     pt_zone = [
@@ -382,6 +399,50 @@ def build_training_pairs(games, secrets_by_id, voices_by_id, ach_samples) -> lis
         pairs.append((f"<EN> {gt} | RETRO | <ACH> | {at} <OUT>",
                       rng.choice(en_ach).format(g=gt, s=at)))
 
+    # 7. NEXT-GAME RECOMMENDATIONS (<NEXT>) from real documented relations_v21.json edges!
+    # Pre-computed silently in background while playing so Home screen wakes up instantly!
+    by_id = {g["id"]: g for g in games}
+    rel_path = ROOT / "curator-data" / "relations_v21.json"
+    pt_next_h = [
+        "Curtiu {prev}? Entao {g} vai te pegar de jeito: {h}",
+        "Depois de {prev}, vale muito puxar {g} no {p}! {h}",
+        "Na mesma pegada de {prev}, separei {g} pra voce: {h}",
+        "Saindo de {prev}, que tal experimentar {g}? {h}",
+        "Se {prev} bateu bem, {g} e a proxima parada certa: {h}",
+    ]
+    en_next_h = [
+        "Enjoyed {prev}? Then {g} is right up your alley: {h}",
+        "After {prev}, jump into {g} on {p}! {h}",
+        "Coming off {prev}, I picked {g} for your next session: {h}",
+        "If {prev} hit the spot, give {g} a spin: {h}",
+        "Ready for what's next after {prev}? Try {g}: {h}",
+    ]
+    if rel_path.is_file():
+        rel_map = json.loads(rel_path.read_text(encoding="utf-8", errors="ignore"))
+        rel_pairs = []
+        for src_id, edges in rel_map.items():
+            g_src = by_id.get(src_id)
+            if not g_src:
+                continue
+            for e in edges[:3]:
+                g_dst = by_id.get(e.get("dst_id") or "")
+                if g_dst and g_dst["id"] != g_src["id"]:
+                    rel_pairs.append((g_src, g_dst))
+        rng.shuffle(rel_pairs)
+        for g_src, g_dst in rel_pairs[:3500]:
+            h_pt = g_dst["play_pt"] or g_dst["hook_pt"] or g_dst["why_pt"]
+            h_en = g_dst["play_en"] or g_dst["hook_en"] or g_dst["why_en"]
+            if h_pt:
+                pairs.append((
+                    f"<PT> {g_src['title']} -> {g_dst['title']} | {g_dst['plat']} | <NEXT> | {h_pt} <OUT>",
+                    rng.choice(pt_next_h).format(prev=g_src["title"], g=g_dst["title"], p=g_dst["plat"], h=h_pt),
+                ))
+            if h_en and rng.random() < 0.7:
+                pairs.append((
+                    f"<EN> {g_src['title']} -> {g_dst['title']} | {g_dst['plat']} | <NEXT> | {h_en} <OUT>",
+                    rng.choice(en_next_h).format(prev=g_src["title"], g=g_dst["title"], p=g_dst["plat"], h=h_en),
+                ))
+
     rng.shuffle(pairs)
     return pairs
 
@@ -509,12 +570,12 @@ def main() -> int:
         for p, r in pairs:
             cf.write(f"{p} {r}\n")
 
-    print("=== 2. Training 2048-Vocab Custom BPE Tokenizer ===", flush=True)
+    print("=== 2. Training 4096-Vocab Custom BPE Tokenizer ===", flush=True)
     tok = Tokenizer(models.BPE(unk_token="<PAD>"))
     tok.pre_tokenizer = pre_tokenizers.ByteLevel(add_prefix_space=False)
     tok.decoder = decoders.ByteLevel()
     trainer = trainers.BpeTrainer(
-        vocab_size=2048,
+        vocab_size=4096,
         min_frequency=2,
         special_tokens=SPECIAL_TOKENS,
         initial_alphabet=pre_tokenizers.ByteLevel.alphabet(),
@@ -530,7 +591,7 @@ def main() -> int:
     print(f"Tokenizer ready: vocab={vocab_size} bos={bos_id} eos={eos_id} out={out_id}", flush=True)
 
     # Encode sequences with completion-only loss masking!
-    SEQ_LEN = 128
+    SEQ_LEN = 144
     xs, ys = [], []
     for p, r in pairs:
         p_ids = [bos_id] + tok.encode(p).ids
@@ -558,21 +619,21 @@ def main() -> int:
     cfg = Config(
         arm="ple",
         vocab_size=vocab_size,
-        d_model=160,
-        n_layers=4,
-        n_heads=4,
-        ffn_hidden=320,
+        d_model=256,
+        n_layers=6,
+        n_heads=8,
+        ffn_hidden=640,
         seq_len=SEQ_LEN,
-        ple_dim=64,
+        ple_dim=96,
         rope_theta=10000.0,
     )
     model = TinyLM(cfg).to(device)
     n_params = sum(p.numel() for p in model.parameters())
-    print(f"=== 3. Training PLE TinyLM ({n_params/1e6:.2f}M params) on {device} ===", flush=True)
+    print(f"=== 3. Training Upgraded PLE TinyLM ({n_params/1e6:.2f}M params) on {device} ===", flush=True)
 
     EPOCHS = 4
     BATCH = 64
-    LR = 2.5e-3
+    LR = 2.0e-3
     opt = torch.optim.AdamW(model.parameters(), lr=LR, weight_decay=0.01, betas=(0.9, 0.95))
     total_steps = (len(X) // BATCH) * EPOCHS
     step = 0
@@ -622,6 +683,8 @@ def main() -> int:
         "<EN> Streets of Rage 2 | SEGA | <START> | Iconic 16-bit beat em up with Yuzo Koshiro soundtrack <OUT>",
         "<EN> Super Mario Bros. | NES | <ACH> | Shroooooms... <OUT>",
         "<PT> Monica no Castelo do Dragao | SMS | <QUIET> | Adaptacao da TecToy de Wonder Boy no Brasil <OUT>",
+        "<PT> Chrono Trigger -> Golden Sun | GBA | <NEXT> | RPG classico com quebra-cabecas de Psynergy e batalhas epicas <OUT>",
+        "<EN> Super Metroid -> Castlevania: Aria of Sorrow | GBA | <NEXT> | Gothic castle exploration with hundreds of monster souls to collect <OUT>",
     ]
     for pr in test_prompts:
         ids = [bos_id] + tok.encode(pr).ids

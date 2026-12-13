@@ -305,6 +305,7 @@ static int ra_prepare_proxy_launch(
     const char *sd_root, int gi, const char *game_id, int active_is_ptbr,
     const char *real_core_mnt, int lang_pt,
     const char *game_title, const char *game_plat, const char *game_hint,
+    int next_gi, const char *next_title, const char *next_plat, const char *next_hint,
     char *out_core_mnt, size_t out_cap
 ) {
     if (!sd_root || !real_core_mnt || !real_core_mnt[0]) return 0;
@@ -367,6 +368,14 @@ static int ra_prepare_proxy_launch(
         if (game_title && game_title[0]) fprintf(f, "game_title=%s\n", game_title);
         if (game_plat  && game_plat[0])  fprintf(f, "game_plat=%s\n",  game_plat);
         if (game_hint  && game_hint[0])  fprintf(f, "game_hint=%s\n",  game_hint);
+        fprintf(f, "cur_gi=%d\n", gi);
+        if (next_gi >= 0 && next_title && next_title[0]) {
+            fprintf(f, "next_gi=%d\n", next_gi);
+            fprintf(f, "next_title=%s\n", next_title);
+            if (next_plat && next_plat[0]) fprintf(f, "next_plat=%s\n", next_plat);
+            if (next_hint && next_hint[0]) fprintf(f, "next_hint=%s\n", next_hint);
+            fprintf(f, "next_rec_path=/mnt/sdcard/frogui/curator/couch_next_rec.tsv\n");
+        }
     }
     fflush(f);
     fsync(fileno(f));

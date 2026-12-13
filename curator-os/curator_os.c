@@ -669,6 +669,8 @@ static void open_switcher_modal(void) {
 
 /* ---- Launch Contract (Preserves exact R36HD zhijack.sh + Studio frogui_launch.txt!) ---- */
 static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap);
+static int  v8_pick_next_for_game(int gi);
+static int  v8_get_home_ai_rec(int hero_fallback_gi, int *out_last_gi, int *out_next_gi, char *out_pitch, size_t cap);
 static void attempt_launch_game(int gi) {
     if (gi < 0 || gi >= gm_count()) return;
     if (g_force_storage_err || !g_storage_ok) {
@@ -787,15 +789,23 @@ static void attempt_launch_game(int gi) {
     char final_core_mnt[256];
     snprintf(final_core_mnt, sizeof(final_core_mnt), "%s", core_mnt);
     if (!is_port) {
-        char proxy_core[256], couch_hint[88];
-        v8_extract_game_hint(gi, g_prefs.language == LANG_PT, couch_hint, sizeof(couch_hint));
+        char proxy_core[256], couch_hint[88], next_hint[88];
+        int pt_l = (g_prefs.language == LANG_PT);
+        v8_extract_game_hint(gi, pt_l, couch_hint, sizeof(couch_hint));
+        int next_gi = v8_pick_next_for_game(gi);
+        next_hint[0] = '\0';
+        if (next_gi >= 0) v8_extract_game_hint(next_gi, pt_l, next_hint, sizeof(next_hint));
         if (ra_prepare_proxy_launch(SD_ROOT, gi, gm_id(gi), gm_use_ptbr(gi),
-                                    core_mnt, g_prefs.language == LANG_PT,
+                                    core_mnt, pt_l,
                                     gm_title(gi), pi->id, couch_hint,
+                                    next_gi,
+                                    next_gi >= 0 ? gm_title(next_gi) : "",
+                                    next_gi >= 0 ? gm_plat_id(next_gi) : "",
+                                    next_hint,
                                     proxy_core, sizeof(proxy_core))) {
             snprintf(final_core_mnt, sizeof(final_core_mnt), "%s", proxy_core);
-            clog_write("PLAY", "RA_COUCH_PROXY_ENGAGED id=%s real_core=%s couch=%d",
-                       gm_id(gi), core_mnt, g_prefs.couch_friend_mode);
+            clog_write("PLAY", "RA_COUCH_PROXY_ENGAGED id=%s real_core=%s couch=%d next_gi=%d",
+                       gm_id(gi), core_mnt, g_prefs.couch_friend_mode, next_gi);
         }
     }
 
@@ -937,6 +947,11 @@ typedef enum {
     HIT_FM_CONN,
     HIT_MUSEUM_SOUND,
     HIT_MUSEUM_ATTRACT,
+    HIT_V8_ORACLE_TAB,
+    HIT_V8_ORACLE_ROW,
+    HIT_V8_ORACLE_ACT,
+    HIT_V8_ORACLE_CHIP,
+    HIT_V8_ORACLE_PRESET,
     HIT_MODAL_CLOSE
 } HitAction;
 
@@ -2268,7 +2283,11 @@ static void act_activate_home_item(int ri, int col) {
         if (col == 0 && v6_disc_radar_count() > 0) act_open_fm_session(0);
         else if (col == 0) open_mystery_modal();
         else if (col == 1) act_open_radar(0);
-        else vault_open_museum();
+        else if (col == 2) vault_open_museum();
+        else v8_oracle_open(row->spotlight_gi >= 0 ? row->spotlight_gi : 0, 0);
+    } else if (row->kind == HROW_AI_NEXT && row->spotlight_gi >= 0) {
+        if (col == 0) attempt_launch_game(row->spotlight_gi);
+        else          v8_oracle_open(row->spotlight_gi, 0);
     } else if (row->kind == HROW_QUICKPICK && col >= 0 && col < row->count) {
         if (col == 5)      open_mystery_modal();
         else if (col == 6) act_open_voices(0);
@@ -2550,21 +2569,62 @@ static void handle_input(void) {
 
     if (g_v8_oracle_open) {
         int gi = g_v8_oracle_gi;
-        int pt = (g_prefs.language == LANG_PT);
-        const V8Match *res = (g_v8_oracle_tab == 1) ? g_v8_swap_res : g_v8_mash_res;
-        int rcnt = (g_v8_oracle_tab == 1) ? g_v8_swap_cnt : g_v8_mash_cnt;
+        const V8Match *res = (g_v8_oracle_tab == 0) ? g_v8_tag_res
+                           : (g_v8_oracle_tab == 1) ? g_v8_mash_res : g_v8_swap_res;
+        int rcnt = (g_v8_oracle_tab == 0) ? g_v8_tag_cnt
+                 : (g_v8_oracle_tab == 1) ? g_v8_mash_cnt : g_v8_swap_cnt;
         if (btn_back_pressed()) {
             v8_oracle_close();
             curator_sfx(CSFX_BACK, g_prefs.ui_sounds);
         } else if (input_was_pressed(FROG_BTN_L1)) {
-            g_v8_oracle_tab = (g_v8_oracle_tab + 2) % 3;
-            g_v8_oracle_sel = 0;
+            g_v8_oracle_tab = (g_v8_oracle_tab + 3) % 4;
+            g_v8_oracle_sel = 0; g_v8_oracle_scroll = 0;
+            if (g_v8_oracle_tab == 3 && !g_v8_oracle_reply[0]) v8_oracle_generate_pitch();
             curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         } else if (input_was_pressed(FROG_BTN_R1)) {
-            g_v8_oracle_tab = (g_v8_oracle_tab + 1) % 3;
-            g_v8_oracle_sel = 0;
+            g_v8_oracle_tab = (g_v8_oracle_tab + 1) % 4;
+            g_v8_oracle_sel = 0; g_v8_oracle_scroll = 0;
+            if (g_v8_oracle_tab == 3 && !g_v8_oracle_reply[0]) v8_oracle_generate_pitch();
             curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         } else if (g_v8_oracle_tab == 0) {
+            if (input_was_pressed(FROG_BTN_Y)) {
+                g_v8_tag_mask = 0; v8_compute_tag_query(); g_v8_oracle_sel = 0; g_v8_oracle_scroll = 0;
+                curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+            } else if (g_v8_oracle_zone == 0) {
+                if (input_repeat(FROG_BTN_LEFT) && g_v8_chip_sel > 0) { g_v8_chip_sel--; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+                else if (input_repeat(FROG_BTN_RIGHT) && g_v8_chip_sel + 1 < V8_TAG_COUNT) { g_v8_chip_sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); }
+                else if (input_repeat(FROG_BTN_DOWN)) {
+                    if (g_v8_chips[g_v8_chip_sel].row < 2) {
+                        int want_r = g_v8_chips[g_v8_chip_sel].row + 1;
+                        for (int ci = 0; ci < V8_TAG_COUNT; ci++) if (g_v8_chips[ci].row == want_r) { g_v8_chip_sel = ci; break; }
+                    } else if (rcnt > 0) {
+                        g_v8_oracle_zone = 1; g_v8_oracle_sel = 0;
+                    }
+                    curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                } else if (input_repeat(FROG_BTN_UP) && g_v8_chips[g_v8_chip_sel].row > 0) {
+                    int want_r = g_v8_chips[g_v8_chip_sel].row - 1;
+                    for (int ci = 0; ci < V8_TAG_COUNT; ci++) if (g_v8_chips[ci].row == want_r) { g_v8_chip_sel = ci; break; }
+                    curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                } else if (btn_confirm_pressed() || input_was_pressed(FROG_BTN_X)) {
+                    g_v8_tag_mask ^= (1u << g_v8_chips[g_v8_chip_sel].bit);
+                    v8_compute_tag_query(); g_v8_oracle_sel = 0; g_v8_oracle_scroll = 0;
+                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                } else if (input_was_pressed(FROG_BTN_START) && rcnt > 0) {
+                    int tgi = res[0].gi; v8_oracle_close(); if (gm_avail(tgi)) attempt_launch_game(tgi);
+                }
+            } else {
+                if (input_repeat(FROG_BTN_UP)) {
+                    if (g_v8_oracle_sel > 0) g_v8_oracle_sel--; else g_v8_oracle_zone = 0;
+                    curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                } else if (input_repeat(FROG_BTN_DOWN) && g_v8_oracle_sel + 1 < rcnt) {
+                    g_v8_oracle_sel++; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                } else if (btn_confirm_pressed() && g_v8_oracle_sel >= 0 && g_v8_oracle_sel < rcnt) {
+                    int tgi = res[g_v8_oracle_sel].gi; v8_oracle_close(); act_open_details_tab(tgi, 0); curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                } else if (input_was_pressed(FROG_BTN_START) && g_v8_oracle_sel >= 0 && g_v8_oracle_sel < rcnt) {
+                    int tgi = res[g_v8_oracle_sel].gi; v8_oracle_close(); if (gm_avail(tgi)) attempt_launch_game(tgi);
+                }
+            }
+        } else if (g_v8_oracle_tab == 3) {
             if (input_was_pressed(FROG_BTN_Y)) {
                 g_v8_oracle_prompt_i++;
                 v8_oracle_generate_pitch();
@@ -2584,9 +2644,9 @@ static void handle_input(void) {
             } else if (input_repeat(FROG_BTN_DOWN) && g_v8_oracle_sel + 1 < rcnt) {
                 g_v8_oracle_sel++;
                 curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
-            } else if (g_v8_oracle_tab == 2 && input_was_pressed(FROG_BTN_X)) {
-                g_v8_oracle_anchor_i++;
-                g_v8_oracle_partner = v8_find_anchor_gi(g_v8_oracle_anchor_i, gi);
+            } else if (g_v8_oracle_tab == 1 && input_was_pressed(FROG_BTN_X)) {
+                g_v8_oracle_anchor_i = (g_v8_oracle_anchor_i + 1) % V8_PRESET_COUNT;
+                g_v8_oracle_partner = v8_find_preset_gi(g_v8_oracle_anchor_i, gi);
                 if (g_v8_oracle_partner >= 0) v8_compute_mashup(gi, g_v8_oracle_partner);
                 g_v8_oracle_sel = 0;
                 curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
@@ -2601,7 +2661,6 @@ static void handle_input(void) {
                 if (gm_avail(target_gi)) attempt_launch_game(target_gi);
             }
         }
-        (void)pt;
         return;
     }
 
@@ -4092,9 +4151,93 @@ int curator_handle_click(int x, int y) {
                 g_stats_modal_open = g_clock_modal_open = g_logs_modal_open = g_usb_modal_open = g_emu_modal_open = g_secrets_open = g_ver_exp_open = 0;
                 g_note_ed_open = g_hw_modal_open = 0;
                 close_ra_panel();
+                v8_oracle_close();
                 close_sound_museum();
                 res_slot_free(&g_res.lightbox, &g_res.mem_lightbox_bytes);
                 curator_sfx(CSFX_BACK, g_prefs.ui_sounds); return 1;
+            case HIT_V8_ORACLE_TAB:
+                if (g_v8_oracle_open) {
+                    g_v8_oracle_tab = h->a % 4;
+                    g_v8_oracle_sel = 0; g_v8_oracle_scroll = 0;
+                    if (g_v8_oracle_tab == 3 && !g_v8_oracle_reply[0]) v8_oracle_generate_pitch();
+                    curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                }
+                return 1;
+            case HIT_V8_ORACLE_CHIP:
+                if (g_v8_oracle_open && h->a >= 0 && h->a < V8_TAG_COUNT) {
+                    g_v8_chip_sel = h->a;
+                    g_v8_oracle_zone = 0;
+                    g_v8_tag_mask ^= (1u << g_v8_chips[h->a].bit);
+                    v8_compute_tag_query();
+                    g_v8_oracle_sel = 0; g_v8_oracle_scroll = 0;
+                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                }
+                return 1;
+            case HIT_V8_ORACLE_PRESET:
+                if (g_v8_oracle_open && h->a >= 0 && h->a < V8_PRESET_COUNT) {
+                    g_v8_oracle_anchor_i = h->a;
+                    g_v8_oracle_partner = v8_find_preset_gi(h->a, g_v8_oracle_gi);
+                    if (g_v8_oracle_partner >= 0) v8_compute_mashup(g_v8_oracle_gi, g_v8_oracle_partner);
+                    g_v8_oracle_sel = 0;
+                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                }
+                return 1;
+            case HIT_V8_ORACLE_ROW:
+                if (g_v8_oracle_open) {
+                    const V8Match *res = (g_v8_oracle_tab == 0) ? g_v8_tag_res
+                                       : (g_v8_oracle_tab == 1) ? g_v8_mash_res : g_v8_swap_res;
+                    int rcnt = (g_v8_oracle_tab == 0) ? g_v8_tag_cnt
+                             : (g_v8_oracle_tab == 1) ? g_v8_mash_cnt : g_v8_swap_cnt;
+                    if (h->a >= 0 && h->a < rcnt) {
+                        int target_gi = res[h->a].gi;
+                        v8_oracle_close();
+                        act_open_details_tab(target_gi, 0);
+                        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                    }
+                }
+                return 1;
+            case HIT_V8_ORACLE_ACT:
+                if (g_v8_oracle_open) {
+                    if (h->a == 0) {
+                        g_v8_oracle_prompt_i++;
+                        v8_oracle_generate_pitch();
+                        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                    } else if (h->a == 1) {
+                        g_prefs.couch_friend_mode = (g_prefs.couch_friend_mode + 1) % 3;
+                        curator_prefs_save();
+                        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                    } else if (h->a == 2) {
+                        g_v8_oracle_anchor_i = (g_v8_oracle_anchor_i + 1) % V8_PRESET_COUNT;
+                        g_v8_oracle_partner = v8_find_preset_gi(g_v8_oracle_anchor_i, g_v8_oracle_gi);
+                        if (g_v8_oracle_partner >= 0) v8_compute_mashup(g_v8_oracle_gi, g_v8_oracle_partner);
+                        g_v8_oracle_sel = 0;
+                        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                    } else if (h->a == 3) {
+                        int play_gi = g_v8_oracle_gi;
+                        if (g_v8_oracle_tab < 3) {
+                            const V8Match *res = (g_v8_oracle_tab == 0) ? g_v8_tag_res
+                                               : (g_v8_oracle_tab == 1) ? g_v8_mash_res : g_v8_swap_res;
+                            int rcnt = (g_v8_oracle_tab == 0) ? g_v8_tag_cnt
+                                     : (g_v8_oracle_tab == 1) ? g_v8_mash_cnt : g_v8_swap_cnt;
+                            if (g_v8_oracle_sel >= 0 && g_v8_oracle_sel < rcnt) play_gi = res[g_v8_oracle_sel].gi;
+                        }
+                        v8_oracle_close();
+                        if (play_gi >= 0 && gm_avail(play_gi)) attempt_launch_game(play_gi);
+                    } else if (h->a == 4) {
+                        v8_oracle_close();
+                        curator_sfx(CSFX_BACK, g_prefs.ui_sounds);
+                    } else if (h->a == 5) {
+                        g_v8_tag_mask = 0;
+                        v8_compute_tag_query();
+                        g_v8_oracle_sel = 0; g_v8_oracle_scroll = 0;
+                        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                    } else if (h->a == 6 && h->b >= 0 && h->b < gm_count()) {
+                        v8_oracle_close();
+                        act_open_details_tab(h->b, 0);
+                        curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+                    }
+                }
+                return 1;
             case HIT_TOP_TAB: nav_switch_top_tab(h->a); curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_TOP_SEARCH:
                 curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);

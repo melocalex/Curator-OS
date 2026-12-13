@@ -1,19 +1,20 @@
 /*
- * curator_v8_oracle.h — On-Device "Amigo de Sofá · Oráculo IA" & Offline Vector Mashup
+ * curator_v8_oracle.h — Curator OS v8.2 "Amigo de Sofá · Estúdio IA"
+ *                       128-Dim Graph+Functional Vectors + 24 Mood/Style Tags + On-Device PLE TinyLM
  *
- * Powers three 100% offline AI experiences at 640x480 on R36HD MIPS32r2 & macOS Studio:
- *   Tab 0: Amigo de Sofá (IA)   — Live C99 4-bit PLE TinyLM (slvDev/esp32-ai) pitch & trivia
- *   Tab 1: Troca de Console     — Same vibe on a DIFFERENT console (v8_vectors.bin, <1.5 ms)
- *   Tab 2: Misturar Cartuchos   — Geometric bridge mashup: Game A + Game B (v8_vectors.bin)
+ * Four 100% offline, 100% mouse-clickable & controller-native AI experiences at 640x480:
+ *   Tab 0: Humor & Estilo     — Combinatorial Mood + Style + Vibe query across all 6,120 games (<1.5 ms)
+ *   Tab 1: Misturar Cartuchos — Game A + Game B 128-dim graph+functional hybrid mashup (1-click genre picks!)
+ *   Tab 2: Troca de Console   — Same gameplay vibe on DIFFERENT consoles (<1.5 ms)
+ *   Tab 3: Amigo de Sofá (IA) — Live 8.4M 4-bit PLE TinyLM pitch + background Next-Game preview
  *
- * Memory discipline:
- *   - v8_vectors.bin (~382 KiB) is mmap'd read-only -> 0 KiB heap!
- *   - CouchLLM is loaded lazily ONLY when the modal opens and freed immediately on close -> 0 B idle!
- *   - Zero hallucinated games: every recommendation is a verified playable CDB3 `gi`.
+ * Also powers the Start Screen (Home) "Amigo de Sofá · Próxima Sugestão" card by reading
+ * `/mnt/sdcard/frogui/curator/couch_next_rec.tsv` (pre-computed silently in background while playing!).
  */
 #ifndef CURATOR_V8_ORACLE_H
 #define CURATOR_V8_ORACLE_H
 
+#include <ctype.h>
 #include <fcntl.h>
 #include <math.h>
 #include <stdint.h>
@@ -29,47 +30,178 @@
 #include "curator_model.h"
 #include "curator_couch_llm.h"
 
-#define V8_VEC_DIMS       64
-#define V8_ORACLE_MAX_RES 6
+#define V8_VEC_MAX_DIMS   128
+#define V8_ORACLE_MAX_RES 12
+#define V8_TAG_COUNT      21
+
+/* Tag bit positions matching tools/build_v8_vectors.py ("CVEC" v3) */
+#define V8T_SAD        (1u << 0)
+#define V8T_HAPPY      (1u << 1)
+#define V8T_DARK       (1u << 2)
+#define V8T_CHILL      (1u << 3)
+#define V8T_ADRENALINE (1u << 4)
+#define V8T_BR         (1u << 5)
+#define V8T_RPG        (1u << 6)
+#define V8T_RACING     (1u << 7)
+#define V8T_SHOOTER    (1u << 8)
+#define V8T_BRAWLER    (1u << 9)
+#define V8T_PLATFORM   (1u << 10)
+#define V8T_EXPLORE    (1u << 11)
+#define V8T_FIGHTING   (1u << 12)
+#define V8T_PUZZLE     (1u << 13)
+#define V8T_SPORTS     (1u << 14)
+#define V8T_MOTO       (1u << 15)
+#define V8T_SHORT      (1u << 16)
+#define V8T_COOP       (1u << 17)
+#define V8T_OST        (1u << 18)
+#define V8T_BOSSES     (1u << 19)
+#define V8T_HARDCORE   (1u << 20)
+#define V8T_PIXELART   (1u << 21)
+#define V8T_UNIQUE     (1u << 22)
+#define V8T_GEM        (1u << 23)
+
+#define V8T_CORE_STYLES (V8T_RPG | V8T_RACING | V8T_SHOOTER | V8T_BRAWLER | V8T_PLATFORM | \
+                         V8T_EXPLORE | V8T_FIGHTING | V8T_PUZZLE | V8T_SPORTS | V8T_MOTO)
 
 typedef struct {
-    int            loaded;
-    int            fd;
-    void          *mmap_ptr;
-    size_t         mmap_size;
-    uint32_t       num_games;
-    uint16_t       dims;
-    const int8_t  *vecs; /* [num_games * dims] */
+    int             loaded;
+    int             fd;
+    void           *mmap_ptr;
+    size_t          mmap_size;
+    uint32_t        num_games;
+    uint16_t        dims;
+    const int8_t   *vecs;       /* [num_games * dims] */
+    const uint32_t *style_tags; /* [num_games] when flags & 1 */
 } V8VectorStore;
 
 typedef struct {
     int   gi;
     int   score_pct; /* 0..99 */
+    int   tag_hits;
 } V8Match;
 
+typedef struct {
+    int  valid;
+    int  last_gi;
+    int  next_gi;
+    int  lang_pt;
+    char pitch[200];
+} V8NextRec;
+
+typedef struct {
+    uint8_t     bit;
+    uint8_t     row; /* 0=Mood, 1=Style, 2=Vibe */
+    const char *pt;
+    const char *en;
+} V8TagChip;
+
+static const V8TagChip g_v8_chips[V8_TAG_COUNT] = {
+    /* Row 0: Mood (6 chips) */
+    {  0, 0, "Triste",     "Sad"        },
+    {  1, 0, "Alegre",     "Happy"      },
+    {  2, 0, "Sombrio",    "Dark"       },
+    {  3, 0, "De Boa",     "Chill"      },
+    {  4, 0, "Frenetico",  "Fast"       },
+    {  5, 0, "Brasil",     "Brazil"     },
+    /* Row 1: Core Style (8 chips) */
+    {  6, 1, "RPG",        "RPG"        },
+    {  7, 1, "Corrida",    "Racing"     },
+    { 15, 1, "Motos",      "Bikes"      },
+    {  8, 1, "Tiro",       "Shooter"    },
+    {  9, 1, "Briga Rua",  "Brawler"    },
+    { 10, 1, "Plataforma", "Platform"   },
+    { 11, 1, "Exploracao", "Explore"    },
+    { 13, 1, "Puzzle",     "Puzzle"     },
+    /* Row 2: Extra Vibes (7 chips) */
+    { 16, 2, "Curto",      "Short"      },
+    { 17, 2, "Co-op",      "Co-op"      },
+    { 18, 2, "Trilha",     "Great OST"  },
+    { 19, 2, "Chefoes",    "Bosses"     },
+    { 20, 2, "Hardcore",   "Hardcore"   },
+    { 22, 2, "Unico",      "Unique"     },
+    { 23, 2, "Perola",     "Hidden Gem" },
+};
+
+typedef struct {
+    const char *lbl_pt;
+    const char *lbl_en;
+    const char *game_hint;
+} V8PartnerPreset;
+
+static const V8PartnerPreset g_v8_presets[] = {
+    { "Corrida",    "Racing",   "Top Gear" },
+    { "Moto",       "Moto",     "Super Hang-On" },
+    { "Briga Rua",  "Brawler",  "Streets of Rage 2" },
+    { "Tiro",       "Shooter",  "Contra" },
+    { "RPG",        "RPG",      "Chrono Trigger" },
+    { "Plataforma", "Platform", "Super Mario World" },
+    { "Exploracao", "Explore",  "Super Metroid" },
+    { "Luta",       "Fighting", "Street Fighter II" },
+    { "Puzzle",     "Puzzle",   "Tetris" },
+};
+#define V8_PRESET_COUNT ((int)(sizeof(g_v8_presets) / sizeof(g_v8_presets[0])))
+
 static V8VectorStore g_v8_vec;
+static V8NextRec     g_v8_next_rec;
 
 /* Modal UI state */
 static int      g_v8_oracle_open      = 0;
 static int      g_v8_oracle_gi        = -1;
-static int      g_v8_oracle_tab       = 0; /* 0=IA Pitch, 1=Console Swap, 2=Cartridge Mashup */
+static int      g_v8_oracle_tab       = 0; /* 0=Mood&Style, 1=Mashup, 2=ConsoleSwap, 3=CouchAI */
 static int      g_v8_oracle_sel       = 0;
+static int      g_v8_oracle_scroll    = 0;
+static int      g_v8_oracle_zone      = 0; /* Tab 0: 0=chips, 1=results */
+static int      g_v8_chip_sel         = 0;
+static uint32_t g_v8_tag_mask         = V8T_RPG | V8T_OST; /* Friendly default filter */
+static int      g_v8_tag_total_hits   = 0;
 static int      g_v8_oracle_partner   = -1;
 static int      g_v8_oracle_anchor_i  = 0;
 static int      g_v8_oracle_prompt_i  = 0;
 static int      g_v8_oracle_llm_ok    = 0;
 static char     g_v8_oracle_reply[256];
 static char     g_v8_oracle_reply_tag[48];
-static V8Match  g_v8_swap_res[V8_ORACLE_MAX_RES];
+static V8Match  g_v8_tag_res[V8_ORACLE_MAX_RES];
+static int      g_v8_tag_cnt          = 0;
+static V8Match  g_v8_swap_res[6];
 static int      g_v8_swap_cnt         = 0;
-static V8Match  g_v8_mash_res[V8_ORACLE_MAX_RES];
+static V8Match  g_v8_mash_res[6];
 static int      g_v8_mash_cnt         = 0;
 static CouchLLM g_v8_llm;
+
+/* Forward helpers */
+static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap);
+
+static void v8_load_next_rec(const char *sd_root) {
+    memset(&g_v8_next_rec, 0, sizeof(g_v8_next_rec));
+    g_v8_next_rec.last_gi = -1;
+    g_v8_next_rec.next_gi = -1;
+    if (!sd_root) return;
+    char p[512];
+    snprintf(p, sizeof(p), "%s/frogui/curator/couch_next_rec.tsv", sd_root);
+    FILE *f = fopen(p, "r");
+    if (!f) return;
+    char line[256];
+    while (fgets(line, sizeof(line), f)) {
+        char *nl = strpbrk(line, "\r\n");
+        if (nl) *nl = '\0';
+        if      (strncmp(line, "last_gi=", 8) == 0) g_v8_next_rec.last_gi = atoi(line + 8);
+        else if (strncmp(line, "next_gi=", 8) == 0) g_v8_next_rec.next_gi = atoi(line + 8);
+        else if (strncmp(line, "lang=", 5) == 0)    g_v8_next_rec.lang_pt = (strcmp(line + 5, "pt") == 0);
+        else if (strncmp(line, "pitch=", 6) == 0)   snprintf(g_v8_next_rec.pitch, sizeof(g_v8_next_rec.pitch), "%s", line + 6);
+    }
+    fclose(f);
+    if (g_v8_next_rec.next_gi >= 0 && g_v8_next_rec.next_gi < gm_count() &&
+        gm_avail(g_v8_next_rec.next_gi) && g_v8_next_rec.pitch[0]) {
+        g_v8_next_rec.valid = 1;
+    }
+}
 
 static void v8_vec_init(const char *sd_root) {
     memset(&g_v8_vec, 0, sizeof(g_v8_vec));
     g_v8_vec.fd = -1;
     if (!sd_root) return;
+    v8_load_next_rec(sd_root);
+
     char p[512];
     snprintf(p, sizeof(p), "%s/frogui/curator/v8_vectors.bin", sd_root);
     int fd = open(p, O_RDONLY);
@@ -84,9 +216,11 @@ static void v8_vec_init(const char *sd_root) {
         close(fd);
         return;
     }
-    uint16_t dims = (uint16_t)b[6] | ((uint16_t)b[7] << 8);
-    uint32_t ng   = (uint32_t)b[8] | ((uint32_t)b[9] << 8) | ((uint32_t)b[10] << 16) | ((uint32_t)b[11] << 24);
-    if (dims != V8_VEC_DIMS || (size_t)st.st_size < 16u + (size_t)ng * (size_t)dims) {
+    uint16_t dims  = (uint16_t)b[6]  | ((uint16_t)b[7] << 8);
+    uint32_t ng    = (uint32_t)b[8]  | ((uint32_t)b[9] << 8) | ((uint32_t)b[10] << 16) | ((uint32_t)b[11] << 24);
+    uint32_t flags = (uint32_t)b[12] | ((uint32_t)b[13] << 8) | ((uint32_t)b[14] << 16) | ((uint32_t)b[15] << 24);
+    size_t vec_bytes = (size_t)ng * (size_t)dims;
+    if (dims == 0 || dims > V8_VEC_MAX_DIMS || (size_t)st.st_size < 16u + vec_bytes) {
         munmap(mp, (size_t)st.st_size);
         close(fd);
         return;
@@ -97,7 +231,10 @@ static void v8_vec_init(const char *sd_root) {
     g_v8_vec.dims      = dims;
     g_v8_vec.num_games = ng;
     g_v8_vec.vecs      = (const int8_t *)(b + 16);
-    g_v8_vec.loaded    = 1;
+    if ((flags & 1u) && (size_t)st.st_size >= 16u + vec_bytes + (size_t)ng * 4u) {
+        g_v8_vec.style_tags = (const uint32_t *)(b + 16 + vec_bytes);
+    }
+    g_v8_vec.loaded = 1;
 }
 
 static void v8_oracle_close(void) {
@@ -118,55 +255,195 @@ static void v8_vec_shutdown(void) {
     g_v8_vec.loaded = 0;
 }
 
-/* Fast integer dot product of two 64-dim int8 unit vectors -> scaled [-16129, +16129] */
-static inline int32_t v8_dot64(const int8_t *a, const int8_t *b) {
+static inline int32_t v8_dot(const int8_t *a, const int8_t *b, int dims) {
     int32_t s = 0;
-    for (int i = 0; i < V8_VEC_DIMS; i++) s += (int32_t)a[i] * (int32_t)b[i];
+    for (int i = 0; i < dims; i++) s += (int32_t)a[i] * (int32_t)b[i];
     return s;
 }
 
-/* Prevent returning exact same title/franchise clone in Mashup & Console Swap */
-static int v8_same_title_prefix(int a, int b) {
+static int v8_same_exact_title(int a, int b) {
     if (a < 0 || b < 0) return 0;
     const char *ta = gm_title(a), *tb = gm_title(b);
     if (!ta || !tb) return 0;
-    int match = 0;
-    for (int i = 0; i < 8 && ta[i] && tb[i]; i++) {
-        if (tolower((unsigned char)ta[i]) == tolower((unsigned char)tb[i])) match++;
-        else break;
-    }
-    return (match >= 7);
+    return (strcasecmp(ta, tb) == 0);
 }
 
-static void v8_compute_console_swap(int gi) {
-    g_v8_swap_cnt = 0;
-    if (!g_v8_vec.loaded || gi < 0 || (uint32_t)gi >= g_v8_vec.num_games) return;
-    const int8_t *va = g_v8_vec.vecs + (size_t)gi * V8_VEC_DIMS;
-    int pa = gm_plat_idx(gi);
+static int v8_is_compilation_game(int gi) {
+    const char *g = gm_genre(gi);
+    const char *t = gm_title(gi);
+    if (g && (strstr(g, "Compilation") || strstr(g, "compilation"))) return 1;
+    if (t && (strstr(t, " in 1") || strstr(t, " em 1") || strstr(t, "Super Jogos") || strstr(t, "Top Five"))) return 1;
+    return 0;
+}
+
+static int v8_popcount32(uint32_t x) {
+    int c = 0;
+    while (x) { x &= (x - 1u); c++; }
+    return c;
+}
+
+/* Pick the single best Next-Game recommendation for `gi` in <1.5 ms using 128-dim functional+graph vectors! */
+static int v8_pick_next_for_game(int gi) {
+    if (!g_v8_vec.loaded || gi < 0 || (uint32_t)gi >= g_v8_vec.num_games) return -1;
+    int dims = (int)g_v8_vec.dims;
+    const int8_t *va = g_v8_vec.vecs + (size_t)gi * (size_t)dims;
+    int n = gm_count();
+    if ((uint32_t)n > g_v8_vec.num_games) n = (int)g_v8_vec.num_games;
+    int best_j = -1;
+    int32_t best_sc = -1000000;
+    for (int j = 0; j < n; j++) {
+        if (j == gi || !gm_avail(j) || gm_hidden(j) || v8_is_compilation_game(j)) continue;
+        if (v8_same_exact_title(gi, j)) continue;
+        int32_t d = v8_dot(va, g_v8_vec.vecs + (size_t)j * (size_t)dims, dims);
+        /* Gentle diversity bonus for unplayed / fresh games so it suggests something NEW! */
+        if (gm_recent_rank(j) == 0) d += 600;
+        if (g_v8_vec.style_tags && (g_v8_vec.style_tags[j] & V8T_GEM)) d += 450;
+        if (d > best_sc) { best_sc = d; best_j = j; }
+    }
+    return best_j;
+}
+
+/* Resolve the Start-Screen (Home) AI Next-Game Card (0.1ms from pre-baked couch_next_rec.tsv, or <1.5ms vector fallback!) */
+static int v8_get_home_ai_rec(int hero_fallback_gi, int *out_last_gi, int *out_next_gi, char *out_pitch, size_t cap) {
+    int pt = (g_prefs.language == LANG_PT);
+    /* Find most recently played game */
+    int recent_gi = -1, best_rank = 999999;
+    int n = gm_count();
+    for (int i = 0; i < n; i++) {
+        if (!gm_avail(i) || gm_hidden(i)) continue;
+        int rk = gm_recent_rank(i);
+        if (rk > 0 && rk < best_rank) { best_rank = rk; recent_gi = i; }
+    }
+    int anchor = (recent_gi >= 0) ? recent_gi : hero_fallback_gi;
+
+    /* 1. Fast path: use pre-computed background TinyLM pitch written WHILE PLAYING! */
+    if (g_v8_next_rec.valid && g_v8_next_rec.lang_pt == pt &&
+        (recent_gi < 0 || g_v8_next_rec.last_gi == recent_gi)) {
+        if (out_last_gi) *out_last_gi = g_v8_next_rec.last_gi;
+        if (out_next_gi) *out_next_gi = g_v8_next_rec.next_gi;
+        if (out_pitch) snprintf(out_pitch, cap, "%s", g_v8_next_rec.pitch);
+        return 1;
+    }
+
+    /* 2. Instant <1.5ms vector fallback when no session has precomputed yet */
+    int next_gi = (anchor >= 0) ? v8_pick_next_for_game(anchor) : -1;
+    if (next_gi < 0) return 0;
+    if (out_last_gi) *out_last_gi = recent_gi;
+    if (out_next_gi) *out_next_gi = next_gi;
+    if (out_pitch) {
+        char hint[120];
+        v8_extract_game_hint(next_gi, pt, hint, sizeof(hint));
+        if (recent_gi >= 0 && hint[0])
+            snprintf(out_pitch, cap, pt ? "Na pegada de %s: %s" : "Inspired by %s: %s", gm_title(recent_gi), hint);
+        else if (hint[0])
+            snprintf(out_pitch, cap, "%s", hint);
+        else
+            snprintf(out_pitch, cap, pt ? "Sugestao vetorial pronta pra jogar agora!" : "Offline AI vector pick ready to play!");
+    }
+    return 1;
+}
+
+/* Tab 0: Multi-Tag Combinatorial Mood + Style + Vibe Finder (<1.5 ms across all 6,120 games!) */
+static void v8_compute_tag_query(void) {
+    g_v8_tag_cnt = 0;
+    g_v8_tag_total_hits = 0;
+    if (!g_v8_vec.loaded || !g_v8_vec.style_tags) return;
+
+    uint32_t want = g_v8_tag_mask;
+    int want_cnt = v8_popcount32(want);
     int n = gm_count();
     if ((uint32_t)n > g_v8_vec.num_games) n = (int)g_v8_vec.num_games;
 
     int32_t best_sc[V8_ORACLE_MAX_RES];
     int     best_gi[V8_ORACLE_MAX_RES];
-    for (int k = 0; k < V8_ORACLE_MAX_RES; k++) { best_sc[k] = -1000000; best_gi[k] = -1; }
+    int     best_ht[V8_ORACLE_MAX_RES];
+    for (int k = 0; k < V8_ORACLE_MAX_RES; k++) { best_sc[k] = -1000000; best_gi[k] = -1; best_ht[k] = 0; }
+
+    int dims = (int)g_v8_vec.dims;
+    const int8_t *v_ctx = (g_v8_oracle_gi >= 0 && (uint32_t)g_v8_oracle_gi < g_v8_vec.num_games)
+                        ? (g_v8_vec.vecs + (size_t)g_v8_oracle_gi * (size_t)dims) : NULL;
 
     for (int j = 0; j < n; j++) {
-        if (j == gi || !gm_avail(j) || gm_hidden(j)) continue;
-        if (gm_plat_idx(j) == pa) continue;
-        if (v8_same_title_prefix(gi, j)) continue;
-        int32_t d = v8_dot64(va, g_v8_vec.vecs + (size_t)j * V8_VEC_DIMS);
-        if (d > best_sc[V8_ORACLE_MAX_RES - 1]) {
-            int pos = V8_ORACLE_MAX_RES - 1;
-            while (pos > 0 && d > best_sc[pos - 1]) {
-                best_sc[pos] = best_sc[pos - 1];
-                best_gi[pos] = best_gi[pos - 1];
-                pos--;
+        if (!gm_avail(j) || gm_hidden(j) || v8_is_compilation_game(j)) continue;
+        uint32_t tj = g_v8_vec.style_tags[j];
+        int hits = want_cnt > 0 ? v8_popcount32(tj & want) : v8_popcount32(tj);
+        if (want_cnt > 0 && hits == 0) continue;
+        if (want_cnt > 0 && hits == want_cnt) g_v8_tag_total_hits++;
+
+        /* Score: exact multi-tag match dominates; tie-break by richness + Hidden Gem + subtle context vector! */
+        int32_t sc = hits * 10000;
+        if (want_cnt > 0 && hits == want_cnt) sc += 5000;
+        if (tj & V8T_GEM) sc += 320;
+        if (tj & V8T_OST) sc += 180;
+        if (gm_has_cover(j)) sc += 250;
+        if (v_ctx && j != g_v8_oracle_gi) sc += v8_dot(v_ctx, g_v8_vec.vecs + (size_t)j * (size_t)dims, dims) / 64;
+
+        if (sc > best_sc[V8_ORACLE_MAX_RES - 1]) {
+            int dup = -1;
+            for (int k = 0; k < V8_ORACLE_MAX_RES; k++) {
+                if (best_gi[k] >= 0 && v8_same_exact_title(best_gi[k], j)) { dup = k; break; }
             }
-            best_sc[pos] = d;
-            best_gi[pos] = j;
+            if (dup >= 0) {
+                if (sc <= best_sc[dup]) continue;
+                int pos = dup;
+                while (pos > 0 && sc > best_sc[pos - 1]) {
+                    best_sc[pos] = best_sc[pos - 1]; best_gi[pos] = best_gi[pos - 1]; best_ht[pos] = best_ht[pos - 1]; pos--;
+                }
+                best_sc[pos] = sc; best_gi[pos] = j; best_ht[pos] = hits;
+                continue;
+            }
+            int pos = V8_ORACLE_MAX_RES - 1;
+            while (pos > 0 && sc > best_sc[pos - 1]) {
+                best_sc[pos] = best_sc[pos - 1]; best_gi[pos] = best_gi[pos - 1]; best_ht[pos] = best_ht[pos - 1]; pos--;
+            }
+            best_sc[pos] = sc; best_gi[pos] = j; best_ht[pos] = hits;
         }
     }
+
     for (int k = 0; k < V8_ORACLE_MAX_RES; k++) {
+        if (best_gi[k] < 0) break;
+        g_v8_tag_res[g_v8_tag_cnt].gi = best_gi[k];
+        g_v8_tag_res[g_v8_tag_cnt].tag_hits = best_ht[k];
+        g_v8_tag_res[g_v8_tag_cnt].score_pct = want_cnt > 0 ? (best_ht[k] * 100) / want_cnt : 95;
+        g_v8_tag_cnt++;
+    }
+}
+
+/* Tab 2: Console Swap (same gameplay vibe on OTHER consoles!) */
+static void v8_compute_console_swap(int gi) {
+    g_v8_swap_cnt = 0;
+    if (!g_v8_vec.loaded || gi < 0 || (uint32_t)gi >= g_v8_vec.num_games) return;
+    int dims = (int)g_v8_vec.dims;
+    const int8_t *va = g_v8_vec.vecs + (size_t)gi * (size_t)dims;
+    int pa = gm_plat_idx(gi);
+    int n = gm_count();
+    if ((uint32_t)n > g_v8_vec.num_games) n = (int)g_v8_vec.num_games;
+
+    int32_t best_sc[6];
+    int     best_gi[6];
+    for (int k = 0; k < 6; k++) { best_sc[k] = -1000000; best_gi[k] = -1; }
+
+    for (int j = 0; j < n; j++) {
+        if (j == gi || !gm_avail(j) || gm_hidden(j) || v8_is_compilation_game(j)) continue;
+        if (gm_plat_idx(j) == pa) continue;
+        if (v8_same_exact_title(gi, j)) continue;
+        int32_t d = v8_dot(va, g_v8_vec.vecs + (size_t)j * (size_t)dims, dims);
+        if (d > best_sc[5]) {
+            int dup = -1;
+            for (int k = 0; k < 6; k++) if (best_gi[k] >= 0 && v8_same_exact_title(best_gi[k], j)) { dup = k; break; }
+            if (dup >= 0) {
+                if (d <= best_sc[dup]) continue;
+                int pos = dup;
+                while (pos > 0 && d > best_sc[pos - 1]) { best_sc[pos] = best_sc[pos - 1]; best_gi[pos] = best_gi[pos - 1]; pos--; }
+                best_sc[pos] = d; best_gi[pos] = j;
+                continue;
+            }
+            int pos = 5;
+            while (pos > 0 && d > best_sc[pos - 1]) { best_sc[pos] = best_sc[pos - 1]; best_gi[pos] = best_gi[pos - 1]; pos--; }
+            best_sc[pos] = d; best_gi[pos] = j;
+        }
+    }
+    for (int k = 0; k < 6; k++) {
         if (best_gi[k] < 0) break;
         int pct = (best_sc[k] * 100) / (127 * 127);
         if (pct < 1) pct = 1;
@@ -177,25 +454,10 @@ static void v8_compute_console_swap(int gi) {
     }
 }
 
-static int v8_find_anchor_gi(int idx, int exclude_gi) {
-    static const char *anchors[] = {
-        "Streets of Rage 2",
-        "Chrono Trigger",
-        "Super Metroid",
-        "Castlevania - Aria of Sorrow",
-        "Top Gear",
-        "Sonic The Hedgehog 2",
-        "Contra",
-        "The Legend of Zelda - A Link to the Past",
-        "Mega Man X",
-        "Donkey Kong Country",
-        "Breath of Fire II",
-        "Pokemon - Emerald Version",
-    };
-    int acnt = (int)(sizeof(anchors) / sizeof(anchors[0]));
+static int v8_find_preset_gi(int preset_idx, int exclude_gi) {
     int n = gm_count();
-    for (int tries = 0; tries < acnt; tries++) {
-        const char *want = anchors[(idx + tries) % acnt];
+    if (preset_idx >= 0 && preset_idx < V8_PRESET_COUNT) {
+        const char *want = g_v8_presets[preset_idx].game_hint;
         for (int j = 0; j < n; j++) {
             if (j == exclude_gi || !gm_avail(j)) continue;
             if (strcasecmp(gm_title(j), want) == 0) return j;
@@ -205,52 +467,73 @@ static int v8_find_anchor_gi(int idx, int exclude_gi) {
             if (strstr(gm_title(j), want) != NULL) return j;
         }
     }
-    /* Deterministic diverse fallback */
     if (n > 2) {
-        int pick = ((idx * 397) + 17) % n;
+        int pick = ((preset_idx * 431) + 29) % n;
         if (pick == exclude_gi) pick = (pick + 1) % n;
         return pick;
     }
     return -1;
 }
 
+/* Tab 1: True Functional + Graph Cartridge Mashup (Game A + Game B -> Functional Hybrid Bridge!) */
 static void v8_compute_mashup(int gi_a, int gi_b) {
     g_v8_mash_cnt = 0;
     if (!g_v8_vec.loaded || gi_a < 0 || gi_b < 0 ||
         (uint32_t)gi_a >= g_v8_vec.num_games || (uint32_t)gi_b >= g_v8_vec.num_games) return;
-    const int8_t *va = g_v8_vec.vecs + (size_t)gi_a * V8_VEC_DIMS;
-    const int8_t *vb = g_v8_vec.vecs + (size_t)gi_b * V8_VEC_DIMS;
+    int dims = (int)g_v8_vec.dims;
+    const int8_t *va = g_v8_vec.vecs + (size_t)gi_a * (size_t)dims;
+    const int8_t *vb = g_v8_vec.vecs + (size_t)gi_b * (size_t)dims;
+    uint32_t sa = g_v8_vec.style_tags ? (g_v8_vec.style_tags[gi_a] & V8T_CORE_STYLES) : 0u;
+    uint32_t sb = g_v8_vec.style_tags ? (g_v8_vec.style_tags[gi_b] & V8T_CORE_STYLES) : 0u;
+    uint32_t sa_only = sa & ~sb;
+    uint32_t sb_only = sb & ~sa;
+
     int n = gm_count();
     if ((uint32_t)n > g_v8_vec.num_games) n = (int)g_v8_vec.num_games;
 
-    int32_t best_sc[V8_ORACLE_MAX_RES];
-    int     best_gi[V8_ORACLE_MAX_RES];
-    for (int k = 0; k < V8_ORACLE_MAX_RES; k++) { best_sc[k] = -1000000; best_gi[k] = -1; }
+    float best_sc[6];
+    int   best_gi[6];
+    for (int k = 0; k < 6; k++) { best_sc[k] = -1e9f; best_gi[k] = -1; }
 
     for (int j = 0; j < n; j++) {
-        if (j == gi_a || j == gi_b || !gm_avail(j) || gm_hidden(j)) continue;
-        if (v8_same_title_prefix(gi_a, j) || v8_same_title_prefix(gi_b, j)) continue;
-        const int8_t *vj = g_v8_vec.vecs + (size_t)j * V8_VEC_DIMS;
-        int32_t da = v8_dot64(va, vj);
-        int32_t db = v8_dot64(vb, vj);
-        /* Geometric bridge score: rewards candidates sharing REAL DNA with BOTH A and B! */
-        int32_t mn = (da < db) ? da : db;
-        int32_t sc = (da + db) / 2 + mn;
-        if (sc > best_sc[V8_ORACLE_MAX_RES - 1]) {
-            int pos = V8_ORACLE_MAX_RES - 1;
-            while (pos > 0 && sc > best_sc[pos - 1]) {
-                best_sc[pos] = best_sc[pos - 1];
-                best_gi[pos] = best_gi[pos - 1];
-                pos--;
+        if (j == gi_a || j == gi_b || !gm_avail(j) || gm_hidden(j) || v8_is_compilation_game(j)) continue;
+        if (v8_same_exact_title(gi_a, j) || v8_same_exact_title(gi_b, j)) continue;
+        const int8_t *vj = g_v8_vec.vecs + (size_t)j * (size_t)dims;
+        float da = (float)v8_dot(va, vj, dims) / 16129.0f;
+        float db = (float)v8_dot(vb, vj, dims) / 16129.0f;
+        if (da <= 0.02f || db <= 0.02f) continue;
+
+        /* Pure geometric bridge score: requires REAL similarity to BOTH A and B! */
+        float mn = (da < db) ? da : db;
+        float sc = sqrtf(da * db) + 0.35f * mn;
+
+        /* Pure functional hybrid bonus: when A and B have distinct gameplay styles (e.g. Moto + Brawler,
+         * Racing + Shooter, Platform + RPG), reward games that ACTUALLY combine both core mechanics! */
+        if (g_v8_vec.style_tags && sa_only && sb_only) {
+            uint32_t tj = g_v8_vec.style_tags[j];
+            if ((tj & sa_only) && (tj & sb_only)) {
+                sc += 0.24f;
             }
-            best_sc[pos] = sc;
-            best_gi[pos] = j;
+        }
+
+        if (sc > best_sc[5]) {
+            int dup = -1;
+            for (int k = 0; k < 6; k++) if (best_gi[k] >= 0 && v8_same_exact_title(best_gi[k], j)) { dup = k; break; }
+            if (dup >= 0) {
+                if (sc <= best_sc[dup]) continue;
+                int pos = dup;
+                while (pos > 0 && sc > best_sc[pos - 1]) { best_sc[pos] = best_sc[pos - 1]; best_gi[pos] = best_gi[pos - 1]; pos--; }
+                best_sc[pos] = sc; best_gi[pos] = j;
+                continue;
+            }
+            int pos = 5;
+            while (pos > 0 && sc > best_sc[pos - 1]) { best_sc[pos] = best_sc[pos - 1]; best_gi[pos] = best_gi[pos - 1]; pos--; }
+            best_sc[pos] = sc; best_gi[pos] = j;
         }
     }
-    for (int k = 0; k < V8_ORACLE_MAX_RES; k++) {
+    for (int k = 0; k < 6; k++) {
         if (best_gi[k] < 0) break;
-        /* Max theoretical sc is 2 * 16129 = 32258 */
-        int pct = (best_sc[k] * 100) / (127 * 127 * 2);
+        int pct = (int)(best_sc[k] * 100.0f / 1.35f);
         if (pct < 1) pct = 1;
         if (pct > 99) pct = 99;
         g_v8_mash_res[g_v8_mash_cnt].gi = best_gi[k];
@@ -259,9 +542,9 @@ static void v8_compute_mashup(int gi_a, int gi_b) {
     }
 }
 
-/* Extract a clean <= 72 char complete-word / first-sentence hint from CDB3 dossier */
 static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap) {
     out[0] = '\0';
+    if (gi < 0 || gi >= gm_count()) return;
     const Cdb3Dossier *d = cdb3_render_dossier(gi, 0);
     const char *src = NULL;
     if (d) {
@@ -271,7 +554,7 @@ static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap) {
         else if (d->hook_en_off) src = c3_dstr(d, d->hook_en_off);
     }
     if (!src || !src[0]) return;
-    size_t lim = (cap > 75 ? 74 : cap - 1);
+    size_t lim = (cap > 78 ? 76 : cap - 1);
     size_t j = 0;
     int hit_end = 0;
     for (size_t i = 0; src[i] && j < lim; i++) {
@@ -282,7 +565,6 @@ static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap) {
     }
     out[j] = '\0';
     if (!hit_end && j == lim && src[j] && src[j] != ' ') {
-        /* Trim cleanly back to last space so we never cut a word in half! */
         while (j > 16 && out[j - 1] != ' ') j--;
         while (j > 0 && (out[j - 1] == ' ' || out[j - 1] == ',' || out[j - 1] == '-')) j--;
         out[j] = '\0';
@@ -295,7 +577,7 @@ static void v8_oracle_generate_pitch(void) {
     g_v8_oracle_reply[0] = '\0';
 
     static const char *ev_tags[3] = { "<START>", "<QUIET>", "<ZONE>" };
-    static const char *lbl_pt[3]  = { "Abertura de sofá", "Papo de locadora", "Clima de fase" };
+    static const char *lbl_pt[3]  = { "Abertura de sofa", "Papo de locadora", "Clima de fase" };
     static const char *lbl_en[3]  = { "Couch intro", "Retro lore drop", "Stage hype" };
     int idx = g_v8_oracle_prompt_i % 3;
     snprintf(g_v8_oracle_reply_tag, sizeof(g_v8_oracle_reply_tag), "%s", pt ? lbl_pt[idx] : lbl_en[idx]);
@@ -304,14 +586,12 @@ static void v8_oracle_generate_pitch(void) {
         char mp[512], tp[512];
         snprintf(mp, sizeof(mp), "%s/frogui/curator/curator_couch_llm.bin", SD_ROOT);
         snprintf(tp, sizeof(tp), "%s/frogui/curator/curator_couch_tok.bin", SD_ROOT);
-        if (couch_llm_init(&g_v8_llm, mp, tp) == 0) {
-            g_v8_oracle_llm_ok = 1;
-        }
+        if (couch_llm_init(&g_v8_llm, mp, tp) == 0) g_v8_oracle_llm_ok = 1;
     }
     if (!g_v8_oracle_llm_ok) {
         snprintf(g_v8_oracle_reply, sizeof(g_v8_oracle_reply), "%s",
-                 pt ? "Modelo offline (curator_couch_llm.bin) nao encontrado no cartao SD."
-                    : "Offline model (curator_couch_llm.bin) not found on SD card.");
+                 pt ? "Modelo offline (curator_couch_llm.bin) nao encontrado no SD."
+                    : "Offline model (curator_couch_llm.bin) not found on SD.");
         return;
     }
 
@@ -324,15 +604,15 @@ static void v8_oracle_generate_pitch(void) {
 
     char prompt[300];
     const char *lt = pt ? "<PT>" : "<EN>";
-    if (idx == 2) {
+    if (idx == 2)
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | <ZONE> | Stage 1 <OUT>", lt, gm_title(gi), plat_up);
-    } else if (hint[0]) {
-        snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s | %.72s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx], hint);
-    } else {
+    else if (hint[0])
+        snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s | %.74s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx], hint);
+    else
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx]);
-    }
-    uint32_t seed = (uint32_t)time(NULL) ^ ((uint32_t)gi * 2654435761u) ^ ((uint32_t)g_v8_oracle_prompt_i * 40503u);
-    int n = couch_llm_generate(&g_v8_llm, prompt, g_v8_oracle_reply, sizeof(g_v8_oracle_reply), 56, 0.25f, seed);
+
+    uint32_t seed = (uint32_t)time(NULL) ^ ((uint32_t)gi * 2654435761u) ^ ((uint32_t)(g_v8_oracle_prompt_i + 1) * 1664525u);
+    int n = couch_llm_generate(&g_v8_llm, prompt, g_v8_oracle_reply, sizeof(g_v8_oracle_reply), 56, 0.52f, seed);
     if (n <= 0) {
         snprintf(g_v8_oracle_reply, sizeof(g_v8_oracle_reply), "%s",
                  pt ? "Opa! Puxa o controle e bora mandar ver nesse classico."
@@ -341,16 +621,22 @@ static void v8_oracle_generate_pitch(void) {
 }
 
 static void v8_oracle_open(int gi, int initial_tab) {
-    if (gi < 0 || gi >= gm_count()) return;
+    if (gi < 0 || gi >= gm_count()) gi = (gm_count() > 0 ? 0 : -1);
+    if (gi < 0) return;
     g_v8_oracle_gi = gi;
-    g_v8_oracle_tab = initial_tab % 3;
+    g_v8_oracle_tab = initial_tab % 4;
     g_v8_oracle_sel = 0;
+    g_v8_oracle_scroll = 0;
+    g_v8_oracle_zone = 0;
     g_v8_oracle_prompt_i = 0;
-    g_v8_oracle_anchor_i = (gi % 12);
-    g_v8_oracle_partner = v8_find_anchor_gi(g_v8_oracle_anchor_i, gi);
+    g_v8_oracle_anchor_i = 2; /* Default partner: Streets of Rage 2 or Contra for instant fun cross-genre mashup! */
+    g_v8_oracle_partner = v8_find_preset_gi(g_v8_oracle_anchor_i, gi);
+    v8_compute_tag_query();
     v8_compute_console_swap(gi);
     if (g_v8_oracle_partner >= 0) v8_compute_mashup(gi, g_v8_oracle_partner);
-    v8_oracle_generate_pitch();
+    /* Only load LLM immediately if opening Tab 3; otherwise lazy-load on Tab 3 switch -> 0ms open! */
+    g_v8_oracle_reply[0] = '\0';
+    if (g_v8_oracle_tab == 3) v8_oracle_generate_pitch();
     g_v8_oracle_open = 1;
 }
 
@@ -367,143 +653,268 @@ static void render_v8_oracle(const CuratorPalette *P) {
     int gi = g_v8_oracle_gi;
     int pt = (g_prefs.language == LANG_PT);
 
+    if (g_v8_oracle_tab == 3 && !g_v8_oracle_reply[0]) v8_oracle_generate_pitch();
+
     modal_scrim(g_fb, P, P->is_hc ? 235 : 175);
-    int mx = 26, my = 20, mw = C_W - 52, mh = C_H - 40;
+    hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
+    int mx = 20, my = 14, mw = C_W - 40, mh = C_H - 28;
     fill_rounded(g_fb, mx, my, mw, mh, 12, P->surface, 255);
     stroke_rounded(g_fb, mx, my, mw, mh, 12, 1, P->border);
+    hit_add(mx, my, mw, mh, HIT_NONE, 0, 0);
 
-    /* Top accent strip */
     fill_rect(g_fb, mx + 12, my, mw - 24, 3, P->accent);
 
-    /* Header: Cover + Title + Mode badge */
-    draw_game_cover(g_fb, P, gi, RES_VAR_THUMB, mx + 14, my + 12, 38, 38, 0);
-    draw_role_text(g_fb, mx + 60, my + 11, mw - 210,
-                   pt ? "Amigo de Sofá · IA Offline" : "Couch Friend · Offline AI",
+    /* Header: Cover + Title + In-Game Mode Toggle Pill */
+    draw_game_cover(g_fb, P, gi, RES_VAR_THUMB, mx + 14, my + 10, 36, 36, 0);
+    draw_role_text(g_fb, mx + 58, my + 9, mw - 210,
+                   pt ? "Amigo de Sofá · Estúdio IA Offline" : "Couch Friend · Offline AI Studio",
                    P->accent, TYPE_BADGE);
-    draw_role_text(g_fb, mx + 60, my + 27, mw - 210, gm_title(gi), P->text, TYPE_SECTION);
+    draw_role_text(g_fb, mx + 58, my + 24, mw - 210, gm_title(gi), P->text, TYPE_SECTION);
 
     char mstr[48];
     snprintf(mstr, sizeof(mstr), "%s: %s", pt ? "No jogo" : "In-game", couch_mode_label(g_prefs.couch_friend_mode, pt));
     int mw_b = typo_measure(TYPE_BADGE, mstr);
-    fill_rounded(g_fb, mx + mw - mw_b - 26, my + 16, mw_b + 14, 22, 6, P->raised, 255);
-    draw_role_text(g_fb, mx + mw - mw_b - 19, my + 21, mw_b + 4, mstr,
+    fill_rounded(g_fb, mx + mw - mw_b - 24, my + 14, mw_b + 14, 22, 6, P->raised, 255);
+    draw_role_text(g_fb, mx + mw - mw_b - 17, my + 19, mw_b + 4, mstr,
                    g_prefs.couch_friend_mode > 0 ? P->positive : P->text2, TYPE_BADGE);
+    hit_add(mx + mw - mw_b - 26, my + 12, mw_b + 18, 26, HIT_V8_ORACLE_ACT, 1, 0);
 
-    /* 3 Tabs */
-    const char *tabs[3] = {
-        pt ? "Amigo de Sofá (IA)" : "Couch Friend (AI)",
-        pt ? "Troca de Console"   : "Console Swap",
-        pt ? "Misturar Cartuchos" : "Cartridge Mashup"
+    /* 4 Clickable Tabs */
+    const char *tabs[4] = {
+        pt ? "Humor & Estilo" : "Mood & Style",
+        pt ? "Misturar"       : "Mashup",
+        pt ? "Trocar Console" : "Console Swap",
+        pt ? "Amigo IA"       : "Couch AI"
     };
-    int ty = my + 58, tx = mx + 14;
-    for (int t = 0; t < 3; t++) {
-        int tw = typo_measure(TYPE_ACTION, tabs[t]) + 22;
+    int ty = my + 52, tx = mx + 14;
+    for (int t = 0; t < 4; t++) {
+        int tw = typo_measure(TYPE_ACTION, tabs[t]) + 20;
         int act = (g_v8_oracle_tab == t);
-        fill_rounded(g_fb, tx, ty, tw, 28, 7, act ? P->accent : P->raised, 255);
-        draw_role_text(g_fb, tx + 11, ty + 6, tw - 16, tabs[t], act ? P->canvas : P->text2, TYPE_ACTION);
-        tx += tw + 8;
+        fill_rounded(g_fb, tx, ty, tw, 26, 7, act ? P->accent : P->raised, 255);
+        draw_role_text(g_fb, tx + 10, ty + 5, tw - 14, tabs[t], act ? P->canvas : P->text2, TYPE_ACTION);
+        hit_add(tx, ty, tw, 26, HIT_V8_ORACLE_TAB, t, 0);
+        tx += tw + 6;
     }
-    fill_rect(g_fb, mx + 14, ty + 34, mw - 28, 1, P->separator);
+    fill_rect(g_fb, mx + 14, ty + 31, mw - 28, 1, P->separator);
 
-    int cy = ty + 44;
-    int ch = my + mh - 36 - cy;
+    int cy = ty + 38;
+    int fy = my + mh - 28;
 
     if (g_v8_oracle_tab == 0) {
-        /* TAB 0: Live On-Device PLE TinyLM Couch Friend Speech Card */
-        fill_rounded(g_fb, mx + 16, cy, mw - 32, 138, 10, P->raised, 255);
-        stroke_rounded(g_fb, mx + 16, cy, mw - 32, 138, 10, 1, P->accent);
-        fill_rect(g_fb, mx + 16, cy + 12, 4, 114, P->accent);
+        /* TAB 0: Interactive Multi-Tag Mood & Style Query Builder */
+        const char *row_hdrs[3] = {
+            pt ? "Humor:"  : "Mood:",
+            pt ? "Estilo:" : "Style:",
+            pt ? "Vibe:"   : "Vibe:"
+        };
+        for (int r = 0; r < 3; r++) {
+            int ry = cy + r * 26;
+            draw_role_text(g_fb, mx + 14, ry + 4, 52, row_hdrs[r], P->text2, TYPE_BADGE);
+            int cx = mx + 66;
+            for (int ci = 0; ci < V8_TAG_COUNT; ci++) {
+                if (g_v8_chips[ci].row != r) continue;
+                const char *cl = pt ? g_v8_chips[ci].pt : g_v8_chips[ci].en;
+                int cw = typo_measure(TYPE_BADGE, cl) + 12;
+                int on = ((g_v8_tag_mask & (1u << g_v8_chips[ci].bit)) != 0);
+                int foc = (g_v8_oracle_zone == 0 && g_v8_chip_sel == ci);
+                uint16_t bg = on ? P->accent : (foc ? P->raised : P->canvas);
+                fill_rounded(g_fb, cx, ry, cw, 21, 5, bg, 255);
+                if (foc) stroke_rounded(g_fb, cx, ry, cw, 21, 5, 1, P->focus);
+                else if (!on) stroke_rounded(g_fb, cx, ry, cw, 21, 5, 1, P->border);
+                draw_role_text(g_fb, cx + 6, ry + 4, cw - 8, cl, on ? P->canvas : P->text, TYPE_BADGE);
+                hit_add(cx, ry, cw, 21, HIT_V8_ORACLE_CHIP, ci, 0);
+                cx += cw + 4;
+            }
+        }
 
-        char tag[96];
-        snprintf(tag, sizeof(tag), "TinyLM 2.0M (4-bit PLE · 100%% Offline)  ·  %s", g_v8_oracle_reply_tag);
-        draw_role_text(g_fb, mx + 30, cy + 12, mw - 64, tag, P->accent, TYPE_BADGE);
+        /* Summary bar + Clickable Clear button */
+        int sy = cy + 82;
+        char sum[128];
+        int wcnt = v8_popcount32(g_v8_tag_mask);
+        if (wcnt == 0)
+            snprintf(sum, sizeof(sum), "%s", pt ? "Clique em qualquer Humor ou Estilo acima para filtrar:" : "Click any Mood or Style above to filter:");
+        else
+            snprintf(sum, sizeof(sum), pt ? "%d jogos combinam 100%% com suas %d tags (%d exibidos)" : "%d exact matches for your %d tags (top %d shown)",
+                     g_v8_tag_total_hits, wcnt, g_v8_tag_cnt);
+        draw_role_text(g_fb, mx + 14, sy + 2, mw - 120, sum, P->text2, TYPE_META);
 
-        draw_role_wrapped_clean(g_fb, mx + 30, cy + 38, mw - 64, 4, g_v8_oracle_reply, P->text, TYPE_BODY, cy, cy + 132);
+        const char *clr_lbl = pt ? "Limpar" : "Clear";
+        int clw = typo_measure(TYPE_BADGE, clr_lbl) + 14;
+        fill_rounded(g_fb, mx + mw - 14 - clw, sy - 1, clw, 20, 5, P->raised, 255);
+        draw_role_text(g_fb, mx + mw - 14 - clw + 7, sy + 3, clw - 8, clr_lbl, P->text, TYPE_BADGE);
+        hit_add(mx + mw - 16 - clw, sy - 2, clw + 4, 22, HIT_V8_ORACLE_ACT, 5, 0);
 
-        /* Info box below explaining live RAM-Sense during gameplay */
-        int iy = cy + 150;
-        fill_rounded(g_fb, mx + 16, iy, mw - 32, ch - 154, 10, P->canvas, 255);
-        stroke_rounded(g_fb, mx + 16, iy, mw - 32, ch - 154, 10, 1, P->border);
-        const char *info_hdr = pt ? "Como o Amigo de Sofá funciona enquanto você joga:"
-                                  : "How Couch Friend works while you play:";
-        const char *info_body = pt
-            ? "Roda 100% offline em segundo plano (sem perder 60 FPS). Em 2.508 jogos com RetroAchievements ele lê fase, chefão e última vida direto da RAM para reagir com você!"
-            : "Runs 100% offline on a low-priority thread (locked 60 FPS). Across 2,508 RA games it reads live stage, boss fights and last life from RAM to cheer you on!";
-        draw_role_text(g_fb, mx + 28, iy + 12, mw - 56, info_hdr, P->text, TYPE_ACTION);
-        draw_role_wrapped_clean(g_fb, mx + 28, iy + 36, mw - 56, 4, info_body, P->text2, TYPE_META, iy, iy + ch - 156);
-    } else {
-        /* TAB 1 (Console Swap) or TAB 2 (Cartridge Mashup) */
-        const V8Match *res = (g_v8_oracle_tab == 1) ? g_v8_swap_res : g_v8_mash_res;
-        int rcnt = (g_v8_oracle_tab == 1) ? g_v8_swap_cnt : g_v8_mash_cnt;
+        /* Scrollable Results List (5 crisp rows) */
+        int ly = sy + 24;
+        int row_h = 39, stride = 42;
+        int vis = (fy - 8 - ly) / stride;
+        if (vis < 1) vis = 1;
+        if (g_v8_oracle_sel >= g_v8_tag_cnt) g_v8_oracle_sel = g_v8_tag_cnt > 0 ? g_v8_tag_cnt - 1 : 0;
+        if (g_v8_oracle_sel < g_v8_oracle_scroll) g_v8_oracle_scroll = g_v8_oracle_sel;
+        if (g_v8_oracle_sel >= g_v8_oracle_scroll + vis) g_v8_oracle_scroll = g_v8_oracle_sel - vis + 1;
+
+        for (int k = 0; k < vis && g_v8_oracle_scroll + k < g_v8_tag_cnt; k++) {
+            int i = g_v8_oracle_scroll + k;
+            int rgi = g_v8_tag_res[i].gi;
+            int ry = ly + k * stride;
+            int foc = (g_v8_oracle_zone == 1 && g_v8_oracle_sel == i);
+            fill_rounded(g_fb, mx + 14, ry, mw - 28, row_h, 7, foc ? P->raised : P->canvas, 255);
+            if (foc) draw_focus_frame(g_fb, P, mx + 14, ry, mw - 28, row_h, 7, 0);
+            else     stroke_rounded(g_fb, mx + 14, ry, mw - 28, row_h, 7, 1, P->separator);
+
+            draw_game_cover(g_fb, P, rgi, RES_VAR_THUMB, mx + 20, ry + 3, 33, 33, 0);
+            draw_role_text(g_fb, mx + 60, ry + 4, mw - 150, gm_title(rgi), P->text, TYPE_ACTION);
+
+            char meta[96];
+            int yr = gm_year(rgi);
+            const char *gn = gm_genre(rgi);
+            if (yr > 0 && gn && gn[0]) snprintf(meta, sizeof(meta), "%s · %d · %s", gm_plat_name(rgi), yr, gn);
+            else if (yr > 0)           snprintf(meta, sizeof(meta), "%s · %d", gm_plat_name(rgi), yr);
+            else                       snprintf(meta, sizeof(meta), "%s", gm_plat_name(rgi));
+            draw_role_text(g_fb, mx + 60, ry + 21, mw - 150, meta, P->text2, TYPE_META);
+
+            char pct[24];
+            if (wcnt > 0) snprintf(pct, sizeof(pct), "%d/%d", g_v8_tag_res[i].tag_hits, wcnt);
+            else          snprintf(pct, sizeof(pct), "IA");
+            int pw = typo_measure(TYPE_ACTION, pct);
+            draw_role_text(g_fb, mx + mw - 24 - pw, ry + 10, pw + 4, pct,
+                           g_v8_tag_res[i].tag_hits == wcnt ? P->positive : P->accent, TYPE_ACTION);
+            hit_add(mx + 14, ry, mw - 28, row_h, HIT_V8_ORACLE_ROW, i, 0);
+        }
+    } else if (g_v8_oracle_tab == 1 || g_v8_oracle_tab == 2) {
+        /* TAB 1 (Cartridge Mashup with 1-click Genre Partner Bar!) or TAB 2 (Console Swap) */
+        const V8Match *res = (g_v8_oracle_tab == 2) ? g_v8_swap_res : g_v8_mash_res;
+        int rcnt = (g_v8_oracle_tab == 2) ? g_v8_swap_cnt : g_v8_mash_cnt;
         if (g_v8_oracle_sel >= rcnt) g_v8_oracle_sel = rcnt > 0 ? rcnt - 1 : 0;
 
-        char sub_line[160];
-        if (g_v8_oracle_tab == 1) {
-            snprintf(sub_line, sizeof(sub_line),
-                     pt ? "Mesma pegada de %s (%s), mas em OUTROS consoles:"
+        int ly = cy + 24;
+        if (g_v8_oracle_tab == 2) {
+            char sub[160];
+            snprintf(sub, sizeof(sub),
+                     pt ? "Mesma pegada de %s (%s), em OUTROS consoles:"
                         : "Same vibe as %s (%s), on OTHER consoles:",
                      gm_title(gi), gm_plat_name(gi));
+            draw_role_text(g_fb, mx + 14, cy, mw - 28, sub, P->text2, TYPE_META);
         } else {
+            /* Row 1: Current Fusion A + B + Clickable "Trocar 2º" */
             const char *pname = (g_v8_oracle_partner >= 0) ? gm_title(g_v8_oracle_partner) : "?";
-            snprintf(sub_line, sizeof(sub_line),
-                     pt ? "Fusão: %s  +  %s   (X: Trocar 2º cartucho)"
-                        : "Mashup: %s  +  %s   (X: Swap 2nd cartridge)",
-                     gm_title(gi), pname);
-        }
-        draw_role_text(g_fb, mx + 16, cy, mw - 32, sub_line, P->text2, TYPE_META);
+            char sub[160];
+            snprintf(sub, sizeof(sub), "%s  +  %s", gm_title(gi), pname);
+            draw_role_text(g_fb, mx + 14, cy, mw - 28, sub, P->text, TYPE_ACTION);
 
-        int ly = cy + 24;
-        int row_h = 42, stride = 45;
-        if (rcnt == 0) {
-            draw_role_text(g_fb, mx + 16, ly + 12, mw - 32,
-                           pt ? "Índice vetorial v8_vectors.bin não encontrado no SD."
-                              : "Vector index v8_vectors.bin not found on SD.",
-                           P->text2, TYPE_BODY);
-        } else {
-            for (int i = 0; i < rcnt; i++) {
-                int rgi = res[i].gi;
-                int ry = ly + i * stride;
-                int foc = (g_v8_oracle_sel == i);
-                fill_rounded(g_fb, mx + 16, ry, mw - 32, row_h, 8, foc ? P->raised : P->canvas, 255);
-                if (foc) draw_focus_frame(g_fb, P, mx + 16, ry, mw - 32, row_h, 8, 0);
-                else     stroke_rounded(g_fb, mx + 16, ry, mw - 32, row_h, 8, 1, P->separator);
-
-                draw_game_cover(g_fb, P, rgi, RES_VAR_THUMB, mx + 22, ry + 4, 34, 34, 0);
-                draw_role_text(g_fb, mx + 64, ry + 5, mw - 160, gm_title(rgi), P->text, TYPE_ACTION);
-
-                char meta[96];
-                int yr = gm_year(rgi);
-                const char *gn = gm_genre(rgi);
-                if (yr > 0 && gn && gn[0]) snprintf(meta, sizeof(meta), "%s · %d · %s", gm_plat_name(rgi), yr, gn);
-                else if (yr > 0)           snprintf(meta, sizeof(meta), "%s · %d", gm_plat_name(rgi), yr);
-                else if (gn && gn[0])      snprintf(meta, sizeof(meta), "%s · %s", gm_plat_name(rgi), gn);
-                else                       snprintf(meta, sizeof(meta), "%s", gm_plat_name(rgi));
-                draw_role_text(g_fb, mx + 64, ry + 23, mw - 160, meta, P->text2, TYPE_META);
-
-                char pct[24];
-                snprintf(pct, sizeof(pct), "%d%%", res[i].score_pct);
-                int pw = typo_measure(TYPE_ACTION, pct);
-                draw_role_text(g_fb, mx + mw - 26 - pw, ry + 11, pw + 4, pct,
-                               foc ? P->accent : P->positive, TYPE_ACTION);
+            /* Row 2: 1-Click Genre Quick-Pick Bar for Game B! */
+            int px = mx + 14, py = cy + 22;
+            for (int pi = 0; pi < V8_PRESET_COUNT; pi++) {
+                const char *pl = pt ? g_v8_presets[pi].lbl_pt : g_v8_presets[pi].lbl_en;
+                int pw = typo_measure(TYPE_BADGE, pl) + 10;
+                if (px + pw > mx + mw - 14) break;
+                int act = ((g_v8_oracle_anchor_i % V8_PRESET_COUNT) == pi);
+                fill_rounded(g_fb, px, py, pw, 20, 5, act ? P->accent : P->raised, 255);
+                draw_role_text(g_fb, px + 5, py + 3, pw - 6, pl, act ? P->canvas : P->text2, TYPE_BADGE);
+                hit_add(px, py, pw, 20, HIT_V8_ORACLE_PRESET, pi, 0);
+                px += pw + 4;
             }
+            ly = cy + 48;
+        }
+
+        int row_h = 40, stride = 43;
+        int max_vis = (fy - 8 - ly) / stride;
+        if (max_vis > rcnt) max_vis = rcnt;
+        for (int i = 0; i < max_vis; i++) {
+            int rgi = res[i].gi;
+            int ry = ly + i * stride;
+            int foc = (g_v8_oracle_sel == i);
+            fill_rounded(g_fb, mx + 14, ry, mw - 28, row_h, 7, foc ? P->raised : P->canvas, 255);
+            if (foc) draw_focus_frame(g_fb, P, mx + 14, ry, mw - 28, row_h, 7, 0);
+            else     stroke_rounded(g_fb, mx + 14, ry, mw - 28, row_h, 7, 1, P->separator);
+
+            draw_game_cover(g_fb, P, rgi, RES_VAR_THUMB, mx + 20, ry + 3, 34, 34, 0);
+            draw_role_text(g_fb, mx + 62, ry + 4, mw - 150, gm_title(rgi), P->text, TYPE_ACTION);
+
+            char meta[96];
+            int yr = gm_year(rgi);
+            const char *gn = gm_genre(rgi);
+            if (yr > 0 && gn && gn[0]) snprintf(meta, sizeof(meta), "%s · %d · %s", gm_plat_name(rgi), yr, gn);
+            else if (yr > 0)           snprintf(meta, sizeof(meta), "%s · %d", gm_plat_name(rgi), yr);
+            else                       snprintf(meta, sizeof(meta), "%s", gm_plat_name(rgi));
+            draw_role_text(g_fb, mx + 62, ry + 22, mw - 150, meta, P->text2, TYPE_META);
+
+            char pct[24];
+            snprintf(pct, sizeof(pct), "%d%%", res[i].score_pct);
+            int pw = typo_measure(TYPE_ACTION, pct);
+            draw_role_text(g_fb, mx + mw - 24 - pw, ry + 10, pw + 4, pct,
+                           foc ? P->accent : P->positive, TYPE_ACTION);
+            hit_add(mx + 14, ry, mw - 28, row_h, HIT_V8_ORACLE_ROW, i, 0);
+        }
+    } else {
+        /* TAB 3: Live On-Device 8.4M PLE TinyLM Speech Card + Background Next-Game Preview */
+        fill_rounded(g_fb, mx + 14, cy, mw - 28, 134, 10, P->raised, 255);
+        stroke_rounded(g_fb, mx + 14, cy, mw - 28, 134, 10, 1, P->accent);
+        fill_rect(g_fb, mx + 14, cy + 12, 4, 110, P->accent);
+
+        char tag[96];
+        snprintf(tag, sizeof(tag), "Curator TinyLM (4-bit PLE · Offline)  ·  %s", g_v8_oracle_reply_tag);
+        draw_role_text(g_fb, mx + 28, cy + 10, mw - 160, tag, P->accent, TYPE_BADGE);
+
+        const char *regen_lbl = pt ? "Nova frase IA" : "New AI take";
+        int rw_b = typo_measure(TYPE_BADGE, regen_lbl) + 18;
+        fill_rounded(g_fb, mx + mw - 24 - rw_b, cy + 7, rw_b, 22, 6, P->accent, 255);
+        draw_role_text(g_fb, mx + mw - 24 - rw_b + 9, cy + 12, rw_b - 10, regen_lbl, P->canvas, TYPE_BADGE);
+        hit_add(mx + 14, cy, mw - 28, 134, HIT_V8_ORACLE_ACT, 0, 0);
+
+        draw_role_wrapped_clean(g_fb, mx + 28, cy + 36, mw - 56, 4, g_v8_oracle_reply, P->text, TYPE_BODY, cy, cy + 128);
+
+        /* Pre-computed Next-Game Suggestion Card */
+        int iy = cy + 144;
+        int ih = fy - 10 - iy;
+        fill_rounded(g_fb, mx + 14, iy, mw - 28, ih, 10, P->canvas, 255);
+        stroke_rounded(g_fb, mx + 14, iy, mw - 28, ih, 10, 1, P->border);
+        int lgi = -1, ngi = -1;
+        char npitch[200] = "";
+        if (v8_get_home_ai_rec(gi, &lgi, &ngi, npitch, sizeof(npitch)) && ngi >= 0) {
+            draw_game_cover(g_fb, P, ngi, RES_VAR_THUMB, mx + 24, iy + 14, 52, 52, 0);
+            char nhdr[120];
+            if (lgi >= 0)
+                snprintf(nhdr, sizeof(nhdr), pt ? "Pre-calculado enquanto voce jogava %s:" : "Precomputed while you played %s:", gm_title(lgi));
+            else
+                snprintf(nhdr, sizeof(nhdr), "%s", pt ? "Proxima sugestao do Amigo de Sofa:" : "Couch Friend's next pick for you:");
+            draw_role_text(g_fb, mx + 86, iy + 10, mw - 120, nhdr, P->positive, TYPE_BADGE);
+            draw_role_text(g_fb, mx + 86, iy + 26, mw - 120, gm_title(ngi), P->text, TYPE_ACTION);
+            draw_role_wrapped_clean(g_fb, mx + 86, iy + 48, mw - 120, 3, npitch, P->text2, TYPE_META, iy, iy + ih - 6);
+            hit_add(mx + 14, iy, mw - 28, ih, HIT_V8_ORACLE_ACT, 6, ngi);
         }
     }
 
-    /* Footer controls */
-    int fy = my + mh - 30;
+    /* Footer controls (clickable!) */
     fill_rect(g_fb, mx + 14, fy - 4, mw - 28, 1, P->separator);
     int fx = mx + 16;
     fx = draw_action_hint(g_fb, P, fx, fy, "L/R", pt ? "Abas" : "Tabs");
     if (g_v8_oracle_tab == 0) {
-        fx = draw_action_hint(g_fb, P, fx, fy, "Y", pt ? "Nova frase IA" : "New AI take");
-        fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Modo no jogo" : "In-game mode");
-        fx = draw_action_hint(g_fb, P, fx, fy, "START", pt ? "Jogar" : "Play");
-    } else {
+        fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Tag / Abrir" : "Tag / Open");
+        int x0 = fx;
+        fx = draw_action_hint(g_fb, P, fx, fy, "Y", pt ? "Limpar" : "Clear");
+        hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 5, 0);
+    } else if (g_v8_oracle_tab == 1) {
         fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Ver jogo" : "Open game");
-        if (g_v8_oracle_tab == 2) fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Outro 2º jogo" : "Swap 2nd game");
-        fx = draw_action_hint(g_fb, P, fx, fy, "START", pt ? "Jogar" : "Play");
+        int x0 = fx;
+        fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Trocar 2o" : "Swap 2nd");
+        hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 2, 0);
+    } else if (g_v8_oracle_tab == 2) {
+        fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Ver jogo" : "Open game");
+    } else {
+        int x0 = fx;
+        fx = draw_action_hint(g_fb, P, fx, fy, "Y", pt ? "Nova frase IA" : "New AI take");
+        hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 0, 0);
+        x0 = fx;
+        fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Modo no jogo" : "In-game mode");
+        hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 1, 0);
     }
-    draw_action_hint(g_fb, P, fx, fy, glyph_back(), pt ? "Fechar" : "Close");
+    int sx0 = fx;
+    fx = draw_action_hint(g_fb, P, fx, fy, "START", pt ? "Jogar" : "Play");
+    hit_add(sx0, fy - 2, fx - sx0, 24, HIT_V8_ORACLE_ACT, 3, 0);
+    int bx0 = fx;
+    int bx1 = draw_action_hint(g_fb, P, fx, fy, glyph_back(), pt ? "Fechar" : "Close");
+    hit_add(bx0, fy - 2, bx1 - bx0, 24, HIT_V8_ORACLE_ACT, 4, 0);
 }
 
 #endif /* CURATOR_V8_ORACLE_H */

@@ -11,6 +11,7 @@
 typedef enum {
     HROW_HERO = 0,
     HROW_VAULT_PORTALS,
+    HROW_AI_NEXT,
     HROW_GAME_SHELF,
     HROW_SPOTLIGHT,
     HROW_SERIES_SHELF,
@@ -20,7 +21,7 @@ typedef enum {
     HROW_END_CTA
 } HomeRowKind;
 
-#define HOME_MAX_ROWS  14
+#define HOME_MAX_ROWS  15
 #define HOME_MAX_ITEMS 14
 
 typedef struct {
@@ -404,16 +405,16 @@ static void build_home_feed(void) {
         gm_probe_save_state(hero_gi, g_hero_save_label, sizeof(g_hero_save_label));
     }
 
-    /* ROW 1: Living Cartridge Museum 3-Portal Invitation Strip (visible in first viewport — zero empty void!) */
+    /* ROW 1: Living Cartridge Museum 4-Portal Invitation Strip (visible in first viewport — includes Estúdio IA!) */
     if (g_home_row_cnt < HOME_MAX_ROWS && n > 0) {
         HomeRow r;
         memset(&r, 0, sizeof(r));
         r.kind = HROW_VAULT_PORTALS;
         r.height = large ? 104 : 98;
-        snprintf(r.title_en, sizeof(r.title_en), "Explore the Living Museum & Vault");
-        snprintf(r.title_pt, sizeof(r.title_pt), "Explore o Cofre & o Museu Vivo");
-        r.count = 3;
-        r.spotlight_gi = -1;
+        snprintf(r.title_en, sizeof(r.title_en), "Explore the Living Museum & AI Studio");
+        snprintf(r.title_pt, sizeof(r.title_pt), "Explore o Cofre, o Museu & o Estúdio IA");
+        r.count = 4;
+        r.spotlight_gi = hero_gi;
         int pt = g_prefs.language == LANG_PT;
         int vault_total = 0;
         for (int i = 0; i < v6_disc_radar_count(); i++) {
@@ -422,7 +423,25 @@ static void build_home_feed(void) {
         }
         snprintf(r.sub[1], sizeof(r.sub[1]), pt ? "%d descobertas" : "%d discoveries", vault_total);
         i18n_fmt_games_count(n, r.sub[2], sizeof(r.sub[2]));
+        snprintf(r.sub[3], sizeof(r.sub[3]), "%s", pt ? "Humor · Mistura" : "Mood · Mashup");
         g_home_rows[g_home_row_cnt++] = r;
+    }
+
+    /* ROW 2: Amigo de Sofá (IA) — Instant Pre-Computed Next-Game Recommendation based on Last Played Game! */
+    if (g_home_row_cnt < HOME_MAX_ROWS && n > 0) {
+        int lgi = -1, ngi = -1;
+        char dummy_p[32];
+        if (v8_get_home_ai_rec(hero_gi, &lgi, &ngi, dummy_p, sizeof(dummy_p)) && ngi >= 0) {
+            HomeRow r;
+            memset(&r, 0, sizeof(r));
+            r.kind = HROW_AI_NEXT;
+            r.height = large ? 124 : 114;
+            r.spotlight_gi = ngi;
+            r.items[0] = ngi;
+            r.items[1] = lgi;
+            r.count = 2; /* col 0 = Jogar, col 1 = Estúdio IA */
+            g_home_rows[g_home_row_cnt++] = r;
+        }
     }
 
     /* ROW 2 (conditional): "Recently Played" ONLY when >=2 distinct recent games exist (never duplicate lonely Hero!) */
@@ -853,29 +872,80 @@ static void render_home(const CuratorPalette *P) {
             int pt = g_prefs.language == LANG_PT;
             int has_pool = v6_disc_radar_count() > 0;
             const char *labels[] = {
-                has_pool ? (pt ? "Obra-prima esquecida" : "Forgotten Masterpiece")
-                         : (pt ? "Cartucho misterioso" : "Mystery Cartridge"),
-                pt ? "Baú de jogos" : "Game Vault", pt ? "Museu vivo" : "Living Museum"
+                has_pool ? (pt ? "Obra-prima" : "Masterpiece")
+                         : (pt ? "Misterioso" : "Mystery"),
+                pt ? "Baú de jogos" : "Game Vault",
+                pt ? "Museu vivo"   : "Living Museum",
+                pt ? "Estúdio IA"   : "AI Studio"
             };
-            const char *notes[] = { pt ? "Revelar um jogo" : "Reveal a game",
-                                    has_pool ? row->sub[1] : (pt ? "Ver as capas" : "Browse covers"),
-                                    row->sub[2] };
-            const int widths[] = {238, 176, 178};
+            const char *notes[] = {
+                pt ? "Revelar jogo" : "Reveal a game",
+                has_pool ? row->sub[1] : (pt ? "Ver capas" : "Browse covers"),
+                row->sub[2],
+                row->sub[3]
+            };
+            const int widths[] = {152, 144, 144, 144};
             draw_shelf_heading(g_fb, P, 16, y, pt ? "Explorar" : "Explore", NULL, row_foc);
             int x = 16, cy = y + 27, h = rh - 36;
-            for (int k = 0; k < 3; k++) {
+            for (int k = 0; k < 4; k++) {
                 int w = widths[k], selected = row_foc && cur_col == k;
                 fill_rounded(g_fb, x, cy, w, h, 4, selected ? P->raised : P->surface, 255);
-                /* Cartridge shell: recessed grip at the top, paper label below. */
                 for (int j = 0; j < 3; j++)
-                    fill_rect(g_fb, x + w - 43, cy + 5 + 3*j, 32, 1, P->separator);
-                fill_rect(g_fb, x + 6, cy + 19, 3, h - 26, selected ? P->focus : P->accent);
-                draw_role_text(g_fb, x + 15, cy + 11, w - 24, labels[k], P->text, TYPE_ACTION);
-                draw_role_text(g_fb, x + 15, cy + 35, w - 24, notes[k], P->text2, TYPE_META);
+                    fill_rect(g_fb, x + w - 36, cy + 5 + 3*j, 26, 1, P->separator);
+                uint16_t bar_c = selected ? P->focus : (k == 3 ? P->positive : P->accent);
+                fill_rect(g_fb, x + 6, cy + 19, 3, h - 26, bar_c);
+                draw_role_text(g_fb, x + 14, cy + 11, w - 20, labels[k], P->text, TYPE_ACTION);
+                draw_role_text(g_fb, x + 14, cy + 35, w - 20, notes[k], P->text2, TYPE_META);
                 if (selected) draw_focus_frame(g_fb, P, x, cy, w, h, 4, 0);
                 hit_add(x, cy, w, h, HIT_HOME_SHELF_ITEM, ri, k);
                 x += w + 8;
             }
+        } else if (visible && row->kind == HROW_AI_NEXT && row->spotlight_gi >= 0) {
+            /* START-SCREEN AMIGO DE SOFÁ (IA) — Pre-Computed Next-Game Recommendation (0.1ms instant!) */
+            int pt = (g_prefs.language == LANG_PT);
+            int lgi = -1, ngi = row->spotlight_gi;
+            char pitch[200] = "";
+            v8_get_home_ai_rec(row->spotlight_gi, &lgi, &ngi, pitch, sizeof(pitch));
+            uint16_t card_bg = P->is_hc ? P->surface : blend565(P->surface, P->accent, P->is_dark ? 18 : 10);
+            fill_rounded(g_fb, 16, y, C_W - 32, rh, 10, card_bg, 255);
+            stroke_rounded(g_fb, 16, y, C_W - 32, rh, 10, 1, row_foc ? P->focus : P->accent);
+            fill_rect(g_fb, 16, y + 12, 4, rh - 24, P->accent);
+
+            int cov = rh - 22;
+            draw_game_cover(g_fb, P, ngi, RES_VAR_CARD, 28, y + 11, cov, cov, 0);
+            int tx = 28 + cov + 14;
+            int bw_col = 128;
+            int tw = C_W - 32 - (tx - 16) - bw_col - 14;
+
+            char hdr[128];
+            if (lgi >= 0)
+                snprintf(hdr, sizeof(hdr), pt ? "AMIGO DE SOFÁ (IA) · Depois de %s" : "COUCH FRIEND (AI) · After %s", gm_title(lgi));
+            else
+                snprintf(hdr, sizeof(hdr), "%s", pt ? "AMIGO DE SOFÁ (IA) · Sugestão pra agora" : "COUCH FRIEND (AI) · Pick for right now");
+            draw_role_text(g_fb, tx, y + 10, tw, hdr, P->accent, TYPE_BADGE);
+
+            char ttl[112];
+            int yr = gm_year(ngi);
+            if (yr > 0) snprintf(ttl, sizeof(ttl), "%s  (%s · %d)", gm_title(ngi), gm_plat_name(ngi), yr);
+            else        snprintf(ttl, sizeof(ttl), "%s  (%s)", gm_title(ngi), gm_plat_name(ngi));
+            draw_role_text(g_fb, tx, y + 27, tw, ttl, P->text, TYPE_ACTION);
+            draw_role_wrapped_clean(g_fb, tx, y + 50, tw, 2, pitch, P->text2, TYPE_META, y, y + rh - 6);
+
+            /* 2 Clickable + Controller Action Buttons on the Right */
+            int bx = C_W - 26 - bw_col;
+            int f0 = (row_foc && cur_col == 0);
+            int f1 = (row_foc && cur_col == 1);
+            fill_rounded(g_fb, bx, y + 18, bw_col, 34, 7, f0 ? P->accent : P->raised, 255);
+            if (f0) draw_focus_frame(g_fb, P, bx, y + 18, bw_col, 34, 7, 0);
+            draw_role_text(g_fb, bx + 14, y + 26, bw_col - 20, pt ? "▶ Jogar agora" : "▶ Play now",
+                           f0 ? P->canvas : P->text, TYPE_ACTION);
+            hit_add(bx, y + 18, bw_col, 34, HIT_HOME_SHELF_ITEM, ri, 0);
+
+            fill_rounded(g_fb, bx, y + 60, bw_col, 34, 7, f1 ? P->accent : P->raised, 255);
+            if (f1) draw_focus_frame(g_fb, P, bx, y + 60, bw_col, 34, 7, 0);
+            draw_role_text(g_fb, bx + 14, y + 68, bw_col - 20, pt ? "Estúdio IA >" : "AI Studio >",
+                           f1 ? P->canvas : P->accent, TYPE_ACTION);
+            hit_add(bx, y + 60, bw_col, 34, HIT_HOME_SHELF_ITEM, ri, 1);
         } else if (visible && row->kind == HROW_SPOTLIGHT && row->spotlight_gi >= 0) {
             /* EDITORIAL FEATURE — Magazine-Style Band (Distinct from Game Shelves & Hero!) */
             int gi = row->spotlight_gi;

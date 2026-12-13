@@ -251,6 +251,15 @@ typedef struct {
     char     game_plat[24];
     char     game_hint[112];
 
+    /* Background next-game suggestion precomputed silently WHILE PLAYING (zero lag on next boot!) */
+    int      cur_gi;
+    int      next_gi;
+    char     next_title[64];
+    char     next_plat[24];
+    char     next_hint[112];
+    char     next_rec_path[512];
+    int      next_rec_sent;
+
     pthread_mutex_t toast_mtx;
     int             toast_mtx_init;
 
@@ -260,6 +269,7 @@ typedef struct {
     int             couch_running;
     int             couch_stop;
     int             couch_req_pending;
+    int             couch_req_is_next; /* 1 = silent background save to next_rec_path, 0 = in-game toast */
     char            couch_req_prompt[320];
     uint32_t        couch_req_seed;
 
@@ -373,6 +383,7 @@ static void *couch_worker_main(void *arg) {
     for (;;) {
         char prompt[320];
         uint32_t seed = 0;
+        int is_next = 0;
 
         pthread_mutex_lock(&g_px.couch_mtx);
         while (!g_px.couch_req_pending && !g_px.couch_stop) {
@@ -384,13 +395,30 @@ static void *couch_worker_main(void *arg) {
         }
         snprintf(prompt, sizeof(prompt), "%s", g_px.couch_req_prompt);
         seed = g_px.couch_req_seed;
+        is_next = g_px.couch_req_is_next;
         g_px.couch_req_pending = 0;
+        g_px.couch_req_is_next = 0;
         pthread_mutex_unlock(&g_px.couch_mtx);
 
-        char reply[120];
-        int n = couch_llm_generate(&llm, prompt, reply, sizeof(reply), 52, 0.28f, seed);
+        char reply[160];
+        int n = couch_llm_generate(&llm, prompt, reply, sizeof(reply), 56, 0.42f, seed);
         if (n >= 8) {
-            toast_push(g_px.lang_pt ? "AMIGO DE SOFA" : "COUCH FRIEND", reply, 300, 2);
+            if (is_next && g_px.next_rec_path[0] && g_px.next_gi >= 0) {
+                /* Atomically persist pre-baked Next-Game AI pitch for instant 0.1ms Home boot! */
+                char tmp_p[528];
+                snprintf(tmp_p, sizeof(tmp_p), "%s.tmp", g_px.next_rec_path);
+                FILE *nf = fopen(tmp_p, "w");
+                if (nf) {
+                    fprintf(nf, "last_gi=%d\nnext_gi=%d\nlang=%s\npitch=%s\n",
+                            g_px.cur_gi, g_px.next_gi, g_px.lang_pt ? "pt" : "en", reply);
+                    fflush(nf);
+                    fsync(fileno(nf));
+                    fclose(nf);
+                    rename(tmp_p, g_px.next_rec_path);
+                }
+            } else {
+                toast_push(g_px.lang_pt ? "AMIGO DE SOFA" : "COUCH FRIEND", reply, 300, 2);
+            }
         }
     }
 
@@ -423,11 +451,43 @@ static void couch_request_comment(const char *ev_tag, const char *detail) {
     if (!g_px.couch_stop) {
         snprintf(g_px.couch_req_prompt, sizeof(g_px.couch_req_prompt), "%s", prompt);
         g_px.couch_req_seed = (uint32_t)time(NULL) ^ (g_px.frame_count * 2654435761u) ^ 0xA511E9B3u;
+        g_px.couch_req_is_next = 0;
         g_px.couch_req_pending = 1;
         pthread_cond_signal(&g_px.couch_cond);
     }
     pthread_mutex_unlock(&g_px.couch_mtx);
     g_px.couch_last_msg_frame = g_px.frame_count;
+}
+
+static void couch_precompute_next_game(void) {
+    if (!g_px.couch_running || g_px.next_gi < 0 || !g_px.next_title[0] || !g_px.next_rec_path[0]) return;
+    char plat_up[24];
+    const char *praw = g_px.next_plat[0] ? g_px.next_plat : "RETRO";
+    size_t pi = 0;
+    for (; praw[pi] && pi + 1 < sizeof(plat_up); pi++) plat_up[pi] = (char)toupper((unsigned char)praw[pi]);
+    plat_up[pi] = '\0';
+
+    char prompt[320];
+    const char *lang_t = g_px.lang_pt ? "<PT>" : "<EN>";
+    const char *cur_t  = g_px.game_title[0] ? g_px.game_title : "Retro Game";
+    if (g_px.next_hint[0]) {
+        snprintf(prompt, sizeof(prompt), "%s %.32s -> %.36s | %.12s | <NEXT> | %.76s <OUT>",
+                 lang_t, cur_t, g_px.next_title, plat_up, g_px.next_hint);
+    } else {
+        snprintf(prompt, sizeof(prompt), "%s %.32s -> %.36s | %.12s | <NEXT> <OUT>",
+                 lang_t, cur_t, g_px.next_title, plat_up);
+    }
+
+    pthread_mutex_lock(&g_px.couch_mtx);
+    if (!g_px.couch_stop && !g_px.couch_req_pending) {
+        snprintf(g_px.couch_req_prompt, sizeof(g_px.couch_req_prompt), "%s", prompt);
+        g_px.couch_req_seed = (uint32_t)time(NULL) ^ ((uint32_t)g_px.next_gi * 2654435761u) ^ 0x517CC1B7u;
+        g_px.couch_req_is_next = 1;
+        g_px.couch_req_pending = 1;
+        pthread_cond_signal(&g_px.couch_cond);
+        g_px.next_rec_sent = 1;
+    }
+    pthread_mutex_unlock(&g_px.couch_mtx);
 }
 
 static void proxy_start_couch_friend(void) {
@@ -484,6 +544,11 @@ static void couch_tick_1hz(void) {
         return;
     }
     if (!g_px.couch_start_sent) return;
+
+    /* 1b. ~10 seconds into gameplay, silently precompute next-game AI pitch on background thread! */
+    if (!g_px.next_rec_sent && g_px.frame_count >= 600u && g_px.next_gi >= 0) {
+        couch_precompute_next_game();
+    }
 
     /* Respect global quiet gap between consecutive comments */
     uint32_t min_gap = (g_px.couch_mode >= 2) ? (35u * 60u) : (75u * 60u);
@@ -570,6 +635,8 @@ static void proxy_load_launch_cfg(void) {
     FILE *f = fopen(cfg_path, "r");
     if (!f) return;
     char line[600];
+    g_px.cur_gi = -1;
+    g_px.next_gi = -1;
     while (fgets(line, sizeof(line), f)) {
         char *nl = strpbrk(line, "\r\n");
         if (nl) *nl = '\0';
@@ -590,6 +657,12 @@ static void proxy_load_launch_cfg(void) {
         else if (strcmp(line, "game_title") == 0)   snprintf(g_px.game_title, sizeof(g_px.game_title), "%s", v);
         else if (strcmp(line, "game_plat") == 0)    snprintf(g_px.game_plat, sizeof(g_px.game_plat), "%s", v);
         else if (strcmp(line, "game_hint") == 0)    snprintf(g_px.game_hint, sizeof(g_px.game_hint), "%s", v);
+        else if (strcmp(line, "cur_gi") == 0)       g_px.cur_gi = atoi(v);
+        else if (strcmp(line, "next_gi") == 0)      g_px.next_gi = atoi(v);
+        else if (strcmp(line, "next_title") == 0)   snprintf(g_px.next_title, sizeof(g_px.next_title), "%s", v);
+        else if (strcmp(line, "next_plat") == 0)    snprintf(g_px.next_plat, sizeof(g_px.next_plat), "%s", v);
+        else if (strcmp(line, "next_hint") == 0)    snprintf(g_px.next_hint, sizeof(g_px.next_hint), "%s", v);
+        else if (strcmp(line, "next_rec_path") == 0) snprintf(g_px.next_rec_path, sizeof(g_px.next_rec_path), "%s", v);
     }
     fclose(f);
 
