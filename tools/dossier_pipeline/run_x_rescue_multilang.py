@@ -122,7 +122,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--db-path", default=str(repo / "cache" / "x_harvester" / "x_production_2200.sqlite3"))
     ap.add_argument("--dossiers-dir", default=str(repo / "cache" / "dossier_pipeline_prod" / "dossiers_v1"))
     ap.add_argument("--data-dir", default=str(repo / "curator-data"))
-    ap.add_argument("--key-file", default=str(Path.home() / "Desktop" / "keys" / "gemini.rtf"))
+    ap.add_argument("--key-file", default=None, help="Optional KEY=VALUE file containing X_BEARER_TOKEN=...")
     ap.add_argument("--max-usd", type=float, default=105.0, help="Global cumulative X USD cap (Wave 1A-1E combined)")
     ap.add_argument("--wait-for-total", type=int, default=6120, help="Wait until Wave 1D finishes N total x_jobs before starting")
     ap.add_argument("--limit", type=int, default=0, help="Optional max empty games to rescue (0 = all eligible)")

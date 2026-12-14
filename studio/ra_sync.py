@@ -114,26 +114,33 @@ def sync_retroachievements(user: str, api_key: str, sync_sd: bool = False) -> di
 
 
 def main():
+    from studio.env_config import atomic_write_text, load_api_key
+
     ap = argparse.ArgumentParser(description="Sync real RetroAchievements into Curator OS offline CDB")
     ap.add_argument("--user", help="RetroAchievements username")
-    ap.add_argument("--api-key", help="RetroAchievements Web API key (from your RA Settings page)")
-    ap.add_argument("--save-config", action="store_true", help="Save credentials locally in gitignored cache/ra_config.json")
-    ap.add_argument("--sync-sd", action="store_true", help="Copy updated curator_extra.cdb to /Volumes/R36HD")
+    ap.add_argument("--key-file", default=None, help="Optional KEY=VALUE file containing RA_API_KEY=...")
+    ap.add_argument("--save-config", action="store_true", help="Save credentials locally (0600) in cache/ra_config.json")
+    ap.add_argument("--sync-sd", action="store_true", help="Copy updated curator_extra.cdb to SD root")
     args = ap.parse_args()
 
-    user, api_key = args.user, args.api_key
+    user = args.user
+    api_key = load_api_key("RA_API_KEY", key_file=args.key_file, required=False)
     if (not user or not api_key) and RA_CFG.exists():
         cfg = json.loads(RA_CFG.read_text("utf-8"))
         user = user or cfg.get("user")
         api_key = api_key or cfg.get("api_key")
 
     if not user or not api_key:
-        print("Provide --user and --api-key (get your free Web API key at https://retroachievements.org/settings)")
+        print(
+            "ERROR: Provide --user and set RA_API_KEY in environment or .env "
+            "(never pass API keys on the command line).",
+            file=sys.stderr,
+        )
         sys.exit(1)
 
     if args.save_config:
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
-        RA_CFG.write_text(json.dumps({"user": user, "api_key": api_key}, indent=2), encoding="utf-8")
+        atomic_write_text(RA_CFG, json.dumps({"user": user, "api_key": api_key}, indent=2), mode=0o600)
 
     res = sync_retroachievements(user, api_key, sync_sd=args.sync_sd)
     print(json.dumps(res, indent=2))

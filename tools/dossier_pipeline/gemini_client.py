@@ -30,19 +30,13 @@ from typing import Any, Callable
 API_BASE = "https://generativelanguage.googleapis.com/v1beta"
 PROMPT_REVISION = "dossier_v21_multilevel_engaging_r2_2026_12"
 
-# Documented reference pricing (USD per 1M tokens) — configurable via --pricing-json.
-# Batch API standard discount (50%) is applied when mode='batch'.
-DEFAULT_PRICING_PER_M: dict[str, dict[str, float]] = {
-    "flash": {"input": 0.30, "output": 2.50, "cached_input": 0.075, "grounding_per_1k_req": 35.0},
-    "flash-lite": {"input": 0.10, "output": 0.40, "cached_input": 0.025, "grounding_per_1k_req": 35.0},
-    "deepseek-v4-flash": {"input": 0.055, "output": 0.24, "cached_input": 0.02, "grounding_per_1k_req": 0.0},
-    "grok-fast": {"input": 0.20, "output": 0.50, "cached_input": 0.02, "grounding_per_1k_req": 0.0},
-    "claude-haiku-5-5": {"input": 0.10, "output": 0.50, "cached_input": 0.01, "cache_write": 0.125, "grounding_per_1k_req": 0.0},
-    "claude-sonnet-5-5": {"input": 2.00, "output": 10.00, "cached_input": 0.20, "cache_write": 2.50, "grounding_per_1k_req": 0.0},
-    "claude-opus-5-5": {"input": 4.00, "output": 20.00, "cached_input": 0.20, "cache_write": 5.00, "grounding_per_1k_req": 0.0},
-    "claude-haiku-4-5": {"input": 1.00, "output": 5.00, "cached_input": 0.10, "cache_write": 1.25, "grounding_per_1k_req": 0.0},
-    "pro": {"input": 1.25, "output": 10.00, "cached_input": 0.3125, "grounding_per_1k_req": 35.0},
-}
+from studio.env_config import (
+    UNIFIED_PRICING_PER_M as DEFAULT_PRICING_PER_M,
+    load_api_key,
+    load_dotenv,
+    load_provider_key,
+    resolve_pricing_tier,
+)
 
 
 class PipelineError(RuntimeError):
@@ -79,34 +73,12 @@ class TransientAPIError(PipelineError):
 
 
 def load_local_env(repo_root: str | Path | None = None) -> dict[str, str]:
-    """
-    Load KEY=VALUE pairs from `<repo_root>/.env` into a dict without overwriting
-    already-exported shell environment variables.
-    """
-    loaded: dict[str, str] = {}
-    root = Path(repo_root) if repo_root else Path(__file__).resolve().parents[2]
-    env_file = root / ".env"
-    if not env_file.is_file():
-        return loaded
-    for line in env_file.read_text(encoding="utf-8", errors="ignore").splitlines():
-        s = line.strip()
-        if not s or s.startswith("#") or "=" not in s:
-            continue
-        k, v = s.split("=", 1)
-        k = k.strip()
-        v = v.strip().strip('"').strip("'")
-        if k and k not in os.environ and v and v != "your_gemini_api_key_here":
-            os.environ[k] = v
-            loaded[k] = v
-    return loaded
+    """Load KEY=VALUE pairs from `<repo_root>/.env` without overwriting exported shell env vars."""
+    return load_dotenv(repo_root)
 
 
 def get_api_key(repo_root: str | Path | None = None) -> str | None:
-    load_local_env(repo_root)
-    key = (os.environ.get("GEMINI_API_KEY") or "").strip()
-    if not key or key == "your_gemini_api_key_here":
-        return None
-    return key
+    return load_api_key("GEMINI_API_KEY", repo_root=repo_root, required=False)
 
 
 def redact_secret(text: str, secret: str | None) -> str:
@@ -116,27 +88,7 @@ def redact_secret(text: str, secret: str | None) -> str:
 
 
 def estimate_pricing_tier(model_name: str, custom_pricing: dict[str, Any] | None = None) -> dict[str, float]:
-    if custom_pricing:
-        if model_name in custom_pricing:
-            return custom_pricing[model_name]
-    low = model_name.lower()
-    if "claude-haiku-5" in low:
-        return dict(DEFAULT_PRICING_PER_M["claude-haiku-5-5"])
-    if "claude-sonnet-5" in low or "claude-sonnet-4" in low:
-        return dict(DEFAULT_PRICING_PER_M["claude-sonnet-5-5"])
-    if "claude-opus" in low:
-        return dict(DEFAULT_PRICING_PER_M["claude-opus-5-5"])
-    if "claude-haiku-4" in low:
-        return dict(DEFAULT_PRICING_PER_M["claude-haiku-4-5"])
-    if "deepseek" in low and ("flash" in low or "lite" in low or "v4" in low):
-        return dict(DEFAULT_PRICING_PER_M["deepseek-v4-flash"])
-    if "grok" in low and ("fast" in low or "mini" in low):
-        return dict(DEFAULT_PRICING_PER_M["grok-fast"])
-    if "lite" in low:
-        return dict(DEFAULT_PRICING_PER_M["flash-lite"])
-    if "pro" in low:
-        return dict(DEFAULT_PRICING_PER_M["pro"])
-    return dict(DEFAULT_PRICING_PER_M["flash"])
+    return resolve_pricing_tier(model_name, custom_pricing)
 
 
 def calculate_cost_usd(
@@ -887,53 +839,8 @@ PROVIDER_BASES: dict[str, str] = {
 
 
 def load_provider_api_key(provider: str, key_file: str | Path | None = None, repo_root: str | Path | None = None) -> str | None:
-    """Load API key for anthropic / openrouter / xai / openai / gemini from env, .env, or local key file (plain or .rtf)."""
-    load_local_env(repo_root)
-    env_names = {
-        "gemini": "GEMINI_API_KEY",
-        "anthropic": "ANTHROPIC_API_KEY",
-        "openrouter": "OPENROUTER_API_KEY",
-        "xai": "XAI_API_KEY",
-        "openai": "OPENAI_API_KEY",
-    }
-    env_var = env_names.get(provider, "OPENROUTER_API_KEY")
-    val = (os.environ.get(env_var) or "").strip()
-    if val and not val.startswith("your_"):
-        return val
-    candidates = []
-    if key_file:
-        candidates.append(Path(key_file).expanduser())
-    desktop_keys = Path.home() / "Desktop" / "keys"
-    for ext in ("", ".txt", ".rtf"):
-        candidates.append(desktop_keys / f"{provider}{ext}")
-    if provider == "anthropic":
-        # User also stores multi-provider keys inside ~/Desktop/keys/gemini.rtf
-        candidates.append(desktop_keys / "gemini.rtf")
-    for p in candidates:
-        if not p.is_file():
-            continue
-        if p.suffix.lower() == ".rtf":
-            import subprocess as _sp
-            txt = _sp.check_output(["textutil", "-convert", "txt", "-stdout", str(p)], text=True)
-        else:
-            txt = p.read_text(encoding="utf-8", errors="ignore")
-        if provider == "anthropic":
-            m = re.search(r"(sk-ant-[A-Za-z0-9_\-]+)", txt)
-            if m:
-                return m.group(1)
-        lines = [ln.strip() for ln in txt.splitlines() if ln.strip()]
-        for i, s in enumerate(lines):
-            if s.startswith("#"):
-                continue
-            if "=" in s and not s.endswith("="):
-                k, v = s.split("=", 1)
-                if provider in k.lower() or env_var.lower() == k.strip().lower():
-                    return v.strip().strip('"').strip("'")
-            if provider in s.lower() and i + 1 < len(lines) and " " not in lines[i + 1] and len(lines[i + 1]) >= 20:
-                return lines[i + 1]
-            if provider != "anthropic" and len(s) >= 20 and " " not in s:
-                return s
-    return None
+    """Load API key for anthropic/openrouter/xai/openai/gemini strictly by exact env var name."""
+    return load_provider_key(provider, key_file=key_file, repo_root=repo_root, required=False)
 
 
 class OpenAICompatibleDossierClient:
@@ -965,8 +872,8 @@ class OpenAICompatibleDossierClient:
     def _require_key(self) -> str:
         if not self.api_key:
             raise FatalAuthError(
-                f"API key for provider '{self.provider}' not configured. Set it in environment, .env, "
-                f"or ~/Desktop/keys/{self.provider} (never paste keys in chat!)."
+                f"API key for provider '{self.provider}' not configured. "
+                f"Export its env var or add it to `.env` (chmod 600)."
             )
         return self.api_key
 
@@ -1170,8 +1077,7 @@ class AnthropicDossierClient:
     def _require_key(self) -> str:
         if not self.api_key:
             raise FatalAuthError(
-                "ANTHROPIC_API_KEY is not configured. Set ANTHROPIC_API_KEY in env, .env, "
-                "or ~/Desktop/keys/anthropic (never paste keys in chat)."
+                "ANTHROPIC_API_KEY is not configured. Export ANTHROPIC_API_KEY or add it to `.env` (chmod 600)."
             )
         return self.api_key
 

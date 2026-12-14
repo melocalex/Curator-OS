@@ -41,7 +41,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python3 -m tools.dossier_pipeline.run_x_production")
     ap.add_argument("--tier-dir", default=str(repo / "cache" / "tier_plan"))
     ap.add_argument("--db-path", default=str(repo / "cache" / "x_harvester" / "x_production_2200.sqlite3"))
-    ap.add_argument("--key-file", default=str(Path.home() / "Desktop" / "keys" / "gemini.rtf"))
+    ap.add_argument("--key-file", default=None, help="Optional KEY=VALUE file containing X_BEARER_TOKEN=...")
     ap.add_argument("--max-usd", type=float, default=105.0, help="Global cumulative USD cap across all waves")
     ap.add_argument("--wave", default="all", choices=["all", "1a", "1b", "1c", "1d"], help="Run all waves or a specific wave")
     ap.add_argument("--reprocess-game-id", default=None, help="Force re-harvest a single game_id")

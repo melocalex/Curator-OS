@@ -147,11 +147,13 @@ def main() -> int:
     ap.add_argument("--chunk-size", type=int, default=20)
     ap.add_argument("--only-non-en-pt", action="store_true")
     ap.add_argument("--poll-seconds", type=int, default=15)
+    ap.add_argument("--key-file", default=None, help="Optional KEY=VALUE file containing ANTHROPIC_API_KEY=...")
+    ap.add_argument("--max-usd", type=float, default=3.0, help="Hard USD spend cap for X translation batch")
     args = ap.parse_args()
 
-    api_key = load_provider_api_key("anthropic", key_file=str(Path.home() / "Desktop" / "keys" / "gemini.rtf"), repo_root=REPO)
+    api_key = load_provider_api_key("anthropic", key_file=args.key_file, repo_root=REPO)
     if not api_key:
-        print("ERROR: Anthropic API key not found.", file=sys.stderr)
+        print("ERROR: ANTHROPIC_API_KEY not found in environment, .env, or --key-file.", file=sys.stderr)
         return 2
 
     conn = sqlite3.connect(str(X_DB))
@@ -287,15 +289,22 @@ def main() -> int:
     conn.commit()
     conn.close()
 
-    # Haiku 5.5 Batch pricing (50% off standard $0.80/$4.00 -> $0.40 in, $2.00 out, $0.04 cache read, $0.50 cache write)
-    est_usd = (in_tok * 0.40 + out_tok * 2.00 + cache_read * 0.04 + cache_create * 0.50) / 1_000_000.0
-    BATCH_STATE.write_text(
+    from studio.env_config import atomic_write_text, calculate_unified_cost_usd
+    est_usd = calculate_unified_cost_usd(
+        args.model,
+        tokens_in=in_tok + cache_read + cache_create,
+        tokens_out=out_tok,
+        cached_tokens_in=cache_read,
+        cache_write_tokens=cache_create,
+        batch=True,
+    )
+    atomic_write_text(
+        BATCH_STATE,
         json.dumps({
             "batch_id": batch_id, "status": "ingested", "model": args.model,
             "saved_ok": saved_ok, "saved_noise": saved_noise, "parse_errs": parse_errs,
             "in_tok": in_tok, "out_tok": out_tok, "cache_read": cache_read, "est_usd": round(est_usd, 4),
         }, indent=2),
-        encoding="utf-8",
     )
     print(
         f"\nDONE! Translated & cleaned {saved_ok} real gaming posts + filtered {saved_noise} off-topic noise "

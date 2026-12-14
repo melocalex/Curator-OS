@@ -274,7 +274,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--data-dir", default=str(repo / "curator-data"))
     ap.add_argument("--tier-dir", default=str(repo / "cache" / "tier_plan"))
     ap.add_argument("--work-dir", default=str(repo / "cache" / "dossier_pipeline_prod"))
-    ap.add_argument("--key-file", default=str(Path.home() / "Desktop" / "keys" / "gemini.rtf"))
+    ap.add_argument("--key-file", default=None, help="Optional KEY=VALUE file containing ANTHROPIC_API_KEY=...")
     ap.add_argument("--tier", default="all", choices=["all", "sonnet", "haiku", "poll-only"])
     ap.add_argument("--sonnet-model", default="claude-sonnet-5-5")
     ap.add_argument("--haiku-model", default="claude-haiku-5-5")

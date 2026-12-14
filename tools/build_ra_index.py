@@ -275,7 +275,7 @@ def main(sd_root: Path | None = None) -> int:
     lib.curator_ra_hash_buffer.argtypes = [ctypes.c_uint32, ctypes.c_char_p, ctypes.c_size_t, ctypes.c_char_p]
     lib.curator_ra_hash_buffer.restype = ctypes.c_int
 
-    api_key = load_ra_key(str(Path.home() / "Desktop" / "keys" / "gemini.rtf"))
+    api_key = load_ra_key(None)
     ra_con = init_ra_db()
     lim = StrictRateLimiter(min_interval=1.05, max_per_min=60)
     hash_map = sync_ra_hashes_catalog(ra_con, lim, api_key)

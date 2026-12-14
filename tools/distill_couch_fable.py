@@ -44,17 +44,16 @@ EXPORT_PATH = CACHE_DIR / "fable_distilled_pairs.jsonl"
 ANTHROPIC_VERSION = "2023-06-01"
 API_BASE = "https://api.anthropic.com/v1"
 
-# Official Anthropic pricing per 1M tokens for claude-fable-5-2
-# Standard: $8 in / $40 out; Batch (50% off): $4 in / $20 out; Cache read (Batch): $0.10 / Cache write (Batch): $5.00
-PRICING_BATCH = {
-    "claude-fable-5-2": {"in": 4.00, "out": 20.00, "cache_read": 0.10, "cache_write": 5.00},
-    "claude-opus-5-5":  {"in": 2.00, "out": 10.00, "cache_read": 0.10, "cache_write": 2.50},
-    "claude-sonnet-5-5": {"in": 1.00, "out": 5.00, "cache_read": 0.10, "cache_write": 1.25},
-}
+from studio.env_config import UNIFIED_PRICING_PER_M as _UPM  # noqa: E402
+
 PRICING_STD = {
-    "claude-fable-5-2": {"in": 8.00, "out": 40.00, "cache_read": 0.20, "cache_write": 10.00},
-    "claude-opus-5-5":  {"in": 4.00, "out": 20.00, "cache_read": 0.20, "cache_write": 5.00},
-    "claude-sonnet-5-5": {"in": 2.00, "out": 10.00, "cache_read": 0.20, "cache_write": 2.50},
+    m: {"in": v["input"], "out": v["output"], "cache_read": v["cached_input"], "cache_write": v["cache_write"]}
+    for m, v in _UPM.items()
+    if m.startswith("claude-")
+}
+PRICING_BATCH = {
+    m: {"in": v["in"] * 0.5, "out": v["out"] * 0.5, "cache_read": v["cache_read"] * 0.5, "cache_write": v["cache_write"] * 0.5}
+    for m, v in PRICING_STD.items()
 }
 
 SYSTEM_PROMPT = """You are writing training data for an offline 8M retro-gaming companion ("Amigo de Sofa" / "Couch Friend") running on a tiny handheld console (640x480 3-line speech bubble).

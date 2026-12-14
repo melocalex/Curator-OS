@@ -61,27 +61,9 @@ _RA_META_RE = re.compile(
 )
 
 
-def load_ra_key(key_file: str) -> str:
-    env_k = (os.environ.get("RA_API_KEY") or "").strip()
-    if env_k:
-        return env_k
-    p = Path(key_file)
-    if not p.is_file():
-        return ""
-    if p.suffix.lower() == ".rtf":
-        txt = subprocess.check_output(["textutil", "-convert", "txt", "-stdout", str(p)], text=True)
-    else:
-        txt = p.read_text("utf-8", errors="ignore")
-    lines = [l.strip() for l in txt.splitlines() if l.strip()]
-    for i, l in enumerate(lines):
-        if any(w in l.lower() for w in ("retroach", "retro_ach", "ra_api_key", "retroachiev")):
-            if "=" in l or ":" in l:
-                val = re.split(r"[:=]", l, 1)[1].strip()
-                if len(val) >= 16:
-                    return val
-            if i + 1 < len(lines) and len(lines[i + 1].strip()) >= 16:
-                return lines[i + 1].strip()
-    return ""
+def load_ra_key(key_file: str | None = None) -> str:
+    from studio.env_config import load_api_key
+    return load_api_key("RA_API_KEY", key_file=key_file, required=False) or ""
 
 
 class StrictRateLimiter:
@@ -319,7 +301,7 @@ def harvest_games(con: sqlite3.Connection, lim: StrictRateLimiter, api_key: str,
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--key-file", default=str(Path.home() / "Desktop" / "keys" / "gemini.rtf"))
+    ap.add_argument("--key-file", default=None, help="Optional KEY=VALUE file containing RA_API_KEY=...")
     ap.add_argument("--catalog-only", action="store_true")
     ap.add_argument("--max-games", type=int, default=30)
     ap.add_argument("--games", nargs="*", default=[])

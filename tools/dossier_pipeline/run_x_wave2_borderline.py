@@ -123,7 +123,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--db-path", default=str(repo / "cache" / "x_harvester" / "x_production_2200.sqlite3"))
     ap.add_argument("--dossiers-dir", default=str(repo / "cache" / "dossier_pipeline_prod" / "dossiers_v1"))
     ap.add_argument("--catalog", default=str(repo / "curator-data" / "catalog.tsv"))
-    ap.add_argument("--key-file", default=str(Path.home() / "Desktop" / "keys" / "gemini.rtf"))
+    ap.add_argument("--key-file", default=None, help="Optional KEY=VALUE file containing X_BEARER_TOKEN=...")
     ap.add_argument("--max-wave-usd", type=float, default=18.0, help="Hard USD budget cap for Wave 2")
     ap.add_argument("--max-results", type=int, default=15, help="Posts per X search request (10..25)")
     ap.add_argument("--limit", type=int, default=0, help="Optional max candidates (0 = all)")

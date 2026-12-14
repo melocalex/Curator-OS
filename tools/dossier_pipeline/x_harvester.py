@@ -95,57 +95,9 @@ def redact_token(text: str, token: str | None) -> str:
 
 
 def load_x_bearer_token(key_file: str | Path | None = None) -> str | None:
-    """
-    Load X Bearer Token from `X_BEARER_TOKEN` env var or local key file (plain text or macOS .rtf).
-    If a file contains multiple keys (e.g., Gemini `AIza...` on line 1 and X Bearer Token below),
-    automatically extracts the X Bearer Token line without EVER printing any secret!
-    """
-    env_tok = (os.environ.get("X_BEARER_TOKEN") or "").strip()
-    if env_tok:
-        return env_tok
-
-    if not key_file:
-        return None
-    p = Path(key_file).expanduser()
-    if not p.is_file():
-        return None
-
-    if p.suffix.lower() == ".rtf":
-        txt = subprocess.check_output(["textutil", "-convert", "txt", "-stdout", str(p)], text=True)
-    else:
-        txt = p.read_text(encoding="utf-8", errors="ignore")
-
-    candidates: list[str] = []
-    for raw_line in txt.splitlines():
-        line = raw_line.strip()
-        if not line or line.startswith("#"):
-            continue
-        # Support KEY=VALUE or bare token lines
-        if "=" in line and not line.endswith("="):
-            k, v = line.split("=", 1)
-            k_low = k.strip().lower()
-            v = v.strip().strip('"').strip("'")
-            if any(w in k_low for w in ("x_", "twitter", "bearer", "researcher")) and len(v) >= 25:
-                return v
-            if v.startswith("AIza"):
-                continue
-            if len(v) >= 40:
-                candidates.append(v)
-            continue
-        # Skip Gemini API keys (`AIza...`)
-        if line.startswith("AIza"):
-            continue
-        # Strip optional leading label like "bearer: AAAA..."
-        if ":" in line and len(line.split(":", 1)[0]) < 24:
-            line = line.split(":", 1)[1].strip()
-        if len(line) >= 35 and " " not in line:
-            candidates.append(line)
-
-    # Prefer standard X OAuth2 Bearer Token (`AAAA...`) — MUST stay exact (never unquote!)
-    for c in candidates:
-        if c.startswith("AAAA"):
-            return c
-    return candidates[0] if candidates else None
+    """Load X Bearer Token strictly from `X_BEARER_TOKEN` env var, `.env`, or explicit KEY=VALUE file."""
+    from studio.env_config import load_api_key
+    return load_api_key("X_BEARER_TOKEN", key_file=key_file, required=False)
 
 
 def classify_post(text: str, lang: str, game_title: str = "") -> tuple[str, float]:
@@ -731,7 +683,7 @@ def load_catalog_games(
 def main(argv: list[str] | None = None) -> int:
     repo = Path(__file__).resolve().parents[2]
     p = argparse.ArgumentParser(prog="python3 -m tools.dossier_pipeline.x_harvester")
-    p.add_argument("--key-file", default=str(Path.home() / "Desktop" / "keys" / "gemini.rtf"))
+    p.add_argument("--key-file", default=None, help="Optional KEY=VALUE file containing X_BEARER_TOKEN=...")
     p.add_argument("--work-dir", default=str(repo / "cache" / "x_harvester"))
     p.add_argument("--catalog", default=str(repo / "curator-data" / "catalog.tsv"))
     p.add_argument("--tier-file", default=None, help="Optional JSON tier file from tier_planner.py (e.g. cache/tier_plan/top_1000_sonnet.json)")
