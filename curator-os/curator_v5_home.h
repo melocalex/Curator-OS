@@ -919,9 +919,9 @@ static void render_home(const CuratorPalette *P) {
 
             char hdr[128];
             if (lgi >= 0)
-                snprintf(hdr, sizeof(hdr), pt ? "AMIGO DE SOFÁ (IA) · Depois de %s" : "COUCH FRIEND (AI) · After %s", gm_title(lgi));
+                snprintf(hdr, sizeof(hdr), pt ? "COPILOTO · Depois de %s" : "CO-PILOT · After %s", gm_title(lgi));
             else
-                snprintf(hdr, sizeof(hdr), "%s", pt ? "AMIGO DE SOFÁ (IA) · Sugestão pra agora" : "COUCH FRIEND (AI) · Pick for right now");
+                snprintf(hdr, sizeof(hdr), "%s", pt ? "COPILOTO · Sugestão pra agora" : "CO-PILOT · Pick for right now");
             draw_role_text(g_fb, tx, y + 10, tw, hdr, P->accent, TYPE_BADGE);
 
             char ttl[112];

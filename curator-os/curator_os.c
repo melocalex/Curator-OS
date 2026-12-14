@@ -1714,7 +1714,7 @@ static void render_settings(const CuratorPalette *P) {
         pt ? "USB MTP (Transferir Arquivos)" : "USB MTP (File Transfer)",
         T(STR_CLEAR_ART_CACHE),
         pt ? "Auto-desligar (inativo)"      : "Auto Power-Off (Idle)",
-        pt ? "Amigo de Sofá (IA Offline)"   : "Couch Friend (Offline AI)",
+        pt ? "Copiloto (IA Offline)"        : "Co-Pilot (Offline AI)",
         T(STR_POWER_SHUTDOWN)
     };
     char vals[SETTINGS_COUNT][64];
@@ -2394,12 +2394,12 @@ static void act_apply_setting(int idx, int dir) {
         case 25: {
             g_prefs.couch_friend_mode = (g_prefs.couch_friend_mode + (dir >= 0 ? 1 : 2)) % 3;
             show_toast(g_prefs.couch_friend_mode == 0
-                ? (g_prefs.language == LANG_PT ? "Amigo de Sofá desligado" : "Couch Friend OFF")
+                ? (g_prefs.language == LANG_PT ? "Copiloto desligado" : "Co-Pilot OFF")
                 : g_prefs.couch_friend_mode == 2
-                    ? (g_prefs.language == LANG_PT ? "Amigo de Sofá: Companheiro (reage mais nas fases e chefões)"
-                                                   : "Couch Friend: Companion (more active during gameplay)")
-                    : (g_prefs.language == LANG_PT ? "Amigo de Sofá: Discreto (comenta só nos momentos-chave)"
-                                                   : "Couch Friend: Subtle (key moments only)"));
+                    ? (g_prefs.language == LANG_PT ? "Copiloto: Ativo (reage mais nas fases e chefões)"
+                                                   : "Co-Pilot: Active (more commentary during gameplay)")
+                    : (g_prefs.language == LANG_PT ? "Copiloto: Discreto (comenta só nos momentos-chave)"
+                                                   : "Co-Pilot: Subtle (key moments only)"));
             break;
         }
         case 26: {

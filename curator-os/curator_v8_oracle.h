@@ -690,8 +690,8 @@ static void v8_oracle_generate_pitch(void) {
     g_v8_oracle_reply[0] = '\0';
 
     static const char *ev_tags[4] = { "<START>", "<QUIET>", "<LIFE>", "<ZONE>" };
-    static const char *lbl_pt[4]  = { "Abertura de sofa", "Papo de locadora", "Ultima vida", "Clima de fase" };
-    static const char *lbl_en[4]  = { "Couch intro", "Retro lore drop", "Last life", "Stage hype" };
+    static const char *lbl_pt[4]  = { "Abertura", "Curiosidade", "Ultima vida", "Na fase" };
+    static const char *lbl_en[4]  = { "Game intro", "Trivia", "Last life", "Stage hype" };
     int idx = g_v8_oracle_prompt_i % 4;
     snprintf(g_v8_oracle_reply_tag, sizeof(g_v8_oracle_reply_tag), "%s", pt ? lbl_pt[idx] : lbl_en[idx]);
 
@@ -802,9 +802,9 @@ static void v8_oracle_open(int gi, int initial_tab) {
 
 static const char *couch_mode_label(int mode, int pt) {
     switch (mode) {
-        case 0: return pt ? "Desligado"   : "Off";
-        case 2: return pt ? "Companheiro" : "Companion";
-        default: return pt ? "Discreto"   : "Subtle";
+        case 0: return pt ? "Desligado" : "Off";
+        case 2: return pt ? "Ativo"     : "Active";
+        default: return pt ? "Discreto" : "Subtle";
     }
 }
 
@@ -827,7 +827,7 @@ static void render_v8_oracle(const CuratorPalette *P) {
     /* Header: Cover + Title + In-Game Mode Toggle Pill */
     draw_game_cover(g_fb, P, gi, RES_VAR_THUMB, mx + 14, my + 10, 36, 36, 0);
     draw_role_text(g_fb, mx + 58, my + 9, mw - 210,
-                   pt ? "Amigo de Sofá · Estúdio IA Offline" : "Couch Friend · Offline AI Studio",
+                   pt ? "Copiloto · Estúdio IA Offline" : "Co-Pilot · Offline AI Studio",
                    P->accent, TYPE_BADGE);
     draw_role_text(g_fb, mx + 58, my + 24, mw - 210, gm_title(gi), P->text, TYPE_SECTION);
 
@@ -844,7 +844,7 @@ static void render_v8_oracle(const CuratorPalette *P) {
         pt ? "Humor & Estilo" : "Mood & Style",
         pt ? "Misturar"       : "Mashup",
         pt ? "Trocar Console" : "Console Swap",
-        pt ? "Amigo IA"       : "Couch AI"
+        pt ? "Copiloto"       : "Co-Pilot"
     };
     int ty = my + 52, tx = mx + 14;
     for (int t = 0; t < 4; t++) {
@@ -1039,7 +1039,7 @@ static void render_v8_oracle(const CuratorPalette *P) {
             if (lgi >= 0)
                 snprintf(nhdr, sizeof(nhdr), pt ? "Pre-calculado enquanto voce jogava %s:" : "Precomputed while you played %s:", gm_title(lgi));
             else
-                snprintf(nhdr, sizeof(nhdr), "%s", pt ? "Proxima sugestao do Amigo de Sofa:" : "Couch Friend's next pick for you:");
+                snprintf(nhdr, sizeof(nhdr), "%s", pt ? "Proxima sugestao do Copiloto:" : "Co-Pilot's next pick for you:");
             draw_role_text(g_fb, mx + 86, iy + 10, mw - 120, nhdr, P->positive, TYPE_BADGE);
             draw_role_text(g_fb, mx + 86, iy + 26, mw - 120, gm_title(ngi), P->text, TYPE_ACTION);
             draw_role_wrapped_clean(g_fb, mx + 86, iy + 48, mw - 120, 3, npitch, P->text2, TYPE_META, iy, iy + ih - 6);

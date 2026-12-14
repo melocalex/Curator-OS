@@ -1016,7 +1016,7 @@ static void render_details(const CuratorPalette *P) {
                     snprintf(val, sizeof(val), "%s", gm_hidden(gi) ? T(STR_ON) : T(STR_OFF));
                     break;
                 case DET_MORE_COUCH_ORACLE:
-                    lbl = pt ? "Amigo de Sofá · Oráculo IA" : "Couch Friend · AI Oracle";
+                    lbl = pt ? "Copiloto · Estúdio IA" : "Co-Pilot · AI Studio";
                     snprintf(val, sizeof(val), "%s", pt ? "Pitch IA + Misturar >" : "AI Pitch + Mashup >");
                     is_pos = 1;
                     break;

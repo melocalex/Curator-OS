@@ -417,7 +417,7 @@ static void *couch_worker_main(void *arg) {
                     rename(tmp_p, g_px.next_rec_path);
                 }
             } else {
-                toast_push(g_px.lang_pt ? "AMIGO DE SOFA" : "COUCH FRIEND", reply, 300, 2);
+                toast_push(g_px.lang_pt ? "COPILOTO" : "CO-PILOT", reply, 300, 2);
             }
         }
     }

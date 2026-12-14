@@ -2,7 +2,7 @@
 
 > **Curator OS should make you fall in love with a game before you even press Play — and sit beside you on the couch while you play it.**
 
-**Curator OS** is an offline-first, controller-native (`640×480` RGB565 C99) retro gaming console OS, interactive video game museum, **on-device offline neural network & vector AI studio (`Amigo de Sofá / Couch Friend`)**, community-driven discovery engine, and **offline-first RetroAchievements platform** built for the **R36HD** handheld (`HiChip HC16xx MIPS32r2`) and paired with **R36HD Studio** on macOS.
+**Curator OS** is an offline-first, controller-native (`640×480` RGB565 C99) retro gaming console OS, interactive video game museum, **on-device offline neural network & vector AI studio (`Copiloto / Co-Pilot`)**, community-driven discovery engine, and **offline-first RetroAchievements platform** built for the **R36HD** handheld (`HiChip HC16xx MIPS32r2`) and paired with **R36HD Studio** on macOS.
 
 Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **an on-device 4-bit quantized `8.38M` PLE TinyLM neural network (`1.72 MiB` RAM, zero internet, running live in C99 on single-core MIPS32r2) paired with a `32,419`-line `Claude Fable 5.2` curated reaction pack (`< 0.05 ms` mmap lookup) and a `128`-dim functional+graph vector AI Studio**, **full-bleed gameplay photography (`19,215` screenshots · `99.57%` console coverage)**, **one console-style selection cursor, solid action keys & colored controller prompts across every screen**, **bilingual historical dossiers restructured into clean `Story` + `Gameplay` + `Development` + `Sound` + `Legacy` spreads (English & Português do Brasil)**, **5,220 structured community insights**, **464 ranked discoveries (`91` Certified Hidden Gems, `320` Community Discoveries, `198` Forgotten & Curious)**, the **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`90` premier titles across all 9 consoles)**, **official `rcheevos 12.5` RetroAchievements integration (`2,776` hash-verified games on R36HD SD — `98.8%` of all available RA sets, dedicated `Achievements` Library tab, and MIPS32r2 in-game RGB565 pop-up proxy)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **secondary offline Museum Progression** (7 Archivist Ranks, 24 Milestones, 3 Curatorial Missions, and 5 Unlockable Collector Palettes — zero locked games or exhibits).
 
@@ -12,7 +12,7 @@ All public statistics below are synchronized from [`curator-data/discovery_manif
 
 ## What's New in v7.5 — On-Device Offline Neural Network (`8.38M` PLE TinyLM), Hybrid `Claude Fable 5.2` Pack & AI Studio
 
-Curator OS v7.5 introduces **Amigo de Sofá (Couch Friend)** — a 100% offline, two-tier AI companion and discovery studio engineered specifically for the single-core `HiChip HC16xx MIPS32r2` (`589.82 BogoMIPS`, `169 MB` RAM) handheld with zero internet dependency:
+Curator OS v7.5 introduces **Copiloto (Co-Pilot)** — a 100% offline, two-tier AI companion and discovery studio engineered specifically for the single-core `HiChip HC16xx MIPS32r2` (`589.82 BogoMIPS`, `169 MB` RAM) handheld with zero internet dependency:
 
 ### 1. Two-Tier Offline AI Architecture (`tools/curator_couch_llm.h` + `tools/esp32_ai_llm.h`)
 - **Tier 1 — Curated `Claude Fable 5.2` Binary Pack (`curator_fable_pack.bin`, `3.40 MiB`, `FBL1` format):**
@@ -28,19 +28,19 @@ Curator OS v7.5 introduces **Amigo de Sofá (Couch Friend)** — a 100% offline,
 
 ### 2. Live In-Game Speech Bubble & Background Next-Game Precomputation (`tools/curator_ra_proxy.c`)
 - Hooks into live RetroAchievements `RichPresencePatch` memory reads (`2,508` games) at `1 Hz` to react organically to game start, zone changes, last-life panic, boss fights, and achievement unlocks inside a crisp 3-line RGB565 bottom speech bubble (configurable in Settings: `Off / Subtle / Companion`).
-- At frame `600` (~10s into a play session), silently pre-computes a personalized `<NEXT>` recommendation on the background thread and writes `/mnt/sdcard/frogui/curator/couch_next_rec.tsv` so the **Start Screen (Home) `AMIGO DE SOFÁ (IA)` card** opens in `< 1 ms` with zero menu lag.
+- At frame `600` (~10s into a play session), silently pre-computes a personalized `<NEXT>` recommendation on the background thread and writes `/mnt/sdcard/frogui/curator/couch_next_rec.tsv` so the **Start Screen (Home) `COPILOTO` card** opens in `< 1 ms` with zero menu lag.
 
 ### 3. Estúdio IA Offline — 4-Tab Vector & Neural Discovery Studio (`curator-os/curator_v8_oracle.h`, `v8_vectors.bin` `789 KiB`)
 - **Tab 1 — Humor & Estilo (Mood & Style):** `21` interactive clickable + controller chips (`Triste / Alegre / Sombrio / De Boa / Frenético / Brasil` + `8` core gameplay styles + `7` vibes) over strict field-separated 24-bit bitmasks (`< 1 ms` scan across all `6,120` games).
 - **Tab 2 — Misturar Cartuchos (Game Mashup):** Combines any Game A + Game B using `128`-dim functional + knowledge-graph (`14,339` edges) vectors with a cross-style hybrid bonus (e.g., *Super Hang-On* + *Streets of Rage 2* → ***Road Rash / Road Rash II***; *Super Mario World* + *Top Gear* → ***Super Mario Kart***).
 - **Tab 3 — Trocar Console (Console Swap):** Surfaces spiritual cousins on different consoles in `< 1.5 ms`.
-- **Tab 4 — Amigo IA:** Live hybrid **Claude Fable 5.2 + TinyLM 8.38M** card cycling `Abertura de sofá`, `Papo de locadora` (distinct dossier trivia), `Última vida`, and `Clima de fase`, showing exact engine & live latency badge (`Claude Fable 5.2 · Offline` vs `TinyLM 8.38M · Xs ao vivo`).
+- **Tab 4 — Copiloto:** Live hybrid **Claude Fable 5.2 + TinyLM 8.38M** card cycling `Abertura`, `Curiosidade` (distinct dossier trivia), `Última vida`, and `Na fase`, showing exact engine & live latency badge (`Claude Fable 5.2 · Offline` vs `TinyLM 8.38M · Xs ao vivo`).
 
 | Physical R36HD Live Hardware (`TinyLM 8.38M` Running on MIPS32r2) | Live SNES In-Game Speech Bubble (`Claude Fable 5.2` Hybrid) |
 |---|---|
 | ![Physical R36HD TinyLM 8.38M Live](docs/screenshots/v75/01_r36hd_hardware_tinylm_live.png) | ![SNES In-Game Fable 5.2 Bubble](docs/screenshots/v75/02_snes_ingame_fable52_bubble.png) |
 
-| Home — `Estúdio IA` Portal & Precomputed `AMIGO DE SOFÁ` Card | Estúdio IA — Combinatorial Mood & Style (`21` Chips) |
+| Home — `Estúdio IA` Portal & Precomputed `COPILOTO` Card | Estúdio IA — Combinatorial Mood & Style (`21` Chips) |
 |---|---|
 | ![Home AI Card](docs/screenshots/v75/03_home_ai_studio_card.png) | ![Mood and Style](docs/screenshots/v75/04_ai_studio_mood_style.png) |
 
@@ -206,7 +206,7 @@ Every screenshot below was captured directly from the compiled C99 frontend (`64
 | **Accessibility & Themes** | **Implemented** | Night, Warm Day Parchment, High Contrast (`#000000`), Large Text, Reduce Motion, Static Backgrounds, UI Sounds mute |
 | **On-Device Offline Neural Network (`8.38M` PLE TinyLM)** | **Implemented** | 4-bit quantized C99 Gemma-PLE transformer (`4.53 MiB` mmap + `1.72 MiB` RAM), async background `pthread`, verified live on physical R36HD MIPS32r2 (`27.1–27.8s` live generation, zero UI freeze) |
 | **Hybrid `Claude Fable 5.2` Reaction Pack (`FBL1`)** | **Implemented** | `32,419` curated zero-template PT-BR/EN reactions (`3.40 MiB` mmap, `0 KB` heap RAM, `< 0.05 ms` lookup) with automatic fallback to `8.38M` TinyLM |
-| **Estúdio IA Offline (`v8_vectors.bin`)** | **Implemented** | 4-tab studio (`Humor & Estilo` 21 chips, `Misturar` 128-dim graph+functional mashup, `Trocar Console`, `Amigo IA`) + Home precomputed next-game card |
+| **Estúdio IA Offline (`v8_vectors.bin`)** | **Implemented** | 4-tab studio (`Humor & Estilo` 21 chips, `Misturar` 128-dim graph+functional mashup, `Trocar Console`, `Copiloto`) + Home precomputed next-game card |
 | **Direct USB-C Live Mirror (`curator_mac_usb.ko`)** | **Implemented** | Raw CDC-NCM USB-C live 640×480 screen mirroring (up to `25.7 FPS`), remote controller injection, and shell diagnostics verified on physical R36HD hardware |
 
 ---
