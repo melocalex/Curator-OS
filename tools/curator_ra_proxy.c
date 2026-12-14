@@ -226,7 +226,7 @@ typedef size_t (*f_mem_size)(unsigned);
 #define TOAST_QUEUE_MAX 16
 typedef struct {
     char header[48];
-    char title[128];
+    char title[192];
     int  frames_left;
     int  frames_total;
     int  is_unlock; /* 2=Couch Friend AI bubble, 1=gold trophy unlock, 0=teal info/progress */
@@ -929,9 +929,34 @@ static void ov_put_px(uint8_t *buf, unsigned w, unsigned h, size_t pitch, int fm
 }
 
 static void ov_fill_rect(uint8_t *buf, unsigned w, unsigned h, size_t pitch, int fmt, int x0, int y0, int rw, int rh, uint16_t c, uint8_t alpha) {
-    for (int dy = 0; dy < rh; dy++)
-        for (int dx = 0; dx < rw; dx++)
-            ov_put_px(buf, w, h, pitch, fmt, x0 + dx, y0 + dy, c, alpha);
+    int x1 = x0 + rw, y1 = y0 + rh;
+    if (x0 < 0) x0 = 0;
+    if (y0 < 0) y0 = 0;
+    if (x1 > (int)w) x1 = (int)w;
+    if (y1 > (int)h) y1 = (int)h;
+    if (x0 >= x1 || y0 >= y1) return;
+    if (alpha >= 250) {
+        if (fmt == RETRO_PIXEL_FORMAT_RGB565) {
+            for (int y = y0; y < y1; y++) {
+                uint16_t *row = (uint16_t *)(buf + (size_t)y * pitch);
+                for (int x = x0; x < x1; x++) row[x] = c;
+            }
+            return;
+        } else if (fmt == RETRO_PIXEL_FORMAT_XRGB8888) {
+            uint32_t fr = ((c >> 11) & 31u) * 255u / 31u;
+            uint32_t fg = ((c >> 5) & 63u) * 255u / 63u;
+            uint32_t fb = (c & 31u) * 255u / 31u;
+            uint32_t px = (fr << 16) | (fg << 8) | fb;
+            for (int y = y0; y < y1; y++) {
+                uint32_t *row = (uint32_t *)(buf + (size_t)y * pitch);
+                for (int x = x0; x < x1; x++) row[x] = px;
+            }
+            return;
+        }
+    }
+    for (int y = y0; y < y1; y++)
+        for (int x = x0; x < x1; x++)
+            ov_put_px(buf, w, h, pitch, fmt, x, y, c, alpha);
 }
 
 static void ov_draw_text(uint8_t *buf, unsigned w, unsigned h, size_t pitch, int fmt, int x, int y, int max_x, const char *s, uint16_t c) {
@@ -950,23 +975,23 @@ static void ov_draw_text(uint8_t *buf, unsigned w, unsigned h, size_t pitch, int
     }
 }
 
-/* Word-wrap ASCII text into up to 3 crisp lines (word-boundary ellipsis if overflowing) */
-static void ov_wrap_3lines(const char *src, int max_chars,
-                           char *l1, size_t c1, char *l2, size_t c2, char *l3, size_t c3) {
-    l1[0] = '\0'; l2[0] = '\0'; l3[0] = '\0';
-    if (!src || max_chars < 8) return;
-    char *outs[3] = { l1, l2, l3 };
-    size_t caps[3] = { c1, c2, c3 };
+/* Word-wrap ASCII text into up to max_lines (up to 5) crisp lines (word-boundary ellipsis only if overflowing) */
+static int ov_wrap_lines(const char *src, int max_chars, int max_lines, char out_lines[5][80]) {
+    for (int i = 0; i < 5; i++) out_lines[i][0] = '\0';
+    if (!src || max_chars < 8 || max_lines < 1) return 0;
+    if (max_lines > 5) max_lines = 5;
     const char *p = src;
-    for (int li = 0; li < 3 && *p; li++) {
+    int used = 0;
+    for (int li = 0; li < max_lines && *p; li++) {
         while (*p == ' ') p++;
         if (!*p) break;
+        used = li + 1;
         size_t rem = strlen(p);
         if ((int)rem <= max_chars) {
-            snprintf(outs[li], caps[li], "%s", p);
+            snprintf(out_lines[li], 80, "%s", p);
             break;
         }
-        if (li == 2) {
+        if (li == max_lines - 1) {
             /* Last line: trim cleanly at word boundary and append "..." */
             int lim = max_chars - 3;
             if (lim < 4) lim = 4;
@@ -975,20 +1000,21 @@ static void ov_wrap_3lines(const char *src, int max_chars,
             if (p[brk] != ' ') brk = lim;
             while (brk > 0 && p[brk - 1] == ' ') brk--;
             size_t n = (size_t)brk;
-            if (n + 4 >= caps[li]) n = caps[li] - 4;
-            memcpy(outs[li], p, n);
-            memcpy(outs[li] + n, "...", 4);
+            if (n + 4 >= 80) n = 76;
+            memcpy(out_lines[li], p, n);
+            memcpy(out_lines[li] + n, "...", 4);
             break;
         }
         int brk = max_chars;
         while (brk > max_chars / 2 && p[brk] != ' ') brk--;
         if (p[brk] != ' ') brk = max_chars;
         size_t n = (size_t)brk;
-        if (n >= caps[li]) n = caps[li] - 1;
-        memcpy(outs[li], p, n);
-        outs[li][n] = '\0';
+        if (n >= 79) n = 79;
+        memcpy(out_lines[li], p, n);
+        out_lines[li][n] = '\0';
         p += brk;
     }
+    return used;
 }
 
 static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t pitch, int fmt) {
@@ -1013,25 +1039,30 @@ static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t 
     int is_couch = (cur.is_unlock == 2);
 
     /* Compact banner scaled safely for 160x144 (GB/GG), 240x160 (GBA), 256x224 (NES/SNES), 320x224 (MD) */
-    int bw = (int)w - 8;
+    int bw = (int)w - (w <= 180 ? 4 : 8);
     int max_bw = is_couch ? 248 : 224;
     if (bw > max_bw) bw = max_bw;
     if (bw < 132) bw = (int)w - 4;
 
-    int tx_rel = 21;
-    int max_chars = (bw - tx_rel - 4) / 6;
-    char l1[80], l2[80], l3[80];
-    l1[0] = l2[0] = l3[0] = '\0';
-    if (is_couch) ov_wrap_3lines(cur.title, max_chars, l1, sizeof(l1), l2, sizeof(l2), l3, sizeof(l3));
+    /* For Copiloto bubbles, place icon in the header row so body text spans full card width (zero "..." on GB!) */
+    int body_x_rel = is_couch ? 6 : 21;
+    int max_chars = (bw - body_x_rel - 4) / 6;
+    char lines[5][80];
+    int nlines = 1;
+    if (is_couch) {
+        int max_l = (h >= 140) ? 5 : 4;
+        nlines = ov_wrap_lines(cur.title, max_chars, max_l, lines);
+        if (nlines < 1) nlines = 1;
+    }
 
-    int bh = is_couch ? (l3[0] ? 42 : 33) : 24;
+    int bh = is_couch ? (16 + nlines * 9 + 3) : 24;
     int bx = ((int)w - bw) / 2;
-    int by = is_couch ? ((int)h - bh - 4) : 4;
+    int by = is_couch ? ((int)h - bh - 3) : 4;
 
     /* Smooth 12-frame slide-in / slide-out animation (bottom-up for Couch Friend, top-down for RA!) */
     if (is_couch) {
-        if (elapsed < 12) by = (int)h - ((bh + 4) * elapsed) / 12;
-        else if (cur.frames_left < 12) by = (int)h - ((bh + 4) * cur.frames_left) / 12;
+        if (elapsed < 12) by = (int)h - ((bh + 3) * elapsed) / 12;
+        else if (cur.frames_left < 12) by = (int)h - ((bh + 3) * cur.frames_left) / 12;
     } else {
         if (elapsed < 12) by = -bh + ((bh + 4) * elapsed) / 12;
         else if (cur.frames_left < 12) by = -bh + ((bh + 4) * cur.frames_left) / 12;
@@ -1044,16 +1075,17 @@ static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t 
     uint16_t sub_c = is_couch ? 0xFE8Au /* Warm amber label */
                    : cur.is_unlock ? 0xFE64u : 0x9EFBu;
 
-    /* Semi-transparent dark card + crisp accent border + left accent bar */
-    ov_fill_rect(buf, w, h, pitch, fmt, bx, by, bw, bh, bg_c, 228);
+    /* Crisp opaque dark card (zero per-pixel alpha math on MIPS 74Kc!) + accent border + left accent bar */
+    ov_fill_rect(buf, w, h, pitch, fmt, bx, by, bw, bh, bg_c, 255);
     ov_fill_rect(buf, w, h, pitch, fmt, bx, by, bw, 1, acc_c, 255);
     ov_fill_rect(buf, w, h, pitch, fmt, bx, by + bh - 1, bw, 1, acc_c, 255);
     ov_fill_rect(buf, w, h, pitch, fmt, bx, by, 3, bh, acc_c, 255);
     ov_fill_rect(buf, w, h, pitch, fmt, bx + bw - 1, by, 1, bh, acc_c, 255);
 
-    /* Icon on left (Speech Bubble for Couch Friend, Golden Trophy for RA!) */
+    /* Icon on left (Header row for Couch Friend so body gets full width; vertically centered Trophy for RA!) */
     const uint16_t *icon = is_couch ? SPEECH_ICON : TROPHY_ICON;
-    int ix = bx + 6, iy = by + (bh - 10) / 2;
+    int ix = bx + 6;
+    int iy = is_couch ? (by + 3) : (by + (bh - 10) / 2);
     for (int r = 0; r < 10; r++) {
         uint16_t row = icon[r];
         for (int c = 0; c < 12; c++) {
@@ -1061,15 +1093,16 @@ static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t 
         }
     }
 
-    int tx = bx + tx_rel;
+    int hdr_x = bx + 21;
+    int body_x = bx + body_x_rel;
     int max_x = bx + bw - 4;
-    ov_draw_text(buf, w, h, pitch, fmt, tx, by + 4, max_x, cur.header, sub_c);
+    ov_draw_text(buf, w, h, pitch, fmt, hdr_x, by + 4, max_x, cur.header, sub_c);
     if (is_couch) {
-        ov_draw_text(buf, w, h, pitch, fmt, tx, by + 13, max_x, l1, txt_c);
-        if (l2[0]) ov_draw_text(buf, w, h, pitch, fmt, tx, by + 22, max_x, l2, txt_c);
-        if (l3[0]) ov_draw_text(buf, w, h, pitch, fmt, tx, by + 31, max_x, l3, txt_c);
+        for (int li = 0; li < nlines; li++) {
+            if (lines[li][0]) ov_draw_text(buf, w, h, pitch, fmt, body_x, by + 15 + li * 9, max_x, lines[li], txt_c);
+        }
     } else {
-        ov_draw_text(buf, w, h, pitch, fmt, tx, by + 13, max_x, cur.title, txt_c);
+        ov_draw_text(buf, w, h, pitch, fmt, body_x, by + 13, max_x, cur.title, txt_c);
     }
 }
 
@@ -1102,16 +1135,27 @@ static void proxy_vid_cb(const void *data, unsigned width, unsigned height, size
         g_px.fe_vid(data, width, height, pitch);
         return;
     }
-    size_t need = (size_t)height * pitch;
+    size_t bpp = (g_px.pixel_format == RETRO_PIXEL_FORMAT_XRGB8888) ? 4u : 2u;
+    size_t row_bytes = (size_t)width * bpp;
+    if (row_bytes > pitch) row_bytes = pitch;
+    size_t need = (size_t)height * row_bytes;
     if (need > g_px.ov_cap) {
         uint8_t *nb = (uint8_t *)realloc(g_px.ov_buf, need);
         if (!nb) { g_px.fe_vid(data, width, height, pitch); return; }
         g_px.ov_buf = nb;
         g_px.ov_cap = need;
     }
-    memcpy(g_px.ov_buf, data, need);
-    ov_render_active_toast(g_px.ov_buf, width, height, pitch, g_px.pixel_format);
-    g_px.fe_vid(g_px.ov_buf, width, height, pitch);
+    if (row_bytes == pitch) {
+        memcpy(g_px.ov_buf, data, need);
+    } else {
+        const uint8_t *src = (const uint8_t *)data;
+        uint8_t *dst = g_px.ov_buf;
+        for (unsigned y = 0; y < height; y++) {
+            memcpy(dst + (size_t)y * row_bytes, src + (size_t)y * pitch, row_bytes);
+        }
+    }
+    ov_render_active_toast(g_px.ov_buf, width, height, row_bytes, g_px.pixel_format);
+    g_px.fe_vid(g_px.ov_buf, width, height, row_bytes);
 }
 
 static void proxy_aud_cb(int16_t l, int16_t r) { if (g_px.fe_aud) g_px.fe_aud(l, r); }
