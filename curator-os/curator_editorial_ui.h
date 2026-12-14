@@ -365,7 +365,8 @@ static void journal_rebuild_played_list(void) {
 
 static void open_journal_passport_modal(int tab) {
     user_passport_reconcile(1);
-    prog_recompute(0);
+    rec_profile();
+    prog_recompute(1);
     journal_rebuild_played_list();
     g_journal_tab = (tab >= 0 && tab <= 3) ? tab : 0;
     g_passport_scroll = 0;
@@ -582,6 +583,10 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
                  ? "Capas: %d/%d · Clássicos: %d · Finalizados: %d · Prateleira: %d · Notas: %d"
                  : "Covers: %d/%d · Classics: %d · Finished: %d · Shelf: %d · Notes: %d",
                  covers, n, classics, finished, shelf, noted);
+        if (rec_played > 0) {
+            snprintf(sub2, sizeof(sub2), pt ? "%d jogos em %d consoles · %d finalizados · %d notas" :
+                     "%d games on %d consoles · %d finished · %d notes", rec_played, rec_platforms, finished, noted);
+        }
         draw_role_text(g_fb, mx + 20, cy + 62, mw - 40, sub2, P->text2, TYPE_META);
 
         /* Weekly Recap (Honest clock check: zero fabricated dates when !curator_clock_is_valid()) */
@@ -679,6 +684,7 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
         PassportSummary ps;
         user_passport_summary(&ps);
         int clip_y0 = body_y, clip_y1 = body_y + body_h;
+        draw_set_clip_y(clip_y0, clip_y1);
         int cy = clip_y0 + 4 - g_passport_scroll;
         int start_y = cy;
 
@@ -703,14 +709,14 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
         int cw2 = (mw - 56) / 2;
         for (int k = 0; k < ccnt; k++) {
             int r = k / 2, c = k % 2;
-            int bx = mx + 20 + c * (cw2 + 8), by = cy + r * 30;
-            if (by + 26 > clip_y0 && by < clip_y1) {
+            int bx = mx + 20 + c * (cw2 + 8), by = cy + r * 43;
+            if (by + 39 > clip_y0 && by < clip_y1) {
                 char sid[48];
                 snprintf(sid, sizeof(sid), "con_%s", g_platforms[cpidx[k]].id);
                 uint32_t ep = 0;
                 int got = user_passport_has_stamp(sid, &ep);
-                fill_rounded(g_fb, bx, by, cw2, 26, 6, got ? P->positive_bg : P->canvas, 255);
-                stroke_rounded(g_fb, bx, by, cw2, 26, 6, 1, got ? P->positive : P->separator);
+                fill_rounded(g_fb, bx, by, cw2, 39, 3, got ? P->positive_bg : P->canvas, 255);
+                stroke_rounded(g_fb, bx, by, cw2, 39, 3, 1, got ? P->positive : P->separator);
                 const char *st = got ? T(STR_STAMP_EARNED) : T(STR_STAMP_LOCKED);
                 char dt[24];
                 if (got && ep >= 1704067200u && curator_clock_is_valid(NULL)) {
@@ -720,13 +726,15 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
                         st = dt;
                     }
                 }
-                int sw = typo_measure(TYPE_BADGE, st);
-                draw_role_text(g_fb, bx + 8, by + 5, cw2 - sw - 18, db_platform_name(g_platforms[cpidx[k]].id),
+                const char *id = g_platforms[cpidx[k]].id;
+                draw_console_controller(g_fb, P, id, bx + 4, by + 3, 44, 32);
+                fill_rect(g_fb, bx + 50, by + 6, 2, 27, got ? P->positive : P->separator);
+                draw_role_text(g_fb, bx + 60, by + 2, cw2 - 68, db_platform_name(id),
                                got ? P->text : P->text2, TYPE_BADGE);
-                draw_role_text(g_fb, bx + cw2 - sw - 8, by + 5, sw + 4, st, got ? P->positive : P->disabled, TYPE_BADGE);
+                draw_role_text(g_fb, bx + 60, by + 19, cw2 - 68, st, got ? P->positive : P->text2, TYPE_BADGE);
             }
         }
-        cy += ((ccnt + 1) / 2) * 30 + 10;
+        cy += ((ccnt + 1) / 2) * 43 + 10;
 
         /* Section 2: Era Stamps (80s / 90s / 00s) */
         char shdr2[80];
@@ -818,13 +826,15 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
         int total_h = cy - start_y;
         g_passport_max_px = (total_h > body_h) ? (total_h - body_h) : 0;
         if (g_passport_scroll > g_passport_max_px) g_passport_scroll = g_passport_max_px;
+        draw_reset_clip_y();
         draw_scrollbar(g_fb, P, mx + mw - 14, clip_y0, body_h, g_passport_scroll, total_h, body_h);
     } else {
         /* TAB 3: v7.1 Offline Curatorial Missions (Top) + 24 Handcrafted Museum Milestones (Bottom) */
         int my0 = body_y + 2;
         char mhdr[80];
-        snprintf(mhdr, sizeof(mhdr), pt ? "Missões Curatoriais Ativas (%d concluídas · SEL Trocar)"
-                                        : "Active Curatorial Missions (%d completed · SEL Reroll)",
+        int weekly = g_prog.mission_week && curator_clock_is_valid(NULL);
+        snprintf(mhdr, sizeof(mhdr), pt ? "%s · %d concluídas" : "%s · %d completed",
+                 weekly ? (pt ? "Missões da semana" : "Weekly missions") : (pt ? "Missões" : "Missions"),
                  g_prog.missions_completed);
         draw_role_text(g_fb, mx + 20, my0, mw - 40, mhdr, P->focus, TYPE_BADGE);
         my0 += 18;
@@ -845,10 +855,7 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
             const char *msub = pt ? m->sub_pt   : m->sub_en;
             draw_role_text(g_fb, mx + 32, ry + 3, mw - 122, mttl, P->text, TYPE_META);
             draw_role_text(g_fb, mx + 32, ry + 21, mw - 122, msub, P->text2, TYPE_BADGE);
-            const char *go_lbl = pt ? "A Ir >" : "A Go >";
-            int gw = typo_measure(TYPE_BADGE, go_lbl) + 12;
-            fill_rounded(g_fb, mx + mw - 28 - gw, ry + 10, gw, 18, 5, foc ? P->accent : P->raised, 255);
-            draw_role_text(g_fb, mx + mw - 22 - gw, ry + 12, gw - 8, go_lbl, foc ? P->on_accent : P->accent, TYPE_BADGE);
+            if (foc) draw_action_hint(g_fb, P, mx + mw - 83, ry + 9, glyph_confirm(), pt ? "Ir" : "Go");
             hit_add(mx + 20, ry, mw - 40, 38, HIT_PROG_MISSION, k, 0);
         }
 
@@ -887,15 +894,13 @@ static void render_journal_passport_modal(const CuratorPalette *P) {
         draw_scrollbar(g_fb, P, mx + mw - 14, clip_y0, clip_h, g_prog_ms_scroll, total_h, clip_h);
     }
 
-    const char *hint = (g_journal_tab == 1)
-        ? (pt ? "L1/R1 Abas · A Detalhes · Y Editar Nota · B Fechar" : "L1/R1 Tabs · A Details · Y Edit Note · B Close")
-        : (g_journal_tab == 2)
-        ? (pt ? "L1/R1 Abas · ↑/↓ Rolar · B Fechar" : "L1/R1 Tabs · ↑/↓ Scroll · B Close")
-        : (g_journal_tab == 3)
-        ? (pt ? "L1/R1 Abas · A Abrir Missão · SEL Novas Missões · ↑/↓ Rolar · B Fechar"
-              : "L1/R1 Tabs · A Start Mission · SEL Reroll · ↑/↓ Scroll · B Close")
-        : (pt ? "L1/R1 Abas · A / B Fechar" : "L1/R1 Tabs · A / B Close");
-    draw_role_text(g_fb, mx + 20, my + mh - 26, mw - 40, hint, P->text2, TYPE_BADGE);
+    int fy = my + mh - 27;
+    int fx = draw_action_hint(g_fb, P, mx + 20, fy, "L/R", pt ? "Abas" : "Tabs");
+    if (g_journal_tab == 1 || g_journal_tab == 3)
+        fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Abrir" : "Open");
+    if (g_journal_tab == 1) fx = draw_action_hint(g_fb, P, fx, fy, "Y", pt ? "Nota" : "Note");
+    if (g_journal_tab == 3) fx = draw_action_hint(g_fb, P, fx, fy, "SEL", pt ? "Trocar" : "Reroll");
+    draw_action_hint(g_fb, P, fx, fy, glyph_back(), pt ? "Fechar" : "Close");
 }
 
 /* ============================================================================

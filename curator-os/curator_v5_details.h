@@ -170,7 +170,7 @@ static void render_details(const CuratorPalette *P) {
         draw_role_text(g_fb, tx0, hero_y + 4, C_W - tx0 - 126, gm_title(gi), P->text, TYPE_ACTION);
         draw_role_text(g_fb, tx0, hero_y + 24, C_W - tx0 - 126, sub, P->text2, TYPE_BADGE);
         if (avail) {
-            const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+            const char *act = (g_prefs.emu_autosave && g_det_save_info.has_autosave) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
             draw_primary_btn_ex(g_fb, P, C_W - 114, hero_y + 8, 98, 30, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
             hit_add(C_W - 114, hero_y + 8, 98, 30, HIT_DET_PLAY, 0, 0);
         }
@@ -197,7 +197,7 @@ static void render_details(const CuratorPalette *P) {
             }
             int btn_y = hero_y + hero_h - 42;
             if (avail) {
-                const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                const char *act = (g_prefs.emu_autosave && g_det_save_info.has_autosave) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
                 int pw = typo_measure(TYPE_ACTION, act) + 44;
                 if (pw < 176) pw = 176; if (pw > 236) pw = 236;
                 draw_primary_btn_ex(g_fb, P, rx, btn_y, pw, 34, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 1);
@@ -222,7 +222,7 @@ static void render_details(const CuratorPalette *P) {
             draw_role_text(g_fb, rx, hero_y + 14 + th, rw, sub, P->text2, TYPE_META);
             int btn_y = hero_y + hero_h - 42;
             if (avail) {
-                const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                const char *act = (g_prefs.emu_autosave && g_det_save_info.has_autosave) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
                 int pw = typo_measure(TYPE_ACTION, act) + 44;
                 if (pw < 176) pw = 176; if (pw > rw - 134) pw = rw - 134;
                 draw_primary_btn_ex(g_fb, P, rx, btn_y, pw, 34, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
@@ -247,7 +247,7 @@ static void render_details(const CuratorPalette *P) {
             draw_role_text(g_fb, rx, hero_y + 13 + th, rw, sub, P->text2, TYPE_META);
             int btn_y = hero_y + hero_h - 40;
             if (avail) {
-                const char *act = gm_has_savestate(gi) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
+                const char *act = (g_prefs.emu_autosave && g_det_save_info.has_autosave) ? T(STR_CONTINUE_PLAYING) : T(STR_PLAY);
                 draw_primary_btn_ex(g_fb, P, rx, btn_y, 176, 32, act, btn_foc && g_st.sel == 0, TYPE_ACTION, 0);
                 hit_add(rx, btn_y, 176, 32, HIT_DET_PLAY, 0, 0);
                 const char *fav_s = fav ? (g_prefs.language == LANG_PT ? "Favorito" : "Favorited")
