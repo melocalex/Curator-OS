@@ -1542,6 +1542,7 @@ static const char *const KBD_ROWS[4] = {
     "ABCDEFGHIJ", "KLMNOPQRST", "UVWXYZ0123", "456789 _<>"
 };
 
+#include "ui_cultures.h"
 #include "curator_editorial_ui.h"
 #include "ui_session.h"
 #include "ui_locadora.h"
@@ -2367,7 +2368,7 @@ static void act_activate_home_item(int ri, int col) {
         else if (col == 6) act_open_voices(0);
         else if (col == 7) act_open_entities(0);
         else if (col == 8) act_open_radar(0);
-        else if (col == 9) act_open_brazil_shelf(0);
+        else if (col == 9) act_open_cultures_world(0);
         else               open_what_to_play_modal(col);
     } else if (row->kind == HROW_SERIES_SHELF && col >= 0 && col < row->count) {
         act_open_series(row->items[col]);
@@ -2492,7 +2493,7 @@ static void open_archive_wing(int wing) {
     switch (wing) {
         case 0: case 1: act_open_entities(wing); break;
         case 2: act_open_voices(0); break;
-        case 3: act_open_brazil_shelf(0); break;
+        case 3: act_open_cultures_world(0); break;
         case 4: open_sound_museum(1); break;
         case 5: locadora_open(0); break;
     }
@@ -3660,7 +3661,7 @@ static void handle_input(void) {
     } else if (g_st.screen == SCR_RADAR) {
         handle_radar_input();
     } else if (g_st.screen == SCR_BRAZIL_SHELF) {
-        handle_brazil_shelf_input();
+        handle_cultures_input();
     } else if (g_st.screen == SCR_FM_SESSION) {
         handle_fm_session_input();
     } else if (g_st.screen == SCR_LOCADORA) {
@@ -4255,7 +4256,7 @@ void retro_run(void) {
             case SCR_ENTITIES:      render_entities(P); break;
             case SCR_ENTITY_DETAIL: render_entity_detail(P); break;
             case SCR_RADAR:         render_radar(P); break;
-            case SCR_BRAZIL_SHELF:  render_brazil_shelf(P); break;
+            case SCR_BRAZIL_SHELF:  render_cultures_atlas(P); break;
             case SCR_FM_SESSION:    render_fm_session(P); break;
             case SCR_LOCADORA:      render_locadora(P); break;
         }
@@ -4698,7 +4699,7 @@ int curator_handle_click(int x, int y) {
             case HIT_MUSEUM_RADAR:
                 act_open_radar(0); return 1;
             case HIT_MUSEUM_BRAZIL:
-                act_open_brazil_shelf(0); return 1;
+                act_open_cultures_world(0); return 1;
             case HIT_VAULT_MUSEUM: vault_open_museum(); return 1;
             case HIT_V6_RADAR_ITEM:
                 vault_focus(h->b, h->a);
@@ -4710,10 +4711,15 @@ int curator_handle_click(int x, int y) {
                 if (h->a >= 0 && h->a < gm_count()) act_open_details_tab(h->a, 0);
                 return 1;
             case HIT_V6_BR_TAB:
-                g_st.sub_tab = h->a % 3; g_st.sel = 0; g_st.scroll = 0; g_st.focus_zone = 1;
+                if (h->a == 200) {
+                    g_cult_deep = 1; g_cult_scroll = 0;
+                    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
+                }
+                g_cult_world = h->a % CULT_WORLD_COUNT; g_cult_sel = 0; g_cult_deep = 0; g_cult_scroll = 0;
+                g_cult_resolved_world = -1;
                 curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_V6_BR_ITEM:
-                g_st.focus_zone = 1; g_st.sel = h->a;
+                g_cult_sel = h->a;
                 curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_V6_BR_PLAY:
                 if (h->a >= 0 && h->a < gm_count()) attempt_launch_game(h->a);
@@ -5009,7 +5015,7 @@ int curator_qa_v6_cat_count(int cat)       { return v6_disc_cat_count(cat); }
 int curator_qa_v6_brazil_count(void)       { return v6_disc_brazil_count(); }
 int curator_qa_v6_adj_count(int gi)        { return v6_disc_adj_count(gi); }
 void curator_qa_open_radar(int tab)        { g_stats_modal_open = g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; vault_session = 0x5A5A1233u; act_open_radar(tab); }
-void curator_qa_open_brazil(int tab)       { g_stats_modal_open = g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_brazil_shelf(tab); }
+void curator_qa_open_brazil(int tab)       { g_stats_modal_open = g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_cultures_world(tab); }
 void curator_qa_open_mystery(void)         { g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; open_mystery_modal(); }
 void curator_qa_mystery_next(void)         { g_redraw_frames = REDRAW_SETTLE_FRAMES; mystery_pick_next(); }
 void curator_qa_mystery_reveal(void)       { g_redraw_frames = REDRAW_SETTLE_FRAMES; g_mystery_revealed = 1; }

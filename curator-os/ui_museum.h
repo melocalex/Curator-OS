@@ -429,8 +429,8 @@ static void render_museum(const CuratorPalette *P) {
         /* Living Museum Wing Portals Strip (y = 82..106): Immediate sense of place across all wings! */
         {
             int wy = body_y - 2, wx = 16;
-            const char *names_pt[] = { "Criadores", "Estúdios", "Vozes", "Brasil", "Som", "Locadora" };
-            const char *names_en[] = { "Creators", "Studios", "Voices", "Brazil", "Sound", "Rental" };
+            const char *names_pt[] = { "Criadores", "Estúdios", "Vozes", "Culturas", "Som", "Locadora" };
+            const char *names_en[] = { "Creators", "Studios", "Voices", "Cultures", "Sound", "Rental" };
             int gap_w = 5;
             int pw = (C_W - 32 - gap_w * 5) / 6;
             for (int w = 0; w < 6; w++) {
@@ -1073,7 +1073,7 @@ static void render_museum(const CuratorPalette *P) {
                 { "Criadores", "Creators", HIT_MUSEUM_ENTITIES, 0, P->warning },
                 { "Vozes",     "Voices",   HIT_MUSEUM_VOICES,   0, P->positive },
                 { "Cofre",     "Vault",    HIT_MUSEUM_RADAR,    0, P->accent },
-                { "Brasil",    "Brazil",   HIT_MUSEUM_BRAZIL,   0, P->positive },
+                { "Culturas",  "Cultures", HIT_MUSEUM_BRAZIL,   0, P->positive },
                 { "Y · Som",   "Y · Sound",HIT_MUSEUM_SOUND,    1, P->accent },
             };
             for (int w = 0; w < 5; w++) {
@@ -1335,8 +1335,10 @@ static void article_draw_photos(const CuratorPalette *P, const Cdb3ExhibitHdr *e
             } else {
                 fill_rounded(g_fb, 26, y + 6, 224, 126, 4, P->raised, 255);
             }
+            int is_cul = (strncmp(ed_name, "cul_", 4) == 0);
             draw_role_text(g_fb, 264, y + 10, 344,
-                           pt ? "ACERVO EDITORIAL · ERA DAS LOCADORAS" : "EDITORIAL ARCHIVE · RENTAL ERA",
+                           is_cul ? (pt ? "ACERVO EDITORIAL · CULTURAS & HISTÓRIA" : "EDITORIAL ARCHIVE · CULTURES & HISTORY")
+                                  : (pt ? "ACERVO EDITORIAL · ERA DAS LOCADORAS"   : "EDITORIAL ARCHIVE · RENTAL ERA"),
                            P->accent, TYPE_BADGE);
             draw_role_wrapped_clean(g_fb, 264, y + 34, 344, 4, ed_cap,
                                     P->text, TYPE_BODY, top, bottom);

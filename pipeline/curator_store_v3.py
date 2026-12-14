@@ -719,6 +719,9 @@ def main(argv: list[str] | None = None) -> None:
     if (DATA / "museum_locadora_articles.json").is_file():
         loc_articles = json.loads((DATA / "museum_locadora_articles.json").read_text("utf-8"))
         exhibits_db.extend(loc_articles)
+    if (DATA / "museum_cultural_articles.json").is_file():
+        cul_articles = json.loads((DATA / "museum_cultural_articles.json").read_text("utf-8"))
+        exhibits_db.extend(cul_articles)
     if len({ex["id"] for ex in exhibits_db}) != len(exhibits_db):
         raise ValueError("Duplicate museum exhibit ID")
     gal_manifest = json.loads((DATA / "gallery_manifest.json").read_text("utf-8")) if (DATA / "gallery_manifest.json").is_file() else {}
@@ -1183,7 +1186,7 @@ def main(argv: list[str] | None = None) -> None:
     exhibit_games_flat: list[int] = []
     exhibit_bodies: list[bytes] = []
     for ex in exhibits_db:
-        feature = ex["id"].startswith("ex_long_") or ex["id"].startswith("ex_loc_")
+        feature = ex["id"].startswith("ex_long_") or ex["id"].startswith("ex_loc_") or ex["id"].startswith("ex_cul_")
         eg_start = len(exhibit_games_flat)
         eg_seen = set()
         for ref in ex.get("games", []):

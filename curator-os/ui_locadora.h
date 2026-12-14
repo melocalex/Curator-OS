@@ -256,10 +256,100 @@ static void loc_draw_backdrop(const CuratorPalette *P) {
     }
 }
 
-/* Draw a physical 2.5D plastic rental clamshell case standing on the wooden shelf */
+/* Draw a physical 2.5D plastic rental clamshell case tightly matched to the cover's TRUE proportions! */
 static void loc_draw_case_3d(const CuratorPalette *P, int gi, int cx, int bottom_y,
-                             int w, int h, int spine_w, int spine_left, int is_hero, int flipped) {
+                             int max_w, int max_h, int spine_w, int spine_left, int is_hero, int flipped) {
     int pt = (g_prefs.language == LANG_PT);
+
+    /* Query actual cover image first so the 3D case wraps its EXACT real aspect ratio (ZERO black bars!) */
+    char cov_p[256] = {0};
+    const ResImgSlot *cov_slot = NULL;
+    gm_art_path(gi, RES_VAR_CARD, cov_p, sizeof(cov_p));
+    if (cov_p[0]) {
+        /* Sync-load hero + immediate neighbors so all visible 3D cases know exact art proportions */
+        (void)res_art_query(cov_p, RES_VAR_CARD, (is_hero || max_w >= 115) ? 1 : 0, &cov_slot);
+    }
+
+    /* Detect any baked letterbox/pillarbox black borders inside the loaded R565 card */
+    int crop_x0 = 0, crop_y0 = 0, crop_w = 0, crop_h = 0;
+    int nat_w = 116, nat_h = 160;
+    if (cov_slot && cov_slot->pixels && cov_slot->w > 8 && cov_slot->h > 8) {
+        int sw = (int)cov_slot->w, sh = (int)cov_slot->h;
+        int y0_b = 0, y1_b = sh - 1, x0_b = 0, x1_b = sw - 1;
+        while (y0_b < sh / 3) {
+            int lit = 0;
+            const uint16_t *row = cov_slot->pixels + y0_b * sw;
+            for (int x = 2; x < sw - 2; x += 4) {
+                uint16_t p = row[x];
+                if (((p >> 11) & 31) > 2 || ((p >> 5) & 63) > 4 || (p & 31) > 2) { lit = 1; break; }
+            }
+            if (lit) break;
+            y0_b++;
+        }
+        while (y1_b > (sh * 2) / 3) {
+            int lit = 0;
+            const uint16_t *row = cov_slot->pixels + y1_b * sw;
+            for (int x = 2; x < sw - 2; x += 4) {
+                uint16_t p = row[x];
+                if (((p >> 11) & 31) > 2 || ((p >> 5) & 63) > 4 || (p & 31) > 2) { lit = 1; break; }
+            }
+            if (lit) break;
+            y1_b--;
+        }
+        while (x0_b < sw / 3) {
+            int lit = 0;
+            for (int y = y0_b + 2; y < y1_b - 2; y += 4) {
+                uint16_t p = cov_slot->pixels[y * sw + x0_b];
+                if (((p >> 11) & 31) > 2 || ((p >> 5) & 63) > 4 || (p & 31) > 2) { lit = 1; break; }
+            }
+            if (lit) break;
+            x0_b++;
+        }
+        while (x1_b > (sw * 2) / 3) {
+            int lit = 0;
+            for (int y = y0_b + 2; y < y1_b - 2; y += 4) {
+                uint16_t p = cov_slot->pixels[y * sw + x1_b];
+                if (((p >> 11) & 31) > 2 || ((p >> 5) & 63) > 4 || (p & 31) > 2) { lit = 1; break; }
+            }
+            if (lit) break;
+            x1_b--;
+        }
+        crop_x0 = x0_b; crop_y0 = y0_b;
+        crop_w = x1_b - x0_b + 1;
+        crop_h = y1_b - y0_b + 1;
+        if (crop_w < 16 || crop_h < 16) {
+            crop_x0 = 0; crop_y0 = 0; crop_w = sw; crop_h = sh;
+        }
+        nat_w = crop_w;
+        nat_h = crop_h;
+    } else {
+        const char *pl = gm_plat_id(gi);
+        if (strcmp(pl, "snes") == 0) { nat_w = 148; nat_h = 104; }
+        else if (strcmp(pl, "gb") == 0 || strcmp(pl, "gba") == 0 || strcmp(pl, "ngpc") == 0) { nat_w = 124; nat_h = 124; }
+        else { nat_w = 114; nat_h = 158; }
+    }
+
+    /* Fit tightly inside (max_w - pad*2, max_h - pad*2) preserving exact native proportions */
+    int pad = is_hero ? 4 : 3;
+    int avail_w = max_w - pad * 2;
+    int avail_h = max_h - pad * 2;
+    int art_w = avail_w;
+    int art_h = (nat_h * avail_w) / nat_w;
+    if (art_h > avail_h) {
+        art_h = avail_h;
+        art_w = (nat_w * avail_h) / nat_h;
+    }
+    if (art_w < 54) art_w = 54;
+    if (art_h < 54) art_h = 54;
+
+    /* For flipped back cover, ensure enough vertical space for screenshot + yellow note */
+    if (is_hero && flipped && art_h < 136) {
+        art_h = 136;
+        if (art_w < 138) art_w = 138;
+    }
+
+    int w = art_w + pad * 2;
+    int h = art_h + pad * 2;
     int total_w = w + spine_w;
     int x0 = cx - total_w / 2;
     int y0 = bottom_y - h;
@@ -273,22 +363,19 @@ static void loc_draw_case_3d(const CuratorPalette *P, int gi, int cx, int bottom
     fill_rounded(g_fb, x0 - 4, bottom_y - 3, total_w + 14, 10, 4, RGB565(8, 5, 4), is_hero ? 195 : 145);
     fill_rounded(g_fb, x0 + 6, y0 + 6, total_w, h, 4, RGB565(8, 5, 4), is_hero ? 115 : 80);
 
-    /* 2. 3D Extruded Plastic Spine (slightly perspective-tapered top/bottom bevel!) */
+    /* 2. 3D Extruded Plastic Spine matching the exact box height */
     fill_rect(g_fb, spine_x, y0 + 2, spine_w, h - 4, sp_body);
     fill_rect(g_fb, spine_x + 1, y0 + 1, spine_w - 2, 2, sp_hi);
     fill_rect(g_fb, spine_x + (spine_left ? 1 : spine_w - 2), y0 + 2, 2, h - 4, sp_hi);
-    /* Signature rental color band on the spine */
-    fill_rect(g_fb, spine_x + 1, y0 + 14, spine_w - 2, 6, sp_stripe);
-    fill_rect(g_fb, spine_x + 1, bottom_y - 20, spine_w - 2, 4, RGB565(242, 212, 92));
-    /* Crisp hinge seam between spine and cover */
+    fill_rect(g_fb, spine_x + 1, y0 + 12, spine_w - 2, 6, sp_stripe);
+    fill_rect(g_fb, spine_x + 1, bottom_y - 18, spine_w - 2, 4, RGB565(242, 212, 92));
     int hinge_x = spine_left ? face_x : (face_x + w - 1);
     fill_rect(g_fb, hinge_x, y0, 2, h, RGB565(12, 12, 16));
 
-    /* 3. Plastic Clamshell Outer Frame */
+    /* 3. Tight Plastic Clamshell Outer Frame (zero wasted black margin!) */
     uint16_t shell_c = RGB565(24, 24, 30);
     fill_rounded(g_fb, face_x, y0, w, h, 4, shell_c, 255);
-    int pad = is_hero ? 5 : 4;
-    int art_x = face_x + pad, art_y = y0 + pad, art_w = w - pad * 2, art_h = h - pad * 2;
+    int art_x = face_x + pad, art_y = y0 + pad;
 
     if (is_hero && flipped) {
         /* BACK COVER VIEW: gameplay screenshot + technical specs + yellow sticky note! */
@@ -298,66 +385,74 @@ static void loc_draw_case_3d(const CuratorPalette *P, int gi, int cx, int bottom
         const ResImgSlot *slot = NULL;
         int shot_h = (art_h * 48) / 100;
         if (gp[0] && res_art_query(gp, RES_VAR_CARD, 1, &slot) == RES_ST_READY && slot) {
-            res_blit_contained(g_fb, P, slot, art_x + 4, art_y + 4, art_w - 8, shot_h, 0);
+            res_blit_contained(g_fb, P, slot, art_x + 3, art_y + 3, art_w - 6, shot_h, 0);
         } else {
-            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, art_x + 4, art_y + 4, art_w - 8, shot_h, 0);
+            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, art_x + 3, art_y + 3, art_w - 6, shot_h, 0);
         }
-        stroke_rounded(g_fb, art_x + 4, art_y + 4, art_w - 8, shot_h, 2, 1, RGB565(100, 120, 150));
+        stroke_rounded(g_fb, art_x + 3, art_y + 3, art_w - 6, shot_h, 2, 1, RGB565(100, 120, 150));
 
-        /* Spec line on back of rental box */
-        int sy = art_y + shot_h + 8;
+        int sy = art_y + shot_h + 6;
         char spec[64];
         int yr = gm_year(gi);
         snprintf(spec, sizeof(spec), "%s · %d", gm_plat_name(gi), yr > 0 ? yr : 1994);
-        draw_role_text(g_fb, art_x + 6, sy, art_w - 12, spec, RGB565(246, 206, 98), TYPE_BADGE);
+        draw_role_text(g_fb, art_x + 5, sy, art_w - 10, spec, RGB565(246, 206, 98), TYPE_BADGE);
         sy += 17;
 
-        /* Handwritten yellow rental sticky note on the back cover */
-        int ny = sy, nh = art_y + art_h - ny - 4;
-        if (nh >= 28) {
-            fill_rounded(g_fb, art_x + 5, ny, art_w - 10, nh, 3, RGB565(246, 224, 126), 255);
-            fill_rect(g_fb, art_x + 5, ny, art_w - 10, 4, RGB565(214, 182, 74));
+        int ny = sy, nh = art_y + art_h - ny - 3;
+        if (nh >= 26) {
+            fill_rounded(g_fb, art_x + 4, ny, art_w - 8, nh, 3, RGB565(246, 224, 126), 255);
+            fill_rect(g_fb, art_x + 4, ny, art_w - 8, 4, RGB565(214, 182, 74));
             const char *gn = gm_genre(gi);
             char btxt[96];
             snprintf(btxt, sizeof(btxt), "%s · %s",
                      gn[0] ? gn : (pt ? "Clássico" : "Classic"),
                      ra_has_verified_set(gi) ? (pt ? "Conquistas RA" : "RA Trophies")
                                              : (pt ? "Fita Testada" : "Tested Cart"));
-            draw_role_wrapped_clean(g_fb, art_x + 9, ny + 8, art_w - 18, 2, btxt,
+            draw_role_wrapped_clean(g_fb, art_x + 8, ny + 7, art_w - 16, 2, btxt,
                                     RGB565(34, 24, 12), TYPE_BADGE, ny, ny + nh);
         }
     } else {
-        /* FRONT COVER VIEW: real box art inside plastic clamshell! */
-        draw_game_cover(g_fb, P, gi, RES_VAR_CARD, art_x, art_y, art_w, art_h, 0);
+        /* FRONT COVER VIEW: full-bleed cover art loyal to the exact non-black card proportions! */
+        if (cov_slot && cov_slot->pixels && crop_w > 0 && crop_h > 0) {
+            int sw = (int)cov_slot->w;
+            for (int dy = 0; dy < art_h; dy++) {
+                int py = art_y + dy;
+                if (py < 0 || py >= C_H) continue;
+                int sy = crop_y0 + (dy * crop_h) / art_h;
+                const uint16_t *srow = cov_slot->pixels + sy * sw;
+                uint16_t *drow = g_fb + py * C_W;
+                for (int dx = 0; dx < art_w; dx++) {
+                    int px = art_x + dx;
+                    if (px < 0 || px >= C_W) continue;
+                    int sx = crop_x0 + (dx * crop_w) / art_w;
+                    drow[px] = srow[sx];
+                }
+            }
+        } else {
+            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, art_x, art_y, art_w, art_h, 0);
+        }
 
-        /* Subtle glossy diagonal rental-plastic reflection on top edge */
-        fill_rect_alpha(g_fb, art_x, art_y, art_w, 6, RGB565(255, 255, 255), is_hero ? 36 : 22);
-        fill_rect_alpha(g_fb, art_x + art_w - 22, art_y + 6, 16, art_h - 12, RGB565(255, 255, 255), is_hero ? 20 : 10);
+        /* Subtle glossy plastic sheen across the top & right edge */
+        fill_rect_alpha(g_fb, art_x, art_y, art_w, 5, RGB565(255, 255, 255), is_hero ? 36 : 20);
+        fill_rect_alpha(g_fb, art_x + art_w - 18, art_y + 5, 13, art_h - 10, RGB565(255, 255, 255), is_hero ? 20 : 10);
 
         if (!is_hero) {
-            /* Slightly dim non-center cases so the selected cartridge jumps forward */
-            fill_rect_alpha(g_fb, x0, y0, total_w, h, RGB565(12, 10, 16), 92);
+            fill_rect_alpha(g_fb, x0, y0, total_w, h, RGB565(12, 10, 16), 86);
         } else {
             /* Authentic Yellow Rental Inventory Sticker on top-right of hero box! */
             char code[24];
             snprintf(code, sizeof(code), "#%03d", (gi * 37 + 11) % 999);
-            int sw = 50, sh = 32;
-            int sx = face_x + w - sw - 5, sy = y0 + 6;
-            fill_rounded(g_fb, sx, sy, sw, sh, 3, RGB565(252, 218, 86), 248);
+            int sw = 48, sh = 30;
+            int sx = face_x + w - sw - 5, sy = y0 + 5;
+            fill_rounded(g_fb, sx, sy, sw, sh, 3, RGB565(252, 218, 86), 245);
             stroke_rounded(g_fb, sx, sy, sw, sh, 3, 1, RGB565(168, 122, 24));
-            draw_role_text(g_fb, sx + 6, sy + 2, sw - 8, "48H", RGB565(148, 24, 18), TYPE_BADGE);
-            draw_role_text(g_fb, sx + 6, sy + 16, sw - 8, code, RGB565(28, 22, 14), TYPE_BADGE);
+            draw_role_text(g_fb, sx + 5, sy + 1, sw - 6, "48H", RGB565(148, 24, 18), TYPE_BADGE);
+            draw_role_text(g_fb, sx + 5, sy + 15, sw - 6, code, RGB565(28, 22, 14), TYPE_BADGE);
 
-            /* Green PT-BR tape corner if translated */
-            if (gm_has_ptbr(gi)) {
-                fill_rounded(g_fb, art_x + 4, art_y + art_h - 22, 48, 18, 3, RGB565(34, 142, 82), 245);
-                draw_role_text(g_fb, art_x + 9, art_y + art_h - 20, 40, "PT-BR", RGB565(255, 255, 255), TYPE_BADGE);
-            }
-            /* Gold RA trophy pill if verified */
+            /* Gold RA trophy pill on bottom-left (never collides with baked PT-BR cover flag!) */
             if (ra_has_verified_set(gi)) {
-                int rx = art_x + art_w - 32;
-                fill_rounded(g_fb, rx, art_y + art_h - 22, 28, 18, 3, RGB565(242, 186, 54), 245);
-                draw_role_text(g_fb, rx + 5, art_y + art_h - 20, 22, "RA", RGB565(24, 18, 8), TYPE_BADGE);
+                fill_rounded(g_fb, art_x + 4, art_y + art_h - 21, 28, 17, 3, RGB565(242, 186, 54), 245);
+                draw_role_text(g_fb, art_x + 9, art_y + art_h - 19, 22, "RA", RGB565(24, 18, 8), TYPE_BADGE);
             }
         }
     }
@@ -433,18 +528,18 @@ static void render_locadora(const CuratorPalette *P) {
         int idx = (g_loc_sel + off + g_loc_count * 4) % g_loc_count;
         int gi = g_loc_items[idx];
         if (off == -2) {
-            loc_draw_case_3d(P, gi, 68, shelf_y - 12, 72, 102, 9, 1, 0, 0);
+            loc_draw_case_3d(P, gi, 58, shelf_y - 12, 92, 108, 9, 1, 0, 0);
         } else if (off == 2) {
-            loc_draw_case_3d(P, gi, C_W - 68, shelf_y - 12, 72, 102, 9, 0, 0, 0);
+            loc_draw_case_3d(P, gi, C_W - 58, shelf_y - 12, 92, 108, 9, 0, 0, 0);
         } else if (off == -1) {
-            loc_draw_case_3d(P, gi, 168, shelf_y - 6, 94, 134, 12, 1, 0, 0);
-            hit_add(115, shelf_y - 140, 106, 136, HIT_LOCADORA_STEP, -1, 0);
+            loc_draw_case_3d(P, gi, 166, shelf_y - 6, 124, 144, 12, 1, 0, 0);
+            hit_add(104, shelf_y - 150, 124, 146, HIT_LOCADORA_STEP, -1, 0);
         } else if (off == 1) {
-            loc_draw_case_3d(P, gi, C_W - 168, shelf_y - 6, 94, 134, 12, 0, 0, 0);
-            hit_add(C_W - 221, shelf_y - 140, 106, 136, HIT_LOCADORA_STEP, 1, 0);
+            loc_draw_case_3d(P, gi, C_W - 166, shelf_y - 6, 124, 144, 12, 0, 0, 0);
+            hit_add(C_W - 228, shelf_y - 150, 124, 146, HIT_LOCADORA_STEP, 1, 0);
         } else {
-            loc_draw_case_3d(P, gi, C_W / 2, shelf_y, 146, 192, 16, 1, 1, g_loc_flipped);
-            hit_add(C_W / 2 - 81, shelf_y - 192, 162, 192, HIT_LOCADORA_PLAY, gi, 0);
+            loc_draw_case_3d(P, gi, C_W / 2, shelf_y, 198, 194, 16, 1, 1, g_loc_flipped);
+            hit_add(C_W / 2 - 105, shelf_y - 194, 210, 194, HIT_LOCADORA_PLAY, gi, 0);
         }
     }
 
@@ -500,7 +595,8 @@ static void render_locadora(const CuratorPalette *P) {
             for (int pass = 0; pass < 2; pass++) {
                 for (int oi = 0; oi < op_cnt && ord_cnt < 32; oi++) {
                     const char *q = pt ? c3_dstr(dos, dos->opinions[oi].pt_off) : c3_dstr(dos, dos->opinions[oi].en_off);
-                    int is_dry = (!q || strncmp(q, "Nota registrada", 15) == 0 || strncmp(q, "Recorded score", 14) == 0);
+                    int is_dry = (!q || strncmp(q, "Nota registrada", 15) == 0 || strncmp(q, "Nota histórica", 14) == 0 ||
+                                  strncmp(q, "Recorded score", 14) == 0 || strncmp(q, "Historical score", 16) == 0);
                     if ((pass == 0 && !is_dry) || (pass == 1 && is_dry)) op_order[ord_cnt++] = oi;
                 }
             }
