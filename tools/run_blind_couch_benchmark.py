@@ -1317,7 +1317,10 @@ def main() -> int:
         "blind_human_eval_sample.md",
         "blind_eval_key.json",
     ):
-        shutil.copy2(OUT_DIR / fn, ARTIFACT_DIR / fn)
+        src_f = (OUT_DIR / fn).resolve()
+        dst_f = (ARTIFACT_DIR / fn).resolve()
+        if src_f != dst_f:
+            shutil.copy2(src_f, dst_f)
 
     print(f"\nALL DELIVERABLES SAVED TO:\n  {OUT_DIR}\n  {ARTIFACT_DIR}", flush=True)
     return 0

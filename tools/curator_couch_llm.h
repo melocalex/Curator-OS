@@ -45,6 +45,7 @@ typedef struct {
     uint32_t  bos_id;
     uint32_t  eos_id;
     uint32_t  out_id;
+    uint32_t  tok_pair_stamp;
     char     *tok_str[CTK1_MAX_VOCAB];
     uint8_t   tok_len[CTK1_MAX_VOCAB];
     char     *tok_arena;
@@ -116,6 +117,10 @@ static int couch_llm_load_tokenizer(CouchLLM *ctx, const char *tok_path) {
         ctx->tok_arena[ap + l] = '\0';
         ap += (size_t)l + 1;
         rp += l;
+    }
+    ctx->tok_pair_stamp = 0;
+    if (body_sz - rp >= 8 && memcmp(raw + rp, "CPST", 4) == 0) {
+        memcpy(&ctx->tok_pair_stamp, raw + rp + 4, 4);
     }
     free(raw);
 
@@ -324,6 +329,14 @@ static int couch_llm_init(CouchLLM *ctx, const char *model_path, const char *tok
     ctx->mmap_size = (size_t)st.st_size;
 
     if (llm_load((const uint8_t *)mp, &ctx->model) != 0) {
+        couch_llm_free(ctx);
+        return -1;
+    }
+    uint32_t model_pair_stamp = 0;
+    if (ctx->mmap_size >= 8 && memcmp((const uint8_t *)mp + ctx->mmap_size - 8, "CPST", 4) == 0) {
+        memcpy(&model_pair_stamp, (const uint8_t *)mp + ctx->mmap_size - 4, 4);
+    }
+    if ((model_pair_stamp != 0 || ctx->tok_pair_stamp != 0) && model_pair_stamp != ctx->tok_pair_stamp) {
         couch_llm_free(ctx);
         return -1;
     }

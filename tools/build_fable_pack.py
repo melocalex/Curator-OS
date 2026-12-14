@@ -21,13 +21,58 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from studio.env_config import atomic_write_bytes
+from studio.env_config import atomic_write_bytes, atomic_write_text
 
 IN_JSONL = ROOT / "cache" / "couch_fable_distill" / "fable_distilled_pairs.jsonl"
 IN_JSONL_GZ = ROOT / "curator-data" / "fable_distilled_pairs.jsonl.gz"
+REJECTED_OUT = ROOT / "cache" / "couch_fable_distill" / "rejected_for_requeue.jsonl"
 CATALOG_TSV = ROOT / "curator-data" / "catalog.tsv"
 OUT_BUILD = ROOT / "build" / "curator_fable_pack.bin"
 OUT_DATA = ROOT / "curator-data" / "curator_fable_pack.bin"
+
+PT_MARKERS = {
+    "voce", "nao", "que", "esse", "essa", "isso", "aqui", "agora", "jogo", "fase",
+    "chefe", "vida", "controle", "locadora", "fita", "cartucho", "bora", "caralho",
+    "merda", "porra", "mano", "cara", "galera", "muito", "mais", "tambem", "com",
+    "para", "uma", "dos", "das", "pelo", "pela", "quem", "tudo", "sempre",
+}
+EN_MARKERS = {
+    "you", "your", "this", "that", "with", "from", "have", "just", "here", "now",
+    "game", "boss", "level", "stage", "life", "lives", "dude", "bro", "holy",
+    "shit", "fuck", "fucking", "clean", "clutch", "classic", "retro", "let",
+    "dont", "cant", "wont", "its", "the", "and", "for", "into", "about",
+}
+CROSS_FRANCHISE_GUARD = (
+    "chrono trigger", "super metroid", "streets of rage", "super mario world",
+    "link to the past", "castlevania", "donkey kong country", "mega man x",
+    "sonic the hedgehog", "final fantasy", "earthbound", "pokemon", "top gear",
+)
+
+
+def check_language_match(resp: str, expected_lang: str) -> bool:
+    """Reject clear PT/EN language mismatch using high-frequency word counts."""
+    words = re.findall(r"[a-z]{2,}", resp.lower())
+    if len(words) < 4:
+        return True
+    pt_hits = sum(1 for w in words if w in PT_MARKERS)
+    en_hits = sum(1 for w in words if w in EN_MARKERS)
+    if expected_lang == "PT" and en_hits >= 3 and pt_hits == 0:
+        return False
+    if expected_lang == "EN" and pt_hits >= 3 and en_hits == 0:
+        return False
+    return True
+
+
+def check_entity_reference(resp: str, prompt_game: str) -> bool:
+    """Ensure the reaction does not hallucinate a completely different flagship franchise."""
+    low = resp.lower()
+    g_low = prompt_game.lower()
+    for other in CROSS_FRANCHISE_GUARD:
+        if other in low and other not in g_low:
+            # Allow explicit comparison phrases ("like Castlevania", "tipo Metroid")
+            if not re.search(rf"\b(like|tipo|vibe|estilo|clone|vs|versus)\b.{{0,24}}{re.escape(other)}", low):
+                return False
+    return True
 
 BANNED_CORP = [
     r"\beita\b", r"\bjoga seguro\b", r"\brespira fundo\b", r"\baplausos do sofa\b",
@@ -138,35 +183,46 @@ def main() -> int:
     rows = load_distilled_rows()
     alias_map = load_title_aliases()
     entries: list[tuple[int, str]] = []
-    skipped = {"trunc": 0, "short": 0, "corp": 0, "mismatch": 0, "bad_prompt": 0}
+    skipped = {"trunc": 0, "short": 0, "corp": 0, "mismatch": 0, "bad_prompt": 0, "lang_bleed": 0, "wrong_entity": 0}
+    rejected_rows: list[dict] = []
     kept_pairs = 0
     seen_exact = set()
+
+    def _reject(row: dict, reason: str) -> None:
+        skipped[reason] += 1
+        rejected_rows.append({"pid": row.get("pid"), "reason": reason, "prompt": row.get("prompt"), "response": row.get("response")})
 
     for r in rows:
         resp = clean_ascii(r["response"])
         if len(resp) < 26 or len(resp) > 124:
-            skipped["short"] += 1
+            _reject(r, "short")
             continue
         if not resp.endswith((".", "!", "?", '"', "'")):
-            skipped["trunc"] += 1
+            _reject(r, "trunc")
             continue
         low = resp.lower()
         if any(re.search(pat, low) for pat in BANNED_CORP):
-            skipped["corp"] += 1
+            _reject(r, "corp")
             continue
         if MISMATCH_PAT.search(resp):
-            skipped["mismatch"] += 1
+            _reject(r, "mismatch")
             continue
 
         lang, tag, game, detail = parse_prompt_parts(r["prompt"])
         if not tag or not game:
-            skipped["bad_prompt"] += 1
+            _reject(r, "bad_prompt")
+            continue
+        if not check_language_match(resp, lang):
+            _reject(r, "lang_bleed")
+            continue
+        if tag != "NEXT" and not check_entity_reference(resp, game):
+            _reject(r, "wrong_entity")
             continue
 
         ng = norm_key(game)
         nd = norm_key(detail)
         if not ng:
-            skipped["bad_prompt"] += 1
+            _reject(r, "bad_prompt")
             continue
 
         kept_pairs += 1
@@ -207,6 +263,11 @@ def main() -> int:
 
     atomic_write_bytes(OUT_BUILD, bytes(blob))
     atomic_write_bytes(OUT_DATA, bytes(blob))
+    if rejected_rows and REJECTED_OUT.parent.is_dir():
+        atomic_write_text(
+            REJECTED_OUT,
+            "\n".join(json.dumps(x, ensure_ascii=False) for x in rejected_rows) + "\n",
+        )
 
     print(
         f"Built curator_fable_pack.bin (FBL1): {kept_pairs} clean Fable 5.2 lines -> "

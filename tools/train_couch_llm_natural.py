@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import math
 import random
@@ -25,6 +26,7 @@ import struct
 import sys
 import time
 import unicodedata
+import zlib
 from pathlib import Path
 
 import numpy as np
@@ -409,7 +411,7 @@ def quant_pack(w: torch.Tensor, group: int = GROUP):
     return packed.reshape(-1), scales16.reshape(-1), dq
 
 
-def export_ctk1(tok: Tokenizer, out_path: Path) -> None:
+def export_ctk1(tok: Tokenizer, out_path: Path, *, pair_stamp: int = 0) -> None:
     vs = tok.get_vocab_size()
     tok_bytes = []
     for tid in range(vs):
@@ -420,10 +422,12 @@ def export_ctk1(tok: Tokenizer, out_path: Path) -> None:
         for b in tok_bytes:
             f.write(struct.pack("<B", len(b)))
             f.write(b)
-    print(f"Wrote tokenizer {out_path} ({out_path.stat().st_size / 1024:.1f} KB, vocab={vs})", flush=True)
+        if pair_stamp:
+            f.write(b"CPST" + struct.pack("<I", pair_stamp & 0xFFFFFFFF))
+    print(f"Wrote tokenizer {out_path} ({out_path.stat().st_size / 1024:.1f} KB, vocab={vs}, stamp=0x{pair_stamp:08x})", flush=True)
 
 
-def export_ple(model: TinyLM, cfg: Config, out_vocab: int, out_path: Path) -> None:
+def export_ple(model: TinyLM, cfg: Config, out_vocab: int, out_path: Path, *, pair_stamp: int = 0) -> None:
     sd = model.state_dict()
     plan = [
         ("tok_emb.weight", True),
@@ -469,14 +473,31 @@ def export_ple(model: TinyLM, cfg: Config, out_vocab: int, out_path: Path) -> No
                 f.write(b.tobytes())
             else:
                 f.write(a.tobytes())
-    print(f"Wrote 4-bit 8.38M Natural PLE model {out_path} ({out_path.stat().st_size / 1e6:.2f} MB)", flush=True)
+        if pair_stamp:
+            f.write(b"CPST" + struct.pack("<I", pair_stamp & 0xFFFFFFFF))
+    print(f"Wrote 4-bit 8.38M Natural PLE model {out_path} ({out_path.stat().st_size / 1e6:.2f} MB, stamp=0x{pair_stamp:08x})", flush=True)
+
+
+def _sha256_file(p: Path) -> str:
+    h = hashlib.sha256()
+    with p.open("rb") as f:
+        for chunk in iter(lambda: f.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--epochs", type=int, default=4)
     ap.add_argument("--batch", type=int, default=64)
+    ap.add_argument("--seed", type=int, default=20261214, help="Deterministic RNG seed for corpus & training")
     args = ap.parse_args()
+
+    random.seed(args.seed)
+    np.random.seed(args.seed)
+    torch.manual_seed(args.seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(args.seed)
 
     t0 = time.time()
     print("=== 1. Building Natural Non-Encyclopedia Corpus for 8.38M Copiloto ===", flush=True)
@@ -575,9 +596,45 @@ def main() -> int:
         print(f"  [8M-NAT] Epoch {ep}/{args.epochs} | loss={ep_loss/max(1,nb):.4f} | lr={lr:.5f} | elapsed={time.time()-t0:.1f}s", flush=True)
 
     print("=== 4. Exporting 4-bit 8.38M Natural Model & Tokenizer ===", flush=True)
-    export_ctk1(tok, OUT_DIR / "curator_couch_tok_8m_natural.bin")
-    export_ple(model, cfg, vs, OUT_DIR / "curator_couch_llm_8m_natural.bin")
-    print(f"[8M-NAT] ALL DONE in {time.time()-t0:.1f}s!", flush=True)
+    corpus_sha = _sha256_file(corpus_path)
+    cat_path = ROOT / "curator-data" / "catalog.tsv"
+    catalog_sha = _sha256_file(cat_path) if cat_path.is_file() else ""
+    pair_stamp = zlib.crc32(f"{args.seed}:{corpus_sha}:{vs}:{cfg.d_model}:{cfg.n_layers}".encode("utf-8")) & 0xFFFFFFFF
+    if pair_stamp == 0:
+        pair_stamp = 1
+    tok_out = OUT_DIR / "curator_couch_tok_8m_natural.bin"
+    llm_out = OUT_DIR / "curator_couch_llm_8m_natural.bin"
+    export_ctk1(tok, tok_out, pair_stamp=pair_stamp)
+    export_ple(model, cfg, vs, llm_out, pair_stamp=pair_stamp)
+    elapsed_s = round(time.time() - t0, 2)
+    manifest = {
+        "schema_version": "1.0",
+        "trained_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "seed": args.seed,
+        "pair_stamp": f"0x{pair_stamp:08x}",
+        "pair_stamp_u32": pair_stamp,
+        "corpus_sha256": corpus_sha,
+        "catalog_sha256": catalog_sha,
+        "device": str(device),
+        "train_seconds": elapsed_s,
+        "epochs": args.epochs,
+        "batch_size": args.batch,
+        "config": {
+            "arm": cfg.arm,
+            "vocab_size": vs,
+            "d_model": cfg.d_model,
+            "n_layers": cfg.n_layers,
+            "n_heads": cfg.n_heads,
+            "ffn_hidden": cfg.ffn_hidden,
+            "ple_dim": cfg.ple_dim,
+            "seq_len": cfg.seq_len,
+        },
+        "files": {"model": llm_out.name, "tokenizer": tok_out.name},
+    }
+    (OUT_DIR / "curator_couch_llm_8m_natural_manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    print(f"[8M-NAT] ALL DONE in {elapsed_s:.1f}s! stamp=0x{pair_stamp:08x}", flush=True)
     return 0
 
 

@@ -145,6 +145,22 @@ def cmd_add(args: argparse.Namespace) -> None:
     print(_json.dumps(res, ensure_ascii=False, indent=2))
 
 
+def cmd_copilot(args: argparse.Namespace) -> None:
+    import json as _json
+    from tools.copilot_promote import promote_copilot_pair
+
+    if args.copilot_cmd == "promote":
+        sd_root = Path(args.sd) if args.sd else (Path(os.environ["CURATOR_SD_ROOT"]) if os.environ.get("CURATOR_SD_ROOT") else None)
+        res = promote_copilot_pair(
+            Path(args.model),
+            Path(args.tokenizer),
+            build_dir=Path(args.build_dir) if args.build_dir else None,
+            sd_root=sd_root,
+            allow_legacy_unstamped=args.allow_legacy,
+        )
+        print(_json.dumps(res, indent=2))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="R36HD Studio — Box Art Scraper, PT-BR Patcher & Curator OS Pipeline")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -180,6 +196,15 @@ def main() -> None:
     p_serve = sub.add_parser("serve", help="Start local web studio UI")
     p_serve.add_argument("--port", type=int, default=8765)
 
+    p_cop = sub.add_parser("copilot", help="Manage Co-Pilot TinyLM models & promotion")
+    cop_sub = p_cop.add_subparsers(dest="copilot_cmd", required=True)
+    p_prom = cop_sub.add_parser("promote", help="Verify matching CPST pair stamps and atomically promote model + tokenizer")
+    p_prom.add_argument("--model", default="build/curator_couch_llm_8m_natural.bin")
+    p_prom.add_argument("--tokenizer", default="build/curator_couch_tok_8m_natural.bin")
+    p_prom.add_argument("--build-dir", default=None)
+    p_prom.add_argument("--sd", default=None, help="Target SD root (defaults to CURATOR_SD_ROOT if set)")
+    p_prom.add_argument("--allow-legacy", action="store_true", help="Allow promoting unstamped legacy binaries")
+
     args = parser.parse_args()
     if args.cmd == "add":
         cmd_add(args)
@@ -191,6 +216,8 @@ def main() -> None:
         cmd_patch(args)
     elif args.cmd == "serve":
         serve(port=args.port)
+    elif args.cmd == "copilot":
+        cmd_copilot(args)
 
 
 if __name__ == "__main__":

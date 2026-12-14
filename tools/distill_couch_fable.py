@@ -233,32 +233,67 @@ def load_catalog_and_sources():
     return games, ach_samples[:4000], rel_pairs[:5500]
 
 
-def build_all_prompt_specs() -> list[dict]:
-    """Generate ~64,720 structured prompt specs matching curator_couch_llm.h runtime prompts."""
-    games, achs, rels = load_catalog_and_sources()
-    rng = random.Random(20261214)
+def load_rich_presence_lookups(patches_dir: Path | None = None) -> dict[str, dict[str, list[str]]]:
+    """Extract real per-game Zone/Stage and Boss names from cached RA RichPresencePatch Lookup tables."""
+    pdir = patches_dir or (ROOT / "cache" / "ra_offline_cache" / "patches")
+    out: dict[str, dict[str, list[str]]] = {}
+    if not pdir.is_dir():
+        return out
+    for fp in sorted(pdir.glob("*.json")):
+        try:
+            d = json.loads(fp.read_text(encoding="utf-8", errors="ignore"))
+        except Exception:
+            continue
+        pd = d.get("PatchData") if isinstance(d, dict) else None
+        if not isinstance(pd, dict):
+            continue
+        title = str(pd.get("Title") or "").strip()
+        rp = str(pd.get("RichPresencePatch") or "")
+        if not title or not rp:
+            continue
+        tkey = re.sub(r"[^a-z0-9]+", "", to_clean_ascii(title).lower())
+        if not tkey:
+            continue
+        cur_kind: str | None = None
+        zones: list[str] = []
+        bosses: list[str] = []
+        for raw_line in rp.splitlines():
+            line = raw_line.strip()
+            if line.startswith("Lookup:"):
+                lname = line[7:].strip().lower()
+                if any(k in lname for k in ("boss", "enemy", "foe")):
+                    cur_kind = "boss"
+                elif any(k in lname for k in ("level", "zone", "stage", "area", "world", "map", "room", "act", "track", "course")):
+                    cur_kind = "zone"
+                else:
+                    cur_kind = None
+                continue
+            if line.startswith(("Format:", "Display:")):
+                cur_kind = None
+                continue
+            if cur_kind and "=" in line:
+                _, val = line.split("=", 1)
+                val = to_clean_ascii(val.strip(), 44)
+                if 3 <= len(val) <= 44 and val.lower() not in ("unknown", "none", "title", "menu", "demo", "n/a"):
+                    if cur_kind == "boss" and val not in bosses:
+                        bosses.append(val)
+                    elif cur_kind == "zone" and val not in zones:
+                        zones.append(val)
+        if zones or bosses:
+            slot = out.setdefault(tkey, {"zones": [], "bosses": []})
+            for z in zones:
+                if z not in slot["zones"]:
+                    slot["zones"].append(z)
+            for b in bosses:
+                if b not in slot["bosses"]:
+                    slot["bosses"].append(b)
+    return out
 
-    zones_generic = [
-        "Stage 1", "Stage 2", "Stage 3", "Stage 4", "Stage 5", "Stage 6",
-        "Green Hill Zone Act 1", "Chemical Plant Zone", "Casino Night Zone",
-        "Yoshi's Island 1", "Donut Plains 2", "Vanilla Dome", "Forest of Illusion", "Star Road",
-        "Guardia Forest 600 AD", "Millennial Fair", "Magus Castle", "Zeal Palace",
-        "Brinstar", "Norfair", "Maridia", "Wrecked Ship", "Tourian",
-        "Gate Village", "Windia", "Round 1", "Round 2", "Round 3", "Round 4",
-        "World 1-1", "World 1-2", "World 4-1", "World 8-1",
-        "Castle Entrance", "Clock Tower", "Emerald Hill", "Hyrule Field",
-        "Dark World", "Kongo Jungle", "Vine Valley", "Amusement Park",
-        "Highway Stage", "Armored Armadillo", "Launch Octopus", "Dracula's Keep",
-        "Turbo Tunnel", "Floating Continent", "Lost Woods", "Death Egg",
-    ]
-    boss_states = [
-        "Boss Battle", "Fighting Kraid", "Fighting Ridley", "Dr. Robotnik Boss",
-        "Boss: Abadede", "Boss: Bowser", "Fighting Magus", "Fighting Lavos",
-        "Stage 3 Boss", "Final Boss", "Mini-Boss Fight", "Boss Room",
-        "Fighting Dracula", "Boss: Sigma", "Boss: King K. Rool", "Boss: Mother Brain",
-        "Fighting Ganon", "Boss: Kefka", "Boss: Mr. X", "Boss: Dr. Wily",
-        "Boss: Death", "Boss: Nightmare", "Boss: Barubary", "Boss: Dark Force",
-    ]
+
+def build_all_prompt_specs(patches_dir: Path | None = None) -> list[dict]:
+    """Generate deterministic structured prompt specs using real RichPresence boss/zone names when available."""
+    games, achs, rels = load_catalog_and_sources()
+    rp_map = load_rich_presence_lookups(patches_dir)
     life_states = [
         "1 Life left", "Lives: 1", "Last Life!", "HP 12/180", "Low Energy",
         "0 Rings - 1 Life", "1UP remaining", "Critical HP", "1 Heart left",
@@ -290,6 +325,11 @@ def build_all_prompt_specs() -> list[dict]:
         gid = g.get("id") or f"{g['plat']}_{g['title']}"
         grng = random.Random(zlib.crc32(gid.encode("utf-8")) & 0xFFFFFFFF)
         title, plat = g["title"], g["plat"]
+        tkey = re.sub(r"[^a-z0-9]+", "", to_clean_ascii(title).lower())
+        rp_info = rp_map.get(tkey) or {"zones": [], "bosses": []}
+        real_zones = rp_info["zones"]
+        real_bosses = rp_info["bosses"]
+
         h_pt = g["hook_pt"] or g["play_pt"]
         h_en = g["hook_en"] or g["play_en"]
         extras_pt = [x for x in g["secrets_pt"] + g["voices_pt"] + [g["trivia_pt"], g["audio_pt"], g["why_pt"]] if x]
@@ -307,13 +347,18 @@ def build_all_prompt_specs() -> list[dict]:
             add(gid, "LIFE", "PT", f"<PT> {title} | {plat} | <LIFE> | {ls1} <OUT>", [title, ls1], variant=0)
             add(gid, "LIFE", "EN", f"<EN> {title} | {plat} | <LIFE> | {ls2} <OUT>", [title, ls2], variant=0)
 
-            bs1, bs2 = grng.sample(boss_states, 2)
-            add(gid, "BOSS", "PT", f"<PT> {title} | {plat} | <BOSS> | {bs1} <OUT>", [title, bs1], variant=0)
-            add(gid, "BOSS", "EN", f"<EN> {title} | {plat} | <BOSS> | {bs2} <OUT>", [title, bs2], variant=0)
+            # Only generate BOSS/ZONE pack entries when REAL game-specific RichPresencePatch strings exist!
+            if real_bosses:
+                bs1 = grng.choice(real_bosses)
+                bs2 = grng.choice(real_bosses)
+                add(gid, "BOSS", "PT", f"<PT> {title} | {plat} | <BOSS> | {bs1} <OUT>", [title, bs1], variant=0)
+                add(gid, "BOSS", "EN", f"<EN> {title} | {plat} | <BOSS> | {bs2} <OUT>", [title, bs2], variant=0)
 
-            z1, z2 = grng.sample(zones_generic, 2)
-            add(gid, "ZONE", "PT", f"<PT> {title} | {plat} | <ZONE> | {z1} <OUT>", [title, z1], variant=0)
-            add(gid, "ZONE", "EN", f"<EN> {title} | {plat} | <ZONE> | {z2} <OUT>", [title, z2], variant=0)
+            if real_zones:
+                z1 = grng.choice(real_zones)
+                z2 = grng.choice(real_zones)
+                add(gid, "ZONE", "PT", f"<PT> {title} | {plat} | <ZONE> | {z1} <OUT>", [title, z1], variant=0)
+                add(gid, "ZONE", "EN", f"<EN> {title} | {plat} | <ZONE> | {z2} <OUT>", [title, z2], variant=0)
 
             ep = grng.choice(extras_pt) if extras_pt else ""
             ee = grng.choice(extras_en) if extras_en else ""
@@ -321,21 +366,22 @@ def build_all_prompt_specs() -> list[dict]:
             add(gid, "QUIET", "EN", f"<EN> {title} | {plat} | <QUIET> | {ee} <OUT>" if ee else f"<EN> {title} | {plat} | <QUIET> <OUT>", [title], variant=0)
         else:
             mode = grng.randrange(5)
-            if mode == 0:
+            if mode == 0 or (mode in (1, 2) and not real_bosses) or (mode == 3 and not real_zones):
                 add(gid, "START", "PT", p_st_pt, [title], variant=0)
                 add(gid, "START", "EN", p_st_en, [title], variant=0)
             elif mode == 1:
                 ls = grng.choice(life_states)
-                bs = grng.choice(boss_states)
+                bs = grng.choice(real_bosses)
                 add(gid, "LIFE", "PT", f"<PT> {title} | {plat} | <LIFE> | {ls} <OUT>", [title, ls], variant=0)
                 add(gid, "BOSS", "EN", f"<EN> {title} | {plat} | <BOSS> | {bs} <OUT>", [title, bs], variant=0)
             elif mode == 2:
-                bs = grng.choice(boss_states)
+                bs = grng.choice(real_bosses)
                 ls = grng.choice(life_states)
                 add(gid, "BOSS", "PT", f"<PT> {title} | {plat} | <BOSS> | {bs} <OUT>", [title, bs], variant=0)
                 add(gid, "LIFE", "EN", f"<EN> {title} | {plat} | <LIFE> | {ls} <OUT>", [title, ls], variant=0)
             elif mode == 3:
-                z1, z2 = grng.sample(zones_generic, 2)
+                z1 = grng.choice(real_zones)
+                z2 = grng.choice(real_zones)
                 add(gid, "ZONE", "PT", f"<PT> {title} | {plat} | <ZONE> | {z1} <OUT>", [title, z1], variant=0)
                 add(gid, "ZONE", "EN", f"<EN> {title} | {plat} | <ZONE> | {z2} <OUT>", [title, z2], variant=0)
             else:
