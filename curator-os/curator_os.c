@@ -43,7 +43,7 @@
 #include "curator_audio.h"
 #include "curator_draw.h"
 #include "curator_cdb3.h"
-#include "curator_v7_ra.h"
+#include "ra.h"
 #include "curator_res.h"
 #include "curator_model.h"
 #include "curator_emu.h"
@@ -1047,11 +1047,11 @@ static void act_open_series(int si);
 static void act_toggle_favorite(int gi);
 
 #define CURATOR_V6_DISC_DATA_ONLY
-#include "curator_v6_discovery.h"
+#include "ui_discovery.h"
 #undef CURATOR_V6_DISC_DATA_ONLY
-#include "curator_v7_progression.h"
+#include "progression.h"
 #include "curator_discover_ui.h"
-#include "curator_v5_home.h"
+#include "ui_home.h"
 
 /* ---- SCREEN 2: LIBRARY (All 9 Consoles + Ports with Pixel-Art Controllers + Cover Mosaics!) ---- */
 static void render_library(const CuratorPalette *P) {
@@ -1503,12 +1503,12 @@ static void render_collection(const CuratorPalette *P) {
 }
 
 static void act_open_fm_session(int stage);
-#include "curator_v6_hub.h"
-#include "curator_v6_discovery.h"
-#include "curator_ra_panel.h"
-#include "curator_v8_oracle.h"
-#include "curator_v5_details.h"
-#include "curator_v5_museum.h"
+#include "ui_hub.h"
+#include "ui_discovery.h"
+#include "ui_ra_panel.h"
+#include "ai_studio.h"
+#include "ui_details.h"
+#include "ui_museum.h"
 #include "curator_utils_ui.h"
 
 /* ---- Shared On-Screen Keyboard (reused by Search & Gaming Journal Note Editor!) ---- */
@@ -1517,7 +1517,7 @@ static const char *const KBD_ROWS[4] = {
 };
 
 #include "curator_editorial_ui.h"
-#include "curator_v7_session.h"
+#include "ui_session.h"
 
 static void article_save_reading_progress(int save_disk) {
     if (g_st.screen != SCR_ARTICLE || !g_cdb3.loaded ||
