@@ -59,7 +59,7 @@ def main(argv: list[str] | None = None) -> int:
     repo_root = _default_repo_root()
     p = argparse.ArgumentParser(prog="python3 -m tools.dossier_pipeline")
     p.add_argument("--data-dir", default=str(repo_root / "curator-data"), help="Curator data directory")
-    p.add_argument("--work-dir", default=str(repo_root / "cache" / "dossier_pipeline"), help="Resumable SQLite & envelope output directory")
+    p.add_argument("--work-dir", default=str(repo_root / "cache" / "dossier_pipeline_prod"), help="Resumable SQLite & envelope output directory")
     p.add_argument("--provider", default="gemini", choices=["gemini", "anthropic", "openrouter", "xai", "openai"], help="LLM API provider")
     p.add_argument("--key-file", default=None, help="Optional local key file path (plain or .rtf)")
 

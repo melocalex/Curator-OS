@@ -1534,8 +1534,14 @@ def _validate_v21_schema(
                 if sv_num is not None or sc_num is not None:
                     if not isinstance(sv_num, (int, float)) or not isinstance(sc_num, (int, float)) or sc_num <= 0 or sv_num < 0 or sv_num > sc_num:
                         err("invalid_score_range", spath, f"Invalid score {sv_num}/{sc_num}")
-                    elif nm_num is not None and abs(float(nm_num) - round((float(sv_num) / float(sc_num)) * 100.0)) > 1.5:
-                        err("score_normalization_mismatch", f"{spath}.normalized_100", "Normalization mismatch")
+                    elif nm_num is not None:
+                        try:
+                            nm_f = float(nm_num)
+                        except (TypeError, ValueError):
+                            err("invalid_score_range", f"{spath}.normalized_100", f"Non-numeric normalized_100 '{nm_num}'")
+                        else:
+                            if abs(nm_f - round((float(sv_num) / float(sc_num)) * 100.0)) > 1.5:
+                                err("score_normalization_mismatch", f"{spath}.normalized_100", "Normalization mismatch")
                 sid = str(sc.get("source_id") or "").strip()
                 if sid and sid not in valid_src_ids:
                     err("unresolved_source_id", f"{spath}.source_id", f"Unresolved source_id '{sid}'")
@@ -1673,7 +1679,7 @@ def audit_and_quarantine_dossier(raw_dossier: dict[str, Any]) -> tuple[dict[str,
                 if not _has_specific_source(sids):
                     if cur_status not in ("disputed", "editorial_interpretation", "reported", "debunked"):
                         item["verification_status"] = "unverified"
-                    label = item.get("name") or item.get("title") or item.get("description", "")[:60]
+                    label = item.get("name") or item.get("title") or (str(item.get("description") or "")[:60])
                     if arr_name in ("known_creators", "secrets_and_easter_eggs", "verified_facts", "technical_constraints"):
                         unverified_notes.append(f"{prefix}{sec_name}.{arr_name}: '{label}' lacks item-level verifying source_ids.")
                 stat = item["verification_status"]

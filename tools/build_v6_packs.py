@@ -283,11 +283,32 @@ def main() -> int:
     creator_disp_map: dict[str, Counter[str]] = defaultdict(Counter)
     creator_role_map: dict[str, Counter[str]] = defaultdict(Counter)
 
+    # Load dossier approval statuses from PROD_DB so failed/unapproved dossiers are NEVER published blindly!
+    include_needs_review = "--include-needs-review" in sys.argv
+    allowed_statuses = {"accepted", "needs_review"} if include_needs_review else {"accepted"}
+    dossier_status_by_gid: dict[str, str] = {}
+    if PROD_DB.is_file():
+        _pc_st = sqlite3.connect(str(PROD_DB))
+        try:
+            for _gid_s, _st_s in _pc_st.execute("SELECT game_id, status FROM dossier_jobs"):
+                dossier_status_by_gid[str(_gid_s)] = str(_st_s)
+        except sqlite3.OperationalError:
+            pass
+        finally:
+            _pc_st.close()
+
     merge_counts = Counter()
+    skipped_unapproved = 0
+    skipped_identity_mismatch = 0
     for dp in sorted(DOSSIERS_DIR.glob("*.json")):
         gid = dp.stem
         if gid not in id_to_idx:
             continue
+        if dossier_status_by_gid:
+            st = dossier_status_by_gid.get(gid)
+            if st not in allowed_statuses:
+                skipped_unapproved += 1
+                continue
         gi = id_to_idx[gid]
         try:
             d = json.loads(dp.read_text("utf-8"))
@@ -295,6 +316,21 @@ def main() -> int:
             continue
         if str(d.get("schema_version")) != "2.1":
             continue
+        # Verify dossier identity matches the catalog row (prevents misfiled dossier cross-contamination)
+        ident = d.get("identity") or {}
+        if isinstance(ident, dict):
+            d_gid = (ident.get("game_id") or "").strip()
+            if d_gid and d_gid != gid:
+                skipped_identity_mismatch += 1
+                continue
+            d_title = _norm_key(str(ident.get("canonical_title") or ident.get("title") or ""))
+            c_title = _norm_key(cat_by_id[gid].get("title") or "")
+            if d_title and c_title and d_title[:4] != c_title[:4]:
+                d_toks = {t for t in d_title.split() if len(t) >= 3}
+                c_toks = {t for t in c_title.split() if len(t) >= 3}
+                if d_toks and c_toks and not (d_toks & c_toks):
+                    skipped_identity_mismatch += 1
+                    continue
 
         lpt = (d.get("locales") or {}).get("pt-BR") or {}
         len_ = (d.get("locales") or {}).get("en") or {}

@@ -35,6 +35,12 @@ from .gemini_client import (
 )
 from .identity import PLAT_DISPLAY, utc_now_iso
 from .pipeline import DossierPipeline
+from tools.batch_safety import (
+    make_intent_id,
+    reconcile_submitting_intents,
+    submit_with_intent,
+)
+from studio.env_config import atomic_write_text
 
 
 def ensure_batch_table(conn: sqlite3.Connection) -> None:
@@ -75,7 +81,16 @@ def download_batch_results_jsonl(results_url: str, api_key: str) -> str:
 
 def cumulative_anthropic_spend(conn: sqlite3.Connection) -> float:
     row = conn.execute("SELECT COALESCE(SUM(cost_usd), 0.0) FROM dossier_jobs").fetchone()
-    return float(row[0] or 0.0) if row else 0.0
+    confirmed = float(row[0] or 0.0) if row else 0.0
+    inflight = 0.0
+    try:
+        r2 = conn.execute(
+            "SELECT COALESCE(SUM(est_cost_usd), 0.0) FROM anthropic_batches WHERE status IN ('submitting', 'in_progress')"
+        ).fetchone()
+        inflight = float(r2[0] or 0.0) if r2 else 0.0
+    except sqlite3.OperationalError:
+        pass
+    return confirmed + inflight
 
 
 def ingest_completed_batch(
@@ -122,17 +137,30 @@ def ingest_completed_batch(
             else:
                 fail_cnt += 1
         except Exception as exc:
-            fail_cnt += 1
+            # NEVER discard a paid generation or drop its cost on validation/ingest error!
+            rev_cnt += 1
+            raw_env = {
+                "game_id": gid,
+                "run_id": bid,
+                "model": model,
+                "status": "needs_review",
+                "ingest_error": f"{exc}"[:400],
+                "cost_usd": round(float(gen.cost_usd), 6),
+                "raw_model_output": gen.parsed_json,
+            }
+            env_dir = pipe.work_dir / "envelopes"
+            env_dir.mkdir(parents=True, exist_ok=True)
+            atomic_write_text(env_dir / f"{gid}_raw_error.json", json.dumps(raw_env, ensure_ascii=False, indent=2))
             with pipe._db_lock:
                 with pipe.resolver.conn:
                     pipe.resolver.conn.execute(
                         """
                         UPDATE dossier_jobs
-                        SET status = 'failed', attempts = attempts + 1, last_error = ?,
-                            model = ?, updated_at = ?
+                        SET status = 'needs_review', attempts = attempts + 1, last_error = ?,
+                            model = ?, cost_usd = COALESCE(cost_usd, 0.0) + ?, updated_at = ?
                         WHERE game_id = ?
                         """,
-                        (f"Ingest error: {exc}"[:400], model, now, gid),
+                        (f"Validation/ingest error (raw preserved): {exc}"[:400], model, float(gen.cost_usd), now, gid),
                     )
 
     for gid, err_msg in failed.items():
@@ -182,6 +210,39 @@ def poll_and_ingest_open_batches(
     poll_interval_sec: int = 30,
     wait_until_done: bool = True,
 ) -> list[dict[str, Any]]:
+    # Reconcile any 'submitting' intent rows left behind by a prior crash between POST and DB commit!
+    sub_rows = pipe.resolver.conn.execute(
+        "SELECT batch_id, total_items, created_at FROM anthropic_batches WHERE status = 'submitting'"
+    ).fetchall()
+    if sub_rows:
+        tracked = {
+            r[0]
+            for r in pipe.resolver.conn.execute(
+                "SELECT batch_id FROM anthropic_batches WHERE status != 'submitting'"
+            ).fetchall()
+        }
+        intents = [
+            {"intent_id": r["batch_id"], "n_reqs": r["total_items"], "created_at": r["created_at"]}
+            for r in sub_rows
+        ]
+        def _list_remote() -> list[dict[str, Any]]:
+            res = client._request_json("GET", "messages/batches?limit=50", count_against_quota=False)
+            return list((res or {}).get("data") or [])
+        with pipe.resolver.conn:
+            reconcile_submitting_intents(
+                intents,
+                list_remote_batches=_list_remote,
+                tracked_batch_ids=tracked,
+                adopt_intent=lambda iid, rid: pipe.resolver.conn.execute(
+                    "UPDATE anthropic_batches SET batch_id = ?, status = 'in_progress', updated_at = ? WHERE batch_id = ?",
+                    (rid, utc_now_iso(), iid),
+                ),
+                abandon_intent=lambda iid: pipe.resolver.conn.execute(
+                    "UPDATE anthropic_batches SET status = 'failed', updated_at = ? WHERE batch_id = ?",
+                    (utc_now_iso(), iid),
+                ),
+            )
+
     ingested: list[dict[str, Any]] = []
     while True:
         open_rows = pipe.resolver.conn.execute(
@@ -414,23 +475,35 @@ def main(argv: list[str] | None = None) -> int:
                 if not items:
                     continue
 
-                resp = client.submit_batch(model=model, items=items)
-                bid = str(resp.get("id") or "")
-                if not bid:
-                    print(f"ERROR: Anthropic submit_batch returned no id: {resp}", file=sys.stderr, flush=True)
-                    return 1
-
+                intent_id = make_intent_id(f"dos_{tier_name}_{chunk_no}")
                 now = utc_now_iso()
-                with pipe.resolver.conn:
-                    pipe.resolver.conn.execute(
-                        """
-                        INSERT INTO anthropic_batches
-                          (batch_id, tier, model, chunk_index, status, total_items, custom_id_map_json, created_at, updated_at)
-                        VALUES (?, ?, ?, ?, 'in_progress', ?, ?, ?, ?)
-                        """,
-                        (bid, tier_name, model, chunk_no, len(items), json.dumps(id_map), now, now),
-                    )
-                print(f"[SUBMITTED] batch_id={bid} | items={len(items)} | model={model}", flush=True)
+                est_chunk_usd = round(len(items) * (0.04 if "sonnet" in model else 0.012), 4)
+
+                def _record_intent(iid: str) -> None:
+                    with pipe.resolver.conn:
+                        pipe.resolver.conn.execute(
+                            """
+                            INSERT INTO anthropic_batches
+                              (batch_id, tier, model, chunk_index, status, total_items, est_cost_usd, custom_id_map_json, created_at, updated_at)
+                            VALUES (?, ?, ?, ?, 'submitting', ?, ?, ?, ?, ?)
+                            """,
+                            (iid, tier_name, model, chunk_no, len(items), est_chunk_usd, json.dumps(id_map), now, now),
+                        )
+
+                def _finalize_intent(iid: str, real_bid: str) -> None:
+                    with pipe.resolver.conn:
+                        pipe.resolver.conn.execute(
+                            "UPDATE anthropic_batches SET batch_id = ?, status = 'in_progress', updated_at = ? WHERE batch_id = ?",
+                            (real_bid, utc_now_iso(), iid),
+                        )
+
+                bid = submit_with_intent(
+                    intent_id=intent_id,
+                    record_intent=_record_intent,
+                    submit_remote=lambda: str((client.submit_batch(model=model, items=items) or {}).get("id") or ""),
+                    finalize_intent=_finalize_intent,
+                )
+                print(f"[SUBMITTED] batch_id={bid} | items={len(items)} | model={model} | est=${est_chunk_usd:.2f}", flush=True)
 
                 # Wait for this chunk to complete & ingest so progress streams steadily and budget cap is checked per chunk!
                 poll_and_ingest_open_batches(pipe, client, poll_interval_sec=args.poll_interval, wait_until_done=True)

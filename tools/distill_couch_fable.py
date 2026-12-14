@@ -1,20 +1,13 @@
 #!/usr/bin/env python3
 """
-tools/distill_couch_fable.py — 100% Full Claude Fable 5.2 Offline Knowledge Distillation
-for Curator OS "Amigo de Sofa" (8.38M PLE TinyLM).
+tools/distill_couch_fable.py — Claude Fable 5.2 Offline Knowledge Distillation
+for Curator OS Co-Pilot (8.38M PLE TinyLM & offline pack).
 
 Features:
-  - Builds ~65,000 exact prompt specs across all 6,120 catalog games, 4,000 real RA
-    achievements, and 5,500 real relations.json <NEXT> recommendations (PT-BR + EN).
-  - Supports `--mode probe` (1 single 20-item online test, ~$0.03) to verify model ID,
-    exact output formatting, and comedic quality BEFORE spending Batch credits.
-  - Supports `--mode batch` using Anthropic Message Batches API (50% OFF + prompt caching)
-    with SQLite checkpointing (`cache/couch_fable_distill/distill.sqlite3`) so restarts
-    NEVER double-bill a single request.
-  - Hard USD budget ceiling (`--max-usd`, default $55.00).
-  - Compact `ID|REACTION` output format (zero wasted JSON punctuation tokens).
-  - Strict post-validation (ASCII, 30..118 chars, exact entity ref check, zero corporate
-    mascot hits, zero control-token leaks, zero PT/EN bleed).
+  - Builds deterministic prompt specs keyed by stable hash(game_id, cat, lang, variant).
+  - Supports `--mode probe` (20-item online check) and `--mode batch` (Anthropic Message Batches API).
+  - Write-before-submit intent tracking + orphan batch recovery on resume in
+    `cache/couch_fable_distill/distill.sqlite3` with cumulative spend cap (`--max-usd`).
 """
 from __future__ import annotations
 
@@ -29,12 +22,19 @@ import time
 import unicodedata
 import urllib.error
 import urllib.request
+import zlib
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from tools.dossier_pipeline.gemini_client import load_provider_api_key  # noqa: E402
+from tools.batch_safety import (  # noqa: E402
+    make_intent_id,
+    reconcile_submitting_intents,
+    stable_fable_pid,
+    submit_with_intent,
+)
 
 CACHE_DIR = ROOT / "cache" / "couch_fable_distill"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -265,88 +265,96 @@ def build_all_prompt_specs() -> list[dict]:
     ]
 
     specs: list[dict] = []
+    seen_pids: set[str] = set()
 
-    def add(cat: str, lang: str, prompt: str, refs: list[str], variant: int = 0):
-        pid = f"P{len(specs) + 1:06d}"
+    def add(entity_key: str, cat: str, lang: str, prompt: str, refs: list[str], variant: int = 0):
+        pid = stable_fable_pid(entity_key, cat, lang, variant)
+        v = variant
+        while pid in seen_pids:
+            v += 1
+            pid = stable_fable_pid(entity_key, cat, lang, v)
+        seen_pids.add(pid)
         specs.append({
             "pid": pid,
+            "game_id": entity_key,
             "cat": cat,
             "lang": lang,
             "prompt": prompt,
             "refs": refs,
-            "variant": variant,
+            "variant": v,
         })
 
-    # Top 1,200 flagship/classic/RA/BR games -> 10 rich reactions each (12,000)
-    # Remaining 4,920 catalog games -> 2 reactions each (9,840, 100% catalog coverage!)
-    for idx, g in enumerate(games):
+    # Per-game deterministic RNG & intrinsic flagship threshold (independent of catalog list order!)
+    FLAGSHIP_SCORE_THRESHOLD = 45
+    for g in games:
+        gid = g.get("id") or f"{g['plat']}_{g['title']}"
+        grng = random.Random(zlib.crc32(gid.encode("utf-8")) & 0xFFFFFFFF)
         title, plat = g["title"], g["plat"]
         h_pt = g["hook_pt"] or g["play_pt"]
         h_en = g["hook_en"] or g["play_en"]
         extras_pt = [x for x in g["secrets_pt"] + g["voices_pt"] + [g["trivia_pt"], g["audio_pt"], g["why_pt"]] if x]
         extras_en = [x for x in g["secrets_en"] + g["voices_en"] + [g["trivia_en"], g["audio_en"], g["why_en"]] if x]
-        is_flagship = idx < 1200
+        is_flagship = int(g.get("score") or 0) >= FLAGSHIP_SCORE_THRESHOLD
 
         p_st_pt = f"<PT> {title} | {plat} | <START> | {h_pt} <OUT>" if h_pt else f"<PT> {title} | {plat} | <START> <OUT>"
         p_st_en = f"<EN> {title} | {plat} | <START> | {h_en} <OUT>" if h_en else f"<EN> {title} | {plat} | <START> <OUT>"
 
         if is_flagship:
-            add("START", "PT", p_st_pt, [title], variant=0)
-            add("START", "EN", p_st_en, [title], variant=0)
+            add(gid, "START", "PT", p_st_pt, [title], variant=0)
+            add(gid, "START", "EN", p_st_en, [title], variant=0)
 
-            ls1, ls2 = rng.sample(life_states, 2)
-            add("LIFE", "PT", f"<PT> {title} | {plat} | <LIFE> | {ls1} <OUT>", [title, ls1], variant=0)
-            add("LIFE", "EN", f"<EN> {title} | {plat} | <LIFE> | {ls2} <OUT>", [title, ls2], variant=0)
+            ls1, ls2 = grng.sample(life_states, 2)
+            add(gid, "LIFE", "PT", f"<PT> {title} | {plat} | <LIFE> | {ls1} <OUT>", [title, ls1], variant=0)
+            add(gid, "LIFE", "EN", f"<EN> {title} | {plat} | <LIFE> | {ls2} <OUT>", [title, ls2], variant=0)
 
-            bs1, bs2 = rng.sample(boss_states, 2)
-            add("BOSS", "PT", f"<PT> {title} | {plat} | <BOSS> | {bs1} <OUT>", [title, bs1], variant=0)
-            add("BOSS", "EN", f"<EN> {title} | {plat} | <BOSS> | {bs2} <OUT>", [title, bs2], variant=0)
+            bs1, bs2 = grng.sample(boss_states, 2)
+            add(gid, "BOSS", "PT", f"<PT> {title} | {plat} | <BOSS> | {bs1} <OUT>", [title, bs1], variant=0)
+            add(gid, "BOSS", "EN", f"<EN> {title} | {plat} | <BOSS> | {bs2} <OUT>", [title, bs2], variant=0)
 
-            z1, z2 = rng.sample(zones_generic, 2)
-            add("ZONE", "PT", f"<PT> {title} | {plat} | <ZONE> | {z1} <OUT>", [title, z1], variant=0)
-            add("ZONE", "EN", f"<EN> {title} | {plat} | <ZONE> | {z2} <OUT>", [title, z2], variant=0)
+            z1, z2 = grng.sample(zones_generic, 2)
+            add(gid, "ZONE", "PT", f"<PT> {title} | {plat} | <ZONE> | {z1} <OUT>", [title, z1], variant=0)
+            add(gid, "ZONE", "EN", f"<EN> {title} | {plat} | <ZONE> | {z2} <OUT>", [title, z2], variant=0)
 
-            ep = rng.choice(extras_pt) if extras_pt else ""
-            ee = rng.choice(extras_en) if extras_en else ""
-            add("QUIET", "PT", f"<PT> {title} | {plat} | <QUIET> | {ep} <OUT>" if ep else f"<PT> {title} | {plat} | <QUIET> <OUT>", [title], variant=0)
-            add("QUIET", "EN", f"<EN> {title} | {plat} | <QUIET> | {ee} <OUT>" if ee else f"<EN> {title} | {plat} | <QUIET> <OUT>", [title], variant=0)
+            ep = grng.choice(extras_pt) if extras_pt else ""
+            ee = grng.choice(extras_en) if extras_en else ""
+            add(gid, "QUIET", "PT", f"<PT> {title} | {plat} | <QUIET> | {ep} <OUT>" if ep else f"<PT> {title} | {plat} | <QUIET> <OUT>", [title], variant=0)
+            add(gid, "QUIET", "EN", f"<EN> {title} | {plat} | <QUIET> | {ee} <OUT>" if ee else f"<EN> {title} | {plat} | <QUIET> <OUT>", [title], variant=0)
         else:
-            # Remaining 4,920 games -> 2 bespoke Fable reactions each (1 PT + 1 EN, balanced across categories)
-            mode = idx % 5
+            mode = grng.randrange(5)
             if mode == 0:
-                add("START", "PT", p_st_pt, [title], variant=0)
-                add("START", "EN", p_st_en, [title], variant=0)
+                add(gid, "START", "PT", p_st_pt, [title], variant=0)
+                add(gid, "START", "EN", p_st_en, [title], variant=0)
             elif mode == 1:
-                ls = rng.choice(life_states)
-                bs = rng.choice(boss_states)
-                add("LIFE", "PT", f"<PT> {title} | {plat} | <LIFE> | {ls} <OUT>", [title, ls], variant=0)
-                add("BOSS", "EN", f"<EN> {title} | {plat} | <BOSS> | {bs} <OUT>", [title, bs], variant=0)
+                ls = grng.choice(life_states)
+                bs = grng.choice(boss_states)
+                add(gid, "LIFE", "PT", f"<PT> {title} | {plat} | <LIFE> | {ls} <OUT>", [title, ls], variant=0)
+                add(gid, "BOSS", "EN", f"<EN> {title} | {plat} | <BOSS> | {bs} <OUT>", [title, bs], variant=0)
             elif mode == 2:
-                bs = rng.choice(boss_states)
-                ls = rng.choice(life_states)
-                add("BOSS", "PT", f"<PT> {title} | {plat} | <BOSS> | {bs} <OUT>", [title, bs], variant=0)
-                add("LIFE", "EN", f"<EN> {title} | {plat} | <LIFE> | {ls} <OUT>", [title, ls], variant=0)
+                bs = grng.choice(boss_states)
+                ls = grng.choice(life_states)
+                add(gid, "BOSS", "PT", f"<PT> {title} | {plat} | <BOSS> | {bs} <OUT>", [title, bs], variant=0)
+                add(gid, "LIFE", "EN", f"<EN> {title} | {plat} | <LIFE> | {ls} <OUT>", [title, ls], variant=0)
             elif mode == 3:
-                z1, z2 = rng.sample(zones_generic, 2)
-                add("ZONE", "PT", f"<PT> {title} | {plat} | <ZONE> | {z1} <OUT>", [title, z1], variant=0)
-                add("ZONE", "EN", f"<EN> {title} | {plat} | <ZONE> | {z2} <OUT>", [title, z2], variant=0)
+                z1, z2 = grng.sample(zones_generic, 2)
+                add(gid, "ZONE", "PT", f"<PT> {title} | {plat} | <ZONE> | {z1} <OUT>", [title, z1], variant=0)
+                add(gid, "ZONE", "EN", f"<EN> {title} | {plat} | <ZONE> | {z2} <OUT>", [title, z2], variant=0)
             else:
-                ep = rng.choice(extras_pt) if extras_pt else ""
-                ee = rng.choice(extras_en) if extras_en else ""
-                add("QUIET", "PT", f"<PT> {title} | {plat} | <QUIET> | {ep} <OUT>" if ep else f"<PT> {title} | {plat} | <QUIET> <OUT>", [title], variant=0)
-                add("QUIET", "EN", f"<EN> {title} | {plat} | <QUIET> | {ee} <OUT>" if ee else f"<EN> {title} | {plat} | <QUIET> <OUT>", [title], variant=0)
+                ep = grng.choice(extras_pt) if extras_pt else ""
+                ee = grng.choice(extras_en) if extras_en else ""
+                add(gid, "QUIET", "PT", f"<PT> {title} | {plat} | <QUIET> | {ep} <OUT>" if ep else f"<PT> {title} | {plat} | <QUIET> <OUT>", [title], variant=0)
+                add(gid, "QUIET", "EN", f"<EN> {title} | {plat} | <QUIET> | {ee} <OUT>" if ee else f"<EN> {title} | {plat} | <QUIET> <OUT>", [title], variant=0)
 
-    # 3,200 real RetroAchievements -> 6,400 reactions (3,200 PT + 3,200 EN)
     for gt, at in achs[:3200]:
-        add("ACH", "PT", f"<PT> {gt} | RETRO | <ACH> | {at} <OUT>", [gt, at], variant=0)
-        add("ACH", "EN", f"<EN> {gt} | RETRO | <ACH> | {at} <OUT>", [gt, at], variant=0)
+        ach_key = f"ach:{gt}:{at}"
+        add(ach_key, "ACH", "PT", f"<PT> {gt} | RETRO | <ACH> | {at} <OUT>", [gt, at], variant=0)
+        add(ach_key, "ACH", "EN", f"<EN> {gt} | RETRO | <ACH> | {at} <OUT>", [gt, at], variant=0)
 
-    # 3,500 real relations.json <NEXT> recommendations -> 7,000 reactions (3,500 PT + 3,500 EN)
     for g_src, g_dst in rels[:3500]:
         hp = g_dst["play_pt"] or g_dst["hook_pt"] or g_dst["why_pt"] or g_dst["plat"]
         he = g_dst["play_en"] or g_dst["hook_en"] or g_dst["why_en"] or g_dst["plat"]
-        add("NEXT", "PT", f"<PT> {g_src['title']} -> {g_dst['title']} | {g_dst['plat']} | <NEXT> | {hp} <OUT>", [g_src["title"], g_dst["title"]], variant=0)
-        add("NEXT", "EN", f"<EN> {g_src['title']} -> {g_dst['title']} | {g_dst['plat']} | <NEXT> | {he} <OUT>", [g_src["title"], g_dst["title"]], variant=0)
+        rel_key = f"rel:{g_src.get('id') or g_src['title']}:{g_dst.get('id') or g_dst['title']}"
+        add(rel_key, "NEXT", "PT", f"<PT> {g_src['title']} -> {g_dst['title']} | {g_dst['plat']} | <NEXT> | {hp} <OUT>", [g_src["title"], g_dst["title"]], variant=0)
+        add(rel_key, "NEXT", "EN", f"<EN> {g_src['title']} -> {g_dst['title']} | {g_dst['plat']} | <NEXT> | {he} <OUT>", [g_src["title"], g_dst["title"]], variant=0)
 
     return specs
 
@@ -440,8 +448,8 @@ def api_request(method: str, path: str, api_key: str, payload: dict | None = Non
         raise RuntimeError(f"HTTP {e.code} on {method} {url}: {body[:600]}") from e
 
 
-def ensure_db() -> sqlite3.Connection:
-    conn = sqlite3.connect(DB_PATH)
+def ensure_db(db_path: Path | None = None) -> sqlite3.Connection:
+    conn = sqlite3.connect(db_path or DB_PATH)
     conn.row_factory = sqlite3.Row
     with conn:
         conn.execute("""
@@ -453,12 +461,16 @@ def ensure_db() -> sqlite3.Connection:
                 n_reqs INTEGER NOT NULL,
                 n_items INTEGER NOT NULL,
                 cost_usd REAL DEFAULT 0.0,
+                est_cost_usd REAL DEFAULT 0.0,
                 results_url TEXT,
                 req_map_json TEXT NOT NULL,
                 created_at REAL NOT NULL,
                 updated_at REAL NOT NULL
             )
         """)
+        cols = {r[1] for r in conn.execute("PRAGMA table_info(batches)").fetchall()}
+        if "est_cost_usd" not in cols:
+            conn.execute("ALTER TABLE batches ADD COLUMN est_cost_usd REAL DEFAULT 0.0")
         conn.execute("""
             CREATE TABLE IF NOT EXISTS distilled_pairs (
                 pid TEXT PRIMARY KEY,
@@ -471,6 +483,35 @@ def ensure_db() -> sqlite3.Connection:
             )
         """)
     return conn
+
+
+def effective_spend_usd(conn: sqlite3.Connection) -> float:
+    """Cumulative confirmed spend PLUS in-flight/submitting estimated spend so budget cap is never overshot."""
+    row = conn.execute(
+        """
+        SELECT
+            COALESCE(SUM(cost_usd), 0.0) +
+            COALESCE(SUM(CASE WHEN status IN ('submitting', 'in_progress') THEN COALESCE(est_cost_usd, 0.0) ELSE 0.0 END), 0.0)
+        FROM batches
+        """
+    ).fetchone()
+    return float(row[0] or 0.0) if row else 0.0
+
+
+def migrate_legacy_pids(conn: sqlite3.Connection, specs: list[dict]) -> int:
+    """Map legacy positional P000001 PIDs to stable hash PIDs via exact saved prompt text (zero double billing!)."""
+    prompt_to_new_pid = {sp["prompt"]: sp["pid"] for sp in specs}
+    rows = conn.execute("SELECT pid, prompt FROM distilled_pairs WHERE pid LIKE 'P%'").fetchall()
+    migrated = 0
+    with conn:
+        for r in rows:
+            new_pid = prompt_to_new_pid.get(r["prompt"])
+            if new_pid and new_pid != r["pid"]:
+                exists = conn.execute("SELECT 1 FROM distilled_pairs WHERE pid=?", (new_pid,)).fetchone()
+                if not exists:
+                    conn.execute("UPDATE distilled_pairs SET pid=? WHERE pid=?", (new_pid, r["pid"]))
+                    migrated += 1
+    return migrated
 
 
 def run_probe(model: str, api_key: str) -> int:
@@ -529,6 +570,9 @@ def ingest_batch_results(conn: sqlite3.Connection, row: sqlite3.Row, api_key: st
         cid = obj.get("custom_id")
         res = obj.get("result") or {}
         if res.get("type") != "succeeded":
+            err_usage = (res.get("error") or {}).get("usage") or (res.get("message") or {}).get("usage") or {}
+            if err_usage:
+                batch_cost += calc_cost(model, err_usage, batch=True)
             continue
         msg = res.get("message") or {}
         usage = msg.get("usage") or {}
@@ -559,13 +603,57 @@ def export_jsonl(conn: sqlite3.Connection) -> int:
     return len(rows)
 
 
-def run_batch(model: str, api_key: str, max_usd: float, items_per_req: int, reqs_per_wave: int) -> int:
-    conn = ensure_db()
-    specs = build_all_prompt_specs()
+def run_batch(
+    model: str,
+    api_key: str,
+    max_usd: float,
+    items_per_req: int,
+    reqs_per_wave: int,
+    *,
+    conn: sqlite3.Connection | None = None,
+    specs: list[dict] | None = None,
+    poll_sleep_sec: float = 30.0,
+) -> int:
+    conn = conn or ensure_db()
+    specs = specs if specs is not None else build_all_prompt_specs()
+    migrated = migrate_legacy_pids(conn, specs)
+    if migrated:
+        print(f"Migrated {migrated} legacy positional PIDs to deterministic hash PIDs.", flush=True)
     print(f"Total target prompt specs: {len(specs)} (max_usd=${max_usd:.2f}, model={model})", flush=True)
 
-    # 1. First poll & ingest ANY existing open/ended batches (zero duplicate billing!)
+    # 0. Reconcile any 'submitting' intent rows left by a prior crash between POST and DB commit!
+    def reconcile_orphans() -> None:
+        sub_rows = conn.execute("SELECT batch_id, n_reqs, created_at FROM batches WHERE status='submitting'").fetchall()
+        if not sub_rows:
+            return
+        tracked = {
+            r[0]
+            for r in conn.execute("SELECT batch_id FROM batches WHERE status != 'submitting'").fetchall()
+        }
+        intents = [
+            {"intent_id": r["batch_id"], "n_reqs": r["n_reqs"], "created_at": r["created_at"]}
+            for r in sub_rows
+        ]
+        res = reconcile_submitting_intents(
+            intents,
+            list_remote_batches=lambda: (api_request("GET", "/messages/batches?limit=50", api_key) or {}).get("data", []),
+            tracked_batch_ids=tracked,
+            adopt_intent=lambda iid, rid: conn.execute(
+                "UPDATE batches SET batch_id=?, status='in_progress', updated_at=? WHERE batch_id=?",
+                (rid, time.time(), iid),
+            ),
+            abandon_intent=lambda iid: conn.execute(
+                "UPDATE batches SET status='failed', updated_at=? WHERE batch_id=?",
+                (time.time(), iid),
+            ),
+        )
+        conn.commit()
+        if res["adopted"] or res["abandoned"]:
+            print(f"[RECOVERY] Reconciled interrupted intents: {res}", flush=True)
+
+    # 1. First recover orphans, then poll & ingest ANY existing open/ended batches (zero duplicate billing!)
     def poll_open_batches() -> float:
+        reconcile_orphans()
         while True:
             open_rows = conn.execute("SELECT * FROM batches WHERE status NOT IN ('ingested', 'failed', 'canceled')").fetchall()
             if not open_rows:
@@ -584,19 +672,20 @@ def run_batch(model: str, api_key: str, max_usd: float, items_per_req: int, reqs
                         )
                     r_fresh = conn.execute("SELECT * FROM batches WHERE batch_id=?", (bid,)).fetchone()
                     added, bcost = ingest_batch_results(conn, r_fresh, api_key)
-                    tot_cost = conn.execute("SELECT COALESCE(SUM(cost_usd), 0.0) FROM batches").fetchone()[0]
+                    tot_cost = effective_spend_usd(conn)
                     tot_pairs = conn.execute("SELECT COUNT(*) FROM distilled_pairs").fetchone()[0]
                     print(f"[INGESTED {bid}] +{added} pairs | batch=${bcost:.2f} | total=${tot_cost:.2f} | total_pairs={tot_pairs}", flush=True)
                 else:
                     any_in_progress = True
                     print(f"[POLL {bid}] status={st} counts={rc}", flush=True)
-            if any_in_progress:
-                time.sleep(30)
-        return float(conn.execute("SELECT COALESCE(SUM(cost_usd), 0.0) FROM batches").fetchone()[0])
+            if any_in_progress and poll_sleep_sec > 0:
+                time.sleep(poll_sleep_sec)
+        return effective_spend_usd(conn)
 
     spent = poll_open_batches()
     done_pids = {r[0] for r in conn.execute("SELECT pid FROM distilled_pairs").fetchall()}
-    remaining = [sp for sp in specs if sp["pid"] not in done_pids]
+    done_prompts = {r[0] for r in conn.execute("SELECT prompt FROM distilled_pairs").fetchall()}
+    remaining = [sp for sp in specs if sp["pid"] not in done_pids and sp["prompt"] not in done_prompts]
     print(f"Already completed: {len(done_pids)} | Remaining: {len(remaining)} | Spent so far: ${spent:.2f}", flush=True)
 
     if not remaining:
@@ -604,12 +693,11 @@ def run_batch(model: str, api_key: str, max_usd: float, items_per_req: int, reqs
         print(f"ALL DONE! Exported {n_exp} Fable-distilled pairs -> {EXPORT_PATH}", flush=True)
         return 0
 
-    # Group remaining into chunks of `items_per_req` (30 prompts per request -> crisp, high variety, low input cost)
     req_chunks = [remaining[i : i + items_per_req] for i in range(0, len(remaining), items_per_req)]
     wave_num = int(conn.execute("SELECT COALESCE(MAX(wave), 0) FROM batches").fetchone()[0])
 
     for wi in range(0, len(req_chunks), reqs_per_wave):
-        spent = float(conn.execute("SELECT COALESCE(SUM(cost_usd), 0.0) FROM batches").fetchone()[0])
+        spent = effective_spend_usd(conn)
         if spent >= max_usd:
             print(f"BUDGET CAP REACHED (${spent:.2f} >= ${max_usd:.2f}) — stopping cleanly!", flush=True)
             break
@@ -632,21 +720,39 @@ def run_batch(model: str, api_key: str, max_usd: float, items_per_req: int, reqs
                 },
             })
 
-        print(f"[SUBMIT Wave {wave_num}] {len(requests_payload)} batch reqs ({sum(len(c) for c in wave_chunks)} reactions) to {model}...", flush=True)
-        resp = api_request("POST", "/messages/batches", api_key, {"requests": requests_payload}, timeout=180)
-        bid = resp["id"]
-        with conn:
-            conn.execute(
-                "INSERT INTO batches (batch_id, model, wave, status, n_reqs, n_items, cost_usd, results_url, req_map_json, created_at, updated_at) "
-                "VALUES (?, ?, ?, 'in_progress', ?, ?, 0.0, NULL, ?, ?, ?)",
-                (bid, model, wave_num, len(requests_payload), sum(len(c) for c in wave_chunks), json.dumps(req_map), time.time(), time.time()),
-            )
+        n_items_wave = sum(len(c) for c in wave_chunks)
+        est_wave_usd = round((n_items_wave / 1000.0) * 2.40, 4)
+        print(f"[SUBMIT Wave {wave_num}] {len(requests_payload)} batch reqs ({n_items_wave} reactions, est=${est_wave_usd:.2f}) to {model}...", flush=True)
+
+        intent_id = make_intent_id(f"fable_w{wave_num:02d}")
+        now_ts = time.time()
+
+        def _record_intent(iid: str) -> None:
+            with conn:
+                conn.execute(
+                    "INSERT INTO batches (batch_id, model, wave, status, n_reqs, n_items, cost_usd, est_cost_usd, results_url, req_map_json, created_at, updated_at) "
+                    "VALUES (?, ?, ?, 'submitting', ?, ?, 0.0, ?, NULL, ?, ?, ?)",
+                    (iid, model, wave_num, len(requests_payload), n_items_wave, est_wave_usd, json.dumps(req_map), now_ts, now_ts),
+                )
+
+        def _finalize_intent(iid: str, real_bid: str) -> None:
+            with conn:
+                conn.execute(
+                    "UPDATE batches SET batch_id=?, status='in_progress', updated_at=? WHERE batch_id=?",
+                    (real_bid, time.time(), iid),
+                )
+
+        bid = submit_with_intent(
+            intent_id=intent_id,
+            record_intent=_record_intent,
+            submit_remote=lambda: str(api_request("POST", "/messages/batches", api_key, {"requests": requests_payload}, timeout=180)["id"]),
+            finalize_intent=_finalize_intent,
+        )
         print(f"[SUBMITTED Wave {wave_num}] batch_id={bid}", flush=True)
-        # Wait for this wave to finish & verify exact spend before submitting next wave!
         poll_open_batches()
 
     n_exp = export_jsonl(conn)
-    tot_cost = float(conn.execute("SELECT COALESCE(SUM(cost_usd), 0.0) FROM batches").fetchone()[0])
+    tot_cost = effective_spend_usd(conn)
     print(f"=== DISTILLATION COMPLETE: {n_exp} Fable 5.2 pairs | total_cost=${tot_cost:.2f} | file={EXPORT_PATH} ===", flush=True)
     return 0
 

@@ -22,10 +22,16 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from tools.build_fable_pack import norm_key, parse_prompt_parts  # noqa: E402
+from tools.batch_safety import (  # noqa: E402
+    make_intent_id,
+    reconcile_submitting_intents,
+    submit_with_intent,
+)
 from tools.distill_couch_fable import (  # noqa: E402
     EXPORT_PATH,
     SYSTEM_PROMPT,
     api_request,
+    effective_spend_usd,
     ensure_db,
     export_jsonl,
     format_user_batch_prompt,
@@ -84,6 +90,24 @@ def main() -> int:
     baseline_spend = float(conn.execute("SELECT COALESCE(SUM(cost_usd), 0.0) FROM batches").fetchone()[0])
 
     def poll_open() -> float:
+        sub_rows = conn.execute("SELECT batch_id, n_reqs, created_at FROM batches WHERE status='submitting'").fetchall()
+        if sub_rows:
+            tracked = {r[0] for r in conn.execute("SELECT batch_id FROM batches WHERE status != 'submitting'").fetchall()}
+            intents = [{"intent_id": r["batch_id"], "n_reqs": r["n_reqs"], "created_at": r["created_at"]} for r in sub_rows]
+            reconcile_submitting_intents(
+                intents,
+                list_remote_batches=lambda: (api_request("GET", "/messages/batches?limit=50", api_key) or {}).get("data", []),
+                tracked_batch_ids=tracked,
+                adopt_intent=lambda iid, rid: conn.execute(
+                    "UPDATE batches SET batch_id=?, status='in_progress', updated_at=? WHERE batch_id=?",
+                    (rid, time.time(), iid),
+                ),
+                abandon_intent=lambda iid: conn.execute(
+                    "UPDATE batches SET status='failed', updated_at=? WHERE batch_id=?",
+                    (time.time(), iid),
+                ),
+            )
+            conn.commit()
         while True:
             open_rows = conn.execute("SELECT * FROM batches WHERE status NOT IN ('ingested', 'failed', 'canceled')").fetchall()
             if not open_rows:
@@ -123,7 +147,7 @@ def main() -> int:
         if not specs:
             print(f"[{label}] 0 missing — skipping!", flush=True)
             continue
-        run_spent = float(conn.execute("SELECT COALESCE(SUM(cost_usd), 0.0) FROM batches").fetchone()[0]) - baseline_spend
+        run_spent = effective_spend_usd(conn) - baseline_spend
         rem_usd = args.max_usd - run_spent
         if rem_usd < 0.50:
             print(f"[{label}] Budget cap reached (run_spent=${run_spent:.2f} >= ${args.max_usd:.2f}) — stopping cleanly!", flush=True)
@@ -155,15 +179,32 @@ def main() -> int:
                 },
             })
 
-        print(f"[SUBMIT {label}] Wave {wave_num}: {len(req_payload)} reqs ({len(specs)} reactions) to {args.model}...", flush=True)
-        resp = api_request("POST", "/messages/batches", api_key, {"requests": req_payload}, timeout=180)
-        bid = resp["id"]
-        with conn:
-            conn.execute(
-                "INSERT INTO batches (batch_id, model, wave, status, n_reqs, n_items, cost_usd, results_url, req_map_json, created_at, updated_at) "
-                "VALUES (?, ?, ?, 'in_progress', ?, ?, 0.0, NULL, ?, ?, ?)",
-                (bid, args.model, wave_num, len(req_payload), len(specs), json.dumps(req_map), time.time(), time.time()),
-            )
+        est_wave_usd = round((len(specs) / 1000.0) * 2.40, 4)
+        print(f"[SUBMIT {label}] Wave {wave_num}: {len(req_payload)} reqs ({len(specs)} reactions, est=${est_wave_usd:.2f}) to {args.model}...", flush=True)
+        intent_id = make_intent_id(f"starts_w{wave_num:02d}")
+        now_ts = time.time()
+
+        def _rec_int(iid: str) -> None:
+            with conn:
+                conn.execute(
+                    "INSERT INTO batches (batch_id, model, wave, status, n_reqs, n_items, cost_usd, est_cost_usd, results_url, req_map_json, created_at, updated_at) "
+                    "VALUES (?, ?, ?, 'submitting', ?, ?, 0.0, ?, NULL, ?, ?, ?)",
+                    (iid, args.model, wave_num, len(req_payload), len(specs), est_wave_usd, json.dumps(req_map), now_ts, now_ts),
+                )
+
+        def _fin_int(iid: str, real_bid: str) -> None:
+            with conn:
+                conn.execute(
+                    "UPDATE batches SET batch_id=?, status='in_progress', updated_at=? WHERE batch_id=?",
+                    (real_bid, time.time(), iid),
+                )
+
+        bid = submit_with_intent(
+            intent_id=intent_id,
+            record_intent=_rec_int,
+            submit_remote=lambda: str(api_request("POST", "/messages/batches", api_key, {"requests": req_payload}, timeout=180)["id"]),
+            finalize_intent=_fin_int,
+        )
         print(f"[SUBMITTED {label}] batch_id={bid}", flush=True)
         poll_open()
 

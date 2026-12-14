@@ -28,6 +28,8 @@ from typing import Any
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
 
+from studio.env_config import atomic_write_text, calculate_unified_cost_usd
+from tools.batch_safety import find_orphan_batch, make_intent_id, submit_with_intent
 from tools.dossier_pipeline.anthropic_batch_runner import download_batch_results_jsonl
 from tools.dossier_pipeline.gemini_client import AnthropicDossierClient, load_provider_api_key
 
@@ -166,17 +168,55 @@ def main() -> int:
 
     if BATCH_STATE.is_file():
         st = json.loads(BATCH_STATE.read_text("utf-8"))
-        if st.get("status") != "ingested" and st.get("batch_id"):
+        if st.get("status") == "submitting":
+            remote = (client._request_json("GET", "messages/batches?limit=30", count_against_quota=False) or {}).get("data", [])
+            found = find_orphan_batch(
+                remote,
+                created_after_ts=float(st.get("created_at") or 0.0),
+                expected_reqs=int(st.get("n_reqs") or len(st.get("chunks_map") or {})),
+            )
+            if found:
+                batch_id = found
+                chunks_map = st["chunks_map"]
+                st["batch_id"] = found
+                st["status"] = "submitted"
+                atomic_write_text(BATCH_STATE, json.dumps(st, ensure_ascii=False))
+                print(f"[RECOVERY] Adopted orphan X translation batch {batch_id}!", flush=True)
+        elif st.get("status") != "ingested" and st.get("batch_id"):
             batch_id = st["batch_id"]
             chunks_map = st["chunks_map"]
             print(f"Resuming in-flight translation batch {batch_id} ({len(chunks_map)} chunks)...", flush=True)
 
+    conn.execute("""
+        CREATE TABLE IF NOT EXISTS x_translation_spend (
+            batch_id TEXT PRIMARY KEY,
+            cost_usd REAL NOT NULL,
+            updated_at TEXT NOT NULL
+        )
+    """)
+    conn.commit()
+    cum_spent = float(conn.execute("SELECT COALESCE(SUM(cost_usd), 0.0) FROM x_translation_spend").fetchone()[0] or 0.0)
+
     if not batch_id:
+        if cum_spent >= args.max_usd:
+            print(f"BUDGET CAP REACHED (${cum_spent:.2f} >= ${args.max_usd:.2f}) — refusing to submit new X translation batch!", flush=True)
+            conn.close()
+            return 0
         targets = collect_target_posts(conn, only_non_en_pt=args.only_non_en_pt)
         if not targets:
             print("All target X posts are already translated!", flush=True)
             conn.close()
             return 0
+
+        est_usd_batch = round((len(targets) / 1000.0) * 0.40, 4)
+        if cum_spent + est_usd_batch > args.max_usd:
+            max_targets = max(0, int(((args.max_usd - cum_spent) / 0.40) * 1000))
+            if max_targets == 0:
+                print(f"BUDGET CAP: remaining ${args.max_usd - cum_spent:.2f} too small for new batch.", flush=True)
+                conn.close()
+                return 0
+            print(f"Trimming targets {len(targets)} -> {max_targets} to stay under --max-usd=${args.max_usd:.2f}", flush=True)
+            targets = targets[:max_targets]
 
         print(f"Preparing Haiku 5.5 Batch for {len(targets)} X posts (chunk_size={args.chunk_size})...", flush=True)
         requests: list[dict[str, Any]] = []
@@ -213,11 +253,48 @@ def main() -> int:
             }
             requests.append({"custom_id": cid, "params": params})
 
-        res = client._request_json("POST", "messages/batches", payload={"requests": requests}, count_against_quota=False)
-        batch_id = res["id"]
-        BATCH_STATE.write_text(
-            json.dumps({"batch_id": batch_id, "status": "submitted", "model": args.model, "chunks_map": chunks_map}, ensure_ascii=False),
-            encoding="utf-8",
+        intent_id = make_intent_id("xtr")
+        now_ts = time.time()
+
+        def _rec_x(iid: str) -> None:
+            atomic_write_text(
+                BATCH_STATE,
+                json.dumps(
+                    {
+                        "intent_id": iid,
+                        "batch_id": None,
+                        "status": "submitting",
+                        "model": args.model,
+                        "n_reqs": len(requests),
+                        "created_at": now_ts,
+                        "chunks_map": chunks_map,
+                    },
+                    ensure_ascii=False,
+                ),
+            )
+
+        def _fin_x(iid: str, real_bid: str) -> None:
+            atomic_write_text(
+                BATCH_STATE,
+                json.dumps(
+                    {
+                        "intent_id": iid,
+                        "batch_id": real_bid,
+                        "status": "submitted",
+                        "model": args.model,
+                        "n_reqs": len(requests),
+                        "created_at": now_ts,
+                        "chunks_map": chunks_map,
+                    },
+                    ensure_ascii=False,
+                ),
+            )
+
+        batch_id = submit_with_intent(
+            intent_id=intent_id,
+            record_intent=_rec_x,
+            submit_remote=lambda: str((client._request_json("POST", "messages/batches", payload={"requests": requests}, count_against_quota=False) or {}).get("id") or ""),
+            finalize_intent=_fin_x,
         )
         print(f"Submitted Anthropic Batch {batch_id}: {len(requests)} requests covering {len(targets)} X posts!", flush=True)
 
@@ -286,10 +363,6 @@ def main() -> int:
                 saved_ok += 1
             else:
                 saved_noise += 1
-    conn.commit()
-    conn.close()
-
-    from studio.env_config import atomic_write_text, calculate_unified_cost_usd
     est_usd = calculate_unified_cost_usd(
         args.model,
         tokens_in=in_tok + cache_read + cache_create,
@@ -298,6 +371,12 @@ def main() -> int:
         cache_write_tokens=cache_create,
         batch=True,
     )
+    conn.execute(
+        "INSERT OR REPLACE INTO x_translation_spend (batch_id, cost_usd, updated_at) VALUES (?, ?, ?)",
+        (batch_id, round(est_usd, 6), now),
+    )
+    conn.commit()
+    conn.close()
     atomic_write_text(
         BATCH_STATE,
         json.dumps({
