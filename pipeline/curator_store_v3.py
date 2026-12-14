@@ -414,6 +414,58 @@ def parse_typed_blocks(text: str, lang_tag: str, trivia: str = "", sources: str 
     return blocks
 
 
+# Dossiers also contain internal research notes and uncertainty flags. Keep the
+# entire sentence out of the magazine (never strip a caveat from a claim).
+RESEARCH_NOTE = re.compile(
+    r"metadados|metadata|fontes|recuperad[oa]s?\b|verifica[çd]|pesquisa|"
+    r"não (?:foram|foi) (?:confirmad|documentad)|não (?:há|temos) (?:dados|informações|detalhes)|"
+    r"dados disponíveis|registros disponíveis|não constam|sem confirmação|não estão documentad|"
+    r"\bsources?\b|retrieved|research|verifi(?:ed|cation)|not (?:been )?(?:confirmed|documented)|"
+    r"no (?:reliable )?(?:data|information|details)|available data|unconfirmed|before publication",
+    re.I,
+)
+
+
+def feature_paragraph(part):
+    sentences = re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Þ])", scrub_clean_text(part))
+    return " ".join(sentence for sentence in sentences if not RESEARCH_NOTE.search(sentence))
+
+
+def feature_blocks(ex, games, dossiers, lang):
+    """Build illustrated chapters offline. IMAGE order matches the exact-ID game list."""
+    blocks = parse_typed_blocks(ex["body_" + lang], lang)
+    captions = ex.get("chapters_" + lang)
+    if captions and len(captions) != len(games):
+        raise ValueError(f"{ex['id']}: chapter count mismatch")
+    sources = [ex["sources"]] if ex.get("sources") else []
+    seen = set()
+    for i, game in enumerate(games):
+        doc = dossiers[game["id"]]
+        caption = captions[i] if captions else game["title"]
+        blocks.append((C3BLK_IMAGE, len(blocks) + 1, caption))
+        start = len(blocks)
+        custom = ex.get("editorial", {}).get(game["id"], {}).get(lang)
+        sections = [custom] if custom else [doc.get(key + "_" + lang, "") for key in
+                                           ("why", "play", "dev", "launch", "legacy", "today")]
+        for section in sections:
+            for part in section.split("||"):
+                body = part.strip() if custom else feature_paragraph(part)
+                if not body or body in seen:
+                    continue
+                seen.add(body)
+                blocks.append((C3BLK_PARAGRAPH, len(blocks) + 1, body))
+        if len(blocks) == start:
+            raise ValueError(f"{ex['id']}: no {lang} text for {game['id']}")
+        source = doc.get("sources") or game["sources"]
+        if source and source not in sources:
+            sources.append(source)
+    blocks.append((C3BLK_HEADING, len(blocks) + 1,
+                   "FONTES E ACERVO" if lang == "pt" else "SOURCES AND ARCHIVE"))
+    for source in sources:
+        blocks.append((C3BLK_SOURCE, len(blocks) + 1, source))
+    return blocks
+
+
 SECRET_TAG_CODE = {
     "VERIFIED_CODE": 1,
     "REGIONAL_DIFF": 2,
@@ -657,6 +709,11 @@ def main(argv: list[str] | None = None) -> None:
         except Exception as _e:
             print(f"Warning: local_opinions_overlay load skipped: {_e}", flush=True)
     exhibits_db = json.loads((DATA / "museum_exhibitions.json").read_text("utf-8")) if (DATA / "museum_exhibitions.json").is_file() else []
+    if (DATA / "museum_features.json").is_file():
+        features = json.loads((DATA / "museum_features.json").read_text("utf-8"))
+        exhibits_db.extend(features)
+        if len({ex["id"] for ex in exhibits_db}) != len(exhibits_db):
+            raise ValueError("Duplicate museum exhibit ID")
     gal_manifest = json.loads((DATA / "gallery_manifest.json").read_text("utf-8")) if (DATA / "gallery_manifest.json").is_file() else {}
     deep_dossiers = json.loads((DATA / "deep_dossiers.json").read_text("utf-8")) if (DATA / "deep_dossiers.json").is_file() else {}
     year_prov = json.loads((DATA / "year_provenance.json").read_text("utf-8")) if (DATA / "year_provenance.json").is_file() else {}
@@ -1119,10 +1176,15 @@ def main(argv: list[str] | None = None) -> None:
     exhibit_games_flat: list[int] = []
     exhibit_bodies: list[bytes] = []
     for ex in exhibits_db:
+        feature = ex["id"].startswith("ex_long_")
         eg_start = len(exhibit_games_flat)
         eg_seen = set()
         for ref in ex.get("games", []):
-            if ":" in ref:
+            if feature:
+                gi = id_to_idx[ref]
+                if gi in eg_seen or not games[gi]["avail"] or not (games[gi]["orig_path"] or games[gi]["ptbr_path"]):
+                    raise ValueError(f"{ex['id']}: duplicate or unavailable game {ref}")
+            elif ":" in ref:
                 rp, rq = ref.split(":", 1)
                 gi = find_best_game(norm_plat(rp), rq)
             else:
@@ -1133,8 +1195,17 @@ def main(argv: list[str] | None = None) -> None:
         eg_cnt = len(exhibit_games_flat) - eg_start
 
         # Build lazy exhibition body blob ("EXH3" + u16 ben + u16 bpt + blocks + UTF-8 text)
-        eb_en = parse_typed_blocks(ex.get("body_en", ""), "en", sources=ex.get("sources", ""))
-        eb_pt = parse_typed_blocks(ex.get("body_pt", ""), "pt", sources=ex.get("sources", ""))
+        if feature:
+            linked = [games[gi] for gi in exhibit_games_flat[eg_start:]]
+            if not linked:
+                raise ValueError(f"{ex['id']}: missing game")
+            eb_en = feature_blocks(ex, linked, deep_dossiers, "en")
+            eb_pt = feature_blocks(ex, linked, deep_dossiers, "pt")
+            if not ex.get("era"):
+                ex["era"] = " / ".join(dict.fromkeys(g["plat"].upper() for g in linked))
+        else:
+            eb_en = parse_typed_blocks(ex.get("body_en", ""), "en", sources=ex.get("sources", ""))
+            eb_pt = parse_typed_blocks(ex.get("body_pt", ""), "pt", sources=ex.get("sources", ""))
         raw = bytearray()
         hdr_sz = 8 + (len(eb_en) + len(eb_pt)) * 16
         text_buf = bytearray()
@@ -1153,6 +1224,8 @@ def main(argv: list[str] | None = None) -> None:
             o, l = add_t(txt)
             raw.extend(struct.pack("<BBHIII", kind, 0, bid, o, l, 0))
         raw.extend(text_buf)
+        if len(raw) > 128 * 1024:
+            raise ValueError(f"{ex['id']}: exceeds CDB3_MAX_EXH_BODY")
         exhibit_bodies.append(bytes(raw))
 
         exhibit_hdrs.append({
@@ -1166,7 +1239,7 @@ def main(argv: list[str] | None = None) -> None:
             "hook_pt_str": sp.add(ex.get("hook_pt", "")),
             "sources_str": sp.add(ex.get("sources", "")),
             "game_start": eg_start, "game_count": eg_cnt,
-            "flags": 1 if ex.get("brazil_track") else 0,
+            "flags": int(bool(ex.get("brazil_track"))) | (2 if feature else 0),
         })
 
     # Collections

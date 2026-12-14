@@ -51,36 +51,56 @@ static int  g_article_last_large = -1;
 static int  g_article_last_font  = -1;
 
 /* Curator Magazine category filter (sub_tab == 3) */
-static int  g_mag_cat = 0; /* 0=All, 1=Brazil, 2=Hardware, 3=Genres, 4=Music & Studios, 5=Franchises */
+static int g_mag_cat = 0;
+static uint16_t mag_idx[CDB3_MAX_EXHIBITS];
+static const StrId mag_cats[] = {
+    STR_MAG_ALL, STR_MAG_FEATURES, STR_MAG_ECONOMY, STR_MAG_BRAZIL,
+    STR_MAG_HARDWARE, STR_MAG_GENRES, STR_MAG_MUSIC, STR_MAG_FRANCHISES
+};
+#define MAG_CAT_COUNT ((int)(sizeof(mag_cats) / sizeof(mag_cats[0])))
 
 static int mag_exhibit_matches_cat(int ei, int cat) {
     if (!g_cdb3.loaded || ei < 0 || (uint32_t)ei >= g_cdb3.exhibit_count) return 0;
-    if (cat == 0) return 1;
+    if (mag_cats[cat] == STR_MAG_ALL) return 1;
     const Cdb3ExhibitHdr *ex = &g_cdb3.exhibits[ei];
     const char *cat_en = c3_str(ex->cat_en_str);
-    if (cat == 1) return ((ex->flags & 1u) != 0 || strcasestr(cat_en, "Brazil") != NULL);
-    if (cat == 2) return (strcasestr(cat_en, "Hardware") || strcasestr(cat_en, "Audio") ||
+    if (mag_cats[cat] == STR_MAG_FEATURES) return (ex->flags & CDB3_EXH_FEATURE) != 0;
+    if (mag_cats[cat] == STR_MAG_ECONOMY) return strcasestr(cat_en, "Economy") != NULL;
+    if (mag_cats[cat] == STR_MAG_BRAZIL) return ((ex->flags & 1u) != 0 || strcasestr(cat_en, "Brazil") != NULL);
+    if (mag_cats[cat] == STR_MAG_HARDWARE) return (strcasestr(cat_en, "Hardware") || strcasestr(cat_en, "Audio") ||
                           strcasestr(cat_en, "Visual") || strcasestr(cat_en, "Handheld") ||
                           strcasestr(cat_en, "Console") || strcasestr(cat_en, "Philosophy"));
-    if (cat == 3) return (strcasestr(cat_en, "Genre") || strcasestr(cat_en, "Design") ||
+    if (mag_cats[cat] == STR_MAG_GENRES) return (strcasestr(cat_en, "Genre") || strcasestr(cat_en, "Design") ||
                           strcasestr(cat_en, "Multiplayer") || strcasestr(cat_en, "Arcade") ||
                           strcasestr(cat_en, "Speed") || strcasestr(cat_en, "Mood") ||
                           strcasestr(cat_en, "Strategy") || strcasestr(cat_en, "History"));
-    if (cat == 4) return (strcasestr(cat_en, "Music") || strcasestr(cat_en, "Audio") ||
+    if (mag_cats[cat] == STR_MAG_MUSIC) return (strcasestr(cat_en, "Music") || strcasestr(cat_en, "Audio") ||
                           strcasestr(cat_en, "Creators") || strcasestr(cat_en, "Philosophy"));
-    if (cat == 5) return (strcasestr(cat_en, "Franchise") || strcasestr(cat_en, "Cultural") ||
+    if (mag_cats[cat] == STR_MAG_FRANCHISES) return (strcasestr(cat_en, "Franchise") || strcasestr(cat_en, "Cultural") ||
                           strcasestr(cat_en, "Licensed") || strcasestr(cat_en, "Curator"));
     return 1;
 }
 
-static int mag_build_list(int *out_idx, int max_out) {
-    if (!g_cdb3.loaded || !out_idx || max_out <= 0) return 0;
+static int mag_build_list(void) {
+    if (!g_cdb3.loaded) return 0;
     int cnt = 0;
-    for (uint32_t i = 0; i < g_cdb3.exhibit_count && cnt < max_out; i++) {
+    for (uint32_t i = 0; i < g_cdb3.exhibit_count; i++) {
         int ei = (int)((i + (unsigned)g_home_session_seed) % g_cdb3.exhibit_count);
-        if (mag_exhibit_matches_cat(ei, g_mag_cat)) out_idx[cnt++] = ei;
+        if (mag_exhibit_matches_cat(ei, g_mag_cat)) mag_idx[cnt++] = (uint16_t)ei;
     }
     return cnt;
+}
+
+/* Older stores may not have any features. Never strand a reader in an empty filter. */
+static int mag_next_category(int direction) {
+    int cat = g_mag_cat;
+    do {
+        cat = (cat + direction + MAG_CAT_COUNT) % MAG_CAT_COUNT;
+        if (!cat) break;
+        for (uint32_t i = 0; i < g_cdb3.exhibit_count; i++)
+            if (mag_exhibit_matches_cat((int)i, cat)) return cat;
+    } while (cat != g_mag_cat);
+    return cat;
 }
 
 static int article_sound_chip_for_exhibit(const char *ex_id) {
@@ -1032,24 +1052,20 @@ static void render_museum(const CuratorPalette *P) {
         /* MODE 3: CURATOR MAGAZINE (Category Pills + Reading Bookmarks + Sound Museum & Passport Entries) */
         /* v7 LIVING MUSEUM — Decluttered Magazine Cover Stage (replaces 3 stacked SaaS pill rows!) */
         int pt = (g_prefs.language == LANG_PT);
-        static const StrId mag_cats[6] = {
-            STR_MAG_ALL, STR_MAG_BRAZIL, STR_MAG_HARDWARE, STR_MAG_GENRES, STR_MAG_MUSIC, STR_MAG_FRANCHISES
-        };
         int cat_y = body_y - 2;
-        int mag_idx[64];
-        int ecnt = mag_build_list(mag_idx, 64);
+        int ecnt = mag_build_list();
         if (g_st.sel >= ecnt) g_st.sel = ecnt > 0 ? ecnt - 1 : 0;
 
         /* Single refined editorial header strip: Magazine Issue Filter + clean Museum Wing portals */
         {
             char flbl[48];
-            snprintf(flbl, sizeof(flbl), "SEL · %s (%d)", T(mag_cats[g_mag_cat % 6]), ecnt);
+            snprintf(flbl, sizeof(flbl), "SEL · %s (%d)", T(mag_cats[g_mag_cat]), ecnt);
             int fw = typo_measure(TYPE_BADGE, flbl) + 16;
             int foc_c = (g_st.focus_zone == 3);
             fill_rounded(g_fb, 16, cat_y, fw, 24, 6, P->accent, 255);
             if (foc_c) draw_focus_ring(g_fb, P, 16, cat_y, fw, 24, 6, 1);
             draw_role_text(g_fb, 24, cat_y + 4, fw - 10, flbl, P->on_accent, TYPE_BADGE);
-            hit_add(16, cat_y, fw, 24, HIT_MAG_CAT, (g_mag_cat + 1) % 6, 0);
+            hit_add(16, cat_y, fw, 24, HIT_MAG_CAT, mag_next_category(1), 0);
 
             int ax = 16 + fw + 8;
             struct { const char *pt; const char *en; int hit; int arg; uint16_t col; } wings[5] = {
@@ -1242,12 +1258,75 @@ static void render_museum(const CuratorPalette *P) {
 }
 
 /* ---- SCREEN 7: LAZY VIRTUALIZED EXHIBITION VIEWER ---- */
+/* A chapter's picture, footer and controller actions share one catalog index. */
+static int g_article_body_y;
+static int g_article_return_px = -1;
+static int article_game(const Cdb3ExhibitHdr *ex, int pos) {
+    if (!ex || pos < 0 || pos >= ex->game_count) return -1;
+    uint32_t gi = g_cdb3.exhibit_games[ex->game_start + pos];
+    return gi < g_cdb3.game_count ? (int)gi : -1;
+}
+
+static int article_chapter(void) {
+    int k = 0;
+    for (unsigned i = 0; i < g_art_layout.image_count; i++)
+        if (g_article_body_y + g_art_layout.images[i].y <= g_article_scroll_px + 32) k = (int)i;
+    return k;
+}
+
+static void article_jump_chapter(int dir) {
+    int dest = dir > 0 ? g_article_max_px : 0;
+    for (unsigned i = 0; i < g_art_layout.image_count; i++) {
+        int y = g_article_body_y + g_art_layout.images[i].y;
+        if (dir > 0 && y > g_article_scroll_px + 32) { dest = y; break; }
+        if (dir < 0 && y < g_article_scroll_px - 32) dest = y;
+    }
+    g_article_scroll_px = dest > g_article_max_px ? g_article_max_px : dest;
+}
+
+static void article_draw_photos(const CuratorPalette *P, const Cdb3ExhibitHdr *ex,
+                                const Cdb3ExhibitBody *eb, const Cdb3Block *blocks,
+                                int cy, int top, int bottom) {
+    int pt = g_prefs.language == LANG_PT;
+    for (unsigned i = 0; i < g_art_layout.image_count; i++) {
+        int y = cy + g_art_layout.images[i].y;
+        if (y + ARTICLE_IMAGE_H <= top || y >= bottom) continue;
+        int gi = article_game(ex, (int)i);
+        if (gi < 0) continue;
+        const Cdb3Block *b = blocks + g_art_layout.images[i].block;
+        if (b->text_off >= eb->raw_len || b->text_len > eb->raw_len - b->text_off) continue;
+        const char *caption = (const char *)eb->raw_buf + b->text_off;
+        int old0 = g_clip_y0, old1 = g_clip_y1;
+        g_clip_y0 = top; g_clip_y1 = bottom;
+        fill_rect(g_fb, 26, y, 584, 1, P->separator);
+        char path[160], label[96];
+        gm_gameplay_path(gi, 0, path, sizeof(path));
+        const ResImgSlot *slot = NULL;
+        if (path[0] && res_art_query(path, RES_VAR_CARD, 1, &slot) == RES_ST_READY && slot)
+            res_blit_contained(g_fb, P, slot, 26, y + 7, 160, 120, 0);
+        else draw_game_cover(g_fb, P, gi, RES_VAR_CARD, 26, y + 7, 160, 120, 1);
+        snprintf(label, sizeof(label), "%s %02u / %02u   ·   %s",
+                 pt ? "CAPÍTULO" : "CHAPTER", i + 1, g_art_layout.image_count, gm_plat_name(gi));
+        draw_role_text(g_fb, 202, y + 9, 406, label, P->accent, TYPE_BADGE);
+        int h = draw_role_wrapped_clean(g_fb, 202, y + 32, 406, 2, gm_title(gi),
+                                        P->text, TYPE_ACTION, top, bottom);
+        if (strcmp(caption, gm_title(gi)) != 0)
+            draw_role_wrapped_clean(g_fb, 202, y + 36 + h, 406, 2, caption,
+                                    P->text2, TYPE_META, top, bottom);
+        g_clip_y0 = old0; g_clip_y1 = old1;
+        int y0 = y < top ? top : y;
+        int y1 = y + ARTICLE_IMAGE_H > bottom ? bottom : y + ARTICLE_IMAGE_H;
+        hit_add(26, y0, 584, y1 - y0, HIT_ARTICLE_GAME, gi, 0);
+    }
+}
+
 static void render_article(const CuratorPalette *P) {
     if (!g_cdb3.loaded || g_st.param < 0 || (uint32_t)g_st.param >= g_cdb3.exhibit_count) return;
     const Cdb3ExhibitHdr *ex = &g_cdb3.exhibits[g_st.param];
     const Cdb3ExhibitBody *eb = cdb3_peek_exhibit_body(g_st.param);   /* loaded in input handling */
 
-    int clip_y0 = 39, clip_y1 = C_H - 34, view_h = clip_y1 - clip_y0, content_w = C_W - 56;
+    int feature = eb && (ex->flags & CDB3_EXH_FEATURE);
+    int clip_y0 = 39, clip_y1 = C_H - (feature ? 64 : 34), view_h = clip_y1 - clip_y0, content_w = C_W - 56;
     int cy = clip_y0 + 10 - g_article_scroll_px;
     int start_y = cy;
 
@@ -1270,7 +1349,7 @@ static void render_article(const CuratorPalette *P) {
     }
 
     char tag[96];
-    snprintf(tag, sizeof(tag), "CURATOR MAGAZINE  ·  ISSUE %02d  ·  %s  ·  %s",
+    snprintf(tag, sizeof(tag), g_prefs.language == LANG_PT ? "CURATOR  ·  EDIÇÃO %02d  ·  %s  ·  %s" : "CURATOR  ·  ISSUE %02d  ·  %s  ·  %s",
              g_st.param + 1,
              g_prefs.language == LANG_PT ? c3_str(ex->cat_pt_str) : c3_str(ex->cat_en_str),
              c3_str(ex->era_str));
@@ -1302,7 +1381,7 @@ static void render_article(const CuratorPalette *P) {
     }
 
     /* Visual cover strip (cleanly framed, zero boxed clutter) */
-    if (ex->game_count > 0) {
+    if (!feature && ex->game_count > 0) {
         int show_n = ex->game_count > 4 ? 4 : (int)ex->game_count;
         int strip_h = 84, gap = 10, sw = (content_w - gap * (show_n - 1)) / show_n;
         if (cy + strip_h > clip_y0 && cy < clip_y1) {
@@ -1327,13 +1406,15 @@ static void render_article(const CuratorPalette *P) {
                       ^ ((uint64_t)(g_prefs.text_large ? 1 : 0) << 19) ^ ((uint64_t)content_w << 4)
                       ^ (uint64_t)g_cdb3.generation ^ 0x2000000000000000ULL;
         layout_ensure_blocks(okey, eb->raw_buf, eb->raw_len, blks, bcnt, content_w);
+        g_article_body_y = cy + g_article_scroll_px - clip_y0;
+        if (feature) article_draw_photos(P, ex, eb, blks, cy, clip_y0, clip_y1);
         int local_scroll = clip_y0 - cy;
         layout_draw_visible(g_fb, P, eb->raw_buf, eb->raw_len, 26, clip_y0, clip_y1, local_scroll);
         cy += g_art_layout.total_height + 10;
     }
 
     /* Referenced Games Visual Cover Cards (Zone 2) */
-    if (ex->game_count > 0) {
+    if (!feature && ex->game_count > 0) {
         cy += draw_section_hdr_vp(g_fb, P, 20, cy, content_w, T(STR_REFERENCED_GAMES), P->accent, 64, clip_y0, clip_y1);
         cy += 6;
         int cols = 2, gap = 10, cw = (content_w - gap) / cols, ch = 64;
@@ -1380,10 +1461,25 @@ static void render_article(const CuratorPalette *P) {
         fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
         fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
         int fx = 14;
-        if (g_st.focus_zone == 2) fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_GAME_DETAILS));
-        else                      fx = draw_action_hint(g_fb, P, fx, fy + 7, "D-Pad", g_prefs.language == LANG_PT ? "Rolar" : "Scroll");
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Página" : "Page");
-        fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Jogos" : "Games");
+        if (feature) {
+            int pt = g_prefs.language == LANG_PT;
+            int gi = article_game(ex, article_chapter());
+            fill_rect(g_fb, 0, fy - 32, C_W, 32, P->surface);
+            fill_rect(g_fb, 0, fy - 32, C_W, 1, P->separator);
+            if (gi >= 0) {
+                if (gm_avail(gi))
+                    fx = draw_action_hint(g_fb, P, fx, fy - 24, glyph_confirm(), T(STR_PLAY));
+                draw_role_text(g_fb, fx + 4, fy - 25, C_W - fx - 150, gm_title(gi), P->text, TYPE_ACTION);
+                draw_action_hint(g_fb, P, C_W - 132, fy - 24, "Y", pt ? "Ficha" : "Details");
+            }
+            fx = draw_action_hint(g_fb, P, 14, fy + 7, "L/R", pt ? "Página" : "Page");
+            fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2/R2", pt ? "Capítulo" : "Chapter");
+        } else {
+            if (g_st.focus_zone == 2) fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_GAME_DETAILS));
+            else                      fx = draw_action_hint(g_fb, P, fx, fy + 7, "D-Pad", g_prefs.language == LANG_PT ? "Rolar" : "Scroll");
+            fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Página" : "Page");
+            fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Jogos" : "Games");
+        }
         draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
         /* Reading progress percentage pill (or Read badge) on right side of footer */
         const UserReadingEntry *ur_cur = user_reading_get(c3_str(ex->id_str));

@@ -27,6 +27,8 @@
 #define CDB3_EXH_MAGIC        "EXH3"
 #define CDB3_DOSSIER_BUDGET   (512u * 1024u)  /* 0.50 MiB byte-budgeted LRU for active dossiers */
 #define CDB3_DOSSIER_SLOTS    6
+#define CDB3_MAX_EXHIBITS     2048u
+#define CDB3_EXH_FEATURE      2u
 #define CDB3_MAX_EXH_BODY     (128u * 1024u)
 
 /* Compact Index Row Flags */
@@ -120,7 +122,7 @@ typedef struct {
     uint32_t sources_str;
     uint32_t game_start;     /* into g_cdb3.exhibit_games[] (resolved game indices!) */
     uint16_t game_count;
-    uint16_t flags;          /* bit0 = brazil_track */
+    uint16_t flags;          /* bit0 = brazil_track, bit1 = illustrated feature */
     uint64_t body_off;       /* on-disk offset for lazy exhibition narrative body */
     uint32_t body_len;
     uint32_t body_crc32;
@@ -443,7 +445,7 @@ static int cdb3_open(const char *path) {
     uint32_t mig_cnt  = c3_rd32(hdr + 84);
 
     /* Sanity bounds (no arbitrary 3200 cap, protects against corrupt header overflow!) */
-    if (game_cnt > 100000u || exh_cnt > 2048u || col_cnt > 512u || year_cnt > 256u) { fclose(f); return 0; }
+    if (game_cnt > 100000u || exh_cnt > CDB3_MAX_EXHIBITS || col_cnt > 512u || year_cnt > 256u) { fclose(f); return 0; }
     if ((uint64_t)game_cnt * 56u != (uint64_t)idx_len) { fclose(f); return 0; }
     if (!c3_range_ok(idx_off, idx_len, file_size) ||
         !c3_range_ok(str_off, str_len, file_size) ||

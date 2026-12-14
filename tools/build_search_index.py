@@ -244,18 +244,18 @@ def load_cdb3(path: Path):
     return games
 
 def main(argv: list[str] | None = None):
-    global DATA_DIR, CDB3_PATH, DOSSIERS_PATH, EXHIBITS_PATH, OUT_CSX, OUT_SQLITE
+    global DATA, CDB3_PATH, DOSSIERS_PATH, EXHIBITS_PATH, OUT_CSX, OUT_SQLITE
     ap = argparse.ArgumentParser(description="Build CSX1 & SQLite search indexes from CDB3")
     ap.add_argument("--sd", "--sd-root", dest="sd", type=str, default=None, help="Optional SD root to sync curator_search.idx")
     ap.add_argument("--data-dir", type=Path, default=None, help="Optional curator-data directory override")
     args = ap.parse_args(argv)
     if args.data_dir is not None:
-        DATA_DIR = Path(args.data_dir)
-        CDB3_PATH = DATA_DIR / "curator_store.cdb3"
-        DOSSIERS_PATH = DATA_DIR / "deep_dossiers.json"
-        EXHIBITS_PATH = DATA_DIR / "museum_exhibitions.json"
-        OUT_CSX = DATA_DIR / "curator_search.idx"
-        OUT_SQLITE = DATA_DIR / "search_index.sqlite"
+        DATA = Path(args.data_dir)
+        CDB3_PATH = DATA / "curator_store.cdb3"
+        DOSSIERS_PATH = DATA / "deep_dossiers.json"
+        EXHIBITS_PATH = DATA / "museum_exhibitions.json"
+        OUT_CSX = DATA / "curator_search.idx"
+        OUT_SQLITE = DATA / "search_index.sqlite"
     sd_root = detect_sd_root(args.sd)
 
     t0 = time.time()
@@ -269,13 +269,16 @@ def main(argv: list[str] | None = None):
     # Load verified curated/wikipedia dossiers & exhibitions for richer semantic terms & relations
     dossiers = json.loads(DOSSIERS_PATH.read_text("utf-8")) if DOSSIERS_PATH.exists() else {}
     exhibits = json.loads(EXHIBITS_PATH.read_text("utf-8")) if EXHIBITS_PATH.exists() else []
+    feat_path = DATA / "museum_features.json"
+    if feat_path.is_file():
+        exhibits.extend(json.loads(feat_path.read_text("utf-8")))
 
     # Map game_id -> exhibition tags & sibling games in same exhibition
     exh_siblings = defaultdict(set)
     exh_terms = defaultdict(set)
     for ex in exhibits if isinstance(exhibits, list) else []:
         ex_games = [id_to_gi[gid] for gid in (ex.get("games") or []) if gid in id_to_gi]
-        cat_toks = tokenize(ex.get("category_pt", "") + " " + ex.get("title_pt", ""))
+        cat_toks = tokenize(ex.get("cat_pt", ex.get("category_pt", "")) + " " + ex.get("title_pt", ""))
         for gi in ex_games:
             for t in cat_toks[:6]:
                 if len(t) >= 4:

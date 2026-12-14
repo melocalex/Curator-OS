@@ -27,7 +27,12 @@ typedef struct {
     uint16_t block_id;
 } LayoutLine;
 
+#define ARTICLE_IMAGE_H 132
+#define ARTICLE_CHAPTERS 16
+
 typedef struct {
+    unsigned    image_count;
+    struct { int y; uint16_t block; } images[ARTICLE_CHAPTERS];
     uint64_t    owner_key;     /* uniquely identifies (game/exhibit, lang, width, large, gen) */
     LayoutLine *lines;
     uint32_t    line_cnt;
@@ -69,6 +74,7 @@ static void layout_ensure_blocks(uint64_t owner_key, const uint8_t *raw_buf, uin
     if (g_art_layout.owner_key == owner_key && g_art_layout.lines) return;
 
     g_art_layout.owner_key = owner_key;
+    g_art_layout.image_count = 0;
     g_art_layout.line_cnt = 0;
     g_art_layout.total_height = 0;
     g_art_layout.rebuilds++;
@@ -83,6 +89,15 @@ static void layout_ensure_blocks(uint64_t owner_key, const uint8_t *raw_buf, uin
         uint32_t avail = raw_len - blk->text_off;
         uint32_t tlen = blk->text_len < avail ? blk->text_len : avail;
         const char *base = (const char *)(raw_buf + blk->text_off);
+
+        /* Reserve space only. The museum queries art for visible chapters only. */
+        if (blk->kind == C3BLK_IMAGE && g_art_layout.image_count < ARTICLE_CHAPTERS) {
+            unsigned i = g_art_layout.image_count++;
+            g_art_layout.images[i].y = cy;
+            g_art_layout.images[i].block = b;
+            cy += ARTICLE_IMAGE_H + 12;
+            continue;
+        }
 
         TypoRole role = TYPE_BODY;
         int lh = typo_spec(TYPE_BODY).line_h;
