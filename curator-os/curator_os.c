@@ -3978,6 +3978,7 @@ void retro_run(void) {
     res_pump_io(3, 2500);
     int art_changed = (g_res.q_cnt != q_before);
     int dossier_ready = cdb3_service_requests();
+    int v8_ai_ready = g_v8_oracle_open ? v8_oracle_poll_async() : 0;
     if (g_attract_active && (g_attract_gi < 0 || (g_idle_frames % 360) == 0)) {
         g_attract_gi = pick_surprise_gem(g_attract_gi);   /* next slide: pick and load it here */
         (void)cdb3_get_dossier(g_attract_gi);
@@ -3993,6 +3994,7 @@ void retro_run(void) {
                || (idle_po_secs >= 0 && (g_idle_frames % 30u) == 0)
                || art_changed || (g_res.q_cnt > 0)             /* art arrived or is still queued */
                || dossier_ready || (g_c3_req_cnt > 0)          /* text arrived or is still wanted */
+               || v8_ai_ready || (g_v8_oracle_open && g_v8_llm_busy)
                || (g_toast_frames > 0)
                || (g_turbo_overlay_frames > 0)
                || (g_focus_pulse > 0)

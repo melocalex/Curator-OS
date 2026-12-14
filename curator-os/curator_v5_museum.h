@@ -1227,7 +1227,7 @@ static void render_museum(const CuratorPalette *P) {
             if (fx + 76 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", g_prefs.language == LANG_PT ? "Tema" : "Filter");
             if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
         }
-        if (fx + 72 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", g_prefs.language == LANG_PT ? "Abas" : "Tabs");
+        if (fx + 72 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L/R", "Menu");
         if (fx + 62 < pill_x) draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
     }
 }

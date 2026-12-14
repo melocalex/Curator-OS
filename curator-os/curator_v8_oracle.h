@@ -17,6 +17,7 @@
 #include <ctype.h>
 #include <fcntl.h>
 #include <math.h>
+#include <pthread.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -160,6 +161,7 @@ static int      g_v8_oracle_prompt_i  = 0;
 static int      g_v8_oracle_llm_ok    = 0;
 static char     g_v8_oracle_reply[256];
 static char     g_v8_oracle_reply_tag[48];
+static char     g_v8_oracle_source[48];
 static V8Match  g_v8_tag_res[V8_ORACLE_MAX_RES];
 static int      g_v8_tag_cnt          = 0;
 static V8Match  g_v8_swap_res[6];
@@ -167,6 +169,21 @@ static int      g_v8_swap_cnt         = 0;
 static V8Match  g_v8_mash_res[6];
 static int      g_v8_mash_cnt         = 0;
 static CouchLLM g_v8_llm;
+
+/* Async background worker so 8.38M neural net NEVER freezes 60 FPS UI on single-core MIPS */
+static pthread_mutex_t g_v8_llm_mu    = PTHREAD_MUTEX_INITIALIZER;
+static pthread_t       g_v8_llm_tid;
+static int             g_v8_llm_has_tid = 0;
+static volatile int    g_v8_llm_busy  = 0;
+static volatile int    g_v8_llm_ready = 0;
+static uint32_t        g_v8_llm_req_id = 0;
+static char            g_v8_llm_job_prompt[320];
+static uint32_t        g_v8_llm_job_seed = 0;
+static uint32_t        g_v8_llm_job_id   = 0;
+static int             g_v8_llm_job_pt   = 1;
+static char            g_v8_llm_res_buf[256];
+static uint32_t        g_v8_llm_res_id   = 0;
+static int             g_v8_llm_res_ms   = 0;
 
 /* Forward helpers */
 static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap);
@@ -239,14 +256,25 @@ static void v8_vec_init(const char *sd_root) {
 
 static void v8_oracle_close(void) {
     g_v8_oracle_open = 0;
-    if (g_v8_oracle_llm_ok) {
+    pthread_mutex_lock(&g_v8_llm_mu);
+    g_v8_llm_req_id++; /* invalidate any in-flight job */
+    int busy = g_v8_llm_busy;
+    pthread_mutex_unlock(&g_v8_llm_mu);
+    /* Only free weights if background thread is idle; otherwise keep loaded safely until idle/shutdown */
+    if (!busy && g_v8_oracle_llm_ok) {
+        if (g_v8_llm_has_tid) { pthread_join(g_v8_llm_tid, NULL); g_v8_llm_has_tid = 0; }
         couch_llm_free(&g_v8_llm);
         g_v8_oracle_llm_ok = 0;
     }
 }
 
 static void v8_vec_shutdown(void) {
-    v8_oracle_close();
+    g_v8_oracle_open = 0;
+    if (g_v8_llm_has_tid) { pthread_join(g_v8_llm_tid, NULL); g_v8_llm_has_tid = 0; }
+    if (g_v8_oracle_llm_ok) {
+        couch_llm_free(&g_v8_llm);
+        g_v8_oracle_llm_ok = 0;
+    }
     if (g_v8_vec.mmap_ptr && g_v8_vec.mmap_ptr != MAP_FAILED) {
         munmap(g_v8_vec.mmap_ptr, g_v8_vec.mmap_size);
         g_v8_vec.mmap_ptr = NULL;
@@ -575,15 +603,74 @@ static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap) {
     }
 }
 
+static void *v8_oracle_llm_worker(void *arg) {
+    (void)arg;
+    char prompt_copy[320];
+    uint32_t seed, jid;
+    int pt;
+    pthread_mutex_lock(&g_v8_llm_mu);
+    snprintf(prompt_copy, sizeof(prompt_copy), "%s", g_v8_llm_job_prompt);
+    seed = g_v8_llm_job_seed;
+    jid  = g_v8_llm_job_id;
+    pt   = g_v8_llm_job_pt;
+    pthread_mutex_unlock(&g_v8_llm_mu);
+
+    char out[256];
+    out[0] = '\0';
+    struct timespec t0, t1;
+    clock_gettime(CLOCK_MONOTONIC, &t0);
+    int n = couch_llm_generate(&g_v8_llm, prompt_copy, out, sizeof(out), 52, 0.55f, seed);
+    clock_gettime(CLOCK_MONOTONIC, &t1);
+    int ms = (int)((t1.tv_sec - t0.tv_sec) * 1000L + (t1.tv_nsec - t0.tv_nsec) / 1000000L);
+    if (n <= 0) {
+        snprintf(out, sizeof(out), "%s",
+                 pt ? "Puxa o controle e bora destruir nesse classico!"
+                    : "Grab the pad and tear this classic up!");
+    }
+
+    pthread_mutex_lock(&g_v8_llm_mu);
+    snprintf(g_v8_llm_res_buf, sizeof(g_v8_llm_res_buf), "%s", out);
+    g_v8_llm_res_id = jid;
+    g_v8_llm_res_ms = ms;
+    g_v8_llm_ready  = 1;
+    g_v8_llm_busy   = 0;
+    pthread_mutex_unlock(&g_v8_llm_mu);
+    return NULL;
+}
+
+static int v8_oracle_poll_async(void) {
+    if (!g_v8_llm_ready) return 0;
+    int updated = 0;
+    int pt = (g_prefs.language == LANG_PT);
+    pthread_mutex_lock(&g_v8_llm_mu);
+    if (g_v8_llm_ready) {
+        g_v8_llm_ready = 0;
+        if (g_v8_oracle_open && g_v8_llm_res_id == g_v8_llm_req_id) {
+            snprintf(g_v8_oracle_reply, sizeof(g_v8_oracle_reply), "%s", g_v8_llm_res_buf);
+            if (g_v8_llm_res_ms >= 1000)
+                snprintf(g_v8_oracle_source, sizeof(g_v8_oracle_source),
+                         pt ? "TinyLM 8.38M · %.1fs ao vivo" : "TinyLM 8.38M · %.1fs live",
+                         g_v8_llm_res_ms / 1000.0);
+            else
+                snprintf(g_v8_oracle_source, sizeof(g_v8_oracle_source),
+                         pt ? "TinyLM 8.38M · %dms ao vivo" : "TinyLM 8.38M · %dms live",
+                         g_v8_llm_res_ms);
+            updated = 1;
+        }
+    }
+    pthread_mutex_unlock(&g_v8_llm_mu);
+    return updated;
+}
+
 static void v8_oracle_generate_pitch(void) {
     int gi = g_v8_oracle_gi;
     int pt = (g_prefs.language == LANG_PT);
     g_v8_oracle_reply[0] = '\0';
 
-    static const char *ev_tags[3] = { "<START>", "<QUIET>", "<ZONE>" };
-    static const char *lbl_pt[3]  = { "Abertura de sofa", "Papo de locadora", "Clima de fase" };
-    static const char *lbl_en[3]  = { "Couch intro", "Retro lore drop", "Stage hype" };
-    int idx = g_v8_oracle_prompt_i % 3;
+    static const char *ev_tags[4] = { "<START>", "<QUIET>", "<LIFE>", "<ZONE>" };
+    static const char *lbl_pt[4]  = { "Abertura de sofa", "Papo de locadora", "Ultima vida", "Clima de fase" };
+    static const char *lbl_en[4]  = { "Couch intro", "Retro lore drop", "Last life", "Stage hype" };
+    int idx = g_v8_oracle_prompt_i % 4;
     snprintf(g_v8_oracle_reply_tag, sizeof(g_v8_oracle_reply_tag), "%s", pt ? lbl_pt[idx] : lbl_en[idx]);
 
     if (!g_v8_oracle_llm_ok) {
@@ -593,6 +680,7 @@ static void v8_oracle_generate_pitch(void) {
         if (couch_llm_init(&g_v8_llm, mp, tp) == 0) g_v8_oracle_llm_ok = 1;
     }
     if (!g_v8_oracle_llm_ok) {
+        snprintf(g_v8_oracle_source, sizeof(g_v8_oracle_source), "%s", "Offline");
         snprintf(g_v8_oracle_reply, sizeof(g_v8_oracle_reply), "%s",
                  pt ? "Modelo offline (curator_couch_llm.bin) nao encontrado no SD."
                     : "Offline model (curator_couch_llm.bin) not found on SD.");
@@ -609,6 +697,8 @@ static void v8_oracle_generate_pitch(void) {
     char prompt[300];
     const char *lt = pt ? "<PT>" : "<EN>";
     if (idx == 2)
+        snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | <LIFE> | 1 Life left <OUT>", lt, gm_title(gi), plat_up);
+    else if (idx == 3)
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | <ZONE> | Stage 1 <OUT>", lt, gm_title(gi), plat_up);
     else if (hint[0])
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s | %.74s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx], hint);
@@ -616,11 +706,55 @@ static void v8_oracle_generate_pitch(void) {
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx]);
 
     uint32_t seed = (uint32_t)time(NULL) ^ ((uint32_t)gi * 2654435761u) ^ ((uint32_t)(g_v8_oracle_prompt_i + 1) * 1664525u);
-    int n = couch_llm_generate(&g_v8_llm, prompt, g_v8_oracle_reply, sizeof(g_v8_oracle_reply), 56, 0.52f, seed);
-    if (n <= 0) {
+
+    /* Fast path (<0.05 ms): instant Claude Fable 5.2 lookup if exact game+category exists */
+    char clean_p[320];
+    couch_ascii_clean(prompt, clean_p, sizeof(clean_p));
+    if (g_v8_llm.fbl_ptr && couch_fbl_lookup_prompt(&g_v8_llm, clean_p, seed, g_v8_oracle_reply, sizeof(g_v8_oracle_reply)) > 0) {
+        pthread_mutex_lock(&g_v8_llm_mu);
+        g_v8_llm_req_id++;
+        pthread_mutex_unlock(&g_v8_llm_mu);
+        snprintf(g_v8_oracle_source, sizeof(g_v8_oracle_source), "%s", "Claude Fable 5.2 · Offline");
+        return;
+    }
+
+    /* Neural path: spawn non-blocking background pthread for real 8.38M PLE TinyLM generation! */
+    pthread_mutex_lock(&g_v8_llm_mu);
+    if (g_v8_llm_busy) {
+        pthread_mutex_unlock(&g_v8_llm_mu);
+        snprintf(g_v8_oracle_source, sizeof(g_v8_oracle_source), "%s",
+                 pt ? "TinyLM 8.38M · Gerando ao vivo..." : "TinyLM 8.38M · Generating live...");
         snprintf(g_v8_oracle_reply, sizeof(g_v8_oracle_reply), "%s",
-                 pt ? "Opa! Puxa o controle e bora mandar ver nesse classico."
-                    : "Grab the pad and jump right into this classic!");
+                 pt ? "Aguarda um segundinho — a rede neural 8.38M esta gerando sua frase ao vivo..."
+                    : "Hold on a sec — the offline 8.38M neural net is generating live...");
+        return;
+    }
+    if (g_v8_llm_has_tid) {
+        pthread_mutex_unlock(&g_v8_llm_mu);
+        pthread_join(g_v8_llm_tid, NULL);
+        pthread_mutex_lock(&g_v8_llm_mu);
+        g_v8_llm_has_tid = 0;
+    }
+    g_v8_llm_req_id++;
+    g_v8_llm_job_id = g_v8_llm_req_id;
+    g_v8_llm_job_seed = seed;
+    g_v8_llm_job_pt = pt;
+    snprintf(g_v8_llm_job_prompt, sizeof(g_v8_llm_job_prompt), "%s", prompt);
+    g_v8_llm_busy = 1;
+    g_v8_llm_ready = 0;
+    pthread_mutex_unlock(&g_v8_llm_mu);
+
+    snprintf(g_v8_oracle_source, sizeof(g_v8_oracle_source), "%s",
+             pt ? "TinyLM 8.38M · Gerando ao vivo..." : "TinyLM 8.38M · Generating live...");
+    snprintf(g_v8_oracle_reply, sizeof(g_v8_oracle_reply), "%s",
+             pt ? "Pensando numa frase inedita na rede neural 8.38M offline..."
+                : "Generating a fresh take on the offline 8.38M neural net...");
+
+    if (pthread_create(&g_v8_llm_tid, NULL, v8_oracle_llm_worker, NULL) == 0) {
+        g_v8_llm_has_tid = 1;
+    } else {
+        g_v8_llm_busy = 0;
+        couch_llm_generate(&g_v8_llm, prompt, g_v8_oracle_reply, sizeof(g_v8_oracle_reply), 52, 0.55f, seed);
     }
 }
 
@@ -856,8 +990,10 @@ static void render_v8_oracle(const CuratorPalette *P) {
         stroke_rounded(g_fb, mx + 14, cy, mw - 28, 134, 10, 1, P->accent);
         fill_rect(g_fb, mx + 14, cy + 12, 4, 110, P->accent);
 
-        char tag[96];
-        snprintf(tag, sizeof(tag), "Curator TinyLM (4-bit PLE · Offline)  ·  %s", g_v8_oracle_reply_tag);
+        char tag[120];
+        snprintf(tag, sizeof(tag), "%s  ·  %s",
+                 g_v8_oracle_source[0] ? g_v8_oracle_source : "Curator AI · Offline",
+                 g_v8_oracle_reply_tag);
         draw_role_text(g_fb, mx + 28, cy + 10, mw - 160, tag, P->accent, TYPE_BADGE);
 
         const char *regen_lbl = pt ? "Nova frase IA" : "New AI take";
