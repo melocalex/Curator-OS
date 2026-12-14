@@ -242,7 +242,7 @@ static int ra_ptbr_blocked_by_ra(int gi) {
 static const char *ra_recommended_core_so(uint8_t core_id) {
     switch (core_id) {
         case 1: return "fceumm_libretro.so";
-        case 2: return "snes9x-Z_libretro.so";
+        case 2: return "snes9x2005_plus_libretro.so";
         case 3: return "gambatte_libretro.so";
         case 4: return "mgba_libretro.so";
         case 5: return "genesis_plus_gx_libretro.so";
@@ -255,7 +255,7 @@ static const char *ra_recommended_core_so(uint8_t core_id) {
 static const char *ra_recommended_core_name(uint8_t core_id) {
     switch (core_id) {
         case 1: return "FCEUmm";
-        case 2: return "Snes9x";
+        case 2: return "Snes9x 2005+";
         case 3: return "Gambatte";
         case 4: return "mGBA";
         case 5: return "Genesis Plus GX";
@@ -268,6 +268,8 @@ static const char *ra_recommended_core_name(uint8_t core_id) {
 static int ra_core_is_ra_capable(const char *core_so) {
     if (!core_so || !core_so[0]) return 0;
     return (strstr(core_so, "fceumm") != NULL ||
+            strstr(core_so, "snes9x2005") != NULL ||
+            strstr(core_so, "snes9x2010") != NULL ||
             strstr(core_so, "snes9x-Z") != NULL ||
             strstr(core_so, "snes9x_libretro") != NULL ||
             strstr(core_so, "gambatte") != NULL ||

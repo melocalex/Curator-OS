@@ -371,7 +371,7 @@ static void toast_push(const char *hdr, const char *title, int frames, int is_un
 /* ---- Background Low-Priority PLE TinyLM Worker (0 ms Gameplay Stall!) ---- */
 static void *couch_worker_main(void *arg) {
     (void)arg;
-    (void)setpriority(PRIO_PROCESS, 0, 10); /* Yield CPU to 60 FPS emulation core */
+    (void)setpriority(PRIO_PROCESS, 0, 19); /* Lowest CPU priority so 60 FPS emulation core NEVER lags */
 
     CouchLLM llm;
     if (couch_llm_init(&llm, g_px.couch_model_path, g_px.couch_tok_path) != 0) {
@@ -828,7 +828,7 @@ static void px_offline_server_call(
     if (strstr(q, "r=awardachievement")) {
         const char *ap = strstr(q, "a=");
         uint32_t aid = ap ? (uint32_t)strtoul(ap + 2, NULL, 10) : 0;
-        if (aid > 0) journal_record_unlock(aid);
+        if (aid > 0 && aid != 101000001u) journal_record_unlock(aid);
         snprintf(tmp, sizeof(tmp), "{\"Success\":true,\"AchievementID\":%u,\"AchievementsRemaining\":1}", (unsigned)aid);
         resp.body = tmp; resp.body_length = strlen(tmp); resp.http_status_code = 200;
         callback(&resp, callback_data);
@@ -848,6 +848,12 @@ static void px_offline_server_call(
 static void px_ra_event(const rc_client_event_t *ev, rc_client_t *client) {
     (void)client;
     if (ev->type == RC_CLIENT_EVENT_ACHIEVEMENT_TRIGGERED && ev->achievement) {
+        /* Ignore RetroAchievements' synthetic server-injected warning (ID 101000001: "Warning: Unknown Emulator") */
+        if (ev->achievement->id == 101000001u ||
+            (ev->achievement->points == 0 && ev->achievement->title &&
+             strncmp(ev->achievement->title, "Warning:", 8) == 0)) {
+            return;
+        }
         char hdr[48];
         snprintf(hdr, sizeof(hdr), g_px.lang_pt ? "CONQUISTA +%u PTS (CASUAL)" : "ACHIEVEMENT +%u PTS (CASUAL)",
                  (unsigned)ev->achievement->points);
