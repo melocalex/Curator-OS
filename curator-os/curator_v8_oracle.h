@@ -186,7 +186,8 @@ static uint32_t        g_v8_llm_res_id   = 0;
 static int             g_v8_llm_res_ms   = 0;
 
 /* Forward helpers */
-static void v8_extract_game_hint(int gi, int pt, int use_trivia, char *out, size_t cap);
+static void v8_extract_game_hint_ex(int gi, int pt, int use_trivia, char *out, size_t cap);
+static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap);
 
 static void v8_load_next_rec(const char *sd_root) {
     memset(&g_v8_next_rec, 0, sizeof(g_v8_next_rec));
@@ -574,7 +575,7 @@ static void v8_compute_mashup(int gi_a, int gi_b) {
     }
 }
 
-static void v8_extract_game_hint(int gi, int pt, int use_trivia, char *out, size_t cap) {
+static void v8_extract_game_hint_ex(int gi, int pt, int use_trivia, char *out, size_t cap) {
     out[0] = '\0';
     if (gi < 0 || gi >= gm_count() || cap < 16) return;
     const Cdb3Dossier *d = cdb3_render_dossier(gi, 0);
@@ -618,6 +619,10 @@ static void v8_extract_game_hint(int gi, int pt, int use_trivia, char *out, size
         while (j > 0 && (out[j - 1] == ' ' || out[j - 1] == ',' || out[j - 1] == '-')) j--;
         out[j] = '\0';
     }
+}
+
+static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap) {
+    v8_extract_game_hint_ex(gi, pt, 0, out, cap);
 }
 
 static void *v8_oracle_llm_worker(void *arg) {
@@ -705,7 +710,7 @@ static void v8_oracle_generate_pitch(void) {
     }
 
     char hint[136], plat_up[24];
-    v8_extract_game_hint(gi, pt, (idx == 1), hint, sizeof(hint));
+    v8_extract_game_hint_ex(gi, pt, (idx == 1), hint, sizeof(hint));
     const char *praw = gm_plat_id(gi);
     size_t pi = 0;
     for (; praw && praw[pi] && pi + 1 < sizeof(plat_up); pi++) plat_up[pi] = (char)toupper((unsigned char)praw[pi]);
