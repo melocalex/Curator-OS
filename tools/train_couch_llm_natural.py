@@ -101,7 +101,7 @@ def load_data():
                 continue
 
     by_id = {g["id"]: g for g in games}
-    rel_map = json.loads((ROOT / "curator-data" / "relations_v21.json").read_text(encoding="utf-8", errors="ignore"))
+    rel_map = json.loads((ROOT / "curator-data" / "relations.json").read_text(encoding="utf-8", errors="ignore"))
     rel_pairs = []
     for src_id, edges in rel_map.items():
         g_src = by_id.get(src_id)

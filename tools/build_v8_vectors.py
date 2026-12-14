@@ -5,8 +5,8 @@ tools/build_v8_vectors.py — 128-Dim Functional + Graph-Aware Vectors + 24-Bit 
 Zero hardcoded game titles or franchise lists. Builds genuine functional, mood, and
 relational embeddings across ALL 6,120 Curator OS games from real datasets:
   1. Deep Dossiers (27.9 MB): play_en, hook_en, why_en, world_en, audio_en, legacy_en, trivia_en.
-  2. Documented Relationship Graph (relations_v21.json: 14,339 real edges across 4,219 games
-     + catalog.tsv:related + curator_journeys.json + entities_v6.json).
+  2. Documented Relationship Graph (relations.json: 14,339 real edges across 4,219 games
+     + catalog.tsv:related + curator_journeys.json + entities.json).
   3. Community Insights (5,220 insights): controlled gameplay qualities & player sentiments.
   4. Hidden Gems Radar & Brazilian Memory Shelf official classifications.
 
@@ -223,7 +223,7 @@ def main() -> None:
     dd_raw = json.loads((DATA / "deep_dossiers.json").read_text(encoding="utf-8", errors="ignore"))
     dossiers: dict[str, dict] = dd_raw.get("games", dd_raw) if isinstance(dd_raw, dict) and isinstance(dd_raw.get("games"), dict) else dd_raw
 
-    rel_raw = json.loads((DATA / "relations_v21.json").read_text(encoding="utf-8", errors="ignore"))
+    rel_raw = json.loads((DATA / "relations.json").read_text(encoding="utf-8", errors="ignore"))
 
     insights_by_gid: dict[str, list[dict]] = {}
     ip = DATA / "community_insights.json"
@@ -252,7 +252,7 @@ def main() -> None:
                     gem_ids.add(str(gid))
 
     game_entities: dict[str, list[str]] = {}
-    ep = DATA / "entities_v6.json"
+    ep = DATA / "entities.json"
     if ep.exists():
         eraw = json.loads(ep.read_text(encoding="utf-8", errors="ignore"))
         for ent in (eraw if isinstance(eraw, list) else eraw.get("entities", [])):

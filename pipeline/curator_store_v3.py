@@ -653,7 +653,7 @@ def main() -> None:
     gal_manifest = json.loads((DATA / "gallery_manifest.json").read_text("utf-8")) if (DATA / "gallery_manifest.json").is_file() else {}
     deep_dossiers = json.loads((DATA / "deep_dossiers.json").read_text("utf-8")) if (DATA / "deep_dossiers.json").is_file() else {}
     year_prov = json.loads((DATA / "year_provenance.json").read_text("utf-8")) if (DATA / "year_provenance.json").is_file() else {}
-    relations_v21 = json.loads((DATA / "relations_v21.json").read_text("utf-8")) if (DATA / "relations_v21.json").is_file() else {}
+    relations_v21 = json.loads((DATA / "relations.json").read_text("utf-8")) if (DATA / "relations.json").is_file() else {}
 
     # Load per-game Gemini standardized JSONs
     per_game_dir = DATA / "games"

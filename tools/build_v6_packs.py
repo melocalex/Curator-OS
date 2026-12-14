@@ -12,7 +12,7 @@ fast, offline, low-memory Curator OS v6 assets:
   3. Merges all 6,115 v2.1 dossiers into `curator-data/deep_dossiers.json` (protecting
      100% of human-curated prose while additively enriching audio/world/brazil/versions/
      anecdotes!), `curator-data/verified_opinions.json` (adding real X community voices),
-     `curator-data/relations_v21.json` (filtered 14,404 local edges + Brazil TecToy links),
+     `curator-data/relations.json` (filtered 14,404 local edges + Brazil TecToy links),
      `curator-data/secrets_legends.json`, and 3 new v6 `curator_journeys.json` tracks.
   4. Compiles compact binary CSP1 packs for `640x480` R36HD MIPS32 & macOS Studio:
        - `v6_entities.bin` (CSP1 kind=4): Top Studios & Creators + O(1) game<->entity links
@@ -816,7 +816,7 @@ def main() -> int:
     )
     print(f"Wrote local_opinions_overlay.json: {sum(len(v) for v in local_op_overlay.values())} clean translated player opinions across {len(local_op_overlay)} games", flush=True)
 
-    # 3. Export clean local relations_v21.json (from prod SQLite + explicit Brazil/TecToy links, filtering 2-in-1 GBA noise!)
+    # 3. Export clean local relations.json (from prod SQLite + explicit Brazil/TecToy links, filtering 2-in-1 GBA noise!)
     rels_out: dict[str, list[dict[str, Any]]] = defaultdict(list)
     if PROD_DB.is_file():
         pc = sqlite3.connect(str(PROD_DB))
@@ -965,7 +965,7 @@ def main() -> int:
     (DATA / "verified_opinions.json").write_text(json.dumps(merged_ops, ensure_ascii=False), encoding="utf-8")
     (DATA / "secrets_legends.json").write_text(json.dumps(merged_sec, ensure_ascii=False, indent=2), encoding="utf-8")
     (DATA / "curator_journeys.json").write_text(json.dumps(merged_jrn, ensure_ascii=False, indent=2), encoding="utf-8")
-    (DATA / "relations_v21.json").write_text(json.dumps(rels_out, ensure_ascii=False), encoding="utf-8")
+    (DATA / "relations.json").write_text(json.dumps(rels_out, ensure_ascii=False), encoding="utf-8")
     print(f"Merged JSONs: {dict(merge_counts)} | x_ops={x_ops_added} | rel_sources={len(rels_out)} | journeys={len(merged_jrn)}", flush=True)
 
     # 5. Build `v6_entities.bin` (CSP1 kind=4: Top 48 Studios + Top 48 Creators + pre-baked .r565 art!)
@@ -1357,7 +1357,7 @@ def main() -> int:
         }
         for e in all_entities
     ]
-    # Public GitHub voices_v6.json stores compliant editorial summaries + source_post_id/permalink
+    # Public GitHub voices.json stores compliant editorial summaries + source_post_id/permalink
     # (Tab 3 verified editorial anecdotes are original Curator OS content; X tabs use compliant summaries).
     voices_json = [
         {
@@ -1375,8 +1375,8 @@ def main() -> int:
         }
         for v in voices_items
     ]
-    (DATA / "entities_v6.json").write_text(json.dumps(entities_json, ensure_ascii=False, indent=2), encoding="utf-8")
-    (DATA / "voices_v6.json").write_text(json.dumps(voices_json, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DATA / "entities.json").write_text(json.dumps(entities_json, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DATA / "voices.json").write_text(json.dumps(voices_json, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # Write packs to curator-data/ & BOTH SD mirrors (/tmp/r36hd_sd + SD_CLEAN)
     for fname, blob in (("v6_entities.bin", entities_bin), ("v6_voices.bin", voices_bin)):

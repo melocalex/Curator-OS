@@ -5,7 +5,7 @@ for Curator OS "Amigo de Sofa" (8.38M PLE TinyLM).
 
 Features:
   - Builds ~65,000 exact prompt specs across all 6,120 catalog games, 4,000 real RA
-    achievements, and 5,500 real relations_v21.json <NEXT> recommendations (PT-BR + EN).
+    achievements, and 5,500 real relations.json <NEXT> recommendations (PT-BR + EN).
   - Supports `--mode probe` (1 single 20-item online test, ~$0.03) to verify model ID,
     exact output formatting, and comedic quality BEFORE spending Batch credits.
   - Supports `--mode batch` using Anthropic Message Batches API (50% OFF + prompt caching)
@@ -219,7 +219,7 @@ def load_catalog_and_sources():
 
     # Real graph-linked <NEXT> recommendations
     by_id = {g["id"]: g for g in games}
-    rel_map = json.loads((ROOT / "curator-data" / "relations_v21.json").read_text(encoding="utf-8", errors="ignore"))
+    rel_map = json.loads((ROOT / "curator-data" / "relations.json").read_text(encoding="utf-8", errors="ignore"))
     rel_pairs = []
     for src_id, edges in rel_map.items():
         g_src = by_id.get(src_id)
@@ -342,7 +342,7 @@ def build_all_prompt_specs() -> list[dict]:
         add("ACH", "PT", f"<PT> {gt} | RETRO | <ACH> | {at} <OUT>", [gt, at], variant=0)
         add("ACH", "EN", f"<EN> {gt} | RETRO | <ACH> | {at} <OUT>", [gt, at], variant=0)
 
-    # 3,500 real relations_v21.json <NEXT> recommendations -> 7,000 reactions (3,500 PT + 3,500 EN)
+    # 3,500 real relations.json <NEXT> recommendations -> 7,000 reactions (3,500 PT + 3,500 EN)
     for g_src, g_dst in rels[:3500]:
         hp = g_dst["play_pt"] or g_dst["hook_pt"] or g_dst["why_pt"] or g_dst["plat"]
         he = g_dst["play_en"] or g_dst["hook_en"] or g_dst["why_en"] or g_dst["plat"]

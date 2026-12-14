@@ -468,7 +468,7 @@ def main() -> int:
 
     dd = json.loads((DATA / "deep_dossiers.json").read_text("utf-8"))
     ops = json.loads((DATA / "verified_opinions.json").read_text("utf-8"))
-    rels = json.loads((DATA / "relations_v21.json").read_text("utf-8"))
+    rels = json.loads((DATA / "relations.json").read_text("utf-8"))
 
     # Fix secrets_legends.json tag case mismatch identified in Phase 1 audit!
     sec_path = DATA / "secrets_legends.json"
@@ -1191,7 +1191,7 @@ def main() -> int:
     print(f"Wrote v6_discovery.bin: {len(disc_bin):,} bytes ({len(disc_bin)/1024:.1f} KiB) in {time.time()-t0:.2f}s", flush=True)
 
     # 7. Write GitHub-compliant open JSON datasets (`community_insights.json`, `hidden_gems_radar.json`, `brazil_memory_shelf.json`)
-    #    AND sanitize public `verified_opinions.json` / `voices_v6.json` compliance!
+    #    AND sanitize public `verified_opinions.json` / `voices.json` compliance!
     (DATA / "community_insights.json").write_text(
         json.dumps(
             {
@@ -1300,8 +1300,8 @@ def main() -> int:
     dist_files = [
         "catalog.tsv", "deep_dossiers.json", "community_insights.json",
         "hidden_gems_radar.json", "brazil_memory_shelf.json",
-        "verified_opinions.json", "voices_v6.json", "gallery_manifest.json",
-        "relations_v21.json", "entities_v6.json", "entity_art_attribution.json",
+        "verified_opinions.json", "voices.json", "gallery_manifest.json",
+        "relations.json", "entities.json", "entity_art_attribution.json",
         "secrets_legends.json", "curator_journeys.json",
         "museum_exhibitions.json", "hardware_profiles.json",
         "year_provenance.json", "id_migration.json", "multi_source_harvest.json",
