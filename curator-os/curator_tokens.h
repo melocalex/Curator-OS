@@ -210,7 +210,8 @@ typedef struct {
     int  ra_enabled;        /* 1=Show RetroAchievements & achievements-aware core selection (Casual) */
     int  ra_prefer_orig;    /* 1=Prefer verified Original ROM over unapproved PT-BR translations when RA is ON */
     int  auto_poweroff_min; /* 0=Off, 5/10/15/30 min idle auto-poweroff on battery (default 10) */
-    int  couch_friend_mode; /* 0=Off, 1=Subtle/Discreto (default), 2=Companion/Companheiro */
+    int  couch_friend_mode; /* 0=Off, 1=Subtle/Discreto (default), 2=Active/Ativo */
+    unsigned int boot_seed; /* Persisted monotonic seed so Home Discover rotates every boot even offline */
 } CuratorPrefs;
 
 static CuratorPrefs g_prefs = {
@@ -248,7 +249,8 @@ static CuratorPrefs g_prefs = {
     .ra_enabled         = 1, /* RetroAchievements Casual availability & core awareness ON */
     .ra_prefer_orig     = 1, /* Prefer verified Original ROM over non-RA PT-BR; keep RA-approved PT-BR! */
     .auto_poweroff_min  = 10, /* Auto power-off after 10 min idle on battery (never triggers while charging) */
-    .couch_friend_mode  = 1,  /* Offline PLE TinyLM Couch Friend (Discreto by default) */
+    .couch_friend_mode  = 1,  /* Offline Copiloto AI (Discreto by default) */
+    .boot_seed          = 0,
 };
 
 #define CURATOR_PREFS_FILE SD_ROOT "/frogui/curator/prefs.cfg"
@@ -398,6 +400,7 @@ static void curator_prefs_save(void) {
     fprintf(f, "ra_prefer_orig=%d\n", g_prefs.ra_prefer_orig);
     fprintf(f, "auto_poweroff_min=%d\n", g_prefs.auto_poweroff_min);
     fprintf(f, "couch_friend_mode=%d\n", g_prefs.couch_friend_mode);
+    fprintf(f, "boot_seed=%u\n", g_prefs.boot_seed);
     for (int pi = 0; pi < 12; pi++) {
         if (g_prefs.emu_core_idx[pi] > 0)
             fprintf(f, "emu_core_%d=%d\n", pi, g_prefs.emu_core_idx[pi]);
@@ -455,6 +458,7 @@ static void curator_prefs_load(void) {
         else if (strcmp(line, "ra_prefer_orig") == 0)   g_prefs.ra_prefer_orig = v ? 1 : 0;
         else if (strcmp(line, "auto_poweroff_min") == 0) g_prefs.auto_poweroff_min = (v == 0 || v == 5 || v == 10 || v == 15 || v == 30) ? v : 10;
         else if (strcmp(line, "couch_friend_mode") == 0) g_prefs.couch_friend_mode = (v >= 0 && v <= 2) ? v : 1;
+        else if (strcmp(line, "boot_seed") == 0)         g_prefs.boot_seed = (unsigned int)strtoul(eq + 1, NULL, 10);
         else if (strncmp(line, "emu_core_", 9) == 0) {
             int pi = atoi(line + 9);
             if (pi >= 0 && pi < 12 && v >= 0 && v < 8) g_prefs.emu_core_idx[pi] = v;

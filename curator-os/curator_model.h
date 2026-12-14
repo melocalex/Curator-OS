@@ -125,7 +125,19 @@ static inline int gm_gal_state(int gi)     { return (gi >= 0 && gi < gm_count())
 static inline int gm_enrich_tier(int gi)   { return (gi >= 0 && gi < gm_count()) ? (int)g_cdb3.games[gi].enrich_tier : 0; }
 static inline const char *gm_series(int gi){ return (gi >= 0 && gi < gm_count()) ? c3_series_name(g_cdb3.games[gi].series_id) : ""; }
 static inline const char *gm_genre(int gi) { return (gi >= 0 && gi < gm_count()) ? c3_genre_name(g_cdb3.games[gi].genre_id) : ""; }
-static inline const char *gm_dev(int gi)   { return (gi >= 0 && gi < gm_count()) ? c3_dev_name(g_cdb3.games[gi].dev_id) : ""; }
+static inline const char *gm_dev(int gi) {
+    if (gi < 0 || gi >= gm_count()) return "";
+    const char *raw = c3_dev_name(g_cdb3.games[gi].dev_id);
+    if (!raw || !strchr(raw, '?')) return raw ? raw : "";
+    static char s_clean[4][80];
+    static int  s_slot = 0;
+    char *dst = s_clean[s_slot++ & 3];
+    snprintf(dst, 80, "%s", raw);
+    size_t len = strlen(dst);
+    while (len > 0 && (dst[len - 1] == '?' || dst[len - 1] == ' ' || dst[len - 1] == '-'))
+        dst[--len] = '\0';
+    return dst;
+}
 
 /* User State Flags packed cleanly in user_flags byte */
 static inline int gm_fav(int gi)           { return (gi >= 0 && gi < gm_count()) ? ((g_cdb3.games[gi].user_flags & 1u) != 0) : 0; }

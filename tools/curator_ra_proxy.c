@@ -470,13 +470,8 @@ static void couch_precompute_next_game(void) {
     char prompt[320];
     const char *lang_t = g_px.lang_pt ? "<PT>" : "<EN>";
     const char *cur_t  = g_px.game_title[0] ? g_px.game_title : "Retro Game";
-    if (g_px.next_hint[0]) {
-        snprintf(prompt, sizeof(prompt), "%s %.32s -> %.36s | %.12s | <NEXT> | %.76s <OUT>",
-                 lang_t, cur_t, g_px.next_title, plat_up, g_px.next_hint);
-    } else {
-        snprintf(prompt, sizeof(prompt), "%s %.32s -> %.36s | %.12s | <NEXT> <OUT>",
-                 lang_t, cur_t, g_px.next_title, plat_up);
-    }
+    snprintf(prompt, sizeof(prompt), "%s %.32s -> %.36s | %.12s | <NEXT> <OUT>",
+             lang_t, cur_t, g_px.next_title, plat_up);
 
     pthread_mutex_lock(&g_px.couch_mtx);
     if (!g_px.couch_stop && !g_px.couch_req_pending) {
@@ -540,7 +535,7 @@ static void couch_tick_1hz(void) {
     /* 1. Warm session intro ~4 seconds after game boot */
     if (!g_px.couch_start_sent && g_px.frame_count >= 240u) {
         g_px.couch_start_sent = 1;
-        couch_request_comment("<START>", g_px.game_hint[0] ? g_px.game_hint : NULL);
+        couch_request_comment("<START>", NULL);
         return;
     }
     if (!g_px.couch_start_sent) return;
@@ -620,12 +615,10 @@ static void couch_tick_1hz(void) {
         }
     }
 
-    /* 3. Quiet companionship check (never intrusive: every 3.5 min in Companheiro / 6 min in Discreto) */
+    /* 3. Quiet companionship check (never intrusive: every 3.5 min in Active / 6 min in Discreto) */
     uint32_t quiet_cd = (g_px.couch_mode >= 2) ? (210u * 60u) : (360u * 60u);
     if (g_px.frame_count - g_px.couch_last_msg_frame >= quiet_cd) {
-        const char *h = (!g_px.couch_quiet_used_hint && g_px.game_hint[0]) ? g_px.game_hint : NULL;
-        g_px.couch_quiet_used_hint = 1;
-        couch_request_comment("<QUIET>", h);
+        couch_request_comment("<QUIET>", NULL);
     }
 }
 

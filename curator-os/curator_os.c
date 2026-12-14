@@ -3597,8 +3597,10 @@ void retro_init(void) {
     g_details_scroll_px = g_home_scroll_y = 0;
     g_article_last_large = g_prefs.text_large;
     g_article_last_font  = g_prefs.font_style;
-    g_home_session_seed = (int)(time(NULL) % 10000);
-    g_rng_state ^= (unsigned)time(NULL) ^ (unsigned)clock();
+    g_prefs.boot_seed = (g_prefs.boot_seed + 1u) * 1664525u + 1013904223u;
+    curator_prefs_save();
+    g_home_session_seed = (int)(((unsigned)time(NULL) ^ g_prefs.boot_seed) % 10000u);
+    g_rng_state ^= (unsigned)time(NULL) ^ (unsigned)clock() ^ g_prefs.boot_seed;
     g_home_pick_seed = g_rng_state * 2654435761u;
     g_home_seen_next = g_home_seen_count = 0;
     g_fm_pool_cnt = g_fm_seen_head = g_fm_seen_cnt = 0;
@@ -3923,6 +3925,7 @@ void retro_run(void) {
         }
     } else if (raw != 0 || got_vclick) {
         g_idle_frames = 0;
+        g_home_hero_timer = 0;
     } else {
         g_idle_frames++;
         if (g_idle_frames == 3600) g_attract_active = 1; /* 60s idle -> Museum Attract Mode */
@@ -3985,12 +3988,20 @@ void retro_run(void) {
         g_redraw_frames = REDRAW_SETTLE_FRAMES;
     }
     if (!g_attract_active && g_st.screen == SCR_HOME && g_home_dirty) build_home_feed();
+    int home_hero_ticked = 0;
+    if (!g_attract_active && g_st.screen == SCR_HOME && g_st.sel == 0 && raw == 0 && !got_vclick &&
+        !g_v8_oracle_open && !g_stats_modal_open && !g_surprise_open && !g_lang_welcome_open &&
+        !g_switcher_open && !g_error_modal && !g_hw_modal_open && !g_letter_picker_open &&
+        !g_lightbox_open && !g_clock_modal_open && !g_logs_modal_open && !g_note_ed_open &&
+        !g_sound_museum_open) {
+        home_hero_ticked = home_hero_auto_tick();
+    }
 
     /* 3. Can the picture have changed since the last drawn frame? */
     const CuratorPalette *P = curator_active_palette();
     long minute_now = (long)(time(NULL) / 60);
     int changed = (raw != 0) || (raw != g_prev_raw) || (g_input_lock_frames > 0)
-               || got_vclick || usb_st_changed || batt_changed
+               || got_vclick || usb_st_changed || batt_changed || home_hero_ticked
                || (idle_po_secs >= 0 && (g_idle_frames % 30u) == 0)
                || art_changed || (g_res.q_cnt > 0)             /* art arrived or is still queued */
                || dossier_ready || (g_c3_req_cnt > 0)          /* text arrived or is still wanted */

@@ -102,7 +102,7 @@ static const V8TagChip g_v8_chips[V8_TAG_COUNT] = {
     {  1, 0, "Alegre",     "Happy"      },
     {  2, 0, "Sombrio",    "Dark"       },
     {  3, 0, "De Boa",     "Chill"      },
-    {  4, 0, "Frenetico",  "Fast"       },
+    {  4, 0, "Frenético",  "Fast"       },
     {  5, 0, "Brasil",     "Brazil"     },
     /* Row 1: Core Style (8 chips) */
     {  6, 1, "RPG",        "RPG"        },
@@ -111,16 +111,16 @@ static const V8TagChip g_v8_chips[V8_TAG_COUNT] = {
     {  8, 1, "Tiro",       "Shooter"    },
     {  9, 1, "Briga Rua",  "Brawler"    },
     { 10, 1, "Plataforma", "Platform"   },
-    { 11, 1, "Exploracao", "Explore"    },
+    { 11, 1, "Exploração", "Explore"    },
     { 13, 1, "Puzzle",     "Puzzle"     },
     /* Row 2: Extra Vibes (7 chips) */
     { 16, 2, "Curto",      "Short"      },
     { 17, 2, "Co-op",      "Co-op"      },
     { 18, 2, "Trilha",     "Great OST"  },
-    { 19, 2, "Chefoes",    "Bosses"     },
+    { 19, 2, "Chefões",    "Bosses"     },
     { 20, 2, "Hardcore",   "Hardcore"   },
-    { 22, 2, "Unico",      "Unique"     },
-    { 23, 2, "Perola",     "Hidden Gem" },
+    { 22, 2, "Único",      "Unique"     },
+    { 23, 2, "Pérola",     "Hidden Gem" },
 };
 
 typedef struct {
@@ -136,7 +136,7 @@ static const V8PartnerPreset g_v8_presets[] = {
     { "Tiro",       "Shooter",  "Contra" },
     { "RPG",        "RPG",      "Chrono Trigger" },
     { "Plataforma", "Platform", "Super Mario World" },
-    { "Exploracao", "Explore",  "Super Metroid" },
+    { "Exploração", "Explore",  "Super Metroid" },
     { "Luta",       "Fighting", "Street Fighter II" },
     { "Puzzle",     "Puzzle",   "Tetris" },
 };
@@ -362,14 +362,29 @@ static int v8_get_home_ai_rec(int hero_fallback_gi, int *out_last_gi, int *out_n
     if (out_last_gi) *out_last_gi = recent_gi;
     if (out_next_gi) *out_next_gi = next_gi;
     if (out_pitch) {
-        char hint[120];
+        char hint[96];
         v8_extract_game_hint(next_gi, pt, hint, sizeof(hint));
+        /* Strip dangling unclosed quote or em-dash fragment if hint was truncated mid-sentence */
+        size_t hl = strlen(hint);
+        int qcnt = 0;
+        for (size_t k = 0; k < hl; k++) if (hint[k] == '"') qcnt++;
+        if (qcnt & 1) {
+            char *lq = strrchr(hint, '"');
+            if (lq && lq > hint + 12) { *lq = '\0'; hl = strlen(hint); }
+        }
+        while (hl > 0 && (hint[hl - 1] == ' ' || hint[hl - 1] == '-' || hint[hl - 1] == ',' || hint[hl - 1] == ':'))
+            hint[--hl] = '\0';
+        if (hl > 3 && (unsigned char)hint[hl - 3] == 0xE2 && (unsigned char)hint[hl - 2] == 0x80) {
+            hint[hl - 3] = '\0';
+            hl -= 3;
+            while (hl > 0 && hint[hl - 1] == ' ') hint[--hl] = '\0';
+        }
         if (recent_gi >= 0 && hint[0])
             snprintf(out_pitch, cap, pt ? "Na pegada de %s: %s" : "Inspired by %s: %s", gm_title(recent_gi), hint);
         else if (hint[0])
             snprintf(out_pitch, cap, "%s", hint);
         else
-            snprintf(out_pitch, cap, pt ? "Sugestao vetorial pronta pra jogar agora!" : "Offline AI vector pick ready to play!");
+            snprintf(out_pitch, cap, pt ? "Sugestão vetorial pronta pra jogar agora!" : "Offline AI vector pick ready to play!");
     }
     return 1;
 }
@@ -690,8 +705,8 @@ static void v8_oracle_generate_pitch(void) {
     g_v8_oracle_reply[0] = '\0';
 
     static const char *ev_tags[4] = { "<START>", "<QUIET>", "<LIFE>", "<ZONE>" };
-    static const char *lbl_pt[4]  = { "Abertura", "Curiosidade", "Ultima vida", "Na fase" };
-    static const char *lbl_en[4]  = { "Game intro", "Trivia", "Last life", "Stage hype" };
+    static const char *lbl_pt[4]  = { "Abertura", "Na jogatina", "Última vida", "Na fase" };
+    static const char *lbl_en[4]  = { "Game intro", "Mid-run", "Last life", "Stage hype" };
     int idx = g_v8_oracle_prompt_i % 4;
     snprintf(g_v8_oracle_reply_tag, sizeof(g_v8_oracle_reply_tag), "%s", pt ? lbl_pt[idx] : lbl_en[idx]);
 
@@ -709,8 +724,7 @@ static void v8_oracle_generate_pitch(void) {
         return;
     }
 
-    char hint[136], plat_up[24];
-    v8_extract_game_hint_ex(gi, pt, (idx == 1), hint, sizeof(hint));
+    char plat_up[24];
     const char *praw = gm_plat_id(gi);
     size_t pi = 0;
     for (; praw && praw[pi] && pi + 1 < sizeof(plat_up); pi++) plat_up[pi] = (char)toupper((unsigned char)praw[pi]);
@@ -722,8 +736,6 @@ static void v8_oracle_generate_pitch(void) {
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | <LIFE> | 1 Life left <OUT>", lt, gm_title(gi), plat_up);
     else if (idx == 3)
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | <ZONE> | Stage 1 <OUT>", lt, gm_title(gi), plat_up);
-    else if (hint[0])
-        snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s | %.126s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx], hint);
     else
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx]);
 
@@ -893,6 +905,9 @@ static void render_v8_oracle(const CuratorPalette *P) {
         int wcnt = v8_popcount32(g_v8_tag_mask);
         if (wcnt == 0)
             snprintf(sum, sizeof(sum), "%s", pt ? "Clique em qualquer Humor ou Estilo acima para filtrar:" : "Click any Mood or Style above to filter:");
+        else if (wcnt == 1)
+            snprintf(sum, sizeof(sum), pt ? "%d jogos combinam 100%% com sua 1 tag (%d exibidos)" : "%d exact matches for your 1 tag (top %d shown)",
+                     g_v8_tag_total_hits, g_v8_tag_cnt);
         else
             snprintf(sum, sizeof(sum), pt ? "%d jogos combinam 100%% com suas %d tags (%d exibidos)" : "%d exact matches for your %d tags (top %d shown)",
                      g_v8_tag_total_hits, wcnt, g_v8_tag_cnt);
@@ -1037,9 +1052,9 @@ static void render_v8_oracle(const CuratorPalette *P) {
             draw_game_cover(g_fb, P, ngi, RES_VAR_THUMB, mx + 24, iy + 14, 52, 52, 0);
             char nhdr[120];
             if (lgi >= 0)
-                snprintf(nhdr, sizeof(nhdr), pt ? "Pre-calculado enquanto voce jogava %s:" : "Precomputed while you played %s:", gm_title(lgi));
+                snprintf(nhdr, sizeof(nhdr), pt ? "Pré-calculado enquanto você jogava %s:" : "Precomputed while you played %s:", gm_title(lgi));
             else
-                snprintf(nhdr, sizeof(nhdr), "%s", pt ? "Proxima sugestao do Copiloto:" : "Co-Pilot's next pick for you:");
+                snprintf(nhdr, sizeof(nhdr), "%s", pt ? "Próxima sugestão do Copiloto:" : "Co-Pilot's next pick for you:");
             draw_role_text(g_fb, mx + 86, iy + 10, mw - 120, nhdr, P->positive, TYPE_BADGE);
             draw_role_text(g_fb, mx + 86, iy + 26, mw - 120, gm_title(ngi), P->text, TYPE_ACTION);
             draw_role_wrapped_clean(g_fb, mx + 86, iy + 48, mw - 120, 3, npitch, P->text2, TYPE_META, iy, iy + ih - 6);
@@ -1059,7 +1074,7 @@ static void render_v8_oracle(const CuratorPalette *P) {
     } else if (g_v8_oracle_tab == 1) {
         fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Ver jogo" : "Open game");
         int x0 = fx;
-        fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Trocar 2o" : "Swap 2nd");
+        fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Trocar 2º" : "Swap 2nd");
         hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 2, 0);
     } else if (g_v8_oracle_tab == 2) {
         fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Ver jogo" : "Open game");

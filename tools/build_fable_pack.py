@@ -8,6 +8,7 @@ Fallback: any live event not in FBL1 seamlessly falls through to our clean 8.38M
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
 import struct
@@ -16,6 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 IN_JSONL = ROOT / "cache" / "couch_fable_distill" / "fable_distilled_pairs.jsonl"
+CATALOG_TSV = ROOT / "curator-data" / "catalog.tsv"
 OUT_BUILD = ROOT / "build" / "curator_fable_pack.bin"
 OUT_DATA = ROOT / "curator-data" / "curator_fable_pack.bin"
 
@@ -80,8 +82,41 @@ def parse_prompt_parts(prompt: str) -> tuple[str, str, str, str]:
     return lang, tag, game, detail
 
 
+def trunc_ascii(s: str, max_len: int) -> str:
+    s = clean_ascii(s)
+    if len(s) > max_len:
+        cut = s[:max_len].rsplit(" ", 1)[0]
+        s = cut if len(cut) > 16 else s[:max_len]
+    return s
+
+
+def load_title_aliases() -> dict[str, set[str]]:
+    """Map word-truncated distillation keys <-> exact C runtime %.40s and full catalog keys."""
+    amap: dict[str, set[str]] = {}
+    if not CATALOG_TSV.exists():
+        return amap
+    with open(CATALOG_TSV, "r", encoding="utf-8", errors="ignore") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            t = r.get("title") or ""
+            if not t:
+                continue
+            variants = {
+                norm_key(t),
+                norm_key(t[:40]),
+                norm_key(trunc_ascii(t, 44)),
+                norm_key(trunc_ascii(t, 40)),
+            }
+            variants.discard("")
+            if len(variants) <= 1:
+                continue
+            for v in variants:
+                amap.setdefault(v, set()).update(variants)
+    return amap
+
+
 def main() -> int:
     rows = [json.loads(l) for l in open(IN_JSONL, "r", encoding="utf-8") if l.strip()]
+    alias_map = load_title_aliases()
     entries: list[tuple[int, str]] = []
     skipped = {"trunc": 0, "short": 0, "corp": 0, "mismatch": 0, "bad_prompt": 0}
     kept_pairs = 0
@@ -115,22 +150,24 @@ def main() -> int:
             continue
 
         kept_pairs += 1
-        # Exact detail key (used for ACH, BOSS, ZONE, and exact detail match)
-        if nd:
-            k1 = f"{lang}|{tag}|{ng}|{nd}"
-            h1 = fnv1a_64(k1)
-            if (h1, resp) not in seen_exact:
-                seen_exact.add((h1, resp))
-                entries.append((h1, resp))
+        game_keys = {ng} | alias_map.get(ng, set())
+        for gk in game_keys:
+            # Exact detail key (used for ACH, BOSS, ZONE, and exact detail match)
+            if nd:
+                k1 = f"{lang}|{tag}|{gk}|{nd}"
+                h1 = fnv1a_64(k1)
+                if (h1, resp) not in seen_exact:
+                    seen_exact.add((h1, resp))
+                    entries.append((h1, resp))
 
-        # Game+Category key for START, LIFE, QUIET, NEXT (where detail is generic hook or HP state;
-        # for NEXT, `game` is already "SrcGame -> DstGame"!)
-        if tag in ("START", "LIFE", "QUIET", "NEXT"):
-            k2 = f"{lang}|{tag}|{ng}"
-            h2 = fnv1a_64(k2)
-            if (h2, resp) not in seen_exact:
-                seen_exact.add((h2, resp))
-                entries.append((h2, resp))
+            # Game+Category key for START, LIFE, QUIET, NEXT (where detail is generic hook or HP state;
+            # for NEXT, `game` is already "SrcGame -> DstGame"!)
+            if tag in ("START", "LIFE", "QUIET", "NEXT"):
+                k2 = f"{lang}|{tag}|{gk}"
+                h2 = fnv1a_64(k2)
+                if (h2, resp) not in seen_exact:
+                    seen_exact.add((h2, resp))
+                    entries.append((h2, resp))
 
     # Deduplicate strings in string pool so shared K1/K2 entries pay zero duplicate bytes!
     entries.sort(key=lambda x: x[0])

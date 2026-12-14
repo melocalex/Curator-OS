@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Curator OS v7.5.0 for R36HD">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1117"/>
+      <stop offset="55%" stop-color="#111b24"/>
+      <stop offset="100%" stop-color="#152430"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="18%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#58d5c2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#58d5c2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="88%" cy="22%" r="36%">
+      <stop offset="0%" stop-color="#f5b962" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f5b962" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="20" fill="url(#glowTeal)"/>
+  <rect width="1200" height="280" rx="20" fill="url(#glowAmber)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="19" fill="none" stroke="#243848" stroke-width="2"/>
+
+  <!-- Subtle cartridge/handheld emblem -->
+  <g transform="translate(76, 62)">
+    <rect x="0" y="0" width="144" height="156" rx="18" fill="#16232e" stroke="#2f4a5c" stroke-width="2"/>
+    <rect x="16" y="16" width="112" height="74" rx="10" fill="#0c151c" stroke="#58d5c2" stroke-width="2"/>
+    <!-- Mini pixel horizon inside screen -->
+    <rect x="28" y="30" width="38" height="8" rx="4" fill="#58d5c2"/>
+    <rect x="28" y="46" width="66" height="6" rx="3" fill="#3a596c"/>
+    <rect x="28" y="58" width="52" height="6" rx="3" fill="#2c4555"/>
+    <circle cx="106" cy="40" r="9" fill="#f5b962"/>
+    <!-- D-pad + face buttons -->
+    <rect x="30" y="114" width="30" height="10" rx="3" fill="#5b788a"/>
+    <rect x="40" y="104" width="10" height="30" rx="3" fill="#5b788a"/>
+    <circle cx="106" cy="112" r="6" fill="#58d5c2"/>
+    <circle cx="92" cy="126" r="6" fill="#f5b962"/>
+    <circle cx="120" cy="126" r="6" fill="#e06c75"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <g transform="translate(260, 82)">
+    <rect x="0" y="0" width="174" height="28" rx="14" fill="#172c36" stroke="#2c5966" stroke-width="1.5"/>
+    <circle cx="16" cy="14" r="4.5" fill="#58d5c2"/>
+    <text x="30" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#7be5d4" letter-spacing="0.6">v7.5.0 · MIPS32r2</text>
+
+    <text x="0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="56" font-weight="800" fill="#f2f7fb" letter-spacing="-1">Curator OS</text>
+    <text x="2" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="400" fill="#9fb5c6">Museu interativo, RetroAchievements offline e Copiloto IA para o R36HD</text>
+
+    <!-- Feature pills -->
+    <g transform="translate(0, 144)">
+      <rect x="0" y="0" width="140" height="28" rx="7" fill="#14222c" stroke="#243a49"/>
+      <text x="70" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#c7d8e5">C99 · 640×480</text>
+
+      <rect x="152" y="0" width="186" height="28" rx="7" fill="#14222c" stroke="#243a49"/>
+      <text x="245" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#c7d8e5">TinyLM 8.38M + FBL1</text>
+
+      <rect x="350" y="0" width="186" height="28" rx="7" fill="#14222c" stroke="#243a49"/>
+      <text x="443" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#c7d8e5">rcheevos Casual</text>
+
+      <rect x="548" y="0" width="166" height="28" rx="7" fill="#14222c" stroke="#243a49"/>
+      <text x="631" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#c7d8e5">R36HD Studio</text>
+    </g>
+  </g>
+</svg>
