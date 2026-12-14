@@ -4716,11 +4716,18 @@ int curator_handle_click(int x, int y) {
                     g_cult_deep = 1; g_cult_scroll = 0;
                     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds); return 1;
                 }
-                g_cult_world = h->a % CULT_WORLD_COUNT; g_cult_sel = 0; g_cult_deep = 0; g_cult_scroll = 0;
+                if (h->a == 100 || h->a == 101) {
+                    g_cult_mode = (h->a == 101) ? 1 : 0;
+                    g_cult_deep = 0; g_cult_scroll = 0;
+                    curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds); return 1;
+                }
+                g_cult_world = h->a % CULT_WORLD_COUNT; g_cult_game_sel = 0; g_cult_photo_sel = 0;
+                g_cult_deep = 0; g_cult_scroll = 0;
                 g_cult_resolved_world = -1;
                 curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_V6_BR_ITEM:
-                g_cult_sel = h->a;
+                if (g_cult_mode == 1) g_cult_photo_sel = h->a;
+                else                  g_cult_game_sel = h->a;
                 curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return 1;
             case HIT_V6_BR_PLAY:
                 if (h->a >= 0 && h->a < gm_count()) attempt_launch_game(h->a);

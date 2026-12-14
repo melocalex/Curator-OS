@@ -39,8 +39,8 @@ SD_ROOT = Path(
 )
 
 # Recorded MIPS32r2 baselines (updated for 138-title 4-World Cultural Atlas + 94 illustrated exhibitions + True-3D Locadora)
-BASELINE_MIPS_SO_BYTES = 2350492
-BASELINE_MIPS_BSS_BYTES = 3347312
+BASELINE_MIPS_SO_BYTES = 2350620
+BASELINE_MIPS_BSS_BYTES = 3347256
 
 W, H = 640, 480
 SCR_HOME = 0
