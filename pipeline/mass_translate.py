@@ -73,9 +73,9 @@ def patch_one_job(job: dict) -> dict:
                 hdr_tries = [None]
                 if folder == "snes":
                     if tr.get("needs_header_hint"):
-                        hdr_tries = ["add_snes_512", None, "strip_snes_512"]
+                        hdr_tries = ["add_512", None, "strip_512"]
                     else:
-                        hdr_tries = [None, "add_snes_512", "strip_snes_512"]
+                        hdr_tries = [None, "add_512", "strip_512"]
                 for hf in hdr_tries:
                     try:
                         res = patcher.apply_patch_to_rom(

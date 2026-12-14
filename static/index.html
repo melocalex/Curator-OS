@@ -617,15 +617,44 @@ async function loadRaGames() {
   const q = document.getElementById('raSearch').value || '';
   const data = await api('/api/ra/games?q=' + encodeURIComponent(q));
   const box = document.getElementById('raGamesList');
-  box.innerHTML = data.games.map(g => `
-    <div class="card" style="padding:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;">
-      <div style="min-width:0;">
-        <div style="font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${g.title}</div>
-        <div class="muted" style="font-size:11px;">${g.platform.toUpperCase()} · ${g.num_achievements} ach (${g.points} pts) · ${g.cached_offline ? 'Offline Ready' : 'Online'}</div>
-      </div>
-      <button class="primary" style="font-size:11px;padding:5px 9px;" onclick="startRaPlayer('${g.game_id}', '${g.title.replace(/'/g, '')}')">Play RA</button>
-    </div>
-  `).join('') || '<div class="muted">No verified local ROMs matched filter.</div>';
+  box.textContent = '';
+  if (!data.games || !data.games.length) {
+    const empty = document.createElement('div');
+    empty.className = 'muted';
+    empty.textContent = 'No verified local ROMs matched filter.';
+    box.appendChild(empty);
+    return;
+  }
+  for (const g of data.games) {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.style.cssText = 'padding:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;';
+
+    const info = document.createElement('div');
+    info.style.minWidth = '0';
+
+    const titleEl = document.createElement('div');
+    titleEl.style.cssText = 'font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;';
+    titleEl.textContent = String(g.title || '');
+
+    const subEl = document.createElement('div');
+    subEl.className = 'muted';
+    subEl.style.fontSize = '11px';
+    subEl.textContent = `${String(g.platform || '').toUpperCase()} · ${g.num_achievements} ach (${g.points} pts) · ${g.cached_offline ? 'Offline Ready' : 'Online'}`;
+
+    info.appendChild(titleEl);
+    info.appendChild(subEl);
+
+    const btn = document.createElement('button');
+    btn.className = 'primary';
+    btn.style.cssText = 'font-size:11px;padding:5px 9px;';
+    btn.textContent = 'Play RA';
+    btn.addEventListener('click', () => startRaPlayer(String(g.game_id || ''), String(g.title || '')));
+
+    card.appendChild(info);
+    card.appendChild(btn);
+    box.appendChild(card);
+  }
 }
 
 async function raLogin() {
@@ -1536,7 +1565,11 @@ async function scanDownloadsForPatches() {
   const status = document.getElementById('patchStatus');
   status.textContent = 'Scanning ~/Downloads for .bps / .ips / .zip patches & matching against ' + currentRoot + ' ...';
   try {
-    const res = await api('/api/patch/scan_downloads?root=' + encodeURIComponent(currentRoot));
+    const res = await api('/api/patch/scan_downloads', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ root: currentRoot }),
+    });
     status.textContent = `Indexed ${res.indexed_roms} ROMs on SD card · Found ${res.patches.length} patch(es) in ~/Downloads.`;
     renderPatches(res.patches);
   } catch (e) {
@@ -1561,7 +1594,13 @@ async function loadRomHashTable(force) {
   const q = document.getElementById('hashSearch').value;
   cnt.textContent = 'Scanning SD ROM CRC32s...';
   try {
-    const res = await api(`/api/patch/index?root=${encodeURIComponent(currentRoot)}&folder=${encodeURIComponent(folder)}&q=${encodeURIComponent(q)}&force=${force ? '1' : '0'}`);
+    const res = force
+      ? await api('/api/patch/index', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ root: currentRoot, folder, q, force: true }),
+        })
+      : await api(`/api/patch/index?root=${encodeURIComponent(currentRoot)}&folder=${encodeURIComponent(folder)}&q=${encodeURIComponent(q)}`);
     cnt.textContent = `${res.matched} of ${res.total} ROMs`;
     box.innerHTML = res.roms.slice(0, 60).map(r => {
       const clean = r.filename.replace(/\.[^.]+$/, '').replace(/\s*[\(\[][^\)\]]*[\)\]]/g, '').trim();
@@ -1775,9 +1814,16 @@ async function usbTap(btnName, holdMs = 120) {
   } catch (e) {}
 }
 
-function takeUsbScreenshot() {
+async function takeUsbScreenshot() {
+  try {
+    await api('/api/device/screenshot/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({}),
+    });
+  } catch (e) {}
   const a = document.createElement('a');
-  a.href = '/api/device/screenshot.png?save=1&t=' + Date.now();
+  a.href = '/api/device/screenshot.png?t=' + Date.now();
   a.download = 'r36hd_live_' + Date.now() + '.png';
   a.click();
 }

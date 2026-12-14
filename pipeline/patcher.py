@@ -489,15 +489,17 @@ def apply_patch_to_rom(
     else:
         orig_bytes = rom_path.read_bytes()
 
-    # Apply header adaptation if needed for exact BPS match (e.g., SNES 512-byte SMC header)
+    # Apply header adaptation if needed for exact BPS match (e.g., SNES 512-byte SMC header or NES 16-byte iNES header)
     work_bytes = orig_bytes
     had_header_stripped = False
+    saved_ines_hdr = b""
     if header_fix == "strip_512" and len(work_bytes) % 1024 == 512:
         work_bytes = work_bytes[512:]
         had_header_stripped = True
     elif header_fix == "add_512" and len(work_bytes) % 1024 == 0:
         work_bytes = (b"\x00" * 512) + work_bytes
     elif header_fix == "strip_16" and work_bytes[:4] == b"NES\x1a":
+        saved_ines_hdr = work_bytes[:16]
         work_bytes = work_bytes[16:]
 
     # Apply patch
@@ -505,6 +507,10 @@ def apply_patch_to_rom(
         patched_bytes = apply_bps(work_bytes, patch_bytes)
     else:
         patched_bytes = apply_ips(work_bytes, patch_bytes)
+
+    # Re-attach original 16-byte iNES header so patched .nes ROMs remain bootable!
+    if saved_ines_hdr and patched_bytes[:4] != b"NES\x1a":
+        patched_bytes = saved_ines_hdr + patched_bytes
 
     # Always back up the untouched original
     bdir = backup_root / "originals" / folder

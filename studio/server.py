@@ -42,6 +42,23 @@ BACKUP_ROOT = APP_DIR / "backups"
 ALLOWED_COVER_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".bmp"}
 
 
+ALLOWED_ROM_SERVE_EXTS = {
+    ".zip", ".7z", ".sfc", ".smc", ".fig", ".swc", ".gba", ".gb", ".gbc",
+    ".md", ".gen", ".smd", ".bin", ".32x", ".sms", ".gg", ".nes",
+    ".ngp", ".ngc", ".chd", ".pbp", ".cue", ".iso", ".rom",
+}
+ALLOWED_ROOTS_OVERRIDE: list[Path] | None = None
+MAX_PATCH_STORE = 64
+
+
+def _store_patch(pid: str, entry: dict[str, Any]) -> None:
+    with STATE_LOCK:
+        PATCH_STORE[pid] = entry
+        while len(PATCH_STORE) > MAX_PATCH_STORE:
+            oldest = next(iter(PATCH_STORE))
+            PATCH_STORE.pop(oldest, None)
+
+
 def default_local_backup_root() -> Path:
     env_root = os.environ.get("CURATOR_SD_ROOT") or os.environ.get("CURATOR_BACKUP_ROOT")
     if env_root:
@@ -50,10 +67,23 @@ def default_local_backup_root() -> Path:
 
 
 def allowed_media_roots() -> list[Path]:
+    if ALLOWED_ROOTS_OVERRIDE is not None:
+        return [Path(p).expanduser().resolve(strict=False) for p in ALLOWED_ROOTS_OVERRIDE]
     roots: list[Path] = []
+    # Narrowed from blanket /Volumes: only include mounted SD volumes that look like R36HD/retro cards
+    # (have roms/ or frogui/), plus explicit CURATOR_SD_ROOT / CURATOR_BACKUP_ROOT / default backup root!
     vol = Path("/Volumes")
     if vol.is_dir():
-        roots.append(vol.resolve())
+        try:
+            for child in sorted(vol.iterdir()):
+                if child.name.startswith(".") or not child.is_dir():
+                    continue
+                if (child / "roms").is_dir() or (child / "frogui").is_dir():
+                    rp = child.resolve()
+                    if rp not in roots:
+                        roots.append(rp)
+        except OSError:
+            pass
     for raw in (
         os.environ.get("CURATOR_SD_ROOT"),
         os.environ.get("CURATOR_BACKUP_ROOT"),
@@ -73,15 +103,26 @@ def is_within_allowed_roots(target: Path, *, require_volume_subpath: bool = True
         resolved = target.expanduser().resolve(strict=False)
     except Exception:
         return False
-    vol_root = Path("/Volumes").resolve() if Path("/Volumes").is_dir() else None
     for root in allowed_media_roots():
         if resolved.is_relative_to(root):
-            if require_volume_subpath and vol_root is not None and root == vol_root:
-                # Must be inside a mounted volume (e.g. /Volumes/R36HD/...), not /Volumes itself
-                if resolved == vol_root:
-                    continue
             return True
     return False
+
+
+def is_safe_rom_file(raw_path: str) -> Path | None:
+    if not raw_path:
+        return None
+    try:
+        resolved = Path(raw_path).expanduser().resolve(strict=True)
+    except (OSError, RuntimeError):
+        return None
+    if not resolved.is_file():
+        return None
+    if resolved.suffix.lower() not in ALLOWED_ROM_SERVE_EXTS:
+        return None
+    if not is_within_allowed_roots(resolved):
+        return None
+    return resolved
 
 
 def safe_json_for_script(value: Any) -> str:
@@ -298,9 +339,15 @@ class StudioHandler(BaseHTTPRequestHandler):
         port = self.server.server_address[1]
         return {f"http://127.0.0.1:{port}", f"http://localhost:{port}", f"http://[::1]:{port}"}
 
-    def _check_same_origin(self, *, require_json_ct: bool = False) -> tuple[bool, int, str]:
+    def _check_host(self) -> bool:
+        """Block DNS rebinding on ALL HTTP methods (GET, HEAD, POST, WebSocket)."""
         host = (self.headers.get("Host") or "").strip().lower()
-        if host and host not in self._allowed_hosts():
+        if not host:
+            return False
+        return host in self._allowed_hosts()
+
+    def _check_same_origin(self, *, require_json_ct: bool = False) -> tuple[bool, int, str]:
+        if not self._check_host():
             return False, HTTPStatus.FORBIDDEN, "Forbidden Host"
         origin = (self.headers.get("Origin") or "").strip().lower()
         if origin and origin not in self._allowed_origins():
@@ -331,6 +378,9 @@ class StudioHandler(BaseHTTPRequestHandler):
         return json.loads(body.decode("utf-8"))
 
     def do_HEAD(self) -> None:
+        if not self._check_host():
+            self.send_error(HTTPStatus.FORBIDDEN, "Forbidden Host")
+            return
         parsed = urllib.parse.urlparse(self.path)
         qs = urllib.parse.parse_qs(parsed.query)
         if parsed.path.startswith("/ejs-data/"):
@@ -346,20 +396,22 @@ class StudioHandler(BaseHTTPRequestHandler):
             return
         if parsed.path == "/api/rom":
             raw_path = qs.get("path", [""])[0]
-            if raw_path:
-                rom_p = Path(raw_path).expanduser().resolve(strict=False)
-                if is_within_allowed_roots(rom_p) and rom_p.is_file():
-                    self.send_response(200)
-                    self.send_header("Content-Type", "application/octet-stream")
-                    self.send_header("Content-Length", str(rom_p.stat().st_size))
-                    self.end_headers()
-                    return
-            self.send_error(HTTPStatus.NOT_FOUND)
+            rom_p = is_safe_rom_file(raw_path)
+            if rom_p is not None:
+                self.send_response(200)
+                self.send_header("Content-Type", "application/octet-stream")
+                self.send_header("Content-Length", str(rom_p.stat().st_size))
+                self.end_headers()
+                return
+            self.send_error(HTTPStatus.FORBIDDEN if raw_path else HTTPStatus.NOT_FOUND)
             return
         self.send_response(200)
         self.end_headers()
 
     def do_GET(self) -> None:
+        if not self._check_host():
+            self.send_error(HTTPStatus.FORBIDDEN, "Forbidden Host")
+            return
         parsed = urllib.parse.urlparse(self.path)
         qs = urllib.parse.parse_qs(parsed.query)
 
@@ -407,7 +459,10 @@ class StudioHandler(BaseHTTPRequestHandler):
             if not ws_key:
                 self.send_error(HTTPStatus.BAD_REQUEST, "Missing WebSocket key")
                 return
-            app_id = qs.get("app", ["pocket_synth"])[0]
+            app_id = sanitize_id(qs.get("app", ["pocket_synth"])[0])
+            if not app_id:
+                self.send_error(HTTPStatus.BAD_REQUEST, "Invalid app id")
+                return
             build = build_mac_dylib(app_id)
             if not build.get("ok"):
                 self.send_error(HTTPStatus.INTERNAL_SERVER_ERROR, build.get("error", "Build failed"))
@@ -529,11 +584,7 @@ class StudioHandler(BaseHTTPRequestHandler):
                 png, seq = USB_BRIDGE.capture_png()
             except Exception as exc:
                 return self._send_json({"error": str(exc)}, 503)
-            if qs.get("save", ["0"])[0] == "1":
-                shot_dir = APP_DIR / "cache" / "live_screenshots"
-                shot_dir.mkdir(parents=True, exist_ok=True)
-                fname = f"r36hd_{time.strftime('%Y%m%d_%H%M%S')}_seq{seq}.png"
-                (shot_dir / fname).write_bytes(png)
+            # GET is strictly read-only (disk saves use POST /api/device/screenshot/save)
             self.send_response(200)
             self.send_header("Content-Type", "image/png")
             self.send_header("Content-Length", str(len(png)))
@@ -618,9 +669,9 @@ class StudioHandler(BaseHTTPRequestHandler):
             if not raw_path:
                 self.send_error(HTTPStatus.NOT_FOUND)
                 return
-            rom_p = Path(raw_path).expanduser().resolve(strict=False)
-            if not is_within_allowed_roots(rom_p) or not rom_p.is_file():
-                self.send_error(HTTPStatus.FORBIDDEN if not is_within_allowed_roots(rom_p) else HTTPStatus.NOT_FOUND)
+            rom_p = is_safe_rom_file(raw_path)
+            if rom_p is None:
+                self.send_error(HTTPStatus.FORBIDDEN)
                 return
             data = rom_p.read_bytes()
             self.send_response(200)
@@ -689,27 +740,13 @@ class StudioHandler(BaseHTTPRequestHandler):
             rom_url = qs.get("rom", [""])[0]
             bios_url = qs.get("bios", [""])[0]
             title = qs.get("title", ["ROM"])[0]
-            if rom_url and not rom_url.startswith("/"):
+            # Strict /api/ prefix blocks protocol-relative URLs like //evil.example/rom.sfc
+            if rom_url and not rom_url.startswith("/api/"):
                 rom_url = ""
-            if bios_url and not bios_url.startswith("/"):
+            if bios_url and not bios_url.startswith("/api/"):
                 bios_url = ""
+            # Never inject RA session tokens or passwords into iframe HTML (RA runs server-side via curator_ra_proxy)
             ra_js = ""
-            ra_cfg_p = APP_DIR / "cache" / "ra_config.json"
-            if ra_cfg_p.exists():
-                try:
-                    rc = json.loads(ra_cfg_p.read_text("utf-8"))
-                    if rc.get("user") and rc.get("token"):
-                        ra_opts = {
-                            "cheevos_enable": "true",
-                            "cheevos_username": rc["user"],
-                            "cheevos_token": rc["token"],
-                        }
-                        ra_js = (
-                            "window.EJS_defaultOptions = Object.assign(window.EJS_defaultOptions || {}, "
-                            f"{safe_json_for_script(ra_opts)});\n"
-                        )
-                except Exception:
-                    pass
             # Exact user controls: Arrows = D-Pad, Q = X, W = Y, S = B, D = A, A = L1, E = R1, Enter = Start, Shift = Select
             frame_html = f"""<!doctype html>
 <html><head><meta charset="utf-8"><style>
@@ -814,10 +851,12 @@ window.addEventListener("message", function(ev) {{
             root = qs.get("root", [""])[0]
             q = qs.get("q", [""])[0].strip().lower()
             folder_filter = qs.get("folder", [""])[0].strip()
-            force = qs.get("force", ["0"])[0] == "1"
             if not root:
                 return self._send_json({"error": "root required"}, 400)
-            rom_index = ensure_rom_hash_index(root, force=force)
+            if not is_within_allowed_roots(Path(root)):
+                return self._send_json({"error": "Root outside allowed directories"}, 403)
+            # GET is strictly read-only (use POST /api/patch/index for force rehash!)
+            rom_index = ensure_rom_hash_index(root, force=False)
             out = []
             for r in rom_index:
                 if folder_filter and r.folder != folder_filter:
@@ -828,35 +867,7 @@ window.addEventListener("message", function(ev) {{
             return self._send_json({"total": len(rom_index), "matched": len(out), "roms": out[:200]})
 
         if parsed.path == "/api/patch/scan_downloads":
-            root = qs.get("root", [""])[0]
-            if not root:
-                return self._send_json({"error": "root required"}, 400)
-            rom_index = ensure_rom_hash_index(root)
-            dl_dir = Path.home() / "Downloads"
-            inspected: list[dict[str, Any]] = []
-            if dl_dir.is_dir():
-                cands = sorted(
-                    [p for p in dl_dir.iterdir() if p.is_file() and p.suffix.lower() in (".bps", ".ips", ".zip") and p.stat().st_size < 25 * 1024 * 1024],
-                    key=lambda p: p.stat().st_mtime,
-                    reverse=True,
-                )
-                for p in cands[:40]:
-                    try:
-                        extracted = extract_patches_from_upload(p.name, p.read_bytes())
-                    except Exception:
-                        continue
-                    for pname, pbytes in extracted:
-                        try:
-                            pinfo = inspect_patch_bytes(pname, pbytes)
-                            pinfo["source_file"] = str(p)
-                            pid = uuid.uuid4().hex[:12]
-                            with STATE_LOCK:
-                                PATCH_STORE[pid] = {"name": pname, "bytes": pbytes, "info": pinfo}
-                            matches = match_patch_to_roms(pinfo, rom_index)
-                            inspected.append({"patch_id": pid, "info": pinfo, "matches": matches})
-                        except Exception:
-                            pass
-            return self._send_json({"indexed_roms": len(rom_index), "patches": inspected})
+            return self._send_json({"error": "Use POST /api/patch/scan_downloads"}, 405)
 
         if parsed.path == "/api/hash/status":
             with STATE_LOCK:
@@ -975,27 +986,96 @@ window.addEventListener("message", function(ev) {{
                 return self._send_json({"error": "id required"}, 400)
             return self._send_json(build_mips_so(app_id))
 
+        if parsed.path == "/api/device/screenshot/save":
+            try:
+                png, seq = USB_BRIDGE.capture_png()
+            except Exception as exc:
+                return self._send_json({"error": str(exc)}, 503)
+            shot_dir = APP_DIR / "cache" / "live_screenshots"
+            shot_dir.mkdir(parents=True, exist_ok=True)
+            fname = f"r36hd_{time.strftime('%Y%m%d_%H%M%S')}_seq{seq}.png"
+            (shot_dir / fname).write_bytes(png)
+            return self._send_json({"ok": True, "filename": fname, "seq": seq})
+
+        if parsed.path == "/api/patch/index":
+            root = str(body.get("root", ""))
+            q = str(body.get("q", "")).strip().lower()
+            folder_filter = str(body.get("folder", "")).strip()
+            force = bool(body.get("force", False))
+            if not root:
+                return self._send_json({"error": "root required"}, 400)
+            if not is_within_allowed_roots(Path(root)):
+                return self._send_json({"error": "Root outside allowed directories"}, 403)
+            rom_index = ensure_rom_hash_index(root, force=force)
+            out = []
+            for r in rom_index:
+                if folder_filter and r.folder != folder_filter:
+                    continue
+                if q and q not in r.filename.lower() and q not in r.crc32.lower():
+                    continue
+                out.append(r.__dict__)
+            return self._send_json({"total": len(rom_index), "matched": len(out), "roms": out[:200]})
+
+        if parsed.path == "/api/patch/scan_downloads":
+            root = str(body.get("root", ""))
+            if not root:
+                return self._send_json({"error": "root required"}, 400)
+            if not is_within_allowed_roots(Path(root)):
+                return self._send_json({"error": "Root outside allowed directories"}, 403)
+            rom_index = ensure_rom_hash_index(root)
+            dl_dir = Path.home() / "Downloads"
+            inspected: list[dict[str, Any]] = []
+            if dl_dir.is_dir():
+                cands = sorted(
+                    [p for p in dl_dir.iterdir() if p.is_file() and p.suffix.lower() in (".bps", ".ips", ".zip") and p.stat().st_size < 25 * 1024 * 1024],
+                    key=lambda p: p.stat().st_mtime,
+                    reverse=True,
+                )
+                for p in cands[:40]:
+                    try:
+                        extracted = extract_patches_from_upload(p.name, p.read_bytes())
+                    except Exception:
+                        continue
+                    for pname, pbytes in extracted:
+                        try:
+                            pinfo = inspect_patch_bytes(pname, pbytes)
+                            pinfo["source_file"] = str(p)
+                            pid = uuid.uuid4().hex[:12]
+                            _store_patch(pid, {"name": pname, "bytes": pbytes, "info": pinfo})
+                            matches = match_patch_to_roms(pinfo, rom_index)
+                            inspected.append({"patch_id": pid, "info": pinfo, "matches": matches})
+                        except Exception:
+                            pass
+            return self._send_json({"indexed_roms": len(rom_index), "patches": inspected})
+
         if parsed.path == "/api/apps/deploy":
             app_id = sanitize_id(body.get("id", ""))
-            root = body.get("root", "")
+            root = str(body.get("root", ""))
             if not app_id or not root:
                 return self._send_json({"error": "id and root required"}, 400)
+            if not is_within_allowed_roots(Path(root)):
+                return self._send_json({"error": "Root outside allowed directories"}, 403)
             return self._send_json(deploy_app_to_sd(app_id, root))
 
         if parsed.path == "/api/scrape/start":
-            root = body.get("root", "")
+            root = str(body.get("root", ""))
             folders = body.get("folders", [])
             overwrite = bool(body.get("overwrite", False))
             if not root or not folders:
                 return self._send_json({"error": "root and folders required"}, 400)
+            if not is_within_allowed_roots(Path(root)):
+                return self._send_json({"error": "Root outside allowed directories"}, 403)
             started = start_scrape_background(root, folders, overwrite=overwrite)
             return self._send_json({"started": started})
 
         if parsed.path == "/api/cover/assign":
-            rom_path = Path(body.get("rom_path", ""))
+            raw_rom = str(body.get("rom_path", ""))
+            rom_path = is_safe_rom_file(raw_rom)
             repo = body.get("repo", "")
             png_name = body.get("filename", "")
-            if not rom_path.is_file() or not repo or not png_name:
+            if rom_path is None:
+                return self._send_json({"error": "rom_path outside allowed directories or not a ROM"}, 403)
+            if not repo or not png_name:
                 return self._send_json({"error": "Missing parameters"}, 400)
             dest = rom_path.parent / ".res" / f"{rom_path.stem}.png"
             try:
@@ -1005,11 +1085,13 @@ window.addEventListener("message", function(ev) {{
                 return self._send_json({"error": str(exc)}, 500)
 
         if parsed.path == "/api/patch/inspect":
-            root = body.get("root", "")
+            root = str(body.get("root", ""))
             files = body.get("files", [])  # [{name, b64}]
             force_rehash = bool(body.get("force_rehash", False))
             if not root:
                 return self._send_json({"error": "root is required"}, 400)
+            if not is_within_allowed_roots(Path(root)):
+                return self._send_json({"error": "Root outside allowed directories"}, 403)
             rom_index = ensure_rom_hash_index(root, force=force_rehash)
             inspected: list[dict[str, Any]] = []
             for item in files:
@@ -1023,8 +1105,7 @@ window.addEventListener("message", function(ev) {{
                     try:
                         pinfo = inspect_patch_bytes(pname, pbytes)
                         pid = uuid.uuid4().hex[:12]
-                        with STATE_LOCK:
-                            PATCH_STORE[pid] = {"name": pname, "bytes": pbytes, "info": pinfo}
+                        _store_patch(pid, {"name": pname, "bytes": pbytes, "info": pinfo})
                         matches = match_patch_to_roms(pinfo, rom_index)
                         inspected.append({
                             "patch_id": pid,
@@ -1037,10 +1118,12 @@ window.addEventListener("message", function(ev) {{
 
         if parsed.path == "/api/pobre/apply":
             tr_id = body.get("translation_id", "")
-            rom_path = Path(body.get("rom_path", ""))
+            rom_path = is_safe_rom_file(str(body.get("rom_path", "")))
             mode = body.get("mode", "copy_ptbr")
-            if not tr_id or not rom_path.is_file():
-                return self._send_json({"error": "translation_id and valid rom_path required"}, 400)
+            if rom_path is None:
+                return self._send_json({"error": "rom_path outside allowed directories or not a ROM"}, 403)
+            if not tr_id:
+                return self._send_json({"error": "translation_id required"}, 400)
             try:
                 res = download_and_apply_pobre_patch(
                     translation_id=tr_id,
@@ -1048,7 +1131,6 @@ window.addEventListener("message", function(ev) {{
                     backup_root=BACKUP_ROOT,
                     mode=mode,
                 )
-                # Invalidate hash cache so the newly created (PT-BR) ROM is detected
                 with STATE_LOCK:
                     ROM_HASH_CACHE.clear()
                 return self._send_json(res)
@@ -1057,15 +1139,15 @@ window.addEventListener("message", function(ev) {{
 
         if parsed.path == "/api/patch/apply":
             pid = body.get("patch_id", "")
-            rom_path = Path(body.get("rom_path", ""))
+            rom_path = is_safe_rom_file(str(body.get("rom_path", "")))
             mode = body.get("mode", "copy_ptbr")
             header_fix = body.get("header_fix")
             with STATE_LOCK:
                 entry = PATCH_STORE.get(pid)
             if not entry:
                 return self._send_json({"error": "Patch session expired; re-drop patch file"}, 404)
-            if not rom_path.is_file():
-                return self._send_json({"error": f"ROM not found: {rom_path}"}, 404)
+            if rom_path is None:
+                return self._send_json({"error": "rom_path outside allowed directories or not a ROM"}, 403)
             try:
                 res = apply_patch_to_rom(
                     rom_path=rom_path,

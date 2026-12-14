@@ -23,6 +23,8 @@ from __future__ import annotations
 
 import ctypes
 import hashlib
+from contextlib import contextmanager
+import fcntl
 import json
 import os
 import shutil
@@ -225,6 +227,9 @@ def login_with_credentials(username: str, password: str = "", token: str = "") -
 def logout_account(sd_root: str | None = None) -> dict[str, Any]:
     if SESSION_FILE.exists():
         SESSION_FILE.unlink(missing_ok=True)
+    legacy_cfg = REPO / "cache" / "ra_config.json"
+    if legacy_cfg.exists():
+        legacy_cfg.unlink(missing_ok=True)
     if sd_root:
         prof = Path(sd_root) / "frogui" / "curator" / "ra_profile.tsv"
         if prof.exists():
@@ -239,7 +244,8 @@ def _row_checksum(event_id: str, ra_game_id: int, ach_id: int, rom_hash: str, co
     return hashlib.sha256(payload).hexdigest()[:16]
 
 
-def read_journal(path: Path = JOURNAL_FILE) -> list[dict[str, Any]]:
+def read_journal(path: Path | None = None) -> list[dict[str, Any]]:
+    path = JOURNAL_FILE if path is None else path
     if not path.is_file():
         return []
     rows: list[dict[str, Any]] = []
@@ -270,7 +276,8 @@ def read_journal(path: Path = JOURNAL_FILE) -> list[dict[str, Any]]:
     return rows
 
 
-def write_journal(rows: list[dict[str, Any]], path: Path = JOURNAL_FILE) -> None:
+def write_journal(rows: list[dict[str, Any]], path: Path | None = None) -> None:
+    path = JOURNAL_FILE if path is None else path
     lines = ["event_id\tra_game_id\tach_id\trom_hash\tcore_name\tlocal_timestamp\tstatus\tchecksum\tnote"]
     for r in rows:
         csum = _row_checksum(r["event_id"], r["ra_game_id"], r["ach_id"], r["rom_hash"], r["core_name"], r["local_timestamp"])
@@ -282,32 +289,46 @@ def write_journal(rows: list[dict[str, Any]], path: Path = JOURNAL_FILE) -> None
     _atomic_write_text(path, "\n".join(lines) + "\n")
 
 
+@contextmanager
+def _journal_lock(path: Path | None = None):
+    """Advisory exclusive file lock around unlock journal read-modify-write."""
+    path = JOURNAL_FILE if path is None else path
+    lock_path = path.parent / f".{path.name}.lock"
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    with lock_path.open("a+") as lf:
+        fcntl.flock(lf.fileno(), fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(lf.fileno(), fcntl.LOCK_UN)
+
+
 def record_local_casual_unlock(ra_game_id: int, ach_id: int, rom_hash: str, core_name: str, sd_root: Path | None = None) -> dict[str, Any]:
-    """Atomically record a LOCAL_PENDING Casual unlock (never marks OFFICIAL_SYNCED!)."""
-    rows = read_journal()
-    # Prevent duplicate pending entries for the same game+achievement
-    for r in rows:
-        if r["ra_game_id"] == ra_game_id and r["ach_id"] == ach_id and r["status"] in ("LOCAL_PENDING", "OFFICIAL_SYNCED"):
-            return r
-    now_ts = int(time.time())
-    ev_id = hashlib.sha256(f"{ra_game_id}:{ach_id}:{rom_hash}:{now_ts}".encode()).hexdigest()[:12]
-    entry = {
-        "event_id": ev_id,
-        "ra_game_id": int(ra_game_id),
-        "ach_id": int(ach_id),
-        "rom_hash": rom_hash.lower(),
-        "core_name": core_name,
-        "local_timestamp": now_ts,
-        "status": "LOCAL_PENDING",
-        "checksum": _row_checksum(ev_id, int(ra_game_id), int(ach_id), rom_hash.lower(), core_name, now_ts),
-        "checksum_valid": True,
-        "note": "Earned offline in Casual mode; awaiting official RA server sync.",
-    }
-    rows.append(entry)
-    write_journal(rows)
-    if sd_root:
-        write_journal(rows, sd_root / "frogui" / "curator" / "ra_pending_awards.tsv")
-    return entry
+    """Atomically record a LOCAL_PENDING Casual unlock under file lock (never marks OFFICIAL_SYNCED!)."""
+    with _journal_lock(JOURNAL_FILE):
+        rows = read_journal()
+        for r in rows:
+            if r["ra_game_id"] == ra_game_id and r["ach_id"] == ach_id and r["status"] in ("LOCAL_PENDING", "OFFICIAL_SYNCED"):
+                return r
+        now_ts = int(time.time())
+        ev_id = hashlib.sha256(f"{ra_game_id}:{ach_id}:{rom_hash}:{now_ts}".encode()).hexdigest()[:12]
+        entry = {
+            "event_id": ev_id,
+            "ra_game_id": int(ra_game_id),
+            "ach_id": int(ach_id),
+            "rom_hash": rom_hash.lower(),
+            "core_name": core_name,
+            "local_timestamp": now_ts,
+            "status": "LOCAL_PENDING",
+            "checksum": _row_checksum(ev_id, int(ra_game_id), int(ach_id), rom_hash.lower(), core_name, now_ts),
+            "checksum_valid": True,
+            "note": "Earned offline in Casual mode; awaiting official RA server sync.",
+        }
+        rows.append(entry)
+        write_journal(rows)
+        if sd_root:
+            write_journal(rows, sd_root / "frogui" / "curator" / "ra_pending_awards.tsv")
+        return entry
 
 
 # ---- Offline Cache Preparation & SD Card Transfer ----
@@ -463,90 +484,105 @@ def sync_pending_awards(sd_root: str | None = None) -> dict[str, Any]:
     if not s.get("connected"):
         return {"ok": False, "error": "Not signed in to RetroAchievements."}
 
-    # Merge any SD-card journal entries if present
-    rows = read_journal()
-    seen_ids = {r["event_id"] for r in rows}
-    if sd_root:
-        sd_j = Path(sd_root) / "frogui" / "curator" / "ra_pending_awards.tsv"
-        for sr in read_journal(sd_j):
-            if sr["event_id"] not in seen_ids:
-                rows.append(sr)
-                seen_ids.add(sr["event_id"])
+    with _journal_lock(JOURNAL_FILE):
+        rows = read_journal()
+        seen_ids = {r["event_id"] for r in rows}
+        if sd_root:
+            sd_j = Path(sd_root) / "frogui" / "curator" / "ra_pending_awards.tsv"
+            for sr in read_journal(sd_j):
+                if sr["event_id"] not in seen_ids:
+                    rows.append(sr)
+                    seen_ids.add(sr["event_id"])
 
-    accepted = 0
-    already_unlocked = 0
-    rejected = 0
-    pending_left = 0
-    details: list[dict[str, Any]] = []
-    now_ts = int(time.time())
+        accepted = 0
+        already_unlocked = 0
+        rejected = 0
+        pending_left = 0
+        auth_required = False
+        details: list[dict[str, Any]] = []
+        now_ts = int(time.time())
 
-    for r in rows:
-        if r["status"] != "LOCAL_PENDING":
-            continue
-        if not r["checksum_valid"]:
-            r["status"] = "REJECTED"
-            r["note"] = "Integrity checksum mismatch; retained safely without upload."
-            rejected += 1
-            details.append({"ach_id": r["ach_id"], "result": "rejected_checksum"})
-            continue
-
-        offset = max(0, now_ts - int(r["local_timestamp"]))
-        if offset > MAX_OFFLINE_OFFSET_SEC:
-            r["status"] = "REJECTED"
-            r["note"] = f"Exceeded official 14-day Casual offline sync window ({offset // 86400}d old)."
-            rejected += 1
-            details.append({"ach_id": r["ach_id"], "result": "rejected_expired_14d"})
-            continue
-
-        params = {
-            "r": "awardachievement",
-            "u": s["username"],
-            "t": s["token"],
-            "a": str(r["ach_id"]),
-            "h": "0",  # STRICTLY CASUAL!
-            "m": r["rom_hash"],
-            "o": str(offset),
-        }
-        st, body = RA_LIMITER.request(RA_ENDPOINT, post_data=urllib.parse.urlencode(params))
-        if st == 0:
-            # Offline/transient — keep LOCAL_PENDING safely!
-            pending_left += 1
-            details.append({"ach_id": r["ach_id"], "result": "deferred_offline"})
-            continue
-
-        try:
-            resp = json.loads(body.decode("utf-8", errors="ignore"))
-        except Exception:
-            pending_left += 1
-            details.append({"ach_id": r["ach_id"], "result": f"deferred_http_{st}"})
-            continue
-
-        if resp.get("Success"):
-            r["status"] = "OFFICIAL_SYNCED"
-            r["note"] = f"Server acknowledged Casual unlock at {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}"
-            accepted += 1
-            details.append({"ach_id": r["ach_id"], "result": "accepted"})
-        else:
-            err_msg = str(resp.get("Error") or f"HTTP {st}")
-            if "already" in err_msg.lower():
-                r["status"] = "OFFICIAL_SYNCED"
-                r["note"] = "Already unlocked on official RetroAchievements account."
-                already_unlocked += 1
-                details.append({"ach_id": r["ach_id"], "result": "already_unlocked"})
-            else:
+        for r in rows:
+            if r["status"] != "LOCAL_PENDING":
+                continue
+            if not r["checksum_valid"]:
                 r["status"] = "REJECTED"
-                r["note"] = f"Server rejected: {err_msg[:120]}"
+                r["note"] = "Integrity checksum mismatch; retained safely without upload."
                 rejected += 1
-                details.append({"ach_id": r["ach_id"], "result": "rejected", "error": err_msg})
+                details.append({"ach_id": r["ach_id"], "result": "rejected_checksum"})
+                continue
 
-    write_journal(rows)
-    if sd_root:
-        sd_p = Path(sd_root)
-        write_journal(rows, sd_p / "frogui" / "curator" / "ra_pending_awards.tsv")
-        write_sd_ra_profile(sd_p)
+            offset = max(0, now_ts - int(r["local_timestamp"]))
+            if offset > MAX_OFFLINE_OFFSET_SEC:
+                r["status"] = "REJECTED"
+                r["note"] = f"Exceeded official 14-day Casual offline sync window ({offset // 86400}d old)."
+                rejected += 1
+                details.append({"ach_id": r["ach_id"], "result": "rejected_expired_14d"})
+                continue
+
+            params = {
+                "r": "awardachievement",
+                "u": s["username"],
+                "t": s["token"],
+                "a": str(r["ach_id"]),
+                "h": "0",  # STRICTLY CASUAL!
+                "m": r["rom_hash"],
+                "o": str(offset),
+            }
+            st, body = RA_LIMITER.request(RA_ENDPOINT, post_data=urllib.parse.urlencode(params))
+            if st == 0 or st >= 500 or st == 429:
+                pending_left += 1
+                details.append({"ach_id": r["ach_id"], "result": f"deferred_http_{st}"})
+                continue
+
+            if st in (401, 403):
+                # Authentication failure MUST keep entry LOCAL_PENDING and prompt re-login!
+                auth_required = True
+                pending_left += 1
+                r["note"] = f"Auth expired (HTTP {st}); kept pending for re-login."
+                details.append({"ach_id": r["ach_id"], "result": "deferred_auth_required"})
+                continue
+
+            try:
+                resp = json.loads(body.decode("utf-8", errors="ignore"))
+            except Exception:
+                pending_left += 1
+                details.append({"ach_id": r["ach_id"], "result": f"deferred_http_{st}"})
+                continue
+
+            if resp.get("Success"):
+                r["status"] = "OFFICIAL_SYNCED"
+                r["note"] = f"Server acknowledged Casual unlock at {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}"
+                accepted += 1
+                details.append({"ach_id": r["ach_id"], "result": "accepted"})
+            else:
+                err_msg = str(resp.get("Error") or f"HTTP {st}")
+                err_low = err_msg.lower()
+                if "already" in err_low:
+                    r["status"] = "OFFICIAL_SYNCED"
+                    r["note"] = "Already unlocked on official RetroAchievements account."
+                    already_unlocked += 1
+                    details.append({"ach_id": r["ach_id"], "result": "already_unlocked"})
+                elif any(tok in err_low for tok in ("invalid credentials", "invalid user", "invalid token", "unauthorized", "expired", "login")):
+                    auth_required = True
+                    pending_left += 1
+                    r["note"] = f"Auth error ({err_msg[:80]}); kept pending for re-login."
+                    details.append({"ach_id": r["ach_id"], "result": "deferred_auth_required", "error": err_msg})
+                else:
+                    r["status"] = "REJECTED"
+                    r["note"] = f"Server rejected: {err_msg[:120]}"
+                    rejected += 1
+                    details.append({"ach_id": r["ach_id"], "result": "rejected", "error": err_msg})
+
+        write_journal(rows)
+        if sd_root:
+            sd_p = Path(sd_root)
+            write_journal(rows, sd_p / "frogui" / "curator" / "ra_pending_awards.tsv")
+            write_sd_ra_profile(sd_p)
 
     return {
-        "ok": True,
+        "ok": not auth_required,
+        "auth_required": auth_required,
         "accepted": accepted,
         "already_unlocked": already_unlocked,
         "rejected": rejected,
