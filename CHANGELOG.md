@@ -2,6 +2,23 @@
 
 All notable changes to **Curator OS** and **R36HD Studio** are documented here. All performance numbers distinguish real HiChip HC16xx MIPS32r2 R36HD hardware telemetry from macOS Studio preview measurements.
 
+## [v7.5.0] — 2026-12-14
+
+### On-Device Offline Neural Network (`8.38M` PLE TinyLM), Hybrid `Claude Fable 5.2` Pack & `Estúdio IA`
+
+- **On-Device Offline `8.38M` PLE TinyLM Neural Network (`tools/esp32_ai_llm.h`, `tools/curator_couch_llm.h`, `tools/train_couch_llm_16m.py`):**
+  - Vendored MIT-licensed `slvDev/esp32-ai` Gemma-style Per-Layer Embeddings (PLE) 4-bit group-32 quantized C99 runtime (`d_model=256, 6 layers, 8 heads, ffn=640, ple_dim=96, vocab=4096, seq_len=144`), running `mmap`-backed from SD (`4.53 MiB` weights + `22.8 KiB` `CTK1` tokenizer + `1.72 MiB` fixed scratch RAM, zero per-frame allocations).
+  - Implemented two-stage C99 sampling (`top_k=12 / temp=0.75` on token 0 for high opening variety, `top_k=4 / temp=0.22` afterwards for accurate entity copying) and verified via blind 2,000-output head-to-head benchmark ([`docs/V83_COUCH_LLM_BENCHMARK_8M_VS_16M.md`](docs/V83_COUCH_LLM_BENCHMARK_8M_VS_16M.md)) that **`8.38M` beat `15.42M` PLE-Heavy** on identical data (`loss 0.0862` vs `0.0949`, score `6.60/10` vs `6.55/10`, `1.49×` faster, `1.84×` smaller).
+  - Verified live on physical **R36HD (`HiChip HC16xx MIPS 74Kc V4.12`, `589.82 BogoMIPS`)**: non-blocking background `pthread` generates live neural responses in **`27.1–27.8 s`** with zero UI freeze and zero USB-C drops (`157.4 ms` avg on macOS arm64 C99 host).
+- **Hybrid `Claude Fable 5.2` Curated Binary Pack (`tools/distill_couch_fable.py`, `tools/build_fable_pack.py`, `curator_fable_pack.bin` `3.40 MiB`):**
+  - Generated `32,419` validated, zero-template PT-BR & EN couch-friend reactions across all `6,120` catalog games, `3,200` real RetroAchievements unlocks, and `3,500` graph-linked `<NEXT>` pairings (`FBL1` sorted 64-bit FNV-1a index, `0 KB` heap RAM, **`< 0.05 ms` lookup**), seamlessly falling back to the `8.38M` neural net for live unseen events and fresh variations.
+- **In-Game `Amigo de Sofá` Overlay & Background `<NEXT>` Precomputation (`tools/curator_ra_proxy.c`):**
+  - Integrated `1 Hz` live `RichPresencePatch` memory sensing (`2,508` games), crisp 3-line RGB565 bottom speech-bubble compositor (`0.52 ms/frame` on live SNES), Settings intensity toggle (`Off / Subtle / Companion`), and silent frame-600 background `<NEXT>` precomputation (`couch_next_rec.tsv`) for `< 1 ms` Home card display.
+- **`Estúdio IA Offline` 4-Tab Discovery Studio (`curator-os/curator_v8_oracle.h`, `tools/build_v8_vectors.py`, `v8_vectors.bin` `789 KiB`):**
+  - Added Home Row 1 `Estúdio IA` portal + Row 2 `AMIGO DE SOFÁ (IA)` next-game card, plus 4 controller + mouse-clickable tabs (`Humor & Estilo` 21 chips with strict field-separated 24-bit masks, `Misturar` 128-dim functional+graph game mashup with hybrid cross-style bonus, `Trocar Console`, and async `Amigo IA` with distinct hook vs trivia prompts, title deduplication, and real engine/latency badges).
+- **Physical R36HD Live QA Fixes (`curator_v8_oracle.h`, `curator_os.c`, `curator_v5_museum.h`, `static/index.html`):**
+  - Fixed synchronous UI freeze on `Estúdio IA` Tab 4 (`Amigo IA`), separated `Papo de locadora` (`trivia`) from `Abertura de sofá` (`hook`), increased hint/token cap (`126` chars / `68` tokens) to prevent mid-sentence clipping, stripped duplicate leading title prefixes, updated Museum footer to `L/R Menu`, and updated Studio power-off alert branding to Curator OS.
+
 ## [v7.4.1] — 2026-12-13
 
 ### Crisp Box-Art Covers

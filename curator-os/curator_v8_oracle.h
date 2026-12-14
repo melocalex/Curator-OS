@@ -186,7 +186,7 @@ static uint32_t        g_v8_llm_res_id   = 0;
 static int             g_v8_llm_res_ms   = 0;
 
 /* Forward helpers */
-static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap);
+static void v8_extract_game_hint(int gi, int pt, int use_trivia, char *out, size_t cap);
 
 static void v8_load_next_rec(const char *sd_root) {
     memset(&g_v8_next_rec, 0, sizeof(g_v8_next_rec));
@@ -574,19 +574,36 @@ static void v8_compute_mashup(int gi_a, int gi_b) {
     }
 }
 
-static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap) {
+static void v8_extract_game_hint(int gi, int pt, int use_trivia, char *out, size_t cap) {
     out[0] = '\0';
-    if (gi < 0 || gi >= gm_count()) return;
+    if (gi < 0 || gi >= gm_count() || cap < 16) return;
     const Cdb3Dossier *d = cdb3_render_dossier(gi, 0);
     const char *src = NULL;
     if (d) {
-        if (pt && d->hook_pt_off) src = c3_dstr(d, d->hook_pt_off);
-        else if (!pt && d->hook_en_off) src = c3_dstr(d, d->hook_en_off);
-        else if (d->hook_pt_off) src = c3_dstr(d, d->hook_pt_off);
-        else if (d->hook_en_off) src = c3_dstr(d, d->hook_en_off);
+        if (use_trivia) {
+            if (pt && d->trivia_pt_off) src = c3_dstr(d, d->trivia_pt_off);
+            else if (!pt && d->trivia_en_off) src = c3_dstr(d, d->trivia_en_off);
+            else if (d->trivia_pt_off) src = c3_dstr(d, d->trivia_pt_off);
+            else if (d->trivia_en_off) src = c3_dstr(d, d->trivia_en_off);
+        } else {
+            if (pt && d->hook_pt_off) src = c3_dstr(d, d->hook_pt_off);
+            else if (!pt && d->hook_en_off) src = c3_dstr(d, d->hook_en_off);
+            else if (d->hook_pt_off) src = c3_dstr(d, d->hook_pt_off);
+            else if (d->hook_en_off) src = c3_dstr(d, d->hook_en_off);
+        }
     }
     if (!src || !src[0]) return;
-    size_t lim = (cap > 78 ? 76 : cap - 1);
+    /* Strip redundant leading "Game Title: " / "Game Title - " so replies never double the title */
+    const char *gt = gm_title(gi);
+    if (gt && gt[0]) {
+        size_t gl = strlen(gt);
+        if (strncasecmp(src, gt, gl) == 0 && (src[gl] == ':' || src[gl] == '-' || src[gl] == ' ')) {
+            const char *after = src + gl;
+            while (*after == ' ' || *after == ':' || *after == '-') after++;
+            if (*after) src = after;
+        }
+    }
+    size_t lim = (cap > 128 ? 126 : cap - 1);
     size_t j = 0;
     int hit_end = 0;
     for (size_t i = 0; src[i] && j < lim; i++) {
@@ -619,7 +636,7 @@ static void *v8_oracle_llm_worker(void *arg) {
     out[0] = '\0';
     struct timespec t0, t1;
     clock_gettime(CLOCK_MONOTONIC, &t0);
-    int n = couch_llm_generate(&g_v8_llm, prompt_copy, out, sizeof(out), 52, 0.55f, seed);
+    int n = couch_llm_generate(&g_v8_llm, prompt_copy, out, sizeof(out), 68, 0.55f, seed);
     clock_gettime(CLOCK_MONOTONIC, &t1);
     int ms = (int)((t1.tv_sec - t0.tv_sec) * 1000L + (t1.tv_nsec - t0.tv_nsec) / 1000000L);
     if (n <= 0) {
@@ -687,21 +704,21 @@ static void v8_oracle_generate_pitch(void) {
         return;
     }
 
-    char hint[80], plat_up[24];
-    v8_extract_game_hint(gi, pt, hint, sizeof(hint));
+    char hint[136], plat_up[24];
+    v8_extract_game_hint(gi, pt, (idx == 1), hint, sizeof(hint));
     const char *praw = gm_plat_id(gi);
     size_t pi = 0;
     for (; praw && praw[pi] && pi + 1 < sizeof(plat_up); pi++) plat_up[pi] = (char)toupper((unsigned char)praw[pi]);
     plat_up[pi] = '\0';
 
-    char prompt[300];
+    char prompt[320];
     const char *lt = pt ? "<PT>" : "<EN>";
     if (idx == 2)
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | <LIFE> | 1 Life left <OUT>", lt, gm_title(gi), plat_up);
     else if (idx == 3)
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | <ZONE> | Stage 1 <OUT>", lt, gm_title(gi), plat_up);
     else if (hint[0])
-        snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s | %.74s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx], hint);
+        snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s | %.126s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx], hint);
     else
         snprintf(prompt, sizeof(prompt), "%s %.40s | %.12s | %s <OUT>", lt, gm_title(gi), plat_up, ev_tags[idx]);
 

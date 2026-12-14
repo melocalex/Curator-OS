@@ -1,16 +1,56 @@
-# Curator OS v7.4 — The Living Gaming Museum, Console Cursor & Offline-First RetroAchievements
+# Curator OS v7.5 — The Living Gaming Museum, On-Device Offline Neural Network & Offline-First RetroAchievements
 
-> **Curator OS should make you fall in love with a game before you even press Play.**
+> **Curator OS should make you fall in love with a game before you even press Play — and sit beside you on the couch while you play it.**
 
-**Curator OS** is an offline-first, controller-native (`640×480` RGB565 C99) retro gaming console OS, interactive video game museum, community-driven discovery engine, and **offline-first RetroAchievements platform** built for the **R36HD** handheld (`HiChip HC16xx MIPS32r2`) and paired with **R36HD Studio** on macOS.
+**Curator OS** is an offline-first, controller-native (`640×480` RGB565 C99) retro gaming console OS, interactive video game museum, **on-device offline neural network & vector AI studio (`Amigo de Sofá / Couch Friend`)**, community-driven discovery engine, and **offline-first RetroAchievements platform** built for the **R36HD** handheld (`HiChip HC16xx MIPS32r2`) and paired with **R36HD Studio** on macOS.
 
-Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **full-bleed gameplay photography (`19,211` screenshots · `99.57%` console coverage)**, **one console-style selection cursor, solid action keys & colored controller prompts across every screen**, **bilingual historical dossiers restructured into clean `Story` + `Gameplay` + `Development` + `Sound` + `Legacy` spreads (English & Português do Brasil)**, **5,220 structured community insights**, **464 ranked discoveries (`91` Certified Hidden Gems, `320` Community Discoveries, `198` Forgotten & Curious)**, the **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`90` premier titles across all 9 consoles)**, **official `rcheevos 12.5` RetroAchievements integration (`2,776` hash-verified games on R36HD SD — `98.8%` of all available RA sets, dedicated `Achievements` Library tab, and MIPS32r2 in-game RGB565 pop-up proxy)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **secondary offline Museum Progression** (7 Archivist Ranks, 24 Milestones, 3 Curatorial Missions, and 5 Unlockable Collector Palettes — zero locked games or exhibits).
+Instead of presenting a plain spreadsheet of ROM filenames, Curator OS turns a handheld library of **6,120 games** into a living cartridge museum — combining **an on-device 4-bit quantized `8.38M` PLE TinyLM neural network (`1.72 MiB` RAM, zero internet, running live in C99 on single-core MIPS32r2) paired with a `32,419`-line `Claude Fable 5.2` curated reaction pack (`< 0.05 ms` mmap lookup) and a `128`-dim functional+graph vector AI Studio**, **full-bleed gameplay photography (`19,215` screenshots · `99.57%` console coverage)**, **one console-style selection cursor, solid action keys & colored controller prompts across every screen**, **bilingual historical dossiers restructured into clean `Story` + `Gameplay` + `Development` + `Sound` + `Legacy` spreads (English & Português do Brasil)**, **5,220 structured community insights**, **464 ranked discoveries (`91` Certified Hidden Gems, `320` Community Discoveries, `198` Forgotten & Curious)**, the **5-Stage `FORGOTTEN MASTERPIECE` Guided Discovery Session (`90` premier titles across all 9 consoles)**, **official `rcheevos 12.5` RetroAchievements integration (`2,776` hash-verified games on R36HD SD — `98.8%` of all available RA sets, dedicated `Achievements` Library tab, and MIPS32r2 in-game RGB565 pop-up proxy)**, **14,339 documented + 13,068 algorithmic game relationships**, **96 creators & studios**, **30 Curator Magazine essays**, **hardware & chiptune exhibits**, **74 verified Brazilian gaming memories**, and **secondary offline Museum Progression** (7 Archivist Ranks, 24 Milestones, 3 Curatorial Missions, and 5 Unlockable Collector Palettes — zero locked games or exhibits).
 
-All public statistics below are synchronized from [`curator-data/discovery_manifest.json`](curator-data/discovery_manifest.json) and [`curator-data/ra_compatibility_report.json`](curator-data/ra_compatibility_report.json).
+All public statistics below are synchronized from [`curator-data/discovery_manifest.json`](curator-data/discovery_manifest.json), [`curator-data/ra_compatibility_report.json`](curator-data/ra_compatibility_report.json), and [`docs/V83_COUCH_LLM_BENCHMARK_8M_VS_16M.md`](docs/V83_COUCH_LLM_BENCHMARK_8M_VS_16M.md).
 
 ---
 
-## Visual Tour — Real Native `640×480` Output (Curator OS v7.4)
+## What's New in v7.5 — On-Device Offline Neural Network (`8.38M` PLE TinyLM), Hybrid `Claude Fable 5.2` Pack & AI Studio
+
+Curator OS v7.5 introduces **Amigo de Sofá (Couch Friend)** — a 100% offline, two-tier AI companion and discovery studio engineered specifically for the single-core `HiChip HC16xx MIPS32r2` (`589.82 BogoMIPS`, `169 MB` RAM) handheld with zero internet dependency:
+
+### 1. Two-Tier Offline AI Architecture (`tools/curator_couch_llm.h` + `tools/esp32_ai_llm.h`)
+- **Tier 1 — Curated `Claude Fable 5.2` Binary Pack (`curator_fable_pack.bin`, `3.40 MiB`, `FBL1` format):**
+  - **`32,419` bespoke, zero-template PT-BR & EN gamer reactions** (`50,039` FNV-1a 64-bit indexed keys) covering all `6,120` catalog games, `3,200` real RetroAchievements unlocks, and `3,500` graph-linked next-game recommendations.
+  - Mapped directly via `mmap()` from SD card (`0 KB` heap RAM, **`< 0.05 ms` lookup** on MIPS32r2, zero hallucinations, zero truncation).
+- **Tier 2 — On-Device `8.38M` 4-Bit PLE TinyLM Neural Network (`curator_couch_llm.bin`, `4.53 MiB` + `22.8 KiB` `CTK1` BPE tokenizer):**
+  - Built on MIT-licensed [`slvDev/esp32-ai`](https://github.com/slvDev/esp32-ai) Gemma-style **Per-Layer Embeddings (PLE)** 4-bit group-32 quantized transformer (`d_model=256, 6 layers, 8 heads, ffn=640, ple_dim=96, vocab=4096, seq_len=144`), requiring only **`1.72 MiB` fixed C99 scratch RAM** (`0` per-frame allocations).
+  - Runs live on an **asynchronous background `pthread`** (`nice +10` in-game, non-blocking worker in **Estúdio IA**) whenever a dynamic gameplay moment (`RichPresence`, boss, zone, achievement) or fresh variation isn't in Tier 1 — so the UI stays responsive with **zero freezes** and **zero FPS drop** (`0.52 ms/frame` on live SNES emulation).
+  - **Two-stage C99 sampling (`top_k=12 / temp=0.75` on opening token, `top_k=4 / temp=0.22` afterwards):** maximizes opening variety while keeping game titles and achievement names accurate.
+  - **Verified Live on Physical R36HD Hardware (`MIPS 74Kc V4.12`, `589.82 BogoMIPS`):** **`27.1–27.8 s`** per live neural generation asynchronously in background (`157.4 ms` avg on macOS arm64 C99 host) while keeping live USB-C mirroring and controller navigation active at `0` disconnects.
+- **Blind Head-to-Head Benchmark (`8.38M` vs `15.42M` PLE-Heavy — [`docs/V83_COUCH_LLM_BENCHMARK_8M_VS_16M.md`](docs/V83_COUCH_LLM_BENCHMARK_8M_VS_16M.md)):**
+  - Evaluated over `100` fixed events × `10` seeds = **`2,000` unmodified C99 outputs** on the exact same `59,138`-pair corpus: **`8.38M` outperformed `15.42M`** (`loss 0.0862` vs `0.0949`, rubric `6.60/10` vs `6.55/10`, `302` vs `277` unique openings, `0` corporate clichés, `0` PT/EN bleed) while running **`1.49×` faster**, using **`1.84×` less SD storage**, and **`1.25×` less RAM**.
+
+### 2. Live In-Game Speech Bubble & Background Next-Game Precomputation (`tools/curator_ra_proxy.c`)
+- Hooks into live RetroAchievements `RichPresencePatch` memory reads (`2,508` games) at `1 Hz` to react organically to game start, zone changes, last-life panic, boss fights, and achievement unlocks inside a crisp 3-line RGB565 bottom speech bubble (configurable in Settings: `Off / Subtle / Companion`).
+- At frame `600` (~10s into a play session), silently pre-computes a personalized `<NEXT>` recommendation on the background thread and writes `/mnt/sdcard/frogui/curator/couch_next_rec.tsv` so the **Start Screen (Home) `AMIGO DE SOFÁ (IA)` card** opens in `< 1 ms` with zero menu lag.
+
+### 3. Estúdio IA Offline — 4-Tab Vector & Neural Discovery Studio (`curator-os/curator_v8_oracle.h`, `v8_vectors.bin` `789 KiB`)
+- **Tab 1 — Humor & Estilo (Mood & Style):** `21` interactive clickable + controller chips (`Triste / Alegre / Sombrio / De Boa / Frenético / Brasil` + `8` core gameplay styles + `7` vibes) over strict field-separated 24-bit bitmasks (`< 1 ms` scan across all `6,120` games).
+- **Tab 2 — Misturar Cartuchos (Game Mashup):** Combines any Game A + Game B using `128`-dim functional + knowledge-graph (`14,339` edges) vectors with a cross-style hybrid bonus (e.g., *Super Hang-On* + *Streets of Rage 2* → ***Road Rash / Road Rash II***; *Super Mario World* + *Top Gear* → ***Super Mario Kart***).
+- **Tab 3 — Trocar Console (Console Swap):** Surfaces spiritual cousins on different consoles in `< 1.5 ms`.
+- **Tab 4 — Amigo IA:** Live hybrid **Claude Fable 5.2 + TinyLM 8.38M** card cycling `Abertura de sofá`, `Papo de locadora` (distinct dossier trivia), `Última vida`, and `Clima de fase`, showing exact engine & live latency badge (`Claude Fable 5.2 · Offline` vs `TinyLM 8.38M · Xs ao vivo`).
+
+| Physical R36HD Live Hardware (`TinyLM 8.38M` Running on MIPS32r2) | Live SNES In-Game Speech Bubble (`Claude Fable 5.2` Hybrid) |
+|---|---|
+| ![Physical R36HD TinyLM 8.38M Live](docs/screenshots/v75/01_r36hd_hardware_tinylm_live.png) | ![SNES In-Game Fable 5.2 Bubble](docs/screenshots/v75/02_snes_ingame_fable52_bubble.png) |
+
+| Home — `Estúdio IA` Portal & Precomputed `AMIGO DE SOFÁ` Card | Estúdio IA — Combinatorial Mood & Style (`21` Chips) |
+|---|---|
+| ![Home AI Card](docs/screenshots/v75/03_home_ai_studio_card.png) | ![Mood and Style](docs/screenshots/v75/04_ai_studio_mood_style.png) |
+
+| Estúdio IA — 128-Dim Game Mashup (*Moto + Brawler → Road Rash*) |
+|---|
+| ![Game Mashup Road Rash](docs/screenshots/v75/05_ai_studio_mashup_roadrash.png) |
+
+---
+
+## Visual Tour — Real Native `640×480` Output (Curator OS v7.4 / v7.5)
 
 Every screenshot below was captured directly from the compiled C99 frontend (`640×480` RGB565 — zero desktop mockups), here from the v7.4 macOS build:
 
@@ -164,7 +204,10 @@ Every screenshot below was captured directly from the compiled C99 frontend (`64
 | **Inside the Machine & Sound Museum** | **Implemented** | `10` hardware exhibits + real-time 16-bit PCM chiptune synthesizer (silent on entry, zero exit leak, Reduce Motion respected) |
 | **Secondary Offline Museum Progression** | **Implemented** | `7` Archivist Ranks, `24` Milestones, `3` Rerollable Curatorial Missions, `5` Unlockable Collector Palettes (`user_progression.tsv`, zero locked games/exhibits, zero calendar streaks) |
 | **Accessibility & Themes** | **Implemented** | Night, Warm Day Parchment, High Contrast (`#000000`), Large Text, Reduce Motion, Static Backgrounds, UI Sounds mute |
-| **Direct USB-C Live Mirror (`curator_mac_usb.ko`)** | **Experimental** | MIPS32r2 kernel module compiled & ABI-gated (`.text=3404B, $gp/$k0/$k1=0`); physical device streaming depends on host/cable setup |
+| **On-Device Offline Neural Network (`8.38M` PLE TinyLM)** | **Implemented** | 4-bit quantized C99 Gemma-PLE transformer (`4.53 MiB` mmap + `1.72 MiB` RAM), async background `pthread`, verified live on physical R36HD MIPS32r2 (`27.1–27.8s` live generation, zero UI freeze) |
+| **Hybrid `Claude Fable 5.2` Reaction Pack (`FBL1`)** | **Implemented** | `32,419` curated zero-template PT-BR/EN reactions (`3.40 MiB` mmap, `0 KB` heap RAM, `< 0.05 ms` lookup) with automatic fallback to `8.38M` TinyLM |
+| **Estúdio IA Offline (`v8_vectors.bin`)** | **Implemented** | 4-tab studio (`Humor & Estilo` 21 chips, `Misturar` 128-dim graph+functional mashup, `Trocar Console`, `Amigo IA`) + Home precomputed next-game card |
+| **Direct USB-C Live Mirror (`curator_mac_usb.ko`)** | **Implemented** | Raw CDC-NCM USB-C live 640×480 screen mirroring (up to `25.7 FPS`), remote controller injection, and shell diagnostics verified on physical R36HD hardware |
 
 ---
 
@@ -239,6 +282,8 @@ python3 server.py --port 8765
 
 ## Documentation & Audits
 
+- [`docs/V83_COUCH_LLM_BENCHMARK_8M_VS_16M.md`](docs/V83_COUCH_LLM_BENCHMARK_8M_VS_16M.md) — Blind 2,000-output C99 head-to-head benchmark (`8.38M` vs `15.42M` PLE-Heavy)
+- [`docs/RA_ARCHITECTURE_ADR.md`](docs/RA_ARCHITECTURE_ADR.md) — Offline-first RetroAchievements architecture decision record
 - [`docs/V72_FINAL_AUDIT_AND_RELEASE.md`](docs/V72_FINAL_AUDIT_AND_RELEASE.md) — v7.2.0 final audit, Forgotten Masterpiece session architecture, 5-suite test matrix & honest limitations
 - [`docs/V7_VISUAL_AUDIT.md`](docs/V7_VISUAL_AUDIT.md) — Evidence-based BEFORE visual critique across 13 native screens
 - [`docs/V7_ART_DIRECTION_AND_DESIGN_SYSTEM.md`](docs/V7_ART_DIRECTION_AND_DESIGN_SYSTEM.md) — Three art-direction explorations & final Living Cartridge Museum design system
