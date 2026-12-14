@@ -48,12 +48,24 @@ typedef struct {
     char     *tok_str[CTK1_MAX_VOCAB];
     uint8_t   tok_len[CTK1_MAX_VOCAB];
     char     *tok_arena;
+
+    /* Optional FBL1 zero-RAM mmap'd Claude Fable 5.2 curated reaction pack */
+    int       fbl_fd;
+    void     *fbl_ptr;
+    size_t    fbl_size;
+    uint32_t  fbl_count;
+    uint32_t  fbl_str_size;
 } CouchLLM;
 
 static void couch_llm_free(CouchLLM *ctx) {
     if (!ctx) return;
     if (ctx->scratch_blob) { free(ctx->scratch_blob); ctx->scratch_blob = NULL; }
     if (ctx->tok_arena) { free(ctx->tok_arena); ctx->tok_arena = NULL; }
+    if (ctx->fbl_ptr && ctx->fbl_ptr != MAP_FAILED) {
+        munmap(ctx->fbl_ptr, ctx->fbl_size);
+        ctx->fbl_ptr = NULL;
+    }
+    if (ctx->fbl_fd >= 0) { close(ctx->fbl_fd); ctx->fbl_fd = -1; }
     if (ctx->mmap_ptr && ctx->mmap_ptr != MAP_FAILED) {
         munmap(ctx->mmap_ptr, ctx->mmap_size);
         ctx->mmap_ptr = NULL;
@@ -61,6 +73,7 @@ static void couch_llm_free(CouchLLM *ctx) {
     if (ctx->fd >= 0) { close(ctx->fd); ctx->fd = -1; }
     memset(ctx, 0, sizeof(*ctx));
     ctx->fd = -1;
+    ctx->fbl_fd = -1;
 }
 
 static int couch_llm_load_tokenizer(CouchLLM *ctx, const char *tok_path) {
@@ -113,9 +126,178 @@ static int couch_llm_load_tokenizer(CouchLLM *ctx, const char *tok_path) {
     return 0;
 }
 
+static void couch_fbl_try_load(CouchLLM *ctx, const char *model_path) {
+    if (!ctx || !model_path) return;
+    char fpath[512];
+    const char *slash = strrchr(model_path, '/');
+    if (slash) {
+        size_t dlen = (size_t)(slash - model_path);
+        if (dlen + 26 >= sizeof(fpath)) return;
+        memcpy(fpath, model_path, dlen);
+        memcpy(fpath + dlen, "/curator_fable_pack.bin", 24);
+    } else {
+        snprintf(fpath, sizeof(fpath), "curator_fable_pack.bin");
+    }
+    int fd = open(fpath, O_RDONLY);
+    if (fd < 0) return;
+    struct stat st;
+    if (fstat(fd, &st) != 0 || st.st_size < 16) { close(fd); return; }
+    void *mp = mmap(NULL, (size_t)st.st_size, PROT_READ, MAP_PRIVATE, fd, 0);
+    if (mp == MAP_FAILED) { close(fd); return; }
+    const uint8_t *b = (const uint8_t *)mp;
+    uint32_t ver = 0, cnt = 0, ssz = 0;
+    memcpy(&ver, b + 4, 4);
+    memcpy(&cnt, b + 8, 4);
+    memcpy(&ssz, b + 12, 4);
+    size_t need = 16u + (size_t)cnt * 12u + (size_t)ssz;
+    if (memcmp(b, "FBL1", 4) != 0 || ver != 1 || cnt == 0 || need > (size_t)st.st_size) {
+        munmap(mp, (size_t)st.st_size);
+        close(fd);
+        return;
+    }
+    ctx->fbl_fd = fd;
+    ctx->fbl_ptr = mp;
+    ctx->fbl_size = (size_t)st.st_size;
+    ctx->fbl_count = cnt;
+    ctx->fbl_str_size = ssz;
+}
+
+static uint64_t couch_fnv1a64(const char *s) {
+    uint64_t h = 0xCBF29CE484222325ULL;
+    for (const unsigned char *p = (const unsigned char *)s; *p; p++) {
+        h ^= (uint64_t)(*p);
+        h *= 0x100000001B3ULL;
+    }
+    return h;
+}
+
+static size_t couch_fbl_norm(const char *src, size_t len, char *dst, size_t cap) {
+    size_t j = 0;
+    for (size_t i = 0; i < len && j + 1 < cap; i++) {
+        unsigned char c = (unsigned char)src[i];
+        if (c >= 'A' && c <= 'Z') c = (unsigned char)(c - 'A' + 'a');
+        if ((c >= 'a' && c <= 'z') || (c >= '0' && c <= '9')) dst[j++] = (char)c;
+    }
+    dst[j] = '\0';
+    return j;
+}
+
+static int couch_fbl_find_hash(const CouchLLM *ctx, uint64_t h, uint32_t seed, char *out_buf, size_t out_cap) {
+    if (!ctx || !ctx->fbl_ptr || ctx->fbl_count == 0) return 0;
+    const uint8_t *base = (const uint8_t *)ctx->fbl_ptr;
+    const uint8_t *idx_base = base + 16;
+    const char *str_base = (const char *)(base + 16 + (size_t)ctx->fbl_count * 12u);
+
+    uint32_t lo = 0, hi = ctx->fbl_count;
+    while (lo < hi) {
+        uint32_t mid = lo + ((hi - lo) >> 1);
+        uint64_t kh = 0;
+        memcpy(&kh, idx_base + (size_t)mid * 12u, 8);
+        if (kh < h) lo = mid + 1;
+        else hi = mid;
+    }
+    if (lo >= ctx->fbl_count) return 0;
+    uint64_t kh0 = 0;
+    memcpy(&kh0, idx_base + (size_t)lo * 12u, 8);
+    if (kh0 != h) return 0;
+
+    uint32_t end = lo + 1;
+    while (end < ctx->fbl_count) {
+        uint64_t khe = 0;
+        memcpy(&khe, idx_base + (size_t)end * 12u, 8);
+        if (khe != h) break;
+        end++;
+    }
+    uint32_t pick = lo + (seed % (end - lo));
+    uint32_t off = 0;
+    memcpy(&off, idx_base + (size_t)pick * 12u + 8u, 4);
+    if (off >= ctx->fbl_str_size) return 0;
+    const char *s = str_base + off;
+    size_t max_rem = ctx->fbl_str_size - off;
+    size_t slen = 0;
+    while (slen < max_rem && s[slen] != '\0' && slen + 1 < out_cap) {
+        out_buf[slen] = s[slen];
+        slen++;
+    }
+    out_buf[slen] = '\0';
+    return (int)slen;
+}
+
+static int couch_fbl_lookup_prompt(const CouchLLM *ctx, const char *clean_prompt, uint32_t seed, char *out_buf, size_t out_cap) {
+    if (!ctx || !ctx->fbl_ptr || !clean_prompt) return 0;
+    const char *p = clean_prompt;
+    const char *lang = "EN";
+    if (strncmp(p, "<PT>", 4) == 0) { lang = "PT"; p += 4; }
+    else if (strncmp(p, "<EN>", 4) == 0) { lang = "EN"; p += 4; }
+    while (*p == ' ') p++;
+
+    const char *out_pos = strstr(p, "<OUT>");
+    size_t plen = out_pos ? (size_t)(out_pos - p) : strlen(p);
+    while (plen > 0 && p[plen - 1] == ' ') plen--;
+
+    /* Split by '|' into segments: seg[0]=game, locate <TAG>, next seg=detail */
+    const char *g_start = p;
+    const char *bar1 = (const char *)memchr(p, '|', plen);
+    if (!bar1) return 0;
+    size_t g_len = (size_t)(bar1 - g_start);
+    while (g_len > 0 && g_start[g_len - 1] == ' ') g_len--;
+
+    const char *tag_s = NULL;
+    size_t tag_len = 0;
+    const char *det_s = NULL;
+    size_t det_len = 0;
+
+    const char *cur = bar1 + 1;
+    const char *endp = p + plen;
+    while (cur < endp) {
+        while (cur < endp && *cur == ' ') cur++;
+        const char *nb = (const char *)memchr(cur, '|', (size_t)(endp - cur));
+        const char *se = nb ? nb : endp;
+        while (se > cur && se[-1] == ' ') se--;
+        size_t sl = (size_t)(se - cur);
+        if (sl >= 3 && cur[0] == '<' && cur[sl - 1] == '>') {
+            tag_s = cur + 1;
+            tag_len = sl - 2;
+            if (nb && nb + 1 < endp) {
+                det_s = nb + 1;
+                while (det_s < endp && *det_s == ' ') det_s++;
+                const char *de = endp;
+                while (de > det_s && de[-1] == ' ') de--;
+                det_len = (size_t)(de - det_s);
+            }
+            break;
+        }
+        cur = nb ? (nb + 1) : endp;
+    }
+    if (!tag_s || tag_len == 0 || tag_len > 12) return 0;
+
+    char tag_up[16];
+    for (size_t i = 0; i < tag_len; i++) tag_up[i] = (char)toupper((unsigned char)tag_s[i]);
+    tag_up[tag_len] = '\0';
+
+    char ng[128], nd[128];
+    if (couch_fbl_norm(g_start, g_len, ng, sizeof(ng)) == 0) return 0;
+    size_t nd_len = det_s ? couch_fbl_norm(det_s, det_len, nd, sizeof(nd)) : 0;
+
+    char key[320];
+    if (nd_len > 0) {
+        snprintf(key, sizeof(key), "%s|%s|%s|%s", lang, tag_up, ng, nd);
+        int hit = couch_fbl_find_hash(ctx, couch_fnv1a64(key), seed, out_buf, out_cap);
+        if (hit > 0) return hit;
+    }
+    if (strcmp(tag_up, "START") == 0 || strcmp(tag_up, "LIFE") == 0 ||
+        strcmp(tag_up, "QUIET") == 0 || strcmp(tag_up, "NEXT") == 0) {
+        snprintf(key, sizeof(key), "%s|%s|%s", lang, tag_up, ng);
+        int hit = couch_fbl_find_hash(ctx, couch_fnv1a64(key), seed, out_buf, out_cap);
+        if (hit > 0) return hit;
+    }
+    return 0;
+}
+
 static int couch_llm_init(CouchLLM *ctx, const char *model_path, const char *tok_path) {
     memset(ctx, 0, sizeof(*ctx));
     ctx->fd = -1;
+    ctx->fbl_fd = -1;
     if (!model_path || !tok_path) return -1;
 
     if (couch_llm_load_tokenizer(ctx, tok_path) != 0) {
@@ -180,6 +362,7 @@ static int couch_llm_init(CouchLLM *ctx, const char *model_path, const char *tok
     ctx->scratch.vcache = p; p += L * S * D;
 
     ctx->loaded = 1;
+    couch_fbl_try_load(ctx, model_path);
     return 0;
 }
 
@@ -351,6 +534,13 @@ static int couch_llm_generate(CouchLLM *ctx, const char *raw_prompt,
     char clean_prompt[320];
     couch_ascii_clean(raw_prompt, clean_prompt, sizeof(clean_prompt));
 
+    /* Tier 1: Zero-RAM <0.05ms lookup in curated Claude Fable 5.2 pack (if present) */
+    uint32_t rng = seed ? seed : (uint32_t)time(NULL);
+    if (ctx->fbl_ptr) {
+        int fhit = couch_fbl_lookup_prompt(ctx, clean_prompt, rng, out_buf, out_cap);
+        if (fhit > 0) return fhit;
+    }
+
     int ids[160];
     int max_ctx = ctx->model.c.seq_len;
     if (max_ctx > 160) max_ctx = 160;
@@ -364,7 +554,6 @@ static int couch_llm_generate(CouchLLM *ctx, const char *raw_prompt,
     }
 
     size_t out_len = 0;
-    uint32_t rng = seed ? seed : (uint32_t)time(NULL);
     for (int step = 0; step < max_new_tokens && pos < max_ctx - 1; step++) {
         /* Two-stage sampling: high diversity on opening token, crisp factual copying afterwards */
         int tk = (step == 0) ? 12 : 4;
