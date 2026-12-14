@@ -18,6 +18,15 @@ Produces 100% validator-passing data for Curator OS v5.2:
    - Moves Wikipedia-sourced / print-only scores honestly to tier="via_wikipedia".
    - Ensures complete sentences and genuine grammatical PT on every review.
 """
+
+import sys as _archive_sys
+if "--i-know-this-is-destructive" not in _archive_sys.argv:
+    _archive_sys.stderr.write(
+        "ERROR: Archived legacy script in tools/archive/. It may overwrite versioned catalog/data or delete ROMs.\n"
+        "Pass --i-know-this-is-destructive if you really intend to run it.\n"
+    )
+    raise SystemExit(2)
+
 import concurrent.futures
 import csv
 import json

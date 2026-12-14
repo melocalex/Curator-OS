@@ -10,6 +10,15 @@ Curator OS v5.1 — Catalog Quality Cleanup, Missing Iconic Covers & 192-Classic
 3. Fetches verified Named_Titles + Named_Snaps screenshots for all flagged Classics across all 9
    consoles into /Volumes/R36HD/frogui/curator/gallery/<id>/ and updates gallery_manifest.json.
 """
+
+import sys as _archive_sys
+if "--i-know-this-is-destructive" not in _archive_sys.argv:
+    _archive_sys.stderr.write(
+        "ERROR: Archived legacy script in tools/archive/. It may overwrite versioned catalog/data or delete ROMs.\n"
+        "Pass --i-know-this-is-destructive if you really intend to run it.\n"
+    )
+    raise SystemExit(2)
+
 import concurrent.futures, csv, json, os, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 

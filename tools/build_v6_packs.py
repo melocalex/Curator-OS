@@ -40,6 +40,7 @@ from typing import Any
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pipeline.curator_store_v3 import norm_ascii, run_r565_baker
+from studio.env_config import atomic_write_bytes, atomic_write_text, safe_write_json_guarded
 
 REPO = Path(__file__).resolve().parents[1]
 DATA = REPO / "curator-data"
@@ -176,6 +177,18 @@ def _norm_key(s: str) -> str:
 
 
 def main() -> int:
+    force = "--force" in sys.argv
+    if not force:
+        missing = [str(p) for p in (PROD_DB, X_DB) if not p.is_file()]
+        if missing:
+            print(
+                f"ERROR: Missing required local cache DB(s): {', '.join(missing)}. "
+                "Refusing to overwrite versioned curator-data/*.json with empty data. "
+                "Restore cache/ or pass --force.",
+                file=sys.stderr,
+            )
+            return 2
+
     # 1. Backup existing curator-data JSONs once before v6 merge
     bk = REPO / "backups" / "curator_data_pre_v6"
     if not bk.exists():
@@ -811,8 +824,9 @@ def main() -> int:
             x_ops_added += 1
             added_here += 1
 
-    (REPO / "cache" / "local_opinions_overlay.json").write_text(
-        json.dumps(local_op_overlay, ensure_ascii=False), encoding="utf-8"
+    atomic_write_text(
+        REPO / "cache" / "local_opinions_overlay.json",
+        json.dumps(local_op_overlay, ensure_ascii=False),
     )
     print(f"Wrote local_opinions_overlay.json: {sum(len(v) for v in local_op_overlay.values())} clean translated player opinions across {len(local_op_overlay)} games", flush=True)
 
@@ -960,12 +974,12 @@ def main() -> int:
     if backfilled_hooks:
         print(f"Backfilled {backfilled_hooks} missing hooks from verified Wikipedia extracts", flush=True)
 
-    # Save merged curator-data JSONs!
-    (DATA / "deep_dossiers.json").write_text(json.dumps(merged_dd, ensure_ascii=False), encoding="utf-8")
-    (DATA / "verified_opinions.json").write_text(json.dumps(merged_ops, ensure_ascii=False), encoding="utf-8")
-    (DATA / "secrets_legends.json").write_text(json.dumps(merged_sec, ensure_ascii=False, indent=2), encoding="utf-8")
-    (DATA / "curator_journeys.json").write_text(json.dumps(merged_jrn, ensure_ascii=False, indent=2), encoding="utf-8")
-    (DATA / "relations.json").write_text(json.dumps(rels_out, ensure_ascii=False), encoding="utf-8")
+    # Save merged curator-data JSONs atomically with shrink-protection!
+    safe_write_json_guarded(DATA / "deep_dossiers.json", merged_dd, force=force, indent=None)
+    safe_write_json_guarded(DATA / "verified_opinions.json", merged_ops, force=force, indent=None)
+    safe_write_json_guarded(DATA / "secrets_legends.json", merged_sec, force=force, indent=2)
+    safe_write_json_guarded(DATA / "curator_journeys.json", merged_jrn, force=force, indent=2)
+    safe_write_json_guarded(DATA / "relations.json", rels_out, force=force, indent=None)
     print(f"Merged JSONs: {dict(merge_counts)} | x_ops={x_ops_added} | rel_sources={len(rels_out)} | journeys={len(merged_jrn)}", flush=True)
 
     # 5. Build `v6_entities.bin` (CSP1 kind=4: Top 48 Studios + Top 48 Creators + pre-baked .r565 art!)
@@ -1130,7 +1144,7 @@ def main() -> int:
                 "artist": media.get("artist"),
                 "url": media.get("url"),
             })
-    (DATA / "entity_art_attribution.json").write_text(json.dumps(attributions, ensure_ascii=False, indent=2), encoding="utf-8")
+    safe_write_json_guarded(DATA / "entity_art_attribution.json", attributions, force=force, indent=2)
     print(f"Entities compiled: {len(top_studios)} studios + {len(top_creators)} creators | baked .r565 logos/portraits: {baked_art}", flush=True)
 
     # Serialize `v6_entities.bin` (CSP1 kind=4):
@@ -1375,16 +1389,16 @@ def main() -> int:
         }
         for v in voices_items
     ]
-    (DATA / "entities.json").write_text(json.dumps(entities_json, ensure_ascii=False, indent=2), encoding="utf-8")
-    (DATA / "voices.json").write_text(json.dumps(voices_json, ensure_ascii=False, indent=2), encoding="utf-8")
+    safe_write_json_guarded(DATA / "entities.json", entities_json, force=force, indent=2)
+    safe_write_json_guarded(DATA / "voices.json", voices_json, force=force, indent=2)
 
-    # Write packs to curator-data/ & BOTH SD mirrors (/tmp/r36hd_sd + SD_CLEAN)
+    # Write packs atomically to curator-data/ & BOTH SD mirrors (/tmp/r36hd_sd + SD_CLEAN)
     for fname, blob in (("v6_entities.bin", entities_bin), ("v6_voices.bin", voices_bin)):
-        (DATA / fname).write_bytes(blob)
+        atomic_write_bytes(DATA / fname, blob)
         if SD_CURATOR.is_dir():
-            (SD_CURATOR / fname).write_bytes(blob)
+            atomic_write_bytes(SD_CURATOR / fname, blob)
         if SD_CLEAN_CURATOR.is_dir():
-            (SD_CLEAN_CURATOR / fname).write_bytes(blob)
+            atomic_write_bytes(SD_CLEAN_CURATOR / fname, blob)
         print(f"Wrote {fname}: {len(blob):,} bytes ({len(blob)/1024:.1f} KiB)", flush=True)
 
     print(f"Voz do Sofá tabs: {dict(tab_counts)} (total {len(voices_items)} cards)", flush=True)

@@ -46,6 +46,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+from studio.env_config import atomic_write_bytes, atomic_write_text, safe_write_json_guarded
+
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 from pipeline.curator_store_v3 import norm_ascii
@@ -454,6 +459,14 @@ def _build_editorial_summary(title: str, lang: str, attrs: list[str], sentiment:
 
 def main() -> int:
     t0 = time.time()
+    force = "--force" in sys.argv
+    if not X_DB.is_file() and not force:
+        print(
+            f"ERROR: Missing required local cache DB {X_DB}. Refusing to overwrite versioned curator-data/*.json with empty data. "
+            "Restore cache/ or pass --force.",
+            file=sys.stderr,
+        )
+        return 2
 
     # 1. Load catalog in EXACT CDB3 globally A-Z sorted order!
     cat_rows = list(csv.DictReader((DATA / "catalog.tsv").open(encoding="utf-8", errors="ignore"), delimiter="\t"))
@@ -484,7 +497,7 @@ def main() -> int:
                 s["tag"] = "UNCONFIRMED_DEBUNKED"
                 tag_fixed += 1
         if tag_fixed:
-            sec_path.write_text(json.dumps(secs, ensure_ascii=False, indent=2), encoding="utf-8")
+            safe_write_json_guarded(sec_path, secs, force=force, indent=2)
             print(f"Normalized {tag_fixed} secrets_legends.json tags to uppercase CDB3 schema", flush=True)
 
     # 2. Extract structured insights from ALL 4,758 clean translated X posts (ZERO new LLM calls!)
@@ -1185,74 +1198,72 @@ def main() -> int:
         body.extend(struct.pack("<HHBBH", tgi, smask, sc, rcode, 0))
 
     disc_bin = build_csp1_pack(6, n_games, len(radar_final), len(brazil_final), bytes(body), bytes(sp.buf), ver=2)
-    (DATA / "v6_discovery.bin").write_bytes(disc_bin)
+    atomic_write_bytes(DATA / "v6_discovery.bin", disc_bin)
     if SD_CURATOR.is_dir():
-        (SD_CURATOR / "v6_discovery.bin").write_bytes(disc_bin)
+        atomic_write_bytes(SD_CURATOR / "v6_discovery.bin", disc_bin)
     print(f"Wrote v6_discovery.bin: {len(disc_bin):,} bytes ({len(disc_bin)/1024:.1f} KiB) in {time.time()-t0:.2f}s", flush=True)
 
     # 7. Write GitHub-compliant open JSON datasets (`community_insights.json`, `hidden_gems_radar.json`, `brazil_memory_shelf.json`)
     #    AND sanitize public `verified_opinions.json` / `voices.json` compliance!
-    (DATA / "community_insights.json").write_text(
-        json.dumps(
-            {
-                "schema_version": "1.0",
-                "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-                "redistribution_policy": "Derived structured insights, controlled quality vocabulary, original editorial summaries, and source identifiers only (no bulk verbatim redistribution of restricted third-party social posts).",
-                "controlled_qualities": [{"bit": q["bit"], "id": q["id"], "pt": q["pt"], "en": q["en"]} for q in QUALITIES],
-                "total_insights": len(all_insights),
-                "games_covered": len(insights_by_game),
-                "insights": all_insights,
-            },
-            ensure_ascii=False,
-        ),
-        encoding="utf-8",
+    safe_write_json_guarded(
+        DATA / "community_insights.json",
+        {
+            "schema_version": "1.0",
+            "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "redistribution_policy": "Derived structured insights, controlled quality vocabulary, original editorial summaries, and source identifiers only (no bulk verbatim redistribution of restricted third-party social posts).",
+            "controlled_qualities": [{"bit": q["bit"], "id": q["id"], "pt": q["pt"], "en": q["en"]} for q in QUALITIES],
+            "total_insights": len(all_insights),
+            "games_covered": len(insights_by_game),
+            "insights": all_insights,
+        },
+        force=force,
+        indent=None,
     )
-    (DATA / "hidden_gems_radar.json").write_text(
-        json.dumps(
-            {
-                "schema_version": "2.0",
-                "weights": HEURISTIC_WEIGHTS,
-                "total_qualified": len(radar_final),
-                "category_counts": {
-                    "certified_hidden_gems": n_cert,
-                    "community_discoveries": n_comm,
-                    "forgotten_and_curious": n_cur,
-                    "forgotten_masterpieces": n_fm,
-                },
-                "items": [
-                    {
-                        "game_id": x["game_id"],
-                        "title": x["title"],
-                        "platform": x["platform"],
-                        "year": x["year"],
-                        "gem_score": x["gem_score"],
-                        "confidence": ["none", "single_voice_or_editorial", "medium", "high"][x["gem_conf"]],
-                        "categories": [
-                            c for bit, c in ((1, "certified_hidden_gems"), (2, "community_discoveries"), (4, "forgotten_and_curious"), (8, "forgotten_masterpiece"))
-                            if x["cat_mask"] & bit
-                        ],
-                        "popularity_signal": x["pop_score"],
-                        "positive_evidence": x["pos_evidence"],
-                        "obscurity_signal": x["obscurity"],
-                        "positive_voices": x["pos_voices"],
-                        "qualities": [q["id"] for q in QUALITIES if x["all_qual_mask"] & (1 << q["bit"])],
-                        "why_play_pt": x["radar_why_pt"],
-                        "why_play_en": x["radar_why_en"],
-                        "evidence_pt": x["evid_pt"],
-                        "evidence_en": x["evid_en"],
-                    }
-                    for x in radar_final
-                ],
+    safe_write_json_guarded(
+        DATA / "hidden_gems_radar.json",
+        {
+            "schema_version": "2.0",
+            "weights": HEURISTIC_WEIGHTS,
+            "total_qualified": len(radar_final),
+            "category_counts": {
+                "certified_hidden_gems": n_cert,
+                "community_discoveries": n_comm,
+                "forgotten_and_curious": n_cur,
+                "forgotten_masterpieces": n_fm,
             },
-            ensure_ascii=False,
-            indent=2,
-        ),
-        encoding="utf-8",
+            "items": [
+                {
+                    "game_id": x["game_id"],
+                    "title": x["title"],
+                    "platform": x["platform"],
+                    "year": x["year"],
+                    "gem_score": x["gem_score"],
+                    "confidence": ["none", "single_voice_or_editorial", "medium", "high"][x["gem_conf"]],
+                    "categories": [
+                        c for bit, c in ((1, "certified_hidden_gems"), (2, "community_discoveries"), (4, "forgotten_and_curious"), (8, "forgotten_masterpiece"))
+                        if x["cat_mask"] & bit
+                    ],
+                    "popularity_signal": x["pop_score"],
+                    "positive_evidence": x["pos_evidence"],
+                    "obscurity_signal": x["obscurity"],
+                    "positive_voices": x["pos_voices"],
+                    "qualities": [q["id"] for q in QUALITIES if x["all_qual_mask"] & (1 << q["bit"])],
+                    "why_play_pt": x["radar_why_pt"],
+                    "why_play_en": x["radar_why_en"],
+                    "evidence_pt": x["evid_pt"],
+                    "evidence_en": x["evid_en"],
+                }
+                for x in radar_final
+            ],
+        },
+        force=force,
+        indent=2,
     )
 
     # Export Ranked X Research Opportunities (full borderline list!)
     research_opportunities.sort(key=lambda x: (x["info_gain_score"], x["current_pos_voices"]), reverse=True)
-    (REPO / "cache" / "v7_x_research_plan.json").write_text(
+    atomic_write_text(
+        REPO / "cache" / "v7_x_research_plan.json",
         json.dumps(
             {
                 "total_borderline_candidates": len(research_opportunities),
@@ -1265,35 +1276,32 @@ def main() -> int:
             ensure_ascii=False,
             indent=2,
         ),
-        encoding="utf-8",
     )
-    (DATA / "brazil_memory_shelf.json").write_text(
-        json.dumps(
-            {
-                "schema_version": "1.0",
-                "gating_rule": "Requires verified Brazilian historical context OR >=2 independent Brazilian player memories (1 isolated PT post never qualifies).",
-                "total_games": len(brazil_final),
-                "items": [
-                    {
-                        "game_id": x["game_id"],
-                        "title": x["title"],
-                        "platform": x["platform"],
-                        "year": x["year"],
-                        "brazil_confidence": ["none", "low", "medium", "high"][x["br_conf"]],
-                        "brazil_voices": x["br_voices"],
-                        "has_verified_br_history": x["has_br_history"],
-                        "basis_pt": x["basis_pt"],
-                        "basis_en": x["basis_en"],
-                        "story_pt": x["story_pt"],
-                        "story_en": x["story_en"],
-                    }
-                    for x in brazil_final
-                ],
-            },
-            ensure_ascii=False,
-            indent=2,
-        ),
-        encoding="utf-8",
+    safe_write_json_guarded(
+        DATA / "brazil_memory_shelf.json",
+        {
+            "schema_version": "1.0",
+            "gating_rule": "Requires verified Brazilian historical context OR >=2 independent Brazilian player memories (1 isolated PT post never qualifies).",
+            "total_games": len(brazil_final),
+            "items": [
+                {
+                    "game_id": x["game_id"],
+                    "title": x["title"],
+                    "platform": x["platform"],
+                    "year": x["year"],
+                    "brazil_confidence": ["none", "low", "medium", "high"][x["br_conf"]],
+                    "brazil_voices": x["br_voices"],
+                    "has_verified_br_history": x["has_br_history"],
+                    "basis_pt": x["basis_pt"],
+                    "basis_en": x["basis_en"],
+                    "story_pt": x["story_pt"],
+                    "story_en": x["story_en"],
+                }
+                for x in brazil_final
+            ],
+        },
+        force=force,
+        indent=2,
     )
 
     # 8. Build versioned GitHub distribution manifest with SHA-256 integrity checks!
@@ -1336,7 +1344,7 @@ def main() -> int:
                 "bytes": p.stat().st_size,
                 "sha256": _sha256_file(p),
             }
-    (DATA / "discovery_manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    atomic_write_text(DATA / "discovery_manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2))
     print("Wrote community_insights.json, hidden_gems_radar.json, brazil_memory_shelf.json & discovery_manifest.json!", flush=True)
     return 0
 

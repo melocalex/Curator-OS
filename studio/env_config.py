@@ -205,3 +205,43 @@ def atomic_write_bytes(path: str | Path, data: bytes, *, mode: int | None = None
 
 def atomic_write_text(path: str | Path, text: str, *, mode: int | None = None, encoding: str = "utf-8") -> Path:
     return atomic_write_bytes(path, text.encode(encoding), mode=mode)
+
+
+def _collection_count(obj: Any) -> int:
+    if isinstance(obj, list):
+        return len(obj)
+    if isinstance(obj, dict):
+        for k in ("items", "insights", "games", "entries", "records"):
+            if k in obj and isinstance(obj[k], list):
+                return len(obj[k])
+        return len(obj)
+    return 0
+
+
+def safe_write_json_guarded(
+    path: str | Path,
+    obj: Any,
+    *,
+    force: bool = False,
+    min_ratio: float = 0.90,
+    indent: int | None = 2,
+) -> Path:
+    """Atomically write JSON, refusing to overwrite existing versioned data with >10% shrinkage unless force=True."""
+    import json
+
+    dst = Path(path)
+    if dst.is_file() and not force:
+        try:
+            old_obj = json.loads(dst.read_text(encoding="utf-8"))
+            old_n = _collection_count(old_obj)
+            new_n = _collection_count(obj)
+            if old_n >= 10 and new_n < int(old_n * min_ratio):
+                raise RuntimeError(
+                    f"Refusing to overwrite {dst.name}: new count ({new_n}) is below "
+                    f"{int(min_ratio * 100)}% of existing ({old_n}). Pass --force to override."
+                )
+        except (ValueError, OSError):
+            pass
+    text = json.dumps(obj, ensure_ascii=False, indent=indent)
+    return atomic_write_text(dst, text)
+

@@ -7,6 +7,15 @@ cleanly in parallel (with exact Wikipedia title resolution via `action=query&red
 batching 50 titles/request FIRST, then fetching full multi-section extracts for every resolved
 video-game article!).
 """
+
+import sys as _archive_sys
+if "--i-know-this-is-destructive" not in _archive_sys.argv:
+    _archive_sys.stderr.write(
+        "ERROR: Archived legacy script in tools/archive/. It may overwrite versioned catalog/data or delete ROMs.\n"
+        "Pass --i-know-this-is-destructive if you really intend to run it.\n"
+    )
+    raise SystemExit(2)
+
 import concurrent.futures, csv, json, os, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 

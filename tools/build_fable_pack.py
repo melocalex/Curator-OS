@@ -9,14 +9,22 @@ Fallback: any live event not in FBL1 seamlessly falls through to our clean 8.38M
 from __future__ import annotations
 
 import csv
+import gzip
 import json
 import re
 import struct
+import sys
 import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from studio.env_config import atomic_write_bytes
+
 IN_JSONL = ROOT / "cache" / "couch_fable_distill" / "fable_distilled_pairs.jsonl"
+IN_JSONL_GZ = ROOT / "curator-data" / "fable_distilled_pairs.jsonl.gz"
 CATALOG_TSV = ROOT / "curator-data" / "catalog.tsv"
 OUT_BUILD = ROOT / "build" / "curator_fable_pack.bin"
 OUT_DATA = ROOT / "curator-data" / "curator_fable_pack.bin"
@@ -114,8 +122,20 @@ def load_title_aliases() -> dict[str, set[str]]:
     return amap
 
 
+def load_distilled_rows() -> list[dict]:
+    if IN_JSONL.is_file():
+        with open(IN_JSONL, "r", encoding="utf-8") as f:
+            return [json.loads(l) for l in f if l.strip()]
+    if IN_JSONL_GZ.is_file():
+        with gzip.open(IN_JSONL_GZ, "rt", encoding="utf-8") as f:
+            return [json.loads(l) for l in f if l.strip()]
+    raise FileNotFoundError(
+        f"Missing Fable distilled corpus at {IN_JSONL} or {IN_JSONL_GZ}. Refusing to build empty pack."
+    )
+
+
 def main() -> int:
-    rows = [json.loads(l) for l in open(IN_JSONL, "r", encoding="utf-8") if l.strip()]
+    rows = load_distilled_rows()
     alias_map = load_title_aliases()
     entries: list[tuple[int, str]] = []
     skipped = {"trunc": 0, "short": 0, "corp": 0, "mismatch": 0, "bad_prompt": 0}
@@ -185,10 +205,8 @@ def main() -> int:
     hdr = struct.pack("<4sIII", b"FBL1", 1, len(entries), len(str_pool))
     blob = hdr + packed_idx + str_pool
 
-    OUT_BUILD.parent.mkdir(parents=True, exist_ok=True)
-    OUT_DATA.parent.mkdir(parents=True, exist_ok=True)
-    OUT_BUILD.write_bytes(blob)
-    OUT_DATA.write_bytes(blob)
+    atomic_write_bytes(OUT_BUILD, bytes(blob))
+    atomic_write_bytes(OUT_DATA, bytes(blob))
 
     print(
         f"Built curator_fable_pack.bin (FBL1): {kept_pairs} clean Fable 5.2 lines -> "

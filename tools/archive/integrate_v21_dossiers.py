@@ -22,6 +22,15 @@ Safely unifies ALL verified data layers (dry-run by default; pass --apply to wri
 """
 from __future__ import annotations
 
+import sys as _archive_sys
+if "--i-know-this-is-destructive" not in _archive_sys.argv:
+    _archive_sys.stderr.write(
+        "ERROR: Archived legacy script in tools/archive/. It may overwrite versioned catalog/data or delete ROMs.\n"
+        "Pass --i-know-this-is-destructive if you really intend to run it.\n"
+    )
+    raise SystemExit(2)
+
+
 import argparse
 import csv
 import json

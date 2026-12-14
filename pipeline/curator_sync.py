@@ -1495,14 +1495,24 @@ def main() -> None:
         "hook_en", "hook_pt", "story_en", "story_pt",
         "trivia_en", "trivia_pt", "sources", "related", "release_date", "reception_en", "reception_pt", "player_en", "player_pt",
     ]
-    with open(OUT_DIR / "catalog.tsv", "w", encoding="utf-8") as f:
-        f.write("\t".join(cat_cols) + "\n")
-        for g in ordered:
-            f.write("\t".join(tsv_safe(g[c]) for c in cat_cols) + "\n")
+    from studio.env_config import atomic_write_text
+
+    cat_text = "\t".join(cat_cols) + "\n" + "".join(
+        "\t".join(tsv_safe(g[c]) for c in cat_cols) + "\n" for g in ordered
+    )
+    atomic_write_text(OUT_DIR / "catalog.tsv", cat_text)
     repo_data = Path(__file__).resolve().parent.parent / "curator-data"
     if repo_data.exists() and repo_data.resolve() != OUT_DIR.resolve():
-        import shutil
-        shutil.copy2(OUT_DIR / "catalog.tsv", repo_data / "catalog.tsv")
+        repo_cat = repo_data / "catalog.tsv"
+        allow_shrink = "--force" in sys.argv
+        if repo_cat.is_file() and not allow_shrink:
+            existing_rows = max(0, len(repo_cat.read_text(encoding="utf-8", errors="ignore").splitlines()) - 1)
+            if existing_rows >= 100 and len(ordered) < int(existing_rows * 0.90):
+                raise RuntimeError(
+                    f"Refusing to overwrite {repo_cat} ({existing_rows} games) with smaller SD catalog "
+                    f"({len(ordered)} games). Pass --force if this is intentional."
+                )
+        atomic_write_text(repo_cat, cat_text)
 
     # Write collections.tsv
     col_cols = ["id", "platform", "title_en", "title_pt", "rationale_en", "rationale_pt", "editor", "rev", "games"]

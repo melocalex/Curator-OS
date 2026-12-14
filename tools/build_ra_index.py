@@ -34,6 +34,7 @@ from typing import Any
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 from pipeline.curator_store_v3 import norm_ascii
+from studio.env_config import atomic_write_bytes, atomic_write_text
 from tools.dossier_pipeline.ra_harvester import (
     CATALOG_TTL_SEC,
     DB_PATH as RA_DB_PATH,
@@ -535,13 +536,12 @@ def main(sd_root: Path | None = None) -> int:
     ra_bin = build_csp1_pack(7, len(cat_rows), len(records), 0, bytes(body), b"\x00")
 
     for dst in (DATA / "ra_index.bin", active_sd / "frogui" / "curator" / "ra_index.bin"):
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.write_bytes(ra_bin)
+        atomic_write_bytes(dst, ra_bin)
 
     # Save Studio runtime lookup (git-ignored cache/) + compact ra_hashes.tsv on SD for MIPS32r2 proxy launch!
-    (REPO / "cache" / "ra_studio_compat.json").write_text(json.dumps(studio_compat, ensure_ascii=False), encoding="utf-8")
+    atomic_write_text(REPO / "cache" / "ra_studio_compat.json", json.dumps(studio_compat, ensure_ascii=False))
     hash_lines = [f"{gid}\t{v['orig_hash']}\t{v['ptbr_hash']}" for gid, v in sorted(studio_compat.items()) if v["orig_supported"] or v["ptbr_supported"]]
-    (active_sd / "frogui" / "curator" / "ra_hashes.tsv").write_text("\n".join(hash_lines) + "\n", encoding="utf-8")
+    atomic_write_text(active_sd / "frogui" / "curator" / "ra_hashes.tsv", "\n".join(hash_lines) + "\n")
 
     # Save open reproducible compatibility report (zero ROM paths or credentials!)
     report = {
@@ -555,7 +555,7 @@ def main(sd_root: Path | None = None) -> int:
         "by_platform": {p: dict(c) for p, c in sorted(by_plat.items())},
         "core_matrix": PLAT_RA_CORE_INFO,
     }
-    (DATA / "ra_compatibility_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    atomic_write_text(DATA / "ra_compatibility_report.json", json.dumps(report, ensure_ascii=False, indent=2))
 
     print(f"\n=== OFFICIAL rcheevos ROM HASH COVERAGE COMPLETE ({time.time() - t0:.1f}s) ===", flush=True)
     print(f"  Catalog entries:                 {stats['catalog_total']:,}")

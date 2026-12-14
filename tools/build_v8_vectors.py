@@ -34,6 +34,11 @@ import time
 from collections import Counter
 from pathlib import Path
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+from studio.env_config import atomic_write_bytes
+
 import numpy as np
 
 REPO = Path(__file__).resolve().parent.parent
@@ -576,7 +581,7 @@ def main() -> None:
     if sd_phys.is_dir():
         out_paths.append(sd_phys / "v8_vectors.bin")
     for op in out_paths:
-        op.write_bytes(payload)
+        atomic_write_bytes(op, payload)
         print(f"Wrote {op} ({len(payload):,} bytes, dims={DIMS}, v3+tags)")
 
     # 9. Natural Mashup & Mood/Style Query Verification!
