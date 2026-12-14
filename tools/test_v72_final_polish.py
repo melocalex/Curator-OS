@@ -126,6 +126,25 @@ def main() -> int:
     lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
     snap("01_home.png")
 
+    press(BTN_RIGHT)
+    selected = lib.curator_qa_preview_game()
+    step(500)
+    check("Manual Home selection survives idle rotation", selected >= 0 and lib.curator_qa_preview_game() == selected)
+    press(BTN_DOWN)
+    for _ in range(3):
+        press(BTN_RIGHT)
+    press(BTN_A)
+    check("Co-Pilot uses the selected feature", lib.curator_qa_copilot_game() == selected)
+    press(BTN_B)
+    press(BTN_RIGHT)
+    press(BTN_RIGHT)
+    press(BTN_A)
+    assert (lib.curator_qa_screen(), lib.curator_qa_subtab()) == (1, 5)
+    press(BTN_B)
+    check("Achievements returns to Home shortcuts", (lib.curator_qa_screen(), lib.curator_qa_sel()) == (SCR_HOME, 1))
+    press(BTN_B)
+    press(BTN_LEFT)
+
     # Browse actual Home previews, open the selected dossier, then ask for another set.
     picks = []
     for page in range(4):
@@ -218,9 +237,28 @@ def main() -> int:
     press(BTN_B)
     check("Museum returns to the selected cartridge", (lib.curator_qa_screen(), lib.curator_qa_subtab(), lib.curator_qa_sel()) == (SCR_RADAR, 1, 2))
 
+    press(BTN_B)
+    vault_starts = []
+    for _ in range(6):
+        press(BTN_A)
+        assert lib.curator_qa_screen() == SCR_RADAR
+        vault_starts.append(lib.curator_qa_preview_game())
+        press(BTN_B)
+    check("Reopening the Vault rotates the first game", len(set(vault_starts)) == 6, str(vault_starts))
+
     # Shot 02: Discovery Vault (with START · Masterpiece entrance!)
     lib.curator_qa_open_radar(0)
     snap("02_discovery_vault.png")
+
+    count = lib.curator_qa_vault_count()
+    games = [lib.curator_qa_preview_game()]
+    for _ in range(count - 1):
+        press(BTN_SELECT, settle=5)
+        games.append(lib.curator_qa_preview_game())
+    press(BTN_SELECT)
+    check("Vault shuffle completes a shelf before repeating and avoids boundary doubles",
+          count > 1 and len(set(games)) == count and -1 not in games and
+          lib.curator_qa_preview_game() != games[-1], f"{count} games")
 
     # Press START in Discovery Vault -> opens Forgotten Masterpiece Stage 1 (Invitation)!
     press(BTN_START)

@@ -836,6 +836,7 @@ static int draw_path_art(uint16_t *fb, const CuratorPalette *P, const char *path
  *   1 = Cartridge Vault Spotlight (vivid upper-right gameplay frame + strong left/bottom reading veil)
  *   2 = Magazine / Museum Masthead (subtle editorial wash across full header)
  */
+enum { STAGE_FEATURE = 3 }; /* Text sits to the left of a full-colour gameplay crop. */
 static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int gi,
                                     int x0, int y0, int w, int h, int scrim_mode) {
     if (P->is_hc || g_prefs.static_bg || w <= 0 || h <= 0) return 0;
@@ -894,6 +895,12 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
                     lf = tail_v + (sm * (peak_v - tail_v)) / 255;
                 }
             }
+            if (scrim_mode == STAGE_FEATURE) {
+                int fade = (w * 46) / 100;
+                int start = w / 5;
+                if (px <= start) lf = 255;
+                else if (px < fade) lf = (fade - px) * 255 / (fade - start);
+            }
             col_lf[px - px0] = (uint8_t)lf;
         }
     }
@@ -907,7 +914,10 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
         const uint16_t *src_row = slot->pixels + sy * sw;
 
         int v_fade = 0;
-        if (scrim_mode == 0) {
+        if (scrim_mode == STAGE_FEATURE) {
+            int edge = h / 6;
+            if (py >= h - edge) v_fade = (py - h + edge) * 255 / edge;
+        } else if (scrim_mode == 0) {
             /* Smooth full-width vertical gradient (ZERO hard rectangular box seams behind titles!) */
             int t = (py * 255) / h;
             int sm = (t * t * (3 * 255 - 2 * t)) / (255 * 255);
@@ -937,6 +947,7 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
             int f = v_fade;
             int lf = col_lf[px - px0];
             if (lf > f) f = lf;
+            if (lf == 255) { drow[px] = P->canvas; continue; }
             f += fade_extra;
             if (f > 250) f = 250;
             drow[px] = f ? blend565(src, P->canvas, (uint8_t)f) : src;

@@ -399,6 +399,9 @@ static const char *v7_vault_qual_name(int qf, int pt) {
 
 /* Build category-filtered list (for Tabs 1 & 2, lead with fresh non-certified titles first
  * so every Vault wing immediately opens onto distinct games while preserving multi-membership!) */
+/* Move the opening cartridge each time the Vault is entered. Keep both
+   priority groups intact, and keep the order stable through filters and Back. */
+static unsigned vault_session;
 static int v7_vault_filtered_list(int cat_tab, int qf, int *out_idx, int cap) {
     int n = 0;
     int total = v6_disc_radar_count();
@@ -406,10 +409,11 @@ static int v7_vault_filtered_list(int cat_tab, int qf, int *out_idx, int cap) {
     uint16_t fmask = v7_vault_qual_mask(qf);
 
     for (int pass = 0; pass < 2 && n < cap; pass++) {
+        int first = n;
         for (int i = 0; i < total && n < cap; i++) {
             const V6RadarItem *ri = v6_disc_radar_get(i);
             if (!ri || ri->game_idx >= (uint16_t)gm_count()) continue;
-            if (!gm_avail((int)ri->game_idx)) continue;
+            if (!gm_avail((int)ri->game_idx) || gm_hidden((int)ri->game_idx)) continue;
             if ((ri->cat_mask & cbit) == 0) continue;
             if (qf != 0 && (ri->qual_mask & fmask) == 0) continue;
             if (cat_tab == 0) {
@@ -425,17 +429,26 @@ static int v7_vault_filtered_list(int cat_tab, int qf, int *out_idx, int cap) {
                     out_idx[n++] = i;
             }
         }
+        if (n > first + 1) {
+            int lead = first + (int)(vault_session % (unsigned)(n - first));
+            int tmp = out_idx[first];
+            out_idx[first] = out_idx[lead];
+            out_idx[lead] = tmp;
+        }
     }
     return n;
 }
 
 /* Indices only. Art is requested for the two visible shelves. */
-static int vault_items[V7_VAULT_CATS][600], vault_count[V7_VAULT_CATS];
+enum { VAULT_CAP = 600 };
+static uint8_t vault_seen[V7_VAULT_CATS][(VAULT_CAP + 7) / 8];
+static int vault_items[V7_VAULT_CATS][VAULT_CAP], vault_count[V7_VAULT_CATS];
 static int vault_cursor[V7_VAULT_CATS];
 
 static void vault_refresh(void) {
+    memset(vault_seen, 0, sizeof(vault_seen));
     for (int row = 0; row < V7_VAULT_CATS; row++) {
-        vault_count[row] = v7_vault_filtered_list(row, g_vault_qual_filter, vault_items[row], 600);
+        vault_count[row] = v7_vault_filtered_list(row, g_vault_qual_filter, vault_items[row], VAULT_CAP);
         vault_cursor[row] = 0;
     }
 }
@@ -444,7 +457,9 @@ static void act_open_radar(int tab) {
     nav_push(SCR_RADAR, 0);
     g_st.sub_tab = (tab >= 0 && tab < V7_VAULT_CATS) ? tab : 0;
     g_vault_qual_filter = 0;
+    vault_session = vault_session ? vault_session + 1u : g_rng_state;
     vault_refresh();
+    vault_seen[g_st.sub_tab][0] = 1;
     ui_trigger_stage_fade();
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
 }
@@ -454,7 +469,27 @@ static void vault_focus(int row, int pos) {
     g_st.sub_tab = row;
     g_st.sel = pos;
     vault_cursor[row] = pos;
+    vault_seen[row][pos >> 3] |= 1u << (pos & 7);
     curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+}
+
+/* Sample uniformly from unvisited positions without rearranging the shelves.
+   Reset only this row on exhaustion, keeping the current game out of the draw. */
+static int vault_shuffle(int row, int pos, int n) {
+    uint8_t *seen = vault_seen[row];
+    int left = 0;
+    for (int i = 0; i < n; i++)
+        if (!(seen[i >> 3] & (1u << (i & 7)))) left++;
+    if (!left) {
+        memset(seen, 0, sizeof(vault_seen[row]));
+        seen[pos >> 3] = 1u << (pos & 7);
+        left = n - 1;
+    }
+    g_rng_state = g_rng_state * 1664525u + 1013904223u;
+    int choice = (int)((g_rng_state >> 8) % (unsigned)left);
+    for (int i = 0; i < n; i++)
+        if (!(seen[i >> 3] & (1u << (i & 7))) && choice-- == 0) return i;
+    return pos;
 }
 
 /* Reusable tactile horizontal Cartridge Display Tray (used by Discovery Vault & Brazilian Memory Vault!) */
@@ -551,13 +586,17 @@ static void render_radar(const CuratorPalette *P) {
     if (count && g_st.sel >= 0 && g_st.sel < count) {
         const V6RadarItem *item = v6_disc_radar_get(vault_items[tab][g_st.sel]);
         int gi = item->game_idx;
-        fill_rect(g_fb, 0, 32, C_W, 112, P->surface);
-        int art_x = 430;
-        if (!draw_game_stage_backdrop(g_fb, P, gi, art_x, 32, C_W-art_x, 112, 0))
-            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, art_x, 32, C_W-art_x, 112, 0);
-        draw_role_text(g_fb, 16, 38, 398, gm_plat_name(gi), P->accent, TYPE_META);
-        int title_h = draw_role_wrapped(g_fb, 16, 58, 398, 2, gm_title(gi), P->text, TYPE_SECTION, 55, 118);
-        draw_role_text(g_fb, 16, 62 + title_h, 398, v6_disc_str(pt ? item->why_pt_off : item->why_en_off), P->text2, TYPE_META);
+        if (!draw_game_stage_backdrop(g_fb, P, gi, 320, 32, 320, 136, STAGE_FEATURE))
+            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, 398, 32, 226, 132, 0);
+        draw_role_text(g_fb, 16, 40, 360, gm_plat_name(gi), P->accent, TYPE_META);
+        int title_h = draw_role_wrapped_clean(g_fb, 16, 61, 360, 2, gm_title(gi),
+                                              P->text, TYPE_SECTION, 60, 125);
+        int ty = 66 + title_h;
+        int lines = (165 - ty) / typo_spec(TYPE_META).line_h;
+        const char *why = v6_disc_str(pt ? item->why_pt_off : item->why_en_off);
+        if (lines > 0)
+            draw_role_wrapped_clean(g_fb, 16, ty, 360, lines > 3 ? 3 : lines,
+                                    why, P->text2, TYPE_META, ty, 165);
     } else {
         draw_role_text(g_fb, 16, 72, 608, pt ? "Sem jogos nesta fileira." : "No games on this shelf.", P->text, TYPE_SECTION);
     }
@@ -566,7 +605,7 @@ static void render_radar(const CuratorPalette *P) {
     const int visible = g_prefs.text_large ? 3 : 4;
     const int w = (C_W - 32 - 10 * (visible - 1)) / visible;
     for (int r = first_row; r < first_row + 2; r++) {
-        int top = 148 + 150 * (r - first_row), n = vault_count[r];
+        int top = 170 + 138 * (r - first_row), n = vault_count[r];
         int pos = r == tab ? g_st.sel : vault_cursor[r];
         int first = pos >= visible ? pos - visible + 1 : 0;
         char counter[30];
@@ -576,11 +615,11 @@ static void render_radar(const CuratorPalette *P) {
             int i = first + k, x = 16 + (w + 10)*k, y = top + 28;
             int gi = v6_disc_radar_get(vault_items[r][i])->game_idx;
             int focus = r == tab && i == pos;
-            fill_rect(g_fb, x, y, w, 88, P->surface);
-            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, x + 2, y + 2, w - 4, 84, 0);
-            if (focus) draw_focus_frame(g_fb, P, x, y, w, 88, 3, 0);
-            draw_role_text(g_fb, x, y + 93, w, gm_title(gi), focus ? P->text : P->text2, TYPE_META);
-            hit_add(x, y, w, 116, HIT_V6_RADAR_ITEM, i, r);
+            fill_rect(g_fb, x, y, w, 80, P->surface);
+            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, x + 2, y + 2, w - 4, 76, 0);
+            if (focus) draw_focus_frame(g_fb, P, x, y, w, 80, 3, 0);
+            draw_role_text(g_fb, x, y + 85, w, gm_title(gi), focus ? P->text : P->text2, TYPE_META);
+            hit_add(x, y, w, 108, HIT_V6_RADAR_ITEM, i, r);
         }
     }
     int x = 12;
@@ -591,7 +630,7 @@ static void render_radar(const CuratorPalette *P) {
         x = draw_action_hint(g_fb, P, x, 455, glyph_confirm(), T(STR_PLAY));
         hit_add(left, 448, x - left, 32, HIT_V6_RADAR_PLAY, gi, 0);
         left = x;
-        x = draw_action_hint(g_fb, P, x, 455, "Y", pt ? "Dossiê" : "Dossier");
+        x = draw_action_hint(g_fb, P, x, 455, "Y", T(STR_GAME_DETAILS));
         hit_add(left, 448, x - left, 32, HIT_V6_RADAR_DOSSIER, gi, 0);
     }
     x = draw_action_hint(g_fb, P, x, 455, "X", T(STR_SEARCH));
@@ -611,6 +650,7 @@ static void handle_radar_input(void) {
     if (input_was_pressed(FROG_BTN_L2)) {
         g_vault_qual_filter = (g_vault_qual_filter + 1) % V7_QUAL_FILTS;
         vault_refresh();
+        vault_seen[row][0] = 1;
         g_st.sel = 0;
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         return;
@@ -625,8 +665,7 @@ static void handle_radar_input(void) {
     if (input_repeat(FROG_BTN_LEFT) && pos > 0) vault_focus(row, pos - 1);
     else if (input_repeat(FROG_BTN_RIGHT) && pos + 1 < n) vault_focus(row, pos + 1);
     else if (input_was_pressed(FROG_BTN_SELECT) && n > 1) {
-        g_rng_state = g_rng_state * 1664525u + 1013904223u;
-        vault_focus(row, (pos + 1 + (int)((g_rng_state >> 8) % (unsigned)(n-1))) % n);
+        vault_focus(row, vault_shuffle(row, pos, n));
     } else {
         int gi = v6_disc_radar_get(vault_items[row][pos])->game_idx;
         if (input_was_pressed(FROG_BTN_Y)) act_open_details_tab(gi, 0);

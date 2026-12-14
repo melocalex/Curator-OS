@@ -383,8 +383,10 @@ static int v8_get_home_ai_rec(int hero_fallback_gi, int *out_last_gi, int *out_n
             snprintf(out_pitch, cap, pt ? "Na pegada de %s: %s" : "Inspired by %s: %s", gm_title(recent_gi), hint);
         else if (hint[0])
             snprintf(out_pitch, cap, "%s", hint);
-        else
-            snprintf(out_pitch, cap, pt ? "Sugestão vetorial pronta pra jogar agora!" : "Offline AI vector pick ready to play!");
+        else {
+            const char *genre = gm_genre(next_gi);
+            snprintf(out_pitch, cap, "%s", genre && *genre ? genre : gm_plat_name(next_gi));
+        }
     }
     return 1;
 }
