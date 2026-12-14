@@ -77,7 +77,8 @@ static int mag_build_list(int *out_idx, int max_out) {
     if (!g_cdb3.loaded || !out_idx || max_out <= 0) return 0;
     int cnt = 0;
     for (uint32_t i = 0; i < g_cdb3.exhibit_count && cnt < max_out; i++) {
-        if (mag_exhibit_matches_cat((int)i, g_mag_cat)) out_idx[cnt++] = (int)i;
+        int ei = (int)((i + (unsigned)g_home_session_seed) % g_cdb3.exhibit_count);
+        if (mag_exhibit_matches_cat(ei, g_mag_cat)) out_idx[cnt++] = ei;
     }
     return cnt;
 }
@@ -505,12 +506,12 @@ static void render_museum(const CuratorPalette *P) {
         uint16_t evo_acc = (active_sb && active_sb->theme && !P->is_hc) ? active_sb->theme->accent : P->accent;
         uint16_t evo_on  = (active_sb && active_sb->theme && !P->is_hc) ? active_sb->theme->on_accent : P->on_accent;
 
-        /* Row 1: Action Toolbar — [Y · Ano]  [Console: ...]  [SEL · Evolução: ...]  [×] */
+        /* Row 1: Action Toolbar — [START · Ano]  [Console: ...]  [SEL · Evolução: ...]  [×] */
         int bar_y = body_y - 2;
         int bx = 16;
 
         char yr_btn[32];
-        snprintf(yr_btn, sizeof(yr_btn), "Y · %s", g_prefs.language == LANG_PT ? "Ano" : "Year");
+        snprintf(yr_btn, sizeof(yr_btn), "START · %s", g_prefs.language == LANG_PT ? "Ano" : "Year");
         int jy_w = typo_measure(TYPE_META, yr_btn) + 18;
         fill_rounded(g_fb, bx, bar_y, jy_w, 26, 6, P->surface, 255);
         stroke_rounded(g_fb, bx, bar_y, jy_w, 26, 6, 1, P->separator);
@@ -519,7 +520,7 @@ static void render_museum(const CuratorPalette *P) {
         bx += jy_w + 6;
 
         char flt_s[48];
-        snprintf(flt_s, sizeof(flt_s), "Console: %s",
+        snprintf(flt_s, sizeof(flt_s), "L2 · %s",
                  g_tl_plat_filter == 0 ? T(STR_ALL) : db_platform_name(g_platforms[g_tl_plat_filter - 1].id));
         int fw = typo_measure(TYPE_META, flt_s) + 18;
         if (fw > 192) fw = 192;
@@ -713,7 +714,13 @@ static void render_museum(const CuratorPalette *P) {
                     else       snprintf(info, sizeof(info), "%d/%d %s", ycnt ? cur_g + 1 : 0, ycnt,
                                         g_prefs.language == LANG_PT ? "jogos" : "games");
                 }
-                draw_role_text(g_fb, 24 + ybw, ry + 5, C_W - 44 - ybw, info, rfoc ? P->text : P->text2, TYPE_META);
+                int end = C_W - 20;
+                for (int p = 0; p < MAX_PLATFORMS && end > 420; p++) {
+                    if (!yb->year || g_platforms[p].year != yb->year || !count_platform_games(p)) continue;
+                    end -= 50;
+                    draw_console_controller(g_fb, P, g_platforms[p].id, end, ry - 3, 44, 32);
+                }
+                draw_role_text(g_fb, 24 + ybw, ry + 5, end - 24 - ybw, info, rfoc ? P->text : P->text2, TYPE_META);
 
                 int gvis = large ? 2 : 4;
                 int first = (cur_g >= gvis) ? cur_g - gvis + 1 : 0;
@@ -1200,7 +1207,8 @@ static void render_museum(const CuratorPalette *P) {
         int wing_focus = g_st.sub_tab == 0 && g_st.focus_zone == 4;
         int pt = g_prefs.language == LANG_PT;
         const char *action = wing_focus ? (pt ? "Entrar" : "Enter")
-                           : g_st.sub_tab == 0 && g_st.focus_zone == 1 ? T(STR_PLAY)
+                           : g_st.focus_zone == 1 && (g_st.sub_tab <= 1 ||
+                             (g_st.sub_tab == 2 && g_percursos_mode == 1)) ? T(STR_PLAY)
                            : g_st.sub_tab == 3 ? (pt ? "Ler" : "Read") : T(STR_CONFIRM);
         fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), action);
         if (wing_focus) {
@@ -1210,14 +1218,16 @@ static void render_museum(const CuratorPalette *P) {
             if (fx + 56 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", "A-Z");
             if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
         } else if (g_st.sub_tab == 1) {
-            if (fx + 70 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Ano" : "Year");
+            if (g_st.focus_zone == 1) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
             if (fx + 98 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", g_prefs.language == LANG_PT ? "Evolução" : "Evolution");
-            if (fx + 66 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", g_prefs.language == LANG_PT ? "Pular" : "Jump");
+            if (fx + 90 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "START", pt ? "Ano" : "Year");
         } else if (g_st.sub_tab == 2) {
             if (g_percursos_mode == 2 && g_journey_active_idx >= 0) {
                 if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
             } else {
-                if (fx + 68 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", g_prefs.language == LANG_PT ? "Modo" : "Mode");
+                if (g_percursos_mode == 1 && g_st.focus_zone == 1)
+                    fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
+                if (fx + 104 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "START", pt ? "Modo" : "Mode");
                 if (g_percursos_mode == 1 && fx + 56 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "L2", "A-Z");
                 if (fx + 74 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "X", T(STR_SEARCH));
             }
@@ -1391,6 +1401,43 @@ static void render_article(const CuratorPalette *P) {
 }
 
 /* ---- SCREEN 10: ATMOSPHERIC "DISCOVER <SERIES>" SHOWCASE (60 FPS Pixel-Art Scenes!) ---- */
+/* The first selection stays pinned in sub_tab; the cursor controls the right
+ * game. Both are restored through the normal nav stack after a dossier. */
+static void series_compare(const CuratorPalette *P, const SeriesBucket *sb) {
+    int pt = g_prefs.language == LANG_PT;
+    fill_rect(g_fb, 0, 32, C_W, C_H - 32, P->canvas);
+    int anchor = g_st.sub_tab - 1;
+    int gi[2] = {sb->games[anchor], sb->games[g_st.sel]};
+    draw_role_text(g_fb, 16, 43, 600, pt ? "Lado a lado" : "Side by side", P->text, TYPE_HERO_TITLE);
+    for (int k = 0; k < 2; k++) {
+        int x = 16 + k * 310, game = gi[k];
+        fill_rect(g_fb, x, 84, 298, 294, k ? P->raised : P->surface);
+        char path[160];
+        gm_gameplay_path(game, 0, path, sizeof(path));
+        if (!path[0] || draw_path_art(g_fb, P, path, RES_VAR_CARD, x, 84, 298, 153, 0) >= RES_ST_MISSING)
+            draw_game_cover(g_fb, P, game, RES_VAR_CARD, x, 84, 298, 153, 0);
+        char meta[100];
+        if (gm_year(game)) snprintf(meta, sizeof(meta), "%d · %s", gm_year(game), gm_plat_name(game));
+        else snprintf(meta, sizeof(meta), "%s", gm_plat_name(game));
+        draw_role_text(g_fb, x + 12, 246, 274, meta, P->accent, TYPE_META);
+        draw_role_wrapped_clean(g_fb, x + 12, 269, 274, 2, gm_title(game), P->text, TYPE_SECTION, 269, 327);
+        draw_role_text(g_fb, x + 12, 327, 274, gm_dev(game), P->text2, TYPE_META);
+        draw_role_text(g_fb, x + 12, 350, 274, gm_genre(game), P->text2, TYPE_META);
+        if (k) draw_focus_frame(g_fb, P, x, 84, 298, 294, 2, 0);
+    }
+    const V6GameDisc *a = v6_disc_for_game(gi[0]), *b = v6_disc_for_game(gi[1]);
+    char common[144] = {0};
+    if (a && b) v6_format_qual_list((a->comm_qual_mask | a->edit_qual_mask) &
+                                     (b->comm_qual_mask | b->edit_qual_mask), pt, 2, common, sizeof(common));
+    draw_role_text(g_fb, 18, 394, 600, common[0] ? (pt ? "Em comum" : "In common") :
+                   (pt ? "Franquia" : "Series"), P->accent, TYPE_BADGE);
+    draw_role_text(g_fb, 18, 413, 600, common[0] ? common : sb->name, P->text, TYPE_ACTION);
+    int x = draw_action_hint(g_fb, P, 16, 454, "◀ ▶", pt ? "Trocar" : "Change");
+    if (gm_avail(gi[1])) x = draw_action_hint(g_fb, P, x, 454, glyph_confirm(), T(STR_PLAY));
+    x = draw_action_hint(g_fb, P, x, 454, "Y", T(STR_GAME_DETAILS));
+    draw_action_hint(g_fb, P, x, 454, glyph_back(), T(STR_BACK));
+}
+
 static void render_series_detail(const CuratorPalette *base_P) {
     if (g_st.param < 0 || g_st.param >= g_series_count) return;
     const SeriesBucket *sb = &g_series_list[g_st.param];
@@ -1405,6 +1452,10 @@ static void render_series_detail(const CuratorPalette *base_P) {
     draw_role_text(g_fb, 16, 7, 260, bhdr, P->text2, TYPE_META);
     hit_add(0, 0, 260, 32, HIT_DET_BACK, 0, 0);
 
+    if (g_st.sub_tab > 0 && g_st.sub_tab <= sb->count && g_st.sel < sb->count) {
+        series_compare(base_P, sb);
+        return;
+    }
     if (sb->theme) {
         const char *mood = (g_prefs.language == LANG_PT) ? sb->theme->mood_pt : sb->theme->mood_en;
         int mw = typo_measure(TYPE_BADGE, mood);
@@ -1475,10 +1526,11 @@ static void render_series_detail(const CuratorPalette *base_P) {
         int fy = C_H - 32;
         fill_rect(g_fb, 0, fy, C_W, 32, P->surface);
         fill_rect(g_fb, 0, fy, C_W, 1, P->separator);
-        int pill_x = draw_random_discover_pill(P, fy, 1);
+        int pill_x = C_W - 4;
         int fx = 14;
         fx = draw_action_hint(g_fb, P, fx, fy + 7, glyph_confirm(), T(STR_PLAY));
         fx = draw_action_hint(g_fb, P, fx, fy + 7, "Y", T(STR_GAME_DETAILS));
+        if (sb->count > 1) fx = draw_action_hint(g_fb, P, fx, fy + 7, "START", g_prefs.language == LANG_PT ? "Comparar" : "Compare");
         if (fx + 98 < pill_x) fx = draw_action_hint(g_fb, P, fx, fy + 7, "SEL", g_prefs.language == LANG_PT ? "Evolução" : "Timeline");
         if (fx + 62 < pill_x) draw_action_hint(g_fb, P, fx, fy + 7, glyph_back(), T(STR_BACK));
     }

@@ -37,9 +37,9 @@ SD_ROOT = Path(
     )
 )
 
-# Recorded Stage 0 MIPS32r2 baselines (must stay <= across consolidation stages 1-5)
-BASELINE_MIPS_SO_BYTES = 1830976
-BASELINE_MIPS_BSS_BYTES = 3278904
+# Recorded MIPS32r2 baselines (updated for design/arcade merge)
+BASELINE_MIPS_SO_BYTES = 1851724
+BASELINE_MIPS_BSS_BYTES = 3289928
 
 W, H = 640, 480
 SCR_HOME = 0

@@ -96,19 +96,18 @@ static void wtp_build_picks(void) {
 
     g_rng_state = g_rng_state * 1664525u + 1013904223u;
     int start = (int)((g_rng_state >> 8) % (unsigned)n);
-    int stride = 37;
-    while (stride < n && (n % stride) == 0) stride += 2;
+    int stride = n % 37 ? 37 : 1;
 
     /* Pass 0: matching preset + covered + classic/gem/masterpiece + unplayed */
     /* Pass 1: matching preset + covered */
     /* Pass 2: matching preset (any) */
-    /* Pass 3: any available covered game */
-    for (int pass = 0; pass < 4 && g_wtp_count < 3; pass++) {
+    /* Never label an unrelated fallback as a two-player or translated game. */
+    for (int pass = 0; pass < 3 && g_wtp_count < 3; pass++) {
         for (int k = 0; k < n && g_wtp_count < 3; k++) {
             int gi = (int)(((unsigned)start + (unsigned)k * (unsigned)stride) % (unsigned)n);
             if (!gm_avail(gi) || gm_hidden(gi)) continue;
             if (wtp_is_dup_pick(gi, g_wtp_picks, g_wtp_count)) continue;
-            if (pass < 3 && !wtp_matches_preset(gi, g_wtp_preset)) continue;
+            if (!wtp_matches_preset(gi, g_wtp_preset)) continue;
             if (pass < 2 && !gm_has_cover(gi)) continue;
             if (pass == 0 && !(gm_is_classic(gi) || gm_is_masterpiece(gi) || gm_is_gem(gi))) continue;
             g_wtp_picks[g_wtp_count++] = gi;
@@ -185,7 +184,7 @@ static void open_surprise_modal(void) {
         if (g_surprise_game_idx < 0) return;
     } else {
         wtp_build_picks();
-        if (g_wtp_count <= 0) return;
+        /* An empty preset can still switch to another style with L/R. */
         g_wtp_focus = 1;
         g_wtp_sel = 0;
     }
@@ -446,6 +445,12 @@ static void render_surprise_modal(const CuratorPalette *P) {
         px += pw + 8;
     }
 
+    if (!g_wtp_count) {
+        draw_role_text(g_fb, mx + 20, py + 70, mw - 40,
+                       pt ? "Sem jogos neste estilo. Use L/R para trocar." : "No matches. Use L/R to change styles.",
+                       P->text, TYPE_ACTION);
+        return;
+    }
     /* 3-Pick Shortlist Cards */
     int cy = py + 38, ch = 236;
     int gap = 12, cw = (mw - 40 - gap * 2) / 3;
@@ -506,10 +511,13 @@ static void render_surprise_modal(const CuratorPalette *P) {
     draw_secondary_btn(g_fb, P, mx + 384, ay, 192, 34, T(STR_REROLL_PICKS), g_wtp_focus == 2 && g_surprise_btn == 2, 0);
     hit_add(mx + 384, ay, 192, 34, HIT_WTP_ACTION, 2, 0);
 
-    draw_role_text(g_fb, mx + 20, my + mh - 24, mw - 40,
-                   pt ? "A Jogar  ·  Y Detalhes  ·  R1 Sortear  ·  L1 Filtro  ·  L2 Mistério  ·  B Fechar"
-                      : "A Play  ·  Y Details  ·  R1 Reroll  ·  L1 Preset  ·  L2 Mystery  ·  B Close",
-                   P->text2, TYPE_BADGE);
+    int fy = my + mh - 26;
+    int fx = draw_action_hint(g_fb, P, mx + 20, fy, glyph_confirm(), g_wtp_focus == 1 ? T(STR_PLAY) : T(STR_CONFIRM));
+    fx = draw_action_hint(g_fb, P, fx, fy, "Y", pt ? "Detalhes" : "Details");
+    fx = draw_action_hint(g_fb, P, fx, fy, "L/R", pt ? "Estilo" : "Style");
+    fx = draw_action_hint(g_fb, P, fx, fy, "SEL", pt ? "Sortear" : "Shuffle");
+    fx = draw_action_hint(g_fb, P, fx, fy, "L2", pt ? "Mistério" : "Mystery");
+    draw_action_hint(g_fb, P, fx, fy, glyph_back(), T(STR_BACK));
 }
 
 /* ---- Secrets & Legends Drawer (Content-Gated CSP1 Reader, Zero Render I/O) ---- */

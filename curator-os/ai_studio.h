@@ -383,8 +383,10 @@ static int v8_get_home_ai_rec(int hero_fallback_gi, int *out_last_gi, int *out_n
             snprintf(out_pitch, cap, pt ? "Na pegada de %s: %s" : "Inspired by %s: %s", gm_title(recent_gi), hint);
         else if (hint[0])
             snprintf(out_pitch, cap, "%s", hint);
-        else
-            snprintf(out_pitch, cap, pt ? "Sugestão vetorial pronta pra jogar agora!" : "Offline AI vector pick ready to play!");
+        else {
+            const char *genre = gm_genre(next_gi);
+            snprintf(out_pitch, cap, "%s", genre && *genre ? genre : gm_plat_name(next_gi));
+        }
     }
     return 1;
 }
@@ -788,10 +790,46 @@ static void v8_oracle_generate_pitch(void) {
     }
 }
 
+/* Resolve once, outside rendering. Keep the recommendation anchored on the
+   actual game, even if a previous session has a cached pitch. */
+static int oracle_followup;
+static char oracle_link[192];
+static void oracle_prepare_followup(int gi) {
+    int pt = g_prefs.language == LANG_PT;
+    int next = v8_pick_next_for_game(gi);
+    oracle_followup = next;
+    oracle_link[0] = 0;
+    if (next < 0) return;
+    const V6GameDisc *a = v6_disc_for_game(gi), *b = v6_disc_for_game(next);
+    char shared[128] = {0};
+    if (a && b) v6_format_qual_list((a->comm_qual_mask | a->edit_qual_mask) &
+                                     (b->comm_qual_mask | b->edit_qual_mask), pt, 2, shared, sizeof(shared));
+    if (!shared[0] && g_v8_vec.style_tags && (uint32_t)gi < g_v8_vec.num_games &&
+        (uint32_t)next < g_v8_vec.num_games) {
+        uint32_t both = g_v8_vec.style_tags[gi] & g_v8_vec.style_tags[next];
+        int found = 0;
+        for (int i = 0; i < V8_TAG_COUNT && found < 2; i++) {
+            if (!(both & (1u << g_v8_chips[i].bit))) continue;
+            int pos = (int)strlen(shared);
+            snprintf(shared + pos, sizeof(shared) - pos, "%s%s", found ? " · " : "",
+                     pt ? g_v8_chips[i].pt : g_v8_chips[i].en);
+            found++;
+        }
+    }
+    if (shared[0])
+        snprintf(oracle_link, sizeof(oracle_link), pt ? "Em comum · %s" : "In common · %s", shared);
+    else if (gm_dev(gi)[0] && !strcmp(gm_dev(gi), gm_dev(next)))
+        snprintf(oracle_link, sizeof(oracle_link), pt ? "Mesmo estúdio · %s" : "Same studio · %s", gm_dev(gi));
+    else if (gm_genre(gi)[0] && !strcmp(gm_genre(gi), gm_genre(next)))
+        snprintf(oracle_link, sizeof(oracle_link), pt ? "Mesmo gênero · %s" : "Same genre · %s", gm_genre(gi));
+    else snprintf(oracle_link, sizeof(oracle_link), "%s · %s", gm_plat_name(next), gm_genre(next));
+}
+
 static void v8_oracle_open(int gi, int initial_tab) {
     if (gi < 0 || gi >= gm_count()) gi = (gm_count() > 0 ? 0 : -1);
     if (gi < 0) return;
     g_v8_oracle_gi = gi;
+    oracle_prepare_followup(gi);
     g_v8_oracle_tab = initial_tab % 4;
     g_v8_oracle_sel = 0;
     g_v8_oracle_scroll = 0;
@@ -821,7 +859,6 @@ static void render_v8_oracle(const CuratorPalette *P) {
     int gi = g_v8_oracle_gi;
     int pt = (g_prefs.language == LANG_PT);
 
-    if (g_v8_oracle_tab == 3 && !g_v8_oracle_reply[0]) v8_oracle_generate_pitch();
 
     modal_scrim(g_fb, P, P->is_hc ? 235 : 175);
     hit_add(0, 0, C_W, C_H, HIT_MODAL_CLOSE, 0, 0);
@@ -1042,18 +1079,13 @@ static void render_v8_oracle(const CuratorPalette *P) {
         int ih = fy - 10 - iy;
         fill_rounded(g_fb, mx + 14, iy, mw - 28, ih, 10, P->canvas, 255);
         stroke_rounded(g_fb, mx + 14, iy, mw - 28, ih, 10, 1, P->border);
-        int lgi = -1, ngi = -1;
-        char npitch[200] = "";
-        if (v8_get_home_ai_rec(gi, &lgi, &ngi, npitch, sizeof(npitch)) && ngi >= 0) {
+        int ngi = oracle_followup;
+        if (ngi >= 0) {
             draw_game_cover(g_fb, P, ngi, RES_VAR_THUMB, mx + 24, iy + 14, 52, 52, 0);
-            char nhdr[120];
-            if (lgi >= 0)
-                snprintf(nhdr, sizeof(nhdr), pt ? "Pré-calculado enquanto você jogava %s:" : "Precomputed while you played %s:", gm_title(lgi));
-            else
-                snprintf(nhdr, sizeof(nhdr), "%s", pt ? "Próxima sugestão do Copiloto:" : "Co-Pilot's next pick for you:");
+            const char *nhdr = pt ? "Próximo jogo" : "Play next";
             draw_role_text(g_fb, mx + 86, iy + 10, mw - 120, nhdr, P->positive, TYPE_BADGE);
             draw_role_text(g_fb, mx + 86, iy + 26, mw - 120, gm_title(ngi), P->text, TYPE_ACTION);
-            draw_role_wrapped_clean(g_fb, mx + 86, iy + 48, mw - 120, 3, npitch, P->text2, TYPE_META, iy, iy + ih - 6);
+            draw_role_wrapped_clean(g_fb, mx + 86, iy + 48, mw - 120, 3, oracle_link, P->text2, TYPE_META, iy, iy + ih - 6);
             hit_add(mx + 14, iy, mw - 28, ih, HIT_V8_ORACLE_ACT, 6, ngi);
         }
     }
@@ -1062,29 +1094,30 @@ static void render_v8_oracle(const CuratorPalette *P) {
     fill_rect(g_fb, mx + 14, fy - 4, mw - 28, 1, P->separator);
     int fx = mx + 16;
     fx = draw_action_hint(g_fb, P, fx, fy, "L/R", pt ? "Abas" : "Tabs");
-    if (g_v8_oracle_tab == 0) {
-        fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Tag / Abrir" : "Tag / Open");
+    if (g_v8_oracle_tab == 0 && !g_v8_oracle_zone) {
+        fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Marcar" : "Tag");
         int x0 = fx;
         fx = draw_action_hint(g_fb, P, fx, fy, "Y", pt ? "Limpar" : "Clear");
         hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 5, 0);
-    } else if (g_v8_oracle_tab == 1) {
-        fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Ver jogo" : "Open game");
-        int x0 = fx;
-        fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Trocar 2º" : "Swap 2nd");
-        hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 2, 0);
-    } else if (g_v8_oracle_tab == 2) {
-        fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), pt ? "Ver jogo" : "Open game");
+        if (g_v8_tag_cnt) fx = draw_action_hint(g_fb, P, fx, fy, "START", T(STR_PLAY));
+    } else if (g_v8_oracle_tab == 3) {
+        if (oracle_followup >= 0) {
+            fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), T(STR_PLAY));
+            fx = draw_action_hint(g_fb, P, fx, fy, "Y", pt ? "Detalhes" : "Details");
+        }
+        fx = draw_action_hint(g_fb, P, fx, fy, "SEL", pt ? "Dica" : "Tip");
+        fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Modo" : "Mode");
     } else {
-        int x0 = fx;
-        fx = draw_action_hint(g_fb, P, fx, fy, "Y", pt ? "Nova frase IA" : "New AI take");
-        hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 0, 0);
-        x0 = fx;
-        fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Modo no jogo" : "In-game mode");
-        hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 1, 0);
+        int sx0 = fx;
+        fx = draw_action_hint(g_fb, P, fx, fy, glyph_confirm(), T(STR_PLAY));
+        hit_add(sx0, fy - 2, fx - sx0, 24, HIT_V8_ORACLE_ACT, 3, 0);
+        fx = draw_action_hint(g_fb, P, fx, fy, "Y", T(STR_GAME_DETAILS));
+        if (g_v8_oracle_tab == 1) {
+            int x0 = fx;
+            fx = draw_action_hint(g_fb, P, fx, fy, "X", pt ? "Trocar 2º" : "Swap 2nd");
+            hit_add(x0, fy - 2, fx - x0, 24, HIT_V8_ORACLE_ACT, 2, 0);
+        }
     }
-    int sx0 = fx;
-    fx = draw_action_hint(g_fb, P, fx, fy, "START", pt ? "Jogar" : "Play");
-    hit_add(sx0, fy - 2, fx - sx0, 24, HIT_V8_ORACLE_ACT, 3, 0);
     int bx0 = fx;
     int bx1 = draw_action_hint(g_fb, P, fx, fy, glyph_back(), pt ? "Fechar" : "Close");
     hit_add(bx0, fy - 2, bx1 - bx0, 24, HIT_V8_ORACLE_ACT, 4, 0);

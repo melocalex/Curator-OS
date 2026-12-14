@@ -180,7 +180,7 @@ static int g_trans_dir = 0; /* +1 forward/down, -1 back/up */
 static int g_stage_fade = 0; /* 0..6 non-blocking artwork crossfade on selection change */
 
 /* ---- Selection cursor ----
- * One cursor for every screen: a rounded 3 px ring (4 px in High Contrast) floating 2 px outside the
+ * Selection frames use a 3 px ring (4 px in High Contrast) floating 2 px outside the
  * focused item, so the item itself stays untouched. When focus moves it snaps in from a few pixels
  * further out (the 5-frame focus pulse; off under Reduce Motion).
  * Rings are queued and painted by focus_ring_flush() after the screen (and again after overlays), so a
@@ -198,12 +198,13 @@ static int          g_focus_qn = 0;
 static void focus_ring_paint(uint16_t *fb, const FocusRingReq *q) {
     int pulse = (!g_prefs.reduce_motion && g_focus_pulse > 0) ? g_focus_pulse : 0;
     int o = 2 + q->thick + pulse;
-    int r = (q->r < 4 ? 4 : q->r) + o;
     int sy0 = g_clip_y0, sy1 = g_clip_y1;
     g_clip_y0 = q->clip_y0; g_clip_y1 = q->clip_y1;
+    int x = q->x - o, y = q->y - o;
+    int w = q->w + 2 * o, h = q->h + 2 * o;
     if (q->over)
-        stroke_rounded(fb, q->x - o - 1, q->y - o - 1, q->w + 2 * o + 2, q->h + 2 * o + 2, r + 1, 1, q->outer);
-    stroke_rounded(fb, q->x - o, q->y - o, q->w + 2 * o, q->h + 2 * o, r, q->thick, q->col);
+        stroke_rounded(fb, x - 1, y - 1, w + 2, h + 2, 4, 1, q->outer);
+    stroke_rounded(fb, x, y, w, h, 3, q->thick, q->col);
     g_clip_y0 = sy0; g_clip_y1 = sy1;
 }
 
@@ -366,30 +367,25 @@ static void draw_role_text(uint16_t *fb, int x, int y, int max_w,
     }
 }
 
-/* Typo-role multi-line wrapped text (with optional max_lines; 0 = unlimited, clipped to [clip_y0, clip_y1]) */
 /* A selectable menu command carries the cursor; its entire original hit area stays active. */
 static void draw_menu_command(uint16_t *fb, const CuratorPalette *P, int x, int y,
                               int w, int h, const char *label, int focus, TypoRole role,
                               int primary, int artwork) {
-    /* Solid console-style key: primary = accent cap, secondary = raised cap, both with a 2 px darker
-     * bottom lip so they read as pressable over any background (photography included). Focus is the
-     * shared cursor ring around the key. */
-    if (w < 16 || h < 12) return;
-    int r = h >= 28 ? 8 : 6;
-    uint16_t cap = primary ? P->accent : (focus ? P->raised : P->surface);
-    uint16_t ink = primary ? P->on_accent : P->text;
-    uint16_t lip = blend565(cap, P->is_dark ? RGB565(0, 0, 0) : P->text, P->is_dark ? 120 : 70);
-    if (P->is_hc) lip = P->border;
-    fill_rounded(fb, x, y + 2, w, h - 2, r, lip, 255);
-    fill_rounded(fb, x, y, w, h - 2, r, cap, 255);
-    if (!primary) stroke_rounded(fb, x, y, w, h - 2, r, 1, P->is_hc ? P->border : P->separator);
-    int width = w - 16;
+    if (w < 20 || h < 12) return;
+    int width = w - 19;
     int tw = typo_measure(role, label);
     if (tw > width) tw = width;
-    int tx = x + (w - tw) / 2;
-    int ty = y + (h - 2 - typo_spec(role).line_h) / 2;
-    draw_role_text(fb, tx, ty, width, label, (primary || focus) ? ink : P->text2, role);
-    if (focus) draw_focus_ring(fb, P, x, y, w, h, r, artwork);
+    int tx = x + (w - tw + 13) / 2;
+    int ty = y + (h - typo_spec(role).line_h) / 2;
+    if (artwork || P->is_hc || focus)
+        fill_rect(fb, x, y, w, h, focus ? P->raised : P->surface);
+    if (focus) {
+        int cy = y + h / 2;
+        for (int i = 0; i < 5; i++)
+            fill_rect(fb, tx - 14 + i * 2, cy - 4 + i, 2, 9 - 2 * i, P->focus);
+        fill_rect(fb, x, y + h - 3, w, 3, P->focus);
+    }
+    draw_role_text(fb, tx, ty, width, label, focus || primary ? P->text : P->text2, role);
 }
 
 static void draw_primary_btn_ex(uint16_t *fb, const CuratorPalette *P, int x, int y,
@@ -409,6 +405,7 @@ static void draw_secondary_btn(uint16_t *fb, const CuratorPalette *P, int x, int
     draw_menu_command(fb, P, x, y, w, h, label, focus, TYPE_ACTION, 0, 0);
 }
 
+/* Typo-role multi-line wrapped text (with optional max_lines; 0 = unlimited, clipped to [clip_y0, clip_y1]) */
 static int draw_role_wrapped(uint16_t *fb, int x, int y, int max_w, int max_lines,
                              const char *text, uint16_t col, TypoRole role,
                              int clip_y0, int clip_y1) {

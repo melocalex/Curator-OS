@@ -30,7 +30,7 @@ sys.path.insert(0, str(REPO / "tools"))
 from pipeline.curator_store_v3 import norm_ascii
 from studio.emulator import RealFrogUISession
 from tools.test_v56_features import (
-    BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_LEFT, BTN_R1, BTN_R2, BTN_RIGHT, BTN_SELECT, BTN_START, BTN_UP, BTN_X, BTN_Y,
+    BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_L2, BTN_LEFT, BTN_R1, BTN_R2, BTN_RIGHT, BTN_SELECT, BTN_START, BTN_UP, BTN_X, BTN_Y,
     SCR_DETAILS, SCR_HOME, SCR_MUSEUM, save_png,
 )
 
@@ -126,6 +126,29 @@ def main() -> int:
     lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
     snap("01_home.png")
 
+    press(BTN_RIGHT)
+    selected = lib.curator_qa_preview_game()
+    step(500)
+    check("Manual Home selection survives idle rotation", selected >= 0 and lib.curator_qa_preview_game() == selected)
+    press(BTN_DOWN)
+    for _ in range(3):
+        press(BTN_RIGHT)
+    press(BTN_A)
+    check("Co-Pilot uses the selected feature", lib.curator_qa_copilot_game() == selected)
+    press(BTN_B)
+    press(BTN_RIGHT)
+    press(BTN_RIGHT)
+    press(BTN_A)
+    assert (lib.curator_qa_screen(), lib.curator_qa_subtab()) == (1, 5)
+    press(BTN_B)
+    check("Achievements returns to Home shortcuts", (lib.curator_qa_screen(), lib.curator_qa_sel()) == (SCR_HOME, 1))
+    press(BTN_B)
+    press(BTN_LEFT)
+
+    if lib.curator_qa_home_history():
+        check("First pick avoids previous-session history",
+              not lib.curator_qa_home_previous(lib.curator_qa_preview_game()))
+
     # Browse actual Home previews, open the selected dossier, then ask for another set.
     picks = []
     for page in range(4):
@@ -145,6 +168,25 @@ def main() -> int:
 
     # A blocked SD lets us inspect which game reaches the real launcher, without running a ROM.
     lib.curator_qa_set_prefs(1, 0, 0, 0, 1)
+    # The Co-Pilot tip must act on its suggested game, not the starting game.
+    lib.curator_qa_goto(SCR_HOME, 0, 0, 0)
+    step()
+    press(BTN_DOWN)
+    for _ in range(3):
+        press(BTN_RIGHT)
+    press(BTN_A)
+    press(BTN_L1)
+    pick = lib.curator_qa_copilot_pick()
+    if pick >= 0:
+        press(BTN_Y)
+        assert lib.curator_qa_screen() == SCR_DETAILS and lib.curator_qa_preview_game() == pick
+        press(BTN_B)
+        check("Back restores Co-Pilot's suggestion", lib.curator_qa_copilot_pick() == pick)
+        press(BTN_A)
+        check("Co-Pilot follow-up actions agree", lib.curator_qa_blocked_launch_game() == pick)
+        press(BTN_B)
+    else:
+        press(BTN_B)
     for screen in (SCR_HOME, 2, SCR_MUSEUM, 10, SCR_RADAR, 14):
         if screen == SCR_RADAR:
             lib.curator_qa_open_radar(0)
@@ -159,6 +201,15 @@ def main() -> int:
         press(BTN_A)
         assert lib.curator_qa_blocked_launch_game() == game
         press(BTN_B)
+    lib.curator_qa_goto(SCR_MUSEUM, 0, 1, 0)
+    step()
+    press(BTN_Y)
+    assert lib.curator_qa_screen() == SCR_DETAILS
+    selected = lib.curator_qa_preview_game()
+    press(BTN_B)
+    press(BTN_A)
+    check("Timeline uses A and Y on the same release", lib.curator_qa_blocked_launch_game() == selected)
+    press(BTN_B)
     check("Six game browsers use A to play and Y for the same game's dossier", True)
 
     lib.curator_qa_goto(8, 0, 0, 0)  # Reach Swap A/B via the actual Settings menu.
@@ -218,9 +269,67 @@ def main() -> int:
     press(BTN_B)
     check("Museum returns to the selected cartridge", (lib.curator_qa_screen(), lib.curator_qa_subtab(), lib.curator_qa_sel()) == (SCR_RADAR, 1, 2))
 
+    press(BTN_B)
+    vault_starts = []
+    for _ in range(6):
+        press(BTN_A)
+        assert lib.curator_qa_screen() == SCR_RADAR
+        vault_starts.append(lib.curator_qa_preview_game())
+        press(BTN_B)
+    check("Reopening the Vault rotates the first game", len(set(vault_starts)) == 6, str(vault_starts))
+
     # Shot 02: Discovery Vault (with START · Masterpiece entrance!)
     lib.curator_qa_open_radar(0)
     snap("02_discovery_vault.png")
+
+    count = lib.curator_qa_vault_count()
+    games = [lib.curator_qa_preview_game()]
+    for _ in range(count - 1):
+        press(BTN_SELECT, settle=5)
+        games.append(lib.curator_qa_preview_game())
+    press(BTN_SELECT)
+    check("Vault shuffle completes a shelf before repeating and avoids boundary doubles",
+          count > 1 and len(set(games)) == count and -1 not in games and
+          lib.curator_qa_preview_game() != games[-1], f"{count} games")
+
+    # Check wrap and cursor restoration in the unfiltered collection.
+    lib.curator_qa_open_radar(0)
+    step()
+    press(BTN_LEFT)
+    assert lib.curator_qa_sel() == count - 1
+    press(BTN_RIGHT)
+    check("Vault wraps in both directions", lib.curator_qa_sel() == 0)
+    theme_rows = []
+    for _ in range(16):
+        theme_rows.append(lib.curator_qa_subtab())
+        assert lib.curator_qa_vault_count() > 0
+        press(BTN_R1)
+        if lib.curator_qa_subtab() == 0:
+            break
+    check("Vault skips empty shelves and cycles between themes",
+          len(set(theme_rows)) == len(theme_rows) >= 10 and lib.curator_qa_subtab() == 0, str(theme_rows))
+    press(BTN_RIGHT)
+    selected = lib.curator_qa_preview_game()
+    for _ in range(8):
+        press(BTN_L2)
+    check("Vault filters restore the original selection",
+          lib.curator_qa_vault_filter() == 0 and lib.curator_qa_preview_game() == selected)
+    for _ in range(12):
+        if lib.curator_qa_gallery_count() > 1:
+            break
+        press(BTN_RIGHT)
+    selected = lib.curator_qa_preview_game()
+    step(215)
+    check("Idle gallery advances art without moving focus",
+          lib.curator_qa_stage_frame() == 1 and lib.curator_qa_preview_game() == selected)
+    lib.curator_qa_set_prefs(1, 0, 1, 1, 0)
+    step(230)
+    check("High contrast stops gallery motion", lib.curator_qa_stage_frame() == 0 and
+          lib.curator_qa_preview_game() == selected)
+    lib.curator_qa_set_prefs(1, 0, 0, 0, 0)
+    press(BTN_Y)
+    assert lib.curator_qa_preview_game() == selected
+    press(BTN_B)
 
     # Press START in Discovery Vault -> opens Forgotten Masterpiece Stage 1 (Invitation)!
     press(BTN_START)
@@ -279,15 +388,25 @@ def main() -> int:
           lib.curator_qa_fm_stage() == 4 and lib.curator_qa_fm_game() == g_s2,
           f"stage={lib.curator_qa_fm_stage()}")
 
-    # Test Save to Shelf via R2 on Stage 5 (and verify user_shelves.tsv!)
-    press(BTN_R2)
+    # Check the persisted flag, even when this game was already pinned.
     shelf_file = SD_CLEAN / "frogui/curator/user_shelves.tsv"
-    shelf_txt = shelf_file.read_text("utf-8", errors="ignore") if shelf_file.exists() else ""
     target_gid = rows[g_s2]["id"]
-    check("10. Stage 5 [R2] Save to Shelf persists", target_gid in shelf_txt, f"gid={target_gid}")
-    snap("12_fm_stage5_play_and_shelf.png")
-    # Toggle back off to keep test SD clean
+
+    def pinned() -> bool:
+        if not shelf_file.exists():
+            return False
+        for line in shelf_file.read_text("utf-8", errors="ignore").splitlines():
+            cols = line.split("\t")
+            if len(cols) >= 3 and cols[0] == target_gid:
+                return cols[2] == "1"
+        return False
+
+    was_pinned = pinned()
     press(BTN_R2)
+    changed = pinned() != was_pinned
+    snap("12_fm_stage5_play_and_shelf.png")
+    press(BTN_R2)
+    check("10. Stage 5 [R2] Save to Shelf persists", changed and pinned() == was_pinned, f"gid={target_gid}")
 
     # Test 12/12 non-repeating candidates via SELECT across Forgotten Masterpiece session!
     seen_fm = [lib.curator_qa_fm_game()]
@@ -321,6 +440,26 @@ def main() -> int:
     expected = [(11, 0), (11, 1), (10, 0), (14, 0), (SCR_MUSEUM, 0)]
     check("Archive wings open by D-pad and restore the selected wing",
           archive_route == [(dest, SCR_MUSEUM, 4) for dest in expected], str(archive_route))
+
+    lib.curator_qa_open_series(0)
+    step()
+    series = lib.curator_qa_screen()
+    anchor = lib.curator_qa_preview_game()
+    press(BTN_START)
+    comparison = lib.curator_qa_preview_game()
+    assert comparison != anchor
+    press(BTN_Y)
+    assert lib.curator_qa_screen() == SCR_DETAILS and lib.curator_qa_preview_game() == comparison
+    press(BTN_B)
+    assert lib.curator_qa_subtab() == 1 and lib.curator_qa_preview_game() == comparison
+    press(BTN_B)
+    check("Comparison preserves both games through a dossier",
+          lib.curator_qa_screen() == series and lib.curator_qa_preview_game() == anchor)
+    press(BTN_SELECT)
+    assert lib.curator_qa_screen() == SCR_MUSEUM and lib.curator_qa_subtab() == 1
+    press(BTN_B)
+    check("Timeline returns to the originating franchise", lib.curator_qa_screen() == series and
+          lib.curator_qa_preview_game() == anchor)
 
     lib.curator_qa_goto(SCR_DETAILS, id_to_idx["sega_arcus_odyssey"], 0, 0)
     snap("08_game_details.png")

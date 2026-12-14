@@ -91,7 +91,7 @@ typedef struct {
     /* Persisted counters */
     int      mystery_launches;
     int      missions_completed;
-    uint32_t mission_seed;
+    uint32_t mission_seed, mission_week;
     int      seen_rank;
     uint32_t seen_milestones_mask;
 
@@ -154,6 +154,15 @@ static void prog_save(const char *sd_root) {
     fprintf(f, "mystery_launches\t%d\n", g_prog.mystery_launches);
     fprintf(f, "missions_completed\t%d\n", g_prog.missions_completed);
     fprintf(f, "mission_seed\t%u\n", (unsigned)g_prog.mission_seed);
+    fprintf(f, "mission_week\t%u\n", (unsigned)g_prog.mission_week);
+    /* A title can be played between two frontend processes. Preserve the
+       offered targets by stable ID so the next boot can award the mission. */
+    for (int i = 0; i < PROG_MISSION_COUNT; i++) {
+        int target = g_prog.missions[i].target_idx;
+        if (target < 0) continue;
+        const char *id = i == 2 ? c3_str(g_cdb3.exhibits[target].id_str) : gm_id(target);
+        fprintf(f, "target%d\t%s\n", i, id);
+    }
     fprintf(f, "seen_rank\t%d\n", g_prog.seen_rank);
     fprintf(f, "seen_milestones_mask\t%u\n", (unsigned)g_prog.seen_milestones_mask);
     fflush(f);
@@ -162,8 +171,11 @@ static void prog_save(const char *sd_root) {
     rename(tmp, dst);
 }
 
+static int prog_restored;
 static void prog_load(const char *sd_root) {
     memset(&g_prog, 0, sizeof(g_prog));
+    prog_restored = 0;
+    for (int i = 0; i < PROG_MISSION_COUNT; i++) g_prog.missions[i].target_idx = -1;
     g_prog.mission_seed = 701u;
     if (!sd_root || !*sd_root) { g_prog.loaded = 1; return; }
     char path[512];
@@ -176,7 +188,20 @@ static void prog_load(const char *sd_root) {
         char *tab = strchr(line, '\t');
         if (!tab) continue;
         *tab = '\0';
+        if (!strncmp(line, "target", 6) && strlen(line) == 7 && line[6] >= '0' && line[6] <= '2') {
+            int i = line[6] - '0';
+            ProgMission *m = &g_prog.missions[i];
+            char *id = tab + 1;
+            id[strcspn(id, "\r\n")] = 0;
+            m->kind = i == 0 ? PMISS_VAULT_GAME : i == 1 ? PMISS_BRAZIL_GAME : PMISS_MAGAZINE_OR_MYSTERY;
+            if (i != 2) m->target_idx = cdb3_find_id(id);
+            else for (uint32_t e = 0; e < g_cdb3.exhibit_count; e++)
+                if (!strcmp(id, c3_str(g_cdb3.exhibits[e].id_str))) { m->target_idx = (int)e; break; }
+            prog_restored = 1;
+            continue;
+        }
         unsigned long v = strtoul(tab + 1, NULL, 10);
+        if (!strcmp(line, "mission_week")) g_prog.mission_week = (uint32_t)v;
         if      (strcmp(line, "mystery_launches") == 0)     g_prog.mystery_launches = (int)v;
         else if (strcmp(line, "missions_completed") == 0)   g_prog.missions_completed = (int)v;
         else if (strcmp(line, "mission_seed") == 0)         g_prog.mission_seed = (uint32_t)(v ? v : 701u);
@@ -200,11 +225,11 @@ static void prog_build_missions(void) {
         int picked_gi = -1;
         for (int pass = 0; pass < 2 && picked_gi < 0; pass++) {
             for (int k = 0; k < rcnt; k++) {
-                int idx = (int)((seed * 17u + (uint32_t)k * 7u) % (uint32_t)(rcnt > 0 ? rcnt : 1));
+                int idx = (int)((seed * 17u + (uint32_t)k) % (uint32_t)(rcnt > 0 ? rcnt : 1));
                 const V6RadarItem *ri = v6_disc_radar_get(idx);
                 if (!ri || ri->game_idx >= (uint16_t)gm_count()) continue;
                 int gi = (int)ri->game_idx;
-                if (!gm_avail(gi)) continue;
+                if (!gm_avail(gi) || gm_hidden(gi)) continue;
                 if (pass == 0 && (ri->cat_mask & 1) == 0) continue;
                 if (gm_is_played_for_stamp(gi)) continue;
                 picked_gi = gi;
@@ -215,8 +240,8 @@ static void prog_build_missions(void) {
         if (picked_gi >= 0) {
             snprintf(m->title_en, sizeof(m->title_en), "Discover: %s", gm_title(picked_gi));
             snprintf(m->title_pt, sizeof(m->title_pt), "Descubra: %s", gm_title(picked_gi));
-            snprintf(m->sub_en, sizeof(m->sub_en), "Certified Gem (%s) · +35 XP · Press A to inspect", gm_plat_name(picked_gi));
-            snprintf(m->sub_pt, sizeof(m->sub_pt), "Pérola Certificada (%s) · +35 XP · A para abrir", gm_plat_name(picked_gi));
+            snprintf(m->sub_en, sizeof(m->sub_en), "Certified Gem (%s) · +35 XP", gm_plat_name(picked_gi));
+            snprintf(m->sub_pt, sizeof(m->sub_pt), "Pérola Certificada (%s) · +35 XP", gm_plat_name(picked_gi));
         } else {
             snprintf(m->title_en, sizeof(m->title_en), "Explore the Discovery Vault");
             snprintf(m->title_pt, sizeof(m->title_pt), "Explore o Cofre de Pérolas");
@@ -234,11 +259,11 @@ static void prog_build_missions(void) {
         int bcnt = v6_disc_brazil_count();
         int picked_gi = -1;
         for (int k = 0; k < bcnt; k++) {
-            int idx = (int)((seed * 13u + (uint32_t)k * 5u + 3u) % (uint32_t)(bcnt > 0 ? bcnt : 1));
+            int idx = (int)((seed * 13u + (uint32_t)k + 3u) % (uint32_t)(bcnt > 0 ? bcnt : 1));
             const V6BrazilItem *bi = v6_disc_brazil_get(idx);
             if (!bi || bi->game_idx >= (uint16_t)gm_count()) continue;
             int gi = (int)bi->game_idx;
-            if (!gm_avail(gi) || gm_is_played_for_stamp(gi)) continue;
+            if (!gm_avail(gi) || gm_hidden(gi) || gm_is_played_for_stamp(gi) || gi == g_prog.missions[0].target_idx) continue;
             picked_gi = gi;
             break;
         }
@@ -266,7 +291,7 @@ static void prog_build_missions(void) {
             uint32_t ecnt = g_cdb3.exhibit_count;
             int picked_ei = -1;
             for (uint32_t k = 0; k < ecnt; k++) {
-                uint32_t ei = (seed * 11u + k * 3u) % ecnt;
+                uint32_t ei = (seed * 11u + k) % ecnt;
                 const char *eid = c3_str(g_cdb3.exhibits[ei].id_str);
                 const UserReadingEntry *ur = user_reading_find(eid, 0);
                 if (ur && ur->completed) continue;
@@ -278,15 +303,15 @@ static void prog_build_missions(void) {
                 const Cdb3ExhibitHdr *ex = &g_cdb3.exhibits[picked_ei];
                 snprintf(m->title_en, sizeof(m->title_en), "Read Essay: %s", c3_str(ex->title_en_str));
                 snprintf(m->title_pt, sizeof(m->title_pt), "Leia o Ensaio: %s", c3_str(ex->title_pt_str));
-                snprintf(m->sub_en, sizeof(m->sub_en), "Curator Magazine · +35 XP · Press A to read");
-                snprintf(m->sub_pt, sizeof(m->sub_pt), "Revista do Curador · +35 XP · A para ler");
+                snprintf(m->sub_en, sizeof(m->sub_en), "Curator Magazine · +35 XP");
+                snprintf(m->sub_pt, sizeof(m->sub_pt), "Revista do Curador · +35 XP");
             }
         }
         if (m->target_idx < 0) {
             snprintf(m->title_en, sizeof(m->title_en), "Spin & Play Mystery Cartridge");
             snprintf(m->title_pt, sizeof(m->title_pt), "Gire & Jogue Cartucho Misterioso");
-            snprintf(m->sub_en, sizeof(m->sub_en), "Reveal by clues and launch it · +35 XP · Press A");
-            snprintf(m->sub_pt, sizeof(m->sub_pt), "Revele pelas pistas e jogue · +35 XP · Aperte A");
+            snprintf(m->sub_en, sizeof(m->sub_en), "Reveal by clues and launch it · +35 XP");
+            snprintf(m->sub_pt, sizeof(m->sub_pt), "Revele pelas pistas e jogue · +35 XP");
         }
     }
 }
@@ -304,7 +329,7 @@ static void prog_recompute(int allow_toast) {
 
     /* First check if any currently active target mission was just completed! */
     int mission_just_done = 0;
-    if (g_prog.missions[0].title_en[0]) {
+    if (prog_restored || g_prog.missions[0].title_en[0]) {
         for (int k = 0; k < PROG_MISSION_COUNT; k++) {
             ProgMission *m = &g_prog.missions[k];
             if (m->kind == PMISS_VAULT_GAME || m->kind == PMISS_BRAZIL_GAME) {
@@ -324,6 +349,20 @@ static void prog_recompute(int allow_toast) {
         }
         if (mission_just_done) {
             g_prog.mission_seed = g_prog.mission_seed * 1664525u + 1013904223u;
+        }
+    }
+    /* ISO weeks keep a Sunday/Monday boundary through the new year.
+       With an invalid clock retain the current picks and manual reroll. */
+    int refresh = !g_prog.missions[0].title_en[0] && !prog_restored;
+    prog_restored = 0;
+    struct tm local;
+    char iso[12];
+    if (curator_clock_is_valid(&local) && strftime(iso, sizeof(iso), "%G%V", &local) == 6) {
+        uint32_t week = (uint32_t)strtoul(iso, NULL, 10);
+        if (week != g_prog.mission_week) {
+            g_prog.mission_week = week;
+            g_prog.mission_seed = week * 2654435761u;
+            refresh = 1;
         }
     }
     prog_build_missions();
@@ -431,7 +470,7 @@ static void prog_recompute(int allow_toast) {
     g_prog.milestones_mask = mask;
     g_prog.milestones_earned = earned;
 
-    int dirty = mission_just_done;
+    int dirty = mission_just_done || refresh;
     int pt = (g_prefs.language == LANG_PT);
     if (allow_toast) {
         if (rk > g_prog.seen_rank) {
@@ -440,7 +479,7 @@ static void prog_recompute(int allow_toast) {
                      pt ? g_prog_ranks[rk].pt : g_prog_ranks[rk].en,
                      pt ? g_prog_ranks[rk].reward_pt : g_prog_ranks[rk].reward_en);
             show_toast(tb);
-            curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds);
+            curator_sfx(CSFX_REWARD, g_prefs.ui_sounds);
             g_prog.seen_rank = rk;
             dirty = 1;
         } else if ((mask & ~g_prog.seen_milestones_mask) != 0) {
@@ -451,7 +490,7 @@ static void prog_recompute(int allow_toast) {
                     snprintf(tb, sizeof(tb), pt ? "◆ Conquista: %s" : "◆ Milestone: %s",
                              pt ? g_prog_milestone_defs[i].title_pt : g_prog_milestone_defs[i].title_en);
                     show_toast(tb);
-                    curator_sfx(CSFX_DISCOVER, g_prefs.ui_sounds);
+                    curator_sfx(CSFX_REWARD, g_prefs.ui_sounds);
                     break;
                 }
             }

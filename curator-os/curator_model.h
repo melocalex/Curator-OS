@@ -832,14 +832,30 @@ static int draw_path_art(uint16_t *fb, const CuratorPalette *P, const char *path
  *   1 = Cartridge Vault Spotlight (vivid upper-right gameplay frame + strong left/bottom reading veil)
  *   2 = Magazine / Museum Masthead (subtle editorial wash across full header)
  */
+/* One gallery frame at a time. The existing single hero cache owns the
+ * pixels and the IO pump runs outside render. */
+static int stage_game = -1, stage_frame;
+static char stage_save_shot[224];
+static int stage_resume = -1;
+enum { STAGE_FEATURE = 3 }; /* Text sits to the left of a full-colour gameplay crop. */
 static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int gi,
                                     int x0, int y0, int w, int h, int scrim_mode) {
     if (P->is_hc || g_prefs.static_bg || w <= 0 || h <= 0) return 0;
-    char hpath[160];
+    char hpath[224];
     gm_art_path(gi, RES_VAR_HERO, hpath, sizeof(hpath));
     const ResImgSlot *slot = NULL;
-    if (!hpath[0] || res_art_query(hpath, RES_VAR_HERO, 0, &slot) != RES_ST_READY || !slot || !slot->pixels)
-        return 0;
+    if (gi == stage_game && stage_frame > 0 && stage_frame < gm_gal_count(gi)) {
+        char sid[68], path[160];
+        gm_safe_id(gi, sid, sizeof(sid));
+        snprintf(path, sizeof(path), "/mnt/sdcard/frogui/curator/r565/gal_f/%s_%d.r565", sid, stage_frame);
+        res_art_query(path, RES_VAR_HERO, 0, &slot);
+    } else if (gi == stage_resume && stage_save_shot[0] && scrim_mode == STAGE_FEATURE && y0 == 39) {
+        res_art_query(stage_save_shot, RES_VAR_HERO, 0, &slot);
+    }
+    if (!slot && hpath[0] && res_hash_key(hpath, RES_VAR_HERO, g_res.generation) == g_res.hero.key_hash)
+        slot = &g_res.hero;
+    if (!slot && hpath[0]) res_art_query(hpath, RES_VAR_HERO, 0, &slot);
+    if (!slot || !slot->pixels) return 0;
 
     int sw = (int)slot->w, sh = (int)slot->h;
     if (sw <= 0 || sh <= 0) return 0;
@@ -890,6 +906,12 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
                     lf = tail_v + (sm * (peak_v - tail_v)) / 255;
                 }
             }
+            if (scrim_mode == STAGE_FEATURE) {
+                int fade = (w * 46) / 100;
+                int start = w / 5;
+                if (px <= start) lf = 255;
+                else if (px < fade) lf = (fade - px) * 255 / (fade - start);
+            }
             col_lf[px - px0] = (uint8_t)lf;
         }
     }
@@ -903,7 +925,10 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
         const uint16_t *src_row = slot->pixels + sy * sw;
 
         int v_fade = 0;
-        if (scrim_mode == 0) {
+        if (scrim_mode == STAGE_FEATURE) {
+            int edge = h / 6;
+            if (py >= h - edge) v_fade = (py - h + edge) * 255 / edge;
+        } else if (scrim_mode == 0) {
             /* Smooth full-width vertical gradient (ZERO hard rectangular box seams behind titles!) */
             int t = (py * 255) / h;
             int sm = (t * t * (3 * 255 - 2 * t)) / (255 * 255);
@@ -933,6 +958,7 @@ static int draw_game_stage_backdrop(uint16_t *fb, const CuratorPalette *P, int g
             int f = v_fade;
             int lf = col_lf[px - px0];
             if (lf > f) f = lf;
+            if (lf == 255) { drow[px] = P->canvas; continue; }
             f += fade_extra;
             if (f > 250) f = 250;
             drow[px] = f ? blend565(src, P->canvas, (uint8_t)f) : src;

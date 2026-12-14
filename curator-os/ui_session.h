@@ -76,7 +76,7 @@ static void fm_ensure_pool(void) {
                 const V6RadarItem *ri = v6_disc_radar_get(i);
                 if (!ri || ri->game_idx >= (uint16_t)gm_count()) continue;
                 int gi = (int)ri->game_idx;
-                if (!gm_avail(gi)) continue;
+                if (!gm_avail(gi) || gm_hidden(gi)) continue;
                 if ((ri->cat_mask & 8) == 0) continue;
                 if (strcasecmp(gm_plat_id(gi), plat_pref[p]) != 0) continue;
                 used[i] = 1;
@@ -91,7 +91,7 @@ static void fm_ensure_pool(void) {
         if (used[i]) continue;
         const V6RadarItem *ri = v6_disc_radar_get(i);
         if (!ri || ri->game_idx >= (uint16_t)gm_count()) continue;
-        if (!gm_avail((int)ri->game_idx)) continue;
+        if (!gm_avail((int)ri->game_idx) || gm_hidden(ri->game_idx)) continue;
         if ((ri->cat_mask & 8u) == 0) continue;
         used[i] = 1;
         g_fm_pool[g_fm_pool_cnt++] = i;
@@ -99,7 +99,7 @@ static void fm_ensure_pool(void) {
     if (g_fm_pool_cnt == 0) {
         for (int i = 0; i < total && i < 600 && g_fm_pool_cnt < FM_MAX_POOL; i++) {
             const V6RadarItem *ri = v6_disc_radar_get(i);
-            if (!ri || ri->game_idx >= (uint16_t)gm_count() || !gm_avail((int)ri->game_idx)) continue;
+            if (!ri || ri->game_idx >= (uint16_t)gm_count() || !gm_avail((int)ri->game_idx) || gm_hidden(ri->game_idx)) continue;
             if ((ri->cat_mask & 1u) == 0) continue;
             g_fm_pool[g_fm_pool_cnt++] = i;
         }
@@ -119,6 +119,7 @@ static const V6RadarItem *fm_current_radar(int pos) {
 }
 
 static int fm_was_seen(int gi) {
+    if (rec_previous_has(REC_MYSTERY, gi) && g_fm_pool_cnt > REC_DEPTH + g_fm_seen_cnt) return 1;
     for (int i = 0; i < g_fm_seen_cnt; i++) {
         if (g_fm_seen[i] == gi) return 1;
     }
@@ -127,6 +128,7 @@ static int fm_was_seen(int gi) {
 
 static void fm_mark_seen(int gi) {
     if (gi < 0 || fm_was_seen(gi)) return;
+    rec_note(REC_MYSTERY, gi);
     g_fm_seen[g_fm_seen_head] = gi;
     g_fm_seen_head = (g_fm_seen_head + 1) % FM_SEEN_MAX;
     if (g_fm_seen_cnt < FM_SEEN_MAX) g_fm_seen_cnt++;
