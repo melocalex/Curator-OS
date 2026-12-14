@@ -29,6 +29,12 @@ import time
 import unicodedata
 from collections import defaultdict
 from pathlib import Path
+import sys
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+from studio.env_config import compute_catalog_gen
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "curator-data"
@@ -237,16 +243,26 @@ def load_cdb3(path: Path):
         })
     return games
 
-def main():
+def main(argv: list[str] | None = None):
+    global DATA_DIR, CDB3_PATH, DOSSIERS_PATH, EXHIBITS_PATH, OUT_CSX, OUT_SQLITE
     ap = argparse.ArgumentParser(description="Build CSX1 & SQLite search indexes from CDB3")
-    ap.add_argument("--sd", type=str, default=None, help="Optional SD root to sync curator_search.idx")
-    args = ap.parse_args()
+    ap.add_argument("--sd", "--sd-root", dest="sd", type=str, default=None, help="Optional SD root to sync curator_search.idx")
+    ap.add_argument("--data-dir", type=Path, default=None, help="Optional curator-data directory override")
+    args = ap.parse_args(argv)
+    if args.data_dir is not None:
+        DATA_DIR = Path(args.data_dir)
+        CDB3_PATH = DATA_DIR / "curator_store.cdb3"
+        DOSSIERS_PATH = DATA_DIR / "deep_dossiers.json"
+        EXHIBITS_PATH = DATA_DIR / "museum_exhibitions.json"
+        OUT_CSX = DATA_DIR / "curator_search.idx"
+        OUT_SQLITE = DATA_DIR / "search_index.sqlite"
     sd_root = detect_sd_root(args.sd)
 
     t0 = time.time()
     games = load_cdb3(CDB3_PATH)
     n = len(games)
-    print(f"Loaded {n} games directly from {CDB3_PATH.name}")
+    catalog_gen = compute_catalog_gen([g["id"] for g in games])
+    print(f"Loaded {n} games directly from {CDB3_PATH.name} (catalog_gen=0x{catalog_gen:08x})")
 
     id_to_gi = {g["id"]: g["gi"] for g in games}
 
@@ -486,7 +502,7 @@ def main():
 
     hdr_bin = struct.pack(
         "<4sIIIIIII",
-        b"CSX1", 1, n, len(trimmed_postings), post_cursor, len(str_pool), rel_cursor, 0
+        b"CSX1", 1, n, len(trimmed_postings), post_cursor, len(str_pool), rel_cursor, catalog_gen
     )
 
     tmp_csx = OUT_CSX.with_suffix(".idx.tmp")

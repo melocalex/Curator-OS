@@ -243,6 +243,23 @@ static void v8_vec_init(const char *sd_root) {
         close(fd);
         return;
     }
+    if (g_cdb3.loaded) {
+        if (ng != g_cdb3.game_count) {
+            munmap(mp, (size_t)st.st_size);
+            close(fd);
+            return;
+        }
+        size_t tag_bytes = (flags & 1u) ? ((size_t)ng * 4u) : 0u;
+        if ((flags & 2u) && (size_t)st.st_size >= 16u + vec_bytes + tag_bytes + 4u) {
+            const uint8_t *gp = b + 16u + vec_bytes + tag_bytes;
+            uint32_t pack_gen = (uint32_t)gp[0] | ((uint32_t)gp[1] << 8) | ((uint32_t)gp[2] << 16) | ((uint32_t)gp[3] << 24);
+            if (pack_gen != 0u && g_cdb3.generation != 0u && pack_gen != g_cdb3.generation) {
+                munmap(mp, (size_t)st.st_size);
+                close(fd);
+                return;
+            }
+        }
+    }
     g_v8_vec.fd        = fd;
     g_v8_vec.mmap_ptr  = mp;
     g_v8_vec.mmap_size = (size_t)st.st_size;

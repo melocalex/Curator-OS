@@ -37,7 +37,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
-from studio.env_config import atomic_write_bytes
+from studio.env_config import atomic_write_bytes, compute_catalog_gen
 
 import numpy as np
 
@@ -211,7 +211,16 @@ def add_tokens_and_bigrams(bag: Counter[str], prefix: str, text: str, w_uni: flo
                 bag[f"{prefix}2:{toks[i]}_{toks[i+1]}"] += w_bi
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> None:
+    global DATA
+    import argparse
+
+    ap = argparse.ArgumentParser(description="Build CVEC v3 128-dim vectors + 24-bit style_tags")
+    ap.add_argument("--data-dir", type=Path, default=None, help="Optional curator-data directory override")
+    ap.add_argument("--sd", "--sd-root", dest="sd", type=Path, default=None, help="Optional SD root override")
+    args = ap.parse_args(argv if argv is not None else sys.argv[1:])
+    if args.data_dir is not None:
+        DATA = Path(args.data_dir)
     t0 = time.time()
 
     # 1. Load catalog in EXACT CDB3 A-Z sorted order
@@ -221,14 +230,15 @@ def main() -> None:
         (r.get("title") or "").strip().lower(),
     ))
     n_games = len(cat_rows)
+    catalog_gen = compute_catalog_gen([(r.get("id") or "").strip() for r in cat_rows])
     id_to_gi = {(r.get("id") or "").strip(): i for i, r in enumerate(cat_rows)}
-    print(f"Loaded {n_games} catalog games in exact CDB3 gi order")
+    print(f"Loaded {n_games} catalog games in exact CDB3 gi order (catalog_gen=0x{catalog_gen:08x})")
 
     # 2. Load ALL real Curator datasets
-    dd_raw = json.loads((DATA / "deep_dossiers.json").read_text(encoding="utf-8", errors="ignore"))
+    dd_raw = json.loads((DATA / "deep_dossiers.json").read_text(encoding="utf-8", errors="ignore")) if (DATA / "deep_dossiers.json").is_file() else {}
     dossiers: dict[str, dict] = dd_raw.get("games", dd_raw) if isinstance(dd_raw, dict) and isinstance(dd_raw.get("games"), dict) else dd_raw
 
-    rel_raw = json.loads((DATA / "relations.json").read_text(encoding="utf-8", errors="ignore"))
+    rel_raw = json.loads((DATA / "relations.json").read_text(encoding="utf-8", errors="ignore")) if (DATA / "relations.json").is_file() else {}
 
     insights_by_gid: dict[str, list[dict]] = {}
     ip = DATA / "community_insights.json"
@@ -571,18 +581,24 @@ def main() -> None:
     E_unit = E / np.where(en > 1e-8, en, 1.0)
     E_i8 = np.clip(np.rint(E_unit * 127.0), -127, 127).astype(np.int8)
 
-    header = struct.pack("<4sHHII", b"CVEC", 3, DIMS, n_games, 1)
-    payload = header + E_i8.tobytes() + style_tags.astype("<u4").tobytes()
+    # flags bit 0: uint32 style_tags[N] follows; bit 1: uint32 catalog_gen trailer follows
+    header = struct.pack("<4sHHII", b"CVEC", 3, DIMS, n_games, 1 | 2)
+    payload = header + E_i8.tobytes() + style_tags.astype("<u4").tobytes() + struct.pack("<I", catalog_gen)
 
     out_paths = [DATA / "v8_vectors.bin"]
-    if CLEAN_SD.is_dir():
-        out_paths.append(CLEAN_SD / "v8_vectors.bin")
-    sd_phys = Path("/Volumes/R36HD/frogui/curator")
-    if sd_phys.is_dir():
-        out_paths.append(sd_phys / "v8_vectors.bin")
+    if args.sd is not None:
+        sd_cur = Path(args.sd) / "frogui" / "curator"
+        sd_cur.mkdir(parents=True, exist_ok=True)
+        out_paths.append(sd_cur / "v8_vectors.bin")
+    else:
+        if CLEAN_SD.is_dir():
+            out_paths.append(CLEAN_SD / "v8_vectors.bin")
+        sd_phys = Path("/Volumes/R36HD/frogui/curator")
+        if sd_phys.is_dir():
+            out_paths.append(sd_phys / "v8_vectors.bin")
     for op in out_paths:
         atomic_write_bytes(op, payload)
-        print(f"Wrote {op} ({len(payload):,} bytes, dims={DIMS}, v3+tags)")
+        print(f"Wrote {op} ({len(payload):,} bytes, dims={DIMS}, v3+tags+cgen)")
 
     # 9. Natural Mashup & Mood/Style Query Verification!
     def find_gi(substr: str, plat: str | None = None) -> int | None:

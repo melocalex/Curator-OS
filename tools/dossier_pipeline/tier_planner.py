@@ -145,7 +145,7 @@ def build_tier_plan(
         if d.get("tier") == "curated":
             score += 120
             signals.append("curated")
-        if r.get("pt_br") in ("1", "true", "True") or "PT-BR" in title:
+        if r.get("has_ptbr") in ("1", "true", "True") or r.get("pt_br") in ("1", "true", "True") or "PT-BR" in title:
             score += 30
             signals.append("pt_br_rom")
         if gid in ops and ops[gid]:

@@ -40,7 +40,7 @@ from typing import Any
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pipeline.curator_store_v3 import norm_ascii, run_r565_baker
-from studio.env_config import atomic_write_bytes, atomic_write_text, safe_write_json_guarded
+from studio.env_config import atomic_write_bytes, atomic_write_text, compute_catalog_gen, safe_write_json_guarded
 
 REPO = Path(__file__).resolve().parents[1]
 DATA = REPO / "curator-data"
@@ -1217,6 +1217,8 @@ def main() -> int:
         ent_body.extend(struct.pack("<H", v))
     for v in game_to_cr:
         ent_body.extend(struct.pack("<H", v))
+    catalog_gen = compute_catalog_gen(list(id_to_idx.keys()))
+    ent_body.extend(b"CGEN" + struct.pack("<I", catalog_gen))
 
     entities_bin = build_csp1_pack(4, n_games, len(all_entities), len(flat_gidx), bytes(ent_body), bytes(sp_ent.buf))
 
@@ -1354,6 +1356,7 @@ def main() -> int:
             sp_v.add(v["quote_en"]),
             sp_v.add(v["source"]),
         ))
+    v_body.extend(b"CGEN" + struct.pack("<I", catalog_gen))
     voices_bin = build_csp1_pack(5, 0, len(voices_items), 4, bytes(v_body), bytes(sp_v.buf))
 
     # Export clean GitHub-versioned JSON snapshots of Entities & Voz do Sofá so 100% of v6 knowledge is open in curator-data/!

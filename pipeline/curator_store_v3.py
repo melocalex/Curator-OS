@@ -21,12 +21,16 @@ import os
 import re
 import struct
 import subprocess
+import sys
 import time
 import unicodedata
 import zlib
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
+if str(BASE) not in sys.path:
+    sys.path.insert(0, str(BASE))
+from studio.env_config import compute_catalog_gen
 DATA = BASE / "curator-data"
 
 
@@ -599,11 +603,14 @@ def compile_and_write_csp1_packs(valid_ids: set[str], sd_mounted: bool) -> dict:
     }
 
 
-def main() -> None:
-    global SD, OUT_SD, R565_SD
+def main(argv: list[str] | None = None) -> None:
+    global SD, OUT_SD, R565_SD, DATA
     ap = argparse.ArgumentParser(description="Curator OS v5.6 CDB3 Store Builder")
-    ap.add_argument("--sd", type=str, default=None, help="Override SD root (auto-detects /Volumes/R36HD -> /tmp/r36hd_sd -> clean-games)")
-    args = ap.parse_args()
+    ap.add_argument("--sd", "--sd-root", dest="sd", type=str, default=None, help="Override SD root (auto-detects /Volumes/R36HD -> /tmp/r36hd_sd -> clean-games)")
+    ap.add_argument("--data-dir", type=Path, default=None, help="Optional curator-data directory override")
+    args = ap.parse_args(argv)
+    if args.data_dir is not None:
+        DATA = Path(args.data_dir)
     SD = detect_sd_root(args.sd)
     OUT_SD = SD / "frogui" / "curator"
     R565_SD = OUT_SD / "r565"
@@ -654,6 +661,13 @@ def main() -> None:
     deep_dossiers = json.loads((DATA / "deep_dossiers.json").read_text("utf-8")) if (DATA / "deep_dossiers.json").is_file() else {}
     year_prov = json.loads((DATA / "year_provenance.json").read_text("utf-8")) if (DATA / "year_provenance.json").is_file() else {}
     relations_v21 = json.loads((DATA / "relations.json").read_text("utf-8")) if (DATA / "relations.json").is_file() else {}
+    custom_raw = json.loads((DATA / "custom_games.json").read_text("utf-8")) if (DATA / "custom_games.json").is_file() else {}
+    custom_games: dict[str, dict] = custom_raw.get("games", custom_raw) if isinstance(custom_raw, dict) else {}
+    custom_by_norm: dict[str, dict] = {}
+    for ck, cv in custom_games.items():
+        if isinstance(cv, dict):
+            custom_by_norm[ck] = cv
+            custom_by_norm[norm_ascii(ck).lower().strip()] = cv
 
     # Load per-game Gemini standardized JSONs
     per_game_dir = DATA / "games"
@@ -679,26 +693,33 @@ def main() -> None:
         title = (r.get("title") or gid).strip()
         sort_t = (r.get("sort_title") or norm_ascii(title)).strip()
 
-        # Merge multi_source_harvest & per_game cleanly (never overwriting verified non-empty curated fields!)
+        # Merge multi_source_harvest, per_game & custom_games.json cleanly (never overwriting verified non-empty curated fields!)
         hm = harvest.get(gid, {}) if isinstance(harvest.get(gid), dict) else {}
         pg = per_game.get(gid, {}) if isinstance(per_game.get(gid), dict) else {}
+        base_t_norm = norm_ascii(re.sub(r"\s*\([^)]*\)", "", title)).lower().strip()
+        cg = custom_by_norm.get(gid) or custom_by_norm.get(norm_ascii(title).lower().strip()) or custom_by_norm.get(base_t_norm) or {}
 
-        dev = (r.get("dev") or pg.get("dev") or hm.get("dev") or "").strip()
-        pub = (r.get("pub") or pg.get("pub") or hm.get("pub") or "").strip()
-        genre = (r.get("genre") or pg.get("genre") or hm.get("genre") or "").strip()
-        players = (r.get("players") or pg.get("players") or hm.get("players") or "").strip()
-        # STRICT YEAR PROVENANCE: ONLY checksum-keyed / platform-row verified years inside commercial life!
+        dev = (r.get("dev") or cg.get("dev") or pg.get("dev") or hm.get("dev") or "").strip()
+        pub = (r.get("pub") or cg.get("pub") or pg.get("pub") or hm.get("pub") or "").strip()
+        genre = (r.get("genre") or cg.get("genre") or pg.get("genre") or hm.get("genre") or "").strip()
+        players = (r.get("players") or cg.get("players") or pg.get("players") or hm.get("players") or "").strip()
+        # STRICT YEAR PROVENANCE: checksum-keyed / platform-row verified years, with explicit custom_games.json override
         yp = year_prov.get(gid)
-        year = int(yp["year"]) if (isinstance(yp, dict) and yp.get("year")) else 0
-        series = (pg.get("series") or hm.get("franchise") or hm.get("series") or "").strip()
+        if isinstance(yp, dict) and yp.get("year"):
+            year = int(yp["year"])
+        elif cg.get("year") and str(cg.get("year")).isdigit():
+            year = int(cg["year"])
+        else:
+            year = 0
+        series = (cg.get("series") or pg.get("series") or hm.get("franchise") or hm.get("series") or "").strip()
 
-        hook_en = scrub_clean_text(r.get("hook_en") or pg.get("hook_en") or "")
-        hook_pt = scrub_clean_text(r.get("hook_pt") or pg.get("hook_pt") or "")
-        story_en = scrub_clean_text(r.get("story_en") or pg.get("story_en") or "")
-        story_pt = scrub_clean_text(r.get("story_pt") or pg.get("story_pt") or "")
-        trivia_en = scrub_clean_text(r.get("trivia_en") or pg.get("trivia_en") or "")
-        trivia_pt = scrub_clean_text(r.get("trivia_pt") or pg.get("trivia_pt") or "")
-        sources = (r.get("sources") or pg.get("sources") or hm.get("sources") or "").strip()
+        hook_en = scrub_clean_text(r.get("hook_en") or cg.get("hook_en") or pg.get("hook_en") or "")
+        hook_pt = scrub_clean_text(r.get("hook_pt") or cg.get("hook_pt") or pg.get("hook_pt") or "")
+        story_en = scrub_clean_text(r.get("story_en") or cg.get("long_story_en") or cg.get("story_en") or pg.get("story_en") or "")
+        story_pt = scrub_clean_text(r.get("story_pt") or cg.get("long_story_pt") or cg.get("story_pt") or pg.get("story_pt") or "")
+        trivia_en = scrub_clean_text(r.get("trivia_en") or cg.get("guide_en") or cg.get("trivia_en") or pg.get("trivia_en") or "")
+        trivia_pt = scrub_clean_text(r.get("trivia_pt") or cg.get("guide_pt") or cg.get("trivia_pt") or pg.get("trivia_pt") or "")
+        sources = (r.get("sources") or cg.get("sources") or pg.get("sources") or hm.get("sources") or "").strip()
 
         def safe_first_sentence(txt: str) -> str:
             txt = scrub_clean_text(txt)
@@ -1397,7 +1418,7 @@ def main() -> None:
 
     assert len(fac_buf) == fac_size, f"facet size mismatch {len(fac_buf)} != {fac_size}"
     blob_total_len = cur_off - blob_off
-    gen = int(time.time()) & 0xFFFFFFFF
+    gen = compute_catalog_gen([g["id"] for g in games])
 
     # Header (88 bytes: 4s + 13*I + 2*Q + 4*I = 4 + 52 + 16 + 16 = 88 bytes) with CRC32
     hdr_zero = struct.pack(

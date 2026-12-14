@@ -187,6 +187,16 @@ static void v6_disc_load(void) {
         free(raw);
         return;
     }
+    if (g_cdb3.loaded) {
+        if (n_games != g_cdb3.game_count) { free(raw); return; }
+        if (body_len >= need + 8u && memcmp(raw + 28u + need, "CGEN", 4) == 0) {
+            uint32_t pack_gen = c3_rd32(raw + 28u + need + 4u);
+            if (pack_gen != 0u && g_cdb3.generation != 0u && pack_gen != g_cdb3.generation) {
+                free(raw);
+                return;
+            }
+        }
+    }
 
     V6GameDisc   *games  = (V6GameDisc *)calloc(n_games ? n_games : 1, sizeof(V6GameDisc));
     V6RadarItem  *radar  = (V6RadarItem *)calloc(radar_cnt ? radar_cnt : 1, sizeof(V6RadarItem));

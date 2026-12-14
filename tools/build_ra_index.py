@@ -34,7 +34,7 @@ from typing import Any
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 from pipeline.curator_store_v3 import norm_ascii
-from studio.env_config import atomic_write_bytes, atomic_write_text
+from studio.env_config import atomic_write_bytes, atomic_write_text, compute_catalog_gen
 from tools.dossier_pipeline.ra_harvester import (
     CATALOG_TTL_SEC,
     DB_PATH as RA_DB_PATH,
@@ -266,8 +266,11 @@ def build_csp1_pack(kind: int, flags: int, entries: int, sub: int, body: bytes, 
     return hdr + payload
 
 
-def main(sd_root: Path | None = None) -> int:
+def main(sd_root: Path | None = None, data_dir: Path | None = None, offline: bool = False) -> int:
+    global DATA
     t0 = time.time()
+    if data_dir is not None:
+        DATA = Path(data_dir)
     active_sd = sd_root or SD_ROOT
     if not HASH_DYLIB.is_file():
         raise SystemExit(f"Missing {HASH_DYLIB} — compile tools/ra_hash_bridge.c first!")
@@ -276,7 +279,7 @@ def main(sd_root: Path | None = None) -> int:
     lib.curator_ra_hash_buffer.argtypes = [ctypes.c_uint32, ctypes.c_char_p, ctypes.c_size_t, ctypes.c_char_p]
     lib.curator_ra_hash_buffer.restype = ctypes.c_int
 
-    api_key = load_ra_key(None)
+    api_key = None if offline else load_ra_key(None)
     ra_con = init_ra_db()
     lim = StrictRateLimiter(min_interval=1.05, max_per_min=60)
     hash_map = sync_ra_hashes_catalog(ra_con, lim, api_key)
@@ -533,7 +536,8 @@ def main(sd_root: Path | None = None) -> int:
             rec["console_id"], rec["core_id"], 0,
             rec["players"],
         ))
-    ra_bin = build_csp1_pack(7, len(cat_rows), len(records), 0, bytes(body), b"\x00")
+    catalog_gen = compute_catalog_gen([(r.get("id") or "").strip() for r in cat_rows])
+    ra_bin = build_csp1_pack(7, len(cat_rows), len(records), catalog_gen, bytes(body), b"\x00")
 
     for dst in (DATA / "ra_index.bin", active_sd / "frogui" / "curator" / "ra_index.bin"):
         atomic_write_bytes(dst, ra_bin)
@@ -576,6 +580,14 @@ def main(sd_root: Path | None = None) -> int:
 if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sd-root", type=str, default="", help="Override SD root directory containing ROMs")
+    ap.add_argument("--sd", "--sd-root", dest="sd_root", type=str, default="", help="Override SD root directory containing ROMs")
+    ap.add_argument("--data-dir", type=str, default="", help="Optional curator-data directory override")
+    ap.add_argument("--offline", action="store_true", help="Do not call RetroAchievements API; use cached DB only")
     args = ap.parse_args()
-    raise SystemExit(main(Path(args.sd_root) if args.sd_root else None))
+    raise SystemExit(
+        main(
+            Path(args.sd_root) if args.sd_root else None,
+            data_dir=Path(args.data_dir) if args.data_dir else None,
+            offline=args.offline,
+        )
+    )

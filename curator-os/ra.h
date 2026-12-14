@@ -145,10 +145,22 @@ static int ra_init(const char *sd_root) {
         return 0;
     }
     uint16_t kind = ra_rd16(hdr + 6);
+    uint32_t n_games = ra_rd32(hdr + 8);
     uint32_t count = ra_rd32(hdr + 12);
+    uint32_t pack_gen = ra_rd32(hdr + 16);
     if (kind != 7 || count == 0 || count > 20000) {
         fclose(f);
         return 0;
+    }
+    if (g_cdb3.loaded) {
+        if (n_games != 0u && n_games != g_cdb3.game_count) {
+            fclose(f);
+            return 0;
+        }
+        if (pack_gen != 0u && g_cdb3.generation != 0u && pack_gen != g_cdb3.generation) {
+            fclose(f);
+            return 0;
+        }
     }
 
     size_t body_sz = (size_t)count * 20u;

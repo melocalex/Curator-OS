@@ -124,9 +124,43 @@ def cmd_patch(args: argparse.Namespace) -> None:
                 print(f"  APPLIED -> {res['output_rom']} (CRC {res['output_crc32']})")
 
 
+def cmd_add(args: argparse.Namespace) -> None:
+    import json as _json
+    from pipeline.add_game import add_game
+
+    sd_root = Path(args.sd or os.environ.get("CURATOR_SD_ROOT") or "/Volumes/R36HD")
+    res = add_game(
+        Path(args.rom),
+        sd_root=sd_root,
+        data_dir=Path(args.data_dir) if args.data_dir else None,
+        dry_run=args.dry_run,
+        fetch_web=args.web,
+        scrape_cover=args.scrape,
+        apply_ptbr=args.ptbr,
+        run_paid=args.paid,
+        max_usd=args.max_usd,
+        offline_ra=not args.online_ra,
+        force_shrink=args.force,
+    )
+    print(_json.dumps(res, ensure_ascii=False, indent=2))
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="R36HD Studio — Box Art Scraper & PT-BR Auto-Patcher")
+    parser = argparse.ArgumentParser(description="R36HD Studio — Box Art Scraper, PT-BR Patcher & Curator OS Pipeline")
     sub = parser.add_subparsers(dest="cmd", required=True)
+
+    p_add = sub.add_parser("add", help="Add & index a ROM into Curator OS (catalog, CDB3, search, vectors, RA)")
+    p_add.add_argument("rom", help="Path to ROM file (.zip/.sfc/.smc/.nes/.md/.32x/.gba/.gb/.gbc/.sms/.gg/.ngp/.ngc)")
+    p_add.add_argument("--sd", default=None, help="Target SD root (defaults to CURATOR_SD_ROOT or /Volumes/R36HD)")
+    p_add.add_argument("--data-dir", default=None, help="Optional curator-data override")
+    p_add.add_argument("--dry-run", action="store_true", help="Show stages and estimated cost without writing anything")
+    p_add.add_argument("--web", action="store_true", help="Fetch Wikipedia EN/PT summary into custom_games.json")
+    p_add.add_argument("--scrape", action="store_true", help="Scrape Libretro box art for the ROM's console folder")
+    p_add.add_argument("--ptbr", action="store_true", help="Check and apply PO.B.R.E. PT-BR translation patch")
+    p_add.add_argument("--paid", action="store_true", help="Also run optional paid X/Anthropic/Fable enrichment stages")
+    p_add.add_argument("--max-usd", type=float, default=0.50, help="Spend cap for optional paid stages (default: $0.50)")
+    p_add.add_argument("--online-ra", action="store_true", help="Allow RetroAchievements API refresh during RA indexing")
+    p_add.add_argument("--force", action="store_true", help="Allow catalog shrink override")
 
     p_scan = sub.add_parser("scan", help="Scan SD card ROMs and cover art coverage")
     p_scan.add_argument("--root", default="/Volumes/R36HD")
@@ -147,7 +181,9 @@ def main() -> None:
     p_serve.add_argument("--port", type=int, default=8765)
 
     args = parser.parse_args()
-    if args.cmd == "scan":
+    if args.cmd == "add":
+        cmd_add(args)
+    elif args.cmd == "scan":
         cmd_scan(args)
     elif args.cmd == "scrape":
         cmd_scrape(args)

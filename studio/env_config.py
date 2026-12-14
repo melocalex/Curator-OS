@@ -245,3 +245,34 @@ def safe_write_json_guarded(
     text = json.dumps(obj, ensure_ascii=False, indent=indent)
     return atomic_write_text(dst, text)
 
+
+def compute_catalog_gen(sorted_game_ids: list[str]) -> int:
+    """Deterministic non-zero uint32 generation hash over the CDB3-sorted game ID sequence.
+
+    Shared by curator_store_v3.py and every binary pack builder (search, vectors, discovery,
+    entities, voices, RA) so the C frontend can refuse misaligned packs cleanly.
+    """
+    import zlib
+
+    payload = "\n".join(str(g) for g in sorted_game_ids).encode("utf-8")
+    h = zlib.crc32(payload) & 0xFFFFFFFF
+    return h if h != 0 else 1
+
+
+def make_stable_collision_id(platform: str, norm_key: str, existing_ids: set[str], *, seed_text: str = "") -> str:
+    """Deterministic game ID with platform+CRC32 collision suffix (never scan-order dependent)."""
+    import zlib
+
+    base = f"{platform}_{norm_key[:42]}"
+    if base not in existing_ids:
+        return base
+    tag_src = f"{platform}:{norm_key}:{seed_text}".encode("utf-8")
+    crc = zlib.crc32(tag_src) & 0xFFFFFFFF
+    cand = f"{base}_{crc:08x}"
+    attempt = 1
+    while cand in existing_ids:
+        crc2 = zlib.crc32(tag_src + f":{attempt}".encode("utf-8")) & 0xFFFFFFFF
+        cand = f"{base}_{crc2:08x}"
+        attempt += 1
+    return cand
+

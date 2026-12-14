@@ -90,6 +90,14 @@ static int csx_load(const char *sd_root) {
     uint32_t pc = csx_u32(buf + 16);
     uint32_t sl = csx_u32(buf + 20);
     uint32_t rc = csx_u32(buf + 24);
+    uint32_t pack_gen = csx_u32(buf + 28);
+
+    if (g_cdb3.loaded) {
+        if (gc != g_cdb3.game_count) { free(buf); return 0; }
+        if (pack_gen != 0u && g_cdb3.generation != 0u && pack_gen != g_cdb3.generation) {
+            free(buf); return 0;
+        }
+    }
 
     size_t off_terms = 32u;
     size_t off_posts = off_terms + (size_t)tc * sizeof(CsxTerm);

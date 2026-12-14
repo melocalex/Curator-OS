@@ -43,10 +43,13 @@ EXTRA_META_FILE = STUDIO / "curator-data" / "enriched_meta.json"
 DAT_FILES = {
     "snes": ["Nintendo - Super Nintendo Entertainment System.dat"],
     "sega": ["Sega - Mega Drive - Genesis.dat"],
+    "32x":  ["Sega - 32X.dat"],
     "gba":  ["Nintendo - Game Boy Advance.dat"],
     "gb":   ["Nintendo - Game Boy.dat", "Nintendo - Game Boy Color.dat"],
     "SMS":  ["Sega - Master System - Mark III.dat"],
     "gg":   ["Sega - Game Gear.dat"],
+    "nes":  ["Nintendo - Nintendo Entertainment System (Headered).dat", "Nintendo - Nintendo Entertainment System (Headerless).dat"],
+    "ngpc": ["SNK - Neo Geo Pocket Color.dat", "SNK - Neo Geo Pocket.dat"],
 }
 
 
@@ -75,13 +78,47 @@ def sniff_rom_header(inner_name: str, data: bytes) -> dict[str, Any]:
         "confidence": "extension",
     }
 
-    # 1. Mega Drive / Genesis ("SEGA MEGA DRIVE" or "SEGA GENESIS" at 0x100)
+    # 0. NES iNES / NES 2.0 header ("NES\x1a" at 0x00)
+    if size >= 16 and data[:4] == b"NES\x1a":
+        out.update({
+            "detected_platform": "nes",
+            "header_title": "",
+            "game_code": "NES2" if (data[7] & 0x0C) == 0x08 else "iNES",
+            "confidence": "binary_header",
+        })
+        return out
+
+    # 0b. Neo Geo Pocket / Color ("COPYRIGHT BY SNK" or " LICENSED BY SNK" at 0x00..0x28)
+    if size >= 0x40 and (b"COPYRIGHT BY SNK" in data[:0x28] or b"LICENSED BY SNK" in data[:0x28]):
+        title = data[0x24:0x30].decode("ascii", "ignore").strip("\x00 ")
+        out.update({
+            "detected_platform": "ngpc",
+            "header_title": title,
+            "game_code": "NGPC" if data[0x23] == 0x10 else "NGP",
+            "confidence": "binary_header",
+        })
+        return out
+
+    # 1. Sega 32X MUST be checked BEFORE Mega Drive ("SEGA 32X" at 0x100..0x110)
+    if size >= 0x200 and (b"SEGA 32X" in data[0x100:0x110] or b"SEGA 32x" in data[0x100:0x110]):
+        dom = data[0x120:0x150].decode("ascii", "ignore").strip()
+        ovr = data[0x150:0x180].decode("ascii", "ignore").strip()
+        code = data[0x180:0x18E].decode("ascii", "ignore").strip()
+        out.update({
+            "detected_platform": "32x",
+            "header_title": re.sub(r"\s+", " ", ovr or dom).strip(),
+            "game_code": code,
+            "confidence": "binary_header",
+        })
+        return out
+
+    # 1b. Mega Drive / Genesis ("SEGA MEGA DRIVE" or "SEGA GENESIS" at 0x100)
     if size >= 0x200 and (b"SEGA" in data[0x100:0x110]):
         dom = data[0x120:0x150].decode("ascii", "ignore").strip()
         ovr = data[0x150:0x180].decode("ascii", "ignore").strip()
         code = data[0x180:0x18E].decode("ascii", "ignore").strip()
         out.update({
-            "detected_platform": "sega",
+            "detected_platform": "32x" if ext == ".32x" else "sega",
             "header_title": re.sub(r"\s+", " ", ovr or dom).strip(),
             "game_code": code,
             "confidence": "binary_header",
@@ -144,11 +181,14 @@ def sniff_rom_header(inner_name: str, data: bytes) -> dict[str, Any]:
 
     # Fallback by extension
     ext_map = {
-        ".sfc": "snes", ".smc": "snes",
+        ".sfc": "snes", ".smc": "snes", ".fig": "snes", ".swc": "snes",
         ".gba": "gba",
         ".gb": "gb", ".gbc": "gb",
         ".md": "sega", ".gen": "sega", ".smd": "sega",
+        ".32x": "32x",
         ".sms": "SMS", ".gg": "gg",
+        ".nes": "nes",
+        ".ngp": "ngpc", ".ngc": "ngpc",
     }
     if ext in ext_map:
         out["detected_platform"] = ext_map[ext]
@@ -301,20 +341,30 @@ def rollback_databases(backup_dir: Path, sd_root: Path) -> list[str]:
 
 
 def reindex_all(sd_root: Path) -> dict[str, Any]:
-    """Safe 1-command agentic reindex: timestamped backup -> curator_sync.py -> curator_graph.py --sync-sd."""
+    """Safe 1-command agentic reindex: timestamped backup -> curator_sync -> curator_store_v3 -> search index."""
     bdir = backup_databases(sd_root)
     actions = [f"Created rollback backup -> {bdir}"]
-    r1 = subprocess.run([sys.executable, str(STUDIO / "curator_sync.py")], capture_output=True, text=True)
+    r1 = subprocess.run(
+        [sys.executable, str(STUDIO / "pipeline" / "curator_sync.py"), "--sd", str(sd_root)],
+        capture_output=True, text=True,
+    )
     if r1.returncode != 0:
-        raise RuntimeError(f"curator_sync.py failed (backup safe at {bdir}): {r1.stderr}")
+        raise RuntimeError(f"curator_sync.py failed (backup safe at {bdir}): {r1.stderr or r1.stdout}")
     actions.append("Rebuilt catalog.tsv + collections.tsv + museum.tsv")
-    g_cmd = [sys.executable, str(STUDIO / "curator_graph.py")]
-    if (sd_root / "frogui" / "curator").exists():
-        g_cmd.append("--sync-sd")
-    r2 = subprocess.run(g_cmd, capture_output=True, text=True)
+    r2 = subprocess.run(
+        [sys.executable, str(STUDIO / "pipeline" / "curator_store_v3.py"), "--sd-root", str(sd_root)],
+        capture_output=True, text=True,
+    )
     if r2.returncode != 0:
-        raise RuntimeError(f"curator_graph.py failed (backup safe at {bdir}): {r2.stderr}")
-    actions.append("Rebuilt curator.sqlite3 + compiled binary curator_extra.cdb (and synced to SD)")
+        raise RuntimeError(f"curator_store_v3.py failed (backup safe at {bdir}): {r2.stderr or r2.stdout}")
+    actions.append("Rebuilt binary curator_store.cdb3 + CSP1 sidecar packs")
+    r3 = subprocess.run(
+        [sys.executable, str(STUDIO / "tools" / "build_search_index.py"), "--sd-root", str(sd_root)],
+        capture_output=True, text=True,
+    )
+    if r3.returncode != 0:
+        raise RuntimeError(f"build_search_index.py failed (backup safe at {bdir}): {r3.stderr or r3.stdout}")
+    actions.append("Rebuilt curator_search.idx + search_index.sqlite")
     return {"backup_dir": str(bdir), "actions": actions}
 
 
@@ -358,11 +408,14 @@ def map_rom_to_sd(info: dict[str, Any], sd_root: Path, apply_ptbr: bool = True) 
         actions.append(f"Seeded sidecar metadata in curator-data/custom_games.json ({base_title})")
 
     # 2. Scrape box art via cli.py
-    subprocess.run(
+    sc = subprocess.run(
         [sys.executable, str(STUDIO / "cli.py"), "scrape", "--root", str(sd_root), "--folders", plat, "--workers", "8"],
-        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        capture_output=True, text=True,
     )
-    actions.append("Checked/scraped Libretro box art")
+    if sc.returncode != 0:
+        actions.append(f"Box art scrape warning (rc={sc.returncode}): {(sc.stderr or sc.stdout)[:160]}")
+    else:
+        actions.append("Checked/scraped Libretro box art")
 
     # 3. Apply top PT-BR patch if available
     if apply_ptbr and info.get("ptbr_translations"):
@@ -375,10 +428,26 @@ def map_rom_to_sd(info: dict[str, Any], sd_root: Path, apply_ptbr: bool = True) 
         except Exception as e:
             actions.append(f"PT-BR skipped: {e}")
 
-    # 4. Reindex BOTH catalog.tsv AND SQLite + binary curator_extra.cdb
-    subprocess.run([sys.executable, str(STUDIO / "curator_sync.py")], check=False)
-    subprocess.run([sys.executable, str(STUDIO / "curator_graph.py"), "--sync-sd"], check=False)
-    actions.append("Reindexed catalog.tsv + curator.sqlite3 + binary curator_extra.cdb")
+    # 4. Reindex catalog.tsv + CDB3 + search index (fail-fast on error!)
+    r1 = subprocess.run(
+        [sys.executable, str(STUDIO / "pipeline" / "curator_sync.py"), "--sd", str(sd_root)],
+        capture_output=True, text=True,
+    )
+    if r1.returncode != 0:
+        raise RuntimeError(f"curator_sync.py failed (rc={r1.returncode}): {r1.stderr or r1.stdout}")
+    r2 = subprocess.run(
+        [sys.executable, str(STUDIO / "pipeline" / "curator_store_v3.py"), "--sd-root", str(sd_root)],
+        capture_output=True, text=True,
+    )
+    if r2.returncode != 0:
+        raise RuntimeError(f"curator_store_v3.py failed (rc={r2.returncode}): {r2.stderr or r2.stdout}")
+    r3 = subprocess.run(
+        [sys.executable, str(STUDIO / "tools" / "build_search_index.py"), "--sd-root", str(sd_root)],
+        capture_output=True, text=True,
+    )
+    if r3.returncode != 0:
+        raise RuntimeError(f"build_search_index.py failed (rc={r3.returncode}): {r3.stderr or r3.stdout}")
+    actions.append("Reindexed catalog.tsv + curator_store.cdb3 + curator_search.idx")
     return {"mapped_path": str(dst), "backup_dir": str(bdir), "actions": actions}
 
 

@@ -9,12 +9,20 @@ canonical game identities, enriches verified classics with sourced en + pt-BR hi
 """
 from __future__ import annotations
 
+import argparse
+import csv
 import os
 import re
+import sys
 import unicodedata
 from pathlib import Path
 
-SD = Path("/Volumes/R36HD")
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+from studio.env_config import atomic_write_text, make_stable_collision_id
+
+SD = Path(os.environ.get("CURATOR_SD_ROOT") or "/Volumes/R36HD")
 OUT_DIR = SD / "frogui" / "curator"
 
 PLATFORMS = [
@@ -1183,8 +1191,48 @@ def tsv_safe(s: str) -> str:
     return str(s or "").replace("\t", " ").replace("\r", " ").replace("\n", " ").strip()
 
 
-def main() -> None:
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+def _load_existing_id_map(cat_path: Path) -> tuple[dict[str, str], dict[tuple[str, str], str]]:
+    """Load existing catalog.tsv IDs by ROM path and (platform, norm_key) so adding games NEVER mutates old IDs."""
+    by_path: dict[str, str] = {}
+    by_key: dict[tuple[str, str], str] = {}
+    if not cat_path.is_file():
+        return by_path, by_key
+    try:
+        with cat_path.open(encoding="utf-8", errors="ignore") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                gid = (row.get("id") or "").strip()
+                plat = (row.get("platform") or "").strip()
+                title = (row.get("title") or "").strip()
+                if not gid:
+                    continue
+                for pk in ("orig_path", "ptbr_path"):
+                    rp = (row.get(pk) or "").strip()
+                    if rp:
+                        by_path[rp] = gid
+                if plat and title:
+                    nk = re.sub(r"[^a-z0-9]+", "_", fold_ascii(title)).strip("_")
+                    if nk:
+                        by_key.setdefault((plat, nk), gid)
+    except OSError:
+        pass
+    return by_path, by_key
+
+
+def main(argv: list[str] | None = None) -> None:
+    ap = argparse.ArgumentParser(description="Build Curator OS catalog.tsv, collections.tsv & museum.tsv from SD ROMs")
+    ap.add_argument("--sd", type=Path, default=None, help="SD root directory (defaults to CURATOR_SD_ROOT or /Volumes/R36HD)")
+    ap.add_argument("--repo-data", type=Path, default=None, help="Optional curator-data directory override")
+    ap.add_argument("--force", action="store_true", help="Allow overwriting repo catalog.tsv even if count drops >10%%")
+    args = ap.parse_args(argv if argv is not None else sys.argv[1:])
+
+    sd_root = args.sd if args.sd is not None else SD
+    out_dir = sd_root / "frogui" / "curator"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    repo_data = args.repo_data if args.repo_data is not None else (REPO_ROOT / "curator-data")
+
+    existing_by_path, existing_by_key = _load_existing_id_map(repo_data / "catalog.tsv")
+    if not existing_by_path and (out_dir / "catalog.tsv").is_file():
+        existing_by_path, existing_by_key = _load_existing_id_map(out_dir / "catalog.tsv")
 
     # 1. Scan all real ROMs on SD and group editions by (platform, normalized clean title)
     # Also attach curated entries cleanly!
@@ -1205,8 +1253,17 @@ def main() -> None:
                 return c
         return None
 
+    ALLOWED_ROM_EXTS = {
+        ".zip", ".sfc", ".smc", ".fig", ".swc",
+        ".gba", ".gb", ".gbc",
+        ".md", ".gen", ".bin", ".32x",
+        ".sms", ".gg",
+        ".nes", ".ngp", ".ngc",
+        ".chd", ".pbp",
+    }
+
     for folder, name_en, name_pt, maker, year, core in PLATFORMS:
-        rom_dir = SD / "roms" / folder
+        rom_dir = sd_root / "roms" / folder
         if not rom_dir.is_dir():
             continue
         res_dir = rom_dir / ".res"
@@ -1215,11 +1272,12 @@ def main() -> None:
                 continue
             if folder == "ports" and not p.name.endswith(".sh"):
                 continue
-            if folder != "ports" and p.suffix.lower() not in (".zip", ".sfc", ".smc", ".gba", ".gb", ".gbc", ".md", ".gen", ".bin", ".sms", ".gg", ".chd", ".pbp"):
+            if folder != "ports" and p.suffix.lower() not in ALLOWED_ROM_EXTS:
                 continue
 
             stem = p.stem
             clean, is_ptbr, ed_label = clean_display_title(stem)
+            rom_mnt_path = f"/mnt/sdcard/roms/{folder}/{p.name}"
             cur = find_curated(folder, p.name, clean)
 
             if cur:
@@ -1230,10 +1288,14 @@ def main() -> None:
                 gk = (folder, norm_key)
                 if gk in group_key_to_id:
                     cid = group_key_to_id[gk]
+                elif rom_mnt_path in existing_by_path:
+                    cid = existing_by_path[rom_mnt_path]
+                    group_key_to_id[gk] = cid
+                elif gk in existing_by_key and existing_by_key[gk] not in games:
+                    cid = existing_by_key[gk]
+                    group_key_to_id[gk] = cid
                 else:
-                    cid = f"{folder}_{norm_key[:42]}"
-                    if cid in games:
-                        cid = f"{cid}_{len(games)}"
+                    cid = make_stable_collision_id(folder, norm_key, set(games.keys()), seed_text=p.name)
                     group_key_to_id[gk] = cid
                 disp_title = clean
 
@@ -1495,16 +1557,13 @@ def main() -> None:
         "hook_en", "hook_pt", "story_en", "story_pt",
         "trivia_en", "trivia_pt", "sources", "related", "release_date", "reception_en", "reception_pt", "player_en", "player_pt",
     ]
-    from studio.env_config import atomic_write_text
-
     cat_text = "\t".join(cat_cols) + "\n" + "".join(
         "\t".join(tsv_safe(g[c]) for c in cat_cols) + "\n" for g in ordered
     )
-    atomic_write_text(OUT_DIR / "catalog.tsv", cat_text)
-    repo_data = Path(__file__).resolve().parent.parent / "curator-data"
-    if repo_data.exists() and repo_data.resolve() != OUT_DIR.resolve():
+    atomic_write_text(out_dir / "catalog.tsv", cat_text)
+    if repo_data.exists() and repo_data.resolve() != out_dir.resolve():
         repo_cat = repo_data / "catalog.tsv"
-        allow_shrink = "--force" in sys.argv
+        allow_shrink = bool(args.force)
         if repo_cat.is_file() and not allow_shrink:
             existing_rows = max(0, len(repo_cat.read_text(encoding="utf-8", errors="ignore").splitlines()) - 1)
             if existing_rows >= 100 and len(ordered) < int(existing_rows * 0.90):
@@ -1516,27 +1575,27 @@ def main() -> None:
 
     # Write collections.tsv
     col_cols = ["id", "platform", "title_en", "title_pt", "rationale_en", "rationale_pt", "editor", "rev", "games"]
-    with open(OUT_DIR / "collections.tsv", "w", encoding="utf-8") as f:
-        f.write("\t".join(col_cols) + "\n")
-        for col in COLLECTIONS:
-            row = [
-                col["id"], col["platform"], col["title_en"], col["title_pt"],
-                col["rationale_en"], col["rationale_pt"], col["editor"], col["rev"],
-                "|".join(col["games"]),
-            ]
-            f.write("\t".join(tsv_safe(x) for x in row) + "\n")
+    col_lines = ["\t".join(col_cols)]
+    for col in COLLECTIONS:
+        row = [
+            col["id"], col["platform"], col["title_en"], col["title_pt"],
+            col["rationale_en"], col["rationale_pt"], col["editor"], col["rev"],
+            "|".join(col["games"]),
+        ]
+        col_lines.append("\t".join(tsv_safe(x) for x in row))
+    atomic_write_text(out_dir / "collections.tsv", "\n".join(col_lines) + "\n")
 
     # Write museum.tsv
     mus_cols = ["id", "category", "era", "lang_status", "title_en", "title_pt", "sub_en", "sub_pt", "body_en", "body_pt", "sources", "games"]
-    with open(OUT_DIR / "museum.tsv", "w", encoding="utf-8") as f:
-        f.write("\t".join(mus_cols) + "\n")
-        for a in MUSEUM_ARTICLES:
-            f.write("\t".join(tsv_safe(a[c]) for c in mus_cols) + "\n")
+    mus_lines = ["\t".join(mus_cols)]
+    for a in MUSEUM_ARTICLES:
+        mus_lines.append("\t".join(tsv_safe(a[c]) for c in mus_cols))
+    atomic_write_text(out_dir / "museum.tsv", "\n".join(mus_lines) + "\n")
 
     avail_cnt = sum(1 for g in ordered if g["available"] == 1)
     ptbr_cnt = sum(1 for g in ordered if g["has_ptbr"] == 1)
     cur_cnt = sum(1 for g in ordered if g["story_en"])
-    print(f"Wrote Curator OS offline database to {OUT_DIR}:")
+    print(f"Wrote Curator OS offline database to {out_dir}:")
     print(f"  Canonical games: {len(ordered)} ({avail_cnt} available on SD, {missing_added} historical missing classics)")
     print(f"  Games with PT-BR edition grouped: {ptbr_cnt}")
     print(f"  Games with verified bilingual stories: {cur_cnt}")

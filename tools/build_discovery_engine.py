@@ -49,7 +49,7 @@ from typing import Any
 REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
-from studio.env_config import atomic_write_bytes, atomic_write_text, safe_write_json_guarded
+from studio.env_config import atomic_write_bytes, atomic_write_text, compute_catalog_gen, safe_write_json_guarded
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
@@ -1193,9 +1193,11 @@ def main() -> int:
             sp.add(bc["story_en"]),
         ))
 
-    # Section 4: AdjRec[adj_cnt] (8 bytes each: <HHBBH)
+    # Section 4: AdjRec[adj_cnt] (8 bytes each: <HHBBH) + CGEN catalog generation trailer
     for tgi, smask, sc, rcode in adj_flat:
         body.extend(struct.pack("<HHBBH", tgi, smask, sc, rcode, 0))
+    catalog_gen = compute_catalog_gen([r["id"] for r in cat_rows])
+    body.extend(b"CGEN" + struct.pack("<I", catalog_gen))
 
     disc_bin = build_csp1_pack(6, n_games, len(radar_final), len(brazil_final), bytes(body), bytes(sp.buf), ver=2)
     atomic_write_bytes(DATA / "v6_discovery.bin", disc_bin)

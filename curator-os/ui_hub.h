@@ -146,7 +146,15 @@ static void v6_load_packs(void) {
     if (raw) {
         uint32_t n_games = flags;
         size_t need_body = (size_t)entries * 40u + (size_t)sub_cnt * 2u + (size_t)n_games * 4u;
-        if (entries <= 512 && sub_cnt <= 32768 && n_games <= 65535 && body_len >= need_body && str_len > 0) {
+        int gen_ok = 1;
+        if (g_cdb3.loaded) {
+            if (n_games != g_cdb3.game_count) gen_ok = 0;
+            else if (body_len >= need_body + 8u && memcmp(raw + 28u + need_body, "CGEN", 4) == 0) {
+                uint32_t pack_gen = c3_rd32(raw + 28u + need_body + 4u);
+                if (pack_gen != 0u && g_cdb3.generation != 0u && pack_gen != g_cdb3.generation) gen_ok = 0;
+            }
+        }
+        if (gen_ok && entries <= 512 && sub_cnt <= 32768 && n_games <= 65535 && body_len >= need_body && str_len > 0) {
             V6Entity *ents = (V6Entity *)calloc(entries ? entries : 1, sizeof(V6Entity));
             uint16_t *flat = (uint16_t *)calloc(sub_cnt ? sub_cnt : 1, sizeof(uint16_t));
             uint16_t *g2s  = (uint16_t *)malloc((n_games ? n_games : 1) * sizeof(uint16_t));
@@ -203,7 +211,12 @@ static void v6_load_packs(void) {
     raw = v6_read_csp1_file(path, 5, &flags, &entries, &sub_cnt, &str_len, &body_len);
     if (raw) {
         size_t need_body = (size_t)entries * 32u;
-        if (entries <= 2048 && body_len >= need_body && str_len > 0) {
+        int gen_ok = 1;
+        if (g_cdb3.loaded && body_len >= need_body + 8u && memcmp(raw + 28u + need_body, "CGEN", 4) == 0) {
+            uint32_t pack_gen = c3_rd32(raw + 28u + need_body + 4u);
+            if (pack_gen != 0u && g_cdb3.generation != 0u && pack_gen != g_cdb3.generation) gen_ok = 0;
+        }
+        if (gen_ok && entries <= 2048 && body_len >= need_body && str_len > 0) {
             V6Voice *items = (V6Voice *)calloc(entries ? entries : 1, sizeof(V6Voice));
             char    *pool  = (char *)malloc(str_len + 1u);
             if (items && pool) {
