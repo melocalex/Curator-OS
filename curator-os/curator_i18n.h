@@ -243,6 +243,7 @@ typedef enum {
     STR_OPEN_EXHIBIT,
     /* Phase D: Curator Magazine, Inside the Machine, Sound Museum */
     STR_MAG_FEATURES,
+    STR_MAG_LOCADORA,
     STR_MAG_ECONOMY,
     STR_MAG_ALL,
     STR_MAG_BRAZIL,
@@ -498,6 +499,7 @@ static const char *const STR_EN[STR_COUNT] = {
     [STR_MUSEUM_SHOWCASE]      = "Museum Showcase (Attract Mode)",
     [STR_OPEN_EXHIBIT]         = "Open Exhibit",
     [STR_MAG_FEATURES]         = "Features",
+    [STR_MAG_LOCADORA]         = "Rental Shops",
     [STR_MAG_ECONOMY]          = "Economy",
     [STR_MAG_ALL]              = "All",
     [STR_MAG_BRAZIL]           = "Brazil",
@@ -752,6 +754,7 @@ static const char *const STR_PT[STR_COUNT] = {
     [STR_MUSEUM_SHOWCASE]      = "Vitrine do Museu (Attract Mode)",
     [STR_OPEN_EXHIBIT]         = "Abrir Exposição",
     [STR_MAG_FEATURES]         = "Especiais",
+    [STR_MAG_LOCADORA]         = "Locadoras",
     [STR_MAG_ECONOMY]          = "Economia",
     [STR_MAG_ALL]              = "Todas",
     [STR_MAG_BRAZIL]           = "Brasil",

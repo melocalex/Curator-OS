@@ -313,7 +313,7 @@ static int pick_spotlight_game(const int *used, int used_cnt, int offset) {
 
 /* Horizontal input pins the feature until START asks for a new set. */
 enum HomeDestination {
-    HOME_MYSTERY, HOME_VAULT, HOME_MUSEUM, HOME_COPILOT, HOME_PASSPORT, HOME_TROPHIES,
+    HOME_MYSTERY, HOME_VAULT, HOME_MUSEUM, HOME_COPILOT, HOME_PASSPORT, HOME_TROPHIES, HOME_LOCADORA,
     HOME_DESTINATIONS
 };
 
@@ -935,9 +935,15 @@ static void home_draw_sprite(const CuratorPalette *P, int index, int x, int y, i
             "+  +#+######*  *", " * +########* * ", "  **+######***  ", "     *####*     ",
             "      ****      ", "       +*       ", "       +*       ", "     ++##++     ",
             "    +######*    ", "    ********    "
+        },
+        [HOME_LOCADORA] = {
+            "  ++++++++++++  ", " +############+ ", " +#++++++++++#+ ", " +#+########+#+ ",
+            " +#+##++++##+#+ ", " +#+########+#+ ", " +#+##++++##+#+ ", " +#+########+#+ ",
+            " +#**********#+ ", " +############+ ", " +##+######+##+ ", " +##+######+##+ ",
+            "  **++++++++**  ", "   **********   "
         }
     };
-    const uint16_t hues[] = {P->accent, P->warning, P->text2, P->positive, P->error, P->focus};
+    const uint16_t hues[] = {P->accent, P->warning, P->text2, P->positive, P->error, P->focus, P->warning};
     uint16_t mid = P->is_hc ? P->text : hues[index];
     uint16_t shade = P->is_hc ? P->accent : blend565(mid, P->canvas, 95);
     for (int r = 0; r < 14; r++) {
@@ -957,7 +963,8 @@ static void home_draw_destinations(const CuratorPalette *P, const HomeRow *row,
     const char *labels[] = {
         pool ? (pt ? "Obra-prima" : "Masterpiece") : (pt ? "Mistério" : "Mystery"),
         pt ? "Baú" : "Vault", pt ? "Museu" : "Museum", pt ? "Copiloto" : "Co-Pilot",
-        pt ? "Passaporte" : "Passport", pt ? "Conquistas" : "Trophies"
+        pt ? "Passaporte" : "Passport", pt ? "Conquistas" : "Trophies",
+        pt ? "Locadora" : "Rental"
     };
     const char *notes[] = {
         pool ? (pt ? "Revelar uma obra-prima esquecida" : "Reveal a forgotten masterpiece")
@@ -965,7 +972,8 @@ static void home_draw_destinations(const CuratorPalette *P, const HomeRow *row,
         row->sub[1], row->sub[2],
         pt ? "Combinar estilos e descobrir jogos parecidos" : "Mix styles and find similar games",
         pt ? "Ver carimbos, missões e progresso" : "View stamps, missions and progress",
-        pt ? "Encontrar jogos com conquistas" : "Browse games with achievements"
+        pt ? "Encontrar jogos com conquistas" : "Browse games with achievements",
+        pt ? "Escolher fitas na prateleira anos 90 com comentários" : "Browse 90s rental shelves with 3D cases & notes"
     };
     int cell = (C_W - 28) / HOME_DESTINATIONS;
     for (int k = 0; k < row->count; k++) {

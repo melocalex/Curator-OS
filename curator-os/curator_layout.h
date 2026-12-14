@@ -32,7 +32,7 @@ typedef struct {
 
 typedef struct {
     unsigned    image_count;
-    struct { int y; uint16_t block; } images[ARTICLE_CHAPTERS];
+    struct { int y; uint16_t block; uint8_t is_ed; } images[ARTICLE_CHAPTERS];
     uint64_t    owner_key;     /* uniquely identifies (game/exhibit, lang, width, large, gen) */
     LayoutLine *lines;
     uint32_t    line_cnt;
@@ -95,6 +95,7 @@ static void layout_ensure_blocks(uint64_t owner_key, const uint8_t *raw_buf, uin
             unsigned i = g_art_layout.image_count++;
             g_art_layout.images[i].y = cy;
             g_art_layout.images[i].block = b;
+            g_art_layout.images[i].is_ed = (tlen > 4 && memcmp(base, "@ed:", 4) == 0) ? 1u : 0u;
             cy += ARTICLE_IMAGE_H + 12;
             continue;
         }

@@ -432,15 +432,19 @@ def feature_paragraph(part):
 
 
 def feature_blocks(ex, games, dossiers, lang):
-    """Build illustrated chapters offline. IMAGE order matches the exact-ID game list."""
-    blocks = parse_typed_blocks(ex["body_" + lang], lang)
+    """Build illustrated chapters offline. IMAGE order matches the exact-ID game list (plus optional leading @ed: photo)."""
+    blocks = []
+    if ex.get("editorial_photo"):
+        ed_cap = ex.get("editorial_cap_" + lang) or ex.get("hook_" + lang) or ""
+        blocks.append((C3BLK_IMAGE, 0, f"@ed:{ex['editorial_photo']}|{ed_cap}"))
+    blocks.extend(parse_typed_blocks(ex["body_" + lang], lang))
     captions = ex.get("chapters_" + lang)
     if captions and len(captions) != len(games):
         raise ValueError(f"{ex['id']}: chapter count mismatch")
     sources = [ex["sources"]] if ex.get("sources") else []
     seen = set()
     for i, game in enumerate(games):
-        doc = dossiers[game["id"]]
+        doc = dossiers.get(game["id"], {})
         caption = captions[i] if captions else game["title"]
         blocks.append((C3BLK_IMAGE, len(blocks) + 1, caption))
         start = len(blocks)
@@ -712,8 +716,11 @@ def main(argv: list[str] | None = None) -> None:
     if (DATA / "museum_features.json").is_file():
         features = json.loads((DATA / "museum_features.json").read_text("utf-8"))
         exhibits_db.extend(features)
-        if len({ex["id"] for ex in exhibits_db}) != len(exhibits_db):
-            raise ValueError("Duplicate museum exhibit ID")
+    if (DATA / "museum_locadora_articles.json").is_file():
+        loc_articles = json.loads((DATA / "museum_locadora_articles.json").read_text("utf-8"))
+        exhibits_db.extend(loc_articles)
+    if len({ex["id"] for ex in exhibits_db}) != len(exhibits_db):
+        raise ValueError("Duplicate museum exhibit ID")
     gal_manifest = json.loads((DATA / "gallery_manifest.json").read_text("utf-8")) if (DATA / "gallery_manifest.json").is_file() else {}
     deep_dossiers = json.loads((DATA / "deep_dossiers.json").read_text("utf-8")) if (DATA / "deep_dossiers.json").is_file() else {}
     year_prov = json.loads((DATA / "year_provenance.json").read_text("utf-8")) if (DATA / "year_provenance.json").is_file() else {}
@@ -1176,7 +1183,7 @@ def main(argv: list[str] | None = None) -> None:
     exhibit_games_flat: list[int] = []
     exhibit_bodies: list[bytes] = []
     for ex in exhibits_db:
-        feature = ex["id"].startswith("ex_long_")
+        feature = ex["id"].startswith("ex_long_") or ex["id"].startswith("ex_loc_")
         eg_start = len(exhibit_games_flat)
         eg_seen = set()
         for ref in ex.get("games", []):

@@ -38,9 +38,9 @@ SD_ROOT = Path(
     )
 )
 
-# Recorded MIPS32r2 baselines (updated for 80 illustrated Museum features + Sound Museum fast-path)
-BASELINE_MIPS_SO_BYTES = 1859900
-BASELINE_MIPS_BSS_BYTES = 3294168
+# Recorded MIPS32r2 baselines (updated for Modo Locadora 2.5D + 90 illustrated exhibitions + 3.5" typography)
+BASELINE_MIPS_SO_BYTES = 1883760
+BASELINE_MIPS_BSS_BYTES = 3346216
 
 W, H = 640, 480
 SCR_HOME = 0
@@ -66,13 +66,13 @@ def rgb565_to_rgb24(buf: bytes) -> bytearray:
 
 
 def mask_clock_region(rgb: bytearray) -> bytearray:
-    """Zero out top-right clock (x>=565, y<36) and bottom-right random R2 series pill (x>=360, y>=444)."""
+    """Zero out top-right clock (x>=565, y<36) and bottom-right random R2 series pill (x>=320, y>=444)."""
     for y in range(36):
         row_off = y * W * 3 + 565 * 3
         rgb[row_off : y * W * 3 + W * 3] = b"\x00" * ((W - 565) * 3)
     for y in range(444, H):
-        row_off = y * W * 3 + 360 * 3
-        rgb[row_off : y * W * 3 + W * 3] = b"\x00" * ((W - 360) * 3)
+        row_off = y * W * 3 + 320 * 3
+        rgb[row_off : y * W * 3 + W * 3] = b"\x00" * ((W - 320) * 3)
     return rgb
 
 

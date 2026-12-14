@@ -176,7 +176,8 @@ typedef enum {
     SCR_ENTITY_DETAIL,
     SCR_RADAR,
     SCR_BRAZIL_SHELF,
-    SCR_FM_SESSION
+    SCR_FM_SESSION,
+    SCR_LOCADORA
 } ScreenId;
 
 static int g_input_lock_frames = 0;
@@ -903,6 +904,10 @@ typedef enum {
     HIT_WTP_PICK,
     HIT_WTP_ACTION,
     HIT_MYSTERY_BTN,
+    HIT_LOCADORA_SHELF,
+    HIT_LOCADORA_STEP,
+    HIT_LOCADORA_PLAY,
+    HIT_LOCADORA_NEXT_OP,
     HIT_SHELF_FILTER,
     HIT_SHELF_VIEW_BTN,
     HIT_DET_VERSION_BADGE,
@@ -1539,6 +1544,7 @@ static const char *const KBD_ROWS[4] = {
 
 #include "curator_editorial_ui.h"
 #include "ui_session.h"
+#include "ui_locadora.h"
 
 static void article_save_reading_progress(int save_disk) {
     if (g_st.screen != SCR_ARTICLE || !g_cdb3.loaded ||
@@ -2348,6 +2354,10 @@ static void act_activate_home_item(int ri, int col) {
                 g_st.sub_tab = 5;
                 curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
                 break;
+            case HOME_LOCADORA:
+                locadora_open(0);
+                curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
+                break;
         }
     } else if (row->kind == HROW_AI_NEXT && row->spotlight_gi >= 0) {
         if (col == 0) attempt_launch_game(row->spotlight_gi);
@@ -2484,6 +2494,7 @@ static void open_archive_wing(int wing) {
         case 2: act_open_voices(0); break;
         case 3: act_open_brazil_shelf(0); break;
         case 4: open_sound_museum(1); break;
+        case 5: locadora_open(0); break;
     }
 }
 
@@ -3304,7 +3315,7 @@ static void handle_input(void) {
         }
         if (g_st.focus_zone == 4 && g_st.sub_tab == 0) {
             if (input_repeat(FROG_BTN_LEFT) && g_st.museum_wing > 0) g_st.museum_wing--;
-            else if (input_repeat(FROG_BTN_RIGHT) && g_st.museum_wing < 4) g_st.museum_wing++;
+            else if (input_repeat(FROG_BTN_RIGHT) && g_st.museum_wing < 5) g_st.museum_wing++;
             else if (input_was_pressed(FROG_BTN_UP)) g_st.focus_zone = 2;
             else if (input_was_pressed(FROG_BTN_DOWN)) g_st.focus_zone = 1;
             else if (btn_confirm_pressed()) { open_archive_wing(g_st.museum_wing); return; }
@@ -3652,6 +3663,8 @@ static void handle_input(void) {
         handle_brazil_shelf_input();
     } else if (g_st.screen == SCR_FM_SESSION) {
         handle_fm_session_input();
+    } else if (g_st.screen == SCR_LOCADORA) {
+        handle_locadora_input();
     } else if (g_st.screen == SCR_SETTINGS) {
         if (input_repeat(FROG_BTN_UP)) { if (g_st.sel > 0) g_st.sel--; else g_st.focus_zone = 0; }
         else if (input_repeat(FROG_BTN_DOWN) && g_st.sel + 1 < SETTINGS_COUNT) g_st.sel++;
@@ -3812,6 +3825,7 @@ static size_t read_os_rss_bytes(size_t *out_hwm) {
 
 void retro_deinit(void) {
     rec_flush();
+    locadora_free_assets();
     close_ra_panel();
     ra_shutdown();
     v8_vec_shutdown();
@@ -4222,7 +4236,8 @@ void retro_run(void) {
             g_st.screen != SCR_HOME && g_st.screen != SCR_ARTICLE &&
             g_st.screen != SCR_VOICES && g_st.screen != SCR_ENTITIES &&
             g_st.screen != SCR_ENTITY_DETAIL && g_st.screen != SCR_RADAR &&
-            g_st.screen != SCR_BRAZIL_SHELF && g_st.screen != SCR_FM_SESSION) {
+            g_st.screen != SCR_BRAZIL_SHELF && g_st.screen != SCR_FM_SESSION &&
+            g_st.screen != SCR_LOCADORA) {
             render_top_bar(P);
         }
         switch (g_st.screen) {
@@ -4242,6 +4257,7 @@ void retro_run(void) {
             case SCR_RADAR:         render_radar(P); break;
             case SCR_BRAZIL_SHELF:  render_brazil_shelf(P); break;
             case SCR_FM_SESSION:    render_fm_session(P); break;
+            case SCR_LOCADORA:      render_locadora(P); break;
         }
         }
         focus_ring_flush(g_fb, 0);   /* screen cursor goes under any overlay */
@@ -4863,6 +4879,29 @@ int curator_handle_click(int x, int y) {
                 return 1;
             case HIT_MUSEUM_ATTRACT:
                 launch_attract_mode_now();
+                return 1;
+            case HIT_LOCADORA_SHELF:
+                g_loc_shelf = h->a % LOC_SHELF_COUNT;
+                g_loc_sel = 0;
+                locadora_rebuild_shelf();
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                return 1;
+            case HIT_LOCADORA_STEP:
+                if (g_loc_count > 0) {
+                    g_loc_sel = (g_loc_sel + h->a + g_loc_count) % g_loc_count;
+                    g_loc_flipped = 0; g_loc_op_idx = 0;
+                    curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+                }
+                return 1;
+            case HIT_LOCADORA_PLAY:
+                if (h->a >= 0 && h->a < gm_count()) {
+                    curator_sfx(CSFX_LAUNCH, g_prefs.ui_sounds);
+                    attempt_launch_game(h->a);
+                }
+                return 1;
+            case HIT_LOCADORA_NEXT_OP:
+                g_loc_op_idx++;
+                curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
                 return 1;
             default: break;
         }

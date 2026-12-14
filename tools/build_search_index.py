@@ -272,6 +272,9 @@ def main(argv: list[str] | None = None):
     feat_path = DATA / "museum_features.json"
     if feat_path.is_file():
         exhibits.extend(json.loads(feat_path.read_text("utf-8")))
+    loc_path = DATA / "museum_locadora_articles.json"
+    if loc_path.is_file():
+        exhibits.extend(json.loads(loc_path.read_text("utf-8")))
 
     # Map game_id -> exhibition tags & sibling games in same exhibition
     exh_siblings = defaultdict(set)

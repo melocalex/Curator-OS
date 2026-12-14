@@ -54,7 +54,7 @@ static int  g_article_last_font  = -1;
 static int g_mag_cat = 0;
 static uint16_t mag_idx[CDB3_MAX_EXHIBITS];
 static const StrId mag_cats[] = {
-    STR_MAG_ALL, STR_MAG_FEATURES, STR_MAG_ECONOMY, STR_MAG_BRAZIL,
+    STR_MAG_ALL, STR_MAG_LOCADORA, STR_MAG_FEATURES, STR_MAG_ECONOMY, STR_MAG_BRAZIL,
     STR_MAG_HARDWARE, STR_MAG_GENRES, STR_MAG_MUSIC, STR_MAG_FRANCHISES
 };
 #define MAG_CAT_COUNT ((int)(sizeof(mag_cats) / sizeof(mag_cats[0])))
@@ -64,6 +64,7 @@ static int mag_exhibit_matches_cat(int ei, int cat) {
     if (mag_cats[cat] == STR_MAG_ALL) return 1;
     const Cdb3ExhibitHdr *ex = &g_cdb3.exhibits[ei];
     const char *cat_en = c3_str(ex->cat_en_str);
+    if (mag_cats[cat] == STR_MAG_LOCADORA) return strcasestr(cat_en, "Rental") != NULL;
     if (mag_cats[cat] == STR_MAG_FEATURES) return (ex->flags & CDB3_EXH_FEATURE) != 0;
     if (mag_cats[cat] == STR_MAG_ECONOMY) return strcasestr(cat_en, "Economy") != NULL;
     if (mag_cats[cat] == STR_MAG_BRAZIL) return ((ex->flags & 1u) != 0 || strcasestr(cat_en, "Brazil") != NULL);
@@ -428,11 +429,11 @@ static void render_museum(const CuratorPalette *P) {
         /* Living Museum Wing Portals Strip (y = 82..106): Immediate sense of place across all wings! */
         {
             int wy = body_y - 2, wx = 16;
-            const char *names_pt[] = { "Criadores", "Estúdios", "Vozes", "Brasil", "Som" };
-            const char *names_en[] = { "Creators", "Studios", "Voices", "Brazil", "Sound" };
-            int gap_w = 6;
-            int pw = (C_W - 32 - gap_w * 4) / 5;
-            for (int w = 0; w < 5; w++) {
+            const char *names_pt[] = { "Criadores", "Estúdios", "Vozes", "Brasil", "Som", "Locadora" };
+            const char *names_en[] = { "Creators", "Studios", "Voices", "Brazil", "Sound", "Rental" };
+            int gap_w = 5;
+            int pw = (C_W - 32 - gap_w * 5) / 6;
+            for (int w = 0; w < 6; w++) {
                 int x = wx + w * (pw + gap_w);
                 int focused = g_st.focus_zone == 4 && g_st.museum_wing == w;
                 draw_secondary_btn(g_fb, P, x, wy, pw, 24,
@@ -1269,8 +1270,12 @@ static int article_game(const Cdb3ExhibitHdr *ex, int pos) {
 
 static int article_chapter(void) {
     int k = 0;
-    for (unsigned i = 0; i < g_art_layout.image_count; i++)
-        if (g_article_body_y + g_art_layout.images[i].y <= g_article_scroll_px + 32) k = (int)i;
+    int gslot = 0;
+    for (unsigned i = 0; i < g_art_layout.image_count; i++) {
+        if (g_art_layout.images[i].is_ed) continue;
+        if (g_article_body_y + g_art_layout.images[i].y <= g_article_scroll_px + 32) k = gslot;
+        gslot++;
+    }
     return k;
 }
 
@@ -1288,25 +1293,68 @@ static void article_draw_photos(const CuratorPalette *P, const Cdb3ExhibitHdr *e
                                 const Cdb3ExhibitBody *eb, const Cdb3Block *blocks,
                                 int cy, int top, int bottom) {
     int pt = g_prefs.language == LANG_PT;
+    int total_game_chapters = 0;
     for (unsigned i = 0; i < g_art_layout.image_count; i++) {
-        int y = cy + g_art_layout.images[i].y;
-        if (y + ARTICLE_IMAGE_H <= top || y >= bottom) continue;
-        int gi = article_game(ex, (int)i);
-        if (gi < 0) continue;
+        const Cdb3Block *b0 = blocks + g_art_layout.images[i].block;
+        if (b0->text_off < eb->raw_len && b0->text_len <= eb->raw_len - b0->text_off &&
+            b0->text_len > 4 && memcmp(eb->raw_buf + b0->text_off, "@ed:", 4) == 0)
+            continue;
+        total_game_chapters++;
+    }
+    int game_slot = 0;
+    for (unsigned i = 0; i < g_art_layout.image_count; i++) {
         const Cdb3Block *b = blocks + g_art_layout.images[i].block;
         if (b->text_off >= eb->raw_len || b->text_len > eb->raw_len - b->text_off) continue;
         const char *caption = (const char *)eb->raw_buf + b->text_off;
+        int is_ed = (b->text_len > 4 && memcmp(caption, "@ed:", 4) == 0);
+        int cur_game_slot = is_ed ? -1 : game_slot++;
+
+        int y = cy + g_art_layout.images[i].y;
+        if (y + ARTICLE_IMAGE_H <= top || y >= bottom) continue;
+
         int old0 = g_clip_y0, old1 = g_clip_y1;
         g_clip_y0 = top; g_clip_y1 = bottom;
         fill_rect(g_fb, 26, y, 584, 1, P->separator);
+
+        if (is_ed) {
+            /* Editorial 16:9 archival photograph (/frogui/curator/r565_editorial/<name>.r565) */
+            char ed_name[48] = {0};
+            const char *bar = strchr(caption + 4, '|');
+            size_t nlen = bar ? (size_t)(bar - (caption + 4)) : strlen(caption + 4);
+            if (nlen >= sizeof(ed_name)) nlen = sizeof(ed_name) - 1;
+            memcpy(ed_name, caption + 4, nlen);
+            ed_name[nlen] = '\0';
+            const char *ed_cap = bar ? (bar + 1) : "";
+
+            char ed_path[256];
+            snprintf(ed_path, sizeof(ed_path), "/mnt/sdcard/frogui/curator/r565_editorial/%s.r565", ed_name);
+            const ResImgSlot *slot = NULL;
+            if (res_art_query(ed_path, RES_VAR_CARD, 1, &slot) == RES_ST_READY && slot) {
+                res_blit_contained(g_fb, P, slot, 26, y + 6, 224, 126, 0);
+                stroke_rounded(g_fb, 26, y + 6, 224, 126, 4, 1, P->border);
+            } else {
+                fill_rounded(g_fb, 26, y + 6, 224, 126, 4, P->raised, 255);
+            }
+            draw_role_text(g_fb, 264, y + 10, 344,
+                           pt ? "ACERVO EDITORIAL · ERA DAS LOCADORAS" : "EDITORIAL ARCHIVE · RENTAL ERA",
+                           P->accent, TYPE_BADGE);
+            draw_role_wrapped_clean(g_fb, 264, y + 34, 344, 4, ed_cap,
+                                    P->text, TYPE_BODY, top, bottom);
+            g_clip_y0 = old0; g_clip_y1 = old1;
+            continue;
+        }
+
+        int gi = article_game(ex, cur_game_slot);
+        if (gi < 0) { g_clip_y0 = old0; g_clip_y1 = old1; continue; }
         char path[160], label[96];
         gm_gameplay_path(gi, 0, path, sizeof(path));
         const ResImgSlot *slot = NULL;
         if (path[0] && res_art_query(path, RES_VAR_CARD, 1, &slot) == RES_ST_READY && slot)
             res_blit_contained(g_fb, P, slot, 26, y + 7, 160, 120, 0);
         else draw_game_cover(g_fb, P, gi, RES_VAR_CARD, 26, y + 7, 160, 120, 1);
-        snprintf(label, sizeof(label), "%s %02u / %02u   ·   %s",
-                 pt ? "CAPÍTULO" : "CHAPTER", i + 1, g_art_layout.image_count, gm_plat_name(gi));
+        snprintf(label, sizeof(label), "%s %02d / %02d   ·   %s",
+                 pt ? "CAPÍTULO" : "CHAPTER", cur_game_slot + 1,
+                 total_game_chapters > 0 ? total_game_chapters : 1, gm_plat_name(gi));
         draw_role_text(g_fb, 202, y + 9, 406, label, P->accent, TYPE_BADGE);
         int h = draw_role_wrapped_clean(g_fb, 202, y + 32, 406, 2, gm_title(gi),
                                         P->text, TYPE_ACTION, top, bottom);
@@ -1344,8 +1392,6 @@ static void render_article(const CuratorPalette *P) {
             int has_bg = (lead_gi >= 0) ? draw_game_stage_backdrop(g_fb, P, lead_gi, 0, my0, C_W - 14, my1 - my0, 2) : 0;
             if (!has_bg) draw_atmos_stage(g_fb, P, 0, my0, C_W - 14, my1 - my0, P->accent);
         }
-        if (cy + head_est >= clip_y0 && cy + head_est < clip_y1)
-            fill_rect(g_fb, 26, cy + head_est - 1, content_w, 2, P->focus);
     }
 
     char tag[96];
@@ -1364,6 +1410,8 @@ static void render_article(const CuratorPalette *P) {
 
     /* Untruncated editorial introduction (max_lines = 0 — never cuts mid-sentence!) */
     if (eh[0]) { cy += draw_role_wrapped(g_fb, 26, cy, content_w, 0, eh, P->text2, TYPE_BODY, clip_y0, clip_y1); cy += 14; }
+    if (cy - 6 >= clip_y0 && cy - 6 < clip_y1)
+        fill_rect(g_fb, 26, cy - 6, content_w, 2, P->focus);
 
     /* Sound Museum direct link on Music exhibitions */
     int sm_chip = article_sound_chip_for_exhibit(c3_str(ex->id_str));

@@ -33,13 +33,13 @@ typedef struct {
 static inline TypoSpec typo_spec(TypoRole role) {
     int lg = g_prefs.text_large;
     switch (role) {
-        case TYPE_HERO_TITLE: return (TypoSpec){ lg ? 29 : 26, 1, lg ? 33 : 29 };
-        case TYPE_SECTION:    return (TypoSpec){ lg ? 22 : 19, 1, lg ? 26 : 23 };
-        case TYPE_BODY:       return (TypoSpec){ lg ? 19 : 16, 0, lg ? 26 : 22 };
-        case TYPE_ACTION:     return (TypoSpec){ lg ? 18 : 15, 1, lg ? 22 : 19 };
-        case TYPE_META:       return (TypoSpec){ lg ? 16 : 14, 0, lg ? 21 : 19 };
-        case TYPE_BADGE:      return (TypoSpec){ lg ? 14 : 12, 1, lg ? 18 : 16 };
-        default:              return (TypoSpec){ 16, 0, 22 };
+        case TYPE_HERO_TITLE: return (TypoSpec){ lg ? 30 : 27, 1, lg ? 34 : 30 };
+        case TYPE_SECTION:    return (TypoSpec){ lg ? 23 : 20, 1, lg ? 27 : 24 };
+        case TYPE_BODY:       return (TypoSpec){ lg ? 21 : 18, 0, lg ? 28 : 25 };
+        case TYPE_ACTION:     return (TypoSpec){ lg ? 19 : 16, 1, lg ? 23 : 20 };
+        case TYPE_META:       return (TypoSpec){ lg ? 17 : 15, 0, lg ? 22 : 20 };
+        case TYPE_BADGE:      return (TypoSpec){ lg ? 15 : 13, 1, lg ? 19 : 17 };
+        default:              return (TypoSpec){ 18, 0, 25 };
     }
 }
 
