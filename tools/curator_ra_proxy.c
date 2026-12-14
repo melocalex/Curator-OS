@@ -855,7 +855,7 @@ static void px_ra_event(const rc_client_event_t *ev, rc_client_t *client) {
             return;
         }
         char hdr[48];
-        snprintf(hdr, sizeof(hdr), g_px.lang_pt ? "CONQUISTA +%u PTS" : "TROPHY +%u PTS",
+        snprintf(hdr, sizeof(hdr), g_px.lang_pt ? "TROFEU +%u PTS" : "TROPHY +%u PTS",
                  (unsigned)ev->achievement->points);
         toast_push(hdr, ev->achievement->title ? ev->achievement->title : "Unlocked!", 240, 1);
         journal_record_unlock(ev->achievement->id);
