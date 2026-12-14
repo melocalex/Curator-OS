@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from emulator import RealFrogUISession
+from studio.emulator import RealFrogUISession
 from tools.test_v56_features import (
     BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_R1, BTN_RIGHT, BTN_UP, BTN_Y,
     SCR_DETAILS, SCR_HOME, SCR_MUSEUM,

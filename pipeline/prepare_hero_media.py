@@ -20,7 +20,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 HERO_DIR = BASE_DIR / "hero"
 SD_HERO_DIR = Path("/Volumes/R36HD/frogui/curator/hero")
 

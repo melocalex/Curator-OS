@@ -27,8 +27,8 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 sys.path.insert(0, str(REPO / "tools"))
 
-from curator_store_v3 import norm_ascii
-from emulator import RealFrogUISession
+from pipeline.curator_store_v3 import norm_ascii
+from studio.emulator import RealFrogUISession
 from tools.test_v56_features import (
     BTN_A, BTN_B, BTN_DOWN, BTN_L1, BTN_LEFT, BTN_R1, BTN_R2, BTN_RIGHT, BTN_SELECT, BTN_START, BTN_UP, BTN_X, BTN_Y,
     SCR_DETAILS, SCR_HOME, SCR_MUSEUM, save_png,

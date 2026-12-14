@@ -38,7 +38,7 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
-from curator_store_v3 import norm_ascii
+from pipeline.curator_store_v3 import norm_ascii
 
 DATA = REPO / "curator-data"
 CLEAN_SD = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "frogui/curator"

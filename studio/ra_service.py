@@ -37,7 +37,7 @@ import zipfile
 from pathlib import Path
 from typing import Any
 
-REPO = Path(__file__).resolve().parent
+REPO = Path(__file__).resolve().parent.parent
 CACHE_DIR = REPO / "cache"
 SESSION_FILE = CACHE_DIR / "ra_session.json"
 OFFLINE_CACHE_DIR = CACHE_DIR / "ra_offline_cache"

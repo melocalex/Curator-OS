@@ -265,7 +265,7 @@ def main():
     # ---- PART 4: Fetch verified Snaps + Titles galleries for Top Classics across all 9 consoles ----
     # Identify classics from curator_store_v3.py heuristics (classics / masterpieces / deep dossiers)
     sys.path.insert(0, str(REPO))
-    import curator_store_v3 as cs3
+    from pipeline import curator_store_v3 as cs3
     classics_rows = []
     for r in rows:
         gid = r["id"]

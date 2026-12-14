@@ -10,7 +10,7 @@ import json
 import re
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 DATA = BASE / "curator-data"
 
 # Canonical ID remapping for formerly orphaned IDs in verified_opinions.json

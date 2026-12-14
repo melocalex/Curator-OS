@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from emulator import RealFrogUISession
+from studio.emulator import RealFrogUISession
 
 OUT_DIR = Path(__file__).resolve().parent.parent / "cache" / "v8_llm_qa"
 OUT_DIR.mkdir(parents=True, exist_ok=True)

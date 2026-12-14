@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from systems import SystemDef, is_rom_file, resolve_system
+from studio.systems import SystemDef, is_rom_file, resolve_system
 
 # Extensions treated as raw ROMs inside .zip archives
 INNER_ROM_EXTS = {

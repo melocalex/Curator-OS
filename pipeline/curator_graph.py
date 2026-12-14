@@ -29,7 +29,7 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_CATALOG = BASE_DIR / "curator-data" / "catalog.tsv"
 DEFAULT_OUT_DIR = BASE_DIR / "curator-data"
 SD_CURATOR_DIR = Path("/Volumes/R36HD/frogui/curator")

@@ -26,7 +26,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
-from curator_store_v3 import norm_ascii, run_r565_baker
+from pipeline.curator_store_v3 import norm_ascii, run_r565_baker
 
 DATA = REPO / "curator-data"
 CACHE_DIR = REPO / "cache" / "boxart_fix"

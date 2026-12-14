@@ -14,7 +14,7 @@ import zlib
 from pathlib import Path
 from typing import Any
 
-APP_DIR = Path(__file__).resolve().parent
+APP_DIR = Path(__file__).resolve().parent.parent
 SDK_DIR = APP_DIR / "sdk"
 APPS_DIR = APP_DIR / "apps"
 BUILD_DIR = APP_DIR / "build"

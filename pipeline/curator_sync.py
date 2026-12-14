@@ -1347,7 +1347,7 @@ def main() -> None:
     # 2a. Merge Multi-Source Harvest (`multi_source_harvest.json`: Libretro DB + Wikipedia EN/PT)
     #     AND Small-LLM Standardized Dossiers (`standardized_games.json`: dev facts, fun facts,
     #     scores, community & X-to-Y) — NEVER overwrites our 50 hand-curated museum entries!
-    repo_data_dir = Path(__file__).resolve().parent / "curator-data"
+    repo_data_dir = Path(__file__).resolve().parent.parent / "curator-data"
     import json as _json
     # First: raw multi-source harvest (gives real dev/pub/year/genre/players/intro across ~2,000+ games!)
     harvest_path = repo_data_dir / "multi_source_harvest.json"
@@ -1456,7 +1456,7 @@ def main() -> None:
             print(f"  Merged {g_cnt} per-game Gemini standardized JSONs from curator-data/games/")
 
     # 2b. Merge agent-editable sidecar `curator-data/custom_games.json` (history, reception, community, trivia!)
-    custom_path = Path(__file__).resolve().parent / "curator-data" / "custom_games.json"
+    custom_path = Path(__file__).resolve().parent.parent / "curator-data" / "custom_games.json"
     if custom_path.exists():
         try:
             import json
@@ -1499,7 +1499,7 @@ def main() -> None:
         f.write("\t".join(cat_cols) + "\n")
         for g in ordered:
             f.write("\t".join(tsv_safe(g[c]) for c in cat_cols) + "\n")
-    repo_data = Path(__file__).resolve().parent / "curator-data"
+    repo_data = Path(__file__).resolve().parent.parent / "curator-data"
     if repo_data.exists() and repo_data.resolve() != OUT_DIR.resolve():
         import shutil
         shutil.copy2(OUT_DIR / "catalog.tsv", repo_data / "catalog.tsv")

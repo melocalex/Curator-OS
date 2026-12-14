@@ -9,7 +9,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-from patcher import (
+from pipeline.patcher import (
     RomHashInfo,
     apply_patch_to_rom,
     extract_patches_from_upload,
@@ -17,7 +17,7 @@ from patcher import (
     normalize_title,
 )
 
-POBRE_DB_DIR = Path(__file__).resolve().parent / "pobre-db" / "_traducoes"
+POBRE_DB_DIR = Path(__file__).resolve().parent.parent / "pobre-db" / "_traducoes"
 CDN_BASE = "https://cdn.romhackers.org/traducoes/"
 USER_AGENT = "R36HD-Studio/1.0"
 

@@ -20,7 +20,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 CACHE_DIR = BASE_DIR / "cache"
 RA_CFG = CACHE_DIR / "ra_config.json"
 RA_CACHE = CACHE_DIR / "ra_synced.json"
@@ -99,7 +99,7 @@ def sync_retroachievements(user: str, api_key: str, sync_sd: bool = False) -> di
     RA_CACHE.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # Rebuild SQLite + binary CDB immediately!
-    import curator_graph
+    from pipeline import curator_graph
     sp, cp, stats = curator_graph.build_sqlite_and_cdb(
         curator_graph.DEFAULT_CATALOG,
         curator_graph.DEFAULT_OUT_DIR,

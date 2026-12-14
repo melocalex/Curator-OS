@@ -35,7 +35,7 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 sys.path.insert(0, str(REPO / "tools"))
 
-from emulator import RealFrogUISession
+from studio.emulator import RealFrogUISession
 from tools.test_v56_features import BTN_A, SCR_DETAILS, save_png
 
 DATA = REPO / "curator-data"
@@ -57,7 +57,7 @@ def main() -> int:
     manifest = json.loads((DATA / "discovery_manifest.json").read_text("utf-8"))
 
     import csv
-    from curator_store_v3 import norm_ascii
+    from pipeline.curator_store_v3 import norm_ascii
     cat_rows = list(csv.DictReader((DATA / "catalog.tsv").open(encoding="utf-8", errors="ignore"), delimiter="\t"))
     cat_rows.sort(key=lambda r: (
         norm_ascii((r.get("sort_title") or r.get("title") or r.get("id") or "").strip()).lower(),

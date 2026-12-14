@@ -19,7 +19,7 @@ jobs:
       - name: Install test dependencies
         run: python -m pip install --upgrade pip pytest
       - name: Check Python syntax across tracked scripts
-        run: python -m py_compile server.py emulator.py builder.py patcher.py ra_service.py systems.py
+        run: python -m py_compile cli.py studio/*.py pipeline/*.py
       - name: Run pytest suite (security + dossier pipeline)
         run: python -m pytest -q tests
 

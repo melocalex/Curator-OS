@@ -13,12 +13,16 @@ import uuid
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import sys
 from typing import Any
 
-from builder import APPS_DIR, build_mac_dylib, build_mips_so, deploy_app_to_sd, list_apps, sanitize_id
-from emulator import EmulatorSession, run_ws_emulator_loop, run_ws_frogui_loop, run_ws_ra_loop, ws_accept_key
-import ra_service
-from patcher import (
+if str(Path(__file__).resolve().parent.parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from studio.builder import APPS_DIR, build_mac_dylib, build_mips_so, deploy_app_to_sd, list_apps, sanitize_id
+from studio.emulator import EmulatorSession, run_ws_emulator_loop, run_ws_frogui_loop, run_ws_ra_loop, ws_accept_key
+from studio import ra_service
+from pipeline.patcher import (
     RomHashInfo,
     apply_patch_to_rom,
     compute_rom_hashes,
@@ -27,12 +31,12 @@ from patcher import (
     inspect_patch_bytes,
     match_patch_to_roms,
 )
-from pobre import download_and_apply_pobre_patch, find_translations_for_roms
-from scraper import ThumbnailIndex, download_and_resize_cover, scrape_folder
-from systems import SYSTEMS, is_rom_file, resolve_system
-from usb_bridge import BRIDGE as USB_BRIDGE
+from pipeline.pobre import download_and_apply_pobre_patch, find_translations_for_roms
+from pipeline.scraper import ThumbnailIndex, download_and_resize_cover, scrape_folder
+from studio.systems import SYSTEMS, is_rom_file, resolve_system
+from studio.usb_bridge import BRIDGE as USB_BRIDGE
 
-APP_DIR = Path(__file__).resolve().parent
+APP_DIR = Path(__file__).resolve().parent.parent
 STATIC_DIR = APP_DIR / "static"
 BACKUP_ROOT = APP_DIR / "backups"
 ALLOWED_COVER_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".bmp"}

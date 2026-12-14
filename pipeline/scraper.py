@@ -14,8 +14,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any, Callable
 
-from patcher import find_cover_path, normalize_title
-from systems import SystemDef, is_rom_file, resolve_system
+from pipeline.patcher import find_cover_path, normalize_title
+from studio.systems import SystemDef, is_rom_file, resolve_system
 
 CACHE_DIR = Path.home() / ".cache" / "r36hd-studio" / "libretro-index"
 CACHE_TTL_SEC = 7 * 24 * 3600

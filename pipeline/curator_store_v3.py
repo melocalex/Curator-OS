@@ -26,7 +26,7 @@ import unicodedata
 import zlib
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 DATA = BASE / "curator-data"
 
 
@@ -36,7 +36,7 @@ def detect_sd_root(override: str | None = None) -> Path:
     for cand in (
         Path("/Volumes/R36HD"),
         Path("/tmp/r36hd_sd"),
-        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent / "r36s-gb350-backup" / "clean-games"))),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))),
     ):
         if cand.is_dir() and ((cand / "frogui").is_dir() or (cand / "roms").is_dir()):
             return cand

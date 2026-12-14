@@ -14,11 +14,11 @@ import time
 from pathlib import Path
 from typing import Any
 
-from builder import list_apps, sanitize_id
-from systems import resolve_system
+from studio.builder import list_apps, sanitize_id
+from studio.systems import resolve_system
 
 WS_GUID = "258EAFA5-E914-47DA-95CA-C5AB0DC85B11"
-FROGUI_DYLIB = Path(__file__).resolve().parent / "build" / "frogui_real.dylib"
+FROGUI_DYLIB = Path(__file__).resolve().parent.parent / "build" / "frogui_real.dylib"
 SD_SYMLINK = Path("/tmp/r36hd_sd")
 
 # Keep a lock around FrogUI since it has static C globals (single instance at a time)
@@ -468,7 +468,7 @@ def run_ws_frogui_loop(sock: Any, sd_root: str) -> None:
 
 def run_ws_ra_loop(sock: Any, game_id: str, offline_mode: bool = False, prefer_ptbr: bool = False, sd_root: str | None = None) -> None:
     """Stream native 60 FPS Libretro + Official rcheevos Casual session with live achievement events."""
-    import ra_service
+    from studio import ra_service
 
     sel = ra_service.select_core_for_game(game_id, ra_enabled=True, prefer_ptbr=prefer_ptbr)
     if not sel.get("ra_supported") or not sel.get("core_installed") or not sel.get("rom_path"):

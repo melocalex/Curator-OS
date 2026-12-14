@@ -37,7 +37,7 @@ from pathlib import Path
 DL_DIR = Path.home() / "Downloads" / "no-intro_romset_collection"
 SD_ROMS = Path("/Volumes/R36HD/roms")
 CATALOG_TSV = Path("/Volumes/R36HD/frogui/curator/catalog.tsv")
-STAGE_DIR = Path(__file__).resolve().parent / "cache" / "nointro_stage"
+STAGE_DIR = Path(__file__).resolve().parent.parent / "cache" / "nointro_stage"
 
 ARCHIVES = [
     ("nes",  "Nintendo - Nintendo Entertainment System (Headered).7z"),

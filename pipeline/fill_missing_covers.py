@@ -24,9 +24,9 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-import rom_scanner
+from pipeline import rom_scanner
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 SD_ROOT = Path("/Volumes/R36HD")
 COVERS_DIR = BASE_DIR / "covers"
 IDX_CACHE = Path.home() / ".cache" / "r36hd-studio" / "libretro-index"

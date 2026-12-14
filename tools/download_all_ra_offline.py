@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-import ra_service  # noqa: E402
+from studio import ra_service  # noqa: E402
 
 
 def sync_to_sd(sd_root: Path, manifest: dict) -> int:

@@ -39,7 +39,7 @@ from typing import Any
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from curator_store_v3 import norm_ascii, run_r565_baker
+from pipeline.curator_store_v3 import norm_ascii, run_r565_baker
 
 REPO = Path(__file__).resolve().parents[1]
 DATA = REPO / "curator-data"

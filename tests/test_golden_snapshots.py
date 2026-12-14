@@ -126,7 +126,7 @@ def rendered_screens():
     if not DYLIB.is_file() or not (SD_ROOT / "frogui" / "curator" / "curator_store.cdb3").is_file():
         pytest.skip("Local macOS build/frogui_real.dylib or CURATOR_SD_ROOT not available (CI mode)")
 
-    from emulator import RealFrogUISession
+    from studio.emulator import RealFrogUISession
 
     sess = RealFrogUISession(sd_root=str(SD_ROOT))
     try:

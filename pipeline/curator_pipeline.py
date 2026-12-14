@@ -48,7 +48,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 CATALOG_PATH = BASE_DIR / "curator-data" / "catalog.tsv"
 CACHE_DIR = BASE_DIR / "cache" / "pipeline"
 HARVEST_JSON = BASE_DIR / "curator-data" / "multi_source_harvest.json"

@@ -23,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from emulator import RealFrogUISession, SD_SYMLINK
+from studio.emulator import RealFrogUISession, SD_SYMLINK
 
 # Libretro RETRO_DEVICE_ID_JOYPAD_* bit indices
 BTN_B      = 0
@@ -1184,7 +1184,7 @@ class V56FeatureHarness:
 
     def _verify_lazy_secrets_pack_gt44k(self) -> tuple[bool, str]:
         """Generate >44 KiB CSP1 secrets_pack.bin (full_resident==0) and verify sv.platform renders."""
-        from curator_store_v3 import compile_secrets_pack
+        from pipeline.curator_store_v3 import compile_secrets_pack
 
         def _make_pack(contra_platform: str) -> bytes:
             entries = [

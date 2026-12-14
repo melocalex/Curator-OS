@@ -8,16 +8,16 @@ import subprocess
 import sys
 from pathlib import Path
 
-from patcher import (
+from pipeline.patcher import (
     apply_patch_to_rom,
     compute_rom_hashes,
     extract_patches_from_upload,
     inspect_patch_bytes,
     match_patch_to_roms,
 )
-from scraper import scrape_folder
-from server import BACKUP_ROOT, resolve_roms_dir, scan_library, serve
-from systems import is_rom_file, resolve_system
+from pipeline.scraper import scrape_folder
+from studio.server import BACKUP_ROOT, resolve_roms_dir, scan_library, serve
+from studio.systems import is_rom_file, resolve_system
 
 
 def cmd_scan(args: argparse.Namespace) -> None:

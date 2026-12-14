@@ -28,8 +28,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
-import ra_service
-from emulator import RealFrogUISession
+from studio import ra_service
+from studio.emulator import RealFrogUISession
 
 SD_ROOT = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games")))
 SHOT_DIR = Path("/tmp/ra_v73_shots")

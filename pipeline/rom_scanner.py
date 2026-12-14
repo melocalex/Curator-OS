@@ -30,12 +30,12 @@ import zlib
 from pathlib import Path
 from typing import Any
 
-STUDIO = Path(__file__).resolve().parent
+STUDIO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(STUDIO))
 
-import patcher
-import pobre
-import systems
+from pipeline import patcher
+from pipeline import pobre
+from studio import systems
 
 DAT_DIR = STUDIO / "cache" / "nointro"
 EXTRA_META_FILE = STUDIO / "curator-data" / "enriched_meta.json"

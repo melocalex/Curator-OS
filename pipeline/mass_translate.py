@@ -14,12 +14,12 @@ import urllib.request
 import zlib
 from pathlib import Path
 
-STUDIO = Path(__file__).resolve().parent
+STUDIO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(STUDIO))
 
-import patcher
-import pobre
-import systems
+from pipeline import patcher
+from pipeline import pobre
+from studio import systems
 
 SD = Path("/Volumes/R36HD")
 WORK = STUDIO / "work_ptbr"
