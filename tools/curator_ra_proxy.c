@@ -1077,24 +1077,6 @@ static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t 
 static bool proxy_env_cb(unsigned cmd, void *data) {
     if (cmd == RETRO_ENVIRONMENT_SET_PIXEL_FORMAT && data) {
         g_px.pixel_format = *(const int *)data;
-    } else if (cmd == RETRO_ENVIRONMENT_GET_VARIABLE && data) {
-        struct retro_variable *var = (struct retro_variable *)data;
-        bool ok = g_px.fe_env ? g_px.fe_env(cmd, data) : false;
-        /* picoarch only applies built-in SNES auto-frameskip when the core filename matches snes9x2005/2002.
-         * Supply matching MIPS32 auto-frameskip defaults when running through curator_ra_proxy_libretro.so! */
-        if (var->key && (!ok || !var->value || strcmp(var->value, "disabled") == 0)) {
-            if (strcmp(var->key, "snes9x_2005_frameskip") == 0 ||
-                strcmp(var->key, "snes9x2002_frameskip") == 0) {
-                var->value = "auto";
-                return true;
-            }
-            if (strcmp(var->key, "snes9x_2005_frameskip_interval") == 0 ||
-                strcmp(var->key, "snes9x2002_frameskip_interval") == 0) {
-                var->value = "1";
-                return true;
-            }
-        }
-        return ok;
     } else if (cmd == RETRO_ENVIRONMENT_SET_MEMORY_MAPS && data) {
         const struct retro_memory_map *mm = (const struct retro_memory_map *)data;
         free(g_px.mmap_descs);
@@ -1174,7 +1156,7 @@ static int proxy_open_real_core(void) {
     g_px.get_mem_data      = (f_mem_data)dlsym(g_px.dl, "retro_get_memory_data");
     g_px.get_mem_size      = (f_mem_size)dlsym(g_px.dl, "retro_get_memory_size");
 
-    if (g_px.set_env)  g_px.set_env(proxy_env_cb);
+    if (g_px.fe_env && g_px.set_env) g_px.set_env(proxy_env_cb);
     if (g_px.set_vid)  g_px.set_vid(proxy_vid_cb);
     if (g_px.set_aud)  g_px.set_aud(proxy_aud_cb);
     if (g_px.set_audb) g_px.set_audb(proxy_audb_cb);
@@ -1236,6 +1218,7 @@ void retro_get_system_av_info(struct retro_system_av_info *info) {
 void retro_set_environment(retro_environment_t cb) {
     g_px.fe_env = cb;
     proxy_open_real_core();
+    if (g_px.set_env) g_px.set_env(proxy_env_cb);
 }
 void retro_set_video_refresh(retro_video_refresh_t cb) { g_px.fe_vid = cb; }
 void retro_set_audio_sample(retro_audio_sample_t cb) { g_px.fe_aud = cb; }
