@@ -35,6 +35,61 @@ from usb_bridge import BRIDGE as USB_BRIDGE
 APP_DIR = Path(__file__).resolve().parent
 STATIC_DIR = APP_DIR / "static"
 BACKUP_ROOT = APP_DIR / "backups"
+ALLOWED_COVER_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".bmp"}
+
+
+def default_local_backup_root() -> Path:
+    env_root = os.environ.get("CURATOR_SD_ROOT") or os.environ.get("CURATOR_BACKUP_ROOT")
+    if env_root:
+        return Path(env_root).expanduser()
+    return APP_DIR.parent / "r36s-gb350-backup" / "clean-games"
+
+
+def allowed_media_roots() -> list[Path]:
+    roots: list[Path] = []
+    vol = Path("/Volumes")
+    if vol.is_dir():
+        roots.append(vol.resolve())
+    for raw in (
+        os.environ.get("CURATOR_SD_ROOT"),
+        os.environ.get("CURATOR_BACKUP_ROOT"),
+        str(default_local_backup_root()),
+    ):
+        if raw:
+            p = Path(raw).expanduser()
+            if p.is_dir():
+                rp = p.resolve()
+                if rp not in roots:
+                    roots.append(rp)
+    return roots
+
+
+def is_within_allowed_roots(target: Path, *, require_volume_subpath: bool = True) -> bool:
+    try:
+        resolved = target.expanduser().resolve(strict=False)
+    except Exception:
+        return False
+    vol_root = Path("/Volumes").resolve() if Path("/Volumes").is_dir() else None
+    for root in allowed_media_roots():
+        if resolved.is_relative_to(root):
+            if require_volume_subpath and vol_root is not None and root == vol_root:
+                # Must be inside a mounted volume (e.g. /Volumes/R36HD/...), not /Volumes itself
+                if resolved == vol_root:
+                    continue
+            return True
+    return False
+
+
+def safe_json_for_script(value: Any) -> str:
+    """Serialize JSON safe for embedding inside an HTML <script> block (prevents </script> XSS)."""
+    return (
+        json.dumps(value)
+        .replace("<", "\\u003c")
+        .replace(">", "\\u003e")
+        .replace("&", "\\u0026")
+        .replace("\u2028", "\\u2028")
+        .replace("\u2029", "\\u2029")
+    )
 
 # In-memory state
 STATE_LOCK = threading.Lock()
@@ -59,13 +114,13 @@ def detect_sd_roots() -> list[dict[str, Any]]:
                     "label": f"{v.name} (TreeFrogUI SD)" if is_tf else v.name,
                     "is_treefrog": is_tf,
                 })
-    # Also include local backup if present
-    local_bk = Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games")
+    # Also include local backup if present (env override or sibling workspace directory)
+    local_bk = default_local_backup_root()
     if local_bk.is_dir():
         candidates.append({
             "path": str(local_bk),
-            "label": "Local Mac Backup (clean-games)",
-            "is_treefrog": False,
+            "label": f"Local Backup ({local_bk.name})",
+            "is_treefrog": (local_bk / "frogui").is_dir() or (local_bk / "cubegm").is_dir(),
         })
     return candidates
 
@@ -231,16 +286,43 @@ class StudioHandler(BaseHTTPRequestHandler):
     def log_message(self, fmt: str, *args: Any) -> None:
         pass  # Keep console clean
 
+    def _allowed_hosts(self) -> set[str]:
+        port = self.server.server_address[1]
+        return {f"127.0.0.1:{port}", f"localhost:{port}", f"[::1]:{port}"}
+
+    def _allowed_origins(self) -> set[str]:
+        port = self.server.server_address[1]
+        return {f"http://127.0.0.1:{port}", f"http://localhost:{port}", f"http://[::1]:{port}"}
+
+    def _check_same_origin(self, *, require_json_ct: bool = False) -> tuple[bool, int, str]:
+        host = (self.headers.get("Host") or "").strip().lower()
+        if host and host not in self._allowed_hosts():
+            return False, HTTPStatus.FORBIDDEN, "Forbidden Host"
+        origin = (self.headers.get("Origin") or "").strip().lower()
+        if origin and origin not in self._allowed_origins():
+            return False, HTTPStatus.FORBIDDEN, "Cross-origin request blocked"
+        fetch_site = (self.headers.get("Sec-Fetch-Site") or "").strip().lower()
+        if fetch_site and fetch_site not in ("same-origin", "none"):
+            return False, HTTPStatus.FORBIDDEN, "Cross-site request blocked"
+        if require_json_ct:
+            ct = (self.headers.get("Content-Type") or "").split(";", 1)[0].strip().lower()
+            if ct != "application/json":
+                return False, HTTPStatus.FORBIDDEN, "Content-Type must be application/json"
+        return True, HTTPStatus.OK, ""
+
     def _send_json(self, data: Any, status: int = 200) -> None:
         raw = json.dumps(data).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("Content-Length", str(len(raw)))
         self.end_headers()
         self.wfile.write(raw)
 
     def _read_json(self) -> dict[str, Any]:
         n = int(self.headers.get("Content-Length", "0"))
+        if n < 0 or n > 64 * 1024 * 1024:
+            raise ValueError("Request body too large")
         body = self.rfile.read(n) if n > 0 else b"{}"
         return json.loads(body.decode("utf-8"))
 
@@ -249,8 +331,9 @@ class StudioHandler(BaseHTTPRequestHandler):
         qs = urllib.parse.parse_qs(parsed.query)
         if parsed.path.startswith("/ejs-data/"):
             rel = parsed.path[len("/ejs-data/"):].lstrip("/")
-            p = STATIC_DIR / "ejs-data" / rel
-            if ".." not in rel and p.is_file():
+            ejs_root = (STATIC_DIR / "ejs-data").resolve()
+            p = (ejs_root / rel).resolve()
+            if p.is_relative_to(ejs_root) and p.is_file():
                 self.send_response(200)
                 self.send_header("Content-Length", str(p.stat().st_size))
                 self.end_headers()
@@ -258,14 +341,17 @@ class StudioHandler(BaseHTTPRequestHandler):
             self.send_error(HTTPStatus.NOT_FOUND)
             return
         if parsed.path == "/api/rom":
-            rom_p = Path(qs.get("path", [""])[0])
-            allowed = str(rom_p).startswith("/Volumes/") or str(rom_p).startswith("/Users/alex/.gemini/antigravity/scratch/")
-            if allowed and rom_p.is_file():
-                self.send_response(200)
-                self.send_header("Content-Type", "application/octet-stream")
-                self.send_header("Content-Length", str(rom_p.stat().st_size))
-                self.end_headers()
-                return
+            raw_path = qs.get("path", [""])[0]
+            if raw_path:
+                rom_p = Path(raw_path).expanduser().resolve(strict=False)
+                if is_within_allowed_roots(rom_p) and rom_p.is_file():
+                    self.send_response(200)
+                    self.send_header("Content-Type", "application/octet-stream")
+                    self.send_header("Content-Length", str(rom_p.stat().st_size))
+                    self.end_headers()
+                    return
+            self.send_error(HTTPStatus.NOT_FOUND)
+            return
         self.send_response(200)
         self.end_headers()
 
@@ -283,12 +369,17 @@ class StudioHandler(BaseHTTPRequestHandler):
             return
 
         if parsed.path == "/ws/frogui":
+            ok, st, msg = self._check_same_origin(require_json_ct=False)
+            if not ok:
+                self.send_error(st, msg)
+                return
             ws_key = self.headers.get("Sec-WebSocket-Key")
             if not ws_key:
                 self.send_error(HTTPStatus.BAD_REQUEST, "Missing WebSocket key")
                 return
             sd_root = qs.get("root", ["/Volumes/R36HD"])[0]
-            if not Path(sd_root).is_dir():
+            sd_p = Path(sd_root).expanduser().resolve(strict=False)
+            if not is_within_allowed_roots(sd_p) or not sd_p.is_dir():
                 self.send_error(HTTPStatus.NOT_FOUND, "SD root not found")
                 return
             accept = ws_accept_key(ws_key)
@@ -299,11 +390,15 @@ class StudioHandler(BaseHTTPRequestHandler):
                 f"Sec-WebSocket-Accept: {accept}\r\n\r\n"
             )
             self.connection.sendall(resp.encode("ascii"))
-            run_ws_frogui_loop(self.connection, sd_root)
+            run_ws_frogui_loop(self.connection, str(sd_p))
             self.close_connection = True
             return
 
         if parsed.path == "/ws/emu":
+            ok, st, msg = self._check_same_origin(require_json_ct=False)
+            if not ok:
+                self.send_error(st, msg)
+                return
             ws_key = self.headers.get("Sec-WebSocket-Key")
             if not ws_key:
                 self.send_error(HTTPStatus.BAD_REQUEST, "Missing WebSocket key")
@@ -327,6 +422,10 @@ class StudioHandler(BaseHTTPRequestHandler):
             return
 
         if parsed.path == "/ws/ra":
+            ok, st, msg = self._check_same_origin(require_json_ct=False)
+            if not ok:
+                self.send_error(st, msg)
+                return
             ws_key = self.headers.get("Sec-WebSocket-Key")
             if not ws_key:
                 self.send_error(HTTPStatus.BAD_REQUEST, "Missing WebSocket key")
@@ -511,30 +610,43 @@ class StudioHandler(BaseHTTPRequestHandler):
             return self._send_json({"ports": items})
 
         if parsed.path == "/api/rom":
-            rom_p = Path(qs.get("path", [""])[0])
-            allowed = str(rom_p).startswith("/Volumes/") or str(rom_p).startswith("/Users/alex/.gemini/antigravity/scratch/")
-            if not allowed or not rom_p.is_file():
+            raw_path = qs.get("path", [""])[0]
+            if not raw_path:
                 self.send_error(HTTPStatus.NOT_FOUND)
+                return
+            rom_p = Path(raw_path).expanduser().resolve(strict=False)
+            if not is_within_allowed_roots(rom_p) or not rom_p.is_file():
+                self.send_error(HTTPStatus.FORBIDDEN if not is_within_allowed_roots(rom_p) else HTTPStatus.NOT_FOUND)
                 return
             data = rom_p.read_bytes()
             self.send_response(200)
             self.send_header("Content-Type", "application/octet-stream")
-            self.send_header("Content-Disposition", f'inline; filename="{rom_p.name}"')
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("Content-Disposition", f'inline; filename="{rom_p.name.replace(chr(34), "")}"')
             self.send_header("Content-Length", str(len(data)))
             self.end_headers()
             self.wfile.write(data)
             return
 
         if parsed.path == "/api/bios":
-            root = qs.get("root", [""])[0]
+            raw_root = qs.get("root", [""])[0]
             name = os.path.basename(qs.get("name", [""])[0])
-            p = Path(root) / "cubegm" / "bios" / name
-            if not p.is_file():
+            if not raw_root or not name or name in (".", ".."):
+                self.send_error(HTTPStatus.NOT_FOUND)
+                return
+            root_p = Path(raw_root).expanduser().resolve(strict=False)
+            if not is_within_allowed_roots(root_p):
+                self.send_error(HTTPStatus.FORBIDDEN)
+                return
+            bios_dir = (root_p / "cubegm" / "bios").resolve(strict=False)
+            p = (bios_dir / name).resolve(strict=False)
+            if not p.is_relative_to(bios_dir) or not p.is_file():
                 self.send_error(HTTPStatus.NOT_FOUND)
                 return
             data = p.read_bytes()
             self.send_response(200)
             self.send_header("Content-Type", "application/octet-stream")
+            self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Content-Length", str(len(data)))
             self.end_headers()
             self.wfile.write(data)
@@ -542,10 +654,11 @@ class StudioHandler(BaseHTTPRequestHandler):
 
         if parsed.path.startswith("/ejs-data/"):
             rel = parsed.path[len("/ejs-data/"):].lstrip("/")
-            if ".." in rel or rel.startswith("/"):
+            ejs_root = (STATIC_DIR / "ejs-data").resolve()
+            p = (ejs_root / rel).resolve(strict=False)
+            if not p.is_relative_to(ejs_root):
                 self.send_error(HTTPStatus.FORBIDDEN)
                 return
-            p = STATIC_DIR / "ejs-data" / rel
             if not p.is_file():
                 self.send_error(HTTPStatus.NOT_FOUND)
                 return
@@ -560,6 +673,7 @@ class StudioHandler(BaseHTTPRequestHandler):
             raw = p.read_bytes()
             self.send_response(200)
             self.send_header("Content-Type", ctype)
+            self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Content-Length", str(len(raw)))
             self.send_header("Cache-Control", "public, max-age=86400")
             self.end_headers()
@@ -571,17 +685,24 @@ class StudioHandler(BaseHTTPRequestHandler):
             rom_url = qs.get("rom", [""])[0]
             bios_url = qs.get("bios", [""])[0]
             title = qs.get("title", ["ROM"])[0]
+            if rom_url and not rom_url.startswith("/"):
+                rom_url = ""
+            if bios_url and not bios_url.startswith("/"):
+                bios_url = ""
             ra_js = ""
-            ra_cfg_p = Path(__file__).resolve().parent / "cache" / "ra_config.json"
+            ra_cfg_p = APP_DIR / "cache" / "ra_config.json"
             if ra_cfg_p.exists():
                 try:
                     rc = json.loads(ra_cfg_p.read_text("utf-8"))
-                    if rc.get("user") and (rc.get("token") or rc.get("password")):
+                    if rc.get("user") and rc.get("token"):
+                        ra_opts = {
+                            "cheevos_enable": "true",
+                            "cheevos_username": rc["user"],
+                            "cheevos_token": rc["token"],
+                        }
                         ra_js = (
-                            f'window.EJS_defaultOptions = Object.assign(window.EJS_defaultOptions || {{}}, '
-                            f'{{"cheevos_enable": "true", "cheevos_username": {json.dumps(rc["user"])}, '
-                            f'"cheevos_token": {json.dumps(rc.get("token", ""))}, '
-                            f'"cheevos_password": {json.dumps(rc.get("password", ""))}}});\n'
+                            "window.EJS_defaultOptions = Object.assign(window.EJS_defaultOptions || {}, "
+                            f"{safe_json_for_script(ra_opts)});\n"
                         )
                 except Exception:
                     pass
@@ -593,10 +714,10 @@ html,body,#game{{margin:0;padding:0;width:100%;height:100%;background:#000;overf
 <div id="game"></div>
 <script>
 window.EJS_player = "#game";
-window.EJS_core = {json.dumps(core)};
-window.EJS_gameUrl = {json.dumps(rom_url)};
-window.EJS_gameName = {json.dumps(title)};
-window.EJS_biosUrl = {json.dumps(bios_url)};
+window.EJS_core = {safe_json_for_script(core)};
+window.EJS_gameUrl = {safe_json_for_script(rom_url)};
+window.EJS_gameName = {safe_json_for_script(title)};
+window.EJS_biosUrl = {safe_json_for_script(bios_url)};
 window.EJS_pathtodata = "/ejs-data/";
 window.EJS_startOnLoaded = true;
 window.EJS_color = "#8b5cf6";
@@ -623,10 +744,11 @@ window.EJS_defaultControls = {{
 }};
 window.addEventListener("keydown", function(e) {{
   if (e.key === "Escape") {{
-    window.parent.postMessage({{ type: "exit-rom" }}, "*");
+    window.parent.postMessage({{ type: "exit-rom" }}, window.location.origin);
   }}
 }});
 window.addEventListener("message", function(ev) {{
+  if (ev.origin !== window.location.origin) return;
   if (!ev.data || ev.data.type !== "synth-key") return;
   const evt = new KeyboardEvent(ev.data.down ? "keydown" : "keyup", {{
     key: ev.data.key, code: ev.data.code, keyCode: ev.data.keyCode, which: ev.data.keyCode, bubbles: true
@@ -640,6 +762,8 @@ window.addEventListener("message", function(ev) {{
             raw = frame_html.encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("X-Frame-Options", "SAMEORIGIN")
             self.send_header("Content-Length", str(len(raw)))
             self.end_headers()
             self.wfile.write(raw)
@@ -647,18 +771,28 @@ window.addEventListener("message", function(ev) {{
 
         if parsed.path == "/api/cover":
             cov_path = qs.get("path", [""])[0]
-            p = Path(cov_path)
-            if p.is_file() and (p.parent.name == ".res" or p.name == "boxart.png"):
+            if not cov_path:
+                self.send_error(HTTPStatus.NOT_FOUND)
+                return
+            p = Path(cov_path).expanduser().resolve(strict=False)
+            in_allowed = is_within_allowed_roots(p) or p.is_relative_to((APP_DIR / "covers").resolve(strict=False))
+            if (
+                in_allowed
+                and p.is_file()
+                and p.suffix.lower() in ALLOWED_COVER_EXTS
+                and (p.parent.name == ".res" or p.name == "boxart.png" or p.is_relative_to((APP_DIR / "covers").resolve(strict=False)))
+            ):
                 raw = p.read_bytes()
                 ctype = mimetypes.guess_type(str(p))[0] or "image/png"
                 self.send_response(200)
                 self.send_header("Content-Type", ctype)
+                self.send_header("X-Content-Type-Options", "nosniff")
                 self.send_header("Cache-Control", "max-age=60")
                 self.send_header("Content-Length", str(len(raw)))
                 self.end_headers()
                 self.wfile.write(raw)
                 return
-            self.send_error(HTTPStatus.NOT_FOUND)
+            self.send_error(HTTPStatus.FORBIDDEN if not in_allowed else HTTPStatus.NOT_FOUND)
             return
 
         if parsed.path == "/api/scrape/status":
@@ -746,6 +880,9 @@ window.addEventListener("message", function(ev) {{
         self.send_error(HTTPStatus.NOT_FOUND)
 
     def do_POST(self) -> None:
+        ok, st, msg = self._check_same_origin(require_json_ct=True)
+        if not ok:
+            return self._send_json({"error": msg}, int(st))
         parsed = urllib.parse.urlparse(self.path)
         try:
             body = self._read_json()
@@ -798,7 +935,7 @@ window.addEventListener("message", function(ev) {{
             return self._send_json(ra_service.logout_account(sd_r))
 
         if parsed.path == "/api/ra/prepare":
-            sd_r = str(body.get("root") or "/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games")
+            sd_r = str(body.get("root") or default_local_backup_root())
             max_g = max(1, min(100, int(body.get("max_games") or 20)))
             ra_ids = body.get("ra_game_ids") or None
             res = ra_service.prepare_offline_cache(sd_r, ra_game_ids=ra_ids, max_games=max_g)
@@ -939,11 +1076,13 @@ window.addEventListener("message", function(ev) {{
                 return self._send_json({"error": str(exc)}, 400)
 
         if parsed.path == "/api/eject":
-            root = body.get("root", "")
-            if not root.startswith("/Volumes/"):
-                return self._send_json({"error": "Only /Volumes/* can be ejected"}, 400)
+            root = str(body.get("root", ""))
+            vol_root = Path("/Volumes").resolve() if Path("/Volumes").is_dir() else Path("/Volumes")
+            p = Path(root).expanduser().resolve(strict=False)
+            if not p.is_relative_to(vol_root) or p.parent != vol_root:
+                return self._send_json({"error": "Only direct /Volumes/<disk> mounts can be ejected"}, 400)
             subprocess.run(["sync"])
-            res = subprocess.run(["diskutil", "eject", root], capture_output=True, text=True)
+            res = subprocess.run(["diskutil", "eject", str(p)], capture_output=True, text=True)
             return self._send_json({"ok": res.returncode == 0, "output": (res.stdout + res.stderr).strip()})
 
         self.send_error(HTTPStatus.NOT_FOUND)

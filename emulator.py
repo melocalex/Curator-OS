@@ -7,6 +7,7 @@ import hashlib
 import json
 import os
 import re
+import socket
 import struct
 import threading
 import time
@@ -355,9 +356,28 @@ def run_ws_emulator_loop(sock: Any, session: EmulatorSession) -> None:
         stop.set()
 
 
+_FROGUI_ACTIVE_META_LOCK = threading.Lock()
+_FROGUI_ACTIVE_STOP: threading.Event | None = None
+_FROGUI_ACTIVE_SOCK: Any = None
+
+
 def run_ws_frogui_loop(sock: Any, sd_root: str) -> None:
     """Stream the REAL TreeFrogUI (frogui_real.dylib) at 60 FPS and forward launch requests."""
+    global _FROGUI_ACTIVE_STOP, _FROGUI_ACTIVE_SOCK
     stop = threading.Event()
+    # Preempt any stale/previous tab holding FROGUI_LOCK so reload or a new tab NEVER shows a black screen!
+    with _FROGUI_ACTIVE_META_LOCK:
+        prev_stop = _FROGUI_ACTIVE_STOP
+        prev_sock = _FROGUI_ACTIVE_SOCK
+        _FROGUI_ACTIVE_STOP = stop
+        _FROGUI_ACTIVE_SOCK = sock
+    if prev_stop is not None:
+        prev_stop.set()
+    if prev_sock is not None:
+        try:
+            prev_sock.shutdown(socket.SHUT_RDWR)
+        except Exception:
+            pass
     btn_box = [0]
     reset_flag = [False]
     click_queue: list[tuple[int, int]] = []
@@ -399,6 +419,8 @@ def run_ws_frogui_loop(sock: Any, sd_root: str) -> None:
     threading.Thread(target=_reader, daemon=True).start()
 
     with FROGUI_LOCK:
+        if stop.is_set():
+            return
         session = RealFrogUISession(sd_root)
         target_dt = 1.0 / 60.0
         next_t = time.perf_counter()
