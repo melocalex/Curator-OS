@@ -666,11 +666,6 @@ static __attribute__((unused)) void icon_check(uint16_t *fb, int x, int y, uint1
     }
 }
 
-static void icon_book(uint16_t *fb, int x, int y, uint16_t col) {
-    stroke_rounded(fb, x + 1, y + 2, 6, 10, 1, 1, col);
-    stroke_rounded(fb, x + 6, y + 2, 6, 10, 1, 1, col);
-}
-
 static void icon_search(uint16_t *fb, int x, int y, uint16_t col) {
     stroke_rounded(fb, x + 1, y + 1, 9, 9, 4, 2, col);
     for (int i = 0; i < 4; i++) {

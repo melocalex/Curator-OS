@@ -1525,7 +1525,7 @@ def build_sqlite_and_cdb(
             eg_start, eg_cnt, ex_flags,
         ))
 
-    # CDB2 Binary layout offsets (100% aligned with curator-os/curator_cdb.h!)
+    # Legacy CDB2 binary layout offsets (superseded by CDB3 in curator-os/curator_cdb3.h)
     HEADER_FMT   = "<4s21I"           # 4 + 84 = 88 bytes
     GAME_FMT     = "<IIIIHHIIHHIIIHHI" # 52 bytes
     EDGE_FMT     = "<IIIBBH"          # 16 bytes

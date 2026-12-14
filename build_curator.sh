@@ -28,7 +28,7 @@ build_mac() {
     -I"$FT_INC" \
     -I"$HB_INC" \
     -DPLATFORM_SF3000 -DNDEBUG -D__LIBRETRO__ -DSB_CONFIG_UNITY \
-    -Wno-deprecated-declarations -Wno-unused-function -Wno-unused-variable \
+    -Wunused-function -Wunused-variable -Wno-deprecated-declarations \
     "$CUR/curator_os.c" \
     "$FSRC/font.c" \
     "$FSRC/input.c" \
@@ -79,7 +79,7 @@ build_mips() {
     -I"$FSRC/external/harfbuzz/src"
     -I"$FT_INC"
     -DPLATFORM_SF3000 -DNDEBUG -D__LIBRETRO__
-    -Wno-unused-function -Wno-unused-variable -Wno-deprecated-declarations -Wno-date-time
+    -Wunused-function -Wunused-variable -Wno-deprecated-declarations -Wno-date-time
   )
   zig cc "${MIPS_FLAGS[@]}" -c "$CUR/curator_os.c" -o "$OBJ/curator_os.o"
   zig cc "${MIPS_FLAGS[@]}" -c "$FSRC/font.c" -o "$OBJ/font.o"

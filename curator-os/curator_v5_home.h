@@ -782,23 +782,6 @@ static void build_home_feed(void) {
     g_home_dirty = 0;
 }
 
-/* 2-Screenshot Representative Mosaic for Library Console Cards (authentic gameplay per console!) */
-static void draw_console_cover_mosaic(const CuratorPalette *P, uint8_t plat_idx, int x, int y, int w, int h) {
-    if (plat_idx >= MAX_PLATFORMS) return;
-    int cw = (w - 6) / 2;
-    for (int k = 0; k < 2; k++) {
-        int gi = g_plat_mosaic[plat_idx][k];
-        if (gi < 0) continue;
-        char gp[160];
-        gm_gameplay_path(gi, 0, gp, sizeof(gp));
-        if (gp[0]) {
-            draw_path_art(g_fb, P, gp, RES_VAR_THUMB, x + k * (cw + 6), y, cw, h, 1);
-        } else {
-            draw_game_art(g_fb, P, gi, RES_VAR_THUMB, x + k * (cw + 6), y, cw, h, 1);
-        }
-    }
-}
-
 static int home_row_top_y(int row_idx) {
     int y = 39;
     if (g_force_storage_err || !g_storage_ok) y += 72;

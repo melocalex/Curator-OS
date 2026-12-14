@@ -414,10 +414,6 @@ static int gm_search_score(int gi, const char *folded_q) {
     return 0;
 }
 
-static int gm_matches_query(int gi, const char *folded_q) {
-    return gm_search_score(gi, folded_q) > 0;
-}
-
 /* ---- User Status Persistence (Atomic Write + Legacy ID Migration!) ---- */
 static void db_save_user_status(void) {
     char tmp[512], dst[512];
@@ -1050,24 +1046,6 @@ static int journal_set_note(const char *game_id, const char *note) {
     JournalEntry *e = journal_get(game_id, 1);
     if (!e) return 0;
     model_sanitize_tsv_field(note, e->note, sizeof(e->note));
-    journal_save(SD_ROOT);
-    return 1;
-}
-
-static int journal_set_stars(const char *game_id, int stars) {
-    JournalEntry *e = journal_get(game_id, 1);
-    if (!e) return 0;
-    if (stars < 0) stars = 0;
-    if (stars > 5) stars = 5;
-    e->stars = (uint8_t)stars;
-    journal_save(SD_ROOT);
-    return 1;
-}
-
-static int journal_set_completed(const char *game_id, int completed) {
-    JournalEntry *e = journal_get(game_id, 1);
-    if (!e) return 0;
-    e->completed = (uint8_t)(completed ? 1 : 0);
     journal_save(SD_ROOT);
     return 1;
 }

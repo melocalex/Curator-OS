@@ -955,7 +955,6 @@ static void render_details(const CuratorPalette *P) {
                     lbl = "RetroAchievements (Casual)";
                     if (ra_r && (ra_r->flags & RA_FLAG_VERIFIED_ROM_SET)) {
                         int unl = ra_user_unlocked_count(ra_r->ra_game_id);
-                        const char *rcore = ra_recommended_core_name(ra_r->core_id);
                         if (act_ptbr && !(ra_r->flags & RA_FLAG_PTBR_HASH_SET) && (ra_r->flags & RA_FLAG_ORIG_HASH_SET)) {
                             snprintf(val, sizeof(val), pt ? "PT-BR sem RA · A: Conquistas >" : "PT-BR no RA · A: View list >");
                         } else if (unl >= 0) {

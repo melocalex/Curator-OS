@@ -405,10 +405,6 @@ static void v8_compute_tag_query(void) {
     int     best_ht[V8_ORACLE_MAX_RES];
     for (int k = 0; k < V8_ORACLE_MAX_RES; k++) { best_sc[k] = -1000000; best_gi[k] = -1; best_ht[k] = 0; }
 
-    int dims = (int)g_v8_vec.dims;
-    const int8_t *v_ctx = (g_v8_oracle_gi >= 0 && (uint32_t)g_v8_oracle_gi < g_v8_vec.num_games)
-                        ? (g_v8_vec.vecs + (size_t)g_v8_oracle_gi * (size_t)dims) : NULL;
-
     for (int j = 0; j < n; j++) {
         if (!gm_avail(j) || gm_hidden(j) || v8_is_compilation_game(j)) continue;
         uint32_t tj = g_v8_vec.style_tags[j];

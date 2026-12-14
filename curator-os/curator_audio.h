@@ -106,10 +106,6 @@ static int sound_museum_is_playing(void) {
     return g_sm_synth.playing;
 }
 
-static int sound_museum_active_chip(void) {
-    return g_sm_synth.chip_id;
-}
-
 static void sound_museum_get_bars(int out_bars[4]) {
     for (int i = 0; i < 4; i++) out_bars[i] = g_sm_synth.bars[i];
 }

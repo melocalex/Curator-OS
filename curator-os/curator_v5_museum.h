@@ -398,7 +398,6 @@ static void render_museum(const CuratorPalette *P) {
     }
 
     int body_y = 84;
-    int body_h = C_H - 36 - body_y;
 
     if (g_st.sub_tab == 0) {
         /* MODE 0: LIVING MUSEUM GRAND HALL + ACERVO (100% of ALL library games, virtualized!) */

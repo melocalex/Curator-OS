@@ -1555,14 +1555,6 @@ static int csp_secrets_count(const char *game_id) {
     return (int)cnt;
 }
 
-static int csp_secrets_total_games(void) {
-    return g_csp_secrets.loaded ? (int)g_csp_secrets.game_count : 0;
-}
-
-static int csp_secrets_total_records(void) {
-    return g_csp_secrets.loaded ? (int)g_csp_secrets.rec_count : 0;
-}
-
 /* Call from input handler / pre-render when opening a game's Details or Secrets drawer.
  * No-op when secrets_pack.bin is full-resident; loads active game records on demand if pack > 44 KiB. */
 static int csp_secrets_prepare(const char *game_id) {
@@ -1706,13 +1698,6 @@ static const char *csp_journey_str(uint32_t off) {
 }
 
 /* Hardware Profiles accessors (O(1), zero disk I/O in render!) */
-static int csp_hardware_count(void) {
-    return g_csp_hardware.loaded ? (int)g_csp_hardware.profile_count : 0;
-}
-static const CspHardwareProfile *csp_hardware_by_idx(int hi) {
-    if (!g_csp_hardware.loaded || hi < 0 || (uint32_t)hi >= g_csp_hardware.profile_count) return NULL;
-    return &g_csp_hardware.profiles[hi];
-}
 static const char *csp_hardware_str(uint32_t off) {
     if (!g_csp_hardware.loaded || !g_csp_hardware.str_pool || off >= g_csp_hardware.str_len) return "";
     return g_csp_hardware.str_pool + off;
