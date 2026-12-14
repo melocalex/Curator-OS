@@ -855,7 +855,7 @@ static void px_ra_event(const rc_client_event_t *ev, rc_client_t *client) {
             return;
         }
         char hdr[48];
-        snprintf(hdr, sizeof(hdr), g_px.lang_pt ? "CONQUISTA +%u PTS (CASUAL)" : "ACHIEVEMENT +%u PTS (CASUAL)",
+        snprintf(hdr, sizeof(hdr), g_px.lang_pt ? "CONQUISTA +%u PTS" : "TROPHY +%u PTS",
                  (unsigned)ev->achievement->points);
         toast_push(hdr, ev->achievement->title ? ev->achievement->title : "Unlocked!", 240, 1);
         journal_record_unlock(ev->achievement->id);
@@ -882,8 +882,8 @@ static void px_ra_load_cb(int res, const char *err, rc_client_t *c, void *u) {
         rc_client_get_user_game_summary(c, &sum);
         if (sum.num_promoted_achievements > 0) {
             char hdr[48], sub[64];
-            snprintf(hdr, sizeof(hdr), "RETROACHIEVEMENTS (CASUAL)");
-            snprintf(sub, sizeof(sub), g_px.lang_pt ? "%u conquistas ativas (offline)" : "%u achievements active (offline)",
+            snprintf(hdr, sizeof(hdr), "RETROACHIEVEMENTS");
+            snprintf(sub, sizeof(sub), g_px.lang_pt ? "%u conquistas ativas" : "%u achievements active",
                      (unsigned)sum.num_promoted_achievements);
             toast_push(hdr, sub, 150, 0);
         }
@@ -1044,7 +1044,7 @@ static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t 
     if (bw > max_bw) bw = max_bw;
     if (bw < 132) bw = (int)w - 4;
 
-    /* For Copiloto bubbles, place icon in the header row so body text spans full card width (zero "..." on GB!) */
+    /* Place icon in header row for Copiloto (up to 5 body lines) and also wrap long RA titles (up to 2 lines) */
     int body_x_rel = is_couch ? 6 : 21;
     int max_chars = (bw - body_x_rel - 4) / 6;
     char lines[5][80];
@@ -1053,9 +1053,12 @@ static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t 
         int max_l = (h >= 140) ? 5 : 4;
         nlines = ov_wrap_lines(cur.title, max_chars, max_l, lines);
         if (nlines < 1) nlines = 1;
+    } else {
+        nlines = ov_wrap_lines(cur.title, max_chars, 2, lines);
+        if (nlines < 1) nlines = 1;
     }
 
-    int bh = is_couch ? (16 + nlines * 9 + 3) : 24;
+    int bh = is_couch ? (16 + nlines * 9 + 3) : (14 + nlines * 9 + 3);
     int bx = ((int)w - bw) / 2;
     int by = is_couch ? ((int)h - bh - 3) : 4;
 
@@ -1102,7 +1105,9 @@ static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t 
             if (lines[li][0]) ov_draw_text(buf, w, h, pitch, fmt, body_x, by + 15 + li * 9, max_x, lines[li], txt_c);
         }
     } else {
-        ov_draw_text(buf, w, h, pitch, fmt, body_x, by + 13, max_x, cur.title, txt_c);
+        for (int li = 0; li < nlines; li++) {
+            if (lines[li][0]) ov_draw_text(buf, w, h, pitch, fmt, body_x, by + 13 + li * 9, max_x, lines[li], txt_c);
+        }
     }
 }
 
