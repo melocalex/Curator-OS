@@ -310,12 +310,22 @@ static size_t build_response(const CosReq *req, const uint8_t *payload, size_t p
                 __sync_synchronize();
                 resp->a = g_fb_shm->seq;
             } else {
+                static uint32_t fb0_seq = 1;
+                static uint64_t last_fb0_ms = 0;
+                uint64_t now_ms = curator_mono_ms();
+                if ((req->flags & 1u) && req->a == fb0_seq && last_fb0_ms != 0 && (now_ms - last_fb0_ms) < 125ull) {
+                    resp->status = STAT_UNCHANGED;
+                    resp->a = fb0_seq;
+                    resp->b = FMT_RLE565;
+                    resp->len = 0;
+                    break;
+                }
                 if (capture_fb0(g_snap) != 0) {
                     resp->status = STAT_ERR;
                     resp->len = 0;
                     break;
                 }
-                static uint32_t fb0_seq = 1;
+                last_fb0_ms = now_ms;
                 resp->a = ++fb0_seq;
             }
             size_t rle_sz = encode_rle565(g_snap, CURATOR_FB_PIXELS, out, CURATOR_FB_PIXELS * 2u);

@@ -1146,6 +1146,37 @@ static int handle_sound_museum_input(void) {
     return 1;
 }
 
+static void render_sound_museum_bars_only(const CuratorPalette *P) {
+    if (!g_sound_museum_open) return;
+    const SoundChipProfile *cp = &g_sm_chips[g_sm_chip_sel % 7];
+    uint16_t pacc = platform_accent_color(cp->plat_id, P->is_dark);
+    int mw = 612, mh = 440, mx = (C_W - mw) / 2, my = (C_H - mh) / 2;
+    int lx = mx + 14, lw = 204, ly = my + 60;
+    int rx = lx + lw + 14, rw = mx + mw - 16 - rx;
+    int vx = rx, vy = ly + 42, vw = rw, vh = 78;
+    int playing = sound_museum_is_playing();
+    int bars[4] = { 0, 0, 0, 0 };
+    if (playing) {
+        if (g_prefs.reduce_motion) {
+            bars[0] = 74; bars[1] = 52; bars[2] = 66; bars[3] = 38;
+        } else {
+            sound_museum_get_bars(bars);
+        }
+    }
+    int bw = (vw - 24 - 18) / 4;
+    int max_bh = vh - 26;
+    for (int c = 0; c < 4; c++) {
+        int bx = vx + 12 + c * (bw + 6);
+        int bh = (bars[c] * max_bh) / 100;
+        if (playing && bh < 6) bh = 6;
+        fill_rounded(g_fb, bx, vy + 8, bw, max_bh, 4, P->surface, 255);
+        if (bh > 0) {
+            uint16_t bcol = (c == 0) ? pacc : (c == 1) ? P->accent : (c == 2) ? P->positive : P->warning;
+            fill_rounded(g_fb, bx, vy + 8 + (max_bh - bh), bw, bh, 4, bcol, 255);
+        }
+    }
+}
+
 static void render_sound_museum(const CuratorPalette *P) {
     if (!g_sound_museum_open) return;
     int pt = (g_prefs.language == LANG_PT);
