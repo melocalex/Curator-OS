@@ -28,7 +28,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-BASE = Path("/Users/alex/.gemini/antigravity/scratch/r36hd-studio")
+BASE = Path(__file__).resolve().parent
 DATA = BASE / "curator-data"
 GAL_DIR = BASE / "gallery"
 SD_GAL_DIR = Path("/Volumes/R36HD/frogui/curator/gallery")

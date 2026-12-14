@@ -28,9 +28,9 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from emulator import RealFrogUISession
 
-OUT_DIR = Path("/Users/alex/.gemini/antigravity/brain/51bd6acd-f107-4607-8226-a4f51c77732a/v8_llm_qa")
+OUT_DIR = Path(__file__).resolve().parent.parent / "cache" / "v8_llm_qa"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
-CLEAN_SD = Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games")
+CLEAN_SD = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games")))
 
 BTN_B, BTN_Y, BTN_SELECT, BTN_START = 0, 1, 2, 3
 BTN_UP, BTN_DOWN, BTN_LEFT, BTN_RIGHT = 4, 5, 6, 7

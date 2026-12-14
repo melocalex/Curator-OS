@@ -24,6 +24,7 @@ Tests in native 640x480 RGB565 against the freshly built `frogui_real.dylib` & v
 """
 from __future__ import annotations
 
+import os
 import ctypes
 import json
 import sys
@@ -42,7 +43,7 @@ SCR_VOICES        = 10
 SCR_ENTITIES      = 11
 SCR_ENTITY_DETAIL = 12
 
-OUT_DIR = Path("/Users/alex/.gemini/antigravity/brain/51bd6acd-f107-4607-8226-a4f51c77732a/v6_vertical_slice_shots")
+OUT_DIR = Path(__file__).resolve().parent.parent / "cache" / "v6_vertical_slice_shots"
 
 VERTICAL_SLICE = [
     ("SMS_monica_no_castelo_do_dragao", "Mônica no Castelo do Dragão", True, False),
@@ -71,7 +72,7 @@ def step_frames(sess: RealFrogUISession, n: int = 12, btn: int | None = None) ->
 
 def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    sd = "/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games"
+    sd = str(Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))))
     sess = RealFrogUISession(sd_root=sd)
     lib = sess.lib
 

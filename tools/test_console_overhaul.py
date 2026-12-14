@@ -395,8 +395,8 @@ class OverhaulHarness:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sd", default="/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games")
-    ap.add_argument("--out", default="/Users/alex/.gemini/antigravity/brain/51bd6acd-f107-4607-8226-a4f51c77732a/overhaul_regression")
+    ap.add_argument("--sd", default=str(Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games")))))
+    ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent / "cache" / "overhaul_regression"))
     args = ap.parse_args()
     return OverhaulHarness(args.sd, Path(args.out)).run_all()
 

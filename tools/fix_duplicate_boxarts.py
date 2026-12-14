@@ -10,6 +10,7 @@ both `card/` (160x150) and `thumb/` (48x48) `.r565` via `build/bake_r565` into B
 """
 from __future__ import annotations
 
+import os
 import csv
 import hashlib
 import json
@@ -31,7 +32,7 @@ DATA = REPO / "curator-data"
 CACHE_DIR = REPO / "cache" / "boxart_fix"
 INDEX_PATH = CACHE_DIR / "libretro_boxarts_index.json"
 SD_MIRRORS = [
-    Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/frogui/curator/r565"),
+    Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "frogui/curator/r565",
     Path("/tmp/r36hd_sd/frogui/curator/r565"),
 ]
 

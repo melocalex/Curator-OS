@@ -156,7 +156,7 @@
 ### Physical R36HD Hardware Status
 
 - **Live R36HD Latency / CPU:** `NOT_MEASURED_NO_DEVICE_SHELL` (SD card in USB reader only; cannot execute MIPS32r2 binaries on Mac).
-- **MIPS32r2 Harness Ready:** `/Users/alex/.gemini/antigravity/scratch/r36hd-studio/cache/couch_llm_benchmark/bench_couch_blind_mips` (compiled with `zig cc -target mipsel-linux-gnueabihf.2.17 -mcpu=mips32r2 -mnan=legacy -mfp32 -O2`).
+- **MIPS32r2 Harness Ready:** `cache/couch_llm_benchmark/bench_couch_blind_mips` (compiled with `zig cc -target mipsel-linux-gnueabihf.2.17 -mcpu=mips32r2 -mnan=legacy -mfp32 -O2`).
 
 ---
 

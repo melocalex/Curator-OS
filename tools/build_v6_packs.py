@@ -44,7 +44,7 @@ from curator_store_v3 import norm_ascii, run_r565_baker
 REPO = Path(__file__).resolve().parents[1]
 DATA = REPO / "curator-data"
 SD_CURATOR = Path("/tmp/r36hd_sd/frogui/curator")
-SD_CLEAN_CURATOR = Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/frogui/curator")
+SD_CLEAN_CURATOR = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "frogui/curator"
 PROD_DIR = REPO / "cache" / "dossier_pipeline_prod"
 DOSSIERS_DIR = PROD_DIR / "dossiers_v1"
 PROD_DB = PROD_DIR / "dossier_pipeline.sqlite3"

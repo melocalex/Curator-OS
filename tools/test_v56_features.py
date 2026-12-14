@@ -53,8 +53,8 @@ SCR_SEARCH        = 7
 SCR_SETTINGS      = 8
 SCR_SERIES_DETAIL = 9
 
-DEFAULT_SD  = "/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games"
-DEFAULT_OUT = "/Users/alex/.gemini/antigravity/scratch/teamwork/1e005920-800e-47f1-a778-9e8c2caec5f3/.agents/teamwork/orch_1/v56_shots"
+DEFAULT_SD  = str(Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))))
+DEFAULT_OUT = str(Path(__file__).resolve().parent.parent / "cache" / "v56_shots")
 
 
 def save_png(fb: bytes, w: int, h: int, path: Path) -> None:

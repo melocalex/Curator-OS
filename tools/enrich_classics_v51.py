@@ -13,7 +13,7 @@ Curator OS v5.1 — Catalog Quality Cleanup, Missing Iconic Covers & 192-Classic
 import concurrent.futures, csv, json, os, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
-REPO = Path("/Users/alex/.gemini/antigravity/scratch/r36hd-studio")
+REPO = Path(__file__).resolve().parent.parent
 SD = Path("/Volumes/R36HD")
 CATALOG_SD = SD / "frogui" / "curator" / "catalog.tsv"
 CATALOG_REPO = REPO / "curator-data" / "catalog.tsv"

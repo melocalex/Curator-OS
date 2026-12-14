@@ -23,6 +23,7 @@ Binary Format ("CVEC" v3, ~807 KiB, mmap-backed 0 KiB heap on R36HD):
 """
 from __future__ import annotations
 
+import os
 import csv
 import json
 import math
@@ -40,7 +41,7 @@ sys.path.insert(0, str(REPO))
 from curator_store_v3 import norm_ascii
 
 DATA = REPO / "curator-data"
-CLEAN_SD = Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/frogui/curator")
+CLEAN_SD = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "frogui/curator"
 DIMS = 128
 FUNC_DIMS = 96
 GRAPH_DIMS = 32  # 96 + 32 = 128

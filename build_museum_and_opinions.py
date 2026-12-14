@@ -10,7 +10,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-BASE = Path("/Users/alex/.gemini/antigravity/scratch/r36hd-studio")
+BASE = Path(__file__).resolve().parent
 DATA = BASE / "curator-data"
 
 

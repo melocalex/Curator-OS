@@ -51,7 +51,7 @@ import zlib
 from pathlib import Path
 from typing import Any
 
-REPO = Path("/Users/alex/.gemini/antigravity/scratch/r36hd-studio")
+REPO = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO / "curator-data"
 CATALOG_TSV = DATA_DIR / "catalog.tsv"
 ORIG_MANIFEST = DATA_DIR / "gallery_manifest.json"
@@ -72,41 +72,41 @@ GAL_F_DIR = SD_R565_ROOT / "gal_f"
 
 ROM_SEARCH_ROOTS: dict[str, list[Path]] = {
     "snes": [
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/SFC"),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "SFC",
         Path("/tmp/r36hd_sd/roms/snes"),
     ],
     "sega": [
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/MD"),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "MD",
         Path("/tmp/r36hd_sd/roms/sega"),
     ],
     "gba": [
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/GBA"),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "GBA",
         Path("/tmp/r36hd_sd/roms/gba"),
     ],
     "gb": [
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/GBC"),
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/GB"),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "GBC",
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "GB",
         Path("/tmp/r36hd_sd/roms/gb"),
     ],
     "SMS": [
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/SMS"),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "SMS",
         Path("/tmp/r36hd_sd/roms/SMS"),
     ],
     "gg": [
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/GG"),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "GG",
         Path("/tmp/r36hd_sd/roms/gg"),
     ],
     "nes": [
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/FC"),
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/stock-system/roms"),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "FC",
+        Path(os.environ.get("CURATOR_STOCK_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "stock-system"))) / "roms",
         Path("/tmp/r36hd_sd/roms/nes"),
     ],
     "32x": [
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/32X"),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "32X",
         Path("/tmp/r36hd_sd/roms/32x"),
     ],
     "ngpc": [
-        Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games/NGPC"),
+        Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games"))) / "NGPC",
         Path("/tmp/r36hd_sd/roms/ngpc"),
     ],
 }

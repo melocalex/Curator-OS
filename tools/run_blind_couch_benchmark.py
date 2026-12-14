@@ -50,7 +50,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "build"
 OUT_DIR = ROOT / "cache" / "couch_llm_benchmark"
-ARTIFACT_DIR = Path("/Users/alex/.gemini/antigravity/brain/51bd6acd-f107-4607-8226-a4f51c77732a/couch_llm_benchmark")
+ARTIFACT_DIR = Path(__file__).resolve().parent.parent / "cache" / "couch_llm_benchmark"
 
 SEEDS = [1001, 2003, 3007, 4013, 5021, 6037, 7043, 8059, 9067, 10079]
 TEMP = 0.65

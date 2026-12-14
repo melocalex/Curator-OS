@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ROOT="/Users/alex/.gemini/antigravity/scratch/r36hd-studio"
+ROOT="$(cd "$(dirname "$0")" && pwd)"
 CUR="$ROOT/curator-os"
 FSRC="$ROOT/frogui-src"
 OUT="$ROOT/build"
@@ -98,8 +98,8 @@ build_mips() {
       -c "$FSRC/external/harfbuzz/src/harfbuzz.cc" -o "$OBJ/harfbuzz.o"
   fi
 
-  FT_LIB="/Volumes/R36HD/rootfs/usr/lib/libfreetype.so.6"
-  [ -f "$FT_LIB" ] || FT_LIB="/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/stock-system/rootfs/usr/lib/libfreetype.so.6"
+  FT_LIB="${CURATOR_FT_LIB:-/Volumes/R36HD/rootfs/usr/lib/libfreetype.so.6}"
+  [ -f "$FT_LIB" ] || FT_LIB="$(dirname "$ROOT")/r36s-gb350-backup/stock-system/rootfs/usr/lib/libfreetype.so.6"
 
   zig cc -target mipsel-linux-gnueabihf.2.17 -mcpu=mips32r2 -mnan=legacy -mfp32 \
     -shared -fPIC -Wl,--gc-sections -Wl,-s \

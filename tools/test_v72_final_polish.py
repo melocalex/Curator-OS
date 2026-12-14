@@ -15,6 +15,7 @@ Implements Section 11 (Mandatory Acceptance Tests — Visual, Functional, Perfor
 """
 from __future__ import annotations
 
+import os
 import csv
 import ctypes
 import json
@@ -37,7 +38,7 @@ SCR_ENTITY_DETAIL = 12
 SCR_RADAR = 13
 SCR_FM_SESSION = 15
 
-SD_CLEAN = Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games")
+SD_CLEAN = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games")))
 SHOTS = REPO / "docs" / "screenshots" / "v72_final"
 SHOTS.mkdir(parents=True, exist_ok=True)
 OUT_REPORT = REPO / "cache" / "v72_acceptance_report.json"

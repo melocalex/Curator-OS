@@ -44,7 +44,7 @@ from tools.dossier_pipeline.ra_harvester import (
 )
 
 DATA = REPO / "curator-data"
-SD_ROOT = Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games")
+SD_ROOT = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games")))
 HASH_DB = REPO / "cache" / "ra_rom_hashes.sqlite3"
 HASH_DYLIB = REPO / "build" / "librcheevos_hash.dylib"
 

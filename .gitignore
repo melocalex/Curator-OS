@@ -7,11 +7,10 @@
 *.gba
 *.gb
 *.gbc
-*.md
-!README.md
-!AGENTS.md
-!CHANGELOG.md
-!docs/**/*.md
+# Local scratch/audit markdown notes (keep README.md, CHANGELOG.md, CONTRIBUTING.md, docs/*.md tracked)
+audit_*.md
+qa_*.md
+tmp_*.md
 *.gen
 *.smd
 *.sms

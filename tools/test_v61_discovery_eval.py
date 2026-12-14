@@ -39,7 +39,7 @@ from emulator import RealFrogUISession
 from tools.test_v56_features import BTN_A, SCR_DETAILS, save_png
 
 DATA = REPO / "curator-data"
-SD_CLEAN = Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games")
+SD_CLEAN = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games")))
 SHOTS_DIR = REPO / "docs" / "screenshots"
 SHOTS_DIR.mkdir(parents=True, exist_ok=True)
 OUT_JSON = REPO / "cache" / "v61_eval_metrics.json"

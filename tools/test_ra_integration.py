@@ -31,7 +31,7 @@ sys.path.insert(0, str(REPO))
 import ra_service
 from emulator import RealFrogUISession
 
-SD_ROOT = Path("/Users/alex/.gemini/antigravity/scratch/r36s-gb350-backup/clean-games")
+SD_ROOT = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games")))
 SHOT_DIR = Path("/tmp/ra_v73_shots")
 SHOT_DIR.mkdir(parents=True, exist_ok=True)
 

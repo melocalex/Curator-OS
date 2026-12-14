@@ -42,7 +42,7 @@ from validate_harvest import (
     title_matches_article,
 )
 
-REPO = Path("/Users/alex/.gemini/antigravity/scratch/r36hd-studio")
+REPO = Path(__file__).resolve().parent.parent
 DATA = REPO / "curator-data"
 CACHE_PIPE = REPO / "cache" / "pipeline"
 SD = Path("/Volumes/R36HD")

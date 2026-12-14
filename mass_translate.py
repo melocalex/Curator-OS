@@ -14,7 +14,7 @@ import urllib.request
 import zlib
 from pathlib import Path
 
-STUDIO = Path("/Users/alex/.gemini/antigravity/scratch/r36hd-studio")
+STUDIO = Path(__file__).resolve().parent
 sys.path.insert(0, str(STUDIO))
 
 import patcher
