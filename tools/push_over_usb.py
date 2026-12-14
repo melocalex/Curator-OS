@@ -53,29 +53,59 @@ def push_file(local_path: Path, remote_path: str) -> None:
         flush=True,
     )
 
-    # Clear staging files in tmpfs
-    exec_remote("rm -f /tmp/ota.b64 /tmp/ota.bin")
+    # Stage large files (> 4 MB raw) on SD card directly so 169 MB R36HD tmpfs never OOMs!
+    parent = str(Path(remote_path).parent)
+    if len(raw) > 4 * 1024 * 1024:
+        stage_b64 = f"{remote_path}.ota_b64"
+        stage_bin = f"{remote_path}.ota_tmp"
+        exec_remote(f"mkdir -p '{parent}' && rm -f '{stage_b64}' '{stage_bin}'")
+    else:
+        stage_b64 = "/tmp/ota.b64"
+        stage_bin = "/tmp/ota.bin"
+        exec_remote("rm -f /tmp/ota.b64 /tmp/ota.bin")
 
     for i in range(total_chunks):
         chunk = b64[i * CHUNK_B64 : (i + 1) * CHUNK_B64]
-        exec_remote(f"printf '%s' '{chunk}'>>/tmp/ota.b64")
+        exec_remote(f"printf '%s' '{chunk}'>>'{stage_b64}'")
         if (i + 1) % 250 == 0 or (i + 1) == total_chunks:
             dt = time.time() - t0
             pct = (i + 1) * 100 // total_chunks
             rate = ((i + 1) * CHUNK_B64 * 0.75 / 1024) / max(dt, 0.01)
             print(f"    {i+1}/{total_chunks} ({pct}%) [{dt:.1f}s, {rate:.1f} KB/s gz]", flush=True)
 
-    # Decode + gunzip + verify MD5 strictly in tmpfs before touching FAT32 SD card!
-    out = exec_remote("base64 -d /tmp/ota.b64 | gunzip > /tmp/ota.bin && md5sum /tmp/ota.bin", timeout=30.0)
+    # Decode + gunzip + verify MD5 strictly before touching live production file!
+    # Run in background with sentinel file for large files so CMD_EXEC's 4s UDP timeout never triggers!
+    if len(raw) > 4 * 1024 * 1024:
+        exec_remote(
+            f"(rm -f /tmp/ota_done /tmp/ota_md5; base64 -d '{stage_b64}' | gunzip > '{stage_bin}' && md5sum '{stage_bin}' > /tmp/ota_md5; echo OK > /tmp/ota_done) >/dev/null 2>&1 &",
+            timeout=15.0,
+        )
+        remote_md5 = ""
+        for _ in range(90):
+            time.sleep(2.0)
+            st = exec_remote("cat /tmp/ota_done 2>/dev/null || echo WAIT", timeout=10.0).strip()
+            if st == "OK":
+                out = exec_remote("cat /tmp/ota_md5 2>/dev/null", timeout=10.0).strip()
+                remote_md5 = out.split()[0] if out else ""
+                break
+        if remote_md5 != local_md5:
+            raise RuntimeError(f"MD5 MISMATCH for {local_path.name}: local={local_md5} remote={remote_md5}")
+        exec_remote(
+            f"sync && mv -f '{stage_bin}' '{remote_path}' && rm -f '{stage_b64}' /tmp/ota_done /tmp/ota_md5 && sync",
+            timeout=30.0,
+        )
+        print(f"    OK! Verified MD5={local_md5} on R36HD SD in {time.time()-t0:.1f}s!", flush=True)
+        return
+
+    out = exec_remote(f"base64 -d '{stage_b64}' | gunzip > '{stage_bin}' && md5sum '{stage_bin}'", timeout=30.0)
     remote_md5 = out.strip().split()[0] if out.strip() else ""
     if remote_md5 != local_md5:
         raise RuntimeError(f"MD5 MISMATCH for {local_path.name}: local={local_md5} remote={remote_md5} (raw={out!r})")
 
     # Atomic copy to tmp file on SD, rename into place, sync!
     tmp_sd = f"{remote_path}.ota_tmp"
-    parent = str(Path(remote_path).parent)
     exec_remote(
-        f"mkdir -p '{parent}' && cp /tmp/ota.bin '{tmp_sd}' && sync && mv -f '{tmp_sd}' '{remote_path}' && rm -f /tmp/ota.b64 /tmp/ota.bin && sync",
+        f"mkdir -p '{parent}' && cp '{stage_bin}' '{tmp_sd}' && sync && mv -f '{tmp_sd}' '{remote_path}' && rm -f '{stage_b64}' '{stage_bin}' && sync",
         timeout=30.0,
     )
     verify_sd = exec_remote(f"md5sum '{remote_path}'", timeout=20.0).strip().split()[0]
