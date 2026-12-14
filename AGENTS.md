@@ -1,105 +1,99 @@
-# AGENTS.md — Curator OS & R36HD Studio Agentic Engineering Guide
+# AGENTS.md — Curator OS & R36HD Studio Engineering Guide
 
-This repository is designed to be **fully agentic**: any AI coding agent or contributor can build, verify, extend Curator OS, cross-compile for the physical R36HD MIPS32r2 handheld, run the local 60 FPS emulator, and onboard new games end-to-end with zero guesswork.
+This repository is engineered to be **fully agentic**: any AI coding agent or contributor can build, verify, extend Curator OS, cross-compile for the physical R36HD MIPS32r2 handheld, run the local 60 FPS simulator, update the offline AI Co-Pilot, and onboard new games end-to-end with zero guesswork.
 
 ---
 
-## 1. Target Hardware Profile (Verified from Device Tree `dtb.bin`)
+## 1. Verified Target Hardware Profile
 
-Never assume this handheld is a Rockchip RK3326 ARM64 R36S. The verified target is an **R36HD-class HiChip HC16xx** unit:
+Never assume this handheld is a Rockchip RK3326 ARM64 R36S. The verified target is an **R36HD-class HiChip HC16xx**:
 
 | Subsystem | Verified Specification | Constraints for Agents |
 |---|---|---|
-| **SoC / CPU** | HiChip HC16xx (`Hichip,1600`) · Single-core **32-bit MIPS 74Kc (`MIPS32r2`)**, hard-float FPU, legacy NaN, ~900 MHz | Must compile with `-target mipsel-linux-gnueabihf.2.17 -mcpu=mips32r2 -mnan=legacy -mfp32` → ELF `machine=8`, `e_flags=0x70001007` |
-| **Co-Processor** | HiChip AVP RTOS (`avp.uImage`) via `amprpc` | Handles LCD/HDMI display engine, audio (`i2so`), and video decode |
-| **RAM** | **256 MB DDR total**: 175.6 MB stock Linux / **207.6 MB** with `+32 MB` `mmz0` DTB reclaim | Keep Curator OS working set `< 10 MB`; artwork LRU cache hard-capped at `24` slots (~0.6–2.4 MB) |
-| **GPU** | **No 3D GPU** (2D hardware blitter `hc16xx-ge` only) | Use matte RGB565 software rendering; **never** add live blur, animated shaders, or heavy particles |
-| **Display** | **640×480 4:3 RGB565** (~3.5" LCD) + Mini-HDMI TX | Validate every layout at native `640×480`; support Large Text single-column reflow |
-| **Connectivity** | **Offline** (no Wi-Fi or Bluetooth hardware) | All UI strings, catalog metadata, collections, and Museum exhibits MUST work 100% offline from `/mnt/sdcard/frogui/curator/` |
-| **Clock / RTC** | No hardware battery RTC (`zhijack.sh` fake RTC) | Always check `curator_clock_is_valid()`; never fabricate "last played" dates when clock is unreliable |
-| **Saves & Boot** | Unencrypted U-Boot + Linux 4.4.186 (`glibc 2.19`) + `libfreetype.so.6` | Preserve `favorites.txt`, `recent.txt`, `playtime.txt`, `roms/save/`, and `cubegm/frogui_launch.txt` contracts |
+| **SoC / CPU** | HiChip HC16xx (`Hichip,1600`) · Single-core **32-bit MIPS 74Kc V4.12 (`MIPS32r2`)**, hard-float FPU, legacy NaN, `589.82 BogoMIPS` | Always compile with `-target mipsel-linux-gnueabihf.2.17 -mcpu=mips32r2 -mnan=legacy -mfp32` → ELF `machine=8`, `e_flags=0x70001007`. Reject any C++ stdlib symbols (`_ZNSt3__1` / `_ZSt20__throw`). |
+| **RAM** | **169 MB** visible to Linux 4.4.186 (`glibc 2.19`) | Keep Curator OS peak tracked memory `<= 4.30 MiB` (`2.44 MiB` cold / `3.57 MiB` peak); artwork LRU strictly bounded; `FBL1` and `8.38M` weights `mmap`-backed (`0 KB` heap for `FBL1`, `1.72 MiB` fixed scratch for `8.38M`). |
+| **GPU / Display** | **No 3D GPU** · `640×480` 4:3 RGB565 LCD + Mini-HDMI | Matte RGB565 software rendering only; zero live blur or shaders. Validate every layout at native `640×480` with Large Text reflow. |
+| **Networking** | **100% Offline** (no Wi-Fi/BT, kernel has no TCP/IP socket stack) | Every UI screen, dossier, museum wing, RetroAchievements check, and AI Co-Pilot reaction MUST run 100% offline from `/mnt/sdcard/frogui/curator/`. Live Mac tether uses raw USB-C CDC-NCM (`curator_mac_usb.ko`). |
+| **Clock / RTC** | No hardware battery RTC (`zhijack.sh` fake RTC) | Always check `curator_clock_is_valid()`; Home Showcase persists monotonic `boot_seed` in `prefs.cfg` so classics rotate on every cold boot even offline. |
+| **Saves & Boot** | Unencrypted U-Boot + stock `picoarch` | Preserve `roms/save/`, `cubegm/frogui_launch.txt`, and `ra_pending_awards.tsv` atomic contracts. |
 
 ---
 
-## 2. Repository Map & Feature Architecture
+## 2. Repository Map (Organized by Domain)
 
-### Native C Frontend (`curator-os/`)
-Compiled into both `build/frogui_real.dylib` (macOS live preview) and `build/frogui_libretro_mips.so` (R36HD hardware binary, deployed to `/Volumes/R36HD/cubegm/cores/frogui_libretro.so`, MIPS32r2 ELF `.bss = 3.00 MiB`):
+### Native C99 Frontend (`curator-os/` — Unity Build)
+Compiled into `build/frogui_real.dylib` (macOS 60 FPS preview) and `build/frogui_libretro_mips.so` (R36HD MIPS32r2):
+- `curator_os.c` — Main Libretro loop, input routing, settings, screensaver attract mode, QA C exports.
+- `ui_home.h` — Auto-rotating 3-console Classics Showcase (8 s timer, pauses on input & Reduce Motion), dedicated `Continue Playing` shelf, 96-series registry, and eager pick-thumb preload.
+- `ui_details.h` — Game Details dossier reader, galleries, verified opinions, per-game core/filter overrides.
+- `ui_museum.h` — 4-mode Full-Library Museum (`Archive`, `Timeline`, `Series`, `Exhibitions`).
+- `ui_hub.h` — `Creators (48)`, `Studios (48)`, `Voz do Sofá`, and `Brazilian Gaming Memory` wings.
+- `ui_discovery.h` & `ui_session.h` — Discovery Vault / Hidden Gems Radar and 5-stage *Forgotten Masterpiece* guided session.
+- `ai_studio.h` — 4-tab Offline AI Studio (`Mood & Style`, `Cartridge Mashup`, `Console Swap`, async `pthread` `Co-Pilot` tab) + Home AI Next-Game card.
+- `ra.h` & `ui_ra_panel.h` — Offline RetroAchievements `ra_index.bin` reader, achievements-aware core selector, and per-game Casual trophy panel.
+- `progression.h` — Museum Passport, Curator Ranks, milestones, and collector theme unlocks.
+- `curator_cdb3.h`, `curator_model.h`, `curator_res.h`, `curator_layout.h`, `curator_tokens.h`, `curator_typo.h`, `curator_draw.h`, `curator_audio.h`, `curator_log.h`, `curator_utils_ui.h`, `curator_series.h`, `curator_search.h`, `curator_emu.h`, `curator_hw_power.h`, `curator_i18n.h`, `curator_ipc.h`.
 
-- `curator-os/curator_typo.h` — Centralized semantic typography roles using **Source Sans 3 Regular + Semibold** (`fonts/SourceSans3-{Regular,Semibold}.ttf`, true FreeType/HarfBuzz native pixel rasterization via `font_set_px()`, lazy Unicode fallback, blank-glyph cache hits, LTR fast-path, and 512-entry O(1) ellipsized-text cache): Hero Title `26/29 px` Semibold, Section `19/22 px` Semibold, Body `16/19 px` Regular (`22/26 px` line height), Action `15/18 px` Semibold, Meta `13/15 px` Regular.
-- `curator-os/curator_tokens.h` — Authored **Day** (`#F4F1E9`), **Night** (`#101722`), **High Contrast** (`#000000`), and 5 WCAG-verified **Console Accent Themes**.
-- `curator-os/curator_cdb3.h` — Zero-dependency binary indexed DB reader (`CDB3` format, endian-safe byte decoding, CRC32 validation, bounds-checked facets, negative-cached bad dossiers). Keeps only the `~0.82 MiB` resident index (`6,120+` games, pre-sorted A–Z) in RAM and streams individual Deep Dossiers & Museum Exhibitions on demand into a `256 KiB` LRU ring (`8` slots).
-- `curator-os/curator_res.h` & `curator-os/curator_model.h` — Strictly separated non-blocking `.r565` resource budgets (cover pool capped at `1.5 MiB` + single Hero/Gallery/Lightbox slots), `16.16` fixed-point + `1:1 memcpy` blitter (zero hardware `div` in inner loop), save-state/SRAM + `.state.png` probe (`roms/save/states`, `cubegm/states`, `cubegm/saves`), `playtime.tsv` session tracking, and `user_shelves.tsv` (`Hide` / `My Shelf`).
-- `curator-os/curator_layout.h` — Virtualized article line-wrap cache (`O(visible lines)` binary search during scrolling, zero per-frame layout rebuilds).
-- `curator-os/curator_log.h`, `curator-os/curator_utils_ui.h`, `curator-os/curator_audio.h` — Filename-ordered 24h rotating SD logger, in-OS Gaming Journal / Offline Clock Set / 24h Health Log Viewer modals, and warm procedural stereo Rhodes lobby music.
-- `curator-os/curator_os.c`, `curator_v5_home.h`, `curator_v5_details.h`, `curator_v5_museum.h`, `curator_series.h` — Complete controller-first UI: vertical Discovery Home, **Classics-First** console browsing (`sort_mode = 3`), 4-mode Full-Library Museum (`Acervo` + `L2` Letter Jump, Dynamic `Timeline` + 6×6 Year Picker, `Percursos` / Discover Series, `Exhibitions` with Museum Passport), 60 FPS animated Discover Series worlds, Session-Length Surprise Me, 60s Idle Attract Mode, and frame-time + Linux `VmRSS`/`VmHWM` telemetry.
+### On-Device Offline AI Co-Pilot & Proxy Runtime (`tools/`)
+- **Two-Tier Hybrid Co-Pilot (`tools/curator_couch_llm.h`, `tools/esp32_ai_llm.h`):**
+  - **Tier 1 (`curator_fable_pack.bin`, `FBL1`, `4.16 MB`, `0 KB` heap):** `38,400` validated Claude Fable 5.2 PT-BR & EN reactions (`70,811` sorted FNV-1a keys with runtime `%.40s` title aliasing, **`< 0.05 ms` lookup**), covering **99.90% PT-BR** and **99.79% EN** on `<START>`. Built via `tools/build_fable_pack.py`.
+  - **Tier 2 (`curator_couch_llm.bin`, `4.51 MB` 4-bit PLE TinyLM):** Based on MIT-licensed `slvDev/esp32-ai` (`8.38M` params, `d_model=256, 6L, 8H, ffn=640, ple_dim=96, vocab=4096`). Retrained on `74,570` zero-encyclopedia-copy natural pairs (`tools/train_couch_llm_natural.py`, `loss=0.1123`). Runs on a non-blocking background `pthread` (`~27 s` on physical R36HD MIPS 74Kc; `153 ms` on macOS).
+  - **Never** report macOS latency as R36HD hardware latency.
+  - **128-Dim Vectors (`v8_vectors.bin`, `tools/build_v8_vectors.py`):** Graph + functional embeddings + 24-bit style/mood masks (`< 1.5 ms` query across 6,120 games).
+- **In-Game Proxy (`tools/curator_ra_proxy.c`):** Wraps stock Libretro cores with official `rcheevos v12.5` (Casual `h=0` only) + 1 Hz `RichPresencePatch` RAM-Sense (`2,508` games) + 60 FPS RGB565 trophy & Co-Pilot speech-bubble compositor (`0.52 ms/frame`) + silent frame-600 background `<NEXT>` precomputation (`couch_next_rec.tsv`).
+- **USB-C Live Mirror Kernel Module (`tools/curator_mac_usb.c`, `tools/curator_usb_bridge.c`):** Freestanding MIPS32r2 Linux 4.4 driver (`curator_mac_usb.ko`) with mandatory ELF ABI gate in `build_curator.sh`.
 
-### Companion Toolchain, CDB3 Builder & Live Studio (Python + C + Web UI)
-- `curator_store_v3.py` & `tools/bake_r565.c` — Atomic (`*.tmp` + `fsync` + `rename`) `CDB3` store compiler & native C `.r565` image pre-baker (`thumb`, `card`, `hero`, `gal_t`, crisp up-to-`560×340` `gal_f`, perceptual aHash dedup, and `v5_coverage_report.json` invariant verifier).
-- `tools/deep_harvest_full_v52.py` & `tools/curate_flagship_dossiers.py` — Polite multi-source Wikipedia EN/PT deep multi-section dossier harvester, verified magazine review extractor, and Libretro Thumbnails screenshot gallery downloader (strictly zero fabrication — every claim and review carries an exact source URL).
-- `tools/zhijack_r36hd.sh` & `tools/collect_logs.py` — Hardware launcher loop with fake-RTC restore-before-prune, atomic `time_save.txt`, real `playtime.tsv` recording, `auto_relaunch` support, 24h rotating crash bundles, and Mac/PC diagnostic log collector.
-- `rom_scanner.py` & `ingest_nointro.py` — Binary ROM header sniffer + No-Intro CRC32/SHA1 + strict EN/PT-BR filter + PO.B.R.E. PT-BR patcher (`pobre.py` / `mass_translate.py`) + timestamped DB backups (`backups/`).
+### R36HD Studio, Data Pipeline & Community Compliance (`cli.py`, `studio/`, `pipeline/`, `curator-data/`)
+- **`cli.py`:** Unified CLI entrypoint (`serve`, `scan`, `scrape`, `patch`).
+- **`studio/`:** `server.py` (local HTTP/WS server), `emulator.py` (60 FPS `frogui_real.dylib` bridge with `FROGUI_LOCK` preemption), `builder.py`, `ra_service.py`, `ra_sync.py`, `usb_bridge.py`, `systems.py`.
+- **`pipeline/`:** `curator_store_v3.py` (atomic `CDB3` compiler), `rom_scanner.py`, `scraper.py`, `patcher.py`, `pobre.py`, `curator_graph.py`, `curator_pipeline.py`, `curator_sync.py`, and media/translation helpers.
+- **`curator-data/`:** Open editorial metadata (`catalog.tsv`, `deep_dossiers.json`, `entities.json`, `relations.json`, `voices.json`, `verified_opinions.json`, `community_insights.json`, `hidden_gems_radar.json`, `brazil_memory_shelf.json`, `museum_exhibitions.json`, `secrets_legends.json`, `curator_journeys.json`).
+- **X / Community Voices Compliance Rule:** Public GitHub JSONs (`voices.json`, `verified_opinions.json`, `community_insights.json`) MUST store only compliant derived structured insights, original editorial summaries, and real source permalinks/IDs — **never** commit bulk raw verbatim third-party social dumps or fabricated quotes.
 
 ---
 
-## 3. Mandatory Checklist: What MUST Be Done When Adding a New Game
+## 3. Incremental Workflow: Adding New Games (Zero LLM Retraining Needed!)
 
-Whenever a user or agent adds one or more new games to the library, follow this exact pipeline (or run `rom_scanner.py <rom> --web --apply`):
+Because the `8.38M` natural neural net generalizes to unseen titles automatically, adding new ROMs is **100% incremental** (only processes the delta of new games):
 
-1. **Identify via Binary Header & Hash (Never trust raw filenames):**
+1. **Identify & Place ROMs (Never commit ROMs or BIOS to Git):**
+   - Run `python3 pipeline/rom_scanner.py "<rom>" --web` to verify binary header, CRC32, and No-Intro name; copy into `$CURATOR_SD_ROOT/roms/<platform>/`.
+2. **Scrape Box Art & Optional PT-BR Patch:**
+   - `python3 cli.py scrape --root "$CURATOR_SD_ROOT" --folders <platform>`
+   - Optional PT-BR copy (`mode="copy_ptbr"` via `pipeline/pobre.py`), preserving both Original and PT-BR editions.
+3. **Refresh Offline RetroAchievements Index (If Applicable):**
+   - `python3 tools/build_ra_index.py` (hashes new ROM payloads with `rc_hash`, updates `ra_index.bin` and offline patch cache).
+4. **Enrich Verified Metadata & Recompile Packs (Seconds, Zero LLM Retrain):**
+   - Add verified fields to `curator-data/custom_games.json` (strict no-fabrication rule with explicit sources).
+   - Rebuild `CDB3` store (`python3 pipeline/curator_store_v3.py`), discovery packs (`python3 tools/build_v6_packs.py`), and 128-dim vectors (`python3 tools/build_v8_vectors.py`, ~2 s).
+   - Optional: run `python3 tools/distill_fable_missing_starts.py --max-usd 1.0` to add instant Claude Fable 5.2 `<START>` reactions for only the missing new titles (~$0.0023/reaction) and repack `curator_fable_pack.bin` (`< 1 s`).
+5. **Sync to R36HD SD (Clean AppleDouble files!):**
    ```bash
-   python3 rom_scanner.py "/path/to/mystery_rom.zip" --web
-   ```
-   Verify detected platform, internal header title, CRC32, and official No-Intro release name.
-2. **Place & Name Cleanly on SD:**
-   - Copy ROM into `/Volumes/R36HD/roms/<platform>/` (`snes`, `sega`, `gba`, `gb`, `SMS`, `gg`, or `ps1`) using sanitized No-Intro naming.
-   - **Never commit copyrighted ROM files or BIOS dumps to Git.**
-3. **Scrape & Verify Box Art:**
-   ```bash
-   python3 cli.py scrape --root /Volumes/R36HD --folders <platform> --workers 12
-   ```
-   Confirm `.res/<stem>.png` exists (250px max edge, RGB PNG). If unavailable, verify Curator OS's missing-art fallback renders cleanly.
-4. **Check & Apply Verified Brazilian Portuguese (PT-BR) Translation (If Compatible):**
-   - Match by exact CRC32 against PO.B.R.E. (`pobre.py`) using non-destructive `mode="copy_ptbr"` so both `Original` and `Português (Brasil)` editions stay selectable in Game Details.
-   - Stamp the glossy mini Brazil flag onto `.res/<stem> (PT-BR).png` (always stamping from the clean unbadged original cover so re-runs never double-stamp!).
-5. **Enrich Verified Editorial Metadata via `curator-data/custom_games.json` (Strict No-Fabrication Rule):**
-   - `rom_scanner.py --apply --web` automatically backs up all DBs to `backups/db_<timestamp>/` and seeds `curator-data/custom_games.json`.
-   - Enrich the game's JSON entry with **verified** fields only:
-     - `dev`, `pub`, `year`, `release_date` (by region), `genre`, `players`, `series`
-     - `hook_en` / `hook_pt`, `story_en` / `story_pt`, `long_story_en` / `long_story_pt` (unlimited length!)
-     - `trivia_en` / `trivia_pt` ("Did you know? / Você sabia?")
-     - `reception_en` / `reception_pt` (explicitly attributing edition scores — e.g. DS Metacritic vs original SNES!)
-     - `player_en` / `player_pt` (clearly labeled community perspectives — never fabricate quotes)
-     - `if_you_like` (list of `{game, reason_en, reason_pt, source}`), `guides` (move lists/cheats), `achievements`
-     - `sources` (explicit provenance string)
-6. **Safe 1-Command Reindex (Auto-Backup + SQLite + Binary `CDB1` + SD Sync):**
-   ```bash
-   python3 rom_scanner.py --reindex
-   # Rollback anytime if anything looks wrong:
-   # python3 rom_scanner.py --rollback backups/db_<timestamp>
+   COPYFILE_DISABLE=1 cp build/frogui_libretro_mips.so /Volumes/R36HD/cubegm/cores/frogui_libretro.so
    dot_clean -m /Volumes/R36HD && sync
    ```
-7. **Verify Live:**
-   - Launch `python3 server.py --port 8765`, verify the game appears under its console, check its cover + Game Details in **both `en` and `pt-BR`** and **both Day and Night**, and launch it once to confirm the offline WASM core runs with zero errors.
 
 ---
 
-## 4. Build, Test & Safety Rules for Code Changes
+## 4. Mandatory Build, Security & Testing Guardrails
 
-- **Dual-target build (macOS + R36HD MIPS32r2):**
+- **Reproducible Dependencies:** Run `./scripts/bootstrap.sh` (pinned `rcheevos` + `esp32-ai` commits). Never hardcode user-specific `/Users/...` paths — always use `Path(__file__).resolve()` and `CURATOR_SD_ROOT`.
+- **Dual-Target Build & Zero Warnings:**
   ```bash
   ./build_curator.sh both
   ```
-- **Verify MIPS32r2 ABI before flashing to SD:** Confirm `machine=8` and `flags=0x70001007` (must only link `libc.so.6`, `libfreetype.so.6`, `libm.so.6`, `libpthread.so.0` against target `glibc 2.19`).
-- **Deploy to SD (Always clean AppleDouble `._*` dot-files!):**
+  Keep `-Wunused-function -Wunused-variable` enabled in `build_curator.sh`; `curator-os/` must compile with **0 warnings**.
+- **Safety Net Before & After Any C Refactor:**
   ```bash
-  COPYFILE_DISABLE=1 cp build/frogui_libretro_mips.so /Volumes/R36HD/cubegm/cores/frogui_libretro.so
-  dot_clean -m /Volumes/R36HD && sync
+  python3 -m pytest -q tests
+  python3 tools/test_ra_integration.py
+  python3 tools/test_v72_final_polish.py
   ```
-- **Design & Accessibility Guardrails:**
-  - Never scatter literal hex colors; use `CuratorPalette` semantic tokens from `curator_tokens.h`.
-  - Keep every text contrast `>= 4.5:1` and focus/UI indicator contrast `>= 3.0:1` across Day, Night, and High Contrast.
-  - Keep a visible 2px theme-surface gap between filled primary buttons and focus outlines.
-  - Keep `ambient_music` OFF by default and never block scrolling on image decoding.
-  - Never give an unavailable/missing classic an active Play button.
-  - Always back up original SD binaries before replacing them (`dtb.bin.orig`, `originals-before-mod/frogui_libretro.so`).
+  - `tests/test_golden_snapshots.py` enforces **pixel-exact `640×480` snapshots** (`tests/golden/*.png`) plus MIPS `.so` size and `.bss` ceilings.
+  - `tests/test_server.py` enforces **all 3 `studio/server.py` security invariants**:
+    1. All `POST` routes require `Content-Type: application/json` + same-origin `Host`/`Origin`/`Sec-Fetch-Site` (blocks CSRF & DNS rebinding with `403`).
+    2. All file-serving routes (`/api/rom`, `/api/bios`, `/api/cover`, `/api/eject`, `/ws/frogui`) enforce `Path.resolve()` + `is_relative_to()` against allowed roots.
+    3. `/emu-frame` escapes all injected JSON via `safe_json_for_script()` and never injects `cheevos_password`.
+- **UI & Naming Invariants:**
+  - User-facing AI companion name is **`Copiloto` (PT-BR) / `Co-Pilot` (EN)** — never reintroduce *"Amigo de Sofá"* or *"Couch Friend"* (keep *"Voz do Sofá"* for the Museum community quotes wing).
+  - Never scatter literal hex colors; use `CuratorPalette` semantic tokens in `curator_tokens.h` (`>= 4.5:1` text contrast across Day, Night, High Contrast).
