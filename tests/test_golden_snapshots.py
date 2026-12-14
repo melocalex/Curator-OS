@@ -44,10 +44,10 @@ BASELINE_MIPS_BSS_BYTES = 3278904
 W, H = 640, 480
 SCR_HOME = 0
 SCR_LIBRARY = 1
-SCR_DETAILS = 3
-SCR_MUSEUM = 4
-BTN_DOWN = 6
-BTN_A = 13
+SCR_DETAILS = 4
+SCR_MUSEUM = 5
+BTN_DOWN = 5
+BTN_A = 8
 
 
 def rgb565_to_rgb24(buf: bytes) -> bytearray:
@@ -163,12 +163,12 @@ def rendered_screens():
         lib.curator_qa_goto(SCR_DETAILS, gi_ct, 0, 0)
         screens["details_chrono"] = bytes(mask_clock_region(rgb565_to_rgb24(step(24))))
 
-        # 3. Estúdio IA Tab 0 (Humor & Estilo) opened from Details > Mais
-        lib.curator_qa_goto(SCR_DETAILS, gi_ct, 2, 0)
+        # 3. Estúdio IA Tab 0 (Humor & Estilo) opened from Details > Mais (sub_tab=5)
+        lib.curator_qa_goto(SCR_DETAILS, gi_ct, 5, 0)
         step(12)
-        for _ in range(15):
+        for _ in range(16):
             step(6, BTN_DOWN)
-        screens["ai_studio_mood"] = bytes(mask_clock_region(rgb565_to_rgb24(step(18, BTN_A))))
+        screens["ai_studio_mood"] = bytes(mask_clock_region(rgb565_to_rgb24(step(22, BTN_A))))
 
         # 4. Museum Grand Hall
         lib.curator_qa_goto(SCR_MUSEUM, 0, 0, 0)
