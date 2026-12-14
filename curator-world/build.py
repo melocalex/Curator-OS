@@ -1,5 +1,6 @@
 """Compile the Saturday episode for the little-endian R36HD. Requires Pillow."""
 from pathlib import Path
+from itertools import chain, islice
 import json
 import struct
 import sys
@@ -29,7 +30,9 @@ def grid(name, n):
 
 def actors():
     portraits = []
-    for i, cell in enumerate(grid("actors", 4)):
+    hero = islice(grid("protagonist", 4), 12)
+    residents = islice(grid("actors", 4), 12, 16)
+    for i, cell in enumerate(chain(hero, residents)):
         box = cell.getchannel("A").point(lambda a: 255 if a >= 128 else 0).getbbox()
         if not box:
             raise ValueError(f"Empty sprite {i}")
@@ -42,7 +45,9 @@ def actors():
             portraits.append(pixels(bust.resize((48, 48), Image.Resampling.LANCZOS)))
         sprite.thumbnail((64, 80 if i in (13, 14) else 74), Image.Resampling.LANCZOS)
         tile = Image.new("RGBA", (64, 80))
-        tile.paste(sprite, ((64-sprite.width)//2, 80-sprite.height))
+        # Keep the torso stable when the extended shoe widens the side-view frame.
+        offset = 1 if i == 11 else 0
+        tile.paste(sprite, ((64-sprite.width)//2 + offset, 80-sprite.height))
         yield pixels(tile)
     yield from portraits
 

@@ -98,7 +98,7 @@ int main(int argc, char **argv) {
         deadline += 1000.0/60;
         double wait = deadline-SDL_GetTicks();
         if (wait > 0) SDL_Delay((Uint32)wait);
-        else if (wait < -100) deadline = SDL_GetTicks();
+        else if (wait < -16) deadline = SDL_GetTicks(); /* Never fast-forward after a slow door read. */
     }
     retro_deinit();
     if (pad) SDL_GameControllerClose(pad);

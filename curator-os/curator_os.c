@@ -4177,7 +4177,8 @@ void retro_run(void) {
     /* 3. Can the picture have changed since the last drawn frame? */
     const CuratorPalette *P = curator_active_palette();
     long minute_now = (long)(time(NULL) / 60);
-    int changed = (g_st.screen == SCR_WORLD && cw.moving) || (raw != 0) || (raw != g_prev_raw) || (g_input_lock_frames > 0)
+    int changed = (g_st.screen == SCR_WORLD && (cw.moving || cw.crossing))
+               || (raw != 0) || (raw != g_prev_raw) || (g_input_lock_frames > 0)
                || got_vclick || usb_st_changed || batt_changed || home_hero_ticked
                || (idle_po_secs >= 0 && (g_idle_frames % 30u) == 0)
                || art_changed || (g_res.q_cnt > 0)             /* art arrived or is still queued */

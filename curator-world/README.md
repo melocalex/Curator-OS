@@ -28,7 +28,7 @@ build/world-preview
 
 ## Conteúdo e limites
 
-- As três folhas PNG são arte original gerada para este episódio. O compilador extrai os passos, retratos e interiores, testa a conectividade e grava RGB565 little-endian. A primeira versão usa cinco mapas, até quatro portas e seis pontos de interesse por mapa.
+- As quatro folhas PNG são arte original gerada para este episódio. O compilador extrai os passos, retratos e interiores, testa a conectividade e grava RGB565 little-endian. A primeira versão usa cinco mapas, até quatro portas e seis pontos de interesse por mapa.
 - O renderizador carrega apenas uma sala por vez. São 202.920 bytes de tabelas e sprites e 240.000 bytes reservados para o cenário. O carregamento e a verificação de integridade acontecem na entrada e nas trocas de sala.
 - O arquivo de progresso guarda mapa, coordenadas, direção, fase da história, retrato, fala e opção selecionada. A gravação ocorre em mudanças de fase, portas, ao sair pelo caderno e antes de abrir uma ficha ou partida. Uma alteração na tabela binária de diálogos pode invalidar o progresso deste protótipo.
 - Volte pelo atalho Mundo depois de uma partida. O sistema restaura a conversa e não atribui vitórias. A confirmação de execução no aparelho e a volta automática do emulador permanecem pendentes.

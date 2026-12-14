@@ -23,12 +23,16 @@ typedef struct {
     char strings[16384];
 } CwPack;
 typedef struct { uint8_t room,x,y,dir,stage,node,choice,actor; } CwPosition;
+/* At 60 Hz a tile takes 8 ticks. A full walk cycle spans three tiles. */
+enum { CW_STEP = 8, CW_GAIT = 24, CW_CROSS = 12, CW_FADE = 8 };
 static struct {
     CwPack *pack;
     uint16_t *bg;
     uint32_t edition;
     CwPosition pos;
-    int moving, leg, wait_release, book, pending, failed_save;
+    int moving, gait, book, pending, failed_save;
+    int crossing, held_dir;
+    CwDoor door;
 } cw;
 static const int cw_dx[] = {0,0,1,-1}, cw_dy[] = {1,-1,0,0};
 
@@ -121,7 +125,17 @@ static CwDoor *cw_door(int x, int y) {
     }
     return NULL;
 }
-static void cw_enter(CwDoor *d) {
+static void cw_enter(const CwDoor *d) {
+    cw.door = *d;
+    cw.crossing = 2*CW_CROSS;
+    cw.held_dir = cw.pos.dir+1;
+    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+}
+
+static void cw_cross(void) {
+    /* Display a fully dark frame before touching the SD. */
+    if (--cw.crossing != CW_CROSS-1) return;
+    const CwDoor *d = &cw.door;
     if (!cw_floor(d->room, d->tx, d->ty) || !cw_read_room(d->room)) {
         nav_pop();
         cw_unavailable();
@@ -130,10 +144,15 @@ static void cw_enter(CwDoor *d) {
     cw.pos.room = d->room;
     cw.pos.x = d->tx;
     cw.pos.y = d->ty;
+    /* Face away from the matching door, including the side of the newsstand. */
     cw.pos.dir = d->room ? 1 : 0;
-    cw.wait_release = 1;
+    for (int i=0; i<4; i++) {
+        if (cw_door(d->tx-cw_dx[i], d->ty-cw_dy[i])) {
+            cw.pos.dir = i;
+            break;
+        }
+    }
     cw_save();
-    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
 }
 static CwSpot *cw_near(void) {
     CwSpot *near = NULL;
@@ -173,7 +192,16 @@ static void cw_answer(void) {
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
 }
 
+static int cw_direction(void) {
+    return input_is_pressed(FROG_BTN_DOWN) ? 0 : input_is_pressed(FROG_BTN_UP) ? 1 :
+           input_is_pressed(FROG_BTN_RIGHT) ? 2 : input_is_pressed(FROG_BTN_LEFT) ? 3 : -1;
+}
 static void cw_input(void) {
+    /* Carry the gait across tile boundaries and turns, even while the camera scrolls. */
+    cw.gait = (cw.moving || cw.crossing) ? (cw.gait+1)%CW_GAIT : 0;
+    int dir = cw_direction();
+    if (cw.held_dir != dir+1) cw.held_dir = 0;
+    if (cw.crossing) { cw_cross(); return; }
     int a = btn_confirm_pressed(), b = btn_back_pressed();
     int y = input_was_pressed(FROG_BTN_Y) || input_was_pressed(FROG_BTN_START);
     if (cw.moving) {
@@ -217,10 +245,7 @@ static void cw_input(void) {
         }
         return;
     }
-    int dir = input_is_pressed(FROG_BTN_DOWN) ? 0 : input_is_pressed(FROG_BTN_UP) ? 1 :
-              input_is_pressed(FROG_BTN_RIGHT) ? 2 : input_is_pressed(FROG_BTN_LEFT) ? 3 : -1;
-    if (dir < 0) { cw.wait_release = 0; return; }
-    if (cw.wait_release) return;
+    if (dir < 0 || cw.held_dir) return;
     cw.pos.dir = dir;
     int tx = cw.pos.x + cw_dx[dir], ty = cw.pos.y + cw_dy[dir];
     CwDoor *d = cw_door(tx, ty);
@@ -228,8 +253,7 @@ static void cw_input(void) {
     if (!cw_floor(cw.pos.room,tx,ty)) return;
     cw.pos.x = tx;
     cw.pos.y = ty;
-    cw.leg ^= 1;
-    cw.moving = 8;
+    cw.moving = CW_STEP;
 }
 
 
@@ -258,7 +282,9 @@ static void cw_character(int frame, int x, int y, int flip) {
         }
     }
     for (int j=0; j<80; j++) {
-        int py = y+j-80;
+        /* A one-pixel rise at mid-stride. The contact shadow stays on the floor. */
+        int rise = frame < 12 && !(frame & 1) && (cw.moving || cw.crossing) && !g_prefs.reduce_motion;
+        int py = y+j-80-rise;
         if ((unsigned)py >= C_H || (clerk && py >= 175)) continue;
         for (int i=0; i<64; i++) {
             int px = x+i-32;
@@ -325,14 +351,34 @@ static void cw_book(const CuratorPalette *P) {
     draw_action_hint(g_fb,P,fx,342,glyph_confirm(),cw.failed_save ?
                      cw_lang("Sair sem salvar","Exit without saving") : cw_lang("Salvar e sair","Save and exit"));
 }
+/* Scale packed channels separately, without another full-screen buffer. */
+static void cw_dim(int light) {
+    if (light >= CW_FADE) return;
+    for (int i=0; i<C_W*C_H; i++) {
+        unsigned c = g_fb[i];
+        g_fb[i] = ((((c & 0xf81f)*light)/CW_FADE) & 0xf81f) |
+                  ((((c & 0x07e0)*light)/CW_FADE) & 0x07e0);
+    }
+}
 static void cw_draw(const CuratorPalette *P) {
     if (!cw.pack) return;
     int dir = cw.pos.dir, step = g_prefs.reduce_motion ? 0 : cw.moving;
-    int px = cw.pos.x*16+8 - cw_dx[dir]*step*2;
-    int py = cw.pos.y*16+15 - cw_dy[dir]*step*2;
+    int remaining = 16*step/CW_STEP;
+    int px = cw.pos.x*16+8 - cw_dx[dir]*remaining;
+    int py = cw.pos.y*16+15 - cw_dy[dir]*remaining;
+    int light = abs(cw.crossing-CW_CROSS);
+    if (!light) { memset(g_fb,0,sizeof(g_fb)); return; }
     int ox = cw.pos.room ? 0 : px-160, oy = cw.pos.room ? 0 : py-166;
     ox = ox < 0 ? 0 : ox > 80 ? 80 : ox;
     oy = oy < 0 ? 0 : oy > 60 ? 60 : oy;
+    /* The camera rests while the player walks through the doorway. */
+    if (cw.crossing && !g_prefs.reduce_motion) {
+        int advance = CW_CROSS-light;
+        int shift = cw.crossing > CW_CROSS ? advance : -advance;
+        px += cw_dx[dir]*shift;
+        py += cw_dy[dir]*shift;
+        if (cw.pos.room) px += (160-px)*advance/CW_CROSS;
+    }
     int stride = cw.pos.room ? 320 : 400;
     for (int y=0; y<240; y++) {
         uint16_t *dst = &g_fb[y*2*C_W], *src = cw.bg + (y+oy)*stride + ox;
@@ -353,9 +399,17 @@ static void cw_draw(const CuratorPalette *P) {
             if (s->sprite && (feet>py)==pass)
                 cw_character(s->sprite,s->x*16+8-ox,feet-oy,0);
         }
-        int frame = (dir>1 ? 2 : dir)*4 + (step>1 && step<8 ? (cw.leg ? 1 : 3) : 0);
-        if (!pass) cw_character(frame,px-ox,py-oy,dir==3);
+        if (!pass) {
+            int pose = 0;
+            if (!g_prefs.reduce_motion && (cw.moving || cw.crossing)) {
+                /* Heel strike, passing pose, opposite heel strike, passing pose. */
+                pose = cw.gait < 7 ? 1 : cw.gait < 12 ? 2 : cw.gait < 19 ? 3 : 0;
+            }
+            int frame = (dir>1 ? 2 : dir)*4 + pose;
+            cw_character(frame,px-ox,py-oy,dir==3);
+        }
     }
+    if (cw.crossing) { cw_dim(light); return; }
     /* Keep the room exit visible even on dark palettes. */
     if (cw.pos.room && !cw.pos.node && !cw.book) {
         for (int j=0; j<6; j++) {
