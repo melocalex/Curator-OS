@@ -368,15 +368,16 @@ static void toast_push(const char *hdr, const char *title, int frames, int is_un
     pthread_mutex_unlock(&g_px.toast_mtx);
 }
 
-/* ---- Background Low-Priority PLE TinyLM Worker (0 ms Gameplay Stall!) ---- */
+/* ---- Background Zero-CPU Fable Pack Worker (0 ms Gameplay Stall, 0 L1 Cache Thrash!) ---- */
 static void *couch_worker_main(void *arg) {
     (void)arg;
     (void)setpriority(PRIO_PROCESS, 0, 19); /* Lowest CPU priority so 60 FPS emulation core NEVER lags */
 
+    /* During live 60 FPS gameplay on single-core MIPS 74Kc, use ONLY the instant <0.05ms
+     * curator_fable_pack.bin lookup (0 neural net weights, 0 MB scratch RAM, 0 cache eviction!).
+     * Full 8.38M TinyLM neural inference stays strictly in Curator OS Menu / AI Studio. */
     CouchLLM llm;
-    if (couch_llm_init(&llm, g_px.couch_model_path, g_px.couch_tok_path) != 0) {
-        fprintf(stderr, "[CuratorCouchAI] Failed to load model=%s tok=%s\n",
-                g_px.couch_model_path, g_px.couch_tok_path);
+    if (couch_fbl_init_only(&llm, g_px.couch_model_path) != 0) {
         return NULL;
     }
 
@@ -401,7 +402,7 @@ static void *couch_worker_main(void *arg) {
         pthread_mutex_unlock(&g_px.couch_mtx);
 
         char reply[160];
-        int n = couch_llm_generate(&llm, prompt, reply, sizeof(reply), 56, 0.42f, seed);
+        int n = couch_fbl_lookup_only(&llm, prompt, reply, sizeof(reply), seed);
         if (n >= 8) {
             if (is_next && g_px.next_rec_path[0] && g_px.next_gi >= 0) {
                 /* Atomically persist pre-baked Next-Game AI pitch for instant 0.1ms Home boot! */
@@ -469,9 +470,8 @@ static void couch_precompute_next_game(void) {
 
     char prompt[320];
     const char *lang_t = g_px.lang_pt ? "<PT>" : "<EN>";
-    const char *cur_t  = g_px.game_title[0] ? g_px.game_title : "Retro Game";
-    snprintf(prompt, sizeof(prompt), "%s %.32s -> %.36s | %.12s | <NEXT> <OUT>",
-             lang_t, cur_t, g_px.next_title, plat_up);
+    snprintf(prompt, sizeof(prompt), "%s %.48s | %.12s | <START> <OUT>",
+             lang_t, g_px.next_title, plat_up);
 
     pthread_mutex_lock(&g_px.couch_mtx);
     if (!g_px.couch_stop && !g_px.couch_req_pending) {
@@ -1077,6 +1077,24 @@ static void ov_render_active_toast(uint8_t *buf, unsigned w, unsigned h, size_t 
 static bool proxy_env_cb(unsigned cmd, void *data) {
     if (cmd == RETRO_ENVIRONMENT_SET_PIXEL_FORMAT && data) {
         g_px.pixel_format = *(const int *)data;
+    } else if (cmd == RETRO_ENVIRONMENT_GET_VARIABLE && data) {
+        struct retro_variable *var = (struct retro_variable *)data;
+        bool ok = g_px.fe_env ? g_px.fe_env(cmd, data) : false;
+        /* picoarch only applies built-in SNES auto-frameskip when the core filename matches snes9x2005/2002.
+         * Supply matching MIPS32 auto-frameskip defaults when running through curator_ra_proxy_libretro.so! */
+        if (var->key && (!ok || !var->value || strcmp(var->value, "disabled") == 0)) {
+            if (strcmp(var->key, "snes9x_2005_frameskip") == 0 ||
+                strcmp(var->key, "snes9x2002_frameskip") == 0) {
+                var->value = "auto";
+                return true;
+            }
+            if (strcmp(var->key, "snes9x_2005_frameskip_interval") == 0 ||
+                strcmp(var->key, "snes9x2002_frameskip_interval") == 0) {
+                var->value = "1";
+                return true;
+            }
+        }
+        return ok;
     } else if (cmd == RETRO_ENVIRONMENT_SET_MEMORY_MAPS && data) {
         const struct retro_memory_map *mm = (const struct retro_memory_map *)data;
         free(g_px.mmap_descs);

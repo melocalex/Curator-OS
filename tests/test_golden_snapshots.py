@@ -39,7 +39,7 @@ SD_ROOT = Path(
 )
 
 # Recorded MIPS32r2 baselines (updated for 80 illustrated Museum features + Sound Museum fast-path)
-BASELINE_MIPS_SO_BYTES = 1859804
+BASELINE_MIPS_SO_BYTES = 1859900
 BASELINE_MIPS_BSS_BYTES = 3294168
 
 W, H = 640, 480

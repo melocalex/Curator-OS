@@ -291,7 +291,9 @@ static int couch_fbl_lookup_prompt(const CouchLLM *ctx, const char *clean_prompt
         if (hit > 0) return hit;
     }
     if (strcmp(tag_up, "START") == 0 || strcmp(tag_up, "LIFE") == 0 ||
-        strcmp(tag_up, "QUIET") == 0 || strcmp(tag_up, "NEXT") == 0) {
+        strcmp(tag_up, "QUIET") == 0 || strcmp(tag_up, "NEXT") == 0 ||
+        strcmp(tag_up, "ACH") == 0 || strcmp(tag_up, "BOSS") == 0 ||
+        strcmp(tag_up, "STAGE") == 0) {
         snprintf(key, sizeof(key), "%s|%s|%s", lang, tag_up, ng);
         int hit = couch_fbl_find_hash(ctx, couch_fnv1a64(key), seed, out_buf, out_cap);
         if (hit > 0) return hit;
@@ -379,6 +381,17 @@ static int couch_llm_init(CouchLLM *ctx, const char *model_path, const char *tok
     return 0;
 }
 
+/* Zero-CPU in-game initializer: mmaps ONLY curator_fable_pack.bin (0 weights, 0 float scratch RAM!).
+ * Prevents L1/L2 cache thrashing on single-core 589 BogoMIPS MIPS 74Kc during live 60 FPS gameplay! */
+static inline int couch_fbl_init_only(CouchLLM *ctx, const char *model_path) {
+    memset(ctx, 0, sizeof(*ctx));
+    ctx->fd = -1;
+    ctx->fbl_fd = -1;
+    if (!model_path) return -1;
+    couch_fbl_try_load(ctx, model_path);
+    return (ctx->fbl_ptr && ctx->fbl_count > 0) ? 0 : -1;
+}
+
 /* Clean UTF-8 Latin text to pure printable ASCII matching training corpus */
 static void couch_ascii_clean(const char *src, char *dst, size_t cap) {
     size_t j = 0;
@@ -413,6 +426,15 @@ static void couch_ascii_clean(const char *src, char *dst, size_t cap) {
         }
     }
     dst[j] = '\0';
+}
+
+static inline int couch_fbl_lookup_only(const CouchLLM *ctx, const char *prompt,
+                                        char *out_buf, size_t out_cap, uint32_t seed) {
+    if (!ctx || !ctx->fbl_ptr || !prompt || !out_buf || out_cap < 16) return 0;
+    out_buf[0] = '\0';
+    char clean_prompt[320];
+    couch_ascii_clean(prompt, clean_prompt, sizeof(clean_prompt));
+    return couch_fbl_lookup_prompt(ctx, clean_prompt, seed, out_buf, out_cap);
 }
 
 /* Greedy longest-match tokenizer over CTK1 vocabulary, strictly preserving <SPECIAL> tokens! */
