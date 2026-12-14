@@ -28,7 +28,7 @@
 
 #include "esp32_ai_llm.h"
 
-#define CTK1_MAX_VOCAB 4096
+#define CTK1_MAX_VOCAB 8192
 #define CTK1_MAX_TOK_LEN 64
 
 typedef struct {
@@ -366,7 +366,12 @@ static int couch_llm_generate(CouchLLM *ctx, const char *raw_prompt,
     size_t out_len = 0;
     uint32_t rng = seed ? seed : (uint32_t)time(NULL);
     for (int step = 0; step < max_new_tokens && pos < max_ctx - 1; step++) {
-        int nxt = couch_sample_token(ctx->scratch.logits, ctx->model.out_vocab, temp, 6, &rng);
+        /* Two-stage sampling: high diversity on opening token, crisp factual copying afterwards */
+        int tk = (step == 0) ? 12 : 4;
+        float st = (step == 0)
+            ? ((temp > 0.10f && temp < 0.75f) ? 0.75f : temp)
+            : ((temp > 0.25f) ? 0.22f : temp);
+        int nxt = couch_sample_token(ctx->scratch.logits, ctx->model.out_vocab, st, tk, &rng);
         if (nxt == (int)ctx->eos_id || nxt == (int)ctx->bos_id || nxt == 0) break;
         const char *piece = (nxt >= 0 && (uint32_t)nxt < ctx->vocab_size) ? ctx->tok_str[nxt] : "";
         /* Stop if model emits a control token like <PT>, <EN>, <OUT> */

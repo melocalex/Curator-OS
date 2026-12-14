@@ -292,7 +292,7 @@
                 <iframe id="romFrame" class="r36-iframe hidden" allow="autoplay"></iframe>
               </div>
               <div class="r36-status">
-                <span id="emuConn">Booting REAL TreeFrogUI...</span>
+                <span id="emuConn">Booting Curator OS...</span>
                 <span id="emuFps">640×480</span>
               </div>
             </div>
@@ -314,7 +314,7 @@
             </div>
           </div>
           <div class="toolbar" style="margin-top:12px;">
-            <button class="primary" onclick="exitToTreeFrogOS()">TreeFrogUI Home (Esc)</button>
+            <button class="primary" onclick="exitToTreeFrogOS()">Curator OS Home (Esc)</button>
             <button id="audioBtn" onclick="toggleAudio()">Enable Sound</button>
             <button onclick="resetEmu()">Reset</button>
           </div>
@@ -1030,8 +1030,11 @@ function _attachBinaryFrameRenderer(ws, label) {
             emuAppId = L.app_id;
             document.getElementById('appSelect').value = emuAppId;
             selectApp(emuAppId, true);
+          } else if (L.name === 'shutdown') {
+            alert('Desligar Console corta a energia real (PMU) no R36HD físico. No simulador do Mac, voltando ao Curator OS.');
+            connectRealFrogUI();
           } else {
-            alert(`"${L.name}" is a pre-compiled MIPS32 port/app that runs natively on your physical R36HD! Returning to TreeFrogUI.`);
+            alert(`"${L.name}" é um binário MIPS32 nativo que roda direto no R36HD físico. Voltando ao Curator OS.`);
             connectRealFrogUI();
           }
         }
@@ -1095,7 +1098,7 @@ function connectRealFrogUI() {
   const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
   const ws = new WebSocket(`${proto}//${location.host}/ws/frogui?root=${encodeURIComponent(currentRoot)}`);
   emuWs = ws;
-  _attachBinaryFrameRenderer(ws, 'REAL TreeFrogUI · ' + currentRoot.split('/').pop());
+  _attachBinaryFrameRenderer(ws, 'Curator OS · ' + currentRoot.split('/').pop());
 }
 
 function connectEmulator(appId) {
