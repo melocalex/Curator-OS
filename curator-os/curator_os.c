@@ -177,7 +177,8 @@ typedef enum {
     SCR_RADAR,
     SCR_BRAZIL_SHELF,
     SCR_FM_SESSION,
-    SCR_LOCADORA
+    SCR_LOCADORA,
+    SCR_WORLD
 } ScreenId;
 
 static int g_input_lock_frames = 0;
@@ -390,7 +391,9 @@ static void nav_pop(void) {
     }
 }
 
+static void cw_close(void);
 static void nav_switch_top_tab(int tab) {
+    cw_close();
     if (g_st.screen == SCR_ARTICLE) article_save_reading_progress(1);
     close_sound_museum();
     res_release_large_slots();
@@ -1067,6 +1070,7 @@ static void act_toggle_favorite(int gi);
 #include "progression.h"
 #include "curator_discover_ui.h"
 #include "ui_home.h"
+#include "ui_world.h"
 
 /* ---- SCREEN 2: LIBRARY (All 9 Consoles + Ports with Pixel-Art Controllers + Cover Mosaics!) ---- */
 static void render_library(const CuratorPalette *P) {
@@ -2355,6 +2359,7 @@ static void act_activate_home_item(int ri, int col) {
                 g_st.sub_tab = 5;
                 curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
                 break;
+            case HOME_WORLD: cw_open(); break;
             case HOME_LOCADORA:
                 locadora_open(0);
                 curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
@@ -2642,6 +2647,8 @@ static void handle_input(void) {
         }
         return;
     }
+
+    if (g_st.screen == SCR_WORLD) { cw_input(); return; }
 
     if (g_v8_oracle_open) {
         int gi = g_v8_oracle_gi;
@@ -3744,6 +3751,7 @@ void retro_init(void) {
     g_fm_pool_cnt = g_fm_seen_head = g_fm_seen_cnt = 0;
     memset(g_home_row_sel, 0, sizeof(g_home_row_sel));
     stage_game = -1; stage_frame = home_moves = 0; home_first_set = 1;
+    g_world_available = access(CW_PACK, R_OK) == 0;
     home_logos = access(SD_ROOT "/frogui/curator/r565/logo", R_OK) == 0;
     rec_load();
     rec_profile();
@@ -3825,6 +3833,7 @@ static size_t read_os_rss_bytes(size_t *out_hwm) {
 }
 
 void retro_deinit(void) {
+    cw_close();
     rec_flush();
     locadora_free_assets();
     close_ra_panel();
@@ -4072,7 +4081,7 @@ void retro_run(void) {
         g_home_hero_timer = 0;
     } else {
         g_idle_frames++;
-        if (g_idle_frames == 3600) g_attract_active = 1; /* 60s idle -> Museum Attract Mode */
+        if (g_idle_frames == 3600 && g_st.screen != SCR_WORLD) g_attract_active = 1; /* 60s idle -> Museum Attract Mode */
     }
 
     /* Refresh USB bridge status from tmpfs (~0.5s) and battery/charging ADC (~2s) */
@@ -4168,7 +4177,7 @@ void retro_run(void) {
     /* 3. Can the picture have changed since the last drawn frame? */
     const CuratorPalette *P = curator_active_palette();
     long minute_now = (long)(time(NULL) / 60);
-    int changed = (raw != 0) || (raw != g_prev_raw) || (g_input_lock_frames > 0)
+    int changed = (g_st.screen == SCR_WORLD && cw.moving) || (raw != 0) || (raw != g_prev_raw) || (g_input_lock_frames > 0)
                || got_vclick || usb_st_changed || batt_changed || home_hero_ticked
                || (idle_po_secs >= 0 && (g_idle_frames % 30u) == 0)
                || art_changed || (g_res.q_cnt > 0)             /* art arrived or is still queued */
@@ -4239,7 +4248,7 @@ void retro_run(void) {
             g_st.screen != SCR_VOICES && g_st.screen != SCR_ENTITIES &&
             g_st.screen != SCR_ENTITY_DETAIL && g_st.screen != SCR_RADAR &&
             g_st.screen != SCR_BRAZIL_SHELF && g_st.screen != SCR_FM_SESSION &&
-            g_st.screen != SCR_LOCADORA) {
+            g_st.screen != SCR_LOCADORA && g_st.screen != SCR_WORLD) {
             render_top_bar(P);
         }
         switch (g_st.screen) {
@@ -4260,6 +4269,7 @@ void retro_run(void) {
             case SCR_BRAZIL_SHELF:  render_cultures_atlas(P); break;
             case SCR_FM_SESSION:    render_fm_session(P); break;
             case SCR_LOCADORA:      render_locadora(P); break;
+            case SCR_WORLD:         cw_draw(P); break;
         }
         }
         focus_ring_flush(g_fb, 0);   /* screen cursor goes under any overlay */
@@ -4931,6 +4941,8 @@ void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int 
 }
 
 void curator_qa_goto(int screen, int param, int sub_tab, int sel) {
+    if (screen == SCR_WORLD) { if (g_world_available && !cw.pack) cw_open(); return; }
+    cw_close();
     g_redraw_frames = REDRAW_SETTLE_FRAMES;
     g_letter_picker_open = g_surprise_open = g_switcher_open = g_error_modal = g_lightbox_open = g_year_picker_open = g_tl_series_picker_open = g_secrets_open = g_ver_exp_open = 0;
     close_ra_panel();
@@ -5062,7 +5074,8 @@ int curator_qa_mem_report(char *out, int out_sz) {
     size_t discovery_b = sizeof(vault_items) + sizeof(vault_seen) + sizeof(vault_positions)
                        + sizeof(rec_history) + sizeof(rec_previous);
     size_t state_b = discovery_b + sizeof(g_res) + sizeof(g_cdb3) + sizeof(g_home_rows) + sizeof(g_series_list) + sizeof(g_hits) + sizeof(g_jplay_list) + model_b + synth_b + v6_b + disc_b;
-    size_t own_tot = idx_b + dos_b + cov_b + hero_b + lb_b + fb_b + state_b;
+    size_t own_tot = idx_b + dos_b + cov_b + hero_b + lb_b + fb_b + state_b
+                   + (cw.pack ? sizeof(CwPack) + 240000 : 0);
     uint64_t avg_us = g_ft_frames ? (g_ft_sum_us / g_ft_frames) : 0;
 
     return snprintf(out, (size_t)out_sz,

@@ -1,0 +1,360 @@
+{
+  "games": {
+    "race": "snes_top_gear",
+    "duo": "sega_streets_of_rage_2"
+  },
+  "maps": {
+    "vila": {
+      "pt": "Vila da Linha",
+      "en": "Vila da Linha",
+      "floor": [1, 9, 23, 16],
+      "solid": [
+        [1, 10, 5, 16],
+        [6, 10, 6, 12],
+        [20, 10, 23, 16]
+      ],
+      "doors": [
+        [4, 8, "lia", 10, 12],
+        [12, 8, "loja", 10, 12],
+        [20, 8, "casa", 10, 12],
+        [20, 13, "banca", 10, 12]
+      ],
+      "spots": [
+        [10, 10, 12, "Nanda", "nanda", "nfeira", "nfim", "nfim"],
+        [16, 14, 15, "Troco", "troco"],
+        [6, 14, 0, "Mangueira / Mango tree", "manga"],
+        [9, 8, 0, "Bicicleta / Bike", "bike"],
+        [14, 8, 0, "Vitrine / Window", "vazia", "vazia", "publica", "vazia"]
+      ]
+    },
+    "lia": {
+      "pt": "Casa da vó Lia",
+      "en": "Grandma Lia's",
+      "floor": [4, 7, 15, 12],
+      "solid": [
+        [7, 7, 9, 9],
+        [11, 7, 13, 9],
+        [14, 7, 15, 7]
+      ],
+      "doors": [
+        [10, 13, "vila", 4, 9]
+      ],
+      "spots": [
+        [6, 8, 14, "Lia", "lia", "convite", "lpub", "lpriv"],
+        [10, 6, 0, "TV", "tv", "convite", "replay", "replay"],
+        [15, 9, 0, "Costura / Sewing", "costura"]
+      ]
+    },
+    "loja": {
+      "pt": "Rebobina",
+      "en": "Rebobina",
+      "floor": [4, 8, 15, 12],
+      "solid": [],
+      "doors": [
+        [10, 13, "vila", 12, 9]
+      ],
+      "spots": [
+        [10, 7, 13, "Dito", "dito", "lembra", "dfim", "dfim"],
+        [3, 10, 0, "Fitas / Tapes", "dupla"],
+        [16, 10, 0, "Fitas / Tapes", "capa"]
+      ]
+    },
+    "casa": {
+      "pt": "Meu quarto",
+      "en": "My room",
+      "floor": [4, 8, 15, 12],
+      "solid": [
+        [10, 8, 11, 8]
+      ],
+      "doors": [
+        [10, 13, "vila", 20, 9]
+      ],
+      "spots": [
+        [11, 8, 0, "TV", "tele", "replay", "replay", "replay"],
+        [13, 7, 0, "Mural / Board", "mural", "mural", "foto", "privada"],
+        [3, 11, 0, "Baú / Chest", "bau"]
+      ]
+    },
+    "banca": {
+      "pt": "Ponto & Vírgula",
+      "en": "Newsstand",
+      "floor": [5, 8, 14, 12],
+      "solid": [],
+      "doors": [
+        [10, 13, "vila", 19, 13]
+      ],
+      "spots": [
+        [4, 10, 0, "Revista / Magazine", "dica"],
+        [9, 7, 0, "Rádio / Radio", "radio"],
+        [15, 10, 0, "Revista / Magazine", "carta"]
+      ]
+    }
+  },
+  "nodes": {
+    "nanda": {
+      "who": "Nanda",
+      "pt": "A vó quer alugar aquele jogo do carro de cima. Lembra qual era?",
+      "en": "Grandma wants the game with the car on top. Remember it?",
+      "options": [
+        ["Da prateleira de cima?", "Top shelf?", "prateleira"],
+        ["Da tela dividida?", "Split screen?", "tela"]
+      ]
+    },
+    "prateleira": {
+      "who": "Nanda",
+      "pt": "Da TV, criatura! O seu Dito deve lembrar. Ele tá atrás daquele balcão desde que eu nasci.",
+      "en": "On the TV, silly! Dito should know. He's been behind that counter my whole life.",
+      "options": []
+    },
+    "tela": {
+      "who": "Nanda",
+      "pt": "Isso! Eu jogava no chão e ela na cadeira boa. Pede o Top Gear ali na Rebobina.",
+      "en": "Yes! I sat on the floor and she got the good chair. Ask for Top Gear at Rebobina.",
+      "options": []
+    },
+    "nfeira": {
+      "who": "Nanda",
+      "pt": "Corre lá na vó. É a casa com flores, à esquerda. Se ela perguntar pela cadeira, eu não vi nada.",
+      "en": "Grandma lives on the left, under the flowers. If she asks about the chair, I saw nothing.",
+      "options": []
+    },
+    "nfim": {
+      "who": "Nanda",
+      "pt": "Você sabe que a cadeira boa era da cozinha, né? Quero ver quem vai devolver.",
+      "en": "That good chair came from the kitchen. Who gets to carry it back?",
+      "options": []
+    },
+    "troco": {
+      "who": "Troco",
+      "pt": "Uma orelha levanta. A outra resolveu dormir mais cinco minutinhos.",
+      "en": "One ear perks up. The other needs five more minutes.",
+      "options": []
+    },
+    "manga": {
+      "who": "Vila da Linha",
+      "pt": "Tem uma manga madura lá em cima. Bem em cima do banco onde o seu Dito almoça.",
+      "en": "There's a ripe mango right over the bench where Dito eats lunch.",
+      "options": []
+    },
+    "bike": {
+      "who": "Nanda",
+      "pt": "A campainha da bicicleta faz o mesmo barulho que a porta da loja. O Dito atende as duas.",
+      "en": "The bell on my bike sounds like the shop door. Dito answers both.",
+      "options": []
+    },
+    "vazia": {
+      "who": "Rebobina",
+      "pt": "Tem lugar pra mais uma foto na vitrine. Uma fita adesiva espera no canto do vidro.",
+      "en": "There's room for one more photo. A piece of tape waits in the corner.",
+      "options": []
+    },
+    "publica": {
+      "who": "Curva Fechada / Hairpin",
+      "pt": "Duas pistas, duas cadeiras. Na segunda linha da ficha, a assinatura da vó em letra caprichada.",
+      "en": "Two lanes, two chairs. Grandma's careful handwriting on the second line.",
+      "options": []
+    },
+    "lia": {
+      "who": "Lia",
+      "pt": "Quero a fita de corrida que eu jogava com a Nanda. O Dito deve ter anotado no caderno da locadora.",
+      "en": "Find the racing game I played with Nanda. Dito might have it in the rental ledger.",
+      "options": []
+    },
+    "tv": {
+      "who": "Lia",
+      "pt": "Olha esse reflexo na televisão. Daqui de baixo não dá pra enxergar uma curva!",
+      "en": "Look at the glare on the TV. From down here you can't see a bend!",
+      "options": []
+    },
+    "dito": {
+      "who": "Dito",
+      "pt": "Uma corrida pra dona Lia? No meu caderno só tem o nome do seu tio.",
+      "en": "A racing game for Lia? Your uncle's the only one in my book.",
+      "options": [
+        ["Mas ele nem jogava!", "He never played!", "fonte"],
+        ["E a minha avó?", "What about Grandma?", "curva"]
+      ]
+    },
+    "fonte": {
+      "who": "Dito",
+      "pt": "Eu sei. Uma vez ele devolveu a fonte da calculadora. E ainda reclamou que sobrou um fio.",
+      "en": "I know. He once returned a calculator charger and complained there was a cable left over.",
+      "options": [
+        ["E a fita?", "And the game?", "fita"]
+      ]
+    },
+    "curva": {
+      "who": "Dito",
+      "pt": "A Lia me ensinou a fazer curva. Nunca fiz ficha pra ela. Quem alugava era seu tio.",
+      "en": "Lia taught me to take corners. I never made her a card. Your uncle did the renting.",
+      "options": [
+        ["Então era qual?", "Which game was it?", "fita"]
+      ]
+    },
+    "fita": {
+      "who": "Dito",
+      "pt": "Top Gear. Leva junto essa ficha em branco. Quem mais jogou tem direito de assinar também.",
+      "en": "Top Gear. Take this blank slip. Everyone who played gets to sign it.",
+      "options": [
+        ["Levar pra vó", "Take it to Lia", "+1:pegou"],
+        ["Ver a ficha do jogo", "Game details", "?race"]
+      ]
+    },
+    "pegou": {
+      "who": "Top Gear",
+      "pt": "Você guardou a fita e o papel. Vó Lia mora na casa com flores, à esquerda da locadora.",
+      "en": "You pocket the game and the slip. Lia lives under the flowers to the left of the shop.",
+      "options": []
+    },
+    "lembra": {
+      "who": "Dito",
+      "pt": "Se a Lia ficar com a pista de cima, você puxa a cortina. Depois me conta por quê.",
+      "en": "If Lia takes the top lane, close the curtains. Tell me why later.",
+      "options": []
+    },
+    "dfim": {
+      "who": "Dito",
+      "pt": "Agora tem duas linhas no caderno. Se aparecer uma turma inteira, eu viro a página.",
+      "en": "My ledger has two lines now. If a whole crowd shows up I'll turn the page.",
+      "options": []
+    },
+    "convite": {
+      "who": "Lia",
+      "pt": "Top Gear! Abre um tantinho a cortina. Tá vendo esse quadrado branco na televisão?",
+      "en": "Top Gear! Open the curtains a bit. See that white square on the TV?",
+      "options": [
+        ["Jogar Top Gear", "Play Top Gear", "!race"],
+        ["Quero ouvir a história", "Tell me the story", "reflexo"]
+      ]
+    },
+    "reflexo": {
+      "who": "Lia",
+      "pt": "Era aí que eu batia! Na cadeira de palha dava pra enxergar a pista de cima. A Nanda avisava as curvas.",
+      "en": "That's where I crashed! From the wicker chair I could see the top lane. Nanda called the turns.",
+      "options": [
+        ["Por que não mudar de lado?", "Why not switch sides?", "cadeira"]
+      ]
+    },
+    "cadeira": {
+      "who": "Lia",
+      "pt": "E perder a cadeira boa? Me dá o lápis. Na ficha, escreve Curva Fechada. Nome de verdade eu uso no posto.",
+      "en": "And lose the good chair? Pass me the pencil. Put Hairpin on the slip. I use my real name at the clinic.",
+      "options": [
+        ["Posso mostrar?", "Can I show it?", "escolha"]
+      ]
+    },
+    "escolha": {
+      "who": "Lia",
+      "pt": "Pode pendurar uma cópia na loja. Ou guarda só pra gente. Mas deixa espaço pra mais um nome.",
+      "en": "You can put a copy in the shop. Or keep it between us. Just leave space for one more name.",
+      "options": [
+        ["Na vitrine da locadora", "In the shop window", "+2:expor"],
+        ["No mural do meu quarto", "On my bedroom wall", "+3:guardar"]
+      ]
+    },
+    "expor": {
+      "who": "Curva Fechada / Hairpin",
+      "pt": "O Dito pendurou a cópia na vitrine. Embaixo já tem outra assinatura. É a letra torta da Nanda.",
+      "en": "Dito hung the copy in the window. There's already another signature in Nanda's crooked handwriting.",
+      "options": []
+    },
+    "guardar": {
+      "who": "Curva Fechada / Hairpin",
+      "pt": "A ficha ganhou um lugar no seu quarto. No verso, a Nanda escreveu “devolve a cadeira da cozinha!”",
+      "en": "Your slip is up in your room. Nanda wrote “bring back the kitchen chair!” on the back.",
+      "options": []
+    },
+    "lpub": {
+      "who": "Lia",
+      "pt": "O Dito me pediu autógrafo outra vez. Dessa vez era a conta.",
+      "en": "Dito asked for my autograph again. This time it was the bill.",
+      "options": []
+    },
+    "lpriv": {
+      "who": "Lia",
+      "pt": "Você guardou o papel? Ótimo. Agora me ajuda a levar a cadeira pra cozinha.",
+      "en": "Kept the slip? Good. Now help me take the chair back.",
+      "options": []
+    },
+    "replay": {
+      "who": "Top Gear",
+      "pt": "A cadeira de palha tá livre. Quem fica com a pista de cima?",
+      "en": "The wicker chair is free. Who gets the top lane?",
+      "options": [
+        ["Jogar Top Gear", "Play Top Gear", "!race"],
+        ["Ver ficha", "Game details", "?race"]
+      ]
+    },
+    "dupla": {
+      "who": "Dito",
+      "pt": "Essa aqui é pra jogar com a Nanda. Um de cada lado da rua. Combinado?",
+      "en": "This one's for you and Nanda. One on each side of the street. Deal?",
+      "options": [
+        ["Jogar Streets of Rage 2", "Play Streets of Rage 2", "!duo"],
+        ["Ver ficha", "Game details", "?duo"]
+      ]
+    },
+    "capa": {
+      "who": "Dito",
+      "pt": "A caixa mais gasta? É a que mais sai. Todo mundo vira pra ler o verso.",
+      "en": "The most worn box? Our most popular one. Everyone turns it over to read the back.",
+      "options": [
+        ["Olhar a fita", "Take a look", "?duo"]
+      ]
+    },
+    "costura": {
+      "who": "Lia",
+      "pt": "Não pisa nesse pedal, senão a cortina sai de calça comprida.",
+      "en": "Don't step on that pedal or the curtain will end up in trousers.",
+      "options": []
+    },
+    "tele": {
+      "who": "Rosa",
+      "pt": "Bilhete na TV: sua vó telefonou duas vezes. A fita do carro de cima. Não esquece!",
+      "en": "Note on the TV: Grandma called twice. The game with the car on top. Don't forget!",
+      "options": []
+    },
+    "mural": {
+      "who": "Meu quarto / My room",
+      "pt": "Dois ingressos de cinema e uma tachinha esperando a próxima lembrança.",
+      "en": "Two movie tickets and a pin waiting for another memory.",
+      "options": []
+    },
+    "foto": {
+      "who": "Nanda",
+      "pt": "Uma foto de duas cadeiras vazias. A vó levantou bem na hora do clique.",
+      "en": "A picture of two empty chairs. Grandma stood up just as the shutter clicked.",
+      "options": []
+    },
+    "privada": {
+      "who": "Curva Fechada / Hairpin",
+      "pt": "Na segunda linha, alguém escreveu seu nome também.",
+      "en": "Someone added your name on the second line.",
+      "options": []
+    },
+    "bau": {
+      "who": "Nanda",
+      "pt": "Meu segundo controle! Eu sabia que tinha emprestado pra alguém.",
+      "en": "My spare controller! I knew I'd lent it to someone.",
+      "options": []
+    },
+    "dica": {
+      "who": "Ponto & Vírgula",
+      "pt": "Guia de férias, página 12. Dica de corrida: se bater sempre no mesmo lugar, mude a TV de posição.",
+      "en": "Summer guide, page 12. Racing tip: if you always crash in the same spot, move the TV.",
+      "options": []
+    },
+    "radio": {
+      "who": "Rádio / Radio",
+      "pt": "A próxima música vai pra uma piloto da Vila. Ela pediu pra não dizer o nome. Um beijo, dona Lia!",
+      "en": "Our next song is for a local racer. She wanted to stay anonymous. Love you, Lia!",
+      "options": []
+    },
+    "carta": {
+      "who": "Nanda",
+      "pt": "Na seção de cartas, alguém desenhou duas pistas. Uma mancha de café cobre a curva de baixo.",
+      "en": "Someone drew two lanes on the letters page. A coffee stain covers the lower bend.",
+      "options": []
+    }
+  }
+}

@@ -1,0 +1,111 @@
+/* Local desktop playtest. Link against a preview build with an isolated SD_ROOT. */
+#include <SDL.h>
+#include "libretro.h"
+
+extern void curator_qa_goto(int, int, int, int);
+extern int curator_qa_screen(void);
+extern void curator_qa_set_prefs(int,int,int,int,int);
+
+static SDL_Texture *texture;
+static SDL_AudioDeviceID audio;
+static unsigned buttons;
+static bool done;
+
+static bool environment(unsigned cmd, void *data) {
+    (void)data;
+    if (cmd == RETRO_ENVIRONMENT_SHUTDOWN) done = true;
+    return cmd == RETRO_ENVIRONMENT_SET_PIXEL_FORMAT || cmd == RETRO_ENVIRONMENT_SHUTDOWN;
+}
+static void video(const void *data, unsigned w, unsigned h, size_t pitch) {
+    if (data && w == 640 && h == 480) SDL_UpdateTexture(texture, NULL, data, (int)pitch);
+}
+static size_t samples(const int16_t *data, size_t frames) {
+    if (audio && SDL_GetQueuedAudioSize(audio) < 16384) SDL_QueueAudio(audio, data, frames*4);
+    return frames;
+}
+static void sample(int16_t left, int16_t right) {
+    int16_t pair[] = {left,right};
+    samples(pair,1);
+}
+static void poll(void) {}
+static int16_t input(unsigned port, unsigned device, unsigned index, unsigned id) {
+    (void)index;
+    return !port && device == RETRO_DEVICE_JOYPAD && id < 16 && (buttons & (1u<<id));
+}
+static unsigned keys(SDL_GameController *pad) {
+    const Uint8 *k = SDL_GetKeyboardState(NULL);
+    static const SDL_Scancode map[] = {
+        SDL_SCANCODE_X, SDL_SCANCODE_Y, SDL_SCANCODE_TAB, SDL_SCANCODE_SPACE,
+        SDL_SCANCODE_UP, SDL_SCANCODE_DOWN, SDL_SCANCODE_LEFT, SDL_SCANCODE_RIGHT,
+        SDL_SCANCODE_Z, SDL_SCANCODE_C, SDL_SCANCODE_Q, SDL_SCANCODE_E
+    };
+    static const SDL_GameControllerButton padmap[] = {
+        SDL_CONTROLLER_BUTTON_B, SDL_CONTROLLER_BUTTON_Y, SDL_CONTROLLER_BUTTON_BACK, SDL_CONTROLLER_BUTTON_START,
+        SDL_CONTROLLER_BUTTON_DPAD_UP, SDL_CONTROLLER_BUTTON_DPAD_DOWN, SDL_CONTROLLER_BUTTON_DPAD_LEFT, SDL_CONTROLLER_BUTTON_DPAD_RIGHT,
+        SDL_CONTROLLER_BUTTON_A, SDL_CONTROLLER_BUTTON_X, SDL_CONTROLLER_BUTTON_LEFTSHOULDER, SDL_CONTROLLER_BUTTON_RIGHTSHOULDER
+    };
+    unsigned mask = 0;
+    for (int i=0;i<12;i++) if (k[map[i]] || (pad && SDL_GameControllerGetButton(pad,padmap[i]))) mask |= 1u<<i;
+    if (k[SDL_SCANCODE_RETURN]) mask |= 1u<<8;
+    if (k[SDL_SCANCODE_ESCAPE]) mask |= 1;
+    return mask;
+}
+int main(int argc, char **argv) {
+    bool test = argc > 1 && !strcmp(argv[1],"--test");
+    if (SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMECONTROLLER)) return 1;
+    SDL_Window *window = SDL_CreateWindow("Curator World    |    Setas   ·   Z conversar   ·   X voltar   ·   Y caderno",
+        SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED, 640,480,
+        SDL_WINDOW_ALLOW_HIGHDPI | SDL_WINDOW_RESIZABLE | (test ? SDL_WINDOW_HIDDEN : 0));
+    SDL_Renderer *r = SDL_CreateRenderer(window,-1,0);
+    if (!r) return 2;
+    SDL_RenderSetLogicalSize(r,640,480);
+    SDL_RenderSetIntegerScale(r,SDL_TRUE);
+    texture = SDL_CreateTexture(r,SDL_PIXELFORMAT_RGB565,SDL_TEXTUREACCESS_STREAMING,640,480);
+    if (!texture) return 3;
+    SDL_GameController *pad = SDL_GameControllerOpen(0);
+    SDL_AudioSpec spec = {.freq=44100, .format=AUDIO_S16SYS, .channels=2, .samples=1024};
+    if (!SDL_InitSubSystem(SDL_INIT_AUDIO)) audio = SDL_OpenAudioDevice(NULL,0,&spec,NULL,0);
+    if (audio) SDL_PauseAudioDevice(audio,0);
+    retro_set_environment(environment);
+    retro_set_video_refresh(video);
+    retro_set_audio_sample(sample);
+    retro_set_audio_sample_batch(samples);
+    retro_set_input_poll(poll);
+    retro_set_input_state(input);
+    retro_init();
+    retro_load_game(NULL);
+    curator_qa_set_prefs(1,1,0,0,0);
+    curator_qa_goto(0,0,0,0);
+    curator_qa_goto(17,0,0,0);
+    int result = curator_qa_screen() == 17 ? 0 : 4;
+    double deadline = SDL_GetTicks();
+    for (int tick=0; !done && !result; tick++) {
+        SDL_Event e;
+        while (SDL_PollEvent(&e)) {
+            if (e.type == SDL_QUIT) done = true;
+            if (e.type == SDL_CONTROLLERDEVICEADDED && !pad) pad = SDL_GameControllerOpen(e.cdevice.which);
+            if (e.type == SDL_CONTROLLERDEVICEREMOVED && pad && !SDL_GameControllerGetAttached(pad)) {
+                SDL_GameControllerClose(pad);
+                pad = NULL;
+            }
+        }
+        buttons = test ? 0 : keys(pad);
+        retro_run();
+        SDL_RenderClear(r);
+        SDL_RenderCopy(r,texture,NULL,NULL);
+        SDL_RenderPresent(r);
+        if (!curator_qa_screen() || (test && tick == 5)) break;
+        deadline += 1000.0/60;
+        double wait = deadline-SDL_GetTicks();
+        if (wait > 0) SDL_Delay((Uint32)wait);
+        else if (wait < -100) deadline = SDL_GetTicks();
+    }
+    retro_deinit();
+    if (pad) SDL_GameControllerClose(pad);
+    if (audio) SDL_CloseAudioDevice(audio);
+    SDL_DestroyTexture(texture);
+    SDL_DestroyRenderer(r);
+    SDL_DestroyWindow(window);
+    SDL_Quit();
+    return result;
+}
