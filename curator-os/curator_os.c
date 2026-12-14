@@ -4185,7 +4185,8 @@ void retro_run(void) {
     /* Animated screens: Series backdrop at 30 Hz; Sound Museum uses ultra-fast partial-rect
      * VU-bar repaint at 10 Hz (<0.2 ms on MIPS 74Kc) so full-screen redraws NEVER cause ALSA audio crackle! */
     int anim = !g_attract_active && !g_prefs.reduce_motion && (g_usb_poll_tick & 1u)
-            && (g_st.screen == SCR_SERIES_DETAIL && !P->is_hc && !g_prefs.static_bg);
+            && ((g_st.screen == SCR_SERIES_DETAIL && !P->is_hc && !g_prefs.static_bg)
+                || g_st.screen == SCR_LOCADORA);
     int sm_bars_only = !g_attract_active && !g_prefs.reduce_motion && !changed
             && g_redraw_frames == 0 && g_sound_museum_open && sound_museum_is_playing()
             && ((g_usb_poll_tick % 6u) == 0);

@@ -17,6 +17,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <stdio.h>
+#include <math.h>
 
 #define LOC_SHELF_COUNT 6
 #define LOC_MAX_ITEMS   512
@@ -32,6 +33,9 @@ static int       g_loc_fbl_ready = 0;
 static int       g_loc_shelf = 0;
 static int       g_loc_sel   = 0;
 static int       g_loc_flipped = 0;
+static float     g_loc_flip_deg = 0.0f;    /* Current smooth 3D flip yaw (0..180 deg) */
+static float     g_loc_spin_off = 0.0f;    /* Interactive L2/R2 spin + carousel swing momentum */
+static float     g_loc_anim_t   = 0.0f;    /* Gentle 3D turntable idle sway clock */
 static int       g_loc_op_idx  = 0;
 static int       g_loc_items[LOC_MAX_ITEMS];
 static int       g_loc_count = 0;
@@ -158,6 +162,8 @@ static void locadora_rebuild_shelf(void) {
     if (g_loc_sel < 0) g_loc_sel = 0;
     g_loc_dirty = 0;
     g_loc_flipped = 0;
+    g_loc_flip_deg = 0.0f;
+    g_loc_spin_off = 0.0f;
     g_loc_op_idx = 0;
     g_loc_cached_gi = -1;
 }
@@ -256,21 +262,37 @@ static void loc_draw_backdrop(const CuratorPalette *P) {
     }
 }
 
-/* Draw a physical 2.5D plastic rental clamshell case tightly matched to the cover's TRUE proportions! */
+/* Scale an RGB565 pixel brightness by mul/256 (fast integer shading for 3D perspective faces) */
+static inline uint16_t loc_shade565(uint16_t px, int mul) {
+    if (mul >= 252) return px;
+    if (mul < 48) mul = 48;
+    int r = (((px >> 11) & 31) * mul) >> 8;
+    int g = (((px >> 5) & 63) * mul) >> 8;
+    int b = ((px & 31) * mul) >> 8;
+    return (uint16_t)((r << 11) | (g << 5) | b);
+}
+
+/* Draw a TRUE 3D-ROTATING plastic rental clamshell case with perspective foreshortening,
+ * trapezoidal vertical taper, dynamic rotating extruded spine, glossy plastic sheen sweep,
+ * and smooth 180-degree front-to-back flip! */
 static void loc_draw_case_3d(const CuratorPalette *P, int gi, int cx, int bottom_y,
-                             int max_w, int max_h, int spine_w, int spine_left, int is_hero, int flipped) {
+                             int max_w, int max_h, int depth_px, float yaw_deg, int is_hero) {
     int pt = (g_prefs.language == LANG_PT);
 
-    /* Query actual cover image first so the 3D case wraps its EXACT real aspect ratio (ZERO black bars!) */
+    /* Query actual cover image first (sync for all 5 visible boxes; fallback to gameplay art if no cover!) */
     char cov_p[256] = {0};
     const ResImgSlot *cov_slot = NULL;
     gm_art_path(gi, RES_VAR_CARD, cov_p, sizeof(cov_p));
     if (cov_p[0]) {
-        /* Sync-load hero + immediate neighbors so all visible 3D cases know exact art proportions */
-        (void)res_art_query(cov_p, RES_VAR_CARD, (is_hero || max_w >= 115) ? 1 : 0, &cov_slot);
+        (void)res_art_query(cov_p, RES_VAR_CARD, 1, &cov_slot);
+    }
+    if (!cov_slot || !cov_slot->pixels) {
+        gm_gameplay_path(gi, 0, cov_p, sizeof(cov_p));
+        if (cov_p[0]) {
+            (void)res_art_query(cov_p, RES_VAR_CARD, 1, &cov_slot);
+        }
     }
 
-    /* Detect any baked letterbox/pillarbox black borders inside the loaded R565 card */
     int crop_x0 = 0, crop_y0 = 0, crop_w = 0, crop_h = 0;
     int nat_w = 116, nat_h = 160;
     if (cov_slot && cov_slot->pixels && cov_slot->w > 8 && cov_slot->h > 8) {
@@ -329,7 +351,6 @@ static void loc_draw_case_3d(const CuratorPalette *P, int gi, int cx, int bottom
         else { nat_w = 114; nat_h = 158; }
     }
 
-    /* Fit tightly inside (max_w - pad*2, max_h - pad*2) preserving exact native proportions */
     int pad = is_hero ? 4 : 3;
     int avail_w = max_w - pad * 2;
     int avail_h = max_h - pad * 2;
@@ -342,126 +363,223 @@ static void loc_draw_case_3d(const CuratorPalette *P, int gi, int cx, int bottom
     if (art_w < 54) art_w = 54;
     if (art_h < 54) art_h = 54;
 
-    /* For flipped back cover, ensure enough vertical space for screenshot + yellow note */
-    if (is_hero && flipped && art_h < 136) {
+    /* Normalize yaw to [-180, 180) */
+    while (yaw_deg >= 180.0f) yaw_deg -= 360.0f;
+    while (yaw_deg < -180.0f) yaw_deg += 360.0f;
+    float rad = yaw_deg * 0.0174532925f;
+    float c = cosf(rad);
+    float s = sinf(rad);
+    int show_back = (c < 0.0f);
+    float abs_c = fabsf(c);
+    float abs_s = fabsf(s);
+
+    if (is_hero && show_back && art_h < 136) {
         art_h = 136;
-        if (art_w < 138) art_w = 138;
+        if (art_w < 142) art_w = 142;
     }
 
-    int w = art_w + pad * 2;
-    int h = art_h + pad * 2;
-    int total_w = w + spine_w;
-    int x0 = cx - total_w / 2;
-    int y0 = bottom_y - h;
-    int face_x = spine_left ? (x0 + spine_w) : x0;
-    int spine_x = spine_left ? x0 : (x0 + w);
+    int full_w = art_w + pad * 2;
+    int full_h = art_h + pad * 2;
+
+    /* True 3D projected widths of face & spine */
+    int face_pw = (int)(full_w * abs_c + 0.5f);
+    int spine_pw = (int)(depth_px * abs_s + (is_hero ? 5.0f : 3.0f));
+    if (spine_pw < 4) spine_pw = 4;
+    int total_pw = face_pw + spine_pw;
+
+    /* Which side is the visible spine on?
+     * When yaw > 0 (turned right), left edge comes toward viewer & spine shows on LEFT if showing front! */
+    int spine_on_left = (c >= 0.0f) ? (s >= 0.0f) : (s < 0.0f);
+    int x0 = cx - total_pw / 2;
+    int y_mid = bottom_y - full_h / 2;
+
+    int face_x0  = spine_on_left ? (x0 + spine_pw) : x0;
+    int spine_x0 = spine_on_left ? x0 : (x0 + face_pw);
+
+    /* True trapezoidal vertical perspective: closer vertical edge is taller, far edge shorter! */
+    int persp_dy = (int)(abs_s * (float)full_h * 0.085f);
+    if (persp_dy > 16) persp_dy = 16;
+    /* Shared hinge corner between spine and face is the CLOSEST edge to the camera! */
+    int h_near = full_h + persp_dy;
+    int h_far_face = full_h - persp_dy;
+    int h_far_spine = full_h - (persp_dy * 6) / 10;
+
+    int face_h_l  = spine_on_left ? h_near : h_far_face;
+    int face_h_r  = spine_on_left ? h_far_face : h_near;
+    int spine_h_l = spine_on_left ? h_far_spine : h_near;
+    int spine_h_r = spine_on_left ? h_near : h_far_spine;
 
     uint16_t sp_body, sp_hi, sp_stripe;
     loc_spine_colors(gm_plat_id(gi), &sp_body, &sp_hi, &sp_stripe);
 
-    /* 1. Grounded contact + cast shadow on the wooden counter */
-    fill_rounded(g_fb, x0 - 4, bottom_y - 3, total_w + 14, 10, 4, RGB565(8, 5, 4), is_hero ? 195 : 145);
-    fill_rounded(g_fb, x0 + 6, y0 + 6, total_w, h, 4, RGB565(8, 5, 4), is_hero ? 115 : 80);
+    /* 1. Grounded contact + perspective cast shadow on the wooden counter */
+    fill_rounded(g_fb, x0 - 4, bottom_y - 3, total_pw + 12, 10, 4, RGB565(8, 5, 4), is_hero ? 195 : 140);
 
-    /* 2. 3D Extruded Plastic Spine matching the exact box height */
-    fill_rect(g_fb, spine_x, y0 + 2, spine_w, h - 4, sp_body);
-    fill_rect(g_fb, spine_x + 1, y0 + 1, spine_w - 2, 2, sp_hi);
-    fill_rect(g_fb, spine_x + (spine_left ? 1 : spine_w - 2), y0 + 2, 2, h - 4, sp_hi);
-    fill_rect(g_fb, spine_x + 1, y0 + 12, spine_w - 2, 6, sp_stripe);
-    fill_rect(g_fb, spine_x + 1, bottom_y - 18, spine_w - 2, 4, RGB565(242, 212, 92));
-    int hinge_x = spine_left ? face_x : (face_x + w - 1);
-    fill_rect(g_fb, hinge_x, y0, 2, h, RGB565(12, 12, 16));
+    /* 2. Perspective-Rendered 3D Extruded Plastic Spine */
+    int spine_shade = 175 + (int)(abs_s * 75.0f);
+    if (!is_hero) spine_shade = (spine_shade * 170) >> 8;
+    uint16_t sp_b_s = loc_shade565(sp_body, spine_shade);
+    uint16_t sp_h_s = loc_shade565(sp_hi, spine_shade);
+    uint16_t sp_st_s = loc_shade565(sp_stripe, spine_shade);
+    uint16_t sp_yel_s = loc_shade565(RGB565(242, 212, 92), spine_shade);
 
-    /* 3. Tight Plastic Clamshell Outer Frame (zero wasted black margin!) */
-    uint16_t shell_c = RGB565(24, 24, 30);
-    fill_rounded(g_fb, face_x, y0, w, h, 4, shell_c, 255);
-    int art_x = face_x + pad, art_y = y0 + pad;
-
-    if (is_hero && flipped) {
-        /* BACK COVER VIEW: gameplay screenshot + technical specs + yellow sticky note! */
-        fill_rect(g_fb, art_x, art_y, art_w, art_h, RGB565(22, 28, 42));
-        char gp[160];
-        gm_gameplay_path(gi, 0, gp, sizeof(gp));
-        const ResImgSlot *slot = NULL;
-        int shot_h = (art_h * 48) / 100;
-        if (gp[0] && res_art_query(gp, RES_VAR_CARD, 1, &slot) == RES_ST_READY && slot) {
-            res_blit_contained(g_fb, P, slot, art_x + 3, art_y + 3, art_w - 6, shot_h, 0);
-        } else {
-            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, art_x + 3, art_y + 3, art_w - 6, shot_h, 0);
-        }
-        stroke_rounded(g_fb, art_x + 3, art_y + 3, art_w - 6, shot_h, 2, 1, RGB565(100, 120, 150));
-
-        int sy = art_y + shot_h + 6;
-        char spec[64];
-        int yr = gm_year(gi);
-        snprintf(spec, sizeof(spec), "%s · %d", gm_plat_name(gi), yr > 0 ? yr : 1994);
-        draw_role_text(g_fb, art_x + 5, sy, art_w - 10, spec, RGB565(246, 206, 98), TYPE_BADGE);
-        sy += 17;
-
-        int ny = sy, nh = art_y + art_h - ny - 3;
-        if (nh >= 26) {
-            fill_rounded(g_fb, art_x + 4, ny, art_w - 8, nh, 3, RGB565(246, 224, 126), 255);
-            fill_rect(g_fb, art_x + 4, ny, art_w - 8, 4, RGB565(214, 182, 74));
-            const char *gn = gm_genre(gi);
-            char btxt[96];
-            snprintf(btxt, sizeof(btxt), "%s · %s",
-                     gn[0] ? gn : (pt ? "Clássico" : "Classic"),
-                     ra_has_verified_set(gi) ? (pt ? "Conquistas RA" : "RA Trophies")
-                                             : (pt ? "Fita Testada" : "Tested Cart"));
-            draw_role_wrapped_clean(g_fb, art_x + 8, ny + 7, art_w - 16, 2, btxt,
-                                    RGB565(34, 24, 12), TYPE_BADGE, ny, ny + nh);
-        }
-    } else {
-        /* FRONT COVER VIEW: full-bleed cover art loyal to the exact non-black card proportions! */
-        if (cov_slot && cov_slot->pixels && crop_w > 0 && crop_h > 0) {
-            int sw = (int)cov_slot->w;
-            for (int dy = 0; dy < art_h; dy++) {
-                int py = art_y + dy;
-                if (py < 0 || py >= C_H) continue;
-                int sy = crop_y0 + (dy * crop_h) / art_h;
-                const uint16_t *srow = cov_slot->pixels + sy * sw;
-                uint16_t *drow = g_fb + py * C_W;
-                for (int dx = 0; dx < art_w; dx++) {
-                    int px = art_x + dx;
-                    if (px < 0 || px >= C_W) continue;
-                    int sx = crop_x0 + (dx * crop_w) / art_w;
-                    drow[px] = srow[sx];
-                }
-            }
-        } else {
-            draw_game_cover(g_fb, P, gi, RES_VAR_CARD, art_x, art_y, art_w, art_h, 0);
-        }
-
-        /* Subtle glossy plastic sheen across the top & right edge */
-        fill_rect_alpha(g_fb, art_x, art_y, art_w, 5, RGB565(255, 255, 255), is_hero ? 36 : 20);
-        fill_rect_alpha(g_fb, art_x + art_w - 18, art_y + 5, 13, art_h - 10, RGB565(255, 255, 255), is_hero ? 20 : 10);
-
-        if (!is_hero) {
-            fill_rect_alpha(g_fb, x0, y0, total_w, h, RGB565(12, 10, 16), 86);
-        } else {
-            /* Authentic Yellow Rental Inventory Sticker on top-right of hero box! */
-            char code[24];
-            snprintf(code, sizeof(code), "#%03d", (gi * 37 + 11) % 999);
-            int sw = 48, sh = 30;
-            int sx = face_x + w - sw - 5, sy = y0 + 5;
-            fill_rounded(g_fb, sx, sy, sw, sh, 3, RGB565(252, 218, 86), 245);
-            stroke_rounded(g_fb, sx, sy, sw, sh, 3, 1, RGB565(168, 122, 24));
-            draw_role_text(g_fb, sx + 5, sy + 1, sw - 6, "48H", RGB565(148, 24, 18), TYPE_BADGE);
-            draw_role_text(g_fb, sx + 5, sy + 15, sw - 6, code, RGB565(28, 22, 14), TYPE_BADGE);
-
-            /* Gold RA trophy pill on bottom-left (never collides with baked PT-BR cover flag!) */
-            if (ra_has_verified_set(gi)) {
-                fill_rounded(g_fb, art_x + 4, art_y + art_h - 21, 28, 17, 3, RGB565(242, 186, 54), 245);
-                draw_role_text(g_fb, art_x + 9, art_y + art_h - 19, 22, "RA", RGB565(24, 18, 8), TYPE_BADGE);
-            }
+    for (int dx = 0; dx < spine_pw; dx++) {
+        int px = spine_x0 + dx;
+        if (px < 0 || px >= C_W) continue;
+        int col_h = (spine_pw > 1) ? (spine_h_l + ((spine_h_r - spine_h_l) * dx) / (spine_pw - 1)) : spine_h_l;
+        int cy0 = y_mid - col_h / 2;
+        int cy1 = cy0 + col_h;
+        int is_edge = (dx == 0 || dx == spine_pw - 1);
+        int is_hi = spine_on_left ? (dx == 1) : (dx == spine_pw - 2);
+        for (int py = cy0; py < cy1; py++) {
+            if (py < 0 || py >= C_H) continue;
+            int rel = py - cy0;
+            uint16_t col = sp_b_s;
+            if (is_edge || rel == 0 || rel == col_h - 1) col = RGB565(14, 14, 18);
+            else if (is_hi) col = sp_h_s;
+            else if (rel >= 12 && rel < 19) col = sp_st_s;
+            else if (rel >= col_h - 19 && rel < col_h - 14) col = sp_yel_s;
+            g_fb[py * C_W + px] = col;
         }
     }
 
-    /* Warm golden spotlight rim on selected cartridge */
-    if (is_hero) {
-        stroke_rounded(g_fb, x0 - 1, y0 - 1, total_w + 2, h + 2, 5, 2, RGB565(255, 214, 112));
-    } else {
-        stroke_rounded(g_fb, face_x, y0, w, h, 4, 1, RGB565(64, 58, 52));
+    /* 3. Perspective-Rendered 3D Front / Back Face (true column-by-column texture trapezoid!) */
+    if (face_pw >= 4) {
+        int face_shade = 160 + (int)(abs_c * 96.0f);
+        if (!is_hero) face_shade = (face_shade * 168) >> 8;
+        uint16_t rim_c = is_hero ? RGB565(255, 214, 112) : RGB565(68, 62, 56);
+        uint16_t shell_c = loc_shade565(RGB565(24, 24, 30), face_shade);
+
+        /* Moving plastic specular glare band position tied to real 3D yaw angle! */
+        int glare_x = (int)((0.5f + s * 0.65f) * (float)face_pw);
+
+        if (show_back) {
+            /* BACK COVER: perspective-rendered dark blue back sleeve + gameplay shot + yellow post-it! */
+            char gp[160];
+            gm_gameplay_path(gi, 0, gp, sizeof(gp));
+            const ResImgSlot *gslot = NULL;
+            if (gp[0]) (void)res_art_query(gp, RES_VAR_CARD, 1, &gslot);
+            uint16_t back_bg = loc_shade565(RGB565(22, 28, 42), face_shade);
+            uint16_t note_bg = loc_shade565(RGB565(246, 224, 126), face_shade);
+            uint16_t note_top = loc_shade565(RGB565(214, 182, 74), face_shade);
+
+            for (int dx = 0; dx < face_pw; dx++) {
+                int px = face_x0 + dx;
+                if (px < 0 || px >= C_W) continue;
+                int col_h = (face_pw > 1) ? (face_h_l + ((face_h_r - face_h_l) * dx) / (face_pw - 1)) : face_h_l;
+                int cy0 = y_mid - col_h / 2;
+                int cy1 = cy0 + col_h;
+                int in_shot_x = (dx >= pad + 3 && dx < face_pw - pad - 3);
+                int shot_y0 = pad + 4;
+                int shot_y1 = (col_h * 52) / 100;
+                int note_y0 = (col_h * 66) / 100;
+                int note_y1 = col_h - pad - 4;
+                int sx_g = (gslot && gslot->pixels && face_pw > pad * 2 + 6)
+                    ? (((dx - pad - 3) * (int)gslot->w) / (face_pw - pad * 2 - 6)) : 0;
+                if (gslot && sx_g >= (int)gslot->w) sx_g = (int)gslot->w - 1;
+                if (sx_g < 0) sx_g = 0;
+
+                for (int py = cy0; py < cy1; py++) {
+                    if (py < 0 || py >= C_H) continue;
+                    int rel = py - cy0;
+                    uint16_t col = shell_c;
+                    if (dx == 0 || dx == face_pw - 1 || rel == 0 || rel == col_h - 1) {
+                        col = rim_c;
+                    } else if (dx >= pad && dx < face_pw - pad && rel >= pad && rel < col_h - pad) {
+                        col = back_bg;
+                        if (in_shot_x && rel >= shot_y0 && rel < shot_y1 && gslot && gslot->pixels && shot_y1 > shot_y0) {
+                            int sy_g = ((rel - shot_y0) * (int)gslot->h) / (shot_y1 - shot_y0);
+                            if (sy_g >= (int)gslot->h) sy_g = (int)gslot->h - 1;
+                            col = loc_shade565(gslot->pixels[sy_g * gslot->w + sx_g], face_shade);
+                        } else if (in_shot_x && rel >= note_y0 && rel < note_y1) {
+                            col = (rel < note_y0 + 4) ? note_top : note_bg;
+                        }
+                    }
+                    g_fb[py * C_W + px] = col;
+                }
+            }
+            /* Overlay crisp readable specs & yellow post-it copy once back face is >65% facing us */
+            if (is_hero && abs_c > 0.65f) {
+                int cy0_c = y_mid - full_h / 2;
+                int sy_txt = cy0_c + (full_h * 54) / 100;
+                char spec[64];
+                int yr = gm_year(gi);
+                snprintf(spec, sizeof(spec), "%s · %d", gm_plat_name(gi), yr > 0 ? yr : 1994);
+                draw_role_text(g_fb, face_x0 + pad + 5, sy_txt, face_pw - pad * 2 - 10,
+                               spec, RGB565(246, 206, 98), TYPE_BADGE);
+                int ny = cy0_c + (full_h * 66) / 100 + 6;
+                const char *gn = gm_genre(gi);
+                char btxt[96];
+                snprintf(btxt, sizeof(btxt), "%s · %s",
+                         gn[0] ? gn : (pt ? "Clássico" : "Classic"),
+                         ra_has_verified_set(gi) ? (pt ? "Troféus RA" : "RA Trophies")
+                                                 : (pt ? "Fita Testada" : "Tested Cart"));
+                draw_role_wrapped_clean(g_fb, face_x0 + pad + 7, ny, face_pw - pad * 2 - 14, 2,
+                                        btxt, RGB565(34, 24, 12), TYPE_BADGE, ny - 2, cy0_c + full_h - pad);
+            }
+        } else {
+            /* FRONT COVER: true 3D trapezoidal full-bleed cover art + moving glossy specular sweep! */
+            int sw = (cov_slot && cov_slot->pixels) ? (int)cov_slot->w : 0;
+            int inner_w = face_pw - pad * 2;
+            if (inner_w < 1) inner_w = 1;
+
+            for (int dx = 0; dx < face_pw; dx++) {
+                int px = face_x0 + dx;
+                if (px < 0 || px >= C_W) continue;
+                int col_h = (face_pw > 1) ? (face_h_l + ((face_h_r - face_h_l) * dx) / (face_pw - 1)) : face_h_l;
+                int cy0 = y_mid - col_h / 2;
+                int cy1 = cy0 + col_h;
+                int inner_h = col_h - pad * 2;
+                if (inner_h < 1) inner_h = 1;
+
+                int in_art_x = (dx >= pad && dx < face_pw - pad);
+                int sx = (in_art_x && sw > 0 && crop_w > 0)
+                    ? (crop_x0 + ((dx - pad) * crop_w) / inner_w) : 0;
+                if (sw > 0 && sx >= sw) sx = sw - 1;
+
+                int glare_dist = abs(dx - glare_x);
+                int has_glare = (is_hero && glare_dist < 11);
+
+                for (int py = cy0; py < cy1; py++) {
+                    if (py < 0 || py >= C_H) continue;
+                    int rel = py - cy0;
+                    uint16_t col = shell_c;
+                    if (dx == 0 || dx == face_pw - 1 || rel == 0 || rel == col_h - 1) {
+                        col = rim_c;
+                    } else if (in_art_x && rel >= pad && rel < col_h - pad && sw > 0 && crop_h > 0) {
+                        int sy = crop_y0 + ((rel - pad) * crop_h) / inner_h;
+                        if (sy >= (int)cov_slot->h) sy = (int)cov_slot->h - 1;
+                        col = loc_shade565(cov_slot->pixels[sy * sw + sx], face_shade);
+                        /* Subtle moving glossy plastic glare highlight */
+                        if (has_glare) {
+                            int alpha = (11 - glare_dist) * 4;
+                            col = blend565(col, RGB565(255, 255, 255), alpha);
+                        }
+                    }
+                    g_fb[py * C_W + px] = col;
+                }
+            }
+
+            /* Authentic Yellow Rental Inventory Sticker & RA badge on front hero when mostly facing us */
+            if (is_hero && abs_c > 0.65f) {
+                int top_r = y_mid - face_h_r / 2;
+                int bot_l = y_mid + face_h_l / 2;
+                char code[24];
+                snprintf(code, sizeof(code), "#%03d", (gi * 37 + 11) % 999);
+                int sw_st = 48, sh_st = 30;
+                int sx_st = face_x0 + face_pw - sw_st - 5, sy_st = top_r + 5;
+                if (sx_st > face_x0 + 4) {
+                    fill_rounded(g_fb, sx_st, sy_st, sw_st, sh_st, 3, RGB565(252, 218, 86), 245);
+                    stroke_rounded(g_fb, sx_st, sy_st, sw_st, sh_st, 3, 1, RGB565(168, 122, 24));
+                    draw_role_text(g_fb, sx_st + 5, sy_st + 1, sw_st - 6, "48H", RGB565(148, 24, 18), TYPE_BADGE);
+                    draw_role_text(g_fb, sx_st + 5, sy_st + 15, sw_st - 6, code, RGB565(28, 22, 14), TYPE_BADGE);
+                }
+                if (ra_has_verified_set(gi)) {
+                    fill_rounded(g_fb, face_x0 + 5, bot_l - 23, 28, 17, 3, RGB565(242, 186, 54), 245);
+                    draw_role_text(g_fb, face_x0 + 10, bot_l - 21, 22, "RA", RGB565(24, 18, 8), TYPE_BADGE);
+                }
+            }
+        }
     }
 }
 
@@ -518,28 +636,46 @@ static void render_locadora(const CuratorPalette *P) {
         return;
     }
 
-    /* 3. 5-Box Physical 2.5D Rental Shelf Carousel standing on the counter (y = 84..286) */
-    int shelf_y = 282;
-    int draw_order[5] = { -2, 2, -1, 1, 0 };
-    for (int k = 0; k < 5; k++) {
-        int off = draw_order[k];
-        if (g_loc_count < 3 && (off == -2 || off == 2)) continue;
-        if (g_loc_count < 2 && off != 0) continue;
-        int idx = (g_loc_sel + off + g_loc_count * 4) % g_loc_count;
-        int gi = g_loc_items[idx];
-        if (off == -2) {
-            loc_draw_case_3d(P, gi, 58, shelf_y - 12, 92, 108, 9, 1, 0, 0);
-        } else if (off == 2) {
-            loc_draw_case_3d(P, gi, C_W - 58, shelf_y - 12, 92, 108, 9, 0, 0, 0);
-        } else if (off == -1) {
-            loc_draw_case_3d(P, gi, 166, shelf_y - 6, 124, 144, 12, 1, 0, 0);
-            hit_add(104, shelf_y - 150, 124, 146, HIT_LOCADORA_STEP, -1, 0);
-        } else if (off == 1) {
-            loc_draw_case_3d(P, gi, C_W - 166, shelf_y - 6, 124, 144, 12, 0, 0, 0);
-            hit_add(C_W - 228, shelf_y - 150, 124, 146, HIT_LOCADORA_STEP, 1, 0);
-        } else {
-            loc_draw_case_3d(P, gi, C_W / 2, shelf_y, 198, 194, 16, 1, 1, g_loc_flipped);
-            hit_add(C_W / 2 - 105, shelf_y - 194, 210, 194, HIT_LOCADORA_PLAY, gi, 0);
+    /* 3. 5-Box TRUE 3D-ROTATING Physical Rental Carousel standing on the counter (y = 84..286) */
+    {
+        /* Advance smooth 3D turntable sway, flip interpolation & carousel swing momentum */
+        if (!g_prefs.reduce_motion) {
+            g_loc_anim_t += 0.085f;
+        }
+        float flip_tgt = g_loc_flipped ? 180.0f : 0.0f;
+        float df = flip_tgt - g_loc_flip_deg;
+        if (fabsf(df) < 1.2f) g_loc_flip_deg = flip_tgt;
+        else g_loc_flip_deg += df * 0.28f;
+
+        /* Gently damp carousel swipe momentum toward 0 (unless spinning via L2/R2) */
+        g_loc_spin_off *= 0.86f;
+        if (fabsf(g_loc_spin_off) < 0.3f) g_loc_spin_off = 0.0f;
+
+        float idle_sway = g_prefs.reduce_motion ? 12.0f : (sinf(g_loc_anim_t) * 18.0f);
+        float hero_yaw  = g_loc_flip_deg + idle_sway + g_loc_spin_off;
+
+        int shelf_y = 282;
+        int draw_order[5] = { -2, 2, -1, 1, 0 };
+        for (int k = 0; k < 5; k++) {
+            int off = draw_order[k];
+            if (g_loc_count < 3 && (off == -2 || off == 2)) continue;
+            if (g_loc_count < 2 && off != 0) continue;
+            int idx = (g_loc_sel + off + g_loc_count * 4) % g_loc_count;
+            int gi = g_loc_items[idx];
+            if (off == -2) {
+                loc_draw_case_3d(P, gi, 56, shelf_y - 12, 92, 108, 16, 40.0f, 0);
+            } else if (off == 2) {
+                loc_draw_case_3d(P, gi, C_W - 56, shelf_y - 12, 92, 108, 16, -40.0f, 0);
+            } else if (off == -1) {
+                loc_draw_case_3d(P, gi, 164, shelf_y - 6, 126, 146, 22, 28.0f, 0);
+                hit_add(102, shelf_y - 150, 126, 146, HIT_LOCADORA_STEP, -1, 0);
+            } else if (off == 1) {
+                loc_draw_case_3d(P, gi, C_W - 164, shelf_y - 6, 126, 146, 22, -28.0f, 0);
+                hit_add(C_W - 228, shelf_y - 150, 126, 146, HIT_LOCADORA_STEP, 1, 0);
+            } else {
+                loc_draw_case_3d(P, gi, C_W / 2, shelf_y, 198, 194, 28, hero_yaw, 1);
+                hit_add(C_W / 2 - 105, shelf_y - 194, 210, 194, HIT_LOCADORA_PLAY, gi, 0);
+            }
         }
     }
 
@@ -670,12 +806,22 @@ static void handle_locadora_input(void) {
     if (input_was_pressed(FROG_BTN_LEFT)) {
         g_loc_sel = (g_loc_sel - 1 + g_loc_count) % g_loc_count;
         g_loc_flipped = 0;
+        g_loc_flip_deg = 0.0f;
+        g_loc_spin_off = -36.0f; /* Snappy 3D arrival swing! */
         g_loc_op_idx = 0;
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
     } else if (input_was_pressed(FROG_BTN_RIGHT)) {
         g_loc_sel = (g_loc_sel + 1) % g_loc_count;
         g_loc_flipped = 0;
+        g_loc_flip_deg = 0.0f;
+        g_loc_spin_off = 36.0f; /* Snappy 3D arrival swing! */
         g_loc_op_idx = 0;
+        curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+    } else if (input_was_pressed(FROG_BTN_L2)) {
+        g_loc_spin_off -= 52.0f;
+        curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+    } else if (input_was_pressed(FROG_BTN_R2)) {
+        g_loc_spin_off += 52.0f;
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
     } else if (input_was_pressed(FROG_BTN_L1)) {
         g_loc_shelf = (g_loc_shelf - 1 + LOC_SHELF_COUNT) % LOC_SHELF_COUNT;

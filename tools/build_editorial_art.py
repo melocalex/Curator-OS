@@ -108,7 +108,7 @@ def main() -> int:
     count = 0
     for src in sorted(SRC_DIR.glob("*.jpg")):
         stem = src.stem
-        if stem == "locadora_bg":
+        if stem == "locadora_bg" or stem.startswith("cult_bg_"):
             tw, th = 320, 240
         else:
             tw, th = 224, 126
