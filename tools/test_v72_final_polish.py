@@ -38,8 +38,10 @@ SCR_ENTITY_DETAIL = 12
 SCR_RADAR = 13
 SCR_FM_SESSION = 15
 
+import tempfile
+
 SD_CLEAN = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games")))
-SHOTS = REPO / "docs" / "screenshots" / "v72_final"
+SHOTS = (REPO / "docs" / "screenshots" / "v72_final") if "--write-docs" in sys.argv else (Path(tempfile.gettempdir()) / "curator_qa_v72_shots")
 SHOTS.mkdir(parents=True, exist_ok=True)
 OUT_REPORT = REPO / "cache" / "v72_acceptance_report.json"
 

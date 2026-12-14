@@ -38,9 +38,11 @@ sys.path.insert(0, str(REPO / "tools"))
 from studio.emulator import RealFrogUISession
 from tools.test_v56_features import BTN_A, SCR_DETAILS, save_png
 
+import tempfile
+
 DATA = REPO / "curator-data"
 SD_CLEAN = Path(os.environ.get("CURATOR_SD_ROOT", str(Path(__file__).resolve().parent.parent.parent / "r36s-gb350-backup" / "clean-games")))
-SHOTS_DIR = REPO / "docs" / "screenshots"
+SHOTS_DIR = (REPO / "docs" / "screenshots") if "--write-docs" in sys.argv else (Path(tempfile.gettempdir()) / "curator_qa_v61_shots")
 SHOTS_DIR.mkdir(parents=True, exist_ok=True)
 OUT_JSON = REPO / "cache" / "v61_eval_metrics.json"
 OUT_JSON.parent.mkdir(parents=True, exist_ok=True)

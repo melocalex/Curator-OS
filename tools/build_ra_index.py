@@ -323,6 +323,14 @@ def main(sd_root: Path | None = None, data_dir: Path | None = None, offline: boo
     def hash_rom(plat: str, mnt_path: str) -> tuple[int, str, Path] | None:
         fs = resolve_sd_path(mnt_path, plat, active_sd, folder_idx)
         if not fs:
+            # When rebuilding offline without the physical /Volumes/R36HD mounted, reuse previously
+            # hashed physical SD entries from rom_hash_cache so verified RA sets are never lost!
+            if data_dir is None and mnt_path:
+                rel = mnt_path.replace("/mnt/sdcard/", "").replace("/tmp/r36hd_sd/", "").lstrip("/")
+                phys_key = f"/Volumes/R36HD/{rel}"
+                cached_phys = hcache.get(phys_key)
+                if cached_phys and cached_phys[3]:
+                    return cached_phys[2], cached_phys[3], Path(phys_key)
             return None
         st = fs.stat()
         key = str(fs)
@@ -543,7 +551,8 @@ def main(sd_root: Path | None = None, data_dir: Path | None = None, offline: boo
         atomic_write_bytes(dst, ra_bin)
 
     # Save Studio runtime lookup (git-ignored cache/) + compact ra_hashes.tsv on SD for MIPS32r2 proxy launch!
-    atomic_write_text(REPO / "cache" / "ra_studio_compat.json", json.dumps(studio_compat, ensure_ascii=False))
+    compat_out = (DATA / "ra_studio_compat.json") if data_dir is not None else (REPO / "cache" / "ra_studio_compat.json")
+    atomic_write_text(compat_out, json.dumps(studio_compat, ensure_ascii=False))
     hash_lines = [f"{gid}\t{v['orig_hash']}\t{v['ptbr_hash']}" for gid, v in sorted(studio_compat.items()) if v["orig_supported"] or v["ptbr_supported"]]
     atomic_write_text(active_sd / "frogui" / "curator" / "ra_hashes.tsv", "\n".join(hash_lines) + "\n")
 

@@ -79,7 +79,7 @@ A **100% offline** companion that knows your library, mixes cartridges by gamepl
 
 | Layer | Engine & Data | Footprint | Measured Latency |
 |---|---|---|---|
-| **Tier 1 · Instant Pack (`FBL1`)** | **38,400** validated zero-template reactions (`Claude Fable 5.2`, `70,811` sorted FNV-1a keys, `0 KB` heap RAM) — covers **99.90%** of all 6,120 games in PT-BR and **99.79%** in EN on launch | `4.16 MB` on SD (`mmap`) | **`< 0.05 ms`** on R36HD |
+| **Tier 1 · Instant Pack (`FBL1`)** | **38,186** validated zero-template reactions (`Claude Fable 5.2`, `70,385` sorted FNV-1a keys, `0 KB` heap RAM) — covers **99.5%+** of all 6,120 games in PT-BR and EN on launch | `4.14 MB` on SD (`mmap`) | **`< 0.05 ms`** on R36HD |
 | **Tier 2 · Live Neural Net (`8.38M`)** | 4-bit group-32 **PLE TinyLM** (Gemma-style Per-Layer Embeddings, `slvDev/esp32-ai` C99 runtime) retrained on **74,570** natural non-encyclopedia pairs, running on a non-blocking background `pthread` | `4.51 MB` weights · `1.72 MiB` RAM | **`~27 s`** on R36HD MIPS 74Kc · **`153 ms`** on macOS |
 | **128-Dim Vector Engine (`CVEC`)** | Graph + functional gameplay vectors powering **Mood & Style**, **Cartridge Mashup**, **Console Swap**, and background **Next-Game** recommendations | `789 KB` on SD (`mmap`) | **`< 1.5 ms`** on R36HD |
 | **1 Hz Live RAM-Sense** | Reads `RichPresencePatch` memory state across **2,508 games** to trigger live in-game speech bubbles on **Boss fights**, **Last life**, **Zone changes**, and **Achievement unlocks** | Integrated in proxy core | **`0.52 ms/frame`** overlay composite |
@@ -120,7 +120,7 @@ A **100% offline** companion that knows your library, mixes cartridges by gamepl
 ```text
 Curator-OS/
 ├── VERSION                 Single source of truth for release version (7.5.0)
-├── cli.py                  Unified CLI entrypoint (serve, scan, scrape, patch)
+├── cli.py                  Unified CLI entrypoint (add, serve, scan, scrape, patch, copilot)
 ├── build_curator.sh        Dual-target build: macOS (.dylib) + R36HD MIPS32r2 (.so / .ko)
 ├── scripts/bootstrap.sh    Reproducible pinned checkout of third_party/ (rcheevos, esp32-ai)
 ├── curator-os/             Native C99 frontend organized by domain:

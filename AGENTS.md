@@ -36,7 +36,7 @@ Compiled into `build/frogui_real.dylib` (macOS 60 FPS preview) and `build/frogui
 
 ### On-Device Offline AI Co-Pilot & Proxy Runtime (`tools/`)
 - **Two-Tier Hybrid Co-Pilot (`tools/curator_couch_llm.h`, `tools/esp32_ai_llm.h`):**
-  - **Tier 1 (`curator_fable_pack.bin`, `FBL1`, `4.16 MB`, `0 KB` heap):** `38,400` validated Claude Fable 5.2 PT-BR & EN reactions (`70,811` sorted FNV-1a keys with runtime `%.40s` title aliasing, **`< 0.05 ms` lookup**), covering **99.90% PT-BR** and **99.79% EN** on `<START>`. Built via `tools/build_fable_pack.py`.
+  - **Tier 1 (`curator_fable_pack.bin`, `FBL1`, `4.14 MB`, `0 KB` heap):** `38,186` validated Claude Fable 5.2 PT-BR & EN reactions (`70,385` sorted FNV-1a keys with runtime `%.40s` title aliasing, **`< 0.05 ms` lookup**), filtered for language consistency & entity grounding via `tools/build_fable_pack.py` from versioned `curator-data/fable_distilled_pairs.jsonl.gz`.
   - **Tier 2 (`curator_couch_llm.bin`, `4.51 MB` 4-bit PLE TinyLM):** Based on MIT-licensed `slvDev/esp32-ai` (`8.38M` params, `d_model=256, 6L, 8H, ffn=640, ple_dim=96, vocab=4096`). Retrained on `74,570` zero-encyclopedia-copy natural pairs (`tools/train_couch_llm_natural.py`, `loss=0.1123`). Runs on a non-blocking background `pthread` (`~27 s` on physical R36HD MIPS 74Kc; `153 ms` on macOS).
   - **Never** report macOS latency as R36HD hardware latency.
   - **128-Dim Vectors (`v8_vectors.bin`, `tools/build_v8_vectors.py`):** Graph + functional embeddings + 24-bit style/mood masks (`< 1.5 ms` query across 6,120 games).
@@ -44,9 +44,9 @@ Compiled into `build/frogui_real.dylib` (macOS 60 FPS preview) and `build/frogui
 - **USB-C Live Mirror Kernel Module (`tools/curator_mac_usb.c`, `tools/curator_usb_bridge.c`):** Freestanding MIPS32r2 Linux 4.4 driver (`curator_mac_usb.ko`) with mandatory ELF ABI gate in `build_curator.sh`.
 
 ### R36HD Studio, Data Pipeline & Community Compliance (`cli.py`, `studio/`, `pipeline/`, `curator-data/`)
-- **`cli.py`:** Unified CLI entrypoint (`serve`, `scan`, `scrape`, `patch`).
-- **`studio/`:** `server.py` (local HTTP/WS server), `emulator.py` (60 FPS `frogui_real.dylib` bridge with `FROGUI_LOCK` preemption), `builder.py`, `ra_service.py`, `ra_sync.py`, `usb_bridge.py`, `systems.py`.
-- **`pipeline/`:** `curator_store_v3.py` (atomic `CDB3` compiler), `rom_scanner.py`, `scraper.py`, `patcher.py`, `pobre.py`, `curator_graph.py`, `curator_pipeline.py`, `curator_sync.py`, and media/translation helpers.
+- **`cli.py`:** Unified CLI entrypoint (`add`, `serve --port`, `scan`, `scrape`, `patch`, `copilot promote`).
+- **`studio/`:** `server.py` (local HTTP/WS server with GET/HEAD DNS-rebinding guards), `env_config.py` (unified `.env` loader, pricing table & atomic writes), `emulator.py` (60 FPS `frogui_real.dylib` bridge with `FROGUI_LOCK` preemption), `builder.py`, `ra_service.py`, `ra_sync.py`, `usb_bridge.py`, `systems.py`.
+- **`pipeline/`:** `add_game.py` (`cli.py add <rom>` atomic orchestrator), `curator_store_v3.py` (atomic `CDB3` compiler), `rom_scanner.py`, `scraper.py`, `patcher.py`, `pobre.py`, `curator_graph.py`, `curator_pipeline.py`, `curator_sync.py`, and media/translation helpers.
 - **`curator-data/`:** Open editorial metadata (`catalog.tsv`, `deep_dossiers.json`, `entities.json`, `relations.json`, `voices.json`, `verified_opinions.json`, `community_insights.json`, `hidden_gems_radar.json`, `brazil_memory_shelf.json`, `museum_exhibitions.json`, `secrets_legends.json`, `curator_journeys.json`).
 - **X / Community Voices Compliance Rule:** Public GitHub JSONs (`voices.json`, `verified_opinions.json`, `community_insights.json`) MUST store only compliant derived structured insights, original editorial summaries, and real source permalinks/IDs — **never** commit bulk raw verbatim third-party social dumps or fabricated quotes.
 
@@ -56,18 +56,16 @@ Compiled into `build/frogui_real.dylib` (macOS 60 FPS preview) and `build/frogui
 
 Because the `8.38M` natural neural net generalizes to unseen titles automatically, adding new ROMs is **100% incremental** (only processes the delta of new games):
 
-1. **Identify & Place ROMs (Never commit ROMs or BIOS to Git):**
-   - Run `python3 pipeline/rom_scanner.py "<rom>" --web` to verify binary header, CRC32, and No-Intro name; copy into `$CURATOR_SD_ROOT/roms/<platform>/`.
-2. **Scrape Box Art & Optional PT-BR Patch:**
-   - `python3 cli.py scrape --root "$CURATOR_SD_ROOT" --folders <platform>`
-   - Optional PT-BR copy (`mode="copy_ptbr"` via `pipeline/pobre.py`), preserving both Original and PT-BR editions.
-3. **Refresh Offline RetroAchievements Index (If Applicable):**
-   - `python3 tools/build_ra_index.py` (hashes new ROM payloads with `rc_hash`, updates `ra_index.bin` and offline patch cache).
-4. **Enrich Verified Metadata & Recompile Packs (Seconds, Zero LLM Retrain):**
-   - Add verified fields to `curator-data/custom_games.json` (strict no-fabrication rule with explicit sources).
-   - Rebuild `CDB3` store (`python3 pipeline/curator_store_v3.py`), discovery packs (`python3 tools/build_v6_packs.py`), and 128-dim vectors (`python3 tools/build_v8_vectors.py`, ~2 s).
-   - Optional: run `python3 tools/distill_fable_missing_starts.py --max-usd 1.0` to add instant Claude Fable 5.2 `<START>` reactions for only the missing new titles (~$0.0023/reaction) and repack `curator_fable_pack.bin` (`< 1 s`).
-5. **Sync to R36HD SD (Clean AppleDouble files!):**
+1. **One-Command Game Ingestion (`cli.py add <rom>`):**
+   - Preview stages & estimated cost with zero writes:
+     `python3 cli.py add "<rom>" --sd "$CURATOR_SD_ROOT" --dry-run`
+   - Run full atomic local indexing (ROM sniff/copy, stable CRC32 IDs, `CDB3`, `CSX1` search, `CVEC` vectors, `RA` index — all stamped with a single `catalog_gen` hash and published together from a staging directory):
+     `python3 cli.py add "<rom>" --sd "$CURATOR_SD_ROOT" --web --scrape`
+   - Optional paid enrichment (`--paid --max-usd 0.50`) tracks spend and queues failures in `curator-data/pipeline_state.json`.
+2. **Promoting Retrained Co-Pilot Models (Atomic Pair-Stamp Gate):**
+   - `python3 cli.py copilot promote --model build/curator_couch_llm_8m_natural.bin --tokenizer build/curator_couch_tok_8m_natural.bin --sd "$CURATOR_SD_ROOT"`
+   - Verifies matching `CPST` pair stamps on both files before deploying them together.
+3. **Sync to R36HD SD (Clean AppleDouble files!):**
    ```bash
    COPYFILE_DISABLE=1 cp build/frogui_libretro_mips.so /Volumes/R36HD/cubegm/cores/frogui_libretro.so
    dot_clean -m /Volumes/R36HD && sync

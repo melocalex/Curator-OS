@@ -4937,7 +4937,7 @@ int curator_qa_v6_radar_count(void)        { return v6_disc_radar_count(); }
 int curator_qa_v6_cat_count(int cat)       { return v6_disc_cat_count(cat); }
 int curator_qa_v6_brazil_count(void)       { return v6_disc_brazil_count(); }
 int curator_qa_v6_adj_count(int gi)        { return v6_disc_adj_count(gi); }
-void curator_qa_open_radar(int tab)        { g_stats_modal_open = g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_radar(tab); }
+void curator_qa_open_radar(int tab)        { g_stats_modal_open = g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; vault_session = 0x5A5A1233u; act_open_radar(tab); }
 void curator_qa_open_brazil(int tab)       { g_stats_modal_open = g_surprise_open = g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; act_open_brazil_shelf(tab); }
 void curator_qa_open_mystery(void)         { g_lang_welcome_open = 0; g_redraw_frames = REDRAW_SETTLE_FRAMES; open_mystery_modal(); }
 void curator_qa_mystery_next(void)         { g_redraw_frames = REDRAW_SETTLE_FRAMES; mystery_pick_next(); }

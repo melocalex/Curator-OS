@@ -14,6 +14,7 @@ Run with UPDATE_GOLDEN=1 to regenerate baseline PNGs in tests/golden/.
 from __future__ import annotations
 
 import ctypes
+import hashlib
 import json
 import os
 import struct
@@ -37,15 +38,16 @@ SD_ROOT = Path(
     )
 )
 
-# Recorded MIPS32r2 baselines (updated for design/arcade merge)
-BASELINE_MIPS_SO_BYTES = 1851724
-BASELINE_MIPS_BSS_BYTES = 3289928
+# Recorded MIPS32r2 baselines (updated for Phase 2/4 catalog_gen + CPST safety guards)
+BASELINE_MIPS_SO_BYTES = 1853628
+BASELINE_MIPS_BSS_BYTES = 3289936
 
 W, H = 640, 480
 SCR_HOME = 0
 SCR_LIBRARY = 1
 SCR_DETAILS = 4
 SCR_MUSEUM = 5
+BTN_B = 0
 BTN_DOWN = 5
 BTN_A = 8
 
@@ -128,6 +130,15 @@ def rendered_screens():
 
     from studio.emulator import RealFrogUISession
 
+    # Isolate mutable discovery_history.tsv & prefs.cfg so golden renders are 100% deterministic
+    # and never pollute user state on SD_ROOT!
+    cur_dir = SD_ROOT / "frogui" / "curator"
+    state_files = [cur_dir / "discovery_history.tsv", cur_dir / "prefs.cfg"]
+    saved_state: dict[Path, bytes | None] = {}
+    for sf in state_files:
+        saved_state[sf] = sf.read_bytes() if sf.is_file() else None
+    (cur_dir / "discovery_history.tsv").unlink(missing_ok=True)
+
     sess = RealFrogUISession(sd_root=str(SD_ROOT))
     try:
         lib = sess.lib
@@ -169,6 +180,9 @@ def rendered_screens():
         for _ in range(16):
             step(6, BTN_DOWN)
         screens["ai_studio_mood"] = bytes(mask_clock_region(rgb565_to_rgb24(step(22, BTN_A))))
+        # Close AI Studio modal cleanly before navigating to Museum / Discovery / RA!
+        step(14, BTN_B)
+        step(8)
 
         # 4. Museum Grand Hall
         lib.curator_qa_goto(SCR_MUSEUM, 0, 0, 0)
@@ -188,6 +202,11 @@ def rendered_screens():
         return screens, mem
     finally:
         sess.close()
+        for sf, raw in saved_state.items():
+            if raw is None:
+                sf.unlink(missing_ok=True)
+            else:
+                sf.write_bytes(raw)
 
 
 @pytest.mark.parametrize(
@@ -204,6 +223,14 @@ def test_golden_pixel_exact(rendered_screens, name: str):
         return
     expected = decode_png_rgb(gpath)
     assert rgb == expected, f"Pixel mismatch detected in golden snapshot: {name}"
+
+
+def test_golden_screens_are_all_distinct(rendered_screens):
+    """Fail immediately if two different golden screens capture the same stuck modal/frame."""
+    screens, _ = rendered_screens
+    names = ["details_chrono", "ai_studio_mood", "museum_hub", "discovery_vault", "ra_library"]
+    hashes = {n: hashlib.sha256(screens[n]).hexdigest() for n in names}
+    assert len(set(hashes.values())) == len(names), f"Duplicate golden screen renders detected: {hashes}"
 
 
 def test_home_and_memory_budget(rendered_screens):
