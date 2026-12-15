@@ -111,7 +111,7 @@ def editor():
         return base64.b64encode(buffer.getvalue()).decode()
 
     catalog = composer.load("assets.json")
-    rooms = [composer.load(f"rooms/{key}.json") for key in composer.load("index.json")]
+    rooms = composer.named_rooms()
     images = {k:png(composer.cut(spec)) for k,spec in catalog.items()}
     for room in rooms:
         w,h = room["w"],room["h"]

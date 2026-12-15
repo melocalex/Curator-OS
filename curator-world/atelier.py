@@ -24,10 +24,10 @@ def inspect(key):
     key=composer.room_id(identifier(key))
     room = load(f"rooms/{key}.json")
     targets = room["spots"] + [o["interaction"] for o in room["objects"] if "interaction" in o]
-    used = {(s["room"],s["at"]) for p in (composer.WORLD/"missions").glob("*.json")
+    used = {(composer.room_id(s["room"]),s["at"]) for p in (composer.WORLD/"missions").glob("*.json")
             for s in load("missions/"+p.name)["steps"]}
-    guests = [(name,sp) for name,sp in composer.residents() if sp["room"]==key]
-    return dict(residents=[name for name,sp in guests],room=key, bounds=room["bounds"], weather=room.get("weather","inside" if room["indoor"] else "street"),
+    guests = [(name,sp) for name,sp in composer.residents() if composer.room_id(sp["room"])==key]
+    return dict(residents=[name for name,sp in guests],room=load("aliases.json").get(key,key), bounds=room["bounds"], weather=room.get("weather","inside" if room["indoor"] else "street"),
                 anchors=[s["nodes"][0] for s in targets if len(s["nodes"]) == 1 and (key,s["nodes"][0]) not in used]+["npc_"+name for name,sp in guests if (key,"npc_"+name) not in used],
                 objects=[[o["prop_id"], o["x"], o["y"]] for o in room["objects"]],
                 actors=[[s["actor"],s["x"],s["y"]] for s in room["spots"] if s.get("actor")],
@@ -277,6 +277,7 @@ def import_file(args):
         key = composer.room_id(identifier(args.room if args.action=="map" else obj["key"]))
         check(key in load("index.json"), "Unknown room")
         filename = f"rooms/{key}.json"
+        if args.action=="import-room":obj["key"]=key
         if args.action=="map":
             obj = edit(load(filename),obj)
         changes = {"world/"+filename:agent.encode(obj)}

@@ -109,6 +109,8 @@ def traverse(session, rooms):
                 wait=lib.curator_qa_world_wait())
     (OUT/"profile.json").write_text(json.dumps(report))
     (OUT/"controls.json").write_text(json.dumps(trace))
+    import subprocess
+    subprocess.run([str(BUILD/"world-preview"),"--check-input",str(OUT/"controls.json")],check=True)
     print(len(circuit),"controller transitions,",total,"steps including waits")
 
 
@@ -212,7 +214,17 @@ def mission(session, rooms):
     require(not lib.curator_qa_world_save() and path.read_bytes()==changed,"Concurrent writer")
     path.write_bytes(original[:16])
     require(lib.curator_qa_world_restore()==1 and lib.curator_qa_world_save()==1,"Truncated primary")
-    print("Write failures, concurrent edit and backup recovery OK")
+    # Recreate the on-disk states after an abrupt stop, without cleanup.
+    tmp=Path(str(path)+".tmp")
+    backup=Path(str(path)+".bak")
+    for partial in (b"",original[:100],original):
+        tmp.write_bytes(partial)
+        require(lib.curator_qa_world_restore()==1,"Interrupted temporary write")
+    path.replace(backup)
+    require(lib.curator_qa_world_restore()==1,"Interrupted after rotation")
+    tmp.replace(path)
+    require(lib.curator_qa_world_restore()==1,"Interrupted after commit")
+    print("Interrupted writes, concurrent edit and backup recovery OK")
 
     # Both orders, premature reward, repeated clue and restoration.
     stops = [("escola",9,7,"mapa",64), ("oficina",9,8,"tempo",128)]
@@ -277,7 +289,6 @@ def mission(session, rooms):
     press(0,10)
     require(not lib.curator_qa_world_progress()&0x1f00,"Failed to return")
     # Capture the host handoff without opening a real emulator during CI.
-    import ctypes
     played=[]
     callback=ctypes.CFUNCTYPE(ctypes.c_int,ctypes.c_char_p)(lambda key: played.append(key.decode()) or 1)
     lib.curator_world_set_player(callback)
@@ -364,7 +375,7 @@ if __name__=="__main__":
         debug(r,OUT)
     if "--offline" not in sys.argv:
         save = BUILD/"world-sd/frogui/curator/world-saturday-cw05.sav"
-        prior = {p:p.read_bytes() if p.exists() else None for p in (save,Path(str(save)+".bak"))}
+        prior = {p:p.read_bytes() if p.exists() else None for p in (save,Path(str(save)+".bak"),Path(str(save)+".tmp"))}
         try:
             for path in prior: path.unlink(missing_ok=True)
             native(rooms)

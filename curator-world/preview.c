@@ -32,13 +32,39 @@ static unsigned mapped(unsigned keyboard,unsigned pad) {
     return mask;
 }
 
+    static const SDL_Scancode map[] = {
+        SDL_SCANCODE_X, SDL_SCANCODE_Y, SDL_SCANCODE_TAB, SDL_SCANCODE_SPACE,
+        SDL_SCANCODE_UP, SDL_SCANCODE_DOWN, SDL_SCANCODE_LEFT, SDL_SCANCODE_RIGHT,
+        SDL_SCANCODE_Z, SDL_SCANCODE_C, SDL_SCANCODE_Q, SDL_SCANCODE_E
+    };
+    static const SDL_GameControllerButton padmap[] = {
+        SDL_CONTROLLER_BUTTON_B, SDL_CONTROLLER_BUTTON_Y, SDL_CONTROLLER_BUTTON_BACK, SDL_CONTROLLER_BUTTON_START,
+        SDL_CONTROLLER_BUTTON_DPAD_UP, SDL_CONTROLLER_BUTTON_DPAD_DOWN, SDL_CONTROLLER_BUTTON_DPAD_LEFT, SDL_CONTROLLER_BUTTON_DPAD_RIGHT,
+        SDL_CONTROLLER_BUTTON_A, SDL_CONTROLLER_BUTTON_X, SDL_CONTROLLER_BUTTON_LEFTSHOULDER, SDL_CONTROLLER_BUTTON_RIGHTSHOULDER
+    };
+static unsigned decode(const Uint8 *k,const Uint8 *ctl) {
+    unsigned kb=0,pad=0;
+    for (int i=0;i<12;i++) {
+        if (k[map[i]]) kb|=1u<<i;
+        if (ctl[padmap[i]]) pad|=1u<<i;
+    }
+    return mapped(kb,pad);
+}
+
 static int replay(const char *name) {
     FILE *f=fopen(name,"r");
     if (!f) return 8;
     unsigned mask,count=0;
     int c=fgetc(f);
     if (c=='[') while (fscanf(f,"%u",&mask)==1) {
-        if (mask>4095 || mapped(mask,0)!=mapped(0,mask)) break;
+        Uint8 kb[SDL_NUM_SCANCODES]={0},ctl[SDL_CONTROLLER_BUTTON_MAX]={0};
+        Uint8 empty[SDL_NUM_SCANCODES]={0};
+        for (int i=0;i<12;i++) if (mask&(1u<<i)) {
+            kb[map[i]]=1;
+            ctl[padmap[i]]=1;
+        }
+        if (mask>4095 || decode(kb,empty)!=decode(empty,ctl) ||
+            decode(kb,empty)!=mapped(mask,0)) { fclose(f); return 9; }
         count++;
         c=fgetc(f);
         if (c!=',') break;
@@ -73,22 +99,9 @@ static int16_t input(unsigned port, unsigned device, unsigned index, unsigned id
 }
 static unsigned keys(SDL_GameController *pad) {
     const Uint8 *k = SDL_GetKeyboardState(NULL);
-    static const SDL_Scancode map[] = {
-        SDL_SCANCODE_X, SDL_SCANCODE_Y, SDL_SCANCODE_TAB, SDL_SCANCODE_SPACE,
-        SDL_SCANCODE_UP, SDL_SCANCODE_DOWN, SDL_SCANCODE_LEFT, SDL_SCANCODE_RIGHT,
-        SDL_SCANCODE_Z, SDL_SCANCODE_C, SDL_SCANCODE_Q, SDL_SCANCODE_E
-    };
-    static const SDL_GameControllerButton padmap[] = {
-        SDL_CONTROLLER_BUTTON_B, SDL_CONTROLLER_BUTTON_Y, SDL_CONTROLLER_BUTTON_BACK, SDL_CONTROLLER_BUTTON_START,
-        SDL_CONTROLLER_BUTTON_DPAD_UP, SDL_CONTROLLER_BUTTON_DPAD_DOWN, SDL_CONTROLLER_BUTTON_DPAD_LEFT, SDL_CONTROLLER_BUTTON_DPAD_RIGHT,
-        SDL_CONTROLLER_BUTTON_A, SDL_CONTROLLER_BUTTON_X, SDL_CONTROLLER_BUTTON_LEFTSHOULDER, SDL_CONTROLLER_BUTTON_RIGHTSHOULDER
-    };
-    unsigned kb=0,ctl=0;
-    for (int i=0;i<12;i++) {
-        if (k[map[i]]) kb|=1u<<i;
-        if (pad && SDL_GameControllerGetButton(pad,padmap[i])) ctl|=1u<<i;
-    }
-    unsigned mask=mapped(kb,ctl);
+    Uint8 ctl[SDL_CONTROLLER_BUTTON_MAX]={0};
+    if (pad) for (int i=0;i<12;i++) ctl[padmap[i]]=SDL_GameControllerGetButton(pad,padmap[i]);
+    unsigned mask=decode(k,ctl);
     if (k[SDL_SCANCODE_RETURN]) mask |= 1u<<8;
     if (k[SDL_SCANCODE_ESCAPE]) mask |= 1;
     return mask;

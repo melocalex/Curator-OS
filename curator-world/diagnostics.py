@@ -124,7 +124,12 @@ def audit():
         costs[room["key"]]=dict(terrain=len(build.terrain(room["bg"])),
             layers=sum(512+o["w"]*o["h"]+(o["w"]*o["h"])%2 for o in overlays.values()),
             interactions=len(room["spots"]),islands=islands(room))
+    from release import chunks
+    parts=chunks(build.compile_world())
+    chapters={"sabado":sum(len(v) for k,v in parts.items() if k.isdigit()),
+              "shared":len(parts["header"]),"insert":len(parts["reel"])}
     return dict(dialogue=dialogues(data,roots),rooms=costs,inputs=manifest(build.ROOT),
+                chapter_bytes=chapters,
                 resident_cost=dict(frame_bytes=512+64*80,spot_bytes=36,
                     spare_frames=build.CW_SPRITES-18-sum(len(sp["cells"]) for sp in load("cast.json").values())))
 

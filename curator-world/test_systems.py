@@ -113,6 +113,8 @@ class Systems(unittest.TestCase):
             with patch.object(discovery,"pool",side_effect=AssertionError):
                 discovery.recommend(dict(config,profile="other"),root)
             self.assertEqual(len(list((root/"profiles").glob("*"))),2)
+            alt=dict(config,platforms=["sega","snes"],cores={"sega":str(root/"absent"),"snes":str(root/"b")})
+            self.assertEqual(discovery.recommend(alt,root)["picks"][0]["game"]["platform"],"snes")
 
     def test_social(self):
         rooms=compose_all_rooms()
@@ -154,6 +156,36 @@ class Systems(unittest.TestCase):
                 (root/"tuning.json").write_text('{"walk_frames":6}')
                 batches.run({"tuning":{"walk_frames":7}},root,root,atelier.edit,agent.encode,
                             lambda a,b:{},build.publish,True,expected="bad")
+
+    def test_names_and_validation(self):
+        import composer,fields
+        aliases={"loja":"rebobina"}
+        with patch.object(composer,"load",side_effect=lambda name:aliases if name=="aliases.json" else load(name)):
+            rooms={r["key"]:r for r in composer.named_rooms()}
+            self.assertIn("rebobina",[obj["link"][0] for obj in rooms["vila"]["objects"] if "link" in obj])
+            self.assertEqual(rooms["rebobina"]["doors"][0]["to"],"vila")
+            self.assertEqual(composer.room_id("rebobina"),"loja")
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"tuning.json"
+            path.write_text('{\n"walk_framse":4}')
+            with self.assertRaisesRegex(ValueError,"tuning.json:2"):
+                fields.validate(path,json.loads(path.read_text()))
+
+    def test_exit(self):
+        data=dict(nodes={"a":dict(on_exit="left",options=[["","","b"]]),
+                         "b":dict(options=[])})
+        trace=diagnostics.trace(data,"a",[0])
+        self.assertFalse(trace[0]["flags"])
+        self.assertEqual(trace[-1]["flags"],["left"])
+
+    def test_busy_studio(self):
+        import studio_install
+        from unittest.mock import MagicMock
+        server=MagicMock()
+        server.__enter__.return_value.read.return_value=json.dumps({"roots":[{"path":"/tmp/r36hd_sd"}]})
+        with patch.object(studio_install,"urlopen",return_value=server), \
+             patch.object(studio_install.subprocess,"check_output",return_value="LISTEN ESTABLISHED"):
+            with self.assertRaises(ValueError):studio_install.idle(Path("/tmp/r36hd_sd").resolve())
 
     def test_release_guards(self):
         with self.assertRaises(ValueError):release.stage({"rom.sfc":Path("rom.sfc")},Path("."))

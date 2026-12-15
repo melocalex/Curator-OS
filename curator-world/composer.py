@@ -229,6 +229,19 @@ def room_id(key):
     return next((old for old,new in aliases.items() if new==key),key)
 
 
+def named_rooms():
+    """Expose the current public names and resolve both directions in the editor."""
+    names=load("aliases.json")
+    def public(key):return names.get(key,key)
+    rooms=[load(f"rooms/{key}.json") for key in load("index.json")]
+    for room in rooms:
+        room["key"]=public(room["key"])
+        for door in room.get("doors",[]):door["to"]=public(door["to"])
+        for obj in room["objects"]:
+            if "link" in obj:obj["link"][0]=public(obj["link"][0])
+    return rooms
+
+
 def compose_all_rooms():
     sheet.cache_clear()
     props = load("assets.json")
