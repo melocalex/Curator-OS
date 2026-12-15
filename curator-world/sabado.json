@@ -1,94 +1,12 @@
 {
   "games": {
     "race": "snes_top_gear",
-    "duo": "sega_streets_of_rage_2"
-  },
-  "maps": {
-    "vila": {
-      "pt": "Vila da Linha",
-      "en": "Vila da Linha",
-      "floor": [1, 9, 23, 16],
-      "solid": [
-        [1, 10, 5, 16],
-        [6, 10, 6, 12],
-        [20, 10, 23, 16]
-      ],
-      "doors": [
-        [4, 8, "lia", 10, 12],
-        [12, 8, "loja", 10, 12],
-        [20, 8, "casa", 10, 12],
-        [20, 13, "banca", 10, 12]
-      ],
-      "spots": [
-        [10, 10, 12, "Nanda", "nanda", "nfeira", "nfim", "nfim"],
-        [16, 14, 15, "Troco", "troco"],
-        [6, 14, 0, "Mangueira / Mango tree", "manga"],
-        [9, 8, 0, "Bicicleta / Bike", "bike"],
-        [14, 8, 0, "Vitrine / Window", "vazia", "vazia", "publica", "vazia"]
-      ]
-    },
-    "lia": {
-      "pt": "Casa da vó Lia",
-      "en": "Grandma Lia's",
-      "floor": [4, 7, 15, 12],
-      "solid": [
-        [7, 7, 9, 9],
-        [11, 7, 13, 9],
-        [14, 7, 15, 7]
-      ],
-      "doors": [
-        [10, 13, "vila", 4, 9]
-      ],
-      "spots": [
-        [6, 8, 14, "Lia", "lia", "convite", "lpub", "lpriv"],
-        [10, 6, 0, "TV", "tv", "convite", "replay", "replay"],
-        [15, 9, 0, "Costura / Sewing", "costura"]
-      ]
-    },
-    "loja": {
-      "pt": "Rebobina",
-      "en": "Rebobina",
-      "floor": [4, 8, 15, 12],
-      "solid": [],
-      "doors": [
-        [10, 13, "vila", 12, 9]
-      ],
-      "spots": [
-        [10, 7, 13, "Dito", "dito", "lembra", "dfim", "dfim"],
-        [3, 10, 0, "Fitas / Tapes", "dupla"],
-        [16, 10, 0, "Fitas / Tapes", "capa"]
-      ]
-    },
-    "casa": {
-      "pt": "Meu quarto",
-      "en": "My room",
-      "floor": [4, 8, 15, 12],
-      "solid": [
-        [10, 8, 11, 8]
-      ],
-      "doors": [
-        [10, 13, "vila", 20, 9]
-      ],
-      "spots": [
-        [11, 8, 0, "TV", "tele", "replay", "replay", "replay"],
-        [13, 7, 0, "Mural / Board", "mural", "mural", "foto", "privada"],
-        [3, 11, 0, "Baú / Chest", "bau"]
-      ]
-    },
-    "banca": {
-      "pt": "Ponto & Vírgula",
-      "en": "Newsstand",
-      "floor": [5, 8, 14, 12],
-      "solid": [],
-      "doors": [
-        [10, 13, "vila", 19, 13]
-      ],
-      "spots": [
-        [4, 10, 0, "Revista / Magazine", "dica"],
-        [9, 7, 0, "Rádio / Radio", "radio"],
-        [15, 10, 0, "Revista / Magazine", "carta"]
-      ]
-    }
+    "duo": "sega_streets_of_rage_2",
+    "fzero": "snes_f_zero",
+    "futebol": "snes_international_superstar_soccer_deluxe",
+    "voo": "snes_pilotwings",
+    "coop": "snes_goof_troop",
+    "bomba": "snes_super_bomberman_2"
   },
   "nodes": {
     "nanda": {
@@ -96,8 +14,16 @@
       "pt": "A vó quer alugar aquele jogo do carro de cima. Lembra qual era?",
       "en": "Grandma wants the game with the car on top. Remember it?",
       "options": [
-        ["Da prateleira de cima?", "Top shelf?", "prateleira"],
-        ["Da tela dividida?", "Split screen?", "tela"]
+        [
+          "Da prateleira de cima?",
+          "Top shelf?",
+          "prateleira"
+        ],
+        [
+          "Da tela dividida?",
+          "Split screen?",
+          "tela"
+        ]
       ]
     },
     "prateleira": {
@@ -114,15 +40,26 @@
     },
     "nfeira": {
       "who": "Nanda",
-      "pt": "Corre lá na vó. É a casa com flores, à esquerda. Se ela perguntar pela cadeira, eu não vi nada.",
-      "en": "Grandma lives on the left, under the flowers. If she asks about the chair, I saw nothing.",
+      "pt": "Corre lá na vó. É a casa do muro branco, à direita. Se ela perguntar pela cadeira, eu não vi nada.",
+      "en": "Grandma lives on the right, behind the white wall. If she asks about the chair, I saw nothing.",
       "options": []
     },
     "nfim": {
       "who": "Nanda",
-      "pt": "Você sabe que a cadeira boa era da cozinha, né? Quero ver quem vai devolver.",
-      "en": "That good chair came from the kitchen. Who gets to carry it back?",
-      "options": []
+      "pt": "Depois de correr com a vó, vem jogar em dupla. O Dito ainda está procurando a fita que sumiu no mercado?",
+      "en": "After racing Grandma, come play co-op. Did Dito find the missing tape from the market?",
+      "options": [
+        [
+          "Perguntar pela fita",
+          "Ask about the tape",
+          "encomenda"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?coop"
+        ]
+      ]
     },
     "troco": {
       "who": "Troco",
@@ -131,7 +68,7 @@
       "options": []
     },
     "manga": {
-      "who": "Vila da Linha",
+      "who": "Parque Piauí",
       "pt": "Tem uma manga madura lá em cima. Bem em cima do banco onde o seu Dito almoça.",
       "en": "There's a ripe mango right over the bench where Dito eats lunch.",
       "options": []
@@ -140,7 +77,7 @@
       "who": "Nanda",
       "pt": "A campainha da bicicleta faz o mesmo barulho que a porta da loja. O Dito atende as duas.",
       "en": "The bell on my bike sounds like the shop door. Dito answers both.",
-      "options": []
+      "options": [["Alternar bicicleta", "Toggle bike", "@bike"]]
     },
     "vazia": {
       "who": "Rebobina",
@@ -171,8 +108,16 @@
       "pt": "Uma corrida pra dona Lia? No meu caderno só tem o nome do seu tio.",
       "en": "A racing game for Lia? Your uncle's the only one in my book.",
       "options": [
-        ["Mas ele nem jogava!", "He never played!", "fonte"],
-        ["E a minha avó?", "What about Grandma?", "curva"]
+        [
+          "Mas ele nem jogava!",
+          "He never played!",
+          "fonte"
+        ],
+        [
+          "E a minha avó?",
+          "What about Grandma?",
+          "curva"
+        ]
       ]
     },
     "fonte": {
@@ -180,7 +125,11 @@
       "pt": "Eu sei. Uma vez ele devolveu a fonte da calculadora. E ainda reclamou que sobrou um fio.",
       "en": "I know. He once returned a calculator charger and complained there was a cable left over.",
       "options": [
-        ["E a fita?", "And the game?", "fita"]
+        [
+          "E a fita?",
+          "And the game?",
+          "fita"
+        ]
       ]
     },
     "curva": {
@@ -188,7 +137,11 @@
       "pt": "A Lia me ensinou a fazer curva. Nunca fiz ficha pra ela. Quem alugava era seu tio.",
       "en": "Lia taught me to take corners. I never made her a card. Your uncle did the renting.",
       "options": [
-        ["Então era qual?", "Which game was it?", "fita"]
+        [
+          "Então era qual?",
+          "Which game was it?",
+          "fita"
+        ]
       ]
     },
     "fita": {
@@ -196,14 +149,22 @@
       "pt": "Top Gear. Leva junto essa ficha em branco. Quem mais jogou tem direito de assinar também.",
       "en": "Top Gear. Take this blank slip. Everyone who played gets to sign it.",
       "options": [
-        ["Levar pra vó", "Take it to Lia", "+1:pegou"],
-        ["Ver a ficha do jogo", "Game details", "?race"]
+        [
+          "Levar pra vó",
+          "Take it to Lia",
+          "+1:pegou"
+        ],
+        [
+          "Ver a ficha do jogo",
+          "Game details",
+          "?race"
+        ]
       ]
     },
     "pegou": {
       "who": "Top Gear",
-      "pt": "Você guardou a fita e o papel. Vó Lia mora na casa com flores, à esquerda da locadora.",
-      "en": "You pocket the game and the slip. Lia lives under the flowers to the left of the shop.",
+      "pt": "Você guardou a fita e o papel. Vó Lia mora na casa do muro branco, à direita da locadora.",
+      "en": "You pocket the game and the slip. Lia lives behind the white wall to the right of the shop.",
       "options": []
     },
     "lembra": {
@@ -223,8 +184,16 @@
       "pt": "Top Gear! Abre um tantinho a cortina. Tá vendo esse quadrado branco na televisão?",
       "en": "Top Gear! Open the curtains a bit. See that white square on the TV?",
       "options": [
-        ["Jogar Top Gear", "Play Top Gear", "!race"],
-        ["Quero ouvir a história", "Tell me the story", "reflexo"]
+        [
+          "Jogar Top Gear",
+          "Play Top Gear",
+          "!race"
+        ],
+        [
+          "Quero ouvir a história",
+          "Tell me the story",
+          "reflexo"
+        ]
       ]
     },
     "reflexo": {
@@ -232,7 +201,11 @@
       "pt": "Era aí que eu batia! Na cadeira de palha dava pra enxergar a pista de cima. A Nanda avisava as curvas.",
       "en": "That's where I crashed! From the wicker chair I could see the top lane. Nanda called the turns.",
       "options": [
-        ["Por que não mudar de lado?", "Why not switch sides?", "cadeira"]
+        [
+          "Por que não mudar de lado?",
+          "Why not switch sides?",
+          "cadeira"
+        ]
       ]
     },
     "cadeira": {
@@ -240,7 +213,11 @@
       "pt": "E perder a cadeira boa? Me dá o lápis. Na ficha, escreve Curva Fechada. Nome de verdade eu uso no posto.",
       "en": "And lose the good chair? Pass me the pencil. Put Hairpin on the slip. I use my real name at the clinic.",
       "options": [
-        ["Posso mostrar?", "Can I show it?", "escolha"]
+        [
+          "Posso mostrar?",
+          "Can I show it?",
+          "escolha"
+        ]
       ]
     },
     "escolha": {
@@ -248,8 +225,16 @@
       "pt": "Pode pendurar uma cópia na loja. Ou guarda só pra gente. Mas deixa espaço pra mais um nome.",
       "en": "You can put a copy in the shop. Or keep it between us. Just leave space for one more name.",
       "options": [
-        ["Na vitrine da locadora", "In the shop window", "+2:expor"],
-        ["No mural do meu quarto", "On my bedroom wall", "+3:guardar"]
+        [
+          "Na vitrine da locadora",
+          "In the shop window",
+          "+2:expor"
+        ],
+        [
+          "No mural do meu quarto",
+          "On my bedroom wall",
+          "+3:guardar"
+        ]
       ]
     },
     "expor": {
@@ -281,8 +266,16 @@
       "pt": "A cadeira de palha tá livre. Quem fica com a pista de cima?",
       "en": "The wicker chair is free. Who gets the top lane?",
       "options": [
-        ["Jogar Top Gear", "Play Top Gear", "!race"],
-        ["Ver ficha", "Game details", "?race"]
+        [
+          "Jogar Top Gear",
+          "Play Top Gear",
+          "!race"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?race"
+        ]
       ]
     },
     "dupla": {
@@ -290,8 +283,16 @@
       "pt": "Essa aqui é pra jogar com a Nanda. Um de cada lado da rua. Combinado?",
       "en": "This one's for you and Nanda. One on each side of the street. Deal?",
       "options": [
-        ["Jogar Streets of Rage 2", "Play Streets of Rage 2", "!duo"],
-        ["Ver ficha", "Game details", "?duo"]
+        [
+          "Jogar Streets of Rage 2",
+          "Play Streets of Rage 2",
+          "!duo"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?duo"
+        ]
       ]
     },
     "capa": {
@@ -299,7 +300,11 @@
       "pt": "A caixa mais gasta? É a que mais sai. Todo mundo vira pra ler o verso.",
       "en": "The most worn box? Our most popular one. Everyone turns it over to read the back.",
       "options": [
-        ["Olhar a fita", "Take a look", "?duo"]
+        [
+          "Olhar a fita",
+          "Take a look",
+          "?duo"
+        ]
       ]
     },
     "costura": {
@@ -355,6 +360,634 @@
       "pt": "Na seção de cartas, alguém desenhou duas pistas. Uma mancha de café cobre a curva de baixo.",
       "en": "Someone drew two lanes on the letters page. A coffee stain covers the lower bend.",
       "options": []
+    },
+    "lia_fora": {
+      "who": "Vó Lia",
+      "pt": "Oi, meu filho! Tô varrendo as folhas da faveira na calçada. Entra lá pra ver a TV e pede o jogo de corrida pro Dito!",
+      "en": "Hey sweetheart! Sweeping the faveira leaves off the sidewalk. Step inside and ask Dito for the racing game!",
+      "options": []
+    },
+    "lia_fora_fita": {
+      "who": "Vó Lia",
+      "pt": "Já pegou o Top Gear na Rebobina? Entra pelo portão branco que eu já guardo a vassoura pra gente correr!",
+      "en": "Got Top Gear from Rebobina? Go on through the white gate — I'll put the broom away and join you!",
+      "options": []
+    },
+    "socorro": {
+      "who": "Dona Socorro",
+      "pt": "Com esse sol de Teresina, só a sombra da Praça da Faveira salva! A dona Lia tá limpando a calçada desde cedinho.",
+      "en": "Under this Teresina sun, only Praça da Faveira's shade saves us! Grandma Lia has been sweeping since morning.",
+      "options": []
+    },
+    "juninho": {
+      "who": "Juninho",
+      "pt": "Na praça eu sou goleiro. No ISS Deluxe eu até bato falta. Quer tentar uma curva por fora da barreira?",
+      "en": "I play goalie here. In ISS Deluxe I take free kicks, too. Try bending one around the wall!",
+      "options": [
+        [
+          "Colocar a fita",
+          "Insert cartridge",
+          "!futebol"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?futebol"
+        ]
+      ]
+    },
+    "antonio": {
+      "who": "Seu Antônio",
+      "pt": "No F-Zero não tem pneu pra trocar. Mas se você raspar na parede, vai voltar aqui pra funilaria.",
+      "en": "No tires to change in F-Zero. Scrape a wall, though, and you’ll be back at my shop.",
+      "options": [
+        [
+          "Colocar a fita",
+          "Insert cartridge",
+          "!fzero"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?fzero"
+        ]
+      ]
+    },
+    "bia": {
+      "who": "Bia",
+      "pt": "A casa turquesa do seu Dito virou ponto de encontro da quadra inteira. Só cuidado pra não esquecer de rebobinar!",
+      "en": "Dito's turquoise shop became the whole block's hangout. Just don't forget to return your cartridge on Monday!",
+      "options": []
+    },
+    "raimundo": {
+      "who": "Seu Raimundo",
+      "pt": "Bom dia, campeão! Chegou revista nova de detonado de Super Nintendo. Dá uma olhada nas prateleiras dos lados!",
+      "en": "Morning, champ! Fresh Super Nintendo strategy guides just arrived. Browse the racks on both sides!",
+      "options": []
+    },
+    "estante": {
+      "who": "Estante & Rádio / Bookshelf",
+      "pt": "Revistas Ação Games, caderninho de senhas e o radinho verde de pilha. Dá pra alcançar cada prateleira!",
+      "en": "Classic game magazines, cheat-code notebook, and the green boombox. Every shelf is right within reach!",
+      "options": []
+    },
+    "bola_quarto": {
+      "who": "Bola / Soccer Ball",
+      "pt": "Bola dente-de-leite no tamanho certinho — pronta pra descer correndo pra Praça da Faveira.",
+      "en": "Just the right size soccer ball — ready to head straight down to Praça da Faveira.",
+      "options": []
+    },
+    "bola_praca": {
+      "who": "Praça da Faveira",
+      "pt": "Dois chinelos já fazem o gol no cimento da praça. A sombra das árvores deixa o chão fresquinho.",
+      "en": "Two flip-flops make a goalpost on the square's cement. The tree canopies keep the ground cool.",
+      "options": []
+    },
+    "corsa": {
+      "who": "R. Raimundo Lima",
+      "pt": "Um sedã prata anos 90 estacionado na sombra, com o porta-malas recém-arrumado pelo Seu Antônio.",
+      "en": "A 90s silver sedan parked in the shade along Raimundo Lima, trunk freshly packed by Seu Antônio.",
+      "options": []
+    },
+    "cadeira_boa": {
+      "who": "Cadeira de Palha / Wicker Chair",
+      "pt": "A famosa cadeira boa da cozinha — agora dá pra passar por trás dela até a televisão sem esbarrar!",
+      "en": "The famous good kitchen chair — now with plenty of room to walk right behind it to the TV!",
+      "options": []
+    },
+    "hotdog": {
+      "who": "Cachorro Quente",
+      "pt": "Cheirinho de molho caseiro com milho e batata palha na Praça da Faveira. Melhor lanche depois de jogar na locadora!",
+      "en": "Smell of homemade sauce, sweet corn, and crispy shoestring potatoes in Praça da Faveira. Best snack after the rental shop!",
+      "options": []
+    },
+    "pedrinho": {
+      "who": "Pedrinho",
+      "pt": "No Super Bomberman 2 eu sempre deixo uma saída. A Lúcia fecha com outra bomba. Toda vez!",
+      "en": "In Super Bomberman 2 I always leave myself a way out. Lúcia blocks it with another bomb. Every time!",
+      "options": [
+        [
+          "Colocar a fita",
+          "Insert cartridge",
+          "!bomba"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?bomba"
+        ]
+      ]
+    },
+    "lucia": {
+      "who": "Lúcia",
+      "pt": "Se pousar de paraquedas no alvo do Pilotwings, te pago uma cajuína. Cuidado com o vento!",
+      "en": "Land your parachute on the Pilotwings target and I owe you a soda. Watch that wind!",
+      "options": [
+        [
+          "Colocar a fita",
+          "Insert cartridge",
+          "!voo"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?voo"
+        ]
+      ]
+    },
+    "lia_cadeira": {
+      "who": "Vó Lia",
+      "pt": "Ah, essa brisa da noitinha na calçada não tem preço! Fico aqui vendo os carros e vizinhos passarem. Já jogou lá dentro?",
+      "en": "Nothing beats the evening breeze out on the sidewalk! I love watching the cars and neighbors go by. Played inside yet?",
+      "options": []
+    },
+    "lia_cozinha": {
+      "who": "Vó Lia",
+      "pt": "Tô mexendo um baião de dois bem cheiroso pro almoço! Daqui a pouco a gente senta na TV pra correr no Top Gear!",
+      "en": "Stirring a fragrant pot of baião de dois for lunch! Soon as we eat, let's grab the controllers for Top Gear!",
+      "options": []
+    },
+    "lia_jogando": {
+      "who": "Vó Lia",
+      "pt": "Olha eu treinando as curvas com os netos! Segura o segundo controle aí — quero ver você ganhar da sua avó!",
+      "en": "Practicing my hairpin turns with the grandkids! Grab player two's controller — let's see if you can beat Grandma!",
+      "options": [
+        [
+          "Jogar Top Gear",
+          "Play Top Gear",
+          "!race"
+        ],
+        [
+          "Ouvir a história",
+          "Hear the story",
+          "reflexo"
+        ]
+      ]
+    },
+    "lia_noite": {
+      "who": "Vó Lia",
+      "pt": "Já tá ficando tarde, meu filho. Amanhã cedo eu varro a calçada de novo — mas ainda cabe uma corridinha antes de dormir!",
+      "en": "Getting late, sweetheart. Tomorrow morning I'll sweep the sidewalk again — still time for one quick race before bed!",
+      "options": [
+        [
+          "Jogar Top Gear",
+          "Play Top Gear",
+          "!race"
+        ],
+        [
+          "Boa noite, vó",
+          "Goodnight, Grandma",
+          "lpub"
+        ]
+      ]
+    },
+    "juninho_vo": {
+      "who": "Juninho",
+      "pt": "A vó Lia tá voando na pista de cima do Top Gear! Ela não erra uma curva nem com o reflexo da janela!",
+      "en": "Grandma Lia is flying on the top lane in Top Gear! She doesn't miss a single bend even with the window glare!",
+      "options": []
+    },
+    "padaria": {
+      "who": "Padaria da Avenida",
+      "pt": "Cheirinho de pão francês quentinho e bolo de macaxeira saindo do forno na Av. Juarez Távora!",
+      "en": "Fresh warm rolls and cassava cake straight out of the oven along Av. Juarez Távora!",
+      "options": [
+        [
+          "Dica de jogo",
+          "Game tip",
+          "gol"
+        ]
+      ]
+    },
+    "farmacia": {
+      "who": "Farmácia do Bairro",
+      "pt": "Balança antiga na entrada e calendário de papel na parede. Todo mundo do Parque Piauí conhece o farmacêutico.",
+      "en": "Old scale by the door and a paper wall calendar. Everyone in Parque Piauí knows the pharmacist by name.",
+      "options": [
+        [
+          "Dica de jogo",
+          "Game tip",
+          "piloto"
+        ]
+      ]
+    },
+    "eletronica": {
+      "who": "Eletrônica & Consertos",
+      "pt": "Cheiro de solda e TVs de tubo na bancada! Aqui consertam controle de Super Nintendo e destravam fita que não pega.",
+      "en": "Smell of solder and CRT TVs on the bench! They fix SNES controllers and revive stubborn cartridges here.",
+      "options": [
+        [
+          "Dica de jogo",
+          "Game tip",
+          "veloz"
+        ]
+      ]
+    },
+    "comercial": {
+      "who": "Comercial da Esquina",
+      "pt": "Caixas de refrigerante empilhadas na calçada — ponto clássico na esquina vindo da Praça da Faveira.",
+      "en": "Soda crates stacked on the sidewalk — the classic corner grocery right down from Praça da Faveira.",
+      "options": [
+        [
+          "Dica de jogo",
+          "Game tip",
+          "explosao"
+        ]
+      ]
+    },
+    "feira_frutas": {
+      "who": "Feira do Parque Piauí",
+      "pt": "Mangas maduras, caju fresquinho, banana prata e melancia doce — a feira mais animada da Zona Sul de Teresina!",
+      "en": "Ripe mangoes, fresh cashew fruit, sweet bananas, and watermelons — the liveliest market in South Teresina!",
+      "options": []
+    },
+    "feira_barro": {
+      "who": "Barraca de Cerâmica",
+      "pt": "Filtros de barro, potes e panelas do Poti Velho pra deixar a água geladinha nesse calor.",
+      "en": "Handcrafted clay water filters and terracotta pots to keep water icy cool in the Teresina heat.",
+      "options": []
+    },
+    "lanchonete_merc": {
+      "who": "Lanchonete do Mercado",
+      "pt": "Cajuína bem gelada, coxinha quentinha e café coado na hora! Quer levar um salgado pra voltar jogando?",
+      "en": "Ice-cold cajuína, hot coxinhas, and freshly brewed coffee! Grabbing a snack before heading back to play?",
+      "options": []
+    },
+    "box_fitas": {
+      "who": "Box de Troca de Fitas",
+      "pt": "Olha esse tesouro escondido no Mercado! Cartuchos usados, controles e uma TV de tubo ligada rodando Streets of Rage 2!",
+      "en": "What a hidden gem inside the Market! Used cartridges, gamepads, and a little CRT running Streets of Rage 2!",
+      "options": [
+        [
+          "Testar Streets of Rage 2",
+          "Test Streets of Rage 2",
+          "!duo"
+        ],
+        [
+          "Ver ficha do jogo",
+          "Game details",
+          "?duo"
+        ]
+      ]
+    },
+    "hortifruti": {
+      "who": "Hortifrúti & Temperos",
+      "pt": "Cheiro de cheiro-verde, pimenta-de-cheiro e temperos em potes de vidro — a Vó Lia sempre compra aqui pro almoço.",
+      "en": "Fresh herbs, sweet peppers, and glass spice jars — Grandma Lia always shops right here for Sunday lunch.",
+      "options": []
+    },
+    "q30": {
+      "who": "Oficina de bicicletas / Bike workshop",
+      "pt": "Seu Antônio guardava os raios tortos num pote de Nescau. Um deles virou a antena da nossa TV.",
+      "en": "Antônio kept bent spokes in a cocoa tin. One became our TV antenna.",
+      "options": [
+        [
+          "Dica de jogo",
+          "Game tip",
+          "veloz"
+        ]
+      ]
+    },
+    "q27": {
+      "who": "Mercearia / Corner store",
+      "pt": "A gente comprava o gelo na venda. Voltava correndo, com a sacola pingando na canela.",
+      "en": "We bought ice here and ran all the way home with the bag dripping on our shins.",
+      "options": [
+        [
+          "Dica de jogo",
+          "Game tip",
+          "explosao"
+        ]
+      ]
+    },
+    "antonieta": {
+      "who": "Portão da escola / School gate",
+      "pt": "Na saída a gente anotava as senhas no verso da tabuada. Um zero no lugar da letra O e lá ia o sábado.",
+      "en": "After school we wrote passwords on the back of our times tables. One zero instead of an O and there went Saturday.",
+      "options": [
+        [
+          "Dica de jogo",
+          "Game tip",
+          "gol"
+        ]
+      ]
+    },
+    "q33": {
+      "who": "Banca de frutas / Fruit stall",
+      "pt": "Dona Socorro separa as mangas mais maduras numa caixa de fita de vídeo. De longe parece liquidação da locadora.",
+      "en": "Socorro puts the ripest mangoes in an old video box. From a distance it looks like a sale at the rental shop.",
+      "options": []
+    },
+    "balcao": {
+      "who": "Dito",
+      "pt": "Uma fita pra jogar em dupla voltou na sacola errada. Quer me ajudar ou veio escolher um jogo?",
+      "en": "A co-op cartridge left in the wrong bag. Want to help or just pick a game?",
+      "options": [
+        [
+          "A fita perdida",
+          "The lost cartridge",
+          "encomenda"
+        ],
+        [
+          "Escolher um jogo",
+          "Pick a game",
+          "escolher"
+        ]
+      ]
+    },
+    "escolher": {
+      "who": "Rebobina",
+      "pt": "Vai jogar sozinho ou dividir o sofá?",
+      "en": "Flying solo or sharing the couch?",
+      "options": [
+        [
+          "Sozinho",
+          "Solo",
+          "solo"
+        ],
+        [
+          "Em dupla",
+          "Together",
+          "juntos"
+        ]
+      ]
+    },
+    "solo": {
+      "who": "Rebobina",
+      "pt": "Voar bem baixo ou acelerar até a pista virar um risco?",
+      "en": "A low flight or a race so fast the track turns into a blur?",
+      "options": [
+        [
+          "Pilotwings",
+          "Pilotwings",
+          "piloto"
+        ],
+        [
+          "F-Zero",
+          "F-Zero",
+          "veloz"
+        ]
+      ]
+    },
+    "juntos": {
+      "who": "Rebobina",
+      "pt": "Cooperar pra resolver enigmas ou disputar o clássico da rua?",
+      "en": "Solve puzzles together or settle the neighborhood derby?",
+      "options": [
+        [
+          "Goof Troop",
+          "Goof Troop",
+          "encomenda"
+        ],
+        [
+          "ISS Deluxe",
+          "ISS Deluxe",
+          "gol"
+        ]
+      ]
+    },
+    "piloto": {
+      "who": "Pilotwings",
+      "pt": "Teste de pouso. Tente tocar o chão sem quicar.",
+      "en": "Landing test. Try touching down without bouncing.",
+      "options": [
+        [
+          "Colocar a fita",
+          "Insert cartridge",
+          "!voo"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?voo"
+        ]
+      ]
+    },
+    "veloz": {
+      "who": "F-Zero",
+      "pt": "Faça a primeira volta sem raspar nas laterais.",
+      "en": "Finish the first lap without grazing a barrier.",
+      "options": [
+        [
+          "Colocar a fita",
+          "Insert cartridge",
+          "!fzero"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?fzero"
+        ]
+      ]
+    },
+    "gol": {
+      "who": "ISS Deluxe",
+      "pt": "Vale gol de bicicleta. Quem perder busca o refresco.",
+      "en": "Bicycle kicks count. Loser fetches the drinks.",
+      "options": [
+        [
+          "Colocar a fita",
+          "Insert cartridge",
+          "!futebol"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?futebol"
+        ]
+      ]
+    },
+    "explosao": {
+      "who": "Super Bomberman 2",
+      "pt": "Reserve uma rota de fuga antes de soltar a bomba.",
+      "en": "Plan a way out before planting the bomb.",
+      "options": [
+        [
+          "Colocar a fita",
+          "Insert cartridge",
+          "!bomba"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?bomba"
+        ]
+      ]
+    },
+    "encomenda": {
+      "who": "Rebobina",
+      "pt": "Goof Troop voltou! Um segura o gancho e o outro empurra os blocos. Quem vai com você?",
+      "en": "Goof Troop is back! One handles the hook, the other pushes blocks. Who’s coming along?",
+      "options": [
+        [
+          "Colocar a fita",
+          "Insert cartridge",
+          "!coop"
+        ],
+        [
+          "Ver ficha",
+          "Game details",
+          "?coop"
+        ]
+      ],
+      "requires": "dupla_livre",
+      "otherwise": "entrega"
+    },
+    "entrega": {
+      "who": "Dito",
+      "pt": "Era essa! O desenho de duas mãos na etiqueta é da Nanda. A primeira partida é de vocês.",
+      "en": "That’s it! Nanda drew the two hands on that label. You two get the first game.",
+      "options": [
+        [
+          "Pegar a fita",
+          "Take the cartridge",
+          "encomenda"
+        ]
+      ],
+      "requires": "resgate",
+      "otherwise": "pedido",
+      "grant": "dupla_livre"
+    },
+    "pedido": {
+      "who": "Rebobina",
+      "pt": "Procure a Socorro na lanchonete do mercado. Ela levou Goof Troop por engano junto das compras.",
+      "en": "Find Socorro at the market snack bar. She took Goof Troop home with her groceries by mistake.",
+      "options": [
+        [
+          "Ver ficha",
+          "Game details",
+          "?coop"
+        ]
+      ],
+      "grant": "pedido"
+    },
+    "socorro_recibo": {
+      "who": "Dona Socorro",
+      "pt": "Entreguei no box de fitas, ali à direita. Leve o recibo azul. Tem duas mãos desenhadas no verso.",
+      "en": "I left it at the game stall on the right. Take the blue receipt. Two hands are drawn on the back.",
+      "options": [],
+      "requires": "pedido",
+      "otherwise": "lanchonete_merc",
+      "grant": "recibo"
+    },
+    "socorro_final": {
+      "who": "Dona Socorro",
+      "pt": "O Dito já sabe da fita? A locadora fica ao lado do muro branco da Lia.",
+      "en": "Did you tell Dito? His store is next to Lia’s white wall.",
+      "options": [],
+      "requires": "resgate",
+      "otherwise": "socorro_recibo"
+    },
+    "box_recibo": {
+      "who": "Box 96",
+      "pt": "O recibo azul! Aqui está o Goof Troop da Rebobina. Devolva ao Dito pra liberar a partida.",
+      "en": "The blue receipt! Here’s Rebobina’s Goof Troop. Bring it to Dito to unlock the game.",
+      "options": [],
+      "requires": "recibo",
+      "otherwise": "box_fitas",
+      "grant": "resgate"
+    },
+    "box_volta": {
+      "who": "Box 96",
+      "pt": "A fita já está com você. Tem outra dupla na prateleira.",
+      "en": "You already picked it up. There’s another two-player game on the shelf.",
+      "options": [
+        [
+          "Ver a outra fita",
+          "See the other game",
+          "box_fitas"
+        ]
+      ],
+      "requires": "resgate",
+      "otherwise": "box_recibo"
+    },
+    "dito_final": {
+      "who": "Dito",
+      "pt": "A fita voltou pra prateleira. Vai de dupla ou quer escolher outra?",
+      "en": "The tape is back. Play together or pick another?",
+      "options": [
+        [
+          "Goof Troop",
+          "Goof Troop",
+          "encomenda"
+        ],
+        [
+          "Outros jogos",
+          "Other games",
+          "escolher"
+        ]
+      ],
+      "requires": "dupla_livre",
+      "otherwise": "balcao"
+    },
+    "menu_dito": {
+      "who": "Dito",
+      "pt": "Veio pela corrida da dona Lia ou quer ver as outras fitas?",
+      "en": "Here for Lia’s racing game or the other cartridges?",
+      "options": [
+        [
+          "A corrida da vó",
+          "Grandma’s race",
+          "dito"
+        ],
+        [
+          "Locações e pedidos",
+          "Rentals and requests",
+          "dito_final"
+        ]
+      ]
+    },
+    "menu_lembra": {
+      "who": "Dito",
+      "pt": "Veio pela corrida da dona Lia ou quer ver as outras fitas?",
+      "en": "Here for Lia’s racing game or the other cartridges?",
+      "options": [
+        [
+          "A corrida da vó",
+          "Grandma’s race",
+          "lembra"
+        ],
+        [
+          "Locações e pedidos",
+          "Rentals and requests",
+          "dito_final"
+        ]
+      ]
+    },
+    "menu_dfim": {
+      "who": "Dito",
+      "pt": "Veio pela corrida da dona Lia ou quer ver as outras fitas?",
+      "en": "Here for Lia’s racing game or the other cartridges?",
+      "options": [
+        [
+          "A corrida da vó",
+          "Grandma’s race",
+          "dfim"
+        ],
+        [
+          "Locações e pedidos",
+          "Rentals and requests",
+          "dito_final"
+        ]
+      ]
     }
+  },
+  "milestones": {
+    "pedido": {
+      "pt": "Mercado • Pergunte pela fita na lanchonete.",
+      "en": "Market • Ask for the tape at the snack bar.",
+      "until": "recibo"
+    },
+    "recibo": {
+      "pt": "Mercado • Procure o box de fitas à direita.",
+      "en": "Market • Check the game stall on the right.",
+      "until": "resgate"
+    },
+    "resgate": {
+      "pt": "Rebobina • Devolva a fita ao Dito.",
+      "en": "Rebobina • Return the tape to Dito.",
+      "until": "dupla_livre"
+    },
+    "dupla_livre": {}
   }
 }

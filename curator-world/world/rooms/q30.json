@@ -1,0 +1,275 @@
+{
+  "key": "q30",
+  "pt": "Quadra Trinta",
+  "en": "Block Thirty",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      6,
+      8,
+      7,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      4
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "vila",
+      "arrival": [
+        1,
+        18,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "antonieta",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        17,
+        1,
+        4
+      ],
+      "to": "q33",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "azulejos",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "oficina",
+      "x": 6,
+      "y": 8,
+      "link": [
+        "oficina",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 13,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 21,
+      "y": 8
+    },
+    {
+      "prop_id": "azul",
+      "x": 27,
+      "y": 8
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "varanda",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 7,
+      "y": 23
+    },
+    {
+      "prop_id": "ocre",
+      "x": 12,
+      "y": 23
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 18,
+      "y": 23
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 30,
+      "y": 23
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 14,
+      "y": 12
+    },
+    {
+      "prop_id": "banana",
+      "x": 23,
+      "y": 9
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 25,
+      "y": 19
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 16,
+      "y": 19
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 5,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 28,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 3,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 36,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 8,
+      "y": 11,
+      "w": 1,
+      "h": 1,
+      "actor": "antonio",
+      "motion": "commute",
+      "facing": 2,
+      "route": [
+        [
+          8,
+          11
+        ],
+        [
+          32,
+          11
+        ],
+        [
+          32,
+          18
+        ],
+        [
+          8,
+          18
+        ]
+      ],
+      "label": "Seu Antônio",
+      "nodes": [
+        "antonio"
+      ],
+      "pace": 2,
+      "hours": [
+        7,
+        23
+      ]
+    }
+  ]
+}

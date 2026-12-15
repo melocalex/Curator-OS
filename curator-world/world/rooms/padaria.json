@@ -1,0 +1,85 @@
+{
+  "key": "padaria",
+  "pt": "Padaria",
+  "en": "Bakery",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    5,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_padaria",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "av_juarez",
+      "arrival": [
+        3,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "bebidas",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "vitrine",
+      "x": 5,
+      "y": 7
+    },
+    {
+      "prop_id": "cafezinho",
+      "x": 15,
+      "y": 6
+    },
+    {
+      "prop_id": "mesa",
+      "x": 2,
+      "y": 11,
+      "interaction": {
+        "label": "Dica de jogo / Game tip",
+        "nodes": [
+          "gol"
+        ]
+      }
+    },
+    {
+      "prop_id": "quadro",
+      "x": 14,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "actor": "padaria_atendente",
+      "label": "Seu Chico",
+      "nodes": [
+        "padaria"
+      ]
+    }
+  ]
+}

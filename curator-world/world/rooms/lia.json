@@ -1,0 +1,191 @@
+{
+  "key": "lia",
+  "pt": "Casa da Vó Lia",
+  "en": "Grandma Lia's",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        32,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 4,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "actor": "lia_cook",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Vó Lia",
+      "nodes": [
+        "lia_cozinha",
+        "convite",
+        "lpub",
+        "lpriv"
+      ],
+      "pace": 0,
+      "hours": [
+        12,
+        15
+      ]
+    },
+    {
+      "x": 10,
+      "y": 9,
+      "w": 1,
+      "h": 1,
+      "actor": "lia_play",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Vó Lia",
+      "nodes": [
+        "lia_jogando",
+        "convite",
+        "lpub",
+        "lpriv"
+      ],
+      "pace": 0,
+      "hours": [
+        15,
+        18
+      ]
+    },
+    {
+      "x": 12,
+      "y": 9,
+      "w": 1,
+      "h": 1,
+      "actor": "juninho",
+      "motion": "idle",
+      "facing": 1,
+      "route": [],
+      "label": "Juninho",
+      "nodes": [
+        "juninho_vo"
+      ],
+      "pace": 0,
+      "hours": [
+        15,
+        18
+      ]
+    },
+    {
+      "x": 7,
+      "y": 10,
+      "w": 1,
+      "h": 1,
+      "actor": "lia",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Vó Lia",
+      "nodes": [
+        "lia_noite",
+        "convite",
+        "lpub",
+        "lpriv"
+      ],
+      "pace": 0,
+      "hours": [
+        22,
+        6
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "pia",
+      "x": 2,
+      "y": 6
+    },
+    {
+      "prop_id": "tv_lia",
+      "x": 8,
+      "y": 6,
+      "interaction": {
+        "label": "TV & Top Gear",
+        "nodes": [
+          "tv",
+          "convite",
+          "replay",
+          "replay"
+        ]
+      }
+    },
+    {
+      "prop_id": "sewing_set",
+      "x": 15,
+      "y": 6,
+      "interaction": {
+        "label": "Costura / Sewing",
+        "nodes": [
+          "costura"
+        ]
+      }
+    },
+    {
+      "prop_id": "sofa",
+      "x": 1,
+      "y": 9
+    },
+    {
+      "prop_id": "tea",
+      "x": 2,
+      "y": 11
+    },
+    {
+      "prop_id": "wicker_chair",
+      "x": 7,
+      "y": 9,
+      "interaction": {
+        "label": "Cadeira Boa / Good Chair",
+        "nodes": [
+          "cadeira_boa"
+        ]
+      }
+    },
+    {
+      "prop_id": "china",
+      "x": 16,
+      "y": 11
+    },
+    {
+      "prop_id": "fern",
+      "x": 14,
+      "y": 11
+    }
+  ],
+  "ground": [
+    [
+      "floor_lia",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "bounds": [
+    1,
+    5,
+    18,
+    8
+  ]
+}

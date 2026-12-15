@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<title>Parque Piauí • Capturas do jogo</title>
+<style>
+body{margin:3vh auto;background:#101b28;color:#f9eacd;max-width:960px;font:16px system-ui}main{padding:16px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}select,button,a{font:inherit;color:inherit;padding:8px;background:#203247;border:1px solid #405565}
+button[aria-pressed=true],button:hover{background:#edbb71;color:#1c2229}img{display:block;width:100%;image-rendering:pixelated}h1{font-size:21px}a{margin-left:auto}
+</style><main><h1>Parque Piauí • Sábado de 1996</h1><nav><select aria-label="Lugar"><!--ROOMS--></select><a href="editor.html">Editar mapa</a></nav>
+<nav id="hours"></nav><img alt="Captura do jogo"><p>Use as setas para mudar de lugar ou horário.</p></main>
+<script>
+const menu=document.querySelector('select'),scene=document.querySelector('img'),hours=document.getElementById('hours');
+const keys=['8','13','16','19','23','debug'];let i=2;
+function show(){scene.src='qa/'+menu.value+'-'+keys[i]+'.png';[...hours.children].forEach((b,n)=>b.setAttribute('aria-pressed',i===n))}
+keys.forEach((h,n)=>{let b=document.createElement('button');b.textContent=n===5?'Colisões':h+'h';b.onclick=()=>{i=n;show()};hours.append(b)});
+menu.onchange=show;
+onkeydown=e=>{if(e.target===menu||!e.key.startsWith('Arrow'))return;e.preventDefault();
+if(e.key==='ArrowRight'||e.key==='ArrowLeft')i=(i+keys.length+(e.key==='ArrowLeft'?-1:1))%keys.length;
+else menu.selectedIndex=(menu.selectedIndex+menu.length+(e.key==='ArrowUp'?-1:1))%menu.length;show()};
+menu.value='padaria';show()
+</script></html>

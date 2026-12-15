@@ -1,40 +1,122 @@
-/* Curator World. CW01 is compiled by curator-world/build.py.
- * All disk fields are byte-aligned except the leading LE RGB565 atlas.
- * One room resident. No filesystem work from the renderer or movement. */
+/* Curator World CW05 — Living World Runtime:
+ * - Real time-of-day NPC schedules (Vó Lia sweeps in morning, cooks at midday, plays
+ *   Top Gear in afternoon, sits on her sidewalk chair people-watching in evening!)
+ * - Autonomous NPC "minds" (organic destination picking, varied speeds & pauses, passersby)
+ * - Live 1990s Brazilian street traffic (Corsa, Uno, Fusca, Kombi) with crosswalk yielding
+ *   and glowing warm headlight cones at dusk/night!
+ * - Multi-zone connected road network (Praça da Faveira <-> Av. Juarez Távora <-> Mercado)
+ * - True Y-sorted foreground depth overlays + wind sway + wind/firefly/dust particles
+ * One room resident at a time. Zero per-frame heap allocations. MIPS32r2 safe. */
 #define CW_PACK SD_ROOT "/frogui/curator/curator_world.cwp"
-#define CW_SAVE SD_ROOT "/frogui/curator/world-saturday.sav"
+#define CW_SAVE SD_ROOT "/frogui/curator/world-saturday-cw05.sav"
+
+enum {
+    CW_ROOMS      = 24,
+    CW_SPRITES    = 80,
+    CW_PORTRAITS  = 12,   /* up to 12 80x80 portraits */
+    CW_CARS       = 4,    /* 4 driving 90s car sprites (184x84 RGB565) */
+    CW_CAR_W      = 184,
+    CW_CAR_H      = 84,
+    CW_LANES      = 4,    /* up to 4 live traffic lanes per outdoor room */
+    CW_DOORS      = 12,
+    CW_SPOTS      = 24,
+    CW_OVERLAYS   = 40,
+    CW_LAMPS      = 12,
+    CW_NODES      = 192,
+    CW_GAMES      = 24,
+    CW_MAX_COLS   = 40,
+    CW_MAX_ROWS   = 30,
+    CW_MAX_BG_W   = 1280,
+    CW_MAX_BG_H   = 960,
+    CW_BG_CAP     = 960000, /* Tile dictionary and props share the cartridge arena. */
+    CW_REEL_BYTES = 4 * 400 * 300 * 2
+};
+
 typedef struct { uint8_t pt[2], en[2]; } CwLabel;
-typedef struct { CwLabel label; uint8_t action, dest; } CwChoice;
-typedef struct { CwLabel speaker, text; CwChoice choice[2]; uint8_t reserved[4]; } CwNode;
-typedef struct { uint8_t x,y,room,tx,ty; } CwDoor;
-typedef struct { uint8_t x,y,sprite; CwLabel name; uint8_t node[4]; } CwSpot;
+typedef struct { CwLabel label; uint8_t action, dest, pad[2]; } CwChoice;
+typedef struct { CwLabel speaker, text; CwChoice choice[2]; uint8_t requires_flag, fallback, grant, reserved; } CwNode;
+typedef struct { uint8_t x, y, w, h, room, tx, ty, exit_dir; } CwDoor;
+typedef struct {
+    uint8_t x, y, w, h;
+    uint8_t sprite_base, anim_kind, portrait, facing;
+    uint8_t patrol_len, patrol_wait, solid, pace;  /* pace: 0=normal(20), 1=kid(13), 2=stroll(26) */
+    uint8_t start_hr, end_hr, frames, pad;              /* schedule window: 0..24 (always if 0..24) */
+    uint8_t patrol_x[6], patrol_y[6];
+    CwLabel name;
+    uint8_t node[4];
+} CwSpot; /* 36 bytes */
+typedef struct {
+    uint8_t x[2], y[2], w[2], h[2];
+    uint8_t sort_y[2], sway, always_over;
+    uint8_t data_off[4];
+} CwOverlay; /* 16 bytes */
+typedef struct {
+    uint8_t y[2], dir, speed, car_mask, active, pad[2];
+} CwLane; /* 8 bytes */
 typedef struct {
     CwLabel name;
-    uint8_t crc[4], floor[18][25];
-    CwDoor doors[4];
-    CwSpot spots[6];
-} CwMap;
+    uint8_t w[2], h[2];
+    uint8_t cols, rows, indoor, effects;
+    uint8_t bg_off[4], bg_crc[4];
+    uint8_t ov_off[4], ov_bytes[4], ov_crc[4];
+    uint8_t ov_count, slip_stage, rain_start, rain_end;
+    uint8_t slip_x[2], slip_y[2];
+    uint8_t floor[CW_MAX_ROWS][CW_MAX_COLS];
+    CwDoor doors[CW_DOORS];
+    CwSpot spots[CW_SPOTS];
+    CwOverlay overlays[CW_OVERLAYS];
+    CwLane lanes[CW_LANES];
+    uint8_t lamps[CW_LAMPS][5];
+} CwMap; /* fixed layout shared with build.py */
 typedef struct {
-    uint16_t atlas[16][80][64];
-    uint16_t portraits[4][48][48];
-    CwMap maps[5];
-    CwNode nodes[64];
-    uint8_t games[4][2];
-    char strings[16384];
+    struct { uint16_t palette[256]; uint8_t pixels[80][64]; } atlas[CW_SPRITES];
+    uint16_t portraits[CW_PORTRAITS][80][80];
+    uint16_t cars[CW_CARS][CW_CAR_H][CW_CAR_W];
+    CwMap maps[CW_ROOMS];
+    CwNode nodes[CW_NODES];
+    uint8_t games[CW_GAMES][2];
+    uint8_t edition[4], room_count, spawn_x, spawn_y, spawn_dir;
+    CwLabel journal[4][2];
+    struct { CwLabel hint; uint8_t until; } milestones[15];
+    uint8_t padding;
+    uint8_t start[2], ticks, reserved, keys[8][6];
+    uint8_t scores[2][388];
+    uint8_t cut_off[4], cut_crc[4], holds[4];
+    char strings[32760];
+    uint8_t walk_frames, run_frames, bike_frames, gait_frames, features, npc_frames[3];
 } CwPack;
-typedef struct { uint8_t room,x,y,dir,stage,node,choice,actor; } CwPosition;
-/* At 60 Hz a tile takes 8 ticks. A full walk cycle spans three tiles. */
-enum { CW_STEP = 8, CW_GAIT = 24, CW_CROSS = 12, CW_FADE = 8 };
+
+typedef struct { uint8_t room, x, y, dir, stage, node, choice, portrait; } CwPosition;
+typedef struct {
+    int x, y, prev_x, prev_y;
+    int dir, step, step_max, gait;
+    int patrol_idx, wait;
+    uint32_t rng;
+} CwNpcState;
+typedef struct {
+    int active, x, y, dir, speed, car_id, cooldown, stopped;
+} CwCarState;
+
+enum { CW_CROSS = 12, CW_FADE = 8 };
+
 static struct {
     CwPack *pack;
     uint16_t *bg;
+    uint16_t *ov_buf; /* Alias inside bg, replaced on room loads. */
+    int bg_w, bg_h, ov_len;
     uint32_t edition;
     CwPosition pos;
-    int moving, gait, book, pending, failed_save;
-    int crossing, held_dir;
+    CwNpcState npc[CW_SPOTS];
+    CwCarState traffic[CW_LANES];
+    int moving, step_max, gait, book, pending, failed_save;
+    int crossing, held_dir, riding;
+    int minute, tick, anim_frame, mute;
+    uint32_t flags, car_rng;
+    int card, reel, elapsed;
     CwDoor door;
 } cw;
-static const int cw_dx[] = {0,0,1,-1}, cw_dy[] = {1,-1,0,0};
+
+static const int cw_dx[] = {0, 0, 1, -1}, cw_dy[] = {1, -1, 0, 0};
 
 static const char *cw_lang(const char *pt, const char *en) {
     return g_prefs.language == LANG_PT ? pt : en;
@@ -47,71 +129,195 @@ static const char *cw_label(CwLabel *s) {
     return cw_string(g_prefs.language == LANG_PT ? s->pt : s->en);
 }
 static CwMap *cw_map(void) { return &cw.pack->maps[cw.pos.room]; }
+
+static uint32_t cw_rand(uint32_t *st) {
+    *st = (*st) * 1664525u + 1013904223u;
+    return (*st) >> 16;
+}
+
+static int cw_spot_active_now(const CwSpot *s) {
+    if (!s->w) return 0;
+    if (s->start_hr == 0 && (s->end_hr == 0 || s->end_hr >= 24)) return 1;
+    int hr = (cw.minute / 60) % 24;
+    if (s->start_hr < s->end_hr) return hr >= s->start_hr && hr < s->end_hr;
+    return hr >= s->start_hr || hr < s->end_hr; /* wraps midnight e.g. 22..6 */
+}
+
 static void cw_close(void) {
     free(cw.pack);
     free(cw.bg);
     memset(&cw, 0, sizeof(cw));
 }
-static int cw_floor(int room, int x, int y) {
-    return (unsigned)room < 5 && (unsigned)x < 25 && (unsigned)y < 18 &&
-           cw.pack->maps[room].floor[y][x];
+
+static void cw_init_room_actors(void) {
+    memset(cw.npc, 0, sizeof(cw.npc));
+    memset(cw.traffic, 0, sizeof(cw.traffic));
+    CwMap *m = cw_map();
+    for (int i = 0; i < CW_SPOTS; i++) {
+        CwSpot *s = &m->spots[i];
+        cw.npc[i].x = cw.npc[i].prev_x = s->x;
+        cw.npc[i].y = cw.npc[i].prev_y = s->y;
+        cw.npc[i].dir = s->facing;
+        cw.npc[i].step_max = cw.pack->npc_frames[s->pace < 3 ? s->pace : 0];
+        cw.npc[i].wait = (i * 17) % 36;
+        cw.npc[i].rng = 0x9E3779B9u ^ (uint32_t)((cw.pos.room + 1) * 131 + i * 977);
+    }
+    cw.car_rng ^= 0x85EBCA6Bu + (uint32_t)((cw.pos.room + 1) * 7919 + cw.minute * 53 + cw.anim_frame * 17);
+    unsigned used_cars = 0;
+    for (int i = 0; i < CW_LANES; i++) {
+        CwLane *ln = &m->lanes[i];
+        if (!ln->active) continue;
+        cw.traffic[i].y = c3_rd16(ln->y);
+        cw.traffic[i].dir = ln->dir; /* 0=right, 1=left */
+        cw.traffic[i].speed = ln->speed ? ln->speed : 4;
+        unsigned mask = ln->car_mask ? ln->car_mask : 0x0Fu;
+        int start = (int)(cw_rand(&cw.car_rng) % CW_CARS);
+        int chosen = start;
+        for (int k = 0; k < CW_CARS; k++) {
+            int cand = (start + k) % CW_CARS;
+            if ((mask & (1u << cand)) && !(used_cars & (1u << cand))) { chosen = cand; break; }
+        }
+        if (!(mask & (1u << chosen))) {
+            for (int k = 0; k < CW_CARS; k++) if (mask & (1u << k)) { chosen = k; break; }
+        }
+        used_cars |= 1u << chosen;
+        cw.traffic[i].car_id = chosen;
+        /* Stagger lanes so varied 90s cars appear quickly in both directions */
+        cw.traffic[i].active = (i == 0);
+        cw.traffic[i].x = ln->dir ? cw.bg_w + 40 : -40;
+        cw.traffic[i].cooldown = 35 + i * 75 + (int)(cw_rand(&cw.car_rng) % 50);
+    }
 }
+
+static int cw_floor_static(int room, int x, int y) {
+    if ((unsigned)room >= cw.pack->room_count) return 0;
+    CwMap *m = &cw.pack->maps[room];
+    return (unsigned)x < m->cols && (unsigned)y < m->rows && m->floor[y][x];
+}
+
+static int cw_npc_at(int x, int y, int ignore_idx) {
+    CwMap *m = cw_map();
+    for (int i = 0; i < CW_SPOTS; i++) {
+        if (i == ignore_idx || !m->spots[i].sprite_base || !cw_spot_active_now(&m->spots[i])) continue;
+        if (cw.npc[i].x == x && cw.npc[i].y == y) return 1;
+        if (cw.npc[i].step > 0 && cw.npc[i].prev_x == x && cw.npc[i].prev_y == y) return 1;
+    }
+    return 0;
+}
+
+static int cw_floor(int room, int x, int y) {
+    if (!cw_floor_static(room, x, y)) return 0;
+    if (room == cw.pos.room && cw_npc_at(x, y, -1)) return 0;
+    return 1;
+}
+
 static int cw_read_room(int room) {
+    if ((unsigned)room >= cw.pack->room_count) return 0;
+    CwMap *m = &cw.pack->maps[room];
+    int rw = c3_rd16(m->w), rh = c3_rd16(m->h);
+    size_t bg_bytes = c3_rd32(m->ov_off) - c3_rd32(m->bg_off);
+    size_t header = 512 + 2 * m->cols * m->rows;
+    size_t ov_bytes = (size_t)c3_rd32(m->ov_bytes);
+    if (rw < C_W || rh < C_H || rw > CW_MAX_BG_W || rh > CW_MAX_BG_H ||
+        rw != m->cols * 32 || rh != m->rows * 32 || bg_bytes < header ||
+        bg_bytes > CW_BG_CAP || ov_bytes > CW_BG_CAP - bg_bytes ||
+        (bg_bytes - header) % 1024) return 0;
+    cw.ov_buf = cw.bg + bg_bytes / 2;
+
     FILE *f = fopen(CW_PACK, "rb");
     if (!f) return 0;
-    long offset = 12 + sizeof(CwPack) + (room ? 240000 + (room-1)*153600 : 0);
-    size_t size = room ? 153600 : 240000;
-    int ok = !fseek(f, offset, SEEK_SET) && fread(cw.bg, 1, size, f) == size &&
-             c3_crc32((uint8_t *)cw.bg, size) == c3_rd32(cw.pack->maps[room].crc);
+    int ok = !fseek(f, (long)c3_rd32(m->bg_off), SEEK_SET) &&
+             fread(cw.bg, 1, bg_bytes, f) == bg_bytes &&
+             c3_crc32((uint8_t *)cw.bg, bg_bytes) == c3_rd32(m->bg_crc);
+    for (int i = 0; ok && i < m->cols * m->rows; i++)
+        ok = cw.bg[256 + i] < (bg_bytes - header) / 1024;
+    if (ok && ov_bytes > 0) {
+        ok = !fseek(f, (long)c3_rd32(m->ov_off), SEEK_SET) &&
+             fread(cw.ov_buf, 1, ov_bytes, f) == ov_bytes &&
+             c3_crc32((uint8_t *)cw.ov_buf, ov_bytes) == c3_rd32(m->ov_crc);
+    }
     fclose(f);
+    if (ok) {
+        cw.bg_w = rw;
+        cw.bg_h = rh;
+        cw.ov_len = (int)ov_bytes;
+        cw.pos.room = (uint8_t)room;
+        cw_init_room_actors();
+    }
     return ok;
 }
 
-/* The edition binds numeric conversation IDs to their own script. */
+/* Atomic CRC32 save */
 typedef struct { uint32_t edition; CwPosition pos; uint32_t crc; } CwSave;
 static int cw_save(void) {
     CwSave s = {cw.edition, cw.pos, 0};
-    s.crc = c3_crc32((uint8_t *)&s, sizeof(s)-4);
+    s.crc = c3_crc32((uint8_t *)&s, sizeof(s) - 4);
+    uint32_t extra[2] = {(uint32_t)(cw.minute | (cw.mute << 16) | (cw.flags << 17)), 0};
+    extra[1] = c3_crc32((uint8_t *)extra, 4);
     FILE *f = fopen(CW_SAVE ".tmp", "wb");
-    int ok = f && fwrite(&s, sizeof(s), 1, f) == 1 && !fflush(f) && !fsync(fileno(f));
+    int ok = f && fwrite(&s, sizeof(s), 1, f) == 1 &&
+             fwrite(extra, sizeof(extra), 1, f) == 1 && !fflush(f) && !fsync(fileno(f));
     if (f && fclose(f)) ok = 0;
     if (ok && !rename(CW_SAVE ".tmp", CW_SAVE)) return 1;
     remove(CW_SAVE ".tmp");
     show_toast(cw_lang("Não foi possível salvar no cartão", "Could not save to card"));
     return 0;
 }
+
 static void cw_restore(void) {
-    cw.pos = (CwPosition){0,12,12,1,0,0,0,0};
+    cw.pos = (CwPosition){0, cw.pack->spawn_x, cw.pack->spawn_y, cw.pack->spawn_dir, 0, 0, 0, 0};
+    cw.minute = c3_rd16(cw.pack->start) % 1440;
     FILE *f = fopen(CW_SAVE, "rb");
     if (!f) return;
     CwSave s;
     int ok = fread(&s, sizeof(s), 1, f) == 1;
+    uint32_t extra[2];
+    int have_time = fread(extra, sizeof(extra), 1, f) == 1;
     fclose(f);
-    if (!ok || s.edition != cw.edition || s.crc != c3_crc32((uint8_t *)&s, sizeof(s)-4)) return;
+    if (!ok || s.edition != cw.edition || s.crc != c3_crc32((uint8_t *)&s, sizeof(s) - 4)) return;
+    if (have_time && extra[1] == c3_crc32((uint8_t *)extra, 4)) {
+        cw.minute = (extra[0] & 65535) % 1440;
+        cw.mute = (extra[0] >> 16) & 1;
+        cw.flags = extra[0] >> 17;
+    }
     CwPosition p = s.pos;
-    if (cw_floor(p.room,p.x,p.y) && p.dir < 4 && p.stage < 4 && p.node < 64 &&
-        p.choice < 2 && p.actor < 16) cw.pos = p;
+    if (p.stage >= 4) return;
+    cw.pos.stage = p.stage;
+    if (!cw_floor_static(p.room, p.x, p.y) || p.dir >= 4) return;
+    if (p.node >= CW_NODES || p.portrait > CW_PORTRAITS ||
+        !*cw_label(&cw.pack->nodes[p.node].text)) p.node = p.portrait = 0;
+    if (p.choice > 1 || !*cw_label(&cw.pack->nodes[p.node].choice[p.choice].label)) p.choice = 0;
+    cw.pos = p;
 }
+
 static void cw_unavailable(void) {
     cw_close();
     show_toast(cw_lang("Confira o pacote Curator World", "Check the Curator World pack"));
 }
+
 static void cw_open(void) {
     cw_close();
     res_release_large_slots();
     FILE *f = fopen(CW_PACK, "rb");
     uint8_t hdr[12];
     cw.pack = malloc(sizeof(CwPack));
-    cw.bg = malloc(240000);
+    cw.bg = malloc(CW_BG_CAP);
     int ok = cw.pack && cw.bg && f && fread(hdr, 1, 12, f) == 12 &&
-             !memcmp(hdr,"CW01",4) && c3_rd32(hdr+4) == sizeof(CwPack) &&
+             !memcmp(hdr, "CW05", 4) && c3_rd32(hdr + 4) == sizeof(CwPack) &&
              fread(cw.pack, sizeof(CwPack), 1, f) == 1 &&
-             c3_crc32((uint8_t *)cw.pack, sizeof(CwPack)) == c3_rd32(hdr+8);
+             c3_crc32((uint8_t *)cw.pack, sizeof(CwPack)) == c3_rd32(hdr + 8);
     if (f) fclose(f);
-    if (!ok) { cw_unavailable(); return; }
-    cw.pack->strings[sizeof(cw.pack->strings)-1] = 0;
-    /* Atlas and room art can change without invalidating saves. */
-    cw.edition = c3_crc32((uint8_t *)cw.pack->nodes, sizeof(cw.pack->nodes));
+    if (!ok || !cw.pack->room_count || cw.pack->room_count > CW_ROOMS ||
+        cw.pack->spawn_dir > 3 || !cw_floor_static(0, cw.pack->spawn_x, cw.pack->spawn_y)) {
+        cw_unavailable();
+        return;
+    }
+    cw.pack->strings[sizeof(cw.pack->strings) - 1] = 0;
+    if (!cw.pack->walk_frames || !cw.pack->run_frames || !cw.pack->bike_frames || !cw.pack->gait_frames) {
+        cw_unavailable();
+        return;
+    }
+    cw.edition = c3_rd32(cw.pack->edition);
     cw_restore();
     if (!cw_read_room(cw.pos.room)) { cw_unavailable(); return; }
     nav_push(SCR_WORLD, 0);
@@ -119,72 +325,265 @@ static void cw_open(void) {
 }
 
 static CwDoor *cw_door(int x, int y) {
-    for (int i=0; i<4; i++) {
-        CwDoor *d = &cw_map()->doors[i];
-        if (d->x && d->y == y && (d->x == x || (cw.pos.room && x == d->x-1))) return d;
+    CwMap *m = cw_map();
+    for (int i = 0; i < CW_DOORS; i++) {
+        CwDoor *d = &m->doors[i];
+        if (d->w && x >= d->x && x < d->x + d->w && y >= d->y && y < d->y + d->h) return d;
     }
     return NULL;
 }
+
 static void cw_enter(const CwDoor *d) {
     cw.door = *d;
-    cw.crossing = 2*CW_CROSS;
-    cw.held_dir = cw.pos.dir+1;
+    cw.crossing = 2 * CW_CROSS;
+    cw.held_dir = cw.pos.dir + 1;
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
 }
 
 static void cw_cross(void) {
-    /* Display a fully dark frame before touching the SD. */
-    if (--cw.crossing != CW_CROSS-1) return;
+    if (--cw.crossing != CW_CROSS - 1) return;
     const CwDoor *d = &cw.door;
-    if (!cw_floor(d->room, d->tx, d->ty) || !cw_read_room(d->room)) {
+    if (!cw_floor_static(d->room, d->tx, d->ty) || !cw_read_room(d->room)) {
         nav_pop();
         cw_unavailable();
         return;
     }
     cw.pos.room = d->room;
+    if (cw_map()->indoor) cw.riding = 0;
     cw.pos.x = d->tx;
     cw.pos.y = d->ty;
-    /* Face away from the matching door, including the side of the newsstand. */
-    cw.pos.dir = d->room ? 1 : 0;
-    for (int i=0; i<4; i++) {
-        if (cw_door(d->tx-cw_dx[i], d->ty-cw_dy[i])) {
-            cw.pos.dir = i;
-            break;
-        }
-    }
+    cw.pos.dir = d->exit_dir < 4 ? d->exit_dir : (d->room ? 1 : 0);
     cw_save();
 }
+
+/* Autonomous NPC minds + passersby + live 90s traffic! */
+/* One search per tile departure. Reserve both ends of interpolated steps. */
+static int cw_route(int actor, int tx, int ty) {
+    CwMap *m = cw_map();
+    int8_t first[CW_MAX_ROWS][CW_MAX_COLS];
+    uint16_t queue[CW_MAX_ROWS * CW_MAX_COLS];
+    memset(first, -1, sizeof(first));
+    for (int i = 0; i < CW_SPOTS; ++i) {
+        CwNpcState *other = &cw.npc[i];
+        if (!m->spots[i].sprite_base || !cw_spot_active_now(&m->spots[i])) continue;
+        first[other->y][other->x] = 4;
+        if (other->step) first[other->prev_y][other->prev_x] = 4;
+    }
+    first[cw.pos.y][cw.pos.x] = 4;
+    if (cw.moving) {
+        int px = cw.pos.x - cw_dx[cw.pos.dir], py = cw.pos.y - cw_dy[cw.pos.dir];
+        if (cw_floor_static(cw.pos.room,px,py)) first[py][px] = 4;
+    }
+    CwNpcState *n = &cw.npc[actor];
+    int head = 0, tail = 1;
+    queue[0] = n->y * CW_MAX_COLS + n->x;
+    while (head < tail) {
+        int cell = queue[head++], x = cell % CW_MAX_COLS, y = cell / CW_MAX_COLS;
+        for (int d = 0; d < 4; d++) {
+            int u = x + cw_dx[d], v = y + cw_dy[d];
+            if (!cw_floor_static(cw.pos.room, u, v) || m->floor[v][u] == 2 || first[v][u] != -1) continue;
+            first[v][u] = head == 1 ? d : first[y][x];
+            if (u == tx && v == ty) return first[v][u];
+            queue[tail++] = v * CW_MAX_COLS + u;
+        }
+    }
+    return -1;
+}
+
+static void cw_update_world_life(void) {
+    if (cw.book || cw.pos.node || cw.crossing || cw.card) return;
+    CwMap *m = cw_map();
+
+    /* 1. Autonomous NPC minds */
+    for (int i = 0; i < CW_SPOTS; i++) {
+        CwSpot *s = &m->spots[i];
+        CwNpcState *n = &cw.npc[i];
+        if (!s->sprite_base || !cw_spot_active_now(s)) continue;
+        if (s->anim_kind != 2 && s->anim_kind != 4) continue;
+        if (s->patrol_len < 2) continue;
+
+        if (n->step > 0) {
+            n->step--;
+            n->gait = (n->gait + 1) % 32;
+            continue;
+        }
+        if (n->wait > 0) {
+            n->wait--;
+            continue;
+        }
+        int tx = s->patrol_x[n->patrol_idx];
+        int ty = s->patrol_y[n->patrol_idx];
+        if (n->x == tx && n->y == ty) {
+            /* Autonomous decision: kids & residents organically pick their next spot & pause! */
+            uint32_t r = cw_rand(&n->rng);
+            if (s->anim_kind == 4) {
+                /* Street passerby: turns around at far end after pausing briefly */
+                n->patrol_idx = (n->patrol_idx + 1) % s->patrol_len;
+                n->wait = 35 + (int)(r % 65);
+            } else {
+                if ((r & 3) == 0 && s->patrol_len > 2)
+                    n->patrol_idx = (int)((r >> 2) % (uint32_t)s->patrol_len);
+                else
+                    n->patrol_idx = (n->patrol_idx + 1) % s->patrol_len;
+                int base_w = s->patrol_wait ? s->patrol_wait : 40;
+                n->wait = (base_w / 2) + (int)((r >> 5) % (uint32_t)(base_w + 30));
+            }
+            n->dir = 0;
+            continue;
+        }
+        int dir = cw_route(i, tx, ty);
+        if (dir < 0) {
+            n->wait = 12;
+            n->patrol_idx = (n->patrol_idx + 1) % s->patrol_len;
+            continue;
+        }
+        int nx = n->x + cw_dx[dir], ny = n->y + cw_dy[dir];
+        n->prev_x = n->x;
+        n->prev_y = n->y;
+        n->x = nx;
+        n->y = ny;
+        n->dir = dir;
+        n->step = n->step_max ? n->step_max : 18;
+    }
+
+    /* 2. Live 90s Brazilian Street Traffic! */
+    int pl_x = cw.pos.x * 32 + 16;
+    int pl_y = cw.pos.y * 32 + 30;
+    int hr = (cw.minute / 60) % 24;
+    int night_quiet = (hr >= 22 || hr < 6);
+    for (int i = 0; i < CW_LANES; i++) {
+        CwLane *ln = &m->lanes[i];
+        CwCarState *c = &cw.traffic[i];
+        if (!ln->active) continue;
+        if (!c->active) {
+            if (--c->cooldown <= 0) {
+                c->active = 1;
+                c->dir = ln->dir;
+                c->x = c->dir ? cw.bg_w + CW_CAR_W / 2 + 24 : -(CW_CAR_W / 2 + 24);
+                /* Pick a varied 90s car (Corsa, Uno, Fusca, Kombi) avoiding repeats & other active lanes */
+                unsigned mask = ln->car_mask ? ln->car_mask : 0x0Fu;
+                unsigned busy = 1u << c->car_id;
+                for (int o = 0; o < CW_LANES; o++)
+                    if (o != i && cw.traffic[o].active) busy |= 1u << cw.traffic[o].car_id;
+                int start = (int)(cw_rand(&cw.car_rng) % CW_CARS);
+                int chosen = -1;
+                for (int k = 0; k < CW_CARS; k++) {
+                    int cand = (start + k) % CW_CARS;
+                    if ((mask & (1u << cand)) && !(busy & (1u << cand))) { chosen = cand; break; }
+                }
+                if (chosen < 0) {
+                    for (int k = 1; k <= CW_CARS; k++) {
+                        int cand = (c->car_id + k) % CW_CARS;
+                        if (mask & (1u << cand)) { chosen = cand; break; }
+                    }
+                }
+                if (chosen >= 0) c->car_id = chosen;
+            }
+            continue;
+        }
+        /* Politely yield if a pedestrian is standing in the lane ahead of the car */
+        c->stopped = 0;
+        for (int j = -1; j < CW_SPOTS; ++j) {
+            if (j >= 0 && (!m->spots[j].sprite_base || !cw_spot_active_now(&m->spots[j]))) continue;
+            int x = j < 0 ? pl_x : cw.npc[j].x * 32 + 16;
+            int y = j < 0 ? pl_y : cw.npc[j].y * 32 + 30;
+            int ahead = (x - c->x) * (c->dir ? -1 : 1);
+            if (abs(y - c->y) < 34 && ahead > -12 && ahead < CW_CAR_W / 2 + 44) {
+                c->stopped = 1;
+                break;
+            }
+        }
+        if (!c->stopped && !g_prefs.reduce_motion) {
+            c->x += c->dir ? -c->speed : c->speed;
+        }
+        if ((!c->dir && c->x > cw.bg_w + CW_CAR_W) || (c->dir && c->x < -CW_CAR_W)) {
+            c->active = 0;
+            c->cooldown = (night_quiet ? 320 : 90) + (int)(cw_rand(&cw.car_rng) % 150);
+        }
+    }
+}
+
 static CwSpot *cw_near(void) {
+    CwMap *m = cw_map();
     CwSpot *near = NULL;
-    for (int i=0; i<6; i++) {
-        CwSpot *s = &cw_map()->spots[i];
-        int dx = s->x-cw.pos.x, dy = s->y-cw.pos.y;
-        if (!s->x) continue;
-        if (s->sprite && dx==2*cw_dx[cw.pos.dir] && dy==2*cw_dy[cw.pos.dir] &&
-            cw_floor(cw.pos.room,cw.pos.x+dx/2,cw.pos.y+dy/2)) near = s;
-        if (abs(dx)+abs(dy)!=1) continue;
-        if (dx == cw_dx[cw.pos.dir] && dy == cw_dy[cw.pos.dir]) return s;
-        near = s;
+    int fx = cw.pos.x + cw_dx[cw.pos.dir], fy = cw.pos.y + cw_dy[cw.pos.dir];
+    int f2x = cw.pos.x + 2 * cw_dx[cw.pos.dir], f2y = cw.pos.y + 2 * cw_dy[cw.pos.dir];
+    for (int i = 0; i < CW_SPOTS; i++) {
+        CwSpot *s = &m->spots[i];
+        if (!cw_spot_active_now(s)) continue;
+        int sx = s->sprite_base ? cw.npc[i].x : s->x;
+        int sy = s->sprite_base ? cw.npc[i].y : s->y;
+        int sw = s->sprite_base ? 1 : s->w;
+        int sh = s->sprite_base ? 1 : s->h;
+        if (fx >= sx && fx < sx + sw && fy >= sy && fy < sy + sh) return s;
+        if (s->sprite_base && !s->patrol_len &&
+            f2x >= sx && f2x < sx + sw && f2y >= sy && f2y < sy + sh) {
+            near = s;
+        }
+        if (cw.pos.x >= sx - 1 && cw.pos.x <= sx + sw &&
+            cw.pos.y >= sy - 1 && cw.pos.y <= sy + sh) {
+            int cx = cw.pos.x < sx ? sx : (cw.pos.x >= sx + sw ? sx + sw - 1 : cw.pos.x);
+            int cy = cw.pos.y < sy ? sy : (cw.pos.y >= sy + sh ? sy + sh - 1 : cw.pos.y);
+            if (abs(cw.pos.x - cx) + abs(cw.pos.y - cy) == 1) near = s;
+        }
     }
     return near;
 }
+
+#include "world_cartridge.h"
+
+static int cw_has_flag(unsigned id) {
+    return id && id <= 15 && (cw.flags & (1u << (id - 1)));
+}
+
+static void cw_begin_node(unsigned node) {
+    cw.pos.node = cw.pos.choice = 0;
+    for (int depth = 0; node && node < CW_NODES && depth < CW_NODES; depth++) {
+        const CwNode *n = &cw.pack->nodes[node];
+        if (n->requires_flag && !cw_has_flag(n->requires_flag)) {
+            node = n->fallback;
+            continue;
+        }
+        cw.pos.node = node;
+        if (n->grant && n->grant <= 15 && !cw_has_flag(n->grant)) {
+            cw.flags |= 1u << (n->grant - 1);
+            cw_save();
+        }
+        break;
+    }
+}
+
+static void cw_toggle_bike(void) {
+    if (!(cw.pack->features & 1) || cw_map()->indoor) return;
+    cw.riding ^= 1;
+    cw.gait = 0;
+    curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
+}
+
 static void cw_answer(void) {
     CwChoice *c = &cw.pack->nodes[cw.pos.node].choice[cw.pos.choice];
+    if (c->action == 6) {
+        cw.pos.node = cw.pos.choice = 0;
+        cw_toggle_bike();
+        return;
+    }
     if (c->action >= 4) {
-        if (c->dest >= 4) return;
+        if (c->dest >= CW_GAMES) return;
         int gi = cdb3_find_id(cw_string(cw.pack->games[c->dest]));
         if (gi < 0 || gi >= gm_count()) {
             show_toast(cw_lang("Fita ausente no catálogo", "Game missing from catalog"));
             return;
         }
-        if (!cw_save()) return;
-        if (c->action == 4) act_open_details_tab(gi, 0);
-        else attempt_launch_game(gi);
+        if (c->action == 4) {
+            if (cw_save()) act_open_details_tab(gi, 0);
+        } else {
+            cw.card = gi + 1;
+            curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
+        }
         return;
     }
-    if (c->dest >= 64) return;
-    cw.pos.node = c->dest;
-    cw.pos.choice = 0;
+    if (c->dest >= CW_NODES) return;
+    cw_begin_node(c->dest);
     if (c->action) {
         cw.pos.stage = c->action;
         cw_save();
@@ -196,21 +595,34 @@ static int cw_direction(void) {
     return input_is_pressed(FROG_BTN_DOWN) ? 0 : input_is_pressed(FROG_BTN_UP) ? 1 :
            input_is_pressed(FROG_BTN_RIGHT) ? 2 : input_is_pressed(FROG_BTN_LEFT) ? 3 : -1;
 }
+
 static void cw_input(void) {
-    /* Carry the gait across tile boundaries and turns, even while the camera scrolls. */
-    cw.gait = (cw.moving || cw.crossing) ? (cw.gait+1)%CW_GAIT : 0;
+    if (cw.card) { cw_play_input(); return; }
+    cw_update_world_life();
+    cw.gait = (cw.moving || cw.crossing) ? (cw.gait + 1) % cw.pack->gait_frames : 0;
     int dir = cw_direction();
-    if (cw.held_dir != dir+1) cw.held_dir = 0;
+    if (cw.held_dir != dir + 1) cw.held_dir = 0;
     if (cw.crossing) { cw_cross(); return; }
     int a = btn_confirm_pressed(), b = btn_back_pressed();
     int y = input_was_pressed(FROG_BTN_Y) || input_was_pressed(FROG_BTN_START);
+    int bike = input_was_pressed(FROG_BTN_L1);
     if (cw.moving) {
-        if (a || b || y) cw.pending = a ? 1 : b ? 2 : 3;
+        if (a || b || y || bike) cw.pending = a ? 1 : b ? 2 : y ? 3 : 4;
         if (--cw.moving) return;
         a = cw.pending == 1; b = cw.pending == 2; y = cw.pending == 3;
+        bike = cw.pending == 4;
         cw.pending = 0;
     }
     if (cw.book) {
+        if (input_was_pressed(FROG_BTN_RIGHT)) {
+            cw.minute = (cw.minute + 60) % 1440;
+            cw.tick = 0;
+        }
+        if (input_was_pressed(FROG_BTN_LEFT)) {
+            cw.minute = (cw.minute + 1380) % 1440;
+            cw.tick = 0;
+        }
+        if (input_was_pressed(FROG_BTN_X)) cw.mute ^= 1;
         if (b || y) { cw.book = 0; cw.failed_save = 0; }
         else if (a) {
             if (cw.failed_save || cw_save()) { nav_pop(); cw_close(); }
@@ -231,13 +643,17 @@ static void cw_input(void) {
         }
         return;
     }
-    if (b || y) { cw.book = 1; return; }
+    if (bike) { cw_toggle_bike(); return; }
+    if (y) { cw.book = 1; curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds); return; }
     if (a) {
-        CwSpot *s = cw_near();
+        CwSpot *s = cw_door(cw.pos.x + cw_dx[cw.pos.dir], cw.pos.y + cw_dy[cw.pos.dir]) ? NULL : cw_near();
         if (s) {
-            cw.pos.actor = s->sprite;
+            int idx = (int)(s - cw_map()->spots);
+            if (idx >= 0 && idx < CW_SPOTS && (s->anim_kind == 2 || s->anim_kind == 4))
+                cw.npc[idx].dir = 0;
+            cw.pos.portrait = s->portrait;
             uint8_t node = s->node[cw.pos.stage];
-            cw.pos.node = node < 64 ? node : 0;
+            cw_begin_node(node);
             curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
         } else {
             CwDoor *d = cw_door(cw.pos.x + cw_dx[cw.pos.dir], cw.pos.y + cw_dy[cw.pos.dir]);
@@ -250,182 +666,433 @@ static void cw_input(void) {
     int tx = cw.pos.x + cw_dx[dir], ty = cw.pos.y + cw_dy[dir];
     CwDoor *d = cw_door(tx, ty);
     if (d) { cw_enter(d); return; }
-    if (!cw_floor(cw.pos.room,tx,ty)) return;
+    if (!cw_floor(cw.pos.room, tx, ty)) {
+        /* Smooth corner-slide around 1-tile obstacles like lampposts and tree edges */
+        static const int perp[4][2] = {{2, 3}, {2, 3}, {0, 1}, {0, 1}};
+        int slid = 0;
+        for (int s = 0; s < 2; s++) {
+            int pd = perp[dir][s];
+            int sx = cw.pos.x + cw_dx[pd], sy = cw.pos.y + cw_dy[pd];
+            if (cw_floor(cw.pos.room, sx, sy) &&
+                (cw_floor(cw.pos.room, sx + cw_dx[dir], sy + cw_dy[dir]) ||
+                 cw_door(sx + cw_dx[dir], sy + cw_dy[dir]))) {
+                cw.pos.dir = pd;
+                tx = sx; ty = sy;
+                slid = 1;
+                break;
+            }
+        }
+        if (!slid) return;
+    }
+    int run = input_is_pressed(FROG_BTN_B) || input_is_pressed(FROG_BTN_X);
     cw.pos.x = tx;
     cw.pos.y = ty;
-    cw.moving = CW_STEP;
+    cw.step_max = cw.riding ? cw.pack->bike_frames : run ? cw.pack->run_frames : cw.pack->walk_frames;
+    cw.moving = cw.step_max;
 }
 
+static void cw_shadow(int cx, int cy, int rx, int ry, int alpha) {
+    if (!(cw.pack->features & 2)) return;
+    if (rx <= 0 || ry <= 0 || cx + rx < 0 || cx - rx >= C_W || cy + ry < 0 || cy - ry >= C_H) return;
+    int rx2 = rx * rx, ry2 = ry * ry, lim = rx2 * ry2;
+    uint16_t ink = RGB565(26, 20, 34);
+    for (int dy = -ry; dy <= ry; dy++) {
+        int py = cy + dy;
+        if ((unsigned)py >= C_H) continue;
+        uint16_t *row = g_fb + py * C_W;
+        int dy2_rx2 = dy * dy * rx2;
+        for (int dx = -rx; dx <= rx; dx++) {
+            int px = cx + dx;
+            if ((unsigned)px >= C_W) continue;
+            if (dx * dx * ry2 + dy2_rx2 <= lim)
+                row[px] = blend565(ink, row[px], alpha);
+        }
+    }
+}
 
-/* Feet are anchored at the bottom of a 16px cell. Mirror the side walk. */
-static void cw_portrait(int frame, int x, int y) {
-    if (frame < 12 || frame > 15) return;
-    for (int j=0; j<48; j++) {
-        for (int i=0; i<48; i++) {
-            uint16_t c = cw.pack->portraits[frame-12][j][i];
-            if (c) fill_rect(g_fb,x+i*2,y+j*2,2,2,c);
+static void cw_portrait(int pid, int x, int y) {
+    if (pid < 1 || pid > CW_PORTRAITS) return;
+    for (int j = 0; j < 80; j++) {
+        for (int i = 0; i < 80; i++) {
+            uint16_t c = cw.pack->portraits[pid - 1][j][i];
+            if (c && (unsigned)(x + i) < C_W && (unsigned)(y + j) < C_H)
+                g_fb[(y + j) * C_W + x + i] = c;
         }
     }
 }
-static void cw_character(int frame, int x, int y, int flip) {
-    x *= 2; y *= 2;
-    if ((unsigned)frame >= 16 || x < -32 || x >= C_W+32 || y < 0 || y >= C_H+80) return;
-    /* The counter lip masks Dito's apron. */
-    int clerk = frame == 13 && cw.pos.room == 2;
-    if (clerk) { x -= 20; y = 201; }
-    if (!clerk) for (int j=-3; j<=3; j++) {
-        int r = 20-j*j;
-        for (int i=-r; i<r; i++) {
-            if ((unsigned)(x+i)>=C_W || (unsigned)(y+j-1)>=C_H) continue;
-            uint16_t *p = &g_fb[(y+j-1)*C_W+x+i];
-            *p = blend565(RGB565(46,19,36),*p,125);
-        }
-    }
-    for (int j=0; j<80; j++) {
-        /* A one-pixel rise at mid-stride. The contact shadow stays on the floor. */
-        int rise = frame < 12 && !(frame & 1) && (cw.moving || cw.crossing) && !g_prefs.reduce_motion;
-        int py = y+j-80-rise;
-        if ((unsigned)py >= C_H || (clerk && py >= 175)) continue;
-        for (int i=0; i<64; i++) {
-            int px = x+i-32;
-            uint16_t c = cw.pack->atlas[frame][j][flip ? 63-i : i];
-            if (c && (unsigned)px < C_W) g_fb[py*C_W+px] = c;
+
+static void cw_character(int frame, int x, int y, int flip, int rise) {
+    if ((unsigned)frame >= CW_SPRITES || x < -32 || x >= C_W + 32 || y < 0 || y >= C_H + 80) return;
+    cw_shadow(x, y - 3, 13, 5, 92);
+    for (int j = 0; j < 80; j++) {
+        int py = y + j - 80 - rise;
+        if ((unsigned)py >= C_H) continue;
+        for (int i = 0; i < 64; i++) {
+            int px = x + i - 32;
+            uint8_t idx = cw.pack->atlas[frame].pixels[j][flip ? 63 - i : i];
+            uint16_t c = cw.pack->atlas[frame].palette[idx];
+            if (c && (unsigned)px < C_W) g_fb[py * C_W + px] = c;
         }
     }
 }
+
+static void cw_draw_car(const CwCarState *c, int ox, int oy, int dusk) {
+    if (!c->active || (unsigned)c->car_id >= CW_CARS) return;
+    int sx = c->x - ox, sy = c->y - oy;
+    int flip = c->dir; /* sprite faces right; flip=1 drives left! */
+    int bump = (!c->stopped && ((cw.anim_frame / 5) & 1) && !g_prefs.reduce_motion) ? 1 : 0;
+
+    /* At dusk/night, project warm golden headlight cone onto the road ahead! */
+    if (dusk >= 35) {
+        int front_x = flip ? sx - CW_CAR_W / 2 + 4 : sx + CW_CAR_W / 2 - 4;
+        int beam_y = sy - 18;
+        int dir_sign = flip ? -1 : 1;
+        for (int k = 0; k < 68; k++) {
+            int px = front_x + k * dir_sign;
+            if ((unsigned)px >= C_W) continue;
+            int spread = 6 + k / 4;
+            int strength = ((68 - k) * dusk) / 140;
+            for (int dy = -spread; dy <= spread; dy++) {
+                int py = beam_y + dy;
+                if ((unsigned)py >= C_H) continue;
+                int fall = strength * (spread - abs(dy) + 1) / (spread + 1);
+                if (fall < 4) continue;
+                uint16_t *p = &g_fb[py * C_W + px];
+                *p = blend565(RGB565(255, 240, 170), *p, fall > 110 ? 110 : fall);
+            }
+        }
+    }
+
+    cw_shadow(sx, sy - 6, CW_CAR_W / 2 - 14, 9, 105);
+
+    for (int j = 0; j < CW_CAR_H; j++) {
+        int py = sy + j - CW_CAR_H - bump;
+        if ((unsigned)py >= C_H) continue;
+        for (int i = 0; i < CW_CAR_W; i++) {
+            int px = sx + i - CW_CAR_W / 2;
+            uint16_t col = cw.pack->cars[c->car_id][j][flip ? (CW_CAR_W - 1 - i) : i];
+            if (col && (unsigned)px < C_W) g_fb[py * C_W + px] = col;
+        }
+    }
+}
+
+static int cw_wind_sway(int seed);
+
+static void cw_blit_overlay(const CwOverlay *ov, int ox, int oy, int idx) {
+    int ow = c3_rd16(ov->w), oh = c3_rd16(ov->h);
+    int dx = c3_rd16(ov->x) - ox;
+    int wind = ov->sway ? cw_wind_sway(idx) : 0;
+    int dy = c3_rd16(ov->y) - oy;
+    uint32_t off = c3_rd32(ov->data_off);
+    if (!ow || !oh || ow > CW_MAX_BG_W || oh > CW_MAX_BG_H || (off & 1) ||
+        off > (uint32_t)cw.ov_len || 512u + (unsigned)(ow * oh) > (uint32_t)cw.ov_len - off) return;
+    if (dx >= C_W + 2 || dx + ow <= -2 || dy >= C_H || dy + oh <= 0) return;
+    const uint16_t *src = (const uint16_t *)((const uint8_t *)cw.ov_buf + off);
+    for (int j = 0; j < oh; j++) {
+        int py = dy + j;
+        if ((unsigned)py >= C_H) continue;
+        int row_x = dx + (j < oh/2 ? wind : j < oh*3/4 ? wind/2 : 0);
+        const uint8_t *row = (const uint8_t *)(src + 256) + j * ow;
+        uint16_t *dst = g_fb + py * C_W;
+        for (int i = 0; i < ow; i++) {
+            int px = row_x + i;
+            uint16_t c = src[row[i]];
+            if (c && (unsigned)px < C_W) dst[px] = c;
+        }
+    }
+}
+
 static void cw_panel(const CuratorPalette *P, int x, int y, int w, int h) {
-    /* Stepped corners and an inset keyline, like a cartridge text window. */
-    fill_rect(g_fb,x+4,y,w-8,h,P->canvas);
-    fill_rect(g_fb,x,y+4,w,h-8,P->canvas);
-    fill_rect(g_fb,x+5,y+2,w-10,h-4,P->text);
-    fill_rect(g_fb,x+2,y+5,w-4,h-10,P->text);
-    fill_rect(g_fb,x+6,y+4,w-12,h-8,P->surface);
-    fill_rect(g_fb,x+4,y+6,w-8,h-12,P->surface);
+    fill_rect(g_fb, x + 4, y, w - 8, h, P->canvas);
+    fill_rect(g_fb, x, y + 4, w, h - 8, P->canvas);
+    fill_rect(g_fb, x + 5, y + 2, w - 10, h - 4, P->text);
+    fill_rect(g_fb, x + 2, y + 5, w - 4, h - 10, P->text);
+    fill_rect(g_fb, x + 6, y + 4, w - 12, h - 8, P->surface);
+    fill_rect(g_fb, x + 4, y + 6, w - 8, h - 12, P->surface);
 }
+
 static void cw_dialogue(const CuratorPalette *P) {
     CwNode *n = &cw.pack->nodes[cw.pos.node];
     int opts = *cw_label(&n->choice[0].label) ? (*cw_label(&n->choice[1].label) ? 2 : 1) : 0;
-    int face = cw.pos.actor != 0, x = face ? 126 : 34;
+    int face = cw.pos.portrait != 0, x = face ? 126 : 34;
     int option = typo_spec(TYPE_ACTION).line_h + 6;
-    int text_height = draw_role_wrapped_clean(g_fb,0,-4000,604-x,5,cw_label(&n->text),0,TYPE_BODY,0,0);
+    int text_height = draw_role_wrapped_clean(g_fb, 0, -4000, 604 - x, 5, cw_label(&n->text), 0, TYPE_BODY, 0, 0);
     int height = 54 + text_height;
     if (height < 106 && face) height = 106;
-    int total = height + option*opts + 38;
-    /* Keep the square and living room in view during conversations. */
-    int top = face && cw.pos.actor != 13 && cw.pos.y >= 9;
+    int total = height + option * opts + 38;
+    int top = face && cw.pos.y >= 9;
     int y = top ? 8 : 472 - total;
     int bottom = y + total;
-    cw_panel(P,14,y,612,total);
-    if (face) cw_portrait(cw.pos.actor,24,y+10);
-    draw_role_text(g_fb,x,y+14,604-x,cw_label(&n->speaker),P->accent,TYPE_ACTION);
-    draw_role_wrapped_clean(g_fb,x,y+44,604-x,5,cw_label(&n->text),P->text,TYPE_BODY,y,bottom);
-    for (int i=0; i<opts; i++) {
-        int cy = y+height+i*option;
+    cw_panel(P, 14, y, 612, total);
+    if (face) cw_portrait(cw.pos.portrait, 32, y + 14);
+    draw_role_text(g_fb, x, y + 14, 604 - x, cw_label(&n->speaker), P->accent, TYPE_ACTION);
+    draw_role_wrapped_clean(g_fb, x, y + 44, 604 - x, 5, cw_label(&n->text), P->text, TYPE_BODY, y, bottom);
+    for (int i = 0; i < opts; i++) {
+        int cy = y + height + i * option;
         if (cw.pos.choice == i) {
-            fill_rect(g_fb,x,cy,604-x,option,P->raised);
-            for (int j=0;j<6;j++) fill_rect(g_fb,x+8+j*2,cy+option/2-6+j,2,12-2*j,P->focus);
+            fill_rect(g_fb, x, cy, 604 - x, option, P->raised);
+            for (int j = 0; j < 6; j++) fill_rect(g_fb, x + 8 + j * 2, cy + option / 2 - 6 + j, 2, 12 - 2 * j, P->focus);
         }
-        draw_role_text(g_fb,x+28,cy+3,574-x,cw_label(&n->choice[i].label),
+        draw_role_text(g_fb, x + 28, cy + 3, 574 - x, cw_label(&n->choice[i].label),
                        cw.pos.choice == i ? P->focus : P->text, TYPE_ACTION);
     }
-    int fx = draw_action_hint(g_fb,P,x,bottom-32,glyph_confirm(),opts ? cw_lang("Escolher","Choose") : cw_lang("Fechar","Close"));
-    if (opts) draw_action_hint(g_fb,P,fx,bottom-32,glyph_back(),cw_lang("Sair da conversa","End chat"));
+    int fx = draw_action_hint(g_fb, P, x, bottom - 32, glyph_confirm(), opts ? cw_lang("Escolher", "Choose") : cw_lang("Fechar", "Close"));
+    if (opts) draw_action_hint(g_fb, P, fx, bottom - 32, glyph_back(), cw_lang("Sair da conversa", "End chat"));
 }
+
 static void cw_book(const CuratorPalette *P) {
-    const char *hint[] = {
-        cw_lang("A vó Lia quer lembrar de uma corrida. Entre na locadora do meio da praça e pergunte ao Dito.",
-                "Lia remembers a race. Ask Dito at the video store in the middle of the square."),
-        cw_lang("Leve Top Gear e a ficha até a casa da vó Lia, à esquerda da locadora. Escute a história dela.",
-                "Take Top Gear and the slip to Lia’s house, left of the store. Listen to her story."),
-        cw_lang("A ficha da vó Lia ficou na vitrine da locadora. Passe por lá pra ver quem mais assinou.",
-                "Lia’s slip is in the store window. See who else signed it."),
-        cw_lang("A ficha da vó Lia ficou no mural do seu quarto, na casa à direita da locadora.",
-                "Lia’s slip is on your bedroom board in the house to the right of the store.")
-    };
-    cw_panel(P,46,94,548,292);
-    draw_role_text(g_fb,72,120,500,cw.pos.stage<2 ? cw_lang("Sábado de manhã","Saturday morning") :
-                   cw_lang("Sábado à tarde","Saturday afternoon"),P->accent,TYPE_ACTION);
-    draw_role_text(g_fb,72,155,500,cw_label(&cw_map()->name),P->text,TYPE_ACTION);
-    draw_role_wrapped_clean(g_fb,72,199,492,5,hint[cw.pos.stage],P->text,TYPE_BODY,100,335);
-    int fx = draw_action_hint(g_fb,P,72,342,glyph_back(),cw_lang("Voltar","Back"));
-    draw_action_hint(g_fb,P,fx,342,glyph_confirm(),cw.failed_save ?
-                     cw_lang("Sair sem salvar","Exit without saving") : cw_lang("Salvar e sair","Save and exit"));
+    CwLabel *journal = cw.pack->journal[cw.pos.stage];
+    cw_panel(P, 46, 70, 548, 340);
+    char clock[24];
+    int hr = (cw.minute / 60) % 24;
+    const char *period = (hr >= 6 && hr < 12) ? cw_lang("Manhã", "Morning") :
+                         (hr >= 12 && hr < 15) ? cw_lang("Almoço", "Midday") :
+                         (hr >= 15 && hr < 18) ? cw_lang("Tarde", "Afternoon") :
+                         (hr >= 18 && hr < 22) ? cw_lang("Noitinha", "Evening") :
+                                                 cw_lang("Noite", "Night");
+    snprintf(clock, sizeof(clock), "%02d:%02d · %s", hr, cw.minute % 60, period);
+    draw_role_text(g_fb, 72, 88, 220, clock, P->focus, TYPE_ACTION);
+    int music_x = draw_action_hint(g_fb, P, 290, 88, "<>", cw_lang("Mudar hora", "Shift time"));
+    draw_action_hint(g_fb, P, music_x, 88, "X", cw.mute ? cw_lang("Música off", "Muted") : cw_lang("Música on", "Music"));
+    draw_role_text(g_fb, 72, 124, 500, cw_label(&journal[0]), P->accent, TYPE_ACTION);
+    if (!cw_map()->indoor && (cw.pack->features & 1))
+        draw_action_hint(g_fb, P, 396, 158, "L", cw_lang("Bicicleta","Bicycle"));
+    draw_role_text(g_fb, 72, 158, 310, cw_label(&cw_map()->name), P->text, TYPE_ACTION);
+    const char *task = NULL;
+    for (int i = 0; i < 15; i++)
+        if (cw_has_flag(i+1) && !cw_has_flag(cw.pack->milestones[i].until) &&
+            *cw_label(&cw.pack->milestones[i].hint)) task = cw_label(&cw.pack->milestones[i].hint);
+    draw_role_wrapped_clean(g_fb, 72, 194, 492, task ? 3 : 5, cw_label(&journal[1]), P->text, TYPE_BODY, 100, task ? 270 : 335);
+    if (task) draw_role_wrapped_clean(g_fb, 72, 272, 492, 2, task, P->focus, TYPE_BODY, 270, 335);
+    int fx = draw_action_hint(g_fb, P, 72, 342, glyph_back(), cw_lang("Voltar", "Back"));
+    draw_action_hint(g_fb, P, fx, 342, glyph_confirm(), cw.failed_save ?
+                     cw_lang("Sair sem salvar", "Exit without saving") : cw_lang("Salvar e sair", "Save and exit"));
 }
-/* Scale packed channels separately, without another full-screen buffer. */
+
 static void cw_dim(int light) {
     if (light >= CW_FADE) return;
-    for (int i=0; i<C_W*C_H; i++) {
+    for (int i = 0; i < C_W * C_H; i++) {
         unsigned c = g_fb[i];
-        g_fb[i] = ((((c & 0xf81f)*light)/CW_FADE) & 0xf81f) |
-                  ((((c & 0x07e0)*light)/CW_FADE) & 0x07e0);
+        g_fb[i] = ((((c & 0xf81f) * light) / CW_FADE) & 0xf81f) |
+                  ((((c & 0x07e0) * light) / CW_FADE) & 0x07e0);
     }
 }
+
+#include "world_atmosphere.h"
+
+static void cw_preview(const CuratorPalette *P) {
+    int gi = cw.card - 1;
+    cw_panel(P, 324, 26, 302, 428);
+    draw_role_text(g_fb, 346, 47, 255, gm_plat_name(gi), P->accent, TYPE_ACTION);
+    draw_game_cover(g_fb, P, gi, RES_VAR_CARD, 348, 82, 254, 186, 0);
+    draw_role_wrapped_clean(g_fb, 346, 285, 254, 2, gm_title(gi), P->text, TYPE_SECTION, 280, 350);
+    draw_action_hint(g_fb, P, 346, 365, glyph_confirm(), cw_lang("Encaixar e jogar", "Insert and play"));
+    draw_action_hint(g_fb, P, 346, 404, glyph_back(), cw_lang("Voltar", "Back"));
+}
+
+typedef struct { int kind, idx, y, x, frame, flip, rise; } CwDrawItem;
+
 static void cw_draw(const CuratorPalette *P) {
     if (!cw.pack) return;
+    if (cw.reel) {
+        const uint16_t *frame = cw.bg + (cw.reel - 1) * 400 * 300;
+        for (int y = 0; y < C_H; y++) {
+            const uint16_t *row = frame + (y * 5 / 8) * 400;
+            for (int x = 0; x < C_W; x++) g_fb[y * C_W + x] = row[x * 5 / 8];
+        }
+        if (cw.reel == 4) cw_dim(cw.pack->holds[3] - cw.elapsed);
+        return;
+    }
+
     int dir = cw.pos.dir, step = g_prefs.reduce_motion ? 0 : cw.moving;
-    int remaining = 16*step/CW_STEP;
-    int px = cw.pos.x*16+8 - cw_dx[dir]*remaining;
-    int py = cw.pos.y*16+15 - cw_dy[dir]*remaining;
-    int light = abs(cw.crossing-CW_CROSS);
-    if (!light) { memset(g_fb,0,sizeof(g_fb)); return; }
-    int ox = cw.pos.room ? 0 : px-160, oy = cw.pos.room ? 0 : py-166;
-    ox = ox < 0 ? 0 : ox > 80 ? 80 : ox;
-    oy = oy < 0 ? 0 : oy > 60 ? 60 : oy;
-    /* The camera rests while the player walks through the doorway. */
+    int smax_p = cw.step_max > 0 ? cw.step_max : cw.pack->walk_frames;
+    int rem = 32 * step / smax_p;
+    int px = cw.pos.x * 32 + 16 - cw_dx[dir] * rem;
+    int py = cw.pos.y * 32 + 30 - cw_dy[dir] * rem;
+    int light = abs(cw.crossing - CW_CROSS);
+    if (!light) { memset(g_fb, 0, sizeof(g_fb)); return; }
+
+    int max_ox = cw.bg_w > C_W ? cw.bg_w - C_W : 0;
+    int max_oy = cw.bg_h > C_H ? cw.bg_h - C_H : 0;
+    int ox = px - C_W / 2;
+    int oy = py - C_H / 2 - (cw_map()->indoor ? 12 : 66);
+    if (ox < 0) ox = 0;
+    if (ox > max_ox) ox = max_ox;
+    if (oy < 0) oy = 0;
+    if (oy > max_oy) oy = max_oy;
+
     if (cw.crossing && !g_prefs.reduce_motion) {
-        int advance = CW_CROSS-light;
-        int shift = cw.crossing > CW_CROSS ? advance : -advance;
-        px += cw_dx[dir]*shift;
-        py += cw_dy[dir]*shift;
-        if (cw.pos.room) px += (160-px)*advance/CW_CROSS;
+        int advance = CW_CROSS - light;
+        int shift = cw.crossing > CW_CROSS ? advance * 2 : -advance * 2;
+        px += cw_dx[dir] * shift;
+        py += cw_dy[dir] * shift;
     }
-    int stride = cw.pos.room ? 320 : 400;
-    for (int y=0; y<240; y++) {
-        uint16_t *dst = &g_fb[y*2*C_W], *src = cw.bg + (y+oy)*stride + ox;
-        for (int x=0; x<320; x++) dst[2*x] = dst[2*x+1] = src[x];
-        memcpy(dst+C_W, dst, C_W*sizeof(uint16_t));
-    }
-    if ((!cw.pos.room && cw.pos.stage==2) || (cw.pos.room==3 && cw.pos.stage==3)) {
-        int x = ((cw.pos.room ? 238 : 233)-ox)*2, y = ((cw.pos.room ? 44 : 106)-oy)*2;
-        fill_rect(g_fb,x-2,y-2,26,32,RGB565(92,49,34));
-        fill_rect(g_fb,x,y,22,28,RGB565(255,240,189));
-        fill_rect(g_fb,x+8,y-2,6,6,RGB565(242,65,49));
-        for (int j=0;j<3;j++) fill_rect(g_fb,x+4,y+9+j*5,14-2*j,2,RGB565(83,74,100));
-    }
-    for (int pass=0; pass<2; pass++) {
-        for (int i=0; i<6; i++) {
-            CwSpot *s = &cw_map()->spots[i];
-            int feet = s->y*16+15;
-            if (s->sprite && (feet>py)==pass)
-                cw_character(s->sprite,s->x*16+8-ox,feet-oy,0);
-        }
-        if (!pass) {
-            int pose = 0;
-            if (!g_prefs.reduce_motion && (cw.moving || cw.crossing)) {
-                /* Heel strike, passing pose, opposite heel strike, passing pose. */
-                pose = cw.gait < 7 ? 1 : cw.gait < 12 ? 2 : cw.gait < 19 ? 3 : 0;
-            }
-            int frame = (dir>1 ? 2 : dir)*4 + pose;
-            cw_character(frame,px-ox,py-oy,dir==3);
+
+    CwMap *map = cw_map();
+    const uint16_t *refs = cw.bg + 256;
+    const uint8_t *tiles = (const uint8_t *)(refs + map->cols * map->rows);
+    for (int y = 0; y < C_H; y++) {
+        const uint16_t *row = refs + ((oy + y) >> 5) * map->cols;
+        uint16_t *dst = g_fb + y * C_W;
+        for (int x = ox; x < ox + C_W;) {
+            int count = 32 - (x & 31);
+            if (count > ox + C_W - x) count = ox + C_W - x;
+            const uint8_t *src = tiles + 1024 * row[x >> 5] + 32 * ((oy + y) & 31) + (x & 31);
+            for (int j = 0; j < count; j++) *dst++ = cw.bg[src[j]];
+            x += count;
         }
     }
+
+    if (map->slip_stage && cw.pos.stage == map->slip_stage) {
+        int x = c3_rd16(map->slip_x) - ox, y = c3_rd16(map->slip_y) - oy;
+        fill_rect(g_fb, x - 2, y - 2, 26, 32, RGB565(92, 49, 34));
+        fill_rect(g_fb, x, y, 22, 28, RGB565(255, 240, 189));
+        fill_rect(g_fb, x + 8, y - 2, 6, 6, RGB565(242, 65, 49));
+        for (int j = 0; j < 3; j++) fill_rect(g_fb, x + 4, y + 9 + j * 5, 14 - 2 * j, 2, RGB565(83, 74, 100));
+    }
+
+    int tint[4];
+    cw_tint(tint);
+
+    /* Y-sorted queue: Player + scheduled NPCs + moving 90s cars + Y-sorted overlays! */
+    CwDrawItem items[CW_SPOTS + CW_OVERLAYS + CW_LANES + 1];
+    int nitems = 0;
+
+    {
+        int pose = 0;
+        if (!g_prefs.reduce_motion && (cw.moving || cw.crossing))
+            pose = (1 + 4 * cw.gait / cw.pack->gait_frames) & 3;
+        int frame = (dir > 1 ? 2 : dir) * 4 + pose;
+        if (cw.riding) frame = 12 + (dir > 1 ? 2 : dir) * 2 + (pose >> 1);
+        int rise = !cw.riding && !(frame & 1) && (cw.moving || cw.crossing) && !g_prefs.reduce_motion;
+        items[nitems++] = (CwDrawItem){0, -1, py, px, frame, dir == 3, rise};
+    }
+
+    for (int i = 0; i < CW_SPOTS; i++) {
+        CwSpot *s = &map->spots[i];
+        if (!s->sprite_base || !cw_spot_active_now(s)) continue;
+        CwNpcState *ns = &cw.npc[i];
+        int smax = ns->step_max ? ns->step_max : 18;
+        int nx = ns->x * 32 + 16;
+        int ny = ns->y * 32 + 30;
+        if (ns->step > 0 && !g_prefs.reduce_motion) {
+            nx = (ns->prev_x * 32 + 16) + ((ns->x - ns->prev_x) * 32 * (smax - ns->step)) / smax;
+            ny = (ns->prev_y * 32 + 30) + ((ns->y - ns->prev_y) * 32 * (smax - ns->step)) / smax;
+        }
+        int frame = s->sprite_base, flip = 0, rise = 0;
+        if (s->anim_kind == 1) {
+            /* 4-frame sweeping with broom (Vó Lia morning!) */
+            frame = s->sprite_base + ((cw.anim_frame / 16) & 3);
+        } else if (s->anim_kind == 3) {
+            /* 2-frame seated people-watching & waving (Vó Lia evening!) */
+            frame = s->sprite_base + (((cw.anim_frame / 70) % 5 == 0) ? 1 : 0);
+        } else if (s->anim_kind == 2 || s->anim_kind == 4 || (s->frames == 6 && s->facing)) {
+            int facing = ns->dir < 2 ? ns->dir : 2;
+            int moving = !g_prefs.reduce_motion && ns->step > 0;
+            int phase = moving ? (ns->step <= smax / 2) : (facing == 2 ? 1 : 0);
+            frame += facing * 2 + phase;
+            flip = ns->dir == 3;
+            rise = moving && ns->step > smax / 4 && ns->step <= (smax * 3) / 4;
+        }
+        if (frame >= s->sprite_base + s->frames || frame >= CW_SPRITES)
+            frame = s->sprite_base;
+        items[nitems++] = (CwDrawItem){0, i, ny, nx, frame, flip, rise};
+    }
+
+    for (int i = 0; i < CW_LANES; i++) {
+        if (cw.traffic[i].active)
+            items[nitems++] = (CwDrawItem){2, i, cw.traffic[i].y, 0, 0, 0, 0};
+    }
+
+    for (int i = 0; i < map->ov_count && i < CW_OVERLAYS; i++) {
+        if (!map->overlays[i].always_over)
+            items[nitems++] = (CwDrawItem){1, i, c3_rd16(map->overlays[i].sort_y), 0, 0, 0, 0};
+    }
+
+    for (int i = 1; i < nitems; i++) {
+        CwDrawItem key = items[i];
+        int j = i - 1;
+        while (j >= 0 && items[j].y > key.y) { items[j + 1] = items[j]; j--; }
+        items[j + 1] = key;
+    }
+    for (int i = 0; i < nitems; i++) {
+        if (items[i].kind == 0)
+            cw_character(items[i].frame, items[i].x - ox, items[i].y - oy, items[i].flip, items[i].rise);
+        else if (items[i].kind == 1)
+            cw_blit_overlay(&map->overlays[items[i].idx], ox, oy, items[i].idx);
+        else
+            cw_draw_car(&cw.traffic[items[i].idx], ox, oy, tint[3]);
+    }
+
+    /* Always-over swaying tree canopies & counters */
+    for (int i = 0; i < map->ov_count && i < CW_OVERLAYS; i++) {
+        if (map->overlays[i].always_over)
+            cw_blit_overlay(&map->overlays[i], ox, oy, i);
+    }
+
+    cw_draw_wind_and_particles(map, ox, oy);
+    cw_light(ox, oy);
     if (cw.crossing) { cw_dim(light); return; }
-    /* Keep the room exit visible even on dark palettes. */
-    if (cw.pos.room && !cw.pos.node && !cw.book) {
-        for (int j=0; j<6; j++) {
-            fill_rect(g_fb,308+2*j,450+2*j,26-4*j,8,P->canvas);
+
+    /* Subtle exit chevron for interior bottom doors & street edge connectors */
+    if (!cw.pos.node && !cw.book && !cw.card) {
+        for (int i = 0; i < CW_DOORS; i++) {
+            CwDoor *door = &map->doors[i];
+            if (!door->w) continue;
+            if (map->indoor && door->y >= 12) {
+                int x = door->x * 32 + door->w * 16 - ox;
+                for (int j = 0; j < 6; j++) fill_rect(g_fb, x - 12 + 2 * j, 450 + 2 * j, 26 - 4 * j, 8, P->canvas);
+                for (int j = 0; j < 5; j++) fill_rect(g_fb, x - 9 + 2 * j, 452 + 2 * j, 20 - 4 * j, 2, P->focus);
+            } else if (!map->indoor && cw.pack->maps[door->room].indoor) {
+                /* A brass threshold identifies accessible doors without floating labels. */
+                int x = door->x * 32 + door->w * 16 - ox;
+                int y = (door->y+1)*32 - oy;
+                if (x>=20 && x<C_W-20 && y>0 && y<C_H-7) {
+                    fill_rect(g_fb,x-19,y,38,5,RGB565(102,59,41));
+                    fill_rect(g_fb,x-17,y+1,34,2,RGB565(250,193,94));
+                }
+            } else if (!map->indoor && (door->x <= 2 || door->x >= map->cols - 3)) {
+                /* Gentle pulsing street-edge arrow showing the road continues to the next block! */
+                int cy = door->y * 32 + door->h * 16 - oy;
+                int pulse = ((cw.anim_frame / 18) & 1) * 3;
+                if (cy > 40 && cy < C_H - 40) {
+                    if (door->x <= 2 && ox <= 32) {
+                        int ax = 12 - pulse;
+                        for (int j = 0; j < 7; j++) fill_rect(g_fb, ax + j * 2, cy - j * 2, 3, j * 4 + 2, P->focus);
+                    } else if (door->x >= map->cols - 3 && ox >= max_ox - 32) {
+                        int ax = C_W - 14 + pulse;
+                        for (int j = 0; j < 7; j++) fill_rect(g_fb, ax - j * 2, cy - j * 2, 3, j * 4 + 2, P->focus);
+                    }
+                }
+            }
         }
-        for (int j=0; j<5; j++) fill_rect(g_fb,311+2*j,452+2*j,20-4*j,2,P->focus);
     }
+
+    if (cw.card) { cw_preview(P); return; }
     if (cw.book) { cw_book(P); return; }
     if (cw.pos.node) { cw_dialogue(P); return; }
+
+    /* Top-right Clock & Location Pill */
+    {
+        char badge[64];
+        snprintf(badge, sizeof(badge), "%02d:%02d  %s", cw.minute / 60, cw.minute % 60, cw_label(&map->name));
+        int bw = typo_measure(TYPE_META, badge) + 36;
+        if (bw > C_W - 24) bw = C_W - 24;
+        cw_panel(P, C_W - bw - 12, 10, bw, 34);
+        draw_role_text(g_fb, C_W - bw + 1, 18, bw - 26, badge, P->text, TYPE_META);
+    }
+
+    /* Bottom-left contextual prompt */
     CwSpot *spot = cw_near();
-    CwDoor *door = cw_door(cw.pos.x+cw_dx[dir],cw.pos.y+cw_dy[dir]);
-    const char *label = cw_lang("Caderno","Notebook");
+    CwDoor *door = cw_door(cw.pos.x + cw_dx[dir], cw.pos.y + cw_dy[dir]);
+    if (door) spot = NULL;
+    const char *label = cw_lang("Caderno", "Notebook");
+    int bike_hint = cw.riding && !spot && !door;
+    if (bike_hint) label = cw_lang("Descer", "Dismount");
     if (spot) label = cw_label(&spot->name);
-    else if (door && door->room < 5) label = cw_label(&cw.pack->maps[door->room].name);
-    int w = typo_measure(TYPE_META,label)+56;
-    int y = py-oy > 198 && px-ox < w/2+22 ? 12 : 426;
-    cw_panel(P,12,y,w,42);
-    draw_action_hint(g_fb,P,25,y+11,spot || door ? glyph_confirm() : "Y",label);
+    else if (door && door->room < cw.pack->room_count) label = cw_label(&cw.pack->maps[door->room].name);
+    int w = typo_measure(TYPE_META, label) + 56;
+    int y = py - oy > 396 && px - ox < w + 28 ? 54 : 426;
+    cw_panel(P, 12, y, w, 42);
+    draw_action_hint(g_fb, P, 25, y + 11, spot || door ? glyph_confirm() : bike_hint ? "L" : "Y", label);
 }

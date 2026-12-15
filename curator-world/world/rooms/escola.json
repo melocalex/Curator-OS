@@ -1,0 +1,80 @@
+{
+  "key": "escola",
+  "pt": "Escola",
+  "en": "School",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_escola",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "antonieta",
+      "arrival": [
+        16,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "prof",
+      "x": 7,
+      "y": 6,
+      "interaction": {
+        "label": "Escola / School",
+        "nodes": [
+          "antonieta"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 2,
+      "y": 6
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 3,
+      "y": 9
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 3,
+      "y": 12
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 12,
+      "y": 12
+    }
+  ],
+  "spots": []
+}

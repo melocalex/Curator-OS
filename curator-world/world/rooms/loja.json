@@ -1,0 +1,132 @@
+{
+  "key": "loja",
+  "pt": "Locadora Rebobina",
+  "en": "Rebobina Rentals",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        21,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "actor": "dito",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Dito",
+      "nodes": [
+        "menu_dito",
+        "menu_lembra",
+        "menu_dfim",
+        "menu_dfim"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "caixa_video",
+      "x": 6,
+      "y": 7
+    },
+    {
+      "prop_id": "ilha",
+      "x": 2,
+      "y": 10,
+      "interaction": {
+        "label": "Fitas / Games",
+        "nodes": [
+          "escolher"
+        ]
+      }
+    },
+    {
+      "prop_id": "ilha",
+      "x": 14,
+      "y": 10,
+      "interaction": {
+        "label": "Fitas / Games",
+        "nodes": [
+          "balcao"
+        ]
+      }
+    },
+    {
+      "prop_id": "tapes",
+      "x": 2,
+      "y": 6,
+      "interaction": {
+        "label": "Fitas / Games",
+        "nodes": [
+          "dupla"
+        ]
+      }
+    },
+    {
+      "prop_id": "tapes",
+      "x": 15,
+      "y": 6,
+      "interaction": {
+        "label": "Fitas / Games",
+        "nodes": [
+          "explosao"
+        ]
+      }
+    },
+    {
+      "prop_id": "fitas",
+      "x": 15,
+      "y": 12,
+      "interaction": {
+        "label": "Jogos / Games",
+        "nodes": [
+          "escolher"
+        ]
+      }
+    },
+    {
+      "prop_id": "palm",
+      "x": 1,
+      "y": 12
+    }
+  ],
+  "ground": [
+    [
+      "floor_loja",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "bounds": [
+    1,
+    5,
+    18,
+    8
+  ]
+}

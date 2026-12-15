@@ -1,0 +1,120 @@
+{
+  "key": "casa",
+  "pt": "Meu Quarto",
+  "en": "My Bedroom",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        15,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [],
+  "slip": [
+    3,
+    456,
+    78
+  ],
+  "objects": [
+    {
+      "prop_id": "bed",
+      "x": 2,
+      "y": 11
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 6,
+      "y": 8,
+      "interaction": {
+        "label": "Bola / Soccer Ball",
+        "nodes": [
+          "bola_quarto"
+        ]
+      }
+    },
+    {
+      "prop_id": "bedroom_desk",
+      "x": 8,
+      "y": 5,
+      "interaction": {
+        "label": "TV & Console",
+        "nodes": [
+          "tele",
+          "replay",
+          "replay",
+          "replay"
+        ]
+      }
+    },
+    {
+      "prop_id": "bookshelf_boombox",
+      "x": 15,
+      "y": 5,
+      "interaction": {
+        "label": "Estante & Rádio / Bookshelf",
+        "nodes": [
+          "estante"
+        ]
+      }
+    },
+    {
+      "prop_id": "chest",
+      "x": 5,
+      "y": 11,
+      "interaction": {
+        "label": "Baú / Toy Chest",
+        "nodes": [
+          "bau"
+        ]
+      }
+    },
+    {
+      "prop_id": "pinboard",
+      "x": 1,
+      "y": 5,
+      "interaction": {
+        "label": "Mural / Pinboard",
+        "nodes": [
+          "mural",
+          "mural",
+          "foto",
+          "privada"
+        ]
+      }
+    },
+    {
+      "prop_id": "sofa",
+      "x": 14,
+      "y": 11
+    }
+  ],
+  "ground": [
+    [
+      "floor_casa",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "bounds": [
+    1,
+    5,
+    18,
+    8
+  ]
+}

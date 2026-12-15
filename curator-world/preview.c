@@ -23,6 +23,9 @@ static size_t samples(const int16_t *data, size_t frames) {
     if (audio && SDL_GetQueuedAudioSize(audio) < 16384) SDL_QueueAudio(audio, data, frames*4);
     return frames;
 }
+#ifdef CW_RUNNER
+#include "preview_player.h"
+#endif
 static void sample(int16_t left, int16_t right) {
     int16_t pair[] = {left,right};
     samples(pair,1);
@@ -78,6 +81,11 @@ int main(int argc, char **argv) {
     curator_qa_goto(0,0,0,0);
     curator_qa_goto(17,0,0,0);
     int result = curator_qa_screen() == 17 ? 0 : 4;
+#ifdef CW_RUNNER
+    int testing_game=argc>1 && !strcmp(argv[1],"--test-game");
+    int ready=player_prepare(window,r), release=0;
+    if (testing_game && (!ready || !game_start(argc>2 ? argv[2] : "snes_top_gear"))) return 5;
+#endif
     double deadline = SDL_GetTicks();
     for (int tick=0; !done && !result; tick++) {
         SDL_Event e;
@@ -90,16 +98,45 @@ int main(int argc, char **argv) {
             }
         }
         buttons = test ? 0 : keys(pad);
+        SDL_Texture *shown=texture;
+        double fps=60;
+#ifdef CW_RUNNER
+        if (player.active) {
+            int leave=SDL_GetKeyboardState(NULL)[SDL_SCANCODE_ESCAPE] || (buttons & 12)==12;
+            if (leave || !game_step(buttons)) {
+                game_stop();
+                release=1;
+            } else {
+                if (player.image) shown=player.image;
+                fps=player.fps;
+            }
+            if (testing_game && tick==100) {
+                if (!player.image || !(SDL_GetWindowFlags(window)&SDL_WINDOW_FULLSCREEN)) result=6;
+                else SDL_Log("Gameplay verified: %u x %u at %.2f Hz",player.w,player.h,player.fps);
+                break;
+            }
+        } else {
+            if (!buttons) release=0;
+            if (release) buttons=0;
+            retro_run();
+            if (testing_game) { result=7; break; }
+        }
+#else
         retro_run();
+#endif
         SDL_RenderClear(r);
-        SDL_RenderCopy(r,texture,NULL,NULL);
+        SDL_RenderCopy(r,shown,NULL,NULL);
         SDL_RenderPresent(r);
         if (!curator_qa_screen() || (test && tick == 5)) break;
-        deadline += 1000.0/60;
+        deadline += 1000.0/fps;
         double wait = deadline-SDL_GetTicks();
         if (wait > 0) SDL_Delay((Uint32)wait);
         else if (wait < -16) deadline = SDL_GetTicks(); /* Never fast-forward after a slow door read. */
     }
+#ifdef CW_RUNNER
+    game_stop();
+    curator_world_set_player(NULL);
+#endif
     retro_deinit();
     if (pad) SDL_GameControllerClose(pad);
     if (audio) SDL_CloseAudioDevice(audio);

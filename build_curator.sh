@@ -9,12 +9,35 @@ mkdir -p "$OUT"
 
 TARGET="${1:-both}"
 
+PYTHONPATH="$OUT/world-deps:${PYTHONPATH:-}" python3 "$ROOT/curator-world/build.py"
 FT_INC="$(brew --prefix freetype)/include/freetype2"
 HB_INC="$(brew --prefix harfbuzz)/include/harfbuzz"
 
 build_mac() {
   echo "==> Building Curator OS for macOS ($OUT/frogui_real.dylib)..."
-  clang -O2 -shared -fPIC \
+  # Build the external unity source once with its own warning defaults.
+  clang -O2 -fPIC -DSB_CONFIG_UNITY -I"$FSRC/external/SheenBidi" \
+    -I"$FSRC/external/SheenBidi/Headers" -I"$FSRC/external/SheenBidi/Source" \
+    -c "$FSRC/external/SheenBidi/Source/SheenBidi.c" -o "$OUT/SheenBidi-mac.o"
+  build_mac_ui "$OUT/frogui_real.dylib"
+  local preview_sd="$OUT/world-sd"
+  local studio
+  studio="$(dirname "$(cd "$FSRC" && pwd -P)")"
+  mkdir -p "$preview_sd/frogui/curator"
+  cp "$OUT/curator_world.cwp" "$preview_sd/frogui/curator/"
+  build_mac_ui "$OUT/world-ui.dylib" -DCW_PREVIEW -DFROG_PLATFORM_SD_H "-DSD_ROOT=\"$preview_sd\""
+  clang -O2 -I"$FSRC" -I"$FSRC/common" -I"$CUR" $(sdl2-config --cflags) \
+    "-DCW_RUNNER=\"$studio/build/libcurator_ra_runner.dylib\"" \
+    "-DCW_CORES_DIR=\"$studio/cache/ra_cores_macos\"" \
+    "-DCW_GAMES_DIR=\"$OUT/world3/games\"" \
+    "$ROOT/curator-world/preview.c" "$OUT/world-ui.dylib" $(sdl2-config --libs) -o "$OUT/world-preview"
+  build_mac_proxy
+}
+
+build_mac_ui() {
+  local target="$1"
+  shift
+  clang -O2 -shared -fPIC "$@" \
     -include "$FSRC/platform_sd.h" \
     -I"$CUR" \
     -I"$ROOT/tools" \
@@ -33,12 +56,15 @@ build_mac() {
     "$FSRC/font.c" \
     "$FSRC/input.c" \
     "$FSRC/common/i18n.c" \
-    "$FSRC/external/SheenBidi/Source/SheenBidi.c" \
+    "$OUT/SheenBidi-mac.o" \
     -L"$(brew --prefix freetype)/lib" -lfreetype \
     -L"$(brew --prefix harfbuzz)/lib" -lharfbuzz \
     -lm -lpthread \
-    -o "$OUT/frogui_real.dylib"
-  ls -lh "$OUT/frogui_real.dylib"
+    -o "$target"
+  ls -lh "$target"
+}
+
+build_mac_proxy() {
 
   if [ -d "$ROOT/third_party/rcheevos/src" ]; then
     echo "==> Building Curator RA Proxy Core for macOS ($OUT/curator_ra_proxy_libretro.dylib)..."
@@ -81,7 +107,7 @@ build_mips() {
     -DPLATFORM_SF3000 -DNDEBUG -D__LIBRETRO__
     -Wunused-function -Wunused-variable -Wno-deprecated-declarations -Wno-date-time
   )
-  zig cc "${MIPS_FLAGS[@]}" -c "$CUR/curator_os.c" -o "$OBJ/curator_os.o"
+  zig cc "${MIPS_FLAGS[@]}" -Os -c "$CUR/curator_os.c" -o "$OBJ/curator_os.o"
   zig cc "${MIPS_FLAGS[@]}" -c "$FSRC/font.c" -o "$OBJ/font.o"
   zig cc "${MIPS_FLAGS[@]}" -c "$FSRC/input.c" -o "$OBJ/input.o"
   zig cc "${MIPS_FLAGS[@]}" -c "$FSRC/common/i18n.c" -o "$OBJ/i18n.o"

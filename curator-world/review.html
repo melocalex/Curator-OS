@@ -1,0 +1,74 @@
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><title>Ateliê • Parque Piauí</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#13202b;color:#f9ebc9;font:15px system-ui}header,footer{display:flex;align-items:center;gap:14px;padding:14px 22px;flex-wrap:wrap}b{color:#ffc778;letter-spacing:.08em}button,select{font:inherit;background:#263e49;color:inherit;border:1px solid #637879;padding:7px}button:hover,button:focus{border-color:#ffc778}main{display:grid;grid-template-columns:1fr 196px;background:#09131d}canvas{width:100%;image-rendering:pixelated;touch-action:none;cursor:crosshair}aside{padding:12px}select{max-width:100%}aside img{display:block;max-width:100%;max-height:150px;margin:20px auto}p{line-height:1.55}output{color:#9ee9c6}#save{background:#ffca78;color:#13202b;font-weight:bold;margin-left:auto}
+</style>
+<header><b>PARQUE PIAUÍ / 96</b><select id="rooms" aria-label="Lugar"></select><label><input id="grid" type="checkbox"> Colisões</label><button id="undo">Desfazer</button><button id="save">Exportar sala</button></header>
+<main><canvas></canvas><aside><select id="props" aria-label="Objeto"></select><img id="sample" alt=""><button id="add">+ Posicionar</button><p><output></output></p><button id="remove">Remover</button><p>Arraste um objeto ou use as setas. Esc cancela a inclusão.</p><p>Vermelho bloqueia. Verde indica portas. A linha azul marca a profundidade.</p></aside></main>
+<footer>As mudanças ficam nesta aba. Exporte o JSON para world/rooms e valide antes de publicar.</footer>
+<script>
+const data=/*DATA*/null;
+const el=id=>document.getElementById(id), canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d');
+const select=el('rooms'), props=el('props'), images={}, historyByRoom={};
+let room,selected,drag,adding=false;
+for(const [id,spec] of Object.entries(data.catalog)) props.add(new Option(id,id));
+for(const r of data.rooms) { select.add(new Option(r.pt,r.key)); historyByRoom[r.key]=[] }
+const box=o=>{let p=data.catalog[o.prop_id];return [o.x*32-p.anchor_x,(o.y+1)*32-p.anchor_y,...p.size]};
+function draw(){
+ ctx.drawImage(images['@'+room.key],0,0);
+ for(let o of [...room.objects].sort((a,b)=>a.y-b.y))ctx.drawImage(images[o.prop_id],...box(o));
+ if(el('grid').checked){
+  ctx.strokeStyle='#ffffff40';
+  for(let x=0;x<room.w;x+=32)for(let y=0;y<room.h;y+=32)ctx.strokeRect(x,y,32,32);
+  function rect([x,y,w,h],color){ctx.fillStyle=color;ctx.fillRect(x*32,y*32,w*32,h*32)}
+  for(let d of room.doors)rect(d.area,'#37ff9777');
+  for(let o of room.objects){
+   let p=data.catalog[o.prop_id];
+   for(let [x,y,w,h] of p.solid_rects)rect([x+o.x,y+o.y,w,h],'#ed355c77');
+   if(o.link){let [x,y,w,h]=p.door_trigger;rect([x+o.x,y+o.y,w,h],'#37ff9799')}
+   ctx.fillStyle='#67e2ff';ctx.fillRect(box(o)[0],32*(o.y+1)+p.y_sort_offset-2,p.size[0],2);
+  }
+  for(let s of room.spots)if(s.actor)rect([s.x,s.y,1,1],'#ffcb45aa');
+ }
+ if(selected){ctx.lineWidth=2;ctx.strokeStyle='#ffdf74';ctx.strokeRect(...box(selected))}
+ document.querySelector('output').textContent=adding?'Clique no mapa':selected?[selected.prop_id,selected.x,selected.y].join(' · '):'Selecione um objeto';
+ el('remove').disabled=!selected||!!selected.link||!!selected.interaction;
+ el('undo').disabled=!historyByRoom[room.key].length;
+}
+function remember(){historyByRoom[room.key].push(JSON.stringify(room.objects))}
+function move(x,y){
+ let [a,b,w,h]=box({...selected,x,y});
+ if(a>=0&&b>=0&&a+w<=room.w&&b+h<=room.h)Object.assign(selected,{x,y});
+ draw()
+}
+function point(e){return [Math.floor(e.offsetX*canvas.width/canvas.clientWidth),Math.floor(e.offsetY*canvas.height/canvas.clientHeight)]}
+canvas.onpointerdown=e=>{
+ let [x,y]=point(e);drag=null;
+ if(adding){
+  let p=data.catalog[props.value],o={prop_id:props.value,x:Math.floor(x/32),y:Math.floor(y/32)};
+  let [a,b,w,h]=box(o);if(a<0||b<0||a+w>room.w||b+h>room.h)return;
+  remember();selected=o;room.objects.push(o);adding=false;
+ }else{
+  selected=[...room.objects].reverse().sort((a,b)=>b.y-a.y).find(o=>{let [a,b,w,h]=box(o);return x>=a&&y>=b&&x<a+w&&y<b+h});
+  if(selected){drag=[x,y,selected.x,selected.y];canvas.setPointerCapture(e.pointerId);props.value=selected.prop_id;props.onchange()}
+ }
+ draw()
+}
+canvas.onpointermove=e=>{
+ if(!drag)return;
+ if(!drag.saved){remember();drag.saved=true}
+ let [x,y]=point(e);move(drag[2]+Math.round((x-drag[0])/32),drag[3]+Math.round((y-drag[1])/32))
+}
+canvas.onpointerup=canvas.onpointercancel=()=>drag=null;
+window.onkeydown=e=>{
+ if(e.key==='Escape'){adding=false;draw();return}
+ let d={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];
+ if(d&&selected&&e.target.tagName!=='SELECT'){e.preventDefault();remember();move(selected.x+d[0],selected.y+d[1])}
+}
+el('undo').onclick=()=>{room.objects=JSON.parse(historyByRoom[room.key].pop());selected=null;draw()}
+el('remove').onclick=()=>{remember();room.objects.splice(room.objects.indexOf(selected),1);selected=null;draw()}
+el('grid').onchange=draw;el('add').onclick=()=>{adding=true;selected=null;draw()}
+props.onchange=()=>el('sample').src=images[props.value].src;
+select.onchange=()=>{room=data.rooms[select.selectedIndex];canvas.width=room.w;canvas.height=room.h;selected=drag=null;adding=false;draw()}
+el('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(room,null,2)+'\n'],{type:'application/json'}));a.download=room.key+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+Promise.all(Object.entries(data.images).map(([key,src])=>{let img=images[key]=new Image();img.src='data:image/png;base64,'+src;return img.decode()})).then(()=>{select.onchange();props.onchange()})
+</script></html>

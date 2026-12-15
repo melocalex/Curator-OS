@@ -1,0 +1,80 @@
+{
+  "key": "farmacia",
+  "pt": "Farmácia",
+  "en": "Pharmacy",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_farmacia",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "av_juarez",
+      "arrival": [
+        12,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "rx",
+      "x": 7,
+      "y": 7
+    },
+    {
+      "prop_id": "medicine",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "medicine",
+      "x": 16,
+      "y": 6
+    },
+    {
+      "prop_id": "fan",
+      "x": 2,
+      "y": 10,
+      "interaction": {
+        "label": "Dica de jogo / Game tip",
+        "nodes": [
+          "piloto"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "actor": "farmacia_atendente",
+      "label": "Dona Marta",
+      "nodes": [
+        "farmacia"
+      ]
+    }
+  ]
+}

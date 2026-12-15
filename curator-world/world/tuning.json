@@ -1,0 +1,12 @@
+{
+  "walk_frames": 6,
+  "run_frames": 4,
+  "bike_frames": 3,
+  "gait_frames": 20,
+  "bike_enabled": true,
+  "shadows": false,
+  "bike_height": 64,
+  "npc_frames": [13, 10, 17],
+  "traffic_percent": 100,
+  "car_size": [180, 82]
+}

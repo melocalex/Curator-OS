@@ -1,0 +1,121 @@
+{
+  "key": "mercado_in",
+  "pt": "Mercado Público",
+  "en": "Public Market Hall",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "mercado",
+      "arrival": [
+        22,
+        12,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 8,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "actor": "socorro",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Lanchonete do Mercado",
+      "nodes": [
+        "socorro_final"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "carne",
+      "x": 1,
+      "y": 7
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 7
+    },
+    {
+      "prop_id": "balanca",
+      "x": 1,
+      "y": 11
+    },
+    {
+      "prop_id": "oferta",
+      "x": 4,
+      "y": 11
+    },
+    {
+      "prop_id": "graos",
+      "x": 6,
+      "y": 11
+    },
+    {
+      "prop_id": "cajuina",
+      "x": 13,
+      "y": 7
+    },
+    {
+      "prop_id": "pastel",
+      "x": 6,
+      "y": 7
+    },
+    {
+      "prop_id": "horta",
+      "x": 1,
+      "y": 9,
+      "interaction": {
+        "label": "Hortifrúti & Temperos",
+        "nodes": [
+          "hortifruti"
+        ]
+      }
+    },
+    {
+      "prop_id": "fitas",
+      "x": 14,
+      "y": 10,
+      "interaction": {
+        "label": "Box de Troca de Fitas",
+        "nodes": [
+          "box_volta"
+        ]
+      }
+    }
+  ],
+  "ground": [
+    [
+      "floor_mercado_in",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "road": {
+    "sheet": "sheet_ground.png",
+    "cell": [
+      2,
+      2,
+      1
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "walk": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      1
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "plaza": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      2
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "grass": {
+    "sheet": "sheet_ground.png",
+    "cell": [
+      2,
+      2,
+      2
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "terra": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      4
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "wood": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      5
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "dirt": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      6
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "sky": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      7
+    ],
+    "mode": "stretch"
+  },
+  "wall": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      8
+    ],
+    "mode": "stretch",
+    "period": 128
+  },
+  "window": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      9
+    ],
+    "mode": "stretch",
+    "period": 128
+  },
+  "poster": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      10
+    ],
+    "mode": "stretch",
+    "period": 128
+  },
+  "shelf": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      11
+    ],
+    "mode": "stretch",
+    "period": 128
+  },
+  "curb": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      12
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "concrete": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      13
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "bushes": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      14
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "roof": {
+    "sheet": "ground.png",
+    "cell": [
+      4,
+      4,
+      15
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "cement": {
+    "sheet": "sheet_ground.png",
+    "cell": [
+      2,
+      2,
+      0
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "brick": {
+    "sheet": "piso.png",
+    "cell": [
+      2,
+      2,
+      1
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "mosaic": {
+    "sheet": "piso.png",
+    "cell": [
+      2,
+      2,
+      2
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "pink": {
+    "sheet": "piso.png",
+    "cell": [
+      2,
+      2,
+      3
+    ],
+    "mode": "repeat",
+    "period": 128
+  },
+  "floor_padaria": {
+    "sheet": "padaria_nova.png",
+    "mode": "stretch"
+  },
+  "floor_farmacia": {
+    "sheet": "interiores_a.png",
+    "mode": "stretch",
+    "cell": [
+      2,
+      2,
+      0
+    ]
+  },
+  "floor_eletronica": {
+    "sheet": "interiores_a.png",
+    "mode": "stretch",
+    "cell": [
+      2,
+      2,
+      1
+    ]
+  },
+  "floor_comercial": {
+    "sheet": "interiores_a.png",
+    "mode": "stretch",
+    "cell": [
+      2,
+      2,
+      2
+    ]
+  },
+  "floor_escola": {
+    "sheet": "interiores_b.png",
+    "mode": "stretch",
+    "cell": [
+      2,
+      2,
+      0
+    ]
+  },
+  "floor_oficina": {
+    "sheet": "interiores_b.png",
+    "mode": "stretch",
+    "cell": [
+      2,
+      2,
+      1
+    ]
+  },
+  "floor_venda": {
+    "sheet": "interiores_b.png",
+    "mode": "stretch",
+    "cell": [
+      2,
+      2,
+      2
+    ]
+  },
+  "floor_lia": {
+    "sheet": "casa_lia.png",
+    "mode": "stretch"
+  },
+  "floor_loja": {
+    "sheet": "rebobina_nova.png",
+    "mode": "stretch"
+  },
+  "floor_casa": {
+    "sheet": "quarto_novo.png",
+    "mode": "stretch"
+  },
+  "floor_mercado_in": {
+    "sheet": "pavilhao.png",
+    "mode": "stretch"
+  },
+  "floor_banca": {
+    "sheet": "interiores_a.png",
+    "mode": "stretch",
+    "cell": [
+      2,
+      2,
+      3
+    ]
+  }
+}

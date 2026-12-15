@@ -4127,6 +4127,7 @@ void retro_run(void) {
 
     /* 1. Input & State Transition */
     if (!g_attract_active) handle_input();
+    if (g_st.screen==SCR_WORLD && !g_error_modal && cw_tick() && !g_redraw_frames) g_redraw_frames=1;
 
     /* 2. Per-frame work that may touch the SD card. All of it runs OUTSIDE drawing. */
     res_begin_frame(g_cdb3.generation);
@@ -4177,7 +4178,7 @@ void retro_run(void) {
     /* 3. Can the picture have changed since the last drawn frame? */
     const CuratorPalette *P = curator_active_palette();
     long minute_now = (long)(time(NULL) / 60);
-    int changed = (g_st.screen == SCR_WORLD && (cw.moving || cw.crossing))
+    int changed = (g_st.screen == SCR_WORLD)
                || (raw != 0) || (raw != g_prev_raw) || (g_input_lock_frames > 0)
                || got_vclick || usb_st_changed || batt_changed || home_hero_ticked
                || (idle_po_secs >= 0 && (g_idle_frames % 30u) == 0)
@@ -4315,7 +4316,9 @@ void retro_run(void) {
     if (dt_us < g_ft_min_us) g_ft_min_us = dt_us;
     if (dt_us > g_ft_max_us) g_ft_max_us = dt_us;
 
-    curator_audio_step(g_prefs.ui_sounds, g_prefs.ambient_music && !sound_museum_is_playing(), audio_batch_cb, audio_cb);
+    cw_score_prepare(g_st.screen==SCR_WORLD && !sound_museum_is_playing());
+    curator_audio_step(g_prefs.ui_sounds, g_st.screen!=SCR_WORLD && g_prefs.ambient_music &&
+                       !sound_museum_is_playing(), audio_batch_cb, audio_cb);
     if (do_render || (sm_bars_only && (g_usb_poll_tick % 30u) == 0)) usb_fb_shm_publish();
     if (video_cb) video_cb(g_fb, C_W, C_H, C_W * sizeof(uint16_t));
 
@@ -4941,6 +4944,56 @@ void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int 
     layout_clear();
 }
 
+#ifdef CW_PREVIEW
+int curator_qa_world_ride(void) { return (cw.riding << 8) | cw.step_max; }
+int curator_qa_world_restore(void) {
+    CwPosition pos = cw.pos;
+    cw.flags = 0;
+    cw_restore();
+    return !memcmp(&pos,&cw.pos,sizeof(pos)) && cw_read_room(cw.pos.room);
+}
+int curator_qa_world_progress(void) {
+    return (int)(cw.flags << 16) | (cw.reel << 9) | (!!cw.card << 8) | cw.pos.node;
+}
+void curator_qa_world_restart(void) {
+    cw.flags = 0;
+    cw.pos.node = cw.pos.stage = cw.pos.choice = cw.card = cw.reel = 0;
+}
+int curator_qa_world_grid(uint8_t *grid) {
+    if (!cw.pack) return -1;
+    for (int y = 0; y < cw_map()->rows; y++)
+        for (int x = 0; x < cw_map()->cols; x++)
+            grid[y * cw_map()->cols + x] = cw_floor(cw.pos.room,x,y);
+    return (cw.pos.room << 16) | (cw.pos.y << 8) | cw.pos.x;
+}
+int curator_qa_world_scene(int room, int hour, int x, int y) {
+    if (!cw.pack || !cw_floor_static(room,x,y)) return 0;
+    cw.pos = (CwPosition){room,x,y,1,0,0,0,0};
+    cw.minute = hour * 60;
+    cw.riding = cw.crossing = cw.moving = cw.book = cw.card = cw.reel = 0;
+    return cw_read_room(room);
+}
+int curator_qa_world_tick(int ticks) {
+    if (!cw.pack) return -1;
+    int moved = 0;
+    while (ticks-- > 0) {
+        cw_update_world_life();
+        for (int i = 0; i < CW_SPOTS; i++) {
+            CwSpot *spot = &cw_map()->spots[i];
+            CwNpcState *n = &cw.npc[i];
+            if (!spot->sprite_base || !cw_spot_active_now(spot)) continue;
+            if (!cw_floor_static(cw.pos.room,n->x,n->y) || cw_npc_at(n->x,n->y,i)) return -1;
+            if (n->step) {
+                if (cw_map()->floor[n->y][n->x] == 2) return -1;
+                if (abs(n->prev_x-n->x)+abs(n->prev_y-n->y) != 1) return -1;
+                moved |= 1 << i;
+            }
+        }
+    }
+    return moved;
+}
+#endif
+
 void curator_qa_goto(int screen, int param, int sub_tab, int sel) {
     if (screen == SCR_WORLD) { if (g_world_available && !cw.pack) cw_open(); return; }
     cw_close();
@@ -5076,7 +5129,7 @@ int curator_qa_mem_report(char *out, int out_sz) {
                        + sizeof(rec_history) + sizeof(rec_previous);
     size_t state_b = discovery_b + sizeof(g_res) + sizeof(g_cdb3) + sizeof(g_home_rows) + sizeof(g_series_list) + sizeof(g_hits) + sizeof(g_jplay_list) + model_b + synth_b + v6_b + disc_b;
     size_t own_tot = idx_b + dos_b + cov_b + hero_b + lb_b + fb_b + state_b
-                   + (cw.pack ? sizeof(CwPack) + 240000 : 0);
+                   + (cw.pack ? sizeof(CwPack) + CW_BG_CAP : 0);
     uint64_t avg_us = g_ft_frames ? (g_ft_sum_us / g_ft_frames) : 0;
 
     return snprintf(out, (size_t)out_sz,

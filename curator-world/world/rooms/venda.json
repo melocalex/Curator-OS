@@ -1,0 +1,86 @@
+{
+  "key": "venda",
+  "pt": "Mercearia",
+  "en": "Corner Store",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_venda",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "q27",
+      "arrival": [
+        21,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "balanca",
+      "x": 8,
+      "y": 7,
+      "interaction": {
+        "label": "Mercearia / Corner Store",
+        "nodes": [
+          "q27"
+        ]
+      }
+    },
+    {
+      "prop_id": "oferta",
+      "x": 12,
+      "y": 7
+    },
+    {
+      "prop_id": "crate",
+      "x": 1,
+      "y": 7
+    },
+    {
+      "prop_id": "graos",
+      "x": 14,
+      "y": 7
+    },
+    {
+      "prop_id": "horta",
+      "x": 2,
+      "y": 10,
+      "interaction": {
+        "label": "Dica de jogo / Game tip",
+        "nodes": [
+          "explosao"
+        ]
+      }
+    },
+    {
+      "prop_id": "crate",
+      "x": 14,
+      "y": 11
+    }
+  ],
+  "spots": []
+}

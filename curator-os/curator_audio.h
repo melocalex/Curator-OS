@@ -43,8 +43,32 @@ typedef struct {
     int32_t  gain_shift;
 } CsSfxVoice;
 
-static int16_t    g_cs_lut[257]; /* 256 + wrap guard for branchless linear interpolation */
-static int        g_cs_lut_ok = 0;
+/* trunc(32767*sin(2*pi*i/256)), plus a wrap sample. Share read-only data
+ * across all synthesizers without a writable table or first-note initialization. */
+static const int16_t g_cs_lut[257] = {
+    0, 804, 1607, 2410, 3211, 4011, 4807, 5601, 6392, 7179, 7961, 8739,
+    9511, 10278, 11038, 11792, 12539, 13278, 14009, 14732, 15446, 16150, 16845, 17530,
+    18204, 18867, 19519, 20159, 20787, 21402, 22004, 22594, 23169, 23731, 24278, 24811,
+    25329, 25831, 26318, 26789, 27244, 27683, 28105, 28510, 28897, 29268, 29621, 29955,
+    30272, 30571, 30851, 31113, 31356, 31580, 31785, 31970, 32137, 32284, 32412, 32520,
+    32609, 32678, 32727, 32757, 32767, 32757, 32727, 32678, 32609, 32520, 32412, 32284,
+    32137, 31970, 31785, 31580, 31356, 31113, 30851, 30571, 30272, 29955, 29621, 29268,
+    28897, 28510, 28105, 27683, 27244, 26789, 26318, 25831, 25329, 24811, 24278, 23731,
+    23169, 22594, 22004, 21402, 20787, 20159, 19519, 18867, 18204, 17530, 16845, 16150,
+    15446, 14732, 14009, 13278, 12539, 11792, 11038, 10278, 9511, 8739, 7961, 7179,
+    6392, 5601, 4807, 4011, 3211, 2410, 1607, 804, 0, -804, -1607, -2410,
+    -3211, -4011, -4807, -5601, -6392, -7179, -7961, -8739, -9511, -10278, -11038, -11792,
+    -12539, -13278, -14009, -14732, -15446, -16150, -16845, -17530, -18204, -18867, -19519, -20159,
+    -20787, -21402, -22004, -22594, -23169, -23731, -24278, -24811, -25329, -25831, -26318, -26789,
+    -27244, -27683, -28105, -28510, -28897, -29268, -29621, -29955, -30272, -30571, -30851, -31113,
+    -31356, -31580, -31785, -31970, -32137, -32284, -32412, -32520, -32609, -32678, -32727, -32757,
+    -32767, -32757, -32727, -32678, -32609, -32520, -32412, -32284, -32137, -31970, -31785, -31580,
+    -31356, -31113, -30851, -30571, -30272, -29955, -29621, -29268, -28897, -28510, -28105, -27683,
+    -27244, -26789, -26318, -25831, -25329, -24811, -24278, -23731, -23169, -22594, -22004, -21402,
+    -20787, -20159, -19519, -18867, -18204, -17530, -16845, -16150, -15446, -14732, -14009, -13278,
+    -12539, -11792, -11038, -10278, -9511, -8739, -7961, -7179, -6392, -5601, -4807, -4011,
+    -3211, -2410, -1607, -804, 0,
+};
 static CsSfxVoice g_cs_voices[CS_MAX_VOICES];
 static int        g_cs_voice_rr = 0;
 static uint32_t   g_cs_bgm_ph[4] = {0};
@@ -115,13 +139,6 @@ static size_t sound_museum_mem_bytes(void) {
     return sizeof(g_sm_synth);
 }
 
-static void curator_audio_init(void) {
-    if (g_cs_lut_ok) return;
-    for (int i = 0; i <= 256; i++)
-        g_cs_lut[i] = (int16_t)(sin((double)(i & 255) * 6.283185307179586 / 256.0) * 32767.0);
-    g_cs_lut_ok = 1;
-}
-
 /* Branchless linearly-interpolated integer sine (~16-bit clean, zero stepping buzz!) */
 static inline int32_t cs_sin(uint32_t p) {
     uint32_t idx  = (p >> 24) & 255u;
@@ -133,7 +150,6 @@ static inline int32_t cs_sin(uint32_t p) {
 
 static void curator_sfx(int sfx, int enabled) {
     if (!enabled || sfx == CSFX_NONE) return;
-    curator_audio_init();
 
     /* Pick a free voice first; only recycle oldest if all 4 are busy */
     int slot = -1;
@@ -203,11 +219,12 @@ static inline int32_t cs_smooth_env(uint32_t p, uint32_t len, uint32_t atk) {
     return (e * e) >> 8;
 }
 
+/* Optional in-game score, mixed before the shared limiter. */
+static void (*cs_score_sample)(int32_t *, int32_t *);
 static void curator_audio_step(int sfx_on, int bgm_on,
                                retro_audio_sample_batch_t batch_cb,
                                retro_audio_sample_t sample_cb) {
     if (!batch_cb && !sample_cb) return;
-    curator_audio_init();
 
     static int16_t buf[735 * 2];
     const int frames = 735;
@@ -221,7 +238,7 @@ static void curator_audio_step(int sfx_on, int bgm_on,
     int sm_active = (g_sm_synth.playing || g_sm_synth.fade_gain > 0);
 
     /* Fast path: when completely silent & BGM fully faded out, emit clean zero buffer (prevents DMA loop crackle!) */
-    if (!bgm_on && g_cs_bgm_gain == 0 && !any_voice && !sm_active) {
+    if (!cs_score_sample && !bgm_on && g_cs_bgm_gain == 0 && !any_voice && !sm_active) {
         memset(buf, 0, sizeof(buf));
         if (batch_cb) batch_cb(buf, frames);
         else if (sample_cb) for (int i = 0; i < frames; i++) sample_cb(0, 0);
@@ -431,6 +448,7 @@ static void curator_audio_step(int sfx_on, int bgm_on,
             }
         }
 
+        if (cs_score_sample) cs_score_sample(&l,&r);
         if (l > 26000) l = 26000; else if (l < -26000) l = -26000;
         if (r > 26000) r = 26000; else if (r < -26000) r = -26000;
         buf[i * 2]     = (int16_t)l;

@@ -1,0 +1,276 @@
+{
+  "key": "antonieta",
+  "pt": "R. Antonieta Lima Dourado",
+  "en": "Antonieta Lima Dourado St.",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      12,
+      8,
+      10,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      16,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      30,
+      13,
+      2,
+      4
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "q30",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "q27",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "portao",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "azul",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "escola",
+      "x": 12,
+      "y": 8,
+      "link": [
+        "escola",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 22,
+      "y": 8
+    },
+    {
+      "prop_id": "rosa",
+      "x": 28,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 6,
+      "y": 23
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 12,
+      "y": 23
+    },
+    {
+      "prop_id": "ocre",
+      "x": 18,
+      "y": 23
+    },
+    {
+      "prop_id": "portao",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "azul",
+      "x": 30,
+      "y": 23
+    },
+    {
+      "prop_id": "bike",
+      "x": 14,
+      "y": 9
+    },
+    {
+      "prop_id": "bike",
+      "x": 19,
+      "y": 9
+    },
+    {
+      "prop_id": "banana",
+      "x": 22,
+      "y": 9
+    },
+    {
+      "prop_id": "banana",
+      "x": 10,
+      "y": 9
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 6,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 27,
+      "y": 20
+    },
+    {
+      "prop_id": "seat",
+      "x": 12,
+      "y": 19
+    },
+    {
+      "prop_id": "seat",
+      "x": 22,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 28,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 3,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 36,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 8,
+      "y": 11,
+      "w": 1,
+      "h": 1,
+      "actor": "pedrinho",
+      "motion": "walk",
+      "facing": 2,
+      "route": [
+        [
+          8,
+          11
+        ],
+        [
+          32,
+          11
+        ],
+        [
+          32,
+          18
+        ],
+        [
+          8,
+          18
+        ]
+      ],
+      "label": "Pedrinho",
+      "nodes": [
+        "pedrinho"
+      ],
+      "pace": 1,
+      "hours": [
+        7,
+        21
+      ]
+    }
+  ]
+}

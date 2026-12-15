@@ -1,0 +1,278 @@
+{
+  "key": "q33",
+  "pt": "Quadra Trinta e Três",
+  "en": "Block Thirty-Three",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      5,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      21,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      28,
+      13,
+      2,
+      4
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "q30",
+      "arrival": [
+        2,
+        18,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "mercado",
+      "arrival": [
+        37,
+        16,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        17,
+        1,
+        4
+      ],
+      "to": "av_juarez",
+      "arrival": [
+        37,
+        20,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "sobrado",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 14,
+      "y": 8
+    },
+    {
+      "prop_id": "ocre",
+      "x": 20,
+      "y": 8
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "portao",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 6,
+      "y": 23
+    },
+    {
+      "prop_id": "varanda",
+      "x": 11,
+      "y": 23
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 18,
+      "y": 23
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "portao",
+      "x": 30,
+      "y": 23
+    },
+    {
+      "prop_id": "palm",
+      "x": 4,
+      "y": 9
+    },
+    {
+      "prop_id": "bike",
+      "x": 20,
+      "y": 9
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 19,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 16,
+      "y": 19
+    },
+    {
+      "prop_id": "flower_wall",
+      "x": 20,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 10,
+      "y": 20
+    },
+    {
+      "prop_id": "frutas",
+      "x": 31,
+      "y": 20,
+      "interaction": {
+        "label": "Banca de frutas / Fruit stall",
+        "nodes": [
+          "q33"
+        ]
+      }
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 3,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 36,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 8,
+      "y": 11,
+      "w": 1,
+      "h": 1,
+      "actor": "socorro",
+      "motion": "commute",
+      "facing": 0,
+      "route": [
+        [
+          8,
+          11
+        ],
+        [
+          32,
+          11
+        ],
+        [
+          32,
+          18
+        ],
+        [
+          8,
+          18
+        ]
+      ],
+      "label": "Dona Socorro",
+      "nodes": [
+        "socorro"
+      ],
+      "pace": 2,
+      "hours": [
+        6,
+        22
+      ]
+    }
+  ]
+}

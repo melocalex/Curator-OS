@@ -1,0 +1,90 @@
+{
+  "key": "comercial",
+  "pt": "Comercial",
+  "en": "General Store",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_comercial",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "av_juarez",
+      "arrival": [
+        24,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "balanca",
+      "x": 8,
+      "y": 7
+    },
+    {
+      "prop_id": "caixas",
+      "x": 11,
+      "y": 7
+    },
+    {
+      "prop_id": "crate",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "crate",
+      "x": 16,
+      "y": 6
+    },
+    {
+      "prop_id": "horta",
+      "x": 2,
+      "y": 10,
+      "interaction": {
+        "label": "Dica de jogo / Game tip",
+        "nodes": [
+          "explosao"
+        ]
+      }
+    },
+    {
+      "prop_id": "graos",
+      "x": 14,
+      "y": 10
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "actor": "comercial_atendente",
+      "label": "Dona Rita",
+      "nodes": [
+        "comercial"
+      ]
+    }
+  ]
+}

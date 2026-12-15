@@ -1,0 +1,23 @@
+{
+  "game": "fzero",
+  "steps": [
+    {
+      "id": "radio",
+      "room": "padaria",
+      "at": "padaria",
+      "pt": "Ô, escuta o rádio. Parece uma corrida, mas cadê o barulho dos pneus? Pergunta ao Beto que fita ele tá testando.",
+      "en": "Hear that on the radio? Sounds like a race, but where are the tires? Ask Beto what he's testing.",
+      "hint": {
+        "pt": "Eletrônica • Descubra com Beto o que está no rádio.",
+        "en": "Electronics • Ask Beto what's on the radio."
+      }
+    },
+    {
+      "id": "pista",
+      "room": "eletronica",
+      "at": "eletronica",
+      "pt": "O Chico ouviu lá da padaria? Esqueci o transmissor ligado! É F-Zero. Aqui o carro flutua. Tenta fazer a primeira curva sem bater.",
+      "en": "Chico heard it at the bakery? I left the transmitter on! It's F-Zero. The cars hover. Try taking the first turn without crashing."
+    }
+  ]
+}
