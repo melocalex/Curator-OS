@@ -23,6 +23,7 @@ static void cw_bus_arrive(void) {
         cw.pos.y = st->ty;
         cw.pos.dir = st->dir < 4 ? st->dir : 0;
         cw_dispatch_offers();
+        cw_community_tick();
         cw_rq_on_visit(cw.pos.room, 0);
         cw_hist_on_enter_room(cw.pos.room, !was_vis);
         cw_check_achievements();

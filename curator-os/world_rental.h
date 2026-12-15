@@ -21,10 +21,6 @@ static int cw_bag_count(void) {
     return n;
 }
 static int cw_shelf_game(int index) {
-    static const uint8_t shelf_mega[6]   = {21, 1, 15, 11, 20, 10};
-    static const uint8_t shelf_rpg[6]    = {9, 16, 19, 17, 13, 18};
-    static const uint8_t shelf_arcade[6] = {14, 22, 8, 23, 1, 10};
-    static const uint8_t shelf_csu[8]    = {3, 7, 6, 0, 2, 5, 12, 4};
     if (cw.rental == 8) {
         int n = 0;
         int shop = cw_is_rental_shop(cw.pos.room);
@@ -37,16 +33,12 @@ static int cw_shelf_game(int index) {
         }
         return -1;
     }
-    const uint8_t *list = cw.pack->rental.games;
-    int len = cw.pack->rental.count;
-    if (cw.pos.room == 48) { list = shelf_mega; len = 6; }
-    else if (cw.pos.room == 26) { list = shelf_rpg; len = 6; }
-    else if (cw.pos.room == 25) { list = shelf_arcade; len = 6; }
-    else if (cw.pos.room == 82) { list = shelf_csu; len = 8; }
+    int len;
+    const uint8_t *list=cw_stock_list(cw.pos.room,&len);
     int n = 0;
     for (int i = 0; i < len; i++) {
         unsigned game = list[i];
-        if (game < CW_GAMES && !cw.bag.due[game] && n++ == index) return (int)game;
+        if (game < CW_GAMES && !cw.bag.due[game] && !cw_local_loan(cw.pos.room,game) && n++ == index) return (int)game;
     }
     return -1;
 }
@@ -92,6 +84,7 @@ static void cw_rental_input(void) {
     CwBag prior=cw.bag;
     CwSocial previous=cw.social;
     unsigned now=cw.day*1440u+cw.minute;
+    unsigned old_rep=cw.life.reputation[0];
     if (cw.rental==7) {
         unsigned fee=offer>=0 ? 0 : cw.pack->rental.price;
         if (cw.bag.due[game] || cw.bag.credits<fee || cw_bag_count()>=cw.pack->rental.capacity) {
@@ -107,10 +100,13 @@ static void cw_rental_input(void) {
         if (!cw.bag.due[game] || cw.social.owner[game]!=cw.pos.room) return;
         if (cw.bag.due[game]>=now && cw.bag.credits<=255-cw.social.paid[game])
             cw.bag.credits+=cw.social.paid[game];
+        if (cw.bag.due[game]>=now) {
+            if (old_rep<100) cw.life.reputation[0]++;
+        } else if (old_rep) cw.life.reputation[0]--;
         cw.social.paid[game]=cw.social.owner[game]=0;
         cw.bag.due[game]=0;
     }
-    if (!cw_save()) { cw.bag=prior; cw.social=previous; return; }
+    if (!cw_save()) { cw.life.reputation[0]=old_rep; cw.bag=prior; cw.social=previous; return; }
     cw.rental=0;
     curator_sfx(CSFX_CONFIRM,g_prefs.ui_sounds);
 }
@@ -121,6 +117,8 @@ static void cw_rental_draw(const CuratorPalette *P) {
     snprintf(line,sizeof(line),cw_lang("%s · %u fichas · Mochila %d/%u","%s · %u tokens · Bag %d/%u"),
              cw_rental_shop_name(),cw.bag.credits,cw_bag_count(),cw.pack->rental.capacity);
     draw_role_text(g_fb,78,72,480,line,P->accent,TYPE_ACTION);
+    if (shop && cw.rental==7 && cw.pos.room!=cw.pack->rental.owner)
+        draw_role_text(g_fb,78,96,476,cw_lang("Fitas voltam às 8h, 16h e 0h","Returns at 8 AM, 4 PM and midnight"),P->text,TYPE_META);
     if (cw_shelf_game(0)<0)
         draw_role_text(g_fb,78,132,480,cw_lang("Nenhuma fita aqui.","No games here."),P->text,TYPE_BODY);
     int start=cw.rental_idx>5?cw.rental_idx-5:0;

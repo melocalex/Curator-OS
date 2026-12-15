@@ -525,6 +525,7 @@ def native_social(session):
         for frame in range(7):
             session.btn_mask=1<<key if frame==0 and key>=0 else 0
             session.step_packet()
+    require(lib.curator_qa_life_soak(),"30 days of native recommendation cycles and shop circulation")
     lib.curator_qa_world_restart()
     require(lib.curator_qa_world_scene(80,9,22,17),"Téo at CSU")
     tap()

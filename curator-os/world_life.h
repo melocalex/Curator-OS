@@ -77,6 +77,7 @@ static int cw_suggest(int id) {
         for(int k=0;k<3;k++) if(style->games[k]==b) score+=95-20*k;
         if (!(p->played & (1u<<b))) score+=style->curiosity/4;
         if (p->news==b+1 && cw_now()-cw.life.news_time<1440) score+=35;
+        if (cw.life.reputation[cw_region()]>=4 && style->games[1]==b) score+=25;
         if (p->trust>=12 && (b==6 || b==8 || b==16)) score+=20;
         score+=(id*17+b*7+cw.day*11)%17;
         if (score>high) { best=b; high=score; }

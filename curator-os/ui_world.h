@@ -1094,6 +1094,7 @@ static void cw_input(void) {
             }
         }
         cw_dispatch_offers();
+        cw_community_tick();
         if (input_was_pressed(FROG_BTN_X)) {
             if (cw.book_tab == 1) {
                 cw_rq_roll(1);

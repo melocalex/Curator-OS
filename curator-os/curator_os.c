@@ -5037,6 +5037,57 @@ int curator_qa_world_grid(uint8_t *grid) {
             grid[y * cw_map()->cols + x] = cw_floor(cw.pos.room,x,y);
     return (cw.pos.room << 16) | (cw.pos.y << 8) | cw.pos.x;
 }
+/* Exercise real game functions without advancing the player's persisted clock. */
+int curator_qa_life_soak(void) {
+    if (!cw.pack) return 0;
+    CwLife life=cw.life;
+    CwBag bag=cw.bag;
+    CwSocial social=cw.social;
+    unsigned day=cw.day;
+    int minute=cw.minute, ok=1;
+    memset(&cw.social,0,sizeof(cw.social));
+    memset(&cw.bag,0,sizeof(cw.bag));
+    memset(&cw.life,0,sizeof(cw.life));
+    unsigned available=0;
+    for(int b=0;b<20;b++) if(cw_badge_find_rom(b)>=0) available|=1u<<b;
+    unsigned cycle=0;
+    int last=0;
+    const int shops[]={25,26,48,82};
+    for(int d=0;d<30 && ok;d++) {
+        cw.day=day+d;
+        for(int shift=0;shift<3;shift++) {
+            cw.minute=shift*480;
+            int pick=cw_suggest(1+(d%8));
+            if (!pick || ((available&(available-1)) && pick==last)) { ok=0; break; }
+            unsigned bit=1u<<(pick-1);
+            if ((cycle&bit) || !(available&bit)) { ok=0; break; }
+            cycle|=bit;
+            if (cycle==available) cycle=0;
+            last=pick;
+            for(int j=0;j<4;j++) {
+                int n,count=0;
+                const uint8_t *list=cw_stock_list(shops[j],&n);
+                for(int i=0;i<n;i++) count+=cw_local_loan(shops[j],list[i]);
+                if (count!=1) ok=0;
+            }
+        }
+    }
+    for(int j=0;j<4;j++) {
+        int n;
+        int game=cw_stock_list(shops[j],&n)[0];
+        cw.social.owner[game]=shops[j];
+        cw.bag.due[game]=cw_now()+1440;
+        cw_reconcile(0);
+        if (!cw.bag.due[game] || cw.social.owner[game]!=shops[j]) ok=0;
+        cw.bag.due[game]=0;
+    }
+    cw.life=life;
+    cw.social=social;
+    cw.bag=bag;
+    cw.day=day;
+    cw.minute=minute;
+    return ok;
+}
 int curator_qa_objectives(void) {
     CwProgress before=cw.prog;
     int ok=1;

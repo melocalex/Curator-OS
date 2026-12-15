@@ -18,7 +18,7 @@ static const CwPirateOffer cw_pirate_catalog[12] = {
     { 6, "999-in-1 Super Fita",          "999-in-1 Super Cartridge",       "Tem Bomberman repetido 900x!",    "Bomberman repeated 900 times!" },
     { 9, "Chrono 96 (Bateria Nova!)",    "Chrono 96 (Fresh Battery!)",     "Salva certinho, garanto!",        "Saves cleanly, I swear!" },
     {22, "Mortal Kombat 5 Turbo",        "Mortal Kombat 5 Turbo",          "Fita preta pesada, relíquia!",    "Heavy black bootleg shell!" },
-    { 7, "Mario Kart Teresina GP",       "Mario Kart Teresina GP",         "Só R$ 5 no domingo de manhã!",    "Only R$ 5 on Sunday morning!" },
+    { 7, "Mario Kart Teresina GP",       "Mario Kart Teresina GP",         "Preço de domingo de manhã!",    "Sunday morning special!" },
     {13, "Donkey Kong 4 (Sem Label)",    "Donkey Kong 4 (No Label)",       "Rasgou o adesivo mas pega!",      "Torn sticker, boots first try!" },
     { 1, "Streets of Rage 99",           "Streets of Rage 99",             "Pancadaria clássica na feira!",   "Classic Sunday market brawler!" },
     {16, "Zelda Dourada (Paralela)",     "Gold-Painted Zelda (Bootleg)",   "Pintada de spray dourado!",       "Spray-painted gold plastic!" }
@@ -31,7 +31,8 @@ static int cw_pirate_slot_index(int row) {
 }
 
 static int cw_pirate_price(void) {
-    return cw.pirate_haggled ? 3 : 5;
+    /* Beto rewards neighbors who bring back rentals on time. */
+    return (cw.pirate_haggled ? 3 : 5) - (cw.life.reputation[0]>=4);
 }
 
 static void cw_pirate_launch_game(int game) {

@@ -64,14 +64,15 @@ static int cw_visit(const CwSpot *spot) {
                        "Rebobina tomorrow at 8 AM. The rental is on me!"));
     return 1;
 }
+#include "world_stock.h"
 static void cw_reconcile(int legacy) {
     for (int g=0;g<CW_GAMES;g++) if (cw.bag.due[g]) {
         if (legacy) {
             cw.social.paid[g]=cw.pack->rental.price;
             cw.social.owner[g]=cw.pack->rental.owner;
         }
-        if (!cw_stocked(g) || !*cw_string(cw.pack->games[g]) ||
-            cdb3_find_id(cw_string(cw.pack->games[g]))<0 || cw.social.owner[g]!=cw.pack->rental.owner) {
+        if (!cw_store_has(cw.social.owner[g],g) || !*cw_string(cw.pack->games[g]) ||
+            cdb3_find_id(cw_string(cw.pack->games[g]))<0) {
             unsigned refund=cw.bag.credits+cw.social.paid[g];
             cw.bag.credits=refund>255?255:refund;
             cw.bag.due[g]=cw.social.owner[g]=cw.social.paid[g]=0;
