@@ -1,0 +1,71 @@
+{
+  "key": "radio_kaikan",
+  "pt": "Radio Kaikan",
+  "en": "Radio Kaikan",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_super_potato",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "electric_sul",
+      "arrival": [
+        10,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "mesa",
+      "x": 2,
+      "y": 9,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "radio_kaikan_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 2,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_radio_kaikan",
+      "x": 15,
+      "y": 10,
+      "label": "Ren",
+      "nodes": [
+        "radio_kaikan_caso",
+        "radio_kaikan_fim"
+      ]
+    }
+  ]
+}

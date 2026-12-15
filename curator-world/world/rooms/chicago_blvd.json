@@ -1,0 +1,122 @@
+{
+  "key": "chicago_blvd",
+  "pt": "Chicago · Arcade Blvd",
+  "en": "Chicago · Arcade Blvd",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_us_chicago",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        22,
+        2,
+        1
+      ],
+      "to": "chicago_midway",
+      "arrival": [
+        1,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        3,
+        9,
+        2,
+        1
+      ],
+      "to": "chicago_l",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        10,
+        9,
+        2,
+        1
+      ],
+      "to": "deep_dish",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        17,
+        9,
+        2,
+        1
+      ],
+      "to": "mocap",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        24,
+        9,
+        2,
+        1
+      ],
+      "to": "porch_lan",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 4,
+      "y": 16,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "chicago_blvd_pista"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_chicago_blvd",
+      "x": 20,
+      "y": 14,
+      "label": "Jo",
+      "nodes": [
+        "chicago_blvd_caso",
+        "chicago_blvd_fim"
+      ]
+    }
+  ]
+}

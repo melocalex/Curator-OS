@@ -1,0 +1,71 @@
+{
+  "key": "csu_liga",
+  "pt": "Clube da Liga",
+  "en": "League Club",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_csu_clube",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "csu_fundos",
+      "arrival": [
+        3,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "mesa",
+      "x": 12,
+      "y": 10,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "csu_liga_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 17,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_csu_liga",
+      "x": 4,
+      "y": 10,
+      "label": "Rita",
+      "nodes": [
+        "csu_liga_caso",
+        "csu_liga_fim"
+      ]
+    }
+  ]
+}

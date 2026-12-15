@@ -1,0 +1,71 @@
+{
+  "key": "dev_seattle",
+  "pt": "Sala de testes",
+  "en": "Test Room",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_midway_lab",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "seattle_rain",
+      "arrival": [
+        10,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "mesa",
+      "x": 2,
+      "y": 9,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "dev_seattle_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 2,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_dev_seattle",
+      "x": 15,
+      "y": 10,
+      "label": "Ray",
+      "nodes": [
+        "dev_seattle_caso",
+        "dev_seattle_fim"
+      ]
+    }
+  ]
+}

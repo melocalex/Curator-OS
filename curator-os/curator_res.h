@@ -334,9 +334,10 @@ static int res_load_png_fallback(const char *fs_path, uint8_t variant, size_t ma
     return RES_ST_READY;
 }
 
-/* Evict unpinned LRU cover slots until `need_bytes` fits inside RES_COVER_BUDGET */
+/* The active screen may reserve memory for its own assets. */
+static size_t res_cover_budget = RES_COVER_BUDGET;
 static int res_cover_make_room(size_t need_bytes) {
-    while (g_res.mem_cover_bytes + need_bytes > RES_COVER_BUDGET) {
+    while (g_res.mem_cover_bytes + need_bytes > res_cover_budget) {
         int victim = -1;
         uint32_t oldest = 0xFFFFFFFFu;
         for (int i = 0; i < RES_COVER_SLOTS; i++) {

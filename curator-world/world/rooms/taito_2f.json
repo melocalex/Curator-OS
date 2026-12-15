@@ -1,0 +1,71 @@
+{
+  "key": "taito_2f",
+  "pt": "Taito · 2F",
+  "en": "Taito · 2F",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_taito_arcade",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "osaka_den",
+      "arrival": [
+        3,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 2,
+      "y": 8,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "taito_2f_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 2,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_taito_2f",
+      "x": 15,
+      "y": 8,
+      "label": "Saki",
+      "nodes": [
+        "taito_2f_caso",
+        "taito_2f_fim"
+      ]
+    }
+  ]
+}

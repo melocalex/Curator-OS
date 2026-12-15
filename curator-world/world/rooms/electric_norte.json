@@ -1,0 +1,71 @@
+{
+  "key": "electric_norte",
+  "pt": "Electric Town Norte",
+  "en": "Electric Town North",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_eletronica",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "electric_sul",
+      "arrival": [
+        3,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "tv_lia",
+      "x": 12,
+      "y": 8,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "electric_norte_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 17,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_electric_norte",
+      "x": 4,
+      "y": 9,
+      "label": "Eri",
+      "nodes": [
+        "electric_norte_caso",
+        "electric_norte_fim"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "key": "museu_anexo",
+  "pt": "Anexo do Museu",
+  "en": "Museum Annex",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_mercado_hall",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        22,
+        2,
+        1
+      ],
+      "to": "museu_piaui",
+      "arrival": [
+        1,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        3,
+        9,
+        2,
+        1
+      ],
+      "to": "arquivo_piaui",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        10,
+        9,
+        2,
+        1
+      ],
+      "to": "museu_oficina",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        17,
+        9,
+        2,
+        1
+      ],
+      "to": "museu_cinema",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 20,
+      "y": 16,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "museu_anexo_pista"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_museu_anexo",
+      "x": 8,
+      "y": 14,
+      "label": "Luz",
+      "nodes": [
+        "museu_anexo_caso",
+        "museu_anexo_fim"
+      ]
+    }
+  ]
+}

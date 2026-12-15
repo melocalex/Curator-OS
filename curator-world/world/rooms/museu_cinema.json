@@ -1,0 +1,71 @@
+{
+  "key": "museu_cinema",
+  "pt": "Cinema de lençol",
+  "en": "Sheet Cinema",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_museu",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "museu_anexo",
+      "arrival": [
+        17,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "mesa",
+      "x": 12,
+      "y": 10,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "museu_cinema_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 17,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_museu_cinema",
+      "x": 4,
+      "y": 10,
+      "label": "Rui",
+      "nodes": [
+        "museu_cinema_caso",
+        "museu_cinema_fim"
+      ]
+    }
+  ]
+}

@@ -111,15 +111,18 @@ def traverse(session, rooms):
                       "encontro_rios","artesanato","encontro_rios","mirante","beira_rio",
                       "ponte_poty","frei_serafim","centro")
     # Automatically tour new interiors attached to the existing walking circuit.
-    circuit = []
-    visited = set(itinerary) | set(city_itinerary)
-    for key in itinerary:
-        circuit.append(key)
-        room = next(r for r in rooms if r["key"]==key)
-        for door in room["doors"]:
-            if door[4] not in visited:
-                circuit.extend([door[4],key])
-                visited.add(door[4])
+    visited=set(itinerary)|set(city_itinerary)
+    def detours(leg):
+        for key in leg:
+            yield key
+            room=next(r for r in rooms if r["key"]==key)
+            for door in room["doors"]:
+                if door[4] not in visited:
+                    visited.add(door[4])
+                    yield from detours([door[4]])
+                    yield key
+    circuit=list(detours(itinerary))
+    city_itinerary=list(detours(city_itinerary))
     require(visited=={r["key"] for r in rooms},f"Missing rooms in walkthrough: {set(r['key'] for r in rooms)-visited}")
     def walk_leg(leg):
         nonlocal total
@@ -163,8 +166,32 @@ def traverse(session, rooms):
     (OUT/"controls.json").write_text(json.dumps(trace))
     import subprocess
     subprocess.run([str(BUILD/"world-preview"),"--check-input",str(OUT/"controls.json")],check=True)
-    print(len(circuit),"controller transitions,",total,"steps including waits")
+    print(len(circuit)+len(city_itinerary)-1,"controller transitions,",total,"steps including waits")
 
+
+
+def legacy_saves(lib,path):
+    """Exercise every historical byte layout without fallback to a valid backup."""
+    import struct,zlib
+    backup=Path(str(path)+".bak")
+    before=path.read_bytes()
+    previous=backup.read_bytes() if backup.exists() else None
+    try:
+        for version,size in enumerate((528,708,756,788),1):
+            legacy=bytearray(before[:size])
+            struct.pack_into("<I",legacy,24,version)
+            backup.unlink(missing_ok=True)
+            path.write_bytes(legacy+struct.pack("<I",zlib.crc32(legacy)))
+            require(lib.curator_qa_world_restore()==1,("legacy",version))
+            require(lib.curator_qa_world_save()==1,"Migrate")
+            current=path.read_bytes()
+            require(len(current)==844 and struct.unpack_from("<I",current,24)[0]==5,"V5 layout")
+        print("V1 through V4 migrated to V5 without backup")
+    finally:
+        path.write_bytes(before)
+        if previous is None:backup.unlink(missing_ok=True)
+        else:backup.write_bytes(previous)
+        require(lib.curator_qa_world_restore()==1,"Restore original fixture")
 
 
 def mission(session, rooms):
@@ -258,6 +285,7 @@ def mission(session, rooms):
 
     path=BUILD/"world-sd/frogui/curator/world-saturday-cw05.sav"
     require(lib.curator_qa_world_save()==1,"Initial snapshot")
+    legacy_saves(lib,path)
     original=path.read_bytes()
     for stage in range(1,6):
         require(not lib.curator_qa_world_failure(stage) and path.read_bytes()==original,"Write fault")
@@ -457,6 +485,30 @@ def letters(session, rooms):
     print("20 letters, choice and restoration OK")
 
 
+def district_cases(session,rooms):
+    """Use real confirm/back events at the witness and at the evidence."""
+    lib=session.lib
+    def tap(key):
+        for tick in range(5):
+            session.btn_mask=(1<<key) if key>=0 and tick==0 else 0
+            session.step_packet()
+    for i in range(122,170):
+        r=rooms[i]
+        for slot,expected in ((1,0),(0,1),(1,2),(0,3),(0,3)):
+            x,y,w,h=r["spots"][slot][:4]
+            require(lib.curator_qa_world_scene(i,12,x+1 if w>1 else x,y+h),r["key"])
+            tap(-1)
+            tap(8)
+            require(lib.curator_qa_case()==expected,(r["key"],slot,expected,lib.curator_qa_case()))
+            if expected==3:
+                tap(8)
+                require(lib.curator_qa_case()>>8,r["key"]+" POV")
+                tap(0)
+            else:tap(0)
+        require(lib.curator_qa_world_restore()==1 and lib.curator_qa_case()==3,r["key"]+" restore")
+    print("48 cases, evidence order, replay, game POV and restore OK")
+
+
 def native(rooms):
     sys.path.insert(0,str(ROOT.parent))
     from studio import emulator
@@ -493,6 +545,7 @@ def native(rooms):
                 for j,sp in enumerate(r["spots"]):
                     if sp[7] and sp[11]<=hr<sp[12]:
                         require(moved & (1<<j),(key,sp[4],"stalled"))
+        district_cases(session,rooms)
         letters(session,rooms)
         mission(session, rooms)
         traverse(session,rooms)

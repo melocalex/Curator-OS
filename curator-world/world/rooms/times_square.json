@@ -1,0 +1,71 @@
+{
+  "key": "times_square",
+  "pt": "Nova York · Times Square",
+  "en": "New York · Times Square",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_fliperama",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "venice",
+      "arrival": [
+        17,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "mesa",
+      "x": 2,
+      "y": 9,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "times_square_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 2,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_times_square",
+      "x": 15,
+      "y": 10,
+      "label": "Ivy",
+      "nodes": [
+        "times_square_caso",
+        "times_square_fim"
+      ]
+    }
+  ]
+}

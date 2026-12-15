@@ -22,7 +22,7 @@ from composer import compose_all_rooms
 import weather
 import social
 
-CW_ROOMS = 160
+CW_ROOMS = 192
 CW_SPRITES = 256
 CW_PORTRAITS = 16
 CW_CARS = 5
@@ -695,6 +695,9 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
                 action, dest = 13, 0
             elif target == "@metro":
                 action, dest = 14, 0
+            elif target.startswith("@badge"):
+                action,dest=19,int(target[6:])
+                require(0<=dest<20,nk)
             elif target == "@mk":
                 action, dest = 15, 0
             elif target == "@chronicle":

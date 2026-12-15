@@ -1,0 +1,71 @@
+{
+  "key": "garage_valley",
+  "pt": "Garagem do Vale",
+  "en": "Valley Garage",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_oficina",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "la_oeste",
+      "arrival": [
+        24,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "mesa",
+      "x": 12,
+      "y": 10,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "garage_valley_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 17,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_garage_valley",
+      "x": 4,
+      "y": 10,
+      "label": "Sam",
+      "nodes": [
+        "garage_valley_caso",
+        "garage_valley_fim"
+      ]
+    }
+  ]
+}

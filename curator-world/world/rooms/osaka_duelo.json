@@ -1,0 +1,71 @@
+{
+  "key": "osaka_duelo",
+  "pt": "Beco dos duelos",
+  "en": "Duel Alley",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_taito_arcade",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "osaka_den",
+      "arrival": [
+        17,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "mesa",
+      "x": 2,
+      "y": 9,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "osaka_duelo_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 2,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_osaka_duelo",
+      "x": 15,
+      "y": 10,
+      "label": "Mai",
+      "nodes": [
+        "osaka_duelo_caso",
+        "osaka_duelo_fim"
+      ]
+    }
+  ]
+}

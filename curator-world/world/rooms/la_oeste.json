@@ -1,0 +1,122 @@
+{
+  "key": "la_oeste",
+  "pt": "Los Angeles · Entrada Oeste",
+  "en": "Los Angeles · West Gate",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_us_la_e3",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        22,
+        2,
+        1
+      ],
+      "to": "la_e3_hall",
+      "arrival": [
+        1,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        3,
+        9,
+        2,
+        1
+      ],
+      "to": "west_hall",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        10,
+        9,
+        2,
+        1
+      ],
+      "to": "south_hall",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        17,
+        9,
+        2,
+        1
+      ],
+      "to": "la_press",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        24,
+        9,
+        2,
+        1
+      ],
+      "to": "garage_valley",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 20,
+      "y": 16,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "la_oeste_pista"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_la_oeste",
+      "x": 8,
+      "y": 14,
+      "label": "Mo",
+      "nodes": [
+        "la_oeste_caso",
+        "la_oeste_fim"
+      ]
+    }
+  ]
+}

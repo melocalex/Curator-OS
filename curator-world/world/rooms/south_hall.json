@@ -1,0 +1,71 @@
+{
+  "key": "south_hall",
+  "pt": "E3 · South Hall",
+  "en": "E3 · South Hall",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_e3_floor",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "la_oeste",
+      "arrival": [
+        10,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 12,
+      "y": 9,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "south_hall_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 17,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_south_hall",
+      "x": 4,
+      "y": 8,
+      "label": "Lee",
+      "nodes": [
+        "south_hall_caso",
+        "south_hall_fim"
+      ]
+    }
+  ]
+}

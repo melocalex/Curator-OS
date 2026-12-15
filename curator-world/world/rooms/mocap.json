@@ -1,0 +1,71 @@
+{
+  "key": "mocap",
+  "pt": "Estúdio de captura",
+  "en": "Capture Studio",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_midway_lab",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "chicago_blvd",
+      "arrival": [
+        17,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "mesa",
+      "x": 12,
+      "y": 10,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "mocap_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 17,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_mocap",
+      "x": 4,
+      "y": 10,
+      "label": "Cal",
+      "nodes": [
+        "mocap_caso",
+        "mocap_fim"
+      ]
+    }
+  ]
+}

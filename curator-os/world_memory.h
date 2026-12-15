@@ -9,6 +9,7 @@ typedef struct {
     CwSocial social;
     CwProgress prog;
     CwHistory hist;
+    CwDistricts districts;
     uint32_t checksum;
 } CwSave;
 
@@ -34,10 +35,11 @@ static int cw_read_save(const char *name, CwSave *s, uint32_t *stamp) {
     int end = fgetc(f)==EOF && !ferror(f);
     fclose(f);
     *stamp=cw_stamp(s,len);
+    const size_t v4=offsetof(CwSave,districts)+4;
     const size_t v3=offsetof(CwSave,hist)+4;
     const size_t v2=offsetof(CwSave,prog)+4;
     const size_t v1=offsetof(CwSave,social)+4;
-    if (!end || (len!=24 && len!=v1 && len!=v2 && len!=v3 && len!=sizeof(*s))) return 0;
+    if (!end || (len!=24 && len!=v1 && len!=v2 && len!=v3 && len!=v4 && len!=sizeof(*s))) return 0;
     if (s->edition!=cw.edition || s->crc!=c3_crc32((uint8_t*)s,12) ||
         s->clock_crc!=c3_crc32((uint8_t*)&s->clock,4) || (s->clock&65535)>=1440 ||
         (s->clock>>17) >= (1u<<cw.pack->flag_count)) return 0;
@@ -63,7 +65,14 @@ static int cw_read_save(const char *name, CwSave *s, uint32_t *stamp) {
         memset(&s->hist,0,sizeof(s->hist));
         return s->version==3 && s->social.count<=CW_OFFERS && crc==c3_crc32((uint8_t*)s,len-4);
     }
-    return s->version==4 && s->social.count<=CW_OFFERS &&
+    if (len==v4) {
+        uint32_t crc;
+        memcpy(&crc,(uint8_t*)s+len-4,4);
+        memset(&s->districts,0,sizeof(s->districts));
+        return s->version==4 && s->social.count<=CW_OFFERS && crc==c3_crc32((uint8_t*)s,len-4);
+    }
+    for (int i=0;i<CW_CASES;i++) if (s->districts.stage[i]>3) return 0;
+    return s->version==5 && s->social.count<=CW_OFFERS &&
            s->checksum==c3_crc32((uint8_t*)s,sizeof(*s)-4);
 }
 
@@ -80,7 +89,8 @@ static int cw_save(void) {
     s.crc=c3_crc32((uint8_t*)&s,12);
     s.clock=cw.minute | (cw.mute<<16) | (cw.flags<<17);
     s.clock_crc=c3_crc32((uint8_t*)&s.clock,4);
-    s.version=4;
+    s.version=5;
+    s.districts=cw.districts;
     s.social=cw.social;
     s.prog=cw.prog;
     s.hist=cw.hist;
@@ -110,6 +120,7 @@ static void cw_restore(void) {
     memset(&cw.social,0,sizeof(cw.social));
     memset(&cw.bag,0,sizeof(cw.bag));
     memset(&cw.prog,0,sizeof(cw.prog));
+    memset(&cw.districts,0,sizeof(cw.districts));
     memset(&cw.hist,0,sizeof(cw.hist));
     cw.bag.credits=cw.pack->rental.credits;
     CwSave s;
@@ -124,6 +135,7 @@ static void cw_restore(void) {
         cw.social=s.social;
         cw.prog=s.prog;
         cw.hist=s.hist;
+        cw.districts=s.districts;
         cw_reconcile(s.version==1);
     }
     memcpy(cw.memory,s.memory,sizeof(cw.memory));

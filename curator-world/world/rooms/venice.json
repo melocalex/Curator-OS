@@ -1,0 +1,122 @@
+{
+  "key": "venice",
+  "pt": "Venice · Calçadão",
+  "en": "Venice Boardwalk",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_us_california",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        22,
+        2,
+        1
+      ],
+      "to": "california_pier",
+      "arrival": [
+        22,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        3,
+        9,
+        2,
+        1
+      ],
+      "to": "santa_monica",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        10,
+        9,
+        2,
+        1
+      ],
+      "to": "mall_games",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        17,
+        9,
+        2,
+        1
+      ],
+      "to": "times_square",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        24,
+        9,
+        2,
+        1
+      ],
+      "to": "ny_flagship",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 20,
+      "y": 16,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "venice_pista"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_venice",
+      "x": 8,
+      "y": 14,
+      "label": "Kit",
+      "nodes": [
+        "venice_caso",
+        "venice_fim"
+      ]
+    }
+  ]
+}

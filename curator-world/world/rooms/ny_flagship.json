@@ -1,0 +1,71 @@
+{
+  "key": "ny_flagship",
+  "pt": "Nova York · Loja central",
+  "en": "New York · Flagship",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_e3_floor",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "venice",
+      "arrival": [
+        24,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 12,
+      "y": 9,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "ny_flagship_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 17,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_ny_flagship",
+      "x": 4,
+      "y": 8,
+      "label": "Ben",
+      "nodes": [
+        "ny_flagship_caso",
+        "ny_flagship_fim"
+      ]
+    }
+  ]
+}

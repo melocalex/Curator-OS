@@ -1,0 +1,71 @@
+{
+  "key": "mall_games",
+  "pt": "Loja do shopping",
+  "en": "Mall Game Shop",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_loja",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "venice",
+      "arrival": [
+        10,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "tv_lia",
+      "x": 12,
+      "y": 8,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "mall_games_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 17,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_mall_games",
+      "x": 4,
+      "y": 9,
+      "label": "Eli",
+      "nodes": [
+        "mall_games_caso",
+        "mall_games_fim"
+      ]
+    }
+  ]
+}

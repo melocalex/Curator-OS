@@ -5029,6 +5029,10 @@ int curator_qa_world_grid(uint8_t *grid) {
             grid[y * cw_map()->cols + x] = cw_floor(cw.pos.room,x,y);
     return (cw.pos.room << 16) | (cw.pos.y << 8) | cw.pos.x;
 }
+int curator_qa_case(void) {
+    int slot=cw.pos.room-CW_CASE_FIRST;
+    return slot>=0 && slot<CW_CASES ? cw.districts.stage[slot] | (cw.game_pov<<8) : -1;
+}
 int curator_qa_letters(void) { return cw.hist.letters; }
 int curator_qa_letter_pick(int spot) {
     if (spot<0 || spot>=CW_SPOTS || !cw_map()->spots[spot].w) return -1;
@@ -5199,7 +5203,9 @@ int curator_qa_mem_report(char *out, int out_sz) {
                        + sizeof(rec_history) + sizeof(rec_previous);
     size_t state_b = sizeof(cw) + sizeof(cw_fields) + discovery_b + sizeof(g_res) + sizeof(g_cdb3) + sizeof(g_home_rows) + sizeof(g_series_list) + sizeof(g_hits) + sizeof(g_jplay_list) + model_b + synth_b + v6_b + disc_b;
     size_t own_tot = idx_b + dos_b + cov_b + hero_b + lb_b + fb_b + state_b
-                   + (cw.pack ? sizeof(CwPack) + CW_BG_CAP : 0);
+                   + (cw.pack ? sizeof(CwPack) + CW_BG_CAP : 0)
+                   + (cw.spr_cache ? CW_RES_SPRITES * sizeof(CwSprite4) : 0)
+                   + (cw.port_cache ? sizeof(CwPortrait) : 0);
     uint64_t avg_us = g_ft_frames ? (g_ft_sum_us / g_ft_frames) : 0;
 
     return snprintf(out, (size_t)out_sz,

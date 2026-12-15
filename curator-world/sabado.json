@@ -3724,6 +3724,1158 @@
           "@chronicle"
         ]
       ]
+    },
+    "electric_sul_caso": {
+      "who": "Haru",
+      "pt": "Quem montou o controle azul? Procura no balcão.",
+      "en": "Who built the blue pad? Look on the counter.",
+      "options": []
+    },
+    "electric_sul_pista": {
+      "who": "Pista / Clue",
+      "pt": "Sob a etiqueta da loja há uma assinatura em solda. Bia. Volte a falar com Haru.",
+      "en": "Under the shop label is a signature in solder. Bia. Talk to Haru again.",
+      "options": []
+    },
+    "electric_sul_fim": {
+      "who": "Haru",
+      "pt": "Sob a etiqueta da loja há uma assinatura em solda. Bia.",
+      "en": "Under the shop label is a signature in solder. Bia.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge2"
+        ]
+      ]
+    },
+    "electric_norte_caso": {
+      "who": "Eri",
+      "pt": "O placar foi impresso duas vezes? Confere a TV.",
+      "en": "Was the score printed twice? Check the TV.",
+      "options": []
+    },
+    "electric_norte_pista": {
+      "who": "Pista / Clue",
+      "pt": "As duas folhas têm a mesma mancha de café. Uma é cópia. Volte a falar com Eri.",
+      "en": "The coffee stain matches. One sheet is a copy. Talk to Eri again.",
+      "options": []
+    },
+    "electric_norte_fim": {
+      "who": "Eri",
+      "pt": "As duas folhas têm a mesma mancha de café. Uma é cópia.",
+      "en": "The coffee stain matches. One sheet is a copy.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge2"
+        ]
+      ]
+    },
+    "radio_kaikan_caso": {
+      "who": "Ren",
+      "pt": "De onde veio o chiado da fita? Olha na mesa.",
+      "en": "Where did the hiss come from? Check the table.",
+      "options": []
+    },
+    "radio_kaikan_pista": {
+      "who": "Pista / Clue",
+      "pt": "Um rádio de pilha captou o fim do jogo durante o apagão. Volte a falar com Ren.",
+      "en": "A pocket radio caught the end of the match during the blackout. Talk to Ren again.",
+      "options": []
+    },
+    "radio_kaikan_fim": {
+      "who": "Ren",
+      "pt": "Um rádio de pilha captou o fim do jogo durante o apagão.",
+      "en": "A pocket radio caught the end of the match during the blackout.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge9"
+        ]
+      ]
+    },
+    "pecas_akiba_caso": {
+      "who": "Jun",
+      "pt": "Qual botão falhava quando esquentava? Procura no balcão.",
+      "en": "Which button failed when warm? Look on the counter.",
+      "options": []
+    },
+    "pecas_akiba_pista": {
+      "who": "Pista / Clue",
+      "pt": "O contato de saída está gasto. Por isso ninguém conseguia pausar. Volte a falar com Jun.",
+      "en": "The Start contact is worn. That explains why nobody could pause. Talk to Jun again.",
+      "options": []
+    },
+    "pecas_akiba_fim": {
+      "who": "Jun",
+      "pt": "O contato de saída está gasto. Por isso ninguém conseguia pausar.",
+      "en": "The Start contact is worn. That explains why nobody could pause.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge5"
+        ]
+      ]
+    },
+    "potato_2f_caso": {
+      "who": "Nao",
+      "pt": "Por que a caixa está tão pesada? Confere a TV.",
+      "en": "Why is the box so heavy? Check the TV.",
+      "options": []
+    },
+    "potato_2f_pista": {
+      "who": "Pista / Clue",
+      "pt": "Há quatro pilhas e uma carta dobrada no lugar do manual. Volte a falar com Nao.",
+      "en": "Four batteries and a folded letter sit where the manual should be. Talk to Nao again.",
+      "options": []
+    },
+    "potato_2f_fim": {
+      "who": "Nao",
+      "pt": "Há quatro pilhas e uma carta dobrada no lugar do manual.",
+      "en": "Four batteries and a folded letter sit where the manual should be.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge0"
+        ]
+      ]
+    },
+    "osaka_den_caso": {
+      "who": "Kota",
+      "pt": "O que significam as três letras no topo do placar? Procura no balcão.",
+      "en": "What are those initials on the high score board? Look on the counter.",
+      "options": []
+    },
+    "osaka_den_pista": {
+      "who": "Pista / Clue",
+      "pt": "BIA foi gravado na madeira. Nem desligando a máquina o nome some. Volte a falar com Kota.",
+      "en": "BIA is carved in the wood. Even a power cut cannot erase it. Talk to Kota again.",
+      "options": []
+    },
+    "osaka_den_fim": {
+      "who": "Kota",
+      "pt": "BIA foi gravado na madeira. Nem desligando a máquina o nome some.",
+      "en": "BIA is carved in the wood. Even a power cut cannot erase it.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge3"
+        ]
+      ]
+    },
+    "taito_2f_caso": {
+      "who": "Saki",
+      "pt": "Por que a fila parou se o jogo continua? Procura no balcão.",
+      "en": "Why has the queue stopped while the game runs? Look on the counter.",
+      "options": []
+    },
+    "taito_2f_pista": {
+      "who": "Pista / Clue",
+      "pt": "A ficha na borda guarda o lugar de quem saiu para buscar troco. Volte a falar com Saki.",
+      "en": "A coin on the edge saves a place for someone getting change. Talk to Saki again.",
+      "options": []
+    },
+    "taito_2f_fim": {
+      "who": "Saki",
+      "pt": "A ficha na borda guarda o lugar de quem saiu para buscar troco.",
+      "en": "A coin on the edge saves a place for someone getting change.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge5"
+        ]
+      ]
+    },
+    "hi_tech_caso": {
+      "who": "Kei",
+      "pt": "Qual dos dois monitores atrasava? Confere a TV.",
+      "en": "Which monitor lagged behind? Check the TV.",
+      "options": []
+    },
+    "hi_tech_pista": {
+      "who": "Pista / Clue",
+      "pt": "O reflexo na janela mostra os dois pulos juntos. Era a gravação. Volte a falar com Kei.",
+      "en": "Both jumps line up in the window reflection. It was the recording. Talk to Kei again.",
+      "options": []
+    },
+    "hi_tech_fim": {
+      "who": "Kei",
+      "pt": "O reflexo na janela mostra os dois pulos juntos. Era a gravação.",
+      "en": "Both jumps line up in the window reflection. It was the recording.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge2"
+        ]
+      ]
+    },
+    "osaka_duelo_caso": {
+      "who": "Mai",
+      "pt": "Quem pagou pela revanche? Olha na mesa.",
+      "en": "Who paid for the rematch? Check the table.",
+      "options": []
+    },
+    "osaka_duelo_pista": {
+      "who": "Pista / Clue",
+      "pt": "O livro do caixa registra duas fichas por conta da casa. Volte a falar com Mai.",
+      "en": "The ledger shows two tokens on the house. Talk to Mai again.",
+      "options": []
+    },
+    "osaka_duelo_fim": {
+      "who": "Mai",
+      "pt": "O livro do caixa registra duas fichas por conta da casa.",
+      "en": "The ledger shows two tokens on the house.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge3"
+        ]
+      ]
+    },
+    "cafe_retro_caso": {
+      "who": "Riku",
+      "pt": "Onde esconderam o código da fase? Procura no balcão.",
+      "en": "Where did they hide the level code? Look on the counter.",
+      "options": []
+    },
+    "cafe_retro_pista": {
+      "who": "Pista / Clue",
+      "pt": "As letras sublinhadas no cardápio formam a senha de Rui. Volte a falar com Riku.",
+      "en": "Underlined letters on the menu spell Rui’s password. Talk to Riku again.",
+      "options": []
+    },
+    "cafe_retro_fim": {
+      "who": "Riku",
+      "pt": "As letras sublinhadas no cardápio formam a senha de Rui.",
+      "en": "Underlined letters on the menu spell Rui’s password.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge8"
+        ]
+      ]
+    },
+    "kyoto_cartas_caso": {
+      "who": "Yui",
+      "pt": "Para quem era o maço com uma carta a menos? Procura no balcão.",
+      "en": "Who was the short deck for? Look on the counter.",
+      "options": []
+    },
+    "kyoto_cartas_pista": {
+      "who": "Pista / Clue",
+      "pt": "A carta ausente virou marcador no diário da Emi. Volte a falar com Yui.",
+      "en": "The missing card became a bookmark in Emi’s diary. Talk to Yui again.",
+      "options": []
+    },
+    "kyoto_cartas_fim": {
+      "who": "Yui",
+      "pt": "A carta ausente virou marcador no diário da Emi.",
+      "en": "The missing card became a bookmark in Emi’s diary.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge1"
+        ]
+      ]
+    },
+    "hanafuda_caso": {
+      "who": "Sora",
+      "pt": "Como saber qual impressão saiu antes? Olha na mesa.",
+      "en": "Which print came first? Check the table.",
+      "options": []
+    },
+    "hanafuda_pista": {
+      "who": "Pista / Clue",
+      "pt": "Na matriz antiga a lua ainda tem um risco de lápis. Volte a falar com Sora.",
+      "en": "The old plate still has a pencil line across the moon. Talk to Sora again.",
+      "options": []
+    },
+    "hanafuda_fim": {
+      "who": "Sora",
+      "pt": "Na matriz antiga a lua ainda tem um risco de lápis.",
+      "en": "The old plate still has a pencil line across the moon.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge6"
+        ]
+      ]
+    },
+    "bambu_caso": {
+      "who": "Miki",
+      "pt": "Por que dobraram o mapa pelo meio? Procura no balcão.",
+      "en": "Why fold the map in half? Look on the counter.",
+      "options": []
+    },
+    "bambu_pista": {
+      "who": "Pista / Clue",
+      "pt": "Sobrepostas, as duas trilhas levam ao mesmo portão. Volte a falar com Miki.",
+      "en": "Lay one trail over the other and both reach the same gate. Talk to Miki again.",
+      "options": []
+    },
+    "bambu_fim": {
+      "who": "Miki",
+      "pt": "Sobrepostas, as duas trilhas levam ao mesmo portão.",
+      "en": "Lay one trail over the other and both reach the same gate.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge11"
+        ]
+      ]
+    },
+    "cha_kyoto_caso": {
+      "who": "Hina",
+      "pt": "A carta molhou antes de ser enviada? Confere a TV.",
+      "en": "Was the letter wet before mailing? Check the TV.",
+      "options": []
+    },
+    "cha_kyoto_pista": {
+      "who": "Pista / Clue",
+      "pt": "A marca da xícara passa por cima do selo já carimbado. Volte a falar com Hina.",
+      "en": "The cup ring crosses the postmark. Talk to Hina again.",
+      "options": []
+    },
+    "cha_kyoto_fim": {
+      "who": "Hina",
+      "pt": "A marca da xícara passa por cima do selo já carimbado.",
+      "en": "The cup ring crosses the postmark.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge6"
+        ]
+      ]
+    },
+    "kyoto_trem_caso": {
+      "who": "Aki",
+      "pt": "Qual trem levou a encomenda? Olha na mesa.",
+      "en": "Which train carried the parcel? Check the table.",
+      "options": []
+    },
+    "kyoto_trem_pista": {
+      "who": "Pista / Clue",
+      "pt": "O bilhete das seis tem o número do armário de bagagem. Volte a falar com Aki.",
+      "en": "The six o’clock ticket bears a luggage locker number. Talk to Aki again.",
+      "options": []
+    },
+    "kyoto_trem_fim": {
+      "who": "Aki",
+      "pt": "O bilhete das seis tem o número do armário de bagagem.",
+      "en": "The six o’clock ticket bears a luggage locker number.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge1"
+        ]
+      ]
+    },
+    "center_gai_caso": {
+      "who": "Hiro",
+      "pt": "Onde foi tirada a foto da capa? Procura no balcão.",
+      "en": "Where was the cover shot taken? Look on the counter.",
+      "options": []
+    },
+    "center_gai_pista": {
+      "who": "Pista / Clue",
+      "pt": "O letreiro invertido denuncia o espelho de uma loja de discos. Volte a falar com Hiro.",
+      "en": "The reversed sign gives away a record store mirror. Talk to Hiro again.",
+      "options": []
+    },
+    "center_gai_fim": {
+      "who": "Hiro",
+      "pt": "O letreiro invertido denuncia o espelho de uma loja de discos.",
+      "en": "The reversed sign gives away a record store mirror.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge8"
+        ]
+      ]
+    },
+    "harajuku_caso": {
+      "who": "Rin",
+      "pt": "Quem fez a munhequeira de Bia? Confere a TV.",
+      "en": "Who made Bia’s wristband? Check the TV.",
+      "options": []
+    },
+    "harajuku_pista": {
+      "who": "Pista / Clue",
+      "pt": "O ponto de cruz é o mesmo da toalha de Vó Lia. Volte a falar com Rin.",
+      "en": "The cross stitch matches Grandma Lia’s tablecloth. Talk to Rin again.",
+      "options": []
+    },
+    "harajuku_fim": {
+      "who": "Rin",
+      "pt": "O ponto de cruz é o mesmo da toalha de Vó Lia.",
+      "en": "The cross stitch matches Grandma Lia’s tablecloth.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge9"
+        ]
+      ]
+    },
+    "tokyo_mix_caso": {
+      "who": "Nori",
+      "pt": "Quem fala baixinho no canal esquerdo? Olha na mesa.",
+      "en": "Who whispers on the left channel? Check the table.",
+      "options": []
+    },
+    "tokyo_mix_pista": {
+      "who": "Pista / Clue",
+      "pt": "A voz de Emi soletra Teresina para o operador. Volte a falar com Nori.",
+      "en": "Emi spells Teresina for the sound engineer. Talk to Nori again.",
+      "options": []
+    },
+    "tokyo_mix_fim": {
+      "who": "Nori",
+      "pt": "A voz de Emi soletra Teresina para o operador.",
+      "en": "Emi spells Teresina for the sound engineer.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge9"
+        ]
+      ]
+    },
+    "tokyo_press_caso": {
+      "who": "Mio",
+      "pt": "O editor apagou a segunda assinatura? Procura no balcão.",
+      "en": "Did the editor erase the second signature? Look on the counter.",
+      "options": []
+    },
+    "tokyo_press_pista": {
+      "who": "Pista / Clue",
+      "pt": "A margem da guilhotina cortou metade da legenda. Volte a falar com Mio.",
+      "en": "The paper cutter sliced through half the caption. Talk to Mio again.",
+      "options": []
+    },
+    "tokyo_press_fim": {
+      "who": "Mio",
+      "pt": "A margem da guilhotina cortou metade da legenda.",
+      "en": "The paper cutter sliced through half the caption.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge7"
+        ]
+      ]
+    },
+    "tokyo_lock_caso": {
+      "who": "Tomo",
+      "pt": "Qual chave abre o armário de Emi? Confere a TV.",
+      "en": "Which key opens Emi’s locker? Check the TV.",
+      "options": []
+    },
+    "tokyo_lock_pista": {
+      "who": "Pista / Clue",
+      "pt": "A chave pequena tem um grão de arroz preso à fita adesiva. Volte a falar com Tomo.",
+      "en": "The little key has a grain of rice stuck to its tape. Talk to Tomo again.",
+      "options": []
+    },
+    "tokyo_lock_fim": {
+      "who": "Tomo",
+      "pt": "A chave pequena tem um grão de arroz preso à fita adesiva.",
+      "en": "The little key has a grain of rice stuck to its tape.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge16"
+        ]
+      ]
+    },
+    "chicago_blvd_caso": {
+      "who": "Jo",
+      "pt": "Por que o rival jogou de costas? Procura no balcão.",
+      "en": "Why did the rival face away? Look on the counter.",
+      "options": []
+    },
+    "chicago_blvd_pista": {
+      "who": "Pista / Clue",
+      "pt": "O vidro da lanchonete refletia a tela do segundo jogador. Volte a falar com Jo.",
+      "en": "The diner window reflected player two’s screen. Talk to Jo again.",
+      "options": []
+    },
+    "chicago_blvd_fim": {
+      "who": "Jo",
+      "pt": "O vidro da lanchonete refletia a tela do segundo jogador.",
+      "en": "The diner window reflected player two’s screen.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge3"
+        ]
+      ]
+    },
+    "chicago_l_caso": {
+      "who": "Lou",
+      "pt": "O barulho de trem prova o horário? Procura no balcão.",
+      "en": "Can train noise prove the time? Look on the counter.",
+      "options": []
+    },
+    "chicago_l_pista": {
+      "who": "Pista / Clue",
+      "pt": "O aviso de última viagem só aparece na cópia de Rui. Volte a falar com Lou.",
+      "en": "Only Rui’s copy includes the last train announcement. Talk to Lou again.",
+      "options": []
+    },
+    "chicago_l_fim": {
+      "who": "Lou",
+      "pt": "O aviso de última viagem só aparece na cópia de Rui.",
+      "en": "Only Rui’s copy includes the last train announcement.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge4"
+        ]
+      ]
+    },
+    "deep_dish_caso": {
+      "who": "Dee",
+      "pt": "Quantos ficaram para a partida extra? Confere a TV.",
+      "en": "How many stayed for the extra match? Check the TV.",
+      "options": []
+    },
+    "deep_dish_pista": {
+      "who": "Pista / Clue",
+      "pt": "Oito nomes dividiram uma pizza. O fiscal já tinha ido embora. Volte a falar com Dee.",
+      "en": "Eight names split one pizza. The referee was already gone. Talk to Dee again.",
+      "options": []
+    },
+    "deep_dish_fim": {
+      "who": "Dee",
+      "pt": "Oito nomes dividiram uma pizza. O fiscal já tinha ido embora.",
+      "en": "Eight names split one pizza. The referee was already gone.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge14"
+        ]
+      ]
+    },
+    "mocap_caso": {
+      "who": "Cal",
+      "pt": "De quem é a sombra ao lado da câmera? Olha na mesa.",
+      "en": "Whose shadow is beside the camera? Check the table.",
+      "options": []
+    },
+    "mocap_pista": {
+      "who": "Pista / Clue",
+      "pt": "Uma claquete identifica a assistente que trocou a bateria. Volte a falar com Cal.",
+      "en": "A slate names the assistant who changed the battery. Talk to Cal again.",
+      "options": []
+    },
+    "mocap_fim": {
+      "who": "Cal",
+      "pt": "Uma claquete identifica a assistente que trocou a bateria.",
+      "en": "A slate names the assistant who changed the battery.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge3"
+        ]
+      ]
+    },
+    "porch_lan_caso": {
+      "who": "Val",
+      "pt": "Por que um jogador não aparecia na rede? Procura no balcão.",
+      "en": "Why was one player missing from the network? Look on the counter.",
+      "options": []
+    },
+    "porch_lan_pista": {
+      "who": "Pista / Clue",
+      "pt": "Dois computadores usavam o mesmo apelido de torneio. Volte a falar com Val.",
+      "en": "Two machines used the same tournament handle. Talk to Val again.",
+      "options": []
+    },
+    "porch_lan_fim": {
+      "who": "Val",
+      "pt": "Dois computadores usavam o mesmo apelido de torneio.",
+      "en": "Two machines used the same tournament handle.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge4"
+        ]
+      ]
+    },
+    "la_oeste_caso": {
+      "who": "Mo",
+      "pt": "Qual crachá passou duas vezes? Procura no balcão.",
+      "en": "Which pass was scanned twice? Look on the counter.",
+      "options": []
+    },
+    "la_oeste_pista": {
+      "who": "Pista / Clue",
+      "pt": "Rui voltou para ajudar o rapaz que carregava o monitor. Volte a falar com Mo.",
+      "en": "Rui went back to help the boy carrying the monitor. Talk to Mo again.",
+      "options": []
+    },
+    "la_oeste_fim": {
+      "who": "Mo",
+      "pt": "Rui voltou para ajudar o rapaz que carregava o monitor.",
+      "en": "Rui went back to help the boy carrying the monitor.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge12"
+        ]
+      ]
+    },
+    "west_hall_caso": {
+      "who": "Ana",
+      "pt": "A demonstração era ao vivo? Olha na mesa.",
+      "en": "Was it a live demo? Check the table.",
+      "options": []
+    },
+    "west_hall_pista": {
+      "who": "Pista / Clue",
+      "pt": "A mesma mosca cruza a imagem a cada trinta segundos. Volte a falar com Ana.",
+      "en": "The same fly crosses the picture every thirty seconds. Talk to Ana again.",
+      "options": []
+    },
+    "west_hall_fim": {
+      "who": "Ana",
+      "pt": "A mesma mosca cruza a imagem a cada trinta segundos.",
+      "en": "The same fly crosses the picture every thirty seconds.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge12"
+        ]
+      ]
+    },
+    "south_hall_caso": {
+      "who": "Lee",
+      "pt": "Qual versão foi mostrada ao público? Procura no balcão.",
+      "en": "Which version did visitors see? Look on the counter.",
+      "options": []
+    },
+    "south_hall_pista": {
+      "who": "Pista / Clue",
+      "pt": "O adesivo de teste cobre a data da versão anterior. Volte a falar com Lee.",
+      "en": "The test sticker covers the previous build date. Talk to Lee again.",
+      "options": []
+    },
+    "south_hall_fim": {
+      "who": "Lee",
+      "pt": "O adesivo de teste cobre a data da versão anterior.",
+      "en": "The test sticker covers the previous build date.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge13"
+        ]
+      ]
+    },
+    "la_press_caso": {
+      "who": "Pat",
+      "pt": "Por que a notícia chegou um dia antes? Confere a TV.",
+      "en": "Why did the story arrive a day early? Check the TV.",
+      "options": []
+    },
+    "la_press_pista": {
+      "who": "Pista / Clue",
+      "pt": "A cópia do fax ainda usa a hora de Tóquio. Volte a falar com Pat.",
+      "en": "The fax copy still uses Tokyo time. Talk to Pat again.",
+      "options": []
+    },
+    "la_press_fim": {
+      "who": "Pat",
+      "pt": "A cópia do fax ainda usa a hora de Tóquio.",
+      "en": "The fax copy still uses Tokyo time.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge13"
+        ]
+      ]
+    },
+    "garage_valley_caso": {
+      "who": "Sam",
+      "pt": "Como salvar sem um cartão de memória? Olha na mesa.",
+      "en": "How could they save without a memory card? Check the table.",
+      "options": []
+    },
+    "garage_valley_pista": {
+      "who": "Pista / Clue",
+      "pt": "Uma pilha de envelopes traz senhas de fase anotadas à mão. Volte a falar com Sam.",
+      "en": "A stack of envelopes holds handwritten level passwords. Talk to Sam again.",
+      "options": []
+    },
+    "garage_valley_fim": {
+      "who": "Sam",
+      "pt": "Uma pilha de envelopes traz senhas de fase anotadas à mão.",
+      "en": "A stack of envelopes holds handwritten level passwords.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge17"
+        ]
+      ]
+    },
+    "seattle_rain_caso": {
+      "who": "Noa",
+      "pt": "Qual pacote sobreviveu à chuva? Procura no balcão.",
+      "en": "Which package survived the rain? Look on the counter.",
+      "options": []
+    },
+    "seattle_rain_pista": {
+      "who": "Pista / Clue",
+      "pt": "A folha embrulhada no plástico do jornal ainda está seca. Volte a falar com Noa.",
+      "en": "The sheet wrapped in the newspaper bag is dry. Talk to Noa again.",
+      "options": []
+    },
+    "seattle_rain_fim": {
+      "who": "Noa",
+      "pt": "A folha embrulhada no plástico do jornal ainda está seca.",
+      "en": "The sheet wrapped in the newspaper bag is dry.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge11"
+        ]
+      ]
+    },
+    "cafe_seattle_caso": {
+      "who": "Kim",
+      "pt": "Quem virou a noite no estúdio? Confere a TV.",
+      "en": "Who worked through the night? Check the TV.",
+      "options": []
+    },
+    "cafe_seattle_pista": {
+      "who": "Pista / Clue",
+      "pt": "A última comanda tem um café e duas canecas de água. Volte a falar com Kim.",
+      "en": "The last order lists one coffee and two mugs of water. Talk to Kim again.",
+      "options": []
+    },
+    "cafe_seattle_fim": {
+      "who": "Kim",
+      "pt": "A última comanda tem um café e duas canecas de água.",
+      "en": "The last order lists one coffee and two mugs of water.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge17"
+        ]
+      ]
+    },
+    "dev_seattle_caso": {
+      "who": "Ray",
+      "pt": "Por que o erro só aparece na segunda partida? Olha na mesa.",
+      "en": "Why does the bug only appear on replay? Check the table.",
+      "options": []
+    },
+    "dev_seattle_pista": {
+      "who": "Pista / Clue",
+      "pt": "O teste começa com o placar antigo na memória. Volte a falar com Ray.",
+      "en": "The test starts with the old score still in memory. Talk to Ray again.",
+      "options": []
+    },
+    "dev_seattle_fim": {
+      "who": "Ray",
+      "pt": "O teste começa com o placar antigo na memória.",
+      "en": "The test starts with the old score still in memory.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge17"
+        ]
+      ]
+    },
+    "retro_seattle_caso": {
+      "who": "Ali",
+      "pt": "Qual peça falta no mostruário? Procura no balcão.",
+      "en": "What is missing from the display? Look on the counter.",
+      "options": []
+    },
+    "retro_seattle_pista": {
+      "who": "Pista / Clue",
+      "pt": "A etiqueta reserva um espaço para o controle consertado por Bia. Volte a falar com Ali.",
+      "en": "The label reserves a place for Bia’s repaired controller. Talk to Ali again.",
+      "options": []
+    },
+    "retro_seattle_fim": {
+      "who": "Ali",
+      "pt": "A etiqueta reserva um espaço para o controle consertado por Bia.",
+      "en": "The label reserves a place for Bia’s repaired controller.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge11"
+        ]
+      ]
+    },
+    "night_build_caso": {
+      "who": "Sky",
+      "pt": "Quem ficou para assinar os créditos? Confere a TV.",
+      "en": "Who stayed to sign the credits? Check the TV.",
+      "options": []
+    },
+    "night_build_pista": {
+      "who": "Pista / Clue",
+      "pt": "Uma lista de testadores foi presa ao verso da caixa. Volte a falar com Sky.",
+      "en": "A list of testers is taped to the back of the box. Talk to Sky again.",
+      "options": []
+    },
+    "night_build_fim": {
+      "who": "Sky",
+      "pt": "Uma lista de testadores foi presa ao verso da caixa.",
+      "en": "A list of testers is taped to the back of the box.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge18"
+        ]
+      ]
+    },
+    "venice_caso": {
+      "who": "Kit",
+      "pt": "Onde acaba a corrida gravada por Rui? Procura no balcão.",
+      "en": "Where does Rui’s recorded run end? Look on the counter.",
+      "options": []
+    },
+    "venice_pista": {
+      "who": "Pista / Clue",
+      "pt": "O último quadro mostra uma roda presa entre duas tábuas. Volte a falar com Kit.",
+      "en": "The last frame shows a wheel caught between boards. Talk to Kit again.",
+      "options": []
+    },
+    "venice_fim": {
+      "who": "Kit",
+      "pt": "O último quadro mostra uma roda presa entre duas tábuas.",
+      "en": "The last frame shows a wheel caught between boards.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge10"
+        ]
+      ]
+    },
+    "santa_monica_caso": {
+      "who": "Max",
+      "pt": "Qual câmera filmou a queda? Procura no balcão.",
+      "en": "Which camera caught the fall? Look on the counter.",
+      "options": []
+    },
+    "santa_monica_pista": {
+      "who": "Pista / Clue",
+      "pt": "Só a lente alugada tem a marca de sal no canto direito. Volte a falar com Max.",
+      "en": "Only the rented lens has salt in the right corner. Talk to Max again.",
+      "options": []
+    },
+    "santa_monica_fim": {
+      "who": "Max",
+      "pt": "Só a lente alugada tem a marca de sal no canto direito.",
+      "en": "Only the rented lens has salt in the right corner.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge10"
+        ]
+      ]
+    },
+    "mall_games_caso": {
+      "who": "Eli",
+      "pt": "Qual fita voltou para a prateleira errada? Confere a TV.",
+      "en": "Which cart went on the wrong shelf? Check the TV.",
+      "options": []
+    },
+    "mall_games_pista": {
+      "who": "Pista / Clue",
+      "pt": "O número do aluguel pertence ao jogo de corrida. Volte a falar com Eli.",
+      "en": "The rental number belongs to the racing game. Talk to Eli again.",
+      "options": []
+    },
+    "mall_games_fim": {
+      "who": "Eli",
+      "pt": "O número do aluguel pertence ao jogo de corrida.",
+      "en": "The rental number belongs to the racing game.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge15"
+        ]
+      ]
+    },
+    "times_square_caso": {
+      "who": "Ivy",
+      "pt": "Por que a tela gigante ficou sem som? Olha na mesa.",
+      "en": "Why did the big screen go silent? Check the table.",
+      "options": []
+    },
+    "times_square_pista": {
+      "who": "Pista / Clue",
+      "pt": "A cabine recebeu a cópia legendada para o museu. Volte a falar com Ivy.",
+      "en": "The booth received the subtitled museum copy. Talk to Ivy again.",
+      "options": []
+    },
+    "times_square_fim": {
+      "who": "Ivy",
+      "pt": "A cabine recebeu a cópia legendada para o museu.",
+      "en": "The booth received the subtitled museum copy.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge18"
+        ]
+      ]
+    },
+    "ny_flagship_caso": {
+      "who": "Ben",
+      "pt": "Quem ganhou o último torneio da loja? Procura no balcão.",
+      "en": "Who won the final store tournament? Look on the counter.",
+      "options": []
+    },
+    "ny_flagship_pista": {
+      "who": "Pista / Clue",
+      "pt": "A taça tem duas alças e dois nomes gravados. Volte a falar com Ben.",
+      "en": "The cup has two handles and two engraved names. Talk to Ben again.",
+      "options": []
+    },
+    "ny_flagship_fim": {
+      "who": "Ben",
+      "pt": "A taça tem duas alças e dois nomes gravados.",
+      "en": "The cup has two handles and two engraved names.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge19"
+        ]
+      ]
+    },
+    "csu_fundos_caso": {
+      "who": "Zeca",
+      "pt": "Quem ficou com a chave da quadra? Procura no balcão.",
+      "en": "Who kept the court key? Look on the counter.",
+      "options": []
+    },
+    "csu_fundos_pista": {
+      "who": "Pista / Clue",
+      "pt": "O porteiro pendurou a chave no fio do apito. Volte a falar com Zeca.",
+      "en": "The caretaker hung it from his whistle cord. Talk to Zeca again.",
+      "options": []
+    },
+    "csu_fundos_fim": {
+      "who": "Zeca",
+      "pt": "O porteiro pendurou a chave no fio do apito.",
+      "en": "The caretaker hung it from his whistle cord.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge3"
+        ]
+      ]
+    },
+    "csu_liga_caso": {
+      "who": "Rita",
+      "pt": "Como montaram a chave do torneio? Olha na mesa.",
+      "en": "How was the bracket drawn? Check the table.",
+      "options": []
+    },
+    "csu_liga_pista": {
+      "who": "Pista / Clue",
+      "pt": "Os nomes saíram de um saco de tampinhas numeradas. Volte a falar com Rita.",
+      "en": "Names came out of a bag of numbered bottle caps. Talk to Rita again.",
+      "options": []
+    },
+    "csu_liga_fim": {
+      "who": "Rita",
+      "pt": "Os nomes saíram de um saco de tampinhas numeradas.",
+      "en": "Names came out of a bag of numbered bottle caps.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge15"
+        ]
+      ]
+    },
+    "csu_radio_caso": {
+      "who": "Léo",
+      "pt": "Quem pediu silêncio na transmissão? Procura no balcão.",
+      "en": "Who asked for silence on air? Look on the counter.",
+      "options": []
+    },
+    "csu_radio_pista": {
+      "who": "Pista / Clue",
+      "pt": "A mãe de Rui queria ouvir o filho narrar a final. Volte a falar com Léo.",
+      "en": "Rui’s mother wanted to hear him commentate. Talk to Léo again.",
+      "options": []
+    },
+    "csu_radio_fim": {
+      "who": "Léo",
+      "pt": "A mãe de Rui queria ouvir o filho narrar a final.",
+      "en": "Rui’s mother wanted to hear him commentate.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge7"
+        ]
+      ]
+    },
+    "csu_final_caso": {
+      "who": "Bia",
+      "pt": "Por que o troféu ficou aqui? Confere a TV.",
+      "en": "Why did the trophy stay here? Check the TV.",
+      "options": []
+    },
+    "csu_final_pista": {
+      "who": "Pista / Clue",
+      "pt": "A base é o peso que segura a porta aberta pra meninada. Volte a falar com Bia.",
+      "en": "Its base holds the door open for the neighborhood kids. Talk to Bia again.",
+      "options": []
+    },
+    "csu_final_fim": {
+      "who": "Bia",
+      "pt": "A base é o peso que segura a porta aberta pra meninada.",
+      "en": "Its base holds the door open for the neighborhood kids.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge3"
+        ]
+      ]
+    },
+    "museu_anexo_caso": {
+      "who": "Luz",
+      "pt": "Qual gravação vai abrir a exposição? Procura no balcão.",
+      "en": "Which tape opens the exhibit? Look on the counter.",
+      "options": []
+    },
+    "museu_anexo_pista": {
+      "who": "Pista / Clue",
+      "pt": "A primeira faixa é o som da rua antes do torneio. Volte a falar com Luz.",
+      "en": "The first track is street noise before the tournament. Talk to Luz again.",
+      "options": []
+    },
+    "museu_anexo_fim": {
+      "who": "Luz",
+      "pt": "A primeira faixa é o som da rua antes do torneio.",
+      "en": "The first track is street noise before the tournament.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge19"
+        ]
+      ]
+    },
+    "arquivo_piaui_caso": {
+      "who": "Nina",
+      "pt": "Dito guardou a nota da televisão? Procura no balcão.",
+      "en": "Did Dito keep the TV receipt? Look on the counter.",
+      "options": []
+    },
+    "arquivo_piaui_pista": {
+      "who": "Pista / Clue",
+      "pt": "O recibo da venda foi dobrado dentro da última caixa. Volte a falar com Nina.",
+      "en": "The receipt is folded inside the last case. Talk to Nina again.",
+      "options": []
+    },
+    "arquivo_piaui_fim": {
+      "who": "Nina",
+      "pt": "O recibo da venda foi dobrado dentro da última caixa.",
+      "en": "The receipt is folded inside the last case.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge0"
+        ]
+      ]
+    },
+    "museu_oficina_caso": {
+      "who": "Chico",
+      "pt": "O controle azul ainda funciona? Confere a TV.",
+      "en": "Does the blue pad still work? Check the TV.",
+      "options": []
+    },
+    "museu_oficina_pista": {
+      "who": "Pista / Clue",
+      "pt": "A emenda de Bia aguentou mais que o plástico dos botões. Volte a falar com Chico.",
+      "en": "Bia’s splice outlasted the plastic buttons. Talk to Chico again.",
+      "options": []
+    },
+    "museu_oficina_fim": {
+      "who": "Chico",
+      "pt": "A emenda de Bia aguentou mais que o plástico dos botões.",
+      "en": "Bia’s splice outlasted the plastic buttons.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge1"
+        ]
+      ]
+    },
+    "museu_cinema_caso": {
+      "who": "Rui",
+      "pt": "Onde a primeira sessão vai acontecer? Olha na mesa.",
+      "en": "Where will the first screening take place? Check the table.",
+      "options": []
+    },
+    "museu_cinema_pista": {
+      "who": "Pista / Clue",
+      "pt": "O convite diz que cada vizinho deve trazer uma cadeira. Volte a falar com Rui.",
+      "en": "The invitation asks each neighbor to bring a chair. Talk to Rui again.",
+      "options": []
+    },
+    "museu_cinema_fim": {
+      "who": "Rui",
+      "pt": "O convite diz que cada vizinho deve trazer uma cadeira.",
+      "en": "The invitation asks each neighbor to bring a chair.",
+      "options": [
+        [
+          "Vamos jogar",
+          "Let’s play",
+          "@badge19"
+        ]
+      ]
     }
   },
   "milestones": {

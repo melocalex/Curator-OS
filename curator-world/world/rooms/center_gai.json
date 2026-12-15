@@ -1,0 +1,122 @@
+{
+  "key": "center_gai",
+  "pt": "Shibuya · Center Gai",
+  "en": "Shibuya · Center Gai",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_jp_shibuya",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        22,
+        2,
+        1
+      ],
+      "to": "shibuya_tower",
+      "arrival": [
+        1,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        3,
+        9,
+        2,
+        1
+      ],
+      "to": "harajuku",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        10,
+        9,
+        2,
+        1
+      ],
+      "to": "tokyo_mix",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        17,
+        9,
+        2,
+        1
+      ],
+      "to": "tokyo_press",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        24,
+        9,
+        2,
+        1
+      ],
+      "to": "tokyo_lock",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 20,
+      "y": 16,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "center_gai_pista"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_center_gai",
+      "x": 8,
+      "y": 14,
+      "label": "Hiro",
+      "nodes": [
+        "center_gai_caso",
+        "center_gai_fim"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,24 @@
 
 Abra Mundo no Início ou execute `build/world-preview`. No Mac, mova com as setas, converse com Z ou Enter e volte com X ou Esc. L no controle ou Q no preview SDL alterna a bicicleta na rua. Ao entrar em qualquer interior, o herói desce. Y abre o caderno. Dentro dele, esquerda e direita mudam a hora, X alterna a música e confirmar salva e sai. A faixa dourada na soleira indica uma entrada. As setas nas calçadas levam às ruas vizinhas.
 
+## As duas finais
+
+Procure Téo na Praça do CSU. Após a conversa, volte ao mapa e abra o caderno com Y. No Diário, suba uma aba até Cartas. O cabeçalho mostra o próximo destino. Interaja com a pessoa ou o objeto no destino e abra a carta. X mostra o jogo associado em primeira pessoa. A avança a história. Na quarta carta, L protege o endereço da remetente. A escolha muda a última cena no Museu do Piauí.
+
+Os dez capítulos têm duas cartas cada. A história passa pela Rebobina e pela casa de Vó Lia, pelo mercado, pelo Japão e pelos Estados Unidos. Volte ao Albertão entre 16h e 22h para encontrar Tiago. O enredo é ficcional. As viagens entre cidades condensam as distâncias.
+
+### Onde encontrar os 48 casos
+
+| Região | Entradas dos novos locais |
+|---|---|
+| Parque Piauí | Salão do CSU e Museu do Piauí |
+| Japão | Loja e fliperama de Akihabara, estúdio de Kyoto e Tower em Shibuya |
+| EUA | Laboratório de Chicago, pavilhão da E3, estúdio de Seattle e píer da Califórnia |
+
+Em cada caso fale com a pessoa, examine o móvel indicado e volte para contar o que encontrou. A primeira solução paga R$ 1 até o limite da carteira. A conversa final permite abrir o jogo relacionado. Os casos são opcionais e independentes das cartas. Os cenários e atores reutilizam a biblioteca de arte. Veja o [manifesto de personagens provisórios](DECOY_NPCS.md).
+
+O jogo registra o pedido aceito pelo emulador local ou a entrega do arquivo ao lançador do console. O registro não comprova que uma partida acabou. A sincronização de RetroAchievements depende de conquistas reais na conta. O pacote de dados e o motor precisam ser atualizados juntos. O save V5 lê as versões anteriores. Guarde uma cópia antes de voltar a um motor antigo.
+
 **A fita perdida** começa na Rebobina. Fale com Dito, escolha Locações e pedidos e depois A fita perdida. Passe na lanchonete do Mercado Público, apresente o recibo no box à direita e volte à locadora. O jogo em dupla fica disponível após a devolução. O caderno acompanha o pedido em paralelo à história de Top Gear com Vó Lia. A estante da esquerda permite escolher um jogo sem iniciar a missão. A ficha funciona sem ROM. O lançamento usa os arquivos locais do jogador.
 
 O bairro é uma interpretação de 1996. A [planta atual](https://www.google.com/maps/@-5.1425654,-42.7869255,18z) orienta os quarteirões. As distâncias foram comprimidas e o lado das casas foi girado para mostrar as fachadas. O muro e o portão seguem a captura de 2011 enviada pelo jogador. O [registro da avenida](https://sigaa.ufpi.br/sigaa/verProducao?idProducao=3273028&key=2b64d3b34e45d5d42aef310bc97367c1#page=173), a [foto da área comercial](https://folhapiaui.com.br/wp-content/uploads/2019/05/mercado-do-parque-piaui-339244.jpg), as [fotos do pavilhão](https://portalodia.com/noticias/teresina/mercado-do-parque-piaui-permissionarios-reclamam-da-falta-de-estrutura-e-acumulo-de-lixo-389192.html) e o [vídeo da feira](https://www.instagram.com/reel/Dguvp5Ypnzc/) inspiraram as composições. As lojas, personagens e histórias são ficcionais.

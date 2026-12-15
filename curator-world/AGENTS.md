@@ -121,3 +121,11 @@ O preview lê CW_CONTROL_PROFILE como caminho de um arquivo de 12 inteiros com u
 Este cabeçalho CW05 requer o motor correspondente. O leitor de saves aceita o formato anterior de 24 bytes. Compile Mac e MIPS, rode os testes e use PYTHONPATH absoluto ao executar release.py --ref HEAD --stage na pasta curator-world. A opção --delta recebe o pacote anterior. Confira o manifesto e os links current e previous em build/world-releases. A troca atômica se aplica a esses diretórios. studio_install.py verifica o serviço local, recusa sessões conectadas, guarda o pacote antigo, troca os dados e reinicia o Studio. A biblioteca do Studio já deve coincidir com a compilação validada. O backup do pacote por si só não reverte uma mudança de motor.
 
 Para encerrar 180, abra cada ID de sabado.json com world-preview --test-game ID e valide saída com retorno à tela do mundo. O callback simulado de qa.py cobre todos os IDs, inclusive quando a ROM está indisponível. Para 190 registre o pico no R36HD durante o mesmo percurso. Diferencie memória própria rastreada, memória do processo e memória do emulador.
+
+## Cartas, bairros e saves
+
+A ordem das 20 cartas em `curator-os/world_letters.h` é persistente. Cada entrada contém o índice da sala, a insígnia associada, o ponto de encontro e os dois textos. A posição, a decisão e a coleta usam o antigo byte de preenchimento de CwHistory. Preserve os índices dos contatos citados em cw_collect_letter. Ao alterar o roteiro, atualize o teste letters em qa.py.
+
+Os índices 122 a 169 correspondem aos 48 casos de bairro. A primeira interação é o morador. Seus dois nós são a pergunta e o encerramento. A segunda interação vem do móvel com a pista. O encerramento aceita `@badge0` até `@badge19`. A recompensa só ocorre na transição de 2 para 3. A troca de arte é feita em world/cast.json mantendo a chave decoy e a posição. Os metadados da nova sala ocupam 16 bytes. O motor reserva 192 entradas. O campo de visitas extra cobre 160 a 191.
+
+O save V5 acrescenta 52 bytes antes do checksum. Preserve o comprimento de cada formato anterior. Aumentar CW_CASES muda esse comprimento. Para expandir, use uma nova versão com migração explícita. Verifique os dados antigos e o arquivo de recuperação antes de publicar.

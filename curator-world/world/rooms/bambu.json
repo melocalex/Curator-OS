@@ -1,0 +1,71 @@
+{
+  "key": "bambu",
+  "pt": "Caminho dos bambus",
+  "en": "Bamboo Path",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_kyoto",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "kyoto_cartas",
+      "arrival": [
+        10,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 2,
+      "y": 8,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "bambu_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 2,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_bambu",
+      "x": 15,
+      "y": 8,
+      "label": "Miki",
+      "nodes": [
+        "bambu_caso",
+        "bambu_fim"
+      ]
+    }
+  ]
+}

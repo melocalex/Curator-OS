@@ -11,7 +11,7 @@
 #define CW_SAVE SD_ROOT "/frogui/curator/world-saturday-cw05.sav"
 
 enum {
-    CW_ROOMS       = 160,
+    CW_ROOMS       = 192,
     CW_SPRITES     = 256,  /* up to 256 total 4bpp cast frames on disk (lazy-loaded per room!) */
     CW_RES_SPRITES = 80,   /* 18 permanent Hero/Bike + 62 dynamic per-room NPC frames in RAM! */
     CW_PORTRAITS   = 16,   /* up to 16 80x80 portraits on disk (1 active lazy-loaded in RAM!) */
@@ -134,6 +134,11 @@ typedef struct {
     uint8_t  radio_station, weather_override, portal_room, portal_x;
     uint8_t  portal_y, xray_on, finale_seen, letters;
 } CwHistory;
+enum { CW_CASE_FIRST=122, CW_CASES=48 };
+typedef struct {
+    uint32_t visited;
+    uint8_t stage[CW_CASES];
+} CwDistricts;
 
 typedef struct { uint8_t room, x, y, dir, stage, node, choice, portrait; } CwPosition;
 typedef struct {
@@ -174,6 +179,7 @@ static struct {
     CwSocial social;
     CwProgress prog;
     CwHistory hist;
+    CwDistricts districts;
     int book_tab, ach_page, map_page, minimap_off;
     int hist_idx, hist_shot, hist_shot_ticks, hist_finale, hist_turbo;
     int badge_view, game_pov;
@@ -247,6 +253,7 @@ static int cw_is_visited(int r) {
     if (r < 64) return (cw.prog.visited_hi & (1u << (r - 32))) != 0;
     if (r < 96) return (cw.prog.visited_ex & (1u << (r - 64))) != 0;
     if (r < 128) return (cw.prog.visited_ex2 & (1u << (r - 96))) != 0;
+    if (r>=160) return (cw.districts.visited & (1u<<(r-160)))!=0;
     return (cw.hist.visited_world & (1u << (r - 128))) != 0;
 }
 static void cw_mark_visited(int r) {
@@ -255,12 +262,13 @@ static void cw_mark_visited(int r) {
     else if (r < 64) cw.prog.visited_hi |= (1u << (r - 32));
     else if (r < 96) cw.prog.visited_ex |= (1u << (r - 64));
     else if (r < 128) cw.prog.visited_ex2 |= (1u << (r - 96));
+    else if (r>=160) cw.districts.visited |= 1u<<(r-160);
     else cw.hist.visited_world |= (1u << (r - 128));
 }
 static int cw_visited_count(void) {
     return cw_popcount32(cw.prog.visited_rooms) + cw_popcount32(cw.prog.visited_hi) +
            cw_popcount32(cw.prog.visited_ex) + cw_popcount32(cw.prog.visited_ex2) +
-           cw_popcount32(cw.hist.visited_world);
+           cw_popcount32(cw.hist.visited_world)+cw_popcount32(cw.districts.visited);
 }
 
 static uint32_t cw_rand(uint32_t *st) {
@@ -279,6 +287,7 @@ static int cw_spot_active_now(const CwSpot *s) {
 }
 
 static void cw_close(void) {
+    res_cover_budget = RES_COVER_BUDGET;
     free(cw.pack);
     free(cw.bg);
     free(cw.spr_cache);
@@ -444,7 +453,9 @@ static void cw_unavailable(void) {
 
 static void cw_open(void) {
     cw_close();
-    res_release_large_slots();
+    /* Drop stale Home requests. World only shows one cartridge at a time. */
+    res_clear_all();
+    res_cover_budget = 512u * 1024u;
     FILE *f = fopen(CW_PACK, "rb");
     uint8_t hdr[12];
     cw.pack = malloc(sizeof(CwPack));
@@ -831,9 +842,9 @@ static void cw_answer(void) {
         curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
         return;
     }
-    if (c->action == 15) {
+    if (c->action == 15 || c->action == 19) {
         cw.active_node = cw.pos.node = cw.pos.choice = 0;
-        cw_badge_open_game_pov(3);
+        cw_badge_open_game_pov(c->action==15?3:(int)cdest);
         return;
     }
     if (c->action == 14) {
@@ -1121,6 +1132,32 @@ static void cw_input(void) {
             int visit=cw_new_visit(s);
             unsigned node = cw_greeting(s, c3_rd16(s->node[cw.pos.stage]));
             if (s->identity && s->identity < 32) cw.prog.talked_npcs |= (1u << s->identity);
+            int section=cw.pos.room-CW_CASE_FIRST;
+            if (section>=0 && section<CW_CASES) {
+                /* Every case has a witness in slot zero and evidence in slot one. */
+                uint8_t *stage=&cw.districts.stage[section];
+                unsigned prior=*stage, old_balance=cw.prog.reais;
+                if (idx==0) {
+                    node=c3_rd16(s->node[*stage>=2 ? 1 : 0]);
+                    if (!*stage) *stage=1;
+                    else if (*stage==2) *stage=3;
+                } else if (idx==1) {
+                    if (!*stage) {
+                        show_toast(cw_lang("Fale com a pessoa aqui perto.","Talk to the person nearby first."));
+                        return;
+                    }
+                    if (*stage==1) *stage=2;
+                }
+                if (*stage!=prior) {
+                    if (*stage==3 && cw.prog.reais<255) cw.prog.reais++;
+                    if (!cw_save()) {
+                        if (*stage==3 && old_balance<255) cw.prog.reais=old_balance;
+                        *stage=prior;
+                        return;
+                    }
+                    if (*stage==3) show_toast(cw_lang("Pista resolvida!","Case solved!"));
+                }
+            }
             cw_begin_node(node);
             cw_collect_letter(idx);
             cw_rq_on_visit(cw.pos.room, 1);

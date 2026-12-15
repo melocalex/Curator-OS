@@ -1,0 +1,71 @@
+{
+  "key": "tokyo_press",
+  "pt": "Redação da revista",
+  "en": "Magazine Office",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_biblioteca",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "center_gai",
+      "arrival": [
+        17,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 2,
+      "y": 8,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "tokyo_press_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 2,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_tokyo_press",
+      "x": 15,
+      "y": 8,
+      "label": "Mio",
+      "nodes": [
+        "tokyo_press_caso",
+        "tokyo_press_fim"
+      ]
+    }
+  ]
+}
