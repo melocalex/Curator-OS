@@ -168,6 +168,10 @@ def mission(session, rooms):
     require(friend("vila",11,"juninho")()==-1,"Left square")
     require(friend("mercado",11,"juninho")()==names.index("juninho_encontro")+1,"Reunion")
     require(friend("vila",16,"lucia")()==names.index("lucia_chuva")+1,"Rain reaction")
+    friend("mercado",9,"socorro")
+    vendor=next(i for i,r in enumerate(rooms) if r["key"]=="mercado")
+    slot=next(i for i,s in enumerate(rooms[vendor]["spots"]) if s[4]=="socorro")
+    require(lib.curator_qa_world_tick(600)>=0 and lib.curator_qa_world_sheltered(slot),"Market shelter")
     print("Friend memory, schedule, rain and non-repeating suggestions OK")
 
     scene("loja",14,12)

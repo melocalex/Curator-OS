@@ -6,6 +6,7 @@
   "h": 960,
   "indoor": 0,
   "wind": 2,
+  "effects": {"rain":{"hours":[9,10],"strength":1}},
   "doors": [
     {
       "area": [

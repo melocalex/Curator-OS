@@ -17,7 +17,7 @@ python3 atelier.py undo ID_DA_REVISAO --apply
 
 Em [dupla](world/missions/dupla.json), after vazio permite começar por qualquer uma das duas pistas. Uma lista de IDs exige todas as etapas indicadas. O último passo entrega o jogo. O compilador rejeita ciclos e atalhos até a recompensa. Para missões paralelas use pistas que façam sentido até o final. O grafo calcula a quantidade de ordens válidas e estados de progresso, independentemente de deslocamento e horários.
 
-O lote recebe mudanças em tuning, weather, residents/nome, missions/nome e operações em rooms/nome. Use routine para mudar hours, route, motion, pace ou facing de um ator local. Use lane para alterar uma faixa por índice e copy para duplicar um grupo sem portas nem interações pela origem dos objetos. Veja example-batch.json. Um lote valida o jogo antes de publicar, trava outros lotes e registra a revisão em build/world-review/batches. Se uma gravação falha, tenta restaurar os arquivos já trocados. O desfazer exige que a versão aplicada permaneça intacta. A trava vale entre lotes, e uma queda de energia durante a troca de vários arquivos ainda pode exigir recuperação manual.
+O lote recebe mudanças em tuning, weather, residents/nome, missions/nome e operações em rooms/nome. Use routine para mudar hours, route, motion, pace ou facing de um ator local. Use lane para alterar uma faixa por índice e copy para duplicar um grupo sem portas nem interações pela origem dos objetos. Veja example-batch.json. Um lote valida o jogo antes de publicar, trava outros lotes e registra a revisão em build/world-review/batches. Se uma gravação falha, tenta restaurar os arquivos já trocados. O desfazer exige que a versão aplicada permaneça intacta. Lotes e importadores compartilham uma trava. O próximo comando de escrita recupera o lote interrompido e recusa sobrescrever edições externas. Passe --expected com a revisão mostrada na prévia para fixar a versão aprovada.
 
 ## Caminho rápido
 
@@ -76,3 +76,48 @@ Preserve o menino pardo de camiseta amarela e alça verde. Mantenha livre o cent
 Use `agent.py plan --asset walk` para obter a especificação da folha. Para uma substituição, rode `agent.py review --asset bike --png /caminho/bike.png --source "origem"`. Confira o pacote e os mapas de depuração. Para adotar, repita os mesmos argumentos com a ação adopt e --reviewed seguido do SHA informado. Deixe as ROMs e os saves fora do Git.
 
 Rode os comandos de teste do README. Confira em 640×480 o dia, a noite e o horário da rotina nova. Os testes automatizados não garantem qualidade visual. Relate o que foi verificado, o que é interpretação e o que ainda precisa de hardware.
+
+## Comportamento e testes de agentes
+
+Em world/friends.json a identidade segue o índice de cast.json. Não reordene o elenco. Use aliases para poses alternativas de uma pessoa. Cada horário inclui o início e exclui o fim. Confira as 24 horas com test_systems e valide o horário em cada sala com qa.py.
+
+- repeat aceita até três nós sem repetição por ciclo. cooldown usa minutos virtuais. reunion e rain são falas contextuais. Um nó com condição ou concessão de missão tem prioridade. days aceita 0 para segunda até 6 para domingo.
+- rain_stop leva o vendedor ao primeiro ponto da rota durante a chuva. Marque a área com shelter. Teste a interseção do horário de trabalho e da chuva. No mercado, Socorro espera às 9h no bloco 16,16. O efeito no deslocamento usa o terreno de chegada.
+- Para missões use any em lugar de after para aceitar uma das pistas. reward_if contém flag e game. Em diálogos com transições comuns, on_exit concede uma marca somente quando uma opção é escolhida.
+- Use atelier.py rename loja rebobina para validar um nome público. Acrescente --apply para publicar a equivalência. O editor resolve as duas direções das portas. Os nomes físicos e os índices de save continuam estáveis. Em lotes use as chaves físicas.
+- A locadora usa a configuração rental de sabado.json. Teste Aluguel na prateleira à direita em loja, posição 14,12, e abra as fitas em casa, posição 15,6. A devolução no prazo restitui a ficha. Se a gravação falhar o saldo e o empréstimo voltam juntos.
+
+## Ferramentas locais
+
+Execute na pasta curator-world com PYTHONPATH apontando para build/world-deps da raiz.
+
+~~~sh
+python3 -m unittest test_episode test_systems
+python3 agent.py check
+python3 atelier.py audit
+python3 atelier.py backlog --status open
+python3 qa.py
+~~~
+
+Cada comando a seguir recebe um arquivo JSON. Os dados abaixo são exemplos independentes.
+
+- atelier.py simulate arquivo.json executa eventos no simulador Python. Não instala a fila no aparelho.
+~~~json
+{"minutes":10,"events":[{"key":"sala","at":2,"kind":"seat","args":["palha","lia",12]},{"key":"visita","at":5,"kind":"meet","args":["lia","vila"]}]}
+~~~
+- atelier.py trace arquivo.json mostra as transições de diálogo.
+~~~json
+{"start":"juninho","choices":[]}
+~~~
+- atelier.py recommend arquivo.json usa o catálogo do Studio. Passe cores como mapa de plataforma para caminho do núcleo para excluir arquivos ausentes. Use refresh após instalar novas ROMs e save para persistir o histórico por perfil. O baralho de sugestões da ferramenta é separado das respostas de NPC.
+~~~json
+{"root":"/tmp/r36hd_sd","platforms":["snes","sega"],"profile":"teste","count":6,"seed":12,"refresh":true}
+~~~
+
+O preview lê CW_CONTROL_PROFILE como caminho de um arquivo de 12 inteiros com uma permutação de 0 a 11 na ordem libretro. --check-input compara o decodificador de teclado com o de controle virtual em cada máscara gravada. Não simula desconexão física. Os tempos em profile.json medem o passo completo da sessão no Mac. A proibição de alocações é uma verificação de compilação de chamadas diretas na rotina dos NPCs.
+
+## Distribuição
+
+Este cabeçalho CW05 requer o motor correspondente. O leitor de saves aceita o formato anterior de 24 bytes. Compile Mac e MIPS, rode os testes e use PYTHONPATH absoluto ao executar release.py --ref HEAD --stage na pasta curator-world. A opção --delta recebe o pacote anterior. Confira o manifesto e os links current e previous em build/world-releases. A troca atômica se aplica a esses diretórios. studio_install.py verifica o serviço local, recusa sessões conectadas, guarda o pacote antigo, troca os dados e reinicia o Studio. A biblioteca do Studio já deve coincidir com a compilação validada. O backup do pacote por si só não reverte uma mudança de motor.
+
+Para encerrar 180, abra cada ID de sabado.json com world-preview --test-game ID e valide saída com retorno à tela do mundo. O callback simulado de qa.py cobre todos os IDs, inclusive quando a ROM está indisponível. Para 190 registre o pico no R36HD durante o mesmo percurso. Diferencie memória própria rastreada, memória do processo e memória do emulador.

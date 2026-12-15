@@ -4973,6 +4973,10 @@ int curator_qa_world_reads(void) { return cw.frame_reads; }
 int curator_qa_world_save(void) { return cw_save(); }
 int curator_qa_world_searches(void) { return cw_searches; }
 int curator_qa_world_wait(void) { return cw.longest_wait; }
+int curator_qa_world_sheltered(int i) {
+    if (i<0 || i>=CW_SPOTS || !cw_spot_active_now(&cw_map()->spots[i])) return 0;
+    return cw_rain(cw_map()) && (cw_map()->floor[cw.npc[i].y][cw.npc[i].x]&8);
+}
 int curator_qa_world_friend(int i) {
     if (!cw.pack || i<0 || i>=CW_SPOTS) return -1;
     CwSpot *s=&cw_map()->spots[i];
@@ -5162,7 +5166,7 @@ int curator_qa_mem_report(char *out, int out_sz) {
     size_t synth_b = sound_museum_mem_bytes();
     size_t discovery_b = sizeof(vault_items) + sizeof(vault_seen) + sizeof(vault_positions)
                        + sizeof(rec_history) + sizeof(rec_previous);
-    size_t state_b = discovery_b + sizeof(g_res) + sizeof(g_cdb3) + sizeof(g_home_rows) + sizeof(g_series_list) + sizeof(g_hits) + sizeof(g_jplay_list) + model_b + synth_b + v6_b + disc_b;
+    size_t state_b = sizeof(cw) + sizeof(cw_fields) + discovery_b + sizeof(g_res) + sizeof(g_cdb3) + sizeof(g_home_rows) + sizeof(g_series_list) + sizeof(g_hits) + sizeof(g_jplay_list) + model_b + synth_b + v6_b + disc_b;
     size_t own_tot = idx_b + dos_b + cov_b + hero_b + lb_b + fb_b + state_b
                    + (cw.pack ? sizeof(CwPack) + CW_BG_CAP : 0);
     uint64_t avg_us = g_ft_frames ? (g_ft_sum_us / g_ft_frames) : 0;
