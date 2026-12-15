@@ -5030,8 +5030,27 @@ int curator_qa_world_grid(uint8_t *grid) {
             grid[y * cw_map()->cols + x] = cw_floor(cw.pos.room,x,y);
     return (cw.pos.room << 16) | (cw.pos.y << 8) | cw.pos.x;
 }
+int curator_qa_objectives(void) {
+    CwProgress before=cw.prog;
+    int ok=1;
+    const int kinds[]={CW_RQ_CART,CW_RQ_CONCERT,CW_RQ_SCHOOL,CW_RQ_MARKET};
+    const int events[]={CW_BROWSE,CW_CONCERT,CW_QUIZ,CW_TALK};
+    for (int j=0;j<4;j++) {
+        cw.prog.rq_kind=kinds[j];
+        cw.prog.rq_stage=2;
+        cw.prog.rq_to=2;
+        cw.prog.rq_done=1;
+        cw_rq_on_visit(2,CW_ARRIVE);
+        cw_rq_on_visit(3,events[j]);
+        ok &= cw.prog.rq_done==1;
+        cw_rq_on_visit(2,events[j]);
+        ok &= cw.prog.rq_done==2;
+    }
+    cw.prog=before;
+    return ok;
+}
 int curator_qa_case(void) {
-    int slot=cw.pos.room-CW_CASE_FIRST;
+    int slot=cw.pack->cases[cw.pos.room].id-1;
     return slot>=0 && slot<CW_CASES ? cw.districts.stage[slot] | (cw.game_pov<<8) : -1;
 }
 int curator_qa_letters(void) { return cw.hist.letters; }

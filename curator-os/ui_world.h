@@ -90,6 +90,7 @@ typedef struct {
     uint8_t cut_off[4], cut_crc[4], holds[4];
     char strings[131072];
     uint8_t walk_frames, run_frames, bike_frames, gait_frames, features, npc_frames[3];
+    struct { uint8_t id, witness, evidence, reward; } cases[CW_ROOMS];
     CwMind minds[256];
     uint8_t flag_count, buffer_frames, start_day, capability;
     struct { uint8_t credits, capacity, days, price, count, owner, clerk, pad, games[24]; } rental;
@@ -145,7 +146,7 @@ typedef struct {
         uint32_t last_chat, suggested;
     } people[256];
 } CwLife;
-enum { CW_CASE_FIRST=122, CW_CASES=48 };
+enum { CW_CASES=48 };
 typedef struct {
     uint32_t visited;
     uint8_t stage[CW_CASES];
@@ -212,7 +213,8 @@ static const char *cw_weekday_vibe(void);
 static int cw_popcount32(uint32_t v);
 static void cw_rq_ensure_init(void);
 static void cw_rq_roll(int manual);
-static void cw_rq_on_visit(int room, int from_talk);
+enum { CW_ARRIVE, CW_TALK, CW_BROWSE, CW_BUY, CW_CONCERT, CW_QUIZ };
+static void cw_rq_on_visit(int room, int event);
 static uint8_t cw_rq_active_room(void);
 static void cw_rq_describe(char *title, size_t tsz, char *hint, size_t hsz);
 static void cw_ai_step_social(void);
@@ -796,6 +798,7 @@ static void cw_answer(void) {
     CwChoice *c = &cw.pack->nodes[cw.active_node].choice[cw.pos.choice];
     unsigned cdest = c3_rd16(c->dest);
     if (c->action==7 || c->action==8) {
+        if (c->action==7) cw_rq_on_visit(cw.pos.room,CW_BROWSE);
         cw.rental=c->action;
         cw.rental_idx=cw.reserved_game=0;
         return;
@@ -827,7 +830,7 @@ static void cw_answer(void) {
         cw.active_node = cw.pos.node = cw.pos.choice = 0;
         cw.minute = 20 * 60;
         cw.tick = 0;
-        cw_rq_on_visit(cw.pos.room, 1);
+        cw_rq_on_visit(cw.pos.room, CW_CONCERT);
         cw_save();
         show_toast(cw_lang("20:00 · Luzes acesas! Show ao Vivo em Teresina!", "20:00 · Spotlights on! Live Teresina Concert!"));
         curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
@@ -1144,16 +1147,16 @@ static void cw_input(void) {
             int visit=cw_new_visit(s);
             unsigned node = cw_greeting(s, c3_rd16(s->node[cw.pos.stage]));
             if (s->identity && s->identity < 32) cw.prog.talked_npcs |= (1u << s->identity);
-            int section=cw.pos.room-CW_CASE_FIRST;
+            int section=cw.pack->cases[cw.pos.room].id-1;
             if (section>=0 && section<CW_CASES) {
-                /* Every case has a witness in slot zero and evidence in slot one. */
+                unsigned reward=cw.pack->cases[cw.pos.room].reward;
                 uint8_t *stage=&cw.districts.stage[section];
                 unsigned prior=*stage, old_balance=cw.prog.reais;
-                if (idx==0) {
+                if (idx==cw.pack->cases[cw.pos.room].witness) {
                     node=c3_rd16(s->node[*stage>=2 ? 1 : 0]);
                     if (!*stage) *stage=1;
                     else if (*stage==2) *stage=3;
-                } else if (idx==1) {
+                } else if (idx==cw.pack->cases[cw.pos.room].evidence) {
                     if (!*stage) {
                         show_toast(cw_lang("Fale com a pessoa aqui perto.","Talk to the person nearby first."));
                         return;
@@ -1161,7 +1164,7 @@ static void cw_input(void) {
                     if (*stage==1) *stage=2;
                 }
                 if (*stage!=prior) {
-                    if (*stage==3 && cw.prog.reais<255) cw.prog.reais++;
+                    if (*stage==3) cw.prog.reais=old_balance+reward>255 ? 255 : old_balance+reward;
                     if (!cw_save()) {
                         if (*stage==3 && old_balance<255) cw.prog.reais=old_balance;
                         *stage=prior;
@@ -1172,7 +1175,7 @@ static void cw_input(void) {
             }
             cw_begin_node(node);
             cw_collect_letter(idx);
-            cw_rq_on_visit(cw.pos.room, 1);
+            if (s->identity) cw_rq_on_visit(cw.pos.room, CW_TALK);
             cw_hist_on_enter_room(cw.pos.room, 0);
             cw_check_achievements();
             if (visit && cw_visit(s)) cw_save();

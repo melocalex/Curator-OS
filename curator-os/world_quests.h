@@ -42,7 +42,7 @@ static void cw_rq_roll(int manual) {
     static const uint8_t errand_from[5] = {12, 13, 6, 23, 83};  /* Padaria, Farmacia, Mercado, Lanchonete, Pizzaria */
     static const uint8_t errand_to[6]   = {1, 87, 81, 85, 2, 16}; /* Vo Lia, Quintal Tio, CSU, Hospital, Rebobina, Escola */
     static const uint8_t locadoras[5]   = {2, 48, 26, 25, 82};  /* Rebobina, Mega Video, Galeria, Fliperama, CSU Video */
-    static const uint8_t markets[6]     = {5, 6, 62, 33, 104, 105}; /* Mercado PP, Mercado In, Central, Armazem, Ala Central, Boxes 16-Bit */
+    static const uint8_t markets[5]     = {5, 6, 62, 104, 105}; /* Mercado PP, Mercado In, Central, Armazem, Ala Central, Boxes 16-Bit */
     static const uint8_t tours[13]      = {84, 67, 57, 42, 69, 72, 38, 76, 64, 79, 100, 101, 103}; /* + Caixa d'Agua, Clube 100, Fabrica Brahma */
     static const uint8_t rituals[6]     = {83, 87, 80, 60, 0, 102}; /* Pizzaria, Quintal Tio, Praca CSU, Paroquia, Faveira, Piscina Clube 100 */
     static const uint8_t concerts[3]    = {88, 89, 98};         /* Arena Shows, Clube dos Diarios, Camarim Arena */
@@ -63,7 +63,7 @@ static void cw_rq_roll(int manual) {
         from = locadoras[(h >> 4) % 5u];
         to   = from;
     } else if (kind == CW_RQ_MARKET) {
-        from = markets[(h >> 4) % 6u];
+        from = markets[(h >> 4) % 5u];
         to   = from;
     } else if (kind == CW_RQ_TOUR) {
         from = tours[(h >> 4) % 13u];
@@ -89,8 +89,8 @@ static void cw_rq_roll(int manual) {
     }
     if (from >= cw.pack->room_count) from = 0;
     if (to >= cw.pack->room_count) to = 0;
-    if (from == cw.pos.room && to == cw.pos.room) {
-        from = (cw.pos.room == 5) ? 80 : 5;
+    if (kind==CW_RQ_TOUR && to == cw.pos.room) {
+        from = tours[0]==cw.pos.room ? tours[1] : tours[0];
         to = from;
     }
 
@@ -120,18 +120,18 @@ static void cw_rq_describe(char *title, size_t tsz, char *hint, size_t hsz) {
     if (kind == CW_RQ_ERRAND) {
         snprintf(title, tsz, "%s", cw_lang("Entrega Rápida · +R$6", "Quick Delivery · +R$6"));
         if (cw.prog.rq_stage == 1)
-            snprintf(hint, hsz, cw_lang("1/2 Pegue encomenda em: %s", "1/2 Pick up parcel at: %s"), r_from);
+            snprintf(hint, hsz, cw_lang("1/2 Fale com alguém em: %s", "1/2 Pick up parcel at: %s"), r_from);
         else
-            snprintf(hint, hsz, cw_lang("2/2 Entregue agora em: %s", "2/2 Deliver now to: %s"), r_to);
+            snprintf(hint, hsz, cw_lang("2/2 Fale com alguém em: %s", "2/2 Deliver now to: %s"), r_to);
     } else if (kind == CW_RQ_CART) {
         snprintf(title, tsz, "%s", cw_lang("Caça à Fita 16-Bit · +R$6", "16-Bit Cartridge Hunt · +R$6"));
-        snprintf(hint, hsz, cw_lang("Confira novidades em: %s", "Check stock at: %s"), r_to);
+        snprintf(hint, hsz, cw_lang("Abra a prateleira em: %s", "Check stock at: %s"), r_to);
     } else if (kind == CW_RQ_MARKET) {
-        snprintf(title, tsz, "%s", cw_lang("Compras na Feira · +R$6", "Market Shopping Run · +R$6"));
-        snprintf(hint, hsz, cw_lang("Passe para comprar em: %s", "Go shop at: %s"), r_to);
+        snprintf(title, tsz, "%s", cw_lang("Pesquisa de preços · +R$6", "Market survey · +R$6"));
+        snprintf(hint, hsz, cw_lang("Converse com alguém em: %s", "Talk to someone at: %s"), r_to);
     } else if (kind == CW_RQ_TOUR) {
         snprintf(title, tsz, "%s", cw_lang("Rolê por Teresina · +R$6", "Teresina Explorer · +R$6"));
-        snprintf(hint, hsz, cw_lang("Visite (bike ou ônibus): %s", "Visit (bike or bus): %s"), r_to);
+        snprintf(hint, hsz, cw_lang("Visite: %s", "Visit: %s"), r_to);
     } else if (kind == CW_RQ_RITUAL) {
         snprintf(title, tsz, "%s", cw_lang("Tradição do Bairro · +R$6", "Local Tradition · +R$6"));
         snprintf(hint, hsz, cw_lang("Curta o movimento em: %s", "Join the crowd at: %s"), r_to);
@@ -149,16 +149,23 @@ static void cw_rq_describe(char *title, size_t tsz, char *hint, size_t hsz) {
         snprintf(hint, hsz, cw_lang("Explore novidades em: %s", "Explore highlights at: %s"), r_to);
     } else {
         snprintf(title, tsz, "%s", cw_lang("Feira de Fitas (Domingo) · +R$6", "Sunday Bootleg Stall · +R$6"));
-        snprintf(hint, hsz, "%s", cw_lang("Visite o Beto na frente do Mercado!", "Visit Beto in front of Market!"));
+        snprintf(hint, hsz, "%s", cw_lang("Compre uma fita do Beto no domingo.", "Buy a tape from Beto on Sunday."));
     }
 }
 
 /* Check & advance active Random Quest when arriving at a room or chatting with a neighbor! */
-static void cw_rq_on_visit(int room, int from_talk) {
+static void cw_rq_on_visit(int room, int event) {
     if (!cw.pack) return;
     cw_rq_ensure_init();
     if (!cw.prog.rq_stage) cw_rq_roll(0);
-    if (cw.prog.rq_kind == CW_RQ_PIRATE && !from_talk && ((cw.day + cw.pack->start_day) % 7u) != 6u) return;
+    static const uint8_t objective[] = {
+        CW_TALK, CW_BROWSE, CW_TALK, CW_ARRIVE, CW_ARRIVE,
+        CW_BUY, CW_CONCERT, CW_QUIZ, CW_ARRIVE, CW_ARRIVE
+    };
+    unsigned kind=cw.prog.rq_kind;
+    if (kind>=sizeof(objective) || objective[kind]!=event) return;
+    if (kind==CW_RQ_CAR && cw.riding!=2) return;
+    if (kind==CW_RQ_PIRATE && (cw.day+cw.pack->start_day)%7u!=6u) return;
 
     if (cw.prog.rq_stage == 1 && room == cw.prog.rq_from) {
         cw.prog.rq_stage = 2;
@@ -171,7 +178,7 @@ static void cw_rq_on_visit(int room, int from_talk) {
     }
 
     if (cw.prog.rq_stage == 2 && room == cw.prog.rq_to) {
-        if (cw.prog.reais <= 249) cw.prog.reais += 6;
+        cw.prog.reais = cw.prog.reais>249 ? 255 : cw.prog.reais+6;
         if (cw.prog.rq_done < 65000) cw.prog.rq_done++;
         cw_rq_roll(0);
         char msg[112];

@@ -109,7 +109,7 @@ static void cw_school_input(void) {
             if (cw.prog.reais <= 250) cw.prog.reais += 5;
             cw.minute = (cw.minute + 35) % 1440;
             cw.school_q = (cw.school_q + 1) & 7;
-            cw_rq_on_visit(cw.pos.room, 1);
+            cw_rq_on_visit(cw.pos.room, CW_QUIZ);
             cw_save();
             char msg[96];
             snprintf(msg, sizeof(msg),

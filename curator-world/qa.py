@@ -492,9 +492,13 @@ def district_cases(session,rooms):
         for tick in range(5):
             session.btn_mask=(1<<key) if key>=0 and tick==0 else 0
             session.step_packet()
-    for i in range(122,170):
+    require(lib.curator_qa_objectives(),"Objective event and destination checks")
+    for key,case in load("cases.json").items():
+        i=load("index.json").index(key)
         r=rooms[i]
-        for slot,expected in ((1,0),(0,1),(1,2),(0,3),(0,3)):
+        npc=next(j for j,s in enumerate(r["spots"]) if s[4]==case["witness"])
+        clue=next(j for j,s in enumerate(r["spots"]) if case["evidence"] in s[9])
+        for slot,expected in ((clue,0),(npc,1),(clue,2),(npc,3),(npc,3)):
             x,y,w,h=r["spots"][slot][:4]
             require(lib.curator_qa_world_scene(i,12,x+1 if w>1 else x,y+h),r["key"])
             tap(-1)

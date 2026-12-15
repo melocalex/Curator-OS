@@ -66,7 +66,6 @@ static void cw_pirate_input(void) {
             cw.minute = 9 * 60 + 30;
             cw.pirate_haggled = 0;
             cw.pirate_idx = 0;
-            cw_rq_on_visit(5, 1);
             cw_save();
             show_toast(cw_lang("Domingo 09:30! Beto abriu a banca de fitas!",
                                "Sunday 09:30! Beto opened the pirate game stall!"));
@@ -121,7 +120,7 @@ static void cw_pirate_input(void) {
         }
         cw.prog.reais -= (uint8_t)price;
         cw.prog.owned_pirate |= (1u << game);
-        cw_rq_on_visit(5, 1);
+        cw_rq_on_visit(cw.pos.room, CW_BUY);
         cw_check_achievements();
         cw_save();
         char msg[112];

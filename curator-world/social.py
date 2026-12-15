@@ -73,3 +73,24 @@ def invitations(games, shelf, nodes):
         out[offset:offset+6]=struct.pack("<4BH",games.index(spec["game"])+1,spec["visits"],
                                    spec["hours"],0,nodes.index(spec["speaker"])+1)
     return out
+
+
+def cases(rooms, capacity):
+    """Resolve scene-local roles after composition. Only the case ID is saved."""
+    spec = load("cases.json")
+    blob = bytearray(capacity*4)
+    seen = set()
+    for i,room in enumerate(rooms):
+        key = room["key"]
+        if key not in spec:
+            continue
+        row = spec[key]
+        cid = row["id"]
+        check(1 <= cid <= 48 and cid not in seen and 0 <= row["reward"] <= 255, key)
+        seen.add(cid)
+        witnesses = [j for j,s in enumerate(room["spots"]) if s[4]==row["witness"] and len(s[9])>=2]
+        clues = [j for j,s in enumerate(room["spots"]) if not s[4] and row["evidence"] in s[9]]
+        check(len(witnesses)==len(clues)==1, key+": expected one witness and one clue")
+        blob[i*4:i*4+4] = bytes([cid,witnesses[0],clues[0],row["reward"]])
+    check(len(seen)==len(spec), "Unknown case room")
+    return blob

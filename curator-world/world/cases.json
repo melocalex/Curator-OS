@@ -1,0 +1,290 @@
+{
+  "electric_sul": {
+    "id": 1,
+    "witness": "decoy_electric_sul",
+    "evidence": "electric_sul_pista",
+    "reward": 1
+  },
+  "electric_norte": {
+    "id": 2,
+    "witness": "decoy_electric_norte",
+    "evidence": "electric_norte_pista",
+    "reward": 1
+  },
+  "radio_kaikan": {
+    "id": 3,
+    "witness": "decoy_radio_kaikan",
+    "evidence": "radio_kaikan_pista",
+    "reward": 1
+  },
+  "pecas_akiba": {
+    "id": 4,
+    "witness": "decoy_pecas_akiba",
+    "evidence": "pecas_akiba_pista",
+    "reward": 1
+  },
+  "potato_2f": {
+    "id": 5,
+    "witness": "decoy_potato_2f",
+    "evidence": "potato_2f_pista",
+    "reward": 1
+  },
+  "osaka_den": {
+    "id": 6,
+    "witness": "decoy_osaka_den",
+    "evidence": "osaka_den_pista",
+    "reward": 1
+  },
+  "taito_2f": {
+    "id": 7,
+    "witness": "decoy_taito_2f",
+    "evidence": "taito_2f_pista",
+    "reward": 1
+  },
+  "hi_tech": {
+    "id": 8,
+    "witness": "decoy_hi_tech",
+    "evidence": "hi_tech_pista",
+    "reward": 1
+  },
+  "osaka_duelo": {
+    "id": 9,
+    "witness": "decoy_osaka_duelo",
+    "evidence": "osaka_duelo_pista",
+    "reward": 1
+  },
+  "cafe_retro": {
+    "id": 10,
+    "witness": "decoy_cafe_retro",
+    "evidence": "cafe_retro_pista",
+    "reward": 1
+  },
+  "kyoto_cartas": {
+    "id": 11,
+    "witness": "decoy_kyoto_cartas",
+    "evidence": "kyoto_cartas_pista",
+    "reward": 1
+  },
+  "hanafuda": {
+    "id": 12,
+    "witness": "decoy_hanafuda",
+    "evidence": "hanafuda_pista",
+    "reward": 1
+  },
+  "bambu": {
+    "id": 13,
+    "witness": "decoy_bambu",
+    "evidence": "bambu_pista",
+    "reward": 1
+  },
+  "cha_kyoto": {
+    "id": 14,
+    "witness": "decoy_cha_kyoto",
+    "evidence": "cha_kyoto_pista",
+    "reward": 1
+  },
+  "kyoto_trem": {
+    "id": 15,
+    "witness": "decoy_kyoto_trem",
+    "evidence": "kyoto_trem_pista",
+    "reward": 1
+  },
+  "center_gai": {
+    "id": 16,
+    "witness": "decoy_center_gai",
+    "evidence": "center_gai_pista",
+    "reward": 1
+  },
+  "harajuku": {
+    "id": 17,
+    "witness": "decoy_harajuku",
+    "evidence": "harajuku_pista",
+    "reward": 1
+  },
+  "tokyo_mix": {
+    "id": 18,
+    "witness": "decoy_tokyo_mix",
+    "evidence": "tokyo_mix_pista",
+    "reward": 1
+  },
+  "tokyo_press": {
+    "id": 19,
+    "witness": "decoy_tokyo_press",
+    "evidence": "tokyo_press_pista",
+    "reward": 1
+  },
+  "tokyo_lock": {
+    "id": 20,
+    "witness": "decoy_tokyo_lock",
+    "evidence": "tokyo_lock_pista",
+    "reward": 1
+  },
+  "chicago_blvd": {
+    "id": 21,
+    "witness": "decoy_chicago_blvd",
+    "evidence": "chicago_blvd_pista",
+    "reward": 1
+  },
+  "chicago_l": {
+    "id": 22,
+    "witness": "decoy_chicago_l",
+    "evidence": "chicago_l_pista",
+    "reward": 1
+  },
+  "deep_dish": {
+    "id": 23,
+    "witness": "decoy_deep_dish",
+    "evidence": "deep_dish_pista",
+    "reward": 1
+  },
+  "mocap": {
+    "id": 24,
+    "witness": "decoy_mocap",
+    "evidence": "mocap_pista",
+    "reward": 1
+  },
+  "porch_lan": {
+    "id": 25,
+    "witness": "decoy_porch_lan",
+    "evidence": "porch_lan_pista",
+    "reward": 1
+  },
+  "la_oeste": {
+    "id": 26,
+    "witness": "decoy_la_oeste",
+    "evidence": "la_oeste_pista",
+    "reward": 1
+  },
+  "west_hall": {
+    "id": 27,
+    "witness": "decoy_west_hall",
+    "evidence": "west_hall_pista",
+    "reward": 1
+  },
+  "south_hall": {
+    "id": 28,
+    "witness": "decoy_south_hall",
+    "evidence": "south_hall_pista",
+    "reward": 1
+  },
+  "la_press": {
+    "id": 29,
+    "witness": "decoy_la_press",
+    "evidence": "la_press_pista",
+    "reward": 1
+  },
+  "garage_valley": {
+    "id": 30,
+    "witness": "decoy_garage_valley",
+    "evidence": "garage_valley_pista",
+    "reward": 1
+  },
+  "seattle_rain": {
+    "id": 31,
+    "witness": "decoy_seattle_rain",
+    "evidence": "seattle_rain_pista",
+    "reward": 1
+  },
+  "cafe_seattle": {
+    "id": 32,
+    "witness": "decoy_cafe_seattle",
+    "evidence": "cafe_seattle_pista",
+    "reward": 1
+  },
+  "dev_seattle": {
+    "id": 33,
+    "witness": "decoy_dev_seattle",
+    "evidence": "dev_seattle_pista",
+    "reward": 1
+  },
+  "retro_seattle": {
+    "id": 34,
+    "witness": "decoy_retro_seattle",
+    "evidence": "retro_seattle_pista",
+    "reward": 1
+  },
+  "night_build": {
+    "id": 35,
+    "witness": "decoy_night_build",
+    "evidence": "night_build_pista",
+    "reward": 1
+  },
+  "venice": {
+    "id": 36,
+    "witness": "decoy_venice",
+    "evidence": "venice_pista",
+    "reward": 1
+  },
+  "santa_monica": {
+    "id": 37,
+    "witness": "decoy_santa_monica",
+    "evidence": "santa_monica_pista",
+    "reward": 1
+  },
+  "mall_games": {
+    "id": 38,
+    "witness": "decoy_mall_games",
+    "evidence": "mall_games_pista",
+    "reward": 1
+  },
+  "times_square": {
+    "id": 39,
+    "witness": "decoy_times_square",
+    "evidence": "times_square_pista",
+    "reward": 1
+  },
+  "ny_flagship": {
+    "id": 40,
+    "witness": "decoy_ny_flagship",
+    "evidence": "ny_flagship_pista",
+    "reward": 1
+  },
+  "csu_fundos": {
+    "id": 41,
+    "witness": "decoy_csu_fundos",
+    "evidence": "csu_fundos_pista",
+    "reward": 1
+  },
+  "csu_liga": {
+    "id": 42,
+    "witness": "decoy_csu_liga",
+    "evidence": "csu_liga_pista",
+    "reward": 1
+  },
+  "csu_radio": {
+    "id": 43,
+    "witness": "decoy_csu_radio",
+    "evidence": "csu_radio_pista",
+    "reward": 1
+  },
+  "csu_final": {
+    "id": 44,
+    "witness": "decoy_csu_final",
+    "evidence": "csu_final_pista",
+    "reward": 1
+  },
+  "museu_anexo": {
+    "id": 45,
+    "witness": "decoy_museu_anexo",
+    "evidence": "museu_anexo_pista",
+    "reward": 1
+  },
+  "arquivo_piaui": {
+    "id": 46,
+    "witness": "decoy_arquivo_piaui",
+    "evidence": "arquivo_piaui_pista",
+    "reward": 1
+  },
+  "museu_oficina": {
+    "id": 47,
+    "witness": "decoy_museu_oficina",
+    "evidence": "museu_oficina_pista",
+    "reward": 1
+  },
+  "museu_cinema": {
+    "id": 48,
+    "witness": "decoy_museu_cinema",
+    "evidence": "museu_cinema_pista",
+    "reward": 1
+  }
+}
