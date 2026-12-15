@@ -296,34 +296,20 @@ static void cw_draw_badge_icon(int b, int x, int y, int earned) {
     if (gleam) fill_rect(g_fb, x + 3, y + 3, 2, 2, RGB565(255, 255, 255));
 }
 
-/* Every NPC / Friend in Teresina, Japan & USA carries their own Game Achievement Badges! */
-static uint32_t cw_npc_badge_mask(const char *speaker) {
-    if (!speaker || !speaker[0]) return 0;
-    if (strstr(speaker, "Téo") || strstr(speaker, "Ninja")) return (1u<<3)|(1u<<2)|(1u<<4);
-    if (strstr(speaker, "Dito") || strstr(speaker, "Potato")) return (1u<<0)|(1u<<1)|(1u<<2)|(1u<<7);
-    if (strstr(speaker, "Lia")) return (1u<<1)|(1u<<0)|(1u<<15);
-    if (strstr(speaker, "Encanador") || strstr(speaker, "Plumber") || strstr(speaker, "Kyoto")) return (1u<<1)|(1u<<6)|(1u<<11);
-    if (strstr(speaker, "Ouriço") || strstr(speaker, "Speedster") || strstr(speaker, "Akihabara")) return (1u<<2)|(1u<<0)|(1u<<10);
-    if (strstr(speaker, "Caçadora") || strstr(speaker, "Hunter") || strstr(speaker, "Taito")) return (1u<<5)|(1u<<13)|(1u<<4);
-    if (strstr(speaker, "Viajante") || strstr(speaker, "Chrono")) return (1u<<6)|(1u<<8)|(1u<<14);
-    if (strstr(speaker, "Guerreiro") || strstr(speaker, "Merc") || strstr(speaker, "Shibuya")) return (1u<<8)|(1u<<9)|(1u<<16);
-    if (strstr(speaker, "Espião") || strstr(speaker, "Spy") || strstr(speaker, "Beto")) return (1u<<9)|(1u<<5)|(1u<<12);
-    if (strstr(speaker, "Portais") || strstr(speaker, "Portal") || strstr(speaker, "E3")) return (1u<<18)|(1u<<12)|(1u<<13)|(1u<<19);
-    if (strstr(speaker, "Guardião") || strstr(speaker, "Santuário") || strstr(speaker, "Museu")) return (1u<<0)|(1u<<3)|(1u<<6)|(1u<<8)|(1u<<18)|(1u<<19);
-    unsigned h = 0;
-    for (const char *p = speaker; *p; p++) h = h * 31u + (unsigned char)*p;
-    return (1u << (h % 20u)) | (1u << ((h >> 4) % 20u)) | (1u << ((h >> 8) % 20u));
+static const char *cw_game_name(int b) {
+    return (unsigned)b<CW_BADGE_COUNT ? cw_badges[b].game_label : "";
 }
 
-/* Draw the NPC's own Game Achievement Badges right in the dialogue header! */
+/* Shared play history, independent of speaker spelling and translation. */
 static void cw_badges_draw_npc_strip(const char *speaker, int right_x, int y) {
-    uint32_t mask = cw_npc_badge_mask(speaker);
+    (void)speaker;
+    uint32_t mask = cw.life.people[cw.life.speaker].played;
     if (!mask) return;
     int shown = 0;
     for (int b = 0; b < CW_BADGE_COUNT && shown < 6; b++) if (mask & (1u << b)) shown++;
     int bx = right_x - shown * 13 - 44;
     if (bx < 280) return;
-    draw_role_text(g_fb, bx, y + 1, 44, cw_lang("Insíg.", "Badges"), RGB565(172, 186, 212), TYPE_META);
+    draw_role_text(g_fb, bx, y + 1, 44, cw_lang("Fitas", "Games"), RGB565(172, 186, 212), TYPE_META);
     int px = bx + 44, drawn = 0;
     for (int b = 0; b < CW_BADGE_COUNT && drawn < 6; b++) {
         if (!(mask & (1u << b))) continue;

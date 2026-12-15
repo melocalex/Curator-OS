@@ -515,6 +515,57 @@ def district_cases(session,rooms):
     print("48 cases, evidence order, replay, game POV and restore OK")
 
 
+def native_social(session):
+    """Exercise the real controller path. Only the external launcher is stubbed."""
+    from tools.test_v56_features import save_png
+    from social import identities
+    ids=identities()
+    lib=session.lib
+    def tap(key=-1):
+        for frame in range(7):
+            session.btn_mask=1<<key if frame==0 and key>=0 else 0
+            session.step_packet()
+    lib.curator_qa_world_restart()
+    require(lib.curator_qa_world_scene(80,9,22,17),"Téo at CSU")
+    tap()
+    tap(8)
+    tap(9)
+    first=lib.curator_qa_tip()
+    require(0<first<=20,"Ask for a tip")
+    save_png(session.last_rgb565,640,480,OUT/"native-tip.png")
+    before=lib.curator_qa_bond(ids["teo_mk"])
+    tap(8)
+    require(lib.curator_qa_tip()>>8==first,"Tip opens matching POV")
+    tap(0)
+    require(lib.curator_qa_bond(ids["teo_mk"])==before,"Preview gave credit")
+    tap(8)
+    tap(8)
+    played=[]
+    callback=ctypes.CFUNCTYPE(ctypes.c_int,ctypes.c_char_p)(lambda key: played.append(key) or 1)
+    lib.curator_world_set_player(callback)
+    try:
+        tap(8)
+        for _ in range(180):
+            if played:break
+            session.step_packet()
+    finally:
+        lib.curator_world_set_player(None)
+    after=lib.curator_qa_bond(ids["teo_mk"])
+    require(len(played)==1 and (after&255)>(before&255) and ((after>>16)&255)==first,"Accepted tip and trust")
+    require(lib.curator_qa_world_restore() and lib.curator_qa_bond(ids["teo_mk"])==after,"Social persistence")
+    tap()
+    tap(9)
+    require(0<lib.curator_qa_tip()<=20 and lib.curator_qa_tip()!=first,"Repeated tip after reload")
+    tap(0)
+    tap(0)
+    require(lib.curator_qa_world_scene(80,11,22,17),"News time")
+    tap()
+    tap(8)
+    require((lib.curator_qa_bond(ids["juninho"])>>24)&255==ids["teo_mk"],"News did not reach Juninho")
+    tap(0)
+    print("Native tips, POV, accepted launch, trust, reload, rotation and news OK")
+
+
 def native(rooms):
     sys.path.insert(0,str(ROOT.parent))
     from studio import emulator
@@ -555,6 +606,7 @@ def native(rooms):
         letters(session,rooms)
         mission(session, rooms)
         traverse(session,rooms)
+        native_social(session)
         buf = ctypes.create_string_buffer(4096)
         lib.curator_qa_mem_report(buf,len(buf))
         mem = json.loads(buf.value)

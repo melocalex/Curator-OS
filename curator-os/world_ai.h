@@ -19,11 +19,12 @@ static void cw_ai_step_social(void) {
 
         /* 1. Weather-adapted walking pace: hurry during tropical rain, relaxed in 39C heat! */
         int base_step = cw.pack->npc_frames[s->pace < 3 ? s->pace : 0];
+        if (n->step>0) continue;
         if (rain) n->step_max = base_step > 6 ? (base_step * 2) / 3 : base_step;
         else if (heat >= 2) n->step_max = base_step + 4;
         else n->step_max = base_step;
 
-        if (n->step > 0) continue;
+
 
         /* 2. Player proximity awareness: nearby paused/idle NPCs turn to look at you! */
         int pdx = cw.pos.x - n->x, pdy = cw.pos.y - n->y;
@@ -42,6 +43,8 @@ static void cw_ai_step_social(void) {
                 if (!o->sprite_base || !cw_spot_active_now(o) || on->step > 0) continue;
                 int dx = on->x - n->x, dy = on->y - n->y;
                 if (abs(dx) + abs(dy) <= 2) {
+                    cw_spread(s->identity,o->identity);
+                    cw_spread(o->identity,s->identity);
                     n->wait = 54;
                     on->wait = 54;
                     if (abs(dx) >= abs(dy)) { n->dir = dx >= 0 ? 2 : 3; on->dir = dx >= 0 ? 3 : 2; }

@@ -71,6 +71,7 @@ typedef struct {
     uint8_t lamps[CW_LAMPS][5];
 } CwMap; /* fixed layout shared with build.py */
 typedef struct { uint8_t indoor, parent, wind_delay, district; CwLabel name; uint8_t map_off[4], map_crc[4]; } CwRoomMeta; /* 16 bytes */
+typedef struct { uint8_t games[3], social, competitive, curiosity, contact, active; } CwProfile;
 typedef struct { uint16_t reply[3], reunion, rain; uint8_t cooldown, days, count; } CwMind;
 typedef struct { uint32_t minute, seed; uint8_t room, last, remaining, pad; } CwFriend;
 typedef struct { uint8_t room, tx, ty, dir, mins, line, pad[2]; CwLabel name, desc; } CwBusStop;
@@ -91,6 +92,7 @@ typedef struct {
     char strings[131072];
     uint8_t walk_frames, run_frames, bike_frames, gait_frames, features, npc_frames[3];
     struct { uint8_t id, witness, evidence, reward; } cases[CW_ROOMS];
+    CwProfile profiles[256];
     CwMind minds[256];
     uint8_t flag_count, buffer_frames, start_day, capability;
     struct { uint8_t credits, capacity, days, price, count, owner, clerk, pad, games[24]; } rental;
@@ -136,15 +138,16 @@ typedef struct {
     uint8_t  portal_y, xray_on, finale_seen, letters;
 } CwHistory;
 typedef struct {
+    uint16_t last_node;
+    uint8_t visits, trust, rivalry, news, source, favorite;
+    uint32_t last_chat, played;
+} CwBond;
+typedef struct {
     uint16_t node;
     uint8_t speaker, last_game;
     uint32_t played, suggested, news_time;
     uint8_t news, origin, reputation[3], reserved[3];
-    struct {
-        uint16_t last_node;
-        uint8_t visits, trust, rivalry, news, source, favorite;
-        uint32_t last_chat, suggested;
-    } people[256];
+    CwBond people[256];
 } CwLife;
 enum { CW_CASES=48 };
 typedef struct {
@@ -199,7 +202,7 @@ static struct {
     int bus_menu, bus_idx, bus_ride, bus_dest;
     int pirate_menu, pirate_idx, pirate_haggled;
     int school_menu, school_idx, school_q;
-    int active_node;
+    int active_node, tip, recommended_by;
     int rental, rental_idx, reserved_game;
     int card, reel, elapsed;
     CwDoor door;
@@ -459,6 +462,7 @@ static int cw_read_room(int room) {
 
 #include "world_offers.h"
 #include "world_memory.h"
+#include "world_life.h"
 
 static void cw_unavailable(void) {
     cw_close();
@@ -617,10 +621,7 @@ static void cw_update_world_life(void) {
                 n->patrol_idx = (n->patrol_idx + 1) % s->patrol_len;
                 n->wait = 35 + (int)(r % 65);
             } else {
-                if ((r & 3) == 0 && s->patrol_len > 2)
-                    n->patrol_idx = (int)((r >> 2) % (uint32_t)s->patrol_len);
-                else
-                    n->patrol_idx = (n->patrol_idx + 1) % s->patrol_len;
+                n->patrol_idx=cw_next_stop(s,n,r);
                 int base_w = s->patrol_wait ? s->patrol_wait : 40;
                 n->wait = (base_w / 2) + (int)((r >> 5) % (uint32_t)(base_w + 30));
             }
@@ -1111,6 +1112,15 @@ static void cw_input(void) {
     }
     if (cw.active_node) {
         CwNode *n = &cw.pack->nodes[cw.active_node];
+        if (cw.tip) {
+            if (b) cw.tip=0;
+            else if (a) {
+                cw_badge_open_game_pov(cw.tip-1);
+                if (cw.game_pov) cw.recommended_by=cw.life.speaker;
+            } else if (input_was_pressed(FROG_BTN_X)) cw_tip_next();
+            return;
+        }
+        if (cw.life.speaker && input_was_pressed(FROG_BTN_X)) { cw_tip_next(); return; }
         if (b) {
             cw.active_node = cw.pos.node = cw.pos.choice = 0;
             curator_sfx(CSFX_BACK, g_prefs.ui_sounds);
@@ -1144,6 +1154,10 @@ static void cw_input(void) {
             if (idx >= 0 && idx < CW_SPOTS && (s->anim_kind == 2 || s->anim_kind == 4))
                 cw.npc[idx].dir = cw.pos.dir ^ 1;
             cw.pos.portrait = s->portrait;
+            cw.life.speaker=s->identity;
+            cw.tip=cw.recommended_by=0;
+            cw_community_tick();
+            cw_bond(s->identity);
             int visit=cw_new_visit(s);
             unsigned node = cw_greeting(s, c3_rd16(s->node[cw.pos.stage]));
             if (s->identity && s->identity < 32) cw.prog.talked_npcs |= (1u << s->identity);
@@ -1372,8 +1386,10 @@ static void cw_panel(const CuratorPalette *P, int x, int y, int w, int h) {
     fill_rect(g_fb, x + 4, y + 6, w - 8, h - 12, P->surface);
 }
 
+#include "world_tips.h"
 static void cw_dialogue(const CuratorPalette *P) {
     CwNode *n = &cw.pack->nodes[cw.active_node];
+    if (cw.tip) { cw_draw_tip(P,n); return; }
     int opts = *cw_label(&n->choice[0].label) ? (*cw_label(&n->choice[1].label) ? 2 : 1) : 0;
     int face = cw.pos.portrait != 0, x = face ? 126 : 34;
     int option = typo_spec(TYPE_ACTION).line_h + 6;
@@ -1399,7 +1415,8 @@ static void cw_dialogue(const CuratorPalette *P) {
                        cw.pos.choice == i ? P->focus : P->text, TYPE_ACTION);
     }
     int fx = draw_action_hint(g_fb, P, x, bottom - 32, glyph_confirm(), opts ? cw_lang("Escolher", "Choose") : cw_lang("Fechar", "Close"));
-    if (opts) draw_action_hint(g_fb, P, fx, bottom - 32, glyph_back(), cw_lang("Sair da conversa", "End chat"));
+    if (opts) fx=draw_action_hint(g_fb,P,fx,bottom-32,glyph_back(),cw_lang("Sair","Leave"));
+    if (cw.life.speaker) draw_action_hint(g_fb,P,fx,bottom-32,"X",cw_lang("Pedir dica","Game tip"));
 }
 
 static void cw_book_quests(const CuratorPalette *P);

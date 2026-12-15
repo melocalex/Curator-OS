@@ -81,7 +81,7 @@ static int cw_read_save(const char *name, CwSave *s, uint32_t *stamp) {
         memset(s->extra,0,sizeof(s->extra));
         return s->version==5 && s->social.count<=CW_OFFERS && crc==c3_crc32((uint8_t*)s,len-4);
     }
-    return s->version==6 && s->social.count<=CW_OFFERS &&
+    return s->life.last_game<=20 && s->life.news<=20 && s->version==6 && s->social.count<=CW_OFFERS &&
            s->checksum==c3_crc32((uint8_t*)s,sizeof(*s)-4);
 }
 
@@ -129,7 +129,7 @@ static void cw_restore(void) {
     cw.pos=(CwPosition){0,cw.pack->spawn_x,cw.pack->spawn_y,cw.pack->spawn_dir,0,0,0,0};
     cw.minute=c3_rd16(cw.pack->start)%1440;
     cw.flags=cw.day=cw.mute=0;
-    cw.active_node=0;
+    cw.tip=cw.recommended_by=cw.active_node=0;
     memset(&cw.life,0,sizeof(cw.life));
     memset(cw.memory,0,sizeof(cw.memory));
     memset(&cw.social,0,sizeof(cw.social));

@@ -9,6 +9,7 @@ static int cw_tick(void) {
     int raining=cw_rain(cw_map());
     if (++cw.minute==1440) { cw.minute=0; cw.day++; }
     cw_dispatch_offers();
+    cw_community_tick();
     if (!raining && cw_rain(cw_map())) cw.rain_events++;
     /* Live 1996 Teresina World Situations triggered cleanly on key clock milestones! */
     {

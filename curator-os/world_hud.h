@@ -103,7 +103,12 @@ static void cw_check_achievements(void) {
     if (streets >= 3) cw_unlock_ach(0);
     if (streets >= 11) cw_unlock_ach(1);
     if (indoors >= 8) cw_unlock_ach(2);
-    if (cw_popcount32(cw.prog.talked_npcs) >= 8) cw_unlock_ach(3);
+    if (!(cw.prog.achievements & (1u<<3))) {
+        int known=0;
+        for (int id=1;id<256 && known<8;id++)
+            if (cw.life.people[id].last_chat || (id<32 && (cw.prog.talked_npcs&(1u<<id)))) known++;
+        if (known>=8) cw_unlock_ach(3);
+    }
     if (cw.prog.bike_steps >= 40) cw_unlock_ach(4);
     if (cw.prog.rain_steps >= 8) cw_unlock_ach(5);
     if (cw.prog.heat_steps >= 12) cw_unlock_ach(6);

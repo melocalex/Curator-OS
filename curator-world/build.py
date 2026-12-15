@@ -553,7 +553,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         + 4 * 2 * 4 + 15 * 5 + 1
         + 4 + 8 * 6 + 4 * 388
         + 12
-        + CW_STRINGS + 8 + CW_ROOMS*4 + 256*14 + 4 + 32 + 256*6 + 4 + CW_BUS_STOPS * 16 + 8 + 20 + 8
+        + CW_STRINGS + 8 + CW_ROOMS*4 + 256*8 + 256*14 + 4 + 32 + 256*6 + 4 + CW_BUS_STOPS * 16 + 8 + 20 + 8
     )
     tail_offset = 12 + pack_size
     tail_chunks: list[bytes] = []
@@ -824,7 +824,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         + fixed(bytes(strings), CW_STRINGS)
         + bytes([t["walk_frames"],t["run_frames"],t["bike_frames"],t["gait_frames"],
                  int(t["bike_enabled"]) | (int(t["shadows"]) << 1),*t["npc_frames"]])
-        + casebook + social.brains(node_keys) + bytes([len(flags),t.get("input_buffer",24),5,2]) + fixed(rental_data,32)
+        + casebook + social.profiles(data["nodes"]) + social.brains(node_keys) + bytes([len(flags),t.get("input_buffer",24),5,2]) + fixed(rental_data,32)
         + social.invitations(game_keys,games,node_keys)
         + struct.pack("<4B", len(bus_stops), 0, 0, 0)
         + fixed(bytes(bus_blob), CW_BUS_STOPS * 16)

@@ -94,3 +94,31 @@ def cases(rooms, capacity):
         blob[i*4:i*4+4] = bytes([cid,witnesses[0],clues[0],row["reward"]])
     check(len(seen)==len(spec), "Unknown case room")
     return blob
+
+
+def profiles(nodes):
+    """Compile native preferences, personality and one directed social tie per actor."""
+    config = load("profiles.json")
+    ids = identities()
+    people = config["people"]
+    check(set(people)<=set(ids), "Unknown profile actor")
+    cases = {v["witness"]:key for key,v in load("cases.json").items()}
+    blob = bytearray(256*8)
+    for name,idx in ids.items():
+        if name not in people and idx in [ids[k] for k in people]:
+            continue
+        row = people.get(name,{})
+        check(set(row)<={"style","games","contact"},name)
+        style = config["styles"][row.get("style","collector" if name in cases else "neighbor")]
+        games = list(row.get("games",style["games"]))
+        if name in cases and "games" not in row:
+            action = nodes[cases[name]+"_fim"]["options"][0][2]
+            check(action.startswith("@badge"),name)
+            games = list(dict.fromkeys([int(action[6:])]+games))[:3]
+        check(len(set(games))==len(games)==3 and all(type(g)==int and 0<=g<20 for g in games), name)
+        traits = [style[k] for k in ("social","competitive","curiosity")]
+        check(all(type(v)==int and 0<=v<=100 for v in traits),name)
+        contact = ids[row["contact"]] if "contact" in row else 0
+        check(contact!=idx,name)
+        blob[idx*8:idx*8+8] = bytes(games+traits+[contact,1])
+    return blob

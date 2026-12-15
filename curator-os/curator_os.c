@@ -1083,6 +1083,7 @@ static void cw_accepted_launch(int gi) {
     cw.prog.games_played++;
     for (int i=0;i<CW_BADGE_COUNT;i++) if (cw_badge_find_rom(i)==gi) {
         if (i==3 && cw.pos.room==80) cw.prog.owned_pirate|=1u<<31;
+        cw_game_played(i);
         cw_badge_award(i,0);
         break;
     }
@@ -4991,6 +4992,12 @@ int curator_qa_world_offers(void) {
 }
 int curator_qa_world_bag(void) { return cw.bag.credits | (cw_bag_count()<<8) | (cw.reserved_game<<16); }
 int curator_qa_world_reads(void) { return cw.frame_reads; }
+int curator_qa_tip(void) { return cw.tip | (cw.game_pov<<8); }
+int curator_qa_bond(int id) {
+    if (id<0 || id>255) return -1;
+    CwBond *b=&cw.life.people[id];
+    return b->trust | (b->rivalry<<8) | (b->favorite<<16) | (b->source<<24);
+}
 int curator_qa_dialogue(void) { return cw.active_node; }
 int curator_qa_world_save(void) { return cw_save(); }
 int curator_qa_world_searches(void) { return cw_searches; }
@@ -5063,6 +5070,7 @@ int curator_qa_world_scene(int room, int hour, int x, int y) {
     if (!cw.pack || !cw_floor_static(room,x,y)) return 0;
     cw.pos = (CwPosition){room,x,y,1,0,0,0,0};
     cw.minute = hour * 60;
+    cw.tip=cw.recommended_by=0;
     cw.active_node = cw.rental = cw.reserved_game = cw.riding = cw.crossing = cw.moving = cw.book = cw.card = cw.reel = 0;
     return cw_read_room(room);
 }
