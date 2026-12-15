@@ -177,7 +177,7 @@ def legacy_saves(lib,path):
     before=path.read_bytes()
     previous=backup.read_bytes() if backup.exists() else None
     try:
-        for version,size in enumerate((528,708,756,788),1):
+        for version,size in enumerate((528,708,756,788,840),1):
             legacy=bytearray(before[:size])
             struct.pack_into("<I",legacy,24,version)
             backup.unlink(missing_ok=True)
@@ -185,8 +185,8 @@ def legacy_saves(lib,path):
             require(lib.curator_qa_world_restore()==1,("legacy",version))
             require(lib.curator_qa_world_save()==1,"Migrate")
             current=path.read_bytes()
-            require(len(current)==844 and struct.unpack_from("<I",current,24)[0]==5,"V5 layout")
-        print("V1 through V4 migrated to V5 without backup")
+            require(len(current)>844 and struct.unpack_from("<I",current,24)[0]==6,"V6 layout")
+        print("V1 through V5 migrated to V6 without backup")
     finally:
         path.write_bytes(before)
         if previous is None:backup.unlink(missing_ok=True)
@@ -501,6 +501,8 @@ def district_cases(session,rooms):
             tap(8)
             require(lib.curator_qa_case()==expected,(r["key"],slot,expected,lib.curator_qa_case()))
             if expected==3:
+                node=lib.curator_qa_dialogue()
+                require(node>255 and lib.curator_qa_world_save() and lib.curator_qa_world_restore() and lib.curator_qa_dialogue()==node,"16-bit dialogue restore")
                 tap(8)
                 require(lib.curator_qa_case()>>8,r["key"]+" POV")
                 tap(0)

@@ -71,7 +71,7 @@ typedef struct {
     uint8_t lamps[CW_LAMPS][5];
 } CwMap; /* fixed layout shared with build.py */
 typedef struct { uint8_t indoor, parent, wind_delay, district; CwLabel name; uint8_t map_off[4], map_crc[4]; } CwRoomMeta; /* 16 bytes */
-typedef struct { uint8_t reply[3], reunion, rain, cooldown, days, count; } CwMind;
+typedef struct { uint16_t reply[3], reunion, rain; uint8_t cooldown, days, count; } CwMind;
 typedef struct { uint32_t minute, seed; uint8_t room, last, remaining, pad; } CwFriend;
 typedef struct { uint8_t room, tx, ty, dir, mins, line, pad[2]; CwLabel name, desc; } CwBusStop;
 typedef struct { uint16_t palette[16]; uint8_t pixels[80][32]; } CwSprite4;   /* 2,592 B */
@@ -90,10 +90,10 @@ typedef struct {
     uint8_t cut_off[4], cut_crc[4], holds[4];
     char strings[131072];
     uint8_t walk_frames, run_frames, bike_frames, gait_frames, features, npc_frames[3];
-    CwMind minds[33];
+    CwMind minds[256];
     uint8_t flag_count, buffer_frames, start_day, capability;
     struct { uint8_t credits, capacity, days, price, count, owner, clerk, pad, games[24]; } rental;
-    struct { uint8_t game, visits, hours, speaker; } invite[33];
+    struct { uint8_t game, visits, hours, pad; uint16_t speaker; } invite[256];
     uint8_t bus_count, bus_pad[3];
     CwBusStop bus[CW_BUS_STOPS];
     uint8_t hist_off[4], hist_crc[4];
@@ -134,6 +134,17 @@ typedef struct {
     uint8_t  radio_station, weather_override, portal_room, portal_x;
     uint8_t  portal_y, xray_on, finale_seen, letters;
 } CwHistory;
+typedef struct {
+    uint16_t node;
+    uint8_t speaker, last_game;
+    uint32_t played, suggested, news_time;
+    uint8_t news, origin, reputation[3], reserved[3];
+    struct {
+        uint16_t last_node;
+        uint8_t visits, trust, rivalry, news, source, favorite;
+        uint32_t last_chat, suggested;
+    } people[256];
+} CwLife;
 enum { CW_CASE_FIRST=122, CW_CASES=48 };
 typedef struct {
     uint32_t visited;
@@ -173,7 +184,8 @@ static struct {
     int minute, tick, anim_frame, mute;
     uint8_t wind_delay[CW_ROOMS];
     uint32_t flags, car_rng, day, save_stamp;
-    CwFriend memory[33];
+    CwFriend memory[256];
+    CwLife life;
     int turn, streak, last_dir, rain_events, frame_reads, bike_wait, longest_wait, hold_x;
     CwBag bag;
     CwSocial social;
@@ -277,7 +289,7 @@ static uint32_t cw_rand(uint32_t *st) {
 }
 
 static int cw_spot_active_now(const CwSpot *s) {
-    if (!s->w || s->identity>32) return 0;
+    if (!s->w) return 0;
     unsigned days=cw.pack->minds[s->identity].days;
     if ((days&127) && !(days & (1u<<((cw.day+cw.pack->start_day)%7)))) return 0;
     if (s->start_hr == 0 && (s->end_hr == 0 || s->end_hr >= 24)) return 1;

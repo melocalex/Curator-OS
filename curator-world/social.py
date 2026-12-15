@@ -1,4 +1,5 @@
 """Compile stable resident identities, schedules and dialogue rules."""
+import struct
 from composer import check, load
 
 def active(start,end,hour):
@@ -6,7 +7,9 @@ def active(start,end,hour):
 
 def identities():
     cast = list(load("cast.json"))
-    result = {name: (i + 1 if i < 32 else 0) for i, name in enumerate(cast)}
+    # build.compile_world enforces the append-only cast ledger.
+    check(len(cast)<=255,"CW05 supports 255 named identities")
+    result = {name:i+1 for i,name in enumerate(cast)}
     rules = load("friends.json")
     used = set()
     for name, rule in rules.items():
@@ -33,15 +36,15 @@ def schedules(rooms):
 
 def brains(nodes):
     ids = identities()
-    out = bytearray(33*8)
+    out = bytearray(256*14)
     for name,rule in load("friends.json").items():
         repeat = rule.get("repeat",[])
         check(len(repeat)<=3 and len(repeat)==len(set(repeat)),name)
         replies = repeat+[None]*(3-len(repeat))+[rule.get("reunion"),rule.get("rain")]
         days = rule.get("days",list(range(7)))
         check(days and all(type(d)==int and 0<=d<7 for d in days),name)
-        idx = ids[name]*8
-        out[idx:idx+8] = bytes([nodes.index(n)+1 if n else 0 for n in replies]+
+        idx = ids[name]*14
+        out[idx:idx+14] = struct.pack("<5H3Bx",*[nodes.index(n)+1 if n else 0 for n in replies],*
                                [rule.get("cooldown",20),sum(1<<d for d in set(days)) | (128 if rule.get("rain_stop") else 0),len(repeat)])
     return out
 
@@ -58,7 +61,7 @@ def zones(room):
 def invitations(games, shelf, nodes):
     """One invitation per resident. References use the locked catalog slots."""
     ids=identities()
-    out=bytearray(33*4)
+    out=bytearray(256*6)
     for name,rule in load("friends.json").items():
         if "invite" not in rule:continue
         spec=rule["invite"]
@@ -66,7 +69,7 @@ def invitations(games, shelf, nodes):
         check(spec["game"] in shelf and spec["speaker"] in nodes,name)
         for field,limit in (("hours",72),("visits",20)):
             check(type(spec[field]) is int and 1<=spec[field]<=limit,name+"."+field)
-        offset=4*ids[name]
-        out[offset:offset+4]=bytes([games.index(spec["game"])+1,spec["visits"],
-                                   spec["hours"],nodes.index(spec["speaker"])+1])
+        offset=6*ids[name]
+        out[offset:offset+6]=struct.pack("<4BH",games.index(spec["game"])+1,spec["visits"],
+                                   spec["hours"],0,nodes.index(spec["speaker"])+1)
     return out

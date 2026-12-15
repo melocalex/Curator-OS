@@ -43,7 +43,7 @@ static void cw_dispatch_offers(void) {
 }
 static int cw_new_visit(const CwSpot *spot) {
     unsigned id=spot->identity;
-    if (!id || id>32 || !cw.pack->invite[id].game) return 0;
+    if (!id || !cw.pack->invite[id].game) return 0;
     CwFriend *last=&cw.memory[id];
     return last->room!=cw.pos.room+1 || last->minute/1440!=cw.day;
 }
@@ -51,11 +51,11 @@ static int cw_visit(const CwSpot *spot) {
     unsigned id=spot->identity;
     unsigned goal=cw.pack->invite[id].visits;
     int game=cw.pack->invite[id].game-1;
-    if (!goal || game<0 || game>=CW_GAMES || cw.social.visits[id]>=goal) return 0;
-    if (cw.social.visits[id]+1<goal) { cw.social.visits[id]++; return 1; }
+    if (!goal || game<0 || game>=CW_GAMES || cw.life.people[id].visits>=goal) return 0;
+    if (cw.life.people[id].visits+1<goal) { cw.life.people[id].visits++; return 1; }
     if (cw.social.count>=CW_OFFERS || cw.bag.due[game] || cw_offer_index(game)>=0 ||
         !cw_stocked(game) || cdb3_find_id(cw_string(cw.pack->games[game]))<0) return 0;
-    cw.social.visits[id]=goal;
+    cw.life.people[id].visits=goal;
     unsigned start=(cw.day+1)*1440u+480;
     cw.social.queue[cw.social.count++]=(CwOffer){
         start,start+60u*cw.pack->invite[id].hours,id,game,0,cw.pos.room
@@ -79,7 +79,7 @@ static void cw_reconcile(int legacy) {
     }
     for (int i=cw.social.count-1;i>=0;i--) {
         CwOffer *o=&cw.social.queue[i];
-        if (!o->actor || o->actor>32 || o->game>=CW_GAMES || !cw_stocked(o->game) ||
+        if (!o->actor || o->game>=CW_GAMES || !cw_stocked(o->game) ||
             cw.pack->invite[o->actor].game!=o->game+1 || (unsigned)cw.pack->invite[o->actor].speaker>=CW_NODES ||
             cw.bag.due[o->game] || cw_offer_index(o->game)!=i ||
             cdb3_find_id(cw_string(cw.pack->games[o->game]))<0) cw_drop_offer(i);

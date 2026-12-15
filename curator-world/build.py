@@ -552,7 +552,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         + 4 * 2 * 4 + 15 * 5 + 1
         + 4 + 8 * 6 + 4 * 388
         + 12
-        + CW_STRINGS + 8 + 33*8 + 4 + 32 + 33*4 + 4 + CW_BUS_STOPS * 16 + 8 + 20 + 8
+        + CW_STRINGS + 8 + 256*14 + 4 + 32 + 256*6 + 4 + CW_BUS_STOPS * 16 + 8 + 20 + 8
     )
     tail_offset = 12 + pack_size
     tail_chunks: list[bytes] = []

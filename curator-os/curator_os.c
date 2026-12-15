@@ -4991,6 +4991,7 @@ int curator_qa_world_offers(void) {
 }
 int curator_qa_world_bag(void) { return cw.bag.credits | (cw_bag_count()<<8) | (cw.reserved_game<<16); }
 int curator_qa_world_reads(void) { return cw.frame_reads; }
+int curator_qa_dialogue(void) { return cw.active_node; }
 int curator_qa_world_save(void) { return cw_save(); }
 int curator_qa_world_searches(void) { return cw_searches; }
 int curator_qa_world_wait(void) { return cw.longest_wait; }
