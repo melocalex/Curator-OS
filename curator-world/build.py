@@ -20,6 +20,7 @@ if str(ROOT) not in sys.path:
 
 from composer import compose_all_rooms
 import weather
+import social
 
 CW_ROOMS = 24
 CW_SPRITES = 80
@@ -63,14 +64,31 @@ def read(name: str):
         if len(obj) != len(pairs):
             raise ValueError(f"Duplicate key in {name}")
         return obj
-    return json.loads((ROOT / name).read_text(encoding="utf8"), object_pairs_hook=unique)
+    from fields import validate
+    return validate(ROOT / name, json.loads((ROOT / name).read_text(encoding="utf8"), object_pairs_hook=unique))
 
 
 def publish(path: Path, data: bytes):
     path.parent.mkdir(parents=True, exist_ok=True)
+    import os
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as f:
-        f.write(data)
-    Path(f.name).replace(path)
+        tmp=Path(f.name)
+        try:
+            f.write(data)
+            f.flush()
+            os.fsync(f.fileno())
+        except Exception:
+            tmp.unlink(missing_ok=True)
+            raise
+    try:
+        tmp.replace(path)
+        directory=os.open(path.parent,os.O_RDONLY)
+        try:
+            os.fsync(directory)
+        finally:
+            os.close(directory)
+    finally:
+        tmp.unlink(missing_ok=True)
 
 
 def require(ok, message: str):
@@ -206,6 +224,7 @@ def tuning():
     for k,lo,hi in (("walk_frames",2,24),("run_frames",2,24),("bike_frames",2,24),
                     ("gait_frames",4,120),("traffic_percent",25,300),("bike_height",32,78)):
         require(type(t[k]) is int and lo <= t[k] <= hi, f"{k}: expected {lo}..{hi}")
+    require(1<=t.get("input_buffer",24)<=24,"input_buffer")
     require(type(t["shadows"]) is bool, "shadows must be boolean")
     require(type(t["bike_enabled"]) is bool, "bike_enabled must be boolean")
     require(len(t["npc_frames"])==3 and all(type(n) is int and 3<=n<=60 for n in t["npc_frames"]), "npc_frames")
@@ -384,6 +403,20 @@ def indexed(im, transparent=True):
 
 
 def terrain(im):
+    import hashlib, inspect, PIL
+    version = PIL.__version__ + str(im.size) + "".join(inspect.getsource(f) for f in (pixels_rgb565,indexed,_terrain))
+    key = hashlib.sha256(version.encode()+im.convert("RGB").tobytes()).hexdigest()
+    path = ROOT.parent/"build/world-cache"/key
+    if path.is_file():
+        data=path.read_bytes()
+        if data[:32]==hashlib.sha256(data[32:]).digest():
+            return data[32:]
+    raw=_terrain(im)
+    publish(path,hashlib.sha256(raw).digest()+raw)
+    return raw
+
+
+def _terrain(im):
     raw = indexed(im, False)
     pixels = Image.frombytes("L",im.size,raw[512:])
     tiles, refs = {}, bytearray()
@@ -404,6 +437,9 @@ def episode(rooms=None):
         game = person.get("game")
         opts = [["Jogar","Play","!"+game],["Ver ficha","Details","?"+game]] if game else []
         data["nodes"][key] = dict(who=person["label"],pt=person["pt"],en=person["en"],options=opts)
+    from diagnostics import render
+    for key,node in data["nodes"].items():
+        data["nodes"][key]=render(node,data.get("bindings",{}))
     expand(data, rooms if rooms is not None else compose_all_rooms(),lock["milestones"])
     # Merge generated records into published slots, with new content at the end.
     for field in ("nodes","milestones"):
@@ -427,6 +463,8 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
     sprites, portraits, cars, cast_meta = build_cast_and_cars(direction)
     validate_cw05(rooms, data, cast_meta)
 
+    social.schedules(rooms)
+    identities = social.identities()
     room_keys = [r["key"] for r in rooms]
     node_keys = list(data["nodes"].keys())
     game_keys = list(data["games"].keys())
@@ -478,7 +516,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         + 4 * 2 * 4 + 15 * 5 + 1
         + 4 + 8 * 6 + 2 * 388
         + 12
-        + CW_STRINGS + 8
+        + CW_STRINGS + 8 + 33*8 + 4 + 32
     )
     tail_offset = 12 + pack_size
     tail_chunks: list[bytes] = []
@@ -517,6 +555,9 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
             for x in range(cols):
                 floor_bytes[y * CW_MAX_COLS + x] = r["floor"][y][x]
 
+        for tile,bits in social.zones(r):
+            if floor_bytes[tile]:
+                floor_bytes[tile] |= bits
         doors_blob = bytearray()
         for dx, dy, dw, dh, dest, tx, ty, exit_dir in r["doors"]:
             doors_blob.extend(struct.pack("<8B", dx, dy, dw, dh, room_keys.index(dest), tx, ty, exit_dir))
@@ -536,7 +577,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
                                           sx, sy, sw, sh,
                                           sbase, anim_kind, pid, facing,
                                           plen, 42, solid, pace,
-                                          sh0, eh0, frames, 0,
+                                          sh0, eh0, frames, identities.get(actor,0),
                                           *pxs, *pys))
             spots_blob.extend(label(sp_label))
             spots_blob.extend(struct.pack("<4B", *node_ids))
@@ -544,7 +585,9 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         lanes_blob = bytearray()
         for ly, ldir, lspd, lmask in r.get("lanes", [])[:CW_LANES]:
             lspd = max(1,min(12,round(lspd*t["traffic_percent"]/100)))
-            lanes_blob.extend(struct.pack("<HBBBB2x", ly, ldir, lspd, lmask, 1))
+            a,b = r["closures"][len(lanes_blob)//8]
+            require(0<=a<24 and 0<=b<=24, "Invalid lane closure")
+            lanes_blob.extend(struct.pack("<H6B", ly, ldir, lspd, lmask, 1,a,b))
 
         lamps_blob = bytearray()
         for lx, ly, lr in r.get("lamps", []):
@@ -574,7 +617,9 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         opts = bytearray()
         for pt, en, target in n["options"]:
             require(target and (not target.startswith("+") or re.fullmatch(r"\+[123]:[a-z0-9_]+",target)), nk)
-            if target == "@bike":
+            if target in ("@browse","@bag"):
+                action,dest=(7 if target=="@browse" else 8),0
+            elif target == "@bike":
                 if not t["bike_enabled"]:
                     continue
                 action, dest = 6, 0
@@ -587,7 +632,13 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
             else:
                 action = 0
                 dest = node_keys.index(target) + 1
-            opts.extend(pair(pt, en) + struct.pack("<4B", action, dest, 0, 0))
+            reward=n.get("reward_if") if action==5 else None
+            alternate = game_keys.index(reward["game"]) if reward else 0
+            switch = flag(reward["flag"]) if reward else 0
+            if "on_exit" in n:
+                require(action<4 and n["on_exit"] in flags,nk)
+                switch=flag(n["on_exit"])
+            opts.extend(pair(pt, en) + struct.pack("<4B", action, dest, switch, alternate))
         condition = n.get("requires")
         if isinstance(condition,list):
             require(condition and len(set(condition))==len(condition) and all(k in flags for k in condition),nk)
@@ -595,7 +646,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         else:
             bits = flag(condition)
         logic = bytes([bits & 255,node_keys.index(n["otherwise"])+1 if condition else 0,
-                       flag(n.get("grant")),bits >> 8])
+                       flag(n.get("grant")) | (128 if n.get("any_of") else 0),bits >> 8])
         node_records.extend(label(n["who"]) + pair(n["pt"], n["en"]) + fixed(bytes(opts), 2 * 8) + logic)
 
     games_blob = b"".join(string(data["games"][gk]) for gk in game_keys)
@@ -616,6 +667,15 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
                            bytes([flag(m.get("until"))]) for m in milestones.values()),76)
     edition = int(direction["save_edition"], 16) ^ 0xC5050001
 
+    rental=data["rental"]
+    games=rental["games"]
+    require(len(set(games))==len(games) and 1<=len(games)<=24 and
+            1<=rental["capacity"]<=len(games) and 1<=rental["days"]<=30 and
+            0<=rental["price"]<=rental["credits"]<=255,"Rental terms")
+    require(game_keys[:len(ids.get("games",[]))]==ids.get("games",[]),"Reordered games")
+    rental_data=bytes([rental["credits"],rental["capacity"],rental["days"],rental["price"],
+                       len(games),room_keys.index("loja"),node_keys.index("rent_desk")+1,0]+
+                       [game_keys.index(k) for k in games])
     pack = (
         spr_blob
         + port_blob
@@ -630,6 +690,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         + fixed(bytes(strings), CW_STRINGS)
         + bytes([t["walk_frames"],t["run_frames"],t["bike_frames"],t["gait_frames"],
                  int(t["bike_enabled"]) | (int(t["shadows"]) << 1),*t["npc_frames"]])
+        + social.brains(node_keys) + bytes([len(flags),t.get("input_buffer",24),5,1]) + fixed(rental_data,32)
     )
     require(len(pack) == pack_size, f"Pack size mismatch {len(pack)} != {pack_size}")
     header = struct.pack("<4sII", b"CW05", len(pack), zlib.crc32(pack))

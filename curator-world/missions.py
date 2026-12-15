@@ -14,26 +14,53 @@ def graph(steps):
     ids = [identifier(s["id"]) for s in steps]
     check(len(set(ids)) == len(ids), "Duplicate step ID")
     deps = {}
+    either = set()
     for i, step in enumerate(steps):
         before = step.get("after", ids[max(i-1,0):i])
+        if "any" in step:
+            check("after" not in step and step["any"],"Choose any or after")
+            before=step["any"]
+            either.add(ids[i])
         check(isinstance(before,list) and all(k in ids for k in before) and
               len(set(before))==len(before), f"{ids[i]}: invalid dependencies {before}")
         deps[ids[i]] = before
     masks = [sum(1 << ids.index(k) for k in deps[key]) for key in ids]
     goal = (1 << len(ids))-1
     paths = {0:1}
+    ancestors=set()
+    pending=[ids[-1]]
+    while pending:
+        current=pending.pop()
+        if current not in ancestors:
+            ancestors.add(current)
+            pending.extend(deps[current])
+    check(ancestors==set(ids),"Reward can bypass a required step")
+    visiting=set()
+    checked=set()
+    def visit(key):
+        check(key not in visiting,"Dependency cycle")
+        if key not in checked:
+            visiting.add(key)
+            for dep in deps[key]: visit(dep)
+            visiting.remove(key)
+            checked.add(key)
+    visit(ids[-1])
+    wins=0
     for state in range(goal):
         if state not in paths:
             continue
         for i, needed in enumerate(masks):
             bit = 1 << i
-            if (state & bit) or state & needed != needed:
+            ready = bool(state & needed) if ids[i] in either else state & needed == needed
+            if (state & bit) or not ready:
                 continue
             nxt = state | bit
-            check(i != len(ids)-1 or nxt == goal, "Reward can bypass a required step")
+            if i==len(ids)-1:
+                wins+=paths[state]
+                continue
             paths[nxt] = paths.get(nxt,0)+paths[state]
-    check(goal in paths, "Dependency cycle")
-    return dict(dependencies=deps,orders=paths[goal],states=len(paths),reward=ids[-1])
+    check(wins,"No reachable ending")
+    return dict(dependencies=deps,any_of=sorted(either),orders=wins,states=len(paths)+1,reward=ids[-1])
 
 
 def install(data, rooms, quest, spec):
@@ -50,9 +77,10 @@ def install(data, rooms, quest, spec):
     for i, (key, step) in enumerate(zip(keys, steps)):
         final = i == len(steps)-1
         fields = {"id", "room", "at", "pt", "en"} | (set() if final else {"hint"})
-        check(set(step)-{"after"} == fields, f"{key}: expected {sorted(fields)}")
+        check(set(step)-{"after","any","reward_if"} == fields, f"{key}: expected {sorted(fields)}")
         check(key not in nodes and key not in flags, f"{key}: duplicate step")
-        room = rooms.get(step["room"])
+        from composer import room_id
+        room = rooms.get(room_id(step["room"]))
         check(room is not None, f"{key}: unknown room {step['room']}")
         target = step["at"]
         matches = [s for s in room["spots"] if s[9] == [target]]
@@ -64,12 +92,18 @@ def install(data, rooms, quest, spec):
         required = [f"q_{quest}_{k}" for k in deps[step["id"]]]
         if required:
             node.update(requires=required[0] if len(required)==1 else required, otherwise=target)
+        if "any" in step:
+            node["any_of"]=True
+        if "reward_if" in step:
+            rule=step["reward_if"]
+            check(final and rule["game"] in data["games"] and rule["flag"] in flags,key)
+            node["reward_if"]=rule
         nodes[key] = node
         flags[key] = {}
         if not final:
             hint = step["hint"]
             check(isinstance(hint,dict) and set(hint)=={"pt","en"}, f"{key}: expected pt/en hint")
-            flags[key] = dict(hint, until=keys[-1] if any("after" in s for s in steps) else keys[i+1])
+            flags[key] = dict(hint, until=keys[-1] if any("after" in s or "any" in s for s in steps) else keys[i+1])
         matches[0][9][:] = [key]
 
 

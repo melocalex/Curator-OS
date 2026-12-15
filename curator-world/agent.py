@@ -27,7 +27,7 @@ def encode(obj):
 
 def index():
     data = build.episode()
-    return dict(scenes=composer.load("index.json"),cast=list(composer.load("cast.json")),
+    return dict(games=list(data["games"]),scenes=composer.load("index.json"),cast=list(composer.load("cast.json")),
                 nodes=list(data["nodes"]),
                 milestones=list(data.get("milestones",{})))
 
@@ -37,7 +37,14 @@ def sources():
     names.update(s["file"] for s in build.read("direction.json")["assets"].values())
     names.add("traffic_cars.png")
     names.update(p[0] for p in composer.load("portraits.json"))
-    return {Path(name).stem:name for name in sorted(names)}
+    indexed={}
+    for name in sorted(names):
+        key=Path(name).stem
+        if key in indexed:
+            key=str(Path(name).with_suffix("")).replace("/","_")
+        build.require(key not in indexed, f"Duplicate source {key}")
+        indexed[key]=name
+    return indexed
 
 
 def jobs(files):
@@ -139,6 +146,12 @@ def main():
     if args.png or args.action=="adopt":
         build.require(args.png and args.asset and args.source and args.action in ("review","adopt"),
                       "Supply --asset, --png and --source with review or adopt")
+    import batches
+    with batches.locked(composer.WORLD,WORK,build.publish):
+        promote(files,args)
+
+
+def promote(files,args):
     previous = build.read("ids.json")
     for k,values in index().items():
         build.require(values[:len(previous[k])] == previous[k],f"Do not reorder {k}")

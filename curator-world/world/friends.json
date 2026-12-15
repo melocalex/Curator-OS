@@ -1,0 +1,51 @@
+{
+  "socorro": {"rain_stop":true},
+  "mauro": {"days":[0,1,2,3,4,5]},
+  "juninho": {
+    "repeat": [
+      "juninho_placar",
+      "gol",
+      "explosao"
+    ],
+    "reunion": "juninho_encontro",
+    "rain": "juninho_chuva",
+    "cooldown": 20
+  },
+  "pedrinho": {
+    "repeat": [
+      "pedrinho_dupla",
+      "explosao",
+      "gol"
+    ],
+    "cooldown": 30
+  },
+  "lucia": {
+    "repeat": [
+      "lucia_vento",
+      "piloto",
+      "veloz"
+    ],
+    "rain": "lucia_chuva",
+    "cooldown": 20
+  },
+  "antonio": {
+    "repeat": [
+      "veloz",
+      "piloto",
+      "gol"
+    ],
+    "cooldown": 15
+  },
+  "nanda": {
+    "reunion": "nanda_rua",
+    "cooldown": 10
+  },
+  "lia": {
+    "aliases": [
+      "lia_cook",
+      "lia_play",
+      "lia_chair",
+      "lia_fora"
+    ]
+  }
+}

@@ -8,6 +8,15 @@ OUT="$ROOT/build"
 mkdir -p "$OUT"
 
 TARGET="${1:-both}"
+tools=(brew python3)
+[[ "$TARGET" == mips ]] || tools+=(clang sdl2-config)
+[[ "$TARGET" == mac ]] || tools+=(zig)
+for tool in "${tools[@]}"; do
+  command -v "$tool" >/dev/null || { echo "Missing $tool" >&2; exit 1; }
+done
+test -f "$FSRC/platform_sd.h" || { echo "Missing frogui-src" >&2; exit 1; }
+PYTHONPATH="$OUT/world-deps:${PYTHONPATH:-}" python3 -c 'import PIL'
+
 
 PYTHONPATH="$OUT/world-deps:${PYTHONPATH:-}" python3 "$ROOT/curator-world/build.py"
 FT_INC="$(brew --prefix freetype)/include/freetype2"

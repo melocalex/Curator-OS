@@ -102,9 +102,9 @@
       "x": 15,
       "y": 12,
       "interaction": {
-        "label": "Jogos / Games",
+        "label": "Aluguel / Rental",
         "nodes": [
-          "escolher"
+          "rent_desk"
         ]
       }
     },

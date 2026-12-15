@@ -1,0 +1,57 @@
+"""Compile stable resident identities, schedules and dialogue rules."""
+from composer import check, load
+
+def active(start,end,hour):
+    return start <= hour < end if start < end else hour >= start or hour < end
+
+def identities():
+    cast = list(load("cast.json"))
+    check(len(cast)<=32,"32 resident identities maximum")
+    result = {name:i+1 for i,name in enumerate(cast)}
+    rules = load("friends.json")
+    used = set()
+    for name, rule in rules.items():
+        check(name in result and set(rule)<={"repeat","reunion","rain","cooldown","aliases","days","rain_stop"},name)
+        for alias in rule.get("aliases",[]):
+            check(alias in result and alias not in used and alias not in rules,alias)
+            used.add(alias)
+            result[alias]=result[name]
+    return result
+
+def schedules(rooms):
+    ids = identities()
+    seen = {}
+    for room in rooms:
+        for spot in room["spots"]:
+            if not spot[4]:
+                continue
+            for hour in range(24):
+                if active(spot[11],spot[12],hour):
+                    key = ids[spot[4]],hour
+                    check(key not in seen, f"{spot[4]} at {hour}h in {seen.get(key)} and {room['key']}")
+                    seen[key] = room["key"]
+    return seen
+
+def brains(nodes):
+    ids = identities()
+    out = bytearray(33*8)
+    for name,rule in load("friends.json").items():
+        repeat = rule.get("repeat",[])
+        check(len(repeat)<=3 and len(repeat)==len(set(repeat)),name)
+        replies = repeat+[None]*(3-len(repeat))+[rule.get("reunion"),rule.get("rain")]
+        days = rule.get("days",list(range(7)))
+        check(days and all(type(d)==int and 0<=d<7 for d in days),name)
+        idx = ids[name]*8
+        out[idx:idx+8] = bytes([nodes.index(n)+1 if n else 0 for n in replies]+
+                               [rule.get("cooldown",20),sum(1<<d for d in set(days)) | (128 if rule.get("rain_stop") else 0),len(repeat)])
+    return out
+
+def zones(room):
+    for zone in room.get("zones",[]):
+        check(set(zone)<={"area","no_bike","shelter"},zone)
+        x,y,w,h = zone["area"]
+        check(0<=x<x+w<=room["w"]//32 and 0<=y<y+h<=room["h"]//32,zone)
+        bits = (4 if zone.get("no_bike") else 0)|(8 if zone.get("shelter") else 0)
+        for row in range(y,y+h):
+            for col in range(x,x+w):
+                yield row*40+col,bits

@@ -1,6 +1,7 @@
 """Validated, reversible edits to existing world data. All paths relative to world/."""
 import difflib
 import fcntl
+from contextlib import contextmanager
 import hashlib
 import json
 from pathlib import Path
@@ -57,11 +58,30 @@ def commit(world, before, after, publish):
         raise
 
 
-def run(spec, world, work, edit, encode, stage, publish, apply=False, undo=False):
+def recover(world,history,publish):
+    pending=history/"pending.json"
+    if not pending.exists(): return
+    record=json.loads(pending.read_text())
+    for name,prior in record["before"].items():
+        check(target(world,name).read_bytes() in (prior.encode(),record["after"][name].encode()),
+              f"{name}: external edit during recovery")
+    for name,prior in record["before"].items():
+        publish(target(world,name),prior.encode())
+    pending.unlink()
+
+
+@contextmanager
+def locked(world,work,publish):
     history = work/"batches"
     history.mkdir(parents=True,exist_ok=True)
     with (history/"lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
+        recover(world,history,publish)
+        yield history
+
+
+def run(spec, world, work, edit, encode, stage, publish, apply=False, undo=False, expected=None):
+    with locked(world,work,publish) as history:
         if undo:
             check(isinstance(spec,str) and len(spec)==64 and all(k in "0123456789abcdef" for k in spec),"Invalid undo ID")
             record = json.loads((history/(spec+".json")).read_text())
@@ -77,7 +97,12 @@ def run(spec, world, work, edit, encode, stage, publish, apply=False, undo=False
         revision = sha(record)
         result.update(applied=apply, revision=revision, diff={name:list(difflib.unified_diff(
             before[name].decode().splitlines(),after[name].decode().splitlines(),n=1,lineterm="")) for name in before})
+        if expected:
+            check(expected==revision,"Revision changed. Review the diff again.")
         if apply:
             publish(history/(revision+".json"),record)
+            pending=history/"pending.json"
+            publish(pending,record)
             commit(world,before,after,publish)
+            pending.unlink()
         return result

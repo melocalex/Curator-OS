@@ -21,7 +21,8 @@ ROOT = build.ROOT
 
 
 def inspect(key):
-    room = load(f"rooms/{identifier(key)}.json")
+    key=composer.room_id(identifier(key))
+    room = load(f"rooms/{key}.json")
     targets = room["spots"] + [o["interaction"] for o in room["objects"] if "interaction" in o]
     used = {(s["room"],s["at"]) for p in (composer.WORLD/"missions").glob("*.json")
             for s in load("missions/"+p.name)["steps"]}
@@ -105,7 +106,7 @@ def edit(room, operations):
         elif action=="lane":
             idx = op["index"]
             check(type(idx) is int and 0<=idx<len(room["lanes"]), "Unknown lane")
-            check(set(op["set"]) <= {"y","direction","speed","cars"}, "Unknown lane field")
+            check(set(op["set"]) <= {"y","direction","speed","cars","closed"}, "Unknown lane field")
             room["lanes"][idx].update(op["set"])
         elif action=="copy":
             x,y,w,h = op["area"]
@@ -115,6 +116,18 @@ def edit(room, operations):
                   "Select only noninteractive objects")
             for o in selected:
                 room["objects"].append(dict(o,x=o["x"]+dx,y=o["y"]+dy))
+        elif action=="door":
+            check(composer.room_id(op["to"]) in load("index.json"),"Unknown destination")
+            room["doors"].append(dict(area=op["area"],to=op["to"],arrival=op["arrival"]))
+        elif action=="extend":
+            dx,dy=op["by"]
+            check(dx>=0 and dy>=0 and room["w"]+32*dx<=1280 and room["h"]+32*dy<=960,"Map size")
+            room["w"]+=32*dx
+            room["h"]+=32*dy
+            room["bounds"][2]+=dx
+            room["bounds"][3]+=dy
+            room["ground"][0][3]+=dx
+            room["ground"][0][4]+=dy
         elif action=="paint":
             room["ground"].append([op["id"],*op["area"]])
         elif action=="weather":
@@ -169,6 +182,14 @@ def backlog(status=None, priority=None, group=None):
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     commands = cli.add_subparsers(dest="action",required=True)
+    for action in ("simulate","recommend","trace"):
+        commands.add_parser(action).add_argument("file",type=Path)
+    rename=commands.add_parser("rename")
+    rename.add_argument("old")
+    rename.add_argument("new")
+    rename.add_argument("--apply",action="store_true")
+    commands.add_parser("audit")
+    commands.add_parser("uses").add_argument("prop")
     tasks = commands.add_parser("backlog")
     tasks.add_argument("--status",choices=["done","open"])
     tasks.add_argument("--priority",choices=["P0","P1","P2"])
@@ -177,6 +198,7 @@ def main():
     for action in ("batch","undo"):
         cmd = commands.add_parser(action)
         cmd.add_argument("input")
+        cmd.add_argument("--expected")
         cmd.add_argument("--apply",action="store_true")
     commands.add_parser("inspect").add_argument("room")
     npc = commands.add_parser("npc")
@@ -202,6 +224,25 @@ def main():
             sub.add_argument("png",type=Path)
         sub.add_argument("--apply",action="store_true")
     args = cli.parse_args()
+    if args.action=="rename":
+        with batches.locked(composer.WORLD,agent.WORK,build.publish):
+            aliases=load("aliases.json")
+            key=composer.room_id(identifier(args.old))
+            check(key in load("index.json") and key not in aliases,"Unknown or already renamed room")
+            aliases[key]=identifier(args.new)
+            return stage({"world/aliases.json":agent.encode(aliases)},args.apply)
+    if args.action=="simulate":
+        from events import simulate
+        return simulate(json.loads(args.file.read_text()))
+    if args.action=="recommend":
+        from discovery import recommend
+        return recommend(json.loads(args.file.read_text()),agent.WORK)
+    if args.action=="uses":
+        return [k for k in load("index.json") if any(o["prop_id"]==args.prop for o in load("rooms/"+k+".json")["objects"])]
+    if args.action in ("audit","trace"):
+        import diagnostics
+        if args.action=="trace": return diagnostics.trace(build.episode(),**json.loads(args.file.read_text()))
+        return diagnostics.audit()
     if args.action=="backlog":
         return backlog(args.status,args.priority,args.group)
     if args.action=="graph":
@@ -209,16 +250,21 @@ def main():
     if args.action in ("batch","undo"):
         undo = args.action=="undo"
         spec = args.input if undo else json.loads(Path(args.input).read_text())
-        return batches.run(spec,composer.WORLD,agent.WORK,edit,agent.encode,stage,build.publish,args.apply,undo)
+        return batches.run(spec,composer.WORLD,agent.WORK,edit,agent.encode,stage,build.publish,args.apply,undo,args.expected)
     if args.action=="inspect":
         return inspect(args.room)
     if args.action=="npc":
-        check(args.room in load("index.json") and args.actor in load("cast.json"), "Unknown room or actor")
+        check(composer.room_id(args.room) in load("index.json") and args.actor in load("cast.json"), "Unknown room or actor")
         return dict(room=args.room,actor=args.actor,x=args.x,y=args.y,label="",hours=[0,24],pt="",en="")
     if args.action=="quest":
         return quest(args.game,args.route)
     if args.action=="brief":
         return brief(args.kind,args.id,args.subject,args.width,args.height)
+    with batches.locked(composer.WORLD,agent.WORK,build.publish):
+        return import_file(args)
+
+
+def import_file(args):
     obj = json.loads(args.file.read_text())
     if args.action=="import-art":
         changes = asset(obj,args.png)
@@ -228,7 +274,7 @@ def main():
         check(not (ROOT/name).exists(), "File exists. Edit its source file.")
         changes = {name:agent.encode(obj)}
     else:
-        key = identifier(args.room if args.action=="map" else obj["key"])
+        key = composer.room_id(identifier(args.room if args.action=="map" else obj["key"]))
         check(key in load("index.json"), "Unknown room")
         filename = f"rooms/{key}.json"
         if args.action=="map":

@@ -46,10 +46,20 @@ def traverse(session, rooms):
     grid = (ctypes.c_uint8 * 1200)()
     start = rooms[0]["spawn"]
     require(lib.curator_qa_world_scene(0,8,*start[:2]),"spawn")
+    import time
+    timings=[]
+    trace=[]
+    loads=[]
     def step(button):
         for tick in range(27):
             session.btn_mask = (1<<button) if button and tick==0 else 0
+            trace.append(session.btn_mask)
+            reads=lib.curator_qa_world_reads()
+            start_ns=time.perf_counter_ns()
             session.step_packet()
+            timings.append((time.perf_counter_ns()-start_ns)//1000)
+            if lib.curator_qa_world_reads()!=reads:
+                loads.append(dict(frame=len(trace),us=timings[-1],reads=lib.curator_qa_world_reads()-reads))
     step(None)
     total = 0
     itinerary = ("lia","vila","loja","vila","casa","vila","av_juarez","banca",
@@ -94,6 +104,11 @@ def traverse(session, rooms):
             total += 1
         else:
             raise ValueError((r["key"],start,target))
+    timings.sort()
+    report=dict(loads=loads,frames=len(trace),p_us={p:timings[len(trace)*p//100] for p in (50,95,99)},
+                wait=lib.curator_qa_world_wait())
+    (OUT/"profile.json").write_text(json.dumps(report))
+    (OUT/"controls.json").write_text(json.dumps(trace))
     print(len(circuit),"controller transitions,",total,"steps including waits")
 
 
@@ -125,8 +140,8 @@ def mission(session, rooms):
         scene("vila",20,7)
         press(10)
         require(lib.curator_qa_world_ride() & 256, "Mount")
-        press(7,t["bike_frames"]+2)
-        require(lib.curator_qa_world_ride()==256+t["bike_frames"],"Pedal speed")
+        press(7,t["bike_frames"]+6)
+        require(lib.curator_qa_world_ride()==256+t["bike_frames"]+2,("Pedal speed under awning",lib.curator_qa_world_ride()))
         save_png(session.last_rgb565,640,480,OUT/"pedal.png")
         press(10)
         require(not lib.curator_qa_world_ride() & 256, "Dismount")
@@ -137,6 +152,67 @@ def mission(session, rooms):
         press(10)
         require(not lib.curator_qa_world_ride() & 256, "No indoor bikes")
         print("Cycling, speed, indoor dismount OK")
+
+    def friend(room,hour,actor):
+        idx = next(i for i,r in enumerate(rooms) if r["key"]==room)
+        x,y = VIEWS.get(room,(9,11))
+        require(lib.curator_qa_world_scene(idx,hour,x,y),room)
+        slot = next(i for i,s in enumerate(rooms[idx]["spots"]) if s[4]==actor)
+        return lambda:lib.curator_qa_world_friend(slot)
+    speak=friend("vila",8,"juninho")
+    require(speak()==names.index("juninho")+1,"First encounter")
+    seq=[speak() for _ in range(6)]
+    require(len(set(seq[:3]))==len(set(seq[3:]))==3 and seq[2]!=seq[3],seq)
+    require(friend("vila",11,"juninho")()==-1,"Left square")
+    require(friend("mercado",11,"juninho")()==names.index("juninho_encontro")+1,"Reunion")
+    require(friend("vila",16,"lucia")()==names.index("lucia_chuva")+1,"Rain reaction")
+    print("Friend memory, schedule, rain and non-repeating suggestions OK")
+
+    scene("loja",14,12)
+    press(8)
+    check("rent_desk",0)
+    press(8)
+    press(8)
+    require(lib.curator_qa_world_bag()>>16,"Reserve")
+    session.btn_mask=1
+    session.step_packet()
+    press()
+    require(lib.curator_qa_world_bag()==3,"Cancel hold")
+    press(8)
+    press(8)
+    require(lib.curator_qa_world_bag()==258 and lib.curator_qa_world_restore()==1,"Rent")
+    require(lib.curator_qa_world_bag()==258,"Restore rental")
+    scene("casa",15,6)
+    press(8)
+    check("rent_home",0)
+    press(8)
+    press(8)
+    require(lib.curator_qa_world_progress()&256,"Home play")
+    scene("loja",14,12)
+    press(8)
+    press(5)
+    press(8)
+    press(8)
+    press(8)
+    require(lib.curator_qa_world_bag()==3,"Return")
+    print("Rental, cancellation, restore, home playback panel and refund OK")
+
+    path=BUILD/"world-sd/frogui/curator/world-saturday-cw05.sav"
+    require(lib.curator_qa_world_save()==1,"Initial snapshot")
+    original=path.read_bytes()
+    for stage in range(1,6):
+        require(not lib.curator_qa_world_failure(stage) and path.read_bytes()==original,"Write fault")
+        require(lib.curator_qa_world_restore()==1,"Recovery after write fault")
+    require(lib.curator_qa_world_save()==1,"Backup rotation")
+    import struct, zlib
+    changed=bytearray(original)
+    changed[28]^=1
+    struct.pack_into("<I",changed,len(changed)-4,zlib.crc32(changed[:-4]))
+    path.write_bytes(changed)
+    require(not lib.curator_qa_world_save() and path.read_bytes()==changed,"Concurrent writer")
+    path.write_bytes(original[:16])
+    require(lib.curator_qa_world_restore()==1 and lib.curator_qa_world_save()==1,"Truncated primary")
+    print("Write failures, concurrent edit and backup recovery OK")
 
     # Both orders, premature reward, repeated clue and restoration.
     stops = [("escola",9,7,"mapa",64), ("oficina",9,8,"tempo",128)]
@@ -200,6 +276,19 @@ def mission(session, rooms):
     session.step_packet()
     press(0,10)
     require(not lib.curator_qa_world_progress()&0x1f00,"Failed to return")
+    # Capture the host handoff without opening a real emulator during CI.
+    import ctypes
+    played=[]
+    callback=ctypes.CFUNCTYPE(ctypes.c_int,ctypes.c_char_p)(lambda key: played.append(key.decode()) or 1)
+    lib.curator_world_set_player(callback)
+    try:
+        for index,game in enumerate(episode()["games"].values()):
+            require(lib.curator_qa_world_external(index) and played[-1]==game,game)
+            check("encomenda",15)
+    finally:
+        lib.curator_world_set_player(None)
+    press(0,8)
+    print(len(played),"host callbacks returned to dialogue")
     scene("eletronica",9,8)
     press(8)
     check("eletronica",15)
@@ -275,14 +364,16 @@ if __name__=="__main__":
         debug(r,OUT)
     if "--offline" not in sys.argv:
         save = BUILD/"world-sd/frogui/curator/world-saturday-cw05.sav"
-        prior = save.read_bytes() if save.exists() else None
+        prior = {p:p.read_bytes() if p.exists() else None for p in (save,Path(str(save)+".bak"))}
         try:
+            for path in prior: path.unlink(missing_ok=True)
             native(rooms)
         finally:
-            if prior is None:
-                save.unlink(missing_ok=True)
-            else:
-                save.write_bytes(prior)
+            for path,content in prior.items():
+                if content is None:
+                    path.unlink(missing_ok=True)
+                else:
+                    path.write_bytes(content)
     if "--offline" not in sys.argv:
         import html
         choices = "".join(f'<option value="{html.escape(r["key"])}">{html.escape(r["pt"])}</option>' for r in rooms)

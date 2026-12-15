@@ -4951,7 +4951,34 @@ void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int 
     layout_clear();
 }
 
+int curator_qa_world_version(void) { return cw.pack ? cw.pack->capability : 0; }
 #ifdef CW_PREVIEW
+int curator_qa_world_failure(int stage) {
+    cw_fault=stage;
+    int ok=cw_save();
+    cw_fault=0;
+    return ok;
+}
+int curator_qa_world_external(int i) {
+    if (i<0 || i>=CW_GAMES || !cw.pack || !cw_host_play) return 0;
+    int gi=cdb3_find_id(cw_string(cw.pack->games[i]));
+    if (gi<0 || gi>=gm_count()) return 0;
+    CwPosition before=cw.pos;
+    cw.card=gi+1;
+    cw_finish_reel(1);
+    return !cw.card && !memcmp(&before,&cw.pos,sizeof(before));
+}
+int curator_qa_world_bag(void) { return cw.bag.credits | (cw_bag_count()<<8) | (cw.reserved_game<<16); }
+int curator_qa_world_reads(void) { return cw.frame_reads; }
+int curator_qa_world_save(void) { return cw_save(); }
+int curator_qa_world_searches(void) { return cw_searches; }
+int curator_qa_world_wait(void) { return cw.longest_wait; }
+int curator_qa_world_friend(int i) {
+    if (!cw.pack || i<0 || i>=CW_SPOTS) return -1;
+    CwSpot *s=&cw_map()->spots[i];
+    if (!s->identity || !cw_spot_active_now(s)) return -1;
+    return cw_greeting(s,s->node[cw.pos.stage]);
+}
 int curator_qa_world_ride(void) { return (cw.riding << 8) | cw.step_max; }
 int curator_qa_world_restore(void) {
     CwPosition pos = cw.pos;
@@ -4977,7 +5004,7 @@ int curator_qa_world_scene(int room, int hour, int x, int y) {
     if (!cw.pack || !cw_floor_static(room,x,y)) return 0;
     cw.pos = (CwPosition){room,x,y,1,0,0,0,0};
     cw.minute = hour * 60;
-    cw.riding = cw.crossing = cw.moving = cw.book = cw.card = cw.reel = 0;
+    cw.rental = cw.reserved_game = cw.riding = cw.crossing = cw.moving = cw.book = cw.card = cw.reel = 0;
     return cw_read_room(room);
 }
 int curator_qa_world_tick(int ticks) {
@@ -4985,13 +5012,14 @@ int curator_qa_world_tick(int ticks) {
     int moved = 0;
     while (ticks-- > 0) {
         cw_update_world_life();
+        if (cw_searches>2) return -1;
         for (int i = 0; i < CW_SPOTS; i++) {
             CwSpot *spot = &cw_map()->spots[i];
             CwNpcState *n = &cw.npc[i];
             if (!spot->sprite_base || !cw_spot_active_now(spot)) continue;
             if (!cw_floor_static(cw.pos.room,n->x,n->y) || cw_npc_at(n->x,n->y,i)) return -1;
             if (n->step) {
-                if (cw_map()->floor[n->y][n->x] == 2) return -1;
+                if ((cw_map()->floor[n->y][n->x]&3) == 2) return -1;
                 if (abs(n->prev_x-n->x)+abs(n->prev_y-n->y) != 1) return -1;
                 moved |= 1 << i;
             }

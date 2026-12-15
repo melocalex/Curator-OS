@@ -1,4 +1,10 @@
 {
+  "bindings": {
+    "amiga": {
+      "pt": "Lúcia",
+      "en": "Lúcia"
+    }
+  },
   "games": {
     "race": "snes_top_gear",
     "duo": "sega_streets_of_rage_2",
@@ -77,7 +83,13 @@
       "who": "Nanda",
       "pt": "A campainha da bicicleta faz o mesmo barulho que a porta da loja. O Dito atende as duas.",
       "en": "The bell on my bike sounds like the shop door. Dito answers both.",
-      "options": [["Alternar bicicleta", "Toggle bike", "@bike"]]
+      "options": [
+        [
+          "Alternar bicicleta",
+          "Toggle bike",
+          "@bike"
+        ]
+      ]
     },
     "vazia": {
       "who": "Rebobina",
@@ -970,6 +982,159 @@
           "dito_final"
         ]
       ]
+    },
+    "juninho_placar": {
+      "who": "Juninho",
+      "pt": "Já treinou a falta? Hoje quero jogar do teu lado. Tu pega o gancho e eu empurro os blocos.",
+      "en": "Practiced that free kick? Let’s team up. You take the hook and I’ll push the blocks.",
+      "options": [
+        [
+          "Jogar",
+          "Play",
+          "!coop"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?coop"
+        ]
+      ]
+    },
+    "juninho_encontro": {
+      "who": "Juninho",
+      "pt": "Ei, a gente se viu lá fora! Trouxe a fita pra correr em dupla. Tu pilota o carro de baixo?",
+      "en": "Hey, we met outside! I brought a racing game. Want the bottom half of the screen?",
+      "options": [
+        [
+          "Jogar",
+          "Play",
+          "!race"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?race"
+        ]
+      ]
+    },
+    "juninho_chuva": {
+      "who": "Juninho",
+      "pt": "Molhou o campo. Bora jogar bola no videogame até passar?",
+      "en": "The pitch is soaked. A match on the console until it clears?",
+      "options": [
+        [
+          "Jogar",
+          "Play",
+          "!futebol"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?futebol"
+        ]
+      ]
+    },
+    "pedrinho_dupla": {
+      "who": "Pedrinho",
+      "pt": "Cansei de perder pra {amiga}. No Goof Troop a gente passa de fase junto.",
+      "en": "I’m tired of losing to {amiga}. In Goof Troop we can win together.",
+      "options": [
+        [
+          "Jogar",
+          "Play",
+          "!coop"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?coop"
+        ]
+      ]
+    },
+    "lucia_vento": {
+      "who": "Lúcia",
+      "pt": "Já acertou o alvo? Agora tenta a curva do F-Zero sem soltar o acelerador.",
+      "en": "Hit the target yet? Try taking that F-Zero turn at full speed.",
+      "options": [
+        [
+          "Jogar",
+          "Play",
+          "!fzero"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?fzero"
+        ]
+      ]
+    },
+    "lucia_chuva": {
+      "who": "Lúcia",
+      "pt": "Olha a chuva de lado! No Pilotwings eu abro o paraquedas antes e deixo o vento me levar.",
+      "en": "Look at that sideways rain! In Pilotwings I open my chute early and drift.",
+      "options": [
+        [
+          "Jogar",
+          "Play",
+          "!voo"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?voo"
+        ]
+      ]
+    },
+    "nanda_rua": {
+      "who": "Nanda",
+      "pt": "Lembra da história da vó lá na praça? Achei o jogo do carro de cima.",
+      "en": "Remember Grandma’s story at the square? I found the game with the car on top.",
+      "options": [
+        [
+          "Jogar",
+          "Play",
+          "!race"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?race"
+        ]
+      ]
+    },
+    "rent_desk": {
+      "who": "Dito",
+      "pt": "Quer levar uma fita pra casa? O aluguel vale por dois dias. Devolvendo no prazo, recupera a ficha.",
+      "en": "Want to take a game home for two days? Return it on time for your token back.",
+      "options": [
+        [
+          "Escolher fita",
+          "Browse",
+          "@browse"
+        ],
+        [
+          "Minhas fitas",
+          "My rentals",
+          "@bag"
+        ]
+      ]
+    },
+    "rent_home": {
+      "who": "Meu quarto / My room",
+      "pt": "A TV tá livre. Qual vai ser?",
+      "en": "The TV is free. What are you playing?",
+      "options": [
+        [
+          "Fita da locadora",
+          "Rental",
+          "@bag"
+        ],
+        [
+          "Meus jogos",
+          "My games",
+          "estante"
+        ]
+      ]
     }
   },
   "milestones": {
@@ -989,5 +1154,19 @@
       "until": "dupla_livre"
     },
     "dupla_livre": {}
+  },
+  "rental": {
+    "credits": 3,
+    "capacity": 2,
+    "days": 2,
+    "price": 1,
+    "games": [
+      "race",
+      "coop",
+      "fzero",
+      "futebol",
+      "bomba",
+      "voo"
+    ]
   }
 }

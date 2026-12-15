@@ -14,7 +14,8 @@ def load(path):
     def unique(entries):
         check(len(dict(entries)) == len(entries), f"Duplicate field in {path}")
         return dict(entries)
-    return json.loads((WORLD / path).read_text(encoding="utf8"), object_pairs_hook=unique)
+    from fields import validate
+    return validate(WORLD / path, json.loads((WORLD / path).read_text(encoding="utf8"), object_pairs_hook=unique))
 
 
 def check(ok, message):
@@ -146,6 +147,7 @@ def compose(room, props, art):
         for sp in room.get("spots",[])
     ]
     room["doors"] = [[*door["area"],door["to"],*door["arrival"]] for door in room.get("doors",[])]
+    room["closures"] = [lane.get("closed",[0,0]) for lane in room.get("lanes",[])]
     room["lanes"] = [[lane["y"],int(lane["direction"]=="left"),lane["speed"],lane.get("cars",15)]
                      for lane in room.get("lanes",[])]
     w,h = room["w"],room["h"]
@@ -221,6 +223,12 @@ def residents():
         yield identifier(path.stem), load("residents/"+path.name)
 
 
+def room_id(key):
+    # Keep the published numeric slot and original filename stable forever.
+    aliases=load("aliases.json")
+    return next((old for old,new in aliases.items() if new==key),key)
+
+
 def compose_all_rooms():
     sheet.cache_clear()
     props = load("assets.json")
@@ -228,7 +236,18 @@ def compose_all_rooms():
     rooms = [load(f"rooms/{key}.json") for key in load("index.json")]
     check([r["key"] for r in rooms] == list(dict.fromkeys(load("index.json"))), "Room index mismatch")
     by_key = {room["key"]:room for room in rooms}
+    aliases=load("aliases.json")
+    from missions import identifier
+    check(aliases.keys()<=by_key.keys() and not set(aliases.values())&by_key.keys()
+          and len(set(aliases.values()))==len(aliases),"Invalid room aliases")
+    for name in aliases.values():identifier(name)
+    for room in rooms:
+        for door in room.get("doors",[]):door["to"]=room_id(door["to"])
+        for obj in room["objects"]:
+            if "link" in obj:obj["link"][0]=room_id(obj["link"][0])
+
     for name, person in residents():
+        person["room"]=room_id(person["room"])
         check(person["room"] in by_key and person.get("actor"), f"{name}: unknown room or empty actor")
         spot = {k:person[k] for k in ("actor","label","x","y","hours","motion","route","pace","facing") if k in person}
         check(set(person) <= set(spot) | {"pt","en","room","game"}, f"{name}: unsupported NPC fields")

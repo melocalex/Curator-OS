@@ -10,6 +10,42 @@ static SDL_Texture *texture;
 static SDL_AudioDeviceID audio;
 static unsigned buttons;
 static bool done;
+static unsigned mapping[12]={0,1,2,3,4,5,6,7,8,9,10,11};
+
+static int profile(void) {
+    const char *name=getenv("CW_CONTROL_PROFILE");
+    if (!name) return 1;
+    FILE *f=fopen(name,"r");
+    if (!f) return 0;
+    unsigned used=0;
+    for (int i=0;i<12;i++) {
+        if (fscanf(f,"%u",&mapping[i])!=1 || mapping[i]>=12) break;
+        used|=1u<<mapping[i];
+    }
+    fclose(f);
+    return used==4095;
+}
+
+static unsigned mapped(unsigned keyboard,unsigned pad) {
+    unsigned mask=0;
+    for(int i=0;i<12;i++) if ((keyboard|pad)&(1u<<i)) mask|=1u<<mapping[i];
+    return mask;
+}
+
+static int replay(const char *name) {
+    FILE *f=fopen(name,"r");
+    if (!f) return 8;
+    unsigned mask,count=0;
+    int c=fgetc(f);
+    if (c=='[') while (fscanf(f,"%u",&mask)==1) {
+        if (mask>4095 || mapped(mask,0)!=mapped(0,mask)) break;
+        count++;
+        c=fgetc(f);
+        if (c!=',') break;
+    }
+    fclose(f);
+    return count && c==']' ? 0 : 9;
+}
 
 static bool environment(unsigned cmd, void *data) {
     (void)data;
@@ -47,13 +83,20 @@ static unsigned keys(SDL_GameController *pad) {
         SDL_CONTROLLER_BUTTON_DPAD_UP, SDL_CONTROLLER_BUTTON_DPAD_DOWN, SDL_CONTROLLER_BUTTON_DPAD_LEFT, SDL_CONTROLLER_BUTTON_DPAD_RIGHT,
         SDL_CONTROLLER_BUTTON_A, SDL_CONTROLLER_BUTTON_X, SDL_CONTROLLER_BUTTON_LEFTSHOULDER, SDL_CONTROLLER_BUTTON_RIGHTSHOULDER
     };
-    unsigned mask = 0;
-    for (int i=0;i<12;i++) if (k[map[i]] || (pad && SDL_GameControllerGetButton(pad,padmap[i]))) mask |= 1u<<i;
+    unsigned kb=0,ctl=0;
+    for (int i=0;i<12;i++) {
+        if (k[map[i]]) kb|=1u<<i;
+        if (pad && SDL_GameControllerGetButton(pad,padmap[i])) ctl|=1u<<i;
+    }
+    unsigned mask=mapped(kb,ctl);
     if (k[SDL_SCANCODE_RETURN]) mask |= 1u<<8;
     if (k[SDL_SCANCODE_ESCAPE]) mask |= 1;
     return mask;
 }
 int main(int argc, char **argv) {
+    if (!profile()) return 10;
+    if (argc==3 && !strcmp(argv[1],"--check-input")) return replay(argv[2]);
+    int neutral=0;
     bool test = argc > 1 && !strcmp(argv[1],"--test");
     if (SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMECONTROLLER)) return 1;
     SDL_Window *window = SDL_CreateWindow("Curator World    |    Setas   ·   Z conversar   ·   X voltar   ·   Y caderno",
@@ -95,9 +138,15 @@ int main(int argc, char **argv) {
             if (e.type == SDL_CONTROLLERDEVICEREMOVED && pad && !SDL_GameControllerGetAttached(pad)) {
                 SDL_GameControllerClose(pad);
                 pad = NULL;
+                for (int j=0; !pad && j<SDL_NumJoysticks(); j++)
+                    if (SDL_IsGameController(j)) pad=SDL_GameControllerOpen(j);
+                neutral=1;
+                if (!test) SDL_RaiseWindow(window);
             }
         }
         buttons = test ? 0 : keys(pad);
+        if (!buttons) neutral=0;
+        if (neutral) buttons=0;
         SDL_Texture *shown=texture;
         double fps=60;
 #ifdef CW_RUNNER
@@ -113,6 +162,10 @@ int main(int argc, char **argv) {
             if (testing_game && tick==100) {
                 if (!player.image || !(SDL_GetWindowFlags(window)&SDL_WINDOW_FULLSCREEN)) result=6;
                 else SDL_Log("Gameplay verified: %u x %u at %.2f Hz",player.w,player.h,player.fps);
+                game_stop();
+                buttons=0;
+                retro_run();
+                if (curator_qa_screen()!=17) result=8;
                 break;
             }
         } else {

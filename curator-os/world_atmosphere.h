@@ -6,7 +6,9 @@ static int cw_tick(void) {
     if (cw.book || cw.pos.node || cw.crossing || cw.card) return 0;
     if (++cw.tick < cw.pack->ticks) return 0;
     cw.tick = 0;
-    cw.minute = (cw.minute + 1) % 1440;
+    int raining=cw_rain(cw_map());
+    if (++cw.minute==1440) { cw.minute=0; cw.day++; }
+    if (!raining && cw_rain(cw_map())) cw.rain_events++;
     return 1;
 }
 
@@ -27,8 +29,10 @@ static int cw_wind_sway(int seed) {
     /* Smooth 16-entry wave table with occasional stronger gusts */
     static const int8_t wave[16] = {0, 0, 1, 1, 2, 2, 1, 1, 0, 0, -1, -1, -1, 0, 0, 1};
     /* A wave reaches successive canopies before dying away. */
-    int idx = (cw.anim_frame / 9 + seed * 3) & 15;
-    int gust = ((cw.anim_frame / 180) & 3) == 1 ? 1 : 0;
+    int distance=cw.wind_delay[cw.pos.room];
+    int local=cw.anim_frame+720-(distance==255?0:18*distance);
+    int idx = (local / 9 + seed * 3) & 15;
+    int gust = ((local / 180) & 3) == 1 ? 1 : 0;
     return (wave[idx] + (wave[idx] > 0 ? gust : 0)) * strength / 2;
 }
 
@@ -36,7 +40,8 @@ static int cw_wind_sway(int seed) {
 static int cw_rain(const CwMap *map) {
     int h = cw.minute / 60, a = map->rain_start, b = map->rain_end;
     if (map->indoor || !(a < b ? h >= a && h < b : h >= a || h < b)) return 0;
-    return (map->effects >> 2) & 3;
+    int strength=(map->effects >> 2) & 3;
+    return strength && cw.day ? 1+(int)((cw.day*2654435761u)>>16)%3 : strength;
 }
 
 static void cw_shower(int strength, int wind, int ox, int oy) {
@@ -48,6 +53,8 @@ static void cw_shower(int strength, int wind, int ox, int oy) {
         for (int j = 0; j < 5 + i % 5; j++) {
             int px = x + (j * wind >> 3), py = y + j;
             if ((unsigned)px >= C_W || (unsigned)py >= C_H) continue;
+            int u=(px+ox)/32,v=(py+oy)/32;
+            if (v<CW_MAX_ROWS && u<CW_MAX_COLS && (cw_map()->floor[v][u]&8)) continue;
             uint16_t *p = g_fb + py*C_W + px;
             *p = blend565(RGB565(198,224,242), *p, 42 + j * 8);
         }

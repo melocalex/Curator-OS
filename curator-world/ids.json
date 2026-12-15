@@ -1,4 +1,13 @@
 {
+  "games": [
+    "race",
+    "duo",
+    "fzero",
+    "futebol",
+    "voo",
+    "coop",
+    "bomba"
+  ],
   "scenes": [
     "vila",
     "lia",
@@ -138,7 +147,16 @@
     "npc_mauro",
     "q_dupla_mapa",
     "q_dupla_tempo",
-    "q_dupla_fita"
+    "q_dupla_fita",
+    "juninho_placar",
+    "juninho_encontro",
+    "juninho_chuva",
+    "pedrinho_dupla",
+    "lucia_vento",
+    "lucia_chuva",
+    "nanda_rua",
+    "rent_desk",
+    "rent_home"
   ],
   "milestones": [
     "pedido",

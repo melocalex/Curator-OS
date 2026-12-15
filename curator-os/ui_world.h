@@ -33,14 +33,14 @@ enum {
 };
 
 typedef struct { uint8_t pt[2], en[2]; } CwLabel;
-typedef struct { CwLabel label; uint8_t action, dest, pad[2]; } CwChoice;
+typedef struct { CwLabel label; uint8_t action, dest, switch_flag, alternate; } CwChoice;
 typedef struct { CwLabel speaker, text; CwChoice choice[2]; uint8_t requires_flag, fallback, grant, mask_hi; } CwNode;
 typedef struct { uint8_t x, y, w, h, room, tx, ty, exit_dir; } CwDoor;
 typedef struct {
     uint8_t x, y, w, h;
     uint8_t sprite_base, anim_kind, portrait, facing;
     uint8_t patrol_len, patrol_wait, solid, pace;  /* pace: 0=normal(20), 1=kid(13), 2=stroll(26) */
-    uint8_t start_hr, end_hr, frames, pad;              /* schedule window: 0..24 (always if 0..24) */
+    uint8_t start_hr, end_hr, frames, identity;              /* schedule window: 0..24 (always if 0..24) */
     uint8_t patrol_x[6], patrol_y[6];
     CwLabel name;
     uint8_t node[4];
@@ -51,7 +51,7 @@ typedef struct {
     uint8_t data_off[4];
 } CwOverlay; /* 16 bytes */
 typedef struct {
-    uint8_t y[2], dir, speed, car_mask, active, pad[2];
+    uint8_t y[2], dir, speed, car_mask, active, closed_start, closed_end;
 } CwLane; /* 8 bytes */
 typedef struct {
     CwLabel name;
@@ -68,6 +68,8 @@ typedef struct {
     CwLane lanes[CW_LANES];
     uint8_t lamps[CW_LAMPS][5];
 } CwMap; /* fixed layout shared with build.py */
+typedef struct { uint8_t reply[3], reunion, rain, cooldown, days, count; } CwMind;
+typedef struct { uint32_t minute, seed; uint8_t room, last, remaining, pad; } CwFriend;
 typedef struct {
     struct { uint16_t palette[256]; uint8_t pixels[80][64]; } atlas[CW_SPRITES];
     uint16_t portraits[CW_PORTRAITS][80][80];
@@ -84,13 +86,17 @@ typedef struct {
     uint8_t cut_off[4], cut_crc[4], holds[4];
     char strings[32760];
     uint8_t walk_frames, run_frames, bike_frames, gait_frames, features, npc_frames[3];
+    CwMind minds[33];
+    uint8_t flag_count, buffer_frames, start_day, capability;
+    struct { uint8_t credits, capacity, days, price, count, owner, clerk, pad, games[24]; } rental;
 } CwPack;
+typedef struct { uint32_t due[CW_GAMES]; uint8_t credits, pad[3]; } CwBag;
 
 typedef struct { uint8_t room, x, y, dir, stage, node, choice, portrait; } CwPosition;
 typedef struct {
     int x, y, prev_x, prev_y;
     int dir, step, step_max, gait;
-    int patrol_idx, wait;
+    int patrol_idx, wait, blocked, reversed;
     uint32_t rng;
 } CwNpcState;
 typedef struct {
@@ -111,7 +117,12 @@ static struct {
     int moving, step_max, gait, book, pending, failed_save;
     int crossing, held_dir, riding;
     int minute, tick, anim_frame, mute;
-    uint32_t flags, car_rng;
+    uint8_t wind_delay[CW_ROOMS];
+    uint32_t flags, car_rng, day, save_stamp;
+    CwFriend memory[33];
+    int turn, streak, last_dir, rain_events, frame_reads, bike_wait, longest_wait, hold_x;
+    CwBag bag;
+    int rental, rental_idx, reserved_game;
     int card, reel, elapsed;
     CwDoor door;
 } cw;
@@ -136,7 +147,9 @@ static uint32_t cw_rand(uint32_t *st) {
 }
 
 static int cw_spot_active_now(const CwSpot *s) {
-    if (!s->w) return 0;
+    if (!s->w || s->identity>32) return 0;
+    unsigned days=cw.pack->minds[s->identity].days;
+    if ((days&127) && !(days & (1u<<((cw.day+cw.pack->start_day)%7)))) return 0;
     if (s->start_hr == 0 && (s->end_hr == 0 || s->end_hr >= 24)) return 1;
     int hr = (cw.minute / 60) % 24;
     if (s->start_hr < s->end_hr) return hr >= s->start_hr && hr < s->end_hr;
@@ -184,7 +197,7 @@ static void cw_init_room_actors(void) {
         cw.traffic[i].car_id = chosen;
         /* Stagger lanes so varied 90s cars appear quickly in both directions */
         cw.traffic[i].active = (i == 0);
-        cw.traffic[i].x = ln->dir ? cw.bg_w + 40 : -40;
+        cw.traffic[i].x = ln->dir ? cw.bg_w + CW_CAR_W : -CW_CAR_W;
         cw.traffic[i].cooldown = 35 + i * 75 + (int)(cw_rand(&cw.car_rng) % 50);
     }
 }
@@ -211,7 +224,9 @@ static int cw_floor(int room, int x, int y) {
     return 1;
 }
 
+#include "world_routes.h"
 static int cw_read_room(int room) {
+    cw_reset_paths();
     if ((unsigned)room >= cw.pack->room_count) return 0;
     CwMap *m = &cw.pack->maps[room];
     int rw = c3_rd16(m->w), rh = c3_rd16(m->h);
@@ -226,6 +241,7 @@ static int cw_read_room(int room) {
 
     FILE *f = fopen(CW_PACK, "rb");
     if (!f) return 0;
+    cw.frame_reads+=1+(ov_bytes>0);
     int ok = !fseek(f, (long)c3_rd32(m->bg_off), SEEK_SET) &&
              fread(cw.bg, 1, bg_bytes, f) == bg_bytes &&
              c3_crc32((uint8_t *)cw.bg, bg_bytes) == c3_rd32(m->bg_crc);
@@ -247,48 +263,7 @@ static int cw_read_room(int room) {
     return ok;
 }
 
-/* Atomic CRC32 save */
-typedef struct { uint32_t edition; CwPosition pos; uint32_t crc; } CwSave;
-static int cw_save(void) {
-    CwSave s = {cw.edition, cw.pos, 0};
-    s.crc = c3_crc32((uint8_t *)&s, sizeof(s) - 4);
-    uint32_t extra[2] = {(uint32_t)(cw.minute | (cw.mute << 16) | (cw.flags << 17)), 0};
-    extra[1] = c3_crc32((uint8_t *)extra, 4);
-    FILE *f = fopen(CW_SAVE ".tmp", "wb");
-    int ok = f && fwrite(&s, sizeof(s), 1, f) == 1 &&
-             fwrite(extra, sizeof(extra), 1, f) == 1 && !fflush(f) && !fsync(fileno(f));
-    if (f && fclose(f)) ok = 0;
-    if (ok && !rename(CW_SAVE ".tmp", CW_SAVE)) return 1;
-    remove(CW_SAVE ".tmp");
-    show_toast(cw_lang("Não foi possível salvar no cartão", "Could not save to card"));
-    return 0;
-}
-
-static void cw_restore(void) {
-    cw.pos = (CwPosition){0, cw.pack->spawn_x, cw.pack->spawn_y, cw.pack->spawn_dir, 0, 0, 0, 0};
-    cw.minute = c3_rd16(cw.pack->start) % 1440;
-    FILE *f = fopen(CW_SAVE, "rb");
-    if (!f) return;
-    CwSave s;
-    int ok = fread(&s, sizeof(s), 1, f) == 1;
-    uint32_t extra[2];
-    int have_time = fread(extra, sizeof(extra), 1, f) == 1;
-    fclose(f);
-    if (!ok || s.edition != cw.edition || s.crc != c3_crc32((uint8_t *)&s, sizeof(s) - 4)) return;
-    if (have_time && extra[1] == c3_crc32((uint8_t *)extra, 4)) {
-        cw.minute = (extra[0] & 65535) % 1440;
-        cw.mute = (extra[0] >> 16) & 1;
-        cw.flags = extra[0] >> 17;
-    }
-    CwPosition p = s.pos;
-    if (p.stage >= 4) return;
-    cw.pos.stage = p.stage;
-    if (!cw_floor_static(p.room, p.x, p.y) || p.dir >= 4) return;
-    if (p.node >= CW_NODES || p.portrait > CW_PORTRAITS ||
-        !*cw_label(&cw.pack->nodes[p.node].text)) p.node = p.portrait = 0;
-    if (p.choice > 1 || !*cw_label(&cw.pack->nodes[p.node].choice[p.choice].label)) p.choice = 0;
-    cw.pos = p;
-}
+#include "world_memory.h"
 
 static void cw_unavailable(void) {
     cw_close();
@@ -313,9 +288,24 @@ static void cw_open(void) {
         return;
     }
     cw.pack->strings[sizeof(cw.pack->strings) - 1] = 0;
-    if (!cw.pack->walk_frames || !cw.pack->run_frames || !cw.pack->bike_frames || !cw.pack->gait_frames) {
+    if (cw.pack->capability!=1 || cw.pack->flag_count>15 || !cw.pack->walk_frames || !cw.pack->run_frames || !cw.pack->bike_frames || !cw.pack->gait_frames) {
         cw_unavailable();
         return;
+    }
+    if (!cw.pack->rental.count || cw.pack->rental.count>CW_GAMES) { cw_unavailable(); return; }
+    /* Propagate a gust one street every 18 frames, once per loaded map graph. */
+    uint8_t todo[CW_ROOMS]={0};
+    memset(cw.wind_delay,255,sizeof(cw.wind_delay));
+    cw.wind_delay[0]=0;
+    for (int head=0,tail=1;head<tail;head++) {
+        int from=todo[head];
+        for(int i=0;i<CW_DOORS;i++) {
+            CwDoor *door=&cw.pack->maps[from].doors[i];
+            int to=door->room;
+            if (!door->w || to>=cw.pack->room_count || cw.pack->maps[to].indoor || cw.wind_delay[to]!=255) continue;
+            cw.wind_delay[to]=cw.wind_delay[from]+1;
+            todo[tail++]=to;
+        }
     }
     cw.edition = c3_rd32(cw.pack->edition);
     cw_restore();
@@ -349,57 +339,29 @@ static void cw_cross(void) {
         return;
     }
     cw.pos.room = d->room;
-    if (cw_map()->indoor) cw.riding = 0;
+    if (cw_map()->indoor || (cw_map()->floor[d->ty][d->tx]&4)) cw.riding = 0;
     cw.pos.x = d->tx;
     cw.pos.y = d->ty;
     cw.pos.dir = d->exit_dir < 4 ? d->exit_dir : (d->room ? 1 : 0);
     cw_save();
 }
 
-/* Autonomous NPC minds + passersby + live 90s traffic! */
-/* One search per tile departure. Reserve both ends of interpolated steps. */
-static int cw_route(int actor, int tx, int ty) {
-    CwMap *m = cw_map();
-    int8_t first[CW_MAX_ROWS][CW_MAX_COLS];
-    uint16_t queue[CW_MAX_ROWS * CW_MAX_COLS];
-    memset(first, -1, sizeof(first));
-    for (int i = 0; i < CW_SPOTS; ++i) {
-        CwNpcState *other = &cw.npc[i];
-        if (!m->spots[i].sprite_base || !cw_spot_active_now(&m->spots[i])) continue;
-        first[other->y][other->x] = 4;
-        if (other->step) first[other->prev_y][other->prev_x] = 4;
-    }
-    first[cw.pos.y][cw.pos.x] = 4;
-    if (cw.moving) {
-        int px = cw.pos.x - cw_dx[cw.pos.dir], py = cw.pos.y - cw_dy[cw.pos.dir];
-        if (cw_floor_static(cw.pos.room,px,py)) first[py][px] = 4;
-    }
-    CwNpcState *n = &cw.npc[actor];
-    int head = 0, tail = 1;
-    queue[0] = n->y * CW_MAX_COLS + n->x;
-    while (head < tail) {
-        int cell = queue[head++], x = cell % CW_MAX_COLS, y = cell / CW_MAX_COLS;
-        for (int d = 0; d < 4; d++) {
-            int u = x + cw_dx[d], v = y + cw_dy[d];
-            if (!cw_floor_static(cw.pos.room, u, v) || m->floor[v][u] == 2 || first[v][u] != -1) continue;
-            first[v][u] = head == 1 ? d : first[y][x];
-            if (u == tx && v == ty) return first[v][u];
-            queue[tail++] = v * CW_MAX_COLS + u;
-        }
-    }
-    return -1;
-}
-
+/* Keep accidental direct allocations out of the simulation hot path. */
+#define malloc(...) CW_ALLOCATION_FORBIDDEN
+#define calloc(...) CW_ALLOCATION_FORBIDDEN
+#define realloc(...) CW_ALLOCATION_FORBIDDEN
 static void cw_update_world_life(void) {
     if (cw.book || cw.pos.node || cw.crossing || cw.card) return;
     CwMap *m = cw_map();
 
-    /* 1. Autonomous NPC minds */
+    cw_searches=0;
     for (int i = 0; i < CW_SPOTS; i++) {
         CwSpot *s = &m->spots[i];
         CwNpcState *n = &cw.npc[i];
         if (!s->sprite_base || !cw_spot_active_now(s)) continue;
         if (s->anim_kind != 2 && s->anim_kind != 4) continue;
+        if (!n->step && n->wait==0 && abs(n->x-cw.pos.x)+abs(n->y-cw.pos.y)>24 &&
+            ((cw_rand(&n->rng)+i)&3)) { n->wait=3; }
         if (s->patrol_len < 2) continue;
 
         if (n->step > 0) {
@@ -413,8 +375,15 @@ static void cw_update_world_life(void) {
         }
         int tx = s->patrol_x[n->patrol_idx];
         int ty = s->patrol_y[n->patrol_idx];
+        /* A vendor can wait under the awning at the first waypoint. */
+        if ((cw.pack->minds[s->identity].days&128) && cw_rain(m)) {
+            tx=s->patrol_x[0];
+            ty=s->patrol_y[0];
+            if (n->x==tx && n->y==ty) { n->wait=30; continue; }
+        }
         if (n->x == tx && n->y == ty) {
             /* Autonomous decision: kids & residents organically pick their next spot & pause! */
+            n->reversed=0;
             uint32_t r = cw_rand(&n->rng);
             if (s->anim_kind == 4) {
                 /* Street passerby: turns around at far end after pausing briefly */
@@ -432,12 +401,17 @@ static void cw_update_world_life(void) {
             continue;
         }
         int dir = cw_route(i, tx, ty);
+        if (dir == -2) continue;
         if (dir < 0) {
-            n->wait = 12;
+            n->wait=6;
+            if (++n->blocked < 6) continue;
+            n->blocked=n->reversed=0;
             n->patrol_idx = (n->patrol_idx + 1) % s->patrol_len;
             continue;
         }
         int nx = n->x + cw_dx[dir], ny = n->y + cw_dy[dir];
+        n->blocked=0;
+        n->reversed=nx==n->prev_x && ny==n->prev_y;
         n->prev_x = n->x;
         n->prev_y = n->y;
         n->x = nx;
@@ -455,6 +429,12 @@ static void cw_update_world_life(void) {
         CwLane *ln = &m->lanes[i];
         CwCarState *c = &cw.traffic[i];
         if (!ln->active) continue;
+        if (ln->closed_start!=ln->closed_end && (ln->closed_start<ln->closed_end ?
+            hr>=ln->closed_start && hr<ln->closed_end : hr>=ln->closed_start || hr<ln->closed_end)) {
+            c->active=0;
+            c->cooldown=20;
+            continue;
+        }
         if (!c->active) {
             if (--c->cooldown <= 0) {
                 c->active = 1;
@@ -488,7 +468,9 @@ static void cw_update_world_life(void) {
             int x = j < 0 ? pl_x : cw.npc[j].x * 32 + 16;
             int y = j < 0 ? pl_y : cw.npc[j].y * 32 + 30;
             int ahead = (x - c->x) * (c->dir ? -1 : 1);
-            if (abs(y - c->y) < 34 && ahead > -12 && ahead < CW_CAR_W / 2 + 44) {
+            int crossing=(m->floor[y/32][x/32]&3)==3;
+            if (abs(y - c->y) < (crossing?96:34) && ahead > -12 &&
+                ahead < CW_CAR_W / 2 + (crossing?48:24) + c->speed * 5) {
                 c->stopped = 1;
                 break;
             }
@@ -502,6 +484,10 @@ static void cw_update_world_life(void) {
         }
     }
 }
+#undef malloc
+#undef calloc
+#undef realloc
+
 
 static CwSpot *cw_near(void) {
     CwMap *m = cw_map();
@@ -542,15 +528,16 @@ static void cw_begin_node(unsigned node) {
         const CwNode *n = &cw.pack->nodes[node];
         /* Bit 15 selects all-of dependencies. Old records carry a single flag ID. */
         unsigned mask = ((n->mask_hi & 127u) << 8) | n->requires_flag;
-        int locked = (n->mask_hi & 128) ? (cw.flags & mask) != mask :
+        int locked = (n->mask_hi & 128) ? ((n->grant & 128) ? !(cw.flags & mask) : (cw.flags & mask)!=mask) :
                      n->requires_flag && !cw_has_flag(n->requires_flag);
         if (locked) {
             node = n->fallback;
             continue;
         }
         cw.pos.node = node;
-        if (n->grant && n->grant <= 15 && !cw_has_flag(n->grant)) {
-            cw.flags |= 1u << (n->grant - 1);
+        unsigned grant=n->grant & 127;
+        if (grant && grant <= 15 && !cw_has_flag(grant)) {
+            cw.flags |= 1u << (grant - 1);
             cw_save();
         }
         break;
@@ -558,7 +545,7 @@ static void cw_begin_node(unsigned node) {
 }
 
 static void cw_toggle_bike(void) {
-    if (!(cw.pack->features & 1) || cw_map()->indoor) return;
+    if (!(cw.pack->features & 1) || cw_map()->indoor || (cw_map()->floor[cw.pos.y][cw.pos.x]&4)) return;
     cw.riding ^= 1;
     cw.gait = 0;
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
@@ -566,14 +553,20 @@ static void cw_toggle_bike(void) {
 
 static void cw_answer(void) {
     CwChoice *c = &cw.pack->nodes[cw.pos.node].choice[cw.pos.choice];
+    if (c->action==7 || c->action==8) {
+        cw.rental=c->action;
+        cw.rental_idx=cw.reserved_game=0;
+        return;
+    }
     if (c->action == 6) {
         cw.pos.node = cw.pos.choice = 0;
         cw_toggle_bike();
         return;
     }
     if (c->action >= 4) {
-        if (c->dest >= CW_GAMES) return;
-        int gi = cdb3_find_id(cw_string(cw.pack->games[c->dest]));
+        int game=cw_has_flag(c->switch_flag) ? c->alternate : c->dest;
+        if (game >= CW_GAMES) return;
+        int gi = cdb3_find_id(cw_string(cw.pack->games[game]));
         if (gi < 0 || gi >= gm_count()) {
             show_toast(cw_lang("Fita ausente no catálogo", "Game missing from catalog"));
             return;
@@ -587,7 +580,10 @@ static void cw_answer(void) {
         return;
     }
     if (c->dest >= CW_NODES) return;
+    if (c->switch_flag && c->switch_flag<=cw.pack->flag_count)
+        cw.flags |= 1u << (c->switch_flag-1);
     cw_begin_node(c->dest);
+    if (c->switch_flag && !c->action) cw_save();
     if (c->action) {
         cw.pos.stage = c->action;
         cw_save();
@@ -595,13 +591,20 @@ static void cw_answer(void) {
     curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
 }
 
+#include "world_rental.h"
+
 static int cw_direction(void) {
+    /* Most recent edge wins a chord, then retain heading while held. */
+    static const int buttons[4]={FROG_BTN_DOWN,FROG_BTN_UP,FROG_BTN_RIGHT,FROG_BTN_LEFT};
+    for(int i=0;i<4;i++) if (input_was_pressed(buttons[i])) return i;
+    if (cw.pos.dir<4 && input_is_pressed(buttons[cw.pos.dir])) return cw.pos.dir;
     return input_is_pressed(FROG_BTN_DOWN) ? 0 : input_is_pressed(FROG_BTN_UP) ? 1 :
            input_is_pressed(FROG_BTN_RIGHT) ? 2 : input_is_pressed(FROG_BTN_LEFT) ? 3 : -1;
 }
 
 static void cw_input(void) {
     if (cw.card) { cw_play_input(); return; }
+    if (cw.rental) { cw_rental_input(); return; }
     cw_update_world_life();
     cw.gait = (cw.moving || cw.crossing) ? (cw.gait + 1) % cw.pack->gait_frames : 0;
     int dir = cw_direction();
@@ -610,19 +613,27 @@ static void cw_input(void) {
     int a = btn_confirm_pressed(), b = btn_back_pressed();
     int y = input_was_pressed(FROG_BTN_Y) || input_was_pressed(FROG_BTN_START);
     int bike = input_was_pressed(FROG_BTN_L1);
+    if (!cw.book && !cw.pos.node && !cw.moving && dir<0 && input_is_pressed(FROG_BTN_X)) {
+        if (++cw.hold_x==30) bike=1;
+    } else cw.hold_x=0;
     if (cw.moving) {
-        if (a || b || y || bike) cw.pending = a ? 1 : b ? 2 : y ? 3 : 4;
+        if (dir>=0 && dir!=cw.pos.dir && cw.moving<=3) cw.turn=dir+1;
+        if (cw.moving<=cw.pack->buffer_frames && (a || b || y || bike)) cw.pending = a ? 1 : b ? 2 : y ? 3 : 4;
         if (--cw.moving) return;
         a = cw.pending == 1; b = cw.pending == 2; y = cw.pending == 3;
+        if (cw.turn && dir<0) dir=cw.turn-1;
+        cw.turn=0;
         bike = cw.pending == 4;
         cw.pending = 0;
     }
     if (cw.book) {
         if (input_was_pressed(FROG_BTN_RIGHT)) {
+            if (cw.minute>=1380) cw.day++;
             cw.minute = (cw.minute + 60) % 1440;
             cw.tick = 0;
         }
         if (input_was_pressed(FROG_BTN_LEFT)) {
+            if (cw.minute<60 && cw.day) cw.day--;
             cw.minute = (cw.minute + 1380) % 1440;
             cw.tick = 0;
         }
@@ -656,7 +667,7 @@ static void cw_input(void) {
             if (idx >= 0 && idx < CW_SPOTS && (s->anim_kind == 2 || s->anim_kind == 4))
                 cw.npc[idx].dir = 0;
             cw.pos.portrait = s->portrait;
-            uint8_t node = s->node[cw.pos.stage];
+            uint8_t node = cw_greeting(s,s->node[cw.pos.stage]);
             cw_begin_node(node);
             curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
         } else {
@@ -665,11 +676,14 @@ static void cw_input(void) {
         }
         return;
     }
-    if (dir < 0 || cw.held_dir) return;
+    if (dir < 0 || cw.held_dir) { cw.streak=0; return; }
     cw.pos.dir = dir;
     int tx = cw.pos.x + cw_dx[dir], ty = cw.pos.y + cw_dy[dir];
     CwDoor *d = cw_door(tx, ty);
     if (d) { cw_enter(d); return; }
+    if (cw.riding && !cw_floor(cw.pos.room,tx,ty)) {
+        if (++cw.bike_wait>cw.longest_wait) cw.longest_wait=cw.bike_wait;
+    } else cw.bike_wait=0;
     if (!cw_floor(cw.pos.room, tx, ty)) {
         /* Smooth corner-slide around 1-tile obstacles like lampposts and tree edges */
         static const int perp[4][2] = {{2, 3}, {2, 3}, {0, 1}, {0, 1}};
@@ -688,10 +702,17 @@ static void cw_input(void) {
         }
         if (!slid) return;
     }
-    int run = input_is_pressed(FROG_BTN_B) || input_is_pressed(FROG_BTN_X);
+    int run = input_is_pressed(g_prefs.swap_ab ? FROG_BTN_A : FROG_BTN_B) || input_is_pressed(FROG_BTN_X);
     cw.pos.x = tx;
     cw.pos.y = ty;
-    cw.step_max = cw.riding ? cw.pack->bike_frames : run ? cw.pack->run_frames : cw.pack->walk_frames;
+    int terrain=cw_map()->floor[ty][tx];
+    if (terrain&4) cw.riding=0;
+    if (cw.last_dir!=cw.pos.dir) cw.streak=0;
+    cw.last_dir=cw.pos.dir;
+    cw.step_max=cw.riding?cw.pack->bike_frames:run?cw.pack->run_frames:cw.pack->walk_frames;
+    if (cw.riding && cw.streak<3) cw.step_max+=(2-cw.streak);
+    if (cw.streak<3) cw.streak++;
+    if (!(terrain&8) && cw_rain(cw_map())) cw.step_max+=((terrain&3)==2?2:1);
     cw.moving = cw.step_max;
 }
 
@@ -1074,6 +1095,7 @@ static void cw_draw(const CuratorPalette *P) {
 
     if (cw.card) { cw_preview(P); return; }
     if (cw.book) { cw_book(P); return; }
+    if (cw.rental) { cw_rental_draw(P); return; }
     if (cw.pos.node) { cw_dialogue(P); return; }
 
     /* Top-right Clock & Location Pill */
