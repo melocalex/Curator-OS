@@ -8,12 +8,41 @@ def identifier(value):
     return value
 
 
+def graph(steps):
+    """Validate a DAG with a single reward and count valid orders without enumerating permutations."""
+    check(isinstance(steps,list) and 2 <= len(steps) <= 15, "Expected 2..15 steps")
+    ids = [identifier(s["id"]) for s in steps]
+    check(len(set(ids)) == len(ids), "Duplicate step ID")
+    deps = {}
+    for i, step in enumerate(steps):
+        before = step.get("after", ids[max(i-1,0):i])
+        check(isinstance(before,list) and all(k in ids for k in before) and
+              len(set(before))==len(before), f"{ids[i]}: invalid dependencies {before}")
+        deps[ids[i]] = before
+    masks = [sum(1 << ids.index(k) for k in deps[key]) for key in ids]
+    goal = (1 << len(ids))-1
+    paths = {0:1}
+    for state in range(goal):
+        if state not in paths:
+            continue
+        for i, needed in enumerate(masks):
+            bit = 1 << i
+            if (state & bit) or state & needed != needed:
+                continue
+            nxt = state | bit
+            check(i != len(ids)-1 or nxt == goal, "Reward can bypass a required step")
+            paths[nxt] = paths.get(nxt,0)+paths[state]
+    check(goal in paths, "Dependency cycle")
+    return dict(dependencies=deps,orders=paths[goal],states=len(paths),reward=ids[-1])
+
+
 def install(data, rooms, quest, spec):
     identifier(quest)
     steps = spec["steps"]
     game = spec["game"]
     check(set(spec) == {"steps", "game"} and game in data["games"], f"{quest}: unknown game or fields")
     check(isinstance(steps, list) and len(steps) >= 2, f"{quest}: need two or more steps")
+    deps = graph(steps)["dependencies"]
     keys = [f"q_{quest}_{identifier(s['id'])}" for s in steps]
     flags = data.setdefault("milestones", {})
     nodes = data["nodes"]
@@ -21,7 +50,7 @@ def install(data, rooms, quest, spec):
     for i, (key, step) in enumerate(zip(keys, steps)):
         final = i == len(steps)-1
         fields = {"id", "room", "at", "pt", "en"} | (set() if final else {"hint"})
-        check(set(step) == fields, f"{key}: expected {sorted(fields)}")
+        check(set(step)-{"after"} == fields, f"{key}: expected {sorted(fields)}")
         check(key not in nodes and key not in flags, f"{key}: duplicate step")
         room = rooms.get(step["room"])
         check(room is not None, f"{key}: unknown room {step['room']}")
@@ -32,14 +61,15 @@ def install(data, rooms, quest, spec):
         options = [["Jogar", "Play", "!"+game]] if final else []
         options.append(["Conversar", "Talk", target])
         node = dict(who=nodes[target]["who"], pt=step["pt"], en=step["en"], options=options, grant=key)
-        if i:
-            node.update(requires=keys[i-1], otherwise=target)
+        required = [f"q_{quest}_{k}" for k in deps[step["id"]]]
+        if required:
+            node.update(requires=required[0] if len(required)==1 else required, otherwise=target)
         nodes[key] = node
         flags[key] = {}
         if not final:
             hint = step["hint"]
             check(isinstance(hint,dict) and set(hint)=={"pt","en"}, f"{key}: expected pt/en hint")
-            flags[key] = dict(hint, until=keys[i+1])
+            flags[key] = dict(hint, until=keys[-1] if any("after" in s for s in steps) else keys[i+1])
         matches[0][9][:] = [key]
 
 

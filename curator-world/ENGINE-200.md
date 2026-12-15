@@ -1,263 +1,265 @@
-# 200 tarefas que o motor deve facilitar
+# Curator World · 200 tarefas de programação
 
-Esta lista organiza necessidades de autoria, incluindo exemplos já atendidos e ideias futuras. P0 cobre a criação diária de conteúdo, P1 amplia qualidade e confiabilidade, P2 sugere expansões. O [guia de autoria](AGENTS.md) descreve os recursos utilizáveis hoje. Para a próxima rodada, priorize os itens 5, 15 e 25 para comparar cenas, editar caminhos e permitir missões não lineares.
+Cada linha descreve um comportamento verificável. A marca indica suporte no código atual, inclusive funções anteriores a esta rodada. Os arquivos nos títulos indicam o ponto de entrada sugerido. Alguns módulos futuros ainda precisam ser criados. P0 cobre a jogabilidade e a autoria diária, P1 amplia os sistemas e P2 cobre desempenho e distribuição.
 
-## P0 · Agentes
+Use `python3 atelier.py backlog --status open --priority P0` para obter tarefas em JSON. Consulte [o manual](AGENTS.md) para executar os exemplos. Ao concluir uma tarefa, adicione a prova automatizada e marque a linha sem mudar o número.
 
-1. Inspecionar objetos por sala
-2. Listar pontos livres para missão
-3. Gerar rascunho de NPC
-4. Simular uma alteração sem gravar
-5. Comparar duas revisões visualmente
-6. Explicar erro com arquivo e linha
-7. Reservar um ID entre agentes
-8. Desfazer um lote inteiro
-9. Detectar edições simultâneas de mapa
-10. Criar bairro de demonstração mínimo
+## P0 · Lotes · `batches.py`
 
-## P0 · Mapas
+- [x] 001 Simular alterações de vários arquivos sem escrever nas fontes
+- [x] 002 Gerar diferenças por arquivo antes de aplicar
+- [x] 003 Calcular revisão com os bytes anteriores e novos
+- [x] 004 Serializar lotes concorrentes por trava
+- [x] 005 Rejeitar mudanças posteriores durante a compilação
+- [x] 006 Reverter escritas anteriores quando uma gravação falhar
+- [x] 007 Desfazer por revisão sem apagar trabalho posterior
+- [ ] 008 Recuperar transações interrompidas por queda de energia
+- [ ] 009 Fixar a revisão esperada no comando de aplicação
+- [ ] 010 Aplicar o mesmo bloqueio aos importadores individuais
 
-11. Mover peças com o mouse
-12. Inserir peça por coordenada
-13. Pintar retângulos de terreno
-14. Mostrar colisões e portas
-15. Desenhar rotas no editor
-16. Alinhar quarteirões automaticamente
-17. Copiar grupo de móveis
-18. Rotacionar mobiliário com arte variante
-19. Selecionar peças por camada
-20. Editar duas salas lado a lado
+## P0 · Missões · `missions.py`
 
-## P0 · Missões
+- [x] 011 Aceitar pré-requisitos nomeados por etapa
+- [x] 012 Coletar pistas em qualquer ordem
+- [x] 013 Exigir todas as pistas para liberar a fita
+- [x] 014 Detectar ciclos antes de publicar
+- [x] 015 Rejeitar recompensas que pulam objetivos
+- [x] 016 Contar ordens válidas sem listar permutações
+- [x] 017 Calcular estados alcançáveis do progresso
+- [ ] 018 Aceitar caminhos alternativos com condição OU
+- [ ] 019 Conceder recompensas diferentes por final
+- [ ] 020 Cancelar missão devolvendo itens reservados
 
-21. Encadear encontros por nome
-22. Gerar pista do caderno
-23. Manter fala anterior à missão
-24. Oferecer jogo como recompensa
-25. Criar objetivos em qualquer ordem
-26. Simular todos os finais
-27. Definir prazo em horas do bairro
-28. Repetir missão com outra fita
-29. Retomar pela última pista em destaque
-30. Mostrar dependências em grafo
+## P0 · Diálogos · `build.py`
 
-## P0 · NPCs
+- [x] 021 Manter conversa anterior como alternativa
+- [x] 022 Resolver identificadores de fala na compilação
+- [x] 023 Validar ciclos em conversas condicionais
+- [ ] 024 Detectar opções que levam a becos sem saída
+- [ ] 025 Sinalizar falas órfãs a partir das interações
+- [ ] 026 Garantir paridade de variáveis PT e EN
+- [ ] 027 Inserir nome do amigo por parâmetro
+- [ ] 028 Separar condição de entrada do efeito de saída
+- [ ] 029 Controlar repetição com intervalo por interlocutor
+- [ ] 030 Simular escolhas e imprimir trilha de eventos
 
-31. Reutilizar corpo do elenco
-32. Agendar presença por horário
-33. Definir rota de passeio
-34. Associar retrato ao personagem
-35. Editar humor por evento
-36. Reservar assentos em grupo
-37. Sortear encontros sem repetição
-38. Lembrar a última conversa
-39. Fazer amigos acompanharem o herói
-40. Evitar que duas rotinas ocupem a mesma cadeira
+## P0 · Moradores · `composer.py`
 
-## P0 · Descoberta
+- [x] 031 Criar morador por arquivo independente
+- [x] 032 Associar horário com virada de dia
+- [x] 033 Editar rotina de ator local por operação
+- [x] 034 Rejeitar duas posições iniciais iguais no mesmo horário
+- [ ] 035 Impedir duplicação de uma identidade em salas simultâneas
+- [ ] 036 Alternar comportamento por dia da semana
+- [ ] 037 Adiar saída durante uma conversa
+- [ ] 038 Reservar uma cadeira com expiração
+- [ ] 039 Propagar memória de encontro entre salas
+- [ ] 040 Sincronizar chegada de grupo por barreira
 
-41. Vincular fala ao catálogo
-42. Abrir ficha da fita
-43. Confirmar partida com cartucho
-44. Cancelar e voltar ao mundo
-45. Filtrar indicações por ROM disponível
-46. Explicar por que o amigo indicou um jogo
-47. Impedir recomendação recente
-48. Montar vitrine por década
-49. Salvar lista de jogos sugeridos
-50. Indicar alternativa para fita ausente
+## P0 · Navegação · `../curator-os/ui_world.h`
 
-## P0 · Movimento
+- [x] 041 Impedir avanço sobre morador em trânsito
+- [x] 042 Evitar que patrulhas atravessem fora da faixa
+- [x] 043 Conferir retorno de cada ligação no compilador
+- [ ] 044 Calcular caminho até interação pelo custo da calçada
+- [ ] 045 Priorizar rotas seguras em caso de empate
+- [ ] 046 Recalcular desvio só após bloqueio persistente
+- [ ] 047 Detectar ciclos de dois passos na patrulha
+- [ ] 048 Limitar buscas de caminho por quadro
+- [ ] 049 Reservar passagem em corredor estreito
+- [ ] 050 Escolher posição livre após mudar um mapa salvo
 
-51. Ajustar duração do passo
-52. Separar corrida e caminhada
-53. Regular cadência da animação
-54. Alterar velocidade da bicicleta
-55. Configurar aceleração por terreno
-56. Frear antes de uma esquina
-57. Testar largura mínima de passagem
-58. Ajustar tolerância de giro
-59. Lembrar última direção por porta
-60. Animar repouso por personagem
+## P0 · Movimento · `../curator-os/ui_world.h`
 
-## P0 · Arte
+- [x] 051 Regular caminhada em quadros por bloco
+- [x] 052 Separar corrida da duração da caminhada
+- [x] 053 Configurar cadência sem alterar deslocamento
+- [x] 054 Montar e desmontar na rua
+- [x] 055 Desmontar ao entrar em interior
+- [ ] 056 Desativar bicicleta por zona específica
+- [ ] 057 Acelerar progressivamente por trecho livre
+- [ ] 058 Reduzir velocidade na chuva por tipo de piso
+- [ ] 059 Definir prioridade entre dois direcionais simultâneos
+- [ ] 060 Preservar intenção de curva no final do passo
 
-61. Gerar instrução visual de peça
-62. Validar transparência
-63. Importar fundo de sala
-64. Revisar troca de PNG por hash
-65. Comparar escala com silhueta do herói
-66. Detectar halos claros nas bordas
-67. Sinalizar atlas com quadros repetidos
-68. Exportar paleta por rua
-69. Mostrar custo de cada imagem
-70. Encontrar duplicatas visuais
+## P0 · Trânsito · `../curator-os/ui_world.h`
 
-## P1 · Clima
+- [x] 061 Mudar velocidade de uma faixa por índice
+- [x] 062 Aplicar multiplicador global limitado
+- [x] 063 Filtrar veículos por máscara da faixa
+- [x] 064 Reduzir frequência de madrugada
+- [x] 065 Ceder passagem ao pedestre
+- [ ] 066 Impedir renascimento de carros sobre o jogador
+- [ ] 067 Frear com distância proporcional à velocidade
+- [ ] 068 Reservar cruzamento enquanto ocupado
+- [ ] 069 Suspender uma pista durante evento de rua
+- [ ] 070 Medir tempo máximo de espera de um ciclista
 
-71. Agendar chuva local
-72. Regular intensidade do vento
-73. Desativar poeira interna
-74. Ativar vaga-lumes no escuro
-75. Formar poças após chuva
-76. Deslocar nuvens por altitude
-77. Desviar chuva sob marquises
-78. Animar toldos por rajada
-79. Secar calçadas gradualmente
-80. Sincronizar gotas com telhas
+## P0 · Catálogo · `../curator-os/world_cartridge.h`
 
-## P1 · Trânsito
+- [x] 071 Verificar IDs de jogo na compilação
+- [x] 072 Resolver indicação pelo ID do catálogo local
+- [x] 073 Oferecer ficha e partida a partir de um NPC
+- [x] 074 Cancelar confirmação sem perder a sala
+- [ ] 075 Filtrar jogos pela presença da ROM antes do sorteio
+- [ ] 076 Evitar revisões duplicadas do mesmo título
+- [ ] 077 Preferir versão em português quando disponível
+- [ ] 078 Escolher título alternativo se o núcleo faltar
+- [ ] 079 Distinguir falha de leitura de jogo não instalado
+- [ ] 080 Retomar conversa após retorno do emulador
 
-81. Ajustar velocidade por faixa
-82. Selecionar carros por faixa
-83. Definir sentido de circulação
-84. Reduzir fluxo de madrugada
-85. Criar pontos de ônibus
-86. Marcar estacionamento temporário
-87. Calcular distância de frenagem por velocidade
-88. Dar prioridade a ciclistas na faixa
-89. Sincronizar sinais entre cruzamentos
-90. Criar desvio no dia da feira
+## P0 · Recomendações · `discovery.py`
 
-## P1 · Interiores
+- [ ] 081 Sortear sem reposição até esgotar um grupo
+- [ ] 082 Evitar repetir a última fita entre ciclos
+- [ ] 083 Persistir semente e índice da sequência
+- [ ] 084 Separar histórico por perfil local
+- [ ] 085 Misturar plataformas com cotas ajustáveis
+- [ ] 086 Limitar títulos consecutivos da mesma franquia
+- [ ] 087 Aumentar peso de gêneros pouco explorados
+- [ ] 088 Remover candidatos já recusados na visita
+- [ ] 089 Registrar motivo reproduzível de cada sugestão
+- [ ] 090 Recalcular candidatos apenas se o catálogo mudar
 
-91. Trocar piso e paredes juntos
-92. Definir volume sólido dos móveis
-93. Alinhar balcão por profundidade
-94. Iluminar TV à noite
-95. Desenhar planta por cômodo
-96. Posicionar janelas por orientação solar
-97. Pré-visualizar oclusão de rostos
-98. Mostrar porta por trás da parede
-99. Variar arrumação conforme rotina
-100. Validar caminho da entrada ao caixa
+## P0 · Saves · `../curator-os/ui_world.h`
 
-## P1 · Áudio
+- [x] 091 Separar arquivos de versões incompatíveis
+- [x] 092 Publicar por arquivo temporário e troca de nome
+- [x] 093 Preservar posições dos IDs de progresso publicados
+- [x] 094 Retomar marcos de missão após recarregar
+- [ ] 095 Migrar ID antigo via tabela de equivalência
+- [ ] 096 Manter última gravação verificada para recuperação
+- [ ] 097 Validar tamanho antes de restaurar estrutura
+- [ ] 098 Rejeitar bits de missão inexistentes na edição
+- [ ] 099 Detectar divergência entre dois escritores
+- [ ] 100 Simular falha de energia a cada etapa da gravação
 
-101. Definir andamento por música
-102. Trocar tema com a noite
-103. Silenciar pelo caderno
-104. Reduzir volume durante falas
-105. Misturar chuva no telhado
-106. Ouvir rádio pela janela
-107. Definir passos por piso
-108. Localizar bicicleta pelo sino
-109. Usar reverberação por sala
-110. Alternar arranjos por progresso
+## P1 · Tempo · `../curator-os/world_atmosphere.h`
 
-## P1 · Acessibilidade
+- [x] 101 Controlar duração de um minuto virtual
+- [x] 102 Pausar relógio no caderno
+- [ ] 103 Programar evento para a próxima manhã
+- [ ] 104 Consolidar eventos pulados ao adiantar relógio
+- [ ] 105 Distinguir intervalo recorrente e disparo único
+- [ ] 106 Reagendar tarefas após mudança de hora
+- [ ] 107 Definir calendário de férias e dias úteis
+- [ ] 108 Calcular vencimento de aluguel em dias virtuais
+- [ ] 109 Suspender prazo durante partida externa
+- [ ] 110 Registrar quanto tempo cada atividade consumiu
 
-111. Respeitar movimento reduzido
-112. Alternar língua dos diálogos
-113. Substituir pista sonora por legenda
-114. Regular contraste da chuva
-115. Aumentar letra sem cortar falas
-116. Remapear pedalar para uma mão
-117. Sinalizar porta por formato
-118. Oferecer leitura de objetivos
-119. Pausar relógio enquanto se decide
-120. Mostrar direção sem depender de cor
+## P1 · Clima · `weather.py`
 
-## P1 · Testes
+- [x] 111 Herdar configuração comum por rua
+- [x] 112 Sobrescrever efeitos por mapa
+- [x] 113 Validar chuva em intervalo noturno
+- [x] 114 Recusar chuva em área interna
+- [ ] 115 Sortear previsão determinística por dia
+- [ ] 116 Emitir evento único ao começar a chover
+- [ ] 117 Aplicar efeito de abrigo a regiões do mapa
+- [ ] 118 Alterar rotina de vendedores na chuva
+- [ ] 119 Propagar vento entre ruas conectadas
+- [ ] 120 Salvar previsão sem gravar partículas
 
-121. Percorrer portas por controle
-122. Checar vizinhos bloqueados
-123. Restaurar missão pela metade
-124. Capturar cinco horários por sala
-125. Reproduzir entrada gravada
-126. Fixar semente por teste
-127. Testar caminhada contínua por uma hora
-128. Localizar primeiro quadro divergente
-129. Simular cartão cheio
-130. Validar todos os pontos de desembarque
+## P1 · Mapa · `atelier.py`
 
-## P1 · Saves
+- [x] 121 Mover objeto distinguindo duplicatas pela origem
+- [x] 122 Copiar grupo de peças por deslocamento
+- [x] 123 Bloquear cópia de gatilhos interativos
+- [x] 124 Aplicar terreno por retângulo
+- [x] 125 Restringir remoção de portas por operação simples
+- [ ] 126 Renomear sala atualizando ligações de ida e volta
+- [ ] 127 Criar par de portas em uma transação
+- [ ] 128 Recalcular limites após ampliar quarteirão
+- [ ] 129 Encontrar componentes sem saída transitável
+- [ ] 130 Consultar salas afetadas ao alterar um objeto compartilhado
 
-131. Proteger IDs publicados
-132. Separar saves por formato
-133. Gravar com troca atômica
-134. Migrar posições de mapas antigos
-135. Criar vários perfis
-136. Inspecionar progresso em modo leitura
-137. Recuperar último arquivo válido
-138. Carregar sala segura em caso de remoção
-139. Exportar histórico de decisões
-140. Comparar progresso entre dois saves
+## P1 · Eventos · `events.py`
 
-## P1 · Desempenho
+- [ ] 131 Definir tipos de evento e validar argumentos
+- [ ] 132 Despachar eventos na ordem de criação
+- [ ] 133 Bloquear recursão de gatilhos idênticos
+- [ ] 134 Separar fila de efeitos do estado da simulação
+- [ ] 135 Cancelar evento ao sair da sala
+- [ ] 136 Limitar fila por orçamento de memória
+- [ ] 137 Registrar origem de cada mudança de estado
+- [ ] 138 Reproduzir trilha com a mesma semente
+- [ ] 139 Agendar evento após série de visitas
+- [ ] 140 Eliminar duplicatas depois de restaurar um save
 
-141. Limitar atlas de atores
-142. Medir pico de memória
-143. Reutilizar imagens idênticas na sala
-144. Checar limite de texto
-145. Medir latência da porta no portátil
-146. Registrar quadros lentos por efeito
-147. Estimar custo de nova rua
-148. Exibir leituras do cartão por minuto
-149. Comparar consumo de energia por clima
-150. Reduzir partículas conforme carga
+## P1 · Inventário · `inventory.py`
 
-## P2 · Economia da locadora
+- [ ] 141 Identificar cartucho individual por exemplar
+- [ ] 142 Reservar item antes de iniciar troca
+- [ ] 143 Impedir saldo negativo no aluguel
+- [ ] 144 Deduplicar entrega após repetir diálogo
+- [ ] 145 Devolver item à origem ao cancelar
+- [ ] 146 Fixar capacidade de mochila por configuração
+- [ ] 147 Separar posse de empréstimo
+- [ ] 148 Validar devolução por identificador do dono
+- [ ] 149 Expirar reserva após prazo da locadora
+- [ ] 150 Reconciliar empréstimos com catálogo atualizado
 
-151. Cadastrar preço por diária
-152. Definir limite de fitas emprestadas
-153. Controlar devoluções
-154. Negociar troca entre amigos
-155. Emprestar segunda unidade
-156. Reservar jogo para o sábado
-157. Registrar quem recomendou a fita
-158. Aceitar fiado por confiança
-159. Sortear promoção de fim de semana
-160. Mostrar calendário de lançamentos
+## P1 · Controles · `../curator-os/ui_world.h`
 
-## P2 · Histórias
+- [x] 151 Guardar ação pressionada no meio do passo
+- [x] 152 Bloquear repetição do direcional ao cruzar porta
+- [ ] 153 Configurar janela de tolerância do botão
+- [ ] 154 Resolver conflito entre confirmar e correr
+- [ ] 155 Distinguir toque de pressão longa
+- [ ] 156 Restabelecer foco após desconectar controle
+- [ ] 157 Aceitar remapeamento por perfil
+- [ ] 158 Descartar botões residuais após fechar emulador
+- [ ] 159 Gravar sequência de botões com relógio lógico
+- [ ] 160 Executar a mesma sequência em teclado e controle virtual
 
-161. Vincular relato a um endereço
-162. Desbloquear fotografia por conversa
-163. Criar versões contraditórias de uma memória
-164. Organizar capítulos por ano
-165. Registrar fonte de um evento econômico
-166. Associar hardware a uma descoberta
-167. Guardar recortes no caderno
-168. Combinar fitas com histórias do Museu
-169. Marcar leitura interrompida
-170. Distinguir ficção de registro histórico
+## P1 · Compilador · `build.py`
 
-## P2 · Mundo vivo
+- [x] 161 Limitar número de salas antes de empacotar
+- [x] 162 Conferir orçamento compartilhado da sala
+- [x] 163 Verificar integridade dos metadados com CRC
+- [x] 164 Impedir estouro da tabela de textos
+- [ ] 165 Separar custo de armazenamento por capítulo
+- [ ] 166 Invalidar cache só para dependências alteradas
+- [ ] 167 Gerar manifesto com hash de todas as entradas
+- [ ] 168 Bloquear campos desconhecidos em toda configuração
+- [ ] 169 Apontar arquivo e linha de erro semântico
+- [ ] 170 Validar compatibilidade de recursos entre pacote e motor
 
-171. Mudar horário da feira por dia
-172. Montar campeonato de bairro
-173. Agendar queda de luz
-174. Reunir turma na casa da vó
-175. Alterar fila conforme horário
-176. Mostrar crescimento de uma planta
-177. Gerar recados no portão
-178. Mudar estoque com entregas
-179. Criar cães que reconhecem o jogador
-180. Fechar escola em feriados
+## P1 · Testes · `qa.py`
 
-## P2 · Ferramentas visuais
+- [x] 171 Percorrer portas com comandos de controle
+- [x] 172 Testar as duas ordens da missão dupla
+- [x] 173 Repetir pista e conferir progresso idempotente
+- [x] 174 Testar bloqueio após restaurar apenas uma pista
+- [x] 175 Medir pico de memória entre salas
+- [ ] 176 Comparar estados entre execuções com a mesma semente
+- [ ] 177 Reduzir sequência de entradas que produz falha
+- [ ] 178 Cobrir horários de fronteira de toda rotina
+- [ ] 179 Simular cartão cheio pelo adaptador de gravação
+- [ ] 180 Testar retorno de cada jogo suportado
 
-181. Exibir grade de pivôs
-182. Alternar visualização de máscaras
-183. Desenhar cone de interação
-184. Medir distância entre casas
-185. Pré-visualizar fala sobre personagem
-186. Marcar objetos sem uso
-187. Pesquisar texto bilingue
-188. Comparar manhã e noite na mesma janela
-189. Simular mapa no tamanho físico da tela
-190. Exportar vídeo de percurso
+## P2 · Desempenho · `../curator-os/ui_world.h`
 
-## P2 · Distribuição
+- [ ] 181 Medir tempo de carregamento por porta
+- [ ] 182 Registrar percentis de duração de quadro
+- [ ] 183 Detectar alocação durante atualização de rotina
+- [ ] 184 Contar leituras do cartão durante exploração
+- [ ] 185 Limitar trabalho de NPC fora da área ativa
+- [ ] 186 Compartilhar rotas calculadas para destinos iguais
+- [ ] 187 Estimar custo de acrescentar um residente
+- [ ] 188 Medir pior caso de conversas condicionais
+- [ ] 189 Controlar orçamento de operações por sistema
+- [ ] 190 Comparar memória prevista com pico no aparelho
 
-191. Empacotar mundo sem ROMs
-192. Verificar integridade do pacote
-193. Gerar versões Mac e MIPS
-194. Validar dependências de cada expansão
-195. Instalar apenas salas alteradas
-196. Publicar pacote de tradução separado
-197. Reverter atualização com um comando
-198. Gerar notas por mudança de conteúdo
-199. Checar licenças antes da distribuição
-200. Testar instalação em cartão limpo
+## P2 · Distribuição · `../build_curator.sh`
+
+- [x] 191 Gerar pacotes para Mac e MIPS
+- [ ] 192 Checar dependências externas antes do build
+- [ ] 193 Comparar pacote da árvore Git com pacote local
+- [ ] 194 Recusar inclusão de ROM e save na distribuição
+- [ ] 195 Gerar atualização incremental por sala
+- [ ] 196 Validar espaço disponível antes de instalar
+- [ ] 197 Trocar motor e dados como uma única versão
+- [ ] 198 Guardar versão anterior para desfazer instalação
+- [ ] 199 Recusar atualização durante sessão ativa
+- [ ] 200 Confirmar versão efetiva no Studio após reinício

@@ -108,6 +108,82 @@ class LivingWorldCW05(unittest.TestCase):
         with self.assertRaises(ValueError):
             weather.encode(dict(room,effects=dict(wind=8)))
 
+    def test_code_backlog(self):
+        from atelier import backlog
+        self.assertEqual(len(backlog()),200)
+        self.assertEqual(len(backlog("open"))+len(backlog("done")),200)
+        self.assertIn(11,[t["id"] for t in backlog("done","P0","missões")])
+
+    def test_graph(self):
+        from missions import graph
+        steps = load("missions/dupla.json")["steps"]
+        self.assertEqual(graph(steps)["orders"],2)
+        self.assertEqual(graph(load("missions/chiado.json")["steps"])["orders"],1)
+        with self.assertRaisesRegex(ValueError,"cycle"):
+            graph([dict(steps[0],after=["tempo"]),dict(steps[1],after=["mapa"]),steps[2]])
+        with self.assertRaisesRegex(ValueError,"bypass"):
+            graph(steps[:2]+[dict(steps[2],after=["mapa"])])
+        with self.assertRaisesRegex(ValueError,"dependencies"):
+            graph(steps[:2]+[dict(steps[2],after=["ghost"])])
+
+    def test_batch_undo_conflict(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from atelier import edit
+        from agent import encode
+        from build import publish
+        from batches import run
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root/"tuning.json"
+            path.write_bytes(b'{"walk_frames":6}')
+            def batch(spec,apply=False,undo=False):
+                return run(spec,root,root/"work",edit,encode,lambda changes,write:{},publish,apply,undo)
+            spec = {"tuning":{"walk_frames":8}}
+            original = path.read_bytes()
+            preview = batch(spec)
+            self.assertEqual(original,path.read_bytes())
+            result = batch(spec,True)
+            self.assertEqual(result["revision"],preview["revision"])
+            saved = path.read_bytes()
+            path.write_bytes(b'{"walk_frames":7}')
+            with self.assertRaisesRegex(ValueError,"later edits"):
+                batch(result["revision"],True,True)
+            self.assertEqual(path.read_bytes(),b'{"walk_frames":7}')
+            path.write_bytes(saved)
+            batch(result["revision"],True,True)
+            self.assertEqual(path.read_bytes(),original)
+
+    def test_batch_write_failure(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from batches import commit
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            before = {"weather":b"a","tuning":b"b"}
+            for name,data in before.items():
+                (root/(name+".json")).write_bytes(data)
+            def write(path,data):
+                if path.stem=="tuning":
+                    raise OSError("disk full")
+                path.write_bytes(data)
+            with self.assertRaises(OSError):
+                commit(root,before,{"weather":b"c","tuning":b"d"},write)
+            self.assertEqual((root/"weather.json").read_bytes(),b"a")
+
+    def test_routine_lane_copy(self):
+        from atelier import edit
+        room = load("rooms/vila.json")
+        edit(room,[{"op":"routine","id":"nanda","set":{"pace":2}},
+                   {"op":"lane","index":0,"set":{"speed":3}}])
+        self.assertEqual(room["lanes"][0]["speed"],3)
+        self.assertEqual(next(s for s in room["spots"] if s.get("actor")=="nanda")["pace"],2)
+        room = load("rooms/padaria.json")
+        edit(room,[{"op":"copy","area":[14,11,1,1],"offset":[-5,0]}])
+        self.assertEqual(room["objects"][-1]["x"],9)
+        with self.assertRaises(ValueError):
+            edit(room,[{"op":"copy","area":[2,11,1,1],"offset":[1,0]}])
+
     def test_authoring_schemas(self):
         try:
             import jsonschema

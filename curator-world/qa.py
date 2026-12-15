@@ -138,6 +138,28 @@ def mission(session, rooms):
         require(not lib.curator_qa_world_ride() & 256, "No indoor bikes")
         print("Cycling, speed, indoor dismount OK")
 
+    # Both orders, premature reward, repeated clue and restoration.
+    stops = [("escola",9,7,"mapa",64), ("oficina",9,8,"tempo",128)]
+    for first,second in (stops,stops[::-1]):
+        lib.curator_qa_world_restart()
+        for _ in range(2):
+            scene(*first[:3])
+            press(8)
+            check("q_dupla_"+first[3],first[4])
+        require(lib.curator_qa_world_restore()==1,"Clue save did not restore")
+        scene("venda",9,8)
+        press(8)
+        check("q27",first[4])
+        scene(*second[:3])
+        press(8)
+        check("q_dupla_"+second[3],192)
+        scene("venda",9,8)
+        press(8)
+        check("q_dupla_fita",448)
+        press(8)
+        require(lib.curator_qa_world_progress()&256,"Missing reward")
+    print("Parallel clues and joint reward OK")
+    lib.curator_qa_world_restart()
     scene("escola",11,8)
     press(8)
     check("npc_mauro",0)

@@ -320,6 +320,7 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
             )
             require(adj, f"{key}: door to {dest} at ({dx},{dy}) unreachable!")
 
+        occupied = {}
         for sp in r["spots"]:
             sx, sy, sw, sh, actor, anim_kind, facing, patrol, sp_label, refs, pace, sh0, eh0 = sp
             require(0 <= sx < sx+sw <= cols and 0 <= sy < sy+sh <= rows, sp_label)
@@ -331,6 +332,12 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
             if actor:
                 require(actor in cast_meta, f"{key}: unknown actor {actor}")
                 require((sx,sy) in seen, f"{key}: blocked actor {actor}")
+                for hour in range(24):
+                    active = sh0 <= hour < eh0 if sh0 < eh0 else hour >= sh0 or hour < eh0
+                    if active:
+                        slot = (sx,sy,hour)
+                        require(slot not in occupied, f"{key}: {actor} overlaps {occupied.get(slot)} at {slot}")
+                        occupied[slot] = actor
                 count = cast_meta[actor][2]
                 require(count >= (1,4,6,2,6)[anim_kind], f"{actor}: missing frames")
                 require(bool(patrol) == (anim_kind in (2,4)) and len(patrol)!=1, actor)
@@ -581,8 +588,14 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
                 action = 0
                 dest = node_keys.index(target) + 1
             opts.extend(pair(pt, en) + struct.pack("<4B", action, dest, 0, 0))
-        logic = bytes([flag(n.get("requires")),node_keys.index(n["otherwise"])+1 if "requires" in n else 0,
-                       flag(n.get("grant")),0])
+        condition = n.get("requires")
+        if isinstance(condition,list):
+            require(condition and len(set(condition))==len(condition) and all(k in flags for k in condition),nk)
+            bits = 0x8000 | sum(1 << flags.index(k) for k in condition)
+        else:
+            bits = flag(condition)
+        logic = bytes([bits & 255,node_keys.index(n["otherwise"])+1 if condition else 0,
+                       flag(n.get("grant")),bits >> 8])
         node_records.extend(label(n["who"]) + pair(n["pt"], n["en"]) + fixed(bytes(opts), 2 * 8) + logic)
 
     games_blob = b"".join(string(data["games"][gk]) for gk in game_keys)

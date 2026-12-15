@@ -34,7 +34,7 @@ enum {
 
 typedef struct { uint8_t pt[2], en[2]; } CwLabel;
 typedef struct { CwLabel label; uint8_t action, dest, pad[2]; } CwChoice;
-typedef struct { CwLabel speaker, text; CwChoice choice[2]; uint8_t requires_flag, fallback, grant, reserved; } CwNode;
+typedef struct { CwLabel speaker, text; CwChoice choice[2]; uint8_t requires_flag, fallback, grant, mask_hi; } CwNode;
 typedef struct { uint8_t x, y, w, h, room, tx, ty, exit_dir; } CwDoor;
 typedef struct {
     uint8_t x, y, w, h;
@@ -540,7 +540,11 @@ static void cw_begin_node(unsigned node) {
     cw.pos.node = cw.pos.choice = 0;
     for (int depth = 0; node && node < CW_NODES && depth < CW_NODES; depth++) {
         const CwNode *n = &cw.pack->nodes[node];
-        if (n->requires_flag && !cw_has_flag(n->requires_flag)) {
+        /* Bit 15 selects all-of dependencies. Old records carry a single flag ID. */
+        unsigned mask = ((n->mask_hi & 127u) << 8) | n->requires_flag;
+        int locked = (n->mask_hi & 128) ? (cw.flags & mask) != mask :
+                     n->requires_flag && !cw_has_flag(n->requires_flag);
+        if (locked) {
             node = n->fallback;
             continue;
         }

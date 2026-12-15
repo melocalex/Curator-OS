@@ -1,0 +1,22 @@
+{
+  "game": "bomba",
+  "steps": [
+    {
+      "id": "mapa", "room": "escola", "at": "antonieta", "after": [],
+      "pt": "Na mesa, um mapa quadriculado com um X na saída. No verso, a letra de Nanda. “Outra pista na oficina. Leva as duas pra balança da venda.”",
+      "en": "A grid with an X at the exit. Nanda wrote on the back, “Another clue at the workshop. Take both to the corner store scale.”",
+      "hint": {"pt":"Mesa da escola + balcão da oficina → balança da venda.", "en":"School desk + workshop counter → corner store scale."}
+    },
+    {
+      "id": "tempo", "room": "oficina", "at": "q30", "after": [],
+      "pt": "Um cronômetro de bicicleta parado em três segundos. “É o tempo de dobrar a esquina! Junta com o mapa da escola e vai à balança da venda.”",
+      "en": "A bike timer stopped at three seconds. “Just enough time to turn a corner! Get the school map and check the corner store scale.”",
+      "hint": {"pt":"Mesa da escola + balcão da oficina → balança da venda.", "en":"School desk + workshop counter → corner store scale."}
+    },
+    {
+      "id": "fita", "room": "venda", "at": "q27", "after": ["mapa","tempo"],
+      "pt": "O X fica debaixo do prato da balança! Tem uma fita de Super Bomberman 2 e um bilhete. “Agora quero ver tu achar a saída antes de mim. Nanda.”",
+      "en": "X marks the spot under the scale! There's a Super Bomberman 2 cartridge with a note. “Now try finding the exit before I do. Nanda.”"
+    }
+  ]
+}

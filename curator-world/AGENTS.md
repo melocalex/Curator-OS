@@ -2,6 +2,23 @@
 
 Continue o RPG no Parque Piauí em 1996. Antes de editar, leia README.md e o estado do Git. Preserve o trabalho local. Cada nova rua deve oferecer uma memória, um encontro ou uma dica que leve a um jogo real do catálogo. Use linguagem brasileira natural e mantenha a versão em inglês. Distinga referências documentadas de improvisações narrativas.
 
+## Engenharia do jogo
+
+Consulte ENGINE-200.md com os comandos abaixo. Cada tarefa tem um número estável. Ao pedir uma tarefa a outro agente indique o ID, o teste esperado e quais arquivos ele pode editar.
+
+~~~sh
+python3 atelier.py backlog --status open --group Missões
+python3 atelier.py graph dupla
+python3 atelier.py batch example-batch.json
+python3 atelier.py batch example-batch.json --apply
+python3 atelier.py undo ID_DA_REVISAO
+python3 atelier.py undo ID_DA_REVISAO --apply
+~~~
+
+Em [dupla](world/missions/dupla.json), after vazio permite começar por qualquer uma das duas pistas. Uma lista de IDs exige todas as etapas indicadas. O último passo entrega o jogo. O compilador rejeita ciclos e atalhos até a recompensa. Para missões paralelas use pistas que façam sentido até o final. O grafo calcula a quantidade de ordens válidas e estados de progresso, independentemente de deslocamento e horários.
+
+O lote recebe mudanças em tuning, weather, residents/nome, missions/nome e operações em rooms/nome. Use routine para mudar hours, route, motion, pace ou facing de um ator local. Use lane para alterar uma faixa por índice e copy para duplicar um grupo sem portas nem interações pela origem dos objetos. Veja example-batch.json. Um lote valida o jogo antes de publicar, trava outros lotes e registra a revisão em build/world-review/batches. Se uma gravação falha, tenta restaurar os arquivos já trocados. O desfazer exige que a versão aplicada permaneça intacta. A trava vale entre lotes, e uma queda de energia durante a troca de vários arquivos ainda pode exigir recuperação manual.
+
 ## Caminho rápido
 
 Rode os exemplos em curator-world com Pillow instalado. O modo padrão dos comandos de importação e de edição do mapa compila uma cópia temporária e informa o hash. Acrescente `--apply` para gravar. Faça a revisão visual separadamente. Depois de criar identificadores rode `python3 agent.py ids`. Uma substituição de sala inteira traz tudo do arquivo exportado. Confira o diff antes de misturar edições de agentes diferentes.
@@ -19,7 +36,7 @@ python3 atelier.py import-art /tmp/jarra.json /tmp/jarra.png
 python3 atelier.py import-room /tmp/padaria.json
 ```
 
-- **Missões** ficam em world/missions. Use [chiado](world/missions/chiado.json) como exemplo. Cada encontro ocupa uma interação de fala única na sala indicada. O campo at identifica a fala original. O compilador preserva essa conversa, gera uma pista até o próximo passo e libera a opção de jogar no último. As missões são lineares e cada passo consome um dos 15 marcos. Para bifurcações use sabado.json. Não renomeie etapas publicadas.
+- **Missões** ficam em world/missions. Use [chiado](world/missions/chiado.json) como exemplo. Cada encontro ocupa uma interação de fala única na sala indicada. O campo at identifica a fala original. O compilador preserva essa conversa, gera uma pista até o próximo passo e libera a opção de jogar no último. Sem after, os passos são lineares. Cada passo consome um dos 15 marcos. Para bifurcações use sabado.json. Não renomeie etapas publicadas.
 - **Moradores** ficam em world/residents. Copie [Mauro](world/residents/mauro.json) e dê ao arquivo um nome único em minúsculas. Use game para oferecer um título e motion, route, pace para caminhar com um ator de seis quadros. A fala recebe o ID npc_ seguido do nome do arquivo. O campo actor reutiliza um visual de cast.json. Para criar visual novo, escolha brief npc. Para uma sala vazia, escolha brief room. O gerador de imagens é externo. O importador registra a arte e a configuração inicial. Para exibir uma peça, posicione-a no mapa.
 - **Mapa** aceita uma lista de operações em JSON. Salve o exemplo em /tmp/ajuste.json e rode `python3 atelier.py map padaria /tmp/ajuste.json`. Para objetos repetidos use from com o par de coordenadas original. Use actor para mover um ponto de personagem da sala. Para moradores de arquivo próprio, edite x e y na ficha dele. O editor visual mostra os objetos estáticos.
 - **Clima** usa [predefinições](world/weather.json) e sobrescritas effects por sala. As horas de chuva aceitam virada da meia-noite e força de 1 a 3. Use rain nulo para parar. O vento vai de 0 a 3. Os interruptores leaves, fireflies e dust controlam as partículas. Redução de movimento desativa animações ambientais.

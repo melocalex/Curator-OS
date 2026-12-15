@@ -135,7 +135,10 @@
     "menu_dfim",
     "q_chiado_radio",
     "q_chiado_pista",
-    "npc_mauro"
+    "npc_mauro",
+    "q_dupla_mapa",
+    "q_dupla_tempo",
+    "q_dupla_fita"
   ],
   "milestones": [
     "pedido",
@@ -143,6 +146,9 @@
     "resgate",
     "dupla_livre",
     "q_chiado_radio",
-    "q_chiado_pista"
+    "q_chiado_pista",
+    "q_dupla_mapa",
+    "q_dupla_tempo",
+    "q_dupla_fita"
   ]
 }

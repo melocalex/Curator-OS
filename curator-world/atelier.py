@@ -2,12 +2,14 @@
 import argparse
 import json
 import os
+import re
 import shutil
 import tempfile
 from pathlib import Path
 from unittest.mock import patch
 
 from PIL import Image
+import batches
 import agent
 import build
 import composer
@@ -82,13 +84,17 @@ def asset(job, png):
 def edit(room, operations):
     for op in operations:
         action = op["op"]
-        if action in ("move","remove","actor"):
-            field, collection = ("actor","spots") if action=="actor" else ("prop_id","objects")
+        if action in ("move","remove","actor","routine"):
+            field, collection = ("actor","spots") if action in ("actor","routine") else ("prop_id","objects")
             matches = [o for o in room[collection] if o.get(field)==op["id"] and
                        ("from" not in op or [o["x"],o["y"]]==op["from"])]
             check(len(matches)==1, f"Unknown or ambiguous object, specify from in {op}")
             obj = matches[0]
-            if action=="remove":
+            if action=="routine":
+                settings = op["set"]
+                check(set(settings) <= {"hours","motion","route","pace","facing"}, "Unknown routine field")
+                obj.update(settings)
+            elif action=="remove":
                 check(not ("link" in obj or "interaction" in obj), "Cannot remove a door or interaction")
                 room[collection].remove(obj)
             else:
@@ -96,6 +102,19 @@ def edit(room, operations):
         elif action=="place":
             x,y = op["at"]
             room["objects"].append(dict(prop_id=op["id"],x=x,y=y))
+        elif action=="lane":
+            idx = op["index"]
+            check(type(idx) is int and 0<=idx<len(room["lanes"]), "Unknown lane")
+            check(set(op["set"]) <= {"y","direction","speed","cars"}, "Unknown lane field")
+            room["lanes"][idx].update(op["set"])
+        elif action=="copy":
+            x,y,w,h = op["area"]
+            dx,dy = op["offset"]
+            selected = [o for o in room["objects"] if x<=o["x"]<x+w and y<=o["y"]<y+h]
+            check(selected and all("interaction" not in o and "link" not in o for o in selected),
+                  "Select only noninteractive objects")
+            for o in selected:
+                room["objects"].append(dict(o,x=o["x"]+dx,y=o["y"]+dy))
         elif action=="paint":
             room["ground"].append([op["id"],*op["area"]])
         elif action=="weather":
@@ -131,9 +150,34 @@ def stage(changes, apply):
     return dict(applied=apply, files=list(changes), sha256=agent.digest(blob))
 
 
+def backlog(status=None, priority=None, group=None):
+    tasks = []
+    for line in (ROOT/"ENGINE-200.md").read_text().splitlines():
+        if line.startswith("## "):
+            rank, module, path = line[3:].split(" · ")
+        match = re.fullmatch(r"- \[([ x])\] (\d{3}) (.+)",line)
+        if match:
+            mark,number,title = match.groups()
+            tasks.append(dict(id=int(number),title=title,priority=rank,module=module,
+                              path=path.strip("`"),status="done" if mark=="x" else "open"))
+    check([t["id"] for t in tasks]==list(range(1,201)), "Missing or reordered ENGINE-200 ID")
+    return [t for t in tasks if (not status or t["status"]==status)
+            and (not priority or t["priority"]==priority)
+            and (not group or t["module"].casefold()==group.casefold())]
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     commands = cli.add_subparsers(dest="action",required=True)
+    tasks = commands.add_parser("backlog")
+    tasks.add_argument("--status",choices=["done","open"])
+    tasks.add_argument("--priority",choices=["P0","P1","P2"])
+    tasks.add_argument("--group")
+    commands.add_parser("graph").add_argument("quest")
+    for action in ("batch","undo"):
+        cmd = commands.add_parser(action)
+        cmd.add_argument("input")
+        cmd.add_argument("--apply",action="store_true")
     commands.add_parser("inspect").add_argument("room")
     npc = commands.add_parser("npc")
     npc.add_argument("room")
@@ -158,6 +202,14 @@ def main():
             sub.add_argument("png",type=Path)
         sub.add_argument("--apply",action="store_true")
     args = cli.parse_args()
+    if args.action=="backlog":
+        return backlog(args.status,args.priority,args.group)
+    if args.action=="graph":
+        return missions.graph(load(f"missions/{identifier(args.quest)}.json")["steps"])
+    if args.action in ("batch","undo"):
+        undo = args.action=="undo"
+        spec = args.input if undo else json.loads(Path(args.input).read_text())
+        return batches.run(spec,composer.WORLD,agent.WORK,edit,agent.encode,stage,build.publish,args.apply,undo)
     if args.action=="inspect":
         return inspect(args.room)
     if args.action=="npc":
