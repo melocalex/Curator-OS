@@ -186,16 +186,13 @@ static void cw_badge_close_game_pov(void) {
 static void cw_badge_launch_from_pov(int badge_idx) {
     if (badge_idx < 0 || badge_idx >= CW_BADGE_COUNT) return;
     int gi = cw_badge_find_rom(badge_idx);
-    cw.prog.games_played++;
-    cw_badge_award(badge_idx, 1);
-    cw_check_achievements();
     cw_badge_close_game_pov();
     if (gi >= 0 && gi < gm_count()) {
         cw.card = gi + 1;
         curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
     } else {
-        show_toast(cw_lang("Insígnia registrada! Cartucho pronto no catálogo!",
-                           "Badge recorded! Cartridge ready in catalog!"));
+        show_toast(cw_lang("Fita ausente do catálogo.",
+                           "Missing from catalog."));
     }
 }
 

@@ -132,7 +132,7 @@ typedef struct {
     uint16_t tricks, capsules;
     uint8_t  act, mood, limit, karma;
     uint8_t  radio_station, weather_override, portal_room, portal_x;
-    uint8_t  portal_y, xray_on, finale_seen, pad;
+    uint8_t  portal_y, xray_on, finale_seen, letters;
 } CwHistory;
 
 typedef struct { uint8_t room, x, y, dir, stage, node, choice, portrait; } CwPosition;
@@ -833,23 +833,7 @@ static void cw_answer(void) {
     }
     if (c->action == 15) {
         cw.active_node = cw.pos.node = cw.pos.choice = 0;
-        cw.prog.owned_pirate |= (1u << 31);
-        cw_hist_unlock_era(3, 0);
-        cw_badge_award(3, 0);
-        int gi = cdb3_find_id("snes_ultimate_mortal_kombat_3");
-        if (gi < 0) gi = cdb3_find_id("snes_mortal_kombat_ii");
-        if (gi < 0) gi = cdb3_find_id("snes_mortal_kombat");
-        cw.prog.games_played++;
-        cw_rq_on_visit(cw.pos.room, 1);
-        cw_check_achievements();
-        cw_save();
-        if (gi >= 0 && gi < gm_count()) {
-            cw.card = gi + 1;
-            show_toast(cw_lang("Missão 1 & Relíquia 1992! Mortal Kombat com Téo no CSU!", "Mission 1 & 1992 Relic! Mortal Kombat with Téo at CSU!"));
-        } else {
-            show_toast(cw_lang("Missão 1 & Relíquia 1992 concluídas! Mortal Kombat!", "Mission 1 & 1992 Relic complete! Mortal Kombat!"));
-        }
-        curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
+        cw_badge_open_game_pov(3);
         return;
     }
     if (c->action == 14) {
@@ -894,12 +878,8 @@ static void cw_answer(void) {
             return;
         }
         if (c->action == 4) {
-            cw.prog.games_played++;
-            cw_check_achievements();
             if (cw_save()) act_open_details_tab(gi, 0);
         } else {
-            cw.prog.games_played++;
-            cw_check_achievements();
             cw.card = gi + 1;
             curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         }
@@ -918,6 +898,7 @@ static void cw_answer(void) {
 }
 
 #include "world_rental.h"
+#include "world_letters.h"
 
 static int cw_direction(void) {
     /* Most recent edge wins a chord, then retain heading while held. */
@@ -1010,13 +991,14 @@ static void cw_input(void) {
     }
     if (cw.book) {
         if (input_was_pressed(FROG_BTN_UP)) {
-            cw.book_tab = (cw.book_tab + 4) % 5;
+            cw.book_tab = (cw.book_tab + 5) % 6;
             curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         }
         if (input_was_pressed(FROG_BTN_DOWN)) {
-            cw.book_tab = (cw.book_tab + 1) % 5;
+            cw.book_tab = (cw.book_tab + 1) % 6;
             curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         }
+        if (cw.book_tab==5) { cw_letter_input(a,b||y); return; }
         if (cw.book_tab == 4) {
             if (input_was_pressed(FROG_BTN_RIGHT)) {
                 cw.hist_idx = (cw.hist_idx + 1) % 20;
@@ -1140,6 +1122,7 @@ static void cw_input(void) {
             unsigned node = cw_greeting(s, c3_rd16(s->node[cw.pos.stage]));
             if (s->identity && s->identity < 32) cw.prog.talked_npcs |= (1u << s->identity);
             cw_begin_node(node);
+            cw_collect_letter(idx);
             cw_rq_on_visit(cw.pos.room, 1);
             cw_hist_on_enter_room(cw.pos.room, 0);
             cw_check_achievements();
@@ -1375,12 +1358,12 @@ static void cw_book(const CuratorPalette *P) {
     CwLabel *journal = cw.pack->journal[cw.pos.stage];
     cw_panel(P, 46, 62, 548, 356);
     /* Top tabs: Diário / Missões / Mapa / Troféus / 89-08 */
-    static const char *tabs_pt[5] = {"Diário", "Missões", "Mapa", "Troféus", "89-08"};
-    static const char *tabs_en[5] = {"Journal", "Quests", "Map", "Trophies", "89-08"};
-    for (int t = 0; t < 5; t++) {
-        int tx = 64 + t * 77;
+    static const char *tabs_pt[6] = {"Diário", "Missões", "Mapa", "Troféus", "89-08", "Cartas"};
+    static const char *tabs_en[6] = {"Journal", "Quests", "Map", "Trophies", "89-08", "Letters"};
+    for (int t = 0; t < 6; t++) {
+        int tx = 56 + t * 67;
         int active = cw.book_tab == t;
-        fill_rect(g_fb, tx, 76, 73, 24, active ? P->raised : RGB565(26, 30, 40));
+        fill_rect(g_fb, tx, 76, 65, 24, active ? P->raised : RGB565(26, 30, 40));
         draw_role_text(g_fb, tx + 5, 80, 64, g_prefs.language == LANG_PT ? tabs_pt[t] : tabs_en[t],
                        active ? P->focus : P->text2, TYPE_META);
     }
@@ -1389,6 +1372,34 @@ static void cw_book(const CuratorPalette *P) {
     snprintf(clock, sizeof(clock), "%s %02d:%02d", cw_weekday_short(), hr, cw.minute % 60);
     draw_role_text(g_fb, 462, 80, 120, clock, P->focus, TYPE_META);
 
+    if (cw.book_tab==5) {
+        int i=cw_page(), found=cw.hist.letters&64;
+        if (i>=CW_PAGES) {
+            draw_role_text(g_fb,72,130,490,cw_lang("As duas finais","Two finals"),P->accent,TYPE_ACTION);
+            const char *end=(cw.hist.letters&32)?
+                cw_lang("Você cobriu o endereço. Bia confiou a você o original da fita. No museu, ela mesma narra a revanche.",
+                        "You hid the address. Bia entrusted you with the original tape. She narrates the rematch at the museum."):
+                cw_lang("A revista publicou o endereço. Bia pediu o original de volta. No museu, o segundo controle ficou sem legenda.",
+                        "The magazine printed the address. Bia took the original back. The second controller has no caption.");
+            draw_role_wrapped_clean(g_fb,72,176,490,6,end,P->text,TYPE_BODY,160,340);
+        } else {
+            const CwLetter *page=&cw_letters[i];
+            char title[100];
+            snprintf(title,sizeof(title),"%02d.%d   %s",i/2+1,i%2+1,page->place);
+            draw_role_text(g_fb,72,120,498,title,P->accent,TYPE_ACTION);
+            const char *line=found?cw_lang(page->pt,page->en):
+                cw_lang("Procure a pista neste local. Converse ou examine o objeto indicado e volte à aba Cartas.",
+                        "Talk or inspect the clue at this location, then return to Letters.");
+            draw_role_wrapped_clean(g_fb,72,162,490,6,line,P->text,TYPE_BODY,150,328);
+            if (found) {
+                int x=draw_action_hint(g_fb,P,72,332,glyph_confirm(),i==3?cw_lang("Enviar","Send"):cw_lang("Avançar","Next"));
+                if (i==3) x=draw_action_hint(g_fb,P,x,332,"L",cw_lang("Ocultar endereço","Redact"));
+                draw_action_hint(g_fb,P,x,332,"X",cw_lang("Jogar","Play"));
+            }
+        }
+        draw_action_hint(g_fb,P,72,368,glyph_back(),cw_lang("Voltar","Back"));
+        return;
+    }
     if (cw.book_tab == 1) {
         cw_book_quests(P);
     } else if (cw.book_tab == 2) {

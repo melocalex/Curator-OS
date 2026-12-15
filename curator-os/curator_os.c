@@ -681,6 +681,7 @@ static void v8_extract_game_hint(int gi, int pt, char *out, size_t cap);
 static int  v8_pick_next_for_game(int gi);
 static int  v8_get_home_ai_rec(int hero_fallback_gi, int *out_last_gi, int *out_next_gi, char *out_pitch, size_t cap);
 #include "curator_discovery_profile.h"
+static void cw_accepted_launch(int gi);
 static void attempt_launch_game(int gi) {
     if (gi < 0 || gi >= gm_count()) return;
     if (g_force_storage_err || !g_storage_ok) {
@@ -828,10 +829,16 @@ static void attempt_launch_game(int gi) {
     if (f) {
         if (is_port) fprintf(f, "standalone\n%s\n", rom_mnt);
         else         fprintf(f, "%s\n%s\n", final_core_mnt, rom_mnt);
-        fflush(f); fsync(fileno(f)); fclose(f);
-        rename(ltmp, lf);
+        int ok=!ferror(f) && !fflush(f) && !fsync(fileno(f));
+        if (fclose(f) || !ok || rename(ltmp,lf)) {
+            remove(ltmp);
+            g_error_modal=1; g_error_game_idx=gi;
+            return;
+        }
+        cw_accepted_launch(gi);
     } else {
         clog_write("ERR", "LAUNCH_FAIL id=%s reason=cannot_write_launch_file path=%s", gm_id(gi), ltmp);
+        return;
     }
 
     curator_sfx(CSFX_LAUNCH, g_prefs.ui_sounds);
@@ -1071,6 +1078,17 @@ static void act_toggle_favorite(int gi);
 #include "curator_discover_ui.h"
 #include "ui_home.h"
 #include "ui_world.h"
+static void cw_accepted_launch(int gi) {
+    if (!cw.pack || g_st.screen!=SCR_WORLD) return;
+    cw.prog.games_played++;
+    for (int i=0;i<CW_BADGE_COUNT;i++) if (cw_badge_find_rom(i)==gi) {
+        if (i==3 && cw.pos.room==80) cw.prog.owned_pirate|=1u<<31;
+        cw_badge_award(i,0);
+        break;
+    }
+    cw_check_achievements();
+    cw_save();
+}
 
 /* ---- SCREEN 2: LIBRARY (All 9 Consoles + Ports with Pixel-Art Controllers + Cover Mosaics!) ---- */
 static void render_library(const CuratorPalette *P) {
@@ -5010,6 +5028,12 @@ int curator_qa_world_grid(uint8_t *grid) {
         for (int x = 0; x < cw_map()->cols; x++)
             grid[y * cw_map()->cols + x] = cw_floor(cw.pos.room,x,y);
     return (cw.pos.room << 16) | (cw.pos.y << 8) | cw.pos.x;
+}
+int curator_qa_letters(void) { return cw.hist.letters; }
+int curator_qa_letter_pick(int spot) {
+    if (spot<0 || spot>=CW_SPOTS || !cw_map()->spots[spot].w) return -1;
+    cw_collect_letter(spot);
+    return cw.hist.letters;
 }
 int curator_qa_world_scene(int room, int hour, int x, int y) {
     if (!cw.pack || !cw_floor_static(room,x,y)) return 0;

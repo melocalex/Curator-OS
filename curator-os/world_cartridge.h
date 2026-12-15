@@ -21,7 +21,7 @@ static void cw_finish_reel(int launch) {
     g_input_lock_frames = 4;
     if (!launch) return;
 #ifdef __APPLE__
-    if (cw_host_play && cw_host_play(gm_id(gi))) return;
+    if (cw_host_play && cw_host_play(gm_id(gi))) { cw_accepted_launch(gi); return; }
 #endif
     attempt_launch_game(gi);
 }

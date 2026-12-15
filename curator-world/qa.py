@@ -429,6 +429,34 @@ def mission(session, rooms):
 
 
 
+def letters(session, rooms):
+    from tools.test_v56_features import save_png
+    lib=session.lib
+    def press(key):
+        for i in range(6):
+            session.btn_mask=(1<<key) if not i else 0
+            session.step_packet()
+    route=[80,2,1,5,106,107,109,111,112,113,115,116,117,118,119,120,121,114,38,73]
+    for i,room in enumerate(route):
+        r=rooms[room]
+        x,y=VIEWS.get(r["key"],(9,11) if r["indoor"] else next((x,y) for y,row in enumerate(r["floor"]) for x,f in enumerate(row) if f))
+        require(lib.curator_qa_world_scene(room,9,x,y),r["key"])
+        spot={0:7,3:3,18:1}.get(i,0)
+        state=i|(32 if i>3 else 0)
+        if i==0:
+            require(lib.curator_qa_letter_pick(0)==0,"Wrong CSU contact")
+        require(lib.curator_qa_letter_pick(spot)==(state|64),("collect",i))
+        require(lib.curator_qa_world_restore()==1 and lib.curator_qa_letters()==(state|64),"Letter save")
+        press(0)
+        press(1)
+        press(4)
+        if i in (0,3,19):save_png(session.last_rgb565,640,480,OUT/f"letter-{i}.png")
+        press(10 if i==3 else 8)
+        require(lib.curator_qa_letters()==((i+1)|(32 if i>=3 else 0)),("advance",i,lib.curator_qa_letters()))
+        press(0)
+    print("20 letters, choice and restoration OK")
+
+
 def native(rooms):
     sys.path.insert(0,str(ROOT.parent))
     from studio import emulator
@@ -465,6 +493,7 @@ def native(rooms):
                 for j,sp in enumerate(r["spots"]):
                     if sp[7] and sp[11]<=hr<sp[12]:
                         require(moved & (1<<j),(key,sp[4],"stalled"))
+        letters(session,rooms)
         mission(session, rooms)
         traverse(session,rooms)
         buf = ctypes.create_string_buffer(4096)

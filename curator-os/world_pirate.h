@@ -46,7 +46,6 @@ static void cw_pirate_launch_game(int game) {
         show_toast(cw_lang("Tela azul! Assoprou a fita... pegou de primeira!",
                            "Blue screen! Blew on the pins... booted right up!"));
     }
-    cw.prog.games_played++;
     cw_check_achievements();
     cw.pirate_menu = 0;
     cw.card = gi + 1;
