@@ -76,5 +76,16 @@
       "y": 12
     }
   ],
-  "spots": []
+  "spots": [
+    {
+      "x": 15,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "label": "Hora da Aula · Quiz / School Class Quiz",
+      "nodes": [
+        "escola_aula_quiz"
+      ]
+    }
+  ]
 }

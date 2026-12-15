@@ -1,0 +1,113 @@
+{
+  "key": "quintal_tio",
+  "pt": "Quintal do Tio · Churrasco de Domingo",
+  "en": "Uncle's Backyard · Sunday Barbecue",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_quintal_tio",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "rua_tio",
+      "arrival": [
+        19,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "churrasqueira",
+      "x": 3,
+      "y": 7,
+      "interaction": {
+        "label": "Churrasqueira do Tio / Uncle's BBQ Grill",
+        "nodes": [
+          "churrasco_tio_ze"
+        ]
+      }
+    },
+    {
+      "prop_id": "mesa",
+      "x": 8,
+      "y": 10
+    },
+    {
+      "prop_id": "bebidas",
+      "x": 15,
+      "y": 6
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 6,
+      "y": 7,
+      "actor": "tio_ze",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Tio Zé / Uncle Zé",
+      "nodes": [
+        "churrasco_tio_ze"
+      ]
+    },
+    {
+      "x": 13,
+      "y": 7,
+      "actor": "tia_socorro",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Tia Socorro / Aunt Socorro",
+      "nodes": [
+        "churrasco_tia"
+      ]
+    },
+    {
+      "x": 15,
+      "y": 10,
+      "actor": "primo_lucas",
+      "motion": "idle",
+      "facing": 3,
+      "hours": [
+        11,
+        22
+      ],
+      "label": "Primo Lucas / Cousin Lucas",
+      "nodes": [
+        "churrasco_lucas"
+      ]
+    }
+  ]
+}

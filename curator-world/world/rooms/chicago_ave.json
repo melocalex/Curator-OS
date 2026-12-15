@@ -1,0 +1,118 @@
+{
+  "key": "chicago_ave",
+  "pt": "Chicago Arcade Blvd · 1992 (US)",
+  "en": "Chicago Arcade Blvd · 1992 (US)",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_us_chicago",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        9,
+        2,
+        1
+      ],
+      "to": "chicago_midway",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        24,
+        9,
+        2,
+        1
+      ],
+      "to": "usa_terminal",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        29,
+        10,
+        1,
+        12
+      ],
+      "to": "la_e3_plaza",
+      "arrival": [
+        1,
+        15,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        10,
+        1,
+        12
+      ],
+      "to": "seattle_campus",
+      "arrival": [
+        28,
+        15,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 448,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 530,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [],
+  "spots": [
+    {
+      "x": 11,
+      "y": 10,
+      "actor": "us_frost_ninja",
+      "label": "Eco 1992 · Ninja (Chicago) / 1992 Frost Ninja (Chicago)",
+      "nodes": [
+        "us_chicago_ninja"
+      ]
+    },
+    {
+      "x": 19,
+      "y": 19,
+      "w": 2,
+      "h": 1,
+      "label": "Voo / Ônibus Chicago / Chicago Transit",
+      "nodes": [
+        "clara_parada"
+      ]
+    }
+  ]
+}

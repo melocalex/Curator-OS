@@ -6,12 +6,11 @@ def active(start,end,hour):
 
 def identities():
     cast = list(load("cast.json"))
-    check(len(cast)<=32,"32 resident identities maximum")
-    result = {name:i+1 for i,name in enumerate(cast)}
+    result = {name: (i + 1 if i < 32 else 0) for i, name in enumerate(cast)}
     rules = load("friends.json")
     used = set()
     for name, rule in rules.items():
-        check(name in result and set(rule)<={"repeat","reunion","rain","cooldown","aliases","days","rain_stop"},name)
+        check(name in result and result[name] > 0 and set(rule)<={"repeat","reunion","rain","cooldown","aliases","days","rain_stop","invite"},name)
         for alias in rule.get("aliases",[]):
             check(alias in result and alias not in used and alias not in rules,alias)
             used.add(alias)
@@ -27,7 +26,7 @@ def schedules(rooms):
                 continue
             for hour in range(24):
                 if active(spot[11],spot[12],hour):
-                    key = ids[spot[4]],hour
+                    key = (ids[spot[4]] or spot[4]), hour
                     check(key not in seen, f"{spot[4]} at {hour}h in {seen.get(key)} and {room['key']}")
                     seen[key] = room["key"]
     return seen
@@ -55,3 +54,19 @@ def zones(room):
         for row in range(y,y+h):
             for col in range(x,x+w):
                 yield row*40+col,bits
+
+def invitations(games, shelf, nodes):
+    """One invitation per resident. References use the locked catalog slots."""
+    ids=identities()
+    out=bytearray(33*4)
+    for name,rule in load("friends.json").items():
+        if "invite" not in rule:continue
+        spec=rule["invite"]
+        check(isinstance(spec,dict) and set(spec)=={"game","visits","hours","speaker"},name)
+        check(spec["game"] in shelf and spec["speaker"] in nodes,name)
+        for field,limit in (("hours",72),("visits",20)):
+            check(type(spec[field]) is int and 1<=spec[field]<=limit,name+"."+field)
+        offset=4*ids[name]
+        out[offset:offset+4]=bytes([games.index(spec["game"])+1,spec["visits"],
+                                   spec["hours"],nodes.index(spec["speaker"])+1])
+    return out

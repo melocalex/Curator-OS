@@ -22,10 +22,10 @@ from composer import compose_all_rooms
 import weather
 import social
 
-CW_ROOMS = 24
-CW_SPRITES = 80
-CW_PORTRAITS = 12
-CW_CARS = 4
+CW_ROOMS = 160
+CW_SPRITES = 256
+CW_PORTRAITS = 16
+CW_CARS = 5
 CW_CAR_W = 184
 CW_CAR_H = 84
 CW_LANES = 4
@@ -33,11 +33,13 @@ CW_DOORS = 12
 CW_SPOTS = 24
 CW_OVERLAYS = 40
 CW_LAMPS = 12
-CW_NODES = 192
+CW_NODES = 640
 CW_GAMES = 24
+CW_BUS_STOPS = 32
 CW_MAX_COLS = 40
 CW_MAX_ROWS = 30
-CW_STRINGS = 32760  # Last 8 bytes hold runtime tuning.
+CW_STRINGS = 131072
+ROOM_META_SIZE = 16
 
 MAP_STRUCT_SIZE = (
     4                           # CwLabel name
@@ -49,13 +51,13 @@ MAP_STRUCT_SIZE = (
     + 4                         # slip_x[2], slip_y[2]
     + CW_MAX_ROWS * CW_MAX_COLS # 1200
     + CW_DOORS * 8              # 96
-    + CW_SPOTS * 36             # 864
+    + CW_SPOTS * 40             # 960
     + CW_OVERLAYS * 16
     + CW_LANES * 8              # 32
     + CW_LAMPS * 5              # 60
 )
 
-NODE_STRUCT_SIZE = 28
+NODE_STRUCT_SIZE = 34
 
 
 def read(name: str):
@@ -202,8 +204,8 @@ def soundtrack(clock: dict, music: dict) -> bytes:
     for t, (_, r, g, b, light) in zip(times, keys):
         require(max(r, g, b) <= 150 and light <= 100, "Light key out of range")
         out += struct.pack("<H4B", t, r, g, b, light)
-    for period in ("day", "night"):
-        score = music[period]
+    for period in ("day", "night", "indoor", "rain"):
+        score = music.get(period, music["day" if period == "indoor" else "night"])
         require(50 <= score["bpm"] <= 160 and len(score["bars"]) == 8, "Expected 8 bars, 50..160 bpm")
         out += struct.pack("<I", round(44100 * 30 / score["bpm"]))
         for chord, melody in score["bars"]:
@@ -243,6 +245,8 @@ def build_cast_and_cars(direction: dict):
     sprites: list[Image.Image] = []
     portraits: list[Image.Image] = []
     cars: list[Image.Image] = [fit_car(crop_grid(cars_sheet, 2, i),t["car_size"]) for i in range(4)]
+    bus_img = Image.open(assets / "props" / "bus_706_traffic.png").convert("RGBA")
+    cars.append(fit_car(bus_img, (182, 82)))
     cast_meta: dict[str, tuple[int, int, int]] = {}
 
     # 0..11: Hero (56px so proportions feel natural alongside 53px kids & 60px adults)
@@ -267,7 +271,7 @@ def build_cast_and_cars(direction: dict):
     for name, spec in read("world/cast.json").items():
         sheet = Image.open(assets / spec["sheet"]).convert("RGBA")
         require(len(spec["cells"]) in (1,2,4,6), f"{name}: expected 1, 2, 4 or 6 frames")
-        require(0 <= spec["portrait"] <= len(portraits) and 0 < spec["height"] <= 61, name)
+        require(0 <= spec["portrait"] <= len(portraits) and 0 < spec["height"] <= 72, name)
         cast_meta[name] = (len(sprites), spec["portrait"], len(spec["cells"]))
         for idx in spec["cells"]:
             require(0 <= idx < spec["grid"]**2, name)
@@ -282,15 +286,25 @@ def build_cast_and_cars(direction: dict):
     return sprites, portraits, cars, cast_meta
 
 
+def load_bus_stops() -> list[dict]:
+    path = ROOT / "world" / "bus.json"
+    if not path.is_file():
+        return []
+    return read("world/bus.json")
+
+
 def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
     with (ROOT.parent / "curator-data/catalog.tsv").open(encoding="utf8") as f:
         catalog = {r["id"] for r in csv.DictReader(f, delimiter="\t")}
     games, nodes = data["games"], data["nodes"]
+    bus_stops = load_bus_stops()
+    require(len(bus_stops) <= CW_BUS_STOPS, f"Too many bus stops {len(bus_stops)}")
     require(len(games) <= CW_GAMES and set(games.values()) <= catalog, "Game missing from catalog")
     require(len(nodes) < CW_NODES and all(0 <= len(n["options"]) <= 2 for n in nodes.values()), "Dialogue limits")
     require(rooms and len(rooms) <= CW_ROOMS, f"Too many rooms {len(rooms)}")
 
     by_key = {r["key"]: r for r in rooms}
+    bus_by_room = {s["room"]: s for s in bus_stops}
     walk_by_key = {}
 
     for r in rooms:
@@ -298,7 +312,7 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
         cols, rows = r["w"] // 32, r["h"] // 32
         walk = {(x, y) for y in range(rows) for x in range(cols) if r["floor"][y][x]}
         for ly, direction, speed, mask in r["lanes"]:
-            require(0 < ly < r["h"] and direction in (0,1) and 0 < speed <= 12 and 0 < mask <= 15, key)
+            require(0 < ly < r["h"] and direction in (0,1) and 0 < speed <= 12 and 0 < mask <= (1 << CW_CARS) - 1, key)
         for x,y,radius in r["lamps"]:
             require(0 <= x < r["w"] and 0 <= y < r["h"] and 0 < radius < 256, key)
 
@@ -312,6 +326,8 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
                     if dest == key:
                         seed = (tx, ty)
                         break
+            if seed is None and key in bus_by_room:
+                seed = (bus_by_room[key]["arrival"][0], bus_by_room[key]["arrival"][1])
             require(seed is not None and seed in walk, f"{key}: landing {seed} blocked")
 
         seen, stack = set(), [seed]
@@ -375,7 +391,15 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
             for px, py in patrol:
                 require((px, py) in seen, f"{key}: patrol ({px},{py}) for {sp_label} not walkable!")
 
-    # Reachable room graph from room 0 + return symmetry
+    # Validate bus stops and reachable room graph (doors + city bus transit!)
+    for stop in bus_stops:
+        rk = stop["room"]
+        require(rk in by_key and not by_key[rk]["indoor"], f"Invalid bus stop room {rk}")
+        tx, ty, bdir = stop["arrival"]
+        require(bdir in range(4) and (tx, ty) in walk_by_key[rk], f"Bus stop {rk} landing ({tx},{ty}) blocked")
+        require(1 <= stop["mins"] <= 60 and 1 <= stop["line"] <= 255, f"Invalid bus stop timing {rk}")
+
+    bus_rooms = [s["room"] for s in bus_stops]
     reached, rq = set(), [rooms[0]["key"]]
     while rq:
         rk = rq.pop()
@@ -386,20 +410,32 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
             require((tx, ty) in walk_by_key[dest], f"{rk}->{dest}: landing ({tx},{ty}) blocked!")
             require(any(d[4] == rk for d in by_key[dest]["doors"]), f"{rk}->{dest}: missing return door!")
             rq.append(dest)
+        if rk in bus_by_room:
+            for dest in bus_rooms:
+                if dest not in reached:
+                    rq.append(dest)
     require(reached == set(by_key), f"Unreachable rooms: {set(by_key) - reached}")
 
 
-def indexed(im, transparent=True):
-    """A local 256-entry RGB565 palette followed by one byte per pixel."""
-    q = im.convert("RGB").quantize(colors=255, dither=Image.Dither.NONE)
-    colors = bytes(q.getpalette()).ljust(765, b"\0")[:765]
-    palette = b"\0\0" + pixels_rgb565(Image.frombytes("RGB",(255,1),colors), opaque=True)
-    ids = q.convert("P").tobytes().translate(bytes(range(1,256)) + b"\0")
+def indexed(im, transparent=True, slots=256):
+    """A local indexed RGB565 palette followed by one byte per pixel."""
+    q = im.convert("RGB").quantize(colors=slots - 1, dither=Image.Dither.NONE)
+    colors = bytes(q.getpalette()).ljust((slots - 1) * 3, b"\0")[:(slots - 1) * 3]
+    palette = b"\0\0" + pixels_rgb565(Image.frombytes("RGB", (slots - 1, 1), colors), opaque=True)
+    ids = q.convert("P").tobytes().translate(bytes(range(1, slots)) + b"\0" * (257 - slots))
     if transparent:
         pixels = Image.frombytes("L", im.size, ids)
-        pixels.paste(0, (0,0,*im.size), im.getchannel("A").point(lambda a: 255 if a<128 else 0))
+        pixels.paste(0, (0, 0, *im.size), im.getchannel("A").point(lambda a: 255 if a < 128 else 0))
         ids = pixels.tobytes()
     return palette + ids
+
+
+def indexed4(im):
+    """4bpp packed 16-color SNES sprite: 32-byte RGB565 palette + 2 pixels per byte (lo nibble = even x, hi = odd x)."""
+    raw = indexed(im, True, 16)
+    pal, ids = raw[:32], raw[32:]
+    packed = bytes(((ids[i + 1] & 15) << 4) | (ids[i] & 15) for i in range(0, len(ids), 2))
+    return pal + packed
 
 
 def terrain(im):
@@ -481,16 +517,18 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
             chain.add(key)
             key = data["nodes"][key]["otherwise"]
 
-    strings = bytearray(b"\0")
+    strings = bytearray(b"\0\0")
     str_cache: dict[str, bytes] = {}
 
     def string(s: str) -> bytes:
         require(s.strip() and "\0" not in s, f"Bad string {s!r}")
         if s not in str_cache:
+            if len(strings) & 1:
+                strings.append(0)
             off = len(strings)
             strings.extend(s.encode("utf8") + b"\0")
             require(len(strings) <= CW_STRINGS, f"String overflow {len(strings)}")
-            str_cache[s] = struct.pack("<H", off)
+            str_cache[s] = struct.pack("<H", off >> 1)
         return str_cache[s]
 
     def pair(pt: str, en: str) -> bytes:
@@ -500,33 +538,42 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         parts = s.split(" / ")
         return pair(parts[0], parts[-1])
 
-    spr_blob = fixed(b"".join(indexed(im) for im in sprites), CW_SPRITES * (512 + 80 * 64))
-    port_blob = fixed(b"".join(pixels_rgb565(im) for im in portraits), CW_PORTRAITS * 80 * 80 * 2)
-    car_blob = fixed(b"".join(pixels_rgb565(im) for im in cars), CW_CARS * CW_CAR_H * CW_CAR_W * 2)
+    spr_blob = b"".join(indexed4(im) for im in sprites)
+    port_blob = b"".join(indexed(im, True, 64) for im in portraits)
+    car_blob = fixed(b"".join(indexed(im, True, 64) for im in cars), CW_CARS * (128 + CW_CAR_H * CW_CAR_W))
 
     t = tuning()
     pack_size = (
-        len(spr_blob)
-        + len(port_blob)
-        + len(car_blob)
-        + CW_ROOMS * MAP_STRUCT_SIZE
+        len(car_blob)
+        + CW_ROOMS * ROOM_META_SIZE
         + CW_NODES * NODE_STRUCT_SIZE
         + CW_GAMES * 2
         + 8
         + 4 * 2 * 4 + 15 * 5 + 1
-        + 4 + 8 * 6 + 2 * 388
+        + 4 + 8 * 6 + 4 * 388
         + 12
-        + CW_STRINGS + 8 + 33*8 + 4 + 32
+        + CW_STRINGS + 8 + 33*8 + 4 + 32 + 33*4 + 4 + CW_BUS_STOPS * 16 + 8 + 20 + 8
     )
     tail_offset = 12 + pack_size
     tail_chunks: list[bytes] = []
-    map_records = bytearray()
+    meta_records = bytearray()
+
+    # Precompute outdoor wind propagation delay and indoor->parent_street mapping for all rooms
+    by_key_r = {r["key"]: r for r in rooms}
+    wind_delay = {rooms[0]["key"]: 0}
+    wq = [rooms[0]["key"]]
+    for rk in wq:
+        for _, _, _, _, dest, *_ in by_key_r[rk]["doors"]:
+            if not by_key_r[dest]["indoor"] and dest not in wind_delay:
+                wind_delay[dest] = min(254, wind_delay[rk] + 1)
+                wq.append(dest)
 
     for r in rooms:
+        map_off = tail_offset
+        tail_offset += MAP_STRUCT_SIZE
         bg_bytes = terrain(r["bg"])
         bg_off = tail_offset
         bg_crc = zlib.crc32(bg_bytes)
-        tail_chunks.append(bg_bytes)
         tail_offset += len(bg_bytes)
 
         ov_buf = bytearray()
@@ -546,7 +593,6 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         require(len(bg_bytes)+len(ov_buf) <= 960000, f"{r['key']}: room exceeds shared reel arena")
         ov_off = tail_offset
         ov_crc = zlib.crc32(ov_buf) if ov_buf else 0
-        tail_chunks.append(bytes(ov_buf))
         tail_offset += len(ov_buf)
 
         cols, rows = r["w"] // 32, r["h"] // 32
@@ -580,7 +626,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
                                           sh0, eh0, frames, identities.get(actor,0),
                                           *pxs, *pys))
             spots_blob.extend(label(sp_label))
-            spots_blob.extend(struct.pack("<4B", *node_ids))
+            spots_blob.extend(struct.pack("<4H", *node_ids))
 
         lanes_blob = bytearray()
         for ly, ldir, lspd, lmask in r.get("lanes", [])[:CW_LANES]:
@@ -594,6 +640,8 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
             lamps_blob.extend(struct.pack("<HHB", lx, ly, lr))
 
         effects, rain_start, rain_end = weather.encode(r)
+        if any(g[0] in ("river_poti", "river_parnaiba") for g in r.get("ground", [])):
+            effects |= 128
         slip_stage, slip_x, slip_y = r.get("slip", (0, 0, 0))
         rec = (
             pair(r["pt"], r["en"])
@@ -603,13 +651,29 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
             + struct.pack("<4BHH", len(r["overlays"]), slip_stage, rain_start, rain_end, slip_x, slip_y)
             + bytes(floor_bytes)
             + fixed(bytes(doors_blob), CW_DOORS * 8)
-            + fixed(bytes(spots_blob), CW_SPOTS * 36)
+            + fixed(bytes(spots_blob), CW_SPOTS * 40)
             + fixed(bytes(ov_headers), CW_OVERLAYS * 16)
             + fixed(bytes(lanes_blob), CW_LANES * 8)
             + fixed(bytes(lamps_blob), CW_LAMPS * 5)
         )
         require(len(rec) == MAP_STRUCT_SIZE, f"Map struct size {len(rec)} != {MAP_STRUCT_SIZE}")
-        map_records.extend(rec)
+        map_crc = zlib.crc32(rec)
+        tail_chunks.append(rec)
+        tail_chunks.append(bg_bytes)
+        tail_chunks.append(bytes(ov_buf))
+
+        parent_idx = room_keys.index(r["key"])
+        if r["indoor"]:
+            for _, _, _, _, dest, *_ in r["doors"]:
+                if not by_key_r[dest]["indoor"]:
+                    parent_idx = room_keys.index(dest)
+                    break
+        wdel = wind_delay.get(r["key"], 255)
+        meta_records.extend(
+            struct.pack("<4B", r["indoor"], parent_idx, wdel, 0)
+            + pair(r["pt"], r["en"])
+            + struct.pack("<II", map_off, map_crc)
+        )
 
     node_records = bytearray(b"\0" * NODE_STRUCT_SIZE)
     for nk in node_keys:
@@ -619,6 +683,26 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
             require(target and (not target.startswith("+") or re.fullmatch(r"\+[123]:[a-z0-9_]+",target)), nk)
             if target in ("@browse","@bag"):
                 action,dest=(7 if target=="@browse" else 8),0
+            elif target == "@bus":
+                action, dest = 9, 0
+            elif target == "@pirate":
+                action, dest = 10, 0
+            elif target == "@car":
+                action, dest = 11, 0
+            elif target == "@school":
+                action, dest = 12, 0
+            elif target == "@concert":
+                action, dest = 13, 0
+            elif target == "@metro":
+                action, dest = 14, 0
+            elif target == "@mk":
+                action, dest = 15, 0
+            elif target == "@chronicle":
+                action, dest = 16, 0
+            elif target == "@finale":
+                action, dest = 17, 0
+            elif target in ("@console0", "@console1", "@console2", "@console3"):
+                action, dest = 18, int(target[-1])
             elif target == "@bike":
                 if not t["bike_enabled"]:
                     continue
@@ -638,16 +722,16 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
             if "on_exit" in n:
                 require(action<4 and n["on_exit"] in flags,nk)
                 switch=flag(n["on_exit"])
-            opts.extend(pair(pt, en) + struct.pack("<4B", action, dest, switch, alternate))
+            opts.extend(pair(pt, en) + struct.pack("<4BH", action, switch, alternate, 0, dest))
         condition = n.get("requires")
         if isinstance(condition,list):
             require(condition and len(set(condition))==len(condition) and all(k in flags for k in condition),nk)
             bits = 0x8000 | sum(1 << flags.index(k) for k in condition)
         else:
             bits = flag(condition)
-        logic = bytes([bits & 255,node_keys.index(n["otherwise"])+1 if condition else 0,
-                       flag(n.get("grant")) | (128 if n.get("any_of") else 0),bits >> 8])
-        node_records.extend(label(n["who"]) + pair(n["pt"], n["en"]) + fixed(bytes(opts), 2 * 8) + logic)
+        fallback = node_keys.index(n["otherwise"]) + 1 if condition else 0
+        logic = struct.pack("<4BH", bits & 255, flag(n.get("grant")) | (128 if n.get("any_of") else 0), bits >> 8, 0, fallback)
+        node_records.extend(label(n["who"]) + pair(n["pt"], n["en"]) + fixed(bytes(opts), 2 * 10) + logic)
 
     games_blob = b"".join(string(data["games"][gk]) for gk in game_keys)
 
@@ -659,6 +743,45 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
     cut_off = tail_offset
     cut_crc = zlib.crc32(cut_blob)
     tail_chunks.append(bytes(cut_blob))
+    tail_offset += len(cut_blob)
+
+    hist_path = ROOT / "assets" / "history" / "consoles_pov.png"
+    if hist_path.is_file():
+        hist_img = Image.open(hist_path).convert("RGB")
+        hist_blob = bytearray()
+        for i in range(4):
+            fr = crop_grid(hist_img, 2, i).resize((400, 300), Image.Resampling.LANCZOS)
+            hist_blob.extend(pixels_rgb565(fr, opaque=True))
+        hist_off = tail_offset
+        hist_crc = zlib.crc32(hist_blob)
+        tail_chunks.append(bytes(hist_blob))
+        tail_offset += len(hist_blob)
+    else:
+        hist_off, hist_crc = 0, 0
+
+    spr_off = tail_offset
+    spr_crc = zlib.crc32(spr_blob)
+    tail_chunks.append(spr_blob)
+    tail_offset += len(spr_blob)
+
+    port_off = tail_offset
+    port_crc = zlib.crc32(port_blob)
+    tail_chunks.append(port_blob)
+    tail_offset += len(port_blob)
+
+    play_path = ROOT / "assets" / "history" / "playing_pov.png"
+    if play_path.is_file():
+        play_img = Image.open(play_path).convert("RGB")
+        play_blob = bytearray()
+        for i in range(4):
+            fr = crop_grid(play_img, 2, i).resize((400, 300), Image.Resampling.LANCZOS)
+            play_blob.extend(pixels_rgb565(fr, opaque=True))
+        play_off = tail_offset
+        play_crc = zlib.crc32(play_blob)
+        tail_chunks.append(bytes(play_blob))
+        tail_offset += len(play_blob)
+    else:
+        play_off, play_crc = 0, 0
 
     holds = direction["insert"]["holds"]
     journal_blob = b"".join(pair(t[0], t[1]) + pair(d[0], d[1]) for t, d in direction["journal"])
@@ -676,11 +799,18 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
     rental_data=bytes([rental["credits"],rental["capacity"],rental["days"],rental["price"],
                        len(games),room_keys.index("loja"),node_keys.index("rent_desk")+1,0]+
                        [game_keys.index(k) for k in games])
+    bus_stops = load_bus_stops()
+    bus_blob = bytearray()
+    for stop in bus_stops:
+        tx, ty, bdir = stop["arrival"]
+        bus_blob.extend(struct.pack("<8B", room_keys.index(stop["room"]), tx, ty, bdir,
+                                    stop["mins"], stop["line"], 0, 0))
+        bus_blob.extend(pair(stop["pt"], stop["en"]))
+        bus_blob.extend(pair(stop["desc_pt"], stop["desc_en"]))
+
     pack = (
-        spr_blob
-        + port_blob
-        + car_blob
-        + fixed(bytes(map_records), CW_ROOMS * MAP_STRUCT_SIZE)
+        car_blob
+        + fixed(bytes(meta_records), CW_ROOMS * ROOM_META_SIZE)
         + fixed(bytes(node_records), CW_NODES * NODE_STRUCT_SIZE)
         + fixed(games_blob, CW_GAMES * 2)
         + struct.pack("<IBBBB", edition, len(rooms), spawn_x, spawn_y, spawn_dir)
@@ -690,7 +820,13 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         + fixed(bytes(strings), CW_STRINGS)
         + bytes([t["walk_frames"],t["run_frames"],t["bike_frames"],t["gait_frames"],
                  int(t["bike_enabled"]) | (int(t["shadows"]) << 1),*t["npc_frames"]])
-        + social.brains(node_keys) + bytes([len(flags),t.get("input_buffer",24),5,1]) + fixed(rental_data,32)
+        + social.brains(node_keys) + bytes([len(flags),t.get("input_buffer",24),5,2]) + fixed(rental_data,32)
+        + social.invitations(game_keys,games,node_keys)
+        + struct.pack("<4B", len(bus_stops), 0, 0, 0)
+        + fixed(bytes(bus_blob), CW_BUS_STOPS * 16)
+        + struct.pack("<II", hist_off, hist_crc)
+        + struct.pack("<IIHHII", spr_off, spr_crc, len(sprites), len(portraits), port_off, port_crc)
+        + struct.pack("<II", play_off, play_crc)
     )
     require(len(pack) == pack_size, f"Pack size mismatch {len(pack)} != {pack_size}")
     header = struct.pack("<4sII", b"CW05", len(pack), zlib.crc32(pack))

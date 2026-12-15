@@ -6,7 +6,15 @@
   "h": 960,
   "indoor": 0,
   "wind": 2,
-  "effects": {"rain":{"hours":[9,10],"strength":1}},
+  "effects": {
+    "rain": {
+      "hours": [
+        9,
+        10
+      ],
+      "strength": 1
+    }
+  },
   "doors": [
     {
       "area": [
@@ -34,6 +42,20 @@
         2,
         11,
         2
+      ]
+    },
+    {
+      "area": [
+        0,
+        21,
+        1,
+        8
+      ],
+      "to": "ponto_onibus",
+      "arrival": [
+        37,
+        18,
+        3
       ]
     }
   ],
@@ -193,6 +215,21 @@
         0,
         24
       ]
+    },
+    {
+      "x": 16,
+      "y": 19,
+      "actor": "beto_fitas",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        20
+      ],
+      "label": "Beto das Fitas · Domingo / Beto · Bootleg Carts",
+      "nodes": [
+        "banca_pirata_beto"
+      ]
     }
   ],
   "objects": [
@@ -223,17 +260,12 @@
     },
     {
       "prop_id": "streetlamp",
-      "x": 14,
+      "x": 12,
       "y": 23
     },
     {
       "prop_id": "streetlamp",
       "x": 25,
-      "y": 23
-    },
-    {
-      "prop_id": "streetlamp",
-      "x": 35,
       "y": 23
     },
     {
@@ -321,6 +353,17 @@
       "prop_id": "caixas",
       "x": 29,
       "y": 21
+    },
+    {
+      "prop_id": "banca_pirata",
+      "x": 15,
+      "y": 21,
+      "interaction": {
+        "label": "Banca de Fitas · Domingo / Sunday Bootleg Carts",
+        "nodes": [
+          "banca_pirata_beto"
+        ]
+      }
     }
   ],
   "ground": [
@@ -388,7 +431,15 @@
     18
   ],
   "zones": [
-    {"area":[16,16,1,1],"shelter":true},
+    {
+      "area": [
+        16,
+        16,
+        1,
+        1
+      ],
+      "shelter": true
+    },
     {
       "area": [
         14,

@@ -55,7 +55,7 @@
       "y": 6
     },
     {
-      "prop_id": "crate",
+      "prop_id": "bebidas",
       "x": 16,
       "y": 6
     },
@@ -73,7 +73,23 @@
     {
       "prop_id": "graos",
       "x": 14,
-      "y": 10
+      "y": 10,
+      "interaction": {
+        "label": "Compras da Vó / Grocery List",
+        "nodes": [
+          "comercial_lista"
+        ]
+      }
+    },
+    {
+      "prop_id": "oferta",
+      "x": 6,
+      "y": 7
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
     }
   ],
   "spots": [

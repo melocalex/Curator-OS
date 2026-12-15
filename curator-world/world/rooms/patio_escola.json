@@ -1,0 +1,205 @@
+{
+  "key": "patio_escola",
+  "pt": "Pátio da Escola · Hora do Recreio",
+  "en": "Schoolyard · Recess & Class",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      8,
+      8,
+      24,
+      5
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      9,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      29,
+      13,
+      2,
+      4
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "escola_estadual",
+      "x": 14,
+      "y": 8,
+      "interaction": {
+        "label": "Assistir Aula (Quiz +R$5) / Attend Class",
+        "nodes": [
+          "escola_aula_quiz"
+        ]
+      }
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 25,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 34,
+      "y": 8
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 10,
+      "y": 11
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 22,
+      "y": 11,
+      "interaction": {
+        "label": "Bola do Recreio / Recess Soccer",
+        "nodes": [
+          "patio_recreio_info"
+        ]
+      }
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 12
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 2,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 14,
+      "y": 23
+    },
+    {
+      "prop_id": "varanda",
+      "x": 27,
+      "y": 23
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "praca_integracao",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "quadra_escola",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 18,
+      "y": 11,
+      "w": 2,
+      "h": 1,
+      "label": "Sino da Escola · 07:30 / School Bell",
+      "nodes": [
+        "escola_aula_quiz"
+      ]
+    },
+    {
+      "x": 17,
+      "y": 10,
+      "actor": "professora_helena",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        13
+      ],
+      "label": "Professora Helena / Teacher Helena",
+      "nodes": [
+        "profa_helena"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "weather": "street"
+}

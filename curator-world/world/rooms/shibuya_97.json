@@ -1,0 +1,94 @@
+{
+  "key": "shibuya_97",
+  "pt": "Shibuya Crossing · Tóquio 1997 (JP)",
+  "en": "Shibuya Crossing · Tokyo 1997 (JP)",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_jp_shibuya",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        9,
+        2,
+        1
+      ],
+      "to": "shibuya_tower",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        0,
+        10,
+        1,
+        12
+      ],
+      "to": "akihabara",
+      "arrival": [
+        28,
+        15,
+        3
+      ]
+    },
+    {
+      "area": [
+        29,
+        10,
+        1,
+        12
+      ],
+      "to": "kyoto_santuario",
+      "arrival": [
+        1,
+        15,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 448,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 530,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [],
+  "spots": [
+    {
+      "x": 11,
+      "y": 10,
+      "actor": "jp_mercenary",
+      "label": "Eco 1997 · Guerreiro (Shibuya) / 1997 Mercenary (Shibuya)",
+      "nodes": [
+        "jp_shibuya_ff7"
+      ]
+    }
+  ]
+}

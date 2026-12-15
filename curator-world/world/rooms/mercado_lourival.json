@@ -1,0 +1,85 @@
+{
+  "key": "mercado_lourival",
+  "pt": "Feira Coberta · Lourival",
+  "en": "Lourival Covered Market",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_venda",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "lourival_parente",
+      "arrival": [
+        17,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "balanca",
+      "x": 8,
+      "y": 7,
+      "interaction": {
+        "label": "Feira do Lourival / Market Stall",
+        "nodes": [
+          "lourival_feira"
+        ]
+      }
+    },
+    {
+      "prop_id": "horta",
+      "x": 2,
+      "y": 10
+    },
+    {
+      "prop_id": "graos",
+      "x": 14,
+      "y": 10
+    },
+    {
+      "prop_id": "crate",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "bebidas",
+      "x": 15,
+      "y": 6
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": []
+}

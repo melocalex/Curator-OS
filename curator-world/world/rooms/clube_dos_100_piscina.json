@@ -1,0 +1,152 @@
+{
+  "key": "clube_dos_100_piscina",
+  "pt": "Clube dos 100 · Piscina & Quiosque",
+  "en": "Clube dos 100 · Pool & Kiosk",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    2,
+    8,
+    36,
+    15
+  ],
+  "ground": [
+    [
+      "plaza",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      6
+    ],
+    [
+      "grass",
+      2,
+      8,
+      9,
+      12
+    ],
+    [
+      "grass",
+      29,
+      8,
+      9,
+      12
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 7
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 14,
+      "y": 7
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 27,
+      "y": 7
+    },
+    {
+      "prop_id": "clube_100_piscina",
+      "x": 13,
+      "y": 16,
+      "interaction": {
+        "label": "Piscina & Quiosque · Clube dos 100 / Pool & Bar",
+        "nodes": [
+          "clube_100_piscina_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 4,
+      "y": 12
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 32,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 5,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 30,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 10,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 29,
+      "y": 18
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        22,
+        4,
+        1
+      ],
+      "to": "clube_dos_100",
+      "arrival": [
+        19,
+        11,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 15,
+      "y": 18,
+      "actor": "corredor_orla_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        13,
+        21
+      ],
+      "label": "Rafael · Piscina / Rafael",
+      "nodes": [
+        "corredor_orla_fala"
+      ]
+    },
+    {
+      "x": 23,
+      "y": 18,
+      "actor": "estudante_ufpi_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        12,
+        22
+      ],
+      "label": "Camila · Clube dos 100 / Camila",
+      "nodes": [
+        "estudante_ufpi_fala"
+      ]
+    }
+  ]
+}

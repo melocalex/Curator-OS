@@ -1,0 +1,372 @@
+{
+  "key": "frei_serafim",
+  "pt": "Av. Frei Serafim",
+  "en": "Frei Serafim Avenue",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    7,
+    40,
+    20
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      4
+    ],
+    [
+      "cross",
+      7,
+      10,
+      2,
+      4
+    ],
+    [
+      "cross",
+      19,
+      10,
+      2,
+      4
+    ],
+    [
+      "cross",
+      31,
+      10,
+      2,
+      4
+    ],
+    [
+      "plaza",
+      0,
+      14,
+      40,
+      9
+    ],
+    [
+      "garden",
+      5,
+      16,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      16,
+      6,
+      2
+    ],
+    [
+      "garden",
+      5,
+      20,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      20,
+      6,
+      2
+    ],
+    [
+      "road",
+      0,
+      23,
+      40,
+      4
+    ],
+    [
+      "cross",
+      7,
+      23,
+      2,
+      4
+    ],
+    [
+      "cross",
+      19,
+      23,
+      2,
+      4
+    ],
+    [
+      "cross",
+      31,
+      23,
+      2,
+      4
+    ],
+    [
+      "road",
+      35,
+      7,
+      4,
+      4
+    ],
+    [
+      "cross",
+      35,
+      9,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        10,
+        1,
+        8
+      ],
+      "to": "centro",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        10,
+        1,
+        8
+      ],
+      "to": "ponte_poty",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        35,
+        7,
+        5,
+        1
+      ],
+      "to": "sao_benedito",
+      "arrival": [
+        20,
+        21,
+        1
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 396,
+      "direction": "left",
+      "speed": 5,
+      "cars": 31
+    },
+    {
+      "y": 814,
+      "direction": "right",
+      "speed": 5,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "sobrado",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "varanda",
+      "x": 6,
+      "y": 6
+    },
+    {
+      "prop_id": "lanches",
+      "x": 13,
+      "y": 6,
+      "link": [
+        "sorveteria",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "farmacia",
+      "x": 22,
+      "y": 6
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 28,
+      "y": 6
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 0,
+      "y": 29
+    },
+    {
+      "prop_id": "rosa",
+      "x": 6,
+      "y": 29
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 11,
+      "y": 29
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 17,
+      "y": 29
+    },
+    {
+      "prop_id": "varanda",
+      "x": 23,
+      "y": 29
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 30,
+      "y": 29
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 6,
+      "y": 17
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 27,
+      "y": 17
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 6,
+      "y": 21
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 27,
+      "y": 21
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 13,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 21,
+      "y": 18
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 14
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 22
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 14,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Parada Frei Serafim · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_frei"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 13,
+      "y": 18,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Canteiro da Frei Serafim / Central Promenade",
+      "nodes": [
+        "canteiro_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 18,
+      "y": 15,
+      "actor": "carteiro_valdir",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        14
+      ],
+      "label": "Carteiro Valdir · Correios / Mailman Valdir",
+      "nodes": [
+        "carteiro_valdir_fala"
+      ]
+    }
+  ]
+}

@@ -43,15 +43,43 @@
     {
       "area": [
         39,
-        17,
+        10,
         1,
-        3
+        10
       ],
       "to": "q27",
       "arrival": [
         2,
         11,
         2
+      ]
+    },
+    {
+      "area": [
+        35,
+        7,
+        5,
+        1
+      ],
+      "to": "av_celso",
+      "arrival": [
+        30,
+        21,
+        1
+      ]
+    },
+    {
+      "area": [
+        18,
+        29,
+        6,
+        1
+      ],
+      "to": "rua_sul",
+      "arrival": [
+        20,
+        10,
+        0
       ]
     }
   ],
@@ -392,6 +420,45 @@
         0,
         24
       ]
+    },
+    {
+      "x": 34,
+      "y": 21,
+      "actor": "vendedor_hotdog",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        18,
+        23
+      ],
+      "label": "Zé do Hotdog / Hotdog Vendor",
+      "nodes": [
+        "hotdog_praca"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 17,
+      "actor": "pacoca_dog",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        6,
+        16
+      ],
+      "label": "Paçoca · Caramelo / Paçoca the Dog",
+      "nodes": [
+        "pacoca_caramelo"
+      ]
+    },
+    {
+      "x": 12,
+      "y": 7,
+      "actor": "echo_plumber",
+      "label": "Eco 1990 · Encanador / 1990 Echo · Plumber",
+      "nodes": [
+        "echo_plumber_90"
+      ]
     }
   ],
   "slip": [
@@ -402,7 +469,7 @@
   "objects": [
     {
       "prop_id": "utility_pole",
-      "x": 35,
+      "x": 33,
       "y": 9
     },
     {
@@ -430,16 +497,6 @@
     {
       "prop_id": "streetlamp",
       "x": 5,
-      "y": 9
-    },
-    {
-      "prop_id": "streetlamp",
-      "x": 17,
-      "y": 9
-    },
-    {
-      "prop_id": "streetlamp",
-      "x": 38,
       "y": 9
     },
     {
@@ -498,11 +555,6 @@
       "y": 29
     },
     {
-      "prop_id": "turquesa",
-      "x": 18,
-      "y": 29
-    },
-    {
       "prop_id": "rosa",
       "x": 24,
       "y": 29
@@ -525,11 +577,6 @@
     {
       "prop_id": "turquesa",
       "x": 6,
-      "y": 6
-    },
-    {
-      "prop_id": "rosa",
-      "x": 35,
       "y": 6
     },
     {
@@ -584,6 +631,17 @@
       "prop_id": "shrubs",
       "x": 2,
       "y": 7
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 35,
+      "y": 21,
+      "interaction": {
+        "label": "Cachorro-Quente · Domingo / Sunday Hotdog",
+        "nodes": [
+          "hotdog_praca"
+        ]
+      }
     }
   ],
   "ground": [
@@ -635,20 +693,6 @@
       24,
       2,
       3
-    ],
-    [
-      "road",
-      1,
-      14,
-      4,
-      10
-    ],
-    [
-      "road",
-      35,
-      14,
-      4,
-      10
     ],
     [
       "plaza",
@@ -705,13 +749,41 @@
       17,
       4,
       3
+    ],
+    [
+      "road",
+      35,
+      7,
+      4,
+      4
+    ],
+    [
+      "cross",
+      35,
+      9,
+      4,
+      1
+    ],
+    [
+      "road",
+      19,
+      26,
+      4,
+      4
+    ],
+    [
+      "cross",
+      19,
+      27,
+      4,
+      1
     ]
   ],
   "bounds": [
     0,
     7,
     40,
-    20
+    23
   ],
   "zones": [
     {

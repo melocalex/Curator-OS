@@ -1,0 +1,97 @@
+{
+  "key": "fliperama",
+  "pt": "Fliperama do Centro",
+  "en": "Downtown Arcade",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    2,
+    6,
+    16,
+    8
+  ],
+  "ground": [
+    [
+      "floor_fliperama",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "centro",
+      "arrival": [
+        2,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "fliperama_gabinete_96",
+      "x": 4,
+      "y": 11,
+      "interaction": {
+        "label": "Caixa de Fichas / Token Desk",
+        "nodes": [
+          "fliper_fichas"
+        ]
+      }
+    },
+    {
+      "prop_id": "fliperama_gabinete_96",
+      "x": 14,
+      "y": 11,
+      "interaction": {
+        "label": "Máquina de Luta / Fighter Cab",
+        "nodes": [
+          "fliper_luta"
+        ]
+      }
+    },
+    {
+      "prop_id": "locadora_balcao_96",
+      "x": 7,
+      "y": 8,
+      "interaction": {
+        "label": "Balcão de Fichas & Jogos / Tokens & Games",
+        "nodes": [
+          "rent_desk"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "w": 1,
+      "h": 1,
+      "actor": "zeca",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Zeca · Fliperama",
+      "nodes": [
+        "fliper_fichas"
+      ],
+      "pace": 0,
+      "hours": [
+        15,
+        23
+      ]
+    }
+  ]
+}

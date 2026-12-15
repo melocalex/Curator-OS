@@ -1,0 +1,196 @@
+{
+  "key": "sao_benedito",
+  "pt": "Igreja de São Benedito · Alto",
+  "en": "São Benedito Church · Hilltop",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    9,
+    40,
+    15
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      4,
+      10,
+      32,
+      10
+    ],
+    [
+      "garden",
+      6,
+      12,
+      7,
+      3
+    ],
+    [
+      "garden",
+      27,
+      12,
+      7,
+      3
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        23,
+        6,
+        1
+      ],
+      "to": "frei_serafim",
+      "arrival": [
+        36,
+        8,
+        0
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "palacio_karnak",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "igreja_sao_benedito",
+      "x": 15,
+      "y": 8
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 34,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 6,
+      "y": 23
+    },
+    {
+      "prop_id": "portao",
+      "x": 12,
+      "y": 23
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 30,
+      "y": 23
+    },
+    {
+      "prop_id": "player_house",
+      "x": 35,
+      "y": 23
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 7,
+      "y": 14
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 28,
+      "y": 14
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 17
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 23,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 11,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 27,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 14,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 20
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 9,
+      "w": 2,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Adro de São Benedito / Church Plaza",
+      "nodes": [
+        "sao_benedito_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

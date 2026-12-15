@@ -1,0 +1,262 @@
+{
+  "key": "lourival_parente",
+  "pt": "Lourival Parente · Henry Wall",
+  "en": "Lourival Parente · Henry Wall",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    13
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      12,
+      8,
+      12,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      7,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      20,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      31,
+      13,
+      2,
+      4
+    ],
+    [
+      "road",
+      19,
+      16,
+      4,
+      7
+    ],
+    [
+      "cross",
+      19,
+      17,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "av_walfrido",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "rodoviaria",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        18,
+        21,
+        6,
+        1
+      ],
+      "to": "fabrica_brahma",
+      "arrival": [
+        6,
+        11,
+        0
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 5,
+      "cars": 31
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 5,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "drogaria",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "hall",
+      "x": 12,
+      "y": 8,
+      "link": [
+        "mercado_lourival",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "padaria",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 6,
+      "y": 23
+    },
+    {
+      "prop_id": "varanda",
+      "x": 12,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 19,
+      "y": 23
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 30,
+      "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 5,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 28,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 19
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 3,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 36,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Parada Lourival Parente · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_lourival"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

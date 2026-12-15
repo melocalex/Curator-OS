@@ -1,0 +1,108 @@
+{
+  "key": "locadora_csu",
+  "pt": "Vídeo Clube CSU · Esporte & Coop",
+  "en": "CSU Video Club · Sports & Co-op",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_fliperama",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "praca_csu",
+      "arrival": [
+        24,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "caixa_video",
+      "x": 7,
+      "y": 7,
+      "interaction": {
+        "label": "Alugar · Vídeo Clube CSU / Rent · CSU Video Club",
+        "nodes": [
+          "csu_locadora_balcao"
+        ]
+      }
+    },
+    {
+      "prop_id": "ilha",
+      "x": 1,
+      "y": 9,
+      "interaction": {
+        "label": "Fitas Multiplayer / Co-op Shelf",
+        "nodes": [
+          "csu_locadora_coop"
+        ]
+      }
+    },
+    {
+      "prop_id": "ilha",
+      "x": 14,
+      "y": 9,
+      "interaction": {
+        "label": "Fitas de Esporte / Sports Shelf",
+        "nodes": [
+          "csu_locadora_esporte"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "actor": "clerk_csu",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Cleriston · Vídeo Clube / Cleriston",
+      "nodes": [
+        "csu_locadora_balcao"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "actor": "echo_mercenary",
+      "label": "Eco 1997 · Guerreiro / 1997 Echo · Mercenary",
+      "nodes": [
+        "echo_mercenary_97"
+      ]
+    }
+  ]
+}

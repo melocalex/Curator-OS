@@ -1,0 +1,103 @@
+{
+  "key": "pizzaria_parque",
+  "pt": "Pizzaria do Parque · Sábado à Noite",
+  "en": "Parque Pizzeria · Saturday Pizza Night",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    2,
+    6,
+    16,
+    8
+  ],
+  "ground": [
+    [
+      "floor_pizzaria",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "praca_csu",
+      "arrival": [
+        4,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "pizzaria_mesa_96",
+      "x": 3,
+      "y": 10,
+      "interaction": {
+        "label": "Mesa · Pizza de Sábado / Saturday Pizza Table",
+        "nodes": [
+          "pizzaria_sabado"
+        ]
+      }
+    },
+    {
+      "prop_id": "pizzaria_mesa_96",
+      "x": 13,
+      "y": 10,
+      "interaction": {
+        "label": "Mesa da Família · Cajuína / Family Table",
+        "nodes": [
+          "garcom_tonho_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "pizzaria_mesa_96",
+      "x": 3,
+      "y": 13
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 16,
+      "y": 13
+    }
+  ],
+  "spots": [
+    {
+      "x": 8,
+      "y": 8,
+      "actor": "pizzaiolo",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Pizzaiolo Marcos / Chef Marcos",
+      "nodes": [
+        "pizzaria_sabado"
+      ]
+    },
+    {
+      "x": 12,
+      "y": 8,
+      "actor": "garcom_tonho",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        0,
+        24
+      ],
+      "label": "Garçom Tonho · Pizzaria / Waiter Tonho",
+      "nodes": [
+        "garcom_tonho_fala"
+      ]
+    }
+  ]
+}

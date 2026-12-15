@@ -1,0 +1,285 @@
+{
+  "key": "beira_rio",
+  "pt": "Beira-Rio Poty · Raul Lopes",
+  "en": "Poty Riverfront · Raul Lopes",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      8,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      28,
+      13,
+      2,
+      4
+    ],
+    [
+      "grass",
+      0,
+      18,
+      40,
+      3
+    ],
+    [
+      "river_poti",
+      0,
+      21,
+      40,
+      3
+    ],
+    [
+      "road",
+      19,
+      9,
+      4,
+      5
+    ],
+    [
+      "cross",
+      19,
+      12,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "ponte_poty",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        18,
+        9,
+        6,
+        1
+      ],
+      "to": "mirante",
+      "arrival": [
+        20,
+        21,
+        1
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "zona_leste",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 5,
+      "cars": 31
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 5,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "varanda",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 7,
+      "y": 8
+    },
+    {
+      "prop_id": "rosa",
+      "x": 13,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 30,
+      "y": 8
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 3,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 14,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 25,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 34,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 20,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 30,
+      "y": 19
+    },
+    {
+      "prop_id": "bike",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 15,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 27,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 4,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 34,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 15,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Parada Beira-Rio · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_poty"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 20,
+      "y": 19,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Vista do Rio Poty / Poty River View",
+      "nodes": [
+        "rio_poty_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 18,
+      "y": 12,
+      "actor": "corredor_orla_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        6,
+        13
+      ],
+      "label": "Rafael · Corredor / Runner Rafael",
+      "nodes": [
+        "corredor_orla_fala"
+      ]
+    }
+  ]
+}

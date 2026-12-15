@@ -1,0 +1,101 @@
+{
+  "key": "mercado_central_in",
+  "pt": "Mercado Central · Temperos & Redes",
+  "en": "Central Market · Spices & Hammocks",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_venda",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "mercado_central",
+      "arrival": [
+        16,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "balanca",
+      "x": 8,
+      "y": 7
+    },
+    {
+      "prop_id": "horta",
+      "x": 2,
+      "y": 10
+    },
+    {
+      "prop_id": "graos",
+      "x": 14,
+      "y": 10
+    },
+    {
+      "prop_id": "crate",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "oferta",
+      "x": 13,
+      "y": 7,
+      "interaction": {
+        "label": "Banca de Doces / Sweets Stall",
+        "nodes": [
+          "mercado_central_doce"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "actor": "iracema",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Dona Iracema / Dona Iracema",
+      "nodes": [
+        "mercado_central_box"
+      ],
+      "hours": [
+        7,
+        13
+      ]
+    }
+  ]
+}

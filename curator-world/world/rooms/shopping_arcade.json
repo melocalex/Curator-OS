@@ -1,0 +1,97 @@
+{
+  "key": "shopping_arcade",
+  "pt": "Teresina Shopping · Playland",
+  "en": "Teresina Shopping · Playland",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_fliperama",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "zona_leste",
+      "arrival": [
+        17,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "video",
+      "x": 1,
+      "y": 6,
+      "interaction": {
+        "label": "Playland · Corrida / Racing Cab",
+        "nodes": [
+          "shopping_corrida"
+        ]
+      }
+    },
+    {
+      "prop_id": "repair",
+      "x": 14,
+      "y": 6,
+      "interaction": {
+        "label": "Playland · Ação / Action Cab",
+        "nodes": [
+          "shopping_acao"
+        ]
+      }
+    },
+    {
+      "prop_id": "pastel",
+      "x": 7,
+      "y": 7,
+      "interaction": {
+        "label": "Praça de Alimentação / Food Court",
+        "nodes": [
+          "shopping_lanche"
+        ]
+      }
+    },
+    {
+      "prop_id": "mesa",
+      "x": 2,
+      "y": 11
+    },
+    {
+      "prop_id": "mesa",
+      "x": 13,
+      "y": 11
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": []
+}

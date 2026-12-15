@@ -1,0 +1,175 @@
+{
+  "key": "ponte_estaiada",
+  "pt": "Ponte sobre o Poty · Norte",
+  "en": "North Poty Bridge · Overlook",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    10,
+    40,
+    8
+  ],
+  "ground": [
+    [
+      "sky",
+      0,
+      0,
+      40,
+      4
+    ],
+    [
+      "river_poti",
+      0,
+      4,
+      40,
+      5
+    ],
+    [
+      "bridge_rail",
+      0,
+      9,
+      40,
+      1
+    ],
+    [
+      "cement",
+      0,
+      10,
+      40,
+      8
+    ],
+    [
+      "road",
+      0,
+      12,
+      40,
+      4
+    ],
+    [
+      "cross",
+      18,
+      12,
+      2,
+      4
+    ],
+    [
+      "bridge_rail",
+      0,
+      18,
+      40,
+      1
+    ],
+    [
+      "river_poti",
+      0,
+      19,
+      40,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        10,
+        1,
+        8
+      ],
+      "to": "zona_leste",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        10,
+        1,
+        8
+      ],
+      "to": "ufpi",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 446,
+      "direction": "left",
+      "speed": 6,
+      "cars": 31
+    },
+    {
+      "y": 504,
+      "direction": "right",
+      "speed": 6,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 35,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 10,
+      "w": 2,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Vista do Rio Poty Norte / North Poty View",
+      "nodes": [
+        "estaiada_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

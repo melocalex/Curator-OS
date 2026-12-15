@@ -87,6 +87,20 @@
       ],
       "to": "antonieta",
       "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        17,
+        1,
+        4
+      ],
+      "to": "rua_sul",
+      "arrival": [
         37,
         11,
         3
@@ -213,11 +227,6 @@
       "prop_id": "streetlamp",
       "x": 28,
       "y": 12
-    },
-    {
-      "prop_id": "streetlamp",
-      "x": 3,
-      "y": 17
     },
     {
       "prop_id": "streetlamp",

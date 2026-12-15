@@ -1,0 +1,91 @@
+{
+  "key": "museu_piaui",
+  "pt": "Museu do Piauí · Casa de Odilon Nunes",
+  "en": "Piauí Museum · Odilon Nunes House",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_museu",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "centro",
+      "arrival": [
+        10,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 7,
+      "y": 7,
+      "interaction": {
+        "label": "Acervo do Piauí / Piauí Exhibit",
+        "nodes": [
+          "museu_acervo"
+        ]
+      }
+    },
+    {
+      "prop_id": "bookshelf_boombox",
+      "x": 14,
+      "y": 6,
+      "interaction": {
+        "label": "Serra da Capivara / Capivara Art",
+        "nodes": [
+          "museu_capivara"
+        ]
+      }
+    },
+    {
+      "prop_id": "mesa",
+      "x": 2,
+      "y": 11
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 4,
+      "y": 7,
+      "label": "Guardião 1989–2008 / 1989–2008 Guardian",
+      "nodes": [
+        "chronicle_museu_08"
+      ],
+      "actor": "guardiao_museu"
+    }
+  ]
+}

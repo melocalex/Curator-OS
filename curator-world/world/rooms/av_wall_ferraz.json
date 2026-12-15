@@ -1,0 +1,317 @@
+{
+  "key": "av_wall_ferraz",
+  "pt": "Av. Wall Ferraz · BR-316",
+  "en": "Wall Ferraz Ave · BR-316",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    7,
+    40,
+    23
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      4
+    ],
+    [
+      "cross",
+      8,
+      10,
+      2,
+      4
+    ],
+    [
+      "cross",
+      29,
+      10,
+      2,
+      4
+    ],
+    [
+      "plaza",
+      0,
+      14,
+      40,
+      9
+    ],
+    [
+      "garden",
+      5,
+      16,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      16,
+      6,
+      2
+    ],
+    [
+      "road",
+      0,
+      23,
+      40,
+      4
+    ],
+    [
+      "cross",
+      8,
+      23,
+      2,
+      4
+    ],
+    [
+      "cross",
+      29,
+      23,
+      2,
+      4
+    ],
+    [
+      "road",
+      19,
+      7,
+      4,
+      4
+    ],
+    [
+      "cross",
+      19,
+      9,
+      4,
+      1
+    ],
+    [
+      "road",
+      19,
+      26,
+      4,
+      4
+    ],
+    [
+      "cross",
+      19,
+      27,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        10,
+        1,
+        8
+      ],
+      "to": "ponto_onibus",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        18,
+        7,
+        6,
+        1
+      ],
+      "to": "albertao",
+      "arrival": [
+        20,
+        27,
+        1
+      ]
+    },
+    {
+      "area": [
+        18,
+        29,
+        6,
+        1
+      ],
+      "to": "av_alcides",
+      "arrival": [
+        20,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        0,
+        10,
+        1,
+        8
+      ],
+      "to": "praca_integracao",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 396,
+      "direction": "left",
+      "speed": 6,
+      "cars": 31
+    },
+    {
+      "y": 814,
+      "direction": "right",
+      "speed": 6,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "sobrado",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "drogaria",
+      "x": 6,
+      "y": 6
+    },
+    {
+      "prop_id": "rosa",
+      "x": 14,
+      "y": 6
+    },
+    {
+      "prop_id": "varanda",
+      "x": 24,
+      "y": 6
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 31,
+      "y": 6
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 0,
+      "y": 29
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 6,
+      "y": 29
+    },
+    {
+      "prop_id": "portao",
+      "x": 12,
+      "y": 29
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 24,
+      "y": 29
+    },
+    {
+      "prop_id": "rosa",
+      "x": 30,
+      "y": 29
+    },
+    {
+      "prop_id": "player_house",
+      "x": 35,
+      "y": 29
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 6,
+      "y": 17
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 27,
+      "y": 17
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 22,
+      "y": 19
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 18,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 34,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 26,
+      "y": 22
+    }
+  ],
+  "spots": [
+    {
+      "x": 18,
+      "y": 15,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Parada BR-316 · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_br316"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

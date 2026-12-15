@@ -1,0 +1,163 @@
+{
+  "key": "ponte_metalica",
+  "pt": "Ponte Metálica · Rio Parnaíba",
+  "en": "Steel Railway Bridge · Parnaíba River",
+  "indoor": 0,
+  "w": 1280,
+  "h": 768,
+  "bounds": [
+    0,
+    10,
+    40,
+    8
+  ],
+  "ground": [
+    [
+      "sky",
+      0,
+      0,
+      40,
+      4
+    ],
+    [
+      "river_parnaiba",
+      0,
+      4,
+      40,
+      5
+    ],
+    [
+      "bridge_rail",
+      0,
+      9,
+      40,
+      1
+    ],
+    [
+      "cement",
+      0,
+      10,
+      40,
+      8
+    ],
+    [
+      "road",
+      0,
+      12,
+      40,
+      4
+    ],
+    [
+      "cross",
+      18,
+      12,
+      2,
+      4
+    ],
+    [
+      "bridge_rail",
+      0,
+      18,
+      40,
+      1
+    ],
+    [
+      "river_parnaiba",
+      0,
+      19,
+      40,
+      5
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 16,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 26,
+      "y": 10
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        10,
+        1,
+        8
+      ],
+      "to": "praca_rio_branco",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        11,
+        1,
+        6
+      ],
+      "to": "parque_zoobotanico",
+      "arrival": [
+        37,
+        14,
+        3
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 18,
+      "y": 10,
+      "w": 4,
+      "h": 1,
+      "label": "Mirante do Rio Parnaíba / Parnaíba River View",
+      "nodes": [
+        "ponte_metalica_vista"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 11,
+      "actor": "tiago",
+      "motion": "idle",
+      "facing": 2,
+      "pace": 2,
+      "label": "Ciclista / Cyclist",
+      "nodes": [
+        "ponte_metalica_ciclista"
+      ],
+      "hours": [
+        6,
+        10
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 446,
+      "direction": "left",
+      "speed": 5,
+      "cars": 15
+    },
+    {
+      "y": 504,
+      "direction": "right",
+      "speed": 5,
+      "cars": 15
+    }
+  ],
+  "weather": "street",
+  "wind": 3
+}

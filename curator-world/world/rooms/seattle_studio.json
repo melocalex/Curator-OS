@@ -1,0 +1,54 @@
+{
+  "key": "seattle_studio",
+  "pt": "Estúdio Seattle · 2000–2008 (US)",
+  "en": "Seattle Dev Studio · 2000–2008 (US)",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_midway_lab",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "seattle_campus",
+      "arrival": [
+        14,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 9,
+      "y": 7,
+      "w": 2,
+      "h": 1,
+      "label": "Estação 2006 · Mundos Abertos / 2006 Open-World Devkit",
+      "nodes": [
+        "us_seattle_studio_06"
+      ]
+    }
+  ]
+}

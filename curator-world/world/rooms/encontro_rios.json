@@ -1,0 +1,260 @@
+{
+  "key": "encontro_rios",
+  "pt": "Encontro dos Rios · Poti Velho",
+  "en": "Meeting of Rivers · Poti Velho",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    7,
+    40,
+    20
+  ],
+  "ground": [
+    [
+      "grass",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "cement",
+      0,
+      6,
+      40,
+      4
+    ],
+    [
+      "plaza",
+      0,
+      10,
+      40,
+      10
+    ],
+    [
+      "dirt",
+      6,
+      13,
+      28,
+      5
+    ],
+    [
+      "garden",
+      4,
+      21,
+      8,
+      2
+    ],
+    [
+      "garden",
+      28,
+      21,
+      8,
+      2
+    ],
+    [
+      "river_parnaiba",
+      0,
+      24,
+      20,
+      6
+    ],
+    [
+      "river_poti",
+      20,
+      24,
+      20,
+      6
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        11,
+        1,
+        8
+      ],
+      "to": "mirante",
+      "arrival": [
+        37,
+        14,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        10,
+        1,
+        6
+      ],
+      "to": "mercado_mafua",
+      "arrival": [
+        2,
+        14,
+        2
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "ceramica_poti_velho",
+      "x": 12,
+      "y": 6,
+      "link": [
+        "artesanato",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 24,
+      "y": 6
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 32,
+      "y": 6
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 5,
+      "y": 22
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 28,
+      "y": 22
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 34,
+      "y": 12
+    },
+    {
+      "prop_id": "tecidos",
+      "x": 6,
+      "y": 11,
+      "interaction": {
+        "label": "Cerâmica do Poti Velho / Poti Pottery",
+        "nodes": [
+          "poti_ceramica"
+        ]
+      }
+    },
+    {
+      "prop_id": "frutas",
+      "x": 29,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 15,
+      "y": 21
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 21,
+      "y": 21
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 14
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 28,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 14,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 20
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 14,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Parada Encontro dos Rios · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_encontro"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 15,
+      "y": 21,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Mirante Poti & Parnaíba / Rivers Overlook",
+      "nodes": [
+        "encontro_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 16,
+      "y": 15,
+      "actor": "pescador_raimundo",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        15,
+        21
+      ],
+      "label": "Seu Raimundo Pescador / River Fisherman",
+      "nodes": [
+        "pescador_raimundo_fala"
+      ]
+    }
+  ]
+}

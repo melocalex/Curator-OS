@@ -1,0 +1,97 @@
+{
+  "key": "locadora_promorar",
+  "pt": "Vídeo Clube Promorar",
+  "en": "Promorar Video Club",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_loja",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "promorar",
+      "arrival": [
+        14,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "caixa_video",
+      "x": 6,
+      "y": 7,
+      "interaction": {
+        "label": "Locadora da Zona Sul / South Video Club",
+        "nodes": [
+          "mega_video_balcao"
+        ]
+      }
+    },
+    {
+      "prop_id": "ilha",
+      "x": 2,
+      "y": 10
+    },
+    {
+      "prop_id": "ilha",
+      "x": 14,
+      "y": 10
+    },
+    {
+      "prop_id": "tapes",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "tapes",
+      "x": 15,
+      "y": 6
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "actor": "clerk_mega",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Renan · Mega Vídeo / Renan · Mega Vídeo",
+      "nodes": [
+        "mega_video_balcao"
+      ]
+    }
+  ]
+}

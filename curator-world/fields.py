@@ -44,7 +44,7 @@ def validate(path, data):
     elif name in ("assets","tiles","cast","friends"):
         rules={"assets":"y_sort_offset anchor_y anchor_x solid_rects ground_decal size rect lamp_light cell door_trigger sway sheet",
                "tiles":"sheet period cell mode","cast":"height portrait cells rects sheet grid",
-               "friends":"repeat reunion rain cooldown aliases days rain_stop"}
+               "friends":"repeat reunion rain cooldown aliases days rain_stop invite"}
         for o in data.values():fields(o,rules[name])
     elif name=="direction":
         fields(data,"save_edition journal hero assets clock version art_direction insert")
@@ -52,9 +52,12 @@ def validate(path, data):
         fields(data["hero"],"sheet cells offsets height")
         fields(data["clock"],"start ticks_per_minute keys")
         fields(data["insert"],"sheet holds")
+    elif name=="bus":
+        if not isinstance(data,list):raise ValueError(f"{path}: expected list")
+        for s in data:fields(s,"room arrival mins line pt en desc_pt desc_en")
     elif name=="ids":fields(data,"games scenes cast nodes milestones")
     elif name=="music":
-        fields(data,"day night")
+        fields(data,"day night indoor rain")
         for song in data.values():fields(song,"bars title bpm")
     elif name=="sabado":
         fields(data,"nodes milestones rental bindings games")

@@ -1,0 +1,147 @@
+{
+  "key": "feira_troca",
+  "pt": "Beco da Troca-Troca · Relíquias 96",
+  "en": "Troca-Troca Alley · 96 Relics",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    7,
+    40,
+    17
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "plaza",
+      2,
+      7,
+      36,
+      16
+    ],
+    [
+      "river_parnaiba",
+      0,
+      24,
+      40,
+      6
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "troca_troca_stall",
+      "x": 12,
+      "y": 7,
+      "interaction": {
+        "label": "Relíquias da Troca-Troca / 96 Relics",
+        "nodes": [
+          "dona_raimunda_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "troca_troca_stall",
+      "x": 24,
+      "y": 7,
+      "interaction": {
+        "label": "Banca de Trocas / Barter Stall",
+        "nodes": [
+          "raimunda_reliquia"
+        ]
+      }
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 6,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 31,
+      "y": 16
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 16,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 10,
+      "y": 14
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 28,
+      "y": 14
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        10,
+        1,
+        8
+      ],
+      "to": "troca_troca",
+      "arrival": [
+        2,
+        12,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        10,
+        1,
+        6
+      ],
+      "to": "arena_shows",
+      "arrival": [
+        37,
+        12,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 14,
+      "y": 12,
+      "actor": "dona_raimunda",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        13,
+        20
+      ],
+      "label": "Dona Raimunda do Leque / Dona Raimunda",
+      "nodes": [
+        "dona_raimunda_fala"
+      ]
+    }
+  ]
+}

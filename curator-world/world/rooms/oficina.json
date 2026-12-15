@@ -69,7 +69,13 @@
     {
       "prop_id": "cargueira",
       "x": 13,
-      "y": 10
+      "y": 10,
+      "interaction": {
+        "label": "Calibrar Pneu / Tune Bike",
+        "nodes": [
+          "oficina_pedal"
+        ]
+      }
     },
     {
       "prop_id": "fan_table",

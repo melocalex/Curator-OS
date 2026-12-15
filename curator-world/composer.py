@@ -60,11 +60,73 @@ def tiles(bg, layers, floor):
         src = sheet(spec["sheet"])
         art[name] = cell(src, *spec["cell"]) if "cell" in spec else src
     roads = set()
+    sky_cells = set()
     cross_rects = [(x*T, y*T, (x+w)*T, (y+h)*T) for name, x, y, w, h in layers if name == "cross"]
     h_roads = []
+    v_roads = []
     for name, x, y, w, h in layers:
         check(0 <= x < x+w <= bg.width//T and 0 <= y < y+h <= bg.height//T, name)
         box = (x*T, y*T, (x+w)*T, (y+h)*T)
+        if name in ("river_poti", "river_parnaiba"):
+            # Procedural 16-bit SNES river water with sunlit wave ripples & stone embankment rim!
+            for j in range(y, y+h):
+                floor[j][x:x+w] = [0]*w
+            wd = ImageDraw.Draw(bg)
+            is_poti = (name == "river_poti")
+            base = (38, 122, 146) if is_poti else (84, 118, 112)
+            deep = (28, 96, 122) if is_poti else (66, 98, 94)
+            hi   = (124, 206, 224) if is_poti else (168, 198, 184)
+            foam = (204, 238, 244) if is_poti else (222, 232, 218)
+            x0, y0, x1, y1 = box
+            for py in range(y0, y1):
+                t = (py - y0) / max(1, (y1 - y0))
+                r = int(base[0] * (1 - 0.28 * t) + deep[0] * 0.28 * t)
+                g = int(base[1] * (1 - 0.28 * t) + deep[1] * 0.28 * t)
+                b = int(base[2] * (1 - 0.28 * t) + deep[2] * 0.28 * t)
+                wd.line((x0, py, x1 - 1, py), fill=(r, g, b))
+            # Layered horizontal wave glints
+            for row_i, py in enumerate(range(y0 + 10, y1 - 6, 14)):
+                shift = (row_i * 29) % 48
+                for px in range(x0 + 6 + shift, x1 - 18, 52):
+                    wd.rectangle((px, py, px + 18, py + 2), fill=hi)
+                    if (px + row_i) % 3 == 0:
+                        wd.rectangle((px + 4, py - 1, px + 12, py), fill=foam)
+            # Crisp stone riverbank edge along top of south rivers or bottom of north rivers
+            if y > 0:
+                wd.rectangle((x0, y0, x1 - 1, y0 + 5), fill=(154, 146, 134))
+                wd.rectangle((x0, y0 + 5, x1 - 1, y0 + 8), fill=(92, 86, 82))
+            if y + h < bg.height // T:
+                wd.rectangle((x0, y1 - 6, x1 - 1, y1 - 1), fill=(154, 146, 134))
+                wd.rectangle((x0, y1 - 9, x1 - 1, y1 - 6), fill=(92, 86, 82))
+            # Soft wavy confluence swirl when Rio Poti touches Rio Parnaíba along x0!
+            if is_poti and x > 0 and any(ln == "river_parnaiba" and lx + lw == x and ly == y for ln, lx, ly, lw, lh in layers):
+                import math
+                for py in range(y0 + 8, y1):
+                    swirl = int(14 * math.sin((py - y0) * 0.085))
+                    for dx in range(-18, 18):
+                        px = x0 + dx + swirl
+                        if 0 <= px < bg.width:
+                            mix = (dx + 18) / 36.0
+                            r = int(84 * (1 - mix) + 38 * mix)
+                            g = int(118 * (1 - mix) + 122 * mix)
+                            b = int(112 * (1 - mix) + 146 * mix)
+                            bg.putpixel((px, py), (r, g, b))
+                    if (py - y0) % 16 == 0:
+                        fx = x0 + swirl
+                        wd.rectangle((fx - 6, py, fx + 8, py + 1), fill=(214, 236, 234))
+            continue
+        if name == "bridge_rail":
+            for j in range(y, y+h):
+                floor[j][x:x+w] = [0]*w
+            wd = ImageDraw.Draw(bg)
+            x0, y0, x1, y1 = box
+            wd.rectangle((x0, y0 + 4, x1 - 1, y1 - 4), fill=(186, 178, 166), outline=(74, 68, 72))
+            wd.rectangle((x0, y0 + 6, x1 - 1, y0 + 10), fill=(224, 218, 206))
+            for px in range(x0 + 8, x1 - 8, 32):
+                wd.rectangle((px, y0 + 2, px + 8, y1 - 2), fill=(166, 158, 146), outline=(74, 68, 72))
+            continue
+        if name == "sky":
+            sky_cells.update((i, j) for j in range(y, y+h) for i in range(x, x+w))
         if name in ("road","cross"):
             for j in range(y,y+h):
                 for i in range(x,x+w):
@@ -92,6 +154,8 @@ def tiles(bg, layers, floor):
             roads.update((i,j) for j in range(y,y+h) for i in range(x,x+w))
             if w > h:
                 h_roads.append((x, y, w, h))
+            elif w >= 3 and h >= 3:
+                v_roads.append((x, y, w, h))
         if materials[name]["mode"] == "stretch":
             bg.paste(art[name].resize((w*T,h*T)),box)
             continue
@@ -100,7 +164,8 @@ def tiles(bg, layers, floor):
         for j in range(0,h*T,period):
             for i in range(0,w*T,period):
                 bg.paste(pattern.crop((0,0,min(period,w*T-i),min(period,h*T-j))), (x*T+i,y*T+j))
-    # Draw crisp road markings AFTER roads, cleanly skipping crosswalk zones so dashes never bleed through!
+    # Draw crisp road markings AFTER roads, cleanly skipping crosswalks and cross-street intersections!
+    v_rects = [(vx*T, vy*T, (vx+vw)*T, (vy+vh)*T) for vx, vy, vw, vh in v_roads]
     for x, y, w, h in h_roads:
         cy = y*T + h*T//2
         # Subtle white lane-edge guide lines inside top/bottom curbs
@@ -108,22 +173,47 @@ def tiles(bg, layers, floor):
             for i in range(x*T, (x+w)*T, 16):
                 if any(cx0 - 6 < i + 8 < cx1 + 6 and cy0 <= ey <= cy1 for cx0, cy0, cx1, cy1 in cross_rects):
                     continue
+                if any(vx0 - 4 < i + 8 < vx1 + 4 and (abs(ey - vy0) < 28 or abs(ey - vy1) < 28) for vx0, vy0, vx1, vy1 in v_rects):
+                    continue
                 bg.paste("#b9b4a8", (i, ey, min((x+w)*T, i + 16), ey + 2))
         # Dashed center line skipping crosswalks
         for i in range(x*T + 12, (x+w)*T - 44, 96):
             if any(cx0 - 20 < i + 44 and i < cx1 + 20 and cy0 <= cy <= cy1 for cx0, cy0, cx1, cy1 in cross_rects):
                 continue
             bg.paste("#e5dfd0", (i, cy - 2, i + 42, cy + 2))
-    # Continuous concrete curbs with subtle drop shadow onto the asphalt
+    # Vertical cross-street center dashes (going North/South between blocks!)
+    for x, y, w, h in v_roads:
+        cx = x*T + w*T//2
+        for j in range(y*T + 10, (y+h)*T - 26, 64):
+            if any(cx0 <= cx <= cx1 and cy0 - 14 < j + 28 and j < cy1 + 14 for cx0, cy0, cx1, cy1 in cross_rects):
+                continue
+            bg.paste("#e5dfd0", (cx - 2, j, cx + 2, min((y+h)*T - 8, j + 28)))
+    # Continuous concrete curbs — omit top curb where a North cross-street opens toward the sky/horizon,
+    # and omit bottom curb where a South cross-street opens off the bottom edge!
     curb = art["curb"].resize((64,64)).crop((0,33,32,46))
+    max_row = bg.height // T - 1
     for x,y in roads:
         for rotation,(dx,dy) in enumerate(((0,-1),(-1,0),(0,1),(1,0))):
+            if dy == -1 and (y == 0 or (x, y - 1) in sky_cells):
+                continue
+            if dy == 1 and y == max_row:
+                continue
             if (x+dx,y+dy) not in roads:
                 strip = curb.rotate(rotation*90,expand=True)
                 if dx == 0:
                     bg.paste(strip, (x*T, y*T if dy < 0 else (y+1)*T - strip.height))
                 else:
                     bg.paste(strip, (x*T if dx < 0 else (x+1)*T - strip.width, y*T))
+    # Subtle 3D-perspective horizon fade at North cross-streets opening toward the avenue behind
+    haze = Image.new("RGBA", bg.size, (0, 0, 0, 0))
+    hd = ImageDraw.Draw(haze, "RGBA")
+    for x, y, w, h in v_roads:
+        if any((x + i, y - 1) in sky_cells for i in range(w)):
+            rx0, rx1, ry0 = x*T, (x+w)*T, y*T
+            for dy_px in range(32):
+                a = int(128 * (1.0 - dy_px / 32.0))
+                hd.line((rx0, ry0 + dy_px, rx1 - 1, ry0 + dy_px), fill=(176, 202, 228, a))
+    bg.paste(Image.alpha_composite(bg.convert("RGBA"), haze).convert("RGB"))
     # Re-stamp crosswalk bars crisply between top and bottom curbs
     for name, x, y, w, h in layers:
         if name != "cross":

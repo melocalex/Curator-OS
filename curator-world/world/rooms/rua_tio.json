@@ -1,0 +1,195 @@
+{
+  "key": "rua_tio",
+  "pt": "Rua das Mangueiras · Casa do Tio",
+  "en": "Mango Street · Uncle's House",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      12,
+      8,
+      12,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      9,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      28,
+      13,
+      2,
+      4
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "turquesa",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "casa_tio",
+      "x": 14,
+      "y": 8,
+      "link": [
+        "quintal_tio",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "rosa",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 11,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "prop_id": "varanda",
+      "x": 2,
+      "y": 23
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 14,
+      "y": 23
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 27,
+      "y": 23
+    },
+    {
+      "prop_id": "corsa_96",
+      "x": 25,
+      "y": 11,
+      "interaction": {
+        "label": "Corsa 96 do Tio / Uncle's 96 Corsa",
+        "nodes": [
+          "corsa"
+        ]
+      }
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "bela_vista",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "praca_csu",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 18,
+      "y": 11,
+      "actor": "primo_lucas",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        8,
+        11
+      ],
+      "label": "Primo Lucas / Cousin Lucas",
+      "nodes": [
+        "churrasco_lucas"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "weather": "street"
+}

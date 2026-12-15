@@ -40,7 +40,7 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "loja_counter",
+      "prop_id": "banca_desk_radio",
       "x": 7,
       "y": 7
     },
@@ -69,6 +69,21 @@
       "prop_id": "tapes",
       "x": 14,
       "y": 10
+    },
+    {
+      "prop_id": "blue_stool",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "lamp",
+      "x": 13,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
     }
   ],
   "spots": [
@@ -79,6 +94,15 @@
       "label": "Beto",
       "nodes": [
         "eletronica"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 8,
+      "actor": "echo_spy",
+      "label": "Eco 1998 · Espião / 1998 Echo · Stealth Spy",
+      "nodes": [
+        "echo_spy_98"
       ]
     }
   ]

@@ -1,0 +1,141 @@
+{
+  "key": "mercado_boxes",
+  "pt": "Mercado · Galeria dos Boxes 16-Bit",
+  "en": "Market · 16-Bit Stalls & East Exit",
+  "w": 1280,
+  "h": 768,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    0,
+    10,
+    40,
+    11
+  ],
+  "ground": [
+    [
+      "floor_mercado_tile",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "floor_mercado_wall",
+      0,
+      0,
+      20,
+      10
+    ],
+    [
+      "floor_mercado_wall",
+      20,
+      0,
+      20,
+      10
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "mercado_box16_stall",
+      "x": 5,
+      "y": 12,
+      "interaction": {
+        "label": "Box Eletrônicos 96 · 16-Bit / 16-Bit Electronics",
+        "nodes": [
+          "mercado_box16_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "mercado_panelada_stall",
+      "x": 17,
+      "y": 12,
+      "interaction": {
+        "label": "Lanches & Panelada · Box 12 / Lunch Stall",
+        "nodes": [
+          "mercado_panelada_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "mercado_cajuina_stall",
+      "x": 29,
+      "y": 12,
+      "interaction": {
+        "label": "Cajuína & Doces de Caju / Cajuína & Sweets",
+        "nodes": [
+          "mercado_cajuina_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "bebidas",
+      "x": 12,
+      "y": 19
+    },
+    {
+      "prop_id": "graos",
+      "x": 26,
+      "y": 19
+    },
+    {
+      "prop_id": "fan",
+      "x": 14,
+      "y": 10
+    },
+    {
+      "prop_id": "fan",
+      "x": 26,
+      "y": 10
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        11,
+        1,
+        6
+      ],
+      "to": "mercado_corredor",
+      "arrival": [
+        37,
+        13,
+        3
+      ]
+    },
+    {
+      "area": [
+        18,
+        20,
+        4,
+        1
+      ],
+      "to": "q33",
+      "arrival": [
+        17,
+        11,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 23,
+      "y": 14,
+      "actor": "vendedor_cajuina_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        0,
+        24
+      ],
+      "label": "Zé da Cajuína / Cajuína Vendor",
+      "nodes": [
+        "vendedor_cajuina_fala"
+      ]
+    }
+  ]
+}

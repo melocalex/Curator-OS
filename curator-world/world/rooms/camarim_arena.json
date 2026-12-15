@@ -1,0 +1,91 @@
+{
+  "key": "camarim_arena",
+  "pt": "Bastidores da Arena · Show 96",
+  "en": "Arena Backstage · Concert 96",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_csu_clube",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "arena_shows",
+      "arrival": [
+        20,
+        11,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 5,
+      "y": 7,
+      "interaction": {
+        "label": "Mesa de Som · Show 20h / Soundboard",
+        "nodes": [
+          "fotografo_96_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "bebidas",
+      "x": 15,
+      "y": 6
+    },
+    {
+      "prop_id": "mesa",
+      "x": 12,
+      "y": 10
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 10,
+      "y": 8,
+      "actor": "fotografo_96",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        18,
+        24
+      ],
+      "label": "Beto Fotógrafo 96 / Photographer 96",
+      "nodes": [
+        "fotografo_96_fala"
+      ]
+    }
+  ]
+}

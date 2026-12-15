@@ -36,6 +36,7 @@ def sources():
     names = {s["sheet"] for k in ["assets","tiles","cast"] for s in composer.load(k+".json").values()}
     names.update(s["file"] for s in build.read("direction.json")["assets"].values())
     names.add("traffic_cars.png")
+    names.add("props/bus_706_traffic.png")
     names.update(p[0] for p in composer.load("portraits.json"))
     indexed={}
     for name in sorted(names):

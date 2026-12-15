@@ -12,7 +12,24 @@
     "futebol": "snes_international_superstar_soccer_deluxe",
     "voo": "snes_pilotwings",
     "coop": "snes_goof_troop",
-    "bomba": "snes_super_bomberman_2"
+    "bomba": "snes_super_bomberman_2",
+    "kart": "snes_super_mario_kart",
+    "faroeste": "snes_sunset_riders",
+    "relogio": "snes_chrono_trigger",
+    "megaman": "snes_mega_man_x",
+    "rock": "snes_rock_n_roll_racing",
+    "mundo": "snes_super_mario_all_stars_super_mario_world",
+    "selva": "snes_donkey_kong_country",
+    "luta": "snes_street_fighter_ii",
+    "tapete": "snes_aladdin",
+    "espada": "snes_zelda_alttp",
+    "castelo": "snes_super_castlevania_iv",
+    "estrela": "snes_kirby_super_star",
+    "espaco": "snes_super_metroid",
+    "nave": "snes_star_fox",
+    "ourico": "sega_sonic_knuckles",
+    "torneio": "snes_mortal_kombat_ii",
+    "rua_luta": "snes_final_fight"
   },
   "nodes": {
     "nanda": {
@@ -459,7 +476,18 @@
       "who": "R. Raimundo Lima",
       "pt": "Um sedã prata anos 90 estacionado na sombra, com o porta-malas recém-arrumado pelo Seu Antônio.",
       "en": "A 90s silver sedan parked in the shade along Raimundo Lima, trunk freshly packed by Seu Antônio.",
-      "options": []
+      "options": [
+        [
+          "Dirigir Corsa 96",
+          "Drive 96 Corsa",
+          "@car"
+        ],
+        [
+          "Deixar estacionado",
+          "Leave parked",
+          "fechar_conversa"
+        ]
+      ]
     },
     "cadeira_boa": {
       "who": "Cadeira de Palha / Wicker Chair",
@@ -1135,6 +1163,2567 @@
           "estante"
         ]
       ]
+    },
+    "fatima": {
+      "who": "Dona Fátima",
+      "pt": "Chegou na hora boa! Pastel quentinho e cajuína trincando aqui na Celso Pinheiro. A meninada fala toda hora daquele jogo da selva dos macacos.",
+      "en": "Right on time! Hot pastel and ice-cold cajuína here on Celso Pinheiro. Kids never stop talking about that jungle ape cartridge.",
+      "options": [
+        [
+          "Jogar Donkey Kong",
+          "Play Donkey Kong",
+          "!selva"
+        ],
+        [
+          "Pedir Aladdin",
+          "Try Aladdin",
+          "!tapete"
+        ]
+      ]
+    },
+    "cajuina_gelada": {
+      "who": "Lanchonete do Caju",
+      "pt": "Garrafas douradas de cajuína gelada suando no balcão — o melhor remédio pros 39°C de Teresina.",
+      "en": "Golden bottles of ice-cold cajuína beading with condensation — the finest cure for Teresina's 39°C heat.",
+      "options": []
+    },
+    "kaua": {
+      "who": "Kauã",
+      "pt": "A pelada aqui na Quadra 61 só para quando escurece! Depois a gente corre pro fliperama ou pro Super Nintendo pra tirar revanche no futebol ou no Street Fighter.",
+      "en": "The pick-up match here at Block 61 only stops at dusk! After that it's a rematch on Super Nintendo in soccer or Street Fighter.",
+      "options": [
+        [
+          "Jogar Futebol",
+          "Play Soccer",
+          "!futebol"
+        ],
+        [
+          "Tirar Street Fighter",
+          "Play Street Fighter",
+          "!luta"
+        ]
+      ]
+    },
+    "campinho_bola": {
+      "who": "Campinho da Quadra 61",
+      "pt": "Bola de capotão gasta de tanto quicar no barro vermelho. Duas sandálias marcam a trave do fundo.",
+      "en": "A scuffed leather ball worn smooth by the red clay pitch. Two flip-flops mark the far goalpost.",
+      "options": [
+        [
+          "Bater uma partida",
+          "Kick off a match",
+          "!futebol"
+        ]
+      ]
+    },
+    "clara_parada": {
+      "who": "Clara",
+      "pt": "O Linha 706 Parque Piauí–Centro tá quase encostando! Vai pro Fliperama da Praça da Bandeira, pra Av. Frei Serafim ou pra Beira-Rio Poty?",
+      "en": "Line 706 Parque Piauí–Downtown is pulling up! Heading to the Bandeira Sq Arcade, Frei Serafim Ave, or Poty Riverfront?",
+      "options": [
+        [
+          "Pegar o ônibus (Linha 706)",
+          "Board the bus (Line 706)",
+          "@bus"
+        ],
+        [
+          "Jogar Zelda na espera",
+          "Play Zelda while waiting",
+          "!espada"
+        ]
+      ]
+    },
+    "horario_onibus": {
+      "who": "Parada da Juarez · Linha 706",
+      "pt": "Ônibus Urbano de Teresina — Linha 706: Parque Piauí · Praça da Bandeira · Av. Frei Serafim · Beira-Rio Poty.",
+      "en": "Teresina City Bus — Line 706: Parque Piauí · Bandeira Square · Frei Serafim Ave · Poty Riverfront.",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "mauro_celso": {
+      "who": "Prof. Mauro",
+      "pt": "Fim de tarde na Av. Celso Pinheiro é outra paz. Passo sempre na Lanchonete do Caju antes de voltar pra casa.",
+      "en": "Evening on Celso Pinheiro Avenue is pure peace. I always stop by Caju Snack Bar before heading home.",
+      "options": [
+        [
+          "Falar de jogos",
+          "Talk games",
+          "!selva"
+        ]
+      ]
+    },
+    "placa_celso": {
+      "who": "Av. Celso Pinheiro",
+      "pt": "Rua de trás da Praça da Faveira — liga a Parada da Juarez até a saída da zona sul de Teresina.",
+      "en": "The avenue behind Faveira Square — linking Juarez Bus Stop across south Teresina.",
+      "options": []
+    },
+    "muro_sul": {
+      "who": "Rua 15 de Novembro",
+      "pt": "Buganvílias rosadas caem sobre o muro branco. Seguindo direto para o sul dá pra ouvir a torcida do Campinho da Quadra 61.",
+      "en": "Pink bougainvillea spills over the whitewashed wall. Head straight south to hear the cheers from Block 61's dirt pitch.",
+      "options": []
+    },
+    "padaria_pao": {
+      "who": "Padaria do Chico",
+      "pt": "Pão francês crocante saindo do forno e bolo de macaxeira com coco! O cheiro toma a Av. Juarez inteira — dá energia pra zerar Kirby Super Star de uma vez.",
+      "en": "Crusty French rolls fresh out of the oven and cassava-coconut cake! The aroma fills Juarez Ave — pure fuel for a Kirby Super Star run.",
+      "options": [
+        [
+          "Jogar Kirby Super Star",
+          "Play Kirby Super Star",
+          "!estrela"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?estrela"
+        ]
+      ]
+    },
+    "comercial_lista": {
+      "who": "Lista de Compras da Vó",
+      "pt": "Dona Rita já separou no saco pardo: café torrado, farinha d'água, rapadura e duas garrafas de cajuína. No balcão, o filho dela só fala de Super Metroid.",
+      "en": "Dona Rita packed the brown paper bag: roasted coffee, cassava flour, rapadura, and two cajuínas. Behind the counter her son raves about Super Metroid.",
+      "options": [
+        [
+          "Jogar Super Metroid",
+          "Play Super Metroid",
+          "!espaco"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?espaco"
+        ]
+      ]
+    },
+    "farmacia_calor": {
+      "who": "Dica de Teresina 39°C",
+      "pt": "Meio-dia no Parque Piauí não perdoa: filtro de barro cheio, água gelada e ventilador no máximo enquanto pilota a nave de Star Fox.",
+      "en": "Noon in Parque Piauí shows no mercy: clay water filter full, cold water, and fan on max while piloting the Star Fox Arwing.",
+      "options": [
+        [
+          "Jogar Star Fox",
+          "Play Star Fox",
+          "!nave"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?nave"
+        ]
+      ]
+    },
+    "oficina_pedal": {
+      "who": "Bicicletaria da Q.30",
+      "pt": "Corrente lubrificada e pneu calibrado pra voar nas quadras! Velocidade assim só lembra Sonic & Knuckles no Mega Drive.",
+      "en": "Chain oiled and tires pumped to fly down the blocks! Speed like this reminds everyone of Sonic & Knuckles on Genesis.",
+      "options": [
+        [
+          "Jogar Sonic & Knuckles",
+          "Play Sonic & Knuckles",
+          "!ourico"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?ourico"
+        ]
+      ]
+    },
+    "venda_fliper": {
+      "who": "Mercearia & Fliperama",
+      "pt": "Guaraná de garrafa retornável e fichas separadas pro desafio de sábado: Mortal Kombat II ou Final Fight na trave!",
+      "en": "Returnable-bottle guaraná and arcade tokens stacked for Saturday's showdown: Mortal Kombat II or Final Fight!",
+      "options": [
+        [
+          "Jogar Mortal Kombat II",
+          "Play Mortal Kombat II",
+          "!torneio"
+        ],
+        [
+          "Jogar Final Fight",
+          "Play Final Fight",
+          "!rua_luta"
+        ]
+      ]
+    },
+    "lanchonete_refri": {
+      "who": "Geladeira da Lanchonete",
+      "pt": "Cajuína, guaraná e suco de acerola tinindo de gelados. Perfeito pra comemorar uma vitória em Final Fight.",
+      "en": "Ice-cold cajuína, guaraná, and acerola juice. Perfect after beating a stage in Final Fight.",
+      "options": [
+        [
+          "Jogar Final Fight",
+          "Play Final Fight",
+          "!rua_luta"
+        ]
+      ]
+    },
+    "parada_centro": {
+      "who": "Parada da Bandeira · Linha 706",
+      "pt": "Centro de Teresina! Daqui sai ônibus direto de volta pro Parque Piauí, pra Av. Frei Serafim ou pra Beira-Rio Poty.",
+      "en": "Downtown Teresina! Direct buses back to Parque Piauí, Frei Serafim Ave, or Poty Riverfront.",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "praca_bandeira_info": {
+      "who": "Praça da Bandeira · Centro",
+      "pt": "Coração do comércio de Teresina em 1996: gente descendo do ônibus, camelôs vendendo pilhas e o barulho das fichas no Fliperama da esquina.",
+      "en": "The beating heart of 1996 downtown Teresina: commuters stepping off buses, street stalls, and arcade tokens clinking on the corner.",
+      "options": []
+    },
+    "fliper_fichas": {
+      "who": "Fliperama do Centro",
+      "pt": "Três fichas por um real! A fila no gabinete de Street Fighter II e Mortal Kombat II vira a esquina no sábado à tarde.",
+      "en": "Three tokens for one real! The line for Street Fighter II and Mortal Kombat II wraps around the corner on Saturday afternoons.",
+      "options": [
+        [
+          "Alugar Arcade & Luta",
+          "Rent Arcade & Fighters",
+          "@browse"
+        ],
+        [
+          "Devolver / Mochila",
+          "Return / Bag",
+          "@bag"
+        ]
+      ]
+    },
+    "fliper_luta": {
+      "who": "Gabinete de Luta",
+      "pt": "Manche meio gasto de tanto Hadouken e fatality! Coloca a ficha no vidro pra garantir a próxima.",
+      "en": "Joystick well worn from endless Hadoukens and fatalities! Place your token on the glass to call next.",
+      "options": [
+        [
+          "Jogar Street Fighter II",
+          "Play Street Fighter II",
+          "!luta"
+        ],
+        [
+          "Jogar Mortal Kombat II",
+          "Play Mortal Kombat II",
+          "!torneio"
+        ]
+      ]
+    },
+    "fliper_acao": {
+      "who": "Gabinete Clássico",
+      "pt": "Tubo CRT brilhando forte no fundo do salão — tem Final Fight e Sunset Riders pra jogar em dupla!",
+      "en": "Bright CRT glowing at the back of the arcade — Final Fight and Sunset Riders ready for co-op!",
+      "options": [
+        [
+          "Jogar Final Fight",
+          "Play Final Fight",
+          "!rua_luta"
+        ],
+        [
+          "Jogar Sunset Riders",
+          "Play Sunset Riders",
+          "!faroeste"
+        ]
+      ]
+    },
+    "galeria_balcao": {
+      "who": "Galeria de Cartuchos",
+      "pt": "Troca e venda de fitas usadas no Centro de Teresina! Trouxeram cartuchos japoneses e americanos novinhos hoje.",
+      "en": "Used cartridge trade shop in downtown Teresina! Fresh SNES and Genesis carts just arrived today.",
+      "options": [
+        [
+          "Alugar RPGs & Raros",
+          "Rent RPGs & Rares",
+          "@browse"
+        ],
+        [
+          "Devolver / Mochila",
+          "Return / Bag",
+          "@bag"
+        ]
+      ]
+    },
+    "galeria_rpg": {
+      "who": "Prateleira de RPGs",
+      "pt": "Cartuchos com bateria interna salvando direitinho: Chrono Trigger e The Legend of Zelda: A Link to the Past.",
+      "en": "Battery-backed RPG carts with saves intact: Chrono Trigger and The Legend of Zelda: A Link to the Past.",
+      "options": [
+        [
+          "Jogar Chrono Trigger",
+          "Play Chrono Trigger",
+          "!relogio"
+        ],
+        [
+          "Jogar Zelda",
+          "Play Zelda",
+          "!espada"
+        ]
+      ]
+    },
+    "galeria_raras": {
+      "who": "Vitrine de Raridades 16-bit",
+      "pt": "Peças cobiçadas da galeria: Super Metroid, Super Castlevania IV e Mega Man X com encarte original.",
+      "en": "Prized 16-bit showcase: Super Metroid, Super Castlevania IV, and Mega Man X with original manuals.",
+      "options": [
+        [
+          "Jogar Super Metroid",
+          "Play Super Metroid",
+          "!espaco"
+        ],
+        [
+          "Jogar Castlevania IV",
+          "Play Castlevania IV",
+          "!castelo"
+        ]
+      ]
+    },
+    "parada_frei": {
+      "who": "Parada Frei Serafim · Linha 706",
+      "pt": "Canteiro central da Av. Frei Serafim — a avenida mais famosa de Teresina! Pegue o ônibus pra qualquer ponto da cidade.",
+      "en": "Central promenade of Frei Serafim Ave — Teresina's most famous boulevard! Catch the bus across town.",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "canteiro_info": {
+      "who": "Av. Frei Serafim",
+      "pt": "Sombras longas no canteiro central entre as duas pistas. Para oeste fica o Centro; para leste a ponte sobre o Rio Poty.",
+      "en": "Long leafy shadows along the central promenade between both lanes. West leads to Downtown; east to the Poty River.",
+      "options": []
+    },
+    "sorvete_buriti": {
+      "who": "Sorveteria Frei Serafim",
+      "pt": "Picolé cremoso de buriti, cajá e bacuri bem gelado! Ninguém enfrenta o sol de Teresina sem parar aqui.",
+      "en": "Creamy buriti, cajá, and bacuri popsicles! Nobody braves Teresina's sun without stopping here.",
+      "options": [
+        [
+          "Jogar Kirby Super Star",
+          "Play Kirby Super Star",
+          "!estrela"
+        ],
+        [
+          "Jogar Donkey Kong",
+          "Play Donkey Kong",
+          "!selva"
+        ]
+      ]
+    },
+    "sorvete_taca": {
+      "who": "Taça de Bacuri",
+      "pt": "Taça generosa de sorvete de bacuri com cobertura de caju. Energia pura pra encarar Aladdin ou Sonic & Knuckles!",
+      "en": "Generous bacuri sundae topped with cashew syrup. Pure fuel for Aladdin or Sonic & Knuckles!",
+      "options": [
+        [
+          "Jogar Aladdin",
+          "Play Aladdin",
+          "!tapete"
+        ],
+        [
+          "Jogar Sonic & Knuckles",
+          "Play Sonic & Knuckles",
+          "!ourico"
+        ]
+      ]
+    },
+    "parada_poty": {
+      "who": "Parada Beira-Rio · Linha 706",
+      "pt": "Av. Raul Lopes na beira do Rio Poty! O vento do rio refresca o fim de tarde. Quer pegar o ônibus?",
+      "en": "Raul Lopes Ave along the Poty River! The river breeze cools the afternoon. Ready to catch the bus?",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "rio_poty_info": {
+      "who": "Orla do Rio Poty",
+      "pt": "Brisa constante soprando do Rio Poty. Subindo a alameda ao norte você chega no Mirante do Parque da Cidade.",
+      "en": "Steady breeze blowing off the Poty River. Head north up the path to reach City Park Overlook.",
+      "options": []
+    },
+    "coco_mirante": {
+      "who": "Água de Coco Gelada",
+      "pt": "Coco verde gelado aberto na hora no Parque da Cidade! Ótimo pra descansar depois de pedalar ou correr.",
+      "en": "Chilled green coconut cracked fresh at City Park! Great after a bike ride or jog.",
+      "options": [
+        [
+          "Jogar Mario Kart",
+          "Play Mario Kart",
+          "!kart"
+        ],
+        [
+          "Jogar Top Gear",
+          "Play Top Gear",
+          "!race"
+        ]
+      ]
+    },
+    "mirante_info": {
+      "who": "Parque da Cidade · Mirante",
+      "pt": "Daqui se vê o encontro dos bairros de Teresina sob o céu azul-forte do Piauí — do Parque Piauí ao sul até o Rio Poty.",
+      "en": "From here you can see Teresina's neighborhoods under Piauí's deep blue sky — from Parque Piauí south to the Poty River.",
+      "options": []
+    },
+    "quiosque_tapioca": {
+      "who": "Quiosque do Poty",
+      "pt": "Tapioca quentinha com manteiga da terra e queijo coalho! A turma da Zona Leste se reúne aqui pra trocar dicas de jogos.",
+      "en": "Warm tapioca with local butter and coalho cheese! East-side kids gather here to swap game tips.",
+      "options": [
+        [
+          "Jogar Star Fox",
+          "Play Star Fox",
+          "!nave"
+        ],
+        [
+          "Jogar Mega Man X",
+          "Play Mega Man X",
+          "!megaman"
+        ]
+      ]
+    },
+    "quiosque_jogos": {
+      "who": "Estante do Quiosque",
+      "pt": "Revistas Ação Games e SuperGamePower empilhadas junto com Rock n' Roll Racing e Super Mario World!",
+      "en": "Brazilian Ação Games and SuperGamePower magazines stacked beside Rock n' Roll Racing and Super Mario World!",
+      "options": [
+        [
+          "Jogar Rock n' Roll Racing",
+          "Play Rock n' Roll Racing",
+          "!rock"
+        ],
+        [
+          "Jogar Super Mario World",
+          "Play Super Mario World",
+          "!mundo"
+        ]
+      ]
+    },
+    "walfrido_info": {
+      "who": "Av. Walfrido Salmito",
+      "pt": "Corredor comercial paralelo à Juarez Távora no Parque Piauí! Daqui dá pra entrar no Armazém Paraíba ou descer pra Rua Marechal Rondon e o Colégio São José.",
+      "en": "Commercial avenue running alongside Juarez Távora in Parque Piauí! Step into Armazém Paraíba or head south to Marechal Rondon St and São José School.",
+      "options": []
+    },
+    "armazem_balcao": {
+      "who": "Armazém Paraíba",
+      "pt": "Sucesso em qualquer lugar! No setor de eletrodomésticos em 1996, a criançada para na frente das TVs ligadas rodando Super Nintendo.",
+      "en": "Piauí's legendary department store! In 1996 kids crowd around the electronics aisle TVs running Super Nintendo demos.",
+      "options": [
+        [
+          "Testar Donkey Kong",
+          "Try Donkey Kong",
+          "!selva"
+        ],
+        [
+          "Testar Mario World",
+          "Try Mario World",
+          "!mundo"
+        ]
+      ]
+    },
+    "armazem_tv": {
+      "who": "TV de Vitrine · 20\"",
+      "pt": "Televisão de tubo novinha ligada no controle do balcão! Dá pra testar Mega Man X ou Rock n' Roll Racing antes de sair.",
+      "en": "Brand-new 20-inch CRT hooked up to the demo pad! Test Mega Man X or Rock n' Roll Racing right in the aisle.",
+      "options": [
+        [
+          "Jogar Mega Man X",
+          "Play Mega Man X",
+          "!megaman"
+        ],
+        [
+          "Jogar Rock n' Roll Racing",
+          "Play Rock n' Roll Racing",
+          "!rock"
+        ]
+      ]
+    },
+    "parada_br316": {
+      "who": "Av. Wall Ferraz · BR-316",
+      "pt": "Grande avenida expressa da Zona Sul! Subindo ao norte você chega direto no Estádio Albertão; descendo ao sul entra na Av. Conselheiro Alcides Nunes.",
+      "en": "Major south-side expressway! Walk north straight to Albertão Stadium, south to Alcides Nunes Ave, or hop on the bus.",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "alcides_info": {
+      "who": "Av. Cons. Alcides Nunes · Q.49",
+      "pt": "Quadras residenciais arborizadas do Parque Piauí ligando a BR-316 até a Quadra 33 e o Mercado Público.",
+      "en": "Tree-lined residential blocks of Parque Piauí linking BR-316 east to Block 33 and the Public Market.",
+      "options": []
+    },
+    "rondon_info": {
+      "who": "Rua Marechal Rondon · Q.64",
+      "pt": "Rua tranquila do Colégio São José! Para oeste fica a Rua Antonieta; subindo ao norte você sai direto na Av. Walfrido Salmito.",
+      "en": "Quiet street by São José School! West connects to Antonieta St; heading north opens onto Walfrido Salmito Ave.",
+      "options": []
+    },
+    "colegio_mural": {
+      "who": "Colégio São José",
+      "pt": "Mural de recados da gincana escolar e torneio de futebol interclasses! No recreio todo mundo troca senha de fase.",
+      "en": "School bulletin board for the science fair and soccer tournament! Everyone swaps cheat codes here at recess.",
+      "options": [
+        [
+          "Jogar Bomberman 2",
+          "Play Bomberman 2",
+          "!bomba"
+        ]
+      ]
+    },
+    "colegio_biblio": {
+      "who": "Estante do Colégio",
+      "pt": "Atlas do Piauí, cadernos quadriculados e mapas desenhados à mão das cavernas de Zelda e Super Metroid.",
+      "en": "Piauí geography atlases, graph notebooks, and hand-drawn dungeon maps for Zelda and Super Metroid.",
+      "options": [
+        [
+          "Jogar Zelda",
+          "Play Zelda",
+          "!espada"
+        ],
+        [
+          "Jogar Super Metroid",
+          "Play Super Metroid",
+          "!espaco"
+        ]
+      ]
+    },
+    "parada_albertao": {
+      "who": "Parada Albertão · Av. Gil Martins",
+      "pt": "O Gigante da Redenção! Em dia de River x Flamengo-PI a avenida inteira treme. Quer pegar o ônibus pra outro ponto de Teresina?",
+      "en": "The Giant of Redenção! On River vs Flamengo-PI match days the whole avenue shakes. Ready to catch the bus?",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "albertao_barraca": {
+      "who": "Barraca do Estádio",
+      "pt": "Espetinho, pipoca e água gelada na esplanada do Albertão! A torcida já está aquecendo pro jogo.",
+      "en": "Skewers, popcorn, and cold water on Albertão's esplanade! Fans are already warming up for kickoff.",
+      "options": [
+        [
+          "Jogar Futebol",
+          "Play Soccer",
+          "!futebol"
+        ]
+      ]
+    },
+    "albertao_bola": {
+      "who": "Esplanada do Albertão",
+      "pt": "Bola oficial rolando na esplanada do maior estádio do Piauí! Que tal um clássico no International Superstar Soccer Deluxe?",
+      "en": "Match ball rolling across Piauí's biggest stadium plaza! Up for a derby in International Superstar Soccer Deluxe?",
+      "options": [
+        [
+          "Jogar Futebol",
+          "Play Soccer",
+          "!futebol"
+        ],
+        [
+          "Jogar Top Gear",
+          "Play Top Gear",
+          "!race"
+        ]
+      ]
+    },
+    "bar_estadio_balcao": {
+      "who": "Lanchonete do Albertão",
+      "pt": "Pastel de carne, cajuína trincando e rádio AM ligado na narração esportiva! Tradição de fim de semana em Teresina.",
+      "en": "Meat pastel, ice-cold cajuína, and AM radio broadcasting the match! A classic Teresina weekend tradition.",
+      "options": [
+        [
+          "Jogar Futebol",
+          "Play Soccer",
+          "!futebol"
+        ],
+        [
+          "Jogar Street Fighter II",
+          "Play Street Fighter II",
+          "!luta"
+        ]
+      ]
+    },
+    "rio_branco_info": {
+      "who": "Praça Rio Branco · Centro",
+      "pt": "Uma das praças mais antigas de Teresina, cercada por sobrados históricos, sebos de livros e o vai-e-vem do Centro.",
+      "en": "One of Teresina's oldest historic squares, framed by vintage townhouses, used bookshops, and downtown bustle.",
+      "options": []
+    },
+    "rio_branco_sebo": {
+      "who": "Banca de Sebos",
+      "pt": "Pilhas de revistas antigas, gibis e manuais de videogame dos anos 90 com códigos secretos anotados à caneta.",
+      "en": "Stacks of 90s comics and gaming magazines with secret cheat codes scribbled in the margins.",
+      "options": [
+        [
+          "Jogar Chrono Trigger",
+          "Play Chrono Trigger",
+          "!relogio"
+        ]
+      ]
+    },
+    "livraria_balcao": {
+      "who": "Livraria & Sebo Rio Branco",
+      "pt": "Livros de história do Piauí, discos de vinil e uma caixa cheia de revistas SuperGamePower de 1995 e 1996.",
+      "en": "Piauí history books, vinyl records, and a crate full of 1995–1996 Brazilian gaming magazines.",
+      "options": [
+        [
+          "Jogar Castlevania IV",
+          "Play Castlevania IV",
+          "!castelo"
+        ],
+        [
+          "Jogar Zelda",
+          "Play Zelda",
+          "!espada"
+        ]
+      ]
+    },
+    "livraria_guias": {
+      "who": "Estante de Detonados",
+      "pt": "Guias completos pra achar todas as estrelas de Kirby Super Star e todos os finais de Chrono Trigger!",
+      "en": "Complete walkthroughs for every Kirby Super Star secret and all Chrono Trigger endings!",
+      "options": [
+        [
+          "Jogar Kirby Super Star",
+          "Play Kirby Super Star",
+          "!estrela"
+        ],
+        [
+          "Jogar Chrono Trigger",
+          "Play Chrono Trigger",
+          "!relogio"
+        ]
+      ]
+    },
+    "parada_encontro": {
+      "who": "Parada Encontro dos Rios · Linha 401",
+      "pt": "Zona Norte de Teresina! Daqui sai ônibus direto pro Centro, Frei Serafim, Albertão e Parque Piauí.",
+      "en": "North Teresina! Buses run straight to Downtown, Frei Serafim, Albertão, and Parque Piauí.",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "encontro_info": {
+      "who": "Encontro dos Rios · Poti & Parnaíba",
+      "pt": "Onde as águas do Rio Poti encontram o velho Rio Parnaíba — o berço histórico de Teresina no bairro Poti Velho.",
+      "en": "Where the Poty River meets the mighty Parnaíba — Teresina's historic birthplace in Poti Velho.",
+      "options": []
+    },
+    "poti_ceramica": {
+      "who": "Cerâmica do Poti Velho",
+      "pt": "Filtros de barro, moringas e esculturas moldadas pelos artesãos do Poti Velho — mantém a água fresca mesmo no calor de 40°C!",
+      "en": "Clay water filters and pottery shaped by Poti Velho artisans — keeps water cool even in 40°C heat!",
+      "options": []
+    },
+    "artesanato_balcao": {
+      "who": "Casa de Artesanato · Poti Velho",
+      "pt": "Peças de barro queimado, redes tecidas e histórias da Cabeça de Cuia! Os artesãos deixam um Super Nintendo nos fundos pras crianças.",
+      "en": "Fired clay pottery, woven hammocks, and local folklore! The artisans keep a Super Nintendo in back for the kids.",
+      "options": [
+        [
+          "Jogar Aladdin",
+          "Play Aladdin",
+          "!tapete"
+        ],
+        [
+          "Jogar Star Fox",
+          "Play Star Fox",
+          "!nave"
+        ]
+      ]
+    },
+    "tiago_albertao": {
+      "who": "Tiago · Torcedor",
+      "pt": "Vim cedo pro Estádio Albertão! Quando a bola rola no gramado de Teresina, ninguém fica parado. Bora bater uma no Super Nintendo?",
+      "en": "Got to Albertão Stadium early! When kickoff hits in Teresina, nobody sits still. Up for a match on Super Nintendo?",
+      "options": [
+        [
+          "Jogar Futebol",
+          "Play Soccer",
+          "!futebol"
+        ],
+        [
+          "Jogar Top Gear",
+          "Play Top Gear",
+          "!race"
+        ]
+      ]
+    },
+    "ponte_poty_info": {
+      "who": "Ponte sobre o Rio Poty",
+      "pt": "O vento fresco do Rio Poty sopra forte aqui em cima! A ponte liga a Av. Frei Serafim direto à Zona Leste e à Av. Raul Lopes.",
+      "en": "Cool Poty River wind blows strong up here! This bridge links Frei Serafim Ave straight to the East Side and Raul Lopes Ave.",
+      "options": []
+    },
+    "parada_saci": {
+      "who": "Parada do Saci · Linha 706",
+      "pt": "Bairro Saci, vizinho inseparável do Parque Piauí! Ao oeste fica o Promorar; pegue o ônibus pra cruzar a cidade toda.",
+      "en": "Saci District, Parque Piauí's next-door neighbor! Promorar is just west; board the bus to ride across Teresina.",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "padaria_saci_bolo": {
+      "who": "Padaria & Confeitaria Saci",
+      "pt": "Bolo de milho verde, café coado na hora e pão doce quentinho na Praça do Saci!",
+      "en": "Warm sweet corn cake, freshly brewed coffee, and sweet rolls right on Saci Square!",
+      "options": [
+        [
+          "Jogar Kirby Super Star",
+          "Play Kirby Super Star",
+          "!estrela"
+        ]
+      ]
+    },
+    "promorar_feira": {
+      "who": "Feira do Promorar",
+      "pt": "Frutas regionais, tapioca na hora e cheiro de coentro fresco na feira da Zona Sul!",
+      "en": "Regional fruit, hot tapioca, and fresh herbs at the South-Side street market!",
+      "options": [
+        [
+          "Jogar Mario Kart",
+          "Play Mario Kart",
+          "!kart"
+        ]
+      ]
+    },
+    "parada_promorar": {
+      "who": "Terminal Promorar · Linha 706",
+      "pt": "Terminal da Zona Sul! Daqui saem ônibus pro Parque Piauí, Saci, Albertão, Centro, Frei Serafim e Zona Leste.",
+      "en": "South-Side Bus Terminal! Direct routes to Parque Piauí, Saci, Albertão, Downtown, Frei Serafim, and the East Side.",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "promorar_locadora": {
+      "who": "Vídeo Clube Promorar",
+      "pt": "A locadora rival da Rebobina na Zona Sul! Tem Mega Drive, Super Nintendo e torneio de fim de semana.",
+      "en": "Rebobina's friendly South-Side rival! Stocked with Genesis, Super Nintendo, and weekend tournaments.",
+      "options": [
+        [
+          "Jogar Sonic & Knuckles",
+          "Play Sonic & Knuckles",
+          "!ourico"
+        ],
+        [
+          "Jogar Streets of Rage 2",
+          "Play Streets of Rage 2",
+          "!duo"
+        ]
+      ]
+    },
+    "parada_leste": {
+      "who": "Parada Teresina Shopping · Zona Leste",
+      "pt": "Zona Leste de Teresina! Entre no Shopping pro Playland ou pegue o ônibus de volta pra Zona Sul e Centro.",
+      "en": "East Side Teresina! Step inside the mall for Playland or catch a bus back downtown and south.",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "shopping_corrida": {
+      "who": "Playland · Gabinete de Corrida",
+      "pt": "Volante grande, banco de corrida e som no talo no ar-condicionado do Teresina Shopping!",
+      "en": "Full racing cockpit with blasting speakers inside Teresina Shopping's air-conditioned Playland!",
+      "options": [
+        [
+          "Jogar F-Zero",
+          "Play F-Zero",
+          "!fzero"
+        ],
+        [
+          "Jogar Rock n' Roll Racing",
+          "Play Rock n' Roll Racing",
+          "!rock"
+        ]
+      ]
+    },
+    "shopping_acao": {
+      "who": "Playland · Gabinete de Luta",
+      "pt": "Torneio valendo refrigerante na praça de alimentação: Mortal Kombat II ou Final Fight!",
+      "en": "Tournament for a food-court soda: Mortal Kombat II or Final Fight!",
+      "options": [
+        [
+          "Jogar Mortal Kombat II",
+          "Play Mortal Kombat II",
+          "!torneio"
+        ],
+        [
+          "Jogar Final Fight",
+          "Play Final Fight",
+          "!rua_luta"
+        ]
+      ]
+    },
+    "shopping_lanche": {
+      "who": "Praça de Alimentação",
+      "pt": "Ar-condicionado gelado salvando do sol de 40°C! Milk-shake, cachorro-quente e risada com a turma.",
+      "en": "Ice-cold AC rescue from the 40°C sun! Milkshakes, hot dogs, and laughs with friends.",
+      "options": []
+    },
+    "sao_benedito_info": {
+      "who": "Igreja de São Benedito",
+      "pt": "No alto da Av. Frei Serafim, a igreja de São Benedito vigia Teresina desde o século XIX. Vento bom e vista de toda a avenida!",
+      "en": "Atop Frei Serafim Avenue, São Benedito Church has watched over Teresina since the 19th century. Cool breeze and sweeping views!",
+      "options": []
+    },
+    "parada_lourival": {
+      "who": "Parada Lourival Parente · Linha 706",
+      "pt": "Bairro Lourival Parente, colado no Parque Piauí! Ao leste fica a Rodoviária de Teresina; quer embarcar no ônibus?",
+      "en": "Lourival Parente district, right beside Parque Piauí! Teresina Bus Station lies east; ready to board?",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "lourival_feira": {
+      "who": "Feira Coberta · Lourival",
+      "pt": "Cheiro de bolo de goma, queijo coalho e carne de sol na feira do Lourival Parente!",
+      "en": "Warm tapioca cake, coalho cheese, and sun-cured beef at the Lourival Parente covered market!",
+      "options": [
+        [
+          "Jogar Goof Troop",
+          "Play Goof Troop",
+          "!coop"
+        ]
+      ]
+    },
+    "bela_vista_bola": {
+      "who": "Praça das Crianças · Bela Vista",
+      "pt": "A turma da Bela Vista joga golzinho aqui toda tarde depois da escola!",
+      "en": "Bela Vista kids play small-goal soccer here every afternoon after school!",
+      "options": [
+        [
+          "Jogar Futebol",
+          "Play Soccer",
+          "!futebol"
+        ]
+      ]
+    },
+    "bela_vista_info": {
+      "who": "Bela Vista · Praça das Crianças",
+      "pt": "Praça arborizada da Bela Vista, logo ao sul da Rua Marechal Rondon e do Parque Piauí.",
+      "en": "Leafy Bela Vista square just south of Marechal Rondon St and Parque Piauí.",
+      "options": []
+    },
+    "bela_vista_sucos": {
+      "who": "Sucos & Açaí Bela Vista",
+      "pt": "Vitamina de buriti, suco de cajá e açaí gelado na medida pro fim de tarde!",
+      "en": "Chilled buriti smoothie, cajá juice, and açaí just right for late afternoon!",
+      "options": [
+        [
+          "Jogar Donkey Kong",
+          "Play Donkey Kong",
+          "!selva"
+        ]
+      ]
+    },
+    "estaiada_info": {
+      "who": "Ponte sobre o Poty · Norte",
+      "pt": "Daqui de cima se vê a curva larga do Rio Poty brilhando sob o sol de Teresina!",
+      "en": "From up here you can watch the wide bend of the Poty River gleaming under Teresina's sun!",
+      "options": []
+    },
+    "parada_pedro2": {
+      "who": "Praça Pedro II · Theatro 4 de Setembro",
+      "pt": "Coração cultural de Teresina! O Theatro 4 de Setembro de 1894 brilha no Centro. Quer pegar o ônibus?",
+      "en": "Teresina's cultural heart! The historic 1894 4 de Setembro Theater shines downtown. Board the bus?",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "cafe_teatro_info": {
+      "who": "Café Cultural · Pedro II",
+      "pt": "Café coado, música instrumental e artistas conversando depois do ensaio no Theatro 4 de Setembro.",
+      "en": "Brewed coffee, instrumental music, and artists chatting after rehearsal at 4 de Setembro Theater.",
+      "options": [
+        [
+          "Jogar Chrono Trigger",
+          "Play Chrono Trigger",
+          "!relogio"
+        ]
+      ]
+    },
+    "parada_rodoviaria": {
+      "who": "Rodoviária de Teresina · BR-343",
+      "pt": "Terminal Rodoviário Lucídio Portella! Ônibus chegando de Parnaíba, Picos e Oeiras — e o urbano levando de volta pro Parque Piauí.",
+      "en": "Teresina Intercity Bus Terminal! Coaches arriving from Parnaíba, Picos, and Oeiras — plus city buses back to Parque Piauí.",
+      "options": [
+        [
+          "Embarcar no ônibus urbano",
+          "Board city bus",
+          "@bus"
+        ]
+      ]
+    },
+    "paroquia_socorro": {
+      "who": "Dona Socorro / Dona Socorro",
+      "pt": "A Paróquia de Nossa Senhora do Perpétuo Socorro junta todo o Parque Piauí nos festejos de junho! Entre no salão que já tem bolo de macaxeira.",
+      "en": "Our Lady of Perpetual Help Parish brings all of Parque Piauí together! Step inside the hall — there's warm cassava cake.",
+      "options": []
+    },
+    "paroquia_quermesse": {
+      "who": "Coroinha / Altar Kid",
+      "pt": "Depois da missa de domingo a turma inteira corre pro Campinho da Quadra 61 ou aluga fita na Rebobina!",
+      "en": "After Sunday mass the whole gang runs to Block 61 soccer field or rents a cartridge at Rebobina!",
+      "options": []
+    },
+    "salao_bingo": {
+      "who": "Dona Fátima / Dona Fátima",
+      "pt": "Estamos organizando a quermesse do Parque Piauí! Se quiser relaxar um pouco, tem até Bomberman 2 na salinha dos jovens.",
+      "en": "We're preparing the Parque Piauí parish fair! If you want to unwind, there's even Bomberman 2 in the youth corner.",
+      "options": [
+        [
+          "Jogar Bomberman 2",
+          "Play Bomberman 2",
+          "!bomba"
+        ]
+      ]
+    },
+    "salao_bolo": {
+      "who": "Mesa de Bolos / Cake Table",
+      "pt": "Bolo de milho, paçoca de carne de sol e suco de acerola fresquinho para o pessoal da quadra.",
+      "en": "Corn cake, savory shredded beef paçoca, and chilled acerola juice for the neighbors.",
+      "options": []
+    },
+    "mercado_central_npc": {
+      "who": "Feirante / Market Vendor",
+      "pt": "O Mercado Central São José funciona desde 1854! Daqui você sobe direto pra Praça da Bandeira ou pega o 706 pro Parque Piauí.",
+      "en": "São José Central Market has stood here since 1854! Walk north to Bandeira Square or catch Bus 706 home to Parque Piauí.",
+      "options": []
+    },
+    "mercado_central_box": {
+      "who": "Dona Iracema / Dona Iracema",
+      "pt": "Rede de algodão, manteiga da terra, castanha de caju torrada e rapadura! Teresina inteira passa por este corredor.",
+      "en": "Cotton hammocks, clarified butter, roasted cashews, and cane sugar blocks! All of Teresina walks through this hall.",
+      "options": [
+        [
+          "Jogar Donkey Kong",
+          "Play Donkey Kong",
+          "!selva"
+        ]
+      ]
+    },
+    "mercado_central_doce": {
+      "who": "Banca de Doces / Sweets Stall",
+      "pt": "Doce de buriti em palha, caju passa e mariola embrulhada no papel celofane.",
+      "en": "Buriti palm sweet wrapped in straw, candied cashew, and banana taffy in bright cellophane.",
+      "options": []
+    },
+    "ponte_metalica_vista": {
+      "who": "Ponte Metálica (1939) / Steel Bridge (1939)",
+      "pt": "O velho Velho Monge — o Rio Parnaíba — brilha largo lá embaixo separando Teresina de Timon, no Maranhão. O vento aqui no meio refresca os 40°C!",
+      "en": "The mighty Parnaíba River gleams wide below, separating Teresina from Timon across in Maranhão. The breeze out here cools the 40°C sun!",
+      "options": []
+    },
+    "ponte_metalica_ciclista": {
+      "who": "Ciclista / Cyclist",
+      "pt": "Atravessar a Ponte Metálica de bike de manhã cedo é clássico! Dá até vontade de acelerar no F-Zero.",
+      "en": "Cycling across the old Steel Bridge early in the morning is a classic! Makes you want to floor it in F-Zero.",
+      "options": [
+        [
+          "Jogar F-Zero",
+          "Play F-Zero",
+          "!fzero"
+        ]
+      ]
+    },
+    "catedral_placa": {
+      "who": "Praça Saraiva / Saraiva Square",
+      "pt": "Praça Saraiva e a Catedral de Nossa Senhora das Dores, erguida logo nos primeiros anos de Teresina. A leste fica o Theatro 4 de Setembro.",
+      "en": "Saraiva Square and the Cathedral of Our Lady of Sorrows, built in Teresina's earliest years. Theatro 4 de Setembro lies just east.",
+      "options": []
+    },
+    "catedral_sofia": {
+      "who": "Sofia / Sofia",
+      "pt": "Aqui no alto da Praça Saraiva a brisa bate forte. De tarde o pessoal senta nos bancos para ver o pôr do sol descer sobre o Parnaíba.",
+      "en": "Up here on Saraiva Square the breeze blows steady. By late afternoon everyone sits on the benches watching sunset over the Parnaíba.",
+      "options": []
+    },
+    "ponte_wf_vista": {
+      "who": "Ponte Wall Ferraz / Wall Ferraz Bridge",
+      "pt": "A Ponte Wall Ferraz liga o Estádio Albertão e a Zona Sul direto ao Parque Potycabana sobre as águas verdes do Rio Poty!",
+      "en": "Wall Ferraz Bridge connects Albertão Stadium and the South Zone directly to Potycabana Park across the emerald Rio Poty!",
+      "options": []
+    },
+    "potycabana_clara": {
+      "who": "Clara / Clara",
+      "pt": "O Parque Potycabana abriu nos anos 90 e já virou o ponto preferido de domingo! Dá pra atravessar a ponte pro Albertão ou subir pro Teresina Shopping.",
+      "en": "Potycabana Park opened in 1990 and became everyone's favorite Sunday hangout! Cross west to Albertão or head north to Teresina Shopping.",
+      "options": [
+        [
+          "Jogar Sonic 2",
+          "Play Sonic 2",
+          "!ourico"
+        ]
+      ]
+    },
+    "potycabana_orla": {
+      "who": "Orla da Potycabana / Potycabana Shore",
+      "pt": "O Rio Poty corre mansinho ao pé dos buritizeiros. Os ônibus da Linha 405 cruzam a Av. Raul Lopes o dia inteiro.",
+      "en": "The Rio Poty glides softly beneath the buriti palms. Line 405 buses cruise along Raul Lopes Avenue all day long.",
+      "options": []
+    },
+    "quiosque_poty_zeca": {
+      "who": "Zeca do Quiosque / Zeca",
+      "pt": "Cajuína bem gelada, água de coco verde e picolé de bacuri! Quem pedala da Zona Sul até a Potycabana merece um descanso na sombra.",
+      "en": "Ice-cold cajuína, fresh green coconut water, and bacuri popsicles! Anyone cycling from the South Zone deserves shade here.",
+      "options": []
+    },
+    "quiosque_poty_buriti": {
+      "who": "Freezer de Buriti / Buriti Freezer",
+      "pt": "Picolés de buriti, cajá, tamarindo e cupuaçu — o verdadeiro alívio pro calor de Teresina em 1996.",
+      "en": "Buriti, cajá, tamarind, and cupuaçu popsicles — true relief from the 1996 Teresina afternoon heat.",
+      "options": []
+    },
+    "ufpi_estudante": {
+      "who": "Universitária / UFPI Student",
+      "pt": "Bem-vindo ao Campus da Ininga da UFPI! Os cobogós da fachada deixam o vento cruzar os corredores mesmo às duas da tarde.",
+      "en": "Welcome to UFPI's Ininga Campus! Those concrete cobogó breeze blocks keep air flowing even at 2 PM.",
+      "options": []
+    },
+    "ufpi_lab": {
+      "who": "Monitor de Informática / Lab Tutor",
+      "pt": "No laboratório da Biblioteca Central da UFPI em 1996 a gente estuda Pascal de dia e troca dicas de Chrono Trigger no intervalo!",
+      "en": "In UFPI's 1996 computer lab we code Pascal by day and swap Chrono Trigger tips on break!",
+      "options": [
+        [
+          "Jogar Chrono Trigger",
+          "Play Chrono Trigger",
+          "!relogio"
+        ]
+      ]
+    },
+    "ufpi_arquivo": {
+      "who": "Arquivo de Teresina / Teresina Archives",
+      "pt": "Mapas antigos de 1852 mostram Teresina como a primeira capital planejada do Brasil, desenhada em tabuleiro entre o Parnaíba e o Poti.",
+      "en": "1852 maps show Teresina as Brazil's first planned capital, laid out in a grid between the Parnaíba and Poti rivers.",
+      "options": []
+    },
+    "integracao_fiscal": {
+      "who": "Fiscal da Linha 706 / Bus Dispatcher",
+      "pt": "Praça da Integração! Daqui saem os ônibus 706, 401 e 405 que cortam Teresina inteira: Parque Piauí, Centro, Potycabana, UFPI e Encontro dos Rios!",
+      "en": "Integration Square! Lines 706, 401, and 405 roll from here across all of Teresina: Parque Piauí, Downtown, Potycabana, UFPI, and Rivers Park!",
+      "options": [
+        [
+          "Pegar Ônibus",
+          "Take Bus",
+          "@bus"
+        ]
+      ]
+    },
+    "karnak_placa": {
+      "who": "Palácio de Karnak / Karnak Palace",
+      "pt": "Sede do Governo do Piauí desde 1926, com colunas clássicas e jardins projetados por Burle Marx bem ao lado da Igreja de São Benedito.",
+      "en": "Seat of the Piauí Government since 1926, with classical columns and Burle Marx gardens right beside São Benedito Church.",
+      "options": []
+    },
+    "karnak_jardim": {
+      "who": "Jardins de Burle Marx / Palace Gardens",
+      "pt": "Palmeiras imperiais e sombra fresca no coração histórico de Teresina.",
+      "en": "Royal palms and cool shade in the historic heart of Teresina.",
+      "options": []
+    },
+    "museu_acervo": {
+      "who": "Museu do Piauí / Piauí Museum",
+      "pt": "Casa de Odilon Nunes na Praça da Bandeira! Mapas antigos de Teresina, peças indígenas, cerâmicas do Poti e relíquias do século XIX.",
+      "en": "Odilon Nunes House on Bandeira Square! Historic Teresina maps, indigenous artifacts, Poti ceramics, and 19th-century relics.",
+      "options": [
+        [
+          "Jogar Zelda",
+          "Play Zelda",
+          "!espada"
+        ]
+      ]
+    },
+    "museu_capivara": {
+      "who": "Sala Serra da Capivara / Capivara Hall",
+      "pt": "Pinturas rupestres milenares do sul do Piauí — Patrimônio Mundial da Humanidade bem aqui no nosso estado!",
+      "en": "Ancient rock paintings from southern Piauí — a UNESCO World Heritage treasure right here in our state!",
+      "options": []
+    },
+    "estacao_relogio": {
+      "who": "Estação Ferroviária / Railway Station",
+      "pt": "Inaugurada nos anos 1920 na Av. Miguel Rosa! Em 1996 os trens do Metrô de Teresina cortam a cidade ligando o Centro ao Grande Dirceu.",
+      "en": "Opened in the 1920s on Miguel Rosa Ave! In 1996 Teresina Metro trains cross the city linking Downtown to Grande Dirceu.",
+      "options": []
+    },
+    "metro_bilheteria": {
+      "who": "Bilheteria do Metrô / Metro Booth",
+      "pt": "Próximo trem para o Itararé e Dirceu em 15 minutos! Enquanto espera, que tal uma partida rápida de Top Gear?",
+      "en": "Next train to Itararé and Dirceu in 15 minutes! While waiting, how about a quick race in Top Gear?",
+      "options": [
+        [
+          "Embarcar no Metrô M1",
+          "Board Teresina Metro M1",
+          "@metro"
+        ],
+        [
+          "Voltar para a plataforma",
+          "Back to platform",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "aeroporto_torre": {
+      "who": "Aeroporto Petrônio Portella / Teresina Airport",
+      "pt": "Na Zona Norte, entre o Rio Poty e o Parnaíba! A turma às vezes pedala até aqui só pra ver os Boeing 737 pousarem no entardecer.",
+      "en": "Up in the North Zone between the Poty and Parnaíba rivers! Kids bike out here just to watch Boeing 737s land at sunset.",
+      "options": []
+    },
+    "aeroporto_voos": {
+      "who": "Painel de Voos · 1996 / Flight Board · 1996",
+      "pt": "Painel de Voos 1996 · Portão Esquerdo: Voo Direto TÓQUIO / AKIHABARA (Japão)! Portão Direito: Voo Direto CHICAGO / LOS ANGELES (EUA)! Embarque andando pelos portões!",
+      "en": "1996 Flight Board · Left Gate: Direct Flight TOKYO / AKIHABARA (Japan)! Right Gate: Direct Flight CHICAGO / LOS ANGELES (USA)! Walk through either gate to board!",
+      "options": [
+        [
+          "Jogar Pilotwings",
+          "Play Pilotwings",
+          "!voo"
+        ]
+      ]
+    },
+    "morada_nova_info": {
+      "who": "Bairro Morada Nova / Morada Nova District",
+      "pt": "Vizinho do Saci e do Parque Piauí! Ruas arborizadas, padaria de esquina e ônibus 706 cortando a Zona Sul.",
+      "en": "Right beside Saci and Parque Piauí! Tree-lined streets, corner bakery, and Bus 706 rolling through the South Zone.",
+      "options": []
+    },
+    "dirceu_info": {
+      "who": "Grande Dirceu · Itararé / Grande Dirceu",
+      "pt": "A avenida comercial mais agitada da Zona Sudeste de Teresina! Lojas, Armazém Paraíba, feirinha e o movimento do metrô e dos ônibus.",
+      "en": "The liveliest commercial avenue in Southeast Teresina! Shops, Armazém Paraíba, street markets, metro, and buses.",
+      "options": []
+    },
+    "mega_video_balcao": {
+      "who": "Renan · Mega Vídeo / Renan · Mega Vídeo",
+      "pt": "Fala, parceiro! Aqui na Mega Vídeo Sul o forte é Mega Drive e ação 16-bit: Sonic & Knuckles, Streets of Rage 2, Aladdin e Rock n' Roll Racing!",
+      "en": "Hey buddy! Here at Mega Vídeo South we specialize in Sega 16-bit & fast action: Sonic & Knuckles, Streets of Rage 2, Aladdin, and Rock n' Roll Racing!",
+      "options": [
+        [
+          "Alugar Sega & Ação",
+          "Rent Sega & Action",
+          "@browse"
+        ],
+        [
+          "Devolver / Mochila",
+          "Return / Bag",
+          "@bag"
+        ]
+      ]
+    },
+    "csu_locadora_balcao": {
+      "who": "Cleriston · Vídeo Clube CSU / Cleriston · CSU Video Club",
+      "pt": "Bem-vindo ao Vídeo Clube da Praça do CSU! Temos as melhores fitas multiplayer, corrida e futebol de 1996 pra jogar com os primos no domingo!",
+      "en": "Welcome to CSU Square Video Club! We carry the best 1996 multiplayer, racing, and soccer cartridges for Sunday hangouts!",
+      "options": [
+        [
+          "Alugar Coop & Esporte",
+          "Rent Sports & Co-op",
+          "@browse"
+        ],
+        [
+          "Devolver / Mochila",
+          "Return / Bag",
+          "@bag"
+        ]
+      ]
+    },
+    "csu_locadora_coop": {
+      "who": "Prateleira Multiplayer / Co-op Shelf",
+      "pt": "Super Bomberman 2, Super Mario Kart e Goof Troop — diversão garantida com controle extra!",
+      "en": "Super Bomberman 2, Super Mario Kart, and Goof Troop — guaranteed fun with a second controller!",
+      "options": [
+        [
+          "Jogar Mario Kart",
+          "Play Mario Kart",
+          "!kart"
+        ]
+      ]
+    },
+    "csu_locadora_esporte": {
+      "who": "Prateleira de Esportes / Sports Shelf",
+      "pt": "International Superstar Soccer Deluxe! Todo mundo no Parque Piauí disputa a Copa do CSU nessa fita.",
+      "en": "International Superstar Soccer Deluxe! Everyone in Parque Piauí plays the CSU Cup on this cartridge.",
+      "options": [
+        [
+          "Jogar ISS Deluxe",
+          "Play ISS Deluxe",
+          "!futebol"
+        ]
+      ]
+    },
+    "pizzaria_sabado": {
+      "who": "Pizzaiolo Marcos / Chef Marcos",
+      "pt": "Sábado à noite é tradição sagrada no Parque Piauí: Noite da Pizza saindo do forno a lenha! Calabresa acebolada, frango com catupiry e guaraná gelado!",
+      "en": "Saturday night is sacred in Parque Piauí: Wood-Fired Pizza Night! Calabresa with onions, chicken catupiry, and ice-cold guaraná!",
+      "options": [
+        [
+          "Jogar Mario World",
+          "Play Mario World",
+          "!mundo"
+        ]
+      ]
+    },
+    "hotdog_praca": {
+      "who": "Zé do Hotdog · Domingo / Hotdog Vendor · Sunday",
+      "pt": "Domingo à noite na Praça pede cachorro-quente completo! Molho caseiro, milho, ervilha, purê, queijo ralado e montanha de batata palha!",
+      "en": "Sunday night on the Square calls for a loaded Brazilian hotdog! Homemade sauce, corn, peas, mash, grated cheese, and a mountain of shoestring potatoes!",
+      "options": []
+    },
+    "churrasco_tio_ze": {
+      "who": "Tio Zé · Churrasco / Uncle Zé · BBQ",
+      "pt": "Chega mais, sobrinho! Domingo na Casa do Tio tem churrasco na brasa desde as 11h: picanha, linguicinha, espetinho e cajuína trincando no isopor!",
+      "en": "Come on in! Sunday at Uncle's House means charcoal BBQ from 11 AM: picanha, grilled sausage, skewers, and ice-cold cajuína in the cooler!",
+      "options": []
+    },
+    "churrasco_tia": {
+      "who": "Tia Socorro / Aunt Socorro",
+      "pt": "Fiz Maria Isabel, farofa de manteiga da terra, vinagrete e macaxeira cozida! Serve teu prato e vai jogar videogame com o Lucas!",
+      "en": "I made Maria Isabel, golden butter farofa, vinaigrette, and boiled cassava! Grab a plate and go play games with Lucas!",
+      "options": []
+    },
+    "churrasco_lucas": {
+      "who": "Primo Lucas / Cousin Lucas",
+      "pt": "Bora tirar um contra no intervalo do churrasco de domingo! Eu escolho o Brasil no ISS Deluxe — quero ver você ganhar!",
+      "en": "Let's play a match during Uncle's Sunday BBQ! I'm picking Brazil in ISS Deluxe — let's see if you can beat me!",
+      "options": [
+        [
+          "Jogar Futebol",
+          "Play Soccer",
+          "!futebol"
+        ],
+        [
+          "Jogar Mario Kart",
+          "Play Mario Kart",
+          "!kart"
+        ]
+      ]
+    },
+    "csu_raimundo": {
+      "who": "Avô Raimundo / Grandpa Raimundo",
+      "pt": "Esta é a Praça do CSU, a outra grande praça do Parque Piauí! Nos anos 90 tem dominó de tarde, pizzaria no sábado e forró de sanfona à noite!",
+      "en": "This is CSU Square, Parque Piauí's other big plaza! In 1996 there's dominoes by afternoon, Saturday pizza night, and live accordion forró at dusk!",
+      "options": []
+    },
+    "csu_sanfoneiro": {
+      "who": "Mestre Sanfoneiro / Accordion Player",
+      "pt": "Quando o sol de 40°C baixa, a sanfona canta baião e xote na Praça do CSU! Quem quiser dançar é só chegar!",
+      "en": "Once the 40°C sun sets, the accordion sings northeastern baião and xote right here on CSU Square!",
+      "options": []
+    },
+    "csu_carlos": {
+      "who": "Prof. Carlos · CSU / Coach Carlos · CSU",
+      "pt": "O Centro Social Urbano (CSU) do Parque Piauí junta toda a garotada pro futsal, vôlei e teatro! Bem ao lado tem o Vídeo Clube e a Pizzaria.",
+      "en": "Parque Piauí's CSU Community Center brings kids together for futsal, volleyball, and theater! Right next door are the Video Club and Pizzeria.",
+      "options": []
+    },
+    "csu_mural": {
+      "who": "Mural do CSU / CSU Noticeboard",
+      "pt": "Agenda da Semana: Seg–Sex Esportes · Sáb 19h Noite da Pizza · Dom 11h Churrasco na Casa do Tio · Dom 18h Hotdog na Praça!",
+      "en": "Weekly Schedule: Mon–Fri Sports · Sat 7PM Pizza Night · Sun 11AM Uncle's BBQ · Sun 6PM Square Hotdog Cart!",
+      "options": []
+    },
+    "hospital_helena": {
+      "who": "Dra. Helena · Hospital / Dr. Helena · Hospital",
+      "pt": "Bem-vindo ao Grande Hospital de Urgência! No calor de 40°C do B-R-Ó BRÓ de Teresina, beba bastante água de filtro de barro e descanse na sombra!",
+      "en": "Welcome to Teresina's Big Emergency Hospital! During the 40°C B-R-Ó BRÓ heat, drink plenty of clay-filter water and rest in the shade!",
+      "options": []
+    },
+    "hospital_beto": {
+      "who": "Enfermeiro Beto / Nurse Beto",
+      "pt": "A ambulância fica sempre de prontidão aqui na entrada do Hospital, pertinho do Estádio Albertão e da saída pro Parque Piauí.",
+      "en": "The ambulance stands ready right outside the Hospital entrance, close to Albertão Stadium and the avenue back to Parque Piauí.",
+      "options": []
+    },
+    "hospital_ambulancia": {
+      "who": "Ambulância 1996 / 1996 Ambulance",
+      "pt": "Viatura branca de emergência do Hospital Público de Teresina, equipada para atender toda a Zona Sul.",
+      "en": "White public emergency ambulance serving Teresina's entire South Zone.",
+      "options": []
+    },
+    "banca_pirata_beto": {
+      "who": "Beto das Fitas / Beto · Bootleg Carts",
+      "pt": "Chega mais! Todo DOMINGO eu monto a banca de fitas paralelas bem aqui na frente do Mercado do Parque Piauí! Só R$5, testa na TVzinha na hora!",
+      "en": "Step right up! Every SUNDAY I set up my bootleg cartridge stall right in front of Parque Piauí Market! Only R$5 — test it live on the mini CRT!",
+      "options": [
+        [
+          "Ver Fitas de Domingo",
+          "Browse Sunday Carts",
+          "@pirate"
+        ],
+        [
+          "Agora não",
+          "Not now",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "fechar_conversa": {
+      "who": "Beto das Fitas / Beto · Bootleg Carts",
+      "pt": "Beleza, chefe! Aparece no domingo de manhã que sempre chega fita nova!",
+      "en": "All good, boss! Come by Sunday morning — always fresh bootleg carts!",
+      "options": []
+    },
+    "show_potycabana": {
+      "who": "Arena de Shows · Potycabana / Concert Arena",
+      "pt": "Palco ao ar livre na beira do Rio Poty! Às 20:00 as luzes coloridas acendem pro Show ao Vivo de Forró e Rock 90s de Teresina!",
+      "en": "Open-air stage on the Rio Poty shore! At 20:00 the colored spotlights kick on for Teresina's Live Forró & 90s Rock Concert!",
+      "options": [
+        [
+          "Ir pro Show das 20h!",
+          "Jump to 8PM Concert!",
+          "@concert"
+        ],
+        [
+          "Jogar Rock n' Roll Racing",
+          "Play Rock n' Roll Racing",
+          "!rock"
+        ]
+      ]
+    },
+    "show_clube_diarios": {
+      "who": "Clube dos Diários · Pedro II / Clube dos Diários",
+      "pt": "Coração cultural de Teresina ao lado do Theatro 4 de Setembro! Toda noite tem música ao vivo, poesia de cordel e cinema de arte no pátio.",
+      "en": "Teresina's cultural heart beside Theatro 4 de Setembro! Live evening music, cordel poetry, and courtyard indie films every night.",
+      "options": [
+        [
+          "Ver Show das 20h!",
+          "Catch 8PM Show!",
+          "@concert"
+        ],
+        [
+          "Fechar",
+          "Close",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "escola_aula_quiz": {
+      "who": "Professora Helena · Escola / Teacher Helena",
+      "pt": "Hora da Escola! De segunda a sexta (07h–12h) temos aula especial sobre Teresina e o Piauí — acertou a pergunta no quadro, ganhou +R$5 de mesada!",
+      "en": "School Time! Mon–Fri (7AM–12PM) we hold Teresina & Piauí class — answer right on the chalkboard and earn +R$5 pocket allowance!",
+      "options": [
+        [
+          "Assistir Aula (Quiz)",
+          "Attend Class (Quiz)",
+          "@school"
+        ],
+        [
+          "Agora não",
+          "Not now",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "patio_recreio_info": {
+      "who": "Recreio da Escola / School Recess",
+      "pt": "10:00 da manhã toca o sinal do recreio! Todo mundo corre pro pátio jogar bola, trocar figurinhas e merendar suco de acerola.",
+      "en": "At 10:00 AM the recess bell rings! Everyone sprints out to kick the soccer ball, trade stickers, and drink acerola juice.",
+      "options": []
+    },
+    "troca_troca_info": {
+      "who": "Praça do Troca-Troca / Troca-Troca Market",
+      "pt": "Na beira do Rio Parnaíba, o lendário Troca-Troca de Teresina! Aqui se troca bicicleta Monark por toca-fitas, vinil, relógio e fita de videogame!",
+      "en": "Right beside the Parnaíba River — Teresina's legendary Troca-Troca! People barter Monark bikes, boomboxes, vinyls, and game carts here!",
+      "options": [
+        [
+          "Jogar Aladdin",
+          "Play Aladdin",
+          "!tapete"
+        ]
+      ]
+    },
+    "troca_troca_rio": {
+      "who": "Beira do Rio Parnaíba / Parnaíba Shore",
+      "pt": "As águas verde-oliva do Velho Monge refletem o sol da tarde. Dizem os pescadores que o Cabeça de Cuia nada lá pro norte, no Encontro dos Rios.",
+      "en": "The olive-green Parnaíba reflects the warm afternoon sun. Fishermen whisper that Cabeça de Cuia swims north toward the Meeting of Rivers.",
+      "options": []
+    },
+    "zoobotanico_info": {
+      "who": "Parque Zoobotânico / Botanical Park",
+      "pt": "Mata nativa preservada na Zona Leste! Sombra fresca de carnaubeiras, faveiras e araras-canindé cantando alto no fim da tarde.",
+      "en": "Preserved native forest in East Teresina! Cool shade of carnaúba palms, faveiras, and blue-and-gold macaws calling at dusk.",
+      "options": []
+    },
+    "dom_severino_info": {
+      "who": "Av. Dom Severino / Dom Severino Ave",
+      "pt": "Barbearia clássica de rádio AM, sorvete de bacuri e cajá na esquina — um dos passeios favoritos de Teresina nos anos 90!",
+      "en": "Classic AM-radio barbershop and bacuri & cajá ice cream on the corner — a favorite 1990s Teresina evening stroll!",
+      "options": []
+    },
+    "picarra_info": {
+      "who": "Bairro Piçarra · Av. Miguel Rosa / Piçarra",
+      "pt": "A Av. Miguel Rosa liga a Estação Ferroviária direto ao Hospital de Urgência, Estádio Albertão e Parque Piauí — estrada livre pro Corsa 96!",
+      "en": "Miguel Rosa Avenue links the Railway Station straight to Emergency Hospital, Albertão Stadium, and Parque Piauí — open road for the 96 Corsa!",
+      "options": []
+    },
+    "mafua_bolo_frito": {
+      "who": "Mercado do Mafuá / Mafuá Market",
+      "pt": "Clássico absoluto de Teresina: bolo frito crocante saindo quentinho de madrugada com café coado na hora!",
+      "en": "Pure Teresina classic: crispy hot fried dough cake (bolo frito) straight from the skillet with fresh drip coffee!",
+      "options": []
+    },
+    "pacoca_caramelo": {
+      "who": "Paçoca · Vira-Lata Caramelo",
+      "pt": "Au-au! Paçoca abana o rabo sem parar na sombra da mangueira e deita de barriga pra cima pedindo carinho!",
+      "en": "Woof! Paçoca the caramel street dog wags furiously in the mango shade and flops over for belly rubs!",
+      "options": [
+        [
+          "Fazer carinho no Paçoca",
+          "Pet Paçoca",
+          "pacoca_carinho"
+        ],
+        [
+          "Até já, garotão!",
+          "See you later, buddy!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "pacoca_carinho": {
+      "who": "Paçoca · Vira-Lata Caramelo",
+      "pt": "Au! Ele pula feliz, dá duas voltinhas na calçada do Parque Piauí e volta a vigiar o movimento da praça.",
+      "en": "Arf! He does two happy spins on the Parque Piauí sidewalk and goes back to guarding the square.",
+      "options": [
+        [
+          "Boa vigia, Paçoca!",
+          "Good boy, Paçoca!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "profa_helena": {
+      "who": "Professora Helena",
+      "pt": "Bom dia, turma! Hoje temos revisão de História e Geografia do Piauí. Quem acertar a pergunta do quadro ganha R$ 5 de mesada!",
+      "en": "Good morning, class! Today we're reviewing Piauí History & Geography. Answer the chalkboard quiz to earn R$ 5 allowance!",
+      "options": [
+        [
+          "Entrar na Aula (Quiz +R$5)",
+          "Join Class (Quiz +R$5)",
+          "@school"
+        ],
+        [
+          "Vou pro recreio na quadra!",
+          "Heading to the futsal court!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "ze_bola_futsal": {
+      "who": "Zé Bola · Várzea & Futsal",
+      "pt": "Bora bater uma pelada na quadra da escola! Aqui em Teresina o jogo só para quando a bola cai no telhado ou o sol bate 40 graus!",
+      "en": "Let's play futsal on the school court! In Teresina the match only stops if the ball lands on the roof or heat hits 40C!",
+      "options": [
+        [
+          "Jogar Futebol 16-Bit!",
+          "Play 16-Bit Soccer!",
+          "?futebol"
+        ],
+        [
+          "Depois da aula eu volto!",
+          "I'll be back after class!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "pipoqueiro_zeca_fala": {
+      "who": "Seu Zeca Pipoqueiro",
+      "pt": "Pipoca quentinha na manteiga e pipoca doce vermelha! No show da Potycabana e na Praça do CSU não pode faltar saquinho de pipoca!",
+      "en": "Hot buttered popcorn and sweet red kettle corn! A Potycabana concert or CSU night isn't complete without a bag!",
+      "options": [
+        [
+          "Ver o Show das 20h!",
+          "Jump to 20:00 Show!",
+          "@concert"
+        ],
+        [
+          "Valeu, Seu Zeca!",
+          "Thanks, Seu Zeca!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "barbeiro_nonato_fala": {
+      "who": "Mestre Nonato · Barbearia 96",
+      "pt": "Senta na cadeira, campeão! O rádio AM tá ligado no campeonato piauiense. Vai querer corte social, tigelinha 96 ou estilo Ronaldinho?",
+      "en": "Hop in the chair, champ! AM radio's on the Piauí league. Classic trim, 96 bowl cut, or Ronaldinho style today?",
+      "options": [
+        [
+          "Manda um corte estiloso 96!",
+          "Give me the 96 fresh cut!",
+          "barbeiro_pronto"
+        ],
+        [
+          "Só passando pra dar oi!",
+          "Just saying hi!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "barbeiro_pronto": {
+      "who": "Mestre Nonato · Barbearia 96",
+      "pt": "Zzz-zzz! Tesoura afiada e talco no pescoço! Ficou novo em folha pra passear pela Dom Severino e ir ao show de noite!",
+      "en": "Snip-snip! Crisp trim and talcum powder on the collar! Looking sharp for Dom Severino and tonight's concert!",
+      "options": [
+        [
+          "Ficou show, Mestre!",
+          "Looks awesome, Master!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "pescador_raimundo_fala": {
+      "who": "Seu Raimundo · Rio Parnaíba",
+      "pt": "Olha a correnteza calma do Velho Monge... Na minha canoa eu já vi muito pôr do sol dourado e ouvi história antiga do Cabeça de Cuia no Encontro dos Rios!",
+      "en": "Watch the steady current of the Parnaíba... From my canoe I've seen golden sunsets and heard old tales of Cabeça de Cuia at Meeting of the Rivers!",
+      "options": [
+        [
+          "Conta a lenda do Cabeça de Cuia!",
+          "Tell the Cabeça de Cuia legend!",
+          "lenda_cabeca_cuia"
+        ],
+        [
+          "Boa pescaria, Seu Raimundo!",
+          "Good fishing, Seu Raimundo!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "lenda_cabeca_cuia": {
+      "who": "Seu Raimundo · Rio Parnaíba",
+      "pt": "Dizem os antigos que Crispim virou o espírito das águas entre o Poti e o Parnaíba. Mas de dia só tem brisa boa, peixe fresco e cerâmica do Poti Velho!",
+      "en": "Elders say Crispim became the river spirit where the Poti meets the Parnaíba. By day it's all cool breeze, fresh fish, and Poti Velho pottery!",
+      "options": [
+        [
+          "História incrível do Piauí!",
+          "Amazing Piauí folklore!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "skatista_kadu_fala": {
+      "who": "Kadu · Skatista 96",
+      "pt": "Mano, o piso liso da Potycabana e da Praça do CSU é o melhor pico de Teresina pra mandar um ollie ouvindo rock brasileiro no walkman!",
+      "en": "Dude, the smooth tiles at Potycabana and CSU Square are Teresina's best spot to land an ollie with Brazilian rock on a Walkman!",
+      "options": [
+        [
+          "Mandar manobra radical!",
+          "Watch a kickflip!",
+          "skatista_manobra"
+        ],
+        [
+          "Falou, Kadu!",
+          "Later, Kadu!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "skatista_manobra": {
+      "who": "Kadu · Skatista 96",
+      "pt": "TÁ-CLAC! Ollie limpo por cima do banco azul! A galera aplaude enquanto o vento quente sopra do Rio Poti!",
+      "en": "POP-CLACK! Clean ollie right past the blue bench! Bystanders cheer as the warm Rio Poti breeze rolls by!",
+      "options": [
+        [
+          "Mandou muito bem!",
+          "Nailed it!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "carteiro_valdir_fala": {
+      "who": "Carteiro Valdir · Correios 96",
+      "pt": "Camisa amarela dos Correios na Frei Serafim! Entrego cartas, contas e até revista Ação Games que a molecada assina pelo correio!",
+      "en": "Yellow Correios uniform down Frei Serafim! Delivering letters, bills, and even Ação Games magazines kids subscribe to by mail!",
+      "options": [
+        [
+          "Alguma revista de games hoje?",
+          "Any game mags today?",
+          "carteiro_dica"
+        ],
+        [
+          "Bom trabalho, Valdir!",
+          "Keep it up, Valdir!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "carteiro_dica": {
+      "who": "Carteiro Valdir · Correios 96",
+      "pt": "Dica quente: domingo de manhã o Beto monta a banca de fitas piratas bem na frente do Mercado do Parque Piauí, e tem pechincha!",
+      "en": "Hot tip: Sunday morning Beto sets up his pirate cartridge stall right in front of Parque Piauí Market, and he haggles!",
+      "options": [
+        [
+          "Anotado no caderno!",
+          "Noted in my notebook!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "garcom_tonho_fala": {
+      "who": "Garçom Tonho · Pizzaria do Parque",
+      "pt": "Sábado à noite é tradição em Teresina: pizza meia calabresa meia mussarela saindo fumegando do forno a lenha e Cajuína trincando!",
+      "en": "Saturday night tradition in Teresina: half calabresa half mozzarella fresh from the wood oven with ice-cold Cajuína!",
+      "options": [
+        [
+          "Pedir fatia quentinha!",
+          "Grab a hot slice!",
+          "garcom_fatia"
+        ],
+        [
+          "Já vou sentar na mesa!",
+          "I'll grab a table!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "garcom_fatia": {
+      "who": "Garçom Tonho · Pizzaria do Parque",
+      "pt": "Servido! Queijo derretendo, orégano cheiroso e aquela Cajuína gelada que salva do calor de Teresina!",
+      "en": "Served! Melty cheese, fragrant oregano, and ice-cold Cajuína that cures the Teresina heat!",
+      "options": [
+        [
+          "Delícia demais!",
+          "So delicious!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "metro_chicao_fala": {
+      "who": "Maquinista Chicão · Metrô M1",
+      "pt": "Próximo trem do Metrô de Teresina! Ligando Estação Ferroviária no Centro, Piçarra e Grande Dirceu sobre a ponte metálica!",
+      "en": "Next Teresina Metro M1 train! Linking Centro Railway Station, Piçarra, and Grande Dirceu across the steel bridge!",
+      "options": [
+        [
+          "Embarcar no Metrô M1!",
+          "Board Teresina Metro M1!",
+          "@metro"
+        ],
+        [
+          "Só olhando os trilhos",
+          "Just watching the tracks",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "dona_raimunda_fala": {
+      "who": "Dona Raimunda do Leque",
+      "pt": "Ô calor do B-R-Ó BRÓ, meu filho! Só esse leque de palha de carnaúba e um suco de caju pra aguentar o meio-dia no Mafuá e na Troca-Troca!",
+      "en": "Oh this B-R-Ó BRÓ heat, child! Only my carnaúba straw fan and cashew juice get me through midday at Mafuá and Troca-Troca!",
+      "options": [
+        [
+          "O que tem de relíquia hoje?",
+          "Any cool relics today?",
+          "raimunda_reliquia"
+        ],
+        [
+          "Se refresca aí, Dona Raimunda!",
+          "Stay cool, Dona Raimunda!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "raimunda_reliquia": {
+      "who": "Dona Raimunda do Leque",
+      "pt": "Na Troca-Troca o povo troca desde vitrola e álbum de figurinhas da Copa 94 até controle de Super Nintendo conservado!",
+      "en": "At Troca-Troca folks barter everything from record players and 94 World Cup sticker albums to mint Super Nintendo pads!",
+      "options": [
+        [
+          "Vou garimpar o beco!",
+          "I'll browse the alley!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "fotografo_96_fala": {
+      "who": "Beto Fotógrafo · Filme 36 Poses",
+      "pt": "Sorria pro flash da câmera Kodak 36 poses! Tô registrando os bastidores do show de 1996 em Teresina — luzes no palco às 20h em ponto!",
+      "en": "Smile for the 36-shot Kodak camera! Documenting the 1996 Teresina concert backstage — stage spotlights fire up at 20:00 sharp!",
+      "options": [
+        [
+          "Acender Luzes do Show (20:00)!",
+          "Fire Up 20:00 Concert Lights!",
+          "@concert"
+        ],
+        [
+          "Xis! Tira uma foto nossa!",
+          "Cheese! Snap a photo!",
+          "fotografo_clique"
+        ]
+      ]
+    },
+    "fotografo_clique": {
+      "who": "Beto Fotógrafo · Filme 36 Poses",
+      "pt": "CLIQUE-FLASH! Guardado no filme de 1996: uma lembrança inesquecível da música, dos amigos e do verão de Teresina!",
+      "en": "CLICK-FLASH! Captured on 1996 film: an unforgettable memory of music, friends, and summer in Teresina!",
+      "options": [
+        [
+          "Show de bola!",
+          "Awesome!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "caixa_dagua_marco": {
+      "who": "Caixa d'Água · Parque Piauí",
+      "pt": "O maior marco do Parque Piauí! A caixa d'água gigante dá pra ver de quase toda quadra do bairro — ponto de referência clássico de Teresina desde os anos 80!",
+      "en": "Parque Piauí's tallest landmark! You can spot the iconic concrete water tower from nearly every block in the neighborhood!",
+      "options": [
+        [
+          "Admirar o bairro do pé da torre",
+          "Take in the neighborhood view",
+          "caixa_dagua_vista"
+        ],
+        [
+          "Seguir pela praça",
+          "Keep exploring",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "caixa_dagua_vista": {
+      "who": "Caixa d'Água · Parque Piauí",
+      "pt": "Dali dá pra sentir o vento das mangueiras, ouvir a molecada jogando bola nas quadras e ver o caminho pro Mercado e pro Clube dos 100!",
+      "en": "From the base you feel the mango breeze, hear kids playing ball down the blocks, and spot the way to the Market and Clube dos 100!",
+      "options": [
+        [
+          "Bairro raiz demais!",
+          "Pure Teresina roots!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "clube_100_entrada": {
+      "who": "Clube dos 100 · Parque Piauí",
+      "pt": "Bem-vindo ao lendário Clube dos 100 do Parque Piauí! Fim de semana aqui tem piscina azul, quiosque de palha, seresta ao vivo e a família inteira reunida!",
+      "en": "Welcome to Parque Piauí's legendary Clube dos 100! Weekends here bring the turquoise pool, thatched bar, live seresta music, and family gatherings!",
+      "options": [
+        [
+          "Entrar pela portaria",
+          "Head inside the gate",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "clube_100_piscina_fala": {
+      "who": "Piscina & Quiosque · Clube dos 100",
+      "pt": "Água fresquinha pra vencer os 39°C do B-R-Ó BRÓ! No quiosque de palha sai Cajuína trincando, pastel na hora e muita música boa de domingo!",
+      "en": "Cool turquoise water to beat the 39C B-R-Ó BRÓ heat! The thatched kiosk serves ice-cold Cajuína, fresh pastel, and Sunday tunes!",
+      "options": [
+        [
+          "Dar um mergulho refrescante!",
+          "Take a refreshing dip!",
+          "clube_100_mergulho"
+        ],
+        [
+          "Ficar na sombra do guarda-sol",
+          "Relax under the umbrella",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "clube_100_mergulho": {
+      "who": "Piscina & Quiosque · Clube dos 100",
+      "pt": "TCHIBUM! Nada melhor que um mergulho no Clube dos 100 no calor de Teresina — energia 100% recarregada pra explorar o resto da cidade!",
+      "en": "SPLASH! Nothing beats a swim at Clube dos 100 in Teresina's afternoon sun — energy 100% recharged for the rest of the city!",
+      "options": [
+        [
+          "Refrescou demais!",
+          "So refreshing!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "fabrica_brahma_fala": {
+      "who": "Fábrica da Brahma · Teresina 1996",
+      "pt": "A imponente Fábrica da Brahma na Zona Sul de Teresina! Os silos prateados brilham no sol enquanto o aroma de malte toma conta da avenida inteira!",
+      "en": "Teresina's monumental South-Zone Brahma Brewery! Silver fermentation silos gleam in the sun while roasted malt scents the whole avenue!",
+      "options": [
+        [
+          "Ver os caminhões de entrega 96",
+          "Inspect the 1996 delivery bay",
+          "caminhao_brahma_fala"
+        ],
+        [
+          "Seguir pela avenida",
+          "Continue down the avenue",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "caminhao_brahma_fala": {
+      "who": "Caminhão Brahma · 1996",
+      "pt": "Um caminhão Mercedes vermelho e branco lotado de engradados amarelos e vermelhos, pronto pra abastecer os mercadinhos, churrascos e festas de Teresina!",
+      "en": "A classic red-and-white Mercedes beverage truck stacked high with yellow and red bottle crates, heading out to Teresina's markets and weekend BBQs!",
+      "options": [
+        [
+          "Clássico das ruas de 1996!",
+          "1996 street classic!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "mercado_cajuina_fala": {
+      "who": "Banca de Cajuína & Temperos",
+      "pt": "Cajuína piauiense autêntica de garrafa de vidro, colorau fresquinho, pimenta de cheiro e farinha de puba direto do interior! Sabor de verdade do Mercado do Parque Piauí!",
+      "en": "Authentic glass-bottled Piauí Cajuína, bright urucum spice, sweet peppers, and manioc flour straight from the countryside!",
+      "options": [
+        [
+          "Experimentar Cajuína geladinha!",
+          "Sample ice-cold Cajuína!",
+          "mercado_cajuina_gole"
+        ],
+        [
+          "Continuar andando pelos boxes",
+          "Keep strolling the market",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "mercado_cajuina_gole": {
+      "who": "Banca de Cajuína & Temperos",
+      "pt": "Âmbar cristalino e doce na medida certa — patrimônio cultural do Piauí! Os corredores do Mercado estão sempre cheios de vida!",
+      "en": "Crystal-amber and naturally sweet — Piauí's cultural pride! The market aisles are buzzing with neighborhood life!",
+      "options": [
+        [
+          "Melhor bebida do Piauí!",
+          "Best drink in Piauí!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "mercado_panelada_fala": {
+      "who": "Box da Panelada & Baião",
+      "pt": "Panelada fumegando desde 6h da manhã, baião de dois com queijo coalho, coxinha crocante e cafezinho forte! Quem cruza o Mercado do Parque Piauí não resiste!",
+      "en": "Steaming panelada stew since 6 AM, baião de dois with coalho cheese, crispy coxinha, and strong coffee — nobody walks through the Market without stopping!",
+      "options": [
+        [
+          "Comer um prato de Baião de Dois!",
+          "Order a plate of Baião de Dois!",
+          "mercado_panelada_prato"
+        ],
+        [
+          "Só sentindo o cheiro bom!",
+          "Just enjoying the aroma!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "mercado_panelada_prato": {
+      "who": "Box da Panelada & Baião",
+      "pt": "Prato caprichado com cheiro-verde e pimenta de cheiro! Agora sim você tem fôlego pra atravessar Teresina inteira!",
+      "en": "Hearty plate topped with fresh herbs and mild pepper! Now you've got fuel to walk all across Teresina!",
+      "options": [
+        [
+          "Bom demais!",
+          "So good!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "mercado_box16_fala": {
+      "who": "Box Eletrônicos 96 · Box 16-Bit",
+      "pt": "TV de tubo ligada no balcão, som portátil, conserto de controle e cartuchos 16-bit de Super Nintendo e Mega Drive! Quer testar uma fita direto na TV do box?",
+      "en": "CRT TV glowing on the counter, boomboxes, controller repair, and 16-bit SNES & Mega Drive carts! Want to test a cartridge live on the stall TV?",
+      "options": [
+        [
+          "Testar Street Fighter / Luta 16-Bit!",
+          "Test 16-Bit Fighter on CRT!",
+          "?luta"
+        ],
+        [
+          "Ver fita de plataforma!",
+          "Test 16-Bit Platformer!",
+          "?mundo"
+        ]
+      ]
+    },
+    "teo_mortal_kombat": {
+      "who": "Téo · Praça do CSU",
+      "pt": "EI!! Chegou bem na hora!! Consegui o cartucho de MORTAL KOMBAT novinho pro Super Nintendo! Sub-Zero, Scorpion, Liu Kang — bora tirar um contra agora?!",
+      "en": "YO!! Right on time!! I just scored a brand-new MORTAL KOMBAT cartridge for Super Nintendo! Sub-Zero, Scorpion, Liu Kang — wanna play a match right now?!",
+      "options": [
+        [
+          "Jogar Mortal Kombat agora!",
+          "Play Mortal Kombat right now!",
+          "@mk"
+        ],
+        [
+          "Guarda o controle 2 pra mim!",
+          "Save Player 2 controller for me!",
+          "teo_mk_espera"
+        ]
+      ]
+    },
+    "teo_mk_espera": {
+      "who": "Téo · Praça do CSU",
+      "pt": "Beleza! Tô aqui na Praça do CSU com o cartucho na mochila — quando quiser testar um Fatality é só falar comigo! E depois a gente passa no Clube dos 100 aqui do lado!",
+      "en": "Deal! I'm hanging right here at CSU Square with the cartridge in my backpack — talk to me anytime for a Fatality! Then let's hit Clube dos 100 right next door!",
+      "options": [
+        [
+          "Fechou, Téo!",
+          "You got it, Téo!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "feirante_mercado_fala": {
+      "who": "Seu Manel · Mercado do Parque Piauí",
+      "pt": "Chega mais na Ala Central! Manga rosa docinha, caju fresquinho e panelada fumegando! Por aqui você atravessa o Mercado inteiro até a Quadra 33!",
+      "en": "Step into the Central Aisle! Sweet mangoes, fresh cashews, and steaming panelada! Walk straight through the Market all the way to Quadra 33!",
+      "options": [
+        [
+          "Valeu, Seu Manel!",
+          "Thanks, Seu Manel!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "vendedor_cajuina_fala": {
+      "who": "Zé da Cajuína · Galeria dos Boxes",
+      "pt": "Cajuína gelada na garrafa de vidro e o Box 16-Bit bem do lado trocando fita de SNES e Mega Drive! O Mercado do Parque Piauí tem de tudo!",
+      "en": "Ice-cold glass-bottle Cajuína right next to the 16-Bit Box trading SNES and Mega Drive carts! Parque Piauí Market has everything!",
+      "options": [
+        [
+          "Beleza, Zé!",
+          "Awesome, Zé!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "dona_feira_fala": {
+      "who": "Dona Lúcia · Compras do Sábado",
+      "pt": "Vim fazer a feira da semana no Mercado e depois passo perto da Caixa d'Água! Aqui no Parque Piauí todas as ruas se ligam num circuito gostoso de andar.",
+      "en": "Doing the Saturday grocery run at the Market, then walking past the Water Tower! Here in Parque Piauí every street loops right back around.",
+      "options": [
+        [
+          "Boas compras, Dona Lúcia!",
+          "Happy shopping, Dona Lúcia!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "menina_pipa_fala": {
+      "who": "Bia da Pipa · Caixa d'Água",
+      "pt": "O vento aqui na Praça da Caixa d'Água é o melhor de Teresina pra soltar pipa! Ei — ouvi dizer que o Téo tá te esperando na Praça do CSU com Mortal Kombat!",
+      "en": "The breeze by the Water Tower Square is Teresina's best spot to fly a kite! Hey — I heard Téo is waiting for you at CSU Square with Mortal Kombat!",
+      "options": [
+        [
+          "Tô indo pra Praça do CSU!",
+          "Heading to CSU Square!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "menino_bike_fala": {
+      "who": "Gui da Bike · Parque Piauí",
+      "pt": "De bike ou de Corsa 96 agora dá pra dar a volta completa: Praça do CSU, Clube dos 100, Fábrica da Brahma, Promorar e voltar pela Juarez Távora!",
+      "en": "By bike or 96 Corsa you can now ride full-circle: CSU Square, Clube dos 100, Brahma Brewery, Promorar, and loop right back up Juarez Távora!",
+      "options": [
+        [
+          "Que rolê massa!",
+          "What a great loop!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "padre_paroquia_fala": {
+      "who": "Padre Francisco · Perpétuo Socorro",
+      "pt": "Paz e bem! Domingo depois da missa tem quermesse no salão paroquial e toda a vizinhança se encontra na Praça do CSU logo ali ao lado.",
+      "en": "Peace be with you! Sunday after mass we host the parish festival, and the whole neighborhood gathers right next door at CSU Square.",
+      "options": [
+        [
+          "Obrigado, Padre!",
+          "Thank you, Father!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "motorista_706_fala": {
+      "who": "Motorista Jorge · Linha 706",
+      "pt": "Sobe aí, garoto! A Linha 706 liga o Parque Piauí, Praça do CSU, Hospital, Centro, Beira-Rio e o Metrô M1 sem precisar andar no sol de 40 graus!",
+      "en": "Hop aboard, kid! Line 706 connects Parque Piauí, CSU Square, Hospital, Downtown, Riverfront, and Metro M1 out of the 40C sun!",
+      "options": [
+        [
+          "Abrir Mapa de Ônibus & Metrô",
+          "Open Bus & Metro Board",
+          "@bus"
+        ],
+        [
+          "Hoje vou a pé!",
+          "Walking today!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "mecanico_brahma_fala": {
+      "who": "Mestre Chico · Av. da Brahma",
+      "pt": "A oficina aqui perto da Fábrica da Brahma não para! Caminhão vermelho chegando e saindo o dia todo — e se seguir a pista pro leste já cai direto no Promorar!",
+      "en": "Our garage near the Brahma Brewery never sleeps! Red delivery trucks roll in and out all day — keep heading east on this road and you hit Promorar!",
+      "options": [
+        [
+          "Valeu pela dica, Mestre!",
+          "Thanks for the tip!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "policial_pp_fala": {
+      "who": "Cabo Silva · Polícia Comunitária",
+      "pt": "Tranquilidade total no Parque Piauí e na Praça da Integração! Atenção ao atravessar na faixa que os ônibus da 706 e os Corsas passam rápido!",
+      "en": "All calm across Parque Piauí and Integration Square! Watch the crosswalks — Line 706 buses and 96 Corsas cruise briskly!",
+      "options": [
+        [
+          "Pode deixar, Cabo!",
+          "Will do, Officer!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "taxista_96_fala": {
+      "who": "Taxista Evaldo · Aeroporto 96",
+      "pt": "Voo de Recife e São Paulo acabou de pousar em Teresina! Quer pegar um ônibus ou metrô pra atravessar a cidade rapidinho?",
+      "en": "Flights from Recife and São Paulo just landed in Teresina! Need a quick bus or Metro ride across town?",
+      "options": [
+        [
+          "Ver Paradas de Ônibus & Metrô",
+          "View Bus & Metro Stops",
+          "@bus"
+        ],
+        [
+          "Só passeando!",
+          "Just exploring!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "corredor_orla_fala": {
+      "who": "Rafael · Corredor da Orla",
+      "pt": "Nada como correr na brisa da Beira-Rio do Poty de manhã e depois dar um mergulho gelado na piscina do Clube dos 100 à tarde!",
+      "en": "Nothing beats jogging along the Rio Poty breeze in the morning and jumping into Clube dos 100's cool pool in the afternoon!",
+      "options": [
+        [
+          "Haja fôlego!",
+          "What stamina!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "estudante_ufpi_fala": {
+      "who": "Camila · Estudante da UFPI",
+      "pt": "Semana inteira estudando no Campus Ininga da UFPI, mas sábado à tarde eu tô garantida no quiosque da piscina do Clube dos 100 tomando Cajuína!",
+      "en": "Studying all week at UFPI Ininga Campus, so Saturday afternoon you'll definitely find me at Clube dos 100's poolside bar sipping Cajuína!",
+      "options": [
+        [
+          "Merecido demais!",
+          "Well earned!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "bombeiro_pp_fala": {
+      "who": "Sargento Mendes · Bombeiros PI",
+      "pt": "No B-R-Ó BRÓ o calor de Teresina exige muita água e sombra! Nossa equipe fica de prontidão entre o Hospital de Urgência e a Zona Sul.",
+      "en": "During Teresina's B-R-Ó BRÓ season, drink plenty of water and stay cool! Our crew stays on watch between the Emergency Hospital and South Zone.",
+      "options": [
+        [
+          "Valeu, Sargento!",
+          "Thanks, Sergeant!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "artesa_poti_fala": {
+      "who": "Mestra Rosa · Cerâmica Poti Velho",
+      "pt": "Cada pote de barro e jarro pintado nasce da argila das margens do Rio Poty. Tradição que passa de geração em geração em Teresina!",
+      "en": "Every clay jar and painted vase is shaped from Rio Poty riverbank clay — a Teresina craft passed down through generations!",
+      "options": [
+        [
+          "Arte linda demais!",
+          "Beautiful craftsmanship!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "vendedor_rede_fala": {
+      "who": "Seu Pedro das Redes · Mercado Central",
+      "pt": "Rede de algodão trançada à mão pra tirar aquela soneca depois do almoço no quintal! Tem listrada, branca e colorida!",
+      "en": "Hand-woven cotton hammocks for that post-lunch backyard nap! Striped, white, and colorful Piauí weaves!",
+      "options": [
+        [
+          "Clássico do Piauí!",
+          "A Piauí classic!",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "echo_plumber_90": {
+      "who": "Eco 1990 · Encanador / 1990 Echo · Red Plumber",
+      "pt": "Mamma mia! 1990 no Japão: o Super Famicom acendeu a Era de Ouro 16-Bit! Recuperei a Relíquia 1990 — agora você pode usar a Warp Star na aba 89-08 do Caderno para viajar entre eras!",
+      "en": "Mamma mia! 1990 Japan: the Super Famicom sparked the 16-Bit Golden Age! You awakened the 1990 Relic — use Warp Star in Notebook tab 89-08 to fast-travel across eras!",
+      "options": [
+        [
+          "Ver Game Boy 1989 (1ª Pessoa)",
+          "Watch 1989 Game Boy (1st-Person)",
+          "@console0"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "echo_speedster_91": {
+      "who": "Eco 1991 · Ouriço Veloz / 1991 Echo · Blue Speedster",
+      "pt": "Rápido demais pro piscar de olhos! 1991 nos EUA e no Japão: o Mega Drive acelerou os videogames! Com a Relíquia 1991, correr ou pedalar na Av. Juarez ativa o impulso Spin-Dash!",
+      "en": "Way past cool! 1991 across USA & Japan: Genesis/Mega Drive kicked gaming into overdrive! With the 1991 Relic, sprinting or biking down Juarez Ave fires up Spin-Dash momentum!",
+      "options": [
+        [
+          "Ver Mega Drive 1991 (1ª Pessoa)",
+          "Watch 1991 Mega Drive (1st-Person)",
+          "@console1"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "echo_frost_ninja_92": {
+      "who": "Eco 1992 · Ninja de Gelo / 1992 Echo · Frost Ninja",
+      "pt": "1992 · Chicago (EUA) sacudiu os fliperamas com Mortal Kombat! Aqui na Praça do CSU, o Téo acabou de pegar o cartucho. Encare o desafio dele e desperte a Relíquia 1992!",
+      "en": "1992 · Chicago (USA) shook arcades worldwide with Mortal Kombat! Right here on CSU Square, Téo just got the cartridge. Take his challenge and claim the 1992 Relic!",
+      "options": [
+        [
+          "Jogar Mortal Kombat com Téo!",
+          "Play Mortal Kombat with Téo!",
+          "@mk"
+        ],
+        [
+          "Ver Mega Drive 1991 (1ª Pessoa)",
+          "Watch 1991 Mega Drive (1st-Person)",
+          "@console1"
+        ]
+      ]
+    },
+    "echo_hunter_94": {
+      "who": "Eco 1994 · Caçadora Galáctica / 1994 Echo · Galactic Hunter",
+      "pt": "1994 no Japão: Super Metroid provou que silêncio e exploração contam histórias inteiras. Ative o Visor Raio-X na aba 89-08 do Caderno para rastrear cada Relíquia por Teresina!",
+      "en": "1994 Japan: Super Metroid proved atmosphere and exploration can tell an entire epic. Toggle the X-Ray Visor in Notebook tab 89-08 to track every Relic across Teresina!",
+      "options": [
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ],
+        [
+          "Ver Mega Drive 1991 (1ª Pessoa)",
+          "Watch 1991 Mega Drive (1st-Person)",
+          "@console1"
+        ]
+      ]
+    },
+    "echo_chrono_95": {
+      "who": "Eco 1995 · Viajante do Tempo / 1995 Echo · Time Swordsman",
+      "pt": "1995 no Japão: o time dos sonhos criou Chrono Trigger! No meio deste Mercado vivo de Teresina, eu abro o Portal Epoch: use a aba 89-08 para saltar entre Manhã, Tarde, Pôr do Sol e Noite!",
+      "en": "1995 Japan: the dream team forged Chrono Trigger! Right here in Teresina's bustling Market Hall, I unlock the Epoch Gate: use tab 89-08 to jump Morning, Noon, Sunset & Night!",
+      "options": [
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ],
+        [
+          "Ver Game Boy 1989 (1ª Pessoa)",
+          "Watch 1989 Game Boy (1st-Person)",
+          "@console0"
+        ]
+      ]
+    },
+    "echo_mercenary_97": {
+      "who": "Eco 1997 · Guerreiro da Espada / 1997 Echo · Broadsword Merc",
+      "pt": "1997 · Os CDs do PlayStation trouxeram Final Fantasy VII do Japão para o mundo! Sua Barra LIMIT BREAK agora carrega enquanto você explora — em 100%, aperte X na rua!",
+      "en": "1997 · PlayStation CDs carried Final Fantasy VII from Japan to the world! Your LIMIT BREAK gauge now charges as you explore — at 100%, press X outdoors!",
+      "options": [
+        [
+          "Ver PlayStation 1 (1ª Pessoa)",
+          "Watch PlayStation 1 (1st-Person)",
+          "@console2"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "echo_spy_98": {
+      "who": "Eco 1998 · Espião da Caixa / 1998 Echo · Stealth Box Spy",
+      "pt": "Esperei você, Curador. 1998 no Japão uniu Metal Gear Solid e Ocarina of Time! Na aba 89-08, aperte X para dicas pelo Codec ou use a Ocarina para chamar o Sol ou a Chuva de Teresina!",
+      "en": "Kept you waiting, Curator. 1998 Japan united Metal Gear Solid and Ocarina of Time! In tab 89-08, press X for Codec hints or play the Ocarina to command Teresina's Sun and Rain!",
+      "options": [
+        [
+          "Ver PlayStation 1 (1ª Pessoa)",
+          "Watch PlayStation 1 (1st-Person)",
+          "@console2"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "echo_portal_07": {
+      "who": "Eco 2007 · Piloto de Portais / 2007 Echo · Portal Explorer",
+      "pt": "O bolo não é mentira em Teresina! 2007 juntou Portal (EUA) e Mario Galaxy (Japão). Ative o Portal 2007 na aba 89-08 para marcar um Portal Azul na rua e voltar de qualquer ponto da cidade!",
+      "en": "The cake is real in Teresina! 2007 united Portal (USA) and Mario Galaxy (Japan). Activate the 2007 Portal in tab 89-08 to drop a Blue Portal outdoors and warp back from anywhere!",
+      "options": [
+        [
+          "Ver Console 2001-2008 (1ª Pessoa)",
+          "Watch 2001-2008 Console (1st-Person)",
+          "@console3"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "chronicle_museu_08": {
+      "who": "Santuário 1989–2008 · Museu do Piauí / 1989–2008 Shrine · Piauí Museum",
+      "pt": "2008 · O clímax da Crônica dos 20 Anos! Do Game Boy (1989) ao PlayStation, dos EUA ao Japão e de volta ao Parque Piauí. Pronto para celebrar o Grande Final da História dos Videogames?",
+      "en": "2008 · Climax of the 20-Year Chronicle! From Game Boy (1989) to PlayStation, from USA to Japan and back to Parque Piauí. Ready to witness the Grand Finale of Video Game History?",
+      "options": [
+        [
+          "Celebrar Grande Final 1989–2008!",
+          "Celebrate 1989–2008 Grand Finale!",
+          "@finale"
+        ],
+        [
+          "Ver Consoles 1ª Pessoa",
+          "Watch 1st-Person Consoles",
+          "@console3"
+        ]
+      ]
+    },
+    "chronicle_gb_89": {
+      "who": "Vitrine 1989 · Game Boy & Tetris / 1989 Showcase · Game Boy & Tetris",
+      "pt": "1989 · Japão lança o Game Boy com Tetris — a fagulha inicial da nossa Crônica de 20 Anos! Complete 4 Relíquias de qualquer Ato para ganhar o bônus TETRIS (+R$15 e +250 XP)!",
+      "en": "1989 · Japan launches the Game Boy with Tetris — the opening spark of our 20-Year Chronicle! Complete all 4 Relics of any Act to score a TETRIS Line-Clear (+R$15 & +250 XP)!",
+      "options": [
+        [
+          "Ver Game Boy 1989 (1ª Pessoa)",
+          "Watch 1989 Game Boy (1st-Person)",
+          "@console0"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "intl_narita_board": {
+      "who": "Aeroporto de Tóquio · Narita / Tokyo Narita Airport",
+      "pt": "Bem-vindo ao Japão! Pela porta sul você sai direto em Akihabara (Tóquio). Pela esquerda volta ao Aeroporto de Teresina (Brasil), e pela direita cruza o Pacífico para os EUA!",
+      "en": "Welcome to Japan! Head south straight into Akihabara (Tokyo). Left gate flies back to Teresina Airport (Brazil), and right gate crosses the Pacific to the USA!",
+      "options": [
+        [
+          "Ver Game Boy 1989 (1ª Pessoa)",
+          "Watch 1989 Game Boy (1st-Person)",
+          "@console0"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "intl_usa_board": {
+      "who": "Aeroporto Internacional EUA / USA International Terminal",
+      "pt": "Bem-vindo aos Estados Unidos! Saia ao sul para a Chicago Arcade Blvd (1992). Pela esquerda volte a Teresina (Brasil), e pela direita voe direto para Tóquio (Japão)!",
+      "en": "Welcome to the United States! Head south to Chicago Arcade Blvd (1992). Left gate flies back to Teresina (Brazil), and right gate flies straight to Tokyo (Japan)!",
+      "options": [
+        [
+          "Ver Console 2001-2008 (1ª Pessoa)",
+          "Watch 2001-2008 Console (1st-Person)",
+          "@console3"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "jp_akihabara_sonic": {
+      "who": "Eco 1991 · Akihabara (Tóquio) / 1991 Echo · Akihabara",
+      "pt": "Você cruzou o planeta até Akihabara! Em 1991 o Mega Drive e o Super Famicom acenderam a maior rivalidade da história — dos neon de Tóquio até as locadoras de Teresina!",
+      "en": "You flew all the way to Akihabara! In 1991 Mega Drive and Super Famicom sparked gaming's greatest rivalry — from Tokyo neon straight to Teresina's rental shops!",
+      "options": [
+        [
+          "Ver Mega Drive 1991 (1ª Pessoa)",
+          "Watch 1991 Mega Drive (1st-Person)",
+          "@console1"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "jp_potato_89": {
+      "who": "Super Potato · Akihabara 1989 / Super Potato · Akihabara 1989",
+      "pt": "1989 · Nas vitrines de Akihabara, o primeiro Game Boy com Tetris brilha intacto! Relíquia 1989 do Japão recuperada — complete 4 Relíquias de qualquer Ato para o bônus TETRIS!",
+      "en": "1989 · Inside Akihabara's glass cases, the original Game Boy with Tetris shines! Japan's 1989 Relic recovered — clear any 4-Relic Act for a TETRIS bonus!",
+      "options": [
+        [
+          "Ver Game Boy 1989 (1ª Pessoa)",
+          "Watch 1989 Game Boy (1st-Person)",
+          "@console0"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "jp_taito_94": {
+      "who": "Eco 1994 · Taito Akihabara / 1994 Echo · Taito Akihabara",
+      "pt": "1994 · Nos fliperamas de Akihabara, a arte 16-bit chegou ao auge com Super Metroid e Street Fighter! Use o Visor Raio-X na aba 89-08 para rastrear Relíquias entre Brasil, Japão e EUA!",
+      "en": "1994 · In Akihabara's arcades, 16-bit mastery peaked with Super Metroid and Street Fighter! Toggle X-Ray Visor in tab 89-08 to track Relics across Brazil, Japan & USA!",
+      "options": [
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ],
+        [
+          "Ver Mega Drive 1991 (1ª Pessoa)",
+          "Watch 1991 Mega Drive (1st-Person)",
+          "@console1"
+        ]
+      ]
+    },
+    "jp_kyoto_mario": {
+      "who": "Eco 1990 · Santuário de Kyoto / 1990 Echo · Kyoto Shrine",
+      "pt": "Aqui em Kyoto, onde cartas Hanafuda viraram videogames em 1990, nasceu a magia do Super Mario World! A Warp Star agora liga Kyoto, Akihabara, Chicago, Los Angeles e Teresina!",
+      "en": "Right here in Kyoto, where Hanafuda cards evolved into video games in 1990, Super Mario World was born! Warp Star now links Kyoto, Akihabara, Chicago, LA & Teresina!",
+      "options": [
+        [
+          "Ver Game Boy 1989 (1ª Pessoa)",
+          "Watch 1989 Game Boy (1st-Person)",
+          "@console0"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "jp_kyoto_chrono": {
+      "who": "Eco 1995 · Estúdio Kyoto / 1995 Echo · Kyoto Studio",
+      "pt": "1995 · Sobre mesas de papel milimetrado no Japão, Chrono Trigger entrelaçou passado e futuro. O Portal Epoch está em suas mãos — conecte as memórias de Kyoto às de Teresina!",
+      "en": "1995 · Across Japanese pixel graph paper, Chrono Trigger wove past and future together. The Epoch Time-Gate is yours — bridge Kyoto's memories with Teresina!",
+      "options": [
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ],
+        [
+          "Ver PlayStation 1 (1ª Pessoa)",
+          "Watch PlayStation 1 (1st-Person)",
+          "@console2"
+        ]
+      ]
+    },
+    "jp_shibuya_ff7": {
+      "who": "Eco 1997 · Shibuya Crossing / 1997 Echo · Shibuya Crossing",
+      "pt": "1997 · Os telões de Shibuya anunciam o lançamento de Final Fantasy VII no PlayStation! Sua Barra LIMIT BREAK agora vibra em 3 países — em 100%, aperte X na rua!",
+      "en": "1997 · Shibuya's jumbotrons light up for Final Fantasy VII on PlayStation! Your LIMIT BREAK gauge now powers up across 3 countries — at 100%, press X outdoors!",
+      "options": [
+        [
+          "Ver PlayStation 1 (1ª Pessoa)",
+          "Watch PlayStation 1 (1st-Person)",
+          "@console2"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "jp_shibuya_spy": {
+      "who": "Eco 1998 · Tower CD Shibuya / 1998 Echo · Tower CD Shibuya",
+      "pt": "1998 · O ano lendário do Japão: Metal Gear Solid nos CDs de Shibuya e Ocarina of Time! Meu Codec e a Ocarina do Clima funcionam no Japão, nos EUA e no calor de Teresina!",
+      "en": "1998 · Japan's legendary year: Metal Gear Solid on Shibuya CD shelves and Ocarina of Time! My Codec and Weather Ocarina work in Japan, USA & Teresina's heat!",
+      "options": [
+        [
+          "Ver PlayStation 1 (1ª Pessoa)",
+          "Watch PlayStation 1 (1st-Person)",
+          "@console2"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "us_chicago_ninja": {
+      "who": "Eco 1992 · Chicago Arcade Blvd / 1992 Echo · Chicago Arcade Blvd",
+      "pt": "Chicago, 1992! Foi nesta avenida de tijolos vermelhos sob o trem elevado que Mortal Kombat nasceu — e viajou até as mãos do seu amigo Téo na Praça do CSU em Teresina!",
+      "en": "Chicago, 1992! Right on this red-brick avenue under the L-train, Mortal Kombat was born — and traveled all the way to your friend Téo at CSU Square in Teresina!",
+      "options": [
+        [
+          "Jogar Mortal Kombat (Chicago/CSU)!",
+          "Play Mortal Kombat (Chicago/CSU)!",
+          "@mk"
+        ],
+        [
+          "Ver Mega Drive 1991 (1ª Pessoa)",
+          "Watch 1991 Mega Drive (1st-Person)",
+          "@console1"
+        ]
+      ]
+    },
+    "us_midway_doom": {
+      "who": "Laboratório Midway & id · EUA 1993 / Midway & id Lab · USA 1993",
+      "pt": "1992–1993 nos EUA: captura de movimento em Chicago para Mortal Kombat e a revolução 3D de DOOM no Texas! Relíquia 1993 ativa: o Radar Secreto agora pulsa em seu minimapa!",
+      "en": "1992–1993 USA: motion capture in Chicago for Mortal Kombat and DOOM's 3D revolution in Texas! 1993 Relic active: Secret Radar now pulses on your minimap!",
+      "options": [
+        [
+          "Jogar Mortal Kombat 1992!",
+          "Play 1992 Mortal Kombat!",
+          "@mk"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "us_la_e3_booth": {
+      "who": "E3 Show Floor · Los Angeles (2001–2002) / E3 Show Floor · LA (2001–2002)",
+      "pt": "Los Angeles E3! Onde estúdios do Japão e dos EUA se encontram sob o mesmo teto: GTA III, Halo, Metroid Prime e Kingdom Hearts! Teste todos os consoles em 1ª pessoa aqui!",
+      "en": "Los Angeles E3! Where Japanese and American studios collide under one roof: GTA III, Halo, Metroid Prime & Kingdom Hearts! Try every first-person console right here!",
+      "options": [
+        [
+          "Ver Console 2001-2008 (1ª Pessoa)",
+          "Watch 2001-2008 Console (1st-Person)",
+          "@console3"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "us_cali_pier_99": {
+      "who": "Píer de Santa Monica · Califórnia 1999 / Santa Monica Pier · 1999",
+      "pt": "1999 na Califórnia! Brisa do Pacífico, manobras de Tony Hawk Pro Skater (aperte X na rua!) e máquinas Gachapon trazidas de Yokosuka no Japão!",
+      "en": "1999 California! Pacific ocean breeze, Tony Hawk Pro Skater trick combos (press X outdoors!) and Gachapon machines shipped straight from Yokosuka, Japan!",
+      "options": [
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ],
+        [
+          "Ver PlayStation 1 (1ª Pessoa)",
+          "Watch PlayStation 1 (1st-Person)",
+          "@console2"
+        ]
+      ]
+    },
+    "us_seattle_studio_06": {
+      "who": "Estúdio Seattle & Vale do Silício (2000–2006) / Seattle & Silicon Valley (2000–2006)",
+      "pt": "De The Sims (2000) e KOTOR (2003) a Oblivion (2006) — aqui nos EUA os mundos virtuais ficaram infinitos! Agora leve todas as memórias do Japão e dos EUA de volta ao Museu do Piauí!",
+      "en": "From The Sims (2000) and KOTOR (2003) to Oblivion (2006) — here in the USA virtual worlds became boundless! Now carry Japan & USA's memories home to Piauí Museum!",
+      "options": [
+        [
+          "Ver Console 2001-2008 (1ª Pessoa)",
+          "Watch 2001-2008 Console (1st-Person)",
+          "@console3"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
+    },
+    "us_terminal_portal": {
+      "who": "Eco 2007 · Terminal EUA / 2007 Echo · USA Terminal",
+      "pt": "2007 · Portal (EUA) + Super Mario Galaxy (Japão)! Com seu Portal Azul/Laranja você dobra o espaço entre Chicago, Tóquio e Parque Piauí! Pronto para o Grande Final em Teresina?",
+      "en": "2007 · Portal (USA) + Super Mario Galaxy (Japan)! With your Blue/Orange Portal you bend space between Chicago, Tokyo & Parque Piauí! Ready for the Grand Finale in Teresina?",
+      "options": [
+        [
+          "Ver Console 2001-2008 (1ª Pessoa)",
+          "Watch 2001-2008 Console (1st-Person)",
+          "@console3"
+        ],
+        [
+          "Abrir Crônica 1989–2008",
+          "Open 1989–2008 Chronicle",
+          "@chronicle"
+        ]
+      ]
     }
   },
   "milestones": {
@@ -1166,7 +3755,24 @@
       "fzero",
       "futebol",
       "bomba",
-      "voo"
+      "voo",
+      "kart",
+      "faroeste",
+      "relogio",
+      "megaman",
+      "rock",
+      "mundo",
+      "selva",
+      "luta",
+      "tapete",
+      "espada",
+      "castelo",
+      "estrela",
+      "espaco",
+      "nave",
+      "ourico",
+      "torneio",
+      "rua_luta"
     ]
   }
 }

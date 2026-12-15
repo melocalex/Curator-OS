@@ -67,7 +67,7 @@
       "to": "q30",
       "arrival": [
         2,
-        18,
+        11,
         2
       ]
     },
@@ -94,9 +94,37 @@
       ],
       "to": "av_juarez",
       "arrival": [
-        37,
+        2,
         20,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        17,
+        1,
+        4
+      ],
+      "to": "av_alcides",
+      "arrival": [
+        37,
+        11,
         3
+      ]
+    },
+    {
+      "area": [
+        16,
+        9,
+        2,
+        1
+      ],
+      "to": "mercado_boxes",
+      "arrival": [
+        19,
+        18,
+        1
       ]
     }
   ],
@@ -225,16 +253,6 @@
       "prop_id": "streetlamp",
       "x": 31,
       "y": 12
-    },
-    {
-      "prop_id": "streetlamp",
-      "x": 3,
-      "y": 17
-    },
-    {
-      "prop_id": "streetlamp",
-      "x": 36,
-      "y": 17
     }
   ],
   "spots": [

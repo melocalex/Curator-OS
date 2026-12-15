@@ -1,0 +1,54 @@
+{
+  "key": "la_e3_hall",
+  "pt": "E3 Show Floor · Los Angeles (US)",
+  "en": "E3 Show Floor · Los Angeles (US)",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_e3_floor",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "la_e3_plaza",
+      "arrival": [
+        14,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 9,
+      "y": 7,
+      "w": 2,
+      "h": 1,
+      "label": "Palco E3 · 1989–2008 / E3 1989–2008 Stage",
+      "nodes": [
+        "us_la_e3_booth"
+      ]
+    }
+  ]
+}

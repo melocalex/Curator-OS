@@ -45,73 +45,45 @@
         0,
         24
       ]
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "w": 1,
+      "h": 1,
+      "label": "Vitrine 1989 · Game Boy / 1989 Game Boy Case",
+      "nodes": [
+        "chronicle_gb_89"
+      ]
     }
   ],
   "objects": [
     {
-      "prop_id": "caixa_video",
-      "x": 6,
-      "y": 7
+      "prop_id": "locadora_balcao_96",
+      "x": 7,
+      "y": 8
     },
     {
-      "prop_id": "ilha",
-      "x": 2,
-      "y": 10,
+      "prop_id": "locadora_gondola_96",
+      "x": 3,
+      "y": 11,
       "interaction": {
-        "label": "Fitas / Games",
-        "nodes": [
-          "escolher"
-        ]
-      }
-    },
-    {
-      "prop_id": "ilha",
-      "x": 14,
-      "y": 10,
-      "interaction": {
-        "label": "Fitas / Games",
-        "nodes": [
-          "balcao"
-        ]
-      }
-    },
-    {
-      "prop_id": "tapes",
-      "x": 2,
-      "y": 6,
-      "interaction": {
-        "label": "Fitas / Games",
-        "nodes": [
-          "dupla"
-        ]
-      }
-    },
-    {
-      "prop_id": "tapes",
-      "x": 15,
-      "y": 6,
-      "interaction": {
-        "label": "Fitas / Games",
-        "nodes": [
-          "explosao"
-        ]
-      }
-    },
-    {
-      "prop_id": "fitas",
-      "x": 15,
-      "y": 12,
-      "interaction": {
-        "label": "Aluguel / Rental",
+        "label": "Corredor SNES · Lançamentos / SNES New Releases",
         "nodes": [
           "rent_desk"
         ]
       }
     },
     {
-      "prop_id": "palm",
-      "x": 1,
-      "y": 12
+      "prop_id": "locadora_gondola_96",
+      "x": 14,
+      "y": 11,
+      "interaction": {
+        "label": "Corredor Mega Drive & Clássicos / Classics Aisle",
+        "nodes": [
+          "rent_desk"
+        ]
+      }
     }
   ],
   "ground": [
@@ -124,9 +96,9 @@
     ]
   ],
   "bounds": [
-    1,
-    5,
-    18,
+    2,
+    6,
+    16,
     8
   ]
 }

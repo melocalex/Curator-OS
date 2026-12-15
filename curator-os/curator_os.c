@@ -4968,6 +4968,9 @@ int curator_qa_world_external(int i) {
     cw_finish_reel(1);
     return !cw.card && !memcmp(&before,&cw.pos,sizeof(before));
 }
+int curator_qa_world_offers(void) {
+    return cw.social.count+(cw.social.count && cw.social.queue[0].ready ? 256 : 0);
+}
 int curator_qa_world_bag(void) { return cw.bag.credits | (cw_bag_count()<<8) | (cw.reserved_game<<16); }
 int curator_qa_world_reads(void) { return cw.frame_reads; }
 int curator_qa_world_save(void) { return cw_save(); }
@@ -4981,7 +4984,10 @@ int curator_qa_world_friend(int i) {
     if (!cw.pack || i<0 || i>=CW_SPOTS) return -1;
     CwSpot *s=&cw_map()->spots[i];
     if (!s->identity || !cw_spot_active_now(s)) return -1;
-    return cw_greeting(s,s->node[cw.pos.stage]);
+    int fresh=cw_new_visit(s);
+    int node=(int)cw_greeting(s,c3_rd16(s->node[cw.pos.stage]));
+    if (fresh) cw_visit(s);
+    return node;
 }
 int curator_qa_world_ride(void) { return (cw.riding << 8) | cw.step_max; }
 int curator_qa_world_restore(void) {
@@ -4991,11 +4997,12 @@ int curator_qa_world_restore(void) {
     return !memcmp(&pos,&cw.pos,sizeof(pos)) && cw_read_room(cw.pos.room);
 }
 int curator_qa_world_progress(void) {
-    return (int)(cw.flags << 16) | (cw.reel << 9) | (!!cw.card << 8) | cw.pos.node;
+    return (int)(cw.flags << 16) | (cw.reel << 9) | (!!cw.card << 8) | (cw.active_node & 255);
 }
 void curator_qa_world_restart(void) {
     cw.flags = 0;
-    cw.pos.node = cw.pos.stage = cw.pos.choice = cw.card = cw.reel = 0;
+    cw.day = 0;
+    cw.active_node = cw.pos.node = cw.pos.stage = cw.pos.choice = cw.card = cw.reel = 0;
 }
 int curator_qa_world_grid(uint8_t *grid) {
     if (!cw.pack) return -1;
@@ -5008,7 +5015,7 @@ int curator_qa_world_scene(int room, int hour, int x, int y) {
     if (!cw.pack || !cw_floor_static(room,x,y)) return 0;
     cw.pos = (CwPosition){room,x,y,1,0,0,0,0};
     cw.minute = hour * 60;
-    cw.rental = cw.reserved_game = cw.riding = cw.crossing = cw.moving = cw.book = cw.card = cw.reel = 0;
+    cw.active_node = cw.rental = cw.reserved_game = cw.riding = cw.crossing = cw.moving = cw.book = cw.card = cw.reel = 0;
     return cw_read_room(room);
 }
 int curator_qa_world_tick(int ticks) {

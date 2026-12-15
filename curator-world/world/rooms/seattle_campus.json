@@ -1,0 +1,95 @@
+{
+  "key": "seattle_campus",
+  "pt": "Seattle & Silicon Valley Campus (US)",
+  "en": "Seattle & Silicon Valley Campus (US)",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_us_seattle",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        9,
+        2,
+        1
+      ],
+      "to": "seattle_studio",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        0,
+        10,
+        1,
+        12
+      ],
+      "to": "california_pier",
+      "arrival": [
+        28,
+        15,
+        3
+      ]
+    },
+    {
+      "area": [
+        29,
+        10,
+        1,
+        12
+      ],
+      "to": "chicago_ave",
+      "arrival": [
+        1,
+        15,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 448,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 530,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [],
+  "spots": [
+    {
+      "x": 19,
+      "y": 10,
+      "w": 2,
+      "h": 1,
+      "label": "Campus 2000–2006 / Dev Campus Plaza",
+      "nodes": [
+        "us_seattle_studio_06"
+      ]
+    }
+  ]
+}

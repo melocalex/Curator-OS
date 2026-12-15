@@ -37,7 +37,7 @@
     },
     {
       "area": [
-        39,
+        0,
         19,
         1,
         4
@@ -48,6 +48,20 @@
         18,
         3
       ]
+    },
+    {
+      "area": [
+        36,
+        10,
+        3,
+        1
+      ],
+      "to": "av_celso",
+      "arrival": [
+        8,
+        21,
+        1
+      ]
     }
   ],
   "lanes": [
@@ -55,13 +69,13 @@
       "y": 522,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 31
     },
     {
       "y": 594,
       "direction": "right",
       "speed": 5,
-      "cars": 15
+      "cars": 31
     }
   ],
   "spots": [
@@ -167,6 +181,15 @@
         14,
         20
       ]
+    },
+    {
+      "x": 20,
+      "y": 10,
+      "actor": "echo_speedster",
+      "label": "Eco 1991 · Ouriço Veloz / 1991 Echo · Speedster",
+      "nodes": [
+        "echo_speedster_91"
+      ]
     }
   ],
   "objects": [
@@ -238,11 +261,6 @@
     {
       "prop_id": "streetlamp",
       "x": 26,
-      "y": 13
-    },
-    {
-      "prop_id": "streetlamp",
-      "x": 36,
       "y": 13
     },
     {
@@ -334,11 +352,6 @@
       "prop_id": "shrubs",
       "x": 8,
       "y": 10
-    },
-    {
-      "prop_id": "flower_wall",
-      "x": 36,
-      "y": 9
     },
     {
       "prop_id": "rack",

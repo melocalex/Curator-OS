@@ -7,9 +7,9 @@
   "indoor": 1,
   "wind": 0,
   "bounds": [
-    1,
-    5,
-    18,
+    2,
+    6,
+    16,
     8
   ],
   "ground": [
@@ -40,35 +40,30 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "bebidas",
-      "x": 1,
-      "y": 6
+      "prop_id": "padaria_vitrine_96",
+      "x": 7,
+      "y": 8
     },
     {
-      "prop_id": "vitrine",
-      "x": 5,
-      "y": 7
-    },
-    {
-      "prop_id": "cafezinho",
-      "x": 15,
-      "y": 6
-    },
-    {
-      "prop_id": "mesa",
+      "prop_id": "pizzaria_mesa_96",
       "x": 2,
       "y": 11,
       "interaction": {
-        "label": "Dica de jogo / Game tip",
+        "label": "Mesa do Gol · Futebol 96 / Soccer Table",
         "nodes": [
           "gol"
         ]
       }
     },
     {
-      "prop_id": "quadro",
+      "prop_id": "pizzaria_mesa_96",
       "x": 14,
       "y": 11
+    },
+    {
+      "prop_id": "quadro",
+      "x": 15,
+      "y": 7
     }
   ],
   "spots": [

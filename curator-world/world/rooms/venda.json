@@ -56,9 +56,15 @@
       "y": 7
     },
     {
-      "prop_id": "crate",
+      "prop_id": "bebidas",
       "x": 1,
-      "y": 7
+      "y": 7,
+      "interaction": {
+        "label": "Guaraná & Fichas / Arcade",
+        "nodes": [
+          "venda_fliper"
+        ]
+      }
     },
     {
       "prop_id": "graos",
@@ -79,6 +85,11 @@
     {
       "prop_id": "crate",
       "x": 14,
+      "y": 11
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
       "y": 11
     }
   ],

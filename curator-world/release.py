@@ -29,17 +29,19 @@ def chunks(blob):
     magic,length,crc=struct.unpack_from("<4sII",blob)
     end=12+length
     check(magic==b"CW05" and zlib.crc32(blob[12:end])==crc,"Invalid pack")
-    start=12+80*(512+64*80)+12*80*80*2+4*184*84*2
-    count=blob[start+24*build.MAP_STRUCT_SIZE+192*28+48+4]
-    check(0<count<=24,"Invalid rooms")
+    start=12+build.CW_CARS*(128+build.CW_CAR_H*build.CW_CAR_W)
+    count=blob[start+build.CW_ROOMS*build.ROOM_META_SIZE+build.CW_NODES*build.NODE_STRUCT_SIZE+build.CW_GAMES*2+4]
+    check(0<count<=build.CW_ROOMS,"Invalid rooms")
     result={"header":blob[:end]}
     for i in range(count):
-        bg,bcrc,ov,n,ocrc=struct.unpack_from("<5I",blob,start+i*build.MAP_STRUCT_SIZE+12)
-        check(bg==end and bg<ov<=ov+n<=len(blob) and zlib.crc32(blob[bg:ov])==bcrc
+        moff,mcrc=struct.unpack_from("<II",blob,start+i*build.ROOM_META_SIZE+8)
+        check(moff==end and zlib.crc32(blob[moff:moff+build.MAP_STRUCT_SIZE])==mcrc,f"Invalid map {i}")
+        bg,bcrc,ov,n,ocrc=struct.unpack_from("<5I",blob,moff+12)
+        check(bg==moff+build.MAP_STRUCT_SIZE and bg<ov<=ov+n<=len(blob) and zlib.crc32(blob[bg:ov])==bcrc
               and zlib.crc32(blob[ov:ov+n])==ocrc,f"Invalid room {i}")
-        result[str(i)]=blob[bg:ov+n]
+        result[str(i)]=blob[moff:ov+n]
         end=ov+n
-    check(len(blob)-end==960000,"Incomplete reel")
+    check(len(blob)-end>=960000,"Incomplete reel")
     result["reel"]=blob[end:]
     return result
 

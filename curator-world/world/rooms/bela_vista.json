@@ -1,0 +1,325 @@
+{
+  "key": "bela_vista",
+  "pt": "Bela Vista · Praça das Crianças",
+  "en": "Bela Vista · Children's Square",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    7,
+    40,
+    20
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      4
+    ],
+    [
+      "cross",
+      7,
+      10,
+      2,
+      4
+    ],
+    [
+      "cross",
+      31,
+      10,
+      2,
+      4
+    ],
+    [
+      "plaza",
+      4,
+      14,
+      32,
+      10
+    ],
+    [
+      "garden",
+      7,
+      15,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      15,
+      6,
+      2
+    ],
+    [
+      "garden",
+      7,
+      21,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      21,
+      6,
+      2
+    ],
+    [
+      "road",
+      0,
+      24,
+      40,
+      3
+    ],
+    [
+      "cross",
+      7,
+      24,
+      2,
+      3
+    ],
+    [
+      "cross",
+      31,
+      24,
+      2,
+      3
+    ],
+    [
+      "road",
+      19,
+      7,
+      4,
+      4
+    ],
+    [
+      "cross",
+      19,
+      9,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        7,
+        6,
+        1
+      ],
+      "to": "rua_rondon",
+      "arrival": [
+        20,
+        21,
+        1
+      ]
+    },
+    {
+      "area": [
+        39,
+        10,
+        1,
+        8
+      ],
+      "to": "rua_tio",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        10,
+        1,
+        8
+      ],
+      "to": "caixa_dagua",
+      "arrival": [
+        37,
+        23,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 396,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 846,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "varanda",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "lanches",
+      "x": 7,
+      "y": 6,
+      "link": [
+        "lanchonete_bv",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 24,
+      "y": 6
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 30,
+      "y": 6
+    },
+    {
+      "prop_id": "rosa",
+      "x": 35,
+      "y": 6
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 0,
+      "y": 29
+    },
+    {
+      "prop_id": "rosa",
+      "x": 6,
+      "y": 29
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 11,
+      "y": 29
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 17,
+      "y": 29
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 23,
+      "y": 29
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 29,
+      "y": 29
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 8,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 27,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 8,
+      "y": 22
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 27,
+      "y": 22
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 22,
+      "y": 18
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 19,
+      "y": 19,
+      "interaction": {
+        "label": "Bola da Praça / Square Ball",
+        "nodes": [
+          "bela_vista_bola"
+        ]
+      }
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 23
+    }
+  ],
+  "spots": [
+    {
+      "x": 14,
+      "y": 18,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Praça das Crianças · Bela Vista / Children's Sq",
+      "nodes": [
+        "bela_vista_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

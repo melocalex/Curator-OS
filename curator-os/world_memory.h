@@ -6,6 +6,9 @@ typedef struct {
     uint32_t version, day;
     CwFriend memory[33];
     CwBag bag;
+    CwSocial social;
+    CwProgress prog;
+    CwHistory hist;
     uint32_t checksum;
 } CwSave;
 
@@ -31,11 +34,37 @@ static int cw_read_save(const char *name, CwSave *s, uint32_t *stamp) {
     int end = fgetc(f)==EOF && !ferror(f);
     fclose(f);
     *stamp=cw_stamp(s,len);
-    if (!end || (len!=24 && len!=sizeof(*s))) return 0;
+    const size_t v3=offsetof(CwSave,hist)+4;
+    const size_t v2=offsetof(CwSave,prog)+4;
+    const size_t v1=offsetof(CwSave,social)+4;
+    if (!end || (len!=24 && len!=v1 && len!=v2 && len!=v3 && len!=sizeof(*s))) return 0;
     if (s->edition!=cw.edition || s->crc!=c3_crc32((uint8_t*)s,12) ||
         s->clock_crc!=c3_crc32((uint8_t*)&s->clock,4) || (s->clock&65535)>=1440 ||
         (s->clock>>17) >= (1u<<cw.pack->flag_count)) return 0;
-    return len==24 || (s->version==1 && s->checksum==c3_crc32((uint8_t*)s,sizeof(*s)-4));
+    if (len==24) return 1;
+    if (len==v1) {
+        uint32_t crc;
+        memcpy(&crc,(uint8_t*)s+len-4,4);
+        memset(&s->social,0,sizeof(s->social));
+        memset(&s->prog,0,sizeof(s->prog));
+        memset(&s->hist,0,sizeof(s->hist));
+        return s->version==1 && crc==c3_crc32((uint8_t*)s,len-4);
+    }
+    if (len==v2) {
+        uint32_t crc;
+        memcpy(&crc,(uint8_t*)s+len-4,4);
+        memset(&s->prog,0,sizeof(s->prog));
+        memset(&s->hist,0,sizeof(s->hist));
+        return s->version==2 && s->social.count<=CW_OFFERS && crc==c3_crc32((uint8_t*)s,len-4);
+    }
+    if (len==v3) {
+        uint32_t crc;
+        memcpy(&crc,(uint8_t*)s+len-4,4);
+        memset(&s->hist,0,sizeof(s->hist));
+        return s->version==3 && s->social.count<=CW_OFFERS && crc==c3_crc32((uint8_t*)s,len-4);
+    }
+    return s->version==4 && s->social.count<=CW_OFFERS &&
+           s->checksum==c3_crc32((uint8_t*)s,sizeof(*s)-4);
 }
 
 static int cw_save(void) {
@@ -51,7 +80,10 @@ static int cw_save(void) {
     s.crc=c3_crc32((uint8_t*)&s,12);
     s.clock=cw.minute | (cw.mute<<16) | (cw.flags<<17);
     s.clock_crc=c3_crc32((uint8_t*)&s.clock,4);
-    s.version=1;
+    s.version=4;
+    s.social=cw.social;
+    s.prog=cw.prog;
+    s.hist=cw.hist;
     s.day=cw.day;
     memcpy(s.memory,cw.memory,sizeof(s.memory));
     s.bag=cw.bag;
@@ -75,7 +107,10 @@ static void cw_restore(void) {
     cw.minute=c3_rd16(cw.pack->start)%1440;
     cw.flags=cw.day=cw.mute=0;
     memset(cw.memory,0,sizeof(cw.memory));
+    memset(&cw.social,0,sizeof(cw.social));
     memset(&cw.bag,0,sizeof(cw.bag));
+    memset(&cw.prog,0,sizeof(cw.prog));
+    memset(&cw.hist,0,sizeof(cw.hist));
     cw.bag.credits=cw.pack->rental.credits;
     CwSave s;
     uint32_t ignored;
@@ -84,12 +119,20 @@ static void cw_restore(void) {
     cw.mute=(s.clock>>16)&1;
     cw.flags=s.clock>>17;
     cw.day=s.day;
-    if (s.version) cw.bag=s.bag;
+    if (s.version) {
+        cw.bag=s.bag;
+        cw.social=s.social;
+        cw.prog=s.prog;
+        cw.hist=s.hist;
+        cw_reconcile(s.version==1);
+    }
     memcpy(cw.memory,s.memory,sizeof(cw.memory));
     CwPosition p=s.pos;
     if (p.stage>=4 || p.room>=cw.pack->room_count || p.dir>=4) return;
     if (!cw_floor_static(p.room,p.x,p.y)) {
-        CwMap *m=&cw.pack->maps[p.room];
+        CwMap tmp;
+        if (!cw_read_map_only(p.room, &tmp)) return;
+        CwMap *m=&tmp;
         int best=1000, x0=p.x, y0=p.y;
         for (int y=0;y<CW_MAX_ROWS;y++) for(int x=0;x<CW_MAX_COLS;x++) {
             int dist=abs(x0-x)+abs(y0-y);
@@ -100,16 +143,17 @@ static void cw_restore(void) {
         if (best==1000) return;
         p.node=0;
     }
-    if (p.node>=CW_NODES || p.portrait>CW_PORTRAITS || !*cw_label(&cw.pack->nodes[p.node].text))
+    if ((unsigned)p.node>=CW_NODES || p.portrait>CW_PORTRAITS || !*cw_label(&cw.pack->nodes[p.node].text))
         p.node=p.portrait=0;
     if (p.choice>1 || !*cw_label(&cw.pack->nodes[p.node].choice[p.choice].label)) p.choice=0;
     cw.pos=p;
+    cw.active_node=p.node;
 }
 
 static int cw_rain(const CwMap *map);
 
 /* Only opt-in residents vary their opening. Quest nodes always take precedence. */
-static uint8_t cw_greeting(const CwSpot *s, uint8_t node) {
+static unsigned cw_greeting(const CwSpot *s, unsigned node) {
     unsigned id=s->identity;
     if (!id || id>32 || node>=CW_NODES || cw.pack->nodes[node].grant || cw.pack->nodes[node].requires_flag) return node;
     const CwMind *mind=&cw.pack->minds[id];

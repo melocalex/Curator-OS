@@ -1,0 +1,364 @@
+{
+  "key": "praca_csu",
+  "pt": "Praça do CSU · Parque Piauí",
+  "en": "CSU Square · Parque Piauí",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    7,
+    40,
+    23
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      4
+    ],
+    [
+      "cross",
+      8,
+      10,
+      2,
+      4
+    ],
+    [
+      "cross",
+      29,
+      10,
+      2,
+      4
+    ],
+    [
+      "plaza",
+      2,
+      14,
+      36,
+      11
+    ],
+    [
+      "road",
+      0,
+      25,
+      40,
+      4
+    ],
+    [
+      "cross",
+      18,
+      25,
+      2,
+      4
+    ],
+    [
+      "road",
+      18,
+      28,
+      4,
+      2
+    ],
+    [
+      "cross",
+      18,
+      29,
+      4,
+      1
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "pizzaria_parque",
+      "x": 1,
+      "y": 6,
+      "link": [
+        "pizzaria_parque",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "csu_parque",
+      "x": 10,
+      "y": 6,
+      "link": [
+        "csu_interno",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "mega_video",
+      "x": 22,
+      "y": 6,
+      "link": [
+        "locadora_csu",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 31,
+      "y": 6
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 20,
+      "y": 14
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 27,
+      "y": 17,
+      "interaction": {
+        "label": "Hotdog do CSU · Domingo / CSU Sunday Hotdog",
+        "nodes": [
+          "hotdog_praca"
+        ]
+      }
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 5,
+      "y": 17
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 15,
+      "y": 17
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 32,
+      "y": 17
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 21
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 22,
+      "y": 21
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 17,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 4,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 35,
+      "y": 15
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        10,
+        1,
+        8
+      ],
+      "to": "igreja_parque",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        10,
+        1,
+        8
+      ],
+      "to": "rua_tio",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        17,
+        29,
+        6,
+        1
+      ],
+      "to": "clube_dos_100",
+      "arrival": [
+        6,
+        11,
+        0
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 20,
+      "y": 15,
+      "w": 2,
+      "h": 1,
+      "label": "Parada 706 · Praça do CSU / Bus 706 · CSU Square",
+      "nodes": [
+        "horario_onibus"
+      ]
+    },
+    {
+      "x": 12,
+      "y": 20,
+      "actor": "avo_raimundo",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Avô Raimundo / Grandpa Raimundo",
+      "nodes": [
+        "csu_raimundo"
+      ]
+    },
+    {
+      "x": 25,
+      "y": 20,
+      "actor": "sanfoneiro",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        16,
+        23
+      ],
+      "label": "Mestre Sanfoneiro / Forró Musician",
+      "nodes": [
+        "csu_sanfoneiro"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 19,
+      "actor": "prof_carlos",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        16
+      ],
+      "label": "Prof. Carlos · CSU / Coach Carlos",
+      "nodes": [
+        "csu_carlos"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 18,
+      "actor": "pacoca_dog",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        16,
+        23
+      ],
+      "label": "Paçoca · Caramelo / Paçoca the Dog",
+      "nodes": [
+        "pacoca_caramelo"
+      ]
+    },
+    {
+      "x": 26,
+      "y": 17,
+      "actor": "pipoqueiro_zeca",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        14,
+        19
+      ],
+      "label": "Seu Zeca Pipoqueiro / Popcorn Vendor",
+      "nodes": [
+        "pipoqueiro_zeca_fala"
+      ]
+    },
+    {
+      "x": 23,
+      "y": 17,
+      "actor": "skatista_kadu",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        16,
+        22
+      ],
+      "label": "Kadu Skatista 96 / Skater Kadu",
+      "nodes": [
+        "skatista_kadu_fala"
+      ]
+    },
+    {
+      "x": 22,
+      "y": 16,
+      "actor": "teo_mk",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        0,
+        24
+      ],
+      "label": "Téo · Mortal Kombat! / Téo (Mortal Kombat)",
+      "nodes": [
+        "teo_mortal_kombat"
+      ]
+    },
+    {
+      "x": 19,
+      "y": 17,
+      "actor": "echo_frost_ninja",
+      "label": "Eco 1992 · Ninja de Gelo / 1992 Echo · Frost Ninja",
+      "nodes": [
+        "echo_frost_ninja_92"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 396,
+      "direction": "left",
+      "speed": 5,
+      "cars": 31
+    },
+    {
+      "y": 846,
+      "direction": "right",
+      "speed": 5,
+      "cars": 31
+    }
+  ],
+  "weather": "street"
+}

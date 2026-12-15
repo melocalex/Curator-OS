@@ -1,0 +1,23 @@
+{
+  "game": "kart",
+  "steps": [
+    {
+      "id": "temperos",
+      "room": "mercado",
+      "at": "feira_frutas",
+      "pt": "Cheiro-verde fresquinho, manga espada e caju do bom! A vó Lia pediu pra pegar a Cajuína gelada lá no Comercial da dona Rita na Av. Juarez. Vai lá antes que esquente!",
+      "en": "Fresh herbs, mangoes, and cashews! Grandma Lia asked to pick up the cold Cajuína soda at Dona Rita's General Store on Juarez Ave. Go before it gets warm!",
+      "hint": {
+        "pt": "Compras da Feira • Pegue a Cajuína gelada com Dona Rita no Comercial.",
+        "en": "Market Errand • Pick up cold Cajuína from Dona Rita at the General Store."
+      }
+    },
+    {
+      "id": "cajuina",
+      "room": "comercial",
+      "at": "comercial",
+      "pt": "Tava guardando a Cajuína bem geladinha no fundo da geladeira! Toma as compras da dona Lia e leva esse Super Mario Kart emprestado — só cuidado com as cascas de banana igual lá na feira!",
+      "en": "I kept the Cajuína ice-cold in the back of the cooler! Here are Lia's groceries, plus borrow this Super Mario Kart — just watch out for banana peels like at the market!"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "key": "colegio_sj",
+  "pt": "Colégio São José · Pátio",
+  "en": "São José School Hall",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_escola",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "rua_rondon",
+      "arrival": [
+        28,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 7,
+      "y": 7,
+      "interaction": {
+        "label": "Mural do Colégio / School Board",
+        "nodes": [
+          "colegio_mural"
+        ]
+      }
+    },
+    {
+      "prop_id": "rack",
+      "x": 2,
+      "y": 10,
+      "interaction": {
+        "label": "Revistas da Biblioteca / Library Rack",
+        "nodes": [
+          "colegio_biblio"
+        ]
+      }
+    },
+    {
+      "prop_id": "rack",
+      "x": 15,
+      "y": 10
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "prop_id": "fern",
+      "x": 1,
+      "y": 12
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 15,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "label": "Hora da Aula · Quiz / School Class Quiz",
+      "nodes": [
+        "escola_aula_quiz"
+      ]
+    }
+  ]
+}

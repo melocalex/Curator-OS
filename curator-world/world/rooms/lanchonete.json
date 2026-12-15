@@ -1,0 +1,129 @@
+{
+  "key": "lanchonete",
+  "pt": "Lanchonete do Caju",
+  "en": "Caju Snack Bar",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_lanchonete",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "av_celso",
+      "arrival": [
+        18,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "cajuina",
+      "x": 2,
+      "y": 7
+    },
+    {
+      "prop_id": "pastel",
+      "x": 7,
+      "y": 7
+    },
+    {
+      "prop_id": "bebidas",
+      "x": 14,
+      "y": 7,
+      "interaction": {
+        "label": "Geladeira / Cold Drinks",
+        "nodes": [
+          "lanchonete_refri"
+        ]
+      }
+    },
+    {
+      "prop_id": "mesa",
+      "x": 2,
+      "y": 11
+    },
+    {
+      "prop_id": "mesa",
+      "x": 13,
+      "y": 11
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 7
+    },
+    {
+      "prop_id": "lamp",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "w": 1,
+      "h": 1,
+      "actor": "fatima",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Dona Fátima",
+      "nodes": [
+        "fatima"
+      ],
+      "pace": 0,
+      "hours": [
+        10,
+        19
+      ]
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "w": 4,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Cajuína Gelada / Chilled Cajuína",
+      "nodes": [
+        "cajuina_gelada"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

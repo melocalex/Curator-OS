@@ -1,0 +1,53 @@
+{
+  "key": "kyoto_estudio",
+  "pt": "Estúdio Kyoto 1990–1995 (JP)",
+  "en": "Kyoto Game Studio 1990–1995 (JP)",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_kyoto_studio",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "kyoto_santuario",
+      "arrival": [
+        6,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 10,
+      "y": 8,
+      "actor": "jp_chrono",
+      "label": "Eco 1995 · Viajante (Kyoto) / 1995 Chrono (Kyoto)",
+      "nodes": [
+        "jp_kyoto_chrono"
+      ]
+    }
+  ]
+}

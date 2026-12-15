@@ -1,0 +1,185 @@
+{
+  "key": "estacao_metro_dirceu",
+  "pt": "Estação Metrô Dirceu · Linha M1",
+  "en": "Dirceu Metro Station · Line M1",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      4,
+      8,
+      32,
+      5
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      12,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      26,
+      13,
+      2,
+      4
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "estacao_ferroviaria",
+      "x": 14,
+      "y": 8,
+      "interaction": {
+        "label": "Metrô M1 · Embarcar / Board Metro M1",
+        "nodes": [
+          "metro_chicao_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 8,
+      "y": 11,
+      "interaction": {
+        "label": "Metrô & Ônibus · Dirceu / Metro & Bus",
+        "nodes": [
+          "metro_chicao_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 31,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 19,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 33,
+      "y": 12
+    },
+    {
+      "prop_id": "corsa_96",
+      "x": 24,
+      "y": 19,
+      "interaction": {
+        "label": "Corsa 96 · Dirceu / Drive 96 Corsa",
+        "nodes": [
+          "corsa"
+        ]
+      }
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "av_dom_severino",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        12,
+        1,
+        6
+      ],
+      "to": "clube_dos_100",
+      "arrival": [
+        2,
+        15,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 462,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    },
+    {
+      "y": 518,
+      "direction": "left",
+      "speed": 5,
+      "cars": 15
+    }
+  ],
+  "spots": [
+    {
+      "x": 16,
+      "y": 10,
+      "actor": "cobrador_chicao",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        6,
+        14
+      ],
+      "label": "Maquinista Chicão / Metro Driver Chicão",
+      "nodes": [
+        "metro_chicao_fala"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "key": "hospital_recepcao",
+  "pt": "Hospital · Pronto-Socorro & Recepção",
+  "en": "Hospital · ER & Reception",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    2,
+    7,
+    16,
+    7
+  ],
+  "ground": [
+    [
+      "floor_hospital",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "hospital_ter",
+      "arrival": [
+        17,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "hospital_banco_96",
+      "x": 3,
+      "y": 11
+    },
+    {
+      "prop_id": "hospital_banco_96",
+      "x": 13,
+      "y": 11
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 16,
+      "y": 8
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 7,
+      "actor": "dra_helena",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Dra. Helena / Dr. Helena",
+      "nodes": [
+        "hospital_helena"
+      ]
+    }
+  ]
+}

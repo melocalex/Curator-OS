@@ -26,5 +26,33 @@
       ["G2 D3 B3 F#4", "D4 . . . F#4 . . ."],
       ["F#2 C#3 A#3 E4", ". E4 . . C#4 . . ."]
     ]
+  },
+  "indoor": {
+    "title": "Balcão da Rebobina",
+    "bpm": 116,
+    "bars": [
+      ["F3 C4 A4 E5", "A4 C5 . D5 C5 A4 G4 ."],
+      ["D3 A3 F4 C5", "F4 A4 . C5 A4 G4 F4 ."],
+      ["G3 D4 A#4 F5", "G4 A#4 . D5 C5 A#4 A4 ."],
+      ["C3 G3 E4 A#4", "G4 . A4 A#4 C5 . G4 ."],
+      ["F3 C4 A4 E5", "C5 D5 . F5 E5 C5 A4 ."],
+      ["A#2 F3 D4 A4", "D5 . C5 A#4 A4 G4 F4 ."],
+      ["G3 D4 A#4 F5", "A#4 . A4 G4 F4 G4 A4 ."],
+      ["C3 G3 E4 A#4", "G4 . E4 G4 C5 . . ."]
+    ]
+  },
+  "rain": {
+    "title": "Chuva de Caju",
+    "bpm": 84,
+    "bars": [
+      ["E3 B3 G4 D5", "B4 . . G4 A4 B4 . ."],
+      ["C3 G3 E4 B4", "G4 . E4 . G4 A4 G4 ."],
+      ["A2 E3 C4 G4", "E4 . G4 A4 B4 . A4 G4"],
+      ["B2 F#3 D#4 A4", "F#4 . . D#4 E4 F#4 . ."],
+      ["E3 B3 G4 D5", "B4 . D5 . B4 A4 G4 ."],
+      ["C3 G3 E4 B4", "E4 . G4 . B4 A4 G4 E4"],
+      ["A2 E3 C4 G4", "A4 . G4 E4 D4 . E4 ."],
+      ["B2 F#3 D#4 A4", "F#4 . . . E4 . . ."]
+    ]
   }
 }

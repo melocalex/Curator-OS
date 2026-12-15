@@ -1,0 +1,3817 @@
+{
+  "total_assets": 541,
+  "categories": {
+    "landmarks": 20,
+    "rituals": 4,
+    "npcs": 44,
+    "foods": 25,
+    "retro_gaming": 25,
+    "street_props": 25,
+    "interiors": 25,
+    "flora_fauna": 16,
+    "signage": 25,
+    "folklore": 25,
+    "vehicles": 25,
+    "buildings": 16,
+    "tiles": 16,
+    "market_goods": 25,
+    "hospital_props": 25,
+    "school_90s": 25,
+    "party_rituals": 25,
+    "household_90s": 25,
+    "hud_badges": 25,
+    "cartridge_boxes": 25,
+    "urban_park": 25,
+    "portraits": 25,
+    "trade_craft": 25
+  },
+  "assets": [
+    {
+      "id": "theatro_4_setembro",
+      "category": "landmarks",
+      "file": "library/landmarks/theatro_4_setembro.png",
+      "width": 414,
+      "height": 351
+    },
+    {
+      "id": "igreja_sao_benedito",
+      "category": "landmarks",
+      "file": "library/landmarks/igreja_sao_benedito.png",
+      "width": 345,
+      "height": 395
+    },
+    {
+      "id": "rodoviaria_teresina",
+      "category": "landmarks",
+      "file": "library/landmarks/rodoviaria_teresina.png",
+      "width": 462,
+      "height": 188
+    },
+    {
+      "id": "estadio_albertao",
+      "category": "landmarks",
+      "file": "library/landmarks/estadio_albertao.png",
+      "width": 462,
+      "height": 265
+    },
+    {
+      "id": "armazem_paraiba",
+      "category": "landmarks",
+      "file": "library/landmarks/armazem_paraiba.png",
+      "width": 422,
+      "height": 236
+    },
+    {
+      "id": "teresina_shopping",
+      "category": "landmarks",
+      "file": "library/landmarks/teresina_shopping.png",
+      "width": 418,
+      "height": 275
+    },
+    {
+      "id": "mercado_central",
+      "category": "landmarks",
+      "file": "library/landmarks/mercado_central.png",
+      "width": 442,
+      "height": 265
+    },
+    {
+      "id": "bus_706_traffic",
+      "category": "landmarks",
+      "file": "library/landmarks/bus_706_traffic.png",
+      "width": 414,
+      "height": 181
+    },
+    {
+      "id": "ufpi_ininga",
+      "category": "landmarks",
+      "file": "library/landmarks/ufpi_ininga.png",
+      "width": 410,
+      "height": 333
+    },
+    {
+      "id": "paroquia_parque_piaui",
+      "category": "landmarks",
+      "file": "library/landmarks/paroquia_parque_piaui.png",
+      "width": 432,
+      "height": 384
+    },
+    {
+      "id": "parque_potycabana",
+      "category": "landmarks",
+      "file": "library/landmarks/parque_potycabana.png",
+      "width": 471,
+      "height": 311
+    },
+    {
+      "id": "ceramica_poti_velho",
+      "category": "landmarks",
+      "file": "library/landmarks/ceramica_poti_velho.png",
+      "width": 442,
+      "height": 326
+    },
+    {
+      "id": "palacio_karnak",
+      "category": "landmarks",
+      "file": "library/landmarks/palacio_karnak.png",
+      "width": 418,
+      "height": 322
+    },
+    {
+      "id": "museu_piaui",
+      "category": "landmarks",
+      "file": "library/landmarks/museu_piaui.png",
+      "width": 408,
+      "height": 310
+    },
+    {
+      "id": "aeroporto_teresina",
+      "category": "landmarks",
+      "file": "library/landmarks/aeroporto_teresina.png",
+      "width": 416,
+      "height": 339
+    },
+    {
+      "id": "estacao_ferroviaria",
+      "category": "landmarks",
+      "file": "library/landmarks/estacao_ferroviaria.png",
+      "width": 416,
+      "height": 293
+    },
+    {
+      "id": "hospital_ter",
+      "category": "landmarks",
+      "file": "library/landmarks/hospital_ter.png",
+      "width": 482,
+      "height": 334
+    },
+    {
+      "id": "csu_parque",
+      "category": "landmarks",
+      "file": "library/landmarks/csu_parque.png",
+      "width": 466,
+      "height": 303
+    },
+    {
+      "id": "pizzaria_parque",
+      "category": "landmarks",
+      "file": "library/landmarks/pizzaria_parque.png",
+      "width": 324,
+      "height": 279
+    },
+    {
+      "id": "mega_video",
+      "category": "landmarks",
+      "file": "library/landmarks/mega_video.png",
+      "width": 324,
+      "height": 281
+    },
+    {
+      "id": "carrinho_hotdog",
+      "category": "rituals",
+      "file": "library/rituals/carrinho_hotdog.png",
+      "width": 272,
+      "height": 325
+    },
+    {
+      "id": "churrasqueira",
+      "category": "rituals",
+      "file": "library/rituals/churrasqueira.png",
+      "width": 267,
+      "height": 342
+    },
+    {
+      "id": "ambulancia_96",
+      "category": "rituals",
+      "file": "library/rituals/ambulancia_96.png",
+      "width": 401,
+      "height": 219
+    },
+    {
+      "id": "casa_tio",
+      "category": "rituals",
+      "file": "library/rituals/casa_tio.png",
+      "width": 416,
+      "height": 287
+    },
+    {
+      "id": "tio_ze",
+      "category": "npcs",
+      "file": "library/npcs/tio_ze.png",
+      "width": 120,
+      "height": 232
+    },
+    {
+      "id": "tia_socorro",
+      "category": "npcs",
+      "file": "library/npcs/tia_socorro.png",
+      "width": 130,
+      "height": 235
+    },
+    {
+      "id": "primo_lucas",
+      "category": "npcs",
+      "file": "library/npcs/primo_lucas.png",
+      "width": 110,
+      "height": 233
+    },
+    {
+      "id": "vendedor_hotdog",
+      "category": "npcs",
+      "file": "library/npcs/vendedor_hotdog.png",
+      "width": 109,
+      "height": 237
+    },
+    {
+      "id": "pizzaiolo_marcos",
+      "category": "npcs",
+      "file": "library/npcs/pizzaiolo_marcos.png",
+      "width": 110,
+      "height": 248
+    },
+    {
+      "id": "dra_helena",
+      "category": "npcs",
+      "file": "library/npcs/dra_helena.png",
+      "width": 119,
+      "height": 232
+    },
+    {
+      "id": "enfermeiro_beto",
+      "category": "npcs",
+      "file": "library/npcs/enfermeiro_beto.png",
+      "width": 108,
+      "height": 240
+    },
+    {
+      "id": "prof_carlos",
+      "category": "npcs",
+      "file": "library/npcs/prof_carlos.png",
+      "width": 122,
+      "height": 237
+    },
+    {
+      "id": "clerk_mega_video",
+      "category": "npcs",
+      "file": "library/npcs/clerk_mega_video.png",
+      "width": 106,
+      "height": 235
+    },
+    {
+      "id": "clerk_video_clube",
+      "category": "npcs",
+      "file": "library/npcs/clerk_video_clube.png",
+      "width": 106,
+      "height": 237
+    },
+    {
+      "id": "mestre_sanfoneiro",
+      "category": "npcs",
+      "file": "library/npcs/mestre_sanfoneiro.png",
+      "width": 131,
+      "height": 242
+    },
+    {
+      "id": "avo_raimundo",
+      "category": "npcs",
+      "file": "library/npcs/avo_raimundo.png",
+      "width": 130,
+      "height": 242
+    },
+    {
+      "id": "cajuina",
+      "category": "foods",
+      "file": "library/foods/cajuina.png",
+      "width": 57,
+      "height": 160
+    },
+    {
+      "id": "maria_isabel",
+      "category": "foods",
+      "file": "library/foods/maria_isabel.png",
+      "width": 167,
+      "height": 113
+    },
+    {
+      "id": "pacoca_carne_sol",
+      "category": "foods",
+      "file": "library/foods/pacoca_carne_sol.png",
+      "width": 149,
+      "height": 124
+    },
+    {
+      "id": "baiao_de_dois",
+      "category": "foods",
+      "file": "library/foods/baiao_de_dois.png",
+      "width": 166,
+      "height": 113
+    },
+    {
+      "id": "panelada",
+      "category": "foods",
+      "file": "library/foods/panelada.png",
+      "width": 166,
+      "height": 125
+    },
+    {
+      "id": "capote_guisado",
+      "category": "foods",
+      "file": "library/foods/capote_guisado.png",
+      "width": 167,
+      "height": 113
+    },
+    {
+      "id": "tapioca",
+      "category": "foods",
+      "file": "library/foods/tapioca.png",
+      "width": 167,
+      "height": 113
+    },
+    {
+      "id": "bolo_macaxeira",
+      "category": "foods",
+      "file": "library/foods/bolo_macaxeira.png",
+      "width": 137,
+      "height": 119
+    },
+    {
+      "id": "cuscuz",
+      "category": "foods",
+      "file": "library/foods/cuscuz.png",
+      "width": 164,
+      "height": 124
+    },
+    {
+      "id": "doce_buriti",
+      "category": "foods",
+      "file": "library/foods/doce_buriti.png",
+      "width": 153,
+      "height": 155
+    },
+    {
+      "id": "picole_bacuri",
+      "category": "foods",
+      "file": "library/foods/picole_bacuri.png",
+      "width": 126,
+      "height": 144
+    },
+    {
+      "id": "agua_de_coco",
+      "category": "foods",
+      "file": "library/foods/agua_de_coco.png",
+      "width": 124,
+      "height": 160
+    },
+    {
+      "id": "refrigerante_96",
+      "category": "foods",
+      "file": "library/foods/refrigerante_96.png",
+      "width": 56,
+      "height": 165
+    },
+    {
+      "id": "cafe_coado",
+      "category": "foods",
+      "file": "library/foods/cafe_coado.png",
+      "width": 121,
+      "height": 132
+    },
+    {
+      "id": "pao_frances",
+      "category": "foods",
+      "file": "library/foods/pao_frances.png",
+      "width": 157,
+      "height": 144
+    },
+    {
+      "id": "pastel_feira",
+      "category": "foods",
+      "file": "library/foods/pastel_feira.png",
+      "width": 160,
+      "height": 141
+    },
+    {
+      "id": "coxinha",
+      "category": "foods",
+      "file": "library/foods/coxinha.png",
+      "width": 108,
+      "height": 138
+    },
+    {
+      "id": "caldo_de_cana",
+      "category": "foods",
+      "file": "library/foods/caldo_de_cana.png",
+      "width": 111,
+      "height": 156
+    },
+    {
+      "id": "cachorro_quente",
+      "category": "foods",
+      "file": "library/foods/cachorro_quente.png",
+      "width": 158,
+      "height": 137
+    },
+    {
+      "id": "fatia_pizza_calabresa",
+      "category": "foods",
+      "file": "library/foods/fatia_pizza_calabresa.png",
+      "width": 156,
+      "height": 138
+    },
+    {
+      "id": "espetinho_churrasco",
+      "category": "foods",
+      "file": "library/foods/espetinho_churrasco.png",
+      "width": 153,
+      "height": 154
+    },
+    {
+      "id": "sorvete_caja",
+      "category": "foods",
+      "file": "library/foods/sorvete_caja.png",
+      "width": 125,
+      "height": 144
+    },
+    {
+      "id": "manga_espada",
+      "category": "foods",
+      "file": "library/foods/manga_espada.png",
+      "width": 131,
+      "height": 127
+    },
+    {
+      "id": "caju_fresco",
+      "category": "foods",
+      "file": "library/foods/caju_fresco.png",
+      "width": 119,
+      "height": 140
+    },
+    {
+      "id": "farofa_vinagrete",
+      "category": "foods",
+      "file": "library/foods/farofa_vinagrete.png",
+      "width": 153,
+      "height": 130
+    },
+    {
+      "id": "console_snes",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/console_snes.png",
+      "width": 157,
+      "height": 121
+    },
+    {
+      "id": "console_megadrive",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/console_megadrive.png",
+      "width": 161,
+      "height": 111
+    },
+    {
+      "id": "console_phantom_nes",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/console_phantom_nes.png",
+      "width": 158,
+      "height": 116
+    },
+    {
+      "id": "handheld_gameboy",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/handheld_gameboy.png",
+      "width": 87,
+      "height": 138
+    },
+    {
+      "id": "tv_crt_14",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/tv_crt_14.png",
+      "width": 131,
+      "height": 129
+    },
+    {
+      "id": "tv_crt_20",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/tv_crt_20.png",
+      "width": 147,
+      "height": 157
+    },
+    {
+      "id": "fliperama_cabinet",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/fliperama_cabinet.png",
+      "width": 96,
+      "height": 160
+    },
+    {
+      "id": "arcade_joystick",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/arcade_joystick.png",
+      "width": 145,
+      "height": 116
+    },
+    {
+      "id": "snes_controller",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/snes_controller.png",
+      "width": 154,
+      "height": 97
+    },
+    {
+      "id": "megadrive_pad_6btn",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/megadrive_pad_6btn.png",
+      "width": 152,
+      "height": 113
+    },
+    {
+      "id": "cartucho_snes",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/cartucho_snes.png",
+      "width": 136,
+      "height": 95
+    },
+    {
+      "id": "cartucho_megadrive",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/cartucho_megadrive.png",
+      "width": 125,
+      "height": 86
+    },
+    {
+      "id": "cartucho_8bit",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/cartucho_8bit.png",
+      "width": 129,
+      "height": 90
+    },
+    {
+      "id": "fita_vhs",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/fita_vhs.png",
+      "width": 161,
+      "height": 119
+    },
+    {
+      "id": "fita_cassete",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/fita_cassete.png",
+      "width": 127,
+      "height": 84
+    },
+    {
+      "id": "boombox_96",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/boombox_96.png",
+      "width": 153,
+      "height": 133
+    },
+    {
+      "id": "walkman_96",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/walkman_96.png",
+      "width": 138,
+      "height": 137
+    },
+    {
+      "id": "carteirinha_locadora",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/carteirinha_locadora.png",
+      "width": 122,
+      "height": 80
+    },
+    {
+      "id": "ficha_fliperama",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/ficha_fliperama.png",
+      "width": 91,
+      "height": 90
+    },
+    {
+      "id": "revista_games_96",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/revista_games_96.png",
+      "width": 144,
+      "height": 137
+    },
+    {
+      "id": "filtro_linha",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/filtro_linha.png",
+      "width": 164,
+      "height": 135
+    },
+    {
+      "id": "chave_rf",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/chave_rf.png",
+      "width": 143,
+      "height": 100
+    },
+    {
+      "id": "caixa_cabos",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/caixa_cabos.png",
+      "width": 154,
+      "height": 142
+    },
+    {
+      "id": "controle_remoto_crt",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/controle_remoto_crt.png",
+      "width": 135,
+      "height": 130
+    },
+    {
+      "id": "suporte_cartuchos",
+      "category": "retro_gaming",
+      "file": "library/retro_gaming/suporte_cartuchos.png",
+      "width": 129,
+      "height": 143
+    },
+    {
+      "id": "orelhao_azul",
+      "category": "street_props",
+      "file": "library/street_props/orelhao_azul.png",
+      "width": 97,
+      "height": 147
+    },
+    {
+      "id": "caixa_correios",
+      "category": "street_props",
+      "file": "library/street_props/caixa_correios.png",
+      "width": 69,
+      "height": 139
+    },
+    {
+      "id": "lixeira_praca",
+      "category": "street_props",
+      "file": "library/street_props/lixeira_praca.png",
+      "width": 67,
+      "height": 137
+    },
+    {
+      "id": "bebedouro_praca",
+      "category": "street_props",
+      "file": "library/street_props/bebedouro_praca.png",
+      "width": 85,
+      "height": 138
+    },
+    {
+      "id": "barraca_frutas",
+      "category": "street_props",
+      "file": "library/street_props/barraca_frutas.png",
+      "width": 134,
+      "height": 139
+    },
+    {
+      "id": "moenda_caldo_cana",
+      "category": "street_props",
+      "file": "library/street_props/moenda_caldo_cana.png",
+      "width": 134,
+      "height": 158
+    },
+    {
+      "id": "mesa_domino",
+      "category": "street_props",
+      "file": "library/street_props/mesa_domino.png",
+      "width": 152,
+      "height": 133
+    },
+    {
+      "id": "cadeira_plastico",
+      "category": "street_props",
+      "file": "library/street_props/cadeira_plastico.png",
+      "width": 103,
+      "height": 143
+    },
+    {
+      "id": "cadeira_fio_colorida",
+      "category": "street_props",
+      "file": "library/street_props/cadeira_fio_colorida.png",
+      "width": 112,
+      "height": 149
+    },
+    {
+      "id": "rede_piauiense",
+      "category": "street_props",
+      "file": "library/street_props/rede_piauiense.png",
+      "width": 132,
+      "height": 125
+    },
+    {
+      "id": "vaso_poti_velho",
+      "category": "street_props",
+      "file": "library/street_props/vaso_poti_velho.png",
+      "width": 79,
+      "height": 122
+    },
+    {
+      "id": "placa_rua_azul",
+      "category": "street_props",
+      "file": "library/street_props/placa_rua_azul.png",
+      "width": 94,
+      "height": 149
+    },
+    {
+      "id": "semaforo",
+      "category": "street_props",
+      "file": "library/street_props/semaforo.png",
+      "width": 108,
+      "height": 169
+    },
+    {
+      "id": "cone_transito",
+      "category": "street_props",
+      "file": "library/street_props/cone_transito.png",
+      "width": 92,
+      "height": 120
+    },
+    {
+      "id": "hidrante",
+      "category": "street_props",
+      "file": "library/street_props/hidrante.png",
+      "width": 65,
+      "height": 132
+    },
+    {
+      "id": "bike_monark_barra",
+      "category": "street_props",
+      "file": "library/street_props/bike_monark_barra.png",
+      "width": 146,
+      "height": 132
+    },
+    {
+      "id": "moto_cg125",
+      "category": "street_props",
+      "file": "library/street_props/moto_cg125.png",
+      "width": 148,
+      "height": 144
+    },
+    {
+      "id": "carrinho_picole",
+      "category": "street_props",
+      "file": "library/street_props/carrinho_picole.png",
+      "width": 119,
+      "height": 130
+    },
+    {
+      "id": "carrinho_pipoca",
+      "category": "street_props",
+      "file": "library/street_props/carrinho_pipoca.png",
+      "width": 111,
+      "height": 158
+    },
+    {
+      "id": "banco_praca",
+      "category": "street_props",
+      "file": "library/street_props/banco_praca.png",
+      "width": 145,
+      "height": 135
+    },
+    {
+      "id": "balanco_parque",
+      "category": "street_props",
+      "file": "library/street_props/balanco_parque.png",
+      "width": 158,
+      "height": 155
+    },
+    {
+      "id": "gangorra_parque",
+      "category": "street_props",
+      "file": "library/street_props/gangorra_parque.png",
+      "width": 151,
+      "height": 112
+    },
+    {
+      "id": "escorregador_parque",
+      "category": "street_props",
+      "file": "library/street_props/escorregador_parque.png",
+      "width": 131,
+      "height": 137
+    },
+    {
+      "id": "trave_campinho",
+      "category": "street_props",
+      "file": "library/street_props/trave_campinho.png",
+      "width": 141,
+      "height": 145
+    },
+    {
+      "id": "obelisco_praca",
+      "category": "street_props",
+      "file": "library/street_props/obelisco_praca.png",
+      "width": 118,
+      "height": 158
+    },
+    {
+      "id": "geladeira_96",
+      "category": "interiors",
+      "file": "library/interiors/geladeira_96.png",
+      "width": 99,
+      "height": 171
+    },
+    {
+      "id": "fogao_4bocas",
+      "category": "interiors",
+      "file": "library/interiors/fogao_4bocas.png",
+      "width": 118,
+      "height": 161
+    },
+    {
+      "id": "filtro_de_barro",
+      "category": "interiors",
+      "file": "library/interiors/filtro_de_barro.png",
+      "width": 74,
+      "height": 160
+    },
+    {
+      "id": "liquidificador_96",
+      "category": "interiors",
+      "file": "library/interiors/liquidificador_96.png",
+      "width": 88,
+      "height": 159
+    },
+    {
+      "id": "ventilador_arno",
+      "category": "interiors",
+      "file": "library/interiors/ventilador_arno.png",
+      "width": 99,
+      "height": 154
+    },
+    {
+      "id": "ventilador_teto",
+      "category": "interiors",
+      "file": "library/interiors/ventilador_teto.png",
+      "width": 147,
+      "height": 105
+    },
+    {
+      "id": "sofa_floral_96",
+      "category": "interiors",
+      "file": "library/interiors/sofa_floral_96.png",
+      "width": 167,
+      "height": 143
+    },
+    {
+      "id": "estante_madeira",
+      "category": "interiors",
+      "file": "library/interiors/estante_madeira.png",
+      "width": 109,
+      "height": 185
+    },
+    {
+      "id": "mesa_toalha_xadrez",
+      "category": "interiors",
+      "file": "library/interiors/mesa_toalha_xadrez.png",
+      "width": 169,
+      "height": 140
+    },
+    {
+      "id": "cama_solteiro",
+      "category": "interiors",
+      "file": "library/interiors/cama_solteiro.png",
+      "width": 166,
+      "height": 150
+    },
+    {
+      "id": "guarda_roupa",
+      "category": "interiors",
+      "file": "library/interiors/guarda_roupa.png",
+      "width": 121,
+      "height": 185
+    },
+    {
+      "id": "maquina_costura",
+      "category": "interiors",
+      "file": "library/interiors/maquina_costura.png",
+      "width": 149,
+      "height": 168
+    },
+    {
+      "id": "balcao_padaria",
+      "category": "interiors",
+      "file": "library/interiors/balcao_padaria.png",
+      "width": 151,
+      "height": 158
+    },
+    {
+      "id": "estufa_salgados",
+      "category": "interiors",
+      "file": "library/interiors/estufa_salgados.png",
+      "width": 147,
+      "height": 151
+    },
+    {
+      "id": "freezer_sorvete",
+      "category": "interiors",
+      "file": "library/interiors/freezer_sorvete.png",
+      "width": 154,
+      "height": 150
+    },
+    {
+      "id": "prateleira_mercado",
+      "category": "interiors",
+      "file": "library/interiors/prateleira_mercado.png",
+      "width": 121,
+      "height": 183
+    },
+    {
+      "id": "caixa_registradora_96",
+      "category": "interiors",
+      "file": "library/interiors/caixa_registradora_96.png",
+      "width": 148,
+      "height": 151
+    },
+    {
+      "id": "maca_hospital",
+      "category": "interiors",
+      "file": "library/interiors/maca_hospital.png",
+      "width": 169,
+      "height": 149
+    },
+    {
+      "id": "mesa_medica",
+      "category": "interiors",
+      "file": "library/interiors/mesa_medica.png",
+      "width": 152,
+      "height": 144
+    },
+    {
+      "id": "quadro_escolar",
+      "category": "interiors",
+      "file": "library/interiors/quadro_escolar.png",
+      "width": 159,
+      "height": 110
+    },
+    {
+      "id": "carteira_escolar",
+      "category": "interiors",
+      "file": "library/interiors/carteira_escolar.png",
+      "width": 126,
+      "height": 140
+    },
+    {
+      "id": "caixa_dagua",
+      "category": "interiors",
+      "file": "library/interiors/caixa_dagua.png",
+      "width": 145,
+      "height": 138
+    },
+    {
+      "id": "botijao_gas_p13",
+      "category": "interiors",
+      "file": "library/interiors/botijao_gas_p13.png",
+      "width": 88,
+      "height": 131
+    },
+    {
+      "id": "bacia_roupa",
+      "category": "interiors",
+      "file": "library/interiors/bacia_roupa.png",
+      "width": 148,
+      "height": 103
+    },
+    {
+      "id": "vassoura_palha",
+      "category": "interiors",
+      "file": "library/interiors/vassoura_palha.png",
+      "width": 95,
+      "height": 167
+    },
+    {
+      "id": "arvore_faveira",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/arvore_faveira.png",
+      "width": 228,
+      "height": 200
+    },
+    {
+      "id": "arvore_mangueira",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/arvore_mangueira.png",
+      "width": 203,
+      "height": 200
+    },
+    {
+      "id": "palmeira_buriti",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/palmeira_buriti.png",
+      "width": 165,
+      "height": 220
+    },
+    {
+      "id": "coqueiro",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/coqueiro.png",
+      "width": 187,
+      "height": 209
+    },
+    {
+      "id": "palmeira_carnauba",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/palmeira_carnauba.png",
+      "width": 158,
+      "height": 219
+    },
+    {
+      "id": "arvore_cajueiro",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/arvore_cajueiro.png",
+      "width": 231,
+      "height": 192
+    },
+    {
+      "id": "ipe_amarelo",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/ipe_amarelo.png",
+      "width": 214,
+      "height": 215
+    },
+    {
+      "id": "ipe_rosa",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/ipe_rosa.png",
+      "width": 214,
+      "height": 215
+    },
+    {
+      "id": "bougainvillea",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/bougainvillea.png",
+      "width": 222,
+      "height": 180
+    },
+    {
+      "id": "bananeira",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/bananeira.png",
+      "width": 206,
+      "height": 217
+    },
+    {
+      "id": "samambaia_vaso",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/samambaia_vaso.png",
+      "width": 189,
+      "height": 230
+    },
+    {
+      "id": "cacto_mandacaru",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/cacto_mandacaru.png",
+      "width": 139,
+      "height": 211
+    },
+    {
+      "id": "arara_caninde",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/arara_caninde.png",
+      "width": 106,
+      "height": 198
+    },
+    {
+      "id": "bem_te_vi",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/bem_te_vi.png",
+      "width": 160,
+      "height": 139
+    },
+    {
+      "id": "vira_lata_caramelo",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/vira_lata_caramelo.png",
+      "width": 156,
+      "height": 171
+    },
+    {
+      "id": "gato_calico",
+      "category": "flora_fauna",
+      "file": "library/flora_fauna/gato_calico.png",
+      "width": 138,
+      "height": 168
+    },
+    {
+      "id": "feirante_frutas",
+      "category": "npcs",
+      "file": "library/npcs/feirante_frutas.png",
+      "width": 130,
+      "height": 201
+    },
+    {
+      "id": "motorista_onibus_706",
+      "category": "npcs",
+      "file": "library/npcs/motorista_onibus_706.png",
+      "width": 97,
+      "height": 205
+    },
+    {
+      "id": "cobrador_onibus",
+      "category": "npcs",
+      "file": "library/npcs/cobrador_onibus.png",
+      "width": 97,
+      "height": 204
+    },
+    {
+      "id": "pipoqueiro",
+      "category": "npcs",
+      "file": "library/npcs/pipoqueiro.png",
+      "width": 96,
+      "height": 202
+    },
+    {
+      "id": "carteiro_correios",
+      "category": "npcs",
+      "file": "library/npcs/carteiro_correios.png",
+      "width": 103,
+      "height": 200
+    },
+    {
+      "id": "policial_comunitario",
+      "category": "npcs",
+      "file": "library/npcs/policial_comunitario.png",
+      "width": 100,
+      "height": 208
+    },
+    {
+      "id": "professora_escola",
+      "category": "npcs",
+      "file": "library/npcs/professora_escola.png",
+      "width": 91,
+      "height": 199
+    },
+    {
+      "id": "estudante_uniforme",
+      "category": "npcs",
+      "file": "library/npcs/estudante_uniforme.png",
+      "width": 86,
+      "height": 197
+    },
+    {
+      "id": "skatista_96",
+      "category": "npcs",
+      "file": "library/npcs/skatista_96.png",
+      "width": 117,
+      "height": 202
+    },
+    {
+      "id": "jogador_varzea",
+      "category": "npcs",
+      "file": "library/npcs/jogador_varzea.png",
+      "width": 120,
+      "height": 205
+    },
+    {
+      "id": "costureira",
+      "category": "npcs",
+      "file": "library/npcs/costureira.png",
+      "width": 126,
+      "height": 209
+    },
+    {
+      "id": "mecanico_oficina",
+      "category": "npcs",
+      "file": "library/npcs/mecanico_oficina.png",
+      "width": 115,
+      "height": 202
+    },
+    {
+      "id": "jornaleiro",
+      "category": "npcs",
+      "file": "library/npcs/jornaleiro.png",
+      "width": 103,
+      "height": 200
+    },
+    {
+      "id": "artesa_poti_velho",
+      "category": "npcs",
+      "file": "library/npcs/artesa_poti_velho.png",
+      "width": 87,
+      "height": 197
+    },
+    {
+      "id": "padre_paroquia",
+      "category": "npcs",
+      "file": "library/npcs/padre_paroquia.png",
+      "width": 86,
+      "height": 199
+    },
+    {
+      "id": "turista_camera_96",
+      "category": "npcs",
+      "file": "library/npcs/turista_camera_96.png",
+      "width": 100,
+      "height": 206
+    },
+    {
+      "id": "placa_padaria",
+      "category": "signage",
+      "file": "library/signage/placa_padaria.png",
+      "width": 135,
+      "height": 133
+    },
+    {
+      "id": "placa_farmacia",
+      "category": "signage",
+      "file": "library/signage/placa_farmacia.png",
+      "width": 136,
+      "height": 100
+    },
+    {
+      "id": "poste_barbearia",
+      "category": "signage",
+      "file": "library/signage/poste_barbearia.png",
+      "width": 75,
+      "height": 146
+    },
+    {
+      "id": "toldo_acougue",
+      "category": "signage",
+      "file": "library/signage/toldo_acougue.png",
+      "width": 152,
+      "height": 115
+    },
+    {
+      "id": "pilha_pneus",
+      "category": "signage",
+      "file": "library/signage/pilha_pneus.png",
+      "width": 132,
+      "height": 143
+    },
+    {
+      "id": "placa_oficina",
+      "category": "signage",
+      "file": "library/signage/placa_oficina.png",
+      "width": 134,
+      "height": 116
+    },
+    {
+      "id": "placa_sacolao",
+      "category": "signage",
+      "file": "library/signage/placa_sacolao.png",
+      "width": 149,
+      "height": 116
+    },
+    {
+      "id": "neon_locadora",
+      "category": "signage",
+      "file": "library/signage/neon_locadora.png",
+      "width": 149,
+      "height": 102
+    },
+    {
+      "id": "bandeira_picole",
+      "category": "signage",
+      "file": "library/signage/bandeira_picole.png",
+      "width": 123,
+      "height": 145
+    },
+    {
+      "id": "poster_cajuina",
+      "category": "signage",
+      "file": "library/signage/poster_cajuina.png",
+      "width": 107,
+      "height": 146
+    },
+    {
+      "id": "poster_rivengo",
+      "category": "signage",
+      "file": "library/signage/poster_rivengo.png",
+      "width": 113,
+      "height": 147
+    },
+    {
+      "id": "bandeirolas_juninas",
+      "category": "signage",
+      "file": "library/signage/bandeirolas_juninas.png",
+      "width": 168,
+      "height": 55
+    },
+    {
+      "id": "termometro_40c",
+      "category": "signage",
+      "file": "library/signage/termometro_40c.png",
+      "width": 88,
+      "height": 152
+    },
+    {
+      "id": "placa_parada_706",
+      "category": "signage",
+      "file": "library/signage/placa_parada_706.png",
+      "width": 100,
+      "height": 136
+    },
+    {
+      "id": "placa_parada_401",
+      "category": "signage",
+      "file": "library/signage/placa_parada_401.png",
+      "width": 99,
+      "height": 136
+    },
+    {
+      "id": "placa_parada_405",
+      "category": "signage",
+      "file": "library/signage/placa_parada_405.png",
+      "width": 99,
+      "height": 136
+    },
+    {
+      "id": "placa_parque",
+      "category": "signage",
+      "file": "library/signage/placa_parque.png",
+      "width": 144,
+      "height": 137
+    },
+    {
+      "id": "placa_area_escolar",
+      "category": "signage",
+      "file": "library/signage/placa_area_escolar.png",
+      "width": 110,
+      "height": 151
+    },
+    {
+      "id": "placa_faixa_pedestre",
+      "category": "signage",
+      "file": "library/signage/placa_faixa_pedestre.png",
+      "width": 110,
+      "height": 151
+    },
+    {
+      "id": "placa_proibido_estacionar",
+      "category": "signage",
+      "file": "library/signage/placa_proibido_estacionar.png",
+      "width": 94,
+      "height": 149
+    },
+    {
+      "id": "placa_orelhao",
+      "category": "signage",
+      "file": "library/signage/placa_orelhao.png",
+      "width": 101,
+      "height": 149
+    },
+    {
+      "id": "lousa_padaria",
+      "category": "signage",
+      "file": "library/signage/lousa_padaria.png",
+      "width": 131,
+      "height": 145
+    },
+    {
+      "id": "quadro_sorvetes",
+      "category": "signage",
+      "file": "library/signage/quadro_sorvetes.png",
+      "width": 104,
+      "height": 151
+    },
+    {
+      "id": "placa_hotdog",
+      "category": "signage",
+      "file": "library/signage/placa_hotdog.png",
+      "width": 131,
+      "height": 145
+    },
+    {
+      "id": "placa_churrasco",
+      "category": "signage",
+      "file": "library/signage/placa_churrasco.png",
+      "width": 131,
+      "height": 145
+    },
+    {
+      "id": "estatua_cabeca_de_cuia",
+      "category": "folklore",
+      "file": "library/folklore/estatua_cabeca_de_cuia.png",
+      "width": 95,
+      "height": 159
+    },
+    {
+      "id": "bumba_meu_boi",
+      "category": "folklore",
+      "file": "library/folklore/bumba_meu_boi.png",
+      "width": 167,
+      "height": 139
+    },
+    {
+      "id": "fogueira_junina",
+      "category": "folklore",
+      "file": "library/folklore/fogueira_junina.png",
+      "width": 130,
+      "height": 151
+    },
+    {
+      "id": "lanternas_papel",
+      "category": "folklore",
+      "file": "library/folklore/lanternas_papel.png",
+      "width": 154,
+      "height": 160
+    },
+    {
+      "id": "sanfona",
+      "category": "folklore",
+      "file": "library/folklore/sanfona.png",
+      "width": 154,
+      "height": 117
+    },
+    {
+      "id": "zabumba",
+      "category": "folklore",
+      "file": "library/folklore/zabumba.png",
+      "width": 121,
+      "height": 139
+    },
+    {
+      "id": "triangulo_forro",
+      "category": "folklore",
+      "file": "library/folklore/triangulo_forro.png",
+      "width": 119,
+      "height": 149
+    },
+    {
+      "id": "berimbau",
+      "category": "folklore",
+      "file": "library/folklore/berimbau.png",
+      "width": 154,
+      "height": 156
+    },
+    {
+      "id": "chapeu_palha",
+      "category": "folklore",
+      "file": "library/folklore/chapeu_palha.png",
+      "width": 166,
+      "height": 100
+    },
+    {
+      "id": "pote_de_barro",
+      "category": "folklore",
+      "file": "library/folklore/pote_de_barro.png",
+      "width": 100,
+      "height": 137
+    },
+    {
+      "id": "coruja_poti_velho",
+      "category": "folklore",
+      "file": "library/folklore/coruja_poti_velho.png",
+      "width": 100,
+      "height": 139
+    },
+    {
+      "id": "cesto_carnauba",
+      "category": "folklore",
+      "file": "library/folklore/cesto_carnauba.png",
+      "width": 131,
+      "height": 142
+    },
+    {
+      "id": "estandarte_paroquia",
+      "category": "folklore",
+      "file": "library/folklore/estandarte_paroquia.png",
+      "width": 113,
+      "height": 167
+    },
+    {
+      "id": "mascara_corso",
+      "category": "folklore",
+      "file": "library/folklore/mascara_corso.png",
+      "width": 151,
+      "height": 144
+    },
+    {
+      "id": "pipa_colorida",
+      "category": "folklore",
+      "file": "library/folklore/pipa_colorida.png",
+      "width": 144,
+      "height": 154
+    },
+    {
+      "id": "piao_madeira",
+      "category": "folklore",
+      "file": "library/folklore/piao_madeira.png",
+      "width": 98,
+      "height": 127
+    },
+    {
+      "id": "bolinhas_gude",
+      "category": "folklore",
+      "file": "library/folklore/bolinhas_gude.png",
+      "width": 138,
+      "height": 139
+    },
+    {
+      "id": "baladeira",
+      "category": "folklore",
+      "file": "library/folklore/baladeira.png",
+      "width": 118,
+      "height": 140
+    },
+    {
+      "id": "carrinho_rolima",
+      "category": "folklore",
+      "file": "library/folklore/carrinho_rolima.png",
+      "width": 160,
+      "height": 121
+    },
+    {
+      "id": "jogo_domino",
+      "category": "folklore",
+      "file": "library/folklore/jogo_domino.png",
+      "width": 154,
+      "height": 122
+    },
+    {
+      "id": "tabuleiro_damas",
+      "category": "folklore",
+      "file": "library/folklore/tabuleiro_damas.png",
+      "width": 163,
+      "height": 108
+    },
+    {
+      "id": "violao_acustico",
+      "category": "folklore",
+      "file": "library/folklore/violao_acustico.png",
+      "width": 154,
+      "height": 157
+    },
+    {
+      "id": "radio_am_96",
+      "category": "folklore",
+      "file": "library/folklore/radio_am_96.png",
+      "width": 132,
+      "height": 136
+    },
+    {
+      "id": "sino_igreja",
+      "category": "folklore",
+      "file": "library/folklore/sino_igreja.png",
+      "width": 112,
+      "height": 155
+    },
+    {
+      "id": "canoa_parnaiba",
+      "category": "folklore",
+      "file": "library/folklore/canoa_parnaiba.png",
+      "width": 158,
+      "height": 111
+    },
+    {
+      "id": "fusca_amarelo",
+      "category": "vehicles",
+      "file": "library/vehicles/fusca_amarelo.png",
+      "width": 162,
+      "height": 92
+    },
+    {
+      "id": "vw_gol_quadrado",
+      "category": "vehicles",
+      "file": "library/vehicles/vw_gol_quadrado.png",
+      "width": 161,
+      "height": 91
+    },
+    {
+      "id": "fiat_palio_verde",
+      "category": "vehicles",
+      "file": "library/vehicles/fiat_palio_verde.png",
+      "width": 159,
+      "height": 91
+    },
+    {
+      "id": "chevette_azul",
+      "category": "vehicles",
+      "file": "library/vehicles/chevette_azul.png",
+      "width": 174,
+      "height": 89
+    },
+    {
+      "id": "ford_escort_prata",
+      "category": "vehicles",
+      "file": "library/vehicles/ford_escort_prata.png",
+      "width": 170,
+      "height": 89
+    },
+    {
+      "id": "pickup_d20_vermelha",
+      "category": "vehicles",
+      "file": "library/vehicles/pickup_d20_vermelha.png",
+      "width": 175,
+      "height": 100
+    },
+    {
+      "id": "kombi_escolar",
+      "category": "vehicles",
+      "file": "library/vehicles/kombi_escolar.png",
+      "width": 170,
+      "height": 109
+    },
+    {
+      "id": "taxi_teresina",
+      "category": "vehicles",
+      "file": "library/vehicles/taxi_teresina.png",
+      "width": 173,
+      "height": 92
+    },
+    {
+      "id": "viatura_pm",
+      "category": "vehicles",
+      "file": "library/vehicles/viatura_pm.png",
+      "width": 174,
+      "height": 94
+    },
+    {
+      "id": "caminhao_gas",
+      "category": "vehicles",
+      "file": "library/vehicles/caminhao_gas.png",
+      "width": 171,
+      "height": 101
+    },
+    {
+      "id": "caminhao_pipa",
+      "category": "vehicles",
+      "file": "library/vehicles/caminhao_pipa.png",
+      "width": 171,
+      "height": 114
+    },
+    {
+      "id": "caminhao_feira",
+      "category": "vehicles",
+      "file": "library/vehicles/caminhao_feira.png",
+      "width": 176,
+      "height": 106
+    },
+    {
+      "id": "bmx_caloi_cross",
+      "category": "vehicles",
+      "file": "library/vehicles/bmx_caloi_cross.png",
+      "width": 142,
+      "height": 113
+    },
+    {
+      "id": "bike_barra_azul",
+      "category": "vehicles",
+      "file": "library/vehicles/bike_barra_azul.png",
+      "width": 148,
+      "height": 108
+    },
+    {
+      "id": "moto_yamaha_rx",
+      "category": "vehicles",
+      "file": "library/vehicles/moto_yamaha_rx.png",
+      "width": 140,
+      "height": 114
+    },
+    {
+      "id": "moto_taxi_amarela",
+      "category": "vehicles",
+      "file": "library/vehicles/moto_taxi_amarela.png",
+      "width": 137,
+      "height": 112
+    },
+    {
+      "id": "carrinho_mao",
+      "category": "vehicles",
+      "file": "library/vehicles/carrinho_mao.png",
+      "width": 135,
+      "height": 98
+    },
+    {
+      "id": "carroca_tradicional",
+      "category": "vehicles",
+      "file": "library/vehicles/carroca_tradicional.png",
+      "width": 168,
+      "height": 104
+    },
+    {
+      "id": "onibus_401_verde",
+      "category": "vehicles",
+      "file": "library/vehicles/onibus_401_verde.png",
+      "width": 172,
+      "height": 110
+    },
+    {
+      "id": "onibus_405_laranja",
+      "category": "vehicles",
+      "file": "library/vehicles/onibus_405_laranja.png",
+      "width": 172,
+      "height": 110
+    },
+    {
+      "id": "trem_metro_teresina",
+      "category": "vehicles",
+      "file": "library/vehicles/trem_metro_teresina.png",
+      "width": 169,
+      "height": 108
+    },
+    {
+      "id": "barco_pesca_parnaiba",
+      "category": "vehicles",
+      "file": "library/vehicles/barco_pesca_parnaiba.png",
+      "width": 168,
+      "height": 98
+    },
+    {
+      "id": "canoa_remo",
+      "category": "vehicles",
+      "file": "library/vehicles/canoa_remo.png",
+      "width": 152,
+      "height": 74
+    },
+    {
+      "id": "balsa_rio",
+      "category": "vehicles",
+      "file": "library/vehicles/balsa_rio.png",
+      "width": 178,
+      "height": 86
+    },
+    {
+      "id": "aviao_boeing_737",
+      "category": "vehicles",
+      "file": "library/vehicles/aviao_boeing_737.png",
+      "width": 171,
+      "height": 97
+    },
+    {
+      "id": "barbearia",
+      "category": "buildings",
+      "file": "library/buildings/barbearia.png",
+      "width": 193,
+      "height": 159
+    },
+    {
+      "id": "borracharia",
+      "category": "buildings",
+      "file": "library/buildings/borracharia.png",
+      "width": 206,
+      "height": 163
+    },
+    {
+      "id": "sorveteria_bairro",
+      "category": "buildings",
+      "file": "library/buildings/sorveteria_bairro.png",
+      "width": 192,
+      "height": 205
+    },
+    {
+      "id": "sacolao",
+      "category": "buildings",
+      "file": "library/buildings/sacolao.png",
+      "width": 208,
+      "height": 183
+    },
+    {
+      "id": "casa_azul_cobogo",
+      "category": "buildings",
+      "file": "library/buildings/casa_azul_cobogo.png",
+      "width": 219,
+      "height": 158
+    },
+    {
+      "id": "casa_rosa_varanda",
+      "category": "buildings",
+      "file": "library/buildings/casa_rosa_varanda.png",
+      "width": 218,
+      "height": 170
+    },
+    {
+      "id": "casa_verde_terracota",
+      "category": "buildings",
+      "file": "library/buildings/casa_verde_terracota.png",
+      "width": 216,
+      "height": 150
+    },
+    {
+      "id": "sobrado_amarelo",
+      "category": "buildings",
+      "file": "library/buildings/sobrado_amarelo.png",
+      "width": 190,
+      "height": 219
+    },
+    {
+      "id": "quitanda_esquina",
+      "category": "buildings",
+      "file": "library/buildings/quitanda_esquina.png",
+      "width": 208,
+      "height": 171
+    },
+    {
+      "id": "fliperama_neon_96",
+      "category": "buildings",
+      "file": "library/buildings/fliperama_neon_96.png",
+      "width": 202,
+      "height": 152
+    },
+    {
+      "id": "escola_estadual",
+      "category": "buildings",
+      "file": "library/buildings/escola_estadual.png",
+      "width": 232,
+      "height": 183
+    },
+    {
+      "id": "posto_saude",
+      "category": "buildings",
+      "file": "library/buildings/posto_saude.png",
+      "width": 208,
+      "height": 167
+    },
+    {
+      "id": "farmacia_popular",
+      "category": "buildings",
+      "file": "library/buildings/farmacia_popular.png",
+      "width": 205,
+      "height": 160
+    },
+    {
+      "id": "clube_dos_diarios",
+      "category": "buildings",
+      "file": "library/buildings/clube_dos_diarios.png",
+      "width": 226,
+      "height": 191
+    },
+    {
+      "id": "mirante_rio",
+      "category": "buildings",
+      "file": "library/buildings/mirante_rio.png",
+      "width": 216,
+      "height": 196
+    },
+    {
+      "id": "quiosque_palha",
+      "category": "buildings",
+      "file": "library/buildings/quiosque_palha.png",
+      "width": 219,
+      "height": 176
+    },
+    {
+      "id": "menino_bola",
+      "category": "npcs",
+      "file": "library/npcs/menino_bola.png",
+      "width": 103,
+      "height": 192
+    },
+    {
+      "id": "menina_pipa",
+      "category": "npcs",
+      "file": "library/npcs/menina_pipa.png",
+      "width": 167,
+      "height": 205
+    },
+    {
+      "id": "vendedor_cajuina",
+      "category": "npcs",
+      "file": "library/npcs/vendedor_cajuina.png",
+      "width": 115,
+      "height": 201
+    },
+    {
+      "id": "dona_casa_feira",
+      "category": "npcs",
+      "file": "library/npcs/dona_casa_feira.png",
+      "width": 106,
+      "height": 195
+    },
+    {
+      "id": "barbeiro",
+      "category": "npcs",
+      "file": "library/npcs/barbeiro.png",
+      "width": 124,
+      "height": 201
+    },
+    {
+      "id": "bombeiro",
+      "category": "npcs",
+      "file": "library/npcs/bombeiro.png",
+      "width": 110,
+      "height": 209
+    },
+    {
+      "id": "pescador_poty",
+      "category": "npcs",
+      "file": "library/npcs/pescador_poty.png",
+      "width": 158,
+      "height": 208
+    },
+    {
+      "id": "vendedor_rede",
+      "category": "npcs",
+      "file": "library/npcs/vendedor_rede.png",
+      "width": 119,
+      "height": 203
+    },
+    {
+      "id": "estudante_ufpi",
+      "category": "npcs",
+      "file": "library/npcs/estudante_ufpi.png",
+      "width": 98,
+      "height": 203
+    },
+    {
+      "id": "professor_historia",
+      "category": "npcs",
+      "file": "library/npcs/professor_historia.png",
+      "width": 100,
+      "height": 203
+    },
+    {
+      "id": "lavadeira_rio",
+      "category": "npcs",
+      "file": "library/npcs/lavadeira_rio.png",
+      "width": 127,
+      "height": 199
+    },
+    {
+      "id": "garcom_pizzaria",
+      "category": "npcs",
+      "file": "library/npcs/garcom_pizzaria.png",
+      "width": 119,
+      "height": 202
+    },
+    {
+      "id": "taxista",
+      "category": "npcs",
+      "file": "library/npcs/taxista.png",
+      "width": 110,
+      "height": 201
+    },
+    {
+      "id": "corredor_orla",
+      "category": "npcs",
+      "file": "library/npcs/corredor_orla.png",
+      "width": 100,
+      "height": 202
+    },
+    {
+      "id": "vovo_com_leque",
+      "category": "npcs",
+      "file": "library/npcs/vovo_com_leque.png",
+      "width": 125,
+      "height": 194
+    },
+    {
+      "id": "menino_ciclista",
+      "category": "npcs",
+      "file": "library/npcs/menino_ciclista.png",
+      "width": 84,
+      "height": 190
+    },
+    {
+      "id": "tile_pedra_portuguesa",
+      "category": "tiles",
+      "file": "library/tiles/tile_pedra_portuguesa.png",
+      "width": 219,
+      "height": 219
+    },
+    {
+      "id": "tile_calcada_ladrilho",
+      "category": "tiles",
+      "file": "library/tiles/tile_calcada_ladrilho.png",
+      "width": 220,
+      "height": 219
+    },
+    {
+      "id": "tile_asfalto",
+      "category": "tiles",
+      "file": "library/tiles/tile_asfalto.png",
+      "width": 219,
+      "height": 219
+    },
+    {
+      "id": "tile_faixa_pedestre",
+      "category": "tiles",
+      "file": "library/tiles/tile_faixa_pedestre.png",
+      "width": 219,
+      "height": 219
+    },
+    {
+      "id": "tile_terra_batida",
+      "category": "tiles",
+      "file": "library/tiles/tile_terra_batida.png",
+      "width": 219,
+      "height": 220
+    },
+    {
+      "id": "tile_grama_seca",
+      "category": "tiles",
+      "file": "library/tiles/tile_grama_seca.png",
+      "width": 220,
+      "height": 220
+    },
+    {
+      "id": "tile_grama_verde",
+      "category": "tiles",
+      "file": "library/tiles/tile_grama_verde.png",
+      "width": 220,
+      "height": 220
+    },
+    {
+      "id": "tile_rio_poty",
+      "category": "tiles",
+      "file": "library/tiles/tile_rio_poty.png",
+      "width": 219,
+      "height": 220
+    },
+    {
+      "id": "tile_rio_parnaiba",
+      "category": "tiles",
+      "file": "library/tiles/tile_rio_parnaiba.png",
+      "width": 219,
+      "height": 219
+    },
+    {
+      "id": "tile_vermelhao",
+      "category": "tiles",
+      "file": "library/tiles/tile_vermelhao.png",
+      "width": 219,
+      "height": 219
+    },
+    {
+      "id": "tile_taco_madeira",
+      "category": "tiles",
+      "file": "library/tiles/tile_taco_madeira.png",
+      "width": 221,
+      "height": 220
+    },
+    {
+      "id": "tile_azulejo_cozinha",
+      "category": "tiles",
+      "file": "library/tiles/tile_azulejo_cozinha.png",
+      "width": 219,
+      "height": 219
+    },
+    {
+      "id": "tile_marmore_hospital",
+      "category": "tiles",
+      "file": "library/tiles/tile_marmore_hospital.png",
+      "width": 219,
+      "height": 219
+    },
+    {
+      "id": "tile_parede_chapisco",
+      "category": "tiles",
+      "file": "library/tiles/tile_parede_chapisco.png",
+      "width": 219,
+      "height": 219
+    },
+    {
+      "id": "tile_tijolo_aparente",
+      "category": "tiles",
+      "file": "library/tiles/tile_tijolo_aparente.png",
+      "width": 220,
+      "height": 219
+    },
+    {
+      "id": "tile_cobogo",
+      "category": "tiles",
+      "file": "library/tiles/tile_cobogo.png",
+      "width": 219,
+      "height": 219
+    },
+    {
+      "id": "cacho_banana",
+      "category": "market_goods",
+      "file": "library/market_goods/cacho_banana.png",
+      "width": 136,
+      "height": 128
+    },
+    {
+      "id": "abacaxi",
+      "category": "market_goods",
+      "file": "library/market_goods/abacaxi.png",
+      "width": 76,
+      "height": 148
+    },
+    {
+      "id": "melancia",
+      "category": "market_goods",
+      "file": "library/market_goods/melancia.png",
+      "width": 135,
+      "height": 115
+    },
+    {
+      "id": "mamao",
+      "category": "market_goods",
+      "file": "library/market_goods/mamao.png",
+      "width": 124,
+      "height": 127
+    },
+    {
+      "id": "laranjas",
+      "category": "market_goods",
+      "file": "library/market_goods/laranjas.png",
+      "width": 132,
+      "height": 122
+    },
+    {
+      "id": "limoes",
+      "category": "market_goods",
+      "file": "library/market_goods/limoes.png",
+      "width": 133,
+      "height": 120
+    },
+    {
+      "id": "maracuja",
+      "category": "market_goods",
+      "file": "library/market_goods/maracuja.png",
+      "width": 104,
+      "height": 123
+    },
+    {
+      "id": "goiaba",
+      "category": "market_goods",
+      "file": "library/market_goods/goiaba.png",
+      "width": 134,
+      "height": 128
+    },
+    {
+      "id": "caju_fruta",
+      "category": "market_goods",
+      "file": "library/market_goods/caju_fruta.png",
+      "width": 107,
+      "height": 133
+    },
+    {
+      "id": "macaxeira",
+      "category": "market_goods",
+      "file": "library/market_goods/macaxeira.png",
+      "width": 137,
+      "height": 117
+    },
+    {
+      "id": "jerimum",
+      "category": "market_goods",
+      "file": "library/market_goods/jerimum.png",
+      "width": 129,
+      "height": 116
+    },
+    {
+      "id": "feijao_verde",
+      "category": "market_goods",
+      "file": "library/market_goods/feijao_verde.png",
+      "width": 143,
+      "height": 135
+    },
+    {
+      "id": "saco_arroz_5kg",
+      "category": "market_goods",
+      "file": "library/market_goods/saco_arroz_5kg.png",
+      "width": 137,
+      "height": 136
+    },
+    {
+      "id": "saco_farinha",
+      "category": "market_goods",
+      "file": "library/market_goods/saco_farinha.png",
+      "width": 116,
+      "height": 137
+    },
+    {
+      "id": "azeite_dende",
+      "category": "market_goods",
+      "file": "library/market_goods/azeite_dende.png",
+      "width": 70,
+      "height": 137
+    },
+    {
+      "id": "manteiga_da_terra",
+      "category": "market_goods",
+      "file": "library/market_goods/manteiga_da_terra.png",
+      "width": 89,
+      "height": 134
+    },
+    {
+      "id": "rapadura",
+      "category": "market_goods",
+      "file": "library/market_goods/rapadura.png",
+      "width": 136,
+      "height": 101
+    },
+    {
+      "id": "queijo_coalho",
+      "category": "market_goods",
+      "file": "library/market_goods/queijo_coalho.png",
+      "width": 140,
+      "height": 139
+    },
+    {
+      "id": "carne_de_sol",
+      "category": "market_goods",
+      "file": "library/market_goods/carne_de_sol.png",
+      "width": 141,
+      "height": 103
+    },
+    {
+      "id": "pimenta_cheiro",
+      "category": "market_goods",
+      "file": "library/market_goods/pimenta_cheiro.png",
+      "width": 136,
+      "height": 132
+    },
+    {
+      "id": "cheiro_verde",
+      "category": "market_goods",
+      "file": "library/market_goods/cheiro_verde.png",
+      "width": 135,
+      "height": 138
+    },
+    {
+      "id": "bandeja_ovos",
+      "category": "market_goods",
+      "file": "library/market_goods/bandeja_ovos.png",
+      "width": 142,
+      "height": 130
+    },
+    {
+      "id": "pacote_cafe",
+      "category": "market_goods",
+      "file": "library/market_goods/pacote_cafe.png",
+      "width": 88,
+      "height": 136
+    },
+    {
+      "id": "leite_saquinho_96",
+      "category": "market_goods",
+      "file": "library/market_goods/leite_saquinho_96.png",
+      "width": 126,
+      "height": 140
+    },
+    {
+      "id": "saco_acucar",
+      "category": "market_goods",
+      "file": "library/market_goods/saco_acucar.png",
+      "width": 129,
+      "height": 129
+    },
+    {
+      "id": "maleta_primeiros_socorros",
+      "category": "hospital_props",
+      "file": "library/hospital_props/maleta_primeiros_socorros.png",
+      "width": 130,
+      "height": 117
+    },
+    {
+      "id": "estetoscopio",
+      "category": "hospital_props",
+      "file": "library/hospital_props/estetoscopio.png",
+      "width": 116,
+      "height": 136
+    },
+    {
+      "id": "termometro_medico",
+      "category": "hospital_props",
+      "file": "library/hospital_props/termometro_medico.png",
+      "width": 124,
+      "height": 126
+    },
+    {
+      "id": "seringa",
+      "category": "hospital_props",
+      "file": "library/hospital_props/seringa.png",
+      "width": 130,
+      "height": 132
+    },
+    {
+      "id": "frasco_remedio",
+      "category": "hospital_props",
+      "file": "library/hospital_props/frasco_remedio.png",
+      "width": 62,
+      "height": 129
+    },
+    {
+      "id": "caixa_comprimidos",
+      "category": "hospital_props",
+      "file": "library/hospital_props/caixa_comprimidos.png",
+      "width": 156,
+      "height": 96
+    },
+    {
+      "id": "suporte_soro",
+      "category": "hospital_props",
+      "file": "library/hospital_props/suporte_soro.png",
+      "width": 77,
+      "height": 174
+    },
+    {
+      "id": "cadeira_rodas",
+      "category": "hospital_props",
+      "file": "library/hospital_props/cadeira_rodas.png",
+      "width": 156,
+      "height": 159
+    },
+    {
+      "id": "muletas",
+      "category": "hospital_props",
+      "file": "library/hospital_props/muletas.png",
+      "width": 116,
+      "height": 169
+    },
+    {
+      "id": "balanca_medica",
+      "category": "hospital_props",
+      "file": "library/hospital_props/balanca_medica.png",
+      "width": 101,
+      "height": 172
+    },
+    {
+      "id": "armario_remedios",
+      "category": "hospital_props",
+      "file": "library/hospital_props/armario_remedios.png",
+      "width": 123,
+      "height": 159
+    },
+    {
+      "id": "prontuario_clinico",
+      "category": "hospital_props",
+      "file": "library/hospital_props/prontuario_clinico.png",
+      "width": 100,
+      "height": 147
+    },
+    {
+      "id": "monitor_cardiaco_96",
+      "category": "hospital_props",
+      "file": "library/hospital_props/monitor_cardiaco_96.png",
+      "width": 140,
+      "height": 139
+    },
+    {
+      "id": "negatoscopio_raiox",
+      "category": "hospital_props",
+      "file": "library/hospital_props/negatoscopio_raiox.png",
+      "width": 152,
+      "height": 117
+    },
+    {
+      "id": "lixeira_hospitalar",
+      "category": "hospital_props",
+      "file": "library/hospital_props/lixeira_hospitalar.png",
+      "width": 92,
+      "height": 154
+    },
+    {
+      "id": "biombo_medico",
+      "category": "hospital_props",
+      "file": "library/hospital_props/biombo_medico.png",
+      "width": 169,
+      "height": 157
+    },
+    {
+      "id": "cadeiras_espera",
+      "category": "hospital_props",
+      "file": "library/hospital_props/cadeiras_espera.png",
+      "width": 164,
+      "height": 133
+    },
+    {
+      "id": "relogio_hospital",
+      "category": "hospital_props",
+      "file": "library/hospital_props/relogio_hospital.png",
+      "width": 126,
+      "height": 127
+    },
+    {
+      "id": "placa_silencio",
+      "category": "hospital_props",
+      "file": "library/hospital_props/placa_silencio.png",
+      "width": 135,
+      "height": 102
+    },
+    {
+      "id": "placa_emergencia",
+      "category": "hospital_props",
+      "file": "library/hospital_props/placa_emergencia.png",
+      "width": 135,
+      "height": 85
+    },
+    {
+      "id": "extintor_incendio",
+      "category": "hospital_props",
+      "file": "library/hospital_props/extintor_incendio.png",
+      "width": 87,
+      "height": 157
+    },
+    {
+      "id": "garrafa_termica_enfermeiro",
+      "category": "hospital_props",
+      "file": "library/hospital_props/garrafa_termica_enfermeiro.png",
+      "width": 87,
+      "height": 150
+    },
+    {
+      "id": "bandeja_inox",
+      "category": "hospital_props",
+      "file": "library/hospital_props/bandeja_inox.png",
+      "width": 167,
+      "height": 107
+    },
+    {
+      "id": "vaso_espada_sao_jorge",
+      "category": "hospital_props",
+      "file": "library/hospital_props/vaso_espada_sao_jorge.png",
+      "width": 92,
+      "height": 161
+    },
+    {
+      "id": "mascara_cirurgica",
+      "category": "hospital_props",
+      "file": "library/hospital_props/mascara_cirurgica.png",
+      "width": 130,
+      "height": 105
+    },
+    {
+      "id": "mochila_96",
+      "category": "school_90s",
+      "file": "library/school_90s/mochila_96.png",
+      "width": 122,
+      "height": 131
+    },
+    {
+      "id": "caderno_espiral",
+      "category": "school_90s",
+      "file": "library/school_90s/caderno_espiral.png",
+      "width": 139,
+      "height": 109
+    },
+    {
+      "id": "caixa_lapis_cor",
+      "category": "school_90s",
+      "file": "library/school_90s/caixa_lapis_cor.png",
+      "width": 136,
+      "height": 116
+    },
+    {
+      "id": "borracha_azul_vermelha",
+      "category": "school_90s",
+      "file": "library/school_90s/borracha_azul_vermelha.png",
+      "width": 121,
+      "height": 86
+    },
+    {
+      "id": "apontador",
+      "category": "school_90s",
+      "file": "library/school_90s/apontador.png",
+      "width": 97,
+      "height": 88
+    },
+    {
+      "id": "regua_madeira",
+      "category": "school_90s",
+      "file": "library/school_90s/regua_madeira.png",
+      "width": 148,
+      "height": 35
+    },
+    {
+      "id": "globo_terrestre",
+      "category": "school_90s",
+      "file": "library/school_90s/globo_terrestre.png",
+      "width": 101,
+      "height": 139
+    },
+    {
+      "id": "pilha_livros",
+      "category": "school_90s",
+      "file": "library/school_90s/pilha_livros.png",
+      "width": 130,
+      "height": 116
+    },
+    {
+      "id": "dicionario",
+      "category": "school_90s",
+      "file": "library/school_90s/dicionario.png",
+      "width": 133,
+      "height": 107
+    },
+    {
+      "id": "enciclopedia_barsa",
+      "category": "school_90s",
+      "file": "library/school_90s/enciclopedia_barsa.png",
+      "width": 119,
+      "height": 125
+    },
+    {
+      "id": "lancheira_96",
+      "category": "school_90s",
+      "file": "library/school_90s/lancheira_96.png",
+      "width": 129,
+      "height": 113
+    },
+    {
+      "id": "garrafinha_escolar",
+      "category": "school_90s",
+      "file": "library/school_90s/garrafinha_escolar.png",
+      "width": 72,
+      "height": 135
+    },
+    {
+      "id": "bola_volei",
+      "category": "school_90s",
+      "file": "library/school_90s/bola_volei.png",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "id": "bola_basquete",
+      "category": "school_90s",
+      "file": "library/school_90s/bola_basquete.png",
+      "width": 111,
+      "height": 111
+    },
+    {
+      "id": "rede_ping_pong",
+      "category": "school_90s",
+      "file": "library/school_90s/rede_ping_pong.png",
+      "width": 149,
+      "height": 63
+    },
+    {
+      "id": "raquete_ping_pong",
+      "category": "school_90s",
+      "file": "library/school_90s/raquete_ping_pong.png",
+      "width": 116,
+      "height": 119
+    },
+    {
+      "id": "trofeu_escolar",
+      "category": "school_90s",
+      "file": "library/school_90s/trofeu_escolar.png",
+      "width": 106,
+      "height": 130
+    },
+    {
+      "id": "bandeira_brasil",
+      "category": "school_90s",
+      "file": "library/school_90s/bandeira_brasil.png",
+      "width": 116,
+      "height": 129
+    },
+    {
+      "id": "bandeira_piaui",
+      "category": "school_90s",
+      "file": "library/school_90s/bandeira_piaui.png",
+      "width": 115,
+      "height": 129
+    },
+    {
+      "id": "mapa_brasil_parede",
+      "category": "school_90s",
+      "file": "library/school_90s/mapa_brasil_parede.png",
+      "width": 118,
+      "height": 137
+    },
+    {
+      "id": "apagador_giz",
+      "category": "school_90s",
+      "file": "library/school_90s/apagador_giz.png",
+      "width": 122,
+      "height": 80
+    },
+    {
+      "id": "pc_bege_1996",
+      "category": "school_90s",
+      "file": "library/school_90s/pc_bege_1996.png",
+      "width": 139,
+      "height": 136
+    },
+    {
+      "id": "disquete_35",
+      "category": "school_90s",
+      "file": "library/school_90s/disquete_35.png",
+      "width": 104,
+      "height": 104
+    },
+    {
+      "id": "impressora_matricial",
+      "category": "school_90s",
+      "file": "library/school_90s/impressora_matricial.png",
+      "width": 132,
+      "height": 122
+    },
+    {
+      "id": "estante_biblioteca",
+      "category": "school_90s",
+      "file": "library/school_90s/estante_biblioteca.png",
+      "width": 103,
+      "height": 134
+    },
+    {
+      "id": "caixa_pizza_aberta",
+      "category": "party_rituals",
+      "file": "library/party_rituals/caixa_pizza_aberta.png",
+      "width": 156,
+      "height": 159
+    },
+    {
+      "id": "pilha_caixas_pizza",
+      "category": "party_rituals",
+      "file": "library/party_rituals/pilha_caixas_pizza.png",
+      "width": 153,
+      "height": 134
+    },
+    {
+      "id": "forno_lenha_pizza",
+      "category": "party_rituals",
+      "file": "library/party_rituals/forno_lenha_pizza.png",
+      "width": 156,
+      "height": 135
+    },
+    {
+      "id": "pa_pizza_madeira",
+      "category": "party_rituals",
+      "file": "library/party_rituals/pa_pizza_madeira.png",
+      "width": 148,
+      "height": 146
+    },
+    {
+      "id": "galheteiro",
+      "category": "party_rituals",
+      "file": "library/party_rituals/galheteiro.png",
+      "width": 103,
+      "height": 149
+    },
+    {
+      "id": "guardanapeiro_inox",
+      "category": "party_rituals",
+      "file": "library/party_rituals/guardanapeiro_inox.png",
+      "width": 111,
+      "height": 135
+    },
+    {
+      "id": "copo_americano",
+      "category": "party_rituals",
+      "file": "library/party_rituals/copo_americano.png",
+      "width": 86,
+      "height": 134
+    },
+    {
+      "id": "garrafa_no_gelo",
+      "category": "party_rituals",
+      "file": "library/party_rituals/garrafa_no_gelo.png",
+      "width": 96,
+      "height": 157
+    },
+    {
+      "id": "caixa_isopor_churrasco",
+      "category": "party_rituals",
+      "file": "library/party_rituals/caixa_isopor_churrasco.png",
+      "width": 145,
+      "height": 147
+    },
+    {
+      "id": "saco_carvao",
+      "category": "party_rituals",
+      "file": "library/party_rituals/saco_carvao.png",
+      "width": 105,
+      "height": 150
+    },
+    {
+      "id": "espeto_duplo_inox",
+      "category": "party_rituals",
+      "file": "library/party_rituals/espeto_duplo_inox.png",
+      "width": 157,
+      "height": 154
+    },
+    {
+      "id": "tabua_picanha",
+      "category": "party_rituals",
+      "file": "library/party_rituals/tabua_picanha.png",
+      "width": 167,
+      "height": 123
+    },
+    {
+      "id": "tigela_farofa",
+      "category": "party_rituals",
+      "file": "library/party_rituals/tigela_farofa.png",
+      "width": 138,
+      "height": 109
+    },
+    {
+      "id": "tigela_vinagrete",
+      "category": "party_rituals",
+      "file": "library/party_rituals/tigela_vinagrete.png",
+      "width": 139,
+      "height": 109
+    },
+    {
+      "id": "balde_gelo",
+      "category": "party_rituals",
+      "file": "library/party_rituals/balde_gelo.png",
+      "width": 117,
+      "height": 149
+    },
+    {
+      "id": "mesa_plastico_churrasco",
+      "category": "party_rituals",
+      "file": "library/party_rituals/mesa_plastico_churrasco.png",
+      "width": 149,
+      "height": 150
+    },
+    {
+      "id": "caixa_som_96",
+      "category": "party_rituals",
+      "file": "library/party_rituals/caixa_som_96.png",
+      "width": 106,
+      "height": 152
+    },
+    {
+      "id": "cadeira_praia_dobravel",
+      "category": "party_rituals",
+      "file": "library/party_rituals/cadeira_praia_dobravel.png",
+      "width": 122,
+      "height": 150
+    },
+    {
+      "id": "varal_bandeirinhas",
+      "category": "party_rituals",
+      "file": "library/party_rituals/varal_bandeirinhas.png",
+      "width": 167,
+      "height": 123
+    },
+    {
+      "id": "pao_de_alho",
+      "category": "party_rituals",
+      "file": "library/party_rituals/pao_de_alho.png",
+      "width": 155,
+      "height": 119
+    },
+    {
+      "id": "bisnagas_molho",
+      "category": "party_rituals",
+      "file": "library/party_rituals/bisnagas_molho.png",
+      "width": 120,
+      "height": 134
+    },
+    {
+      "id": "tigela_batata_palha",
+      "category": "party_rituals",
+      "file": "library/party_rituals/tigela_batata_palha.png",
+      "width": 138,
+      "height": 114
+    },
+    {
+      "id": "panela_salsicha",
+      "category": "party_rituals",
+      "file": "library/party_rituals/panela_salsicha.png",
+      "width": 168,
+      "height": 120
+    },
+    {
+      "id": "hotdog_no_saquinho",
+      "category": "party_rituals",
+      "file": "library/party_rituals/hotdog_no_saquinho.png",
+      "width": 171,
+      "height": 123
+    },
+    {
+      "id": "guarana_2l_96",
+      "category": "party_rituals",
+      "file": "library/party_rituals/guarana_2l_96.png",
+      "width": 57,
+      "height": 157
+    },
+    {
+      "id": "telefone_teclas_96",
+      "category": "household_90s",
+      "file": "library/household_90s/telefone_teclas_96.png",
+      "width": 158,
+      "height": 112
+    },
+    {
+      "id": "antena_espinha_peixe",
+      "category": "household_90s",
+      "file": "library/household_90s/antena_espinha_peixe.png",
+      "width": 156,
+      "height": 124
+    },
+    {
+      "id": "antena_parabolica",
+      "category": "household_90s",
+      "file": "library/household_90s/antena_parabolica.png",
+      "width": 151,
+      "height": 144
+    },
+    {
+      "id": "videocassete_vcr",
+      "category": "household_90s",
+      "file": "library/household_90s/videocassete_vcr.png",
+      "width": 158,
+      "height": 81
+    },
+    {
+      "id": "toca_discos_vinil",
+      "category": "household_90s",
+      "file": "library/household_90s/toca_discos_vinil.png",
+      "width": 157,
+      "height": 101
+    },
+    {
+      "id": "disco_vinil_lp",
+      "category": "household_90s",
+      "file": "library/household_90s/disco_vinil_lp.png",
+      "width": 133,
+      "height": 134
+    },
+    {
+      "id": "radio_relogio_led",
+      "category": "household_90s",
+      "file": "library/household_90s/radio_relogio_led.png",
+      "width": 148,
+      "height": 97
+    },
+    {
+      "id": "abajur_mesa",
+      "category": "household_90s",
+      "file": "library/household_90s/abajur_mesa.png",
+      "width": 91,
+      "height": 136
+    },
+    {
+      "id": "tapete_croche",
+      "category": "household_90s",
+      "file": "library/household_90s/tapete_croche.png",
+      "width": 155,
+      "height": 119
+    },
+    {
+      "id": "cortina_renda",
+      "category": "household_90s",
+      "file": "library/household_90s/cortina_renda.png",
+      "width": 141,
+      "height": 140
+    },
+    {
+      "id": "espelho_oval",
+      "category": "household_90s",
+      "file": "library/household_90s/espelho_oval.png",
+      "width": 116,
+      "height": 156
+    },
+    {
+      "id": "quadro_por_do_sol",
+      "category": "household_90s",
+      "file": "library/household_90s/quadro_por_do_sol.png",
+      "width": 142,
+      "height": 117
+    },
+    {
+      "id": "folhinha_1996",
+      "category": "household_90s",
+      "file": "library/household_90s/folhinha_1996.png",
+      "width": 110,
+      "height": 126
+    },
+    {
+      "id": "vaso_flor_mesa",
+      "category": "household_90s",
+      "file": "library/household_90s/vaso_flor_mesa.png",
+      "width": 126,
+      "height": 154
+    },
+    {
+      "id": "chaveiro_chaves",
+      "category": "household_90s",
+      "file": "library/household_90s/chaveiro_chaves.png",
+      "width": 109,
+      "height": 128
+    },
+    {
+      "id": "carteira_couro",
+      "category": "household_90s",
+      "file": "library/household_90s/carteira_couro.png",
+      "width": 117,
+      "height": 106
+    },
+    {
+      "id": "moedas_real_96",
+      "category": "household_90s",
+      "file": "library/household_90s/moedas_real_96.png",
+      "width": 134,
+      "height": 103
+    },
+    {
+      "id": "nota_1_real_96",
+      "category": "household_90s",
+      "file": "library/household_90s/nota_1_real_96.png",
+      "width": 150,
+      "height": 75
+    },
+    {
+      "id": "relogio_digital_96",
+      "category": "household_90s",
+      "file": "library/household_90s/relogio_digital_96.png",
+      "width": 101,
+      "height": 141
+    },
+    {
+      "id": "oculos_escuros_96",
+      "category": "household_90s",
+      "file": "library/household_90s/oculos_escuros_96.png",
+      "width": 158,
+      "height": 79
+    },
+    {
+      "id": "bone_96",
+      "category": "household_90s",
+      "file": "library/household_90s/bone_96.png",
+      "width": 145,
+      "height": 111
+    },
+    {
+      "id": "chinelo_havaianas",
+      "category": "household_90s",
+      "file": "library/household_90s/chinelo_havaianas.png",
+      "width": 156,
+      "height": 108
+    },
+    {
+      "id": "tenis_lona_96",
+      "category": "household_90s",
+      "file": "library/household_90s/tenis_lona_96.png",
+      "width": 157,
+      "height": 108
+    },
+    {
+      "id": "lanterna_pilha",
+      "category": "household_90s",
+      "file": "library/household_90s/lanterna_pilha.png",
+      "width": 147,
+      "height": 115
+    },
+    {
+      "id": "guarda_chuva",
+      "category": "household_90s",
+      "file": "library/household_90s/guarda_chuva.png",
+      "width": 138,
+      "height": 137
+    },
+    {
+      "id": "badge_sol_40c",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_sol_40c.png",
+      "width": 151,
+      "height": 151
+    },
+    {
+      "id": "badge_chuva_caju",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_chuva_caju.png",
+      "width": 139,
+      "height": 130
+    },
+    {
+      "id": "badge_brisa",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_brisa.png",
+      "width": 139,
+      "height": 105
+    },
+    {
+      "id": "badge_noite",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_noite.png",
+      "width": 133,
+      "height": 130
+    },
+    {
+      "id": "badge_bicicleta",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_bicicleta.png",
+      "width": 150,
+      "height": 101
+    },
+    {
+      "id": "badge_onibus_706",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_onibus_706.png",
+      "width": 137,
+      "height": 147
+    },
+    {
+      "id": "badge_onibus_401",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_onibus_401.png",
+      "width": 138,
+      "height": 147
+    },
+    {
+      "id": "badge_onibus_405",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_onibus_405.png",
+      "width": 138,
+      "height": 147
+    },
+    {
+      "id": "badge_cartucho",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_cartucho.png",
+      "width": 139,
+      "height": 98
+    },
+    {
+      "id": "badge_trofeu_ouro",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_trofeu_ouro.png",
+      "width": 129,
+      "height": 134
+    },
+    {
+      "id": "badge_medalha_prata",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_medalha_prata.png",
+      "width": 88,
+      "height": 146
+    },
+    {
+      "id": "badge_coracao",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_coracao.png",
+      "width": 131,
+      "height": 118
+    },
+    {
+      "id": "badge_estrela_missao",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_estrela_missao.png",
+      "width": 140,
+      "height": 135
+    },
+    {
+      "id": "badge_exclamacao",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_exclamacao.png",
+      "width": 42,
+      "height": 136
+    },
+    {
+      "id": "badge_interrogacao",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_interrogacao.png",
+      "width": 86,
+      "height": 135
+    },
+    {
+      "id": "badge_bussola",
+      "category": "hud_badges",
+      "file": "library/hud_badges/badge_bussola.png",
+      "width": 144,
+      "height": 146
+    },
+    {
+      "id": "pin_praca",
+      "category": "hud_badges",
+      "file": "library/hud_badges/pin_praca.png",
+      "width": 115,
+      "height": 147
+    },
+    {
+      "id": "pin_theatro",
+      "category": "hud_badges",
+      "file": "library/hud_badges/pin_theatro.png",
+      "width": 116,
+      "height": 147
+    },
+    {
+      "id": "pin_rio",
+      "category": "hud_badges",
+      "file": "library/hud_badges/pin_rio.png",
+      "width": 115,
+      "height": 147
+    },
+    {
+      "id": "pin_estadio",
+      "category": "hud_badges",
+      "file": "library/hud_badges/pin_estadio.png",
+      "width": 114,
+      "height": 147
+    },
+    {
+      "id": "pin_hospital",
+      "category": "hud_badges",
+      "file": "library/hud_badges/pin_hospital.png",
+      "width": 116,
+      "height": 147
+    },
+    {
+      "id": "pin_csu",
+      "category": "hud_badges",
+      "file": "library/hud_badges/pin_csu.png",
+      "width": 115,
+      "height": 147
+    },
+    {
+      "id": "pin_locadora",
+      "category": "hud_badges",
+      "file": "library/hud_badges/pin_locadora.png",
+      "width": 116,
+      "height": 147
+    },
+    {
+      "id": "pin_pizzaria",
+      "category": "hud_badges",
+      "file": "library/hud_badges/pin_pizzaria.png",
+      "width": 115,
+      "height": 148
+    },
+    {
+      "id": "pin_churrasco",
+      "category": "hud_badges",
+      "file": "library/hud_badges/pin_churrasco.png",
+      "width": 116,
+      "height": 147
+    },
+    {
+      "id": "box_racing",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_racing.png",
+      "width": 179,
+      "height": 145
+    },
+    {
+      "id": "box_brawler",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_brawler.png",
+      "width": 179,
+      "height": 145
+    },
+    {
+      "id": "box_hover_race",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_hover_race.png",
+      "width": 178,
+      "height": 145
+    },
+    {
+      "id": "box_soccer",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_soccer.png",
+      "width": 179,
+      "height": 145
+    },
+    {
+      "id": "box_flight",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_flight.png",
+      "width": 179,
+      "height": 145
+    },
+    {
+      "id": "box_coop_island",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_coop_island.png",
+      "width": 179,
+      "height": 196
+    },
+    {
+      "id": "box_bomber_party",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_bomber_party.png",
+      "width": 179,
+      "height": 196
+    },
+    {
+      "id": "box_kart",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_kart.png",
+      "width": 178,
+      "height": 196
+    },
+    {
+      "id": "box_western",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_western.png",
+      "width": 179,
+      "height": 195
+    },
+    {
+      "id": "box_time_rpg",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_time_rpg.png",
+      "width": 179,
+      "height": 196
+    },
+    {
+      "id": "box_cyber_robot",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_cyber_robot.png",
+      "width": 179,
+      "height": 149
+    },
+    {
+      "id": "box_rock_racing",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_rock_racing.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "box_cloud_world",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_cloud_world.png",
+      "width": 178,
+      "height": 150
+    },
+    {
+      "id": "box_jungle_ape",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_jungle_ape.png",
+      "width": 179,
+      "height": 149
+    },
+    {
+      "id": "box_world_fighter",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_world_fighter.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "box_magic_carpet",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_magic_carpet.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "box_emerald_sword",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_emerald_sword.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "box_vampire_castle",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_vampire_castle.png",
+      "width": 178,
+      "height": 150
+    },
+    {
+      "id": "box_star_hero",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_star_hero.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "box_alien_cavern",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_alien_cavern.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "box_starfighter",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_starfighter.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "box_blue_speedster",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_blue_speedster.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "box_dragon_arena",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_dragon_arena.png",
+      "width": 178,
+      "height": 150
+    },
+    {
+      "id": "box_subway_fight",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_subway_fight.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "box_block_puzzle",
+      "category": "cartridge_boxes",
+      "file": "library/cartridge_boxes/box_block_puzzle.png",
+      "width": 179,
+      "height": 150
+    },
+    {
+      "id": "pilar_ponte",
+      "category": "urban_park",
+      "file": "library/urban_park/pilar_ponte.png",
+      "width": 102,
+      "height": 150
+    },
+    {
+      "id": "trelica_ponte_metalica",
+      "category": "urban_park",
+      "file": "library/urban_park/trelica_ponte_metalica.png",
+      "width": 185,
+      "height": 154
+    },
+    {
+      "id": "balizador_orla",
+      "category": "urban_park",
+      "file": "library/urban_park/balizador_orla.png",
+      "width": 58,
+      "height": 104
+    },
+    {
+      "id": "pier_madeira_rio",
+      "category": "urban_park",
+      "file": "library/urban_park/pier_madeira_rio.png",
+      "width": 165,
+      "height": 125
+    },
+    {
+      "id": "coreto_praca",
+      "category": "urban_park",
+      "file": "library/urban_park/coreto_praca.png",
+      "width": 135,
+      "height": 165
+    },
+    {
+      "id": "pedestal_estatua",
+      "category": "urban_park",
+      "file": "library/urban_park/pedestal_estatua.png",
+      "width": 104,
+      "height": 163
+    },
+    {
+      "id": "fonte_praca",
+      "category": "urban_park",
+      "file": "library/urban_park/fonte_praca.png",
+      "width": 166,
+      "height": 144
+    },
+    {
+      "id": "poste_ornamental",
+      "category": "urban_park",
+      "file": "library/urban_park/poste_ornamental.png",
+      "width": 46,
+      "height": 171
+    },
+    {
+      "id": "floreira_palmeira",
+      "category": "urban_park",
+      "file": "library/urban_park/floreira_palmeira.png",
+      "width": 119,
+      "height": 163
+    },
+    {
+      "id": "muro_cobogo_jardim",
+      "category": "urban_park",
+      "file": "library/urban_park/muro_cobogo_jardim.png",
+      "width": 128,
+      "height": 151
+    },
+    {
+      "id": "arco_tijolo",
+      "category": "urban_park",
+      "file": "library/urban_park/arco_tijolo.png",
+      "width": 153,
+      "height": 183
+    },
+    {
+      "id": "portao_ferro_casa",
+      "category": "urban_park",
+      "file": "library/urban_park/portao_ferro_casa.png",
+      "width": 160,
+      "height": 152
+    },
+    {
+      "id": "canteiro_arvore",
+      "category": "urban_park",
+      "file": "library/urban_park/canteiro_arvore.png",
+      "width": 132,
+      "height": 172
+    },
+    {
+      "id": "abrigo_onibus_coberto",
+      "category": "urban_park",
+      "file": "library/urban_park/abrigo_onibus_coberto.png",
+      "width": 159,
+      "height": 166
+    },
+    {
+      "id": "ponto_taxi",
+      "category": "urban_park",
+      "file": "library/urban_park/ponto_taxi.png",
+      "width": 111,
+      "height": 149
+    },
+    {
+      "id": "expositor_jornais",
+      "category": "urban_park",
+      "file": "library/urban_park/expositor_jornais.png",
+      "width": 85,
+      "height": 144
+    },
+    {
+      "id": "casa_loterica_guiche",
+      "category": "urban_park",
+      "file": "library/urban_park/casa_loterica_guiche.png",
+      "width": 155,
+      "height": 170
+    },
+    {
+      "id": "mesa_guarda_sol",
+      "category": "urban_park",
+      "file": "library/urban_park/mesa_guarda_sol.png",
+      "width": 114,
+      "height": 143
+    },
+    {
+      "id": "mesa_calcada_bistro",
+      "category": "urban_park",
+      "file": "library/urban_park/mesa_calcada_bistro.png",
+      "width": 147,
+      "height": 82
+    },
+    {
+      "id": "tabela_basquete",
+      "category": "urban_park",
+      "file": "library/urban_park/tabela_basquete.png",
+      "width": 104,
+      "height": 161
+    },
+    {
+      "id": "rede_volei_areia",
+      "category": "urban_park",
+      "file": "library/urban_park/rede_volei_areia.png",
+      "width": 164,
+      "height": 140
+    },
+    {
+      "id": "rampa_skate",
+      "category": "urban_park",
+      "file": "library/urban_park/rampa_skate.png",
+      "width": 162,
+      "height": 138
+    },
+    {
+      "id": "barra_exercicio_praca",
+      "category": "urban_park",
+      "file": "library/urban_park/barra_exercicio_praca.png",
+      "width": 113,
+      "height": 129
+    },
+    {
+      "id": "torre_relogio_praca",
+      "category": "urban_park",
+      "file": "library/urban_park/torre_relogio_praca.png",
+      "width": 81,
+      "height": 183
+    },
+    {
+      "id": "caixa_dagua_bairro",
+      "category": "urban_park",
+      "file": "library/urban_park/caixa_dagua_bairro.png",
+      "width": 91,
+      "height": 165
+    },
+    {
+      "id": "portrait_heroi",
+      "category": "portraits",
+      "file": "library/portraits/portrait_heroi.png",
+      "width": 137,
+      "height": 174
+    },
+    {
+      "id": "portrait_vo_lia",
+      "category": "portraits",
+      "file": "library/portraits/portrait_vo_lia.png",
+      "width": 160,
+      "height": 174
+    },
+    {
+      "id": "portrait_tio_ze",
+      "category": "portraits",
+      "file": "library/portraits/portrait_tio_ze.png",
+      "width": 184,
+      "height": 172
+    },
+    {
+      "id": "portrait_tia_socorro",
+      "category": "portraits",
+      "file": "library/portraits/portrait_tia_socorro.png",
+      "width": 170,
+      "height": 174
+    },
+    {
+      "id": "portrait_primo_lucas",
+      "category": "portraits",
+      "file": "library/portraits/portrait_primo_lucas.png",
+      "width": 167,
+      "height": 174
+    },
+    {
+      "id": "portrait_clerk_mega",
+      "category": "portraits",
+      "file": "library/portraits/portrait_clerk_mega.png",
+      "width": 163,
+      "height": 199
+    },
+    {
+      "id": "portrait_clerk_csu",
+      "category": "portraits",
+      "file": "library/portraits/portrait_clerk_csu.png",
+      "width": 164,
+      "height": 199
+    },
+    {
+      "id": "portrait_hotdog",
+      "category": "portraits",
+      "file": "library/portraits/portrait_hotdog.png",
+      "width": 178,
+      "height": 199
+    },
+    {
+      "id": "portrait_pizzaiolo",
+      "category": "portraits",
+      "file": "library/portraits/portrait_pizzaiolo.png",
+      "width": 173,
+      "height": 174
+    },
+    {
+      "id": "portrait_dra_helena",
+      "category": "portraits",
+      "file": "library/portraits/portrait_dra_helena.png",
+      "width": 158,
+      "height": 172
+    },
+    {
+      "id": "portrait_beto",
+      "category": "portraits",
+      "file": "library/portraits/portrait_beto.png",
+      "width": 172,
+      "height": 174
+    },
+    {
+      "id": "portrait_prof_carlos",
+      "category": "portraits",
+      "file": "library/portraits/portrait_prof_carlos.png",
+      "width": 178,
+      "height": 175
+    },
+    {
+      "id": "portrait_sanfoneiro",
+      "category": "portraits",
+      "file": "library/portraits/portrait_sanfoneiro.png",
+      "width": 173,
+      "height": 174
+    },
+    {
+      "id": "portrait_avo_raimundo",
+      "category": "portraits",
+      "file": "library/portraits/portrait_avo_raimundo.png",
+      "width": 171,
+      "height": 174
+    },
+    {
+      "id": "portrait_feirante",
+      "category": "portraits",
+      "file": "library/portraits/portrait_feirante.png",
+      "width": 177,
+      "height": 174
+    },
+    {
+      "id": "portrait_motorista_706",
+      "category": "portraits",
+      "file": "library/portraits/portrait_motorista_706.png",
+      "width": 175,
+      "height": 175
+    },
+    {
+      "id": "portrait_cobrador",
+      "category": "portraits",
+      "file": "library/portraits/portrait_cobrador.png",
+      "width": 170,
+      "height": 173
+    },
+    {
+      "id": "portrait_professora",
+      "category": "portraits",
+      "file": "library/portraits/portrait_professora.png",
+      "width": 158,
+      "height": 173
+    },
+    {
+      "id": "portrait_estudante",
+      "category": "portraits",
+      "file": "library/portraits/portrait_estudante.png",
+      "width": 151,
+      "height": 168
+    },
+    {
+      "id": "portrait_skatista",
+      "category": "portraits",
+      "file": "library/portraits/portrait_skatista.png",
+      "width": 171,
+      "height": 174
+    },
+    {
+      "id": "portrait_mecanico",
+      "category": "portraits",
+      "file": "library/portraits/portrait_mecanico.png",
+      "width": 176,
+      "height": 174
+    },
+    {
+      "id": "portrait_artesa",
+      "category": "portraits",
+      "file": "library/portraits/portrait_artesa.png",
+      "width": 168,
+      "height": 170
+    },
+    {
+      "id": "portrait_padre",
+      "category": "portraits",
+      "file": "library/portraits/portrait_padre.png",
+      "width": 174,
+      "height": 171
+    },
+    {
+      "id": "portrait_padeiro",
+      "category": "portraits",
+      "file": "library/portraits/portrait_padeiro.png",
+      "width": 178,
+      "height": 174
+    },
+    {
+      "id": "portrait_pescador",
+      "category": "portraits",
+      "file": "library/portraits/portrait_pescador.png",
+      "width": 168,
+      "height": 174
+    },
+    {
+      "id": "macaco_hidraulico",
+      "category": "trade_craft",
+      "file": "library/trade_craft/macaco_hidraulico.png",
+      "width": 152,
+      "height": 155
+    },
+    {
+      "id": "pneus_estepe",
+      "category": "trade_craft",
+      "file": "library/trade_craft/pneus_estepe.png",
+      "width": 150,
+      "height": 134
+    },
+    {
+      "id": "lata_oleo_motor",
+      "category": "trade_craft",
+      "file": "library/trade_craft/lata_oleo_motor.png",
+      "width": 143,
+      "height": 117
+    },
+    {
+      "id": "caixa_ferramentas",
+      "category": "trade_craft",
+      "file": "library/trade_craft/caixa_ferramentas.png",
+      "width": 141,
+      "height": 151
+    },
+    {
+      "id": "compressor_ar",
+      "category": "trade_craft",
+      "file": "library/trade_craft/compressor_ar.png",
+      "width": 131,
+      "height": 142
+    },
+    {
+      "id": "cadeira_barbeiro",
+      "category": "trade_craft",
+      "file": "library/trade_craft/cadeira_barbeiro.png",
+      "width": 124,
+      "height": 161
+    },
+    {
+      "id": "espelho_barbearia",
+      "category": "trade_craft",
+      "file": "library/trade_craft/espelho_barbearia.png",
+      "width": 108,
+      "height": 145
+    },
+    {
+      "id": "pincel_barbear",
+      "category": "trade_craft",
+      "file": "library/trade_craft/pincel_barbear.png",
+      "width": 119,
+      "height": 138
+    },
+    {
+      "id": "maquina_cortar_cabelo",
+      "category": "trade_craft",
+      "file": "library/trade_craft/maquina_cortar_cabelo.png",
+      "width": 138,
+      "height": 146
+    },
+    {
+      "id": "masseira_padaria",
+      "category": "trade_craft",
+      "file": "library/trade_craft/masseira_padaria.png",
+      "width": 155,
+      "height": 147
+    },
+    {
+      "id": "rolo_massa",
+      "category": "trade_craft",
+      "file": "library/trade_craft/rolo_massa.png",
+      "width": 151,
+      "height": 111
+    },
+    {
+      "id": "saco_farinha_aberto",
+      "category": "trade_craft",
+      "file": "library/trade_craft/saco_farinha_aberto.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "grade_paes",
+      "category": "trade_craft",
+      "file": "library/trade_craft/grade_paes.png",
+      "width": 177,
+      "height": 101
+    },
+    {
+      "id": "boleira_vidro",
+      "category": "trade_craft",
+      "file": "library/trade_craft/boleira_vidro.png",
+      "width": 132,
+      "height": 139
+    },
+    {
+      "id": "torno_ceramica",
+      "category": "trade_craft",
+      "file": "library/trade_craft/torno_ceramica.png",
+      "width": 140,
+      "height": 158
+    },
+    {
+      "id": "bloco_argila",
+      "category": "trade_craft",
+      "file": "library/trade_craft/bloco_argila.png",
+      "width": 144,
+      "height": 114
+    },
+    {
+      "id": "trio_vasos_barro",
+      "category": "trade_craft",
+      "file": "library/trade_craft/trio_vasos_barro.png",
+      "width": 140,
+      "height": 148
+    },
+    {
+      "id": "forno_ceramica",
+      "category": "trade_craft",
+      "file": "library/trade_craft/forno_ceramica.png",
+      "width": 144,
+      "height": 163
+    },
+    {
+      "id": "pote_pinceis",
+      "category": "trade_craft",
+      "file": "library/trade_craft/pote_pinceis.png",
+      "width": 93,
+      "height": 152
+    },
+    {
+      "id": "manequim_costura",
+      "category": "trade_craft",
+      "file": "library/trade_craft/manequim_costura.png",
+      "width": 55,
+      "height": 171
+    },
+    {
+      "id": "carreteis_linha",
+      "category": "trade_craft",
+      "file": "library/trade_craft/carreteis_linha.png",
+      "width": 140,
+      "height": 152
+    },
+    {
+      "id": "tesoura_alfineteiro",
+      "category": "trade_craft",
+      "file": "library/trade_craft/tesoura_alfineteiro.png",
+      "width": 144,
+      "height": 127
+    },
+    {
+      "id": "tabua_passar",
+      "category": "trade_craft",
+      "file": "library/trade_craft/tabua_passar.png",
+      "width": 157,
+      "height": 151
+    },
+    {
+      "id": "varal_roupas",
+      "category": "trade_craft",
+      "file": "library/trade_craft/varal_roupas.png",
+      "width": 151,
+      "height": 148
+    },
+    {
+      "id": "amplificador_guitarra",
+      "category": "trade_craft",
+      "file": "library/trade_craft/amplificador_guitarra.png",
+      "width": 130,
+      "height": 140
+    }
+  ]
+}

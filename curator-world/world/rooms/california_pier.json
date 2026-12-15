@@ -1,0 +1,68 @@
+{
+  "key": "california_pier",
+  "pt": "Santa Monica Skate Pier · 1999 (US)",
+  "en": "Santa Monica Skate Pier · 1999 (US)",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_us_california",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        10,
+        1,
+        12
+      ],
+      "to": "la_e3_plaza",
+      "arrival": [
+        28,
+        15,
+        3
+      ]
+    },
+    {
+      "area": [
+        29,
+        10,
+        1,
+        12
+      ],
+      "to": "seattle_campus",
+      "arrival": [
+        1,
+        15,
+        2
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 14,
+      "y": 10,
+      "w": 2,
+      "h": 1,
+      "label": "Pista THPS 1999 · Píer / 1999 Skate Pier",
+      "nodes": [
+        "us_cali_pier_99"
+      ]
+    }
+  ]
+}

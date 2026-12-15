@@ -1,0 +1,261 @@
+{
+  "key": "av_alcides",
+  "pt": "Av. Cons. Alcides Nunes · Q.49",
+  "en": "Alcides Nunes Ave · Block 49",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    15
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      7,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      30,
+      13,
+      2,
+      4
+    ],
+    [
+      "road",
+      19,
+      9,
+      4,
+      5
+    ],
+    [
+      "cross",
+      19,
+      12,
+      4,
+      1
+    ],
+    [
+      "road",
+      19,
+      16,
+      4,
+      8
+    ],
+    [
+      "cross",
+      19,
+      17,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        9,
+        6,
+        1
+      ],
+      "to": "av_wall_ferraz",
+      "arrival": [
+        20,
+        27,
+        1
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "q33",
+      "arrival": [
+        2,
+        18,
+        2
+      ]
+    },
+    {
+      "area": [
+        18,
+        23,
+        6,
+        1
+      ],
+      "to": "saci",
+      "arrival": [
+        20,
+        8,
+        0
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "ocre",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "varanda",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "rosa",
+      "x": 13,
+      "y": 8
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 6,
+      "y": 23
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 12,
+      "y": 23
+    },
+    {
+      "prop_id": "portao",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 30,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 35,
+      "y": 23
+    },
+    {
+      "prop_id": "corsa_96",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "bike",
+      "x": 26,
+      "y": 10
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 6,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 27,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 15,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 3,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 36,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 15,
+      "y": 19,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Quadra 49 · Parque Piauí / Block 49",
+      "nodes": [
+        "alcides_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

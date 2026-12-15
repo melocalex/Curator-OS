@@ -1,0 +1,132 @@
+{
+  "key": "akihabara",
+  "pt": "Akihabara Electric Town · Tóquio (JP)",
+  "en": "Akihabara Electric Town · Tokyo (JP)",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_jp_akihabara",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        5,
+        9,
+        2,
+        1
+      ],
+      "to": "akihabara_loja",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        14,
+        9,
+        2,
+        1
+      ],
+      "to": "narita_terminal",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        23,
+        9,
+        2,
+        1
+      ],
+      "to": "akihabara_arcade",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        29,
+        10,
+        1,
+        12
+      ],
+      "to": "shibuya_97",
+      "arrival": [
+        1,
+        15,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        10,
+        1,
+        12
+      ],
+      "to": "kyoto_santuario",
+      "arrival": [
+        28,
+        15,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 448,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 530,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [],
+  "spots": [
+    {
+      "x": 11,
+      "y": 10,
+      "actor": "jp_speedster",
+      "label": "Eco 1991 · Ouriço Veloz (JP) / 1991 Speedster (JP)",
+      "nodes": [
+        "jp_akihabara_sonic"
+      ]
+    },
+    {
+      "x": 19,
+      "y": 19,
+      "w": 2,
+      "h": 1,
+      "label": "Voo / Ônibus Internacional / Intl Flight Stop",
+      "nodes": [
+        "clara_parada"
+      ]
+    }
+  ]
+}

@@ -63,10 +63,10 @@
       ]
     },
     {
-      "x": 3,
-      "y": 8,
-      "w": 1,
-      "h": 4,
+      "x": 2,
+      "y": 9,
+      "w": 3,
+      "h": 2,
       "actor": "",
       "motion": "idle",
       "facing": 0,
@@ -121,6 +121,21 @@
       "prop_id": "fan_table",
       "x": 4,
       "y": 7
+    },
+    {
+      "prop_id": "seat",
+      "x": 15,
+      "y": 7
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    },
+    {
+      "prop_id": "fern",
+      "x": 1,
+      "y": 12
     }
   ],
   "ground": [

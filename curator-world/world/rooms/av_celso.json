@@ -1,0 +1,360 @@
+{
+  "key": "av_celso",
+  "pt": "Av. Celso Pinheiro · Norte",
+  "en": "Celso Pinheiro Ave · North",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    15
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      12,
+      8,
+      9,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      17,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      25,
+      13,
+      2,
+      4
+    ],
+    [
+      "road",
+      7,
+      16,
+      4,
+      8
+    ],
+    [
+      "cross",
+      7,
+      17,
+      4,
+      1
+    ],
+    [
+      "road",
+      29,
+      16,
+      4,
+      8
+    ],
+    [
+      "cross",
+      29,
+      17,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "ponto_onibus",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        6,
+        23,
+        6,
+        1
+      ],
+      "to": "av_juarez",
+      "arrival": [
+        37,
+        11,
+        0
+      ]
+    },
+    {
+      "area": [
+        28,
+        23,
+        6,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        36,
+        8,
+        0
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "av_walfrido",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "sobrado",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "lanches",
+      "x": 12,
+      "y": 8,
+      "link": [
+        "lanchonete",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 21,
+      "y": 8
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 29,
+      "y": 8
+    },
+    {
+      "prop_id": "rosa",
+      "x": 35,
+      "y": 8
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 12,
+      "y": 23
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 17,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 23,
+      "y": 23
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 34,
+      "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 6,
+      "y": 11
+    },
+    {
+      "prop_id": "moto",
+      "x": 24,
+      "y": 10
+    },
+    {
+      "prop_id": "bike",
+      "x": 13,
+      "y": 10
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 13,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 22,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 18,
+      "y": 19
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 28,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 22,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 2,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 36,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 16,
+      "y": 10,
+      "w": 1,
+      "h": 1,
+      "actor": "mauro",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Prof. Mauro",
+      "nodes": [
+        "mauro_celso"
+      ],
+      "pace": 0,
+      "hours": [
+        19,
+        22
+      ]
+    },
+    {
+      "x": 27,
+      "y": 9,
+      "w": 2,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Placa da Avenida / Avenue Sign",
+      "nodes": [
+        "placa_celso"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 14,
+      "y": 11,
+      "w": 1,
+      "h": 1,
+      "actor": "nanda",
+      "motion": "walk",
+      "facing": 2,
+      "route": [
+        [
+          12,
+          11
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          23,
+          18
+        ],
+        [
+          12,
+          18
+        ]
+      ],
+      "label": "Nanda",
+      "nodes": [
+        "nanda_rua"
+      ],
+      "pace": 0,
+      "hours": [
+        22,
+        24
+      ]
+    }
+  ]
+}

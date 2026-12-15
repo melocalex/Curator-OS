@@ -1,0 +1,230 @@
+{
+  "key": "igreja_parque",
+  "pt": "Paróquia Perpétuo Socorro · Parque Piauí",
+  "en": "Perpétuo Socorro Parish · Parque Piauí",
+  "indoor": 0,
+  "w": 1280,
+  "h": 768,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      10,
+      8,
+      20,
+      5
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      9,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      28,
+      13,
+      2,
+      4
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "paroquia_parque_piaui",
+      "x": 15,
+      "y": 8,
+      "link": [
+        "salao_paroquial",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 34,
+      "y": 8
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 10,
+      "y": 11
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 27,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 11,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 24,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 12
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 1,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 10,
+      "y": 23
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 20,
+      "y": 23
+    },
+    {
+      "prop_id": "varanda",
+      "x": 30,
+      "y": 23
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "rua_rondon",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "praca_csu",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 13,
+      "y": 11,
+      "actor": "fatima",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Dona Socorro / Dona Socorro",
+      "nodes": [
+        "paroquia_socorro"
+      ],
+      "hours": [
+        6,
+        10
+      ]
+    },
+    {
+      "x": 25,
+      "y": 11,
+      "actor": "kaua",
+      "motion": "idle",
+      "facing": 3,
+      "pace": 1,
+      "label": "Coroinha / Altar Kid",
+      "nodes": [
+        "paroquia_quermesse"
+      ],
+      "hours": [
+        7,
+        12
+      ]
+    },
+    {
+      "x": 22,
+      "y": 12,
+      "actor": "padre_paroquia_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        19
+      ],
+      "label": "Padre Francisco / Father Francisco",
+      "nodes": [
+        "padre_paroquia_fala"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "weather": "street",
+  "wind": 2
+}

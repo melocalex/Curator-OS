@@ -1,0 +1,216 @@
+{
+  "key": "hospital_ter",
+  "pt": "Hospital de Urgência · Av. Miguel Rosa",
+  "en": "Teresina Emergency Hospital",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      8,
+      8,
+      22,
+      5
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      7,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      30,
+      13,
+      2,
+      4
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "farmacia",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "hospital_ter",
+      "x": 11,
+      "y": 8,
+      "link": [
+        "hospital_recepcao",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "ambulancia_96",
+      "x": 24,
+      "y": 11,
+      "interaction": {
+        "label": "Ambulância 1996 / Emergency Ambulance",
+        "nodes": [
+          "hospital_ambulancia"
+        ]
+      }
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 30,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 34,
+      "y": 12
+    },
+    {
+      "prop_id": "varanda",
+      "x": 2,
+      "y": 23
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 14,
+      "y": 23
+    },
+    {
+      "prop_id": "comercial",
+      "x": 26,
+      "y": 23
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "albertao",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "picarra",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 12,
+      "w": 2,
+      "h": 1,
+      "label": "Parada 706 · Hospital / Bus 706 · Hospital",
+      "nodes": [
+        "horario_onibus"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 11,
+      "actor": "enfermeiro_beto",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Enfermeiro Beto / Nurse Beto",
+      "nodes": [
+        "hospital_beto"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 12,
+      "actor": "bombeiro_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        15
+      ],
+      "label": "Sargento Mendes · Bombeiros / Firefighter",
+      "nodes": [
+        "bombeiro_pp_fala"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 5,
+      "cars": 31
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 5,
+      "cars": 31
+    }
+  ],
+  "weather": "street"
+}

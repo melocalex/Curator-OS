@@ -1,0 +1,394 @@
+[
+  {
+    "room": "ponto_onibus",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 10,
+    "line": 6,
+    "pt": "Parque Piauí · Av. Juarez",
+    "en": "Parque Piauí · Juarez Ave",
+    "desc_pt": "Praça da Faveira, Mercado e Armazém Paraíba",
+    "desc_en": "Faveira Square, Market & Armazém Paraíba"
+  },
+  {
+    "room": "praca_integracao",
+    "arrival": [
+      24,
+      12,
+      0
+    ],
+    "mins": 6,
+    "line": 6,
+    "pt": "Praça da Integração · BR-316",
+    "en": "Integration Square · BR-316",
+    "desc_pt": "Entrada do Parque Piauí e acesso à Wall Ferraz",
+    "desc_en": "Parque Piauí gateway & Wall Ferraz Ave"
+  },
+  {
+    "room": "saci",
+    "arrival": [
+      18,
+      14,
+      0
+    ],
+    "mins": 8,
+    "line": 6,
+    "pt": "Bairro Saci · Praça do Saci",
+    "en": "Saci District · Saci Square",
+    "desc_pt": "Praça do Saci, Confeitaria e acesso ao Promorar",
+    "desc_en": "Saci Square, Bakery & walk to Promorar"
+  },
+  {
+    "room": "promorar",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 10,
+    "line": 6,
+    "pt": "Promorar · Terminal Sul",
+    "en": "Promorar · South Terminal",
+    "desc_pt": "Feira do Promorar e Vídeo Clube da Zona Sul",
+    "desc_en": "Promorar Market & South Video Club"
+  },
+  {
+    "room": "lourival_parente",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 9,
+    "line": 6,
+    "pt": "Lourival Parente · Henry Wall",
+    "en": "Lourival Parente · Henry Wall",
+    "desc_pt": "Feira Coberta e acesso à Rodoviária de Teresina",
+    "desc_en": "Covered Market & walk to Teresina Bus Station"
+  },
+  {
+    "room": "rodoviaria",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 12,
+    "line": 101,
+    "pt": "Rodoviária de Teresina · BR-343",
+    "en": "Teresina Bus Station · BR-343",
+    "desc_pt": "Terminal intermunicipal e ligação para o Piauí",
+    "desc_en": "Intercity coach terminal across Piauí"
+  },
+  {
+    "room": "albertao",
+    "arrival": [
+      18,
+      14,
+      0
+    ],
+    "mins": 8,
+    "line": 6,
+    "pt": "Estádio Albertão · Gil Martins",
+    "en": "Albertão Stadium · Gil Martins",
+    "desc_pt": "Gigante da Redenção e Ponte Wall Ferraz",
+    "desc_en": "Iconic stadium & Wall Ferraz Bridge"
+  },
+  {
+    "room": "centro",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 14,
+    "line": 6,
+    "pt": "Centro · Praça da Bandeira",
+    "en": "Downtown · Bandeira Sq",
+    "desc_pt": "Fliperama, Galeria de Cartuchos e Rio Branco",
+    "desc_en": "Arcade, Cartridge Gallery & Rio Branco Sq"
+  },
+  {
+    "room": "mercado_central",
+    "arrival": [
+      22,
+      12,
+      0
+    ],
+    "mins": 11,
+    "line": 6,
+    "pt": "Mercado Central São José",
+    "en": "São José Central Market",
+    "desc_pt": "Mercado histórico de 1854, temperos e doces",
+    "desc_en": "Historic 1854 market, spices & sweets"
+  },
+  {
+    "room": "teatro_4_setembro",
+    "arrival": [
+      18,
+      14,
+      0
+    ],
+    "mins": 12,
+    "line": 6,
+    "pt": "Praça Pedro II · Theatro 4 Set.",
+    "en": "Pedro II Sq · 4 de Setembro",
+    "desc_pt": "Theatro de 1894, Café Cultural e Praça Saraiva",
+    "desc_en": "1894 Theater, Café & Saraiva Square"
+  },
+  {
+    "room": "frei_serafim",
+    "arrival": [
+      20,
+      15,
+      0
+    ],
+    "mins": 10,
+    "line": 6,
+    "pt": "Av. Frei Serafim · Canteiro",
+    "en": "Frei Serafim Ave · Promenade",
+    "desc_pt": "Igreja São Benedito, Ponte Poty e Sorveteria",
+    "desc_en": "São Benedito Church, Poty Bridge & Ice Cream"
+  },
+  {
+    "room": "beira_rio",
+    "arrival": [
+      14,
+      12,
+      0
+    ],
+    "mins": 12,
+    "line": 6,
+    "pt": "Beira-Rio Poty · Raul Lopes",
+    "en": "Poty Riverfront · Raul Lopes",
+    "desc_pt": "Orla do Rio Poty, Parque da Cidade e Quiosque",
+    "desc_en": "Poty Riverfront, City Park & Coconut Kiosk"
+  },
+  {
+    "room": "parque_potycabana",
+    "arrival": [
+      23,
+      9,
+      0
+    ],
+    "mins": 10,
+    "line": 105,
+    "pt": "Parque Potycabana · Raul Lopes",
+    "en": "Potycabana Park · Raul Lopes",
+    "desc_pt": "Ponte Wall Ferraz, orla do Poty e cajuína gelada",
+    "desc_en": "Wall Ferraz Bridge, Poty shore & cold cajuína"
+  },
+  {
+    "room": "zona_leste",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 12,
+    "line": 105,
+    "pt": "Zona Leste · Teresina Shopping",
+    "en": "East Side · Teresina Shopping",
+    "desc_pt": "Teresina Shopping, Playland e acesso à UFPI",
+    "desc_en": "Teresina Shopping, Playland & route to UFPI"
+  },
+  {
+    "room": "ufpi",
+    "arrival": [
+      23,
+      12,
+      0
+    ],
+    "mins": 13,
+    "line": 105,
+    "pt": "UFPI · Campus Ininga",
+    "en": "UFPI · Ininga Campus",
+    "desc_pt": "Universidade Federal do Piauí e Biblioteca",
+    "desc_en": "Federal University of Piauí & Library"
+  },
+  {
+    "room": "encontro_rios",
+    "arrival": [
+      18,
+      14,
+      0
+    ],
+    "mins": 15,
+    "line": 101,
+    "pt": "Encontro dos Rios · Poti Velho",
+    "en": "Meeting of Rivers · Poti Velho",
+    "desc_pt": "Poti + Parnaíba e Cerâmica do Poti Velho",
+    "desc_en": "Poti & Parnaíba rivers + Pottery Craft House"
+  },
+  {
+    "room": "praca_csu",
+    "arrival": [
+      20,
+      16,
+      0
+    ],
+    "mins": 7,
+    "line": 6,
+    "pt": "Praça do CSU · Parque Piauí",
+    "en": "CSU Square · Parque Piauí",
+    "desc_pt": "CSU, Pizzaria do Sábado, Vídeo Clube e Casa do Tio",
+    "desc_en": "CSU, Saturday Pizzeria, Video Club & Uncle's BBQ"
+  },
+  {
+    "room": "hospital_ter",
+    "arrival": [
+      11,
+      12,
+      0
+    ],
+    "mins": 9,
+    "line": 6,
+    "pt": "Hospital de Urgência · Sul",
+    "en": "Emergency Hospital · South",
+    "desc_pt": "Grande Hospital Público, Pronto-Socorro e Albertão",
+    "desc_en": "Big Public Hospital, ER & Albertão Stadium"
+  },
+  {
+    "room": "estacao_ferroviaria",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 11,
+    "line": 201,
+    "pt": "Metrô M1 · Estação Ferroviária",
+    "en": "Metro M1 · Railway Station",
+    "desc_pt": "Av. Miguel Rosa, Metrô de Teresina e Mercado Central",
+    "desc_en": "Miguel Rosa Ave, Teresina Metro & Central Market"
+  },
+  {
+    "room": "dirceu",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 14,
+    "line": 101,
+    "pt": "Grande Dirceu · Av. José Francisco",
+    "en": "Grande Dirceu · José Francisco",
+    "desc_pt": "Zona Sudeste, comércio agitado e ligação à Rodoviária",
+    "desc_en": "Lively Southeast hub & connection to Bus Station"
+  },
+  {
+    "room": "estacao_metro_dirceu",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 9,
+    "line": 201,
+    "pt": "Metrô M1 · Estação Dirceu",
+    "en": "Metro M1 · Dirceu Station",
+    "desc_pt": "Trem do Metrô de Teresina para o Centro e Piçarra",
+    "desc_en": "Teresina Metro train to Downtown & Piçarra"
+  },
+  {
+    "room": "picarra",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 7,
+    "line": 201,
+    "pt": "Metrô M1 · Estação Piçarra",
+    "en": "Metro M1 · Piçarra Station",
+    "desc_pt": "Av. Miguel Rosa, ligação ao Hospital e Estação",
+    "desc_en": "Miguel Rosa Ave, link to Hospital & Station"
+  },
+  {
+    "room": "arena_shows",
+    "arrival": [
+      18,
+      14,
+      0
+    ],
+    "mins": 11,
+    "line": 105,
+    "pt": "Arena de Shows · Potycabana",
+    "en": "Potycabana Concert Arena",
+    "desc_pt": "Show ao Vivo às 20h, palco iluminado e Camarim",
+    "desc_en": "20:00 Live Concert, lit stage & Backstage"
+  },
+  {
+    "room": "patio_escola",
+    "arrival": [
+      18,
+      12,
+      0
+    ],
+    "mins": 6,
+    "line": 6,
+    "pt": "Escola Estadual · Hora da Aula",
+    "en": "State School · Class & Recess",
+    "desc_pt": "Quiz da Professora Helena (+R$5) e Quadra de Futsal",
+    "desc_en": "Teacher Helena Quiz (+R$5) & Futsal Court"
+  },
+  {
+    "room": "akihabara",
+    "arrival": [
+      19,
+      18,
+      1
+    ],
+    "mins": 45,
+    "line": 250,
+    "pt": "VOO JAPÃO · Tóquio Akihabara",
+    "en": "FLIGHT JAPAN · Tokyo Akihabara",
+    "desc_pt": "Super Potato 1989, Taito Arcade & Shibuya 1997",
+    "desc_en": "Super Potato 1989, Taito Arcade & Shibuya 1997"
+  },
+  {
+    "room": "kyoto_santuario",
+    "arrival": [
+      14,
+      18,
+      1
+    ],
+    "mins": 50,
+    "line": 250,
+    "pt": "VOO JAPÃO · Kyoto Hanafuda",
+    "en": "FLIGHT JAPAN · Kyoto Hanafuda",
+    "desc_pt": "Santuário 1990 & Estúdio Kyoto (Mario/Chrono)",
+    "desc_en": "1990 Shrine & Kyoto Studio (Mario/Chrono)"
+  },
+  {
+    "room": "chicago_ave",
+    "arrival": [
+      19,
+      18,
+      1
+    ],
+    "mins": 40,
+    "line": 250,
+    "pt": "VOO EUA · Chicago Arcade 92",
+    "en": "FLIGHT USA · Chicago Arcade 92",
+    "desc_pt": "Midway Lab (Mortal Kombat 92 & DOOM 93)",
+    "desc_en": "Midway Lab (Mortal Kombat 92 & DOOM 93)"
+  },
+  {
+    "room": "la_e3_plaza",
+    "arrival": [
+      11,
+      18,
+      1
+    ],
+    "mins": 45,
+    "line": 250,
+    "pt": "VOO EUA · Los Angeles E3",
+    "en": "FLIGHT USA · Los Angeles E3",
+    "desc_pt": "E3 Show Floor, Píer 1999 & Seattle Studio",
+    "desc_en": "E3 Show Floor, 1999 Pier & Seattle Studio"
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "key": "usa_terminal",
+  "pt": "Aeroporto Internacional · EUA (US)",
+  "en": "USA International Terminal (US)",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_intl_terminal",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "chicago_ave",
+      "arrival": [
+        24,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        1,
+        8,
+        1,
+        2
+      ],
+      "to": "saguao_aeroporto",
+      "arrival": [
+        16,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        18,
+        8,
+        1,
+        2
+      ],
+      "to": "narita_terminal",
+      "arrival": [
+        16,
+        9,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 10,
+      "y": 8,
+      "actor": "us_portal",
+      "label": "Eco 2007 · Portais (EUA) / 2007 Portal (USA)",
+      "nodes": [
+        "us_terminal_portal"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 7,
+      "w": 2,
+      "h": 1,
+      "label": "Painel Internacional EUA / USA Flight Board",
+      "nodes": [
+        "intl_usa_board"
+      ]
+    }
+  ]
+}

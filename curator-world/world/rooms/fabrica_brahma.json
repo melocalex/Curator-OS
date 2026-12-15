@@ -1,0 +1,221 @@
+{
+  "key": "fabrica_brahma",
+  "pt": "Fábrica da Brahma · Zona Sul",
+  "en": "Brahma Brewery · South Zone",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      14,
+      40,
+      4
+    ],
+    [
+      "cross",
+      9,
+      14,
+      2,
+      4
+    ],
+    [
+      "cross",
+      29,
+      14,
+      2,
+      4
+    ],
+    [
+      "road",
+      4,
+      9,
+      4,
+      6
+    ],
+    [
+      "cross",
+      4,
+      13,
+      4,
+      1
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "fabrica_brahma_facade",
+      "x": 13,
+      "y": 8,
+      "interaction": {
+        "label": "Fábrica da Brahma · 1996 / Brahma Brewery",
+        "nodes": [
+          "fabrica_brahma_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 28,
+      "y": 8
+    },
+    {
+      "prop_id": "caminhao_brahma",
+      "x": 16,
+      "y": 12,
+      "interaction": {
+        "label": "Caminhão Brahma 96 / Brahma Delivery Truck",
+        "nodes": [
+          "caminhao_brahma_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 1,
+      "y": 11
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 33,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 11,
+      "y": 13
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 28,
+      "y": 13
+    },
+    {
+      "prop_id": "corsa_96",
+      "x": 24,
+      "y": 19,
+      "interaction": {
+        "label": "Corsa 96 · Av. da Brahma / Drive 96 Corsa",
+        "nodes": [
+          "corsa"
+        ]
+      }
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        4,
+        9,
+        5,
+        1
+      ],
+      "to": "lourival_parente",
+      "arrival": [
+        20,
+        20,
+        1
+      ]
+    },
+    {
+      "area": [
+        0,
+        13,
+        1,
+        6
+      ],
+      "to": "clube_dos_100",
+      "arrival": [
+        37,
+        15,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        13,
+        1,
+        6
+      ],
+      "to": "promorar",
+      "arrival": [
+        2,
+        14,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 486,
+      "direction": "right",
+      "speed": 5,
+      "cars": 31
+    },
+    {
+      "y": 540,
+      "direction": "left",
+      "speed": 5,
+      "cars": 15
+    }
+  ],
+  "spots": [
+    {
+      "x": 13,
+      "y": 12,
+      "actor": "mecanico_brahma_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        19
+      ],
+      "label": "Mestre Chico · Brahma / Mechanic Chico",
+      "nodes": [
+        "mecanico_brahma_fala"
+      ]
+    },
+    {
+      "x": 24,
+      "y": 12,
+      "actor": "bombeiro_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        15,
+        22
+      ],
+      "label": "Sargento Mendes · Zona Sul / Firefighter",
+      "nodes": [
+        "bombeiro_pp_fala"
+      ]
+    }
+  ]
+}

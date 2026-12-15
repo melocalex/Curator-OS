@@ -1,16 +1,16 @@
 {
   "key": "farmacia",
-  "pt": "Farmácia",
-  "en": "Pharmacy",
+  "pt": "Farmácia do Parque · Teresina 96",
+  "en": "Parque Pharmacy · Teresina 96",
   "w": 640,
   "h": 480,
   "indoor": 1,
   "wind": 0,
   "bounds": [
-    1,
+    2,
     6,
-    18,
-    7
+    16,
+    8
   ],
   "ground": [
     [
@@ -40,30 +40,36 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "rx",
-      "x": 7,
-      "y": 7
+      "prop_id": "farmacia_balcao_largo",
+      "x": 6,
+      "y": 8
     },
     {
-      "prop_id": "medicine",
-      "x": 1,
-      "y": 6
-    },
-    {
-      "prop_id": "medicine",
-      "x": 16,
-      "y": 6
-    },
-    {
-      "prop_id": "fan",
-      "x": 2,
-      "y": 10,
+      "prop_id": "farmacia_gondola_media",
+      "x": 4,
+      "y": 11,
       "interaction": {
-        "label": "Dica de jogo / Game tip",
+        "label": "Gôndola · Calor & Hidratação / Heat & Hydration",
+        "nodes": [
+          "farmacia_calor"
+        ]
+      }
+    },
+    {
+      "prop_id": "farmacia_expositor_giratorio",
+      "x": 14,
+      "y": 11,
+      "interaction": {
+        "label": "Expositor · Dica de Jogo / Game Tip Display",
         "nodes": [
           "piloto"
         ]
       }
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 16,
+      "y": 13
     }
   ],
   "spots": [

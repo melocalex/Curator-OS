@@ -3,8 +3,17 @@
   "save_edition": "23d6dd4d",
   "art_direction": "Original Brazilian RPG, summer of 1996 in Parque Piauí, Teresina. Warm hand-placed pixel clusters, plum outlines, teal walls, terracotta, dappled sun from upper left. Expressive silhouettes, clear walkable space. No branded art, famous characters or HUD. Game assets must be legible at 640x480.",
   "assets": {
-    "rider": {"file":"pedal.png","type":"sprite","brief":"Two columns and three rows. Two pedalling poses facing down, then up, then right."},
-    "insert": {"file":"insert.png","grid":2,"type":"reel","brief":"First-person insertion, four frames."},
+    "rider": {
+      "file": "pedal.png",
+      "type": "sprite",
+      "brief": "Two columns and three rows. Two pedalling poses facing down, then up, then right."
+    },
+    "insert": {
+      "file": "insert.png",
+      "grid": 2,
+      "type": "reel",
+      "brief": "First-person insertion, four frames."
+    },
     "hero": {
       "file": "protagonist.png",
       "type": "sprite",
@@ -46,7 +55,7 @@
     "offsets": {
       "11": 1
     },
-    "height": 56
+    "height": 62
   },
   "clock": {
     "start": "15:00",
@@ -113,12 +122,12 @@
   "journal": [
     [
       [
-        "Sábado na Vila",
-        "Saturday in the village"
+        "Missão 1 · Mortal Kombat no CSU",
+        "Mission 1 · Mortal Kombat at CSU"
       ],
       [
-        "A vó Lia quer lembrar de uma corrida. Pergunte ao Dito na locadora em frente à praça.",
-        "Lia remembers a race. Ask Dito at the video store across from the square."
+        "Vá até a Praça do CSU encontrar o Téo — ele acabou de pegar o cartucho de Mortal Kombat! Siga pelas ruas a leste ou pegue o ônibus 706.",
+        "Head to CSU Square to meet your friend Téo — he just scored Mortal Kombat! Follow the east roads or ride Bus 706."
       ]
     ],
     [

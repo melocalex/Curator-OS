@@ -199,69 +199,39 @@
     "period": 128
   },
   "floor_padaria": {
-    "sheet": "padaria_nova.png",
+    "sheet": "interiors/interior_padaria.png",
     "mode": "stretch"
   },
   "floor_farmacia": {
-    "sheet": "interiores_a.png",
-    "mode": "stretch",
-    "cell": [
-      2,
-      2,
-      0
-    ]
+    "sheet": "interiors/interior_farmacia.png",
+    "mode": "stretch"
   },
   "floor_eletronica": {
-    "sheet": "interiores_a.png",
-    "mode": "stretch",
-    "cell": [
-      2,
-      2,
-      1
-    ]
+    "sheet": "interiors/interior_eletronica.png",
+    "mode": "stretch"
   },
   "floor_comercial": {
-    "sheet": "interiores_a.png",
-    "mode": "stretch",
-    "cell": [
-      2,
-      2,
-      2
-    ]
+    "sheet": "interiors/interior_mercearia.png",
+    "mode": "stretch"
   },
   "floor_escola": {
-    "sheet": "interiores_b.png",
-    "mode": "stretch",
-    "cell": [
-      2,
-      2,
-      0
-    ]
+    "sheet": "interiors/interior_escola.png",
+    "mode": "stretch"
   },
   "floor_oficina": {
-    "sheet": "interiores_b.png",
-    "mode": "stretch",
-    "cell": [
-      2,
-      2,
-      1
-    ]
+    "sheet": "interiors/interior_oficina.png",
+    "mode": "stretch"
   },
   "floor_venda": {
-    "sheet": "interiores_b.png",
-    "mode": "stretch",
-    "cell": [
-      2,
-      2,
-      2
-    ]
+    "sheet": "interiors/interior_mercearia.png",
+    "mode": "stretch"
   },
   "floor_lia": {
     "sheet": "casa_lia.png",
     "mode": "stretch"
   },
   "floor_loja": {
-    "sheet": "rebobina_nova.png",
+    "sheet": "interiors/interior_locadora.png",
     "mode": "stretch"
   },
   "floor_casa": {
@@ -273,12 +243,136 @@
     "mode": "stretch"
   },
   "floor_banca": {
-    "sheet": "interiores_a.png",
-    "mode": "stretch",
-    "cell": [
-      2,
-      2,
-      3
-    ]
+    "sheet": "interiors/interior_banca.png",
+    "mode": "stretch"
+  },
+  "floor_lanchonete": {
+    "sheet": "interiors/interior_lanchonete.png",
+    "mode": "stretch"
+  },
+  "floor_hospital": {
+    "sheet": "interiors/interior_hospital.png",
+    "mode": "stretch"
+  },
+  "floor_pizzaria": {
+    "sheet": "interiors/interior_pizzaria.png",
+    "mode": "stretch"
+  },
+  "floor_fliperama": {
+    "sheet": "interiors/interior_fliperama.png",
+    "mode": "stretch"
+  },
+  "floor_museu": {
+    "sheet": "interiors/interior_museu.png",
+    "mode": "stretch"
+  },
+  "floor_biblioteca": {
+    "sheet": "interiors/interior_biblioteca.png",
+    "mode": "stretch"
+  },
+  "floor_aeroporto": {
+    "sheet": "interiors/interior_aeroporto.png",
+    "mode": "stretch"
+  },
+  "floor_estacao_metro": {
+    "sheet": "interiors/interior_estacao_metro.png",
+    "mode": "stretch"
+  },
+  "floor_artesanato": {
+    "sheet": "interiors/interior_artesanato.png",
+    "mode": "stretch"
+  },
+  "floor_sorveteria": {
+    "sheet": "interiors/interior_sorveteria.png",
+    "mode": "stretch"
+  },
+  "floor_csu_clube": {
+    "sheet": "interiors/interior_csu_clube.png",
+    "mode": "stretch"
+  },
+  "floor_quintal_tio": {
+    "sheet": "interiors/interior_quintal_tio.png",
+    "mode": "stretch"
+  },
+  "floor_bar_estadio": {
+    "sheet": "interiors/interior_bar_estadio.png",
+    "mode": "stretch"
+  },
+  "floor_mercado_hall": {
+    "sheet": "interiors/interior_mercado_hall.png",
+    "mode": "stretch"
+  },
+  "floor_armazem": {
+    "sheet": "interiors/interior_armazem.png",
+    "mode": "stretch"
+  },
+  "floor_mercado_wall": {
+    "sheet": "interiors/mercado_hall_wall.png",
+    "mode": "stretch"
+  },
+  "floor_mercado_tile": {
+    "sheet": "interiors/mercado_hall_tile.png",
+    "mode": "repeat",
+    "period": 128
+  },
+  "floor_jp_akihabara": {
+    "sheet": "world_intl/jp_akihabara.png",
+    "mode": "stretch"
+  },
+  "floor_jp_kyoto": {
+    "sheet": "world_intl/jp_kyoto.png",
+    "mode": "stretch"
+  },
+  "floor_jp_shibuya": {
+    "sheet": "world_intl/jp_shibuya.png",
+    "mode": "stretch"
+  },
+  "floor_us_chicago": {
+    "sheet": "world_intl/us_chicago.png",
+    "mode": "stretch"
+  },
+  "floor_us_la_e3": {
+    "sheet": "world_intl/us_la_e3.png",
+    "mode": "stretch"
+  },
+  "floor_us_seattle": {
+    "sheet": "world_intl/us_seattle.png",
+    "mode": "stretch"
+  },
+  "floor_us_california": {
+    "sheet": "world_intl/us_california.png",
+    "mode": "stretch"
+  },
+  "floor_jp_super_potato": {
+    "sheet": "world_intl/jp_super_potato.png",
+    "mode": "stretch"
+  },
+  "floor_jp_taito_arcade": {
+    "sheet": "world_intl/jp_taito_arcade.png",
+    "mode": "stretch"
+  },
+  "floor_jp_kyoto_studio": {
+    "sheet": "world_intl/jp_kyoto_studio.png",
+    "mode": "stretch"
+  },
+  "floor_jp_shibuya_tower": {
+    "sheet": "world_intl/jp_shibuya_tower.png",
+    "mode": "stretch"
+  },
+  "floor_jp_narita_terminal": {
+    "sheet": "world_intl/jp_narita_terminal.png",
+    "mode": "stretch"
+  },
+  "floor_us_e3_floor": {
+    "sheet": "world_intl/us_e3_floor.png",
+    "mode": "stretch"
+  },
+  "floor_us_midway_lab": {
+    "sheet": "world_intl/us_midway_lab.png",
+    "mode": "stretch"
+  },
+  "floor_us_intl_terminal": {
+    "sheet": "world_intl/us_intl_terminal.png",
+    "mode": "stretch"
   }
 }

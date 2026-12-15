@@ -1,0 +1,320 @@
+{
+  "key": "ponto_onibus",
+  "pt": "Parada da Juarez · Terminal",
+  "en": "Juarez Bus Stop · West",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      8,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      22,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      33,
+      13,
+      2,
+      4
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "av_celso",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        39,
+        17,
+        1,
+        4
+      ],
+      "to": "mercado",
+      "arrival": [
+        2,
+        22,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        8
+      ],
+      "to": "av_wall_ferraz",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 5,
+      "cars": 31
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 5,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "drogaria",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "acougue",
+      "x": 8,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 19,
+      "y": 8
+    },
+    {
+      "prop_id": "varanda",
+      "x": 25,
+      "y": 8
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "ocre",
+      "x": 6,
+      "y": 23
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 12,
+      "y": 23
+    },
+    {
+      "prop_id": "portao",
+      "x": 18,
+      "y": 23
+    },
+    {
+      "prop_id": "azul",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 30,
+      "y": 23
+    },
+    {
+      "prop_id": "cargueira",
+      "x": 3,
+      "y": 10
+    },
+    {
+      "prop_id": "pickup",
+      "x": 26,
+      "y": 11
+    },
+    {
+      "prop_id": "palm",
+      "x": 38,
+      "y": 9
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 5,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 24,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 11,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 16,
+      "y": 19
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 9,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 29,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 4,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 14,
+      "y": 18,
+      "w": 1,
+      "h": 1,
+      "actor": "clara",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Clara",
+      "nodes": [
+        "clara_parada"
+      ],
+      "pace": 0,
+      "hours": [
+        7,
+        13
+      ]
+    },
+    {
+      "x": 19,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Horário do Ônibus / Bus Timetable",
+      "nodes": [
+        "horario_onibus"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 10,
+      "y": 18,
+      "w": 1,
+      "h": 1,
+      "actor": "lucia",
+      "motion": "walk",
+      "facing": 2,
+      "route": [
+        [
+          8,
+          18
+        ],
+        [
+          22,
+          18
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "label": "Lúcia",
+      "nodes": [
+        "lucia"
+      ],
+      "pace": 1,
+      "hours": [
+        6,
+        7
+      ]
+    },
+    {
+      "x": 12,
+      "y": 11,
+      "actor": "motorista_706_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        6,
+        15
+      ],
+      "label": "Motorista Jorge · 706 / Bus Driver Jorge",
+      "nodes": [
+        "motorista_706_fala"
+      ]
+    }
+  ]
+}

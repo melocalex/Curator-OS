@@ -1,0 +1,82 @@
+{
+  "key": "narita_terminal",
+  "pt": "Aeroporto de Tóquio · Narita (JP)",
+  "en": "Tokyo Narita Airport (JP)",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_narita_terminal",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "akihabara",
+      "arrival": [
+        14,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        1,
+        8,
+        1,
+        2
+      ],
+      "to": "saguao_aeroporto",
+      "arrival": [
+        3,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        18,
+        8,
+        1,
+        2
+      ],
+      "to": "usa_terminal",
+      "arrival": [
+        16,
+        9,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 9,
+      "y": 7,
+      "w": 2,
+      "h": 1,
+      "label": "Painel Tóquio · Narita / Tokyo Flight Board",
+      "nodes": [
+        "intl_narita_board"
+      ]
+    }
+  ]
+}

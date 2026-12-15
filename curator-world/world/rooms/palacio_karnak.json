@@ -1,0 +1,193 @@
+{
+  "key": "palacio_karnak",
+  "pt": "Palácio de Karnak · Antonino Freire",
+  "en": "Karnak Palace · Antonino Freire Ave",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      8,
+      8,
+      24,
+      5
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      9,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      29,
+      13,
+      2,
+      4
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "palacio_karnak",
+      "x": 15,
+      "y": 8
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 34,
+      "y": 8
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 10,
+      "y": 11
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 28,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 24,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 33,
+      "y": 12
+    },
+    {
+      "prop_id": "varanda",
+      "x": 2,
+      "y": 23
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 14,
+      "y": 23
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 27,
+      "y": 23
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "sao_benedito",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        12,
+        1,
+        6
+      ],
+      "to": "clube_diarios",
+      "arrival": [
+        37,
+        14,
+        3
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 9,
+      "w": 2,
+      "h": 1,
+      "label": "Palácio de Karnak / Karnak Palace",
+      "nodes": [
+        "karnak_placa"
+      ]
+    },
+    {
+      "x": 13,
+      "y": 11,
+      "w": 2,
+      "h": 1,
+      "label": "Jardins de Burle Marx / Palace Gardens",
+      "nodes": [
+        "karnak_jardim"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "weather": "street"
+}

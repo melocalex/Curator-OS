@@ -1,0 +1,91 @@
+{
+  "key": "kyoto_santuario",
+  "pt": "Kyoto · Hanafuda & Santuário (JP)",
+  "en": "Kyoto · Hanafuda & Shrine (JP)",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_jp_kyoto",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        6,
+        9,
+        2,
+        1
+      ],
+      "to": "kyoto_estudio",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        29,
+        10,
+        1,
+        12
+      ],
+      "to": "akihabara",
+      "arrival": [
+        1,
+        15,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        10,
+        1,
+        12
+      ],
+      "to": "shibuya_97",
+      "arrival": [
+        28,
+        15,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 23,
+      "y": 10,
+      "actor": "jp_plumber",
+      "label": "Eco 1990 · Encanador (Kyoto) / 1990 Plumber (Kyoto)",
+      "nodes": [
+        "jp_kyoto_mario"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 19,
+      "w": 2,
+      "h": 1,
+      "label": "Estação Shinkansen Kyoto / Kyoto Shinkansen",
+      "nodes": [
+        "clara_parada"
+      ]
+    }
+  ]
+}

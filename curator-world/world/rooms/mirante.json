@@ -1,0 +1,213 @@
+{
+  "key": "mirante",
+  "pt": "Parque da Cidade · Mirante",
+  "en": "City Park · Overlook",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    9,
+    40,
+    15
+  ],
+  "ground": [
+    [
+      "grass",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "cement",
+      0,
+      8,
+      40,
+      3
+    ],
+    [
+      "plaza",
+      4,
+      11,
+      32,
+      9
+    ],
+    [
+      "dirt",
+      8,
+      13,
+      24,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        23,
+        6,
+        1
+      ],
+      "to": "beira_rio",
+      "arrival": [
+        20,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        39,
+        11,
+        1,
+        8
+      ],
+      "to": "encontro_rios",
+      "arrival": [
+        2,
+        14,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        11,
+        1,
+        8
+      ],
+      "to": "aeroporto",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "lanches",
+      "x": 12,
+      "y": 8,
+      "link": [
+        "quiosque",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 33,
+      "y": 14
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 3,
+      "y": 21
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 32,
+      "y": 21
+    },
+    {
+      "prop_id": "frutas",
+      "x": 5,
+      "y": 12,
+      "interaction": {
+        "label": "Água de Coco / Coconut Stall",
+        "nodes": [
+          "coco_mirante"
+        ]
+      }
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 11,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 26,
+      "y": 19
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 19,
+      "y": 15,
+      "interaction": {
+        "label": "Bola do Parque / Park Ball",
+        "nodes": [
+          "campinho_bola"
+        ]
+      }
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 29,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 20
+    }
+  ],
+  "spots": [
+    {
+      "x": 26,
+      "y": 19,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Mirante do Poty / Poty Overlook",
+      "nodes": [
+        "mirante_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

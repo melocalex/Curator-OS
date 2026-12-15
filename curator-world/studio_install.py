@@ -33,7 +33,7 @@ def verify(root):
             session.lib.curator_qa_goto(0,0,0,0)
             session.lib.curator_qa_goto(17,0,0,0)
             for _ in range(4):session.step_packet()
-            check(session.lib.curator_qa_screen()==17 and session.lib.curator_qa_world_version()==1,
+            check(session.lib.curator_qa_screen()==17 and session.lib.curator_qa_world_version()==2,
                   "Studio failed to load World")
         finally:session.close()
 
@@ -77,7 +77,7 @@ def install():
             publish(target,before)
             target.chmod(mode)
         raise
-    print("Studio CW05 capability 1",hashes[PACK],"backup",backup)
+    print("Studio CW05 capability 2",hashes[PACK],"backup",backup)
 
 
 if __name__=="__main__":install()

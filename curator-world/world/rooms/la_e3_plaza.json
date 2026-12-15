@@ -1,0 +1,95 @@
+{
+  "key": "la_e3_plaza",
+  "pt": "Los Angeles · E3 Convention Plaza (US)",
+  "en": "Los Angeles · E3 Plaza (US)",
+  "w": 960,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    30,
+    14
+  ],
+  "ground": [
+    [
+      "floor_us_la_e3",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        9,
+        2,
+        1
+      ],
+      "to": "la_e3_hall",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        0,
+        10,
+        1,
+        12
+      ],
+      "to": "chicago_ave",
+      "arrival": [
+        28,
+        15,
+        3
+      ]
+    },
+    {
+      "area": [
+        29,
+        10,
+        1,
+        12
+      ],
+      "to": "california_pier",
+      "arrival": [
+        1,
+        15,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 448,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 530,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [],
+  "spots": [
+    {
+      "x": 11,
+      "y": 19,
+      "w": 2,
+      "h": 1,
+      "label": "Voo / Shuttle LA E3 / LA E3 Shuttle",
+      "nodes": [
+        "clara_parada"
+      ]
+    }
+  ]
+}

@@ -10,7 +10,7 @@
       4,
       5
     ],
-    "height": 53,
+    "height": 59,
     "portrait": 1
   },
   "juninho": {
@@ -24,7 +24,7 @@
       10,
       11
     ],
-    "height": 53,
+    "height": 59,
     "portrait": 2
   },
   "pedrinho": {
@@ -38,7 +38,7 @@
       16,
       17
     ],
-    "height": 53,
+    "height": 59,
     "portrait": 3
   },
   "lucia": {
@@ -52,7 +52,7 @@
       22,
       23
     ],
-    "height": 53,
+    "height": 59,
     "portrait": 4
   },
   "socorro": {
@@ -66,7 +66,7 @@
       28,
       29
     ],
-    "height": 59,
+    "height": 66,
     "portrait": 5
   },
   "antonio": {
@@ -80,7 +80,7 @@
       34,
       35
     ],
-    "height": 59,
+    "height": 66,
     "portrait": 6
   },
   "dito": {
@@ -89,7 +89,7 @@
     "cells": [
       13
     ],
-    "height": 60,
+    "height": 67,
     "portrait": 10
   },
   "lia": {
@@ -98,7 +98,7 @@
     "cells": [
       14
     ],
-    "height": 57,
+    "height": 64,
     "portrait": 7
   },
   "lia_fora": {
@@ -110,7 +110,7 @@
       3,
       3
     ],
-    "height": 59,
+    "height": 65,
     "portrait": 7,
     "rects": [
       [
@@ -146,7 +146,7 @@
       0,
       1
     ],
-    "height": 55,
+    "height": 61,
     "portrait": 7,
     "rects": [
       [
@@ -181,7 +181,7 @@
     "cells": [
       2
     ],
-    "height": 58,
+    "height": 64,
     "portrait": 7
   },
   "lia_play": {
@@ -190,7 +190,7 @@
     "cells": [
       3
     ],
-    "height": 61,
+    "height": 60,
     "portrait": 7
   },
   "troco": {
@@ -199,7 +199,7 @@
     "cells": [
       15
     ],
-    "height": 32,
+    "height": 36,
     "portrait": 12
   },
   "raimundo": {
@@ -208,7 +208,7 @@
     "cells": [
       4
     ],
-    "height": 58,
+    "height": 65,
     "portrait": 11
   },
   "padaria_atendente": {
@@ -243,7 +243,7 @@
         724
       ]
     ],
-    "height": 60,
+    "height": 67,
     "portrait": 8
   },
   "farmacia_atendente": {
@@ -278,7 +278,7 @@
         724
       ]
     ],
-    "height": 60,
+    "height": 67,
     "portrait": 0
   },
   "eletronica_atendente": {
@@ -313,7 +313,7 @@
         724
       ]
     ],
-    "height": 60,
+    "height": 67,
     "portrait": 9
   },
   "comercial_atendente": {
@@ -348,7 +348,7 @@
         724
       ]
     ],
-    "height": 60,
+    "height": 67,
     "portrait": 0
   },
   "mauro": {
@@ -356,6 +356,626 @@
     "grid": 4,
     "cells": [
       7
+    ],
+    "height": 67,
+    "portrait": 0
+  },
+  "fatima": {
+    "sheet": "street_cast.png",
+    "grid": 4,
+    "cells": [
+      5
+    ],
+    "height": 65,
+    "portrait": 5
+  },
+  "kaua": {
+    "sheet": "street_cast.png",
+    "grid": 4,
+    "cells": [
+      6
+    ],
+    "height": 59,
+    "portrait": 2
+  },
+  "clara": {
+    "sheet": "street_cast.png",
+    "grid": 4,
+    "cells": [
+      8
+    ],
+    "height": 59,
+    "portrait": 1
+  },
+  "sofia": {
+    "sheet": "actors.png",
+    "grid": 4,
+    "cells": [
+      12
+    ],
+    "height": 59,
+    "portrait": 1
+  },
+  "zeca": {
+    "sheet": "gente.png",
+    "grid": 2,
+    "cells": [
+      2
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        543,
+        724
+      ],
+      [
+        543,
+        0,
+        1086,
+        724
+      ],
+      [
+        1086,
+        0,
+        1629,
+        724
+      ],
+      [
+        1629,
+        0,
+        2172,
+        724
+      ]
+    ],
+    "height": 67,
+    "portrait": 9
+  },
+  "geraldo": {
+    "sheet": "street_cast.png",
+    "grid": 4,
+    "cells": [
+      4
+    ],
+    "height": 65,
+    "portrait": 11
+  },
+  "iracema": {
+    "sheet": "street_cast.png",
+    "grid": 4,
+    "cells": [
+      5
+    ],
+    "height": 65,
+    "portrait": 5
+  },
+  "tiago": {
+    "sheet": "street_cast.png",
+    "grid": 4,
+    "cells": [
+      6
+    ],
+    "height": 59,
+    "portrait": 2
+  },
+  "tio_ze": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "tia_socorro": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      1
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "primo_lucas": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      2
+    ],
+    "height": 58,
+    "portrait": 0
+  },
+  "vendedor_hotdog": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      3
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "pizzaiolo": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      4
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "dra_helena": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      5
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "enfermeiro_beto": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      6
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "prof_carlos": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      7
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "clerk_mega": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      8
+    ],
+    "height": 58,
+    "portrait": 0
+  },
+  "clerk_csu": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      9
+    ],
+    "height": 58,
+    "portrait": 0
+  },
+  "sanfoneiro": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      10
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "avo_raimundo": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      11
+    ],
+    "height": 59,
+    "portrait": 0
+  },
+  "beto_fitas": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      12
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "professora_helena": {
+    "sheet": "library/npcs/professora_escola.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "pacoca_dog": {
+    "sheet": "library/flora_fauna/vira_lata_caramelo.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 42,
+    "portrait": 0
+  },
+  "pipoqueiro_zeca": {
+    "sheet": "library/npcs/pipoqueiro.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "barbeiro_nonato": {
+    "sheet": "library/npcs/barbeiro.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "pescador_raimundo": {
+    "sheet": "library/npcs/pescador_poty.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "skatista_kadu": {
+    "sheet": "library/npcs/skatista_96.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 58,
+    "portrait": 0
+  },
+  "ze_bola": {
+    "sheet": "library/npcs/jogador_varzea.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "carteiro_valdir": {
+    "sheet": "library/npcs/carteiro_correios.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "garcom_tonho": {
+    "sheet": "library/npcs/garcom_pizzaria.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "cobrador_chicao": {
+    "sheet": "library/npcs/cobrador_onibus.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "dona_raimunda": {
+    "sheet": "library/npcs/vovo_com_leque.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 59,
+    "portrait": 0
+  },
+  "fotografo_96": {
+    "sheet": "library/npcs/turista_camera_96.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "teo_mk": {
+    "sheet": "library/npcs/menino_bola.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 56,
+    "portrait": 0
+  },
+  "feirante_mercado": {
+    "sheet": "library/npcs/feirante_frutas.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "vendedor_cajuina_pp": {
+    "sheet": "library/npcs/vendedor_cajuina.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "dona_feira_pp": {
+    "sheet": "library/npcs/dona_casa_feira.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "menina_pipa_pp": {
+    "sheet": "library/npcs/menina_pipa.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 56,
+    "portrait": 0
+  },
+  "menino_bike_pp": {
+    "sheet": "library/npcs/menino_ciclista.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 56,
+    "portrait": 0
+  },
+  "padre_paroquia_pp": {
+    "sheet": "library/npcs/padre_paroquia.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "motorista_706_pp": {
+    "sheet": "library/npcs/motorista_onibus_706.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "mecanico_brahma_pp": {
+    "sheet": "library/npcs/mecanico_oficina.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "policial_pp": {
+    "sheet": "library/npcs/policial_comunitario.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "taxista_96": {
+    "sheet": "library/npcs/taxista.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "corredor_orla_pp": {
+    "sheet": "library/npcs/corredor_orla.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "estudante_ufpi_pp": {
+    "sheet": "library/npcs/estudante_ufpi.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "bombeiro_pp": {
+    "sheet": "library/npcs/bombeiro.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "artesa_poti_pp": {
+    "sheet": "library/npcs/artesa_poti_velho.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "vendedor_rede_pp": {
+    "sheet": "library/npcs/vendedor_rede.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "echo_plumber": {
+    "sheet": "history/echo_plumber.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 58,
+    "portrait": 0
+  },
+  "echo_speedster": {
+    "sheet": "history/echo_speedster.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 58,
+    "portrait": 0
+  },
+  "echo_frost_ninja": {
+    "sheet": "history/echo_frost_ninja.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "echo_hunter": {
+    "sheet": "history/echo_hunter.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 64,
+    "portrait": 0
+  },
+  "echo_chrono": {
+    "sheet": "history/echo_chrono.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "echo_mercenary": {
+    "sheet": "history/echo_mercenary.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 64,
+    "portrait": 0
+  },
+  "echo_spy": {
+    "sheet": "history/echo_spy.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "echo_portal": {
+    "sheet": "history/echo_portal.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "guardiao_museu": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      11
+    ],
+    "height": 64,
+    "portrait": 0
+  },
+  "jp_plumber": {
+    "sheet": "history/echo_plumber.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 58,
+    "portrait": 0
+  },
+  "jp_speedster": {
+    "sheet": "history/echo_speedster.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 58,
+    "portrait": 0
+  },
+  "jp_hunter": {
+    "sheet": "history/echo_hunter.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 64,
+    "portrait": 0
+  },
+  "jp_chrono": {
+    "sheet": "history/echo_chrono.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "jp_mercenary": {
+    "sheet": "history/echo_mercenary.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 64,
+    "portrait": 0
+  },
+  "jp_spy": {
+    "sheet": "history/echo_spy.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "us_frost_ninja": {
+    "sheet": "history/echo_frost_ninja.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "us_portal": {
+    "sheet": "history/echo_portal.png",
+    "grid": 1,
+    "cells": [
+      0
     ],
     "height": 60,
     "portrait": 0

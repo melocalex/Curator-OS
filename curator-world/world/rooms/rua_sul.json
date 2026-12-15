@@ -1,0 +1,338 @@
+{
+  "key": "rua_sul",
+  "pt": "Rua 15 de Novembro · Sul",
+  "en": "15 de Novembro St · South",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    40,
+    15
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      4
+    ],
+    [
+      "cross",
+      6,
+      13,
+      2,
+      4
+    ],
+    [
+      "cross",
+      31,
+      13,
+      2,
+      4
+    ],
+    [
+      "road",
+      19,
+      9,
+      4,
+      5
+    ],
+    [
+      "cross",
+      19,
+      12,
+      4,
+      1
+    ],
+    [
+      "road",
+      19,
+      16,
+      4,
+      8
+    ],
+    [
+      "cross",
+      19,
+      17,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        9,
+        6,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        20,
+        27,
+        1
+      ]
+    },
+    {
+      "area": [
+        18,
+        23,
+        6,
+        1
+      ],
+      "to": "praca_sul",
+      "arrival": [
+        20,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "q27",
+      "arrival": [
+        2,
+        18,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 478,
+      "direction": "left",
+      "speed": 4,
+      "cars": 15
+    },
+    {
+      "y": 536,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "azul",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "varanda",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "rosa",
+      "x": 13,
+      "y": 8
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "ocre",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 6,
+      "y": 23
+    },
+    {
+      "prop_id": "portao",
+      "x": 12,
+      "y": 23
+    },
+    {
+      "prop_id": "vizinho",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "rosa",
+      "x": 30,
+      "y": 23
+    },
+    {
+      "prop_id": "player_house",
+      "x": 35,
+      "y": 23
+    },
+    {
+      "prop_id": "corsa_96",
+      "x": 25,
+      "y": 12
+    },
+    {
+      "prop_id": "bike",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "prop_id": "bougainvillea",
+      "x": 24,
+      "y": 9
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 7,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 28,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 13,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 4,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 35,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "x": 10,
+      "y": 11,
+      "w": 1,
+      "h": 1,
+      "actor": "antonio",
+      "motion": "commute",
+      "facing": 2,
+      "route": [
+        [
+          8,
+          11
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          8,
+          18
+        ]
+      ],
+      "label": "Seu Antônio",
+      "nodes": [
+        "antonio"
+      ],
+      "pace": 2,
+      "hours": [
+        6,
+        7
+      ]
+    },
+    {
+      "x": 25,
+      "y": 9,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Muro de Buganvílias / Bougainvillea Wall",
+      "nodes": [
+        "muro_sul"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 11,
+      "y": 11,
+      "w": 1,
+      "h": 1,
+      "actor": "juninho",
+      "motion": "walk",
+      "facing": 2,
+      "route": [
+        [
+          8,
+          11
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          8,
+          18
+        ]
+      ],
+      "label": "Juninho",
+      "nodes": [
+        "juninho"
+      ],
+      "pace": 1,
+      "hours": [
+        21,
+        23
+      ]
+    }
+  ]
+}

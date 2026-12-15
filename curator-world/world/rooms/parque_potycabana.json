@@ -1,0 +1,259 @@
+{
+  "key": "parque_potycabana",
+  "pt": "Parque Potycabana · Av. Raul Lopes",
+  "en": "Potycabana Park · Raul Lopes Ave",
+  "indoor": 0,
+  "w": 1280,
+  "h": 960,
+  "bounds": [
+    0,
+    7,
+    40,
+    17
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      4
+    ],
+    [
+      "cross",
+      8,
+      10,
+      2,
+      4
+    ],
+    [
+      "cross",
+      29,
+      10,
+      2,
+      4
+    ],
+    [
+      "plaza",
+      3,
+      15,
+      34,
+      8
+    ],
+    [
+      "river_poti",
+      0,
+      24,
+      40,
+      6
+    ],
+    [
+      "road",
+      19,
+      7,
+      4,
+      4
+    ],
+    [
+      "cross",
+      19,
+      9,
+      4,
+      1
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "parque_potycabana",
+      "x": 9,
+      "y": 6,
+      "link": [
+        "quiosque_potycabana",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 24,
+      "y": 6
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 32,
+      "y": 6
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 25,
+      "y": 8
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 5,
+      "y": 17
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 16,
+      "y": 17
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 28,
+      "y": 17
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 10,
+      "y": 21
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 22,
+      "y": 21
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 19,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 15
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        10,
+        1,
+        8
+      ],
+      "to": "ponte_wall_ferraz",
+      "arrival": [
+        37,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        18,
+        7,
+        6,
+        1
+      ],
+      "to": "zona_leste",
+      "arrival": [
+        20,
+        21,
+        1
+      ]
+    },
+    {
+      "area": [
+        39,
+        10,
+        1,
+        8
+      ],
+      "to": "arena_shows",
+      "arrival": [
+        2,
+        11,
+        2
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 25,
+      "y": 9,
+      "w": 2,
+      "h": 1,
+      "label": "Parada 405 · Potycabana / Bus 405 · Potycabana",
+      "nodes": [
+        "horario_onibus"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 19,
+      "actor": "clara",
+      "motion": "idle",
+      "facing": 2,
+      "pace": 1,
+      "label": "Clara / Clara",
+      "nodes": [
+        "potycabana_clara"
+      ],
+      "hours": [
+        13,
+        21
+      ]
+    },
+    {
+      "x": 26,
+      "y": 22,
+      "w": 4,
+      "h": 1,
+      "label": "Orla do Poty / Poty Riverfront",
+      "nodes": [
+        "potycabana_orla"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 12,
+      "actor": "skatista_kadu",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        9,
+        16
+      ],
+      "label": "Kadu Skatista 96 / Skater Kadu",
+      "nodes": [
+        "skatista_kadu_fala"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 396,
+      "direction": "left",
+      "speed": 5,
+      "cars": 31
+    }
+  ],
+  "weather": "street",
+  "wind": 3
+}
