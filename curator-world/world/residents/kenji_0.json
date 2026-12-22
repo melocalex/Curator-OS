@@ -1,0 +1,33 @@
+{
+  "actor": "kenji",
+  "label": "Kenji",
+  "room": "pecas_akiba",
+  "x": 15,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      15,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      14,
+      8
+    ]
+  ],
+  "hours": [
+    8,
+    12
+  ],
+  "pt": "Peguei um botão que sobrou da oficina. O azul era de chute. Quero ver quem vai descobrir primeiro.",
+  "en": "I got a spare button from the repair shop. Blue used to be kick. Let’s see who notices first.",
+  "game": "luta",
+  "profile": {
+    "style": "rival",
+    "contact": "decoy_osaka_duelo"
+  }
+}

@@ -36,7 +36,7 @@ def validate(path, data):
             if "hint" in s:fields(s["hint"],"pt en")
             if "reward_if" in s:fields(s["reward_if"],"flag game")
     elif group=="residents":
-        fields(data,"actor label x y hours motion route pace facing pt en room game")
+        fields(data,"actor label x y hours motion route pace facing pt en room game profile")
     elif name=="weather":
         for o in data.values():weather(o)
     elif name=="tuning":

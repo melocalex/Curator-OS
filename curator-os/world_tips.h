@@ -5,7 +5,10 @@ static void cw_draw_tip(const CuratorPalette *P,CwNode *node) {
     const CwProfile *style=&cw.pack->profiles[id];
     char line[256];
     const char *name=cw_game_name(cw.tip-1);
-    if (bond->source && bond->news && cw_now()-cw.life.news_time<1440)
+    if (cw.rival_score>0 && bond->favorite)
+        snprintf(line,sizeof(line),cw_lang("Vi tuas conquistas em %s! Topa outro desafio em %s?",
+            "I saw your achievements in %s! Ready to try %s?"),cw_game_name(bond->favorite-1),name);
+    else if (bond->source && bond->news && cw_now()-cw.life.news_time<1440)
         snprintf(line,sizeof(line),cw_lang("Me contaram que tu jogou %s. Já experimentou %s?",
             "I heard you played %s. Have you tried %s?"),cw_game_name(bond->news-1),name);
     else if (bond->favorite && bond->favorite!=cw.tip)

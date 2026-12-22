@@ -1,5 +1,6 @@
 /* Native social decisions. Profile IDs are append-only cast IDs, zero means scenery. */
 static int cw_badge_find_rom(int b);
+static int cw_badge_ra_progress(int b,int *total);
 static const char *cw_game_name(int b);
 static unsigned cw_region(void) {
     int r=cw.pos.room;
@@ -92,6 +93,9 @@ static int cw_suggest(int id) {
 static void cw_tip_next(void) {
     int id=cw.life.speaker;
     cw.tip=cw_suggest(id);
+    cw.rival_score=0;
+    if (cw.life.people[id].favorite && cw.pack->profiles[id].competitive>=70)
+        cw.rival_score=cw_badge_ra_progress(cw.life.people[id].favorite-1,NULL);
     if (!cw.tip) show_toast(cw_lang("Nenhuma fita disponível.","No games available."));
 }
 

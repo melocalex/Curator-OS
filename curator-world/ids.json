@@ -330,7 +330,13 @@
     "decoy_museu_anexo",
     "decoy_arquivo_piaui",
     "decoy_museu_oficina",
-    "decoy_museu_cinema"
+    "decoy_museu_cinema",
+    "bira",
+    "maira",
+    "yui",
+    "kenji",
+    "jo",
+    "nico"
   ],
   "nodes": [
     "nanda",
@@ -798,7 +804,25 @@
     "museu_oficina_fim",
     "museu_cinema_caso",
     "museu_cinema_pista",
-    "museu_cinema_fim"
+    "museu_cinema_fim",
+    "npc_bira_0",
+    "npc_bira_1",
+    "npc_bira_2",
+    "npc_jo_0",
+    "npc_jo_1",
+    "npc_jo_2",
+    "npc_kenji_0",
+    "npc_kenji_1",
+    "npc_kenji_2",
+    "npc_maira_0",
+    "npc_maira_1",
+    "npc_maira_2",
+    "npc_nico_0",
+    "npc_nico_1",
+    "npc_nico_2",
+    "npc_yui_0",
+    "npc_yui_1",
+    "npc_yui_2"
   ],
   "milestones": [
     "pedido",

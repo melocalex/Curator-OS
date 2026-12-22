@@ -202,7 +202,7 @@ static struct {
     int bus_menu, bus_idx, bus_ride, bus_dest;
     int pirate_menu, pirate_idx, pirate_haggled;
     int school_menu, school_idx, school_q;
-    int active_node, tip, recommended_by;
+    int active_node, tip, recommended_by, rival_score;
     int rental, rental_idx, reserved_game;
     int card, reel, elapsed;
     CwDoor door;
@@ -396,6 +396,8 @@ static int cw_floor(int room, int x, int y) {
 static int cw_read_room(int room) {
     cw_reset_paths();
     if ((unsigned)room >= cw.pack->room_count) return 0;
+    if (cw.pack->cases[room].id>CW_CASES || cw.pack->cases[room].witness>=CW_SPOTS ||
+        cw.pack->cases[room].evidence>=CW_SPOTS) return 0;
     const CwRoomMeta *rm = &cw.pack->meta[room];
     FILE *f = fopen(CW_PACK, "rb");
     if (!f) return 0;
@@ -1172,6 +1174,14 @@ static void cw_input(void) {
                     if (!*stage) *stage=1;
                     else if (*stage==2) *stage=3;
                 } else if (idx==cw.pack->cases[cw.pos.room].evidence) {
+                    CwSpot *witness=&cw_map()->spots[cw.pack->cases[cw.pos.room].witness];
+                    if (!cw_spot_active_now(witness) && (*stage==0 || *stage==2)) {
+                        char note[96];
+                        snprintf(note,sizeof(note),cw_lang("%s atende das %uh às %uh.","%s is here from %02u:00 to %02u:00."),
+                            cw_label(&witness->name),witness->start_hr,witness->end_hr);
+                        show_toast(note);
+                        return;
+                    }
                     if (!*stage) {
                         show_toast(cw_lang("Fale com a pessoa aqui perto.","Talk to the person nearby first."));
                         return;

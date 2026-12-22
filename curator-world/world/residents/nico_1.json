@@ -1,0 +1,29 @@
+{
+  "actor": "nico",
+  "label": "Nico",
+  "room": "retro_seattle",
+  "x": 15,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      15,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      14,
+      8
+    ]
+  ],
+  "hours": [
+    12,
+    18
+  ],
+  "pt": "Esse atalho começa andando pra esquerda. Foi o entregador que descobriu enquanto esperava o troco.",
+  "en": "Walk left to find the shortcut. The delivery guy found it while waiting for change.",
+  "game": "ourico"
+}

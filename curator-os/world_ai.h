@@ -129,6 +129,10 @@ static void cw_ai_draw_world_bubbles(const CwMap *m, int ox, int oy) {
 
         int kind = 0;
         /* Priority 1: Active Random Quest target room marker! */
+        int cid=cw.pack->cases[cw.pos.room].id;
+        if (cid && cid<=CW_CASES && cw.pack->cases[cw.pos.room].witness==i &&
+            (cw.districts.stage[cid-1]==0 || cw.districts.stage[cid-1]==2)) kind=1;
+        if (!kind && cw.life.people[s->identity].source && cw_now()-cw.life.news_time<1440) kind=2;
         if (cw.pos.room == rq_room && i == 0) {
             kind = 1;
         }

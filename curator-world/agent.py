@@ -36,6 +36,7 @@ def sources():
     names = {s["sheet"] for k in ["assets","tiles","cast"] for s in composer.load(k+".json").values()}
     names.update(s["file"] for s in build.read("direction.json")["assets"].values())
     names.add("traffic_cars.png")
+    names.update("history/"+key+".png" for key in ("playing_pov","consoles_pov") if (ROOT/"assets"/"history"/(key+".png")).is_file())
     names.add("props/bus_706_traffic.png")
     names.update(p[0] for p in composer.load("portraits.json"))
     indexed={}
@@ -128,12 +129,24 @@ def editor():
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("action",choices=["plan","review","adopt","check","ids","editor"])
+    cli.add_argument("action",choices=["plan","review","adopt","check","ids","editor","inspect","explain","coverage"])
+    cli.add_argument("actor",nargs="?")
+    cli.add_argument("--save",type=Path,help="Read a V6 save for inspect/explain")
+    cli.add_argument("--hour",type=int,choices=range(24),default=12)
     cli.add_argument("--asset")
     cli.add_argument("--png",type=Path)
     cli.add_argument("--source")
     cli.add_argument("--reviewed")
     args = cli.parse_args()
+    if args.action in ("inspect","explain","coverage"):
+        import social
+        if args.action!="coverage" and not args.actor: cli.error("Supply an actor ID")
+        report=social.describe(args.actor,args.hour)
+        if args.save:
+            if not args.actor: cli.error("--save requires an actor")
+            report["state"]=social.inspect_save(args.save.read_bytes(),report["identity"])
+        print(encode(report).decode())
+        return
     if args.action=="editor":
         return editor()
     files = sources()

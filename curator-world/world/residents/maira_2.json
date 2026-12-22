@@ -1,0 +1,29 @@
+{
+  "actor": "maira",
+  "label": "Maíra",
+  "room": "museu_cinema",
+  "x": 15,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      15,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      14,
+      8
+    ]
+  ],
+  "hours": [
+    18,
+    23
+  ],
+  "pt": "Desliguei o projetor e o pessoal continuou assobiando a música da fase. Reconhece de ouvido?",
+  "en": "I turned off the projector and everyone kept whistling the stage music. Recognize it?",
+  "game": "selva"
+}

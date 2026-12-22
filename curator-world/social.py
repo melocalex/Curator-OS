@@ -1,6 +1,6 @@
 """Compile stable resident identities, schedules and dialogue rules."""
 import struct
-from composer import check, load
+from composer import check, load, residents
 
 def active(start,end,hour):
     return start <= hour < end if start < end else hour >= start or hour < end
@@ -100,12 +100,19 @@ def profiles(nodes):
     """Compile native preferences, personality and one directed social tie per actor."""
     config = load("profiles.json")
     ids = identities()
-    people = config["people"]
+    people = config["people"].copy()
+    for key,resident in residents():
+        if "profile" in resident:
+            name=resident["actor"]
+            check(name not in people, key+": duplicate profile")
+            people[name]=resident["profile"]
+    check(len({ids.get(k) for k in people})==len(people),"Duplicate profile for aliases")
     check(set(people)<=set(ids), "Unknown profile actor")
     cases = {v["witness"]:key for key,v in load("cases.json").items()}
     blob = bytearray(256*8)
+    defined = {ids[k] for k in people}
     for name,idx in ids.items():
-        if name not in people and idx in [ids[k] for k in people]:
+        if name not in people and idx in defined:
             continue
         row = people.get(name,{})
         check(set(row)<={"style","games","contact"},name)
@@ -122,3 +129,53 @@ def profiles(nodes):
         check(contact!=idx,name)
         blob[idx*8:idx*8+8] = bytes(games+traits+[contact,1])
     return blob
+
+
+def describe(actor=None,hour=12):
+    """Report the settings actually compiled for a schedule. No invented save state."""
+    from build import episode, CW_ROOMS
+    from composer import compose_all_rooms
+    rooms=compose_all_rooms()
+    ids=identities()
+    schedules(rooms)
+    cases(rooms,CW_ROOMS)
+    raw=profiles(episode(rooms)["nodes"])
+    slots=[(r["key"],s) for r in rooms for s in r["spots"] if s[4]]
+    if not actor:
+        return dict(rooms=len(rooms),appearances=len(slots),unique=len(set(ids.values())),
+                    identities_missing=sum(not ids[s[4]] for _,s in slots),
+                    contacts=sum(bool(v) for v in raw[6::8]),
+                    routes=sum(bool(s[7]) for _,s in slots),
+                    scheduled=sum(s[11:13]!=[0,24] for _,s in slots),
+                    cases=len(load("cases.json")))
+    check(actor in ids,"Unknown actor "+actor)
+    idx=ids[actor]
+    data=raw[idx*8:idx*8+8]
+    rules=next((v for k,v in load("friends.json").items() if ids[k]==idx),{})
+    return dict(identity=idx,actor=actor,games=list(data[:3]),social=data[3],competitive=data[4],
+                curiosity=data[5],contact=next((k for k,v in ids.items() if v==data[6]),None),
+                rules=rules,hour=hour,
+                shifts=[dict(room=key,actor=s[4],hours=s[11:13],in_hour_window=active(s[11],s[12],hour),
+                             waypoints=s[7],nodes=s[9]) for key,s in slots if ids[s[4]]==idx])
+
+
+def inspect_save(raw, identity):
+    """Read V6 only. Never open a world or write to the save directory."""
+    import zlib
+    check(len(raw)==7640 and struct.unpack_from("<I",raw,24)[0]==6, "Expected a CW05 V6 save")
+    check(zlib.crc32(raw[:-4])==struct.unpack_from("<I",raw,len(raw)-4)[0],"Save checksum mismatch")
+    check(0<identity<=255,"Invalid resident")
+    offset=840+223*12  # V5 body + extended friend records
+    node,speaker,last,played,cycle,when,news,origin,br,jp,us=struct.unpack_from("<HBBIII5B",raw,offset)
+    last_node,visits,trust,rivalry,topic,source,favorite,chat,shared=struct.unpack_from(
+        "<H6BII",raw,offset+24+16*identity)
+    now=struct.unpack_from("<I",raw,28)[0]*1440+(struct.unpack_from("<I",raw,16)[0]&65535)
+    def games(mask):
+        return [i for i in range(20) if mask&(1<<i)]
+    return dict(save_version=6,minute=now,conversation=node,speaker=speaker,
+                last_dialogue=last_node,invitation_progress=visits,trust=trust,rivalry=rivalry,
+                last_chat_minute=chat-1 if chat else None,
+                games_together=games(shared),last_shared=favorite-1 if favorite else None,
+                heard_from=source if topic==news and 0<=now-when<1440 else None,
+                regional_reputation=dict(BR=br,JP=jp,US=us),played=games(played),
+                already_suggested=games(cycle),last_tip=last-1 if last else None)

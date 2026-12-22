@@ -1,0 +1,29 @@
+{
+  "actor": "nico",
+  "label": "Nico",
+  "room": "night_build",
+  "x": 4,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "hours": [
+    18,
+    23
+  ],
+  "pt": "A última pessoa que perder hoje apaga a luz do estúdio. Eu trouxe pilhas extras.",
+  "en": "Last one to lose turns off the studio lights. I brought extra batteries.",
+  "game": "bomba"
+}

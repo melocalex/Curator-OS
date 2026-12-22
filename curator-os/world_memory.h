@@ -193,7 +193,7 @@ static int cw_rain(const CwMap *map);
 /* Only opt-in residents vary their opening. Quest nodes always take precedence. */
 static unsigned cw_greeting(const CwSpot *s, unsigned node) {
     unsigned id=s->identity;
-    if (!id || node>=CW_NODES || cw.pack->nodes[node].grant || cw.pack->nodes[node].requires_flag) return node;
+    if (!id || node>=CW_NODES || cw.pack->nodes[node].grant || cw.pack->nodes[node].mask_hi || cw.pack->nodes[node].requires_flag) return node;
     const CwMind *mind=&cw.pack->minds[id];
     CwFriend *f=&cw.memory[id];
     unsigned now=cw.day*1440u+cw.minute;

@@ -116,6 +116,49 @@ class Systems(unittest.TestCase):
             alt=dict(config,platforms=["sega","snes"],cores={"sega":str(root/"absent"),"snes":str(root/"b")})
             self.assertEqual(discovery.recommend(alt,root)["picks"][0]["game"]["platform"],"snes")
 
+    def test_identity_coverage_and_shifts(self):
+        ids=social.identities()
+        self.assertGreater(ids["teo_mk"],32)
+        self.assertFalse(any(not i for i in ids.values()))
+        self.assertEqual(ids["lia"],ids["lia_play"])
+        rooms=compose_all_rooms()
+        schedule=social.schedules(rooms)
+        self.assertEqual([schedule[ids["bira"],h] for h in (9,12,18)],["csu_liga","csu_radio","csu_final"])
+        self.assertNotIn((ids["bira"],23),schedule)
+        data=social.profiles(build.episode(rooms)["nodes"])
+        self.assertEqual(len(data),256*8)
+        self.assertEqual(data[ids["teo_mk"]*8+6],ids["juninho"])
+        self.assertEqual(data[ids["bira"]*8+6],ids["teo_mk"])
+
+    def test_dialogue_above_byte_limit(self):
+        import struct
+        nodes=list(build.episode()["nodes"])
+        read=social.load
+        def fixture(path):
+            data=read(path)
+            if path=="friends.json":
+                data["juninho"]["repeat"]=[nodes[-1]]
+                data["juninho"]["invite"]["speaker"]=nodes[-1]
+            return data
+        with patch.object(social,"load",fixture):
+            uid=social.identities()["juninho"]
+            self.assertGreater(len(nodes),255)
+            self.assertEqual(struct.unpack_from("<H",social.brains(nodes),14*uid)[0],len(nodes))
+            keys=list(build.read("sabado.json")["games"])
+            self.assertEqual(struct.unpack_from("<H",social.invitations(keys,keys,nodes),6*uid+4)[0],len(nodes))
+
+    def test_case_roles_resolved_by_name(self):
+        rooms=compose_all_rooms()
+        first=social.cases(rooms,build.CW_ROOMS)
+        i=next(i for i,r in enumerate(rooms) if r["key"]=="csu_liga")
+        rooms[i]["spots"].reverse()
+        other=social.cases(rooms,build.CW_ROOMS)
+        self.assertEqual(first[i*4],other[i*4])
+        self.assertNotEqual(first[i*4+1],other[i*4+1])
+        rooms[i]["spots"].pop(other[i*4+2])
+        with self.assertRaisesRegex(ValueError,"expected one witness"):
+            social.cases(rooms,build.CW_ROOMS)
+
     def test_social(self):
         rooms=compose_all_rooms()
         schedule=social.schedules(rooms)

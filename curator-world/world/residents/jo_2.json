@@ -1,0 +1,29 @@
+{
+  "actor": "jo",
+  "label": "Jo",
+  "room": "garage_valley",
+  "x": 15,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      15,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      14,
+      8
+    ]
+  ],
+  "hours": [
+    18,
+    23
+  ],
+  "pt": "Só tinha uma cadeira na garagem. Arrastei outra pra gente testar o modo de dupla.",
+  "en": "There was one chair in the garage. I dragged in another so we can test co-op.",
+  "game": "coop"
+}

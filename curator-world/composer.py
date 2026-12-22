@@ -353,6 +353,6 @@ def compose_all_rooms():
         person["room"]=room_id(person["room"])
         check(person["room"] in by_key and person.get("actor"), f"{name}: unknown room or empty actor")
         spot = {k:person[k] for k in ("actor","label","x","y","hours","motion","route","pace","facing") if k in person}
-        check(set(person) <= set(spot) | {"pt","en","room","game"}, f"{name}: unsupported NPC fields")
+        check(set(person) <= set(spot) | {"pt","en","room","game","profile"}, f"{name}: unsupported NPC fields")
         by_key[person["room"]]["spots"].append(dict(spot,nodes=["npc_"+name]))
     return [compose(room,props,art) for room in rooms]

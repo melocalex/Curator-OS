@@ -1,0 +1,29 @@
+{
+  "actor": "bira",
+  "label": "Bira",
+  "room": "csu_final",
+  "x": 15,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      15,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      13,
+      9
+    ]
+  ],
+  "hours": [
+    18,
+    23
+  ],
+  "pt": "O Téo acelera até na curva. Guarda o casco pra reta final e me conta se deu certo.",
+  "en": "Téo never brakes in corners. Save the shell for the last stretch and tell me how it goes.",
+  "game": "kart"
+}

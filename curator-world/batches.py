@@ -17,7 +17,7 @@ def sha(content):
 def target(world, name):
     parts = name.split("/")
     if len(parts)==1:
-        check(name in ("tuning","weather"), f"Unknown settings {name}")
+        check(name in ("tuning","weather","profiles","friends","cases"), f"Unknown settings {name}")
     else:
         check(len(parts)==2 and parts[0] in ("rooms","residents","missions"), f"Unknown target {name}")
         identifier(parts[1])

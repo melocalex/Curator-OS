@@ -1,0 +1,29 @@
+{
+  "actor": "jo",
+  "label": "Jo",
+  "room": "south_hall",
+  "x": 15,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      15,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      14,
+      8
+    ]
+  ],
+  "hours": [
+    12,
+    18
+  ],
+  "pt": "Os dois monitores estão ligados no mesmo console. Vê se a nave pisca nas duas telas.",
+  "en": "Both monitors share a console. See if the ship flickers on both screens.",
+  "game": "nave"
+}

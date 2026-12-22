@@ -1,0 +1,29 @@
+{
+  "actor": "yui",
+  "label": "Yui",
+  "room": "harajuku",
+  "x": 4,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "hours": [
+    12,
+    18
+  ],
+  "pt": "A menina da loja bordou uma estrela na mochila. Foi assim que reconheci a outra jogadora do trem.",
+  "en": "The shop girl stitched a star on her bag. That’s how I recognized the other player from the train.",
+  "game": "estrela"
+}

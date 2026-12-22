@@ -1,0 +1,29 @@
+{
+  "actor": "yui",
+  "label": "Yui",
+  "room": "tokyo_mix",
+  "x": 15,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      15,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      14,
+      8
+    ]
+  ],
+  "hours": [
+    18,
+    23
+  ],
+  "pt": "O baixo some no alto-falante da TV. Chega perto e presta atenção no começo da segunda volta.",
+  "en": "The TV speaker loses the bass. Listen closely at the start of the second loop.",
+  "game": "rock"
+}

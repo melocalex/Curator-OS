@@ -86,12 +86,12 @@ static void cw_pirate_input(void) {
     /* X: Haggle with Beto for R$ 3! */
     if (input_was_pressed(FROG_BTN_X)) {
         if (cw.pirate_haggled) {
-            show_toast(cw_lang("Beto: Já fiz por R$3, aí eu fico no prejuízo!",
-                               "Beto: Already dropped to R$3, I'll go broke!"));
+            show_toast(cw_lang("Beto: Já baixei o preço, assim eu fico no prejuízo!",
+                               "Beto: I already gave you a discount, I'll go broke!"));
         } else {
             cw.pirate_haggled = 1;
-            show_toast(cw_lang("Beto: Fechado! Pra morador do Parque Piauí sai a R$3!",
-                               "Beto: Deal! For a Parque Piauí local, R$3 each!"));
+            show_toast(cw_lang("Beto: Fechado! Desconto pra quem é do bairro!",
+                               "Beto: Deal! A discount for the neighborhood!"));
             curator_sfx(CSFX_CONFIRM, g_prefs.ui_sounds);
         }
         return;
