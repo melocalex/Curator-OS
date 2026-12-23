@@ -65,7 +65,8 @@ static const char *cw_weekday_vibe(void) {
 
 /* Teresina heat index: peaks 12:00..15:00 when not raining outdoors. */
 static int cw_heat_level(const CwMap *map) {
-    if (!map || map->indoor || cw_rain(map)) return 0;
+    /* The heat is Teresina's own. */
+    if (!map || map->indoor || cw.pack->meta[cw.pos.room].region || cw_rain(map)) return 0;
     int hr = (cw.minute / 60) % 24;
     if (hr >= 12 && hr < 15) return 2;
     if (hr == 11 || hr == 15) return 1;
@@ -137,8 +138,55 @@ static void cw_blend_rect(int x, int y, int w, int h, uint16_t col, int alpha) {
     }
 }
 
+static int cw_tale_known(int t) {
+    return cw.pack->tales[t].count && (cw.errands.step[t] || cw_tale_step(t));
+}
+static void cw_tale_select(int move) {
+    for (int i=0,t=cw.tale_row;i<CW_TALES;i++) {
+        t=(t+move+CW_TALES)%CW_TALES;
+        if (cw_tale_known(t)) { cw.tale_row=t; return; }
+    }
+}
+static void cw_book_tales(const CuratorPalette *P) {
+    int known=0, done=0, total=0, place=0;
+    if (!cw_tale_known(cw.tale_row)) cw_tale_select(1);
+    for (int t=0;t<CW_TALES;t++) {
+        total+=cw.pack->tales[t].count>0;
+        if (!cw_tale_known(t)) continue;
+        if (t==cw.tale_row) place=known;
+        known++;
+        done+=cw_tale_done(t);
+    }
+    char sum[64];
+    snprintf(sum,sizeof(sum),cw_lang("%d de %d completos","%d of %d complete"),done,total);
+    draw_role_text(g_fb,72,112,300,cw_lang("Causos do bairro","Neighborhood stories"),P->accent,TYPE_ACTION);
+    draw_role_text(g_fb,408,114,164,sum,P->focus,TYPE_META);
+    if (!known) {
+        draw_role_wrapped_clean(g_fb,72,150,490,4,cw_lang("Procure quem estiver com um balão amarelo.","Look for people with a yellow bubble."),P->text,TYPE_BODY,140,300);
+        return;
+    }
+    int first=place>7 ? place-7 : 0, row=0;
+    for (int t=0;t<CW_TALES;t++) {
+        if (!cw_tale_known(t)) continue;
+        int at=row++-first;
+        if (at<0 || at>=8) continue;
+        CwTale *tale=&cw.pack->tales[t];
+        int over=cw_tale_done(t), step=cw.errands.step[t], y=136+at*22;
+        char mark[16];
+        snprintf(mark,sizeof(mark),"%d/%d",over ? tale->count : step,tale->count);
+        fill_rect(g_fb,66,y,508,20,t==cw.tale_row ? P->raised : RGB565(28,32,42));
+        fill_rect(g_fb,73,y+6,8,8,over ? RGB565(104,224,128) : step ? RGB565(252,206,78) : RGB565(82,88,102));
+        draw_role_text(g_fb,88,y+2,360,cw_label(&tale->name),t==cw.tale_row ? P->focus : over ? P->positive : P->text,TYPE_META);
+        if (cw.errands.track==t+1) draw_role_text(g_fb,440,y+2,80,cw_lang("Seguindo","Tracked"),P->positive,TYPE_META);
+        draw_role_text(g_fb,532,y+2,40,mark,P->text2,TYPE_META);
+    }
+    CwTaleStep *next=cw_tale_step(cw.tale_row);
+    if (next) draw_role_wrapped_clean(g_fb,72,318,492,2,cw_label(&next->hint),P->text,TYPE_BODY,314,362);
+}
+
 /* Quest timeline tab inside Notebook (8 story missions starting with Mortal Kombat at CSU + Live Procedural Random Quest!) */
 static void cw_book_quests(const CuratorPalette *P) {
+    if (cw.quest_page) { cw_book_tales(P); return; }
     draw_role_text(g_fb, 72, 112, 340,
                    cw_lang("Missões · História & Aleatórias", "Quests · Story & Random"),
                    P->accent, TYPE_ACTION);
@@ -193,6 +241,7 @@ static void cw_book_quests(const CuratorPalette *P) {
 /* Parent outdoor block for indoor rooms (precomputed in CwRoomMeta!) */
 static int cw_parent_street(int room) {
     if (!cw.pack || room < 0 || room >= cw.pack->room_count) return 0;
+    if (cw_shared(room) && cw.back.household) return cw.back.room;
     return cw.pack->meta[room].parent;
 }
 
@@ -201,7 +250,7 @@ static int cw_parent_street(int room) {
  * live cars, NPCs, and a glowing directional player marker. */
 static void cw_draw_minimap(const CuratorPalette *P) {
     (void)P;
-    CwMap *m = cw_map();
+    const CwMap *m = cw_map();
     if (m->indoor || cw.minimap_off) return;
 
     int scale = 2;
@@ -251,13 +300,17 @@ static void cw_draw_minimap(const CuratorPalette *P) {
     /* Detect N/S/E/W street connections to light up compass indicators in header */
     int has_n = 0, has_s = 0, has_w = 0, has_e = 0;
     for (int i = 0; i < CW_DOORS; i++) {
-        CwDoor *d = &m->doors[i];
+        const CwDoor *d = &m->doors[i];
         if (!d->w || d->room >= cw.pack->room_count || cw.pack->meta[d->room].indoor) continue;
         if (d->x == 0) has_w = 1;
         else if (d->x >= m->cols - 1) has_e = 1;
         else if (d->h == 1 && d->y <= 11) has_n = 1;
         else if (d->h == 1 && d->y >= m->rows - 2) has_s = 1;
     }
+    has_s |= m->near[0];
+    has_n |= m->near[1];
+    has_e |= m->near[2];
+    has_w |= m->near[3];
     /* Mini 4-way diamond indicator in header center */
     {
         int cx = bx + box_w / 2, cy = by + 5;
@@ -279,26 +332,23 @@ static void cw_draw_minimap(const CuratorPalette *P) {
         fill_rect(g_fb, rx + 3, ry + 4, 1, 1, rg);
     }
 
+    /* Over a joined side the land goes on: there the map slides along with you. */
+    int from_x = cw.pos.x - m->cols / 2, from_y = cw.pos.y - m->rows / 2;
+    if ((from_x < 0 && !m->near[3]) || (from_x > 0 && !m->near[2])) from_x = 0;
+    if ((from_y < 0 && !m->near[1]) || (from_y > 0 && !m->near[0])) from_y = 0;
+
     /* Crisp cartographic map surface */
-    const uint16_t *bg_refs = cw.bg ? cw.bg + 256 : NULL;
-    const uint8_t *bg_tiles = bg_refs ? (const uint8_t *)(bg_refs + m->cols * m->rows) : NULL;
-    for (int y = 0; y < m->rows; y++) {
-        for (int x = 0; x < m->cols; x++) {
+    for (int v = 0; v < m->rows; v++) {
+        for (int u = 0; u < m->cols; u++) {
+            int x = u + from_x, y = v + from_y;
+            const CwSection *part = cw_joined() ? cw_land_at(&x, &y) : &cw.land[CW_HERE];
+            if (!part) continue;
+            m = &part->map;
             uint8_t f = m->floor[y][x] & 3;
             uint16_t col;
             if (!f) {
-                /* Distinguish river water on any riverfront/bridge room automatically via bit 128 + tile palette! */
-                int is_water = 0;
-                uint16_t wcol = RGB565(46, 136, 166);
-                if ((m->effects & 128) && y >= 4 && bg_tiles) {
-                    uint16_t sc = cw.bg[bg_tiles[1024 * bg_refs[y * m->cols + x] + 32 * 16 + 16]];
-                    int sr = sc >> 11, sg = (sc >> 5) & 63, sb = sc & 31;
-                    if (sb > sr + 1 && sg >= 14) {
-                        is_water = 1;
-                        wcol = (sr >= 8) ? RGB565(84, 124, 118) : RGB565(46, 136, 166);
-                    }
-                }
-                if (is_water) col = wcol;
+                int water = cw_water(m, x, y);
+                if (water) col = water == 2 ? RGB565(84, 124, 118) : RGB565(46, 136, 166);
                 else if (y < 6) col = RGB565(34, 42, 58);
                 else if (y > 12 && y < m->rows - 4 && x > 4 && x < m->cols - 5) col = RGB565(58, 108, 72);
                 else col = RGB565(72, 58, 66);
@@ -309,14 +359,15 @@ static void cw_draw_minimap(const CuratorPalette *P) {
             } else {
                 col = RGB565(188, 172, 142); /* warm sandstone sidewalk */
             }
-            fill_rect(g_fb, x0 + x * scale, y0 + y * scale, scale, scale, col);
+            fill_rect(g_fb, x0 + u * scale, y0 + v * scale, scale, scale, col);
             /* Subtle road centerline dash */
             if (f == 2 && (x & 3) < 2 && y > 0 && y < m->rows - 1 &&
                 (m->floor[y - 1][x] & 3) == 2 && (m->floor[y + 1][x] & 3) == 2) {
-                g_fb[(y0 + y * scale) * C_W + (x0 + x * scale)] = RGB565(118, 126, 142);
+                g_fb[(y0 + v * scale) * C_W + (x0 + u * scale)] = RGB565(118, 126, 142);
             }
         }
     }
+    m = cw_map();
 
     /* Subtle map inner frame */
     fill_rect(g_fb, x0 - 1, y0 - 1, mw + 2, 1, RGB565(46, 52, 68));
@@ -326,39 +377,53 @@ static void cw_draw_minimap(const CuratorPalette *P) {
 
     /* Doors: warm gold shop entrances, pulsing turquoise street exits */
     int pulse = (cw.anim_frame / 16) & 1;
-    for (int i = 0; i < CW_DOORS; i++) {
-        CwDoor *d = &m->doors[i];
-        if (!d->w || d->room >= cw.pack->room_count) continue;
+    for (int i = 0; i < 9 * CW_DOORS; i++) {
+        int k = i / CW_DOORS;
+        const CwDoor *d = &cw.land[k].map.doors[i % CW_DOORS];
+        if (cw.land[k].room < 0 || !d->w || d->room >= cw.pack->room_count) continue;
+        int x = d->x - from_x + (k % 3 - 1) * CW_MAX_COLS, y = d->y - from_y + (k / 3 - 1) * CW_MAX_ROWS;
+        if ((unsigned)x >= m->cols || (unsigned)y >= m->rows) continue;
         int indoor = cw.pack->meta[d->room].indoor;
+        if (cw_shared(d->room)) continue; /* Every house opens; the map keeps to the places with a name. */
         uint16_t dc = indoor ? RGB565(255, 202, 76) :
                       (pulse ? RGB565(104, 242, 232) : RGB565(64, 194, 196));
         int dw = d->w * scale, dh = d->h * scale;
-        fill_rect(g_fb, x0 + d->x * scale, y0 + d->y * scale, dw < 3 ? 3 : dw, dh < 3 ? 3 : dh, dc);
+        if (k == CW_HERE && i % CW_DOORS == cw.way_door) {
+            dc = pulse ? P->positive : RGB565(255, 255, 255);
+            dw = dw < 5 ? 5 : dw;
+            dh = dh < 5 ? 5 : dh;
+        }
+        fill_rect(g_fb, x0 + x * scale, y0 + y * scale, dw < 3 ? 3 : dw, dh < 3 ? 3 : dh, dc);
+    }
+    if (cw.way_door >= CW_DOORS) { /* The way goes on over a joined side. */
+        int x, y;
+        cw_seam(cw.way_door - CW_DOORS, &x, &y);
+        fill_rect(g_fb, x0 + (x - from_x) * scale - 1, y0 + (y - from_y) * scale - 1, 5, 5, pulse ? P->positive : RGB565(255, 255, 255));
     }
 
     /* Live cars (sleek coral pips) */
-    for (int i = 0; i < CW_LANES; i++) {
+    for (int i = 0; i < CW_TRAFFIC; i++) {
         if (!cw.traffic[i].active) continue;
-        int cx = (cw.traffic[i].x * scale) / 32 - 1;
-        int cy = (cw.traffic[i].y * scale) / 32 - 1;
+        int cx = (cw.traffic[i].x * scale) / 32 - 1 - from_x * scale;
+        int cy = (cw.traffic[i].y * scale) / 32 - 1 - from_y * scale;
         if (cx >= 0 && cx < mw - 3 && cy >= 0 && cy < mh - 1)
             fill_rect(g_fb, x0 + cx, y0 + cy, 4, 2, RGB565(242, 108, 84));
     }
 
     /* Active NPCs (crisp sky-blue pips) */
     for (int i = 0; i < CW_SPOTS; i++) {
-        CwSpot *s = &m->spots[i];
-        if (!s->sprite_base || !cw_spot_active_now(s)) continue;
-        int nx = x0 + cw.npc[i].x * scale;
-        int ny = y0 + cw.npc[i].y * scale;
+        const CwSpot *s = &m->spots[i];
+        if (!s->sprite_base || s->sprite_base == CW_FOLK || !cw_spot_active_now(s)) continue;
+        int nx = x0 + (cw.npc[i].x - from_x) * scale;
+        int ny = y0 + (cw.npc[i].y - from_y) * scale;
         if (nx >= x0 && nx < x0 + mw - 1 && ny >= y0 && ny < y0 + mh - 1)
             fill_rect(g_fb, nx, ny, 2, 2, RGB565(102, 204, 255));
     }
 
     /* Crisp white-outlined sunlit-gold player marker */
     {
-        int px = x0 + cw.pos.x * scale;
-        int py = y0 + cw.pos.y * scale;
+        int px = x0 + (cw.pos.x - from_x) * scale;
+        int py = y0 + (cw.pos.y - from_y) * scale;
         uint16_t core = pulse ? RGB565(255, 238, 86) : RGB565(255, 168, 52);
         fill_rect(g_fb, px - 1, py - 1, 4, 4, RGB565(255, 255, 255));
         fill_rect(g_fb, px, py, 2, 2, core);
@@ -499,7 +564,7 @@ static void cw_book_map(const CuratorPalette *P) {
         int vis = cw_visited_count();
         snprintf(stats, sizeof(stats), cw_lang("Teresina: %d/%d locais · Atual: %s",
                                                "Teresina: %d/%d places · Here: %s"),
-                 vis, cw.pack->room_count, cw_label(&cw_map()->name));
+                 vis, cw_places(), cw_label(&cw_map()->name));
         draw_role_text(g_fb, 66, 330, 508, stats, P->text, TYPE_META);
         return;
     }
@@ -585,7 +650,7 @@ static void cw_book_map(const CuratorPalette *P) {
     int vis = cw_visited_count();
     snprintf(stats, sizeof(stats), cw_lang("Locais: %d/%d · Atual: %s · N/S/L/O contínuo",
                                            "Places: %d/%d · Here: %s · Full N/S/E/W"),
-             vis, cw.pack->room_count, cw_label(&cw_map()->name));
+             vis, cw_places(), cw_label(&cw_map()->name));
     draw_role_text(g_fb, 66, 330, 508, stats, P->text, TYPE_META);
 }
 
@@ -614,5 +679,5 @@ static void cw_book_achievements(const CuratorPalette *P) {
     }
     char pg[48];
     snprintf(pg, sizeof(pg), cw_lang("Página %d/2 (L/R troca)", "Page %d/2 (L/R switches)"), page + 1);
-    draw_role_text(g_fb, 340, 126, 220, pg, P->text2, TYPE_META);
+    draw_role_text(g_fb, 72, 334, 490, pg, P->text2, TYPE_META);
 }

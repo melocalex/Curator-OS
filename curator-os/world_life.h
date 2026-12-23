@@ -2,16 +2,15 @@
 static int cw_badge_find_rom(int b);
 static int cw_badge_ra_progress(int b,int *total);
 static const char *cw_game_name(int b);
-static unsigned cw_region(void) {
-    int r=cw.pos.room;
-    return (r>=106 && r<114) || (r>=122 && r<142) ? 1 :
-           (r>=114 && r<122) || (r>=142 && r<162) ? 2 : 0;
-}
+static unsigned cw_region_of(int r) { return cw.pack->meta[r].region; } /* 0 Brazil, 1 Japan, 2 United States */
+static unsigned cw_region(void) { return cw_region_of(cw.pos.room); }
 
 static void cw_bond(int id) {
     if (!id) return;
     CwBond *p=&cw.life.people[id];
     unsigned now=cw_now()+1;
+    cw.since=p->last_chat && now>p->last_chat ? now-p->last_chat : 0;
+    cw.first=!p->last_chat;
     if (!p->last_chat || (now>=p->last_chat && now-p->last_chat>=240)) {
         int gain=1+cw.pack->profiles[id].social/30;
         p->trust=p->trust+gain>100 ? 100 : p->trust+gain;

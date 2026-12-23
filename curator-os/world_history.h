@@ -25,8 +25,8 @@ static const CwEra cw_eras[CW_ERAS] = {
      "1989 · Super Potato em Akihabara (Japão): o Game Boy com Tetris acende a Crônica de 20 anos até Teresina!",
      "1989 · Super Potato in Akihabara (Japan): Game Boy & Tetris spark the 20-year Chronicle all the way to Teresina!"},
     {1990, 0, 110, 0, "JP",    "Super Mario World (SNES)",
-     "Warp Star: Teletransporte entre Brasil, Japão e EUA!",
-     "Warp Star: Fast-travel across Brazil, Japan & USA!",
+     "Warp Star: Viagem instantânea dentro do país em que você está!",
+     "Warp Star: Fast-travel within the country you are in!",
      "1990 · Kyoto (Japão): onde cartas Hanafuda viraram o Super Famicom! O Eco do Encanador ativa a Warp Star!",
      "1990 · Kyoto (Japan): where Hanafuda cards evolved into Super Famicom! The Plumber Echo awakens Warp Star!"},
     {1991, 0, 107, 1, "JP/US", "Sonic the Hedgehog (Mega Drive)",
@@ -118,8 +118,8 @@ static const CwEra cw_eras[CW_ERAS] = {
      "2006 · Estúdio Seattle (EUA): exploração livre mundial — cada novo local no Brasil, Japão ou EUA dá +25 XP!",
      "2006 · Seattle Dev Studio (USA): open global discovery — every new spot in Brazil, Japan or USA gives +25 XP!"},
     {2007, 4, 114, 3, "US/JP", "Portal & Mario Galaxy (EUA/JP)",
-     "Portal Azul/Laranja: Marque um local e volte de qualquer país!",
-     "Blue/Orange Portal: Set an anchor & warp from any country!",
+     "Portal Azul/Laranja: Marque um local e volte de todo o país!",
+     "Blue/Orange Portal: Set an anchor & return within the country!",
      "2007 · Terminal Internacional EUA: a Piloto de Portais entrega o Portal Portátil unindo EUA, Japão e Piauí!",
      "2007 · USA International Terminal: the Portal Explorer gifts your Portal Beacon linking USA, Japan & Piauí!"},
     {2008, 4,  73, 3, "BR/US/JP", "Grande Final 1989–2008 (Museu)",
@@ -156,7 +156,7 @@ static void cw_hist_ensure_init(void) {
     if (cw.hist.mood == 0 && cw.hist.xp == 0 && cw.hist.karma == 0 && cw.hist.portal_room == 0) {
         cw.hist.mood = 85;
         cw.hist.karma = 50;
-        cw.hist.portal_room = 255;
+        cw.hist.portal_room = CW_NOWHERE;
     }
 }
 
@@ -180,31 +180,19 @@ static void cw_hist_add_xp(uint32_t amount, int charge_limit) {
 
 /* Open a streamed 400x300 RGB565 First-Person Console POV Shot (0=GB89, 1=MD91, 2=PS1-97, 3=Modern01-08) */
 static void cw_hist_open_console_shot(int console_id) {
-    if (!cw.pack || !cw.bg || console_id < 0 || console_id > 3) return;
-    uint32_t off = c3_rd32(cw.pack->hist_off);
-    uint32_t crc = c3_rd32(cw.pack->hist_crc);
-    if (!off || !crc) {
+    if (!cw.pack || console_id < 0 || console_id > 3) return;
+    if (!cw_show_shots(cw.pack->hist_off, cw.pack->hist_crc)) {
         show_toast(cw_lang("Cena de console indisponível neste pack", "Console shot unavailable in pack"));
         return;
     }
-    FILE *f = fopen(CW_PACK, "rb");
-    if (!f) return;
-    int ok = !fseek(f, (long)off, SEEK_SET) &&
-             fread(cw.bg, CW_REEL_BYTES, 1, f) == 1 &&
-             c3_crc32((uint8_t *)cw.bg, CW_REEL_BYTES) == crc;
-    fclose(f);
-    if (ok) {
-        cw.hist_shot = console_id + 1; /* 1..4 */
-        cw.hist_shot_ticks = 0;
-        curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
-    } else {
-        cw_read_room(cw.pos.room);
-    }
+    cw.hist_shot = console_id + 1; /* 1..4 */
+    cw.hist_shot_ticks = 0;
+    curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
 }
 
 static void cw_hist_close_console_shot(void) {
     cw.hist_shot = 0;
-    cw_read_room(cw.pos.room); /* Restore room terrain tiles cleanly into shared cw.bg! */
+    cw_hide_shots();
 }
 
 /* Unlock a 1989-2008 Relic, check Tetris 4-in-a-row Act bonus, and update Act progress! */
@@ -273,7 +261,7 @@ static void cw_hist_on_enter_room(int room, int newly_visited) {
     int unlocked_any = 0;
     for (int i = 0; i < CW_ERAS; i++) {
         if (i == 3) continue; /* 1992 Mortal Kombat unlocks when meeting Téo at Praça do CSU! */
-        if (cw_eras[i].room == (uint8_t)room && !cw_hist_has(i)) {
+        if (cw_eras[i].room == room && !cw_hist_has(i)) {
             unlocked_any = cw_hist_unlock_era(i, 1);
             break;
         }
@@ -420,7 +408,8 @@ static void cw_hist_activate_selected(void) {
         return;
     }
     if (idx == 18) { /* 2007 Portal Blue/Orange Beacon */
-        if (cw.hist.portal_room == 255 || cw.hist.portal_room == cw.pos.room) {
+        /* Only the plane crosses the sea: a portal left in another country is given up for a new one here. */
+        if (cw.hist.portal_room >= cw.pack->room_count || cw.hist.portal_room == cw.pos.room || cw_region_of(cw.hist.portal_room) != cw_region()) {
             if (cw_map()->indoor) {
                 show_toast(cw_lang("Saia para a rua para abrir o Portal Azul!", "Step outdoors to place Blue Portal!"));
                 return;
@@ -433,8 +422,8 @@ static void cw_hist_activate_selected(void) {
                                "2007 Blue Portal placed here! Activate from afar to warp back!"));
             curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
         } else if (cw.hist.portal_room < cw.pack->room_count &&
-                   cw_floor_static(cw.hist.portal_room, cw.hist.portal_x, cw.hist.portal_y) &&
-                   cw_read_room(cw.hist.portal_room)) {
+                   cw_floor_static(cw.hist.portal_room, cw.hist.portal_x, cw.hist.portal_y)) {
+            if (!cw_land(cw.hist.portal_room, cw.hist.portal_x, cw.hist.portal_y)) return;
             cw.pos.room = cw.hist.portal_room;
             cw.pos.x = cw.hist.portal_x;
             cw.pos.y = cw.hist.portal_y;
@@ -455,7 +444,9 @@ static void cw_hist_activate_selected(void) {
         return;
     }
     /* 1990 Warp Star / Default: Open this Era's First-Person Console Shot OR Warp directly to its room! */
-    if (cw_hist_has(1) && e->room < cw.pack->room_count && e->room != cw.pos.room) {
+    if (cw_hist_has(1) && e->room < cw.pack->room_count && e->room != cw.pos.room && cw_region_of(e->room) != cw_region())
+        show_toast(cw_lang("A Warp Star não cruza o mar: para lá, só de avião!", "The Warp Star can't cross the sea: only the plane can!"));
+    else if (cw_hist_has(1) && e->room < cw.pack->room_count && e->room != cw.pos.room) {
         /* Find first walkable tile in target room */
         CwMap tmp;
         if (cw_read_map_only(e->room, &tmp)) {
@@ -464,7 +455,8 @@ static void cw_hist_activate_selected(void) {
             for (int y = 6; y < tmp.rows && !found; y++)
                 for (int x = 2; x < tmp.cols - 2 && !found; x++)
                     if (tmp.floor[y][x] == 1) { tx = x; ty = y; found = 1; }
-            if (found && cw_read_room(e->room)) {
+            if (found) {
+                if (!cw_land(e->room, tx, ty)) return;
                 cw.pos.room = e->room;
                 cw.pos.x = (uint8_t)tx;
                 cw.pos.y = (uint8_t)ty;
@@ -552,7 +544,7 @@ static void cw_book_history(const CuratorPalette *P) {
 static void cw_hist_draw_console_shot(const CuratorPalette *P) {
     int slot = cw.hist_shot - 1;
     if (slot < 0 || slot > 3) { cw_hist_close_console_shot(); return; }
-    const uint16_t *frame = cw.bg + slot * 400 * 300;
+    const uint16_t *frame = cw.shots + slot * 400 * 300;
     for (int y = 0; y < C_H; y++) {
         const uint16_t *row = frame + (y * 5 / 8) * 400;
         for (int x = 0; x < C_W; x++) g_fb[y * C_W + x] = row[x * 5 / 8];
@@ -616,7 +608,7 @@ static void cw_hist_draw_finale(const CuratorPalette *P) {
              cw_lang("Nível %d (%s) · Relíquias: %d/20 · Locais: %d/%d · R$%u · Cápsulas: %d/16",
                      "Level %d (%s) · Relics: %d/20 · Places: %d/%d · R$%u · Capsules: %d/16"),
              cw_hist_level(), cw_hist_rank_title(cw_hist_level()), cw_hist_count(),
-             cw_visited_count(), cw.pack ? cw.pack->room_count : 106,
+             cw_visited_count(), cw.pack ? cw_places() : 106,
              (unsigned)cw.prog.reais, cw_popcount32(cw.hist.capsules));
     fill_rect(g_fb, 58, 286, 524, 34, RGB565(32, 48, 66));
     draw_role_text(g_fb, 68, 294, 504, stat, RGB565(132, 236, 168), TYPE_META);
@@ -630,7 +622,7 @@ static void cw_hist_draw_finale(const CuratorPalette *P) {
 }
 
     /* Compact Overworld RPG Strip (Evolution Era, 20 Badges, R$, FF7 Limit Bar, X-Ray Telemetry!) */
-    static void cw_hist_draw_hud_strip(const CuratorPalette *P) {
+    static int cw_hist_draw_hud_strip(const CuratorPalette *P) {
         cw_hist_ensure_init();
         int bcnt = cw_badge_count();
         int evo = cw_badge_evolution_stage();
@@ -662,13 +654,19 @@ static void cw_hist_draw_finale(const CuratorPalette *P) {
             int nxt = cw_hist_next_relic();
             if (nxt >= 0 && cw.pack && cw_eras[nxt].room < cw.pack->room_count) {
                 char guide[96];
-                snprintf(guide, sizeof(guide), cw_lang("> %u %s · %s", "> %u %s · %s"),
-                         cw_eras[nxt].year, cw_eras[nxt].region,
-                         cw_label(&cw.pack->meta[cw_eras[nxt].room].name));
+                unsigned land = cw_region_of(cw_eras[nxt].room);
+                if (land == cw_region())
+                    snprintf(guide, sizeof(guide), cw_lang("Próxima relíquia: %s", "Next relic: %s"),
+                             cw_label(&cw.pack->meta[cw_eras[nxt].room].name));
+                else  /* A place abroad on this line reads as where we are. */
+                    snprintf(guide, sizeof(guide), "%s", land == 1 ? cw_lang("Próxima relíquia: voe ao Japão", "Next relic: fly to Japan") :
+                             land == 2 ? cw_lang("Próxima relíquia: voe aos EUA", "Next relic: fly to the USA") :
+                             cw_lang("Próxima relíquia: volte ao Brasil", "Next relic: fly back to Brazil"));
                 int gw = typo_measure(TYPE_META, guide) + 20;
                 if (gw > 320) gw = 320;
-                cw_blend_rect(12, 44, gw, 20, RGB565(18, 28, 40), 185);
-                draw_role_text(g_fb, 18, 47, gw - 10, guide, RGB565(255, 224, 102), TYPE_META);
+                cw_blend_rect(12, 68, gw, 20, RGB565(18, 28, 40), 185);
+                draw_role_text(g_fb, 18, 71, gw - 10, guide, RGB565(255, 224, 102), TYPE_META);
             }
         }
+        return 12 + w;
     }

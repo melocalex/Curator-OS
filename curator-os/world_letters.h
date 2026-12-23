@@ -1,6 +1,6 @@
 /* Stable room and badge slots. Each pair of letters forms a chapter.
  * Low five bits of the former zero-filled V4 history byte hold the cursor.
- * Bit 5 records the publication decision. Bit 6 marks a collected page. */
+ * Bit 5 records the publication decision. Bit 6 marks a collected page. Bit 7 records which tapes went on. */
 typedef struct { uint8_t room, badge; const char *place,*pt,*en; } CwLetter;
 static const CwLetter cw_letters[] = {
  {80,3,"Téo · CSU","O segundo controle tá com fita isolante. Foi a Bia que emendou. No dia da final ela me ganhou com ele. Por que será que só saiu meu nome na revista?",
@@ -33,8 +33,8 @@ static const CwLetter cw_letters[] = {
  "Rui lends you his pass. The report says forfeit. The referee saw an empty chair, signed and caught his bus before the power returned."},
  {119,10,"Califórnia · Píer / Pier","Um skatista filmava os amigos mesmo depois da queda. Rui fez igual. Na fita dele, o jogo recomeça debaixo da marquise da locadora, com os dois controles.",
  "A skater kept filming his friends after a fall. Rui did the same. His tape shows the match restarting under the rental shop awning with both controllers."},
- {120,11,"Seattle · Campus","Emi manda duas cópias. Uma tem a final oficial. A outra tem a revanche. Na primeira, Téo está sozinho. Na segunda, a rua inteira grita o nome de Bia.",
- "Emi sends two copies. One is the official final. The other is the rematch. In the first Téo stands alone. In the second the whole street chants Bia’s name."},
+ {120,11,"Seattle · Campus","Emi manda duas cópias. Na final oficial, Téo está sozinho com a taça. Na revanche, a rua inteira grita o nome de Bia. Ela pergunta o que deve seguir pro estúdio.",
+ "Emi sends two copies. In the official final Téo stands alone with the cup. In the rematch the whole street chants Bia’s name. She asks what should go on to the studio."},
  {121,17,"Seattle · Estúdio / Studio","Depois do turno da madrugada, Rui digitaliza as duas fitas. A última imagem é do Dito fechando o caixa. Ele vendeu a TV naquela sexta.",
  "After the night shift Rui digitizes both tapes. The last frame shows Dito closing the till. He sold the TV that Friday."},
  {114,18,"EUA · Terminal / USA","Uma carta de Bia espera na volta. “Eu não quero a taça do Téo. Quero a fita sem corte. Meu irmão nunca viu a parte em que a gente inventou a nossa própria final.”",
@@ -46,23 +46,51 @@ static const CwLetter cw_letters[] = {
 };
 enum { CW_PAGES=sizeof(cw_letters)/sizeof(cw_letters[0]) };
 static int cw_page(void) { return cw.hist.letters & 31; }
+/* The bit set by the second answer (L) of a letter that asks something, or 0. */
+static int cw_letter_choice(int i) { return i==3 ? 32 : i==15 ? 128 : 0; }
+static int cw_letter_spot(int i,int spot) {
+    return i==0 ? spot==7 : i==1 ? spot==0 : i==2 ? spot!=2 : i==3 ? spot>=3 : i!=18 || spot==1;
+}
 static void cw_collect_letter(int spot) {
     int i=cw_page();
-    if (i>=CW_PAGES || (cw.hist.letters&64) || cw.pos.room!=cw_letters[i].room) return;
-    if ((i==0 && spot!=7) || (i==1 && spot!=0) || (i==2 && spot==2) ||
-        (i==3 && spot<3) || (i==18 && spot!=1)) return;
+    if (i>=CW_PAGES || (cw.hist.letters&64) || cw.pos.room!=cw_letters[i].room || !cw_letter_spot(i,spot)) return;
     cw.hist.letters|=64;
     if (!cw_save()) { cw.hist.letters&=~64; return; }
-    show_toast(cw_lang("Carta no caderno · Y, depois ↑","Letter in journal · Y then Up"));
+    show_toast(cw_lang("Carta no caderno · Y","Letter in notebook · Y"));
 }
 static void cw_letter_input(int a,int back) {
     int i=cw_page();
     if (back) { cw.book=0; cw.book_tab=0; return; }
     if (i>=CW_PAGES || !(cw.hist.letters&64)) return;
     if (input_was_pressed(FROG_BTN_X)) { cw_badge_open_game_pov(cw_letters[i].badge); return; }
-    int redact=i==3 && input_was_pressed(FROG_BTN_L1);
-    if (!a && !redact) return;
+    int second=cw_letter_choice(i) && input_was_pressed(FROG_BTN_L1);
+    if (!a && !second) return;
     unsigned old=cw.hist.letters;
-    cw.hist.letters=(old&32)|(i+1)|(redact?32:0);
+    cw.hist.letters=(old&160)|(i+1)|(second ? cw_letter_choice(i) : 0);
     if (!cw_save()) cw.hist.letters=old;
+}
+/* The studio letter depends on which tapes were sent there. */
+static const char *cw_letter_text(int i) {
+    if (i==16 && (cw.hist.letters&128))
+        return cw_lang("Depois do turno da madrugada, Rui digitaliza a revanche. A outra fita volta pra caixa sem ninguém assistir. A última imagem é do Dito fechando o caixa. Ele vendeu a TV naquela sexta.",
+                       "After the night shift Rui digitizes the rematch. The other tape goes back in its box unwatched. The last frame shows Dito closing the till. He sold the TV that Friday.");
+    return cw_lang(cw_letters[i].pt,cw_letters[i].en);
+}
+/* Four endings: whether Bia's address was hidden, then whether only the rematch was sent. */
+static const char *cw_letter_ending(int title) {
+    static const char *const end[2][2][4]={
+        {{"A legenda que falta","The missing caption",
+          "A revista publicou o endereço e Bia pediu o original de volta. No museu, as duas fitas passam lado a lado. Embaixo do segundo controle não há nome. Téo fica ali todo domingo e conta pra quem pergunta.",
+          "The magazine printed the address and Bia took the original back. At the museum the two tapes play side by side. No name sits under the second controller. Téo stands there every Sunday and tells whoever asks."},
+         {"O nome gritado","The name they chanted",
+          "A revista publicou o endereço e Bia pediu o original de volta. Ficou só a cópia da revanche. Ninguém escreveu o nome dela na parede, mas a rua grita Bia na fita a cada três minutos.",
+          "The magazine printed the address and Bia took the original back. Only a copy of the rematch stayed. Nobody wrote her name on the wall, but on the tape the street chants it every three minutes."}},
+        {{"As duas finais","Two finals",
+          "Você cobriu o endereço e Bia confiou a você o original da fita. No museu, Téo narra a final em que ficou sozinho. Bia narra a revanche. No fim, os dois discutem quem ganhou.",
+          "You hid the address and Bia trusted you with the original tape. At the museum Téo narrates the final he stood alone in. Bia narrates the rematch. At the end they argue about who won."},
+         {"A nossa final","Our own final",
+          "Você cobriu o endereço e Bia confiou a você o original da fita. No museu, ela narra a revanche do começo ao fim. A taça ficou na caixa. Téo disse que nunca soube onde guardar aquilo.",
+          "You hid the address and Bia trusted you with the original tape. At the museum she narrates the rematch from start to finish. The cup stayed in its box. Téo says he never knew where to put it."}}};
+    const char *const *e=end[(cw.hist.letters>>5)&1][(cw.hist.letters>>7)&1];
+    return title ? cw_lang(e[0],e[1]) : cw_lang(e[2],e[3]);
 }

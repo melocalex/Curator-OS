@@ -58,7 +58,7 @@ static int cw_visit(const CwSpot *spot) {
     cw.life.people[id].visits=goal;
     unsigned start=(cw.day+1)*1440u+480;
     cw.social.queue[cw.social.count++]=(CwOffer){
-        start,start+60u*cw.pack->invite[id].hours,id,game,0,cw.pos.room
+        start,start+60u*cw.pack->invite[id].hours,id,game,0,0,cw.pos.room,0
     };
     show_toast(cw_lang("Passe na Rebobina amanhã às 8h. A fita é por minha conta!",
                        "Rebobina tomorrow at 8 AM. The rental is on me!"));

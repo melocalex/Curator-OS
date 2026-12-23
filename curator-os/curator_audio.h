@@ -221,6 +221,8 @@ static inline int32_t cs_smooth_env(uint32_t p, uint32_t len, uint32_t atk) {
 
 /* Optional in-game score, mixed before the shared limiter. */
 static void (*cs_score_sample)(int32_t *, int32_t *);
+/* Voices in the street, there only while somebody is speaking. */
+static void (*cs_voice_sample)(int32_t *, int32_t *);
 static void curator_audio_step(int sfx_on, int bgm_on,
                                retro_audio_sample_batch_t batch_cb,
                                retro_audio_sample_t sample_cb) {
@@ -238,7 +240,7 @@ static void curator_audio_step(int sfx_on, int bgm_on,
     int sm_active = (g_sm_synth.playing || g_sm_synth.fade_gain > 0);
 
     /* Fast path: when completely silent & BGM fully faded out, emit clean zero buffer (prevents DMA loop crackle!) */
-    if (!cs_score_sample && !bgm_on && g_cs_bgm_gain == 0 && !any_voice && !sm_active) {
+    if (!cs_score_sample && !cs_voice_sample && !bgm_on && g_cs_bgm_gain == 0 && !any_voice && !sm_active) {
         memset(buf, 0, sizeof(buf));
         if (batch_cb) batch_cb(buf, frames);
         else if (sample_cb) for (int i = 0; i < frames; i++) sample_cb(0, 0);
@@ -449,6 +451,7 @@ static void curator_audio_step(int sfx_on, int bgm_on,
         }
 
         if (cs_score_sample) cs_score_sample(&l,&r);
+        if (cs_voice_sample) cs_voice_sample(&l,&r);
         if (l > 26000) l = 26000; else if (l < -26000) l = -26000;
         if (r > 26000) r = 26000; else if (r < -26000) r = -26000;
         buf[i * 2]     = (int16_t)l;

@@ -28,7 +28,7 @@ static const CwBadgeDef cw_badges[CW_BADGE_COUNT] = {
     {1990, 2, 0, "Estrela 90",  "Star 90",     "Super Mario World",     "Vó Lia / Kyoto",       "Vó Lia / Kyoto",
      "snes_super_mario_world", "gba_super_mario_advance_2_super_mario_world", RGB565(248,204,58), RGB565(255,246,174), RGB565(168,112,24), 1},
     {1991, 2, 0, "Anel 91",     "Ring 91",     "Sonic the Hedgehog",    "Eco Veloz · Akihab.",  "Speedster · Akihab.",
-     "gba_sonic_the_hedgehog_genesis", "SMS_sonic_the_hedgehog", RGB565(64,158,246), RGB565(178,228,255), RGB565(28,78,156), 2},
+     "sega_sonic_the_hedgehog", "SMS_sonic_the_hedgehog", RGB565(64,158,246), RGB565(178,228,255), RGB565(28,78,156), 2},
     {1992, 1, 0, "Dragão 92",   "Dragon 92",   "Mortal Kombat",         "Téo · CSU / Chicago",  "Téo · CSU / Chicago",
      "snes_ultimate_mortal_kombat_3", "sega_ultimate_mortal_kombat_3", RGB565(232,68,58), RGB565(255,184,124), RGB565(132,26,26), 3},
 
@@ -156,37 +156,26 @@ static void cw_badges_sync(int announce) {
 
 /* Open Full-Screen FIRST-PERSON GAME VIEW for ANY of the 20 Games (streams playing_pov.png at 0 RAM!) */
 static void cw_badge_open_game_pov(int badge_idx) {
-    if (!cw.pack || !cw.bg || badge_idx < 0 || badge_idx >= CW_BADGE_COUNT) return;
-    uint32_t off = c3_rd32(cw.pack->play_off);
-    uint32_t crc = c3_rd32(cw.pack->play_crc);
-    if (!off || !crc) {
+    if (!cw.pack || badge_idx < 0 || badge_idx >= CW_BADGE_COUNT) return;
+    if (!cw_show_shots(cw.pack->play_off, cw.pack->play_crc)) {
         show_toast(cw_lang("Visão 1ª Pessoa indisponível neste pack", "1st-Person Game POV unavailable"));
         return;
     }
-    FILE *f = fopen(CW_PACK, "rb");
-    if (!f) return;
-    int ok = !fseek(f, (long)off, SEEK_SET) &&
-             fread(cw.bg, CW_REEL_BYTES, 1, f) == 1 &&
-             c3_crc32((uint8_t *)cw.bg, CW_REEL_BYTES) == crc;
-    fclose(f);
-    if (ok) {
-        cw.game_pov = badge_idx + 1; /* 1..20 */
-        cw.book = 0;
-        curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
-    } else {
-        cw_read_room(cw.pos.room);
-    }
+    cw.game_pov = badge_idx + 1; /* 1..20 */
+    cw.book = 0;
+    curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
 }
 
 static void cw_badge_close_game_pov(void) {
     cw.game_pov = 0;
-    cw_read_room(cw.pos.room); /* Restore room terrain cleanly! */
+    cw_hide_shots();
 }
 
 static void cw_badge_launch_from_pov(int badge_idx) {
     if (badge_idx < 0 || badge_idx >= CW_BADGE_COUNT) return;
     int gi = cw_badge_find_rom(badge_idx);
     cw_badge_close_game_pov();
+    if (!cw.pack) return;
     if (gi >= 0 && gi < gm_count()) {
         cw.card = gi + 1;
         curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
@@ -202,7 +191,7 @@ static void cw_badge_draw_game_pov(const CuratorPalette *P) {
     if (b < 0 || b >= CW_BADGE_COUNT) { cw_badge_close_game_pov(); return; }
     const CwBadgeDef *d = &cw_badges[b];
     int slot = d->pov_kind & 3;
-    const uint16_t *frame = cw.bg + slot * 400 * 300;
+    const uint16_t *frame = cw.shots + slot * 400 * 300;
     for (int y = 0; y < C_H; y++) {
         const uint16_t *row = frame + (y * 5 / 8) * 400;
         for (int x = 0; x < C_W; x++) g_fb[y * C_W + x] = row[x * 5 / 8];

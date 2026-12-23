@@ -101,8 +101,8 @@ static void cw_rq_roll(int manual) {
     cw.prog.rq_game  = (uint8_t)((h >> 12) % CW_GAMES);
 }
 
-static uint8_t cw_rq_active_room(void) {
-    if (!cw.pack) return 255;
+static int cw_rq_active_room(void) {
+    if (!cw.pack) return -1;
     cw_rq_ensure_init();
     if (!cw.prog.rq_stage) cw_rq_roll(0);
     return cw.prog.rq_stage == 1 ? cw.prog.rq_from : cw.prog.rq_to;

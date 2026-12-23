@@ -58,6 +58,16 @@ static void locadora_free_assets(void) {
     g_loc_cached_gi = -1;
 }
 
+static void locadora_ensure_reactions(void) {
+    if (!g_loc_fbl_ready) {
+        char mpath[384];
+        snprintf(mpath, sizeof(mpath), "%s/frogui/curator/curator_couch_llm.bin", SD_ROOT);
+        if (couch_fbl_init_only(&g_loc_fbl, mpath) == 0) {
+            g_loc_fbl_ready = 1;
+        }
+    }
+}
+
 static void locadora_ensure_assets(void) {
     if (!g_loc_bg_tried) {
         g_loc_bg_tried = 1;
@@ -68,13 +78,7 @@ static void locadora_ensure_assets(void) {
             g_loc_bg_px = NULL;
         }
     }
-    if (!g_loc_fbl_ready) {
-        char mpath[384];
-        snprintf(mpath, sizeof(mpath), "%s/frogui/curator/curator_couch_llm.bin", SD_ROOT);
-        if (couch_fbl_init_only(&g_loc_fbl, mpath) == 0) {
-            g_loc_fbl_ready = 1;
-        }
-    }
+    locadora_ensure_reactions();
 }
 
 static int loc_str_has(const char *hay, const char *ndl) {
@@ -216,6 +220,13 @@ static void locadora_refresh_clerk_note(int gi) {
     snprintf(g_loc_clerk_note, sizeof(g_loc_clerk_note), "%s",
              pt ? "Clássico disputado na prateleira — leva pra casa e devolve só na segunda!"
                 : "Hot weekend rental — grab this cartridge before someone else does!");
+}
+
+/* What whoever recommends this game has to say about it. */
+static const char *locadora_note(int gi) {
+    locadora_ensure_reactions();
+    locadora_refresh_clerk_note(gi);
+    return g_loc_clerk_note;
 }
 
 /* Console-authentic plastic clamshell spine colors */
