@@ -295,6 +295,7 @@ static struct {
     int hist_idx, hist_shot, hist_shot_ticks, hist_finale, hist_turbo;
     int badge_view, game_pov;
     int bus_menu, bus_idx, bus_ride, bus_dest;
+    int air_proved; /* the flight's part of this pack was read and is whole */
     struct {
         int plane, stage, from, to, aim, back, lift, step, wait, veil, chirp;
         float x, y, high, turn, spin, climb, speed, jolt, flown, minutes, left, final, leg[4];

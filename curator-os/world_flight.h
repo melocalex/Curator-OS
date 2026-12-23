@@ -6,7 +6,7 @@ typedef struct {
     struct { uint32_t map; uint16_t w, h; } level[4];
     struct { uint32_t map; uint16_t x, y; } field[CW_AIRPORTS]; /* 640x256, twice as fine as the floor */
     uint32_t tiles, art, things, frame, tile_bytes;
-    uint16_t tile_count, art_count, thing_count, pad[3];
+    uint16_t tile_count, art_count, thing_count, planes, pad[2];
 } CwAir; /* 600 bytes, voo.py */
 typedef struct { uint16_t w, h, tall, colors; uint32_t palette, pixels; } CwAirArt;
 typedef struct { uint16_t x, y; uint8_t art, size; } CwAirThing; /* size in percent, 128 more: turned round */
@@ -14,22 +14,23 @@ typedef struct { float z, a, b, scale; const CwAirArt *art; int rows, turned; } 
 
 static uint16_t cw_air_ground[CW_HAZE][256], cw_air_sky[256], cw_air_cabin[256], cw_air_dye[CW_AIR_ART][256]; /* all in this hour's light */
 static int cw_air_low[3]; /* the haze at the horizon */
-static int cw_air_tint[4], cw_air_lit[11], cw_air_proved;
+static int cw_air_tint[4], cw_air_lit[11];
 
 static const CwAir *cw_air(void) { return (const CwAir *)(cw.file + c3_rd32(cw.pack->air_off)); }
 
 /* The whole blob is read and checked once, while the screen is dark: no bad sector can end the flight in the air. */
 static int cw_air_ready(void) {
     uint32_t off = c3_rd32(cw.pack->air_off), len = c3_rd32(cw.pack->air_len), crc = ~0u;
-    if (cw_air_proved) return 1;
-    if ((off & 3) || off > cw.file_len || len > cw.file_len - off || len < sizeof(CwAir) || cw_air()->art_count > CW_AIR_ART || fseek(cw.disc, (long)off, SEEK_SET)) return 0;
+    if (cw.air_proved) return 1;
+    if ((off & 3) || off > cw.file_len || len > cw.file_len - off || len < sizeof(CwAir) || fseek(cw.disc, (long)off, SEEK_SET)) return 0;
     uint8_t part[4096];
     for (uint32_t left = len, n; left; left -= n) {
         n = left < sizeof(part) ? left : sizeof(part);
         if (fread(part, 1, n, cw.disc) != n) return 0;
         crc = c3_crc32_update(crc, part, n);
     }
-    return cw_air_proved = ~crc == c3_rd32(cw.pack->air_crc);
+    /* A pack from before the three planes counts none: no flight, instead of a cockpit read from the wrong place. */
+    return cw.air_proved = ~crc == c3_rd32(cw.pack->air_crc) && cw_air()->planes == CW_PLANES && cw_air()->art_count <= CW_AIR_ART;
 }
 
 /* The frame of the plane: per row where one looks out, the colours, the painting. */

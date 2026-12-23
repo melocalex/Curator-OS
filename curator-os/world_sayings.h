@@ -387,12 +387,10 @@ static int cw_hero_press(int slot) {
     cw.turns++;
     cw.life.speaker = 0;
     if (v >= 0 && cw.folk->saying[v].kind != CW_REMARK) { cw_saying_open(v, slot, id, 0); return 1; }
-    if (v >= 0) {
-        cw_saying_heard(v);
-        if (cw_mine(&cw.folk->saying[v]) >> CW_V_CLUE & 1) { m->met |= CW_TOLD; cw_save(); }
-    }
+    if (v >= 0 && cw_mine(&cw.folk->saying[v]) >> CW_V_CLUE & 1) { m->met |= CW_TOLD; cw_save(); }
     cw.pos.portrait = 0;
     cw_tell(text, NULL, 0, cw.say.text, sizeof(cw.say.text));
+    if (v >= 0) cw_saying_heard(v); /* After the words: the fifth verdict forgets the game they name. */
     cw.say.slot = slot;
     cw.say.asked = 1;
     cw.say.time = 70 + 4 * (int)strlen(cw.say.text);

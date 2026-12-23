@@ -273,7 +273,7 @@ def chart(packed):
         frames.append(put(pane.tobytes()+rgb565(np.vstack([[0, 0, 0], ink]))+packed(np.where(open_, 0, np.asarray(q)+1).astype("u1").tobytes(), 640)))
     frame = put(struct.pack(f"<{len(frames)}I", *frames))
     pool = put(b"".join(key[:1024] for key in known))
-    head += struct.pack("<5I3H", pool, art, where, frame, len(blob)-pool, len(known), len(names), len(stand)) + bytes(6)
+    head += struct.pack("<5I4H", pool, art, where, frame, len(blob)-pool, len(known), len(names), len(stand), len(PLANES)) + bytes(4)
     assert len(head) == HEAD and len(known) < 65536
     blob[:HEAD] = head
     print(f"flight: {len(known)} tiles, {len(names)} pictures, {len(stand)} things, {len(blob)/1e6:.1f} MB", flush=True)
