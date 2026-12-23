@@ -320,7 +320,7 @@
   "comercial": ["loja"],
   "escola": ["sala_aula"],
   "venda": [
-   {"do": "watch", "who": "adults", "hours": [8, 18], "days": ["week", "sat"], "chance": 85, "area": [15, 18, 3, 1]},
+   {"do": "watch", "who": "adults", "hours": [11, 18], "days": ["week", "sat"], "chance": 85, "area": [15, 18, 3, 1]},
    {"do": "watch", "who": "all", "hours": [9, 12], "days": "sat", "area": [8, 18, 2, 3], "facing": 2},
    {"do": "stand", "who": "women", "hours": [8, 11], "days": "week", "chance": 70, "area": [7, 17, 2, 4], "facing": 3},
    {"do": "talk", "who": "adults", "n": 2, "hours": [14, 18], "days": ["week", "sat"], "chance": 55, "area": [2, 21, 8, 3]},

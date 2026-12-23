@@ -68,8 +68,8 @@
   "spots": [
     {
       "actor": "decoy_cha_kyoto",
-      "x": 8,
-      "y": 20,
+      "x": 10,
+      "y": 21,
       "label": "Hina",
       "nodes": [
         "cha_kyoto_caso",
@@ -82,9 +82,9 @@
     },
     {
       "label": "Pista / Clue",
-      "x": 24,
+      "x": 28,
       "y": 22,
-      "w": 6,
+      "w": 2,
       "h": 2,
       "nodes": [
         "cha_kyoto_pista"
