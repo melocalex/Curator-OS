@@ -1497,6 +1497,68 @@ def stories(session,rooms):
     print(f"Stories OK: {len(set(of.values()))} go round among {len(crowd)} people ({twins} pairs of near neighbours share one), {len(known)} passers-by told theirs and {ends} how it ended; all {first} named people told theirs, {later} how it ended")
 
 
+def answers(session,rooms):
+    """Whoever was left alone with their story and answered another question remembers that answer: the story never takes its place."""
+    lib=session.lib
+    for name in ("box","story"): getattr(lib,"curator_qa_"+name).restype=ctypes.c_char_p
+    box=lambda:lib.curator_qa_box(1).decode()
+    def tap(key=-1,frames=8):
+        for f in range(frames):
+            session.btn_mask=1<<key if key>=0 and not f else 0
+            session.step_packet()
+    def shut():
+        for _ in range(8):
+            if lib.curator_qa_dialogue()<=0: return
+            tap(0)
+    lines=[l for l in json.loads((ROOT/"world/falas.json").read_text()) if l["kind"]=="ask" and "who" not in l]
+    kept=[[x.strip() for x in re.split(r"{\w+}|\[[^]]*\]",l["text"].split(" || ")[0]) if len(x.strip())>3] for l in lines]
+    row,who=(ctypes.c_int*10)(),(ctypes.c_int*8)()
+    def beside(room,slot):
+        """Step up to somebody of a Saturday afternoon and face them: their number, or 0."""
+        floor=rooms[room]["floor"]
+        if not lib.curator_qa_person(slot,row) or row[3]!=1: return 0
+        px,py=row[0],row[1]
+        for dx,dy,face in ((0,1,1),(0,-1,0),(-1,0,2),(1,0,3)):
+            x,y=px+dx,py+dy
+            if 0<=y<len(floor) and 0<=x<len(floor[0]) and floor[y][x]&3==1 and lib.curator_qa_world_scene(room,16,x,y):
+                lib.curator_qa_face(face)
+                tap(frames=5)
+                if lib.curator_qa_person(slot,row) and (row[0],row[1])==(px,py) and lib.curator_qa_citizen(slot,who): return who[0]
+        return 0
+    lib.curator_qa_world_restart()
+    seen=set()  # A restart keeps whom the player has met, so this hour is one that the other checks leave alone.
+    for key in ("vila","mercado","akihabara","chicago_ave","escola","centro","av_juarez"):
+        room=[r["key"] for r in rooms].index(key)
+        for slot in range(40):
+            if len(seen)==8: break
+            lib.curator_qa_crowd(room,6,16)
+            c=beside(room,slot)
+            if not c or c in seen: continue
+            doubt,left,told=lib.curator_qa_story(c,1).decode(),False,False
+            for _ in range(24):
+                tap(8)
+                text=box()
+                if not text: continue
+                left|=text==doubt
+                told=left and any(p and all(x in text for x in p) for p in kept)
+                if told: tap(8)
+                shut()
+                if told: break
+            if not told: continue
+            require(lib.curator_qa_world_save()==1 and lib.curator_qa_world_restore()==1,"save")
+            lib.curator_qa_crowd(room,6,16)
+            now=next((s for s in range(40) if lib.curator_qa_citizen(s,who) and who[0]==c),None)
+            if now is None or beside(room,now)!=c: continue
+            for _ in range(8):
+                tap(8)
+                require(box()!=doubt,(key,c,"their story takes the place of an answer"))
+                shut()
+            seen.add(c)
+    require(len(seen)>=3,(len(seen),"hardly anybody asked something else"))
+    lib.curator_qa_world_restart()
+    print(f"Answers OK: {len(seen)} people left with their story keep the answer to another question")
+
+
 def greets(session,rooms):
     """The hi button is heard, never too loud, and whoever is near turns round and answers."""
     lib=session.lib
@@ -1774,6 +1836,7 @@ def native(rooms):
         talks(session,rooms)
         heroes(session,rooms)
         stories(session,rooms)
+        answers(session,rooms)
         greets(session,rooms)
         homes(session,rooms)
         buf = ctypes.create_string_buffer(4096)

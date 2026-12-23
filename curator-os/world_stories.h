@@ -88,7 +88,7 @@ static int cw_story_gossip(unsigned id, const CwCitizen *c, char *out, size_t si
 static int cw_story_press(int slot, unsigned id, char *out, size_t size) {
     const CwMet *m = cw_met(id, 0);
     int i = m && m->met & CW_DONE ? -1 : cw_story_of(id);
-    if (i < 0 || cw.told & 4 || (m && m->answer && m->key == cw.folk->story[i].key)) return 0;
+    if (i < 0 || cw.told & 4 || (m && m->answer)) return 0; /* One answer each: a story never takes the place of one they remember. */
     if (!(cw.told & 2)) {
         cw.told |= 2;
         cw_story_tell(id, i, CW_PAST, out, size);
