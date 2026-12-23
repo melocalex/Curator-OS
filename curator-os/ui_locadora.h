@@ -29,6 +29,7 @@ static int       g_loc_bg_tried = 0;
 
 static CouchLLM  g_loc_fbl;
 static int       g_loc_fbl_ready = 0;
+static int       g_loc_fbl_tried = 0;
 
 static int       g_loc_shelf = 0;
 static int       g_loc_sel   = 0;
@@ -55,11 +56,13 @@ static void locadora_free_assets(void) {
         couch_llm_free(&g_loc_fbl);
         g_loc_fbl_ready = 0;
     }
+    g_loc_fbl_tried = 0;
     g_loc_cached_gi = -1;
 }
 
 static void locadora_ensure_reactions(void) {
-    if (!g_loc_fbl_ready) {
+    if (!g_loc_fbl_tried) {
+        g_loc_fbl_tried = 1;
         char mpath[384];
         snprintf(mpath, sizeof(mpath), "%s/frogui/curator/curator_couch_llm.bin", SD_ROOT);
         if (couch_fbl_init_only(&g_loc_fbl, mpath) == 0) {
