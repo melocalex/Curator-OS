@@ -197,7 +197,8 @@ static void cw_fly_input(void) {
     int right = input_is_pressed(FROG_BTN_RIGHT) - input_is_pressed(FROG_BTN_LEFT), up = input_is_pressed(FROG_BTN_UP) - input_is_pressed(FROG_BTN_DOWN);
     int fast = input_is_pressed(g_prefs.swap_ab ? FROG_BTN_A : FROG_BTN_B);
     if (cw.crossing) { cw.crossing--; return; }
-    if (input_was_pressed(FROG_BTN_Y) || input_was_pressed(FROG_BTN_START)) {
+    /* Not while the landing fades out: the terminal is a moment away. */
+    if (cw.fly.stage != CW_FLY_STOP && (input_was_pressed(FROG_BTN_Y) || input_was_pressed(FROG_BTN_START))) {
         cw.book = 1;
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
         return;

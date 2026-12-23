@@ -9,7 +9,7 @@ from build import ROOT, require
 sys.path.insert(0, str(ROOT.parent))
 from studio import emulator
 
-KEY = dict(b=0, u=4, d=5, l=6, r=7, a=8)
+KEY = dict(b=0, y=1, s=3, u=4, d=5, l=6, r=7, a=8)
 BOARD = dict(saguao_aeroporto=(9, 5), narita_terminal=(9, 8), usa_terminal=(9, 5))
 GATE = [("l", 1, 9), ("r", 18, 9)]   # the same two in every airport
 PLANE = [("twin-prop", 1), ("jet", 1.3), ("biplane", .8)]   # and how fast each one is (cw_planes)
@@ -82,13 +82,17 @@ class Pilot:
 
     def fly(self, a, b, hour, gate):
         name, fast = PLANE[self.board(a, hour, gate)]
-        began, low = self.state(), 1e9
+        began, low, faded = self.state(), 1e9, 0
         for _ in range(9000):
             q, far, turn = self.aim(b)
             if not q["stage"]:
                 break
             last = q
             low = min(low, q["high"]) if q["flown"] > 900 and q["stage"] == 2 else low
+            faded += q["stage"] == 4
+            if faded == 5:   # whoever asks for the book while the landing fades out still gets to the terminal
+                self.step(1, "ys"[hour == 22])
+                continue
             self.step(1, turn+("b" if far > 1200 else "a" if far < 800 and q["stage"] == 2 and self.frames % 8 == 0 else ""))
         here = self.where()
         require(here == (b["to"], *b["arrival"][:2]), f"{a['en']} to {b['en']} ends at {here}")
