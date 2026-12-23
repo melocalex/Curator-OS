@@ -1,0 +1,59 @@
+[
+ {
+  "plan": "brasil",
+  "on": [
+   262,
+   345
+  ],
+  "to": "saguao_aeroporto",
+  "arrival": [
+   9,
+   11,
+   1
+  ],
+  "pt": "Teresina",
+  "en": "Teresina",
+  "at": [
+   187,
+   99
+  ]
+ },
+ {
+  "plan": "japao",
+  "on": [
+   334,
+   40
+  ],
+  "to": "narita_terminal",
+  "arrival": [
+   9,
+   11,
+   1
+  ],
+  "pt": "Tóquio · Narita",
+  "en": "Tokyo · Narita",
+  "at": [
+   89,
+   50
+  ]
+ },
+ {
+  "plan": "estados_unidos",
+  "on": [
+   268,
+   40
+  ],
+  "to": "usa_terminal",
+  "arrival": [
+   9,
+   11,
+   1
+  ],
+  "pt": "Chicago",
+  "en": "Chicago",
+  "at": [
+   196,
+   19
+  ]
+ }
+]
